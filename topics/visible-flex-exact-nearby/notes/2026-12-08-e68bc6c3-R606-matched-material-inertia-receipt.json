@@ -1,0 +1,96 @@
+{
+  "field": "R596 fixed-high ambient compact type-fixed actual derivative",
+  "materialModes": [
+    0,
+    354
+  ],
+  "radialSpace": "H1, including all complementary radial functions",
+  "domainExtra": [
+    "16 delta_eta",
+    "delta_kappa"
+  ],
+  "signedUpperRun": 48015664718,
+  "signedUpperPilot": 48015302543,
+  "signedLowerRun": 48016861506,
+  "closingRun": 48028427403,
+  "closingJob": 147346911308,
+  "compilerSource": "e1c7ef222f6abd745f106649268b69488eb6e8ed",
+  "workflowCommit": "73932d69c69ded4e12246810ea7440b9612bebd8",
+  "actualPull": "f17ab051622b0f939cec2694165a09cf5f26b3d1",
+  "actualPullUTC": "2026-12-08T09:21:09.3196143Z",
+  "archiveSha256": "fcef1a6f78e2c92863386295669df5e37539c482ab7f3425430e40dc5d692e34",
+  "result": {
+    "field": "R596",
+    "fieldSize": 8773825,
+    "radialPeak": 438.5018663206429,
+    "lowerNegative": 50588,
+    "upperNegative": 50585,
+    "physicalNegative": 1,
+    "completeNegative": 8773827,
+    "signedDiagonalLower": 6.937033859879594e-8,
+    "signedDeterminantLower": 1.4039470672310153e-13,
+    "signedInverseAbsUpper": [
+      [
+        14863418.307114903,
+        333492.5146956473
+      ],
+      [
+        333492.5146956473,
+        727492.5986268012
+      ]
+    ],
+    "shiftedGap": "469571/1000000000000000",
+    "inverseNorm": "1000000000000000/469571",
+    "referenceSourceGap": "46957/200000000000000",
+    "fieldCharges": [
+      1.1691640980591373e-11,
+      6.065547325817613e-12
+    ],
+    "originalSourceScale": 3.637978807091713e-12,
+    "referenceSource": [
+      {
+        "doubledSchurLower": -9.493854678735323e-9,
+        "exactEncodedResponseNorm": 1.1566869157988972e-11,
+        "referenceResponseWithMeasurementError": 0.000019641120730128796
+      },
+      {
+        "doubledSchurLower": -9.431186685009535e-9,
+        "exactEncodedResponseNorm": 1.1528630071989886e-11,
+        "referenceResponseWithMeasurementError": 0.00001963956887333514
+      },
+      {
+        "doubledSchurLower": -9.483833014401809e-9,
+        "exactEncodedResponseNorm": 1.1560762582150146e-11,
+        "referenceResponseWithMeasurementError": 0.000019641133237000795
+      }
+    ],
+    "quantity": "encoded and measured signed R497 functionals under the actual R596 material inverse"
+  },
+  "sourceScope": "The three functionals in referenceSource are the signed R497 joined arrays at the actual R596 inverse. Their complete measured-source bounds here predate the separate signed time refinement.",
+  "c2Candidate": {
+    "run": 48025282499,
+    "job": 147340678337,
+    "artifacts": [
+      16150559781,
+      16150664715
+    ],
+    "physicalJetsSha256": "2867e7993b7d7a2ecffdcf3ffa94f0ad5145c4cde5fc93cf46cf15761dddd551",
+    "directedResidual": {
+      "retainedWeighted": [
+        5.869999681560205e-16,
+        5.817250315963013e-16,
+        5.864223049743885e-16
+      ],
+      "retainedOrdinary": [
+        2.4570511997327802e-21,
+        9.091890843873444e-22,
+        2.2199241934609632e-21
+      ],
+      "zeroInverseEnergy": [
+        8.992974559961015e-17,
+        8.730378148007761e-17,
+        8.946912006112134e-17
+      ]
+    }
+  }
+}
