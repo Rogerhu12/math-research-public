@@ -309,3 +309,15 @@ $k=p^r$ 且 $r$ 充分大时，左端等于 $h_p(r+1)+b_p$，其中 $b_p$ 为原
  S_n=\sum_{l=0}^{p^n-1}lG_{\xi,n}(l)
 \]
 直接用球向量计算。普通稳定化的父层项为 $(p/\alpha)S_{n-1}$，故 $R'_p(0)\ne0$ 当且仅当某个 $S_n\not\equiv0\pmod{p^n}$。首个未整除的层数恰为 $1+v_p(R'_p(0))$。存在这样一层便给出整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限；需要证明对无穷多个不同的 $p$ 各存在一层，允许层数随 $p$ 改变。[完整证明](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。
+
+## 两张固定权二表与三个范数壳（R1391–1393）
+
+在指定的正密度分裂素数类，设 $D:y^2=x^3-648$、$D':y^2=x^3-200$。R1391 已将 $D$ 的原首导数写成一个具体权二过收敛模形式的普通投影；R1393 给出其首位的三个有限四元数范数壳及全值的逐层收敛式。首位为零时，R1390 的原始 Gross 点整除检验仍能检测任意有限正估值。R1392 以另一张固定权二表消去共同的 Katz 因子，即使 $D$ 的首导数为零，仍能单独检验 $D'$。无穷多个不同素数中至少一张目标表违反相应整除条件的证明仍缺。
+
+R1392 的单曲线检验允许第一条曲线有更高阶零点。在同一原始分裂坐标下，用两张固定权二 Gross 点表计算 $N_{P,n,k}$ 和 $N_{J,n,k}$。若某些 $n,k\ge1$ 使
+\[
+ v_p N_{P,n,k}<\min\{n+k,\ 2k+v_p N_{J,n,k}\},
+\]
+则整个通常 $\Sha(D'/\mathbf Q)[p^\infty]$ 有限。这条不等式与整商在平凡字符处为单零点等价。原 $P$ 表二阶二项矩在某层不被 $p^n$ 整除，则对两曲线都有效；三阶矩在某层不被 $p^n$ 整除，则至少一条曲线有效。若后者发生在无穷多个 $p$，固定二元集合中必有一条满足主目标。
+
+R1393 的有限首位读数为 $L_4-2L_2+L_0$，其中 $L_j$ 使用完整旧权、固定有理 Hecke 选择子、$\bar b$ 在所指嵌入是单位及 $\log_p\langle\bar b\rangle/\log_p(1+p)$。其全值由 $\alpha^{-k}(L_{k+4}-2L_{k+2}+L_k)$ 的极限恢复。模 $p$ 经过双 Cartier 消去全部超奇异留数；高精度只给每个固定 $p$ 的误差估值下界 $k-C_p$。因此有限的首位计算没有推出各素数的首位或全值非零。 [R1391](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)、[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)、[R1393](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
