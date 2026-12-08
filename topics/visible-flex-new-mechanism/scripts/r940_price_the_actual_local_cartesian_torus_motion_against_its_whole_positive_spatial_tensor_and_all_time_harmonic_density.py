@@ -41,6 +41,7 @@ class NonlinearFamily:
     def price(self,ts,steps,out):
         sparse=self.field
         geometry=[];errors=[];worst=[];returns=[];moments=[];periods=[];marks=[];diameters=[];endpoint_returns=[]
+        snapshots={};whole_return=[[] for _ in steps]
         for h in steps:
             H,pos=self.target(h)
             errors.append(np.linalg.inv(np.linalg.cholesky(H)))
@@ -55,6 +56,12 @@ class NonlinearFamily:
             raw=self.parent.jets(t,query);work=self.parent.jets(t,self.work)
             draw=E.Basis(query,*self.shape,2).jets(field);dwork=self.work_basis.jets(field)
             op=PeriodAreaReturn(work,np.zeros_like(work),B,1.,(67,73))
+            phase=self.parent.model.world.get(t);outer,ret,_=self.parent.frame(t)
+            arrays=dict(core=phase.c.reshape(81,89,3),chart=phase.chart.reshape(*phase.sh,2),shift=phase.shift,
+                        first_mobius=phase.b,normal_field=(phase.h[:,None]*phase.n).reshape(8,10,3),
+                        right_matrix=phase.matrix,outer=outer,parent_return=ret,
+                        material_shear=self.model.step*at_coeff(t,self.model.ts,self.model.charts))
+            for key,value in arrays.items():snapshots.setdefault(key,[]).append(np.array(value,copy=True))
             for j,h in enumerate(steps):
                 cap=self.cap*(1+h*float(sparse['relative_cap']))
                 if h==0.:
@@ -62,6 +69,7 @@ class NonlinearFamily:
                 else:
                     a,res,_=op.return_to_target(work+h*dwork,B,1.)
                     actual=Retract(raw+h*draw,B,1.).apply(a);error=float(np.max(abs(res)))
+                whole_return[j].append(a.copy())
                 parts=np.split(actual,splits);Y,check,harm=parts[:3]
                 T=J.swapaxes(1,2)@Y[:,1:3]
                 WT=errors[j]@T;lam=np.linalg.eigvalsh(WT@WT.swapaxes(1,2))
@@ -85,6 +93,8 @@ class NonlinearFamily:
                                     errors=np.asarray(worst),geometry=np.asarray(geometry),moments=np.asarray(moments),
                                     periods=np.asarray(periods),returns=np.asarray(returns))
                 print('true periodic Cartesian world and registered metric',it+1,len(ts),flush=True)
+        np.savez_compressed(out/'complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz',
+                            times=ts,steps=steps,physical_returns=np.asarray(whole_return),**{k:np.asarray(v) for k,v in snapshots.items()})
         base=None;records=[]
         for j,h in enumerate(steps):
             moment_table=np.array(moments[j]);H=np.array(periods[j]);hodge=lambda row:np.array([[row[0],row[1]],[row[1],row[2]]])
