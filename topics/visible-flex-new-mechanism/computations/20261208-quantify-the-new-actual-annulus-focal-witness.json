@@ -1,0 +1,19 @@
+{
+  "source_script": "scripts/r940_quantify_the_actual_annulus_focal_witness_and_its_real_diameter_threshold.py",
+  "dependency_blobs": {},
+  "directed_binary_input_sha256": "1f4712691c6fff554a57234fe040c75e1e9d5eb8e80fade53c0560fe640a5c95",
+  "restore": [
+    {
+      "run": 48119695941,
+      "trigger": "149134e2cf21099ce94019c3e00d15d4330a2858",
+      "artifact_id": 16194982004,
+      "artifact_bytes": 738513,
+      "artifact_sha256": "f376615cbda999478bebff7d08847f0ed33755a8a4256c9c0c3fc40e0633adfc",
+      "members": [
+        "actual-annulus-exact-input.bin",
+        "rim-strict-witness.json"
+      ]
+    }
+  ],
+  "scope": "Quantify the newly discovered exact off-grid focal witness. Preserve all previous certified regions. Do not substitute the old free construction diameter upper bound for the actual D0; obtain the exact curvature-radius interval before selecting a legitimate diameter refinement or a physical repair."
+}

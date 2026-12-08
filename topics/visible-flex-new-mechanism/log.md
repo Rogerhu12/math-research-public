@@ -271,3 +271,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 17:37 UTC / C，48120261276真初末切量得B1固定图误差>1520.2421ppm，已证新局部实体和图中两正宽共同平盘全时成立。48119598012的234种整体弱Codazzi矩在凸包内可行，强Gauss仍差.112874 RMS。[双盘及原图限制](results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)。[独立A5整Codazzi松弛](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
 
 - 2026-12-08 17:40 UTC　两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。 [完整结果](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。
+
+- 2026-12-08 17:41:25 UTC / Astra-new-mechanism-4fe8b2c7-20261202：外环续算48119695941的1.141秒新1820叶后发现原工作半径严格焦点失败，art16194982004/f376615c。保旧核/腰及累计151813叶，现只读取同点临界半径与真正D0门；失败不是放宽门或停止理由。两旧长文的80KB工作上限曾截在一个完整总述，改为原总述独立文件且严格<100KB，未任意切数学段。

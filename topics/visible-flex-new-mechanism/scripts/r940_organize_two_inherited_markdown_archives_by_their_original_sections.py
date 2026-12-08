@@ -201,9 +201,21 @@ def main():
             print("ACTUAL_ARCHIVE_NATURAL_HEADINGS",json.dumps(dict(path=str(path),bytes=len(raw),
                 first_heading_positions=[(x[0],x[1]) for x in headings(text)[:12]],heading_count=len(headings(text)))),flush=True)
             prefix,parts=sections(text,cfg["maximum_section_bytes"])
-            index=prefix.rstrip()+"\n\n"
-            index+="此历史文稿按原有数学章节整理。下列标题保留原锚点，每节正文及原相对路径含义均保留；原完整字节见提交 "+parent+" 的同一路径。\n\n"
             records=[]
+            if len(prefix.encode())>30000:
+                intro=path.with_name(path.stem+"-overview.md")
+                body,link_changes=links_via_original(prefix,path.name)
+                content="[回到本历史文稿的完整目录]("+path.name+")\n\n"+body
+                if len(content.encode())>=100000:raise ArithmeticError("The single original introductory section is still oversized")
+                if intro.exists():raise ArithmeticError("An existing original overview would be overwritten")
+                intro.write_text(content);changed.append(str(intro))
+                title=headings(prefix)[0][2] if headings(prefix) else "# 原历史文稿"
+                index=title+"\n\n[原文的完整总述与早期记录]("+intro.name+")\n\n"
+                records.append(dict(path=str(intro),original_section_sha256=hashlib.sha256(prefix.encode()).hexdigest(),
+                    new=metadata(content.encode()),fragment_links_redirected=link_changes,
+                    the_entire_original_introduction_is_one_unchanged_logical_section=True))
+            else:index=prefix.rstrip()+"\n\n"
+            index+="此历史文稿按原有数学章节整理。下列标题保留原锚点，每节正文及原相对路径含义均保留；原完整字节见提交 "+parent+" 的同一路径。\n\n"
             for i,part in enumerate(parts,1):
                 dest=path.with_name(path.stem+"-chapter-"+str(i).zfill(3)+".md")
                 body,link_changes=links_via_original(part,path.name)
