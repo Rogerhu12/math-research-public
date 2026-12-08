@@ -1,0 +1,25 @@
+name: Certify the explicit conductor-five companion
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-sha-explicit-five-companion.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/certify_explicit_five_companion_values.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/rank2-sha-infinitely-many-p/scripts/certify_a102_actual_conductor.py
+            /topics/rank2-sha-infinitely-many-p/scripts/certify_fixed_sixteen_cubic_packet.py
+            /topics/rank2-sha-infinitely-many-p/scripts/certify_explicit_five_companion_values.py
+      - name: Install PARI
+        run: sudo apt-get -qq update && sudo apt-get -qq install --no-install-recommends pari-gp
+      - name: Enclose the four original central values
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/certify_explicit_five_companion_values.py
