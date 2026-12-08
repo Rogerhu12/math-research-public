@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-direct-simultaneous-projection-at-one-and-two-original-poles**（已证明）：[完整证明](results/R2119-a-direct-simultaneous-projection-at-one-and-two-original-poles.md)。对原非整J及所有真实p^h和任v，存在真pole squarefree T′|T使Π(ve(T′))≤G(M₀T/(6T′))，局部Steinberg在所有尖精确为ξ(q)^v_qn。单pole若一簇>A，则必惰且所有其余簇总积≤G(M₀/6)²，完全不含q及观察损C；任s个独立大惰簇积≤A^{s/(s−1)}，三异奇χ自动独立给q^(3/4+ε)。全χ独立时该幂界及于全P；split单簇有X₀精确4H界，双pole给四个同真J sign-product条件。
+
 **R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups**（已证明）：[完整证明](results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md)。使用真正z=c₄+b_Rt^e与Norm(z)=c₆²定χ_t1(3)=−、χ_t2(t/t₀−1)=−(m/3)，并给所有d处uniformizer真值及固定(B,d,d₀)至多一个m mod3。全Sel₂(D_b)无需strict-at-3，满足同一d₀坐标η₀=[(mB/3)(−1)^v₃b(b/3^v₃b|3)]^j₃。构造D₁、D₋₁两点均3处非零、d处零的整参数族，两符号相反而矛盾；五域数表及任意粗糙正B、无穷不同W均完整，非另造候选χ。
 
 **R2119-ray-character-conditions-and-common-local-two-selmer-restrictions**（已证明）：[完整证明](results/R2119-ray-character-conditions-and-common-local-two-selmer-restrictions.md)。五域实际三线χ的指定Frob/精确ramification存在性等价W中有限V_T的单位—Cl(W)[2]—Cl(W)/2方程；可行χ给候选S4域，未等同实际E。所有allowed twists D_b的Sel₂在11局部全零；四域strict-at-3子群于d全部落同一固定d₀线。给一曲两点整参数族与五域逐项有限域证书，排任意粗糙正非cube B及无穷不同W，含原exact全N小素检验。
