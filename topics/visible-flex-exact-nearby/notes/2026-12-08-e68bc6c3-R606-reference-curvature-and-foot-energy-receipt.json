@@ -1,0 +1,247 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "arithmetic": "directed Q160; all exact integer endpoints are reproducible from the new source; repository receipt retains decimal outward intervals",
+  "inputs": {
+    "inverseDensity": {
+      "kind": "readout of saved complete complex physical density upper endpoints",
+      "sourceRun": 47949691154,
+      "artifact": 16116823595,
+      "hashes": {
+        "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+        "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571"
+      },
+      "rows": 2952,
+      "maxInverseQ": 1.9751327110344759,
+      "maxQ": 5.224933390675163,
+      "minimumMinusRealC": 0.4570192650092313,
+      "minimumRealW": 0.6476401828184135,
+      "arithmetic": "maxima and minima select exact saved binary64 endpoints; no new physical observer",
+      "scope": "R592 original complete complex material strip .030 with R596 common-anchor inclusion"
+    },
+    "densityReadout": {
+      "run": 48041894214,
+      "job": 147393064158,
+      "artifact": 16159751181,
+      "archiveSHA256": "2be52585e67bc04fbe998121a0d016b4738fddc742d63fc10766eca5a81d6043"
+    },
+    "actualTrial": {
+      "run": 48025282499,
+      "artifact": 16150559781,
+      "summarySHA256": "d2a49fa7a01348e4b3ccb9b1e079f5473b249e4c043640051d072e086b6f5f26",
+      "c2FullH1": [
+        1.3446936856060547e-13,
+        1.3449555230458599e-13,
+        1.3459631736304755e-13
+      ],
+      "maxAbsEta": 8.171479018282532e-18
+    },
+    "velocityDensity": {
+      "run": 48012385875,
+      "artifact": 16144769178,
+      "sha256": "d42426828b55685aa7fd0c0d905265fd3b704e97b2a7e2d5835622cd26d7a915",
+      "L2ReadoutRun": 48035759445,
+      "artifactReadout": 16155894872
+    }
+  },
+  "actualPull": {
+    "utc": "2026-12-08T10:39:19.438958Z",
+    "head": "dc32dedfa6683bb843ddfcfefb136d40f7194751",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  },
+  "chart": {
+    "radii": {
+      "reference": ".00067",
+      "displacement": ".00001",
+      "largerResponse": ".00063",
+      "response": ".00059",
+      "return": ".00056",
+      "loss": ".00014",
+      "newNorthPhysical": ".00023",
+      "newSouthReference": ".00025",
+      "newSouthPhysical": ".000069"
+    },
+    "returnError": "1e-11",
+    "inverseQGate": "2",
+    "prices": {
+      "inversePhysical": [
+        3.9693446179338334,
+        3.9693446179338343
+      ],
+      "inverseNorth": [
+        2.0729328732842607,
+        2.0729328732842616
+      ],
+      "baseX": [
+        0.002659460894015668,
+        0.002659460894015669
+      ],
+      "northX": [
+        0.0013888650251004547,
+        0.0013888650251004551
+      ],
+      "candidateNorthernFee": [
+        0.020729328732842604,
+        0.02072932873284261
+      ],
+      "futureReserve": [
+        0.000029999999999999997,
+        0.000030000000000000004
+      ],
+      "futureDerivative": [
+        1.333333333333333,
+        1.3333333333333335
+      ],
+      "terminalDerivative": [
+        1.361333333333333,
+        1.3613333333333335
+      ],
+      "returnPullback": [
+        0.0005820122574055158,
+        0.000582012257405516
+      ],
+      "linearizationLoss": [
+        0.000039999999999999996,
+        0.00004000000000000001
+      ],
+      "tailScalar": [
+        0.047183673469387746,
+        0.04718367346938776
+      ],
+      "derivativeSum": [
+        0.0061900274160383816,
+        0.006190027416038383
+      ],
+      "maximumDerivative": [
+        1.006209225226961,
+        1.0062092252269614
+      ],
+      "minimumRealDerivative": [
+        0.9938099725839615,
+        0.9938099725839618
+      ],
+      "widthCost": [
+        0.0002809543057142857,
+        0.0002809543057142858
+      ],
+      "recoveredRadius": [
+        0.0002773237287928587,
+        0.0002773237287928588
+      ],
+      "normalizedValue": [
+        0.0000019085714285714283,
+        0.000001908571428571429
+      ],
+      "newNorthPhysicalDerivativeIncrement": [
+        0.009881902285057934,
+        0.009881902285057937
+      ],
+      "northInput": [
+        0.00027516290303999995,
+        0.00027516290304000006
+      ],
+      "southInput": [
+        0.00026545999999999997,
+        0.0002654600000000001
+      ],
+      "southReferenceInput": [
+        0.00024719448695437695,
+        0.00024719448695437705
+      ]
+    },
+    "response": "V_i<=K_i+1.37 A_i; H_ij<=1.37 A_ij+(A_i V_j+A_j V_i)/.00004",
+    "gates": [
+      "original actual north curvature inverse",
+      "original northern label derivative domain",
+      "whole physical base field",
+      "original Mobius continuation tube",
+      "unchanged root weights",
+      "candidate northern coordinate fee",
+      "terminal derivative",
+      "return inverse domain",
+      "uniform infinite KAM",
+      "recovered strip",
+      "north derivative returns to ball",
+      "two label domains"
+    ],
+    "assumptions": [
+      "all original true field seven-jet and metric gates",
+      "actual root and middle max |1/Q| below the specified cap",
+      "candidate northern physical derivative increment <=.01; <=.0025 for returning to .01",
+      "exact prescribed rotation after control",
+      "complete complex two-foot difference <=1e-11"
+    ]
+  },
+  "energy": {
+    "thetaStrip": ".0009",
+    "trial": {
+      "degree": 354,
+      "Y": "1.345964e-13",
+      "eta": "8.17148e-18",
+      "C0": [
+        31.125993265528038,
+        31.125993265528045
+      ],
+      "C1": [
+        21201.228671478373,
+        21201.22867147838
+      ],
+      "sevenL2": [
+        26216.804062973795,
+        26216.804062973803
+      ],
+      "scalar": [
+        4.768955631855475e-7,
+        4.768955631855477e-7
+      ],
+      "metric": [
+        8.138370546471562e-14,
+        8.138370546471565e-14
+      ],
+      "total": [
+        4.76895644569253e-7,
+        4.768956445692532e-7
+      ]
+    },
+    "low": {
+      "degree": 46,
+      "Y": "3.265e-12",
+      "eta": ".0000000000002040625",
+      "C0": [
+        9.669029557714177,
+        9.66902955771418
+      ],
+      "C1": [
+        780.3350217930177,
+        780.335021793018
+      ],
+      "sevenL2": [
+        966.3646398021147,
+        966.3646398021149
+      ],
+      "scalar": [
+        4.2641679879820013e-7,
+        4.2641679879820024e-7
+      ],
+      "metric": [
+        2.032356732977812e-9,
+        2.032356732977813e-9
+      ],
+      "total": [
+        4.2844915553117797e-7,
+        4.284491555311781e-7
+      ]
+    },
+    "total": [
+      9.053448001004309e-7,
+      9.053448001004311e-7
+    ],
+    "scope": "same actual C2 Bernstein trial family plus original finite-47 low correction; all scalar signs permitted by triangle inequality",
+    "rootGates": "unchanged proved seven-slot maxima below 8.251001e-7 and 4.714845e-7",
+    "exclusions": [
+      "remaining full-source correction",
+      "post-control two-foot residual",
+      "uniform full inverse and nonlinear zero"
+    ]
+  }
+}
