@@ -46,3 +46,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：fourclasses
+
+**R2119-four-ordinary-class-groups-and-the-size-of-a-small-original-pole**（已证明）：[完整证明](results/R2119-four-ordinary-class-groups-and-the-size-of-a-small-original-pole.md)。任非整原J及任实际P，四个固定移位给四个无删素的虚二次普通类，真极点上2在P次剩余类中的共同阶D逐一整除其指定类阶。D>1迫四squareclass独立，次数16合域的普通类群含(Z/D)^4；以完整整数证书排n|210的十六小域。每真pole满足q|2^(a_q d_q)−1及d_q>P_+(q)log₂q/(q−1)，无需预设2非幂即可由近最小pole强制共同类挠。类阶≤H时，split小pole q≤AP的实际整模数值计数≪A²H²/logX；混合符号给≪ε(Y²/X)²H²Y^ε/logX。任大pole或共同类数仍未排。
+
+核验：root全文并精确枚举全部16个小虚二次类数；height类群与global计数独审，四独立符号/范数注入及whole P±整数指数核验。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

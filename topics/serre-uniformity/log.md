@@ -149,3 +149,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 同一原E的真Eisenstein层按全局三次角色分组，差异支撑Uij有效满足Uij≫min(Pi⁺,Pj⁺)^(κ−ε)，共同六次角色平凡时κ=(8/3)e^(2/3)，否则减半；Pi⁺保留原极点最大公约数允许的实际对角加深，整J为Pi²。给出逐素二元加权累积界、split原特殊接触的完整反向组≤2√q/2q与十二次显式整数检验。二三处无三阶几何惯性时，实际有号有理cube类乘积必为4模9；仅visible7且v7J≡1模3迫任意原商域中7分裂且两素理想非主，排全部九个类数一域，并给兼容真实二三处局部模型的无限J=7c³族。任大非主理想类仍未排除。
 核验：root全文、两独审；精确七处迹递推及2/3真实局部模型核验；第5节单根抬升保持同一Frobenius，真极点例外总权o(X)，不额外增加差异角色导子。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-four-ordinary-class-groups-and-the-size-of-a-small-original-pole.md完整证明及五表同步。
+任非整原J及任实际P，四个固定移位给四个无删素的虚二次普通类，真极点上2在P次剩余类中的共同阶D逐一整除其指定类阶。D>1迫四squareclass独立，次数16合域的普通类群含(Z/D)^4；以完整整数证书排n|210的十六小域。每真pole满足q|2^(a_q d_q)−1及d_q>P_+(q)log₂q/(q−1)，无需预设2非幂即可由近最小pole强制共同类挠。类阶≤H时，split小pole q≤AP的实际整模数值计数≪A²H²/logX；混合符号给≪ε(Y²/X)²H²Y^ε/logX。任大pole或共同类数仍未排。
+核验：root全文并精确枚举全部16个小虚二次类数；height类群与global计数独审，四独立符号/范数注入及whole P±整数指数核验。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
