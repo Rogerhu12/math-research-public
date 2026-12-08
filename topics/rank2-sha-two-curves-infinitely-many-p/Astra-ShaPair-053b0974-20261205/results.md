@@ -401,3 +401,21 @@ The reverse direction is a genuine change of auxiliary primes using the original
 At least one balanced projection is nonzero at the Gaussian mark by R57.27. Its fixed dyadic transfer is a unit; R57.33's honest one-dimensional eigenspace and the six original signed units make the original genus evaluation on this projection nonzero. Inverse Walsh expansion, with all original old characters retained, produces a matched single-arm period. R57.22 and R57.26 give the actual quartic unit. No determination of the unknown Gaussian relative sign is required.
 
 The signed exchanges use only residual coefficients and $p\mid q+1$. The final Gaussian characters have actual order $p^a$, and their residual signed lines are used only at the first digit. No extra $(q+1)/p$ multiplier or higher congruence is assumed. No initial signed or quartic unit is proved to exist at infinitely many study primes.
+
+
+## R57.43 — the positive Gaussian sign and the original forty-class operator
+
+[Complete Gaussian-sign proof](results/R57-forty-third-supplement-the-positive-gaussian-atkin-lehner-sign.md); [complete original-operator proof](results/R57-forty-third-supplement-the-three-fixed-operators-for-the-original-genus-period.md).
+
+The sparse packet of R57.23/R57.27 has the positive relative sign $g_{12}=g_\varnothing\ne0$. The proof applies the actual signed node construction to the conductor-one Gaussian torus and retains both rational summands of its induced representation, even though the two elliptic twists are isomorphic. The rank-zero usual groups vanish. Opposite-sign two-place periods vanish, and same-sign periods read the prescribed sparse rational localization matrix. Every crossed balanced three-place class is therefore everywhere usual and zero. Reverse reciprocity at the fourth prime and the already registered Walsh formula fix the sign. At the specified Gaussian mark the two nonzero balanced projections are precisely $++--$ and $--++$; the result holds at every prescribed angular depth and either splitting type of the study prime.
+
+For the original $k=\mathbf Q(\sqrt{-30003})$, exact norm identities and the forty reduced forms give
+$\operatorname{Cl}(k)=\langle P_3\rangle\times\langle P_{11}\rangle\times\langle P_{19}\rangle\simeq C_2\times C_4\times C_5$.
+The genus signs on these generators are $(-,+,+)$. Using raw ideles supported only at these old primes gives the operator displayed in the gap entry, whose evaluation is exactly the original unaveraged sum. The fine character has $z_3=1$; no false relations $z_{11}^4=1$ or $z_{19}^5=1$ are imposed.
+
+The unshifted original dyadic vector projects to the primitive Gaussian line by a unit: in the genuine eight-argument model its Gaussian orbit is the two classes $0,i$, with average $+1$ or $-1$. At each of $3,11,19$, the actual Gaussian toric averages of spherical translates satisfy $A_{2e}=(-1/r)^e$, $A_{2e+1}=0$. Thus
+$$
+ \mathcal R_K(T_\theta f)=
+ (1-z_{11}^2/11)(1-z_{19}^2/19+z_{19}^4/19^2)\mathcal R_K(f).
+$$
+The multiplier is a unit at both coefficient places for $p>19$. This evaluates a Gaussian average of the exact original tensor, not the original forty-term point value. No original horizontal nonvanishing or whole-primary finiteness is asserted from it.

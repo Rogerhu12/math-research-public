@@ -218,3 +218,16 @@ The new Hexagon quadratic-pencil statement leaves an analogous scalar zero when 
 [R57.42](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md) proves the reverse existence comparison by moving actual signed classes with their Kummer rows onto a sparse Gaussian packet. The unknown Gaussian relative sign no longer blocks this comparison: all six original balanced signed periods survive on the chosen packet.
 
 What remains is the initial original nonzero input. The exchange theorem assumes one original signed unit at the fixed study prime. It neither creates that initial unit nor proves the weaker finite-depth nonzero input for infinitely many primes. A separate nonvanishing of the Gaussian reference or of the whole theta function still cannot be substituted. Both original targets remain unresolved.
+
+
+## After R57.43: the Gaussian sign is fixed; the original point remains to be evaluated
+
+[R57.43, Gaussian sign](results/R57-forty-third-supplement-the-positive-gaussian-atkin-lehner-sign.md) removes the relative sign left in R57.27: on its actual sparse packet $g_{12}=g_\varnothing\ne0$. Exactly the four signs with $\prod\nu_i=1$ and $\nu_1\nu_2=1$ have nonzero evaluation at the marked Gaussian class; the two balanced ones are $++--$ and $--++$. This is a marked evaluation, not a statement that every other signed vector vanishes globally.
+
+[R57.43, original operator](results/R57-forty-third-supplement-the-three-fixed-operators-for-the-original-genus-period.md) writes the actual original forty-class genus sum as
+$$
+ (T_\theta f)(x_k),\qquad
+ T_\theta=(1-R_3)\sum_{j=0}^3z_{11}^jR_{11}^j
+                       \sum_{b=0}^4z_{19}^bR_{19}^b .
+$$
+All old genus weights and the fine ring-class phases are retained, and the four moving division lines are unchanged. Its Gaussian average is a unit multiple of the unshifted Gaussian projection, with residue multiplier $(10/11)(343/361)$. That average does not determine the value at $x_k$ of the translated, generally non-Gaussian-invariant tensor. The initial original nonzero input for infinitely many study primes is still missing; neither original target is complete.
