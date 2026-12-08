@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime**（已证明）：[完整证明](results/R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime.md)。五CM实际全N分支，对每个奇r∤N（含r=d、r本身为pole及任大r），T_r仅乘r∤n_s的原pole，得N²≤16⌊d(d+1)∏_{s|T_r}(s+1)/6⌋。同一G_k上先证明表示真异，BMS降层至d²T_r；χ-even平移不增level，Sturm最先非零系数配合单惰pole必须伴好惰奇幂，给N²/16下界。r3/系数域歧以Raynaud finite-flat及ES另严证。
+
 - **R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families**（已证明）：[完整证明](results/R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families.md)。四个真正X_A(6)的rank1母族上给固定s=1657,98377,601,139729的非零原contact Brauer类；对同一指标n的±23/±7/±23/±17同余类，实际F_n与指定A反迹，且v_s(U)=1+v_s(n−δ)，H真歧恰v_s(n−δ)偶、条件密度s/(s+1)。全部twist的6d支持已付，四固定EDS这些prime-index类的完幂项有限；不排任意别的CM参考。
 
 - **R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j**（已证明）：[完整证明](results/R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j.md)。整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。

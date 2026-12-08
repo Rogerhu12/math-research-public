@@ -270,3 +270,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 四个真正X_A(6)的rank1母族上给固定s=1657,98377,601,139729的非零原contact Brauer类；对同一指标n的±23/±7/±23/±17同余类，实际F_n与指定A反迹，且v_s(U)=1+v_s(n−δ)，H真歧恰v_s(n−δ)偶、条件密度s/(s+1)。全部twist的6d支持已付，四固定EDS这些prime-index类的完幂项有限；不排任意别的CM参考。
 核验：15288源b330d2 root/height全文并各跑BigInt；root另以有理点精确倍法核q²四行、真实分母非平方及TG深1；Silverman8(a)/ERS0.1原文直接读。非零H量词与同参考反迹、固定指数有限分别保留。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime.md完整证明及五表同步。
+五CM实际全N分支，对每个奇r∤N（含r=d、r本身为pole及任大r），T_r仅乘r∤n_s的原pole，得N²≤16⌊d(d+1)∏_{s|T_r}(s+1)/6⌋。同一G_k上先证明表示真异，BMS降层至d²T_r；χ-even平移不增level，Sturm最先非零系数配合单惰pole必须伴好惰奇幂，给N²/16下界。r3/系数域歧以Raynaud finite-flat及ES另严证。
+核验：5c436594完整稿root/global/kummer独读；BMS Th8/(25)、Sturm原Th1与Raynaud3.3.6直接核；root/height补residual r有限平坦系数证明，明确不用p≥5论文代替r3。d²平移、r=d Clifford及所有pole/小素边界全核。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

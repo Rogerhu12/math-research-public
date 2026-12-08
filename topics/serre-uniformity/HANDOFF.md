@@ -33,7 +33,20 @@ root独占formal/五表；代理HOLD main可冻源。global继续同一原S的pr
 核验：15288源b330d2 root/height全文并各跑BigInt；root另以有理点精确倍法核q²四行、真实分母非平方及TG深1；Silverman8(a)/ERS0.1原文直接读。非零H量词与同参考反迹、固定指数有限分别保留。
 
 
-integralrough已e9ea8058db96f5b08ce397ab74673d43850e9cd5推并immutable f88bac0215051781087d3e4aee0898fc37459f4c逐字核同。auxsupport12055源5c436594已root/global/kummer全读；root直接核BMS8和Sturm原Theorem1，r=3的末项正用Raynaud/ES另补，不把Joshi–Khare全篇p≥5当作p3来源。global更强固定B1全部prime-to6 content平方分母界10244源4277cf6c待root/height全文；kummer oddslot12076源b1a3ab79待读。height继续真实ordinary反向contact，其指标排除与本条重叠须明示，不能重复计数。
+integralrough已e9ea8058db96f5b08ce397ab74673d43850e9cd5推并immutable f88bac0215051781087d3e4aee0898fc37459f4c逐字核同。auxsupport12055源5c436594已root/global/kummer全读；root直接核BMS8和Sturm原Theorem1，r=3的末项已在正式稿以Raynaud/ES完整补证，不把Joshi–Khare全篇p≥5当作p3来源。global更强固定B1全部prime-to6 content平方分母界10244源4277cf6c待root/height全文；kummer oddslot12076源b1a3ab79待读。height继续真实ordinary反向contact，其指标排除与本条重叠须明示，不能重复计数。
+
+
+本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：auxsupport
+
+**R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime**（已证明）：[完整证明](results/R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime.md)。五CM实际全N分支，对每个奇r∤N（含r=d、r本身为pole及任大r），T_r仅乘r∤n_s的原pole，得N²≤16⌊d(d+1)∏_{s|T_r}(s+1)/6⌋。同一G_k上先证明表示真异，BMS降层至d²T_r；χ-even平移不增level，Sturm最先非零系数配合单惰pole必须伴好惰奇幂，给N²/16下界。r3/系数域歧以Raynaud finite-flat及ES另严证。
+
+核验：5c436594完整稿root/global/kummer独读；BMS Th8/(25)、Sturm原Th1与Raynaud3.3.6直接核；root/height补residual r有限平坦系数证明，明确不用p≥5论文代替r3。d²平移、r=d Clifford及所有pole/小素边界全核。
+
+
+sixfamilies546d018cccaa187c2be908a658c115c52e4d4d88已immutable df951020206d2f1f5ac4e61c9dc61a402f0bf88b全文核同。root已独立有理倍法核其四行。oddslot12076全文已root展开norm常数及模2/4边界，height二审中；contentbound10244全文已root读，待David/BS原文与二审；inverseCM13158源5f2e3f13、primitivecontact15369源516cc6ef待读。继续主任务。
 
 
 本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
