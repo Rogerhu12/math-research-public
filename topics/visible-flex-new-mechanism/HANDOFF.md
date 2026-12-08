@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-08 23:23:38 UTC / ce28f148eb63911b3c83407d06cb9076b6821370**。
 私库最近实际终端 pull 为 **2026-12-08 23:23:38 UTC / 6b1d21604d96a135f56be008a433e38aa3795010**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查成功后才退48087869825；19:16逐step核新success/旧cancel。每20min真双partial pull，320min约12-09 00:23 UTC结束，**12-08 23:50 UTC前续**；新实际成功才退旧，不以connector读代pull。
+native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查成功后才退48087869825；19:16逐step核新success/旧cancel。每20min真双partial pull，320min约12-09 00:23 UTC结束，已于23:36提前提交同源320min续run，待新双bootstrap实际成功再退48137397255，不以connector读代pull。
 
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
 
