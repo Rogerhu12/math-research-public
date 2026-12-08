@@ -507,3 +507,5 @@
 - [完整物两定向各自权证](notes/2026-12-08-separate-rigid-orientations-prove-a-large-finite-marked-motion-on-the-complete-bour-return-and-isolate-its-focal-seam.md)给第2物有限标幅≥.330068D；[独立实际法图与材料坐标](notes/2026-12-08-the-actual-bour-band-is-a-scalar-normal-graph-on-the-whole-return-and-its-focal-tail-is-measured-in-two-material-atlases.md)重价新物≥.327144D，未过余尾焦门。
 
 - [Two physical torus steps under the full positive Fejér density and geometry constraints](notes/2026-12-08-physical-steps-for-the-whole-positive-density-and-invertible-registrations-of-the-geometry-restored-torus.md) (48006886489). Full 81-time tensor log .361736. The [coupled amplitudes and bispectra](notes/2026-12-08-coupled-translation-invariant-shape-targets-in-a-physical-search-for-the-full-common-torus-metric.md) start from this saved field.
+
+- [Two complete axial functions with a certified moving tube and a nonlinear meridian length root](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md). The same fine physical trial reduced both entire Green prices to .00089777610 and 1.87997367.
