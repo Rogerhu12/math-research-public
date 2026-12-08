@@ -417,3 +417,7 @@
 2026-12-08 13:51:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 13:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1411 run38成功正式d4b39768；拒推后3次actual pull/rebase，最后13:51:30读9e3ebf41，两README无差。完整同号补篇6a163a37由全部原wild层恢复二次signed系数，误差p^m、全层整性与正核精度损失均证明，偶层保原BKO局部类。根及两peer全文核验；继续跨素数非零，主目标未完成。
+
+2026-12-08 14:04:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1412。三条固定原曲线的六对称rigidifier满足beta_d=d beta，完整短窗与无限尾给实际Newton函数的整Taylor估值。共同usual无限迫各原线性项精确为零；楔展开后两行p^5、三行p^9，带全部k进位的阶乘与二项修正以及72/360真实次数。证明在无穷研究素数至少一条行列式低于相应整除门仍待解决。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 14:04:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
