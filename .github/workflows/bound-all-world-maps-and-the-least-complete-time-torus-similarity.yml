@@ -21,7 +21,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_physical_phase_of_the_repaired_torus_and_the_least_continuous_similarity_that_preserves_its_two_actual_terminal_witnesses
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_physical_phase_of_the_repaired_torus_and_the_least_continuous_similarity_that_preserves_its_two_actual_terminal_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_repaired_torus_initial_diameter_and_both_physical_curvature_contacts_using_its_complete_ambient_maps.py
             /topics/visible-flex-new-mechanism/scripts/r940_verify_a_true_focal_violation_of_the_four_step_mark_fixed_torus_with_its_original_rational_core_and_all_normalization_stations.py
             /topics/visible-flex-new-mechanism/scripts/r940_measure_a_common_torus_levi_civita_connection_in_two_world_jets_and_price_its_full_metric_holonomy.py
@@ -94,7 +94,7 @@ jobs:
           name: all-initial-material-pairs-and-focal-contacts-of-the-real-repaired-torus
           path: topics/visible-flex-new-mechanism/full-dia
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
-      - run: python scripts/r940_bound_every_physical_phase_of_the_repaired_torus_and_the_least_continuous_similarity_that_preserves_its_two_actual_terminal_witnesses
+      - run: python scripts/r940_bound_every_physical_phase_of_the_repaired_torus_and_the_least_continuous_similarity_that_preserves_its_two_actual_terminal_witnesses.py
         working-directory: topics/visible-flex-new-mechanism
       - uses: actions/upload-artifact@v4
         if: always()
