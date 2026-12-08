@@ -1,0 +1,72 @@
+name: Price the two actual nonlinear characteristic feet on exact C2 directions
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r603-true-feet.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  c2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_c2_true_foot_remainder.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - name: Actual pull and both rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          if test "$(git rev-parse HEAD:README.md)" != b9484a599d60e395cafa7258690df32bca330fc2; then
+            git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md
+            exit 78
+          fi
+          if test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+            git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md
+            exit 78
+          fi
+          git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_c2_true_foot_remainder.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          artifact-ids: '16116823595'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/r592
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47994443470
+          artifact-ids: '16137798203'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/c2
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/nodes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: True-foot Taylor remainder from existing field envelopes
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_c2_true_foot_remainder.py "$RUNNER_TEMP/cells" "$RUNNER_TEMP/feet"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-feet-c2-remainder-${{ github.run_id }}
+          path: ${{ runner.temp }}/feet
+          if-no-files-found: error
