@@ -17,3 +17,15 @@
 由同一原范数一乘积构造固定有理系数Φ，证明在每个充分大惯素p，原完整导数为零当且仅当Φ(z)−p⁻²Φ(z^p)的全部系数p整；任意有限导数赋值均由纯深系数精确检出。非负系数和已证非挠壳给单位圆自然边界及非D有限性。复端非零及自然边界未替代无穷个p处整性失败的证明。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
 
 实际同步：2026-12-08 21:11:47 UTC，Actions run 48162329644 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **87b25f48816b9ca1602ec9c04bc01a8cfe75a8e4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 最近完整审计与继续工作
+
+R1443完整证明已在87b25f48816b9ca1602ec9c04bc01a8cfe75a8e4正常推送，[非零原Hecke因子的同时外层素除子](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)补齐活跃混合样本的辅助因子：$N=P^2q$ 可同时有任给多个外层split除子，单研究素数时补因子为单位。该证明的旧扇区、最大交换子域相容性和Frei–Tinková Cor1.6四条件均经根与两独立复核者完整核证。
+
+R1444完整证明提交3118cdba8f59c70741777dc0840a6099ffda14a7，完整源7276字节、blob6b1387ef8621b500e3b06f1ea48eaed5b58e411b；根与两复核者逐式核证所有混合指数、纯深逆推及自然边界。R1443源12542字节、bloba2c76fbf3abfc184322159d59c8916fd7f0a436c。两结论均未宣称原导数跨素数非零。
+
+根已读run48162329644/job147817867103完整日志：21:11:39 UTC实际pull得到aded406009c9a4f833c9e0a5e5b20f8e5745e275；第一次push被fetch-first拒绝后立即真实pull --rebase，21:11:43 UTC读f79db105b03863971b432d60982760794275a058，再正常push成功。21:11:47 UTC再次实际pull读87b25f48816b9ca1602ec9c04bc01a8cfe75a8e4后单独推送R1444。三次根及课题README diff均为空；NFF前完整交接和21:11:39回执保存在上方逐字归档。下一次实际pull最迟22:11:47 UTC。
+
+原生环境最新重试明确返回unavailable，仍持续退避；当前本地工作树路径及旧恢复回执见归档。小文本通过仍可用GitHub通道保存，实际同步与正式逐条推送由部分克隆Actions执行，未把API读ref冒作pull。私有QUEUE仍为本会话进行中。当前results.md为92408字节，新增须继续遵守100000字节上限。
+
+继续中的独立推导（尚未登记为定理）：audit在固定范数一旧扇区上处理纯层$N=p^{2m}$的private split素，根已核读Chapman–Chow Lemma4.2与Frei–Tinková Prop6.3、Lemma3.5及6.5，仍待完整圈法与扇区证明审计。lit正在把原倾斜积分的首个非零变化项、真实偶球的K下降和第二层矩检测写成完整证明；这并不先验给起点原积分非零。global继续审查全局缺口，研究同一固定Euler乘积的真实收敛半径与原导数估值的关系，保留split处半径损耗。所有人继续推进原无穷素数目标。
