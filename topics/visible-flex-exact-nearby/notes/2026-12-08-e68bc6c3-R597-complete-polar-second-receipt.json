@@ -1,0 +1,110 @@
+{
+  "status": "Exact completed Q160 arithmetic retained before the local executor failed; this compact receipt keeps final margins, not regenerable full output.",
+  "fixed": {
+    "radius": ".0005",
+    "BSecondUpper": "10.877100320031058",
+    "meanSecondUpper": "4.361717228332455",
+    "angularCoefficientUpper": "5.303969604546352",
+    "crossCoefficientUpper": "1.1081316859926111",
+    "meanCoefficientUpper": "1.5154721246610718",
+    "uniformBeforeCenterUpper": "7.927573415200035",
+    "centerFactorUpper": "1.0100562408829212",
+    "coefficient": {
+      "Q160": [
+        "11702674757593453979667465765954886046187212706943",
+        "11702674757593453979667465765954886046187212708008"
+      ],
+      "range": [
+        8.007295003080324,
+        8.007295003080328
+      ]
+    },
+    "strict": 8.01,
+    "meanBracket": [
+      ".498800795208",
+      ".4995",
+      ".501302",
+      ".502002"
+    ],
+    "dirichletUpper": [
+      ".0016846530220440885",
+      ".0006410205651302606"
+    ]
+  },
+  "scale": {
+    "radius": ".0002",
+    "transformedInputUpper": [
+      ".00020055262400383247",
+      ".0004004408855045558"
+    ],
+    "coefficient": {
+      "Q160": [
+        "65444320271188815041502085249023061862071618295046",
+        "65444320271188815041502085249023061862754312765573"
+      ],
+      "range": [
+        44.77882104238201,
+        44.77882104238203
+      ]
+    },
+    "strict": 45
+  },
+  "raw": {
+    "DnormUpper": ".23292543043989575",
+    "WminLower": "4.368089516566289",
+    "fixed": {
+      "radius": ".0005",
+      "slopeLipschitzUpper": "1.5330080160320643",
+      "DVariationUpper": "1.4264590626510043",
+      "coefficient": {
+        "Q160": [
+          "8009584288507909468790416706846467778462012978465",
+          "8009584288507909468790416706846467778462028523040"
+        ],
+        "range": [
+          5.480379962581208,
+          5.4803799625812095
+        ]
+      },
+      "strict": 6
+    },
+    "joint": {
+      "radius": ".0002",
+      "slopeLipschitzUpper": "6.055287787648894",
+      "DVariationUpper": "3.1668852630912547",
+      "coefficient": {
+        "Q160": [
+          "47995500868939728428195792228870997859978635577863",
+          "47995500868939728428195792228870997859978883313862"
+        ],
+        "range": [
+          32.839854327219555,
+          32.83985432721957
+        ]
+      },
+      "strict": 34
+    },
+    "physical": {
+      "south": {
+        "scaleUpper": ".0007097592707676287",
+        "fixedUpper": ".004258555624605772",
+        "jointUpper": ".024131815206099375"
+      },
+      "north": {
+        "scaleUpper": ".00012747500106555844",
+        "fixedUpper": ".0007648500063933506",
+        "jointUpper": ".004334150036228987"
+      }
+    },
+    "materialWeakPair": {
+      "fixed": ".00546",
+      "joint": ".031",
+      "tracePairBound": "1.26"
+    }
+  },
+  "inputs": {
+    "R478": "177c61881c2ba8d3e3dcf1e885157e33c25cb9df",
+    "R484": "05bf83f543405883f60f8faa066c40ff98050f8d",
+    "rawPrimitive": "08bb900a93c92c1cfe801c2968e861b7da6f33f7"
+  }
+}
