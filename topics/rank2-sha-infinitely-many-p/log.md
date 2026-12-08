@@ -69,3 +69,7 @@
 2026-12-08 19:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新四次修订源稿fad26291a328afc3d278a994fe6f5be874fb7e62（blob e6452fd34cb47a388d50f4ff3456d470e8e19ca9，26694B，SHA256 4416302d11bf27bdfee19440447f7d89b4792d5212241d23a422bf016269c384）已由根及两位非作者重新逐字全文审查，所有旧稿PASS均已撤回。正确模型B3∞、三进全维12/4及W二维区分、真实j对dyadic反线、全部signed单位比较、两alternate普通切线与经典holomorphic regulator零均核通。旧错误正式页继续保留为撤回反证，替代证明另页登记。
 
 2026-12-08 19:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜根完整回读Actions 48142301723/job147746953164及48143993228/job147752870296，核实19:27:53、19:27:57和19:36:20三次实际pull及空README差异。最新已读ed2b523eb92d1efe0fbafa034e0c021bb270ce82，正常push feae700eecff469f168466b42a251b1b6c8e0dfa。$E_{-50},E_{100}$严格导数程序与工作流已保存并触发Actions；尚未把待运行的数值证书或未完局部平移当成结论。
+
+2026-12-08 19:49:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1436。修正旧Hamilton实现：用三进自扭与正规化子的直接反交换反证确定B3∞，全division表示维数12和4、其中单位环面不变W才为二维，并算出真实z=1+δj的混合矩阵。二进相反四次线经真实j对应，两个原rank-two signed级数均与新模型相差Iwasawa单位。完整固定字符分解给两不同普通CM字段及其确切off-diagonal切线；单copy原椭圆曲线的经典holomorphic点regulator恒零。旧R1436页面保留为明确撤回记录，主目标仍未完成。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 19:49:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

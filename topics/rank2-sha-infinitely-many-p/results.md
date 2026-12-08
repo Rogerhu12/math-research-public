@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1436（四次环面检验的正确三进除代数及两条原signed导数）**。修正旧Hamilton实现：用三进自扭与正规化子的直接反交换反证确定B3∞，全division表示维数12和4、其中单位环面不变W才为二维，并算出真实z=1+δj的混合矩阵。二进相反四次线经真实j对应，两个原rank-two signed级数均与新模型相差Iwasawa单位。完整固定字符分解给两不同普通CM字段及其确切off-diagonal切线；单copy原椭圆曲线的经典holomorphic点regulator恒零。旧R1436页面保留为明确撤回记录，主目标仍未完成。[完整证明](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md)。
+
 - **R1436（原四次Hamilton模型撤回；局部转移已更正）**。根发现并由三位审读者独立复核：在三进split模型中，自扭算子与非范数normalizer应反交换，却都须保原稿声称的同一自反一维toric线，矛盾。原稿重复计入epsilon的Langlands lambda因子；正确位置为三进除代数。原Hamilton几何、全二维W1及依赖它的signed实现已撤回，正重新写完整B3∞模型；四次角色和曲线因子等独立部分待修稿重核。主目标未完成。[完整更正与历史定位](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。
 
 - **R1435（两固定四元数旧表及同一原principal数位的联合分布）**。对原 B3∞、B2∞ 两张固定 old 表和同一环类参数，在任意惯素趋无穷、任意导子深度上证明各实际 norm 属中的乘积 Brandt 分布；对深度至少二，真实 s/p^{d−1} 也与两表联合均匀。用 ALMW8.1 与 EL1.8 的原一般假设，补固定 old coset、7处无限水平、混合与 circle 常数项。原整一阶和仅得 o((p+1)N²)，原导数精确消零所迫 N 整除仍未被排除。[完整证明](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)。
