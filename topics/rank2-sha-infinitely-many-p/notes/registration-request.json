@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "30d7db8110826a52a2144bef323c36b47a8f24cd",
+  "reviewed_commit": "d34aa86a3ed74c6d97ebcad32c2dcc970427fda1",
   "entries": [
     {
-      "number": 1402,
-      "source": "notes/2026-12-08-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md",
-      "source_blob": "84807a08388c09a3b5ce0849790dbb4d27bd1c7c",
-      "result": "results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md",
-      "title": "多个原分裂CM射线上的同一定中心原函数与同时整性",
-      "summary": "在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。"
+      "number": 1403,
+      "source": "notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md",
+      "source_blob": "3f9a2cdece80992bdef32068e3902b72106d9fcc",
+      "result": "results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md",
+      "title": "第二条秩二曲线的完整五进原向量、六核截面及同位首数位",
+      "summary": "从E25与E−200的原2、3、5局部向量恢复degree30参考，齐次平移条件和非零CRT槽证明参考中心非零；完整六平移给degree120整行与六个CM核，target首项35z⁶。原惰性p≡11模12的系数非零充分推出E−200通常主部有限，现与E−648形成同微分同物理位的固定二元检验，仍待无穷p不同时为零。"
     }
   ]
 }
