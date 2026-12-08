@@ -79,3 +79,20 @@ Use the genuine BKO global elliptic units for \(A_*\) and \(E_*\), not units obt
 The original usual Selmer corank is bounded by the \(t\)-order of the plus function via the complementary signed local condition and the signed main conjecture, exactly as in the cited control proof. A nonzero right hand side therefore bounds the usual corank by two. The independent rational points exhaust that corank, so the entire usual primary group is finite. Its nonzero coefficient is sufficient at any finite \(p\)-adic valuation.
 
 The old spherical first-neighbor vectors at five have a different exact support. The finite group acts on those six directions by the permutation representation on \(\mathbf P^1(\mathbf F_5)\), which is the trivial representation plus Steinberg. On the old inert CM form the spherical adjacency sum vanishes since \(a_5=0\). The remaining orbit therefore lies in the Steinberg summand. The two new \(K(5)\) types in (3) are cuspidal. A finite Hecke combination acting on either old spherical slot cannot turn it into the new type; even the original neighbor translate of a vector already in the new central fiber has zero complete toric projection. Changing the actual inducing Hecke character changes the two global theta sums before taking norms. The local nonzero normalization (3) is available for both new slots, but does not compute \([t^2]\mathscr L_{E_*}\). A cross-prime nonvanishing result for that full coefficient remains necessary.
+
+## Reproducible certificate run
+
+The committed certificate was executed without modification by [Actions run 47977655507](https://github.com/Rogerhu12/math-research-public/actions/runs/47977655507), job `147178948038`, with conclusion `success`. The runner made a partial sparse clone and an actual `git pull --rebase origin main` at **2026-12-08 03:17:47 UTC**, reading commit `aabdc9bb1af53023d6a97ce1ad402b1369d7bd8b`. The root and topic README diffs against the previously reviewed commit `132d320a4696f6f709f228f3205b86e488836625` were both empty.
+
+The script SHA256 was `70d457bca0e38a47cdab7bc2fc2019b8917bc7e259d8b79fa5cd733e571aa00d`. It uses 2500 Fourier coefficients, denominator 1000 for the interval endpoints, and fixed-point scale $10^{10}$. All exact assertions for the six Mellin certificates and all fifteen complete finite projector sums passed. The printed minimum integer lower enclosures (full interval, then the shorter interval specified in the script) were:
+
+```text
+222264   10000000000  10000000000
+24696     -285144923   1654604999
+2744       8809208206   8809208206
+-1800    10000000000  10000000000
+-16200   10000000000  10000000000
+-200      -126313762   3243222426
+```
+
+The projector numerators with denominator 24 were `0` three times, `3` six times, and `12` six times, with the specified rotation giving `12` and the original axes giving `0`. These are interval and finite-group certificates for the preceding proofs; they do not assert nonvanishing of the cross-prime Heegner coefficient.
