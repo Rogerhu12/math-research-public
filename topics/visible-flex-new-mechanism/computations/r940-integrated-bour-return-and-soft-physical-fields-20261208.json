@@ -1,5 +1,5 @@
 {
-  "entry": "ellipse.py",
+  "entry": "confine.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -8,7 +8,11 @@
     "ellipse.py": [
       "scripts/r940_build_physical_asymmetric_rounded_ellipse_returns_around_the_complete_bour_contact_with_both_endpoint_shapes_free.py",
       "d91c1d34d5dfef628d9947444bf1a90978fbbb1d"
+    ],
+    "confine.py": [
+      "scripts/r940_confine_the_whole_physical_sections_to_the_directional_normal_voronoi_cells_of_the_moving_torus_spine.py",
+      "be29174d5717ca585f90077026176464fff6637d"
     ]
   },
-  "subject": "Free both actual end shapes in the normal plane, preserving perimeter and contact. Search physical rolling ellipses; no artificially imposed end circumferential slip."
+  "subject": "Use the real nearest-foot halfplanes of all sample phases to choose a single material width profile for physical sections; restore nine complete free-end shapes and both focal signs."
 }
