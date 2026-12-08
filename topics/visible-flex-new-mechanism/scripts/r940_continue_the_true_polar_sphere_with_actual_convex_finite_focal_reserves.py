@@ -31,15 +31,135 @@ class Model(BaseModel):
     def __init__(self,data,atlas,cfg):
         super().__init__(data,atlas,cfg)
         self.active=active_ids(self)
+        # Fix one genuine local coordinate TWO-jet at each material station.
+        # x(y)=x0+y-Gamma0[y,y]/2 has identity first derivative.  Apply its
+        # chain rule to every physical, coordinate and scalar-mask field.
+        # The coefficients Gamma0 stay fixed for this entire continuation.
+        self.original_W=self.W
+        self.fixed_connection=np.empty((self.n,3,2),dtype=np.longdouble)
+        maximum_raw_second=0.;maximum_connection=0.
+        for start in range(0,self.n,16384):
+            stop=min(self.n,start+16384);w=self.W[start:stop].astype(np.longdouble)
+            a,b=w[:,1],w[:,2];h=w[:,3:6]
+            g00=np.sum(a*a,axis=1);g01=np.sum(a*b,axis=1);g11=np.sum(b*b,axis=1)
+            det=g00*g11-g01*g01
+            if np.any(det<=0):raise ArithmeticError("The actual parent tangent frame collapsed")
+            ha=np.sum(h*a[:,None],axis=2);hb=np.sum(h*b[:,None],axis=2)
+            gam=self.fixed_connection[start:stop]
+            gam[:,:,0]=(ha*g11[:,None]-hb*g01[:,None])/det[:,None]
+            gam[:,:,1]=(hb*g00[:,None]-ha*g01[:,None])/det[:,None]
+            maximum_raw_second=max(maximum_raw_second,float(np.max(abs(h))))
+            maximum_connection=max(maximum_connection,float(np.max(abs(gam))))
+        self.W=self.change_second_coordinates(self.W,-1)
+        self.Y=self.change_second_coordinates(self.Y,-1)
+        self.mask=self.change_second_coordinates(self.mask,-1)
+        # Evaluate the genuine ambient basis in the new jets.  Subtracting
+        # Gamma0 from already rounded sparse Hessian columns would retain the
+        # cancellation which this fixed coordinate change is meant to remove.
+        self.basis=S.SymmetricMaskedBasis(self.W,self.mask,self.orbits,cfg["basis_radius"])
+        self.scales=C.covariant_column_scales(self.basis,self.W)
+        for xyz,axis in enumerate(self.basis.matrices):
+            maximum=np.max(np.stack([abs(axis[j]).max(axis=0).toarray().ravel()
+                                     for j in (0,1,2)]),axis=0)
+            self.qscales[:,xyz]=cfg["coordinate_parameter_scale"]/np.maximum(maximum,.05)
+        self.qbase=B.sphere_six(self.Y)[0]
+        # The retained physical W already includes these actual cap and waist
+        # shapes. No nonlinear change or unused full-domain derivative columns
+        # are evaluated when all six corresponding parameters are frozen.
+        self.actual_cap_report=dict(self.cap.last_report)
+        self.actual_waist_report=dict(self.waist.last_report)
+        self.frozen_zero=np.zeros_like(self.W)
         self.focal_gamma=None;self.focal_gamma_radius=None
         self.focal_weight_base=None;self.latest_complete=None
         self.focal_weight_updates=[]
+        differences=dict(first_form=0.,second_form=0.,normal=0.,scalar=0.,
+                         coordinate_roundtrip_relative=0.,residual_connection=0.)
+        for start in range(0,self.n,16384):
+            ids=np.arange(start,min(self.n,start+16384))
+            old=self.geometry.linearize(self.original_W[ids],self.d0,stations=ids)
+            new=self.geometry.linearize(self.W[ids],self.d0,stations=ids)
+            for name,x,y in (("first_form",old.G,new.G),("second_form",old.II,new.II),
+                             ("normal",old.N,new.N),("scalar",old.scalars,new.scalars)):
+                differences[name]=max(differences[name],float(np.max(abs(x-y))))
+            restored=self.change_second_coordinates(self.W[ids],1,ids)
+            differences["coordinate_roundtrip_relative"]=max(
+                differences["coordinate_roundtrip_relative"],float(np.max(
+                    abs(restored-self.original_W[ids])/np.maximum(1.,abs(self.original_W[ids])))))
+            connection=np.einsum("njc,nkc->njk",self.W[ids,3:6],self.W[ids,1:3])
+            differences["residual_connection"]=max(differences["residual_connection"],
+                                                       float(np.max(abs(connection))))
+        if differences["second_form"]>cfg["actual_geometry_tolerance"]:
+            raise ArithmeticError(("The fixed coordinate transformation changed actual geometry",differences))
+        if differences["coordinate_roundtrip_relative"]>2e-12:
+            raise ArithmeticError(("The fixed coordinate two-jet did not invert",differences))
+        self.fixed_coordinate_report=dict(
+            actual_stations=self.n,longdouble_mantissa_bits=int(np.finfo(np.longdouble).nmant),
+            maximum_original_normalized_second_jet=maximum_raw_second,
+            maximum_fixed_connection=maximum_connection,
+            maximum_transformed_second_jet=float(np.max(abs(self.W[:,3:6]))),
+            maximum_transformed_coordinate_second_jet=float(np.max(abs(self.Y[:,3:6]))),
+            actual_complete_parent_geometry_differences=differences,
+            coordinate_two_jet_is_fixed_and_reversible=True,
+            every_basis_and_scalar_mask_rebuilt_in_the_same_coordinates=True,
+            output_jets_restored_to_the_original_material_coordinates=True,
+            six_actual_hard_shape_parameters_fixed=True,
+            no_original_audit_or_geometric_tolerance_relaxed=True)
+        old_save(RUN_OUT/"new-fixed-coordinate-two-jet-audit.json",self.fixed_coordinate_report)
+        old_emit("ACTUAL_FIXED_COORDINATE_TWO_JET_AUDIT",self.fixed_coordinate_report)
+    def change_second_coordinates(self,V,sign,ids=None):
+        V=np.asarray(V);result=np.array(V,copy=True)
+        for start in range(0,len(V),16384):
+            stop=min(len(V),start+16384)
+            take=slice(start,stop) if ids is None else np.asarray(ids)[start:stop]
+            gamma=self.fixed_connection[take]
+            first=V[start:stop,1:3].astype(np.longdouble)
+            h=V[start:stop,3:6].astype(np.longdouble)
+            correction=gamma[:,:,0,None]*first[:,None,0]+gamma[:,:,1,None]*first[:,None,1]
+            result[start:stop,3:6]=np.asarray(h+sign*correction,dtype=V.dtype)
+        return result
+    def cap_data(self,z,ids=None):
+        assert_affine_direction(self,z)
+        zero=self.frozen_zero if ids is None else np.zeros((len(ids),6,3))
+        return (zero,)*(self.nc+1)
+    def waist_data(self,z,ids=None):
+        assert_affine_direction(self,z)
+        zero=self.frozen_zero if ids is None else np.zeros((len(ids),6,3))
+        return (zero,)*(self.nw+1)
     def full(self,z):
         assert_affine_direction(self,z)
-        return super().full(z)
+        A,Q,a,d=self.split(z)
+        F=self.W+self.basis.eval(A);Y=self.Y+self.basis.eval(Q)
+        metric=B.JointRotationalMetric(F,Y,self.radial,a,self.weights)
+        return F,Y,metric,self.geometry.linearize(F,d)
     def variation(self,dz,z):
-        assert_affine_direction(self,dz)
-        return super().variation(dz,z)
+        assert_affine_direction(self,z);assert_affine_direction(self,dz)
+        A,Q,a,d=self.split(dz)
+        return self.basis.eval(A),self.basis.eval(Q),a,d-self.d0
+    def export_material_six(self,F,Q,Y):
+        # Restore the INCREMENT before adding the retained original parent.
+        # This keeps zero changes exactly zero even at fixed polar hard jets.
+        delta=self.change_second_coordinates(F-self.W,1)
+        original_F=self.original_W+delta
+        physical_raw=self.raw+S.transform_six(delta,self.Linv)
+        q_raw=S.transform_six(self.change_second_coordinates(Q,1),self.Linv)
+        y_raw=S.transform_six(self.change_second_coordinates(Y,1),self.Linv)
+        if np.max(abs(physical_raw[self.hard]-self.raw[self.hard]),initial=0)>self.cfg["hard_jet_tolerance"]:
+            raise ArithmeticError("The actual original-material hard six-jets changed on export")
+        return original_F,physical_raw,q_raw,y_raw
+
+class AffineView(B.View):
+    def fields(self,z):
+        M=self.model;assert_affine_direction(M,z);A,Q,a,d=M.split(z)
+        return (M.W[self.mi]+self.Bm.eval(A),M.Y[self.mi]+self.Bm.eval(Q),a,
+                M.W[self.gi]+self.Bg.eval(A),d)
+    def variation(self,dz,z):
+        M=self.model;assert_affine_direction(M,z);assert_affine_direction(M,dz)
+        A,Q,a,d=M.split(dz)
+        return self.Bm.eval(A),self.Bm.eval(Q),a,self.Bg.eval(A),d-M.d0
+    def transpose(self,lf,ly,la,lg,ld,z):
+        M=self.model;assert_affine_direction(M,z)
+        return M.transpose(self.Bm.transpose(lf)+self.Bg.transpose(lg),
+                           self.Bm.transpose(ly),la,ld,np.zeros(M.nc),np.zeros(M.nw))
 
 def new_reserve(M,F,r,ids=None):
     rmax=max(float(r),.1*M.cfg["maximum_diameter_epigraph"]+.001)
@@ -140,6 +260,7 @@ class State(BaseState):
         return dict(adjoint_relative_error=adj,centered_parameter_derivatives=fd,
             current_covariant_focal_jvp_agreement=agreement,
             actual_affine_physical_increment_error=affine_error,
+            fixed_reversible_coordinate_two_jet=M.fixed_coordinate_report,
             finite_step_factor=factor,actual_finite_focal_check=finite,
             frozen_true_cap_parameters=M.cap_parameters(self.z).tolist(),
             frozen_true_closed_waist_parameters=M.waist_parameters(self.z).tolist(),
@@ -245,6 +366,8 @@ def solve_cone(state,cfg,reserved):
     report=dict(status=str(solution.status),parameters=n,physical_parameters=M.nf,
         coordinate_parameters=M.nf,finite_focal_epigraph_parameters=ne,
         nonlinear_cap_and_waist_parameters_frozen=True,
+            fixed_reversible_coordinate_two_jet_used=True,
+            exported_jets_use_the_original_material_coordinates=True,
         frozen_positive_cap_parameters=M.cap_parameters(state.z).tolist(),
         frozen_closed_waist_parameters=M.waist_parameters(state.z).tolist(),
         free_internal_radial_parameters=M.radial.internal_count,
@@ -395,7 +518,7 @@ def run(cfg,root,out):
             original_source_blob=cfg["retained_polar_kernel_source_blob"],
             completed_native_run=cfg["retained_polar_native_run"],
             previous_polar_audit_repeated=False)
-    B.Model=Model;B.State=State;B.full_state=full_state
+    B.Model=Model;B.View=AffineView;B.State=State;B.full_state=full_state
     B.cone_direction=cone_direction;B.full_linear_check=full_linear_check
     B.audit_new_polar_kernel=retained_polar;S.save=save
     B.main(cfg,root,out)
