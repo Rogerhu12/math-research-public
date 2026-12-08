@@ -67,3 +67,8 @@ R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…exte
 ## 514紧接510的输入阻断
 
 510 H4soft job147881974460已failure23:03:32，Step7仅42秒；STOP6238/8dcbcba4…根整核，recover旧15780487185在assembly/prior_assembly/prior_assembly/registered-ritz/accepted-parent子进程退出1，HTTP原因未知，非原157009cycle。ZIP16228177124/1707388/5bc8a28c…已绑定514原de1b pure，运行号待实际。428负责精确输入消费与已存来源恢复；508有效5步/i5 797保持，未提前判510新场。其他510三案23:05:55实际Step7已起，下一根23:25共享查。513已run48183125499/source4a7b9333…，下23:15根首查job号。501child23:15，265/65742823:24。规则/native窗口保持R15下23:30与native23:28:15。
+
+## 515原输入保全优先
+
+515 master两个短job：K24单份与M12/M16双份。新worker9303/3d259dea…，5小文件已根整读并官方metadata核对。K24 id15787883570/19710079/deba8…到期12-09T00:28:38Z；M12 id15804165732/41465820/ae8b4925…到03:04:49；M16 id15821174461/70929200/d055a50e…到08:18:34。5/11/18个≤4MB raw NPZ块，仅Actions；不能经connector搬二进制/分块。已保存状态未知，须收实际小JSON及新真实artifact。原4725MB四H8版没改。515执行号待实际触发，尽快根首查。
+428接原K24 globals里的measured_K20别名，限定真实caller/code及request，保原K24函数/尾checks/物理；不会伪造K20完整ZIP或力谱。514原pure实际run48183658766/source0c796bb3…；513run48183125499。501child23:15、265/65742823:24、native23:28:15、规则23:30。

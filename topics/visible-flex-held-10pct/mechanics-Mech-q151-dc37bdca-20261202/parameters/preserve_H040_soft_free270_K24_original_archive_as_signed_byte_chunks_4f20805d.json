@@ -1,0 +1,31 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47232027285,
+      "job_id": 144701380638,
+      "source_commit": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+      "archive_id": 15787883570,
+      "archive_name": "q151-extension-47232027285-1-contact-H040-soft-270-K20-to-K24-on-fine-pads",
+      "archive_bytes": 19710079,
+      "archive_sha256": "deba8c9c2390010407751fcdad010114d864e7b4f11456a9e672a3cf43aa2023",
+      "observed_expires_at": "2026-12-09T00:28:38Z",
+      "producer_receipt": [
+        "results/runs/47232027285/extension-1-contact-H040-soft-270-K20-to-K24-on-fine-pads/run.json",
+        "582b39b4f6d89ed9a040476ddcd7beb4d3d1ae6df3d8799d464b451dc0886e60"
+      ]
+    }
+  ]
+}

@@ -1,19 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 514,
+  "batch": 515,
   "jobs": [
     {
-      "name": "read-H040-soft-free270-after-the-510-preserved-input-recovery-stop",
-      "script": "read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+      "name": "preserve-H040-soft270-K24-original-ZIP-bytes-before-expiry",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d.json",
+        "{task}/parameters/preserve_H040_soft_free270_K24_original_archive_as_signed_byte_chunks_4f20805d.json",
         "--plan-sha256",
-        "aa9f5b4b7efb1a9f515f1559b459bd59128f4a827c4f76498a55a2556d9b38ff",
-        "--grid-dir",
-        "{grid}",
+        "80d58839003a39ed0922d3f0b4fd8e381aa463c7029d35de7f374f8a09ee93f4",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "preserve-H040-soft270-M12-and-M16-original-ZIP-bytes",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/preserve_H040_soft_free270_M12_and_M16_original_archives_as_signed_byte_chunks_4f20805d.json",
+        "--plan-sha256",
+        "80a0d725347a132af3a3733488079ae07f165328c14269b96e1c33b6557e106b",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

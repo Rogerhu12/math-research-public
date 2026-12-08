@@ -349,3 +349,7 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 514：只读实际510输入停止归档
 
 用 `parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d_job.json` 的原de1b reader。只把510 future的expected_execution/archive绑定到实际run48180510588/job147881974460和ZIP16228177124，原物理请求/worker/两读者保持。原STOP与准确失败子进程收在514回执。此读回不积分、不求平衡；不能因为原job失败而跳过已存字段或冒认有新接受步。
+
+## 515：三原ZIP字节的Actions内保全
+
+515两个job使用新 `preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py`。输入均为已签原run/source/name/size/SHA和实际仍有效的artifact，详见515小收执。运行输出 `preserved_registered_original_archive_byte_chunks.json` 是唯一小索引；`all_preserved=true`之前不能宣称全部保全。恢复须在Actions内核每个具名NPZ的容器SHA及metadata/payload，按chunk_index/offset拼接，最终再核原总长及整包SHA，然后才交原消费器。单块或编码内容不经连接器，原ZIP内部未在保全过程读取。

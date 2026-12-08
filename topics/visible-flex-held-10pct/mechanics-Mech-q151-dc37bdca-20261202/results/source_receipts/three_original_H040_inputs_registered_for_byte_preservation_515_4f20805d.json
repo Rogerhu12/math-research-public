@@ -1,0 +1,197 @@
+{
+  "schema": "q151-three-original-H040-inputs-byte-preservation-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 515,
+  "files": [
+    {
+      "path": "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "bytes": 9303,
+      "sha256": "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875",
+      "git_blob": "297205f52edd66360716f4517ea28003704558ee",
+      "ref": "00d024a40d424bfa46e3af1f6217b6188402bd14"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_K24_original_archive_as_signed_byte_chunks_4f20805d.json",
+      "bytes": 1230,
+      "sha256": "80d58839003a39ed0922d3f0b4fd8e381aa463c7029d35de7f374f8a09ee93f4",
+      "git_blob": "678f3d5f84bd4fe90b2fc9aa8caf6a8a0e214a28",
+      "ref": "00d024a40d424bfa46e3af1f6217b6188402bd14"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_K24_original_archive_as_signed_byte_chunks_4f20805d_job.json",
+      "bytes": 452,
+      "sha256": "cf063e3ec08def27072c02cead84e910526690e2b1c762e225c3641c1022d666",
+      "git_blob": "1ee9124940e04118ae5ff73541f9f22823bbfc14",
+      "ref": "00d024a40d424bfa46e3af1f6217b6188402bd14"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_M12_and_M16_original_archives_as_signed_byte_chunks_4f20805d.json",
+      "bytes": 1673,
+      "sha256": "80a0d725347a132af3a3733488079ae07f165328c14269b96e1c33b6557e106b",
+      "git_blob": "d3d4b3ac4586f3a2b25ba5dff47f1c33ff5b0fd6",
+      "ref": "82c7114d73a250652b0a7f861f9bf344b6597c0c"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_M12_and_M16_original_archives_as_signed_byte_chunks_4f20805d_job.json",
+      "bytes": 455,
+      "sha256": "dec9284662cc782dec5033e4c877b3083ef27698a7ad707e331647b1ebd109ef",
+      "git_blob": "db7b119f711cb26dfe1287f2abd9b1826cf71be2",
+      "ref": "82c7114d73a250652b0a7f861f9bf344b6597c0c"
+    }
+  ],
+  "originals": [
+    {
+      "registered": {
+        "run_id": 47232027285,
+        "job_id": 144701380638,
+        "source_commit": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+        "archive_id": 15787883570,
+        "archive_name": "q151-extension-47232027285-1-contact-H040-soft-270-K20-to-K24-on-fine-pads",
+        "archive_bytes": 19710079,
+        "archive_sha256": "deba8c9c2390010407751fcdad010114d864e7b4f11456a9e672a3cf43aa2023",
+        "observed_expires_at": "2026-12-09T00:28:38Z",
+        "producer_receipt": [
+          "results/runs/47232027285/extension-1-contact-H040-soft-270-K20-to-K24-on-fine-pads/run.json",
+          "582b39b4f6d89ed9a040476ddcd7beb4d3d1ae6df3d8799d464b451dc0886e60"
+        ]
+      },
+      "actual_metadata": {
+        "id": 15787883570,
+        "name": "q151-extension-47232027285-1-contact-H040-soft-270-K20-to-K24-on-fine-pads",
+        "size_in_bytes": 19710079,
+        "digest": "sha256:deba8c9c2390010407751fcdad010114d864e7b4f11456a9e672a3cf43aa2023",
+        "expired": false,
+        "expires_at": "2026-12-09T00:28:38Z",
+        "workflow_run": {
+          "id": 47232027285,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb"
+        }
+      },
+      "expected_chunks": 5
+    },
+    {
+      "registered": {
+        "run_id": 47250893159,
+        "job_id": 144766098484,
+        "source_commit": "cfa29ff7ca451e3af62d97c6607312dbb7a6b51a",
+        "archive_id": 15804165732,
+        "archive_name": "q151-extension-47250893159-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads",
+        "archive_bytes": 41465820,
+        "archive_sha256": "ae8b49253706a6bc94519a6e63d703eea196ecf0d37a01584bfd762d8464e2e6",
+        "observed_expires_at": "2026-12-09T03:04:49Z"
+      },
+      "actual_metadata": {
+        "id": 15804165732,
+        "name": "q151-extension-47250893159-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads",
+        "size_in_bytes": 41465820,
+        "digest": "sha256:ae8b49253706a6bc94519a6e63d703eea196ecf0d37a01584bfd762d8464e2e6",
+        "expired": false,
+        "expires_at": "2026-12-09T03:04:49Z",
+        "workflow_run": {
+          "id": 47250893159,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "cfa29ff7ca451e3af62d97c6607312dbb7a6b51a"
+        }
+      },
+      "expected_chunks": 11
+    },
+    {
+      "registered": {
+        "run_id": 47261821872,
+        "source_commit": "424e85e6bb714c12861dae4b117ec92898f8f8f2",
+        "archive_id": 15821174461,
+        "archive_name": "q151-extension-47261821872-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads",
+        "archive_bytes": 70929200,
+        "archive_sha256": "d055a50e3904915ed0611d5d33403704a4790e9c4eb5ce2a5111ba5a5d002fd7",
+        "observed_expires_at": "2026-12-09T08:18:34Z",
+        "producer_receipt": [
+          "results/runs/47261821872/extension-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads/run.json",
+          "9e161e7fce5a273ba27d589270378a7a4ecfaea0258ea2d20f9c0808415f0aed"
+        ]
+      },
+      "actual_metadata": {
+        "id": 15821174461,
+        "name": "q151-extension-47261821872-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads",
+        "size_in_bytes": 70929200,
+        "digest": "sha256:d055a50e3904915ed0611d5d33403704a4790e9c4eb5ce2a5111ba5a5d002fd7",
+        "expired": false,
+        "expires_at": "2026-12-09T08:18:34Z",
+        "workflow_run": {
+          "id": 47261821872,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "424e85e6bb714c12861dae4b117ec92898f8f8f2"
+        }
+      },
+      "expected_chunks": 18
+    }
+  ],
+  "official_metadata_verified_utc": "2026-12-08T23:14:09Z",
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1100,
+    "sha256": "1b27ae1f97b3f8b65bc95b5f0d5310d4bf42ad73ad7791971125c1b01381bc22",
+    "git_blob": "1e738a8c3424db92c5580bf2c0b2bfafac91adb4",
+    "ref": null
+  },
+  "protocol": {
+    "new_protocol": true,
+    "existing_472_fixed_four_archive_source_modified": false,
+    "payload_chunk_limit_bytes": 4000000,
+    "each_npz_must_be_under_bytes": 5000000,
+    "ordered_offsets_and_payload_checks": true,
+    "whole_original_zip_sha256_rechecked": true,
+    "numpy_allow_pickle": false,
+    "original_zip_members_read": 0,
+    "new_material_integrations": 0,
+    "new_equilibria": 0,
+    "binary_data_committed_to_git": false,
+    "connector_binary_body_transfer": false
+  },
+  "status": "Registered only; actual preservation success, container signatures and retained artifact identity must come from the completed Actions receipts.",
+  "new_execution": null,
+  "recovery_reason": "The H4 soft270 K20 ancestor ZIP 15780487185 is missing from its original run's current artifact list. Its actually consumed K24, M12 and M16 descendant ZIPs are still present, and K24 is approaching its recorded expiry. Preserve these exact current originals while the scoped source recovery is prepared.",
+  "failed_510_stop": {
+    "path": "results/runs/48180510588/extension-1-H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle/output/fine_gram_material_search_stop.json",
+    "bytes": 6238,
+    "sha256": "8dcbcba493b10d0577184dbfe63d89b21562f8e6b7c68a8c706c847a3f13283e",
+    "git_blob": "058af95cb1d9a6228bec0c26c9dd37cfd5b58de9",
+    "ref": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13"
+  },
+  "unavailable_K20_complete_archive_reconstruction_claimed": false,
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147882137561,
+    "attempt_output": "extension-15-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T22:50:50.883977+00:00",
+    "private_completed_utc": "2026-12-08T22:52:51.564265+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T23:50:50.883Z",
+    "source": {
+      "ref": "e878f8ff903129d08f642fc2e4cf5df2107d0da0",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-15-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "197576de89687a0f2d36dd2fc96a0f7039fc0ecf2362905f5d30cb194e4ee130",
+      "git_blob": "73fcabc040d8fc5a44fea47e9c8f0c412e434de2"
+    },
+    "next_request_target_job_id": 147882137561,
+    "next_request_utc": "2026-12-08T23:30:00Z"
+  },
+  "native": {
+    "at_utc": "2026-12-08 22:58:15 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T23:28:15Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47250893159,
+      "job_id": 144766098484,
+      "source_commit": "cfa29ff7ca451e3af62d97c6607312dbb7a6b51a",
+      "archive_id": 15804165732,
+      "archive_name": "q151-extension-47250893159-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads",
+      "archive_bytes": 41465820,
+      "archive_sha256": "ae8b49253706a6bc94519a6e63d703eea196ecf0d37a01584bfd762d8464e2e6",
+      "observed_expires_at": "2026-12-09T03:04:49Z"
+    },
+    {
+      "run_id": 47261821872,
+      "source_commit": "424e85e6bb714c12861dae4b117ec92898f8f8f2",
+      "archive_id": 15821174461,
+      "archive_name": "q151-extension-47261821872-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads",
+      "archive_bytes": 70929200,
+      "archive_sha256": "d055a50e3904915ed0611d5d33403704a4790e9c4eb5ce2a5111ba5a5d002fd7",
+      "observed_expires_at": "2026-12-09T08:18:34Z",
+      "producer_receipt": [
+        "results/runs/47261821872/extension-1-contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads/run.json",
+        "9e161e7fce5a273ba27d589270378a7a4ecfaea0258ea2d20f9c0808415f0aed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H040-soft270-M12-and-M16-original-ZIP-bytes",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H040_soft_free270_M12_and_M16_original_archives_as_signed_byte_chunks_4f20805d.json",
+    "--plan-sha256",
+    "80a0d725347a132af3a3733488079ae07f165328c14269b96e1c33b6557e106b",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

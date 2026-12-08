@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H040-soft270-K24-original-ZIP-bytes-before-expiry",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H040_soft_free270_K24_original_archive_as_signed_byte_chunks_4f20805d.json",
+    "--plan-sha256",
+    "80d58839003a39ed0922d3f0b4fd8e381aa463c7029d35de7f374f8a09ee93f4",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
