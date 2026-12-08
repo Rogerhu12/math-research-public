@@ -1,0 +1,55 @@
+# An equal-area motion of the entire thick torus
+
+Write $F_t$ for the [certified eight-step physical and material family](R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md) and $A(t)$ for its actual surface area. Define a different physical motion
+$$
+ s(t)=\sqrt{A(0)/A(t)},\qquad Y_t=s(t)F_t .
+$$
+The integral defining $s(t)$ specifies a single family at all real times. The following hold on this family:
+$$
+ A(Y_t)=A(0),\qquad D_0\le2.66478,\qquad
+ \operatorname{reach}(Y_t)>0.26647915,\qquad
+ \delta_{\rm mat}>0.30839615D_0,\qquad \delta_E>0.06978903 .
+$$
+The last quantity is an absolute world length. The second signed material witness exceeds $0.44969938D_0$.
+
+## Area and the exact scale between time knots
+
+Inside each of the 68 original time intervals, use the same raw material coordinates on both endpoint surfaces. Write $X_a=(1-a)X_0+aX_1$, $\Delta X=X_1-X_0$ and $N_a=X_{a,u}\times X_{a,v}$. The identity
+$$
+ N_a=(1-a)N_0+aN_1-a(1-a)\,\Delta X_u\times\Delta X_v
+$$
+holds throughout each of the 7,216 common spatial patches. The notation $0,1$ in this identity means the two neighboring time knots. Let $C$ bound the whole integral of $|\Delta X_u\times\Delta X_v|$ and $L$ bound the whole integral of $|N_1-N_0|$. The integral of $|N_a|$ is at most the larger endpoint area plus $C/4$. Comparing $(1-a)N_0+aN_1$ to the nearer endpoint gives the lower bound given by the smaller endpoint area minus $L/2+C/4$. Both error estimates use the entire material domain. For each spatial patch their integrands were bounded by the control ranges of its actual derivative nets, using the patch's two local unit coordinates and their induced integration measure.
+
+The selected endpoint integrals at times $0$ and $47/64$ were restored from the [earlier directed area computation](R940-one-fixed-positive-material-metric-has-a-uniform-error-on-the-complete-thick-torus-and-two-actual-areas-force-a-registration-independent-lower-bound.md). Every other knot area was enclosed by tensor four-point Gauss integration with directed eighth-derivative remainders. Combining all 68 intervals gives
+$$
+ 0.99902958390606<s(t)<1.01005170762401,\qquad
+ 0.99973233516459<s(1)<0.99973237092106 .
+$$
+The exact area function is continuous because the original family is continuous in $C^2$ and its first derivatives remain regular.
+
+## Curvature, separation and marked motion
+
+The continuous scale lower bound requires the original family to have reach at least $0.266736845727945$ as a sufficient budget. The stronger rational radius $266738/10^6$ was tested on the raw physical family. Both signed focal pencils passed on 499,959 terminal boxes, with no outstanding box. The nonlocal check at this stronger radius visited 39,083,454 hierarchy nodes and 18,148,186 fine cells. It used 589,262 blocks with certified intrinsic length below $\pi r$, alongside the chord separation and tangential stationarity tests. All 68 time intervals closed with zero outstanding material pairs. The short-path and stationary two-foot deductions are the ones in the original complete geometry proof. Scaling by $s(t)$ multiplies reach by that same factor. Since $s(0)=1$ exactly, the initial diameter is unchanged.
+
+Every terminal position has norm below 2.290475 by the terminal Bernstein controls. The reverse triangle inequality deducts at most $|1-s(1)|\,2.290475$ from either old signed material bound. The resulting bounds exceed 0.82180791793 and 1.19834991793. The original directed terminal chord, scaled by $s(1)$, exceeds the initial diameter cap by more than twice 0.06978903, which proves the image-separation claim.
+
+[Run 48064042881](https://github.com/Rogerhu12/math-research-public/actions/runs/48064042881), job 147469272420, trigger 842d0bab71239e2e98d77796748b7b8d7bab1881, [source](../scripts/r940_balance_the_exact_continuous_area_of_the_proved_moving_torus_and_verify_the_stronger_tube_needed_by_its_true_scaled_images.py) 2716ec0e75bf6078b803748343a51e0c70e81f7c. Artifact 16170345303, 19,963 bytes, SHA256 **17ff21baa05a103df07c942a3ebc0e3bad57683f2c22e74c91f668776fb379ce**.
+
+## One fixed material area form, with the signed witnesses retained
+
+Let $\rho_t(x,y)\,dx\,dy$ be the induced area form of $Y_t$ in its original registered torus coordinates of period one. Fix any finite set of distinct material points, including every label used in both certified motion witnesses. There is a family $\phi_t$ of orientation-preserving diffeomorphisms, continuous in $C^2$ and starting at the identity, that fixes all those points and satisfies
+$$
+ \phi_t^*(\rho_t\,dx\,dy)=\rho_0\,dx\,dy .
+$$
+Indeed, set $h=\rho_0-\rho_t$, $b(x)=\int_0^1h(x,y)\,dy$, and
+$$
+ \alpha=\left(\int_0^x b(v)\,dv\right)dy
+       -\left(\int_0^y(h(x,v)-b(x))\,dv\right)dx .
+$$
+Its coefficients are periodic because the total area has been matched exactly and the second integrand has zero $y$-mean. Also $d\alpha=h\,dx\wedge dy$. In disjoint coordinate disks around the fixed points add an exact form $df$, using at each point a cutoff times the linear function with differential $-\alpha(p)$. The corrected form $\alpha'$ has the same exterior derivative and vanishes at every fixed point.
+
+For the auxiliary parameter $0\le a\le1$, put $\omega_a=[(1-a)\rho_0+a\rho_t]dx\wedge dy$ and solve $\iota_{V_a}\omega_a=\alpha'$. This is a positive denominator on a compact domain. Its complete flow fixes the marked points. The derivative of the pulled-back form is zero because $\partial_a\omega_a+d\alpha'=0$. The construction uses spatially $C^3$ densities and depends continuously on the physical time in the required spatial norms. Taking the time-one auxiliary flow gives $\phi_t$. Both signed material lower bounds survive since their exact finite witnesses retain their worlds, and the full tube and image distances depend only on the unchanged images.
+
+All three Gram entries may additionally be fixed at any preselected finite set. After this area registration, the metric matrices $G_t$ and $G_0$ at each such point have equal determinants. Their unique positive symmetric solution of $L^TG_t L=G_0$ has determinant one and is continuous in $t$. In a fixed local coordinate for the initial area form, its conjugate has a real traceless logarithm. Every traceless real $2\times2$ matrix is the Hamiltonian linearization of a quadratic function for a constant area form. Cut this Hamiltonian off in the disjoint point disks without changing its quadratic jet. The resulting time-one diffeomorphism preserves the initial area, fixes each point and has the prescribed differential there. Precompose $Y_t\circ\phi_t$ by that diffeomorphism. At $t=0$ the desired linear maps and both flows are the identity. This gives a single area-preserving material registration for each chosen finite test set. No uniform strain bound follows by varying that finite set.
+
+The physical scalar dilation alone preserves every two-dimensional Dirichlet energy and the marked harmonic period matrix. It removes the old total-area obstruction. It leaves the conformal-class test to the new world-shape solver. In the original unchanged material coordinates the earlier initial-to-terminal squared-speed ratio actually grows above $2.207096789248/(0.99973237092106)^2>2.20827863$. The separate area-form and pointwise registrations change the material coordinates. A complete common tensor at one ppm has not been obtained.
