@@ -43,3 +43,17 @@ The R61 `r61_step2_bernstein_forward` directory contains only a generated refere
 | data/phase_ring_continuation/r61_step2_bernstein_forward/manifest.json | ab4d0ea690d413c41382ff1131f7d4dc8af66b4d | 116979 |
 
 Its recorded producer SHA256 is `05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9`; construction is the forward degree-129 Fourier, degree-7 Bernstein reference with 258 initial grid nodes, angular scale 4, NumPy 2.3.5, using the exact-affine step-2 object `data/phase_ring_continuation/type_fixed_step02_d5_exact_affine_step2_object.json`. The recorded exact delta is `-15291006546051/9007199254740992`. All exact endpoint objects, leaf hashes and producer parameters remain byte-for-byte in the archived manifest, obtainable with the stated `git show` command; no approximation or numerical regeneration is required to restore it. This is ordinary current-tree storage housekeeping under root sections 9/15, without history rewriting or any rerun of the old scientific calculation.
+
+## Superseded fourfold generated indexes (2026-12-08 05:04 UTC)
+
+Each directory below was inspected at `08767eb590a6ca83de96938e87057472fccb6c23` and contained only its generated manifest; the large indexed coefficient objects were already absent. These are the obsolete fourfold R33/step-4/step-5 reference indexes, separate from the current threefold R497/R596 original state and every active signed bank, cap input and trial. Their complete exact texts remain at that immutable revision and are restored by `git show 08767eb590a6ca83de96938e87057472fccb6c23:topics/visible-flex-exact-nearby/PATH`.
+
+| Topic-relative path | Git blob SHA | Bytes |
+|---|---|---:|
+| data/root_finite_grid/physical_columns4096/manifest.json | 951f2d5a86692437453f3cf6cc652e77b278372b | 239529 |
+| data/phase_ring_continuation/step4_shared1032_reference_forward/manifest.json | cf1580508c742903076d9a7f421c31663eb83965 | 99605 |
+| data/phase_ring_continuation/step4_shared1032_reference_backward/manifest.json | 11ce866c6eec575ed490c2ef619df99a11d5c42d | 99868 |
+
+The first index records the 320-bit producer SHA256 `468c9a8bd35429425522c25dc6b3c01a090e8b108deb5b8a8f1e144a0a746bae`, the exact center `-7789843107295549/4611686018427387904` with half-width `1/1000000000`, original step-5 object `data/phase_ring_continuation/type_fixed_step02_d5_exact_affine_step5_object.json`, and original modes report SHA256 `f51e0c091a50748daae65397c4d00773ac81c40e9f228f7b6f46a7c30504e9c1`. The two shared step-4 indexes record producer `921c53614d217d74f651640ec51c554a38a27cb5a8747e85c3753cb16f8a5495`, constructor `05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9`, angular scale 4, block size 1032, exact delta `-7789866024620307/4611686018427387904`, and opposite time orientations. All dependency hashes, rational endpoint objects and indexed leaf hashes are preserved in the exact linked historical manifests; no numerical recomputation is needed to recover them.
+
+This ordinary archive removes 439002 bytes before this short index overhead. It preserves all current mathematical input objects and all source programs, and does not rewrite history or replay any completed calculation.
