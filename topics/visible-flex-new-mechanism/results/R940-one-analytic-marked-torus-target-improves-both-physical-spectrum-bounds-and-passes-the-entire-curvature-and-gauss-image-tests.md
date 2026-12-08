@@ -72,3 +72,15 @@ The certificate bounds each $k^THk$ and each signed character integral over the 
 At each of the 17 phase nodes, the Cartesian direction can move the initial surface as well as later surfaces. The local basis satisfies the linear period/area return equations, and the physical contact, signed marked-motion and registered harmonic inequalities contribute 23244 rows. The all-time positive probability witness uses the original weight and the same 40 characters. Eleven exchanges of both tensor inequalities reduced the worst supported first-order upper estimate from $0.40769915428$ to $0.40316025010$. The retained field is the ninth exchange when numbered from zero. Seven rows still exceeded the tolerance at the final exchange. The complete linear upper estimate includes the worst excess; the nonlinear world, all-time reach and common metric are separate tests.
 
 [Local physical and comparison-chart exchange](../scripts/r940_exchange_both_registered_physical_spectra_and_the_complete_harmonic_bank_on_period_preserving_local_cartesian_torus_directions.py), blob `59fab79103c0037e4bc3cf82aabc6878022fba19`, trigger `b4c3beafdb855d0d589685d2ad49649754679907`, run `48189190839`, job `147912226150`, artifact `16230946463`, 36466 bytes, SHA-256 `069a8489805e04a8a9cee2e29646d2882b186b27bb953102e0c2b0ddfe581c83`.
+
+## Physical derivatives with respect to the three shared invariants
+
+The initial and later physical immersions now have three additional candidate directions, corresponding to the two independent entries of the physical harmonic energy matrix and the logarithm of the physical area. Their effect is computed separately on each of the 93 original phases. For a physical variation with $\dot C$ the variation of the harmonic-coordinate pair solves the two zero-mean equations
+
+$$
+-\operatorname{div}(C\nabla \dot U_j)=\operatorname{div}(\dot C\nabla U_j).
+$$
+
+Differentiating the normalized complex area integral uses both $\dot U$ and the physical area-density variation. This gives all 40 complex responses for each of the three source directions, including at times that did not support an active wave in the previous exchange. The old registered complex table reproduces to $1.37\times10^{-14}$. Four independent centered differences through true nonlinear returns give a maximum absolute derivative discrepancy of $5.56\times10^{-8}$. In the open parameter box above, the target can move with these same three invariant values while keeping its full intrinsic curvature and positive-curvature bounds.
+
+[Actual three-invariant shape and character derivatives](../scripts/r940_transport_three_new_shared_period_and_area_variations_into_all_actual_harmonic_characters_of_the_corrected_local_torus_world.py), blob `9064965721028eefcdfa508c76bac2f867501317`, trigger `efe5d6a9c6ed9fcec421f4423aaee54cae68a6b1`, run `48190119776`, job `147915433628`, artifact `16232066811`, 234754 bytes, SHA-256 `55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca`.
