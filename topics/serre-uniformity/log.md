@@ -134,3 +134,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 
 本轮actual pull已完成；root按实际公/私head核三README，无规则差异，原任务继续，任意类数原接触与全极普通理想类待核。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-ordinary-cubic-and-quartic-contacts-and-distinct-classes-of-small-oriented-ideals.md完整证明及五表同步。
+任意变化实际 Cartan 域k及原p^h=W，真实普通j=0接触(q≡1mod3)与j=1728接触(q≡1mod4)，只取k中分裂者；任意非单位primitive主关系𝔞=(π)、X=N𝔞保留全部q^e。以L=W，或全部接触active时用原doubled对角层W⁺=p^{max(h,min(2h,v_p(gcd pole阶)))}，principal λ¹²/ a¹²与同一实际ordinary根给纯异域关系L≤4√X（列明同余/域）或L≤16X；两种接触混合则每个k均L≤16X。W用实际矩阵标量深度，W⁺先选simple残根、匹配后才升任意e，不假E[W⁺]仍Cartan。消共同有理因子给norm<L/4或√L/4内所有真实有向primitive理想注入Cl(k)，准确数∑_{n<H,supp n⊂S}2^{ω(n)}≤h(k)；逐q得q^{ord[𝔮]}≥L²/16或L/16。p5(mod12)所有active q1(mod3)自动split，h(k)=1及整J时每个此q≥p^{4h}/16；不预设CM比较或小除法域类群。任大接触和h(k)仍未排。
+核验：root/global/kummer全文独审；R2118一般principal与same-class §§4–5原精度核；实际矩阵重复根、active先simple后任意e、MI独立素位非零、signed exponent消理性因子及严格计数阈值全核。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
