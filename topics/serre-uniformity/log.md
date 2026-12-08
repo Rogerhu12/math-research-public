@@ -389,3 +389,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原同k全深n在Hilbert类域满足λ^12=ψ^12（由真正degree1主理想、同一切向CM型），任map轨≤nΠ∏gcd(12,p+1)；固定A方向jet给H_D原整数每个素幂及∞权，故n≪k,ε(1+ωF_D)^{2+ε}，非积分单p^h有平方界。用∆=1任local长模与全部根碰撞合计，进一步有效n≪ε|D|^{1/2+ε}(1+ωF_D)^{2+ε}。J=6912uv/(u+v)²、v2(u+v)=2使所有原k唯一−3，故任高极点及任动rough分子支持族有全p界；完整粗筛+一个split Waterhouse素排剩余p>37，真Tate单位预设B次幂。
 核验：35138 root全文、height§1–4、kummer§5独审；root亲读Milne12.16/12.18，逐项核degree1切向、1/(2s)权、独立c4/c6的∆1模、D变常数、Bonferroni全积/误差与split Frobenius最终排除。
 实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-nondivisible-valuation-on-two-mandatory-contact-factors.md完整证明及五表同步。
+原五域两必有contact由T²+dI²=4Q*与完整signature(p,p,2)互素式，排掉Q*及I在2d外的全部赋值同时为p倍：d11/19/43/67全原p>37，163取显式有效p>16400^16400。无需预定素支持、大小或局地矩阵秩。c奇素赋值恰2使固定Z、Q/4至少一块有非p倍真contact；含q3由已核整系数j差恒等式付清。
+核验：12137源root/height/global全文独核；root亲读BS Th1.1–1.3全部例外表、IK Th1.1(2)与Lem5.1/5.2及C,D，逐一核素幂吸收、signed bases互素、c的惰素表、原j差完整整系数恒等式。
+实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
