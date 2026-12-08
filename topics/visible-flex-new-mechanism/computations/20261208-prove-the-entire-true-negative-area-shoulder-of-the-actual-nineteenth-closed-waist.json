@@ -1,0 +1,16 @@
+{
+  "scope": "Check the entire prescribed ideal Gauss-Codazzi shoulder of the actual nineteenth waist by closed ODE envelopes and its previously directed quarter-curve primitive table. No sampled PDE output is used.",
+  "source_script": "scripts/r940_certify_the_whole_negative_area_law_shoulder_directly_from_its_closed_waist_primitives.py",
+  "source_git_blob": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+  "dependency_blobs": {},
+  "restore": [
+    {
+      "artifact_id": 16190903387,
+      "bytes": 535687,
+      "sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84"
+    }
+  ],
+  "parent_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "waist_primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "input_mode": "completed_disk_loads"
+}
