@@ -255,3 +255,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 用Arai在固定M/各r≤37上、允许E变化的统一principal congruence像，pure-coordinate交换子给2b²(w−1)阶界，付2处中心与Tate符两损，3处≤2。合37-smooth定理得无条件绝对C₀：M(B_c[q])⊂T⇒q≤C₀，所有c一致；若2p−1>C₀所有原pole全部H¹/primitive joint Kummer在T^ab全满。固定有限j集之外可取83,432,853,504,001（精确整乘已核）；无条件C₀未有效算，且不是原p绝对界。
 核验：6840源45404a53f3b09a24460aaed37cf8076367e12c64 root/height全文及Arai p24 Th1.2/1.3 primary独审；2b² comm、actual basis中principal像及r0级det1选择逐核，BigInt整乘83432853504001同。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius.md完整证明及五表同步。
+同一真实全N比较给两个非零C_±=c₆∓wb；每k-split错号接触素s有a_s(A)=Lz、4s=L²z²+dv²及所有奇r|N的(−s/r)=−。4|N时付完整2^b trace，8|N更排整个指定C槽的k-split s≡7(8)因子。H=(C₊,D)+(C₋,−D)逐处只在这些错号奇阶prime歧；其在实际P_L=k(PE[L])所有坏位Frob皆同τ=[√−d]，给每中间F的精确split iff及真degree6/固定P₃-quartic norm。明确4|N的k(i)norm自动、level6母族未被固定3条件排除。
+核验：17706源91dfb1cbd02eb73077487f7aacd5800b85b5cf71 root/height全文核；root直接读BC原Theorem4.1(b)/degree proof。u=w/(c₄/a)真twist、2-adic det、2/3/d/poles全部Hilbert边界、nonzero H限定、CRT τ及非退化norm条件逐核。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

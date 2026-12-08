@@ -50,3 +50,16 @@ results此前93,417 bytes逐字存results-archive-2026-12-08-before-absolutepole
 
 
 本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：oriented
+
+**R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius**（已证明）：[完整证明](results/R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius.md)。同一真实全N比较给两个非零C_±=c₆∓wb；每k-split错号接触素s有a_s(A)=Lz、4s=L²z²+dv²及所有奇r|N的(−s/r)=−。4|N时付完整2^b trace，8|N更排整个指定C槽的k-split s≡7(8)因子。H=(C₊,D)+(C₋,−D)逐处只在这些错号奇阶prime歧；其在实际P_L=k(PE[L])所有坏位Frob皆同τ=[√−d]，给每中间F的精确split iff及真degree6/固定P₃-quartic norm。明确4|N的k(i)norm自动、level6母族未被固定3条件排除。
+
+核验：17706源91dfb1cbd02eb73077487f7aacd5800b85b5cf71 root/height全文核；root直接读BC原Theorem4.1(b)/degree proof。u=w/(c₄/a)真twist、2-adic det、2/3/d/poles全部Hilbert边界、nonzero H限定、CRT τ及非退化norm条件逐核。
+
+
+smoothneighbor018399b2 immutableaa8899a5、absolutepoleb95ce69f immutableb474f55f及results93,417bytes档案02429be6全逐字核同。root已直接读BC4.1(b)primary并全文核oriented17706；继续实际2标记/完整N接触、积分J coarse content及primitive-EDS兼容pole消费者，不重计已排的exactdepth门。
+
+
+本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
