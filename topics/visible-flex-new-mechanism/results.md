@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [两完整周期严格归零的宽螺面环](results/R940-a-full-width-embedded-periodic-Bour-annulus-has-two-exactly-vanishing-periods-and-forces-a-nonseparating-return-on-every-closed-completion.md) 662b1f18：给出全宽1的真嵌入共度量带，实图变化且两口链接数绝对值1，须做非分离返回；第一组参数严格不通过焦半径。[完整环面返回和固定宽贴合](notes/2026-12-08-a-complete-torus-return-around-the-actual-Bour-contact-spine-and-a-relative-smooth-splice-preserving-the-exact-annulus.md) 63c3d3d6，正宽原生带精确，完整平坦过渡给正去标位移。返区整体共同g与大材幅仍缺。[滑动U球十二时间窗有向校准](results/R940-directed-calibration-of-all-twelve-time-windows-places-the-U-sphere-maximum-two-pole-distance-sum-above-every-other-phase-bare-sum.md) 968e4e4f，任时最大极内距和严格大于9.68892747，任时裸两弦和小于9.454139875。
+
 - [同方向正焦权重收紧与实际法向余量](results/R940-rechoosing-positive-focal-weights-on-one-actual-direction-preserves-the-whole-shrinking-ray.md)：已证明，逐站最优正权重不削弱整条真实缩步射线；真实端点另保正Gram平方并用精确法向差，按PSD序加强旧内界。分别接实际34/11父，全部物理阈值保持；不是全域管或共同g存在定理。
 
 - [修复环面全时全材双焦0余与首末全法管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md)；[从其父接受的五个完整world步](notes/2026-12-08-five-accepted-local-world-updates-lower-the-registered-torus-metric-error-while-retaining-sampled-rolling-clearances.md)，独立113时log .376344，新的物理轨迹单独核几何。
