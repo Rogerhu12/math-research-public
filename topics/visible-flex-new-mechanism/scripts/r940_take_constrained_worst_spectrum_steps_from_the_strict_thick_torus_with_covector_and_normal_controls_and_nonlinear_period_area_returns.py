@@ -31,7 +31,7 @@ def velocity(w,z,basis,coeff):
 def marked_rows(w0,w1,rec,labs,basis,cap,kn):
     rows=[];vals=[]
     for rr in rec:
-        ids=rr['labels'];ww=np.array(rr['weights']);ww/=ww.sum();x,V=world_columns(w0,labs[ids],basis);y,U=world_columns(w1,labs[ids],basis)
+        ids=rr['labels'];ww=np.asarray(rr['weights'],dtype=float);ww=ww/ww.sum();x,V=world_columns(w0,labs[ids],basis);y,U=world_columns(w1,labs[ids],basis)
         x=x[:,0];y=y[:,0];x=x-ww@x;y=y-ww@y;M=(x.T*ww)@y
         l,d,r=np.linalg.svd(M);sg=rr['sign']*np.linalg.det(l@r);R=(l*np.array([1.,1.,sg]))@r
         diff=y-x@R;norm=np.sqrt(ww@((diff*diff).sum(1)));p=ww[:,None]*diff/(norm*cap)
