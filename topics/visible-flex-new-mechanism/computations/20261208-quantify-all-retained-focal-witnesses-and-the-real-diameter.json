@@ -1,0 +1,33 @@
+{
+  "source_script": "scripts/r940_quantify_every_saved_focal_witness_against_a_real_initial_diameter_pair.py",
+  "dependency_blobs": {},
+  "previous_run": 48125828998,
+  "directed_binary_input_sha256": "d813b5734d5e9dbcf85320ce41a358403869f36c1c385e11714d70d17a9dfeaa",
+  "witnesses_member": "all-rim-strict-witnesses.jsonl",
+  "complete_member": "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "complete_parameter_sha256": "2b367c78c4bca455b7f01eadbb1cab2eec81a25de21ba491c3019400539e54f5",
+  "restore": [
+    {
+      "run": 48125828998,
+      "trigger": "064b3fc109d3e57b98da512dfa21b5841ddf583f",
+      "artifact_id": 16196084003,
+      "artifact_bytes": 15837479,
+      "artifact_sha256": "d0dd068b542d032a538df294f99bc579c1009aa985caebbf734056e252989ba2",
+      "members": [
+        "actual-annulus-exact-input.bin",
+        "all-rim-strict-witnesses.jsonl"
+      ]
+    },
+    {
+      "run": 48055523408,
+      "trigger": "99fd2069aafdcf69a931cab3b5fdd13d8fa03279",
+      "artifact_id": 16184655746,
+      "artifact_bytes": 476330559,
+      "artifact_sha256": "9030326c4a674e3cb4432c038bd4a76c0a3ead2e0f87f37ebbc17a2251cee5f1",
+      "members": [
+        "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz"
+      ]
+    }
+  ],
+  "scope": "Restore all 1055 exact annulus focal witnesses and the same actual nineteenth complete world. Quantify every witness in one native batch, choose one explicit far actual pair without any nearest-foot search, and enclose that true pair in the exact same directed physical evaluator. Compare each focal radius with one tenth of this true initial diameter lower bound; do not substitute the free construction upper bound for D0. Preserve every prior passed box."
+}

@@ -299,3 +299,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 18:11 UTC　对全径混K盘，满盘切向Poisson零使真G共形于目标。若已知|v|≤M且负曲率的Dirichlet势T满足(e^{2M}−1)T/M<1，法Hess行列式=K即推出v=0；T是径向log密度的凸泛函。另一方面同三镜弱曲线必须在原肩后反向总转>.14弧度（.941/9.62真窗>.189）。 [混K盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)。
 
 - 2026-12-08 18:13 UTC / Astra-new-mechanism-4fe8b2c7-20261202：证明三径旋转SPD的精确等温变换保整个圆作用，并给同一张量K/面积公式；新唯一workflow在真19/Q64全保存导上实价，不拟旧死标量靶、不重旧优化/逆图/KD/整管覆盖。
+
+- 2026-12-08 18:17 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48125828998再过448490叶，总609304；1055真焦失败全保、52175盒尚余。新workflow只批量量所有见证及一同帽真实直径对，不将自由D上界冒实际D0；准备局部真世界修复并保所有未受影响证明。
