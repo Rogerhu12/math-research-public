@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import {I,U,add,sub,mul,div,sqrt,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import { ordered } from './2026-12-08-e68bc6c3-R590-retained-edge.mjs';
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(x,y)=>div(I(x),I(y)),S=x=>sqrt(I(x)),mn=(x,y)=>x[1]<y[1]?x:y,low=x=>toFloat(I(x))[0],high=x=>toFloat(I(x))[1];
@@ -69,6 +70,14 @@ function count(M,N,T){const [p,q]=convergent(M),inv=inverse(p,q),B=I('.708')[1],
 function run(cfg,fullRows,mixedRows){const {J,T,heads,fs}=cfg,n=T.length,groups=heads.map((v,i)=>Array.from({length:(heads[i+1]??n)-v},(_,k)=>v+k));
  const result=compare(J,T,groups,fs,fullRows,mixedRows,(a,b)=>I(ordered(a,b)));if(!result?.inverse)throw Error('nonpositive comparison');
  const knots=[...new Set([...Array.from({length:43},(_,k)=>2**k),...J])].filter(x=>x>=J[0]&&x<=J.at(-1)).sort((x,y)=>x-y),counts=knots.slice(0,-1).map((x,k)=>count(BigInt(x),BigInt(knots[k+1]),T[J.findLastIndex(v=>v<=x)]));return {...result,counts,total:counts.reduce((a,b)=>a+b,J[0])};}
-const cfg={"J":[20480,24576,32768,65536,131072,262144,524288,1048576,2097152,8388608,67108864,536870912,4398046511104],"T":[5258,3421,1081,1079,777,777,777,1552,800,88,60,60],"heads":[0,2,4,7,9],"fs":[20480,1048576,8388608]};const result=run(cfg,fullRows,mixedRows);
-if(result.total!==36657 || result.margin<=.26252399 ||result.inverse>=4.979874)throw Error('matching gate');
-console.log(JSON.stringify(result));
+const cfg={"J":[20480,24576,32768,65536,131072,262144,524288,1048576,2097152,8388608,67108864,536870912,4398046511104],"T":[5258,3421,1081,1079,777,777,777,1552,800,88,60,60],"heads":[0,2,4,7,9],"fs":[20480,1048576,8388608]};
+export function repricePositiveForms(factor){
+ const groups=cfg.heads.map((v,i)=>Array.from({length:(cfg.heads[i+1]??cfg.T.length)-v},(_,k)=>v+k));
+ const enlarge=rows=>rows.map(([j,b])=>[j,P(factor,b)]);
+ return compare(cfg.J,cfg.T,groups,cfg.fs,enlarge(fullRows),enlarge(mixedRows),(a,b)=>I(ordered(a,b)));
+}
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
+ const result=run(cfg,fullRows,mixedRows);
+ if(result.total!==36657 || result.margin<=.26252399 ||result.inverse>=4.979874)throw Error('matching gate');
+ console.log(JSON.stringify(result));
+}
