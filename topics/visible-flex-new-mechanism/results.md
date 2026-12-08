@@ -92,3 +92,5 @@
 - [第7真物步及两网同片负压力](results/R940-the-open-polar-ring-yields-a-seventh-accepted-shape-and-the-two-measured-weak-stresses-are-negative-on-common-open-patches.md) · [无内口迹限制的整球标量与全域误差界](results/R940-one-weighted-Green-test-on-the-whole-reflected-sphere-controls-its-uniform-rotational-metric-without-prescribing-the-two-interior-traces.md) · [正局部极小的开接触条件](results/R940-a-positive-local-Green-minimum-must-have-an-open-geometric-contact-plateau-inside-a-negative-pressure-patch.md)。
 
 - [六真步保留第32真腰球面及真实内球阻挡](notes/2026-12-08-six-more-true-waist-steps-retain-the-complete-thirty-second-sphere-and-its-ball-center-barrier.md)：48017902306，19新锥/65新H，2J.3751959756/.3839678400，13268/15329站；原内球门拒1/64，1/128过。旧Q Gram5.1982未改善，继续补中心二次余项，不冒全域共同g。
+
+- [真实C²盘有限材料映射与固定Q的精确径密LP](notes/2026-12-08-finite-interior-disk-metric-maps-and-an-exact-radial-minimax-step.md)：显式指数映射/完整镜轨道/全域有向正Jacobian/原硬领恒等，真六迹可在任意新点重算；复用有限材料点控定理。新实际运行尚待C²末场，局部峰收缩不冒全域完成。
