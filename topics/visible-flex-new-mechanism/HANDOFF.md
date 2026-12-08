@@ -28,7 +28,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 ## B global：同一厚体的真负肩、强极盘与自由整环
 
-[整肩接入的两网实价](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md) 47991940000/art16137731266：10.312340/10.033212。[强Enneper极盘](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md) aa1920d6保同一负肩/面板，硬半径.08、极κ±.24、C²整时reach>.939/初D<9.314。[真统一化开圆环及物理两侧变分](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)给有全约束余的无限维局部极小零缺陷；近极小序列的统一余量和精确C²达成待证。完整新强极双网47996328209只恢复原肩并求新全场。
+[强极盘、真负肩及面板](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md) 同一C²球的初D<9.314、全程reach>.939。[实际双网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 47996705304/art16140336039：10.3138232/10.0346678→10.2418425/10.0228045，整软环仍欠径规。[真实物形局部极小条件](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)须有几何余；近极小序列的紧性与精确C²达成待证。[两真端的通量界](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)已证明，原件恢复触7c522a3a。
 
 ## C exact：厚环面的完整物理改形
 

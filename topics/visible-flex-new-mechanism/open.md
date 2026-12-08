@@ -18,9 +18,9 @@
 
 共同g先须全空间时间ppm，再固定g/全部几何参数/材料钟/时段精化。原活动片定理只能用于同一实际闭体且补齐全部座/腰/管前提；恒像、离散时态、C¹,¹极限和有限法球均不能完成。
 
-## B global：完整硬肩与强极盘之间的自由共同度量
+## B global：从已保两真端的完整环带恢复共同度量
 
-[真实弱极载体的全肩注册与Green实价](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md) 已完成；[新强极物形](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)同一C²闭体有两真负肩、两真实径规极盘、全时reach>.939、初D<9.314、镜经线可同长与真活动面板。其未钉软环在全球统一化中含整纬带.24a<|W|<.46a；[物理驻点证明](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)只用真实双侧外形波。当前需进入全部软环度量并保近极小序列的连续几何余，冻结后精化。47996328209求新极体的全Green、八层真实支撑变化及另一个保持全硬迹的极环实步。
+[完整强极物及两网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 保真周期负肩、两精确Enneper盘和同一活动片；从已存物形做八层支撑分布变化，再单独改变极盘外过渡，两网正价均降到10.2418425/10.0228045。完整环带仍需同一径规。若全非局部几何约束均有严格余，[真实双侧局部形变](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)可检验无限维局部极小；尚无可达内点与C²紧性证明。[消去两端的全环算子](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)在已存整物上测真硬边界的非恒通量，不代替全内部密度。
 
 ## C exact：厚环面的完整物理改形
 
