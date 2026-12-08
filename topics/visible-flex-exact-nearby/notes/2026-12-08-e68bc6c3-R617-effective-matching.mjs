@@ -118,7 +118,7 @@ export function schur(j,k,T,hpower,edges=cuts,firstX=X){
  if(r[1]>=U[0]||m[0]<=0n) return [j,T,up(goo),up(r),lo(m),null];
  const norm=A(D(ir,d),D(P(A(1,D(P(v0,ir),S(d))),A(1,D(P(v1,ir),S(d)))),m));
  return [j,T,up(goo),up(r),lo(m),up(norm)];}
-export {cuts as originalEdges};
+export {cuts as originalEdges,firstR,repeat};
 export let enumerateDyadic;
 {const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
