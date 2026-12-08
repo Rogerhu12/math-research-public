@@ -2,6 +2,13 @@
 
 [截至2026-12-08 16:43的完整索引及递归历史](https://github.com/Rogerhu12/math-research-public/blob/09e677325c87c1e3c55ea0e6ba03c94452f078c7/topics/visible-flex-exact-nearby/results.md)逐字保留R595—R618全部条目、旧范围/勘误和更早索引；原Git blob faaf9c40398683bff75c876fdb7d4d06e891a929，32738 B。git show该commit:path即可恢复。此处只常规卷存索引，全部results正文、notes证明、科学输入与源原位保留；不重做已登记结论。
 
+## 最新已证：完整闭面C²与原控制线性响应
+
+[R620](results/R620-a-closed-c2-reconstruction-of-the-complete-five-reference-responses.md)47eb3753、[回执](notes/2026-12-08-e68bc6c3-R620-complete-five-polar-retraction-receipt.json)7cb8f121：实际五响应接两完整真polar帽、固定零高度L后成为闭C²标量，L H1<1.304335e−28、完整raw弱增费<6.130373e−29、闭面八jet改动<1.073e−6。run48132500124/art16199876999消费原三cut数组；保两gauge，L保negative-band phase。它没有宣布原全Gauss零或完整Newton解。
+[四弧真相位/原控制](notes/2026-12-08-e68bc6c3-R618-resolved-real-phase-and-locked-response.md)b27d68c7：两真实脚共同误差根332.539364，完整Schur绝对值>.0047141229，R618逆<1.228e10，phase-only<231.464。完整实际原Gauss/gauges/零phase响应|δξ|<2.635e−8、材料+ηκ<5.233e−8、joint<5.859e−8，|ξ*|+|δξ|<1.964e−7；外材料角、有限光学匹配和强非线性仍开。[两公共角原源窗](notes/2026-12-08-e68bc6c3-R607-shared-angular-force-windows.md)325c8173与[真实共同权/极mean](notes/2026-12-08-e68bc6c3-R618-common-weights-and-polar-source.md)4b7f0563为该估计的独立输入；全部辅助/补空间及两cut费用保留。
+[全负带H4恢复](notes/2026-12-08-e68bc6c3-R607-strong-homogeneous-negative-wave.md)e44b0919与[两完整正翼/真polar强恢复](notes/2026-12-08-e68bc6c3-R607-whole-positive-strong-recovery.md)7591e7fd闭同场全部内部模与两pole的强拓扑；正翼巨大常数8e172不作为有效Newton半径。[双真脚Jost/三ordinary带](notes/2026-12-08-e68bc6c3-R617-jost-and-three-ordinary-bands.md)4cf79221给新P逆<14.114235、实际待验finite≤115504；与R619是不同掩模。
+[双开握固定角宽度接口](notes/2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md)e69a5534保真实两Cauchy、同宽源和同时Schauder固定点；完整regular-cap小源连续求解器与定量几何管是明确未闭前提。
+
 ## 当前同场主锚
 
 主输入为[R607](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)：显式全355窄C²修正、两原full polar caps/C²匹配和真实α1693；其原raw残差小但非零。[R608](results/R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md)给同点355×全部径向H1/16ηκ/两帽/两gauges逆<4094536292；[R618](results/R618-the-complete-original-control-meridional-phase-system-at-the-explicit-rotation-lock.md) a3fe0e87再闭原d₁、ξ/真实phase：Schur∈(−.009818896,−.00266650449)、完整增广逆<5.034e10。原完整8列Z、两mean补偿与η校准均已付，外j≥355与非线性不在该结论内。
@@ -20,7 +27,7 @@ R609真实labels由[四头共轭与正图](notes/2026-12-08-e68bc6c3-R607-four-h
 
 [真正外材料phase行](notes/2026-12-08-e68bc6c3-R618-the-phase-row-on-the-exterior-material-orders.md)71a884f2使用原2952全time真实脚和全径H1，P≥J行≤13015 exp(−.000135J)，J131072/262144分别<.0001952859/4.070526e−12。run48113107622/art16192485734；这是实际材料行，不是光学投影，也不包含自由有限参数列。
 
-完整五增量run48111509277/art16195950802及旧八列48090913784/art16187221540全部回代已成。[完整五响应annular C²](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2d036239、[receipt](notes/2026-12-08-e68bc6c3-R607-five-response-c2-receipt.json)204de353消费六原包，run48122331925/art16196825330：全355角、4119元、五Bernstein、两端不交窄袖；保全部nodal heights及两cut，H1<1.028130e−19，袖H1<9.130652e−25，reference弱改动<8.386143e−25，物理.005带Hss<9.999007e−7。真帽slope/acceleration和当前真系数仍另付。
+完整五增量run48111509277/art16195950802及旧八列48090913784/art16187221540全部回代已成。[完整五响应annular C²](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2d036239、[receipt](notes/2026-12-08-e68bc6c3-R607-five-response-c2-receipt.json)204de353消费六原包，run48122331925/art16196825330：全355角、4119元、五Bernstein、两端不交窄袖；保全部nodal heights及两cut，H1<1.028130e−19，袖H1<9.130652e−25，reference弱改动<8.386143e−25，物理.005带Hss<9.999007e−7。真帽slope/acceleration现由R620闭合；当前真系数逆仍另付。
 [混合与原force源](notes/2026-12-08-e68bc6c3-R618-mixed-cartan-and-refined-force-response.md)409667fc：完整N(t−s)−N(t)+DN_b s及.5s²的common weighted<3.372955e−16；原f_b全部low/middle/high新价<2.164361e−13。完整五Γ run48123630484/art16195343675给common weighted<5.124993e−16；全部模型、两polar、全cubic保留，非逐模对角替代。
 [完整连续κ转换](notes/2026-12-08-e68bc6c3-R607-frozen-column-source-comparison.md)06866c5f：原权W由printed K正确重建，真/reference保留扇区及两连续Z差合计单位<2e−5；仅以此替换旧20barκ，known_change<1.983e−19。Z额外bank、eta、两gauge、polar与完整aux移除均不删。
 
