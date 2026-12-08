@@ -223,3 +223,7 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第十九补篇：原双角在超奇异循环商上的读数
 
 [完整证明](results/R57-nineteenth-supplement-original-two-angle-readings-on-supersingular-cyclic-quotients.md)。完整旧 Robert 除子逐个推过真实 $s,\ell$ 循环线商，centered 角权的零边缘给 char0 原 $V_j(O)=\sum J_sJ_\ell G_j$。惰性研究 p 时，保留残数公式的 $1+p$、R102 真源原函数与 $c_d=-d^{(p+1)/2}C_n$，以及 trace 除 $s\ell$ 的目标微分归一，得 $V_j(O)=(c_ds\ell\sum J_sJ_\ell B_j)^p$。各目标旧标、Weil pairing 组件和两行不同有限权不变。规范源原函数与单 cyclic norm 直接归先；未加权零迹不供所需 weighted sum 非零。
+
+### R57 第二十补篇：原 signed genus 有限深非零与通常 Selmer 余秩
+
+[完整证明](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md)。对普通 p、真实严格正辅助支持 S、原 dyadic/完整旧标及 actual E1-Hecke 函数 $\phi\bmod p^a$，原属周期 $\lambda_S\ne0$ 蕴含两 usual rational Selmer corank 分别不超过 $|S_+|,|S_-|$。图梯度/monodromy、全深 CH 矩阵单位、唯一 unramified lift、实际 polar 商、原 conductor-one CM 类的 singular 读数、usual finite-flat 及 primitive Selmer 核与 Chebotarev 全部入证。因两秩各2，至少两正两负；2+2同时给两完整primary有限，支持≤6时至少一条有限。两strict supports的实际周期必在同余深为零；无任意S/depth水平提升或原非消失声明。

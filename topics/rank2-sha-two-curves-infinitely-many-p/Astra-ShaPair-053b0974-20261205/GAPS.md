@@ -1,5 +1,15 @@
 # 两条固定曲线的通常群：未决命题与已证接口
 
+## Actual signed genus periods and the minimum support
+
+The [twentieth supplement](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md) proves a finite-depth bound for an actual $E_1$-Hecke function at the prescribed old dyadic test and conductor-one genus character on discriminant $2\prod_{s\in S}s$. Here $p$ splits in $\mathbf Q(i)$, the strict positive primes $s$ split there, are inert in $K_0$, have Frobenius roots $1,s$ modulo $p^a$, and satisfy $s\ne\pm1\bmod p$. Nonzero original $\lambda_S$ at that precision gives
+$$
+r_{137}\le |S_+|,\qquad r_{219}\le |S_-|,
+$$
+for the two usual rational Selmer coranks. Both are at least two by the known rational ranks. Thus every such nonzero period requires at least two primes of each sign; $(2,2)$ gives finiteness of both original whole primaries, and support at most six gives at least one by usual parity. In particular every actual original period at two strict supports vanishes at the indicated congruence depth.
+
+The new input still needed is an actual finite-depth nonzero period on these marked eigensystems for infinitely many study primes. Existence of an eigensystem, nonzero complex periods, and Martin's positive full spectral average do not supply it. The finite-ring Cayley–Hamilton quotient, primitive Selmer kernel, component valuation and usual conditions have been proved here; no uniform level-raising or nonvanishing hypothesis was silently added.
+
 ## Exact original readings on supersingular quotients
 
 The [nineteenth supplement](results/R57-nineteenth-supplement-original-two-angle-readings-on-supersingular-cyclic-quotients.md) identifies the actual original $V_j(O)$, with both complete old weights and actual two line angles, as a finite sum over the marked supersingular quotients $E/(L+L')$. Its inert first-digit formula is the $p$-th power of $c_{137}s\ell\sum J_sJ_\ell B_j$. The source primitive is the existing R102 primitive, and the single-cyclic norm is the existing 421b40 R29 comparison. The new double marked evaluation supplies the precise scalar to study. Neither nonzero summands nor zero unweighted traces establish nonvanishing of this sum.
