@@ -1,26 +1,28 @@
 # 当前未解命题：同一可见精确闭等距族
 
-进行中；Astra-exact-e68bc6c3-20261206。实际输入见[HANDOFF](HANDOFF.md)，全题接口见[GAPS](GAPS.md)。[12:05完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/b17bbcd7bb71fc997c6c870bf7fd68d6d622aac2/topics/visible-flex-exact-nearby/open.md)保留旧范围、失败和路线，不重做已登记结论。
+进行中；Astra-exact-e68bc6c3-20261206。实际输入见[HANDOFF](HANDOFF.md)，全题接口见[GAPS](GAPS.md)。[12:50完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/ac4555cbfc8400ca9f9fb37bb7c7605af048862c/topics/visible-flex-exact-nearby/open.md)保留旧范围、失败和路线，不重做已登记结论。
 
 ## 1. 同一实际点的全角、phase与连续径逆
 
 主输入已转为[R607](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)：显式五quintic减窄355修正加两正翼L、同ηκ/gauges；两真full polar caps精确C²匹配，真ρ=α1693、|ξ|<1.699863e−7，全角raw<1.220e−15。这三项已成，不再open。
 [R608](results/R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md) ec317fa5关闭本点0..354×任意径H1、16ηκ、两完整帽/mean及两gauges的全逆，σ≥2442279/10^16、逆<4094536292。真实异质盒、两有号近零方向、窄Hss和全Neumann径核均齐付；不是离散径矩阵逆。
 
-仍须接全部j≥355、全部径互补与ξ/真实phase行，得到同一完整试/测试空间上的全逆。旧R596/R606完整355逆和原R594高图不直接换点。global在原R596已闭物质355根邻全口、两完整帽/整负肩、非交换半权标准化、任意体源/两cut的正翼Green桥、完整负带对端Λ口及canonical cap双向离带。先完整Λ后只投影整个BVP的真实高压缩正闭；中间全部有限通道、两独立port反馈及原mean不得省略。
+仍须接全部j≥355、全部径互补与ξ/真实phase行，得到同一完整试/测试空间上的全逆。旧R596/R606完整355逆和原R594高图不直接换点。global在原R596已闭物质355根邻全口、两完整帽/整负肩、非交换半权标准化、任意体源/两cut的正翼Green桥、完整负带对端Λ口及canonical cap双向离带。R610 5157fde8已将同R596完整355/ηκ/gauges与j≥245760的full arithmetic-mask高光学试/测试接合，product逆<2129770000、高Schur<2.138933。中间全部有限通道和新增phase仍保；这个混合乘积空间不能当全物质H1逆，也不直接换到R607。
 原36657光学有限通道/709 signed bank与所有真实panel仍保。真实首反射>.87722、二次Re>.31748已排除只截第一次返回的简化。causal Volterra inverse不是边值逆，边界有限Gram不是全径逆。
 
 ## 2. 本源的实际强响应和原非线性零
 
-同一R607的两完整355波原raw归一配对已由45eaf844闭至<2.596036e−18/2.607755e−18，保有号五Q、两cap、ηκ、确定s_N/旧7弱行及真实非线性余，未引入原R596未知y。matching正把它与R608真实signed保留/互补分解接合，回添可精确返回的窄/端lift；不能直接将弱源小当强修正小。
+同一R607的两完整355波原raw归一配对已由45eaf844闭至<2.596036e−18/2.607755e−18，保有号五Q、两cap、ηκ、确定s_N/旧7弱行及真实非线性余，未引入原R596未知y。e8be3ef1已将它与R608的真实保留/互补分解接合：同点全355源H1⊕R²响应<2.528155e−7，componentwise法<1.543589e−7，真两帽L通过Jac回添只付<2.117e−12。仍不能将H1界直接当强8jet小修正。
 全±binary64(2.171e−7)显式两帽族raw<1.340e−15；|ξ|≤1.715474e−7用1.220e−15。全残差仍非零。须付完整全角源响应的带权能量、全volume/帽强恢复和uniform tame迭代。75da90e8恢复全8jet损3δ；累计带损和每个新点的全逆条件都要闭。
 R595/R597/R599–601的完整bulk/两帽Taylor与Cauchy回落已成，其适用输入不能省。R598只在full-Cauchy、闭C²/曲率管且原全raw零时消κ，不能由小残差消κ。
 
-## 3. 本场真解析labels与复位后的完整域
+## 3. 同场phase完整Schur、实际新高域及uniform迭代
 
-5ec12e10在原ξ*处的显式族已付真实−y−s、η、两移动根和两affine labels，北Z=.00155上的实际return误<2.65e−10。domain含base .0024/current .0018/commonSouth .0016，整个负带和四根片保留。原复杂梯度审查c7045de2已撤回“仅实角”的临时判断，旧复A/D链有效。
-R607实际全族的严格有序reset是|δξ|<117.123ε，前提初始Hθ/Q≥2.81223且两参数面留余；裸fixed-h 103ε不可套全族。6442c44d真实tξ、有限quintic cB强径界与短δξ两端complex density已成。root继续付reset中整负带真实body、包括γ″有号clock和度量变化，先证其实际复残，再使用已经离线算出的精确Fourier头+uniform KAM尾。现4e−9→h带>.0002944667只是条件价，未把前提默认为已达。
-新labels必须与R607真实系数一起用于高图；不能因同α就沿用旧R596 .00384893带及其全常数。85e5026d mean模rawGauss恒等式保实际测试延拓、κ、Newton缺陷/残差项；非零角共轭和phase均须真实求解。
+[R609](results/R609-analytic-characteristic-labels-at-the-explicit-physical-rotation-lock.md) b931ce90已闭同R607/R608的实际解析labels：真family reset |δξ|<3.1037595e−8，完整负带/两移动根/端label/度量奇异积分后复误<2.85e−9；exact Fourier头和统一尾得到h带>.000498931358、复|h′−1|<.005901197，两端inverse共同label带.000487、真实inverse curvature |ψ′|<1.682。这不是条件KAM。旧R596 .00384893域不能搬用。
+完整Jac的新增α/ξ Schur仍open。matching已发真正355 P6有号弱phase行和同一次正/转置解；真实scalar hθ与metric移动根项在exact-label均值中逐端消掉，内部g″/n及北polar homothety保。H0是设计中心，旧h592和新affine/transport/h609的全余单付。已知bare cycles>.0031320/整显式族>.002752不足以代连续校正与phase的真实配对。
+global接同场高域：R607真实F的全时间/两根奇权积分已正式6df689c1/7d4f0c03；同场b核已过，正式结论及两根q/V/四导由amp继续。R611真实cut射击/turn小矩阵为待保存结构接口；单357秩公式不能自动覆盖原全方程。
+覆盖主线改用原物质P=0..354/Q：逐时正质量PaP消去低共法，构造真Q内Green、正翼受限elliptic和物理试/测试。若用全南初值corrector，它会把低u整个消掉，故不能用单trace saddle规避重合和全体源。真Q传播与terminal差、有限补、所有径源和两帽仍须实价。
+取得同场全逆后，真实源强恢复、沿迭代uniform逆与累计带损都必须闭。85e5026d mean模rawGauss恒等式保实际测试、κ、缺陷；R598仍仅full raw零才消κ。
 
 ## 4. 真开握存续、固定g全时族与全部几何目标
 
