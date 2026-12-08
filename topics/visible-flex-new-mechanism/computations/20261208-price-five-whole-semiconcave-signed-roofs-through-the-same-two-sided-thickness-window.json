@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_measure_the_registered_hemi_sphere_across_convex_flat_and_strictly_saddle_caps_with_a_common_reach_budget.py",
-  "source_git_blob": "699ae377e627dd31367f4c63eb6c1b95b9a18ab7",
+  "source_git_blob": "a9ac283193432fca576369af59ace3ca8bf0f811",
   "dependency_blobs": {
     "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
@@ -15,6 +15,11 @@
       "artifact_id": 16124567708,
       "bytes": 29885651,
       "sha256": "c75d3f69db99964f8f4d291cb85b8134fb75f7da6d827103fbc14805311893f0"
+    },
+    {
+      "artifact_id": 16128022990,
+      "bytes": 9543086,
+      "sha256": "9f3c0845c5089a2a6c2d5adb219ab652f2d67c858cb5b815d2fefb9edc19fcc0"
     }
   ],
   "parent_member": "complete-thick-negative-strip-and-both-Cartesian-disks.npz",
@@ -44,5 +49,5 @@
     0.25,
     0.55
   ],
-  "execution_note": "Restore-stage recovery of run 47972066914; its physical construction and Green solves never started. Host exports the selected configuration between steps."
+  "execution_note": "The b=-5 world field is recovered verbatim. The unfinished coarse coarea field had not been saved. Preserve each new solve before summing, and assign empty levels precisely zero length and zero flux."
 }
