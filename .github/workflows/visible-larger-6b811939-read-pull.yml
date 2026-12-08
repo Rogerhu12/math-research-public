@@ -1,0 +1,40 @@
+name: Read current larger-amplitude rules after an actual partial pull
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-larger-6b811939-read-pull.yml'
+      - 'topics/visible-flex-larger-amplitude/HANDOFF.md'
+permissions:
+  contents: read
+concurrency:
+  group: larger-6b811939-read-pull
+  cancel-in-progress: false
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Partial clone, actual pull and immediate three-rule difference
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=6bf3a135e2f78d4fcbe1044b2b78286696732c73
+          git clone --filter=blob:none --sparse --depth=1 https://github.com/Rogerhu12/math-research-public.git native-read
+          cd native-read
+          git sparse-checkout set topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          git fetch --filter=blob:none --depth=1 origin "$base"
+          code=0
+          git pull --rebase origin main || code=$?
+          git diff "$base" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$code"
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          exit "$code"
