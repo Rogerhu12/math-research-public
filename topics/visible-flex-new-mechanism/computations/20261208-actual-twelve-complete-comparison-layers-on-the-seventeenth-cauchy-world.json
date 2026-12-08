@@ -1,0 +1,669 @@
+{
+  "run": 48180328626,
+  "job": 147881250528,
+  "receipt": {
+    "run": "48180328626",
+    "trigger": "970776ec4aca97fbb61d66b02011eed35c3180df",
+    "attempt": "1",
+    "source_blob": "db11ed59abe8f48df77fc8bc5617891785953447",
+    "config_sha256": "912263105e6839361fc7483fba923c4dd89ddf5da7dc15c457aeafb834f8779d",
+    "original_configuration_sha256": "65e9f890c62964f539bb78e622ba7947fb81c31807decac197414ce3e6579cb0",
+    "status": "completed",
+    "outer_wall_ns_including_import": 222018720364
+  },
+  "artifact": {
+    "id": 16225284486,
+    "name": "actual-fixed-core-comparison-48180328626-1",
+    "size_in_bytes": 1646793,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16225284486",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16225284486/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:56:09Z",
+    "expires_at": "2027-01-07T22:56:08Z",
+    "updated_at": "2026-12-08T22:56:09Z",
+    "digest": "sha256:6a9a09edcc877c7f27acd92001905f326c8fcb8b05354921bf34ab9da99ffb23",
+    "workflow_run": {
+      "id": 48180328626,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "970776ec4aca97fbb61d66b02011eed35c3180df"
+    }
+  },
+  "initial": {
+    "complete_relative_Gram_error": 0.25568537909964584,
+    "complete_relative_log_error": 0.2721342787518902,
+    "relative_eigenvalue_min": 0.7617519671186432,
+    "relative_eigenvalue_max": 1.2556853790996458,
+    "finite_map_minimum_singular_value": 0.8556098683385276,
+    "physical_geometry": {
+      "maximum_focal_ratio": 1.3470927492348896,
+      "minimum_support": 0.09278865595232451,
+      "maximum_centered_point_diameter": 9.496021151385856,
+      "minimum_gram_eigenvalue": 6.030012710510307
+    },
+    "whole_points": 385639,
+    "new_full_material_variables": 2082,
+    "complete_target_gradient_audit": 4.234404351256726e-7,
+    "construction_and_comparison_charts_are_separate": true
+  },
+  "result": {
+    "initial": {
+      "complete_relative_Gram_error": 0.25568537909964584,
+      "complete_relative_log_error": 0.2721342787518902,
+      "relative_eigenvalue_min": 0.7617519671186432,
+      "relative_eigenvalue_max": 1.2556853790996458,
+      "finite_map_minimum_singular_value": 0.8556098683385276
+    },
+    "final": {
+      "complete_relative_Gram_error": 0.23082210592454433,
+      "complete_relative_log_error": 0.26243186014433545,
+      "relative_eigenvalue_min": 0.7691787743136091,
+      "relative_eigenvalue_max": 1.2308221059245443,
+      "finite_map_minimum_singular_value": 0.8556099983171607
+    },
+    "new_accepted_material_layers": 12,
+    "total_extra_material_layers": 12,
+    "actual_fixed_world_sha256": "258abab5e8d70be0ac148aee60d1ac55e2be133e5b0d8defb92d7f51ca5c0d7d",
+    "all_original_world_coefficients_unchanged": true,
+    "actual_original_construction_chart_and_metric_unchanged": true,
+    "complete_hard_core_six_traces_bitwise_unchanged": true,
+    "positive_full_target_certificate": {
+      "control_matrices": 48,
+      "all_actual_dyadic_leading_minors_positive": true,
+      "uniform_eigenvalue_lower_numerator": "812668319631402028473519153973711",
+      "uniform_eigenvalue_lower_denominator": "1643632903650583110432191095504896",
+      "uniform_eigenvalue_lower_decimal": 0.4944341998912463,
+      "scalar_pole_control": true,
+      "last_five_controls_exact_identity": true
+    },
+    "independent_points": 440052,
+    "independent": {
+      "complete_relative_Gram_error": 0.2311878010962276,
+      "complete_relative_log_error": 0.26246257131094947,
+      "relative_eigenvalue_min": 0.7691551522988469,
+      "relative_eigenvalue_max": 1.2311878010962276,
+      "finite_map_minimum_singular_value": 0.8558483029015113
+    },
+    "independent_physical_geometry": {
+      "maximum_focal_ratio": 1.3421287201401466,
+      "minimum_support": 0.09278994511894831,
+      "maximum_centered_point_diameter": 9.49601482901484,
+      "minimum_gram_eigenvalue": 6.028507260261375
+    },
+    "new_comparison_bundle_sha256": "f6fd3a8231427d59cccd1892d068b66adf4c59434559f232c0e5393039891d95",
+    "continuous_Gram_or_geometry_certificate_claimed": false,
+    "completion_claimed": false,
+    "wall_seconds": 221.29333056900003
+  },
+  "actual_complete_material_steps": [
+    {
+      "iteration": 0,
+      "parent_error": 0.25568537909964584,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 4441,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.6985559822806778e-12,
+        "proposal_seconds": 2.7414896600000134,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.24954008626570912,
+        "solver_iterations": 31
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.49999996648523487,
+          "complete_relative_Gram_error": 0.24956203814477385,
+          "complete_relative_log_error": 0.2721342786367885,
+          "relative_eigenvalue_min": 0.7617519672063222,
+          "relative_eigenvalue_max": 1.2495620381447738,
+          "finite_map_minimum_singular_value": 0.8556098688494934
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.24956203814477385,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "604462869290449709503809",
+        "exact_Lipschitz_upper_denominator": "1208925819614629174706176",
+        "Lipschitz_upper": 0.4999999664852349,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999999907184,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 0
+    },
+    {
+      "iteration": 1,
+      "parent_error": 0.24956203814477385,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 4441,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.884416789819411e-12,
+        "proposal_seconds": 2.8615467640000247,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.2475507940533325,
+        "solver_iterations": 33
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.49999998163949827,
+          "complete_relative_Gram_error": 0.24790006014053523,
+          "complete_relative_log_error": 0.27213427594721135,
+          "relative_eigenvalue_min": 0.7617519692551129,
+          "relative_eigenvalue_max": 1.2479000601405352,
+          "finite_map_minimum_singular_value": 0.8556098813601439
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.24790006014053523,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "72057591391900779",
+        "exact_Lipschitz_upper_denominator": "144115188075855872",
+        "Lipschitz_upper": 0.4999999816394983,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999993857065,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 23
+    },
+    {
+      "iteration": 2,
+      "parent_error": 0.24790006014053523,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 4464,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.8274372358233204e-12,
+        "proposal_seconds": 2.863500345000034,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.24564312027578708,
+        "solver_iterations": 33
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.5066213967853854,
+          "complete_relative_Gram_error": 0.2459622828140462,
+          "complete_relative_log_error": 0.27213427465012735,
+          "relative_eigenvalue_min": 0.7617519702431692,
+          "relative_eigenvalue_max": 1.2459622828140462,
+          "finite_map_minimum_singular_value": 0.8556098871217516
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.2459622828140462,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "2336378812191315853",
+        "exact_Lipschitz_upper_denominator": "4611686018427387904",
+        "Lipschitz_upper": 0.5066213967853855,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999996399635,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 11
+    },
+    {
+      "iteration": 3,
+      "parent_error": 0.2459622828140462,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 4475,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.0385382021748805e-12,
+        "proposal_seconds": 3.078204550999999,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.24374406883472635,
+        "solver_iterations": 36
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.5078474535046259,
+          "complete_relative_Gram_error": 0.2437466480512267,
+          "complete_relative_log_error": 0.2721342736382403,
+          "relative_eigenvalue_min": 0.7617519710139762,
+          "relative_eigenvalue_max": 1.2437466480512267,
+          "finite_map_minimum_singular_value": 0.8556098913866979
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.2437466480512267,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "585508250205309005",
+        "exact_Lipschitz_upper_denominator": "1152921504606846976",
+        "Lipschitz_upper": 0.507847453504626,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999996613117,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 61
+    },
+    {
+      "iteration": 4,
+      "parent_error": 0.24012635463758858,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5163,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.7187599610159372e-12,
+        "proposal_seconds": 3.656926085000009,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23867505094308927,
+        "solver_iterations": 34
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.6599999997273669,
+          "complete_relative_Gram_error": 0.23867629046113992,
+          "complete_relative_log_error": 0.27269452513569653,
+          "relative_eigenvalue_min": 0.7613253178592196,
+          "relative_eigenvalue_max": 1.23867629046114,
+          "finite_map_minimum_singular_value": 0.8556098956300712
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23867629046113992,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "190232048181548601",
+        "exact_Lipschitz_upper_denominator": "288230376151711744",
+        "Lipschitz_upper": 0.659999999727367,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999999686858,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 49
+    },
+    {
+      "iteration": 5,
+      "parent_error": 0.23867629046113992,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5212,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.4286409946376424e-12,
+        "proposal_seconds": 4.032332421000035,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23722645355690833,
+        "solver_iterations": 38
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.659999998610036,
+          "complete_relative_Gram_error": 0.2372276456973721,
+          "complete_relative_log_error": 0.2707933289033193,
+          "relative_eigenvalue_min": 0.7627741234806434,
+          "relative_eigenvalue_max": 1.237227645697372,
+          "finite_map_minimum_singular_value": 0.8556099176103676
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.2372276456973721,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "190232047859499889",
+        "exact_Lipschitz_upper_denominator": "288230376151711744",
+        "Lipschitz_upper": 0.6599999986100361,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999998459035,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 30
+    },
+    {
+      "iteration": 6,
+      "parent_error": 0.2372276456973721,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5242,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.2826501973327584e-12,
+        "proposal_seconds": 3.9859886419999953,
+        "raw_cone_violation": 1.1003420397059926e-12,
+        "linearized_complete_Gram_epigraph": 0.23587999832493953,
+        "solver_iterations": 37
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.6599999674653029,
+          "complete_relative_Gram_error": 0.23605025911703237,
+          "complete_relative_log_error": 0.2692532761640883,
+          "relative_eigenvalue_min": 0.7639497408829676,
+          "relative_eigenvalue_max": 1.2358810438627748,
+          "finite_map_minimum_singular_value": 0.855609930726208
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23605025911703237,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "95116019441320881",
+        "exact_Lipschitz_upper_denominator": "144115188075855872",
+        "Lipschitz_upper": 0.659999967465303,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999998746855,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 47
+    },
+    {
+      "iteration": 7,
+      "parent_error": 0.23605025911703237,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5289,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.0868708372695846e-12,
+        "proposal_seconds": 4.041178156000001,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.2346397005922462,
+        "solver_iterations": 38
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.659999992252204,
+          "complete_relative_Gram_error": 0.23464078290213086,
+          "complete_relative_log_error": 0.2674067812638732,
+          "relative_eigenvalue_min": 0.765361673345404,
+          "relative_eigenvalue_max": 1.2346407829021309,
+          "finite_map_minimum_singular_value": 0.8556099353169871
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23464078290213086,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "190232046026979595",
+        "exact_Lipschitz_upper_denominator": "288230376151711744",
+        "Lipschitz_upper": 0.6599999922522041,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.00999999999950219,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 24
+    },
+    {
+      "iteration": 8,
+      "parent_error": 0.23464078290213086,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5313,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.8043222894514183e-12,
+        "proposal_seconds": 4.207055921999995,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23340123115700434,
+        "solver_iterations": 39
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.6599999863849774,
+          "complete_relative_Gram_error": 0.23354262890436916,
+          "complete_relative_log_error": 0.2659609373382904,
+          "relative_eigenvalue_min": 0.7664690672381368,
+          "relative_eigenvalue_max": 1.2335426289043692,
+          "finite_map_minimum_singular_value": 0.8556099433086976
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23354262890436916,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "190232044335866653",
+        "exact_Lipschitz_upper_denominator": "288230376151711744",
+        "Lipschitz_upper": 0.6599999863849775,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.00999999999914407,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 137
+    },
+    {
+      "iteration": 9,
+      "parent_error": 0.23354262890436916,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5450,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.261799065097006e-12,
+        "proposal_seconds": 4.354537440000001,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23220800309719905,
+        "solver_iterations": 40
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.6599999602819145,
+          "complete_relative_Gram_error": 0.23254771260176288,
+          "complete_relative_log_error": 0.26467896770955524,
+          "relative_eigenvalue_min": 0.7674522873982371,
+          "relative_eigenvalue_max": 1.2322089484685286,
+          "finite_map_minimum_singular_value": 0.8556099581344966
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23254771260176288,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "95116018406085513",
+        "exact_Lipschitz_upper_denominator": "144115188075855872",
+        "Lipschitz_upper": 0.6599999602819147,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999996212292,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 48
+    },
+    {
+      "iteration": 10,
+      "parent_error": 0.23254771260176288,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5498,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 1.945784150665132e-12,
+        "proposal_seconds": 4.009405192999964,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23168416229095556,
+        "solver_iterations": 36
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.5000000662929043,
+          "complete_relative_Gram_error": 0.23168428967110533,
+          "complete_relative_log_error": 0.2635536965428847,
+          "relative_eigenvalue_min": 0.7683163653988945,
+          "relative_eigenvalue_max": 1.2316842896711053,
+          "finite_map_minimum_singular_value": 0.8556099743462061
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23168428967110533,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "37778936871907386100699",
+        "exact_Lipschitz_upper_denominator": "75557863725914323419136",
+        "Lipschitz_upper": 0.5000000662929044,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999994419813,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 18
+    },
+    {
+      "iteration": 11,
+      "parent_error": 0.23168428967110533,
+      "proposal": {
+        "status": "Solved",
+        "working_material_points": 5516,
+        "material_variables": 2082,
+        "actual_full_tensor_column_audit": 2.269611880162045e-12,
+        "proposal_seconds": 4.087827217999973,
+        "raw_cone_violation": 0,
+        "linearized_complete_Gram_epigraph": 0.23082177672776039,
+        "solver_iterations": 36
+      },
+      "actual_trials": [
+        {
+          "step": 1,
+          "global_inverse_bound": 0.5000000955314681,
+          "complete_relative_Gram_error": 0.23082210592454433,
+          "complete_relative_log_error": 0.26243186014433545,
+          "relative_eigenvalue_min": 0.7691787743136091,
+          "relative_eigenvalue_max": 1.2308221059245443,
+          "finite_map_minimum_singular_value": 0.8556099983171607
+        }
+      ],
+      "accepted": true,
+      "accepted_step": 1,
+      "accepted_error": 0.23082210592454433,
+      "global_new_layer_certificate": {
+        "exact_Lipschitz_upper_numerator": "37778939081110805414889",
+        "exact_Lipschitz_upper_denominator": "75557863725914323419136",
+        "Lipschitz_upper": 0.5000000955314682,
+        "whole_C2_diffeomorphism": true,
+        "literal_identity_for_q_squared_at_least": 0.97,
+        "actual_coefficient_l1_upper": 0.009999999991462862,
+        "cutoff_gradient_norm_strictly_below_two": true
+      },
+      "new_actual_bad_feet": 34
+    }
+  ],
+  "actual_full_radial_refreshes": [
+    {
+      "after_new_material_layers": 4,
+      "actual_parameter_change": 0.00712683180754062,
+      "initial": {
+        "maximum_error": 0.2437466480512267,
+        "minimum_relative_eigenvalue": 0.7617519710139758,
+        "maximum_relative_eigenvalue": 1.2437466480512267,
+        "maximum_log_error": 0.27213427363824066
+      },
+      "final": {
+        "maximum_error": 0.24012635463758858,
+        "minimum_relative_eigenvalue": 0.7598736453624114,
+        "maximum_relative_eigenvalue": 1.2401263303698786,
+        "maximum_log_error": 0.2746031156259283
+      },
+      "accepted_actual_metric_steps": 2,
+      "whole_points": 385639,
+      "working_points": 4165,
+      "curvature_radial_points": 4173,
+      "numerical_curvature_min": -1.004689682535699,
+      "numerical_curvature_max": 1.0906038939997922,
+      "complete_positive_control_certificate": {
+        "control_matrices": 48,
+        "all_actual_dyadic_leading_minors_positive": true,
+        "uniform_eigenvalue_lower_numerator": "812668319631402028473519153973711",
+        "uniform_eigenvalue_lower_denominator": "1643632903650583110432191095504896",
+        "uniform_eigenvalue_lower_decimal": 0.4944341998912463,
+        "scalar_pole_control": true,
+        "last_five_controls_exact_identity": true
+      },
+      "continuous_curvature_certificate": false,
+      "continuous_Gram_certificate": false,
+      "fixed_physical_construction_Q_and_g": true,
+      "wall_seconds": 30.74079486200003
+    },
+    {
+      "after_new_material_layers": 8,
+      "actual_parameter_change": 0,
+      "initial": {
+        "maximum_error": 0.2346407829021302,
+        "minimum_relative_eigenvalue": 0.765361673345404,
+        "maximum_relative_eigenvalue": 1.2346407829021302,
+        "maximum_log_error": 0.2674067812638732
+      },
+      "final": {
+        "maximum_error": 0.2346407829021302,
+        "minimum_relative_eigenvalue": 0.765361673345404,
+        "maximum_relative_eigenvalue": 1.2346407829021302,
+        "maximum_log_error": 0.2674067812638732
+      },
+      "accepted_actual_metric_steps": 0,
+      "whole_points": 385639,
+      "working_points": 3426,
+      "curvature_radial_points": 4173,
+      "numerical_curvature_min": -1.004689682535699,
+      "numerical_curvature_max": 1.0906038939997922,
+      "complete_positive_control_certificate": {
+        "control_matrices": 48,
+        "all_actual_dyadic_leading_minors_positive": true,
+        "uniform_eigenvalue_lower_numerator": "812668319631402028473519153973711",
+        "uniform_eigenvalue_lower_denominator": "1643632903650583110432191095504896",
+        "uniform_eigenvalue_lower_decimal": 0.4944341998912463,
+        "scalar_pole_control": true,
+        "last_five_controls_exact_identity": true
+      },
+      "continuous_curvature_certificate": false,
+      "continuous_Gram_certificate": false,
+      "fixed_physical_construction_Q_and_g": true,
+      "wall_seconds": 13.55094234400002
+    },
+    {
+      "after_new_material_layers": 12,
+      "actual_parameter_change": 0,
+      "initial": {
+        "maximum_error": 0.23082210592454455,
+        "minimum_relative_eigenvalue": 0.7691787743136087,
+        "maximum_relative_eigenvalue": 1.2308221059245446,
+        "maximum_log_error": 0.262431860144336
+      },
+      "final": {
+        "maximum_error": 0.23082210592454455,
+        "minimum_relative_eigenvalue": 0.7691787743136087,
+        "maximum_relative_eigenvalue": 1.2308221059245446,
+        "maximum_log_error": 0.262431860144336
+      },
+      "accepted_actual_metric_steps": 0,
+      "whole_points": 385639,
+      "working_points": 3426,
+      "curvature_radial_points": 4173,
+      "numerical_curvature_min": -1.004689682535699,
+      "numerical_curvature_max": 1.0906038939997922,
+      "complete_positive_control_certificate": {
+        "control_matrices": 48,
+        "all_actual_dyadic_leading_minors_positive": true,
+        "uniform_eigenvalue_lower_numerator": "812668319631402028473519153973711",
+        "uniform_eigenvalue_lower_denominator": "1643632903650583110432191095504896",
+        "uniform_eigenvalue_lower_decimal": 0.4944341998912463,
+        "scalar_pole_control": true,
+        "last_five_controls_exact_identity": true
+      },
+      "continuous_curvature_certificate": false,
+      "continuous_Gram_certificate": false,
+      "fixed_physical_construction_Q_and_g": true,
+      "wall_seconds": 13.583069383000065
+    }
+  ],
+  "full_global_diffeomorphism_singular_value_lower": {
+    "numerator": "24881029537977546071324298590307713519843371818639776653594015858020878195648832442944874435110499474789927273171224490553296490454404626794518042944565435743652421137371896760685126240521497102100697014959395179650427297149",
+    "denominator": "758065474756205534740712640850831325809026375545262017157740252942407691741394964028749223060862538061761587254458531838950966818415436714572405896016201728127175281260180617944465471499803928137335448825056869507271897877839872000",
+    "approximation": 3.28217421403861e-8
+  }
+}

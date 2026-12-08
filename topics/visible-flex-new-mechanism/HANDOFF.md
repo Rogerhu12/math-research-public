@@ -25,6 +25,8 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。[新比较Q层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)唯一续算**48180328626/970776ec**已启动：χ=(1−s/.97)³₊，全dyadic L=Dx+Dy+2M<1付C²全域逆，保硬芯，实际双谱/完整梯度重价；自动核48174585887/af939419原attempt成功后绑定实际17物258abab5才算，不重物步。每4新图层刷新同一全径向g，另存431×1021新独立几何足；实际cutoff整数比已更正。仍欠全管、同一g1ppm、冻结精化和mesh。
 
+12新图实际组合f6fd3a82/art16225284486已返：48180328626/J147881250528，同17物385639站误.230822，440052独立.231188；硬芯六喷不变，48正控下界>.494434，粗全图σ>3.282e−8。后续一起用新比较Q/g，物构造仍不改。
+
 ## B global：整帽材料钟与实际物形导数
 
 B第43→53物的[固定正流球图](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md)已在110336点恢复真实二喷、16640腰钟回拉误<2.2e−14。第54物放开[整帽切向钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)后，粗、细半帽积分为.08462953/.08436111，97,281点细网峰应变.138852，rκ=1.080370。同一实体的真$C^2$钟48180487610四步后全样本峰1.69334，保精确座，连续管和1ppm均待付。另一[真19理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)在z≤.45严证r=.952905双焦/内部正流/点径。
