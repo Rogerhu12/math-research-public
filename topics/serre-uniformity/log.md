@@ -323,3 +323,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 原half另一端每个真实q的(9U−V)(U−9V)具有恰P v_q(a)阶且唯一分块；强制3为4P次剩余，并在真实split normalizer层P联同原Tate关系迫2为P次剩余。完整Kummer/SL₂子直积证明给与两固定全P模同时全分裂的旧条件下精确相对密度1/P；非零p层radical类的一枚真实prime即可排双half。精确估值与群论根核，不重跑四个有限prime最小值，不构造异常曲线。
 核验：265e464e/blob13c37c93全部16224字符、原chord11654字符根已读；精确多项式恒等式及(5+3s)norm−2实核，root实际点数得F5=−2,B13=4；全层Cartan/Kummer/子直积过滤独立核；4个原p最小值计算未作为正式输入或重扫。
 实际pull回执：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-full-local-frey-torsion-at-the-original-prime-two-and-both-endpoints.md完整证明及五表同步。
+原half的两Frey与固定F在原p上真symplectic比较至p^h（真实signed层P时至p^(2h−1)），2处用共同好模型给所有奇ℓ完整Tate模；3处倍率j、2处可用倍率1/5均明确。tested端的完整P-Tate类与split标量判据逐项算出；opposite端恰n=P v_q(a)深度给所有ℓ≠q的完整Tate比较及q^(n−1)层，split端统一为2-twist并得到含q|D的4D带号迹同余。独立补齐显式5同源的整数多项式证书，不把有限q层称无限层。
+核验：源eca105446ed53feac86d054833be7a677baaf02d blob3f1247fefe54751eb40b0f34fe9229be6c9cbad2全文15614字；root独立核good-model O_Cp/p修正、dyadic共同坐标积分性及所有twist，显式5同源精确多项式逐系数执行。opposite依73a24fb4，D层依既有正式全共同幂定理。
+实际pull回执：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。
