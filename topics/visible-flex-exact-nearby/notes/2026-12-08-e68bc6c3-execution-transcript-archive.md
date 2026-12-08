@@ -31,3 +31,15 @@ Two completed bookkeeping transcripts were replaced by short receipts. Their sci
 |2026-11-28-legacy-native-metadata-whitespace-thirteenth.json|94814|868d395722515d45a602bf987f71754648609bcd|73400c4d0c11b62a0dac44a35b490d7ca2343011d8697d539cda3e5ba819fb30|
 
 For either filename, restore the complete original with `git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME`. This is required before using an original audit consumer. The receipt schema deliberately differs from the old audit schema, preserves every header parameter and exact aggregate count, and links the entire original list; it cannot silently substitute for that list. Commits e99f25ba99cff9f1b4daeda9220877c06de62cbe and865ac529b519bf09d1d4bb272f8b962def59ae9f saved185282 current-tree bytes in total. The two originals' own original_complete_commit values also retain all pre-whitespace source bytes.
+
+## Three further bookkeeping reports, 2026-12-08 11:55 UTC
+
+The same ordinary-history receipt operation preserves three more old whitespace audits; all 560 audited manifests remain untouched. Each original, including every byte/hash/path and prior-operation parameter, is restored with `git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME`. Original audit consumers must restore that complete JSON first.
+
+| Filename | Full bytes | Git blob | SHA256 | Short-receipt commit |
+|---|---:|---|---|---|
+|2026-11-28-legacy-native-metadata-whitespace-twelfth.json|94763|03c0953d545fbee0a9e07aa105af5ab3dc91a477|c36b2ed8c8e94212bd62450c2964ef3538c54025089a15db63df073b1e09a849|de79f1b7cd77aa39bd4668e96aa6623829991575|
+|2026-11-28-legacy-native-metadata-whitespace-eleventh.json|94784|9a2afeb0a71c662b3c383153d8d8cf91b899ce42|ec28724d8be0077e2614f36f66011a876fc2e1405761bb7688074498cb77a479|517a091a00f56f9d896a2beee2c72668d6b9acc1|
+|2026-11-28-legacy-native-metadata-whitespace-tenth.json|86645|7dc5cabdd383783079bcf373bd41903eb87125a7|52fd82fa664321a92384580839ae93a5ba9e51c67efbe48b76247697f336f039|26bfae4ac4af010cc62f67926b3c9a67fcbb7605|
+
+The three short receipts save269691 current-tree bytes. Their original aggregate byte counts were checked against the sum of all literal entry sizes. This bookkeeping does not rerun a scientific computation or remove any source, continuous input, mathematical output, or current bank.
