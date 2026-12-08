@@ -1,5 +1,5 @@
 {
-  "entry": "new_coordinate.py",
+  "entry": "coupled_quotient.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -324,13 +324,21 @@
     "new_coordinate.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_change_both_material_coordinates_on_the_physical_quartic_step_that_reduced_all_three_intrinsic_amplitude_obstructions.py",
       "97b889ab5e778435f207e464c251a164adf3e6e3"
+    ],
+    "coupled_quotient.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_all_three_world_coordinates_and_a_degree_one_material_chart_from_the_three_mode_reduced_returned_torus.py",
+      "e3df15ef923c3850f89b4e333a80155a89732b32"
+    ],
+    "mode_quotient.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_exact_translation_quotient_of_three_dependent_complex_harmonic_area_modes_and_its_physical_tangent_load.py",
+      "26b4f9b68d197073bd8846d04159e39f3c38c92f"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Refit the complete degree-one material map on the true motion-preserving one-eighth normal step without changing any of its improved intrinsic moments",
+  "subject": "Take a coupled Cartesian and degree-one material minimax step on the physically three-mode-reduced torus using its actual complex phase quotient",
   "additional_previous": [
     [
       16179384245,
@@ -347,6 +355,10 @@
     [
       16198067504,
       "a2b47f6e43f541fadaba7147b90b976eb20c30a28e24bb28d0186e42e7adbccf"
+    ],
+    [
+      16200316606,
+      "5bc5ae67dd4215cef17389a89c7aeadb496e22b64d62708ca69f39b7aa309d7a"
     ]
   ],
   "restore_members": [
@@ -359,6 +371,7 @@
     "time-exchanged-true-density-and-all-physical-gates.json",
     "joint-normal-and-anchored-two-coordinate-control-on-the-thick-quartic.npz",
     "quartic-world-step-against-the-three-physical-endpoint-obstructions.npz",
-    "signed-mode-world-tensor-1.npz"
+    "signed-mode-world-tensor-1.npz",
+    "positive-material-map-after-the-returned-three-mode-physical-step.npz"
   ]
 }
