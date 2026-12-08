@@ -63,3 +63,5 @@
 - [R1422 — A common smooth sign-changing collar for the full exact cap family](results/R1422-a-common-smooth-sign-changing-collar-for-the-exact-cap-family.md): uniform short signed extension for all a∈[1/4,4] by the continuous-time analytic-space theorem, with curvature C+O(ε). Full12 finite developments retained; numerical ε=.002 is not a validated existence width and the closed body remains open.
 
 - [R1423 — Exact full-Euclidean five-mark minimax](results/R1423-exact-euclidean-minimax-for-five-cap-marks.md): all rotations, reflections and translations; the exact a=17/10,y=13/30 cap has Cδ₅>2.004 by an independently run112-bit kernel. It is an open-cap witness; its reflected whole closure is excluded by R1424.
+
+- [R1424 — Equal-meridian and whole-family five-mark mirror obstructions](results/R1424-equal-meridian-and-five-mark-obstructions-for-reflected-elliptic-caps.md): the a=1.7 cap cannot have the specified D₂/waist mirror extension at reach D/10; all elliptic-cap inputs fail to pay20% using only those five marks. Exact96-bit and complete60-bit directed covers; other marks and nonmirror closures remain open.
