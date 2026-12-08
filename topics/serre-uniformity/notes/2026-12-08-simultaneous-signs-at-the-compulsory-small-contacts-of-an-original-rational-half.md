@@ -159,3 +159,51 @@ Take each of $a,b$ to be a product of two distinct primes avoiding all the other
 One can impose high dyadic depth by taking the same two initial Frobenius classes on the two sides, then prescribing $v_2(a-b)=T$ beyond the stabilization of the intersection with the $2$-power cyclotomic tower. This gives $v_2(S)=T+2$ and $v_2((u+v)/(u-v))=-T$; take $T\ge7$ with $3\nmid T$ for a genuine cubic. On this family the two rational halves are excluded by the incompatible compulsory signs. With $P=p$ the pole exponents of the reduced $J$ are exactly $4p$, so any original exceptional prime above $37$ would have to be this $p$. The arithmetic nondivisibility and its class group consequences hold on the curves themselves: the fixed finite-field proof applies because we have imposed the required contact data directly.
 
 For the rank alternative one may instead prescribe matching positive signs at all the compulsory places, with simple branches allowed. For each endpoint require in addition that one of its primes, split in $E[p]$, have nonzero Frobenius translation on $[p]^{-1}G$. The [fixed-point Kummer construction](2026-12-08-the-order-of-a-fixed-rational-point-on-both-original-contact-factors.md) gives the full translation module over the two CM $p$ fields and preserves it after adjoining $\sqrt[p]{432}$. Further division and Kummer fields for the two fixed points at $2$ have $2$-power degree here: their curve already has two-division field inside $\mathbf Q(\zeta_{24})$. The intersection over the common base with the $p$-translation extension is trivial. Thus one can combine the nonzero translation, the two pole types and the desired independent residues at the compulsory contacts. Such a prime has $p\mid d_q$ since its reduction of $G$ is not $p$-divisible. This exhibits the pole-order hypothesis for variable endpoints in each rejected class of (3). It does not presume that an exceptional curve actually occurs in the constructed families.
+
+## The exact depths at two and three
+
+The following local calculations apply already to unequal coprime positive square endpoints prime to six whenever a rational half exists. Put $w=v_2(S)$ and $s_3=v_3(S)$. For any positive odd integer $n>3$, define $n^\sharp$ to be the unique one of $n,-n$ congruent to $1\bmod4$, and put
+$$
+      W(n)=3v_2(n^\sharp-1)+v_2(n^\sharp+3).
+$$
+For the actual odd index $N$ above one has
+$$
+ \begin{split}
+ w&=W(|N|),\qquad
+ a_0\equiv(-1)^m b_0\pmod {2^{w-2}},\\
+ s_3&=
+ \begin{cases}
+  3v_3(N-1),& N=1\bmod3,\\
+  3v_3(N+1),& N=-1\bmod3,\\
+  |v_3(N+3)-v_3(N-3)|,&3\mid N .
+ \end{cases}                                                     \tag{5}
+ \end{split}
+$$
+In particular $9\nmid N$ without any rank hypothesis. The previously identified four degenerate indices $N=\pm1,\pm3$ give no half of unequal positive endpoints prime to six.
+
+At three the displayed equation of $E$ is minimal, with reduction $Y^2=X^3$. The point $G$ has nonsingular reduction and the rational two-torsion point $T$ has singular reduction. If $\tau=T$ then both $Q$ and $Q+G$ reduce to the singular point, since the points with nonsingular reduction form the subgroup $E_0(\mathbf Q_3)$. Their abscissas vanish modulo three. Thus (2) gives $t\equiv-1\bmod3$ and $f=(1+t)/(1-t)\equiv0\bmod3$, contradicting that both endpoints are three-adic units. This proves $\tau=O$ already over $\mathbf Q$ for all the stated endpoints.
+
+In the smooth locus at three $G$ has order three on the special fibre, and the reduced denominator of $X(3G)=121/9$ gives exact formal depth one. Consequently the formal parameter of $kG$ for $3\mid k$ has valuation $v_3(k)$, by the formal logarithm at three. Translation by $G$ or $-G$ makes $X-1$ a local parameter with unit leading coefficient there, since $2Y(G)=4$. If $m=0\bmod3$, (2) now gives $v_3t=3v_3(m)$. Replacing $m$ by $-1-m$ interchanges $t$ with $1/t$, giving the case $m=-1\bmod3$. For $m=1\bmod3$, $Q$ is in the disk of $G$, and $Q+G$ is in the disk of $-G$. The denominator of (2) has valuation $v_3(m-1)$ and its numerator has valuation $v_3(m+2)$. This proves (5) because exactly one of $a_0-b_0$ and $a_0+b_0$ is divisible by three, while $a_0^2+b_0^2$ is a three-adic unit. If $9\mid N$, both $N+3$ and $N-3$ have valuation one, which would give $s_3=0$.
+
+At two let $\psi_k$ be the usual division polynomial at $G$ in the given short equation, with $\psi_1=1$ and $\psi_{-k}=-\psi_k$. The multiplication formula for abscissas gives an identity over $\mathbf Q$:
+$$
+               t(mG)=-\frac{\psi_{m+2}\psi_m^3}
+                                {\psi_{m-1}\psi_{m+1}^3}.
+$$
+For odd $k$, $v_2(\psi_k)=(k^2-1)/4$ by the [normalized division-polynomial calculation](2026-12-08-a-division-polynomial-unit-at-the-designated-prime-of-an-original-rational-half.md). Here $2G$ has $X=1/4$ and formal depth one. Doubling a parameter of positive depth raises its valuation by one, since the formal doubling series has leading term $2z$ and its quadratic coefficient vanishes for this short equation. Odd multiplication preserves depth. Thus for even $k$, $v_2(Y(kG))=-3v_2(k)$. For odd $k$, $kG$ is $G$ translated by a formal point; either by the addition formula or reduction on the minimal regular model, its abscissa is an odd two-adic unit. Then $v_2(Y(kG))=1$ from $Y^2=X(X^2+3)$. The composition identity $\psi_{2k}=\psi_k^4\,2Y(kG)$ gives
+$$
+                v_2(\psi_k)=k^2/4+v_2(k)\quad (2\mid k)
+$$
+by induction on $v_2(k)$. In the quotient for $t$ all quadratic terms cancel. For even $m$ this gives $v_2 t=1+3v_2(m)+v_2(m+2)>0$. For odd $m$ use the reciprocal with $-1-m$. Writing $l=m$ for even $m$ and $l=-1-m$ otherwise, one has $w=3+|v_2(t)|=4+3v_2(l)+v_2(l+2)$. This is $W(|N|)$ and gives the stated sign modulo $2^{w-2}$. In particular $w\ge9$. Some small-depth nondivisibility cases also follow directly from the earlier individual dyadic descent; (5) specifies exact depths and determines the common sign.
+
+In the exceptional setting of (1), the common representative $j_{C_2}$ for $7,11,23$ determines whether $3\mid N$. On their shared triple branch $j_{C_2}=0,-1$, one has $3\nmid N$, $4\mid l$, $w=5+3v_2(l)$ and $3\mid s_3$. On their shared simple branch $j_{C_2}=-2,1$ one has $3\parallel N$. If $w\not\equiv2\bmod3$ or $3\nmid s_3$, only the latter branch is possible. All six compulsory sign primes in (1) have sign $(-1)^m$, as does the dyadic congruence. Thus their common modulus can be multiplied by $2^{w-2}$, in particular by $128$.
+
+For the marked-pole rank alternative assume $p\mid d_q$ on the tested side and one of the systems in (3) lacks its prescribed rank. Set $e=v_3(p+1)$. Since $|N|=p$ or $3p$ and $p=-1\bmod3$, formula (5) gives the two simultaneous alternatives
+$$
+      (w,s_3)=\bigl(W(p),3e\bigr)
+            \quad\hbox{or}\quad
+      (w,s_3)=\bigl(W(3p),e\bigr).                                \tag{6}
+$$
+The first pair belongs only to $|N|=p$, the second only to $|N|=3p$. Consequently the specific respective $N$ must pass (3); testing (3) on the other index does not suffice. The supersingular unit-order criterion giving $|N|=p$ or $3p$ yields the same alternatives without the pole marking. This test applies in every allowed residue class of $p$. With marked poles on both sides, if (6) fails then either every specified augmentation rank occurs or both indicated classes are nontrivial and independent. The fixed class-field and matched Selmer consequences above apply with their stated hypotheses.
+
+For every fixed designated $p$ one can enforce the failure $s_3>3e$ in the marked-pole construction while all six compulsory signs agree and the mod-$25$ condition holds. Prescribe the same finite Frobenius classes for the two types of endpoint primes in $a$ and in $b$. After fixing the dyadic depth as above, the finite marking field intersects the $3$-power cyclotomic tower in a fixed finite layer. Above it, the identical classes admit independent lifts to any higher $3$-power layer. Choosing the same lifts in each product except at a single factor gives $v_3(a-b)=T_3>3e$ arbitrarily large. Then $s_3=v_3(a^{4P}-b^{4P})=T_3$, because $3\nmid4P$. This realizes the local obstruction under the prior pole prescriptions and does not require a hypothesis on the elliptic order at the original $p$.
