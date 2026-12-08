@@ -26,9 +26,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑；87ea4bb8已备两真闭腰＋所有移动足，等此run实际末场才接，不重11。完整共g/连续管仍欠。
 
-## B global：同一个Green场检验余环
+## B global：全软区两端通量与内部面积密度
 
-[完整弱侧新载体](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的D<9.315361、全时管>.93456。[两硬端/所有内层实际价](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)48006314470/art16143526877：双T/2 .01481/.01470→.000970/.000923，内域I 4.142/3.907→2.201/2.003。余环两项同归零时才达完整径规； [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。
+[双轴物及连续法管](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md)在所有高度 $L\in[2.14,2.16]$ 均有全时管>.93456、初径<9.315361，存在精确等长两镜经线。48009562129/art16144876912 的细网 T/2=.0008977761、I=1.87997367。保留原起始扩张层的整类有内禀曲率标量不相容；[全软区释放](results/R940-the-first-angular-curvature-coefficient-retires-the-fixed-positive-onset-and-both-Green-loads-can-act-on-the-entire-soft-sphere.md)仅固定原平柱和真.08极盘，原两域载荷均恢复。连续双价归零及冻结共同g精化仍欠。
 
 ## C exact：厚环面的完整物理改形
 
