@@ -1,0 +1,8 @@
+{
+  "source_commit": "92996c7ceb8fb0ca0cf7d83969675533e32e4f65",
+  "retained_current_manifest": "results/runs/47973766151/extension-1-read-H060-native-145-state-members-in-three-signed-paired-work-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199302596,
+  "registry_sha256": "85c96a827062a4ca45f10a712b3a25627a8d8045055856363a79e9d0b11c1db4"
+}
