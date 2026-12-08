@@ -192,3 +192,5 @@
 
 - 2026-12-08 02:02 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：47959047488真4步累计26 joint＋5 global，末三J .59032672/.56649529/.57835184、全物理/硬g/有限焦过；所有较大试步只最粗P1图反面，细两图与三价均过。f6395ad6/49d56b1d记录，原拒步不追认；cf00e5e7从实末态转两细域，源40e1b897，原物理/硬门保。
 - 同轮：新增题外host actual-c2-disk-sparse-finite-focal-correction.yml、actual-c2-disk-direct-radial-metric.yml、actual-two-finer-global-pressure-sphere-continuation.yml，分别运行真实C²盘几何、全径规、已接受全局父的两细域续程，均按根§2/§13。几何epigraph真曲率界248fa507已证；新47965749076/47966983405不重旧拟合。双README未变，真双partial pull守护继续。
+
+- 2026-12-08 02:11 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：两细域47967580191首pilot InsufficientProgress、0新步，不能推无下降；保存真实状态/工件，619962f4将方向正则1e−8→1e−4、原solver与实际几何全部门不降，核8c92f6d8保每个原始候选但不视为接受。两盘直接径规47966983405/J147143171094运行；phase-I证明2c32d640统一列切架记号。
