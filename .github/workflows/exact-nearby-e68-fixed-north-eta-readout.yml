@@ -1,0 +1,67 @@
+name: Complete the fixed northern amplitude readout
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-fixed-north-eta-readout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join-amplitude:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48088852680
+          artifact-ids: '16178819734,16181510303,16179758142,16181036717'
+          path: ${{ runner.temp }}/parts
+      - name: Add the four time intervals before applying the common terminal density
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          export PYTHONPATH="$PWD/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral"
+          cd "$RUNNER_TEMP"
+          python - <<'PY'
+          from pathlib import Path
+          import json,numpy as np
+          from r508_material_scalar import Ball
+          a=sorted((np.load(f) for f in Path('parts').rglob('physical-eta-in-fixed-y.npz')),key=lambda f:int(f['first']))
+          if len(a)!=4:raise ValueError('missing amplitude sector')
+          z=Ball(np.zeros(4096));h=Ball(a[0]['H0'],a[0]['H0r']);i=0
+          for f in a:
+              if int(f['first'])!=i or int(f['cells'])!=9539 or not np.array_equal(f['H0'],a[0]['H0']) or not np.array_equal(f['H0r'],a[0]['H0r']):raise ValueError('incompatible terminal coordinates')
+              i=int(f['end']);z=z+Ball(f['reg'],f['regRad'])+Ball(f['sing'],f['singRad'])
+          if i!=9539:raise ValueError('incomplete time integration')
+          pi=Ball(3.141592653589793,4e-16)
+          read=(h*h*Ball.endpoints(.9729,1.0272)*z).sum()*3/(4096*pi)
+          # Q128 true amplitude curvature at the two turn slivers and
+          # integral of (slope*distance)^(-1/2) in normalized material time.
+          slip=0.000039476
+          summary=dict(center=float(read.c),widthIncludingBothTurns=float(read.r)*1.000000001+slip,
+              signedInterval=[float(read.c-read.r)-slip,float(read.c+read.r)+slip],
+              convention='cycles per one unit of scaled 16 eta, R607 true locked labels')
+          print('COMPLETE_REAL_PHASE_AMPLITUDE',json.dumps(summary))
+          Path('eta-readout.json').write_text(json.dumps(summary)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-field-mean-scaled-amplitude-${{ github.run_id }}
+          path: ${{ runner.temp }}/eta-readout.json
+          if-no-files-found: error
+          retention-days: 2
