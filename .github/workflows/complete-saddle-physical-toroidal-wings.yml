@@ -1,0 +1,119 @@
+name: Certify the complete physical toroidal anchor family on the closed saddle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-physical-toroidal-wing-anchors-for-the-true-saddle-closing.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual-wings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Build the new true physical free wing and prove admissible segments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = 8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = fd128008551af8365c82aaca549c86af9f1e2b92
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = b71905d4aeddc10925886225de227aa38fa61ec3
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = f2090a54fa537ea657935570cd2c2f856962726f
+          gh api repos/${{ github.repository }}/git/blobs/6bd0af15af760fdc41166dcd69b4c82fa8f48504 --jq .content | base64 -d > support.py
+          test "$(git hash-object support.py)" = 6bd0af15af760fdc41166dcd69b4c82fa8f48504
+          gh api repos/${{ github.repository }}/git/blobs/5397bd5bd914c6607f31e8acf442fa2e962cf44a --jq .content | base64 -d > star.py
+          test "$(git hash-object star.py)" = 5397bd5bd914c6607f31e8acf442fa2e962cf44a
+          gh api repos/${{ github.repository }}/git/blobs/d3731a1185e39561877587484ed87a5f8968b3d8 --jq .content | base64 -d > points.py
+          test "$(git hash-object points.py)" = d3731a1185e39561877587484ed87a5f8968b3d8
+          gh api repos/${{ github.repository }}/git/blobs/113a03c4cbbdb05c92631de3e24acb64917920e3 --jq .content | base64 -d > anchors.py
+          test "$(git hash-object anchors.py)" = 113a03c4cbbdb05c92631de3e24acb64917920e3
+          gh api repos/${{ github.repository }}/git/blobs/ec070d16d0f50ba9d652b03891639034f7cd0c97 --jq .content | base64 -d > wing.cpp
+          test "$(git hash-object wing.cpp)" = ec070d16d0f50ba9d652b03891639034f7cd0c97
+          gh api repos/${{ github.repository }}/git/blobs/05e173006526ac299501d5a4ec6f22753777effc --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 05e173006526ac299501d5a4ec6f22753777effc
+          python -m pip install python-flint numpy
+          g++ -std=c++20 -O3 -march=native -DREGISTER_EXACT_WING wing.cpp -o certificate
+          mkdir result
+          python anchors.py | tee result/generation.txt
+          ./certificate body/hard-outer.txt physical/meridian-slices.txt physical/possible-wing.txt result/registered-wing.txt | tee result/admission.txt
+          cp physical/hard-inner.txt physical/hard-outer-samples.txt result/
+          gzip -2 result/*inner.txt result/*outer-samples.txt result/*wing.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-physically-admitted-toroidal-side-anchors
+          path: result/
+  remaining:
+    needs: actual-wings
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        oct: [0,1,2,3,4,5]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-physically-admitted-toroidal-side-anchors
+          path: physical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47957543383
+          pattern: individually-certified-saddle-cone-costs-*
+          merge-multiple: true
+          path: adaptive
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958926937
+          name: remaining-common-empty-sphere-saddle-level-region-${{ matrix.oct }}
+          path: prior
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47956054909
+          artifact-ids: 16121551713,16121386492
+          merge-multiple: true
+          path: feet
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Use the newly certified core segments on the remaining physical boxes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/d73c16d66089008e0e8b43303c478c7dbddca974 --jq .content | base64 -d > left.cpp
+          test "$(git hash-object left.cpp)" = d73c16d66089008e0e8b43303c478c7dbddca974
+          gh api repos/${{ github.repository }}/git/blobs/e4c5fa71f77d86ff38c80442ea4446ddcad06dc7 --jq .content | base64 -d > previous-directed.cpp
+          test "$(git hash-object previous-directed.cpp)" = e4c5fa71f77d86ff38c80442ea4446ddcad06dc7
+          gh api repos/${{ github.repository }}/git/blobs/ec070d16d0f50ba9d652b03891639034f7cd0c97 --jq .content | base64 -d > wing.cpp
+          test "$(git hash-object wing.cpp)" = ec070d16d0f50ba9d652b03891639034f7cd0c97
+          sed 's/^int main(/int previous_directional_executable(/' previous-directed.cpp > directed_library.cpp
+          g++ -std=c++20 -O3 -march=native wing.cpp -o reduce
+          gzip -d adaptive/*.gz prior/*.gz physical/*.gz
+          mkdir result
+          ./reduce body/cell.bin feet/foot-2.bin feet/foot-3.bin adaptive/adaptive-2.bin adaptive/anchor-2.bin adaptive/adaptive-3.bin adaptive/anchor-3.bin physical/hard-inner.txt physical/registered-wing.txt prior/multiple-$OCT.bin result/multiple-$OCT.bin | tee result/physical-$OCT.txt
+          gzip -2 result/multiple-$OCT.bin
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tested-against-real-toroidal-wings-saddle-region-${{ matrix.oct }}
+          path: result/
