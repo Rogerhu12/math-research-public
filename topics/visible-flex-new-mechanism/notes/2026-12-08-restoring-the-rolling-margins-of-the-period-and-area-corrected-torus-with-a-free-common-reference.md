@@ -1,0 +1,9 @@
+# Rolling margins on the torus with corrected area and periods
+
+The initial iterate is the actual [fourth physical world layer](2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md), native artifact `16142299244`. Its three 65-phase invariant spans are below $5.26\times10^{-5}$. Its physical radius and its pointwise Gram tensors still need correction.
+
+The implementation retains the nonlinear moving world centers and all 33 time knots. A single three-component common invariant target and all initial physical coefficients can change. Each quadratic subproblem has signed principal-curvature and two-normal-ball inequalities, a bound on initial support diameters, and separate two-time logarithmic Gram inequalities on the actual dangerous directions. Its radius rows use the derivative of $0.1D+0.002$ with respect to the same diameter variable used in the initial bounds. The actual time-cubic derivatives also enter the rows at exchanged interior times. After solving, each proposed step restores the nonlinear area and two-period conditions to its new common target on the same 89×43 discretization. The true world geometry is recomputed thereafter.
+
+The acceptance comparison uses the measured worst physical radius minus one tenth of the actual new initial diameter, the registered log spread and two macroscopic witnesses, on a held 65×176×48 layout. A separate staggered 97×192×58 physical layout and a 65×121×57 invariant layout audit the returned fields. Bounds in the finite subproblems and grid checks alone do not certify the moving four-layer surface between samples. The coefficients, all six true material jets and the successive common references are saved for continuation.
+
+[Physical solver](../scripts/r940_restore_focal_and_two_foot_margins_in_the_period_and_area_tangent_space_of_a_genuine_moving_torus_while_bounding_the_whole_gram_spectrum.py)
