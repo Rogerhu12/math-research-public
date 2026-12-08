@@ -1,0 +1,54 @@
+{
+  "session": "Astra-rank2-Sha-405cb21f-20261207",
+  "reviewed_commit": "b9b83dd1cbdf2f34e97b9c90137c1d57106b641e",
+  "entries": [
+    {
+      "number": 1316,
+      "source": "notes/2026-12-08-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md",
+      "source_blob": "db2aad745408f852b6f1c6195912dac1d7d98a92",
+      "result": "results/R1316-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md",
+      "title": "原普通 Heegner 比与固定 Serre–Tate 矩",
+      "summary": "同一固定高秩曲线的原 Heegner 比在全部充分大普通素数处定义，并把通常主部无限接到原一阶导数及固定矩的整除条件；包含异常普通素数。跨素数非零仍待证明。"
+    },
+    {
+      "number": 1317,
+      "source": "notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md",
+      "source_blob": "169ece9e46004c088565a439d3b9ebea15a68735",
+      "result": "results/R1317-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md",
+      "title": "典范普通 Frobenius 与原留数的权十四形式",
+      "summary": "由真实普通 Frobenius 恢复惰素处原第三位，并用 Cartier 送入固定水平权十四空间。仍须读取指定原 CM 点的二阶系数。"
+    },
+    {
+      "number": 1318,
+      "source": "notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md",
+      "source_blob": "a67cfe9cc2fbfda6b2684f4190d10f38099acc49",
+      "result": "results/R1318-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md",
+      "title": "原立方导数的两个独立球周期极限",
+      "summary": "两个完整有向球周期分别收敛至原切向周期，原零常数项保证旧截口无关；共同实相位不提供符号或原和的非零性。"
+    },
+    {
+      "number": 1319,
+      "source": "notes/2026-12-08-all-tame-old-tests-on-the-same-cubic-packet-give-one-arithmetic-first-derivative.md",
+      "source_blob": "fa23961d4b00c35d73f00b8afe89879fd16a8316",
+      "result": "results/R1319-all-tame-old-tests-on-the-same-cubic-packet-give-one-arithmetic-first-derivative.md",
+      "title": "同一原立方包的全部旧水平测试",
+      "summary": "所有固定旧水平测试的算术首导数都是同一个原导数的明确倍数。辅助分裂素数十九的零首项能读回更高切向，但未提供新的独立非零行。"
+    },
+    {
+      "number": 1320,
+      "source": "notes/2026-12-08-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md",
+      "source_blob": "28d07a4006d29c52c87311890bb81bc2ccd6a63d",
+      "result": "results/R1320-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md",
+      "title": "水平三同源分支与权十四全局向量",
+      "summary": "完整水平三同源分支的原 CM 主部差为零，而所得全局权十四形式在充分大惰素处非零。指定原系数的非零仍未由全局非零推出。"
+    },
+    {
+      "number": 1321,
+      "source": "notes/2026-12-08-the-ordinary-heegner-quotient-as-a-weight-zero-function-and-its-cm-character.md",
+      "source_blob": "614a7cec37ad3d0389e28f21c3b190b80153adf2",
+      "result": "results/R1321-the-ordinary-heegner-quotient-as-a-weight-zero-function-and-its-cm-character.md",
+      "title": "普通 Heegner 商的零权函数与 CM 特征",
+      "summary": "同一原商导数是完整 Igusa 零权亚纯函数在原 CM 点的值，真实 Hom 特征与张量分量均确定。全尖点芽含无穷维固定对数，单个原 CM 值的算术比较仍开。"
+    }
+  ]
+}
