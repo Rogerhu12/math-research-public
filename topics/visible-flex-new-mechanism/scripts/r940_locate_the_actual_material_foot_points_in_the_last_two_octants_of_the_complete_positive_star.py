@@ -6,7 +6,7 @@ import numpy as np
 from collections import Counter
 import json
 inp=Path('input')
-rows=np.loadtxt(next(inp.rglob('hard-edges.txt')),dtype=np.int64)
+rows=np.loadtxt(next(inp.rglob('edges.txt')),dtype=np.int64)
 # Locate the directed 8192-interval bank, rather than a different coarser edge bank.
 for f in inp.rglob('*.txt'):
     if 'edge' in f.name:
