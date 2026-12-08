@@ -1,14 +1,6 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ba3b05ec88cd52cd02d53aebabdabc40667eef61",
-  "entries": [
-    {
-      "number": 1457,
-      "source": "notes/2026-12-08-three-ordinary-projective-periods-and-the-two-ternary-neighbours-of-the-reference-pairs.md",
-      "source_blob": "94e98a46a9752d8d6e084e4463e039cd50872fe5",
-      "result": "results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md",
-      "title": "三张原始普通周期表的精确关系与两组完整三进邻向量",
-      "summary": "由同一实际非零质量截面g及其B输出分别投影，得到N(T−)−N(T+)−(J(g)−J(B*g))/(ce(g))恰为非零固定因子乘E−200原导数。两参考对的真实theta升落在B5∞的π−50与π10，固定2、5旧标后，三进相邻六线按det平方类分别给秩二×秩零及秩一×秩一高列；前者深二分之一无低余项，后者深零保留β移动的精确+1/2低项。全零质量限制及四变量交换的全标共轭均写明，尚未获得全部Hecke轨道条件或无穷p的原导数非零。"
-    }
-  ]
+  "reviewed_commit": "f08252bd18dc49146dd102e7ee7bdf72ed800146",
+  "sync_only": true,
+  "entries": []
 }
