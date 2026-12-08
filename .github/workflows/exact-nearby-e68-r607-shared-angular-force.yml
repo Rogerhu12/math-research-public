@@ -1,0 +1,120 @@
+name: Shared angular original force in the two measured time windows
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-shared-angular-force.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 2]
+    env:
+      PART: ${{ matrix.part }}
+      TOPIC: topics/visible-flex-exact-nearby
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read the current root and topic rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object "$TOPIC/README.md")" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          name: verified-material47-input
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/field
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47994331285
+          name: physical-high-force-${{ matrix.part }}-47994331285
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/coarse
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48020511147
+          name: refined-material-force-${{ matrix.part }}-48020511147
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/refined
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/weights
+      - name: Observe the common angular uncertainty at the retained centers
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/shared-force"
+          scalar=$(find "$base/field" -name meta.json -print -quit)
+          coarse=$(find "$base/coarse" -name "force-$PART.json" -print -quit)
+          refined=$(find "$base/refined" -name "force-$PART.json" -print -quit)
+          test -s "$scalar" && test -s "$coarse" && test -s "$refined"
+          mkdir -p "$base/result"
+          node --max-old-space-size=5350 "$TOPIC/notes/2026-12-08-e68bc6c3-R607-shared-angular-force-windows.mjs" "$(dirname "$scalar")" "$(dirname "$coarse")" "$(dirname "$refined")" "$base/result" "$PART" pilot
+      - name: Integrate the old and new radii on the installed positive weights
+        run: |
+          python -m pip install 'numpy<3' --quiet
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          import numpy as np
+          base=Path(os.environ["RUNNER_TEMP"])/"shared-force"
+          part=os.environ["PART"]
+          file=next((base/"weights").rglob("installed-weights.npz"))
+          data=np.load(file,allow_pickle=False)
+          clock=data["nodes"]; principal=data["principal"]
+          assert clock.shape==(4120,) and principal.shape==(4119,3)
+          theta=np.arange(47,355,dtype=float)
+          raw=np.fromfile(next((base/"refined").rglob(f"force-{part}.bin")),dtype="<f8").reshape(-1,308,10)
+          rows=sorted((r for g in (base/"result").glob("shared-*.json") for r in json.loads(g.read_text())),key=lambda r:r["l"])
+          result={}
+          for rho in (4.79154174e-10,2.43e-10):
+              # Take a lower endpoint of the 34 times allocation formula.
+              weights=(principal/34+rho)*(1-3e-12)
+              assert np.all(weights>0)
+              accum=np.zeros(4);detail=[]
+              for row in rows:
+                  a,b=row["l"],row["r"]
+                  old=raw[row["id"],:,9];cor=np.array(row["correction"])
+                  model=row["angularTime"]; alias=next(r[2] for r in model["rows"] if r[0]=="y045")*1.00001e-20
+                  leaves=[]
+                  for i in range(max(0,int(np.searchsorted(clock,a,"right"))-1),min(4119,int(np.searchsorted(clock,b,"left")))):
+                      width=max(0.,min(b,clock[i+1])-max(a,clock[i]))
+                      if width==0:continue
+                      w=weights[i,2]+9*theta**2*weights[i,1]
+                      separate=np.sqrt(np.sum(2*old**2/w))
+                      node=np.sqrt(row["common2"]/w[0])+np.sqrt(np.sum(2*cor**2/w))
+                      bands=sum(v*v/w[j-47] for j,k,v in row["analyticBands"])
+                      polynomial=(model["real"]+np.sqrt(row["selection2"]))/np.sqrt(w[0])+np.sqrt(bands)+np.sqrt(np.sum(2*(cor+alias)**2/w))
+                      vals=np.array([separate,node,polynomial,min(separate,node,polynomial)])*(1+2e-11)+1e-140
+                      accum+=width*vals**2; leaves.append((i,width,*vals))
+                  assert abs(sum(p[1] for p in leaves)-(b-a))<=1e-11*(b-a)
+                  detail.append([row["id"],leaves])
+              root=np.sqrt(accum)*(1+2e-10)+1e-140
+              result[str(rho)]={"root":root.tolist(),"detail":detail}
+              print("R607_INSTALLED_FORCE",part,rho,root.tolist())
+          (base/"result"/f"weighted-{part}.json").write_text(json.dumps({"weightsSHA256":hashlib.sha256(file.read_bytes()).hexdigest(),"result":result}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-angular-force-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/shared-force/result/
+          if-no-files-found: error
+          retention-days: 3
