@@ -119,7 +119,7 @@ def main():
     times=np.unique(np.r_[np.linspace(0,1,27),ht[it],np.ravel([[ht[i],ht[j]] for i,j in pp])])
     points=np.unique(np.vstack([coarse,reference_z[iz],ac.extra_points(.395,5)]),axis=0)
     nt=13;k=b.size;n=5*k*nt;stations=[ProjectedStation(world(t),t,b,ac,nt,chart,sh) for t in times]
-    G=np.array([register(t,points) for t in times]);cones=MaterialCones(G,.018,20);nr=3*len(cones.ids)
+    G=np.array([register(t,points) for t in times]);cones=MaterialCones(G,.018,20,all_sites=True);nr=3*len(cones.ids)
     wave=np.array([coeff(o.harm) for o in stations]);B=[];rhs=[];elastic=[]
     geom.world_columns=lambda w,z,base:w.columns(z)
     foot=material((143,157),.417)
@@ -157,10 +157,13 @@ def main():
         eq[j*len(P):(j+1)*len(P),(node*5+component)*k:(node*5+component+1)*k]=P
     eq=hstack([csr_matrix(eq),csr_matrix((len(eq),nr+1))],format='csr')
     bounds=np.r_[np.tile(np.repeat([.0014,.0014,.0014,.00085,.00085],k),nt),np.full(nr,.043)]
-    for it in range(4):
+    freed=np.zeros(len(cones.ids),dtype=bool)
+    for it in range(5):
+        for _,_,ids,_ in sections:freed[cones.local[ids]]=True
+        bound=bounds.copy();bound[n:]=np.repeat(.043*freed,3)
         A,y=cones.generate(sections,jvp,n);MA.append(A);ya.append(y)
         sol=linprog(np.r_[np.zeros(n+nr),1.],A_ub=vstack([A0,*MA],format='csr'),b_ub=np.r_[rhs,np.concatenate(ya)],
-            A_eq=eq,b_eq=np.zeros(eq.shape[0]),bounds=[(-v,v) for v in bounds]+[(-.055,.002)],method='highs')
+            A_eq=eq,b_eq=np.zeros(eq.shape[0]),bounds=[(-v,v) for v in bound]+[(-.055,.002)],method='highs')
         if not sol.success:raise ArithmeticError(sol.message)
         C=sol.x[:n].reshape(nt,5,k);S=sol.x[n:-1]
         change=np.array([o.directional_gram(points[cones.ids],C) for o in stations])
