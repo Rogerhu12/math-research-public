@@ -17,7 +17,8 @@ const md=JSON.parse(read('2026-12-07-e68bc6c3-R539-middle-radial-coefficient-rec
 const comp=read('2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs');
 if(sha(comp)!=='0024b48d12a60b5e0d7d0a31fd276bf3d548a505')throw Error('different compact comparison');
 const cf=comp.slice(comp.indexOf('const T='),comp.indexOf('const MROWS'))+comp.slice(comp.indexOf('export function currentCompactBankTape'),comp.indexOf('const r=currentCompactBankTape')).replace('export function','function');
-const currentCompactBankTape=Function(...Object.keys(Q),cf+'\nreturn currentCompactBankTape')(...Object.values(Q));
+const compactInputs=['I','U','Z','add','sub','mul','div','scale','sq','sqrt','exp','log','toFloat'];
+const currentCompactBankTape=Function(...compactInputs,cf+'\nreturn currentCompactBankTape')(...compactInputs.map(k=>Q[k]));
 const compact=currentCompactBankTape(md,read('2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs'));
 let s=body.slice(body.indexOf('const sum='),body.indexOf('if(process.argv')).replace('export function ','function ');
 s=once(s,"energy:'1.681389e-9'","energy:'2.160536e-11'"); // divide by 16 in evaluateCell
