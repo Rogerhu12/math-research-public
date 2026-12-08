@@ -33,6 +33,12 @@ function createSerreContinuation(tools,store,load,text){
    return body.slice(0,p)+"\n"+(bullet?"- ":"")+entry+"\n"+body.slice(p);
   }
   files["results.md"]=insert(base["results.md"].content,"# Serre uniformity 已证明结果",true);
+  if(bytes(files["results.md"])>=96000){
+   const archive="results-archive-2026-12-08-before-"+kind+".md";
+   files[archive]=base["results.md"].content;
+   const entries=files["results.md"].split("\n\n").filter(s=>s.startsWith("- **")).slice(0,24);
+   files["results.md"]="# Serre uniformity 已证明结果\n\n本页保留最近的完整结论索引。此前完整页面及更早归档链保存在["+archive+"]("+archive+")；旧结论不重计，按需要读取对应证明。\n\n"+entries.join("\n\n")+"\n";
+  }
   files["open.md"]=insert(base["open.md"].content,"## 已付的新消费者",false);
   files["GAPS.md"]=insert(base["GAPS.md"].content,"## 1. 新缩小的覆盖范围",false);
   for(const [n,start,end] of [["open.md","## 已付的新消费者","## 正在处理"],["GAPS.md","## 1. 新缩小的覆盖范围","## 2."]]){
@@ -87,3 +93,4 @@ function createSerreContinuation(tools,store,load,text){
  }
  return {unwrap,bytes,normalize,getHead,hydrate,readBlob,prepare,publish,audit};
 }
+

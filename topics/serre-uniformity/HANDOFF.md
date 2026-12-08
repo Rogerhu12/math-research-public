@@ -29,3 +29,15 @@ root完整读6c50a38994dd04edde401b6e236f304016d97d78并重读R2118有限平比�
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 23:36:45 update_ref再遇GraphQL临时错误；已立即actual pull --rebase并查三README无变，保留同一完整证明补推。
+
+## 本次完成：selmer_support
+
+**R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs**（已证明）：[完整证明](results/R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs.md)。任非整原E真p、ℓ≥5且ℓ^a∥p+1，F=D^{C_{ℓ^a}}度2m；同一原轨道角色投影S_T仍两和覆盖，故|S_T|²≥2(m−1)+自逆数。原B在正常D中无ℓ挠，global H¹限制同构；p外全未歧的formal/Lang/component论证含v|ℓ，own p至多e|3个位每处缺≤2维，得dim Selℓ(B/F)≥|S_T|−2e。无localℓ挠时所有S_T角色完整下降；p1mod3且ℓ2mod3或ℓ>2√p自动。p=2ℓ−1时F=K√p，两Q扭簇{B,B^K}和{B^p,B^{pK}}各有非零Sel；实际signed点若torsion则ordℓ/2ℓ两整轨全出现、原秩≥p−1。严格λ条件给同一X=M(B[λ],√p,√dK)上s_t≤1+r_t，含ℓ坏；任全正根号簇须相应class分量非零，四正时ℓ²|h(X)。负根簇非零由parity自动、旧大分母已有signed点，均不重计排除；浅层及高角色约束仍无全称消失输入。
+
+root写完整证明，kummer逐项核未分歧formal filtration（含charℓ）、Lang与几何component≤4、WC局部而非H¹ torsion误认、own supersingular投影分解群、j0 ordinary Fp² trace判据、strict λ的坏辅助处及λbar étale descent。root亲读DD Annals Th1.4及DMM arxiv3.3并核刊版移为Th4.3；普通CM conductorℓ classnumber直接证明no rationalℓ-isogeny和全K的B(D)[ℓ]=0。GAPS保留generic ranks可增长与parity自动支，不把新必要条件当绝对原p界。
+
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+23:47:47原生终端重试仍报environment unavailable，继续既有小文本提交与实际pull工作流；下一退避重试00:17 UTC。接续脚本已增加results.md达96KB前的完整索引归档，避免触及100KB上限。

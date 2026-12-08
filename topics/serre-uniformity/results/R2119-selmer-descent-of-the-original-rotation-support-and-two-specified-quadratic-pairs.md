@@ -1,0 +1,207 @@
+# Selmer descent of the original rotation support and two specified quadratic pairs
+
+**Status: proved.** These are necessary conditions on the same original non-CM curve. They impose no class-number hypothesis and no height threshold on its nonintegral invariant.
+
+Let $E/\mathbf Q$ be non-CM with nonintegral $J=j(E)$, and let $p>37$ be a genuine exceptional prime. Put $n=p+1$, let $D$ be its actual projective division field, and let $K$ be the genuine quadratic normalizer field. Thus
+$$
+ \operatorname{Gal}(D/\mathbf Q)=C_n\rtimes\langle c\rangle,\qquad
+ C_n=\operatorname{Gal}(D/K),\quad ctc^{-1}=t^{-1}.
+$$
+Use the rational marked curve
+$$
+ B:y^2=x^3+b,\qquad b=-1728\Delta^\epsilon,\qquad
+ \epsilon\equiv p\pmod6,\quad\epsilon\in\{1,-1\},
+$$
+and its actual neighbor points. Let $\mathcal S\subset\widehat C_n$ be their occurring complex rotation characters. The [original two-sum theorem](R2119-full-rotation-rank-and-a-two-sum-basis-for-the-marked-neighbors-of-any-original-curve.md) gives
+$$
+       \mathcal S=-\mathcal S,\qquad
+       \mathcal S-\mathcal S=\widehat C_n.                         \tag{1}
+$$
+It is proved at any one genuine pole and applies even when every pole is shallow.
+
+Fix $\ell\ge5$ with $\ell^a\Vert n$, put $H=C_{\ell^a}$, $T=C_m$, $m=n/\ell^a$, and $F=D^H$. Let $\mathcal S_T$ be the image of $\mathcal S$ in $\widehat T$. Then
+$$
+ |\mathcal S_T|^2\ge2(m-1)+|\mathcal S_T\cap\widehat T[2]|.           \tag{2}
+$$
+Write $e=n/|I_p(D/\mathbf Q)|$; the original inertia theorem gives $e\mid3$. With $s_\ell(C/L)=\dim_{\mathbf F_\ell}\operatorname{Sel}_\ell(C/L)$, we have
+$$
+ s_\ell(B/F)\ \ge\ \max\{0,|\mathcal S_T|-2e\}
+      \ \ge\ \max\{0,\lceil\sqrt{2m-2}\rceil-6\}.                   \tag{3}
+$$
+If $B(D_w)[\ell]=0$ for all $w\mid p$, then there is no loss:
+$$
+ \operatorname{Sel}_\ell(B/F)\simeq
+             \operatorname{Sel}_\ell(B/D)^H,\qquad
+             s_\ell(B/F)\ge|\mathcal S_T|.                         \tag{4}
+$$
+More precisely, every character in $\mathcal S_T$ occurs in (4) after extending $\mathbf F_\ell$ to contain $\mu_m$. A zero Selmer group, or a dimension smaller than these explicit lower bounds, rejects the stated original input.
+
+For $p\equiv1\pmod3$, the hypothesis in (4) holds whenever $\ell>2\sqrt p$ or $\ell\equiv2\pmod3$. The exact local test, without these sufficient conditions, is given in §4. The bounds involve the actual degree-$2m$ field $F$, with arbitrary $K,\Delta$ and positive contact support.
+
+## 1. From one pole to integral Selmer support
+
+Applying the projection $\widehat C_n\to\widehat T$ to (1) gives $\mathcal S_T=-\mathcal S_T$ and $\mathcal S_T+\mathcal S_T=\widehat T$. If its size is $r$ and the number of its self-inverse elements is $u$, the $r(r+1)/2$ unordered pairs with repetition include $(r+u)/2$ pairs summing to zero. Hence $m\le1+(r^2-u)/2$, which is (2).
+
+First we prove $B(D)[\ell]=0$ for every $\ell\ge5$. A rational curve of $j=0$ has no rational cyclic $\ell$-isogeny. Indeed its geometric endomorphism ring is the maximal order $\mathcal O_M$ of $M=\mathbf Q(\sqrt{-3})$. The two horizontal kernels, when $\ell$ splits, are exchanged by complex conjugation and are not rational. Every other kernel has target endomorphism order of conductor $\ell$, whose class number is
+$$
+                   h(\mathcal O_{M,\ell})
+                     =\frac{\ell-(-3/\ell)}3\ge2.
+$$
+The main theorem of complex multiplication makes the degree of this target's singular modulus equal to this class number, so its $j$ is not rational. This also handles inert $\ell$, where all kernels descend to that order. Thus $B[\ell]$ is irreducible as a $G_{\mathbf Q}$-module. If it had a nonzero point over the normal field $D$, its $G_D$-fixed subspace would be $G_{\mathbf Q}$-stable, hence would be all of $B[\ell]$. The Weil pairing would give $\mu_\ell\subset D$. This is impossible: the abelianization of the dihedral group with even $n$ has exponent two, whereas $\operatorname{Gal}(\mathbf Q(\mu_\ell)/\mathbf Q)$ is cyclic of order $\ell-1\ge4$.
+
+Set $\Lambda=(B(D)/B(D)_{\rm tors})\otimes\mathbf Z_\ell$. The absence of $\ell$-torsion identifies $\Lambda/\ell\Lambda$ with $B(D)/\ell B(D)$, which injects into $\operatorname{Sel}_\ell(B/D)$. Extend $\mathbf Z_\ell$ unramifiedly to a coefficient ring $\mathcal O$ containing the $m$-th roots of unity. Since $(m,\ell)=1$, the $T$-idempotents are integral over $\mathcal O$. For every $\theta\in\mathcal S_T$, the corresponding component of $\Lambda\otimes\mathcal O$ has positive rank. Its reduction modulo $\ell$ is nonzero. The cyclic $\ell$-group $H$ acts unipotently on this reduction, so it has a nonzero $H$-fixed vector. Distinct $\theta$ remain distinct in residue characteristic $\ell$. Therefore
+$$
+       \dim_{\mathbf F_\ell}\operatorname{Sel}_\ell(B/D)^H
+                              \ge|\mathcal S_T|,                  \tag{5}
+$$
+with the asserted character-by-character conclusion. No nonsaturated lattice generated by the individual neighbor points has been substituted for the full Mordell--Weil lattice.
+
+## 2. Local control, including places above the auxiliary prime
+
+The extension $D/F$ is unramified away from $p$. At a potentially good place of the original $E$ away from $p$, the finite inertia image has order with prime factors only $2,3$, including at residue characteristics $2,3$. This follows by its action on the elliptic good special fiber. At a potentially multiplicative place, after a scalar quadratic twist, the residual Tate inertia is unipotent. The order of a nonsplit normalizer is prime to $p$, so this inertia is trivial, and the original projective inertia is trivial. Thus at every such place the inertia has trivial intersection with $H$.
+
+We record the local control argument explicitly, also for places over $\ell$. Let $L/k$ be a completion of $D/F$, with cyclic group $G\le H$. Suppose first that $L/k$ is unramified. On the formal subgroup $B_1(L)$ choose a common uniformizer of $k$. Successive terms of its complete filtration have quotient the additive group of the residue field $k_L$, with its usual finite-field Galois action. The finite-field trace is onto and its kernel is $(\sigma-1)k_L$, including in residue characteristic $\ell$. Solving these equations successively and taking a convergent limit proves that the norm on the formal subgroup is onto and that
+$$
+                         H^1(G,B_1(L))=0 .
+$$
+Equivalently all its Tate cohomology vanishes by periodicity. The connected special fiber of the Néron model is a connected algebraic group over the finite residue field. Lang's theorem gives the same statement for its $k_L$-points: if a point has norm zero, solve $(\sigma-1)Q=P$ over the algebraic closure; then $(\sigma^{[L:k]}-1)Q=0$, so $Q$ already belongs to $k_L$. The norm is onto as well, by the equality of the orders of the two Tate cohomology groups of a finite cyclic module. Smooth Hensel lifting and
+$$
+ 0\longrightarrow B_1(L)\longrightarrow B_0(L)
+          \longrightarrow\widetilde B^{\,0}(k_L)\longrightarrow0
+$$
+give vanishing for $B_0(L)$. A curve of $j=0$ is potentially good. Its geometric component group after any local extension has order at most four; the multiplicative and potentially multiplicative Kodaira types with unbounded component group cannot occur. Since $\ell\ge5$, the component quotient also has zero $G$-cohomology. Consequently
+$$
+                         H^1(G,B(L))=0                            \tag{6}
+$$
+at every place away from $p$. This proof includes bad reduction at $2,3$ and all places above $\ell$.
+
+At $v\mid p$ the formal subgroup is pro-$p$, so multiplication by $\ell$ is an automorphism on it. If $B(L)[\ell]=0$, the finite quotient by the formal subgroup has no $\ell$-primary part: such a part would lift, using invertibility on the formal subgroup, to local $\ell$-torsion. Thus multiplication by $\ell$ is an automorphism of $B(L)$ itself. Averaging over the $\ell$-group $G$ proves (6) here too.
+
+Without the no-torsion hypothesis there is still a uniform defect bound. Removing the subgroup on which multiplication by $\ell$ is invertible reduces $G$-cohomology to the finite $\ell$-primary torsion
+$$
+                 A=B(L)[\ell^\infty]\subset(\mathbf Q_\ell/\mathbf Z_\ell)^2.
+$$
+For cyclic $G=\langle\sigma\rangle$,
+$$
+             H^1(G,A)=\ker(N:A\to A)/(\sigma-1)A .
+$$
+Its $\ell$-torsion has dimension at most two: both a subgroup of $A$ and any quotient of that subgroup have at most two generators. Hence
+$$
+                   \dim_{\mathbf F_\ell}H^1(G,B(L))[\ell]\le2.      \tag{7}
+$$
+
+## 3. Global control and the at-most-six-dimensional loss
+
+Since $B(D)[\ell]=0$, inflation--restriction gives
+$$
+ H^1(F,B[\ell])\ \simeq\ H^1(D,B[\ell])^H.                          \tag{8}
+$$
+This is a statement about global cohomology. At a local place the needed map is instead on Weil--Châtelet groups; its restriction kernel is $H^1(G,B(L))$. A Selmer class upstairs has a unique global preimage in (8), and the obstruction to this preimage satisfying the Kummer condition at $v$ lies in $H^1(G,B(L))[\ell]$. Equation (6) kills all obstructions away from $p$.
+
+The original own-prime inertia in $D/\mathbf Q$ is a cyclic subgroup of $C_n$ of order $n/e$, $e\mid3$. Its Frobenius acts by the $p$-th power, hence by inversion, and lies outside the rotations. Therefore its decomposition group has size at least $2n/e$; there are at most $e$ places of $D$, hence at most $e$ of $F$, over $p$. By (7), the obstruction target has dimension at most $2e$. Taking the kernel in (8), then using (5), proves (3). If the local no-torsion hypothesis holds, (6) applies everywhere and proves (4), compatibly with the $T$-action.
+
+## 4. Automatic local conditions for $p\equiv1\pmod3$
+
+Here $3\nmid n$, so $e=1$. The completion $D_w/\mathbf Q_p$ has full dihedral group, ramification degree $p+1$, and residue degree two. Its abelianization is $C_2^2$, so it contains all three quadratic extensions of $\mathbf Q_p$, in particular $\sqrt p$.
+
+For any rational coefficient $b$, if $3\nmid v_p(b)$, this ramification degree cannot remove the cubic part of the twist of $B_1:y^2=x^3+1$. Thus $B$ remains additive potentially good over $D_w$. Its formal and connected reduction groups are $p$-primary and its component group has order at most four, so it has no $\ell$-torsion. If $3\mid v_p(b)$, after a sixth-power scaling write $B$ as the quadratic twist by $1$ or $p$ of a good curve $B_0/\mathbf Q_p$ of $j=0$. The twist disappears over $D_w$. Reduction then gives the exact test
+$$
+ B(D_w)[\ell]=0
+       \quad\Longleftrightarrow\quad
+ \ell\nmid\#B_0(\mathbf F_{p^2})
+       \quad\Longleftrightarrow\quad \ell\nmid a_p(B_0),             \tag{9}
+$$
+because
+$$
+          \#B_0(\mathbf F_{p^2})=(p+1)^2-a_p(B_0)^2
+               \quad\hbox{and}\quad \ell\mid p+1.
+$$
+The curve $B_0$ is ordinary at $p\equiv1\pmod3$, so $0<|a_p(B_0)|\le2\sqrt p$. This proves the criterion for $\ell>2\sqrt p$.
+
+It also proves the criterion for $\ell\equiv2\pmod3$. In this case $\ell$ is inert in $\mathcal O_M$. If $a_p(B_0)=0\bmod\ell$, its CM Frobenius $\pi$ of norm $p=-1\bmod\ell$ would satisfy $\pi^2=1$ in $\mathbf F_{\ell^2}$. Then $\pi=\pm1$ and its trace is $\pm2$, a contradiction. Formula (9), rather than either sufficient condition, remains available at every other $\ell$.
+
+## 5. The degree-four case and the actual quadratic signed point
+
+Suppose $p=2\ell-1>37$ with $\ell$ prime. Primality forces $\ell\equiv1\pmod3$; also $\ell$ is odd, so $p\equiv1\pmod{12}$. One has $\ell>2\sqrt p$, and hence (4) applies. The field $F=D^{C_\ell}$ is
+$$
+                              F=K(\sqrt p),                       \tag{10}
+$$
+of degree four over $\mathbf Q$: the determinant square character on the projective representation cuts out $\mathbf Q(\sqrt p)$, and $p$ is inert and unramified in $K$, so the two quadratic fields are distinct.
+
+There is in fact a condition on each of two specified pairs:
+$$
+\begin{split}
+ s_\ell(B/\mathbf Q)+s_\ell(B^{(d_K)}/\mathbf Q)&\ge1,\\
+ s_\ell(B^{(p)}/\mathbf Q)+s_\ell(B^{(pd_K)}/\mathbf Q)&\ge1 .
+\end{split}                                                       \tag{11}
+$$
+Here $d_K$ is the squareclass of $K$. To prove this let $Z=C_2\subset C_n$ and $D_o=D^Z$. The unique quadratic character $\tau$ on $C_n$ is trivial on $H=C_\ell$ and nontrivial on $Z$. Equation (1) supplies two occurring characters $\chi,\chi\tau$. They have the same restriction to $H$ and opposite $Z$-signs. The $Z$-eigenspace decomposition identifies these nonzero subspaces with points on $B(D_o)$ and $B^{(p)}(D_o)$, respectively, since $D=D_o(\sqrt p)$. On each nonzero integral Mordell--Weil lattice the cyclic $\ell$-group has a nonzero fixed vector after reduction modulo $\ell$. The local control proof applies to $D_o/K$ and both curves: the local absence of $\ell$-torsion follows after restriction from $D_w$, where the two curves are isomorphic. Thus each curve has a nonzero $\ell$-Selmer group over $K$. The usual quadratic restriction decomposition, valid since $\ell$ is odd, gives (11).
+
+The same argument also gives a stronger precise alternative before descent. Let $Y_p$ be the actual quadratic signed sum of the marked orbit; its self-inverse rotation character is $\tau$, and complex conjugation fixes it since $p\equiv1\pmod4$. It descends to the rational twist $B^{(p)}$. Then either
+$$
+       Y_p\ \hbox{is non-torsion on }B^{(p)}(\mathbf Q),
+ \quad\hbox{or both primitive orders }\ell,\ 2\ell
+       \hbox{ occur in the original orbit}.                       \tag{12}
+$$
+The second case has orbit rank at least $2(\ell-1)=p-1$. Indeed if $\tau$ is absent, the two characters differing by $\tau$ in (1) cannot have trivial restriction to $H$. Their orders are therefore $\ell$ and $2\ell$. Rationality gives every primitive character of both orders. This is useful precisely when the old quadratic point is torsion; it is not a repetition of a criterion that assumes it is nonzero.
+
+## 6. A common ordinary class-group test, including bad reduction at $\ell$
+
+Continue in the setting of §5, and put
+$$
+ M=\mathbf Q(\sqrt{-3}),\quad \lambda\mid\ell,\quad
+ X=M(B[\lambda],\sqrt p,\sqrt{d_K}),\quad G=\operatorname{Gal}(X/M).
+$$
+The notation $B[\lambda]$ denotes the kernel of a generator of the prime ideal $\lambda$ in $\mathcal O_M$. It is one-dimensional over $\mathbf F_\ell$. All endomorphisms of $B$ are defined over $M$, so $X/M$ is abelian and $|G|\mid4(\ell-1)$, prime to $\ell$.
+
+For $t\in\{1,d_K,p,pd_K\}$ put $C_t=B^{(t)}$ and let $\chi_t$ be the character of its $\lambda$-torsion on $G$. Define
+$$
+ r_t=\dim_{\mathbf F_\ell}
+          \operatorname{Hom}_G(\operatorname{Cl}(X),C_t[\lambda]).
+$$
+Then, without a good-reduction assumption at $\ell$,
+$$
+                        s_\ell(C_t/\mathbf Q)\le1+r_t.             \tag{13}
+$$
+We include the proof to avoid using a good-reduction class-group formula outside its range.
+
+Quadratic restriction to $M$ and the decomposition $\ell=\lambda\bar\lambda$ identify $\operatorname{Sel}_\ell(C_t/\mathbf Q)$ with $\operatorname{Sel}_\lambda(C_t/M)$: complex conjugation exchanges the two components, and taking invariants under its order-two action gives one component. At the place $\lambda$, the field $M_\lambda$ is $\mathbf Q_\ell$. The group $C_t(M_\lambda)[\lambda]$ is zero. Indeed after an extension of degree at most six the curve becomes the good ordinary curve $B_1$. The $\lambda$-kernel is its formal ordinary kernel, since the Lie derivative of a generator of $\lambda$ has valuation one at this embedding. Its inertia character is cyclotomic up to an unramified character. On the extension of degree at most six the inertia image still has order at least $(\ell-1)/6>1$, as $\ell>19$ here. A fixed nonzero point is impossible.
+
+The local Kummer quotient at $\lambda$ consequently has dimension exactly one. For completeness, on a sufficiently small formal subgroup the isogeny is multiplication by its Lie derivative and has index $\ell$. Comparing finite kernels and cokernels in the quotient by this subgroup gives
+$$
+ \frac{|C_t(M_\lambda)/\lambda C_t(M_\lambda)|}
+      {|C_t(M_\lambda)[\lambda]|}=\ell .
+$$
+Thus imposing zero at this one local coordinate cuts out a strict Selmer subgroup of codimension at most one.
+
+Restrict such a strict class to $X$, where the coefficient $C_t[\lambda]$ is constant. It is unramified at every place of $X$. At the places above $\lambda$ it is zero by definition. At every other place pass locally to a good-reduction extension of degree prime to $\ell$. Such an extension exists for a $j=0$ curve: away from $2,3$ the sixth-root change suffices; at $2,3$ the good-reduction inertia has order with prime factors only $2,3$. The kernel of the $\lambda$-isogeny on this good model is finite étale. This is automatic away from $\ell$, and at $\bar\lambda$ follows because the derivative of the chosen generator of $\lambda$ is a unit there. Properness makes a local point integral, so its division torsor is finite étale and its Kummer class is unramified. Returning through an extension of degree prime to $\ell$ preserves this conclusion: after the coefficient is constant, the inertia class is a homomorphism to the additive group $\mathbf F_\ell$, and restriction to a subgroup of prime-to-$\ell$ index is injective on such homomorphisms.
+
+Inflation--restriction is injective from $M$ to $X$ because $|G|$ is prime to $\ell$. Global class field theory therefore embeds the strict group into
+$$
+                 \operatorname{Hom}_G(\operatorname{Cl}(X),C_t[\lambda]).
+$$
+Adding back its at-most-one-dimensional omitted local coordinate proves (13).
+
+For every elliptic curve over $\mathbf Q$, the $\ell^\infty$-Selmer parity theorem is unconditional. Here there is no rational $\ell$-torsion, and the nondivisible finite quotient of the $\ell$-primary Tate--Shafarevich group has a nondegenerate alternating Cassels--Tate pairing. Its $\ell$-torsion dimension is even. Thus the parity statement also reads
+$$
+                       (-1)^{s_\ell(C_t/\mathbf Q)}=W(C_t).       \tag{14}
+$$
+This uses no finiteness assumption on the whole Tate--Shafarevich group.
+
+Combine (11)--(14). If both root numbers in either pair of (11) are $+1$, then at least one $r_t$ in that same pair is nonzero. Consequently zero of both indicated class-character components excludes this original input. If all four root numbers are $+1$, then
+$$
+                             \ell^2\mid h(X).                     \tag{15}
+$$
+Indeed the two nonzero components belong to different characters. To see the distinction, $K\ne M$ because $p$ is inert in $K$ and split in $M$; moreover $K$ is unramified at $p$ whereas $\mathbf Q(\sqrt p)$ is ramified. Their two quadratic characters stay independent over $M$, so the four $\chi_t=\chi_B\chi_{\mathbf Q(\sqrt t)}$ are distinct.
+
+## 7. Scope and references
+
+All descent statements are on the genuine projective field and the original marked Mordell curve. Equations (3)--(4) retain every occurring tame support character, with a precisely bounded possible local defect. Equations (11)--(15) are specified low-degree tests, not a claim that one of the Selmer groups or class components vanishes for every original input.
+
+A pair containing a curve of root number $-1$ is already nonzero by (14); in that case its nonvanishing alone adds no exclusion. The first pair often already contains the rational original mark. The old large-denominator quadratic criterion already supplies $B^{(p)}(\mathbf Q)$ with a nonzero point in its range. The new no-height conclusion and alternative (12) address the remaining shallow inputs; they do not give an upper bound on the large primitive-character rank in the second alternative. Likewise (15) does not bound a varying class number. These limitations leave the original absolute exceptional-prime problem unresolved.
+
+For the complex-multiplication isogeny and class-number facts used in §1, see A. V. Sutherland, *Isogeny volcanoes*, Open Book Series 1 (2013), 507--530, §2, especially §2.8, [author text](https://msp.org/obs/2013/1-1/obs-v1-n1-p25-p.pdf). The class-number formula above follows also directly from the order-class exact sequence for $\mathbf Z+\ell\mathcal O_M$, whose local quotient has order $\ell-(-3/\ell)$ and whose unit index is three.
+
+The parity input is T. Dokchitser and V. Dokchitser, *On the Birch--Swinnerton-Dyer quotients modulo squares*, Annals of Mathematics 172 (2010), 567--596, [Theorem 1.4](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf).
+
+For comparison, D. De, D. Majumdar and S. Mondal, *Relative p-class groups and p-Selmer groups*, Journal of Pure and Applied Algebra 230(4) (2026), 108222, [published version](https://doi.org/10.1016/j.jpaa.2026.108222), Theorem 4.3 (Theorem 3.3 in [arXiv:2412.13022v1](https://arxiv.org/pdf/2412.13022)), gives the sharper two-sided class-component formula at good auxiliary primes. Section 6 proves only the one-sided bound needed here, over one common field and allowing bad auxiliary reduction; it does not assert the converse inclusion or extend that published equality without proof.
