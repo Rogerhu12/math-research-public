@@ -42,6 +42,21 @@ def mask(y):
     dd=60*t*(1-t)*(1-2*t)/width**2
     return m,d,dd
 
+def protected_mask(x):
+    # Preserve the actual central polar neighbourhood as well as the entire registered waist.
+    m,dm,d2m=mask(x[:,1])
+    den=.24**2-.05**2
+    t=np.clip((x[:,0]**2+x[:,2]**2-.05**2)/den,0,1)
+    b=t**3*(10+t*(-15+6*t));bp=30*t*t*(1-t)**2;bb=60*t*(1-t)*(1-2*t)
+    qr=2*x/den;qr[:,1]=0
+    gb=bp[:,None]*qr
+    hb=bb[:,None,None]*qr[:,:,None]*qr[:,None,:]
+    hb[:,0,0]+=2*bp/den;hb[:,2,2]+=2*bp/den
+    g=m[:,None]*gb;g[:,1]+=dm*b
+    h=m[:,None,None]*hb;h[:,1,:]+=dm[:,None]*gb;h[:,:,1]+=dm[:,None]*gb
+    h[:,1,1]+=d2m*b
+    return m*b,g,h
+
 class Functions:
     def __init__(self,span,degree=4):
         self.span=np.asarray(span,float);self.degree=degree
@@ -51,7 +66,7 @@ class Functions:
         q=2*(x/self.span)**2-1
         v=[chebvander(q[:,i],self.degree) for i in range(3)]
         out=np.stack([v[0][:,i]*v[1][:,j]*v[2][:,k] for i,j,k in self.multi],axis=1)
-        return mask(x[:,1])[0][:,None]*out
+        return protected_mask(x)[0][:,None]*out
     def jets(self,x,c,order=2):
         C=np.zeros((self.degree+1,)*3)
         for ix,v in zip(self.multi,c):C[ix]=v
@@ -59,16 +74,14 @@ class Functions:
         value=lambda a:chebval3d(*q,a)
         P=value(C);Cp=[chebder(C,axis=i) for i in range(3)]
         pq=np.stack([value(h) for h in Cp],axis=1)
-        dp=pq*dq;m,dm,d2m=mask(x[:,1])
-        df=m[:,None]*dp;df[:,1]+=dm*P
+        dp=pq*dq;m,dm,d2m=protected_mask(x)
+        df=m[:,None]*dp+dm*P[:,None]
         if order==1:return m*P,df
         H=np.empty((len(x),3,3))
         for i in range(3):
             for j in range(i,3):
                 t=m*(value(chebder(Cp[i],axis=j))*dq[:,i]*dq[:,j]+(pq[:,i]*(4/self.span[i]**2) if i==j else 0.))
-                if i==1:t+=dm*dp[:,j]
-                if j==1:t+=dm*dp[:,i]
-                if i==j==1:t+=d2m*P
+                t+=dm[:,i]*dp[:,j]+dm[:,j]*dp[:,i]+d2m[:,i,j]*P
                 H[:,i,j]=t;H[:,j,i]=t
         return m*P,df,H
 
