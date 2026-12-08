@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "68c9d5de4688a6dde1a49135d937a64edff61a87",
+  "reviewed_commit": "3db67fea823ba51a4a59a63be545df213967cf04",
   "entries": [
     {
-      "number": 1431,
-      "source": "notes/2026-12-08-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md",
-      "source_blob": "b5e525de60b583eb88eb0e8c916e078ace75e9de",
-      "result": "results/R1431-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md",
-      "title": "原偶奇对数矩的全部Gaussian环带与首物理数位",
-      "summary": "同一实际Gaussian轴给出中央单位环、全部双向环带和两个原分布的精确收敛展开，端点无遗漏常数；保留两期旧相位并求全几何级数。原偶矩模p等于−4δ(S0+2(c/p)S1)，其中S0是完整深二层原表、S1是完整奇首层表。非零奇总矩与这个指定组合仍须作实际比较，跨素数非零未证。"
+      "number": 1432,
+      "source": "notes/2026-12-08-the-hamilton-quaternionic-model-for-the-original-rank-two-signed-derivative-and-its-four-integral-cm-axes.md",
+      "source_blob": "4560390f403c7de22ccdcab98084c7170a83da87",
+      "result": "results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md",
+      "title": "原秩二首导的Hamilton模型、完整signed单位比较与四个整CM轴",
+      "summary": "对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。"
     }
   ]
 }
