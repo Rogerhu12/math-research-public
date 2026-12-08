@@ -241,3 +241,5 @@
 
 - 第九物和g固定。只细分侧壁[.985,.992]、[.992,.997]，原解在新点差−3.9183；八分真解两独立半面积107.213312/107.234513均过严格区间，L²=.12771/.13286。真连续全g、全管仍欠。[两格全积分与回执](results/R940-two-enriched-Green-spaces-localize-the-fixed-ninth-sphere-area-defect-to-two-actual-side-cells.md)
 - [Four physical steps under the spatial target curvature and actual tensor constraints](results/R940-four-physical-updates-and-a-spatially-weighted-common-target-reduce-the-full-torus-peak-with-an-independent-curvature-check.md).
+
+- [全时嵌入与初曲率证](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)。全四次族共同共形类、整时单叶，初真曲率窗与319时新几何另计。
