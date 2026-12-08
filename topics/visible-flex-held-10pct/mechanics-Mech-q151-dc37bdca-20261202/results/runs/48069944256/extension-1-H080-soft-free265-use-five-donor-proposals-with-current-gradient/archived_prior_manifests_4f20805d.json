@@ -1,0 +1,8 @@
+{
+  "source_commit": "04d32aa288fa70972a2211dcbcb5b6fa30452e87",
+  "retained_current_manifest": "results/runs/48069944256/extension-1-H080-soft-free265-use-five-donor-proposals-with-current-gradient/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199972705,
+  "registry_sha256": "694e57df77b2c8f7adb10a9b8da35b1328d9ba1390423505c117101bee05c01b"
+}
