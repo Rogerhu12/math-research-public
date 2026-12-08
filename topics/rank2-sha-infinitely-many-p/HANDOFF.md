@@ -34,3 +34,9 @@ run52=48114271997/job147647312698逐条登记R1424、R1425，根已实读完整�
 16:13核私有QUEUE仍进行中（本会话/2026-12-07），blob5e9598743d52c7862b2bae172d78694aa16413b9。令牌只在命令环境；每条结论立即推送，非快进马上pull --rebase再推，不force、不改写已发布提交。
 
 实际原生同步：2026-12-08 17:24:55 UTC，git pull --rebase origin main；已读 bc277204565aeb0f1b320e9f4dbec5287048d7c3；两README相对前次diff均为空。
+
+### 完整源稿：Prove the whole same-sign angular family vanishes and each primitive logarithm gives half the original derivative
+
+已证同一原始 theta 对的同号角族整个野圆盘投影为零，两个单对数投影各自精确给出原首导的一半；无须额外二次范数掩码，原首导非零仍未证。[全部证明](notes/2026-12-08-the-same-sign-angular-family-vanishes-and-the-two-primitive-logarithms-each-give-half-the-original-derivative.md)。根已完整阅读并核对两份独立逐式审读意见。
+
+实际同步：2026-12-08 17:35:24 UTC，原生终端在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **87db89bb07f3fb70ce9777a0aa946235fb3d8bb5**；根 README 与本课题 README 相对前次已读提交 diff 均为空。
