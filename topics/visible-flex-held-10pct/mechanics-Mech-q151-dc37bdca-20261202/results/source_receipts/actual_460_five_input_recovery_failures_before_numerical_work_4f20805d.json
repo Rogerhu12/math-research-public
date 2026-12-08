@@ -1,0 +1,199 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 460,
+  "observed_utc": "2026-12-08 05:50:10 UTC",
+  "cases": [
+    {
+      "run_id": 47996570085,
+      "job_id": 147241314083,
+      "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+      "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "source_step": {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 5
+      },
+      "solver_step": {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 7
+      },
+      "publication_step": {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      "log": {
+        "bytes": 69284,
+        "sha256": "408e4545c46c41c802df1da7ee06073d373341c2c698140ccff35a55b5c30eab",
+        "retry_events": [
+          "2026-12-08T05:44:46.3972396Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:47.5766195Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:49.7558479Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:53.9404758Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:45:02.1275228Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+        ],
+        "terminal_http_error": "2026-12-08T05:45:18.3449772Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      },
+      "new_numerical_evaluations": 0
+    },
+    {
+      "run_id": 47996570085,
+      "job_id": 147241314113,
+      "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+      "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "source_step": {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 5
+      },
+      "solver_step": {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 7
+      },
+      "publication_step": {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      "log": {
+        "bytes": 65698,
+        "sha256": "a162ee2dc3ddad482767982dc0080d55199800d336933383763f77c09ba67390",
+        "retry_events": [
+          "2026-12-08T05:46:04.6483225Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:46:05.8780832Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:46:08.0579380Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:46:12.2220185Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:46:20.4095851Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+        ],
+        "terminal_http_error": "2026-12-08T05:46:36.6875539Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      },
+      "new_numerical_evaluations": 0
+    },
+    {
+      "run_id": 47996570085,
+      "job_id": 147241314130,
+      "name": "H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+      "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "source_step": {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 5
+      },
+      "solver_step": {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 7
+      },
+      "publication_step": {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      "log": {
+        "bytes": 73180,
+        "sha256": "6acfeb50af951689754756086bb6427b2b70753709cfcb45fa645e11dd4c1601",
+        "retry_events": [
+          "2026-12-08T05:44:47.7745315Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:48.9579041Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:51.1090373Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:55.2882994Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:45:03.4503644Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+        ],
+        "terminal_http_error": "2026-12-08T05:45:19.6625104Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      },
+      "new_numerical_evaluations": 0
+    },
+    {
+      "run_id": 47996570085,
+      "job_id": 147241314154,
+      "name": "H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+      "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "source_step": {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 5
+      },
+      "solver_step": {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 7
+      },
+      "publication_step": {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      "log": {
+        "bytes": 73435,
+        "sha256": "59bd4a91360b9a9681d9051794e964384845c8b3484c4828750f2e1008dbc1ed",
+        "retry_events": [
+          "2026-12-08T05:44:43.2100734Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:44.3921984Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:46.5873837Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:50.7442297Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:58.9302470Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+        ],
+        "terminal_http_error": "2026-12-08T05:45:15.0902117Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      },
+      "new_numerical_evaluations": 0
+    },
+    {
+      "run_id": 47996570085,
+      "job_id": 147241314277,
+      "name": "H080-soft-free-265-resume-current-field-and-five-trials-after-2592-of-4436-tiles",
+      "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "source_step": {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 5
+      },
+      "solver_step": {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 7
+      },
+      "publication_step": {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      "log": {
+        "bytes": 61910,
+        "sha256": "3a300851e651cb2b81c6d12aa39257cb5edaa14f763d134e01022b78882139f5",
+        "retry_events": [
+          "2026-12-08T05:44:53.7300491Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:54.8561917Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:44:56.9819977Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:45:01.1093406Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+          "2026-12-08T05:45:09.2371417Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+        ],
+        "terminal_http_error": "2026-12-08T05:45:25.4123107Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      },
+      "new_numerical_evaluations": 0
+    }
+  ],
+  "credential_source": "Existing workflow step 5 uses github.token; no credential was changed or disclosed.",
+  "cause_scope": "The actual logs show HTTP403 on original artifact15391678210 metadata after the original short retries. They contain no response headers, so primary/secondary rate limit or permission cause is not yet established.",
+  "next_action": "Respect actual rate-limit headers in the existing authorized download path, without changing source artifacts, cache hashes, solver settings or credentials. Retry H6 first with the next required rules refresh; defer four other failed preparation jobs until recovery succeeds.",
+  "source_rule_docs": [
+    "https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api",
+    "https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api"
+  ]
+}

@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 import subprocess
 import sys
+import time
 
 SCRIPTS=Path(__file__).resolve().parents[2]/'scripts'
 Q20=SCRIPTS/'resume_605683e0/q20'
@@ -35,11 +36,13 @@ def matches(path,expected):
         return hashlib.file_digest(stream,'sha256').hexdigest()==expected
 
 
-def archived_basis(cache,stage):
+def archived_basis(cache,stage,rate_wait_deadline=None):
+    if rate_wait_deadline is None:
+        rate_wait_deadline=time.time()+3600.
     zip_path=cache/(CANONICAL_ARTIFACT+'.zip')
     if not zip_path.is_file():
-        subprocess.run([sys.executable,SCRIPTS/'resume_a1252693/recover_artifacts.py',
-                        '--out',cache,CANONICAL_ARTIFACT],check=True)
+        subprocess.run([sys.executable,Path(__file__).resolve().with_name('recover_artifacts_with_official_rate_limit_wait_4f20805d.py'),
+                        '--rate-wait-deadline',str(rate_wait_deadline),'--out',cache,CANONICAL_ARTIFACT],check=True)
     if not matches(zip_path,CANONICAL_ZIP):
         raise RuntimeError('Canonical joined-cap archive SHA-256 mismatch')
     with ZipFile(zip_path) as package:
@@ -53,12 +56,13 @@ def archived_basis(cache,stage):
 
 
 def recover(cache,force_archive=False):
+    rate_wait_deadline=time.time()+3600.
     cache=cache.expanduser().resolve()
     cache.mkdir(exist_ok=True,parents=True)
     needed=[rel.split('/')[0] for rel,sha in INPUTS.items() if not matches(cache/rel,sha)]
     if needed:
-        subprocess.run([sys.executable,SCRIPTS/'resume_a1252693/recover_artifacts.py',
-                        '--out',cache,*needed],check=True)
+        subprocess.run([sys.executable,Path(__file__).resolve().with_name('recover_artifacts_with_official_rate_limit_wait_4f20805d.py'),
+                        '--rate-wait-deadline',str(rate_wait_deadline),'--out',cache,*needed],check=True)
     for filename,sha in INPUTS.items():
         if not matches(cache/filename,sha):
             raise RuntimeError(f'Wrong or missing original q151 field: {filename}')
@@ -83,7 +87,7 @@ def recover(cache,force_archive=False):
                                 '--out',stage],check=False)
             if not matches(candidate,BASIS):
                 print('Restoring published joined cap from run 46635492522, artifact '+CANONICAL_ARTIFACT,flush=True)
-                archived_basis(cache,stage)
+                archived_basis(cache,stage,rate_wait_deadline)
             if not matches(candidate,BASIS):
                 raise RuntimeError('Joined cap basis SHA-256 mismatch')
             (stage/'definition.json').replace(joined.parent/'definition.json')

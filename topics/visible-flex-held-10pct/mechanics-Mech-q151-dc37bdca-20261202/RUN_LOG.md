@@ -280,3 +280,16 @@ H8从实际441的十七步场建立held_scaled_gradient_search_since_accepted_17
 05:19工具存储也被重置，05:04起终端仍不可用；已发布459和335检查点逐字复核后恢复helper、文档和实际回执。H2/H8源码从完整原稿重建到不可变审阅提交，再由root逐件核bytes/SHA；修正旧i6文件碰撞的初稿未上main。05:29 GitHub API已恢复，继续通过授权小文本入口发布，终端恢复后接回原生git。
 
 R145在Actions run47761635857/attempt38/job147235393373实际双pull于05:36:12.227286／05:36:17.923826 UTC完成；公开根、课题README和私库根均未变。[原收执](results/runs/47761635857/extension-38-rules-refresh/output/rules.json)1548 B/52ff5424954edde270d0180e04a2b618fb82597fd102d43f287c5bfa9d4e3fd7；run.json1701 B/ba7051d975b54bd406ea050502863ea45f30dc11df0cd0e240979c134c77064f签明原规则脚本b815923d…。下次双pull计划06:10，最晚06:36:12 UTC。05:38四个原数值作业448/452/456/457仍在运行，不重复派发。
+
+
+## 461：五次准备403后的原输入退避
+
+460提交2f4b5040b9552cb7e2384833d8124a28facf2fc9已一次条件更新成功，23文件逐一读回，发布时工程树199022399 B。真实run47996570085五job：H8free50 147241314083、275 147241314113、H2free295 147241314130、H6 147241314154、265 147241314277。均为准备Step5失败、数值Step7跳过、Step12发布成功。实际decoded日志分别69284／65698／73180／73435／61910 B，签名和原HTTP错误时刻见[五项原执行证据](results/source_receipts/actual_460_five_input_recovery_failures_before_numerical_work_4f20805d.json)。每项在artifact15391678210的metadata请求上原1/2/4/8/16秒重试后403；没有响应头，原因种类仍未知。原workflow109–113使用github.token，不能归因为用户PAT。
+
+新增recover_artifacts_with_official_rate_limit_wait_4f20805d.py，8436 B/SHA256 3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819；仍运行原topic下载程序4056 B/e00dc492192dabf4816ccf776523b4083595dd2ea5a4be23c0a6b98368eaf51a。只对api.github.com HTTPS GET/HEAD的429或有明确限流头的403暂缓，取实际Retry-After与已知reset中较晚的时间、向上取整并加2秒；其余403及302和存储URL行为不变。两个下载子进程共用父recover建立的3600秒截止，单次sleep≤60秒，预算不足直接退出，不提前再请求。日志只留状态和限流数值，不记录URL/令牌。[官方错误处理](https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api) · [官方退避指引](https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api)
+
+recover_inputs.py新5451 B/7fe6e9739023e0696520ff16fab3edd4a844236ea1cdfb1b44b13b275c78c71a，仅替换两处下载入口并传共享截止。archived_basis的第三参数可省略，原接口仍有效；反向删除这些I/O变更逐字恢复原5079 B/e9cb9f69c43a87bd2dcb61337b6f9e073ce20167a3541229de373eab51035598。源字段/ZIP/SHA、缓存、最终替换及非归档数值拟合分支均不改。14条零网络策略断言将在真实包装启动时执行；本机尚不可用，未冒称编译或测试已运行。
+
+461矩阵只含原H6续算与R146规则拉取，避免五个新物理准备同时重试。H6仍从434已受理场和3040/4436开始，原主检查、控制源、同源中面比较不变；剩余四个460入口保持已发布脚本/参数，恢复输入后另派，不换其旧母场。四个较长物理作业的后续纯读参数已依据真实448/452/456/457源逐件核好、archive为空，未运行空模板。
+
+459与460完整runtime检查点分别保留在固定faa2c34aeb677c73e2f04f2aa4a4b2d7f92d6a47、2f4b5040b9552cb7e2384833d8124a28facf2fc9，现路径采用既有q151-immutable-full-checkpoint-location-v1定位格式，净回收121964 B。科学JSON/CSV/PNG、活动目录与所有接受数组不变。461最新检查点沿固定335+459恢复helpers，完整460另有指针，未把定位JSON当完整原件读取。

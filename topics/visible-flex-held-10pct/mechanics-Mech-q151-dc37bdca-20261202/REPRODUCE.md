@@ -237,3 +237,12 @@ H6仍运行459的同一job/参数。物理脚本仅将四处回调after更名rec
 两邻角使用原411 worker，原265/275物理参数保持28f7103f…／b5e86d79…。--resume改为459纯读目录中的restore_H080_soft_free_265_current_field_and_trials.json（596 B/4dc56eba1750f137b80967123cd1d7b3ff70e01f1d4200692c5fde776335287c）或275对应件（596 B/ec1e96e7dcbf0e660b6cc0a3ae941e1d700af5f8a73a26cdc08292b093bc5bac），原270分钟、每块2环和14 GB内核缓存参数不变。游标是新场的2592／544块，不能再用旧3616／1184。新产物是否驻定、是否有独立源/面网由真实纯读判断。
 
 [459真实停止及两邻角小汇总](results/source_receipts/actual_459_replay_stop_and_current_two_neighbour_fields_4f20805d.json)逐数引用原JSON/ZIP/script/run。R145规则双pull仍由原5128 B脚本实际完成，readme unchanged依据原rules.json；本地终端失效时，小文本发布先核最新main、README及200 MB容量，再做非强制条件更新和读回。大数组只留原归档。
+
+
+### 461：原字段下载的真实限流等待
+
+Step5仍调用recover_inputs.py，其两处官方下载子进程改经[限流等待包装器](scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py)。它先核原topic下载器4056 B/e00dc492…，以原argv运行同一文件，只包装GET/HEAD网络等待。源ID、ZIP/成员SHA和所有数值路径仍由原程序验证。恢复阶段共享60分钟截止；API明确要求的等待超过预算就失败，不能提前请求。非限流403不获得新权限，302与存储下载不变。
+
+包装器每次启动先运行14条无网络策略断言，实际成功标记为verified_recovery_rate_wait_policy；真正的限流等待另报github_rate_limit_wait，未经证实的403为github_403_without_rate_limit_evidence。仅日志中的实际响应头能区分原因，460日志没有这些头。[原五项停止](results/source_receipts/actual_460_five_input_recovery_failures_before_numerical_work_4f20805d.json)。当前修改静态核对并可逆复现旧recover_inputs源，完整Python路径以461真实准备日志为准。
+
+H6及rules-refresh先运行；四个其余460物理job暂不再次启动。材料、几何、2×10⁻⁵驻定及2%相邻比较均不改。后续读取448/452/456/457归档时使用461检查点中已核实际producer的prebound计划，填真ZIP后重算plan/job SHA，不执行archive=null模板。

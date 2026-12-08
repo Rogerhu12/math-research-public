@@ -1,0 +1,101 @@
+{
+  "schema": "q151-engineering-incremental-source-manifest-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 461,
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+      "bytes": 8436,
+      "sha256": "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819",
+      "git_blob": "0c5b1421053c361ffcaea074fe7198dd17d8363a",
+      "ref": "b41c6dea2896488e2150038d05e3b3faf0623c0d"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/recover_inputs.py",
+      "bytes": 5451,
+      "sha256": "7fe6e9739023e0696520ff16fab3edd4a844236ea1cdfb1b44b13b275c78c71a",
+      "git_blob": "378682efcf8dc9b63368d696c2fec9c9467e8e43",
+      "ref": "b41c6dea2896488e2150038d05e3b3faf0623c0d"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch459_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 562,
+      "sha256": "713f9ea85213392540230840e66ef001b6cc0c268a6c2cf11a14bb5da8cf2b40",
+      "git_blob": "adccb664411b1e8299328a7371120e50c7014b00"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch460_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 562,
+      "sha256": "2574e395fc06d02254da243ecfb275b99110bb20bbf02015350f60d3c6c2828e",
+      "git_blob": "d42676032608eddb43f68b623bd9966dd8aaad65"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 930,
+      "sha256": "4d197f229cc0852c20ba60e4d64006ff25f02d1f445dc72ea35ef2cb6673c9dc",
+      "git_blob": "eccc51f121d3acf4b8d2597085bbb5c862044507"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/actual_460_five_input_recovery_failures_before_numerical_work_4f20805d.json",
+      "bytes": 9230,
+      "sha256": "680220ec78b7d42f2ec8646fc74d355ed2faf6c896a2543b9cdb0e0dc08ab6b9",
+      "git_blob": "4da880d0f6adc47c964a9b6edbd4fa063619ba07"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 28185,
+      "sha256": "dfd07bc0c6ce3a435dc70ac54dc00a93f7002806d60a83cc88919555b99f6a96",
+      "git_blob": "863ddd9274b3c89428a6a1306946ab7c4e819bf3"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 53304,
+      "sha256": "577b3adcd14de5bd8f70225cc32c66f7e2cb20a0f3787415cbba4a4073242108",
+      "git_blob": "5129d352b9c8b368918dd3c3fa6f83875881b86c"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 36453,
+      "sha256": "59ecf165eda70d19ac20f70c6d7a110c5e52a1e6019876837d058647e639455f",
+      "git_blob": "83793179653f81c0635721a1ceeb013c15ccaa5a"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 7906,
+      "sha256": "f670807542ba41c232967ee20a62259b2daa95b834240a6739895fa3970063b5",
+      "git_blob": "86438ec14abbb05cb90d2b8435b60b26494d0928"
+    }
+  ],
+  "original_downloader": {
+    "path": "topics/visible-flex-held-10pct/scripts/resume_a1252693/recover_artifacts.py",
+    "bytes": 4056,
+    "sha256": "e00dc492192dabf4816ccf776523b4083595dd2ea5a4be23c0a6b98368eaf51a",
+    "unchanged": true
+  },
+  "original_input_recovery": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/recover_inputs.py",
+    "bytes": 5079,
+    "sha256": "e9cb9f69c43a87bd2dcb61337b6f9e073ce20167a3541229de373eab51035598",
+    "git_blob": "ca3004ef433da46fbe8685cc583bce28fbe6e90a",
+    "ref": "2f4b5040b9552cb7e2384833d8124a28facf2fc9"
+  },
+  "reverse_verification": {
+    "original_bytes": 5079,
+    "original_sha256": "e9cb9f69c43a87bd2dcb61337b6f9e073ce20167a3541229de373eab51035598",
+    "reconstructed_sha256": "e9cb9f69c43a87bd2dcb61337b6f9e073ce20167a3541229de373eab51035598",
+    "exact_body": true,
+    "original_numerical_fit_and_hash_checks_unchanged": true,
+    "python_runtime_not_run_locally": true
+  },
+  "scope": {
+    "numerical_settings_changed": false,
+    "credentials_changed": false,
+    "source_arrays_recomputed": false,
+    "repository": "Rogerhu12/math-research-public",
+    "source_headers_not_observed_in_460": true
+  },
+  "official_retry_guidance": [
+    "https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api",
+    "https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api"
+  ]
+}
