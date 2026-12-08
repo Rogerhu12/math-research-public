@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_expand_the_complete_weak_side_by_a_height_dependent_minkowski_ellipse_and_match_both_mirror_meridians.py",
-  "source_git_blob": "17deff389a1e89bc011fe907c6c0ab5fd18dc75a",
+  "source_git_blob": "648291fb860b6363481250ad7b0cc752475cb848",
   "dependency_blobs": {
     "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
@@ -36,5 +36,6 @@
       768,
       312
     ]
-  ]
+  ],
+  "execution_note": "Use a new conforming physical quadrature mesh with actual arclength stations on each row, all top-rim vertices used exactly once and repeated floating t knots merged. The first two old physical fields are retained in the original archive; their nonconverged Green solutions are discarded."
 }
