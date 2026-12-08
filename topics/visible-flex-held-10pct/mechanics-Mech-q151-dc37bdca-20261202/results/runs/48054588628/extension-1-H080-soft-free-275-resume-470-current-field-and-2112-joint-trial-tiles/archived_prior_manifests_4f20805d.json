@@ -1,0 +1,8 @@
+{
+  "source_commit": "9be45a5d7dbdfee757d170169ceb417fd0f83067",
+  "retained_current_manifest": "results/runs/48054588628/extension-1-H080-soft-free-275-resume-470-current-field-and-2112-joint-trial-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 86398,
+  "tracked_directory_before_bytes": 199119526,
+  "registry_sha256": "c9d663a67312a7cfe71983c8813e10e8b32f16402a6ed4cbe967536e640e1ae3"
+}
