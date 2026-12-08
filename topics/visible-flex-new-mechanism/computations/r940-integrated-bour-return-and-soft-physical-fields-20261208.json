@@ -1,5 +1,5 @@
 {
-  "entry": "unoffset.py",
+  "entry": "clear.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -24,11 +24,15 @@
     "unoffset.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
       "e9480dbeab83723985569c919f70a645b925f912"
+    ],
+    "clear.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_trade_excess_real_motion_for_focal_and_two_foot_clearance_on_the_actual_unoffset_bour_centerline.py",
+      "3fd086b514ea5a61d9352438dcdb8156dc8d6bdb"
     ]
   },
   "previous": [
-    16151213845,
-    "f99ed5a5bd72e787cd8dfc82771d207406bb3b2acf9555b1b44c3536cabc32d9"
+    16153215582,
+    "509a5c54ba7ed7aa071d25ffb21a471151f843ad5e8329cb6980b6d6b4763f93"
   ],
-  "subject": "Rebuild four unoffset equal-material-speed Bour centerlines and compare their full circular and noncircular tori across 25 phases with two independent motion witnesses."
+  "subject": "Continue only the accepted new unoffset centerline, using both true signed endpoint controls and every centerline normal radius to recover extra thickness."
 }
