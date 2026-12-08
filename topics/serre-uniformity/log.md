@@ -195,3 +195,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 固定一次D=Q(ζ₃,B₁[5])，任实际pole集且e_q≥1，取明确t被6、q、(q²−1)d_q/q^{v_qd_q}整除，Y=DQ(E[t])。每q的真实rank2普通类商必落Cl(Y)或Cl(Hilb(Y))之一，共同∏q²|h(Y)h(Hilb(Y))。原E[6]付实际六根及固定好CM模型，原Tate t′付全部q-tame ram；norm-one cyclic H非平时comm=V，精确交域保商到HY。去掉每q变化CM底，未假quotient经Hilb仍保或断言原层全有q-class。
 核验：7736正确源root/kummer完整独审；resolvent平移及六根恒等、t′/gcd(t′,d)=q²−1、二次twist不藏Tate核、D处NOS、H−1可逆及最大abelian子域精确核。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths.md完整证明及五表同步。
+全整J加强到所有不同实际K与全部已达p幂总积P：M=∏q^ceil(v_qN/2)≤√(6N)，存在一个n≤⌊M/6⌋使P≤2^min(dimX,ωn)√n，故P≪εN(E)^(1/4+ε)，不再带dimX指数。Σξξ(c)fξ(z/M)所有尖点valence选同一n；active ordinary quartic坏处k0共有限type归一，k>0的unram twist Fourier支撑落真实F^kI；Gaussian半迹逐coset非零，各原p由同一乘积−目标检测。仍未界varying N(E)。
+核验：aff33955完整18792与同长c696严格区分，root/global全文独审。slash逆序det=n、有限PS的T固定线与非平U频各唯一、k0归一W(a(n))=1、k>0完整local pairing、A²+B²=q的全coset非零、排good p奇指数与选≤t探针均核。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

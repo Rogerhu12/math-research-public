@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths**（已证明）：[完整证明](results/R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths.md)。全整J加强到所有不同实际K与全部已达p幂总积P：M=∏q^ceil(v_qN/2)≤√(6N)，存在一个n≤⌊M/6⌋使P≤2^min(dimX,ωn)√n，故P≪εN(E)^(1/4+ε)，不再带dimX指数。Σξξ(c)fξ(z/M)所有尖点valence选同一n；active ordinary quartic坏处k0共有限type归一，k>0的unram twist Fourier支撑落真实F^kI；Gaussian半迹逐coset非零，各原p由同一乘积−目标检测。仍未界varying N(E)。
+
 **R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field**（已证明）：[完整证明](results/R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field.md)。固定一次D=Q(ζ₃,B₁[5])，任实际pole集且e_q≥1，取明确t被6、q、(q²−1)d_q/q^{v_qd_q}整除，Y=DQ(E[t])。每q的真实rank2普通类商必落Cl(Y)或Cl(Hilb(Y))之一，共同∏q²|h(Y)h(Hilb(Y))。原E[6]付实际六根及固定好CM模型，原Tate t′付全部q-tame ram；norm-one cyclic H非平时comm=V，精确交域保商到HY。去掉每q变化CM底，未假quotient经Hilb仍保或断言原层全有q-class。
 
 **R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower**（已证明）：[完整证明](results/R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower.md)。任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。

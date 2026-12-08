@@ -22,3 +22,16 @@ root独占正式results/五表，各代理HOLD main，只冻source。待root核�
 
 
 本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：integralone
+
+**R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths**（已证明）：[完整证明](results/R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths.md)。全整J加强到所有不同实际K与全部已达p幂总积P：M=∏q^ceil(v_qN/2)≤√(6N)，存在一个n≤⌊M/6⌋使P≤2^min(dimX,ωn)√n，故P≪εN(E)^(1/4+ε)，不再带dimX指数。Σξξ(c)fξ(z/M)所有尖点valence选同一n；active ordinary quartic坏处k0共有限type归一，k>0的unram twist Fourier支撑落真实F^kI；Gaussian半迹逐coset非零，各原p由同一乘积−目标检测。仍未界varying N(E)。
+
+核验：aff33955完整18792与同长c696严格区分，root/global全文独审。slash逆序det=n、有限PS的T固定线与非平U频各唯一、k0归一W(a(n))=1、k>0完整local pairing、A²+B²=q的全coset非零、排good p奇指数与选≤t探针均核。
+
+
+fixedCMtwo 已6742a59190c085d0f39b25d010d45683c99ba13d推并immutable blobbdfd0b21af4ebfb038c048b2610d656f1a85cfad核同。ray/common Selmer完整新19241源50416369106dcdb0a043d63da1e2dae96bd2064f已height独审，root已取回待全文与独立数表；明确是原E必要条件及排除参数，不是任意候选S4给原E。
+
+
+本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
