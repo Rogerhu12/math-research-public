@@ -182,4 +182,93 @@ For \(L=J\) the residue of the **actual** source at every supersingular annulus 
 
 Thus the individually identified algebraic pole integrals in the proper normalized calculation do not furnish a surviving elliptic logarithm for an analytic-subgroup-theorem argument. The remaining algebraic finite-precision values have a well-defined \(p\)-adic limit, whose nonvanishing at infinitely many study primes is still open.
 
-Supplement source: `3b2cff92a30a1865ea3d0920a3f87915111f8324`, blob `aa90bdcaf918be4ca030d3f29d980ddb6765029d`; independently read in full by the root, audit, and literature agents on 2026-12-08. This supplement preserves the original proof and adds its full trace, finite-precision, and pole-integral arguments.
+
+## A uniform degree bound and the connected trace at the cubic point
+
+Let \(F=F_{L,p}=\sum f_j X_C^j\). There is a sharper bound than (3) for its reduction, independent of the number of supersingular points:
+\[
+ \deg(F\bmod p^r)\le\lfloor p^{r-1}/6\rfloor,\qquad
+ v_p(f_j)\ge 1+\lfloor\log_p(6j-1)\rfloor\quad(j\ge1).            \tag{5}
+\]
+To see it, complete the smooth target at its special point \(O\), after extending the unramified base to split the finitely many preimages. Its ring is \(\mathcal O[[s]]\). The finite source over this ring is a product indexed by the special-fiber preimages. In each factor over a supersingular point the only denominator of \(\nu_r\) is the \(m\)-th power of the ideal of its one horizontal Hensel zero \(Q_i\), \(m=p^{r-1}\). The pullback \(s-s_i\), \(s_i=s(BQ_i)\in p\mathcal O\), belongs to this ideal. Thus \((s-s_i)^m\) times the local dualizing trace is regular. On the \(p\)-adically completed punctured Laurent ring the trace itself is already integral: \(s-s_i=s(1-s_i/s)\) is a unit there and the numerator is integral. Consequently we may use \((s-s_i)^m\equiv s^m\bmod p^r\) in that ring even when multiplying by the trace. Indeed for \(1\le t\le m\) its nonleading term has valuation at least \(r-1-v_p(t)+t\ge r\). All remaining factors are regular. The same proof works for the six translates, as \([u]\) preserves the origin parameter up to its unit scalar. The integral differential \(\omega\) is a unit times \(ds\). Thus modulo \(p^r\) the Laurent order of \(F\) is at least \(-m\). Its reduction on the affine curve is already polynomial by (3). The highest nonzero monomial has pole exactly six times its degree, also over \(\mathcal O/p^r\), by its unit leading term. This gives (5), including its asserted coefficient bound by choosing the largest \(p^{r-1}<6j\).
+
+More is true of the primitive. Put \(\mu_j=\mathcal L(X_C^j)\). The exact coefficient recurrence for the derivative of \(xy\sum g_i X_C^i\) gives
+\[
+ F\omega=h_L\omega+d\!\left(xy\sum_{i\ge0}g_i X_C^i\right),
+ \qquad
+ g_i=\frac{\sum_{j>i}f_j\mu_j}{(6i+5)\mu_{i+1}}
+       \ \in p\mathcal O .                                        \tag{6}
+\]
+The denominator has valuation \(v_p((6i+2)\mu_i)\). For each \(p^a\), the initial product defining \(\mu_i\) has a surplus of at most one numerator multiple. If \(p^a\mid 6i+2\), the index \(i\) is the first numerator position of its block and the product ending just before it has zero surplus for this \(a\). No \(p^a>6i+2\) contributes. This bounds the valuation of the denominator by \(\lfloor\log_p(6i+2)\rfloor\); the numerator has valuation at least \(1+\lfloor\log_p(6i+5)\rfloor\) by (5). The logarithmic loss preserves overconvergence. Substituting the coefficient formula and its constant term verifies (6).
+
+The connected Frobenius isogeny \([\pi]\) preserves the integral formal affine tube of \(C-\{O\}\) in both inverse-image and direct-image directions. On the special fiber it is relative Frobenius. Its finite flat trace on integral functions lands in \(p\mathcal O\langle C^\circ\rangle\), since the trace on the reduced special fiber is zero at the generic point of its purely inseparable extension, hence everywhere. Trace of differentials commutes with \(d\) in characteristic zero, and \([\pi]_*\omega=\alpha\omega\). Iteration of (6) yields the whole-tube congruence
+\[
+             \alpha^{-k}[\pi^k]_*(F\omega)\equiv h_L\omega
+                                  \pmod {p^{\,k+1}},\quad k\ge0.   \tag{7}
+\]
+It applies to the original \(W\) as well as \(J\). Let \(T=(0,\sqrt d)\), a chosen nonidentity point of \(C[1-\zeta_3]\). The hypotheses on the split study primes make \(T\) rational on reduction (here \(\sqrt d=10\sqrt{-2}\)). Then \(\pi T=T\) on the characteristic-zero CM model as well, by tame torsion specialization. In particular \(p^{-k}\sum_{U\in C[\pi^k]}F(x(T+U)^3)\equiv h_L\bmod p^{k+1}\). This uses \([\pi^k]^*\omega=\beta^k\omega\) and \(\alpha\beta=p\), with all connected translates in the same ordinary tube.
+
+Set \(\delta=1-\zeta_3,\ \kappa=\lambda/\delta\). The division is integral since \(\lambda T=0\). For the following formulas define
+\[
+                 G_{\rm src}\omega=[\delta]_*\Pi b_*(L\,dq/q).
+\]
+On the ordinary complement of \(\delta C(\mathbf F_{p^2})\) this defines a regular integral section, in the sense of restriction used above. At its first digit it is the actual rational differential obtained by using \(\nu_1\); it has at most simple poles at the displayed finite group. Its scalar is invariant under all six units. Commutation of the CM traces and the projection gives \(F\omega=[\kappa]_*(G_{\rm src}\omega)\). On the characteristic-zero prime-to-\(p\) group \(C[\lambda]\), the image of \(\kappa\) is \(C[\delta]\) and its kernel is \(\delta C[\lambda]\): the image of \(\delta\) has index three and has the required cardinality. Hence the two nonzero fibers above \(\pm T\) exhaust the complement, and negation identifies their sums. The trace normalization supplies exactly the factor \(\iota(\kappa)\), the pullback scalar on the chosen differential. In particular (7) becomes
+\[
+ \frac{1}{2\iota(\kappa)p^k}
+ \sum_{V\in C[\lambda]\setminus\delta C[\lambda]}
+ \sum_{U\in C[\pi^k]}G_{\rm src}(V+U)\equiv h_L\pmod {p^{k+1}}.   \tag{8}
+\]
+Indeed \(\kappa\) permutes the connected group. All points in these sums lie in the regular integral domain of \(G_{\rm src}\) by their reductions. For \(k=0\) the left side equals \(F(0)\) exactly. On reduction, for an original point with \((\mathrm{Fr}^2-1)P=T\), its three successive square-Frobenius conjugates are \(P,P+T,P-T\); their images under \(\delta\) agree. The coset in (8) accounts for this actual cubic motion.
+
+## A single fixed tame center for the first digit
+
+There is a positive-density subfamily of the same split study primes on which (8) at \(k=0\) can be evaluated by a residue at one fixed marked point. Choose a sufficiently large auxiliary prime \(\ell\equiv1\bmod12\) and an \(\ell\)-torsion point \(Q\ne O\) in characteristic zero. Require \(\pi\bmod\ell=aI\), where \(a^2=-1\bmod\ell\). These additional Frobenius conditions are compatible with the fixed splitting and any original finite Frobenius conditions. Indeed the CM image over the fixed coefficient/old field contains a fixed congruence subgroup of \((\mathcal O_K\otimes\widehat{\mathbf Z})^\times\), by CM reciprocity. Thus at sufficiently large \(\ell\) its full \(\ell\)-factor can be varied with the fixed old restrictions unchanged. Choosing the scalar ensures stability under the two rational CM orientations; Chebotarev gives positive density. If the original hypotheses include \(H^2\ne1\), the discarded primes \(a_p(C)=\pm1\) have density zero by the same open CM image and the density of a trace fiber modulo growing auxiliary powers (use the Hasse bound for \(a_p\equiv\pm1\bmod p\)). Write \(q=p^2\) in this paragraph and subsequently. We have \(Q^q=-Q,\ T^q=T\), where on points the exponent denotes arithmetic \(q\)-power Frobenius of coordinates.
+
+Define on \(C\)
+\[
+ f(P)=\frac{y(P)-\sqrt d}{y(P)+\sqrt d},\qquad
+ V(P)=f(P-Q)f(P+Q),\qquad e=(q-1)/3 .
+\]
+These functions are normalized to have value 1 at \(O\) in the case of \(f\) and \(V\); for \(V\) this uses \(f(-P)=1/f(P)\). The divisor of \(f\) is \(3[T]-3[-T]\). The four support points of \(\operatorname{div}V\) are \(T\pm Q,-T\pm Q\), all distinct, and all outside \(C(\mathbf F_q)\). The function \(V\) is \(\mathbf F_q\)-rational and is invertible at every rational point. The divisor \((\operatorname{div}V)/3\) has class \(4T=T\) in \(\operatorname{Pic}^0(C)\); equivalently \(V/f^2\) is a cube, as its divisor divided by three has trivial class and its value at \(O\) is 1. Normalizing a function for this principal divisor at \(O\) gives the stated identity over \(\mathbf F_q\). The reduced Tate pairing identifies the character
+\[
+           P\longmapsto V(P)^e,\qquad P\in C(\mathbf F_q),
+\]
+with evaluation against \(T\). Indeed the divisor \([P]-[O]\) avoids the full support, and its two evaluations of \(V\) give the displayed expression. Perfection on \(C(\mathbf F_q)/3\) paired with \(C(\mathbf F_q)[3]\) makes this character nontrivial. Functoriality and \(\bar\delta T=0\) show that its kernel contains \(\delta C(\mathbf F_q)\), which has index three and so is the whole kernel.
+
+Let \(m_\lambda\) have divisor
+\(\sum_{P\in C(\mathbf F_q)}[P]-M[O]\).
+The group sum is \(O\): by cancellation only the two-primary involutions could contribute, and the \(\mu_3\)-stable subgroup of \(C[2]\) is either zero or all of it. One can normalize a leading coefficient to define the function over \(\mathbf F_q\). At this digit take \(G_{\rm src}\) on the special fiber and put \(H_*=G_{\rm src}(2-V^e-V^{-e})\). The scalar factor vanishes to order at least two wherever the character is trivial. Hence at the possible simple poles of \(G_{\rm src}\) on \(\delta C(\mathbf F_q)\), including \(O\), the product is regular and vanishes. On the two nontrivial cosets it equals \(3 G_{\rm src}\). The residue theorem for \(H_*\,d\log m_\lambda\) now gives
+\[
+ F(0)=-\frac{1}{6\iota(\kappa)}
+       \sum_{S\in\{T+Q,T-Q,-T+Q,-T-Q\}}
+                  {\rm res}_{S}(H_*\,d\log m_\lambda)\pmod p.      \tag{9}
+\]
+There are no further poles. The equalities under negation and \(q\)-Frobenius reduce this sum to twice the trace from \(\mathbf F_{q^2}\) of the residue at \(S=T+Q\), extending externally the fixed old coefficient field in the semilinear comparison. More explicitly, apply \(q\)-Frobenius on geometric data while fixing the old coefficients; the rational maps and the geometric kernels are over \(\mathbf F_q\). When the input coefficients already lie in \(\mathbf F_q\) this is literally the field trace. In general use the linear extension of this operation from the geometric coefficients.
+
+A fixed elliptic cubic cover makes the coefficient and its kernel explicit. The normalization of \(z^3=V(P)\) is connected because \((\operatorname{div}V)/3\) has nontrivial class; it is finite étale and genus one since all multiplicities are divisible by three. Use its point above \(O\) with \(z=1\). At any point above \(S=T+Q\) the variable \(z\) is a uniformizer and \(V=z^3\). Consequently
+\[
+ {\rm res}_S(H_*\,d\log m_\lambda)
+   =-[z^{q-2}]\;G_{\rm src}(P)\,K(P)\frac{\omega}{dz},\qquad
+                       K=D_0\log m_\lambda,\quad D_0=2y\,d/dx.    \tag{10}
+\]
+The result is independent of the chosen point over \(S\). Equivalently the coefficient is the \(q\)-th power of the value of \(C_{\rm abs}^2(zG_{\rm src}\,d\log m_\lambda)/dz\) at that point. This follows by taking the residue of \(z^{-q}(zG_{\rm src}\,d\log m_\lambda)\) and applying the absolute Cartier operator twice, including its action on coefficients.
+
+In fact the moving Miller function itself can be removed from (10). Put \(H=\alpha\bmod p\), \(R=D_0^{p-2}x\). In the function field of \(C/\mathbf F_p\) one has the exact identity
+\[
+ K(P)=\frac{y(P)+y(P)^q}{x(P)-x(P)^q}-R(P)^p-HR(P).               \tag{11}
+\]
+Here is a verification including the marking and the constants. For a characteristic-zero point \(U\) of order prime to \(p\), let \(a_U=E_1^*(U)\) in the Néron normalization of this Weierstrass model. Its reduction at any nonidentity prime-to-\(p\) point is integral and Galois-equivariant. For example choose an integer \(c\equiv1\bmod\operatorname{ord}(U)\) with \(p\nmid c(c-1)\), and use \(D_0\log\theta_c(U)=c(c-1)a_U\). The normalized divisor of this smoothing has support in \(C[c]\); even if \(U\) has order dividing \(c-1\), it is outside that support. The resulting logarithmic derivative is integral there on the good model. Its definition commutes with residue-field Frobenius. On reduction
+\[
+                         a_U^p-Ha_U=R(U).                           \tag{12}
+\]
+For an algebraic proof, take an integer \(N\) killing \(U\), \(p\nmid N\). A Miller function of divisor \(N[U]-N[O]\) has normalized logarithmic derivative \((g_U-a_U)\omega\), \(g_U(P)=(y(P)+y(U))/(x(P)-x(U))\), by the reduced zeta addition formula. Apply the logarithmic derivative identity \(v^p=Hv-D_0^{p-1}v\), use \(D_0g_U=x(P)-x(P-U)\) and take the constant Laurent coefficient at \(O\); \(R\) is odd, while the explicit quotient \(g_U\) has zero constant term since \(x=s^{-2}+O(s^2),\ y=-s^{-3}+O(s)\). This is the same argument as for the genuine rational-point residues in [the fixed-center comparison](../notes/2026-12-08-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md); it applies over the algebraic closure before imposing any \(q\)-rationality.
+
+The characteristic-zero normalized division function for \([\lambda]\) has divisor \(\sum_{U\in C[\lambda]}[U]-M[O]\) and logarithmic derivative \((\lambda a_{\lambda P}-M a_P)\omega\), using the CM differential embedding for the scalar \(\lambda\). This follows from the complex sigma division formula, or directly because the nonholomorphic terms of the reduced zetas cancel, the residues at every pole agree, and negation eliminates the possible constant holomorphic differential. Since the kernel is étale, the logarithmic derivative specializes to \(d\log m_\lambda\). At a tame marked point off the displayed poles, \([\pi^2]P\) reduces to \(P^q\), and \(a_{[\pi^2]P}\) reduces to \(a_P^q\) by equivariance and prime-to-\(p\) lifting. The addition formula gives \(a_{\lambda P}=a_{[\pi^2]P}-a_P+(y^q+y)/(x^q-x)\) after reduction. Finally \(\iota(\lambda)=-1,\ M=1-H^2\bmod p\), and (12) gives \(a_P^q-H^2a_P=R(P)^p+HR(P)\). Substitution proves (11) on the dense set of prime-to-\(p\) marked points, hence everywhere.
+
+Since \(S^q=T-Q\ne \pm S\), the denominator \(x(S)-x(S^q)\) is a unit. Through the entire coefficient window of (10), \(x(P)^q,y(P)^q\) may therefore be replaced by the fixed coordinates \(x(T-Q),y(T-Q)\); their errors have order at least \(q\) in \(z\). The kernel used in (10) is thus
+\[
+             g_{T-Q}(P)-R(P)^p-HR(P)\pmod {z^{q-1}}.              \tag{13}
+\]
+The point and its cubic cover are fixed across this positive-density subfamily. The original \(G_{\rm src}\) still occurs with its complete old projection and the unramified Artin–Schreier term \(R\) varies with \(p\). Equations (9)–(13) establish a first-digit equality at that marked fiber. They give no uniform bound on the valuation of the full toric derivative.
+
+Supplement source: `028e0ceb3f251fbea067a51d98feb2b4235bfb37`, blob `ef64a90ea11c6bb5767f1bb81919e228c6e8d0d8`. The initial supplement source `3b2cff92a30a1865ea3d0920a3f87915111f8324` remains its unchanged prefix. The root and literature agents read the complete added arguments (5)–(13), including the corrected constant-Laurent-coefficient statement, on 2026-12-08. The original result and all complete proof arguments are retained.
