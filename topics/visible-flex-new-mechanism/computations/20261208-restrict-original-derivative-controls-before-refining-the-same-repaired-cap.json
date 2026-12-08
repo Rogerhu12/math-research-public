@@ -1,0 +1,31 @@
+{
+  "source_script": "scripts/r940_finish_the_same_repaired_caps_by_restricting_derivatives_before_subdivision.py",
+  "dependency_blobs": {},
+  "previous_summary_member": "summary.json",
+  "previous_binary_member": "actual-annulus-exact-input.bin",
+  "previous_unresolved_member": "rim-unresolved-boxes.txt",
+  "previous_passed_member": "rim-passed-boxes.txt",
+  "previous_run": 48135888390,
+  "previous_unresolved": 803747,
+  "previous_new_passed": 224650,
+  "directed_input_sha256": "1a736d51afb4fa14484b770d07087778b234bd3c4d2ca7682308dbe04fe605f8",
+  "actual_parameter_sha256": "ec824beae42ed06c12339b36a5fc94d52e1c285b2639f2afb1c82c39922add95",
+  "maximum_cell_visits": 2000000,
+  "certificate_seconds": 900,
+  "restore": [
+    {
+      "run": 48135888390,
+      "trigger": "ffd9be46a254afdfb8ad64280368e89b44a534be",
+      "artifact_id": 16202831243,
+      "artifact_bytes": 13141806,
+      "artifact_sha256": "0cfb64b8b5a1272b4072619915608472764927941f15903498fbbc2b7c2c0df4",
+      "members": [
+        "summary.json",
+        "actual-annulus-exact-input.bin",
+        "rim-unresolved-boxes.txt",
+        "rim-passed-boxes.txt"
+      ]
+    }
+  ],
+  "scope": "Restore only the 803747 remaining boxes of the bitwise identical true repaired world. The last continuation passed 224650 new leaves and retained 972056 prior ones but depth-34 pure-polynomial position differences suffered interval cancellation. Form every original-cell derivative control net first, then restrict all six jet nets with the same de Casteljau weights; never differentiate rounded tiny position subpatches. This changes interval evaluation only, no world, radius or definition. Preserve all 1196706 paid new-body leaves."
+}
