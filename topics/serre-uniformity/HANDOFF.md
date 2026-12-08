@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生16:24 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生16:40 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
 
 ## 最新已核与恢复
 
@@ -22,7 +22,13 @@ root串行formal及五表，代理HOLD main。最新localcriterion470af14fd82e10
 核验：root与height/global全文21603；真W所有小素边界、完整norm估值、7两级全歧的单共轭轨、特殊j后12f真Frob、纯CRT root群及47有限系数选择均核；root/height精确24次整数证书同。
 
 
-16:33 UTC已启动actual-pull run47995037155的新job147622680705；公pull步骤已成功，私步骤尚未完成，日志端点暂返BlobNotFound，继续退避读取，不把在途任务计成已核回执。16:36 UTC另读公head32d151ba558e7f6211fad5682a2165bc217e999e与私head8d2ff74f2051fba172f739f67fe6b6e1153ddd46三README，blob与已读全同；新actual完成后补核其确切head并登记。
+新actual-pull run47995037155/job147622680705已双仓成功；此前日志暂未出已退避恢复。root在确切公head9be45a5d7dbdfee757d170169ceb417fd0f83067、私head7439037165048c8931e052f66bfc0526ba31f512回读三README，blob与此前全同，仅空差异，无新规。实际完成时刻及已读提交附本次回执；下次公actual pull期限17:33:25 UTC。16:40原生pwd仍报环境不可用，继续规则8后备。
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+principalw bb2d5e9178cf510d36835dd8b5703a435c4c9188的正式证明、五表及H归档共七文件已immutable全文核同；正式blob1615615393a787508f5834bb48e017c397e96373。root正审specialtwist26238/source23f2d687070b7446e95b8ca302d9bc88ebd3fcd4及cyclodiv14741/source4290b1e54e154572bf380d5f24716649d6ea9ec3，未审完不列已证。
+
+
+本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。

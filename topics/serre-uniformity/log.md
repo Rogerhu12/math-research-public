@@ -92,3 +92,7 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 −7原同一全N比较下，用H/C=g(J)、V=(14H⊥)^M、T=radM造两真实W_s=N_k(cV+sTC^M)。每行主理想反号积逐个保v_ℓW_s，迫每个原p出现非标量真Frobenius；两行首p-adic digit不同，必一行有p∤v_ℓW_s且u_ℓ^(p+1)≠1 modp²，落在真D_p且h≥2时原E[p^h]射影阶含p^{h−1}。两W奇支持互素。7处两次全歧证明同一全局L_s/k次数2M；全部重数恰Σf_w v_w(J−jF_s)，含重根/特殊j/坏模型；每p真载体给该同一F_s不可约，7处纯CRT幺幂及满det给完整GL₂(Z/M′)，只删47；显式23个系数选一行补全47及全部M。无小D、密度或支撑假设；新局部/类群所得−7全比较同样适用，任大D/M仍未上界。
 核验：root与height/global全文21603；真W所有小素边界、完整norm估值、7两级全歧的单共轭轨、特殊j后12f真Frob、纯CRT root群及47有限系数选择均核；root/height精确24次整数证书同。 新actual-pull job147622680705公步骤成功/私在途，16:36三README于已记head核同；待正式日志回执即补核并推。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：principalw七文件不可变全文核同；新actual-pull双仓完成，精确head三README回读同blob，只空差异。
+16:40原生pwd仍不可用；root审specialtwist/cyclodiv，height查重撤回旧signed-sixth，继续新共同二次完整层，不重复登记。
+实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
