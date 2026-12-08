@@ -572,6 +572,34 @@ def audit_true_diameter_column(model,full,cfg,out):
     save(out/"new-true-diameter-and-three-rolling-pair-derivative-audit.json",report)
     emit("ACTUAL_C2_DISK_FREE_DIAMETER_DERIVATIVE_AUDIT",**report)
 
+def fit_one_positive_ray_field(full,model,out,tag):
+    """Price one constant diagonal flow on the complete actual finite field."""
+    X=full["X"];N=full["N"];v=N*(X-model.r*N)
+    n=len(X);A=sparse.hstack((-sparse.csr_matrix(v),np.ones((n,1))),format="csr")
+    objective=np.array([0.,0.,0.,-1.])
+    fit=linprog(objective,A_ub=A,b_ub=np.zeros(n),
+        A_eq=np.array([[1.,1.,1.,0.]]),b_eq=np.array([3.]),
+        bounds=[(1e-4,None)]*3+[(None,None)],method="highs")
+    report=dict(stations=n,status=str(fit.message),success=bool(fit.success),
+        continuous_transversality_or_focal_bound_claimed=False,
+        no_physical_field_or_metric_parameter_changed=True)
+    if fit.success:
+        dyadic=np.rint(np.asarray(fit.x[:3])*2**20)/2**20
+        if np.min(dyadic)<=0:raise ArithmeticError("Rounded ray matrix lost positive definiteness")
+        values=v@dyadic;index=int(np.argmin(values))
+        report.update(diagonal_matrix=dyadic.tolist(),
+            exact_binary_denominator=2**20,
+            minimum_actual_sampled_support=float(values[index]),
+            minimum_support_station=index,
+            support_station_world_position=X[index].tolist(),
+            normal_radius=model.r,
+            actual_sampled_maximum_abs_curvature=full["report"]["max_abs_curvature"],
+            true_continuous_theorem="R940-one-positive-linear-ray-field-and-the-focal-bound-can-certify-all-nonlocal-offsets-of-a-closed-sphere")
+    save(out/("actual-single-positive-ray-field-"+tag+".json"),report)
+    emit("ACTUAL_C2_DISK_SINGLE_POSITIVE_RAY_FIELD",tag=tag,**report)
+    return report
+
+
 def main(cfg,root,out):
     began=time.perf_counter();out.mkdir(exist_ok=True);cfg=dict(cfg)
     parent_path=next(root.rglob(cfg["parent_member"]))
@@ -622,6 +650,7 @@ def main(cfg,root,out):
     if not cfg.get("true_waist_column_audit_already_retained",False):
         P.audit_true_waist_parameter_columns(model,full,cfg,out)
     full=complete_metric(model,full,cfg);initial=full["report"].copy()
+    fit_one_positive_ray_field(full,model,out,"restored-actual-parent")
     save(out/"actual-geometric-25-step-disk-and-radial-baseline.json",initial)
     emit("ACTUAL_C2_DISK_STRICT_RADIAL_BASELINE",
         prior_geometry_steps=model.prior_geometry_steps,prior_joint_steps=prior_joint,**initial)
@@ -830,6 +859,7 @@ def main(cfg,root,out):
         if not success and len(work)==len(state["z"]) and len(model.retained_ball_pair_keys)==pairs_before:
             stop="no strict actual metric decrease and no new material station; actual endpoint saved";break
     export(model,full,work,out,accepted)
+    fit_one_positive_ray_field(full,model,out,"final-actual-parent")
     result=dict(initial=initial,final=full["report"],prior_geometry_steps=model.prior_geometry_steps,
         prior_joint_steps=prior_joint,new_joint_steps=accepted,total_joint_steps=prior_joint+accepted,
         seconds=time.perf_counter()-began,working_stations=len(work),stop=stop,

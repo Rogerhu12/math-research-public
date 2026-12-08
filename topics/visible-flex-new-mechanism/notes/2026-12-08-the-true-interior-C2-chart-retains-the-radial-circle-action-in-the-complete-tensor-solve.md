@@ -42,3 +42,7 @@
 - 真闭腰/所有移动足源沿6e8c2b798faab4adc7813318fc0f25549d8e05b7；原有限球心几何85eafef90b8ca0c7865a9b2d2acff46bff052a12与端点73dc14a4dc6838598532e4525e9ea462fb53eb1b保留。
 
 下一原生只接48017359115实际最后场并在回执中明确参数计数、完整误差与所有原门；此刻不声明已原生执行新图、已达ppm或已完成。
+
+## 同一完整实体的单点法管候选
+
+主源同时在恢复父和最后接受场各取一次完整真X/N，以trace(A)=3、A对角正且N·A(F−rN)的最小值最大化，得到一个固定二进制有理A。它直接使用[已证明的正线性流法管准则](../results/R940-one-positive-linear-ray-field-and-the-focal-bound-can-certify-all-nonlocal-offsets-of-a-closed-sphere.md)的单点条件，0次额外PDE，不改变候选场也不增加接受门。当前输出仅为全部有限站的余量；最终仍需对连续域的该余量及焦界给出包络。
