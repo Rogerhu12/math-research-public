@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追原联合矩阵与Hankel预算，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-miller-surface-122-20261208.md)逐字保留截至122及source48的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中124评论7532015541、123评论7531897068、122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追原联合矩阵与Hankel预算，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-miller-surface-122-20261208.md)逐字保留截至122及source48的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中125评论7532050024、124评论7532015541、123评论7531897068、122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -24,7 +24,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第124：原q核在S/F4的真实Vélu第八jet给原四色；三个符号在同一属2 Artin盖上读取，connected S[4]精确保旧c(M)，S[4q]同时给完整未平方Weil指数乘积。全48转移由固定3/73表逐项给出，全部2333664态独立核出每条q线反号数8至40；完整配对保所有scalar，正传输余积仍待算。 提交dbabbb37ffb4fcab26a0d220d72525ec240e3487。
 
-第125：逐原β的F9各向同性测试及真实九点范数避撞，经一个完整固定证人给正密度q上T(O)=1；原D=divT的全交积与C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，先字面消a(q−1)旧项，余仅两真Lang-shift norm、i图和constant leg；尚未识别原固定iP除子。 本提交。
+第125：逐原β的F9各向同性测试及真实九点范数避撞，经一个完整固定证人给正密度q上T(O)=1；原D=divT的全交积与C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，先字面消a(q−1)旧项，余仅两真Lang-shift norm、i图和constant leg；尚未识别原固定iP除子。 提交11b9fc74bfac71dce19d00a2475462fb00f157c3。
+
+第126：全48原标按真实Γ作用分成12个四色环，逐环保齐次常数，故完整B=D¹²。规范D再等同唯一真实h=k选集上的固定函数[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]的总积八次方；选集大小#E1(Fq)/8，常数18/73、边界和所有原q+1行全付。D与原C的一般比较仍未证明。 本提交。
 
 ## 正在继续的原对象
 
@@ -50,8 +52,8 @@ native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-pr
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: cbf5a54abc306b297d35fcfa89d4a47d201851fb
-- api_fallback_checked_utc: 2026-12-08 21:37:42 UTC
+- api_fallback_checked_commit: a699aa5641126632ad35361deb4aa900358977ba
+- api_fallback_checked_utc: 2026-12-08 21:47:56 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source47后global复查issue84，已登记2098f8fd/7528822908直接沿用；没有已证明的全有限处净预算或跨p非零。122已完成根审与original独审，重点继续交积T(t)的完整零极除子，不能把T(Q)与J(O,O)直接等同。
@@ -65,3 +67,5 @@ Bachmann v1四Lemma的本轮复读已对上[早期登记](notes/literature-statu
 123真实whole-matrix、large-prime joint gcd、ordinary/inert/arch各处账均已root/global独审。21:25 REST共享配额耗尽后退避，21:30:55恢复；此间保全文并继续证明，无遗漏actual pull。下一同步仍22:12/22:14 UTC前。
 
 125完整固定证人的素性、12旧符号、四个Fq²纤维及θ U/θ V均由root独立BigInt群律复算；全文root/original独审。21:35复查openai/math与Hexagon：新索引命中低corank或变曲线固定3-primary范围，未提供本题固定两曲线的水平定理，未把未经公认外论作黑盒。
+
+126已root逐式审及global全文独审，12个四色环由独立MJS重建；有限D=C核验不作一般证明。native21:43仍不可用；source49提前随本提交请求existing两库partial clone/pull，日志未读前不记成功。

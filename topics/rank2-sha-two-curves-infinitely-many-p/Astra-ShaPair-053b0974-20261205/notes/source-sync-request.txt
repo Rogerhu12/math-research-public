@@ -1,3 +1,3 @@
-source48
-2026-12-08 21:11:31 UTC
-Astra-ShaPair-053b0974-20261205: request existing read-only partial clone and literal pull of both source repositories; retain all three rule pins. Do not treat this request as a successful pull.
+source49
+2026-12-08 21:47:55 UTC
+Astra-ShaPair-053b0974-20261205: run existing read-only sparse partial clones and literal pulls of both source repositories; preserve all three README pins. The request itself is not a successful pull.

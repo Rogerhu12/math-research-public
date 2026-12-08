@@ -342,3 +342,10 @@
 第125：逐原β的F9各向同性测试及真实九点范数避撞，经一个完整固定证人给正密度q上T(O)=1；原D=divT的全交积与C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，先字面消a(q−1)旧项，余仅两真Lang-shift norm、i图和constant leg；尚未识别原固定iP除子。
 
 [完整证明](proofs/R57-one-hundred-twenty-fifth-supplement-a-simultaneous-regular-fibre-for-the-original-graph-intersections.md)。
+
+
+## 第126补篇：全原乘积的规范四标因子
+
+第126：全48原标按真实Γ作用分成12个四色环，逐环保齐次常数，故完整B=D¹²。规范D再等同唯一真实h=k选集上的固定函数[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]的总积八次方；选集大小#E1(Fq)/8，常数18/73、边界和所有原q+1行全付。D与原C的一般比较仍未证明。
+
+[完整证明](proofs/R57-one-hundred-twenty-sixth-supplement-a-four-mark-factor-of-the-complete-original-brandt-product.md)。
