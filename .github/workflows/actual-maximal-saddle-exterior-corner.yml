@@ -1,0 +1,37 @@
+name: Certify the actual maximal saddle solid at one complete physical two-contact locus
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-certify-the-genuine-two-contact-obstruction-on-the-actual-maximal-positive-star-initial-solid.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  physical-corner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Verify the complete physical fillet and the entire thick spherical arc
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for item in 8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d:mounted.py fd128008551af8365c82aaca549c86af9f1e2b92:separator.py 4772761d9a54b0902ddbf9161d523badfb98ae4d:proof.py; do
+            hash="${item%%:*}"
+            file="${item#*:}"
+            gh api repos/${{ github.repository }}/git/blobs/"$hash" --jq .content | base64 -d > "$file"
+            test "$(git hash-object "$file")" = "$hash"
+          done
+          python -m pip install python-flint numpy
+          OPENBLAS_NUM_THREADS=1 python proof.py body/hard-outer.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-free-corner-and-global-exterior-radius-obstruction
+          path: proof/
