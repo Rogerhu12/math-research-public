@@ -1,0 +1,59 @@
+name: Explicit signed radial action and material mass
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-signed-action-mass.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_signed_action_mass.py'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_signed_action_mass.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+      - name: Pull the two rule files and identify this calculation
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48106058654
+          pattern: 'counter-wave-*-48106058654'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/signed-wave
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48106058654
+          artifact-ids: '16189166166'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/signed-wave/clock
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          dir=topics/visible-flex-exact-nearby/notes
+          python "$dir/r508_physical_material_integral/r607_signed_action_mass.py" "$RUNNER_TEMP/signed-wave" "$dir/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json" | tee "$RUNNER_TEMP/signed-mass.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 'signed-action-mass-${{ github.run_id }}'
+          if-no-files-found: error
+          retention-days: 2
+          path: ${{ runner.temp }}/signed-mass.txt
