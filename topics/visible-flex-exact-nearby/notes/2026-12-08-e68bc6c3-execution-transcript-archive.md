@@ -13,3 +13,7 @@ Both complete original files remain at ordinary commit 20d5dd003c204cbd7b86a9837
 ## Rule-read ledger volume
 
 The full ledger through the 19:28 actual pull remains at [ordinary commit 2f155ddad4b0858d80850c33792ddbdaabdb4f67](https://github.com/Rogerhu12/math-research-public/blob/2f155ddad4b0858d80850c33792ddbdaabdb4f67/topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md), blob 26429d288888c859ede7bd936caa81fb2770abcd, 11191 bytes, SHA256 4b869dc20f03d187eed51e4fc2f28c4b299ec8a5f8d7e36d27e1b880b9f675a7. Its replacement retains the exact link and adds later actual pulls. This volume change touches navigation and execution records only; mathematical result bodies, sources and scientific payloads remain in place.
+
+## Result-navigation volume at 20:01 UTC
+
+The complete previous results.md is pinned at ordinary commit 56a97ce8dcde93be786be1ce074e46ce17be3ff9, blob 0cdb9a926a0ae0689f6c284081626a6b15b104f5, 12467 bytes, SHA256 bef520358d8c9c09989f51f1c836162d78916aa8d1f7212b18d551e0c49d1661. The current 7306-byte replacement 0d42c647cd71d8a4a1fe2d573dc039e12179feaa retains that exact recovery link and the current scientific scope, freeing 5161 bytes. Every linked mathematical result, source and scientific receipt remains at its original path. Restore the full previous navigation text with git show 56a97ce8dcde93be786be1ce074e46ce17be3ff9:topics/visible-flex-exact-nearby/results.md.
