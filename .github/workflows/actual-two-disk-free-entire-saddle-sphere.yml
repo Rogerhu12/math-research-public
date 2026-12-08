@@ -1,0 +1,50 @@
+name: Fit the complete new two-disk saddle sphere at all times
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-new-entire-elliptic-saddle-and-small-separate-sphere-time-gram.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  whole:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0, 1]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      CASE: ${{ matrix.case }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/computations/r940-new-entire-elliptic-saddle-and-small-separate-sphere-time-gram.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore five pinned source blobs and verify contents
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r filename sha; do
+            gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$sha" --jq .content | base64 -d > "$filename"
+            test "$(git hash-object "$filename")" = "$sha"
+          done < <(jq -r '.source_blobs|to_entries[]|[.key,.value]|@tsv' 'topics/visible-flex-new-mechanism/computations/r940-new-entire-elliptic-saddle-and-small-separate-sphere-time-gram.json')
+      - name: Evaluate the true full family and its physical derivatives
+        run: |
+          set -euo pipefail
+          python -m pip install numpy scipy
+          python -u fit.py "$CASE"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-new-two-disk-all-time-saddle-case-${{ matrix.case }}
+          path: result/
+          if-no-files-found: warn
