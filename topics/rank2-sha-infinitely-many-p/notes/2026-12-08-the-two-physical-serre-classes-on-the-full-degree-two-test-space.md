@@ -2,6 +2,8 @@
 
 Work on \(E:y^2=x^3+1\) in the original coordinate \(dz=dx/(2y)\), with \(\delta^2=-3,\ \omega=(-1+\delta)/2,\ R=\Omega/3\bmod\Lambda\). Thus \(R\in E[3]\setminus E[\delta]\), \(x(R)^3=-4\), and \(y(R)^2=-3\). The two inputs are the complete positive binary comparisons of \(E_{-648}\times E_{81}\) and \(E_{-648}\times E_{324}\). Their separate axis readings are the original \(E_{-200}\) and \(E_{225}\) functions in common degree 360. We compute their action on the entire degree-two test space, its integral Serre dual, and the top two local pole orders. [First comparison and the complete degree-360 integral lattice](../results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md), [third rank-two curve and the separate axes](../results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md).
 
+The initial source used the old degree-72 second-coordinate slopes directly in the degree-two operator. Equations (1), (4), (5b), and (5d) below include the required substitution by 6. In particular the coefficient on input order \(h\) has its own factor \(6^{n-h}\). The obstruction statements use the corrected operators throughout.
+
 ## Both genuine degree-two test vectors
 
 For \(q\ne O\) write \(S_q(t)=\exp(-\bar q t/A)\sigma(q+t)/\sigma(q)\) with the original reduced convention and \(A=\operatorname{area}(\Lambda)/\pi\). Distinguish this normalized degree-one translate from the degree-two test section \(S=\sigma^2\). Write \(X=\sigma^2 x\). Then
@@ -15,7 +17,7 @@ We use the actual first old single-center function in its derivative normalizati
 \[
  U(z)=\frac{\sigma(9z)}{9 S_{-R}(3z)},\qquad U(0)=0,\quad U'(0)=1 .
 \]
-For the new axes put \((a_1,b_1)=(1,2),\ (a_2,b_2)=(2,-1)\). A simultaneous nonzero fixed diagonal rescaling of the two input basis vectors and fixed nonzero output scales will be understood. We specify the rescaled operator explicitly. Put
+For the new axes put \((a_1,b_1)=(1,12),\ (a_2,b_2)=(2,-6)\). Here the second slopes contain the factor 6 which takes the original degree-72 variable to the degree-two test variable. Thus the polarizations on the two axes are respectively \(72+2\cdot12^2=360\) and \(72\cdot2^2+2\cdot6^2=360\). A simultaneous nonzero fixed diagonal rescaling of the two input basis vectors and fixed nonzero output scales will be understood. We specify the rescaled operator explicitly. Put
 \[
   \mathcal W G(t)=\omega^2\,\mathcal T_{\omega^2 R}^{2}(\varrho_{\omega^2}G)(t)
                -\omega\,\mathcal T_{\omega R}^{2}(\varrho_{\omega}G)(t),
@@ -29,7 +31,7 @@ Its normalization below divides by \(D_R=(\mathcal T_R^2 S)(0)\). With \(\mathca
 
 To verify (1) on the full physical input, pull the low odd 3-projector back to the old coordinates and keep the two actual six-element graphs \(h/g=-\omega,-\omega^2\). At new high index \(k=1\) the two old pairs are \((g,h)=(-\omega,\omega^2),(-\omega^2,\omega)\). The common inverse Weyl phases, including the odd sign, are \(\omega^2,-\omega\). On the 81 input the high coefficient at \(\omega k\) gains \(\omega^2\) and cancels the inverse half-pairing. After converting to the single-center \(X_R=\mathcal T_R^2 X\), this gives \(\omega^2 X_R(\omega t)-\omega X_R(\omega^2t)\). On the 324 input the high coefficient gains \(\omega\) at \(\omega k\). The additional factor on the old graph is \(\omega^2\), canceled by the factor \(\omega\) in the rotation of the translated \(S\)-line. At the two base pairs the conversion gives \(h^{-2}\) times the inverse phases. For \(S_R^{\rm row}=\mathcal T_R^2 S\) the resulting expression is \(\omega S_R^{\rm row}(\omega t)-\omega^2 S_R^{\rm row}(\omega^2t)\). In each case use \((\mathcal T_R G)(ut)=\mathcal T_{\bar u R}(\varrho_uG)(t)\) to recover precisely \(\mathcal WG\) on this basis. The forward odd 3-projection coefficients in the two cases are opposite and nonzero, from \((\omega-\omega^2)/2\) and \((\omega^2-\omega)/2\). This is one fixed diagonal rescaling, common to the two axes. The two sign-paired dyadic eigenlines and the two inverse 5-adic cubics are those of the original comparisons. No projection at a new prime or change of a single output frame is used here.
 
-For example, before the fixed scale of each input is applied, the binomial convolution in the first axis has weights \(2^b e_{j,b}\) for \(b\) derivatives of the second single-center function. In the second axis these are \((-1)^b2^{n-b}e_{j,b}\). In residues \(b=0,1,2\bmod3\), \(e_{X,b}=(-\delta,0,\delta)\) and \(e_{S,b}=(\delta,-\delta,0)\). These formulas concern degrees \(6\mid n\). The nonzero fixed axis constants from the two binary identities now give
+For example, before the fixed scale of each input is applied, the binomial convolution in the first axis has weights \(2^b e_{j,b}\) for \(b\) derivatives of the second single-center function in its old variable \((\mathcal T_R^2G)(6z)\). In the second axis these are \((-1)^b2^{n-b}e_{j,b}\). In residues \(b=0,1,2\bmod3\), \(e_{X,b}=(-\delta,0,\delta)\) and \(e_{S,b}=(\delta,-\delta,0)\). These formulas concern degrees \(6\mid n\). The nonzero fixed axis constants from the two binary identities now give
 \[
  \begin{array}{c|cc}
  & X & S\\ \hline
@@ -66,7 +68,7 @@ In the rational-function realization \(P\in L(2[O])\), these are polar parts for
 
 Here the individual representatives themselves are integral through the order needed in (4). For detail, the complete fixed-frame recurrence for any section in an even degree \(m\) with trivial semicharacter gives integral \(j_i\) outside fixed primes. At an inert prime it gives \(j_p=0\bmod p\) and \(j_{p+1}=m\kappa_pj_0\bmod p\), using the unrestricted input on the half-period chart. The formula at the half-period uses that the odd derivative \(\partial^{p-2}x\) vanishes there. The normalized \(U\) lives on the degree-72 line by the actual single-center pullback, with zero initial value. It follows that \([z^i]U\) is integral for \(0\le i\le p+1\). The section \(S_{\xi R}(6z)^2\) lives on that degree-72 line as well, since pullback by 6 kills its flat three-torsion character. Its coefficients through \(p\) are integral by the \(j_p\) identity. The possibly nonintegral next coefficient multiplies \(U(0)=0\) in (4). All displayed argument scalings are units outside \(2,3\). To pass from the invariant logarithm to an algebraic parameter \(v=x^{-1/2}\sim t\) based at the identity of the translated disk, \(t=vA(v^6)\) and \(dt=(1+v^6)^{-1/2}dv\). The coefficients needed through order \(p+2\) of \(t\) are integral: their only possible moving divisors are \(6j+1\), and \(p\equiv5\bmod6\) so the degree \(p\) term is absent. The same holds for the truncated inverse powers of \(t/v\) used in the polar parts. Since \(n!/p\) is a unit, this proves separate integrality, including the residue term, at both \(Q_\xi\). [Restricted-power formula (5) and its Cartier constants](2026-12-08-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md).
 
-In particular the two individual polar parts have orders \(p+1\): the coefficient of \(t^{-p-1}dt\) is \((n!/p)w_\xi a_s(\xi b_s)^p\). In their *sum over the two axes at one point*, the two leading coefficients cancel modulo \(p\), since \(2^p-2=0\bmod p\). In the following coefficient all terms involving \(S'_{\xi R}(0)\) carry this same factor. The coefficient of \(t^{-p}dt\) of the sum is therefore
+In particular the two individual polar parts have orders \(p+1\): the coefficient of \(t^{-p-1}dt\) is \((n!/p)w_\xi a_s(\xi b_s)^p\). In their *sum over the two axes at one point*, the two leading coefficients cancel modulo \(p\), since \(12^p-2\cdot6^p=6^p(2^p-2)=0\bmod p\). In the following coefficient all terms involving \(S'_{\xi R}(0)\) carry this same factor. The surviving quadratic term has a factor \(6^{p-1}=1\bmod p\). The coefficient of \(t^{-p}dt\) of the sum is therefore
 \[
         \frac{n!}{p}w_\xi\,\xi^{p-1}\frac{U''(0)}2
                       (2^{p-1}+4)\pmod p .                           \tag{5}
@@ -86,14 +88,14 @@ Write \(K_p=n!/p\), a unit, and \(u_j=[t^j]U\). In particular \(u_2=-3r,\ u_3=18
 \[
  K_p w_\xi\,\xi^{\,n-j}
        \sum_{h=1}^j u_h\,\xi^{-(j-h)} b_{j-h}
-                \left(2^{\,n-h}+(-1)^h2^h\right),                    \tag{5b}
+                6^{\,n-h}\left(2^{\,n-h}+(-1)^h2^h\right),                    \tag{5b}
 \]
 since \(S_{\xi R}(t)=S_R(t/\xi)\). At \(j=3\), \(b_1=-2r\), and the coefficients of the surviving order-\((p-1)\) pole, divided by \(K_p\), are
 \[
-        r^2(30\omega^2-135\omega),\qquad
-        r^2(135\omega^2-30\omega).
+        r^2(30\omega^2-\tfrac{45}{2}\omega),\qquad
+        r^2(\tfrac{45}{2}\omega^2-30\omega).
 \]
-Their difference is \(105r^2\), a unit after excluding fixed primes. This difference can be removed by a multiple of \(f^{p-3}g\,dz\), since its two leading coefficients are opposite. A multiple of \(f^{p-1}dz\) removes the common leading coefficient. Both corrections vanish to order at least two at \(O\).
+The cubic input carries the additional factor \(6^{p-2}=1/6\bmod p\). Their difference is \(-15r^2/2\), a unit after excluding fixed primes. This difference can be removed by a multiple of \(f^{p-3}g\,dz\), since its two leading coefficients are opposite. A multiple of \(f^{p-1}dz\) removes the common leading coefficient. Both corrections vanish to order at least two at \(O\).
 
 There is an exact finite way to keep all lower principal parts, including the simple terms. It applies on either axis and on their sum. Put \(u=1/f\) at both poles and \(g_+(u)=g|_{A_1}\), so \(g|_{A_2}=-g_+(u)\). Given the two polar parts write \(H_+(u), H_-(u)\) for their coefficients in the invariant differential \(dz\). Define Laurent series
 \[
@@ -111,11 +113,11 @@ Indeed, the total residue of the given pair is \(-2[u]B\), by \(dz=df/g=-u^{-2}d
 
 For the sum of axes there are two *fixed regular germs* in these coordinates, allowing the moving pole order to be isolated. For the point belonging to \(\xi\) let \(\varepsilon_\xi=+1\) at \(A_1\), \(-1\) at \(A_2\). Before reduction define
 \[
- T_\xi(t)= -\varepsilon_\xi w_\xi
-        \frac{4U(t/(2\xi))+U(-2t/\xi)}{t^2}\,S_{\xi R}(t/\xi)^2 .
+ T_\xi(t)= -36\varepsilon_\xi w_\xi
+        \frac{4U(t/(12\xi))+U(-t/(3\xi))}{t^2}\,S_{\xi R}(t/\xi)^2 .
                                                                     \tag{5d}
 \]
-The numerator in parentheses has zero constant and linear coefficients in characteristic zero. In the polar part modulo \(p\) of the two-axis sum in (4), one may replace \(2^n\) by 4, \(\xi^n\) by 1, and \(K_p\) by \(-1\) using the integrality just proved. Furthermore \(t^{-1}-\varepsilon_\xi f\) is regular at the marked point. Hence in multiplying the regular germ in (5d), \(t^{-p}\) can be replaced by \(\varepsilon_\xi f^p\) for polar parts. All required comparisons use only the integral truncations already justified. Express (5d) in \(u=1/f\) at its own point and write \(T_+,T_-\) for these fixed series. The sum in (4) has precisely the polar parts of \(u^{-p}T_\pm(u)dz\) modulo \(p\). As a consequence (5c) for this sum becomes
+The numerator in parentheses has zero constant and linear coefficients in characteristic zero. In the polar part modulo \(p\) of the two-axis sum in (4), one may replace \(12^n,(-6)^n\) by \(144,36\), respectively, \(\xi^n\) by 1, and \(K_p\) by \(-1\) using the integrality just proved. Furthermore \(t^{-1}-\varepsilon_\xi f\) is regular at the marked point. Hence in multiplying the regular germ in (5d), \(t^{-p}\) can be replaced by \(\varepsilon_\xi f^p\) for polar parts. All required comparisons use only the integral truncations already justified. Express (5d) in \(u=1/f\) at its own point and write \(T_+,T_-\) for these fixed series. The sum in (4) has precisely the polar parts of \(u^{-p}T_\pm(u)dz\) modulo \(p\). As a consequence (5c) for this sum becomes
 \[
  \begin{split}
       [u^{p+1}]T_{\rm a}&=0,\\
