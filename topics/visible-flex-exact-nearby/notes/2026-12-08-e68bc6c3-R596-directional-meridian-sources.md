@@ -22,3 +22,28 @@ The [directed assembly](2026-12-08-e68bc6c3-R596-nested-signed-source.mjs) takes
   \Big(\sum_i a_i/w_i\Big)\Big(\sum_i(w_i-w_{i-1})R_i^2\Big).
 \]
 This follows by weighted Cauchy and summation by parts; the checker evaluates both factors with the actual rounded weights.
+
+
+### Eight signed high test functions
+
+Run 47987159212, job 147210290455 evaluates the eight fixed real meridians on the R596 source. The [observer](r508_physical_material_integral/r596_selected_meridian_adjoint.py) uses the literal R581 negative and control quintics, all original R497 signed coefficient rows, the scaled metric row and both frequency ranges of the frozen exterior column. For each test \(q_i\) set \(n_i=\|P_{47..354}q_i\|_{H^1}\). The exact low equations remove its complementary part. The following are upper bounds, with tests numbered from zero.
+
+| Test | Low-field and parameter adjoint norm divided by \(n_i\) | Full R596 source pairing divided by \(n_i\), in units of \(10^{-12}\) |
+|---:|---:|---:|
+| 0 | .094657 | 1.79185 |
+| 1 | .000807062 | 1.03226 |
+| 2 | .094833 | 1.79327 |
+| 3 | .00200244 | 1.04194 |
+| 4 | .000445790 | 1.02934 |
+| 5 | .014355 | 1.14191 |
+| 6 | .00136291 | 1.03676 |
+| 7 | .00307024 | 1.05058 |
+
+The physical tests are the continuous P6 profiles of run 47958852789 with interiors from run 47962796091. The cubic coefficient bank and degree-six tests give exact polynomial products on the common cell refinement. The direct pairings with the two represented quintics also split at all 19,602 nodes. Positive ten-point Gauss integration covers the squares of the resulting degree-nine adjoint coefficients and the signed products of degree at most 15. The observer retains the true multiplication-matrix remainders and both scalar columns. The assembly below restores the endpoint and lift errors separately.
+
+For each low mode, Cauchy pairs the two tested gradient and value coefficients with its true meridional energy. Take the square root of the sum of squares in each of the three low input bands, add the bank radius, and combine those three bounds and the metric/exterior coordinates in Euclidean norm to get the middle column. Multiply by the verified unknown displacement \(8.093\,10^{-12}\). The unevaluated part of the normalized source then costs at most
+\[
+ .0021E_*+8.441\,10^{-13}+1.22\,10^{-13}+3\,10^{-16}
+ + |\xi_*|(5.964888\,10^{-9}+1.17\,10^{-11}).
+\]
+Add the two actual signed represented-field actions with their radii and their scalar-coordinate costs, and add the frozen exterior amplitude bounded by \(4.362\,10^{-14}\) times its computed adjoint. The two formerly broad near-null tests #1 and #3 incur less than \(6.532\,10^{-15}\) and \(1.621\,10^{-14}\) from the unknown meridional displacement. The statement concerns these literal tests at the Cauchy root. Determining their singular spaces there requires a separate inverse estimate.
