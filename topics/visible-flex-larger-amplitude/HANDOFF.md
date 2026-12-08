@@ -50,4 +50,4 @@
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146三份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146前两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 12b9f7ef由已核72ac6e71基准及全部13路径blob字节差精确计本题199910446B、余89554B。Run146 signed-sheets全部源/六阶段/三冻结/三refit/69末审/7mesh已在a14e77ea完整保全后，退其61163B派生观察；原完整报告在e71a6cf1逐字可恢复。新源计预算，不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述12b9f7ef固定H。23:48 UTC宿主transport断开，CLI尚不可创建；API读16b375bf00a2ec57bb4d4271464c56d455c8facf三规相同，不冒actual pull，原生恢复后补拉。
+恢复后实际pull/read（每次立即比较三规）：`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述12b9f7ef固定H。23:48 UTC宿主transport断开，23:59重试仍502、未创建git进程；API读16b375bf00a2ec57bb4d4271464c56d455c8facf三规相同，不冒actual pull，原生恢复后补拉。

@@ -31,3 +31,7 @@ The independently evaluated third-order Cartesian world still develops large int
 |.23|4.72333|84.4019|179644.6|29.96323|5382732|.110314|
 
 At strong amplitude the curvature and diameter fail the thickness condition. At weak amplitude the seven marked points give a small material bound. These parameter values do not establish a whole-surface ppm isometry, a positive image distance, or a thick moving closed example.
+
+## Executed exploratory search budget
+
+The actual original command was `node c3_reference_family.js 800 72053`, using the published source above and seed 72053 rather than its default seed. It returned 571 trackable first-order branches; these need not come from 571 distinct input meridians. Of 249 raw positive cubic prices, 247 had a negative coordinate orientation factor mu. After orienting prices consistently by `sign(mu)`, only ten positive entries remained. The subsequent one-parameter continuation kept mu's sign and required equal signs of the frequency-6 determinant at both endpoints and at each bisection step, excluding a pole from being accepted as a zero. The exploratory assembly used N=10, a fourteen-interval southern-angle scan and 2N assembly; continuation used N=26 before the stated 48/128/256 designs. No original 800-case sweep was repeated for publication.

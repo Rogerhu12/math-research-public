@@ -30,7 +30,7 @@ function run(o={}){
  const avg=(fn)=>data.reduce((t,a)=>t+fn(a)/Q,0),E=avg(x=>x.e),G=avg(x=>x.g),R=avg(x=>x.v),Rt=avg(x=>x.vs),aa=avg(x=>x.a*x.v)/R,S=data.map(x=>x.vs/R-x.v*Rt/(R*R)),z=ft.op(S,-1);
  data.forEach((x,i)=>{const e=x.e/E-1,f=x.f/Math.sqrt(E*G),g=x.g/G-1;max.G=Math.max(max.G,Math.abs((e+g)/2)+Math.hypot((e-g)/2,f));const mix=(x.f/(R*x.v)-(z[i]-z[0]))*R/Math.sqrt(aa),a=x.a/aa-1+mix*mix;max.arc=Math.max(max.arc,Math.abs(a/2)+Math.hypot(a/2,mix));});
  }
- const [s0,z0]=[Math.hypot(...north.meridian[0].slice(0,2)),north.meridian[0][2]],[s1,z1]=[Math.hypot(...north.meridian[1].slice(0,2)),north.meridian[1][2]],d=Math.hypot(s1-s0,z1-z0),mark=s0*s1>=(z1-z0)**2/2&&Math.SQRT2*Math.abs((z0+z1)/2)>2*d?d:Math.abs(s0-s1);
+ const [s0,z0]=[Math.hypot(...north.meridianFrames[0].slice(0,2)),north.meridianFrames[0][2]],[s1,z1]=[Math.hypot(...north.meridianFrames[1].slice(0,2)),north.meridianFrames[1][2]],d=Math.hypot(s1-s0,z1-z0),mark=s0*s1>=(z1-z0)**2/2&&Math.SQRT2*Math.abs((z0+z1)/2)>2*d?d:Math.abs(s0-s1);
  return {eps,Q,N,...(o.exportWorld?{samples:samples.reverse(),cloudNorth:north.cloud,cloudSouth:south.cloud.map(r=>r.map(p=>sum(times(reflect(p),w.lambda),[0,0,H])))}:{}),northRadius:north.edge.r,southRadius:w.lambda*south.edge.r,mark,ref:{Cs:w.Cs,ti:w.th,s:w.s,lambda:w.lambda,mu:w.mu,collar:w.shape,Rerr:w.r-w.north.r,cross:w.cross,peak:w.disp,refC:w.cmax,H},correction:qgrid.map((q,i)=>corr[i].map(z=>Math.hypot(...z))).reduce((x,y)=>x.map((v,i)=>Math.max(v,y[i])),Array(6).fill(0)),max};
 }
 module.exports={word,build,run};if(require.main===module)console.log(JSON.stringify(run(JSON.parse(process.argv[2]||'{}'))));
