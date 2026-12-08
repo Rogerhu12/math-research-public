@@ -97,6 +97,7 @@ function audit(sol,times=[0,.5,1]){
     return B.map(v=>v/Math.sqrt(H));
   });tab[i][j]={g11,g12,g22,D,pr,trows,K};
  }
+ if(sol.receive)sol.receive(tab);
  if(mode==='new')return out;
  const waves=[];
  for(let phase=0;phase<times.length;phase++){
@@ -105,6 +106,7 @@ function audit(sol,times=[0,.5,1]){
   for(let j=0;j<=nq;j++){
    const q=j*k,co=Math.cos(q*angle),si=Math.sin(q*angle),Nscale=3*Math.sqrt(1-x0);
    let state=[mu*rt*r*co,mu*rt*r*si,mu*z0,mu*rt*rx*co,mu*rt*rx*si,mu*zx,-mu*r*si,mu*r*co,0,-zx*co/Nscale,-zx*si/Nscale,rt*rx/Nscale];
+   if(sol.seed)state=sol.seed(j,tau);
    world[0][j]=state.slice(0,3);
    function rates(w,row){
      const [a,b,c]=row.trows[phase],[g,h]=row.pr[0],[v,k]=row.pr[1],n1=(row.g22*a-row.g12*b)/row.D,n2=(row.g11*b-row.g12*a)/row.D,y=w.slice(3,6);

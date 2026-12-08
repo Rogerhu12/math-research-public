@@ -111,3 +111,5 @@
 - R1442 addendum: the same first thick sphere has a finite intrinsic isometry group. Complete interval bounds for its one-sided boundary curvature jet rule out every cylindrical phase outsideπℤ; the flat-core/geodesic argument isolates the identity. This rules out any globally rotational material chart on that frozen surface, without excluding isometric bending to different images.
 
 - [R1443 — Actual Euclidean characteristic collars through a true K sign change](results/R1443-actual-characteristic-collars-through-curvature-zero.md). The remaining two chord equations have a constructive Goursat system; its normalized form preserves genuine R1440 input and crosses K=0. All six original finite budgets independently reproduced. Periodic affine/development compatibility, whole closure and geometry remain open.
+
+- R1443 addendum: a single true positive cap extends to a regular signed polar disk containing a complete closed material latitude, with single-valued all-time Euclidean development. Root reproduced the original base32 and signed32/64/128/192 budgets; finite residuals, quantitative width and the missing outer closure remain explicit.
