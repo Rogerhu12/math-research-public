@@ -1,102 +1,8 @@
-{
-  "kind": "actual_public_genuine_reference_signed_root_forcing_execution",
-  "repository": "Rogerhu12/math-research-public",
-  "run_id": "43692226895",
-  "run_attempt": "1",
-  "workflow_commit": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-  "worker_source_sha256": "fca0aacd7a4c1504f0d0fb9dcec7cd01eb2f2da9c0167542d54dc56b363102ff",
-  "source_budget_source_sha256": "869238d3824927a929b171d6830223d2723864f23149726444afc555b1e7e4d8",
-  "input_manifest_sha256": "4b72d34bb7b4d24195aa135255697a25173bcfb92ff7275e6d8b34c2ffd03597",
-  "reviewed_rules_sha256": "f2661bd5cf5cb006c1f78c64126b3ac065e6bc26a50790545ac443efb5e372bd",
-  "explicitly_read_rules_commit": "137c5a877fb387a82cbde01f084d1fa67ee717aa",
-  "started_utc": "2026-11-15T07:57:50.580695+00:00",
-  "complete": true,
-  "actual_returncode": 0,
-  "readme_checks": [
-    {
-      "time": "2026-11-15T07:57:50.969474+00:00",
-      "before": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-      "after": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-      "actual_diff": "",
-      "explicitly_reviewed_commit": "137c5a877fb387a82cbde01f084d1fa67ee717aa"
-    },
-    {
-      "time": "2026-11-15T07:57:58.933224+00:00",
-      "before": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-      "after": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-      "actual_diff": "",
-      "explicitly_reviewed_commit": "137c5a877fb387a82cbde01f084d1fa67ee717aa"
-    }
-  ],
-  "actual_source_budget_processes": 1,
-  "old_numerical_enclosures_recomputed": 0,
-  "reproducible_data_published_to_repository": false,
-  "reproducible_data_uploaded_to_Releases": false,
-  "new_reproducible_data_artifact_uploaded": false,
-  "full_high_inverse_claimed": false,
-  "final_topic_complete": false,
-  "historical_input_commit": "a3d84d905ce72e3a854874bbe98d119623f3f8de",
-  "actual_verified_input_count": 12,
-  "actual_verified_input_receipts_sha256": "722397b248758dfb16e1758041604cb06a98c29c84c6e826e7127baa2c649630",
-  "actual_input_origins": {
+{"kind":"actual_public_genuine_reference_signed_root_forcing_execution","repository":"Rogerhu12/math-research-public","run_id":"43692226895","run_attempt":"1","workflow_commit":"c7ff35e0ccc7c754942590c8c20af99efed8ebd2","worker_source_sha256":"fca0aacd7a4c1504f0d0fb9dcec7cd01eb2f2da9c0167542d54dc56b363102ff","source_budget_source_sha256":"869238d3824927a929b171d6830223d2723864f23149726444afc555b1e7e4d8","input_manifest_sha256":"4b72d34bb7b4d24195aa135255697a25173bcfb92ff7275e6d8b34c2ffd03597","reviewed_rules_sha256":"f2661bd5cf5cb006c1f78c64126b3ac065e6bc26a50790545ac443efb5e372bd","explicitly_read_rules_commit":"137c5a877fb387a82cbde01f084d1fa67ee717aa","started_utc":"2026-11-15T07:57:50.580695+00:00","complete":true,"actual_returncode":0,"actual_source_budget_processes":1,"old_numerical_enclosures_recomputed":0,"reproducible_data_published_to_repository":false,"reproducible_data_uploaded_to_Releases":false,"new_reproducible_data_artifact_uploaded":false,"full_high_inverse_claimed":false,"final_topic_complete":false,"historical_input_commit":"a3d84d905ce72e3a854874bbe98d119623f3f8de","actual_verified_input_count":12,"actual_verified_input_receipts_sha256":"722397b248758dfb16e1758041604cb06a98c29c84c6e826e7127baa2c649630","actual_input_origins":{
     "exact_public_historical_blob": 7,
     "exact_current_identical_legacy_input": 3,
     "exact_current_text_input": 2
-  },
-  "actual_current_contract_receipts": [
-    {
-      "path": "topics/visible-flex-exact-nearby/results/R133-supplement-signed-first-forcing-and-root-cancellation-for-genuine-common-reference.md",
-      "bytes": 14116,
-      "sha256": "052a0b23535c42523bc25734ed6366fd01a765c6a309b8ca88731b3ffdd707d8",
-      "origin": {
-        "kind": "exact_current_text_input"
-      }
-    },
-    {
-      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_root_Laurent_Taylor_algebra.py",
-      "bytes": 8831,
-      "sha256": "9eb4b99b9a6b569233a3b7c3da80da7d2738c4f0bd18040654ff5b7beace2d4b",
-      "origin": {
-        "kind": "exact_current_identical_legacy_input"
-      }
-    },
-    {
-      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_genuine_reference_signed_root_forcing.py",
-      "bytes": 24947,
-      "sha256": "869238d3824927a929b171d6830223d2723864f23149726444afc555b1e7e4d8",
-      "origin": {
-        "kind": "exact_current_text_input"
-      }
-    },
-    {
-      "path": "topics/visible-flex-exact-nearby/notes/2026-11-15-R133-reviewed-public-CI-rules-reproducible-data.json",
-      "bytes": 3090,
-      "sha256": "f2661bd5cf5cb006c1f78c64126b3ac065e6bc26a50790545ac443efb5e372bd",
-      "origin": {
-        "kind": "exact_current_identical_legacy_input"
-      }
-    },
-    {
-      "path": "topics/visible-flex-exact-nearby/notes/2026-11-15-R133-genuine-reference-signed-root-forcing-CI-inputs.json",
-      "bytes": 6861,
-      "sha256": "4b72d34bb7b4d24195aa135255697a25173bcfb92ff7275e6d8b34c2ffd03597",
-      "origin": {
-        "kind": "exact_current_separately_pinned_manifest"
-      }
-    },
-    {
-      "path": "topics/visible-flex-exact-nearby/notes/2026-11-15-R133-reviewed-public-CI-rules-reproducible-data.json",
-      "bytes": 3090,
-      "sha256": "f2661bd5cf5cb006c1f78c64126b3ac065e6bc26a50790545ac443efb5e372bd",
-      "origin": {
-        "kind": "exact_current_separately_pinned_rules"
-      }
-    }
-  ],
-  "complete_immutable_Python_AST_closure_passed": true,
-  "complete_immutable_Python_AST_file_count": 3,
-  "complete_immutable_Python_AST_inventory_sha256": "2b732202b15bf773508e296c7836e0ad481b5e31e6900a659855660ab7f42dc8",
-  "command": [
+  },"complete_immutable_Python_AST_closure_passed":true,"complete_immutable_Python_AST_file_count":3,"complete_immutable_Python_AST_inventory_sha256":"2b732202b15bf773508e296c7836e0ad481b5e31e6900a659855660ab7f42dc8","command":[
     "/usr/local/bin/python",
     "-u",
     "/__w/_temp/visible-exact-genuine-reference-signed-root-forcing-science/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_genuine_reference_signed_root_forcing.py",
@@ -108,12 +14,7 @@
     "4b72d34bb7b4d24195aa135255697a25173bcfb92ff7275e6d8b34c2ffd03597",
     "--out-dir",
     "/__w/_temp/visible-exact-genuine-reference-signed-root-forcing-output/consumers"
-  ],
-  "actual_scientific_checkout_commit": "c7ff35e0ccc7c754942590c8c20af99efed8ebd2",
-  "source_budget_child_wall_seconds": 0.7653538379999958,
-  "new_complete_signed_root_forcing_bounds_proved": true,
-  "actual_failure": null,
-  "output_hashes": [
+  ],"actual_scientific_checkout_commit":"c7ff35e0ccc7c754942590c8c20af99efed8ebd2","source_budget_child_wall_seconds":0.7653538379999958,"new_complete_signed_root_forcing_bounds_proved":true,"actual_failure":null,"output_hashes":[
     {
       "file": "consumers/conclusion.md",
       "bytes": 6450,
@@ -134,8 +35,7 @@
       "bytes": 206,
       "sha256": "c799afc5a025c1cc8c9ae2cca12b136dc6d60ac4ce2112350b83e2fad2926cc3"
     }
-  ],
-  "actual_scientific_receipt": {
+  ],"actual_scientific_receipt":{
     "complete": true,
     "proved": true,
     "actual_returncode": 0,
@@ -657,5 +557,4 @@
       "whole_root_piece_source_norm_proved": false,
       "full_high_BVP_inverse_proved": false
     }
-  }
-}
+  },"administrative_history":{"commit":"20d5dd003c204cbd7b86a9837c3b0f2191ffa425","path":"topics/visible-flex-exact-nearby/notes/genuine_reference_signed_root_forcing_ci/run-43692226895-1/execution.json","git_blob_sha":"56ae6e1a1d0848b49cc6bc265ccfd5b71de3e38f","bytes":23306,"sha256":"4abbe1fff48c2ced17e60dd94e855858757788d3d1c8164025c187f3f53ccc40","removed_administrative_fields":["readme_checks","actual_current_contract_receipts"],"scope":"Every retained JSON value is copied verbatim, including complete scientific receipts, failure records, scientific parameters and output hashes. All separate science files and all sources/manifests remain unchanged. The removed execution-administration fields have exact ordinary-history recovery at the pinned commit/path."}}
