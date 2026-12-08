@@ -122,6 +122,18 @@ def l2_upper(f,g,h):
     return float(h.mag()*(square(f,weights/(1+(3*np.arange(25))**2))+square(g,weights))*(1+200*EPS)+1e-223)
 
 
+def save_rows(bank,a,b,rows):
+    # Four dyadic centers followed by one uniform absolute error per mode.
+    # Terms are powers of the local coordinate in [-1,1].
+    data=[np.array([a,b],dtype="<f8")]
+    for row in rows:
+        for v in row.a:
+            data.append(np.broadcast_to(v.c,(25,)))
+        error=(sum(np.broadcast_to(v.r,(25,)) for v in row.a)+row.e)*(1+16*EPS)+1e-220
+        data.append(error)
+    bank.write(np.concatenate(data).astype("<f8",copy=False).tobytes())
+
+
 def measure(opts):
     meta=opts.area/"meta.json";jets=opts.area/"jets.bin"
     z=Scalar(meta,jets);b=Basis(4096);w=wave_basis(b);AF=PhysicalField(z,b)
@@ -138,6 +150,8 @@ def measure(opts):
     if not info["first"]<=opts.first<opts.end<=info["end"] or not opts.parts>0:
         raise ValueError("outside downloaded closed panel range")
     ends=np.array([q["r"] for q in clock]);total=0.;pieces=0;cut=[]
+    bank=opts.bank.open("wb") if opts.bank else None
+    if bank:bank.write(b"HESSR001")
     for i in range(opts.first,opts.end):
         l,r=nodes[i:i+2];h=Ball(r)-l
         def get(j):
@@ -156,14 +170,17 @@ def measure(opts):
                     rv=evaluate_wave(ar,l,r,a,bb0)
                     sv=evaluate_wave(ass,l,r,a,bb0) if opts.test!=opts.other else rv
                     fac=complex_rows(base,cr,cs);f,g,d=rows(b,base,rv,sv,fac)
+                    if bank:save_rows(bank,a,bb0,(f,g))
                     total=float(np.nextafter(total+l2_upper(f,g,Ball(bb0)-a),np.inf));pieces+=1;last=bb0
                     if (i==0 and a==l) or (i==len(nodes)-2 and bb0==r):
                         side=-1 if i==0 else 1
                         point=sum((a*(side**k) for k,a in enumerate(d.a)),Ball(0.))
                         cut.append([side,float(((Ball(np.r_[1.,np.full(24,.5)])*(Ball(point.mag())+d.e)*(Ball(point.mag())+d.e)).sum()).mag())])
         if last!=r:raise ValueError("uncovered test interval")
+    if bank:bank.close()
     result=dict(first=opts.first,end=opts.end,test=opts.test,other=opts.other,pieces=pieces,
                 squaredDualUpper=total,cutProjectedSquared=cut,input=opts.interior_sha)
+    if bank:result["rowSha256"]=sha(opts.bank)
     opts.output.write_text(json.dumps(result)+"\n");print(json.dumps(result),flush=True)
 
 
@@ -171,5 +188,6 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ("area","clock","trace","inside","output"):p.add_argument("--"+k,type=Path,required=True)
     for k in ("first","end","test","other","parts"):p.add_argument("--"+k,type=int,required=True)
+    p.add_argument("--bank",type=Path)
     p.add_argument("--interior-sha",required=True)
     measure(p.parse_args())
