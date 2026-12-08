@@ -59,7 +59,7 @@ def run(root,out):
         if float(upper(2*gam))>=.01:raise ValueError('exponential reserve')
         en=(1-2*gam).recip()
         B=b(float(T[i,5]));W=b(float(T[i,6]));w=b(float(row['w'][0]))*(1-b(1e-9))
-        crel=(en-1)*(1+1/B)+en*pw*gamt/(w*B)
+        crel=(en-1)*(1+B.recip())+en*pw*gamt/(w*B)
         if float(upper(crel))>=.01:raise ValueError('cofactor reserve')
         Cmin=B*(1-crel);Wmin=W-(en-1)*R0
         if float(lo(Cmin))<=.2 or float(lo(Wmin))<=.5:raise ValueError('new complex field tube')
@@ -71,12 +71,12 @@ def run(root,out):
         if float(lo(kmin))<=0:raise ValueError(('middle curvature sign',i,l,r,float(lo(kmin))))
         z=kmax.sqrt();ac=z*iq;cs=mc+ac
         Pc=pw*en/(w*Cmin);Ac=aw*en/(w*Cmin);rw=en*R0/Wmin
-        cr1=Pc*GP+2*(1+1/Cmin)*G
+        cr1=Pc*GP+2*(1+Cmin.recip())*G
         mr1=Ac*GP+2*mc*G
         kr=GPP/kmin
         tr1=kr/2+(1+rw)*G
         tr2=outer(kr,kr)/2+2*(rw+rw*rw)*outer(G,G)+outer(tr1,tr1)
-        cr2=4*Pc*so(G,GP)+4*(1+1/Cmin)*outer(G,G)
+        cr2=4*Pc*so(G,GP)+4*(1+Cmin.recip())*outer(G,G)
         mr2=4*Ac*so(G,GP)+4*mc*outer(G,G)
         c1=mr1+cs*cr1+ac*tr1
         c2=mr2+ac*tr2+cs*cr2+2*so(c1,cr1)
