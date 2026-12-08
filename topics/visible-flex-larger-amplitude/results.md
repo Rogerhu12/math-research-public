@@ -4,12 +4,14 @@
 
 [截至R1449的完整导航](https://github.com/Rogerhu12/math-research-public/blob/36d161adcde1b6552de75244f02680af5ca91ee1/topics/visible-flex-larger-amplitude/results.md)保留此前逐项入口，并继续链接截至R1448、R1397之前、R770/R874分卷及全部完整历史。这里精简的是导航；原科学文件、证明、来源和预算不变。
 
-## 最近的严格结果
+## 新增结论
 
 | 正文 | 已付范围 |
 |---|---|
 | [R1449](results/R1449-fixed-outer-shoulder-distance-layers-exclude-500ppm.md) | 固定18步真外肩的距离层面积严格排除≤500ppm共同g；允许任意内填和保同一实际外圈/侧的重参数化。 |
 | [R1450](results/R1450-thick-marked-spheres-and-the-fixed-phase-meridian-obstruction.md) | 两个独立冻结母体的整身直径、reach、标记、材料幅度及正像位移；同一固定相位电影的两条真实子午线严格要求误差>665ppm。 |
+| [R1451](results/R1451-an-embedded-common-metric-outlet-around-the-marked-north-square.md) | 全北方块的真实嵌入、共同C²图册与全圈负K出口，C<146/25；未付闭体。 |
+| [R1452](results/R1452-two-active-polar-disks-on-one-thick-marked-sphere-family.md) | 同一双活动帽闭族D<1.699、reach≥.170、材料>.3432、像变；共同g覆盖两帽及变号领，连接环仍欠。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 

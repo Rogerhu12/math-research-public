@@ -1,0 +1,36 @@
+name: Larger 6b811939 current rules
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-current-rules.yml]
+permissions:
+  contents: read
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Partial clone, actual pull, compare the last read rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/larger-rule-read"
+          cd "$RUNNER_TEMP/larger-rule-read"
+          larger_pull_code=0
+          git pull --quiet --rebase origin main || larger_pull_code=$?
+          for larger_rule in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            test "$(git cat-file -s "origin/main:$larger_rule")" -le 100000
+          done
+          git diff 59531ed8e10477258eb23f245597acff38a0977b origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$larger_pull_code"
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          test "$larger_pull_code" -eq 0

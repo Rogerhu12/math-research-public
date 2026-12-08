@@ -430,39 +430,13 @@ In completed Run75/76, only3×7mesh byte/hash tables per report become fixed who
 
 ## Seven ended delivery companions: exact whole-history recovery, 2026-12-08
 
-Root read the seven complete administrative companions below and checked their unchanged request bindings against the current computation tree. The complete scientific sources, independent parameter files, requests, mathematical reports, genuine R780 input, and both publication-restoration readers remain on main. Only these duplicate delivery inventories leave the current tree. Their full bytes, including all original declarations, prepared-predecessor distinctions and failure histories, remain at fixed commit 98d70aa1c4fc06147ee42307cb8d5f0a6731348c; the seven sizes total 57015 bytes.
-
-|Complete file below computations/|Bytes|
-|---|---:|
-|run143-r1152-moving-parallel-thick-spheres-complete-delivery.json|15680|
-|run156-static-ellipse-complete-delivery.json|16910|
-|run145-r1152-moving-parallel-callback-repair-complete-delivery.json|4376|
-|run146-r1155-neutral-rail-complete-delivery.json|4881|
-|run149-r1180-full-signed-tube-interval-complete-delivery.json|3444|
-|run75-complete-parity-gauss-kernel-shell-delivery.json|6612|
-|run76-complete-conformal-inverse-shell-delivery.json|5112|
-
-For any row, restore its entire original file to an external runtime directory with `git show 98d70aa1c4fc06147ee42307cb8d5f0a6731348c:topics/visible-flex-larger-amplitude/computations/NAME > RUNTIME/NAME`, then verify `git hash-object RUNTIME/NAME` equals the corresponding Git blob in the pinned whole ledger. The Run75/76 expanded original layouts are then reconstructed by the unchanged `scripts/restore_completed_publication_metadata.py`, with their still-current full requests (30327/32075 bytes). Run145/146/149 original request-member layouts retain the unchanged `scripts/restore_closed_publication_request_closure.mjs`. No scientific entry consumes a retired companion in place of the retained scientific source/parameter inputs; historical administrative consumers can first restore the exact path.
+The completed administrative file tables, exact whole-file restoration instructions and previous accounting are preserved in the [fixed full journal](https://github.com/Rogerhu12/math-research-public/blob/d7d40d029c86c2be4dddf67b8b15632f01ead387/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md). The original scientific budgets and failure paragraphs below are unchanged.
 
 The actual conclusions and full observed budgets remain in the preceding sections and the independent scientific reports. Run143's original six training and three refit calls failed before their first completed optimization iteration; only its three frozen evaluations and all69 phases/seven meshes per family completed. This failure is not rewritten as executed optimization. The repaired Run145 is a distinct completed experiment. Run146 and Run156 executed their original full budgets, including zero-acceptance iterations. Run149's full certificate is retained in R1185. Run75/76's complete science remains in their mathematical reports, including Run75's historical Run74 failure; the 106371761-byte R780 input is not retired. Run134 has unfinished other families, so its delivery companion and all unknown parents remain untouched.
 
 ## Nine ended launch inventories: whole-file recovery, 2026-12-08
 
-Root read all nine complete delivery inventories and the independent complete terminal records. The unchanged scientific programs start from their retained analytical inputs and complete independent parameters; none consumes one of these administrative delivery files as a numerical state. All requests, actual source files, independent parameter files, scientific conclusions, genuine external inputs, publication readers and unknown/nonterminal parents remain. Only the duplicate inventory files below leave the current tree, after this recovery entry is installed. The exact pre-retirement main commit is c1474e324e9defcdf633908e24bb3621978d713e; its nine whole files total102110B. The earlier Run38/40/41 notes-manifest retirement and the earlier seven-inventory retirement are different files and are not counted again.
-
-|Complete file below computations/|Bytes|
-|---|---:|
-|run38-complete-bent-disk-killing-source-and-launch-delivery.json|14432|
-|run40-complete-bent-end-phase-source-and-launch-delivery.json|11125|
-|run41-complete-bent-end-fan-source-and-launch-delivery.json|14103|
-|run54-complete-prebent-waist-source-and-launch-delivery.json|10440|
-|run65-complete-balanced-crowns-negative-waist-delivery.json|4013|
-|run67-complete-longitude-transport-delivery.json|3891|
-|run71-complete-darboux-finite-shell-delivery.json|6780|
-|run74-complete-full-angular-codazzi-shell-delivery.json|6681|
-|run49-complete-spatial-ring-source-and-launch-delivery.json|30645|
-
-For any row, first fetch that immutable commit with `git fetch --filter=blob:none --depth=1 origin c1474e324e9defcdf633908e24bb3621978d713e`; restore the **whole** original file with `git show c1474e324e9defcdf633908e24bb3621978d713e:topics/visible-flex-larger-amplitude/computations/NAME > RUNTIME/NAME` into a new external runtime directory, then verify `git hash-object RUNTIME/NAME` against the original pinned table. There is no slicing, state substitution or numerical re-encoding. The existing `scripts/restore_completed_publication_metadata.py` remains for the already-established request-member layouts of Run40/41/54/65/67/71/74. Existing completed-output readers remain unchanged, including Run38's original reader. Administrative consumers first restore the complete historical inventory at its original path.
+The completed administrative file tables, exact whole-file restoration instructions and previous accounting are preserved in the [fixed full journal](https://github.com/Rogerhu12/math-research-public/blob/d7d40d029c86c2be4dddf67b8b15632f01ead387/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md). The original scientific budgets and failure paragraphs below are unchanged.
 
 ### Completed budgets and distinct failures retained
 
@@ -480,15 +454,7 @@ The current tree comparisons distinguish the intentionally historical failed Run
 
 ## Three further ended administrative launch copies, 2026-12-08
 
-After full reading of each complete inventory and the full retained terminal/retirement report, only the following three administrative copies leave the current tree. Their exact whole pre-retirement history is 1c8aeccf89e55ee55692b219e558d6041439d46c. Current request/parameter hashes were checked, together with all21 Run56 scientific inputs. No scientific source, independent parameter, request, numerical parent, result or unknown state is retired.
-
-|Complete file below computations/|Bytes|
-|---|---:|
-|run56-complete-half-transfer-flare-source-and-launch.json|33961|
-|run125-two-height-finite-static-spheres-delivery.json|4622|
-|run135-concave-grip-and-cartesian-closed-torus-delivery.json|3134|
-
-Restore any whole row using `git fetch --filter=blob:none --depth=1 origin 1c8aeccf89e55ee55692b219e558d6041439d46c`, then `git show 1c8aeccf89e55ee55692b219e558d6041439d46c:topics/visible-flex-larger-amplitude/computations/NAME > RUNTIME/NAME`; check its bytes against this table and its `git hash-object` against the pinned original. The existing publication-layout readers remain: Run125 uses the full retained request plus independent8785B parameters, and Run135's original request-member expansion uses `restore_closed_publication_request_closure.mjs`. Historical administrative consumers can first restore the original path. No fragmentation or re-encoding is used.
+The completed administrative file tables, exact whole-file restoration instructions and previous accounting are preserved in the [fixed full journal](https://github.com/Rogerhu12/math-research-public/blob/d7d40d029c86c2be4dddf67b8b15632f01ead387/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md). The original scientific budgets and failure paragraphs below are unchanged.
 
 Run56's completed run46188700000/job141114328452,source e3267ada9a3fec4df947da7ff7dccb01fe270884,child2890 returned0 at2026-11-29T01:16:45Z; all18 stages,18 complete transfer reports,three71-phase families and21 meshes returned. The entire unchanged5312B terminal Markdown retains both the full-body failures (Gram.15251543057358513/254.5176546649099/180.8064278079206) and the separate finest-transfer failures/real outer-chord violation. Its21 actual inputs,10884B independent parameters,32263B request and source entry are still current. The prior report/companion retirements are different files and are not counted again.
 
@@ -502,128 +468,19 @@ Gross current inventory savings41717B are separate from all prior notes manifest
 
 Run55/R792, Run58/R795 and Run60/R797 are the already completed original scientific budgets described above. Their three launch descriptions remain at their original paths. Each still retains every original physical parameter, actual scientific domain, primary and intermediate time station, grid, nonlinear/linear iteration limit, runtime and return contract; the Run60 historical collector and publication contract also remain intact. Only the repeated four-column frozen-source identity rows are replaced by the same ordered source filenames, with an explicit original-format note and exact whole-file history.
 
-The original files are simultaneously recoverable at commit `adc30ce8ea0a280ccb3870169f782c68a240c72d`; their `source_identity_history` records each full path, original Git blob, original byte count and original field. Restore the whole original file with `git show adc30ce8ea0a280ccb3870169f782c68a240c72d:PATH > RUNTIME/NAME` and verify its Git blob. This is a source-navigation change, not removal of the scientific launch description. The original source files remain unchanged. The reviewed three workflows/supervisors read those frozen Python inputs and do not parse these launch descriptions; all43 Python source names in the largest closure were checked for literal references to these launch filenames and frozen identity fields, with no matches. No scientific driver or restoration reader is changed.
+[Complete identity-only change, exact reader audit, original-file tables and earlier navigation history](https://github.com/Rogerhu12/math-research-public/blob/d7d40d029c86c2be4dddf67b8b15632f01ead387/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md). The scientific launch files, all physical parameters and their source consumers remain unchanged.
 
-The root independently checked exact JSON equality of all original nonidentity top-level fields (9/9/11, including every nested value) and exact equality and order of all32/37/43 source names.
+## Completed formatting and identity restoration audits, 2026-12-08
 
-|Launch|Original bytes|Current bytes|Original Git blob|
-|---|---:|---:|---|
-|R792|11808|8480|`3d8385e63b4bc59086c727f1f485779f4aff001e`|
-|R795|11685|7763|`88dce9d748f408b5153781db4c76b43a837805f3`|
-|R797|15661|11031|`2971d01ced8af3cb8b952ad8f6384d64a5979bd4`|
+[Full sections for the two formatting ledgers, twelve further catalogs, ten publication inventories and six native identity inventories](https://github.com/Rogerhu12/math-research-public/blob/d7d40d029c86c2be4dddf67b8b15632f01ead387/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md) preserve every original file table, source identity, complete command, verification mode, refusal, actual-return detail and byte account. This is navigation for completed administrative documentation. All scientific files, original readers and their literal contracts remain in the current tree; no new retirement or scientific completion is asserted.
 
-The separate navigation change in this note retains all scientific paragraphs, original budget statements, complete cold commands, genuine R780 input and both consuming paths, original restoration readers, earlier per-batch accounting, failures and unknown responsibilities. Its full89231-byte predecessor and the three repeated administrative identity tables are pinned near the top. No numerical output, actual physical input or unresolved run is retired here.
-
-2026-12-08 duplicate-report navigation: the six replacements above retain all distinct science in the five linked complete terminal reports, read together at fixed commit `f3590be6a1f1a1dbaaa77cfe954032271a57c864`. The exact86538-byte predecessor of this note is retained at `baaaa2e40476470cbedc56adc48c2b5b68696dd5`, blob `b610ab22bb6501cf6caddb46b823c707b9fd23eb`. All other lines are unchanged; no source, input, numerical budget, unknown parent or actual scientific value is removed.
-
-## 2026-12-08 two ended formatting ledgers: compatible whole-object restoration
-
-Only the completed administrative inventory and archival formatting catalog change. No numerical result, active input, unresolved run or scientific source is retired. Complete prechange layers are fixed at commit `f3590be6a1f1a1dbaaa77cfe954032271a57c864`. Original paths remain as compact scope and restoration records. Both existing readers retain every old mode and recognize only the two exact new identifiers. The new helper whitelists two paths/five immutable objects, uses a local Git blob first or the fixed-commit raw file, and verifies byte count, SHA-256 and Git SHA-1.
-
-|Path relative to this topic|Before bytes|After bytes|Original Git blob|
-|---|---:|---:|---|
-|notes/2026-11-29-current-note-json-whitespace-inventory.json|22079|947|`2c023d7925b2d593ab60185ef2c99a923b5d3045`|
-|computations/complete-archival-metadata-json-lexical-format-delivery.json|10441|1606|`5b690226073ab8fe0a715969c83e8d30644177fe`|
-|scripts/restore_ended_admin_identity_paths.mjs|2101|2419|`bc58d946c1efd13b970b434f96c69eaaaeec9e2c`|
-|scripts/resume_20261126/restore_ended_format_catalogs.mjs|8146|8765|`4b7f3d2011da265ee9927e08aac9a5676a2a5690`|
-|scripts/verified_ended_formatting_objects.mjs|0|2896|new strict reader|
-
-These five files change42767B to16633B, saving26134B before this ledger and HANDOFF/log updates. The root independently executed complete restoration against all five actual fixed-commit files: inventory24294B/blob83d657647323677af99c17b24d87c81227a6a21e; full catalog30602B/blob46c24962427f690606a49c6a90daaf7b8bc77993; intermediate catalog18969B/blobbea061a4c894d5315a2f76d63d0f5a527a036563. All SHA-256 values match the helper table and every restored byte matches the original. Original inventory mode and ordinary JSON passthrough pass; a same-length alteration4610→4611 is rejected. Removing only the new imports/identifier branches reproduces both old readers byte for byte.
-
-The inventory restores all64 ranked rows, its zero-length exception and complete-scan totals. The catalog restores all48 candidates,44 changed/four unchanged rows, original195786B accounting and every original scientific status, including missing or nonterminal states. Reproduction drivers retain their whole original catalog via the established restoration interfaces. No scientific completion follows.
-
-## 2026-12-08 twelve additional ended formatting catalogs and their duplicate protocols
-
-Only twelve completed formatting catalogs, their twelve explanatory notes and the two existing restoration helpers change. All actual scientific JSON files, numerical arrays, source programs, parameters, requests, workflow triggers, budgets, failures and pending states remain unchanged. The exact preceding catalog/note bodies are retained at `be6684134952b6e97362d8b801c29481af0cbb37`; the two helpers' preimages are the first verified restoration batch merged at `11a8ef2a8c12c82ff1f7a2322b1acd5bd05c76c4`.
-
-The helper accepts only twelve additional literal Git identifiers. It verifies the entire old packed catalog before reading its original/intermediate identities, then verifies the requested complete body by bytes, SHA-256 and Git SHA-1. Each original/current catalog remains at its old path with its explicit restoration command. All six actual reproduction entry points were read in full: each calls `historicalFormatBytes` before parsing the map, so every subsequent original source check and output check receives the same whole original bytes. No guard is weakened.
-
-Root independently fetched all24 immutable original/intermediate bodies (486220B and283024B in total, each file below100000B), checked all complete identities and ran the real two-mode restoration through virtual Node. All24 modes match every original byte through both local Git-object and HTTP-fallback paths; the fallback performs48 fixed reads. Wrong identifier, wrong schema, corrupted packed body and corrupted final body are rejected. The preceding inventory/archive modes and ordinary JSON passthrough also pass unchanged. This is necessary compatibility verification of the changed readers, not a new scientific admission gate.
+The two-ledger gate checked five whole immutable layers, both actual reader modes and same-length corruption refusal. The twelve-catalog gate checked all24 original/intermediate bodies through local and HTTP paths, all six actual consumers, four refusal types and the earlier modes. The ten-publication gate checked all40 full-file modes,20 fallbacks, the9698-name selection and all44 restorations of the additional actual legacy consumer. The full ledgers retain the superseded proposals and the extra consumer repair; their savings are not counted again.
 
 Root read every retained and removed paragraph of the twelve notes. The compact notes identify their original historical date and retain each distinct scientific scope, budget, exclusion, failure and unknown state. In particular original03 and03b stay distinct; Run13/14 cancellation does not invent a final field; Run19's official success does not repair its normal-cost failure;20–24 unknown reasons and incomplete scientific returns remain unknown. Root restored six additional scope/budget paragraphs after review. Complete original commands, identities and repeated formatting explanations remain linked to the fixed whole notes.
 
-|Changed path relative to topic|Before bytes|After bytes|
-|---|---:|---:|
-|scripts/verified_ended_formatting_objects.mjs|2896|6114|
-|scripts/resume_20261126/restore_ended_format_catalogs.mjs|8765|8943|
-|computations/complete-delivery-json-lexical-format-delivery.json|9229|667|
-|computations/complete-ready-json-lexical-format-delivery.json|7787|555|
-|computations/complete-retention-json-lexical-format-delivery.json|3410|532|
-|computations/historical-notes-complete-json-lexical-format-delivery.json|4822|565|
-|computations/historical-numerical-results-json-lexical-format-delivery.json|8489|725|
-|computations/historical-reader-receipts-json-lexical-format-delivery.json|5008|651|
-|computations/historical-report-readback-json-lexical-format-delivery.json|12403|771|
-|computations/historical-source-plans-json-lexical-format-delivery.json|7843|688|
-|computations/terminal01-18-complete-followup-json-lexical-format-delivery.json|11175|702|
-|computations/terminal19-24-complete-followup-json-lexical-format-delivery.json|10445|700|
-|computations/historical-returned-source-metadata-json-lexical-format-map.json|3529|414|
-|computations/historical-source-receipts-json-lexical-format-map.json|3420|413|
-|notes/2026-11-28-complete-archival-metadata-json-lexical-format.md|6391|3358|
-|notes/2026-11-28-complete-delivery-json-lexical-format.md|6237|2695|
-|notes/2026-11-28-complete-ready-json-lexical-format.md|3962|2481|
-|notes/2026-11-28-complete-retention-json-lexical-format.md|3369|2124|
-|notes/2026-11-28-historical-notes-complete-json-lexical-format.md|3276|2429|
-|notes/2026-11-28-historical-numerical-results-json-lexical-format.md|4816|2636|
-|notes/2026-11-28-historical-reader-receipts-json-lexical-format.md|2406|1802|
-|notes/2026-11-28-historical-report-readback-json-lexical-format.md|6458|4016|
-|notes/2026-11-28-historical-source-plans-json-lexical-format.md|4494|2002|
-|notes/2026-11-28-historical-source-receipts-returned-json-lexical-format.md|4926|3282|
-|notes/2026-11-28-terminal01-18-followup-json-lexical-format.md|3464|2212|
-|notes/2026-11-28-terminal19-24-followup-json-lexical-format.md|3838|2572|
-
-The26 functional/documentation paths total152858B before and54049B after:98809B saved before this ledger and accompanying HANDOFF/log updates. The candidate103765B figure is superseded by this more conservative reviewed version. Earlier retired paths are not counted again.
-
-## 2026-12-08 ten completed publication inventories with exact reader compatibility
-
 Only the `files` administrative identities in ten completed publication manifests change. All selections remain in the current fields: six sets of1203 ordered path indices under the original9698-name tree, and the four complete ordered path/local_path/source_path (or repository_path) columns. Every byte outside those fields is unchanged. Original mathematical outputs, commands, primary/source identities, preparations, failures and unpaid states remain in place. R82 and its actual low46 numerical consumer are excluded.
 
-The strict helper restores the exact complete preceding manifests at c25932bef3241a909839abd3a7e3ac89a647f71e before passing them to the existing readers. Default mode then restores the complete original note; `--compact-manifest` returns the preceding complete representation. A literal whitelist, full SHA-256/Git-object checks and equality with the projected entire input reject unknown or edited records. Root fetched all20 complete representations (221016B preceding and394082B originals, every file below100000B) and independently executed all40 whole-file modes,20 verified HTTP fallbacks, four rejection guards and unchanged ordinary passthrough. Every selected path was independently decoded and compared, including all9698 original UTF-8 tree names.
+The corrected complete census at1a153953b044a654169dd8ac56db1dfd0fa7423f was200001888B, superseding the understated199999644B by2244B. That correction and the actual ordinary retirement commits, not any repeated declarations, are the accounting base.
 
-Root also read the three actual pulse/source-replay workflows: their physical inputs and reference censuses are fixed historical checkouts, including60321451/5605d4d2/86772071. They are unchanged. A further real consumer, `computations/restore_legacy_preparation_descriptions_retention67.mjs`, directly reads two older canonical manifests,62859B and60017B, which differ from both later representations. Its ordinary interface now restores just those two literal originals from ca7403a6d766ac7ddeb9af2f37b3f5143021ff64 when needed, validating their complete identities. Its delta source, every selected member, path checks, overwrite refusals, all byte/ASCII guards and stdout remain unchanged. The other two canonical inputs are untouched. Root executed all11 original outputs (413350B) through local Git, HTTP fallback, old-original input and the old reader:44 complete restorations and identical stdout. Bad canonical bytes, bad delta bytes and a different existing destination are rejected. No numerical producer was run.
+The native six-inventory audit used pure generator9a08899fb39c9a17cee65bb0ce8071acf8b64051 and verifier99b23804309f641e7c94cb9b22a390b77c06957d, run48085575778/job147545016982. Its14:48:03Z actual pull read8c9b146aa109e1d15459c365c149338b1e07cf8b with unchanged rules. All six originals453177B, three archives239263B, the ret65 member directory20962B and real Python whole archive22914B returned identically. Old/new/mixed modes and all eight corrupt-object refusals completed. The full pinned section preserves all641 rows' scope, every exact preimage and actual publication accounting. Later restoration batches are recorded in [the continuation ledger](2026-12-08-ended-inventory-restoration.md).
 
-A fresh full five-subtree-plus-root census at1a153953b044a654169dd8ac56db1dfd0fa7423f measured200001888B, revealing that the preceding running ledger understated size by2244B; the199999644B figure in the previous publication description is superseded. The current batch uses this corrected actual census and brings the topic below200000000B. No earlier retirement is counted twice.
-
-|Changed path relative to topic|Before bytes|After bytes|
-|---|---:|---:|
-|notes/2026-11-13-root-sixth-window-stable-manifest.json|48682|15791|
-|notes/2026-11-12-root-r74-r79-stable-batch-v2.json|27027|6550|
-|notes/2026-11-12-root-r81-r82-strong-r11-stable-batch.json|24575|3737|
-|notes/2026-11-12-root-r84-r87-stable-batch-v2.json|24551|4919|
-|notes/2026-11-12-root-corrected-r63-r73-stable-batch.json|16711|5008|
-|notes/2026-11-13-closure-middle-and-r100-executed-stable-manifest.json|14986|12433|
-|notes/2026-11-12-root-r70-r72-stable-batch.json|12788|4181|
-|notes/2026-11-12-root-r80-r83-profile-stable-batch.json|12429|3278|
-|notes/2026-11-13-root-R174-complete-residual-manifest.json|19501|3707|
-|notes/2026-11-13-root-R171-complete-residual-manifest.json|19766|3721|
-|scripts/restore_stable_batch_file_identities.mjs|1704|1920|
-|scripts/restore_archived_file_identity_tables.mjs|1968|2236|
-|scripts/verified_stable_publication_inventory.mjs|0|5914|
-|computations/restore_legacy_preparation_descriptions_retention67.mjs|5278|5426|
-
-The fourteen functional paths save151145B before this receipt and HANDOFF/log updates. The original two-reader proposal saved153159B; the difference pays the additional real legacy consumer. Complete original fields and all unfinished scientific responsibilities remain recoverable and are not declared solved.
-
-## Native verification for the next six ended identity inventories
-
-Owned workflow `.github/workflows/larger-6b811939-admin6-native-restore.yml` runs the original pure generator9a08899f/verifier99b23804 in an actual partial clone, checks rules immediately after pull, and executes the old/new/mixed Node and Python restoration CLIs plus corrupt-input guards. It writes temporary files only. This workflow schedules validation; the six inventories are unchanged until the real return is reviewed.
-
-
-## Six ended in-document identity inventories: actual native return
-
-At fef4a77683944b1e68549660945e693f624381c0 the six complete predecessor documents total453177B. Only their named arrays of historical file identities are represented by lossless in-document columns: ret65 has177 rows, ret60p2 269, ret63 59, ret52 52, q090 44, ret61p2 40 (641 total). Every other field and its value, each row's order, paths, roles, identities and counts are preserved. No scientific output, parameter, unfinished responsibility or selected source is removed. The new reader accepts only these six locked predecessor schemas and verifies complete bytes, SHA256 and Git blob identity before returning the exact original JSON line.
-
-Original pure generator9a08899fb39c9a17cee65bb0ce8071acf8b64051 and verifier99b23804309f641e7c94cb9b22a390b77c06957d executed without shortened budgets in native run48085575778/job147545016982. The actual14:48:03Z partial-clone pull read8c9b146aa109e1d15459c365c149338b1e07cf8b; all three rule blobs were unchanged. All six whole originals453177B, three independent complete archives239263B, and the true ret65 member-directory20962B plus Python whole archive22914B returned byte-for-byte. Old/new/mixed readers passed; six corrupt identity documents and two corrupt Python companions were rejected. Python was actually executed. The ret65 compatibility branch applies only to its exact named predecessor hash before the existing integrity guard; original stdout and failures remain intact.
-
-Root independently fetched all nine immutable inputs, verified their full bytes/SHA256/Git identities, regenerated all ten outputs with the same pure build function, and checked every live edit preimage before publication. The complete independent scientific fields and historical whole objects are still recoverable offline with the ordinary readers. Functional net change is−103542B, before this receipt/HANDOFF/log. No earlier saving is counted again.
-
-|Path relative to topic|Before bytes|After bytes|
-|---|---:|---:|
-|computations/legacy-generated-adapters-retention-65-complete-provenance.json|85846|46301|
-|computations/legacy-exact-generated-outputs-retention-60-part2-source-input-registry.json|79377|41915|
-|computations/early-terminal-public-actions-retention-63-source-parameter-registry.json|59648|47550|
-|computations/legacy-derived-grid-recovery-retention-52-source-input-registry.json|72803|63947|
-|computations/legacy-q090-response-warm-diagnostics-provenance.json|93217|85617|
-|computations/legacy-generated-results-retention-61-part2-provenance.json|62286|55456|
-|scripts/restore_inline_review_identity_columns.mjs|0|5069|
-|scripts/completed_administrative_sharing.mjs|7523|7637|
-|scripts/restore_historical_file_review_tables.mjs|2117|2220|
-|scripts/restore_ended_administrative_companions.py|2467|6030|
