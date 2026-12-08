@@ -14,6 +14,7 @@
 | [R1452](results/R1452-two-active-polar-disks-on-one-thick-marked-sphere-family.md) | 同一双活动帽闭族D<1.699、reach≥.170、材料>.3432、像变；共同g覆盖两帽及变号领，连接环仍欠。 |
 | [R1453](results/R1453-an-isolated-curvature-level-detects-image-motion.md) | 任意闭嵌入曲面上，孤立固定K层中的材料点若|H|连续非恒，必有正像差；真活动R1421极盘直接满足。 |
 | [R1454](results/R1454-a-positive-northern-collar-violates-codazzi-capacity.md) | 真北帽与同体reach强制的曲率界排除指定首正K领精确g；不扩大为单网C0-ppm障碍。 |
+| [R1455](results/R1455-a-thick-closed-movie-with-two-polar-disks-and-a-cylinder.md) | 同一闭族D<2.666857、reach≥.281、材料比>.234357、正像差；两极与整腰柱精确同g，两宽肩失败。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 

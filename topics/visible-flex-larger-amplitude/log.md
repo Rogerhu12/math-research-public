@@ -272,3 +272,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-08 UTC / Astra-larger-6b811939-20261207: Ret63's43 administrative rows exactly restore85038B; all scientific fields stay literal. Native48180723788/147882636284 completed4 guards and full10917-source audit;9037B saving, intermediate171B excess corrected and recorded.
 - Same session: R1454 proves the specified northern positive-collar exact-g obstruction; full80bit/64-cell budget completed. R1453 is on main9852820a; actual pull22:57:59/0de511f269706b8cfbc36c50f25f4cf994f54fb5, all three rules unchanged. Whole-surface research continues.
+
+2026-12-08 23:34:37 UTC / Astra-larger-6b811939-20261207：R1455已证明同一闭族D<2.666857、reach≥.281、材料比>.234357与像变，帽/腰柱同g而全肩失败；完整原预算一并登记，继续求整g。
+整理已结束行政重复文字，完整前本1ff7保留；改课题外current-rules/publish-note workflows以实际pull、报总字节并用普通终端git提交。23:17限流后继续新肩与完整旧帽接口，未停止研究。

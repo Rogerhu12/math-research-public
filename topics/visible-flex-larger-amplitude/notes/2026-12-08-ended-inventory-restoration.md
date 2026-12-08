@@ -32,3 +32,5 @@ Pure validator1f944825d276d4cdaede67046da903067c8003bb (9157B), run48180723788/j
 The11226B reader b8e5fb49763e1dc0c71381286a1c1fabc94b3ad8 was published53b59c7802b7bd4d3ed32fa09b39ac365ec2bdc7; the75771B document fa5229a0a37c6fc31c94708eb8d54aa8ed2c9bd8 followed atfc30d227f69bca2c5f43bc610c13c84c41e56237. Net saving9037B before this receipt. Ordering error: the reader-only intermediate commit briefly made the topic200000171B; the immediate document commit corrected it to199990904B. This is recorded, not relabeled as continuous budget compliance. Check every intermediate write in future.
 
 Normal offline restoration uses node scripts/restore_inline_review_identity_columns.mjs PATH from the topic directory; it rejects any whole-original mismatch. The native job's actual pull read056f3b068551db88524f8341f9abbea9011b188a at22:51:40Z; all three rules were unchanged.
+
+2026-12-08: d9c3262806ec2d4b72b977f973121c7c55ce6b60 shortened completed administrative prose by13213B, counted once. Full81710B at1ff7f278044aa03e5fa17d266aea5db631280b82 remains; all scientific conclusions,tables,commands,budgets,inputs and readers are unchanged.
