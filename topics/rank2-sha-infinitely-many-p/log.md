@@ -471,3 +471,8 @@
 2026-12-08 16:28:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1422。保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。尚需证明原投影在无穷p非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 16:28:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+
+2026-12-08 16:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1421两个补篇已完整写入正式稿97a616785a301011c5b09f1385e33456bad805ca，blob749b8fe08c986048fe7057becef4c1add7a20cb7，47422字节，逐字回读相同。证明真实二重极与商曲线四局部系数；用固定Hecke零化证明A M4方向恒零，并以Γ0(p)真节点及h=2,3全迹定标参考θf75读取为1。根及两peer已审，不将原读取非零等同于原输入的值非零。
+
+2026-12-08 16:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1422源6795017decab09b8309f9c40aea49beb893c6422在全篇交叉审读后登记；根核GPRJ刊本Th2.5(ii)、2.11、6.21、Convention7.1及BD7.1/7.2，修正旧引文编号。run50(48106400891)、job147619225152全文日志确认16:28:49实际pull读5d0019cb2cae46a611ac26f5771f61499a44dc0a，两README空差，初稿1ee76522正常推送。完整固定角色/全圆盘补篇d6660ef2b8acc7b9e7da8658d53322e97cde5fe7已追加至79d224a1162d19200fdbc4a680cc4b31128baa39，blobd5e8740088b681c92ab2a9bba3a0081e6936b61e，39600字节，immutable逐字回读相同；CST原Waldspurger公式及全部左右/ideal角色约定已核。open/GAPS/索引/交接均更新。16:28原生终端仍502，16:13QUEUE仍进行中；继续原投影非零推导。
