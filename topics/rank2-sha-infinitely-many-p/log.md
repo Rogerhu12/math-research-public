@@ -143,3 +143,7 @@
 2026-12-08 23:15:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1455。两 diagonal primitive pairs 同在B3∞，完整2/3/5环面不变行给固定有理表，真实二进半径二投影概率为1/6。两个不同残域的δ-Weil张量直接给两Kummer行NormDet；完整EE、RR与原ER比较保留RR平凡角色修正、未平均qr及固定Betti/Tate常数。每个研究惯素及任意深度可正密度选择q再选择r，使已知MW张量和RR混合符号同时primitive；有限Sha时原EE与ER指数精确读通常主部阶。尚缺原混合符号在无穷研究素数上的非深消零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 23:15:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 23:44:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1456。固定P=Ω/18把原S行变为同一非零质量截面；native六个真mark逐项给−648坏时的rankzero中心，B-output第二槽平移保−200坏时的另一中心，全余变量与单位log/全mass均未改变。真实E6角色精确选两branch，native投影后的纯tensor不能保另一方向条件；完整三进奇线说明第二槽操作不能删除伴项。两个其它偶槽逐旧位识别八曲并由既证中心相消推出E−100000中央非零；Hilbert90范数一环面的−1标记保留。两中心之间尚缺能迫原导数非零的实际关系。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 23:44:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

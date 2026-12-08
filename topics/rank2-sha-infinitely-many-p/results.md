@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1456（同一非零质量三分平移的两个原中心化条件与完整旧投影）**。固定P=Ω/18把原S行变为同一非零质量截面；native六个真mark逐项给−648坏时的rankzero中心，B-output第二槽平移保−200坏时的另一中心，全余变量与单位log/全mass均未改变。真实E6角色精确选两branch，native投影后的纯tensor不能保另一方向条件；完整三进奇线说明第二槽操作不能删除伴项。两个其它偶槽逐旧位识别八曲并由既证中心相消推出E−100000中央非零；Hilbert90范数一环面的−1标记保留。两中心之间尚缺能迫原导数非零的实际关系。[完整证明](results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md)。
+
 - **R1455（两张真实有理对角表与双惯原符号的Mordell–Weil校准）**。两 diagonal primitive pairs 同在B3∞，完整2/3/5环面不变行给固定有理表，真实二进半径二投影概率为1/6。两个不同残域的δ-Weil张量直接给两Kummer行NormDet；完整EE、RR与原ER比较保留RR平凡角色修正、未平均qr及固定Betti/Tate常数。每个研究惯素及任意深度可正密度选择q再选择r，使已知MW张量和RR混合符号同时primitive；有限Sha时原EE与ER指数精确读通常主部阶。尚缺原混合符号在无穷研究素数上的非深消零。[完整证明](results/R1455-two-rational-diagonal-tables-and-the-mordell-weil-calibration-of-the-original-mixed-symbol.md)。
 
 - **R1454（跨研究素数的同一Brandt表、完整Hecke恒等式与真旧轨非零质量）**。原三进整相位排除不同研究p之间的全部根单位差，得到同一固定旧表。真实全局Hecke作用、射线素的Galois迹和两个不同Hodge–Tate角色识别固定有限CM扭族，继而给每个好惯辅助素的零和及射线分裂素的两个完整膨胀项。R1380与原unit Mellin积证明H_X的旧轨具有一个固定非零中心值；绝对轴对数的有限真实组合等于Brumer非零线性式。原坏条件尚未控制全部旋转旧项，不能从这个非零组合直接推出所需无穷素数。[完整证明](results/R1454-one-fixed-ordinary-brandt-table-and-the-complete-good-hecke-identities-of-the-original-theta-sections.md)。
