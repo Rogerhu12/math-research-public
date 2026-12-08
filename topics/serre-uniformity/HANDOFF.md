@@ -59,3 +59,9 @@ auxcurve转稿修正：数学原源6146448d不变；生成器处理literal美元
 
 
 本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+两矩formal末尾母定理链接编号已修正R2118；原完整证明与量词不变。
+
+
+本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

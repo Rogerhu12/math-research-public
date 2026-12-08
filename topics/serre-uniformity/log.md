@@ -9,3 +9,6 @@
 同一真ξ两矩：Pℒ_q=24W_q log_p(π/π̄)/√−d modP²在所有Q*素含q3全成立，含u0正负与0<u<h精度。若真实cusp行加权赋值唯一最小v<h，则有f=v_p(m_q)≤v且skew指数落[h−v+f,h+v−f]或trace指数落[h,h+v−f]；v0迫p∤m且恰h。再加(ξ/ξ̄)^(p+1)=1 modp^(h+v+1)，两不同q必须同达低对数阶，h1还须两个真W残类不同；p^(h+v+1)|Z可付主元条件。全A[2P]与非零单位三符号、两地G局部P幂的CRT相容。
 核验：16728 root/global/kummer全文独审；全Q*良普通含3、0<u<h二次误差精度、eps负W=−1、两个矩同ξ、active weights不同、ray/Kummer及局部幂CRT与全局幂区分均已核。
 实际pull回执：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：两矩正文末尾母定理链接编号修正为R2118；数学全文不变。
+实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
