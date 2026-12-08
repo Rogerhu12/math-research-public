@@ -42,3 +42,20 @@ For stronger tail norms continue the actual degree-46 difference over each of th
 The complete higher equations still require a correction. To replay the numerical bounds, pass the JSON containing the recovered rows from the R590 program to the checker below. Its required inputs are the original signed cap bounds, coefficient tables and the stored R497 balanced strip comparisons. No new scalar production is involved.
 
 [Same physical solution](../results/R590-forty-seven-complete-material-meridians-at-the-physical-rotation-lock.md) · [Directed checker](2026-12-07-e68bc6c3-R590-remaining-material-equations.mjs) · [Material norm, endpoint terms and wide strips](2026-12-07-e68bc6c3-R567-whole-remaining-source.md)
+
+
+## Eight jets on the complete original material cylinder
+
+All entries below are strict upper bounds at the same R590 \(P46,\alpha_{1693}\) root. They use the original R497 metric \(g_b\) and its clock, with the frozen scalar state starting 27cddcefea and clock 86e3bde8. The entries are \(v,\ v_\tau/w_b,\ v_\theta/w_b,\ (\nabla_{g_b}^2 v)_{ss,s\theta,\theta\theta},\ v_\tau/w_b^2,\ v_\theta/w_b^2\) for each indicated increment. The solved \(z\) has physical angular degree 138. Its separately displayed held profile has degree nine. Therefore each row can be continued into a material angular strip with its own Bernstein factor.
+
+| Increment | Value | Radial slope | Angular slope | \(ss\) | \(s\theta\) | \(\theta\theta\) | Radial slope over \(w_b^2\) | Angular slope over \(w_b^2\) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| \(z\) | 3.672288e-10 | 1.171271e-6 | 9.838563e-7 | 2.356962e-5 | 2.216930e-5 | 2.062575e-5 | 6.295211e-6 | 5.287921e-6 |
+| \(\xi d_1A_3\) | 5.981957e-12 | 1.107690e-9 | 1.287583e-12 | 2.053933e-7 | 2.387500e-10 | 2.836627e-10 | 7.010694e-10 | 8.149258e-13 |
+
+The [Q160 reduction](2026-12-08-e68bc6c3-R590-complete-material-jet-prices.mjs) consumes the closed 96+240+240 row output of the [R590 continuation](2026-12-07-e68bc6c3-R590-physical-rotation-on-forty-seven-meridians.mjs), with energy ceiling \(3.2\,10^{-11}\), strong factor 1.18 and full forcing on group 56. It takes the inverse radius on each original middle group and the outward lower exponential from each old polar cut before maximizing the last two entries. Everywhere \(w_b>.00973327\). The separate pulse uses \(|\xi|<2.207085\,10^{-7}\), \(\|d_1\|_\infty\le(7/2048)^2,\ \|d_1'\|_\infty\le7/2048,\ \|d_1''\|_\infty\le1,\ w_b>1.58,\ |u_b|<.4\) on its support. For \(\gamma=\xi d_1+g\,\delta\eta\) use \(|\delta\eta|<1.387516\,10^{-12}\) and the original metric column. On the entire cylinder one obtains
+\[
+ |\gamma|<4.292012\,10^{-12},\qquad
+ |\gamma'|/w_b<4.968777\,10^{-10},\qquad
+ |\gamma''|/w_b^2<9.187825\,10^{-8}.
+\]
