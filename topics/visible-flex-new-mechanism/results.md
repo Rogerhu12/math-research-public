@@ -272,3 +272,5 @@
 - [两主曲率全界与真实弱圆座的整角Codazzi通量必要门](results/R940-the-periodic-Codazzi-flux-from-a-real-weak-circular-waist-bounds-the-positive-curvature-of-any-thick-sphere-realizing-a-given-radial-metric.md)。正K纬线即使此前有混号层，也受累计曲率与J总变差约束。
 
 - [Initial diameter and two repaired contacts; independent complete prescribed-area curvature and Gauss budgets](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md).
+
+- 原24ρ及root旧36ρ的严格弱弧Codazzi限分别r<.335571/.059690；R300真座端弦强迫r>.61998，两个g均不可冻结精化。[有向足与量词](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。保第20真物及完整Green，d9.38253、半面积105.032/105.059，[五次独立世界步](notes/2026-12-08-five-broad-transverse-physical-steps-preserve-the-twentieth-sphere-while-its-tested-target-is-retired.md)。下一重选径规要先过真实全弧门、不计物步。
