@@ -1,0 +1,23 @@
+'use strict';
+// Outward 96-fraction-bit certificate for one finite frozen polar-tail word.
+// num() encloses the exact binary64 input; err denotes its binary64 radius.
+// This does not place arbitrary later or continuum design coefficients in the box.
+
+const D=1n<<96n;
+function divF(a,b){if(b<0n)return divF(-a,-b);return a>=0n?a/b:-((-a+b-1n)/b);}
+const divC=(a,b)=>-divF(-a,b), min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b;
+function num(x){if(!Number.isFinite(x))throw Error('nonfinite input');const b=new DataView(new ArrayBuffer(8));b.setFloat64(0,x);const w=b.getBigUint64(0),neg=w>>63n,e=(w>>52n)&2047n,m=w&((1n<<52n)-1n),v=(neg?-1n:1n)*(e?m+(1n<<52n):m),sh=(e?e-1023n-52n:-1074n)+96n;if(sh>=0n)return [v<<sh,v<<sh];const d=1n<<(-sh);return [divF(v,d),divC(v,d)];}
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[1],a[1]-b[0]],mul=(a,b)=>{const z=[a[0]*b[0],a[0]*b[1],a[1]*b[0],a[1]*b[1]];return[divF(z.reduce(min),D),divC(z.reduce(max),D)];},quo=(a,b)=>{if(b[0]<=0n&&b[1]>=0n)throw Error('zero interval denominator');const n=[a[0],a[1]].flatMap(x=>[b[0],b[1]].map(y=>[x*D,y]));return[n.map(([x,y])=>divF(x,y)).reduce(min),n.map(([x,y])=>divC(x,y)).reduce(max)];};
+const I=num(1),Z=num(0),addE=(x,e)=>[x[0]-num(e)[1],x[1]+num(e)[1]],scalar=(x,n)=>mul(x,num(n));
+function exp(a){let n=0;while(a[0]<(-D/16n)||a[1]>D/16n){a=quo(a,num(2));n++;}let t=I,y=I;for(let k=1;k<=22;k++){t=quo(mul(t,a),num(k));y=add(y,t);}y=[y[0]-1n,y[1]+1n];for(let k=0;k<n;k++)y=mul(y,y);return y;}
+function step(t){if(t[1]<=0n)return [Z,Z];if(t[0]>=D)return [I,Z];if(t[0]<=0n||t[1]>=D)throw Error('switch overlap');const a=quo(I,t),b=quo(I,sub(I,t)),w=quo(I,add(I,exp(sub(a,b)))),w1=mul(mul(w,sub(I,w)),add(mul(a,a),mul(b,b)));return [w,w1];}
+const jet=(x,y=Z)=>[x,y],jadd=(a,b)=>[add(a[0],b[0]),add(a[1],b[1])],jmul=(a,b)=>[mul(a[0],b[0]),add(mul(a[1],b[0]),mul(a[0],b[1]))];
+function certificate(rows,tip,K0,err=1e-12){const vals=rows.map(r=>r.map(x=>addE(num(x),err))),pole=addE(num(tip),err),kr=addE(num(K0),err);
+if(vals.length<4||kr[0]<=0n||vals.some((v,i)=>i&&v[0][0]<=vals[i-1][0][1]))throw Error('positive curvature and strictly ordered frozen nodes required');
+function evalBox(t,needP){const n=vals.length,s=vals.map(v=>v[0]);if(t[0]<=s[n-2][1])throw Error('last four-point polynomial not certified');const j=n-4,near=quo(sub(sub(pole,num(.012)),t),num(.003)),cut=step(near),cutJet=jet(cut[0],quo(sub(Z,cut[1]),num(.003)));
+function poly(k){let y=jet(Z);for(let i=j;i<n;i++){let z=jet(vals[i][k]);for(let l=j;l<n;l++)if(i!==l){const g=quo(I,sub(s[i],s[l]));z=jmul(z,jet(mul(sub(t,s[l]),g),g));}y=jadd(y,z);}return jmul(cutJet,y);}
+const a=poly(1),b=poly(2),u=sub(pole,t),x=mul(kr,mul(u,u)),x2=mul(x,x);if(u[0]<=0n||x[0]<0n||x[1]>D/10n)throw Error('round tail argument');const one6=sub(I,quo(x,num(6))),r=[mul(u,one6)[0],mul(u,add(one6,quo(x2,num(120))))[1]],c=sub(I,quo(x,num(2))),p=[-add(c,quo(x2,num(24)))[1],-c[0]],hR=mul(r,exp(scalar(add(a[0],b[0]),.5)));if(!needP)return hR;return mul(exp(scalar(sub(b[0],a[0]),.5)),add(p,scalar(mul(r,b[1]),.5)));}
+const x1=num(2.06133),x2=num(2.06285),p1=evalBox(x1,true),p2=evalBox(x2,true),ds=sub(x2,x1);let upper=0n;for(let j=0;j<128;j++){const ab=[add(x1,scalar(ds,j/128))[0],add(x1,scalar(ds,(j+1)/128))[1]],v=evalBox(ab,false);upper=max(upper,v[1]);}const price=quo(sub(p2,p1),mul(ds,[upper,upper]));function show(x){return x.map(a=>Number(a)/Number(D));}if(!(p1[1]<num(-1.00040)[0]&&p2[0]>num(-.999686)[1]&&upper<num(.014428)[0]&&price[0]>32n*D))throw Error("terminal certificate outside claimed margins");return {tailSampleS:rows.at(-1)[0],p1:show(p1),p2:show(p2),hRupper:Number(upper)/Number(D),KLower:show(price)[0],above32:price[0]>32n*D};}
+
+function fromDesign(){const Shape=require('./three_gram_shape'),W=require('./two_mode_meridian_word'),G=require('./alpha_metric'),F=require('../mirror_full_collar/fixed_refine');const {word,settings:p,prior}=Shape.design(3),d=Shape.init(p.alpha,p.J,p.rad,p.S,p.Q,null,prior),cut=d.release,tip=d.base.sPole,raw=[];const smooth=t=>{if(t<=0)return 0;if(t>=1)return 1;const a=Math.exp(-1/t),b=Math.exp(-1/(1-t));return a/(a+b);};Shape.evalWorld(d,word.x,false,{observe(t,r,rows){let E=0,B=0;const skip=d.Q/128;for(let i=0;i<rows.length;i+=skip){const w=i===0||i===rows.length-1?.5:1;E+=w*rows[i].E;B+=w*rows[i].G;}const b=smooth((t-cut)/.03)*smooth((tip-.012-t)/.04);raw.push([t,b*Math.log(E/32),b*Math.log(B/32)]);}});const w=W.parameters(F.x,{...F.base,alpha:[1.28,...F.base.alpha.slice(1)]});w.circleLow=1.28/(.88**2*3.4);w.switchLeaf=[.185,.32,.48,.52,.645];const g=G.create(w);return certificate(raw.slice(-4),tip,g.KT,1e-6);}
+module.exports={certificate,fromDesign};if(require.main===module)console.log(JSON.stringify(fromDesign()));
