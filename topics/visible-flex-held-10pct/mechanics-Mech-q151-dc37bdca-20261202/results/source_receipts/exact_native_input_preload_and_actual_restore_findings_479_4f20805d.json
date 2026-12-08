@@ -1,0 +1,169 @@
+{
+  "schema": "q151-exact-original-input-restoration-and-actual-failures-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 479,
+  "h080_preloader": {
+    "parameter": {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 4982,
+      "sha256": "4250a1520c39dbf38fa5cd185c4d325ab7142895405025da7ca491952099b562",
+      "git_blob": "f0907db8a5fa9514c45c5c94b47f91bc5dacfc17"
+    },
+    "helper": {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 8364,
+      "sha256": "5247b08a0869d916cad90ab93bcbb22064aa847ae700eb59215c90cf6f5ba96c",
+      "git_blob": "5d1c3f9d418e3da0113cfda54f66ce9387c3b652"
+    },
+    "hooks": [
+      {
+        "original": {
+          "path": "scripts/recover_inputs.py",
+          "bytes": 5451,
+          "sha256": "7fe6e9739023e0696520ff16fab3edd4a844236ea1cdfb1b44b13b275c78c71a",
+          "git_blob": "378682efcf8dc9b63368d696c2fec9c9467e8e43",
+          "ref": "b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d"
+        },
+        "updated": {
+          "path": "scripts/recover_inputs.py",
+          "bytes": 5565,
+          "sha256": "0082387742484725fc6eb7d194408b2817e78c9668e6f5bce2f3392359891e8c",
+          "git_blob": "e3a8cf32a1038d95b361950ee1b612e83f37c2bb"
+        },
+        "location": "Step5, after original recover(args.cache,args.archived_basis)"
+      },
+      {
+        "original": {
+          "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+          "bytes": 94383,
+          "sha256": "b74cd3e3ae6114deac13a8406fbc6a3b0273b8a233d1f5811864672496b73e83",
+          "git_blob": "040ff9b8df72b659d670b31582877739021b4186"
+        },
+        "updated": {
+          "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+          "bytes": 94495,
+          "sha256": "a560075f19088c400074e0f4559164d6260477d43ef229646c8b30dfbf59c3fb",
+          "git_blob": "d47d21871a71b9baea53c7093141d37b81536dc8"
+        },
+        "location": "Step6 archived manifests main, after all ordinary original Git text restoration"
+      }
+    ],
+    "behavior": "The token-enabled original input stage fetches the real preserved 472 archive. The later restoration stage verifies the local backup, restores exact original ZIP bytes at two proven native cache paths, and writes real provenance. The unchanged Step7 worker and original archive/member checks then run.",
+    "actual_execution": "Not yet exercised by a selected physical worker; this batch requests only rules-refresh.",
+    "numerical_integrations": 0
+  },
+  "capacity": {
+    "files": [
+      {
+        "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/output/cycle.json",
+        "bytes": 1056,
+        "sha256": "5a8c0c84d176a5dc6ea948e86144cbed648ffedc1790ff22db5eb8b5ea9fbffa",
+        "git_blob": "60eb1e708dbf7c2f99878bec012262259c74e52c",
+        "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+      },
+      {
+        "path": "parameters/original_H080_fixed_free_native_cycle_location_4f20805d.json",
+        "bytes": 1040,
+        "sha256": "11f6d0dfb180be9453be422b543eb33ae9f6e6e71b6696ecd172dd6459a5bf15",
+        "git_blob": "e924a58ca191c401c241fe25ec1b7462ae7c734f",
+        "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+      },
+      {
+        "path": "scripts/restore_original_H080_fixed_free_native_cycle_location_4f20805d.py",
+        "bytes": 4634,
+        "sha256": "eafd67be6427f324328e4936e7272a8e3d6173364c08f681b6bc235c6f6057d5",
+        "git_blob": "bc0dd5b5ce7aa06580522f44130d27e69d73180c",
+        "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+      },
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 3589,
+        "sha256": "0b5dc199e9edead8f1c2386e2ef149638fa5db743e5cdca4d9caf8d91b8e415a",
+        "git_blob": "2fb0a6e3d9290774299c4537aade9a888b5b4e8f",
+        "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+      }
+    ],
+    "original": {
+      "ref": "b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d",
+      "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/output/cycle.json",
+      "bytes": 564251,
+      "sha256": "4baf5993db0f65e6a44cb81e4a1404e64697baca194b2305ee4f1b6462815d0d",
+      "git_blob": "870d95d61c4fd2dadfb8692590eb665b72d44fca"
+    },
+    "net_reclaimed_bytes": 557354,
+    "behavior": "The exact original remains in normal Git history. The first Step6 restorer places it only in the worktree before existing TAR consumers; Git index and accepted numbers remain unchanged. No large body was transported by API."
+  },
+  "actual_265": {
+    "diagnostic": {
+      "path": "results/runs/48063059384/extension-1-diagnose-H080-soft-free265-original-candidate-identity-at-472-restore/output/H080_free265_actual_saved_and_runtime_candidate_identities.json",
+      "bytes": 9451,
+      "sha256": "b0d8a01c1bc11d9d9a9aae406c0ef13c8cfde198b5eb71b175d44695bfcc5b15",
+      "git_blob": "314906173ad7995463cf6e35ff4522301222135d",
+      "ref": "aa95602b27642af68aebf856b2644e68dfc30147"
+    },
+    "execution": {
+      "run_id": 48063059384,
+      "job_id": 147465908447,
+      "source_commit": "a4ffe938ee0b8d3ebac372707a9ed7ab52dfcf9f"
+    },
+    "only_different_identity_key": "g",
+    "saved_g": "ece429fe19aae3560159dbf171df69f78e2300c74ffad3565291111cf24c503c",
+    "runtime_g": "2743bdde739e4b61e8cc440bad3d124b3edf59fc8ec5250f44c91d1186708fcf",
+    "other_identity_keys_equal": 8,
+    "original_bank_payload_check_reached": false,
+    "meaning": "The original identity check correctly rejected the changed projected-gradient identity. The original bank and progress were retained; no new material integration or equilibrium was produced. A separately registered optimizer epoch may later treat the verified old vectors as proposals under the actual current gradient; it must retain original checks and truthful provenance."
+  },
+  "actual_H020": {
+    "stop": {
+      "path": "results/runs/48064091012/extension-1-H020-soft-free295-seven-accepted-steps-and-1282-paired-work-tiles/output/H020_signed_ancestor_continuation_stop.json",
+      "bytes": 5101,
+      "sha256": "289529728ad7936f63fbf9eeeb8a308b689b712063019584c61d6fd02d15e6b3",
+      "git_blob": "b05fe852a524a1f633bd8b9e0ad8e7187d4d1192",
+      "ref": "1f6a8d528b0e247f1779d9b3a6596a2a2f744a74"
+    },
+    "execution": {
+      "run_id": 48064091012,
+      "job_id": 147469523237,
+      "source_commit": "b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d"
+    },
+    "failure": "Original source input downloader for native artifact15699112427 exited1 in parent_geometry/assembly/registered-fields. The recorded exception does not identify the HTTP cause.",
+    "nearest_verified_state": "The 474 pure receipt still owns seven accepted steps and the i7 paired-work1282/2218. This failed restoration supplies no evidence for a new field."
+  },
+  "rules": {
+    "last_completed": {
+      "run_id": 48060405863,
+      "job_id": 147456785585,
+      "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+      "actual_pull_completed": true,
+      "public_completed_utc": "2026-12-08T12:31:41.596160+00:00",
+      "private_completed_utc": "2026-12-08T12:31:46.452677+00:00",
+      "next_public_pull_deadline_utc": "2026-12-08T13:31:41.596Z",
+      "source": {
+        "ref": "85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48060405863/extension-1-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "d25cfb6e0fb5b7579bae75aa3d982fa67863e4915dd920873b4ddb1782d2a00d"
+      },
+      "next_request_target_job_id": 147456785585
+    },
+    "single_job_rerun": {
+      "job_id": 147456785585,
+      "result": "GitHub403: The workflow run containing this job is already running",
+      "interpretation": "The containing310 physical computation continues. This is not a rate-limit diagnosis and was not retried repeatedly."
+    },
+    "replacement": {
+      "master": {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 305,
+        "sha256": "d377d82c2348084b39a2eb61107a041c278053f5d29336c20960ed4205203031",
+        "git_blob": "4146fa4c4675773cb88fb62f3c0db097570d5d1f"
+      },
+      "scope": "One independent original rules-refresh job; no physical recalculation."
+    }
+  },
+  "validation": {
+    "source_changes": "Both hooks restore byte-for-byte to their original source when the appended import/call is removed. Existing numerical functions, Step7 argv and workflow are unchanged.",
+    "native_python_execution": "Unavailable in the current terminal; no claim of local compilation or successful selected physical preload.",
+    "scientific_gates": "Original stationarity2e-5 and adjacent2% gates unchanged; no new validation gate."
+  }
+}

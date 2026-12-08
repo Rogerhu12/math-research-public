@@ -133,3 +133,11 @@ rules-refresh纯Git作业跳过两个数值归档main；其它case执行原代�
 [H2作业](parameters/contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d_job.json)使用12989 B/3de1de9d…入口、2131 B/b6f9e2f3…参数；仍4 rings、270分钟和原kernel-cache=0。父场为37322 B/c0e45a67…真实七步回执，先由原98fc7563…纯读完整重现，随后保留37件原成员和1282块工作。
 
 [后继纯读模板](parameters/read_H020_soft_free295_continued_epoch_with_explicit_signed_ancestor_4f20805d_template.json)留真实archive/execution/manifest/solver_step空，待478实际输出再填。读取器9258 B/eafc6454…核真实outer origin/job与原epoch，沿用原read_bound_archive科学检查；父档和新档历史梯度的存在性各自判定。新旧来源记录分列，无虚构旧作业。
+
+## 479：原始native输入的两阶段预置
+
+`preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py`由原Step5的`recover_inputs.py`末尾调用prepare，下载真实472保全包；原Step6完整恢复清单后调用install，以本地已核包解出原ZIP。固定free50落于`original_frame/original_grid/prior_grid/retained_frame/native/15722124435.zip`，soft-sync657落于`original_frames/compliant_native/15734418475.zip`。两者路径、原参数/worker、字节签名见同名参数；原Step7及archive/member检查保持。尚未有本版选定物理job的实际执行证据。
+
+原H8 fixed/free cycle现在为小位置记录，固定b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d的564251 B原件由`restore_original_H080_fixed_free_native_cycle_location_4f20805d.py`按Gitblob、长度和原SHA256恢复到工作树，index不变，先于原TAR消费者。大原文不经API读入，也不重算循环。
+
+477真实诊断仅g不同，不能把旧bank身份改写成新梯度。478真实stop只给native15699112427下载exit1，未给HTTP原因。规则run包含未结束的310物理job时不能单job rerun，使用本批独立rules-refresh请求，仍以真实双pull回执确认时间。

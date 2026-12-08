@@ -102,3 +102,5 @@ if __name__=='__main__':
                    help='Recover the exact published join directly, independent of the local fit.')
     args=p.parse_args()
     recover(args.cache,args.archived_basis)
+    from preload_preserved_H080_native_inputs_at_registered_paths_4f20805d import prepare
+    prepare(args.cache)

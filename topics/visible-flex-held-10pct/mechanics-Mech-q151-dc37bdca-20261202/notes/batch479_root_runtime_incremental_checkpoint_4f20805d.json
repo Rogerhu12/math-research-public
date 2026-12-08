@@ -1,0 +1,158 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 479,
+  "previous_increment": {
+    "ref": "b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d",
+    "path": "notes/batch478_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 5656,
+    "sha256": "6351013192c6fb35042a96b258b54e994af0a248776068d15a093ad4deae8d57",
+    "git_blob": "c8d50a5b95711621ac78ff1e1a49c74fdb660af7"
+  },
+  "receipt": {
+    "path": "results/source_receipts/exact_native_input_preload_and_actual_restore_findings_479_4f20805d.json",
+    "bytes": 8831,
+    "sha256": "b71cd5b7391141b3558c68dd2f58525314af9dc347bcdcd38e543d09383beb7d",
+    "git_blob": "e81a6acb44c345715d82931aefb7c302369a5b83"
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 305,
+    "sha256": "d377d82c2348084b39a2eb61107a041c278053f5d29336c20960ed4205203031",
+    "git_blob": "4146fa4c4675773cb88fb62f3c0db097570d5d1f"
+  },
+  "science_files": [
+    {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 4982,
+      "sha256": "4250a1520c39dbf38fa5cd185c4d325ab7142895405025da7ca491952099b562",
+      "git_blob": "f0907db8a5fa9514c45c5c94b47f91bc5dacfc17"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 8364,
+      "sha256": "5247b08a0869d916cad90ab93bcbb22064aa847ae700eb59215c90cf6f5ba96c",
+      "git_blob": "5d1c3f9d418e3da0113cfda54f66ce9387c3b652"
+    },
+    {
+      "path": "scripts/recover_inputs.py",
+      "bytes": 5565,
+      "sha256": "0082387742484725fc6eb7d194408b2817e78c9668e6f5bce2f3392359891e8c",
+      "git_blob": "e3a8cf32a1038d95b361950ee1b612e83f37c2bb"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 94495,
+      "sha256": "a560075f19088c400074e0f4559164d6260477d43ef229646c8b30dfbf59c3fb",
+      "git_blob": "d47d21871a71b9baea53c7093141d37b81536dc8"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/output/cycle.json",
+      "bytes": 1056,
+      "sha256": "5a8c0c84d176a5dc6ea948e86144cbed648ffedc1790ff22db5eb8b5ea9fbffa",
+      "git_blob": "60eb1e708dbf7c2f99878bec012262259c74e52c",
+      "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+    },
+    {
+      "path": "parameters/original_H080_fixed_free_native_cycle_location_4f20805d.json",
+      "bytes": 1040,
+      "sha256": "11f6d0dfb180be9453be422b543eb33ae9f6e6e71b6696ecd172dd6459a5bf15",
+      "git_blob": "e924a58ca191c401c241fe25ec1b7462ae7c734f",
+      "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+    },
+    {
+      "path": "scripts/restore_original_H080_fixed_free_native_cycle_location_4f20805d.py",
+      "bytes": 4634,
+      "sha256": "eafd67be6427f324328e4936e7272a8e3d6173364c08f681b6bc235c6f6057d5",
+      "git_blob": "bc0dd5b5ce7aa06580522f44130d27e69d73180c",
+      "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 3589,
+      "sha256": "0b5dc199e9edead8f1c2386e2ef149638fa5db743e5cdca4d9caf8d91b8e415a",
+      "git_blob": "2fb0a6e3d9290774299c4537aade9a888b5b4e8f",
+      "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+    }
+  ],
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99494,
+      "sha256": "cf688db7f42fec94536c9ad8f2825fb66386479bc35e05c4896becb1fd5f9c69",
+      "git_blob": "9800f5722eaad69f7087b7d76e895dc7f707fa9a",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 13199,
+      "sha256": "0f8c5867dbf16d980a21de65e3f275a898124b2b0557b813f11e32e9b492785d",
+      "git_blob": "41cb3b022dd896d12c04ce3dc6bc83bc6ec201c4"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 18133,
+      "sha256": "fb8fb55a3e7c4a95fd6110133ded243a28fdb3bac59e94cf87148d9a68bcddc4",
+      "git_blob": "c5ce82072d0ab6c288c6e6fa094d0f524ffa10d6"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 2656,
+      "sha256": "7a0fff2b30bfca59ed91001b97d0900cf097beab838ae3f77ded5083e83ef6d2",
+      "git_blob": "61fd7333ba40055dffe29403c25d63037f1ba8a2"
+    }
+  },
+  "new_execution": null,
+  "rules": {
+    "last_completed": {
+      "run_id": 48060405863,
+      "job_id": 147456785585,
+      "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+      "actual_pull_completed": true,
+      "public_completed_utc": "2026-12-08T12:31:41.596160+00:00",
+      "private_completed_utc": "2026-12-08T12:31:46.452677+00:00",
+      "next_public_pull_deadline_utc": "2026-12-08T13:31:41.596Z",
+      "source": {
+        "ref": "85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48060405863/extension-1-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "d25cfb6e0fb5b7579bae75aa3d982fa67863e4915dd920873b4ddb1782d2a00d"
+      },
+      "next_request_target_job_id": 147456785585
+    },
+    "single_job_rerun": {
+      "job_id": 147456785585,
+      "result": "GitHub403: The workflow run containing this job is already running",
+      "interpretation": "The containing310 physical computation continues. This is not a rate-limit diagnosis and was not retried repeatedly."
+    },
+    "replacement": {
+      "master": {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 305,
+        "sha256": "d377d82c2348084b39a2eb61107a041c278053f5d29336c20960ed4205203031",
+        "git_blob": "4146fa4c4675773cb88fb62f3c0db097570d5d1f"
+      },
+      "scope": "One independent original rules-refresh job; no physical recalculation."
+    }
+  },
+  "baseline": {
+    "commit": "b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d",
+    "engineering_tree": "2ba80cf3d68761390cc8384e52f17459c1375b0d",
+    "engineering_bytes": 199777189,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "remaining": [
+    "Execute the original seven local held-field gates and265/275 continuation without changing acceptance thresholds.",
+    "Repair true H2 original native input and continue the existing1282 paired tiles.",
+    "Register the265 old-vector proposal epoch only after complete original bank payload verification.",
+    "Read actual H6F51/H8657/H4soft270 completed archives and bind their pure readers."
+  ]
+}

@@ -79,3 +79,7 @@ R155实际双pull为12:22:33.331606/12:22:39.254003 UTC；476快速规则作业�
 入口12989 B/3de1de9d…先纯读重现474完整七步回执，再用同一实际462档和明确祖档恢复。37件既存状态、接受步、当前梯度、方向、候选、工作与decision共796117 B逐件沿用；i7两点已1282/2218，继续余936。只补借旧六步梯度，原b4b839…物理核心、diagonal方向、成对Armijo、两簧、余力和2%门不改。当前r=.000846008611仍未驻。[三签、字段与来源](results/source_receipts/H020_seven_step_physical_continuation_with_explicit_ancestry_478_4f20805d.json)。
 
 未来pure实际区分outer作业与inner epoch；父档和新档是否含旧梯度分别按真实成员集判定，正确原件在当前档可直接读、缺席才借一次，坏原件仍拒绝，不强行要求永久缺席。未来模板actual archive空，不预填执行结果。477诊断实际run48063059384/job147465908447已过plan，等待真实身份回执。
+
+## 479 — 原件恢复与实际停止原因
+
+Mech-q151-4f20805d-20261202：477265实际仅g签名不同，原bank未丢；478H2在旧native15699112427下载退出，未得新场。两者实际来源及下一步界限见[479回执](results/source_receipts/exact_native_input_preload_and_actual_restore_findings_479_4f20805d.json)。H8两路径预置与单cycle历史恢复已写代码；数值worker/门槛不改。规则单job重跑因所属run仍运行被GitHub403拒绝，改发独立rules-refresh；继续原七项与265/275。

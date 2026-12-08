@@ -48,6 +48,8 @@ def main():
     if os.environ.get("CASE") == "rules-refresh":
         print("rules-refresh: no numerical archive restoration requested")
         return
+    from restore_original_H080_fixed_free_native_cycle_location_4f20805d import run as restore_h080_fixed_free_native_cycle
+    restore_h080_fixed_free_native_cycle()
     base = Path(__file__).resolve().parents[1]
     print("Original completed optimizer diagnostics:", restore(base))
     print("Original first-level contact cycles:",
