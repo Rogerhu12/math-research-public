@@ -1,0 +1,26 @@
+name: Verify the original theta equality fiber and the two Mordell–Weil marks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rank2-original-theta-equality-fiber.yml"
+      - "topics/rank2-sha-infinitely-many-p/scripts/check_original_equality_fiber.py"
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install 'sympy==1.13.3'
+      - name: Check cancellation, geometric multiplicities, and the exact rational marked values
+        run: python topics/rank2-sha-infinitely-many-p/scripts/check_original_equality_fiber.py
