@@ -357,3 +357,114 @@ In the second coordinate the possible products of the two dyadic and the two fiv
 At the old origin the two-graph evaluation of the *same* expression is zero term by term: a high center in the first old coordinate evaluates to \(U(g\cdot0)=0\) for every \(g\in\mu_6\), by the simple zero at the physical three-division point in (3) of the two-graphs calculation; the other factor is \(V(h\cdot0)\). This remains true for the signed swap of the graph, since all the old coordinates are still high-unit centers. The nonzero first contribution in (2) is the product of the fixed nonzero central masses for \(R,C'\) and the nonzero finite overlaps. Equation (2) implies the other two masses are each nonzero as well. Yang's primitive central value formula in these genuine local splittings yields nonvanishing of \(L(E_{-450},1)\) and \(L(E_{2500},1)\). The two extra curves are thus rank-zero references. A sum of the two physical first derivatives with these fixed central calibrations remains; their cancellation at weight zero alone does not transfer a high-valuation condition at nonzero weights from \(D\) or \(D'\).
 
 For comparison, varying only the sixth roots in \(M\) does not provide two distinct equations for these two products. Conjugating \(M\) by diagonal sixth-root rotations amounts to changing rational old torus labels and rotating the arguments. In each of (1)'s two products the dyadic and five-adic phase changes are inverse, by the displayed pair of eigenvalues; all archimedean rotations are trivial in the specified degrees. A rotation by \((2+\delta)/(2-\delta)\) instead introduces nonunit split seven-adic tests. No spherical seven-adic condition may be dropped in seeking a second equation.
+
+
+## Supplement: all four even projections and their eight rank-zero products
+
+### The eight products in the four even projections of the fixed positive binary comparison
+
+Write \(E_d:y^2=x^3+d\), \(K=\mathbf Q(\delta)\), \(\delta^2=-3\), \(\omega=(-1+\delta)/2\). Start with the same two finite rows for \(E_{-648},E_{81}\) and the same positive change of coordinates \(M=\left(\begin{smallmatrix}1&2\\-2&1\end{smallmatrix}\right)\) as in the [binary comparison](../notes/2026-12-08-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md). The new scalar is five. Both archimedean Hermite orders belong independently to \(6\mathbf Z_{\ge0}\). A splitting is always in the original holomorphic CM type. We identify coefficients \(d,d'\) differing by a rational sixth power. A common cubic twist with inverse signs in the two factors multiplies their coefficients by \(t^{-2},t^2\). A common quadratic twist by 5 multiplies each by \(5^3\).
+
+At 3 put \(w=\delta/9\) and let \(f_a^{(\alpha)}\) be the translate \(D_{-a}^{(\alpha)}\phi\) of the vacuum \(\phi={\bf1}_{(1/3)\mathbf Z_3}\). After selecting a low coordinate as in the binary comparison, retain its even part. The two lines in this part are distinguished by the centers \(0\) and \(\{\pm1/3\}\). Write \(0,+\) for projection onto \(f_0^{(5)}\) and \(f_{-1/3}^{(5)}+f_{1/3}^{(5)}\), respectively. These are projections in the three-dimensional low space with its original orthogonal center basis. Write \(i=1,2\) for the coordinate so projected.
+
+For each row of the table the whole Hermite evaluation is a sum of precisely the two indicated products of univariate evaluations, with a fixed nonzero coefficient for each. The two coefficients can depend on the normalization of the univariate rows. At the center the two contributions have equal magnitude and opposite signs after the same global scaling. Every one of the sixteen individual curves has nonzero central value and rational rank zero.
+
+| Low coordinate | Low line | Pair with trivial relative cubic at 2 | Pair with nontrivial relative cubic at 2 |
+|---|---|---|---|
+| second | \(+\) | \((-360,3125)\) | \((-56250,20)\) |
+| second | \(0\) | \((-9000,125)\) | \((-90,12500)\) |
+| first | \(+\) | \((-25000,45)\) | \((-250,4500)\) |
+| first | \(0\) | \((-1000,1125)\) | \((-10,112500)\) |
+
+Here a pair \((d_1,d_2)\) refers to \(E_{d_1}\) in the first output variable and \(E_{d_2}\) in the second. The center identities concern whole products in these physical variables. They do not separately identify the nonconstant terms of the two products.
+
+## The two actual even overlaps at 3
+
+The two old rows at 3 are both \(\sum_{g\in\mu_6} f_{wg}^{(1)}\). In the first-low chart, writing \(k\in\mu_6\) for the second, high, label, each low center \(-e/3\), \(e=0,\pm1\), gets precisely one old pair. The old labels satisfy
+\[
+     (g,h)\equiv(e\delta+2k,-2e\delta+k)\pmod {3\mathcal O_3}.
+\]
+Both coordinates are units modulo \(\delta\), and \(\mu_6\) maps bijectively onto the six units modulo \(3\mathcal O_3\). For \(e=0\) the solution is \(g=-k,h=k\). The two half-pairings \(B(-k,2k)\) and \(B(k,k)\) vanish exactly, since their two inputs are rationally proportional. Consequently the remaining high vector is proportional to \(\sum_k f_{wk}^{(5)}\), with all six coefficients equal to one before the common vacuum norm. For the symmetric low line the coefficient at \(k=1\) is the sum of the two phases of the original change of coordinates,
+\[
+       \psi_3(1/6)+\psi_3(-1/6)=-1.
+\]
+Under \(k\mapsto\omega k\) each phase is multiplied by \(\psi_3(-5/12)=\omega^2\), as follows from the half-pairing calculation in (5) of the binary comparison. Under \(k\mapsto-k\) the two phases are interchanged. Thus the high vector of this projection has coefficients proportional to \(\gamma(k)\) where \(\gamma(\omega)=\omega^2,\ \gamma(-1)=1\). Independent projectors onto the low vectors give nonzero overlaps in both cases. The signed swap \((z_1,z_2)\mapsto(-z_2,z_1)\) commutes with \(M\) and preserves the old product at 3. This proves the same assertions in the second-low chart. All four resulting pairs of local functions are even in both variables.
+
+The two low lines have different cubic characters on the full local torus. In the scalar-five splitting of \(E_{25}\), the antisymmetric combination of the same two nonzero low centers has trivial character and the vacuum has \(\xi(\omega)=\omega^2,\ \xi(-1)=-1\), as computed in [the scalar-five test](../notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md) using Yang's lattice model. Changing the antisymmetric combination to the symmetric one changes precisely the sign of the element \(-1\) of \(K_3^1\). Indeed the pro-three subgroup fixes each of the two center classes and acts on them by the same scalar, since parity commutes with the torus. The other unramified quadratic character change below accounts for that sign. To identify the vacuum's cubic component, change the low splitting from that of \(E_{25}\) to that of \(E_1\). The relative character at 3 has value \(\omega^2\) on \(\omega\). One may check this by the principal idele of \(\omega\): the relative character at 2 is trivial, and the \(E_{25}\) cubic at 5 has value \(\omega^2\). The change in the lattice action at \(g=\omega\) is its value at \(\delta(\omega-1)=3\omega^2\), hence is \(\omega\). This makes the cubic eigenvalue of the vacuum trivial. The relative cubic character is trivial on the second principal subgroup, by the conductor-two local character of \(E_{25}\) and the conductor-one character of \(E_1\); the sign on \(-1\) of the vacuum still needs to be reversed. These checks include the whole local character, since the pro-three quotient in question is generated by \(\omega\). They use the change of splitting in [Yang, §1 and Appendix](https://people.math.wisc.edu/~tonghaiyang/rank.pdf).
+
+The character \(\chi_5\circ N\) of \(K^\times\backslash\mathbf A_K^\times\), viewed on the norm-one torus by \(z/\bar z\mapsto\chi_5(Nz)\), supplies the common change of parity. Its component at 2 is trivial since the unramified quadratic extension of \(\mathbf Q_2\) contains \(\sqrt5\). At 3 it is unramified on \(K_3^\times\) and takes value \((3/5)=-1\) on \(\delta\), so it flips just the sign on \(-1\in K_3^1\). At 5 it is the quadratic character on the residue torus, again with value \(-1\) on \(-1\), and it is trivial on the cube roots of unity. Its infinite component is trivial. Twisting both factors by this character preserves the product splitting.
+
+## The true dyadic and five-adic contractions
+
+The dyadic waves are untouched by the three-adic projection. In the second coordinate the two possible genuine components relative to the original local vacuum are \(1,\omega\) at \(\omega\). Both occur with a nonzero first-coordinate vector. Indeed \(u=e_0-c e_1,\ v=c e_0+e_1,\ c=(1+\sqrt3)/\sqrt2\) give an orthogonal basis of the original vacuum space, with \(e_0,e_1\) as in the binary comparison. For \(g=1\) the second wave \(D_gu\) has coordinates proportional to \(1-c^2,2c\) in this basis. The three values of \(g\bmod\{\pm1\}\) label orthogonal high cells in the first coordinate, so neither nonzero component is cancelled. Simultaneous torus covariance gives its inverse relative cubic character in the first factor, retaining the physical character \(\chi_{-8}\circ N\) there. The dyadic factors are even in each variable. See the [complementary odd projection](../notes/2026-12-08-the-complementary-three-adic-projector-and-its-two-rank-zero-cubic-products.md) for the normalization on the full dyadic torus. In our table the two possibilities are \(v_2(t)=a=0,1\bmod3\). The orientation \(a=1\) is fixed by the genuine \(t=10\) component of that comparison, in the same second-coordinate model.
+
+At 5, before imposing any parity projection, the full wave is the indicator of \(L=\{(i,j):i=-2j\}\) in \(\mathbf F_5^2\). Since the infinite degrees are even, the dyadic vectors and the new three-adic factors are even, rational sign change in each variable restricts to the even-even part at 5. In the unramified splitting its one-variable \(\omega\)-operator is the symmetric unitary matrix
+\[
+ H_{ij}=-5^{-1/2}\zeta^{4(i^2+j^2)+ij},\qquad \zeta=\psi_5(1/5).
+\]
+The three-dimensional even subspace has trace zero. In fact \(2\operatorname{tr}(H|_{\rm even})=\operatorname{tr}H+\operatorname{tr}(\mathcal P H)\), where \(\mathcal P f(i)=f(-i)\). The two quadratic sums have exponents \(9i^2\) and \(7i^2\); the ratio of their nonzero coefficients is a nonsquare modulo 5. Since \(H^3=1\), all three cubic eigenvalues therefore occur exactly once. The functions here are in the actual finite lattice model, whose norm-one principal subgroup acts trivially. An overall genuine splitting phase permutes the three cubics on this even block.
+
+For each even eigenline choose a real nonzero vector \(v_5\). Existence follows from symmetry and unitarity of \(H\), which make its real and imaginary parts commuting real symmetric matrices. With \(Jv_5(i)=v_5(2i)\) one has \(HJ=J\bar H\). The contraction of \(Jv_5\otimes v_5\) with the original indicator is \(\sum_j v_5(-4j)v_5(j)=\sum_j v_5(j)^2>0\). All crossed eigenspaces other than the inverse pair have zero contraction, because \((H\otimes H){\bf1}_L={\bf1}_L\). This gives exactly one nonzero partner in the first coordinate for each of the three cubics in the second. This argument uses the original line and distinguishes the sign of its slope. No single fifth-place eigenvalue is inferred from a global root number.
+
+## Identifying the rational curve in each surviving slot
+
+Only class numbers and explicit local characters are needed for this identification. At primes outside \(2,3,5\) use the same unramified spherical tests. In each low chart take the odd base pair, namely \((-45000,25)\) for second-low and \((-200,5625)\) for first-low. Multiply both coefficients by \(5^3\) and apply the inverse cubic twists \(t^{-2},t^2\). This preserves the product of the two CM characters, including its old values. The equal powers \(5^3\) are the common quadratic change just computed.
+
+Write \(t=2^a5^c\) modulo rational cubes, \(a,c\in\mathbf Z/3\), \(a=0,1\). On the low symmetric line the initial second-low or first-low cubic splitting stays that of \(E_{25}\) at 3. Hence \(t\) must be a cube at 3. On the low vacuum line the low cubic is instead that of \(E_1\), so the required condition is that \(5t\), respectively \(5/t\), be a cube at 3 for second-low, respectively first-low. These conditions are sufficient on the entire third-place torus by the local calculation above; the complementary high character is determined by simultaneous covariance. Every unit in \(\mathbf Q_3^\times\) is a cube exactly when it is \(1\) or \(-1\bmod9\). In \((\mathbf Z/9)^\times/\{\pm1\}\) the class of 2 generates the cyclic group of order three and the class of 5 is its inverse. The following enumeration now uses exclusively the true character labels.
+\[
+ \begin{array}{c|c|c|c}
+ \text{low}&\text{line}&c\bmod3&(d_1,d_2)\ \text{before sixth-power reduction}\\ \hline
+ 2 & + & a   &(-45000\cdot125/t^2,\ 25\cdot125t^2)\\
+ 2 & 0 & a-1 &(-45000\cdot125/t^2,\ 25\cdot125t^2)\\
+ 1 & + & a   &(-200\cdot125/t^2,\ 5625\cdot125t^2)\\
+ 1 & 0 & a+1 &(-200\cdot125/t^2,\ 5625\cdot125t^2).
+ \end{array}
+\]
+Here representatives such as \(5^{-1}\) are allowed. The actual labels at 5 do not require a separate choice of tame reciprocity convention. For each choice at 2 and each fixed low sector at 3, varying \(c\bmod3\) gives all cubics at 5. The principal rational element \(\omega\) and the independent angular degrees restrict these three to the unique compensating character. The displayed global Kummer twist supplies exactly that character, since its action at 2 and 3 is the one already found and both its remaining finite-unit actions and its relative infinity character are trivial. At a good split prime an unramified local Kummer factor changes the splitting and its torus character together; its spherical vector is unchanged. The first factor is the inverse cubic twist by the simultaneous-torus calculation. This proves that the preceding list exhausts the projected wave at these angular degrees. Each coefficient is nonzero by the three local contractions, and all finite choices can be normalized once for the entire family of Hermite orders.
+
+For completeness, before changing parity, the same low space has just its antisymmetric line. In the first-low chart the original \(5\)-odd sector admits only \((-200,5625)\); in the second-low chart it admits \((-45000,25)\) and \((-450,2500)\), as in the two earlier comparisons. This exhausts the low-even and low-odd parts for this \(M\) and for the specified two physical input rows. Other choices of binary matrix, auxiliary primes or original local rows give separate problems.
+
+## The original center and the sixteen central values
+
+The center is evaluated after applying the indicated third-place projector alone. Pulling the resulting high and low pair back by \(M^{-1}\) in the third-place variables gives only unit-center pairs in the old coordinates: this follows directly from the displayed congruence for \(e=0,\pm1\). The dyadic and five-adic input waves at this stage are still the original ones. Consequently every old term has the factor \(U(g\cdot0)V(h\cdot0)\) with \(g,h\in\mu_6\), where \(U(0)=0\) is the actual simple zero established in the [two-graph computation](../notes/2026-12-08-the-two-six-element-graphs-and-the-rank-zero-sections-at-the-original-three-division-point.md). Independent rational unit rotations at the zero angular degrees then give exactly the two products in the table. This order of the operations is necessary: projecting either of the two new cubic slots separately can give a nonzero center.
+
+The sixteen individual equations were independently checked on [Actions run 48054647100, job 147436891269](https://github.com/Rogerhu12/math-research-public/actions/runs/48054647100/job/147436891269). The certificate uses the models in the table and script revision beginning \(9e3641f5\), with SHA-256 \(\mathtt{f1a97aee2fe1741fb8f571336883ef7cd222892a5d8fab17f2f63568a8cb98ab}\). For all sixteen the global sign is positive, the descent gives lower and upper rank bounds \([0,0]\), and the rigorous interval for \(L(E_d,1)\) has positive lower endpoint. The primitive theta-value formula in the genuine local lines therefore gives a nonzero central contribution for each product. Their signed sum at the original center vanishes in each of the four projections. The cancellation is thus between two rank-zero products already on the full old rows. It supplies no additional rank-two curve, and it imposes no separate divisibility on the nonconstant terms of these two rank-zero families.
+
+
+## Computation certificate: all sixteen complementary curves
+
+### Exact ranks and central-value intervals for the sixteen curves in the four complementary local sectors
+
+Write \(E_d:y^2=x^3+d\). The following table concerns the two curves in each of the eight fixed ordered pairs. All sixteen global root numbers are \(+1\). The two-descent bounds returned by PARI are \([0,0]\) for each curve. Every listed interval for the primitive complex \(L(E_d,1)\) is strictly positive. Thus all sixteen curves have both algebraic and analytic rank zero. Applying a finite projector that yields a sum of two such products can still give zero at the origin: each individual central product is nonzero.
+
+| Ordered pair | \(d\) | Conductor | Cremona label | \(\#E_d(\mathbf Q)_{\rm tors}\) | Rigorous interval for \(L(E_d,1)\) |
+|---|---:|---:|---|---:|---|
+| \((-360,3125)\) | -360 | 388800 | 388800ow1 | 1 | [1.821145422538, 1.821145422539] |
+|  | 3125 | 2700 | 2700g1 | 1 | [1.100146879996, 1.100146879997] |
+| \((-56250,20)\) | -56250 | 388800 | 388800fo1 | 1 | [0.392353887390, 0.392353887391] |
+|  | 20 | 2700 | 2700e1 | 1 | [2.553214736762, 2.553214736763] |
+| \((-9000,125)\) | -9000 | 388800 | 388800ff1 | 1 | [2.130024607747, 2.130024607748] |
+|  | 125 | 900 | 900b1 | 2 | [1.881224702604, 1.881224702605] |
+| \((-90,12500)\) | -90 | 388800 | 388800be1 | 1 | [1.147249726387, 1.147249726388] |
+|  | 12500 | 900 | 900a1 | 1 | [1.746374314625, 1.746374314626] |
+| \((-25000,45)\) | -25000 | 43200 | 43200gs1 | 1 | [3.593064664140, 3.593064664141] |
+|  | 45 | 24300 | 24300f1 | 1 | [2.230438516312, 2.230438516313] |
+| \((-250,4500)\) | -250 | 43200 | 43200fk1 | 1 | [1.935255788988, 1.935255788989] |
+|  | 4500 | 24300 | 24300c1 | 1 | [2.070555702274, 2.070555702275] |
+| \((-1000,1125)\) | -1000 | 14400 | 14400cz1 | 2 | [1.536013537633, 1.536013537634] |
+|  | 1125 | 24300 | 24300b1 | 1 | [2.608736714276, 2.608736714277] |
+| \((-10,112500)\) | -10 | 14400 | 14400da1 | 1 | [3.309240849836, 3.309240849837] |
+|  | 112500 | 24300 | 24300e1 | 1 | [0.605434160140, 0.605434160141] |
+
+The certificate constructs each curve on its indicated original Weierstrass model. It computes the exact conductor by Tate's algorithm and the global sign, retrieves the Cremona Mordell–Weil basis, and calls PARI's rational two-descent. In each row the lower and upper bounds coincide at zero. These are exact rank bounds; no numerical height or conjectural order of a Tate–Shafarevich group enters.
+
+For a positive-sign curve of conductor \(N\), modularity and the functional equation give
+\[
+ L(E,1)=2\sum_{n\ge1}\frac{a_n}{n}\exp(-2\pi n/\sqrt N).
+\]
+The computation uses \(T=8(\lfloor\sqrt N\rfloor+1)\) exact Hecke coefficients. With \(q=\exp(-2\pi/\sqrt N)\) the absolute tail is at most \(4q^{T+1}/(1-q)\), by \(|a_n|\le d(n)\sqrt n\le 2n\). The Machin formula for \(\pi\), integer square root, exponential enclosures and the geometric recursion for powers of \(q\) are all rounded outwards on the \(10^{-80}\) grid. This includes the tail before displaying the twelve decimal places. The independent descent computation and these intervals provide two separate checks in all sixteen cases.
+
+The exact inputs, original eight pairs and the local rank and central-value calculations are in [the certificate script](../scripts/certify_fixed_sixteen_cubic_packet.py), committed at [9e3641f5db61fabb30618dec472fd41b9a0809ca](https://github.com/Rogerhu12/math-research-public/commit/9e3641f5db61fabb30618dec472fd41b9a0809ca). Its SHA-256 is `f1a97aee2fe1741fb8f571336883ef7cd222892a5d8fab17f2f63568a8cb98ab`. The source and the integer interval routines were checked out at [edac03d643cddacb62bf3b4d696954425602e6b0](https://github.com/Rogerhu12/math-research-public/commit/edac03d643cddacb62bf3b4d696954425602e6b0). GitHub Actions ran PARI 2.15.4 with pari-elldata 0.20210301-1 on Ubuntu 24.04. The log records all sixteen signs, labels, descent intervals, torsion orders and analytic enclosures. [Successful certificate job](https://github.com/Rogerhu12/math-research-public/actions/runs/48054647100/job/147436891269).
+
+The association of these ordered pairs to the complete local torus eigenspaces uses the separate proofs of the projections at 2, 3 and 5. The numerical certificate proves rank and central-value assertions for the sixteen named curves independently of those projections. It gives no new rank-two curve and no bound at a varying physical prime.
+
