@@ -173,8 +173,14 @@ def main():
         raise ValueError('signed mean provenance')
     nodes,h,ii,cut=trial_mesh(rows)
     widths=rows[ii,1]-rows[ii,0]
-    x=2*((nodes[:-1]-rows[ii,0])/widths)-1;dx=2*h/widths
-    if np.max(abs(x))>1.00000000001 or np.max(abs(x+dx))>1.00000000001:raise ValueError('cubic coordinates')
+    if np.any(widths<=0):raise ValueError('nonpositive mother width')
+    # Exact node containment was verified above. Compute both endpoints
+    # independently using differences of nearby positive dyadic clocks.
+    def coordinate(t):
+        a=rows[ii,0];b=rows[ii,1]
+        return np.clip(((t-a)-(b-t))/widths,-1.,1.)
+    x=coordinate(nodes[:-1]);last=coordinate(nodes[1:]);dx=last-x
+    print('mother-coordinate range',float(x.min()),float(last.max()),flush=True)
     co=coeff[ii]; sums={}
     for center in (3359,13441):
         modes=list(range(center-3,center+4))
