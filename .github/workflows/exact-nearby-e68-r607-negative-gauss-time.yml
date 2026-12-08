@@ -1,0 +1,80 @@
+name: Measure the Gauss residual over the actual negative band and two turning collars
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-negative-gauss-time.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48057339051
+          artifact-ids: '16166151488'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/quintics
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/collars
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/trial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          artifact-ids: '16116823595'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/metric
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48025282499
+          pattern: source-response-interiors-*-48025282499
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/interiors
+      - run: |
+          set -o pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r607_negative_gauss_time.py" "$RUNNER_TEMP/negative-data" "$NOTES" | tee "$RUNNER_TEMP/negative-data/negative-gauss-prices.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: negative-gauss-time-budgets-${{ github.run_id }}
+          retention-days: 2
+          path: |
+            ${{ runner.temp }}/negative-data/negative-gauss-time-budgets.npz
+            ${{ runner.temp }}/negative-data/negative-gauss-prices.txt
