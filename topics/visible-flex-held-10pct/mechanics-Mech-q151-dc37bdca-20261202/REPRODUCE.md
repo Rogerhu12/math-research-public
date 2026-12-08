@@ -345,3 +345,7 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 513：同步返310°的九步保存位置
 
 按 `parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d_job.json` 执行原00f555 worker；它使用 `--request/--request-sha256`，与其它worker的plan参数名区分。当前真实509 readback36912/8ac58c01…固定defddaa6…；inner、outer、job、未来pure四签见513收执。inner固定current_receipt保持7659157e…，只把continued_archive改为真实494；当前i9方向和原1999块继续，不能替回旧672块或换另一native ZIP。
+
+## 514：只读实际510输入停止归档
+
+用 `parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d_job.json` 的原de1b reader。只把510 future的expected_execution/archive绑定到实际run48180510588/job147881974460和ZIP16228177124，原物理请求/worker/两读者保持。原STOP与准确失败子进程收在514回执。此读回不积分、不求平衡；不能因为原job失败而跳过已存字段或冒认有新接受步。

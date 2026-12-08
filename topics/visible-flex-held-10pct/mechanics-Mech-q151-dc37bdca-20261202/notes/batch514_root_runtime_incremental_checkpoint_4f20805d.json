@@ -1,0 +1,209 @@
+{
+  "schema": "q151-root-runtime-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 514,
+  "previous": "notes/batch513_root_runtime_incremental_checkpoint_4f20805d.json",
+  "publication_baseline": {
+    "commit": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13",
+    "engineering_tree": "9ef158f31be3e6f29bec05ca9d4b588221d2405d",
+    "engineering_bytes": 198192962,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "receipt": {
+    "path": "results/source_receipts/actual_H040_soft270_510_input_stop_and_preserved_archive_514_4f20805d.json",
+    "bytes": 9299,
+    "sha256": "f34ad133009dbb91bb2c35156f803bc979020f22a3aad6f5ebed3ec5d9fda756",
+    "git_blob": "dd751b7b255b49d5c913a7af3e666249956e25e5",
+    "ref": null
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 603,
+    "sha256": "134f59fe69b6e37c9316a2817dcca72569030f33998c950e653f1cbf440dabed",
+    "git_blob": "7010ed43092df671c78d01841cf57171edf05fa4",
+    "ref": null
+  },
+  "reader_plan": {
+    "path": "parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d.json",
+    "bytes": 2528,
+    "sha256": "aa9f5b4b7efb1a9f515f1559b459bd59128f4a827c4f76498a55a2556d9b38ff",
+    "git_blob": "e08c4e4ea114f2141cd568234fff97ec42887736",
+    "ref": null
+  },
+  "reader_job": {
+    "path": "parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d_job.json",
+    "bytes": 467,
+    "sha256": "576739df177bf4199b75366117f1fb9f1cf76b4a1f590358241757c2ffa0e5b2",
+    "git_blob": "e3a5df0e292201eb58bc333dc5ed979d144ac980",
+    "ref": null
+  },
+  "physical_binding": {
+    "archive": {
+      "run_id": 48180510588,
+      "job_id": 147881974460,
+      "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+      "archive_id": 16228177124,
+      "archive_name": "q151-extension-48180510588-1-H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle",
+      "archive_bytes": 1707388,
+      "archive_sha256": "5bc8a28c96992ece07ed29c2ce8012ff4dde936e0144adec72af0d8455b1692b"
+    },
+    "solver_step": "failure",
+    "physical_steps": [
+      {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-08T22:50:30Z",
+        "completed_at": "2026-12-08T22:50:33Z"
+      },
+      {
+        "name": "Restore completed optimizer diagnostics for existing readers",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-08T22:50:33Z",
+        "completed_at": "2026-12-08T23:02:31Z"
+      },
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 7,
+        "started_at": "2026-12-08T23:02:31Z",
+        "completed_at": "2026-12-08T23:03:13Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-08T23:03:13Z",
+        "completed_at": "2026-12-08T23:03:14Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-08T23:03:14Z",
+        "completed_at": "2026-12-08T23:03:14Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12,
+        "started_at": "2026-12-08T23:03:14Z",
+        "completed_at": "2026-12-08T23:03:30Z"
+      }
+    ],
+    "job_completed_at": "2026-12-08T23:03:32Z"
+  },
+  "stop": {
+    "path": "results/runs/48180510588/extension-1-H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle/output/fine_gram_material_search_stop.json",
+    "bytes": 6238,
+    "sha256": "8dcbcba493b10d0577184dbfe63d89b21562f8e6b7c68a8c706c847a3f13283e",
+    "git_blob": "058af95cb1d9a6228bec0c26c9dd37cfd5b58de9",
+    "ref": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13"
+  },
+  "valid_508_actual": {
+    "path": "results/runs/48172032814/extension-1-read-H040-soft-free270-field-and-material-trials-after-the-491-cycle-run/output/actual_held_curvature_field_and_fine_gram_search_registration.json",
+    "bytes": 40675,
+    "sha256": "bbea129daf2bb71370fc046cfb783fa3271b4e98190c837ae9f59621cc0716f8",
+    "git_blob": "d448b381a5cff61b332205299d5a250c1a4492e0",
+    "ref": "11cc50f4a258956613ffaa145f7b6e599859a14e"
+  },
+  "valid_508_restore": {
+    "path": "results/runs/48172032814/extension-1-read-H040-soft-free270-field-and-material-trials-after-the-491-cycle-run/output/restore_2453_measured_field_and_material_sources.json",
+    "bytes": 17534,
+    "sha256": "3dbfebac2d31f527b642c2b4c989d2ee359ca4fa3c9f3969925f7f57ba362d31",
+    "git_blob": "ac86e3486b559768ac432e1c73444cbd42a5a4a9",
+    "ref": "11cc50f4a258956613ffaa145f7b6e599859a14e"
+  },
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99886,
+      "sha256": "c15e8f1d0e856d6d35e612f0f3117404c86ba7ff7a5f12eda408909593426d15",
+      "git_blob": "4e7d5e2c39afcdc96fc70175215ba704abc12c70",
+      "ref": null
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23006,
+      "sha256": "f5c42654c1ca53f5eff9c3de069b3080466d351de0a5363da16f7605202701ff",
+      "git_blob": "9363fb3ec361839c5b0d96de2ce2b2c1933dc6f2",
+      "ref": null
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 62227,
+      "sha256": "f7067dea44a54a430085bdb477927c7201e1aaea38f3ef62cefc17307ed51dd3",
+      "git_blob": "b7603a21b8aa2b9def23b69674de68b90165ed55",
+      "ref": null
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 54803,
+      "sha256": "3e05e289187f38ededa1f3ee59d6456ab1c979de8556e73b6f20f6c7cdf116c3",
+      "git_blob": "270b94ae366eb2077d0d357e3fcaf18e5a848688",
+      "ref": null
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 11261,
+      "sha256": "09601c0f232f6ae337f1c5ba541c5c937a40bf4b67abddd565eaaa236198d7f8",
+      "git_blob": "2218cadfec70d05aee4b7c1e57a71be4d1eb7d74",
+      "ref": null
+    }
+  },
+  "new_pure_execution": null,
+  "input_recovery_owner": "contact_restore_428",
+  "running_513": {
+    "run_id": 48183125499,
+    "source_commit": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13",
+    "next_check_utc": "2026-12-08T23:15:00Z"
+  },
+  "remaining_510": {
+    "run_id": 48180510588,
+    "jobs": [
+      147881974417,
+      147881974477,
+      147881974526
+    ],
+    "actual_checked_utc": "2026-12-08T23:05:55Z",
+    "next_check_utc": "2026-12-08T23:25:00Z"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147882137561,
+    "attempt_output": "extension-15-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T22:50:50.883977+00:00",
+    "private_completed_utc": "2026-12-08T22:52:51.564265+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T23:50:50.883Z",
+    "source": {
+      "ref": "e878f8ff903129d08f642fc2e4cf5df2107d0da0",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-15-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "197576de89687a0f2d36dd2fc96a0f7039fc0ecf2362905f5d30cb194e4ee130",
+      "git_blob": "73fcabc040d8fc5a44fea47e9c8f0c412e434de2"
+    },
+    "next_request_target_job_id": 147882137561,
+    "next_request_utc": "2026-12-08T23:30:00Z"
+  },
+  "native": {
+    "at_utc": "2026-12-08 22:58:15 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T23:28:15Z"
+  },
+  "no_new_scientific_claims": true
+}

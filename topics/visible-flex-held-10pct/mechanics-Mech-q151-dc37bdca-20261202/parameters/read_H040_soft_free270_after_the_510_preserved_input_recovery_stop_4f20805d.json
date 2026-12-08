@@ -1,0 +1,56 @@
+{
+  "schema": "q151-read-h040-field-after-either-signed-cycle-producer-v1",
+  "entry": [
+    "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+    "de1b6480682a12200bdda69cef2ef53f986174208b7ca0bbb378862c16212723"
+  ],
+  "legacy_reader": [
+    "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+    "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832"
+  ],
+  "producer": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "readers": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+    ]
+  ],
+  "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+  "physical_request": [
+    "parameters/H040_soft_free270_continue_5_accepted_steps_and_797_material_tiles_with_the_signed_git_cycle_4f20805d.json",
+    "2015f9fc4c5518b0cecf628ae79d26edc052df195bcdddeff9412312e5f7ff66"
+  ],
+  "physical_job": [
+    "parameters/H040_soft_free270_continue_5_accepted_steps_and_797_material_tiles_with_the_signed_git_cycle_4f20805d_job.json",
+    "a28dd639bf93b3e741c96646d3ce47741b0f5ed559fb851c957624cc9c48aca4"
+  ],
+  "expected_execution": [
+    48180510588,
+    147881974460,
+    "dda9c533c66134377701a5b26f9508019682d2a1"
+  ],
+  "archive": {
+    "run_id": 48180510588,
+    "job_id": 147881974460,
+    "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+    "archive_id": 16228177124,
+    "archive_name": "q151-extension-48180510588-1-H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle",
+    "archive_bytes": 1707388,
+    "archive_sha256": "5bc8a28c96992ece07ed29c2ce8012ff4dde936e0144adec72af0d8455b1692b"
+  },
+  "original_cycle_reader": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+    "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+  ],
+  "continuation_worker": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ]
+}

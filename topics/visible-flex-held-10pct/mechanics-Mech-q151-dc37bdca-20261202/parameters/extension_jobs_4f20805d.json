@@ -1,27 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 513,
+  "batch": 514,
   "jobs": [
     {
-      "name": "H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle",
-      "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "name": "read-H040-soft-free270-after-the-510-preserved-input-recovery-stop",
+      "script": "read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d.json",
-        "--request-sha256",
-        "57aa97e0c9eba8e0ea4aab0e6ccad405a7b74cf6d8e076175ddb346601c4d7e0",
-        "--cache",
-        "{cache}",
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_the_510_preserved_input_recovery_stop_4f20805d.json",
+        "--plan-sha256",
+        "aa9f5b4b7efb1a9f515f1559b459bd59128f4a827c4f76498a55a2556d9b38ff",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

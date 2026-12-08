@@ -63,3 +63,7 @@ R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…exte
 ## 513同步310单项续算
 
 513 master仅00f555原物理，参数四件固定93584237…；inner3061/bd402d69…、outer1540/57aa97e0…、job627/1c4b2928…、future1886/70f7413e…。当前true509 actual36912/8ac58c01…、9步/r.0004558387513，i9 α1已1999/2218余219。原inner除continued_archive外全同、current_receipt不变；native15761737653确已从原Gitcycle读取且frame未绕过。实际513执行号待触发，下一23:15根与510共享窗口。510仍原四案，501/265/657由既定owner窗口。REPORT/GAPS的310行已更新，原其他科学值不变。
+
+## 514紧接510的输入阻断
+
+510 H4soft job147881974460已failure23:03:32，Step7仅42秒；STOP6238/8dcbcba4…根整核，recover旧15780487185在assembly/prior_assembly/prior_assembly/registered-ritz/accepted-parent子进程退出1，HTTP原因未知，非原157009cycle。ZIP16228177124/1707388/5bc8a28c…已绑定514原de1b pure，运行号待实际。428负责精确输入消费与已存来源恢复；508有效5步/i5 797保持，未提前判510新场。其他510三案23:05:55实际Step7已起，下一根23:25共享查。513已run48183125499/source4a7b9333…，下23:15根首查job号。501child23:15，265/65742823:24。规则/native窗口保持R15下23:30与native23:28:15。
