@@ -29,3 +29,20 @@ At the other endpoint the recorded pair of raw parameters has an interval-evalua
 Source export `r940_freeze_the_two_corrected_physical_torus_endpoints_in_a_forward_material_coordinate_and_find_true_diameter_witnesses.py`, commit `2eedbc563edbcee104675a33b4bf0772af9c8233`, configuration `832c34ef7202ee10cec0f167ec85728b4455a6ff`. Native run 48181063979, job 147883830655, artifact 16225793942, 733440 bytes, SHA256 `2304e0fba5d3b2ce2879e1e8ce24503f2f425e9e34175c6f78476178d5c1beec`.
 
 Independent directed replay `r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py`, commit `a51885d96ad3e88c44bb03430a48941b1d105c0f`, configuration `7d6add94e95a6cdcc6ac1e6a107123b3e459b33a`. Native run 48181649502, job 147885887507, artifact 16225729154, 630 bytes, SHA256 `8dac2f7d286ad3460ccf26fed00a7b7c0ca76ccccb9e76680bce9542dee13b1a`.
+
+## Both marked-motion components at the same terminal phase
+
+The two signed witnesses use 17 registered material labels. Each of the two sequential shears in the fixed material registration is evaluated with enclosing trigonometric values, including the mixed frequencies of the second shear at the already changed first coordinate. Their least positive scalar monotonicity factor at the two endpoints exceeds $0.99733023$. The finite input weights are normalized as nonnegative probabilities with an enclosed denominator.
+
+For the harmonic inverse use the globally positive determinant already proved and the Frobenius norm bound of the first difference controls. In two dimensions $\|Dq^{-1}\|_2\le\|Dq\|_F/(\det Dq)$. Integration along the straight line between the target and the residual point in a periodic lift gives a global inverse estimate, independent of an assumed Newton basin. An ordinary approximate root is only a center. The directed residuals multiplied by the global constants $1.617906512$ and $1.601070641$ enclose every true foot with errors less than $2.71\times10^{-15}$. Forward evaluation of the complete physical expression then gives coordinate radii below $2.27\times10^{-13}$.
+
+Minimize translation using the probability-weighted centroids. For determinant $-1$ reflect one point cloud first. For each resulting rotation comparison, the maximum covariance contraction is the largest eigenvalue of the real symmetric $4\times4$ quaternion matrix. A floating candidate only proposes an upper bound $u$. Directed LDL elimination with all positive pivots proves $uI-K\succ0$ for the interval covariance. The resulting weighted RMS lower bounds are
+
+| Original rigid component | Positive-weight labels | Absolute material motion lower | Lower divided by the true initial diameter |
+| --- | ---: | ---: | ---: |
+| Determinant $+1$ | 8 | .79878772803 | .30316577178 |
+| Determinant $-1$ | 9 | 1.22861502744 | .46629913047 |
+
+Every rigid fit in its respective component has maximum registered displacement at least this weighted RMS. Thus the single terminal phase giving the unmarked separation above also satisfies the required material amplitude against the entire rigid group. The ratio uses the directed whole-surface initial diameter upper bound.
+
+Source `r940_certify_both_signed_physical_material_motions_on_the_endpoint_corrected_torus_with_true_global_inverse_roots_and_a_quaternion_bound.py`, commit `defddaa642fa57fefa482cd0418b98f1963a2c6a`, configuration `a3099bc88f711ee36fe0026dab5545fcdd55840c`. Native run 48182288771, job 147888161345, artifact 16226014697, 761 bytes, SHA256 `cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444`.
