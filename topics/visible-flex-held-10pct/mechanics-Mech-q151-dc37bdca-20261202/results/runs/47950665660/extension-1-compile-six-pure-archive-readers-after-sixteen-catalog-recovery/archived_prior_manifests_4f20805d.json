@@ -1,0 +1,8 @@
+{
+  "source_commit": "af9f0d04cc8a31b5ec773467d7e9776f5ef3dd43",
+  "retained_current_manifest": "results/runs/47950665660/extension-1-compile-six-pure-archive-readers-after-sixteen-catalog-recovery/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199105469,
+  "registry_sha256": "87b1e17b885d82396e7c8c0fd2545e98a8972cfe597268b4fb1a939e1c77e969"
+}
