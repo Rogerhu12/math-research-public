@@ -74,8 +74,8 @@ def main():
     z=np.load(next(Path('genuine-repair').rglob('actual-focal-repair-field-on-the-whole-registered-torus.npz')))
     cert=json.loads(next(Path('full-dia').rglob('all-initial-pairs-and-two-exact-focal-contact-enclosures.json')).read_text())
     if F(cert['initial_diameter_upper'])!=F(18967,2000):raise ArithmeticError('wrong initial body')
-    p=z['controls'];c=film.old;v=m.initial[:,:film.NW];orig=film.body.parent
-    if len(v[0])!=32 or len(p[0])!=66 or film.NW!=32:raise ValueError('wrong differentiated world')
+    p=z['controls'];c=film.old;v=m.initial[:,:strict.film.NW];orig=film.body.parent
+    if len(v[0])!=32 or len(p[0])!=66 or strict.film.NW!=32:raise ValueError('wrong differentiated world')
     # exp terms refer to true analytic Gaussians including their binary widths.
     w1=A(F(165,100))+arb(0,1e-14);w2=A(F(142,100))+arb(0,1e-14)
     widths=[A(F(31 if i%2==0 else 72,100))+arb(0,1e-14) for i in range(60)]
