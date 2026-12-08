@@ -32,7 +32,9 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
-真R300圆弧的C²质量坐标Cauchy唯一性已严排第20物上新选的a(t)：ℓ=.003761时端波只达.08073，强迫径曲率−3.4081577，故reach<.293414，硬弦须>.61998。此目标虽过任意正BV角权的Codazzi侧门，仍不能作精确g；C¹,¹极限量词另欠。[证明和原生回执](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)。原已跑20→27个物步，最后d9.352901、半面积104.69325/104.71948，保新实体另选已付负肩的目标。
+第27真物的新g在每侧先保可实际嵌入的整条.43负肩，越过弱圆弧特征半长后接21个独立径控。8213完整径盒|K|<.295895、出肩首段|K|<.00335；半面积104.28089–104.35301。四新整价.110853/.278398/.105527/.224480，软帽同g及连续整管待付。[定义与原生回执](results/R940-one-new-complete-radial-sphere-metric-retains-the-entire-genuine-negative-shoulder-through-the-circular-wavefront.md)。
+
+旧目标的[裸C²负曲率圆弧唯一性](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)强迫reach<.293414，已退。新真全球纬向/方位变形自27父触2b414d83，保持面积与四Norm独立实价。
 
 ## C exact jet extension
 
