@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1335（六个原矩的移动高指标带及完整首阶极限）**。精确定位随深度移动的高指标带，算出每一固定偏移的有限部与首阶极限，并证明可交换的统一尾项界。原球迹消去常数，高阶带合回同一原导数。[完整证明](results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md)。
+
 - **R1334（高斯扭曲对角单位及原 Rankin 提升障碍）**。实际两张权二曲线的 BF 扭曲对角给同一个非零实二次单位；其完整原类在两条非分裂格上的指定连接像非零，因而不能提升。此权二类与原权一高秩底类的导数比较仍须证明。[完整证明](results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md)。
 
 - **R1331（四条普通 CM 分支与高斯非分裂 Rankin 格）**。固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。[完整证明](results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。
