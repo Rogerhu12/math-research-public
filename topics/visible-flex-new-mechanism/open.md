@@ -12,7 +12,7 @@
 
 1. [30 joint父](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：47951337682真4步，Gram峰.2738099162530654、log.242288741230603，全原有限几何/1081856面/硬g过；父art16124585681，保13929metric/8949geom。首次读回47963523611在0锥因浮点clamp不一致拒绝；[精确端点序列化修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)后47964540436/J147135033371真正继续，原门不降。
 2. [26 joint＋5 global physical父](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md)：47959047488又真4步，三J末.5903267217/.5664952929/.5783518439。所有原物理、硬g、网和全场有限焦过，父art16125058833，保13268/9717站。该分支与30 joint分开。
-3. 此全局支被最粗135426 P1球图拦住：所有较大试步三价均降/全真几何过，270594/540930两图全正，仅最粗1–2反面。后继从实际接受末态恢复两细J/G/材映射而不重PDE，原拒步不追认。新触cf00e5e7、源40e1b897保持全部原物理/硬片门和两细新图定向/度数，粗失定向只是数值诊断。两细图正也未支付真统一化误差与共同g。
+3. 此全局支被最粗135426 P1球图拦住：所有较大试步三价均降/全真几何过，270594/540930两图全正，仅最粗1–2反面。后继从实际接受末态恢复两细J/G/材映射而不重PDE，原拒步不追认。首47967580191在pilot InsufficientProgress零步返回；新触619962f4仅强化方向正则，源40e1b897/8c92f6d8保持全部原solver/锥/物理/硬片门和两细新图定向/度数，粗失定向只是数值诊断。两细图正也未支付真统一化误差与共同g。
 4. [真硬形偏移](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)独立47963538205/J147131664377运行；每个b必须真实重算H，不能缩放旧硬偏移冒新硬g，尚无新接受结论。
 
 ### 新完整C²圆盘空间
