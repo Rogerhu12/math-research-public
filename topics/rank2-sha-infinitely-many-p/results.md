@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1444（原完整导数的固定有理双对数级数判据）**。由同一原范数一乘积构造固定有理系数Φ，证明在每个充分大惯素p，原完整导数为零当且仅当Φ(z)−p⁻²Φ(z^p)的全部系数p整；任意有限导数赋值均由纯深系数精确检出。非负系数和已证非挠壳给单位圆自然边界及非D有限性。复端非零及自然边界未替代无穷个p处整性失败的证明。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
+
 - **R1443（非零原Hecke因子的同时外层素除子）**。固定原旧扇区后，用Frei–Tinková无条件Chebotarev素数线性形式定理，在任给有限研究惯素偶深上取得N=P²q，补因子c(M)非零且单研究素数时为单位，并有任给多个外层分裂素处的精确估值18D*。逐项证明最大交换子域兼容性，原既约分母在这些活跃混合样本上超过任给固定幂；可指定选中因子的局部角度，但剩余因子保留精确补偿，未得到原完整导数非零。[完整证明](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)。
 
 - **R1442（任意指定偶深进列中的原乘积非挠及独立除子）**。用δ整坐标的单符Hurwitz格、真实左右toric投影及四个单位陪集，证明一个固定原旧系数与单坐标共轭之和非零。两次K射线类选素后，任意有限组惯素精确偶深均有原半乘积在外层split素处估值18D*≠0，继而给无穷乘法独立及指定p次幂独立的原值。补齐有限乘积非挠，保留c(M)可能为零及全深极限估值尚未控制的边界。[完整证明](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md)。
