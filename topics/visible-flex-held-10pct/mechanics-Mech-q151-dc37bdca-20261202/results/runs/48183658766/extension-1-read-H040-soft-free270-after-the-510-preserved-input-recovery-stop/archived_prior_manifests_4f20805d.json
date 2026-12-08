@@ -1,0 +1,8 @@
+{
+  "source_commit": "77269c782b25a3d61cfb221e174951c162a2d9b7",
+  "retained_current_manifest": "results/runs/48183658766/extension-1-read-H040-soft-free270-after-the-510-preserved-input-recovery-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 150490,
+  "tracked_directory_before_bytes": 198696102,
+  "registry_sha256": "6e8c7dfd40c8a1cd44304114af525b6d2422e57bb5dd1f819033bea4bf80f771"
+}
