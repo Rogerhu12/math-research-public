@@ -202,3 +202,6 @@
 - 真硬形47963538205实际0接受，6c2398d4/68d31155；保存02-05方向，下一改真实H(k(α))与自由系数同步，原拒步不追认。
 - 题外host .github/workflows/actual-c2-disk-full-field-focal-exchange.yml df29cf7a、actual-dual-partial-pull-continuation.yml 56b606d7；新keeper47972033206先真双pull成功再退旧，保持每20min检查规则。
 - App49从02:19:49统一退避，02:32:05根独探及新源必要写恢复；双README未变，全部原验收门保持。
+
+- 2026-12-08 02:50 UTC｜exact_jet_extension：f048023d/47971680880严格全时reach≥.95、δmat>2.963939/δE>1.249653；更改物形的六个真实接受步b11839d1使57时1596对log 1.139185→.838685，完整原档16129161184。两种物形的几何责任分列。
+- 同轮题外新host .github/workflows/refine-the-sixth-torus-field-and-test-a-regular-full-turn-correction.yml（9295fc5a、47973335223）仅续原第六步全细焦/谱，并独立付44叶真实球转钟与7个k全闭六迹。a2c7c2b8给全时保持两个有号主曲率和面积、厚度双宏的真实连续大k运动，扭率剪切未消。
