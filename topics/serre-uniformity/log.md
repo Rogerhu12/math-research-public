@@ -72,3 +72,8 @@
 五域原偶层及同一 Bξ 的残余根基 D 下，真实共同 F 在小原极点 r 处超奇异：Kaneko 的 Δ≤4√(r/3) 给非零整积 W_F(Y)，log W≪Y^{3/4}(1+h(jF)+log Y)，得到逐个 M|r+1 的可算清单。D≤log(3M)^κ 时，有某原极点≤M^θ 的不同整数 M≤X 至多 O(X^{3θ/4+ε})，1≤θ<2；真素数幂的端点为 X/log^{3/2−3κ−ε}X。单原 p 的条件放宽到 D_p≤log(3p)^α、α<1，极点≤p^{4/3}/log⁴(3p) 时为 O(X/log^{3−2α−ε}X)，占全素数密度零；混合 M 只须一个足够大的真因子满足该条件。所有常数有效，枚举所有导子整除指定整数的有理同源类并保留同一 F；不对任一原曲线分母素因子作密度假设，任大 D 或大极点仍未排。
 核验：root全文审15177字符、Kaneko作者Th1及证明/Elkies pp129–131；height与global独立全文核真pole互素、moving-D类数与height/logY、primepower唯一归属、三端点指数及混合因子量词。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：census六文件不可变全文核同；open/GAPS已付条目逐字整页归档，全部原余支逐字保留。
+16:24 UTC原生pwd仍报所选环境不可用，继续根规则8的文本及actual-pull后备；下一实际pull不迟于16:46:29 UTC。
+root待全文审rotation27025；height推进任p惯性，kummer推进两W主理想积；主线仍串行，未审不预计。
+实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
