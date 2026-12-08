@@ -1,0 +1,9 @@
+{
+  "initial_t": "-399/401",
+  "terminal_t": "49/50",
+  "ratio_between_endpoint_square_roots": 20,
+  "straight_length": "5/4",
+  "waist_smoothing_excess_per_arc": "1/500",
+  "precision_bits": 192,
+  "midpoint_cells_per_bend": 2048
+}
