@@ -1,0 +1,94 @@
+name: Signed forward and reverse trials across the original negative meridian
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-negative-wave-trials.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  wave:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        direction: [south-to-north, north-to-south]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Pull current main, compare both rules and check the full topic tree
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_south_physical_dtn.py)" = 86e187b0b8e8927456aad890191a6957d1dea7cd
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_negative_wave_trials.py)" = 3b22c8d7f69298aa211b40323406d3c2ce9ccee8
+          python - <<'PY'
+          import json,subprocess
+          topic="topics/visible-flex-exact-nearby"
+          tree=subprocess.check_output(["git","ls-tree","-rl","HEAD",topic],text=True)
+          sizes=[int(line.split(None,4)[3]) for line in tree.splitlines()]
+          size=sum(sizes)
+          h=int(subprocess.check_output(["git","cat-file","-s","HEAD:"+topic+"/HANDOFF.md"]))
+          print("FULL_TOPIC_CAPACITY",json.dumps(dict(bytes=size,files=len(sizes),remaining=200000000-size,handoff=h)))
+          assert size<=200000000 and h<10000
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_negative_wave_trials.py
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/wave-science"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/signed-bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159608795
+          name: south-angular-pressure-48159608795
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/south-pressure
+      - name: Produce exact binary64 Bernstein trials for full-residual consumption
+        env:
+          WAVE_DIRECTION: ${{ matrix.direction }}
+        run: |
+          set -euo pipefail
+          python "$RUNNER_TEMP/wave-science/r607_negative_wave_trials.py" "$RUNNER_TEMP/signed-bank" "$RUNNER_TEMP/wave-output" --direction "$WAVE_DIRECTION" --maximum 1152 --samples 4096 --south-pressure "$RUNNER_TEMP/south-pressure/angularly-equilibrated-south.npz" &
+          science_pid=$!
+          (
+            while kill -0 "$science_pid" 2>/dev/null; do
+              sleep 2300
+              if ! kill -0 "$science_pid" 2>/dev/null; then break; fi
+              git pull --no-stat --rebase origin main
+              date -u +%FT%T.%NZ
+              git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+              if ! test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2 || ! test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+                git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md
+                git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md
+                kill -TERM "$science_pid"
+                exit 1
+              fi
+            done
+          ) &
+          rules_pid=$!
+          trap 'kill "$rules_pid" 2>/dev/null || true' EXIT
+          wait "$science_pid"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-negative-wave-${{ matrix.direction }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/wave-output/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
