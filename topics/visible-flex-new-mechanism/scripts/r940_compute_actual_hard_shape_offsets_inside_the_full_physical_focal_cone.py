@@ -288,6 +288,13 @@ class FiniteHardOffsetModel(K.Model):
         delta=self.change_second_coordinates(F-self.W,1)
         original_F=self.original_W+delta
         physical_raw=self.raw+S.transform_six(delta,self.Linv)
+        # The zero-jet is already in world coordinates. Subtracting the old
+        # parent and adding it back needlessly rounds near-zero coordinates.
+        # Preserve the exact accepted position snapshot used by all loads.
+        original_F[:,0]=F[:,0]
+        physical_raw[:,0]=F[:,0]
+        if not np.array_equal(original_F[:,0],F[:,0]) or not np.array_equal(physical_raw[:,0],F[:,0]):
+            raise ArithmeticError("The accepted position zero-jet changed dtype during export")
         defect=physical_raw[self.hard]-self.raw[self.hard]-self.hard_raw_offset[self.hard]
         error=float(np.max(abs(defect),initial=0))
         if error>self.cfg["hard_jet_tolerance"]:
