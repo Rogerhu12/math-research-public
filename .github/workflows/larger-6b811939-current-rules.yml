@@ -22,7 +22,7 @@ jobs:
           for larger_rule in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             test "$(git cat-file -s "origin/main:$larger_rule")" -le 100000
           done
-          git diff 59531ed8e10477258eb23f245597acff38a0977b origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff 399122ec09e684825d76d850988b2650ded6e9c2 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
           printf 'ACTUAL_PULL_RETURN %s\n' "$larger_pull_code"
           printf 'READ_HEAD '
           git rev-parse origin/main
@@ -33,4 +33,5 @@ jobs:
           git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
           printf 'DEFINITION_RULE '
           git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          git ls-tree -r -l origin/main -- topics/visible-flex-larger-amplitude | awk '$2=="blob" {sum+=$4;n++} END {printf "TOPIC_BYTES %.0f\nTOPIC_BLOBS %d\n",sum,n}'
           test "$larger_pull_code" -eq 0
