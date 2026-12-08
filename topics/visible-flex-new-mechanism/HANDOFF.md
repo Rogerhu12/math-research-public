@@ -6,40 +6,33 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-08 02:36:10 UTC / f048023da416505862f51635ff331d68dfe443c0**。
 私库最近实际终端 pull 为 **2026-12-08 02:36:09 UTC / 51e407bb759dd2e71923ada6563e0510e67671db**；QUEUE本会话/2026-12-02进行中。
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；02:02新推前双README同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native **47936223960/J147037450060** 每20min真双partial pull；触 **646cdcabf7cce9b4df7e2d6fb66ea26301bd401c**，host24e8f03d/82b2e812，源8ae463c0/2470ecfe。新真bootstrap及退旧47887360052均成功；320min约12-08 04:00 UTC结束，**03:30前续，新双pull成功才退旧**。
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46于23:37:24恢复；47的23:40:21 secondary后根23:53只读恢复，00:00必要H写已验证恢复。48在01:14:22发生、01:26:25只读及01:27:22必要写恢复；再403全员停App≥12min、根唯一探，native/数学续。H<10KB/open<30KB、log批≤5行；global专责全局。
+已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；02:32根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
+native旧47936223960每20min真双partial pull；新 **47972033206** 已触6ca516de（host56b606d7/40f9dc5b），先真双bootstrap成功才退旧精确身份646cdcab，之后每20min续320min。当前新bootstrap待核；不以connector读代pull。
+
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46于23:37:24恢复；47的23:40:21 secondary后根23:53只读恢复，00:00必要H写已验证恢复。48在01:14:22后恢复；49在02:19:49发生，02:32:05根读及02:32新源写恢复；再403全员停App≥12min、根唯一探，native/数学续。H<10KB/open<30KB、log批≤5行；global专责全局。
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；旧总索引results/archive-20261207-index/INDEX.md。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：30步径规、5步全局物理、新C²稀疏盘
+## A root：30步径规、5步全局物理、25步真C²盘
 
-求完整F*e=λ(q_y)q*g_round，保原R300座/钟4。全域ppm、连续q及裸管、装片全时双宏、冻结精化仍欠。
+完整F*e=λ(q_y)q*g_round，保原R300座/钟4。全域ppm、连续q/裸管、装片全时双宏及冻结精化仍欠。
 
-### 30步有限Q／径规真父
+### 两个旧真实末父及续程
 
-[四真步与全部参数](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md) **f956f8e0/ca3948dd**，47951337682/J147089905415，4454.57s、11锥/4真接受，累计30 joint＋10旧F。
-全540930站Gram峰 **.2738099162530654**、log **.242288741230603**，D9.412974776566656，r.9422974776566657；全原几何/1081856面/硬g过，13929metric/8949geom。
-真父art **16124585681/239981986B/61c889192eb3f7c200d4523d8e386a28d965d107ef6f466109870800e05bf259**；member complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz，checkpoint latest-actual-smooth-coordinate-joint-coefficients.npz，均加16124585681/限定。
-[首次读回失败及≤4ε精确clamp修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md) cc3000ad：47963523611是0新锥读回失败，非新结果。新真续 **47964540436/J147135033371**，触e3a99da5；读/写源02640c79/f8b4d6d4，原全g与几何门不降。
-固定实际Γ₀二喷、真仿射焦、原帽/腰/极盘核审计均只恢复；原3f2d1446/8b06778f续用，六真硬参固定。
+[30 joint父](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md) f956f8e0：47951337682/J147089905415又真4步；540930站Gram .2738099162530654、log .242288741230603，全部原有限几何/1081856面/硬g过；保13929metric/8949geom。父art16124585681/239981986B/61c889192eb3f7c200d4523d8e386a28d965d107ef6f466109870800e05bf259，whole complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz，参数latest-actual-smooth-coordinate-joint-coefficients.npz（均加本art限定）。[≤4ε精确clamp修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)后 **47964540436/J147135033371**真续，触e3a99da5；02640c79/f8b4d6d4只修读写端点，原门不降。
 
-### 全局真物理已累计5步，转两细全域表示
+[26 joint＋5 global父](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md) f6395ad6：47959047488/J147116331849四真新步，三J .5903267217071441/.5664952929301421/.5783518439174498，全原物理/硬g/网/全场有限焦过。父art16125058833/300144034B/043a97042e8a1f1347f7f44fef24ba64158471575fa35884640f4fd71d023144；whole complete-actual-three-pressure-sphere-with-full-field-finite-focal-safeguards.npz，checkpoint latest-global-physical-coefficients.npz，13268/9717站，loads{0,1,2}已含材映射。
+最粗135426新P1图反面迫小步，两细270594/540930仍正；旧拒步不追认，后继保全部原物理/硬门与两细新图，粗失定向降诊断。首两细47967580191是pilot InsufficientProgress、0步，[保原门正则化](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md) **47968769046/J147149189097**运行，触619962f4、源40e1b897/8c92f6d8，系数惩罚1e−8→1e−4，原Q六迹直接复制。
 
-[三网四真新步及精确停因](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md) **f6395ad6/6efb9bc5**，回执49d56b1d/95df934e。**47959047488/J147116331849**完成3219.53s，13锥/4步；累计26 joint＋5 global（不混30径规支）。
-三J末 **.5903267217071441/.5664952929301421/.5783518439174498**。全部原物形/硬g/网与全场有限焦过，D9.412364419488528、r.9422364419488528、焦min.000455415；旧Q诊断g峰.3437232。
-父art **16125058833/300144034B/043a97042e8a1f1347f7f44fef24ba64158471575fa35884640f4fd71d023144**；member complete-actual-three-pressure-sphere-with-full-field-finite-focal-safeguards.npz，checkpoint latest-global-physical-coefficients.npz，13268/9717站；latest-global-world-load-{0,1,2}.npz已含全部材映射。
-四接受因子.06125/.030625/.00765625/.0002392578125。末12个试物三价全降/真几何全过，只最粗135426 P1图1–2反面，两细270594/540930始终正。旧拒步保持拒绝；后继从真正接受末态保两细J/G不重PDE，粗失定向降诊断，非真统一化否证。
-两细首47967580191/J147145150078为0步，pilot InsufficientProgress非不可行证明。[原回执及正则化](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md)：1e−8→1e−4，新触619962f4、核8c92f6d8；全部原solver/锥/物理/硬门不降。驱动40e1b897，原Q六迹直接复制。
+### 真硬形0步与新C²盘25步
 
-### 真实有限硬形与新C²盘
+[真硬形首轮0步](notes/2026-12-08-the-first-true-hard-offset-path-retains-zero-steps-and-its-actual-directions.md)6c2398d4：47963538205/J147131664377，2054.16s，8真硬目标/12保留锥，0接受；art16127480232/316997551B/d149b11e5b949a8d0bd0de8ac732a3c11ecf135123e8d173a9889e83ff4a3b49。02-05真方向保存；软半步真几何/网过但内焦充分界负，不能以固定b只缩软步逼回可行父。下一步真正同步重算H(k(α))与αV，旧8目标不重做。
 
-[有限硬偏移凸焦](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)45dd6647：b=H(k1)−H(k0)，外回溯须重算H，不能αb冒硬g。独立 **47963538205/J147131664377**运行，触250d4b82；核b48e5b1a、驱动60668979、hostac735b63，未有新接受结论。
-[两真盘径规方程及新实现](notes/2026-12-08-direct-radial-metric-construction-on-the-two-true-C2-material-disks.md)：原n64工件16124981220，真极点rank2/开柱领/弱座，D9.41032但κ1.19525、反球缺.006660，初物不具足够管。
-root几何phase-I **47965749076/J147139036756**，源0b4fd4f5、触2187936c；直接物形＋36径规列 **47966983405/J147143171094**，源be6344f0、触0c40e65d。同一完整C²函数每点48局部真列，whole212482站，每步真实全域重价；旧4拟合不重做。
-[不可行父的真实焦epigraph界](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md) **248fa507/1e350536**：r′|κ′|≤1+e/(1−a₀)²，绝不把e>0称可行。
-B另给严格reach.89/D<8.856新初球，并推进整Green全局价；[原面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)28aa7cce仍需真裸管与完整凸腰。
+[新C²盘24真步](notes/2026-12-08-twenty-four-actual-C2-disk-steps-reduce-the-real-geometric-defect.md)b9a25367，继以[一次全场交换/第25真步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)**6bf3a135/1b7ec0e9**：47971672684/J147159009513，52.65s三Solved锥/1新点/1全步。212482站几何缺7.06e−16，κ1.0600566519456402、r.943，D9.4063518119，support.0572628、内焦min.000308355；全C²真六迹/精确平柱领/原弱座/全部物面正，**仅有限几何**。
+25父art **16127967379/24451342B/b5df245e51d465c97d45f34a413a8a162f54e5b8ffa78383440afdc6c8fcc531**；参数latest-actual-C2-disk-coefficients-with-finite-focal-corrections.npz，whole complete-actual-C2-disk-six-jets-after-finite-focal-correction.npz，2964工作点。源778a104c，触2c55766a；原4拟合/24步不回放。当前径规log.3407598，下一步从此实际几何可行父严格保几何求全g。
+原n64的[直接物形＋36径规列](notes/2026-12-08-direct-radial-metric-construction-on-the-two-true-C2-material-disks.md) **47966983405/J147143171094**仍运行（be6344f0、0c40e65d）；它是明确不可行父的混合缺陷分支，不能把e>0称可行。[非负焦epigraph界](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md)248fa507/1e350536只给真实局部曲率界。
+
 
 ## B global：整半球的真实几何与内禀圆作用
 
