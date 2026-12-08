@@ -85,7 +85,7 @@ For a smooth curve \(Y\) over an unramified base define \(\operatorname{DI}_Y\in
 \[
  (F^*db)_*\operatorname{DI}_X=b^*\operatorname{DI}_A
 \]
-is [Dupuy–Zureick-Brown, Theorem 1.2](https://www.numdam.org/item/10.5802/jtnb.1086.pdf). For this application it follows directly: compose source and target local lifts with the genuine map \(b\); the two composites have identical reductions, and their divided differences are local Frobenius derivations along \(b\). Their coboundary is the difference of the displayed two classes. This argument includes the ramification of \(b\).
+has the same convention as [Dupuy–Zureick-Brown, Theorem 1.2](https://www.numdam.org/item/10.5802/jtnb.1086.pdf), which treats smooth morphisms or closed immersions. For the present ramified map the required formula follows directly: compose source and target local lifts with the genuine map \(b\); the two composites have identical reductions, and their divided differences are local Frobenius derivations along \(b\). Their coboundary is the difference of the displayed two classes. This argument includes the ramification of \(b\).
 
 At every sufficiently large inert prime \(\operatorname{DI}_A\ne0\). In fact a hypothetical global Frobenius lift \(G\) gives a regular invariant differential \(G^*\omega_A/p\bmod p=c\,\bar\omega_A\). Cartier of this form is the target differential in its Frobenius frame: locally \(G^*z^\sigma=z^p+p h\), giving \(z^{p-1}dz+dh\) on divided pullback of \(dz^\sigma\), and the statement for a general differential follows by semilinearity. Supersingularity gives \(C_A\bar\omega_A=0\), a contradiction. Serre duality in genus one and trace for the fixed map now give
 \[
