@@ -1,0 +1,28 @@
+name: Rank-two fixed cubic packet certificate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rank2-fixed-sixteen-cubic-packet.yml"
+      - "topics/rank2-sha-infinitely-many-p/scripts/certify_fixed_sixteen_cubic_packet.py"
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          filter: blob:none
+          persist-credentials: false
+      - name: Install exact rational elliptic-curve tools
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -q install --no-install-recommends -y pari-gp pari-elldata
+          gp --version
+          dpkg-query -W pari-gp pari-elldata
+      - name: Certify ranks, point reductions and central values
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/certify_fixed_sixteen_cubic_packet.py
