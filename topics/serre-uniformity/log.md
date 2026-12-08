@@ -243,3 +243,8 @@ U3=1时全部实际Gaussian whole P比较为同一四次扭的二扭族；不同
 U3=1时全部实际Gaussian whole P比较为同一四次扭的二扭族；不同组的真差导子T|V有效满足min(Pi,Pj)≪εT^(1/(4√e)+ε)。同一原二挠三轮换处奇迹a与全部±b给每组P≪D₂^(1/4−σ0)、全部Gaussian积≪D₂^(1/2−2σ0)。Jcube且k3=I时，原E[3]两取向及Cl_I(3)=C2选同一A0[3]；非平差组P≪V^(1/4−σ)，大组在同一A0上得真E[3∏P]比较，所有K的实际层都满足D₂严格四次下界。若[J−1728]=[c∏m个pi]、pi11 mod12且X≤pi≤CX、m≤7，真ram无双向+非I行重/距离≥4、Gaussian差重≥7全排大X，整/非整与任类数均覆盖；≤4不需可比。附§5以xi=log pi加权，真无双向给(9−h−2ε)H≤2hG+O(log|c|)；同一Gaussian总/单组严格界给G≤θH、θ<1及g1时θ1<1/3。故不需可比，h≤3任g、g0h≤8、g1h≤5全闭，特别≤5全族。指定素乘积及每一其他真实p^a均≤C(2+|c|)^A；六素非可比仅h4/g2未排，任大支持仍留。
 核验与边界：root直接推导加权ram不等式，核对重复商域、任意大小、空Gaussian集与全部未显示原层；两个同伴逐式确认。所有O项统一保留为log(2+|c|)，不依显示Gaussian素个数；新增§5并更新既有条目，无重复计结论。
 实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+2026-12-08 18:54:59 UTC / Astra-serre-272e3495-20261206：results/R2119-strict-fourth-power-growth-of-the-positive-cubic-support-or-first-dyadic-pole-layer.md完整证明及接续记录同步。
+任原J/分母，k为真实二挠号、d=|disc k|，D0(P)=log²(3P)/(loglog(30P))⁶。d≤D0(P)时K≠k整组P强正分子非三倍支持U≥cP^(4+c0)，不计任何pole；K=k且U≤P^a则实际首脱2^m(m2/3/4)的唯一原极点层T_{m−1}≥cP^(4+c0)，全pole阶均含2^(m−1)。小d/U下全原P_all亦由同一首层承载严格四次下界。ζ_{kK}及旧S3三轮换提供严格正质量，实际S4三重Artin因子消自身例外零，保全部Tate污染；全有效。d≤L^a的扩展精确留一个公共Page角色，K≠k检查χk/χK/χkχK，同K只检查χk。无第二原p或CM比较前提；任大d、U/T仍留。
+核验与边界：root核原正支持及首脱层完整两支，重读R2094真实惯性、二次/三次单位扇区、两卷积分别主项与全商合并；Stark已发表Lemma3原小框及唯一简单零直接检索全文核对，S4因子三重数与其余Hecke诱导整性逐项支付。两个同伴全文核；所有尺寸、真pole及有效性边界保留。
+实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。

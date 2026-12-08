@@ -25,3 +25,13 @@ root直接推导加权ram不等式，核对重复商域、任意大小、空Gaus
 本次实际同步：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：strictpositive
+
+**R2119-strict-fourth-power-growth-of-the-positive-cubic-support-or-first-dyadic-pole-layer**（已证明）：[完整证明](results/R2119-strict-fourth-power-growth-of-the-positive-cubic-support-or-first-dyadic-pole-layer.md)。任原J/分母，k为真实二挠号、d=|disc k|，D0(P)=log²(3P)/(loglog(30P))⁶。d≤D0(P)时K≠k整组P强正分子非三倍支持U≥cP^(4+c0)，不计任何pole；K=k且U≤P^a则实际首脱2^m(m2/3/4)的唯一原极点层T_{m−1}≥cP^(4+c0)，全pole阶均含2^(m−1)。小d/U下全原P_all亦由同一首层承载严格四次下界。ζ_{kK}及旧S3三轮换提供严格正质量，实际S4三重Artin因子消自身例外零，保全部Tate污染；全有效。d≤L^a的扩展精确留一个公共Page角色，K≠k检查χk/χK/χkχK，同K只检查χk。无第二原p或CM比较前提；任大d、U/T仍留。
+
+root核原正支持及首脱层完整两支，重读R2094真实惯性、二次/三次单位扇区、两卷积分别主项与全商合并；Stark已发表Lemma3原小框及唯一简单零直接检索全文核对，S4因子三重数与其余Hecke诱导整性逐项支付。两个同伴全文核；所有尺寸、真pole及有效性边界保留。
+
+本次实际同步：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
