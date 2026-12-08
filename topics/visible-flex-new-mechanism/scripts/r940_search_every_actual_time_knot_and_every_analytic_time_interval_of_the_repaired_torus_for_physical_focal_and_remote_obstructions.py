@@ -57,7 +57,7 @@ class Fast:
             best=q[np.arange(len(ix)),ix];r=val[np.arange(len(ix)),ix]
         i=r.argmin();return float(r[i]),best[i].tolist()
     def remote(self,p):
-        w=self.raw(p);v,ii,ij=phys.geometry(w);return min(v['ordinary'],v['opposite'])
+        w=self.raw(p);v,_=phys.geometry(w);return min(v['ordinary'],v['opposite'])
 
 
 def main():
