@@ -61,3 +61,5 @@ R1315 四固定扭曲原稿数学已审，证书复核与正式登记分开。R1
 R1321 完整源稿已提交 fa27082059573a81ea3e3259b0165d3b6c6773f4；R1327（含原 BF 类第一层局部消失的完整补证）源稿已提交 0ca110f2a1388d8ae99229725d4b593779a3ab7e，均已按不可变提交回读全稿。正式编号登记继续从 R1315 顺序进行。R1329、R1332 的 Gamma 与单次晶体 Frobenius 比较、R1333 的固定整数六次迹，以及高斯 D4 路线 R1331/R1334 的完整文本分别由对应子代理保存；这些均尚未证明主目标。
 
 已通过 89a9aa66456b03a0c701d75eeae897974990ddbe 请求既有 Actions 工作流执行实际部分克隆、pull 与两 README 差异检查。完成回执待补；API 读取不算实际 pull。最新已完成的实际 pull 仍为上项 01:02:04 UTC。
+
+补充实际同步：2026-12-08 01:33:11 UTC，Actions run 47963481867（第 28 次，job 147131475628）已实际执行 `clone --filter=blob:none --sparse --depth=1`、稀疏检出本课题及 `git pull --rebase origin main`，读到 origin/main **b9b83dd1cbdf2f34e97b9c90137c1d57106b641e**。相对 bded6132b29374dd479fa2a853948cfd85f3910d 的根与课题 README diff 均为空；两 blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。本课题 82M、部分克隆元数据 68M；下次实际 pull 不晚于 02:33:11 UTC。
