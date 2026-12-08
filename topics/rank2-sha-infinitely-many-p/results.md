@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1345（新的秩零一二三次循环及五处完整环面投影）**。固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。[完整证明](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)。
+
 - **R1344（整 Ohta 模块及两种权一纤维）**。由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。[完整证明](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)。
 
 - **R1343（原高斯 Rankin 家族的两个 Teichmüller 单位特化）**。在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。[完整证明](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)。

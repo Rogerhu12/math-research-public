@@ -21,3 +21,9 @@
 由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。[完整证明](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)。
 
 实际同步：2026-12-08 03:26:47 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d853b744b96e67f90f2e004e70bc4e636adf53d6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1345：新的秩零一二三次循环及五处完整环面投影
+
+固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。[完整证明](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)。
+
+实际同步：2026-12-08 03:26:50 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f8673c805b9399421587a70baa4d308867d95821**；相对前次已读提交，根 README 与本课题 README diff 均为空。
