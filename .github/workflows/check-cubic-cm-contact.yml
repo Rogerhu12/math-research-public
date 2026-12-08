@@ -1,0 +1,23 @@
+name: Check the fixed cubic CM jet and the rank-zero real period
+on:
+  push:
+    paths:
+      - '.github/workflows/check-cubic-cm-contact.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_eminus648_cubic_cm_contact.py'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_eminus648_exact_central_value_p11.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cubic-contact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rigorously enclose both primitive values
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=topics/rank2-sha-infinitely-many-p/scripts
+          sha256sum "$path/check_eminus648_cubic_cm_contact.py" "$path/check_eminus648_exact_central_value_p11.py"
+          python3 "$path/check_eminus648_cubic_cm_contact.py" | tee "$RUNNER_TEMP/cm-cubic.txt"
+          sha256sum "$RUNNER_TEMP/cm-cubic.txt"
