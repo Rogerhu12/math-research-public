@@ -6,15 +6,15 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T15:34:58Z**, heade20357399ac71b354b69d77b1191f9b387403c04, run47988120975/job147579580543, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T16:13:42Z**, head0994fdf4d32a5778bff33c03e52516e7bc097fba, run48103112816/job147607470599, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
-PR98's405 base race triggered the latest actual pull immediately; all rules were unchanged, then PR98 rebased successfully at bfac66f44e5d2594ef64d20353bce344d7e975fc. Earlier405 reads remain in the predecessor.
+All earlier405 races triggered actual pull/rebase and immediate rule reads; their exact heads/jobs and successful ref recovery remain in the predecessor.
 
 Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Host remains unavailable. Oldpublic-2330 is incomplete. Restored10:12 budgets/actual returns remain in the linked predecessor; GLO's interrupted21-control/denominator run still lacks a terminal return.
 
 No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Ended identity retirements preserve all science, inputs, budgets, readers and whole historical bytes. Never count already-retired outputs twice or touch unknown/nonterminal parents. Complete retirement records and eleven-schema native restoration receipts remain in the two administrative notes and predecessor. Native48091915744 restored five whole inventories411500B/1184rows and reran every original six-reader mode; all13 rejection guards passed.
 
-[Full predecessorc238ba4a](https://github.com/Rogerhu12/math-research-public/blob/c238ba4ab9b227ed1611054bf56c78a5806b2ae8/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
+[Full predecessorf652105e](https://github.com/Rogerhu12/math-research-public/blob/f652105ee57687aaee977a0a8ce4c5d00887116e/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
 
 ## Proven interfaces and their scope
 
@@ -35,9 +35,9 @@ R1435's complete common-g cylinder and rigid ears leave one moving disk. Strict 
 
 R1436 proves a whole closed Minkowski-oval family with all-time D<10,reach≥1, endpoint mark≥2.10375 and midpoint volume growth. Root80bit135587-box/1024-ear proof is complete. Its central cylinder and genuine nonplanar collars share g0; the outer common g is unpaid.
 
-R1437 proves continuous D=1.58 and quarter-phase material gap>.38901327 for three complete closed C² maps; all27 cold sources are main. R1439 now proves the first24 word embedded with reach≥.158=.1D: root independently completed262144 support boxes and the corrected focal cover from0, all824621 leaves accepted, minimum>6.1349e−9. Both independent624-value digests match eb659704c8a442c240f86c7b9e2122f2b61396028794cd35584ddf5a4df0c4e2. Its exact-point literalquarter Gram defect>.1088 and constant image remain decisive failures. Other maps' embedding/reach and the whole fixed-g motion are unpaid. The separate negative-g open prefix completed24576×12000 with sampleG7.939e−7; it is not a closed map.
+R1437 proves continuous D=1.58 and quarter-phase material gap>.38901327 for three complete closed C² maps; all27 cold sources are main. R1439 now proves the first24 word embedded with reach≥.158=.1D: root independently completed262144 support boxes and the corrected focal cover from0, all824621 leaves accepted, minimum>6.1349e−9. Both independent624-value digests match the fixed R1439 identity. Its exact-point literalquarter Gram defect>.1088 and constant image remain decisive failures. R1442 additionally excludes every intrinsic self-isometry of this same thick sphere extending its prescribed cylindrical quarter turn, by two strictly separated meridian lengths. Root repeated all19×128/8192 interval cells; quantitative near-isometry bounds require actual preservation of those curves. Other maps' embedding/reach and the whole fixed-g motion are unpaid. The separate negative-g open prefix completed24576×12000 with sampleG7.939e−7; it is not a closed map.
 
-OSC's complete original slow/pulse/last-positive failures now have24 pure cold modules and the full note2026-12-08-d2-pulse-and-low-turn-complete-returns on main. Later smooth-meridian/hyperboloid/fullq receipts and sources still await main. GLO's interrupted21-control word remains unidentified; two completed new21-parameter words do not replace it.
+The original24-module D2 slow/pulse budgets are main. Later complete original OSC sources/receipts still await main. GLO's interrupted21-control word remains unidentified; two new21-parameter words do not replace it.
 
 ## C3: one actual initial mother and every time
 

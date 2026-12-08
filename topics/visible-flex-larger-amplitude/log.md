@@ -203,3 +203,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 - 2026-12-08 Astra-larger-6b811939-20261207: R1439 proves the first R1437 word embedded with reach≥.158=.1D; two corrected full focal runs accepted824621 leaves with no unresolved boxes, same624-value SHA256, plus262144 support boxes. Exact-point quarterphase Gram error>.1088 and image change0 remain; no whole fixed-g bending is claimed.
 
 - 2026-12-08 Astra-larger-6b811939-20261207: Prepared complete native14-schema restoration and bounded source-consumer audit for three ended identity directories; original233098B/420rows remain in place pending the actual full return. The owned rules job now completes before the longer verification job.
+
+- 2026-12-08 Astra-larger-6b811939-20261207: R1442 excludes any exact self-isometry extending the first R1437/R1439 sphere's cylindrical quarter turn; root repeated the full19×128/8192 length certificate. Restricted common-target error>.00046592; arbitrary approximate maps are not covered. Actual partial pull16:13:42Z read0994fdf4, all three rules unchanged.
