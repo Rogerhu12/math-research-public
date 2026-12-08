@@ -76,18 +76,18 @@ def complex_rows(fields,wr,ws):
 def projection(b,z,analytic,odd=False):
     # Grid errors are taken before the normalized Fourier map.  Its
     # Euclidean norm is one in the cosine/sine Parseval convention.
-    # Angular alias at j<=24 is <=2 exp(-.017*(4096-24))/(1-exp(-.017*4096)).
+    # Angular alias at j<=46 is <=2 exp(-.017*(4096-46))/(1-exp(-.017*4096)).
     shape=(b.n,)
-    m=np.arange(25)
+    m=np.arange(47)
     scale=np.where(m,2.,1.)
     terms=[]
     for v in z.a:
         raw=Ball(np.broadcast_to(v.c,shape),np.broadcast_to(v.r,shape))
-        t=b.fft(raw,24,0.,odd)*Ball(scale)
+        t=b.fft(raw,46,0.,odd)*Ball(scale)
         terms.append(t)
     # Assign a separate safe component radius for the continuous alias,
     # including the factor two for positive real Fourier coefficients.
-    err=(2*np.mean(np.broadcast_to(z.e,shape))+5e-30*analytic)*(1+(b.n+20)*EPS)+1e-223
+    err=(2*np.mean(np.broadcast_to(z.e,shape))+6e-30*analytic)*(1+(b.n+20)*EPS)+1e-223
     if odd:
         for t in terms:t.c[0]=0.;t.r[0]=0.
     return Taylor(terms,err)
@@ -103,8 +103,13 @@ def rows(b,base,rv,sv,analytic):
     Dt=(-2*u+3*(p*X+a*M)*iwW)*D - J*iw*(Rta*Sa+Ra*Sta)
     raw=[2*N,-2*p*iw*N+u*(A-D)-Dt,B,-2*a*iw*N-u*B,A,D]
     v,g,B,s,A,d=[projection(b,x,ac,i in (2,3)) for i,(x,ac) in enumerate(zip(raw,analytic))]
-    j=Ball(3*np.arange(25))
+    j=Ball(3*np.arange(47))
     return v-(s+A*j)*j,g-B*j,d
+
+
+def truncate(row,m):
+    return Taylor([Ball(v.c[:m],np.broadcast_to(v.r,v.c.shape)[:m]) for v in row.a],
+                  np.broadcast_to(row.e,(47,))[:m])
 
 
 def l2_upper(f,g,h):
@@ -128,8 +133,8 @@ def save_rows(bank,a,b,rows):
     data=[np.array([a,b],dtype="<f8")]
     for row in rows:
         for v in row.a:
-            data.append(np.broadcast_to(v.c,(25,)))
-        error=(sum(np.broadcast_to(v.r,(25,)) for v in row.a)+row.e)*(1+16*EPS)+1e-220
+            data.append(np.broadcast_to(v.c,(47,)))
+        error=(sum(np.broadcast_to(v.r,(47,)) for v in row.a)+row.e)*(1+16*EPS)+1e-220
         data.append(error)
     bank.write(np.concatenate(data).astype("<f8",copy=False).tobytes())
 
@@ -149,9 +154,9 @@ def measure(opts):
     nodes=np.load(nd);vals=np.load(vv,mmap_mode="r");ins=np.load(inter,mmap_mode="r")
     if not info["first"]<=opts.first<opts.end<=info["end"] or not opts.parts>0:
         raise ValueError("outside downloaded closed panel range")
-    ends=np.array([q["r"] for q in clock]);total=0.;pieces=0;cut=[]
+    ends=np.array([q["r"] for q in clock]);total=0.;pieces=0;cut=[];cut47=[]
     bank=opts.bank.open("wb") if opts.bank else None
-    if bank:bank.write(b"HESSR001")
+    if bank:bank.write(b"HESSR046")
     for i in range(opts.first,opts.end):
         l,r=nodes[i:i+2];h=Ball(r)-l
         def get(j):
@@ -172,15 +177,20 @@ def measure(opts):
                     sv=evaluate_wave(ass,l,r,a,bb0) if opts.test!=opts.other else rv
                     fac=complex_rows(base,cr,cs);f,g,d=rows(b,base,rv,sv,fac)
                     if bank:save_rows(bank,a,bb0,(f,g))
+                    f,g=truncate(f,25),truncate(g,25)
                     total=float(np.nextafter(total+l2_upper(f,g,Ball(bb0)-a),np.inf));pieces+=1;last=bb0
                     if (i==0 and a==l) or (i==len(nodes)-2 and bb0==r):
                         side=-1 if i==0 else 1
                         point=sum((a*(side**k) for k,a in enumerate(d.a)),Ball(0.))
-                        cut.append([side,float(((Ball(np.r_[1.,np.full(24,.5)])*(Ball(point.mag())+d.e)*(Ball(point.mag())+d.e)).sum()).mag())])
+                        bound=Ball(point.mag())+d.e
+                        low=bound.at(slice(0,25));ww=Ball(np.r_[1.,np.full(24,.5)])
+                        cut.append([side,float((ww*low*low).sum().mag())])
+                        cut47.append([side,float((Ball(np.r_[1.,np.full(46,.5)])*bound*bound).sum().mag())])
         if last!=r:raise ValueError("uncovered test interval")
     if bank:bank.close()
     result=dict(first=opts.first,end=opts.end,test=opts.test,other=opts.other,pieces=pieces,
                 squaredDualUpper=total,cutProjectedSquared=cut,input=opts.interior_sha)
+    result["cut46ProjectedSquared"]=cut47
     if bank:result["rowSha256"]=sha(opts.bank)
     opts.output.write_text(json.dumps(result)+"\n");print(json.dumps(result),flush=True)
 
