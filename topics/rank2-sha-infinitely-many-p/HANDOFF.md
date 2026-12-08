@@ -39,3 +39,9 @@ R1410已合并两个完整同号补篇（现0852dd9d06c4773eafb867812430b4662c3f
 实际同步：2026-12-08 13:51:17 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2847b5745172bc4685585c5692bdc5514df6236**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 13:51:30 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9e3ebf41565c030c83b6fc479fef15b0904f458d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+R1411登记回执已实读：run38=48074612965/job147506162646成功，正式提交d4b397684b6be3eb19cc3c8b1e8895f8b7c54bcd。三次拒推均立即实际pull --rebase再推；最后已读13:51:30 UTC的9e3ebf41565c030c83b6fc479fef15b0904f458d，根/课题README blob保持b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+R1411完整精度补篇已并入6a163a37bb8f6e41198a1d58e05e71d3938c86d4（正式blob d086aa8eddc2141c188024e5a2c4eada3aa80ee1，逐字回读）。原wild正侧值给二次系数H(0)的完整trace S_m，误差在p^m且逐层项在p^(j−1)；正化前m−r+1层时保留最后r−1层的真实未平方核。加入全部奇偶层时，偶层使用原BKO Th3.16(a)的同一elliptic-unit局部类与dual基。根与两位peer完整审查通过，未以实正性代替模p非零。
+
+当前继续：原D×D的完整旧谱及中心项；两行/三行真实高权Casoratian的共同坏素整除；完整wild trace的跨研究素数非零。新的BSW refined-logarithm文献与11月12日matrix-rank记录同一结果，已核对，不重复登记。13:58原生终端仍502，远端完整源和Actions实际pull继续；下次原生恢复先保全13:19遗留未commit内容再合并。
