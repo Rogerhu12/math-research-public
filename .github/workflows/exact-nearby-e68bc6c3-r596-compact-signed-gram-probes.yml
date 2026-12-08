@@ -1,0 +1,61 @@
+name: Matched signed angular Gram probes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-compact-signed-gram-probes.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  probes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Pull both rules and the signed compact consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/r508_physical_material_integral/matched_compact_condensation.py" "$d/r508_physical_material_integral/matched_mean_preconditioner.py" "$d/r508_physical_material_integral/matched_mean_signed_probes.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Locate the signed cubics and consume each required original shard once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir bank out
+          python -m pip install numpy==2.2.6 -q
+          d=work/topics/visible-flex-exact-nearby/notes
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16136787984/zip > layout.zip
+          echo '12591a041d203d3b0d1c198e31c0a2ed7e663388e24fa938a7017bfd74ed8549  layout.zip' | sha256sum -c
+          unzip -jo layout.zip compact-runs.json
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16139004624/zip > mean.zip
+          echo '17cbcf6dc3ba5591419b1b9204e0751dc1166900adcdefd8cb2f1410ad2b9214  mean.zip' | sha256sum -c
+          unzip -jo mean.zip mean-runs.npz
+          gh api 'repos/Rogerhu12/math-research-public/actions/runs/47927124421/artifacts?per_page=100' > inventory.json
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          lookup={a['name']:a for a in json.load(open('inventory.json'))['artifacts']}
+          for name in sorted({r[0] for r in json.load(open('compact-runs.json'))}):
+              idx=int(pathlib.Path(name).stem.rsplit('-',1)[-1])
+              a=lookup[f'material-eight-shard-{idx}-47927124421']
+              path=pathlib.Path('bank')/name
+              with path.open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/Rogerhu12/math-research-public/actions/artifacts/{a['id']}/zip"],stdout=f,check=True)
+              if 'sha256:'+hashlib.sha256(path.read_bytes()).hexdigest()!=a['digest']:
+                  raise ValueError('archive mismatch')
+          PY
+          OPENBLAS_NUM_THREADS=1 python "$d/r508_physical_material_integral/matched_mean_signed_probes.py" bank compact-runs.json mean-runs.npz out
+          sha256sum out/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-compact-signed-gram-probes
+          path: out/
+          retention-days: 2
