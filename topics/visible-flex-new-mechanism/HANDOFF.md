@@ -23,7 +23,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 **[实际H³混合领严格退役](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)**：负尾K=O(v²)迫单弱弧内胞n·(P_h−C)=300，其周期解析延拓不可能。任领圈相配等距注册亦排；只排精确表示，未给1ppm谱下界。e2c8debb及未发旧领续算不得再启动；上述实际有限成果保作新物初值。
 
-现在使用[全非恒Γ真GC肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)。global替root真Γ06a3eaff解面积z律、h1.092、λ.12、z≤.45；粗场48157145272的Xu/Vu残.003514/.027463仅作初值，集中格真正续精化。[root完整任点材料桥](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)保原Q64及十六层，u=argQ+ψ、ψ_s=b/(2W)、z=(Af−A)/(2πR)使真肩匹配同一完整g；新配置已触，待回执。外世界真改，所有新物另付连续管。[完整W+b椭圆门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)仍用；与global不同实体不混参，继续全域1ppm/冻结精化/mesh。
+现在使用[全非恒Γ真GC肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)。global替root真Γ06a3eaff解面积z律、h1.092、λ.12、z≤.45；粗场48157145272的Xu/Vu残.003514/.027463仅作初值，集中格真正续精化。[root完整任点材料桥](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)保原Q64及十六层，u=argQ+ψ、ψ_s=b/(2W)、z=(Af−A)/(2πR)使真肩匹配同一完整g；48158288629已返：11380点原Q64及16层六喷逐浮点相同，原2617/新33667肩点完整坐标谱误<2.9e−15；紧凑桥9a5220c5/art16214442891，仍非世界等距。外世界真改，所有新物另付连续管。[完整W+b椭圆门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)仍用；与global不同实体不混参，继续全域1ppm/冻结精化/mesh。
 
 ## B global：旧三阶连接环严退，整圈真负肩已换入
 

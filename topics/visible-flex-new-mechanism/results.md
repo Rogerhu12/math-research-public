@@ -402,3 +402,5 @@
 
 - [两个实际改形环面的比较](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)：559时的紧支持母恢复采样曲率及双球；另一个自由共周期/初径试步虽改善全谱却超曲率。
 - [标记共形环面的正常速度与完整密度响应](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)：一个复周期逆给两切向速度、全部密度模及伴随，保两周期和面积有三个积分条件。
+
+- [同一Q64与十六层的新肩完整坐标桥](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)：48158288629逐浮点恢复11380参考六喷，原2617/新33667肩点的完整度量坐标误<2.9e−15，保固定g；2.56MB输入9a5220c5用于真正新物，不重旧优化。
