@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles**（已证明）：[完整证明](results/R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles.md)。四固定d=19,43,67,163、p=5(6)惰于k的真CM邻点，经原二挠标签的终层3-Kummer障碍独立得首个非零Heegner χ；Nekovář给每个primitive χ重数恰1及E₀/H的χ、χ⁻¹ Sha分量有限，实primitive维数φ(3^j)/2。若3∥p+1，原B_r=Z^p构成的非CM mark与同一CM mark S在同一三次域trace-zero秩1；存在共同3-unit整数0<|n|≪_d p(r+√logp)，所有q|Z、v|q的o_v q^{(v_qZ−t_v)_+}之lcm整除n。各真pole的S约化阶皆素于3、可任意3幂当地除；纯深度缺额总数≤2，r/p或p/r无界时≤1。参考结论无须假设EDS幂；没有排除一般r,p或控制全部参考返回深度。
+
 **R2119-uniform-geometric-isogeny-degrees-and-torsion-over-the-maximal-totally-real-field**（已证明）：[完整证明](results/R2119-uniform-geometric-isogeny-degrees-and-torsion-over-the-maximal-totally-real-field.md)。在固定R=Q^tr中，对所有非CM有理源的任意几何目标，最小几何同源次数统一整除D=2^{k₂+1}∏oddℓ≤37 ℓ^{kℓ}，其中kodd=nℓ、k₂=n₂+2来自Arai真全曲线主同余深度；故全实j个数≤∑d|Dψ(d)，每个deg_Q j≤ψ(D)。任R上目标及任二扭的torsion指数整除B=∏ℓ≤37ℓ^{2kℓ}、基数≤2B。全部复共轭的正规闭包在每个p>37真模上不可约；小槽用双单幺元支付任目标格及Hom号。仅原有理源的挠有界是已有文献，不重计；H的单实异常p邻点并非全实，原G1仍未闭合。 新增任一真实异常p>37源的精确分类：Δ<0时全实轨仅原j、所有twist均无挠；Δ>0时恰原j及三个degree3的2商j，原j每twist的tors为C₂²，各邻j的全部twist仅C₂/C₄且两者都实现。任全实最小同源degree>2、任目标odd非平挠/8点、或非原j的full2，都直接推出原E全部p>37满射。
 
 **R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support**（已证明）：[完整证明](results/R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support.md)。任意原三次支撑U、原分母和全部M=Q√−3实际深度积P_M：V₄=1强共同ν⁶=1，每个真层为某有理sextic CM扭模，立方角色共同才可合为单一整积扭；(V₄/1729)=−1则P_M仅1、47、59、71，非1必唯一系数且深度1。47在原13处有good普通二扭且|a₁₃|=1，59/71在19处分别|a₁₉|=4/2，故同一原曲线所有Cartan域在该probe皆分裂、全部异常s为11(12)。两probe都落0或1728则P_M=1；V₄任大仍许，未付一般G1。

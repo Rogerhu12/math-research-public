@@ -25,3 +25,13 @@ root与Kummer独立全读9301字符附录；Lemos Th1.3/1.4真实全量词直接
 本次实际同步：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：heegner_return
+
+**R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles**（已证明）：[完整证明](results/R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles.md)。四固定d=19,43,67,163、p=5(6)惰于k的真CM邻点，经原二挠标签的终层3-Kummer障碍独立得首个非零Heegner χ；Nekovář给每个primitive χ重数恰1及E₀/H的χ、χ⁻¹ Sha分量有限，实primitive维数φ(3^j)/2。若3∥p+1，原B_r=Z^p构成的非CM mark与同一CM mark S在同一三次域trace-zero秩1；存在共同3-unit整数0<|n|≪_d p(r+√logp)，所有q|Z、v|q的o_v q^{(v_qZ−t_v)_+}之lcm整除n。各真pole的S约化阶皆素于3、可任意3幂当地除；纯深度缺额总数≤2，r/p或p/r无界时≤1。参考结论无须假设EDS幂；没有排除一般r,p或控制全部参考返回深度。
+
+root/global全文独审及三份primary假设核对；原CM侧自身非零、g仅在k下降、同一±相位、真实两模标记、全部q/v与单n均付清。只报指定χ的Sha分量，不报整Sha；高层不是一维；局部返回深度未假定受统一控制。
+
+本次实际同步：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

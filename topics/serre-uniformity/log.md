@@ -172,3 +172,8 @@ minimum/real-signature增补已推02090751c7ec84edbe0d145d27033157f0d39065并逐
 在固定R=Q^tr中，对所有非CM有理源的任意几何目标，最小几何同源次数统一整除D=2^{k₂+1}∏oddℓ≤37 ℓ^{kℓ}，其中kodd=nℓ、k₂=n₂+2来自Arai真全曲线主同余深度；故全实j个数≤∑d|Dψ(d)，每个deg_Q j≤ψ(D)。任R上目标及任二扭的torsion指数整除B=∏ℓ≤37ℓ^{2kℓ}、基数≤2B。全部复共轭的正规闭包在每个p>37真模上不可约；小槽用双单幺元支付任目标格及Hom号。仅原有理源的挠有界是已有文献，不重计；H的单实异常p邻点并非全实，原G1仍未闭合。 新增任一真实异常p>37源的精确分类：Δ<0时全实轨仅原j、所有twist均无挠；Δ>0时恰原j及三个degree3的2商j，原j每twist的tors为C₂²，各邻j的全部twist仅C₂/C₄且两者都实现。任全实最小同源degree>2、任目标odd非平挠/8点、或非原j的full2，都直接推出原E全部p>37满射。
 核验与边界：root与Kummer独立全读9301字符附录；Lemos Th1.3/1.4真实全量词直接核对。奇线轨≤2、复共轭模4至多两条mod2线、全部几何目标与二扭、C₂/C₄两者实现均完整证明；不要求另一异常素或给定p大小。
 实际pull回执：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+
+2026-12-08 22:15:41 UTC / Astra-serre-272e3495-20261206：results/R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles.md完整证明及接续记录同步。
+四固定d=19,43,67,163、p=5(6)惰于k的真CM邻点，经原二挠标签的终层3-Kummer障碍独立得首个非零Heegner χ；Nekovář给每个primitive χ重数恰1及E₀/H的χ、χ⁻¹ Sha分量有限，实primitive维数φ(3^j)/2。若3∥p+1，原B_r=Z^p构成的非CM mark与同一CM mark S在同一三次域trace-zero秩1；存在共同3-unit整数0<|n|≪_d p(r+√logp)，所有q|Z、v|q的o_v q^{(v_qZ−t_v)_+}之lcm整除n。各真pole的S约化阶皆素于3、可任意3幂当地除；纯深度缺额总数≤2，r/p或p/r无界时≤1。参考结论无须假设EDS幂；没有排除一般r,p或控制全部参考返回深度。
+核验与边界：root/global全文独审及三份primary假设核对；原CM侧自身非零、g仅在k下降、同一±相位、真实两模标记、全部q/v与单n均付清。只报指定χ的Sha分量，不报整Sha；高层不是一维；局部返回深度未假定受统一控制。
+实际pull回执：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
