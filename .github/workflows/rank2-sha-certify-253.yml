@@ -1,0 +1,50 @@
+name: rank2-sha certify the original odd-conductor twists at 253
+
+on:
+  push:
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_odd_conductor_rows_at_253.py'
+      - '.github/workflows/rank2-sha-certify-253.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p
+      - name: Pull main and verify both reviewed READMEs
+        shell: bash
+        run: |
+          git pull --rebase origin main
+          date -u '+NATIVE_PULL_UTC=%Y-%m-%dT%H:%M:%SZ'
+          git rev-parse HEAD
+          git diff --exit-code cea494f6aab9fa03ee41960666d25fa231187095 HEAD -- README.md topics/rank2-sha-infinitely-many-p/README.md
+      - name: Verify exact source and certify both strict signs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, runpy
+          from fractions import Fraction as Q
+          path = pathlib.Path('topics/rank2-sha-infinitely-many-p/scripts/check_odd_conductor_rows_at_253.py')
+          sha = hashlib.sha256(path.read_bytes()).hexdigest()
+          print('SOURCE_SHA256=' + sha, flush=True)
+          assert sha == '46bbb1159cc89d96ece070e3b3564e02a081d1071467a55b9e523e50f1462630'
+          def atan_bounds(x):
+              s = sum(((-1)**j * x**(2*j+1)/Q(2*j+1) for j in range(80)), Q())
+              return s, s + x**161/Q(161)
+          a, b = atan_bounds(Q(1,5)), atan_bounds(Q(1,239))
+          lo, hi = 16*a[0]-4*b[1], 16*a[1]-4*b[0]
+          claimed = Q(314159265358979323846264338327950288, 10**35)
+          assert claimed < lo < hi < claimed + Q(1,10**35)
+          print('MACHIN_PI_ENCLOSURE=VERIFIED', flush=True)
+          runpy.run_path(str(path), run_name='__main__')
+          PY
