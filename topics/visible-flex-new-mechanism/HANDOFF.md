@@ -46,11 +46,11 @@ D9.41178804940087，r.9421788049400871，κ1.0608436710229547，焦min.000495694
 真实圆座、凸腰与双弱座给全时装片管 $\min(r_{裸},.965)$；邻4时双标与体惯量支持 $D\le9.62$（28aa7cce）。静球双极注册后，全非轴面积矩消失等价于座上圆钟延拓；厚度/直径一致给冻结径度量的极限，精确 $C^2$ 尚需正则性。20步父的5动球两网与静球内复合Möbius各获实步（47946313641/47951068475）；带曲率交叉估价5c46255d。
 26步父的两独立整球面积价 $.617664998/.593142808$，实形导与直接两Poisson线化功差 $<5.2\,10^{-14}$；一次真试物两网价都下降，所有有限几何守卫过。完整载荷及原材编号47951786355/art16119520675，API 0de88405；根F+D锥续用。另将同一540930点、1081856面保持固定，135426/270594/540930试函数所得价 $2.021792/.793323/.605319$，反面22/0/0，至满PL场能量误差平方1.949554/.431670/0（47953107167/art16119967703）。连续图误差、全矩归零及精确共同度量仍待付。[全域缺口及实算](GAPS.md)
 
-## C exact：严格厚闭环面的同度量多像与连续性条件
+## C exact：闭环面大折的真幅与曲率门
 
-[整初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md) reach≥1.73、D≤17.15573。[六闭合控制](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md)给连续厚小族、正像幅及脊处共同二阶迹；48步大端全失败。[全物理首阶试验](notes/2026-12-08-the-full-physical-torus-velocity-and-its-mandatory-normal-acceleration-under-focal-control.md)最小应变峰.07886，有限步焦超。
+[负K带的同度量多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md) 374ee703/05920944 给严格厚闭母上的不可数Cantor多像。四矩双波的全特征周期失败16c923c2；[七时真实小波](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)修正焦峰后世界RMS仅1.25e−10，停止缩幅。
 
-[负K带装进同一厚闭母](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md) **374ee703/05920944**：无穷维精确首弯，单一光滑g上不可数个全厚、体积两两不同闭像。符号集为Cantor集。连接两像仍无固定g连续路，亦无.3D。[四矩与全特征周期](results/R940-four-matched-ruling-moments-do-not-remove-the-second-order-characteristic-period-of-the-actual-compact-bending-band.md) **16c923c2** 排一交错双波旋转；真实新g上的端态线性化与跨带运动续查。
+[新完整大折](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md) **7a226612**：初环面reach=1、D₀=6.4。原整光滑折族以体积变证明δE>0，k≥.63时δmat>1.928；固定注册任共同g误>.0367。原生47960656232中另以真周长重标/缩放的最优达宏物δmat≥2.016118，但κ1.90292>1.5625、反球缺.17473、末图路5.984<初弦6.4（路未严证）。继续更改两翼间实际完整面形。
 
 ## D cap：原最大球实体有真实短外法管，正价保硬双偏置
 
