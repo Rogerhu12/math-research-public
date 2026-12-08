@@ -61,7 +61,7 @@ int main(int argc,char**argv){
     if(argc!=5)return 2;
     std::filesystem::path folder=argv[1];int first=std::stoi(argv[2]),last=std::stoi(argv[3]);
     int n=0,cut=0;std::ifstream(folder/"mean-matrix.meta")>>n>>cut;
-    if(n!=218467||!(cut>0&&cut<n))throw std::runtime_error("clock");
+    if((n!=218467&&n!=218468)||!(cut>0&&cut<n))throw std::runtime_error("clock");
     std::vector<Slab> p(n);
     std::ifstream in(folder/"mean-matrix.bin",std::ios::binary);
     in.read(reinterpret_cast<char*>(p.data()),p.size()*sizeof(Slab));
