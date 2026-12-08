@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family**（已证明）：[完整证明](results/R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family.md)。完整排除子族：任非CM E/Q若U₃=V₄=1且v₃j=3、v₃(j−1728)=4，则所有p>37的原模p表示都满；不限制j的实符号、3处单位符号或分子是否立方。真实E[2]的Newton三循环使I₃=C₃或C₆，商域未分歧于3，V₄条件再把K限为Q(i)或Q(√−2)。前者由已付Gaussian三次差消去排除；后者对11、17、19的真实好约化迹完整取Hasse范围，整数积gcd=2¹⁵·3⁶·5⁸·19·23，无p>37。故J=1728X⁶/(X⁶+3Y²)的整个非CM族已全部满射，包含无界分子、分母及素支集。
+
 **R2119-a-compulsory-noncubic-two-at-an-original-eisenstein-pole**（已证明）：[完整证明](results/R2119-a-compulsory-noncubic-two-at-an-original-eisenstein-pole.md)。在真实F_u=Q(√−3)、非整J=A/H、A为整数立方、v₂J≥6且v₃(J−1728)=4时，原范数一单位的非平凡三次单位部分与Eisenstein互反律强制存在真实q|H，使2非q模立方且3∤v_qH。无需指定分母素数。结合已付共同极点定理，全部真实p≡2(mod3)深度的乘积只能为1或单一一次p；该p必须整除A、满足p≡5(mod9)，且2p在每个原极点都是立方。包含任大互素X,Y的J=1728X⁶/(X⁶+3Y²)异奇偶族。此处只记录该原极点结论，尚不宣称一般E的绝对界。
 
 **R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient**（已证明）：[完整证明](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)。对任意二次数域F、范数一u及仅由>37素数组成的n，原曲线全挠点域T中有n次根当且仅当F中已有；逐个原坐标的正规循环截面与χ_cycχ_F作用排除新根。原极点情形按每个真实p处的局部单位深度t_p定义R，精确求出T上全有限处分裂的最大根商R/m，并在每个有限L⊂T（含Fμ_R）得到Cl(L)同时满射Cl(F)_{>37}与C_{R/m}。该根商还下沉成实数域F(μ_R)^+的普通未分歧循环商；同一负极点的Frobenius为432^{−(q^f−1)/R}，共同主理想关系必须同时保留。普通类群商并未被设为零，仍不能推出绝对素数界。
