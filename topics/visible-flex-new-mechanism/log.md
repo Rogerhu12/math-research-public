@@ -243,3 +243,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 17:10 UTC：四次实际标量流恢复完整返回
 
 [登记](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)：48075663620/J147509845800，4恢复/0新joint，全部1437590足V由.0267041降至2.681e−15。末D9.51422/r.952422，log.136802、Gram.146601；art16189471805，b4fb7990。只继承真实末场，旧ρ仍退，不冒全连续reach。
+
+- 2026-12-08 17:05 UTC，B / 48112280658在2048/4096真材圆及8192/16384质量圆上只续新外侧负帽；四解在$z\simeq.049$出现$|\kappa|>8$，严格排除尚缺。新的全圆反选触发72c5dbf7，恢复已存正则段。

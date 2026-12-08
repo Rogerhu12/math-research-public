@@ -292,3 +292,5 @@
 - [同一厚四次环面上的共享渐近方向与实际Poisson括号](results/R940-interlacing-of-two-physical-second-forms-obstructs-a-lossless-joint-metric-right-inverse-on-the-complete-thick-quartic-torus.md)，在原注册的一点精确封二二形交错，迫某处共同特征。有限实算找9个切触站，尚无全局有损逆。
 - [两个任意环境Möbius变换和共同密度的五维夹角门](results/R940-a-principal-angle-between-two-five-dimensional-density-spaces-tests-all-ambient-conformal-endpoint-maps-of-a-marked-isoperiodic-torus.md)，同一共形环母的两网零平移给约.125616，数值优化平移约.0291578。正文另含任同调身份近注册的定量必要式。
 - [七步自由初物的完整三Gram及真材接触合价](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)，190时独立张量半径.430352，离网初弦和$t=1/6$真实焦给相应题量规比约1.000129；输入尚需修几何。
+
+- [完整Cauchy圆周的双焦曲率窗、真实肩口的统一储备及两坐标四个实际场](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。

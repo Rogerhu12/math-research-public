@@ -23,7 +23,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-第27真物的新g在每侧先保可实际嵌入的整条.43负肩，越过弱圆弧特征半长后接21个独立径控。8213完整径盒|K|<.295895、出肩首段|K|<.00335；半面积104.28089–104.35301。四新整价.110853/.278398/.105527/.224480，软帽同g及连续整管待付。[定义与原生回执](results/R940-one-new-complete-radial-sphere-metric-retains-the-entire-genuine-negative-shoulder-through-the-circular-wavefront.md)。
+第27物所用21径控虽在32,790盒内通过全弧Codazzi，四张实际Cauchy网却都在肩口外$z\simeq.049$出现$|\kappa|>8$。这给出数值退选理由。[完整有符号曲率窗与四次物理解](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)现从同一实际圆周的全角可容区间反选单一新目标。
 
 ## C exact jet extension
 

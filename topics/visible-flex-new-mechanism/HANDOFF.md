@@ -32,9 +32,9 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
-第27真物的新g在每侧先保可实际嵌入的整条.43负肩，越过弱圆弧特征半长后接21个独立径控。8213完整径盒|K|<.295895、出肩首段|K|<.00335；半面积104.28089–104.35301。四新整价.110853/.278398/.105527/.224480，软帽同g及连续整管待付。[定义与原生回执](results/R940-one-new-complete-radial-sphere-metric-retains-the-entire-genuine-negative-shoulder-through-the-circular-wavefront.md)。
+第27物所用21径控虽在32,790盒内通过全弧Codazzi，四张实际Cauchy网却都在肩口外$z\simeq.049$出现$|\kappa|>8$。这给出数值退选理由。[完整有符号曲率窗与四次物理解](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)现从同一实际圆周的全角可容区间反选单一新目标。
 
-旧目标的[裸C²负曲率圆弧唯一性](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)强迫reach<.293414，已退。新真全球纬向/方位变形自27父触2b414d83，保持面积与四Norm独立实价。
+负肩原场和第27真物各自保留。全软帽实现、冻结同g精化及整个运动的连续管仍欠。
 
 ## C exact jet extension
 
