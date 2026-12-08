@@ -63,3 +63,9 @@
 2026-12-08 19:27:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1436。以导子16的实际 Ω、Ω²=q−8 构造同一 B2∞ 上 E225×E−1800 和 E−200×E25，原完整 signed 首导各与此前模型差单位。旁角色 Ωq5 的四个参考已严格秩零。E−200 三进 W1 恰由两全toric线铺满，unipotent 作用矩阵及5处两种完整匹配已算清；两weight-one的另一虚CM域分别Q√−15、Q√−10。p≡47 mod120的普通CM切向在原GK的迹为零，不能替代原K角导；其经典holomorphic二点行列式也因唯一秩二因子而为零。此新输入保留原判据，尚未证明无穷p非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 19:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜纠错：撤回刚登记的R1436旧Hamilton模型、split三进toric线和全二维W1，以及以此为前提的signed实现。根给出局部自扭S与normalizer b的反交换直接矛盾；三位此前审读者独立重核均撤回通过意见。原稿在K上base-change epsilon判据中重复加入Langlands lambda因子；Prasad1994 Th1.1及Remark明确正确约定。正式更正cc2873a6faf33342e4690172069c410bab97f305，源撤回标记3f2609cc9269dac327f08755047cac36065a1de4，索引及HANDOFF同步；历史保留，无amend。四次角色和曲线分解可独立核，正确三进除代数模型正在重算。R1432–R1435未依赖本次四次输入；主目标未完成，继续研究。
+
+2026-12-08 19:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜完成R1432的epsilon约定影响审计。以迹加性字符计算的K侧乘积先乘 $\lambda_{K/F}^2=\eta(-1)$ 才成为F侧Rankin epsilon；Tunnell–Saito的同一 $\eta(-1)$ 随后抵消。源稿a23812bde024dec2452ca57947272fc75f9fe10f、正式页f784e1c73dcdafec902e53d5c2fdb5c996c76b8e已逐句改正。原模型2处三次高斯和与uniformizer值给负，5处对偶给正，∞给负，全局根号积正迫3处正；$\Omega q_5$ 在3处同时扭导子4、2，乘积不变。原$\Omega_3$有wild cubic限制，因此新四次自逆线的反交换反证不适用；原Hamilton结论及R1433–R1435保持。根核读Cai–Shu–Tian正式刊本2555页的两个原公式及2561页完整division conductor/dimension公式。
+
+2026-12-08 19:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新四次修订源稿fad26291a328afc3d278a994fe6f5be874fb7e62（blob e6452fd34cb47a388d50f4ff3456d470e8e19ca9，26694B，SHA256 4416302d11bf27bdfee19440447f7d89b4792d5212241d23a422bf016269c384）已由根及两位非作者重新逐字全文审查，所有旧稿PASS均已撤回。正确模型B3∞、三进全维12/4及W二维区分、真实j对dyadic反线、全部signed单位比较、两alternate普通切线与经典holomorphic regulator零均核通。旧错误正式页继续保留为撤回反证，替代证明另页登记。
+
+2026-12-08 19:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜根完整回读Actions 48142301723/job147746953164及48143993228/job147752870296，核实19:27:53、19:27:57和19:36:20三次实际pull及空README差异。最新已读ed2b523eb92d1efe0fbafa034e0c021bb270ce82，正常push feae700eecff469f168466b42a251b1b6c8e0dfa。$E_{-50},E_{100}$严格导数程序与工作流已保存并触发Actions；尚未把待运行的数值证书或未完局部平移当成结论。
