@@ -250,3 +250,103 @@ The [new directed source](../notes/2026-12-08-e68bc6c3-R595-forty-seven-nonlinea
 For later use, a real perturbation with \(e_*\le8\,10^{-6}\) satisfies the scalar, gradient and metric conditions of the current frozen-profile closed-root lemma; (8) also gives \(|C-C_A|<.000157\), within its .0009 allowance. That lemma still requires the stated true cap fillings, regular closedness, the additional weighted cut-trace budget, and \(|\kappa|\le9.8\,10^{-5}\). Once these hypotheses hold at a complete zero, its already proved KW pairing exceeds 2.103 and eliminates \(\kappa\).
 
 The existing \(1.800\,10^{-11}\) residual is a weak norm. This result does not infer that its correction lies in (3) from that weak number alone. The complete finite/infinite inverse, source regularity and strong recovery, actual polar nonlinear remainders and the fixed-metric family remain to be connected. Equations (4)--(6) provide the missing same-point nonlinear estimates for that connection.
+
+## 8. Exact anisotropic estimates on the two positive end collars
+
+On every open end collar where \(\chi=0\), the generators (2) vanish, \(\Psi_A\) is the identity and \(l=l_A=1\). The complete nonlinear bulk row there is exactly
+\[
+ {\cal T}_A=-w^2F/W^{3/2}+\kappa b_b.                     \tag{18}
+\]
+Consequently only real \(C^2\) jets are needed on these collars. The angular analytic norm and the small flow radius used in sections 1–5 need only be imposed where \(\chi\ne0\).
+
+Here is a componentwise majorant which can be applied to a thin end lift without replacing all its Hessian entries by its largest entry. At a fixed material point let
+\[
+ (z,p,q,h_{11},h_{12},h_{22})
+\]
+be nonnegative upper bounds for
+\[
+ (|v-v_A|,\ |(v-v_A)_\tau|/w_A,\ |(v-v_A)_\theta|/w_A,\
+ |(\nabla^2_{g_A}(v-v_A))_{ss,s\theta,\theta\theta}|).
+\]
+Let \((g,g_1,g_2)\) bound
+\((|\gamma|,|\gamma_\tau|/w_A,|\gamma_{\tau\tau}|/w_A^2)\).
+Use the strict containing constants
+\[
+ a=8.153,\ m=1.142,\ c=7.526,\ W_0=7.003,\ d=.5688,\quad
+ P=1.512,\ Q=.513,\ K_0=9.583,\ F_0=.001
+\]
+from (10). Set \(E=e^{2g}, E_m=E-1, E_r=E-1-2g\). Define the linear prices
+\[
+\begin{aligned}
+ L_a&=h_{11}+g_1P+2g(a+1),&
+ L_m&=h_{12}+g_1Q+2gm,\\
+ L_c&=h_{22}+g_1P+2g(c+1),&
+ L_W&=2z+2(Pp+Qq)+2g(P^2+Q^2),\\
+ L_K&=g_2+2gK_0 .
+\end{aligned}                                             \tag{19}
+\]
+The corresponding prices after subtracting the constant and linear parts are
+\[
+\begin{aligned}
+ R_a&=E_r(a+1)+E_m(h_{11}+g_1P)+Eg_1p,\\
+ R_m&=E_rm+E_m(h_{12}+g_1Q)+Eg_1q,\\
+ R_c&=E_r(c+1)+E_m(h_{22}+g_1P)+Eg_1p,\\
+ R_W&=E_r(P^2+Q^2)+2E_m(Pp+Qq)+E(p^2+q^2),\\
+ R_K&=E_rK_0+E_mg_2 .
+\end{aligned}                                             \tag{20}
+\]
+These follow by inserting the exact metric formulas (8) and separating every exponential into its constant, linear and remaining positive majorants. In particular the connection products \(g_1p,g_1q\), the metric–Hessian products and all scalar–gradient squares are retained.
+
+For \(F=AC-M^2-KW\), put
+\[
+ f_1=cL_a+aL_c+2mL_m+W_0L_K+K_0L_W,
+\]
+\[
+\begin{aligned}
+ f_2={}&cR_a+aR_c+2mR_m+W_0R_K+K_0R_W\\
+ &+(L_a+R_a)(L_c+R_c)+(L_m+R_m)^2
+ +(L_K+R_K)(L_W+R_W).
+\end{aligned}                                             \tag{21}
+\]
+Thus \(f_1,f_2\) bound respectively the first variation and the full remaining variation of \(F\). Write
+\[
+ \beta_1=L_W/d,\quad \beta_2=R_W/d,\quad
+ {\cal P}=e^{2g}(1-\beta_1-\beta_2)^{-3/2}.
+\]
+Whenever \(\beta_1+\beta_2<1\), the Taylor remainder of (18), divided by \(w_A^2\), is bounded by
+\[
+ {\cal R}_{\rm end}
+ =d^{-3/2}\left[
+ f_2{\cal P}+f_1({\cal P}-1)
+ +F_0\bigl({\cal P}-1-2g-\tfrac32\beta_1\bigr)\right].    \tag{22}
+\]
+The factor \(e^{2g}\) includes the actual \(w^2/w_A^2\). The last term includes the nonzero anchor residual. All series used in (19)–(22) have nonnegative coefficients after the indicated linear terms are removed, so (22) majorizes the complete joint scalar/metric remainder. The frozen auxiliary remains affine.
+
+At fixed metric, (21) contains the actual bound
+\(h_{11}h_{22}+h_{12}^2\) for the determinant remainder. A large normal Hessian on a thin lift therefore does not incur an artificial \(h_{11}^2\) cost.
+
+For the uniform box in which the six scalar jets are at most \(e\), (22) gives, for every \(e\le10^{-3}\),
+\[
+ {\cal R}_{\rm end}<3000e^2
+ \quad\text{at fixed metric},\qquad
+ {\cal R}_{\rm end}<46300e^2
+ \quad\text{if also }g,g_1,g_2\le e.                      \tag{23}
+\]
+The directed coefficients at \(e=10^{-3}\) are below
+2913.987215707049 and 46257.82160918777. Their positive-series quotients by \(e^2\) are increasing, which proves the whole-radius assertion. The corresponding \(W\)-reserve ratios exceed .989360056258 and .980372995541.
+
+For a nonuniform application, split the real material interval into
+\(I_{\rm flow}=\{\chi\ne0\}\) and \(I_{\rm end}=\{\chi=0\}\).
+Let \(B(\tau)\) bound the normalized remainder
+\(w_A^{-2}l_A^{-1}{\rm Rem}\) on the first set by the flow estimates, and evaluate (22) from the actual separate jet bounds on the second. The same material weak norm as (6) then obeys
+\[
+ \|{\rm Rem}_{\rm bulk}\|_{(H^1)^*}
+ \le
+ \left[
+ \int_{I_{\rm flow}}w_A^4 B(\tau)^2\,d\tau+
+ \int_{I_{\rm end}}w_A^4{\cal R}_{\rm end}(\tau)^2\,d\tau
+ \right]^{1/2}.                                         \tag{24}
+\]
+A finite closed-cell overcover may replace each integral by its cell length times the corresponding squared suprema. Equation (24) merely splits the same integral; it differentiates no indicator, changes no operator and introduces no artificial boundary row. It allows the real end-collar jets to have a different radius from the angularly analytic central jets.
+
+The [directed endpoint source](../notes/2026-12-08-e68bc6c3-R595-positive-end-nonlinear-majorant.mjs) implements (19)–(22) for six separate scalar bounds and three metric bounds. Its [short exact receipt](../notes/2026-12-08-e68bc6c3-R595-positive-end-nonlinear-receipt.json) records the strict uniform constants in (23). The original nonlinear polar response is still a separate boundary row: (22) and (24) do not assert a complete nonlinear inverse or an exact closed embedding.
