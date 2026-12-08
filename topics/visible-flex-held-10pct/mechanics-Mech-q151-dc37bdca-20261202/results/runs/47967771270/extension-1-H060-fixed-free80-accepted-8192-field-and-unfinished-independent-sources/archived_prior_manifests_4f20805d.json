@@ -1,0 +1,8 @@
+{
+  "source_commit": "619962f456af2b6c8578c627e0adecbdd9f5d03f",
+  "retained_current_manifest": "results/runs/47967771270/extension-1-H060-fixed-free80-accepted-8192-field-and-unfinished-independent-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2097,
+  "tracked_directory_before_bytes": 198924448,
+  "registry_sha256": "ab403a5c959b1135ce1a7de2e159294978e9795c360fdd1c9c62f5371b736b05"
+}
