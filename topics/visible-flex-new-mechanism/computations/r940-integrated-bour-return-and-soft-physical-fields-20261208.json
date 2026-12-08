@@ -1,5 +1,5 @@
 {
-  "entry": "constrained_shear.py",
+  "entry": "physical_pair_controller.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,44 +137,48 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "metric_sites.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
-      "8fa535c40be412b18cbedd9c258afeaa287caf01"
+    "log_gn.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_all_three_spatial_log_metric_components_of_the_moving_thick_torus_and_solve_the_joint_reduced_gauss_newton_system.py",
+      "11c1d9149e3133300c79560d23a65e0c7b484755"
     ],
-    "area_coords.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
-      "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
+    "fine_joint.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_every_world_material_and_common_torus_control_and_exchange_actual_trial_contact_and_period_rows.py",
+      "7df6de102ef34553308ba79e5d830f6c8d7571f0"
     ],
-    "area_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_two_remaining_material_strain_components_by_global_hamiltonian_shears_of_the_complete_equal_area_torus.py",
-      "8e3bc509622f341257adeded8df85208ecb9dadd"
+    "fine_space.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_every_world_material_and_common_torus_control_and_exchange_actual_trial_contact_and_period_rows.py",
+      "7df6de102ef34553308ba79e5d830f6c8d7571f0"
     ],
-    "constrained_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_constrain_both_true_signed_material_motions_while_reducing_the_shear_of_an_entire_equal_area_thick_torus.py",
-      "43f8cfbb84e20c2539f7dada34f6d84b0d22b626"
+    "spectral_restoration.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_actual_failed_focal_and_normal_ball_contacts_while_coupling_three_physical_spectral_clusters_to_the_complete_torus_metric.py",
+      "c6ce7eb8db7d76741ddbfda670a3fc52566a3670"
+    ],
+    "cluster_shape.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_measure_low_laplace_spectra_on_the_refined_bour_torus_and_move_actual_world_coordinates_against_three_spectral_clusters.py",
+      "0da1d1d6026d04b9b19eb2ab64441e5c3359ea20"
+    ],
+    "restored_cluster.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_actual_failed_focal_and_normal_ball_contacts_while_coupling_three_physical_spectral_clusters_to_the_complete_torus_metric.py",
+      "c6ce7eb8db7d76741ddbfda670a3fc52566a3670"
+    ],
+    "physical_pair_controller.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_descend_the_free_common_metric_lower_bound_from_all_pairs_of_physical_material_grams_as_well_as_the_actual_fixed_tensor_residual.py",
+      "ee0e0ad75c4f7aae8096ab979573678865786286"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Use a smooth rigorous upper quaternion correlation to preserve signed lower bounds at repeated minimizers, retain the original derivative tolerance",
+  "subject": "Descend both the target-independent all-pair spectral envelope and full current tensor error with physical restoration and scalar spectra",
   "additional_previous": [
     [
-      16165639229,
-      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
+      16168380909,
+      "4f6aa580d9da1aeecb5042428e90ed08fb49fef56e579b0a7271fc735e8d1c7b"
     ],
     [
-      16168794449,
-      "6d0c6548dd3d116b4401a4a4201b8182c522e4cbd26779ce64638c530e327d1c"
-    ],
-    [
-      16164789059,
-      "0d2b825fae321b80c044fc7f25bb804c9a9690753ae23c3f9bbfba1526d223cd"
-    ],
-    [
-      16168619742,
-      "1c51db88819adf8f9e00c6e9ff1291a3b134f3d11eb85df40a492f9ff45819a1"
+      16170407827,
+      "af2c2112c90ef1289042acf16232f088c5921ddd43c24f5c7e291c890fa854fe"
     ]
   ],
   "restore_members": [
