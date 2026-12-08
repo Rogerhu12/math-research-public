@@ -50,8 +50,8 @@ def independent_adjoint(rows,n,waist,v,p):
     return lam,energy
 
 
-def physical_stress(rows,stations,v,p,lam):
-    XX=[];MM=[];labels=[];hard=[]
+def physical_stress(rows,stations,v,p,lam,theta):
+    XX=[];MM=[];labels=[];hard=[];gauges=[]
     for row,reg in zip(rows,stations):
         ids,V,B,w,A,area=row
         kind,x,t,X,Ds=reg
@@ -68,10 +68,16 @@ def physical_stress(rows,stations,v,p,lam):
         riesz=2*tensor(np_,np_)-dot(np_,np_)[:,:,None,None]*projector
         green=tensor(nv,nq)+tensor(nq,nv)-dot(nv,nq)[:,:,None,None]*projector
         M=w[:,:,None,None]*(direct+area[:,:,None,None]*(riesz+green))
+        dh=cov(B,theta,ids);dh[:,:,0]+=1.
+        nh=physical(dh);aa=dot(nh,nh);bb=dot(nv,nv);ab=dot(nh,nv)
+        top=.5*(aa+bb+np.hypot(aa-bb,2*ab));jac=dh[:,:,0]*gv[:,:,1]-dh[:,:,1]*gv[:,:,0]
+        bot=(jac/area)**2/top
+        ur=v[ids]@V.T
+        gauges.append(np.column_stack((ur.ravel(),jac.ravel(),(f*f*bot).ravel(),(f*f*top).ravel())))
         XX.append(X);MM.append(M.reshape(-1,3,3))
         labels.append(np.column_stack((x,np.full(len(x),t),np.full(len(x),kind))))
         hard.append(np.full(len(X),kind in (0,5),dtype=bool))
-    return np.vstack(XX),np.vstack(MM),np.vstack(labels),np.concatenate(hard)
+    return np.vstack(XX),np.vstack(MM),np.vstack(labels),np.concatenate(hard),np.vstack(gauges)
 
 
 def physical_gate(X,L):
@@ -137,17 +143,17 @@ def main():
         with np.load(member(root,f'curved-material-Q2-green-flux-stream-and-closed-test-{j}.npz')) as f:
             if not np.array_equal(angles,f['angles']) or any(not np.array_equal(rr,f[key]) for key,rr in radial):
                 raise ArithmeticError('not the same quadratic material grid')
-            v,p=f['green'],f['test']
+            v,p,theta=f['green'],f['test'],f['theta']
         rows,n,waist,tail,summary=make_rows(atlas,angles,radial,3)
         if len(rows)!=len(stations) or len(v)!=n:raise ArithmeticError('quadrature world registry')
         lam,J=independent_adjoint(rows,n,waist,v,p)
-        X,M,labels,hard=physical_stress(rows,stations,v,p,lam)
+        X,M,labels,hard,gauge=physical_stress(rows,stations,v,p,lam,theta)
         identity=float(np.trace(M,axis1=1,axis2=2).sum())
         skew=float(np.max(abs(M-M.swapaxes(1,2))))
         if abs(identity-2*J)>3e-8*(1+J) or skew>1e-9:
             raise ArithmeticError(('ambient scaling or rigid rotation derivative',identity,2*J,skew))
         np.savez_compressed(out/f'actual-curved-material-sphere-world-stress-{j}.npz',
-            X=X,stress=M,material_x_t_chart=labels,hard=hard,J=J,green_metric_adjoint=lam)
+            X=X,stress=M,material_x_t_chart=labels,hard=hard,J=J,green_metric_adjoint=lam,\n            illustrative_fixed_registration_v_jac_lambda_min_max=gauge)
         print('TRUE_Q2_WORLD_STRESS',j,J,identity,skew,flush=True)
         tree=cKDTree(X);mask,dm=physical_gate(X,float(base['L']))
         rawhard=float(max(np.max(abs(mask[hard])),np.max(abs(dm[hard]))))
@@ -173,7 +179,7 @@ def main():
         record=dict(J=float(J),scope='curved physical coordinates, finite trial and quadrature',
                     physical_stress_samples=len(X),rigid_dilation_work=identity,rotation_error=skew,
                     true_hard_mask_and_derivatives_roundoff=rawhard,field=idx,field_axis=int(bank.components[idx]),
-                    predicted=float(works[idx]),two_new_world_prices=forward,epsilon=float(eps),
+                    predicted=float(works[idx]),sampled_registered_orientation_min=float(np.min(gauge[:,1])),\n                    fixed_quadratic_gauge_pointwise_shear_half_log_max=float(.5*np.max(np.log(gauge[:,3]/gauge[:,2]))),\n                    two_new_world_prices=forward,epsilon=float(eps),
                     derivative_fd=float(fd),derivative_error=float(rel),sampled_geometry=summary)
         np.savez_compressed(out/f'registered-curved-material-sphere-control-works-{j}.npz',
                             c=bank.centers,r=bank.radii,axis=bank.components,works=works,J=J)
