@@ -73,3 +73,42 @@ Rafael von Känel, *Integral points on moduli schemes of elliptic curves*, Trans
 ## 5. Scope
 
 For $U,R>1$ and $S$ in a finite set, (1) gives a uniform effective bound on the original first exceptional prime with all denominators allowed and all quadratic quotient fields allowed. Only first powers of the primes dividing $S$ have been inserted in the consequence about all distinct primes. R2099 instead uses one full positive radical at one endpoint, R2094–R2098 distinguish additional support such as the odd part of a denominator or the discriminant of the original sign field, and the original period bound requires a height for the non-CM curve to which it is applied. Here the two nontrivial positive inertial types force that non-CM hypothesis on the **same integral** curve for a simultaneous family of primes. The Hecke separation cost remains a function of $UR$. A sequence with unbounded $UR$, and the possible one-contact CM comparisons above, still require further input.
+
+## 6. A bound as the two supports grow
+
+Assume $U,R>1$. Write $D=N_0$, and set
+$$
+ B=\max\left(2,\left\lceil \frac{D}{6}\prod_{r\mid D}(1+1/r)\right\rceil\right).
+$$
+There is an effective absolute constant $c$ such that
+$$
+ \log\left(\prod_{\substack{p>37\ {\rm exceptional}\\ p\le B}}p\
+            \prod_{\substack{p>37\ {\rm exceptional}\\p>B}}p^{h_p}\right)
+       \ \le\ c B\log(2B)+\log(S B_L).                            \tag{4}
+$$
+In the second product one may omit any $p\mid S$ if one uses only the quadratic-good argument; in fact every $p\mid S$ is $\le B$. Indeed its square divides $D$ by (2), and $p>37$. Thus (4) uses only §8 of the cited level-lowering note. In particular, for all $\epsilon>0$,
+$$
+              \log\prod_{p>37\ {\rm exceptional}}p
+                    \ll_\epsilon (UR)^{2+\epsilon}.                 \tag{5}
+$$
+This estimate applies when the supports grow with the input. For example, given $\delta>0$, all sufficiently large exceptional $p$ on this two-contact branch satisfy $UR>(\log p)^{1/2-\delta}$. No hypothesis is made on $\operatorname{den}(J)$. Here and below all assertions for products follow by applying the same bound to an arbitrary finite set.
+
+For integral $J$, §4 already bounds the whole product by $B_L$. Suppose $J$ is nonintegral; use exactly the twist $E_0$ of §1. At a potentially good prime, determinant one on finite inertia implies the invariant space is either two-dimensional or zero: if there were a fixed line, semisimplicity in characteristic zero and determinant one would make the finite action trivial. Thus every positive conductor exponent in $D$ is at least two, including at $2,3$. In particular $D$ is squarefull. Take only the remaining primes $p>B$ in what follows. They divide neither $S$ nor $D$ and have quadratic-good normalization. The integral deformation point at each $p$ is still evaluated at depth $a_p$ of §2 with $\Sigma=\varnothing$. On every characteristic-zero factor after untwisting, minimality fixes the conductor at every prime away from $p$, by faithful reduction on the finite inertia and equality of all the invariant dimensions of ramification groups. The factor is good at $p$. Hence the exact conductor of **each** such factor is $D$.
+
+Let $\mathcal F$ contain the normalized weight-two trivial-character newforms at **exact** level $D$, with all coefficient embeddings. Write $b=\#\mathcal F$. The valence formula gives injectivity on the first $B$ coefficients and hence $b\le B$: the distinct normalized newforms are linearly independent. For a nonzero weight-two difference the bound follows, for instance, by taking the norm of the form to level one, of weight $2[\mathrm{SL}_2(\mathbf Z):\Gamma_0(D)]$. Every $r\mid D$ has $r^2\mid D$, so the weight-two primitive Euler factor at $r$ is one. This is the usual newform relation at a square divisor of the level with trivial nebentypus; equivalently a generic local representation with trivial central character and conductor exponent at least two has a constant Euler factor (ramified principal-series characters come in inverse pairs, ramified Steinberg twists and supercuspidals also have constant factor). For the good primes the Hecke recurrence determines all prime-power coefficients from $a_r$. Multiplicativity now shows that the finite vectors $(a_r(f):r\le B,\ r\nmid D)$ separate all $f\in\mathcal F$. If $\mathcal F$ is empty there are no such modular points.
+
+There exist integers $0\le c_r\le b^2$ such that the $\xi_f=\sum_{r\le B,\ r\nmid D}c_r a_r(f)$ are pairwise distinct. Each pair excludes a hyperplane, which occupies at most $1/(b^2+1)$ of this coefficient grid by varying any coordinate with nonzero coefficient. Put $F(Z)=\prod_{f\in\mathcal F}(Z-\xi_f)\in\mathbf Z[Z]$. At the original elliptic curve set
+$$
+ x=\sum_{r\le B,\ r\nmid D}c_r t_r,\qquad
+ t_r=\begin{cases}
+ a_r(E_0),&E_0\text{ good at }r,\\
+ \pm(r+1),&E_0\text{ multiplicative at }r
+ \end{cases}
+$$
+with the actual split or nonsplit sign. Each summation here is over rational primes. The integer $x$ is independent of $p$ because every summation prime is strictly smaller than every $p$ in this comparison. The Hasse and Ramanujan bounds give $|x|,|\xi_f|\le 2(B+1)^4$, also for all conjugates. These estimates can instead use the elementary Petersson operator norm $|a_r(f)|\le r+1$.
+
+At each $p$, the integral characteristic-zero identity $F(X)=0$ in the deformation Hecke order, for $X=\sum c_rT_r$, gives $p^{a_p}\mid F(x)$. This is the *one observed value* of $x$, so when $F(x)\ne0$ the entire $\prod_{p>B}p^{a_p}$ divides an integer of size at most $(4(B+1)^4)^b$. If $F(x)=0$, the separated root indexes one rational newform $f_0$ independent of $p$. Set $D_x=|F'(x)|\ne0$, of size at most $(4(B+1)^4)^{b-1}$. Outside the loss $D_x$, the same one rational elliptic curve $A$ as in §2 realizes every finite module simultaneously. Explicitly, $F(Z)/(Z-x)$ vanishes on every other form and takes the value $F'(x)$ on $f_0$. If the factor is absent from a particular localized order, $p^{a_p}\mid F'(x)$ there. If $a_p>v_p F'(x)$, it is present, and multiplication by this polynomial annihilates the difference of universal traces and $A$'s traces throughout that order. Evaluation at the finite point, followed by the integral trace-pairing lemma of §8, gives
+$$
+ E_0[p^{a_p-v_pD_x}]\simeq A[p^{a_p-v_pD_x}].
+$$
+If some prime survives, $A$ has integral $j$ and its two actual contacts exclude CM by §§2–3. Apply §4 at the minimum of the surviving and original Cartan depths. This bounds the remaining product of original powers by $B_L$. If none survives the original powers already divide $D_x$. In either branch the logarithmic cost is at most $B\log(4(B+1)^4)+\log B_L$. The first powers of the smaller primes cost $O(B)$ by the elementary Chebyshev bound. Since $D\mid L$ and $\prod_{r\mid D}(1+1/r)\ll_\epsilon S^\epsilon$, this proves (4) and (5).
