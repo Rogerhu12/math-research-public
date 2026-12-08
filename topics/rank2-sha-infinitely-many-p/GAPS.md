@@ -4,7 +4,13 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 当前缺口（R1394–R1396）
+## 两条固定截面的原平方根矩与固定扭点（R1397、R1395 补篇）
+
+R1397 把 $b_n$ 的两行改写为固定椭圆曲线 $y^2=x^3+1$ 上两个代数 theta 截面的同次导数。两个局部向量保留不同的原始二进字符。固定多项式算子给出每一权的两条数列；Cartier 公式同时给出分裂与惰性处的首层递推。惰性处第 $k(p+1)$ 项的首位为 $k!(c_p d)^k u_{i,0}$（$k<p$）。秩二行的 $u_{1,0}=0$，故无穷素数问题落在其后整除深度；高度上界 $h(b_n)\le\frac12\log(n!)+O(n)$ 仍容许目前所有必要同余成立。 [R1397](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
+
+R1395 同号补篇还证明 $\deg(F\bmod p^r)\le\lfloor p^{r-1}/6\rfloor$。在指定的正密度分裂子族，首位由固定三次覆盖上一个固定扭点处的 $[z^{p^2-2}]$ 系数给出；式 (11)–(13) 消去运动的 Miller 函数，保留完整旧权和随 $p$ 变化的 Artin–Schreier 项。该系数在无穷多个素数处的非零性仍开。 [R1395 补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+
+## 已证必要同余（R1394–R1396）
 
 固定秩二曲线 $D:y^2=x^3-648$ 现在有同一条与素数无关的有理序列 $b_n$。令 $M=\mathbf Q(\sqrt{-2})$、$V_n=(1+\sqrt{-2}\,b_n)/(1-\sqrt{-2}\,b_n)$ 和 $d=p-(\frac{-3}{p})$。对充分大好素数 $p$，若整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 无限，则每个定义了参考周期的 $n=2dk$、$k\ge1$ 都满足 $V_n\equiv1\bmod p^{2(1+v_p k)}$，并且在 $M$ 的每个 $p$ 上素位成立。所缺的是证明无穷多个不同 $p$ 各有某个 $k$ 使同余失败。
 
