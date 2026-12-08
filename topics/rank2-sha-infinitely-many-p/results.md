@@ -10,7 +10,7 @@
 
 - **R1394（判别式十五 Shimura 曲线上的有理平方根及普通、超奇异原位点的共同全局序列）**。同一真实旧向量的局部积分、三处整特征线与复共轭给出固定有理数 b_n 及 Q(√−2) 中范数一的 V_n。完整周期、Euler 因子和惰性 signed 比较把两类充分大素数的坏情形同时压到 V_{2(p−ε)k}≡1 mod p^{2(1+v_p(k))}；尚未证明该同余在无限多个研究素数失败。[完整证明](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)。
 
-- **R1395（原分裂环面导数的固定 Hodge 类与全深度整恢复）**。原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。同号补篇在固定曲线的单点补集上用 $O_N(p^r)$ 个有理输入恢复精度 $p^r$ 的结果；有限极点组的二类积分系数在极限中均为零，原导数仍由余下的代数数极限决定。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+- **R1395（原分裂环面导数的固定 Hodge 类与全深度整恢复）**。原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。同号补篇在固定曲线的单点补集上用 $O_N(p^r)$ 个有理输入恢复精度 $p^r$ 的结果；有限极点组的二类积分系数在极限中均为零，原导数仍由余下的代数数极限决定。随后式 (5)–(13) 将模 $p^r$ 的次数界降至 $\lfloor p^{r-1}/6\rfloor$，并在一正密度子族把首位写成固定三次覆盖上固定扭点的一个系数，含完整旧权。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
 
 - **R1393（原分裂导数首位及全值的三个有限四元数范数壳）**。用两个支持不交的有理 Hecke 选择子、真实权 p+1 整提升和双 Cartier 残数消去，原导数首位由三个有限范数壳精确给出且无无限投影。相同三壳序列给出全导数，误差估值至少 k−C_p；仍未证明这些原位置上的量在无穷多个素数处非零。[完整证明](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
 
