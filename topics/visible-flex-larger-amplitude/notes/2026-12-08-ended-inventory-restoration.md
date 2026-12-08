@@ -115,3 +115,18 @@ Root independently restored both new candidates to all155825 preceding bytes, ch
 Reader commit aef47253f210c8c337a6a89610c6e1a713b28a34 preceded index commit3c2cbf17c1415020ca19f859d76a8933d40f1cb4. The codec is byte-identical; only exact whole-document locks were appended. An unused RET50 lock accepts no changed RET50 representation. Net functional saving is34538B, excluding the deferred RET50 candidate and documentation. Every scientific input/unknown field and prior recovery layer is preserved.
 
 Actual partial clone/pull--rebase in run48143789884/job147752173320 returned0 at2026-12-08T19:35:51Z, head0714fe7e8d9ba0f2e6f4f2cba7d7447f08d71aba. Full small log read; root/topic/definition remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Another V8 reset at19:31 lost live stores; completed returns were retained by their immutable source identities and receipts, with no inferred missing return.
+
+### Twenty-schema gate and keyed RET69 identities
+
+Pure sourcecb8ee1e79955d71b2e5cec048f500a414691c1be,14195B,SHA256407b5ade64f132e52b34e815870dc98e717ee8be201514c68165dbfb3bb4d37c, selects only RET69 direct_inputs_by_output and imported_math_sources_by_output. Their65+21 rows contain source/input paths, byte counts, hashes and complete recovery locators. Every other field stays identical. Root independently restored all82237 original bytes and rejected four malformed keyed maps; native run48149424905/job147772746017 completed naturally at2026-12-08T20:06:07Z with all20 schemas/31 rejection guards and every original19/17/14/5/6 budget, archive and Python mode.
+
+The actual ordinary layered reader also reconstructed the complete86886B earlier document byte-identically in old and new modes: Gitaf7e461066ad938d4ba168e6ea9bd8f0cc0da20a,SHA256e1132a4786d12d97719688a54350bcb379bddb5b15d67476c9e6c01cd3dbc276. The new complete10855-source audit at55f6be73557040ed7bc8e4ef8788d26823ce569b found no matches for all5 declared filename/hash/schema/field terms. All three original audits ran unchanged, returning10712/10756/10845 sources and5/0/352 matching lines. Their source-list metadata matched every Git path/OID/size; the four-snapshot union loaded10847 small code objects143725381B over43168 paths. The full prior receipt107821B was processed only natively; the complete outer16270B log was read.
+
+| Published path | Before/after bytes | New Git blob |
+|---|---:|---|
+| computations/legacy-exact-reports-retention-69-source-input-registry.json | 82237/57821 | f4dc1c5387874431cb19d5e7e13a4501875ff34f |
+| scripts/restore_inline_review_identity_columns.mjs | 9721/10786 | 6dc3951f9bc94a14b0e689f7e806185f8f2e3d44 |
+
+Readerd43ebe18 preceded registry75d38fd0. Both current preimages were rechecked before writing; both new content identities match the complete native outputs. Net functional saving23351B before this record. RET50 remains unchanged. The new decoder branch preserves keyed row order, checks exact group lengths, and retains the full preceding-document hash guard. No scientific budget, parameter or output is redefined.
+
+Actual partial clone/pull--rebase in the same run/read job147772193557 returned0 at2026-12-08T20:04:52Z, head090d18b174f7e1bbb0016ec0099384b5199698d6. Full log read; all three README blobs remain unchanged as recorded in HANDOFF.
