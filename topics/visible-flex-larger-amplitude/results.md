@@ -99,3 +99,5 @@
 - [R1437 — Continuous D=1.58 and exact cylindrical marks for three complete C² maps](results/R1437-a-closed-material-map-with-certified-diameter-and-cylindrical-marks.md); immersion, reach, full common g and image change remain open. [Earlier complete weak-waist budgets](notes/2026-12-08-weak-waist-complete-original-returns.md).
 
 - [R1438 — Whole-sphere squared-radius chord, actual signed disk inputs, and an all-center five-point gate](results/R1438-whole-sphere-radius-chord-and-signed-disks.md). Root120bit determinant and full32×64×9 disk checks reproduced; no whole common-g sphere is asserted.
+
+- [R1440 — Actual Euclidean negative-K supercritical chord sector](results/R1440-euclidean-supercritical-negative-curvature-sector.md); three explicit common-g inputs, rigorous support/curvature bounds, and all original finite checks. The whole sphere is still open.

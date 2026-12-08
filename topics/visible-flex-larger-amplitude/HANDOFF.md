@@ -14,19 +14,21 @@ Actual pull at least hourly and before publication clusters; immediately read ch
 
 No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Ended identity retirements preserve all science, inputs, budgets, readers and whole historical bytes. Never count already-retired outputs twice or touch unknown/nonterminal parents. Complete retirement records and eleven-schema native restoration receipts remain in the two administrative notes and predecessor. Native48091915744 restored five whole inventories411500B/1184rows and reran every original six-reader mode; all13 rejection guards passed.
 
-[Full predecessorbfac66f4](https://github.com/Rogerhu12/math-research-public/blob/bfac66f44e5d2594ef64d20353bce344d7e975fc/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
+[Full predecessor050c61a4](https://github.com/Rogerhu12/math-research-public/blob/050c61a45ad305b8ac1d5c187335242ea154b0cb/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
 
 ## Proven interfaces and their scope
 
-R1417 still owes continuous integrals; ε=.002 remains uncertified. Tube criteria: R1182§1/R723.
+R1417 still owes continuous integrals; ε=.002 is uncertified. Tube criteria: R1182§1/R723.
+
+R1440 gives an actual Euclidean all-time common-g negative-K sector with |du|²>c and c=1/9 matching R1438. Its scaled word has rigorous h>1.20,C<1.20; root reproduced both original32×64×9 words plus a third explicit C<2.5,h>.24 word. It pays a real local receiver, not the full closed connection. Angular speed varies with time, so no common closed longitude is claimed.
 
 ## D2: whole physical closures on separate fixed metrics
 
-The full predecessor retains every old macro_three/coherent/pulse/local/long/last-positive/slow failure, complete budgets and cold-source responsibilities. Their whole-Gram failures cannot be paid by favorable sampled axes. OSC's fixedN7200 single-quintic R and GLO's analytic θ/r ODE are different finite metrics, not refinement levels. Ten R1418 cold sources and complete actual-world checks are main; the unknown slow cap still has actualXYZ seam.15657926 andq gap.31256391.
+All older D2 finite words, distinct metrics, failures and cold-source obligations remain in the predecessor. Never substitute OSC's fixedN7200 metric for GLO's analytic θ/r metric. Ten R1418 cold sources are main; the unknown slow cap still has XYZ seam.15657926/q gap.31256391.
 
 R1421's exact common-g cap and R1422's signed collar are actual open inputs. R1423 proves full-E(3) Cδ₅>2.004 at a=1.7,y=13/30; R1424 excludes that radialD2/waist mirror closure and the entire elliptic family's specified-five-mark payment. Eight-mark and nonmirror routes remain open. Full S4/free-south finite budgets fail. OSC's new8mark fullq trials also fail; two genuine hard pieces and their full normal-chord constraints now guide a changed bridge.
 
-R1426–1433 retain their exact proof scopes: thick geometric closures still have free exterior g; R1427's full scalar/vector/trace constraints remain mandatory; scalar-only/ordered-disk receivers do not pay the whole budget. R1431/1433 supply genuine common-g mixed/four-exit disks, while R1433 excludes globally closed horizontal pencils. Their full quantitative statements and original complete root budgets remain in the indexed proofs and immutable predecessors.
+R1426–1433's indexed proofs preserve the exact thick free-g closures, full scalar/vector/trace moment constraints, mixed/four-exit common-g pieces and their exclusions. Original complete budgets remain in the predecessor; none supplies the missing exterior common g.
 
 R1434 gives genuine signed collars at all four exits and strict free-g geometric closures. All4+14+1+5 root budgets are complete, including four NaNs. Quantitative width25 and the outer common g remain open.
 R1435's complete common-g cylinder and rigid ears leave one moving disk. Strict thick receivers still have free outer g; root512/1024 budgets and the C¹-in-z stress obstruction are complete. Continuous paths remain open. New108-control/two-bubble failures owe cold sources.
@@ -47,7 +49,7 @@ The old8-step denseCD>10. The original7ray/10guard and all6 cold stages complete
 
 R1425's exact closed same-g pair (D≤3.8,reach≥.38,mark>.78909) has congruent images. R1428 excludes exact strong-C² paths between it by positive-K shape signs (root112bit6×140 complete), without excluding C0/ppm paths.
 
-All earlier polarized-pair and37-source twofold budgets, exact failures and full cold closures remain in the dated complete-return notes; root checked43 modules/152 require edges. Both finite mothers and all paths fail required whole metrics/geometry. Sampled-space temporal Bernstein checks do not pay continuous space or tube. Historical mother_refine120-step/230-evaluation and rotated_midpoint4×8 generators remain missing, with their actual historical returns retained.
+All earlier polarized-pair/37-source twofold budgets and exact failures remain in the complete-return notes; root checked43 modules/152 edges. Both words fail whole metrics/geometry. The original mother_refine120/230 and rotated_midpoint4×8 generators remain missing; their historical returns are retained.
 
 SP's later20+15 sources/complete failures await main (d33380e1/9a23c0ba, receipts36a158a5). GLO's26-file pure treea774ba17 preserves all nonradial sleeve/positive-cap budgets; the full cap is unpaid. R1438 proves the exact whole-sphere scalar-radius chord equation, all signed curvature moments, and actual positive/negative moving disks with the same c=1/9. Their connection must supply negative K with |du|²>c. Root independently reproduced the standalone120bit five-point all-center exclusion for the two oldk2 north-cap pairs, and32×64×9 disk budget. The restriction concerns this chord only; a complete signed closed physical connection is still open. These new words never pay older prefixes.
 
