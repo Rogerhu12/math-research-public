@@ -34,7 +34,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## C exact　厚环面的整形与共同度量
 
-[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)严证全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册共g误>.16799987。[自由张量三真步](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)48024735355 的97时及三维细化对数峰 .194640→.185811，平衡相对误 .183645；65时几何余+.001055、标幅3.99981，新物全时管未证。[固定度量的整物与材料更新](results/R940-a-finite-ambient-update-contracts-every-time-gram-to-one-frozen-torus-metric-at-selected-moving-material-points.md)和[全部时段筛选](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)从同一实际3步场继续。固定g精化仍开。
+[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)严证全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册误>.16799987。[自由张量三真步](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)的97时细化对数峰 .185811，平衡误 .183645。[3192时窗](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)仅10个过采样几何宏门；新取 [0,47/80]，标幅2.87947、采样余径.001359，内部0与22/80仍迫共g相对误≥.149945。新时窗全时管、同g精化待证。
 
 ## D cap　Bour 闭环的全局共同度量
 
