@@ -1,0 +1,32 @@
+{
+  "object": "New freely chosen initial annulus between a thin complete translation-saddle disk and a small separate spherical disk",
+  "source_blobs": {
+    "disks.py": "4d8d2d63c8da52e4434a095c0eaef3d23afcdfed",
+    "fit.py": "8e333ed5ddfffcbc7fd9064470ddee472168c68d",
+    "common.py": "9c746f847f9609ce0f6557aaa91a7c459cb7cfd7",
+    "tensor.py": "9e91009af970367a7765d3eb4c374f6eef01d11a",
+    "capsule.py": "a679f066320af8b4a4ce50a5f086a75be5790fdb"
+  },
+  "work_grid": [
+    31,
+    40
+  ],
+  "independent_grid": [
+    81,
+    96
+  ],
+  "fitted_times": 6,
+  "validation_times": 11,
+  "aperture": 0.085,
+  "ellipse": [
+    -0.375,
+    0.975,
+    0.045
+  ],
+  "physical_controls": "all Cartesian coefficients on the annulus, including its initial phase",
+  "cases": [
+    0.8,
+    1.12
+  ],
+  "old_star_body_used": false
+}
