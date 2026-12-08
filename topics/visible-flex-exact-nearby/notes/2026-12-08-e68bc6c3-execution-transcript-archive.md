@@ -164,3 +164,8 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 
 原2026-11-16 17:14:31–17:22:19的活动workflow范围JSON仅是当时只读运行元数据（原资格明确no_scientific_math_execution）。当前完整全文/blob与固定原提交逐字核对后，以2814 B恢复收据替51481 B旧快照，净省48667 B；科学输入/源/数据/结论、所有当前workflow与规矩均不动。原全部23个active-run、12个literal-chain、15个operational-source、11个workflow-evidence及其他集合仍逐字在普通历史，当前保所有原资格、计数和pull-scope。它不能作后续运行的新授权或活动清单。
 原blob cd0c10d7d1388619e6c1061445ed3b79861bc354，SHA256 44dddfa2afd28832daa8bfd920361dfb18f358227fd84cd2aae68fcfe04e867a；收据commit 575d0e080d1aa6a9bd88c19e4118c9cf68dc6b02。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-16-R133-W2C-other-active-workflow-scope-audit.json，消费者须先恢复完整原JSON。
+
+## 17:13 UTC：旧清理操作的逐文件索引
+
+仅旧cleanup执行枚举46114 B换3217 B精确历史恢复收据，净省42897 B；没有再次删除任何数值载荷，也没有改科学输入、源、结论、当前workflow或规矩。原248行的bytes合计9626513，与原removedBytes逐数一致；完整header/groups/protectedCurrentInputs/原恢复基点70f3916ea62032311a10dd749e648ea707041bc7均在当前收据。原完整JSON与当前全文/blob逐字核对后固定到普通历史。
+原blob 8e29bb944d32c8e76e9d9763fa905306cccec237、SHA256 d8ffa2ae278edec5a489560a9957d62443ac1c6e98e4ad4de63c75130002e1b0，收据commit 389d908d95a6f3a318bd8d7474e1ae0f74d0eaf3。第一步git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-archived-payload-deletions.json恢复完整索引，第二步按该索引baseCommit:path恢复任一原载荷并核blob/bytes，不重做成功计算。当前schema刻意不同，不冒充原files数组。
