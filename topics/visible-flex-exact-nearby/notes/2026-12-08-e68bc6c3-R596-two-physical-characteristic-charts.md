@@ -1,0 +1,28 @@
+# Uniform physical characteristics on every intermediate latitude
+
+Let \(g_\sigma(\tau,X)=3\theta_N\) be the material foot from \(X=3\theta\) at fixed \(\tau\) to the north turn, for either sign of the intrinsic acoustic velocity. This real lift has period \(2\pi\) and terminal value \(X\). On the whole negative band of the [Cauchy-matched R596 field](2026-12-08-e68bc6c3-R596-centered-meridian-posterior.md), the two explicitly stored splines below satisfy
+\[
+                  |g_\sigma-\widehat g_\sigma|<1.97\,10^{-6}.
+\]
+Use constant endpoint continuation on the tiny difference between the baseline and actual clock intervals. A unit character of order \(j\) consequently has pointwise value error at most \(\min(2,1.97\,10^{-6}|j|)\), below .000700 at 355 and .04035 at 20480. Flux and derivative errors require separate bounds.
+
+**Actual field variation.** The baseline is the R497 bank \(v_b,w_b\). Interpolate in \(v=v_b+h,\log w=\log w_b+\gamma\), where \(h=z+\xi d_1 a_3,\gamma=\eta g+\xi d_1\) on this band. The exterior collar additions vanish here and no constant shift \(c_*\) is involved. The [R592 coefficient tubes](../results/R592-analytic-characteristic-coordinates-at-the-forty-seven-mode-rotation-root.md) contain the segment. The signed estimates are \(\|z\|_{H^1}<2.230184\,10^{-11},|\eta|<1.030581\,10^{-12},|\xi|<1.846306\,10^{-7}\).
+
+Use the [physical first-variation identity](2026-12-07-e68bc6c3-R549-projected-rotation-drift.md) with variable upper endpoint and fixed intermediate initial time. With \(n=\sqrt{-k},Q=-wC/\sqrt W\), the scalar boundary term before normalizing by 3 is \(-[G_\theta h_\theta/(w^2C)]_\tau^N\), where \(G\) is the physical terminal ordinate, with derivative one at the terminal circle. The suffix flux estimate gives \(|G_\theta/Q|\le1.0062/.739814705\). The moving terminal contributes at most \(3\cdot2.068\cdot3|\eta|\) in normalized units. At either evaluation use \(W>.627,1/w<1.112,|z_\theta|/w<2.16\,10^{-9}, |a_3'|<.789, |d_1|<.00342^2\). The individual normalized scalar boundary price is below
+\[
+ 3\,{1.0062(2.16\,10^{-9}+1.112(.00342)^2(.789)|\xi|)\over .739814705\sqrt{.627}}<1.1141\,10^{-8}.
+\]
+The positive scalar contribution from the restricted R592 integral is at most \(79\|z\|\). Use \(100|\eta|\) for all radial amplitude terms: the regular positive terms are covered by the geometric coefficient 51.239937 and the separate full absolute singular integral \(\int|g''|/(2n)<45.458\) from the moving-root estimate suffices before the suffix factor. On the support of the added control the change in the singular weight is less than a factor \(1.001\). For the compact pulse keep its regular positive costs, bounded by .00724 per unit, and count the **absolute** singular integral. Its support in \(N_b-\tau\) is inside \([1/1024,31/2048]\), \(|d_1''|\le1\); the original shell lower bound .0021 gives \(n^2>.00209\) throughout the interpolation. Hence the normalized volume costs at most
+\[
+ {3\over .739814705}\left(79\|z\|+100|\eta|+
+ \left[.00724+{1.0062(31/2048-1/1024)\over2\sqrt{.00209}}\right]|\xi|\right)<1.297\,10^{-7}.
+\]
+This includes initial times *inside* the pulse. The combined displacement on shared clocks is below \(1.53\,10^{-7}\). Each root gap is below \(4\,10^{-12}\) and both normalized speeds are below 16 there, giving \(1.54\,10^{-7}\) with endpoint continuation. [Compact control and supports](../results/R540-two-moderate-physical-shells-lock-the-rotation-and-signed-phase-of-the-full-traces.md).
+
+**Signed trial and residual.** Each \(\widehat g=X+U\) has degree 256 in \(X\) and is cubic Hermite in time on each of 8767 panels, with square-root grading near the turns. The second leg follows by reflection. The binary64 node values and slopes define exact trial polynomials. The [stored design](r508_physical_material_integral/matched_physical_null_charts.py) uses the signed material cubic bank. The NPZ SHA256 is d3cd50b4da1bb4b886fbec59c02adcc21055b4b4b2ddcee01c73602ec1407186. [Artifact 16151150791, ZIP SHA256 e87f40acd03086ac7304771e96e2dd981e6e7f99f16805dfb2544e9d9f264924](https://github.com/Rogerhu12/math-research-public/actions/runs/48022573471).
+
+Use \(D=C/W^{3/2},L=-M/W^{3/2},H=-W^{-1/2}\). On each child bound \(n/w\) by a quadratic in the mapped time times a linear secant for the inverse radius. Compare the square of the quadratic against the entire enclosed curvature polynomial. The polynomial part of \(D U_\tau+3(L+\sigma(n/w)H^2)(1+U_X)\) has angular degree at most \(2(708)+256=1672\) and time degree at most 12. On 8192 angular nodes and 33 Chebyshev extrema Bernstein's second derivative bound controls both extensions to the continuum: at an interior maximum the first derivative vanishes, and the time endpoints are included. The [residual code](r508_physical_material_integral/matched_null_chart_defects.py) adds transform arithmetic, material time and full angular coefficient errors, and divides by a lower bound on \(|D|\). Along each exact baseline ray the residual integrates to the error in its terminal coordinate. The trial values agree at every common panel boundary and the terminal value is exact. The eight disjoint spans give respective error integrals bounded by
+\[
+ (2.722059,4.577605,4.801360,2.347279,1.713178,.864968,.540181,.436086)\,10^{-7}.
+\]
+Using the unrounded records the sum for each leg is below \(1.800271\,10^{-6}\), including \(3.058831\,10^{-8}\) from the trial polynomial itself. Add the actual-field variation above. [All eight complete ledgers, run 48023428157](https://github.com/Rogerhu12/math-research-public/actions/runs/48023428157). The north conjugacy and both physical cap operators remain separate from these interior real-coordinate estimates.
