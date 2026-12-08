@@ -35,6 +35,12 @@ Indeed \(\max_{1/K\le l\le K}(1-l)^2/l=\delta\). Since \(b_0(u-u_0,v)=(a_0-a)(u,
 \]
 For the one-part-per-million metric window, \(\delta=2/\sqrt{1-10^{-12}}-2\), approximately \(10^{-12}\). A lower bound violating this inequality excludes the **specified registered initial metric and both marked hard ends** from that distortion window. General closed immersions and other comparison data are outside this assertion. Zero traces alone do not force the full area density in the free annulus to be rotational.
 
+### When the end registrations follow from the geometry
+
+If the comparison metric agrees *as a metric* with the actual two hard ends, the circle registration in the preceding implication follows intrinsically. Let \(X\) generate a nontrivial intrinsic circle group. On the punctured exact Enneper disk the Gauss curvature is a strictly monotone function of radius. Since \(X(K)=0\), write \(X=c(r,\theta)\partial_\theta\). The angular and mixed Killing equations imply \(c_\theta=c_r=0\). Consequently each of the true trace circles is a full orbit, and the true pole is fixed. If \(c=0\), an isometry fixing an open set is the identity on the connected surface, contrary to a nontrivial action.
+
+A periodic flat arclength-height cylinder has Killing field \(a\partial_s+b\partial_y\) with constants \(a,b\); the rotational term of a Euclidean Killing field cannot be periodic in \(s\). The waist separates the sphere. The divergence of a Killing field is zero, so its flux through that waist as the edge of the upper half is \(\pm bP=0\). Hence \(b=0\) and every true waist latitude is an orbit. This also proves invariance of the hemisphere under the connected action. Independent constant phases or reversals at the two ends preserve both boundary energy forms. When even the two hard-end metrics may vary only within a finite distortion window, the differential curvature and Killing argument does not automatically identify their registrations.
+
 ### A continuum-error certificate using two global fields
 
 Let \(w\) be any admissible trial potential and let a divergence-free flux density \(j\) in the annulus and two trial traces \(s_p,s_q\) satisfy, for all \(v\),
