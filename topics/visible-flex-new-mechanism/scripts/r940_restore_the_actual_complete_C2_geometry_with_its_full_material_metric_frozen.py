@@ -602,7 +602,7 @@ def whole_same_base_check(model,full,focal,ball_center,geometry,log_cache,direct
         maximum_proposed_material_image_radius=float(chart_radius.max()),
         cone_metric_log_epigraph=float(metric_epigraph),
         metric_log_radius_increment=float(du),
-        geometry_relaxation_zero=True,
+        geometry_relaxation_zero=bool(cfg.get("_restoration_allowance",0.)==0.),
         violations_above_exchange_tolerance=int(np.sum(score>cfg["full_linear_exchange_tolerance"])))
     return dW,score,report
 

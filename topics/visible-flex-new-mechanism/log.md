@@ -155,3 +155,5 @@
 - 2026-12-08 13:42 UTC，B，35个单正流场系数第一次由真径密度谱根预测；同一新物上独立重解两完整场，.12523009/.12518489，890287足两焦正。48072071508/J147497239007/A16172117928。[正文](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md)
 
 - 2026-12-08 13:46 UTC，D，新等面积闭环单材图的显式张量在全时空满足 0.52g≺G≺1.48g。13908真剩余地址展开42900次，遗留0。48073466749/J147502160476/A16172517856。[证明](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)
+
+2026-12-08 13:52:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新完整C²标量正流源保实际父生成函数，1156真高度列与真正材料图/径密同解；真群有限变化入所有焦/球门，坏输入先独立恢复后自动转共同步。另修恢复交换报告零松弛常量，原运行不重。下一仅接Q64真实细分末件，保持腰参固定子族的适用范围。
