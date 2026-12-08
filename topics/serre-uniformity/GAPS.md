@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-residual-cm-containment-forces-a-37-smooth-pole-neighbor**（已证明）：[完整证明](results/R2119-residual-cm-containment-forces-a-37-smooth-pole-neighbor.md)。任真pole q、所有Mordell B_c，F₁⊂原全T必使q−χ_M(q)为37-smooth。保留同一个在q真歧、在r野平的anti r号；q Tate comm生成pure r的整K_m，其非零toral functional与已证双倍层Lubin–Tate野惯性toral满像直接矛盾，连首r层也排。故有任何实际K_p=M时所有真pole/全部c的H¹与primitive joint Kummer在T^ab全满；actual C剩余q≤x仅O(log^11 x)，原高r exact-depth/squarefree中间门不另计。
+
 **R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups**（已证明）：[完整证明](results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md)。在原完整Selmer证明新增可直接标定d₀的Mordell norm消费者：若B=n³+ε3ds²、(n,6ds)=1、3|s且(n/3)(n/d)=−，则实际unram d₀必为根n那槽且(m/3)=−ε(n/3)。同一真实B的两表示若根或符号冲突即排比较；证明直接算χ(t−n)每place，不凭抽象Cl/2存在α，不声称所有B都有这种表示。
 
 **R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer**（已证明）：[完整证明](results/R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer.md)。实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。

@@ -245,3 +245,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 在原完整Selmer证明新增可直接标定d₀的Mordell norm消费者：若B=n³+ε3ds²、(n,6ds)=1、3|s且(n/3)(n/d)=−，则实际unram d₀必为根n那槽且(m/3)=−ε(n/3)。同一真实B的两表示若根或符号冲突即排比较；证明直接算χ(t−n)每place，不凭抽象Cl/2存在α，不声称所有B都有这种表示。
 核验：451d2643a6cb311b50da9178b1e20b3e4a00b982完整16570的前13451与原源exact一致；新增3119经root/height逐处审：t−n在3/d/其余prime的奇偶、e1/e2相反符号及固定d₀,m mod3结论全核。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-residual-cm-containment-forces-a-37-smooth-pole-neighbor.md完整证明及五表同步。
+任真pole q、所有Mordell B_c，F₁⊂原全T必使q−χ_M(q)为37-smooth。保留同一个在q真歧、在r野平的anti r号；q Tate comm生成pure r的整K_m，其非零toral functional与已证双倍层Lubin–Tate野惯性toral满像直接矛盾，连首r层也排。故有任何实际K_p=M时所有真pole/全部c的H¹与primitive joint Kummer在T^ab全满；actual C剩余q≤x仅O(log^11 x)，原高r exact-depth/squarefree中间门不另计。
+核验：10448源0fdd9daaaffe1886cce96bbe710ed982d862adca root/global全文核；root又全文读7d4fe15b双倍层16508及primary Raynaud3.3.3/3.3.6、Hattori2.1，finite-flat子商与e12<r−1条件均对；同一θ的q-tame/r-wild冲突含m1。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
