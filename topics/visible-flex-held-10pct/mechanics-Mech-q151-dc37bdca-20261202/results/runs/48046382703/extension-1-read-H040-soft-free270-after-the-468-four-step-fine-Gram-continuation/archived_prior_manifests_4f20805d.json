@@ -1,0 +1,8 @@
+{
+  "source_commit": "e2b4c56456f3b8092716767d334bece520a80e2b",
+  "retained_current_manifest": "results/runs/48046382703/extension-1-read-H040-soft-free270-after-the-468-four-step-fine-Gram-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1910,
+  "tracked_directory_before_bytes": 199806807,
+  "registry_sha256": "f6d6a999bc86daf2c4f90c94c189e0d717a0b372efa681ef1f1f847b8acf5e72"
+}
