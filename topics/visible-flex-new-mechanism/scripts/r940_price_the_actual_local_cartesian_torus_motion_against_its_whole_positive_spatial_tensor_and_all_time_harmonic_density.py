@@ -1,5 +1,6 @@
 """Evaluate the nonlinear physical family and its one global material tensor after a sparse two-cone step."""
 from pathlib import Path
+import json
 import numpy as np
 import geometry as E
 from canonical_joint_normal import material,at_coeff,B,K,moment,report
@@ -21,6 +22,8 @@ class NonlinearFamily:
         self.shape=tuple(self.field['shape'])
         self.cap=float(self.field['cap'])
         self.original=np.load(path/'actual-whole-compact-endpoint-corrected-torus-samples.npz')
+        self.saved_path=dict(np.load(path/'one-shared-complex-center-and-continuous-shift-for-physical-bank-physical-endpoint-compensation.npz'))
+        self.old_envelope=json.loads((path/'entire-harmonic-bank-one-common-center-and-time-path.json').read_text())['physical-endpoint-compensation']
         self.work=material((67,73),0.);self.held=material((77,89),0.)
         self.geom=np.vstack([material((75,87),.353),material((31,37),.751)])
         self.registered=np.vstack([self.model.sites,material((31,37),.279),material((43,53),.173)])
@@ -81,14 +84,28 @@ class NonlinearFamily:
             cap=self.cap*(1+h*float(sparse['relative_cap']));mark=np.asarray(signed(*marks[j],self.model.measures))/cap
             # One common matrix of physical phase translations and a single positive
             # measure witness for the entire complete bank, independent of the physical mark registration.
-            envelope,lift,center,mix,weights=harmonic_center(moment_table,hodge(H[0]),K)
+            envelope,lift,center,mix,weights=harmonic_center(moment_table,hodge(H[0]),K,np.asarray(self.old_envelope['shared_weight']))
+            saved=self.saved_path;old_ids=np.searchsorted(ts,saved['time'])
+            if np.max(abs(ts[old_ids]-saved['time']))>1e-14:raise ArithmeticError('parent time subset has changed')
+            path=np.column_stack([np.interp(ts,saved['time'],saved['shift'][:,a]) for a in range(2)])
+            normalized=moment_table/np.asarray(self.old_envelope['shared_weight'])
+            positive=np.exp(2j*np.pi*(path@K.T))*normalized
+            anchor=saved['probability_weights']@positive[old_ids]
+            raw_bound=float(np.max(abs(positive-anchor)))
+            subset_bound=float(np.max(abs(positive[old_ids]-anchor)))
+            if not j and abs(subset_bound-self.old_envelope['positive_mixture_upper'])>5e-10:raise ArithmeticError(('original shared measure or physical field not reproduced',subset_bound,self.old_envelope['positive_mixture_upper']))
+            if raw_bound<envelope['positive_mixture_upper']:
+                lift=path;center=anchor;mix=anchor;weights=np.zeros(len(ts));weights[old_ids]=saved['probability_weights']
+                envelope['upper']=raw_bound
+                envelope['positive_mixture_upper']=raw_bound
             W=np.asarray(worst[j]);G=np.asarray(geometry[j])
             maxall=float(np.max(W[:,:,0]));amp=np.abs(abs(moment_table[-1])-abs(moment_table[0]))[self.model.idx3]
             row=dict(step=float(h),registered_global_target_error=maxall,
                      error_on_three_site_sets=W[:,:,0].max(axis=0),geometry=G.max(axis=0),initial_diameter=diameters[j][0],
                      terminal_diameter=diameters[j][1],cap=cap,positive_controls=self.target(h)[1],signed=mark,
                      harmonic_center_lower=envelope['lower'],harmonic_center_upper=envelope['upper'],
-                     explicit_positive_measure_upper=envelope['positive_mixture_upper'],endpoint_wave=ep['upper'],
+                     explicit_positive_measure_upper=envelope['positive_mixture_upper'],original_time_subset_fixed_mixture=subset_bound,
+                     inherited_full_path_fixed_mixture=raw_bound,endpoint_wave=ep['upper'],
                      endpoint_three=amp,return_error=max(returns[j]),independent_hodge_area_ranges=np.ptp(H,axis=0))
             if base is not None:
                 row['all_new_sampled_gates']=bool(maxall<base['registered_global_target_error']
