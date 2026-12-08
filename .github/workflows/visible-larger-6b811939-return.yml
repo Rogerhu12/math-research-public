@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        route: [repaired_movie, repaired_endpoint, polar_tail, new_positive]
+        route: [whole_turn_audit, transport_movie]
     env:
       ROUTE: "${{ matrix.route }}"
     steps:
@@ -97,7 +97,11 @@ jobs:
             ("two_collars",["c3_two_release_case.js",str(work),"fit"]),
             ("material_chart",["c3_two_chart_case.js",str(work),"fit"]),
             ("selected",["c3_selected_case.js","fit",str(work)])]
-          if route=="repaired_movie":
+          if route=="whole_turn_audit":
+              tasks=[("actual_complete_turn_audit",["circle_front/whole_turn_joint_audit.js"])]
+          elif route=="transport_movie":
+              tasks=cold+[("actual_common_initial_transport",["c3_joint_transport_case.js",str(work)])]
+          elif route=="repaired_movie":
               tasks=cold+[
                 ("actual_coherent_position_fd",["c3_coherent_protected_case.js",str(work),"fd"]),
                 ("actual_repaired_full_movie",["c3_repaired_coherent_movie_case.js",str(work),"wide"])]
