@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[原始二喷的整球法管纯多项式判据及关联余项](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)和[同一真腰、按自身D₀/10立即饱和的完整弱球](results/R940-a-complete-weak-sphere-at-its-true-diameter-scaled-reach-can-saturate-radial-curvature-immediately-outside-the-fixed-waist.md)；后者可由同径门C²凸球逼近，解释为何远端活跃可容而弱极限缝上双向变分仍不可直接调用。
+
 [远处活跃约束与整腰缘局极小](results/R940-the-fixed-material-waist-has-a-strict-free-annular-neighborhood-even-when-the-distant-tube-constraints-are-active.md)：名义三镜腰在 $8.62108<d<9.586876$ 时对偏层支撑、点径和两焦均有严格全周余；远端法管取等亦允许。每个合格的 $C^2$ 局部极小若存在即为等距，紧性仍欠。
 
 冻结g第10真物步，920239点过几何，最小焦2.07e−6。两物理半面积104.1833/104.2102；同一细角八分解两求积L²=.13280/.12765、L⁶=.30380/.27190，回推面积均过严格窗。[真面积步、全导、回执](results/R940-a-tenth-physical-step-increases-the-real-sphere-area-and-decreases-both-resolved-Green-measures-with-the-target-metric-fixed.md)

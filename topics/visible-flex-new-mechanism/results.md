@@ -254,3 +254,5 @@
 
 - [World displacement forced by a thick torus area change](results/R940-a-tube-volume-bound-prices-the-world-displacement-needed-to-change-the-area-of-a-thick-torus.md).
 - [Positive periodic area-form transport preserving both actual witnesses](results/R940-positive-periodic-density-transport-on-a-torus-can-fix-both-witnesses-and-remove-all-spatial-area-error.md).
+
+- [原始二喷的整球法管纯多项式判据及关联余项](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)和[同一真腰、按自身D₀/10立即饱和的完整弱球](results/R940-a-complete-weak-sphere-at-its-true-diameter-scaled-reach-can-saturate-radial-curvature-immediately-outside-the-fixed-waist.md)；后者可由同径门C²凸球逼近，解释为何远端活跃可容而弱极限缝上双向变分仍不可直接调用。
