@@ -239,3 +239,11 @@ free50新参数4346 B/75fec5a3…保原frame、初始/17步来源和原optimizer
 `H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_job.json`运行既存7339 B/00f55599…外层；inner3068 B/1d8ffef9…相对原476参数仅continued_archive不同，outer1551 B/f3ea325b…接492实际24448 B/75513a02…、原476 run/job/source。外层settings的原marker、当前x/d、顺序受理历史和源档静态核对通过。实际CLI保持tile-rings4/minutes270/cache0；旧i8缩步和672块先继续，原11c966f9…数值核心未改。
 
 下一原pure的1897 B/89b2929a…模板绑定本批physical request/job、492真实previous_receipt，future execution/archive保持null。其既存9914 B/bee77307…入口分别核真实outer来源与原381 inner标记、原材料/源/面/受理前缀；native交付只按实际记录报告。完整NPZ仍在Actions档，Git只有小结果、来源和生成脚本。未增加局部或整圈精度门。
+
+## 495：未绑定的新方向策略与同字节原周期恢复
+
+`contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d_template.json`需要实际inner_request/root_received/received/archive/expected_parent_execution；首轮root=received，后续保相同root/epoch并填真实previous_outer_request。新外层直接调用原407 engine，并明确派生inner输入身份，不伪造4158作业；旧方向先从旧命名空间恢复，新方向才依据原最近四个endpoint总梯度作inverse-BFGS。两类搜索、模型输入、原受理材料和退役441工作均按原档保存。pure模板也保真实producer request/job/execution/archive为空；独立校outer、原inner、源/面/前缀和两端总梯度来源。positive过滤与半径保护只决定提议，数值验收门不变。
+
+657的`contact_H080_soft_sync90_657_continue_with_measured_direction_model_quality_4f20805d.json`保持原c088内计划，实际后继恢复通过CLI绑定；新恢复来源与原内层工作分开。原657已存i11没有新模型字段，仍按原策略完成。新方向写入652×652未移位矩阵的标量Bq/矩阵hash/shape及δ/g身份，P=−α(g·δ)−α²Bq/2；只有正且有限预测才形成质量比。纯读核已记录的模型来源与受理后真实next_radius，不声称独立重算未保存完整矩阵。均无新物理job。
+
+native新增selector仅换worker，其余原注册逐值相等；表SHA联动至helper的唯一REQUEST常量，既有两个input hook保持。H6旧cycle的小索引指固定3db67fea…的483111 B/blob88f377cf…原件，原c23ee3…run登记同SHA且failure。第一Step6在既有四件恢复后调用`restore_original_H060_fixed_free_native_cycle_location_4f20805d.py`，准确恢复worktree原文、复核三签、index逐字不变后让原TAR与消费者继续；rules仍提前返回。该容量更改不改变旧数值。

@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H080-free50-recent-total-gradient-physical-epoch-v1",
+  "entry": [
+    "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+    "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+  ],
+  "inner_worker": [
+    "scripts/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+    "4158c88fd465d6c77c02266737caf363ea918d09cb9d5cba5b0800c3d958c6fb"
+  ],
+  "proposal_helper": [
+    "scripts/propose_H080_fixed_free50_from_recent_positive_total_gradient_pairs_4f20805d.py",
+    "9261e062b93a0111a7056c0b0bba46b45a457f9335033b28716d0e1a4ff91da9"
+  ],
+  "policy": [
+    "parameters/contact_H080_fixed_free50_recent_positive_total_gradient_policy_4f20805d.json",
+    "47a8986aa19a3ac5f81b1e20d31914af5dfc82f7bfeb7fba54b36f2fda72c395"
+  ],
+  "native_registration": [
+    "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+    "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+    "native_cycle"
+  ],
+  "native_grid_relative": "original_frame/original_grid/prior_grid/retained_frame/native/15722124435.zip",
+  "inner_request": null,
+  "root_received": null,
+  "received": null,
+  "archive": null,
+  "expected_parent_execution": [
+    null,
+    null,
+    null
+  ],
+  "previous_outer_request": null
+}

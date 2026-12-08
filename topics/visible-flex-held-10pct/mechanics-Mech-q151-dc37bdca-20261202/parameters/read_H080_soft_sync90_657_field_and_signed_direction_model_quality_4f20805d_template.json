@@ -1,0 +1,23 @@
+{
+  "schema": "q151-read-h080-657-measured-radius-continuation-v1",
+  "entry": [
+    "scripts/read_H080_soft_sync90_657_field_and_signed_direction_model_quality_4f20805d.py",
+    "1cab8c34396fa5be05f6ba5115b1b8da7cd37078e6373597cf966b007ae4d153"
+  ],
+  "producer": [
+    "scripts/contact_H080_soft_sync90_657_continue_with_measured_direction_model_quality_4f20805d.py",
+    "79cf4ace009b1ad16c4b431852feae39824ec6374fea3bbadddf7af45abba098"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync90_657_continue_with_measured_direction_model_quality_4f20805d.json",
+    "8771c9a48938b21f376f101d2240af0536f20fe9cad36ba104f08f17b5880beb"
+  ],
+  "physical_job": null,
+  "previous_restore": null,
+  "expected_execution": null,
+  "archive": null,
+  "original_reader": [
+    "scripts/read_H080_soft_sync90_657_middle_membrane_work_and_common_grid_4f20805d.py",
+    "0469c139fd57b912077f0080e10b38b6adc11523b685c316b6fe83779c8d4047"
+  ]
+}

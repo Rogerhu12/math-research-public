@@ -1,0 +1,19 @@
+{
+  "schema": "q151-H080-free50-recent-positive-total-gradient-lbfgs-policy-v1",
+  "history_window": 4,
+  "first_transition": 17,
+  "positive_curvature_relative": 1e-9,
+  "seed": "original abs(diag(h)) with the original machine-epsilon floor",
+  "maximum_unit_step": 1,
+  "direction_mode": "recent positive total-gradient L-BFGS",
+  "fallback_mode": "new diagonal descent",
+  "fallback": "the complete signed original diagonal_method",
+  "radius_after_acceptance": "retain the original diagonal-direction protection for the new mode",
+  "pair_sources": "original accepted secant_s and complete order-8 projected_total endpoint differences",
+  "stored_secant_y": "unchanged projected shell-gradient differences; never relabelled as total-gradient differences",
+  "unavailable_endpoint": "skip the pair without any new material integration",
+  "old_directions": "restore the saved direction, trial arrays and material cursor before considering any new direction",
+  "older_endpoint_evidence": "The cutoff is a recent-memory choice, not a claim that earlier total-gradient endpoints are invalid.",
+  "old_i17_evidence": "Three measured rejected candidates precede a retired unfinished 2168/2218-tile trial; the full search was not shown exhausted.",
+  "physical_acceptance": "original pose, thirteen trial lengths, measured Armijo, gtol 2e-5 and relative comparison threshold 2% are unchanged"
+}

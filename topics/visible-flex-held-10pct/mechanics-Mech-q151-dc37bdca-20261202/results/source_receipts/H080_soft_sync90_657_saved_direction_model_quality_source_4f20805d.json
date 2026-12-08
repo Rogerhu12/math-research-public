@@ -1,0 +1,97 @@
+{
+  "schema": "q151-h080-657-measured-radius-source-review-v1",
+  "fixed_readback": "7bcb77dc11726c4ff7368245e823074ffda34a65",
+  "receipt": [
+    "results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/output/actual_H080_soft_sync90_657_middle_membrane_field_and_common_grid.json",
+    28579,
+    "8156b54fa7bcb5cab0e213b7e188e2a87f731c68cddd70fa2dd01b2b4bee4770"
+  ],
+  "pages": [
+    [
+      "results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/output/H080_membrane_search_records_001.json",
+      42781,
+      "420df21d4e7bb0109d0f7aa7ae7b06c2c98cf5c128dfec0aa0be6b1b03bb5bd0"
+    ],
+    [
+      "results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/output/H080_membrane_search_records_002.json",
+      15219,
+      "eedb96569b9928e74c3b14fd7c460dda89f3b8c311c9e0dfcfb219233dd9730b"
+    ]
+  ],
+  "completed_decisions": 17,
+  "accepted": 11,
+  "rejected_unit_trials": [
+    {
+      "i": 0,
+      "alpha": 1,
+      "difference_Nmm": 0.7996084336084266,
+      "accepted_alpha": 0.001658871165954725
+    },
+    {
+      "i": 1,
+      "alpha": 1,
+      "difference_Nmm": 0.0000022932674994535773,
+      "accepted_alpha": 0.3290569729976434
+    },
+    {
+      "i": 2,
+      "alpha": 1,
+      "difference_Nmm": 0.08156922266840638,
+      "accepted_alpha": 0.0021438855340168723
+    },
+    {
+      "i": 3,
+      "alpha": 1,
+      "difference_Nmm": 0.00007783835258123872,
+      "accepted_alpha": 0.061129879706056316
+    },
+    {
+      "i": 5,
+      "alpha": 1,
+      "difference_Nmm": 0.000639569412783203,
+      "accepted_alpha": 0.07617631194566611
+    },
+    {
+      "i": 9,
+      "alpha": 1,
+      "difference_Nmm": 0.001674068370277837,
+      "accepted_alpha": 0.05136060960823764
+    }
+  ],
+  "total_potential_Nmm": [
+    190.70508117997625,
+    190.7050395761787
+  ],
+  "active_i": 11,
+  "active_delta": "a543d909df25f8c4ecf6ff224bbfc5767de9980d69608047c36c030335fa14ac",
+  "active_trial_uniform": [
+    1501,
+    2218
+  ],
+  "unchanged_full_step_radii": [
+    {
+      "i": 6,
+      "alpha": 1,
+      "old_radius": 0.0625,
+      "next_radius": 0.0625,
+      "difference_Nmm": -3.0929356853448553e-9
+    },
+    {
+      "i": 7,
+      "alpha": 1,
+      "old_radius": 0.0625,
+      "next_radius": 0.0625,
+      "difference_Nmm": -2.9580746740975883e-9
+    },
+    {
+      "i": 8,
+      "alpha": 1,
+      "old_radius": 0.0625,
+      "next_radius": 0.0625,
+      "difference_Nmm": -2.9493776310118847e-9
+    }
+  ],
+  "material_integrations_for_radius_feedback": 0,
+  "new_equilibria_for_radius_feedback": 0,
+  "scope": "Historical decisions and stored trust radii; the old directions carry no registered quadratic prediction. The measured feedback is used only after creating a new direction. The inherited search, constraints, force tolerance and common middle surface comparison keep their original definitions."
+}

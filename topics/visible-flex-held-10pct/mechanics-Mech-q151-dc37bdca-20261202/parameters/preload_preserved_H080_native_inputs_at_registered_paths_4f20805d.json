@@ -213,7 +213,95 @@
           "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
         ]
       ]
+    },
+    {
+      "worker": [
+        "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+        "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+      ],
+      "grid_relative": "original_frame/original_grid/prior_grid/retained_frame/native/15722124435.zip",
+      "native_registration": [
+        "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+        "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+        "native_cycle"
+      ],
+      "original": {
+        "run": "46926975423",
+        "case": "contact-h080-fixed-free-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+        "receipt_sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d",
+        "artifact_id": 15722124435,
+        "zip_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+        "zip_bytes": 1334806
+      },
+      "path_sources": [
+        [
+          "scripts/contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.py",
+          "4dbecced3e76b462ac0c98b189aa71f7084be7c5e4ebeeacc060c5da221d7a03"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.py",
+          "192abb099275ac2992d1bcbe522ce0e670835901e1cbecacdb74475a92625229"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
+          "6be741abc5a33c16e1105fee5a06473c5775f97031a12c71ff0abf01adc8a3f3"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_measured_membrane_quarter_radius_and_independent_sources_4f20805d.py",
+          "436c677b12f752e82c64f72f1be4f1d028f66923c8607cbcce353ef505732097"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.py",
+          "c4959a26438a245d6bac7cf4ce9bdb28ba4e690e496964fc5d84e778a5b974fc"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py",
+          "fbb58b141e0f819038775b99d2595cd3c84bb1e62bcb3fbf73ca05419bdff770"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.py",
+          "f4a0a2def12affe4dfb6267284024dc0a0bdf227b9cc6cd3e59c4146d3d53749"
+        ],
+        [
+          "scripts/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.py",
+          "f12ea3d323c38cbf0495ad093fe7c898edd79d1b40871f1a6b317ffb25b9891d"
+        ]
+      ]
+    },
+    {
+      "worker": [
+        "scripts/contact_H080_soft_sync90_657_continue_with_measured_direction_model_quality_4f20805d.py",
+        "79cf4ace009b1ad16c4b431852feae39824ec6374fea3bbadddf7af45abba098"
+      ],
+      "grid_relative": "original_frames/compliant_native/15734418475.zip",
+      "native_registration": [
+        "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "native_cycle"
+      ],
+      "original": {
+        "run": "46926975423",
+        "case": "contact-h080-compliant-sync-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+        "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+        "artifact_id": 15734418475,
+        "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+        "zip_bytes": 1349631
+      },
+      "path_sources": [
+        [
+          "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+          "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+        ],
+        [
+          "scripts/contact_H080_compliant_natural_A_first_return_4f20805d.py",
+          "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058"
+        ]
+      ]
     }
   ],
-  "scope": "Prepare the real newer backup in the token-enabled input step, then decode exact old ZIP bytes after the standard Git text restoration. The four explicitly registered worker paths cover free50, soft-sync657, and the original plus donor-epoch265/275 neighbor entries. Step7 argv, the physical models and original archive/member checks are unchanged. The neighbor baseline is still read from its true frozen root.source and checked by the unchanged original archive reader."
+  "scope": "Prepare the genuine newer backup in the token-enabled input step, then decode exact original ZIP bytes after the standard Git text restoration. The original four worker selectors remain unchanged; the new recent-total-gradient free50 and measured-direction-quality657 selectors clone their respective original native registrations, path sources and grid locations. This transport changes no numerical worker, arguments, material field or acceptance criterion."
 }
