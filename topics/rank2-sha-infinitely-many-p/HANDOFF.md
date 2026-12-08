@@ -4,9 +4,9 @@
 
 此前完整交接与每次实际拉取回执逐字保存在 [2026-12-08-handoff-before-R1350-f650d4db2c5f.md](notes/2026-12-08-handoff-before-R1350-f650d4db2c5f.md)；沿其归档链读取更早记录。并读 [open](open.md)、[GAPS](GAPS.md) 与 [结果索引](results.md)。
 
-原固定 E24/E−648 与参考 E−8、E−72 的 Heegner 比，在普通与惰素处都已接到通常主部；未闭的是同一原一阶导数在无穷素数处非零。固定 K=Q(√−7) 的 ±506 曲线族仍保留原整阈值，不能用被抵消的首位代替。新高斯 D4 族的单位与分支比较仍须补至高秩曲线的原类。
+原固定 E24/E−648 与参考 E−8、E−72 的 Heegner 比，在普通与惰素处都已接到通常主部；未闭的是同一原一阶导数在无穷素数处非零。固定 K=Q(√−7) 的 ±506 曲线族仍保留原整阈值，不能用被抵消的首位代替。高斯固定曲线 C34 的原二维类已经明确；其反圆分首导数非零等价于整个通常主部有限（R1350）。所需无穷素数上的非零仍未证明。
 
-本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的八件完整本地备份尚待恢复后提交，不能用摘要重造。恢复时须把最新远程索引、日志与所有实际同步回执合入原待提交稿，不可用旧备份覆盖后续登记。可重建 Git 元数据此前移到内存目录；工作文件及备份仍保留在原工作目录。
+本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的八件完整本地备份尚待恢复后提交，不能用摘要重造。恢复时须把最新远程索引、日志与所有实际同步回执合入原待提交稿，不可用旧备份覆盖后续登记。持久 Git 元数据已恢复到 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git，最后已知本地 HEAD 为 9295fc5a88db761dddae6c2dc7d9e017e5880b6d。工作树 rank2-sha-active 待窄范围稀疏重建。
 
 ## 本次继续登记
 
@@ -21,3 +21,9 @@
 原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。[完整证明](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)。
 
 实际同步：2026-12-08 03:44:32 UTC，Actions run 47981144385 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **38123bcd1443cf8d15ff739dd6b3c844b2cae18f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1315 原件恢复与最新研究
+
+八件原件位于 /workspace/scratch/6b80cebbbeaf/global-pending/R1315-publish/。完整工作树归档为 /workspace/scratch/6b80cebbbeaf/old-checkout-recovery/active-through-r1314-with-pending-20261208.tgz，共 31992583 字节，SHA256 为 8f4bfe70819f20c29430ced6ee2d19cbae5e25a806566135928e296996375e30。恢复时从原件取 results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md、notes/2026-12-07-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md、scripts/check_odd_conductor_rows_at_253.py、notes/2026-12-08-handoff-through-r1314.md。另四件 results.md、log.md、HANDOFF.md、GAPS.md 只提取 R1315 新内容合入最新远端状态，全量保留后续条目与回执。
+
+[R1352 已审源稿](notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md) 保留判别式五原四元数比值的两个 CM 域与全部旧测试；已核的第七项非零仍未确定两条固定秩二曲线所需的原二阶、三阶矩。登记排队中。
