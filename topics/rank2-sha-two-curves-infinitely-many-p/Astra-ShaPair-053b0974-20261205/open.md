@@ -1,3 +1,15 @@
+
+## Current sufficient existence statements after the twenty-second supplement
+
+The original infinitely-many-study-primes requirement is still open.
+
+1. **Strong split genus input.** For infinitely many study primes there must exist a permitted strong split support $S$, a finite precision $p^a$, and an actual function of the original dyadic type and specified division signs whose unchanged genus period is nonzero, with at least one of the two visible support counts at most three. The twentieth supplement proves this sufficient implication and an exponent bound; it does not prove existence of such a support or provide an inverse theorem.
+2. **Weak inert four-prime input.** The twenty-second supplement removes the unknown period normalization on each actual CM branch. The remaining unit claim is exactly $v(L_M/\Omega_E^2)=4/\varphi(p^a)$ for the same original genus character and local matching at some four allowed inert primes, for infinitely many study primes. A nonzero complex value or a larger finite valuation does not imply this equality. A separate signed reciprocity argument is required at these weak primes; their two local lines cannot be treated as the single strong-prime line.
+3. **Original double-angle input.** The twenty-first supplement preserves both true sections and gives many directions for the inner sums while fixing the original first angle. The specified outer Gaussian contraction at the original CM point must still be shown nonzero at some finite depth for infinitely many study primes. Nonvanishing over all full frames does not prove this.
+4. **Fixed-curve whole group.** Even the first target would still leave the requirement of zero usual $p$-torsion for almost every $p$ on one fixed original curve, and finiteness of all remaining primaries.
+
+The new normalization removes a previously separate arithmetic scale. It does not reduce the original horizontal nonvanishing quantifier. The first and third statements concern different sufficient inputs; no implication between their missing existence statements has been proved.
+
 # Remaining work on the two original usual Tate–Shafarevich groups
 
 ## Actual signed genus periods and the minimum support

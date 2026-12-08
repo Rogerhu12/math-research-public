@@ -234,3 +234,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十一补篇：两原双角截面存活与固定第一角的真实内和
 
 [完整证明](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md)。旧权由R160在同一物理网格逐点恢复，137/219的首个Tate系数分别在3与1；实际各角加性DFT在合法determinant cusps存活，得到单角及完整双角权一截面modp线性独立。固定原旧标和原第一角后，充分大第二辅助素数的真实循环商命中全SS marked组件，Hasse/valence界给内和至少p−2个射影方向。二次商微分、旧Weil组件及首角均保持；指定外角收缩在原CM点的非零仍未证明。
+
+
+### R57 第二十二补篇：同一四星分支的实际四元数周期定标
+
+[完整证明](results/R57-twenty-second-supplement-the-actual-four-prime-quaternionic-period-normalization.md)。对两研究素数型，保持原χ₀、旧dyadic向量和四个实际局部匹配角色，在同一新B/Π中构造Gaussian辅助split r高导子单位周期。真实非回退CM路径、有限p′Fourier和逐层trace保证原始测试导子；global normalizer保两共轭估值。Finis2006已刊Th1.1及CST2014(2-1)逐处比较给原四次值v(L_M/Ω_E²)=4/φ(p^a)+2v(R_k)，其中R_k是原属标代表和。四q的β=(q−1)/q、辅助r的β=r^(2−n)/(r−1)²、旧odd β=1、dyadic比1/3及全局测度全部写明。未证明原R_k单位或非零；仍须原无限量词及弱q通常比较。

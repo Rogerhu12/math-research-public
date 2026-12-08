@@ -28,6 +28,8 @@ R57第二十：[实际signed genus周期与usual corank](results/R57-twentieth-s
 
 R57第二十一：[双角截面与固定第一角](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md)。两原实际权一截面在每个足够大inert p经过完整双角后仍线性独立；旧Tate系数先1后3、实际Cartan校正和商微分逐项保留。固定原旧标及第一Gaussian角，充分大第二辅助素数的真实inner sums达到至少p−2个射影方向，Brandt命中计marked同构类，微分共同缩放不改方向。末次原Gaussian角的指定weighted contraction仍未证非零；全frames上的截面非零不冒充允许CM轨道的原点评价。
 
+R57第二十二：[原四星分支的实际周期定标](results/R57-twenty-second-supplement-the-actual-four-prime-quaternionic-period-normalization.md)。两研究p型均可，在真实新$B$与同一原dyadic向量上，用split辅助r的真实CM非回退路径和p′Fourier取得双共轭单位校准；Finis2006刊本Th1.1和逐处CST(2-1)给原四次值精确$v(L_M/\Omega_E^2)=4/\varphi(p^a)+2v(R_k)$。原$\chi_0\theta$与四局部匹配保持；没有原$R_k$单位或非零声明。$p^a$阶角只保证模$\zeta_{p^a}-1$相合同余，绝不冒充模$p^a$。
+
 ## 尚须解决的原非消失
 
 对每个有限研究素集外，仍需至少一条原 compatible scalar 在某有限深非零。辅助素数供给、局部点活动、char0 新形式存在和全局留数单位均未付清它。
@@ -38,16 +40,19 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 
 ## 实际同步与提交
 
-第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52被secondary content限流，正文保存后退避待补。第二十一与本次source22请求随此次提交；旧H逐字归档。
+run22最新实际pull：公6a55fd42393c88ee311eecd91f75a2d47597fb62 @2026-12-08 01:09:47 UTC；私c687d8dbcc9e42b808617a59f969d2c3b36944b4 @2026-12-08 01:12:34 UTC。两树clean，三README pins未变。decoded log 7379B、SHA256 1b01ad0fa527d89af450a417cecc19122bd73378740faf3a83b9dc1e2b35ef65；失败的01:16 API取log不改变该实际成功记录。
+
+
+第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52与01:12被secondary content限流，正文保存后加倍退避待补。第二十一066a1040fcade2b27e7968f8999d5334e416576a原生已推/9文件逐字核；其评论亦暂存。source22两库actual成功且三README未变，回执于01:36 core恢复后取回。01:11 native再次断连/45s恢复超时，01:16及01:20 probe502；完整稿保留、退避恢复后提交。旧H逐字归档。
 
 只读Actions run21（47953057275/job147095893282）实际部分克隆并pull：公53ec6030a3897697712c21d2c0bafe41506a66a5 @00:22:56、私8ac91a041817af0a486b5cfdae7ef6345a021d2e @00:24:57 UTC；三README pins不变，两树clean。decoded log 7379B，SHA256 b0bebde4e831bc975721c999dfb9880ca00d1b4d2ed7c6a85225c6da9e5b9f22。此前native公pull cf206b1e @00:21:48；00:24再次断连/45s恢复超时，失败不计pull。完整来源与回执见[第二十note](notes/signed-genus-finite-depth-and-source-sync21-20261208.md)。
 
 每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库；API读写不冒计pull。H<10KB、MD<100KB，PAT只瞬时CLI，不force。继续原属周期/双角weighted真正非消失；两个目标完成前持续工作。
 
-- public_read_commit: d6daecd0bd4748c93f1d8c70824662c20249b3eb
-- private_read_commit: 8ac91a041817af0a486b5cfdae7ef6345a021d2e
+- public_read_commit: 6a55fd42393c88ee311eecd91f75a2d47597fb62
+- private_read_commit: c687d8dbcc9e42b808617a59f969d2c3b36944b4
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 01:08:09 UTC (native literal pull --rebase; fetched remote main)
-- private_pull_observed_utc: 2026-12-08 00:24:57 UTC (GitHub Actions run21 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 01:09:47 UTC (GitHub Actions run22 literal sparse partial clone/pull)
+- private_pull_observed_utc: 2026-12-08 01:12:34 UTC (GitHub Actions run22 literal sparse partial clone/pull)
