@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H080-fixed-free50-completed-441-total-gradient-field",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+      "--plan-sha256",
+      "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-fixed-free50-completed-441-total-gradient-field",
+    "script": "read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1436, "sha256": "9ab5f14b7b55af5e2935d1596ba79147e63cd27366ea66471d699eabc5c8bb86"},
+    "current_H080_free50_total_gradient_field_and_search.json": {"bytes": 25101, "sha256": "b5cd42c9f59801f369b0f846ba9a35d828606a1f862846007a580c62426cc6b7"},
+    "registered_blob_prefetch.json": {"bytes": 24753, "sha256": "454dbf8defbcc3489dc81c0c104a3ec0d4684890249a19987a71abe76cdedbeb"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "83fb40bf024a4f41f7c38a677305a47f4ae2203ec1756b4ff982b9934882f883"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "a6571ba19ad34f531cb0d787dfb1974bec374095a047e3864ea80705ecf1279b",
+  "run_id": "47987588547",
+  "script_sha256": "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "a6ec49e98c0d408bab791b1a4f1370a95ee2ca2a"
+}
