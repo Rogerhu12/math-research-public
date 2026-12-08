@@ -1,5 +1,5 @@
 {
-  "entry": "area.py",
+  "entry": "physical_area.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -21,14 +21,14 @@
       "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
       "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
     ],
-    "area.py": [
-      "scripts/r940_register_the_complete_bour_return_by_two_positive_conditional_area_integrals_while_fixing_the_entire_hard_open_annulus.py",
-      "4758781c429e1736ec1f1cb64ad440fd4a2aa1cf"
+    "physical_area.py": [
+      "scripts/r940_solve_the_real_complete_area_with_moving_physical_return_radii_and_recheck_the_whole_bour_torus_geometry.py",
+      "72ea0b2a695b300726180bdebe3fc9b6aee932ac"
     ]
   },
   "previous": [
     16145530638,
     "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
   ],
-  "subject": "Actual full hard-annulus-fixed area-normalizing material registration and nonlinear twist response, with true world six jets, all seven-time relative metrics and fresh marked motion."
+  "subject": "Release the actual return radius and wide physical cross-section of each Bour torus, solve its whole area, and independently measure nonlinear area, curvature, ball pairs, macro and the residual full metric."
 }
