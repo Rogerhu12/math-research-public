@@ -28,9 +28,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆源8b9e5f5b只读证48028648359/J147347666940（239f2a59）已等上游，仅等480203末实Q，不重PDE。
 
-## B global：完整球的Green检验与全域径规
+## B global：整球Green检验与真实几何
 
-[第七实物步及真实负压力](results/R940-the-open-polar-ring-yields-a-seventh-accepted-shape-and-the-two-measured-weak-stresses-are-negative-on-common-open-patches.md)：48024987077/art16150544759，放开.07–.08极环；细网(T/2,I,J)=.000577445/1.176278/.0354215，d9.25882，全部有限门过。48026380647两网约56%面积负功，同幅七区未过几何，零新步。整球改用双硬区齐入的[圆面Riesz量](results/R940-one-weighted-Green-test-on-the-whole-reflected-sphere-controls-its-uniform-rotational-metric-without-prescribing-the-two-interior-traces.md)，不要求两内口迹已平，连续价和固定g仍缺。
+[第九物形与独立四面试验](results/R940-two-complete-Green-pressures-move-the-actual-closed-sphere-and-a-four-surface-test-measures-negative-second-order-work.md)。48027840522/art16154045253两真步使整闭量 $J_S$ 从.048597/.046343至.031746/.029903，d9.254906，有限几何均过；第七父±试验另证平均负功。[三标与全座紧性](results/R940-a-uniform-physical-normal-tube-and-three-separated-marks-bound-the-normalized-sphere-density-and-the-real-seat-clock.md)。全域续48028958062，48031708401恢复早期空间系数。尚缺连续实价和冻结共同g。
 
 ## C exact　厚环面的整形与共同度量
 
