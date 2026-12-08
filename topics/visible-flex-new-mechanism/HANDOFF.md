@@ -32,7 +32,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## B global：同一物形的真Green配对与几何窗
 
-宽极帽整物已用19个可独立调节的高度速度，将两项完整 Green 目标从 .12729464/.12730165 降到 .12634768/.12632948。868096 个材料足上的焦距铅笔最小行列式为 $8.31\times10^{-8}$；真连续法管及冻结 $g$ 后的精化仍欠。两条倾斜世界坐标的新计算只从这个物形续接。[原生实物](results/R940-nineteen-independent-clamped-height-speeds-give-a-strictly-feasible-finite-step-for-both-fitted-whole-sphere-pressures.md) · [完整盘可积条件](results/R940-a-closed-square-root-of-the-horizontal-Hopf-field-and-a-radial-largest-stretch-characterize-the-complete-conformal-disk.md)
+19速度整物加22191个侧足后，两焦行列式实到−6.95e−5/−6.63e−5。双倾世界坐标的一次真步修复全部890287足，新raw主曲率/直径余2.13e−5/2e−5，两整Green价 .12601387/.12599605。真实连续管与同一固定 $g$ 仍缺。[全物回执](results/R940-two-mirrored-tilted-coordinate-changes-repair-new-focal-violations-on-the-registered-sphere-and-reduce-both-whole-Green-prices.md) · [单正流全闭球高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
 
 ## C exact jet extension
 
