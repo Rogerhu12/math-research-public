@@ -18,13 +18,23 @@ def DN(x):
 def ceilroot(x):
     a=math.isqrt(x);return a+(a*a<x)
 def sq(v):return sum(x*x for x in v)
+def enclosed_norm(vector):
+    low=arb(0);high=arb(0)
+    for value in vector:
+        a=value.lower();b=value.upper()
+        small=a if a>0 else -b if b<0 else arb(0)
+        large=max(abs(a),abs(b))
+        low+=small*small;high+=large*large
+    lower=low.sqrt().lower();upper=high.sqrt().upper()
+    midpoint=(lower+upper)/2
+    return arb(midpoint,((upper-lower)/2).upper())
 def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
 def calc(u):
     F,b,j,h3,ka,k2,k3,k4,k5,R,k6,k7,k8,k9,k10=p
     sn=[u.sin()]+[(k*u).sin() for k in range(2,6)];cs=[u.cos()]+[(k*u).cos() for k in range(2,6)]
     r=F+b*sn[1]+j*sn[3];d=2*b*cs[1]+4*j*cs[3];dd=-4*b*sn[1]-16*j*sn[3];ddd=-8*b*cs[1]-64*j*cs[3]
     z=cs[0]+h3*cs[2];w=-sn[0]-3*h3*sn[2];ww=-cs[0]-9*h3*cs[2];www=sn[0]+27*h3*sn[2]
-    m=(d*d+w*w).sqrt();mt=(d*dd+w*ww)/m;mtt=(dd*dd+d*ddd+ww*ww+w*www-mt*mt)/m
+    m=enclosed_norm([d,w]);mt=(d*dd+w*ww)/m;mtt=(dd*dd+d*ddd+ww*ww+w*www-mt*mt)/m
     def div(a,b,c):
         q=a/m;q1=(b-q*mt)/m;q2=(c-2*q1*mt-q*mtt)/m;return q,q1,q2
     A,Ap,App=div(w,ww,www);B,Bp,Bpp=div(d,dd,ddd)
@@ -33,8 +43,8 @@ def calc(u):
     a=sum((k+1)*(S[k]*cs[k]-C[k]*sn[k]) for k in range(5));aa=-sum((k+1)**2*(S[k]*sn[k]+C[k]*cs[k]) for k in range(5))
     ra=r+R*A;r1=d+R*Ap;r2=dd+R*App;zz=z-R*B;z1=w-R*Bp;z2=ww-R*Bpp
     D=[r1,ra*a,z1];DD=[r2-ra*a*a,2*r1*a+ra*aa,z2]
-    sp=sq(D).sqrt();tp=[(r1*th.cos()-ra*a*th.sin())/sp,(r1*th.sin()+ra*a*th.cos())/sp,z1/sp]
-    return [ra*th.cos(),ra*th.sin(),zz],tp,sp,sq(cross(D,DD)).sqrt()/sp**3,abs((d*ww-w*dd)/m**3),abs(w/(r*m))
+    sp=enclosed_norm(D);tp=[(r1*th.cos()-ra*a*th.sin())/sp,(r1*th.sin()+ra*a*th.cos())/sp,z1/sp]
+    return [ra*th.cos(),ra*th.sin(),zz],tp,sp,enclosed_norm(cross(D,DD)).upper()/sp.lower()**3,abs((d*ww-w*dd)/m**3),abs(w/(r*m))
 def all_cells(n):
     ang=2*pi/n;cells=[];mx=0;hard=0
     for k in range(n):
