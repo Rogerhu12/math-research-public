@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion**（已证明）：[完整证明](results/R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion.md)。去CM伴随/共同二次场假设：对任一原全N与固定有理CM j*，所有k-split q≥5正接触以E自身Frob t_q,s_q和n_q=N/gcd(N,|t_q|s_q)满足Σn_q v_q(J−j*)logq≪ε,j* N^ε(1+H)；split/ramified于k的全N部分一次整除t_qs_q。单真L=p^h在q<L²/4可用一次Frob，q≤L^(2−δ)质量=o(H)。固定有限split support占ηH即全depth/全增强积有界，含全三倍/全偶及任大分母；q=p由普通惯性实际排除，不丢该分支。一般巨大标量Frob接触余支仍留。
+
 **R2119-ordinary-contacts-with-the-actual-cm-companion-and-projective-frobenius-depths**（已证明）：[完整证明](results/R2119-ordinary-contacts-with-the-actual-cm-companion-and-projective-frobenius-depths.md)。真E[N]≅A[N]的全部普通CM接触q，以实际好模Frob π_q定义s_q、n_q=N/gcd(N,s_q)，付Σn_q v_q(j−j_A)logq≪ε,A N^ε(1+H)，且每g|N的g|n_q质量≪A2^ω(g)(1+H)/g。覆盖j0/1728全三倍/全偶指数及五域第三接触；q≤N^(2−δ)质量=o(H)，正质量必须集中于近全N标量Frob。用真实比较先除标量再取regular centralizer两根，不偷换几何twist的整数trace；这是有真CM伴随的结论，尚非全体原E界。
 
 **R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families**（已证明）：[完整证明](results/R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families.md)。高jet同一全局饱和旗的首个非零外幂商付每个真p^a：odd1728质量/H≤(2√2/9)(1+1/p)+o(1)，rad/H≤5/6+(√2/9)(1+1/p)+o(1)。若有v_q(j−1728)=1且max(|A|,B)≤Cq³，则全真p^a≪1+log C，全部增强积有lcm界；含(12±q)³、任意预定分母及两端support，单一普通Frob余类可再排全部p>37。另rational cube的a²+12ab+144b²平方自由，及3j平方/T平方自由，均得绝对全depth界。一般原曲线仍未覆盖；ABC只作明确条件推论。

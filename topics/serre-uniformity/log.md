@@ -330,3 +330,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 真E[N]≅A[N]的全部普通CM接触q，以实际好模Frob π_q定义s_q、n_q=N/gcd(N,s_q)，付Σn_q v_q(j−j_A)logq≪ε,A N^ε(1+H)，且每g|N的g|n_q质量≪A2^ω(g)(1+H)/g。覆盖j0/1728全三倍/全偶指数及五域第三接触；q≤N^(2−δ)质量=o(H)，正质量必须集中于近全N标量Frob。用真实比较先除标量再取regular centralizer两根，不偷换几何twist的整数trace；这是有真CM伴随的结论，尚非全体原E界。
 核验：源20892 root/global/kummer全文独审；实际Frob、h−vp(s)深度、二根而非逆根、degree e图的NS/厚度/Smith及全N除子预算均核；同一global minor与BLR好格接口已付。
 实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion.md完整证明及五表同步。
+去CM伴随/共同二次场假设：对任一原全N与固定有理CM j*，所有k-split q≥5正接触以E自身Frob t_q,s_q和n_q=N/gcd(N,|t_q|s_q)满足Σn_q v_q(J−j*)logq≪ε,j* N^ε(1+H)；split/ramified于k的全N部分一次整除t_qs_q。单真L=p^h在q<L²/4可用一次Frob，q≤L^(2−δ)质量=o(H)。固定有限split support占ηH即全depth/全增强积有界，含全三倍/全偶及任大分母；q=p由普通惯性实际排除，不丢该分支。一般巨大标量Frob接触余支仍留。
+核验：16215源root/global/kummer全文独审；π²=tπ−q的同一整系数、Cartan代数饱和、ramified Jordan排除、q=p惯性及特殊residue的m/3厚度全核；直接复用已发表完整graph格与Smith证明。
+实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。
