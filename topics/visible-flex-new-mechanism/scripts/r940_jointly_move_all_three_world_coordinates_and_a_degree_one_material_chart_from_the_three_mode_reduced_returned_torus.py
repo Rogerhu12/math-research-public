@@ -150,14 +150,14 @@ def main():
         R,a,c,meta=quotient(m[i],m[j],SCALE)
         g=physical((a.conj()@dm[i]).real,times[i],nt,k)+physical((c.conj()@dm[j]).real,times[j],nt,k)
         bound=end[0] if (i,j)==end[1:] else top
-        A.append(hstack([g,[[-bound]]]));rhs.append(bound-R)
+        A.append(hstack([g,np.array([[-bound]])]));rhs.append(bound-R)
     # Keep every improved absolute endpoint discrepancy as well as the exact joint complex condition.
     gap=abs(m[-1])-abs(m[0])
     for iw in range(3):
         a=np.conj(m[-1,iw])/abs(m[-1,iw]);c=np.conj(m[0,iw])/abs(m[0,iw])
         g=physical((a*dm[-1,iw]).real,1.,nt,k)-physical((c*dm[0,iw]).real,0.,nt,k)
         for sign in (-1,1):
-            A.append(hstack([sign*g,[[-abs(gap[iw])]]]))
+            A.append(hstack([sign*g,np.array([[-abs(gap[iw])]])]))
             rhs.append(abs(gap[iw])-sign*gap[iw])
     eq=vstack(E);bound=np.tile(np.repeat([.0011,.0011,.0011,.00065,.00065],k),nt)
     sol=linprog(np.r_[np.zeros(n),1.],A_ub=vstack(A,format='csr'),b_ub=rhs,A_eq=hstack([eq,csr_matrix((eq.shape[0],1))]),
