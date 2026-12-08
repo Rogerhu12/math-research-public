@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-uniform-geometric-isogeny-degrees-and-torsion-over-the-maximal-totally-real-field**（已证明）：[完整证明](results/R2119-uniform-geometric-isogeny-degrees-and-torsion-over-the-maximal-totally-real-field.md)。在固定R=Q^tr中，对所有非CM有理源的任意几何目标，最小几何同源次数统一整除D=2^{k₂+1}∏oddℓ≤37 ℓ^{kℓ}，其中kodd=nℓ、k₂=n₂+2来自Arai真全曲线主同余深度；故全实j个数≤∑d|Dψ(d)，每个deg_Q j≤ψ(D)。任R上目标及任二扭的torsion指数整除B=∏ℓ≤37ℓ^{2kℓ}、基数≤2B。全部复共轭的正规闭包在每个p>37真模上不可约；小槽用双单幺元支付任目标格及Hom号。仅原有理源的挠有界是已有文献，不重计；H的单实异常p邻点并非全实，原G1仍未闭合。
+
 **R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support**（已证明）：[完整证明](results/R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support.md)。任意原三次支撑U、原分母和全部M=Q√−3实际深度积P_M：V₄=1强共同ν⁶=1，每个真层为某有理sextic CM扭模，立方角色共同才可合为单一整积扭；(V₄/1729)=−1则P_M仅1、47、59、71，非1必唯一系数且深度1。47在原13处有good普通二扭且|a₁₃|=1，59/71在19处分别|a₁₉|=4/2，故同一原曲线所有Cartan域在该probe皆分裂、全部异常s为11(12)。两probe都落0或1728则P_M=1；V₄任大仍许，未付一般G1。
 
 **R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch**（已证明）：[完整证明](results/R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch.md)。原0<J<1728、A=10x²、3∤A且p>37、p=13(24)的全部实际p^h层，真实线性Cartan角色在同一CM接触单位v上保留2/5偏移与11/23分歧unit−1：所有非3、p局部乘积精确为χ₋₃(A)=1，故v=γ₃^{±2}而无额外整体负号。于是J=1(3)仅J≡102400000/85337 (p^h)，J=2(3)仅J≡512000/2667 (p^h)；此前四有理值严格减为两值。v₂(A)≥15只是已登记R2102输入；两固定非CM值的超奇异素仍未绝对有界。

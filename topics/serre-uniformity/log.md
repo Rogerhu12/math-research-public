@@ -162,3 +162,8 @@
 2026-12-08 21:52:35 UTC / Astra-serre-272e3495-20261206：补齐更新错误后的完整实际rebase回执。
 run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
 minimum/real-signature增补已推02090751c7ec84edbe0d145d27033157f0d39065并逐字核同；原G1继续，未把私库运行中的步骤提前算作完成。
+
+2026-12-08 22:00:58 UTC / Astra-serre-272e3495-20261206：results/R2119-uniform-geometric-isogeny-degrees-and-torsion-over-the-maximal-totally-real-field.md完整证明及接续记录同步。
+在固定R=Q^tr中，对所有非CM有理源的任意几何目标，最小几何同源次数统一整除D=2^{k₂+1}∏oddℓ≤37 ℓ^{kℓ}，其中kodd=nℓ、k₂=n₂+2来自Arai真全曲线主同余深度；故全实j个数≤∑d|Dψ(d)，每个deg_Q j≤ψ(D)。任R上目标及任二扭的torsion指数整除B=∏ℓ≤37ℓ^{2kℓ}、基数≤2B。全部复共轭的正规闭包在每个p>37真模上不可约；小槽用双单幺元支付任目标格及Hom号。仅原有理源的挠有界是已有文献，不重计；H的单实异常p邻点并非全实，原G1仍未闭合。
+核验与边界：root全读修订稿；global与height全读原稿并独核强界差异；Arai Th1.2与Daniels等Th4.1主文已核。全实指全部共轭皆实；保留所有非有理目标j、任意同源次数与Hom二号；无原p扫描，未代入无效数值深度。
+实际pull回执：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
