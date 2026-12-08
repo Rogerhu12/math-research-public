@@ -1,0 +1,39 @@
+name: Evaluate both fixed meridian adjoints modulo the solved physical gauges
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-two-gauge-reactions.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48051221793
+          artifact-ids: '16163808459'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/adjoints
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48008663377
+          artifact-ids: '16144472075'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/traces
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_two_complete_gauge_reactions.py "$RUNNER_TEMP/inputs"
