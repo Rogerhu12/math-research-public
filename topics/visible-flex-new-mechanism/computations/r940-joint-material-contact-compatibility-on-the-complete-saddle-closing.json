@@ -1,0 +1,20 @@
+{
+  "source": {
+    "commit": "a5a2fdbdd91ea527554c55c1d6c36735283f02e8",
+    "blob": "f988f5d2619ca74e305e01bf307abbd4da98a92a"
+  },
+  "directional_prior": {
+    "commit": "c4fbc75122479836f0c76d4c3c2ab53057293b43",
+    "blob": "e4c5fa71f77d86ff38c80442ea4446ddcad06dc7"
+  },
+  "actual_record_count_required": 47141,
+  "remaining_boxes": 31275,
+  "subdivision": 0,
+  "radius": [
+    0.97199,
+    0.972
+  ],
+  "core_curvature_cost": "2*.98*n_i.(q-p) <= t_i*|q-p|^2 for each true active primitive; an actual nearest-foot set is a clique of the resulting finite necessary graph",
+  "outer_lower_reference": "r=.482",
+  "sphere_requirement": "initial D=4.82"
+}
