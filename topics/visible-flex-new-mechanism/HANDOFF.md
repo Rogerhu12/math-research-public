@@ -15,19 +15,15 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：实际19中央、闭腰和凸性已证，外环续全余盒
+## A root：真实19加两次局部改形，保已证区续管并换面积g
 
-[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)48055523408保真实世界/Q64；1437590有限足V约3e−15，D9.529040832，log.13175165/Gram.13962685。真Q身份43f85101/参数0b2d3e19，σmin>.0161275；父参数4e35484f，art16184655746/9030326c。
+[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)48055523408：真实Q64身份43f85101/参数0b2d3e19，σmin>.0161275；D9.529040832，父4e35484f/工件16184655746。原Γ[完整有向表](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142/06a3eaff，1637段0余，原四控精确积分反射；[同Γ凸性](results/R940-the-actual-exact-nineteenth-waist-is-strictly-convex-and-keeps-the-entire-moving-panel-seat.md)全κ≥1/300、强κ>.774、B∈(1.014,1.04)，6.2弱圆座与硬高已付。
 
-[中央核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)48103824250：|q|≤.9，12192叶/0余。[精确闭腰](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142：1637段/0余；原四控精确积分/反射闭合，表06a3eaff，art16190903387/754e59ff，中央P不变。[同Γ严格凸](results/R940-the-actual-exact-nineteenth-waist-is-strictly-convex-and-keeps-the-entire-moving-panel-seat.md)：强κ>.774，全κ≥1/300，B∈(1.014,1.04)及6.20圆座/硬高均已付。
+原19虽[中心|q|≤.9](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)12192叶全证，外环累计609304叶后保1055严格反例。[真题门失败](results/R940-the-actual-nineteenth-cap-violates-the-required-normal-radius-at-its-real-initial-diameter.md)48128499814：实际D0≥9.52867937748、焦半径≤.93718383117，540点穿D0/10，不能缩工作余量救原物。
 
-[外环](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48123278188累计160814过叶/851余，art16195757753/d08b68e0；原系数不对称，未约简。[两个真焦点](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)均尚高于D/10：后一48125023044给半径[.952952282818,.952952283312]，只是50微额外余量失败。48125828998在D/10+1e−7累计609304过叶/52175余，保1055真焦点，工件16196084003/d0dd068b；100万访问预算结束，不是全管。[48128499814](results/R940-the-actual-nineteenth-cap-violates-the-required-normal-radius-at-its-real-initial-diameter.md)严得实际D0≥9.52867937748，最坏已保焦半径≤.93718383117；540点穿真题门，必须改实物，不再缩工作余量。[真局部2步](notes/2026-12-08-two-actual-local-world-steps-repair-all-retained-annulus-focal-witnesses.md)48130537446令279321点rκ从1.017841降至.999851985，物参ec824bea/工件16199281780。Γ/Q/钟/D不动，|q|≤.84严格原样；新整帽源核609304旧叶只继未改cell，改过原knot cell从粗格证新物。
+[真实局部2步](notes/2026-12-08-two-actual-local-world-steps-repair-all-retained-annulus-focal-witnesses.md)48130537446：279321点rκ→.999851985，物参ec824bea/工件16199281780。Γ/Q/钟/D原样，|q|≤.84严格未改。[新连续盖](notes/2026-12-08-the-repaired-cap-preserves-972056-new-certified-leaves-and-only-continues-28494-unresolved-boxes.md)48132829900：972056新叶过/28494余、零严格焦反例/算术错，r=.9529041832074551>D/10。976变化节点触及972格，旧609304外叶确实全失效，未冒继承；只保中心≤.84及整Γ。工件16201362179/6b58dc8b，有向输入1a736d51逐字节冻结；新请求只续余盒、深26→34，保所有新过叶。
 
-同19ρ K<−249.787，旧36/24及全通量g亦由弱弧/C²Cauchy严退；不继续拟死目标。四标量流恢复48075663620另属18腰/Q=f5a46bc8，有限V→2.681e−15，不混19。完整旧分支源见[先前H](https://github.com/Rogerhu12/math-research-public/blob/074287b79fcb4a185ac5da17697f8c1f82e43881/topics/visible-flex-new-mechanism/HANDOFF.md)。
-
-新[三径旋转张量](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)同19/Q64的48127927377全710859点误.13962685→.13711885，但K采[-67.72,43.37]，该靶退役；精确径规仍可用。改以实际面积/Gauss质量双矩选同周长平领新g。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
-
-新[累计面积与曲率质量](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)以W=纬半径²给K=−2π²W_AA、总Gauss质量/半径双矩及完整三函数g；保Q64圆群和开平领，用全Bernstein二导界选新g，再价同一19+2真世界完整Gram，不继旧坏K目标。
+原19ρ K<−249.787及旧36/24/全通量g均退，18的四标量流另物不混。[三径张量](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)48127927377虽把旧同网Gram.13962685→.13711885，K采[-67.72,43.37]，该靶亦退。改用[累计面积W](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)：K=−2π²W_AA、完整三函数g、两面积矩、极点/平领端条件与全Bernstein曲率约束；保Q64圆群，价同一19+2完整Gram并筛弱弧Cauchy。仍欠完整g、余环管/同相双宏、冻结精化；.965面板定理已付不重做。
 
 ## B global：混K整帽四条真弧长与全Cauchy条件
 

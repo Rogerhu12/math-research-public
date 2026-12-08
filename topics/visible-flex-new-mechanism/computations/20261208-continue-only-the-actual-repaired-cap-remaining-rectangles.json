@@ -1,0 +1,31 @@
+{
+  "source_script": "scripts/r940_continue_only_the_actual_repaired_cap_remaining_rectangles.py",
+  "dependency_blobs": {},
+  "previous_summary_member": "summary.json",
+  "previous_binary_member": "actual-annulus-exact-input.bin",
+  "previous_unresolved_member": "rim-unresolved-boxes.txt",
+  "previous_passed_member": "rim-passed-boxes.txt",
+  "previous_run": 48132829900,
+  "previous_unresolved": 28494,
+  "previous_new_passed": 972056,
+  "directed_input_sha256": "1a736d51afb4fa14484b770d07087778b234bd3c4d2ca7682308dbe04fe605f8",
+  "actual_parameter_sha256": "ec824beae42ed06c12339b36a5fc94d52e1c285b2639f2afb1c82c39922add95",
+  "maximum_cell_visits": 2000000,
+  "certificate_seconds": 900,
+  "restore": [
+    {
+      "run": 48132829900,
+      "trigger": "84d93f7cb2c8b46a1fabb6ff92fe83cc2692fd8a",
+      "artifact_id": 16201362179,
+      "artifact_bytes": 32832423,
+      "artifact_sha256": "6b58dc8b66437f88db6b663ade00eb2a1d5b91f4a545095eb479d7ffeebc40b2",
+      "members": [
+        "summary.json",
+        "actual-annulus-exact-input.bin",
+        "rim-unresolved-boxes.txt",
+        "rim-passed-boxes.txt"
+      ]
+    }
+  ],
+  "scope": "The actual two-step-repaired physical field and its complete directed input are frozen bit for bit. Restore all 28494 genuinely unresolved rectangles, preserve all 972056 paid new physical leaves, and raise only the descendant depth ceiling from 26 to 34. No previous successful leaf is tested again, and no original changed-world leaf is inherited."
+}
