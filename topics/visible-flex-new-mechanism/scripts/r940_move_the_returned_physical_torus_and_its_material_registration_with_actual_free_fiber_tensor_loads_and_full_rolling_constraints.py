@@ -44,7 +44,7 @@ def fit(G,need=False,stages=FINE):
     H=[];info=[]
     for i in range(0,len(G),96):
         h,m=center.solve(G[i:i+96],stages=stages,need_load=need);H.append(h);info.append(m)
-    keys=['log_upper','unrestricted_log_lower','soft_value','grad_norm']+(['metric_load'] if need else [])
+    keys=['log_upper','unrestricted_log_lower','soft_value','grad_norm','hyperbolic_center']+(['metric_load'] if need else [])
     data={k:np.concatenate([a[k] for a in info]) for k in keys}
     return np.concatenate(H),data
 
@@ -68,46 +68,68 @@ def audit(shape,x,v,hs,stages=FINE):
     return report,log,H,balanced,info
 
 def spectrum_rows(shape,x,c,v,stages=FINE):
-    W=field(shape,x,v,KNOTS)
-    H,info=fit(gram(W).swapaxes(0,1),True,stages)
-    LL=info['metric_load'];n=len(x);clock=mat.Basis(x)
-    Jw=np.zeros((n,mat.NT,phys.BLOCK));Jm=np.zeros((n,mat.NT,mat.SITES,2))
-    for t,h in enumerate(KNOTS):
+    hs=np.linspace(0.,.7,97);fit_ids=np.arange(0,97,3)
+    W=field(shape,x,v,hs);gg=gram(W).swapaxes(0,1);gg_fit=gg[:,fit_ids]
+    H,info=fit(gg_fit,True,stages)
+    paired,direct,query,sig,ray,val=center.query_loads(gg_fit,gg,H,info,*stages[-1])
+    n=len(x);clock=mat.Basis(x)
+    Jw=np.zeros((2,n,mat.NT,phys.BLOCK));Jm=np.zeros((2,n,mat.NT,mat.SITES,2))
+    for t,h in enumerate(hs):
+        which=np.flatnonzero(query==t)
+        if t%3 and not len(which):continue
+        loads=np.zeros((2,n,2,2))
+        if t%3==0:
+            loads[0]+=info['metric_load'][:,t//3]
+            loads[1]+=paired[:,t//3]
+        loads[1,which]+=direct[which]
         vec,der=clock.field(mat.at(v,h));A=np.eye(2)+der
         w0=shape.scene.six(float(h),x+vec);w1=shape.six(float(h),x+vec)
-        T=W[t,:,1:3];L=2*(LL[:,t]@T)
-        grad=joint.ambient.phys(w0[:,0],shape.centers(float(h)),shape.widths)[1]
+        T=W[t,:,1:3];grad=joint.ambient.phys(w0[:,0],shape.centers(float(h)),shape.widths)[1]
         dg=np.einsum('pid,pbd->pib',A@w0[:,1:3],grad)
-        local=np.einsum('pib,pid->pbd',dg,L).reshape(n,-1)*phys.SCALE
         V=w1[:,[3,4,4,5]].reshape(n,2,2,3)
-        lm=np.einsum('pij,pia,pabj->pb',L,A,V)
-        dm=L@w1[:,1:3].swapaxes(1,2)
-        jac=(clock.v[:,:,None]*lm[:,None,:]+np.einsum('pik,pib->pkb',clock.d,dm))*mat.DM
-        j,b=mat.clock(h)
-        for a,wt in enumerate(b):
-            Jw[:,j+a]+=wt*local
-            Jm[np.arange(n)[:,None],j+a,clock.ids]+=wt*jac
-    return H,info,Jw.reshape(n,-1),Jm.reshape(n,-1)
+        knot,b=mat.clock(h)
+        for typ in (0,1):
+            L=2*(loads[typ]@T)
+            local=np.einsum('pib,pid->pbd',dg,L).reshape(n,-1)*phys.SCALE
+            lm=np.einsum('pij,pia,pabj->pb',L,A,V)
+            dm=L@w1[:,1:3].swapaxes(1,2)
+            jac=(clock.v[:,:,None]*lm[:,None,:]+np.einsum('pik,pib->pkb',clock.d,dm))*mat.DM
+            for off,wt in enumerate(b):
+                Jw[typ,:,knot+off]+=wt*local
+                Jm[typ,np.arange(n)[:,None],knot+off,clock.ids]+=wt*jac
+    info['observed_log']=val;info['query_phase_index']=query
+    info['query_sign']=sig;info['fixed_ray']=ray
+    return H,info,Jw.reshape(2*n,-1),Jm.reshape(2*n,-1)
 
-def fd(shape,x,c,v,Jw,Jm):
+def fd(shape,x,c,v,Jw,Jm,info):
     sel=np.arange(min(5,len(x)));rng=np.random.default_rng(92417)
     cw=rng.normal(size=c.shape)*.31
     mv=rng.normal(size=v.shape)*.21
     dc=cw*phys.SCALE.reshape(-1,3);dv=mv*mat.DM
-    expected=Jw[sel]@cw.ravel()+Jm[sel]@mv.ravel()
-    fd=[]
+    ix=np.r_[sel,len(x)+sel];expected=Jw[ix]@cw.ravel()+Jm[ix]@mv.ravel()
+    q=info['query_phase_index'][sel];u=info['fixed_ray'][sel];sign=info['query_sign'][sel]
+    hs=np.linspace(0.,.7,97)
+    checks=[]
     try:
         for size in (.001,.00035,.00012,.00004):
             sides=[]
-            for sign in (-1.,1.):
-                shape.coeff=c+sign*size*dc;g=gram(field(shape,x[sel],v+sign*size*dv,KNOTS)).swapaxes(0,1)
-                _,ii=fit(g);sides.append(ii['soft_value'])
+            for side in (-1.,1.):
+                shape.coeff=c+side*size*dc;v1=v+side*size*dv
+                g=gram(field(shape,x[sel],v1,KNOTS)).swapaxes(0,1)
+                H,ii=fit(g)
+                out=np.zeros(len(q))
+                for t in np.unique(q):
+                    ids=np.flatnonzero(q==t);U=u[ids]
+                    G=gram(surface6(shape,hs[t],x[sel[ids]],v1))
+                    out[ids]=sign[ids]*np.log(np.einsum('pi,pij,pj->p',U,G,U)/np.einsum('pi,pij,pj->p',U,H[ids],U))
+                sides.append(np.r_[ii['soft_value'],out])
             observed=(sides[1]-sides[0])/(2*size)
-            fd.append([size,float(max(abs(observed-expected)))])
+            checks.append([size,float(max(abs(observed[:len(q)]-expected[:len(q)]))),
+                                 float(max(abs(observed[len(q):]-expected[len(q):])))])
     finally:shape.coeff=c
-    if fd[-1][1]>max(8e-5,float(np.max(abs(expected)))*8e-4):
-        raise ArithmeticError('full fiber world and material derivative '+str([expected,fd]))
-    return dict(physical_and_material_direction=expected.tolist(),centered=fd)
+    if max(checks[-1][1:])>max(8e-5,float(np.max(abs(expected)))*8e-4):
+        raise ArithmeticError('full fit and held phase world/material derivatives '+str([expected,checks]))
+    return dict(physical_and_material_direction=expected.tolist(),actual_query_97=q.tolist(),centered=checks)
 
 def choose(surface,saved,x,rough):
     p=np.vstack((saved['material_time_extrema'][:,1:],x[np.argsort(-rough)[:680]],chart.grid(8,6)))
@@ -174,8 +196,8 @@ def main():
         ids=np.argsort(-r0)[:105]
         x=np.unique(np.vstack([train_x[ids],anchors,sites]),axis=0)
         H,soft,Jw,Jm=spectrum_rows(shape,x,c,v)
-        if gradtest is None:gradtest=fd(shape,x,c,v,Jw,Jm)
-        dc,dv,ds,dt,disc=cone(shape,ev,gc,target,window,shift,soft['soft_value'],Jw,Jm)
+        if gradtest is None:gradtest=fd(shape,x,c,v,Jw,Jm,soft)
+        dc,dv,ds,dt,disc=cone(shape,ev,gc,target,window,shift,np.r_[soft['soft_value'],soft['observed_log']],Jw,Jm)
         lastdirs=(dc,dv,ds,dt);rec=dict(iteration=iteration,cone=disc,attempts=[],accepted=0.);reviews.append(rec)
         base_measure=high.measure(c);mark0=mat.mark(shape,v)[0]
         original=len(anchors)

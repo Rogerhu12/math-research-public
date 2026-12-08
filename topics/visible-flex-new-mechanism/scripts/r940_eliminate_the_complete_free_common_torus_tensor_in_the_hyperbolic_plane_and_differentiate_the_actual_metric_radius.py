@@ -127,3 +127,54 @@ def directed_load_to_world(shape,metric_load):
     """Return tangential six-jet loads for a prescribed Gram covector."""
     tangent=shape[...,1:3,:]
     return 2*metric_load@tangent
+
+def lorentz_matrix(v):
+    return np.stack((v[...,0]+v[...,1],v[...,2],v[...,2],v[...,0]-v[...,1]),axis=-1).reshape(v.shape[:-1]+(2,2))
+
+def target_pullback(data,y,target_load,beta,eta):
+    """Adjoint of the smoothly minimized target itself, at a true phase query.
+
+    target_load is a covector on the material SPD matrix in the original
+    chart. No assumption that the query phase helped define the center.
+    """
+    ref,z,a,x=normalized(data)
+    f,b,grad,Hess,B,(p,q,d0,d,c0,den,work)=model(a,x,y,beta,eta)
+    wi=.5*(p+q);si=.5*(p-q);co=np.cosh(eta)
+    gd=work*(co/den)[...,None]
+    gp=np.einsum('pt,pti->pi',p,gd);gq=np.einsum('pt,pti->pi',q,gd)
+    L=ref.swapaxes(1,2)@target_load@ref
+    H=np.exp(b)[:,None,None]*lorentz_matrix(y)
+    tb=np.sum(L*H,axis=(1,2))
+    E=lorentz_matrix(B.swapaxes(1,2))
+    dy=np.exp(b)[:,None]*np.einsum('pij,pkij->pk',L,E)+.5*tb[:,None]*(gp-gq)
+    k=-np.linalg.solve(Hess,dy[...,None])[...,0]
+    K=np.einsum('pik,pk->pi',B,k)
+    adjK=lorentz_matrix(K*np.array([1.,-1.,-1.]))
+    kwork=np.einsum('pti,pi->pt',work,k)
+    kg=np.einsum('pti,pi->pt',gd,k)
+    plus=np.einsum('pti,pi->pt',gd-gp[:,None,:],k)
+    minus=np.einsum('pti,pi->pt',gd-gq[:,None,:],k)
+    ca=tb[:,None]*wi+.5*beta*(p*plus-q*minus)-wi*(co/den)*kwork
+    cd=tb[:,None]*si+.5*beta*(p*plus+q*minus)-wi*(c0*co/den)*kg
+    zi=np.linalg.inv(z)
+    dD=(co/(2*den))[...,None,None]*(np.exp(-a)[...,None,None]*np.linalg.inv(lorentz_matrix(y))[:,None]-c0[...,None,None]*zi)
+    J=.5*ca[...,None,None]*zi+cd[...,None,None]*dD+(.5*wi*co*np.exp(-a)/den)[...,None,None]*adjK[:,None]
+    ri=np.linalg.inv(ref)
+    return ri[:,None].swapaxes(-1,-2)@J@ri[:,None]
+
+def query_loads(fit_grams,all_grams,target,info,beta,eta):
+    # Any eigenvector of a repeated generalized value supplies a supporting
+    # directional row. The held objective checks both eigenvalues anew.
+    ii=np.linalg.inv(np.linalg.cholesky(target))
+    C=ii[:,None]@all_grams@ii[:,None].swapaxes(-1,-2)
+    val,V=np.linalg.eigh(C);log=np.log(val)
+    n=len(target)
+    flat=np.argmax(abs(log).reshape(n,-1),axis=1)
+    times,indices=flat//2,flat%2
+    j=np.arange(n);lam=val[j,times,indices];sig=np.sign(log[j,times,indices])
+    eig=V[j,times,:,indices]
+    u=np.einsum('pij,pi->pj',ii,eig)
+    uu=u[:,:,None]*u[:,None,:]
+    direct=(sig/lam)[:,None,None]*uu
+    fitted=target_pullback(fit_grams,info['hyperbolic_center'],-sig[:,None,None]*uu,beta,eta)
+    return fitted,direct,times,sig,u,abs(np.log(lam))
