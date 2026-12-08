@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -26,7 +26,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。 提交e2bcabad9ca8f2c63609980dc075206678774dc3。
 
-第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。 本提交。
+第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。 提交13fc518a3e6f480f483cda722b85a3e1af2d2a7f。
+
+第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。 本提交。
 
 ## 正在继续的原对象
 
@@ -34,24 +36,24 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。完整norm3已转实际原±P、±Q的两个范数函数，正查其全部旧弦纤维与Miller正规化。不能只凭Abel和替完整除子。
 
-新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118闭循环稿已根审/独审，待逐篇提交；119全文已收到并作实函数核对，待全局审。
+新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118完整闭循环与原B方向函数已根审/独审并在本提交；119全文已核实际Mumford平移号、范数及Miller线，待全局审。新的generic Kummer选择也说明120候选的首系数可真实停在Uq+1核，正文正在完成。
 
 ## 同步与规则
 
-- public_read_commit: 650deeadd067988e1603ef0ac8e3e0d3aa401e08
-- public_pull_observed_utc: 2026-12-08 19:27:52 UTC
-- private_read_commit: ec8fc1cc2eb2a05cb80a6d293214522c3d5cc065
-- private_pull_observed_utc: 2026-12-08 19:29:32 UTC
+- public_read_commit: 609a3977ad712faa2950cb43ecf0a0676992a7f0
+- public_pull_observed_utc: 2026-12-08 20:32:25 UTC
+- private_read_commit: f2c904028be4b1b663365415c696a83a50eec82b
+- private_pull_observed_utc: 2026-12-08 20:35:07 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误，未伪计为pull。请求随116提交触发现有workflow，run48154663976/job147790667752正在做两库actual pull，须读成功日志后更新以上读头。
+source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误；渠道恢复后两库actual partial clone/pull均成功，完整日志已读，三规则无变、树clean。[source47回执](notes/source-sync47-and-the-complete-exceptional-frame-20261208.md)。run48154663976/job147790667752；下次公/私实际pull应在21:32:25/21:35:07 UTC之前。
 
 native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器离线，20:22探测仍502，恢复后重建两库partial checkout。native可用优先git；每pull只读规则diff并立即执行，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API回退只在native不可用时用，fresh parent与lease，不算actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: 9a916e08466b55fd9c8ef5e665d7aa44cfb68e09
-- api_fallback_checked_utc: 2026-12-08 20:33:51 UTC
+- api_fallback_checked_commit: b80ea28cb464ab333b8cad02e47755efb9886f10
+- api_fallback_checked_utc: 2026-12-08 20:36:44 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

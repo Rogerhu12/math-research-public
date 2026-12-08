@@ -294,3 +294,8 @@
 ## 第117补篇
 
 [第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。](results/R57-one-hundred-seventeenth-supplement-an-auxiliary-prime-level-hilbert-eisenstein-family-for-the-complete-four-colours.md)
+
+
+## 第118补篇
+
+[第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。](results/R57-one-hundred-eighteenth-supplement-the-complete-finite-depth-class-of-the-original-closed-cycle-and-its-exceptional-functions.md)
