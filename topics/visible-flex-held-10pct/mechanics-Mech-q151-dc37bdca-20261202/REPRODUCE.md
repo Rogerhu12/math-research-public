@@ -229,3 +229,7 @@ free50新参数4346 B/75fec5a3…保原frame、初始/17步来源和原optimizer
 `read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d_job.json`保持原c7e9204c…接收器与原e9ff2b18…physical request/f1d8c7f8…job、d3092718…七步前驱。1990 B/e3fb33b5…参数只填完成后的实际16190804519 ZIP身份；同名job501 B/acbd0c8a…绑定其新SHA。接收器在Actions核整ZIP、原381标记、当前NPZ、受理前缀、三列候选和材料/面结果；root只接回小JSON。若原run清单随后被既有发布器归档，仍用固定Git/原来源路径恢复，不制造清单。
 
 先读这份实际结果，随后再填已存486的inner_request、received、expected_parent_execution与后继pure来源；本批不启动额外物理、诊断或精度门。
+
+## 493：657实际短轮次的原pure
+
+使用`read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d_job.json`。1662 B/44fec5df…计划保原489物理job6abf682b…、c08862f3…物理计划和487实际恢复5313f3b1…，仅将原1197 B模板的expected_execution/archive填为已观察的489原ZIP。原e3229e5e…入口将真实producer交给0469c139…接收器，按原来源、前缀、当前NPZ及材料工作核对；不新增积分、平衡或验收门。具体运行中断原因待读保存的STOP，不以workflow failure替代数值诊断。下一续算必须使用该档实际恢复对象。

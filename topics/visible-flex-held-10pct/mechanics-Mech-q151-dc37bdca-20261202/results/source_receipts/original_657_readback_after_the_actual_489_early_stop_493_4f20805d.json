@@ -1,0 +1,136 @@
+{
+  "schema": "q151-original-657-readback-after-actual489-early-stop-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 493,
+  "archive": {
+    "run_id": 48111764454,
+    "job_id": 147638575763,
+    "source_commit": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+    "archive_id": 16191174884,
+    "archive_name": "q151-extension-48111764454-1-H080-soft-sync90-657-from-11-steps-and-the-1501-tile-trial",
+    "archive_bytes": 4343468,
+    "archive_sha256": "9d41f81eae8d4f70d1644975020c372cbc409f6b1fe3333384c40f8352415342"
+  },
+  "producer": [
+    "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+    "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+  ],
+  "reader": [
+    "scripts/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+    "e3229e5ead5c8fbe7ee3364bdf0ec98ecf294f687726f680265a2e21d53cb875"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.json",
+    "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_sync90_657_continue_11_accepted_steps_and_the_1501_tile_trial_4f20805d_job.json",
+    "6abf682ba31392445512d93dc5f8313034f6d756d630d0c2f808342a14625f8e"
+  ],
+  "previous_restore": [
+    "results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "5313f3b193d71a1defed4d41a9a4c9123d1bf849976a3f39a8d36ea1c4d23656"
+  ],
+  "files": [
+    {
+      "path": "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
+      "bytes": 1662,
+      "sha256": "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe",
+      "git_blob": "cdac0a5d0aae57b20154f6f0b4b960e49a700109",
+      "ref": "e73a6703082ab763691b63ef0632f1c4436be931"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d_job.json",
+      "bytes": 479,
+      "sha256": "c75c8e6841028c22b843e028a6317d363485d7163cb75ed2906f1537265aa616",
+      "git_blob": "5905e0afc16b68bdcbec8724e390a0df5c61d699",
+      "ref": "e73a6703082ab763691b63ef0632f1c4436be931"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 615,
+    "sha256": "237f0aed9bf85e250222a08475f62fecb06401512c1347cbe09bb0c0c5822c08",
+    "git_blob": "c53fe97a8d302b3750d39908d1efb398242fa991"
+  },
+  "execution": {
+    "run_id": 48111764454,
+    "job_id": 147638575763,
+    "source_commit": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+    "step7_started_utc": "2026-12-08T17:06:35Z",
+    "step7_completed_utc": "2026-12-08T17:16:16Z",
+    "step7_conclusion": "failure",
+    "steps10_and11": "success",
+    "step12": "failure",
+    "actual_stop_cause": null
+  },
+  "previous_only": {
+    "accepted_steps": 11,
+    "projected_inf": 48.597569247757285,
+    "current_trial_uniform": [
+      1501,
+      2218
+    ],
+    "actual_new_field": null
+  },
+  "binding": "Only actual execution and archive fill the existing1197-byte prepared request; original e3229e5e reader,0469 receiver,8fe09066 producer,c08862f3 plan and487 previous restore remain unchanged.",
+  "next": "Receive the actual STOP, current accepted state and retained material work before choosing a continuation. No timeout, new accepted step, completed tile, residual or physical instability is inferred from the early workflow failure.",
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147654305343,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
+    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
+    "source": {
+      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
+    },
+    "next_request_target_job_id": 147654305343,
+    "next_request_utc": "2026-12-08T17:57:00Z"
+  },
+  "validation": {
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "new_scientific_convergence_claim": false,
+    "original_seven_local_gates_plus_265_275_unchanged": true,
+    "binary_data_not_transferred_through_connector": true
+  },
+  "other_actual_execution": {
+    "return310_pure": {
+      "run_id": 48119873144,
+      "job_id": 147667326041,
+      "source_commit": "4580d2060ee68b60e5c150e5412d9bcfce24b91f",
+      "step7_started_utc": "2026-12-08T17:46:22Z",
+      "step7_completed_utc": "2026-12-08T17:46:24Z",
+      "step7_conclusion": "success",
+      "step12_at_1746": "in_progress",
+      "actual_new_field": null
+    },
+    "batch491": {
+      "run_id": 48115693695,
+      "source_commit": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
+      "jobs": [
+        {
+          "job_id": 147652551410,
+          "case": "H080-fixed-free50",
+          "step7_started_utc": "2026-12-08T17:24:38Z"
+        },
+        {
+          "job_id": 147652551456,
+          "case": "H040-soft-free270",
+          "step7_started_utc": "2026-12-08T17:25:00Z"
+        },
+        {
+          "job_id": 147652551518,
+          "case": "H080-soft-free275",
+          "step7_started_utc": "2026-12-08T17:28:01Z"
+        }
+      ],
+      "all_step7_in_progress_at_1746": true
+    }
+  }
+}

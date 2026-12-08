@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-657-accepted-field-and-retained-material-after-489",
+  "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
+    "--plan-sha256",
+    "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

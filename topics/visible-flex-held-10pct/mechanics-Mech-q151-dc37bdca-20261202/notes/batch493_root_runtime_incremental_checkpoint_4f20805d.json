@@ -1,0 +1,101 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 493,
+  "previous_increment": {
+    "ref": "4580d2060ee68b60e5c150e5412d9bcfce24b91f",
+    "path": "notes/batch492_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 4602,
+    "sha256": "65dc09bf73182f250d2b442235cdc89bbf6abe82771bac936413148bedd4438a",
+    "git_blob": "6e19f135f6435668fc828ab37b74b4124d951bba"
+  },
+  "receipt": {
+    "path": "results/source_receipts/original_657_readback_after_the_actual_489_early_stop_493_4f20805d.json",
+    "bytes": 5652,
+    "sha256": "0f187fa376435305574f3b287af90a4cf74cc932cb390e5b1d1b395faaaa78c3",
+    "git_blob": "a2619295602f182a6c42ddd3614ce48fbc9a5d64"
+  },
+  "science_files": [
+    {
+      "path": "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
+      "bytes": 1662,
+      "sha256": "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe",
+      "git_blob": "cdac0a5d0aae57b20154f6f0b4b960e49a700109",
+      "ref": "e73a6703082ab763691b63ef0632f1c4436be931"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d_job.json",
+      "bytes": 479,
+      "sha256": "c75c8e6841028c22b843e028a6317d363485d7163cb75ed2906f1537265aa616",
+      "git_blob": "5905e0afc16b68bdcbec8724e390a0df5c61d699",
+      "ref": "e73a6703082ab763691b63ef0632f1c4436be931"
+    }
+  ],
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99936,
+      "sha256": "86fe7a8d726de0cd0936c2d132cee3a557a4a7d4f1f016c163a1a2754a42762c",
+      "git_blob": "9b68b1718ca6fcc14f53782fce5ab7366f337874"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 27763,
+      "sha256": "cba23f2cd808693886fd511aacf70703f6062354b9cab0613e904f1baeb1d660",
+      "git_blob": "d72d25d083f99b681c8a117b78e1e1fe841af683"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 34523,
+      "sha256": "17a7d0527f19f27c1dc7bdcabb1f1d97e590867375f5c47c45d6384a4023d288",
+      "git_blob": "84ceb7317f17863b58cfa8da6c4e5721c66f358d"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 3731,
+      "sha256": "3f9dc78c25fd7f8765d0bcce1837a7cd911dd4a70078f708e3697d902b257b26",
+      "git_blob": "b2b841dbbd8ca5b0c15d3c92ea816cb69cbd018d"
+    }
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 615,
+    "sha256": "237f0aed9bf85e250222a08475f62fecb06401512c1347cbe09bb0c0c5822c08",
+    "git_blob": "c53fe97a8d302b3750d39908d1efb398242fa991"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147654305343,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
+    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
+    "source": {
+      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
+    },
+    "next_request_target_job_id": 147654305343,
+    "next_request_utc": "2026-12-08T17:57:00Z"
+  },
+  "baseline": {
+    "commit": "4580d2060ee68b60e5c150e5412d9bcfce24b91f",
+    "engineering_tree": "0fc2c20e9a040a0db96ff1d0976bfdbf41aa8232",
+    "engineering_bytes": 199804452,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "new_execution": null,
+  "next_native_retry_utc": "2026-12-08T18:02:00Z",
+  "remaining": "Receive actual657 STOP/current/work and actual310 pure. Continue original seven local gates plus265/275; no new gate.",
+  "api_backoff_resolved_utc": "2026-12-08T17:32:13Z"
+}

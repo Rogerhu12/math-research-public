@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 492,
+  "batch": 493,
   "jobs": [
     {
-      "name": "read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation",
-      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "name": "read-H080-soft-sync90-657-accepted-field-and-retained-material-after-489",
+      "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d.json",
+        "{task}/parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
         "--plan-sha256",
-        "e3fb33b5a37a4d6e78fec48b5a29917ba22add3691f24acb505141a5b5438ac6",
+        "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe",
         "--grid-dir",
         "{grid}",
         "--out",
