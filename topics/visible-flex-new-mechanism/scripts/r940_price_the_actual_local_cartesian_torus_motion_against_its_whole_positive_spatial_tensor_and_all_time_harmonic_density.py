@@ -20,7 +20,8 @@ class NonlinearFamily:
         from endpoint_motion_transfer import build_checker
         self.endpoint_checker=build_checker(path)
         self.model=self.parent.model
-        self.field=dict(np.load(path/'actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz'))
+        self.field_member=getattr(self,'field_member','actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz')
+        self.field=dict(np.load(path/self.field_member))
         self.shape=tuple(self.field['shape'])
         self.cap=float(self.field['cap'])
         self.original=np.load(path/'actual-whole-compact-endpoint-corrected-torus-samples.npz')
@@ -56,6 +57,7 @@ class NonlinearFamily:
             raw=self.parent.jets(t,query);work=self.parent.jets(t,self.work)
             draw=E.Basis(query,*self.shape,2).jets(field);dwork=self.work_basis.jets(field)
             op=PeriodAreaReturn(work,np.zeros_like(work),B,1.,(67,73))
+            period_target=op.target.copy()
             phase=self.parent.model.world.get(t);outer,ret,_=self.parent.frame(t)
             arrays=dict(core=phase.c.reshape(81,89,3),chart=phase.chart.reshape(*phase.sh,2),shift=phase.shift,
                         first_mobius=phase.b,normal_field=(phase.h[:,None]*phase.n).reshape(8,10,3),
@@ -67,6 +69,7 @@ class NonlinearFamily:
                 if h==0.:
                     actual=raw;error=0.;a=np.zeros(6)
                 else:
+                    op.target=period_target+h*np.asarray(sparse.get('shared_period_area_increment',np.zeros(3)))
                     a,res,_=op.return_to_target(work+h*dwork,B,1.)
                     actual=Retract(raw+h*draw,B,1.).apply(a);error=float(np.max(abs(res)))
                 whole_return[j].append(a.copy())
