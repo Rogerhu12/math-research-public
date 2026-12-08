@@ -240,3 +240,4 @@
 - [Whole intrinsic curvature and its derivative from actual world and material-weight two-jets](results/R940-curvature-of-a-material-partition-of-actual-phase-metrics-uses-only-the-complete-world-two-jets.md).
 
 - 第九物和g固定。只细分侧壁[.985,.992]、[.992,.997]，原解在新点差−3.9183；八分真解两独立半面积107.213312/107.234513均过严格区间，L²=.12771/.13286。真连续全g、全管仍欠。[两格全积分与回执](results/R940-two-enriched-Green-spaces-localize-the-fixed-ninth-sphere-area-defect-to-two-actual-side-cells.md)
+- [Four physical steps under the spatial target curvature and actual tensor constraints](results/R940-four-physical-updates-and-a-spatially-weighted-common-target-reduce-the-full-torus-peak-with-an-independent-curvature-check.md).
