@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1396（原分裂首位的一个固定 CM 中心与线性数量的独立输入系数）**。在实际单一模参数映射下，保留全部超奇异像和 Miller 常数，将原首位写为固定 CM 曲线 O 处一个精确剩余。完整最高阶系数保留；有理性和 Padé 恢复把独立局部输入或饱和模 p² 高权截面输入压到 O_N(p)，未据此宣称无限多素数非零。[完整证明](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
+
 - **R1394（判别式十五 Shimura 曲线上的有理平方根及普通、超奇异原位点的共同全局序列）**。同一真实旧向量的局部积分、三处整特征线与复共轭给出固定有理数 b_n 及 Q(√−2) 中范数一的 V_n。完整周期、Euler 因子和惰性 signed 比较把两类充分大素数的坏情形同时压到 V_{2(p−ε)k}≡1 mod p^{2(1+v_p(k))}；尚未证明该同余在无限多个研究素数失败。[完整证明](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)。
 
 - **R1395（原分裂环面导数的固定 Hodge 类与全深度整恢复）**。原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。同号补篇在固定曲线的单点补集上用 $O_N(p^r)$ 个有理输入恢复精度 $p^r$ 的结果；有限极点组的二类积分系数在极限中均为零，原导数仍由余下的代数数极限决定。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
