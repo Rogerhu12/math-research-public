@@ -1,7 +1,7 @@
 """Move the physical image, its two material coordinates, and one common
 tensor in a single conic step. All acceptance tests evaluate the actual field.
 """
-import json
+import json,time
 from functools import lru_cache
 import numpy as np
 import scipy.sparse as sp
@@ -10,6 +10,7 @@ from scipy.spatial import ConvexHull
 from scipy.spatial.distance import pdist
 import r940_solve_the_full_registered_torus_tensor_in_two_positive_periodic_material_coordinates_and_one_free_spatial_common_metric as material
 import r940_differentiate_the_same_torus_tensor_in_the_complete_world_field_both_material_coordinates_and_the_free_common_metric as response
+import r940_exchange_local_time_and_material_spectral_maxima_on_the_saved_complete_torus_tensor as exchange
 import r940_minimize_the_actual_quadratic_tangent_gram_on_a_world_step_after_a_finite_torus_material_relabeling as ray
 import r940_bound_all_spatial_and_time_derivatives_of_the_returned_dyadic_positive_torus_material_map as atlas_bounds
 post=material.post
@@ -163,10 +164,12 @@ def choose_sites(layout,metric,v):
     return np.array(sites)
 
 def main():
+    start=time.monotonic()
     raw=material.World()
     saved=phys.read('whole-torus-and-one-common-physical-spd-metric-after-free-material-cones.npz')
-    old=Registered(raw,saved)
-    metric=saved['common_coeff']/int(saved['unit'])
+    chosen,chosen_q,contacts,parent_selection=exchange.select_saved(raw,saved)
+    old=Registered(raw,dict(material=chosen,unit=material.Q))
+    metric=chosen_q/material.Q
     v=np.zeros((material.NT,material.NX,material.NY,2))
     pilot=frozen_layout(raw,old,np.linspace(0,.7,11),chart.grid(51,23))
     sites=choose_sites(pilot,metric,v)
@@ -174,6 +177,7 @@ def main():
     new=NewShape(old,sites,width);phys_size(len(sites));c=new.coeff.copy()
     train=frozen_layout(raw,new,np.linspace(0,.7,25),chart.grid(60,24))
     held=frozen_layout(raw,new,np.linspace(0,.7,37),(chart.grid(83,31)+[.173/83,.213/31])%1)
+    fine=frozen_layout(raw,new,np.linspace(0.,.7,81),(chart.grid(113,47)+[.313/113,.411/47])%1)
     te=Evaluation(new,np.linspace(0,.7,17),98,38,55,27)
     fe=Evaluation(new,np.linspace(0,.7,41),135,43,91,45)
     target_data=te.invariants(c)
@@ -183,37 +187,51 @@ def main():
     shift=fe.measure(c).translate(material.TIME,np.zeros((material.NT,2)),12,40)
     den0=fe.density(c,shift);den=den0
     geo0=fe.geometry(c);geo=geo0;peak0=held.evaluate(v,metric)[0];peak=peak0
-    mark0,_=material.mark(new,v);logs=[];history=[]
+    mark0,_=material.mark(new,v);logs=[];history=[];fine_cost=parent_selection['selected_peak']
     print('INITIAL',geo0,peak0,den0,'marks',mark0,flush=True)
     for it in range(5):
+        if it and time.monotonic()-start>5800:break
         tr,e,rows,H=train.evaluate(v,metric,True)
         audit,he,hr,HH=held.evaluate(v,metric,True)
+        fb=exchange.bank(fine,v,metric);fresh=exchange.peaks(fine,fb,22)
+        centers,vals,levels=exchange.refine(raw,new,v,metric,fresh)
+        contacts=np.unique(np.vstack((contacts,centers)),axis=0)
+        hot=frozen_layout(raw,new,np.unique(contacts[:,0]),np.unique(contacts[:,1:],axis=0))
+        hotv,eh,rh,ch=hot.evaluate(v,metric,True)
+        fine_cost=max(fine_cost,float(fb.max()),float(vals.max()),hotv['peak'])
         model=Coupled(new,te,geo,target,window,shift)
-        dv,dq,dt,detail,z=material.cone_direction(train,v,metric,max(tr['peak'],audit['peak']),
-            (e,rows,H,60,24),[(held,he,hr,HH,material.held_rows(he,100))],trust=.75,coupled=model)
+        dv,dq,dt,detail,z=material.cone_direction(train,v,metric,max(tr['peak'],audit['peak'],fine_cost),
+            (e,rows,H,60,24),[(held,he,hr,HH,material.held_rows(he,100)),(hot,eh,rh,ch,material.held_rows(eh,min(200,eh.shape[0]*eh.shape[1])))],trust=.75,coupled=model)
         dc=z[:phys.NPHYS].reshape(c.shape)*phys.SCALE.reshape(-1,3)
         dtar=z[phys.ITARGET:phys.ITARGET+3]*phys.TARGET_SCALE
-        rec=dict(step=it,predicted_log=dt,conic=detail,attempts=[],accepted=0.)
+        known_before=len(contacts)
+        rec=dict(step=it,predicted_log=dt,conic=detail,attempts=[],accepted=0.,entering_full_peak=fine_cost)
         for a in (1.,.55,.3,.16,.08,.035,.012):
+            if time.monotonic()-start>6500:break
             vw=np.rint(material.Q*(v+a*dv)).astype(np.int64);v1=vw/material.Q
             q1=np.rint(material.Q*(metric+a*dq))/material.Q
             if chart.integral_det(vw)<=0 or material.positive_metric(q1)<=0:continue
             m0,m1,m2=ray.assemble(held,v1,q1,new,c,a*dc,material,ambient)
+            hz=ray.assemble(hot,v1,q1,new,c,a*dc,material,ambient)
+            m0,m1,m2=[np.concatenate((m.reshape(-1,2,2),u.reshape(-1,2,2))) for m,u in zip((m0,m1,m2),hz)]
             multiplier,ray_score,spectral_interval=ray.minimum_on_sampled_ray(m0,m1,m2)
             rec['attempts'].append([a,'whole physical ray',multiplier,ray_score,spectral_interval])
             candidates=[]
             for u in sorted(set([multiplier,0.,.25,.5,.75,1.,.5*multiplier,.5+.5*multiplier])):
                 l,m=ray.eigen(m0+u*(m1+u*m2));value=ray.maximum_log(l,m)
-                if value<peak['peak']-8e-7:candidates.append((value,u))
+                if value<fine_cost-8e-7:candidates.append((value,u))
             for predicted,multiplier in sorted(candidates):
+                if time.monotonic()-start>6500:break
                 c1=c+a*multiplier*dc
                 # The smooth time interpolant is convex between adjacent coefficients.
                 if post.pr.lip(c1,width)>.55:continue
                 new.coeff=c1
                 ss=held.evaluate(v1,q1)[0]
-                if abs(ss['peak']-predicted)>3e-9:raise ArithmeticError('quadratic ray disagrees with the fresh six jets')
-                if ss['peak']>=peak['peak']-8e-7:
-                    rec['attempts'].append([a,'full material tensor',ss['peak']]);continue
+                hh=hot.evaluate(v1,q1)[0]
+                local=max(hh['peak'],ss['peak'])
+                if abs(local-predicted)>3e-9:raise ArithmeticError('quadratic ray disagrees with both fresh six-jet banks')
+                if local>=fine_cost-8e-7:
+                    rec['attempts'].append([a,'full material tensor',local]);continue
                 gg=fe.geometry(c1);saved_gap=gap(geo)
                 required=min(.0007,saved_gap-.00002) if saved_gap>0 else saved_gap+min(.0002,-.1*saved_gap)
                 mv,_=material.mark(new,v1)
@@ -225,11 +243,20 @@ def main():
                 hm=fe.measure(c1);shift1=hm.translate(material.TIME,shift,12,40);f=hm.price(material.TIME,shift1,12,40)
                 if f['value']>den['value']+2e-6 or f['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00010:
                     rec['attempts'].append([a,'whole positive density',f]);continue
+                trial_grid=exchange.bank(fine,v1,q1)
+                pl=exchange.peaks(fine,trial_grid,16)
+                cl,cv,lv=exchange.refine(raw,new,v1,q1,pl)
+                verified=max(local,float(trial_grid.max()),float(cv.max()))
+                if verified>=fine_cost-8e-7:
+                    i=int(np.argmax(cv));contacts=np.unique(np.vstack((contacts,cl[i])),axis=0)
+                    rec['attempts'].append([a,'new actual material-time extremum',verified,cl[i].tolist()]);continue
+                fine_cost=verified;contacts=np.unique(np.vstack((contacts,cl)),axis=0)
+                rec['confirmed_full_peak']=verified
                 c,v,metric,shift=c1,v1,q1,shift1;target=target+a*multiplier*dtar;geo,den,peak=gg,f,ss
                 history.append(np.r_[c.ravel(),v.ravel(),metric.ravel()]);rec['accepted']=a;rec['physical_scale']=a*multiplier;break
             if rec['accepted']:break
         new.coeff=c;logs.append(rec);print('STEP',it,rec,'kept',peak,geo,den,flush=True)
-        if not rec['accepted']:break
+        if not rec['accepted'] and len(contacts)==known_before:break
     fine=frozen_layout(raw,new,np.linspace(0,.7,81),(chart.grid(113,47)+[.313/113,.411/47])%1)
     fine_metric=fine.evaluate(v,metric)[0]
     audit=Evaluation(new,np.linspace(0,.7,65),168,55,115,55)
@@ -239,14 +266,14 @@ def main():
     six=np.array([out.transform(h,v,True).reshape(96,32,6,3) for h in out.hs])
     mid=np.eye(2)+material.symmetric(out.bs.field(metric)[0]);H=out.frame@mid@out.frame.swapaxes(-1,-2)
     marks,mk=material.mark(new,v)
-    result=dict(inherited_chart_bounds=atlas_bounds.quantitative_map(saved['material'],int(saved['unit'])),additional_chart_bounds=atlas_bounds.quantitative_map(np.rint(v*material.Q).astype(np.int64),material.Q),initial_density=den0,final_density=den,held65_density=full_density,initial_geometry=geo0,
+    result=dict(selected_saved_parent=parent_selection,continuous_extremum_search_peak=fine_cost,inherited_chart_bounds=atlas_bounds.quantitative_map(chosen,material.Q),additional_chart_bounds=atlas_bounds.quantitative_map(np.rint(v*material.Q).astype(np.int64),material.Q),initial_density=den0,final_density=den,held65_density=full_density,initial_geometry=geo0,
         final_geometry=geo,held65_geometry=fine_geo,geometry_fine_margin=gap(fine_geo),initial_held_tensor=peak0,
         final_held_tensor=peak,fine81_tensor=fine_metric,modulus_area_65=am.tolist(),initial_free_mark=mark0,
         final_free_mark=marks,witness_index=mk,accepted=len(history),held_geometry_yields_numeric_screen=True)
     np.savez_compressed('joint-world-common-metric-and-positive-charts-on-the-real-torus.npz',
         six=six,phase=out.hs,material=np.rint(v*material.Q).astype(np.int64),common_coeff=np.rint(metric*material.Q).astype(np.int64),
         world=c,time_knots=material.TIME,sites=sites,widths=width,common_metric=H.reshape(96,32,2,2),
-        unit=material.Q,reference_times=material.TIME,density_shifts=shift,history=np.asarray(history),earlier_material=saved['material'],**model.pressure)
+        unit=material.Q,reference_times=material.TIME,density_shifts=shift,history=np.asarray(history),earlier_material=chosen,material_time_extrema=contacts,**model.pressure)
     with open('actual-simultaneous-world-material-and-common-tensor-steps.json','w') as f:
         json.dump(dict(summary=result,iterations=logs),f)
     print('RESULT '+json.dumps(result,separators=(',',':')))
