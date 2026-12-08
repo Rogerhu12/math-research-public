@@ -31,14 +31,14 @@ native **47936223960/J147037450060** 每20min真双partial pull；触 **646cdcab
 三J末 **.5903267217071441/.5664952929301421/.5783518439174498**。全部原物形/硬g/网与全场有限焦过，D9.412364419488528、r.9422364419488528、焦min.000455415；旧Q诊断g峰.3437232。
 父art **16125058833/300144034B/043a97042e8a1f1347f7f44fef24ba64158471575fa35884640f4fd71d023144**；member complete-actual-three-pressure-sphere-with-full-field-finite-focal-safeguards.npz，checkpoint latest-global-physical-coefficients.npz，13268/9717站；latest-global-world-load-{0,1,2}.npz已含全部材映射。
 四接受因子.06125/.030625/.00765625/.0002392578125。末12个试物三价全降/真几何全过，只最粗135426 P1图1–2反面，两细270594/540930始终正。旧拒步保持拒绝；后继从真正接受末态保两细J/G不重PDE，粗失定向降诊断，非真统一化否证。
-新两细触 **cf00e5e7fa85c4936f434465081c90e02a1a4f72**，源645c61b5/40e1b897，hostee2984d6/adf60e62；全部原物理/硬门及两细图新定向/度数门保持。导出原Q六迹直接复制，消除未变Q的逆二喷舍入。
+两细首47967580191/J147145150078为0步，pilot InsufficientProgress非不可行证明。[原回执及正则化](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md)：1e−8→1e−4，新触619962f4、核8c92f6d8；全部原solver/锥/物理/硬门不降。驱动40e1b897，原Q六迹直接复制。
 
 ### 真实有限硬形与新C²盘
 
 [有限硬偏移凸焦](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)45dd6647：b=H(k1)−H(k0)，外回溯须重算H，不能αb冒硬g。独立 **47963538205/J147131664377**运行，触250d4b82；核b48e5b1a、驱动60668979、hostac735b63，未有新接受结论。
 [两真盘径规方程及新实现](notes/2026-12-08-direct-radial-metric-construction-on-the-two-true-C2-material-disks.md)：原n64工件16124981220，真极点rank2/开柱领/弱座，D9.41032但κ1.19525、反球缺.006660，初物不具足够管。
-root几何phase-I **47965749076/J147139036756**，源0b4fd4f5、触2187936c；直接物形＋36径规列 **47966983405**，源be6344f0、触0c40e65d。同一完整C²函数每点48局部真列，whole212482站，每步真实全域重价；旧4拟合不重做。
-[不可行父的真实焦epigraph界](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md) **248fa507/8b19988f**：r′|κ′|≤1+e/(1−a₀)²，绝不把e>0称可行。
+root几何phase-I **47965749076/J147139036756**，源0b4fd4f5、触2187936c；直接物形＋36径规列 **47966983405/J147143171094**，源be6344f0、触0c40e65d。同一完整C²函数每点48局部真列，whole212482站，每步真实全域重价；旧4拟合不重做。
+[不可行父的真实焦epigraph界](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md) **248fa507/1e350536**：r′|κ′|≤1+e/(1−a₀)²，绝不把e>0称可行。
 B另给严格reach.89/D<8.856新初球，并推进整Green全局价；[原面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)28aa7cce仍需真裸管与完整凸腰。
 
 ## B global：完整静球与实际面积形导
