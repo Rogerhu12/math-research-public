@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。任原p≡5mod6、3∥p+1，把真实p+1邻点分三色，原二标签经共同三kernel差给每色κ=mκ(R)。所选色场不含原2根且精确torsion条件时真色和无限阶；δ1以B4自足rank0全付，δ−3仅留t/t+1∈2Q³。原p好二扭以色场p真歧/原2根场未歧覆盖δ=K五域支。两个实际Fourier点在D=Q√−3d_K的明确B_{b/d²},B_{bd²}下降；K≠Q√−3两点都无限阶、非平类时在Dζ3非同源。包含整J、孤立首层及11mod12；未冒称几何非同源或所有torsion例外已消。
+
 - **R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors**（已证明）：[完整证明](results/R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors.md)。五域孤立p≡5mod12的实际C±上，全部pole四类型及2/3/p/d/∞局部像精确计算；任意普通Cl的V±、有限矩阵D±给两Selmer。Cassels有向差s+−s−=a−b+η+e，原邻点rank≥1给各单边rank门，t0两核各自非零。h(F−)素3时两模24的小矩阵都撤实单位测试，双split pole任意多仍平衡方阵必奇异；p17单pole给真实unit消去后的明确三次剩余。含9部class、负3局部所有例与真实a3约束，无数值p扫描，无Sha假设。
 
 - **R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen**（已证明）：[完整证明](results/R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md)。同一实际W_p的γ若非立方，给唯一S3三次域T，discT=d_k f²且f|18；所有真实split pole与非3倍正J接触在T全裂，minus ray class生成遂迫Y_p∈6。任ordinary正J接触的CM Frobenius同一m，若真层P∤m也全裂，故多原p失败乘积∏P|m≤√(4q/3)，阈值q<3P²/4。原2标签Newton严格给v₂J<8时W_p在Q₂可三除，含ordinary0；并3处虚单位，普通Cl(F)[3]=0检验撤掉相应2/3不分裂限制。非零类和全局rank0均未冒称。
