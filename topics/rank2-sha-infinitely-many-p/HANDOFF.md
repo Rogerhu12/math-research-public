@@ -23,3 +23,37 @@ R1402已合并任意有限阶居中原函数完整补篇：[正文](results/R140
 实际原生同步：2026-12-08T11:31:58.840771+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **a7b4500751ee11a27fd25862dc5fd8cf3db2d3f9**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T11:32:11.651003+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **9edd75d0bd18ffcc35cf8b7d124d3889ddcb1b34**，两 README diff 均为空。
+
+R1404正文在已登记4a9bb1999153bbf6e7abe358feb034af9fd165dc上合并两个完整补篇：[特征零全对数矩](notes/2026-12-08-the-entire-physical-logarithmic-moment-on-the-first-etale-kernel.md)、[实际曲率覆盖与有限对数非零](notes/2026-12-08-the-ordinary-curvature-cover-and-its-actual-first-layer-residues.md)。全导数仅需原p−1个étale点，余项每j具有至少j−v_p(j)的赋值；固定Euler resolvent无代数解，其模p曲率覆盖恰原V-isogeny，每层残数为原b_Q^p。通过对侧低阶展开与抽象有理乘法模，再在原物理位用Baker–Brumer，得到有限logform𝔅_p对每充分大所选p确实非零，但只知原logγ·H′≡𝔅_p模p²；尚无赋值一或全余项不抵消的无穷素数证明。
+
+实际原生同步：2026-12-08T11:33:59.329974+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **4617a3848007f536ca276f001b5dab564cb7c572**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:34:20.485772+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **9767b4494ffa1239fb457785d7a23716885b9ef1**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:34:38.742613+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **26f6784453a770a5310a4f63fc9c6f00ea8ed2b9**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:34:55.103955+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **d89c8c63da357b393be032eafecf5848768a2a12**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:35:11.564041+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **f016ea45bd70ba176f87bae14160557227ccb1d9**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:39:21.365651+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **416b602ea997925af2644309db44b115861b6be5**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:39:38.107965+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **694e6da4b572982c4574077bb476d04170c99fcb**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:39:57.273974+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **acc9ab1bff6ff1e2eb48f60f6278c8c6ee290a22**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:40:16.900767+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **ce0f02e32faf9434d1c2276ccf3524e396bac100**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:40:59.079199+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **4e58bd1f325cd3319aa80f79cea08208f8b9342a**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:41:46.366754+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **12849686ae69e6d4263df8f17b378c897baead14**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:42:04.901901+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **14a1c7f8f6f1680065480e6d6666fd625e0d6b89**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:42:25.741755+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **5b893e907b470e3acbc71c54a80c49cd709fb33b**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:42:48.801743+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **975a68b59fbf918ec082685a03515a0df6b32702**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:43:33.757828+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **dc850757693b84b5a6c036106671da3c6a89afcb**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:44:17.613818+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **e534feef6b0503dd6d8d54653a1d0f2cec33d7b3**，两 README diff 均为空。
