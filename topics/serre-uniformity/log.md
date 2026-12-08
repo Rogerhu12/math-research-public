@@ -280,3 +280,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 唯一真实S₃二标记给C_{−η}一个固定三次F及K/k的显式norm，另一C_η/z给固定k/Q norm；良prime任何接触阶都保root permutation，split的C_{−η}全部分裂二挠，inert另一槽赋精确v(z)。2∥N错扭槽由原二标记将trace从N/2提高至N，s≡3(4)再至2N；d11的实际3-contact给η和mod27。4|N必η=(−1)^h已自动，明确不另算排除。
 核验：b1a3ab79全文root/height独审；root独立展开三根积及两norm常数，S₃ centralizer、真实2标记、d11点数/c₆余式及level4 FY/degree-d扭同源全核。2∥N两倍trace与norm下界用同一槽。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-prime-to-six-divisibility-of-the-original-mark-and-the-denominator-of-j.md完整证明及五表同步。
+任号∆、全部square/cube类，原R非挠则其整个prime-to6自由content m′满足(m′)²≤A(1+log denJ)，A绝对有效。精确同一S经≤6次域缩到固定B1，finite depth与ψ_n product formula给h(P)≪L+logn；固定曲线有效bounded-degree高度下界，David/BS两period线性型消去可变K/∆依赖。整J因此连孤立大p的R可除性也绝对有效有界；不强迫实际p必须除R。
+核验：4277cf6c全文root/height/kummer独审；root直接读BS4.2/(7)–(9)、David2.1及p11首remark去condition1，固定good2/3、全共轭等模、有效Northcott枚举/退出与log⁸吸收逐核。
+实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
