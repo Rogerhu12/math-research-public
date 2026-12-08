@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-original-rotation-character-and-all-other-quotient-field-conductors**（已证明）：[完整证明](results/R2119-one-original-rotation-character-and-all-other-quotient-field-conductors.md)。任J与原分母，以一实际(p,k)的真旋转角色ω检测整个实际商域合域；d≤√log(3L)、p≤L^a时每δ∈W(L)去1/χk均有效Dδ≥cL^(4+c0)，无类数或立方支持代价，真pole全不能检测。一般仍有L≪(dpD)^C。两不同真实锚且d_i,p_i≤L^a时，Page至多一例外及p47唯一偶分支消去全部例外，所有非平δ同界；无scale则每整组P≪H^C+V^(1/(4+c0))。维数u给V≫L^((2−2^(1−u))(4+c0))；真实邻居无≤4h短关系。类数三锚使单锚参数绝对固定；若[J−1728]=[c∏≤4真实素]，任大小/任J，全组P有效≪(1+|c|)^(1/c0)，两锚版为H,c的有效多项式界。孤立任大p仍留。
+
 - **R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets**（已证明）：[完整证明](results/R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets.md)。0<J<1728、S0空且原分子cube时，单一真实pole类b留下m=P/b。其远离原分子的每n|m有canonical根迹a/c、c^n=H，完整整数Qn为有号cube且2c−a=4w³；任p1 mod3全部层皆在此范围。真实t模9给p4/7 mod9全层入b（v3J≥6），一般q给带H^(1−n)的准确cubic符号；自身p接触另精确Qp^j=p^j y³并保p^(−2j)校正。四CM原普通纤维固定J剩余，对同一全部divisor集合给31/17非平剩余发生总≤2、9/21总≤1，含重复深度；未通过的所有原层同时落入同一类阶，不扩大原p扫描。任大类阶及通过余类仍留。
 
 - **R2119-strict-fourth-power-saving-for-the-actual-gaussian-three-line-field**（已证明）：[完整证明](results/R2119-strict-fourth-power-saving-for-the-actual-gaussian-three-line-field.md)。原J=t³且真实三分点旋转域为I时，非I整组Pk≪(1+V)^(1/4−σ)，由原quartic与真实χK抵消共同惯性证明，严格侧有效、合并阈值含Siegel无效常数。再合旧R1332(GQ.2)的Gaussian原二分点符号界，全部原p均有D₂≥cp^(4+ε)，没有K或类数例外。若[J−1728]=[c∏≤4个真实pi]，所有pi及c的≥5素因子均2 mod3，则不需可比/整性/额外原素，|c|∏pi≫(max pi)^(4+ε)，所有原异常素≪(1+|c|)^(1/ε)，固定c完全排任大原素。原§5的V≤C′X⁴、Nagell c支亦整/非整全空于大X；一般任大D₂、其他三线域与非cube仍留。
