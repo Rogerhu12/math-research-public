@@ -299,3 +299,5 @@
 - [七步自由初物的完整三Gram及真材接触合价](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)，190时独立张量半径.430352，离网初弦和$t=1/6$真实焦给相应题量规比约1.000129；输入尚需修几何。
 
 - [完整Cauchy圆周的双焦曲率窗、真实肩口的统一储备及两坐标四个实际场](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。
+
+- [整闭曲面上的内禀有限位移与双足管](<results/R940-intrinsic-first-and-second-derivatives-of-a-physical-displacement-control-both-feet-of-an-entire-thick-surface.md>)。75段540675材格的三阶导/正则性全封，48115366956在实际傅里叶速度上给出严格非零步 $2^{-146}$ 和全时 reach $>.2665000202$。[同一物上的两周期与面积回投](<results/R940-a-common-tangential-covector-eliminates-its-spatial-derivatives-from-the-complete-multiphase-gram-variation.md>)保住三积分量，单方向谱提案的独立76时最大对数比反升至1.068284。
