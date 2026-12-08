@@ -40,7 +40,7 @@ R1395/1397的真平极任意角Jacobi线仍欠统一非线性逆；R1396真强C3
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146三份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146前两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 12b9f7ef由已核72ac6e71基准及全部13路径blob字节差精确计本题199910446B、余89554B。Run146 signed-sheets全部源/六阶段/三冻结/三refit/69末审/7mesh已在a14e77ea完整保全后，退其61163B派生观察；原完整报告在e71a6cf1逐字可恢复。新源计预算，不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`9b031dacc0a8d885f52e862037d4380283aeae2f`、`2271522dbef22a0da2175e1ea5b64b3186824193`、`15b3532e7b14d81f9286a108280ce51929108337`、`5b9f37a55620c49cde3a0ab86b4f347064a20745`、`efdcd2c55c403c059e442032de15100304b2079d`、`3c77734e340f9d9829d5ba059a8febc0f7f801c5`、`2c7b2f5ed13834198dbe82cd6730bbe38ba9f4c4`、`6df6c563d0a5c9b71af31e0ee2e7e51e95de03d2`（原生恢复） 、`7bf199a22e9b21580769d75564a750deccf70fca`（00:16原生恢复）及global独立`b72efdfd7af108737bbc7ea2c4c31fce3f0488ea`、`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述12b9f7ef固定H。23:48 UTC宿主transport断开，23:59重试仍502、未创建git进程；API读16b375bf00a2ec57bb4d4271464c56d455c8facf三规相同，不冒actual pull，原生恢复后补拉。
+恢复后实际pull/read（每次立即比较三规）：`a036ea9e84feb381d801f5ab669bd698294ef245`、`9b031dacc0a8d885f52e862037d4380283aeae2f`、`2271522dbef22a0da2175e1ea5b64b3186824193`、`15b3532e7b14d81f9286a108280ce51929108337`、`5b9f37a55620c49cde3a0ab86b4f347064a20745`、`efdcd2c55c403c059e442032de15100304b2079d`、`3c77734e340f9d9829d5ba059a8febc0f7f801c5`、`2c7b2f5ed13834198dbe82cd6730bbe38ba9f4c4`、`6df6c563d0a5c9b71af31e0ee2e7e51e95de03d2`（原生恢复） 、`7bf199a22e9b21580769d75564a750deccf70fca`（00:16原生恢复）及global独立`b72efdfd7af108737bbc7ea2c4c31fce3f0488ea`、`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述12b9f7ef固定H。23:48 UTC宿主transport断开，23:59重试仍502、未创建git进程；API读16b375bf00a2ec57bb4d4271464c56d455c8facf三规相同，不冒actual pull，原生恢复后补拉。
 
 00:12/00:14两次普通API ref遇main前进均未推，立即CLI重试；00:16实际pull/read三规空，00:24再次离线，原生恢复后随后实际pull/read三规空。独立36控制腰核已1c5ac936、全输入注已ee388410；余文与导航转原生普通提交。
 
@@ -48,4 +48,4 @@ Run147 cap完整保全见[新注](notes/2026-12-08-completed-run147-retirement.m
 
 共享磁盘再次写满时新注临时写未成功，未提交空文件；逐文件哈希比对后将旧Git备份移至/tmp/larger-6b811939-git-before-tmp-2302-0034释放空间，当前活动部分克隆与全部源仍留原位。
 
-Run147 joint/signed全部六阶段、三冻结、三refit、69末审/7mesh及完整源/参数哈希与逐字恢复已追加同一新注，三家均失败；两份派生观察待本保全上main后普通退。cap实际退85bcb34a。
+Run147 joint/signed全部六阶段、三冻结、三refit、69末审/7mesh及完整源/参数哈希与逐字恢复已追加同一新注，三家均失败；df3d9713先完整保全上main后，现普通退joint72235B及signed72355B两观察；cap实际退85bcb34a，全部原科学输入及恢复说明不动。
