@@ -1,0 +1,25 @@
+# Coupled world, material and metric updates on the complete marked torus
+
+The starting world field is the actual returned state of the Gauss-normal and spin experiment. Read its finite coefficients and verify them against independent rows of its saved six-jet array. Before this continuation, evaluate the balanced 48-time SPD centers on a new \(109\times55\) periodic table of that world field. Finite Fourier interpolation of the two log Cholesky diagonals and the lower off-diagonal defines \(L_0(x)\) globally. Its finite coefficient array is retained. The shared metric at every phase is then defined by
+\[
+ H(x)=L_0(x)K(x)K(x)^T L_0(x)^T ,
+\]
+where \(K-I\) is one common lower-triangular Fourier field including its constant term. A global coefficient bound keeps both triangular diagonals positive throughout every accepted trial. The shape search can change its initial surface and its metric. Once chosen, each returned coefficient set describes a single fixed spatial metric for validation.
+
+At time \(t\), the physical proposal adds a periodic Fourier displacement \(V_t\) and an arbitrary affine world increment \(F_t A_t\) to the complete surface. Then it composes the result with the material torus map \(x\mapsto x+q_t(x)\). All three coefficient sets are cubic functions of time. The support of each is the complete closed material torus. Initial diameter, high curvature, both opposite-normal contacts, two normalized harmonic periods and total area enter through the actual starting physical field. Material coordinates have independent degrees of freedom. The two marked positions are allowed to move. One linear row at each endpoint controls the derivative of their chord, and the complete nonlinear row is evaluated afterwards. A trial does not have to pin a freely moving interior-time mark. The fixed basis was chosen before each solve.
+
+For the current \(H=LL^T\) set \(Z=L^{-1}\), \(C=ZGZ^T\) and \(R=\log C\). Normalize both varying SPD arguments in this same frame at the base point. The directional residual of the actual relative tensor then is
+\[
+ D\log_C\left(Z\,\delta G\,Z^T-\tfrac12\{(Z\delta H Z^T)C+C(Z\delta H Z^T)\}\right).
+\]
+The two-by-two divided differences have the repeated-eigenvalue limit \(1/\lambda\). Material motion contributes both terms \(q^a F_{ia}+(\partial_i q^a)F_a\) to the tangent perturbation. Independent coupled finite differences move the physical surface, its material labels and the shared factor together and recompute the actual logarithm. The three-component representation of a symmetric tensor weights its off-diagonal entry by \(\sqrt2\), so its Euclidean norm equals the matrix Frobenius norm.
+
+At each sampled phase one weighted system has residual \(A_t c_t-y_t-P_t b\), with \(c_t\) including all physical and material coefficients and \(b\) the three shared spatial fields. For the fixed \(b\), solve for \(c_t=c_t^0+C_t b\) subject to that phase's actual linearized geometric equalities. The matrix factorizations also give the columns of \(C_t\). Insert these solutions into the joint objective. Up to the stated positive regularizer, the small common system is
+\[
+ \sum_t P_t^T(P_t-A_tC_t)b=\sum_t P_t^T(A_t c_t^0-y_t).
+\]
+A derivative residual, equality residual, symmetry defect and smallest eigenvalue are stored. A linearized decrease generates a trial. Only actual images and actual shared tensors decide acceptance.
+
+For all spatial labels and all times, the periodic map \(x\mapsto x+q_t(x)\) is a degree-one diffeomorphism if \(\sup\|Dq_t\|<1\). Each real Fourier mode contributes at most the product of its frequency norm and the norm of its coefficient. The sum is a convex function of the coefficients. It therefore suffices to check the four Bernstein coefficient vectors of each cubic time segment; accepted candidates use the stricter bound \(0.55\). This exact change of material coordinates preserves the physical image of the already updated world surface. The focal/remote-foot sample checks can therefore price the world update on the original registration while the material Gram and the actual endpoint marks must be reevaluated in the new one.
+
+[Full tensor and Schur source](../scripts/r940_eliminate_all_constrained_periodic_world_fields_into_one_free_spatial_cholesky_factor_on_the_actual_torus.py) · [Physical restoration, nonlinear trial and independent spatial/time evaluation](../scripts/r940_advance_the_actual_cropped_torus_by_joint_elimination_of_the_common_metric_all_world_coordinates_and_both_material_labels.py).

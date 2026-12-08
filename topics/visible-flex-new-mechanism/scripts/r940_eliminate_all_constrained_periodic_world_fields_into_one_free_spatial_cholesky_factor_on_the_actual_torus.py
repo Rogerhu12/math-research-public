@@ -133,7 +133,8 @@ class Total:
     def six(self,h,x):
         dq=self.bq.six(x)@self.q(h)
         y=(x+dq[:,0])%1
-        W=self.scene.six(h,y)+self.bw.six(y)@self.v(h)
+        parent=self.scene.six(h,y);v=self.v(h)
+        W=parent@(np.eye(3)+v[self.bw.size:])+self.bw.six(y)@v[:self.bw.size]
         T=W[:,1:3];P=np.eye(2)[None]+dq[:,1:3]
         DD=W[:,[3,4,4,5]].reshape(-1,2,2,3)
         out=W.copy();out[:,1:3]=P@T
