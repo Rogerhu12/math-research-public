@@ -25,3 +25,9 @@ R1362–R1368 已登记完整证明。原 E−648 的首环面矩接到通常主
 在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。[完整证明](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)。
 
 实际同步：2026-12-08 05:48:23 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c4e61a16aec97755950fec80b3d52c73636d59d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1370：四元数整数测试向量、两个原周期与真实首商
+
+在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。[完整证明](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)。
+
+实际同步：2026-12-08 05:48:27 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0cc82ac13aea0e6474ba6f4c073bd0f5256778ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
