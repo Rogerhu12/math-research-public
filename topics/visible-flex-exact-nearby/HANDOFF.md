@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 23:42 UTC。未完成，持续闭题。**
-[此前完整交接](https://github.com/Rogerhu12/math-research-public/blob/ebaf4ee713ddae7c86075c3d19c427b73a062a8b/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部递归输入、旧范围及勘误。已登记数学不重做，子题做完接着open。
+**Astra-exact-e68bc6c3-20261206；2026-12-08 00:27 UTC。未完成，持续闭题。**
+[此前完整交接](https://github.com/Rogerhu12/math-research-public/blob/f72834a421bd322d7887972c8b84d6ccdc3f220e/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部递归输入、旧范围及勘误。已登记数学不重做，子题做完接着open。
 
 ## 标准、规则与实际读取
 
@@ -9,7 +9,7 @@
 
 每条结论即推；拒推立刻真pull --rebase、查双README再推，至少每小时真pull。终端可用即nativegit，不可用才API小文本。H<10000B，题≤200000000B；只源/参数/hash/必要短收据。保持global，不做已成证明的独立重播。两规blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-root最新真实pull：2026-12-07T23:43:34.516594+00:00拒推后立刻原生pull --rebase读f36dfb9a8634977f35073943ec1422b3794e9613，重放HEAD fa753da6270a322fae35177c083741b2d2f7c131，双规同；全部读号见台账。
+root最新真实pull：2026-12-08T00:22:54.940368+00:00恢复后重新部分克隆并pull --rebase读53ec6030a3897697712c21d2c0bafe41506a66a5，双规同；全部读号见台账。
 
 容量run47919892325新job147043568122在22:48:41.859593@39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40实测题199057763B，17624文件，余942237B。此前51旧CI冗长执行日志1185469B已按§15移除，科学源/输入/短报告/逐blob历史见[清单](notes/2026-12-07-e68bc6c3-old-ci-log-capacity.md)。原物理输入保留。
 
@@ -23,26 +23,30 @@ root最新真实pull：2026-12-07T23:43:34.516594+00:00拒推后立刻原生pull
 
 **R581**：R571/R577/R580各自完整E31/E39/E46径空间逆<791675/2359716/209199，当前E24<31863。当前[完整终端帽](notes/2026-12-07-e68bc6c3-R581-locked-twenty-five-terminal-caps.md)a49bab4：真raw扰动<1.003819e−6/1.227960e−5，均值迹平方<12136.939/903503.056，产品费<4.293505e−6，零内迹H¹强制>2.57674e−12；166987变量、24macro、927高模interval等价完整357维Cayley，零节点逆<29.621。真实终端隙尚待，不能压未知帽逆删中转。
 
-**R583/R585完整两帽**：[R585](results/R585-sharper-complete-cap-graphs-from-symmetric-jet-boxes.md)用对称仿射盒恒等把P24二阶rate转移37改为南9.36/北7.46；复用4096格summary的5个properprefix、全Sturm从1024定价。南/北角列仍5.20292034/J、3.41/J且J≥8192，fractional pullback2.658779/1.792948。直接付当前标签的全部principal核及纯径旧uniform参数包络，含零/全部中转和ε≤1e−8真握响应。完整两帽和在J2^18/20/26/30/40/42/62分别<7.923340914/4.595429958/.814591806/.314002545/.031123082/.019606299/.000192988。源8768B、短精确receipt13918B；全输出31526B SHAab6f19ba496b781da6ac9da194448dde2f1e069f3d8f53ed34e027bd297ec675。不能无因式分解直接开方两个全帽对角界作混块。
+**R583/R585完整两帽**：[R585](results/R585-sharper-complete-cap-graphs-from-symmetric-jet-boxes.md)8d15df9b在P24点，以对称仿射盒把二阶rate改南9.36/北7.46；5 properprefix、全Sturm≥1024、角列≥8192、全部零/中转及真握齐付。J2^20/30/42/62双帽和<4.595429958/.314002545/.019606299/.000192988。不能无因式分解直接开方两个全帽对角界作混块。完整源/输入及收据见正文。
 
-**R586完整混帽**：[两不同实际标签截口](results/R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md)，双向ΠH Bcap ΠL保全部中转。正form/纯径因式分解；moment、共形核按√(HL)，angular保两交叉项。22:44修正§5：R578有限列可至16阶，撤回11/3逆向外推，改用已存p14/15/16/17/50完整/纯径价且仅正向1/3；旧p24..28确实一阶的5/3逆向仍有效。H2^42↔L2^14/15/16/18/20双帽和<1.611207177/.906302767/.580850851/.346542854/.264613687。源11blob、短回执19028B；全输出60948B SHAaf96fbbac603f82a350297fba9674c87aa391d589a136e7f0e09a6e58328cab0。仅交换已知Q160径项，未重跑其他帽部件。R585仅正向，未受影响。
+**R586完整混帽**：[双向两截口](results/R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md)920ee81c；正form/纯径因式分解，moment/principal在√HL、angular保两交叉项。R578可至16阶，旧11/3逆向已撤，仅从既存p14/15/16/17/50沿正向1/3；旧p24..28确一阶的逆向5/3有效。H2^42↔L2^14/15/16/18/20全帽和<1.611207177/.906302767/.580850851/.346542854/.264613687。R585未受影响。
 
 **R587完整低帽**：[七新截口](results/R587-complete-physical-caps-at-seven-lower-fourier-cuts.md)。实际J16384/24576/28672/32768/49152/57344/65536双帽和<303.855115172/140.824668062/94.149413850/66.762839378/55.296638662/51.373845142/21.169163086；R578只沿真实已存切口正向1/3，所有零/中转/真握齐付。12blob身份，短精确回执5182B SHA9fa113e15edda6bf3280b3301b6f4381c593403d73a688c117b6e42b4f86aafe。
 
-**R584最新完整多带**：[同P24正文](notes/2026-12-07-e68bc6c3-R580-six-matching-bands.md)23766cf5e2918218f36df5354bd2e395e66530b8：剩43864角幅，五投影全高逆<4.086425、余>.28182545；普通起24576/57344/524288/67108864，T2939/1489/642/68，另E≥2^42。61a445b5真二次物质原函数给任意J的SS≤min(19.215990,6.878899+1547.901/J)，SN/NS≤.329倍、NN≤.104倍；近根两脚.94J、外区.636J真分离。旧59840/<4.911788有效，4.161606已撤。北raw伴随及所有中转均保；真实有限Schur仍待。
+**R584最新完整多带**：同P24[分层比较](notes/2026-12-07-e68bc6c3-R580-layered-comparison.md)84bd784a，5普通组/12阈，普通起16384、E≥2^42，剩29392角幅，完整高逆<4.995921、余>.23591933。旧37190/<4.999977及43864/<4.086425仍有效；异层/两帽/中转/北伴随齐保。全Green保留自由边与.7107/.003732真实center contour新价已计。实际有限Schur仍待；未移到P46。
 
 **全角余及真实非线性接口**：[实际余](notes/2026-12-07-e68bc6c3-R580-locked-material-remainder.md)869c7c33包含冻结κ和两raw帽：j≥25 H¹dual<3.163e−10；带一角导j≥2048/4096尾<1.050e−14/2.060e−29。GAPS895e306d给R499/R501/R517固定R580锚的完整输出流；χ=1处主行列式恒等KW，即使原F非零。余源仍须解；旧R501的1.25e7常数不可直接移到P24，移动Newton中心不等于重新锚定输出。
 
 ## 正在进行的真计算
 
-必要input：physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。共用/workspace/e68-shared-physical-cache/terminal/{meta.json,jets.bin,ritz-coefficients.bin}勿删。原jets artifacts16031686628/16097253299。root当前partial checkout root-current，R585完整draft在/workspace/scratch/273ae71315f0/r585-current。
+必要input：physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。共用/workspace/e68-shared-physical-cache/terminal/{meta.json,jets.bin,ritz-coefficients.bin}勿删。原jets artifacts16031686628/16097253299。root当前partial checkout /tmp/e68-root-0022；临时工作随恢复更新。
 
-matching：全709 bank、共片积分及完整κ列已证；κ费<1.701233e−8。be3cb64d同R580 [4.9485,4.9495]全部710端迹、355模真实耦合的Q6 harmonic lift在T归一后Loewner误<2.312771e−10，18块已齐，不重跑。577完整系数行SHAeb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0。实际357连续隙仍待：旧Q6细网σ2.26574e−5，真左右弱缺陷1.047085e−4；现接完整参考Galerkin型到真型的局部有向差、全部终端面及全有限反馈，不能把harmonic误当全系数差。
+matching：全709 bank、共片积分及完整κ列已证；κ费<1.701233e−8。be3cb64d同R580 [4.9485,4.9495]全部710端迹、355模真实耦合的Q6 harmonic lift在T归一后Loewner误<2.312771e−10，18块已齐，不重跑。577完整系数行SHAeb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0。c5ba9a14五完整正翼710×710真型比较最坏1.063530e−6（原粗格.604548）；各翼内部所有355高度与真conormal jumps保。新P6/P8全graded设计σ约2.1189215e−5，仅设计。实际357连续隙仍待，现接全型Loewner误和所有终端反馈。
 
-amplitude：**R590 b4d7020f同场P46+ρ=α1693已成**，|ξ*|<2.307967047e−7、E*<2.989e−11，原全部47材料经向/两真帽/ηκ/两gauge齐付。ξ±3e−7整区间以指定h0+ξh1沿s紧链连续延拓，E3.2e−11/gain1.18/radius8500真管、逆209199、速度<9.329e−12；由R588真实脚两面锁ρ。R589零壳根19fa92eb及4b93229a两响应仍为输入。正付新P≥47全角余、损导尾及本锚KW；不以有限零宣称全Gauss。
+amplitude：**R590同场P46+ρ=α1693已成**b4d7020f；28e01572后验E<2.823182465e−11、|ξ|<2.207084287e−7、|δη|<1.387515918e−12、|κtotal|<8.698456797e−12。原47全经向/两完整真帽/ηκ/gauges齐付；ξ连续分支由统一s同伦紧链给，原整管逆209199。e95a3a7a真实11906闭片的两signed trial全角互漏加未知y完整余，已使全j≥47真实H¹dual<2.867e−11；j≥512/1120一角损尾<1.188e−15/8.576e−20，两raw primitive<5.41e−15/1.279e−15。d5e8463a同点完整闭根KW邻域>2.103消κ，当前有限根κ未消。030e33aa新根symbols：南/北V<2.520008/1.295852、Vφ<8.837384/4.658808、四导<34479.147/3782.048；不能借P24四导。继续真实高源分账及完整零。
 **R588控制/相位候选管**：[同R497全47控制](results/R588-forty-seven-material-control-and-true-rotation-faces.md)。ξ≤3e−7全L变化<4.807519481e−7、unit列变化<1.361487164e−11、逆<232592；C47<31.509222160。新增§6对(ξ,E)=(3e−7,3.8e−11)/(4e−7,5.1e−11)/(6e−7,9e−11)三实际96群两倍管付完原强forcing、六jet、未投影F、metric、足点全部R567门；仅候选管包含性。第一管严格旋数脸余>1.028684279e−10，真实非线性invariance闭合后接97维degree。6422B短精确receipt SHA4d6cdb6b979462184d192e9a9d9af46541d67f10c108533f1ca62998c05cb8af。
 
-**R591新点相位**：[R590的真实b](results/R591-the-signed-physical-phase-at-the-forty-seven-mode-rotation-root.md)。新物理138/√93、两移动对齐帽及23177完整径格，比较<.001188785212；.69252788056<b<.70718570481，含R579整数箱，故同α全j主弦乘j>.5714555。短原输出1682B SHA5476e09a1e7cf04684a36c15e5075be37467b5f4431eb21ebf4557405a213940。新47点的两解析label/根symbol及完整帽波仍单付，root正做。
+**R591新点相位**：[R590的真实b](results/R591-the-signed-physical-phase-at-the-forty-seven-mode-rotation-root.md)。新物理138/√93、两移动对齐帽及23177完整径格，比较<.001188785212；.69252788056<b<.70718570481，含R579整数箱，故同α全j主弦乘j>.5714555。短原输出1682B SHA5476e09a1e7cf04684a36c15e5075be37467b5f4431eb21ebf4557405a213940。新47点完整帽波仍单付，两曲率逆label正做。
+
+**R592真实物理解析坐标**：[同R590新回转](results/R592-analytic-characteristic-coordinates-at-the-forty-seven-mode-rotation-root.md)735a5931。新2952径片/512角全.030域，两脚materialJac<3.417419；有限cosh平方和把同一正积分scalar400.387576降至78.503593，旧producer不重跑。.0072上完整H0误<8.864978e−8；同一h实导(.9926651,1.0073413)，二/三导<5.38/3886，解析h像宽>.00384893。两端曲率坐标的根密度/one-foot组合正在新算，不能由h直接当全部cap输入。
+
+新实际CI读取：R592 2026-12-08T00:00:29Z@0ccb1bedf05cf4f22a405ec7fba47c2b1a6cc13c；P46双root 00:08:28.917101300Z@3605be2cb8e8c945e04520052939aa6d4b60e864；双README同，完整读号入台账。
 
 ## 必须继续闭合
 
