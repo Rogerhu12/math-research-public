@@ -8,7 +8,7 @@ from curved_material_quadratic import make_rows,stiffness,solve,add_work
 from curved_green_stress import cov,apply,dot,new_price,independent_adjoint
 from whole_round_green import stable_sech
 from joined_material import member
-from full_height_law import height_columns
+from full_height_law import height_columns,WIDTHS
 from signed_fitted_height import BLOCKS
 from global_height_inclusion import FreeHeight,Replay,vertical_work,Active,full_margins
 
@@ -56,10 +56,13 @@ def start_rows(coords,z):
     return cuts
 
 
-def safe_splines(levels,model,grad,oldJ,data,coords,d0,out):
+def safe_splines(levels,model,grad,oldJ,data,coords,d0,out,verify):
     zero=np.zeros(model.count)
     z0=full_margins(model,data,zero,d0)
     old_diam=all_height_diameter(model,data,zero)
+    uniform_speed_floor=1-(35/32)*np.sum(np.abs(model.base)/WIDTHS)
+    if uniform_speed_floor<=0:raise ArithmeticError("unverified parent monotonicity")
+    amplitude=min(.22,.78*uniform_speed_floor)
     cuts=start_rows(coords,z0)
     report=[]
     c=zero.copy();d=d0;seen=set()
@@ -78,7 +81,7 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out):
                 return np.concatenate((geom,mat))
             def f(v):return 450*v[-2]+v[-1]+.004*np.dot(v[:model.count],v[:model.count])
             def jac(v):return np.r_[.008*v[:model.count],0.,450.,1.]
-            bounds=[(max(-.22,v-trust),min(.22,v+trust)) for v in c]+[(9.,9.55),(0,4),(-1,1)]
+            bounds=[(max(-amplitude,v-trust),min(amplitude,v+trust)) for v in c]+[(9.,9.55),(0,4),(-1,1)]
             sol=minimize(f,z,jac=jac,method='SLSQP',bounds=bounds,
                          constraints=[dict(type='ineq',fun=constraint,jac=lambda v:constraint(v,True))],
                          options=dict(maxiter=165,ftol=1.e-12))
@@ -108,6 +111,7 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out):
                              d=float(xd),sample_diameter=diam,slack=slack.tolist(),factor=factor)
                     print('BOTH_ACTUAL_GREEN_PRICES_AND_TRUE_HEIGHT_DIAMETER_SCALE',json.dumps(rec),flush=True)
                     if max(ratios)<1-.00000001:
+                        if not verify(xc,xd):continue
                         np.savez_compressed(out/'first-genuine-free-height-on-the-two-fixed-clipping-interfaces.npz',
                             c=xc,base=model.base,d=xd,knots=model.q.t,columns=model.q.c,hi=model.hi,lo=model.lo,
                             J=J,old_J=oldJ,sampled_diameter=diam,original_sampled_diameter=old_diam,slacks=slack)
@@ -119,6 +123,40 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out):
                 if len(bad):cuts.update((int(i),k) for i in bad[np.argsort(test[bad,k])[:25]])
             if old==len(cuts):break
     print('NO_FREE_HEIGHT_PROPOSAL_PASSED_THE_TWO_ACTUAL_PRICES_AND_ALL_REGISTERED_SPATIAL_TESTS',flush=True)
+
+
+def check_registered_feet(cfg,root,model,data,coords,c,d):
+    from fitted_both_edges import Fitted,build_model
+    from polar_width_sweep import material_feet
+    from curved_pressure_exchange import margins,sample_metrics
+    import strong_polar_source as polar
+    physical,_=build_model(cfg,root);polar.DEL=.00060
+    atlas=Fitted(physical,cfg['speed_coefficients'])
+    class Selected:
+        def add(self,kind,x,t,W,orig=None):self.W=W
+    atlas.window=Selected()
+    sl=full_margins(model,data,c,d)
+    ids=list(np.linspace(0,len(data)-1,31,dtype=int))
+    for k in range(6):ids.extend(np.argsort(sl[:,k])[:6].tolist())
+    ids=np.unique(ids)
+    W=[]
+    for i in ids:
+        grid,kind,x,t=coords[i];kind=BLOCKS[int(kind)]
+        if kind=='polar_extra':
+            xz=material_feet(np.array([x]),np.array([t]))
+            jet=physical.move(physical.base.polar_patch(xz[:,0],xz[:,1]))
+        else:
+            atlas.tensors(kind,np.array([x]),float(t))
+            jet=atlas.window.W
+        W.append(jet[0])
+    W=np.asarray(W)
+    h,p,a=model.values(W[:,0,1],c);z=W.copy();z[:,0,1]=h
+    z[:,1:3,1]*=p[:,None]
+    for i,j,k in ((1,1,3),(1,2,4),(2,2,5)):
+        z[:,k,1]=p*W[:,k,1]+a*W[:,i,1]*W[:,j,1]
+    actual=margins(sample_metrics(z),d).min(0)
+    print('INDEPENDENT_TRUE_MATERIAL_FEET_AND_RAW_WORLD_TWO_JETS',len(ids),actual.tolist(),flush=True)
+    return np.min(actual)>=-3.e-9
 
 
 def main():
@@ -159,7 +197,8 @@ def main():
         np.savez_compressed(out/f'continuous-soft-height-sensitivity-from-the-actual-two-dimensional-fields-{j}.npz',
                             original_y=source['y'],vertical_work=work,J=J,columns=gradient[-1],baseline=base)
     print('COMPLETE_FREE_SPEED_PRESSURES_ON_THE_REGISTERED_REAL_BASE',np.array(gradient).tolist(),oldJ,flush=True)
-    safe_splines(levels,model,np.asarray(gradient),np.asarray(oldJ),data,coords,d0,out)
+    safe_splines(levels,model,np.asarray(gradient),np.asarray(oldJ),data,coords,d0,out,
+                 lambda c,d:check_registered_feet(cfg,root,model,data,coords,c,d))
 
 
 if __name__=='__main__':main()
