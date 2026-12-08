@@ -1,6 +1,7 @@
 """Price the true curved metrics throughout a finite, uniformly thick family of closed lifted carriers."""
 import json
 import sys
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -89,7 +90,7 @@ def physical_checks(ob,out,key):
     for k,(a,b) in enumerate(((0,0),(0,1),(1,1))):B[:,a,b]=B[:,b,a]=np.einsum('ij,ij->i',nn,W[:,3+k])
     L=np.linalg.inv(np.linalg.cholesky(G));kappa=np.linalg.eigvalsh(L@B@L.swapaxes(1,2))
     eig=np.linalg.eigvalsh(G);logs=np.log(eig[1:]).reshape(len(rows),na,2);rad=logs.mean(axis=(1,2))
-    C=W[:,0]-.89*nn;proj=np.zeros_like(C);proj[:,1]=np.clip(C[:,1],-ob.H,ob.H)
+    C=W[:,0]-.90*nn;proj=np.zeros_like(C);proj[:,1]=np.clip(C[:,1],-ob.H,ob.H)
     testv=np.r_[.02,.16,.255,.271,ob.fillet_start+ob.outer_ramp*.6,ob.fillet_start+.4*ob.fillet_length,ob.plane_start-.013,ob.plane_start+.04,ob.plane_start+.45,ob.plane_start+2.11]
     test=np.exp(-ob.sigma*testv+1j*np.linspace(.2,1.6,len(testv)));ref=ob.evaluate(test);errs=[]
     for i,d in enumerate((1,1j)):
@@ -98,10 +99,10 @@ def physical_checks(ob,out,key):
             errs.append(float(np.max(abs((hi[:,a]-lo[:,a])/(2*e)-ref[:,b])/(1+abs(ref[:,b])))))
     data=dict(height=ob.height,pole=float(W[0,0,1]),max_kappa=float(abs(kappa).max()),min_K=float(np.prod(kappa,axis=1).min()),
          max_K=float(np.prod(kappa,axis=1).max()),pole_K=float(np.prod(kappa[0])),min_rank=float(eig.min()),Dcentered=float(2*np.linalg.norm(W[:,0],axis=1).max()),
-         Dinside=float(2*(.89+np.linalg.norm(C,axis=1).max())),min_capsule=float(np.einsum('ij,ij->i',C-proj,nn).min()),
+         Dinside=float(2*(.90+np.linalg.norm(C,axis=1).max())),min_capsule=float(np.einsum('ij,ij->i',C-proj,nn).min()),
          max_radial_log=float(abs(logs-rad[:,None,None]).max()),raw_cartesian_FD=max(errs),sample_points=int(len(W)))
     emit('WHOLE_PROX_REGULAR_SIGNED_CARTESIAN_FIELD',**data)
-    if not(data['max_kappa']<1/.89+2e-6 and data['min_rank']>0 and (ob.transverse_curvature<=0 or data['min_K']<0) and data['Dinside']<8.873 and max(errs)<.003):
+    if not(data['max_kappa']<1/.90+2e-6 and data['min_rank']>0 and (ob.transverse_curvature<=0 or data['min_K']<0) and data['Dinside']<8.864490 and max(errs)<.003):
         raise ArithmeticError(('physical field or six-jet failed',data,errs))
     np.savez_compressed(out/f'actual-complete-prox-regular-signed-cap-{key}.npz',p=p,north_six=W,north_normal=nn,south_six=W*np.array([1,-1,1]),period=ob.period,waist_s=ob.period*np.arange(na)/na,amplitude=ob.height,physical_report=json.dumps(data))
     return data
@@ -112,16 +113,36 @@ def main():
     with np.load(next(root.rglob(cfg['parent_member']))) as z:P=float(z['period'])
     allrep=[]
     for j,a in enumerate(cfg['lift_values']):
-        ob=ProxRegularCarrier(root,P,cfg,a);world=physical_checks(ob,out,j)
+        ob=ProxRegularCarrier(root,P,cfg,a)
+        member=f'actual-complete-prox-regular-signed-cap-{j}.npz'
+        saved=list(root.rglob(member))
+        if saved:
+            if len(saved)!=1:raise FileNotFoundError(saved)
+            shutil.copyfile(saved[0],out/member)
+            with np.load(saved[0]) as z:
+                if float(z['amplitude'])!=float(a):raise ArithmeticError('wrong recovered signed cap')
+                world=json.loads(str(z['physical_report']))
+                X=z['north_six'][:,0];N=z['north_normal'];C=X-.900*N
+                world['Dinside_radius_090']=float(2*(.900+np.linalg.norm(C,axis=1).max()))
+                if world['Dinside_radius_090']>=8.864490 or world['max_kappa']>=1/.900:raise ArithmeticError(world)
+                emit('RECOVERED_COMPLETE_SIGNED_PHYSICAL_FIELD',key=j,path=str(saved[0]),radius_090=world['Dinside_radius_090'])
+        else:
+            world=physical_checks(ob,out,j)
         for i,(na,nv,space) in enumerate(cfg['green_levels']):
             mesh=LiftedHemisphere(ob,na,nv,space,ob.contour_rows(nv));rep=mesh.solve();xmax=8
             nt=int(cfg['level_resolution']);t=(np.arange(nt)+.5)*xmax/nt
-            val=np.array([mesh.trace(x) for x in t]);fl,le,ar,mn,mx,free=val.T
+            np.savez_compressed(out/f'physical-Green-state-before-coarea-{j}-{i}.npz',u=mesh.u,report=json.dumps(rep))
+            support=(t>mesh.u.min())&(t<mesh.u.max())
+            val=np.zeros((nt,6));val[support]=np.array([mesh.trace(x) for x in t[support]])
+            fl,le,ar,mn,mx,free=val.T
+            rep['empty_P1_levels']=int(np.count_nonzero(~support))
+            rep['cutoff_t']=float(xmax)
+            rep['traced_pole']=float(mesh.u[mesh.pole])
             def prices(v):
                 f,l,z=v.T[:3];du=xmax/len(v)
                 return [float(du*np.sum(f*z-l*l)),float(2*np.pi*rep['area']-du*np.sum(l*l))]
             rep.update(amplitude=float(a),positive_and_raw=prices(val),max_flux_error=float(abs(fl[(t>.1)&(t<3)]-2*np.pi).max()),
-                 complete_free_level_negative=float(np.min(2*np.pi-le[(free>0)&(t<3)]*mx[(free>0)&(t<3)])),physical=world)
+                 complete_free_level_negative=(float(np.min(2*np.pi-le[(free>0)&(t<3)]*mx[(free>0)&(t<3)])) if np.any((free>0)&(t<3)) else None),physical=world)
             emit("FULL_GREEN_RESPONSE_TO_TRANSVERSE_SIGNED_ROOF_SHAPE",**rep)
             np.savez_compressed(out/f'actual-prox-regular-signed-Green-levels-{j}-{i}.npz',u=mesh.u,F=mesh.f,kind=mesh.kind,material_nodes=mesh.Xref,area=mesh.face_area,levels=t,coarea=val,amplitude=a,report=json.dumps(rep))
             allrep.append(rep)
