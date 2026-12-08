@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [同方向正焦权重收紧与实际法向余量](results/R940-rechoosing-positive-focal-weights-on-one-actual-direction-preserves-the-whole-shrinking-ray.md)：已证明，逐站最优正权重不削弱整条真实缩步射线；真实端点另保正Gram平方并用精确法向差，按PSD序加强旧内界。分别接实际34/11父，全部物理阈值保持；不是全域管或共同g存在定理。
+
 - [修复环面全时全材双焦0余与首末全法管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md)；[从其父接受的五个完整world步](notes/2026-12-08-five-accepted-local-world-updates-lower-the-registered-torus-metric-error-while-retaining-sampled-rolling-clearances.md)，独立113时log .376344，新的物理轨迹单独核几何。
 
 - [保存的合格方向接受真实第11全局步](notes/2026-12-08-the-saved-qualified-pilot-retains-the-actual-eleventh-global-sphere.md)：数值，47990137498用0新锥沿真实H64曲线4试步取1/8，双J .472010814/.482649855、全部原门过；完整父16137446179，非共同g完成证。
