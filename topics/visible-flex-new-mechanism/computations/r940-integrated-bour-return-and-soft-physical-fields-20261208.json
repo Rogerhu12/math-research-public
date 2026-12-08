@@ -1,5 +1,5 @@
 {
-  "entry": "weights_and_clearance.py",
+  "entry": "whole_meridians.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -29,14 +29,14 @@
       "scripts/r940_contract_the_true_initial_diameter_of_the_equal_area_bour_family_by_an_area_projected_world_shape_program.py",
       "395ba7b933b5ced448a99153ddf119df43973686"
     ],
-    "constant_radius.py": [
-      "scripts/r940_choose_one_shared_bour_metric_and_one_return_radius_by_full_spine_length_and_genuine_physical_clearance_through_the_pitch_interval.py",
-      "027743191f0b0eeb6fee983abc533258cc8bfefa"
-    ],
-    "weights_and_clearance.py": [
-      "scripts/r940_hold_the_true_two_orientation_movement_witnesses_and_strict_physical_clearance_in_the_shared_bour_length_design.py",
-      "34b49d5c8973de847e8b36392fb5f296b1878bfe"
+    "whole_meridians.py": [
+      "scripts/r940_solve_all_physical_meridian_lengths_and_the_whole_area_together_on_a_single_fixed_radius_bour_return.py",
+      "ca381953d0f2befd7ff8bcbc833c742cac7c0b87"
     ]
   },
-  "subject": "Use the two actual signed weighted world displacement witnesses for every proposed shared hard-metric change, reject any preliminary or independent tube deficit, and measure the complete closed shape at seventeen pitches."
+  "subject": "From the new genuinely shared generator, restore all actual meridian circumferences and one full area by two nested shape controls, then price untouched hard traces, actual metric, shear, geometry, rolling spheres and both movement signs.",
+  "previous": [
+    16151213845,
+    "f99ed5a5bd72e787cd8dfc82771d207406bb3b2acf9555b1b44c3536cabc32d9"
+  ]
 }
