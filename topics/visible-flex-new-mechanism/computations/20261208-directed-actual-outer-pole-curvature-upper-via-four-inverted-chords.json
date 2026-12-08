@@ -1,0 +1,68 @@
+{
+  "scope": "Use only the Cartesian polar coordinates of the newly detected blind focal contact. Directed positions of the actual smooth pole and all nineteen saved ambient maps give an independent upper reach bound.",
+  "source_script": "scripts/r940_enclose_actual_cartesian_positive_pole_positions_at_the_blind_outer_focal_contact.py",
+  "source_git_blob": "134137430d5dd7796aada9e49340f88189a54ed2",
+  "input_mode": "completed_disk_loads",
+  "dependency_blobs": {
+    "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
+    "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
+    "scripts/changed_waist.py": "06513a039116f13dcff0027d2ffaf6d962056120",
+    "scripts/seat_seed.py": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+    "scripts/rounded_disk_source.py": "faf684be692090e20cd8d626e03808d156f12bd4",
+    "scripts/complete_green_ranges.py": "b71d65eb0eca6336dd8bb87aecda0ab522289a07",
+    "scripts/broad_profile.py": "9247ab0c66737f76dec4356921f3d2927826ba2a",
+    "scripts/full_plate.py": "a5fa3f70813e2ac8f26c6addbd8486067f85e4bc",
+    "scripts/all_level_pressure.py": "e5d2a7fe2f1d6f88bd1ffad04442a827946b5aad",
+    "scripts/convex_distributions.py": "8762c252d702f0b4a1d9208cf3d1f5c7e98cb4bc",
+    "scripts/joined_material.py": "0d2aa62ff9d0b5f5f227b4973b3a918393ed3aee",
+    "scripts/strong_polar_source.py": "51b6cbe6311679b2f0d093fcfd9c8ef1706f46e9",
+    "scripts/true_two_ends.py": "e2dc751058e08213badad2f900b3be24414af91e",
+    "scripts/cubic_projected_rolling.py": "c2e79bc983da767899e9185558a96857de90c2bd",
+    "scripts/signed_support_pressure.py": "7dba513aebb0cf896ac50723d069065f077c87d8",
+    "scripts/free_axial_functions.py": "deff9f33d9ead2d1fed1a49e0c7e4e3004558d74",
+    "scripts/all_soft_release.py": "a9b61d36eb295d1f329ee8de0396a338d0de71b6",
+    "scripts/anisotropic_ray_test.py": "0ce0e05f6890c1444d2591bed937577dd1946675",
+    "scripts/green_level_contrast.py": "7794f05d898fd39cd3f865c653f95b56ab0b212e",
+    "scripts/complete_geometry_proposal.py": "9fe86aa9babf5714f99d26de97bc1aa511e34474",
+    "scripts/normalized_gradient_pressure.py": "3a990f322a43ce9c5b4a82c735dd96ae92a256c9",
+    "scripts/six_world_pressures.py": "52391b7978c3ed7fa5e75287a45565573f8d2292",
+    "scripts/open_orbit_green.py": "871ea7d085b230001d466ebeb80826b46c073ddc",
+    "scripts/whole_round_green.py": "39600670c97e4bfca5d39edb63846c02cfe809a7",
+    "scripts/frozen_fine_carrier.py": "d443c724c267f7f34faf952ce0a932d0d4ea9ef4",
+    "scripts/complete_frozen_world.py": "86dc0d6b08bd5ec3a85e3a8f9b44352cdbd1fb34",
+    "scripts/curved_material_quadratic.py": "b3fcdc8fe3881739cdedd7d8ebba67de6cfad739",
+    "scripts/arclength_eighteenth.py": "e1b61a262a4fe2e8b03b3cf8dc888a3bdb46c85f",
+    "scripts/curved_green_stress.py": "1b4022a31c9cf8e82057252c3d6092c5cf25b7bc",
+    "scripts/two_closed_physical_prices.py": "367f68632a1eac3e5d9497b990f2abc243425636",
+    "scripts/persistent_physical_steps.py": "a101ecb6915025324fdd71218d58d0ab223cac02",
+    "scripts/curved_pressure_exchange.py": "a0c9526e7bf345f5423554888ca1f5e8b12d6e58",
+    "scripts/side_chord_intervals.py": "d697c41109aa024b33d8b6f319d173fcc867c7c0"
+  },
+  "parent_member": "complete-fourteenth-carrier-frozen-fine-base-and-all-world-coefficients.npz",
+  "end_archive": 16158510082,
+  "stress_archive": 16160382448,
+  "extrema_archive": 16161592208,
+  "restore": [
+    {
+      "artifact_id": 16155184615,
+      "bytes": 97459107,
+      "sha256": "ec26430c4303af4d921faf03dc21ff7f3a788fd7e490bd65ee5b89667662d936"
+    },
+    {
+      "artifact_id": 16158510082,
+      "bytes": 96239705,
+      "sha256": "6c1bd3f428ed72c6a6158575ad4db4d6de2826819af75462bedc89d6da17bd03"
+    },
+    {
+      "artifact_id": 16160382448,
+      "bytes": 30724286,
+      "sha256": "0d7c7cb3f1cd43da1d6da5d6fb3a7c918587f4d2daa8e8be3b22f1c36f457ed2"
+    },
+    {
+      "artifact_id": 16161592208,
+      "bytes": 4526365,
+      "sha256": "10943c37f0536fe804b1d60989da0aac307b12fc34d22466a591631e5c30a500"
+    }
+  ],
+  "speed_coefficients": 2048
+}
