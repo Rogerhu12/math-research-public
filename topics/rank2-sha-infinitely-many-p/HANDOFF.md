@@ -17,3 +17,9 @@
 实际同步：2026-12-08 11:17:27 UTC，Actions run 48048243258 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4a9bb1999153bbf6e7abe358feb034af9fd165dc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际原生同步：2026-12-08T11:22:35.459737+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **9364d249d4a2b2bcc6e11ea5e4f9548c08fa8f93**，两 README diff 均为空。
+
+R1402已合并任意有限阶居中原函数完整补篇：[正文](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)。整Adams算子消去2至r次项而保留原一次导数，所以原一阶bad已足以给这些真多重整性，不要求原二次导数消失；反侧分母仍为各barπ的k+1次，独立生成元平均给log的r次幂。现有复处界仍不迫整性失效，主目标继续未完成。
+
+实际原生同步：2026-12-08T11:31:58.840771+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **a7b4500751ee11a27fd25862dc5fd8cf3db2d3f9**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:32:11.651003+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **9edd75d0bd18ffcc35cf8b7d124d3889ddcb1b34**，两 README diff 均为空。
