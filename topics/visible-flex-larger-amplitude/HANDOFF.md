@@ -6,21 +6,17 @@ One connected closed C² material surface, one strong spatial-C² continuous fam
 
 ## Rules, actual pulls and recovery
 
-Actual partial clone/pull--rebase records below are all on 2026-12-08 UTC, run48172981728, return0; all complete logs read; latest22:45:47.
+Actual partial clone/pull--rebase records below are all on 2026-12-08 UTC, run48172981728, return0; all complete logs read; latest22:49:48.
 
 | UTC | Read head | Job |
 |---|---|---|
-|22:45:47|c403650990f2d7aee7c7c0639f1db422f98a28f8|147879148949|
-|22:43:33|cd5904e65cfa403c0611660315955992f7d4816a|147877762403|
-|22:41:10|4c327c44e5785b8181c6c1c0401fac099b0f4cdc|147876143978|
-|22:37:35|130ff07761d35527899d0ebb61b6de713932fdfd|147874003328|
-|22:09:02|a3d8c4e7817f214b3026910e22328833ac9272f4|147855522157|
+|22:49:48|dda9c533c66134377701a5b26f9508019682d2a1|147881427907|
 
 Root/topic/definition unchanged: b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90.
 
 Actual pull hourly, before publishing and after NFF/405/409; read changed rules, ordinary rebase/retry, never force. API reads are not pulls. Use the independent read_rules job in .github/workflows/larger-6b811939-current-rules.yml, not completed native verification jobs. Host retry22:43Z still unavailable. Quota403 recovered22:36:34. GraphQL push errors22:40/22:42 each triggered actual pull. At22:44 V8 reset; verified R1453/GAPS/index/log were already on main, avoiding duplicate publication. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/3d703ced0f631e38e174fb95dac714f34f42a518/topics/visible-flex-larger-amplitude/HANDOFF.md), [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md) retain every old source, failure, original budget and unresolved obligation. Do not redo registered conclusions. Never cancel, shorten or substitute an original budget. No runtime numerical arrays in Git, including detached blobs. Topic≤200000000B; H<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5 added lines/update; root LOG untouched.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/8501bcd2429e56aac9970bfcb447b45317561963/topics/visible-flex-larger-amplitude/HANDOFF.md), [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md) retain every old source, failure, original budget and unresolved obligation. Do not redo registered conclusions. Never cancel, shorten or substitute an original budget. No runtime numerical arrays in Git, including detached blobs. Topic≤200000000B; H<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5 added lines/update; root LOG untouched.
 
 [Completed administrative changes](notes/2026-12-08-ended-inventory-restoration.md) retain all Native19–21 receipts and exact readers; savings counted once. RET50 unchanged: generic consumers unreviewed.
 
