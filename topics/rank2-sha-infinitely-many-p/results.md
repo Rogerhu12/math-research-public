@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1313（由固定周期级数恢复第一壳环类多项式）**。固定 Picard–Fuchs 级数的整系数方程确定首壳多项式的所需两位。完整模 $p^3$ 公式因而只用固定周期与原模参数映射的有限截断，仍读取同一个 $h_{B,p+1}/(p\lambda_p)$ 判据。[完整证明](results/R1313-recovering-the-first-shell-class-polynomial-from-one-fixed-period-series.md)。
+
 - **R1312（原 Heegner 导数第三位的单个环类多项式公式）**。在原六次 CM 标记的粗坐标上，用完整首壳环类多项式、模多项式的一阶偏导数及原映射微分计算正则迹与边界至模 $p^3$。所得余数读回同一原系数 $h_{B,p+1}/(p\lambda_p)$，其跨素数非零仍开。[完整证明](results/R1312-the-third-digit-of-the-original-heegner-derivative-from-one-class-polynomial.md)。
 
 - **R1311（一个细化的四元数权切向读取完整原 CM 周期）**。在相应精细化根的整个谱簇上构造原权切向及完整周期。两个固定有限投影、右侧对合和原归一保留，首阶周期是否在无穷素数上非零仍开。[完整证明](results/R1311-one-refined-quaternionic-weight-tangent-for-the-full-native-cm-period.md)。
