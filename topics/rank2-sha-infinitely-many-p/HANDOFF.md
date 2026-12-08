@@ -17,3 +17,17 @@
 实际同步：2026-12-08 09:43:36 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6ce9f2e8f9187ad4eaa705b1bf9ca227853fe3f7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 09:43:41 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b499332478195e2f1ba355849b09e62e183be440**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1399：原两条普通 theta 测度及对面 CM 射线的有界高度单元
+
+MST 整 sigma 给出原两行的真正有界测度；原 Katz 商全深度等于两条 Mellin 变换之比的平方乘单位，原切线非零精确等价目标对数矩非零。用两个互素乘法指数固定实际扭点值，再由有限 Fourier 与 Galois 作用证明归一单元落入相反 CM 射线类域、满足迹关系，并有跨素数及深度统一高度界；此界尚未推出原对数矩非零。[完整证明](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)。
+
+实际同步：2026-12-08 09:43:50 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6a689860a3b5cd24797435e685f467a3fb070bdc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:43:54 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ac33648fd45ccc27e0f3c8ebdff24cab9062cad2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:44:02 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **12acf7b3a4c346d724d572ca5aec021745a58eb0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:44:06 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2fba3b50c072490572ecc59a9c8c2bcd672fbcfc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:44:09 UTC，Actions run 48032306236 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e722980adb5289bfb3439ebdca4d7f233d8bb03d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
