@@ -4,9 +4,11 @@
 
 整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
 
+[完整曲面上的可积第二形式族与真四阶输入](results/R940-a-variable-normalized-second-form-integrates-a-global-fixed-metric-sphere-and-tests-the-certified-four-jet.md)给不预设内在圆作用的充分条件。已证R938首弯在单位极盘不相容；换成偏轴Mercator双极可以精确满足极盘条件，余全闭Codazzi场、宏观和管仍欠。[文献及邻题全相位复核](notes/2026-12-08-primary-compact-flexibility-results-and-all-rebasings-of-the-neighboring-numerical-family.md)证任两个相位重新定初形后仍<.171259D，整周材料单值。真正形状局部极小的[全域触达条件](results/R940-thin-active-footprints-of-the-closed-normal-tube-suffice-for-the-entire-rotational-metric-at-a-genuine-shape-minimum.md)允许几何等号足投影无内点，但真正C²达成仍缺。
+
 B在第53物上用两套整帽三角网分别解自由切向钟，固定整个柱领。一次实际物形步给第54物，独立细网能量降至.0843611094，有限焦rκ=1.080370，目标三Gram log=.298939。在同一真实面上构造的C²钟48180487610以4452系数四次接受，110337点峰2.200090→1.693340，第五锥限时无primal。均匀应变若≤σ，真正时流以中时固定g给误差上界exp(4σ)−1，需σ≤2.49999875×10⁻⁷。全场积分、点态峰、冻结g精化各自待证。[第54实体与完整钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)。 [另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
 
-B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域，给出D₀<2.634821614、去标像差>0.09693239200（绝对长度）。该新物的全时管及共同g仍须实证。原75段的真全时管与任连续材配准ε>46ppm各有独立证明。[新端点证](results/R940-the-complete-forward-charts-of-the-endpoint-corrected-torus-certify-its-true-initial-diameter-and-unmarked-physical-image-motion.md)。
+B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域，给出D₀<2.634821614、去标像差>0.09693239200（绝对长度），同一末相两种O(3)配准材料宏均已证，分别>.30316577D₀和>.46629913D₀。该新物的全时管及共同g仍须实证。原75段的真全时管与任连续材配准ε>46ppm各有独立证明。[新端点证](results/R940-the-complete-forward-charts-of-the-endpoint-corrected-torus-certify-its-true-initial-diameter-and-unmarked-physical-image-motion.md)。
 
 [正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。
 

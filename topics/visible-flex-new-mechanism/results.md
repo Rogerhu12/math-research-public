@@ -10,6 +10,8 @@
 
 ## 新增结论与近期真实计算
 
+- [完整曲面上的可积第二形式族与真四阶输入](results/R940-a-variable-normalized-second-form-integrates-a-global-fixed-metric-sphere-and-tests-the-certified-four-jet.md)给不预设内在圆作用的充分条件。已证R938首弯在单位极盘不相容；换成偏轴Mercator双极可以精确满足极盘条件，余全闭Codazzi场、宏观和管仍欠。[文献及邻题全相位复核](notes/2026-12-08-primary-compact-flexibility-results-and-all-rebasings-of-the-neighboring-numerical-family.md)证任两个相位重新定初形后仍<.171259D，整周材料单值。真正形状局部极小的[全域触达条件](results/R940-thin-active-footprints-of-the-closed-normal-tube-suffice-for-the-entire-rotational-metric-at-a-genuine-shape-minimum.md)允许几何等号足投影无内点，但真正C²达成仍缺。
+
 - [真第19腰的完整负肩有向证书](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)。全角全深z≤.45三项几何门通过；[可供闭球的新双焦仿射空间](results/R940-a-global-support-function-on-the-normal-sphere-yields-an-affine-inner-cone-for-both-focal-signs-and-the-flow-support.md)从另一第32个真实物形开始。
 
 - [两端抛物区真实52场与释放四个端态标位](results/R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)。实形已保存，固定标旧张量拟合记录完整失败范围。
