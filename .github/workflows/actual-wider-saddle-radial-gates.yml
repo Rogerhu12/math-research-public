@@ -1,0 +1,44 @@
+name: Bound two entire physical ray collars and every cross-disk rolling ball
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-complete-widened-saddle-and-separate-round-cap-radial-gates.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: lower, part: 0, parts: 4 }
+          - { kind: lower, part: 1, parts: 4 }
+          - { kind: lower, part: 2, parts: 4 }
+          - { kind: lower, part: 3, parts: 4 }
+          - { kind: upper, part: 0, parts: 1 }
+          - { kind: cross, part: 0, parts: 4 }
+          - { kind: cross, part: 1, parts: 4 }
+          - { kind: cross, part: 2, parts: 4 }
+          - { kind: cross, part: 3, parts: 4 }
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the source and enclose all physical data on this slab
+        run: |
+          set -euo pipefail
+          gh api "repos/${GITHUB_REPOSITORY}/git/blobs/ee63a5663a8f6ff3d91afe77df06faf660747c94" --jq .content | base64 -d > verify.py
+          test "$(git hash-object verify.py)" = 'ee63a5663a8f6ff3d91afe77df06faf660747c94'
+          python -m pip install python-flint
+          python -u verify.py '${{ matrix.kind }}' '${{ matrix.part }}' '${{ matrix.parts }}'
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-elliptic-saddle-directed-${{ matrix.kind }}-${{ matrix.part }}
+          path: out
+          if-no-files-found: warn
