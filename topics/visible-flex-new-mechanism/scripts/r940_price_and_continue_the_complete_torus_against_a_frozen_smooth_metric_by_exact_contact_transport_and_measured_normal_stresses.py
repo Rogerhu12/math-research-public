@@ -6,6 +6,7 @@ from scipy.spatial.distance import pdist
 import r940_move_the_returned_physical_torus_and_its_material_registration_with_actual_free_fiber_tensor_loads_and_full_rolling_constraints as base
 import r940_contract_the_full_registered_torus_gram_to_one_frozen_smooth_metric_at_moving_material_contacts as lift
 import r940_realize_a_prescribed_finite_metric_contraction_at_torus_points_with_an_explicit_degree_one_material_diffeomorphism as material_contact
+import r940_form_a_degree_one_material_registration_from_all_time_and_space_components_of_the_frozen_torus_metric_stress as flux
 import r940_evaluate_the_complete_spacetime_torus_wave_in_a_measured_negative_normal_stress_direction as wave
 import r940_form_physical_spacetime_gaussian_jet_representers_from_the_whole_torus_common_tensor_stresses as represent
 
@@ -181,6 +182,62 @@ class RegisteredContact:
         return dict(material_directional_FD=diff,max_log_contraction_discrepancy=float(max(errors)),protected_mark_position_error=float(max(atlas)),
             min_material_ellipse_radius=float(rmin),relative_jacobian_lower_factor=.1808)
 
+class StressRegistration:
+    def __init__(self,parent,spectral_field,power):
+        self.parent=parent;self.spectral_field=spectral_field;self.power=float(power)
+        if abs(power)*spectral_field.full_bounds()['L']>=.95:raise ValueError('degree-one chart requires a strict spatial bound')
+    def six(self,h,x):
+        y,J,S=self.spectral_field.mapped(h,x,self.power)
+        return material_contact.compose_six(self.parent.six(float(h),y),J,S)
+    def table(self,hs,x,W):
+        # The Fourier modes and all their material derivatives are
+        # independent of time. Reuse them on each actual material layout.
+        out=np.empty_like(W);sf=self.spectral_field
+        y=np.empty((len(hs),len(x),2));JJ=np.empty((len(hs),len(x),2,2));SS=np.empty((len(hs),len(x),3,2))
+        temporal=np.einsum('tm,mjc->tjc',np.cos(np.asarray(hs)[:,None]*sf.time),sf.control)
+        for j in range(0,len(x),768):
+            sl=slice(j,j+768);xx=x[sl]
+            f,g,hh=sf.factors(xx)
+            def apply(q):return np.einsum('pj,tjc->tpc',q,temporal,optimize=True)
+            shift=self.power*apply(f)
+            y[:,sl]=(xx[None]+shift)%1.
+            JJ[:,sl]=np.eye(2)+self.power*np.stack([apply(a) for a in g],axis=2)
+            SS[:,sl]=self.power*np.stack([apply(a) for a in hh],axis=2)
+        for i,h in enumerate(hs):
+            z=self.parent.six(float(h),y[i])
+            out[i]=material_contact.compose_six(z,JJ[i],SS[i])
+        return out
+    def audit(self):
+        q=self.spectral_field
+        err=max(float(np.max(abs(q.evaluate(h,q.marks)[0]))) for h in HS[::4])
+        return dict(marks=q.marks.tolist(),coefficient_matrix=q.control.tolist(),
+            material_modes=q.k.tolist(),time_modes=q.time.tolist(),signed_scale=self.power,
+            all_time_added_lipschitz=abs(self.power)*q.full_bounds()['L'],fixed_mark_error=err)
+
+def flux_audit(parent,frame,W,hs,marks):
+    sf=flux.PeriodicField(marks)
+    # Every finite space-time atom used by the analytic gradient participates
+    # in the independent centered difference of the actual fixed-H scalar.
+    _,risk,_=frame.measure(W)
+    ids=np.unique(np.r_[np.arange(0,len(frame.x),7),np.argsort(-risk)[:119]])
+    x=frame.x[ids];H=frame.H[ids];w=W[:,ids]
+    out=sf.source(x,hs,w,H)
+    inv=np.linalg.inv(np.linalg.cholesky(H))
+    def work(z):
+        g=base.gram(z)
+        eig=np.linalg.eigvalsh(inv[None]@g@inv[None].swapaxes(-1,-2))
+        v=out['beta']*np.log(eig);top=np.max(abs(v))
+        return float((top+np.log(np.sum(np.exp(v-top))+np.sum(np.exp(-v-top))))/out['beta'])
+    checks=[]
+    for delta in (.0007,.00025,.00009):
+        a=work(StressRegistration(parent,sf,delta).table(hs,x,w))
+        b=work(StressRegistration(parent,sf,-delta).table(hs,x,w))
+        fd=(a-b)/(2*delta);checks.append([delta,fd,abs(fd-out['signed_first_work'])])
+    out['actual_degree_one_variation_fd']=checks
+    if checks[-1][2]>max(3e-6,abs(out['signed_first_work'])*.001):out['verified']=False
+    else:out['verified']=True
+    return sf,out
+
 class TimeCover:
     """Contact sets from different actual time neighborhoods, with a partition of unity."""
     def __init__(self,parent,frozen,frame,W,nodes=9):
@@ -317,10 +374,51 @@ def combined_direction(parent,x,W,H,sites,target,radius,waves,schedule,gauss,rwo
     return sol.x[:-1],dict(predicted_log_change=float(sol.x[-1]),spectral_rows=len(J),focal_rows=len(K),
         maximum_violation=float(np.max(D@sol.x-rhs)),minimum_control=float(np.min(sol.x[:-1])),
         maximum_control=float(np.max(sol.x[:-1])))
+def independent_offphase_center_test(parent,x):
+    """Test moving common targets at phases excluded from their definition."""
+    x=np.asarray(x)[:5]
+    idx=np.array([7,14,25,40,73])[:len(x)];query=HS[idx]
+    if np.any(idx%3==0):raise ArithmeticError('held validation phase occurs in the fit')
+    def direction(h):
+        a=np.sin(2.1*h+.43);b=np.cos(4.3*h-.18)
+        B=np.array([[.025*a,-.014,.031*b],[.017*b,-.027*a,.012],[-.015,a*.022,.011*b]])
+        return B,np.array([.011*a,-.023*b])
+    def data(h,eps=None):
+        B,v=direction(h)
+        if eps is not None:
+            T=parent.six(float(h),(x+eps*v)%1)[:,1:3]@(np.eye(3)+eps*B).T
+            return T@T.swapaxes(1,2)
+        w=parent.six(float(h),x);T=w[:,1:3]
+        second=w[:,[3,4,4,5]].reshape(len(x),2,2,3)
+        dt=T@B.T+np.einsum('pijd,j->pid',second,v)
+        z=dt@T.swapaxes(1,2)
+        return T@T.swapaxes(1,2),z+z.swapaxes(1,2)
+    pairs=[data(h) for h in KNOTS];fitG=np.stack([v[0] for v in pairs],axis=1)
+    dG=np.stack([v[1] for v in pairs],axis=1);H,info=base.fit(fitG,True)
+    held=[data(h) for h in query];ii=np.arange(len(x))
+    gg=np.stack([v[0][i] for i,v in enumerate(held)]);dg=np.stack([v[1][i] for i,v in enumerate(held)])
+    L=np.linalg.inv(np.linalg.cholesky(H));lam,V=np.linalg.eigh(L@gg@L.swapaxes(1,2))
+    pick=abs(np.log(lam)).argmax(axis=1);val=lam[ii,pick];sg=np.sign(np.log(val))
+    u=np.einsum('pij,pi->pj',L,V[ii,:,pick]);uu=u[:,:,None]*u[:,None,:]
+    loads=base.center.target_pullback(fitG,info['hyperbolic_center'],-sg[:,None,None]*uu,*base.FINE[-1])
+    expected=np.sum(loads*dG,axis=(1,2,3))+sg*np.sum(uu*dg,axis=(1,2))/val
+    checks=[]
+    for e in (.002,.0007,.00025,.00009):
+        r=[]
+        for d in (-e,e):
+            f=np.stack([data(h,d) for h in KNOTS],axis=1);hh,_=base.fit(f)
+            s=np.stack([data(h,d)[i] for i,h in enumerate(query)])
+            q=np.einsum('pi,pij,pj->p',u,s,u)/np.einsum('pi,pij,pj->p',u,hh,u)
+            r.append(sg*np.log(q))
+        checks.append([e,float(np.max(abs((r[1]-r[0])/(2*e)-expected)))])
+    return dict(held_phase_indices=idx.tolist(),held_physical_phases=query.tolist(),actual_end_to_end_world_material_slopes=expected.tolist(),
+        errors=checks,passed=bool(checks[-1][1]<max(3e-5,np.max(abs(expected))*.001)))
 def main():
     start=time.monotonic()
     parent,saved,replay=reconstruct()
     initial=parent
+    offphase=independent_offphase_center_test(parent,saved['shape_load_labels'])
+    print('OFF-FIT DERIVATIVES',offphase,flush=True)
     gs=chart.grid(145,51)
     gx=(chart.grid(117,53)+[.287/117,.394/53])%1
     times=np.linspace(0.,.7,65)
@@ -361,7 +459,11 @@ def main():
         rwork=max(.1*gd['diameters'][0],.948)
         z,cone=combined_direction(parent,cx,cw,cr.H,sites,H,radius,wav,schedule,gaussian,rwork)
         cnt=len(sites);nw=len(wav);nc=len(schedule.knot);n=cnt+nw+nc+int(gaussian is not None)
+        flux_field,fluxmeta=flux_audit(parent,fine,ww,HS,protected)
         fixed=[]
+        if fluxmeta['verified']:
+            for f in (.74,.36,.15,.058):
+                q=np.zeros(n);q[0]=f;fixed.append(('global stress registration',q))
         if z is not None:
             for t in (1.,.50,.24,.11,.045,.016):fixed.append(('combined',t*z))
         for c in (.30,.12,.042):
@@ -377,7 +479,7 @@ def main():
             for t in (.18,-.18,.068,-.068):
                 fixed.append(('Gaussian world field',np.r_[np.zeros(n-1),t]))
         # Retain the true entire response for each rejected branch.
-        report=dict(iteration=j+1,cone=cone,negative_normal_pressure=press,attempts=[],accepted=None)
+        report=dict(iteration=j+1,cone=cone,negative_normal_pressure=press,global_material_stress=fluxmeta,attempts=[],accepted=None)
         trials.append(report)
         check=[]
         for h in np.linspace(0.,.7,17):
@@ -391,9 +493,13 @@ def main():
             gb=v[-1] if gaussian is not None else 0.
             rf=(gaussian[0],gaussian[1],gaussian[2]*gb) if gb else None
             powers=v[cnt+nw:cnt+nw+nc]
-            registration=kind=='invertible material contact'
-            move=RegisteredContact(parent,sites,H,v[:cnt],protected) if registration else Move(
-                parent,sites,H,v[:cnt],radius,wa,rf,(schedule,powers) if np.any(powers) else None)
+            registration=kind in ('invertible material contact','global stress registration')
+            if kind=='global stress registration':
+                move=StressRegistration(parent,flux_field,v[0])
+            elif registration:
+                move=RegisteredContact(parent,sites,H,v[:cnt],protected)
+            else:
+                move=Move(parent,sites,H,v[:cnt],radius,wa,rf,(schedule,powers) if np.any(powers) else None)
             newaw=move.table(HS,active.x,aw)
             sa,ea,ta=active.measure(newaw)
             rec=dict(kind=kind,powers=v.tolist(),active=sa)
@@ -423,14 +529,16 @@ def main():
                 riesz_source=rmeta if gb else None,selected_type=kind,temporal_contact_cover=schedule.describe(powers) if np.any(powers) else None)
             if registration:
                 info['fixed_material_marks']=protected.tolist();info['diffeomorphism']=move.audit()
-                rec['material_chart_audit']=info['diffeomorphism']
+                rec['material_chart_audit']={k:v for k,v in info['diffeomorphism'].items() if k not in ('material_modes','coefficient_matrix')}
                 rec['physical_image_unchanged']=True
             best=(merit,move,newaw,sa,ea,ta,neww,sf,ef,tf,newgw,ng,ndw,origin,d,info)
             rec['gate']='all measured constraints'
         if best is None:
             print('NO PHYSICAL STEP',j+1,[a['gate'] for a in report['attempts']],flush=True);break
         _,parent,aw,rawa,ae,at,ww,rawf,err,pt,gw,gd,dw,shift,den,info=best
-        report['accepted']=info;history.append(info)
+        report['accepted']={k:v for k,v in info.items() if k!='diffeomorphism'}
+        if 'diffeomorphism' in info:report['accepted']['diffeomorphism']={k:v for k,v in info['diffeomorphism'].items() if k not in ('material_modes','coefficient_matrix')}
+        history.append(info)
         maxima=fine.x[np.argsort(-err)[:9]]
         print('STEP',j+1,rawf,gd,den,flush=True)
     # Recompute angular spectra at independent sites and finer times against
@@ -465,7 +573,7 @@ def main():
     prices=[model.price(mat.TIME,shift,k,s) for k,s in ((6,24),(12,40),(20,48),(28,64))]
     xout=chart.grid(96,32);hs=np.linspace(0.,.7,57)
     out=base.field(parent,xout,ZERO,hs).reshape(57,96,32,6,3)
-    res=dict(reconstruction=replay,accepted=len(history),initial_frozen97=baseline,final_frozen97=rawf,
+    res=dict(reconstruction=replay,independent_offphase_center_derivative=offphase,accepted=len(history),initial_frozen97=baseline,final_frozen97=rawf,
         initial_geometry=gbaseline,initial_density=dbaseline,initial_intrinsic_spans=span0.tolist(),
         physical_contacts=tests,gaussian_data=rmeta,initial_mark=macro,final_mark=mk,final_pair=mp,
         held129_frozen=dict(maximum_log=overall,maximum_gram_error=rpeak,separate_fixed_balanced_relative_error=balanced_peak,eigenvalues=[low,upper],worst=maxinfo,refined_log_levels=levels),
