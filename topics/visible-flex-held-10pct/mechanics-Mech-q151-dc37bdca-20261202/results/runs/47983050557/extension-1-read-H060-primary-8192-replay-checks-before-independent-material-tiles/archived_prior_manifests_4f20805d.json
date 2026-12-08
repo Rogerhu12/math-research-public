@@ -1,0 +1,8 @@
+{
+  "source_commit": "15fcedc333b966fdcb054316fd8c835aa4f58dd2",
+  "retained_current_manifest": "results/runs/47983050557/extension-1-read-H060-primary-8192-replay-checks-before-independent-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 39545,
+  "tracked_directory_before_bytes": 199577649,
+  "registry_sha256": "95e480408dcd8598f66aae8bb10669de02e074f6d352251c25c4405ff1c202ac"
+}
