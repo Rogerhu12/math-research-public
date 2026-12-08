@@ -467,3 +467,5 @@
 - [整横向二喷积分返回与完整软XYZ联步](notes/2026-12-08-an-integrated-transverse-jet-keeps-the-full-bour-return-under-its-sampled-focal-and-ball-budgets-and-exposes-the-macroscopic-registration.md)，58d487e6。固定宽完整六时的两号球过样点，软区共同度量与真实宏运动仍待解。
 
 - [整强极球的真实双硬端通量及两张物理网格](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)；[自由开片上实际可控的两端有限边迹](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)。
+
+- 真实初径和双号滚动联动后两步，65时谱 .3706624→.3637619、23时压力 .0000950665→.0000778407。[新母实系数和几何](notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md)
