@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-第九物和g固定。只细分侧壁[.985,.992]、[.992,.997]，原解在新点差−3.9183；八分真解两独立半面积107.213312/107.234513均过严格区间，L²=.12771/.13286。真连续全g、全管仍欠。[两格全积分与回执](results/R940-two-enriched-Green-spaces-localize-the-fixed-ninth-sphere-area-defect-to-two-actual-side-cells.md)
+冻结g第10真物步，920239点过几何，最小焦2.07e−6。两物理半面积104.1833/104.2102；同一细角八分解两求积L²=.13280/.12765、L⁶=.30380/.27190，回推面积均过严格窗。[真面积步、全导、回执](results/R940-a-tenth-physical-step-increases-the-real-sphere-area-and-decreases-both-resolved-Green-measures-with-the-target-metric-fixed.md)
 
 新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md) 与另一整T²的等面积物分账，其[任重标下界834.294 ppm与全连续上包.48](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)属于该等面积T²。
 

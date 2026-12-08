@@ -244,3 +244,5 @@
 
 - [全时嵌入与初曲率证](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)。全四次族共同共形类、整时单叶，初真曲率窗与319时新几何另计。
 - [真实半径与径密同时变化的充分线性曲率门](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md)：exp(h)/r²联合凸，两符号切平面控制真正有限候选；整径Arb与全部实体原门继续保留。
+
+- 冻结g第10真物步，920239点过几何，最小焦2.07e−6。两物理半面积104.1833/104.2102；同一细角八分解两求积L²=.13280/.12765、L⁶=.30380/.27190，回推面积均过严格窗。[真面积步、全导、回执](results/R940-a-tenth-physical-step-increases-the-real-sphere-area-and-decreases-both-resolved-Green-measures-with-the-target-metric-fixed.md)
