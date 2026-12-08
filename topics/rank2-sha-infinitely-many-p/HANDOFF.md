@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成。** 需要一条固定秩至少二的有理椭圆曲线，在无穷多个不同有理素数处有整个通常 Sha 主部有限。固定有限族也足够。[截至 R1306 的完整交接](notes/2026-12-08-handoff-through-r1306.md)逐字保留此前的研究入口、完整回执及预留稿。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成。** 需要一条固定秩至少二的有理椭圆曲线，在无穷多个不同有理素数处有整个通常 Sha 主部有限。固定有限族也足够。[截至 R1307 的完整交接](notes/2026-12-08-handoff-through-r1307.md)逐字保留此前的研究入口、完整回执及预留稿。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常主部与两个固定曲线族
 
@@ -12,20 +12,16 @@
 
 在同一固定细水平模曲线的两张原模参数映射上计算全纯与混合两个联络的完整曲率，确定全部 CM 分量、混合极点及主部。三处完整环面的特征强迫匹配后固定 $A$-old 全纯投影在每个充分大惰素为零。R1303 保留了在三处分歧的四元数代数上的局部测试向量，原算术投影的比较仍开。[完整证明](results/R1307-cartier-curvature-of-the-fixed-pair-of-heegner-modular-maps.md)。
 
+## R1308 的原首壳积分
+
+原标记模参数映射的完整首壳积分分为代数对数边界与仍待定的正则迹。在每个二壳点，微分后的迹有非零留数；原导数是积分常数，其跨素数非零仍开。 各支切向由同一个 Gross–Hopkins 水平周期归一；对数分支的改变量在原零迹中抵消。[完整证明](results/R1308-the-algebraic-hecke-boundary-of-the-complete-first-shell-integral.md)。
+
 ## 正在排队的原稿
 
-R1308–R1314 已审，待从工作区原稿逐项登记。R1315 四固定扭曲原稿数学已审，证书复核与正式登记分开。R1316 已保存[同一原立方曲线在普通素数处的 Heegner 比及 Serre–Tate 矩](notes/2026-12-08-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)，提交 c1e00b58818ef5b1a2aab938addae3bd765ca8ad。坏通常主部在两种分裂型都迫使原一阶量消失；同时坏反设尚未导出矛盾。R1317 [普通 Frobenius 与权十四](notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)、R1318 [两个球周期极限](notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md) 已存独立源稿；逐项登记状态以正式 results 目录为准。
+R1309–R1314 已审，待从工作区原稿逐项登记。R1315 四固定扭曲原稿数学已审，证书复核与正式登记分开。R1316 已保存[同一原立方曲线在普通素数处的 Heegner 比及 Serre–Tate 矩](notes/2026-12-08-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)，提交 c1e00b58818ef5b1a2aab938addae3bd765ca8ad。坏通常主部在两种分裂型都迫使原一阶量消失；同时坏反设尚未导出矛盾。R1317 [普通 Frobenius 与权十四](notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)、R1318 [两个球周期极限](notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md) 已存独立源稿；R1319 原包所有旧测试的整族比较及 R1320 水平三同源分支、权十四整向量的非消失已互审，后者仍须读取指定原 CM 留数。逐项登记状态以正式 results 目录为准。
 
 ## 最近实际同步
 
-完整的历史逐次回执见页首归档。2026-12-08 00:09:48 UTC，run 47951170004、job 147089342001 实际执行 blob:none 部分克隆与 pull --rebase，到 5c46255d86e81631ade449cddee5c4431e9011c6。00:16:10 UTC 执行器恢复，再次实际 blob:none 部分克隆并 git pull --rebase；本次已读 origin/main **36e32d694c9465c9823a588d54c28d42e3bb8de2**。两次根 README 与课题 README 的 diff 均为空，blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。下次实际 pull 不晚于 01:16:10 UTC。
+完整逐次回执见页首归档。2026-12-08 00:20:29 UTC 实际 git pull --rebase --autostash 完成，本次已读 origin/main **03db30bb20c07b966f57dbcf7572c83447241d38**；根 README 和课题 README 相对 5048ff29 的 diff 均为空，blob 为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。下次实际 pull 不晚于 01:20:29 UTC。
 
-补充实际同步：2026-12-08 00:19:54 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **394b34e53c3084aaa7d8c47fedea39495d7c7c1f**，相对36e32d69两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-08 00:20:03 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **a5f1a0aa391fcd4265c7428d60341054dd0f2711**，相对394b34e5两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-08 00:20:12 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **35be34f5b4d0135ae4f2c6b062e075adabc404d5**，相对a5f1a0aa两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-08 00:20:20 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **5048ff2914919fd6514998feca6474faff1ad2f5**，相对35be34f5两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-08 00:20:29 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **03db30bb20c07b966f57dbcf7572c83447241d38**，相对5048ff29两README diff空。非快进时立即rebase重试。
+补充实际同步：2026-12-08 00:22:55 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **53ec6030a3897697712c21d2c0bafe41506a66a5**，相对03db30bb两README diff空。非快进时立即rebase重试。

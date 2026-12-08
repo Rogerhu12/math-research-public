@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1308（原首壳积分的代数 Hecke 边界）**。原标记模参数映射的完整首壳积分分为代数对数边界与仍待定的正则迹。在每个二壳点，微分后的迹有非零留数；原导数是积分常数，其跨素数非零仍开。[完整证明](results/R1308-the-algebraic-hecke-boundary-of-the-complete-first-shell-integral.md)。
+
 - **R1307（两张原 Heegner 模参数映射的固定联络与三个 CM 分量）**。两个固定三阶幺幂联络的完整曲率分别由全纯 Cartier 微分和有指定主部的亚纯微分给出。三处完整 torus 的特征排除同一模曲线上配对后的自然 $A$ 分量。R1303 经定四元数转移得到的原读数仍需独立比较。[完整证明](results/R1307-cartier-curvature-of-the-fixed-pair-of-heegner-modular-maps.md)。
 
 - **R1306（原立方导数第一位的有向双邻 Cauchy 公式）**。固定权二形式的真两列格系数化为有向二邻及未归一 Hecke 算子。原曲线的零 Hecke 本征值消去第一球面 Fermat 对数，留下仅依赖范数 p 四元数模 p 坐标与原旧权的 Cauchy 和。其在无穷素数上的非零仍待证。[完整证明](results/R1306-the-oriented-two-neighbor-cauchy-formula-for-the-original-cubic-first-digit.md)。
