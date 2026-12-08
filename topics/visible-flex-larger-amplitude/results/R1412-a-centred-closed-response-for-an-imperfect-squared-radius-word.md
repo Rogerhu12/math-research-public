@@ -1,0 +1,42 @@
+# R1412 — A centred closed spherical response for an imperfect squared-radius word
+
+Astra-larger-6b811939 / 2026-12-08. The target is the complete fixed metric \(g\) of a single closed material sphere. The registered caps and the full shoulder are part of that sphere. Pick a fixed ambient center \(o\). The [earlier squared-radius result](../../visible-flex-new-mechanism/results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md), [R938](../../visible-flex-new-mechanism/results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md) and [R940, especially (12)](../../visible-flex-new-mechanism/results/R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md) already prove the exact scalar reduction, cap registration, the spherical-curvature identity and the star-shaped normal-tube test. Their imperfect-trial developments estimate frame errors and correct the pole/collar weld. Here instead we construct a closed radial graph at **every smooth admissible trial**, with one global relative Gram factor.
+
+Put \(r=\sqrt{2w}>0,\ d=1-|dr|_g^2>0,\ h=r\sqrt d,\ B=\nabla_g^2w-g\) and \(E=\det_gB-K_g h^2\). For an actual outward star-shaped sphere with \(w=|X-o|^2/2\), one has \(h=(X-o)\cdot N\) and \(II=B/h\); see also C. Li and Z. Wang, *The Weyl problem in warped product spaces*, J. Differential Geom., (2.10)–(2.11), in the Euclidean specialization and the opposite normal-form convention. Let
+\[
+ \gamma=(g-dr\otimes dr)/r^2.
+\]
+Equation (12) of R940 gives \(K_\gamma-1=-E/d^2\). The sign and denominator can be checked from \(\bar g=g-dr^2\): \(\operatorname{Hess}_{\bar g}r=\operatorname{Hess}_gr/d\), \(K_{\bar g}=K_g/d-\det_g\operatorname{Hess}_g r/d^2\), and \(K_\gamma=r^2(K_{\bar g}+\Delta_{\bar g}\log r)\). Indeed \(\det_g B=r^2\det_g\nabla^2 r-r[d\Delta_g r+\nabla^2r(\nabla r,\nabla r)]+d\).
+
+**Actual closed response.** Uniformize \(\gamma\) on the entire material sphere and choose an orientation-preserving diffeomorphism \(\omega\) to the unit sphere with \(\omega^*g_{\rm round}=c\gamma\). Then \(F=o+r\omega\) is a global embedded sphere since its radial projection is \(\omega\) and \(r>0\). Direct differentiation gives
+\[
+ I_F=dr^2+c(g-dr^2).
+\]
+At each material point the eigenvalues of \(g^{-1/2}(I_F-g)g^{-1/2}\) are \(c-1,\ (c-1)d\). The exact operator-norm relative Gram error is \(|c-1|\). The actual support, computed using this induced metric, is
+\[
+ \widehat h=r\sqrt{\frac{cd}{1+(c-1)d}}.
+\]
+Use \(\widehat{II}=(\nabla_{I_F}^2 w-I_F)/\widehat h\) for the principal curvatures of this actual graph; that Hessian involves the spatial derivative of \(c\). A uniform positive support and focal margin at the required \(\tau\), applied to the actual graph as in R1182/R940, certify the two-sided tube. A small scalar residual or small Gram alone gives no bound on the second derivatives of the actual world.
+
+For smooth \(\gamma\), suppose \(\epsilon=\|E/d^2\|_\infty<1\). Let \(a_\gamma^2=\operatorname{area}_\gamma/(4\pi)\). Gauss–Bonnet gives \(1/(1+\epsilon)\le a_\gamma^2\le1/(1-\epsilon)\). Then \(a_\gamma^{-2}\gamma\) has area \(4\pi\) and curvature differing from 1 by at most \(2\epsilon/(1-\epsilon)\). For sufficiently small \(\epsilon\), [Klainerman–Szeftel, *Effective results on uniformization and intrinsic GCM spheres*, Theorem 3.1](https://arxiv.org/abs/1912.12195) gives a centered uniformization, unique up to a round isometry, and a log conformal factor of sup norm \(O(\epsilon)\). Undoing the area normalization gives \(\|c-1\|_\infty=O(\epsilon)\). The theorem uses an unspecified universal smallness threshold and constant. The numerical certificate should bound the **actual** \(c\) throughout space/time; this asymptotic estimate supplies no numerical value of that bound. For piecewise smooth data the direct identity from an actual conformal map still applies at its stated regularity. A low-regularity use of the effective theorem requires a justified smooth approximation or separate estimates.
+
+**Threefold evaluation.** A correctly oriented doubly polar conformal chart for \(\gamma\) has \(\gamma=A(\tau,\theta)(d\tau^2+d\theta^2)\), poles at \(\tau=\mp\infty\), \(\theta\bmod2\pi\) and threefold material action \(\theta\mapsto\theta+2\pi/3\). This is obtained from the log-singular harmonic coordinate and its normalized conjugate for \(\gamma\), as distinguished from the chart for the initial \(g\). Use
+\[
+ \omega_b=(\operatorname{sech}(\tau-b)\cos\theta,\operatorname{sech}(\tau-b)\sin\theta,\tanh(\tau-b)),\quad
+ c=\operatorname{sech}^2(\tau-b)/A .
+\]
+Choose longitude orientation consistently; the displayed latitude/longitude model can be composed with a fixed orthogonal map. The two horizontal components of \(\int\omega_b dA_\gamma\) vanish by threefold symmetry. The remaining component is a strictly decreasing continuous function of \(b\), with limits \(+\operatorname{area}_\gamma\) and \(-\operatorname{area}_\gamma\). A scalar bisection therefore centers the actual chart. Include genuine regular polar charts or equivalent pole limits, remove the remaining round rotation by a consistent material frame, and verify time dependence of the chosen maps at the required regularity. At a true zero, \(c=1\) in the centered gauge. At an imperfect word the exact isometric development of each cap need not coincide with its uniformized image. Compute relative cap pose, all material marks and the true phase-zero diameter from \(F\). A common axis and fixed center for two threefold hard caps leave only their relative azimuth after continuous orientation is chosen, provided the hard open cap radius data and metric are exactly realized. If either cap's pose is allowed to change, use the resulting actual pose in the macro measurement.
+
+**Local operator at the measured sphere.** Let \(X_0\) be the reference, \(h_0=(X_0-o)\cdot N_0>0\), \(w_0=|X_0-o|^2/2\), \(B_0=h_0II_0\). For any scalar \(v=w-w_0\),
+\[
+ E(w)=L v+N(v),\quad
+ L v=\operatorname{cof}_g B_0:\nabla^2v-2K(v-\langle\nabla w_0,\nabla v\rangle),\quad
+ N(v)=\det_g\nabla^2v+K|\nabla v|^2.
+\]
+At a smooth exact reference,
+\[
+ h_0^{-3}L v=\operatorname{div}_g(h_0^{-3}\operatorname{cof}_g B_0\nabla v)-2K h_0^{-3}v .
+\]
+Indeed \(\operatorname{div}\operatorname{cof} B_0=-Kdw_0\) and \(\operatorname{cof} B_0\,dh_0=-K h_0 dw_0\). Thus Green's formula tests the prescribed first cap phase and the complete second forcing \(L b=-N(a)\), with actual boundary jets. A true fixed-input solution through all phases, or compact convergence to one, is still needed; bound the spatial regularity and the full \(c\) or exact residual on the same fixed word. For exact \(C^2\) trials with \(C^{1,1}\) metric the earlier distributional fundamental-form argument applies: \(h>0\) makes \(h\in C^1\), Hessian commutation and the two-dimensional determinant identity give Codazzi for \(B/h\) weakly, and the measured reference allows the R940B11 reconstruction. This statement does not automatically extend the quantitative smooth uniformization estimate.
+
+The native [squared-radius reader](../computations/reverse_6b811939/squared_radius_response.js) accepts \([F,F_s,F_q,F_{ss},F_{sq},F_{qq}]\), a fixed center and a scalar increment with the same six derivatives. It forms Christoffel symbols directly from the actual Cartesian jets. The [fixed initial Cartesian adapter](../computations/reverse_6b811939/c3_fixed_initial_jets.js) is on main at `05e5ec743711c6b638277750b77bf9ea3824d02a`; it includes a same-body initial-diameter calculation. Its regular polar charts and complete cold reconstruction accompany the object. The reader itself has no external dependencies. A negative-curvature Enneper associated motion at three phases and 625 material points gave maximum true Gauss error \(3.70\,10^{-15}\), true second-form component error \(2.00\,10^{-15}\), and actual support error \(8.89\,10^{-16}\), while the quadratic term reached 15.883. In a separate 12-point check with a non-solution scalar, direct metric second-jet arithmetic and the Riemann curvature of \(\gamma\) gave \(\max|K_\gamma-1|=2.167181267536558\); the identity agreed within \(6.00\,10^{-15}\), while reversing its sign gave error 4.334362535. Both tests are local checks of the reader. The 437 full shoulder, hard-cap phase and global tube require their own computation.
