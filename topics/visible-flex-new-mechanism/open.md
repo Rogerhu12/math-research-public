@@ -25,7 +25,7 @@
 
 ## C exact jet extension
 
-[有理裁时环面](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时 reach≥.9482，D₀≤9.4815804，同刻 δmat≥2.8794732、δE≥1.2917832；原注册 ε>.149944823。[另十一真步](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)在119时相对峰.151592、log峰.155633，93时所测几何余.00034131；其连续管与固定g精化未证。[八维旋量](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)的12周期和指定路径非零有向通过；[单位化重建](results/R940-pointwise-metric-normalization-and-world-period-repair-use-the-nonvanishing-material-spin-torus-with-its-full-spatial-curl.md)28步后真Gram峰.56153、焦.92177，未过。
+[有理裁时母](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时reach≥.9482，D₀≤9.4815804，同刻δmat≥2.8794732、δE≥1.2917832；原注册ε>.149944823。[另十四真步](results/R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md)的121时相对峰.14965982、八标2.89906098，95时焦.94853709低于.1D₀约.00008664，须先修。对十一父[保厚相似缩放](results/R940-optimal-phase-similarities-and-a-single-spatial-scale-of-a-torus-metric-are-controlled-by-directed-cycles.md)全0，125时仅空间密度达.14368950。后继接十四原件的实际全形修复与[全仿射及共用SPD](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)；共同g与新物连续管仍开。
 
 ## D cap　Bour 闭环的全局共同度量
 

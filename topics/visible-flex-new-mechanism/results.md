@@ -180,3 +180,5 @@
 - [真极盘四邻弦与侧面对径严排固定第18物](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md)
 
 - [第19物八个真实极区宽度及两全闭价格](results/R940-opening-the-genuine-polar-clipping-width-reduces-the-focal-peak-on-the-nineteenth-physical-sphere.md) · [全支撑高度收缩与真实张量](results/R940-a-global-contraction-of-soft-heights-moves-the-two-poles-rigidly-and-has-an-exact-complete-metric-and-Green-pressure.md)
+
+- [十四步真实物](results/R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md)独立121时相对峰.14965982，八标宏2.899061，细焦缺.00008664。[十一父的99时尺度回路](results/R940-optimal-phase-similarities-and-a-single-spatial-scale-of-a-torus-metric-are-controlled-by-directed-cycles.md)给受保厚约束的最优缩放全1。
