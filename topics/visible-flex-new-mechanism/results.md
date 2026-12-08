@@ -249,3 +249,5 @@
 
 - [102 actual mark-fixed torus updates and a distinct fixed-target world rejection](results/R940-a-full-anchored-material-atlas-reduces-the-four-step-torus-spectrum-and-a-curvature-compatible-target-rejects-its-first-world-step.md).
 - [A holonomy and connection estimate for the complete registered metric](results/R940-one-nontrivial-holonomy-loop-and-the-integrated-connection-difference-control-a-common-torus-metric.md).
+
+- [远处活跃约束与整腰缘局极小](results/R940-the-fixed-material-waist-has-a-strict-free-annular-neighborhood-even-when-the-distant-tube-constraints-are-active.md)：名义三镜腰在 $8.62108<d<9.586876$ 时对偏层支撑、点径和两焦均有严格全周余；远端法管取等亦允许。每个合格的 $C^2$ 局部极小若存在即为等距，紧性仍欠。
