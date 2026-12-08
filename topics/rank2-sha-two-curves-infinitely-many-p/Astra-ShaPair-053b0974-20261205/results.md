@@ -259,3 +259,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十六补篇：原四次中心值的四个单臂系数
 
 [完整证明](results/R57-twenty-sixth-supplement-the-four-selected-tame-places-in-the-quartic-central-value.md)。实际E²的KS逐ray平滑值在任意好study型整，600平滑后逐个去Euler面，得到单臂A₀商与精确mixed增广读数。同S同臂所有非平凡阶只测同一首位，16选择共轭归8。八角双臂对角精确等于两原Gaussian四角商乘积，存在保全部Euler面和对角的单臂变形，不能据此推原非零。Clifford字符论证穷尽Artin分解为Gaussian对角。第25迫实际属周期Walsh支只有六balanced角色，从同一CST单位得两组四平方关系；全零仍可能。
+
+
+### R57 第二十七补篇：实际Gaussian W分量与椭圆单位首系数
+
+[完整证明](results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md)。四q两互读块上，Gaussian marked评价只在∅,12,34,S为单位，互补相等；固定旧2算子传回原dyadic空间。真实empty Euler类的非finite p读数允许同步强制各q的w_i非零。raw D_J当地横向与Rubin FS、两研究型整p·exp*给全子集det/adj公式，含奇异minor；实际首矩M12M34=M∅MS。因此g12/g0平方为1，Gaussian W谱恰四支，其中两或四支满足原2+2可见性。原k/χ₀周期在这些支上的非零未证。

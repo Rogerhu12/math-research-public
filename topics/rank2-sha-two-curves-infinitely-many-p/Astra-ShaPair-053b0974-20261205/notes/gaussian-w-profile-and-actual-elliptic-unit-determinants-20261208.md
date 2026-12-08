@@ -1,0 +1,9 @@
+# Actual Gaussian W-profile and compatible first coefficients
+
+The full proof is [R57, twenty-seventh supplement](../results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md). Part I keeps the same actual representation and optimal class as fef470e3. Odd Gaussian supports vanish by the local root number; the two prescribed pairs are primitive; the other pairs have residual Selmer dimension two. The global normalizer identifies complementary marked values and a fixed operator at 2 transfers the surviving eigenspaces to the original old test space.
+
+Part II uses genuine twisted elliptic-unit classes. Since every rational inert auxiliary splits completely in the other tame ray fields, the local raw derivative is truly transverse. This is a special geometric condition of the packet, not an assertion about arbitrary raw Euler-system derivatives. The finite-to-singular formula is Rubin's published theorem. The local study maps are integral p·exp*, with the split unramified Frobenius Euler operator acting on the full derivative socle by its unit augmentation. The adjugate proof covers singular submatrices without an inverse.
+
+The existing two-place nonzero tests and four-place Gaussian unit construction are cited directly. The new arithmetic identity concerns the actual compatible mixed coefficients and the squares of the actual W-amplitudes. It does not identify the genus functional at the original k-marking.
+
+The preceding result is 16de5cd81ef54bacb85d563b132a480533f37cc0, issue85 comment7502923196; its proof/H were read back exactly. The earlier source-sync23 actual receipts and README pins are unchanged. Native remains unavailable; the authorized text fallback preserves current main and uses force:false. The preceding H is archived verbatim. Both original goals remain open.
