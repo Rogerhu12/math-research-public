@@ -41,7 +41,9 @@
 
 [六步真实全物理/材料续算](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1，57时全部1596对、192×48站的最大log从1.139185降.838685；实际D初9.46316、D末13.19825、宏2.91172、κ1.052561、三有限球门全过。全57套96×32六迹原档16129161184。该修正表面需独立连续几何证；已从第六步末态在47973335223全细焦/谱交换并增加材模，留全部真实试步。最终仍需同一光滑g的全域全时精化。
 
-[实际第16步](notes/2026-12-08-five-moving-contact-steps-reduce-the-actual-torus-pair-log-below-point-four-and-reveal-two-finer-rolling-deficits.md) 967bbb60，原系数恢复后5步使66时全对log .527137→.399767。独113×216×60为.398374，宏3.272403、D初9.499006/末12.883573、κ1.052531；两细球分别穿6.00e−8/1.01e−7。连续修正物的全管与固定g仍欠。
+[第16步后的独立几何修复](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) d58a8460，严格9.46281818<D₀<9.47722348，同末δmat>3.29393057、δE>1.74260365，全时嵌入/通用reach>.29084965。113时真两足及焦连续寻优最小.95636995，工作.948的整域证待付；注册pair log .40096389。
+
+[第16步真C²嵌入和双宏](results/R940-the-sixteenth-physically-deformed-torus-is-a-continuous-embedded-movie-with-both-required-macroscopic-displacements.md) 6dcad732；[独立geometry-I实验](notes/2026-12-08-a-geometry-only-repair-on-the-actual-sixteenth-torus-opens-both-rolling-margins-before-the-next-metric-update.md) 791c6716 修正其细网两球微穿。全始末局部焦由唯一27da6d89启动；两时端标准并不付中间全程或远脚。
 
 [11父本真实Hodge](notes/2026-12-08-the-complete-eleventh-torus-has-a-marked-period-and-total-area-drift-before-any-choice-of-harmonic-origin.md)，全周期、面积log漂移.010389/.008397，调和重标后谱.638235。后继47981857955以第16步真实末场核[平行层与积分匹配](results/R940-parallel-surfaces-and-dilations-give-two-exact-global-normalizations-of-an-entire-moving-torus.md)、完整三维材Jac及两宏有向包。
 
