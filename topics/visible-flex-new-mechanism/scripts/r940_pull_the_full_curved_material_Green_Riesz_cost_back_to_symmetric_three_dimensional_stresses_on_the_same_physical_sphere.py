@@ -54,7 +54,8 @@ def physical_stress(rows,stations,v,p,lam,theta):
     XX=[];MM=[];labels=[];hard=[];gauges=[]
     for row,reg in zip(rows,stations):
         ids,V,B,w,A,area=row
-        kind,x,t,X,Ds=reg
+        kind,x,t,physical_six,Ds=reg
+        X=physical_six[:,0]
         E=Ds.reshape(*w.shape,2,3)
         inv=A/area[:,:,None,None]
         gv=cov(B,v,ids);gp=cov(B,p,ids);gq=cov(B,lam,ids)
@@ -136,8 +137,8 @@ def main():
     bank=None
     for j,nx in enumerate(cfg['angular_intervals']):
         atlas=Atlas(model);stations=[]
-        def observe(kind,x,t,X,Xs,Xt):
-            stations.append((names.index(kind),x.copy(),t,X.copy(),np.stack([Xs,Xt],axis=1)))
+        def observe(kind,x,t,physical_six,Xs,Xt):
+            stations.append((names.index(kind),x.copy(),t,physical_six.copy(),np.stack([Xs,Xt],axis=1)))
         atlas.observer=observe
         angles=angular_mesh(atlas.P,nx);radial=radial_mesh(j>0)
         with np.load(member(root,f'curved-material-Q2-green-flux-stream-and-closed-test-{j}.npz')) as f:
@@ -153,7 +154,9 @@ def main():
         if abs(identity-2*J)>3e-8*(1+J) or skew>1e-9:
             raise ArithmeticError(('ambient scaling or rigid rotation derivative',identity,2*J,skew))
         np.savez_compressed(out/f'actual-curved-material-sphere-world-stress-{j}.npz',
-            X=X,stress=M,material_x_t_chart=labels,hard=hard,J=J,green_metric_adjoint=lam,\n            illustrative_fixed_registration_v_jac_lambda_min_max=gauge)
+            X=X,stress=M,material_x_t_chart=labels,hard=hard,J=J,green_metric_adjoint=lam,
+            physical_raw_six=np.concatenate([entry[-2] for entry in stations]),
+            material_x_t_world_tangents=np.concatenate([entry[-1] for entry in stations]),\n            illustrative_fixed_registration_v_jac_lambda_min_max=gauge)
         print('TRUE_Q2_WORLD_STRESS',j,J,identity,skew,flush=True)
         tree=cKDTree(X);mask,dm=physical_gate(X,float(base['L']))
         rawhard=float(max(np.max(abs(mask[hard])),np.max(abs(dm[hard]))))
