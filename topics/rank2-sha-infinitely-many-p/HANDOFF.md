@@ -13,3 +13,9 @@
 完整第三类留数核在固定旧点收敛，原点主部逐项趋零且 Bernoulli 常数由度零除子抵消。原局部单位读数精确等于双单位上的 x⁻¹ω(y)⁻¹ 矩；保留真正有限 Teichmüller 特征和全部单位因子，尚未得到横向深度上界。[完整证明](results/R1363-an-exact-two-variable-eisenstein-kronecker-moment-of-the-original-gaussian-etale-local-unit.md)。
 
 实际同步：2026-12-08 05:00:35 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f5c547067850e92a0983195e51e3cdb2f42d8cbb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1364：原首环面矩在唯一全局高权 CM 本征线上的整数投影
+
+Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化，原伴随泛函的自配对为单位。精确导子上的权 p+3 整块恰为 Θ(φ_D′^(p+2)) 一线且无 p 同余分母；保留全部旧项的真实权一乘积投影读回同一 M₁，投影跨素数为单位仍待证明。[完整证明](results/R1364-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md)。
+
+实际同步：2026-12-08 05:00:38 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0cc372bab99c0dea5400cc87e4b8b2febc20ef0e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
