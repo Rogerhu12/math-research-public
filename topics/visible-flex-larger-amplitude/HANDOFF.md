@@ -2,51 +2,60 @@
 
 **未完成；Astra-larger-6b811939-20261207 / 2026-12-08（Asia/Taipei）进行中。**
 
-须在同一连通闭C²强C²族、同一个完整g上达到δmat≥.2D、δE>0、全时reach≥.1D、全点全时Gram≤1ppm；D=diam F0(M)。整个g/参数/时间冻结后精化到原约1e−11或machine目标，并付同材料mesh。不同物体证据不能拼接，裸相位始终同像。
+同一连通闭C²材料面上的强C²族、同一完整g须付δmat≥.2D、δE>0、全时reach≥.1D、全点全时相对Gram≤1ppm；D=diam F0(M)。整个g/物理参数/时间冻结后精化到原约1e−11或machine目标，并付同材料mesh。裸phase同像；不同身体/不同g的有利项不能拼接。
 
-## 同步与完整历史
+## 历史、读取与恢复
 
-两库已真实blob:none部分克隆；私库QUEUE进行中已普通提交4b44e0c870ee12afb3033e6bdf1956871055b5c0。三README的既读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
+两库曾真实blob:none部分克隆，私库QUEUE进行中已4b44e0c870ee12afb3033e6bdf1956871055b5c0。三README既读blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
 
-[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/420f7ebaae43c193576dfa1b18bd43191bed7e62/topics/visible-flex-larger-amplitude/HANDOFF.md)及其015166bf/4711ab2c/bdf0361c固定链保留全部原源、实际预算、失败和未知尾、历次pull/read与环境恢复责任；旧29784B GAPS同在015166bf。当前[准确命题](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)、results.md和固定历史一起使用，不重做已登记结论。
+[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/7973ceb26a1c8dbc6395b87c3c966c10c667e025/topics/visible-flex-larger-amplitude/HANDOFF.md)及其固定历史链保留全部旧结论/源/预算/失败/未知尾和读取恢复记录；旧29784B GAPS在015166bf。当前[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)、results.md与固定历史合用，不重做登记结果。
 
-活动clone active/native/public-2330，helper active/retry_push_2330.py。root最近实际pull/read为5f03353ca00a34622c1918a9e6c4b998a3d2149b，三规空差；随后R1404原生push338d433a成功。global独立部分clone在01:10 UTC实际pull到6a55fd42393c88ee311eecd91f75a2d47597fb62，并确认三规同blob。01:14后宿主502；01:30、01:40、02:00、02:02及02:07实际pull尝试均未能创建git进程，不冒pull。REST读在01:40恢复；02:02两次update_ref错误后立即重试pull并换最新head，三规对546dbcd9/8744231e/cc2cded0/ede9cd58逐次raw比较均同字。小文本Contents顺序提交成功。恢复即实际pull并立即读差异，至少每小时重试；NFF立即pull--rebase再推。
+root最近**实际pull/read**为02:37 UTC的6bf3a135e2f78d4fcbe1044b2b78286696732c73，helper即时三规diff0；global同刻独立pull/read3bf9beff6da4c644231f5cc94f11e5a675586e3c同blob。此前root5f03353c、global01:10的6a55fd42全head在固定H。01:14–02:26重试502均未起git，不冒pull；02:21 API403退避后写成功。02:57 API三规仍同blob，此查询不是pull。
 
-17个R1403已发布同blob未跟踪副本已核后清掉，随后实际pull dbe14b21成功。原盘满空版R1400已38ad修复；旧Git备份406文件逐hash相同后移/tmp的经过见固定H，活动clone/科学源未移。未知输入不能按可重算报告删除。
+**当前原生恢复责任：** active/native/public-2330科学文件仍在，active/retry_push_2330.py曾有效。02:40盘满，原子写未覆盖原件；02:41核364文件共148179995B全SHA相同后迁.git到/tmp/larger-root-active-git-0241，但随后该临时目录不可见。原位metadata重新init/fetch6bf3a135又因shallow.lock ENOSPC未完成；02:48后宿主重新502/failed，当前clone metadata不完整。勿盲跑push。恢复时先重建可用partial/sparse Git metadata并真正pull、立刻核三规，只读差异。四个本地未提交草稿HANDOFF/log/results/R1406已由本次API版本覆盖，应逐字对照新版后处理，不能把旧草稿反推。其他科学输入不删。每小时至少实际pull尝试；NFF立即rebase重推，不force。
 
-## 已付的整体工具
+02:55 functions旧store/load全部清空，源码/报告按blob恢复。新runtime arrays不得入Git；保纯源/完整参数/实际预算与SHA。已有对象不重传，旧盘满/备份/副本记录在固定H。
 
-R1395/1397付同光滑g的指定Jacobi线，统一逆和非线性根未付；R1396仅强C3真极盘。R1398付完整二阶返回及三阶正常核，端矩不等全Gauss。R1399只排II模数o(sqrt(s))的指定层。R1400付全S² Codazzi/H核与完整角尾；R1401将全Gauss残差变成真实闭XYZ和Gram/曲率界，几何须同体另付。完整源/预算/限制见各结果及固定历史。
+## 已付工具和严谨排除
 
-[R1402](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)：原Γ仍为平面测地腰时，所需reach迫D<2.572545792、四标>.201514259D及|K0|<.04334092；36控Fraction核及C²全柱传播已付。任意新物面不可借此宏幅。
+R1395–1401的已付工具及适用层见正文/固定H；统一逆、全非线性闭根和同体几何仍欠，R1399不排任意C²。
 
-[R1403](results/R1403-polar-distances-and-the-cost-of-a-radial-metric-on-a-fixed-sphere.md)：冻结59控真双极帽/解析肩的纯112bit核给全南rim到北q=π弦>1.67693720008、同体短径<1.62191808710。同两纬缝径g误差>.03334721；任意中间纬而保两极，径g误差>.00758951；固定world相位0和7π/48的**任意共同g**也误差>.03334721。仅重标此体的路线已排，改整个实体未排。另614400三角形字面tensor带的>.03104599是不同对象。
-[真两帽证书](notes/2026-12-08-c3-real-two-cap-distance-certificate.md)和[17冷源/全部有限预算](notes/2026-12-08-c3-finite-polar-pairs-and-distance.md)保留冻结字、全部步骤、SHA及原生Node0/V8逐字回执。旧stage2/Fermi两次Node0的/tmp完整hash仍未恢复，不冒旧数逐字重现。
+R1402只适用原Γ平面测地腰：D<2.572545792、四标>.201514259D。R1403的112bit核只排固定59控物面纯重标：保两纬缝径g/同相位族任意共同g误差>.03334721，保两极任意中纬>.00758951；改实体未排。[证书](notes/2026-12-08-c3-real-two-cap-distance-certificate.md)及[17冷源/预算](notes/2026-12-08-c3-finite-polar-pairs-and-distance.md)已主线。旧stage2/Fermi的/tmp完整hash未恢复。R1404原Γ开带浸入/嵌入/法管及.572056长度排除不代闭成品reach。
 
-[R1404](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)：同原Γ/同cosh g的全Fermi浸入宽.835、嵌入宽.41、|s|≤.07的双侧.257开法管；不是带边片reach或接帽后的reach。闭receiver若保完整对称双侧硬带至.572056即违反tenth-reach；只保一侧时另需全体中央对称。完整Fraction实际冷核0及SHA已在正文，外闭接仍未解。
+R1405付ρ=1+7η+e三矩零的同腰带g、轴端/圆窗、四象限独立及条件宏比>.20325/强C²像变。条件是**同一个**径g/同注册/strict tenth-reach真实闭receiver，尚未构造。5120B参数reader及六V8实返主线，数值求积不代矩恒等式。
+R1406付全幅面积/曲率传递及全q第一谐波端点：原B7半转腰Δ>.6667、初加速>1.27、变曲率作用量>.648。是必要返回，不是存在；Fraction五界已V8实返，02:37原生Python亦exit0且177B stdout SHAeb22808d9a222443e6c1ea6ea81473636c74347e00f78554190c0a938b2cc19e。
+[R1407](results/R1407-a-surviving-circular-sector-excludes-the-unperturbed-three-step-waist.md)已4679d182：原e=0/B5.5腰在指定三段E的圆扇光程<.21/半窗>.45；R382的C²简单根唯一性迫19/8环境周转，严格不周期。径g本身双极正则，不被排；该输入已停止正帽焊接。
 
-[R1405](results/R1405-three-fixed-waist-moments-and-protected-moving-sectors.md)：新ρ=1+7η+e输入在三个精确零矩下保r0=11/4、两轴、圆窗，整个SG带g=ds²+r0²cosh²(.32s)dq²固定；可四象限独立控制。d=.05给条件宏比>.21109；d∈[.05,.09]仍>.20325、全时真圆窗与严格δE机制成立。条件是**一个**全局径g、同注册且strict tenth-reach的真实闭receiver，尚未构造。5120B独立reader已主线，createFamily(width)与CLI amplitude width；六个V8输入均实返，数值quadrature不代三矩证明。
+## D2：当前实际完整输入
 
-[R1406](results/R1406-curvature-transfer-and-signed-area-for-the-three-moment-waist.md)：全幅签名面积/曲率变化恒等式、半转真腰Δ>.6667/初加速>1.27/变曲率作用量>.648；全q版本保第一谐波与E=0极端条件。是同体完整返回的必要条件，不是闭存在。Fraction源和实际V8有理数五界已付，宿主502下未冒原生Python回执。
+[椭圆七源/11实际步](notes/2026-12-08-ellipse-sg-whole-closure-and-lp11.md)已e3580027，252控冷再生/SHA完整；闭体G.034004918/CD9.916608/标.2018317D，同体τ.258支持采样+.301177不代法管。原Γ及旧C3 D3direct6Word责任仍见[旧重构](notes/2026-12-08-constrained-d2-d3-whole-reconstructions.md)。
 
-## 正在构造的完整物面
+[三矩四冷设计](notes/2026-12-08-three-moment-whole-cartesian-designs.md)及six-source已a3bb45f1：22/28/28/28步、525控逐字再生和三SHA。B7 d=.09末体G.02604386/CD9.920663/标.244703D；后继36步真世界G.02123431/CD9.849661/标.245396D，长带.08的36步G.0294639/CD10.03767失败，不混输入。
 
-D2旧原Γ全XYZ G.0098681/CD10.240/标.201745D仍失败；原C3 D3direct6Word和运行索引仍缺，新冷字不冒旧数复现，见[旧实际重构](notes/2026-12-08-constrained-d2-d3-whole-reconstructions.md)。
+B5.5原四标.622251015需D<3.111255，短窗1.656879>π/2；37步整XYZ G.02495765/CD9.8325345/Gauss3.30283。e0三段g/真非圆J9帽整XYZ48步G.09920525/Gauss9.72548/CD9.80232，且R1407已排其精确延拓，失败明确。
 
-真椭圆是另一个g。精确开带两档G5.16e−11→8.39e−12；32步闭面独验G.100831/CD10.403。新Q44完整g的LP实际只完成11/32，已独立冷重生252控；490×104quarter实际G.0340049180/C3.86085617/D2.56849978/CD9.916608/标.2018317D。τ=.258正对角A同体248×72采样支撑+.301177，连续包络未付。[全部七冷源和预算](notes/2026-12-08-ellipse-sg-whole-closure-and-lp11.md)已在main，独立目录ellipse_lp11，末回执e3580027含实际6517B runtime及252控SHA256；当前G仍3.4%。
+[两独立冷源与八次原生完整预算](notes/2026-12-08-three-step-shoulder-and-finite-waist.md)已7973ceb2，pure metric4922B/cauchy11234B，同目录reverse_6b811939，无外部状态。三段E为[.06,.19,−.36]、[.32,.68,−1.95]、[.85664,1.12664,.5356]，E0=1.7744、u''=(1−E)u、r=1/u、ds=r dτ。原同g正式共圈τ=.4518025044302676。非零腰e=.00048(f'''+f')，f=sin³(3φ)exp[−t²/(1−t²)]、t=3φ/π<1，外为0；三矩/轴端/短窗严格保，实测e[−.09254,.09611]。同物理输入fullq4096/8192/16384、1536/3072/6144径步的真rim G依次1.78095e−5/2.69501e−7/2.17861e−9，实际C约2.9740854。所有完整stdout SHA在note；这是开袖，不是闭族。256有限相移绕数虽≥2，R423最大W处仍Δn≈−.01356，正盘全返回未付。
 
-新R1405 d=.05按.32缩放后真实四标.68585546；完整闭XYZ后继34步独立420×144quarter G.0480808036/C3.64587313/D2.72570502/CD9.9375747/标.25162498D，另一255×90的τ=.2735对角支撑+.236840。这是新的有限几何余量，不是ppm或法管证书。d=.09是另一物面：21径×6角、28步后独立522×160按冻结45角g测G.0260438598/C3.54934787/D2.79506633/CD9.92066272/四标.244703266D、面积比>.9832；[四个完整冷设计](notes/2026-12-08-three-moment-whole-cartesian-designs.md)与six-source目录three_moment_21已main a3bb45f1，22/28/28/28实际步、独立525控逐字复现及三SHA完整。该单档仍远高于ppm。正帽响应可直接用R1246全幅half-turn及姐妹R938全q Dirichlet oracle，不应误限为near-round小图；完整Neumann匹配和同体几何仍待付。
+[七档初始角谱](notes/2026-12-08-three-moment-waist-angular-resolution.md)及2349B冷源已e1d2da3e；原B5.5同ρ精确弧长反解fullq16384末20%最大7.02e−12，只是初始有限谱，不冒传播/连续尾。
 
-C3改真两帽与整肩：64/78控、真实曲率方向、同纬硬标和11步实体优化的独立256角G.0714288827/CD9.90796178/七标.202760477D；同物面42控材料重图只降到G.0694893381。8步真实射线价格缩短出射差但G.080271/CD10.047998，失败已完整记录。新31维两真帽+肩响应后继及全径节点Cartesian/完整g联合正在算。原59距离障碍不移用到这些新身。
-[9,028B报告及八冷源](notes/2026-12-08-c3-whole-polar-redesign-and-protected-distance.md)已main至537641f9，共39199B；实际预算、源依赖和冷参数全部在报告。CNS全盘oracle与姐妹R938重复不另号；新连续DtN误差Tε/λ附注待去重后整理。
-新后继尚未完成：D2 B7真重标+24径7角36步的直接完整世界独验G.0212343116/CD9.8496607/标.2453963D；长硬带keep=.08加Gauss行实际36步G.0294639/CD10.03767失败。B=5.5新腰κmax2.698864、四标.622251需D<3.111255，真旋窗宽1.656879>π/2；已换实际完整输入求解，不能套B7证书。C3冻结径g的525控节点加密后另格463×256得G.0542995283/CD9.95611053/标.2029267D；普通格漏了曲率峰，下一步保所有节点检查并升外在角阶。上述均未作共同g精化或reach证明。
+**最新联合输入（源/全预算待补）：** global二CDF ε=.014，H=φ*+.09，μ=(φ*−εH/2)/(1−ε)，δ=H−μ，ρ=σ[1+5.5((1−ε)η((φ−μ)/δ)+εη(2φ/H−1))]，φ*=3π/8，原σ=.88/2.375。精确保原周长与短窗，真实四标改为.61499817779，需D<3.074991。E=上述soft加[.405,.428,−.4]、[.52,.65,+.4]；首K零τ=.41884281547605107，固定正圈τ=.41894281547605106、K=.0046448306914。8192×3072真开发G2.40456e−7/C2.698863638；2048有限非零h的R423归一Δn最低+.01524，spin小h为+6/其余+2，均过；短扇光程.89524>半窗.82844。这些必要条件的有限通过不代正盘存在，正在接整个正Gauss–Codazzi盘和真实位置/框。
 
-## 预算与未清责任
+上一联合J13真n/m/ell sup缝约.8974/.8469/.3766，位置/框未闭。现联立完整logρ、φ*、B、负E、正盘高模/g，保W>π/2与真宏标。早期第4腰basis侵入短窗的版已停用，现支持≤1.25；不借缩窗版像变证明。
 
-[Run143/145/146](notes/2026-12-07-generated-actions-retirement.md)及[Run147完整保全](notes/2026-12-08-completed-run147-retirement.md)已先保全部原源、冷参数、实际阶段/末审/7mesh与恢复SHA再普通退派生观察；三家均失败，科学输入和未知尾不动。9e475b85本题199862000B；338d433a后199884220B；R1405导航后199908684B，C3九文件后199947883B。三旧GAPS与open只收拢导航，完整旧文固定9fb12ef9且每页明确全部未知仍有效，净省47934B至199899949B；未删除任何未知运行输入。椭圆源/报告+恢复SHA后199938014B；三矩四设计后199973375B；R1406两文件后199988352B。本次四导航更新后本题共199991606B（余8394B）。
+## C3：已换真实物体与径g
 
-固定E★全14阶4.59078e−11、另一完整g正盘J21的5.53e−12、旧47844979943/47850226418/47865115063及R1377/R1381/R1365/R1373–76全部原预算见固定历史。R1365固定闭ppm原体phase材料上界.155239D，不是已经有可任意续幅的精确闭根。R1391统一尾、47847119639/34JSON/R373仍未闭；Run13/14取消且科学尾未返；Run39/73/100/136/151/160/164、p12缺源保留。R1353空号/R1362预留不动。
+[九文件39,199B完整冷源预算](notes/2026-12-08-c3-whole-polar-redesign-and-protected-distance.md)已537641f9，64/78/42控和射线价格失败俱全。后继525控节点独验G.05429953/CD9.95611/标.202927D；普通格漏峰已明确。
 
-Green11源bundle ef5034c1cf7589d59322e2d212b869fdfab9618d、conformal三源/实际note、完整490-world扫描、旧osc14源及新后继实际预算仍须并入main；本次已发布的椭圆七源、三矩六源、C3八源不得再记缺源。已返结果和缺源责任均保留。继续先做真正整体闭合与同g原容差，不把失败拆成完成项。
+该525真帽/冻结345节点g的112bit R866矩核严格给D≥4.8525199074→C<2.07，所需端矩≥4.328138284而全域最多3.987935086，差>.340203198；只排该精确g/帽/曲率预算，不给独立C0 ppm禁证。纯核c2eea4aa6a61a8ee6137b6cd8c14d4d8381c392b、证明90a27ee097e7bacfbfb41ccc419ee206ca5a1dfb、cold驱动f7a76b9c9c7446eae3cb0b33857a0143821dbf98待main。原生固定表核326B stdout SHA89d00622456a237069a982dca18fa4effc8f71a80b82253ef4a1be376995de93；全零输入原生尝试137未出stdout，不冒完整冷回执；V8逐步483/525控再生差0。
 
-恢复后实际pull/read（每次立即比较三规）：`5f03353ca00a34622c1918a9e6c4b998a3d2149b`、`dbe14b21bf6b81c0f157612508f1448e178f4f3f`、0bd803682d5779b38958348ef2a666e543491f01。此前完整链在420f7eba固定H；每次新pull即加新head。
+新真实北cut从2.340068前移1.65，原.690068外环连同g和实体释放，初世界保持原完整身体。247未知10步、独立Q128/525径站：G.04986133/Gauss峰2.48237/C2.011710/D4.932372/CD9.92250/标.202921D，旧缝2jet约1e−11；新g两k3矩720方向最大比.490714，旧强迫溢出消失。南射线已焦，不作距离钟。正联立k0/3/6/9两条完整积分Codazzi与Gauss/Gram；新数据不借原59或525的排除。
+
+## 预算、未知尾和待补源码
+
+完整旧输出退库规则、Run143–147的源/原参/实际末审与恢复SHA在固定H和retirement notes。Run149/156/157等已退不重做；Run148/150/152/153已查科学非终态，不退。三旧GAPS/open/log仅导航收拢，完整旧文在9fb12ef9/5be893e5。已发表两Cauchy源/八预算后本题199993718B；本次四导航/原生回执后199994615B（余5385B）。
+
+固定E★14阶4.59078e−11、另一g正盘J21 5.53e−12及旧47844979943/47850226418/47865115063、R1377/R1381/R1365/R1373–76全部预算在固定历史。R1365原闭ppm体phase上界.155239D，不当已精确可续幅闭根。R1391尾、47847119639/34JSON/R373未闭；Run13/14取消科学尾未返；Run39/73/100/136/151/160/164及p12缺源保留；R1353空号/R1362预留不动。
+
+Green11源bundle ef5034c1cf7589d59322e2d212b869fdfab9618d、conformal三源/实际note、完整490-world扫描、旧osc14源以及最新D2/C3全冷链仍待main。已公开椭圆七源、三矩六源、C3八源及两Cauchy源不再记缺。继续同体全闭/同g原精度。
+
+恢复后实际pull/read（每次立即比较三规）：6bf3a135e2f78d4fcbe1044b2b78286696732c73、5f03353ca00a34622c1918a9e6c4b998a3d2149b、dbe14b21bf6b81c0f157612508f1448e178f4f3f、0bd803682d5779b38958348ef2a666e543491f01。更早链见固定H。
