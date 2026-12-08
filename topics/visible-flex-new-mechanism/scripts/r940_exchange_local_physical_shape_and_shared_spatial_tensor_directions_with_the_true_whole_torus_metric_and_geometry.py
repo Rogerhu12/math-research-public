@@ -100,7 +100,7 @@ def missed(A,delta,target,e0,de,limit,tolerance):
     return [r[1:] for r in rays],count,(rays[0][0] if rays else 0.)
 
 
-def main(additional=None):
+def main(additional=None,warm=None):
     from scipy.sparse import load_npz
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     bank=np.load(p/'complete-sparse-cartesian-torus-stations-and-shared-positive-tensor.npz')
@@ -137,6 +137,16 @@ def main(additional=None):
     smooth=pad(kron(eye(nt),phase),0,ng)
     M=vstack([M,smooth,-smooth],format='csr');rhs=np.r_[rhs,np.full(2*smooth.shape[0],.0045)]
     rays,_,_=missed(A,0.,0.,e0,0.,175,-.031)
+    if warm is not None:
+        warm_coef,warm_target,warm_delta=warm
+        dA=[]
+        for (st,a,_),cc in zip(phases,warm_coef):
+            dY=st.eval_coeff(cc);T=Q@a['J'].swapaxes(1,2)@a['Y'][:,1:3]
+            dT=Q@a['J'].swapaxes(1,2)@dY[:,1:3]
+            dA.append(dT@T.swapaxes(1,2)+T@dT.swapaxes(1,2))
+        F=Q@L;dt=F@matrix(spline@warm_target)@F.swapaxes(1,2)
+        old,_,_=missed(A,np.array(dA),dt,e0,warm_delta,260,-.018)
+        rays.extend(old)
     extra=[];extra_rhs=[];history=[];retained=None
     for j in range(12):
         R,b=cones(phases,spline,L,Q,A,rays,nw,ng,e0)
