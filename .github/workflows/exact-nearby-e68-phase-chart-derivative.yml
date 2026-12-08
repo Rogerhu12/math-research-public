@@ -1,0 +1,44 @@
+name: Compare the complete physical characteristic Jacobian to its signed cubic
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-phase-chart-derivative.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/charts
+      - name: Certify the whole angular Jacobian on the physical strip
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          cd "$RUNNER_TEMP"
+          python science/material_terminal_phase_chart_derivative.py "$(find charts -name graded-physical-charts.npz -print -quit)"
