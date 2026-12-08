@@ -23,7 +23,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-第20真物新冻结g在8213有向盒满足整纬圈和长度6.20实弱座Codazzi窗，|K|<.296288，半面积104.6452–104.7461。两网四密度范数.115313/.283758/.110096/.236749；已证门不推出该g可实现。[整径证明、真实参数与圆柱延长](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)。 下一次全世界动作必须在这个固定g复验全物形、硬带、两完整Green目标和初径。
+真R300圆弧的C²质量坐标Cauchy唯一性已严排第20物上新选的a(t)：ℓ=.003761时端波只达.08073，强迫径曲率−3.4081577，故reach<.293414，硬弦须>.61998。此目标虽过任意正BV角权的Codazzi侧门，仍不能作精确g；C¹,¹极限量词另欠。[证明和原生回执](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)。原已跑20→27个物步，最后d9.352901、半面积104.69325/104.71948，保新实体另选已付负肩的目标。
 
 ## C exact jet extension
 

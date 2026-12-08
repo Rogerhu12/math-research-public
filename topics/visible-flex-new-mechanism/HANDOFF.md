@@ -32,9 +32,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
-第20真物新冻结g在8213有向盒满足整纬圈和长度6.20实弱座Codazzi窗，|K|<.296288，半面积104.6452–104.7461。两网四密度范数.115313/.283758/.110096/.236749；已证门不推出该g可实现。[整径证明、真实参数与圆柱延长](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)。
-
-原24ρ与旧36ρ因弱座分别迫r<.335571/.059690，被[全弧证](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)排除。物形更新独立实价。新角剪切只使变形横截面绕轴，保每点半径和硬领，唯一触651bcddf。
+真R300圆弧的C²质量坐标Cauchy唯一性已严排第20物上新选的a(t)：ℓ=.003761时端波只达.08073，强迫径曲率−3.4081577，故reach<.293414，硬弦须>.61998。此目标虽过任意正BV角权的Codazzi侧门，仍不能作精确g；C¹,¹极限量词另欠。[证明和原生回执](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)。原已跑20→27个物步，最后d9.352901、半面积104.69325/104.71948，保新实体另选已付负肩的目标。
 
 ## C exact jet extension
 

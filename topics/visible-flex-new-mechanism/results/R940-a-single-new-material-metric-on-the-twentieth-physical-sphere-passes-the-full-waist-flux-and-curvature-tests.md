@@ -1,6 +1,6 @@
 # A radial target compatible with the whole orbit and weak circular seat
 
-On the twentieth physical sphere the new target passes both integrated waist tests on every latitude at the working radius. Its meridian curvature obeys $|K|<0.296288$. It retains the actual flat cylinder and a positive-definite regular metric at each pole. Realizing this fixed metric by a thick embedded sphere with the prescribed waist remains open.
+On the twentieth physical sphere the new target passes both integrated waist tests on every latitude at the working radius. Its meridian curvature obeys $|K|<0.296288$. It retains the actual flat cylinder and a positive-definite regular metric at each pole. The [subsequent circular Cauchy test](R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md) excludes an exact realization at the required reach.
 
 ## The frozen metric
 
