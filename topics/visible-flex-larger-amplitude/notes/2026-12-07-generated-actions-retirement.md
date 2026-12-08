@@ -601,3 +601,7 @@ A fresh full five-subtree-plus-root census at1a153953b044a654169dd8ac56db1dfd0fa
 |computations/restore_legacy_preparation_descriptions_retention67.mjs|5278|5426|
 
 The fourteen functional paths save151145B before this receipt and HANDOFF/log updates. The original two-reader proposal saved153159B; the difference pays the additional real legacy consumer. Complete original fields and all unfinished scientific responsibilities remain recoverable and are not declared solved.
+
+## Native verification for the next six ended identity inventories
+
+Owned workflow `.github/workflows/larger-6b811939-admin6-native-restore.yml` runs the original pure generator9a08899f/verifier99b23804 in an actual partial clone, checks rules immediately after pull, and executes the old/new/mixed Node and Python restoration CLIs plus corrupt-input guards. It writes temporary files only. This workflow schedules validation; the six inventories are unchanged until the real return is reviewed.

@@ -1,0 +1,54 @@
+name: larger-6b811939-admin6-native-restore
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-admin6-native-restore.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Partial clone, actual pull, immediate rules check
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin6-repo"
+          cd "$RUNNER_TEMP/admin6-repo"
+          admin6_before=$(git rev-parse HEAD)
+          admin6_code=0
+          git pull --rebase origin main || admin6_code=$?
+          git diff "$admin6_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git rev-parse origin/main
+          date -u '+ADMIN6_READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          test "$admin6_code" -eq 0
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+      - name: Fetch and verify the two immutable pure source programs
+        shell: python
+        run: |
+          import base64, hashlib, json, os, pathlib, urllib.request
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          jobs = [('admin6-gen.cjs','9a08899fb39c9a17cee65bb0ce8071acf8b64051',15467),
+                  ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292)]
+          for name, oid, size in jobs:
+              req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
+                  headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  obj = json.load(response)
+              data = base64.b64decode(obj['content'])
+              assert len(data) == size
+              assert hashlib.sha1(('blob '+str(size)+'\0').encode()+data).hexdigest() == oid
+              with (root/name).open('xb') as target:
+                  target.write(data)
+              print(name, size, oid)
+      - name: Execute all old, new, mixed, and corrupt-reader modes with native Node and Python
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs"

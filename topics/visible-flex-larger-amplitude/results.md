@@ -93,3 +93,5 @@
 - [Complete D2 pulse, last-positive and low-turn returns](notes/2026-12-08-d2-pulse-and-low-turn-complete-returns.md): all original16/13/14-update, nine-metric-plus15-shape, polar and28+24-step budgets with24 pure cold sources. Whole Gram failures remain explicit; sampled diameter and curvature diagnostics do not certify a tube or an isometric movie.
 
 - [R1435 — A complete bending cylinder and one remaining cap](results/R1435-a-complete-bending-cylinder-and-one-remaining-common-metric-cap.md): exact whole annular g and planar tube, automatic material/image payment for any thick closure, actual rigid ears, and a finite stress constraint on the first central disk. Root ran the complete original five-state cold budget. The common-metric cap remains open.
+
+- [R1436 — Certified Minkowski-oval receiver and nonplanar collars](results/R1436-certified-minkowski-oval-receiver-and-nonplanar-collars.md): whole-time D<10,reach≥1,material≥2.10375 and positive image change; root80bit full-domain proof. Exact common-g waist/collars are retained; the outer common metric remains open.
