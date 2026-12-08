@@ -21,3 +21,13 @@
 由同一实际非零质量截面g及其B输出分别投影，得到N(T−)−N(T+)−(J(g)−J(B*g))/(ce(g))恰为非零固定因子乘E−200原导数。两参考对的真实theta升落在B5∞的π−50与π10，固定2、5旧标后，三进相邻六线按det平方类分别给秩二×秩零及秩一×秩一高列；前者深二分之一无低余项，后者深零保留β移动的精确+1/2低项。全零质量限制及四变量交换的全标共轭均写明，尚未获得全部Hecke轨道条件或无穷p的原导数非零。[完整证明](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)。
 
 实际同步：2026-12-08 23:57:45 UTC，Actions run 48191577280 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f08252bd18dc49146dd102e7ee7bdf72ed800146**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根审回执与当前工作（2026-12-08 23:58 UTC）
+
+R1456 的正式提交为 `2252c22ca5d6f434bd3353057a298059ee8ca680`；根已完整读取 run `48189497724` / job `147913286203` 日志，确认实际拉取、两 README 空 diff 与正常推送。最终源 blob `7da553326eedb9dff1eeafb0bdbd9db4499e0ac8` 已经根与两独审通过；范数一环面的二次角色在 $-1$ 上必须以 Hilbert 90 原像 $\delta$ 计算，不能用有理标量 $-1$ 替代。
+
+R1457 的正式提交为 `9223863c81aa4f35ce5cad255fd7dea085a0dbb9`；根已完整读取 run `48191577280` / job `147920492380` 日志，确认上述 23:57:45 实际拉取、两 README 空 diff、正常推送且没有非快进。根与两独审逐字核准原源 `4b581765f29b984d87c7272c21a196c8281028a5`，随后根只改非零质量标题及 Knightly 的精确引用为 section 5.2, Proposition 5.3；登记最终源 commit `dd89304d071040f4bb1ef81a3919b3cb726205c8`、blob `94e98a46a9752d8d6e084e4463e039cd50872fe5`。原 $E_4,E_{25},E_{2500}$ 及四个高对的固定旧标、三进两不同表示与 $+1/2$ 低余项均保留；没有用零质量作分母。
+
+下一步在原条件内部推进两个具体计算：普通 split 分支上秩一乘秩一高列的整部纯 wild 周期是否严格为零；范数七的完整 Hecke 壳在两处旧二维/六维空间的所有实际投影。前者须付清 primitive 球、父项、全部层 Fourier 与 bounded 推论，后者不能因为三进高列相同就忽略二进角色变化。另一条双惯辅助素路线继续核对 $B_{3,\infty}$ 的七邻壳与原两个非线性对数核。尚无无穷多个研究素的非零结论。
+
+终端在 23:41:40 及本次约 23:57 再试 `git pull --rebase origin main` 均报 selected environment unavailable；源文件小文本按已读根授权走 API，真正部分克隆、拉取、README 差异和正式提交仍由上列 Actions 完成。23:41 的 API 409 已即时尝试原生 rebase，随后读未变文件并重试成功；23:37 起 API 已恢复此前 403 的退避时段。私有 QUEUE 已在约 23:50 复核本课题仍为本会话进行中，blob `5e9598743d52c7862b2bae172d78694aa16413b9`。
