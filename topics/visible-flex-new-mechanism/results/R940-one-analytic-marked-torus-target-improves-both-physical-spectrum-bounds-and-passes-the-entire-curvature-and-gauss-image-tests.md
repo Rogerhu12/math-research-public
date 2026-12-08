@@ -52,3 +52,23 @@ The local radial and axial directions enter the same expression. The Fourier coe
 Eighteen accepted increments on the same 17 phases and 3426 material points moved the measured extrema to $[0.5923008457223228,1.4076700579724737]$. This gives a finite relative error of $0.4076991542776772$ for a single globally defined positive target. The global diffeomorphism certificate for each increment preserves the preceding intrinsic curvature bound, positive-curvature integral, marked energy and total area. The world positions were fixed throughout these chart steps.
 
 [Full comparison chart and analytic derivatives](../scripts/r940_design_the_common_torus_metric_in_a_variable_global_conformal_chart_with_a_rigorous_degree_one_diffeomorphism_at_every_accepted_step.py), blob `f399b1e9eddc3bbc182d43c19fbee09760daa5ef`, trigger `7dae07a81e7419c7a9b0c3ce1fde2ecdc2f6bbbc`, native `48188501566`, job `147909806883`, artifact `16229194693`, 25201 bytes, SHA-256 `f6471176cffea4c64177b1afb2ed908fae779d0b004ba58fbb60b3df8cbab3eb`.
+
+## Open common period and area window
+
+The same $u$ admits genuine variation of $a=H_{00}$ and $b=H_{01}$ by up to $1/512$ each, and of $\log A$ by up to $1/256$. Define $H_{11}=(1+b^2)/a$ throughout. Independently allow the original diameter cap to grow by a factor up to $1+1/256$. Every target in this full parameter box obeys
+
+$$
+r^2|K|\le0.9999246574989598,\qquad
+\int K_+\,dA>14.0289662755932,\qquad
+r=0.26461633937948614 .
+$$
+
+The certificate bounds each $k^THk$ and each signed character integral over the complete parameter box. It uses the least possible $A$ in the upper curvature test, the largest radius in the enlarged diameter window, and the same $Z$ because $u$ stays fixed. Zero spatial boxes remain unresolved. Any marked degree-one comparison diffeomorphism preserves these intrinsic inequalities. Moving this common period/area tensor in the physical family requires solving its separate return equations.
+
+[Directed variable-invariant certificate](../scripts/r940_certify_a_three_parameter_open_window_of_common_period_and_area_tensors_through_the_entire_intrinsic_curvature_of_the_measured_torus.py), blob `df16206e9446067426a0529616aed7de0bc7af0e`, trigger `fa87a3bfc9d102901a6e7eee2b1648863cbd95f5`, run `48190225934`, job `147915798001`, artifact `16230642246`, 792 bytes, SHA-256 `0d2e4998a442469e1f65e7daf0cebac689fa803621635753c8f637a12fe5868c`.
+
+## A physical direction under the new comparison target
+
+At each of the 17 phase nodes, the Cartesian direction can move the initial surface as well as later surfaces. The local basis satisfies the linear period/area return equations, and the physical contact, signed marked-motion and registered harmonic inequalities contribute 23244 rows. The all-time positive probability witness uses the original weight and the same 40 characters. Eleven exchanges of both tensor inequalities reduced the worst supported first-order upper estimate from $0.40769915428$ to $0.40316025010$. The retained field is the ninth exchange when numbered from zero. Seven rows still exceeded the tolerance at the final exchange. The complete linear upper estimate includes the worst excess; the nonlinear world, all-time reach and common metric are separate tests.
+
+[Local physical and comparison-chart exchange](../scripts/r940_exchange_both_registered_physical_spectra_and_the_complete_harmonic_bank_on_period_preserving_local_cartesian_torus_directions.py), blob `59fab79103c0037e4bc3cf82aabc6878022fba19`, trigger `b4c3beafdb855d0d589685d2ad49649754679907`, run `48189190839`, job `147912226150`, artifact `16230946463`, 36466 bytes, SHA-256 `069a8489805e04a8a9cee2e29646d2882b186b27bb953102e0c2b0ddfe581c83`.
