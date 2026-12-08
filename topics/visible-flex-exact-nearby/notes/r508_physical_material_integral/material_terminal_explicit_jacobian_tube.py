@@ -24,7 +24,7 @@ def run(root):
         raise ValueError('different material coordinates')
     grid,known,ends,parameters=measured_cells(root,H)
     nodes=read_array(root/'mesh','nodes.npy','83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff')
-    narrow=read_array(root,'physical-jets.npy','9e0e3e01fe52e5ea8d6403040815a6c68ce60bbd724a368ef6a397f56283c40d')
+    narrow=read_array(root/'narrow','physical-jets.npy','9e0e3e01fe52e5ea8d6403040815a6c68ce60bbd724a368ef6a397f56283c40d')
     ext=json.loads(one(root,'extended-cuts.json').read_text())
     assert ext['weight']==1.04 and ext['width']==2**-16
     assert narrow.shape==(4119,3,2,8,3)
