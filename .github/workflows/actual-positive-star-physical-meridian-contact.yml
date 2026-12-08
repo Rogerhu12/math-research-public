@@ -1,0 +1,80 @@
+name: Certify the true circular fan throughout the two remaining saddle octants
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-resolve-only-the-two-surviving-octants-by-the-complete-true-circular-meridian.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exact-obstacles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Recover physical definitions and the actual side-meridian point evaluator
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for item in 8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d:mounted.py fd128008551af8365c82aaca549c86af9f1e2b92:separator.py d3731a1185e39561877587484ed87a5f8968b3d8:points.py; do
+            hash="${item%%:*}"
+            file="${item#*:}"
+            gh api repos/${{ github.repository }}/git/blobs/"$hash" --jq .content | base64 -d > "$file"
+            test "$(git hash-object "$file")" = "$hash"
+          done
+          python -m pip install python-flint numpy
+          python points.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: both-actual-stationary-fan-frames-and-genuine-point-balls
+          path: support/
+  remaining:
+    needs: exact-obstacles
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        oct: [2,3]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: both-actual-stationary-fan-frames-and-genuine-point-balls
+          path: support
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          name: refined-material-edge-contacts-octant-${{ matrix.oct }}
+          path: leaf
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          artifact-ids: 16118456983
+          merge-multiple: true
+          path: edge
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Certify or retain only the previously unresolved physical cubes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/448578783eb3ae0316eb7e275f2e3a99c2f72b7e --jq .content | base64 -d > check.cpp
+          test "$(git hash-object check.cpp)" = 448578783eb3ae0316eb7e275f2e3a99c2f72b7e
+          g++ -std=c++20 -O3 -march=native check.cpp -o check
+          mkdir result
+          gzip -d "leaf/rem-$OCT.bin.gz"
+          ./check edge/edges.txt body/hard-outer.txt 2 "$OCT" "result/residual-$OCT.bin" "leaf/rem-$OCT.bin" support/sites.txt support/frames.txt | tee "result/counts-$OCT.txt"
+          gzip -2 "result/residual-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-meridian-contact-cubes-octant-${{ matrix.oct }}
+          path: result/
