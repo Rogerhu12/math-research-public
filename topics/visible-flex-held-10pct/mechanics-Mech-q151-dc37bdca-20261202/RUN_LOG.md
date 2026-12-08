@@ -49,3 +49,7 @@ H4软270的新入口只替父链中已经不可下载的原cycle读取：固定0
 464同步310°已实际完成：Step7失败、数组与哈希步骤成功、发布失败；真实归档16164591814/2717218 B/240587e4…保全。该状态不揭示新场或停止原因，473仅绑定原1584模板的archive并纯读。[来源、脚本和参数](results/source_receipts/original_input_restoration_and_return310_archive_readback_473_4f20805d.json)。
 
 已完成旧H4循环转固定Git定位，581730 B原文仍在历史；现Step6自动还原，Git index不变，既有Step12仅暂存当前run输出，旧循环不在pathspec。含新表、helper、134 B hook后净减575708 B；无新数值计算或额外验收门。此为恢复程序准备，尚未把其执行记作成功。
+
+## 474：修正派发名称后继续原三项
+
+473实际run48056403242/plan147442919971于12:07:28 UTC在读请求时失败：H2纯读case名81字符，超过既有80字符上限（ValueError: Invalid case directory name）。物理矩阵全跳过，未执行Step6或数值计算。仅将该name缩为`read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient`；三个script和args全部保持，H4及310作业不改，按474重新派发。已读取原小plan日志，原文SHA256 9faa38b0184dad7dbb6b8b62f5c57666486836c549d5d62586ae97afe1f71bd1；没有把该规划失败计为物理失败。

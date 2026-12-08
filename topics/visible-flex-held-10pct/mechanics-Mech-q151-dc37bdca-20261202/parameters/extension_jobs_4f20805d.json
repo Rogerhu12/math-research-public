@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 473,
+  "batch": 474,
   "jobs": [
     {
       "name": "H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "name": "read-H020-soft-free295-462-epoch-with-the-exact-signed-six-step-ancestor-gradient",
+      "name": "read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient",
       "script": "read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
       "args": [
         "--plan",

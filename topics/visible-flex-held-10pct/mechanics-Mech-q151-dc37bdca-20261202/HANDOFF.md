@@ -1,6 +1,10 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前入口notes/batch473_root_runtime_incremental_checkpoint_4f20805d.json；完整472在4d2ebe9245b690d531b6d9f82a469e8f1b17a875的同名472记录，经链回471/470/468/465。仅本工程目录；课题README/QUEUE/研究会话不改，API文本<100000 B，工程树<200000000 B，不API读改大SOURCE_MANIFEST/run registry。
+当前入口notes/batch474_root_runtime_incremental_checkpoint_4f20805d.json；473全文固定479092462be6268f31e44a13cdacc27d20036665。
+
+473规划任务在12:07:28因H2纯读case名81>80失败，三个计算全未启动；474仅缩短该name，其余scripts/args保持，真正run待绑定。单cycle新Step6亦尚未执行。
+
+前入口为notes/batch473_root_runtime_incremental_checkpoint_4f20805d.json；完整472在4d2ebe9245b690d531b6d9f82a469e8f1b17a875的同名472记录，经链回471/470/468/465。仅本工程目录；课题README/QUEUE/研究会话不改，API文本<100000 B，工程树<200000000 B，不API读改大SOURCE_MANIFEST/run registry。
 
 ## 473三个作业
 
