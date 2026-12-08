@@ -17,3 +17,9 @@
 实际同步：2026-12-08 18:29:21 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **567813610b5984e1aceef397051b6452034b981c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 18:29:32 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1aaed748c4c2c66ed2a69580d9b73b4894d508b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1433：Hamilton真奇邻的完整单一秩一矩与两条严格中央导数证书
+
+原2/3/5全部旧谱经全球ω及δ后恰只剩Ω*=η60；严格证E5、E18000解析秩一，并与R1427原primitive商比较，证明所有充分大好惯素的完整未投影奇矩非零。正密度norm2p有理邻步给原偶矩的精确两支Busemann/Möbius核；原核的无穷非零仍未证。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
+
+实际同步：2026-12-08 18:38:50 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f987a937db2509462db6039e58d27f2725779227**；相对前次已读提交，根 README 与本课题 README diff 均为空。
