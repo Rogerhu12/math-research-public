@@ -1,59 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 468,
+  "batch": 469,
   "jobs": [
     {
-      "name": "H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
-      "script": "contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+      "name": "audit-remaining-completed-receiver-source-references-without-changing-originals",
+      "script": "audit_remaining_completed_receiver_source_references_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d.json",
+        "{task}/parameters/audit_remaining_completed_receiver_source_references_4f20805d.json",
         "--plan-sha256",
-        "a61e905026a6b6a78053d61a0e1e3ea4115df9842a7d3bc15464e7e560d18c5b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "verify-33-old-H040-nonstationary-scalar-originals-and-publication-staging",
-      "script": "verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.json",
-        "--plan-sha256",
-        "0ca72ec74123ae5a7b02d803f062af78d491b1fb9f3a92714f2d98ae47436351",
-        "--grid-dir",
-        "{grid}",
+        "d0c20ec0180fb5251a980dfe9bc4ba80ff7c74fe5a4a4595cc43f13d5d02a809",
         "--out",
         "{out}"
-      ]
-    },
-    {
-      "name": "H040-soft-free270-from-four-accepted-steps-and-209-fine-Gram-trial-tiles",
-      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/H040_soft_free270_curvature_direction_continue_four_accepted_steps_and_209_trial_tiles_4f20805d.json",
-        "--request-sha256",
-        "0e442034f224a7daf73f701ee7e565519c99471217aaca0ce380e9f716f00b73",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
       ]
     }
   ]

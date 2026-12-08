@@ -66,3 +66,7 @@ H8同步90°的[实际24步和四源三面](results/source_receipts/H080_soft_sy
 [隔离验证原作业](parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_job_4f20805d.json)的workflow来源改为执行提交内同一路径Git blob，再验原SHA。验证器11588 B/d1b4e685…；恢复与窄暂存断言逐字保持，尚待实际verified输出。R150双pull实际完成，来源见[操作收执](results/source_receipts/actual_466_sparse_path_failure_467_read_and_R150_pulls_4f20805d.json)。
 
 [H4软自由270°四步续算](parameters/H040_soft_free270_curvature_direction_continue_four_accepted_steps_and_209_trial_tiles_4f20805d_job.json)只替换456参数的continued_archive/receipt/restore；worker184a1ac6…、四环分块、270分钟守卫、原fine Gram与接触门保持。真实467 pure已验证4步和原2步前缀，i4 alpha1当前209/2218，不从旧1630块重来。恢复全60成员，原九个冻结件及所有既有已完材料块保持。r=.01721657527494047仍未驻，未来纯读模板的execution/archive继续为null，必须等本次真实归档。
+
+### 469：实际恢复与只读覆盖
+
+33件隔离验证已实际通过，见[操作收执](results/source_receipts/actual_468_isolated_restoration_and_R151_after_backoff_4f20805d.json)。[本批只读引用作业](parameters/audit_remaining_completed_receiver_source_references_4f20805d_job.json)读取执行HEAD原文；小报告≤25000 B，完整生成覆盖数据随Actions数组归档保留。尚未替换任何候选。
