@@ -119,9 +119,12 @@ def direction(sts,C,h,trust):
     mats=[];rhs=[]
     for st in sts:
         y,A,v,k=st.state(C,h,True)
+        if st.t==0:
+            only=k=='g';A=A[only];v=v[only];k=k[only]
+        cap=min(.99975,max(.9989,max(y['focal'],y['ball'])+.00001))
         g=k=='g';last=csr_matrix((-g.astype(float))[:,None])
         mats.append(hstack((A,last),format='csr'))
-        rhs.extend(np.where(g,-v,.9989-v))
+        rhs.extend(np.where(g,-v,cap-v))
     A=vstack(mats,format='csr');eye=__import__('scipy').sparse.eye(size,format='csr')
     zz=csr_matrix((size,1));Aw=hstack([A,csr_matrix((A.shape[0],size))],format='csr')
     AA=vstack((Aw,hstack([eye,zz,-eye]),hstack([-eye,zz,-eye])),format='csr')
@@ -163,7 +166,7 @@ def main():
                 if np.linalg.eigvalsh(np.eye(2)+packed(k))[:,0].min()<.58:continue
                 st=summary(held,c,k)
                 okay=(st['metric']<state['metric']-1e-5 and st['rms']<state['rms']-1e-6 and
-                      st['focal']<.9998 and st['ball']<.9999 and min(st['macro'])>.302 and
+                      st['focal']<min(1.,max(.9998,initial['focal']+.00001)) and st['ball']<min(1.,max(.9999,initial['ball']+.00001)) and min(st['macro'])>.302 and
                       max(lengths(c[-1]))<.024)
                 trials.append([alpha,st,okay])
                 if okay:
