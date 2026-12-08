@@ -45,3 +45,9 @@ Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化�
 原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。[完整证明](results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md)。
 
 实际同步：2026-12-08 05:11:48 UTC，Actions run 47992316781 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6411fd6764208588dade273e451c8ef19ab69bd5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1368：固定辅助素数保证两个移动高中心值同时最终非零
+
+在固定普通辅助素数 7 的同一反圆分 Katz 分支，深有限字符非消失保证两个有界级数非零；Strassmann 排除所有充分大权的零点。故原两个高 CM 中心值对每个充分大研究素数同时非零，并有正密度级数上的固定七进深度；未把辅助七进结论当作研究 p 的单位性。[完整证明](results/R1368-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md)。
+
+实际同步：2026-12-08 05:11:51 UTC，Actions run 47992316781 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a8ed8316eb1d84765573855c1356039a68a5f797**；相对前次已读提交，根 README 与本课题 README diff 均为空。
