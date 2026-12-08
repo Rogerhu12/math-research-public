@@ -8,7 +8,12 @@ from r508_material_scalar import Ball
 from r606_actual_trial_feet_and_low_error import digest,unique,arraymax,exp_small
 
 def ex(x):
-    a=exp_small(x/64)
+    t=x/64
+    assert float(np.max(t.mag()))<.01
+    term=Ball(1.);a=term
+    for k in range(1,14):term=term*t/k;a=a+term
+    rem=term*t/14/(1-t/15)
+    a=a+Ball(0.,rem.mag())
     for _ in range(6):a=a*a
     return a
 
