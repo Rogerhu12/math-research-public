@@ -197,3 +197,5 @@
 - [19 个高度速度在完整球面上的实际步与全部采样焦距余量](results/R940-nineteen-independent-clamped-height-speeds-give-a-strictly-feasible-finite-step-for-both-fitted-whole-sphere-pressures.md)，48066071092/A16168294635。
 
 - [正定指数流给全闭球一个完备物形坐标，固定注册的最大谱根唯一确定其物理高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)，含重复特征值、有限误差及两足距离门。
+
+- [13:30真实修复、材料平移与五次仿射全场交换](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)：最小数值厚度余+.0000521522，119时同一平滑g的峰.1498076。可收缩两端和非仿射全形接原件继续。
