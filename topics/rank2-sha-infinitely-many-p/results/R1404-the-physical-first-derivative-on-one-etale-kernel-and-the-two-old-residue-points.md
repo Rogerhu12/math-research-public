@@ -453,3 +453,192 @@ To relate the two Fourier orientations, consider the finite-dimensional **abstra
                                \otimes_\mathbf Q M .
 \]
 Finally each \(B_Q\) is a unit at the *physical* place \(\pi\), by (9). On \(M\) the physical logarithm is injective over \(\mathbf Q\): any multiplicative relation with zero logarithm can be cleared of rational exponents, and the kernel of the logarithm on the units of a finite extension of \(\mathbf Q_p\) is its torsion. Baker–Brumer applied to a multiplicative basis then gives linear independence of its physical logarithms over the embedded algebraic numbers. It does not require that the \(B_Q\) be units at every other place. The tensor inequality proves the first assertion of (11); its congruence is exactly (9) and the integral tail bound. A uniform upper bound of one on \(v_\pi(\mathcal B_p)\) for infinitely many \(p\), or control of cancellation with the full second and higher terms when that valuation is larger, remains an arithmetic question.
+
+## Supplement: independent logarithmic forms on the full original ordinary tower
+
+### Independent algebraic logarithmic forms at successive ordinary division levels
+
+Continue with the physical split CM prime, both local places, the normalized original section \(s_1\) and its measure from [the curvature cover and its first-layer residues](../notes/2026-12-08-the-ordinary-curvature-cover-and-its-actual-first-layer-residues.md). For every sufficiently large such \(p=\pi V\) and every \(k\ge1\), let \(Q=Q_{k,c}\) run over the **primitive** points of \(E[V^k]\), corresponding to \(c\in(\mathbf Z/p^k)^\times\) as in the [complete additive Fourier identity](../notes/2026-12-08-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md). The masses of these actual unit cosets are \(b_{k,Q}=V^{-k}s_{\rm rig}(Q)f(Q)\). They are units at the physical place: here the support of the section divisor consists of the fixed old kernels, and the primitive étale point and origin or any old nonzero pole have disjoint reductions. These masses sum to zero for each \(k\).
+
+Define the algebraic number
+\[
+       B_{k,Q}=-\frac{p^k}{d}\sum_\gamma \gamma\,a([\gamma]Q),
+       \qquad {\cal B}_{p,k}=\sum_{Q\ {\rm primitive}} b_{k,Q}\log_\pi B_{k,Q}.
+ \tag{1}
+\]
+The six \(\gamma\)'s are precisely twice the six CM arguments in the old section's sigma product; they do not vary with the level or prime. Reduced zeta at each of these torsion points is algebraic. Equivalently the logarithmic derivative in (1) is that of the genuine reduced Weyl translate of \(s_1\). In particular \(B_{1,Q}\) is exactly \(B_Q\) of the preceding note.
+
+For all \(k\), there is a double-precision estimate
+\[
+       v_\pi\big(\log_p(1+p)H'_1(0)-{\cal B}_{p,k}\big)\ \ge\ 2k.
+ \tag{2}
+\]
+Moreover for the fixed physical embedding the entire family
+\[
+                    {\cal B}_{p,1},{\cal B}_{p,2},\ldots
+ \tag{3}
+\]
+is linearly independent over the embedded algebraic numbers. Hence if the original derivative vanishes, it is approximated at all those precisions by nonzero, linearly independent logarithmic forms evaluated at the very same physical prime. In particular no exact identity under taking norms or summing children can make these finite forms stabilize in a finite-dimensional algebraic-linear space. This statement does not forbid their convergence to zero.
+
+## Exact first moments and the accuracy
+
+The full Amice transform at \(c+p^k\mathbf Z_p\), divided by its nonzero mass, is the normalized Weyl translate at \(Q\), with invariant variable \(\epsilon_k\log(1+T)\), \(\epsilon_k=\Omega_*(\pi/V)^k\). Its logarithmic derivative at zero therefore gives the exact conditional first moment
+\[
+ t_{k,Q}:=\frac{\int_{c+p^k\mathbf Z_p}x\,d\mu(x)}{b_{k,Q}}
+           =\epsilon_k\sum_\gamma\gamma a([\gamma]Q)
+           =-d\Omega_* B_{k,Q}/V^{2k}.
+ \tag{4}
+\]
+To verify that the factor in the middle is the appropriate reduced derivative, each sigma factor contributes \(\gamma\zeta(\gamma q)\) at a complex lift \(q\), and the Weyl translation contributes \(-d\bar q/A_\Lambda\). Their sum is the displayed reduced expression because \(\sum N\gamma=d\). This computation is of the finite Taylor germ in the Fourier identity. On the opposite, connected side it equals \(D\log s_{1,V}(Q)\), where \(s_{1,V}\) is the actual integral translated theta series in that formal disk. The latter equality also follows by differentiating the torsion rigidification identity of that theorem; a scalar choice in its value cannot change this derivative.
+
+Since the measure is bounded and \(b_{k,Q}\) a unit, \(t_{k,Q}\in c+p^k\mathcal O\). In particular \(B_{k,Q}\) is a physical unit. On the original coset expand \(\log_p x\) about \(t_{k,Q}\). The linear term has integral exactly zero by the definition of the mean, and each term of degree \(j\ge2\) has valuation at least \(jk-v_p(j)\ge2k\) for \(p>3\). The sum converges uniformly. The common factor \(-d\Omega_*/V^{2k}\) in the logarithm of the mean contributes zero after summing the masses. This proves (2). The refinement identity for the means themselves is exact:
+\(
+    b_{k,Q}t_{k,Q}=\sum_{Q'\rightarrow Q}b_{k+1,Q'}t_{k+1,Q'}.
+\)
+The parents are obtained by the actual physical labels (on the opposite curve \([V]Q'=[\pi]Q\)). Applying a logarithm to the means before summing is the source of the nonconstant forms in (3).
+
+## A nonzero component of exact conductor at every layer
+
+Let \(e=p-1,\ e_k=ep^{k-1}\). The one-sided division field \(F_k=K(E[V^k])\) has Galois group \((\mathbf Z/p^k)^\times\) and is totally ramified of degree \(e_k\) at \(V\): the local height-one Lubin–Tate action already gives the whole possible scalar group. Fix a primitive \(q\) at level \(k\), take the integral \(\mu_e\)-eigenparameter \(w\) at \(V\) constructed in the preceding note, and write \(w_q=w(q)\), of valuation \(1/e_k\). Let \(\tau\) generate the last wild subgroup for \(k\ge2\), acting by \(1+p^{k-1}\). Then
+\[
+  D_q:=w(\tau q)-w(q),\qquad v_V(D_q)=1/e.
+ \tag{5}
+\]
+Indeed \(\tau q=q+R\) with \(R\) primitive first-layer connected torsion. In an integral formal group parameter \(F(X,Y)-X=Y\) times a unit at such \(X,Y\). Both \(w_q\) and \(D_q\) are multiplied by the same \(\lambda\) under \(q\mapsto[\lambda]q\), \(\lambda\in\mu_e\). In this assertion one uses the actual \(\mathbf Z_p^\times\)-Teichmüller lifts at level \(p^k\), not arbitrary integer representatives of their reductions modulo \(p\).
+
+The two opposite-place series which govern the first-layer proof are integral near the origin:
+\[
+ s_{1,V}(w)=c_6 w^6(1+c w^6+\cdots),\qquad
+ T(w)=wD\log s_{1,V}(w)/6=1+c w^6+O(w^7).
+ \tag{6}
+\]
+The coefficients of the remainders are integral, and \(c_6,c\) are units for all sufficiently large study primes, from the actual order six and nonzero twelfth coefficient in the preceding note. At \(q\) one has \(b_{k,q}=s_{1,V}(q)/V^k\) and \(B_{k,q}w_q/(-6p^k/d)=T(w_q)\). The logs of \(w([\lambda]q)\) in the second expression are constant as \(\lambda\) varies, and thus vanish under the nontrivial character \(\lambda^{-6}\).
+
+If \(k=1\), the faithful tame projection is nonzero for both rows by (13) of the preceding note. For \(k\ge2\), first apply \(\tau-1\), then sum against \(\lambda^{-6}\). The first row has leading term \(6e c_6 w_q^5D_q/V^k\). Indeed \(v_V(D_q)>v_V(w_q)\), so the linear Taylor term from \(w^6\) has strictly lower valuation than every nonlinear term and every term from the higher integral coefficients. For the logarithmic row do **not** approximate \(\log T(w_q)\) itself by its linear term on deep torsion. Instead
+\[
+       \log T\big(w(\tau q)\big)-\log T(w_q)
+           =\log\!\left(T(w_q+D_q)/T(w_q)\right).
+\]
+The argument minus 1 is \(6c w_q^5D_q\) to strictly higher valuation. This has valuation \(5/e_k+1/e>1/e\), so the logarithm preserves that leading term, uniformly for each \(k\). Afterwards the \(\lambda^{-6}\)-sum multiplies the leading term by \(e\) and gives a nonzero number. This argument uses only the one opposite-place logarithm to certify a nonzero Fourier component in the abstract multiplicative group. The value in (1) is always the physical logarithm.
+
+For clarity, pass to the cyclic group \(C_k=(\mathbf Z/p^k)^\times/\mu_6\). The classes \([B_{k,Q}]\) modulo torsion and the actual \(b_{k,Q}\) both factor through this quotient as functions of their label. The indicated tame character is faithful on the tame quotient of order \(e/6\); applying \(\tau-1\) requires the wild part to have full order \(p^{k-1}\). Hence the opposite-place tests prove that some algebraic Fourier scalar of the \(b\)-row at a character of exact order \(e_k/6\) is nonzero, and that the abstract cyclic rational module generated by \([B_{k,q}]\) has a faithful rational cyclotomic component. After extending scalars this latter cyclic vector has nonzero projection to each character of that order, including the inverse character needed for the \(b\)-scalar. It follows that the tensor \(\sum_Q b_{k,Q}\otimes[B_{k,Q}]\) has nonzero projection to exact conductor \(p^k\) on its multiplicative factor.
+
+For any finite set of layers, work in \(F_m\) at the largest layer in a putative dependence, acting only on the multiplicative factor of each tensor. The exact-conductor component of the top tensor just proved is nonzero; the lower tensors are all killed by that projector. This proves their linear independence over \(\overline{\mathbf Q}\). All of the arguments of the logarithms are physical units. The physical logarithm is \(\mathbf Q\)-linearly injective on their abstract multiplicative span modulo torsion, by the finite-local-field unit kernel. Baker–Brumer therefore preserves that independence after extension of scalars to algebraic numbers. This proves (3).
+
+The precision in (2) is a lower bound on a **difference**, valid at the original \(p\). When \(H'_1(0)=0\) it implies \(v_\pi({\cal B}_{p,k})\ge2k\) on this whole sequence. The nonzero exact-conductor components prove neither a physical upper bound for any of these valuations nor a lower bound on the limit.
+
+## Supplement: pure wild logarithms and the exact original isogeny norm
+
+### The pure wild logarithms and their exact ordinary isogeny norm
+
+Use the old split prime \(p=\pi V,\ V=\bar\pi\), the six-kernel theta section \(s=s_1\) of degree \(d=288\), and the labels, masses and conditional means of [the successive-level formulas](../notes/2026-12-08-independent-logarithmic-forms-at-successive-ordinary-division-levels.md). In particular \(F_k=K(E[V^k])\), \(e=p-1\), \(M_k=F_k^{\mu_e}\); at the place \(V\) this last field is totally ramified of degree \(p^{k-1}\), while it is unramified at the physical \(\pi\). The elements of \(\mu_e\subset\mathbf Z_p^\times\) act by their integral residues at each finite level. This use of labels is not an assertion that they are algebraic endomorphisms of the characteristic-zero elliptic curve.
+
+For \(Q=Q_{k,v}\) primitive, aggregate its whole tame orbit using
+\[
+    \Delta_{k,v}=\prod_{\lambda\in\mu_e}B_{k,[\lambda]Q}\in M_k,\qquad
+    h_{k,v}=\sum_{\lambda\in\mu_e}b_{k,[\lambda]Q}\in M_k,\qquad
+    {\cal D}_{p,k}=\frac1e\sum_{v\in\Gamma_k}h_{k,v}\log_\pi\Delta_{k,v},
+ \tag{1}
+\]
+where \(\Gamma_k=(\mathbf Z/p^k)^\times/\mu_e\). The \(h_{k,v}\)'s are exactly the finite coefficients of the original trivial-tame Mellin measure, of augmentation zero. For fixed \(p\) all sufficiently high \(\mathcal D_{p,k}\) are linearly independent over the algebraic numbers, and
+\[
+       v_\pi\big(\log_p(1+p)H'_1(0)-\mathcal D_{p,k}\big)\ge k .
+ \tag{2}
+\]
+To see the accuracy, the conditional means on each tame orbit satisfy \(t_{k,\lambda v}\equiv\lambda v\bmod p^k\), and \(\log_p\lambda=0\). Thus replacing each of their logarithms by the unweighted orbit mean affects every summand by a multiple of \(p^k\). The common scalar in (4) of the successive-level formulas cancels by zero mass. This proves (2) without assuming that its aggregate mass on a particular orbit is a unit.
+
+At the opposite place, the uniformizer parameter and actual derivative give \(v_V(B_{k,Q})=k-1/(ep^{k-1})\). Hence \(p^{ke}/\Delta_{k,v}\) is an actual uniformizer of the local pure wild extension \(M_k\). In particular if \(k\ge2\) and \(\tau\) generates its last order-\(p\) subgroup, \(\tau\Delta/\Delta\) cannot be a root of unity. The global field \(F_k\) is unramified at \(\pi\) and thus does not contain a primitive \(p\)-th root of unity. All its roots of unity consequently have prime-to-\(p\) order and are fixed by the inertia \(\tau\) at \(V\). If \(\tau\Delta/\Delta\) were such a root, iteration would make its \(p\)-th power one, hence it would be one, contradicting the uniformizer valuation in the last layer. Thus the rational multiplicative module generated by \([\Delta]\) has a nonzero faithful pure wild summand. The finite Fourier values of \(h_{k,v}\) are the actual evaluations of \(H_{1,1}\); the [residual independence theorem](../notes/2026-12-08-residual-independence-and-the-centered-primitives-of-the-two-physical-theta-measures.md) proves this bounded series nonzero. The coefficient ring embeds in the discrete valuation ring of the completed maximal unramified extension of \(\mathbf Q_p\). After dividing out its power of \(p\), its first unit coefficient is at a finite index, so Weierstrass preparation gives only finitely many zeros in the open unit disk. In particular for every sufficiently high conductor its values at all primitive characters are nonzero. The faithful rational component of \([\Delta]\) contains every primitive character after scalar extension. This proves that the tensor of (1) has a nonzero exact-conductor component at each sufficiently high level. Projecting a putative finite dependence on its largest level and using Baker–Brumer for the physical units, as in the preceding note, proves the asserted independence. This argument only uses the original trivial tame component.
+
+One can retain \(2k\) accuracy in (2) by an explicit algebraic correction. The accuracies of the means imply \(-B_{k,\lambda Q}^{\,e}/\Delta_{k,v}\in1+p^k\mathcal O_\pi\), because the product of all \(e\) Teichmüller units is \(-1\). Put
+\[
+        C_{p,k}=\frac1e\sum_{v,\lambda}
+             b_{k,[\lambda]Q}\left(-B_{k,[\lambda]Q}^{\,e}/\Delta_{k,v}-1\right)
+             \in K .
+\]
+Galois descent holds by reindexing the full sums, with rational coefficients. The logarithm of the unit in parentheses before subtracting 1 is congruent to its difference from 1 modulo \(p^{2k}\). Summing proves
+\[
+       \log_p(1+p)H'_1(0)\equiv\mathcal D_{p,k}+C_{p,k}\pmod {p^{2k}}.
+ \tag{3}
+\]
+No height bound on \(C_{p,k}\) sufficient for an infinitude result is asserted here.
+
+## A complete characteristic-zero norm defect
+
+On the elliptic vector extension use the reduced coordinate of the specific old section,
+\[
+       A(P)=\frac1d\sum_\gamma\gamma a([\gamma]P),\qquad
+       B_{k,P}=-p^k A(P).
+\]
+This notation for \(A(P)\) denotes the reduced lift at torsion when the point is algebraic. In the complex uniformization \(A(P)=d^{-1}(\log s)'(z)-\bar z/A_\Lambda\). The rational logarithmic derivative of the quotient of two equal-degree sections is
+\[
+       r_p(L)=s(\pi l)/s(Vl),\qquad W(L)=D\log r_p(L).
+\]
+Their automorphy factors agree because \(\pi,V\) have equal norm and preserve the given old level; equivalently \(r_p\) is the ratio \(G_\pi f([\pi]L)/(G_V f([V]L))\) of the previous curvature note. In particular \(r_p\in K(E)^\times\). Its divisor \([\pi]^*D_s-[V]^*D_s\), \(D_s=\operatorname{div}(s)\), is nonzero: the fiber over the old zero \(O\) contains the nonzero \(\pi\)-kernel, whereas the other divisor does not meet that kernel away from \(O\). Thus \(W\ne0\).
+
+The actual father \(P\) and its \(p\) primitive children have the form \(P=[V]L,\ Q'=[\pi]L\) as \(L\) ranges over the whole fiber. This is the original relation \([V]Q'=[\pi]P\); multiplication by \(\pi\) permutes the \(V\)-power torsion. Subtraction of the two logarithmic derivatives cancels the nonholomorphic linear term and gives
+\[
+         \pi A([\pi]L)-V A([V]L)=W(L)/d.
+\]
+It follows that the ordinary monic norm polynomial, with the base variable \(P\) and an independent variable \(Y\),
+\[
+     \Xi_p(P,Y)=\prod_{[V]L=P}\left(1+\frac{W(L)}{d V Y}\right)
+                     \in K(E)(Y)
+\]
+is the exact defect on every layer:
+\[
+ \frac{\prod_{Q'\mapsto P} B_{k+1,Q'}}{(V^2B_{k,P})^p}
+             =\Xi_p(P,A(P)),\qquad
+ \frac{\operatorname{Norm}_{M_{k+1}/M_k}\Delta_{k+1,v'}}
+      {(V^{2e}\Delta_{k,v})^p}
+             =\prod_{\lambda\in\mu_e}
+                        \Xi_p([\lambda]P,A([\lambda]P)).
+ \tag{4}
+\]
+Here \(v'\) lifts \(v\) in the original principal-unit labels. The coefficient of \(Y^{-p}\) is the nonzero rational function \({\rm Nm}_{[V]}W/(dV)^p\). In particular the norm cannot be obtained by taking a norm of each of the six reduced zeta values separately.
+
+The coefficient of \(Y^{-1}\) is exactly \(D\log g_{\pi,s}(P)/d\) with \(g_{\pi,s}(P)=s(\pi P)/s(P)^p\). Indeed \([V]_*D_s=D_s\) on the fixed old divisor, since \(V\) acts as a permutation of each old kernel. Commuting the coprime \(\pi\) and \(V\) pullbacks and pushforwards gives \(\operatorname{div}{\rm Nm}_{[V]}r_p=[\pi]^*D_s-pD_s=\operatorname{div}g_{\pi,s}\). The two functions differ by a scalar, and \({\rm Tr}_{[V]}D\log r_p=V D\log g_{\pi,s}\); this proves the asserted coefficient including its frame.
+
+There is also an exact special-fiber determinant formula. Put \(u_f=d^{-1}D\log f,\ K(P,Y)=Y^p-HY-D^{p-2}x(P+Z)\) as in the curvature note. In characteristic \(p\) the same rational expression for \(r_p\) gives
+\(\bar W/(d\alpha)=-G(L)/\alpha-u_f(P)\), where \(\alpha=H=\bar V,\ P=[V]L\); the Frobenius numerator \(f([\pi]L)=f(L)^p\) has derivative zero. The \(p\) values of \(G(L)/\alpha\) on this fiber are all the roots of \(K(P,Y)\). Hence
+\[
+                 Y^p\bar\Xi_p(P,Y)=K(P,Y-u_f(P)).
+ \tag{5}
+\]
+The identity is first in the rational function field. At every physical primitive point \(P\) and every preimage \(L\) the old functions in question are units: the zeros in \(D_s\) have old order, and reduction preserves the full order of the \(V\)-primary points. Good integral logarithmic derivatives and the étale trace then give pointwise-integral coefficients of \(\Xi_p\). In particular every coefficient of \(Y^{-j}\) for \(1\le j\le p-2\) is a multiple of \(p\) there, with \(\pi\)-valuation normalized to one.
+
+## The Frobenius in the physical norm congruence
+
+Let \(\phi\) be physical unramified Frobenius, acting on the primitive points by \([\pi]\). In the opposite Tate module the image of \(\pi\) is the rational \(p\)-adic scalar given by \(V\) in the physical embedding (the complex conjugation identifies the embeddings). From (4) of the successive-level formulas \(B_{k,[\pi]P}/(V B_{k,P})\in1+p^k\mathcal O_\pi\), since the two conditional means agree with their original labels modulo \(p^k\). Exact algebraicity gives \(\phi B_{k,P}=B_{k,[\pi]P}\). The coefficient of \(Y^{-1}\) in (4) at \(Y=A(P)\) equals
+\[
+       \frac{D\log g_{\pi,s}}{d A(P)}
+                  =\pi\left(\frac{\phi B_{k,P}}{B_{k,P}}-V\right)
+                  =p\left(\frac{\phi B_{k,P}}{V B_{k,P}}-1\right).
+\]
+The higher coefficients \(2\le j\le p-2\) in (5) contribute at valuation at least \(2k+1\), since \(v_\pi(1/A(P))=k\). The last two coefficients are integral and also meet this bound for \(p\ge5\). Expanding both logarithms at their physical units thus gives the genuine approximation
+\[
+ \log_\pi \operatorname{Norm}_{M_{k+1}/M_k}\Delta_{k+1,v'}
+       \equiv p\,\phi\log_\pi\Delta_{k,v}+p e\log_\pi V
+                        \pmod {p^{2k+1}}.
+ \tag{6}
+\]
+In this computation one only uses \(\log(1+x)=x+O(p^{2k})\) for \(x\in p^k\mathcal O\), then multiplies by \(p\), and sums the full \(\mu_e\)-orbit. In particular \(D_{k,v}=\phi^{-k}(\Delta_{k,v}/V^{ke})\) satisfies the untwisted local estimate
+\[
+     p^{-1}{\rm Tr}_{M_{k+1}/M_k}\log_\pi D_{k+1,v'}
+                   \equiv \log_\pi D_{k,v}\pmod {p^{2k}} .
+ \tag{7}
+\]
+Here the trace on logarithms denotes the Galois sum in a common physical embedding. An invariant interpretation is to take the logarithm of the global norm before completing; no claim about a particular splitting degree of the physical place in the single layer is necessary.
+
+## Why the displayed defect is not a function on the old elliptic base
+
+This last assertion is over characteristic zero. View \(E^\natural\) as the nonsplit extension of \(E\) by its one-dimensional vector group. A convenient local algebraic coordinate on a Zariski open is \(Y\) such that the torsion lift of \(P\) has \(Y=A(P)\). To check this directly, \(a(P)=\zeta(P)-\bar P/A_\Lambda\) has the usual rational Weierstrass addition term, giving the standard vector extension in a rational splitting, and at a torsion point its graph is torsion. It is nonsplit because a rational additive correction would give a rational primitive of \(x\omega\), which has a single double pole. More explicitly, differentiating the rational addition formula at \(O\), after its principal term, forces the derivative of a rational splitting to equal \(-x+\text{constant}\); the same pole argument applies. The coordinate \(A(P)\) differs from \(a(P)\) by the rational function \(d^{-1}D\log(s/\sigma^d)\) because their degree-one nonholomorphic linear terms agree. CM multiplication by \(\gamma\) on the vector direction is \(\bar\gamma\), as follows from the cancellation in \(\gamma a(\gamma P)-N\gamma\,a(P)\). Equivalently this is the action on \(H^1(E,\mathcal O)\).
+
+The torsion lifts of \(\bigcup_k E[V^k]\) are Zariski dense in this extension. Their underlying subgroup is divisible and dense in \(E\), so their closure is a connected algebraic subgroup surjecting to \(E\). If it omitted the vector part it would give an isogenous elliptic subgroup, splitting the extension after a finite isogeny. Pullback of a nonzero class of \(H^1(E,\mathcal O)\) along an isogeny is injective in characteristic zero. Therefore the whole extension occurs. Since \(\Xi_p\) has a pole of order \(p\) in the extra coordinate \(Y=0\) generically, (4) cannot be replaced on the whole tower by a fixed rational function of \(P\) alone.
+
+This also applies after the **actual** complete tame norm, as follows. Take one representative of each class of \(\mu_e/\mu_6\), and let \(A_0\) be the connected abelian closure in the product \(E^m\) of the tuples \(([\lambda]P)_\lambda\) on the same divisible subgroup. Each coordinate is onto. For two distinct representatives the coordinate maps are not proportional over \(K\); otherwise restriction to the torsion subgroup would imply that their quotient as \(p\)-adic scalars lies in \(K\), whose roots of unity are only \(\mu_6\). The analogous closure of the torsion lifts is the image \(A_0^\natural\subset(E^\natural)^m\). Here are details sufficient for this fact. Choose an isogeny from \(E^r\) to \(A_0\) and express its inclusion into \(E^m\) by a CM matrix of rank \(r\). Its induced map of vector extensions has finite kernel and on the vector parts is the entrywise conjugate matrix. All torsion lifts in the tuple belong to its image, since torsion lifts uniquely through a vector extension and torsion in \(A_0\) lifts to torsion of \(E^r\). A connected proper subgroup of that image which still surjects to \(A_0\) would omit some vector direction. A nonzero linear functional around that omission would split a nonzero vector extension of \(E^r\) after isogeny: the coordinate classes in \(H^1(E^r,\mathcal O)=H^1(E,\mathcal O)^r\) are independent, so each nonzero pushed-out vector direction has nonzero class. This is impossible. More explicitly, pull the subgroup back to \((E^\natural)^r\), take its identity component, then quotient the vector group by the kernel of the selected functional containing its vector intersection; the resulting surjective subgroup has finite kernel over \(E^r\), providing precisely the forbidden splitting after isogeny.
+
+Over the geometric generic base point of \(A_0\), the functions \(Y_\lambda\) in these coordinates are affine-linear on the vector fiber with pairwise nonproportional linear parts (the conjugate rows of the matrix). The generic hyperplane \(Y_{\lambda_0}=0\) is a genuine order-\(p\) pole for the \(\lambda_0\) norm factor in (4); its numerator has nonzero constant term there. The other coordinates vary nontrivially on that hyperplane, so their \(\Xi_p\) factors neither vanish nor have a pole identically along it. When there is only one representative the first assertion alone suffices. The other \(\mu_6\) terms in the same class are identical factors: \(W(uL)=u^{-1}W(L)\) and \(A(uP)=u^{-1}A(P)\). Thus the product has a vertical pole of order \(6p\), precluding descent to any single fixed rational function on the underlying abelian base, even after including all the tame coordinates. This conclusion is about a proposed identity for the full tower with a fixed algebraic base correction; it does not exclude approximation, a level-dependent scalar, or a Coleman function. The original physical criterion remains the nonvanishing of \(H'_1(0)\) for infinitely many primes.
+
+### Primary reference for the algebraic logarithm theorem
+
+The Baker–Brumer input used in the two supplements is A. Brumer, “On the units of algebraic number fields,” *Mathematika* **14** (1967), 121–124, Theorem 1, [doi:10.1112/S0025579300003703](https://doi.org/10.1112/S0025579300003703). It concerns linear independence of algebraic-number logarithms over the algebraic numbers in the fixed physical completion. It supplies no quantitative lower bound uniform in the division level; the distinction between nonzero finite forms and their possibly zero limit is retained above.
