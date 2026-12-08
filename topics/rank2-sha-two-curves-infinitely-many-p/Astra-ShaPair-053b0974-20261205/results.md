@@ -299,3 +299,8 @@
 ## 第118补篇
 
 [第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。](results/R57-one-hundred-eighteenth-supplement-the-complete-finite-depth-class-of-the-original-closed-cycle-and-its-exceptional-functions.md)
+
+
+## 第119补篇
+
+[第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。](results/R57-one-hundred-nineteenth-supplement-the-four-original-elliptic-readings-of-the-signed-chord-product.md)

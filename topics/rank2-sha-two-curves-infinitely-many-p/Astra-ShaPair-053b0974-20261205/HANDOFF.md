@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -28,7 +28,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。 提交13fc518a3e6f480f483cda722b85a3e1af2d2a7f。
 
-第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。 本提交。
+第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。 提交6347a37df0e7e4bac296cca75ca4b0f08354feff。
+
+第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。 本提交。
 
 ## 正在继续的原对象
 
@@ -36,7 +38,7 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。完整norm3已转实际原±P、±Q的两个范数函数，正查其全部旧弦纤维与Miller正规化。不能只凭Abel和替完整除子。
 
-新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118完整闭循环与原B方向函数已根审/独审并在本提交；119全文已核实际Mumford平移号、范数及Miller线，待全局审。新的generic Kummer选择也说明120候选的首系数可真实停在Uq+1核，正文正在完成。
+新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118完整闭循环与原B方向函数已发布；119全部正文经根审与global独审通过，原Mumford平移号、联合首项及Miller根均已付。新的generic Kummer选择也说明120候选的首系数可真实停在Uq+1核，正文正在完成。
 
 ## 同步与规则
 
@@ -54,6 +56,8 @@ native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-pr
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: b80ea28cb464ab333b8cad02e47755efb9886f10
-- api_fallback_checked_utc: 2026-12-08 20:36:44 UTC
+- api_fallback_checked_commit: cc2eea5e8f77a5e2099c4d9368bf12e9548c318f
+- api_fallback_checked_utc: 2026-12-08 20:38:23 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+source47后global仅复查本题issue84新进展，最后仍是已登记2098f8fd/7528822908；没有新的全有限处预算或跨p非零。新双参母函数正用纯2t位移对齐原两个Miller支点，尚未登记其二维局部结果。
