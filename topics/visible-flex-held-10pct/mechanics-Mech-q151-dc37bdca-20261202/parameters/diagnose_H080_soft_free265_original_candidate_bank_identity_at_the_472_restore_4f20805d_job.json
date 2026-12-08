@@ -1,0 +1,16 @@
+{
+  "name": "diagnose-H080-soft-free265-original-candidate-identity-at-472-restore",
+  "script": "diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.json",
+    "--plan-sha256",
+    "6e1cbd861761cb7fc0294ed36fb69e694620a114c41c70ac8dc98fb25a7ef5c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

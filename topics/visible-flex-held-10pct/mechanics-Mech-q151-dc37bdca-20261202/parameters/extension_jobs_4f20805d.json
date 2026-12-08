@@ -1,37 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 476,
+  "batch": 477,
   "jobs": [
     {
-      "name": "rules-refresh",
-      "script": "rules_pull_private_sparse_index_4f20805d.py",
+      "name": "diagnose-H080-soft-free265-original-candidate-identity-at-472-restore",
+      "script": "diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.py",
       "args": [
-        "--work",
-        "{grid}/rules-checkout",
-        "--out",
-        "{out}/rules.json"
-      ]
-    },
-    {
-      "name": "H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
-      "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
-        "--request-sha256",
-        "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a",
+        "--plan",
+        "{task}/parameters/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.json",
+        "--plan-sha256",
+        "6e1cbd861761cb7fc0294ed36fb69e694620a114c41c70ac8dc98fb25a7ef5c5",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

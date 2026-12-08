@@ -67,3 +67,9 @@ H4后继增加独立7361ad77…入口和两种真实来源的纯读，保留已�
 474完整读到H2和H8同步310各7个接受步，旧6步前缀均保留。两场余力.000846008611／.000488335302仍未驻；H2当前成对试点1282/2218，310当前整步2041/2218。476先派310原worker仅改continued_archive继续余177块。H2物理恢复的显式祖档来源尚在准备，不从旧六步重算。265实际ValueError为Different material-candidate checkpoint identity，保留原有效场/五候选，尚不猜两identity为何不同。[实际数据和出处](results/source_receipts/two_actual_seven_step_held_fields_and_retained_work_476_4f20805d.json)。
 
 四H8原ZIP材料器15433/348b5909…及真实绑定1545/038ccbcc…已保存；只允许四个准确旧身份，核真实新包及容器后逐字恢复旧ZIP，未自动接入所有父链，未运行数值。R155旧规则作业在12:22仍数值恢复Step6。实读5128/b815923d…规则脚本确认仅stdlib与Git，故两个Step6脚本只在CASE=rules-refresh时直接返回，分别增加140/154 B，非规则代码原样。476另发真正双库pull，旧R155继续；不把跳过数值归档称为恢复成功，原public实际pull截止12:37:22。
+
+## 477：记录原265恢复身份与实际双pull
+
+原472的265°恢复确在原unpack身份相等检查失败；其progress与470原件同字节，不能记新场。已读原25941 B物理入口、10201 B共享候选源及5173 B失败回执。现派单项诊断：保原472作业/470恢复、数值启动环境和原identity/payload检查，在原异常frame登记实存与运行时字段；若原unpack通过，payload核对后即停。没有删候选或豁免检查，也不把诊断设成新的收敛门。完整三签见[本批出处](results/source_receipts/original_265_restore_diagnostic_and_completed_rule_pulls_477_4f20805d.json)。
+
+R155实际双pull为12:22:33.331606/12:22:39.254003 UTC；476快速规则作业为12:31:41.596160/12:31:46.452677 UTC，公开/私有根README和公开课题README均未变，固定回执85bc0ec2…。下一公开实际pull期限13:31:41，约13:10仅重跑新fast job147456785585。476同步310已Step7，H2七步物理入口另在准备，本批不重复派发这些计算。

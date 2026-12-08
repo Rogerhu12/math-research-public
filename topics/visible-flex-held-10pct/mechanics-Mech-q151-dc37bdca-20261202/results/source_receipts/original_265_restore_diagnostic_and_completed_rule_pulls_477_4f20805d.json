@@ -1,0 +1,105 @@
+{
+  "schema": "q151-original-restore-diagnostic-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 477,
+  "original_failure": {
+    "source": {
+      "path": "results/runs/48054588628/extension-1-H080-soft-free-265-resume-470-current-field-and-registered-five-trials/output/failure_neighbor.json",
+      "bytes": 5173,
+      "sha256": "51e4db0e0c5c0a0f99d5111a7f93511ed60b446e4d90adf991ea62fa7ce10079",
+      "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d",
+      "git_blob": "fa527cecc4e0fb8eb7d2552e2a41602a9f94b975"
+    },
+    "type": "ValueError",
+    "error": "Different material-candidate checkpoint identity",
+    "actual_new_persisted_field": false,
+    "original_progress_sha256": "22d90d2f879118a5de372710ab77bb56fecd332d67ef79d7a88600d73796a3eb"
+  },
+  "registered_diagnostic": [
+    {
+      "path": "scripts/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.py",
+      "bytes": 11885,
+      "sha256": "0210442f12d9dbac7fc0db6deeae80e9e2c72710b6d8afadfe95bbb8d7071e56",
+      "ref": "d1c860e412de7407ab1ca0e5f4fe704ec5cc818c",
+      "git_blob": "2af91204fa8e30670d7e56a7ebb379a01065aeed"
+    },
+    {
+      "path": "parameters/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.json",
+      "bytes": 2787,
+      "sha256": "6e1cbd861761cb7fc0294ed36fb69e694620a114c41c70ac8dc98fb25a7ef5c5",
+      "ref": "d1c860e412de7407ab1ca0e5f4fe704ec5cc818c",
+      "git_blob": "ed7cfc0e9b77a5d72849560fab56dd2d08747d3f"
+    },
+    {
+      "path": "parameters/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d_job.json",
+      "bytes": 521,
+      "sha256": "785f621b93d47a7c6cef4a7a0c1b99612f9057ef4a182a69c62ea7f8c9ce76ea",
+      "ref": "d1c860e412de7407ab1ca0e5f4fe704ec5cc818c",
+      "git_blob": "4415589f7aa4f071a66a9f9d25dfd44cbe431cda"
+    }
+  ],
+  "review": {
+    "script": {
+      "bytes": 11885,
+      "sha256": "0210442f12d9dbac7fc0db6deeae80e9e2c72710b6d8afadfe95bbb8d7071e56"
+    },
+    "plan": {
+      "bytes": 2787,
+      "sha256": "6e1cbd861761cb7fc0294ed36fb69e694620a114c41c70ac8dc98fb25a7ef5c5"
+    },
+    "job": {
+      "name": "diagnose-H080-soft-free265-original-candidate-identity-at-472-restore",
+      "bytes": 521,
+      "sha256": "785f621b93d47a7c6cef4a7a0c1b99612f9057ef4a182a69c62ea7f8c9ce76ea"
+    },
+    "original_sources_read": true,
+    "original_failure_read": true,
+    "physical_argv_preserved": true,
+    "dispatch_before_numpy_preserved": true,
+    "identity_guard_preserved": true,
+    "candidate_payload_guard_preserved": true,
+    "no_new_trial_after_capture": true,
+    "no_actual_result_claimed": true
+  },
+  "new_diagnostic_execution": null,
+  "rules": {
+    "old_R155": {
+      "source": {
+        "path": "results/runs/48006481377/extension-9-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "eac8ea7ae7002c20956fba0eac312ede0b1fde56317d07e387855a9f37561446",
+        "ref": "85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe",
+        "git_blob": "a6de63e29e5bd6e8401d6278068878a0edd90764"
+      },
+      "public_completed_utc": "2026-12-08T12:22:33.331606+00:00",
+      "private_completed_utc": "2026-12-08T12:22:39.254003+00:00"
+    },
+    "fast_476": {
+      "run_id": 48060405863,
+      "job_id": 147456785585,
+      "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+      "actual_pull_completed": true,
+      "public_completed_utc": "2026-12-08T12:31:41.596160+00:00",
+      "private_completed_utc": "2026-12-08T12:31:46.452677+00:00",
+      "next_public_pull_deadline_utc": "2026-12-08T13:31:41.596Z",
+      "source": {
+        "ref": "85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48060405863/extension-1-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "d25cfb6e0fb5b7579bae75aa3d982fa67863e4915dd920873b4ddb1782d2a00d"
+      },
+      "next_request_target_job_id": 147456785585
+    },
+    "both_readmes_and_public_topic_unchanged": true
+  },
+  "other_continuation": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "observed_step": "Run the requested shell calculation",
+    "observed_status": "in_progress",
+    "observed_utc": "2026-12-08T12:44:13Z",
+    "new_output_claimed": false
+  },
+  "interpretation": "The diagnostic retains the actual original restore, candidate identity and payload checks. It records the saved and live identities at the original unpack exception. If unpack passes, it stops immediately after the original payload check, before any new trial material integration. It is a failure investigation, not an additional convergence gate."
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "q151-h080-free265-original-candidate-identity-diagnostic-v1",
+  "entry": [
+    "scripts/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.py",
+    "0210442f12d9dbac7fc0db6deeae80e9e2c72710b6d8afadfe95bbb8d7071e56"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+    "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+  ],
+  "shared": [
+    "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+    "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free_265_resume_the_470_current_field_and_registered_five_trials_4f20805d_job.json",
+    "fc7246ff1468e7760c3353f6442b71711d21e2e8aca46dbf759af8ad83e51bc1"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504"
+  ],
+  "physical_resume": [
+    "results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/restore_H080_soft_free_265_current_field_and_trials.json",
+    "feb225b652fba36564da5f3449ea35a9bffae93eb7fa6a5ebaea5ac50ae54fc7"
+  ],
+  "prior_readback": [
+    "results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/actual_H080_soft_free_265_current_field_sources_and_trial_progress.json",
+    "e372c105d10a8d3779315f43cd372739e7de257faf3b56bdbdf3dbeada3dc78c"
+  ],
+  "failed_472_receipt": [
+    "results/runs/48054588628/extension-1-H080-soft-free-265-resume-470-current-field-and-registered-five-trials/output/failure_neighbor.json",
+    "51e4db0e0c5c0a0f99d5111a7f93511ed60b446e4d90adf991ea62fa7ce10079"
+  ],
+  "execution": [
+    48054588628,
+    147436838543,
+    "4d2ebe9245b690d531b6d9f82a469e8f1b17a875"
+  ],
+  "failed_472_archive": {
+    "run_id": 48054588628,
+    "job_id": 147436838543,
+    "source_commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+    "archive_id": 16165438060,
+    "archive_name": "q151-extension-48054588628-1-H080-soft-free-265-resume-470-current-field-and-registered-five-trials",
+    "archive_bytes": 136715,
+    "archive_sha256": "63328a6dca29ce5c0f03529042e8b7fcaad9893fb39cc595c290e8b971479df6"
+  },
+  "candidate": [
+    "peak_field/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/candidates.npz",
+    78102,
+    "c27ce1049d61775f1213a035c6b128629766b9fa20a95add12600d3a79259eff"
+  ],
+  "progress": [
+    "peak_field/progress.json",
+    11323,
+    "22d90d2f879118a5de372710ab77bb56fecd332d67ef79d7a88600d73796a3eb"
+  ]
+}
