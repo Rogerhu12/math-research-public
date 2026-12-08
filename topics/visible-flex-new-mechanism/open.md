@@ -18,9 +18,9 @@
 
 [内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。
 
-## B global：自由闭球的全环Green方程
+## B global：完整球的Green检验与全域径规
 
-[两步真物形](results/R940-two-actual-whole-sphere-steps-reduce-six-independent-annular-prices-including-the-full-weak-Green-equation.md)：48020694220/art16151135248同时降低两网六价；细网(T/2,I,J)从(.00071747,1.47438,.04750)到(.00060647,1.23444,.03781)，d=9.26125，两网全部有限几何过。J=0迫双端真钟；完整自由环上的严格内点极小也须J=0，达成/C²紧性未证，原.07–.08冻结圈须另放开。全残量GN [48023388338](https://github.com/Rogerhu12/math-research-public/actions/runs/48023388338)只接该实物。
+[第七实物步及真实负压力](results/R940-the-open-polar-ring-yields-a-seventh-accepted-shape-and-the-two-measured-weak-stresses-are-negative-on-common-open-patches.md)：48024987077/art16150544759，放开.07–.08极环；细网(T/2,I,J)=.000577445/1.176278/.0354215，d9.25882，全部有限门过。48026380647两网约56%面积负功，同幅七区未过几何，零新步。整球改用双硬区齐入的[圆面Riesz量](results/R940-one-weighted-Green-test-on-the-whole-reflected-sphere-controls-its-uniform-rotational-metric-without-prescribing-the-two-interior-traces.md)，不要求两内口迹已平，连续价和固定g仍缺。
 
 ## C exact　厚环面的完整物理改形
 
