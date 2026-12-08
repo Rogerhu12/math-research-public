@@ -129,3 +129,8 @@
 ## 第84补篇
 
 [第84：q≡1、a_q≡−(q+1)原例外射线上，真gradient mod m同时为cycle；全部旧CM双旗及逐分量degree-zero correction在Jacobian identity Néron torus的读取恰−j_q(B_q)，并付算术Frob负号。未作重复根处未证的E商提升。](results/R57-eighty-fourth-supplement-the-identity-torus-of-the-exceptional-quaternionic-curve-and-the-complete-219-product.md)
+
+
+## 第85补篇
+
+[第85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。](results/R57-eighty-fifth-supplement-the-two-gaussian-places-over-an-exceptional-split-prime-and-the-complete-four-colour-product.md)

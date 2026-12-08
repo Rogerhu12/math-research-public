@@ -76,3 +76,8 @@
 ## 重复根处原CM角的identity torus读取
 
 第84在同q的split CD special fibre上保原48双旗、四colour与固定degree-zero correction。负号gradient在a_q≡−(q+1)时为真mod-m cycle，integral lift由incidence像饱和给出；节点gluing的完整角恰−j_q(B_q)。算术Frob同时交换两vertex halves，故原值在负投影保留。结果仅在Jacobian的identity torus；旧q≡−1 splitting中的(1−q)逆和Ribet Th6.4的character-module界都不能直接放到这里。若要转入原E[m]，须实际构造整period lift并逐个检查通常局部条件。
+
+
+## 两个Gaussian地方与原四colour全深值
+
+第85把同一split q的两个不同K地方保留到真实Euler系统修正及所有face二阶矩；单类在原MW平面、empty类为零使交叉Euler项仍正确消失。例外全深处 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，t是完整通常Sha长度；同q双倍精度再降回给(j_q B_q)=(Γ_pΔ_q)。惯性study generic z≠±1时用实际ratio域的Ind系数群环、共同core和usual Selmer商给平方值的全长整除。两个结果都保留真实Γ或Sha余因子；可选Δ_q单位不等于原角非零。例外残值−1但不满更深Frobenius同余时，只能在已满足的较浅精度用例外式。
