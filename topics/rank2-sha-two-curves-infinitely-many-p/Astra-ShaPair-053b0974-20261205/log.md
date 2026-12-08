@@ -1,5 +1,5 @@
 # log
 
-第94：原完整Miller值C_q在同一genus2曲线上等于规范图差函数H_α(13/5)^−1，α=(q−1)−2bi；(r−13/5)/(r−1)在实际graph差上的交积严格为C_q^−2。另给完整Lattès固定点乘子积，保重复fixed点及∞补重数；未证明原B=C^12。
+第95：原theta铅笔有完整section加法式；L²奇部分由t1ζ2、ζ1t2显式给出，γ*L=L²严格刚性化。48个J各裂成两条真norm55整同源，乘γ后为原E²上的整Gaussian矩阵M±；D_J=iD(M+Z,M−Z)全函数成立，常数已定，全部β末端可在同一P,Q模中计算。总Miller值仍待比较。
 两原目标未完成；继续同一原标记的完整Hecke/Miller总值，发布后补issue提交号。
 同步记录见HANDOFF；API读取不算actual pull，原生失败仍退避重试。
