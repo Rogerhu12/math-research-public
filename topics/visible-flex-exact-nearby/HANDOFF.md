@@ -1,17 +1,17 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 03:06 UTC。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-08 03:43 UTC。未完成，继续闭题。**
 [此前完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/e9eec9a1e53315a9f6c228182c013b42e53a485f/topics/visible-flex-exact-nearby/HANDOFF.md)保留旧输入、作用域与勘误。已登记证明不重做，子题完成即接open。
 
 ## 标准、规矩与实际pull
 
-同一连通闭M、固定g、C²连续精确C²嵌入族；两真实开握全时逐点固定、握径≥.2D；整个未配准像Hausdorff≥.05D；模全部Euclid含反射δE>0；全时reach≥.03D。私QUEUE179150e已标进行中。
+同一连通闭M、固定g、C²连续精确C²嵌入族；两端真实开片并成H、全时逐点固定且diamF₀(H)≥.2D；整个未配准像Hausdorff≥.05D；模全部Euclid含反射δE>0；全时reach≥.03D。私QUEUE179150e已标进行中。
 
 每结论即推；拒推即时实际pull --rebase并查双README再循环；至少每小时真pull。native可用即用，不可用按根规则走小文本API。H<10000B、题≤200000000B；仅源/参数/hash/必要短收据。global持续；不独立重播已成证明。双规blob：根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-最新实际pull：2026-12-08T02:52:50.400686Z，纯规则+容量run47969585632/job147167948786读445c05f97e030d3598e1f7708b0dc4fd12f8323d，双README同。此前02:34:44.604267读e67b96318e4554dcacc71d0e679bc37e4848c5e2；root native02:37:39.017106读15f128e8556645b81ee7fd6ae7bb5b60048bc79c，02:43:48.017148读25448c34edaea64f28151822907daf683e567f83（global同秒亦读此号）。matching02:28/02:37、global02:37及amplitude02:39等完整SHA见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。02:48原生push进程失联，远端核R597未到；02:51 API CAS后即时原生pull失败，按以上02:52实际pull后重试补成。失败不记成功；host当前502，tmpfs反复重置，原新source/receipt现已远端。
+最新实际pull：2026-12-08T03:37:30.146440Z，纯规则+容量run47969585632/job147187564675读64860ce5c18400b2957a5397d2efd821e0a39315，双README同。历次成功读号、CAS后即时pull及失败记录见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。原生最近仍无可选环境，失败不算pull；纯规则CI只拉取查规/容量，不重播数学。
 
-容量02:52:53.141870Z同HEAD/treecb06f5a4388fdf7d3b02c2594be166753b29e5c9：199905948B、17753files、余94052B（之后R597约30KB等小结论）。不可删原物理输入；禁止blobless clone用ls-tree -l物化全题。
+容量03:37:32.522568Z同HEAD/treedcb0ade4c7138be2ffb787a49792444167cc8abe：199938189B、17756files、余61811B。台账将按不可变88f76cd同path常规分卷腾空间。不可删原物理输入；禁止blobless clone用ls-tree -l物化全题。
 
 ## 原输入与不同锚
 
@@ -49,7 +49,7 @@ a7b6b60/6433ee23真实material↔optical全负体桥：J20480/K46<3e−6，J2457
 
 ## R597完整原极帽非线性
 
-857ef14e主证：[R597](results/R597-complete-nonlinear-polar-rows-at-the-cauchy-matched-root.md)；源e63abf90、短Q160 receipt e9eec9a1。R478全Banach历史二阶导、R484角图与mean两次隐式反演、exact北scale齐付。归一trace e=max(全n(n−u)h°/(wρd_A),mean h/d_A²)，e≤.0005时完整DN二阶余<8.01e²；含|γ|≤e*≤.0002时<45e*²。同R596真实Cauchy点原conormal primitive（含自由annular坡）费6/34；两原帽合成material H1dual二阶费.00546/.031。不丢均值或任何角模。此为原regular帽，真正植握后的非线性chart和宏观握径尚需；全逆/强源不能从弱源数推得。
+857ef14e主证：[R597](results/R597-complete-nonlinear-polar-rows-at-the-cauchy-matched-root.md)；源e63abf90、短Q160 receipt e9eec9a1。R478全Banach历史二阶导、R484角图与mean两次隐式反演、exact北scale齐付。归一trace e=max(全n(n−u)h°/(wρd_A),mean h/d_A²)，e≤.0005时完整DN二阶余<8.01e²；含|γ|≤e*≤.0002时<45e*²。同R596真实Cauchy点原conormal primitive（含自由annular坡）费6/34；两原帽合成material H1dual二阶费.00546/.031。不丢均值或任何角模。此为原regular帽，植握后的解存续仍须；H是两端开片之并，宏观直径不用逐片满足。全逆/强源不能从弱源数推得。
 
 ## 三支当前实际工作
 
@@ -59,4 +59,4 @@ amplitude acccc24e原cut全角薄lift，90f7b3c6低47源<7.403880e−19；6ad004
 
 ## 完整零与全时族仍待
 
-指定C1/真帽迹、|C−C_A|≤.0009、κ界内的完整闭增广根才有KW>2.103⇒κ=0。有限根不能提前消κ。继续同点完整有限/无限反馈、强源恢复、非线性polar和整源容纳，继而同一固定g全时C²精确闭族。R576只排除既成闭平握族的全部Euclid；R494的D<4.212、Hausdorff>.21080102、reach≥1/7.5是最终同族管内条件结论。R569/571/572/574整体替代接口保留；达到README全部标准前不收尾。
+指定C1/真帽迹、|C−C_A|≤.0009、κ界内的完整闭增广根有KW>2.103⇒κ=0。root R598另推离壳KW：当前全Cauchy场曲率误<.043571，新[.95,1.05]配对下界>.8414939、material H1测试<27.790433，可得|κ|<33.1||raw残差||；完整接缝极限论证在写，未据此宣称全零。有限根不能提前消κ。继续同点完整有限/无限反馈、强源恢复、非线性polar和整源容纳，继而同一固定g全时C²精确闭族。R576只排除既成闭平握族的全部Euclid；R494的D<4.212、Hausdorff>.21080102、reach≥1/7.5是最终同族管内条件结论。R569/571/572/574整体替代接口保留；达到README全部标准前不收尾。
