@@ -38,4 +38,4 @@
 
 - [R1411 — 非径双帽Codazzi返回与两实矩控制](results/R1411-two-global-moment-controls-and-the-nonradial-codazzi-return.md)：非径全模双帽Codazzi满射，实际参考的Killing/同位伸缩余核排除；二态总均曲率变化≤面积×内径×II差²。光滑钟下可同时固定总均值；全Gauss/pose/reach仍欠。
 
-- [R1412 — 平方半径的全闭球响应](results/R1412-a-centred-closed-response-for-an-imperfect-squared-radius-word.md)：复用sister精确Darboux归约；全局居中均匀化把每个可容许光滑trial变成真闭径图，relative Gram逐点恰为|c−1|，实际支持及二型另算。固定输入的真零/收敛仍欠。
+- [R1412 — 平方半径的全闭球响应](results/R1412-a-centred-closed-response-for-an-imperfect-squared-radius-word.md)：真闭径图的Gram恰为|c−1|；完整Green线性化、7.20曲率到Gram界、精确GB纬均值/真帽返回。真正曲率帽有Z-groundstate Dirichlet逆、完整边界二次型及全两jet焊条件。各定理有明确可容许条件，完整固定g闭解/宏幅/reach仍欠。
