@@ -16,6 +16,7 @@ from shared_covector import signed,prices
 from scaled_waves import scale_at,relative,unit_hodge
 from strip_minimax import price
 from mode_quotient import FREQUENCIES
+from transverse_symbol import audit as symbol_audit
 
 
 def dump(path,data):
@@ -29,7 +30,15 @@ def moments(o,freq):
 def main():
     out=Path('world');out.mkdir(exist_ok=True);sel=json.loads(Path('selected_primal_parent.json').read_text())
     family=RetainedFamily(Path('previous'),sel);severity,time_severity=family.verify()
-    centers,rates=select_centers(family.sites,severity,(8,12),(3.,10.))
+    centers,rates=select_centers(family.sites,severity,(7,9),(3.,10.))
+    ray_time=np.linspace(0.,1.,21);ray_sites=material((29,33),.391)
+    weak,metadata=symbol_audit(family,ray_time,ray_sites,family.cap/10)
+    extra,sharp=select_centers(ray_sites,weak,(2,4),(3.,10.))
+    centers=np.vstack([centers,extra]);rates=np.r_[rates,sharp]
+    np.savez_compressed(out/'actual-transverse-metric-and-normal-symbol-witnesses.npz',time=ray_time,sites=ray_sites,
+                        score=weak,actual=metadata,selected=extra)
+    print('highest observed material metric jump at nearly annihilated normal directions',weak.max(),
+          metadata[np.argmax(weak)],ray_sites[np.argmax(weak)],flush=True)
     nt=11;k=len(rates);shape=(75,83);mesh=material(shape,0.)
     reference,o0=invariants(family.station(0.).actual(mesh),shape)
     H=unit_hodge(o0.H);freq=family.freq;scales=scale_at(freq,H,H,0.)
