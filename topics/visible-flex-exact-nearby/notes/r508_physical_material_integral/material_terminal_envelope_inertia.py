@@ -1,0 +1,108 @@
+"""Float64 inertia probe for a symmetric dilation with two independent physical borders.
+
+The outputs are design data until the factorization rounding and continuous
+radial elimination have both been bounded. This uses the reference cap
+multipliers and their unperturbed metric/source conventions.
+"""
+import argparse
+import bisect
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+from scipy.linalg import cho_factor,cho_solve,ldl,solve
+from material_terminal_form_change import local_table
+from material_terminal_moments import Bank,MomentMeridian,graded_grid
+
+class Arrow(MomentMeridian):
+    def __init__(self,m,p,which,local):
+        super().__init__(m,p)
+        self.which=which;self.local=local
+        self.omega2=(3*np.arange(m+1,dtype=float))**2
+        self.minimumBlockPivot=float('inf')
+        self.columnTotals=np.zeros(4)
+    def element(self,bank,l,r):
+        bank.prepare(l,r,self.p,self.nodes)
+        i=bisect.bisect_right(bank.starts,l)-1
+        j=bisect.bisect_left(bank.starts,r)
+        if i<0 or j<=i:raise ValueError('gap in physical coefficient envelope')
+        fee=self.local(l,r)+np.max([entry[0][2:6] for entry in bank.rows[i:j]],axis=0)
+        a,b,c,d=(fee*(1+1e-12)+1e-140)
+        mix=math.sqrt(a/c)
+        radial=a+mix*b
+        angular=c+b/mix
+        self.columnTotals=np.maximum(self.columnTotals,fee)
+        n=self.m+1;z=list(range(n));p=self.p+1
+        K=[[0. for _ in range(p)] for i in range(p)]
+        F=[0. for i in range(p)];H=np.zeros((2,2));h=r-l
+        for node,w,der,val in zip(self.nodes,self.weights,self.der,self.val):
+            D,S,X,flux,value=self.forms(bank,l+h*node)
+            D[z,z]-=self.which*radial*self.weight
+            X[z,z]-=self.which*(angular*self.omega2+d)*self.weight
+            for i in range(p):
+                F[i]+=w*(der[i]*flux+h*val[i]*value)
+                for j in range(i,p):
+                    K[i][j]-=w*(der[i]*der[j]/h*D+der[i]*val[j]*S+
+                                val[i]*der[j]*S.T+h*val[i]*val[j]*X)
+        for k in range(p-1,1,-1):
+            inputs=np.column_stack([K[j][k].T for j in range(k)]+[F[k]])
+            factor,lower=cho_factor(K[k][k],lower=True,check_finite=False)
+            self.minimumBlockPivot=min(self.minimumBlockPivot,np.min(np.diag(factor))**2)
+            y=cho_solve((factor,lower),inputs,check_finite=False);yf=y[:,k*n:]
+            H-=F[k].T@yf
+            for i in range(k):
+                F[i]-=K[i][k]@yf
+                for j in range(i,k):K[i][j]-=K[i][k]@y[:,j*n:(j+1)*n]
+        return K[0][0],K[0][1],K[1][1],F[0],F[1],H
+
+def diagonal_signs(a):
+    L,D,perm=ldl(a,lower=True,hermitian=True,check_finite=False)
+    negative=0;low=float('inf');k=0
+    while k<len(D):
+        if k+1<len(D) and D[k,k+1]!=0.:
+            eig=np.linalg.eigvalsh(D[k:k+2,k:k+2]);k+=2
+        else:eig=[D[k,k]];k+=1
+        if any(x==0. for x in eig):raise ArithmeticError('zero floating pivot')
+        negative+=sum(x<0. for x in eig);low=min(low,min(abs(x) for x in eig))
+    return int(negative),low
+
+def sweep(bank,rows,which):
+    p,m=6,354;n=m+1
+    E=Arrow(m,p,which,rows)
+    L,R=graded_grid(bank,.000875,.012);nodes=np.r_[L,R[-2::-1]]
+    anchor=bank.head['grid'][bank.head['anchor']]
+    a=.43;j=np.arange(n);anchor_test=(1-a*a)*j*a**np.maximum(0,j-1)
+    K=np.diag(.225620999*3*j*E.weight)
+    C=np.zeros((n,4));C[0,2]=1.
+    H=np.zeros((4,4));neg=0;small=float('inf')
+    for i,(l,r) in enumerate(zip(nodes,nodes[1:])):
+        ll,lr,rr,fl,fr,hh=E.element(bank,l,r)
+        C[:,:2]+=fl;H[:2,:2]+=hh
+        if l==anchor:C[:,3]+=anchor_test
+        block=K+ll;v,lo=diagonal_signs(block);neg+=v;small=min(small,lo)
+        y=solve(block,np.column_stack((lr,C)),assume_a='sym',check_finite=False)
+        H-=C.T@y[:,n:]
+        C=-lr.T@y[:,n:];C[:,:2]+=fr
+        K=rr-lr.T@y[:,:n];K=(K+K.T)*.5
+        if (i+1)%450==0:print(json.dumps(dict(processed=i+1,negative=neg)),flush=True)
+    K+=np.diag(.143429934*3*j*E.weight);C[0,2]-=1.
+    v,lo=diagonal_signs(K);neg+=v;small=min(small,lo)
+    H-=C.T@solve(K,C,assume_a='sym',check_finite=False)
+    return dict(model='P6,.000875,.012,graded',which=which,panels=len(nodes)-1,
+        fieldSize=((len(nodes)-1)*p+1)*n,negative=neg,referencePortSchur=((H+H.T)*.5).tolist(),
+        minRawBlockPivot=small,minInteriorCholeskyPivot=E.minimumBlockPivot,
+        maximumFieldFees=E.columnTotals.tolist(),
+        omitted='cap changes, column perturbations, radial variational defect and rounding of the design factors')
+
+if __name__=='__main__':
+    a=argparse.ArgumentParser();a.add_argument('--clock',type=Path,required=True)
+    a.add_argument('--head',type=Path,required=True);a.add_argument('--bank',type=Path,action='append',required=True)
+    a.add_argument('--low-border',type=Path,action='append',required=True)
+    a.add_argument('--high-border',type=Path,action='append',required=True)
+    a.add_argument('--local',type=Path,required=True)
+    a.add_argument('--which',type=int,choices=[-1,1],required=True);a.add_argument('--out',type=Path,required=True)
+    z=a.parse_args();B=Bank(z.bank,z.clock,z.head,None,z.low_border,z.high_border)
+    if B.starts[0]!=B.head['grid'][0] or B.rows[-1][0][1]!=B.head['grid'][-1]:raise ValueError('incomplete meridian')
+    result=sweep(B,local_table(z.local),z.which);z.out.write_text(json.dumps(result)+'\n');print(json.dumps(result))
+
