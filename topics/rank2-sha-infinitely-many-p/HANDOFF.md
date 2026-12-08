@@ -26,7 +26,7 @@
 
 八件原件位于 /workspace/scratch/6b80cebbbeaf/global-pending/R1315-publish/。完整工作树归档为 /workspace/scratch/6b80cebbbeaf/old-checkout-recovery/active-through-r1314-with-pending-20261208.tgz，共 31992583 字节，SHA256 为 8f4bfe70819f20c29430ced6ee2d19cbae5e25a806566135928e296996375e30。恢复时从原件取 results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md、notes/2026-12-07-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md、scripts/check_odd_conductor_rows_at_253.py、notes/2026-12-08-handoff-through-r1314.md。另四件 results.md、log.md、HANDOFF.md、GAPS.md 只提取 R1315 新内容合入最新远端状态，全量保留后续条目与回执。
 
-[R1352 已审源稿](notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md) 保留判别式五原四元数比值的两个 CM 域与全部旧测试；已核的第七项非零仍未确定两条固定秩二曲线所需的原二阶、三阶矩。登记排队中。
+[R1352 完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md) 已登记，保留判别式五原四元数比值的两个 CM 域与全部旧测试；第七项的非零仍未确定两条固定秩二曲线所需的原二阶、三阶矩。
 
 ### R1352：四阶环面商的原旧测试中两个 CM 域的共同来源
 
