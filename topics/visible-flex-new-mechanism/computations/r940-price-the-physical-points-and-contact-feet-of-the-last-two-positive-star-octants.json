@@ -1,0 +1,14 @@
+{
+  "retained_run": 47949986195,
+  "artifacts": [
+    16118925713,
+    16118314249,
+    16118456983
+  ],
+  "held": [
+    9053,
+    23
+  ],
+  "source": "6b37c0c55596ddf3bfa773a8114741952510d4a1",
+  "new_output": "actual positions, normals, foot parameters of all remaining low-radius contact classes"
+}
