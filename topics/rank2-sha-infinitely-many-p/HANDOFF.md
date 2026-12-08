@@ -51,3 +51,9 @@ R1331、R1334–R1338 全文已逐项核对，R1339 真实相对晶体 Frobenius
 固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。[完整证明](results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。
 
 实际同步：2026-12-08 02:12:25 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **852800ec7354bff4ea7d545f65ab4ed8a4c7b1c4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1334：高斯扭曲对角单位及原 Rankin 提升障碍
+
+实际两张权二曲线的 BF 扭曲对角给同一个非零实二次单位；其完整原类在两条非分裂格上的指定连接像非零，因而不能提升。此权二类与原权一高秩底类的导数比较仍须证明。[完整证明](results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md)。
+
+实际同步：2026-12-08 02:12:28 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52fab38e42371104ffaf4629d837b0bf55c3e6d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
