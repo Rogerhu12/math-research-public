@@ -136,3 +136,8 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 [H4完成档纯读](parameters/read_H040_fixed_free75_total_gradient_field_from_the_completed_441_archive_4f20805d_job.json)参数2009 B/8707b67c16ff4bb50579350b4467dd080d307e54bb3329f100d899d7290ab7ef；既有407 reader单案例直接验证ZIP和原395/407 origin，当前441的发布失败不要求构造未发布run.json或重算。输出current_H040_free75_total_gradient_field_and_search.json由实际执行确定。
 
 447的20目录恢复已实测成功：7817原登记，526固定来源、15本次取回、0数值重算。446初始方向模型恢复失败另列在RUN_LOG和checkpoint，未修改检查条件。R137两仓实际pull时间及规则哈希沿用447，下次真实pull须早于02:40:18.254 UTC。
+
+
+### 449：二十八目录固定原文恢复
+
+另八份已完成bookkeeping目录共475788 B、1148条原记录，均在固定1256228ff0ef0bd5dffff5566b4d5afb287d76b3逐字核验，并对当前主线字节数/Git blob复核。以4606 B位置指针替代，恢复器仅追加2790 B八个静态tuple及20→28说明；原schema、owner、记录、大小、SHA256与Git blob校验不改。新恢复器88540 B/caaf87da1450844f08b4c9bcb5869126fed038c7678f663debb94d31de53443e。确切清单与指针摘要见449 checkpoint，实际28目录运行核验留给下一准备步骤；不把静态签名核对当作执行成功。

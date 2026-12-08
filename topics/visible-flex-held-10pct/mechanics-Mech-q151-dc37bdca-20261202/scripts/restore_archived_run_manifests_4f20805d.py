@@ -114,7 +114,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
 
 
 def restore_catalog_locations(task):
-    """Restore twenty immutable bookkeeping catalogs before their original validators run."""
+    """Restore twenty-eight immutable bookkeeping catalogs before their original validators run."""
     source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
     entries = (
         ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
@@ -157,6 +157,22 @@ def restore_catalog_locations(task):
          581, "9a0d1f545847ea91e9f37b98708695057a3c0efd208339f020e6b887cedca94b", "14e771af81ba8a6413b6393248e6bf1316d66cea"),
         ("results/source_receipts/archived_copied_chronological_node_receipts_second_set_4f20805d.json", 77763, "98c499c4db57b2ceef8c86306850f5c115201ec75b5e86887c3726ae5e793957", "2c82fd0642aa42eb8fcacc9972eb8a97caa3a5bf",
          578, "bfff2bf475bb59e440c852a91e333b97ec2f6864ca4f05945c61e671d81f0f39", "66872412906dcf1e6a413792b0bcc9c09fcae128"),
+        ("results/source_receipts/archived_retained_sources_and_completed_operations_274_01_4f20805d.json", 75937, "ac82cbe5b7211a8530678ecfdacd7cf6c93e3fc6759a75a10524d83df97d9f2c", "a22e4efe65d7e185f13c4243bc1ec16045272422",
+         581, "1ab816316aa20b88dc837bf84e758856e47f350ec23f16896ddb17705c20df1f", "3c149c1b6175e4c4ad6cdb37e90df425d1828b0c"),
+        ("results/source_receipts/archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json", 69078, "6379802bdd3cb4cff6222c48dbf9bc87c5a6f6acffef3ebdc54bd9531465e474", "c1a3db75c52ef001e5c199944b3ea798edd2467f",
+         595, "342b110a67104086e8bc132b212000a3de52f2656de520ba49eee0b4a06c4e0a", "312a48a73b8b2fb5ff9196b1adda7bfa5486e2c4"),
+        ("results/source_receipts/archived_accepted_phase_search_diagnostics_4f20805d.json", 61825, "c03fc61530781839e65cc8b40ad86bd658e5ba389491e4a2a5e9f614077ba40d", "42987aba357654efe5e8609f3dab67062a55c65a",
+         566, "c90f7922180bcfe4d1400bb817efdd7934afd73ade0f30982a2b3c8ad03d7587", "4f2c99195bb2825ae6712389bdecf4180e575e6a"),
+        ("results/source_receipts/archived_workflow_censuses_and_completed_transport_statistics_4f20805d.json", 61433, "af47ada88673787bcae8526f046b0feb4200c3c067e5fb3cd2d9ed7619ce173f", "97f027e575f8638c65aee9fce997efb524efa011",
+         585, "6be502088ccb29632b05950ab3dd1b07639c1f916581be761f9b0fa4ffa52dbd", "2d8133ccc5b13346b9feb8e5a77bee0da48d959d"),
+        ("results/source_receipts/archived_identical_registered_source_copies_270_01_4f20805d.json", 57806, "f950d3f936de4de8a8ab2e52152d86704bbeb64530ad5d8a160f43cc4b45ffa6", "72b8c690e841770bb1664c9e9026e1dea9916ade",
+         574, "1226212c7fb11b506676a851b3c9aa6fd041b759776f19a75ee384fddeb73d27", "fb949b8da4e0a29ad8f66911aaad35a63f07f69f"),
+        ("results/source_receipts/archived_identical_registered_source_copies_270_02_4f20805d.json", 55702, "bff812cfddf9e4d66b737dae7cb08611810079b622d26ab9cc786d87f20bcfdf", "4a51c3d9271286f471191c9ba4da0b881c24c0fd",
+         574, "573895016f837594e33ef51bbf1f0d673a39e7a49c1a895a8c54d39705f2fe37", "37db59b071ba072039fb7f65261aac51f1c6c4e5"),
+        ("results/source_receipts/archived_retired_work_diagnostics_4f20805d.json", 54517, "cd6c926bf9d9713bcdd4772ea91957c6f251e2b24fe4091dcbce6be692135998", "14fbf0f417f72a31dc892f61bfae66088a5d6bac",
+         557, "5a3fbcd0d5da0bddf8e0816f7e27d1f54370ad008d614f353c72ede3bb87db1a", "26148ae84ff2dee52211703571e174cd35578ffc"),
+        ("results/source_receipts/archived_identical_registered_source_copies_270_03_4f20805d.json", 39490, "56c9db9886767d2125938e34f40b40ff461f26b377fac3db4dad643d237fdd59", "c3dd91e001540d80f60e02a561b5d85961c3a42b",
+         574, "cf24ad2c335ccaaff9ee542dbba83a2894ddf685f4843407d39d6768f7028845", "4a8553795503ecb1e561617d838cfec278fa28c8"),
     )
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()
