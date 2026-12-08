@@ -6,14 +6,14 @@ from complete_primal import price_all
 
 class MaterialCones:
     """Local variables S are in the target whitening frame: H_new=L(I+S)L^T, H=L L^T."""
-    def __init__(self,G,band=.018,angular_order=20):
+    def __init__(self,G,band=.018,angular_order=20,all_sites=False):
         self.G=np.asarray(G);self.base,self.H=price_all(self.G,angular_order)
         self.e=float(self.base['whole_table_primal_epsilon'])
         self.Q=np.linalg.inv(np.linalg.cholesky(self.H))
         self.F=self.Q@self.G@self.Q.swapaxes(-1,-2)
         self.eigen,self.U=np.linalg.eigh(self.F);self.band=band
         self.score=np.maximum(self.eigen[:,:,-1]-1,1-self.eigen[:,:,0])
-        self.ids=np.flatnonzero(self.score.max(0)>self.e-band)
+        self.ids=np.arange(len(self.H)) if all_sites else np.flatnonzero(self.score.max(0)>self.e-band)
         self.local=np.full(len(self.H),-1,int);self.local[self.ids]=np.arange(len(self.ids))
 
     def initial(self):
