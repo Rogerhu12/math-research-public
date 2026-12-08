@@ -1,6 +1,6 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "710e36670edecffba024b761737a0cfb5001c80d",
+  "reviewed_commit": "7b36b0a1d721d8fe66f4dca7a7f51c2ce6579f07",
   "entries": [
     {
       "number": 1413,
@@ -10,5 +10,6 @@
       "title": "双原高二进向量的完整四乘积与偶极原检验",
       "summary": "原degree72 D行精确给mass-centered 1/x检验；完整双高输入经2处反对称奇块、3处27项及5处真Gram收缩，留下两even和两odd产品，四个系数全非零。严格Actions证书证明三对rankzero中心质量各非零且精确相消；被2处杀掉的第五候选不保留。各高阶项仍须合算，未把原D bad条件分别传给三对rankzero。"
     }
-  ]
+  ],
+  "sync_reason": "2026-12-08 14:21 UTC: preserve a new actual pull and README diff receipt after the concurrent Contents API branch update; do not duplicate the existing proof."
 }
