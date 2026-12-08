@@ -62,7 +62,20 @@ def main():
         def penalty(i):
             a=rows[i];return (max(max(a['geometry']),a['initial_diameter']/a['cap'],.30/min(a['signed'])),a['registered_global_target_error'])
         index=min(range(1,len(rows)),key=penalty)
-    F=ForwardTorus(p,index);r=F.cap/10
+    F=ForwardTorus(p,index)
+    transfer=rows[index].get('directed_motion_transfer',{})
+    D=float(max(F.cap,transfer.get('whole_initial_diameter_upper',F.cap)))
+    r=float(np.nextafter(D/10,np.inf))
+    names={'c':'core','chart':'chart','shift':'shift','b':'first_mobius','normal_field':'normal_field',
+           'linear':'right_matrix','outer':'outer','return_coeff':'parent_return'}
+    discrepancies=[]
+    for i,j in ((0,0),(1,-1)):
+        original=np.load(p/f'forward-coordinates-and-all-composed-physical-endpoint-fields-{i}.npz')
+        entry={}
+        for a,b in names.items():
+            x=original[a];y=F.data[b][j].reshape(x.shape)
+            entry[a]=dict(bitwise=bool(np.array_equal(x,y)),max_absolute=float(np.max(abs(x-y))))
+        discrepancies.append(entry)
     ts=np.sort(np.r_[F.t,(F.t[:-1]+F.t[1:])/2])
     sites=grid(101,111,.371);marks=[]
     for i,t in enumerate(ts):
@@ -75,7 +88,8 @@ def main():
     inds=set(np.argsort([v['curvature'] for v in marks])[-7:])|set(np.argsort([v['ball_test_witness'] for v in marks])[-7:])
     fine=[measure(F,float(ts[i]),dense,r)[0] for i in sorted(inds)]
     output=dict(index=index,passed_old_sampled_hard_gates=index in valid,step=F.h,r=r,
-                coarse_sites=len(sites),fine_sites=len(dense),times=len(ts),rows=marks,refined=fine)
+                coarse_sites=len(sites),fine_sites=len(dense),times=len(ts),rows=marks,refined=fine,
+                tested_diameter_budget=D,original_endpoint_parameter_comparison=discrepancies)
     (out/'dense-interpolated-torus-contact-witnesses.json').write_text(json.dumps(output,indent=2)+'\n')
     print('actual new closed forward physical family diagnostics',index,F.h,r,len(ts),len(sites),len(fine),len(dense),
           max(v['curvature'] for v in marks+fine),max(v['ball_test_witness'] for v in marks+fine),flush=True)
