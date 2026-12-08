@@ -149,7 +149,7 @@ def optimize(st,c,H0,A0):
         if max(abs(out['H']-H0))>1e-9:continue
         if geometry and (p>=high-2e-6 or out['metric']>limit+1e-7):continue
         if not geometry and (p>limit+1e-7 or out['metric']>=q['metric']-1e-5):continue
-        return z,[geometry,alpha,float(p),out['metric']]
+        return z,[bool(geometry),alpha,float(p),out['metric']]
     return c,None
 
 def check(st,c,A0):
@@ -215,6 +215,6 @@ def main():
         a=np.asarray(rows);return dict(H_range=np.ptp(a[:,1:3],axis=0).tolist(),focal_ball_metric=a[:,3:6].max(axis=0).tolist())
     report=dict(initial=describe(initial),updated=describe(refined),independent=describe(held),signed_motion=motion,
                 actual_directional_derivative_errors=fd,total_steps=sum(map(len,hist)),initial_rows=initial,work_rows=refined,held_rows=held,history=hist)
-    (o/'true-ambient-quadratic-torus-audit.json').write_text(json.dumps(report,indent=1))
+    (o/'true-ambient-quadratic-torus-audit.json').write_text(json.dumps(report,indent=1,default=lambda value:value.item()))
     print('complete independent quadratic geometry and common tensor', {k:v for k,v in report.items() if k not in ('initial_rows','work_rows','held_rows','history')},flush=True)
 if __name__=='__main__':main()
