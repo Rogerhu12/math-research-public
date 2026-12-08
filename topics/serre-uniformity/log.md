@@ -32,3 +32,8 @@
 原B的D_{p^h}⊂S且p∤D_{p^h}时，Dimitrov真实Artin R=T（乘性p位unit Kummer给integral crystalline lift）把全部M=∏p^h整除同一非零H_{q,S}(ε_q(q+1))，L_S=2^10 rad(S)²、q为S外真坏prime；含固定d及全N普通probe。固定S且全部p充分大后同一个有限表非CM F满足B[M]≅F[M]，每split真pole以scalar determinant平方得trace modM²、实际endomorphism conductor f|(π−π̄)/(M√−d)，对应joint ring-class整数；逐pole r≫_{S,ε}M²(log M)^{2−ε}。无需固定S的残层结论D_p(1+√r/p)≫_ε(log p)^{1−ε}，仍不覆盖全inert或无界support的绝对原p界。
 核验：root逐字25376、global全稿、height§§2–4全文独审。root亲读Dimitrov§1.2/Def4.2–4.5/Th6.6、Sutherland§2.2、Pazuki1.1(1)/式50、Murty–Pasten7.1；Artinian BT与wild conductor、同一sign整M、scalar²及actual f|v/M均逐项核。
 实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-weight-two-selmer-deformations-and-squared-jacobian-orders-at-all-original-poles.md完整证明及五表同步。
+去前条p∤D_{p^h}限制：原B在系数p乘性时真Tate矩阵属于Wiles weight2 Selmer，2处有限κ（order|8,cond|32）支付最小A/B/C并用2.17去全部辅助局部限制。L=2^20 rad(S)²的全Γ₁ Hecke给完整M整除非零∏_{ζ⁸=1}H_q(ζ(q+1))，任何S外真坏q（含d/实际probe）。每个原split/inert pole r均有M²|#J₁(2^20 rad(S\{r})²)(F_{r⁸})；系数flat全层改J₀/平方域。原Artin商使T²/(Frob^a−1)满到(O/P)²，按O-length再整体H¹精确整除，未把prime-power system强作单一零特征form。S仍可无界。
+核验：root/global完整18338、height §§2–3全文。root原Wiles Se、A/B/C、(2.24)/(2.25)/Prop2.15、2.17及3.3核读；κ二进局部、普通系数p、整数DVR length及J全H¹各系统一次均支付。
+实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

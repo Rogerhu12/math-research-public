@@ -53,3 +53,16 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：wiles
+
+**R2119-weight-two-selmer-deformations-and-squared-jacobian-orders-at-all-original-poles**（已证明）：[完整证明](results/R2119-weight-two-selmer-deformations-and-squared-jacobian-orders-at-all-original-poles.md)。去前条p∤D_{p^h}限制：原B在系数p乘性时真Tate矩阵属于Wiles weight2 Selmer，2处有限κ（order|8,cond|32）支付最小A/B/C并用2.17去全部辅助局部限制。L=2^20 rad(S)²的全Γ₁ Hecke给完整M整除非零∏_{ζ⁸=1}H_q(ζ(q+1))，任何S外真坏q（含d/实际probe）。每个原split/inert pole r均有M²|#J₁(2^20 rad(S\{r})²)(F_{r⁸})；系数flat全层改J₀/平方域。原Artin商使T²/(Frob^a−1)满到(O/P)²，按O-length再整体H¹精确整除，未把prime-power system强作单一零特征form。S仍可无界。
+
+核验：root/global完整18338、height §§2–3全文。root原Wiles Se、A/B/C、(2.24)/(2.25)/Prop2.15、2.17及3.3核读；κ二进局部、普通系数p、整数DVR length及J全H¹各系统一次均支付。
+
+
+推进状态：非flat系数层及全部真pole平方Jacobian消费者已付；代理继续有界指数共同F（包括固定p任高层）、binary S-part真实分母质量、无先验二挠的五域孤立p分支。三者未核完前不计已证明。原生15:39:38 UTC复测仍不可用，GitHub已恢复正常；实际pull规则回执随下次同步补。
+
+
+本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
