@@ -17,7 +17,7 @@ from matched_compact_condensation import load_zip
 from matched_physical_null_charts import samples
 
 
-def selected_cells(raw):
+def selected_cells(raw,channels=(3,4)):
     if raw[:10] != b'MTERM001'+bytes((8,4)):
         raise ValueError('wrong row bank')
     pos=10
@@ -30,7 +30,7 @@ def selected_cells(raw):
             for t in range(4):
                 n,=struct.unpack_from('<H',raw,pos)
                 pos+=2
-                if ch in (3,4):
+                if ch in channels:
                     cs[ch,t]=np.frombuffer(raw,'<f8',count=n,offset=pos)
                 pos+=8*n
         yield offset,(l,r,eps,cs)
@@ -91,7 +91,7 @@ def triangle_mean(a,b,c,wa,wb,wc):
     return np.exp(1j*a)*out
 
 
-def run(area,part,nparts,nangle):
+def run(area,part,nparts,nangle,orders=None):
     arc=np.load(area/'graded-physical-charts.npz')
     nodes=arc['nodes']
     count=len(nodes)-1
@@ -104,7 +104,7 @@ def run(area,part,nparts,nangle):
     coords=np.arange(nangle+1)*(2*np.pi/nangle)
     dx=2*np.pi/nangle
     mirror=(-np.arange(nangle+1))%nangle
-    orders=[(47,47),(47,48),(139,139),(355,355),(355,354),(3359,3359),
+    if orders is None: orders=[(47,47),(47,48),(139,139),(355,355),(355,354),(3359,3359),
             (47,-47),(355,-355)]
     totals=np.zeros((len(orders),2),complex)
     signed_volume=0.
