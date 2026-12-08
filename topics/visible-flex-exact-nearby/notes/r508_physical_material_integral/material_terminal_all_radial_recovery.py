@@ -161,7 +161,7 @@ def add_shell(H,left,right,G):
     return H*UP,left*UP,right*UP
 
 
-def flux_recover(B,G,C,measured,h,H,lprice,rprice,split=None):
+def flux_recover(B,G,C,measured,h,H,lprice,rprice,split=None,carried=None,return_terms=False):
     n=N
     w,iw,u,K,J,W=[G[k] for k in ('w','iw','u','K','J','W')]
     amin=G['amin'];inv=UP/amin;E=G['E']*UP
@@ -210,11 +210,19 @@ def flux_recover(B,G,C,measured,h,H,lprice,rprice,split=None):
     energy=(1.07889e-8+np.sqrt(h)*STEP_XI*2.4*LAMBDA*G['shell'])*UP
     U0=(main+inv*n*de*np.sqrt(h/3)*energy)/invratio*UP
     if invratio>absorb:U0=min(U0,main/(invratio-absorb)*UP)
-    g1=min(n*fp,200*gpWide)+E*H2+(e1+2*n*de)*H1
-    g1+=e0*H2+2*e1*H1+e2*H0+(C[0,2]+2*n*da)*U0
+    a1=(C[0,2]+2*n*da)*UP
+    g10=(min(n*fp,200*gpWide)+E*H2+(e1+2*n*de)*H1
+         +e0*H2+2*e1*H1+e2*H0)*UP
+    g1=g10+a1*U0
     r1=min(n*n*D*H1,d0*H3+2*d1*H2+d2*H1+n*n*dd*H1)
-    r1+=n*n*de*U0+n*V*H0
+    r10=(r1+n*V*H0)*UP
+    r1=r10+n*n*de*U0
     U1=((lprice[1]+rprice[1])/h+inv*(2*g1+n*intV+.5*h*r1))/invratio*UP
+    if return_terms:
+        return dict(U0=U0,U1=U1,de=de,H0=H0,g0=g0,g10=g10,a1=a1,
+                    r0=r0,r10=r10,iv=intV,A=G['Amax'],amin=amin,h=h)
+    if carried is not None:
+        U0=min(U0,carried[0]);U1=min(U1,carried[1])
     st=iw*iw*(U1+u*H1)*UP;tt=iw*iw*(H2+u*U0)*UP
     other=2*E*st+G['D0']*tt+J*(2*K+3*pkF/W)*(1.54*iw*U0+.72*iw*H1+H0)
     other+=iw*iw*ft+n*xcorr*iw*iw*H1
@@ -312,18 +320,64 @@ def inventory(root,notes,bank):
     return nodes,items
 
 
-def evaluate(nodes,items,angle,angle_l2,ends,out):
+def transport_pressure(nodes,items,angles,l2,ends,caps):
+    """Carry the signed pressure in both directions with a reset at every face."""
+    n=N
+    terms=[];edge_norm=np.zeros((4119,2));old=np.zeros((4119,2))
+    for i,t in enumerate(items):
+        h=nodes[i+1]-nodes[i]
+        H,le,ri=add_shell(np.minimum(angles[i],l2[i]),ends[i],ends[i+1],t['G'])
+        b=flux_recover(t['B'],t['G'],np.array(t['C']),t['F'],h,H,le[0],ri[0],t['split'],return_terms=True)
+        terms.append(b);old[i]=[b['U0'],b['U1']]
+        edge_norm[i]=[le[0,0],ri[0,0]]
+    for k,direction in enumerate((1,-1)):
+        i=0 if k==0 else 4118
+        b=terms[i]
+        # Upper cut normalizers, from the actual R597 w,rho,|d| intervals.
+        De=(.000712,.000128)[k]
+        u=De*caps[k]['slope']*UP;v=De*caps[k]['angularSlope']*UP
+        r=(b['A']*u+b['g0'])*UP
+        z=(b['A']*v+b['a1']*u+b['g10'])*UP
+        for i in range(i,4119 if direction==1 else -1,direction):
+            b=terms[i];h=b['h'];de=b['de'];amin=b['amin']
+            R0=r+h*b['r0']+b['iv']
+            # First use an already valid in-cell bound, then absorb the
+            # pressure's angular commutator whenever its denominator is positive.
+            old_u,old_v=old[i]
+            u=min(old_u,(R0+b['g0']+h*n*de*old_u)*UP/amin)
+            denom=amin-h*n*de*UP
+            if denom>0:u=min(u,(R0+b['g0'])*UP/denom)
+            rr=(R0+h*n*de*u)*UP
+            zz=(z+h*(b['r10']+n*n*de*u)+n*b['iv'])*UP
+            v=min(old_v,(zz+b['g10']+b['a1']*u)*UP/amin)
+            old[i]=[u,v]
+            # The angular pressure itself is continuous before the change of
+            # frozen reference. Never propagate a ratio of radial ellipticities.
+            r=min(rr,(b['A']*u+b['g0'])*UP)
+            z=min(zz,(b['A']*v+b['g10']+b['a1']*u)*UP)
+            j=i+direction
+            if 0<=j<4119:
+                e=1 if direction==1 else 0
+                same=min(edge_norm[i,e],edge_norm[j,1-e])
+                change=n*(de+terms[j]['de'])*same*UP
+                r=(r+change)*UP;z=(z+n*change)*UP
+    return old
+
+
+def evaluate(nodes,items,angle,angle_l2,ends,out,cap_data=None):
     if angle.shape!=(4119,4,3) or angle_l2.shape!=angle.shape or ends.shape!=(4120,4,3):
         raise ValueError('incomplete angular or endpoint norms')
     if np.any(ends<0) or np.any(~np.isfinite(ends)):raise ValueError('unpriced endpoint')
     fields=np.zeros((4119,4,8));total=fields.copy()
     diagnostics=[]
+    carried=transport_pressure(nodes,items,angle,angle_l2,ends,cap_data) if cap_data is not None else None
     for i,t in enumerate(items):
         b,g=t['B'],t['G'];co=np.array(t['C'])
         h=nodes[i+1]-nodes[i]
         H,le,ri=add_shell(np.minimum(angle[i],angle_l2[i]),ends[i],ends[i+1],g)
         sup,_,_=add_shell(angle[i],ends[i],ends[i+1],g)
-        rad,test,extra=flux_recover(b,g,co,t['F'],h,H,le[0],ri[0],t['split'])
+        rad,test,extra=flux_recover(b,g,co,t['F'],h,H,le[0],ri[0],t['split'],
+                                    carried=None if carried is None else carried[i])
         U0,U1,ss,st,tt=rad
         other,fixed,amp,aux=extra
         hsrest=None
