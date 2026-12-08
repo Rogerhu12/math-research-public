@@ -1,30 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "654516fd70f55e82aafa3a06a3b91bacd5049297",
+  "reviewed_commit": "13666040856b0a500586576c10e2af1c75b61552",
   "entries": [
     {
-      "number": 1373,
-      "source": "notes/2026-12-08-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md",
-      "source_blob": "1a9ae48564bde55952b796c0966e254221a0725d",
-      "result": "results/R1373-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md",
-      "title": "原中央第三位在纯虚 CM 图上的完整二次迹",
-      "summary": "在全部原旧标记上隔离唯一极系数，证明精确 Fourier 交换并计算纯虚 CM 图的全部极点留数。带 Teich 权的真实代数迹保留中央项和两个端点；仅用水平阶一、二的整 Selmer 行给端点深度，不套用非法高阶整性范围。"
+      "number": 1376,
+      "source": "notes/2026-12-08-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md",
+      "source_blob": "de32bd694d4cfd246a42de1b85a5ba0cc1f879a7",
+      "result": "results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md",
+      "title": "原秩二曲线的精确权二十六值及通常 11、13 主部有限",
+      "summary": "先证有理性和固定整数格，再以完整原始 Euler 系数及有理向外区间严格算得 H_D(12)=348136901387680204800，在 11、13 处的估值恰为二。普通及惰素原通常 Selmer 比较的具体条件逐项核清，参考值 L(E5625,1)/Ω⁺=3 另有独立整数证书，遂得两个整个通常主部有限；未计算其阶，也未断言无穷多个素数。"
     },
     {
-      "number": 1374,
-      "source": "notes/2026-12-08-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md",
-      "source_blob": "770f9f56613d3be1e7c68bdfc83d2ebf4374de7f",
-      "result": "results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md",
-      "title": "固定秩二 Eisenstein 族在全部惰素代数权的原 signed 比",
-      "summary": "Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在 K_p 上的整同构消去共同局部周期而保留全部阶乘和 Euler 因子。得到每个大惰素处同一高值比的精确估值斜率，原通常主部不有限迫 H_D(p+1) 至少含 p⁴；另给固定代数标记族及完整 PF 系数公式。"
+      "number": 1377,
+      "source": "notes/2026-12-08-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md",
+      "source_blob": "380de2bd0711f6f31262c3b932d99a0d361ace30",
+      "result": "results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md",
+      "title": "惰素参考周期的绝对估值与所有对角首位",
+      "summary": "对固定 Picard–Fuchs 的两个超几何解逐个 p 幂区块控分母，得到全部次数的缩放整性及两阶乘二项式首位。参考曲线在无进位指标上的估值精确，原 signed 比据此给所有 k 的原角投影深度；通常主部不有限迫整份原 μ_(p+1) 平均含 p⁴。"
     },
     {
-      "number": 1375,
-      "source": "notes/2026-12-08-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md",
-      "source_blob": "c89684d54a9279ee611d0408aa729e89a424d6d9",
-      "result": "results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md",
-      "title": "同一对角高中心值在全部普通分裂素数的通常 Selmer 下界",
-      "summary": "原 Katz 测度的完整插值与 Agboola–Howard 的同一通常分量给 v_p H_D(k(p−1))≥h_p(1+v_p k)，h_p 至少为整个有理通常 Selmer 余秩；k=p^j 的最终斜率精确为 h_p。参考曲线的有理三挠排除普通异常，所有该权值均为单位，遂与惰素接口覆盖同一固定序列的全部大素数。"
+      "number": 1378,
+      "source": "notes/2026-12-08-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md",
+      "source_blob": "3cffec01716afbcee1e093daa2affe7af5fd2a98",
+      "result": "results/R1378-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md",
+      "title": "原 CM 截面的精确三阶接触及全部好约化类型的邻权",
+      "summary": "独立整数区间证得 H_D(3)=629856，故同一固定全标记代数截面 F_D(t)=−t³/559872+O(t⁶)。对全部惰素推得移三角的所有 k 双二项式首位与精确塔估值；普通素同一移角 Katz 系的全部权值为单位，并明确保留它与原通常 Selmer 零角的区别。"
     }
   ]
 }
