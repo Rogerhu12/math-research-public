@@ -1,5 +1,9 @@
 name: Certify all remote normal contacts of the complete current initial torus
 on:
+  workflow_run:
+    workflows: ['Bound the entire latest initial torus through an intrinsic cover and exact width']
+    branches: [main]
+    types: [completed]
   push:
     branches: [main]
     paths: ['topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net.json']
@@ -8,6 +12,7 @@ permissions:
   actions: read
 jobs:
   verify_and_evaluate:
+    if: github.event_name == 'push' || (github.event.workflow_run.workflow_id == 446207223 && github.event.workflow_run.event == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_number == 1 && github.event.workflow_run.run_attempt == 1)
     runs-on: ubuntu-24.04
     timeout-minutes: 190
     env:
@@ -24,6 +29,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_eliminate_remote_bottlenecks_of_the_new_initial_torus_by_its_directed_whole_surface_position_and_normal_net.cpp
             /topics/visible-flex-new-mechanism/scripts/r940_eliminate_remote_bottlenecks_of_the_new_initial_torus_by_its_directed_whole_surface_position_and_normal_net.py
             /topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net.json
+            /topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net-source-identities.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -33,7 +39,14 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           from pathlib import Path
-          cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net.json').read_text())
+          event=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+          if 'workflow_run' in event:
+              cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net-source-identities.json').read_text())
+              if int(event['workflow_run']['workflow_id'])!=cfg['source_workflow']:
+                  raise ValueError('wrong completed physical source workflow')
+              cfg['source_run']=int(event['workflow_run']['id'])
+          else:
+              cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/opposite-foot-test-on-the-new-whole-initial-material-net.json').read_text())
           for name,sha in cfg['sources'].items():
               actual=subprocess.check_output(['git','hash-object','topics/visible-flex-new-mechanism/scripts/'+name],text=True).strip()
               if actual!=sha:raise ValueError((name,sha,actual))

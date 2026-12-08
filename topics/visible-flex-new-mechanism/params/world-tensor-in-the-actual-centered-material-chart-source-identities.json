@@ -1,0 +1,9 @@
+{
+  "source_workflow": 446207225,
+  "source_workflow_name": "Evaluate the complete material torus in its globally certified centered-distance chart",
+  "root_physical_run": 48180737026,
+  "sources": {
+    "r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric.py": "33c6625278297e3fb80b7627d80efb582d919de4",
+    "r940_move_the_complete_torus_in_material_coordinates_by_the_true_log_gram_normal_equations_and_both_finite_curvature_cones.py": "092e370287687a92d29442e6971736566b598baa"
+  }
+}

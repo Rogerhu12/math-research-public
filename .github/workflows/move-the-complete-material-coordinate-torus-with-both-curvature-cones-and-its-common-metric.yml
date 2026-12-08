@@ -1,5 +1,9 @@
 name: Move the whole torus in material space under both finite curvatures and one shared metric
 on:
+  workflow_run:
+    workflows: ['Evaluate the complete material torus in its globally certified centered-distance chart']
+    branches: [main]
+    types: [completed]
   push:
     branches: [main]
     paths: ['topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart.json']
@@ -8,6 +12,7 @@ permissions:
   actions: read
 jobs:
   verify_and_evaluate:
+    if: github.event_name == 'push' || (github.event.workflow_run.workflow_id == 446207225 && github.event.workflow_run.event == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_number == 1 && github.event.workflow_run.run_attempt == 1)
     runs-on: ubuntu-24.04
     timeout-minutes: 190
     env:
@@ -24,6 +29,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_complete_torus_in_material_coordinates_by_the_true_log_gram_normal_equations_and_both_finite_curvature_cones.py
             /topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart.json
+            /topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart-source-identities.json
             /topics/visible-flex-new-mechanism/scripts/r940_use_six_signed_distance_values_to_register_every_material_of_a_reached_parallel_torus_by_one_global_C2_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_all_49_true_torus_material_slices_with_both_rolling_feet_first_and_real_affine_local_world_and_registration_fields.py
@@ -87,7 +93,14 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           from pathlib import Path
-          cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart.json').read_text())
+          event=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+          if 'workflow_run' in event:
+              cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart-source-identities.json').read_text())
+              if int(event['workflow_run']['workflow_id'])!=cfg['source_workflow']:
+                  raise ValueError('wrong completed physical source workflow')
+              cfg['source_run']=int(event['workflow_run']['id'])
+          else:
+              cfg=json.loads(Path('topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart.json').read_text())
           for name,sha in cfg['sources'].items():
               actual=subprocess.check_output(['git','hash-object','topics/visible-flex-new-mechanism/scripts/'+name],text=True).strip()
               if actual!=sha:raise ValueError((name,sha,actual))
