@@ -1,0 +1,113 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 482,
+  "previous_increment": {
+    "ref": "a7ed9e1b87ec94ef3cf4e414d2243983dcab928e",
+    "path": "notes/batch481_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 7324,
+    "sha256": "aa1140099b7467db637aa230cd750b2e71b59c4c99816688a388224cef4f517b",
+    "git_blob": "1c591456c3908b5bd041183cb0e7d0cd31aed96c"
+  },
+  "receipt": {
+    "path": "results/source_receipts/H060_F51_actual_geometry_and_retained_material_work_482_4f20805d.json",
+    "bytes": 6548,
+    "sha256": "1cd9f44fdc715e719f138a63b3f5dd22f1156cf3b683591d476282912d1e7794",
+    "git_blob": "2e41c0f0ad6588c07f46d76bf5ab71469a552759"
+  },
+  "science_files": [
+    {
+      "path": "parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d.json",
+      "bytes": 1565,
+      "sha256": "ca577e01a3465f90159e7703d3571652e87b15733ffb5f553b4ad6a195afa7b7",
+      "git_blob": "37fff216b6ae7d427e817085df7dab94ddb80c8d"
+    },
+    {
+      "path": "parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d_job.json",
+      "bytes": 465,
+      "sha256": "196a79662e93009bf04bcf02741d626e5e7900c57ba6a7f3f9a8bacc3facae40",
+      "git_blob": "40f92921c5a01e3fc9cca79a7583e23648b66368"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 601,
+    "sha256": "4b141102c4affc44a71e948755fbd036b0071c853d7d9603569c2e6b3a79b904",
+    "git_blob": "752a544be3ba0bae19d88085809ab5ccd340164f"
+  },
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99494,
+      "sha256": "cf688db7f42fec94536c9ad8f2825fb66386479bc35e05c4896becb1fd5f9c69",
+      "git_blob": "9800f5722eaad69f7087b7d76e895dc7f707fa9a",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 15311,
+      "sha256": "7395f6c4f8560dc7ae108c54765f2f5bb6b0ca484d08a0a2a9eab62445f9e7ea",
+      "git_blob": "1332e48fec6e8287cf790985a74ca977d133be8c"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 21751,
+      "sha256": "437c0aef7efc1107b21c75e04123d56401729d6ecd50165106af66faec1eed74",
+      "git_blob": "fc29f05578683c623823037c6c3007092d45f882"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 2907,
+      "sha256": "e0eb6232185d2c83a338a84747f38d6fc6c75b9851027619f4f38b43624010c4",
+      "git_blob": "1be1f544c8de27c52dd54b3f4ab5ab33dbc32ff6"
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:35:00Z"
+  },
+  "baseline": {
+    "commit": "a7ed9e1b87ec94ef3cf4e414d2243983dcab928e",
+    "engineering_tree": "f23e58bc57b6633e070bb9f705baea7237f19a56",
+    "engineering_bytes": 199648831,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "physical_source_archive": {
+    "run_id": 48027660136,
+    "job_id": 147344422693,
+    "source_commit": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11",
+    "archive_id": 16175186061,
+    "archive_name": "q151-extension-48027660136-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
+    "archive_bytes": 69864713,
+    "archive_sha256": "44521afcef48f1e3b6a345c978e413382c7b1e50123ad511a068941b97264939"
+  },
+  "new_execution": null,
+  "remaining": [
+    "Read real archives and finish the seven original held-field convergence gaps plus the two necessary H080 neighbor checks.",
+    "Bind the saved H040 same-archive pure reader only after the real 471 archive is available.",
+    "Finish the future H040 radius-only continuation and exact native member access, then bind only an actually read current field.",
+    "Use H020 new-pair selection only after the actual current 480 result has been read."
+  ],
+  "continue_from": "Wait for actual original F51 pure readback, bind its exact restore record to the same existing physical worker; preserve all newly saved columns and material accumulator."
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "q151-actual-H060-F51-received-archive-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 482,
+  "physical_archive": {
+    "run_id": 48027660136,
+    "job_id": 147344422693,
+    "source_commit": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11",
+    "archive_id": 16175186061,
+    "archive_name": "q151-extension-48027660136-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
+    "archive_bytes": 69864713,
+    "archive_sha256": "44521afcef48f1e3b6a345c978e413382c7b1e50123ad511a068941b97264939"
+  },
+  "actual_publication": "372b78e453d4a0527c7a838de98a1e285cd80aeb",
+  "source_documents": [
+    {
+      "path": "results/runs/48027660136/extension-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak/run.json",
+      "bytes": 23352,
+      "sha256": "88bd996a5ba95a03a9ad81133e631dca7a3ca44c8e80478899411c3ff0a1b070",
+      "git_blob": "1d11407e3bce561f175a1a0c9c4daf1ede0de158",
+      "ref": "372b78e453d4a0527c7a838de98a1e285cd80aeb"
+    },
+    {
+      "path": "results/runs/48027660136/extension-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak/output/H060_F51_search_stop.json",
+      "bytes": 4162,
+      "sha256": "d0576b0149bc4626955c7f4c51d87986d9dd0c2672ed010272ceec888473bc0d",
+      "git_blob": "024aa16443b456aef54c1c05d802c841e18403d5",
+      "ref": "372b78e453d4a0527c7a838de98a1e285cd80aeb"
+    },
+    {
+      "path": "results/runs/48027660136/extension-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak/output/H060_F51_search_origin.json",
+      "bytes": 1638,
+      "sha256": "10f1c4414b244db485381cc06e365dd1767374d4719d51392faafe6857502aaa",
+      "git_blob": "bfa472768dac29d4f68410bdfba1b106109b6a92",
+      "ref": "372b78e453d4a0527c7a838de98a1e285cd80aeb"
+    },
+    {
+      "path": "results/runs/48027660136/extension-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak/output/F51/geometry/H060_F51_geometry_and_natural_border.json",
+      "bytes": 19448,
+      "sha256": "c815a8ba059d43ce9ba9a1ae0614430043a8377923843da83f30f020b21fb7b1",
+      "git_blob": "5540349f6914cd1c18a558bd0047d1715a72caa4",
+      "ref": "372b78e453d4a0527c7a838de98a1e285cd80aeb"
+    }
+  ],
+  "physical_execution": {
+    "source_commit": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11",
+    "case": "H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
+    "run_id": 48027660136,
+    "job_id": 147344422693,
+    "attempt": 1,
+    "script_sha256": "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7",
+    "solver_step": "failure",
+    "stop_type": "TimeoutError",
+    "stop_error": "The most recent source tiles and actual accepted field are retained"
+  },
+  "saved_geometry": {
+    "phase_count": 24,
+    "source_directional_work": {},
+    "stage": "embedded parent and natural border only",
+    "retained_coordinates": "Original 4203 physical and 4197 allowed coordinates are kept; add 24 registered phase directions for 4227/4221.",
+    "array_files_in_git": false
+  },
+  "saved_new_material_work": {
+    "path": "F51/material/g5t8192_F51_added_work.npz",
+    "bytes": 2623,
+    "npy_raw_payload_sha256": {
+      "metadata.npy": "0388ce0a522dd17a3f350675db3a77ef408e444ac888467e242ec38f68b5e468",
+      "totals.npy": "123c563c56fe81050fdbf1703d27b27d4f42050eee20f98716c5c61a5a0b7ad1"
+    },
+    "sha256": "f737f0a9f1b67a2e33e8d8ce5f0ba9cbcddaff22ed31b3b6f0f1e174d277d6f9",
+    "done": null,
+    "total": null,
+    "cursor_status": "Actual cursor is inside the signed NPZ and will be read by the original pure reader; the small run receipt alone gives no count.",
+    "new_accepted_field": "No F51 accepted-field output is listed in this actual run receipt; no new residual or strain result is claimed."
+  },
+  "reader": {
+    "source": {
+      "path": "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "bytes": 49323,
+      "sha256": "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf",
+      "git_blob": "8d9cca47d0d14a0ed44c35695fbd7fdf075a44ea",
+      "ref": "77eb0b1917dec8bf22c4ef96adac1157427cd714"
+    },
+    "request": {
+      "path": "parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d.json",
+      "bytes": 1565,
+      "sha256": "ca577e01a3465f90159e7703d3571652e87b15733ffb5f553b4ad6a195afa7b7",
+      "git_blob": "37fff216b6ae7d427e817085df7dab94ddb80c8d"
+    },
+    "job": {
+      "path": "parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d_job.json",
+      "bytes": 465,
+      "sha256": "196a79662e93009bf04bcf02741d626e5e7900c57ba6a7f3f9a8bacc3facae40",
+      "git_blob": "40f92921c5a01e3fc9cca79a7583e23648b66368"
+    },
+    "purpose": "Read the completed physical archive, verify its real job and outer producer, original parent, saved geometry, material work, exact current field if present, and original convergence quantities. Emit the original continuation record only when saved-work checks pass.",
+    "new_material_integrals": 0,
+    "new_equilibria": 0,
+    "actual_execution_received": false
+  },
+  "remaining_gap": {
+    "quantity": "H060 fixed/free 80 degree common-G5 middle maximum absolute membrane strain",
+    "previous_adjacent_relative_difference": 0.020489539216659122,
+    "acceptance": 0.02,
+    "status": "still open; the geometry/source-work timeout is not a new converged field"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:35:00Z"
+  },
+  "next": "Continue the same F51 work from the exact actual pure-read restore record. Retain all 24 new geometric/natural columns and the saved new material-work accumulator; do not recompute accepted old sources.",
+  "scope": "Only one readback job is requested. All other current physical jobs and all accepted report numbers remain as before."
+}

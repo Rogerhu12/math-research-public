@@ -1,43 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 480,
+  "batch": 482,
   "jobs": [
     {
-      "name": "H080-soft-free265-use-five-donor-proposals-with-current-gradient",
-      "script": "contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+      "name": "read-H060-F51-actual-saved-geometry-and-incremental-source-work",
+      "script": "read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+        "{task}/parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d.json",
         "--plan-sha256",
-        "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb",
-        "--cache",
-        "{cache}",
+        "ca577e01a3465f90159e7703d3571652e87b15733ffb5f553b4ad6a195afa7b7",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
-      ]
-    },
-    {
-      "name": "H020-soft-free295-seven-steps-1282-tiles-with-exact-native-cycle",
-      "script": "contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.json",
-        "--plan-sha256",
-        "90ce690aead36b047554b4fb35be1b3d16814ee688a2f0bf045da52501c68947",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
       ]
     }
   ]

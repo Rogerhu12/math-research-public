@@ -93,3 +93,7 @@ Mech-q151-4f20805d-20261202：265以原unpack核旧bank全payload，在独立epo
 H2后继仅对新建组在原已积分有效候选中选最小实测成对总功，原姿态、约束、Armijo、gtol和2%门保持；旧组/当前1282块仍走原首个合格点规则。新增源、无实际archive的模板及限制见[481来源](results/source_receipts/future_measured_pair_selection_and_actual_return105_readback_sources_481_4f20805d.json)。当前480两个物理job继续运行，master不变。
 
 H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，原严格兼容算术和科学检查保持，基线沿用实际26步/726块。旧452 probe不冒充471；无新诊断或物理派发。超大小证据仅留artifact并给双哈希小摘要，不拆API大文本。规则run48067951205第二次实际双pull为13:55:02.781349/13:55:10.966048 UTC，三README签名不变。
+
+## 482：接收H6 F51真实几何与未完材料工作
+
+468实际run48027660136/job147344422693已结束，13:56:48生成ZIP16175186061，69864713 B/SHA256 44521afc…。真实stop为TimeoutError；24新增几何列和自然边界已保存，g5t8192新增方向材料工作NPZ2623 B/f737f0a9…，游标在数组中，当前不猜已完成块数。没有新F51平衡场/应变通过声明。现仅绑定原49323 B/130abd9c…纯读，核真实保存工作并输出可续记录；不重算旧4197场。[实际来源](results/source_receipts/H060_F51_actual_geometry_and_retained_material_work_482_4f20805d.json)。

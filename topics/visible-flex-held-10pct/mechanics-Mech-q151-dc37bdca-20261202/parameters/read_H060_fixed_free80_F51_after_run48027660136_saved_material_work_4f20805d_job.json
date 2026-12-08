@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-actual-saved-geometry-and-incremental-source-work",
+  "script": "read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d.json",
+    "--plan-sha256",
+    "ca577e01a3465f90159e7703d3571652e87b15733ffb5f553b4ad6a195afa7b7",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
