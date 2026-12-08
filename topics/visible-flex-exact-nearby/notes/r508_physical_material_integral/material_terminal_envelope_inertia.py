@@ -16,9 +16,9 @@ from material_terminal_form_change import local_table
 from material_terminal_moments import Bank,MomentMeridian,graded_grid
 
 class Arrow(MomentMeridian):
-    def __init__(self,m,p,which,local):
+    def __init__(self,m,p,which,local,complete=None):
         super().__init__(m,p)
-        self.which=which;self.local=local
+        self.which=which;self.local=local;self.complete=complete
         self.omega2=(3*np.arange(m+1,dtype=float))**2
         self.minimumBlockPivot=float('inf')
         self.columnTotals=np.zeros(4)
@@ -33,6 +33,13 @@ class Arrow(MomentMeridian):
         radial=a+mix*b
         angular=c+b/mix
         self.columnTotals=np.maximum(self.columnTotals,fee)
+        charges=None
+        if self.complete is not None:
+            levels,aux,correction=self.complete
+            index=np.searchsorted(levels,l)
+            if index==len(aux) or levels[index]!=l or levels[index+1]!=r:raise ValueError('different radial reconstruction')
+            radial,angular,d=aux[index]
+            if self.which<0:charges=correction[index]
         n=self.m+1;z=list(range(n));p=self.p+1
         K=[[0. for _ in range(p)] for i in range(p)]
         F=[0. for i in range(p)];H=np.zeros((2,2));h=r-l
@@ -45,6 +52,9 @@ class Arrow(MomentMeridian):
                 for j in range(i,p):
                     K[i][j]-=w*(der[i]*der[j]/h*D+der[i]*val[j]*S+
                                 val[i]*der[j]*S.T+h*val[i]*val[j]*X)
+        if charges is not None:
+            for k,(c0,c2,c4) in enumerate(charges):
+                K[k][k][z,z]-=self.weight*(c0+self.omega2*(c2+self.omega2*c4))
         for k in range(p-1,1,-1):
             inputs=np.column_stack([K[j][k].T for j in range(k)]+[F[k]])
             factor,lower=cho_factor(K[k][k],lower=True,check_finite=False)
@@ -67,13 +77,15 @@ def diagonal_signs(a):
         negative+=sum(x<0. for x in eig);low=min(low,min(abs(x) for x in eig))
     return int(negative),low
 
-def sweep(bank,rows,which):
+def sweep(bank,rows,which,complete=None,cut=None):
     p,m=6,354;n=m+1
-    E=Arrow(m,p,which,rows)
+    E=Arrow(m,p,which,rows,complete)
     L,R=graded_grid(bank,.000875,.012);nodes=np.r_[L,R[-2::-1]]
+    if complete is not None:nodes=complete[0]
     anchor=bank.head['grid'][bank.head['anchor']]
     a=.43;j=np.arange(n);anchor_test=(1-a*a)*j*a**np.maximum(0,j-1)
     K=np.diag(.225620999*3*j*E.weight)
+    if cut is not None:K+=np.diag(which*cut[0]*np.sqrt(1+9*j*j)*E.weight)
     C=np.zeros((n,4));C[0,2]=1.
     H=np.zeros((4,4));neg=0;small=float('inf')
     for i,(l,r) in enumerate(zip(nodes,nodes[1:])):
@@ -87,6 +99,7 @@ def sweep(bank,rows,which):
         K=rr-lr.T@y[:,:n];K=(K+K.T)*.5
         if (i+1)%450==0:print(json.dumps(dict(processed=i+1,negative=neg)),flush=True)
     K+=np.diag(.143429934*3*j*E.weight);C[0,2]-=1.
+    if cut is not None:K+=np.diag(which*cut[1]*np.sqrt(1+9*j*j)*E.weight)
     v,lo=diagonal_signs(K);neg+=v;small=min(small,lo)
     H-=C.T@solve(K,C,assume_a='sym',check_finite=False)
     return dict(model='P6,.000875,.012,graded',which=which,panels=len(nodes)-1,
@@ -105,4 +118,3 @@ if __name__=='__main__':
     z=a.parse_args();B=Bank(z.bank,z.clock,z.head,None,z.low_border,z.high_border)
     if B.starts[0]!=B.head['grid'][0] or B.rows[-1][0][1]!=B.head['grid'][-1]:raise ValueError('incomplete meridian')
     result=sweep(B,local_table(z.local),z.which);z.out.write_text(json.dumps(result)+'\n');print(json.dumps(result))
-
