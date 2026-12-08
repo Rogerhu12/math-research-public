@@ -170,3 +170,5 @@
 - [第18闭球五个区间真足与反足直径](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)
 
 - 已证明：[精确cardinal细分与全盘正Jacobian](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：612→2244空间含旧完整Q；有理细分/末浮误分账，正det与恒等领给全局C²逆，无需近恒等导数。
+
+- 第18冻结物的极盘五个真实位置已严格排除原d，并将必要d窗收至[9.285656508598,9.286520124050]。新窗宽.000863615452，全reach下界仍缺。[有向回执](results/R940-an-interval-enclosure-of-the-actual-outer-pole-chords-tests-the-diameter-selected-before-curved-mesh-refinement.md)。
