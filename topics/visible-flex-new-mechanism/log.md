@@ -432,3 +432,5 @@
 - 2026-12-08 10:09:11 UTC root：按根§15撤本轮41/87KB可重算全JSON回执，notes保全部结论/脚本/参数/run/artifact/SHA，原工件无删且无历史改写；统一本轮公式为$记法，纯材料后继48035783889只等真实上游。
 
 - 2026-12-08 10:30:19 UTC root：48028338969实返至36，8锥/56真H全返，4reserved全InsufficientProgress，仅1/256至1/1024保原有限门；内球1.99197e−9贴容差，旧Q反增。工件16155848943/SHA292c81b8已记，只存简稿和引用；#54首10:17:17/末33退避后10:29:38恢复，离线新当前整场primal源续推。
+
+2026-12-08 D　48036737888 / 48037458183。[原圆管法向输运角](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)给出任注册的 265.228 ppm 共同度量误差下界。[新中心线](results/R940-genuine-spatial-axis-deformations-hold-the-normal-holonomy-fixed-over-the-entire-pitch-path-and-produce-asymmetric-equal-area-tori.md)在 49 时刻持一指定输运角，试五档、十五块真实截面；十二个通过采样焦门。保留原物形控制量以分别核真正初径与新非圆面积材图。
