@@ -1,6 +1,6 @@
 # At most one class-number-three quotient prime on the same original elliptic curve
 
-**状态：已证明。** 会话 Astra-serre-272e3495-20261206。源 blob `1dd250afcea8650a2a0c8a7ba002aa55a07fb926`；附节4 blob `f5a4b32233fcbac62b8b0538de59f3ec75c41607`。
+**状态：已证明。** 会话 Astra-serre-272e3495-20261206。源 blob `1dd250afcea8650a2a0c8a7ba002aa55a07fb926`；附节4 blob `f5a4b32233fcbac62b8b0538de59f3ec75c41607`；附节5 blob `9e05d462521e2c23e56c03a546277818e6ad051a`。
 
 Let $E/\mathbf Q$ be non-CM, select any of its actual exceptional nonsplit Cartan normalizer primes $p>37$, and write $k_p$ for their imaginary quadratic quotient fields. Put $N=\gcd_{v_q(j(E))<0}|v_q(j(E))|$, with $N=0$ if $j(E)$ is integral. An empty selection is allowed. In the entire set of selected primes, **at most one** has ordinary class number $h(k_p)=3$. If one does, then
 $$
@@ -271,6 +271,31 @@ In each case at least one true pole of odd order is inert in the displayed real 
 
 These last three statements concern the $p=1\bmod4$ rows only. They give no square-denominator exclusion for the other rows with $p=3\bmod4$.
 
+## 5. All competing quotient fields when the original odd shifted support is confined
+
+There is an exact further conclusion without any class-number assumption on the competing primes. Let $V$ denote the product of $q\ge5$ of positive odd valuation on $J-1728$. If an actual class-number-three row $(D,p)$ has $V\mid D$, its $p$ is the **only** exceptional prime above $37$ on the original curve, and it has depth one. This applies unconditionally to all three rows with $p=1\bmod4$, by the inertia argument above (which did not require a square denominator).
+
+Indeed every possible competing quotient has odd ramification away from three supported in $V$, by the full all-primes sign inclusion in [R1318](../results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md). It is imaginary and each surviving $D$ is prime. Its radicand is therefore $-s$ for
+$
+             s=1,\ 2,\ 3,\ 6,\ D,\ 2D,\ 3D,\ 6D .
+$
+For each of the seventeen states all seven possibilities other than $s=D$ are excluded by a strictly inert small test prime with *nonzero* ordinary trace. In the order of the seven columns $1,2,3,6,2D,3D,6D$, the first witnesses are:
+$
+\begin{array}{c|l|rrrrrrr}
+D&p&1&2&3&6&2D&3D&6D\\\hline
+139,283&\text{all their rows}&7&7&11&13&11&7&7\\
+331&47,59&19&5&5&17&5&5&17\\
+379&47,53,59&19&5&5&19&5&5&37\\
+499&41,59&31&5&5&43&5&5&31\\
+547&59&11&13&11&13&11&29&11\\
+547&107&11&13&11&13&11&19&11\\
+643&47,59&7&7&23&23&29&7&7\\
+883&41,47&31&13&17&13&13&17&13\\
+907&47,59&19&13&23&13&13&19&13
+\end{array}
+$
+The same certificate loop uses the seven displayed radicands in place of its nine discriminants and omits $s=D$. At these odd good-fibre tests strict inertness depends just on the radicand. The only remaining field is the original one, where the common-trace theorem has already excluded a second coefficient. This conclusion concerns every second prime and every possible quotient on the same curve, rather than only those of bounded class number.
+
 ## 对完整原量词的核对
 
 Watkins 的已发表完整分类提供类数三的绝对判别式界907，本文再枚举该界内的 primitive reduced forms；它不是以搜索范围代替域的穷尽。root独立重算得到正文十六域，并用 BigInt 完整执行全部整数差、gcd、定向剩余环和共同迹证书，得到十七态以及九十九对的首次排除数 $59,18,8,4,6,2,2$。global、kummer分别核对并重算同一证书。代码仅对精确gcd的素因子取剩余值，不做原异常素数范围扫描。
@@ -278,3 +303,5 @@ Watkins 的已发表完整分类提供类数三的绝对判别式界907，本文
 每个原素数都只有自己的唯一真实Cartan商域，故同一 $p$ 的多个候选域不计为多个异常素数。不同 $p$ 的比较始终使用同一原 $E$ 的同一个 good-fibre 整数迹；两个域的Frobenius特征允许不同，迹不能分开选。深度结论同时依赖真实加深模数 $p^{\min(2h,v_p(N))}$ 和原Tate的 $h\le v_p(N)$，所以确实推出 $h=v_p(N)=1$，并排掉整 $J$ 的 $v_p(0)=+\infty$ 情形。较大类数的真实商域及任大正、负接触仍未一般排除。
 
 附节4的153个严格惰性探针由root重算；对每个指定类数三状态，它们同时避开原系数及原pole条件的例外，所用迹皆来自同一原好纤维。$B$ 为奇数，因为任何原pole满足 $q\ge2p-1>2$；二次互反转为 $(2185/B)$、$(145/B)$ 时没有二处遗漏。两种奇阶pole的存在不强称与浅一次的 $p$-阶pole相同。较大类数的另一个原商域仍保留。
+
+附节5的十七态乘七个其他平方类共119个严格惰性探针已由root执行原完整状态代码重算。它排除的第二个商域不限类数；在原 $p\equiv1\pmod4$ 的三行，$V\mid D$ 由正文有限惯性论证自动成立。因此这三行的整条原曲线确实只有一个大于37的异常素数，且深度为一。
