@@ -61,3 +61,25 @@ $$
 The valuations defining $T_p$ are finite. For even $m$, $v_2(U_m)\equiv1\bmod4$ so $U_m\ne1$. For odd $m=d\pm1$, (2) gives $U_m=B_m^4$. The scaled model has integral multiples only at $|m|=1,3$ by (5) in the [prime-index calculation](2026-12-08-two-prime-divisors-and-the-prime-index-of-an-original-rational-half.md). Scaling preserves integrality in the direction $E\to E_*$, and $B_3=3$. Since $m\ge3$, this excludes $B_m=1$. All $U_m$ are positive and so cannot be other rational roots of unity.
 
 Raising (4) to the power $p-1$ and applying the ordinary unit lifting formula gives the last term in the first inequality of (1). The other term follows from $d\,p^{\max(0,k-A_p)}\mid N-s$. For $q\mid v$, reduction gives $d_q=\operatorname{ord}_{E(\mathbf F_q)}G\mid N$. For $q\mid u+v$, the [two contact relations](2026-12-08-the-order-of-a-fixed-rational-point-on-both-original-contact-factors.md) give $d_q\mid N^2+1$ or $d_q\mid N^2+9$, including the triple branch. If $p\mid d_q$, these give $N^2\equiv0,-1$, or $-9\bmod p$, each distinct from $s^2\equiv1,9$. The first inequality therefore gives $A_p\ge k$ and then $T_p\ge k$. This conclusion requires one prime on the tested endpoint or one on the sum, with its reduction order divisible by $p$. It imposes no condition on the size of the remaining supports and asserts no distribution of the two valuations as $p$ varies.
+
+## A bound on the integer index at a supersingular designated prime
+
+Suppose $p\equiv11\bmod12$. Use the original cubic field and assume one of the even principal-series or either-parity cuspidal systems in the prime-index calculation lacks its specified new Mordell–Weil rank. For a half at a nontrivial endpoint it follows there that $|N|<p\sqrt{\log p}$ and $|N|>3$. Since $p\equiv3\bmod4$, the bijection $X\mapsto-X$ on $\mathbf F_p$ cancels the nonzero terms in the character sum for $E$ and gives $\#E(\mathbf F_p)=p+1$. Define computable integers
+$$
+ c=(p+1)/d,\quad M=\left\lfloor(p\sqrt{\log p}+3)/d\right\rfloor,\qquad
+ o=\operatorname{lcm}_{t=d-1,d+1}\operatorname{ord}_{\mathbf F_p^\times}(U_t).
+$$
+Then $N=s+md$ for some $0<|m|\le M$, and
+$$
+                              o\mid 4m(m+sc).                      \tag{5}
+$$
+Indeed (4) gives $o\mid N^2-s^2=md(md+2s)$. Multiplication by $c^2$ and reduction modulo $o\mid p-1$ replaces $cd=p+1$ by $2$, giving (5).
+
+In particular $o>4M(M+3c)$ forces $m=-sc$, hence $N=-ps$. The same conclusion follows if $o$ has an odd prime factor exceeding $M+3c$. In this case the existence of any half under the rank hypothesis forces $\min(A_p,T_p)\ge k$ **without choosing a pole of prescribed order**. In fact $G$ at every prime of the tested endpoint has order dividing $|ps|$, and that order cannot divide $3$. Hence $p$ divides each order and (1) applies. The integer sign in $N=-ps$ is relative to the same $s$ as in the original calculation.
+
+When the stated order condition holds, it also gives a finite test at just this prime, independent of both endpoint sizes. For a half of $P_-$, form the four integers $N\in\{\pm p,\pm3p\}$, take $Q=[(N-1)/2]G+\tau$ for $\tau=O,(0,0)$, and evaluate
+$$
+ f(Q)=\frac{2X(Q)-\lambda^2+1}{\lambda^2-3},\qquad
+ \lambda=\frac{Y(Q)-2}{1-X(Q)} .
+$$
+Its positive finite values give at most eight reduced ratios $\sqrt{v/u}$; the coprimality and positivity conditions recover each ordered pair $(u,v)$ uniquely. The divisors of exceptional chart points do not cause ambiguity here: the poles of the slope are $G$ and $-G$, and the chart $O$ is excluded by $|N|\ge p$. Also $\lambda^2=3$ has no rational slope. For $P_+$ interchange the endpoints. This computation is conditional on the displayed multiplicative-order criterion at $p$, whose distribution is not needed.
