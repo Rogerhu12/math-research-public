@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1307（两张原 Heegner 模参数映射的固定联络与三个 CM 分量）**。两个固定三阶幺幂联络的完整曲率分别由全纯 Cartier 微分和有指定主部的亚纯微分给出。三处完整 torus 的特征排除同一模曲线上配对后的自然 $A$ 分量。R1303 经定四元数转移得到的原读数仍需独立比较。[完整证明](results/R1307-cartier-curvature-of-the-fixed-pair-of-heegner-modular-maps.md)。
+
 - **R1306（原立方导数第一位的有向双邻 Cauchy 公式）**。固定权二形式的真两列格系数化为有向二邻及未归一 Hecke 算子。原曲线的零 Hecke 本征值消去第一球面 Fermat 对数，留下仅依赖范数 p 四元数模 p 坐标与原旧权的 Cauchy 和。其在无穷素数上的非零仍待证。[完整证明](results/R1306-the-oriented-two-neighbor-cauchy-formula-for-the-original-cubic-first-digit.md)。
 
 - **R1305（一个完整首壳积分读取原 Heegner 导数）**。原分子在两个端点同时为零，完整首壳积分等于 $F'(0)$ 乘 $d\log_p(b)\alpha_{\rm old}\log_A(P_0)/p$。由实际固定非挠点知这一参考量在每个充分大惰素处非零。权 $k=p^h$ 上的分母和解析尾同时受控；分子积分的跨素数非消失仍开。[完整证明](results/R1305-one-complete-first-shell-integral-for-the-original-heegner-derivative.md)。
