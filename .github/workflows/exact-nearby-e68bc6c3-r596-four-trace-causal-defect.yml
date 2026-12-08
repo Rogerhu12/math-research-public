@@ -1,0 +1,43 @@
+name: Material L1 defects of four exact R596 angular characteristic traces
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-four-trace-causal-defect.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Read both rules and the four-trace residual identity
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' '/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_four_trace_causal_defects.py'
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Price both volume source norms on every material half
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6 -q
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16116823595/zip > input.zip
+          echo 'eb1e3c4f13b236f3eef3f6c5801a460a5ee1f0a0676f50333594225a8c1efa44  input.zip' | sha256sum -c
+          unzip -jo input.zip '*metric.json' '*tube-0.03.npy' '*variation-0.03.npy'
+          OPENBLAS_NUM_THREADS=1 python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_four_trace_causal_defects.py | tee prices.json
+          sha256sum prices.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-trace-source-prices
+          path: prices.json
+          retention-days: 2
