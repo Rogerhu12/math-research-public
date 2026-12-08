@@ -403,3 +403,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 续816d4b81的唯一新空间入口已提交：精确三次二尺度32→64保持同一实际父物，增加连接带全部XYZ方向，父工作点及独立坏足不丢；不重放原初拟合/GC/八步/十六层。详见同一真连接笔记。
 
 - 2026-12-08 21:48 UTC，D / [A支四个较短物理步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)，48156593260在147时×4245点选择1/16，焦/球.99899312/.99770041、两签.33497319/.40553760；原网共同张量上界.47071236→.47003886。B支[完整正常密度方向](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)48160683025在28905个实际法向自由度上解两个线性系统；受约束方向的全场反伴随误<1.60e−14，实际非线性返回48168188393另核。两项仍欠同一完整物上的全时共同g。
+
+- 2026-12-08 21:51 UTC，C / [两端真实世界控制](results/R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)，48168107859/art16222015957；恢复已存形续独立标位置480阶走廊，未重复物理。另48156889962首真实7×5共同H的held .21788，后续LP退出未存原全场。
