@@ -53,8 +53,17 @@ class Arrow(MomentMeridian):
                     K[i][j]-=w*(der[i]*der[j]/h*D+der[i]*val[j]*S+
                                 val[i]*der[j]*S.T+h*val[i]*val[j]*X)
         if charges is not None:
-            for k,(c0,c2,c4) in enumerate(charges):
-                K[k][k][z,z]-=self.weight*(c0+self.omega2*(c2+self.omega2*c4))
+            diag = [self.weight*(c0+self.omega2*(c2+self.omega2*c4)) for c0,c2,c4 in charges]
+            if getattr(self, "midpoint_jump", False):
+                aa=(diag[0]+diag[1])*.25
+                K[0][0][z,z]-=aa
+                K[1][1][z,z]-=aa
+                K[0][1][z,z]-=(diag[0]-diag[1])*.25
+                offset=2
+            else:
+                offset=0
+            for k in range(offset,p):
+                K[k][k][z,z]-=diag[k]
         for k in range(p-1,1,-1):
             inputs=np.column_stack([K[j][k].T for j in range(k)]+[F[k]])
             factor,lower=cho_factor(K[k][k],lower=True,check_finite=False)
@@ -77,9 +86,10 @@ def diagonal_signs(a):
         negative+=sum(x<0. for x in eig);low=min(low,min(abs(x) for x in eig))
     return int(negative),low
 
-def sweep(bank,rows,which,complete=None,cut=None):
+def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints=None):
     p,m=6,354;n=m+1
     E=Arrow(m,p,which,rows,complete)
+    E.midpoint_jump=midpoint_jump
     L,R=graded_grid(bank,.000875,.012);nodes=np.r_[L,R[-2::-1]]
     if complete is not None:nodes=complete[0]
     anchor=bank.head['grid'][bank.head['anchor']]
@@ -88,7 +98,10 @@ def sweep(bank,rows,which,complete=None,cut=None):
     if cut is not None:K+=np.diag(which*cut[0]*np.sqrt(1+9*j*j)*E.weight)
     C=np.zeros((n,4));C[0,2]=1.
     H=np.zeros((4,4));neg=0;small=float('inf')
+    if checkpoints is not None:checkpoints.mkdir(parents=True,exist_ok=True)
     for i,(l,r) in enumerate(zip(nodes,nodes[1:])):
+        if checkpoints is not None and i%64==0:
+            np.savez(checkpoints/f"state-{i:04d}.npz",graph=K,columns=C,port=H,index=i,negative=neg)
         ll,lr,rr,fl,fr,hh=E.element(bank,l,r)
         C[:,:2]+=fl;H[:2,:2]+=hh
         if l==anchor:C[:,3]+=anchor_test
