@@ -154,3 +154,77 @@ contents CAS conflict; amp immediately attempted native pull, which failed.
 Root started the pure job at 22:42:13, read the actual later pull above,
 and amp independently read it before successfully retrying cd5904e65.
 Failed probes and old-log rereads are not counted as fresh pulls.
+
+## 22:45–23:13 actual pulls and complete new consumers
+
+| Actual UTC 2026-12-08 | Complete HEAD | Run/job and reader |
+|---|---|---|
+|22:45:35.348939670Z|8a7c5475420f3c786fb78449884f017193376028|48179768720/147879274230, matching, all 4119 physical coefficient rows|
+|22:58:54.012188092Z|dfe4282a082bbc8ae7f635e87d55fb0f125c79d8|48182008860/147887170166, matching, exact known-trial angular observations|
+|22:59:42.457991Z|0d8b00df7274d2f0cafa3d5cfe6c417c7b2dadad|47969585632/147887642525, global, actual rebase/pull|
+|23:06:52.081953054Z|9637e2682d48357bef975a239fa06b5c34360af9|48181474794/147891951205, amp, complete directed reference residual join|
+|23:10:54.419257653Z|4018b13793cb82ab17e913259469e08dc0dfe73f|48184080967/147894394378, root personally read, complete body/common faces|
+|23:11:57.606432Z|52127212feb31cc36edc1aeb1f988c19f0a241d0|47969585632/147895033974, root and amp personally read, actual rebase/pull after cap-transfer workflow CAS|
+|23:13:52.409363273Z|fad02254ae5a9618c80900c285071d624b364e74|48184588883/147896142748, amp, true-coefficient residual transfer|
+
+The two rule blobs in every listed actual pull are unchanged:
+b9484a599d60e395cafa7258690df32bca330fc2 and
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12.
+At 22:59:44.328037 the topic tree eba076f980068a4d5118bb005a5205a1f99bf471
+contained 199991727 bytes / 18252 files. Two further exact receipt
+projections then released 52618 bytes. At 23:10:55.492 the topic tree
+1e3212f8e4acc36b4246d6390e753b5a581f9745 contained 199955232 bytes / 18253
+files. At 23:11:59.035318 tree deddb2b1ad75fcf43e1d35f0db26c20651aaab64
+contained 199966718 bytes / 18254 files. All are complete recursive Git-tree
+sizes; the differences include the necessary new consumers.
+
+After the actual-cap workflow contents CAS conflict, amp immediately
+attempted native pull, which remained unavailable. Root ran and read the
+23:11:57 actual rebase/pull; amp independently read it before retrying the
+workflow successfully at 135b0de2bac4b8acaf2327409d26666cf23f1b6c.
+Shared API quota was exhausted at 23:17:45; root's single 23:27 probe still
+returned 403. Native execution at 23:27 was still unavailable. All agents
+stopped connector polling and continued the proofs and recoverable source
+drafts. Failed probes and old job-log rereads are not counted as new pulls.
+
+23:39:31 UTC root's single quota probe recovered, with the unchanged root
+README; the topic README was also unchanged on the following read. Only
+necessary reads and serialized writes resumed. The corrected ordered-cap
+consumer was committed at abdbd2dfe734fa407dcf5b830ed3237c5c560347. Its
+workflow then met a concurrent-main contents CAS conflict. Amp immediately
+attempted native git pull --no-stat --rebase origin main at 23:41:11; the
+execution environment was still unavailable. Root started the pure actual
+pull and read its completed log before amp's successful retry c73de11301a18392247c77552ea0b8718a045847.
+
+23:41:02.013336287Z, run48188984009/job147911504234 actually pulled
+57ef9324b3425f3e43208516d38f766186fa8253. Matching personally read the
+unchanged pair of README blobs and the two-cut/full-eight-slot consumer.
+23:41:34.389034Z, pure47969585632/job147911855883 actually pulled
+40f05c57beefc33dee6683faa0a795e316963c8e. Root and amp independently read
+both unchanged rule blobs. At 23:41:36.590248Z, its complete topic tree
+42858a6035e6ab1ac01fb79136184119c88dcaaf contained 199902434 bytes / 18256
+files, with 97566 bytes remaining. This includes the three 84453-byte exact
+receipt projections, the new calibrated-cut/pressure consumers and the
+corrected ordered-defect source.
+
+23:44:08.747257042Z, run48189466133/job147913179168 actually pulled
+ba3b05ec88cd52cd02d53aebabdabc40667eef61; amp read the unchanged two rule
+blobs before the corrected complex-angle/ordered-defect calculation.
+23:44:22.951509722Z, run48189523329/job147913372717 actually pulled
+2252c22ca5d6f434bd3353057a298059ee8ca680; root personally read both unchanged
+rule blobs. Its tree e0d05021f43f890a2f96ebeea203ffd2251215bb measured
+199902941 bytes / 18256 files at 23:44:24.084Z. The radial consumer stopped
+at its first cached-initial coefficient: float/Ball needs an explicit Ball
+wrapper. No new third-slot metric calculation had started. Commit
+5dbf99aeb5fa97aaa8904552f9601cf7ecc188fc fixes this type error; workflow
+5850e2677540739f13b40c63d7e0c0a1024253fe continues only the new work.
+
+Root's ledger update supplied a mistyped old blob SHA and was rejected with
+contents 409; its earlier index update d6916aa7 succeeded. Root immediately
+attempted native pull, still unavailable, then triggered another pure
+actual pull. At 23:45:29.650760Z, job147913965824 actually pulled
+d6916aa7c3c81742bd2286ed5c91c20b5d635796. Root personally read the unchanged
+two rule blobs before retrying with the exact SHA from the prior successful
+ledger tool receipt. At 23:45:31.198378Z the topic tree
+6c1640f24c9cd6ec4777fbe35506b31d7627dcbf measured 199906902 bytes / 18256
+files, with 93098 bytes remaining.
