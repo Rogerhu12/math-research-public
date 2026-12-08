@@ -323,3 +323,5 @@
 - C，[B1完整端像允许任连续配准仍有541.5360ppm下界](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)。两真互补周期的整域积分、8份原生回执和全余项。
 
 - [R940 实际十九腰的严格凸性及整个面板圆座](results/R940-the-actual-exact-nineteenth-waist-is-strictly-convex-and-keeps-the-entire-moving-panel-seat.md)：强段κ>.774、全腰κ≥1/300；既有.965面板定理的腰前提已付，裸帽完整管仍缺。
+
+- 2026-12-08 18:05 UTC　[短真肩后整个凸径帽的镜经线差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已严格封闭：任径规，真实.43肩加≤.02过渡、三实镜及题设厚度给强弱极距至少差.2907。物理全盘实55步使log1.800→.449但Kmin−.3576，故仅保作新混K整盘起点；三区域允许负曲率的根19不在该排除类。

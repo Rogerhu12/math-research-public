@@ -20,6 +20,8 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
+[短真肩后整个凸径帽的镜经线差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已严格封闭：任径规，真实.43肩加≤.02过渡、三实镜及题设厚度给强弱极距至少差.2907。物理全盘实55步使log1.800→.449但Kmin−.3576，故仅保作新混K整盘起点；三区域允许负曲率的根19不在该排除类。
+
 新[正帽物理全盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)在单位等温盘从真实圈三迹造出已闭极XYZ。充分门为两切向Poisson残量零及法Hess行列式等于非负K。4096角原盘最小Jac .4015、Gram .16530–1.45282、κmax3.19558，所需全调和源3.81084<15.26004。原肩角/混合导另差.002313/.018596；完整同g及管仍缺。
 
 两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。
