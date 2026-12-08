@@ -542,3 +542,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-second-supplement-a-unit-reference-on-the-same-forty-optimal-quadratic-cm-classes.md).
 
 第52：同一原40最优类上构造无权参考的真实单位；$E_1,E_{30003}$ 秩零及 full usual primary 已支付。稀疏图给 $v_I=b_0+(-1)^{|I\cap\{3,4\}|}b_1$、$b_1$ 单位，至少八个方向两 polar legs 为单位。KS 各低阶角最低估值已定；原 $\chi_0$ 差仍可能零。
+
+## R57.53 — Prove units in the four nontrivial fifth-character components
+
+[Complete proof](results/R57-fifty-third-supplement-the-original-ramified-class-difference-and-the-four-nontrivial-fifth-characters.md).
+
+第53：原 $P_3$ 差的四个非平凡五阶 Fourier 分量，在同一40标点/同一packet上全为单位；真实表、全 Galois 平移和两 signed specialization 给出。原平凡五阶 augmentation 仍不受此保证。

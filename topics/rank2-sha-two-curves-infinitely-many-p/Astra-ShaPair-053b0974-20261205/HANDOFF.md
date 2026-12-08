@@ -28,7 +28,9 @@ $$\epsilon U_{J(I)}=u c_I^2\quad\text{于未分歧 }O/p^a.$$
 
 ## 本轮完整结论
 
-第52：同一原40最优类上构造无权参考的真实单位；$E_1,E_{30003}$ 秩零及 full usual primary 已支付。稀疏图给 $v_I=b_0+(-1)^{|I\cap\{3,4\}|}b_1$、$b_1$ 单位，至少八个方向两 polar legs 为单位。KS 各低阶角最低估值已定；原 $\chi_0$ 差仍可能零。 本提交。
+第52：同一原40最优类上构造无权参考的真实单位；$E_1,E_{30003}$ 秩零及 full usual primary 已支付。稀疏图给 $v_I=b_0+(-1)^{|I\cap\{3,4\}|}b_1$、$b_1$ 单位，至少八个方向两 polar legs 为单位。KS 各低阶角最低估值已定；原 $\chi_0$ 差仍可能零。 提交 1eec63fecbb8d9fa53e21cff92cd3a5006c8f0f6。
+
+第53：原 $P_3$ 差的四个非平凡五阶 Fourier 分量，在同一40标点/同一packet上全为单位；真实表、全 Galois 平移和两 signed specialization 给出。原平凡五阶 augmentation 仍不受此保证。 本提交。
 
 ## 原始输入仍欠缺
 
@@ -36,14 +38,14 @@ $$\epsilon U_{J(I)}=u c_I^2\quad\text{于未分歧 }O/p^a.$$
 
 ## 同步与规则
 
-本轮 native literal pull --rebase 已读公 main 1784669c628b82a31f9e5589783af969b1020d03，2026-12-08 08:26:04 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
+本轮 native literal pull --rebase 已读公 main 1eec63fecbb8d9fa53e21cff92cd3a5006c8f0f6，2026-12-08 08:28:24 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
 
 source-sync31实际私库pull为0c4657a2a5de9bb205a2cd0320b96aab86460b9c，2026-12-08 07:33:36 UTC；run48011308838/job147289644515完整log已读、三pins同值，回执见第51note。第52另发source-sync32请求；排队和API ref不算actual pull，必须读取完成回执。下一次私库实际pull最迟08:33前核收。
 
 H<10KB，所有MD<100KB，open/GAPS已归档旧长清单；log≤四内容行。只写本会目录及授权既有source-sync。两个目标完成前持续。
 
-- public_read_commit: 1784669c628b82a31f9e5589783af969b1020d03
-- public_pull_observed_utc: 2026-12-08 08:26:04 UTC
+- public_read_commit: 1eec63fecbb8d9fa53e21cff92cd3a5006c8f0f6
+- public_pull_observed_utc: 2026-12-08 08:28:24 UTC
 - private_read_commit: 0c4657a2a5de9bb205a2cd0320b96aab86460b9c
 - private_pull_observed_utc: 2026-12-08 07:33:36 UTC
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
