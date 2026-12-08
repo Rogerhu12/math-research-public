@@ -238,3 +238,12 @@ All old genus weights and the fine ring-class phases are retained, and the four 
 [R57.44](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md) identifies the actual exceptional finite-Weil lattice with $O[C_{p^a}]/N$ and realizes the matrix coefficient $T-1$ with two integral local vectors. In Yang's full central $L/L(1,\epsilon)$ convention, the two unaveraged angular sums and the inert ramified coefficient give $(q/h)(\eta(t)^{\pm1}-1)$, where $h=(q+1)/p^a$. The denominator's Euler factor is already present.
 
 The original global comparison must still retain the old tensor, integral coefficient field, global volumes and all genus-weighted similitude cosets. The norm-one component alone loses the quadratic genus. Neither the local primitive coefficient nor its Gaussian pairing evaluates $(T_\theta f)(x_k)$ from R57.43. The original infinite-prime nonvanishing remains unresolved.
+
+
+## After R57.45: an integral identity on the actual four period functionals
+
+[R57.45](results/R57-forty-fifth-supplement-four-toric-periods-in-the-integral-signed-hecke-algebra.md) proves $(d_{AB}d_{CD})^2=4(d_{AC}d_{BD})^2$ in the full signed integral Hecke algebra, using the four actual conductor-one torus functionals with their specified old dyadic tests. It specializes to every honest finite-coefficient trace character; it does not assume that such a character lifts to one classical eigenform at that depth.
+
+The integral Gaussian self-twist identifies the $AC$ genus factor with the original trivial $k_{137}$ period with all auxiliary signs reversed. On a common four-prime conjugation ray with two rank-zero Gaussian cross-readings units, the genuine reciprocity laws identify the other factors with the original two-prime $H_{137},H_{219}$ readings. At coefficient precision $p^{2b}$,
+$$v_b(\Lambda_{AB})=\min\{b,v_b(H_{137})+v_b(H_{219})\}.$$
+The comparison allows either original reading to be zero or a nonunit. It supplies no initial nonzero original reading. The required infinite study-prime statement and the fixed-curve whole-$\Sha$ target remain open.

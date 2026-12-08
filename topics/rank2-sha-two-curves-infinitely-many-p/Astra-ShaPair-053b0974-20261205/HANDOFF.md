@@ -6,7 +6,7 @@
 
 本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究实际theta整格和原CM点评价；literature研究原40类权和移动division向量；global研究真整Hecke上的四torus周期关系及初始非零。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。
 
-[第43后完整H逐字归档](notes/handoff-through-the-gaussian-sign-and-original-genus-operator-20261208.md)递归保存全部已读来源、文献核对、旧结论、scope与actual pull回执；逐字等于fb48d02df5784c082e3fd84f161e77418da2d5d2的H，blob fc722f6d82d9e32e820f444ec80d2e13907fa617。
+[第44后完整H逐字归档](notes/handoff-through-the-integral-oscillator-20261208.md)递归保存全部旧来源、核对、范围与实际pull回执；逐字等于7a7991775c89afd5f8a967a6f2be9b57ad542131的H，blob 57cb1fc963dcfb627a28f2002d77a47ca3b39661。
 
 ## 开工文献与归先
 
@@ -26,54 +26,43 @@
 
 [第42](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md)（95a25641，评论7507392928）：每准study $p$，原四weak signed unit存在等价真四single-arm quartic augmentation unit存在。给定初始unit，经真三支类、两rank2行基交换和Chebotarev，移到任深$p^a\parallel q_i+1$的Gaussian稀疏包，六个原balanced签皆unit；诚实线与逆Walsh给quartic unit。交换只mod$p$，不假单一char0本征形式高深同余。初始输入未证。
 
-## 第43：Gaussian正号与原40类算子
+## 第43–44：已付的实际局部输入
 
-[Gaussian正号完整证明](results/R57-forty-third-supplement-the-positive-gaussian-atkin-lehner-sign.md)：R27稀疏包中$g_{12}=g_\varnothing\ne0$。保留Gaussian诱导表示的两个有理直和标，虽两曲同构也不并掉。Gaussian rank-zero usual消失和R33真node互易使交叉balanced三支类为零，再由第四素互易与R27 Walsh式定正号。原Gaussian标上恰$\prod\nu_i=1,\nu_1\nu_2=1$的四签非零，其中balanced只有$++--,--++$；不声称其他签向量全局为零。
+第43（fb48d02d；评论7507786390）[Gaussian正号](results/R57-forty-third-supplement-the-positive-gaussian-atkin-lehner-sign.md)：R27稀疏包中$g_{12}=g_\varnothing\ne0$，Gaussian标上非零balanced签仅$++--,--++$，不声称其余签向量全局零。[原40类算子](results/R57-forty-third-supplement-the-three-fixed-operators-for-the-original-genus-period.md)完整保留fine角色和原dyadic向量：
+$$R_k(f)=(T_\theta f)(x_k),\quad T_\theta=(1-R_3)\sum_{j=0}^3z_{11}^jR_{11}^j\sum_{b=0}^4z_{19}^bR_{19}^b.$$
+Cl为$C_2\times C_4\times C_5$、权$-,+,+$；仅$z_3=1$，不误置其他fine phase有限类群关系。Gaussian未平移dyadic平均$\pm1$；实际球递推给Gaussian算子平均乘数$(1-z_{11}^2/11)(1-z_{19}^2/19+z_{19}^4/19^2)$，模$p$为$(10/11)(343/361)$单位。原$x_k$点评价仍未证非零。
 
-[原40类完整证明](results/R57-forty-third-supplement-the-three-fixed-operators-for-the-original-genus-period.md)：两精确norm恒等和40 reduced forms给$\operatorname{Cl}(k)=C_2\times C_4\times C_5$，生成元$P_3,P_{11},P_{19}$的原genus权为$-,+,+$。实际原周期为
-$$
- R_k(f)=(T_\theta f)(x_k),\quad
- T_\theta=(1-R_3)\sum_{j=0}^3z_{11}^jR_{11}^j\sum_{b=0}^4z_{19}^bR_{19}^b.
-$$
-raw ideles仅支于3/11/19，完整保留fine ring-class phases；只有$z_3=1$，不误置$z_{11}^4=z_{19}^5=1$。四个新division向量和原dyadic向量不改。
+第44（7a799177；评论7507912756）[惰性division处整oscillator](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md)：$m=p^a\parallel q+1$时，真实finite Weil exceptional $p'$投影整格为$O[C_m]/N$。Gauss迹、整Weyl permutation基、stable End维1及Nakayama证明饱和；真整向量/对偶实现$T-1$，四处各face trace零。root逐式核Yang(1997) Theorem1.11/Cor2.4/Theorem2.6；full central $L/L(1,\epsilon)$前局部系数为$m^2(\eta^{\pm1}-1)m^{-1}(1+q^{-1})^{-1}=(q/h)(\eta^{\pm1}-1)$，只计一次Euler且不除未知范数。未付全局原theta标、global measures和原genus点评价。
 
-原dyadic向量的未平移Gaussian投影为单位：真实八argument中Gaussian轨道$\{0,i\}$平均$\pm1$。三旧素实际球递推给
-$$
- \mathcal R_K(T_\theta f)=
- (1-z_{11}^2/11)(1-z_{19}^2/19+z_{19}^4/19^2)\mathcal R_K(f).
-$$
-模$p$乘数$(10/11)(343/361)$，$p>19$两共轭皆unit。**这是原tensor的Gaussian平均，未给原$x_k$点评价。**
+## 第45：整Hecke四torus恒等与原两曲读数
 
-root、original、global独立核Gaussian正号；root、original、global逐项核40类、fine角色、实际dyadic轨道及球递推。审读凭据和raw blob在[本轮note](notes/the-gaussian-sign-and-the-exact-forty-class-operator-20261208.md)。第43提交fb48d02df5784c082e3fd84f161e77418da2d5d2，评论7507786390。
+[完整证明](results/R57-forty-fifth-supplement-four-toric-periods-in-the-integral-signed-hecke-algebra.md)。令$A=\chi_{137},B=\chi_{-219},C=\chi_{-4},D=1$，取$AB,CD,AC,BD$四imaginary torus，分别保原genus、Gaussian trivial、$k_{137}$的genus和$k_{219}$ trivial权。两类dyadic线用同一固定算子$J$。逐真char0同g的完整CST公式相乘，new Steinberg局部因子皆$(q-1)/q$、odd torus ram因子恰1、dyadic两类及两向量范数逐对抵。raw class sum余因子$w_T^2\sqrt{|D_T|}$，两侧判别式积相同、Gaussian $w=2$给精确4；不除任何未知period。
 
-## 第44：惰性division处的整Weil格
+honest signed模$p$ eig维1及perfect self-adjoint mass pairing（不除总mass）给真实格$L\simeq\mathbb T$。四原functional对应$d_{XY}\in\mathbb T$，character-zero real谱无扭降得
+$$(d_{AB}d_{CD})^2=4(d_{AC}d_{BD})^2$$
+作为整个整$\mathbb T$的等式，故适用任深诚实特征，不假单一classical lift。
 
-[完整证明](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md)。对$m=p^a\parallel q+1$、$h=(q+1)/m$，实际有限Schrödinger格的exceptional $p'$字符整投影给
-$L_0\simeq O[C_m]/(1+t+\cdots+t^{m-1}).$
-Gauss迹为regular减quadratic；整Weyl基给$\operatorname{End}(L\bmod p)$一trivial加free，从stable endomorphism维1及$q\equiv-1\bmod m$得唯一长度$m-1$块，再Nakayama提升，不除$q+1$。真整向量及其对偶实现矩阵系数$T-1$；四处tensor逐面trace零，逐角除后在四个整商，联合增广在$O/mO$。
+实际乘子$M_C f(x)=C(\operatorname{nrd}x)f(x)$在$AC_2\simeq\mathbf Q_2(i)$保持ramified toric线，逐新素翻W-sign且整保持原E1 good traces；把AC genus变原137 trivial权、所有sign反转。**不要求它保持AB的unramified dyadic线。**
 
-root已逐式核Yang (1997) Theorem1.11(1.16)、Cor2.4(2.9)、Theorem2.6(2.18–19)。在full central $L/L(1,\epsilon)$归一化，概率投影贡献$(\eta^{\pm1}-1)/m$、两个未平均theta和各乘$m$、$c_q(0)=(1+q^{-1})^{-1}$计一次，合为$(q/h)(\eta^{\pm1}-1)$，$q/h$为unit。完美双线性配对无需除未知范数。旧向量、global Haar volumes与整系数场的全局比较仍须保留。
-
-原$k$的norm-one到projective torus经Hilbert90是square，原quadratic genus在其像上平凡。全周期必须保留全部similitude cosets和旧权。本篇只支付局部格与系数，未付原全局theta点评价。详见[核对note](notes/the-integral-oscillator-and-yang-normalization-audit-20261208.md)。
+对同c-ray四素$(r,s,t,u)$取$++--$、$p^{2b}\mid q+1$。原E1两rank-zero relaxed cross读数$B_{rs},B_{tu}$可同为unit。R33真全深互易与E1 usual Selmer全零的rank1 relaxed唯一性，逐步给actual principal ideals
+$(\ell_{AC})=(H_{137}(r,s)B_{tu})$、$(\ell_{BD})=(H_{219}(t,u)B_{rs})$、$(\ell_{CD})=(P_\varnothing^K B_{rs}B_{tu})$，允许原H为0或nonunit。H是原R35 trivial权的二支$--$ period，原单支类在另一素的真实finite读取。于是
+$$v_b(\Lambda_{AB})=\min\{b,v_b(H_{137})+v_b(H_{219})\},\quad v_b=\min(b,v_p).$$
+2b精度支付平方损失，不带$(q+1)/p$假因子。没有证明任一原H非零；两个原目标未完成。root与original全文独核，包括新增全部full-depth段；原文核对及29回执在[本轮note](notes/the-integral-four-torus-identity-and-source-sync29-20261208.md)。
 
 继续直接找初始原signed周期、同原genus point-value或原quartic finite-depth非零。任意MW核、全函数非零、参考unit、全测度$\mu=0$均不支付原输入。无穷study $p$的初始原非零仍未证；固定曲几乎所有$p$与整个$\Sha$有限亦未证。
 
 ## 实际同步与规则
 
-source-sync29随本提交触发；完成前以下列实际pull为准，排队不算pull。
+source-sync29已成功：两库actual sparse partial clone及literal pull，公ff8f8f1dc557feb744a40661279a4203058f4be6 @2026-12-08 06:13:06 UTC，私a79a611c41eef1d3c87bec4f43f281ae7615be70 @2026-12-08 06:15:08 UTC。run48000262094/job147253384981；root读完整decoded log 7381B、SHA256 8db0c62435aef28d8589a10a1287b88118cdffb324d4cd4497920e43fb179b55，逐项比三README pins均不变，两树clean。完整JSON与原文核对在[本轮note](notes/the-integral-four-torus-identity-and-source-sync29-20261208.md)。
 
-source-sync28两库actual sparse partial clone和literal pull：公cef8ae02e1108d9c67d4bb6c8df2d928c0cd01ca @2026-12-08 05:34:54 UTC，私59fa21d99871a66e04fbf22ced539dee2a583c62 @05:37:27 UTC。run47995212702/job147236798488，decoded log7378B，SHA256 80ec0946bd35201f2b18f18bd8ca5ee063e2d0965752c48d8d1c9968448aa9d6；root全读，三README pins不变，两树clean。完整JSON在[第42note](notes/the-original-signed-exchange-the-quartic-unit-and-source-sync28-20261208.md)。
+native当前public部分clone为/workspace/scratch/1353d4881126/sha-pair-053b0974-public-0535；上次实际pull --rebase为06:05:28 UTC的5e0ddba04ba23ef362dbfdcbca43052c353198f7，两public pins不变。非FF时立即实拉、fresh tree重建且不force。失败与排队不计pull。每次实际pull比README，有变只读diff立即遵守；至少每小时两库实拉。
 
-native新generation已重建public部分稀疏clone：/workspace/scratch/1353d4881126/sha-pair-053b0974-public-0535。literal pull --rebase origin main快进到0c40c9e48b2dec312504279a3c816b9f6b1513d5，05:37:47 UTC clean、两公README pins相同。私库此轮用Actions实际pull。失败请求不计pull。每次实际pull比README，有变只读diff并遵守，至少每小时两库实拉。
+H<10KB、MD<100KB、log≤四内容行；本会目录及既有只读workflow之外不写。root唯一tree/ref/issue写者，PAT仅瞬时CLI。两个目标完成前持续研究。
 
-H<10KB、MD<100KB、log至多四内容行；root唯一tree/ref/issue写者，PAT只瞬时CLI。两个目标完成前持续研究。
-
-- public_read_commit: 5e0ddba04ba23ef362dbfdcbca43052c353198f7
-- private_read_commit: 59fa21d99871a66e04fbf22ced539dee2a583c62
+- public_read_commit: ff8f8f1dc557feb744a40661279a4203058f4be6
+- private_read_commit: a79a611c41eef1d3c87bec4f43f281ae7615be70
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 06:05:28 UTC
-- private_pull_observed_utc: 2026-12-08 05:37:27 UTC
-
-第43首次ref更新因main并行前进被non-FF拒绝；已立即literal git pull --rebase --no-stat origin main成功，实际HEAD 5e0ddba04ba23ef362dbfdcbca43052c353198f7，2026-12-08 06:05:28 UTC，clean，两公README pins相同。随后按fresh base重建提交；不使用force。
+- public_pull_observed_utc: 2026-12-08 06:13:06 UTC
+- private_pull_observed_utc: 2026-12-08 06:15:08 UTC
