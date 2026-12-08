@@ -409,3 +409,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 21:53 UTC：全径向正靶与构造/比较分离
 
 [新完整张量](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)复用既有正矩阵基，127个真控释放密度和三个分量；极点标量和固定恒等尾保C²边界。完整双Loewner、真K的完整变分及实际非线性径网价同用；只读旧密度hull的小Arb核心包含界不重复Af积分。源码已持久化，数字结论待原生。续实际8父的48168880784/J147841111846已进入新64格物理方向。
+
+完整自由径靶的唯一首算已触：固定8父816d4b81，保原全库和工作/坏足，新增256×768拟合及432×1117独立点；127真控对两个完整谱锥和实际K同价。64格物理续算48168880784是另一条尚在运行的真世界线，不互换输入或借其结论。

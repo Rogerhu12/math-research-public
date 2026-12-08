@@ -130,7 +130,9 @@ class FreeRadialComparison:
         s=np.minimum(np.sum(q*q,axis=1),1.);E=polar_frame(q)
         base_cart=self.base.at(q);base_polar=E.swapaxes(1,2)@base_cart@E
         S=sqrt_matrix(base_polar);B=E@S
-        return B@self.T(s,p)@B.swapaxes(1,2)
+        result=B@self.T(s,p)@B.swapaxes(1,2)
+        fixed=s>=self.cutoff;result[fixed]=base_cart[fixed]
+        return result
     def pullback(self,Q,p=None):
         return Q[:,1:3]@self.at(Q[:,0],p)@Q[:,1:3].swapaxes(1,2)
     def curvature_jacobian(self,s,p=None):
