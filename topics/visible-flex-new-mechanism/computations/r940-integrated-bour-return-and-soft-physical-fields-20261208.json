@@ -1,5 +1,5 @@
 {
-  "entry": "full_loewner.py",
+  "entry": "anchored_common.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -285,28 +285,28 @@
       "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
       "ccf30f638e45fef82ff3f5c08244caa225a9e869"
     ],
-    "covector_cone.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
-      "ccf30f638e45fef82ff3f5c08244caa225a9e869"
+    "fixed_mark_charts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fix_the_actual_signed_motion_witnesses_exactly_in_a_positive_composition_of_periodic_material_maps_on_the_thick_quartic_torus.py",
+      "34c5a95091decc7a42d1b60c617250e4423d48cb"
     ],
-    "full_loewner.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_both_loewner_directions_at_every_time_pair_before_a_retracted_world_step_on_the_thick_quartic_torus.py",
-      "ad04fb997463ea61ffa368f0698e71ca42c835b7"
+    "common_projectors.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_and_differentiate_the_two_and_four_ray_free_common_tensor_duals_on_the_actual_registered_quartic_torus.py",
+      "f9cbf4905b96e5b2fe21947a0798c9c540e46457"
+    ],
+    "anchored_common.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_minimize_the_free_common_tensor_by_crossing_direction_world_material_steps_on_the_certified_thick_harmonic_class.py",
+      "97a8ded599cb63d073b64c9b91f93b07f769e42f"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Exchange all ordered matrix cones at the continuous carrier sampled in 57 times, including the original returned direction",
+  "subject": "Reduce the actual free common metric on the continuously proved moving images while fixing every signed material witness exactly",
   "additional_previous": [
     [
       16179384245,
       "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
-    ],
-    [
-      16192646172,
-      "23cedca4d136ea08fdcaed2bb1cb6b99ea4196fd7d52f5fc4f3cb63453bdc80d"
     ]
   ],
   "restore_members": [
