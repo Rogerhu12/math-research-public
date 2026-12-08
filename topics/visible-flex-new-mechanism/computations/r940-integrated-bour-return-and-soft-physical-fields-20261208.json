@@ -1,10 +1,14 @@
 {
-  "entry": "world.py",
+  "entry": "joint.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
       "c22b34df8cacfe335de954920107c309725ff164"
+    ],
+    "joint.py": [
+      "scripts/r940_evolve_the_full_cartesian_soft_bour_torus_while_retaining_the_real_hard_ribbon_a_marked_chord_and_both_focal_bounds.py",
+      "5e5a178521885fac86a7d71772ecdfad9396ae20"
     ]
   },
-  "subject": "Physical arc integrated to exact value, slope, and transverse curvature on the same two-sided smooth contact."
+  "subject": "Take full soft physical steps (147 XYZ unknowns), with actual six-time admissibility, new macroscopic terminal chord, exact hard jets, and independent held work."
 }
