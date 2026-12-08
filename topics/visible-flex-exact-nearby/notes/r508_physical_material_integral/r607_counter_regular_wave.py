@@ -74,7 +74,7 @@ def measure(root,shards,part):
     z=Scalar(one(root,"meta.json"),one(root,"jets.bin"))
     ang=Angular(z,256)
     with np.load(one(root,"actual-r607-bivariate-jets.npz")) as jf:
-        nodes,reg,short,sl,sr,grid,low=[jf[k] for k in ("nodes","regular","sleeve","sl","sr","lowGrid","low")]
+        nodes,reg,short,sl,sr,grid,lowjets=[jf[k] for k in ("nodes","regular","sleeve","sl","sr","lowGrid","low")]
     # Both inflated sleeve endpoints enter the time partition. 
     mesh=np.unique(np.r_[nodes,sl,sr,grid]); groups=[]; massrows=[]
     for side in (0,1):
@@ -89,7 +89,7 @@ def measure(root,shards,part):
         for l,r in zip(pts,pts[1:]):
             n=np.searchsorted(nodes,l,"right")-1;k=np.searchsorted(grid,l,"right")-1
             if r>nodes[n+1] or r>grid[k+1]:raise ValueError("crossed data patch")
-            e=reg[n]+low[k]
+            e=reg[n]+lowjets[k]
             if l<sl[n]:e=e+short[n,0]
             if r>sr[n]:e=e+short[n,1]
             e=e*1.0000001+1e-130
