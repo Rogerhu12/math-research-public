@@ -1,5 +1,5 @@
 {
-  "entry": "registered_area.py",
+  "entry": "three_mode_step.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -306,23 +306,39 @@
       "6f8eaa64a93fd43b13843df3da57cf7ab962c6d6"
     ],
     "joint_actual.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_independent_normal_and_two_material_components_together_on_the_witness_fixed_thick_quartic_torus.py",
-      "bbdecc970f3d925d95e37b83de25f303b933ef4a"
+      "topics/visible-flex-new-mechanism/scripts/r940_resume_the_full_independent_common_tensor_and_geometric_pricing_of_the_saved_anchored_joint_quartic_step.py",
+      "70fbed9cf2a9a153212798da8e8bfe60b8ed5149"
     ],
-    "registered_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_actual_marked_harmonic_area_observations_on_the_seventy_five_segment_isoperiodic_torus_and_test_every_near_identity_registration.py",
-      "941973ae920ea2cc92c854bf269f4516c8035ba3"
+    "signed_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_joint_normal_world_at_the_accepted_seven_tenths_step_and_differentiate_its_complete_registered_metric.py",
+      "cf0568b6f5f9c65041f46977c6f4a0b7c9398ac4"
+    ],
+    "amplitude_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_physical_normalized_harmonic_area_amplitudes_with_one_periodic_poisson_solution_per_nonzero_mode.py",
+      "a4ef3731f31d4df46d86a2d0d49257135975a8c8"
+    ],
+    "three_mode_step.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_returned_quartic_world_against_the_three_registration_independent_harmonic_obstructions_its_true_motion_and_all_material_grams.py",
+      "87c7da4e2f16225e34876d3c901a915a42cc155c"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Directed endpoint modal amplitudes with true harmonic and affine-root errors on the proved quartic torus",
+  "subject": "Actual accepted seven-tenths quartic world with three physical obstruction amplitudes as constraints",
   "additional_previous": [
     [
       16179384245,
       "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
+    ],
+    [
+      16194802620,
+      "1d23184befe472423e15a87b25fa01ea2aaba0e2b84b4deba0aafd3eeabf0f85"
+    ],
+    [
+      16194894338,
+      "a82e9ff2a318ae92e6616a90b04060379c8227bfc5c6b1e2ac7ee113ca5340af"
     ]
   ],
   "restore_members": [
@@ -332,6 +348,7 @@
     "true-period-projected-normal-world-density-controls.npz",
     "true-period-projected-normal-density-and-independent-physical-audit.json",
     "exchanged-time-physical-normal-density-coefficients.npz",
-    "time-exchanged-true-density-and-all-physical-gates.json"
+    "time-exchanged-true-density-and-all-physical-gates.json",
+    "joint-normal-and-anchored-two-coordinate-control-on-the-thick-quartic.npz"
   ]
 }
