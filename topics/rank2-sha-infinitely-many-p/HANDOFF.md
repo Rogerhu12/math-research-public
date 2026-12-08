@@ -21,3 +21,9 @@
 保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。[完整证明](results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md)。
 
 实际同步：2026-12-08 02:12:33 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f067935d1eb441fab5bfb681e2f49aa9a755f159**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1337：同一 Rankin 单位的两条塔及三个全局二阶类
+
+真实椭圆单位全塔给有限角色的两个异常导数；已证的 Mazur–Rubin–Sano 公式进一步给三个实际全局二阶类，构成三维单位空间的一组基并合回原 graph 单位。原秩二扭分支的首导仍须另证。[完整证明](results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
+
+实际同步：2026-12-08 02:12:36 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ccda1ad8cb265beeafe138e96c13f12cc3ea901d**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1337（同一 Rankin 单位的两条塔及三个全局二阶类）**。真实椭圆单位全塔给有限角色的两个异常导数；已证的 Mazur–Rubin–Sano 公式进一步给三个实际全局二阶类，构成三维单位空间的一组基并合回原 graph 单位。原秩二扭分支的首导仍须另证。[完整证明](results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
+
 - **R1336（完整两位 Heegner 留数在固定覆盖上的最高系数）**。保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。[完整证明](results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md)。
 
 - **R1335（六个原矩的移动高指标带及完整首阶极限）**。精确定位随深度移动的高指标带，算出每一固定偏移的有限部与首阶极限，并证明可交换的统一尾项界。原球迹消去常数，高阶带合回同一原导数。[完整证明](results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md)。
