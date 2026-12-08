@@ -169,3 +169,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。
 核验：root/height/global全文独审；精确端点符号保留Q负号、先排系数重合、ns Cartan分裂特征根矛盾及全N同一好纤维迹核验。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md完整证明及五表同步。
+七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
+核验：root/global/kummer全文独审且三次重算全部Legendre矩阵；真二扭保E[2]、六probe非pole、两组消e及两枚pole存在量词分别核验。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

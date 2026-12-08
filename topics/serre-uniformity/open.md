@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md)。七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
+
 **R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers**（已证明）：[完整证明](results/R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers.md)。四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。
 
 **R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison**（已证明）：[完整证明](results/R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison.md)。七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。

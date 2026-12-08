@@ -43,3 +43,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：odd127
+
+**R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md)。七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
+
+核验：root/global/kummer全文独审且三次重算全部Legendre矩阵；真二扭保E[2]、六probe非pole、两组消e及两枚pole存在量词分别核验。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
