@@ -18,21 +18,13 @@
 
 ## 已付的原对象接口
 
-[截至第32的完整交接逐字归档](notes/handoff-through-integral-bf-20261208.md)保全部上一轮描述。以下保当前使用的原接口。
+[截至第33及BF局部补证的完整H逐字归档](notes/handoff-through-original-three-prime-classes-20261208.md)，递归保每条旧来源和回执。完整证明均在results索引。
 
-R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限时Gamma=0；R160给同一Robert函数的两原wild比较。R57第15 7eaa34c5覆盖inert任意实际角深，第20指数强化fb5d2bc0覆盖strong split真实O/p^a属周期。完整usual条件、旧标和全primary证明见归档/results。没有把角色阶当深同余。
+R83/R89同一MW bivector Gamma给split finite时2vGamma=length Sha、无限时Gamma=0；R160保同一Robert源两原wild比较。R57第15 7eaa34c5覆盖inert任意实际角深，第20指数强化fb5d2bc0给strong split真O/p^a属周期界；第25 bb642ef5保weak inert两局部线、usual Kummer及全primary：原lambda湮灭visible-strict Sel_m，四支持非零迫2+2并两primary有限，unit则两者为零。原非消失尚缺。
 
-第21 066a1040给两原角截面modp独立、固定首角inner sums至少p−2方向；指定末角收缩未非零。第22 29768f1e在同一实际四素数CM分支完整定标原四次值为4/phi(p^a)+2v(R_k)，所有dyadic/局部/period因子已写。第23 fef470e3以真primitive A和两互读块证明最优Gaussian点及四角A0商unit，任非平凡混合阶皆同证；参考标不是原k/chi0。
+第21 066a1040保两角真实截面独立；第22 29768f1e全定标原quartic单臂L为4/φ(p^a)+2v原属周期；第23 fef470e3的Gaussian两互读块使真实参考四角商unit，参考标不代原k/χ₀。第24 c5c38889/77369bab给全局非零harmonic cycle，指定原CM边系数−2c_E W_d H_B^p仍未非零。第26 16de5cd8给KS八角整性/单臂增广/Walsh两组四平方；第27 15e6f180给Gaussian W谱恰四支及det/adj首矩，未定原泛函。
 
-第25 bb642ef5在两study型的weak inert处用真R=O/p^a division符号和Weil cup：奇异行Fr=q nu，原delta finite行Fr=delta(q)，错配整个R正交，未删弱处两维。原lambda湮灭visible-strict Sel_m并限大因子数；四支持非零迫2+2可见、两完整primary有限，unit则两whole-primary为0。第22的角色分支只提供首位应用。
-
-第24 c5c38889及77369bab给原CM边系数−2c_E W_d H_B^p的真全局非零harmonic cycle，但指定边未非零。第26 16de5cd8给真KS八角整性/单臂增广/Walsh两组四平方；第27 15e6f180计算Gaussian参考恰四个W分量及det/adj首矩，两或四支balanced。不同参考标仍不决定原k/χ₀泛函。
-
-第28 f8ee5754的D4(2,1,1)三重积为实际原单臂L及逆角色之积；BSV给crystalline判据，残表示两原各两次，整首δ比较未付。
-
-第30 0e0c46fa的固定旧B₀及punctured分配=−(q+1)A给O/p^a真角截面下降；权12/24的E₆商上指定trace恰unit·原W，两study型全深，未证此迹非零。
-
-第30留数补证（65dba074、评论7504778023）：完整Gaussian Cartan商上的真原双角截面与固定旧插值β、a₀给逐点CM选择器Λ；除指定旧cusp c₀外所有留数为0。原数精确为4W=nw₀ Tr CT(βAΛ E4²/E6)，其上仅一个算术cusp，扩域L₀(ζ_n)/L₀。给出全整Tate公式与有限Laurent截止。两独立局部定向之差首系数为8h_*²[f(ζ_n)−f(ζ_n^κ)]的单位；同真角相配首迹为Σj(n−j)J_s(1+iMj)J_ell(1+iMj)。该系数可能零，且其指数e₀<0，不能替代所需常数项；原CT非消失未证。
+第28 f8ee5754原D4三重积含原单臂L及逆角色之积，BSV crystalline判据不付整δ首系数。第30 0e0c46fa给固定权12/24的真trace=unit·原W，两study型全深；65dba074追加single arithmetic cusp公式4W=nM Tr CT(βAΛE4²/E6)，显式Tate整截断与双奇首迹齐备，但首项e₀<0不代CT。当前第34直接缩短同一CT。
 
 ## 当前继续的非消失
 
@@ -46,11 +38,13 @@ R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限�
 
 第32局部补证：第32的实际p普通商再精确定位：KLZ8.1.7的F^{--}零经去面与四δ整除仍为零，因其Fr−1在每coefficient quotient为unit。两weight-one p-refinement依次选原E137或E219的étale商，对应该曲线分量已满足研究处usual；这是两个各自的全球类，未断同一类两分量均usual。最后一角的上层实际unram有限读数为h_q B₀，h_q=(q+1)/p^a，B₀为下方divided singular读数；通常corestr在此finite线上乘p^a，不能从低三角类直接推上层非零。
 
+第34：[原双角CT的线性窗口](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)。full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
+
 ## 实际同步与提交
 
 source-sync25完成实际sparse partial clone和literal pull：公0994dbede6ee3e65cb06649d62813afbbfd9d210 @2026-12-08 03:26:23 UTC，私97e4fdcbf9e12ac9717e11d0959dde1889d034e6 @03:28:25。两树clean、三README blob未变，已逐一比较。run47978675935/job147182368077，decoded log7379B，SHA256 c3089fb7a8a77873bb92c59bd9101bfd2b2262a94ba3d153929de41a5bbd9b51；完整JSON回执见本轮note。
 
-第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
