@@ -31,3 +31,22 @@ $$
 where $E_{tj}$ has orthonormal columns. All three components of the induced metric therefore agree *exactly* there with those of the modified initial embedding. The curved outside and the transition regions are still present.
 
 Let $e$ be the largest positional change in the graph replacements; $e=O(d^2)$ uniformly, and subsequent registration preserves each image. The initial diameter is at most $9.4835+2e$. The marked bound stays at least 2.878919047 since the two center trajectories are untouched. The image-displacement bound is at least $1.294344991-2e$ by the endpoint diameter comparison. Taking $e$ small ensures both $R_2>(9.4835+2e)/10$ and $2.878919047>.3(9.4835+2e)$. This gives one genuinely changed, continuously thick, spatially $C^2$ closed movie with both terminal bounds and exact common metric on two fixed material disks. It leaves open the common metric on their complement.
+
+## Registered tangents of the unmodified movie
+
+At the two genuine trajectory labels the multiplicative gate of the 102-step material map vanishes together with its first derivative. At those labels its Jacobian is the identity. Each original harmonic chart and its inverse still have to be accounted for. The verifier solves for both raw footpoints, encloses the inverse error by the rational cardinal-spline residual times its certified inverse Lipschitz bound, and evaluates all chart and physical tangents on every intersected knot cell. It includes the three actual ambient maps and their normalization. The initial feet each touched four cells; each terminal enclosure stayed in one cell.
+
+Suppose the same two endpoint metrics $G_0,G_1$ at a material point could both lie in $[(1-\epsilon)g,(1+\epsilon)g]$ after multiplying each by an arbitrary positive scalar. For $\kappa$ the condition number of $G_0^{-1}G_1$ this requires
+$$
+\kappa\le\left(\frac{1+\epsilon}{1-\epsilon}\right)^2,\qquad
+\epsilon\ge\frac{\sqrt\kappa-1}{\sqrt\kappa+1}.
+$$
+For a rigorous lower bound one may divide the Rayleigh quotient of any nonzero rational tangent direction by the quotient in another such direction. At the two separate marked material points the verifier found respectively
+$$
+\epsilon>15202421/10^{10}
+\quad\text{and}\quad
+\epsilon>15142277/10^{10}.
+$$
+The larger lower bound is 1520.2421 ppm. Thus the earlier thick movie under its specific retained material registration cannot pass the one-ppm test, for any choice of common metric or any endpoint conformal factors. This conclusion allows a new registration with free derivatives, including the one used for the modified flat disks above.
+
+The first direct discriminant computation in run 48119598198 stopped at a nonpositive interval lower bound before giving a certificate. The two exact Rayleigh tests were returned in run 48120261276, job 147668591528, artifact 16195860023, 1728 bytes, SHA-256 `96eed624bbef0734cbd42c40298ff02f4b61992ca49ceaf6fda90e4a79b40c92`, source and trigger `0b40ffaa0bea8c186474bc0f194bd25728e37558`.

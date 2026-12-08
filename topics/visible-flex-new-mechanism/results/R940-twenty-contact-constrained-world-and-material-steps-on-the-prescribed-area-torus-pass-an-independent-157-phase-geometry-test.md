@@ -45,3 +45,21 @@ $$
 \frac{4503585447727433}{4503599627370496}.
 $$
 Its width is $4.884\times10^{-10}$ or less, under 0.000489 parts per million. This tightens one defining constant of the same target and leaves its geometry and previously certified systolic and curvature bounds intact. Source and trigger `df74fc3cfac5d0fc1644d373d1958ae32ec06fef`, native run 48115568177, job 147651914774, artifact 16192876427, 681 bytes, SHA-256 `71f77bf32e0466ee5541db4a2a5f7fd5381b26f6ad517e66667ef440c5aeda48`.
+
+## Sharp bounded-curvature fibers and whole-torus weak Codazzi tests
+
+Set $\kappa=1/r$ and write a shape operator as $S=\left(\begin{smallmatrix}H+p&q\\q&H-p\end{smallmatrix}\right)$. For $K>0$, continuity fixes a sign $\sigma$ for $H$ on every connected positive-curvature component through the whole movie. The closed convex hull of the shapes with $\det S=K$ and $\|S\|\le\kappa$ on this branch is
+$$
+\sqrt{K+p^2+q^2}\le\sigma H\le a,\qquad a=\frac{\kappa^2+K}{2\kappa}.
+$$
+The equality surface is a truncated convex graph, and convex combinations of its boundary circle fill its upper planar face. For $K<0$ the convex hull is
+$$
+|H|\le a,\qquad \sqrt{p^2+q^2}\le b,\qquad b=\frac{\kappa^2-K}{2\kappa}.
+$$
+Indeed the two extreme $H$ sections are circles with the same radius $b$; their convex hull is the full cylinder and contains every intervening admissible shape. At $K=0$ the full two-sign hull is obtained by the two limiting rank-one circles. These descriptions require $|K|\le\kappa^2$.
+
+On a closed surface, Codazzi for a symmetric shape operator is equivalent to divergence-free $\operatorname{cof}S=(\mathrm{tr}\,S)I-S$. Each periodic material vector field $V$ therefore satisfies $\int\langle\operatorname{cof}S,\operatorname{sym}\nabla V\rangle\,dA=0$. A strictly negative upper support integral would exclude the tested branch. Cofactors reverse the two deviatoric entries and have the same admissible circular fibers. On the $K<0$ cylinder the support in direction $(m,\mathbf d)$ is $a|m|+b|\mathbf d|$. For $K>0$ maximize $\sigma m\sqrt{K+x^2}+x|\mathbf d|$ over $0\le x\le b$; the maximum is either its value at $b$ or $-\sqrt{K((\sigma m)^2-|\mathbf d|^2)}$ at its unique interior critical radius.
+
+The hard nodal Gauss run 48116199288 preserved five actual fields with the same elliptic component signs and all of their registered Fourier proposals in artifact 16193516310, 3487958 bytes, SHA-256 `de508e73cb6ea56336b45b914c61800330b7d6c183a96b6a63b0f476f58e699a`. On the separately projected $83\times61$ sites, determinant error was below $4.45\times10^{-16}$ and principal magnitudes at most 1.053674162. The worst Codazzi RMS increased to 1.747646. The workflow then failed on JSON serialization of a NumPy integer after the complete NPZ had been written. Downstream jobs read the saved fields directly; the scientific steps were not repeated.
+
+On 3149 actual material sites we tested 234 independent periodic vector-field components using the exact covariant symmetric gradient and area weighting. A convex-fiber field achieved whitened moment norm $8.776\times10^{-12}$ while its pointwise determinant still had RMS error .112874 and peak .684358. The smallest sampled upper support among its test directions was positive .146291; independent spatial samplings gave .147400, .149094 and .149330. These positive tests give no continuum separation. The convex candidate and all coefficients of the selected test field are saved in native run 48119598012, job 147666255519, artifact 16193263485, 79105 bytes, SHA-256 `532304e77baabb5998c67f0a4f4292c8c2153966c0ac065a3aacc74932590ca6`.

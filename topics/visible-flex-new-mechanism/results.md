@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [B1两真实标的端时一导强迫误差>1520.2421ppm；改变局部实体和一导后两个固定正宽盘精确共g且全时仍厚、同末双宏]( results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)。
+
 - [非多项式外环的共权Taylor控制及已过149993叶](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)：48114461938尚余854盒、无严格点反例；新控制点差分核只续未决盒，完整管仍欠。
 
 - [第十九完整精确闭腰及原函数前三阶包络](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)：1637段/0余，保留四个实际角参数，以精确积分和双反射闭合；焦余>.00352846、正流支撑>.09263889。中央样条不变，剩余外环48114461938正接同一精确Γ。
