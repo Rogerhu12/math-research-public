@@ -31,3 +31,9 @@ R1362–R1368 已登记完整证明。原 E−648 的首环面矩接到通常主
 在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。[完整证明](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)。
 
 实际同步：2026-12-08 05:48:27 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0cc82ac13aea0e6474ba6f4c073bd0f5256778ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1371：原高中心 Hecke 值的超奇异双槽首位
+
+在同一物理旧标记与原始导子求和中证明规范双槽系数的整性及首位公式 H_C≡κ_C²H_0,C，全部阶乘和 σ 的唯一 p 分母均已支付。参考 H_R0 因秩零原值而为单位；未用未许可的高阶 GM 范围。[完整证明](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)。
+
+实际同步：2026-12-08 05:48:29 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b17eb7c7c6d37bf243e4bd0c00d6a50a909a2818**；相对前次已读提交，根 README 与本课题 README diff 均为空。

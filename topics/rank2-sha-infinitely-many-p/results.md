@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1371（原高中心 Hecke 值的超奇异双槽首位）**。在同一物理旧标记与原始导子求和中证明规范双槽系数的整性及首位公式 H_C≡κ_C²H_0,C，全部阶乘和 σ 的唯一 p 分母均已支付。参考 H_R0 因秩零原值而为单位；未用未许可的高阶 GM 范围。[完整证明](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)。
+
 - **R1370（四元数整数测试向量、两个原周期与真实首商）**。在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。[完整证明](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)。
 
 - **R1369（高权 CM 代表的紧四元数核与非零完整旧周期）**。在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。[完整证明](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)。
