@@ -13,6 +13,6 @@ def main():
     load_inputs=defs[defs.index('tab[0]=1;',defs.index('int main(')):defs.index(' ifstream file(')]
     load_inputs=load_inputs.replace('return 2;','throw 2;').replace('return 3;','throw 3;').replace('return 4;','throw 4;')
     Path('two-sided-parallel-remote.cpp').write_text(old+defs[:defs.index('pair<I,I> increment')]+loader+'void load_inputs(){'+load_inputs+'}\n'+new)
-    subprocess.run(['g++','-std=c++17','-O3','-fno-fast-math','-ffp-contract=off','two-sided-parallel-focal.cpp','-o','focal'],check=True)
+    subprocess.run(['g++','-std=c++17','-O3','-fno-fast-math','-ffp-contract=off','two-sided-parallel-remote.cpp','-o','focal'],check=True)
     subprocess.run(['./focal',str(t),str(p),'3072'],check=True)
 if __name__=='__main__':main()

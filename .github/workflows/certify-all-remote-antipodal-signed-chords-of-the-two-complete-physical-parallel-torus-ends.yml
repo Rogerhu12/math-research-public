@@ -129,7 +129,7 @@ jobs:
           name: physically-repaired-prescribed-area-torus-with-all-local-world-values-and-curvatures
           path: topics/visible-flex-new-mechanism/new-repair
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
-      - name: Restore the actual geometry using its full moving world jets and verify 49 phases
+      - name: Compile the complete world-normal pair kernel and check all remote signed chords
         run: python scripts/r940_test_all_oppositely_oriented_remote_normal_chords_on_both_full_parallel_torus_end_images.py
         working-directory: topics/visible-flex-new-mechanism
       - uses: actions/upload-artifact@v4
