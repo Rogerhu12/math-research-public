@@ -1,5 +1,5 @@
 {
-  "entry": "harmonic_world.py",
+  "entry": "quartic.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -208,38 +208,24 @@
     "harmonic_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_whole_quadratic_torus_in_one_marked_harmonic_atlas_and_measure_the_density_left_after_matching_both_actual_periods.py",
       "91ab6666c69417ccd5e16874755a0f3645d19964"
+    ],
+    "quartic.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
+      "a7fd6e991e53e54d50afb539537010af8b951036"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Evaluate every corrected complete torus in its actual harmonic material atlas and test the scalar density against the signed motion constraint",
+  "subject": "Prepare one continuous quartic world family with stable two-period Newton predictors on every time slab",
   "additional_previous": [
     [
-      16165639229,
-      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
-    ],
-    [
-      16170579214,
-      "77f55bebf3b8cfee5e8f9f516635a11159cfe576e3e2223a92e9c8236efd892e"
-    ],
-    [
-      16174290652,
-      "8a19481f9f72837b3559718d6fb76bf58bcc5e8418b7514738de356a1372060c"
-    ],
-    [
-      16172614040,
-      "82cb94a91039a6b60348e362cda387fd4d66bbf3ad3098ec3ede3acaedef89da"
+      16177530588,
+      "a5bfd25d2e8a419c2334e87ea2cb3b7d6b4878d239713f938be88a8ac4cd4614"
     ]
   ],
   "restore_members": [
-    "world-time-spline-sites.bin",
-    "registered-chart-spline-sites.bin",
-    "complete-forward-area-shear-material-charts.bin",
-    "static-positive-tensor-in-the-forward-area-shear-chart.bin",
-    "complete-shape-first-offset-affinities.npz",
-    "complete-geometry-first-period-and-area-physical-stations.json",
-    "ambient-quadratic-physical-torus-and-periods.npz"
+    "quadratic-harmonic-world-and-log-density-charts.npz"
   ]
 }
