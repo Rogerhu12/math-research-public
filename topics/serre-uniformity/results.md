@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2118-an-auxiliary-frey-curve-with-binary-tetrahedral-dyadic-inertia**（已证明）：[完整证明](results/R2118-an-auxiliary-frey-curve-with-binary-tetrahedral-dyadic-inertia.md)。从Chen8同一rank-one点的两真实共轭pole造K=Q√2√3上一条有理2挠Frey，3良好、奇处半稳，所有奇乘法最小Δ阶为2P倍。实际dyadic v(j)=19、v∆=5/11mod12迫全SL2(F3)惯性；对每原p>37辅助F[p]完整GL2，排CM低层形式。Box+完整降阶到唯一二素指数≤26；大p再由irrational trace排除、Blasius–Hida的SC位及mod2真迹缩成固定有限nonCM有理2挠曲线。每个真q四位同时给两乘法/两固定好迹条件；原p^h保留在几何阶，未升级低层比较或排尽非CM表。
+
 - **R2119-a-regular-quadratic-representation-from-composite-order-neighbors**（已证明）：[完整证明](results/R2119-a-regular-quadratic-representation-from-composite-order-neighbors.md)。同一原E的每个squarefree原素积n给真正循环n-neighbor有理D_S扭点；所有mixed邻首阶a²≥41²，étale首频CRT恰分成各单p指数和，tors迫den(J)^(1/n)|∏N_p而无合成域重复损失。非整J一次遗漏最大原素后，其余D_p生成F'的每个非平凡角色均由实际非挠点出现，B(LF')含完整regular representation，rank≥[F':Q]≥[F_T:Q]/2。每个真pole在全F_T分裂。未给整J同结论或uniform rank上界。
 
 - **R2118-ordinary-frobenius-at-every-positive-contact-depth**（已证明）：[完整证明](results/R2118-ordinary-frobenius-at-every-positive-contact-depth.md)。原同Eisenstein比较的每个positive opposite q7mod12，包括3|v_qJ的inactive接触，实际Frobenius相位比较给4q=a²+3b²且2^{b−1}P|a；仅ratio−1恰损一层2。Chen8的整段triple zero由固定B_|2k−1|(G+T)给出，完全在旧U之外；simplezero为B_|2k+1|(G+T+Z)，两列每个q19mod24皆≥4P²。精确5倍点给k=0或1mod5；h+16在8层无此类额外prime。全深量词新增，未界任大k。

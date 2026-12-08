@@ -32,3 +32,13 @@
 
 
 本次推前实际同步：run47995037155/job147301329705 actual git pull --rebase：公2026-12-08T07:55:46Z已读6cd7de5dfae6cd06247111b9c59539e25461b00c，私2026-12-08T07:55:53Z已读1788b4a10ae63ade8c346fc4616fe4cdd5319ae8；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：Kfrey
+
+**R2118-an-auxiliary-frey-curve-with-binary-tetrahedral-dyadic-inertia**（已证明）：[完整证明](results/R2118-an-auxiliary-frey-curve-with-binary-tetrahedral-dyadic-inertia.md)。从Chen8同一rank-one点的两真实共轭pole造K=Q√2√3上一条有理2挠Frey，3良好、奇处半稳，所有奇乘法最小Δ阶为2P倍。实际dyadic v(j)=19、v∆=5/11mod12迫全SL2(F3)惯性；对每原p>37辅助F[p]完整GL2，排CM低层形式。Box+完整降阶到唯一二素指数≤26；大p再由irrational trace排除、Blasius–Hida的SC位及mod2真迹缩成固定有限nonCM有理2挠曲线。每个真q四位同时给两乘法/两固定好迹条件；原p^h保留在几何阶，未升级低层比较或排尽非CM表。
+
+核验：源25aa5747/3f706f37全文18661 root/global双审；root精确K算术核共轭差/单位/四norm，F4上24自同构及commutator8实际执行；Box1.1、FS7/8(b)、NS8、Anni–Siksek3.1/§5 primary根亲读。
+
+
+本次推前实际同步：run47995037155/job147301329705 actual git pull --rebase：公2026-12-08T07:55:46Z已读6cd7de5dfae6cd06247111b9c59539e25461b00c，私2026-12-08T07:55:53Z已读1788b4a10ae63ade8c346fc4616fe4cdd5319ae8；根/题/私根三README原blob无变，root已核实际回执与空差异。
