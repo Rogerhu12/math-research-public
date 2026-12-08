@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1400（原两条 theta 截面的精确 Fourier 对偶、全非单位测度与物理单元）**。在原共同288度标架上用完整 Heisenberg 对易与3处相位精确求得 Fourier 标量 π^k，归一加性单元等于相反射线上的单个真实扭点值；全 germ 给出非单位子测度和相同 Euler 因子。两真实行的 wild Mellin 比在双向 Gauss 消去后相等；除 O_L(√X) 个例外，选定正密度进列中所有非零物理单元同时为单位，且每层原比值有至少 φ(p^k)/288 个不同还原。原对数矩的非零性仍未证明。[完整证明](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md)。
+
 - **R1399（原两条普通 theta 测度及对面 CM 射线的有界高度单元）**。MST 整 sigma 给出原两行的真正有界测度；原 Katz 商全深度等于两条 Mellin 变换之比的平方乘单位，原切线非零精确等价目标对数矩非零。用两个互素乘法指数固定实际扭点值，再由有限 Fourier 与 Galois 作用证明归一单元落入相反 CM 射线类域、满足迹关系，并有跨素数及深度统一高度界；此界尚未推出原对数矩非零。[完整证明](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)。
 
 - **R1398（两条原中心值行的显式 sigma 商与固定四阶扭点）**。完整求出 dyadic 与 triadic Schwartz 向量和 Weyl 相位，将原参考行降为同一 E:y²=x³+1 上18度截面 G=δσ(3z)σ(4z)/(6σ(2z)σ(δz))；原目标保留六个真实平移，所需6倍角度等于固定四阶扭点 U 处的协变导数。G 的18个零点全部确定且单重；未把不同角度的简单零点当作原 Mellin 首导数非零。[完整证明](results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md)。
