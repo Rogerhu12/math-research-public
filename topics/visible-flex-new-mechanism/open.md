@@ -24,9 +24,9 @@
 
 [修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948、初D<9.477224、末δmat>3.29393/δE>1.74260，本注册共g误>.16799987。[独立第四层](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)初D≤9.484898、末δmat≥3.30378/δE≥1.76884，全时reach仅证≥.25056。[续两步](notes/2026-12-08-physical-steps-for-the-whole-positive-density-and-invertible-registrations-of-the-geometry-restored-torus.md)在65时采样几何余+.0010004，81时全Gram对时log峰.361736；初目标可动，正用全密度与几何约束联调真实世界场。
 
-## D cap　完整周期螺带与全体法图
+## D cap　完整Bour环面与全体法图
 
-[整周Bour硬带](results/R940-a-full-width-embedded-periodic-Bour-annulus-has-two-exactly-vanishing-periods-and-forces-a-nonseparating-return-on-every-closed-completion.md)两周期严格相消。[自由初末十二整物](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)均有原远软路不足（浮积分差.429–.639）。[七相完整第2形](notes/2026-12-08-separate-rigid-orientations-prove-a-large-finite-marked-motion-on-the-complete-bour-return-and-isolate-its-focal-seam.md)分开两种刚体定向实得标幅≥.330068D、像径半差.073661D，但拼缝κ3.92399。[同硬带新整法图](notes/2026-12-08-the-actual-bour-band-is-a-scalar-normal-graph-on-the-whole-return-and-its-focal-tail-is-measured-in-two-material-atlases.md)独立重价标幅≥.327144D、像径半差.073662D、材图Jac≥.36955；峰κ3.78027仍高于3.7475，软尾q=−.24544、球−5.63e−6、全log2.11378。原翻支1.032已撤。固定硬正宽改二阶尾两矩，接整环面的谐周期、硬圆注册与体密度；共同g及全时管未付。
+[两矩法图整物及有向证](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)：36时幅片/5786角盒封连续硬支，两端各8192胞和两独立定向刚体权证，同一整物真δmat/D₀>.3185568、真δE>.179、D₀<2.6845296。七相全256角实价D₀≈2.668427，κ≤3.735201（176角3.736929），r=.26684270普通/异号球到舍入；材图Jac≥.369548、硬六迹误≤5.86e−10、硬log6.83e−8。全软log2.113779且原远软路径不足，连续全时管未证。[先前全物实价](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)保留；翻支宏1.032已撤。当前用真整软XYZ、双谐周期、硬圆注册及推前面积密度求同一g，全部新形重测阈值。
 
 ## 共同完成门
 
