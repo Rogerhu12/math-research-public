@@ -371,3 +371,5 @@
 - [逐坐标周期样条的真锚与全时正行列式](results/R940-sequential-periodic-material-spline-maps-preserve-both-witnesses-with-rational-one-sided-derivative-bounds.md) 由一阶相邻控制差给出逐纤维证书，允许任意横剪；完整三Gram仍须在实际图上重价。
 
 - [在真实法向平行体上构造跨原结点的全局C²材料图](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)，同像、同面积、同reach，任固定有限材标的世界位置与一阶导保持；原法向图仅保证全域C¹。
+
+- [精确开腰的整极射线注册](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)在同一物形给全相对Gram [ .69156,1.46223 ]、log峰.379960；重新优化全3796992足SPD余>.137828，极帽焦仍过界。

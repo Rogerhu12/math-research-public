@@ -349,3 +349,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 四次负面积尾的整区间解析界已付：R∈[3.005,3.0051]、d≤8时|m|<.781、r≤.953给r|S|<.745，C(8)>3.23，因此弱决定核先退出弧再可能欠厚。适用实际尾只需真Af>68，等待同一已请求密度有向积分引用，不重复积分，不冒整周期肩或g实现。
 
 - [实际径面积定义与4个相关R²端点均已封闭](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)。16896盒真Af∈(75.81400120,75.81400227)，正式靶配弱座仍严排reach≥.125。
+
+- [精确开腰的整极射线注册](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)在同一物形给全相对Gram [ .69156,1.46223 ]、log峰.379960；重新优化全3796992足SPD余>.137828，极帽焦仍过界。

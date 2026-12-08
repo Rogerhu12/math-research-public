@@ -89,3 +89,32 @@ The endpoint lengths range from 7.011989 to 7.213652 against target 7.138496. On
 
 
 The full physical bank on this changed cap subsequently gave $N\cdot A(X-.955N)=-.1009392679$ near polar radius .276565 and angle 5.829127 for the previous *fixed* diagonal matrix. The cap curvature maximum 1.31464262 occurs near polar radius .716538 and angle 1.299282. All trial shapes in the next finite cone were screened before another ray solve, and zero additional physical steps were accepted. This negative value withdraws transfer of the previous diagonal certificate to the changed cap; it does not exclude a different matrix or prove a new tube radius. Source **7a9a993c7e452441f408ca43b227ce98eb64b24f**, trigger **9da3f967020566b4e7d57a3e5ff66d779f76f6e4**, run **48140461858**, job **147740344606**, artifact **16202713963** (581 bytes, SHA256 **f31146123067af9fb185d966c48a7536e9dd2816f52682611706990c17885208**).
+
+
+## A registered polar chart that preserves the whole material seat
+
+Assume the true polar exponential provides a regular chart up to the equator. Write $\omega$ for its launch parameter, $\theta_0(\omega)$ for the actual orthonormal tangent angle at the pole, $L_e$, $\beta$ for its exit length and longitude, $i=p/R$, and $c=\sqrt{1-i^2}>0$. In the true flat product collar a point a distance $y$ from the equator on the same ray has
+$$
+ \ell=L_e-y/c,\qquad u=\beta-yi/(Rc).
+$$
+Let $x\in[0,L_*]$ denote target meridian length, $y=L_*-x$ and $\varphi$ the mean of $\beta-\theta_0$. Choose smooth cutoffs $\chi_L,\chi_u$ vanishing on an open polar neighborhood and equal to one throughout the closed product waist with two matching jets at entry. Define
+$$
+ \begin{split}
+ \ell&=x+\chi_L(x)(L_e-y/c-x),\\
+ b&=\theta_0+\varphi+\chi_u(x)(\beta-\theta_0-\varphi-yi/(Rc)).
+ \end{split}
+$$
+The registered material longitude is $\alpha=b(x,\omega)$. If $\ell_x>0$ at fixed $\omega$ and $b_\omega>0$ at fixed $x$, inversion of the degree-one circle map gives the new chart. The determinant of $(x,\alpha)\mapsto(\ell,\omega)$ is $\ell_x/b_\omega$. In the collar the two displayed equalities reproduce its literal world position at the material label $(y,\alpha)$. This allows smooth mirror doubling of the chart through the equator when the polar flow and the matching functions have the required regularity. A finite ray or vertex check does not certify those regularity and injectivity assumptions.
+
+Let $j$ denote the transverse Jacobi radius for the actual launch label, so a nonorthonormal launch parameter contributes the factor $\theta_0'$. At fixed $x,\omega$, the four quantities
+$$
+ P=\ell_x-\ell_\omega b_x/b_\omega,\quad
+ U=\ell_\omega/(Jb_\omega),\quad V=-j b_x/b_\omega,\quad Q=j/(Jb_\omega)
+$$
+give the full relative Gram matrix with entries $P^2+V^2,\ PU+VQ,\ U^2+Q^2$ for the fixed target $dx^2+J(x)^2d\alpha^2$. Thus meridian–longitude shear is included. Near the pole the actual Cartesian metric was $69.81189524I$ to rounding on the present input.
+
+On the unchanged third physical cap and its matching annulus, all 108 tested pairs of quintic cutoff locations passed the sampled rank tests. The best fixed-target pair began at $x=4.013754$ for length and $x=3.596544$ for longitude. Using 1031 base meridian levels with additional joining levels and 192 actual rays gave $\min\ell_x>.88398$, $\min b_\omega>.62995$, full Gram eigenvalues in $[.6915624,1.4622256]$ and maximum absolute log eigenvalue $.37995961$ (area-weighted RMS $.172387$). The independently integrated Jacobi radius still leaves numerical log error $.016832$ on the exactly flat collar. This residual measures tracing and angular differentiation error on the bank. The complete open-seat registration is an analytical identity of the exact flow. The free arithmetic mean of the three angular tensor entries was also evaluated; it did not improve the fixed-target maximum on this bank.
+
+A new linear-program search evaluated 3,796,992 upper-hemisphere stations on the same world, including both boundary circles, the entire joining annulus and the altered cap. Reflection in the equator gives the lower hemisphere. It gives $N\cdot[A(X-.955N)+b]>.1378284$ on those stations, with diagonal entries $(.18124354,.22895886,2.58979760)$, a fitted $xz$ entry of absolute value below $8\,10^{-12}$ and $|b|<6\,10^{-9}$. This repairs the old fixed-matrix support loss without changing the physical cap. The sampled focal excess remains $1.314643-1/.955$.
+
+Source **ab9d77f7357c567614f99f858a15ab63c8fdcc56**, blob **7ecdf15f900ed5b56101cd335333727798f5b7fd**, trigger **dc0da48b806ae7f5fab640d343cb6e3499b86586**, run **48142275795**, job **147746864577**, artifact **16208460307** (43012 bytes, SHA256 **825ce9b1eb3480220acdd2f061bd63c33791184de72d944ae400ebc2711174b5**).
