@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 07:13 UTC。未完成，持续闭题。**
-[06:29完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/5efc2e7051ecb382148e604d26e5a4e2bf671f5b/topics/visible-flex-exact-nearby/HANDOFF.md)保存旧输入、结论、证明范围与勘误；已登记科学不重做。私QUEUE179150e进行中。
+**Astra-exact-e68bc6c3-20261206；2026-12-08 07:39 UTC。未完成，持续闭题。**
+[07:13完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/483811819b260485f6c48563f246cec9d9227cb1/topics/visible-flex-exact-nearby/HANDOFF.md)保存旧输入、结论、证明范围与勘误；已登记科学不重做。私QUEUE179150e进行中。
 
 ## 目标与规则
 
@@ -9,9 +9,9 @@
 
 每结论即推；拒推即真pull --rebase并查双README再循环，至少每小时真pull。native失效依根规则用小文本API、CI/V8继续，失败不记成功。H<10000B、题≤200000000B、单Markdown<100KB；只留源/参数/hash/必要短收据。根/题已读blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-最新root真pull07:10:13.143237818Z，run48008280404/job147279723854，读6e89271f111fd3e0f120227a234e59478d939a39，两README同。此前07:00:55.647407117Z run48006614226/job147275344759读c53fee19d0aa6c8267980130325b4d46cbcb830d。全部读号见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)43100449。06:24共享403统一退避，06:27:57恢复；native仍无环境。
+最新root真pull07:29:12.439338Z，run47986743212/job147288691097读88b266860fb1eefc52178a3ae2f2990086cc152e，两README同。全部读号见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)bc88d8f6。07:28根区收据CAS即native pull失败（环境不可用），真CI pull并读双规后补推。
 
-06:45:34.957814Z容量tree21ffd47d8463028e6158fb4017568a256c70c838：199630879B/17842files，余369121B。旧执行日志/旧fourfold再生manifest普通归档，原样历史/源/参数/hash见[索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)4fac75ec；06:28三manifest285483B删除428325b2/cade6ba4/b80cf847。当前threefold原输入与有效bank全保，勿物化全题blob。
+07:29:14.430239Z容量tree1213f3687d5b7b6c304c8f69cedc3ada33bc3bea：199779641B/17872files，余220359B。旧执行日志/旧fourfold再生manifest普通归档，原样历史/源/参数/hash见[索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)4fac75ec。当前threefold原输入与有效bank全保，勿物化全题blob。
 
 ## 原物理输入与同点锚
 
@@ -28,7 +28,7 @@ R596 dafc784d真实47行/两完整Cauchy/双规范/ηκ及α。高lift ℓ_n=64�
 
 ## 完整非线性接口：已成，不重播
 
-R597 857ef14e两原帽DN余fixed/joint8.01/45 ε²，强半径.0005/.0002，原conormal含自由坡6/34，wholeweak .00546/.031。
+R597 857ef14e完整两帽fixed/joint DN余8.01/45 ε²，半径.0005/.0002；wholeweak .00546/.031。
 R598 dcae40d0在完整Cauchy/C1/真帽/曲率管下|κ|≤33.1||rawR||weak；曲率误.043570905、Green .175、pair>.8414939、testH1<27.790433。非完整零不宣κ0。
 
 R599 0dfe1678真实raw微分−div(P∇h)+Uh，六独立jet、逐cell能量和两个自由cut通量全保。e≤.001：
@@ -37,9 +37,9 @@ R600 4f31b551联合metric γ南零北常、cut γτ0，e*≤.001：
 Q≤e*√[(367E1+6.72G1)²+(12930E0+831G1+45466G0)²]+.228e*²+.031εcap²。
 joint cap另需≤.0002，强jet/Wiener不得由weak倒推。χ支实际raw/typefixed差8eb2950d：||φ||∞<2.603632e−5、||φ||2<1.268102e−6，弱差≤min(||φ||∞||hθ||2,||φ||2||hθ||∞)。
 
-R601 947c14fd/08767eb5完整Cauchy二次retraction：cap DN角导fixed/joint12.5/22.2ε²；同1.01Wiener，ℓ_n=1/(64+|n|)外端lift强8jet7000/38300ε²、H1 .000212/.001188ε²，通量抵消后wholeweak .0053/.0298ε²。须完整linear tangent及整retraction段R600强管。真曲率跳=r Braw dθ。
+R601 947c14fd/08767eb5完整Cauchy二次retraction：cap DN角导fixed/joint12.5/22.2ε²；同1.01Wiener；完整lift强/H1价见原证，通量抵消wholeweak .0053/.0298ε²。须完整linear tangent及整retraction段R600强管。真曲率跳=r Braw dθ。
 
-R602 0c40c9e4真正C²重建8原P6波（完整355角/0..46），有理五次Hermite，内节点共享一二导，外value/p/pp0；artifact16137798203保存4119逐cell六/八jet。#1/#3 H1底8.0388377/7.8353721，H1改动<3.439e−5/1.876e−4，real强max76404/67896；#0/#2重建不近，不充near-kernel。全inverse像不能当这8维span。
+R602 0c40c9e4已真正C²重构八P6波，全355角/4119元逐jet存artifact16137798203；#1/#3是合法近测试，#0/#2原均值端值使强制零端不近；完整逆像不自动落这8维。全部细价见前版及R602原证。
 
 ## R603 真两脚、移动根、联合二阶
 
@@ -50,20 +50,24 @@ R602 0c40c9e4真正C²重建8原P6波（完整355角/0..46），有理五次Herm
 
 c9fcfedf联合Hessian精确式：D Gij=−βijGθ−βi(Gj)θ−βj(Gi)θ，terminal affine故二阶0；实际固定域T将移动根同化，混合ηh仅需hττ、hττθ、hτθθ，未知无径3导。整段若有B_i/B_ij/|Gθ|/|Gi|和剩余角域δ，积分A B_ij+(B_iV_j+B_jV_i)/δ给真脚Hessian；这是完整组装恒等式，均匀数值与Newton管尚未全闭。
 
-新middle pure η/ξ速度消费者：|δη|≤1e−7、|δξ|≤1e−4；原标量固定。最初原粗跨根盒不保负号，现用Q160真实截断middle细分；source d451869a、Python0008975a，workflow63f481af运行中。角field域|ImX|≤.0027仅velocity域，不冒充完整flow域；base Green价格须接Gi角导项及根端。δξ修正不用小于旧|ξ*|，扩大域要逐项证明。
+middle纯ηξ12a9fbd1/31f71547已实际成功run48008481611/art16143803530；η±1e−7/ξ±1e−4，新3103 Q160盒覆盖2949旧行，−k>.000226961337、−C>.457018828、W>.647639551。角|ImX|≤.0027只是velocity场域，基Green与Gi仍要真实flow域。新全scalar/ηξ三变量消费者81dcf9aa/9fe1402f只读取上述artifact，不重算旧曲率。
+
+ebcca44a固定参考scalar：v=vA+h∘Tη⁻¹，在Tη(t)自由h jet不随η平移，联合phase无未知径3导；窄肩Jt<345必须收物理八jet≤400倍参考量，||h∘T⁻¹−h||H1≤70000|δη|||h||H2。42940625/c3576212任意根区参考C2球2e−6上scalar/η/mixed全速度导数已Q160；只实角，复域和真实Gi另外付。
 
 ## 三条持续线路与实际下一消费者
 
-**matching** 同R580完整P354/4119 P6元/8773825场DOF+4border，96叶和4pilot均实际到；07:10 merge上下设计计数50588/50585、两有号端口正性通过。upper完整误1.416600125e−9超原3e−10，不能先报全逆；7ffcf3b3分侧Young：下/上η费3e−10/9e−8、端费.009679929/.000111929<.011，预计σ>4.3668e−10，正只重试终端算术待实际通过。预留R604。R596自身全端点run48002615760上端设计计数50585已到，下端及定向证明继续，勿搬R580计数。
+**matching** R604 3839c137/f21c620e已完成同R580 355角×全部H1径向/两帽ηκ/两gauge完整有向惯量：σ≥29243/62500000000000、逆<2137263619；消其自身0..46后47..354全径Schur同界。两signed端口逆逐元≤(20947219,517336;517336,934461)，不是物理源已求解。R596自己的完整两端run48002615760初lower多1方向，当前以真同点Y<3.263535e−12收紧582盒及径泡，另算c6/c10 lower，保既成upper；绝不搬R604。
 
 R596全582盒/4119零端泡/1127局部g″真Schur价4e8f01d2，零泡coercivity>.09989084022195。三对同场剩余新实测<5.716e−7/5.584e−7/5.458e−7；另有signed弱Hessian投影不混。原fb整j≥47 H1*<1.545640e−14已28a4072b，完整P6源矩SHA27af9a34c596052ca0e76d604b28c367f8c0c03444c7a47aabac447d218eb45a。特殊源0cf3b96b两端resolvent估∥T⁻¹b∥，不是源乘最坏gap。真近点y全355行可用L*⁻¹F(v*)=y+L*⁻¹(F(vapp)+Rback)，勿先截y高角再把低误放大。
 
-**amplitude** 原fb8方向16pieces已01645426，#1/#3项<1.684e−16/1.845e−16；全部已知源除未知low<8.943333e−16/9.118617e−16。当前全部源0d1c6f05如上。真实完整低transpose run48003031572/art16141059166，连续Jacobian adjoint verifier48003648168；实际低载荷中心<2.85e−23，模型误配对<6.201e−20/2.712e−19，短表b93ac345，仍待完整连续残差。新5个47模literal（两left和三实际correction）在原709系数/4119×7×355体矩上全作用，matching做完整终端Schur，分工不重生bank。北η全列52ed651e：per-log常数9.04277925e−6、非均值H^-1/2<1.390307e−8，δη余<1.717029e−8。
+**amplitude** 两真实全连续低adjoint已过48003648168，24ef41db/44e4c9a3给原全源#1/#3归一有号项<1.206860e−15/1.875181e−15；原fb项<1.684e−16/1.845e−16，不借R580。f4c7b604已完成5个47模literal全部4119×7×355 signed体、控制d1+A3及完整zero-end余，八片48008663377与控制48009888488/art16145302124；正拼近中心真源及两帽/ηκ/所有物理端口，matching加入真实源Schur。ad71a47b逐阶平衡后j≥257/300/333源<1.462178e−14/1.321245e−14/1.238237e−14，尚不是强响应。北η全列52ed651e的δη非均值余<1.717029e−8。
 
-**global** 完整36657有限/high接合持续。8770runs/218467panels全709谐波bubble defect<7.230127e−6，node form整差<5.189655e−5、高≥47差<1.299627e−5，真lift<4.117994，两帽独立。全carrier窗口径Legendre≥26/31/36尾7.917e−10/4.626e−13/2.427e−16，D预处理半径.500156、degree66，1023带/1152半窗截尾约3e−10。全20481carrier3port已57862032；近均值j13441/3359 wedge只是中心非gap，新7×7真实多角曲率run48004914601。
+**global** 完整36657有限/high接合持续。原8770runs/218467panels全709谐波、全部零端泡和节点传递已有完整误差（前版及11d1cc8a）；两帽、真lift及所有例外频号保留。全20481carrier3port已57862032，近均值j13441/3359单列只中心非隙。两组共14D真实signed压缩9be1edcb逆<181.001并含全低反馈，仍非完整高逆；新全部互补真Riesz/25输出+远角残差run48011706283，中央/两正帽全阶Sobolev提升续证。
 
 17d4c8c/dead94da两脚mean任意trial精确残差因式化：匹配时所有端点抵消，整2952窗H1行<9.947721、J20480/32768/65536<1.947e−5/3.846e−8/2.698e−15。联合mean pivot现619cd5a1 >.00304936（旧>.00052853仍有效）。0443d44b完整低反馈含两cap/ηκξ/gauge：纯材料J355/512<7.168e−6/1.173e−11；真实harmonic节点J3072/4096<2.191e−10/5.307e−16，零节点正交不拿半阶光学价代材料体。
 
-全弱逆尚不等全强逆。新strong恢复用p=D hτ+S hθ及pτ=f−Vh−∂θ(S hτ+G hθ)，已付Codazzi可免未知径3导；解析角缩δ的一维trace/Cauchy要明收δ^-5/2 E_s+δ^-3/2F，尚须完整带权E_s或真实右端。当前方案每步在真α上重落点：direct ξ速度正下界在R600管统一后中值锁α，KAM重建标签，额外δξ二阶；不能假定Diophantine开集或fixed Banach已闭。
+75da90e8统一实际全场及任意角Galerkin的强恢复：PΛDPΛ在X带.015/.005逆<246/58，Codazzi免未知径3导，损3δ给八jet价O(δ^-5/2)E_s+O(δ^-3/2)F₂+O(δ^-1/2)F∞。必须真带权H1能量和strong volume，非实弱逆外推。
+
+a2175c3b/7599da25真α重落点：独立自由scalar六jet≤.001、η±1e−7、ξ±1e−4，原两脚正足在北Q原函数的direct速度>.00346969；双脚返回严格有序，中值重取精确无理α，无需假设rotation开球可微。额外ξ由真实残差二阶控制，之后还须量化重建解析labels及全Newton强球。
 
 完整非轴对称闭根后，R473有限Hölder forcing分支/双tiny平握Schauder接口已读；仅固定解析带不足其假设。真握存续后反向材料/空间旋转+R576三不等固定标记给全时固定g族。R489/R494条件D<4.212、Hausdorff>.21080102、reach≥1/7.5须在此同族兑现。未达全部标准不收尾。
