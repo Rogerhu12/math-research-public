@@ -15,15 +15,15 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真负肩连接后从真实末物继续
+## A root：真肩、实际末帽与完整比较靶分开固定
 
-[19+2整球及全时面板](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)ec824bea的2330231新叶零余；r=.9529041832074551>D/10、D9.52904083207455、同相δmat>2.87757/δE>8.9e−9。此母几何未迁新帽。
+[旧19+2全时母几何](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)已证r=.9529041832074551、D9.52904083207455、同相双宏；未迁新帽。**[H³旧领严格退役](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)**只排其精确表示，e2c8debb不得重启。[原世界8步/材料16层/任点桥和全部输入pin](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)保留，构造Q64+16、g55053572、Γ06a3eaff固定。
 
-[旧8真世界步](notes/2026-12-08-eight-actual-world-steps-reduce-the-fixed-negative-collar-complete-metric-error.md)d51c1aa0+[16完整材料层](notes/2026-12-08-sixteen-complete-globally-invertible-material-layers-lower-the-actual-negative-collar-error.md)d16a0674曾将g55053572完整Gram降至.14860369，Q全域σmin>.0014。[新1572864焦足](notes/2026-12-08-the-actual-eight-step-cap-has-a-numerical-area-gap-and-passes-new-focal-layouts.md)rκ.9991597，但物/靶面积差约.001447。**[H³旧领严格退役](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)**仅排精确表示，不伪称1ppm下界；e2c8debb旧续算不得启动。
+[理想真GC肩全域局部几何](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)48170127923用原Γ1637叶全过：全部z≤.45在更严r=.952905下双焦/正流/点径有严格余。它不替单Hermite误差或外帽全管；集中131072/65536两已付轨迹不得重算。
 
-[全圈真GC负肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)用真Γ06a3eaff、h1.092/λ.12/z≤.45；131072集中轨迹48158130571/art16213413331的周期误1.92e−13、变分残5.67e−7、两网Xuu差.00372各分记。[任点Q64+16桥](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)48158288629/9a5220c5已实核六喷逐浮点同，新的完整肩坐标误<2.9e−15。
+[真连接实物](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)固定core/end=.02/.45。首8步末816d4b81；精确32→64续48168880784只新接受1步，共9步末 **ce4fec79/art16221929561**，独立516097点焦1.517976、完整g0误.250663。其后十案在参数盘中心.55冻结下停滞，不能重复。新唯一续算恢复第9物全系数，实际记录每个坏焦足的旧/新有效列，解除这个额外中心冻结，只保真Cauchy芯；同时从原8物的432×1117独立布局补存全部几何坏足。全新真实XYZ步使用下述完整比较靶。
 
-[同一位置函数真连接及8新物步](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)48163818418/J147823169665：固定core/end=.02/.45；130300点rκ2.78408→1.516916、完整Gram.362738→.253761，393217独立点1.516305/.253926。core采样.994458/2.08e−11，未付连续GC误差。末物816d4b81/art16218977283，源2ff7a10c，已存每个方向/工作足。**唯一续物**用三次样条精确二尺度32→64，不重拟初帽、不重放任何GC/8步/16层；释放支撑在物理半径.55以外的全部XYZ细格方向，保所有旧足及新独立坏足。构造Q16/g550固定，后续自由比较Q/g不得回流改世界。新物仍欠连续管、共同g1ppm、冻结精化及mesh；[固定密度W+b椭圆](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)可作比较门，[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)现连密度/cross一起释放：127控、极点标量、末5恒等，实际全K及两谱锥同求；小Arb核z(.97)>.02保原芯，有限曲率价不充连续证；第一份完整靶只读实际8父816d4b81、保全部旧足，独立432×1117。续物48168880784已返第9真步ce4fec79/art16221929561；独立516097点焦1.517976/Gram.250663，中心.55受限方向随后停滞，下一步先定位并释放其真物方向。靶48171154632只在8父上实返e523c51f/art16220549628，独立482545点误.248495；严格z(.97)>.0308142保芯，48dyadic正控全证。
+[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。仍欠全帽/全时连续管、同一g1ppm、冻结精化和真实mesh。
 
 ## B global：旧三阶连接环严退，整圈真负肩已换入
 

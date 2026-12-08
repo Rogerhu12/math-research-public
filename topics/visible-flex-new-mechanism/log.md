@@ -421,3 +421,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 22:13 UTC　新两端的真内距窗口和已落地的共同张量半步
 
 [完整有向证](results/R940-the-released-torus-endpoints-have-exactly-equal-intrinsic-marker-distances-and-both-macroscopic-displacements.md)48172716398/16221984208严格通过改变初末世界后的同一标对内距、全刚体商宏幅和非同像。[实际25时联合半步](results/R940-free-torus-endpoint-markers-give-twenty-four-distance-corridors-and-one-genuine-joint-world-and-metric-step.md)48171436938/16221189190把独立谱log降.897415，两标空间弦差/2为4.07123。48173560404只从此真实半步接全材料重标、自由两标三维与共享张量。
+
+第9真物的唯一全空间续算已发：旧中心.55额外冻结解除，任一新方向前逐坏足记录原/新控制支撑；构造Q/g不动，新比较靶e523c51f。原8父的同432×1117独立网全部几何坏足先真实补取并保存；两个父用各自目录，绝不混同名工件。原8/9步、靶2步、GC轨迹均不重放。
