@@ -4,6 +4,12 @@
 
 本次压缩前逐字全文见[至R2112三挠标记缺口档案](GAPS-archive-2026-12-07-through-R2112-marked.md)；旧§1的全部已登记覆盖、准确量词与撤回说明均保存。以下保留原§§2–6的实际缺口，较新正式结论以本节和results为准。
 
+## 全部原Cartan域的有效同时控制
+
+**R2118补充：原二挠号的全部Cartan域有效同时界**（已证明）：[完整证明](results/R2118-effective-simultaneous-Cartan-fields-from-the-original-two-division-sign.md)。令原二挠号域$k\ne\mathbf Q,\mathbf Q(i)$、$D=|\operatorname{disc}k|$、$T=k\mathbf Q(i)$。同一合成域任一元素$s$的全部负号深度积$P_s\le2^{19}D$，故$K_p\not\subset T$的全部积$P_{\rm out}\le(2^{19}D)^2$，任多不同K、任意真分母；整J有效改进为$D^{1+\epsilon}$。同一ray理想分配不同真实Frobenius载体，每载体全部原素幂共同整除一个非零整数迹。结合新同类双素数，$D>652,W=D\log^6(2D)$时全部非Gaussian的普通/增强深度积$\ll D^2W^{24}/D^4W^{24}$；p1mod4、p1mod12的全部域分别$D^2W^{12}/D^4W^{12}$、$D^2W^4/D^4W^4$。原$v_2J=0$或真实指定正接触排Gaussian。新处是有效性；旧R2090的无效D幂更强，变化D及未排Gaussian仍留。
+
+同一ray理想的范数只付一次，按每个实际载体先乘全部原p层再取迹界，避免对变化域个数收费。k的D仍随曲线变；本条不把判别式依赖隐藏进绝对常数，也不把未付Gaussian或小D内部域删出完成量词。
+
 ## 变化Mordell靶秩一的实际实数界
 
 **R2112补充：混合Cartan Heegner与原Mordell秩一大小**（已证明）：[完整证明](results/R2112-mixed-Cartan-Heegner-maps-and-the-actual-rank-one-Mordell-bound.md)。每个cube-free非cube $b$ 的实际解析rank1曲线$A_b:y^2=x^3+b^2$，无局部三同源比限制、含全部$v_2b=0,1,2$，$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon2^d|b|^{1/3}R^{1/3+\epsilon}\ll_\epsilon\#\mathrm{Cl}(\mathbf Q(\sqrt[3]b))[2]R^{1+\epsilon}$，$d=\dim\operatorname{Sel}_2$。两真实辅助D分别控制2/3分母；有限三进整格与实际对应次数付每个Cartan位置恰一份3，潜在ordinary BSD移除Manin普通部分。原负支两类/小t/Reg假设下，d有界恢复$R\le p^{2-\eta}$窗，一般d给$R\le p^{2/(1+2\theta)-\eta}$、$\theta=0.2784\ldots$；含$p\mid b$。仅Sel2维1且Sel3维2时控制全Sha，任大R/t与高秩仍留。
