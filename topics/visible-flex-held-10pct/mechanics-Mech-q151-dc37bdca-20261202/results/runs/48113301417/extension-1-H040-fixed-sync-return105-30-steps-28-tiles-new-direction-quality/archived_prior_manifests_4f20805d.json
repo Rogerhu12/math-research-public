@@ -1,0 +1,8 @@
+{
+  "source_commit": "b3f4e7b45d754e88f110c3082f657def2e9b7b47",
+  "retained_current_manifest": "results/runs/48113301417/extension-1-H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199822032,
+  "registry_sha256": "eb0bec4bcbe28a0105e856c8fe71a08abcba9556894a243687fafc43e016ca6a"
+}
