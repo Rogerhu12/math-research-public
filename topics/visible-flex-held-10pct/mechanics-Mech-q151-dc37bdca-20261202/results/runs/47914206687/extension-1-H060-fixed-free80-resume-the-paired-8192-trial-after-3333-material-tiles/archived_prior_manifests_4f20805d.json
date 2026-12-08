@@ -1,0 +1,8 @@
+{
+  "source_commit": "b420344c4d632daaf4b434147933e58659fc8493",
+  "retained_current_manifest": "results/runs/47914206687/extension-1-H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 16498,
+  "tracked_directory_before_bytes": 199485952,
+  "registry_sha256": "d25ffaff08a8607d44229f667f95f0d93dbd742e86172a365942d4e7b5bd91f8"
+}
