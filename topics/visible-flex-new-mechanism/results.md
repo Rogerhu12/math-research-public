@@ -8,6 +8,16 @@
 
 ## 新增结论
 
+- [固定源的精确整球正则能量与真正连续图误差](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md)
+- [三镜固定极轴，只需硬平带两个盘平均](results/R940-three-material-mirrors-recover-the-exact-two-pole-sphere-gauge-from-two-regular-flat-waist-disk-means.md)
+- [同一540930物点的三个嵌套势空间](notes/2026-12-08-one-complete-physical-sphere-and-three-harmonic-trial-spaces-isolate-the-polar-area-registration-error.md)
+- [第26步完整静球的两网物理载荷与独立前向微分](results/R940-the-twenty-six-step-physical-sphere-has-two-actual-polar-area-loads-with-an-exact-raw-material-scatter-and-an-independent-forward-Poisson-audit.md)
+- [整面内部复合的双极规范及真实静球下降](results/R940-the-two-pole-Mobius-map-inside-positive-spherical-faces-and-ten-independent-physical-orbit-budgets-give-a-real-static-area-descent.md)
+- [17个真实球图的有符号曲率与注册面积比较](results/R940-the-stored-static-and-moving-sphere-maps-have-independent-signed-Gauss-and-true-shape-operator-log-metric-prices.md)
+- [20步父的两个实网和五时整闭球首次全物理下降](results/R940-two-finer-whole-sphere-registrations-admit-one-real-five-phase-physical-descent-and-a-verified-static-two-pole-shape-load.md)
+- [Gauss图给真对数度量的每个非恒模及完整热核尾](results/R940-the-physical-Gauss-map-prices-every-nonconstant-log-metric-mode-and-a-finite-heat-weighted-spectrum-controls-the-uniform-relative-error.md)
+- [几何有余处的真球片及有限矩一阶满秩](results/R940-a-small-real-umbilic-patch-can-be-built-inside-a-thick-free-carrier-and-gives-an-explicit-first-order-control-of-finitely-many-global-area-moments.md)
+
 - [真实两极规范给全腰时钟与全域静态矩条件，精确端相旋流保切除体积惯量](results/R940-the-flat-waist-clock-is-a-cotangent-in-the-whole-sphere-simple-pole-chart-and-paired-world-twists-preserve-the-physical-volume-witness.md)
 - [球面Poisson通量与硬域体积平均控制真实全物矩](results/R940-the-true-whole-sphere-area-moments-admit-a-flux-and-volume-certificate-even-at-the-simple-material-pole.md)
 - [几何厚度控制完整角尾，若缺陷趋零即可收敛到一个固定度量](results/R940-bounded-thickness-controls-the-entire-angular-density-tail-and-zero-whole-area-defect-converges-to-one-fixed-axisymmetric-metric.md)
