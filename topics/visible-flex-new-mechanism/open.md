@@ -4,7 +4,7 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：35径规、26全局、13真硬软、25几何＋13径规盘
+## A root：35径规、26全局、18真硬软、25几何＋13径规盘
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
@@ -12,11 +12,11 @@
 
 [26真腰](notes/2026-12-08-six-successive-true-waist-steps-retain-the-complete-twenty-sixth-sphere.md)：48007873646/J147278357139从20真增6步，26新锥/54真H全返。2J **.3770550366/.3858745319**，D9.522726726381334/r.9532726726381334，13268/15024站，全部原有限门；旧Q log **1.7996318528/Gram5.0474207138反增**。父art **16148526865/1627101936B/ec4bc5ab4b6e896f3a704a85941fb004df5e8509f7f53f3dcf05d44474f40078**，只取step-05原hard-offset全场/参数/两loads与根模板（含全部旧/新目标）。后继 **48017902306/J147311375720**（869cb9ba）已入科学，原60ec9722/591a489f，physical10/joint26/global26分账。
 
-[13真硬软](notes/2026-12-08-twenty-eight-directed-focal-sites-retain-the-thirteenth-sphere-with-six-true-hard-controls.md)：48005619472/J147271007376，α1/4接受、28站真实端点有向焦证；2J **.4417627325/.4518896476**，D9.459293072273393/r.9469293072273394，13268/11242站；旧Q log.789332未改善。父art **16143948319/276630616B/e72229f36490f829612e0558feadcdf4ede20dbc2f9b85a4d498382d3a5191ca**。后继 **48008231630/J147279546134**（e274d447），10b6aee3/子84b33a25，最多5紧邻真步，全部六硬自由、H64/33；physical10/joint26/global13分账。
+[18真硬软](notes/2026-12-08-five-successive-six-hard-steps-retain-the-complete-eighteenth-sphere.md)：**48008231630/J147279546134** 从13真增5步，19新锥/42真H全返，2J **.4046259852/.4140440505**，D9.49101383308102/r.950101383308102，13268/12483站，全部原有限门；末32站真实端点焦证。旧Q log **1.2241968266/Gram2.401433045反增**。父art **16147604940/1410542944B/eb8e09e98c6066383ad7a4a994208d3fb5380ce26e0010dce5799f50455913bf**，最后step-04原hard-offset四件/根模板含全部目标；10b6aee3/子84b33a25、六硬/H64/33，physical10/joint26/global18分账，准备只续此18。
 
 [25几何＋13径规C²](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：48004592315/J147267650932真增2半步，log **.1573516872/Gram.1704071587**，D9.426036554585377/r.9436036554585377，17678工作站/792双足、212482全站原门过。父art **16147511536/31396717B/90e3039c594f56462465a671a27bdb40600f75f15e173f5019178ee534e5af24**，finite-ball-center-reserves参数/全场名。后继真闭腰 **48017359115/J147309571637**（d2e6cd94）69b530dd/几何6e8c2b79/端点73dc14a4已科学；初48016377196仅旧几何SHA对象错，0科学步。两真腰、全部移动足及正焦门保留。
 
-[内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。唯一触 **4f6bd1116fec99afa0d5276d7ba7086187022017**，host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。
+[内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。
 
 ## B global：完整自由球的两端迹、体积分与最坏层
 
