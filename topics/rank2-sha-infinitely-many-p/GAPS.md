@@ -4,6 +4,12 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1384 后的全局缺口
+
+两条固定秩二曲线 $D:y^2=x^3-648$、$D':y^2=x^3-200$ 的整个通常 $11$、$13$ 主部均已证明有限。惰素处两条原低权中央值现在可同时排除零。固定 $r$ 后，$p\le X$ 的惰素至多有 $O_r((1+\log\log X)^2)$ 个例外，其余处两值之比的代数次数超过 $r$。证明在 $F=\mathbf Q(\sqrt{-3},\sqrt[3]{15})$ 上保留完整 $360$ 层，使用同一个 Galois 自同构移动两行。它给出复值非零和共轭之间的区分；同一个自同构可以移动 $p$ 上的素位。[两曲线的小素数证书](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)、[惰素相对密度一](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)、[次数与例外集的精确结论](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
+
+原估值的无穷素数上界仍是缺口。对 $D$，若通常 $\Sha[p^\infty]$ 无限，R1379 的原惰素权二归一值在指定素位的估值至少为 $4+1/(p+1)$。对任一充分大的好素数（分裂或惰性），取 $m=(p-1)/2$、$p^*=(-1)^m p$，同一个移动二次扭曲的原值满足 $v_pH_{D^{(p^*)}}(m)\ge5$，参考曲线的对应值估值恰为一。若能对无穷多个 $p$ 在该指定素位证明任一原界失败，即得到固定曲线的无穷结论。原分裂加权同源迹、相同局部测试的两个环面周期之比及惰性负主单位塔已经给出这些原值的计算式。[原权二读数](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)、[两型共用的二次中央值](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)、[负主单位的完整特化](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)。
+
 ## R1378 后的全局缺口
 
 目前对同一固定曲线 $D:y^2=x^3-648$ 已证明整个通常 $\Sha[11^\infty]$ 和 $\Sha[13^\infty]$ 有限。两素数共用一次精确计算 $H_D(12)=348136901387680204800$；其估值分别为二，适用条件在两处理论中各自验证。[两小素数的完整证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)。
