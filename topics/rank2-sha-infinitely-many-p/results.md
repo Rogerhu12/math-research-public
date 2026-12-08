@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1329（三个固定尖点对数与两位 Picard–Fuchs 微分）**。固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。[完整证明](results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md)。
+
 - **R1328（由两个固定级数计算导子三的完整第三位）**。利用完整原 Hecke 零迹消去未定环类提升，第三位只由固定周期和原映射级数给出；两种分裂型的坏条件统一为原固定微分的模平方系数条件。无穷非零仍开。[完整证明](results/R1328-the-complete-third-digit-at-conductor-three-from-two-fixed-series.md)。
 
 - **R1327（原 Rankin 包的两处分裂 Tate 配对与非分裂格）**。固定单位的两处 Tate 值均非零；实际非 CM 分支给正确 Hom 特征的非分裂格及精确 Selmer 复形。原 BF 类的第一层提升障碍消失，更高层和高秩原类的非零仍未自动得到。[完整证明](results/R1327-the-two-split-tate-pairings-and-a-nonsplit-lattice-in-the-original-rankin-packet.md)。

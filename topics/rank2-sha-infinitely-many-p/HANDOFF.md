@@ -11,3 +11,9 @@
 ## 本次继续登记
 
 实际同步：2026-12-08 01:54:20 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a66ad72dc6060ac813b539dde047d87494666324**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1329：三个固定尖点对数与两位 Picard–Fuchs 微分
+
+固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。[完整证明](results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md)。
+
+实际同步：2026-12-08 01:54:28 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2e3f1eb01db0b741f70ef7f9f12bfa9e29e9932c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
