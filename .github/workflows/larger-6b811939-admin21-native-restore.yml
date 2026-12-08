@@ -1,0 +1,163 @@
+name: larger-6b811939-admin21-native-restore
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-admin21-native-restore.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Partial clone, actual pull, immediate rules check
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin-read"
+          cd "$RUNNER_TEMP/admin-read"
+          admin_before=$(git rev-parse HEAD)
+          admin_code=0
+          git pull --rebase origin main || admin_code=$?
+          git diff "$admin_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$admin_code"
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          test "$admin_code" -eq 0
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+  verify:
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Partial object checkout for immutable historical-reader inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin6-repo"
+      - name: Fetch and verify the eight immutable pure source programs
+        shell: python
+        run: |
+          import base64, hashlib, json, os, pathlib, urllib.request
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          jobs = [('admin6-gen.cjs','9a08899fb39c9a17cee65bb0ce8071acf8b64051',15467),
+                  ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292),
+                  ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829),
+                  ('admin3-native.cjs','e96f7ff0cf695734264f5955260b277937df1e2e',10757),
+                  ('admin17-native.cjs','4ac9e36643d69aeedc74829ddd14b73d5e032441',18194),
+                  ('admin19-native.cjs','b8e695133e2f4fc13077daacb691a83316d11fe3',12711),
+                  ('admin20-native.cjs','cb8ee1e79955d71b2e5cec048f500a414691c1be',14195),
+                  ('admin21-native.cjs','bb7f64381fe56743d46ea86bd9f4b3f328537288',12941)]
+          for name, oid, size in jobs:
+              req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
+                  headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  obj = json.load(response)
+              data = base64.b64decode(obj['content'])
+              assert len(data) == size
+              assert hashlib.sha1(('blob '+str(size)+'\0').encode()+data).hexdigest() == oid
+              with (root/name).open('xb') as target:
+                  target.write(data)
+              print(name, size, oid)
+      - name: Preload exact small source objects for five immutable audits
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, re, subprocess, urllib.request
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          repo = str(root/'admin6-repo')
+          base = 'https://api.github.com/repos/Rogerhu12/math-research-public/'
+          cache = {}
+          def get(part):
+              if part in cache:
+                  return cache[part]
+              request = urllib.request.Request(base+part,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(request,timeout=60) as response:
+                  data = json.load(response)
+              cache[part] = data
+              return data
+          identities = {}
+          total_paths = 0
+          snapshots = [('d7678d9a947e61a9208d8de740e89cc00ab03f8b','admin3-audit-metadata.json'),
+                       ('f4ca9e48d154f918991f2b918eb95ea07d9ba18b','admin17-audit-metadata.json'),
+                       ('5faa54b4ecd4dabe7c1029b2e9bd8e97a930e2d9','admin19-audit-metadata.json'),
+                       ('55f6be73557040ed7bc8e4ef8788d26823ce569b','admin20-audit-metadata.json'),
+                       ('6476f5719a8d6db5fd785190dfb43726bb9f94ef','admin21-audit-metadata.json')]
+          for snap, target_name in snapshots:
+              root_tree = get('git/commits/'+snap)['tree']['sha']
+              def directory(parts):
+                  oid = root_tree
+                  for part in parts:
+                      data = get('git/trees/'+oid)
+                      assert not data.get('truncated')
+                      rows = [entry for entry in data['tree'] if entry['path']==part and entry['type']=='tree']
+                      assert len(rows)==1
+                      oid = rows[0]['sha']
+                  return oid
+              entries = []
+              def collect(oid,prefix):
+                  data = get('git/trees/'+oid+'?recursive=1')
+                  if data.get('truncated'):
+                      shallow = get('git/trees/'+oid)
+                      assert not shallow.get('truncated')
+                      for entry in shallow['tree']:
+                          if entry['type']=='tree':
+                              collect(entry['sha'],prefix+entry['path']+'/')
+                          else:
+                              assert entry['type']=='blob'
+                              entries.append({'path':prefix+entry['path'],'sha':entry['sha'],'size':entry['size']})
+                  else:
+                      for entry in data['tree']:
+                          if entry['type']=='tree':
+                              continue
+                          assert entry['type']=='blob'
+                          entries.append({'path':prefix+entry['path'],'sha':entry['sha'],'size':entry['size']})
+              for parts in [('topics','visible-flex-larger-amplitude'),('.github','workflows')]:
+                  collect(directory(parts),'/'.join(parts)+'/')
+              by_path = {entry['path']:entry for entry in entries}
+              assert len(by_path)==len(entries)
+              listing = subprocess.check_output(['git','-C',repo,'ls-tree','-rz',snap,'--','topics/visible-flex-larger-amplitude/','.github/workflows'])
+              rows = [row for row in listing.split(b'\0') if row]
+              assert len(rows)==len(entries), 'Incomplete immutable tree metadata'
+              count = 0
+              for row in rows:
+                  match = re.fullmatch(rb'\d+\s+blob\s+([a-f0-9]{40})\t([\s\S]*)',row)
+                  assert match, 'Unexpected source metadata'
+                  oid, name = match.groups()
+                  entry = by_path[name.decode()]
+                  assert entry['sha']==oid.decode()
+                  size = entry['size']
+                  assert isinstance(size,int) and size>=0
+                  if size < 100000 and re.search(rb'\.(?:js|mjs|cjs|py|sh|yml|yaml)$',name):
+                      count += 1
+                      if oid in identities:
+                          assert identities[oid]==size
+                      identities[oid] = size
+              total_paths += count
+              payload = json.dumps({'snapshot':snap,'entries':entries},separators=(',',':')).encode()
+              with (root/target_name).open('xb') as target:
+                  target.write(payload)
+              print('Complete immutable metadata',snap,len(entries),'blobs',count,'small source paths',hashlib.sha256(payload).hexdigest(),flush=True)
+          request = b'\n'.join(sorted(identities))+b'\n'
+          command = ['git','-C',repo,'-c','fetch.negotiationAlgorithm=noop','fetch','origin','--no-tags','--no-write-fetch-head','--recurse-submodules=no','--filter=blob:none','--stdin']
+          result = subprocess.run(command,input=request,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+          if result.returncode:
+              print(result.stderr.decode(errors='replace')[-4000:])
+              raise SystemExit(result.returncode)
+          print('Exact small-code preload',total_paths,'paths across five snapshots',len(identities),'objects',sum(identities.values()),'bytes')
+      - name: Complete twenty-one-schema restoration and all five full consumer-source audits
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/admin21-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs" "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin17-native.cjs" "$RUNNER_TEMP/admin19-native.cjs" "$RUNNER_TEMP/admin20-native.cjs" "$RUNNER_TEMP/admin3-audit-metadata.json" "$RUNNER_TEMP/admin17-audit-metadata.json" "$RUNNER_TEMP/admin19-audit-metadata.json" "$RUNNER_TEMP/admin20-audit-metadata.json" "$RUNNER_TEMP/admin21-audit-metadata.json"
