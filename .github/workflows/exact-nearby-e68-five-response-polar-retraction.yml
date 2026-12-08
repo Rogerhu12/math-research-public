@@ -1,0 +1,59 @@
+name: Complete polar retraction of the five C2 reference responses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-five-response-polar-retraction.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_five_response_polar_retraction.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48122331925
+          artifact-ids: '16196825330'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/five-polar-input
+      - name: Read current rules and bound both complete polar retractions
+        run: |
+          set -euo pipefail
+          until git pull --no-stat --rebase origin main; do
+            date -u +%FT%T.%NZ
+            sleep 30
+          done
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          root_rule=$(git rev-parse HEAD:README.md)
+          topic_rule=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+          if [ "$root_rule" != b9484a599d60e395cafa7258690df32bca330fc2 ] || [ "$topic_rule" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 ]; then
+            git diff b9484a599d60e395cafa7258690df32bca330fc2 "$root_rule"
+            git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "$topic_rule"
+            exit 1
+          fi
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_five_response_polar_retraction.py
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_five_response_polar_retraction.py "$RUNNER_TEMP/five-polar-input" "$RUNNER_TEMP/five-polar-output"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-complete-polar-retraction-${{ github.run_id }}
+          path: ${{ runner.temp }}/five-polar-output/
+          retention-days: 5
+          compression-level: 6
+          if-no-files-found: error
