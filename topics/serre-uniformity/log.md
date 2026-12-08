@@ -185,3 +185,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 全体j∈Z的非CM E/Q，杀q≥5纯scalar二次惯性得单一twist E₀且N=N(E₀)|N(E)。任同实际normalizer二号χ的全部已达原p幂Pχ，Pχ²≤4⌊(μ/c)/6⌋、Pχ⁴≤2N/3；N平方时≤4N/9。允许2,3 wild及任多坏素；不同二号总积≤(2√H)^dimX。真degree-one潜好迹、active j1728坏处半迹与所有原X₀(N)尖点共Whittaker因子给界；仍随原导子，不声称绝对统一。
 核验：18080完整源root/global独立全文核；原p位潜SS使所有degree-one迹0；bad WD判别含Frob、active半迹偶性、第二坏素、原level全部尖点valence严格计数已付。root直接读Assing–Corbett(24)–(28)/Prop4.1及Zywina Lem2.3与Th1.10。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower.md完整证明及五表同步。
+任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。
+核验：14286新源root/kummer独审、旧ordinary-class17227不可变依赖root全文复核；Lemos1.3/1.4及IngramTh3直接核原文。原q残余GL₂、CM惯性二与奇部分、Q8无sl₂平凡商、X₀=Fq而非错用原p注入，全部逐项核。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

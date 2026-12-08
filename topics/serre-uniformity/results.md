@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower**（已证明）：[完整证明](results/R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower.md)。任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。
+
 - **R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant**（已证明）：[完整证明](results/R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant.md)。全体j∈Z的非CM E/Q，杀q≥5纯scalar二次惯性得单一twist E₀且N=N(E₀)|N(E)。任同实际normalizer二号χ的全部已达原p幂Pχ，Pχ²≤4⌊(μ/c)/6⌋、Pχ⁴≤2N/3；N平方时≤4N/9。允许2,3 wild及任多坏素；不同二号总积≤(2√H)^dimX。真degree-one潜好迹、active j1728坏处半迹与所有原X₀(N)尖点共Whittaker因子给界；仍随原导子，不声称绝对统一。
 
 - **R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes**（已证明）：[完整证明](results/R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes.md)。对忠实不可约p′残余V及已保H¹的正常X₀⊃F=Q(V)，加入任意多个正常L^ab仍保全部H¹，当且仅当没有单个L含F；允许各L合成含F及p歧。双交换子逐底保非零、紧致性付无限合域；绝对不可约独立类联合像V^s，含全p∞tors时全部p^a类与primitive点的完整联合次数亦保。已接回真实原p>37及CM目标，含F时仅声明杀残余类，不误称全高阶。

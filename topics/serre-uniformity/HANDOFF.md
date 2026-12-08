@@ -48,3 +48,16 @@ normalbase已5140fe2265f5a54df77056e179b9936476af3fd3推，immutable blob7f4c640
 
 
 本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：poleclass
+
+**R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower**（已证明）：[完整证明](results/R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower.md)。任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。
+
+核验：14286新源root/kummer独审、旧ordinary-class17227不可变依赖root全文复核；Lemos1.3/1.4及IngramTh3直接核原文。原q残余GL₂、CM惯性二与奇部分、Q8无sl₂平凡商、X₀=Fq而非错用原p注入，全部逐项核。
+
+
+all-integral18080已cfcb7f9ff0a2e0c006ae7537ff22ea6dc1bac2c9推并immutable blobcb6aee60d7f860ffe92cf5ead37d41089c57f8c0核同。固定CM两类群7736正确源dce17476b9553a7c79ae4f16b8b4caeaf1130b1f已root全文读（先前摘要SHA错字404已校正）；nearlinear18792 c696全文root已读待核依赖；全integral一次系数另18792源aff33955eb2afbbfd6ef9a25033ab55e927083d9由global全文审，root待读。两18792为不同稿。
+
+
+本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
