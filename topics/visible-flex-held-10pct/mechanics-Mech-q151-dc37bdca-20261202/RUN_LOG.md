@@ -231,3 +231,18 @@ H060固定／自由80°的452 job147172464222在03:20:20 UTC退出。原模型�
 ### R142原生双仓拉取
 
 [R142原件](results/rules_refresh_native_R142_4f20805d.json)1548 B／SHA256 `23cb8cb599bd110e829b71197d19750dcceea91cdeffdea767fd9fe9fdb15c61`；沿原5128 B规则脚本，双仓实际pull于04:02:18.651969／04:02:26.757564 UTC完成，三README均未变。下一实际双pull早于05:02:18 UTC，计划04:35。规则克隆独立于工程发布克隆，私库正文未导出。
+
+
+## 458：实际主投影诊断与441两档纯读
+
+456诊断run47983050557/job147196806426/source18aaa4fa1696516bf8d81d64b845279c228e04ae已成功发布，04:15:53 UTC原生pull取得固定458789b0e817c86412792e24a5c2835018345404。实际[6988 B JSON](results/runs/47983050557/extension-1-read-H060-primary-8192-replay-checks-before-independent-material-tiles/output/H060_primary_8192_signed_replay_comparison.json)，SHA256 `d236ebf73625122feb39628fbd45677c4143998c0e74539db85dec915dc6ec5d`；run.json5066 B/`679bc4b9e5bad434abbdacce374b9ca7c37c231d4574eae98eab6c3ad1236a02`签明原6937 B诊断源码与452请求。
+
+四条件实值为zero_traversals=true、projected_hash=false、energy_within_original_tolerance=true、allowed=true。当前投影hash为6b98ffec…92bd8，原accepted及计划均为037efb22…cffd1；真实向量NPZ32450 B／`a674d63d64b9975a7ce85d80e3ce2b79c29fcfbf7d12c09b91f2da01626dd48e`只在CI归档。实测／原inf为8.124101155642809×10⁻⁶／8.124101155847779×10⁻⁶，L2为2.3137772166585184×10⁻⁵／2.3137772166109345×10⁻⁵；总势均.14560444182291932 J，所列指力、上矩、姿态与约束逐值相同。只由范数末位差不能推断完整向量逐元素误差，差异原因仍待下项实测。原434驻定结果保留；本诊断新增8192块、独立源、面与平衡均0。
+
+[458顺序诊断](parameters/read_H060_fixed_free80_original_contact_anchor_sequence_and_projected_force_4f20805d_job.json)源码12778 B／`3ac3c2f0de74b4bb945dde6a08b6bb97ff1c9313ec88668d0b5a7a2a488599b5`。从相同初始Band缓存分别执行直接x1与原z→x0→x1；各先运行原ctrl.read，再复位追踪有序候选索引和接触梯度。两个真实序列均未命中才检查同一W、同一实测g+gc的C/F和0/16/32/48模64布局。离线GEMV命中不能冒作原ctrl.read通过；原四条件实际执行且检查后即停止。原框架Koiter HVP校验保留，不新积8192或独立源块，不新算平衡和面。
+
+441两物理job于04:10:26／04:11:15触发原270分钟保存；数值step7为failure，数组保留、回执及Git发布均success。两档来源统一571cecc13ea0f86b4e64930579ba12e27a49419e、run47945496889。H2softfree295 job147069936534：ZIP16134501075、1613107 B、SHA256 `6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd`；H8fixedfree50 job147069936602：ZIP16132964608、5978516 B、`fd421fd23c4fb03bd788061487dd0f6765b0a75f243e0663ed1d5814f2940eed`。API与实际上传日志的ID、大小、digest、源码逐项相同。[原执行与上传证据](results/source_receipts/actual_441_execution_and_archive_metadata_4f20805d.json)
+
+本批[H2纯读](parameters/read_H020_soft_free295_paired_work_from_the_441_archive_4f20805d_job.json)、[H8纯读](parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d_job.json)沿用400/407已签读器。旧4/i4/192与13/i13/2175只是输入基线，新受理前缀、剩余试点和材料块以实际完整ZIP为准。Git小JSON已出现H2六步和H8十七步，均仍未驻；不能把小表省略当作游标丢失，也不能提前称整档可续。
+
+04:12:30 GitHub REST限流；04:13:21一次CLI配额读取实测remaining=0、reset04:25:40。暂停REST期间继续本地代码核对，04:15:53真实Git pull后根及课题README均未变并取回456诊断。04:26恢复后只查已知441两job与归档，没有重启计算。04:28实际457 H8精确P续算job147199539676及456 H4续算147196806340均在数值步骤；没有新终场回执。下一双仓pull计划04:35、截止05:02:18 UTC。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-soft-free295-441-paired-work-archive",
+  "script": "read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_paired_work_from_the_441_archive_4f20805d.json",
+    "--plan-sha256",
+    "01e57f38bbf04cc8229f9d40a5c9fbc129186d9cdd537db592ea81dd9d23023e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

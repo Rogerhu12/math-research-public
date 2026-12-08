@@ -4,7 +4,7 @@ Q0–Q5继续，七个手持局部门槛及H8软自由265/275仍影响答案。�
 
 ## 恢复与已闭合项目
 
-当前notes/batch457_root_runtime_incremental_checkpoint_4f20805d.json；完整456固定18aaa4fa1696516bf8d81d64b845279c228e04ae，79809 B/852d08ef9af73f5e8960e414dc35267ca8175ee0a4e2ebc3e4bbc96157c449e4；更早完整455固定f9f5ea9b081c66ff0b4b933a3be681089ca857cd。18 helper来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用当前helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
+当前notes/batch458_root_runtime_incremental_checkpoint_4f20805d.json；完整457固定3eee5a799562a176ff88004a3ecae4a4485642ed，50040 B/b07defcd79a9d4214208e231c065550e79843b5797826835de6460d075f039ef；更早完整456固定18aaa4fa1696516bf8d81d64b845279c228e04ae，原文SHA在当前checkpoint。18 helper来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用当前helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
 
 30°M15、90°M17井鞍净垒，H8软自由270三源/面/空间与H4固定自由75三门均已闭合。604图在MAIN435，不重画。不开新完整细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°门槛。
 
@@ -42,3 +42,11 @@ R140已真实双pull03:22:53.058000/03:22:59.131198 UTC，README不变；发布�
 终端03:25恢复，缓存从335/454重建。原workspace旧克隆不改；可用新公开部分克隆/tmp/q151-native-455-mwh6fuds/math-research-public。规则双克隆在/tmp/q151-rules-456-g4gn_m4g，私库用tree:0稀疏索引。共享磁盘近满，只清理本会话可重生临时物；PAT只CLI，不写文件/提交或输出。发布只本目录，真实main pull后核README；非快进立即pull --rebase、检查规矩与重叠再推，不force。
 
 456实际run47983050557/source18aaa4fa1696516bf8d81d64b845279c228e04ae，H4续算job147196806340、H6诊断147196806426，04:02仍准备。441两案约04:08结束，capacity_review_447准备实际纯读；contact_restore_428读H6诊断并追踪旧z→x0→x1接触候选锚，原因须实际复核，不改主投影hash。
+
+## 458当前动作
+
+456 H6实际6988 B/d236ebf7…已从固定458789b0e817c86412792e24a5c2835018345404读取：仅projected_hash失败；零8192遍历、总势一致与allowed均过。当前r8.124101155642809e-6 vs原8.124101155847779e-6，g/W/x身份全同；范数末位不等于完整向量误差，原因未定。458顺序诊断12778 B/3ac3c2f0…签读该JSON，比直接x1与原z→x0→x1的未插桩真实ctrl.read；都未中再查同数组布局，只离线布局命中仍不宣称原check通过。保留原四条件，结束前不进入独立源。
+
+441 H2/H8在04:10/04:11到时，数组/回执/发布均成功。真ZIP分别16134501075/1613107 B/62718354…和16132964608/5978516 B/fd421fd2…；458分别用原400/407纯读绑定。Git小表H2六步r2.0697196333e-5、H8十七步r2.5118839476e-5均未驻，剩余当前试点需完整ZIP，不继续用旧192/2175。H2 i6仅3列中第1系数4.82e-9，预测inf改善约1.64e-16；原LP已有归一，不归咎未缩放。先完成原i6，再研究新方向的候选分辨与原scaled_gradient后备，gtol/Armijo不改。
+
+04:28 H4软自由270的456 job147196806340和H8软同步90的457 job147199539676均数值运行中，后者run47983889243/source3eee5a799562a176ff88004a3ecae4a4485642ed。REST04:12限流至04:25:40，原生Git04:15:53 pull及README核对成功；04:26恢复。下一双仓实际pull计划04:35，截止05:02:18。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-free50-completed-441-total-gradient-field",
+  "script": "read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "--plan-sha256",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

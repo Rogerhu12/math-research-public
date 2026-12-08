@@ -1,0 +1,280 @@
+{
+  "run_id": 47945496889,
+  "source_commit": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+  "rest_observed_utc": "2026-12-08 04:26",
+  "scope": "Metadata and original upload logs only; archive member verification is delegated to the unchanged signed pure readers.",
+  "cases": [
+    {
+      "case": "h2",
+      "job": {
+        "id": 147069936534,
+        "name": "H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_id": 47945496889,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Install the recorded numerical environment",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Recover the four SHA-verified source fields",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Restore completed optimizer diagnostics for existing readers",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the requested shell calculation",
+            "status": "completed",
+            "conclusion": "failure",
+            "number": 7
+          },
+          {
+            "name": "Draw the actual canonical phase-history prefix",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Retain an existing grid with the original four native material fields",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Preserve finite-element and Ritz coefficient arrays",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Record source, output, and array hashes",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Commit the small numerical receipts",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 23
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 24
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 25
+          }
+        ]
+      },
+      "artifact": {
+        "id": 16134501075,
+        "name": "q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+        "size_in_bytes": 1613107,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16134501075",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16134501075/zip",
+        "expired": false,
+        "created_at": "2026-12-08T04:10:28Z",
+        "expires_at": "2026-12-13T04:10:27Z",
+        "updated_at": "2026-12-08T04:10:28Z",
+        "digest": "sha256:6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd",
+        "workflow_run": {
+          "id": 47945496889,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "571cecc13ea0f86b4e64930579ba12e27a49419e"
+        }
+      },
+      "upload_log_excerpt": [
+        "2026-12-07T23:33:43.9103283Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +571cecc13ea0f86b4e64930579ba12e27a49419e:refs/remotes/origin/main",
+        "2026-12-07T23:33:44.8753623Z  * [new ref]           571cecc13ea0f86b4e64930579ba12e27a49419e -> origin/main",
+        "2026-12-07T23:33:53.7143836Z 571cecc13ea0f86b4e64930579ba12e27a49419e",
+        "2026-12-08T04:10:26.9585157Z TimeoutError: Retain completed new virtual work, reference border and accepted physical state",
+        "2026-12-08T04:10:27.1902578Z ##[error]Process completed with exit code 1.",
+        "2026-12-08T04:10:27.5147403Z Artifact name is valid!",
+        "2026-12-08T04:10:28.3718516Z Uploaded bytes 1613107",
+        "2026-12-08T04:10:28.4217247Z Finished uploading artifact content to blob storage!",
+        "2026-12-08T04:10:28.4217945Z SHA256 digest of uploaded artifact zip is 6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd",
+        "2026-12-08T04:10:28.4218967Z Finalizing artifact upload",
+        "2026-12-08T04:10:28.7650501Z Artifact q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work.zip successfully finalized. Artifact ID 16134501075",
+        "2026-12-08T04:10:28.7651791Z Artifact q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work has been successfully uploaded! Final size is 1613107 bytes. Artifact ID is 16134501075"
+      ]
+    },
+    {
+      "case": "h8",
+      "job": {
+        "id": 147069936602,
+        "name": "H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_id": 47945496889,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Install the recorded numerical environment",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Recover the four SHA-verified source fields",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Restore completed optimizer diagnostics for existing readers",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the requested shell calculation",
+            "status": "completed",
+            "conclusion": "failure",
+            "number": 7
+          },
+          {
+            "name": "Draw the actual canonical phase-history prefix",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Retain an existing grid with the original four native material fields",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Preserve finite-element and Ritz coefficient arrays",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Record source, output, and array hashes",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Commit the small numerical receipts",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 23
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 24
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 25
+          }
+        ]
+      },
+      "artifact": {
+        "id": 16132964608,
+        "name": "q151-extension-47945496889-1-H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants",
+        "size_in_bytes": 5978516,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16132964608",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16132964608/zip",
+        "expired": false,
+        "created_at": "2026-12-08T04:11:17Z",
+        "expires_at": "2026-12-13T04:11:16Z",
+        "updated_at": "2026-12-08T04:11:17Z",
+        "digest": "sha256:fd421fd23c4fb03bd788061487dd0f6765b0a75f243e0663ed1d5814f2940eed",
+        "workflow_run": {
+          "id": 47945496889,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "571cecc13ea0f86b4e64930579ba12e27a49419e"
+        }
+      },
+      "upload_log_excerpt": [
+        "2026-12-07T23:33:43.7181523Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +571cecc13ea0f86b4e64930579ba12e27a49419e:refs/remotes/origin/main",
+        "2026-12-07T23:33:44.7195705Z  * [new ref]           571cecc13ea0f86b4e64930579ba12e27a49419e -> origin/main",
+        "2026-12-07T23:33:53.8115692Z 571cecc13ea0f86b4e64930579ba12e27a49419e",
+        "2026-12-08T04:11:15.5843046Z TimeoutError: The accepted 1857-coordinate state, shell gradient and reference frame are retained",
+        "2026-12-08T04:11:15.7609769Z ##[error]Process completed with exit code 1.",
+        "2026-12-08T04:11:16.0770736Z Artifact name is valid!",
+        "2026-12-08T04:11:17.2241512Z Uploaded bytes 5978516",
+        "2026-12-08T04:11:17.2776720Z Finished uploading artifact content to blob storage!",
+        "2026-12-08T04:11:17.2777236Z SHA256 digest of uploaded artifact zip is fd421fd23c4fb03bd788061487dd0f6765b0a75f243e0663ed1d5814f2940eed",
+        "2026-12-08T04:11:17.2778462Z Finalizing artifact upload",
+        "2026-12-08T04:11:17.7156693Z Artifact q151-extension-47945496889-1-H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants.zip successfully finalized. Artifact ID 16132964608",
+        "2026-12-08T04:11:17.7157456Z Artifact q151-extension-47945496889-1-H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants has been successfully uploaded! Final size is 5978516 bytes. Artifact ID is 16132964608"
+      ]
+    }
+  ]
+}
