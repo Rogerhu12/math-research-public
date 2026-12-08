@@ -40,3 +40,63 @@ At a smooth exact reference,
 Indeed \(\operatorname{div}\operatorname{cof} B_0=-Kdw_0\) and \(\operatorname{cof} B_0\,dh_0=-K h_0 dw_0\). Thus Green's formula tests the prescribed first cap phase and the complete second forcing \(L b=-N(a)\), with actual boundary jets. A true fixed-input solution through all phases, or compact convergence to one, is still needed; bound the spatial regularity and the full \(c\) or exact residual on the same fixed word. For exact \(C^2\) trials with \(C^{1,1}\) metric the earlier distributional fundamental-form argument applies: \(h>0\) makes \(h\in C^1\), Hessian commutation and the two-dimensional determinant identity give Codazzi for \(B/h\) weakly, and the measured reference allows the R940B11 reconstruction. This statement does not automatically extend the quantitative smooth uniformization estimate.
 
 The native [squared-radius reader](../computations/reverse_6b811939/squared_radius_response.js) accepts \([F,F_s,F_q,F_{ss},F_{sq},F_{qq}]\), a fixed center and a scalar increment with the same six derivatives. It forms Christoffel symbols directly from the actual Cartesian jets. The [fixed initial Cartesian adapter](../computations/reverse_6b811939/c3_fixed_initial_jets.js) is on main at `05e5ec743711c6b638277750b77bf9ea3824d02a`; it includes a same-body initial-diameter calculation. Its regular polar charts and complete cold reconstruction accompany the object. The reader itself has no external dependencies. A negative-curvature Enneper associated motion at three phases and 625 material points gave maximum true Gauss error \(3.70\,10^{-15}\), true second-form component error \(2.00\,10^{-15}\), and actual support error \(8.89\,10^{-16}\), while the quadratic term reached 15.883. In a separate 12-point check with a non-solution scalar, direct metric second-jet arithmetic and the Riemann curvature of \(\gamma\) gave \(\max|K_\gamma-1|=2.167181267536558\); the identity agreed within \(6.00\,10^{-15}\), while reversing its sign gave error 4.334362535. Both tests are local checks of the reader. The 437 full shoulder, hard-cap phase and global tube require their own computation.
+
+## The centred Green derivative at the actual reference
+
+Fix a smooth star-shaped reference immersion with positive support about o and the induced metric g. In computations with a piecewise smooth body these differentiated equations are used on each smooth chart with the actual transmission conditions. Write r=|F-o|, w=r²/2, d=1-|dr|²_g>0, h=r√d and γ=r⁻²(g-dr²). For a trial radius let u satisfy ω*ground=e^{2u}γ by whole-sphere uniformization with ∫ω dAγ=0. The arbitrary rotation of ω does not affect u. Let Δ=div grad (its nonconstant spherical eigenvalues are negative). Then
+
+    Δγu=Kγ−e^{2u}.
+
+This is also a way to compute the residual c−1=e^{2u}−1. One may compute a conformal chart and centre it, or solve the Liouville equation and fix its three conformal freedoms. An uncentred pullback of a round metric by a Möbius transformation can give a spurious u even for the exact equation. In the threefold case the polar conformal chart leaves one axial centring freedom.
+
+At the reference set ω0=(F0-o)/r0. This is already an exact centred isometry γ0→round. Indeed positive support makes it a local diffeomorphism and degree one gives a global chart; its area pushes forward to round area. Perturb w by v, with the first variation of its scalar curvature defect denoted L v as in the squared-radius note. The exact identity Kγ−1=−E/d² gives (Kγ)'=−Lv/d0² at E=0. Since u0=0, differentiation now gives
+
+    (Δγ0+2)u' = −L v/d0²,        ∫ω0_i u' dAγ0=0.
+
+For the second formula use ∫x exp(−2u∘ω⁻¹)dAround=0 in the transported chart; the derivative of u0 composed with the inverse map vanishes identically. The inverse on the perpendicular complement of the three first harmonics has multipliers [2−l(l+1)]⁻¹, l≠1. The derivative of c−1 is twice the displayed u'. Its kernel equals ker L. The three automatic integral tests for the right-hand side also have a physical description. In coordinates transported by ω0, the curvature derivative of a metric variation k is (div div k−Δ tr k−tr k)/2. Pairing this with x_i vanishes by Hess x_i=−x_i ground. Equivalently the three integrals in the physical coordinates are
+
+    ∫ ω0_i Lv dAγ0/d0² = ∫ (F0−o)_i Lv dAg/h0³ = 0.
+
+Rigid translations give these three Jacobi fields. Other kernel fields and full boundary compatibility for prescribed cap motions require an actual calculation.
+
+For a Newton step away from the reference take ρ=v/r and
+
+    k=δγ=−2ρ γ/r−(dρ⊗dr+dr⊗dρ)/r².
+    (Δγ+2e^{2u})δu = δKγ − δ(Δγ)u,
+    δKγ=(div div k−Δγ tr k−Kγ tr k)/2,
+    δ(Δγ)u=−k:Hess u−(div k−d tr k/2)·du.
+
+All contractions use the current γ. On the exactly round metric ĝ=e^{2u}γ the left-hand operator is e^{2u}(Δĝ+2). Its null vectors are ω_i. To obtain the centred derivative, start with any perpendicular solution. Write δĝ=e^{2u}(k+2δu γ)=Lie_X ĝ by developing the corresponding first-order constant-curvature perturbation, with rotation arbitrary. This identity also follows by differentiating any differentiable choice of uniformization. The mean derivative is b=∫[dω(X)+ω trγk/2]dAγ. Adding a·ω to δu changes X by −gradĝ(a·ω), hence changes b by −M a, where M=∫(I−ωωᵀ)dAγ is positive definite. Solve M a=b. Rotational freedom drops out by centring. Finite differences which recompute the centred uniformization incorporate this normalization without a second development. The inverse on l≠1 has two-derivative smoothing. The principal symbol of L still changes type with K. No right inverse for that operator, or for its prescriptions on both caps, follows from inverting Δĝ+2.
+
+For a deployment at the true initial body, evaluate every column v on the fixed material grid, compute Lv/d0², pull values and area weights to the true direction ω0, and solve the single round shifted Poisson equation on l≠1. Compare the first prescribed cap speed, both cap poses, and the actual full metric return. With expansion w=w0+t v+t²b the next Gauss row is Lb+det_g Hess v+K|∇v|²=0. For a complete first-order null v the preconditioned second response uses the same round Green operator, since u'=0 and E'=0. One must retain all cap data and the physical second-order right-hand side. On a finite new word the reference support, curvature, and cap location are recomputed.
+
+## An explicit estimate along a path starting at a true radial image
+
+Take a continuous path of positive-definite smooth γ metrics on S², with continuous centred uniformizations, starting from an actual round γ0. Suppose sup|Kγ−1|≤ε≤1/200 throughout. This statement also applies under lower regularity whenever the curvature equation below holds weakly with bounded right side and the centred conformal factors are continuous in the uniform norm. It does not assume such continuity for an unspecified discretization.
+
+Transport γ to the round sphere as exp(2v)gR under its centred map. Thus ∫x exp(2v)dAR=0, v=0 initially, and (Δ+2)v=−(Kγ−1)exp(2v)−(exp(2v)−1−2v). With μ=x·y, the perpendicular Green kernel for Δ+2 is
+\[
+G(\mu)=\frac{1+\mu(4/3+\log((1-\mu)/2))}{4\pi}.
+\]
+Indeed Δf=((1−μ²)f')', so (Δ+2)G=−3μ/(4π) off y. The logarithmic singularity has unit mass. Orthogonality to μ follows from ∫₋₁¹μ²log((1−μ)/2)dμ=−8/9. It follows by termwise integration or this Green equation that all round modes except degree one are inverted. The kernel has L¹ norm at most 1+2/3+1=8/3 by |μ|≤1 and −∫₋₁¹log((1−μ)/2)dμ=2.
+
+Write Π₁ for the degree-one orthogonal projection. At any evaluation direction e, the kernel of Π₁ is 3(e·y)/(4π). Since ∫x=0, centring gives Π₁v=−Π₁(exp(2v)−1−2v)/2. Also ∫|e·y|dA=2π, hence this has norm at most (3/4)||exp(2v)−1−2v||∞. For X=||v||∞ obtain
+\[
+X\le(8/3)e^{2X}\epsilon+2(8/3+3/4)e^{2X}X^2.
+\]
+At X=1/40 the right side is <.019 (use exp(.05)<1.052). Continuity from v=0 implies X<1/40 along the whole path. Substituting X²≤X/40 and using exp(.05)<1.052 yields X≤3.423 ε, so
+\[
+\|c-1\|_\infty=\|\exp(-2v)-1\|_\infty\le 7.21\,\epsilon.
+\]
+Using exp(.05)<1.05128 in the last two estimates gives the slightly tighter rounded coefficient 7.20. Here c is the actual physical angular Gram factor after composition with the centred map; supremum is invariant under this transport. On an actual squared-radius trial ε can be bounded directly by ||E/d²||∞. Curvature of the developed world depends also on spatial derivatives, and cap pose, material displacement and the common normal tube require their own controls.
+
+There is a separate first-order-in-derivatives finite-state consistency check. For each individual trial, Gauss–Bonnet and dAγ=√d dAg/r² give the exact signed identity
+\[
+\int E\,r h^{-3}\,dA_g=A_\gamma-4\pi,\qquad A_\gamma=\int h r^{-3}dA_g .
+\]
+Thus area exactly 4π and scalar defect of a single sign force E≡0 if continuous. The actual Gram norm is at least |4π/Aγ−1|. At a genuine reference for a perturbation v of w supported away from the boundary, integration by parts gives
+\[
+(A_\gamma)'[v]=\int v r^{-3}\bigl(\operatorname{tr}S+S(\nabla w,\nabla w)/h^2\bigr)dA_g,
+\]
+with S defined by Hess w−g=hII and normal signed so h>0. To see the cancellation use ∇h=−S∇w, Δw=2+h trS and h²+|∇w|²=r². A fixed nonnegative, nonzero bump supported in a strictly positive-curvature region has nonzero derivative since S is definite there. It therefore pays the area constraint locally along a family when the remaining choices are small; it preserves external cap data. This single condition does not control the variable-sign part of E.
+
