@@ -8,7 +8,29 @@ permissions:
   contents: read
   actions: read
 jobs:
+  stage_inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+      - run: python3 scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          GH_NATIVE_TOKEN: ${{ github.token }}
+          REGISTERED_TORUS_INPUTS: '[[16137275101,"advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints",24297699,"fcbad8821682a8dacf8995d707fffc732cd789cd57542db7f5e57e1a1df00660","repaired-whole-torus-after-strict-localized-world-fields.npz"]]'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-world-scientific-input
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/registered-input/
   material_independent_periods:
+    needs: stage_inputs
     runs-on: ubuntu-24.04
     timeout-minutes: 110
     env:
@@ -36,10 +58,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
-          run-id: 47988865327
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-geometric-repair
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
       - run: python scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py
         working-directory: topics/visible-flex-new-mechanism
@@ -53,6 +73,7 @@ jobs:
 
 
   enclosed_area:
+    needs: stage_inputs
     strategy:
       fail-fast: false
       matrix:
@@ -93,10 +114,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          run-id: 47988865327
-          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-actual-geometry-repair
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - run: python scripts/r940_certify_the_physical_area_change_of_the_five_step_torus_before_any_material_registration.py
         working-directory: topics/visible-flex-new-mechanism
@@ -107,6 +126,7 @@ jobs:
           path: topics/visible-flex-new-mechanism/area-through-both-world-fields-${{ matrix.tick }}.json
 
   new_physical_focal:
+    needs: stage_inputs
     strategy:
       fail-fast: false
       matrix:
@@ -147,10 +167,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          run-id: 47988865327
-          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-actual-geometry-repair
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - run: python scripts/r940_check_both_curvature_forms_of_the_new_five_step_torus_through_its_two_composed_ambient_maps.py
         working-directory: topics/visible-flex-new-mechanism
@@ -163,7 +181,7 @@ jobs:
             topics/visible-flex-new-mechanism/five-world-fields-focal-pending-${{ matrix.tick }}.npz
 
   two_period_material_map:
-    needs: material_independent_periods
+    needs: [stage_inputs, material_independent_periods]
     runs-on: ubuntu-24.04
     timeout-minutes: 110
     env:
@@ -191,10 +209,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
-          run-id: 47988865327
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-geometric-repair
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - uses: actions/download-artifact@v4
         with:
           name: actual-area-normalized-world-torus-and-both-marked-periods
@@ -213,6 +229,7 @@ jobs:
 
 
   full_area_transport:
+    needs: stage_inputs
     runs-on: ubuntu-24.04
     timeout-minutes: 110
     env:
@@ -242,10 +259,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
-          run-id: 47988865327
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-geometric-repair
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
       - run: python scripts/r940_transport_the_entire_true_torus_area_with_two_fixed_material_witnesses_and_measure_the_remaining_strain.py
         working-directory: topics/visible-flex-new-mechanism

@@ -41,3 +41,5 @@ Further subdivision starts only from these eight saved arrays. The new filter co
 * [Physical area, both marked periods and two full torus registrations](../notes/2026-12-08-physical-area-and-marked-periods-in-the-five-step-torus-before-another-relabeling.md)
 
 The sole saved-box continuation is [run 47996782990](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782990). The new physical area, periods, direct focal matrices and material maps use [run 47996782910](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782910).
+
+Both 47996782990 and 47996782910 stopped at their cross-run artifact downloads on 2026-12-08 between 05:45:59 and 05:46:02 UTC. The native installation quota returned HTTP 403 before a scientific driver started. The next host stages each original artifact once per workflow with its registered size and SHA-256, honoring the native reset with the same authorization. Matrix jobs then use the verified same-run artifact. All complete scientific receipts above refer to the original successful calculations.

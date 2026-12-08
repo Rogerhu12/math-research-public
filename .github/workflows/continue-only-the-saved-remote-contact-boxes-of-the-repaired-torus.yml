@@ -8,7 +8,29 @@ permissions:
   actions: read
   contents: read
 jobs:
+  stage_inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+      - run: python3 scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          GH_NATIVE_TOKEN: ${{ github.token }}
+          REGISTERED_TORUS_INPUTS: '[[16134110731,"actual-geometry-only-repaired-sixteenth-torus",21588,"b194e1a8dbe64e046379cab40b58ad7560c1bf71c602b1f7e9a2c53e6be4daa4","geometry-only-repaired-whole-torus.npz"],[16137877911,"repaired-torus-first-remote-contact-part-0",3139864,"dce150d56266b146de29812d35af53ea4d6683801776c1dece093f8906678dcf","first-remote-remaining-0.npz"],[16139025315,"repaired-torus-first-remote-contact-part-1",2839426,"2dfda60dbe350af1e23689942a7c962d75f1ee32b62bee1db3e91783e5a16250","first-remote-remaining-1.npz"],[16137758847,"repaired-torus-first-remote-contact-part-2",2449086,"c59a77c6316c5512c5fd5c16305b5f83bf5c7e0b1baa9e1208e98040f65db338","first-remote-remaining-2.npz"],[16138426803,"repaired-torus-first-remote-contact-part-3",4114705,"b3cb3ff3be94e7920a8a082966ea2daeaa6b273550b2f285924b9cc26c2bda24","first-remote-remaining-3.npz"],[16137014522,"repaired-torus-first-remote-contact-part-4",3260819,"74285e3a1e8e7f7a39e03c9ab5b409a17bfafe233f431e8dfa06f63e990b9d0f","first-remote-remaining-4.npz"],[16138526274,"repaired-torus-first-remote-contact-part-5",3509342,"a6092dc13bbfab034b9de4e70832f96b8dbded50fb1fc7fbfd8d93003be35704","first-remote-remaining-5.npz"],[16139005169,"repaired-torus-first-remote-contact-part-6",3004318,"ef508af50082cf496b64b271cc476a8ffa5b654d5858b5bf100b25702967959c","first-remote-remaining-6.npz"],[16138865800,"repaired-torus-first-remote-contact-part-7",3952914,"f512e6f8b692e48b921c6b4139e05306f04ee7d95fb4f06ca2ce940448aa04aa","first-remote-remaining-7.npz"]]'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-remote-scientific-input
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/registered-input/
   directed_focal:
+    needs: stage_inputs
     strategy:
       fail-fast: false
       matrix:
@@ -52,16 +74,8 @@ jobs:
           python-version: '3.12.14'
       - uses: actions/download-artifact@v4
         with:
-          run-id: 47982778606
-          name: actual-geometry-only-repaired-sixteenth-torus
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-actual-geometry-repair
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: 47991745203
-          name: repaired-torus-first-remote-contact-part-${{ matrix.part }}
-          github-token: ${{ github.token }}
-          path: topics/visible-flex-new-mechanism/saved-first-contact
+          name: verified-remote-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - run: python scripts/r940_filter_only_saved_first_contact_boxes_by_a_simultaneous_directed_normal_and_unit_chord.py
         working-directory: topics/visible-flex-new-mechanism
