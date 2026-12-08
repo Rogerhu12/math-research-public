@@ -81,3 +81,12 @@
 - [有限quintic强界及复turn输运](notes/2026-12-08-e68bc6c3-R607-explicit-control-and-turn-densities.md)，6442c44d：cB用有限四次径导Legendre核而非H1虚推C²；实际t/tξ全八jet及短δξ南/北log密度变化<3.482e−6/.6461e−6。
 - [本点两完整Gauss波源](notes/2026-12-08-e68bc6c3-R607-two-complete-material-wave-sources.md)，45eaf844：完整355 q1/q3归一raw<2.596036e−18/2.607755e−18，保五有号Q、两帽/ηκ、确定实际s和非线性余；不把原R596未知y混入新场。
 - [真正canonical cap两向异频](notes/2026-12-08-e68bc6c3-R596-optical-cap-frequency-gap.md)，61f6deec：先解两完整真实帽再作外投影，m/ζ非交换和mean保留；正领角变形在远翼严格恒等，D½E D½两个方向有明确指数界。与95ee2101完整负带对端Λ口共用，尚未直接迁移到R607新labels。
+
+
+### 实际解析labels与完整混合块（13:36 UTC）
+
+- [R609同R607/R608实际解析特征labels](results/R609-analytic-characteristic-labels-at-the-explicit-physical-rotation-lock.md)，b931ce90：完整postreset单位脚body<.041619407，true α后的复误<2.85e−9；exact两Fourier头+uniform尾给h带>.000498931358、复|h′−1|<.005901197。两真实inverse共label带.000487、|ψ′|<1.682。所有metric奇异积分/移动根/affine与输运标签已付，原Gauss仍非零。
+- [R610全帽混合低/高块](results/R610-a-mixed-material-and-optical-inverse-with-complete-polar-data.md)，5157fde8：同R596原完整355+ηκ/gauges与j≥245760 full arithmetic-mask的两真实光学试/测试接合，两向<1.165241e−8/1.334863e−6，q<.000070847；高Schur<2.138933、乘积逆<2129770000。中间有限角/新增phase和全物质试解空间覆盖仍独立，R607不直接换点。全部径反馈的357真turn矩阵已精确识别，非旧cut端口。
+- [本点完整Gauss源响应](notes/2026-12-08-e68bc6c3-R608-actual-source-resolvent.md)，e8be3ef1：R607全355实际raw/gauges在R608逆下H1⊕R²<2.528155e−7，componentwise法<1.543589e−7；两帽L经真Jac回添，余费<2.117e−12。未当全角强8jet。
+- [两实际点完整参数列](notes/2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)，009daf9a：两点各自X=.015真实annulus、两极/mean下η16三槽<(1.934144,0,188.511489)，ξ<(.216998,.025817,.275796)，κ<66；北全polarη<.000034432437，南η/两端ξ/直接gauges为零。
+- [R607全负带真实Gauss积分](notes/2026-12-08-e68bc6c3-R607-time-integrated-negative-gauss-residual.md)，6df689c1/7d4f0c03：12877物理片、所有窄袖、真双根齐保。权1+dS^−1/2+dN^−1/2下全F实/X=.0027/.0054<3.614119e−7/3.786329e−7/4.151977e−7，.0027上物理θ导积分<.000461331；仅新消费者复用原tape。
