@@ -1,6 +1,11 @@
 name: Larger amplitude original whole disk and latitude budgets
 on:
   workflow_dispatch:
+    inputs:
+      repeat_completed_whole_disk:
+        description: Explicitly repeat the completed four original disk budgets
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -32,6 +37,7 @@ jobs:
           test "$(git hash-object topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
           test "$(git hash-object topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
   whole_disk:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.repeat_completed_whole_disk }}
     needs: read_rules
     runs-on: ubuntu-latest
     timeout-minutes: 60
