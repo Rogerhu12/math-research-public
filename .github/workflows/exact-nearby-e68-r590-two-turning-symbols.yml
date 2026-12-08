@@ -1,0 +1,49 @@
+name: Physical turning symbols at the P46 rotation lock
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r590-two-turning-symbols.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  two-turns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Actual pull and both rule identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          printf 'P46_SYMBOL_PULL %s %s\n' "$(date -u +%FT%T.%NZ)" "$(git rev-parse HEAD)"
+          git rev-parse HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+      - name: Restore the verified scalar export
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: 16097253299
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-input
+      - name: Enclose the two new roots and complete physical angular symbols
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          notes=topics/visible-flex-exact-nearby/notes
+          export PYTHONPATH="$notes/r508_physical_material_integral"
+          root=$(find "$RUNNER_TEMP/physical-input" -type f -name meta.json -print -quit)
+          python "$notes/2026-12-07-e68bc6c3-R556-bounded-turning-data.py" "$(dirname "$root")" "$RUNNER_TEMP/root-slices.json"
+          node "$notes/2026-12-07-e68bc6c3-R590-physical-turning-symbols.mjs" "$RUNNER_TEMP/root-slices.json"
