@@ -19,7 +19,7 @@ MASS=np.where(J,.5,1.)
 ISHAS=["749ffed55bbed9a74da17842302473f8ce9581bafdac6067acc0643051b196c0","18db9a084fa492196784a5b480639151816ce43e5d79dbee43a81a92a0fa6866","ee298ebb87b16f3ad47eba8c27cb9a1b0bc6e5276a5930bcab5e6e6c7dd1e8d1","aaba0c7317b3509b6c25e760116fd92df17ceb2b16a2aa3dd4406da1d0504960","624d48aae461be53f5d680f6e4a408933a25e33cf83235ee9a77541928a038ef","a172d0918b85eaf6c6845f8897115a65191370e0831649c80bf65acfe1deb81c","c59b7390f3afb11cb15cfb27f8c19150f28a99567447c925ccf062658efa1573","c470728b973576cb5cdb14b74398d0634ec4b20a79f3bfcdbd8d6f8fc214dfca"]
 
 def fft(x, forward):
-    y=x[...,REV].copy()
+    y=np.array(x[...,REV],dtype=np.complex128,order="C",copy=True)
     for i in range(1,12):
         n=2**i; w=TW[::N//n][:n//2]
         v=y.reshape((*y.shape[:-1],-1,n))
