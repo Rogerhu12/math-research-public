@@ -26,9 +26,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [25几何＋13径规真C²盘](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：**48004592315/J147267650932** 两个真半步，log **.1573516872/Gram.1704071587**，D **9.426036554585377/r.9436036554585377**，17678工作站/792保留双足；212482全站原有限门均过。唯一新父art **16147511536/31396717B/90e3039c594f56462465a671a27bdb40600f75f15e173f5019178ee534e5af24**，参数/全场为finite-ball-center-reserves-and[-their]-common-radial-metric名，13个rawcones全留。主05f76b77/几何85eafef9/helper fde0a96a；只续此13，新host actual-thirteenth-c2-true-closed-waist首48016377196在取源前因旧几何SHA误为blob对象停止，0科学步；改原85eafef9字符串后 **48017359115/J147309571637** 已入科学，主69b530dd/几何6e8c2b79/端点73dc14a4，两真闭腰及全部792移动足；每轮至多3保留锥再付全部真门，原11不重跑。完整径规/连续裸管仍欠；圆座、宏标与装片已有迁移命题。真内部Q＋完整双侧Loewner联调源已备（新note），仅接48017359115实际末场；helper2adb1906保平领/径向圆周作用。
 
-## B global：全软区的两项完整 Green 误差
+## B global：完整自由球的两端迹、体积分与最坏层
 
-[双轴厚体](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md)及移动面片连续法管>.93456、初径<9.315361；冻结旧起始层无法精确径规。[整软区释放与双价实返](results/R940-a-single-ambient-direction-reduces-both-whole-Green-costs-after-releasing-the-incompatible-lower-layer-and-every-soft-polar-transition.md)48013354519/art16146731458：细网基态(T/2,I)=(.0008977761,1.87997367)，全管余>.00108的小步达(.0008977587,1.87993563)，另一步达(.0008818594,1.84504901)，较大步的连续管仍欠。仅精确腰领与真极盘保硬，余区全部可动。还须固定同一g精化至零。
+[同一真物三步与全层数据](results/R940-three-actual-free-sphere-steps-reduce-both-global-prices-on-both-meshes-and-the-worst-discrete-level-pair-remains-large.md)：48016793904/art16149420127，细网(T/2,I)由(.0008818594,1.8450490)至(.0007170781,1.4836033)，127872/455424真站全过r=.934焦界、D=9.34和单SPD支撑。连续厚度仅早先小步有证。48018799027/art16147514878细网末积分对应maxrel下界.1088303，逐层全部交足峰.9953736，热点三角最小角.01339°。[跨环内换标的连续比较界](results/R940-a-thick-rotational-comparison-in-any-registered-free-annulus-chart-bounds-the-full-continuous-Green-coarea-defect.md)在指定厚径规双硬口、1ppm与D≤9.34下要求真I<.38。当前需同节点改善三角剖分、独立核真Green梯度并继续降低全域缺陷；未冻结一个已实现的共同g。
 
 ## C exact：厚环面的完整物理改形
 

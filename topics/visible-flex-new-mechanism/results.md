@@ -69,3 +69,5 @@
 
 - [全时Bour脊局部曲率](results/R940-a-positive-laurent-quotient-proves-the-actual-bour-spine-curvature-bound-through-every-pitch-and-both-zero-radicals.md)与[整个闭脊的双足及法图两个全局支撑](results/R940-the-entire-bour-spine-has-uniform-reach-and-a-small-normal-tilt-controls-both-global-offset-layers-of-the-return.md)。均一脊管半径.53555。
 - [整环真实物理响应与守硬材料面积配准](results/R940-three-physical-bour-pressure-steps-and-two-hard-collar-area-registrations-expose-separate-focal-and-shear-defects.md)。三步通过工作站，末时独立焦乘积1.000277；分位图真面积密度改善而有大剪切。
+
+- [三步全软球与最坏Green等势层](results/R940-three-actual-free-sphere-steps-reduce-both-global-prices-on-both-meshes-and-the-worst-discrete-level-pair-remains-large.md)。48016793904/art16149420127，两网四价同降；完整交足给原始三角速度峰。[坐标可换的厚径规真I上界](results/R940-a-thick-rotational-comparison-in-any-registered-free-annulus-chart-bounds-the-full-continuous-Green-coarea-defect.md)。
