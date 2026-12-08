@@ -1,0 +1,48 @@
+name: Refine only the weak exterior-level cubes of the new closing
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-voronoi-sharpen-the-preserved-weak-projection-cubes-of-the-new-saddle-closure.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  low-clusters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      max-parallel: 4
+      fail-fast: false
+      matrix:
+        oct: [0,2,3,4,5,7]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47953474281
+          name: whole-closing-exterior-distance-level-octant-${{ matrix.oct }}
+          path: previous
+      - name: Compare retained candidates to actual Voronoi competitors and certify their complete angular support
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/6373cead8f68e75756405aa05165b0c57871d1a2 --jq .content | base64 -d > active.cpp
+          test "$(git hash-object active.cpp)" = 6373cead8f68e75756405aa05165b0c57871d1a2
+          g++ -std=c++20 -O3 -march=native active.cpp -o active
+          mkdir result
+          gzip -d "previous/exterior-$OCT.bin.gz"
+          ./active source/cell.bin "previous/exterior-$OCT.bin" "result/sublevel-$OCT.bin" "$OCT" | tee "result/voronoi-$OCT.txt"
+          gzip -2 "result/sublevel-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weak-exterior-level-after-true-voronoi-comparison-octant-${{ matrix.oct }}
+          path: result/
