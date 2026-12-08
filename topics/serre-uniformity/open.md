@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119补充：原共同幂替换后指定反向Mordell靶的几何零秩**（已证明）：[完整证明](results/R2119-zero-geometric-rank-after-the-original-common-power-substitution.md)。对原matched支的两靶 $A_{(2uv(u\pm v))^2}$、实际 $u/v=x^{p^h}$ 及所有p>37/h≥1，严格有 $\operatorname{rank}A_{(2x^{p^h}(x^{p^h}\pm1))^2}(\overline{\mathbf Q}(x))=0$。各新Jac因子在Qζ_(3p^j)上秩一，若含j0因子则整个等型、中心强制单一μ3本征值；实际两本征维数皆正矛盾。底层的本征号相反，常值仅3挠。不给特殊Q纤维秩界，实际正秩/增秩余支仍在。
+
 **R2117补充：两个真实极点块的四次方界与固定五同源**（已证明）：[完整证明](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md)。原共M双平方的任一有理half给真实order-labelled互素 $XY=b$，各 $\operatorname{sf}(X),\operatorname{sf}(Y)\gg_\epsilon p^{4-\epsilon}$，故sf(b)≳p^(8−ε)；常数可无效。所有p>37的同一Frey模p系统严格为 $E_*^{((z/3))}$，$E_*:y^2=x^3+4x^2+6x$，768完整谱、显式5核和mod4标架已付。模16角色在Q√−2/Q√6的双卷积与真坏pole质量给各块界；3|N时sf(b)≳p^(16−ε)、max(a,b)≳p^(72−ε)。这些是同一原half必要条件，未强制所有原输入有half；任大两块与其余指标仍留。
 
 **R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
@@ -26,7 +28,7 @@
 
 2. **原half的两块真实平方自由支撑。** [两真实sf块与固定五同源](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md) 已完整正式；原half的两个order-labelled因子各有无效四次方下界，三倍指标由真实三进分母强制9∤N，得到sf(b)十六次方及max(a,b)七十二次方。真实短理想和、mod4标架和768全谱均已付，不再列为待证。尚余任大两个sf块、3∤N与未强制half的原输入；另一端双迹、Tate幺幂及更大完全幂指数由height继续核，不能以这些必要条件宣称原曲线不存在。
 
-3. **指定Mordell靶的增秩。** [两个全部K的有理靶](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)与[只依p的三次域](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)已正式。两靶同时正秩尚可能；p≡1 mod9的负根号行中心值同时零，不能要求逆向至少一项非零。原$(c_4,c_6)$非挠点已排现查零Selmer稳定性的初始假设。matched common-power的几何秩零已修正CM中心论证，根下一正式；特化跳秩仍不能删去。
+3. **指定Mordell靶的增秩。** [两个全部K的有理靶](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)与[只依p的三次域](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)已正式。两靶同时正秩尚可能；p≡1 mod9的负根号行中心值同时零，不能要求逆向至少一项非零。原$(c_4,c_6)$非挠点已排现查零Selmer稳定性的初始假设。matched common-power的几何秩零已正式，覆盖全部实际p^h替换；特化跳秩仍不能删去，下一步必须消费同一指定Q纤维的秩或Selmer条件。
 
 4. **首逃和普通行全相容。** [首逃V-unit的完整判据](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)已保真实Tate系数与全部浅pole。所有这些原行仍可同时为零或相消；ordinary类群和offdiag类群均可能兼容。新offdiag一pole构造只在K=−7，旧ordinary全部K的一pole族是另一独立CRT结论，勿误并或撤回。非二扭好p保其真实局部项。
 
