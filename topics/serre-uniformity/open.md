@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields**（已证明）：[完整证明](results/R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields.md)。同一E的所有实际商域一起计：跨域CM生成元交换子及relative cusp给任两根在每处O(log D*)碰撞，每个q及∞只配全体最近一根。原各域n_i因此共享t+1个位置，得有效ΣT_i/(U_iΠ_i)≪1+t（写明height与小层分支）。R1838真compositum次数2^ωP、统一Siegel后，在D*≤P^M有Σmin(n_i,√P)^{1−ε}≪M,ε1+t；任一域≥√P（尤其一/二域）使整个P≪(1+t)^{2+ε}，总有logP≪(1+t)^{1/2+ε}。
+
 **R2119-separating-conjugate-cm-invariants-at-every-place-and-the-original-cartan-depths**（已证明）：[完整证明](results/R2119-separating-conjugate-cm-invariants-at-every-place-and-the-original-cartan-depths.md)。任同maximal order两异CM根、任q含2/3/D，选度≪d且q互素class理想同源；truncated交换子非零且微分0，degree≪d²杀厚度，故v_q(j_i−j_j)logq≪log d。∞相对分离d^{-C}及全部CM Hodge平均V/h_k把原同域全深界改为有效n≪(1+log d+√d log²d/h_k+log n)((1+t)UΠ)²；Siegel后无效n≪εd^ε(1+t)^{2+ε}，在d≤n^M得仅由t的平方加ε界。
 
 **R2119-a-nondivisible-valuation-on-two-mandatory-contact-factors**（已证明）：[完整证明](results/R2119-a-nondivisible-valuation-on-two-mandatory-contact-factors.md)。原五域两必有contact由T²+dI²=4Q*与完整signature(p,p,2)互素式，排掉Q*及I在2d外的全部赋值同时为p倍：d11/19/43/67全原p>37，163取显式有效p>16400^16400。无需预定素支持、大小或局地矩阵秩。c奇素赋值恰2使固定Z、Q/4至少一块有非p倍真contact；含q3由已核整系数j差恒等式付清。

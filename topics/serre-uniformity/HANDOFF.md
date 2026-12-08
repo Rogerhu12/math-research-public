@@ -8,11 +8,11 @@
 
 ## 最新已核与恢复
 
-最近全部formal已逐字immutable核同：arch85b6eba6/92d0180d、directional c6ee58a2/f7e919b8、multiresidue0f230a1b/837576c2、threesupport cbdf5845/257ee795、collective f6ec7710/b18cfef6、poleunits8ac668f8/78b2cbd6。旧项沿归档保留。最新actual pull run47995037155/job147531102644：公14:27:53 UTC已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私14:28:02 UTC已读40532e9266eba69ddc397c127f178582c487e2b6；root在两固定head重取三README，blob全同，差异为空。14:37同步已推7f05ca94，无待恢复写入。
+最近全部formal已逐字immutable核同：arch85b6eba6/92d0180d、directional c6ee58a2/f7e919b8、multiresidue0f230a1b/837576c2、threesupport cbdf5845/257ee795、collective f6ec7710/b18cfef6、poleunits8ac668f8/78b2cbd6。旧项沿归档保留。最新actual pull run47995037155/job147531102644：公14:27:53 UTC已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私14:28:02 UTC已读40532e9266eba69ddc397c127f178582c487e2b6；root在两固定head重取三README，blob全同，差异为空。14:37同步已推7f05ca94。cmsep推前UNKNOWN立刻actual rebase：job147550052698公14:54:30已读40c80a19deda4a000bda2a7e2010f2e322fa379e、私14:54:38已读4f80044361818db92ba171cfcefcfc27bc6ccfa8，三README固定head重取全同；重建成功698f37e2、formal blobcf1d6615bac61a5ed0f231afe73bd8c40bbdad71，无待恢复写入。
 
 ## 当前推进与尚未覆盖
 
-root串行formal五表，代理HOLD main。一般同k+变D+全K实区间35138源368f267b549aab22573fd2fc4b4a99a9a551608f已root全文/height§1–4/kummer§5，本次正式。同D两CM局地分离18569源348eb44a543c711b45257f23faa169ecb7c1c097已root全文及Conrad/BFZ/Tatuzawa原文、global/kummer复核，本次正式提交；两必有contact非p倍12137源8f28a4bdfca4265882ff66b1df209087de5546dc三人全文及两primary核完，本次正式。height全K最近根联合13426源acea404c3b76b01112211258dc2b04180734559f已root全文、kummer全文复核，待root核原R1838精确式及后续正式；global双层角色接口及kummer真实辅助2-isogeny曲线继续，未冻不预支。
+root串行formal五表，代理HOLD main。一般同k+变D+全K实区间35138源368f267b549aab22573fd2fc4b4a99a9a551608f已root全文/height§1–4/kummer§5，本次正式。同D两CM局地分离18569源348eb44a543c711b45257f23faa169ecb7c1c097已root全文及Conrad/BFZ/Tatuzawa原文、global/kummer复核，本次正式提交；两必有contact非p倍12137源8f28a4bdfca4265882ff66b1df209087de5546dc三人全文及两primary核完，本次正式。height全K最近根联合13426源acea404c3b76b01112211258dc2b04180734559f已root/global/kummer全文、root原R1838精确式核过，本次正式；global双层角色接口及kummer真实辅助2-isogeny曲线继续，未冻不预支；height接联立同一pole/contact矩阵的左右行及全局互反。
 
 [open](open.md)、[GAPS](GAPS.md)全部未付量词保留：任意输入的类值支撑、局地trace数据、D与真实pole余类仍可变；候选素的稀疏密度不能强迫真实分母含坏素。全体非CM E/Q绝对原p界或完整无界反例族均未完成。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条后继续，不因时长、环境或阶段总结停。
 
@@ -44,3 +44,13 @@ root串行formal五表，代理HOLD main。一般同k+变D+全K实区间35138源
 
 
 本次推前实际同步：run47995037155/job147550052698 actual git pull --rebase：公2026-12-08T14:54:30Z已读40c80a19deda4a000bda2a7e2010f2e322fa379e，私2026-12-08T14:54:38Z已读4f80044361818db92ba171cfcefcfc27bc6ccfa8；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：allfields
+
+**R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields**（已证明）：[完整证明](results/R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields.md)。同一E的所有实际商域一起计：跨域CM生成元交换子及relative cusp给任两根在每处O(log D*)碰撞，每个q及∞只配全体最近一根。原各域n_i因此共享t+1个位置，得有效ΣT_i/(U_iΠ_i)≪1+t（写明height与小层分支）。R1838真compositum次数2^ωP、统一Siegel后，在D*≤P^M有Σmin(n_i,√P)^{1−ε}≪M,ε1+t；任一域≥√P（尤其一/二域）使整个P≪(1+t)^{2+ε}，总有logP≪(1+t)^{1/2+ε}。
+
+核验：13426源root/global/kummer全文独审；root重读原R1838完整5050及精确compositum公式，核跨域commutator不需isogeny、共同embedding的最近根分配、全部小层distinct处理、P幂移项与场数求和。
+
+
+本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。

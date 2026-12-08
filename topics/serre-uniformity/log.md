@@ -399,3 +399,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任同maximal order两异CM根、任q含2/3/D，选度≪d且q互素class理想同源；truncated交换子非零且微分0，degree≪d²杀厚度，故v_q(j_i−j_j)logq≪log d。∞相对分离d^{-C}及全部CM Hodge平均V/h_k把原同域全深界改为有效n≪(1+log d+√d log²d/h_k+log n)((1+t)UΠ)²；Siegel后无效n≪εd^ε(1+t)^{2+ε}，在d≤n^M得仅由t的平方加ε界。
 核验：18569源root/global/kummer全文独审；root亲读Conrad Prop1.1完整证明、BFZ Th1.1及Tatuzawa原刊，逐项核prime-to-q核回升、Artin characteristic identity、相对逆函数盘、hF平均、分支吸收和有效/无效常数。
 实际pull回执：run47995037155/job147550052698 actual git pull --rebase：公2026-12-08T14:54:30Z已读40c80a19deda4a000bda2a7e2010f2e322fa379e，私2026-12-08T14:54:38Z已读4f80044361818db92ba171cfcefcfc27bc6ccfa8；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields.md完整证明及五表同步。
+同一E的所有实际商域一起计：跨域CM生成元交换子及relative cusp给任两根在每处O(log D*)碰撞，每个q及∞只配全体最近一根。原各域n_i因此共享t+1个位置，得有效ΣT_i/(U_iΠ_i)≪1+t（写明height与小层分支）。R1838真compositum次数2^ωP、统一Siegel后，在D*≤P^M有Σmin(n_i,√P)^{1−ε}≪M,ε1+t；任一域≥√P（尤其一/二域）使整个P≪(1+t)^{2+ε}，总有logP≪(1+t)^{1/2+ε}。
+核验：13426源root/global/kummer全文独审；root重读原R1838完整5050及精确compositum公式，核跨域commutator不需isogeny、共同embedding的最近根分配、全部小层distinct处理、P幂移项与场数求和。
+实际pull回执：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
