@@ -24,9 +24,9 @@
 
 [修复父全时完整 reach≥.948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365。8份续算清全部32,945,132异足余盒；本注册共g误>.1679998727。[五步后另一物](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)任连续重标/共形缩放误>.00696536101。3+2世界步的初径/全时焦另算；[再改形](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)将2模+log面积跨度压至5.26e−5；[1步真实修复](notes/2026-12-08-restoring-the-rolling-margins-of-the-period-and-area-corrected-torus-with-a-free-common-reference.md)后独立97时焦/球正余.00114028、注册对时log .36136，共g仍欠。继续整密度与全材Gram。
 
-## D cap　完整周期螺带与非圆软返回
+## D cap　完整周期螺带与全体法图
 
-[整周Bour硬带](results/R940-a-full-width-embedded-periodic-Bour-annulus-has-two-exactly-vanishing-periods-and-forces-a-nonseparating-return-on-every-closed-completion.md)两周期严格相消。[整环面及原管](notes/2026-12-08-the-directed-contact-spine-tube-and-six-continuously-lifted-complete-tori-price-the-actual-return-metric.md)保留硬开带；原翻支宏1.032已撤，连续六时全log .796635、标弦半差.206。[十二组自由端点与整物路径](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)中第2组真实标弦半差.272786D、原管像直径半差.073662D、七时拼缝全log2.11358、κ峰3.79287；第3组标弦过.33D但原管有限厚度比仅.08155。十二组原注册均有远软路径不足（浮积分差.429–.639）；第2组初长.795063对终弦1.350191。新非圆截面保周长和真硬领，初末形、面积和焦球同价；全共同g/全时管/宏仍待同一物通过。
+[整周Bour硬带](results/R940-a-full-width-embedded-periodic-Bour-annulus-has-two-exactly-vanishing-periods-and-forces-a-nonseparating-return-on-every-closed-completion.md)两周期严格相消。[自由初末十二整物](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)均有原远软路不足（浮积分差.429–.639）。[七相完整第2形](notes/2026-12-08-separate-rigid-orientations-prove-a-large-finite-marked-motion-on-the-complete-bour-return-and-isolate-its-focal-seam.md)分开两种刚体定向实得标幅≥.330068D、像径半差.073661D，但拼缝κ3.92399。[同硬带新整法图](notes/2026-12-08-the-actual-bour-band-is-a-scalar-normal-graph-on-the-whole-return-and-its-focal-tail-is-measured-in-two-material-atlases.md)独立重价标幅≥.327144D、像径半差.073662D、材图Jac≥.36955；峰κ3.78027仍高于3.7475，软尾q=−.24544、球−5.63e−6、全log2.11378。原翻支1.032已撤。固定硬正宽改二阶尾两矩，接整环面的谐周期、硬圆注册与体密度；共同g及全时管未付。
 
 ## 共同完成门
 
