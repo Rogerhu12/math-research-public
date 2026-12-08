@@ -209,3 +209,5 @@
 - 2026-12-08 03:17 UTC root：47964540436真3步累计33径规、47968769046真4步累计26 joint＋9 global，e3962c38/735e01c9保全实际末态；末未解pilot不作无下降。下一在33父加局部尺度，47976013040从9父保原门正则续。
 - 47973879947从已存方向得1真同步H/软步，343cef7f/c9109fef已纠正四次H旧参数重求计数；旧锥/父PDE未重做。原混合24步ef54fbaa仍几何缺.07010，严格径规47973408481另从真25可行父续。
 - 题外host .github/workflows/actual-c2-disk-strict-geometric-radial-metric.yml 5689421b、actual-curved-hard-soft-sphere-path.yml 73470b3f、actual-nine-step-global-sphere-conditioned-focal.yml 7f640c8a仅承接上述确切父和已固定源；双README未变，真双partial pull每20min继续。
+
+- 2026-12-08 03:20 UTC root：题外host .github/workflows/actual-thirty-third-joint-sphere-two-scale.yml cd70b70f/7b1d6245；源a24afd7e/f219073c、触688a5419运行47977910215/J147179806685，真33父粗列完全保留，独立.60局部128轨道补全F/Q六迹，原全部门不改。
