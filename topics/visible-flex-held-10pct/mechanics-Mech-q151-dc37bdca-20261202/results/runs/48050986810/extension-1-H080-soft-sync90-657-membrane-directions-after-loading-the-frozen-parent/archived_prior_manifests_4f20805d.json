@@ -1,0 +1,8 @@
+{
+  "source_commit": "f2b81f3e2f724c9806fdd746f4a04d761fa1a078",
+  "retained_current_manifest": "results/runs/48050986810/extension-1-H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199611468,
+  "registry_sha256": "15be848900909d478c04510c932d9976f067b64637ad25f5317f248d73c666cd"
+}
