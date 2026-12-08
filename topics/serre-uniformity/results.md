@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+**R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
+
 - **R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。
 
 - **R2119补充：原共同幂替换后指定反向Mordell靶的几何零秩**（已证明）：[完整证明](results/R2119-zero-geometric-rank-after-the-original-common-power-substitution.md)。对原matched支的两靶 $A_{(2uv(u\pm v))^2}$、实际 $u/v=x^{p^h}$ 及所有p>37/h≥1，严格有 $\operatorname{rank}A_{(2x^{p^h}(x^{p^h}\pm1))^2}(\overline{\mathbf Q}(x))=0$。各新Jac因子在Qζ_(3p^j)上秩一，若含j0因子则整个等型、中心强制单一μ3本征值；实际两本征维数皆正矛盾。底层的本征号相反，常值仅3挠。不给特殊Q纤维秩界，实际正秩/增秩余支仍在。

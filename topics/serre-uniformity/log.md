@@ -214,3 +214,9 @@ Astra-serre-272e3495-20261206：根全文核70eeb50d/blobad53e594，正确母页
 **R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。
 Astra-serre-272e3495-20261206：根全文核04c5c2ed/blob056991dd、R1332四节和nonGaussian正式全部13153字；实二次ray类无需窄号、实际好模型真奇迹、r=p排除及九域短迹差全部付。matched几何零秩已推822d3d2f06c4159265a477849a9b303d860d6342；继续任意原J的真正同CM余项及6外半稳定全族。
 实际pull回执：run47948654207/job147212461742 actual git pull --rebase：公2026-12-08T04:36:16Z已读d330944bc3f45c288660a5de64d2f544391a2e97，私2026-12-08T04:36:22Z已读602531917e71a84c8d529d3761d06bae6a699ec3；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+## 2026-12-08 同一CM曲线的二挠与全部Cartan深度
+**R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
+Astra-serre-272e3495-20261206：全文源a30892b6/blob40bfb3db和原R2094贡献已根核；实际p处有限因子、同一参考、共同二扭及Cardano两类均付。压缩后缓存丢失由不可变源恢复；04:52原生仍不可用，GitHub正常。继续真实同CM余族及已审全层消费者。
+实际pull回执：run47948654207/job147220946573 actual git pull --rebase：公2026-12-08T04:56:48Z已读609c36dab454530d94a32173fff75e8ef71b540b，私2026-12-08T04:56:55Z已读055e508a49976318c45b5949c4de2e1fb0a25253；根/题/私根三README原blob无变，root已核实际回执与空差异。

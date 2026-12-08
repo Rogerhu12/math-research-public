@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
+
 **R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。
 
 **R2119补充：原共同幂替换后指定反向Mordell靶的几何零秩**（已证明）：[完整证明](results/R2119-zero-geometric-rank-after-the-original-common-power-substitution.md)。对原matched支的两靶 $A_{(2uv(u\pm v))^2}$、实际 $u/v=x^{p^h}$ 及所有p>37/h≥1，严格有 $\operatorname{rank}A_{(2x^{p^h}(x^{p^h}\pm1))^2}(\overline{\mathbf Q}(x))=0$。各新Jac因子在Qζ_(3p^j)上秩一，若含j0因子则整个等型、中心强制单一μ3本征值；实际两本征维数皆正矛盾。底层的本征号相反，常值仅3挠。不给特殊Q纤维秩界，实际正秩/增秩余支仍在。
@@ -26,7 +28,7 @@
 
 ## 正在处理的原余支
 
-1. **全部K和一接触CM。** 固定辅助素及类数一的同一主理想均已正式。单个原p的两接触有效界不含域数或分母支撑；Gaussian的U=1已由同一奇三轮换有效付全深度，D>652时全部域已有D/U多项式；仍有其余U=1的非M类数一、R=1的M、任大D/U/R及小D的同CM分支。global继续固定小辅助层与真实浅pole的组合，及空接触下同一CM比较；必须保真实原域和真实约化迹。
+1. **全部K和同一CM的原同时比较。** 非同CM全部深度现已有效 $\ll(6DU)^C$；K≠k本已由R2094付清，新补的是同一CM在2和原p^h的实际同时比较。剩余精确为M的原E[2]指定两个立方类，或d=11,19,43,67,163的U=1、R=d、固定CM二挠，原极点皆偶。一次共同二扭后参考数绝对有界，仍须排同一原E与同一CM在任大p的比较；M的U与一般原曲线的D/U仍可增长。Gaussian空U和九域直接排除均已正式，不再重做。
 
 2. **原half的两块真实平方自由支撑。** [两真实sf块与固定五同源](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md) 已完整正式；原half的两个order-labelled因子各有无效四次方下界，三倍指标由真实三进分母强制9∤N，得到sf(b)十六次方及max(a,b)七十二次方。真实短理想和、mod4标架和768全谱均已付，不再列为待证。尚余任大两个sf块、3∤N与未强制half的原输入；另一端双迹、Tate幺幂及更大完全幂指数由height继续核，不能以这些必要条件宣称原曲线不存在。
 
