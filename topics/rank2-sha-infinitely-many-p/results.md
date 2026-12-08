@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1348（两个单素位 Bockstein 与固定高斯曲线的严格高度线）**。完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。[完整证明](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)。
+
 - **R1347（高斯权一交点的原循环 Beilinson–Flach 类）**。由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。[完整证明](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
 
 - **R1346（第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶）**。在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。[完整证明](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。

@@ -39,3 +39,9 @@
 由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。[完整证明](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
 
 实际同步：2026-12-08 03:26:54 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **573d2931a9f85b78d9e14c8f0d1c7e127bf7751d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1348：两个单素位 Bockstein 与固定高斯曲线的严格高度线
+
+完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。[完整证明](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)。
+
+实际同步：2026-12-08 03:33:16 UTC，Actions run 47979694250 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e5060a3a559cccbbc9125b15f18a75d8b54cb79c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
