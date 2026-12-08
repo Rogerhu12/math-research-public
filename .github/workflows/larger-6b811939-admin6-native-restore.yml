@@ -29,13 +29,14 @@ jobs:
           test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
-      - name: Fetch and verify the two immutable pure source programs
+      - name: Fetch and verify the three immutable pure source programs
         shell: python
         run: |
           import base64, hashlib, json, os, pathlib, urllib.request
           root = pathlib.Path(os.environ['RUNNER_TEMP'])
           jobs = [('admin6-gen.cjs','9a08899fb39c9a17cee65bb0ce8071acf8b64051',15467),
-                  ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292)]
+                  ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292),
+                  ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829)]
           for name, oid, size in jobs:
               req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
                   headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
@@ -47,8 +48,8 @@ jobs:
               with (root/name).open('xb') as target:
                   target.write(data)
               print(name, size, oid)
-      - name: Execute all old, new, mixed, and corrupt-reader modes with native Node and Python
+      - name: Verify the five new whole inventories and the complete original six-reader native budget
         shell: bash
         run: |
           set -euo pipefail
-          node "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs"
+          node "$RUNNER_TEMP/admin5-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs"
