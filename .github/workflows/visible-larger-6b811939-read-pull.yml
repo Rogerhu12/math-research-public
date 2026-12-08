@@ -4,7 +4,6 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-larger-6b811939-read-pull.yml'
-      - 'topics/visible-flex-larger-amplitude/HANDOFF.md'
 permissions:
   contents: read
 concurrency:
@@ -19,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          base=6bf3a135e2f78d4fcbe1044b2b78286696732c73
+          base=09fd13464f268ad9310ffad8fa9cf104de36e3f4
           git clone --filter=blob:none --sparse --depth=1 https://github.com/Rogerhu12/math-research-public.git native-read
           cd native-read
           git sparse-checkout set topics/visible-flex-larger-amplitude/computations/reverse_6b811939
