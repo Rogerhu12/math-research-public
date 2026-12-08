@@ -1,0 +1,53 @@
+name: Complete physical pressure for the expanded 145-mode southern Dirichlet datum
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-wide-south.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: southern-physical-turning-trials-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original
+      - name: Solve one expanded radial-angular problem, retaining all physical pressure modes
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_wide_physical_pressure.py "$RUNNER_TEMP/bank" "$RUNNER_TEMP/original/south-turn-trial-fields.npz" "$RUNNER_TEMP/result" --side south
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-wide-south-conormal-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
