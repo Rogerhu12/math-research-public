@@ -25,3 +25,13 @@
 本次实际同步：run47995037155/job147775846859 actual git pull --rebase：公2026-12-08T20:09:29Z已读e2c8debb1131d14c258a6599011212d2eb596760，私2026-12-08T20:15:10Z已读51e0d474efac882f3cedf21138fe50e53dfe8ec0；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：singularbudget
+
+**R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli.md)。在唯一固定域H=Q(所有奇异模数)中，非CM原E的n次循环同源邻点（n只含>37素数）恰在n|P(E)时全部出现，否则一个也无；出现时数为ψ(n)，其中恰2^{ω(n)}个实邻点且都在固定H₀=Q(j(i√d):d>0整数)。全Hecke轨基数为统一有界小素因子乘∏(1+(p+1)(p^h−1)/(p−1))，其统一有界等价于Serre一致性。全层正规化子由H的metabelian性、三条真实线与迹单位恢复，未只读残余层。再给确定测试域Q(j(i p^a√|D_k|))：Φ_{p^a}(J,Y)有度≤gcd(12,p+1)/2因子当且仅当原层a≤h_p且k=K_p；所需环类导子的p指数恰a。仅取最大阶或固定导子支集S的CM域时，整个Hecke轨数已无条件对全部E一致有界，说明未控制的导子必须包括变化原p。 进一步按每个CM域逐个惰性导子给出预算：统一预算b(p)时，p^a层次数≤d_p的小因子恰在a≤min(h_p,b(p))出现；不同域预算在a≥2仍精确，在a=1保留(p+1)奇部1/3/9的例外。取所有惰性大素数预算零，虽容许每个虚二次域全部分裂、分歧导子及任意深度，整个Hecke轨仍有绝对统一界；全奇异模数域的原统一问题仍未解决。
+
+根完整读10319字并核有限多二次域上整数角色投影；height、kummer各独立核对野层p单位及首层prime-to-p lift。统一预算零不留Fermat型例外；不同域首层仅对次数整除d_p保留(p+1)奇部1/3/9。全轨统一界只在明确限制的导子域中成立，全H的原统一界未证明。
+
+本次实际同步：run47995037155/job147790033525 actual git pull --rebase：公2026-12-08T20:30:14Z已读36e81f2f3db07b3504f0b873b9c35f4b45351f74，私2026-12-08T20:30:20Z已读6a77ba4bd09918202d70b851fd22e9f654390421；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
