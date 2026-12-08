@@ -1,0 +1,8 @@
+{
+  "source_commit": "150d4de78335005a5266687d2c0848ad287c7dca",
+  "retained_current_manifest": "results/runs/48076749001/extension-1-read-H060-F51-actual-saved-geometry-and-incremental-source-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 23352,
+  "tracked_directory_before_bytes": 199797550,
+  "registry_sha256": "2bc04ef6573f46443d48f90f4edcabade5123b2400df8d6ea6c7210fb24786d9"
+}
