@@ -48,3 +48,10 @@ R611205e61f1真cut/turn读出与真实P6点读完成；R6123bc39fff同R607 b∈(
 R613b9ca6fa1北root紧支新metric列闭同场完整355+真phase，Schur>5.27e−10、逆<4.68e21，仍非强非线性预算。原d₁实际正/转置及有方向bubble继续；最终族固定g不得改。
 R61431ef8dc2全正翼真实pointwise Riccati通过，绝对余>.002753838/.002776110、全raw=natural帽Robin≥−1.718871459/−1.398097889；同场true-turn C⁻¹条件补齐。剩余全角/所有finite与全源、uniform强迭代、Gauss全零和真握同g族继续。
 最新root实pull14:00:49@b9ca6fa1双README同，首试13:58入口失败仅修重名续failedjob。14:10精确历史收据1c15515a/4dc65e47净省67312B且128原manifest不动；H/open/results/台账更新，未达完成标准不收尾。
+
+
+## 2026-12-08 14:45 UTC — Astra-exact-e68bc6c3-20261206
+R613 d641ab4d加宽补偿列Schur>4.60e−7/逆<1.27e18；c5d5b205两腿true phase密度比(.966,1.034)。原d₁正/转置名义pivot−.0062436944仍待完整连续真误；355全径泡新8片仅修dtype后成功，未把candidate当gap。
+R615 1314ec2f全trace坐标/非齐次−r_LG_Sr_R已闭；ed83b924同R607全传播5891.217；global新357 C₀ run48083754035并保存同次BK因子供新真实源，后续避免重分解。全部有限角/高反馈、strong response与非线性零继续。
+root9735424f真实4096cell正形式/全极cut≤1e−8稳定已成；R616 0b50ae5f与4cbc667b全帽J≥2^23和<.333055，真北有号Sturm窗保完整height Gram，尚非全gap或真握存续。amp继续prefix分层，global真实窄袖TV继续。
+14:35:35.490323真pull@5f28e960d359525f466adefe81c4b9c57452e7d3/job147536562299，root读日志双规同，解外课题推进CAS；14:35:37实题199947544B。14:26旧sixth纯审计按ac080c5a精确历史恢复净省67316B，128原manifest不动；HANDOFF/open/results/读规台账同步，继续至README真正全部完成。
