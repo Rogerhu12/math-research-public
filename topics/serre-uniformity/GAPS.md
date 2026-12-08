@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 一个固定辅助素的全域原乘积
+
+**R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
+
+现在单接触/空接触、整J、全部原K和全部h均由同一真实支撑界覆盖，极点阶为固定ell倍数者完全删去。未删的实际T_ell及UR可以增长；不得把固定辅助素存在或Chebotarev检测素当作原极点的大小上界。继续直接消费类数一有限CM角色和原half两端。
+
 ## 两种真实正接触和单次观察损失
 
 **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。

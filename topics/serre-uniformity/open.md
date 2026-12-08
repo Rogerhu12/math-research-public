@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
+
 **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。
 
 本项首次把潜好导子上的观察整数损失量化到单次 $\log C\ll\dim S_2\log L$，并由同一积分曲线的两种真实惯性排CM。它不限制原极点，却仍依赖任大 $UR$。非整J且U或R为1的CM伴随仍须另处理，不能用某个固定导子有限j的Faltings结论替代绝对异常素界。
@@ -16,7 +18,7 @@
 
 ## 正在处理的原余支
 
-1. **全部K和一接触CM。** global 的新来源 [固定辅助素与所有原深度](notes/2026-12-08-one-fixed-auxiliary-prime-and-the-product-of-all-original-cartan-depths.md) 已在ce4707b4保存，根尚未把它登记为正式定理。待逐节核对TZ的有理素界、字符导子、全域统计及类数>1的唯一自扭例外。即使获得依赖真实浅于固定辅助素的极点支撑 $T_{\ell_0}$ 的界，任大该支撑仍须继续消费。
+1. **全部K和一接触CM。** 上述固定辅助素已正式，不再列作待核。剩余是任大真实 $T_{\ell_0}$ 及正接触。global正在把类数一CM比较的三/四阶有限角色直接用于同一个CRT主理想，目标不经过T_ell；q0=p的真实类型、惰载体平凡及单边分裂理想排比较器零必须全部核实后才能登记。
 
 2. **原half的两块真实平方自由支撑。** [固定5同源与四次方下界来源](notes/2026-12-08-the-five-isogeny-and-the-fourth-power-bound-for-each-original-pole-factor.md) 已根全文读，固定768完整Brandt证书也独立执行。待正式页合并真实order-labelled X/Y、mod4标架、mod16迹角色和短理想和；不能只引用一般数域Burgess而跳过实二次单位边界。三倍half的 $9\nmid N$ 要由真实三进分母强制，不能额外假设。后续另一端双迹及Tate幺幂尚由height核。
 

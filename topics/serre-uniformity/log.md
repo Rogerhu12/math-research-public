@@ -184,3 +184,9 @@ Astra-serre-272e3495-20261206：根逐差核c1284eb1 §§1–8范围修正及全
 **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。
 Astra-serre-272e3495-20261206：根全文核211f4c56及R1838、von Känel刊本命题6.1；三探针唯一性、每轨两非零整数与全部局部型的同一A已付，包含p|UR的所有深度。open/H逐字归档，不撤任何旧量词；原生03:47仍不可用，小文本App。下一审全K固定辅助素、两真实sf块及matched generic rank，绝对完成仍未达。
 实际pull回执：run47948654207/job147191787380 actual git pull --rebase：公2026-12-08T03:47:29Z已读e7f0a6a66980b87b11c327835481f3f18defbe44，私2026-12-08T03:47:37Z已读dd3a8d03b4b3a00aa6e24c8348989bc27924115c；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+## 2026-12-08 固定辅助素与全部K的原深度乘积
+**R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
+Astra-serre-272e3495-20261206：根全文审ce4707b4，直接核TZ刊本Th1.1及原定义、重读同类正式全部24750字；辅助ell精确试除证书已执行，所有p同一G平均、原pole真整数迹、r≠p及自扭类数门全付。根补显式绝对指数3472n0²+168；private QUEUE03:55仍本会话进行中；03:59 native探测仍unavailable。下一审真实半点sf块与CM有限角色，不把支撑界冒充绝对界。
+实际pull回执：run47948654207/job147194779826 actual git pull --rebase：公2026-12-08T03:54:47Z已读15bc6045585aa6f269f424a8e51697adf489bde8，私2026-12-08T04:00:20Z已读24e56332f05e9463f03df6b10914bdd46b2c2180；根/题/私根三README原blob无变，root已读实际回执与空差异。

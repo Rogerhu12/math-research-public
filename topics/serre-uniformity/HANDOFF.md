@@ -6,9 +6,13 @@
 
 根README授权及全部规矩、题README、私根已全文读；blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每actual pull后检查根/题，有变只读差异并立即执行；实际已读head随回执记本页。至少每小时actual git pull --rebase，每完整结论proof+results/open/GAPS/log/H即推；非ff或未知ref失败立即actual pull --rebase再fresh树重试，不force。题log每轮≤5非空行，H<10KB、md<100KB；原p扫描DONE。令牌仅CLI/env，不能文件/提交/输出。原生可用优先终端git，不可用按根规则8小文本App；三agent各自notes，root正式五表。
 
-原生02:47曾恢复并真推2e3a4b99，后又失败；03:08/03:19/03:27及本轮03:47探测均unavailable。上次c8787a49 UNKNOWN确认未落main，重拉后b423c0657db34d3090f0c23a5a0f8946b0ae873f已成功，勿重放旧树。已读job147189970749公03:43:13 c5b389b3d2c1654784f75d350e30890c0298436e、私03:43:21 28eeae3ae25ab2e1283687e4f7f80d5acc94ab69，三README原blob无变。本次推前另做actual双pull，完整新回执附末；下次目标04:10、绝不超过最后成功公pull一小时。
+原生02:47曾恢复并真推2e3a4b99，后又失败；03:08/03:19/03:27及本轮03:47/03:59探测均unavailable。上次c8787a49 UNKNOWN确认未落main，重拉后b423c0657db34d3090f0c23a5a0f8946b0ae873f已成功，勿重放旧树。已读job147189970749公03:43:13 c5b389b3d2c1654784f75d350e30890c0298436e、私03:43:21 28eeae3ae25ab2e1283687e4f7f80d5acc94ab69，三README原blob无变。本次推前另做actual双pull，完整新回执附末；下次目标04:10、绝不超过最后成功公pull一小时。
 
 ## 本次完整结论
+
+**R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
+
+本条源ce4707b4/blob3c1ebb4a完整13225字已根全文读；TZ刊本Th1.1/定义1-3和1-6/有效脚注亲核，同类正式24750字全审。固定ell精确试除至181596，根补可用绝对指数3472n0²+168。UR前条已成功5bfac0343f515015f8c03c9fcb82a9ab96084be5。03:55最新private QUEUE仍415dabd2、本会话进行中行逐字无变。
 
 **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。
 
@@ -23,7 +27,7 @@
 
 ## 接着执行
 
-1. global ce4707b4329b53f666bfe3f9167a66e5d39414ce/blob3c1ebb4ace0389da62f1adf2d33ff8e8db4abbb8：[固定辅助素全K](notes/2026-12-08-one-fixed-auxiliary-prime-and-the-product-of-all-original-cartan-depths.md)，根已取13225字、尚待全文与TZ刊本Th1.1及fc4c8c1c的精确同类积界，不能据摘要正式。新型代价是原T_ell，仍非绝对完成。
+1. global固定辅助素本次已正式，不再待核；继续类数一CM角色的真实CRT消费者，拟K≠M用U、K=M用R，直接消T_ell。完整源尚待冻结/全文根核，q0=p的同向类型与真split载体不能省略。
 2. height 2a2aa0a8f3c507eb32c5325c35d281a17a6ac955/blob48ad018df98fbb0490260775f5962c0e8f60f1d2：[固定5同源与各极点块四次方](notes/2026-12-08-the-five-isogeny-and-the-fourth-power-bound-for-each-original-pole-factor.md)，根全文读21021字、旧mod16基础与短和源均核。03:46独跑旧768全Brandt证书，T5/T7非有理商(T²−8)²(T²−12)²；8旧Cremona a5=[0,−2,0,2,0,2,0,−2]，两模型直接列以避LMFDB字母差。两sf块各p4、原half b合p8、三倍合p16/a,b合p72尚待正式。新另一端双迹和scalar强化仍需逐条件核，splitM不自动全2挠。
 3. corrected common-power源70eeb50de0e4150ad624739a4b91f16ffb394d9a/blobad53e594a638cde0dc105b0c95bbc7087478d4ec根已全文审：matched A_(m(x^(p^h))²) generic rank0，中心论证已改为End_L H¹=L⇒M⊂L。正式新页须用正确母页R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md；特化秩跳留。
 4. kummer在新低层(2,3,p)真实族核完整FNS谱、唯一有理系统⇒R=O及全部有限层。尚未正式，勿把唯一模p候选等同整环rank1，必须逐付泛纤维唯一/约化/忠实。
@@ -35,3 +39,6 @@
 
 
 本次推前实际同步：run47948654207/job147191787380 actual git pull --rebase：公2026-12-08T03:47:29Z已读e7f0a6a66980b87b11c327835481f3f18defbe44，私2026-12-08T03:47:37Z已读dd3a8d03b4b3a00aa6e24c8348989bc27924115c；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147194779826 actual git pull --rebase：公2026-12-08T03:54:47Z已读15bc6045585aa6f269f424a8e51697adf489bde8，私2026-12-08T04:00:20Z已读24e56332f05e9463f03df6b10914bdd46b2c2180；根/题/私根三README原blob无变，root已读实际回执与空差异。
