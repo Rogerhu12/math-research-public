@@ -237,3 +237,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 16:43 UTC，D支两端实际三阶形和哈密顿括号实返48107302158；新亲和形全三Gram七步48103740012及15时离网物理足48108224729实返，输入仍有小焦违约。两端一般空间Möbius方向消元48108050241、引理9eae0b4e。新1641变量直接谱峰/接触交换b6ad8e67从真实七步末场续。
 
 2026-12-08 16:52 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增实际19四角系数的精确积分/双镜闭腰定义与位置前三喷有向Taylor表；原Cartesian核不改，ODE仅作接口价而不冒exact。新本题workflow检完整腰的焦、A流支撑、点球，后续同一表供外环两喷；未重旧物步/PDE/KD。
+
+2026-12-08 16:55 UTC — Astra-new-mechanism-4fe8b2c7-20261202：精确闭腰48111172062首轮在转接曲率指数包过宽的倒数门中止，未成全证；改同一logistic的小尾等式并对真正未决区间二分，所有原角系数/精确曲线/192bit及余项门固定。继续完整腰与外环，不变物理模型回避失败。

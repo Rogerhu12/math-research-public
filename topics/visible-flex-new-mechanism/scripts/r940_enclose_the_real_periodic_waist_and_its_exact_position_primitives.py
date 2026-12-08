@@ -87,7 +87,14 @@ class ExactWaist:
                 coeff[j]=symmetric((1-self.k0)*M*(2/(self.delta*self.width))**j)
             return arb_series(coeff,prec=n+1)
         u=(z-self.strong)/self.width
-        f=1/(1+(1/u-1/(1-u)).exp())
+        # Evaluate the small logistic tail on either side. Its denominator
+        # stays near one, even when an interval exp(+large) loses a positive
+        # lower endpoint in midpoint-radius representation.
+        reverse=float(u[0].mid())>.5
+        v=1-u if reverse else u
+        small=(-1/v+1/(1-v)).exp()
+        f=small/(1+small)
+        if reverse:f=1-f
         return 1-(1-self.k0)*f
 
     def theta_at(self,x,kind,mid,carried):
@@ -133,8 +140,12 @@ class ExactWaist:
             todo=[(lo+(hi-lo)*k/count,lo+(hi-lo)*(k+1)/count,0) for k in range(count-1,-1,-1)]
             while todo:
                 a,b,depth=todo.pop();visited+=1
-                leaf=self.step(a,b,kind,mid,theta,X,Z)
-                err=max(float(q.abs_upper()) for row in leaf["remainder"] for q in row)
+                try:
+                    leaf=self.step(a,b,kind,mid,theta,X,Z)
+                    err=max(float(q.abs_upper()) for row in leaf["remainder"] for q in row)
+                except (ValueError,ZeroDivisionError,OverflowError):
+                    if depth>=24:raise
+                    m=(a+b)/2;todo.append((m,b,depth+1));todo.append((a,m,depth+1));continue
                 if err>jet_remainder_limit:
                     if depth>=24:raise ArithmeticError(("Exact primitive Taylor remainder unresolved",kind,bounds(a),bounds(b),err))
                     m=(a+b)/2;todo.append((m,b,depth+1));todo.append((a,m,depth+1));continue

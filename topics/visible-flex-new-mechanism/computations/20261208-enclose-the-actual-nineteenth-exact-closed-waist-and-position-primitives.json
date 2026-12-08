@@ -33,5 +33,12 @@
     }
   ],
   "scope": "Keep the actual nineteenth Cartesian spline and four original binary angular controls. Define the closed boundary by exact angle primitives and two reflections; bound the complete position primitive and first three derivatives by directed Taylor remainders, then certify the whole product waist with the same r,D,A. Do not assume the old ODE interpolant is an exact closed curve. Compare to its actual evaluator only as a consistency audit. The remaining cap annulus and complete sphere are not yet certified.",
-  "completion_claimed": false
+  "completion_claimed": false,
+  "directed_arithmetic_repair": {
+    "previous_native_run": 48111172062,
+    "previous_job": 147636282576,
+    "previous_trigger": "4d4a1af304be99977a12a81c97a7d5561b575b85",
+    "observed": "During the first primitive pass, a broad positive exponential ball made its reciprocal denominator include zero at the beginning of the transition. No completed waist or annulus certificate was produced.",
+    "change": "Use the algebraically identical small logistic tail on each side and adaptively split a genuinely unresolved arithmetic interval. All exact curve definitions, original controls, derivative precision and target gates remain fixed."
+  }
 }
