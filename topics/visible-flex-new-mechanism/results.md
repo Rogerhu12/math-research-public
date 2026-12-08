@@ -64,3 +64,5 @@
 - [两个球心半步保留第13真实C²径规场](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：48004592315，log.16667455→.15735169、Gram.17040716，D9.42603655/r.94360366，17678站/792足；整步原门拒、半步全部真实门过，共同g仍未完成。
 
 - [六个紧邻真实闭腰步及唯一第26完整球](notes/2026-12-08-six-successive-true-waist-steps-retain-the-complete-twenty-sixth-sphere.md)：两J降到.377055/.385875，旧Q全log反增1.79963；原完整有限几何/硬门全过，连续共同g仍欠。48007873646；只续step-05。
+
+- [完整位形、材料与共同张量](notes/2026-12-08-one-conic-step-for-the-physical-image-the-registered-material-and-the-free-common-tensor-of-the-thick-torus.md)。48014483545在八个保存态中选第2步，81时Gram峰.293262，局部三维对数峰.260156；新联步全拒。[接触处保真形算子的物理场](notes/2026-12-08-disjoint-smooth-ambient-fields-change-the-contact-gram-and-preserve-the-entire-world-shape-operator-of-the-torus-at-its-anchors.md)续测整壳。
