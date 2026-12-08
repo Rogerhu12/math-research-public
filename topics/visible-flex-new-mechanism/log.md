@@ -339,3 +339,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 [真实全赤道的192条极射线及变分](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。48136641262贯穿两接缝、真实平柱的192射线已抵赤道，横向log峰1.35907、斜率.20652、长6.97682..7.19522（目标7.13850），有限帽口.50836遗漏这项。仅接同一真F的全部法向Jacobi载荷实步48138050833。
 
 - 48135888390累计1196706新物过叶/803747余、零严格点。纯P子格后差分造成深34区间舍入放大，改从原格先取六喷控制再以共同de Casteljau权限制；旧正证仍保守有效，新请求仅续803747余盒，输入/半径/深上限均不改。
+
+- 48138168988负尾g：全710859点Gram.286041，C至3.100116前有限r|m|≤.711849；目标仍未实现。新请求用全部实际XYZ系数同时付完整双Gram含二次余项、两焦/球/正流，真实990180几何点重价接受；固定g/Q/Γ/钟/D，不把已证旧物管转给变化的新物。

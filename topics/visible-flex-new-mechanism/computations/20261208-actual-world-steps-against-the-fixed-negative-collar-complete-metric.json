@@ -1,0 +1,89 @@
+{
+  "source_script": "scripts/r940_move_the_true_repaired_world_against_the_negative_collar_complete_metric.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea"
+  },
+  "world_member": "latest-actual-nineteenth-field-after-local-annulus-geometry-restoration.npz",
+  "world_sha256": "ec824beae42ed06c12339b36a5fc94d52e1c285b2639f2afb1c82c39922add95",
+  "complete_member": "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "complete_sha256": "2b367c78c4bca455b7f01eadbb1cab2eec81a25de21ba491c3019400539e54f5",
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "target_member": "actual-area-coordinate-complete-metric-candidate.npz",
+  "target_sha256": "5505357263f411c31eb4e5882b8b00c054ab3402e85b205e5a6d98ec9c26a777",
+  "actual_annulus_state_member": "actual-local-annulus-restoration-state.npz",
+  "expected_parent_Gram_error": 0.2860410448995878,
+  "normal_radius": 0.9529041832074551,
+  "positive_ray_numerators": [
+    30545,
+    148552,
+    2966631
+  ],
+  "tangent_trust": 0.03,
+  "world_trust": 0.025,
+  "coefficient_trust": 0.04,
+  "focal_gamma": 2,
+  "focal_epigraph_scale": 0.02,
+  "metric_epigraph_scale": 0.02,
+  "desired_focal_margin": 0.00002,
+  "support_floor": 0.01,
+  "cone_tolerance": 1e-8,
+  "maximum_raw_cone_violation": 0.000003,
+  "initial_stride": 250,
+  "new_geometry_hot_points": 1024,
+  "new_metric_hot_points": 1536,
+  "maximum_steps": 8,
+  "maximum_failed_exchanges": 3,
+  "line_search_steps": 8,
+  "seconds_budget": 2100,
+  "maximum_finite_geometry_violation": 1e-10,
+  "minimum_Gram_decrease": 0.000001,
+  "restore": [
+    {
+      "run": 48130537446,
+      "trigger": "58b659dd9c59437968a86836c338b8b96ba28a3a",
+      "artifact_id": 16199281780,
+      "artifact_bytes": 138029734,
+      "artifact_sha256": "ea3b386108fbcc9a36b22fc0aaae62f275e3733037891470e8361208f1011311",
+      "members": [
+        "latest-actual-nineteenth-field-after-local-annulus-geometry-restoration.npz",
+        "actual-local-annulus-restoration-state.npz"
+      ]
+    },
+    {
+      "run": 48055523408,
+      "trigger": "99fd2069aafdcf69a931cab3b5fdd13d8fa03279",
+      "artifact_id": 16184655746,
+      "artifact_bytes": 476330559,
+      "artifact_sha256": "9030326c4a674e3cb4432c038bd4a76c0a3ead2e0f87f37ebbc17a2251cee5f1",
+      "members": [
+        "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz"
+      ]
+    },
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48138168988,
+      "trigger": "b3ce3d64e57bc450c71094c829934bfeb2e181a9",
+      "artifact_id": 16202169924,
+      "artifact_bytes": 949299,
+      "artifact_sha256": "19ad952509f4585d1abcc52301c90e4c001b12be7a63d8bee450cee7df19c368",
+      "members": [
+        "actual-area-coordinate-complete-metric-candidate.npz"
+      ]
+    }
+  ],
+  "scope": "Actually change all permitted world XYZ spline coefficients of the nineteen-plus-two parent while retaining the genuine Q64, exact waist, hard collar, clock, D and one frozen full metric with a tested negative Cauchy collar. The target remains fixed; solve both complete Gram matrix cones and pay the exact positive quadratic remainder. Use finite-step focal reserves, positive-flow support and the point-ball cone. Accept only nonzero directions that decrease the true complete 710859-point relative Gram maximum and pass every point of the combined old full bank plus all 279321 repaired-annulus points. Do not inherit old continuous certificates for any changed world coefficient."
+}
