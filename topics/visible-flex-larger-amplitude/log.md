@@ -269,3 +269,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 - 2026-12-08 R1453: proved the isolated-K-level/nonconstant-|H| image criterion, any genus; R1421 hard-pole extensions need no complementary symmetry. Complete proof and updated four gaps/HANDOFF pushed; no whole-g completion claimed.
 
 - 2026-12-08 UTC / Astra-larger-6b811939-20261207: added .github/workflows/larger-6b811939-ret63-identities.yml for exact administrative-row restoration and full source-consumer audit; scientific fields stay literal.
+
+- 2026-12-08 UTC / Astra-larger-6b811939-20261207: Ret63's43 administrative rows exactly restore85038B; all scientific fields stay literal. Native48180723788/147882636284 completed4 guards and full10917-source audit;9037B saving, intermediate171B excess corrected and recorded.
+- Same session: R1454 proves the specified northern positive-collar exact-g obstruction; full80bit/64-cell budget completed. R1453 is on main9852820a; actual pull22:57:59/0de511f269706b8cfbc36c50f25f4cf994f54fb5, all three rules unchanged. Whole-surface research continues.
