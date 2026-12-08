@@ -385,3 +385,6 @@
 - [鞍体双足法代价与局部互容](<results/R940-two-foot-normal-cost-and-compatibility-confine-the-true-saddle-closing-to-a-small-part-of-the-last-spatial-region.md>) 8d75dfd1。
 - [9,010条真实圆角翼段与全域剩余体积](<results/R940-real-toroidal-contact-wings-supply-new-interior-segments-for-the-full-diameter-preserving-saddle-closing.md>) 311e7e77。
 - [整条鞍角与圆角双接触曲线及真实外层方向](<results/R940-a-whole-contact-curve-meets-the-true-moving-saddle-corner-and-the-rounded-receiver-with-every-radial-segment-admissible.md>) beabd751。
+
+- [连续半径 .89、完整原腰和双 Cartesian 帽的真实混合曲率球](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md)。
+- [一个 Green 函数的整半球充分必要条件与完整物理二变分](results/R940-a-single-hemisphere-Green-function-prices-the-entire-circle-action-and-yields-a-physical-negative-stress-direction.md)。
