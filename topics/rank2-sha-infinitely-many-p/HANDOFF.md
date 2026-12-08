@@ -15,3 +15,5 @@
 完整首同源球的两端点原和现由两个真实primitive toric periods给出；以同一H′整提升和秩零母精确校准全部period/阶乘/old标。在固定正密度p≡−1模m0上，两和估值之二分别等于原ℒ225在ν_p^-、ν_1^-处的估值，前项无条件入p²，原首物理位只剩后项除p。后项在无穷p估值一、或原有限估值首导非零仍未证。 [完整证明](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)。
 
 实际同步：2026-12-08 18:29:21 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **567813610b5984e1aceef397051b6452034b981c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 18:29:32 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1aaed748c4c2c66ed2a69580d9b73b4894d508b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
