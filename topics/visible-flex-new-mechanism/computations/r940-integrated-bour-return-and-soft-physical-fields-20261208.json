@@ -1,5 +1,5 @@
 {
-  "entry": "metric_sites.py",
+  "entry": "fine_joint.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,20 +137,24 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "metric_sites.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
-      "8fa535c40be412b18cbedd9c258afeaa287caf01"
+    "log_gn.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_all_three_spatial_log_metric_components_of_the_moving_thick_torus_and_solve_the_joint_reduced_gauss_newton_system.py",
+      "11c1d9149e3133300c79560d23a65e0c7b484755"
+    ],
+    "fine_joint.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_every_world_material_and_common_torus_control_and_exchange_actual_trial_contact_and_period_rows.py",
+      "7df6de102ef34553308ba79e5d830f6c8d7571f0"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "A single frozen smooth periodic target on the entire composite torus through every material phase",
+  "subject": "Physical, material and tensor controls at 16 by 20 by 13 with trial-contact exchange",
   "additional_previous": [
     [
-      16165639229,
-      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
+      16164644616,
+      "ca9965edfea2c66f66680b903798a3580d5e39a6cf9e81aef2297c041fc29aec"
     ]
   ],
   "restore_members": [
