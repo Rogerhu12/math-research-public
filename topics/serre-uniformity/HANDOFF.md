@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生09:47仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明与results/open/log/GAPS/H同推并immutable全文核对。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生10:13再次实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明与results/open/log/GAPS/H同推并immutable全文核对。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
 
 ## 最新已正式完成
 
@@ -33,7 +33,7 @@
 本轮源稿均按五表正式登记；后续源窗另记。
 
 - root仅写五表/正式results；global、height、kummer仅notes且串行main窗口。根当前正式窗，各代理HOLD。任何未全文核稿不称完整证明。
-- global继续指定W的半分点多项式比与3处真值；kummer继续五域孤立p全support三Selmer与Cassels实际局部比；height继续真实三色邻和非挠与两个CM cubic twists的原场下降。它们不是已证明的绝对完成。
+- global继续原全分点塔及CM abelian塔的真实marked division饱和；kummer区分实际E与CM参考A的两套原标记；height继续全3幂颜色层及五域原3标签消费者。它们不是已证明的绝对完成。
 - latest Serre Lean仓cf335989的Statement为sorry、Comparison依赖h:Statement，已全文核，不作证明；2509.18275v1 Lem6缺口仍在。老原p谱扫描/普通类群一般构造/重复V2及BT1桥不重计。
 
 ## 原量词仍须解决
@@ -46,6 +46,18 @@
 **R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。
 
 核验：root直接核primary 2305.17780 Theorem1.5正文；18199新稿全部差异已读；旧18580完整独审及torsion/DFT核验保留。
+
+
+本次推前实际同步：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：raycolor
+
+**R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors**（已证明）：[完整证明](results/R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors.md)。五个真实2p-CM比较、3∥p+1：在固定D=Q√3d明确真实色参数v=(g/ḡ)ε^{−ℓ(g/ḡ)/ℓ(ε)}（p在D分裂，ℓ=(u²−1)/√3d mod√3d）。以k类数1自足证明3∤h(D)、ℓε≠0及此v恰唯一p-ray三字符；真实两个点在B_{(Bv)²},B_{(B/v)²}无限阶，故2Bv与2B/v均为D中两非零立方之和。包括11mod12；相反参数共轭，不计独立条件；B cube支仍须区分CM参考本来可给的点，不称已排p。
+
+核验：冻结10595源由root/global全文独审；ℓ虚单位注入、三次ray唯一性、实际参数Kummer注入、六次缩放及p41范数/ℓ均独立核验。
+
+10:12运行时重置后按main提交史核raycolor前次exec未执行；五表/09:56 actual pull原日志/三README已恢复，已推b4077fb与22536ab不可变全文已核。原生10:13实测仍不可用，继续小文本fallback。
 
 
 本次推前实际同步：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

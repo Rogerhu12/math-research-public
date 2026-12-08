@@ -124,3 +124,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。
 核验：root直接核primary 2305.17780 Theorem1.5正文；18199新稿全部差异已读；旧18580完整独审及torsion/DFT核验保留。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors.md完整证明及五表同步。
+五个真实2p-CM比较、3∥p+1：在固定D=Q√3d明确真实色参数v=(g/ḡ)ε^{−ℓ(g/ḡ)/ℓ(ε)}（p在D分裂，ℓ=(u²−1)/√3d mod√3d）。以k类数1自足证明3∤h(D)、ℓε≠0及此v恰唯一p-ray三字符；真实两个点在B_{(Bv)²},B_{(B/v)²}无限阶，故2Bv与2B/v均为D中两非零立方之和。包括11mod12；相反参数共轭，不计独立条件；B cube支仍须区分CM参考本来可给的点，不称已排p。
+核验：冻结10595源由root/global全文独审；ℓ虚单位注入、三次ray唯一性、实际参数Kummer注入、六次缩放及p41范数/ℓ均独立核验。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

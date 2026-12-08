@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors**（已证明）：[完整证明](results/R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors.md)。五个真实2p-CM比较、3∥p+1：在固定D=Q√3d明确真实色参数v=(g/ḡ)ε^{−ℓ(g/ḡ)/ℓ(ε)}（p在D分裂，ℓ=(u²−1)/√3d mod√3d）。以k类数1自足证明3∤h(D)、ℓε≠0及此v恰唯一p-ray三字符；真实两个点在B_{(Bv)²},B_{(B/v)²}无限阶，故2Bv与2B/v均为D中两非零立方之和。包括11mod12；相反参数共轭，不计独立条件；B cube支仍须区分CM参考本来可给的点，不称已排p。
+
 **R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。
 
 **R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。在已付同一half多项式定理增补§5：任q≡1mod4、v_q(J−1728)>0，若q<P²（P为真实p^h层）则指定γ_p局部为cube；未分裂例外的各P乘积整除同一Gaussian Frobenius系数|b|≤√q。另v₃(J−1728)≥10且短式v₃A奇或原K₃分裂时，精度(w−6)/2>3/2及真实i半集对称删除3导子。逐项付奇接触范数核、偶接触原2标签Q_q有理导致的2幂小域下降；不重计原j0半多项式基线。
