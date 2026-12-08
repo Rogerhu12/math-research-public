@@ -35,13 +35,11 @@
 
 以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物的脊顶能在原硬座上抬高2，完整连续D<8.873、reach≥.89、真负曲率开环和满秩极均保持。两独立全Green价从43.8321/43.7110降至11.8860/11.2288。当前固定负条阻止精确作用，须开放肩的实际三维物形及非平面纬圈，令全域缺陷收敛。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
 
-## C exact：完整三维展开环面的真实共同度量
+## C exact：三维非平面环面上的完整共同度量
 
-[全时严格厚的轴展开](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) **c8e6779f/e0bc1f53**。初D₀=66/7、全时reach=1、面积和体积恒，末δmat≥24/7、δE≥12/7，双标全时内距有余；原注册Gram误>.47且圆末负K积分不符。[重新分布整根曲率](notes/2026-12-08-two-complete-torus-spine-families-have-the-same-material-curvature-profile-and-leave-a-measurable-torsion-shear.md)保存逐材κ和全部K值，Frenet剪切仍大。
+[完整闭管解析基准](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md)全时reach=1、D₀=66/7，两宏达标，固定注册误>.47、负K积分异。[原20态更新](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md)的全对相对谱对数峰1.967067→1.926873、真实样本κ1.046012、最大初径9.48817、材幅3.03098。[实际正振幅支的中间尖点与新的无尖点闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md)：原相邻已存二振幅强迫材钟失去C²；新b=−99h/200对全时间正则，平行法标整圈闭合。0≤h≤.70的57时中，固定注册最优SPD误.51570658、材幅2.986475、两标初/末弦4/9.97295、远轴筛1.98297。正在以真三分量环境场和两材料自由度共同降全双时谱，几何按完整组合后的六迹重验；需同一固定g全时达标、全管及独立加密。
 
-[完整平行法标](notes/2026-12-08-the-parallel-normal-material-frame-on-a-curvature-matched-spine-gives-a-complete-twenty-state-unwinding-torus-input.md)消Gsu并保20态，真短端材幅3.02035、像幅1.66994，固定注册的最优共同SPD误.75459。全弧许用半径.95、D₀上限9.50；远足仅采样。[首轮放开初形与全部XYZ](notes/2026-12-08-the-first-five-free-initial-whole-torus-steps-expose-fine-time-and-focal-violations-of-the-coarse-correction.md)有5个粗步，细真场焦1.74345、反球缺.002796、mean-g峰4.05934。当前真全时对谱及环境场、两材坐标核 **ddeb0b72/c18a6b6d**，所有物理门用真实组合后的场重验。尚需同时解决全时固定g与严格全管、固定输入细化。
-
-[旧折的八球路径反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)、[此前小波真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)、[旧厚母同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)。
+[旧八球路径反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[旧同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)保留原作用范围。
 
 ## D cap　保两块真硬盘的全自由软环
 
