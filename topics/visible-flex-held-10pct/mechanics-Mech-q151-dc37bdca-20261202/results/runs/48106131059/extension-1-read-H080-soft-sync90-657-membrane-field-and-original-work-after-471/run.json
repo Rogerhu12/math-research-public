@@ -1,0 +1,43 @@
+{
+  "attempt": "1",
+  "case": "read-H080-soft-sync90-657-membrane-field-and-original-work-after-471",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.json",
+      "--plan-sha256",
+      "dfe59fd3fc7232c430892c71f61062a905c3b407133db57550c02a37b7dacc4e",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-soft-sync90-657-membrane-field-and-original-work-after-471",
+    "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py"
+  },
+  "outputs": {
+    "H080_membrane_material_records_001.json": {"bytes": 39545, "sha256": "dd1adf95da9b4849a4cea8106bd338a8afcc418e0d3161b7ce6890db976ff6ca"},
+    "H080_membrane_material_records_002.json": {"bytes": 44991, "sha256": "fcacc6d8244a79212e408af0bd0ae8d45925670760a6c23d1adfd77490de155a"},
+    "H080_membrane_material_records_003.json": {"bytes": 16883, "sha256": "b598ffc208e996d3578ef643e8c55e0af630c4efc5b274fa0448c542c44b0fc7"},
+    "H080_membrane_search_records_001.json": {"bytes": 42781, "sha256": "420df21d4e7bb0109d0f7aa7ae7b06c2c98cf5c128dfec0aa0be6b1b03bb5bd0"},
+    "H080_membrane_search_records_002.json": {"bytes": 15219, "sha256": "eedb96569b9928e74c3b14fd7c460dda89f3b8c311c9e0dfcfb219233dd9730b"},
+    "W1_native_material_capture/capture.json": {"bytes": 1774, "sha256": "e301a076e4c6330051194b6358aa680f4e37ecd4e70565da4ace2b99fbf4aeaa"},
+    "actual_H080_soft_sync90_657_middle_membrane_field_and_common_grid.json": {"bytes": 28579, "sha256": "8156b54fa7bcb5cab0e213b7e188e2a87f731c68cddd70fa2dd01b2b4bee4770"},
+    "registered_blob_prefetch.json": {"bytes": 25300, "sha256": "0054c467d2144f5dcf667ed554d198370e6e76db5f053ab3f76995256cbf73fd"},
+    "registered_blob_prefetch_summary.json": {"bytes": 798, "sha256": "6fc0bd0ad5ef84f665182e71e1ade4a2c1034b7612fafa0f6e41f13cc08eba47"},
+    "restore_H080_soft_sync90_657_middle_membrane_work.json": {"bytes": 1348, "sha256": "5313f3b193d71a1defed4d41a9a4c9123d1bf849976a3f39a8d36ea1c4d23656"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "eb0c77c69a9835b89e2c4eb200dd83be6f088f811111c87c4ec5e88a1fd1c840",
+  "run_id": "48106131059",
+  "script_sha256": "e3229e5ead5c8fbe7ee3364bdf0ec98ecf294f687726f680265a2e21d53cb875",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "ce57801a685fd0c7053e68f91434da535706b442"
+}
