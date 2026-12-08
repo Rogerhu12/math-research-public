@@ -7,13 +7,15 @@
 
 ## 同一原导数与已证邻点输入
 
-R1432对同一 $E_{225}$ 建立 Hamilton $B_{2,\infty}$ 模型，以 $E_{400}$ 为秩零参考。新旧完整有界 signed 级数在 $\Lambda[1/p]$ 中相差单位，原首导非零等价；四轴矩仍只有原对角 $A$ 与非对角 $B$ 两通道。3处原线只支撑中央边，非对角四轴使用导子 $\delta^6$、阶被9整除的角色，不能用有理sextic秩一邻线代替。[R1432及完整三进补篇](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
+R1432对同一 $E_{225}$ 建立以 $E_{400}$ 为秩零参考的 Hamilton 模型；新旧完整 signed 级数在 $\Lambda[1/p]$ 中差单位。四轴仍仅有原对角 $A$ 与非对角 $B$；后者三进导子 $\delta^6$、阶被 $9$ 整除，不能用有理 sextic 秩一线替代。[R1432及三进补篇](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
 
-R1433已证真奇邻的整个未额外投影log矩非零：全球 $\omega,\delta$ 筛后恰剩 $\Omega_*=\eta_{60}$，两因子 $E_5,E_{18000}$ 有严格解析秩一证书。其六期原始Mellin表为 $(B_0,B_*,B_0/4+B_\#,0,B_0/4+B_\#,B_*)$。$\Omega^\#=\Omega(\chi_5\circ N)$ 的两因子 $E_{28125},E_{50000}$ 均秩零，固定 $C=f_2(o)\ne0$，偶signed增广为 $(p+1)C$ 单位。所有中央环、两端尾项与Busemann权均保留；原偶矩仍是同一真实分布上另一个完整核的积分。[R1433及六期、共同ray、偶参考全文](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)
+R1433的真奇邻完整 log 矩非零；$\omega,\delta$ 筛后恰剩 $\eta_{60}$，因子 $E_5,E_{18000}$ 严格秩一。六期原始 Mellin 表为 $(B_0,B_*,B_0/4+B_\#,0,B_0/4+B_\#,B_*)$；旁角色的 $E_{28125},E_{50000}$ 严格秩零，$C=f_2(o)\ne0$，偶 signed 增广 $(p+1)C$ 为单位。中央环、两端和 Busemann 权均保留；原偶矩使用另一个完整核。[R1433全文](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)
 
-在共同 $\mathbf Q(\zeta_8)$ ray上，两个模型的非零奇矩同时出现在正密度 $p\equiv17\pmod{24}$；相对轴倍率的log非零，但六角平均从六次项才起，两全局测度仍不同。另一完整计数把许可邻点扩到每个充分大的惯素：$\gg p$ 个真首边给 $\gg p^2$ 个原深二顶点取同一单位 $C$。然而实际分布 $\mu_5-\mu_3$ 与奇邻在整个principal支上相同，并零化全族传回核；已知首边质量能区分它们，仍须把此额外信息用于原积分。[完整邻点计数与闭包检验](notes/2026-12-08-a-positive-proportion-of-the-second-hamilton-sphere-and-the-closure-of-the-neighbour-tests.md)
+共同 $\mathbf Q(\zeta_8)$ ray 给正密度 $p\equiv17\bmod24$ 上的两个非零奇矩；相对轴 log 非零而六角平均从六次起。全惯素 Brandt 计数给 $\gg p$ 个真首边及 $\gg p^2$ 个深二顶点同取单位 $C$，但实际 $\mu_5-\mu_3$ 保留整个奇 principal 支且零化全族传回核。非交换双轴有共同秩零因子 $E_{28125}$，用 $F_G=X^{p/(p+1)}\iota B_{G,2}$ 才有完整比较 $F_H=WF_G+(U+W)B_G/4$，含 $W'$ 及质量项。两种真选择至少一种 $U(0)+W(0)\ne0$，尚未求出原首导非零。两项完整补证均已收录R1433。
 
-首同源球另给两个真实primitive periods $S_+,S_-$。在固定正密度 $p\equiv-1\pmod{m_0}$，$2v_p(S_+)=v_p\mathscr L_{225}(\nu_p^-)$、$2v_p(S_-)=v_p\mathscr L_{225}(\nu_1^-)$，故 $S_+\in p^2$，原首物理位只剩 $S_-/p$。尚须证无穷多个研究素数上 $v_p(S_-)=1$，或直接证明原完整首导有任意有限估值。[完整首球与共同秩零归一](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
+R1434证明：每个固定阈值 $d$，惯素中相对密度一的集合上，$f_3,f_1,f_1-f_5+f_3$ 的真实首球表各有多于 $d$ 个物理单位 Fourier 项，且有阶不除任给固定数的角色；$f_3$ 给完整 old 标记的 primitive 周期。第三向量的整个 principal 级数却恒零。须实质使用原好素 spherical 条件及全部 wild 标签，单位支撑无界不够。[R1434完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)
+
+首同源球另给 $S_+,S_-$：固定正密度 $p\equiv-1\bmod m_0$ 上，$2v_p(S_+)=v_p\mathscr L_{225}(\nu_p^-)$、$2v_p(S_-)=v_p\mathscr L_{225}(\nu_1^-)$，故 $S_+\in p^2$，首物理位只剩 $S_-/p$。仍须无穷多个 $p$ 的 $v_p(S_-)=1$，或直接证原完整首导有任意有限估值。[首球与共同归一](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
 
 ## 最新的固定原始对与单对数检验
 
