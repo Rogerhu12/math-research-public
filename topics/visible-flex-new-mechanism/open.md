@@ -31,9 +31,9 @@
 
 ## B global：能产生完整运动的静态条件
 
-静态圆作用须沿原完整平柱延拓周期弧长钟。凸腰、双弱座及同一连续裸管保证已证尺寸的面片真拼接，管至少为 $\min(r_{裸},.965)$。两种幅度可在靠近4的同一时间实现。径规联解已到30步，Gram峰 $.2738099163$，另一个26+1全局压力父两网降约3.2%。 [全时面片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [两面积规的真同材增量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
+静态圆作用须沿原完整平柱延拓周期弧长钟。凸腰、双弱座及同一连续裸管保证已证尺寸的面片真拼接，管至少为 $\min(r_{裸},.965)$。两种幅度可在靠近4的同一时间实现。径规联解已到30步，Gram峰 $.2738099163$，全局压力分支自26父另走5步，较细与满网末值.56649529/.57835184，粗图出现翻面，仍须连续误差证。 [全时面片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [两面积规的真同材增量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
 
-以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物已有D<8.856、reach≥.89、真负曲率开环和两个满秩极，原硬座全保。现需改变它的实际盘形，令全域径规缺陷收敛，并在每一级保持连续法管。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
+以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物的脊顶能在原硬座上抬高2，完整连续D<8.873、reach≥.89、真负曲率开环和满秩极均保持。两独立全Green价从43.8321/43.7110降至11.8860/11.2288。当前固定负条阻止精确作用，须开放肩的实际三维物形及非平面纬圈，令全域缺陷收敛。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
 
 ## C exact：完整三维展开环面的真实共同度量
 
