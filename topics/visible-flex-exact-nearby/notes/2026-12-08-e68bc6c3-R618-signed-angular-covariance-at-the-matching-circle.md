@@ -38,3 +38,16 @@ On each translate \(c^*Cc\) is a nonnegative trigonometric polynomial of degree 
 Keep the cut height and all port coordinates when sweeping the original signed segment graphs inward from either pole. Add both incident endpoint charges before eliminating a shared height. For a fixed segment attach its two exterior graphs and eliminate its two endpoints. This leaves its full six-coordinate lower terminal or four-coordinate upper terminal, including the polar centering and Möbius amplitude gauges. Intersecting the two physical partitions gives 100 intervals from 52 lower and 50 upper segments. Together they cover the 4119 elements.
 
 Every overlap gives the full negative count \(8773827\), one negative physical pivot, and a positive exceptional two-dimensional Schur block of determinant greater than \(1.3935262\,10^{-13}\). The two original-coordinate field charges are below \(1.1690755\,10^{-11}\) and \(6.065548\,10^{-12}\). The common source reserve leaves a shift greater than \(9.4388849\,10^{-12}\) throughout. The archive preserves both exterior matrices, port charges and exact small terminals for each segment. [Evaluator](r508_physical_material_integral/material_terminal_selected_segment_exteriors.py) · [Job 147807823779, artifact 16213113811](https://github.com/Rogerhu12/math-research-public/actions/runs/48159484829).
+
+### The full element adjacent to the matching circle
+
+On element 2032, of width less than .000874435, the lower and upper exterior graphs were attached to the seven original radial shapes before eliminating either endpoint. For the derivative-orthogonal projection \(\Pi\), each \(\partial_\theta^k\Pi h\) has degree at most six in radial position. Interpolate the seven certified full-circle observations at normalized positions \((0,1,4,8,12,15,16)/16\). The evaluator bounds the absolute cardinal products on 256 rational subintervals. It then adds the continuous complementary observation separately, using \(R(d)<.027993005\), the actual element width, and both original scalar residual ports.
+
+| Physical strip | Height | First angular derivative | Second angular derivative |
+|---:|---:|---:|---:|
+| 0 | 2.172776e-11 | 5.256119e-9 | 3.895098e-6 |
+| .0009 | 2.209813e-11 | 6.614198e-9 | 5.237213e-6 |
+| .00225 | 2.695476e-11 | 1.703209e-8 | 1.541697e-5 |
+| .005 | 2.358351e-10 | 2.273488e-7 | .000223227 |
+
+All rows bound the original R618 response throughout this element. The two signed files retain the uncondensed seven-shape forms and the complete exterior traces for pressure observations. [Evaluator](r508_physical_material_integral/material_terminal_complete_element_observations.py) · [Run 48163461863, jobs 147821866407, 147821865827 and 147827152037, artifacts 16219962569, 16218842412 and 16219122937](https://github.com/Rogerhu12/math-research-public/actions/runs/48163461863).
