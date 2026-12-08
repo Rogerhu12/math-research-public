@@ -18,7 +18,7 @@ from matched_physical_null_charts import samples
 
 
 def selected_cells(raw):
-    if raw[:10] != b'MTERM001\\x08\\x04':
+    if raw[:10] != b'MTERM001'+bytes((8,4)):
         raise ValueError('wrong row bank')
     pos=10
     while pos<len(raw):
