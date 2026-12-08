@@ -100,6 +100,10 @@ def run(o):
     width=F(float(np.max(rd[:,1]-rd[:,0])))*(1+F("1e-12"))
     J2=1+(1+1062**2)*(width/11)**2
     if F(".09989084022195")-2*sigma*J2<=F(".0998"):raise ArithmeticError("shifted true complementary mass")
+    print(json.dumps(dict(field="R596",completeNegative=count,scalarCounts=[nL,nU],
+        physicalNegative=pneg,fieldCharges=[eL,eU],shiftedGap=str(sigma),inverseNorm=str(1/sigma),
+        signedDiagonalLower=float(a-e[0])*(1-1e-12),signedDeterminantLower=float(lo)*(1-1e-12),
+        stage="complete continuous material inverse")),flush=True)
     available=min(F("1.3e-9")-F("3e-10")-F(eL),F("1.003e-7")-F("9e-8")-F(eU))-F("3e-11")
     sr=available/2
     residual_sigma=shifted_room(eL,eU,sr)
