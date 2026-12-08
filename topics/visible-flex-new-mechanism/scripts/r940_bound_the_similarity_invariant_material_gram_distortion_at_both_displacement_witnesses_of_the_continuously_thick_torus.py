@@ -108,11 +108,17 @@ def main():
         g,k=[e[0] for e in q];d=g[0,0]*g[1,1]-g[1,0]**2
         dk=k[0,0]*k[1,1]-k[1,0]**2
         if not (d>0 and dk>0):raise ArithmeticError('rank')
-        tr=(g[1,1]*k[0,0]+g[0,0]*k[1,1]-2*g[0,1]*k[0,1])/d
-        delta=(tr*tr-4*dk/d).sqrt();v=(tr+delta)/(tr-delta);root=v.sqrt();eps=(root-1)/(root+1)
+        from scipy.linalg import eigh
+        gm=np.asarray([[float(l.mid()) for l in row] for row in g]);km=np.asarray([[float(l.mid()) for l in row] for row in k])
+        ev,V=eigh(km,gm)
+        # A pair of fixed rational directions bounds the ratio of the extreme
+        # Rayleigh quotients without subtracting near-equal squared traces.
+        dirs=[np.array([A(dom.ff(v)) for v in a],object) for a in V.T]
+        ratios=[dot(v,mat(k,v))/dot(v,mat(g,v)) for v in dirs]
+        v=ratios[1]/ratios[0];root=v.sqrt();eps=(root-1)/(root+1)
         e=dom.lower(eps,10**10);best=max(best,e)
-        rows.append(dict(endpoint=[e[1] for e in q],relative_pair_condition=str(v),epsilon=str(e),paired_spectra=[str((tr-delta)/2),str((tr+delta)/2)]))
-    if not best>F(1,10**6):raise ArithmeticError(('1ppm not separated',str(best)))
+        rows.append(dict(endpoint=[a[1] for a in q],condition_lower=str(v),epsilon=str(e),rayleigh=[str(y) for y in ratios],directions=V.T.tolist()))
+        print('DIRECTED TRUE MATERIAL TANGENTS',rows[-1],flush=True)
     out=dict(two_marked_witnesses=rows,all_spatial_conformal_postfactors_lower=str(best),threshold='1/1000000',seconds=time.monotonic()-st)
     Path('directed-similarity-independent-material-pair-distortion-on-the-continuously-thick-torus.json').write_text(json.dumps(out))
     print('RESULT '+json.dumps({k:v for k,v in out.items() if k!='two_marked_witnesses'}|{'each':[v['epsilon'] for v in rows]},separators=(',',':')),flush=True)

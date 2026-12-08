@@ -164,7 +164,7 @@ def main():
     ww=opt.x;line=[audit(f*ww) for f in (0.,1.,.5,.25,.125,.0625,.03125,.015625,.0078125)]
     ok=[v for v in line if v['D']<=old.saved.DMAX and min(v['focal'],v['remote'])>=old.saved.R and v['macro']>=.3*old.saved.DMAX+.01]
     best=min(ok or [line[0]],key=lambda v:v['log'])
-    out=dict(joint_elliptic_components=sig,source_run=48114503463,accepted_nonlinear_shape_steps=sum(q[0]>0 for q in steps),
+    out=dict(joint_elliptic_components=sig,source_run=48114503463,accepted_nonlinear_shape_steps=int(sum(q[0]>0 for q in steps)),
              max_training_Gauss=max(q['training'][5] for q in logs),max_held_projected_Gauss=max(q['held'][5] for q in logs),
              max_training_abs_k=max(q['training'][6] for q in logs),max_held_abs_k=max(q['held'][6] for q in logs),
              held_Codazzi_before=max(q['start'][1] for q in logs),held_Codazzi_after=max(q['held'][1] for q in logs),
