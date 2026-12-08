@@ -42,15 +42,15 @@ The independent qualification then builds the actual new mother at N90/Q52/arc12
 ## The entire conditional child actually ran and fails
 
 Only after that qualification, the unchanged entry runs all17 times j/16 with K6/J2/M2/N72/Q36/arc128; its seven chart iterations use all five anchor times0,1/4,1/2,3/4,1 and the final audit uses all17. The physical XYZ movie has maximum relative Gram error
-[
+$$
 0.13769388330113103
-]
+$$
 at t=3/8. Its sampled maximum CD0 is9.975229749866829 and minimum shoulder support.6220934622062695. The final seven-mark diagnostic is.2024797653208361D0; the final relative area change is−.0007424439596371846.
 
 The complete rechart still has maximum Gram error
-[
+$$
 0.11518386389871749
-]
+$$
 at t=7/16, mean RMS.043085185942268095, minimum reported chart determinant.8707202169519386, and pin residual9.748747987069172e−20. Thus both actual and recharted movies fail the1ppm target by orders of magnitude. Favorable static geometry or small total-area change cannot pay this pointwise metric defect.
 
 Both original finite-difference checks ran, at step.00013 and.000065. Their five maxima are respectively (1.73668e−11,2.94008e−9,2.62880e−7,2.45740e−7,4.13794e−5) and (2.87518e−11,3.29208e−9,1.92259e−6,3.87050e−7,7.32424e−5). They are numerical consistency diagnostics, not interval error estimates.
