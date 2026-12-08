@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H020-free295-480-current-epoch-and-paired-work",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d.json",
+      "--plan-sha256",
+      "8f7f642935090877da2e5b92c7a172fa020c71fead8eb3bce2e77f420248695f",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H020-free295-480-current-epoch-and-paired-work",
+    "script": "read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py"
+  },
+  "outputs": {
+    "H020_continued_epoch_cycle_and_ancestry_readback.json": {"bytes": 8761, "sha256": "18bf334b87844db3d87ad567b5c084f26ddd46620dd1589abba6e88934b3345c"},
+    "W1_native_material_capture/capture.json": {"bytes": 1794, "sha256": "e50cad7ace83d5f3fc91187e846ef7bd9071b05d2a61bc099674b4ccf602ab77"},
+    "registered_blob_prefetch.json": {"bytes": 25296, "sha256": "1c8fc045c08b3cb01851da0d61a19d66fdf94ac53345b7039ee12aac6301d368"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "c2f49e2acd1d42108c7b5df9254f9c911fd4ac77966120f8aa8c931b747fbdd3"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "79658fdbc824637b9d2d8a0ad856320b94886e98a631b4d5b021ae958de0c442",
+  "run_id": "48127305800",
+  "script_sha256": "8869199ad8fd14fdf896a83e9408dd007f76678dc223a14cd8cb610c674b1b5c",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "3af6af45a336b0948e3ba6bcb9fb5ba51f60f70c"
+}
