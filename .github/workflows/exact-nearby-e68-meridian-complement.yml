@@ -1,0 +1,71 @@
+name: Enclose the full omitted radial form on an adapted physical grid
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-meridian-complement.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-original-twenty-five-mode-degree.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R580-interior-physical-lock.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          github-token: ${{ github.token }}
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/banks
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          old=$!
+          trap 'kill "$old" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/banks"
+          inputs=()
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            inputs+=(--bank "$dir/rows.bin")
+          done
+          node "$RUNNER_TEMP/science/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs" physical.ndjson
+          mkdir "$RUNNER_TEMP/radial"
+          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_radial_complement.py" "${inputs[@]}" --local physical.ndjson --out "$RUNNER_TEMP/radial/penalties.bin" --summary "$RUNNER_TEMP/radial/summary.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridian-radial-complement-${{ github.run_id }}
+          path: ${{ runner.temp }}/radial
+          retention-days: 1
