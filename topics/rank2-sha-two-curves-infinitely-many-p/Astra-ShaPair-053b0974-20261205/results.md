@@ -377,3 +377,10 @@
 第130：原四标以真norm3/11 involutions逐项消去所有保持颜色的行，三个保留指示由同一实际3/11层读取；v商上的指定根亦无额外符号。完整反Lang弦积恰为显式degree n多项式PW=gcd(X(X^((q−1)/2)−1),(X−4d²)^((q−1)/4)+1)的三个固定取值，全部2挠与u=0短项已付。两边真实选择集合及筛权的比较仍缺。
 
 [完整证明](proofs/R57-one-hundred-thirtieth-supplement-the-four-colour-product-and-the-elliptic-chord-on-two-selected-sets.md)。
+
+
+## 第131补篇：原四标与反Lang完整乘积的共同椭圆坐标
+
+第131：原四标与完整反Lang格置于同一固定E′₁及X=V/(2U)坐标；原q+1条线满足显式Frobenius式，三真色读数为固定范数商。完整反格的偶多项式Lq保所有二挠点，A−²=−d^(n−−1)Lq(ξ)Lq(δ)/Lq(ϑ)且有两完整quartic-character切片式。两移动支撑严格不交，固定physical mark及P/Q联合cover准确相同；原色权与quartic权的乘积比较仍未证明。
+
+[完整证明](proofs/R57-one-hundred-thirty-first-supplement-a-common-elliptic-coordinate-for-the-original-four-marks-and-the-opposite-lang-product.md)。
