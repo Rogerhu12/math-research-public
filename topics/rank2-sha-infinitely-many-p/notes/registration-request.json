@@ -1,46 +1,38 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "fbcd023748387f6695ce2f511577135ed22aca6c",
+  "reviewed_commit": "cea494f6aab9fa03ee41960666d25fa231187095",
   "entries": [
     {
-      "number": 1357,
-      "source": "notes/2026-12-08-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md",
-      "source_blob": "95df5873e96d73474009773b41669adf17b746c4",
-      "result": "results/R1357-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md",
-      "title": "两次 Cartier 操作还原原新形式与完整超奇异标量",
-      "summary": "完整范数层与所有旧局部项给出两次 Cartier 的全部 Fourier 恒等式；通过原模参数化与显式单位 Cartier 系数，把原二阶矩写成固定模曲线上完整超奇异值和。外部系数、旧同源次数和分歧导数均保留；此完整和在无穷素数处非零仍未证明。"
+      "number": 1362,
+      "source": "notes/2026-12-08-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md",
+      "source_blob": "7002a0de2dfce7914abb20cf80653d4d5ba08547",
+      "result": "results/R1362-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md",
+      "title": "原 E−648 通常主部的单广义权一因子判据",
+      "summary": "以固定 D′=E−200 为真实源，秩零参考 E5625 的独立整数证书完成归一。原一阶矩非零即迫 E−648 整个通常主部有限；完整旧环面与交叉消项把该矩化为仅一槽广义权一的超奇异配对，仍须证明无穷素数处非零。"
     },
     {
-      "number": 1358,
-      "source": "notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md",
-      "source_blob": "75b161382e387c8c7e8ff50477132d57d40a29a2",
-      "result": "results/R1358-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md",
-      "title": "高斯有限权原单位的三个整数普通范数项",
-      "summary": "在原未分歧局部格中，真正连通核范数把模 p³ 判据精确压到 p−1、2p−2、3p−3 三个系数；给出完整不变微分换元和两项进位算子，并明确 étale 核的 Artin–Schreier 方程。没有把单项非零当成完整单位估值上界。"
+      "number": 1363,
+      "source": "notes/2026-12-08-an-exact-two-variable-eisenstein-kronecker-moment-of-the-original-gaussian-etale-local-unit.md",
+      "source_blob": "ba3eb96bb773979da87dc4d9d59dae4bb58efaaa",
+      "result": "results/R1363-an-exact-two-variable-eisenstein-kronecker-moment-of-the-original-gaussian-etale-local-unit.md",
+      "title": "原高斯未分歧单位的精确二元 Eisenstein–Kronecker 矩",
+      "summary": "完整第三类留数核在固定旧点收敛，原点主部逐项趋零且 Bernoulli 常数由度零除子抵消。原局部单位读数精确等于双单位上的 x⁻¹ω(y)⁻¹ 矩；保留真正有限 Teichmüller 特征和全部单位因子，尚未得到横向深度上界。"
     },
     {
-      "number": 1359,
-      "source": "notes/2026-12-08-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md",
-      "source_blob": "904077de9769c656d27a07055aaa16c8e60e9205",
-      "result": "results/R1359-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md",
-      "title": "两个权一超奇异 Hecke 扩张与完整混合对应分拆",
-      "summary": "原两条权一截面各有非分裂 Hecke 扩张，因而对每个足够大研究素数都不能提升到固定层的全局权一形式；但原四个完整配对中前三项为零，目标只在最后一项。同核与异核的全部有序同源对给出精确抵消，不能由单截面非零推出原标量非零。"
+      "number": 1364,
+      "source": "notes/2026-12-08-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md",
+      "source_blob": "7e8c7cadda2c452c2cbde7c027857793232407c7",
+      "result": "results/R1364-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md",
+      "title": "原首环面矩在唯一全局高权 CM 本征线上的整数投影",
+      "summary": "Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化，原伴随泛函的自配对为单位。精确导子上的权 p+3 整块恰为 Θ(φ_D′^(p+2)) 一线且无 p 同余分母；保留全部旧项的真实权一乘积投影读回同一 M₁，投影跨素数为单位仍待证明。"
     },
     {
-      "number": 1360,
-      "source": "notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md",
-      "source_blob": "cc32013770113b8d6b3b08d50f1f710ea6ee46da",
-      "result": "results/R1360-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md",
-      "title": "第三类核把高斯移动 étale 轨道化成固定旧点留数",
-      "summary": "特征零 sigma 核在每个非零 étale 核点只有指定简单留数；Teichmüller 权的完整截断给任意有限精度的读数公式。原模 p³ 三项因此只需固定旧分点与原点的完整留数，不再输入移动 p 分点坐标；完整和的无穷素数非消失仍待证明。"
-    },
-    {
-      "number": 1361,
-      "source": "notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md",
-      "source_blob": "0823a2605c9ed2e9960f15b87b6fbd0faf11a571",
-      "result": "results/R1361-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md",
-      "title": "高斯有限单位的分歧坐标与原单素函数零点值",
-      "summary": "真实分歧局部对数格、整数有界测度和有限 Gauss 因子证明原 Kummer 深度等于 CLS 单素级数 H_P(0) 的估值；下降中心是参数 p。通常 Selmer 余秩 s 迫此深度至少 s，并以模 p^(s+r) 比较原经典临界值；仍需无穷素数的严格上界。"
+      "number": 1365,
+      "source": "notes/2026-12-08-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md",
+      "source_blob": "9b995ce6c4ea983b7df4cbbe2e53c9b727ce360a",
+      "result": "results/R1365-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md",
+      "title": "高斯原有限单位在两处给四个代数线性独立的对数",
+      "summary": "在同一嵌入与共同射线域中保留外部字符系数，四个真实全局单位处于互异字符分量；Brumer 定理及全部代数局部归一给四读数线性独立。由此排除两处读数的非零代数倍数关系，不推二次行列式或 E 的估值上界。"
     }
   ]
 }
