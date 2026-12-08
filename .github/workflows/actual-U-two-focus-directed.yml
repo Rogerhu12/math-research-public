@@ -1,0 +1,43 @@
+name: Directed complete U sphere distance sum
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-whole-u-sphere-two-focus-directed-20261208.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/computations/r940-whole-u-sphere-two-focus-directed-20261208.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the retained certificates and verifier
+        run: |
+          set -euo pipefail
+          sha=$(jq -r .source_blob 'topics/visible-flex-new-mechanism/computations/r940-whole-u-sphere-two-focus-directed-20261208.json')
+          gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$sha" --jq .content | base64 -d > verify.py
+          test "$(git hash-object verify.py)" = "$sha"
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16135478045/zip" > frozen.zip
+          echo '4fb21204b8f932469d05bd40ccdb0981064a95c5e43e441e7e775046f4a91769  frozen.zip' | sha256sum -c -
+          unzip -q frozen.zip -d frozen
+      - name: Recheck all true material intervals
+        run: |
+          python -m pip install python-flint numpy
+          python -u verify.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: actual-U-directed-two-focus
+          path: result/
+          if-no-files-found: warn
