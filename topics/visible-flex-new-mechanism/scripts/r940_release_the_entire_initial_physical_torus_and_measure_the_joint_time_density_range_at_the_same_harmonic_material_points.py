@@ -39,7 +39,7 @@ def diameter(st,h,sample,derivative):
     grad=(np.einsum('ai,ahi->ah',chord,dx)/dist[:,None]+dist[:,None]*dl)/st.cap
     return np.max(dist)/st.cap,dist/st.cap,np.c_[grad,np.zeros((len(dist),2))]
 def collect(phases,C,T,z,der=False,rows=False):
-    hs=[];J=[];cc=[];geom=[];dd0=0
+    hs=[];J=[];cc=[];geom=[];dd0=0;dd1=0
     for i,p in enumerate(phases):
         v=local(C,T,p.t);s=fd.HarmonicSamples(p,v[:-2],p.shift+v[-2:],z);hs.append(s)
         if der:
@@ -51,10 +51,14 @@ def collect(phases,C,T,z,der=False,rows=False):
             if der:
                 dd0,c,A=diameter(p,v[:-2],s,True);J.append(expand(A,T,p.t));cc.extend(c-.99965)
             else:dd0=diameter(p,v[:-2],s,False)
+        if p.t==1:
+            if der:
+                dd1,c,A=diameter(p,v[:-2],s,True);a=int(np.argmax(c));J.append(expand(-A[a],T,p.t));cc.append(1.018-c[a])
+            else:dd1=diameter(p,v[:-2],s,False)
     loss,grad,center=fd.range_objective(hs,loads=der)
     mv,mg,recs=fd.two_motions(hs[0],hs[-1],phases[0].cap,der)
-    geom=np.array(geom);exc=max(0,geom[:,:2].max()-.9989,dd0-.99965,.305-min(mv))
-    stat=dict(**loss,diameter_fraction=float(dd0),focal=float(geom[:,0].max()),ball=float(geom[:,1].max()),
+    geom=np.array(geom);exc=max(0,geom[:,:2].max()-.9989,dd0-.99965,1.018-dd1,.305-min(mv))
+    stat=dict(**loss,diameter_fraction=float(dd0),terminal_chord_fraction=float(dd1),focal=float(geom[:,0].max()),ball=float(geom[:,1].max()),
               min_chart=float(geom[:,3].min()),period_residual=float(geom[:,2].max()),macro=mv.tolist(),excess=float(exc))
     if not der:return (stat,np.array([a.ell for a in hs]),geom,center) if rows else stat
     for j,v in enumerate(mg):J.append(expand(-v[0],T,0)+expand(-v[1],T,1));cc.append(.305-mv[j])
@@ -115,6 +119,7 @@ def main():
             if j==0 and t in (0,1):
                 keys.append(s)
                 if t==0:d0=[diameter(ph,v[:-2],s,False),float(np.max(abs(v[:-2])))]
+                if t==1:d0.append(diameter(ph,v[:-2],s,False))
     motion=fd.two_motions(keys[0],keys[-1],cap,False)[0].tolist()
     def metrics(l):
         s=np.array(l);w=s.max(0)-s.min(0);return [float(w.max()),float(np.tanh(.5*w.max())),float(np.mean(w*w)**.5)]
