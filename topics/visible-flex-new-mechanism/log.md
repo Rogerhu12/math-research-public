@@ -485,3 +485,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 ### 2026-12-08 23:36 UTC · Astra-new-mechanism-4fe8b2c7-20261202
 旧真实双pull48137397255仍有效；提前续同源320分钟，每20分钟实际partial pull两库并逐次README差异检查。仅新bootstrap实pull/推回执成功后才退旧run，源8ae463c0/2470ecfe未改。
 课题外`.github/workflows/actual-dual-partial-pull-continuation.yml`只换本会话并发组及待退旧run/trigger；新科学计算继续，不以connector读取代替git pull。
+
+### 2026-12-08 23:39 UTC · Astra-new-mechanism-4fe8b2c7-20261202
+原生48188239046/J147908885272，源69f715e1/cfg72706b4c，在224位Arb对同一共享喷C²芯4096原矩形全部直接通过，未决/未访问均0：完整相对Gram<3.158060e−7，双焦最小缩放特征值>.46720927/.0015338206，正流>.09011885，点球余量>1.4405805。
+新正式定理登记共享喷定义和完整证明；科学核4.287899057s，art16230161606/630372B/SHA dfe0d4fb。原PDE、旧方向、旧面积均未重复。此项不支付软帽、全闭reach或冻结机器精度，接着续两原生并以同对象对接外帽。

@@ -1,0 +1,130 @@
+{
+  "classification": "proved by complete directed interval coverage of the exact shared-jet C2 core",
+  "run": 48188239046,
+  "job": 147908885272,
+  "receipt": {
+    "run": "48188239046",
+    "trigger": "625ba8641d9c344c6a391b63b28a9cecbdc01caf",
+    "attempt": "1",
+    "source_blob": "69f715e131e382eb7897addc72614dcaca1aecad",
+    "config_sha256": "72706b4cc5f6907e2946c00bde40919483132ed01153a1f96c82bd3fdba13098",
+    "status": "completed",
+    "outer_wall_ns_including_import": 4787859341
+  },
+  "input_provenance": {
+    "inputs": [
+      {
+        "run": 48111746142,
+        "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+        "artifact": 16190903387,
+        "bytes": 535687,
+        "sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+        "only_actual_saved_members_restored": [
+          "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+        ],
+        "destination_subdir": ""
+      },
+      {
+        "run": 48158130571,
+        "trigger": "099c4a871f19a475f5d8debbaf4c0ddab5460e3a",
+        "artifact": 16213413331,
+        "bytes": 15486652,
+        "sha256": "6d754b8bc81f98a353d1b74d5f7eac19cbf6d275cb97a83e09c078debafb3d83",
+        "only_actual_saved_members_restored": [
+          "actual-nineteenth-waist-concentrated-area-law-131072.npz"
+        ],
+        "destination_subdir": ""
+      },
+      {
+        "run": 48174585887,
+        "trigger": "af9394191a78d4d54710dceeca39e3d3a1b2ed82",
+        "artifact": 16227580557,
+        "bytes": 5334366,
+        "sha256": "50d725cdb320ba327600a2a3f3e7524bb96400b392fe732a1988827475ca51e2",
+        "only_actual_saved_members_restored": [
+          "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz"
+        ],
+        "destination_subdir": ""
+      }
+    ]
+  },
+  "definition": {
+    "angular_cells": 1024,
+    "depth_cells": 4,
+    "requested_core_depth": 0.02,
+    "interpolant_depth_enclosure": 0.02,
+    "original_initial_projection_slots": [
+      0,
+      0,
+      0,
+      1.9877117986288884e-8,
+      0,
+      0
+    ],
+    "shared_jet_member_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+    "exact_angular_grid": true,
+    "old_PDE_or_physical_optimization_repeated": false
+  },
+  "result": {
+    "status": "certified",
+    "whole_requested_core_certificate": true,
+    "exact_shared_jet_C2_definition": true,
+    "angular_period_and_twojets_match_exactly": true,
+    "original_analytic_waist_and_radial_law_unchanged": true,
+    "whole_Gram_spectral_relative_error_strict_upper": 3.1580595355462654e-7,
+    "epsilon": "[1.00000000000000000000000000000000000000000000000000000000000000000e-6 +/- 1.39e-73]",
+    "requested_core_depth": 0.02,
+    "covered_interpolant_depth": 0.02,
+    "both_normalized_focal_pencil_eigenvalue_lower": [
+      0.4672092790715396,
+      0.0015338206285377962
+    ],
+    "radius": "[0.952905000000000000000000000000000000000000000000000000000000000000 +/- 4.36e-68]",
+    "centered_diameter_limit": "[8.90000000000000000000000000000000000000000000000000000000000000000 +/- 8.33e-67]",
+    "inward_offset_positive_flow_support_lower": 0.09011885696508433,
+    "centered_squared_ball_reserve_lower": 1.440580512692775,
+    "maximum_Cartesian_position_correction_component": 7.005552965459766e-8,
+    "total_original_rectangles": 4096,
+    "processed_original_rectangles": 4096,
+    "visited_boxes": 4096,
+    "proved_full_boxes": 4096,
+    "unresolved_boxes": 0,
+    "unvisited_original_rectangles": 0,
+    "original_rounded_BPoly_vs_exact_shared_jet_controls_twojet_difference_at_matched_normalized_cells": [
+      1.8607944983021813e-21,
+      1.585294698457288e-18,
+      4.37489914799162e-19,
+      1.612476590836576e-15,
+      3.964617428494859e-16,
+      4.023473265628755e-16
+    ],
+    "coefficient_audit_is_not_a_bound_for_all_floating_execution_errors": true,
+    "exact_shared_jet_member_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+    "partition_sha256": "2f5f5b51fb70fb277153c17e62416a8cba6318bbf70d8b97f1640d7395ef0dcc",
+    "no_ideal_Cauchy_PDE_error_certificate_claimed": true,
+    "no_closed_surface_reach_claimed_from_an_open_core": true,
+    "no_soft_blend_or_outer_cap_certificate_claimed": true,
+    "no_frozen_machine_precision_completion_claimed": true,
+    "wall_seconds": 4.287899057000004
+  },
+  "artifact": {
+    "id": 16230161606,
+    "name": "direct-shared-jet-cauchy-core-48188239046-1",
+    "size_in_bytes": 630372,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16230161606",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16230161606/zip",
+    "expired": false,
+    "created_at": "2026-12-08T23:36:33Z",
+    "expires_at": "2027-01-07T23:36:33Z",
+    "updated_at": "2026-12-08T23:36:33Z",
+    "digest": "sha256:dfe0d4fbe1e2b3ea924a5a6542035aaa07c89d23a8d8005889e78f91b436ea10",
+    "workflow_run": {
+      "id": 48188239046,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "625ba8641d9c344c6a391b63b28a9cecbdc01caf"
+    }
+  },
+  "scope": "Only the named open core, not the outer soft blend, complete closed reach, one fixed full-surface time metric, or frozen machine-precision completion."
+}

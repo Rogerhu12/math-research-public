@@ -23,7 +23,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [完整比较图/靶](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)：**48180328626/J147881250528**在同17物上12真图和2真g步，组合**f6fd3a82/art16225284486**。385639点误.230822，440052独立**.231188**；硬芯六喷不变，48正控统一>.494434。每图全域逆已证，原粗完整σ>3.282e−8；K[-1.004690,1.090604]仅数值。构造g/Q与比较g/Q分开，不得只换新g而漏12图。
 
-当前完整图续算保f6系数，逐真实Cartesian单元重证更紧逆界，新方向按实际截止支撑放开系数信赖域；不重做12旧方向。物理续算同时恢复f6完整Q/g，重价整物且保全部新坏足。[直接共享喷C²芯](notes/2026-12-08-directly-certify-the-shared-jet-cauchy-core-without-a-PDE-error-transfer.md)按同一位置求真六喷，224位Arb整块核三Gram、双焦/正流/点径；已提交唯一原生，实际证书待回执。旧浮点BPoly接缝不冒充精确共享定义，接入帽须对同对象重新核。仍欠整帽管、同一g1ppm、冻结精化与mesh。
+当前完整图续算保f6系数，逐真实Cartesian单元重证更紧逆界，新方向按实际截止支撑放开系数信赖域；不重做12旧方向。物理续算同时恢复f6完整Q/g，重价整物且保全部新坏足。[共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全部通过、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义。仍欠整帽管、同一g1ppm、冻结精化与mesh。
 
 ## B global：整帽材料钟与实际物形导数
 

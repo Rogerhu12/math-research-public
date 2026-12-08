@@ -436,3 +436,5 @@
 - [第三真实环面同一时刻严格材幅、像幅](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)；[六signed-distance全界材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)。$D_0<9.657117$，两幅分别 $>2.9162103,1.1973787$；49时实谱仍大。
 
 - [三组旧初末物的全负曲率质量有向分离](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)，全材注册均无精确共同度量；[两次真实剪切与所有材料图的二阶链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)、[有向法网双足筛](results/R940-directed-stations-of-an-intrinsic-net-exclude-oppositely-oriented-bottleneck-pairs-and-bound-the-remaining-contact-radius.md)接后续实际世界场。
+
+- [R940 共享喷C²芯的4096整块直接证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：全芯完整相对Gram误差<3.158060e−7，双焦/正流/点径有严格余量；不转移PDE误差，不声称外帽或全时完成。

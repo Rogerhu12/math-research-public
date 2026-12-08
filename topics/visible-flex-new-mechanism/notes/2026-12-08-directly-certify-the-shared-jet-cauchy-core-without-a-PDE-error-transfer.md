@@ -1,6 +1,6 @@
 # 直接检查共享喷C²腰芯，不先转移整条Cauchy PDE误差
 
-**可信度：下述代数判据与相容性已证明；具体整芯证书须等原生回执。**
+**可信度：已证明。** [原生48188239046已付完整4096矩形](../results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)，相对Gram<3.158060e−7、未决0；下文保留原先的数学处方与覆盖方法。
 本工作读取既有131072集中轨迹、原真Γ有向Taylor表和第十七物的芯参数。
 不重解Cauchy方程、不重新拟合位置，也不重跑任何旧物理方向。
 
