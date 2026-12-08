@@ -1,0 +1,79 @@
+name: Resolve seventeen adjacent physical polar tests on each adaptive terminal
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-adaptive-terminal-matrix.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-sn-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/forward
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-ns-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/reverse
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159608795
+          name: south-angular-pressure-48159608795
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163368834
+          name: physical-north-conormal-48163368834
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48189466133
+          name: ordered-physical-pressure-and-volume-errors-48189466133
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/source
+      - name: Pair the full physical traces with the opposite conormal
+        run: |
+          mkdir -p "$RUNNER_TEMP/readings"
+          reader=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_adaptive_terminal_matrix.py
+          for side in north south; do
+            path="$RUNNER_TEMP/forward"
+            if test "$side" = south; then path="$RUNNER_TEMP/reverse"; fi
+            if test "$side" = north; then cap=north-angular-pressure.npz; else cap=angularly-equilibrated-south.npz; fi
+            python "$reader" "$side" "$path/endpoints.npz" "$path/checkpoint.json" "$RUNNER_TEMP/$side/$cap" "$RUNNER_TEMP/source/four-physical-errors.json" "$RUNNER_TEMP/readings/$side.json"
+          done
+          python "$reader" assemble "$RUNNER_TEMP/readings"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seventeen-physical-trace-pairings-${{ github.run_id }}
+          path: ${{ runner.temp }}/readings/
+          retention-days: 7
+          if-no-files-found: error
