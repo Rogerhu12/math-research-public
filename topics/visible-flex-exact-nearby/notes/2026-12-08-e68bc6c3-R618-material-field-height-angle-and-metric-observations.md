@@ -62,3 +62,21 @@ The shared-angle calculation on the entire original clock gives the \(0,\ldots,3
 At each reserve \(r=\mu,2.43\,10^{-10}\), add to the corresponding force cost \(2.206065\,10^{-18}/\sqrt r+7.129289\,10^{-15}\sqrt{\mu/r}\) and its genuine two-cut price \(3.104920\,10^{-14},4.021176\,10^{-14}\), respectively. The retained costs are \(<1.742861\,10^{-13},2.366065\,10^{-13}\). Adding \(306Z^2/.0998\) to their squares gives diagonal roots \(<1.810296\,10^{-13},2.416169\,10^{-13}\).
 
 The four-arc comparison then yields \(\|B^{-1}f\|<2.168918\,10^{-8}\). With the original \(600\|P L\|\), both gauge residuals, all signed trial parameters and the calibrated adjoint root \(345.951078\), the phase numerator is \(<6.36266\,10^{-11}\). The pivot has magnitude \(>.0047141229\). Hence \(|\delta\xi|<1.349704\,10^{-8}\), the joint material and parameter response is \(<2.75817\,10^{-8}\), and its Euclidean product with the original control is **below \(3.07071\,10^{-8}\)**. In the first two estimates of this note one can use \(G_r<2.27989\,10^{-13}\), trial norm \(<1.66906\,10^{-13}\) and ordinary retained defect \(1.105\,10^{-17}+|\delta\xi|(3.99031\,10^{-10})\). The field alone satisfies \(\|u\|_{H^1}<1.07888\,10^{-8}\) and the physical parameter satisfies \(|\delta\eta|<1.85153\,10^{-12}\).
+
+
+## Point traces after the complete source measurement
+
+On one interval of length \(h\) put \(d=(t-t_i)/h\). Let \(P_n\) be the Legendre polynomials with \(P_n(1)=1\). The derivative of a complementary test is orthogonal to degrees zero through five. Squaring the norm of \(1_{[0,d]}\) after subtracting its orthogonal projection gives its exact squared point-evaluation norm in the derivative metric, per unit angular mass,
+\[
+ hR(d),\qquad R(d)=d-\sum_{n=0}^5(2n+1)\left(\int_0^d P_n(2s-1)\,ds\right)^2 .
+\]
+For mode \(j\) divide by the physical mass \(m_j\). The integrated Legendre recurrence telescopes to \(R'=-P_5(2d-1)P_6(2d-1)\), hence \(|R''|\le72\). On the 4096 equal subintervals the linear interpolation error is at most \(9/4096^2\). The integer recurrence at denominator \(2^{120}\) gives quarter maxima below \((.021667745,.027993005,.027993005,.021667745)\), including interpolation. Apply these bounds to the same common-weight transfer on each of the 4119 cells.
+
+| Physical angular strip | \(|u|\) | \(|u_\theta|\) | \(|u_{\theta\theta}|\) |
+|---|---:|---:|---:|
+| real | \(1.301199\,10^{-8}\) | \(3.725766\,10^{-6}\) | .002802368 |
+| .0009 | \(1.350675\,10^{-8}\) | \(4.654342\,10^{-6}\) | .003723260 |
+| .00225 | \(1.881020\,10^{-8}\) | \(1.204289\,10^{-5}\) | .01087149 |
+| .005 | \(1.644090\,10^{-7}\) | .000156840 | .15336342 |
+
+These upper bounds hold at every time in the physical negative interval for the complete R607 response on orders \(0,\ldots,354\). Projecting its output to \(0,\ldots,46\) gives \(|u_{\theta\theta}|<.00004839169\) on the .0009 strip. The signed field, both parameters, both polar maps, both gauges and the original phase contribute to the source budget. [Directed point calculation](r508_physical_material_integral/material_terminal_angular_observations.py) · [Job 147768252763, artifact 16207074575](https://github.com/Rogerhu12/math-research-public/actions/runs/48148314217).
