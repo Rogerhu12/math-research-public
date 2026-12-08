@@ -19,3 +19,9 @@
 实际同步：2026-12-08 07:32:39 UTC，Actions run 48011396054 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9636ba37592572f3889ee2c8af0c28feb715fcc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 07:32:43 UTC，Actions run 48011396054 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17f56b9970ab90b6e17fa84f44da0b07799ab47c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1388：原分裂通常 Selmer 检验的阶数等于单个权导数阶数的两倍
+
+沿 n=((p−1)/2)p^r 的真正同一驯分支，逐项保留 n!、原二次 Gauss 和、全部旧型及同表示高低中央值，再用已构造的单一普通周期族取极限，严格得到 ord A_D=2 ord R 及首项估值关系。R′(0) 只需非零便足使整个通常主部有限，不再要求它为单位；在无穷多个不同 p 上的非零仍开。[完整证明](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
+
+实际同步：2026-12-08 07:32:46 UTC，Actions run 48011396054 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10efc1580c9d7e8eeddd3a7da7f2fcda9c25804e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
