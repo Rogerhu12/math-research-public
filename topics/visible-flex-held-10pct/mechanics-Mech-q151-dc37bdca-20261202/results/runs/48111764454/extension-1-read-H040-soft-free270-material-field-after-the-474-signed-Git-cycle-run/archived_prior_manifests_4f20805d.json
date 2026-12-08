@@ -1,0 +1,8 @@
+{
+  "source_commit": "5ef497e444cfa7200fe709b439274d72ad02d1b0",
+  "retained_current_manifest": "results/runs/48111764454/extension-1-read-H040-soft-free270-material-field-after-the-474-signed-Git-cycle-run/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 29802,
+  "tracked_directory_before_bytes": 199621422,
+  "registry_sha256": "02c36690906437193852f1c0602c3ff64e4872ea5df092d74eb002f1fb4d28dc"
+}
