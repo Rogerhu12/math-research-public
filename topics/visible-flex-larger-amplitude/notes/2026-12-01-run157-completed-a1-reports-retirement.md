@@ -2,7 +2,7 @@
 
 Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。
 
-本条仅处理原 Run157 已自然完成的 F1、F2、F3 三份 A1 数值审计报告在当前课题工作树中的副本。原计算没有通过本题要求；原失败结论、科学源码、完整参数、十二设计父件、唯一冻结输入、F1–F3 真状态及其锚点、所有完整原始 artifact 均保持。删除由普通 Git CLI 按完整身份执行，实际执行提交、时间与字节收据由发布器另记。本说明本身不声称退件已推送。
+本条仅处理原 Run157 已自然完成的 F1、F2、F3 三份 A1 数值审计报告在当前课题工作树中的副本。原计算没有通过本题要求；原失败结论、科学源码、完整参数、十二设计父件、唯一冻结输入、F1–F3 真状态及其锚点、所有完整原始 artifact 均保持。删除由普通 Git CLI 按完整身份执行，实际执行提交、时间与字节收据由发布器另记。2026-12-08：三报告已退件；其33932 B已结束行政目录现由上述可达固定提交完整恢复，原恢复器仍核 SHA256 `586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce`。
 
 ## 1. 精确范围与历史全文
 
@@ -18,7 +18,7 @@ Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。
 
 原首次公开提交为 `2c3ca32cba9f94cb439d2acee8d758fc5a2486ed`，原提交消息为 “Preserve exact complete small original Run157 audit reports”。本次核对基准为 `d047fbdd1b0d81acf72faefb682235acc98e3390`。两次固定提交的三条完整路径、字节和 Git blob 均已核对相等；整件 SHA256 也与未改变的 original-retrieval-receipt.json 一致。普通删除保留可达 Git 历史，所以全文恢复不依赖会到期的 artifact，也不依赖重新算出旧浮点数。
 
-[完整身份、源参和恢复目录](2026-12-01-run157-completed-a1-reports-manifest.json) 逐件记录这些固定历史原文，13 个完整当前/固定源码及执行来源角色、23 件原结论/输入/父回执，以及 15 个仍保留的完整原始归档。原数学正文与原 source/parameter 文件没有被迁到目录外或被散列替代。
+[完整身份、源参和恢复目录](https://github.com/Rogerhu12/math-research-public/blob/c140595331b81c5fcb2f0dcf7659d4c05cedfa56/topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json) 逐件记录这些固定历史原文，13 个完整当前/固定源码及执行来源角色、23 件原结论/输入/父回执，以及 15 个仍保留的完整原始归档。原数学正文与原 source/parameter 文件没有被迁到目录外或被散列替代。
 
 ## 2. 真实终态与保留的原结论
 
@@ -54,8 +54,10 @@ Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。
 例如先取得固定历史提交，再选择 index 0、1、2 中的一件：
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin c140595331b81c5fcb2f0dcf7659d4c05cedfa56
+git show c140595331b81c5fcb2f0dcf7659d4c05cedfa56:topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json > /tmp/run157-complete-manifest.json
 git fetch --filter=blob:none --depth=1 origin 2c3ca32cba9f94cb439d2acee8d758fc5a2486ed
-python topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json --repo . --index 0 --variant original --output NEW_COMPLETE_F1_A1.json
+python topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py --manifest /tmp/run157-complete-manifest.json --repo . --index 0 --variant original --output NEW_COMPLETE_F1_A1.json
 ```
 
 `--variant current` 使用本次固定审阅基准的完整原件，`--variant original` 使用首次真实公开提交的完整原件；两者当前逐字相同。此恢复器不是退件前新加的科学验收门，本次没有运行它或任何数值程序。
