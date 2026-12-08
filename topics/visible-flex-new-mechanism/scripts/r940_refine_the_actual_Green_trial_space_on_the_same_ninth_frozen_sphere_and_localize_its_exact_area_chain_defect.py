@@ -1,6 +1,7 @@
 """Enrich the Green trial space on the unchanged physical and material sphere, cross-testing both actual quadratures."""
 import json
 import sys
+import shutil
 from pathlib import Path
 import numpy as np
 from scipy import sparse
@@ -153,19 +154,34 @@ def main():
     for j in range(2):
         with np.load(member(parent,f'closed-sphere-two-measure-Green-fields-and-current-loads-{j}.npz')) as z:
             lv.append({k:z[k] for k in ['angles','area','A','green',*BLOCKS[:8]]})
-    check=[Grid(x,2,2) for x in lv];record=[]
+    partial=root/str(cfg['resume_quadrature_archive']) if cfg.get('resume_quadrature_archive') else None
+    report_name='chain-rule-tail-and-independent-physical-area-prices.json'
+    record=[] if partial is None else json.loads(member(partial,report_name).read_text())
+    check=[Grid(x,2,2) for x in lv]
+    for previous in record:
+        print('RESTORED_EXISTING_EXACT_AREA_ROW',json.dumps(previous),flush=True)
     for j,base in enumerate(check):
         args=[(base,lv[j]['green'],None)]
         for pa,pr in cfg['new_conforming_orders']:
-            trial=Grid(lv[j],pa,pr);c,err=trial.ritz()
+            trial=Grid(lv[j],pa,pr)
+            name=f'new-conforming-Green-solution-{j}-angular-{pa}-radial-{pr}.npz'
+            cached=[] if partial is None else list(partial.rglob(name))
+            if len(cached)>1:raise ArithmeticError(('ambiguous completion',name))
+            if cached:
+                with np.load(cached[0]) as z:c=z['green']
+                err=None;shutil.copyfile(cached[0],out/name)
+                print('RESTORED_COMPLETE_RITZ_FIELD_WITHOUT_SOLVING',name,len(c),flush=True)
+            else:
+                c,err=trial.ritz()
+                np.savez_compressed(out/name,green=c,angles=trial.ang,
+                                    angular_order=pa,radial_order=pr,**{k:lv[j][k] for k in BLOCKS[:8]})
             args.append((trial,c,err))
-            np.savez_compressed(out/f'new-conforming-Green-solution-{j}-angular-{pa}-radial-{pr}.npz',green=c,angles=trial.ang,
-                                angular_order=pa,radial_order=pr,**{k:lv[j][k] for k in BLOCKS[:8]})
         for trial,c,err in args:
             for k,test in enumerate(check):
+                if any(z['source_level']==j and z['verification_level']==k and list(z['order'])==[trial.pa,trial.pr] for z in record):continue
                 m=audit(trial,c,test,weight)
                 if k==j and abs(m['discrete_weak_defect'])>1e-7:raise ArithmeticError(('chain-rule Galerkin identity',j,k,m))
-                row=dict(source_level=j,verification_level=k,order=[trial.pa,trial.pr],dofs=trial.n,residual=err,**m)
+                row=dict(source_level=j,verification_level=k,order=[trial.pa,trial.pr],dofs=int(trial.n),residual=err,**m)
                 record.append(row)
                 save_report(out,'chain-rule-tail-and-independent-physical-area-prices.json',record)
                 print('SAME_WORLD_GREEN_RITZ_AND_INDEPENDENT_ACTUAL_QUADRATURE',json.dumps(row),flush=True)
