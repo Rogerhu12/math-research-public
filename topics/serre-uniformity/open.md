@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples**（已证明）：[完整证明](results/R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples.md)。原half两真实Frey的全root-difference P根域精确为L(E)=K(2^{1/P},3^{1/P},g^{1/P})、L(E′)=K(2^{1/P},3^{1/P},u6^{1/(P/d)})，d=gcd(m,P)，同一真实odd norm指数m保留。交域恰R=K(2^{1/P},3^{1/P})，度P³与P³/d，合域P⁴/d；参考primed域下降指数恰d，未除m。2/3分离估值与实非正规p根禁入abelian K给四坐标完全独立。根差radical域不冒认E[p^h]，旧5同源不重计。
+
 **R2117-separate-quadratic-residue-tests-across-the-original-endpoints**（已证明）：[完整证明](results/R2117-separate-quadratic-residue-tests-across-the-original-endpoints.md)。真实negative-square半点的coprime两块X,Y在每个对端q|a分别受同一ρ⁴=3、同A/B约束；不是仅测乘积b。q全分裂固定M0时两块各为square，故跨端matrix C强制Cw=C(wv)=0，并与内部quartic图共用同一partition。所有指数奇时rank C=n−1禁half；双向循环incidence给任意n≥2两half均排而内部图和总Jacobi全通过。任固定额外division/Kummer分裂条件可由逐素Chebotarev同时满足；只声明真实原点若用此support则排，不虚造异常曲线。
 
 **R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes**（已证明）：[完整证明](results/R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md)。真实R的四半点精确对应原E[3]四条线，Lemos禁Q半；沿全部真cyclic邻点半差由generic S3 centralizer统一。无符号CM endomorphism和严格η复合构造同Q靶Z_S且2^{|S|}Z_S=Y_S；其κ2(Z_S)=b_S Φκ2(R)，b_S=∏(a_p−p−1)/2。任全p≡5(12)实际子集，Y_S对全部J（含cube、整J、单个/最大异常素）无限阶且free index恰v2=|S|：非cube无2挠；cube在p好/二扭好SS使κR局部零，而理2挠半点需sqrt3且(3/p)=−1，排tors来源。原R同样free mod2非零，无额外height/第二prime门槛。
