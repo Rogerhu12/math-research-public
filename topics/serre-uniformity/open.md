@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-principal-ideal-witnesses-on-two-actual-norms-and-one-full-image-curve**（已证明）：[完整证明](results/R2119-principal-ideal-witnesses-on-two-actual-norms-and-one-full-image-curve.md)。−7原同一全N比较下，用H/C=g(J)、V=(14H⊥)^M、T=radM造两真实W_s=N_k(cV+sTC^M)。每行主理想反号积逐个保v_ℓW_s，迫每个原p出现非标量真Frobenius；两行首p-adic digit不同，必一行有p∤v_ℓW_s且u_ℓ^(p+1)≠1 modp²，落在真D_p且h≥2时原E[p^h]射影阶含p^{h−1}。两W奇支持互素。7处两次全歧证明同一全局L_s/k次数2M；全部重数恰Σf_w v_w(J−jF_s)，含重根/特殊j/坏模型；每p真载体给该同一F_s不可约，7处纯CRT幺幂及满det给完整GL₂(Z/M′)，只删47；显式23个系数选一行补全47及全部M。无小D、密度或支撑假设；新局部/类群所得−7全比较同样适用，任大D/M仍未上界。
+
 **R2119-the-original-rotation-on-the-two-point-and-three-line-fields**（已证明）：[完整证明](results/R2119-the-original-rotation-on-the-two-point-and-three-line-fields.md)。真实Cartan域k的p-ray Sylow校正γ₃/γ₂（相应ℓ∤h_k）由原p表示定义；去唯一dyadic三次角色/χ−3后，分别在原一二挠点域kC₂的反号普通相对类群、原一三分线域kC₃的普通类群给指定角色，含2/3/p自身惯性。七个h=1,w=2域，在p≡2(3)的对应3类群条件及p≡3(4)的noncube/2类群条件下，固定真小迹的非零整数因分排全非平角，仅留(−163,127,χ−3)且该行必v₃(J−1728)=3。成功行立得同一CM完整E[m]≈A[m] iff m|N，不预设二标；一般变k另给正接触的普通3/2 genus低界，但不把classrank下界当原p上界。任大类群、matched cubic在2未歧及明确127余行保留。
 
 **R2119-a-local-criterion-for-exact-unmarked-cm-torsion-and-complementary-original-primes**（已证明）：[完整证明](results/R2119-a-local-criterion-for-exact-unmarked-cm-torsion-and-complementary-original-primes.md)。七个h=1、w=2真实Cartan域的任意原p>37：存在同域有理CM二扭与E[p]全线性同构，当且仅当U=1、奇四次接触支撑V|disc k，且原三分线多项式在每个k_v(v|2)的未歧12次扩张全裂、原二挠多项式在每个v|3的未歧6次扩张全裂。该残余条件等价同一A的完整E[m]≈A[m] iff m|原pole阶gcd N，含原p真实good及全部小素层。若p≡5(12)且另有任何真s≡1(3)，无需s域预设，自动得此全层结论且全部真商域相同；另任真s≡1(4)给实际ν⁶=χ_{K_s}|G_k，p≡7(12)时比较iff K_s=k，异域迫真实D8及(u,−v)分裂。有限局部判据失败不等于原p被排，仍无绝对N界。
