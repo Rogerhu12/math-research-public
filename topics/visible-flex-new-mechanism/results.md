@@ -246,3 +246,6 @@
 - [真实半径与径密同时变化的充分线性曲率门](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md)：exp(h)/r²联合凸，两符号切平面控制真正有限候选；整径Arb与全部实体原门继续保留。
 
 - 冻结g第10真物步，920239点过几何，最小焦2.07e−6。两物理半面积104.1833/104.2102；同一细角八分解两求积L²=.13280/.12765、L⁶=.30380/.27190，回推面积均过严格窗。[真面积步、全导、回执](results/R940-a-tenth-physical-step-increases-the-real-sphere-area-and-decreases-both-resolved-Green-measures-with-the-target-metric-fixed.md)
+
+- [102 actual mark-fixed torus updates and a distinct fixed-target world rejection](results/R940-a-full-anchored-material-atlas-reduces-the-four-step-torus-spectrum-and-a-curvature-compatible-target-rejects-its-first-world-step.md).
+- [A holonomy and connection estimate for the complete registered metric](results/R940-one-nontrivial-holonomy-loop-and-the-integrated-connection-difference-control-a-common-torus-metric.md).
