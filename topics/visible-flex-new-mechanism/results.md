@@ -223,3 +223,6 @@
 - [实际Q64目标在指定法半径的有向曲率违例](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)：有理s处K≈−259.44691而r⁻²≈1.10332；淘汰这份精确目标/r，保留实体与材料逆证。
 
 - [归一双面积泛函的真物理高频二变与单纬圈单径权的完整局部极小结论](results/R940-one-free-material-latitude-and-one-radial-target-direction-exclude-positive-local-minima-of-the-normalized-two-area-error.md)。
+
+- [Two frozen torus targets fail the intrinsic disc test after six physical exchanges](results/R940-six-physical-torus-exchanges-improve-the-largest-registered-error-but-both-frozen-targets-fail-on-intrinsic-discs.md).
+- [Eight local physical steps on the equal-area torus with a full certified material chart](results/R940-eight-world-updates-on-the-equal-area-torus-preserve-a-certified-material-map-and-leave-a-large-tensor-defect.md).
