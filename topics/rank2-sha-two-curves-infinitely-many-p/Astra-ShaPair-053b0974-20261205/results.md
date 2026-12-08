@@ -384,3 +384,10 @@
 第131：原四标与完整反Lang格置于同一固定E′₁及X=V/(2U)坐标；原q+1条线满足显式Frobenius式，三真色读数为固定范数商。完整反格的偶多项式Lq保所有二挠点，A−²=−d^(n−−1)Lq(ξ)Lq(δ)/Lq(ϑ)且有两完整quartic-character切片式。两移动支撑严格不交，固定physical mark及P/Q联合cover准确相同；原色权与quartic权的乘积比较仍未证明。
 
 [完整证明](proofs/R57-one-hundred-thirty-first-supplement-a-common-elliptic-coordinate-for-the-original-four-marks-and-the-opposite-lang-product.md)。
+
+
+## 第132补篇：共同二次商与原测试的完整谱
+
+第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。
+
+[完整证明](proofs/R57-one-hundred-thirty-second-supplement-a-common-quadratic-quotient-and-the-full-spectrum-of-the-original-tests.md)。

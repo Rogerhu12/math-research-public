@@ -26,7 +26,9 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 130：norm3/11真involutions逐项消去全部同色行；三个余指示由同一3/11层读取，v商指定根无额外号。完整反格弦积为PW=gcd(X(X^((q−1)/2)−1),(X−4d²)^((q−1)/4)+1)的三个固定值，保所有二挠与短项。提交6bb049a3023ae3a70a1171f8816ccddfc53e6684；root/original全文独审，根独核全小层与全PW。
 
-第131：原四标与完整反Lang格置于同一固定E′₁及X=V/(2U)坐标；原q+1条线满足显式Frobenius式，三真色读数为固定范数商。完整反格的偶多项式Lq保所有二挠点，A−²=−d^(n−−1)Lq(ξ)Lq(δ)/Lq(ϑ)且有两完整quartic-character切片式。两移动支撑严格不交，固定physical mark及P/Q联合cover准确相同；原色权与quartic权的乘积比较仍未证明。 本提交。root/global全文独审；根另从全部E1(F157)点构造272个提升，独核全部quartic重数、158条原线与完整cross-resultant，有限核验仅审规范。
+第131：原四标与完整反Lang格置于同一固定E′₁及X=V/(2U)坐标；原q+1条线满足显式Frobenius式，三真色读数为固定范数商。完整反格的偶多项式Lq保所有二挠点，A−²=−d^(n−−1)Lq(ξ)Lq(δ)/Lq(ϑ)且有两完整quartic-character切片式。两移动支撑严格不交，固定physical mark及P/Q联合cover准确相同；原色权与quartic权的乘积比较仍未证明。 提交5a65d4d600ecbd8536f1b6ed9a000a8307e0f89e，issue85评论7533891333。root/global全文独审；根另从全部E1(F157)点构造272个提升，独核全部quartic重数、158条原线与完整cross-resultant，有限核验仅审规范。
+
+第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。 本提交；root/original全文独审，root亲核原文Weil界及157全格/完整Paley证书。
 
 ## 原对象与正在继续的缺口
 
@@ -54,6 +56,6 @@ native最近22:35:54仍不可用；最后路径/tmp/sha-pair-053b0974-public-183
 
 H<10KB、MD<100KB、log≤四内容行。根12无独立批准冻结，17 native优先与小文本回退，18专职global。只本会目录，凭据只CLI瞬时；不得写文件或提交。22:19:35共享REST403后全组退避，22:35:10单probe恢复，期间保全文继续推导。22:10题名前缀检索无新增issue；84根查22:07仍201评论，已登记2098f8fd/7528822908沿用。
 
-- api_fallback_checked_commit: c6081bbd6b770dc2d215554aa556b927d5307b3f
-- api_fallback_checked_utc: 2026-12-08 22:54:59 UTC
+- api_fallback_checked_commit: 6e8af89b5e453f862f966b0bb92ccb2135c313d8
+- api_fallback_checked_utc: 2026-12-08 22:58:41 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
