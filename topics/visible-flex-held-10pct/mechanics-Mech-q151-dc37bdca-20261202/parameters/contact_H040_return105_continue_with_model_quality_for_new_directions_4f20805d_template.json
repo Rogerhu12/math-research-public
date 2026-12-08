@@ -1,0 +1,32 @@
+{
+  "schema": "q151-H040-return105-explicit-model-quality-epoch-v1",
+  "entry": [
+    "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+    "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+  ],
+  "helper": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "legacy_worker": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "legacy_request": [
+    "parameters/contact_H040_fixed_sync_return105_resume_26_accepted_material_steps_and_726_uniform_tiles_4f20805d.json",
+    "6a5e022c522ac301d30ef1b285120f5e58e3469c1dbdf58e032a9014b1eb3874"
+  ],
+  "received": null,
+  "root_received": null,
+  "archive": null,
+  "expected_parent_execution": null,
+  "previous_quality_origin": null,
+  "native_access": [
+    "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+    "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+  ]
+}

@@ -97,3 +97,9 @@ H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，�
 ## 482：接收H6 F51真实几何与未完材料工作
 
 468实际run48027660136/job147344422693已结束，13:56:48生成ZIP16175186061，69864713 B/SHA256 44521afc…。真实stop为TimeoutError；24新增几何列和自然边界已保存，g5t8192新增方向材料工作NPZ2623 B/f737f0a9…，游标在数组中，当前不猜已完成块数。没有新F51平衡场/应变通过声明。现仅绑定原49323 B/130abd9c…纯读，核真实保存工作并输出可续记录；不重算旧4197场。[实际来源](results/source_receipts/H060_F51_actual_geometry_and_retained_material_work_482_4f20805d.json)。
+
+## 483：H4同步105新方向半径与真实原cycle访问
+
+仅交付未来代码/空模板，无master改动和新物理派发。新方向保存未移位矩阵的方向功，原方向/试点/材料积分和Armijo保持，接受后以实测势降与模型预测之比调半径；旧pending方向走原半径规则。记录实际norm/mode，2e-5和2%均不改，不保证残差更小。真实outer和原43df inner来源分开核，原科学读回保持。[完整来源及限制](results/source_receipts/H040_future_measured_quality_radius_and_original_cycle_access_483_4f20805d.json)。
+
+原H4 native15726823904的run4455 B/cee7c767…及cycle570312 B/cdcb4534…固定faae9a4…可按三签读取，只有该注册和cycle成员被接管；原独立84数组anchor照常核。明确不称旧ZIP恢复/验证。根仅查大cycle元数据、未API读正文；未来delivery记真实访问计数。482 H6纯读真实run48076749001/job147513768924已Step6，游标仍待读取。

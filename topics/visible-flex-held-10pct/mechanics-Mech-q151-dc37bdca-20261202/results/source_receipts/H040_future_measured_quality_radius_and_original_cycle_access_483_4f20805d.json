@@ -1,0 +1,199 @@
+{
+  "schema": "q151-H040-future-model-quality-and-exact-native-source-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 483,
+  "status": "Source and unbound templates only; no physical dispatch, no numerical execution or convergence claim.",
+  "files": [
+    {
+      "path": "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+      "bytes": 1299,
+      "sha256": "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd",
+      "git_blob": "0c18fd0eac568f8a189d0d49ff7aa1c073c292bd"
+    },
+    {
+      "path": "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+      "bytes": 10916,
+      "sha256": "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441",
+      "git_blob": "f1192bc51cb90237f9abe46de79ec0e253ed1109"
+    },
+    {
+      "path": "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+      "bytes": 11690,
+      "sha256": "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4",
+      "git_blob": "c2a81bb77fc6c5b78f828e82e40f2cad7d6343ab"
+    },
+    {
+      "path": "parameters/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d_template.json",
+      "bytes": 1361,
+      "sha256": "d686119de88c896d83f2df73d07b65904ca48f80827fc10328e02efb04bc145d",
+      "git_blob": "0e8c9b79549b4adfc361b8565cc56ee8e2ac993d"
+    },
+    {
+      "path": "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+      "bytes": 9923,
+      "sha256": "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed",
+      "git_blob": "0fc0c37bc7cb29804d0626c695ca5dd5a0c0a4bf",
+      "ref": "3f9419b297bce6d54f3b797e54c75ded4682fc43"
+    },
+    {
+      "path": "parameters/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.json",
+      "bytes": 2093,
+      "sha256": "9f4f82ca5db777cbb1d0ca42b038c077fab83191dcc4e53fcb7927de2c8b9083",
+      "git_blob": "c5246972e18e8b416cf1d9016dceb1a7abac0703",
+      "ref": "3f9419b297bce6d54f3b797e54c75ded4682fc43"
+    },
+    {
+      "path": "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+      "bytes": 22164,
+      "sha256": "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac",
+      "git_blob": "22b61b38b3fc220b9aa1bb639d8090a03c3a0abd",
+      "ref": "bde777a373563c5b9d94d2d5c5b3510c83bef653"
+    },
+    {
+      "path": "parameters/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d_template.json",
+      "bytes": 1486,
+      "sha256": "32958d92ff53661cbd825baa97c1adfaad3da25555320e03a23551c5e4e35cb3",
+      "git_blob": "9d093a52c502adef424d7e88673611cc062bfcf1",
+      "ref": "bde777a373563c5b9d94d2d5c5b3510c83bef653"
+    }
+  ],
+  "original_material_search": {
+    "worker": [
+      "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+    ],
+    "solver": [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    "unchanged": [
+      "Original direction selection, current legacy pending directions and their exact candidate arrays.",
+      "Original material-source integration, sequential trial lengths, pose and constraints, true-source Armijo, shell secant updates and fresh contact tangent.",
+      "Original stationarity 2e-5 and adjacent-level relative change 0.02."
+    ]
+  },
+  "current_actual_predecessor": {
+    "ref": "cfcb7f9ff0a2e0c006ae7537ff22ea6dc1bac2c9",
+    "path": "results/runs/48046382703/extension-1-read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 55697,
+    "sha256": "aeb892107690afb52e516a03000118edea1441e84e38b5216ba19ebb51d1bf0b",
+    "accepted_steps": 26,
+    "projected_inf_rectangle8": 0.04640142742106221,
+    "stationarity_pass": false,
+    "pending_direction": 26,
+    "pending_uniform_tiles": 726,
+    "total_uniform_tiles": 2218,
+    "next_running_execution": {
+      "run_id": 48050986810,
+      "job_id": 147424426625,
+      "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572"
+    },
+    "scope": "Reference only. This future request must use the actual received current archive after the running continuation finishes, preserving its history and cursor."
+  },
+  "new_radius_policy": {
+    "applies": "Only directions first generated in the explicit new optimizer epoch. A pre-existing legacy direction keeps its exact original radius update. A saved quality direction resumes its saved unshifted-model work, not a reconstructed historical matrix.",
+    "saved_model": "Copy the unshifted matrix before the original choose call; record its hash/shape and delta^T B delta. The direction is still produced and saved by the original implementation.",
+    "predicted_decrease_Nmm": "-alpha * actual_slope - 0.5 * alpha**2 * saved_delta_B_delta",
+    "actual_decrease_Nmm": "actual parent total potential minus actual trial total potential",
+    "ratio": "actual_decrease / predicted_decrease, only for positive finite predicted decrease and finite actual decrease; otherwise null.",
+    "poor_ratio": 0.25,
+    "good_ratio": 0.75,
+    "shrink_factor": 0.5,
+    "expand_factor": 2,
+    "boundary_fraction": 0.65,
+    "minimum_radius": 1e-8,
+    "maximum_radius": 100,
+    "protection": "Original diagonal-step and alpha<0.5 radius limits remain. Poor prediction can shrink the radius. Expansion additionally requires a good prediction and the original full-step boundary condition. Invalid prediction never expands it.",
+    "actual_update_inputs": "The quality trial records radius_update_norm and radius_update_mode from the real updated_radius invocation. Rejected or pending updates keep these and radius_after null.",
+    "new_material_integrations_for_policy": 0,
+    "limitation": "This is an optimizer change to be assessed by the original physical gates. It does not establish that residuals will improve or that a new equilibrium exists."
+  },
+  "native_input": {
+    "parameter": {
+      "path": "parameters/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.json",
+      "bytes": 2093,
+      "sha256": "9f4f82ca5db777cbb1d0ca42b038c077fab83191dcc4e53fcb7927de2c8b9083",
+      "git_blob": "c5246972e18e8b416cf1d9016dceb1a7abac0703",
+      "ref": "3f9419b297bce6d54f3b797e54c75ded4682fc43"
+    },
+    "source_registration": {
+      "path": "parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
+      "bytes": 5438,
+      "sha256": "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04",
+      "git_blob": "383dbf915818b66d1af24f6763aeaeff6179f386",
+      "ref": "a7ed9e1b87ec94ef3cf4e414d2243983dcab928e"
+    },
+    "actual_consumer": {
+      "path": "scripts/contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
+      "bytes": 19472,
+      "sha256": "753cf0d6cf23683f01a883bea6b09695e7a262974ebe62fd4a078289f1a77197",
+      "git_blob": "3f3d5a8acaf500396c17220f4ea8115d9f248a1a",
+      "ref": "a7ed9e1b87ec94ef3cf4e414d2243983dcab928e"
+    },
+    "original_manifest": {
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+      "bytes": 4455,
+      "sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+      "git_blob": "c78cec8ba09be8062ff13f640d716e181a7ebe89",
+      "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f"
+    },
+    "cycle": {
+      "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f",
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/cycle.json",
+      "bytes": 570312,
+      "sha256": "cdcb4534bb8db918aa5e0aa7a955f5e277b3f79d5f39c0499f9b2a4ab1dc1436",
+      "git_blob": "4fc4296f7e46a99bbb69b099aab0547cefdd4ac7"
+    },
+    "root_cycle_access": "Git tree metadata only; the 570312-byte cycle body was not read through the connector.",
+    "execution_access": "The actual callback returns the exact original signed run and only its verified cycle.json member from fixed Git, with bytes/SHA256/Git-blob checks. It does not fabricate a ZIP or claim the original ZIP was recovered or hash-verified.",
+    "scope": "Only original artifact registration 15726823904 matches. All other archive calls, including the independent 84-array captured-frame anchor, retain the original callback. Lazy installation follows the original import; scope exit restores the callback and retained aliases delegate to it.",
+    "evidence_file": "H040_fixed_sync105_original_native_cycle_delivery.json"
+  },
+  "reader": {
+    "actual_outer_and_inner": "Verify real future outer worker/plan/job and ORIGIN; verify the old 43df inner restart marker separately. Never synthesize an old job or call the actual outer plan an original request.",
+    "original_checks": "Reuse original physical and compact source, field, face, trial, accepted-prefix and Armijo checks; binary64 target compatibility uses the already registered strict signed-vector algorithm and evidence from the same verified actual ZIP.",
+    "quality_checks": "Verify recorded source identities, directions, actual energies/slope, saved Bq, predicted/actual decrease and ratio. Replay only scalar radius policy using actually recorded norm and mode; no historical matrix or runtime norm is claimed to have been reconstructed.",
+    "large_evidence": "Complete oversized audit remains artifact-only NPZ with a small repository summary containing raw-document and container byte counts and SHA256.",
+    "binding_limit": "The current inherited compact continuation contract expects the actual preceding readback to include its pending material trial. Bind only actual matching output; adapt a different real stop shape if and when it occurs."
+  },
+  "validation": {
+    "full_new_sources_read": true,
+    "original_source_functions_and_call_boundaries_read": true,
+    "source_adaptation_anchor_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "reversible_exact_source_changes": true,
+    "native_python_run": false,
+    "new_physical_execution": false,
+    "new_scientific_gate": false
+  },
+  "actual_H060_readback_execution": {
+    "run_id": 48076749001,
+    "job_id": 147513768924,
+    "source_commit": "e6a18786ee62a88932d9b66cf4924f73f7e07b38",
+    "last_observed_step": 6,
+    "status": "in_progress; no F51 cursor accepted yet"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:35:00Z"
+  }
+}

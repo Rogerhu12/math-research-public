@@ -1,0 +1,25 @@
+{
+  "schema": "q151-H040-return105-measured-model-quality-radius-policy-v1",
+  "legacy_worker": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "legacy_solver": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "poor_model_ratio": 0.25,
+  "good_model_ratio": 0.75,
+  "shrink_factor": 0.5,
+  "expand_factor": 2,
+  "boundary_fraction": 0.65,
+  "minimum_radius": 1e-8,
+  "maximum_radius": 100,
+  "scope": "Only directions first generated in the explicit future quality epoch receive this radius policy. All legacy pending directions retain the exact legacy radius update. Existing quality directions resume their saved unshifted-model curvature and policy. The original direction generator, candidate points, material integration, sequential line search, pose, Armijo, shell secants, contact tangent, stationarity and convergence thresholds are unchanged.",
+  "scientific_acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_change": 0.02,
+    "changed": false
+  },
+  "new_material_integrals_for_radius_decision": 0
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "q151-H040-fixed-sync105-original-native-cycle-access-v1",
+  "native_source": {
+    "run": "47094511658",
+    "case": "contact-h040-fixed-sync-L2-actual90-resume",
+    "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+    "receipt_path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+    "receipt_sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+    "artifact_id": 15726823904,
+    "zip_sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+    "zip_bytes": 1416413
+  },
+  "source_registration": {
+    "path": "parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
+    "bytes": 5438,
+    "sha256": "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04",
+    "git_blob": "383dbf915818b66d1af24f6763aeaeff6179f386"
+  },
+  "source_reader": [
+    "scripts/contact_source_path_inputs_4f20805d.py",
+    "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  ],
+  "actual_consumer": [
+    "scripts/contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
+    "753cf0d6cf23683f01a883bea6b09695e7a262974ebe62fd4a078289f1a77197"
+  ],
+  "original_manifest": {
+    "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f",
+    "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+    "bytes": 4455,
+    "sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+    "git_blob": "c78cec8ba09be8062ff13f640d716e181a7ebe89"
+  },
+  "immutable_member": {
+    "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f",
+    "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/cycle.json",
+    "bytes": 570312,
+    "sha256": "cdcb4534bb8db918aa5e0aa7a955f5e277b3f79d5f39c0499f9b2a4ab1dc1436",
+    "git_blob": "4fc4296f7e46a99bbb69b099aab0547cefdd4ac7"
+  },
+  "member": "cycle.json",
+  "scope": "Only the exact original native registration is served from its signed immutable cycle member; all other archive calls remain original."
+}
