@@ -114,6 +114,8 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ("clock","head","local","radial","trace","out"):p.add_argument("--"+k,type=Path)
     for k in ("bank","low-border","high-border","midpoint","inside","zero"):
-        p.add_argument("--"+k,type=Path,action="append",required=True)
+        p.add_argument("--"+k,type=Path,action="append",required=k not in ("inside","zero"))
     for k in ("first","end","which","slices"):p.add_argument("--"+k,type=int,required=True)
-    run(p.parse_args())
+    o=p.parse_args()
+    if o.which<0 and not (o.inside and o.zero):p.error("lower comparison requires both signed column and radial inputs")
+    run(o)
