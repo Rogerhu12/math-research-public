@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "cfce135aa384de36571d13f879a86d38c5660019",
+  "reviewed_commit": "c5468675bd0c11408e4498ad78c06ea6acfaaa9e",
   "entries": [
     {
-      "number": 1437,
-      "source": "notes/2026-12-08-the-complete-cm-endpoint-kernel-of-the-hamilton-derivative-and-the-hecke-eigensystem-on-the-uniformized-curve.md",
-      "source_blob": "f5db1b4c3c1af5fb8ffc9a887186305d7d56c8ac",
-      "result": "results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md",
-      "title": "完整CM端点核及原好Hecke系统的代数比较边界",
-      "summary": "对原Hamilton分布证明真实Busemann换基、全边界支撑和一个hyperbolic元的无穷线性独立Cauchy轨道。每个小环带的留数恰为实际shadow质量，因而整个Cauchy微分不在任何有限Cp(z)代数扩张中；p换位后的proper曲线判别式2p，其全好Hecke的原E300系统在H1及所指定有限constant/Tate过滤中均为零。保留单一CM点对特殊值的可能算术公式；这些边界不决定原导数非零。"
+      "number": 1438,
+      "source": "notes/2026-12-08-the-single-rank-one-pair-in-the-complete-quartic-dyadic-moment-and-its-gaussian-ray.md",
+      "source_blob": "4fed9223799d1c7a2a67256fde4013ee1a1a2e36",
+      "result": "results/R1438-the-single-rank-one-pair-in-the-complete-quartic-moment-and-the-two-period-gaussian-ray.md",
+      "title": "完整四次旧平移的单一秩一矩及真实Gaussian两期",
+      "summary": "在正确B3∞的E−200模型，精确Bushnell–Henniart二进二维J型与三进四维division型给全未投影principal pushforward唯一ν=Ωκ⁻¹，投影范数平方1/3；primitive因子E−50、E100严格解析秩一，整个原奇log矩在所有充分大惯素非零。正密度p≡5 mod24的Gaussian ray在所有旧位的真实返回标量均为+1，故全向量f(d+2)=f(d)，全部中央环、两端及Busemann权给完整式(6)。原偶矩M0仍待证明跨素数非零，未以奇矩或两期替代目标。"
     }
   ]
 }
