@@ -1,6 +1,8 @@
 """Release the two jointly shared marked shape coordinates while preserving a common area normalization."""
 import numpy as np
 from return_jets import Retract,invariants,variation
+from coupled_quotient import raw_basis
+from fixed_mark_charts import clock
 
 
 def form(a,b):
@@ -45,11 +47,15 @@ class SharedShapeReturn:
         return 2*np.einsum('pa,paci,pi->pc',e,U[:,1:3],ray)
 
     def direction(self,z,C,beta):
-        W,V=self.st.actual_direction(z,C)
-        return W,V+np.einsum('pjdi,d->pji',self.common_columns(z),beta)
+        # Raw shape and its two shared columns have the same six affine response jets.
+        W=self.st.fields(z)
+        raw=sum(w*C[i] for i,w in clock(self.st.t,self.st.nt))[:3]
+        a=self.st.P@raw.ravel()+self.R[:,:2]@beta
+        V=raw_basis(z,self.st.b)@raw.T+np.einsum('pjci,c->pji',self.st.affine(W),a)
+        return W,V
 
-    def returned(self,C,beta,h,iterations=4):
-        W,V=self.direction(self.st.mesh,C,beta);Y=W+h*V
+    def correction(self,W,V,beta,h,iterations=4):
+        Y=W+h*V
         target=self.target+h*np.r_[beta,0.]
         form(target[0],target[1])
         op=Retract(Y,self.b,self.scale);a=np.zeros(3);smallest=np.inf
@@ -62,7 +68,13 @@ class SharedShapeReturn:
         Y=op.apply(self.R@a);v,_=invariants(Y,self.sh)
         residue=float(abs(v-target).max())
         if residue>2e-9:raise ArithmeticError(('physical common shape difference or fixed-area return residual',residue))
+        info=dict(residual=residue,min_jacobian_singular_value=smallest,returned_shape=form(v[0],v[1]).tolist(),log_area=float(v[2]))
+        return self.R@a,info
+
+    def returned(self,C,beta,h,iterations=4):
+        W,V=self.direction(self.st.mesh,C,beta)
+        c,info=self.correction(W,V,beta,h,iterations)
         def at(z):
             X,dX=self.direction(z,C,beta)
-            return Retract(X+h*dX,self.b,self.scale).apply(self.R@a)
-        return at,dict(residual=residue,min_jacobian_singular_value=smallest,returned_shape=form(v[0],v[1]).tolist(),log_area=float(v[2]))
+            return Retract(X+h*dX,self.b,self.scale).apply(c)
+        return at,info
