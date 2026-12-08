@@ -1,0 +1,12 @@
+{
+  "source": "1c44671f2d8bdc7ee94a9fc459d57929dfc929b0",
+  "original_sites": 16114161956,
+  "new_wings": 16121649156,
+  "actual_two_contact_seam": 16123997385,
+  "boundary_regions": 47963308284,
+  "visibility_cone_evaluator": "318b2b2cd04520ce58b32351bd8439737c6e78e9",
+  "source_uncertainties": "All accepted test centers have an integer two-site full-core-cover certificate; material indices remain those of the same frozen core and its physical wings.",
+  "R": 0.49,
+  "r": 0.482,
+  "D0": 4.82
+}
