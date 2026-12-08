@@ -1,0 +1,13 @@
+# The conformal correction of the six-exchange torus target
+
+For the actual frozen target $H$ and a periodic scalar $u$ we used the new target $h=e^{2u}H$. Write the Gaussian curvature as $K$ and the material area density as $a$. The two identities are
+$$
+ K_h=e^{-2u}(K-\Delta_Hu),\qquad K_h\,dA_h=(K-\Delta_Hu)\,dA_H.
+$$
+Every eigenvalue log of the comparison of a world tensor $G_t$ to $H$ changes by exactly $-2u$. Spatial shape anisotropy, marked Hodge periods, and the three-dimensional world surface are preserved by this target operation. On the training sites we imposed $|K-\Delta_Hu|\le .948^{-2}(1+2u)$, a sufficient pointwise condition for the required curvature bound. We also required the integral of $(K-\Delta_Hu)dA_H$ on the original positive-curvature region to exceed $4\pi$. This is a sufficient test for that necessary positive-curvature budget. It does not assume that the original sign region persists.
+
+The true Laplacian was formed from the original Fourier metric, including the two first-order drift terms. All 48 actual tensors at all 3072 saved material points were used in a minimax problem over a common scalar. The first basis had 31 independent material source profiles for a Poisson solve and a free additive constant. The first spatial representation used 116 by 62 degree-five periodic controls. Its held-out peak relative tensor error reached 0.68715. The second used 183 by 93 periodic controls. On its training sets all constraints held to a maximum arithmetic residual of $1.1\times10^{-12}$. Its maximum log deviation against the world tensors was 0.24919780, with relative error 0.28299578. Before correcting the target the corresponding errors were 0.14698094 and 0.13884301.
+
+Independent evaluation on 383 by 199 material sites gave curvature from −1.2701523 to 1.2931714, outside $[-.948^{-2},.948^{-2}]$, and integrated positive curvature 40.77979. A separate 90-percent flattening step gave a curvature range of [−0.97943,0.95126] on this grid, but its integrated positive curvature fell to 4.69555. Neither candidate is a common metric for the physical family. Finite samples do not certify curvature over the continuous target.
+
+Native run 48083472392, job 147537485213, artifact 16177223512, 350793 bytes, SHA256 b86e29290917dd70371c1e0065b91b3a50955b3f05fc643352dad1e6c4b00284. The artifact contains the complete final controls and original defining Fourier coefficients. [Physical parent and actual finite-error obstructions](./R940-six-physical-torus-exchanges-improve-the-largest-registered-error-but-both-frozen-targets-fail-on-intrinsic-discs.md)
