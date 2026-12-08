@@ -7,7 +7,7 @@ from scipy.linalg import solve
 from numpy.polynomial.legendre import leggauss
 import balanced as bal
 import scalar_graph as G
-from sections import local,signed_witness
+from sections import local,signed_witness,log_metric
 TAU=2*np.pi
 floor=1e-4
 gl,gw=leggauss(12);gl=(gl+1)/2;gw=gw/2
@@ -183,7 +183,7 @@ def main():
     for n,nq,nu,qwork,steps in [(65,129,49,75,2),(97,193,83,111,1)]:
         knots=grid(nq);q=sizes(qwork);u=np.arange(nu)*TAU/nu
         init=Density(models[0],n,knots)
-        stats=[];table.append(stats);XX=[]
+        stats=[];table.append(stats);XX=[];grams=[]
         for t,m in enumerate(models):
             den=init if t==0 else Density(m,n,knots,init)
             fit=Compare(models[0],m,init,den,u,q)
@@ -203,13 +203,14 @@ def main():
             print('complete positive hard-ring area registration',n,t,before,history,final,flush=True)
             if n==97:
                 np.savez_compressed(out/f'whole-registered-phase-{t}.npz',u=u,q=q,six=W.astype(np.float32),material_map=mapping.astype(np.float32),beta=coef[t])
-            XX.append(W[:,:,0,:].copy())
+            XX.append(W[:,:,0,:].copy());grams.append(local(W)[0])
             (out/'whole-area-registered-work.json').write_text(json.dumps(dict(levels=table,controls=coef.tolist()),indent=1))
-        qa=np.arange(0,len(q),max(1,len(q)//20));ia=np.arange(0,len(u),max(1,len(u)//44))
+        qa=np.unique([np.argmin(abs(signed(q-TAU*k/32))) for k in range(32)]);ia=np.arange(0,len(u),max(1,len(u)//44))
+        whole_log=max(float(log_metric(a,b).max()) for i,a in enumerate(grams) for b in grams[:i])
         endpoints=[x[np.ix_(qa,ia)].reshape(-1,3) for x in (XX[0],XX[-1])]
         pro=[signed_witness(*endpoints,ss) for ss in (1,-1)]
         ring=[x[0,ia] for x in (XX[0],XX[-1])];pr=[signed_witness(*ring,ss) for ss in (1,-1)]
-        stats.append(dict(marked=min(a['lower'] for a in pro)/2.6701439,hard_only=min(a['lower'] for a in pr)/2.6701439,witness=pro))
-        print('genuine newly registered movement',n,stats[-1]['marked'],stats[-1]['hard_only'],flush=True)
+        stats.append(dict(pairwise_log=whole_log,marked=min(a['lower'] for a in pro)/2.6701439,hard_only=min(a['lower'] for a in pr)/2.6701439,witness=pro))
+        print('genuine newly registered movement',n,stats[-1]['marked'],stats[-1]['hard_only'],'pairwise metric',whole_log,flush=True)
         (out/'whole-area-registered-work.json').write_text(json.dumps(dict(levels=table,controls=coef.tolist()),indent=1))
 if __name__=='__main__':main()
