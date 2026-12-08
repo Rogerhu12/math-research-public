@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1449（原二变量行的条件对数恒等式与不交换分布关系）**。对E−648、E−200、E225的同一真实二变量theta源，完整三进两图与27点投影给坏Sha假设下的整余变量对数恒等式，并保留三个秩零中心常数。全72/360维theta Schur标量和完整germ给四个不交换算子的真实测度关系，继而得到每个群词及更多相似矩阵的分布律。所有q分母以所需射线幂清除，群仍在U₂(O_K[1/p])；新算子的轴可稠密，但一个指定坏测试的有序轴在根处至多12t₀条，不能据此推出原首导无穷非零。[完整证明](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md)。
+
 - **R1448（有限分裂标记层的整同余指数与完整旧空间消失）**。完整旧角色的每一条真标记旗均与原f₀整个旧空间正交。对每个直和项只改变一个split素的有限直和，积分Galois迹和DFG固定旧层的整变形隔离给p^D e₀属于整好Hecke代数，D为各素v_p(ℓ−1)+v_p((ℓ+1)²−aℓ²)的最大值，与旗深及直和项数无关。真实inertia理想的互斥支撑保证取最大而非求和；应用后新Hecke指数可能引入其他split除子与更深旗，仍需控制全部估值，主目标未完成。[完整证明](results/R1448-the-integral-congruence-index-at-finitely-many-marked-split-places.md)。
 
 - **R1447（单辅助分裂素第一球上的完整原积分滤器）**。双二次域的相容范数射线素给同一辅助split素的两个真实非轴标记，全部旧态保留，q−1完整非主角色平均给原M₀系数单位。固定norm7共轭产生同一真实轨的连续标记段，有理滤器精确消去前H个完整六角项，尾估值至少6(H+1)r−log_p(6(H+1))−v_pP_H(1)。q≤C^{H+1}p^{2084(r+1)}且测试系数height O(H²)，H≈√r时若M₀=0则滤后完整周期精度/log_pq无界；所得周期本身仍缺足够算术下界，主目标未完成。[完整证明](results/R1447-the-full-first-sphere-filter-at-one-split-prime-for-the-original-integral.md)。

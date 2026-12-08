@@ -37,3 +37,9 @@
 完整旧角色的每一条真标记旗均与原f₀整个旧空间正交。对每个直和项只改变一个split素的有限直和，积分Galois迹和DFG固定旧层的整变形隔离给p^D e₀属于整好Hecke代数，D为各素v_p(ℓ−1)+v_p((ℓ+1)²−aℓ²)的最大值，与旗深及直和项数无关。真实inertia理想的互斥支撑保证取最大而非求和；应用后新Hecke指数可能引入其他split除子与更深旗，仍需控制全部估值，主目标未完成。[完整证明](results/R1448-the-integral-congruence-index-at-finitely-many-marked-split-places.md)。
 
 实际同步：2026-12-08 22:13:25 UTC，Actions run 48173968966 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f922d0f85d297c9f902e2cb7d3dc6a93774c4854**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1449：原二变量行的条件对数恒等式与不交换分布关系
+
+对E−648、E−200、E225的同一真实二变量theta源，完整三进两图与27点投影给坏Sha假设下的整余变量对数恒等式，并保留三个秩零中心常数。全72/360维theta Schur标量和完整germ给四个不交换算子的真实测度关系，继而得到每个群词及更多相似矩阵的分布律。所有q分母以所需射线幂清除，群仍在U₂(O_K[1/p])；新算子的轴可稠密，但一个指定坏测试的有序轴在根处至多12t₀条，不能据此推出原首导无穷非零。[完整证明](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md)。
+
+实际同步：2026-12-08 22:42:19 UTC，Actions run 48179172018 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **19cfcde6747036aa6e0630f352e31e1a3b61e7d9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
