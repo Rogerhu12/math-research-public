@@ -33,21 +33,23 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 第70：原SS系数为指定second-kind/Serre对偶配对；两study类型的真实Weil函数值保原local类全阶。普通Frobenius单位范数1，惰性LT首位恰为深 $p(p+1)-1$ 的显式Kummer单位；固定Pell单位不能冒充该原eigensection。原非零仍未证。 提交 d65c2144e936e9344aec4f693dffbd10ab4d061d。
 
-第71：真原CM/H90量是compact算术Singer曲线上的无分歧 $\mu_p$ torsor；第二真frame torsor杯积给非constant $H^1(\mathbf Q,J)[p]$，同q时为零。其good Hecke特征恰 $l+1$，由 $T_7=8$ 严格排除两原E投影；不提供通常主部结论。 本提交。
+第71：真原CM/H90量是compact算术Singer曲线上的无分歧 $\mu_p$ torsor；第二真frame torsor杯积给非constant $H^1(\mathbf Q,J)[p]$，同q时为零。其good Hecke特征恰 $l+1$，由 $T_7=8$ 严格排除两原E投影；不提供通常主部结论。 提交 f0f3aedfd0440ff767dc4d6bf803f2aa667fe812。
+
+第72：每H以同一 $H+4$ 个真实Gaussian三次算子，全球A-矩阵像恰原逐p-unit整格；基线亦有精确全局表示。参数log-height $O(H)$、entries $O(H^2)$，实际有限原像可取 $O(H^3)$ 高度。算子随H变，未给兼容无穷tuple或原类无界素支撑。 本提交。
 
 ## 当前研究与缺口
 
-root继续实际增量类的无界支撑、共同小算子后的全有限处分母预算；预先固定的解析函数与可变局部preimage不能互换。original已把原SS系数读为指定Serre对偶，并在两study类型用真正Weil单位保全局部阶，继续原Robert probes。literature正在换成含真实p标和非恒定权的Siegel cup，核其signed level-raised E分量；纯旧Pell单位的Eisenstein cup在原E上已被杀。global维护[标准数学缺口](GAPS.md)。当前仍是同一原非消失前件的实际读取与排除，未取得新的成功研究p。
+root已将每H的所有局部条件写为同一真实A-矩阵，继续该实际增量类的无界支撑、共同小算子后的全有限处分母预算；预先固定的解析函数与可变局部preimage不能互换。original已把原SS系数读为指定Serre对偶，并在两study类型用真正Weil单位保全局部阶，继续原Robert probes。literature正在换成含真实p标和非恒定权的Siegel cup，核其signed level-raised E分量；纯旧Pell单位的Eisenstein cup在原E上已被杀。global维护[标准数学缺口](GAPS.md)。当前仍是同一原非消失前件的实际读取与排除，未取得新的成功研究p。
 
 ## 同步与规则
 
-native实际pull/rebase：d65c2144e936e9344aec4f693dffbd10ab4d061d @2026-12-08 11:11:52 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
+native实际pull/rebase：ad8411b9b9c232e01f5f18274adec845bbe177e0 @2026-12-08 11:33:40 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
-source-sync35成功，root已读完整7379B log：公795bbe83ddecafb6b24386254658f6b5aedfba17 @10:58:05、私553554c9acaf9d416af8e668b53f8ad240f70ac0 @10:59:56 UTC（2026-12-08）；run48044885327/job147403368673，两树clean、三pin无变。[完整回执和恢复记录](notes/source-sync35-and-sparse-index-recovery-20261208.md)。下一私库actual pull最迟11:59 UTC前。
+source-sync35成功，root已读完整7379B log：公795bbe83ddecafb6b24386254658f6b5aedfba17 @10:58:05、私553554c9acaf9d416af8e668b53f8ad240f70ac0 @10:59:56 UTC（2026-12-08）；run48044885327/job147403368673，两树clean、三pin无变。[完整回执和恢复记录](notes/source-sync35-and-sparse-index-recovery-20261208.md)。下一私库actual pull最迟11:59 UTC前。11:25 native及共享API再度中断，完整稿保全后续交。
 
 H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
-- public_read_commit: d65c2144e936e9344aec4f693dffbd10ab4d061d
-- public_pull_observed_utc: 2026-12-08 11:11:52 UTC
+- public_read_commit: ad8411b9b9c232e01f5f18274adec845bbe177e0
+- public_pull_observed_utc: 2026-12-08 11:33:40 UTC
 - private_read_commit: 553554c9acaf9d416af8e668b53f8ad240f70ac0
 - private_pull_observed_utc: 2026-12-08 10:59:56 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2

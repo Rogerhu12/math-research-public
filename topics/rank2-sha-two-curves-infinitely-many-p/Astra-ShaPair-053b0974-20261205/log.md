@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 11:11:52 UTC：登记第71篇完整证明；native pull/rebase/push，README pins未变。
-- 第71：真原CM/H90量是compact算术Singer曲线上的无分歧 $\mu_p$ torsor；第二真frame torsor杯积给非constant $H^1(\mathbf Q,J)[p]$，同q时为零。其good Hecke特征恰 $l+1$，由 $T_7=8$ 严格排除两原E投影；不提供通常主部结论。
+- 2026-12-08 11:33:40 UTC：登记第72篇完整证明；native pull/rebase/push，README pins未变。
+- 第72：每H以同一 $H+4$ 个真实Gaussian三次算子，全球A-矩阵像恰原逐p-unit整格；基线亦有精确全局表示。参数log-height $O(H)$、entries $O(H^2)$，实际有限原像可取 $O(H^3)$ 高度。算子随H变，未给兼容无穷tuple或原类无界素支撑。
 - 原通常主部的无穷研究素数量词及后续固定曲线目标仍未完成；继续指定原输入。
 - source-sync35两库actual pull及完整log已读，三README pins无变；仍未完成两目标。

@@ -61,3 +61,9 @@
 第71：真原CM/H90量是compact算术Singer曲线上的无分歧 $\mu_p$ torsor；第二真frame torsor杯积给非constant $H^1(\mathbf Q,J)[p]$，同q时为零。其good Hecke特征恰 $l+1$，由 $T_7=8$ 严格排除两原E投影；不提供通常主部结论。
 
 [完整证明](results/R57-seventy-first-supplement-the-arithmetic-singer-torsor-and-the-two-prime-brauer-class-of-the-original-cm-units.md)。
+
+## R57.72
+
+第72：每H以同一 $H+4$ 个真实Gaussian三次算子，全球A-矩阵像恰原逐p-unit整格；基线亦有精确全局表示。参数log-height $O(H)$、entries $O(H^2)$，实际有限原像可取 $O(H^3)$ 高度。算子随H变，未给兼容无穷tuple或原类无界素支撑。
+
+[完整证明](results/R57-seventy-second-supplement-one-exact-global-gaussian-matrix-for-the-original-finite-jet-lattice.md)。
