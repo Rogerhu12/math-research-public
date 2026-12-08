@@ -5,3 +5,22 @@
 The preceding retirement history remains intact in `2026-12-07-generated-actions-retirement.md`. This note continues its administrative record without rewriting it.
 
 The owned workflow `.github/workflows/larger-6b811939-admin6-native-restore.yml` now verifies pure source a48cb1de3171b1a9fc429de93e6af31d298e2f2b (7829B), alongside the unchanged original six-generator9a08899f and verifier99b23804. Its explicit snapshot is30534580f4f50fa3c1cb38619f6a5671f19d6275. It prepares five ended identity tables and an extension of the existing locked reader in temporary files, checks all five complete predecessors and corrupt-input refusals, then runs the complete original six-inventory old/new/mixed Node/Python budget with that extended reader. It first makes an actual partial clone/pull and checks all three rule blobs immediately. The five source inventories are unchanged until the actual native return and live edit preimages are reviewed.
+
+## Complete native return and lossless publication
+
+Run48091915744/job147567541187 completed at15:19:07Z after a real partial-clone pull at15:18:58Z, headb579b7ca6cd75a97ef6cda94eb4f21bad9eb1914, with unchanged root/topic/definition rules. The five new full predecessors411500B and all1184 rows restored byte-for-byte. All five corrupt inputs were rejected. The same extended reader then passed the unchanged original six-inventory budget:453177B, three whole archives239263B, ret65's20962B intermediate and22914B actual Python archive, old/new/mixed modes and eight more corrupt-input rejections. Root's independently generated six output files match every native byte count and Git blob identity.
+
+Only the specified historical file-identity arrays are represented. Ret44/45/46/47 have265/152/189/405 rows. Ret48 has96 current records,35 transitive sources,21 original q095-package records,10 critical inputs and11 complete sources. Every boolean, nested role/path list, typed value, order, unrecoverable q095 status, historical identity and all nonselected scientific fields remains exact. The reader recognizes only eleven locked whole predecessors and returns their original compact JSON line after full bytes/SHA256/Git verification. No new numeric producer ran.
+
+Actual review of280 delivery objects and276 recovery/provenance source bodies found no executable consumer of these five contemporary identities. Four generic readers were inspected through their actual selection contracts. Citations to earlier77370/91039/94367/97965/97482-byte inventories remain intact; they identify different historical objects, including retention51's early ret48 binding. No consumer, source selection or historical recovery reference is silently redirected. Live preimages were checked against the native-tested30534580 snapshot and current main before mutation.
+
+|Path relative to topic|Before bytes|After bytes|
+|---|---:|---:|
+|computations/resume-20261127-retention44-source-input-registry.json|75966|43985|
+|computations/resume-20261127-retention45-source-input-registry.json|74110|38409|
+|computations/resume-20261127-retention46-source-input-registry.json|77070|39423|
+|computations/resume-20261127-retention47-source-input-registry.json|95661|54716|
+|computations/legacy-fine-design-comparison-retention-48-source-input-registry.json|88693|41474|
+|scripts/restore_inline_review_identity_columns.mjs|5069|6241|
+
+Functional net change−192321B. This saving is counted once; the preceding six-inventory batch is not counted again. All science and unfinished original responsibilities are retained.
