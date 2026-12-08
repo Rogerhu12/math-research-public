@@ -15,3 +15,5 @@
 双二次域的相容范数射线素给同一辅助split素的两个真实非轴标记，全部旧态保留，q−1完整非主角色平均给原M₀系数单位。固定norm7共轭产生同一真实轨的连续标记段，有理滤器精确消去前H个完整六角项，尾估值至少6(H+1)r−log_p(6(H+1))−v_pP_H(1)。q≤C^{H+1}p^{2084(r+1)}且测试系数height O(H²)，H≈√r时若M₀=0则滤后完整周期精度/log_pq无界；所得周期本身仍缺足够算术下界，主目标未完成。[完整证明](results/R1447-the-full-first-sphere-filter-at-one-split-prime-for-the-original-integral.md)。
 
 实际同步：2026-12-08 22:00:22 UTC，Actions run 48169239183 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d8ece5c8a53dc34e78acfe2a1141c55a0aef4fc3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 22:00:27 UTC，Actions run 48169239183 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ddac840be741de728658f49a4d93f055226eaea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
