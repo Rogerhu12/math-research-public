@@ -7,6 +7,7 @@ from replaying their former native experiments.
 """
 import hashlib,json,os,re,subprocess,sys,time
 from decimal import Decimal
+from collections import Counter
 from pathlib import Path
 
 PROJECT="topics/visible-flex-new-mechanism"
@@ -22,11 +23,13 @@ def safe(text):
     if AUTH:text=text.replace(AUTH,"[redacted]")
     return text
 
-def git(args,data=None,allow_failure=False):
+def git(args,data=None,allow_failure=False,env_extra=None):
     cmd=["git"]
     if AUTH:cmd+=["-c","credential.helper=","-c","http.https://github.com/.extraheader=AUTHORIZATION: basic "+AUTH]
     began=time.monotonic();print("NATIVE_GIT_BEGIN",args[0],flush=True)
-    p=subprocess.run(cmd+args,input=data,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=600)
+    env=dict(os.environ)
+    if env_extra:env.update(env_extra)
+    p=subprocess.run(cmd+args,input=data,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=600,env=env)
     print("NATIVE_GIT_END",args[0],p.returncode,round(time.monotonic()-began,3),flush=True)
     if p.returncode and not allow_failure:
         raise RuntimeError("git "+args[0]+" failed: "+safe(p.stderr.decode(errors="replace"))[:1200])
@@ -79,56 +82,81 @@ def compact_again(data):
 
 SIZE_BY_SHA={}
 TOPIC_ENTRIES=[]
+BASELINE_ENTRIES=None
+BASELINE_BYTES=None
+BASELINE_COMMIT=None
 
-def prime_topic_size_cache(ref):
-    global TOPIC_ENTRIES
-    # Tree API metadata supplies sizes without materializing every promised blob.
-    # ls-tree -l on a partial clone would fetch thousands of unrelated objects.
-    tree=outgit(["rev-parse",ref+":"+PROJECT]).decode().strip()
-    endpoint="repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/trees/"+tree+"?recursive=1"
-    for attempt in range(3):
-        if attempt:
-            pause=720 if b"403" in p.stderr or b"rate limit" in p.stderr.lower() else 30
-            print("NATIVE_METADATA_BACKOFF_SECONDS",pause,flush=True)
-            for _ in range(pause//30):time.sleep(30)
-        p=subprocess.run(["gh","api",endpoint],capture_output=True,timeout=120)
-        if p.returncode==0:break
-    if p.returncode:raise RuntimeError("Topic tree metadata unavailable: "+safe(p.stderr.decode(errors="replace"))[:600])
-    data=json.loads(p.stdout)
-    if data.get("truncated"):raise ArithmeticError("A truncated tree cannot establish the directory size")
-    TOPIC_ENTRIES=data["tree"]
-    count=0
-    for entry in data["tree"]:
-        if entry["type"]=="blob":
-            size=entry.get("size")
-            if not isinstance(size,int):raise ArithmeticError("Missing exact blob size")
-            SIZE_BY_SHA[entry["sha"]]=size;count+=1
-    print("NATIVE_EXACT_TOPIC_TREE_METADATA",tree,count,flush=True)
-
-def tree_bytes(ref):
-    # No -l: only tree metadata, never a lazy blob download for unchanged files.
+def raw_topic_entries(ref):
+    # Only names, modes, and object identities: no -l and no unrelated blob reads.
     raw=outgit(["ls-tree","-rz",ref,"--",PROJECT])
-    shas=[]
+    result={}
     for record in raw.split(b"\0"):
         if not record:continue
         meta,path=record.split(b"\t",1)
         mode,kind,sha=meta.split()
-        if kind==b"blob":shas.append(sha.decode())
-    missing=sorted(set(shas)-set(SIZE_BY_SHA))
-    if missing:
-        # All changed staged blobs exist locally. Suppress lazy fetching so an
-        # unexpected remote object cannot turn a size check into a large read.
-        env=dict(os.environ);env["GIT_NO_LAZY_FETCH"]="1"
-        p=subprocess.run(["git","cat-file","--batch-check=%(objectname) %(objecttype) %(objectsize)"],
-            input=("\n".join(missing)+"\n").encode(),capture_output=True,env=env,timeout=120)
-        if p.returncode:raise RuntimeError("Local changed-blob size check failed")
+        if kind==b"blob":result[path.decode()]=sha.decode()
+    return result
+
+def ensure_blob_sizes(shas):
+    selected=sorted(set(shas)-set(SIZE_BY_SHA))
+    if not selected:return
+    def inspect(ids):
+        p=git(["cat-file","--batch-check=%(objectname) %(objecttype) %(objectsize)"],
+            data=("\n".join(ids)+"\n").encode(),env_extra={"GIT_NO_LAZY_FETCH":"1"})
         for line in p.stdout.splitlines():
             parts=line.decode().split()
             if len(parts)==3 and parts[1]=="blob":SIZE_BY_SHA[parts[0]]=int(parts[2])
-        if set(shas)-set(SIZE_BY_SHA):
-            prime_topic_size_cache(ref)
-    if set(shas)-set(SIZE_BY_SHA):raise ArithmeticError("Incomplete size metadata")
-    return sum(SIZE_BY_SHA[sha] for sha in shas)
+    inspect(selected)
+    missing=[sha for sha in selected if sha not in SIZE_BY_SHA]
+    # The ordinary partial-clone promisor protocol fetches only the specifically
+    # selected changed blobs or dated old parameter definitions. No API endpoint,
+    # token identity switch, whole topic checkout, or old scientific rerun.
+    for start in range(0,len(missing),64):
+        batch=missing[start:start+64]
+        git(["fetch","--filter=blob:none","--no-tags","--no-write-fetch-head","--stdin","origin"],
+            data=("\n".join(batch)+"\n").encode())
+        inspect(batch)
+    absent=[sha for sha in selected if sha not in SIZE_BY_SHA]
+    if absent:raise ArithmeticError(("Selected blob metadata incomplete",len(absent)))
+    print("NATIVE_SELECTED_BLOB_SIZES",len(selected),sum(SIZE_BY_SHA[s] for s in selected),flush=True)
+
+def initialize_exact_baseline(cfg):
+    global BASELINE_ENTRIES,BASELINE_BYTES,BASELINE_COMMIT
+    BASELINE_COMMIT=cfg["exact_size_baseline_commit"];BASELINE_BYTES=cfg["exact_size_baseline_bytes"]
+    if not re.fullmatch(r"[0-9a-f]{40}",BASELINE_COMMIT) or not isinstance(BASELINE_BYTES,int):
+        raise ArithmeticError("Invalid pinned exact tree-size baseline")
+    probe=git(["cat-file","-e",BASELINE_COMMIT+"^{tree}"],allow_failure=True,
+        env_extra={"GIT_NO_LAZY_FETCH":"1"})
+    if probe.returncode:
+        git(["fetch","--filter=blob:none","--depth=1","--no-tags","--no-write-fetch-head","origin",BASELINE_COMMIT])
+    BASELINE_ENTRIES=raw_topic_entries(BASELINE_COMMIT)
+    if not BASELINE_ENTRIES:raise ArithmeticError("The actual exact baseline tree is absent")
+    print("NATIVE_EXACT_SIZE_BASELINE",BASELINE_COMMIT,BASELINE_BYTES,len(BASELINE_ENTRIES),flush=True)
+
+def prime_topic_size_cache(ref):
+    global TOPIC_ENTRIES
+    entries=raw_topic_entries(ref)
+    prefix=PROJECT+"/"
+    selected={p:s for p,s in entries.items()
+        if p.startswith(prefix+"computations/") and p.endswith(".json")
+        and re.search(r"2026120[1-6]",p)}
+    ensure_blob_sizes(selected.values())
+    TOPIC_ENTRIES=[dict(type="blob",path=p[len(prefix):],sha=s,size=SIZE_BY_SHA.get(s))
+        for p,s in entries.items()]
+    print("NATIVE_OLD_DECEMBER_PARAMETER_SELECTION",len(selected),
+        sum(SIZE_BY_SHA[s] for s in selected.values()),flush=True)
+
+def tree_bytes(ref):
+    if BASELINE_ENTRIES is None:raise ArithmeticError("No exact pinned baseline")
+    entries=raw_topic_entries(ref)
+    difference=Counter(entries.values())
+    difference.subtract(Counter(BASELINE_ENTRIES.values()))
+    difference={s:n for s,n in difference.items() if n}
+    ensure_blob_sizes(difference)
+    result=BASELINE_BYTES+sum(n*SIZE_BY_SHA[s] for s,n in difference.items())
+    if result<0:raise ArithmeticError("Invalid exact tree delta")
+    print("NATIVE_EXACT_TOPIC_SIZE_FROM_GIT_DELTA",ref,result,len(difference),flush=True)
+    return result
 
 def check_rules(cfg,old=None):
     now=outgit(["rev-parse","HEAD"]).decode().strip()
@@ -151,7 +179,9 @@ def main():
     trigger=os.environ["GITHUB_SHA"];note_path=PROJECT+"/notes/2026-12-08-preserve-all-earlier-december-json-parameters-without-layout-whitespace.md"
     fixed=["README.md",PROJECT+"/README.md",PROJECT+"/HANDOFF.md",PROJECT+"/log.md",note_path,cfg["source_script"],cfg["configuration_path"]]
     receipt=dict(status="started",run=os.environ["GITHUB_RUN_ID"],trigger=trigger,source_blob=byte_hash(source_raw),
-        config_sha256=hashlib.sha256(cfg_raw).hexdigest(),no_old_scientific_task_repeated=True)
+        config_sha256=hashlib.sha256(cfg_raw).hexdigest(),no_old_scientific_task_repeated=True,
+        exact_size_baseline_commit=cfg["exact_size_baseline_commit"],exact_size_baseline_bytes=cfg["exact_size_baseline_bytes"],
+        no_github_rest_metadata_request=True,no_credential_identity_change=True)
     (OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
     git(["config","user.name","Astra research maintenance"])
     git(["config","user.email","astra-research-maintenance@users.noreply.github.com"])
@@ -160,6 +190,7 @@ def main():
     git(["checkout","-B","main","FETCH_HEAD"])
     git(["sparse-checkout","set","--no-cone","--stdin"],data=("\n".join("/"+x for x in fixed)+"\n").encode())
     check_rules(cfg,trigger)
+    initialize_exact_baseline(cfg)
     attempts=0
     while True:
         attempts+=1;before=outgit(["rev-parse","HEAD"]).decode().strip()
@@ -202,7 +233,7 @@ def main():
             f"原生run {os.environ['GITHUB_RUN_ID']}，触发{trigger}，源blob {byte_hash(source_raw)}，"
             f"配置SHA256 {hashlib.sha256(cfg_raw).hexdigest()}。"
             "每个旧/新blob、SHA256和字节数，以及跳过文件，保存在同一原生回执。"
-            "全题总字节以真实git树的API大小元数据计算，未通过partial clone惰性取全库blob。\n")
+            "全题总字节以已核c3ea4f6c树198258432B为基线，加真实git树逐blob差量；只取变化blob及指定旧JSON，没有REST元数据请求、身份切换或全库blob下载。\n")
         Path(note_path).parent.mkdir(parents=True,exist_ok=True)
         Path(note_path).write_text(note);changed.append(note_path)
         handoff=Path(PROJECT+"/HANDOFF.md");h=handoff.read_text()
@@ -238,6 +269,7 @@ def main():
                 "公开最近成功的终端 pull／双 README 检查为 **"+stamp+" / "+head+"**。",h,count=1)
             handoff.write_text(h);git(["add","--sparse",str(handoff)]);git(["commit","--amend","--no-edit"])
             check_rules(cfg,head)
+            if tree_bytes("HEAD")>=cfg["maximum_topic_bytes"]:raise ArithmeticError("Rebased topic exceeds the exact size gate")
             retry=git(["push","origin","HEAD:main"],allow_failure=True)
             if retry.returncode==0:
                 receipt.update(status="completed",pushed_commit=outgit(["rev-parse","HEAD"]).decode().strip(),

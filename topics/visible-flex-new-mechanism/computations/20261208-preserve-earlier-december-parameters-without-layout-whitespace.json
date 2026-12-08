@@ -11,5 +11,10 @@
   "malformed_originals_preserved": true,
   "ordinary_fast_forward_skip_ci_commits_only": true,
   "host_repair": "Create the newly sparse absent notes directory before writing the maintenance receipt; no scientific task rerun.",
-  "quota_recovery": "The native personal API first failed at 2026-12-08 18:48:53 UTC. Resume after more than twelve minutes; any further 403 gets at least 720 seconds before another metadata request. True git pulls continue independently."
+  "quota_recovery": "Do not retry the failed REST topic-tree request or switch credential identities. Use the already certified exact topic byte count at c3ea4f6c, real ordinary git tree differences, and only the selected changed/old-parameter blobs through the existing partial-clone promisor protocol. Every JSON token remains exact; only layout changes.",
+  "exact_size_baseline_commit": "c3ea4f6c5133d83f49a071373c49818e43fbef68",
+  "exact_size_baseline_bytes": 198258432,
+  "exact_size_baseline_native_run": 48121923779,
+  "exact_size_baseline_native_job": 147674542311,
+  "native_followup_reason": "The preceding maintenance attempt exhausted three 720-second-separated REST metadata requests without modifying the repository. This follow-up replaces that unavailable metadata dependency with a fully determined exact git delta, preserves the same authentication identity and scientific definitions, and continues real pull/rebase/README checks."
 }

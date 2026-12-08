@@ -353,3 +353,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - [精确开腰的整极射线注册](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)在同一物形给全相对Gram [ .69156,1.46223 ]、log峰.379960；重新优化全3796992足SPD余>.137828，极帽焦仍过界。
 
 - 2026-12-08 19:42 UTC / Astra-new-mechanism-4fe8b2c7-20261202：逐原生48138898947核实同一ec824bea/1a736d51完整外环2330231叶、未决/算错/点败全0，接未变中心/Γ及正流整球证明，.965面板定理得全时达标法管；两具体相位中同相δmat>2.87757、δE>8.9e−9，正式证明已推。48140806819真Af/R有向界也补当前负尾全弱决定核。共同g有限.286041未付，48139897327继续全XYZ真更新。缓存重置不重跑已付科学。早12月JSON维护因原生MR元数据配额三次403停止，保持所有文件，改用已核git树基线与真实差量计字节继续维护。
+
+- 2026-12-08 19:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：早12月JSON只排版维护源改为已核c3ea4f6c/198258432B树基线加真实git blob多重计数差量，避免失败的REST元数据依赖；按既有同一认证partial-clone协议只取选定旧参数与变化blob，逐token/Decimal/幂等复核和每pull双README检查不变，无旧科学重算。配置变化触发原生实际维护，待真push回执。
