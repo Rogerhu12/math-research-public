@@ -113,3 +113,7 @@
 ## 第80补篇
 
 [第80：同一原g经两个73-Legendre平移给精确g3旧函数商，双侧ratio读数在整个群环满足unit×原四colour周期平方；原参考分母为unit，包括β=−1。原分子第一角仍须非零。](results/R57-eightieth-supplement-both-sides-of-the-original-split-four-colour-comparison-on-one-robert-function.md)
+
+## 第81补篇
+
+[第81：真单aux局部有限坐标由三LT系数精确给出；逐点Witt整式J在原星O等该读数。原极点AS精确break为p³+p²−1，两原函数同标joint traces在可移动primitive torsion上满值；原O非零仍未供。](results/R57-eighty-first-supplement-the-supersingular-single-robert-coordinate-and-its-two-artin-schreier-functions.md)
