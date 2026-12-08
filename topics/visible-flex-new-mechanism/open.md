@@ -24,7 +24,7 @@
 
 ## C exact jet extension
 
-Use the complete physical torus to seek one fixed spatial metric at every material point and time. The [rational cropped parent](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md) now satisfies all continuous geometry and both terminal displacements, but one material label at two phases requires ε>.149944823. Its short exact [clock obstruction](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md) permits new smooth nonlinear time representations. Continue from the actual seven-step surface whose 113-time ordinary Gram peak is .142969. Retain the original focal, remote-foot and macro tests while jointly releasing the spatial metric and both world and material coordinates. The exact metric-preserving coframe must become the differential of three globally periodic coordinates. Retain both material periods and a global tangent frame.
+[同一裁时有理母](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md)已证全时厚度和同一终相的双宏，其原时钟与注册有严格误差下界。以[十个真实世界更新](results/R940-a-global-normal-field-and-one-eliminated-tangent-angle-test-a-fixed-marked-torus-metric-in-three-periodic-world-coordinates.md)的完整场、实际初时谱峰和全部滚动几何作为[自由正定共同度量、二维材图与世界坐标的Schur更新](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)起点。逐次重算全谱、曲率、远足及标幅；确定一个时空族后，仍须冻结其空间g及物理坐标独立精化。另一[材料旋量分支](results/R940-material-quaternionic-dirac-eigenspaces-on-the-real-torus-retain-six-world-periods-and-one-shared-density.md)的弱特征残差已小，但六个位置周期尚余.03824，重建物也超曲率与度量门。
 
 ## D cap　Bour 闭环的全局共同度量
 

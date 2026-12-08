@@ -158,3 +158,5 @@
 - [2026-12-08：六硬球真实23→27，保所有失败锥与真H账本](notes/2026-12-08-four-six-hard-physical-steps-retain-the-twenty-seventh-sphere.md)，两矩.38090/.38987、旧Q Gram5.55107反增，完整g未进到目标。
 
 - [2026-12-08：第18物保持不变，710859真实材料点揭出.026704局部几何违约](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)；1径密/0地图，扩库峰不冒下降，唯一新物理求解已包含全部点/两号球。
+
+- [十步物形的独立117时谱与全自由Schur更新](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)。原共架60次线性化产生三真步，独立峰.156208→.156321、RMS降；已从唯一实际末场继续。[材料Dirac两真实闭环面](results/R940-material-quaternionic-dirac-eigenspaces-on-the-real-torus-retain-six-world-periods-and-one-shared-density.md)的六周期、共形密度、焦半径和端标已分别实价。[三张Gauss叶](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md)排除同一有理初形上的整球实解析势非刚体核。
