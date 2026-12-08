@@ -49,3 +49,5 @@
 - [R1416 — 自由径向度量的整正帽Gauss域构造](results/R1416-a-whole-positive-cap-in-gauss-coordinates-with-a-free-radial-metric.md)：全rim的Gauss度数确定整个法向盘及完整支撑二jet；支撑函数/距离函数联立方程排cut并由Jacobi给整径g，允许圆极平台。条件归约完整，实际全域解、嵌入及厚度仍欠。
 
 - [R1417 — Area and variational boundary tests for actual material recharts](results/R1417-area-and-variational-boundary-tests-for-actual-material-recharts.md): full-annulus gauge-invariant necessary conditions, finite primal/dual trials and explicit remaining continuous-integration bounds; no existence claim.
+
+- [R1418 — Whole positive cap as one Gauss-area equation](results/R1418-a-scalar-gauss-area-equation-for-the-complete-positive-cap.md): complete true-rim/frame/period reduction, strictly elliptic branch, actual Cartesian defect integral and nonumbilical pole germ; explicit chart/regularity hypotheses, no existence claim. The open extrinsic round-core limitation is proved under the stated smoothness.

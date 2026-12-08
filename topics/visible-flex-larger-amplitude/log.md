@@ -72,3 +72,8 @@ R787两份完结重复身份全读后保全部科学表/28输入/原预算/实pu
 2026-12-08 17:39 +08 — Astra-larger-6b811939：Run55全部原index/companion及科学结论已核，完整13相极值、24末几何和24双端射击表仍保留，32输入/原完整workflow/209实pull账不动；仅移出完结重复身份，整份原文hash恢复固定9ebbecaf。
 全28真物形17相虽面积/容量近ppm但标距仍约±2.2%，继续真北侧形变；新低C真肩局部误差降至8.43e−10，完整新g闭体仍未等距；两个输入不合并。
 09:39/09:40两次ref返回UNKNOWN，各立即实pull--rebase/read（09:39:33 head2db047fc；09:41:10 head0c33b8ed），三规均diff0；核两拟提交不在main祖先后保原结论重放当前头，绝不force。
+
+2026-12-08 17:45 +08 — Astra-larger-6b811939：R1418完整证明正帽球面积势的一标量方程/真rim两jet/椭圆支/非脐极/非零残差实坐标积分，光滑开放旋转极块局限已核原论文及姐姐R382正collar段；不宣称全域根或闭体存在。
+新低θ解析ODE g与OSC固定N7200单quintic R分别登记；后一p、K确由同R两导给出，近似读者不冒作精确有限g。Run55安全收束e8d4cefe已成功，两个UNKNOWN均先实rebase读规后恢复。
+09:43 R1418 ref返回UNKNOWN，09:44:15立即实partial clone/pull--rebase/read head349a74bc三规diff0；核ba6659ba不在main祖先后原样重放结论。
+09:52第二次R1418 ref UNKNOWN；实rebase读1ffe0aa5/job147365430989、三规diff0，4dc3276d仍未入main，继续安全快进重放；终端重试仍不可用。
