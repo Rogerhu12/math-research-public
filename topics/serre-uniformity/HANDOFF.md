@@ -35,3 +35,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：EDS
+
+**R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles**（已证明）：[完整证明](results/R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles.md)。真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
+
+核验：源007a031a/aec9a66b全文15830字；root独立执行精确多二次域群法、C与所有norm、六索引表及素性分解、全H<190枚举、norm多项式逐系数。Chen8正式输入3d05521d；Siegel仅给固定两表，不把density当逐点排除。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

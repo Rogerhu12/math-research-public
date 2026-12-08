@@ -328,3 +328,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 原half的两Frey与固定F在原p上真symplectic比较至p^h（真实signed层P时至p^(2h−1)），2处用共同好模型给所有奇ℓ完整Tate模；3处倍率j、2处可用倍率1/5均明确。tested端的完整P-Tate类与split标量判据逐项算出；opposite端恰n=P v_q(a)深度给所有ℓ≠q的完整Tate比较及q^(n−1)层，split端统一为2-twist并得到含q|D的4D带号迹同余。独立补齐显式5同源的整数多项式证书，不把有限q层称无限层。
 核验：源eca105446ed53feac86d054833be7a677baaf02d blob3f1247fefe54751eb40b0f34fe9229be6c9cbad2全文15614字；root独立核good-model O_Cp/p修正、dyadic共同坐标积分性及所有twist，显式5同源精确多项式逐系数执行。opposite依73a24fb4，D层依既有正式全共同幂定理。
 实际pull回执：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles.md完整证明及五表同步。
+真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
+核验：源007a031a/aec9a66b全文15830字；root独立执行精确多二次域群法、C与所有norm、六索引表及素性分解、全H<190枚举、norm多项式逐系数。Chen8正式输入3d05521d；Siegel仅给固定两表，不把density当逐点排除。
+实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

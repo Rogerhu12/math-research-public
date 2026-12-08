@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles**（已证明）：[完整证明](results/R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles.md)。真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
+
 **R2117-full-local-frey-torsion-at-the-original-prime-two-and-both-endpoints**（已证明）：[完整证明](results/R2117-full-local-frey-torsion-at-the-original-prime-two-and-both-endpoints.md)。原half的两Frey与固定F在原p上真symplectic比较至p^h（真实signed层P时至p^(2h−1)），2处用共同好模型给所有奇ℓ完整Tate模；3处倍率j、2处可用倍率1/5均明确。tested端的完整P-Tate类与split标量判据逐项算出；opposite端恰n=P v_q(a)深度给所有ℓ≠q的完整Tate比较及q^(n−1)层，split端统一为2-twist并得到含q|D的4D带号迹同余。独立补齐显式5同源的整数多项式证书，不把有限q层称无限层。
 
 **R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues**（已证明）：[完整证明](results/R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues.md)。原half另一端每个真实q的(9U−V)(U−9V)具有恰P v_q(a)阶且唯一分块；强制3为4P次剩余，并在真实split normalizer层P联同原Tate关系迫2为P次剩余。完整Kummer/SL₂子直积证明给与两固定全P模同时全分裂的旧条件下精确相对密度1/P；非零p层radical类的一枚真实prime即可排双half。精确估值与群论根核，不重跑四个有限prime最小值，不构造异常曲线。
