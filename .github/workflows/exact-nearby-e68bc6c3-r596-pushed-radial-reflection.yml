@@ -1,0 +1,53 @@
+name: Signed transported radial reflection on the 355-mode interface
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-pushed-radial-reflection.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  probes:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Pull both rules and the signed compact consumer
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/r508_physical_material_integral/matched_radial_reflection.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Integrate signed Stieltjes reflection against both transported densities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir out
+          python -m pip install --only-binary=:all: numpy==2.2.6 -q
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107629334/zip > clock.zip
+          unzip -jo clock.zip '*all-clock.ndjson'
+          echo '279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a  all-clock.ndjson' | sha256sum -c
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16151150791/zip > chart.zip
+          echo 'e87f40acd03086ac7304771e96e2dd981e6e7f99f16805dfb2544e9d9f264924  chart.zip' | sha256sum -c
+          unzip -jo chart.zip '*graded-physical-charts.npz'
+          OPENBLAS_NUM_THREADS=1 python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_radial_reflection.py . ${{ matrix.part }} | tee out/summary.json
+          sha256sum out/summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pushed-radial-reflection-${{ matrix.part }}
+          path: out/
+          retention-days: 2
