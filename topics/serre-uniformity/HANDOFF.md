@@ -33,3 +33,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：signedendpoint
+
+**R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers**（已证明）：[完整证明](results/R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers.md)。四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。
+
+核验：root/height/global全文独审；精确端点符号保留Q负号、先排系数重合、ns Cartan分裂特征根矛盾及全N同一好纤维迹核验。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

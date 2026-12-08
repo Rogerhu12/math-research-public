@@ -164,3 +164,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。
 核验：root/global/kummer三次全文独审并实跑整数证书；模18完整性、固定μ3取向、D8 Hilbert类、whole实际加深迹及37任正接触逐项核验。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers.md完整证明及五表同步。
+四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。
+核验：root/height/global全文独审；精确端点符号保留Q负号、先排系数重合、ns Cartan分裂特征根矛盾及全N同一好纤维迹核验。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

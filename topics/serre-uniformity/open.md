@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers**（已证明）：[完整证明](results/R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers.md)。四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。
+
 **R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison**（已证明）：[完整证明](results/R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison.md)。七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。
 
 **R2119-original-cubic-and-quartic-contact-primes-from-the-pole-class-quotient**（已证明）：[完整证明](results/R2119-original-cubic-and-quartic-contact-primes-from-the-pole-class-quotient.md)。原u+u⁻¹=2−J/432在0<J<1728且小素无额外极时，单一普通极点类阶b|P留下m=P/b，真实u=z^m给一个符合BHV全部假设的Lehmer pair。每n>1|m在原J与原J−1728两侧各强制一个精确阶n/2n的不同素数，原正接触均偶阶、素数≡χF mod2n；两侧共2(τ(m)−1)素数，分别rad≥∏(2n−1)。任何原p在任一侧缺对应素数即整个p^h|b；缺2p^j则vp(b)≥h−j+1。精确估值为2(e+vℓ(m/n))，原J为cube时第一侧≥6并给各实cyclotomic因子在6m外为cube。实F须另付单位指数gcd，不冒作全P/b幂。原类数及正接触仍可任大。
