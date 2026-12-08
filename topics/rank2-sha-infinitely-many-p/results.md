@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1424（奇Gaussian邻点的两条秩一旧完成与完整tame对数检验）**。以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。[完整证明](results/R1424-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md)。
+
 - **R1423（原超奇异首矩的唯一特征零CM提升及两个保留谐波）**。显式分解Sym^(p+1)三因子并以惯性类型排除两者，开放fine群H¹与整基变换将目标Hecke因子的全特征零空间严格锁为θ(φ75^(p+2))及全部固定旧膨胀。整idempotent保原q格，逐旧向量的Lang/Cartier迹给原标量Σ(r_d/d)c_d。完整四项三积因子及原右j对称在特征零精确杀去一对谐波，原首位只读单一保留谐波Petersson投影除p的下一位；全部旧Gram系数保留。不从特征零投影非零推出研究p位非零，无穷素数命题仍开。[完整证明](results/R1423-the-unique-classical-cm-lift-and-the-two-surviving-quaternionic-harmonics-in-the-physical-supersingular-moments.md)。
 
 - **R1422（两个原有符号全导数的对数theta乘积与特征零有限斜率投影）**。保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。完整补篇还证明所有存活旧频率均为尖点频率，固定旁Rankin中央因子非零、变动分量是同一原角色，并建立整个开圆盘上的−12 Dp⁺ Nij f75/p恒等式。尚需证明原投影在无穷p非零。[完整证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)。

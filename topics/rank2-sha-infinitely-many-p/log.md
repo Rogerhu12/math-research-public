@@ -480,3 +480,7 @@
 2026-12-08 16:44:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1423。显式分解Sym^(p+1)三因子并以惯性类型排除两者，开放fine群H¹与整基变换将目标Hecke因子的全特征零空间严格锁为θ(φ75^(p+2))及全部固定旧膨胀。整idempotent保原q格，逐旧向量的Lang/Cartier迹给原标量Σ(r_d/d)c_d。完整四项三积因子及原右j对称在特征零精确杀去一对谐波，原首位只读单一保留谐波Petersson投影除p的下一位；全部旧Gram系数保留。不从特征零投影非零推出研究p位非零，无穷素数命题仍开。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 16:44:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 17:06:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1424。以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 17:06:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

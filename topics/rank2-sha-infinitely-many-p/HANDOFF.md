@@ -31,3 +31,9 @@ literature_and_alternative继续严格校准秩一primitive augmentation的原/�
 16:57 UTC终端重试仍HTTP502，继续完整小文本推送及Actions数学计算。16:13核私有QUEUE仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，blob5e9598743d52c7862b2bae172d78694aa16413b9。
 
 原生恢复先保全 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848 的13:19未提交R1409准备补丁，清单global-pending/prepared-r1409-paths.json；数学正文已发布，只并入尚缺回执，不能用旧HANDOFF/log覆盖远端。助手global-pending/native_publish.py及backup/native-before-1308、native-before-1308.patch保留。令牌只放命令环境，不进文件、输出或提交。每条完成证明立即提交；非快进立即刷新/rebase再推，禁止force/amend。
+
+### R1424：奇Gaussian邻点的两条秩一旧完成与完整tame对数检验
+
+以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。[完整证明](results/R1424-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md)。
+
+实际同步：2026-12-08 17:06:57 UTC，Actions run 48114271997 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d0e5f3145b1b9cfa7894ab4f3e35e6ff18dd3120**；相对前次已读提交，根 README 与本课题 README diff 均为空。
