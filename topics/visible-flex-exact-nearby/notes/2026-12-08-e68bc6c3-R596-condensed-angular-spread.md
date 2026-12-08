@@ -1,0 +1,25 @@
+# Angular decay after eliminating all compact radial bubbles
+
+Use the [complete R596 compact signed chain](2026-12-08-e68bc6c3-R596-complete-compact-condensation.md) with both outer heights and all material modes $|j|\le20480$. Write $S$ for its exact nodal scalar form in the affine-extension material energy norm. For $a=.004,.008,.010,.012$, the norms of both angular conjugations $e^{\pm aD_X} S e^{\mp aD_X}$ are respectively below $83.459,154.621,265.407,912.836$. Here $D_X=-i\partial_X$ acts on the full signed Fourier representation in $X=3\theta$. These are estimates after solving every local continuum radial Dirichlet problem and assembling all common endpoints.
+
+The [directed consumer](r508_physical_material_integral/matched_condensed_angular_spread.py) uses the 8,770 intersections of the current field boxes and the old signed cubics. On one intersection let $b_k$ be the sum of the absolute values of the temporal monomial coefficients of the $k$-th harmonic of the signed center. The difference of its shifted and real multipliers costs at most $2\sum_{k>0}b_k\sinh(ka)$, by pairing the two conjugate angular signs. For the difference between the current field and the center use the complete real multiplier error $e$ of the preceding calculation. On width $.055$, the old polynomial costs at most $2\sum b_k\cosh(.055k)$, and the true body is bounded by $7300,7300,7300,32000$ on the larger [physical strip](2026-12-08-e68bc6c3-R596-central-fourier-band.md). If $M$ is the sum of the corresponding two bounds, three-lines gives $e^{1-a/.055}M^{a/.055}$ for their difference on width $a$ (the letter $e$ here denotes the real error). Add the real error and the signed polynomial shift. This gives the four complete changes $\delta_D,\delta_S,\delta_G,\delta_V$.
+
+The bubble-operator change costs at most $\delta_D+2\beta\delta_S+\beta^2\delta_G+q^2\delta_V$, with the same $q,\beta$ and actual lower bound $\ell$ as in the preceding proof. The difference $\mu$ between $\ell$ and this charge is positive on every intersection for all four widths above. Consequently the shifted inverse on the entire projected bubble space costs at most $1/\mu$. The two oriented affine-to-bubble couplings have bound $k=D+(1+\beta)S+\beta G+qV$, using absolute true coefficients enlarged by the four strip changes. The full shifted condensed form costs $E+k^2/\mu$, where $E=\max(D+S,G+S,V)$. The proof uses the full signed space; conjugating angular Fourier weights commutes with the time moment constraints. The common-endpoint embedding commutes as well, so the maximum of the local estimates bounds the assembled chain. The two exterior physical cap operators and their feedback still require their independent rows.
+
+For two sets of absolute angular orders with the upper set starting $d$ above the lower, applying either oriented shift to the signed halves bounds the full rectangular norm by $2M_a e^{-ad}$. Either orientation is included. The resulting actual bounds are:
+
+| $d$ | 1024 | 2048 | 4096 | 8192 |
+|---|---:|---:|---:|---:|
+| Scalar compact Schur block | .008411 | $3.874372\,10^{-8}$ | $8.222049\,10^{-19}$ | $3.702864\,10^{-40}$ |
+| Condensed $16\eta$ column into orders $\ge d$ | 3286.317 | .015140 | $3.212755\,10^{-13}$ | $1.446890\,10^{-34}$ |
+| Condensed frozen $\kappa$ column into orders $\ge d$ | .000724 | $3.331721\,10^{-9}$ | $7.070456\,10^{-20}$ | $3.184235\,10^{-41}$ |
+
+The two physical parameter columns use their complete analytic coefficient bounds $1260000,66$. For a material weak load $F\varphi_\tau+G\varphi$, its local bubble charge is $\sqrt h(\|F\|_\infty+q\|G\|_\infty)$. The affine charge is bounded by $\sqrt{2h}\max(\|F\|,\|G\|)$. The frozen column has only the value term. Add the corresponding bubble charge times $k/\mu$, then sum the squared facet widths via the affine-extension norm ($|I|=2.82$). These estimates also bound the adjoints of the stated column maps. The physical gauges have their own rows.
+
+There is a complete operator-norm bound for deleting every signed matrix diagonal $|j-k|\ge d$ at once. Apply the circle Fourier series to $e^{itD_X}S e^{-itD_X}$ and move each of the two frequency tails to ordinate $\pm a$. The two geometric Cauchy kernels have mean absolute value bounded by
+$$
+ I_r \le {\operatorname{arsinh}(2\sqrt r/(1-r))\over 2\sqrt r},\qquad r=e^{-a}.
+$$
+Indeed $|1-r e^{it}|^2=(1-r)^2+4r\sin^2(t/2)$ and $\sin(t/2)\ge t/\pi$ on $[0,\pi]$. The discarded operator therefore costs at most $2M_a I_r e^{-ad}$, including every nodal/time slot. At $a=.012$ take $I_r<3,M_a<913$. Widths $2048,3072,4096$ cost respectively less than $1.163\,10^{-7},5.356\,10^{-13},2.468\,10^{-18}$. For a cosine representation implement this truncation in the signed basis first; its difference and sum terms both enter.
+
+[Run 47994478186, job 147234385065](https://github.com/Rogerhu12/math-research-public/actions/runs/47994478186) used the previously archived physical boxes and checked the original signed files against their immutable digests. Receipt artifact 16138003714 has ZIP SHA256 `fdcb60ae5c8189ca0a4f2893a4f4ac79072c0bdb3072c731faf68bbcdf43fac5`.
