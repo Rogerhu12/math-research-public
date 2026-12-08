@@ -29,3 +29,5 @@
 对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。[完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。
 
 实际同步：2026-12-08 18:06:32 UTC，Actions run 48126208212 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5dc8696d89bc8ef4cd0663b5be6dd03660521d8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步与恢复：2026-12-08 18:16:04 UTC，原生终端恢复，原部分克隆仍在；实际执行 git pull --rebase origin main，已读 origin/main **b104d5e5c9381d6525a5f9a1315d063ac9e7e6b8**；根 README 与本课题 README 相对前次已读提交 diff 均为空。离线期已公开的同内容环带源先留存于scratch再接纳远端跟踪版本，无未发表内容丢失。之后恢复原生git统一提交。

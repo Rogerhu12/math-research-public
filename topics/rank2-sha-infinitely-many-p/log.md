@@ -29,3 +29,5 @@
 2026-12-08 18:06:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1432。对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 18:06:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 18:16:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜原生终端再次恢复并实际pull，核两份README无变化；继续Hamilton三进中央边及首球高权补证明。
