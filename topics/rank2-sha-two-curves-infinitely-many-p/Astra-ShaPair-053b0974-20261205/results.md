@@ -335,3 +335,10 @@
 第124：原q核在S/F4的真实Vélu第八jet给原四色；三个符号在同一属2 Artin盖上读取，connected S[4]精确保旧c(M)，S[4q]同时给完整未平方Weil指数乘积。全48转移由固定3/73表逐项给出，全部2333664态独立核出每条q线反号数8至40；完整配对保所有scalar，正传输余积仍待算。
 
 [完整证明](proofs/R57-one-hundred-twenty-fourth-supplement-velu-artin-characters-and-the-forty-eight-original-torus-embeddings.md)。
+
+
+## 第125补篇：原图交积的共同正则纤维
+
+第125：逐原β的F9各向同性测试及真实九点范数避撞，经一个完整固定证人给正密度q上T(O)=1；原D=divT的全交积与C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，先字面消a(q−1)旧项，余仅两真Lang-shift norm、i图和constant leg；尚未识别原固定iP除子。
+
+[完整证明](proofs/R57-one-hundred-twenty-fifth-supplement-a-simultaneous-regular-fibre-for-the-original-graph-intersections.md)。
