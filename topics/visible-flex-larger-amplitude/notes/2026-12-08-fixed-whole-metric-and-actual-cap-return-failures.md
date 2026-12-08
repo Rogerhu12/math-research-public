@@ -96,3 +96,41 @@ Native complete macro-circle job147250715216/run47999449295,source7f115df68a94f2
 | 1.38 | 1.2604755e−7 | .2285695050 | 3.4000138323 | 2.8853790249 | 9.8103285960 | .2111332151 |
 
 The complete stdout identities are1018B/d9d1fce13f2b53b9a74b9c8955ebaf16284ec55b049a75665bffc0f55763d0bb and1030B/4d3e0bef1d54cf745fb86c3df6502b6573d0d513608731c6ddbce0270ea04955. These full original budgets returned; large mixed/cap errors remain. The workflows bind all cold commands and independently read source/rules. All runtime numerical arrays remain temporary.
+
+## Complete native returns after the coherent position correction
+
+All items below are finite diagnostics or the specified integer certificate. Successful process return is not completion of the topic. The cold scripts, complete original budgets and whole stdout hashes identify each run; no runtime arrays are stored.
+
+### Older native budgets now actually returned
+
+Run47999449295/job147250714888,source7f115df68a94f208b456bd369004fd1ba1cc26fb,naturally ended07:35:38UTC. Independent scalar-clock screen nr8/na7/ns64/nq61 has unitRMS1.01406358; the trained north1/south.028973288 return still has second-order independentRMS11.71628. Scalar-clock stdout2806B SHA256a9f6717fac9a9506e2f86b0a46546a8cb2b2fe2e959831d3ad8f9f63f1dc68dd.
+
+Run48001187512/job147256423852,source59880eb9be4dcd8afd447b3cf2d494b13e3fff4e,ended07:42:47UTC after all24 level2 steps: actualG.0445004391580,rms.0118752671125,D2.818709613731,C3.539688492347,CD9.97735398299,mark.2261855768D. Stdout655B SHA2563800412cd51e606c48816887a4563c46314beefaa25209e0d2946585f7193207.
+
+Run48007658815/job147277652589,source7ab50a79cb6430e993a91325c08ccee99f7044ee,ended07:59:06UTC. The original fixed cap320/640 worlds independently reproduce G.00016272244/.0000076076064,C3.92042882/4.07630521 and U seam.20338578/.20338009. Stdout933B SHA25600b45cc2cfcdbfe48ac03976238264b023703789c8a658fb3d15a46210508436;920B SHA2560174fa3ab2a4d64af6ba63fa82bc10f503cf2d2ad2bff8d0581b3f0d6ae9e0d7. Initial actual pull07:05:47 read a7d39332cad89f9941c5defb62b18c7c099eb823; all three rules unchanged.
+
+### One complete native coherent-body word
+
+[Run48015710026](https://github.com/Rogerhu12/math-research-public/actions/runs/48015710026),sourcec96da1a250f099a8dda92b27a29dfc4c5566fced,regenerates the full six-stage parent. Both body jobs reproduce the same selected15304B/SHA660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18. The regenerated V8 parents already differ in stage1 (native chord/twoDirections/curve1363/1353/2985B including LF); native and previous V8 coherent diagnostics are separate words. No cause is inferred solely from byte counts.
+
+On this native word,the initial coherent1335×128 body has C2.030632739208,D4.924806630781,CD10.00047357873. Two actual Cartesian repair rounds give C2.010868349502,D0=4.924815932429209,CD9.903156485647,minimum sampled shoulder support.589844900402,cap support1.4591180753/2.1144795090,and endpoint material witness.995593636158=.202158547612D0. The fixed physical polynomial columns preserve six point values and cap two-jets. Cap800-step RK values approximate the mathematical cap ODE; matching two same-source evaluations is not an ODE error bound. Later MC.col exact-zero revision405f98b8 removes a position-dependent1e−16 column cutoff; these older frozen native jobs retain their own source.
+
+Job147304120658 runs the complete position-FD check and then c3_repaired_coherent_movie_case.js W wide: all17 phases,N88/Q48/arc128. It ended08:06:50 with peakG.193117220151548,peakCD0=9.977713808316699,minimum sampled support.592973486532 and relative area.959326697472. The endpoint material ratio is.202158547612. WorstG is at15/16; individual radial/mixed/angular normalized rows there are.0866776898/.1792147880/9.17e−14. Preserving each latitude length does not solve the other two metric equations. Movie stdout31233B SHA256d8af2661f968f43d992dc89753d17bd5f8f5cfde77ee9b439b7249cb0415b8d1. The FD stdout9086B SHA2563973ec15b43841dd9ae85d04cd6b9499f110f14845e7dd381c49d126d1c0f57a; at arc512,declared/position C2.004929420444/2.004929416992 and second-jet discrepancies at the specified point are at most1.575e−7.
+
+Job147304121260 runs W direct:10 initial66-variable steps,then two complete7-step curvature exchanges,followed by143radial×80angle independent audit. It ended08:06:10 with G.0942475893288,C2.014445940813,CD0=9.92077546433,minimum support.603692147975 and unchanged endpoint material ratio. Stdout9455B SHA256b730f001bdc26a6ac5459e6210296668d2465723e38598031512149dc7aec2df. It is only a failed endpoint solve,not a full family.
+
+### New entire positive metric and old-metric integer check
+
+Job147304121183 holds early=.38 and runs full new-cap240/J14/Q128/world128/hard1024×1040/integrals3200,then480/J22/Q256/world256/hard2048×1960/integrals6400. It ended08:03:49. PhysicalG improves1.808905746e−4→1.813025169e−5,but C rises4.658745887→4.947041867 and twice-radius2.565008552→2.565026059. Full Neumann uSup.316496869→.317525721,uqSup2.15154680→2.23777073,H1RMS.681701812→.684238791; U seam.312655243→.313493504. A projected residual near5e−12 is not the physical return. Stdout1482B SHA25623bef2ab4c8de6390c60c71ea87f4be70f658a7dd217589ecda09da496297151;1490B SHA2565b9ed6b2b69b9f1db08676f204497b6e8212ff127189d5fb91304970f75a2c3f.
+
+Job147304121052 runs the complete cold polar_tail_certificate.js and ended08:02:29. Its96-bit outward box gives K-price32.70957506768>32,confirming R1414 for the specified old metric. Stdout200B SHA256a1e8be8c8747c4be89b2469b4e4a50867d800d37962c1b5bd2804134669e06f5.
+
+All four initial actual pulls read55c1d8802d170fa4fc8f61c68ad5d4fe480261dc at08:01:40–41UTC,return0/immediate unchanged rules. Exact incremental Git census independently yields199982656B atc96da1a from complete baseline59880eb9/count199984085 and63 changed entries. 
+
+### Full whole-turn and common-initial-transport budgets
+
+[Run48017644377](https://github.com/Rogerhu12/math-research-public/actions/runs/48017644377),source3380dbd0966404829738ecc6f4fdae38d656ebae,completed both original cold budgets. Initial actual pulls08:14:15–16UTC read93cdd446b1b85aec52b4fc0508546d7fbcea18c1 with all three rule blobs unchanged.
+
+Job147310532668,whole_turn_joint_audit.js,ended08:15:49 after20+24+28+18steps. TrainingG.047840045657/CD9.54591897290 becomes independent296rings/Q256 G.0479305221765,C3.583579243098,D2.807615684164,CD10.06131328837. Curvature peaks at(s,q)=(1.996644978977,.220893233456); material ratio.2270793198. FullKgap5.7427593533 is at(.392721801551,0),Kworld6.12892858168/Kg.386169228389. Radial9600 scan still has minK−2.02153791594,maxK3.37990656434,23 sampled sign changes. Actual whole-prefix audit retains Qfront1024/1040steps (its G4.21637e−8); the separately refined underlying old-base data are not a2048-angle new-prefix audit. Source exposes every budget. Stdout1297B SHA2564e88e10dd3509d22fe14a0913b1bd5a41f3a3c082041d38a1522977817bdd3ae. The old design-grid geometry margin fails this independent check.
+
+Job147310533286,c3_joint_transport_case.js W,ended08:17:54. Thirteen rotation screens selectlambda1.5; the pointwise projected residual fraction is.47739724. The152variable/7phase fit has11 accepted steps before its12-step routine naturally stops: trainingG.10078917177,RMS.03815554557. Independent221radial×54angle×17phase geometry recomputes D0=4.920897476014 and finds maxG.104779740415,maxCD0=10.54020956712,minSupport.584393775742,endpointmaterial.202319524235D0. The altered initial metric is used throughout; it still fails both metric and curvature requirements. Stdout29014B SHA25694a8f85812d346b61cf4cf0232e67f192312544469ac8f1c834f6b9169672271. Continue actual full angular/time controls and whole geometry on this one word; do not substitute its training margin for the audit.
