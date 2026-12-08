@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 11:33:40 UTC：登记第72篇完整证明；native pull/rebase/push，README pins未变。
-- 第72：每H以同一 $H+4$ 个真实Gaussian三次算子，全球A-矩阵像恰原逐p-unit整格；基线亦有精确全局表示。参数log-height $O(H)$、entries $O(H^2)$，实际有限原像可取 $O(H^3)$ 高度。算子随H变，未给兼容无穷tuple或原类无界素支撑。
-- 原通常主部的无穷研究素数量词及后续固定曲线目标仍未完成；继续指定原输入。
-- source-sync35两库actual pull及完整log已读，三README pins无变；仍未完成两目标。
+- 2026-12-08 11:57:23 UTC：native离线后核main未含73，使用授权小文本API登记；未force。
+- 第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。
+- source-sync36两库actual pull完整log已读，三README pins无变，73前API再核两公pin。
+- 两目标均未完成；继续原两角H90边界的真实E分量非零。

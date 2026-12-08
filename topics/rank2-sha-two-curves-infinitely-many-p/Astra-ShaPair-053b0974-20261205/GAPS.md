@@ -2,7 +2,7 @@
 
 记 $E_d:y^2=x^3-d^2x$，$d=137,219$，$S_d(p)=\Sha(E_d/\mathbf Q)[p^\infty]$，取通常 Kummer 局部条件。**第一目标仍未完成。** 需要对任意有限素数集 $S$，找到 $p\notin S$ 和一个 $d$ 使 $S_d(p)$ 有限。鸽巢原理随后给同一条固定曲线在无穷多个不同 $p$ 成功。辅助素数的个数、固定 $p$ 能达到的精度及已算个例均与此量词不同。
 
-本批至第72篇已依序登记；本清单列出的完整稿均已登记。原非消失前件仍未证明，两个目标均未完成。
+本批至第73篇已登记；第74–75篇完整稿已写出，继续依序提交。原非消失前件仍未证明，两个目标均未完成。
 
 ## 两条足够的原始输入
 
@@ -24,3 +24,10 @@
 ## 每一有限深度的新全局表示
 
 第72给每H的一张真实A-矩阵：CRT选a,b生成所有p≤H+1的模p²高斯unit群，以步长M=N∏p²取α_j=a+jM；H+1个cube加三混合算子的全局像恰原M_H。小p全部参数为unit，大p由n≤H的根数界像已满。原rank-two基线也在同组一/二/三次矩阵中精确表示，故有限截断上的逐p可变矩阵前件已去掉。所得全局有限多项式原像只有O(H³)高度且算子随H变；未证明跨H相容或原类的无界素支撑，不把这一新有限表示当解析全局tuple。
+
+
+## 原Robert函数的局部互反与平移类
+
+第73–74的原双角Coleman系统和Wiles互反式保持实际局部类的全部阶。惰性读数是 $(-1)^a(p+1)z_dH(O)$；普通处在原study uniformizer的双角ray上给 $\alpha^{-a}(p-\alpha)z_dH(O)$，étale dual必须配真实unramified norm lift。原mixed coefficient或原local点仍要非零；donor unit只能测量已有类。
+
+第75以同一个原正Robert函数在 $A+T_a$、$A+T_a+W_a$ 处的值，构造真实 $H^1(K,E_d[\pi^a])$ 类。一个study位primitive且非usual，另一处finite；对固定MW点的Tate配对迫有真tame贡献。双轴时可在density-one split study p上逐a选有理MW中心。完整dyadic旧标迫所有贡献q split于Gaussian域；full双轴时Frob模 $p^a$ 是标量，311过滤保原双角读数仅乘固定unit −312。这些q的旧符号与第54/55 reference ray不符，尚无原raised Euler类或原双角非零，不能由relaxed Tate贡献跳到通常Sha结论。

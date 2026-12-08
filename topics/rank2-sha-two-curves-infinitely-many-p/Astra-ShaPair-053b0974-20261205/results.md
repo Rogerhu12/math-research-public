@@ -67,3 +67,9 @@
 第72：每H以同一 $H+4$ 个真实Gaussian三次算子，全球A-矩阵像恰原逐p-unit整格；基线亦有精确全局表示。参数log-height $O(H)$、entries $O(H^2)$，实际有限原像可取 $O(H^3)$ 高度。算子随H变，未给兼容无穷tuple或原类无界素支撑。
 
 [完整证明](results/R57-seventy-second-supplement-one-exact-global-gaussian-matrix-for-the-original-finite-jet-lattice.md)。
+
+## R57.73
+
+第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。
+
+[完整证明](results/R57-seventy-third-supplement-the-marked-weil-unit-and-the-two-original-robert-angles-at-every-inert-depth.md)。
