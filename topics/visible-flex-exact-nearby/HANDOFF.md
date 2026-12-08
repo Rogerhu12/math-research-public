@@ -1,12 +1,12 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 20:37 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-08 20:46 UTC。未完成，持续闭题。**
 [19:56完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/c9e57f41c090ae492f7f10ef8893ec6a6d15adaf/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保全部旧输入、范围、失败、收据和路线；Git blob cb8c19fbad37deaea846738c7d3c3bdb16d2799c，9285B，SHA256 96d0e1006971dc1506f3d763d69208fa2b56186e21fc5c1525e131d32b779058。不重做已登记科学。私QUEUE179150e仍进行中。
 
 ## 完成与执行
 
 目标是同一连通闭M/固定g上的C²连续精确C²嵌入族；两真极开片H全时逐点固定，diam F₀(H)≥.2D；未配准整像Hausdorff≥.05D；模全部Euclid含反射正分离；全时reach≥.03D。未全兑现不收尾。每结论即推，推前实际pull、至少每小时一次；CAS立即pull --rebase、读双规再推。H<10000B、题≤200000000B、md<100KB；可复现数组只临时artifact。
-根/题已读blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。最新root亲读实际pull **20:31:15.583905Z @e2bcabad9ca8f2c63609980dc075206678774dc3**，47969585632/job147790624931，双规同。[逐次台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保全部实际HEAD/各读者。native20:10仍无环境；20:13–20:24共享403期间统一退避/推导/备稿，20:30:14已恢复，20:31实际部分pull读规。19:31stores重置未丢已推文件。
+根/题已读blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。最新root亲读实际pull **20:39:12.506453Z @8aaa8e03b304b357e74b20cca85c7fdc42f43c64**，47969585632/job147796083975，双规同。[逐次台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保全部实际HEAD/各读者。native20:10仍无环境；20:13–20:24共享403期间统一退避/推导/备稿，20:30:14已恢复，20:31实际部分pull读规。19:31stores重置未丢已推文件。
 20:31:17完整题199955774B/18219files，余44226B；4dfc4c18/5a475d02净省42725B已实核，之后各源另计。旧execution行政成员归档，原文固定20d5dd00；新增MSS仅移其与未改actual-scientific-conclusion.json完全相同的input-receipts副本和行政容量/读规段，全失败/源码/原值仍保。当前ledger/index/results/open只导航卷存，详[精确恢复索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)。root串行写窗；global常驻[GAPS](GAPS.md)与全局路线。
 
 ## 主锚、原控制与完整连续源
@@ -18,10 +18,10 @@
 
 ## 真场、八观察与闭面参考响应
 
-[全角三槽](notes/2026-12-08-e68bc6c3-R618-material-field-height-angle-and-metric-observations.md)84525013用原4119元数组及R(d)<.027993005重价：negative-band真355全反馈实(h,hθ,hθθ)<(1.301199e−8,3.725766e−6,.002802368)，θ=.0009为(1.350675e−8,4.654342e−6,.003723260)；48148314217/art16207074575。P≤46在.0009末槽4.839169e−5，仍保全355反馈。
-[八个真观察](notes/2026-12-08-e68bc6c3-R618-eight-signed-observations-at-the-material-matching-node.md)ad6b39b5闭完整16Z/Γ/两极/ηκ两gauge/原phase：τ*=5.244888502563817的实0与π/3角曲率<7.637894e−6/1.1317020e−5，|δκ|<1.826550e−12，mean height<4.158229e−12；48148344636/art16209461541。只属指定截面/角点，不代全域。当前误差约94.8%来自Γ_rΓ_q，直接源测量不是主瓶颈。
+[全负带三角槽](notes/2026-12-08-e68bc6c3-R618-material-field-height-angle-and-metric-observations.md)84525013仍给任意τ的.0009角二阶<.003723260（原数组重价，非重算PDE）。
+[匹配圈全角联合二次型](notes/2026-12-08-e68bc6c3-R618-signed-angular-covariance-at-the-matching-circle.md)10869eb5现已正式：τ*=5.244888502563817的整θ实/带.0009/.00225/.005角二阶<1.330916e−6/1.796116e−6/5.390710e−6/7.741122e−5。全355角、true Loewner两边、两参数/规范、真Z反馈与phase均保；48155100582/art16213490526。此前八点ad6b39b5界仍有效。此结果只属一圈，matching正沿同分段Schur树取全4119元联合价，不能冒全域强球。
 [连续投影通量](notes/2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)9c439c0a：A_P>.0123I，p=P(Ahτ+Ehθ−fP)，pτ=−∂θP(Ehτ+Dhθ−fA)+P(Vh−fV)。平均核/原语给点通量，保full投影/所有scalar及真实f；hτ=A_P^-1[p+PfP−P(Ehθ)]，再由ODE得hττ，无基点纯三径导。实际355角环带C²已成；全八jet费用与两真帽全角仍待闭合。
-8转置48141718037、全16Z48147157240及独立mode质量48148344636/art16209492130、16209596964均成。[全8真源](notes/2026-12-08-e68bc6c3-R607-eight-directional-force-observations.md)057717a4覆盖33043原叶，最大配对误3.046884e−17。首Γ缺1/16时检查拒绝，续汇合后成，未重旧Z。新四真face48150744730全成；同τ*整355联合二次型48155100582/source3fc965ea在途，只细分两原段至2032、复用其余99+pilot。函数遮蔽b80ea28c、JSON类型f8f88d5f小修只续未成比较，裸BK≠真Loewner。
+8转置48141718037、全16Z48147157240及独立mode质量48148344636/art16209492130、16209596964均成。[全8真源](notes/2026-12-08-e68bc6c3-R607-eight-directional-force-observations.md)057717a4覆盖33043原叶，最大配对误3.046884e−17。首Γ缺1/16时检查拒绝，续汇合后成，未重旧Z。新四真face48150744730全成；同τ*整355联合二次型48155100582/source3fc965ea已成，只细分两原段至2032、复用其余99+pilot。函数遮蔽b80ea28c、JSON类型f8f88d5f小修只续未成比较，裸BK≠真Loewner。
 原24×709 signed库已原样续存48154960773/art16212781065（至12/15）；同run南物理j355试场NPZ已成，真图误差认证在途，不能把218.73776285裸对角当全gap。原17MB meta/jets备份48135495290/art16202371315至12/10，全部原member hashes保source。
 完整first-jet Q7740d843/074accc2、全域cubic73315f4b/1a55ce75、mixed409667fc、原8列48090913784、五增量48111509277及全五Γ48123630484全部已成，真355角/4119元/两cut/全部εξ均保；全收据在前版，不重算。
 [R620](results/R620-a-closed-c2-reconstruction-of-the-complete-five-reference-responses.md)47eb3753/receipt7cb8f121闭五参考响应的全seam/真帽/pole；零高度L H1<1.304335e−28、full弱费6.130373e−29、全八jet差1.073e−6，保gauges/negative phase。五响应自身非phase重锁或原Gauss零。
