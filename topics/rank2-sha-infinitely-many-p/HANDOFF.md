@@ -19,3 +19,15 @@
 把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。[完整证明](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)。
 
 实际同步：2026-12-08 10:07:58 UTC，Actions run 48036478297 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9b3f4ccd1dd9d44d7bab332e53fa164af006777**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 10:37 原生恢复与继续工作
+
+2026-12-08 10:37:31.541189 UTC，在 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 实际执行 `git pull --rebase origin main`，从 e2da635e9b5a5dbdc1aeea6dc10a14a06998a91f 更新到 **30d7db8110826a52a2144bef323c36b47a8f24cd**。相对此前已读 c9b3f4ccd1dd9d44d7bab332e53fa164af006777 的根 README 与课题 README diff 均为空，blob 分别仍为 b9484a599d60e395cafa7258690df32bca330fc2 与 b886e004cde6a04de19351954aca986d939db3bb。10:18–10:34 的文本接口限流及终端离线期间继续完整推导；10:36 终端恢复，现改回原生 git 提交。
+
+R1400 同号补篇已证明原相容角向测度的剩余独立性、固定二次域下降和定中心原函数的完整整性尺度，正式提交 863ada46c17a15ab4b435e6b106c2359efb2a591。多个素数的同一构造已完成并正在登记 R1402，真实复处上界尚不足以迫使导数非零。第二条秩二曲线 D′ 的 old5 原始行和六核 sigma 公式正在写完整证明；主目标继续未完成。
+
+实际原生同步：2026-12-08T10:39:59.131870+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **98d70aa1c4fc06147ee42307cb8d5f0a6731348c**，两 README 相对前次已读提交的 diff 均为空。
+
+实际原生同步：2026-12-08T10:40:22.390922+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **77fc43237bdb587c45d1b31d28a8d0a239402849**，两 README 相对前次已读提交的 diff 均为空。
+
+实际原生同步：2026-12-08T10:40:38.745388+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **e1dc2ee442a83c5c6cd5a7e92a7781a4f545ac49**，两 README 相对前次已读提交的 diff 均为空。

@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "7090b8c74988323dab99875cad541dcfd0337e19",
+  "reviewed_commit": "30d7db8110826a52a2144bef323c36b47a8f24cd",
   "entries": [
     {
-      "number": 1401,
-      "source": "notes/2026-12-08-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md",
-      "source_blob": "80b95a8279a7dbc8ea03e686251b58e93163ef26",
-      "result": "results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md",
-      "title": "完整原 theta 行的两个显式整多项式与物理首数位",
-      "summary": "把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。"
+      "number": 1402,
+      "source": "notes/2026-12-08-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md",
+      "source_blob": "84807a08388c09a3b5ce0849790dbb4d27bd1c7c",
+      "result": "results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md",
+      "title": "多个原分裂CM射线上的同一定中心原函数与同时整性",
+      "summary": "在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。"
     }
   ]
 }

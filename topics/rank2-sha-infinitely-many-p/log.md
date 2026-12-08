@@ -349,3 +349,7 @@
 2026-12-08 10:07:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1401 正文 62bac65f8c8a909f38ef2a9e92e767f762655c62；六核与原单元范数的完整证明已在同号结果 67b800a3be4be3ff87510273fb465778b6e27ef6 合并，blob 5e6979b48b10d22771e0ba509399ed52c8118249。保留原分子、参考与两种父点，原通常主部的无穷素数量词仍开。[R1401 正文与同号补篇](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)、[有限代数恒等式的执行凭据](notes/2026-12-08-actions-certificate-for-the-two-complete-old-theta-polynomials.md)。
+
+2026-12-08 10:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1400 剩余独立性与定中心原函数完整补篇已正式推送 863ada46c17a15ab4b435e6b106c2359efb2a591；原生终端恢复后实际拉取 30d7db8110826a52a2144bef323c36b47a8f24cd，两 README 无差异。继续多个原研究素数的同时整性与 D′ 原 old5 行。
+
+2026-12-08 10:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜修正登记脚本的交接压缩模板，去除已经失效的早期工作树和旧有限素数状态，后续实际拉取回执继续逐次保留。
