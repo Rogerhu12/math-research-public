@@ -129,3 +129,15 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - 同R596 [完整双对偶高试验](notes/2026-12-08-e68bc6c3-R596-complete-dual-high-probes.md)08a33514：两组实际14波的所有径向/全709角输出与完整低反馈，真实Petrov块逆<13.471；互补未消，不扣减剩余全有限频号。
 - 同R596 [真正光学弱时矩与同足全Toeplitz块](notes/2026-12-08-e68bc6c3-R596-signed-optical-variational-moments.md)8eb7710e：保全残差势，0阶有号势(−.5213339633,−.5212845099)；两同向真null块所有角压缩正谱(.0090644194,4.5208532283)，全offdiag保留，mixed/完整两帽仍独立。
 - 同R596 [retained光学逆的Sobolev恢复](notes/2026-12-08-e68bc6c3-R596-sobolev-optical-recovery.md)5883976d：原完整真实高逆对每个固定Sobolev阶有界，含完整两帽正缓冲；此处定性，数值高阶常数、实际全finite及沿迭代uniform强逆仍须。
+
+
+### R605 的真实候选接口及同点源后续
+
+- [根区state-dependent八jet换算](notes/2026-12-08-e68bc6c3-R605-state-dependent-root-jets.md)022e125b与[七声学jet](notes/2026-12-08-e68bc6c3-R605-seven-acoustic-jets.md)145a7c10：速度及全部mixed不需未知Hss；整个η1e−7七jet换算双向<1.009112。Gauss强Hss仍单付，八jet肩部大价只乘实际对应的一阶jet。
+- [双脚mean模原Gauss](notes/2026-12-08-e68bc6c3-R605-two-foot-mean-modulo-raw-gauss.md)85e5026d：完整mean主一阶形式不含未知径二导，缺项准确进入真实rawGauss的全H1测试；南turn trace用实际短正翼延拓，附加项仍乘两脚残差。完整Newton缺陷、κ列及测试自身变分保留。
+- [真实规定旋数显式预算](notes/2026-12-08-e68bc6c3-R605-explicit-phase-reset-budget.md)1e0e5588：真实返回实误ε容许|δξ|<103ε，额外声学D<164.8ε、宽Gauss强价≤206ε，须保控制后的实际原方程余。
+- [重落点后的新精确解析labels](notes/2026-12-08-e68bc6c3-R605-new-analytic-labels.md)ff0848e8：固定原HN_A参考坐标，共同南label带.00021；D≤1e−5且真正α后的复e差≤2e−13时，uniform无限tail直接得h带>.0000948、|h′−1|<.0011。两个新物理labels实际解析带.000022/.000079，旧北增量≤.0085时新域上增量<.01。门槛、累计条带损及完整uniform逆仍须真实候选消费；不是已完成全角Newton。
+- [真实未知低修正的完整type/raw差](notes/2026-12-08-e68bc6c3-R596-type-difference-on-the-unknown-low-correction.md)3123d3fc：角分部消所有未知二径导，实际全355 H1dual<1.230041e−17，两原实波未归一<2.761904e−17/2.731940e−17，极帽及gauge差为零。
+- [完整匹配源高角尾](notes/2026-12-08-e68bc6c3-R596-tail-of-the-complete-matched-source.md)b20bef20：真实高lift、两个端点、所有κ源保留；j≥355/400/1120/4097弱范<3.831349e−16/3.623372e−17/4.739062e−20/6.362181e−33，一角损后的4097尾<7.819757e−29。原有限有号源新16片art16152222557把j47..354载荷不确定降至5.263009e−18；这仍是源价，完整逆响应另证。
+
+- [R606](results/R606-a-continuous-355-mode-inverse-at-the-cauchy-matched-material-lock.md)ca94dee9/41a98077：真正R596同Cauchy/P46+α点完整0..354材料角×全部径H1、两原完整帽/ηκ/gauges的连续逆，σ≥469571/10^15、逆<2129603404；同场消E46后47..354 Schur同界。所有原坐标因子误、无限径泡、四物理端口及两有号方向严格付清；旋数增广列、无限高反馈及整个真实源强响应仍须。
