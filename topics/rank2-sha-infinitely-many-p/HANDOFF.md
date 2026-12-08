@@ -35,3 +35,7 @@ Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jac
 实际同步：2026-12-08 09:13:15 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8e088c8901e3a77b0c58492823d78b1c2ff7fafb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 09:18:55.937108 UTC，原生部分克隆 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 执行 git pull --rebase origin main；从 b09aa818be872ce02278daf82d61f45d48cf5db9 到本次已读 origin/main **d4f6ea71f0db957c0674553541eaf4ef6e1d1a60**。根 README 与本课题 README 差异均空，blob 依次为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+原生实际同步：2026-12-08T09:28:30.886864+00:00，git pull --rebase origin main；已读 fddf5c11b1b29d5fe6e582739181ca39f837f47e，根 README 与本课题 README 差异均为空。
+
+R1398 完整源稿已保存到 notes/2026-12-08-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md，正在独立全文复核；仅保存实物输入，尚未作跨素数非零结论。
