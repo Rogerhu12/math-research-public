@@ -15,3 +15,11 @@
 加入经严格下降及独立点证书核验的固定E225；逐处证明其原2、3、5旧向量和degree90实标架。D×E324的完整27点正型比较恰为(−20000,225)与(−200,22500)两产品，三条参考均真rankzero；两轴分别只读原D′与E225。保留相同物理位、primitive90及signed/ordinary控制，给第三整通常Sha主部的原首位充分判据，跨无穷研究素数的非零仍未证明。[完整证明](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md)。
 
 实际同步：2026-12-08 12:21:52 UTC，Actions run 48058841963 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5d7f934942df0a206fa824a506f2fda02df25853**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+正式登记回执：run35=48058841963/job147451310975成功，R1406正式提交8b1954990649e02efbcf59840e4cfc995e9e78d7。最后实际pull为上记12:21:52 UTC；两README保持已读blob b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。前次原生断连的未发布补丁与恢复步骤在本页归档链中，尚未删除或丢弃。
+
+三条固定秩二曲线现为D=E−648、D′=E−200、C=E225；54曲完整精确证书见[原表](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)。R1406的全部有限归一、原位平方及signed/ordinary通常Sha比较已付；三条原首位是否在无穷不同素数不同时为零仍待证明。
+
+正在审读的同号补篇：第三曲degree10真vacuum、degree90整行、同一旧R标记的Wronskian、完整三挠角投影与六sigma因式分解。新六因子为3δ、2δ、2δ、5、2+3ω、2+3ω²，重复2δ核必须保留。根手推的整数多项式为X(X+1)(X−8)²(X+4)L Ψ5(7X²−4X+16)，degree14、首项35z6；global在Actions做独立精确验证。母函数/多项式源在审，未以有限数值证书代替无穷非零。
+
+最新对齐边界：E81/E324的原参考vacua构成H⁰(O(2O))的两真实基；两轴在这两个基上分别落到同一D′行和新的225行。第三Wronskian恢复到相同标记后给x、1、−2y/x三种局部试验，但更大的双点极空间仍缺偶分量1/x，而且两轴的覆盖参数与图权尚须逐项对齐。不得由完整小空间基或非零Wronskian直接断言原Serre拉回类非零。
