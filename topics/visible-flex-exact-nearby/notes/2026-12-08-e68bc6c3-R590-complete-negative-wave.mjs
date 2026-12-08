@@ -45,7 +45,7 @@ console.log(JSON.stringify({r:toFloat(r.dW)[1],g:toFloat(dg)[1],truePhase:[toFlo
 
 // The current forward curvature labels and their symmetric physical boxes.
 const old=[['.6395','1.262','13.665',5535],['.8583','1.134','9.635',3906]];
-const cur=[['.65153','1.23845','22.100',12504],['.87443','1.11322','7.284','5777.33']];
+const cur=[['.65153486','1.23844405','10.335965','7752.265091'],['.87443078','1.11321189','6.964910','5525.569021']];
 const rho=I('1.8'),factor=I('6.65');
 const cz=w=>p(138,s(p(sq('1.724'),w),p('.40','1.724','1.217e-8')));
 lt(s(cz(z[3]),p(9,xi,'2.32')),p(rho,'.0009'));
@@ -58,12 +58,14 @@ const weights=[['199.392019','24.786253','335.923091','13.839406','2.389210','6.
 const ext=[],inner=[];
 for(let i=0;i<2;i++){
  const terms=([m,M,b,c])=>[sub(d(sq(M),sq(m)),U),d(s(p(12,M,c),p(9,sq(b))),sq(m)),d(p(M,b),sq(m)),p(M,s(d(s(p(12,M,c),p(9,sq(b))),sq(sq(m))),sq('4.59')))];
- const oldTerms=terms(old[i]),newTerms=terms(cur[i]),gg=i?'1.386':'2.145',ff=i?'1.311':'2.027';
+ const oldTerms=terms(old[i]),newTerms=terms(cur[i]),gg=i?'1.326':'1.309',ff=i?'1.254':'1.238';
  for(let j=0;j<4;j++)lt(newTerms[j],p(oldTerms[j],j===3?ff:gg));
- const [rad,f,g,reg,body,face]=weights[i];ext.push(s(rad,p(f,factor),p(g,gg),reg));inner.push(s(p(body,factor),p(face,ff)));
+ const [rad,f,g,reg,body,face]=weights[i];ext.push(s(p(i?1:'.864',s(rad,p(f,factor),p(g,gg))),reg));inner.push(s(p(body,factor),p(face,ff)));
 }
-lt(s(ext[0],inner[0]),1127);lt(s(ext[1],inner[1]),1380);lt(s(...ext,...inner),2506);
-const HH=s(p(5,s(...ext)),p(10,s(...inner)));lt(HH,13028);
+const minInvRay=p('.919527167','.89830158',exp(I('-.006101509'))),maxInvRay=p('.919527626','1.14360110',exp(I('.255926759')));
+lt('.820988',minInvRay);lt(maxInvRay,'1.358273');lt(d(maxInvRay,minInvRay),d('1.38518','.80624'));lt(d(maxInvRay,d('1.0071','.6395')),'.864');
+lt(s(ext[0],inner[0]),732);lt(s(ext[1],inner[1]),1375);lt(s(...ext,...inner),2107);
+const HH=s(p(5,s(...ext)),p(10,s(...inner)));lt(HH,11005);
 const hm='.014204046',dt=d('.0008',sub(U,I(hm))),t=d(dt,'.0072'),den=sub(U,sq(t));
 lt(p(two,dt),'.00264056563');
 const gr=d(p('.86','.739814705'),p('1.14','1.117977526',exp(I('.262029'))));
@@ -75,9 +77,12 @@ const bre=sub(sub(b0,d(p(B0,sq(t)),den)),p(B0,hm)),bim=s(d(p(B0,t),den),p(B0,hm)
 lt('.54',bre);lt(d(bim,bre),'.48');lt('.17',d(bre,'2.70'));lt('.014',p(d(2,3),sqrt(I('.0017')),bre));
 lt(d(1,'1.89'),d(p('.9926651','.86',exp(I('-.255926759'))),'1.117977526'));
 lt(d(p('1.0073413','1.14',exp(I('.006101509'))),'.739814705'),d(1,'.59'));
-const D=I('1.89'),X=p(sq(D),2506),H=I(13028);
-const prices=[];for(const [j,T] of [[26,'.557'],[28,'.127'],[30,'.031'],[32,'.00770'],[36,'.000481'],[42,'.00000751']]){
+const D=I('1.21582'),X=p(sq(D),2107),H=I(11005);
+const prices=[];for(const [j,T] of [[26,'.06728'],[28,'.01532'],[30,'.00375'],[32,'.000932'],[36,'.00005810'],[42,'.000000908']]){
  const J=2n**BigInt(j),K1=27n*J/100n-2097152n,K2=27n*K1/100n-2097152n;
  const a=d(1,(3n*K1).toString()),b=d(1,(3n*K2).toString()),pow=(x,n)=>p(...Array(n).fill(x));
  const v=p(d(2,3),sq('1.000001'),s(d(p(sq(X),a),2),d(p(pow(X,3),sq(a)),6),d(p(pow(X,4),sq(a),b),24),d(p(pow(X,5),sq(a),sq(b)),120),p(130,sq(d(p(sq(X),a,b,D,H),2))),'1e-42'));lt(v,T);prices.push([j,toFloat(v)[1]]);
 }console.log(JSON.stringify({real:[...ext,...inner,HH].map(a=>toFloat(a)[1]),ordered:prices}));
+
+const leg=d(p(2107,s(1,d('1.358273','.820988'))),4);lt(leg,1400);lt(s(p(d(2,3),leg),p(2,'3.142','.708')),938);
+lt(sub(s(log(I(2)),p(56,log(I(10))),p('-.00016',870000)),log(sub(U,exp(I('-.00016'))))),0);
