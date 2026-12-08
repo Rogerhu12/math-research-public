@@ -27,3 +27,9 @@
 在固定旧标记乘射影线上构造真实有理Hecke源，完整24生成元计数给递推并下降至固定S4商，原半乘积恰为阶三分歧点值。纯惯素偶深的非零divisor无抵消且不同深度支撑不交；双独立范数变量给原split估值的有限Euler式，另一个分歧点有真实全实relative-norm Euler源与分母筛。函数独立及除子筛均未替代原标记点值估计。[完整证明](results/R1441-a-fixed-rational-hecke-source-and-finite-euler-factors-for-the-original-split-divisors.md)。
 
 实际同步：2026-12-08 20:48:08 UTC，Actions run 48157850506 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e05f58f56f109b2de487df1fc5a8be02beaae1f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1442：任意指定偶深进列中的原乘积非挠及独立除子
+
+用δ整坐标的单符Hurwitz格、真实左右toric投影及四个单位陪集，证明一个固定原旧系数与单坐标共轭之和非零。两次K射线类选素后，任意有限组惯素精确偶深均有原半乘积在外层split素处估值18D*≠0，继而给无穷乘法独立及指定p次幂独立的原值。补齐有限乘积非挠，保留c(M)可能为零及全深极限估值尚未控制的边界。[完整证明](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md)。
+
+实际同步：2026-12-08 20:48:10 UTC，Actions run 48157850506 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1ba1f731bd3e7d2dce1b30c1c20070f75866c3b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
