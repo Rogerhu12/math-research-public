@@ -43,3 +43,5 @@ Use the complete physical torus to seek one fixed spatial metric at every materi
 - 2026-12-08：完整C²实际18（6033/2adb）log .13419548/Gram .14361635、19700站/1744双足。首全Q系数界2.52528不确定，新同函数Bernstein97a6fb1d已启；真正有限映射48035783889接18，下一物理必须恢复全部组合和新材点。见[实际18全账](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)。
 
 - 2026-12-08：实际18基Q的全盘逆缺口已由48044176694关闭（β<1）；仅同基Q或其已证全局映射组合可继承。共同g、全物理管及冻结精化仍待，新基Q须新系数包络。
+
+- 2026-12-08：六硬23→27（48033882392）四真步/九锥，27真H全返，原有限门过；两有限矩下降但旧Q Gram升5.55107。保step-03全目标账本供新全g输入，不再仅据有限矩宣称逼近完成。见[实际27](notes/2026-12-08-four-six-hard-physical-steps-retain-the-twenty-seventh-sphere.md)。
