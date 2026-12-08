@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2117-norm-one-power-residues-at-both-inert-opposite-poles**（已证明）：[完整证明](results/R2117-norm-one-power-residues-at-both-inert-opposite-poles.md)。真实半点在q=23mod24的惰性对侧pole强制g∈T_q^(4P)，在q=11mod24强制同一全局m=2k+1满足u6^m=u2^±2于T_q/T_q^(4P)。完整q=−1modP时前者给q+1≥4P log(2q²)/log3；后者两prime可各自通过而共同m不相容。两类失败均可同时保留固定F/B真实模p迹和另一半点所需奇偶订单条件；单prime可排两half。全列数字证书根执行通过，密度不当成原pole必出现。
+
 - **R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test.md)。把同一精确G延至固定复盘，真实Y下降Q故tors阶≤12；短log必零，Jensen跨所有大J计数，−p logN_p与有限处全J分母总预算精确抵消。对所有有理J含整J，只要Y tors即h(J)≤p(p−3)/4 log((p²−1)/(p−3))+O(p logp)，大复点总高度亦O(p²logp)。消费原R1838线性全深度周期界：充分大p的真p³层或任三枚≥p原层因子迫指定二次Mordell靶正Q秩；真p²整J但Y tors者每p至多O(logp)。未把正秩/浅层当已排。
 
 - **R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test.md)。固定原p后，所有变化E、K、Δ但quadratic-neighbor真点Y为tors的不同非整J共同满足∏_J den(J)^(1/p)|N_p，故其总数<(p−1)/4；不同J不能各自重复消费同一norm。精确eta S变换与微分缩放给同一G(Z)，q盘全部零点深度总和≤v_𝔮S；第二Fourier系数−4给σ7S单位时唯一Q_q候选及原J单位同余。q不除order-index时唯一prime/简单根；除index的q亦由总预算覆盖，未删原浅pole。
