@@ -1,38 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "74d977c7a73d9a325d1c023736a3eb1e2b87c47d",
+  "reviewed_commit": "654516fd70f55e82aafa3a06a3b91bacd5049297",
   "entries": [
     {
-      "number": 1369,
-      "source": "notes/2026-12-08-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md",
-      "source_blob": "4c868dcba8597e7e79c6e117e12a463634f1591f",
-      "result": "results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md",
-      "title": "高权 CM 代表的紧四元数核与非零完整旧周期",
-      "summary": "在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。"
+      "number": 1373,
+      "source": "notes/2026-12-08-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md",
+      "source_blob": "1a9ae48564bde55952b796c0966e254221a0725d",
+      "result": "results/R1373-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md",
+      "title": "原中央第三位在纯虚 CM 图上的完整二次迹",
+      "summary": "在全部原旧标记上隔离唯一极系数，证明精确 Fourier 交换并计算纯虚 CM 图的全部极点留数。带 Teich 权的真实代数迹保留中央项和两个端点；仅用水平阶一、二的整 Selmer 行给端点深度，不套用非法高阶整性范围。"
     },
     {
-      "number": 1370,
-      "source": "notes/2026-12-08-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md",
-      "source_blob": "f13099120a249988471ee9eaefde3dedaf8740b4",
-      "result": "results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md",
-      "title": "四元数整数测试向量、两个原周期与真实首商",
-      "summary": "在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。"
+      "number": 1374,
+      "source": "notes/2026-12-08-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md",
+      "source_blob": "770f9f56613d3be1e7c68bdfc83d2ebf4374de7f",
+      "result": "results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md",
+      "title": "固定秩二 Eisenstein 族在全部惰素代数权的原 signed 比",
+      "summary": "Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在 K_p 上的整同构消去共同局部周期而保留全部阶乘和 Euler 因子。得到每个大惰素处同一高值比的精确估值斜率，原通常主部不有限迫 H_D(p+1) 至少含 p⁴；另给固定代数标记族及完整 PF 系数公式。"
     },
     {
-      "number": 1371,
-      "source": "notes/2026-12-08-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md",
-      "source_blob": "8c3893a0dc86e06dce9aa968dee6b6a0cc3d86d7",
-      "result": "results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md",
-      "title": "原高中心 Hecke 值的超奇异双槽首位",
-      "summary": "在同一物理旧标记与原始导子求和中证明规范双槽系数的整性及首位公式 H_C≡κ_C²H_0,C，全部阶乘和 σ 的唯一 p 分母均已支付。参考 H_R0 因秩零原值而为单位；未用未许可的高阶 GM 范围。"
-    },
-    {
-      "number": 1372,
-      "source": "notes/2026-12-08-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md",
-      "source_blob": "3e785341d54bc591f8d106939a89a5733e6792b9",
-      "result": "results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md",
-      "title": "原首环面矩与单一秩二高中心值的精确估值",
-      "summary": "对同一表示的两条完整 Waldspurger 公式取比，结合真整数 Gram、惰素唯一估值和整谱核，得到 v_p(H_D)=2+2v_p(ã_p*)。故原 M₁ 非零恰当且仅当 v_p(H_D)=2，整个通常 Sha 主部不有限强迫至少四；无穷素数处取值二仍待证明。"
+      "number": 1375,
+      "source": "notes/2026-12-08-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md",
+      "source_blob": "c89684d54a9279ee611d0408aa729e89a424d6d9",
+      "result": "results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md",
+      "title": "同一对角高中心值在全部普通分裂素数的通常 Selmer 下界",
+      "summary": "原 Katz 测度的完整插值与 Agboola–Howard 的同一通常分量给 v_p H_D(k(p−1))≥h_p(1+v_p k)，h_p 至少为整个有理通常 Selmer 余秩；k=p^j 的最终斜率精确为 h_p。参考曲线的有理三挠排除普通异常，所有该权值均为单位，遂与惰素接口覆盖同一固定序列的全部大素数。"
     }
   ]
 }
