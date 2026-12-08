@@ -339,3 +339,9 @@
 - [近口圆角与整宽球弧的实际双接触](<results/R940-an-actual-fillet-contact-and-the-full-spherical-arc-force-the-maximal-saddle-body-below-the-required-exterior-reach.md>)。同一硬内心进入自由面外球，最大正向星体的真实初法管严格小于 .470，而初径十分之一是 .482。
 
 - [同一二十六步物面的两份全局压力接入实际有限焦锥](notes/2026-12-08-the-two-actual-whole-sphere-pressures-enter-one-finite-focal-physical-cone.md)。280个物理与直径方向共用两网负虚功门，旧Q/lambda保为诊断，原父PDE不重；新真实试物才求解与实价。
+
+## 2026-12-08　完整解析环面、近最短横圈与两周期全物理应变
+
+- [严格认证初环面 reach≥1.73、初径≤17.15573](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md)；[接近最短的闭横测地限制全物像相对于脊帧的偏移](results/R940-nearly-minimal-closed-meridian-geodesics-bound-the-world-motion-of-an-entire-torus-relative-to-its-moving-spine-frames.md)。
+- [六个真实闭合控制给移动脊、全横弧长和二阶共同度量的小族](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md)。[48个大端步骤与实际焦点、球及共同g定价](notes/2026-12-08-six-spine-closures-and-two-physical-first-strain-spectra-on-the-complete-thick-inflected-torus.md)。
+- [全环面Gauss–Codazzi首弯同时付两空间周期](results/R940-the-first-bending-equations-on-the-whole-circular-tube-split-into-invariant-angular-half-spaces-with-both-spatial-periods.md)；[直接世界速度等价于两个周期标量，二阶真闭横线有强制法项](results/R940-two-periodic-scalar-fields-describe-every-first-bending-of-the-complete-inflected-tube-and-fix-the-quadratic-meridian-forcing.md)。
