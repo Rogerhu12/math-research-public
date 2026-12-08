@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1428（原始三线性参考单位与实际两周期的精确相对中心值）**。构造固定原始秩零参考，在整个 t 区间给出确定单位同余；以一般 Ichino 公式保留真实退化因子和完整周期，精确比较原两周期的平方。正文已修正特殊经典层级定理的适用范围。[完整证明](results/R1428-a-primitive-trilinear-reference-unit-and-exact-relative-central-values.md)。
+
 - **R1427（两个秩一 Gaussian 补全的原始惯性增广非零）**。对固定 E405、E10125，证明所有充分大的好惯素数处原始有界 signed 商的增广非零；完整证明保留深三球模 p 检测、辅助环类轨道和同一局部 signed 生成元下的有界全函数比较。尚不等于原秩二非线性测试的非零。[完整证明](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md)。
 
 - **R1426（同号角族全盘消失与同一原始 theta 对的两个半首导）**。已证同一原始 theta 对的同号角族整个野圆盘投影为零，两个单对数投影各自精确给出原首导的一半；无须额外二次范数掩码，原首导非零仍未证。[完整证明](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)。
