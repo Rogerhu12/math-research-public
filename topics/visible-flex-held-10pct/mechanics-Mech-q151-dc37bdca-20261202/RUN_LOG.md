@@ -35,3 +35,9 @@ H4软270的468档在恢复旧artifact15700952625时子进程退出1，未形成�
 上述来源、哈希和分别的数值含义见[实际收执](results/source_receipts/held_restart_progress_and_input_recovery_471_4f20805d.json)。API于11:21:34明确限流，11:26:10 R154请求仍403、未受理；退避期间完成全部小参数与文稿。终端11:28仍不可用，当前数值计算保持运行。R153双pull已实完，下一公开pull截止11:51:38 UTC；R154以真实pull回执为准。
 
 11:31:45 UTC R154仅规则job请求已受理，实际双pull待回执；11:26的403未受理记录保留。普通过程CP469/470转固定全文定位，原文不丢，具体来源随CP471保留。
+
+## 472：三项原场继续与输入保存
+
+470实读462：free50已受24步、i24整步906/2218；275°五候选2112/4436；265°新组无actual_tiles游标，不能记零块。三场均未驻。本批以原物理worker继续，第四个短作业按到期顺序保存四个原H8 ZIP为artifact内uint8 NPZ；尚未执行，不先报已保全。[来源和完整签名](results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json)。
+
+R154 actual attempt8/job147423193397公开/私库pull在11:37:22.674922／11:38:51.210605 UTC完成，根与课题README未变，原件1548 B/277aace93c829784f2ebd477d946d38fd2ca76eb492c116256dc9b8d282dfb80。下一公开pull截止12:37:22。471 H2catch确认缺早期saved_g5成员；H4软270原cycle仍在固定Git，两项按原来源修复，已接受值不重算。

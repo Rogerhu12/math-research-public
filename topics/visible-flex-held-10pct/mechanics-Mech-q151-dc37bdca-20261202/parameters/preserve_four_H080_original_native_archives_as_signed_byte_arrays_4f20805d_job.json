@@ -1,0 +1,14 @@
+{
+  "name": "preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work",
+  "script": "preserve_four_H080_original_native_archives_as_signed_byte_arrays_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_four_H080_original_native_archives_as_signed_byte_arrays_4f20805d.json",
+    "--plan-sha256",
+    "f6313e7efa1f6627ed821dd5449ae79b5c30ed1c2e1665bb0a97d449f284984f",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

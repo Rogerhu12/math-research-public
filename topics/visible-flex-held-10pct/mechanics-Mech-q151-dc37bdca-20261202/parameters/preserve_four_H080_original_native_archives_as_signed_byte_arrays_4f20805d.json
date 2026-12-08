@@ -1,0 +1,52 @@
+{
+  "entry": [
+    "scripts/preserve_four_H080_original_native_archives_as_signed_byte_arrays_4f20805d.py",
+    "94bbd0c8899859f7c4cd72449d50de876c0c047c213222f1029bce25c8a508db"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "archives": [
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "archive_id": 15722124435,
+      "archive_name": "q151-extension-46926975423-1-contact-h080-fixed-free-L2",
+      "archive_bytes": 1334806,
+      "archive_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+      "observed_expires_at": "2026-12-08T13:07:21Z"
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "archive_id": 15723762624,
+      "archive_name": "q151-extension-46926975423-1-contact-h080-compliant-free-L2",
+      "archive_bytes": 1333681,
+      "archive_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+      "observed_expires_at": "2026-12-08T13:18:24Z"
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "archive_id": 15734418475,
+      "archive_name": "q151-extension-46926975423-1-contact-h080-compliant-sync-L2",
+      "archive_bytes": 1349631,
+      "archive_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+      "observed_expires_at": "2026-12-08T14:51:07Z"
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "archive_id": 15745522640,
+      "archive_name": "q151-extension-46926975423-1-contact-h080-fixed-sync-L2",
+      "archive_bytes": 599012,
+      "archive_sha256": "d7f56d5321d8ed2cf16acec6ab0ed6ca783db3d7ba8634b156c99208b6f4bef4",
+      "observed_expires_at": "2026-12-08T15:47:45Z"
+    }
+  ]
+}

@@ -93,3 +93,9 @@ python scripts/restore_archived_run_manifests_4f20805d.py
 H8新入口仅将PeakWindows、Footprints及CompleteWindows延后至原冻结父场加载之后；旧470入口及原35833 B纯读取器仍保留，未来薄读器复用其原归档检查。新物理场未产生之前不填写其真实归档。H2异常捕捉调用原11463 B纯读取器和同一462计划，只输出短错误记录，不求新平衡。H4软270沿467的四步、209块恢复；468的restorable=false表示没有可替代的恢复件，不否定此前已核场。
 
 所有新增参数和来源摘要均在本工程目录；单件文本<100000 B，大数组继续只留生成代码、签名及原Actions归档来源。历史源码仍先由Step6入口精确恢复。
+
+## 472：续算与原始输入保留
+
+三个物理job继续原worker：free50绑定真实462 archive及epoch request/job，接24步与i24的906/2218；265°／275°采用470的restore，SHA分别feb225b6…／4eb807f3…。不要把纯读归档代作物理归档，不把旧2060/2168块计作新试点。[完整签名](results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json)。
+
+原ZIP保全脚本按签名参数下载，逐字核定后写artifact中的uint8 NPZ，并重新读回。恢复以allow_pickle=False读取archive_bytes，按原bytes/SHA256核对后写回原ZIP；不提交这些二进制，不重算原循环。实际状态读取该run的preserved_four_H080_native_archive_bytes.json，不能用派发代作成功。
