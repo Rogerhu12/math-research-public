@@ -340,3 +340,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。
 核验：源15330 root/height全文独审，Q五系数及Q|c4³−c4A³G²、Res(C4,G)=2^16d^6与Res(Q,G)=64d³全部exact BigInt证书；q3长模、2/3惯性模的simple根、H≥Nlog(N−1)、逐p^i moment及primitive norm消费者全付。
 实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics.md完整证明及五表同步。
+任一真实单素数q接近十个有理CM中心，含q=原p、q2/3、supersingular及全整倍指数：M_q/H≤w(1+1/p)2√(2m)/9+o(1)，最坏平方14112/15129<1。用任意局部根pair在原projective Nns的≤N(1+1/p)轨、各向异性polarization及非étale深度u−a的真实群同构，故J=j*±q^b与B≤Cq^b的有理版本全部真p^a及其积有效有界。只计同一q上各place，未把不同q轨直接相加。
+核验：25018源root/height/kummer全文独审；p=q formal contraction的加法/单射/满射/迹范数、所有q的好模厚度、任根pair轨与md²抵消全核。Q原同条明确Q*>1存在量词及实际e=0校准，不另计结论。
+实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

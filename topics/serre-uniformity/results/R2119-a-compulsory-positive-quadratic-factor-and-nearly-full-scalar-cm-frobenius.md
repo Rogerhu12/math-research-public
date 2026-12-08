@@ -176,7 +176,7 @@ $$
 $$
 For large $H$ the total mass in (6) exceeds $H/4$. Choose an absolute $C_0$ so large that the bound in (1) at $g=p^b\ge C_0$ is less than $H/4$. If $b$ is the least positive integer with $p^b\ge C_0$ and $h\ge b$, a contact exists with $p^b\nmid n_q$, so $p^{h-b+1}\mid s_q$. If $h<b$, this prime power already divides $p^{b-1}$. For $p\ge C_0$ one has $b=1$ and loses no layer. The product of $p^{b-1}$ over the finitely many $p<C_0$ is fixed. Multiply it by an effective lcm to handle bounded $H$, where $N\le1+H$, to obtain (10).
 
-* If $\omega(Q^*)\le r$ for a fixed integer $r$, some one genuine contact has
+* If $Q^*>1$ and $\omega(Q^*)\le r$ for a fixed integer $r\ge1$, some one genuine contact has
 $$
                         N\mid C_r s_q,\qquad q\gg_r N^2              \tag{11}
 $$
@@ -216,3 +216,10 @@ All prime factors of $c$ are at most $29$, and $d$ is ramified rather than inert
 The primitive normalization has a nonempty varying arithmetic domain: for each split $q\ne d$, choose a generator $\pi$ of one prime ideal above $q$. Its two coefficients in $1,\omega$ are primitive. The image lattice of $(X,Z)\mapsto\alpha_d$ has index $2|A'_d|$. Take the least positive $c$ with $c\pi$ in that lattice. Its preimage is primitive, for a common divisor would divide $c$ and contradict minimality. Hence the normalization in (5) has $e=0$ and $Q^*=q$. This does not claim that those parameters solve the bare-cubic power equation; when they do, the original comparison and all the consequences above apply by the converse theorem. In particular a growing prime base has not been ruled out merely by keeping a fixed integer content in $Q_d$.
 
 The root and the height reader checked all 15,330 characters of the source, its cited signed factorization and the five normalized coefficients. The explicit exact-polynomial checks and the whole-level consumers (5)–(14) are included here in full. Neither the nearly scalar contact conclusion nor these subfamily bounds supplies the remaining absolute bound on the full original branch with unrestricted $Q^*$ and $I$.
+
+
+For completeness, in the original bare-cubic branch the ramified exponent $e$ in (5) is always zero. Direct substitution of the five rows gives
+$$
+ (A'_d)^3G(X,Z)\equiv(A'_dX+B'_dZ)^3\pmod d,\qquad d\nmid A'_d.
+$$
+The original record has $d\nmid G(X,Z)$, so $d\nmid A'_dX+B'_dZ$ and then $d\nmid Q_d$. Consequently $e=0$ and $I=2Z/c$ on every such original record. The general normalization formula in (5) does not add a ramified branch to the original input. The contact-existence assertion (11) explicitly assumes $Q^*>1$; when $Q^*=1$, (6) bounds $H$ and the original level is already bounded, but an empty support supplies no prime.

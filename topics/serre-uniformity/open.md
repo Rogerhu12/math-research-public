@@ -6,7 +6,9 @@
 
 ## 已付的新消费者
 
-**R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius**（已证明）：[完整证明](results/R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius.md)。五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。
+**R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics**（已证明）：[完整证明](results/R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics.md)。任一真实单素数q接近十个有理CM中心，含q=原p、q2/3、supersingular及全整倍指数：M_q/H≤w(1+1/p)2√(2m)/9+o(1)，最坏平方14112/15129<1。用任意局部根pair在原projective Nns的≤N(1+1/p)轨、各向异性polarization及非étale深度u−a的真实群同构，故J=j*±q^b与B≤Cq^b的有理版本全部真p^a及其积有效有界。只计同一q上各place，未把不同q轨直接相加。
+
+**R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius**（已证明）：[完整证明](results/R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius.md)。五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，Q*>1且ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。
 
 **R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion**（已证明）：[完整证明](results/R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion.md)。去CM伴随/共同二次场假设：对任一原全N与固定有理CM j*，所有k-split q≥5正接触以E自身Frob t_q,s_q和n_q=N/gcd(N,|t_q|s_q)满足Σn_q v_q(J−j*)logq≪ε,j* N^ε(1+H)；split/ramified于k的全N部分一次整除t_qs_q。单真L=p^h在q<L²/4可用一次Frob，q≤L^(2−δ)质量=o(H)。固定有限split support占ηH即全depth/全增强积有界，含全三倍/全偶及任大分母；q=p由普通惯性实际排除，不丢该分支。一般巨大标量Frob接触余支仍留。
 
