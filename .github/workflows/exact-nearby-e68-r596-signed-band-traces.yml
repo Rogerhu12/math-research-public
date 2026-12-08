@@ -1,0 +1,45 @@
+name: Price the disjoint input and test bands of the signed physical source
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-signed-band-traces.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47980470665
+          github-token: ${{ github.token }}
+          pattern: meridian-zero-wave-pair-*-47980470665
+          path: ${{ runner.temp }}/cells
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47926965414
+          artifact-ids: '16107957679'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/signed
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/head
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-signed-band-traces.py "$RUNNER_TEMP/cells"
