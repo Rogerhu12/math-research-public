@@ -8,3 +8,13 @@ The 4119-cell field matrices are unchanged by this computation. Four disjoint ra
 
 [Continuous dilation](2026-12-08-e68bc6c3-R581-continuous-material-dilation.md) · [Signed source projection](r508_physical_material_integral/material_terminal_projected_loads.py)
 
+
+## Complete annular integration
+
+The four disjoint half-open index ranges in run 47956932661 cover all 4,119 cells. The mesh endpoints, the three polynomial subtractions and both angular tapes are those specified above. Summing the four upward-rounded local answers gives
+\[
+ \rho_\eta<2.116580\,10^{-12},\qquad \rho_\kappa<1.152867\,10^{-20}.
+\]
+The corresponding constant-subtraction sums were below \(4.814855\,10^{-5}\) and \(2.353897\,10^{-11}\). The direct squared source costs before the independent physical normalization and north cut allowances are below \(3.196377\,10^{-5}\) and \(1.745397\,10^{-7}\). The extra physical metric normalization still enters as \((\sqrt{\rho_\eta}+1.2\,10^{-6}J)^2\), with the mesh factor \(J\) from the full dilation.
+
+The earlier 2,795-cell reference diagnostic (run 47953136112) used only the local four field-coefficient bounds. Its lower and upper scalar matrices returned respectively 50,586 and 50,585 negative pivots. After both gauge tests and both source columns, the four-coordinate Schur matrices both had two negative eigenvalues. Thus even this diagnostic gives an excess of one negative direction at the lower endpoint and a deficit of one at the upper. The full 4,119-cell continuous comparison additionally includes the cap, source and radial-complement charges.
