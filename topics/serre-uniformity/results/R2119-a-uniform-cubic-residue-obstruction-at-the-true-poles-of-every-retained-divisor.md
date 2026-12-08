@@ -108,3 +108,68 @@ $$
 
 $$
 Then $C\le1$: each occurrence in the first sum supplies a permissible block $p$, and each block from the second sum supplies $p^3$; any two blocks have product $1\bmod6$ and pass the local divisibility hypothesis. By [R15](../results/R15-ramification-splitting-and-cube-numerator.md) no original $p=1\bmod3$ divides $m_J$ in any case. This is a condition on the actual highest levels against the same ideal class, with arbitrary true-pole multiplicities and no assumption that a local branch occurs by density.
+
+## 5. Comparing all retained prefixes on the same denominator
+
+Keep the hypotheses and notation of §§1–4. Suppose that $m_J$ is an integer cube. The first version may be read just with the prime occurrences $p=1\bmod3$ retained in $m=P/b$, which automatically supply this cube condition whenever at least one occurs. To state the more general version, call a divisor $a\mid m$ admissible if $a=1\bmod6$ and every $\ell\mid(a,m_J)$ has $3\mid v_\ell(a)$. Include $a=1$. For each admissible $a$ put
+
+$$
+ z_a=u^{1/a},\qquad R_a=\frac{1-z_a^a}{1-z_a},\qquad
+ \xi_a=z_a^{(a-1)/6}\,D_a(z_a+\bar z_a)^{1/3}.
+
+$$
+Use the unique global $a$-th root for the chosen $u$, and the real rational cube root in the last expression as proved in §4. Then $\xi_a\in F,\ \xi_a^3=R_a$; in particular $z_1=u,\ \xi_1=1$. The positive place of $F$ above each true pole $q$ is always the one with $v(u)>0$, independent of $a$. Define
+
+$$
+       L_q(a)=\xi_a\bmod\mathfrak q_+ \ \in\mu_3(\mathbf F_q).
+
+$$
+It is well defined by the geometric sum at the positive place. At every $q=2\bmod3$ its sole value is one. We compare the entire vectors of actual residues, with the $q$-coordinates labeled by the same fixed rational primes throughout.
+
+Let $a<a'$ be **nested** admissible divisors, $a\mid a'$. Their quotient $n=a'/a$ is $1\bmod6$; any prime in $(n,m_J)$ has exponent divisible by three, since the two exponents being subtracted are multiples of three (allowing zero). In fact no second application of the own-coefficient test with a different original $j$ is needed. The root relation $z_a=z_{a'}^n$ follows from uniqueness, and, as exact equalities inside the one field $F$,
+
+$$
+ Z=z_{a'},\qquad Y=\xi_{a'}/\xi_a,\qquad
+ Y^3=\frac{1-Z^n}{1-Z},\qquad
+ \bar Y=Z^{-(n-1)/3}Y .                                             \tag{4}
+
+$$
+The last relation follows from $\bar\xi_a=z_a^{-(a-1)/3}\xi_a$ at both indices. Thus $Y$ is integral at every nonpole, is a unit at $\mathfrak q_+$, and has valuation $-(n-1)e_q/3$ at $\mathfrak q_-$, where this time $e_q=-v_q(J)/a'$. Its value at either complex embedding is bounded by $n^{1/3}$ directly from $|Z|=1$ and (4). At $\mathfrak q_+$ it reduces to the actual quotient $L_q(a')/L_q(a)$. Consequently (4) has exactly the input used in the Padé estimate §§2–3, with denominator $c_{a'}=H^{1/a'}$. We may use **the same absolute constant** for every such pair. In terms of original valuations this gives
+
+$$
+ \sum_{q:\, L_q(a')\ne L_q(a)}
+       (-v_qJ)\log q\ \ge\ \tfrac13\log H-11a'.                     \tag{5}
+
+$$
+The right side need not be positive for a small level. If the two full vectors were equal, (4) and (3) would instead give $c_{a'}\le e^{33}$. A true pole $q\mid c_{a'}$ exists, and at it the product $P_{\rm all}$ of **all** original attained powers of this curve divides $q^2-1$. Thus equality of vectors for even one nested pair forces $P_{\rm all}<e^{66}$, regardless of the weights at all other pairs. This proves actual pairwise distinctness along every chain when $P_{\rm all}>e^{66}$. Moreover $\log H/a'\ge\log q>\tfrac12\log P_{\rm all}$ for any pole; thus the loss relative to $\log H$ in (5) is at most $22/\log P_{\rm all}$.
+
+Let $S$ be the set of true poles $q=1\bmod3$; let $S'\subset S$. If
+
+$$
+  \sum_{q\in S\setminus S'}(-v_qJ)\log q
+      <\left(\tfrac13-\frac{22}{\log P_{\rm all}}\right)\log H ,
+                                                                    \tag{6}
+
+$$
+then two nested indices cannot agree even on $S'$, because no other prime can supply the lower bound in (5). If $P_{\rm all}>e^{66}$, the choice $S'=S$ always works. Every chain of distinct admissible divisors thus has at most $3^{|S'|}$ vertices. In particular write $m_1=\prod_{p=1\bmod3}p^{v_p(m)}$. Its consecutive prefixes, obtained by inserting one prime occurrence at each step starting with $1$, are admissible by [R15](../results/R15-ramification-splitting-and-cube-numerator.md). For $P_{\rm all}>e^{66}$,
+
+$$
+                  1+\Omega(m_1)\le 3^{|S|}.
+
+$$
+One may replace $|S|$ by $|S'|$ under (6). Thus with only one true pole $q=1\bmod3$ the entire loss of $1\bmod3$ layers from the order $b$ is at most two, across all the original primes and all their depths, without a CM comparison. More generally define $C$ as in §4 (the number of available $2\bmod3$ blocks consisting of $p$ if $p\nmid m_J$ and of $p^3$ if $p\mid m_J$). Form $\lfloor C/2\rfloor$ disjoint pairs of those blocks. Taking successive products of one such pair or one occurrence counted in $\Omega(m_1)$ gives a chain of admissible divisors of length $1+\Omega(m_1)+\lfloor C/2\rfloor$. The same upper bound $3^{|S'|}$ holds for this length; the leftover unpaired block is not counted.
+
+There is an additional consequence when the imaginary quadratic base field of the ordinary pole ideal is $F=\mathbf Q(\sqrt{J(J-1728)})=\mathbf Q(\sqrt{-3})$. Here the roots of unity $\mu_3$ themselves belong to $F$. For each $\zeta\in\mu_3(F)$ replace $Y$ in (4) by $\zeta^{-1}Y$. Its cube, complex absolute values and all finite valuation bounds in §3 are unchanged; the proof in §3 only needs these quantities and its actual residue at $\mathfrak q_+$. Denote by $[\zeta]_q$ the reduction at the chosen positive place. All the true poles split in this $F$ and are outside three, so every such reduction identifies $\mu_3(F)$ with $\mu_3(\mathbf F_q)$. We have, separately for each $\zeta$,
+
+$$
+ \sum_{q:\, L_q(a')\ne[\zeta]_q L_q(a)}
+               (-v_qJ)\log q\ \ge\ \tfrac13\log H-11a'.             \tag{7}
+
+$$
+Consequently no nested pair of vectors on $S$ differs by a common global cube root of unity when $P_{\rm all}>e^{66}$. Under (6) the same statement holds on $S'$, provided $S'\ne\varnothing$. The global action is free on any nonempty such coordinate set, giving $3^{|S'|-1}$ orbits. This improves every preceding chain bound by a factor three in this case. In particular if there is just **one true pole**, any two vectors would differ by one global root. The class number of $\mathbf Q(\sqrt{-3})$ is one, so $b=1$ regardless of the pole multiplicity. Any actual coefficient $p=1\bmod3$ supplies $a=1,\ a'=p$ with no assumption on $m_J$ beyond [R15](../results/R15-ramification-splitting-and-cube-numerator.md). It follows that on this single-pole stratum the existence of any such coefficient forces
+
+$$
+                          P_{\rm all}<e^{66}.
+
+$$
+With an integer cube numerator and no $1\bmod3$ coefficient, the same conclusion holds whenever the indicated two-block construction yields an admissible divisor $>1$. The residue argument proves distinctness along nested indices and uses the specified positive place. It does not require independent choices of cube roots at the various poles.
