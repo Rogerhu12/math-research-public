@@ -1,61 +1,30 @@
 # Retirement of generated historical Actions snapshots
 
+2026-12-08 导航整理：本说明此前完整87882B原文固定于提交 `4b534ff244ce18eca4d58f7a010623c52527fa21` 的同一路径，Git `46de5b762972778dacdd7d941308d8308689f084`，whole SHA256 `63a29a35d31a24902c6739d83fc8e7dd37aacf2fb25548f57da383cfc8f43afd`。本次仅把16张已有文件身份表及首19项recipe映射改成完整固定历史入口；以下全部科学结论、真实失败、未返责任、运行预算、数值结果表、原命令及恢复命令逐字保留。所有实际科学文件、独立输入、参数、证明和旧读取器均不修改；原观察早已退下的容量不重复记账。文内旧“current”沿用各节当时的记录，不能推定未知尾已完成。
+
+逐字恢复整份旧说明：
+
+```sh
+git fetch --filter=blob:none --depth=1 origin 4b534ff244ce18eca4d58f7a010623c52527fa21
+git show 4b534ff244ce18eca4d58f7a010623c52527fa21:topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md > /tmp/larger-generated-actions-retirement-full.md
+sha256sum /tmp/larger-generated-actions-retirement-full.md
+```
+
 2026-12-07 / Astra-larger-6b811939-20261207. The complete, untruncated public tree census at topic tree fbc54e7273adfcfb9c9c16aa86889a27f5e551af contains 13,870 tracked files and 200,908,183 bytes, above the root README rule 15 limit. This ordinary commit removes 19 historical generated replay/array snapshots totaling 1,142,042 bytes. Their independent input configurations, numerical source code, runtime configurations, source/array identities and mathematical reports remain. The three continued-profile inputs are retained.
 
 These deleted files are generated numerical capture and replay records from the listed public runs. The retained adjacent input-config, runtime-config, manifest, identity and binding files give their original recipe and source identities. The exact old bytes also remain in Git history at commit 384ec79bd28c23f144032848e672816be51dbe45; no previous commit is changed. If an old replay requires its literal generated record, retrieve it with git show 384ec79bd28c23f144032848e672816be51dbe45:topics/visible-flex-larger-amplitude/PATH into a runtime directory. The source files and original run specifications are available at the same historical commit.
 
-| Deleted generated path within this topic | Bytes | Public run | Original Git blob | SHA-256 |
-|---|---:|---:|---|---|
-| notes/public-actions-43602823170-1-coldtailprobe/cold-tail-residual/replay-spec.json | 12244 | 43602823170 | 6dab64b741849f8b85efe7beb44db2176e5e36d9 | 239df454fa8016d5564dd5c351cad959e77b6ee6577094c987f971fa3012ace3 |
-| notes/public-actions-43603818345-1-zerorkprobe/same-RK-candidate-native-probe/probe-spec.json | 28034 | 43603818345 | 2e7f970e96186bca2cec8553d919dbce07fb2c6d | 15a69c99554bbc672ac005959638dfbe98c9f4b4c2fc6c095aac34fa2ffcd830 |
-| notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/probe-spec.json | 28560 | 43604874829 | 2785c6a57059ce03717c14fa4881623a2c9e823e | bd1bbca6a3dbae4948df4802c86a87de9e47483020b591d2957432c813f697fb |
-| notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/probe-spec.json | 29866 | 43605912092 | 5ff2bbcd39dd3d383528f84fdef20a548b8f5697 | 5b3deb56857ec205f36745e72abc8404f5487f0b1b29fee20cc0067511c647b9 |
-| notes/public-actions-43607404925-1-nativeseed/native-actual23-seeded-full/seeded-solve-spec.json | 38856 | 43607404925 | 3f675e9babef224009169501994a92a91a678ba6 | 054b584407917b2038df322751d5f17c5f03a90467a8d85332314bf0e625b923 |
-| notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/capture-spec.json | 39627 | 43611175099 | 7c1c223b03dafde28deaccf714297a56a0f90ed5 | 96a719045765f45f572b3074340660a8b375405989d5f4b3b501fa8419b6dc07 |
-| notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/split-probe-spec.json | 50859 | 43619564953 | ea06f19c3a81b2f41b332beea8be516d7c2db6fe | ef847ce86d834a2e5a4eb58299d12d46b5e1ff64d2d253331672aa63df935486 |
-| notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/rawcell0-step-spec.json | 180567 | 43622149326 | e21905c1251df3c8408a01013c93839d68de7e3c | ac6f99929ea09e30e97a3a2b2649a2b25d24f7a05d5adae4357a1034299c0da0 |
-| notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/stage43-local-j-spec.json | 77028 | 43630351235 | 1f264eb349d7e5f8d3d65a4986c394fddb1e8094 | f813683b76caf4ede4b73bdc2085880b669736c2cf967be981869f7f34de1d05 |
-| notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/direct-ld-spec.json.gz | 145192 | 43634889730 | bc2a325c321ac6cd4ebf12cb0eee286473311c27 | ba9894bf30440cdbfb7a58684abbb2901193cf8c2cf3456425814cc2369d9d05 |
-| notes/public-actions-43636504089-1-directldtrial/native-direct-ld-trial/trial-replay-spec.json | 235579 | 43636504089 | 8b0712fbc9a7f4ed3a751bfdbfebb85984893f4e | d2354b22960b6e0b89b2baee132cc96d7604d983d0d4a20f6e882fb09f0f1146 |
-| notes/public-actions-43637356027-1-dampedchain/native-damped-chain-original-trial/trial-replay-spec.json.gz | 43727 | 43637356027 | fbb63df0ad0dddc9eda400539fb07f2eb4406862 | df935cb73bfd21dda3e1da4a32dbf0febc1f1efd93cf1c59999343bfca1d51db |
-| notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/trial-replay-spec.json.gz | 14990 | 43640772654 | 6210176b58a0d48d7dbb93aa50ed804f5aba1c74 | 5478acee110099d5ec6f9bdc842aa59da875ecede9ddeba9243bd35a59dd2add |
-| notes/public-actions-43645948199-1-current576native/native-current576-damped/current-solve-spec.json.gz | 12754 | 43645948199 | 6a62ab7c37adc60a9fda8b4c4a6634e72fb528e0 | 545d30efe63526f8a88c9a50ebe601aa8e5183abccebde7037a47983b3b8ae3d |
-| notes/public-actions-43655003971-1-modelresponse/current576-same-state-noJ-probe/same-state-noJ-spec.json.gz | 46850 | 43655003971 | 2c395ba341efad7ebdf95aa49fa50153e331dc3b | b87d90ba26b5e50b98eaae2f409fb0e87f8ff8552d20c88f7051924c86c91585 |
-| notes/public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/matched-primal-spec.json.gz | 47199 | 43656397000 | 95255a6c6411b342bf8ed1ce3af1a9b232bea4ce | 9c44b48347cc2ac4e2188a14bc08b2212129180389626934ccf6ddeb066d152a |
-| notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/current-solve-spec.json.gz | 50477 | 43657001633 | 3e62d06d2f118d42842da4743b8bb6cdc88eddae | 59536f64dc44c912dadef955fe9028136b875b776b1fd45d0eda4e66a6155c55 |
-| notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/realized-trial-spec.json.gz | 48071 | 43668743706 | e099f33cf71258462a14759fa86971f4154da49f | d23f3107df71723ac056bb84d224b0465ebc9d6522ddadb6d04a7841347be665 |
-| notes/public-actions-43675377211-1-current576native/native-word-first-current576/current-solve-spec.json.gz | 11562 | 43675377211 | c4f90e3b856a807e9a7896dd9b2a4bded539dae6 | 31d68c88acca1f1c7d4a189d5d6ae8ef3dafd50226fc369eff644be3919c1635 |
+[完整19行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 ## Retained recipe locations
 
-- notes/public-actions-43602823170-1-coldtailprobe/cold-tail-residual/replay-spec.json: notes/public-actions-43602823170-1-coldtailprobe/cold-tail-residual/original-constructor_runtime-config.json, notes/public-actions-43602823170-1-coldtailprobe/cold-tail-residual/replay-input-config.json.
-- notes/public-actions-43603818345-1-zerorkprobe/same-RK-candidate-native-probe/probe-spec.json: notes/public-actions-43603818345-1-zerorkprobe/same-RK-candidate-native-probe/original-constructor_runtime-config.json, notes/public-actions-43603818345-1-zerorkprobe/same-RK-candidate-native-probe/probe-input-config.json.
-- notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/probe-spec.json: notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/candidate-factory-identity.json, notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/original-constructor_runtime-config.json, notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/probe-input-config.json.
-- notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/probe-spec.json: notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/candidate-factory-identity.json, notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/candidate-initializer-identity.json, notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/original-constructor_runtime-config.json, notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/probe-input-config.json.
-- notes/public-actions-43607404925-1-nativeseed/native-actual23-seeded-full/seeded-solve-spec.json: notes/public-actions-43607404925-1-nativeseed/native-actual23-seeded-full/native_runtime-config.json, notes/public-actions-43607404925-1-nativeseed/native-actual23-seeded-full/seeded-input-config.json.
-- notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/capture-spec.json: notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/capture-input-config.json, notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/capture-manifest.json, notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/native_runtime-config.json.
-- notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/split-probe-spec.json: notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/native_runtime-config.json, notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/split-probe-array-manifest.json, notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/split-probe-input-config.json, notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/stage-43-window-source-identity.json, notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/stage-58-window-source-identity.json.
-- notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/rawcell0-step-spec.json: notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/native_runtime-config.json, notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/original-integration-grid-identity.json, notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/rawcell0-step-input-config.json.
-- notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/stage43-local-j-spec.json: notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/native_runtime-config.json, notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/original-integration-grid-identity.json, notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/stage43-local-j-array-manifest.json, notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/stage43-local-j-input-config.json, notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/stage43-local-j-window-identity.json.
-- notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/direct-ld-spec.json.gz: notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/direct-ld-input-config.json, notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/native_runtime-config.json, notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/original-integration-grid-identity.json.
-- notes/public-actions-43636504089-1-directldtrial/native-direct-ld-trial/trial-replay-spec.json: notes/public-actions-43636504089-1-directldtrial/native-direct-ld-trial/native_runtime-config.json, notes/public-actions-43636504089-1-directldtrial/native-direct-ld-trial/trial-input-config.json.
-- notes/public-actions-43637356027-1-dampedchain/native-damped-chain-original-trial/trial-replay-spec.json.gz: notes/public-actions-43637356027-1-dampedchain/native-damped-chain-original-trial/native_runtime-config.json, notes/public-actions-43637356027-1-dampedchain/native-damped-chain-original-trial/trial-input-config.json.
-- notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/trial-replay-spec.json.gz: notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/native_runtime-config.json, notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/restored-original-mathematical-identity-before-seed.json, notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/trial-input-config.json.
-- notes/public-actions-43645948199-1-current576native/native-current576-damped/current-solve-spec.json.gz: notes/public-actions-43645948199-1-current576native/native-current576-damped/current-input-config.json, notes/public-actions-43645948199-1-current576native/native-current576-damped/native_runtime-config.json, notes/public-actions-43645948199-1-current576native/native-current576-damped/original-live-identity-before-selected-seed.json.
-- notes/public-actions-43655003971-1-modelresponse/current576-same-state-noJ-probe/same-state-noJ-spec.json.gz: notes/public-actions-43655003971-1-modelresponse/current576-same-state-noJ-probe/array-manifest.json, notes/public-actions-43655003971-1-modelresponse/current576-same-state-noJ-probe/original-constructor_runtime-config.json, notes/public-actions-43655003971-1-modelresponse/current576-same-state-noJ-probe/probe-input-config.json.
-- notes/public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/matched-primal-spec.json.gz: notes/public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/array-manifest.json, notes/public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/original-constructor_runtime-config.json, notes/public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/probe-input-config.json.
-- notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/current-solve-spec.json.gz: notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/current-input-config.json, notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/native_runtime-config.json.
-- notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/realized-trial-spec.json.gz: notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/array-manifest.json, notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/original-constructor_runtime-config.json, notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/probe-input-config.json.
-- notes/public-actions-43675377211-1-current576native/native-word-first-current576/current-solve-spec.json.gz: notes/public-actions-43675377211-1-current576native/native-word-first-current576/current-input-config.json, notes/public-actions-43675377211-1-current576native/native-word-first-current576/iteration-000/word-candidate/word-array-manifest.json, notes/public-actions-43675377211-1-current576native/native-word-first-current576/native_runtime-config.json, notes/public-actions-43675377211-1-current576native/native-word-first-current576/parent91/input-binding.json.gz.
+19个历史Actions记录的逐项完整recipe映射保存在[固定全文的本节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md#retained-recipe-locations)，其原input/runtime配置、manifest及source-binding文件仍在各自原路径。这次只收束本说明中的重复身份导航，没有退出其中任何独立文件。
 
 ## Two further completed numerical reports, 2026-12-07
 
 The next ordinary deletion removes only the two generated JSON reports below, a total of **98,947 bytes**. Both actual report bodies have `terminal: true` and child exit code zero. Their complete mathematical conclusions, failed Gram/curvature results, independent input definitions, all executable sources, complete request parameters, three fixed-field refinement records and 21 mesh identities per run remain available in the retained Markdown reports and source files listed below. No unfinished Run77, Run81 or Run98 report is removed. The nineteen earlier deletions in this note are unchanged and are not counted again.
 
-| Current compact generated JSON, relative to the topic | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| notes/run75-parity-gauss-kernel-shell-46210425774-1.json | 46196 | d641896ffb785edc323f53e76eb0c31a74bbcfb3 | 1f3ac78a8ed020a0a18267387546d15de5af6a33340b033163cfd8ea480603bc |
-| notes/run76-conformal-inverse-shell-46212626407-1.json | 52751 | 4669c548a9b16d6eda08ceed14f5e35eb3a3ea2a | 2202810b0479265f268044354dc21bf078c2e76f975b5893de7fcf5e08821d7a |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 These identities refer to the current compact canonical JSONs, not the larger original terminal serializations whose separate identities are recorded in the retained reports. The complete original mathematics stays in [Run75's report](2026-11-29-run75-three-shells-continuous-support-and-finite-terminals.md), Git blob `fcc6fd4ec251866e99c09722e4879678ff02aa1c`, and [Run76's report](2026-11-29-run76-full-conformal-shell-terminal-conclusions.md), Git blob `96dee9c07efba839d66d84e4bcda9a3230788d3e`. Their bytes are unchanged by this deletion. Run75 completed run 46210425774/job 141182668374 at 2026-11-29 01:42:08 UTC; Run76 completed run 46212626407/job 141189507537 at 02:08:47 UTC. Each completed all 18 recorded phases. Neither attained ppm or the required reach; the old held-region results retain their historical meaning, without restoring that removed completion condition.
 
@@ -76,10 +45,7 @@ Replace the path with the Run76 path for its report. Restore such generated outp
 
 Root independently read the actual Run71/74 generated receipts and their full mathematical reports. Both receipts have `terminal: true` and child exit 0. This ordinary current-tree retirement removes **81,877 bytes** of derived JSON only. Run73's two snapshots were inspected and retained: later official records report cancellation and unknown suffix science, so they are not called naturally completed. Run77/81/98 and all independent inputs also remain.
 
-| Retired generated path | Bytes | Current Git blob | SHA-256 |
-|---|---:|---|---|
-| notes/run71-darboux-finite-shell-46208926705-1.json | 40261 | bb7a6a4b56f16ba16e1bf091cfe7a041c02bcdf3 | 18bdb1391920c5805c254ab37c3f0fb4a71e99268284b4d895f1fff38e31cb56 |
-| notes/run74-full-angular-codazzi-shell-46209779968-1.json | 41616 | a4ccb7521a36d6b1431b49814eb3da1e56e8a030 | e84e5a335f9877b63f899d71c5ef12a7ba71dc1cd4146864a73518937fe9bae1 |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 The unchanged complete reports are [Run71](2026-11-29-run71-three-original-finite-darboux-shell-terminals.md), blob `af04ca51af3b01ca0cbb0b8f1d22427a80150126`, and [Run74](2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md), blob `65737510830dc0114167afae01e2ac43ae167bb5`. They retain the full mathematical conclusions, actual failures, all three frozen-field refinement records, 21 mesh identities per run and original source/output identities. Run71 completed run 46208926705/job 141177988877 on 2026-11-29 at 01:19:21 UTC; Run74 completed run 46209779968/job 141180661358 at 01:34:20 UTC. Both completed 18 stages and 69 measured phases per family. Their Gram errors and curvatures fail the target; historical grip measurements do not reinstate a removed completion condition.
 
@@ -93,10 +59,7 @@ For the exact compact JSONs, use `git show 56b7fe80f00880aed30189fe9565af6465c20
 
 Root read the full Run65/67 terminal JSONs and complete mathematical reports, then checked every scientific input against the current main tree: all 11 Run65 and all 10 Run67 bound Git blobs still agree with their unchanged requests. This ordinary current-tree retirement removes only **48,551 bytes** of derived runtime JSON. The complete mathematics, independent inputs, full sources and historical output identities remain.
 
-| Retired generated path under notes/ | Bytes | Current Git blob | SHA-256 |
-|---|---:|---|---|
-| run65-balanced-crowns-negative-waist-46201968538-1.json | 22030 | eb1ec0db7c11b344e43fbab32ee4018b569569fc | f39f2c8415cb7bb8417d7f19338a6b1e326b4724364fbcefc4fa18a4511cac2e |
-| run67-longitude-transport-46202078993-1.json | 26521 | 4da6a124961c9249b2be86c746174f92598eca0a | c341848fb205eaad574903a9c9d95bd0cefc59d03d4809bb9c466bda34995dbf |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 Run65 run 46201968538/job 141155998190 completed on 2026-11-29 at 00:34:36 UTC: wrapper exit 0 and all four scientific processes completed 15 reports each with exit 0, giving 60 reports and 60 actual meshes. Run67 run 46202078993/job 141156338875 completed at 01:08:28 UTC: child exit 0, all 18 stages complete, 69 measured phases per family and 21 actual meshes. Their full failures are preserved in [Run65's mathematical report](2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md) and [Run67's mathematical report](2026-11-29-run67-three-longitude-transport-tori-terminal.md). No convergence, metric or reach claim is strengthened by retiring their generated receipts.
 
@@ -114,13 +77,7 @@ The actual original run 46433859874/job 141900473622 used source commit b80e2c29
 
 The unchanged [complete request](../computations/run149-r1180-full-signed-tube-interval-request.json) is 12,344 bytes, Git 15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e, SHA-256 e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347; the complete-delivery JSON also remains at Git 399621c336361342f5d3683947efc39fa92d4701. The five independent scientific files are:
 
-| Path under topic/ | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| scripts/resume_20261130/r1180_run149_interval.py | 4926 | 587adb487e76f4142869dbecc1f55baaa4c4b8e5 | deba8d6b4bbc884b37509d290ab07861fcde4c5c20782edfbcd857d050b85cd9 |
-| scripts/resume_20261130/r1180_run149_primitives.py | 7142 | ce6d8d46500b8797672600eb41cb824d23a4593e | 52c3e4849c261ae464476346f96a1e272d3963e78ca3a96fc0375cb9f8b08435 |
-| scripts/resume_20261130/r1180_run149_geometry.py | 3909 | d9c5fcf6074578f5181d0c883788328cda4bd8ac | 15f18543374d43ae134e48177958e837857f733de1991e9ad50c034ad6a61222 |
-| scripts/resume_20261130/r1180_run149_signed_tube_interval.py | 12987 | a00124c8d6a23e3578be74d7bd820f7a28ac6329 | 32fa0b7c28186ee27556e26392832b9f8e30c25e90f801a1bdc10e08392ba93d |
-| computations/run149-r1180-full-signed-tube-interval-parameters.json | 4136 | fcc409757771ec36df9e918d000b624056df2a16 | 31e750e9f25c43dd72408f244d75477160ad8faa62998fbdc213403e196c67c5 |
+[完整5行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 After restoring the request's environment, reproduce with python -u scripts/resume_20261130/r1180_run149_signed_tube_interval.py --parameters computations/run149-r1180-full-signed-tube-interval-parameters.json --out RUNTIME. Exact retired JSON is recoverable by git show fd59c72cd96cdcc05c0c4460acac443597f3b261:topics/visible-flex-larger-amplitude/notes/run149-r1180-full-signed-tube-interval-46433859874-1.json into a runtime directory and checking the SHA above. The terminal certificate's separate original identity remains 5726 bytes / 7d2deb64d70f194922e05ab443a0b88eb834b227695936b9c29c8ad395883dd8. The final FIFO's 1,192,863 remaining records concern only .930 curvature, whose strict negative witness was already found; they do not represent an unpaid .917 tube domain. Full replay and the 62,028,876-byte FIFO identity remain in the request/proof/history.
 
@@ -130,19 +87,13 @@ The full scientific records and the complete mathematical reports for [Run54](20
 
 Only the following **36,478 bytes** of compact generated observations are retired. Both full mathematical reports, both full identity companions, every independent scientific source, every parameter file and both complete requests remain in current main. Root checked all 21 Run56 and all 16 Run54 scientific bindings against current main: their 25 distinct Git blobs agree exactly.
 
-| Retired path under notes/ | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| run56-half-transfer-flare-46188700000-1.json | 21583 | 2cfbe5cc126eb96fb4379ca418e110424933863a | 114ecd2b4c8a78da849d7c2d9320a80f01ff6230713379a4200c2146e685e635 |
-| run54-prebent-waist-46184263875-1.json | 14895 | 07ad51c5bad5dc9126a6c4e816da0a13bb0a2f0e | 29c237bba6a348b8e482062c9ea301d5b580c7a368cc9a707749ec8d16509b07 |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 Run56 is run 46188700000/job 141114328452, source e3267ada9a3fec4df947da7ff7dccb01fe270884, child 2890, returned 2026-11-29T01:16:45Z. Run54 is run 46184263875/job 141100511438, source 98df101c0538fa9d6e6a8efc035564c88a6cc8f8, child 3186, returned 2026-11-29T02:07:04Z; its completed scientific step ended at 02:07:08 UTC, before the outer cancellation at 02:07:25 UTC. All existing failure conclusions, including the large actual Gram defects, remain unchanged.
 
 The unchanged full requests are:
 
-| Complete retained request under computations/ | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| run56-half-transfer-flare-request.json | 32263 | 2e533c1a2799ea35d16a128cffde2a0672b5f4ca | d3f83c9134cb041e72b49879eeb5af36f06396ce16f25f6c3e73535d1e342152 |
-| run54-prebent-waist-request.json | 26959 | 9ea19201b3eb80bb84fca6f63cdaf7f6033da73d | a9dcf1952383786ad1c4aa7f1c642b28a7b95d86f68540b53ba61b777d0d1c8c |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 These bind the complete input words, environments, original stage budgets and every full scientific file. The retained original-and-retired-output-identities companions are Git 83ed6a6e113df3aa68e61942e0777f2f6f1114af (Run56) and c86d2d8f0753bc5b107b5bf84c4e1c167b7dbbb2 (Run54). They retain all original report/point/mesh identities and are not deleted. Historical identities of larger original serializations in those reports keep their original meaning.
 
@@ -179,18 +130,7 @@ Only notes/run156-static-ellipse-46519269848.json (69185B, Git50dd09fdd835209290
 
 All ten distinct source/parameter bindings remain complete, with these actual current identities:
 
-| Retained path | Bytes | Git blob | SHA256 |
-|---|---:|---|---|
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py | 9513 | ed226f478dc1b59fec4077a64844c86cae913b6c | be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01 |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_equal_perimeter_round_tail_seed.py | 5985 | 0d850d7432734e2536ad223c0c04d4aabe1c7607 | 59ee1d0cefc79efc0266be7a88b10d9c15bb9d0f4f50bf93877cc6b7b0a17114 |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_seed.py | 1199 | c416320439a0596c23f7e4f965066678c75e632d | 8bb229b00d5cef8e4f29f8d0227c9864bb00804d59d38daf32a9f61f2a26b982 |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_gram_model.py | 18407 | a92fb8115cc4db0acfb9b9931d2252e8a0bc5ecd | ce0418137e43ea4104d91285632e666a905534a17b1bc8daa3110a9e076d4a3a |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_geometry_reports.py | 17306 | 198d91bf384484eb06523890245190e0a9c45ef8 | ef6f4458ceec4c52b4792d888566ceb752ed090d8e62ccf19eab67ed3a56b53a |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py | 12429 | 927fb7569cd5ed4a410935b157b6d9e9454b149a | 854597c6035b4902046f70075dd9811696d1dd9bb9ce16ae7562cba4c0e321e7 |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run156_static_ellipse.py | 18230 | 7a468c20c5b59634fbdfcef13e890d8ca4c0650b | fc3775f11a7bc4eba0bb9bd040d0b5b9b632aaefea6ccaeb960a1ddc626b531b |
-| topics/visible-flex-larger-amplitude/scripts/resume_20261130/run156_after_upload.py | 4279 | dfd061090fa0079106aabe0ddc4d3bd6071fcd23 | f7eca0c7af87f8aa27e46f4ea6b9f6f563dadaf71679e3342b4155d8ab7b5fc3 |
-| .github/workflows/visible-larger-run156-static-ellipse.yml | 5995 | b903d6ffc4cadda9c7680edaaa65a0896176ffda | d15b4521bc5c75cca3b3054e33229321f81d84223c099272aa859a4c3064562b |
-| topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json | 7938 | 0b9c6ea256fea5f1937635f46ec126edfc1b9a25 | 9330ea6184cc010d6b7c4d8cc1d19849c984831be3316d286d35048400125f8c |
+[完整10行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 The full original request also remains at computations/run156-static-ellipse-request.json,8414B,Git47d903dabfac74701d2228a07555c4e8d8e0968b,SHA256 fa31f64dc0c9d6aa218e88c162609ad673de6b9545d0c3de94980ae981c515e3. Full dependency closure and all parameter literals remain in computations/run156-static-ellipse-complete-delivery.json,16910B,Git85f67a92441111204a888815f3389416a4d7750b,SHA256 977d199954d6ae3bffb2a0b9e0459de193155569aace5b23ff015fd4155fee06. The source dependency graph terminates at the retained r1220 base; no omitted generated state supplies the initial geometry.
 
@@ -229,22 +169,7 @@ If the original driver returns75 at its complete-iteration handoff, rerun this s
 
 以下14个已声明科学源/参数的当前完整路径均与原字节、Git blob、SHA256吻合；原Python入口的本地import闭包均在此表，未读任何被退观察作为输入。前11个源在 `scripts/resume_20261129/`，两个closed_body源在 `scripts/resume_20261128/`，参数在 `computations/`。全源继续保留，表不是源的替代。
 
-|角色|文件|字节|Git blob|SHA256|
-|---|---|---:|---|---|
-|poisson_clock_and_frame|`scripts/resume_20261129/r1070_poisson_clock_and_bishop_frame.py`|6156|`b8102fd109cab50faa1e7a6537fc957ca1d1dc68`|`de2c5f6e5163849c0427ab9944c96dee3f2c5fd3c3a0144841c6f695faad958e`|
-|positive_three_component_moments|`scripts/resume_20261129/r1070_positive_ray_moments.py`|5604|`5f95594943df36995c097492d2f6a6c78760323a`|`1309f7053d98b5c7cfa6a9fcc5c0bb60a2eefef26c0351847cce35ad12206c74`|
-|clamped_spatial_ray_model|`scripts/resume_20261129/r1070_clamped_spatial_ray_model.py`|9793|`6f23a712142e1fa05db29c972e695a6bc6951e72`|`a904af951a7c5c49e6a460504b261876c1c939fbd3771c0eb345128d1db9326e`|
-|physical_mast_world|`scripts/resume_20261129/r1070_positive_mast_world.py`|8842|`954e64f7923ac69f1af4a80ec83d702c0e82a268`|`698b209a9c3feb04222f53c4d7ec8d2aa67ef94166d9cfda788f1bc010bd50f6`|
-|positive_physical_inverse|`scripts/resume_20261129/r1070_positive_physical_inverse.py`|6816|`9c4eed0bf96e7033429fc5a87b287055e2b9e3f9`|`445d501dc78143b0dd1e93e061c071d07d67889649c0a22a4b858cb36b10a65c`|
-|independent_whole_geometry|`scripts/resume_20261129/r1070_positive_mast_observations.py`|4542|`f16cc66242890906a55d6db0b3de5008f5b7f6f7`|`5476da6e00c4bcb0def8762a5661646f0955d11c359afcf18ebe75586cfdc090`|
-|script|`scripts/resume_20261129/r1070_run134_positive_mast_spheres.py`|10316|`074c0be2426845ec80b94ae015a01c09fa24cbf7`|`92b5b5920ca0a9a607dd8d3ed1782c146f3ada649733bb05f11d4fcc60fae9c6`|
-|rigid_mast_and_fixed_housing|`scripts/resume_20261129/r1067_rigid_mast_and_fixed_housing.py`|7296|`06affc2ede9496e1c0ad68adfbdbf4dce259fc50`|`d065e3e78f4dcb73472f13b7a53739c56fd7f1c40be03d8278c22d94d0664007`|
-|whole_terminal|`scripts/resume_20261129/r1067_whole_mast_sphere_terminal.py`|19044|`60c4b96de42803b0b4fcb2473407f1aacdfe376c`|`428a189fe710fed3e444dde29e9f22a284efcc9eb0242b8ef79caf7f296d0098`|
-|original_wide_geometry|`scripts/resume_20261129/r1036_wide_sphere_geometry.py`|6728|`128e4119c8c1413e94215cb70fe872902b8c03e1`|`f7ef457fbcaf83d4fe6856b5a639581480d11eb16c98314f358cf65a497c661d`|
-|original_physical_rows|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|`e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227`|
-|original_sphere_mesh_terminal|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|`fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197`|
-|original_all_normal_chords|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|`eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050`|
-|parameters|`computations/run134-positive-clamped-mast-spheres-parameters.json`|13329|`d2a681ead30d4a26c40f815b6de24fe3a4b3e2d2`|`ce998632c0b3f22a7cf62fd3e32c610477270f5038afa2c88fd2d0c00153527e`|
+[完整14行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 原request `computations/run134-positive-clamped-mast-spheres-request.json` 17770B，SHA256 5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00也保留；其中含完整参数预算、14输入、监督/回执程序及工作流身份。独立参数包含原三种子107007/107041/107093、全部四级训练/三级原目标refit、真Poisson donor参数及终端69相位/7网格；不需要下载某个未列出的初始场。当前文件索引搜索未返回该被退文件的命中；这不作为全仓无消费者的证明，任何旧读取者可按下面固定历史恢复原路径后继续。
 
@@ -277,13 +202,7 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run
 
 删除前按当前main树逐项核存在、字节与Git blob，再完整读取以下五项并独立核SHA256，均与原request完全相同，未修改任何一项：
 
-|角色|原完整路径（相对课题）|Git blob|
-|---|---|---|
-|geometry|`scripts/run158_spindle_cores/run158_spindle_geometry.py`|`9d7d7bff8232d145894ab5a0aeab41b636b95a54`|
-|solver|`scripts/run158_spindle_cores/run158_spindle_solver.py`|`7a54ccdbe9ccae269e7a718439dcc8aea6daad9a`|
-|audit|`scripts/run158_spindle_cores/run158_spindle_audit.py`|`88613a4b24d9eb508d7486fa4ecc5be0bb129f74`|
-|contract|`computations/run158-spindle-core-joint-frozen-metric.md`|`bdf59a25380d52ac0a2a064012c078588f069542`|
-|parameters|`computations/run158-spindle-core-parameters.json`|`131cb75f05808bd4abc0db7a86d767e08e0dbbf1`|
+[完整5行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 完整源字节及SHA256原表仍在request。原科学源、契约、参数、失败报告与全部后续未完成记录保留；不从旧工件挑换科学输入。
 
@@ -295,13 +214,7 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run
 
 2026-12-07 实际整读并逐件重新计算以下五份源的 SHA256，当前树的路径、长度和 Git blob 均与原 request 一致：
 
-| 保留文件 | B | SHA256 |
-|---|---:|---|
-| `scripts/run157_curved_caps/r1233_world_geometry.py` | 30838 | `ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206` |
-| `scripts/run157_curved_caps/r1233_joint_solver.py` | 28088 | `6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521` |
-| `scripts/run157_curved_caps/r1233_world_audit.py` | 44842 | `6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212` |
-| `computations/run157-curved-cap-joint-frozen-metric.md` | 28838 | `aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38` |
-| `computations/run157-curved-cap-parameters.json` | 10819 | `497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33` |
+[完整5行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 原科学提交 `7255a38d9031b52be2c1971e4ce256a00c78c9ec`；design run `46570754223/1`；完整 refine run `46583103916/1`、artifact `15460240170`（36296838 B，ZIP SHA256 `a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2`）；完整 audit run `46591744290/1`、artifact `15460400173`（43974183 B，1700 members，ZIP SHA256 `b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2`）。原科学失败保持：共同 A1 上 F1/F2/F3 Gram 最大分量约 1.12750/1.12652/1.12595；有限法向弦商也失败。数值预算完成不等于本课题完成。
 
@@ -328,19 +241,7 @@ git show d258a2f88e06dc5613fde02780756b2c9720e7ee:topics/visible-flex-larger-amp
 
 原 [request](../computations/run143-r1152-moving-parallel-thick-spheres-request.json) 19808 B，Git `3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a`，SHA256 `f9b2d9f7906ce509839af0358a898a095bb2ceee4653e4a6c26240d2f3adec55`，保留全部family、四阶与三级refit预算和全69相位/7网格。Python入口已完整读，唯一读入的科学文件为所列参数；原场在该次run内部生成，不读已退观察作为起始场。2026-12-07再整读以下11源，当前路径、字节、Git blob及独立SHA256均吻合原request：
 
-|保留完整源或参数|B|Git blob|SHA256|
-|---|---:|---|---|
-|`scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py`|7752|`b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc`|`e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15`|
-|`scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py`|6250|`be39acdf7337b7f4e00e8482c733906be64c81c7`|`35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23`|
-|`scripts/resume_20261130/r1152_parallel_world.py`|9932|`201fb81e10398ff2febd62a9c6911f3515aab509`|`c4a5514503673432b513681277895de81f6682e7d9609193231cb5cfdb9c0b29`|
-|`scripts/resume_20261130/r1152_parallel_inverse.py`|9588|`a8368d404e9f57f495915896238f182d7b30a57b`|`196a7fdf8a530710ba5be959fd0580050334e0830d9452d6ee03208dc8d92abd`|
-|`scripts/resume_20261130/r1152_parallel_measurements.py`|9553|`024227ac92b9a73d33da72366b90716f27ff2229`|`66fa595758a84a31b18008d6554148cb998c0556fa03b84ceef1eb381527859b`|
-|`scripts/resume_20261130/r1152_run143_moving_parallel.py`|8859|`dac6de918992b3b4cab893f3d457f872ee67f718`|`a1f981f6365c554c93ca6a8ffa3fecc8f3bad9de2d4890c3b908d8716726c6b8`|
-|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|`e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227`|
-|`scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py`|18585|`61819934c446199b1b860879e44c3454a800c148`|`60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4`|
-|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|`fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197`|
-|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|`eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050`|
-|`computations/run143-r1152-moving-parallel-thick-spheres-parameters.json`|9684|`5f01c625cd92b085d39747b4c360b995656a4950`|`bcb96b9c80e7b34166ff161b1df0b2216c9c50cadcd87648071bb12d697cf0ee`|
+[完整11行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 在仓库根使用Python3.12.14、numpy2.2.6、scipy1.15.3；BLAS单线程，双精度：
 ```sh
@@ -358,10 +259,7 @@ git show 471034e0eb44bbf6423bb354ed37c05324e2bec5:topics/visible-flex-larger-amp
 
 2026-12-07 17:49 UTC: the two other per-family observations were read, their complete stage/refit status rows decoded, and all eleven original source/parameter files in the preceding Run143 table rechecked against current main. Every Git blob, byte count and SHA-256 still matched. Their common source commit is `90c13716b9d9222fb86383c2a5c08f17d86018f6`; request `computations/run143-r1152-moving-parallel-thick-spheres-request.json`, 19,808 bytes, and all its eleven independent sources/inputs are retained. Neither removed observation is read by the scientific entry point. The original historical derived-summary reader can restore them by the fixed Git commands below; no new exhaustive repository-wide consumer search is claimed.
 
-| Removed generated observation, relative to topic | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json | 71748 | 15c0ee88f78d27cb98875db5fb0868dc1aa24f27 | 31afaf0efd546c0785fe30f6642370c1eab2b4525ef820d4d405ffe108d344dc |
-| notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json | 75155 | 83ccd88473cfae1d20e2e6a1643d2b435e000c67 | 84b4e075137142792e5514d8016e19b0537a299820fe9be355f0e88c3639cdf9 |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 The original run is 46397440638, attempt 1. Both child processes returned zero, but **all six training-stage calls and all three refit calls failed before an optimization iteration could complete**: `dict() got multiple values for keyword argument 'optimization'`. Every decoded training row has zero iterations and zero accepted steps, and every refit is `numerical_failure`. The callback at the entry point supplies the `optimization` key a second time when receiving the inverse's progress dictionary. The requested iteration budgets were not executed. No numerical optimum, physical improvement, or completed nonlinear solve is inferred from the process exit. The zero-iteration failure is part of the retained conclusion.
 
@@ -392,10 +290,7 @@ Both generated observations were retired under root rule 15 after publishing the
 
 The immutable verification and byte-for-byte recovery pin is 01358c6b6cd9d36e0ad4f7b875fa09a440b22541. The original numerical source pin is 4a6b902be0435d828ebd3b4034ddeda1a48f6693. Keep the cap-and-rim observation, all numerical and supervisory sources, the parameter JSON, request, workflow, independent qualification records, and [the Run145/146 scientific conclusions and fixed-input reconstitution](2026-12-01-run145-run146-derived-summaries-complete-recovery.md).
 
-| Topic-relative generated observation | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json | 61016 | 56f62176b0a3fa6e92bba3d9998731bbe2f2dfae | b55128d28d9826b24ee9cac6cc86cf2d02fca6f23e7a5468364747ab056fa895 |
-| notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json | 59248 | c19d0d85fa2e5db19d0245968eaa9f1373525a90 | 69aeeca2f1071aa4d41df280fcdb579f27b859b89a7ed9945d7098a2ef51d078 |
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 Public run 46402887409, attempt 1, used joint-cartesian job 141793635164 and signed-sheets job 141793635476. Each original scientific child exited zero and returned 274 scalar lines. Each full six-stage table records accepted/attempted iterations 5/5, 5/5, 5/5, 6/6, 8/8, 10/10; each returned complete frozen-word checks at 17/33/65 phases with empty errors. The three fixed-metric refits accepted 6/8/10 steps. Each terminal index has all 69 phases, all 69 detailed entries, no phase errors, and seven meshes matching its index. No stage or terminal audit remains unread or pending in either of these two observations. This repaired Run145 really executed the scientific optimization; it is different from Run143's callback failure before its first iteration.
 
@@ -437,27 +332,11 @@ The cap-and-rim and joint-cartesian reports below are reproducible outputs of co
 
 The retained full request is `computations/run146-r1155-neutral-rail-request.json`, 18298 bytes, Git `be6a88fc9e9707a0aa5be804104a1eb06e298969`, SHA-256 `ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060`. Its entire settings, imported scientific files, control sources and original command remain public. The numerical source commit is `10ecbad76a9e29bce0039d08d772eb194cc70ed8`. All current source identities are:
 
-| Role | Topic-relative file | Bytes | Git blob |
-|---|---|---:|---|
-|analytic_jet_and_ellipse_support|`scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py`|7752|`b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc`|
-|moving_parallel_core_and_target|`scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py`|6250|`be39acdf7337b7f4e00e8482c733906be64c81c7`|
-|unit_speed_neutral_rail_carrier|`scripts/resume_20261130/r1155_unit_speed_neutral_axis.py`|5429|`79c3ab8a3652c6fcaccb58833c9d1dbbe1d76194`|
-|common_material_world_and_space|`scripts/resume_20261130/r1155_parallel_world.py`|10826|`956dfce046ce8160016a95228f73a233a7f0f2aa`|
-|whole_physical_inverse|`scripts/resume_20261130/r1155_parallel_inverse.py`|10793|`67abcd273e8846dcb360c921200b61259f5731bc`|
-|actual_geometry_measurements|`scripts/resume_20261130/r1155_parallel_measurements.py`|9716|`09477ccc6728b281a0ab4768a8d522e16230df8d`|
-|script|`scripts/resume_20261130/r1155_run146_neutral_rail.py`|9204|`93cf74935aa06ab9f5a2d37e6e84fc207cd7c262`|
-|original_principal_jet_partials|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|
-|original_quotient_and_normal_balls|`scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py`|18585|`61819934c446199b1b860879e44c3454a800c148`|
-|original_closed_mesh_terminal|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|
-|original_full_pairs_and_contacts|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|
-|parameters|`computations/run146-r1155-neutral-rail-parameters.json`|10640|`cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a`|
+[完整12行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 Only these two generated observations are retired. Their entire bytes are fixed at `4f658effc1c3bebf551fc6ff4dcf77f0affa03a8` and remain recoverable by `git show COMMIT:topics/visible-flex-larger-amplitude/PATH` followed by the whole-file SHA-256 check. The signed-sheets observation and all numerical inputs remain current.
 
-| Topic-relative original | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-|notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json|60214|87092df65a83687f69472bf8ff4576003e8caec4|0d7e53f28cbb61c4bb657de23302b8f880c3f3c55e702e936c0d3f83dc052194|
-|notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json|59849|4b406c6edf243156cf0af103ae061ab7fdd0c77e|05a41c7541770d311176c3e8e5ae2459cb266601deca4d0ce5deb8904a06e535|
+[完整2行文件身份表：固定原文同名节](https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md)。此表只含既有路径、字节和Git/SHA身份；对应完整源、参数、request和原恢复读取器继续保留。
 
 Official run 46414563513/1 used jobs 141833825709 and 141833825294 respectively. Scientific PID3554 returned zero at 2026-11-30T12:58:34Z; PID2618 returned zero at 2026-11-30T13:11:07Z. Each six-stage table is complete with empty errors. Accepted/attempted counts are cap-and-rim **3/5,5/5,4/5,6/6,3/8,2/10** and joint-cartesian **5/5,5/5,5/5,5/6,2/8,3/10**. Both full frozen-word sequences returned 17/33/65 phases. Their fixed-metric refit counts are respectively **2/6,0/8,0/10** and **0/6,0/8,0/10**. Zero acceptance does not mean an unexecuted budget. Each final terminal returns 69/69 phases, all 69 detail identities, all seven whole meshes matching the index, and empty phase errors.
 
@@ -505,3 +384,8 @@ The final selection is `fixed-metric-refit-02`. All 69 requested phases, 69 geom
 The 23827-byte `family-return.json` has SHA256 `33180f6a303acec36c7a10f4ca983a0cc786de0e30d429cb9362949ee7d829b1`. Its final 13713-coefficient word is `d0a28231e1e197216aa39fdafe44ffd6976f8cbf6b26ddaf20cdc7cfec34c70d`, final NPZ SHA256 `3fa97c6238449491a2d05ee5f18db0333e711361b4a8319ecb9bdd05f944fb5b`. The original complete 229899-byte stdout/stderr identity is `653487a89beb9646573792567b6ab1eb47f272fcf981eb4a8084d78312e31dc1`; its 274 scalar lines and complete terminal receipt were reported. The 58586-byte terminal receipt has SHA256 `9726ef42c9aaa36ed7dcd5a57ec7e441ab2e45a204270fc6b42911b887ded7db`.
 
 For byte-for-byte restoration of this derived observation, run `git show e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a:topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json` and check the byte count and SHA256 above. The independent current source/parameter closure remains available for scientific reproduction. Unknown and unfinished observations, including the previously listed Run13/14 cases, remain untouched.
+
+
+## Completed Run54 identity companion, 2026-12-08
+
+The ended 32920-byte `notes/2026-11-29-run54-original-and-retired-output-identities.json` is retired only after its entire body and the unchanged full mathematical report were read. Original child 3186 naturally returned zero at 2026-11-29 02:07:04 UTC; its scientific step succeeded at 02:07:08, before outer post-checkout cancellation at 02:07:25. All 18 stages, three independent 71-phase families and 21 meshes had already returned. All 18 scientific stage scalar conclusions are now explicitly retained in [the mathematical report](2026-11-29-run54-three-complete-prebent-waist-terminals.md), alongside the complete original endpoint failures. The companion's exact whole history, Git/SHA256 identities, restore command, source/request closure and original sharing readers are bound there. No original source, independent input, physical-state parent, requested work budget or unknown result is retired. The previously removed generated report is not counted again.
