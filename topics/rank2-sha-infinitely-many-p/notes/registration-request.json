@@ -1,62 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b0769f9cdd11cfb84ddf124e586a2797dd40be19",
+  "reviewed_commit": "9295fc5a88db761dddae6c2dc7d9e017e5880b6d",
   "entries": [
     {
-      "number": 1331,
-      "source": "notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md",
-      "source_blob": "360a0da65070dbda9ad8153e437f90de2ed7313a",
-      "result": "results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md",
-      "title": "四条普通 CM 分支与高斯非分裂 Rankin 格",
-      "summary": "固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。"
+      "number": 1340,
+      "source": "notes/2026-12-08-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md",
+      "source_blob": "428cee4845543bd0ccc372c09209cc7e4f242b17",
+      "result": "results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md",
+      "title": "高斯权一四分支的整正规化导子",
+      "summary": "由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。"
     },
     {
-      "number": 1334,
-      "source": "notes/2026-12-08-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md",
-      "source_blob": "319186624d414c4a87ed3a4f9c92d4c43c3c44af",
-      "result": "results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md",
-      "title": "高斯扭曲对角单位及原 Rankin 提升障碍",
-      "summary": "实际两张权二曲线的 BF 扭曲对角给同一个非零实二次单位；其完整原类在两条非分裂格上的指定连接像非零，因而不能提升。此权二类与原权一高秩底类的导数比较仍须证明。"
+      "number": 1341,
+      "source": "notes/2026-12-08-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md",
+      "source_blob": "dbb3ac1014db0874c9a45be2a38aa4055f66263d",
+      "result": "results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md",
+      "title": "原 Heegner 映射的两种 Frobenius 像及目标提升障碍",
+      "summary": "计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。"
     },
     {
-      "number": 1335,
-      "source": "notes/2026-12-08-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md",
-      "source_blob": "583082801aa15d7117bb7e8e59967c73742ccc37",
-      "result": "results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md",
-      "title": "六个原矩的移动高指标带及完整首阶极限",
-      "summary": "精确定位随深度移动的高指标带，算出每一固定偏移的有限部与首阶极限，并证明可交换的统一尾项界。原球迹消去常数，高阶带合回同一原导数。"
-    },
-    {
-      "number": 1336,
-      "source": "notes/2026-12-08-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md",
-      "source_blob": "e3c4f0c943a80833e861c56bf0bc059ba52a5015",
-      "result": "results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md",
-      "title": "完整两位 Heegner 留数在固定覆盖上的最高系数",
-      "summary": "保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。"
-    },
-    {
-      "number": 1337,
-      "source": "notes/2026-12-08-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md",
-      "source_blob": "bb2a26e624becee6d77232d042827b70c6136a6b",
-      "result": "results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md",
-      "title": "同一 Rankin 单位的两条塔及三个全局二阶类",
-      "summary": "真实椭圆单位全塔给有限角色的两个异常导数；已证的 Mazur–Rubin–Sano 公式进一步给三个实际全局二阶类，构成三维单位空间的一组基并合回原 graph 单位。原秩二扭分支的首导仍须另证。"
-    },
-    {
-      "number": 1338,
-      "source": "notes/2026-12-08-the-negative-finite-parts-and-both-prime-power-heegner-readings.md",
-      "source_blob": "c428b9f3cecff921c4d1c45c8bf1a8edbb45b5ca",
-      "result": "results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md",
-      "title": "原比值的负有限部及正负素数幂读数",
-      "summary": "从同一真实第一壳证明负整数有限部、互补角分量的相反 Taylor 系数和正幂端点积分都读取原算术比值。三种参考最终非零，全部归一与极限误差严格；跨素数原分子非零仍开。"
-    },
-    {
-      "number": 1339,
-      "source": "notes/2026-12-08-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md",
-      "source_blob": "c75d616ad805d1065ec18cb97318585f4e23654c",
-      "result": "results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md",
-      "title": "由同一相对晶体 Frobenius 矩阵读取完整原留数",
-      "summary": "固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。"
+      "number": 1342,
+      "source": "notes/2026-12-08-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md",
+      "source_blob": "e5d06154f46c031a5a12152814a09091a680921d",
+      "result": "results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md",
+      "title": "固定原 Heegner 展开的两种 Newton 斜率及共同分母",
+      "summary": "同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。"
     }
   ]
 }
