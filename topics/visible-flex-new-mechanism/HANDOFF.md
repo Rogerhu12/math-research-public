@@ -15,11 +15,13 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：实际19步中央核已连续证明，接全通量合格新g
+## A root：实际19中央核及精确闭腰已连续证明，接外环及新g
 
 **[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)** 48055523408/J147439902569（99fd2069；83feb4f2/91c9fb19）：α1/2真接受，1437590足V→3.15e−15，d9.529040832/r.9539040832，log.1317516473/Gram.1396268547；21333工作/2716接触。真Q64全域σmin>.0161275、0余，参数0b2d3e19/Q身份43f85101，不能用旧Q界。art16184655746/476330559B/9030326c…。
 
-**[完整Cartesian核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)** 48103824250/J147610004365（56b7f1f5；e463ea0a）：真实物形不变，|q|≤.9两帽21928访问/12192叶/0余；两号焦矩阵严格正、A流支撑>.0368696、点球余>1.31216e−5。art16187353292/469750B/ec744adb。外环/闭腰尚欠，未冒全reach；481005仅缺flint，补依赖前0科学循环。
+**[完整Cartesian核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)** 48103824250/J147610004365（56b7f1f5；e463ea0a）：真实物形不变，|q|≤.9两帽21928访问/12192叶/0余；两号焦矩阵严格正、A流支撑>.0368696、点球余>1.31216e−5。art16187353292/469750B/ec744adb。外环尚欠，未冒全reach；481005仅缺flint，补依赖前0科学循环。
+
+[精确闭腰与原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142/J147638332163（956aa29b；7a5add6e）保留19四角控、精确积分/双反射闭合；1637段全过，1−r|κ|>.00352846、A支撑>.09263889，三jet余<9.198e−14。art16190903387/535687B/754e59ff；表06a3eaff。与旧数值Γ独立差1.990e−13，不冒完全同函数；全核不变，外环用此明确新定义。
 
 同份19新ρ已另严得K<−249.787，故旧18障碍不偷移而新g确退。[旧36/24曲率合格g仍被弱弧Codazzi排除](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。48090461663科学步仍pending时已16:16核准取消，终态cancelled。[新g真实重价](notes/2026-12-08-the-full-flux-target-is-repriced-on-the-nineteenth-material-map-and-then-excluded-by-its-local-Cauchy-development.md)48106872248在原Q上log.501792/Gram.651678；物半面积96.43076，目标104.92219。此g连+.012领现又被[裸C²弱弧Cauchy定理](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)严退。下一共享已证K=−(.12ℓ)²的真领至ℓ=.43，再按19自身面积/Q重选极帽；不拟死g。
 

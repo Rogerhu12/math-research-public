@@ -245,3 +245,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 [登记](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)：48075663620/J147509845800，4恢复/0新joint，全部1437590足V由.0267041降至2.681e−15。末D9.51422/r.952422，log.136802、Gram.146601；art16189471805，b4fb7990。只继承真实末场，旧ρ仍退，不冒全连续reach。
 
 - 2026-12-08 17:05 UTC，B / 48112280658在2048/4096真材圆及8192/16384质量圆上只续新外侧负帽；四解在$z\simeq.049$出现$|\kappa|>8$，严格排除尚缺。新的全圆反选触发72c5dbf7，恢复已存正则段。
+
+## 2026-12-08 17:14 UTC：精确闭腰和完整位置原函数已证
+
+[证明及回执](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)：48111746142/J147638332163，1637段/0余，真实四角控不变、精确积分及反射闭合；与旧数值Γ的独立二喷差约1.99e−13。其初次48111172062仅大指数宽球除法失败，改等价小尾算法后2.031秒完成。全帽外环仍欠，正接相同Γ的三喷整域界。
