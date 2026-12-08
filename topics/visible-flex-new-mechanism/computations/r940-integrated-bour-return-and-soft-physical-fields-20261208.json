@@ -1,5 +1,5 @@
 {
-  "entry": "joint_all.py",
+  "entry": "marked_energy.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -125,20 +125,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
       "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
     ],
-    "geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_free_the_registered_material_map_and_the_common_spatial_tensor_on_the_entire_rigorously_thick_bour_spline_torus.py",
-      "52597ec2782485e657bb641e042c696e5e1bd0e7"
-    ],
-    "joint_all.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_all_world_coordinates_material_coordinates_and_one_complete_spd_target_from_the_proved_thick_spline_torus.py",
-      "070a2a3413731dcbdd133b5506615da086a4eebb"
+    "marked_energy.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
+      "658567b2a298173796f1fcd3f56af26f8b5b0216"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "All three world components, an independent all-material diffeomorphism and one full SPD field from the proved closed spline torus",
+  "subject": "Directed whole-endpoint marked Hodge energy of the geometrically proved time-spline torus",
   "additional_previous": [],
   "restore_members": [
     "world-time-spline-sites.bin",
