@@ -1,0 +1,306 @@
+name: New physical and transposed loads on the saved two-turn meridian factors
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-bk-physical-responses.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  forward:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {side: south, id: '16180540963'}
+          - {side: north, id: '16178909808'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16139752698'
+          run-id: 47998180140
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16181206767'
+          run-id: 48089349454
+          path: ${{ runner.temp }}/loads
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '${{ matrix.id }}'
+          run-id: 48083754035
+          path: ${{ runner.temp }}/archived-bk
+      - name: Condense only the new physical loads against the original node pivots
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          tar xf "$(find common -name common.tar -print -quit)" -C inputs
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          bk="$(dirname "$(find archived-bk -name manifest.json -print -quit)")"
+          loads="$(dirname "$(find loads -name body.npy -print -quit)")"
+          python science/material_terminal_bk_physical_responses.py forward --input inputs --side ${{ matrix.side }} --bk "$bk" --loads "$loads" --out forward
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-face-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/forward/face.npz
+          if-no-files-found: error
+          retention-days: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-back-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/forward/low-rank-back.npy
+          if-no-files-found: error
+          retention-days: 2
+  join:
+    needs: forward
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16180405714'
+          run-id: 48083754035
+          path: ${{ runner.temp }}/meet
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-south-${{ github.run_id }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-north-${{ github.run_id }}
+          path: ${{ runner.temp }}/north
+      - name: Solve both orientations of the common 357 dimensional interface
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python science/material_terminal_bk_physical_responses.py join --south south/face.npz --north north/face.npz --meeting "$(find meet -name meet.npz -print -quit)" --out joined
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-meeting-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/joined/solution.npz
+          if-no-files-found: error
+          retention-days: 2
+  recover:
+    needs: join
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {side: south, id: '16180540963'}
+          - {side: north, id: '16178909808'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16139752698'
+          run-id: 47998180140
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16181206767'
+          run-id: 48089349454
+          path: ${{ runner.temp }}/loads
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '${{ matrix.id }}'
+          run-id: 48083754035
+          path: ${{ runner.temp }}/archived-bk
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/forward
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-back-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/forward
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-meeting-${{ github.run_id }}
+          path: ${{ runner.temp }}/meeting
+      - name: Recover every physical interior coefficient and test the uncondensed equations
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          tar xf "$(find common -name common.tar -print -quit)" -C inputs
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          bk="$(dirname "$(find archived-bk -name manifest.json -print -quit)")"
+          loads="$(dirname "$(find loads -name body.npy -print -quit)")"
+          python science/material_terminal_bk_physical_responses.py backward --input inputs --side ${{ matrix.side }} --bk "$bk" --loads "$loads" --solution meeting/solution.npz --forward forward --out recovered
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-physical-interiors-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/recovered/interiors.npy
+          if-no-files-found: error
+          retention-days: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-physical-traces-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/recovered/values.npy
+            ${{ runner.temp }}/recovered/nodes.npy
+            ${{ runner.temp }}/recovered/parameters.npy
+            ${{ runner.temp }}/recovered/weak-actions.npz
+            ${{ runner.temp }}/recovered/part.json
+          if-no-files-found: error
+          retention-days: 2
+  results:
+    needs: recover
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-physical-traces-south-${{ github.run_id }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-physical-traces-north-${{ github.run_id }}
+          path: ${{ runner.temp }}/north
+      - name: Join all actual reference nodal values and the two distinct border residuals
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python science/material_terminal_bk_physical_responses.py merge --south south --north north --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-eight-physical-responses-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 2
