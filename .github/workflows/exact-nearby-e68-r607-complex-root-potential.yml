@@ -1,0 +1,61 @@
+name: Enclose the complex potential of both explicit physical roots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-complex-root-potential.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complex:
+    runs-on: ubuntu-latest
+    timeout-minutes: 19
+    env:
+      NOTES: topics/visible-flex-exact-nearby/notes
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-exact-nearby/notes
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/complex-root/base
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48073824027
+          artifact-ids: '16174101216'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/complex-root/explicit
+      - run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          mapfile -t meta < <(find "$RUNNER_TEMP/complex-root/base" -type f -name meta.json)
+          mapfile -t inputs < <(find "$RUNNER_TEMP/complex-root/explicit" -type f -name explicit-root-input.json)
+          test "${#meta[@]}" = 1 && test "${#inputs[@]}" = 1
+          base=$(dirname "${meta[0]}")
+          echo "ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  $base/meta.json" | sha256sum -c -
+          echo "55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5  $base/jets.bin" | sha256sum -c -
+          export PYTHONPATH="$NOTES/r508_physical_material_integral"
+          python "$NOTES/2026-12-07-e68bc6c3-R556-bounded-turning-data.py" "$base" "$RUNNER_TEMP/complex-root/slices.json"
+          node "$NOTES/2026-12-08-e68bc6c3-R607-complex-root-potential.mjs" "$RUNNER_TEMP/complex-root/slices.json" "${inputs[0]}" | tee "$RUNNER_TEMP/complex-root/complex-bounds.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: explicit-complex-root-potential-${{ github.run_id }}
+          path: ${{ runner.temp }}/complex-root/complex-bounds.json
+          retention-days: 2
