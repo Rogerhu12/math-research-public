@@ -15,3 +15,9 @@
 三条固定原曲线的六对称rigidifier满足beta_d=d beta，完整短窗与无限尾给实际Newton函数的整Taylor估值。共同usual无限迫各原线性项精确为零；楔展开后两行p^5、三行p^9，带全部k进位的阶乘与二项修正以及72/360真实次数。证明在无穷研究素数至少一条行列式低于相应整除门仍待解决。[完整证明](results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md)。
 
 实际同步：2026-12-08 14:04:43 UTC，Actions run 48077150016 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **710e36670edecffba024b761737a0cfb5001c80d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+run39=48077150016/job147515049147完整日志已实读，正式R1412提交42c036758317e3ef0f3be96e913be03032581d13；14:04:43实际pull已读710e36670edecffba024b761737a0cfb5001c80d，根/课题README无差，blob仍b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+R1412完整全型补篇现a9e186e2e6585cb54eab08d23bc84e4420700bb4（blob420016fa977afe1c5bb53131326ec995271a9189，逐字回读）：仅将D行固定乘5^(n/2)，两型使用同一固定行列式U_I(2(p−(−3/p))h)。普通全体充分大好素数由同一E1的MST c=0整sigma给原有界测度，完整非单位矩误差p^n，两次塔极限迫unit Mellin常数及首导精确零；两/三行共同bad仍迫5/9阶整门，惯型保全部carry修正。根及独审通过，尚未给无穷p的低估值。
+
+D×D的完整四项源d6ba5e48963ab861a27416736815097b1eeea5d9（f12182642eb35a5f7a3067623bcf95714bd332fa）已根及两peer审读；CI48076404370/job147512464081实读确认三对rankzero中央质量全非零且原D′为rank2，四项含完整dyadic奇块。待正式登记；继续其高阶相消及原固定行列式的研究位赋值。14:05原生终端仍502，13:19旧准备补丁保全义务见完整归档。
