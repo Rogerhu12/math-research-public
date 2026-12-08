@@ -241,8 +241,8 @@ def main(root,part,parts,out):
                 for c in range(5):
                     Pj=fft_ball(coeff[c][0])
                     cap[side,:,c]=(1 if side==0 else -1)*Pj.c[0]
-                    ep=float(np.mean(np.broadcast_to(errors[c][0].e,(GRID,))))
-                    caperr[side,:,c]=np.broadcast_to(Pj.r,Pj.c.shape)[0]+ep*(1+1e-8)+3e-21*wide_bounds[c,0]+1e-140
+                    cap_model_error=float(np.mean(np.broadcast_to(errors[c][0].e,(GRID,))))
+                    caperr[side,:,c]=np.broadcast_to(Pj.r,Pj.c.shape)[0]+cap_model_error*(1+1e-8)+3e-21*wide_bounds[c,0]+1e-140
                     caphigh[side,c]=3.566e-11*wide_bounds[c,0]*(1+1e-9)+1e-140
         if (count+1)%200==0:print("WEAK_CARTAN_PROGRESS",part,count+1,len(LL),flush=True)
     result.flush();rounding.flush()
