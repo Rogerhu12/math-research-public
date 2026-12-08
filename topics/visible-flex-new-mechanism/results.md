@@ -326,3 +326,6 @@
 - [全部自由遮挡来自真实材料边](results/R940-interior-shadow-contacts-of-the-maximal-star-have-their-true-hard-foot-and-all-free-shadow-cones-come-from-material-edges.md)。硬开片内部只在规定硬足接触，静凸交线的全法扇由实体圆角覆盖。
 - [边缘驻点、两张直纹切影与交棱代价](results/R940-stationarity-on-every-real-material-edge-reduces-the-grazing-shadow-to-two-ruled-faces-and-gives-a-directional-ridge-price.md)。完整一维边的驻点和单侧符号给真外心约束，实际相邻外球扣除切向项。
 - [保硬双偏置的全时弱厚度](results/R940-double-offsets-preserve-the-complete-saddle-hard-patches-and-give-an-explicit-positive-reach-through-the-whole-motion.md)。整时新球族法管至少.018；独立初最大星体的双偏置法管至少.0415。两者距离目标厚度仍远。
+
+- [含拐点的真实闭渐近线清空全部有序异号切球](results/R940-the-complete-inflected-asymptotic-circle-clears-both-ordered-opposite-normal-balls-of-radius-seven-fifths.md)。半径 $7/5$，有向中距 6927 叶全过。[闭带与两种完整圆管实际结果](notes/2026-12-07-whole-periodic-inflected-collars-and-two-different-complete-spine-tubes.md)记录四个细父全违反焦界。
+- [完整非圆截面在对侧拐点消去扭率焦项并保持真实横材周长](results/R940-a-closed-noncircular-normal-section-cancels-the-opposite-inflection-focal-cost-while-preserving-its-entire-material-perimeter.md)。两项真实物形自由度同时允许变化，另外两个 Gram 分量与全域管仍须定价。
