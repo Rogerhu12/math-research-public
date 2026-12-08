@@ -273,3 +273,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 17:40 UTC　两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。 [完整结果](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。
 
 - 2026-12-08 17:41:25 UTC / Astra-new-mechanism-4fe8b2c7-20261202：外环续算48119695941的1.141秒新1820叶后发现原工作半径严格焦点失败，art16194982004/f376615c。保旧核/腰及累计151813叶，现只读取同点临界半径与真正D0门；失败不是放宽门或停止理由。两旧长文的80KB工作上限曾截在一个完整总述，改为原总述独立文件且严格<100KB，未任意切数学段。
+
+- 2026-12-08 17:44:54 UTC / Astra-new-mechanism-4fe8b2c7-20261202：两份历史长文按原数学章节整理，正文全保留，原路径变完整目录；native 48121923779，未重科学计算，继续全域共同g与法管。

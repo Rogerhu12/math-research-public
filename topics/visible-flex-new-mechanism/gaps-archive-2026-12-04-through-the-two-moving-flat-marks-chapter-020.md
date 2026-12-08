@@ -1,0 +1,14 @@
+[回到本历史文稿的完整目录](gaps-archive-2026-12-04-through-the-two-moving-flat-marks.md)
+
+## 2026-12-04 09:32 UTC，整纬闭合、真实极高与完整空间位置
+
+同一个闭球要用同一份固定材料度量、同一张空间图和同一比例尺，验证全角 Gram 误差、全直径和两种方向的法球。满足前件后，[整肩上的固定标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)或[宽腰的固定压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)给出全相位族。下表各行仍各缺一张达到全部要求的闭球。
+
+| 固定材料输入 | 本次得到的完整对象 | 当前缺口 |
+|---|---|---|
+| 59903 小芯与 $.24$ 整肩 | [同一归档二阶导的两矩原函数](https://github.com/Rogerhu12/math-research-public/actions/runs/47302564260)使位移模的径向二阶峰从 $20.0824$ 降至 $.078235$，78 个端值、端斜率约束精确为零。真实整图两独立读数的曲率仍为 $9.59288/6.36210$，Gram 约 $.69359$。在[从真实首转点携带整肩方向密度的场](notes/2026-12-04-47304800268-carrying-the-short-first-turn-and-changing-the-full-angular-field.md)上，旋度峰由前一场的 $5930.37$ 降至 $61.82656$，在 277 角上的纬圈周期误差为 $.00042070$，在同场完整 512/1024 角的[空间投影复核](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)中降到 $1.68\times10^{-13}$。该次 8 个纯幅、4 个混合幅全部未通过，末位移为零。 | 该场的首选极高 $1.7674701$ 超出 $[1.14,1.17]$。另一个[球面变形场](https://github.com/Rogerhu12/math-research-public/actions/runs/47305678514)的独立极高 $1.18151$、旋度峰 $673544$。两硬口之间的[球面变形及空间原函数](results/R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md)可同时安排整纬周期和平均极高；同一真实位置上经向与斜向 Gram、二型和全管仍须一起控制。归档有限 59903 与[用真肩标量定义的目标](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)间的标量转移已证，空间六迹精化仍需验证。 |
+| 62777038 整肩与 $P=.545502461167$ 的 spindle 硬口 | [在同一几何目标上保存的完整图](results/R938-refreshing-the-spindle-world-extrema-reduces-the-held-out-curvature-and-both-normal-ball-penetrations.md)的持出 Gram 约 $.2266$、最大主曲率约 $4.7833$。 | 两网 $D\max|\kappa|>11.66$，且有非局部法球穿入。全角 Gauss–Codazzi 条件、两端真实登记和整个空间管须在同一图上达标。 |
+| a6fae966 宽肩与 Smyth 硬盘 | [归档正盘的真领在同一个世界位置中延长](notes/2026-12-04-47303954719-the-archived-polar-collar-removes-the-proved-wide-curvature-spike.md)。旧峰所在位置的曲率由有向证实的 $16.819$ 降到至多 $3.013$；独立全角 Gram 为 $.329443324$，曲率峰 $4.77157$，相位超额 $.79971$。 | 两个方向的法球各穿入 $.007621/.007021$。这片世界环的有向面积上界 $7.590207$ 比目标 $7.731153$ 少至少 $.140946$；保持此像而只换材料标签无法填补面积差。 |
+
+完整的正方向与登记切架可按[旋度、平均位移及边界三迹](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)求出一张实际位置，另可用每条纬圈的原角原函数使角向 Gram 精确。两种构造均在给定场上给出可核对的位置和导数。[两支整角传输](results/R938-two-transported-angular-functions-carry-a-registered-gauss-rim-through-every-curvature-turn.md)从同一条真实边重新给出 $U,Z$ 及材料法向一阶导，用中域一个实强迫函数匹配两端整圈，并可在角速、法向导数、旋度的共同余量下约束它。已有实算的两张[单次椭圆场](https://github.com/Rogerhu12/math-research-public/actions/runs/47307515573)的独立极高 $1.15571/1.15286$ 落在窗口内，但旋度峰仍为 $47223.5/26260.9$。粗细网度量的下降、辅助法向的有向面积正确或单项曲率下降，尚未给出对一个固定材料族的一致精化和完整 $D/10$ 法管。
+

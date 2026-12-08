@@ -1,325 +1,132 @@
 # 离完成还缺什么
 
+此历史文稿按原有数学章节整理。下列标题保留原锚点，每节正文及原相对路径含义均保留；原完整字节见提交 074287b79fcb4a185ac5da17697f8c1f82e43881 的同一路径。
+
 ## 已付无标像、仍欠同一厚实体的全域度量
 
-原题的 $\delta_{\rm E}$ 是全部刚体（含反射）取商后的**无物料 Hausdorff 像距**，纯 $X\circ\psi_\tau$ 恒给零。对当前同向双平极盘，已有显式两个真实偏心凸起，反速刚扫给体积二阶矩的独立二谐，四时刻消掉未知完整静态体的一切低次项。已得定量正 $\delta_{\rm E}$、一次固定 $g'=g+\sum dm_i^2$、真实全时有序法管的扰动界。仍须先有一张带严格宏幅/厚度余、两个真极盘和同一旋转 $g$ 的实际静态闭球；两个标不会修复静态误差。对曾达到严格空间预算的折返板，固定像均有短路；同向两盘水平错心后的真正中层必要长度少 $d$，内切球的直径下界同时上升。[双标和定量像距](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md) · [同向错心的中层和一张厚实球](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md)。
-
-异向错心圆另有 $D<5.593$、reach $\ge .562$、全部 $O(3)$ 下硬半转材料位移 $>1.685$ 的完整空间构造，两盖有可独立改变的真负曲率岛。但 47426006335 在两真实硬圈读出半转远对全路 $>5.555541770$；所有允许的空间图都保有近对实路 $<5.266$，故该整个独立函数类任何旋转材料误差都 $>.053$。凸椭圆的等光程和非凸改图都不能解决全相位条件。下一实体必须真正改变壁、足迹或硬几何；不再在同一已排物形上拟钟。[完整闭管和实图](results/R938-two-independently-bent-elliptic-decks-have-a-global-normal-tube-and-two-offset-marked-polar-disks.md) · [全函数类严排与官方运行](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md)。
-
-宽冠的旧 ring50、$3/16$ 新钟虽通过全部两口角差门，其正纬 $PK$ 又以大于 $1.4474$ 的超额违反两端 Codazzi 均值门。此为固定该度量的**精确**排除；九点空间链则是另外的全重标单次误差排除。随后新短三姿 47425614539 各自的实际世界已由 47426799636 付任意旋转 $g$ 的有向误差至少 $.13939/.32228/.33911$；两张新反姿的真实曲率又超限。各项不能跨实体移用。[准确均值门](results/R938-the-phase-cleared-wide-radial-lapse-exceeds-the-two-ended-codazzi-mean-bound-on-a-positive-latitude.md)。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-001.md)
 
 ## 同一个旋转度量与实际厚闭球
 
-已知胡预印本给定性的闭嵌入圆作用例，现有实际数值族也已在一个固定度量上得到约 $6.0\times10^{-12}$ 的全时误差和 $.1022D$ 法管。该已交付族全角材料位移又有 $.171259D$ 上界，不能以增加时相达到本题的 $.3D$。目前有完整空间厚度和宏幅的同向双盘硬件，仍需在**同一实际闭体**上构造或逼近一个贯通两盘的旋转度量。该步完成后，已证的真开片标记才可给出变化的空间像，随后仍需同一 $g$ 的精化与全时账。三项未合并，关于固定物形的排除不会使这份存在性缺口自行变短。[R9036 固定度量数值族](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) · [原全圈材料上界](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md)。
-
-新的圆弧折带已给 $D<4.709$, reach $>.4714$, 四真标 $\delta_{\rm mat}\ge\sqrt2$ 的完整光滑球。其自身仍被实际离轴短路严格排除，误差必 $>.1700587$（47420759123）。直U和宽扇均不能再只改标签。对任何保留这两同向硬盘的完成，硬球还强迫两极之间的第三层及两极共同径长的显式下界；在半径近 $h/4$ 时中层在整个投影盘上几乎水平。另对精确旋转 $g$，材料纬线即使容许任意活动物理平面，只要从正规极到另一端始终平面也会强制同一空间轴。这把实际改动限定到非平面材料纬圈和足够长的极间径线。[宽扇真闭球](results/R938-a-sector-of-a-toroidal-fold-keeps-two-complete-upward-polar-disks-a-wide-front-and-a-certified-whole-normal-tube.md) · [真短路排全部注册](results/R938-the-offset-of-the-broad-toroidal-sector-has-a-certified-oblique-shortcut-for-every-registration-of-its-two-polar-disks.md) · [全部可能闭合的中层与径钟](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md) · [平面纬线分类](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
-
-其它主体各有独立约束。宽肩原 ring50 所选 $g$ 被两硬口严格排除，所有内部实体都不能救它；重新选择的 $\rho=1+3b/16$ 对全部硬角差校准余 $>.00539134$。47420956018 在新 $g$ 下虽把实误差降到 $.588/.608$，但其九点真路上界 $1.148499$ 低于另一实硬弦 $1.217827$，该次世界在任何旋转 $g$ 下也须误差 $>.058$。已改变硬输入或真实空间位置的后继分别计算，不能把过去的好真管、后来换过的 $g$ 或两体材料下界凑成同一张球。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-002.md)
 
 ## 同轴同向双极盘与实际内距
 
-针对这两平盘的径解析方案，新证单侧真实高度若在端处有一致可逐项二次微分的收敛径展开，首个真实解析段只能同轴，且首次离开平面的 Gauss 曲率首项为正。仅对 $P$ 用有限径样条没有施加这一高度假设。[平口的非线性 Darboux 首项与精确平弯反例](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
-
-新的两水平真极盘半径 $1.003$、中心高度相差 $2.04$、两外法均向上。材料四分之一周使两个单位圆的同一水平直径分别旋成相反方向，在全 $O(3)$ 配准下四个标已有 $\sqrt2$ 材料位移。支撑半宽 $.0015$ 的明确光滑 U 板闭球给 $D<4.49$、完整两序 reach $>.46699$。对这个固定世界，真折弯角势给后对内距 $>5.742$，实际前路 $<5.224$，故任意保两圈的重标误差仍 $>.094$。留下的是两极开件和可真正变形的厚母体。两侧空间接合为同一个旋转 $g$、随后全时有真异像的标片、固定 $g$ 的持续精化，都尚须在同一个新物形上完成。[真实闭球、四标与法管](results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md) · [端点内距全类排除](results/R938-a-fold-angle-distance-on-the-rounded-u-sheet-excludes-all-registrations-of-the-fixed-image-at-one-part-per-million.md)。
-
-对原 $90^\circ$ 斜盘，三张第一次越极切面的完整非凸平行体已有严格 $.47$ 管，但单中央轮廓长度 $<2.78$ 足以排所有注册。三张长前支中央长度 $4.36$ 以上，其侧路仍有至少 $.4128$ 的共同相位缺；再建三种实际宽翼，细网最佳仍缺 $.18156$。长前支/宽翼另有连续管的梯度下界待付，现已停止这些固定像的材料调钟。根原完全自由位移的六段解 47407348602 也仍有 $D\ge5.135$ 和约 $.215$ 球穿。[三张有严格管的越面实体](results/R938-three-nonconvex-parallel-bodies-cross-the-skew-cap-planes-and-have-a-certified-tube-but-a-short-front-contour-excludes-every-material-registration.md) · [中央长弧与侧面短路](notes/2026-12-04-47410491588-three-long-skew-polar-fronts-lengthen-the-central-meridian-and-retain-an-oblique-shortcut.md) · [更宽侧翼全相位](notes/2026-12-04-47411695339-broader-lateral-wings-lengthen-the-side-routes-but-a-common-material-phase-still-gives-a-longer-hard-chord.md)。
-
-Boyang Hu 的2026年11月预印本在其定理B下已给出闭、嵌入、内禀旋转而空间非旋的定性实例。尚无本题的宏幅和管径数值，此存在性与上述具体硬体的距离不相容并不矛盾。[原文范围与闭球推论](notes/literature-compact-killing-20261114.md)。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-003.md)
 
 ## 倾斜圆盘强迫自由连接区跨出真极切平面
 
-对 $l=2.87,a=1.003$ 两真平盘，固定远点的两个内球强迫 $D/10>.455$。近点的两个短弦开球交完全不许有任何曲面点，且实体必须越过至少一个原极切平面，垂距 $>.007$。这是单次 $10^{-6}$ 的全材料重标排除，连纯空间精确椭圆柱完整母体也已排；增加保留双面支撑的负曲率层无效。尚可行的输入必须真实改形并越过这些禁区。根的首个612位置控全场 47401962707 的两格度量误差 $.20/.193$，曲率 $3.486$、直径下界 $4.863$、双向球仍穿。[全类证明](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-004.md)
 
 ## 两条等半径斜极圈与一个真负曲率赤道
 
-取单位整圆、互相垂直的真实法轴、圆心距 $2.64$。半周材料位移对所有 $O(3)$ 配准至少 $\sqrt2$，每圈32个真实等角点已经给 $>1.4$。[双圈尖锐下界](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。这两个开平盘、南极的开球面标片与拥有自身精确旋转度量的负曲率赤道开领，可以同处一张 $D<4.64$、全双向法管 $>.464$ 的闭球。真共同度量尚需两侧自由环带把三个开件连成一个带正确端口相位的 $g$；达成后才可把固定球面标片、全时变像及固定 $g$ 精化用于同一族。[完整闭体和真赤道证明](results/R938-two-skew-planar-polar-disks-and-a-true-negative-equatorial-collar-fit-one-closed-sphere-with-a-strict-tube-and-diameter-budget.md)。
-
-上一种单北盘的五个真实南端姿态给两独立格度量相对误差 $.64917/.67311$；末一步固定所有材料标签与参考度量，对四个相位做实际空间修正后，短弦缺仍 $.142714$、持出 $\kappa=3.799/3.814$、$D\ge2.79636$。这条有限路线现停止。[五姿态](notes/2026-12-04-47393921742-the-flat-southern-hard-circle-and-a-new-northern-bend-improve-the-complete-sphere-on-one-frozen-metric.md)；[末次四相位](notes/2026-12-04-47396014120-four-actual-material-shifts-locate-two-short-chords-inside-the-free-smyth-annulus.md)。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-005.md)
 
 ## 2026-12-04 18:00 UTC，固定单盘已允许下极倾转，整球仍欠同一度量与厚度
 
-对 $W=.15,h=1.17$ 真北盘，材料注册、$10^{-6}$ 与十倍直径条件共同给 $D<3.027$。沿同一竖轴放置平行强轴的反射北盘作为南盘，已对所有高度严格排除；该结论允许自由桥无空间镜。改用有开球面标片的圆接收帽时，南极可倾转和横移。设真实两极相对位置分解为竖向 $l$ 和水平 $b$。若 $|l|/\sqrt2-|b|>.913$ 且南盘旋轴距北极 $<\sqrt2 r$，则任一合格闭体自动支付 $\delta_{\rm mat}>.913>.3D$，其南帽可承载真正改变图像的固定标片。完成品仍需同一整球、同一参考度量及固定标片的精化。[平行双盘的全高度排除](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)；[南盘可用位姿与真实标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)
-
-单盘与滚动南帽间的两次新整面计算改善了真实曲率和两侧穿透。七个物理经度 LP 后，较好实体的两网曲率均约 $4.3$。在保存实体上再独立改物形和两种材料标号，较细网的标签最优（同一位置）度量误差 $.71715$，改变位置后为 $.75353$、曲率 $3.83052$、试验半径 $.29$ 的两序球穿透 $.000468/.000273$。已知 $D\ge2.78420$，必要曲率上界 $3.592$。峰在原径控保护区 $x=.004$，最坏度量在 $x=.936$ 的南接收件附近。新空间输入应释放南部滚动环，仅固定其真正标片和开平领。[物理经度整图](notes/2026-12-04-47388984204-physical-longitude-rings-and-opposed-angular-flows-reduce-the-curvature-but-leave-a-transverse-metric-error.md)；[两材料标与同一位置的完整实测](notes/2026-12-04-47391422209-moving-the-whole-smyth-annulus-and-two-material-labels-improves-the-signed-ball-tests-and-exposes-an-early-turn.md)
-
-宽冠选出的新单个参考度量已由有理分段计算支付 $|K|\le10.54$，全两口六迹余量 $<2.87\times10^{-13}$。相应真实整面 $D=3.010199$、$\max|\kappa|=3.6816$、度量误差 $.26166$，两法球仍穿。另一分支的真大腰保证任何合格补全球都有足够材料幅度，整静态同度量与厚度仍须同时支付。[宽冠新钟与完整物形](notes/2026-12-04-47389762604-a-new-two-ended-wide-metric-passes-its-full-gauss-bound-but-the-complete-surface-still-bends-too-much-near-the-shoulder.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-006.md)
 
 ## 2026-12-04 17:20 UTC，单北盘的材料幅度已由任意合格闭体自动支付
 
-固定 $W=.15,h=1.17$ 的一张真北盘及其原材料注册。任一满足 $10^{-6}$ 度量与 $\mathrm{reach}\ge D/10$ 的闭体都有 $D<3.027$。把同一实际测地线从边向外延长 $.005$，四次材料相移的未知点各自距真硬切线外推 $<.000272$。对于沿上极竖轴设置且与上极相距至少 $1.30$ 的下极，四点中心化、两极分离与全 $O(3)$ 刚动的界给 $\delta_{\rm mat}>.913>.3D$。自由部分的空间对称性没有用到。这里尚欠一张满足度量和厚度的整球；普通圆接收帽已有正体积凹痕的真异像机制，必须在同一实物上实现，并在同一参考 $g$ 的精化中保固定标片与足够余量。[无镜上界及材料位移](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)；[真实变像标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)
-
-把两原接圈的完整切向和加速度连续转到竖直后，已测12张完整空间图。两张持出的固定度量误差约 $.7443/.8174$，曲率最高 $6.056/5.680$，试验 $r=.29$ 均有真实有向球穿透。较低度量误差的一张，经线长度在 $1.520$ 至 $2.387$ 之间。其两级网都给出近似同值，仍须改变整条经线及其与纬线交角。已有北盘和圆南帽不再需要靠更改宏幅定义尝试补账。[两端转竖的实际整图](notes/2026-12-04-47383610142-turning-both-original-polar-rims-into-vertical-rulings-reduces-the-spatial-curvature-but-the-meridian-lengths-still-differ.md)
-
-宽冠另有一张完整固定物形，把同一目标 $g$ 的误差降到 $.1246454$；该物形的直径为 $3.10467628$，连保留肩的曲率乘必要半径已达 $1.012881$，故当前尺寸与题设厚度不相容。大腰路线则有保留真肩与非圆极盘的闭星形球充分构造，$D<3.39$ 与 $X\cdot N>.339$ 可同时保证；全域曲率和旋转参考度量仍须实现。[宽冠直径与肩曲率](notes/2026-12-04-47383325692-moving-both-wide-labels-cuts-the-metric-error-while-the-actual-diameter-exceeds-the-protected-shoulder-budget.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-007.md)
 
 ## 2026-12-04 17:00 UTC，单北盘的必要上界和三次完整空间回执
 
-凡保留 $W=.15,h=1.17$ 完整北极盘和原角配准的闭体，若实际度量达一百万分之一，则 reach $<.3027$；满足 $D/10$ 条款还须 $D<3.027$。这个上界与未知桥是否有空间镜、南极姿态及参考钟均无关。只从两真强点沿实际空间测地线走约 $.20$，任向量的支持上界和材料四分移后的弱点隔离即构成矛盾。半径 $.29$ 仍在允许窗；单极四标及圆帽变像标的条件仍需同一静态体实现。[任意自由桥的定理](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)
-
-较小的南盘产生60个新布局及92个镜曲率测试，含 $B=3.445$、两镜等长且有限尺寸读数在窗内的实际输入。原全角测试有12个真实曲率门失败和24个批次实现中断，另行恢复其中2张整图，已有直径下界 $3.584/3.568$。另外4对已存镜弧直接给16张整角位置，两个端的六迹误差均 $<1.7\,10^{-10}$；两件持出 $g$ 误差约 $.921/.934$，离镜曲率约 $31.7/37.6$、$.29$ 法球穿透超过 $.28$。前者在已存尺寸上被排，后者无法由端迹配准继续宣称厚度或同一参考度量。[60布局及两次修复实返](notes/2026-12-04-47379387404-the-smaller-rolled-receivers-close-two-meridians-and-their-recovered-curvature-controlled-annuli-exceed-the-diameter.md)；[16张实际整图](notes/2026-12-04-47381090053-sixteen-registered-arclength-annuli-close-both-end-jets-but-miss-the-off-mirror-curvature-and-metric.md)
-
-宽冠的一张完整物形已令92条测试正交射线在首次聚焦前到达对口；新双边射线材料坐标与4次空间更新后，独立固定度量误差约 $.296$，曲率约 $3.46$，$.29$ 负球仍有 $.00000637$ 穿透。完整连续 reach、同一 $g$ 精化和整族定量变像仍欠。[真实射线](notes/2026-12-04-47377466524-all-92-wide-normal-geodesics-reach-the-far-rim-before-focusing-on-the-new-physical-surface.md)；[两口材料图](notes/2026-12-04-47380115405-the-opposed-wide-geodesic-fans-cut-the-angular-metric-error-and-four-physical-steps-reduce-curvature-and-contact.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-008.md)
 
 ## 2026-12-04 16:35 UTC，一张非圆极盘与普通圆南帽已足以产生两种位移
 
-北侧四个 Smyth 硬标加两枚相距至少 $1.30$ 的固定极，材料转 $\pi/2$ 后在全 $O(3)$ 下的位移 $>.90666$，足以覆盖 $D\le3.02$。上极非脐迫未标实心不能保持该转动；对两实心体积测度差，第一个非零的径向偶次矩卷积是调和多项式。由此能在普通圆南帽的任一可移开片选择固定正体积凹痕，使两端整像的体积双点矩不同。该结论还需要同一条厚静态闭球和可保的固定标记尺寸。[单极材料与真实变像定理](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)
-
-已给一张真实南帽，在圆球开片后先恢复水平，再在真平度量外环用柱面弯曲改变外边整圈形状。这避免从非退化圆 Cauchy 迹强行发展出非圆片。一个显式布局的两硬盘全域位置径 $<2.75$、内心径加 $.60<2.90$、两序有号管半径 $.30$。48 个新布局共 112 次平面弯曲预算读取，$B=4.5$ 的两张完整桥分别将两镜弧长数值配至 $10^{-10}$ 内；较好一张仍有冻结 $g$ 误差 $.94324/.96814$、曲率 $11.50/11.10$、全体径下界 $3.20238$，两向球均有穿透。[真硬盘与平外口](results/R938-a-round-marking-cap-exits-through-a-nonround-flat-rim-and-clears-the-single-smyth-pole-in-both-normal-directions.md)；[整桥实际回执](notes/2026-12-04-47377126646-two-single-donor-annuli-close-their-mirror-lengths-but-exceed-the-diameter-and-metric-budgets.md)
-
-原非平螺腰的五张新正投影整图消除了先前近折；最好图持出物理面积均 $>.109$，冻结度量误差仍 $.96293/.96286$，强镜曲率 $30.242$，内心径加 $.58$ 已过 $3.097$。宽冠后续空间则把已发现的 $5.609$ 窄峰降到 $3.526$；新 $h=.99680$ 上盘的 84 条法经线仍有 10 条在到上边前聚焦，实 $\kappa=3.645$、试验半径 $.29$ 内穿 $.000655$。两路都还须在一个物形上同时完成参考度量与法管。[螺腰首整图](notes/2026-12-04-47370851129-the-new-helical-waists-have-rigid-moving-windows-but-the-first-two-complete-bridges-nearly-fold.md)；[正投影整图](notes/2026-12-04-47373496335-tilted-physical-longitude-graphs-remove-the-fold-from-the-helical-bridges-but-the-strong-meridian-still-turns-too-fast.md)；[宽冠法经线](notes/2026-12-04-47374422720-the-moving-wide-polar-donor-delays-the-first-focal-point-and-clears-the-finite-chord-chains.md)
-
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-009.md)
 
 ## 2026-12-04 16:00 UTC，新极高、非平螺腰与三个完整物形的实际障碍
 
-真 Smyth 极盘平移后有 57 组高度、设计半径和圆腰同时满足全部硬件的直径、内心直径与四向跨片球预算。用已证两极镜位置取四标真差，真实圆弧扫 $1.55$ 的材料下界达 $.88586464$。六组腰与极盘之间共造 634 条有界转向曲线；在实际送入的 72 对曲线及 144 次单支半径伸缩中，没有一对达到共同长度。原 $H=1.06$ 的全类严格排除继续有效；新高度上的这些失败只限实际试过的曲线。[平移后完整硬件与双镜实读](notes/2026-12-04-47367339899-new-polar-heights-clear-the-hard-diameter-and-marking-budgets-but-the-two-meridians-miss-a-common-length.md)
-
-新螺旋腰在两个镜上的高度和横向切向均不同。用一条四分之一交换的光滑空间曲线及其整直母线，得到真实平材料带 $ds^2+P^2du^2$。带内一段圆螺线给非零螺距的刚体运动；一个固定正体积凹痕在任何固定质心下都会改变体积二矩。当前定理支付腰带自身的整管，仍需把极盘和腰带接成**同一**闭曲面，并给出全时共同度量、全场法管、真实非合同幅度及同参考精化。[非平标记腰的完整证明](results/R938-a-quarter-swapped-helical-waist-has-an-exact-flat-strip-inclined-mirror-ends-and-a-moving-three-dimensional-mark.md)
-
-小芯原世界的实际材料邻距从 $3\cdot10^{-8}$ 缩到 $3\cdot10^{-9}$ 时，位置跳仍为 $.00054008/.00053991$；角峰数量从一变二，原支撑实现不能视为连续载体。原负肩自由极的两张整图保持了镜和两口六迹，但离镜处的全角误差仍为 $.52960/.52925$，曲率达 $43.82/651.36$。宽盘凸中心类的第二镜连两短真领至多长 $1.268903$，目标至少 $1.307579$；新非凸宽冠可取两镜同长 $1.360319$，仍有跨标短路或球穿。三项均需对改变后的实际物形重新检验。[小芯邻域回执](https://github.com/Rogerhu12/math-research-public/actions/runs/47365876280)；[自由极整图](notes/2026-12-04-47365157759-the-complete-cartesian-disks-preserve-the-registered-mirrors-and-fail-away-from-them.md)；[宽盘凸类严格上界](notes/2026-12-04-47365810018-a-convex-wide-mirror-is-too-short-and-three-distinct-nonround-cap-assemblies-retain-a-diagonal-shortcut.md)；[非凸宽冠整图](notes/2026-12-04-47368410984-three-nonconvex-wide-graphs-reach-a-common-mirror-length-and-meet-both-hard-rims.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-010.md)
 
 ## 2026-12-04 15:30 UTC，原极高的全类排除及保留的真实标记手段
 
-$W=.15,h=1.17$ 的两张真 Smyth 极盘在 $H=1.06$、原四分之一交换和两个全体反射保持时，对**所有**连接环均排除一次 $10^{-6}$。两处真内切球强迫 $D/10>.252$。沿强镜出发，弧长 $.28$ 处全部容许位置的跨盘弦平方 $<.253229<.504^2$，而材料转四分之一后弦长 $>1.43$。两弦的内蕴距离比较给出矛盾。此前的三幅正径有序整图虽已消除穿轴，最优细网 $g$ 误差仍为 $.982384$。真极盘本身保留，下一输入须更改两盘相对高度或对称注册。[全类严格排除](results/R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md)；[三幅未穿轴的完整图](notes/2026-12-04-47361300024-the-positive-moderate-smyth-height-strips-are-unfolded-but-retain-a-long-quarter-shifted-shortcut.md)
-
-另有一个真实标记输入。圆角正方形广义柱腰的开圆弧允许材料转 $1.53$；偏离原点的圆心使一个固定正体积凹痕在不同时刻改变整体中心二矩。保留双盘的四标位移 $>.84283695$，若新闭体 $D\le2.80$ 则超过 $.3D$。两盘分别与整腰带的有向球已有余量；改变摆位仍须接出两个整环、守住真实 $D$ 和全体法管，然后以同一固定 $g$ 完成全时误差和精化。此时给出的是可实际装入闭体的变像手段。[腰带、四种跨片球和变像计算](results/R938-a-rounded-square-cylindrical-belt-supplies-a-real-moving-window-for-the-moderate-smyth-poles.md)
-
-原负肩的另一条路线已严格取到两条空间经线及同一连续半径，同时精确闭合终端 $P,P'$，所注册的是既存有限硬口。获得的根盒仍须与代表点的四分框、整盘离镜导数和全域管在同一个对象上衔接。宽冠最新空间弯曲把 $69/80$ 两网短路上界提高到 $1.363781$，同角差的另一硬弦下界仍为 $1.515163$；曲率读数 $3.313334$，有限法球预算 $.30049$。[双经线与共同半径](notes/2026-12-04-47363322120-a-continuous-common-polar-clock-closes-both-exact-spatial-meridians.md)；[宽冠整形与幸存短路](notes/2026-12-04-47363827616-two-horizontal-world-bends-lengthen-the-shortest-registered-wide-chains-while-keeping-both-hard-collars.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-011.md)
 
 ## 2026-12-04 14:56 UTC，两真极盘的完整空间预算和第一组连接实物
 
-$W=.15,h=1.17,H=1.06$ 的四分之一交换双 Smyth 极盘给出一个可继续使用的硬输入。对全部硬点，四标材料位移下界 $>.88363328$、直径 $<2.549766$、半径 $.29$ 的内球中心直径加 $.58$ 小于 $2.605773$。两张真盘的双侧 $.30$ 管已证。全闭物形仍须在这些盘之间连成，并以同一物形落实旋转度量。[精确定理及两层出口](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)
-
-这组新硬件上的首条镜弧与其交换像在两端闭合到 $4.78\cdot10^{-15}$，但同一参考在正曲率纬圈上仍有异号冲突，四分之一相位短弦超额为 $1.92433$。三种全角延伸在柱坐标中穿轴，细网度量误差均大于 $20$。它们没有可用于精化的固定 $g$。先前 $W=.001$ 的三个独立终态也已登记，不能把旧钟或旧镜弧移到新极盘。[新硬件上的首批整桥](notes/2026-12-04-47359052359-the-moderate-smyth-meridians-close-but-their-first-three-cylindrical-annuli-fold.md)；[原硬件上的共同钟和三种延伸](notes/2026-12-04-47354462818-the-quarter-reversed-smyth-mirrors-fit-the-spatial-diameter-but-have-opposite-normal-signs-on-a-positive-latitude.md)
-
-宽环新世界 $S=1.14,H=1.45,\alpha=.52,h=.998$ 的两端真实支撑留正。两处镜截面和斜向支撑将五种登记角差的最大条件度量误差下界从 $.13732$ 降至 $.08013$，仍远高于 $10^{-6}$。原负肩自由极的三组 $H=1.245$ 连续经线则已由直径归一化的四点弦严格排除一次 $10^{-6}$。这两项排除均随各自的物理输入，未及所有可选腰或极盘。[宽环新截面实物](notes/2026-12-04-47356514965-two-physical-wide-mirror-sections-and-an-oblique-support-improve-five-registered-short-chains.md)；[三组连续经线的严格排除](notes/2026-12-04-47352610653-the-continuous-meridian-integrals-inherit-all-three-one-ppm-diameter-obstructions.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-012.md)
 
 ## 2026-12-04 14:17 UTC，四分之一双盘的整图和其他两组实物
 
-逆向 Smyth 极盘的候选现固定下盘为四分之一转后作水平反射。纯水平反射的下盘已经被成对内球直径排除。四分之一转的全部硬片内球中心满足严格的 $2.84$ 直径预算（已计入两倍 $.29$）；这个数字尚无中环贡献。[第一幅反向整图](notes/2026-12-04-47348066518-the-first-reverse-smyth-double-matches-the-registered-seam-after-a-large-spatial-correction.md)有直径下界 $4.04765$，细网曲率 $380.57$。[随后三幅物理星图](notes/2026-12-04-47351656591-the-quarter-swapped-smyth-star-joins-the-two-hard-rims-but-its-geodesic-latitudes-develop-caustics.md)分别以真实空间经纬取参。末图直径下界 $2.96253$，其 $.29$ 内球倘若均在实体内需 $D\ge3.03154$；细网曲率 $12.9026$。112 条真实上口法向测地线只有 6 条到达下口，46 条返上、60 条遇焦。四标幅度仍属两真硬片。共同旋转度量、全管和异像标记缺口仍在。
-
-- 原负肩自由极的三组 $H=1.245$ 双镜虽通过所测四分之一框架，却被[同一实体四个真实点的弦界](notes/2026-12-04-47350950328-the-original-three-closed-polar-meridian-pairs-violate-the-diameter-scaled-intrinsic-chord-bound.md)排除于包含这些已定义镜线的 $10^{-6}$ 类。共同直径至少 $2.61020$。它们不能作为已通过的整轴输入。
-- 宽环的两张现存物形均被[固定角差的空间链](results/R938-short-spatial-chains-exclude-two-neighborhoods-of-the-supported-wide-spheres-at-one-part-per-million.md)严格排除于全角 $10^{-6}$，并需漏过两个约 $.053$ 内球之一才能解除该特定排除。
-- 根的小芯一般速度与径向形变在两旧网通过的步，移到另 13,575 个站出现真实曲率 $11.16$；原半步父图在同站亦达 $4.428$。该步没有接受，不能从旧 $3.995$ 采样推全管。[官方运行 47349069904](https://github.com/Rogerhu12/math-research-public/actions/runs/47349069904)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-013.md)
 
 ## 2026-12-04 13:52 UTC，从两张非圆极盘反建腰线
 
-[两个真实 Smyth 极盘及负曲率外领](results/R938-two-exact-positive-smyth-disks-with-negative-outer-collars-supply-the-quarter-turn-amplitude-before-the-waist-is-chosen.md)把宏观材料位移移到两极。固定 $W=.001,h=.99$ 后，四标给 $\delta_{\rm mat}>.877$。若扩张后的全闭体 $D<2.88$，腰线形状可自由选择。两硬片及其负领的所有有向 $.30$ 法球已证明。尚需一条真实共同径钟和完整等距连接，给出连接本身的管与直径，并找到产生非全等图像的实际运动。四分之一滑接只需 $P_s=0$、周向和径向法曲率在四分之一相移下不变、混曲率换号；同一刚体位姿和整圈二阶位置由角向框方程得到。[首个反向完整求解](computations/first-reverse-smyth-whole-annulus-20261204.json)用全角 Codazzi 积分消去每个谐波的一个终端矩，再形成整幅空间位置。原宽腰标记没有迁给这一新输入。
-
-[两正规极的整体 Fourier 刚性](results/R938-finite-angular-mean-curvature-forces-ambient-rotation-on-a-complete-rotational-sphere.md)说明非环境圆作用要求真实平均曲率含任意高的材料角频率。有限维非线性控制仍可能产生无界角谱。已有厚闭空间、平方距离发展、一般速度场与径向改形各给几何或求解接口，仍未给全时 $10^{-6}$ 同一固定度量及精化。
-
-- 原 $.24$ 肩路线[三对真正闭合的极经线](notes/2026-12-04-47341113493-three-pairs-of-closed-polar-curves-exclude-every-common-radius-under-the-physical-curvature-budget.md)各自严格排除一切共同正半径函数，包括允许 $K$ 换号。更换重叠弯段后的[四条新经线](notes/2026-12-04-47344768171-four-closed-meridians-have-positive-moment-certificates-and-the-two-new-radii-fail-the-quarter-frame.md)都闭合，但其两个选定钟仍不能接四分之一纬向标架。这是不同对象上的结论。
-- [宽冠的两个有限开领](notes/2026-12-04-47343979692-both-open-wide-rims-survive-the-spatial-curvature-and-normal-ball-tests.md)同存于整幅位置，硬六迹为零，所测曲率 $3.286726$、两侧 $.30049$ 球没有已分辨的穿入；全连续闭体法管与共同度量仍待付。[新真实空间路径](notes/2026-12-04-47346562090-the-translated-wide-rim-paths-and-two-spatial-steps-on-the-two-open-collar-sphere.md)显示若干相同角差的边距离仍不合。
-- 根的小芯实物使用世界三分量速度后，持出最大变形率为 $.584897$，工作网为 $.47061$。它是同一实体上的速度场读数；全时误差还须由真实连续运动给出。[官方运行 47346004343](https://github.com/Rogerhu12/math-research-public/actions/runs/47346004343)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-014.md)
 
 ## 2026-12-04 12:55 UTC，释放极芯的完整极盘与固定空间圆作用
 
-[同一厚闭族的空间与标记](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)已满足全时厚度和材料幅度，余下是一张静态闭球的共同度量及同度量精化。现在可以释放预选极帽，保留整个真实肩口，只要求接收盘有正规极。另一种做法是在已有厚闭球上直接求一般切向速度场，再按其实际有限流动改变正常位移。[平方距离标量的整盘恢复与误差界](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)、[全时角流与真实法向改形](results/R938-projecting-a-positive-polar-cap-gives-threshold-fluxes-for-its-registered-angular-velocity.md)各自给出从候选场到真正位置、度量和曲率的公式。
-
-| 同一输入 | 最新实证 | 仍欠缺 |
-|---|---|---|
-| $.24$ 真肩接自由极盘 | [真实双长轴弦](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)严格排掉旧短子午线 $L\approx1.268$、$H\ge1.02$ 的高度窗，覆盖每个水平极位姿。新 $L=1.48,H=1.1575$ 通过[有限两镜与硬弦筛](notes/2026-12-04-47335482004-the-old-pole-fails-a-single-rim-chord-and-a-longer-positive-clock-clears-both-registered-mirrors.md)。 | 尚需新完整位置的整盘 Gram、两种有向法球与固定度量精化。[投影阈通量](notes/2026-12-04-47335074949-the-projective-threshold-fluxes-of-the-ruled-rim-give-no-negative-proper-section-in-the-selected-directions.md)在保存的两个原肩口与所选方向上未排整正尾，不能据此要求添加负带。 |
-| 原 $.008$ 平肩口与 $S=.5680363$ 非圆小芯 | [新完整高度支撑位置](notes/2026-12-04-47334747981-the-bracketed-continuous-small-support-completes-in-actual-height-with-controlled-curvature-and-an-unresolved-material-metric.md)两网物理曲率峰均 $3.92157$，位置半径 $1.14708$。支撑参数为 $.255$，抽测有向球半径为 $.25$。 | 原材料固定度量误差 $20.61/22.69$；左端位置差仅 $6.95\times10^{-8}$，角二导差仍 $20.73$，经向切线未接。一般两分量角流可使用真实圆芯的三个内在转动场作右端数据。 |
-| 长切宽肩与缩切 Smyth 盘 | [恢复两硬口的空间加速度](notes/2026-12-04-47334734161-the-two-supported-wide-rim-accelerations-and-the-first-spatial-boundary-energy-steps.md)后，[三种支撑宽度与双调和标](notes/2026-12-04-47336471235-the-resolved-wide-canal-and-two-positive-harmonic-material-coordinates.md)给出所选 $H=1.43$、宽 $.0017$ 图的曲率峰 $3.28808$，两向 $.30049$ 法球在已测对上穿入不超过 $1.7\times10^{-16}$。 | 两正标的 Gram 均方根仍 $12.04$，测得径钟的曲率约 $-160$ 至 $200$。尚未取得完整共同度量、连续法管与全族精化。 |
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-015.md)
 
 ## 2026-12-04 12:13 UTC，完整厚闭族已构造，中间环的共同度量仍待实现
 
-[宽腰、两侧短真肩与正规极盘](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)可以组成同一个闭球，并带动一个固定的光滑凹痕连续运动。整个材料族在强 $C^2$ 拓扑下连续，直径 $D<2.88$，原始闭球的双侧法管半径至少 $.29$，有标记的全族仍有 $\operatorname{reach}>D/10$。按最佳欧氏刚动配准，真实材料位移 $>.9323>.3237D$，像集位移 $\delta_E>0$。宽腰、保留的负曲率肩和极盘各自实现其原有度量。
-
-**剩余定量缺口集中在同一自由环及其镜像。** 对整个相位族只需控制一个静态量 $\epsilon_X=\sup\|\bar g^{-1/2}(I-\bar g)\bar g^{-1/2}\|$，其中 $\bar g$ 是沿保留的材料圆作用平均的度量，标记处取实际固定度量。目前还没有该环达到 $10^{-6}$ 的估计，也没有针对同一目标度量继续精化到求解器精度的序列。若负肩和过渡区的面积一起趋零、其余部分始终非负曲率，则总负曲率趋零，已有统一厚度与宏观位移反而排除这条逼近路线。在单次外行、三镜对称等附加条件下，真等距体的总负曲率还须 $>.053$。
-
-[自由极点的整盘标量发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)将位置搜索改为整个正则极盘。原材料肩的开领给出唯一硬边，极点架的一次刚转可以在一条指定经线上配准。以平方距离标量的 Gauss 缺陷控制整个圆周的剩余架差，可以得到含极点的全域 Gram 误差界。合格的标量及径钟尚待求出，搜索中变更径钟须在选定后另行固定。
-
-[小芯的四个径向支撑场](notes/2026-12-04-47328660494-positive-radial-support-moments-do-not-give-a-convex-complete-annulus.md)与[相同两硬口的直接解析支撑场](notes/2026-12-04-47329575513-the-direct-analytic-convex-world-controls-curvature-but-misses-the-hard-joins-and-material-metric.md)分别做了完整物理评估。后者两张图曲率峰约 $3.751/3.840$、半径约 $1.162/1.149$，但肩口位置误差约 $.104/.0265$，极芯口约 $.0158/.0018$，原材料上的 Gram 误差仍远超目标。[宽肩长切口的独立场](notes/2026-12-04-47329655179-the-direct-convex-wide-support-has-controlled-spatial-curvature-and-two-unrestored-hard-collars.md)在 $H=1.43$ 有实测曲率 $3.27011$、半径 $1.47737$，其两口位置误差 $.01413/.03596$，联合检查还有约 $.00097$ 的法球穿入。这些位置均有各自的固定参数与硬口。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-016.md)
 
 ## 2026-12-04 11:52 UTC，两对真实硬件与整环的实算结果
 
-| 配准对象 | 已取得 | 还缺什么 |
-|---|---|---|
-| 原整肩与 $S=.5680363,\ H=1.20$ 小芯 | 两种方向的硬件支撑均通过。对保存的两个肩口模型，[所有材料相位的边界通量](notes/2026-12-04-47324466374-the-entire-circle-of-finite-killing-phases-and-the-rotational-comparison-on-the-ruled-rim.md)满足所需符号，细模型四分之一圈约 $-3.57169$，与标准旋转盘的比较约 $-.76013$。 | [十五个正曲率方向场](notes/2026-12-04-47325028063-the-new-supported-cap-fits-both-rim-moments-only-after-releasing-the-angular-normal-speed-in-fifteen-foliations.md)可以同时配准半径矩 $.26410542$ 和投影面积矩 $.15901838$，加入 $|N_u|\le4P$ 后这十五组无解。[另用两个球面距离前沿](notes/2026-12-04-47327555089-the-two-spherical-distance-fronts-miss-the-height-area-and-normal-speed-of-the-new-supported-cap.md)所得整场在独立采样上法向微分达到 $856.73$，竖直位移超出 $.15369$，投影面积矩超出 $.08727$。这些结果仍允许相同硬口上的其他方向场和空间位置。 |
-| 同一小芯上的直接空间位置 | [四张完整 Cartesian 环面](notes/2026-12-04-47325936930-four-complete-cartesian-annuli-on-the-new-supported-core-fail-after-finite-interpolation-and-hard-collar-restoration.md)都在开领上保留同一真实肩口和极芯。原始光滑支撑函数生成的位置严格位于半径 $1.150$ 的球内。 | 四个有限位置均未通过。较小温度的实例中，实际半径达到 $228.07$，Gram 误差达到 $3.61\times10^9$。越界产生于随后的有限表示、端迹修正或开领过渡，尚未单独定位到其中一步。该次临时径钟 $L=1.05$ 与上一行的钟分别登记。 |
-| 宽腰、整肩与新 Smyth 盘 | [原极盘在固定姿态的支撑面切入下圈](notes/2026-12-04-47323866522-the-upper-hard-wide-support-plane-cuts-through-the-registered-lower-rim.md)。[新盘](notes/2026-12-04-47327290306-the-complete-wide-lower-rim-supports-a-new-entire-analytic-smyth-disk.md)取尺度 $2$、实切距 $.375$、极高 $1.47$。在 $\rho=.3058$，已对完整有限下圈和整个解析极盘有向证明两序支撑余量 $>.16530$、$>.11150$。存在接回指定下口二阶迹、含真盘的光滑上环，半径 $<1.52894$，其自身双侧正常管可取 $.30579$。 | 要将这条存在结论接到原保护肩并反射成一个完整载体，还须确认同一真实接圈、原肩的曲率和全域混合管，以及共同度量在整球上的实现。 |
-
-[单个平方距离函数的整片发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)把固定 $g$ 上的空间恢复写成一个标量方程，给出实际位置的角导误差和固定两端的旋转配准。即使当前硬口允许相接，仍须找到使该标量残差、固定端位姿与真实全管同时达标的场，或直接给出同等精度的完整 Cartesian 位置。完成判据继续对同一闭球、同一度量和全相位生效。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-017.md)
 
 ## 2026-12-04 11:17 UTC，按整肩的真实支撑更换极帽
 
-[原单正尾的支撑检查](notes/2026-12-04-47318712294-the-new-ruled-rim-does-not-support-either-receiving-core-at-the-admitted-height.md)在极高 $H=1.14$ 的两件旧供体上发现有向越界。将肩口改用原材料角的 [8192/16384 两档](https://github.com/Rogerhu12/math-research-public/actions/runs/47320465846)，在相同硬标签上仍分别越界约 $.0477841$ 和 $.1930363$。这些读数直接针对保存的空间位置。若要由此严格排除原连续肩口上的整类等距桥，需补这几条真实口数据的有向转移。前节的角导界依然适用于其方向场，全凸接合还受这项位置约束。
-
-- [新极帽与原肩的实际配准](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)取 $S=.5680362933,\ \alpha=.7289686568,\ h=.99,\ H=1.20$，实际接圈半径 $.3783694009$。相对 $16384$ 角肩口，收缩半径 $.25$ 的两种方向分别留下约 $.016407/.020231$ 的最小抽样余量，芯的最大实测曲率约 $1.79229$。[连续极帽及正曲率开带](results/R938-a-small-regular-polar-cap-clears-all-contracted-shoulder-supports-and-extends-on-an-explicit-positive-clock.md)另给一个全真肩上有严格余量的较小例、固定非圆芯和非恒正曲率延伸的解析准则。
-- [整个正极盘的角向转动通量](results/R938-the-angular-killing-field-on-a-registered-rim-obstructs-every-convex-positive-polar-finish.md)只依赖左肩口，覆盖自由选择的轴对称内蕴度量和接收极帽。[首个硬圈实读](notes/2026-12-04-47323136749-the-native-rim-killing-flux-is-negative-and-does-not-exclude-a-positive-tail.md)在 $32768/65536$ 角上无穷小标量均约 $-.79160213$，在原圈凸包选最佳中心后的值仍为 $-.79143027$。该项没有排除新单正尾。有限相位的两迹公式独立适用。
-- 宽肩配 Smyth 盘的[两真 Gauss 圈](https://github.com/Rogerhu12/math-research-public/actions/runs/47320422608)显示同世界经度下法向高度有约 $.198774$ 的最小采样间距。与新极帽的物料几何和度量不同。其新全图的 Gram 误差仍约 $.67035$、曲率约 $4.67803$，两个方向的法球均有相交。
-
-新件目前具有已登记的肩、极盘和局部管。尚须在同一份固定参考度量上给出连接两端的整张空间图，付清全角度量、嵌入、直径及全点对法管；到那一步才能按原标记构成非合同的全相位族，并验证同一度量下的逐次精化。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-018.md)
 
 ## 2026-12-04 10:31 UTC，双真口之间的新完整位置
 
-原 $.24$ 整肩和非圆小芯现可在[一个新固定度量和一张两端闭合的位置](results/R938-expanding-and-contracting-longitude-envelopes-join-the-two-hard-gauss-circles-with-bounded-angular-speed.md)上同时保留。世界经度上的两个移动包络直接控制全圈角导，两个正的经向速度权重同时固定接收半径和极高 $H=1.14$。对 $c=.075,h=.95$ 的整个中央带有 $|N_u|<2.08$；换成真正更大的 $c=.15,h=.99$ 后界为 $1.82$，同时 $4P_R>2.692$。这两条是不同的完整输入。方向场的角导与边界二迹已得到，仍须在同一实际位置上验证径向及混合 Gram、主曲率、单嵌、直径和全法管，然后才可应用固定标记并交付全相位族。
-
-| 实际路线 | 本次取得的量 | 仍缺的条件 |
-|---|---|---|
-| 新单转折整肩与正芯 | [实际短过渡和可展平领](https://github.com/Rogerhu12/math-research-public/actions/runs/47315999238)在平段长 $.008$ 时给最小角导 $.62670$、实测最大曲率 $3.38978$，完整位置 Gram 分量误差 $9.15\times10^{-6}$。 | 同一供体在平段长 $.05$ 时材料反标已失去正性。新全中环不能借用硬平领的正常管；两种新极帽各自的完整空间位置及全角持出尚缺。 |
-| 59903 原来保留的场与位置 | [四个实际 Hessian 步](notes/2026-12-04-47309903575-four-hessian-controlled-cartesian-steps-still-fail-the-full-metric-and-tube.md)后独立 Gram 约 $.6936$；[回到同图历史峰](notes/2026-12-04-47314260346-historical-peaks-persist-and-free-speed-gram-tests-need-resolved-angular-primitives.md)得到曲率 $13.97223$ 和两有向对给的法半径上界 $.171274$。 | 旧 90a51 方向在归档站的 $|N_u|$ 达 $26.88$；277/512/1024 角导出的自由速度 Gram 门未收敛。新度量的全角界和旧位置的持出值不能合并报验。 |
-| a6fae 宽肩与 Smyth 盘 | [真实经线闭合](notes/2026-12-04-47308528085-the-wide-meridians-after-closing-their-registered-spatial-speed-equations.md)曾把面积缺口降到 $.05293$；[两条保持嵌入的完整路径](notes/2026-12-04-47312753530-two-wide-area-roots-and-the-insufficient-area-near-the-shoulder.md)各有一个恰等目标总面积的成员。 | 两个实际保存的近根在肩端材料带分别亏 $>.094995$ 和 $>.091479$，有向排除其任何相对 $10^{-6}$ 的全标记。未定位的精确面积根保留其存在性，不能把近根的排除或单项的改善迁给它们。 |
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-019.md)
 
 ## 2026-12-04 09:32 UTC，整纬闭合、真实极高与完整空间位置
 
-同一个闭球要用同一份固定材料度量、同一张空间图和同一比例尺，验证全角 Gram 误差、全直径和两种方向的法球。满足前件后，[整肩上的固定标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)或[宽腰的固定压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)给出全相位族。下表各行仍各缺一张达到全部要求的闭球。
-
-| 固定材料输入 | 本次得到的完整对象 | 当前缺口 |
-|---|---|---|
-| 59903 小芯与 $.24$ 整肩 | [同一归档二阶导的两矩原函数](https://github.com/Rogerhu12/math-research-public/actions/runs/47302564260)使位移模的径向二阶峰从 $20.0824$ 降至 $.078235$，78 个端值、端斜率约束精确为零。真实整图两独立读数的曲率仍为 $9.59288/6.36210$，Gram 约 $.69359$。在[从真实首转点携带整肩方向密度的场](notes/2026-12-04-47304800268-carrying-the-short-first-turn-and-changing-the-full-angular-field.md)上，旋度峰由前一场的 $5930.37$ 降至 $61.82656$，在 277 角上的纬圈周期误差为 $.00042070$，在同场完整 512/1024 角的[空间投影复核](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)中降到 $1.68\times10^{-13}$。该次 8 个纯幅、4 个混合幅全部未通过，末位移为零。 | 该场的首选极高 $1.7674701$ 超出 $[1.14,1.17]$。另一个[球面变形场](https://github.com/Rogerhu12/math-research-public/actions/runs/47305678514)的独立极高 $1.18151$、旋度峰 $673544$。两硬口之间的[球面变形及空间原函数](results/R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md)可同时安排整纬周期和平均极高；同一真实位置上经向与斜向 Gram、二型和全管仍须一起控制。归档有限 59903 与[用真肩标量定义的目标](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)间的标量转移已证，空间六迹精化仍需验证。 |
-| 62777038 整肩与 $P=.545502461167$ 的 spindle 硬口 | [在同一几何目标上保存的完整图](results/R938-refreshing-the-spindle-world-extrema-reduces-the-held-out-curvature-and-both-normal-ball-penetrations.md)的持出 Gram 约 $.2266$、最大主曲率约 $4.7833$。 | 两网 $D\max|\kappa|>11.66$，且有非局部法球穿入。全角 Gauss–Codazzi 条件、两端真实登记和整个空间管须在同一图上达标。 |
-| a6fae966 宽肩与 Smyth 硬盘 | [归档正盘的真领在同一个世界位置中延长](notes/2026-12-04-47303954719-the-archived-polar-collar-removes-the-proved-wide-curvature-spike.md)。旧峰所在位置的曲率由有向证实的 $16.819$ 降到至多 $3.013$；独立全角 Gram 为 $.329443324$，曲率峰 $4.77157$，相位超额 $.79971$。 | 两个方向的法球各穿入 $.007621/.007021$。这片世界环的有向面积上界 $7.590207$ 比目标 $7.731153$ 少至少 $.140946$；保持此像而只换材料标签无法填补面积差。 |
-
-完整的正方向与登记切架可按[旋度、平均位移及边界三迹](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)求出一张实际位置，另可用每条纬圈的原角原函数使角向 Gram 精确。两种构造均在给定场上给出可核对的位置和导数。[两支整角传输](results/R938-two-transported-angular-functions-carry-a-registered-gauss-rim-through-every-curvature-turn.md)从同一条真实边重新给出 $U,Z$ 及材料法向一阶导，用中域一个实强迫函数匹配两端整圈，并可在角速、法向导数、旋度的共同余量下约束它。已有实算的两张[单次椭圆场](https://github.com/Rogerhu12/math-research-public/actions/runs/47307515573)的独立极高 $1.15571/1.15286$ 落在窗口内，但旋度峰仍为 $47223.5/26260.9$。粗细网度量的下降、辅助法向的有向面积正确或单项曲率下降，尚未给出对一个固定材料族的一致精化和完整 $D/10$ 法管。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-020.md)
 
 ## 2026-12-04 09:00 UTC，三条新参考与同一闭球的交付条件
 
-[两条保留整肩的路线](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)现可把全时几何条件落到一张未标记的闭球上。要求同一固定旋转度量、同一真腰与整段 $.24$ 真肩、水平镜交换两材料半球、$2\le D\le2.5$ 且全局 reach $\ge D/10$。这些条件直接给同一个固定内凹标记、同直径、材料位移 $>.7518\ge.3D$ 和按整体刚体配准仍为正的像距。允许 reach 恰为 $D/10$，自由环亦可离开半径 $1.25$ 的中心球。[wide 真圆柱腰](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)有对应结论。固定度量下如用精化序列，每层均要同标保留真肩或真柱腰，验证曲面整体，且全域误差持续下降到求解容差。尚缺的交付是这样的完整闭球及由它生成的可复现整族和网格。
-
-| 实际输入 | 已经取得 | 下一条未结清的完整面条件 |
-|---|---|---|
-| 整肩 $.24$ 与两个解析正芯 | [#45 的 7 步](https://github.com/Rogerhu12/math-research-public/actions/runs/47272088537)保整芯，两网 Gram 为 $.524413/.524409$，曲率 $10.61879/11.47046$。#3 在[十二步后的位置 32e0](notes/2026-12-04-47283058434-twelve-whole-image-steps-on-one-fixed-independent-lapse.md)取得两网 Gram $.383963/.384248$、曲率 $6.61566/7.49900$。[再做十步的位置 f566](notes/2026-12-04-47285954320-actual-gauss-steps-lower-curvature-but-worsen-the-fixed-small-core-metric.md)具有另一组实值，Gram $.455623/.455777$、曲率 $6.26265/6.33677$，$D\ge2.46268$。 | [这两幅 #3 位置共用的冻结度量已被排除](results/R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)。保原真腰、整肩与 $D/10$ 法管时，末样条结右侧的整圈须有 $PK<6.275$，真度量给 $PK>7.7$。任意芯位姿和角登记均不能精确实现该度量或令误差趋零；尚未定量排除单次 $10^{-6}$。[两条新逆平方径向尺度的实返](notes/2026-12-04-47290750958-two-reciprocal-lapses-pass-the-full-latitude-and-two-end-mean-gates.md)中，68 段有理 Bernstein 证覆盖归档 $q$ 的全径曲率和单侧纬向门；两口积分与斜线另作有限读。f566 配新 59903ff8 的实长 $1.44542$、原位 Gram $.700087$；32e0 配新 a9ac72be 的实长 $1.47041$、Gram $.724261$。两张世界图仍各有原来的几何缺口。[完整归档 59903ff8 的首轮 Poisson 位置](notes/2026-12-04-47294325510-complete-poisson-positions-preserve-both-rims-but-still-fail-the-fixed-metric-and-tube.md)比较原姿和旋转芯，两者都在[硬片已证的七参数范围](results/R938-a-continuous-set-of-tilted-and-shifted-true-polar-donors-retains-all-hard-piece-normal-balls.md)内。6 次 LP 只有 4 个不同方向，最后两次重复了已拒方向和 10 个幅值。3 步接受后，两网 Gram 为 $.695147/.695104$、曲率 $7.32461/6.60297$，$D\ge2.46370$，一个实测有向对把可能的法管半径限制到 $.163836$。在 $r\simeq.922$ 目标 $K$ 为正而实际仍为负。两端六迹和[谐力构造](results/R938-one-proper-rotation-and-one-material-phase-select-the-two-rim-harmonic-bending-seed-on-the-complete-annulus.md)已具备；尚须改变自由环的真实位置，使同一固定度量误差与全球厚度同时达标，并证明真肩的笛卡尔端迹与最终位置接合。[真实标量肩端的 69 段有理迁移](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)已给 $\delta K<7.043\times10^{-8}$ 和全径上门余量 $>9.671\times10^{-7}$。对这个用真肩三系数定义的新度量，[跨两真口的 Gauss 方向族](results/R938-a-complete-family-of-Gauss-directions-joins-both-true-rims-on-the-repaired-smaller-core-metric.md)在全部曲率区给正确有向面积及真端一阶迹。[一张钳住全部端迹的空间位置](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)可由该场的旋度和端圈平均位移直接求得，并给出真实一型、二型的全环误差界。在归档 59903ff8 上，[首个完整法向与平行架](https://github.com/Rogerhu12/math-research-public/actions/runs/47301215597)已按两网保存；其首选极高为 $1.76873$，旋度峰约 $4.10\times10^4$。细层肩口实测 $N_u$ 差 $.01437$、两层内部 $N_y$ 差超过 $3149$；角向精度、密度与真实极高仍须同时修正。[在原两种法向上另作的八次有界力拟合](notes/2026-12-04-47298684624-bounded-normal-moments-miss-the-traces-and-the-complete-position-develops-curvature-spikes.md)均有端矩残差。实际唯一接受的 $0.25$ 步使两网 Gram 仍为 $.693565/.693607$，曲率达 $154.589/139.315$。 |
-| 整肩 $.24$ 与 $P=.545502461167$ 的非圆 spindle 圆口 | 原钟 $L=.901527644036$ 在[两条斜线与真硬口的对照](results/R938-the-exact-registered-relief-shoulder-and-spindle-cannot-be-joined-thickly-on-the-admitted-rational-metric.md)中被精确排除。[$+80$ 斜线的有限误差证](results/R938-the-original-registered-spindle-diagonal-excludes-ten-percent-reach-at-one-part-per-million-metric-error.md)在单次 $10^{-6}$ 下仍给 $>.0087$ 的矛盾。[新钟 62777038](https://github.com/Rogerhu12/math-research-public/actions/runs/47278568043)将径长改为 $.927852251241$，有向 $|K|<5.07806$，同两方向的超额分别小于 $-.00602337/-.00380594$。 | 同一新钟上的[38 个全图空间方向](results/R938-refreshing-the-spindle-world-extrema-reduces-the-held-out-curvature-and-both-normal-ball-penetrations.md)令持出 Gram 约 $.2266$、曲率约 $4.7833$，两网 $D\max|\kappa|>11.66$，两侧法球仍各有穿入。真扩锥右端的[整圈均值在 $[-.606,-.600]$](results/R938-the-pinching-of-a-registered-positive-core-bounds-its-true-latitude-mean-and-normal-image-at-every-rim.md)，结合真肩可知整桥的有号均值 $<-.1823$，每条正曲率纬圈的二型均须负定。这些端窗和九个有限方向检查未给出全角等距或整球法管。 |
-| wide 登记圆柱环的世界位置与两材料坐标 | [真实宽腰](results/R938-a-wider-smooth-waist-keeps-the-macroscopic-axis-gap-and-controls-its-high-angular-modes.md)已有覆盖四分之一相位的真圆弧；[真实世界弯曲](notes/2026-12-04-47281688292-world-bending-with-finite-radius-windows-for-both-hard-rim-balls.md)后保存若干完整环。位置 cf656 的曲率峰为 $11.8338$，两侧法球穿入约 $.00843/.01356$。在[新目标上的整环位置](notes/2026-12-04-47299742245-a-bounded-wide-annulus-with-a-broad-physical-height-and-two-harmonic-material-coordinates.md)通过了对嵌入和包含球的全格有向检查，独立全角 Gram 为 $.502769$，相位超额 $1.21715$，六网曲率峰 $6.04148$，两个有向法球仍穿入 $.023452/.011892$。 | [原末圈的有向排除](results/R938-the-original-wide-terminal-rim-excludes-the-selected-two-curve-radius-at-one-part-per-million.md)给出原固定 6c0c 的 $p_R=.47216085859\ldots$，同一组 $W,c$ 定义的真实 Smyth 盘在相应弧长的半径为 $.4721603707443\ldots$。因此整硬圈的角向 Gram 比 $<.999997933560<1-10^{-6}$，原登记与这个冻结度量在题面有限容差下已排。[新度量 a6fae966](notes/2026-12-04-47290542357-a-new-complete-wide-rotational-metric-with-the-two-analytic-end-jets.md)已按两硬片的解析径向迹重新登记。完整位置仍须在这一度量上同时满足全角误差和全闭球法管。保持真柱腰、水平镜和全局 $D/10$ 法管后，[一个固定压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)可付全时同直径与正像距。 |
-
-若 #45 的障碍仅来自强制两条空间镜面，可连续改变真芯的世界方位角或材料登记，并保留上下反射及中央反演。原腰、解析正芯、标记与分片高度界照旧；中环和全圈位姿必要门须随新登记重新验证。若排除已对所有姿态成立，$.075$ 的 #3 改变正芯大小和剩余材料距离，属于另一个固定度量。以新近似反复改变 $q$ 不构成同一族的精化。跨题的[直柱插入](../visible-flex-exact-nearby/results/R385-straight-cylinder-insertion-preserves-reach-and-reduces-the-finite-amplitude-target.md)以已存在的闭配件为前件；[平面停止圆带](../visible-flex-exact-nearby/results/R386-a-finite-amplitude-planar-stop-and-its-single-complete-physical-seam.md)在自己的原标仍需一整个混合二形函数闭合。这两个结果目前均未提供本表两硬口缺少的完整环。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-021.md)
 
 ## 2026-12-04 04:46 UTC：早截长钟已排；整肩有两个可比较的真实接圈输入
 
-[47268825084 的正式返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47268825084)把早截 $s=.1005$ 的真实一维钟接到了已证的强迫圆扇。[整条有向证明与过渡区二阶量的定义](results/R938-the-true-smooth-shoulder-generates-the-excluded-early-cut-long-polar-clock.md)。384 格、16 阶有向积分给 $p=.815436713650\pm5.31\,10^{-13}$。由真 $p,p',p''$ 生成的每个多项式系数都在原 $\pm2^{-32}$ 盒内，最小盒余量大于 $2.0856\,10^{-10}$。因此在先前限定的双极高度范围内，[57 格见证的 $D|\kappa|>10.035878$](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)适用于这条与光滑肩精确相接的参考度量。停止拟合这一早截长钟。其独立正芯几何仍然成立。
-
-同一回执只读了旧 50 次镜线试验中属于 $s=.24$ 的 **13** 条记录，未重算肩或镜线。此处真 $p=.819060593878\pm4.69\,10^{-13}$、$p'=.038044266930\pm2.12\,10^{-13}$、$p''=.1733132216646\pm8.40\,10^{-14}$。已证[完整负肩](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)保留全腰和刚转标记扫片，原平台强迫扇已耗尽。其真 $\pm.25$ 法管和 $B(1.209)$ 世界界可直接复用。该结论只关于已完成的整肩。
-
-| 旧原序号与 $(a,b,c)$ | 原 $H$ | 完整正芯后剩余实长 | 原双镜读数：最大端差 / 最大半径 / 最大二型绝对值 |
-|---|---:|---:|---:|
-| 45，$(.46,.77,.15)$ | 1.159342 | .752037 | .028279 / 1.188398 / 4.121906 |
-| 3，$(.46,.77,.075)$ | 1.154937 | .959945 | .026876 / 1.185596 / 4.119583 |
-
-两条钟的正芯同取 $S=(4ab)^{-1/2}<.841$。用[正芯的解析位置与两侧切球证明](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)逐式代入，较大芯有 $\cos\alpha_*=(a-bc)/(a+bc)>.598,\ \alpha_*<.94$。对 $.94\le h<1$，$\kappa_{\max}^2<1.95$，且 $2S\alpha_*\kappa_{\max}<2.22<\pi$。在 $1.14\le H\le1.17$，$S<Hh(1-.94^2/12)$ 保证整芯在 $\overline B(H)$。上芯最低高度大于 $.751$；其 $\pm.25$ 偏移与原肩的 $|z|\le.24+.25(.5832)<.386$ 严格分离。较小芯是同一球面轴公式的限制。可先对 45 的真实芯圈和整肩口试一圈完整登记经线，若共通改变姿态、$h$ 或有实质区别的圈仍不合，则再选 3 的较长外环。设计整面若可置于 $B(1.21)$，$D\le2.42$、原腰位移 $>.7518>.3D$，曲率预算为 $1/.242$，同时仍须验证全点对 $.242$ 法管。
-
-旧序号 48 的镜端差仅 $1.282\,10^{-5}$，但原最大半径 $1.328808$ 与已登记镜二型 $3.964426$ 在中心反演下给有限乘积 $2R\kappa=10.5359$。序号 11 的原总分最小，却也有 $2R\kappa=10.0365$ 且原高度越过其窗口。表内所有双镜读数均属旧有限试验；取完整解析芯会改变内圈边界，必须实际检验新内外两圈的位移、标架和公共径向度量。原 50 项摘要没有为每项另存镜曲线系数。仍缺满足同一固定度量、真两口全二阶迹、全曲面法管和全时标记的完整外环。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-022.md)
 
 ## 2026-12-04 04:31 UTC：真圆扇、转向时刻与严格柱环
 
-- [47266342655：早截长钟的幸存真圆扇障碍](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)，main18b2eacf。57有理格在J/ρ<.054462<.09时给D|κ|>10.035878；q逐系数±2^-32盒，条件同真肩精确C²接。真一维插口仍另验；0新芯姿/外环拟合。旧47265451153有理输出故障与实际耗时保留，改有向公共分母恢复。
-- [47266333121：真实转向时刻的4新步](notes/2026-12-04-47266333121-moving-the-physical-turning-times-reduces-the-spindle-quarter-defect-to-0p0024047.md)，maindbc3c05e。4/16全闭端/硬界，2450真格；新3×4仍>.00240469692，SO3无点排但全格未定。接raw1dd66d03/wholec57bd6da，下一改同供体真实P，0重4/16及0已排整面。
-- [47264826429：全域认证的柱环及实际右口曲率](notes/2026-12-04-47264826429-the-certified-cylindrical-annulus-and-its-right-rim-curvature.md)，main2b41114f。三步后严格单射/正面积/B(1.531)整环，细Gram1.19532、κ99.08403、法球实穿.04710/.17473；仍不合格。接bc9aafba，47266864757仅新R*值斜率和释放两接合领，0旧1536硬口认证或4/16重复。
-- [两端真实三控制与正面积定理](results/R938-two-exact-boundary-control-triples-give-a-single-wide-cylindrical-bridge-with-a-positive-area-margin.md)，main0db1b270；[两材料柱坐标唯一确定等距水平半径](results/R938-the-horizontal-radius-of-an-isometric-wide-bridge-is-fixed-by-its-two-cylindrical-material-coordinates.md)，mainc6216289。简单根的R*真梯度及rank-one相容是可用检验，不代完整Gauss/全法管。
-- native32真实pull/rebase并发循环于04:12:26成功推0ee78e91，双README及私README/QUEUE已独立读回不变，详HANDOFF。整题仍进行中，尚无合格完整闭族。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-023.md)
 
 ## 一张静态长盘还需证明什么
 
-选定同一个极芯参数、登记高度与接圈后，待构造的是一张定义在整个材料环上的 $C^2$ 位置。它须在原材料角上接住真肩与真芯的整圈二阶迹，诱导已冻结的同一度量。上下反射接成的整球还须有足够的直径和厚度余量；所有跨肩、环、芯和镜像的点对都计入。若取完整 $r^2\le .15$ 极芯，已经精确支付约 $.96$ 的经向长度，剩余约 $.79$。换小接圈会增大剩余长度。32k肩的有限数组与光滑原肩之间的接口误差要单独结算。非显式存在证明可以替代拟合；在下文“静态极限”的路线中，尚须给出同标、保真开片、二阶紧且全点对厚度有余量的竞争列，并证明其固定度量误差趋零。[精确极芯](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)
-
-单张球若保留原来的偏轴刚转扫片，才有现成的全时构造。在一小块材料盘上留四个各自可辨、仿射独立的标记，随扫片作空间刚体运动，其余部分按材料角转过 $[0,\pi/2]$。一次固定标记处的真实度量，所有相位和每级加密共用它。四条腰部标签保留 $\delta_{\rm mat}>.7518$ 的见证。若 $D\le2.50$ 且全点对 reach 的余量可承受这一固定小标，终态四标迫使唯一的偏轴配准，原中心对称整像不被该配准保持，故 $\delta_{\rm E}>0$。没有标记的纯重标始终是同一空间像。数值交付还需从同对象复现固定度量的细化和各时刻网格。[全时刚转开片与整像判别](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)
-
-早截也改变一个全局必要条件。原负肩到 $.24$ 才有强迫圆扇耗尽的保证。新口在 $.1005$；原文给 $9<\varrho<9.94$、$q_-=\sqrt{p''/p}\le.46$、$|p'|<.042$，至此每侧耗角除以 $\varrho$ 小于 $.051$，尚存半宽大于 $.039\varrho>.351$ 的真转扇。沿新材料的首个连续 $K<0$ 区间，应从该真口续记 $J=\int q_-/\sqrt{\varrho^{-2}-p'^2}\,ds$。在 $J$ 尚小于所留半宽且 $|p'|<1/\varrho$ 的站，$p''/\sqrt{\varrho^{-2}-p'^2}$ 确为实际主曲率的绝对值，可与保留双极所给 $D\ge2H$ 比较。旧钟已有有向排除。47266342655已对当前冻结q逐系数±2^-32的精确插口类证明D|n|>10.035878375；原真肩的严格一维系数接合仍另付。[原肩的耗角量词](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md) · [真扇比较定理](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)
-
-邻题 R1308 已在一个有强腰和两张交叉圆柱帽的完整球上同时满足全角 Codazzi 及三条硬二型迹；其全频矩逆可以借鉴，Gauss、空间位置和厚度仍待证明。R1306 排除的是原平帽边上 $K'>0$ 与平弧二型的组合。Cao 的半全局存在定理处理一条闭合变号曲线两侧的某个短周期带；其 (3.5) 要求 $\int k_g\,d\ell=2\pi$，对旋转材料纬线即需 $|p'|=1$，另有 (3.4)、(3.6) 及正则性条件。该结果未规定本题两条已登记的空间边界。[R1308](../visible-flex-larger-amplitude/results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md) · [R1306](../visible-flex-larger-amplitude/results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md) · [Cao, Theorems 3.1、3.3](https://doi.org/10.1090/proc/14597)
-
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-024.md)
 
 ## 2026-12-04 03:53 UTC：新真实对象仍须跨过的具体缺口
 
-**同一长盘q/H可继续，完整精确正芯已可直接使用。** [47261679455](notes/2026-12-04-47261679455-two-registered-meridians-and-eight-physical-steps-on-the-long-polar-sphere.md)释放两镜后fine Gram .296274、κ7.296962、有限法半径.191318均未达全度量/厚度。硬镜分支自身轴误很小而离轴肩端严重失控，不能再以真轴替整面。[完整精确芯证明](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)只支付r²≤.15的精确g、球界、自身管及三保留硬片分离，外混合环、完整六迹和跨环管仍缺；微小极点替换须完整二jet吻合。当前接979243e7与084dab47真实位置，不重已付16LP。
-
-**.55已有同时闭端和严格双曲率的新实体，但它本身仍被严格排除。** [47261584049](notes/2026-12-04-47261584049-all-sixteen-restored-spindle-trials-pass-the-hard-rows-but-the-final-frame-and-chord-still-fail.md)16恢复全过、端Arb≤1.585e−13；真全纬3×4>.02435680817和普通SO3>.00622278264不能靠整经线未排抵消。将真实各跨度和两镜共同p的积分一同改变；K=0两侧必须单独控制，不删正K限制，无1e−6量化反例声称。
-
-**宽桥要先有整张不退化的真实图。** [47260691546](notes/2026-12-04-47260691546-the-resolved-wide-entrance-and-the-actual-whole-bridge.md)入口非正K已严格延长，却有离轴Gram359.232、κ164207、实际镜Xuu偏离9.109/7.516；预选轴也仍不满足必要门。新的φ/η柱图允许失败镜变化，须同时支付全φ_u、η_s|φ、严格球界、实际面积下界、原两口全部六迹与解析接缝误差。
-
-这些进展不核销同一闭族的全τ、全O3宏幅、reach≥.1D、固定g≤1e−6后真实精化以及完整mesh；继续构造。
-
-**截至 2026-12-04 02:58 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-025.md)
 
 ## 最新变化：真实改镜与首次整个极盘已返回，继续释放实体输入
 
-[47251929940](notes/2026-12-04-47251929940-the-registered-quarter-frame-and-chord-exclude-the-103-coefficient-spindle-radius-on-the-unchanged-mirrors.md)严格排原两镜与103p的组合，真点3×4缺陷>.130841215527；全部轴shape通过不代空间相容。[固定厚度正间隙](results/R938-a-directed-positive-latitude-frame-witness-forces-a-positive-uniform-metric-gap-at-fixed-thickness.md)又排同标C0-Gram趋零序列，不要求度量导数收敛；常数未量化到1e−6。随后[47254459395确实改变两镜](notes/2026-12-04-47254459395-two-physically-changed-mirrors-still-fail-the-joint-frame-and-unsigned-quarter-rotation.md)，6新LP/36试把峰减至.0638156，但新实体仍有联合>.06378404及普通SO3>.002116248严格点反例。下一检全硬口经线并联合改真实镜与径钟，不再给这一个失败者做完整图。
-
-原宽镜全部p的[47248974859反例](notes/2026-12-04-47248974859-the-two-fixed-wide-mirrors-exclude-every-positive-middle-radius.md)已终止该固定类。[47253781280](notes/2026-12-04-47253781280-both-physical-wide-meridians-move-and-the-first-common-radius-still-fails.md)用4seed/6阶段/1557新查询改变真Cartesian曲线；共同弧长/两端二jet与矩保住，但正K异号峰.0901965、3×4+.0532173、新直径迫肩曲率超预算及有限法球穿透仍在。接续改用非负径场保证异号处p″≥0，并硬约束真实直径，不重1557查询。
-
-[47253973505首次整个Hopf盘](notes/2026-12-04-47253973505-the-first-complete-Hopf-disk-registers-the-shoulder-but-folds-in-the-rim-correction.md)从原32k真肩恢复，12新GN后两个同高度完整开发仍失败：辅助Gauss峰2.76514、芯.88557，真raw Gram.646064；端六迹硬夹虽精确却Gram4.76096/κ344418。原入口k512尾误.0643须真正支付。下一有向检首选L1.19509是否容纳到极的真经线，释放共同q、保留肩截止站及真实端姿；不重12GN或旧PDE。
-
-[全盘有符号矩](results/R938-one-signed-moment-per-frequency-registers-a-whole-mixed-curvature-polar-disk-to-the-actual-shoulder.md)已把任意光滑半转/镜称外迹的Codazzi条件变为正则全盘仿射场；[正芯凸锥与边平衡](results/R938-a-convex-Gauss-inequality-and-one-rim-value-determine-a-whole-spherical-core.md)在至赤道常正K芯给全Gauss的充分必要性及唯一性。混合过渡与真实完整嵌入仍未解决。[两硬口每条经线端架/位移](results/R938-the-same-two-hard-rims-control-the-full-frame-and-displacement-of-every-registered-meridian.md)新增整圈统一SU2升号约束。这些结果都不单独核销以下三缺口。
-
-旧Q六球盘口已由[47250121569](notes/2026-12-04-47250121569-the-six-spherical-rim-balances-stay-strictly-above-the-regular-pole-value.md)在有限全A/B及指定邻域排，0再Robin/GC；真赤道/可展带自身法管继续有效，不能赠给未接成的全族。每一返回的源、字段、工件身份和包含式耗时见相应note；当前真实队列见[open](open.md)及[HANDOFF](HANDOFF.md)。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-026.md)
 
 ## 三个可核销的缺口
 
-| 缺口 | 核销所需证据 | 目前达到的位置 |
-|---|---|---|
-| **1. 同一个宏观闭族的全时几何** | 在同一个紧致、连通、无边界材料面上，给出对 $t\in[0,1]$ 在 $C^2$ 中连续的嵌入族。用其自身的 $D=\operatorname{diam}F_0(M)$，证明或按题意检查 $\delta_{\rm mat}\ge0.3D$、$\delta_{\rm E}>0$、$\inf_t\operatorname{reach}F_t(M)\ge0.1D$。两种配准均允许反射和平移。 | **这项几何存在性单独已证**：近跑道形标记球族达到三门。现在包含真正 J12 负肩、非旋转正盘的双标闭族也在同一位置上有全时 reach $\ge.30$、最大直径 $<2.98$、腰材料幅 $>.93$ 及 $\delta_{\rm E}>0$；其自由桥仍缺第 2 项。真 Frenet 环面的定量 reach 仍开。 |
-| **2. 在缺口 1 同一材料和整个时间区间上的度量** | 指定一个正定 $g$。在全 $M\times[0,1]$ 上相对 Gram 的算子范数最大值 $\le10^{-6}$，且固定该 $g$、几何参数与时间范围，细化空间、频率和时间后误差持续降至机器精度或求解容差。解析路线可直接证明 $F_t^*e=g$。 | 环面有同一实体上的全补环域判据；原宽腰的自然等距 Cauchy 解已全角有向覆盖完整目标至 $t_*=5882007452315891/18014398509481984$，真嵌入已经证明到 $0.18$；一张不同的固定细层位置在真宽腰环带上已有全部连续参数上的相对 Gram 上界 $7.712\times10^{-7}$；其真实定义域只到子午站 $0.3265170052\ldots$。两路线都没有把一个合格的整体等距解接到缺口 1。 |
-| **3. 交付同一解** | 公开可复现脚本、固定参数、各层全域误差及全时嵌入和 reach 检查、若干不同 $t$ 的整面网格（每个小于 5 MB），交代数值结论离严格存在还有什么。 | 现有工件分别对应局部带、不同试验载体或不达标闭族。请在 1、2 指向同一个对象后生成并关联整套交付。 |
-
-对某个新外形重新定义 $g$，可以用来寻找候选。该外形固定以后的加密才检验第 2 项。更强的 $0.5D$、最优比例和严格存在另按题面记录。[完成标准](README.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-027.md)
 
 ## 哪条路真正缩短了清单
 
-**闭环面。** 真实 Frenet 带和端点相位给出全刚体群下的材料位移下界 $0.6585164101$。闭载体的直径上界、开放真带、全时材料流与两个螺旋段上的标记把“同像滑动怎样给出 $\delta_{\rm E}>0$”从此路线的待证事项中移除。标记占用的真材料点与材料见证可分开；若修改前有严格 reach 余量，可取足够小的 $C^2$ 标记保住它。无标记时仅作材料平移会保持整像。[五标与两螺旋运动](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md) · [闭环面的现行证明与回执索引](open.md)
-
-第一次完整新肩保留原解析外皮，19,392 个真实材料地址的最大主曲率绝对值为 6.23495，2,588 个超出设计阈值 $10/D_*$，其中 $D_*$ 是直径上界。这个结果缩小了形状设计范围；全肩、近法弦、以及最终全时 reach 仍要在同一实体核验。另一经改形的环面，其有限元全补域目标 $J=3.59236$，边界测试也未通过。随后保纯原熵外供体的二维张量样条在同19,392地址将峰降到5.49339，仍有6,247地址超设计阈值，结间/错角与连续正常管未过。新肩尚无与之对应的同度量改善证据。[实返](notes/actual-pure-entropy-outer-donor-and-full-tensor-shoulder-return.md)继续细分某一肩的失败情形不会单独核销第 1 或 2 项。[新肩实返](notes/actual-single-rounded-ruling-shoulder-on-the-original-entropy-exterior.md) · [全补域泛函及边界条件](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
-
-这一路的**一个充分目标**是找到一个含已证真开领、宏观相移和严格全局厚度余量的闭载体，使自由内在圆作用在真带上等于所需相移。只需一个这样的静态嵌入。现在只须保住一个材料开盘在整个相位区间上随同一族空间刚体搬运：在盘内作任意小的 $C^2$ 修改，即得有限内在等距群，宏观材料运动随即保证某时整像非全等；原来要求两条不同螺旋标记走廊的额外负担已删去。[一个真实运动材料盘的全时定理](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md) 对非分离中心圈切出的补环域，已有判据要求调和函数的 $Q=|\nabla H|^2$ 沿水平圈恒定、两个真实边圈的通量及标号匹配，并满足文中正则性与跨缝延拓条件；随后横向周期可按同一坐标粘合。原熵皮真节点 5016 的隐式解析图在 256/384 位各自证明 $\Omega=dK\wedge d(|\nabla K|^2)$ 的图坐标系数非零，约为 $-15915.91739$。在含该点的连通正则解析熵皮上，$\Omega$ 无法在任何非空开片恒零；自由等距圆作用却要求它沿保留片恒零。故即使改掉被测节点附近，只要外面还保留这张皮的一片，依旧无法得到所需自由圆作用。进一步，每个固定材料开盘 $U$ 各有定性常数 $c(g,U)>0$：原盘度量的相对一致误差和全角圆作用的相对 Gram 误差不能同时趋零。常数尚无数值，不能单凭它否决一次 $10^{-6}$ 读数。仍可改动整个外皮、在细化中放弃每一固定旧开片，或走无圆作用的真正等距变形。后一条路线还得到一项简化：在保留原皮开片的闭面上，固定内在度量的等距群有限。若另找到了同 $g$、材料位移为正的连续族，便已证明 $\delta_{\rm E}>0$，无需独立设计异像标记。[有限群与异像证明](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md) 球、环面的一般外在旋转刚性不妨碍这条路线；Hu 的两层同轴平领已给出非环境等距圆作用的闭嵌入例，其通量和幅度与真 Frenet 带另计。[同一连通解析环面的真实Ω证明](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md) · [固定开盘的一致度量正缺口](results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md) · [Kruglikov §3](https://doi.org/10.1016/j.geomphys.2008.03.005) · [Hu 两平领的闭环面及通量区别](results/a-smooth-embedded-torus-with-a-free-nonambient-isometric-circle-from-Hus-two-collars.md)
-
-**闭球面与完整帽。** 近跑道形几何载体已经闭合：未标记球面 $D<3.05$、reach $\ge0.34$，四分之一相位的材料见证 $>1$；五标后同一真实闭族有 $\delta_{\rm E}>0$、$\delta_{\rm mat}>0.3D_*$、全时 reach $>0.1D_*$，$D_*=\max_t\operatorname{diam}F_t(M)$。同一族的一根材料切向在两个相位的平方长度相对较大者改变 $>0.0135$。若两者均与任一固定 $g$ 相差至多 $\varepsilon g$，则这项相对改变至多 $2\varepsilon/(1+\varepsilon)$，故该族也不能靠改选一个中间 $g$ 达标。真正待解的是保住这些几何余量时，重造整肩和两极的度量；或者直接找到另一条真正改变形状的等距路径。宽腰的固定 fine 单矩对象现已在原 $g$、全角和全部连续径向站 $0\le t\le0.326517005228893\ldots$ 获得有向 Gram 上界 $7.711594597450042\times10^{-7}$；74 个原区间全部覆盖，按解析接点分为 151 格。这里 $t$ 是环带的子午参数，物理相位是另一个变量。该证据核销同一带边环带的连续误差验收；其余闭帽、整面嵌入和正常管、固定 $g$ 精化到零仍开。[固定环带的全连续证明](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md) 现有真负段与重置积分窗缩短了到达合法帽入口的工作，仍须在同一个 $p$ 下完成全角匹配、极点正则、嵌入和全局正常管。原旋转参考的 $D$ 与 reach 只属于该参考。9ce 的原窄 oval 一旦用作**初态**，本身已失败：其真实支撑为圆半径 $0.24$ 加上半轴 $1,0.035$ 的椭圆之 $c$ 倍，$1.189<c<1.195$。故全体 $D\ge2(0.24+c)>2.858$，真腰主曲率半径在长轴尖端 $0.24+c(0.035)^2<0.24147<0.1D$。若仍用这个 oval 作终态，须从直径较小的初态给出同一 $g$ 的整段路径；两幅静态的半弦相对旋转参考 $D$ 过 $0.3$，并不给这条路径。较宽腰或近跑道形是需另验的替代初态。[原 oval 的真实归一](results/R938-a-fixed-true-negative-oval-outlet-and-the-complete-reset-angular-window.md) 在 9ce 已证真负口的实际位置和二阶导数固定后，原正转、缩锥、球尾续接现已排除一切 $C^2$ 等距浸入；证明无需预设镜像对称、嵌入或 reach。这删去了一个完整尾部候选。允许后段改变 $p''$ 符号的方案须重新冻结一个共同 $p$，尚未核销完整帽。[单静态帽的充分目标](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) · [含两极的单态方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md) · [9ce 原尾的严格排除](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md) · [当前真实入口与限定](open.md)
-
-**从已证厚度的另一张完整球面直接选形。** J12 腰在转角坐标只有 22 个非恒余弦项，最高角频 44；双帽实体已证 $\operatorname{reach}\ge.34,\ D<3$，四个真实轴标的半弦差 $\ge93332480/100138500>.93$。真实旋转极盘可在最终取得整面圆作用后承担标记，腰不再必须保两条圆弧平台。真实水平截面的支撑函数允许全角改变肩与帽；其二阶矩阵不等式可在给定斜率窗中组成凸的全法管可行域。新实体若保腰、原极高与支撑增量 $\le.05$，并通过 $r=.32$ 法管门，则厚度和宏幅有共同裕量。首个真圆极矮帽的三档 Green 恢复读数为 $\Omega=3.27184,3.22175,3.21598$，主峰在 $H\simeq-.164$；此为数值读数，不能按近似圆对称处理。高帽是不同的实物：原参数改成 $t_0=.9$，经整个凸芯的水平投影与竖轴两端控制，仍严格有 $.34$ 法管、$D<3.075$ 与 $.3D$ 以上的真半弦差。三个不同高帽 $t_0=.3,.6,.9$ 已实际返回，三次恢复梯度读数分别为 $3.48928,5.09174,6.21568$，选出的 $.3$ 细层为 $3.75721$，峰转到 $H\approx-4$。极区离散化仍需核查；这些有限读数未给连续下界，也未使整体振幅变小。固定非圆平行环有独立的精确圆作用障碍，应当放开整个肩与帽。还可改用有真转角平台的腰，将一盘标记移到腰柱，让极帽全部自由。[实返三高帽与独立细层](https://github.com/Rogerhu12/math-research-public/actions/runs/47076829314) · [转角平台和真腰标记](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md) 这一分支提供完整几何可行空间，未核销缺口 2。[J12 系数与两帽](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md) · [全体截面的法管与真实面积算子](results/whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md) · [首次完整 Green 实返](https://github.com/Rogerhu12/math-research-public/actions/runs/47074669875)
-
-**两种帽边值问题怎样共用求解。** 优先把完整 Cartesian 帽方程接到 $\epsilon=.15$ 的真宽腰，直接求一个非轴初态，材料为 $dt^2+p(t)^2du^2$。该腰已证 $A-B>0.9323$、真实高曲率开弧的半径 $R=0.31$，并有两条足够 $\pi/2$ 移相的低曲率圆弧。含该真腰的任一完整静态面都有 reach $\le R$；故只要**整面**过 $0.1D$，便有 $D\le3.1$，且四分之一相移自动给 $A-B>0.3D$。微小标记仍须在已有正余量内运输。宽腰本身让两个门相容。[实际宽腰的全角证明](results/R938-a-wider-smooth-waist-keeps-the-macroscopic-axis-gap-and-controls-its-high-angular-modes.md)
-
-宽腰的完整未知量是两支从同一真腰到实际极点的图 $X_\pm(u,t)$ 和一个最终冻结的共同轮廓 $p$（允许对称解经明确反射产生另一支）。可直接从真实柱领开始，也可接在**整圈已验证**、同一 $p$ 下的中间站。交接必须交出全 $u$ 的材料位置、$X_u,X_t,X_{uu},X_{ut},X_{tt}$，在每一道缝核实同标同向的两阶迹；用移动标架时还须同一闭圈的欧氏回程。全帽满足三 Gram 方程，真实极心在无奇异 Cartesian 材料图正则，然后检查两半互不穿过和两侧全局 reach/$D$。选凸尾作工具时须先得到满足凸实现假设的正端，所给凸片的刚体放置、真实边圈、法向和二形要同时接回该端。一个解了内在度量的凸片、同长度或同面积的边圈都不能替代这组迹。它们是可在两个输入上重用的方程与验证步骤；窄 9ce 的末圈数值、参考直径和已排的正尾无法移给宽腰。若继续窄腰，尚欠整个参考到真 oval 的固定 $g$ 路径和按该参考直径的全时正常管，比宽腰单态多一个时间边值问题。[首个窄腰全 Cartesian 帽的实际残差](notes/R938-the-refined-genuine-inlet-and-first-complete-cartesian-cap-return.md) · [单态帽及真极盘方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md)
-
-**宽腰可用的两种整帽实现。** 已有的单张闭 Cartesian 图严格固定 $|X_u|^2=p(t)^2$，从真实整腰到两个正则极点。若目标预先选为 $dt^2+p(t)^2du^2$，其余两行是 $E=|X_t|^2=1$ 和 $F=X_t\cdot X_u=0$。若直接以同一图的真 $g_0=X^*e$ 寻找相移，只需各 Gram 系数沿 $u$ 恒定；现行镜像表示中 $F$ 对 $u$ 为奇函数，因此其常数须为零，而 $E(t)>0$ 可以随纬度改变。须在一张固定实体上对所有材料纬度和整段相位验真；改图后用其自己的 $g_0$ 选种子，与固定该 $g_0$ 以后的精化是两件事。另有宽 $1/65536$ 的真嵌入平锥，扁段第一形式已经精确，负侧局部续接已证，但新入口尚未向后连回原宽腰，也未向前闭到极点。[完整单图与真实极点](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md) · [有向平锥及其两端范围](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md) 首个完整图已做完两级拟合并冻结 188 个参数，末级目标 RMS 为 $0.04630836$。首个持出写出失败后，已从同一组参数恢复三种持出布局，新增拟合和 PDE 步均为零。相对真实初始 $g_0$，全四分之一相位离散最大误差依次为 $0.50039,0.51093,0.51074$；各纬度允许最优共同径钟后仍有 $0.20015,0.20356,0.20347$。该候选须改变实际位置。内部站 $t\simeq0.56$ 的单位径钟 Gram 峰约 $0.44$，近腰 $t\simeq0.0092$ 的主曲率峰约 $7.02$，是两个不同的改形位置。原 188 图的未截真腰转角差 $\gamma(u)-u$ 与两角场均为 $\pi$ 周期；水平切基换号，垂直切分量保持，取零均值原函数并加只依纬度的轴高后，$X_+(t,u+\pi)=(-x,-y,z)$。下帽镜射给出 $X_-(t,u+\pi)=-X_+(t,u)$，腰柱和轴上两极也封闭于反演。因此同一对象 $D=2\max_M|X|$，读数 $2.76322$ 是一对反点的数值弦长，给直径下读。它不提供直径上界；不能与半弦差 $0.93517$ 合算宏幅下界。[三档恢复和完整相位读数](notes/R938-the-actual-complete-wide-waist-and-all-quarter-phase-metric-errors.md)。[首个完整图与冻结文件](notes/R938-the-first-complete-wide-waist-fit-and-its-frozen-output-recovery.md) · [同一初始度量上的完整四分之一相位判据](results/R938-the-entire-quarter-phase-metric-of-a-single-fixed-wide-waist-position.md) · [已登记的全场 Killing 延拓](notes/2026-11-29-r925-whole-spatial-bridge-and-common-material-flow.md)
-
-**真正减少的是换标与全局匹配的自由度。** 对具三正交镜和真平腰的正则 $C^2$ 嵌入闭球，任意非平凡内在连续等距都只能是由真南北极归一的球面 Green 坐标竖轴转动。四个真实腰轴点恰是 $1,i,-1,-i$。把真初始度量写成 $\lambda g_{\rm round}$，各圆纬的 $\log\lambda$ 振幅最大值 $\Omega$ 决定整四分之一相位的相对 Gram 误差 $e^\Omega-1$；精确圆作用等价于 $\Omega=0$，不再欠一个未知的任意材料流。对旧 188 控制的三层物理图，恢复梯度的近腰读数为 $0.37811,0.38278,0.38316$，后两层峰在 $H\simeq-0.019$。三次线性系统均已完成，收据恢复未重解；极区网格梯度跳和未覆盖区域使这些数不能作为连续有向排除。精确径向时所得相位族在 $C^2$ 中连续。[三镜及真四标](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md) · [三次真实 Green 读数](notes/R938-the-three-returned-bipolar-metric-readings-of-the-same-complete-wide-position.md) [题设正则性下的精确提升](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)
-
-在不同的完整 8bf 位置上，已把原 fine 环带保到 $t=0.3265170052\ldots$，该段的连续 Gram 证原样适用，其采样主曲率峰降为 $3.26245$ 以下。新整帽三次持出的共同度量误差依次为 $0.22953,0.23584,0.23757$；细层原图自身的全相位误差 $0.54859$。最高主曲率 $4.47118$ 转到已保护口外 $0.018$，同次程序给出的 $2.94469$ 为两倍采样最大原点径。8bf、c5b2 及后继 197571 的上帽水平分量只有奇角频、竖分量只有偶角频，下帽严格作水平面镜射，腰柱及两极也中心对称。故 $2\max_M|X|=D$，两倍采样径是对应反点的弦长，给 $D$ 的数值下读。8bf 的 $\kappa_{\rm sample} (2\max_{\rm sample}|X|)/10\simeq1.317$ 可诊断厚度失败；把浮点值升为严格排除仍需包住弦长与曲率的求值误差。该径不能用作材幅比所需的上分母。共同度量峰在另一处，即口外约 $0.150$。新形保住了整个已证组件，却仍须同时改新接肩的厚度与深处的度量；这一次没有减少三个完成缺口的条数。上述旧 188 的 Green 振幅并非新 8bf 的数值。[新图三档与两个物理位置](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md) 后续首次真实 Hermite 择向在每个非零步长都触发物理拒绝，8bf 原形没有更新；后继不再固守末六圈，改在第 68 圈接整帽并真正接受四步。冻结同一 2342 字节状态后，三层共同误差为 $.181796,.182019,.183738$，全相位为 $.423524,.428666,.430392$；细层有限法弦及曲率仍提示过薄。其后实际非零法向步将同一新完整图的细层共同误差降至 $.181734$、全相位降至 $.423732$，仍有约 $.163554$ 的固定纬线 Schur 必要误差读数，且深帽水平支持为负。只改变经度登记无效，下一步允许整纬线改变。[真实法向步骤](notes/R938-the-actual-registered-normal-step-and-the-remaining-latitude-obstruction-on-the-complete-wide-sphere.md) 到此没有同一实体的连续全域的六项位置二阶迹匹配和整面法管证。[68 圈四步及冻结状态](notes/R938-the-four-actual-early-cut-acceleration-steps-on-the-single-wide-waist-cap.md)[拒绝的真实步骤与有限前缀符号](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)
-
-**原宽腰的精确浸入已经到达指定末圈。** 在固定原 $p$、原弧长和腰框上，891 个有向时间盒全部通过，真周期解覆盖 $0\le t\le t_*=5882007452315891/18014398509481984=0.3265170052\ldots$。末端 $U,V,d$ 分别不超过 $.001744,.050171,5.484\times10^{-6}$。这消除了原目标肩的 Cauchy 延拓缺口。真等距浸入的全带嵌入目前证明到 $.18$；其余区间的嵌入与全法管仍须核验。[整段精确解与完整有向比较](https://github.com/Rogerhu12/math-research-public/commit/0e3f9f4ed5ab7e5d52f2ef7fdc26e047b05ad64d)
-
-另一张固定的 6fd6 物理位置在全原带有连续 Gram 证，在第 68 圈 $t=.3013154110\ldots$ 以内的完整双肩和真腰柱上已有 $|d|\le .3005$ 的有向正常条带。该结论使用内域 $B,D>0$、两个外边圈 $A,C>0$ 及其角向绕数；末圈 512 个角格的 $A$ 下界为 $.01014350386601666$。它没有给出远帽或原 Cauchy 解的正常管。原有限带的受保护部分另有原点半径上界 $1.427238$；整闭帽的远区仍参与直径和跨片法球。此前六个全原点变方向均未接受，细层一张完整位置的相位误差为 $.13480886$、共同比较为 $.08971031$，全自由区域的原点包球公式浮读 $1.543794$。固定形局部改进未核销整族度量或整面厚度。[定量法管](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md) · [两门及闭球条件](results/R938-two-interior-normal-tests-suffice-with-rim-data-and-one-support-inequality-closes-the-sphere.md)
-
-**从有限实体控制到整内叶。** 在三镜规范球上，物理面积对全部非轴旋球多项式的矩为零，等价于整张真初始度量的 $\lambda$ 径向。若另留一块允许改形的平广义柱缓冲区，则任意有限组这种**整面**面积矩与真腰谐矩可同时局部独立调节。若能对任意阶取得同一受约束形类中的可行序列，统一严格几何余量和强 $C^2$ 紧性使所有矩在一个真实极限上同时归零。现无这样的任意阶可行序列；远离缓冲的高阶局部化测试还可使单片逆指数变坏。此结果缩小了整度量目标与可控方向之间的差距，不能用有限腰矩或有限面积矩核销缺口2。所需缓冲必须另有实际几何自由，不能在已锁真前缀上施加这些变化。[整面积矩、联合控制与全域余尾](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md) · [真腰谐矩的物理导数](results/finite-true-waist-harmonic-moments-are-controlled-by-physical-normal-shapes-on-an-available-flat-buffer.md) 缓冲宽也可以在强极限前趋于零：若极限保真腰和相应柱面二阶迹，可在极限后插入正宽真柱，整面 reach 不减，直径的增加至多为插入宽度。[极限后的真柱插入](results/a-flat-waist-of-vanishing-width-can-be-reinserted-after-the-limit-without-decreasing-reach.md)
-
-
-**已移除的两个额外接口条件。** 真高圆扇可在原自然负肩一直存到实际零曲率口；一张新指定的非解析光滑闭曲线同时保留两个扇的绝对位置及全二阶迹，并有全周期的局部精确负侧/平侧续接。它没有补齐其余角块到原腰的匹配，也没有帽或厚度。[新全圈局部解](results/R938-two-genuine-high-circular-sectors-and-one-smooth-periodic-annulus-through-the-actual-wide-waist-cutoff.md)。另对一张**光滑完整镜像球**，只要从真腰法测地线读到的高斯曲率在每一站角恒，则首次Jacobi零自动给出两个正则极点、单层无割全局坐标和真腰圆作用；不用另假设完整扇面或一一性。实际完整输入尚未满足这个曲率条件，不能用局部数据替代。[全局Jacobi充分定理](results/angularly-constant-curvature-along-the-waist-normal-geodesics-forces-a-global-circle-on-a-mirror-sphere.md)。
-
-若真环的正端选择单位圆球材料盘，$p=\sin R,\ p'=-\cos R,\ 0<R<\pi/2$，则可以免去极盘内部的自由拟合。已有凸 Monge–Ampère 定理对每个光滑 Dirichlet 数据给出整盘解。在同一真实环的有向二形边值 $L>0,M$ 上，满足三项周期相容后只剩一个完整边圈函数 $\mathcal D(L,M)(u)=0$。它成立时全圈位置、标架及二阶迹一致。两项另外的真实边圈检验可给盘内所有两侧切球；环内及跨环、跨帽的球仍须核对。负出口必须先由同一材料的实际环接到这种正端。[全凸盘与精确边值方程](results/R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md) · [整盘两侧切球](results/R938-both-physical-tangent-balls-on-the-entire-positive-cap-from-its-true-rim.md)
-
-**不同的 J12 真肩提供了一条可直接计算的整帽边界。** 固定 $p=1+t^4/64$，该对象在 $0\le t\le.327$ 已有真的全角等距嵌入、主曲率绝对值 $<2.79$ 和半径 $.30$ 的正常条带；该结论也适用于满足论文密度范围的有圆弧平台腰。J12 在原目标 $t_*$ 的延伸四次领已证明继续到 $t_*+.028$，并保半径 $.30$ 真正常条带。原出口有两档相同 256 个弧长标号的六个物理位置及导数分量 $(X,X_t,X_u,X_{tt},X_{tu},X_{uu})$，它们提供新整桥及正盘的有限数值入口；真实接口的全部角频误差须另外付清。闭球的高斯–魏因加滕发展仍必须在同一环的全部角度与正盘极点闭合，并通过整体厚度。J12 任意非圆正盘也没有自动提供可刚性运输的极盘。全角解时间前沿的消除没有改变三个主缺口的条数。[四次型真肩](https://github.com/Rogerhu12/math-research-public/commit/35d2e60c3772ad5eab30caaf0a03a77b3fe79688) · [相同弧长地址的两档读数](https://github.com/Rogerhu12/math-research-public/actions/runs/47085835382)
-
-整帽现在有两种全域表述。原表述把共同经向 $p$、全部二形及正盘的真实 Dirichlet 函数同时作为未知量，盘内服从凸 Monge–Ampère。另一表述以整桥的经向二形为输入，从同一真肩沿子午积分 Volterra 系统，令两条 Codazzi 和 Gauss 的全角平均在每个半径成立，剩下全角零均值 Gauss 函数。末口若 $P=p(d)>0$ 且 $|V|=|p'(d)|<1$，选择球半径 $R=P/\sqrt{1-V^2}$、极距角 $\alpha=\arccos(-V)$ 就能付掉首度量一阶接缝。小剪切的正盘 Robin 解可跨赤道，允许还在扩张的出口；仍须满足整圈切向二形与一个真正的经向二阶条件。只有准确的方程和同一物理左圈能给平连接、单值位置与正则极点。两种表述都不自动证明全闭嵌入、reach 或异像。[自由经向定理](results/a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md) · [跨赤道完整盘](results/positive-round-material-caps-with-small-shear-extend-across-the-equator-and-fit-expanding-outlets.md)
-
-在旧有限入口上，完整覆盖 560 径跨的状态虽有两端三迹误差 $<2.38\times10^{-13}$，独立桥 Gauss 峰仍为 $1.39091$、径权 RMS $.458824$。第五次真正改变七个开放经向窗和四个完整正盘边值后，四步都接受；Gauss 峰/RMS 降为 $1.34828/.426642$，$j=1,2,3,4$ 占径权平方误差约 87%。新正盘 MA 峰 $2.20\times10^{-5}$，而桥的有号均值缺陷功反升到 $.219522$，两路空间发展位置差 $.65042$、极点散布 $.37729$，整尾未闭。旧 129 模入口已有同标 $\ell$ 真误差严格下界 $.0064779$，不能固定该接口做趋零结论。现在四次延长领的 96 个真时间格均已认证，在 $t_*+.028$ 取得新的 1025 项原材料单边角系数；$\ell,m,n$ 三个多项式对真形的全周误差分别小于 $9.540079\times10^{-7}$、$4.261498\times10^{-8}$、$6.752212\times10^{-9}$，同口 256 个原标的空间六 jet 亦有真区间。同一1025项还已有整圈原u一阶界 $(.001069277,5.459729\times10^{-5},1.049411\times10^{-5})$ 和二阶界 $(1.10480646,.065278201,.015290507)$。这些是真端输入预算，其点值或导数误差不等于整桥解或全局闭合误差。[局部真口](results/R938-the-local-original-material-certificate-for-the-released-J12-rim.md) · [两阶真导](results/R938-two-certified-original-material-derivatives-of-the-same-J12-bridge-inlet.md)三项核销标准仍需在同一闭族取得。[$129$ 模真差](https://github.com/Rogerhu12/math-research-public/actions/runs/47105559764) · [整桥第五次真实分频/改形](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md) · [新 1025 项同标真口](https://github.com/Rogerhu12/math-research-public/actions/runs/47108500588)
-
-**同一宽球新取第二角峰后，实体仍停在原位。** 在固定 `73947af3` 的 21 个径站加读 768 个角，读得 $\max |\kappa|=3.55760247$，共同单钟及全相读数仍为 $.04430259,.09200796$。七个工作 LP 都有解；选两个方向、各五个真实非线性步长，零步接受。没有把新读到的峰或工作空间的下降当作新同度量解。[全部工作方向与实步](notes/R938-the-second-angular-peak-and-seven-working-directions-on-the-same-wide-sphere.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-028.md)
 
 ## 两种不要求从旋转参考连续变到新初态的整体机制
 
-**静态极限。** 固定同一标记环面、含宏幅见证的真带、材料圆作用 $P_h$（$h\in\mathbb R/\mathbb Z$），使其在带上给出所需相移。设存在嵌入 $X_n$，在统一材料图和刚体规范下有 $C^2$ 收敛子列（例如统一 $C^{2,\alpha}$ 界），最小切向奇异值统一正。要求真带和至少一个全程随刚体搬运的标记开盘保留，宏幅及 $\operatorname{reach}(X_n)-0.1D_n$ 有统一正余量，其中 $D_n=\operatorname{diam}X_n(M)$。若各 $g_n=X_n^*e$ 精确保持 $P_{1/n}$，则对任意 $h$ 取 $k_n/n\to h$，由 $P_{k_n/n}^*g_n=g_n$ 得 $P_h^*g=g$，$g=X^*e$。近似版也成立：若 $(1-\varepsilon_n)g_n\le P_{1/n}^*g_n\le(1+\varepsilon_n)g_n$ 且 $n\varepsilon_n\to0$，迭代至多 $n$ 次的两边因子均趋于一。对于单个载体，精确保持一个固定无理相位已因稠密性给出全部相位等距。小的一步误差自身不能保证这一结论。
-
-上述极限不另欠嵌入性引理。设 $X_n\to X$ 于 $C^2$，$dX$ 满秩，所有像的 reach $\ge\rho>0$。每个 $X_n$ 满足 $|\nu_n(p)\cdot(X_n(q)-X_n(p))|\le |X_n(q)-X_n(p)|^2/(2\rho)$。若不同 $p,q$ 在极限映到一点，将该式先沿 $n$ 取极限，再令 $q$ 沿任一切向微动，得到两处切平面相同。在 $p,q$ 的互不相交小邻域内，由逆函数定理，两张 $X_n$ 曲面片在这个共同平面上的投影都覆盖重合点的投影。取投影相同的两点，它们是相距 $d_n>0$ 的不同像点，$d_n\to0$，连线平行于公共法向 $\nu$。同一不等式给 $d_n\ge2\rho|\nu_n\cdot\nu|\to2\rho$，矛盾。故极限是嵌入，原不等式逐对传到极限，再用 Federer 判据得 reach $\ge\rho$。比值有统一余量时可在 $D_n\to D$ 后应用。在取极限之后才实施一盘小修改，可免标记消失于极限。[Federer, *Curvature Measures*, Thm. 4.18](https://doi.org/10.1090/S0002-9947-1959-0110078-1) · [五标定理](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)
-
-同一紧性思想也可用于全补域泛函，须同时给出调和坐标不退化、真实边界通量和标号匹配，以及完整残差趋零。**现有结果没有构造满足上述统一约束的竞争列，也没有证明残差下确界为零。** 不同 $n$ 有不同 $g_n$ 只能用于证明一个极限解存在；题面的数值加密要在选定该解的固定度量后另做。直接在固定 $g$ 的真实嵌入路径空间求解同样可行。[全补域零判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
-
-**一次材料返回。** 设固定 $g$ 的真实闭面路径 $B_s$，$0\le s\le1$，满足 $B_1=A\circ B_0\circ\phi$，其中 $A\in{\rm E}(3)$，$\phi$ 是 $g$ 的等距自同构，可属于有限群。把第 $j$ 段定义为 $A^j\circ B_s\circ\phi^j$，各段逐材料完全吻合，关于时间在 $C^2$ 拓扑中连续。每一段的 reach、未标记形变以及固定 $g$ 的相对 Gram 上界都与首段相同。若首段已出现非全等像，且某个 $\phi^k$ 在 $B_0$ 上的材料配准下界达到 $0.3D$，即得到宏幅。这里仍缺一次确切返回及其末端恒等式；普通闭回路取 $\phi={\rm id}$ 时不累积。
-
-有一个在搜索前可检验的全局约束。沿一条精确等距且 $C^2$ 连续的嵌入路径，在任何 $K_g>0$ 的固定材料点，外法向二形始终定号，符号无法改变。返回中的环境等距把有界侧和外法向一起搬运，故 $\phi$ 必须保持这些点的二形符号。邻题 R1058 给了直接反例：一对同一 $g$ 的闭环面有宏观握持位移且整像非全等，但指定正曲率材料点的二形翻号，因而不能由这种路径相连。只把离散等距端点换成相反的凹凸凹痕，无法构造所需返回。[R1058 的两个确切端点与定号检验](../visible-flex-larger-amplitude/results/R1058-two-exact-noncongruent-macroscopic-ends-and-the-sharp-round-radial-interpolation-bound.md)
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-029.md)
 
 ## 外部成果可转移到哪一步
 
-- Hu 的闭光滑球面预印本提供真实连续同度量路径；本题 R520 将全时 reach/$D$ 做到任意接近 $1/2$，尚缺同一条路径上的 $0.3D$ 材料下界。邻题 R1293 的十波封闭族也已含同度量、正常管和整像改变，但报告位移小于 $2.2\times10^{-6}$。两者说明全闭同度量与厚度能共存，不能据此把另一条带的材料读数移来。[Hu 原稿](https://hexagonmath.org/2611.00534v1) · [本题 R520](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md) · [邻题 R1293](../visible-flex-larger-amplitude/HANDOFF.md) Sabitov 的圆柱和锥面给出局部非刚体材料滑动，1995 年的紧面结论给球或环面的拓扑必要条件；未给本题的厚闭宏幅例。Engman 正式发表的谱障碍针对嵌入也须 $S^1$ 等变的情形，不能排除宏幅路线所需的非轴嵌入。[Sabitov 的紧面条件](https://www.mathnet.ru/eng/fpm57) · [圆柱与锥的滑动](https://doi.org/10.4213/mzm13037) · [Engman 的正式论文](https://www.cambridge.org/core/journals/canadian-mathematical-bulletin/article/spectrum-and-isometric-embeddings-of-surfaces-of-revolution/E3025F2D58B7B1D95A3C6E003D128B0E)
-- **具备完整固定度量精化和全时厚度的直接参照现为 R298。** 邻题的同一 bf5e 闭标记球面族达到原 $10^{-11}$ 求解容差，全域全时严格误差 $\le6.00171258471\times10^{-12}$，$\operatorname{reach}/D\ge.100890190837789275$，$\delta_{\rm mat}/D\ge.100603553966637590$，$0<\delta_{\rm E}\le8.121086425781251\times10^{-76}$。已交付五个时刻、每个不超过 2,398,463 B 的网格和完整同一固定度量账本。R299 在原图给出精确 reach $625/2079$。R300 一次固定改变标记宽度和目标度量，将全部旧场统一安装同一组新标记，reach 比提高到 $[.102215514046308176,.102215520470559208]$。本题现已对两种**原 bf5e 完整族自身**证明所有相位、所有材料的严格上界。11 个已付原材料圈的连续角与圈间有向控制给原肩 $<.510303$，结合整帽与六段桥的统一上界 $.790$、原初始直径下界 $2.97972755$，得到 $\delta_{\rm mat}/D\le15800000/59594551<.265125$。母题随后把正盘上的法向高度下界 $|N_z|>.692$ 和投影图从极至边的短路径结合，得到全帽每条固定度量子午线长 $<.430$。与同一 11 圈结果合并，两种固定 bf5e 族的整材料全相位上界收紧为 $10206060/59594551<.171259$。其新深域加密闭族已交付五网并在同一固定目标上达到母题的数值容差，但它本身仍有 $.10060355<\delta_{\rm mat}/D<.171259$。在另一条精确构造中，上下反射倾盘的同一厚闭族能对任一预定 $c<.8$ 给出 $\delta_{\rm mat}/D>c|\sin\Theta|$，其中真倾角 $\Theta$ 未有正的可用数值下界。要用这条下界保证 30%，须在同一厚实体上取得 $|\Theta|\ge\arcsin(.30/c)$；相比之下，仅用 $c<.8$ 的极限也要求 $|\Theta|>.384$ 弧度。另一度量的有限倾角不能替代。[原两族的全域收紧](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md) · [新深域五网及材料范围](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) · [精确倾盘的定量前件](../visible-flexible-closed-surface/results/R9037-reflected-tilted-disks-in-a-thick-exact-common-metric-sphere.md) 因此原样转用和延长相位均已从 30% 路线撤下；邻题给出的全时闭合、厚度及固定度量精化方法仍可移植到**不同物理族**，须重做该族的边值与幅度。另一个 q151/M20 的 $.10124461$ 上界独立。[bf5e 严格全相位上界](notes/bf5e-all-material-labels-and-all-phases-are-strictly-below-thirty-percent.md) · [邻题协调回执](https://github.com/Rogerhu12/math-research-public/issues/19#issuecomment-7378168450) [R298 完整族、实际五网与精化](../visible-flex-held-10pct/results/R298-the-complete-bf5e-marked-closed-family.md) · [R299 原图准确 reach](../visible-flex-held-10pct/results/R299-exact-reach-and-normalized-displacement-range.md) · [R300 换标度量](../visible-flex-held-10pct/results/R300-the-fixed-height-lower-curvature-marker-variant.md) · [另一对象全相位上界](../visible-flex-held-10pct/results/R154-q151-whole-material-and-image-distance.md) · [跨会话协调](https://github.com/Rogerhu12/math-research-public/issues/19#issuecomment-7376213990)
-- Han–Lin 的光滑环面旋转刚性有明确条件，包括其周期度量形式、总正高斯曲率 $4\pi$ 和恰两条干净的零曲率圈。对一般非凸环面，Ghomi–Qiu–Raffaelli–Zhang 给出了同一度量的不可数多个光滑紧致嵌入，论文同时明确其构造是否有连续非全等路径仍未知。Bobenko–Hoffmann–Sageman-Furnas 给出一对紧致 Bonnet **浸入**环面。现有三个结果均未给出这里所需的厚宏幅路径，也不能排除全部候选。Ghomi 等的负曲率带延拓到旋转端是可比较的几何工具，移植时须核实真实领上度量和转动量。[Han–Lin 定理 1.2、2.3](https://doi.org/10.4310/MAA.2008.v15.n2.a6) · [Ghomi 等定理 1.1、§§2–4](https://arxiv.org/html/2611.17269v1) · [紧致 Bonnet 对的原论文](https://doi.org/10.1007/s10240-025-00159-z)
-
-跨会话更新请给出已达到的编号、同一对象的材料域和 $D$、固定 $g$ 与时间区间，以及可核查的证明或运行身份。局部改进、分支排除与完整标准分别记账。[本题协调 issue](https://github.com/Rogerhu12/math-research-public/issues/18)
-
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-030.md)
 
 ## 当前 J12 有限接口的已证实际误差
 
-同一原材料标号的有向比较 47105559764 给旧129系数入口的严格正差：某点 $|\Delta\ell|>0.00647792$，另有点 $|\Delta m|>0.0003208479$；不能靠继续拟合固定该接口的桥使三形任意精确匹配。真实肩的全部444盒仍有效。新增的 $.028$ 真领和1025项全原材料接口现已完成，仍使用同一0cdc6f21多项式，见上文三形和两阶导数预算。公共 $p$/正盘 Dirichlet 的现候选探索能检验大尺度 Gauss 缺陷的改进，但最终同一固定度量的精化必须换用相容的真端。[同标实际下界及传播](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)
-
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-031.md)
 
 ## 完整历史记录
 
-[09:00 UTC 版全部缺口、历次完整路线实读及原始链接](gaps-archive-2026-12-04-before-registered-gauss-recovery.md)保留了此前的逐项数值与范围。
+[本节全文](gaps-archive-2026-12-04-through-the-two-moving-flat-marks-chapter-032.md)
+
