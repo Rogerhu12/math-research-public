@@ -149,3 +149,13 @@ H4sync105首quality epoch以487实读63454 B/440ae7d0…同时作为received/roo
 489已实际run48111764454/source565ae606…；三个原pure与657续算均已生成，job依次free50=147638575949、275=147638575817、H4soft270=147638575861、657=147638575763，16:55 plan成功/worker启动。尚不预填新读回或收敛结果。16:55 H6 F51仍原Step7，起点14:24:11未变；16:59:22终端重试仍不可用，继续原Actions并保留签名工作。
 
 本批目录容量另回收325185 B：原H080 fixed/sync L2周期文本331846 B/4ecd56c7…移至固定489的Git位置索引，原c23ee3…小run3459 B/018f7c6c…明确solver_step=failure，保留其部分周期身份，不能称完成整圈。第一Step6仅增同体固定Git恢复调用，三签/index核对和规则早返保持。原结果与原消费者不变；本批来源记录具体原件、恢复代码和真实执行来源。
+
+## 491：三个实际场接回并从原试点继续
+
+489三原pure均Step7/12成功。free50固定8c0ccae…实件26187 B/5701febe…，24→30受理步，根另逐项核24步旧历史完整前缀相等；r4.11246248688795e-5仍未驻。当前i30整步已308/2218，原2060/2168旧未完工作属于历史退役搜索，不能误作当前游标。继续原4158入口，仅continued_archive与epoch_continuation换为真实472归档及其实际producer参数/作业，原diagonal策略与所有门保持。
+
+H4soft270实际37127 B/554db96d…与restore14945 B/0a400d36…：当前4步/r.01721657527494047未变。旧i4整步209→2218已完成但未进入接受场，试点r75.02764539不是物理跳变；原下一alpha.0016722188698836613已900/2218，余1318。派既存475真实外层，仅inner的continued_archive/receipt/restore三项接当前实件，旧方向/累加器保持。
+
+275实际16494 B/a0f53242…已有新current0c2be765…/b3e770fb…，r.8504652139241174未驻，五候选组3840/4436余596；小restore591 B/9e4b1683…。terminal/reported_measurement/endpoint_matches仍null，不冒称最终响应；原读器已独立核current与共享工作。续用原2d160入口、b5e86计划，仅改job实际resume及名称。上述独立源/面验收尚未新闭门。[实际来源和继续参数](results/source_receipts/three_actual_held_fields_and_their_retained_material_trials_491_4f20805d.json)。
+
+657原续算已run48111764454/job147638575763、Step7真实起点17:06:35；490 H4quality已run48113301417/job147643981677，17:03在Step6。其余480/476/484原计算保持；不以排程参考时间当完成。原七门加265/275范围不变。

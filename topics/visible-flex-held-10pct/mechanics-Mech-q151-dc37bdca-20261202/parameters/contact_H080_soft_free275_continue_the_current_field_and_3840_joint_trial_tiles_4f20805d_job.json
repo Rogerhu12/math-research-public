@@ -1,0 +1,26 @@
+{
+  "name": "H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
+  "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "--plan-sha256",
+    "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--resume",
+    "{task}/results/runs/48111764454/extension-1-read-H080-soft-free275-after-the-472-retained-current-field/output/restore_H080_soft_free_275_current_field_and_trials.json",
+    "--resume-sha256",
+    "9e4b168350a342553fcad65dae0e3ae5b5c2a03581e42c02789bf7fbf2c29fe5"
+  ]
+}

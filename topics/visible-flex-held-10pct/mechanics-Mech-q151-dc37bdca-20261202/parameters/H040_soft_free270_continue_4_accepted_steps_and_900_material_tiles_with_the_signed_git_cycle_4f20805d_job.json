@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-4-steps-and-900-tiles-from-the-verified-cycle",
+  "script": "contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_with_the_signed_git_cycle_4f20805d.json",
+    "--plan-sha256",
+    "9d47d68409d1a423c1c7d7aaa15176f1936a6f485ec87864d95617f07a873344",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "q151-H040-fine-gram-signed-cycle-continuation-v2",
+  "entry": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "inner_worker": [
+    "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+    "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75"
+  ],
+  "inner_request": [
+    "parameters/H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_inner_4f20805d.json",
+    "ba61c4390c3be070d317c58ee81c69f3f6f84e0ae6c108289d90506db809e15f"
+  ],
+  "transport_loader": [
+    "scripts/contact_measured_fine_pad_terminal_4f20805d.py",
+    "1b57f2e45254b43d3499113428bc9e316c9911b136b4416397010b0ce9b1b754"
+  ],
+  "source_reader": [
+    "scripts/contact_source_path_inputs_4f20805d.py",
+    "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  ],
+  "native_source_plan": [
+    "parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+    "7d052fa6d0c01b2466f84cc20733588a4e6e5901624635a74afc7475195068d1"
+  ],
+  "native_source": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+    "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+    "artifact_id": 15700952625,
+    "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+    "zip_bytes": 1373598
+  },
+  "cycle_git": {
+    "ref": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b",
+    "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+    "bytes": 581730,
+    "git_blob": "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c"
+  },
+  "numeric_options": {
+    "tile_rings": 4,
+    "minutes": 270,
+    "kernel_cache_mib": 0
+  },
+  "previous_reader": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+    "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "q151-read-h040-field-after-either-signed-cycle-producer-v1",
+  "entry": [
+    "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+    "de1b6480682a12200bdda69cef2ef53f986174208b7ca0bbb378862c16212723"
+  ],
+  "legacy_reader": [
+    "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+    "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832"
+  ],
+  "producer": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "readers": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+    ]
+  ],
+  "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+  "physical_request": [
+    "parameters/H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_with_the_signed_git_cycle_4f20805d.json",
+    "9d47d68409d1a423c1c7d7aaa15176f1936a6f485ec87864d95617f07a873344"
+  ],
+  "physical_job": [
+    "parameters/H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_with_the_signed_git_cycle_4f20805d_job.json",
+    "59616debc94372715c4431ea0bf324a8414d9457e11c7e46dbfda4fb8706447b"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "original_cycle_reader": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+    "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+  ],
+  "continuation_worker": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ]
+}

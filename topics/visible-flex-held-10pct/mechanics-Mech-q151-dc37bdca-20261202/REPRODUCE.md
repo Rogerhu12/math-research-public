@@ -215,3 +215,11 @@ H8657的后继pure模板1197 B/1019acec…保previous_restore为本次487实际�
 后继read_H040_return105_quality_after_30_steps_and_28_tiles_4f20805d_template.json绑定真实physical parameter/job和487前驱，执行完成前future四字段保持null。原22164 B/6dbfd214…pure分别校验新outer来源与原inner历史、source/face和严格binary64证据；不能把旧标记冒作新作业。原native的固定Git交付保持真实source/consumer/anchor身份，未声称重获旧ZIP。
 
 容量恢复使用`restore_original_H080_fixed_sync_native_cycle_location_4f20805d.py`与922 B/d8f73493…小表：原cycle固定565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa，331846 B/SHA4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f/blobbeedd0cbf5ed2227ae6f9ca48d9e6ef9c7737b11；旧小run在c23ee3…登记同文且solver_step=failure。新939 B位置文件非新的周期结果。helper相对488仅常量和事件名变化，hook仅加两行；按原length/SHA/blob恢复worktree且index不变，然后原TAR与消费者继续。本轮静态三签/同体核对完成，没有本地Python执行的新声明。
+
+## 491：三份实际工作续算
+
+master含H4soft270/free50/275三个物理续算。H4四参数三签见本批receipt，inner只从0e442034…改变continued_archive/receipt/restore，既存7361ad77…outer负责真实来源兼容和精确原cycle，原184a核心与数值选项不变；从i4原alpha.0016722188698836613、900/2218继续。
+
+free50新参数4346 B/75fec5a3…保原frame、初始/17步来源和原optimizer_epoch，只有continued_archive指472真实16187454497/9532460/9e11b10a…、epoch_continuation指其原363fb34e…参数/79527710…job。原worker逐件核退休历史、24步前缀及30步当前场，先完成i30 alpha1的308/2218试点。新job581 B/9c9f3ec4…保持原CLI数值选项；future pure1098 B/1f647408…不预填未来执行/归档。
+
+275新job909 B/dfe82670…沿原b5e86d79…physical计划，只将--resume/--resume-sha256换为489实际591 B/9e4b1683…对象，原两行一tile、14GB cache和270分钟保持。原5组候选坐标、所属真实current及3840块累加器不更改；future pure1710 B/1363206e…留execution/solver_step/manifest/archive为空。H4 futurepure2049 B/a7c5e8d8…同样待真实来源后才填。三输入actual数组仍在原Actions档，Git只提交小结果与生成/恢复脚本和签名。

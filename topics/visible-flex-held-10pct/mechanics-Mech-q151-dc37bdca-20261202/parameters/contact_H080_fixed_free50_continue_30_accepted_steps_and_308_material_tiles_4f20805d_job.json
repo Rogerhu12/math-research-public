@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-from-30-scaled-gradient-steps-and-308-trial-tiles",
+  "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_continue_30_accepted_steps_and_308_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "75fec5a3c1a1688fdca8e3bae026af1578cec1bf144b806955b7c28ca8f3ea28",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

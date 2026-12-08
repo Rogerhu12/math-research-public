@@ -1,0 +1,89 @@
+{
+  "case": "H080_free50",
+  "original_worker": [
+    "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+    "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+  ],
+  "original_request": [
+    "parameters/contact_H080_fixed_free50_after_9_accepted_material_steps_and_360_uniform_tiles_4f20805d.json",
+    "c4aa566cf0847fbdf16a5b1071e4e0c643a85d7688a2cd983536e2b4da300d00"
+  ],
+  "original_job": [
+    "parameters/contact_H080_fixed_free50_after_9_accepted_material_steps_and_360_uniform_tiles_4f20805d_job.json",
+    "ac2e4f0cf3c23069877daa21bc92b63a655a29fb307fb4469b41fe7df5f58323"
+  ],
+  "expected_execution": [
+    47872223732,
+    146814598398,
+    "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+  ],
+  "earlier": [
+    "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H080_free50_material_state_and_search.json",
+    "f216355e3be40bf06676f8b30c3017fbdbeac08451de87c7e550bc3fc75f748a"
+  ],
+  "multiplier": [
+    "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+    "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+  ],
+  "archive": {
+    "run_id": 47872223732,
+    "job_id": 146814598398,
+    "source_commit": "fc5b9b185a183d7d149b618a6ce1859316ca4aed",
+    "archive_id": 16106372220,
+    "archive_name": "q151-extension-47872223732-1-H080-fixed-free50-from-9-accepted-steps-and-360-uniform-tiles",
+    "archive_bytes": 4510793,
+    "archive_sha256": "7cad0ec75dd82d71de6dac22fdfc7796b14574ba397fd2eec69c3fa80d268d95"
+  },
+  "measured": [
+    "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/output/current_H080_free50_material_state_and_search.json",
+    "25f8ed336092876291f999aed24d6c93e24008b8803463e9d5f048fb3874d4a3"
+  ],
+  "continued_archive": {
+    "run_id": 48054588628,
+    "job_id": 147436838399,
+    "source_commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+    "archive_id": 16187454497,
+    "archive_name": "q151-extension-48054588628-1-H080-fixed-free50-continue-24-accepted-steps-and-906-scaled-gradient-trial-tiles",
+    "archive_bytes": 9532460,
+    "archive_sha256": "9e11b10ad649afbe36504143ca54f9608b88785a5273929191c17df60417f4c0"
+  },
+  "epoch_continuation": {
+    "request": [
+      "parameters/contact_H080_fixed_free50_continue_24_accepted_steps_and_906_trial_tiles_in_the_scaled_gradient_epoch_4f20805d.json",
+      "363fb34e2168edcc2e378763a6fb9a0c59cae259fd86c263475038296e03dffa"
+    ],
+    "job": [
+      "parameters/contact_H080_fixed_free50_continue_24_accepted_steps_and_906_trial_tiles_in_the_scaled_gradient_epoch_4f20805d_job.json",
+      "7952771089464b0090ca8cd5dbf9837bd5664af255b4eed6639f22670fc20881"
+    ]
+  },
+  "optimizer_epoch": {
+    "schema": "q151-h080-free50-original-scaled-gradient-epoch-v1",
+    "core": [
+      "scripts/contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
+      "07b6eb000596955cbe75b01ab166043334eeaad6378658a3aa90cf79e369fdb0"
+    ],
+    "core_request": [
+      "parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
+      "08900b6e63cc7f8a3ed5ba2dc6d421dce65ae41d6fe83e1b340df04e4430f2c1"
+    ],
+    "core_job": [
+      "parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d_job.json",
+      "ba85e4efb8bf260c945a6f82091ad375297ab89eab618dd6fe500a47ff43e670"
+    ],
+    "parent_measurement": [
+      "results/runs/47987588547/extension-1-read-H080-fixed-free50-completed-441-total-gradient-field/output/current_H080_free50_total_gradient_field_and_search.json",
+      "b5cd42c9f59801f369b0f846ba9a35d828606a1f862846007a580c62426cc6b7"
+    ],
+    "parent_archive": {
+      "run_id": 47945496889,
+      "job_id": 147069936602,
+      "source_commit": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+      "archive_id": 16132964608,
+      "archive_name": "q151-extension-47945496889-1-H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants",
+      "archive_bytes": 5978516,
+      "archive_sha256": "fd421fd23c4fb03bd788061487dd0f6765b0a75f243e0663ed1d5814f2940eed"
+    },
+    "selection": "original diagonal descent from the total projected gradient"
+  }
+}
