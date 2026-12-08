@@ -41,3 +41,9 @@
 完整水平三同源分支的原 CM 主部差为零，而所得全局权十四形式在充分大惰素处非零。指定原系数的非零仍未由全局非零推出。[完整证明](results/R1320-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md)。
 
 实际同步：2026-12-08 01:44:06 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **14b54a4ed2d600222900c8413ddf056391e54d1f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1321：普通 Heegner 商的零权函数与 CM 特征
+
+同一原商导数是完整 Igusa 零权亚纯函数在原 CM 点的值，真实 Hom 特征与张量分量均确定。全尖点芽含无穷维固定对数，单个原 CM 值的算术比较仍开。[完整证明](results/R1321-the-ordinary-heegner-quotient-as-a-weight-zero-function-and-its-cm-character.md)。
+
+实际同步：2026-12-08 01:44:09 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5b0cf448bedcc56a9c0b02e08e4ded75c19332ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
