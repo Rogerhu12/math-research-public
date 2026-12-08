@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+  "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_resume_21_accepted_material_steps_and_2009_uniform_tiles_4f20805d.json",
+    "--plan-sha256",
+    "892e452858441e93e4c80ec7663c883fc9bad46d73a9fc8bb5f35c13fc4d9ae7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

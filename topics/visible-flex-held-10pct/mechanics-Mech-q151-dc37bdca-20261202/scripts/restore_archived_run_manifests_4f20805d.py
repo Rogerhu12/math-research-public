@@ -114,7 +114,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
 
 
 def restore_catalog_locations(task):
-    """Restore twenty-eight immutable bookkeeping catalogs before their original validators run."""
+    """Restore thirty-six immutable bookkeeping catalogs before their original validators run."""
     source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
     entries = (
         ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
@@ -173,6 +173,22 @@ def restore_catalog_locations(task):
          557, "5a3fbcd0d5da0bddf8e0816f7e27d1f54370ad008d614f353c72ede3bb87db1a", "26148ae84ff2dee52211703571e174cd35578ffc"),
         ("results/source_receipts/archived_identical_registered_source_copies_270_03_4f20805d.json", 39490, "56c9db9886767d2125938e34f40b40ff461f26b377fac3db4dad643d237fdd59", "c3dd91e001540d80f60e02a561b5d85961c3a42b",
          574, "cf24ad2c335ccaaff9ee542dbba83a2894ddf685f4843407d39d6768f7028845", "4a8553795503ecb1e561617d838cfec278fa28c8"),
+        ("results/source_receipts/archived_free_phase_iteration_alias_groups_4f20805d.json", 38641, "88b8f59d5086853dfcef9df865112f0809a09695601b98d4be1b8681cc6065a8", "39c3632a6aff73bd2c46434fa98dfe0c471d74c1",
+         566, "6daf084a61cbda29b07e7a3c01f3d3e51779010f376043b165df72092fd90c20", "ebcc9d35b5ea5b88529d32224eaad300e9d81ad9"),
+        ("results/source_receipts/archived_retired_phase_search_groups_4f20805d.json", 36714, "d6c87abc318381818ef2842fb1b505619d58d12099dc049f402be1fecbd87dd0", "ddc994ef92748ad3d162411437f5584c6b16a732",
+         560, "651ea1ff4fd2e12b193399823b0060a93f23b79511fd0f8d1599e23f6f95ff66", "bb9771692b0e18c842805c316cc277aa0833e00c"),
+        ("results/source_receipts/archived_superseded_positive_contact_spectra_4f20805d.json", 35230, "e2815c0fbc801b06cf76a982962179dafc0c215d2dcbf924e8f52f946818e2c8", "a7e2d04ab8101308c68b0ca61f5e162045adf8fc",
+         568, "02251ee27bd6f7af59f7e07f0656e51f18dd25337350103b388aab70ad7c08b1", "1102564a5b40a41ee8f5ecb971858d876fae26f1"),
+        ("results/source_receipts/archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json", 34822, "765ab383fb51a2d180d557d00dc665d9e9edfabe1e927728b9f1aa20d5563101", "e0f2148bbb98d92b96abcc503ed14fa2830c2ca8",
+         595, "21ca0fe67e7090984a1b5600336abdd35dbfbfb25106c4d1ac404621f4554481", "6a239543463d76fef4f5b6ac5b8eed6cd056daf1"),
+        ("results/source_receipts/archived_superseded_partial_sweep_plots_4f20805d.json", 34398, "a54a13564a694bb55918d14879159bd1663cd12ee69c9e5f24463c585f0640c8", "dd7999a4238b611c023965e5dcb9735290269db2",
+         563, "f975a3febf38cf9a233548e4d500e97e80fa24fb80d152b0af7561e9d02d99b4", "3a5bcaa91e3e106017d911aa9264bc872a2eea1a"),
+        ("results/source_receipts/archived_early_publication_progress_and_applied_copy_registrations_4f20805d.json", 32075, "6c97715acff59d2046ca9b704d7cfd0b7e3537ea0a881c37e9d0d6d376c9d294", "afa178d1a9829dbe0f19d9ffbcd1d7a6ce588503",
+         590, "a9ceba6323037bb2505792cb20d5ab70f87bebcc9e0d2f2daefc10387b85e243", "678e5554e06362d5112c611a3772116b85350585"),
+        ("results/source_receipts/archived_copied_chronological_node_receipts_4f20805d.json", 31282, "0895cc40346d8b256bdc02cc8e7466936f6c5d7c57358843c6c078665b161c54", "773ba02e92926379bd9ec8dd18eca06a01456165",
+         567, "8275505fa63899b5919e7566299d72c2664dee57ac588f9a7cd6e1f8a2e41ee4", "09231044c118c9671da3d0f8945f8d2fe2e4fdba"),
+        ("results/source_receipts/archived_identical_registered_source_copies_284_02_4f20805d.json", 30279, "fb21021375a14dbfef2a01a3b61fdbd861659797216f57aa48618a17dedb3c39", "888df67b9c7fd7fa2926ee7e14a9c521d151c514",
+         574, "e72e4e88e25725fe13802498bb6501209aae07b7a2af3a6c1fdab398775e57f3", "35c6753bcea14deb899322dd86ecbab121b1fc91"),
     )
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()

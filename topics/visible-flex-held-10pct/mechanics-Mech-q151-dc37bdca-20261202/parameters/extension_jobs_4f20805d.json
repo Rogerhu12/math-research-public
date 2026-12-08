@@ -1,49 +1,43 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "451: reproduce the three existing H040 fixed/free75 convergence comparisons using signed small results; inventory three existing H060 donor archives for exact native states; read the completed439 H040 return105 archive. No new physical integration or equilibrium solve.",
+  "purpose": "452: continue the two remaining independent material rules and the original face of the signed H060 fixed/free80 accepted8192 field, and resume the original H040 return105 i21 candidate after2009 saved tiles. Preserve all accepted fields, source identities and physical thresholds.",
   "jobs": [
     {
-      "name": "read-H040-fixed-free75-final34-three-existing-convergence-comparisons",
-      "script": "compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.py",
+      "name": "H060-fixed-free80-finish-independent-sources-on-the-accepted-8192-field",
+      "script": "contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.json",
         "--plan-sha256",
-        "f551fd81cb010474736b750712413d3cf3eb02b0c4f760454b2ee06ffdf954f2",
-        "--expected",
-        "{task}/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
-        "--expected-sha256",
-        "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H060-native-145-state-members-in-three-signed-paired-work-archives",
-      "script": "read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.json",
-        "--plan-sha256",
-        "3a0704ec9d9eb170a098af6f5a78b72f8275d1b5a803d2b52ef959c56a173b48",
+        "f294eda648416d0a7646fcbab439ec4146d15844d64d13b1e209f6131b67ed56",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     },
     {
-      "name": "read-H040-fixed-sync-return105-439-field-and-current-material-trial",
-      "script": "read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py",
+      "name": "H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_resume_21_accepted_material_steps_and_2009_uniform_tiles_4f20805d.json",
         "--plan-sha256",
-        "4603d9289fb334820e7570c4466e1a05cc8dc6fb78d95e4012d3994c9042bb6a",
+        "892e452858441e93e4c80ec7663c883fc9bad46d73a9fc8bb5f35c13fc4d9ae7",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]

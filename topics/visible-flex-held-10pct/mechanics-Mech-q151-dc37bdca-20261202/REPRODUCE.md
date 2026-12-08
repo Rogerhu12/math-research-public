@@ -159,3 +159,14 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 [返105°读档](parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d_job.json)沿用已编译4783 B原纯读程序，参数只绑定真实439执行和ZIP16128219213。已受步、原未完试点到达位置、source_read_complete均以真实新输出为准。
 
 450预检实际只完成原i12与游标的完整性核对，frame_runs两个入口均blocked，profiles=[]。read_level保护不予放行；修复旧后处理依赖或临时模块隔离后仍须实测四个原矩阵hash。450实际28目录恢复为7822件、531来源、本次取回20，0数值重算。R138真实pull和README回执见RUN_LOG，R139已提前触发。
+
+
+### 452：当前4197场后处理与21步搜索
+
+[H6独立后处理参数](parameters/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.json)以448请求/作业及447真实回执为固定输入，另签原cycle、434 accepted.npz/accepted.json/response.json/4096游标/原origin五成员。入口先遵守原378的数值环境，再建原物理模型；明确old_native_145_states_npz_reread=false，不用129步父档。旧145 x/d对本M28 endpoint无用途；保留原固定工况、原角点、模型/源/允许空间等值检查，原完整恢复入口不修改。原G5游标group/root/accepted/check及源/kernel/材料块排程都原样保留，3040块不重算。两独立源或原96×512面网若在本入口后续归档中已完成且签名/owner匹配，直接继承。后续继续只追加continued={archive,request,job}，不能沿用378包装的producer身份。输出H060_fixed_free80_independent_material_sources_and_original_face.json；大数组只在CI归档，主8192积分和新平衡均须0。脚本本批静态核验后首次实际执行，不能由文件存在推断结果。
+
+[返105°接续](parameters/contact_H040_fixed_sync_return105_resume_21_accepted_material_steps_and_2009_uniform_tiles_4f20805d_job.json)仍使用43df6036…原14586 B源码，仅later_archive更新到439的ZIP16128219213。原21步、i21方向和已积2009块按原marker恢复。新2009基线纯读取器4783 B/2bf41eedcd978ad32f587f18b69274b9545e5862d7934ffcb8ad9339c41d35d2只改原三条基线断言；未绑定下一归档，未派发。
+
+451三项真实输出均已读，H4三门比较14754 B/64ad195d…与静态预期仅JSON数值文本格式不同；对象完全一致。H6三档清点9245 B/512b0b01…没有找到旧145数组；返105已受21步但未驻。来源、数值及失败边界见RUN_LOG/GAPS。
+
+新增八目录固定原件恢复将28扩到36，旧二十八tuple及所有校验器原样保留。91305 B恢复源码可逆删除新增八tuple并将说明改回28后，字节精确恢复88540 B/caaf87da…原件。36目录的执行证据以本批真实准备日志为准。R139实际pull已完成，R140下一实际截止03:50:47.972 UTC。
