@@ -511,3 +511,5 @@
 - 2026-12-08 12:45 UTC 全域B：48058778857真实完成两条等值裁截界上的两套整物场/物理压力。倾向下降的.030高度步不合径窗。原极帽有向1660346节点证焦距>10/9；已按原完整曲面新触带全足几何的七变元后继cf346d47。 [工件与真实数字](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)
 
 - 2026-12-08 12:52:34 UTC / root：局部128格真物理银行、动态32列几何/双足/双Gram及全新增支撑点验收源已推；原64场零改动，256反射轨道只增真实方向并明确重排各参数块，后续仅接480620实际末件。40模记录更正为对数参数，数值未改。
+
+- 2026-12-08 12:53:48 UTC / root：新增共享workflow actual-c2-two-physical-banks-complete-field.yml，a708f6fa/18a9a60c/eebd0d50/00c582ee只消费480620实末场；父验收A逐参数恢复，细物理支撑全部节点加入完整银行，任何新违约必须真实修复。
