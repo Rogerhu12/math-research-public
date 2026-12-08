@@ -122,6 +122,50 @@ def reprice(level,W):
     return new_price(out,level['n'],level['waist'],level['tail'])
 
 
+def reciprocal_four_feet(model,record,dmin):
+    """Four physical neighbours remove both the normal and the second derivatives from the final test."""
+    import itertools
+    from scipy.linalg import eigh
+    results=[];seen=[]
+    for tag,row in record['windows'].items():
+        if 'd_max_focal' not in row:continue
+        bound,hit=row['d_max_focal']
+        kind=hit['block']
+        if kind not in ('strip','side'):continue
+        center=np.array([model.base.waist.period*hit['raw_angular_argument']/(2*np.pi),hit['second_parameter']])
+        if any(kind==k and np.linalg.norm(p-center)<1e-8 for k,p in seen):continue
+        seen.append((kind,center.copy()))
+        def jets(uv):
+            if kind=='strip':Q=model.base.strip_patch(uv[:,0],uv[:,1])
+            else:Q=model.base.side_patch(uv[:,0],uv[:,1])
+            return model.move(Q)
+        W=jets(center[None,:])[0];E=W[1:3];n=-np.cross(*E);n/=np.linalg.norm(n);g=E@E.T
+        l,m,k=W[3:]@n;ev,evec=eigh([[l,m],[m,k]],g)
+        order=np.argsort(-abs(ev));four=[]
+        for h in (.004,.002,.001,.0005):
+            uv=[]
+            for j in order:
+                v=evec[:,j]
+                acceleration=v[0]**2*W[3]+2*v[0]*v[1]*W[4]+v[1]**2*W[5]
+                correction=np.linalg.solve(g,E@acceleration)
+                uv.extend([center+h*v-.5*h*h*correction,center-h*v-.5*h*h*correction])
+            uv=np.array(uv)
+            if uv[:,1].min()<=0 or uv[:,1].max()>= (.03 if kind=='strip' else 1.):continue
+            X=jets(uv)[:,0];chord=X-W[0];length=np.linalg.norm(chord,axis=1)
+            a=chord/length[:,None]**2
+            M=np.array([.5*(a[0]+a[1]),.5*(a[0]-a[1]),.5*(a[2]-a[3])])
+            inverse=np.linalg.inv(M);signs=np.array(list(itertools.product((-1.,1.),repeat=3)))
+            upper=.5*np.max(np.linalg.norm(signs@inverse.T,axis=1))
+            eps=2e-12
+            err=eps/(length*(length-eps))
+            er=np.array([.5*(err[0]+err[1]),.5*(err[0]+err[1]),.5*(err[2]+err[3])])
+            unitmax=np.max(np.linalg.norm((signs*(5/dmin+er))@inverse.T,axis=1))
+            four.append(dict(h=h,material=uv.tolist(),positions=X.tolist(),upper=float(upper),
+                             hypothetical_true_position_errors_1e12_at_required_diameter_max_normal=float(unitmax)))
+        results.append(dict(tag=tag,kind=kind,center= center.tolist(),P=W[0].tolist(),approx_shape_radius=float(1/max(abs(ev))),four=four))
+    return results
+
+
 def linproblem(A,b,work,bank,d,phase):
     n=len(bank.radii);m=len(work)
     mat=np.vstack((np.column_stack((A[:,:n],-A[:,:n],A[:,-1],np.zeros(len(A)),-np.ones(len(A)))),
@@ -204,6 +248,10 @@ def main():
     dlow,dup=window(gs)
     if dlow<dup:d=float(np.clip(d,dlow+.08*(dup-dlow),dup-.08*(dup-dlow)))
     else:d=.5*(dlow+dup)
+    record=json.loads(member(root/str(chartart),'eighteenth-curved-geometry-and-diameter-window.json').read_text())
+    point_checks=reciprocal_four_feet(model,record,dlow)
+    (out/'eighteenth-position-only-reciprocal-chord-foot-windows.json').write_text(json.dumps(point_checks,indent=2))
+    print('POSITION_ONLY_UPPER_RADII',[(r['kind'],r['approx_shape_radius'],[x['upper'] for x in r['four']]) for r in point_checks],flush=True)
     initial_budget=d
     np.savez_compressed(out/'eighteenth-joint-finite-geometric-window-before-any-world-movement.npz',
                         original_d=float(q['d']),sampled_low=dlow,sampled_high=dup,selected_d=d,
