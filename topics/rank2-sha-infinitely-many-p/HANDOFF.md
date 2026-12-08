@@ -31,3 +31,7 @@
 原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
 
 实际同步：2026-12-08 08:39:55 UTC，Actions run 48020606576 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d7771b82d8b7d9ea161b2a109bb78ed42b20f3d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+R1395 的同号补篇已并入正式正文（ad300c84509b9e824d24cbc9119ee4dc89d827b3）。用 $[\pi^2-1]$ 的推前在固定曲线 $C\setminus\{O\}$ 上恢复原导数；精度 $p^r$ 的有理输入数为 $O_N(p^r)$。同一有限极点组的留数给出二类积分在解析子群定理中的系数。取极限时每个留数均为零，仍须控制余下的代数数极限。
+
+实际同步：2026-12-08 08:47:08.573168 UTC，重连后在新的原生部分克隆 `rank2-sha-recovered-0848` 中实际执行 `git pull --rebase origin main`，由 fee06f57ad6bc72789e0f71fae99a166a9e400b8 到本次已读 origin/main **b09aa818be872ce02278daf82d61f45d48cf5db9**。根 README 与本课题 README 的 diff 均为空，blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2 和 b886e004cde6a04de19351954aca986d939db3bb。历史目录 `rank2-sha-active` 的 Git 元数据在重连后失效；后续原生工作使用新目录。
