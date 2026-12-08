@@ -1,0 +1,236 @@
+{
+  "schema": "q151-original-input-restoration-and-finished-held-run-readback-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 473,
+  "H040_soft_free270": {
+    "status": "prepared_for_physical_continuation_not_yet_executed",
+    "accepted_baseline": {
+      "steps": 4,
+      "projected_inf": 0.01721657527494047,
+      "iteration": 4,
+      "trial_alpha": 1,
+      "trial_material_tiles_done": 209,
+      "trial_material_tiles_total": 2218
+    },
+    "outer_files": [
+      {
+        "path": "scripts/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+        "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+        "bytes": 11417,
+        "sha256": "c0f5922d76c5835aef02f35f5cd68ace5d37f435e2a43fde2c1253ea4efb1681",
+        "git_blob": "91b4615277b0c4038d5ebf23d0208b6c478a3a27"
+      },
+      {
+        "path": "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+        "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+        "bytes": 2010,
+        "sha256": "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
+        "git_blob": "82cdd6d81f1cf19270d4965cd50f713bf029291a"
+      },
+      {
+        "path": "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d_job.json",
+        "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+        "bytes": 612,
+        "sha256": "722a3cee63edb28401a3257825197806396b92cea385a74b7c438420bac4f1b4",
+        "git_blob": "fc7b8a905871242c0490f90c7accfb58264d518f"
+      }
+    ],
+    "unchanged_inner_worker": {
+      "path": "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "ref": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b",
+      "bytes": 21840,
+      "sha256": "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75",
+      "git_blob": "e0f16f11735aaf5c82c6019707f7918a921c12df"
+    },
+    "unchanged_inner_request": {
+      "path": "parameters/H040_soft_free270_curvature_direction_continue_four_accepted_steps_and_209_trial_tiles_4f20805d.json",
+      "ref": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b",
+      "bytes": 3619,
+      "sha256": "0e442034f224a7daf73f701ee7e565519c99471217aaca0ce380e9f716f00b73",
+      "git_blob": "c8b8a49f544daf6625e6fb3db9af2bcf1aa8961e"
+    },
+    "original_source": {
+      "run": "46926975423",
+      "case": "contact-h040-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+      "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+      "artifact_id": 15700952625,
+      "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+      "zip_bytes": 1373598
+    },
+    "native_cycle": {
+      "ref": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b",
+      "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+      "bytes": 581730,
+      "git_blob": "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c"
+    },
+    "transport_scope": "Only fine-pad original native archive lookup is replaced with a context exposing the exact signed cycle.json member. Other archives and all physics are unchanged. No claim that the old ZIP was recreated.",
+    "future_readback": "Use the explicit outer registration and the original inner fine-Gram marker. Do not label the new outer job as the old worker.",
+    "future_readback_files": [
+      {
+        "path": "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+        "ref": "e7cc1994655d0231a3996c1daf6c02cc8d55fb49",
+        "bytes": 12341,
+        "sha256": "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1",
+        "git_blob": "23cb324b7bcb9f4e7fcd6f287582dfdf7a88c19b"
+      },
+      {
+        "path": "parameters/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d_template.json",
+        "ref": "e7cc1994655d0231a3996c1daf6c02cc8d55fb49",
+        "bytes": 1578,
+        "sha256": "c41a28710789be075843332b7f25c9e70c7479fb71db17975a6b2c35d7894ab5",
+        "git_blob": "2010724033938a1c82c703328c79628a0b3a4917"
+      }
+    ],
+    "future_readback_binding": "Archive and expected_execution remain null until actual physical run/artifact are available."
+  },
+  "H020_soft_free295": {
+    "observed_failure": {
+      "path": "results/runs/48050986810/extension-1-read-H020-soft-free295-462-epoch-exception-with-the-original-reader/output/H020_soft_free295_original_epoch_reader_exception.json",
+      "ref": "348329ea1bc1f3a2f36f48b95cb8e2c3b797a71e",
+      "bytes": 3516,
+      "sha256": "72d507c1477333168133ac800bde5f83493a2c5eb79e90b33665147fc6c89e53",
+      "git_blob": "88a058f8a3c070f8bc660d39858239e7c70e79b9"
+    },
+    "error_type": "KeyError",
+    "missing_member": [
+      "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+      16015,
+      "89a47efd9fcf470ac35e33ecd8e723541ab7150e0d1e7182073f33e66ba24cd5",
+      "9a3cfb16091a71107228492e147fdffffa517de7ce672d80f87d4fa82367eca0"
+    ],
+    "source_receipt": [
+      "results/runs/47987588547/extension-1-read-H020-soft-free295-441-paired-work-archive/output/actual_H020_soft_free295_accepted_field_and_paired_work.json",
+      "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"
+    ],
+    "ancestor_archive": {
+      "run_id": 47945496889,
+      "job_id": 147069936534,
+      "source_commit": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+      "archive_id": 16134501075,
+      "archive_name": "q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+      "archive_bytes": 1613107,
+      "archive_sha256": "6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd"
+    },
+    "pruning_implementation": [
+      "scripts/contact_H020_K36_membrane_stationary_4f20805d.py",
+      "b181b4d4e92967f94ed1f8e2eb04f997c3d1196877aa9659964dc4d100def05d"
+    ],
+    "scope": "Read exactly one pruned six-step gradient from its signed original ancestor ZIP. Do not change the current ZIP member list or rerun any numerical work.",
+    "files": [
+      {
+        "path": "scripts/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+        "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+        "bytes": 8817,
+        "sha256": "98fc75636d92231bf3a452b3cb666987af76a468292303f0fe1b013a67c3e531",
+        "git_blob": "debbae65c94730f157d1f4c70f30bc6de59bb199"
+      },
+      {
+        "path": "parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
+        "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+        "bytes": 2076,
+        "sha256": "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
+        "git_blob": "c89bfa5df5e15c655206eefbede67854f5f94753"
+      },
+      {
+        "path": "parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d_job.json",
+        "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+        "bytes": 521,
+        "sha256": "82a84c7220acee13bcae32959df20d0060db80a37dc5f668b88afa7a70734633",
+        "git_blob": "9b66f71c2e0e9b3bc77c1378a95f6d12b0be3d68"
+      }
+    ],
+    "current_new_field_status": "Unknown until actual readback completes"
+  },
+  "H080_fixed_sync_return310": {
+    "actual_archive": {
+      "run_id": 48009637808,
+      "job_id": 147284225756,
+      "source_commit": "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383",
+      "archive_id": 16164591814,
+      "archive_name": "q151-extension-48009637808-1-H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+      "archive_bytes": 2717218,
+      "archive_sha256": "240587e4afccf56783abedead4e9c4027f4a82458f7dd01132730965d30f4cb9"
+    },
+    "physical_step": "failure",
+    "array_step": "success",
+    "small_publication_step": "failure",
+    "physical_stop_and_new_field": "Unknown until original pure reader completes",
+    "template_change": "Only null archive replaced by actual immutable archive metadata",
+    "files": [
+      {
+        "path": "parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
+        "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+        "bytes": 1982,
+        "sha256": "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
+        "git_blob": "64ac83d7dc1811746d21e3f53cba5a597332cda6"
+      },
+      {
+        "path": "parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d_job.json",
+        "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+        "bytes": 497,
+        "sha256": "32934cac0b364ba0440ca093a48b5ef8ac620976a7e62cd08a6c0f64b4678b50",
+        "git_blob": "fa5a3c8ad4f1418b3dc172b43b6b5bc0371c687a"
+      }
+    ]
+  },
+  "capacity": {
+    "status": "prepared_for_standard_Step6_worktree_restoration",
+    "files": [
+      {
+        "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+        "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+        "bytes": 737,
+        "sha256": "f2663cf411ea77a15fe0943c896f8b6b8baa045f401c6195342005d00bbd1bbc",
+        "git_blob": "f3b9ad89eb13bc0266d3bcc91ccee03c3c6ac718"
+      },
+      {
+        "path": "parameters/original_H040_native_cycle_location_4f20805d.json",
+        "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+        "bytes": 739,
+        "sha256": "f3a37446af322517de62eccdaa6414277d3815570cafe926ce3d7cd626b307d5",
+        "git_blob": "84b2b69a7713e966d4964c5c954c665a0630101e"
+      },
+      {
+        "path": "scripts/restore_original_H040_native_cycle_location_4f20805d.py",
+        "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+        "bytes": 4412,
+        "sha256": "5c4ac13ae335e749185944d97945edf8e37b5b1a22feb3a1cc24994cdb8002ed",
+        "git_blob": "bed6ea1a3ab886d5e2ac7db8e02c5767e685a295"
+      },
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+        "bytes": 94243,
+        "sha256": "3c7db01dbe7048ab1f1d072dfb8a0114583815e0fa42e06b2c9e143b88c6a649",
+        "git_blob": "da7312523c7c8c1738fa3e87b56d3cc4c090982d"
+      }
+    ],
+    "old_cycle_bytes": 581730,
+    "new_location_bytes": 737,
+    "new_table_bytes": 739,
+    "new_helper_bytes": 4412,
+    "existing_restore_hook_added_bytes": 134,
+    "net_bytes_freed": 575708,
+    "original_fixed_ref": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b",
+    "original_git_blob": "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c",
+    "original_cycle_not_read_through_API": true,
+    "existing_other_locations": "Unchanged 115/151/43/33 groups",
+    "publish_scope": "Existing Step12 git add and restore target only this run/attempt/case receipts plus SOURCE_MANIFEST; old native cycle remains outside its stage paths."
+  },
+  "rules": {
+    "actual_refresh": {
+      "path": "results/runs/48006481377/extension-8-rules-refresh/output/rules.json",
+      "ref": "061109f50b8b286e43e5cb10ed747faf241c0d67",
+      "bytes": 1548,
+      "sha256": "277aace93c829784f2ebd477d946d38fd2ca76eb492c116256dc9b8d282dfb80",
+      "git_blob": "14bf18ba3cd49002b2defb7bb4d14a81888c85f0"
+    },
+    "public_completed_utc": "2026-12-08T11:37:22.674922+00:00",
+    "private_completed_utc": "2026-12-08T11:38:51.210605+00:00",
+    "unchanged_readmes": true,
+    "next_public_pull_deadline_utc": "2026-12-08T12:37:22.674922+00:00"
+  },
+  "no_new_numerical_claim": "Original seven local gaps and two neighboring controls remain; existing 2% and 2e-5 criteria are unchanged."
+}

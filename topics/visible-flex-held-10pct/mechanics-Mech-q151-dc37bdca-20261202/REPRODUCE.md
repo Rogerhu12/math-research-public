@@ -99,3 +99,11 @@ H8新入口仅将PeakWindows、Footprints及CompleteWindows延后至原冻结父
 三个物理job继续原worker：free50绑定真实462 archive及epoch request/job，接24步与i24的906/2218；265°／275°采用470的restore，SHA分别feb225b6…／4eb807f3…。不要把纯读归档代作物理归档，不把旧2060/2168块计作新试点。[完整签名](results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json)。
 
 原ZIP保全脚本按签名参数下载，逐字核定后写artifact中的uint8 NPZ，并重新读回。恢复以allow_pickle=False读取archive_bytes，按原bytes/SHA256核对后写回原ZIP；不提交这些二进制，不重算原循环。实际状态读取该run的preserved_four_H080_native_archive_bytes.json，不能用派发代作成功。
+
+## 473：精确历史成员恢复
+
+H4外入口使用--plan，真实内部仍调用签名184a核心和0e442的--request；两个marker分别记录外入口/内模型与Git成员的真实来源，不能把外job伪记成旧job。原cycle只按固定Git对象+581730 B恢复，再经原run的SHA256和原member检查。脚本只准读取cycle.json，不声称整个旧ZIP复原。
+
+H2纯读显式使用当前462 ZIP与签名六步ancestor ZIP16134501075的一个被清理梯度；current.names保持原样，异常证据保留。310纯读仍用原9809 B/c7e920…读取器，模板仅填真实464 ZIP。[完整来源](results/source_receipts/original_input_restoration_and_return310_archive_readback_473_4f20805d.json)。
+
+手动重放先执行既有restore_archived_run_manifests_4f20805d.py，它已含单cycle工作树恢复。单件原文留固定0e0bf9f3394e0d001f684325bc3c05c84f7b593b；位置表、Gitblob、原run定位见本批收执。不从API读取581730 B原文。

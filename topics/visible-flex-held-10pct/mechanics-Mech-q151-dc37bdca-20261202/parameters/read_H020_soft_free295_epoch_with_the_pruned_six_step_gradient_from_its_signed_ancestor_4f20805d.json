@@ -1,0 +1,42 @@
+{
+  "schema": "q151-H020-explicit-ancestor-gradient-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+    "98fc75636d92231bf3a452b3cb666987af76a468292303f0fe1b013a67c3e531"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "current_reader_request": [
+    "parameters/read_H020_soft_free295_scaled_gradient_epoch_from_the_462_archive_4f20805d.json",
+    "fcdee439f33a574f247c62a74d081c4803424f6235be6030239b9a635ba01c3a"
+  ],
+  "ancestor_receipt": [
+    "results/runs/47987588547/extension-1-read-H020-soft-free295-441-paired-work-archive/output/actual_H020_soft_free295_accepted_field_and_paired_work.json",
+    "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"
+  ],
+  "ancestor_archive": {
+    "run_id": 47945496889,
+    "job_id": 147069936534,
+    "source_commit": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+    "archive_id": 16134501075,
+    "archive_name": "q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+    "archive_bytes": 1613107,
+    "archive_sha256": "6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd"
+  },
+  "ancestor_gradient": [
+    "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+    16015,
+    "89a47efd9fcf470ac35e33ecd8e723541ab7150e0d1e7182073f33e66ba24cd5",
+    "9a3cfb16091a71107228492e147fdffffa517de7ce672d80f87d4fa82367eca0"
+  ],
+  "pruning_implementation": [
+    "scripts/contact_H020_K36_membrane_stationary_4f20805d.py",
+    "b181b4d4e92967f94ed1f8e2eb04f997c3d1196877aa9659964dc4d100def05d"
+  ],
+  "observed_reader_failure": [
+    "results/runs/48050986810/extension-1-read-H020-soft-free295-462-epoch-exception-with-the-original-reader/output/H020_soft_free295_original_epoch_reader_exception.json",
+    "72d507c1477333168133ac800bde5f83493a2c5eb79e90b33665147fc6c89e53"
+  ]
+}

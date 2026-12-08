@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation",
+  "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
+    "--plan-sha256",
+    "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

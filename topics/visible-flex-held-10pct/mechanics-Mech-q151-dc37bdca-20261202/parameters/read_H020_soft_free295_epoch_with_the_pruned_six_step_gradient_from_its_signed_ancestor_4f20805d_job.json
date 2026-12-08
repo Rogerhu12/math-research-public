@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-soft-free295-462-epoch-with-the-exact-signed-six-step-ancestor-gradient",
+  "script": "read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
+    "--plan-sha256",
+    "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -41,3 +41,11 @@ H4软270的468档在恢复旧artifact15700952625时子进程退出1，未形成�
 470实读462：free50已受24步、i24整步906/2218；275°五候选2112/4436；265°新组无actual_tiles游标，不能记零块。三场均未驻。本批以原物理worker继续，第四个短作业按到期顺序保存四个原H8 ZIP为artifact内uint8 NPZ；尚未执行，不先报已保全。[来源和完整签名](results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json)。
 
 R154 actual attempt8/job147423193397公开/私库pull在11:37:22.674922／11:38:51.210605 UTC完成，根与课题README未变，原件1548 B/277aace93c829784f2ebd477d946d38fd2ca76eb492c116256dc9b8d282dfb80。下一公开pull截止12:37:22。471 H2catch确认缺早期saved_g5成员；H4软270原cycle仍在固定Git，两项按原来源修复，已接受值不重算。
+
+## 473：原始输入恢复与同步310°真实归档读回
+
+H4软270的新入口只替父链中已经不可下载的原cycle读取：固定0e0bf9f…/Gitblob c6105ff1…/581730 B，再核原run314394…的成员SHA256。原184a物理核心、0e442参数和四步/i4已209块保持，正常导入后才换局部archive函数，其他归档照旧。H2只借读旧六步的一个梯度成员，当前ZIP成员名与所有当前场检查不变；旧keep策略确实会清理早期saved_g5。两项均不重算已接受值。
+
+464同步310°已实际完成：Step7失败、数组与哈希步骤成功、发布失败；真实归档16164591814/2717218 B/240587e4…保全。该状态不揭示新场或停止原因，473仅绑定原1584模板的archive并纯读。[来源、脚本和参数](results/source_receipts/original_input_restoration_and_return310_archive_readback_473_4f20805d.json)。
+
+已完成旧H4循环转固定Git定位，581730 B原文仍在历史；现Step6自动还原，Git index不变，既有Step12仅暂存当前run输出，旧循环不在pathspec。含新表、helper、134 B hook后净减575708 B；无新数值计算或额外验收门。此为恢复程序准备，尚未把其执行记作成功。

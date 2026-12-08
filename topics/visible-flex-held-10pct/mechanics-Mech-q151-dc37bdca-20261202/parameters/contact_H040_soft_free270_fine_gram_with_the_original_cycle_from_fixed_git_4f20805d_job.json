@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
+  "script": "contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+    "--plan-sha256",
+    "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

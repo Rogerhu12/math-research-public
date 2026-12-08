@@ -1,0 +1,40 @@
+{
+  "expected_execution": [
+    48009637808,
+    147284225756,
+    "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383"
+  ],
+  "archive": {
+    "run_id": 48009637808,
+    "job_id": 147284225756,
+    "source_commit": "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383",
+    "archive_id": 16164591814,
+    "archive_name": "q151-extension-48009637808-1-H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+    "archive_bytes": 2717218,
+    "archive_sha256": "240587e4afccf56783abedead4e9c4027f4a82458f7dd01132730965d30f4cb9"
+  },
+  "physical_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+    "695e67f4e139e8dddd951b80035f00faf60ff5559ae05fc0c8103d8a1b207b70"
+  ],
+  "previous_receipt": [
+    "results/runs/48006481377/extension-1-read-H080-fixed-sync-return310-after-the-448-four-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "1dc01950e70049021cfbc8f4ec7e4cc73e727360a27ba54455901d22160102d1"
+  ],
+  "producer": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 472,
+  "batch": 473,
   "jobs": [
     {
-      "name": "H080-fixed-free50-continue-24-accepted-steps-and-906-scaled-gradient-trial-tiles",
-      "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+      "name": "H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
+      "script": "contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_continue_24_accepted_steps_and_906_trial_tiles_in_the_scaled_gradient_epoch_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
         "--plan-sha256",
-        "363fb34e2168edcc2e378763a6fb9a0c59cae259fd86c263475038296e03dffa",
+        "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,73 +19,37 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     },
     {
-      "name": "H080-soft-free-265-resume-470-current-field-and-registered-five-trials",
-      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "name": "read-H020-soft-free295-462-epoch-with-the-exact-signed-six-step-ancestor-gradient",
+      "script": "read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "{task}/parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
         "--plan-sha256",
-        "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
-        "--cache",
-        "{cache}",
+        "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/restore_H080_soft_free_265_current_field_and_trials.json",
-        "--resume-sha256",
-        "feb225b652fba36564da5f3449ea35a9bffae93eb7fa6a5ebaea5ac50ae54fc7"
+        "{out}"
       ]
     },
     {
-      "name": "H080-soft-free-275-resume-470-current-field-and-2112-joint-trial-tiles",
-      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "name": "read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation",
+      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
         "--plan-sha256",
-        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
-        "--cache",
-        "{cache}",
+        "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/restore_H080_soft_free_275_current_field_and_trials.json",
-        "--resume-sha256",
-        "4eb807f37485ea844b39b69ccb8e86607b2c5c491b6c2db0842337ae059a06c0"
-      ]
-    },
-    {
-      "name": "preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work",
-      "script": "preserve_four_H080_original_native_archives_as_signed_byte_arrays_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/preserve_four_H080_original_native_archives_as_signed_byte_arrays_4f20805d.json",
-        "--plan-sha256",
-        "f6313e7efa1f6627ed821dd5449ae79b5c30ed1c2e1665bb0a97d449f284984f",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
+        "{out}"
       ]
     }
   ]

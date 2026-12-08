@@ -1,0 +1,317 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 473,
+  "previous_increment": {
+    "ref": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch472_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 7461,
+    "sha256": "6768dcf90e3f66a091623a35a227ddb152414c5f104eb8605d36036412843974"
+  },
+  "actual_progress": {
+    "path": "results/source_receipts/original_input_restoration_and_return310_archive_readback_473_4f20805d.json",
+    "bytes": 11828,
+    "sha256": "2860ee97b07f05de1f7fdb746263859adf1bb458712537392370d3586575d99d",
+    "git_blob": "9a19a5b085b585c465b53f1145dc3f2bbe5db3c6"
+  },
+  "science_files": [
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+      "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+      "bytes": 737,
+      "sha256": "f2663cf411ea77a15fe0943c896f8b6b8baa045f401c6195342005d00bbd1bbc",
+      "git_blob": "f3b9ad89eb13bc0266d3bcc91ccee03c3c6ac718"
+    },
+    {
+      "path": "parameters/original_H040_native_cycle_location_4f20805d.json",
+      "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+      "bytes": 739,
+      "sha256": "f3a37446af322517de62eccdaa6414277d3815570cafe926ce3d7cd626b307d5",
+      "git_blob": "84b2b69a7713e966d4964c5c954c665a0630101e"
+    },
+    {
+      "path": "scripts/restore_original_H040_native_cycle_location_4f20805d.py",
+      "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+      "bytes": 4412,
+      "sha256": "5c4ac13ae335e749185944d97945edf8e37b5b1a22feb3a1cc24994cdb8002ed",
+      "git_blob": "bed6ea1a3ab886d5e2ac7db8e02c5767e685a295"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "ref": "8addca6fdf95306c1b5b7d6c7c5b5ce4efccee39",
+      "bytes": 94243,
+      "sha256": "3c7db01dbe7048ab1f1d072dfb8a0114583815e0fa42e06b2c9e143b88c6a649",
+      "git_blob": "da7312523c7c8c1738fa3e87b56d3cc4c090982d"
+    },
+    {
+      "path": "scripts/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+      "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+      "bytes": 11417,
+      "sha256": "c0f5922d76c5835aef02f35f5cd68ace5d37f435e2a43fde2c1253ea4efb1681",
+      "git_blob": "91b4615277b0c4038d5ebf23d0208b6c478a3a27"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+      "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+      "bytes": 2010,
+      "sha256": "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
+      "git_blob": "82cdd6d81f1cf19270d4965cd50f713bf029291a"
+    },
+    {
+      "path": "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d_job.json",
+      "ref": "20dd8453ead78867380f55380cb84a0c495935ba",
+      "bytes": 612,
+      "sha256": "722a3cee63edb28401a3257825197806396b92cea385a74b7c438420bac4f1b4",
+      "git_blob": "fc7b8a905871242c0490f90c7accfb58264d518f"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+      "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+      "bytes": 8817,
+      "sha256": "98fc75636d92231bf3a452b3cb666987af76a468292303f0fe1b013a67c3e531",
+      "git_blob": "debbae65c94730f157d1f4c70f30bc6de59bb199"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
+      "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+      "bytes": 2076,
+      "sha256": "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
+      "git_blob": "c89bfa5df5e15c655206eefbede67854f5f94753"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d_job.json",
+      "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+      "bytes": 521,
+      "sha256": "82a84c7220acee13bcae32959df20d0060db80a37dc5f668b88afa7a70734633",
+      "git_blob": "9b66f71c2e0e9b3bc77c1378a95f6d12b0be3d68"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
+      "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+      "bytes": 1982,
+      "sha256": "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
+      "git_blob": "64ac83d7dc1811746d21e3f53cba5a597332cda6"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d_job.json",
+      "ref": "c81e8fc195819a0108934019cdd161c0dedb5c03",
+      "bytes": 497,
+      "sha256": "32934cac0b364ba0440ca093a48b5ef8ac620976a7e62cd08a6c0f64b4678b50",
+      "git_blob": "fa5a3c8ad4f1418b3dc172b43b6b5bc0371c687a"
+    },
+    {
+      "path": "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+      "ref": "e7cc1994655d0231a3996c1daf6c02cc8d55fb49",
+      "bytes": 12341,
+      "sha256": "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1",
+      "git_blob": "23cb324b7bcb9f4e7fcd6f287582dfdf7a88c19b"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d_template.json",
+      "ref": "e7cc1994655d0231a3996c1daf6c02cc8d55fb49",
+      "bytes": 1578,
+      "sha256": "c41a28710789be075843332b7f25c9e70c7479fb71db17975a6b2c35d7894ab5",
+      "git_blob": "2010724033938a1c82c703328c79628a0b3a4917"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1912,
+    "sha256": "48a35255f4f93057eac6dcd0071747befa1c76d3ffc41559d2ba917d7df2f7de",
+    "git_blob": "a3872082cab0442857f17413ae7d775780b47605"
+  },
+  "jobs": [
+    {
+      "name": "H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
+      "script": "contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+        "--plan-sha256",
+        "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H020-soft-free295-462-epoch-with-the-exact-signed-six-step-ancestor-gradient",
+      "script": "read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
+        "--plan-sha256",
+        "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation",
+      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
+        "--plan-sha256",
+        "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "actual_new_execution": null,
+  "docs": {
+    "report": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 99529,
+      "sha256": "3ee2a2811f3614352ead3c4a19f05f4f8369856b2e398a26b89522efa613a321",
+      "ref": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875"
+    },
+    "gaps": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 23362,
+      "sha256": "6cdb19aae0d3e72d8ba13868ca89a67e0b35308beaf19483dcec0ad79d5ab6dd"
+    },
+    "log": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 7626,
+      "sha256": "ac303fb64a242ca616ca64619fc172c1f5205b0c3c47505521b7fd5955f1832a"
+    },
+    "reproduce": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 12994,
+      "sha256": "77b4586f45613364a034e10457ea04c49971850b431c46fa1b6bbe7620daf1d3"
+    },
+    "handoff": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 2688,
+      "sha256": "451f12fd916bf7b12221ded31ee6a202a4bf6c0b53f0c40e75466eb9d5223eec"
+    }
+  },
+  "baseline": {
+    "commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+    "engineering_tree": "e568ad1ae18f72a99147808416d70f1d03c7e770",
+    "engineering_bytes": 199980960,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "capacity_net_bytes_freed": 575708,
+  "active_previous": {
+    "H6F51": {
+      "plan": {
+        "schema": "q151-H060-F51-archive-reader-v1",
+        "producer": [
+          "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+          "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+        ],
+        "registration_worker": [
+          "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+          "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+        ],
+        "registration_template": [
+          "parameters/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d_template.json",
+          "34e6c393686f0288dc09b3d30cc221d02dad1be01f9327a84b7a893b5a05c937"
+        ],
+        "producer_request": [
+          "parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d.json",
+          "a61e905026a6b6a78053d61a0e1e3ea4115df9842a7d3bc15464e7e560d18c5b"
+        ],
+        "producer_job": [
+          "parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d_job.json",
+          "f14a59546c09068e7c7ac68391e0d2dc847c84572a79416229e3a4fd932e0f07"
+        ],
+        "archive": null,
+        "previous_readback": null
+      },
+      "run_id": 48027660136,
+      "job_id": 147344422693,
+      "source_commit": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11",
+      "expected_archive_name": "q151-extension-48027660136-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
+      "reader": "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "reader_sha256": "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf"
+    },
+    "H4sync105": [
+      48050986810,
+      147424426625,
+      "4617a3848007f536ca276f001b5dab564cb7c572"
+    ],
+    "H8657": [
+      48050986810,
+      147424426620,
+      "4617a3848007f536ca276f001b5dab564cb7c572"
+    ],
+    "three_H8_continuations_and_preservation": [
+      48054588628,
+      "4d2ebe9245b690d531b6d9f82a469e8f1b17a875"
+    ]
+  },
+  "rules": {
+    "path": "results/runs/48006481377/extension-8-rules-refresh/output/rules.json",
+    "ref": "061109f50b8b286e43e5cb10ed747faf241c0d67",
+    "bytes": 1548,
+    "sha256": "277aace93c829784f2ebd477d946d38fd2ca76eb492c116256dc9b8d282dfb80",
+    "git_blob": "14bf18ba3cd49002b2defb7bb4d14a81888c85f0"
+  },
+  "runtime": {
+    "at": "2026-12-08T12:00:00Z",
+    "observed": "Selected environment unavailable",
+    "time_is_rounded": true
+  },
+  "next_actions": [
+    "Read new H2 actual field using explicit one-member ancestor provenance; do not reuse old six-step restart blindly.",
+    "Read 464 H8sync310 actual state and continue saved work only after this.",
+    "Receive actual H4 outer-cycle transport and original fine-Gram results with both provenances.",
+    "Read four original H8 byte-preservation results from472; global agent owns follow-up.",
+    "Check new Step6 restores exactly the old cycle while publication leaves its pointer; do not make a new numerical gate.",
+    "R155 about12:15, actual public pull deadline12:37:22."
+  ],
+  "future_H4_readback": {
+    "schema": "q151-read-h040-fine-gram-and-signed-git-cycle-v1",
+    "entry": [
+      "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+      "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+    ],
+    "legacy_reader": [
+      "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+      "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832"
+    ],
+    "producer": [
+      "scripts/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+      "c0f5922d76c5835aef02f35f5cd68ace5d37f435e2a43fde2c1253ea4efb1681"
+    ],
+    "readers": [
+      [
+        "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+        "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+      ],
+      [
+        "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+        "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+      ]
+    ],
+    "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+    "physical_request": [
+      "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+      "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429"
+    ],
+    "physical_job": [
+      "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d_job.json",
+      "722a3cee63edb28401a3257825197806396b92cea385a74b7c438420bac4f1b4"
+    ],
+    "expected_execution": null,
+    "archive": null
+  }
+}

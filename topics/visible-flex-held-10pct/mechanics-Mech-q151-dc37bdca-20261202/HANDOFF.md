@@ -1,20 +1,20 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前入口notes/batch472_root_runtime_incremental_checkpoint_4f20805d.json。471完整原文固定4617a3848007f536ca276f001b5dab564cb7c572，10697 B/dce274bed1819b7e96f6bfb563406abd6e507dff881432f60bcd5e60a995152f；经该链回470/468/465。只写本工程目录，不动课题README/QUEUE/研究会话；API文本<100000 B，不读改大SOURCE_MANIFEST/run registry，工程树<200000000 B。
+当前入口notes/batch473_root_runtime_incremental_checkpoint_4f20805d.json；完整472在4d2ebe9245b690d531b6d9f82a469e8f1b17a875的同名472记录，经链回471/470/468/465。仅本工程目录；课题README/QUEUE/研究会话不改，API文本<100000 B，工程树<200000000 B，不API读改大SOURCE_MANIFEST/run registry。
 
-## 本批
+## 473三个作业
 
-H8固定自由50°真实462档已受24步，rect8余力6.937913905×10⁻⁵未驻；i24 alpha1试点906/2218，余1312。旧2060/2168为前阶段。本批原worker从已保存工作继续。
-H8软自由275°／局卸265°仍未驻，r=.84846781878／.86249739852；275°五候选2112/4436，265°新组缺实际游标、done/total=null。只续原场，不加整圈。
-第四项保存四个将到期H8原ZIP，共4617130 B，uint8 NPZ只留Actions artifact，小收据进Git。当前prepared，必须实际逐件成功才记已保全。全局代理跟踪。
+H4软270：外入口11417/c0f5922d…仅在父链正常导入后，提供固定Git的原cycle.json，仍核原run314394…的bytes/SHA与原member。原184a核心和3619/0e442请求不改，续有效467四步/r=.01721657527与i4的209/2218。新outer marker与Git成员回执明确不代表旧ZIP。428根据此做纯读，首次不得伪造旧producer；未来继续需真实outer/inner分支。
+H2软295：471catch实际KeyError缺六步saved_g5，原keep只保最新梯度。新纯读8817/98fc7563…仅向签名旧ZIP16134501075借该16015/89a47…成员，当前names和所有当前场检查不变；新场尚未知，不能沿六步重算。
+H8同步310：464物理job147284225756完成，Step7 failure、10/11 success、12 failure。真实ZIP16164591814/2717218/240587e4…绑定原模板，473纯读后才能知道新有效步和游标。旧6步/r=.00017291757/i6的277块保留。
 
-## 同时运行及恢复
+## 其他计算
 
-471 H4同步返105°从26步/i26的726块继续，rect8 r=.04640142742未驻。471 H8软同步90°只改窗口导入顺序，保留guard，654→657补共同中面3.551274%原门。H6F51/run48027660136/job147344422693和H8同步310/run48009637808/job147284225756仍推进；H6pure49323/130abd…已预备，310 future1584/606335…在完整CP465；待真实archive再绑定。
-H2catch实际run48050986810/job147424426603，固定348329ea1bc1f3a2f36f48b95cb8e2c3b797a71e，exception3516/72d507c1…：462 ZIP缺peak_field/saved_g5_1e78d780…a8c.npz，非已证网络错误；child按精确前源补读，零新积分。
-H4软270仍保467四步/r=.01721657527与i4已209/2218；468旧artifact15700952625恢复失败，470restorable=false。原cycle在固定0e0bf9f3394e0d001f684325bc3c05c84f7b593b的results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json，581730 B/Gitblob c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c。Actions须按原签名run314394…核成员，仅替该读取，不伪造ZIP。原184a核心、3619/0e442计划不变；428准备outer/inner来源纯读。
+472/run48054588628/source4d2ebe…三个物理：free50从24步、i24整步906/2218；软275°五候选2112/4436；局卸265°新五候选缺cursor、done/total=null，三场都未驻。第四纯保全job147436838441保存四个将到期H8原ZIP，只有实际逐项all_preserved才记成功；全局代理跟踪。
+471/run48050986810：H4固定同步105 job147424426625与H8软同步657 job147424426620仍Step7。H6F51/run48027660136/job147344422693于12:04仍Step7，原49323/130abd…pure待真实ZIP。各原门不变，不增全圈或辅助检查。
 
-## 原门与规则
+## 容量与规则
 
-Q1–5、604图与已受各点复用。原七局部门加265/275，r≤2e−5与相邻2%，近零量列绝差，不加全圈、疲劳、rank、M19辅助等门。REPORT保护60820 B前缀、4754 B尾与25图。115源码Step6恢复已实际使用，不重启旧全库扫描。
-R154双pull实际11:37:22.674922／11:38:51.210605 UTC；公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私库f91824ac60d4bc6180e9920d249caacfde83f714未变。下一public截止12:37:22，约12:15请求R155。终端11:28仍不可用，11:31退避后API恢复；继续Actions与小文本。PAT仅CLI/env。
+单H4旧cycle581730 B改737 B定位；739表、4412helper及134 B hook纳入原Step6，净省575708 B。固定0e0bf9f3394e0d001f684325bc3c05c84f7b593b/Gitblob c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c；恢复只改worktree、不改index。既有Step12只add当前run的receipts及SOURCE_MANIFEST，旧cycle不被重提交。115/151/43/33组未改。实际Step6结果尚待。
+R154双pull实际11:37:22.674922／11:38:51.210605 UTC，根/课题/私库README仍b9484a…/971848…/f91824…。下一public截止12:37:22，约12:15请求R155。原生终端约12:00重试仍不可用，继续Actions和小文本API。PAT仅CLI/env。
+Q1–5和604图复用，原七局部门+265/275，r≤2e−5与相邻2%，近零列绝差；REPORT保护60820 B前缀、4754 B尾及25图，本批无新科学数值。
