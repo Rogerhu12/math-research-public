@@ -11,6 +11,7 @@ import numpy as np
 from scipy.sparse.linalg import splu
 from flint import ctx
 import r940_balance_both_signed_normal_radii_of_the_repaired_torus_by_true_parallel_surfaces_at_one_common_area as par
+import r940_prove_the_complete_compact_world_field_has_an_embedded_regular_constant_parallel_torus_on_every_time_interval as fixed
 base=par.base
 MODES=np.array([[1,0],[0,1],[1,1],[2,-1],[2,2],[3,1],[4,-2],[0,4]])
 
@@ -97,7 +98,7 @@ def compare(original,p,L,center,direction):
 
 def main():
     start=time.monotonic();ctx.prec=120;scene=par.ActualWorld()
-    cfg=np.load(next(Path('parallel').rglob('actual-signed-normal-offsets-and-all-real-parent-shapes.npz')))
+    cfg=fixed.parameters()
     q=base.h.grid(181,93,(.127,.383));initial=par.fundamental(scene.six(Fraction(0),q))
     A0=initial['area']+cfg['offset'][0]*initial['slope']
     rows=[];arrays={}

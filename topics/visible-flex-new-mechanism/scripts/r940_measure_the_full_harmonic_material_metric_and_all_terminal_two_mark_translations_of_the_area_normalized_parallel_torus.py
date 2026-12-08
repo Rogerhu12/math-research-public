@@ -14,6 +14,7 @@ from scipy.sparse.linalg import splu
 from scipy.spatial.distance import pdist
 from flint import ctx
 import r940_balance_both_signed_normal_radii_of_the_repaired_torus_by_true_parallel_surfaces_at_one_common_area as parent
+import r940_prove_the_complete_compact_world_field_has_an_embedded_regular_constant_parallel_torus_on_every_time_interval as fixed
 base=parent.base
 NX,NY=42,24
 Q=2**24
@@ -75,7 +76,7 @@ def invert(c,z):
 class Scene:
     def __init__(self):
         self.m=parent.ActualWorld()
-        self.params=np.load(next(Path('parallel').rglob('actual-signed-normal-offsets-and-all-real-parent-shapes.npz')))
+        self.params=fixed.parameters()
         p=grid(193,95,(.313,.707));F=parent.fundamental(self.m.six(Fraction(0),p))
         self.area=F['area']+self.params['offset'][0]*F['slope']
         self.gauge=F['sign']
