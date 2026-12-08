@@ -1,9 +1,10 @@
+import {restoreInlineReview} from './restore_inline_review_identity_columns.mjs';
 // Restore the administrative lists of files examined in a completed historical review.
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 
-const doc = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+const doc = restoreInlineReview(JSON.parse(readFileSync(process.argv[2], 'utf8')));
 const provenance = doc.closed_file_review_tables;
 const git = (...a) => execFileSync('git', a, {maxBuffer: 16000000});
 const directories = provenance.directories.map(([commit, dir, tree, originalDirectory]) => {

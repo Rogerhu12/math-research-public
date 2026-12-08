@@ -605,3 +605,25 @@ The fourteen functional paths save151145B before this receipt and HANDOFF/log up
 ## Native verification for the next six ended identity inventories
 
 Owned workflow `.github/workflows/larger-6b811939-admin6-native-restore.yml` runs the original pure generator9a08899f/verifier99b23804 in an actual partial clone, checks rules immediately after pull, and executes the old/new/mixed Node and Python restoration CLIs plus corrupt-input guards. It writes temporary files only. This workflow schedules validation; the six inventories are unchanged until the real return is reviewed.
+
+
+## Six ended in-document identity inventories: actual native return
+
+At fef4a77683944b1e68549660945e693f624381c0 the six complete predecessor documents total453177B. Only their named arrays of historical file identities are represented by lossless in-document columns: ret65 has177 rows, ret60p2 269, ret63 59, ret52 52, q090 44, ret61p2 40 (641 total). Every other field and its value, each row's order, paths, roles, identities and counts are preserved. No scientific output, parameter, unfinished responsibility or selected source is removed. The new reader accepts only these six locked predecessor schemas and verifies complete bytes, SHA256 and Git blob identity before returning the exact original JSON line.
+
+Original pure generator9a08899fb39c9a17cee65bb0ce8071acf8b64051 and verifier99b23804309f641e7c94cb9b22a390b77c06957d executed without shortened budgets in native run48085575778/job147545016982. The actual14:48:03Z partial-clone pull read8c9b146aa109e1d15459c365c149338b1e07cf8b; all three rule blobs were unchanged. All six whole originals453177B, three independent complete archives239263B, and the true ret65 member-directory20962B plus Python whole archive22914B returned byte-for-byte. Old/new/mixed readers passed; six corrupt identity documents and two corrupt Python companions were rejected. Python was actually executed. The ret65 compatibility branch applies only to its exact named predecessor hash before the existing integrity guard; original stdout and failures remain intact.
+
+Root independently fetched all nine immutable inputs, verified their full bytes/SHA256/Git identities, regenerated all ten outputs with the same pure build function, and checked every live edit preimage before publication. The complete independent scientific fields and historical whole objects are still recoverable offline with the ordinary readers. Functional net change is−103542B, before this receipt/HANDOFF/log. No earlier saving is counted again.
+
+|Path relative to topic|Before bytes|After bytes|
+|---|---:|---:|
+|computations/legacy-generated-adapters-retention-65-complete-provenance.json|85846|46301|
+|computations/legacy-exact-generated-outputs-retention-60-part2-source-input-registry.json|79377|41915|
+|computations/early-terminal-public-actions-retention-63-source-parameter-registry.json|59648|47550|
+|computations/legacy-derived-grid-recovery-retention-52-source-input-registry.json|72803|63947|
+|computations/legacy-q090-response-warm-diagnostics-provenance.json|93217|85617|
+|computations/legacy-generated-results-retention-61-part2-provenance.json|62286|55456|
+|scripts/restore_inline_review_identity_columns.mjs|0|5069|
+|scripts/completed_administrative_sharing.mjs|7523|7637|
+|scripts/restore_historical_file_review_tables.mjs|2117|2220|
+|scripts/restore_ended_administrative_companions.py|2467|6030|

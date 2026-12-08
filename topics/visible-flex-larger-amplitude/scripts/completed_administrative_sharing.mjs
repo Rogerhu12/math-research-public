@@ -1,3 +1,4 @@
+import {restoreInlineReview} from './restore_inline_review_identity_columns.mjs';
 // Exact inverse for ended administrative publication-audit duplicate fields.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -13,6 +14,7 @@ const get=(root,parts)=>parts.reduce((v,key)=>{
   return v[key];
 },root);
 export function restoreCompletedAdministrativeSharing(doc) {
+  doc=restoreInlineReview(doc);
   const literals=doc.completed_administrative_literal_dictionary;
   if (literals) {
     const decode=value=>{
