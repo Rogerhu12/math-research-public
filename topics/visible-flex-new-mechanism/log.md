@@ -332,3 +332,5 @@
 - 2026-12-08 07:31 UTC／D：[全物两矩拼接和两端有向量](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)。48009513740七相几何与48011091243有向权证均通过。已触889f513e对同一物所有实际球门、谐圈和全域密度共同求解，原两矩实体不重复。
 
 - 2026-12-08 07:35:35 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48009881029仅144.68秒恢复旧合格001作第一次真步，α.2970646接受35场，log.23696564/Gram.26739757，16389/10952站，原有限门全过；旧34实际第三锥002 NumericalError未用，前条“两锥”已补正。下一只续35并保留后继失败前合格方向。
+
+- 2026-12-08 07:37:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增课题外workflow actual-thirty-fifth-preserved-directions.yml，从35真实末场/16389+10952站续；主0ea33e60、锥48303fa6、整场7fc61941已修合格pilot/前交换被后空返回覆盖，全部原有限非线性门不变。未重34或旧001。
