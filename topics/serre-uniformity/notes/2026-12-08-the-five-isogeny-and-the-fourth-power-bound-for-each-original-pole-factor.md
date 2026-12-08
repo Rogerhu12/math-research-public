@@ -187,3 +187,28 @@ $$
 This is a primitive nonzero integral solution, since $(z,6XY)=1$, $(X,Y)=1$ and $3\nmid Y$. The unique primitive nonzero solution at exponent five in absolute values has first entry $1$, whereas $Y>1$. The theorem therefore excludes the half. [Bennett, Ellenberg and Ng, Theorem 1, equation (2), author version p. 1](https://people.math.wisc.edu/~ellenberg/BeElNgdraftFINAL.pdf#page=1)
 
 For a test on the given curve, put $S=u^2-v^2$. If $3\nmid v_3(S)$, or $3\nmid v_p(S)$, or $v_p(S)<6$, the actual first-layer conditions force $3\mid N$ for every half. Indeed the complementary branch in the three-form parametrization gives $3\mid v_3(S)$, $3\mid v_p(S)$ and $v_p(S)\ge6$. Here the branch label in the three-form parametrization is separate from $j$ above. Consequently $b$ a fifth power excludes $P_-/2$ under any one of the three tests, since the coprime factors $X,Y$ are then fifth powers. Exchange $a,b$ for $P_+/2$. If both roots are fifth powers and one test holds, both halves are excluded at arbitrary endpoint size and support. At $v_2(S)\ge8$ their two distinct unramified classes give $4\mid h(F_C)$ when $F_C$ is the actual cubic field. If the comparison two-division fields match and $v_2(S)\ge9$, they give two independent elements of the two-Selmer group of the comparison curve. This application uses the nonzero product class of R2095. [Three-form parametrization and residual-prime branch](2026-12-08-the-three-quadratic-forms-at-an-original-half-point.md)
+
+
+### An arbitrary fifth-power endpoint, including indices prime to three
+
+For every $p>37$ under the hypotheses of this note, if $b$ is a fifth power then $P_-$ has no rational half. There is no condition on the valuations of $S$ or on the size of either endpoint. For $P_+$ exchange $a$ and $b$.
+
+Indeed, in the presence of the half the coprime positive factors $XY=b$ must have $X=x^5$, $Y=y^5$, where $(x,y)=1$ and $x,y>1$. For $t=(y/x)^{4p}>0$ and $w=z/X^{2p}\ne0$ the equation reads
+$$
+ 2w^2=3^j-t^5,\qquad (8w)^2=(-2t)^5+2^5 3^j.
+$$
+Mulholland's Theorem 5.1 and Table 5.1 give the complete lists of finite rational points on these two genus-two curves. For $j=1$ the list is $(-2,\pm8)$. For $j=5$ it is $(-2,\pm88),(-6,0)$. The two equations each force $t=1$ because $w\ne0$. This contradicts coprimality and $x,y>1$. As a result, if both $a,b$ are fifth powers the two halves are excluded without the three-adic or residual-prime tests in the preceding paragraph. Its ordinary class-group and matched two-Selmer consequences apply with their respective dyadic hypotheses.
+
+The classification concerns rational points, including those with denominators. The excluded coefficient in Mulholland's theorem is $-2^3 3^9$. His positive $(5,5)$ row has Jacobian rank one and lists the Chabauty prime $11$. For positive $(5,1)$ the Jacobian has rank two; §5.5.4 attributes the elliptic-cover computations for this row to Nils Bruin (private communication [12]). The unconditional assertion used here is Mulholland's exact Theorem 5.1; the rank-two computation is not reproduced here. The preceding Bennett–Ellenberg–Ng argument also handles the $j=5$ case assuming only that $X$ is a fifth power. [J. T. Mulholland, *Elliptic curves with rational 2-torsion and related ternary Diophantine equations*, UBC doctoral thesis (2006), Theorem 5.1 and Table 5.1, printed pp. 177–178](https://www.sfu.ca/~jtmulhol/papers/Mulholland-phd-thesis.pdf#page=185) [Rank-two computation, §5.5.4, printed pp. 207–208](https://www.sfu.ca/~jtmulhol/papers/Mulholland-phd-thesis.pdf#page=215)
+
+
+There is also a test confined to one of the three-primary order blocks. If $3\mid N$, put $r=N/3$ and let $b_0$ be the part of $b$ supported on primes where the reduction of $G$ has order prime to three. The tripling factorization gives $3\nmid r$, $B_r^*=b_0^p$, and its coprime factors $X_0Y_0=b_0$ are both greater than one and satisfy the same equation with $j=1$. Applying the row $A=96$ to this equation excludes $b_0$ a fifth power independently of the exponents in $b/b_0$. The restrictions on $r$ and nontriviality of its two factors are established in the index-three argument of this note.
+
+
+### A square endpoint at a tripled index
+
+When $3\mid N$, the weaker requirement that $b$ be a square already excludes the half for every $p>37$. Indeed $j=5$. Write $X=x^2,Y=y^2$, put $t=(y/x)^p>0$, and $w=z/X^{2p}\ne0$. Thus $2w^2=3^5-t^8$. The point
+$$
+              (X_c,Y_c)=(-2t^2,8tw)
+$$
+satisfies $Y_c^2=X_c^5-3888X_c$. Bruin proves that the only finite rational points on this curve are $(0,0)$ and $(-2,\pm88)$. Our point therefore has $t=1$, contradicting $(x,y)=1$ and $x,y>1$. This also applies whenever the original half-index tests force $3\mid N$. The corresponding $j=1$ curve has coefficient $-48$; the cited proposition is specifically for coefficient $-3888$. [N. Bruin, *The Diophantine equations $x^2\pm y^4=\pm z^6$ and $x^2+y^8=z^3$*, Compositio Mathematica 118 (1999), §5 p. 315 and Proposition 5 p. 319](https://doi.org/10.1023/A:1001529706709)
