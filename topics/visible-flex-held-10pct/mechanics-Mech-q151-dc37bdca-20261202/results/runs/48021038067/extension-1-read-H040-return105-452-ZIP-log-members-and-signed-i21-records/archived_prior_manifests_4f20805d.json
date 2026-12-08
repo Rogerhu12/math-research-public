@@ -1,0 +1,8 @@
+{
+  "source_commit": "ad300c84509b9e824d24cbc9119ee4dc89d827b3",
+  "retained_current_manifest": "results/runs/48021038067/extension-1-read-H040-return105-452-ZIP-log-members-and-signed-i21-records/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 27413,
+  "tracked_directory_before_bytes": 199784578,
+  "registry_sha256": "d289e4cc7f6cab6e45ce3a16408f422dbac80a92a9f2500cb4a0e263f0888dd2"
+}
