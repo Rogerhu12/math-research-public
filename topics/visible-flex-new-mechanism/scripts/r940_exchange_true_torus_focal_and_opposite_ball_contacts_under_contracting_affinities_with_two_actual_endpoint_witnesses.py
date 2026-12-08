@@ -122,6 +122,15 @@ def relative(E,knots,C,t):
     return float(abs(e-1).max()),float(np.sqrt(np.mean(np.log(e)**2)))
 
 
+def validation(E,times,knots,ctrl):
+    train=np.unique(np.r_[np.arange(0,len(times),3),len(times)-1])
+    hc,_,_=src.local_center(E[train],knots,ctrl,times[train],True)
+    L=np.linalg.inv(np.linalg.cholesky(hc))
+    G=src.transformed(E,knots,ctrl,times)
+    e=np.linalg.eigvalsh(L[None]@G@L.swapaxes(1,2)[None])
+    return float(abs(e-1).max()),float(np.sqrt(np.mean(np.log(e)**2)))
+
+
 def main():
     tic=time.monotonic()
     shape,H,support,w,audit,receipt=restore()
@@ -147,6 +156,11 @@ def main():
     E=src.field_tables(shape,H,x,t)
     ctrl=np.repeat(I[None],len(knots),axis=0)
     _,score,_=src.local_center(E,knots,ctrl,t,True)
+    valid_x=(chart.grid(95,43)[::4]+[.413/95,.579/43])%1
+    valid_t=np.linspace(0,END,77)
+    VE=src.field_tables(shape,H,valid_x,valid_t)
+    best_check,best_rms=validation(VE,valid_t,knots,ctrl)
+    start_check=best_check
     start=float(score.max());best=start;accepted=None;trials=[];chosen=[]
     base_shape=shape;best_shape=shape;best_pc=np.zeros((len(knots),3))
     Y=old.sample(shape,x,t)[:,:,0]
@@ -161,6 +175,7 @@ def main():
             pd=(.0007 if it==2 else .0003)*direction
             shape=projective.Denominator(base_shape,knots,pd,centers,aff.time_basis)
             E=src.field_tables(shape,H,x,t)
+            VE=src.field_tables(shape,H,valid_x,valid_t)
             _,score,_=src.local_center(E,knots,ctrl,t,True)
             chosen=[]
             Mnew=old.sample(shape,support,[0,END])[:,:,0]
@@ -182,13 +197,18 @@ def main():
             price=dict(alpha=alpha,free_reference=val)
             rec['lines'].append(price)
             if val<best-1.e-5:
+                heldval,vrms=validation(VE,valid_t,knots,C)
+                price.update(held_fiber=heldval,held_rms=vrms)
+                if heldval>best_check+.00012 or vrms>best_rms*1.012:
+                    alpha*=.5
+                    continue
                 candidate=Affinity(shape,knots,C)
                 test_times=np.unique(np.r_[gt,np.linspace(0,END,47)])
                 geometry_test=geometry(candidate,probes,test_times,support,w,ext_n=2)
                 price['physical']=geometry_test
                 print('DIRECTIONAL',it,alpha,val,geometry_test['dynamic_margin'],flush=True)
                 if geometry_test['dynamic_margin']>1.e-5 and geometry_test['marked_margin']>.001 and geometry_test['diameter']<=Dbar+2.e-5:
-                    accepted=C.copy();best=val;best_shape=shape;best_pc=pd.copy();break
+                    accepted=C.copy();best=val;best_check=heldval;best_rms=vrms;best_shape=shape;best_pc=pd.copy();break
                 # Separate the true offending stations rather than simply
                 # shrinking the time grid on every subsequent exchange.
                 extra=np.array(geometry_test['focal_extrema'])
@@ -219,7 +239,7 @@ def main():
     result=dict(parent=receipt['input'],projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,free_initial_change=float(abs(accepted[0]-I).max()),
         control_min_eigen=float(np.linalg.eigvalsh(accepted).min()),
         control_max_eigen=float(np.linalg.eigvalsh(accepted).max()),geometry_initial=base,
-        geometry_final=g,work_begin=start,work_final=best,definition_relative=defmax,
+        geometry_final=g,work_begin=start,work_final=best,start_validation=start_check,final_validation=best_check,definition_relative=defmax,
         definition_lower=deflower,held123=held,mean_area_window=[min(area),max(area)],
         changed=bool(np.any(accepted!=ctrl)),exchanges=len(trials),elapsed=time.monotonic()-tic)
     np.savez_compressed('complete-torus-directional-contraction-with-both-initial-and-terminal-shapes-free.npz',
