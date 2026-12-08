@@ -12,7 +12,7 @@
 
 已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
 
-此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#86自00:50 UTC无新增。
+此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#84新4b0f8ac9 R1 8ed80bd1评论已读：固定p^a actual Bockstein损失分布，无横向非零，全文未当已核黑盒。#86截至本轮仍无新增。
 
 固定 $k=\mathbf Q(\sqrt{-30003})$ genus模型、原dyadic向量、960嵌入、旧period=0归c9c9d1e4 R17。4ec5e805 R13/R14惯性one-support primitivity，R62/R64 finite-depth非零到通常完整primary有限，R102 d553fee0原canonical odd Xi，421b40 R29 1d904222单cyclic Robert norm：均已读归先，不另认领。
 
@@ -38,7 +38,9 @@ R83/R89同一MW bivector Gamma给split finite时2vGamma=length Sha、无限时Ga
 
 第32局部补证：第32的实际p普通商再精确定位：KLZ8.1.7的F^{--}零经去面与四δ整除仍为零，因其Fr−1在每coefficient quotient为unit。两weight-one p-refinement依次选原E137或E219的étale商，对应该曲线分量已满足研究处usual；这是两个各自的全球类，未断同一类两分量均usual。最后一角的上层实际unram有限读数为h_q B₀，h_q=(q+1)/p^a，B₀为下方divided singular读数；通常corestr在此finite线上乘p^a，不能从低三角类直接推上层非零。
 
-第34：[原双角CT的线性窗口](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)。full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
+第34（c49ca5f6、评论7505146522）：[原双角CT的线性窗口](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)。full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
+
+第32两refinement补证：两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
 
 ## 实际同步与提交
 

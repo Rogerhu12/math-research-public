@@ -329,3 +329,10 @@ BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：
 full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
 
 [完整证明](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)；[原窗口归先与成本边界](notes/the-linear-original-cusp-window-and-its-integral-coefficient-20261208.md)。
+
+
+### R57第三十二整比较补证：两refinement共同坐标和真实参考类因子
+
+两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
+
+[完整证明及附段](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)；[原文、归先与边界](notes/the-two-integral-refinement-coordinates-and-the-reference-class-20261208.md)。
