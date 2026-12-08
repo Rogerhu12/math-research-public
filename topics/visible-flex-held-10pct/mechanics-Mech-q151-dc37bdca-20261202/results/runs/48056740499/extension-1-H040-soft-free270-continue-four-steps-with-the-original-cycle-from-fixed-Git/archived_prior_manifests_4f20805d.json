@@ -1,0 +1,8 @@
+{
+  "source_commit": "5e921017a4c9e8b096d2f2798434763b3cfaf5d6",
+  "retained_current_manifest": "results/runs/48056740499/extension-1-H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2983,
+  "tracked_directory_before_bytes": 199828004,
+  "registry_sha256": "df672a566b77bc90fad989b18119429162c8af69ab190488e207649ef5650834"
+}
