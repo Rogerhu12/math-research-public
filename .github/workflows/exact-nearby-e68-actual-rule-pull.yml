@@ -58,5 +58,7 @@ jobs:
           print('E68_EXISTING_TEXT_LOG_CANDIDATES',json.dumps(sorted(candidates,key=lambda row:row['size'],reverse=True)[:16],sort_keys=True),flush=True)
           phase=[row for row in blobs if row['path'].startswith('data/phase_ring_continuation/') and row['size']>100000]
           print('E68_OLD_GENERATED_PHASE_DATA',json.dumps(sorted(phase,key=lambda row:row['size'],reverse=True)[:12],sort_keys=True),flush=True)
+          large=[row for row in blobs if row['path'].startswith('data/') and row['size']>50000]
+          print('E68_LARGE_DATA_METADATA',json.dumps(sorted(large,key=lambda row:row['size'],reverse=True)[:60],sort_keys=True),flush=True)
           if size>200000000: raise RuntimeError('Topic size exceeds the current rule')
           PY
