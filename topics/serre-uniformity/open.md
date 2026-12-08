@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-full-pole-multiplicities-outside-a-moving-ring-class-range**（已证明）：[完整证明](results/R2119-full-pole-multiplicities-outside-a-moving-ring-class-range.md)。原全部分母乘重w_r=v_rG log r：BEG binary Th2.5给任变化真pole集的有效H_out+C₀≥H/[c^s(R∏log r)^6]，C₀仅五form。无S的fullN共同Tate±1使split极π=±1+Nβ，#≤R者≪1+√R/N+R/N²，inert仅r=−1(N)，得全质量tail和N/N²尺度增长cutoff。实际F_r普通order f_r只按distinct f付一次log|W_f(F)|，联立得低order外真质量≥H^{1−δ}，可同时扣inert窗口；绝不以v_rW上界v_rG。Feldman有效给2H≤h(J)≪1+H；fixedS,y外真实分母质量≥(1/9−ε)h(J)−O（无效常数另标）。bounded-loss M*接入全部原p任高层，S/large-p/flat假设在相应式中明确。
+
 **R2119-a-common-elliptic-companion-after-bounded-loss-at-all-original-prime-powers**（已证明）：[完整证明](results/R2119-a-common-elliptic-companion-after-bounded-loss-at-all-original-prime-powers.md)。原所有p^h（含固定p任高层、非flat系数p）D_{p^h}⊂S：以配对字段norm显式清Hecke幂等元得整数C_S，log(2C_S)≪(2radS)^A。规范M*=M/gcd(M,C_S)>1时同一个非CM rational F满足B[M*]≅F[M*]且在每个真pole good；M*=1则M|C_S。全部迹一次投影、有限nebentype精确消除、三个好prime见证避两p、真实惯性/∆指数支付共同F。保全同一split pole joint ring-class整数，固定S的r≫M²(log M)^{2−ε}不再丢小p高层；可变D²(1+√r gcd(M,C_S)/M)≫(log M)^{1−ε}，若D≤(loglog(3M))^κ则同一原全M的逐split pole界绝对有效。全inert及任大D仍未排。
 
 **R2119-weight-two-selmer-deformations-and-squared-jacobian-orders-at-all-original-poles**（已证明）：[完整证明](results/R2119-weight-two-selmer-deformations-and-squared-jacobian-orders-at-all-original-poles.md)。去前条p∤D_{p^h}限制：原B在系数p乘性时真Tate矩阵属于Wiles weight2 Selmer，2处有限κ（order|8,cond|32）支付最小A/B/C并用2.17去全部辅助局部限制。L=2^20 rad(S)²的全Γ₁ Hecke给完整M整除非零∏_{ζ⁸=1}H_q(ζ(q+1))，任何S外真坏q（含d/实际probe）。每个原split/inert pole r均有M²|#J₁(2^20 rad(S\{r})²)(F_{r⁸})；系数flat全层改J₀/平方域。原Artin商使T²/(Frob^a−1)满到(O/P)²，按O-length再整体H¹精确整除，未把prime-power system强作单一零特征form。S仍可无界。

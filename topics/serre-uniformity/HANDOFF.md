@@ -23,3 +23,16 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：polemass
+
+**R2119-full-pole-multiplicities-outside-a-moving-ring-class-range**（已证明）：[完整证明](results/R2119-full-pole-multiplicities-outside-a-moving-ring-class-range.md)。原全部分母乘重w_r=v_rG log r：BEG binary Th2.5给任变化真pole集的有效H_out+C₀≥H/[c^s(R∏log r)^6]，C₀仅五form。无S的fullN共同Tate±1使split极π=±1+Nβ，#≤R者≪1+√R/N+R/N²，inert仅r=−1(N)，得全质量tail和N/N²尺度增长cutoff。实际F_r普通order f_r只按distinct f付一次log|W_f(F)|，联立得低order外真质量≥H^{1−δ}，可同时扣inert窗口；绝不以v_rW上界v_rG。Feldman有效给2H≤h(J)≪1+H；fixedS,y外真实分母质量≥(1/9−ε)h(J)−O（无效常数另标）。bounded-loss M*接入全部原p任高层，S/large-p/flat假设在相应式中明确。
+
+核验：root完整18867；global §§1–2、kummer §§3–4独审；root原推fullN共sign数格并亲读BEG2.4/2.5、Feldman原文。新§5高度与M*量词逐项核，effective与ineffective常数分开。
+
+
+正在核新原分支：global源7554fb095c3baafcb71ac8fde47429ccfca3a5e0（25217字符）从孤立p≡1(12)、k属六个类数一域恢复未标二挠的实际CM各层，root尚在全文/原Hecke依赖复核；两代理已全文读。另代理继续所有实际M的惰pole算术筛，不把密度视作绝对uniformity。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -43,3 +43,8 @@
 原所有p^h（含固定p任高层、非flat系数p）D_{p^h}⊂S：以配对字段norm显式清Hecke幂等元得整数C_S，log(2C_S)≪(2radS)^A。规范M*=M/gcd(M,C_S)>1时同一个非CM rational F满足B[M*]≅F[M*]且在每个真pole good；M*=1则M|C_S。全部迹一次投影、有限nebentype精确消除、三个好prime见证避两p、真实惯性/∆指数支付共同F。保全同一split pole joint ring-class整数，固定S的r≫M²(log M)^{2−ε}不再丢小p高层；可变D²(1+√r gcd(M,C_S)/M)≫(log M)^{1−ε}，若D≤(loglog(3M))^κ则同一原全M的逐split pole界绝对有效。全inert及任大D仍未排。
 核验：root/height完整21294全文独核。root核pair-field norm整插值、O/p^h估值、allg同component、三见证同F、C2好化及M*=1边界；直接level-one valence支付depletion系数界，原R=T及height主要来源已亲读。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-full-pole-multiplicities-outside-a-moving-ring-class-range.md完整证明及五表同步。
+原全部分母乘重w_r=v_rG log r：BEG binary Th2.5给任变化真pole集的有效H_out+C₀≥H/[c^s(R∏log r)^6]，C₀仅五form。无S的fullN共同Tate±1使split极π=±1+Nβ，#≤R者≪1+√R/N+R/N²，inert仅r=−1(N)，得全质量tail和N/N²尺度增长cutoff。实际F_r普通order f_r只按distinct f付一次log|W_f(F)|，联立得低order外真质量≥H^{1−δ}，可同时扣inert窗口；绝不以v_rW上界v_rG。Feldman有效给2H≤h(J)≪1+H；fixedS,y外真实分母质量≥(1/9−ε)h(J)−O（无效常数另标）。bounded-loss M*接入全部原p任高层，S/large-p/flat假设在相应式中明确。
+核验：root完整18867；global §§1–2、kummer §§3–4独审；root原推fullN共sign数格并亲读BEG2.4/2.5、Feldman原文。新§5高度与M*量词逐项核，effective与ineffective常数分开。
+实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
