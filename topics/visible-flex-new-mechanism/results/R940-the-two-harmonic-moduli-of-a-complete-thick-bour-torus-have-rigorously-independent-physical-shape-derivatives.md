@@ -44,3 +44,22 @@ It suffices to examine $R\le1.1$. Since $\det H_j=1$ and $H_j\preceq V_j$, its s
 | $1/2,1$ | $392.443$ ppm |
 
 For the initial and terminal phases the lower bound before rounding is $1624281640537866978995486667421/1946892554432676622403877017668963$. The physical equal-area scaling preserves it. The uniform .48 upper estimate for the [specified registered family](R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md) and this arbitrary-registration lower bound describe the same physical images. The two estimates leave a substantial interval. Run 48074710121, job 147506500677, artifact 16174450930, SHA-256 `68a316be99b0bd6a0350c697ef820c5e9f23ff774de3f9e1fe4e38510c9b215a`.
+
+## The physical period map is a submersion throughout the complete interval
+
+For the eight-step physical family let $J(t)$ denote the $2\times5$ derivative of $(H_{00},H_{01})$ in the five fixed symmetric trace-free ambient directions. Run 48073230583 proved $\operatorname{rank}J(t)=2$ for every $0\le t\le1$. The 68 closed time slabs were covered by 356 successful dyadic subintervals. On each one, the absolute determinant of a fixed pair of columns exceeded .00011774584 throughout the subinterval. Every spatial knot rectangle was integrated at the same time. The least reported outward lower endpoint was .00011774584317372666, and no time interval remained unresolved.
+
+Here is the error bound used to avoid cancellation in the trial energy. Let $D$ contain the two fixed-period trial forms, and let $P$ be any symmetric constant $2\times2$ matrix within a time subinterval. The columns of $Q=(\operatorname{cof} D)P$ are divergence free by equality of mixed derivatives of the two trial potentials. For $w_i=D_i-D_{*i}$, write $e_i=\int w_i^TCw_i$. Since $w_i$ is exact and both $Q_i$ and $CD_{*i}$ are divergence free,
+$$
+ e_i=\int w_i^T(CD_i-Q_i)
+ \le\sqrt{e_i}\left(\int (CD_i-Q_i)^TC^{-1}(CD_i-Q_i)\right)^{1/2}.
+$$
+The flux residual therefore encloses $e_i$ even if the chosen constant matrix gives a coarse approximation to $H$. With $a_i=(u_i)_x X_y-(u_i)_yX_x$, $n=(X_x\times X_y)/J_X$, its integrand for column $i$ is
+$$
+ \frac{|P_{0i}a_1-P_{1i}a_0-n\times a_i|^2}{J_X}.
+$$
+This expression and the six physical energy derivatives were integrated by directed spatial quadrature on the actual time intervals. The trial potentials interpolate the stored endpoint coefficients. The differentiated Bernstein nets at each endpoint are combined only after spatial differentiation. The 11 integrands include the three trial energies, the six physical response entries and both flux residuals. The resulting bounds on $e_i$ enter the earlier derivative error estimate. Choosing a different certified column pair on adjacent intervals is legitimate because the five-dimensional set of prescribed deformation directions is fixed.
+
+The compact time interval consequently has a genuine uniform prescription neighborhood. Take the continuous right inverse $R_t=J(t)^T[J(t)J(t)^T]^{-1}$. In the two-parameter family of physical strains with coefficient $R_t v$, the derivative of the period map at $v=0$ is the identity at each time. The physical family is continuous in its spatial $C^2$ norm, and the derivative with respect to $v$ is continuous uniformly for small $v$. The parameter-dependent inverse function theorem gives one positive radius for all times. Every continuous prescribed pair of period functions inside this uniform neighborhood of the original period curve has a continuous physical realization. A subsequent isotropic scale imposes any nearby positive area function exactly. These changes can be made uniformly small, preserving strict geometry margins of the particular reference family where required. Constant initial periods throughout the entire interval require a quantitative inclusion of that target inside the prescription neighborhood. Equality of the complete area density in one conformal chart remains an additional requirement.
+
+The computation used job 147501327068 and artifact 16175175187, SHA-256 `804c21e1f99cb1920b2b409bae134e1efa5fe1b1336289c4d4973aa01810c4df`.
