@@ -4,7 +4,7 @@ import {currentCompactBankTape} from './2026-12-08-e68bc6c3-R596-compact-signed-
 const read=n=>readFileSync(new URL(n,import.meta.url),'utf8');
 const md=JSON.parse(read('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json'));
 const rows=currentCompactBankTape(md,read('./2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs'));
-function schedule(){
+export function schedule(layout=false){
 const T=(...v)=>v.map(I).reduce(mul,U),A=(...v)=>v.map(I).reduce(add,Z),D=(a,b)=>div(I(a),I(b)),upper=x=>x[1],lower=x=>x[0],up=x=>toFloat(x)[1],low=x=>toFloat(x)[0];
 let number=0,minLo=I(1e6),maxHi=Z,maxCond=Z,maxDelta=Z;const retained=[];
 for(const [l,r,dc,ds,dg,dv] of rows){
@@ -16,7 +16,7 @@ for(const [l,r,dc,ds,dg,dv] of rows){
   if(upper(T(2,loss))>lower(dlo))continue;
   const lo=sub(dlo,loss),hi=add(dhi,loss),k=D(hi,lo);
   number+=Number(cd(sub(I(r),I(l))[1]*BigInt(2**p),ONE));if(lo[0]<minLo[0])minLo=lo;if(hi[1]>maxHi[1])maxHi=hi;if(k[1]>maxCond[1])maxCond=k;
-  const e=A(dc,T(2,ds,b),T(dg,sq(b)),T(dv,sq(q)));if(e[1]>maxDelta[1])maxDelta=e;retained.push([i,p,low(lo),up(hi),up(k),up(e)]);used=true;break;
+  const e=A(dc,T(2,ds,b),T(dg,sq(b)),T(dv,sq(q)));if(e[1]>maxDelta[1])maxDelta=e;retained.push(layout ? [l,r,p,low(lo),up(hi),dc,ds,dg,dv,up(dhi),up(sm),up(gm),up(vm)] : [i,p,low(lo),up(hi),up(k),up(e)]);used=true;break;
  }
  if(!used)throw Error('no local contraction');
 }
