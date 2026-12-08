@@ -1,27 +1,30 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1402，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定二元组 \(D:y^2=x^3-648,\ D':y^2=x^3-200\) 已给出三种可以逐素数证明的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1405，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定二元组 \(D:y^2=x^3-648,\ D':y^2=x^3-200\) 已给出三种可以逐素数证明的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
 1. 在 R1390 所指定的分裂射线，证明有无穷多个 \(p\) 各存在一层 \(n\) 使完整的 Gross 点加权和 \(S_{p,n}\not\equiv0\bmod p^n\)。等价的一阶条件是该素位原环面周期的 \(R_p'(0)\ne0\)，也就是同一普通 theta 测度在单位群上的对数矩非零。层数可以随 \(p\) 改变，导数可以有任意有限的正估值。[R1390](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md) · [R1399](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)
 2. 对 \(p\equiv11\bmod12\)，令 \(\ell=(p+1)/6\)。在无穷多个这样的 \(p\) 证明式 \(-[u^\ell]V_1B^{72}h/A^2\) 模 \(p\) 非零。\(A,B,h\) 和 \(V_1=u^{12}P_1(1/u)\) 都是固定原有理系数级数，\(V_1\) 从 \(7u\) 开始。右式一旦非零，原曲线 \(D\) 的临界值 \(H_D(p+1)\) 估值恰为二。同一主题下，原两型对角比较还允许在每个素数使用不同的一层 \(k\)：只要实际比值 \(H_D(kd_p)/H_{R_0}(kd_p)\) 的估值小于 \(4(1+v_p k)\)，即得该素数通过，其中 \(d_p=p-(\frac{-3}{p})\)。[R1401](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md) · [R1374](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md) · [R1375](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)
-3. 在同一类分裂素数中，对任意给定有限集合 \(T\)，找到一个与 \(T\) 不交的有限非空集合 \(S\) 和一组深度 \(\mathbf k\ge2\)，使 \(D_*^2(\prod_{p\in S}\bar\pi_p^{k_p+1})J^\circ_{\mathbf k}\) 在 \(\mathcal O_K[G_{\mathbf k}]\) 中不整。R1402 证明这给出 \(S\) 中至少一个原导数非零。等式在同一个固定域 \(K=\mathbf Q(\sqrt{-3})\) 成立，反侧分母和各个 Euler 因子均已计入。目前的范数及复绝对值界与非零整群环系数相容。[R1402 完整证明](notes/2026-12-08-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)
+3. 在同一类分裂素数中，对任意给定有限集合 \(T\)，找到一个与 \(T\) 不交的有限非空集合 \(S\) 和一组深度 \(\mathbf k\ge2\)，使 \(D_*^2(\prod_{p\in S}\bar\pi_p^{k_p+1})J^\circ_{\mathbf k}\) 在 \(\mathcal O_K[G_{\mathbf k}]\) 中不整。R1402 证明这给出 \(S\) 中至少一个原导数非零。等式在同一个固定域 \(K=\mathbf Q(\sqrt{-3})\) 成立，反侧分母和各个 Euler 因子均已计入。目前的范数及复绝对值界与非零整群环系数相容。[R1402 完整证明](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)
 
 在分裂处，R1392 的两张固定表还可直接检验 \(D'\)，即使同一素数处 \(D\) 的导数为零也适用。两个原秩二行若在无穷多个不同素数处至少一行通过，即有一条固定曲线在无穷多个素数处通过。已证 \(D\) 的通常主部在 \(5,7,11,13\) 有限，\(D'\) 在 \(7,11,13\) 有限。[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md) · [R1387](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
 ## 固定二元组的联合首数位
 
-R1403 源稿已从实际五进旧型求得第二条分子：同一 \(u,A,B,h\) 下使用 \(V'_1B^{120}\)，且 \(V'_1(u)=35u+O(u^2)\)。对每个适用的同一惰素 \(p\equiv11\bmod12\)，令 \(\ell=(p+1)/6\)。如果
+R1403 已从实际五进旧型求得第二条分子：同一 \(u,A,B,h\) 下使用 \(V'_1B^{120}\)，且 \(V'_1(u)=35u+O(u^2)\)。对每个适用的同一惰素 \(p\equiv11\bmod12\)，令 \(\ell=(p+1)/6\)。如果
 \[
  \left([u^\ell]V_1B^{72}h/A^2,\ [u^\ell]V'_1B^{120}h/A^2\right)
                   \ne(0,0)\quad\text{于 }\mathbf F_p^2,
 \]
-则 \(D,D'\) 中至少一条在这个 \(p\) 有整个通常主部有限。是否有无穷多个这样的 \(p\) 尚未证明。相同参数给出了两个可以一起检验的系数；极化次数不同，现无已知可逆 Frobenius 矩阵把它们识别为必须有一个非零的两项。[第二行、参考和同位比较](notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
+则 \(D,D'\) 中至少一条在这个 \(p\) 有整个通常主部有限。是否有无穷多个这样的 \(p\) 尚未证明。相同参数给出了两个可以一起检验的系数；极化次数不同，现无已知可逆 Frobenius 矩阵把它们识别为必须有一个非零的两项。[第二行、参考和同位比较](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
+
+R1405 在全部 27 项上给出的混合首位只读同一个 \(D'\) 原首位。交换三进投影所见的两对秩零中央贡献在权零相消。要用新曲线扩充原二元组，仍需同时证明其有理秩至少二、保留完整旧特征，并把通常有限性接到相应的物理数位。[二元比较及完整投影](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
 
 ## 已确立的边界
 
 - 惰素上的高中心值、密度一的有限角色非零以及秩零参考的单位性，分别控制特征零值、移动的角色或另一条曲线。原条件需要同一指定素位上秩二分子的估值上界。R1397 给出的有理平方 \(H_D(6k)=2r_k^2\) 消除了平方根的系数域歧义，未限制 \(r_k\) 在原位置的赋值。[R1397 及同号补篇](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)
+- R1404 的同一物理嵌入给出所有有限层非零的 \(\mathcal B_{p,k}\)，误差至少被 \(p^{2k}\) 整除。纯野轨道给出完整同源范数缺陷和校正后的迹同余。目前缺少在无穷多个 \(p\) 对同一物理位证明 \(v_p(\mathcal B_{p,k})<2k\) 的某一层。所有有限层的线性独立性与极限为零相容。[完整普通矩及补证](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)
 - 对面 CM 射线上的各个有限层系数已由固定扭点给出。每个系数都是单位，也可能在带标签的对数和中抵消。R1401 的 \(\rho\) 具有完整的椭圆单位范数关系；原子层标签经 \([\pi]\) 旋转后才对应乘法范数的父点。普通测度的父点及其参考质量仍须保留。[R1400 及同号补篇](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md) · [R1401 及同号补篇](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)
 - 高斯固定曲线的原二维导出类、\(\mathbf Q(\sqrt{-7})\) 的 \(\pm506\) 两原系数及 \(E_{24}\) 的固定 Brauer 坐标，都是独立的充分条件。它们分别还需在无穷多个素数控制指定原类的首导数、整除深度或非零性。[三个入口与证明索引](open.md)
 - 相邻 \(E_{137},E_{219}\) 课题第一会话的第 62 项，已在原局部像中扣除秩二基线，得到增量整格的零化整数 \(\log D_H^{\rm inc}=\tfrac12 H\log H+O(H)\)。该会话仍需证明某个原类的素数支撑无界。这条结果适用于相邻高斯曲线，对这里固定的立方行尚无原类比较。[相邻会话提交](https://github.com/Rogerhu12/math-research-public/commit/4b8fc17d)
