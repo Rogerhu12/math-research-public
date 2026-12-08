@@ -17,3 +17,9 @@
 实际同步：2026-12-08 17:36:01 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e97f2b29dedb1d17aab0527169a5a04784a3f183**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 17:36:12 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0b40ffaa0bea8c186474bc0f194bd25728e37558**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1427：两个秩一 Gaussian 补全的原始惯性增广非零
+
+对固定 E405、E10125，证明所有充分大的好惯素数处原始有界 signed 商的增广非零；完整证明保留深三球模 p 检测、辅助环类轨道和同一局部 signed 生成元下的有界全函数比较。尚不等于原秩二非线性测试的非零。[完整证明](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md)。
+
+实际同步：2026-12-08 17:36:22 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6931f6bf8e011d1adf98fdaa23d69d53f0105462**；相对前次已读提交，根 README 与本课题 README diff 均为空。

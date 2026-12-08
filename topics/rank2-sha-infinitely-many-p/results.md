@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1427（两个秩一 Gaussian 补全的原始惯性增广非零）**。对固定 E405、E10125，证明所有充分大的好惯素数处原始有界 signed 商的增广非零；完整证明保留深三球模 p 检测、辅助环类轨道和同一局部 signed 生成元下的有界全函数比较。尚不等于原秩二非线性测试的非零。[完整证明](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md)。
+
 - **R1426（同号角族全盘消失与同一原始 theta 对的两个半首导）**。已证同一原始 theta 对的同号角族整个野圆盘投影为零，两个单对数投影各自精确给出原首导的一半；无须额外二次范数掩码，原首导非零仍未证。[完整证明](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)。
 
 - **R1425（两个原导数的指定genus因子及四个严格非零伴随中央值）**。指定Λ_i=Ω_iχ5并在同一2/3/5真实旧型中证明其出现，四个完整primitive中央值由有理区间AFE严格为正。每个原行可选固定primitive pair，其两个projective系统统一为χ5|K与Ω_A²χ5|K；给出conductor5δ、level225的显式order8射线角色。A0的所有quadratic旁角色均排除。两行只在tensor表示层相差−8扭曲，保留原旧向量与所有常数；无穷p的原首导非零仍开。[完整证明](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)。
