@@ -531,3 +531,44 @@ Only the completed administrative inventory and archival formatting catalog chan
 These five files change42767B to16633B, saving26134B before this ledger and HANDOFF/log updates. The root independently executed complete restoration against all five actual fixed-commit files: inventory24294B/blob83d657647323677af99c17b24d87c81227a6a21e; full catalog30602B/blob46c24962427f690606a49c6a90daaf7b8bc77993; intermediate catalog18969B/blobbea061a4c894d5315a2f76d63d0f5a527a036563. All SHA-256 values match the helper table and every restored byte matches the original. Original inventory mode and ordinary JSON passthrough pass; a same-length alteration4610→4611 is rejected. Removing only the new imports/identifier branches reproduces both old readers byte for byte.
 
 The inventory restores all64 ranked rows, its zero-length exception and complete-scan totals. The catalog restores all48 candidates,44 changed/four unchanged rows, original195786B accounting and every original scientific status, including missing or nonterminal states. Reproduction drivers retain their whole original catalog via the established restoration interfaces. No scientific completion follows.
+
+## 2026-12-08 twelve additional ended formatting catalogs and their duplicate protocols
+
+Only twelve completed formatting catalogs, their twelve explanatory notes and the two existing restoration helpers change. All actual scientific JSON files, numerical arrays, source programs, parameters, requests, workflow triggers, budgets, failures and pending states remain unchanged. The exact preceding catalog/note bodies are retained at `be6684134952b6e97362d8b801c29481af0cbb37`; the two helpers' preimages are the first verified restoration batch merged at `11a8ef2a8c12c82ff1f7a2322b1acd5bd05c76c4`.
+
+The helper accepts only twelve additional literal Git identifiers. It verifies the entire old packed catalog before reading its original/intermediate identities, then verifies the requested complete body by bytes, SHA-256 and Git SHA-1. Each original/current catalog remains at its old path with its explicit restoration command. All six actual reproduction entry points were read in full: each calls `historicalFormatBytes` before parsing the map, so every subsequent original source check and output check receives the same whole original bytes. No guard is weakened.
+
+Root independently fetched all24 immutable original/intermediate bodies (486220B and283024B in total, each file below100000B), checked all complete identities and ran the real two-mode restoration through virtual Node. All24 modes match every original byte through both local Git-object and HTTP-fallback paths; the fallback performs48 fixed reads. Wrong identifier, wrong schema, corrupted packed body and corrupted final body are rejected. The preceding inventory/archive modes and ordinary JSON passthrough also pass unchanged. This is necessary compatibility verification of the changed readers, not a new scientific admission gate.
+
+Root read every retained and removed paragraph of the twelve notes. The compact notes identify their original historical date and retain each distinct scientific scope, budget, exclusion, failure and unknown state. In particular original03 and03b stay distinct; Run13/14 cancellation does not invent a final field; Run19's official success does not repair its normal-cost failure;20–24 unknown reasons and incomplete scientific returns remain unknown. Root restored six additional scope/budget paragraphs after review. Complete original commands, identities and repeated formatting explanations remain linked to the fixed whole notes.
+
+|Changed path relative to topic|Before bytes|After bytes|
+|---|---:|---:|
+|scripts/verified_ended_formatting_objects.mjs|2896|6114|
+|scripts/resume_20261126/restore_ended_format_catalogs.mjs|8765|8943|
+|computations/complete-delivery-json-lexical-format-delivery.json|9229|667|
+|computations/complete-ready-json-lexical-format-delivery.json|7787|555|
+|computations/complete-retention-json-lexical-format-delivery.json|3410|532|
+|computations/historical-notes-complete-json-lexical-format-delivery.json|4822|565|
+|computations/historical-numerical-results-json-lexical-format-delivery.json|8489|725|
+|computations/historical-reader-receipts-json-lexical-format-delivery.json|5008|651|
+|computations/historical-report-readback-json-lexical-format-delivery.json|12403|771|
+|computations/historical-source-plans-json-lexical-format-delivery.json|7843|688|
+|computations/terminal01-18-complete-followup-json-lexical-format-delivery.json|11175|702|
+|computations/terminal19-24-complete-followup-json-lexical-format-delivery.json|10445|700|
+|computations/historical-returned-source-metadata-json-lexical-format-map.json|3529|414|
+|computations/historical-source-receipts-json-lexical-format-map.json|3420|413|
+|notes/2026-11-28-complete-archival-metadata-json-lexical-format.md|6391|3358|
+|notes/2026-11-28-complete-delivery-json-lexical-format.md|6237|2695|
+|notes/2026-11-28-complete-ready-json-lexical-format.md|3962|2481|
+|notes/2026-11-28-complete-retention-json-lexical-format.md|3369|2124|
+|notes/2026-11-28-historical-notes-complete-json-lexical-format.md|3276|2429|
+|notes/2026-11-28-historical-numerical-results-json-lexical-format.md|4816|2636|
+|notes/2026-11-28-historical-reader-receipts-json-lexical-format.md|2406|1802|
+|notes/2026-11-28-historical-report-readback-json-lexical-format.md|6458|4016|
+|notes/2026-11-28-historical-source-plans-json-lexical-format.md|4494|2002|
+|notes/2026-11-28-historical-source-receipts-returned-json-lexical-format.md|4926|3282|
+|notes/2026-11-28-terminal01-18-followup-json-lexical-format.md|3464|2212|
+|notes/2026-11-28-terminal19-24-followup-json-lexical-format.md|3838|2572|
+
+The26 functional/documentation paths total152858B before and54049B after:98809B saved before this ledger and accompanying HANDOFF/log updates. The candidate103765B figure is superseded by this more conservative reviewed version. Earlier retired paths are not counted again.

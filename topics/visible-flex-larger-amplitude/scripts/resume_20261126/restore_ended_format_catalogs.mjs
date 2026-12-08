@@ -7,7 +7,7 @@
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
-import {verifiedFormatting} from '../verified_ended_formatting_objects.mjs';
+import {verifiedFormatting,verifiedAdditionalCatalog} from '../verified_ended_formatting_objects.mjs';
 const topic = 'topics/visible-flex-larger-amplitude/';
 const repository = 'Rogerhu12/math-research-public';
 
@@ -132,6 +132,7 @@ function expandReviewedScope(catalog, before) {
 
 export async function historicalFormatBytes(bytes, intermediate = false) {
   const catalog = JSON.parse(bytes.toString('utf8'));
+  if(Object.hasOwn(catalog,'whole_formatting_catalog')) return verifiedAdditionalCatalog(catalog.whole_formatting_catalog,catalog.schema,intermediate);
   if(catalog.whole_formatting_record==='archive/5b690226073ab8fe0a715969c83e8d30644177fe' && catalog.schema==='complete-archival-metadata-JSON-lexical-whitespace-format-v1') {
     const packed=JSON.parse((await verifiedFormatting('archive','packed')).toString('utf8'));
     const stage=intermediate?'intermediate':'final';
