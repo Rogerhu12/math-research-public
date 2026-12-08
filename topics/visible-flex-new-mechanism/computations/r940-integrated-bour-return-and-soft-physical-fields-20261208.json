@@ -1,5 +1,5 @@
 {
-  "entry": "physical_area.py",
+  "entry": "reduce_initial.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -24,11 +24,15 @@
     "physical_area.py": [
       "scripts/r940_solve_the_real_complete_area_with_moving_physical_return_radii_and_recheck_the_whole_bour_torus_geometry.py",
       "8182662fae849d30d02fd0f8bff61f762451d3af"
+    ],
+    "reduce_initial.py": [
+      "scripts/r940_contract_the_true_initial_diameter_of_the_equal_area_bour_family_by_an_area_projected_world_shape_program.py",
+      "395ba7b933b5ced448a99153ddf119df43973686"
     ]
   },
   "previous": [
-    16145530638,
-    "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
+    16149940350,
+    "0d8b06a76cafad703b6629dbba841f5fd268ffe94b348ae1b9d838d0a04f52fd"
   ],
-  "subject": "Release the actual return radius and wide physical cross-section of each Bour torus, solve its whole area, and independently measure nonlinear area, curvature, ball pairs, macro and the residual full metric. Correct the held-pitch array syntax. Previous invocation stopped at parse time with zero science."
+  "subject": "Shrink the actual initial diameter with freely moving world coefficients on the equal-area branch, maintain the full area implicitly, and recheck all physical signs in fifteen cases."
 }
