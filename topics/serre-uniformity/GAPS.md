@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-infinite-place-and-prime-support-of-ring-class-values**（已证明）：[完整证明](results/R2119-the-infinite-place-and-prime-support-of-ring-class-values.md)。原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。
+
 **R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant**（已证明）：[完整证明](results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md)。任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
 
 **R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics**（已证明）：[完整证明](results/R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics.md)。任一真实单素数q接近十个有理CM中心，含q=原p、q2/3、supersingular及全整倍指数：M_q/H≤w(1+1/p)2√(2m)/9+o(1)，最坏平方14112/15129<1。用任意局部根pair在原projective Nns的≤N(1+1/p)轨、各向异性polarization及非étale深度u−a的真实群同构，故J=j*±q^b与B≤Cq^b的有理版本全部真p^a及其积有效有界。只计同一q上各place，未把不同q轨直接相加。

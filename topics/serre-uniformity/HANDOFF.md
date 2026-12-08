@@ -8,13 +8,13 @@
 
 ## 最新已核与恢复
 
-13:37 V8重置后从main恢复五表与固定源，无未执行的重复发布。root已正式并immutable核同：高jet ed7dc491/blob03d62b23；ordinarycompanion56644787/blob e9ef9da3；generalordinary a73fe21e/blob4abe4f1b。更早splitcontent、barecubic、contactmass及全部旧结论沿逐字归档保留。latest实际pull公13:26:54、私13:32:55，三README同原blob；详细head在本次回执。
+13:37 V8重置后已从main恢复，全部正式逐字核同。最近singlecontact及qblock修订e32e8066，classpoly db5e0f76/immutable231e9284；本次arch正式。actual pull最新公14:01:02、私14:06:20 UTC，三README同原blob，完整head见回执。14:00:44 UNKNOWN候选e84bf53c未落main，已actual pull后fresh重建e32e8066，无待恢复写入。
 
 ## 当前推进与尚未覆盖
 
-root串行formal/五表，所有代理HOLD main。Qblock15330原源2ec7d15d已root/height全文，附root exact多项式证书和kummer真实primitive norm消费者已正式cb08699c6d5d08da35f7cc1081ece66cbb4a3a7a/immutable8dad8fb79f5f819cfe361d769ebbf6d6e94de580，本次同条补量词及实际e=0。singlecontact25018源6ff148976086f05ca87d217d9270902f5ae2531b已root/height/kummer全文通过，已正式e32e8066并immutable核同；classpoly14464源4910828eff4871b1fcd9d61cd3c44749541e1164已root/height/kummer全文通过，本次正式；arch26983源561e0d1b16c2b81004c7cedd59dcf8a3eb1ce1a8已root/global全文/kummer§5–6复核，待串行正式，不能预支。global/height回原五cubic，正写只沿固定A取高jet的异曲线det，已三方独核directional injectivity，但全文/可变k常数尚未完；kummer多支撑实际Kummer矩阵17287源10c4340a41c542cecdc6ba1071f748f70fc0d0f4已冻，待global/root全文审。不按CM中心重复计条。
+root串行formal及五表，所有代理HOLD main。arch26983源561e0d1b已root/global全文/kummer§5–6复核，本次正式；directional固定A高jet24086源332dd375已三代理全文通过，root全文核对中；三个接触轨24557源a8a0fbcc修订了固定Q2=Q/4与逐点Q*区别，代理全审/root待全文；Kummer多支撑矩阵17287源10c4340a已global/height全审/root全文中。新稿未正式前不能预支。
 
-[open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或完整无界反例族仍未完成。巨大scalar普通接触、任大I/primitive norm以及原全一般支仍须继续；fixed E/域/S有限不替代量词。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续，不以时长/环境/阶段结果停。
+[open](open.md)、[GAPS](GAPS.md)保留所有未付量词：一般输入支持可增长，方向法的素因子数下界仍需继续结合原G=Y^p。全体非CM E/Q绝对异常素界或完整无界反例族未完成；fixed E/域/S有限不替代量词。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续，不因时长、环境或阶段报告停。
 
 ## 新完成：qblock
 
@@ -43,6 +43,16 @@ root串行formal/五表，所有代理HOLD main。Qblock15330原源2ec7d15d已ro
 **R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant**（已证明）：[完整证明](results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md)。任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
 
 核验：14464源root/height/kummer全文独审；root直读Hedayat–Arpin–Scheidler Lem4.4，独立精确枚举23 reduced-form表、Norm19与单位、严格系数gap；primitive α modp非标与Galois同一q轨逐项付。
+
+
+本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：archcontact
+
+**R2119-the-infinite-place-and-prime-support-of-ring-class-values**（已证明）：[完整证明](results/R2119-the-infinite-place-and-prime-support-of-ring-class-values.md)。原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。
+
+核验：26983源root/global全文、kummer§5–6独审；root直读Milne Prop4.3/Rem12.5，独核theta Haar积分/holomorphic Gaussian frame/每个maximal minor中心阶与11/123及D−15两素严格gap。
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
