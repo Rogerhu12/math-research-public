@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1349（两条秩二曲线在同一定四元数球上的四阶原比值）**。将固定 E−648、E−200 的两个原函数接到同一秩零 newform、同一判别式五四元数代数及同一真实球；两个实际秩零扭曲只作单位分母。完整第二矩非零可同时控制两曲通常主部，第三矩非零可控制至少一曲；所需跨素数非零仍未证明。[完整证明](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)。
+
 - **R1348（两个单素位 Bockstein 与固定高斯曲线的严格高度线）**。完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。[完整证明](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)。
 
 - **R1347（高斯权一交点的原循环 Beilinson–Flach 类）**。由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。[完整证明](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。

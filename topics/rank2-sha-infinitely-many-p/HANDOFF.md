@@ -45,3 +45,9 @@
 完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。[完整证明](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)。
 
 实际同步：2026-12-08 03:33:16 UTC，Actions run 47979694250 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e5060a3a559cccbbc9125b15f18a75d8b54cb79c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1349：两条秩二曲线在同一定四元数球上的四阶原比值
+
+将固定 E−648、E−200 的两个原函数接到同一秩零 newform、同一判别式五四元数代数及同一真实球；两个实际秩零扭曲只作单位分母。完整第二矩非零可同时控制两曲通常主部，第三矩非零可控制至少一曲；所需跨素数非零仍未证明。[完整证明](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)。
+
+实际同步：2026-12-08 03:33:19 UTC，Actions run 47979694250 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4561e7b19fd7089715ff49f6868a773be3d180d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
