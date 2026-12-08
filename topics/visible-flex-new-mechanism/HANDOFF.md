@@ -30,7 +30,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## B global：整球Green检验与真实几何
 
-[14个实物步与固定细肩](results/R940-five-further-whole-sphere-pressure-steps-are-retained-while-the-fine-shoulder-is-fixed-for-independent-mesh-refinement.md)。48028958062/art16154652494从9真增5，整闭 $J_S$ .02844925/.02669478，d9.267051，有限几何全过。原粗肩3次/1024角、细肩5次/2048角，价逐物记。旧三组系数已恢复，独立新点全固定细肩；[连续通量夹](results/R940-one-singular-primal-and-two-divergence-free-flux-comparisons-enclose-the-entire-closed-sphere-metric-defect.md)已实测双流，尚缺曲面有向价与冻结共同g。
+[固定细肩的第18物理球及独立曲域核](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。48037108389/art16158510082同一物连续4步，两离散整闭价至.02178509/.02025941，d9.287865。第14父独立曲域Q2在原三网外发现焦余−.00001278；两阶网的Green/共轭差3.94/4.30。第18新弧长材图按同一世界六迹重查全部焦足及d窗，再估完整软环通量与共同g。
 
 ## C exact jet extension
 

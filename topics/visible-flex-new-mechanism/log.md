@@ -440,3 +440,5 @@
 - The cropped rational torus has zero unresolved focal subpatches at radius 0.9482 after native 48038004484. Initial and first-event distant contacts use 49a9b5cc. The independent full-length original metric update accepted three steps in 48031894598. Its refined log peak is 0.1842694. [Verification and receipts](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
 
 - Native 48040551000 resolved the entire initial normal-foot product and all 47 first-contact products. The cropped rational torus now has complete reach ≥.9482 and positive macro margin. The common tensor remains obstructed. [Full result](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
+
+- 2026-12-08 10:37 UTC，全局B。48037108389返回同一物四真步达18；48037206563在14父的独立曲域站测到负焦余。两项回执及后续单物复核入口见[正文](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。

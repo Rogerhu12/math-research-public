@@ -129,3 +129,5 @@
 - [Quantitative displacement bounds for a fixed number of affine time chords](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md).
 
 - [All-time reach at least 0.9482 and both terminal displacement bounds for the fixed rational torus](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
+
+- [第18个真物理步、双Green价与新增负焦足](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。单物、两个PL测试及曲域独立核的适用范围见正文。
