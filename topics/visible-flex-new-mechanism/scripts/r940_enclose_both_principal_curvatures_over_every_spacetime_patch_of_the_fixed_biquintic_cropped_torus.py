@@ -127,11 +127,10 @@ def classify(net):
     return good,np.argmax(scores,axis=0),margin
 
 
-def solve_segment(p,q,phase,budget=1500000):
-    x=np.stack([derivative_net(p),derivative_net(q)],axis=2).reshape(-1,2,6,6,5,3)
+def solve_chunk(x,ids,budget=15000):
     # Digit 2*axis+side+1 records a bisection. Decisions use intervals;
     # comparison scores merely select the next direction.
-    ids=np.arange(len(x));paths=np.zeros(len(x),dtype=np.int64)
+    paths=np.zeros(len(x),dtype=np.int64)
     pending=[];visited=0;unresolved=[];levels=[]
     for depth in range(18):
         out=[];idout=[];ppout=[];done=0;min_margin=float('inf')
@@ -152,10 +151,35 @@ def solve_segment(p,q,phase,budget=1500000):
         levels.append([depth,len(x),done,float(min_margin) if done else None])
         if not out:break
         x=np.concatenate(out);ids=np.concatenate(idout);paths=np.concatenate(ppout)
-    return dict(phase=phase,visited=visited,unresolved=len(unresolved),levels=levels),unresolved
+    return visited,levels,unresolved
+
+
+def solve_segment(p,q,phase):
+    nets=np.stack([derivative_net(p),derivative_net(q)],axis=2).reshape(-1,2,6,6,5,3)
+    visits=0;levels={};left=[]
+    for k in range(0,len(nets),64):
+        v,details,unresolved=solve_chunk(nets[k:k+64],np.arange(k,min(k+64,len(nets))))
+        visits+=v;left.extend(unresolved)
+        for depth,count,good,margin in details:
+            a=levels.setdefault(depth,[0,0,None])
+            a[0]+=count;a[1]+=good
+            if margin is not None:a[2]=min(a[2],margin) if a[2] is not None else margin
+    return dict(phase=phase,visited=visits,unresolved=len(left),levels=levels),left
+
+
+def self_test():
+    # Constant control nets encode true tangents and second derivatives of
+    # a graph at its origin. They isolate the interval algebra at both signs.
+    test=np.zeros((4,2,6,6,5,3))
+    for i,k in enumerate([1.0,-1.0,1.070,-1.070]):
+        test[i,:,:,:,0,0]=.33;test[i,:,:,:,1,1]=.19
+        test[i,:,:,:,2,2]=k*.33**2;test[i,:,:,:,4,2]=k*.19**2
+    accept,_,_=classify(test)
+    if list(accept)!=[True,True,False,False]:raise ArithmeticError(str(accept))
 
 
 def main():
+    self_test()
     path=next(pathlib.Path('.').rglob('rational-cropped-moving-torus-node-jets-and-all-unresolved-rank-cells.npz'))
     z=np.load(path);J=z['J'];shard=int(os.environ['FOCAL_GROUP'])
     phases=np.array_split(np.arange(47),8)[shard]
