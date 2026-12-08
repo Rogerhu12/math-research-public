@@ -10,6 +10,8 @@ jobs:
   read_rules:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Partial clone, actual pull, compare the last read rules
         shell: bash
@@ -33,5 +35,16 @@ jobs:
           git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
           printf 'DEFINITION_RULE '
           git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
-          git ls-tree -r -l origin/main -- topics/visible-flex-larger-amplitude | awk '$2=="blob" {sum+=$4;n++} END {printf "TOPIC_BYTES %.0f\nTOPIC_BLOBS %d\n",sum,n}'
+          python3 - <<'PY'
+          import json,os,subprocess,urllib.request
+          sha=subprocess.check_output(["git","rev-parse","origin/main:topics/visible-flex-larger-amplitude"]).decode().strip()
+          url="https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1"
+          req=urllib.request.Request(url,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+          with urllib.request.urlopen(req,timeout=60) as response: data=json.load(response)
+          assert not data.get("truncated")
+          blobs=[e for e in data["tree"] if e["type"]=="blob"]
+          assert all("size" in e for e in blobs)
+          print("TOPIC_BYTES",sum(e["size"] for e in blobs))
+          print("TOPIC_BLOBS",len(blobs))
+          PY
           test "$larger_pull_code" -eq 0
