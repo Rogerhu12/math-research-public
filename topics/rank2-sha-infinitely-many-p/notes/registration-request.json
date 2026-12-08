@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9e3ebf41565c030c83b6fc479fef15b0904f458d",
+  "reviewed_commit": "710e36670edecffba024b761737a0cfb5001c80d",
   "entries": [
     {
-      "number": 1412,
-      "source": "notes/2026-12-08-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md",
-      "source_blob": "73719c91ba167fb8d65d19d3519e22c2b2175b51",
-      "result": "results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md",
-      "title": "原两行与三行Hermite行列式的联合五阶和九阶整门",
-      "summary": "三条固定原曲线的六对称rigidifier满足beta_d=d beta，完整短窗与无限尾给实际Newton函数的整Taylor估值。共同usual无限迫各原线性项精确为零；楔展开后两行p^5、三行p^9，带全部k进位的阶乘与二项修正以及72/360真实次数。证明在无穷研究素数至少一条行列式低于相应整除门仍待解决。"
+      "number": 1413,
+      "source": "notes/2026-12-08-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md",
+      "source_blob": "f12182642eb35a5f7a3067623bcf95714bd332fa",
+      "result": "results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md",
+      "title": "双原高二进向量的完整四乘积与偶极原检验",
+      "summary": "原degree72 D行精确给mass-centered 1/x检验；完整双高输入经2处反对称奇块、3处27项及5处真Gram收缩，留下两even和两odd产品，四个系数全非零。严格Actions证书证明三对rankzero中心质量各非零且精确相消；被2处杀掉的第五候选不保留。各高阶项仍须合算，未把原D bad条件分别传给三对rankzero。"
     }
   ]
 }
