@@ -300,3 +300,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五CM实际全N=原pole gcd，唯一2标记的primitive(X,Z)满足固定cubic F(X,Z)=W Y^{N/2}。GPP Th2以实际不变split field给任意同时变化primitive目标(u,v)的 N≪rad(6dF(u,v)(uZ−vX))^C，常数不依目标高。六真实有向contact线性块各需≥N^c的新ideal支持，归成三个互素Q块C−η、z、Cη/z，最后全k-split；不计旧全c4/c6支持界，不得绝对N界。
 核验：6fd62c9全文root/global独审；GPP刊p344 Th2、pp358–359(53)–(56) primary直接核，monic disc与双向分式保field、Y∈S退路、六块非cusp/互素/第三块split逐核。
 实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields.md完整证明及五表同步。
+全体原P(E)=∏p^{h_p}在两种实际K并存时完全去pole：P≤H₀^{3/2}D(H₀)≪εH₀^{3/2+ε}，H₀=20736∏_{s|UR}s(s+1)；至多一K簇>2√H₀，平衡cut再6/5。原r正侧辅助先去所有pole，全负/互补纤维DFT同level Sturm，逐奇次prime分配完整p^h，双pole真CRT付强化。任非Cartan aux r给P<H(T_r)，含13/17；r3非cube全P、cube除K3联合界。任大UR及单一同K仍未绝对完成。
+核验：最终25210源885e2736（仅比2b2c5cdb改display）root/global/kummer全文独审；Lemos/FL1.5/BMS8/Sturm原Th1、fixed13/17已核，finiteflat r3、DFT不增level、20736和两pole全层CRT及3/2、6/5代数逐核。
+实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。

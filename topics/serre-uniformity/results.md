@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields**（已证明）：[完整证明](results/R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields.md)。全体原P(E)=∏p^{h_p}在两种实际K并存时完全去pole：P≤H₀^{3/2}D(H₀)≪εH₀^{3/2+ε}，H₀=20736∏_{s|UR}s(s+1)；至多一K簇>2√H₀，平衡cut再6/5。原r正侧辅助先去所有pole，全负/互补纤维DFT同level Sturm，逐奇次prime分配完整p^h，双pole真CRT付强化。任非Cartan aux r给P<H(T_r)，含13/17；r3非cube全P、cube除K3联合界。任大UR及单一同K仍未绝对完成。
+
 - **R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level**（已证明）：[完整证明](results/R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level.md)。五CM实际全N=原pole gcd，唯一2标记的primitive(X,Z)满足固定cubic F(X,Z)=W Y^{N/2}。GPP Th2以实际不变split field给任意同时变化primitive目标(u,v)的 N≪rad(6dF(u,v)(uZ−vX))^C，常数不依目标高。六真实有向contact线性块各需≥N^c的新ideal支持，归成三个互素Q块C−η、z、Cη/z，最后全k-split；不计旧全c4/c6支持界，不得绝对N界。
 
 - **R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark**（已证明）：[完整证明](results/R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark.md)。同一原R=[m]S、m全部素因子≥41，每个n>1|m有互异r∤6Dn使同一S约化阶精确3n：负D给原J=0的三倍阶接触，正D经真3-isogeny给J=6912。全负sextic twists的primitive numerator估计用局部formal深与V–Y及1099点证书严格付清，split给全惰因子torsion和r≥(n_-−1)²；负D实际p的χK(r)=χM(r)。另保原EDS至多Z₀的互异六倍阶真pole，不混两种支持。
