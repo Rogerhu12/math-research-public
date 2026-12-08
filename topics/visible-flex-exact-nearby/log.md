@@ -7,3 +7,9 @@
 题外新增.github/workflows/exact-nearby-e68-{resolved-angular-observations,angular-observation-prices,r607-eight-force-tests,selected-material-interface,r607-south-physical-dtn,selected-interface-gram}.yml，分别fd0168b7/cd4a9147/090d18b1/cabbb232/d338f4f7/b2baaf64；只跑新消费者/必要新分面，母库24件原样续存16212781065。
 4新true face48150744730全成，355联合Gram48155100582继续（b80ea28c/f8f88d5f只修变量/输出类型）；南355试场已成但真图余待证，原负段两槽/DWR全剩角和真转点保留，不拿裸有号中心作全gap。
 20:31:15真pull@e2bcabad9ca8f2c63609980dc075206678774dc3双规同，403退避后恢复；4dfc4c18/5a475d02仅行政段与精确重复input副本净省42725B，全科学/失败/原schema可复原。完整前日志固定30fe50a7，后续按根规末尾追加。
+
+## 2026-12-08 21:13 UTC — Astra-exact-e68bc6c3-20261206
+R62388f3217d首次认证真南e355整压力列：对角(218.64255,218.73809)，353..363共11个真sign，完整H−1/3误6.481633；347..352及全finite仍开。a179990a补全52/50两真外图、100交叠/4119元，未把整圈界充全域八jet。
+负段新源6e5503a1→3c3b3bc4保1152cos、true根窗口、完整南pressure0..1099与两独立校准；run48162155350正反生成Bernstein试场，之后继续真连续残差/DWR。北帽和整元selected inverse并行接续。
+题外新增.github/workflows/exact-nearby-e68-{r607-south-conormal-witness,r607-south-angular-pressure,selected-segment-exteriors,r607-negative-wave-trials}.yml，分别5133700b/d2fd14dc/0597e6f8/38f9619d；均只读原数据并产新必要消费者，无原成功物理重算。
+a62a3970/9d87e112仅两份execution的精确重复receipt数组以原科学兄弟索引替代，逐字逆向恢复已核、净省76910B；21:00环境502/V8重置后从main恢复，未丢已推科学。实际pull和双规读至20:57:20@d2fd14dc已入台账，旧H完整固定9da4df4d。
