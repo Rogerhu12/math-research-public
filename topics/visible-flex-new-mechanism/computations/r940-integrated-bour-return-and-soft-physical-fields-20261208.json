@@ -1,5 +1,5 @@
 {
-  "entry": "poleproof.py",
+  "entry": "fullcheck.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -181,43 +181,55 @@
       "topics/visible-flex-new-mechanism/scripts/r940_deform_the_actual_closed_torus_in_twenty_three_ambient_quadratic_directions_while_preserving_the_two_marked_periods_and_equal_area.py",
       "08d80a57a547e9929cc06012ac089e12b6af8fdd"
     ],
-    "mobius.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
-      "1fac72dac501296700d148668bd1e47b906a2008"
+    "directed_hodge.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
+      "658567b2a298173796f1fcd3f56af26f8b5b0216"
     ],
-    "poleproof.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_every_quadric_map_and_exclude_the_ambient_inversion_pole_on_the_complete_continuous_harmonic_period_experiment.py",
-      "aac8a3e8bc6f5ec19ccd31b8d6de6edbf51e0484"
+    "continuum_response.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_harmonic_shape_response_on_entire_time_intervals_using_two_divergence_free_flux_trials_on_the_complete_closed_torus.py",
+      "bba288b60ddce83085c24e05e634b9869c6a6756"
+    ],
+    "newton_shapes.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_true_affine_newton_balls_for_identical_harmonic_periods_on_the_retained_full_quadratic_physical_tori.py",
+      "d8944152e6826f0423fc41a4006e9e9f28de872c"
+    ],
+    "union_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
+      "f0c9d6fa36490db70a023d38315cf77274a30929"
+    ],
+    "finite_cov.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
+      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
+    ],
+    "certified_response.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_harmonic_period_shape_derivative_of_the_complete_bour_torus_by_rigorous_energy_and_a_posteriori_corrector_bounds.py",
+      "0b632b82cb2d553225525160a4f2e6fb65e83c9a"
+    ],
+    "harmonic_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_whole_quadratic_torus_in_one_marked_harmonic_atlas_and_measure_the_density_left_after_matching_both_actual_periods.py",
+      "91ab6666c69417ccd5e16874755a0f3645d19964"
+    ],
+    "quartic.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
+      "a7fd6e991e53e54d50afb539537010af8b951036"
+    ],
+    "quarticproof.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
+      "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
+    ],
+    "fullcheck.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_a_continuous_exact_period_and_area_correction_to_the_quartic_family_from_the_retained_directed_integrals.py",
+      "24e2fbb393f53e4d17944a277138fb8cd5b4f28b"
     ]
   },
   "previous": [
-    16161484349,
-    "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
+    16177333076,
+    "6ec9e083ce48a0a5101b4d3fd244f8cec31e65b9d749f6277cd331d01ba69fd0"
   ],
-  "subject": "Certify the all-time orientation of the conformal tangent spheres on the actual quadratic family",
-  "additional_previous": [
-    [
-      16165639229,
-      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
-    ],
-    [
-      16174290652,
-      "8a19481f9f72837b3559718d6fb76bf58bcc5e8418b7514738de356a1372060c"
-    ],
-    [
-      16172614040,
-      "82cb94a91039a6b60348e362cda387fd4d66bbf3ad3098ec3ede3acaedef89da"
-    ],
-    [
-      16176503728,
-      "60b92ac6818ef04740251a37c8db6a82c93c739f9f2322109b9c6684a63d3aa4"
-    ]
-  ],
+  "subject": "Close the uniform Newton neighborhoods using the already integrated 75 physical time intervals",
+  "additional_previous": [],
   "restore_members": [
-    "world-time-spline-sites.bin",
-    "actual-diameter-torus-shape-registration-and-target.npz",
-    "complete-shape-first-offset-affinities.npz",
-    "ambient-quadratic-physical-torus-and-periods.npz",
-    "global-conformal-correction-of-the-full-torus.npz"
+    "quartic-period-integrals-0.txt",
+    "quartic-period-integrals-38.txt"
   ]
 }
