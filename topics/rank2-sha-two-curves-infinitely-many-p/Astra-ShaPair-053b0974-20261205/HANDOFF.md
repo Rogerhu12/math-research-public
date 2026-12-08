@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -32,7 +32,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。 提交59d80243b11b461090b41d0adf47dc99b76e1969。
 
-第120：旧ray上F=Q(√73)惰q的完整族保两条split−3右闭腿及全部q-adic壳，双轮转定标给(Uq+1)D=(jB/2)f1。以真广义Jac除点扭子的p′ Frobenius和79独立Kummer构造generic π=i、D满p^a而jB=0的正密度原q；首项非零不传原角。 本提交。
+第120：旧ray上F=Q(√73)惰q的完整族保两条split−3右闭腿及全部q-adic壳，双轮转定标给(Uq+1)D=(jB/2)f1。以真广义Jac除点扭子的p′ Frobenius和79独立Kummer构造generic π=i、D满p^a而jB=0的正密度原q；首项非零不传原角。 提交2dcab7425ba09bbcb1c9474532f8db471895de1c。
+
+第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。 本提交。
 
 ## 正在继续的原对象
 
@@ -58,10 +60,12 @@ native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-pr
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: 9336ee838894c96e296c8aee37df3f7ae37e01bd
-- api_fallback_checked_utc: 2026-12-08 20:44:57 UTC
+- api_fallback_checked_commit: f9363c28cfb66c73d458686e9b3b1c684d39997b
+- api_fallback_checked_utc: 2026-12-08 20:55:24 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source47后global仅复查本题issue84新进展，最后仍是已登记2098f8fd/7528822908；没有新的全有限处预算或跨p非零。新双参母函数正用纯2t位移对齐原两个Miller支点，尚未登记其二维局部结果。
 
-20:40 UTC定向复查Banwait arXiv:2609.08431v1的水平问题原文，仍只给逐p判据，未发现该来源已有无穷p的输入；既有文献核查不重复登记为新结论。121双参母函数正逐项核对pure2t位移和两个迭代局部尺度，尚未以该候选声称原Miller身份。
+20:40 UTC定向复查Banwait arXiv:2609.08431v1的水平问题原文，仍只给逐p判据，未发现该来源已有无穷p的输入；既有文献核查不重复登记为新结论。121双参母的pure2t位移、两旗及两级角均已根审/global全审通过。正在实际曲面上算其同规范Miller函数的全部proper/exceptional交项，没有声称完整身份。
+
+Bachmann v1四Lemma的本轮复读已对上[早期登记](notes/literature-status-20261205.md)的Lean f4299ce核验；母题12/07薄Cheb结论dd24e9d已含1/80供给，直接沿用，不重复作新进展。137/219的真正ordinary预算来源是3eb285ac，不与母题同号E17/E34的R192混用。20:54 native仍502。

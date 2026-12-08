@@ -309,3 +309,8 @@
 ## 第120补篇
 
 [第120：旧ray上F=Q(√73)惰q的完整族保两条split−3右闭腿及全部q-adic壳，双轮转定标给(Uq+1)D=(jB/2)f1。以真广义Jac除点扭子的p′ Frobenius和79独立Kummer构造generic π=i、D满p^a而jB=0的正密度原q；首项非零不传原角。](results/R57-one-hundred-twentieth-supplement-the-complete-split-reference-legs-of-the-auxiliary-level-hilbert-family.md)
+
+
+## 第121补篇
+
+[第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。](results/R57-one-hundred-twenty-first-supplement-the-frobenius-and-separable-graph-readings-at-the-original-pair.md)
