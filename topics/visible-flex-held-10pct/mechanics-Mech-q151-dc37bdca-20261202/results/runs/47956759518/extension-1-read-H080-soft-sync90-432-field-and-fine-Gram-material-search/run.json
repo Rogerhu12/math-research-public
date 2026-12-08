@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "read-H080-soft-sync90-432-field-and-fine-Gram-material-search",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d.json",
+      "--plan-sha256",
+      "c7fa575693f9e72351e1338b5894cf4ab4fd588a66e490f28e5e684b4e011996",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "read-H080-soft-sync90-432-field-and-fine-Gram-material-search",
+    "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1440, "sha256": "b4f78b3ca1760552e369dd25202fef5ba3616bf87fb05316597bc0ddb693fa8d"},
+    "actual_held_curvature_field_and_fine_gram_search_registration.json": {"bytes": 28596, "sha256": "5561a715e7f67ac2542d857c2e2679eff75945c3eb08c058955b8320694a3ed5"},
+    "registered_blob_prefetch.json": {"bytes": 24743, "sha256": "d560e8974c4018ac05c988a671d79921a590ba91a6fd575fa01c14dbf31ac24b"},
+    "registered_blob_prefetch_summary.json": {"bytes": 798, "sha256": "f8768c5531448c100f3ce2ccd125173a478bb8f169a650763257c3a0da02b6b2"},
+    "restore_H080_soft_sync90_654_field_and_positive_material_cursors.json": {"bytes": 7046, "sha256": "862d40e9792f7a04dfc8f613501c564386a2799b2e79cfc84c2509b6374742bb"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "84ea053d8ecf88510a8ff294bfd1341433a33d17ac41f6e06924bc23940a377a",
+  "run_id": "47956759518",
+  "script_sha256": "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "a15f8f92be0cd84c38e3fdeccb25b2b484104d33"
+}
