@@ -1,0 +1,38 @@
+{
+  "reader_case": "read-H080-soft-free275-after-the-508-retained-768-tile-continuation",
+  "cases": [
+    {
+      "target_degree": 275,
+      "unbound_template": [
+        "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "ed7561839d6a186646c91b88ea53cb8cf2b26a3fcdb07d95e01cca3d00f10ed4"
+      ],
+      "unbound_template_ref": "057fb966b8e2a7e147fa90a6c416ceb372fee481",
+      "unbound_plan_canonical_sha256": "e57512c3598313fbea05374e0cfd2df0919194608b9a181a02f9c71ffa9c0f0a",
+      "worker": [
+        "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+      ],
+      "candidate_helper": [
+        "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+        "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+      ],
+      "source_kernel": [
+        "scripts/contact_parent_stream_rule_4f20805d.py",
+        "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+      ],
+      "producer_plan": [
+        "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd"
+      ],
+      "producer_job": [
+        "parameters/contact_H080_soft_free275_continue_the_current_field_and_768_joint_trial_tiles_4f20805d_job.json",
+        "957f454bb8c9af17f1d0c71ee6be288e67f91d6422485fe118e4292798b5b889"
+      ],
+      "expected_execution": null,
+      "solver_step": null,
+      "original_manifest": null,
+      "archive": null
+    }
+  ]
+}

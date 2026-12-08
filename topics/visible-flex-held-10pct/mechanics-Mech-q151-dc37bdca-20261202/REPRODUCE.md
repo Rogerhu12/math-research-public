@@ -327,3 +327,9 @@ REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_gri
 ## 509：只读494同步返310°实际归档
 
 使用 `parameters/read_H080_fixed_sync_return310_after_the_494_exact_native_cycle_continuation_4f20805d_job.json` 的原bee77307 reader与完整CLI。绑定原run48123057356/job147678701950/3db67fea…和实际ZIP16224597493；仅替原模板expected_execution/archive。读器检查原native-cycle生产源、原接受前缀、真实归档及工作游标，不做新积分或平衡。参数、归档、原模板和源码完整三签在509收执。未来结果必须以实际生成的current-field receipt判定，旧8步/672块不可充作新结果。
+
+## 510：四项实际保存位置续算
+
+`parameters/extension_jobs_4f20805d.json` 的510矩阵列出四个完整CLI与各plan SHA。输入依次为506 actual81275/f628d669…、508 soft270 actual40675/bbea129d…及restore17534/3dbfebac…、free50 actual26890/84c825fd…、soft275 actual16470/d418c706…及restore591/3c733b56…。完整路径和SHA256在510收执，均固定11cc50f4…。
+
+H4同步计划仅更新received/archive/expected_parent_execution/previous_quality_origin，最初root_received仍487；H4软内计划仅更新continued三项，由原7361外层续同一76成员。free50使用既有f0bf最近总梯度入口，首次root_received=received为真实508，原4158生产计划及17步以来接受历史保留。275只变原job名称与resume两值，原270min/2rings/14000MiB、2d160源及b5e86 plan字节保持。原i35/i5/i34及275现五候选均继续已有材料块；未来模板不是已执行结果。

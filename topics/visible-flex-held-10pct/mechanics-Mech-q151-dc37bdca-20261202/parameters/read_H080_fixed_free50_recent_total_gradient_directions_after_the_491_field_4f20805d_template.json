@@ -1,0 +1,36 @@
+{
+  "entry": [
+    "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+    "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+  ],
+  "producer": [
+    "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+    "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_fixed_free50_continue_the_491_field_with_recent_total_gradient_directions_4f20805d.json",
+    "4b45a262ef823eb05b3acf0d95ada219486cf901fed6fc8eeb84ad6e037c8a61"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_fixed_free50_continue_the_491_field_with_recent_total_gradient_directions_4f20805d_job.json",
+    "f4f61e77735e4b36b208eaab7ef21a4e78028c793032ea82f0247994e735fbbf"
+  ],
+  "original_reader": [
+    "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+    "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d"
+  ],
+  "baseline_reader": [
+    "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+    "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+  ],
+  "baseline_reader_plan": [
+    "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": null
+}
