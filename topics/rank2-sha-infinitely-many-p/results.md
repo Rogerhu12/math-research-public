@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1389（整个普通 Katz 商是原四元周期的平方乘群样单位）**。在同一整普通族上逐项比较两个原 Gauss 和及 CM 同构下的复与普通周期，保留导子比 72/90，得到整 Iwasawa 环上的精确恒等式 A_D(T(X))/A_R0(T(X))=C_p(1+X)^a R_p(X)^2。全部零点重数及 μ、λ 均加倍，有限阶字符也按同一式读取；未据此假定原一阶导数在无穷多个素数非零。[完整证明](results/R1389-the-entire-ordinary-katz-quotient-as-the-square-of-the-original-quaternionic-period.md)。
+
 - **R1388（原分裂通常 Selmer 检验的阶数等于单个权导数阶数的两倍）**。沿 n=((p−1)/2)p^r 的真正同一驯分支，逐项保留 n!、原二次 Gauss 和、全部旧型及同表示高低中央值，再用已构造的单一普通周期族取极限，严格得到 ord A_D=2 ord R 及首项估值关系。R′(0) 只需非零便足使整个通常主部有限，不再要求它为单位；在无穷多个不同 p 上的非零仍开。[完整证明](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
 
 - **R1386（两条原分裂环面周期的整普通族与固定次数 Hecke 提取）**。直接在完整定四元代数格上证明模 p 普通降阶，固定好 Hecke 多项式连 U_p²−1 排尽 p-new 后给真正秩一整分量。全旧平移的范数与 Teich 因子逐项保留，有限半群展开和有限 DVR 的系数紧致性构造原周期比的单一整 R(X)；E² 的有限和准确给 R′(0) 模 p，未假定未证的全权盘 JL 整同构。[完整证明](results/R1386-an-integral-ordinary-family-for-the-two-original-split-toric-periods.md)。

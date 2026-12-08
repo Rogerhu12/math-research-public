@@ -27,3 +27,11 @@
 实际同步：2026-12-08 07:32:46 UTC，Actions run 48011396054 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10efc1580c9d7e8eeddd3a7da7f2fcda9c25804e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 07:36:33.374579 UTC，在原生部分克隆工作树实际执行 git pull --rebase origin main；本次已读 origin/main **846ab00758c6d5285908eb226e7910f715c9e803**。相对上一次原生已读 643cd3a8db26a958a3620aec7bf39c7fe49c62b9，根 README 与本课题 README diff 均为空，两个 blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+### R1389：整个普通 Katz 商是原四元周期的平方乘群样单位
+
+在同一整普通族上逐项比较两个原 Gauss 和及 CM 同构下的复与普通周期，保留导子比 72/90，得到整 Iwasawa 环上的精确恒等式 A_D(T(X))/A_R0(T(X))=C_p(1+X)^a R_p(X)^2。全部零点重数及 μ、λ 均加倍，有限阶字符也按同一式读取；未据此假定原一阶导数在无穷多个素数非零。[完整证明](results/R1389-the-entire-ordinary-katz-quotient-as-the-square-of-the-original-quaternionic-period.md)。
+
+实际同步：2026-12-08 07:46:18 UTC，Actions run 48013486694 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **55600116dd5e829746bc8a955d53d0567fafbc68**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 07:46:21 UTC，Actions run 48013486694 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bfd74b9ba49d1864dc13384deb41259a13244e3b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
