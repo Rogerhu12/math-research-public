@@ -11,6 +11,7 @@ from scipy.spatial.distance import pdist
 import r940_solve_the_full_registered_torus_tensor_in_two_positive_periodic_material_coordinates_and_one_free_spatial_common_metric as material
 import r940_differentiate_the_same_torus_tensor_in_the_complete_world_field_both_material_coordinates_and_the_free_common_metric as response
 import r940_minimize_the_actual_quadratic_tangent_gram_on_a_world_step_after_a_finite_torus_material_relabeling as ray
+import r940_bound_all_spatial_and_time_derivatives_of_the_returned_dyadic_positive_torus_material_map as atlas_bounds
 post=material.post
 phys,act,chart,ambient=post.phys,post.act,post.chart,post.world
 
@@ -209,7 +210,7 @@ def main():
     six=np.array([out.transform(h,v,True).reshape(96,32,6,3) for h in out.hs])
     mid=np.eye(2)+material.symmetric(out.bs.field(metric)[0]);H=out.frame@mid@out.frame.swapaxes(-1,-2)
     marks,mk=material.mark(new,v)
-    result=dict(initial_density=den0,final_density=den,held65_density=full_density,initial_geometry=geo0,
+    result=dict(inherited_chart_bounds=atlas_bounds.quantitative_map(saved['material'],int(saved['unit'])),additional_chart_bounds=atlas_bounds.quantitative_map(np.rint(v*material.Q).astype(np.int64),material.Q),initial_density=den0,final_density=den,held65_density=full_density,initial_geometry=geo0,
         final_geometry=geo,held65_geometry=fine_geo,geometry_fine_margin=gap(fine_geo),initial_held_tensor=peak0,
         final_held_tensor=peak,fine81_tensor=fine_metric,modulus_area_65=am.tolist(),initial_free_mark=mark0,
         final_free_mark=marks,witness_index=mk,accepted=len(history),held_geometry_yields_numeric_screen=True)
