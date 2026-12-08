@@ -268,3 +268,5 @@
 - [刚移整帽加柱及固定真腰的全物面积单调消元](results/R940-a-registered-flat-waist-insertion-and-a-collar-fixed-vertical-stretch-control-the-full-physical-area-of-the-closed-sphere.md)。弧长P的插柱精确增Pℓ，原焦不变；另一全域高度映射保两极刚动，给唯一真实目标面积根及双边界，仍须价同一D/管和全部密度。
 
 - 冻结g第15真物步，四次逐轨全球可逆物理复合α=1/2,1,1/2,1，920239站过；L²=.13095/.12583、L⁶=.29999/.26825，物理半面积104.547/104.573对真目标107.213。全域管与积分仍欠。[四步真实末场](results/R940-four-composed-world-diffeomorphisms-increase-the-whole-sphere-area-and-decrease-all-four-Green-prices-at-the-same-frozen-metric.md)
+
+- [两主曲率全界与真实弱圆座的整角Codazzi通量必要门](results/R940-the-periodic-Codazzi-flux-from-a-real-weak-circular-waist-bounds-the-positive-curvature-of-any-thick-sphere-realizing-a-given-radial-metric.md)。正K纬线即使此前有混号层，也受累计曲率与J总变差约束。
