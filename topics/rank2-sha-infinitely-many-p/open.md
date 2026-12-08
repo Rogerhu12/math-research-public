@@ -293,3 +293,19 @@ $k=p^r$ 且 $r$ 充分大时，左端等于 $h_p(r+1)+b_p$，其中 $b_p$ 为原
 沿上述全部权取值后，得到 $\operatorname{ord}_0A_{D,p}=2\operatorname{ord}_0R_p$。通常 Selmer 余秩至多为左端，而 $D$ 有两个独立有理点。因此原导数只要非零就给整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限。尚待在无穷多个不同的研究素数处证明这个非零性质；惰素处带 Gauss 因子的权二原值具有密度一的特征零非消失，仍未提供其指定素位估值上界。[阶数及首项估值](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
 
 精确的小素数结果已覆盖 $D$ 的 $5,7,11,13$ 和 $D'$ 的 $7,11,13$。其中 $5,7$ 的局部条件、归一与完整 Euler 因子均在 R1387 核清；固定 $7$ 的闭圆盘零点界还控制不同权的三行组合。[完整证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
+
+## 固定权二的完整逐层检验（R1389–R1390）
+
+在 R1388 的同一正密度分裂素数集与同一系数素位，取 $g=1+p$。完整普通 Katz 商满足
+\[
+ \frac{A_{D,p}((1+X)^b-1)}{A_{R_0,p}((1+X)^b-1)}
+ = C_p(1+X)^a R_p(X)^2 ,
+ \qquad b\in\mathbf Z_p^\times,\quad C_p\in\mathcal O^\times ,
+\]
+其中 $R_0:y^2=x^3+5625$ 为固定秩零参考，$a=2\log_p\langle4/5\rangle/\log_p g$。该整等式保留两条原 Gauss 和与导子比，并确定所有有限阶特化及零点重数。[完整证明](results/R1389-the-entire-ordinary-katz-quotient-as-the-square-of-the-original-quaternionic-period.md)。
+
+取判别式五的固定权二形式，$G_{\xi,n}(l)$ 为在深度 $n+1$ 的分裂树上，按全旧角色与全部驯单位加权的值。原始整数和
+\[
+ S_n=\sum_{l=0}^{p^n-1}lG_{\xi,n}(l)
+\]
+直接用球向量计算。普通稳定化的父层项为 $(p/\alpha)S_{n-1}$，故 $R'_p(0)\ne0$ 当且仅当某个 $S_n\not\equiv0\pmod{p^n}$。首个未整除的层数恰为 $1+v_p(R'_p(0))$。存在这样一层便给出整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限；需要证明对无穷多个不同的 $p$ 各存在一层，允许层数随 $p$ 改变。[完整证明](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。

@@ -4,6 +4,10 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 当前缺口（R1389–R1390）
+
+对固定秩二曲线 $D:y^2=x^3-648$，已把“某个普通首导数不为零”的充分条件化为固定权二形式的逐层整数整除检验。要闭合主目标，现可证明在所指分裂素数类中有无穷多个 $p$ 各有某层 $n\ge1$ 使 $p^n\nmid S_n$。筛掉所有大 $p$ 的首层单位仍留下后层检验；已证明的单素数 $5,7,11,13$ 与惰素数密度一的复值非消失均未给出这一频率。整 Katz 平方确定了每个零点的重数，原始点迹给首次失效的层数；尚无跨素数的失效率下界。[整平方](results/R1389-the-entire-ordinary-katz-quotient-as-the-square-of-the-original-quaternionic-period.md)、[原始整数迹](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。
+
 ## 分裂素数上的原首导数（R1385–R1388）
 
 对固定曲线 $D:y^2=x^3-648$，取 $p\equiv1\bmod24$、在所指固定旧射线域、$D'[2]$ 及 R1388 指定有限扩张中全分裂的充分大素数，其中 $D':y^2=x^3-200$。这个素数集合有正密度。原两个环面周期给出同一整函数 $R_p(X)$，满足 $R_p(0)=0$ 与
