@@ -12,9 +12,12 @@ from r508_material_scalar import Ball, EPS
 def load(p):
     meta=json.loads((p/"signed.json").read_text())
     raw=(p/"row.bin").read_bytes()
-    if hashlib.sha256(raw).hexdigest()!=meta["rowSha256"] or raw[:8]!=b"HESSR001":
+    if hashlib.sha256(raw).hexdigest()!=meta["rowSha256"] or raw[:8] not in (b"HESSR001",b"HESSR046"):
         raise ValueError("changed signed test coefficients")
-    a=np.frombuffer(raw,"<f8",offset=8).reshape(-1,252)
+    n=25 if raw[:8]==b"HESSR001" else 47
+    data=np.frombuffer(raw,"<f8",offset=8).reshape(-1,2+10*n)
+    coeff=data[:,2:].reshape(-1,2,5,n)[:,:,:,:25]
+    a=np.column_stack((data[:,:2],coeff.reshape(-1,250)))
     if len(a)!=meta["pieces"] or not np.isfinite(a).all():
         raise ValueError("invalid Taylor data")
     return meta,a
