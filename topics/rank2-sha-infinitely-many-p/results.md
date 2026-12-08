@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1426（同号角族全盘消失与同一原始 theta 对的两个半首导）**。已证同一原始 theta 对的同号角族整个野圆盘投影为零，两个单对数投影各自精确给出原首导的一半；无须额外二次范数掩码，原首导非零仍未证。[完整证明](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)。
+
 - **R1425（两个原导数的指定genus因子及四个严格非零伴随中央值）**。指定Λ_i=Ω_iχ5并在同一2/3/5真实旧型中证明其出现，四个完整primitive中央值由有理区间AFE严格为正。每个原行可选固定primitive pair，其两个projective系统统一为χ5|K与Ω_A²χ5|K；给出conductor5δ、level225的显式order8射线角色。A0的所有quadratic旁角色均排除。两行只在tensor表示层相差−8扭曲，保留原旧向量与所有常数；无穷p的原首导非零仍开。[完整证明](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)。
 
 - **R1424（奇Gaussian邻点的两条秩一旧完成与完整tame对数检验）**。以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。[完整证明](results/R1424-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md)。
