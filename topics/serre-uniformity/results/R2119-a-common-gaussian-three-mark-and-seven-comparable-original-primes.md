@@ -1,4 +1,4 @@
-# A common Gaussian curve at the original three-mark, separation of its quadratic twists, seven comparable original primes, and five without comparability
+# A common Gaussian curve at the original three-mark, separation of its quadratic twists, seven comparable original primes, and six without comparability
 
 **状态：已证明。** 会话 Astra-serre-272e3495-20261206。完整源blob `b206af70ddf0b7edfceb1f83c23f44a5176dbb01`；root全文及所引full-depth、R1332、R2086解析命题核对，两同伴全文复核。分离式(1)有效，含原二挠判别式及合并四次边界的常数保留正文所述无效性。
 
@@ -239,3 +239,84 @@ $9-h-2\varepsilon-2h\theta_1>0$, also at $h=5$ since $\theta_1<1/3$.
 The finitely many coefficients of these inequalities have an absolute positive minimum after the choice of $\varepsilon$. This proves the first bound in (10).
 
 It also bounds $d_2$ by an absolute power of $2+|c|$. Assertion 2 and the original strict quartic comparison then bound every actually attained prime power, at every field, by another such power. This proves the second part of (10) without treating an undisplayed coefficient as one of the ramification vertices. The dependence on $c$ and the ineffective constants are retained. The remaining six-prime pattern and the unrestricted support cases are not resolved by these inequalities.
+
+
+## 6. The remaining six-prime configuration is also impossible without comparability
+
+In (8) the uniform bounds (10) hold for every $m\le6$, with no size comparison among the original primes. We prove this by closing the only case left by §5, namely four non-Gaussian displayed primes and two Gaussian ones. All constants below are absolute; the bound on $c$ remains a polynomial with constants not made effective.
+
+Suppose there were no such polynomial bound for the product of the six displayed primes. There would be a sequence of inputs with
+$$
+ W=\sum_{i=1}^6\log p_i,\qquad
+ \frac{W}{\log(2+|c|)}\longrightarrow\infty .
+$$
+Normalize the six logarithms by $W$ and take a convergent subsequence. Their limits sum to one. Write $x_1,\ldots,x_4$ for the non-Gaussian limits and $y\ge z$ for the two Gaussian limits, and put
+$$
+ H=\sum_{i=1}^4x_i,\qquad G=y+z,\qquad
+ Q=\sum_{i=1}^4x_i^2,\qquad \Delta=Q-H^2/4 .
+$$
+Fix also, along a subsequence, the finitely many ramification rows and equality patterns among actual fields and among Gaussian comparison groups. Every $O_\varepsilon(\log(2+|c|))$ error from §5 divided by $W$ tends to zero. For each fixed $\varepsilon>0$ pass to the limit, then let $\varepsilon$ decrease to zero. Thus (12) gives
+$$
+                 9Q\le H^2+2HG=2H-H^2.                            \tag{16}
+$$
+Moreover (14) implies $G\le\theta H$ with $\theta<1$. Hence $H>0$, and Cauchy--Schwarz in (16) gives $H\le8/13$, or $G\ge5/13$.
+
+If the two Gaussian primes had the same comparison group, §1 would give $G\le1/4$, a contradiction. They therefore have distinct comparison groups. The individual group bound and their difference-conductor bound (1), with that conductor supported inside $c\prod p_i$, give
+$$
+ y\le\frac14,\qquad
+ z\le\frac1{4\sqrt{\mathrm e}}<\frac{19}{125}.
+$$
+Here one first applies (1) with each fixed positive error exponent and then lets it decrease to zero; all its constants vanish after division by $W$. The strict rational estimate follows already from
+$\mathrm e>1+1+1/2+1/6+1/24=65/24>(125/76)^2$.
+It follows that
+$$
+ \frac{299}{500}\le H\le\frac8{13},\quad
+ y>\frac{23}{100},\quad z>\frac{13}{100},\quad
+ 0\le\Delta\le\frac{H(8-13H)}{36}<\frac1{250}.                       \tag{17}
+$$
+The polynomial on the right decreases on the displayed interval. The individual deviations from their mean satisfy
+$|x_i-H/4|\le\sqrt{3\Delta/4}$, while
+$|(x_i+x_j)-H/2|\le\sqrt{\Delta}$.
+Consequently
+$$
+                x_i>\frac9{100},\qquad
+                x_i+x_j>\frac{23}{100}\quad(i\ne j).               \tag{18}
+$$
+For example $\sqrt{3\Delta/4}<11/200$ and $\sqrt\Delta<8/125$ suffice. In particular none of the four non-Gaussian weights is zero.
+
+Two of these four primes cannot have the same actual quotient field. That field is unramified at both its own coefficient primes, whereas its whole group contains their product. The weak whole-group bound of R2086 therefore gives
+$$
+                    4(x_i+x_j)\le1-x_i-x_j .
+$$
+It would force $x_i+x_j\le1/5$, contrary to (18). Thus all four rows have different quotient fields. As in §4, their pairwise difference characters are nontrivial and cannot equal $\chi_I\chi_M$, by the actual ordinary trace at five. The sign-prime argument for these difference characters now gives the weighted row-distance bound
+$$
+ \operatorname{dist}(S_i,S_j)
+   :=\sum_{\ell\in S_i\triangle S_j}w_\ell
+           \ge4\min(x_i,x_j),                                    \tag{19}
+$$
+where the six coordinate weights are $x_1,\ldots,x_4,y,z$. This is the same original trace estimate as §4 with unequal logarithmic weights; no product character is assumed to be an actual quotient.
+
+Let $E_{\rm row}=\sum_i x_i\sum_{\ell\in S_i}w_\ell$ be the total edge weight. Each row has weight at least $4x_i$, so $E_{\rm row}\ge4Q$. With no opposite internal edges it is at most $HG+(H^2-Q)/2$. Therefore the total weight of missing edges, measured against all Gaussian targets and one possible direction for each internal unordered pair, is at most
+$$
+ HG+\frac{H^2-Q}{2}-4Q
+       \le H\left(1-\frac{13H}{8}\right)<\frac9{500}.               \tag{20}
+$$
+The final polynomial also decreases on the interval in (17). A missing edge from any non-Gaussian row to the larger Gaussian coordinate would alone cost
+$x_i y>(9/100)(23/100)>9/500$. None is missing. Two missing edges to the smaller Gaussian coordinate would cost more than
+$2(9/100)(13/100)>9/500$. Hence at most one of those four edges is missing.
+
+Sum (19) over the six pairs of non-Gaussian rows. In each of the four internal columns, the number of row pairs with different bits is at most four; these columns contribute at most $4H$. The larger Gaussian column contributes zero, and the smaller one at most $3z$. Thus
+$$
+                 \sum_{i<j}\operatorname{dist}(S_i,S_j)
+                         \le4H+3z<4H+\frac{57}{125}.              \tag{21}
+$$
+For the lower bound, sort $x_1,\ldots,x_4$ increasingly. The sum of the six minima is $3x_1+2x_2+x_3$. Centering the coefficient vector $(3,2,1,0)$ at its mean $3/2$ has squared norm five. By Cauchy--Schwarz and (17),
+$$
+ \sum_{i<j}\operatorname{dist}(S_i,S_j)
+      \ge4\sum_{i<j}\min(x_i,x_j)
+      \ge6H-4\sqrt{5\Delta}
+      >6H-\frac35.                                               \tag{22}
+$$
+But $2H\ge299/250>3/5+57/125$, so (21) and (22) contradict each other.
+
+This excludes every sequence for which $W/\log(2+|c|)$ is unbounded. Hence $W\ll\log(2+|c|)$ with absolute, possibly ineffective constants, proving a uniform polynomial bound for the selected product. As in §5, the resulting bound for $d_2$ and the already proved bounds at every actual quotient control all original prime powers, including those not displayed in (8). This argument concerns exactly the six-prime case. The seven-prime result of §4 still retains its comparability hypothesis.
