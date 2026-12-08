@@ -14,13 +14,13 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：34径规、19全局、12真硬软、25几何＋11径规盘
+## A root：34径规、20全局、12真硬软、25几何＋11径规盘
 
 完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，旧Q诊断和全局目标分账。逐项源/工件/拒步详情见[本次压缩前H](notes/2026-12-08-handoff-after-the-nineteenth-waist-and-eleventh-C2-field.md)及各回执。
 
 [34 joint](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：47977910215/J147179806685，真增1步后log.2386680651/Gram.2689583737、D9.41002104/r.94200210，15765/10440站；父art16136192640/241591375B/143f9e96。保92粗＋128细bank后继 **47996672939/J147241611485**，触2f4dded9、主d12d4d28/driver0436b4e2，06:38科学中。同方向焦权优化，旧目标不重跑。
 
-[19真腰](notes/2026-12-08-the-qualified-pilot-after-a-failed-reserve-retains-the-complete-nineteenth-sphere.md)：**47999556487/J147251075438**，18父增α1/8；2J **.4122529580/.4217742774**，D9.484416286624157/r.9494416286624158，13268/13500站，腰[−.002497388254233694,.0030811927426310456]、帽固定，原门全过；旧Q log1.248425/Gram2.484849仅诊断。父art **16140079310/269616497B/0b12c12d98433818f57802bc72bce939e102ffba6543e2811e43154b1f5618e1**，原hard-offset全场/参数/loads名。只续此19的 **48004593153/J147267653523**（触6e7769d9、主591a489f/helper f898630b）已入科学；新候选真几何过后才对未定焦点站Arb160核矩阵，不重算旧拒α1/4，保最后合格方向。
+[20真腰](notes/2026-12-08-directed-focal-matrices-at-120-undecided-sites-retain-the-complete-twentieth-sphere.md)：**48004593153/J147267653523**，19父2锥/6真H全返，reserved未合格不用，保pilot；120个标量未定站Arb160真矩阵全证，α1/2接受。2J **.4013725697/.4106661954**，D **9.48796309529397/r.9497963095293971**、13268/13756站，腰[.0000026073362218359195,.0055780614667582185]、帽固定，原有限门全过；旧Q log1.365327/Gram2.917004仅诊断。父art **16143845783/267740370B/009936bdce089a4e3f57c3a9fa7460de94c03f171a3c6aff023cf5798659bb1b**，原hard-offset全场/参数/loads名。只续此20；主591a489f/helper f898630b真实端点已执行，不重旧H。准备同源多步接续，任何新方向仍付全部原门。
 
 [12真硬软](notes/2026-12-08-the-twelfth-true-hard-soft-sphere-retains-an-actual-half-step-with-all-six-hard-controls.md)：**47996670356/J147241605135**，11父7合格锥/11真H全返增α1/2，两J **.4520334820/.4623374974**，D9.449293072273802/r.9459293072273802，13268/10951站，真实六硬参数在回执。父art **16140848444/292025505B/9ea3eabc7e45b3054a3f441109a6896ffb4424d726f4c3fe04ea64653ebd6a2f**；原hard-offset全场/参数/loads名，H64/33。旧Q log.754257/Gram1.126032未改善。只续12的新host actual-twelfth-all-hard-directed-focal已触、主84b33a25/helper f898630b，六硬列联合且保最后合格向量；与19支独立，physical10/joint26/global12分账。
 

@@ -486,3 +486,5 @@
 - [四个真腰分量的完整实步与四行条件数](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)；[放开真实投影曲率的三次全物、两端与内域共用的Green判据](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)。
 
 - [十二组自由初末Bour整环面、真实标弦、面积与软返回初路](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)。第2组物理半弦.272786D且原管真像径半差.073662D；相同软标下初长.795063对终弦1.350191。保全12组回执，未达共同g。
+
+- [120个有向实际焦矩阵使真半步保留第20母体](notes/2026-12-08-directed-focal-matrices-at-120-undecided-sites-retain-the-complete-twentieth-sphere.md)：48004593153，2J.4013725697/.4106661954、13268/13756站；原几何门不放宽，旧Q共同g诊断未改善。
