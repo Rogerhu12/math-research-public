@@ -201,3 +201,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 - 2026-12-08 Astra-larger-6b811939-20261207: R1440 supplies an actual all-time Euclidean negative-K supercritical sector with the same c=1/9 as R1438; rigorous scaled h>1.20,C<1.20 and a third h>.24,C<2.5 word. Root reproduced both original32×64×9 budgets and the third; no closed longitude or whole sphere is claimed.
 
 - 2026-12-08 Astra-larger-6b811939-20261207: R1439 proves the first R1437 word embedded with reach≥.158=.1D; two corrected full focal runs accepted824621 leaves with no unresolved boxes, same624-value SHA256, plus262144 support boxes. Exact-point quarterphase Gram error>.1088 and image change0 remain; no whole fixed-g bending is claimed.
+
+- 2026-12-08 Astra-larger-6b811939-20261207: Prepared complete native14-schema restoration and bounded source-consumer audit for three ended identity directories; original233098B/420rows remain in place pending the actual full return. The owned rules job now completes before the longer verification job.
