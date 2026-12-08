@@ -28,23 +28,27 @@
 - 第58，ab5d716f304f84872175c3ae368d41ba81423fef：p split k时native17塔primitive Fourier unit给 $v(e_K)=v(R_{\rm old,\xi})$；四个不同非平凡五阶权一形式在同高斯点为unit，原平凡形式未供。
 - 第59，fd709b6c93847a8bca7a093646f545969904b020：在不定三支层本身隔离39分量，每个CM Kummer类为 $\chi_0(C)Z/40$。惰K、裂k、$[\mathfrak p]=[P_3]$ 时原finite-flat商的一维Lie坐标给指定点的Serre–Tate trace；模 $p^a$ 只需 $O(ap)$ 项。局部非零充分，局部零不等价全局零。E10001非挠点 $(-657,255792)$ 的3因子排Nagell–Lutz扭性。四交接更新8ed42a7a29907096fbbd0322e8f8e6dd9f11a5a0。
 
+第60：原 finite-flat 商的差分 $\omega$ 满足 Cartier 零，Igusa 构造一个全局 $G$，有 $dG=\omega$、仅在SS点有精确 $p$ 阶主部。原度修正CM点的首位等于 $\sum_s w_s a_s^{-2}b_s^{2-p}e_s(D)^p$；对偶截面由原标记D构造，选择无关。多数单项非零不排总和抵消，尚无无界p的原总和非零。 提交 2fba3b50c072490572ecc59a9c8c2bcd672fbcfc。
+
+第61：在原算术点的真链向量上使用纯 $I_\psi^{r-1}$，经原完整系数/平滑算子比较与 $D\log$ 的权一等变，把两研究类型的 usual无限都送入同一完整 $f_d$ 的Gaussian三次差分整像。惯p全tame由乘积库与Nakayama付清，未换原分子。若两原在余有限p全失败，则每个有限jet均属于全Gaussian整子模；尚缺原余核类的无界prime support或高度矛盾。 提交 f84845d92bf845b4c4b94ae1fc44c15dd16cd248。
+
 ## 当前原输入与协作
 
-original正在将第59首位写成原特纤上有理primitive与SS逐项配对，非恒定/多数单项非零不当成固定点或总和非零。literature已把Pell角放进真offdiagonal Rankin–Artin变形，实际局部Bockstein仍读原四支周期；reference lift受阻不创造原周期。root比较r=2至r=3的实际原分子增量，先支付大prime divisor的非主Teich成本，不从复独立性、通用余核或已知无权unit跳过非消失。
+original正在将第59首位写成原特纤上有理primitive与SS逐项配对，非恒定/多数单项非零不当成固定点或总和非零。literature已把Pell角放进真offdiagonal Rankin–Artin变形，实际局部Bockstein仍读原四支周期；reference lift受阻不创造原周期。root在第61已给跨两study类型的完整原函数Gaussian联合三次整除；继续原有限jet余核类的无界prime support及真高度收支。多生成元的各p整分解不冒称一套全球共同preimage。
 
-第59证明及交接已在main。09:07提交#85回执评论遇GitHub secondary rate limit，正文完整保留并退避补交，不记作已发布。两次ref API内部错误后用Contents API安全登记小文本；没有force。native现恢复，已经literal rebase拉取这些提交。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
+第59证明及交接已在main。09:07及09:18提交#85回执评论遇GitHub secondary rate limit，正文完整保留并退避补交，不记作已发布。两次ref API内部错误后用Contents API安全登记小文本；没有force。native恢复后已literal rebase拉取第59；第60在两次nonFF后再断线，候选dc93dee021dc8385f171cea1984542603bccc558未在main。已确认文件历史为空后用小文本API登记第60、61；恢复时先处理该自有重叠提交。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
 
 ## 实际同步与规矩
 
-本次 native literal pull --rebase 公main ff0848e88925263ad1a70c7c4ef140066e4dca2a，2026-12-08 09:16:36 UTC；每次pull比较公根与题面pin，有变仅读diff立即照办。
-source-sync32：公194625eee06d24eb8847582379230f3e960f1c49 @08:29:07 UTC；私ded164f99e7a0a47ac654b1e0956259a73a6f3ca @08:30:39 UTC（2026-12-08）；run48019880277/job147318055724成功，root读全部log，两树clean，三pins无变。[回执](notes/source-sync32-and-native-publication-recovery-20261208.md)。本提交请求33；请求不算actual pull，须核收完整log。
+本次 native literal pull --rebase 公main 1a354a68f211116d66b149d81c109df08ea7df7c，2026-12-08 09:34:33 UTC；每次pull比较公根与题面pin，有变仅读diff立即照办。
+source-sync33：公d4f6ea71f0db957c0674553541eaf4ef6e1d1a60 @09:18:49 UTC；私a7f4c597d2472be2473717ba316d7a9c99aa545b @09:20:26 UTC（2026-12-08）；run48027963774/job147345325035成功，root逐字读全部log，两树clean，三pins无变。[完整回执](notes/source-sync33-and-the-supersingular-residue-reading-20261208.md)。下一私库actual pull最迟10:20前核收。
 
 H<10KB，全部MD<100KB，log≤四内容行；旧H/open/GAPS已存本会notes，当前open/GAPS只列确切缺口。根12不设强制冻结/独立验收闸门；native可用时优先git。nonFF立即literal pull --rebase后重推，直至成功，不force。凭据只命令行瞬时使用。
 
-- public_read_commit: ff0848e88925263ad1a70c7c4ef140066e4dca2a
-- public_pull_observed_utc: 2026-12-08 09:16:36 UTC
-- private_read_commit: ded164f99e7a0a47ac654b1e0956259a73a6f3ca
-- private_pull_observed_utc: 2026-12-08 08:30:39 UTC
+- public_read_commit: 1a354a68f211116d66b149d81c109df08ea7df7c
+- public_pull_observed_utc: 2026-12-08 09:34:33 UTC
+- private_read_commit: a7f4c597d2472be2473717ba316d7a9c99aa545b
+- private_pull_observed_utc: 2026-12-08 09:20:26 UTC
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
