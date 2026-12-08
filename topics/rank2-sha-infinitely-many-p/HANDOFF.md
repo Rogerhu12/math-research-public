@@ -17,3 +17,9 @@
 实际同步：2026-12-08 17:50:12 UTC，Actions run 48122981507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **af7f75a7e4b01a5528b578743a20822f5a27eb9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 17:50:15 UTC，Actions run 48122981507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3db67fea823ba51a4a59a63be545df213967cf04**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前执行与数学位置
+
+根已读 run 48122981507 的完整 job 147678322489 日志，确认两次真实 pull、README 空差异和非快进后的 rebase/正常推送；R1431 最后提交为 206eb74221b89747323864ad5edddecbb4b8f7fb。17:57 UTC 原生终端重试仍报 exec-server 502，因此继续用允许的小文本接口保存，数学计算仍只用 Actions。
+
+原完备奇邻矩非零见 R1430；R1431的中央环与双向尾项全在原归一中，仍未把已知奇矩非零传成偶原矩非零。当前切换到同一 E225 的 Hamilton B_{2,∞} 模型，采用 E400 秩零参考与 π300。Kezuka–Li《A Classical Family of Elliptic Curves having Rank One and the 2-Primary Part of their Tate–Shafarevich Group Non-Trivial》(Documenta Mathematica 25, 2020) 定理2.7严格给 C5 与其3同源 E400 的中央值非零。正在完整建立此模型与原模型的 signed 级数在 Λ[1/p] 中只差单位的比较；四轴 Hurwitz 对称单独仍留下两个分量，不能宣称原导数非零。全局代理维持完成标准与全部剩余分量，审计代理付新模型全部旧标与平方比较，文献代理核原Gaussian一层数据的真实高权整提升和剩余切向分量。
