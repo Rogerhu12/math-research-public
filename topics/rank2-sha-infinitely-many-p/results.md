@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1381（原普通加权等ogeny全迹及两类素数共用的二次中央值）**。保留原旧字符、p−1 条下降核、Gauss 和与面积因子，得到真正低权普通中央值。两类 p 的原通常主部无限均迫移动二次扭曲的同一个 K 值估值至少五；分裂子族另接同一自守表示的两个完整旧环面周期乘积。整 JL 格的统一深度上界尚未证明。[完整证明](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
+
 - **R1380（固定立方包的两个真导数行列式与全部正偶对角值）**。完整旧层分布及共用周期给出 0/3/6 与 0/6/12 两个三阶满秩矩阵；独立整数证书核定两条秩二曲线的 H(3)、H(6)、H(12)。D′ 的整个通常 11、13 主部亦有限；固定 13 插值证明两曲线每个正 6 倍数对角值非零。逐条 dyadic 真商仍给原行的单位倍数。[完整证明](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)。
 
 - **R1379（原惰素分支的对侧周期图与真正带 p 驯字符的低权中央值）**。用全次数 Newton 界在整闭圆盘构造真实 μ_(p+1) Hensel 作用，原零角的 p 深度传到对侧全部系数。逐一固定特殊 Frobenius 的线性晶体标架、原旧标记的逆共轭及每条 p 核，得到精确 primitive fp 中央值；j<p 的参考绝对估值已求出，j=0 是权二且原通常主部无限迫其估值至少 4+1/(p+1)。[完整证明](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)。

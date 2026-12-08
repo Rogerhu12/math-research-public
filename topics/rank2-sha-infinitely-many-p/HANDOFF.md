@@ -32,3 +32,9 @@
 实际同步：2026-12-08 07:10:29 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **895f9168a1adfafdd0a44e6abfc3813cc526caa8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 07:10:33 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b42017b31caacd9d09d4f542121da90e729c8b3a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1381：原普通加权等ogeny全迹及两类素数共用的二次中央值
+
+保留原旧字符、p−1 条下降核、Gauss 和与面积因子，得到真正低权普通中央值。两类 p 的原通常主部无限均迫移动二次扭曲的同一个 K 值估值至少五；分裂子族另接同一自守表示的两个完整旧环面周期乘积。整 JL 格的统一深度上界尚未证明。[完整证明](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
+
+实际同步：2026-12-08 07:10:41 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3c05ab3ec1baa0cc309b42f15a3babff60373a03**；相对前次已读提交，根 README 与本课题 README diff 均为空。
