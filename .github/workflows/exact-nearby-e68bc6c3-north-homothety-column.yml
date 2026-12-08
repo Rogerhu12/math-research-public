@@ -1,0 +1,42 @@
+name: Complete signed northern scale column
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-north-homothety-column.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes
+          sparse-checkout-cone-mode: false
+      - name: Verify current material rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: 16097253299
+          github-token: ${{ github.token }}
+          path: physical-input
+      - name: Evaluate the new physical column from the original two cut traces
+        run: |
+          set -euo pipefail
+          f="$(find physical-input -name meta.json -type f -print -quit)"
+          node topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-signed-north-scale.mjs "$(dirname "$f")"
