@@ -422,3 +422,5 @@
 - [整体材料图、两个可动三维邻域及同一实际闭环面的公共张量](results/R940-an-invertible-material-map-and-two-freely-moving-physical-markers-reduce-the-actual-torus-common-metric-peak.md)。25时真实联合次步和完整重新配准的独立谱测量均有工件。
 
 - [The 53rd physical world in its fixed positive-orbit chart](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md) gives both true sphere derivatives and the literal waist clock. [The reduced tangent-clock energy](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md) tests the resulting whole caps with free interior material trajectories.
+
+- [整时共享正谐面积测度与实际局部物理变分](results/R940-one-common-positive-harmonic-area-measure-tests-the-entire-corrected-torus-path-and-local-world-controls-act-on-both-metric-cones.md)。93时同一正测度上界 $.001058266368$，17时实际3213个局部世界方向及51个周期面积返回分量已验。
