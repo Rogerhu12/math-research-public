@@ -16,9 +16,9 @@
 
 [25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑；87ea4bb8已备两真闭腰＋所有移动足，等此run实际末场才接，不重11。完整共g/连续管仍欠。
 
-## B global：全软区两端通量与内部面积密度
+## B global：全软区的两项完整 Green 误差
 
-[双轴物及连续法管](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md)在所有高度 $L\in[2.14,2.16]$ 均有全时管>.93456、初径<9.315361，存在精确等长两镜经线。48009562129/art16144876912 的细网 T/2=.0008977761、I=1.87997367。保留原起始扩张层的整类有内禀曲率标量不相容；[全软区释放](results/R940-the-first-angular-curvature-coefficient-retires-the-fixed-positive-onset-and-both-Green-loads-can-act-on-the-entire-soft-sphere.md)仅固定原平柱和真.08极盘，原两域载荷均恢复。连续双价归零及冻结共同g精化仍欠。
+[双轴厚体](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md)及移动面片连续法管>.93456、初径<9.315361；冻结旧起始层无法精确径规。[整软区释放与双价实返](results/R940-a-single-ambient-direction-reduces-both-whole-Green-costs-after-releasing-the-incompatible-lower-layer-and-every-soft-polar-transition.md)48013354519/art16146731458：细网基态(T/2,I)=(.0008977761,1.87997367)，全管余>.00108的小步达(.0008977587,1.87993563)，另一步达(.0008818594,1.84504901)，较大步的连续管仍欠。仅精确腰领与真极盘保硬，余区全部可动。还须固定同一g精化至零。
 
 ## C exact：厚环面的完整物理改形
 
