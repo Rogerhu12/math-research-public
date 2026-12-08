@@ -1,5 +1,5 @@
 {
-  "source": "8455ac5749389adc69b81da53f94f4144c7f5878",
+  "source": "675214e29db611ae364c785f6d12703204ebe906",
   "whole_physical_source": 16114161956,
   "whole_gamma_and_T": 16121022029,
   "whole_toroidal_wings": 16121649156,
@@ -9,5 +9,6 @@
   "level": 0.972,
   "diameter": 4.82,
   "maximal_undecided_cubes": 54660,
-  "criterion": "B(x,r) contained in open L-neighborhood of true core and in open 2r-neighborhood of true Gamma implies x belongs to the closing but to no closed interior r-ball."
+  "criterion": "B(x,r) contained in open L-neighborhood of true core and in open 2r-neighborhood of true Gamma implies x belongs to the closing but to no closed interior r-ball.",
+  "prior_preparation_failure": "47964455855, removed NumPy row_stack at first site-stack, 0 candidate centers evaluated"
 }
