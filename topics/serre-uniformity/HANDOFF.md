@@ -25,3 +25,13 @@ root/kummer全文审ea0e5ba2dfcd18c57dc15320843cff774afbdc23；核unsigned正号
 本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：generic_rotation
+
+**R2119-full-rotation-rank-and-a-two-sum-basis-for-the-marked-neighbors-of-any-original-curve**（已证明）：[完整证明](results/R2119-full-rotation-rank-and-a-two-sum-basis-for-the-marked-neighbors-of-any-original-curve.md)。任原非CM E/Q、全部K/Δ/正接触支撑及真p>37，用同一eta邻点轨道V。缺任阶n>1角色迫整数实范数N_{p,n}满足(H_J^{1/p})^{φ(n)}|N≤(p+1)^{(p−1)φ(n)/4；共同实对称使分母门改进为4logH_J>p(p−1)log(p+1)。全轨torsion由CM-abelian/真own-p惯性统一界住，再用整数Ramanujan projector消去复period，得h(J)≤p(p−3)log((p²−1)/(p−3))/4+O(p logp)，含整J；三真层≥p或一真pole阶含p²均迫全部非平角色。非整J无需任何高度门：同一q的归一log首项满足f(t)f(t⁻¹)=unit·(1−δ₁)，故实际角色S+S=Ĉ且R²≥2p+|S∩Ĉ[2]|，R≥ceil√(2p)，真line field秩≥ceil(R/2)。不同真p的阶>27模式由自身惯性与别槽≤3阶分开，可在共同原Mordell曲线上相加。所有域仍随原输入变化，未给这些秩的统一上界或绝对p界。
+
+root已全文读取8d92330dbf73c53b362f52f7efeb57862c84f9fb及已登记eta/complex/R1838源。核实范数去同时负号的φ(n)个小因子、同q共同相位、所有torsion的绝对order界、整数projector短period、三实际层原周期界、不同槽真实惯性分离以及unordered sums零重数(R+e)/2。新增非整全K/D/U消费者，不把子轨限制误作小域trace，也不把增长秩当矛盾。23:18后core限流，23:32:19单次退避探针恢复；原生终端仍失效，继续根规则8小文本方式。
+
+本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
