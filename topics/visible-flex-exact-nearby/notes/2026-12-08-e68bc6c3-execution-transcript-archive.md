@@ -57,3 +57,22 @@ Each directory below was inspected at `08767eb590a6ca83de96938e87057472fccb6c23`
 The first index records the 320-bit producer SHA256 `468c9a8bd35429425522c25dc6b3c01a090e8b108deb5b8a8f1e144a0a746bae`, the exact center `-7789843107295549/4611686018427387904` with half-width `1/1000000000`, original step-5 object `data/phase_ring_continuation/type_fixed_step02_d5_exact_affine_step5_object.json`, and original modes report SHA256 `f51e0c091a50748daae65397c4d00773ac81c40e9f228f7b6f46a7c30504e9c1`. The two shared step-4 indexes record producer `921c53614d217d74f651640ec51c554a38a27cb5a8747e85c3753cb16f8a5495`, constructor `05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9`, angular scale 4, block size 1032, exact delta `-7789866024620307/4611686018427387904`, and opposite time orientations. All dependency hashes, rational endpoint objects and indexed leaf hashes are preserved in the exact linked historical manifests; no numerical recomputation is needed to recover them.
 
 This ordinary archive removes 439002 bytes before this short index overhead. It preserves all current mathematical input objects and all source programs, and does not rewrite history or replay any completed calculation.
+
+
+## Additional obsolete fourfold indexes (2026-12-08 06:25 UTC)
+
+At immutable revision 6851c16d638f12aa01ae408355a76eac78b78f74 the two old cap directories below contain only their generated manifest and worker_provenance.json; the indexed leaf objects are already absent. The R61 directory contains only its manifest. Retain both worker provenance files and archive only these three obsolete indexes, independent of every active threefold R497/R596 input.
+
+Restore each exact file using git show 6851c16d638f12aa01ae408355a76eac78b78f74:topics/visible-flex-exact-nearby/PATH, substituting the path below. This requires no recomputation.
+
+| Topic-relative path | Git blob SHA | Bytes |
+|---|---|---:|
+| data/cap_physical4_energy/native_ci_43286203435/block_2_4/manifest.json | a68cf3b95d7ed50c90123ac7e68587b8265e5ac1 | 116726 |
+| data/cap_physical4_energy/native_ci_43286203435/block_8_10/manifest.json | bb9e4bc5eb99262c417b303b89586d81a393eef6 | 74587 |
+| data/phase_ring_continuation/r61_step3_shared_forward/manifest.json | abc40afb7c98091b2e51cc1a98f93e05f2107b4a | 94170 |
+
+The cap indexes record producer SHA256 8525697b5250b19480bd7d7cd22e5dfb5e3706f0e1db9ee3ed5ab90bce68b14b, the physical fourfold object 91040c2271fa32c42e79d2af1ee706d4362683ecbc18f1000de2521b8c136848, delta −7789843107295549/4611686018427387904, 160 bits, 256 primitive nodes, 1024 angular nodes, normalized strip 1/32, analytic radius 1/4096, Gauss order at most 32 and target density 1/10000. The exact P2 trial array SHA is d4d0db0b582ebda4e2941e5bc9d9a15f3bfc421b828deb8967b1a7115962ef2c. Its unchanged source, original input objects and both worker provenance files remain; every dependency and leaf hash is available in the full historical index.
+
+The R61 step-3 index records producer 921c53614d217d74f651640ec51c554a38a27cb5a8747e85c3753cb16f8a5495, constructor 05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9, angular scale 4, block size 516, forward orientation, delta −7832869216826619/4611686018427387904, and original synchronous exact-affine R33 input. The full knot array, input SHA values and reconstruction parameters remain at the immutable revision.
+
+The total is 285483 archived bytes before this short index addition. This ordinary current-tree archive keeps all source, original mathematical data and active computations, and preserves exact historical restoration without changing history.
