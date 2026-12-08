@@ -1,0 +1,207 @@
+{
+  "schema": "q151-held-265-proposal-epoch-and-H020-native-member-continuations-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 480,
+  "science_files": [
+    {
+      "path": "scripts/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+      "bytes": 16135,
+      "sha256": "700c8a46809a13a58d958be35681ee9bac552c6733607d4699ba9278d83e3b84",
+      "git_blob": "4f2d8e749ce88b15349dc4b216d6ed0a7ec83d8e",
+      "ref": "d7545798f50c8b277ced482fe2c1526b1795c86a"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+      "bytes": 2727,
+      "sha256": "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb",
+      "git_blob": "3c8339b6d8c56843510447a2fe6c2fcba858a632",
+      "ref": "d7545798f50c8b277ced482fe2c1526b1795c86a"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d_job.json",
+      "bytes": 546,
+      "sha256": "762deed842cd96b4393ef3a8d712899a2bbbc036785ab9e99607e0b0b038f3bf",
+      "git_blob": "86a28db367118fb08dbfcb27b11aed0f0c4d4fa8",
+      "ref": "d7545798f50c8b277ced482fe2c1526b1795c86a"
+    },
+    {
+      "path": "scripts/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+      "bytes": 17083,
+      "sha256": "9acb0ede57ec3bb2ed412834ae201712d36dd27280171c5d67916252d6ca50ae",
+      "git_blob": "1c5b83bbb1f1f33112b5924bc4eab2f956a97b88",
+      "ref": "53952909f842c9f8b950112a4089cb9a75f3782d"
+    },
+    {
+      "path": "parameters/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d_template.json",
+      "bytes": 1023,
+      "sha256": "447da09e79e64fa056eb56147fbe4546f6a870bda05024a372a9e6da46cbd127",
+      "git_blob": "823e3a9636a3072e83c4beed0a3805334c55889a",
+      "ref": "53952909f842c9f8b950112a4089cb9a75f3782d"
+    },
+    {
+      "path": "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+      "bytes": 22356,
+      "sha256": "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355",
+      "git_blob": "6ce39bd8949134c522e958455cffd1809ed65b3c",
+      "ref": "07aa2a5a62ed88c5748733a65c463087839623cf"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.json",
+      "bytes": 4034,
+      "sha256": "90ce690aead36b047554b4fb35be1b3d16814ee688a2f0bf045da52501c68947",
+      "git_blob": "0a8ad9edb71f19d8a69a35cb0fe5205e3357dcc5",
+      "ref": "07aa2a5a62ed88c5748733a65c463087839623cf"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d_job.json",
+      "bytes": 600,
+      "sha256": "2104634e6fccaebe72764e7df7f56f401b8b46dd64e9bbee44109ff4852573c5",
+      "git_blob": "cd6a12c2a5b8f86a30f2e54f17272dec6b30ef87",
+      "ref": "07aa2a5a62ed88c5748733a65c463087839623cf"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+      "bytes": 9879,
+      "sha256": "8869199ad8fd14fdf896a83e9408dd007f76678dc223a14cd8cb610c674b1b5c",
+      "git_blob": "22f15bab05503672a8874523463f6d4d0f57d68d",
+      "ref": "07aa2a5a62ed88c5748733a65c463087839623cf"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d_template.json",
+      "bytes": 1156,
+      "sha256": "28f8440dce204e11b89b04417c270a9b70eb4e421e49a774bffb745d9e9fd102",
+      "git_blob": "0f3bda010e6b49ca6b487a08e1959b31faed0234",
+      "ref": "07aa2a5a62ed88c5748733a65c463087839623cf"
+    },
+    {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 10457,
+      "sha256": "124c5a8d72563e20106466edaf333afde9d97056a5fb1c9819d3f8db62ca41a4",
+      "git_blob": "5ab32a25016c372ce8426a4d651ecc9fcbe26951"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 8360,
+      "sha256": "5b97ec4effb324658e11e9bdad05ecc375e0b089e03a66c2ad48b90166b1b56e",
+      "git_blob": "342a8fd4b84852356a87661b702a3c94b79b6c04"
+    }
+  ],
+  "H080_free265": {
+    "original_diagnostic": {
+      "path": "results/runs/48063059384/extension-1-diagnose-H080-soft-free265-original-candidate-identity-at-472-restore/output/H080_free265_actual_saved_and_runtime_candidate_identities.json",
+      "bytes": 9451,
+      "sha256": "b0d8a01c1bc11d9d9a9aae406c0ef13c8cfde198b5eb71b175d44695bfcc5b15",
+      "git_blob": "314906173ad7995463cf6e35ff4522301222135d",
+      "ref": "aa95602b27642af68aebf856b2644e68dfc30147"
+    },
+    "original_identity_check_preserved": true,
+    "saved_g": "ece429fe19aae3560159dbf171df69f78e2300c74ffad3565291111cf24c503c",
+    "actual_current_g": "2743bdde739e4b61e8cc440bad3d124b3edf59fc8ec5250f44c91d1186708fcf",
+    "behavior": "The original unpack verifies the old bank against its actual old identity and every payload hash. The five exact vectors and parents are then registered as donor proposals in a separate optimizer directory under the actual current gradient. The original five points, true material sums and sequential parent-specific descent/Armijo checks are unchanged. The second-level proposals use the newly measured gradient of their accepted parent. New point SHA values are observations, not claims that missing old point arrays were preserved.",
+    "prior_actual_tiles": null,
+    "prior_tile_interpretation": "The original readback had no actual_tiles member. Counts remain null, not invented zero-work or4436 values.",
+    "native_preload": {
+      "original_id": 15723762624,
+      "grid_relative": "original_material_frame/replay_3011/parent_inputs/original/15723762624.zip",
+      "registration": {
+        "path": "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
+        "bytes": 4696,
+        "sha256": "a35ce76f50e809ec8ce2bc7d25e4c175943294ef8f19b53097b829d279b23d91",
+        "git_blob": "561db8217f30c67ec799bcf67b1b43c7d69aa5d9",
+        "ref": "ee49fd2c63d82c08de972280143dda573708e33c"
+      },
+      "actual_runtime_owner": "The unchanged fine-pad loader takes baseline from the real frozen root.source. The preloaded exact ZIP is used only if that original owner requests it; the original archive/run/member checks remain."
+    },
+    "current_execution": null
+  },
+  "H020_free295": {
+    "previous_stop": {
+      "path": "results/runs/48064091012/extension-1-H020-soft-free295-seven-accepted-steps-and-1282-paired-work-tiles/output/H020_signed_ancestor_continuation_stop.json",
+      "bytes": 5101,
+      "sha256": "289529728ad7936f63fbf9eeeb8a308b689b712063019584c61d6fd02d15e6b3",
+      "git_blob": "b05fe852a524a1f633bd8b9e0ad8e7187d4d1192",
+      "ref": "1f6a8d528b0e247f1779d9b3a6596a2a2f744a74"
+    },
+    "native_plan": {
+      "path": "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+      "bytes": 2870,
+      "sha256": "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4",
+      "git_blob": "86313a487671a0ae9450867271138f40b4cfef22",
+      "ref": "ee49fd2c63d82c08de972280143dda573708e33c"
+    },
+    "native_run": {
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "bytes": 3466,
+      "sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+      "git_blob": "1b90543e0aa314ffc5e37ea287ebbb7e95ad862a",
+      "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d"
+    },
+    "cycle": {
+      "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f",
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/output/cycle.json",
+      "bytes": 586577,
+      "git_blob": "76b1ea614a7ea9876bfa14f153e711d5ddc076b9",
+      "sha256": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d"
+    },
+    "behavior": "A derived truthful outer producer adds only a delayed exact-native cycle access context to the published478 continuation. The original fine-pad archive callback remains for all other archives. The one native cycle is checked against fixed Git bytes/blob/SHA and the original signed run before its original145-state/index/parameters checks. No old ZIP is synthesized, and its ZIP hash is not claimed checked.",
+    "accepted_steps": 7,
+    "retained_members": 37,
+    "retained_member_bytes": 796117,
+    "pending_paired_tiles": 1282,
+    "paired_tiles_total": 2218,
+    "old_optimizer_and_original_run_preserved": true,
+    "selector_policy_change": false,
+    "current_execution": null
+  },
+  "validation": {
+    "H2_unchanged_functions": [
+      "members",
+      "restored_proof",
+      "ancestor_access",
+      "inner_epoch"
+    ],
+    "H2_original_run_exact_except_added_native_cycle_context": true,
+    "H2_original_plan_fields_equal_except_truthful_schema_and_entry": true,
+    "original_native_member_root_verified": true,
+    "root_H2_cycle_signed_run_ref": "c23ee3a79b34353470cb7570c8b8494120f6877d",
+    "root_H2_cycle_sha256": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d",
+    "H080_265_original_unpacked_candidate_payload_before_new_owner": true,
+    "H080_265_original_search_changes_only_group_location_and_small_observation_records": true,
+    "H080_265_old_helper_and_pure_guard_sources_read": true,
+    "local_python_execution": false
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147482927947,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:15:12.738933+00:00",
+    "private_completed_utc": "2026-12-08T13:15:16.671360+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:15:12.738Z",
+    "source": {
+      "ref": "e814388862c792f2ee9f6de7072a2b6e05cc34d7",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-1-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "8debc280ee55f951089b7e11dcbb76bc4e2235017d24c0a0b77ce8bf9c7f5e83"
+    },
+    "next_request_target_job_id": 147482927947
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1379,
+    "sha256": "0e1fcc08cf4cc4d17f3667e487f9545bef5c6deb399d3cdbfaf300112bc00f5e",
+    "git_blob": "dc8ec252a0925f0cf5e43577640c30469b9c73bb"
+  },
+  "acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_change": 0.02,
+    "unchanged": true,
+    "original_open_local_fields": 7,
+    "additional_local_neighbor_angles": [
+      265,
+      275
+    ],
+    "no_new_physical_validation_gates": true
+  },
+  "reproducibility": "All scripts and parameters are small text. Large arrays remain in registered Actions artifacts with their exact hashes. Future pure templates keep real archive/execution/manifest fields null until actual completion."
+}

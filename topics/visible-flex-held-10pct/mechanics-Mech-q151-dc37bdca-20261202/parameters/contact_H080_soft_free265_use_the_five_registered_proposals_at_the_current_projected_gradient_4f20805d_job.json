@@ -1,0 +1,16 @@
+{
+  "name": "H080-soft-free265-use-five-donor-proposals-with-current-gradient",
+  "script": "contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+    "--plan-sha256",
+    "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

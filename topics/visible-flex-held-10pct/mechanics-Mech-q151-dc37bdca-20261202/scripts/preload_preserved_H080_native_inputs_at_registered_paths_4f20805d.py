@@ -1,4 +1,4 @@
-"""Preload two exact H080 native inputs at their original registered reader paths.
+"""Preload exact H080 native inputs at their original registered reader paths.
 
 The token-enabled input stage downloads only the genuine preservation archive.
 After ordinary Git text restoration, the second stage materializes an original
@@ -15,7 +15,7 @@ import time
 
 HERE = Path(__file__).resolve()
 BASE = HERE.parents[1]
-REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', '4250a1520c39dbf38fa5cd185c4d325ab7142895405025da7ca491952099b562']
+REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', '124c5a8d72563e20106466edaf333afde9d97056a5fb1c9819d3f8db62ca41a4']
 STORAGE = 'preserved_H080_native_storage'
 PREPARED = 'H080_preserved_native_input_storage.json'
 

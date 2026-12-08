@@ -1,0 +1,23 @@
+{
+  "schema": "q151-h080-free265-donor-proposal-readback-v1",
+  "entry": [
+    "scripts/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+    "9acb0ede57ec3bb2ed412834ae201712d36dd27280171c5d67916252d6ca50ae"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+    "700c8a46809a13a58d958be35681ee9bac552c6733607d4699ba9278d83e3b84"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+    "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d_job.json",
+    "762deed842cd96b4393ef3a8d712899a2bbbc036785ab9e99607e0b0b038f3bf"
+  ],
+  "archive": null,
+  "expected_execution": null,
+  "solver_step": null,
+  "original_manifest": null
+}

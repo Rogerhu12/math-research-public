@@ -1,22 +1,19 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch479_root_runtime_incremental_checkpoint_4f20805d.json；前478固定b81502b39c9ece75b98e83ac9f2bcbf0ad2bbd8d。仅本工程目录；小API文件<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不API读改大清单。
+当前notes/batch480_root_runtime_incremental_checkpoint_4f20805d.json；前479固定ee49fd2c63d82c08de972280143dda573708e33c。仅本工程目录；小API文件<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不API读改大清单。
 
-## 最新实际结果与修复
+## 480两物理入口
 
-477265诊断固定aa95602b27642af68aebf856b2644e68dfc30147，run48063059384/job147465908447：9项identity仅g不同，saved ece429fe…／runtime2743bdde…；原x/d/W/operator/能量及原bank/progress不变，payload在identity失败后未执行。下一步独立新优化器epoch验证旧bank全payload，把其5方向仅作当前真梯度下建议，原下降/逐父Armijo不改，原bank逐字保留；428在准备，未运行。
-478H2/run48064091012/job147469523237已实际失败：原native15699112427恢复exit1，HTTP原因未记录。七步/i7 paired1282/2218仍以474真pure为准，未获新场。child正在定位原native成员与最小真实恢复入口；未来best-of-pair选择改进另稿，不和失败原因混淆。
-H8四原ZIP已于472真实4/4保全。479两阶段preload仅明确登记free50与657原路径：Step5下载真实新包，Step6在普通清单恢复后解出精确原ZIP，原worker/argv/成员检查保持。尚未实测选中物理job；265/275、310路径待实际源码定位。
-单H8 fixed/free cycle原件564251 B固定478 Git历史，小位置和工作树恢复净回收557354 B；原index、已有数值不变。
+265：700c8a46…物理、f916da28…计划、762deed8…job。旧bank完整unpack后保原字节，独立signed_265_proposal_epoch用真实g2743bdde…，同5向量/parents，保持原逐父下降和true-source Armijo。原初始组actual_tiles不存在，不伪报游标。pure9acb0ede…及模板447da09e…等真实结果绑定。参数表与preload helper补原2d160和新入口，native15723762624精确落原original_material_frame/replay_3011/parent_inputs/original；原root.source与archive检查仍执行。
+H2：新worker80ce9e31…/plan90ce690a…/job2104634e…。七步、37件796117 B、i7 paired1282/2218从原474实际pure继续；478实际只native15699112427下载exit1，无新场。派生入口仅加finepad.archive真实原cycle加载context：固定Git faae9a4…/586577 B/SHA f818d163…，原run固定c23ee3…/3466 B/b0013d63…；只cycle成员，不虚构旧ZIP。原b4b与run数学不改。pure8869199a…空模板28f8440d…待实际archive。best-of-pair策略仍另稿未合。
 
 ## 其它原计算
 
-476310/run48060405863/job147456785642在Step7，七步/2041块继续。
-474H4软270/run48056740499/job147444161026从467四步/209块续；原cycle固定Git，待实际archive给a27f2c…pure。
-471/run48050986810的H4同步105/job147424426625、H8657/job147424426620继续；H6F51/run48027660136/job147344422693在Step7，root待真archive用130abd…pure。
-472/run48054588628的H8free50/job147436838399、275/job147436838503继续。七局部门+265/275保持；不增整圈/疲劳/辅助门。Q1–5与604结果复用，REPORT99494 B和25图不变。
+H6F51/run48027660136/job147344422693由root等真archive，原pure130abd…。
+471/run48050986810：H4同步105/job147424426625、H8657/job147424426620；474H4软270/run48056740499/job147444161026；476310/run48060405863/job147456785642；472free50/job147436838399及275/job147436838503。最近都Step7。保原七局部门与265/275，不增整圈、疲劳或辅助门。Q1–5与604图/已受数值复用，REPORT99494 B和25图保持。
+H4同步105拟在实际471后仅对新方向用已测势降/未移位hc的模型质量调半径；当前已有direction/726块不得重写，尚未实装。全局447审路线，428管265/H4软/657，child管H2/310，root管H6与通用恢复。
 
-## 规则与环境
+## 规则和环境
 
-最近已完成双pull：476 public12:31:41.596160/private12:31:46.452677 UTC，固定85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe，根b9484a…／topic971848…未变。479尝试单job rerun因同run物理还运行被GitHub403拒绝，已改本批独立rules-refresh，请接实际run后读双pull回执；下一时限13:31:41，派发不算完成。
-原生终端13:00:50仍不可用，约13:30:50重试；Actions与小文本继续。PAT仅CLI/env。全局447跟七原缺口与路线，428管265、H4软及657，child管H2及310，root管H6及通用输入。
+479双仓实际pull fixed e814388862c792f2ee9f6de7072a2b6e05cc34d7：public13:15:12.738933/private13:15:16.671360 UTC；根b9484a…、topic971848…、private f91824…不变。下次约13:55单rerun已完成rules job147482927947/run48067951205，期限14:15:12。476同run物理仍运行导致单rerun403，不是限流。
+H8四ZIP已真实4/4保全于16164742411/4628768/f16adf21…；preload对free50、657和265/275明确路径生效，310最终路径未接。原cycle单件历史归档479净回收557354 B，恢复仅worktree/index不变。原生终端13:00:50失败，约13:30:50重试；继续Actions与小文本，PAT仅CLI/env。

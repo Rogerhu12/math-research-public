@@ -83,3 +83,7 @@ R155实际双pull为12:22:33.331606/12:22:39.254003 UTC；476快速规则作业�
 ## 479 — 原件恢复与实际停止原因
 
 Mech-q151-4f20805d-20261202：477265实际仅g签名不同，原bank未丢；478H2在旧native15699112427下载退出，未得新场。两者实际来源及下一步界限见[479回执](results/source_receipts/exact_native_input_preload_and_actual_restore_findings_479_4f20805d.json)。H8两路径预置与单cycle历史恢复已写代码；数值worker/门槛不改。规则单job重跑因所属run仍运行被GitHub403拒绝，改发独立rules-refresh；继续原七项与265/275。
+
+## 480 — 续用原265候选与H2七步
+
+Mech-q151-4f20805d-20261202：265以原unpack核旧bank全payload，在独立epoch用当前真实g判断同五方向，原逐父下降/Armijo不改；原nativeZIP用已保全字节在准确路径预置。H2派生478入口仅加入固定Git原cycle加载，37原件/七步/1282块继续，原求解run除访问context逐字一致。[代码与参数](results/source_receipts/original_265_proposals_and_H020_native_cycle_continuations_480_4f20805d.json)。479真实双pull13:15:12.738933/13:15:16.671360 UTC，规则未变；继续七局部门，不以派发作收敛。
