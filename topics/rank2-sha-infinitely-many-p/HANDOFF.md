@@ -31,3 +31,9 @@
 通过真实 Fermat 映射保留单次 Frobenius 的矩阵系数、扭曲因子及旧标记，精确确定尖点系数与 Gross–Hopkins 归一的乘积；仍须读取完整原留数。[完整证明](results/R1332-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md)。
 
 实际同步：2026-12-08 01:54:37 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8cc9bef140508ad643f4a366e724c1dded063b81**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1333：两种分裂型共用的固定六次整数迹
+
+六个真实分支的全部相对符号归为一个固定六次数域的整数迹。通常主部无限迫同一整数序列在普通与惰素分别被平方与立方整除；六分支的真实 Hasse 商和共同 Frobenius 系数均确定。无穷次失败尚未证。[完整证明](results/R1333-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md)。
+
+实际同步：2026-12-08 01:54:39 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **73ffb9f9cda144809c40bdf4f9c24d2483dc9ae2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
