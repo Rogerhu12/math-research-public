@@ -96,16 +96,28 @@ def main(o):
     lo=min(a*d for a in box[0] for d in box[2])-max(b*b for b in box[1])
     if box[0][0]<=0 or lo<=0:raise ArithmeticError("two-dimensional lower test did not pass")
     count=8773825+nL-nU-2+inertia(P)
-    # Preserve 3e-11 for ordinary input assembly and trace coefficients.
-    unspent=F("0.0000000003")-F(max(eL,eU))-F("0.00000000003")
+    # The two scalar comparison matrices already contain these diagonal
+    # amounts. Only the Young allocations for the independent eta load
+    # change; the enclosed physical matrices and their factorizations do not.
+    old_mu=F("0.0000001")
+    original_eta=F(".00010872881")
+    mL,mU=F("0.00000000030"),F("0.00000009")
+    norm_eta=F(".0000012")
+    def eta_price(mu):
+        return original_eta+2*norm_eta**2*(1/mu-1/old_mu)*(1+F("1e-11"))
+    if max(eta_price(mL),eta_price(mU))+F("1e-8")>=budgets[0]:
+        raise ArithmeticError("reassigned physical amplitude budget is insufficient")
+    lower_room=F("1.3e-9")-mL-F(eL)
+    upper_room=F("1.003e-7")-mU-F(eU)
+    unspent=min(lower_room,upper_room)-F("3e-11")
     sigma=F((unspent*F(49,100)*10**15).__floor__(),10**15)
     width=F(float(max(h)));J2=1+(1+1062**2)*(width/11)**2
     if sigma<=0 or F(".09990270")-2*sigma*J2<=F(".0998"):raise ArithmeticError("no continuous shifted margin")
-    print(json.dumps(dict(fieldCharge=max(eL,eU),shiftLower=str(sigma),inverseNormUpperExact=str(1/sigma),
+    print(json.dumps(dict(fieldCharge=max(eL,eU),sideFieldCharges=[eL,eU],reassignedEta=[str(eta_price(mL)),str(eta_price(mU))],shiftLower=str(sigma),inverseNormUpperExact=str(1/sigma),
         effectiveInverseAbsUpper=[float(max(box[2])/lo)*(1+1e-13),float(max(map(abs,box[1]))/lo)*(1+1e-13),float(max(box[0])/lo)*(1+1e-13)],
         physicalScalarCounts=[nL,nU],terminalCount=count,firstUpper=max(map(float,box[0])),secondUpper=max(map(float,box[2])),absoluteCross=max(abs(float(x)) for x in box[1]),gramEntries=G.tolist(),
         openFirstDiagonal=float(box[0][0])*(1-1e-13),openDeterminant=float(lo)*(1-1e-13))),flush=True)
-    if count!=8773827 or max(eL,eU)>=2.0e-10:raise ArithmeticError("continuous margin requires a sharper local segment")
+    if count!=8773827 or min(lower_room,upper_room)<=2*sigma+F("3e-11"):raise ArithmeticError("continuous margin requires a sharper local segment")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("folder",type=Path);p.add_argument("radial",type=Path)
     p.add_argument("--midpoint",type=Path,action="append",required=True);p.add_argument("--slices",type=int,default=5);main(p.parse_args())
