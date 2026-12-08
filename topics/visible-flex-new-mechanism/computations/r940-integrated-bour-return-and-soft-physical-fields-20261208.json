@@ -1,5 +1,5 @@
 {
-  "entry": "free_density_world.py",
+  "entry": "actual_registered.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -252,13 +252,29 @@
     "free_density_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
       "f47721c116aaff0b549d057c6b46f6fdf007204a"
+    ],
+    "real_chart.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_and_differentiate_the_exact_physical_tangent_gram_at_the_actual_inverse_harmonic_material_points.py",
+      "07e6fa3db4255b24bdd638a78f57c60254ced0fa"
+    ],
+    "density_jac.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
+      "b68ce20b5050eb24648707812c57247701f106ab"
+    ],
+    "real_jac.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_physical_tangent_and_inverse_chart_differentials_to_every_normal_coefficient_of_the_registered_torus.py",
+      "747298635b5aa62a56a9746e251f9e7c902fdde4"
+    ],
+    "actual_registered.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_all_three_tangent_gram_entries_on_the_registered_moving_world_tori_and_check_their_actual_area_jacobian.py",
+      "fc615a664a65a07beb667c7e3a3b25a3d98b43c3"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Restore true local and distant ball reserves for the continuously period-corrected physical quartics",
+  "subject": "Evaluate the actual registered tangent Gram at inverse harmonic material points on the changed twelve-step moving tori",
   "additional_previous": [
     [
       16179384245,
