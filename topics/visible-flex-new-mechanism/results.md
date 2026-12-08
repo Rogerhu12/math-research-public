@@ -78,3 +78,5 @@
 
 - [闭Bour环面，全程厚度与开带度量](results/R940-the-hard-bour-shape-operator-and-both-balanced-shoulders-pass-through-the-full-pitch-interval-and-a-fixed-positive-collar-gives-a-thick-closed-torus.md)：42,212硬叶和1,534,713肩叶全过；一次固定a*>0得reach≥.267015、D₀<2.67003、δmat>.3185568D₀和δE>.179。
 - [十三个真实等面积形状与七次初径下降](results/R940-a-physical-radius-and-soft-wall-deformation-equalizes-the-complete-bour-torus-area-at-thirteen-pitches-with-a-measured-focal-deficit.md)：真面积独核差1.35e−10，后继十五相差2.90e−9、δmat约.32659D₀；初D降至2.675953，跨时κ与全g仍欠。
+
+- [真C²盘内材料图的全单元系数界与定量逆](results/R940-the-complete-C2-material-disk-has-a-certified-inverse-from-its-cellwise-cardinal-coefficients.md)：已证条件判据及Arb源码；非采样Jacobian，可保既有径向圆周作用。仅待真实48020305227新Q系数后取值，不冒已认证新场。
