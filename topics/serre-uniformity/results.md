@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-fixed-cubic-norm-and-the-actual-dyadic-orientation-of-both-contacts**（已证明）：[完整证明](results/R2119-the-fixed-cubic-norm-and-the-actual-dyadic-orientation-of-both-contacts.md)。唯一真实S₃二标记给C_{−η}一个固定三次F及K/k的显式norm，另一C_η/z给固定k/Q norm；良prime任何接触阶都保root permutation，split的C_{−η}全部分裂二挠，inert另一槽赋精确v(z)。2∥N错扭槽由原二标记将trace从N/2提高至N，s≡3(4)再至2N；d11的实际3-contact给η和mod27。4|N必η=(−1)^h已自动，明确不另算排除。
+
 - **R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime**（已证明）：[完整证明](results/R2119-a-quadratic-bound-from-the-poles-missing-any-odd-auxiliary-prime.md)。五CM实际全N分支，对每个奇r∤N（含r=d、r本身为pole及任大r），T_r仅乘r∤n_s的原pole，得N²≤16⌊d(d+1)∏_{s|T_r}(s+1)/6⌋。同一G_k上先证明表示真异，BMS降层至d²T_r；χ-even平移不增level，Sturm最先非零系数配合单惰pole必须伴好惰奇幂，给N²/16下界。r3/系数域歧以Raynaud finite-flat及ES另严证。
 
 - **R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families**（已证明）：[完整证明](results/R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families.md)。四个真正X_A(6)的rank1母族上给固定s=1657,98377,601,139729的非零原contact Brauer类；对同一指标n的±23/±7/±23/±17同余类，实际F_n与指定A反迹，且v_s(U)=1+v_s(n−δ)，H真歧恰v_s(n−δ)偶、条件密度s/(s+1)。全部twist的6d支持已付，四固定EDS这些prime-index类的完幂项有限；不排任意别的CM参考。

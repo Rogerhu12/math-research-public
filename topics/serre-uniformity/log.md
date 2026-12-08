@@ -275,3 +275,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五CM实际全N分支，对每个奇r∤N（含r=d、r本身为pole及任大r），T_r仅乘r∤n_s的原pole，得N²≤16⌊d(d+1)∏_{s|T_r}(s+1)/6⌋。同一G_k上先证明表示真异，BMS降层至d²T_r；χ-even平移不增level，Sturm最先非零系数配合单惰pole必须伴好惰奇幂，给N²/16下界。r3/系数域歧以Raynaud finite-flat及ES另严证。
 核验：5c436594完整稿root/global/kummer独读；BMS Th8/(25)、Sturm原Th1与Raynaud3.3.6直接核；root/height补residual r有限平坦系数证明，明确不用p≥5论文代替r3。d²平移、r=d Clifford及所有pole/小素边界全核。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-fixed-cubic-norm-and-the-actual-dyadic-orientation-of-both-contacts.md完整证明及五表同步。
+唯一真实S₃二标记给C_{−η}一个固定三次F及K/k的显式norm，另一C_η/z给固定k/Q norm；良prime任何接触阶都保root permutation，split的C_{−η}全部分裂二挠，inert另一槽赋精确v(z)。2∥N错扭槽由原二标记将trace从N/2提高至N，s≡3(4)再至2N；d11的实际3-contact给η和mod27。4|N必η=(−1)^h已自动，明确不另算排除。
+核验：b1a3ab79全文root/height独审；root独立展开三根积及两norm常数，S₃ centralizer、真实2标记、d11点数/c₆余式及level4 FY/degree-d扭同源全核。2∥N两倍trace与norm下界用同一槽。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
