@@ -401,7 +401,7 @@ def price_local(local,i):
     if not np.isfinite(l2).all():raise ArithmeticError('invalid angular L2 observation')
     return dict(element=i,nodes=points.tolist(),sample=retained.astype(float).tolist(),
                 l2=np.minimum(full,l2*UP).max(axis=0).tolist(),
-                trace=roots.tolist(),shift=sigma,reserve=rho,fieldCharges=charges,
+                trace=roots.tolist(),meanTrace=meanroots.tolist(),shift=sigma,reserve=rho,fieldCharges=charges,
                 negativeCounts=counts,complete=full.max(axis=0).astype(float).tolist())
 
 
