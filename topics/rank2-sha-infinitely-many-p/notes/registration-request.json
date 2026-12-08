@@ -1,14 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "3db67fea823ba51a4a59a63be545df213967cf04",
-  "entries": [
+  "reviewed_commit": "296b50caa89c9019ee1892342dc81396011824df",
+  "supplements": [
     {
-      "number": 1432,
-      "source": "notes/2026-12-08-the-hamilton-quaternionic-model-for-the-original-rank-two-signed-derivative-and-its-four-integral-cm-axes.md",
-      "source_blob": "4560390f403c7de22ccdcab98084c7170a83da87",
-      "result": "results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md",
-      "title": "原秩二首导的Hamilton模型、完整signed单位比较与四个整CM轴",
-      "summary": "对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。"
+      "number": 1433,
+      "source": "notes/2026-12-08-a-positive-proportion-of-the-second-hamilton-sphere-and-the-closure-of-the-neighbour-tests.md",
+      "source_blob": "ac9adbc3ba53397f5006d3233bff0e361cc6c7a5",
+      "result": "results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md",
+      "title": "全惯素的真实邻点正比例计数与同一表示中的闭包阻碍",
+      "summary": "对每个充分大的惯素，以固定全旧水平的 Brandt–Ramanujan 计数得到正比例的真首邻及二层相同秩零单位值。实际同一表示的 μ5−μ3 保留整个奇矩并消灭全部同旧首邻传回核；真实首边单位质量将它与 μ1 区分。已逐字核全稿和 Voight、Deligne 原始定理，尚未由这些数据推出原零角首导非零。"
+    },
+    {
+      "number": 1433,
+      "source": "notes/2026-12-08-two-distance-two-toric-periods-with-a-common-rank-zero-factor-on-noncommuting-apartments.md",
+      "source_blob": "116d2da9b482c537d160bfc97c4f90b0d702f5c5",
+      "result": "results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md",
+      "title": "非交换双轴的完整二层周期与同一秩零因子比较",
+      "summary": "在同一正密度 ray 构造非交换 Gaussian/Hamilton 两轴、真实非零奇邻及非零二层中心；两参考共同含 E28125。完整局部投影给 FG=X^{p/(p+1)}ιBG2=−BG/4+d*BG*，FH=BH/4+e*BH*，从而 FH=WFG+(U+W)BG/4。保留半对数倒数相位、W′和非零质量，证明同一素数两种真选择至少一种 U(0)+W(0)≠0；好素 principal-idele 因子相消，不会凭空给原首导的非零值。"
     }
-  ]
+  ],
+  "entries": []
 }
