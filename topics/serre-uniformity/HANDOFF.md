@@ -12,7 +12,7 @@
 
 11:21–11:32 GitHub core403、原生11:22仍不可用，期间继续纯数学及原文审计，消息保全exact源；11:32恢复后立刻实际pull。三README同原blob无变，最新actual时点/已读head附下。
 
-root独占正式results与五表，各代理HOLD main。待正式：ray/Selmer19241源50416369106dcdb0a043d63da1e2dae96bd2064f已root/height全文审且root独立V8五域全部点/根/符号核，补充原z自配对消3位未知λ正在冻结；单一EDS全分母m_D原6398源已完整消息备份（hash41dd7acb3f93a79f3380d879caec5ffe94bb1eaf，非已远端创建），root正存核，去旧1+h(J)及τ(m_D)界；global继续原总division之最大ab层的精确一层损，height继续一/二pole全字符直接投影，kummer消费同一原half及完整Selmer。近线性19903正式含全P整J加强替换source旧t指数。
+root独占正式results与五表，各代理HOLD main。allcontent已84db9feef266b5eb00e738e6f9609590a5b97e5f推，immutable e9b73ebc0e677491926df5bb5481482fcc66275a全文核同，包含同一EDS控制原p与pole的联合content。ray/Selmer19241现正式；实际z的完整3/d符号13451源f73174695b72dcfa4bffec91384b4365e0137749已root全文读，height独审通过，root继续核数表。原总division的最大ab一步14239源98ae51bb50fa35186cac4a9eb4231e98f696ccad已冻、两代理核，root待全文审。非整一/二pole直接投影16294源600183d4de906c063897901b9ce23db3d25eb0e9待root审；均非绝对界，继续剩余实际CM簇。
 
 [open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对量词未付。任大U/R及导子、浅pole孤立p、同CM大N仍在；generic rank/class条件与固定support有限均不替代绝对界。原p扫描DONE；R15/R119已付odd ram genus及k1 Gaussian，勿重计；Serre Lean cf335989仍sorry、2509.18275v1 Lem6缺口不用。完成一条继续下条，不因时间或环境停。
 
@@ -34,6 +34,16 @@ root独占正式results与五表，各代理HOLD main。待正式：ray/Selmer19
 
 
 splitinert已2033ec7bf277d563a73d919a9c1f3c267ba35470推并immutable blob2c10a600965118c212c7be587264b2bc6e93ffae核同。allcontent正式另含root联合原p的(3)(4)，global独核通过并确认split-CM也在joint原定理覆盖，不只p惰M。近线性abed97bc immutable blob739fe61a8ddf7eb0f47a82b79f5c8990853743f2核同。
+
+
+本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：rayselmer
+
+**R2119-ray-character-conditions-and-common-local-two-selmer-restrictions**（已证明）：[完整证明](results/R2119-ray-character-conditions-and-common-local-two-selmer-restrictions.md)。五域实际三线χ的指定Frob/精确ramification存在性等价W中有限V_T的单位—Cl(W)[2]—Cl(W)/2方程；可行χ给候选S4域，未等同实际E。所有allowed twists D_b的Sel₂在11局部全零；四域strict-at-3子群于d全部落同一固定d₀线。给一曲两点整参数族与五域逐项有限域证书，排任意粗糙正非cube B及无穷不同W，含原exact全N小素检验。
+
+核验：19241源root/height全文独审，root有限域独算roots/points/参数恢复/Legendre全通过；ray充分性、transfer到S4、strict-at-3量词及CRT/Eisenstein均逐项核；Stoll §1 primary直接读。
 
 
 本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。

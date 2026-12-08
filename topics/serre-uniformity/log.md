@@ -215,3 +215,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一个S令[m_D]S=R，τ(m_D)≤1+Z₀+#pole，m_D≤4(Q+1+2√Q)Q^Z₀；g=gcd真pole阶给∏q^(2e_q)≫den(J)^(1/3−(2Z₀+4)/g)，完全去原1+h(J)损，并量化无首层的分母质量。root同证并经global复核 m_{D,𝒫} 含所有选定原异常p的content亦满足三界：两类合计至多log₂(1+Z₀+s)个非primitive。其余全部原p在同一Ξ原fulltors·所有quadratic-ab上，R的每p^a除点联合像完整∏C[p^a]，含split CM；真pole普通类商在已证共层保留。
 核验：6398消息源root独算blob41dd7acb3f93a79f3380d879caec5ffe94bb1eaf核同；root/global独核单一S全divisors、各prime仅一个首次出现、2/3界<30、链每步≤Q及g指数。root新增合并原p推论由global复核，并回读joint4bb980d的split-CM完整H¹/满像条件；Ingram原文Th3与p612已直接核。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-ray-character-conditions-and-common-local-two-selmer-restrictions.md完整证明及五表同步。
+五域实际三线χ的指定Frob/精确ramification存在性等价W中有限V_T的单位—Cl(W)[2]—Cl(W)/2方程；可行χ给候选S4域，未等同实际E。所有allowed twists D_b的Sel₂在11局部全零；四域strict-at-3子群于d全部落同一固定d₀线。给一曲两点整参数族与五域逐项有限域证书，排任意粗糙正非cube B及无穷不同W，含原exact全N小素检验。
+核验：19241源root/height全文独审，root有限域独算roots/points/参数恢复/Legendre全通过；ray充分性、transfer到S4、strict-at-3量词及CRT/Eisenstein均逐项核；Stoll §1 primary直接读。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
