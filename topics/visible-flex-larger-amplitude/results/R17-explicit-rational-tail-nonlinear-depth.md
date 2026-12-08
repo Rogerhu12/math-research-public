@@ -446,11 +446,13 @@ $$
 精确分数账本从仓库根运行：
 
     python topics/visible-flex-larger-amplitude/computations/closure_rational_nonlinear_constants.py \
-      --source-report topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-trace-m46-s512.json \
-      --out topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-nonlinear-constants.json
+      --source-report topics/visible-flex-larger-amplitude/computations/closure-rational-r17-source-input.json \
+      --out /tmp/closure-rational-nonlinear-constants.json
 
 该脚本只核算本文明确常数之间的整数/分数比较；全频流存在性的推导在 §§3–6。它不把浮点 PDE 迭代的成功作为证明。
 
 $d_0 2^{-4096}$ 在实数定义中非零，普通 double 不能直接保存。当前 far192/256 的数值图还需要**尺度化传播和严格余项界**才能接到本文的完整非线性图。本文也没有给出任意有限角截断可以把高模高度设0的许可：R15 的第47模以后从二阶起被强迫。
 
 已支付的只有 R15 所留的具体局部常数和共同非线性深起点。保留的工作是：真实有限头的解析/余项预算、浅 cut 的大幅 trace 匹配、固定新 $g$ 的加密，以及完整闭曲面的连续空间嵌入、reach 和强幅度。它们仍须继续计算。
+
+2026-12-08 storage note: the source report's five consumed model constants are preserved bit for bit in the fixed input above. The kernel and all36 arithmetic comparisons are unchanged. The completed s512 sampled linear rows are not inputs to this proof. Historical output and both compact/pretty byte identities are retained in the [source recovery note](../notes/2026-11-12-closure-rational-deep-tail.md); a fresh run's source-file digest naturally identifies the smaller input envelope.
