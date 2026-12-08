@@ -12,7 +12,7 @@ Only the 3 complete report copies listed below are selected. Their current size 
 | 1 | `run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json` | 51644 | `174a46724729c392689a3a6387aea2a2ca65e9b0` |
 | 2 | `run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json` | 49808 | `e5055bf95d0500dbe2b5379fa3cc0c6fbe087d32` |
 
-The current representation is fixed at commit `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. Its full SHA256, complete original-publication representation and exact path are in [the full manifest](2026-12-01-run124-completed-reports-manifest.json).
+The current representation is fixed at commit `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. Its full SHA256, complete original-publication representation and exact path are in [the full manifest](https://github.com/Rogerhu12/math-research-public/blob/22f392c6e4de87db596f8e09644a37ed92f8c047/topics/visible-flex-larger-amplitude/notes/2026-12-01-run124-completed-reports-manifest.json).
 
 ## Complete result and true input preservation
 
@@ -39,8 +39,10 @@ The reader [restore_run124_completed_reports.py](../scripts/restore_run124_compl
 For each needed row, fetch its displayed historical commit in a separate working copy, then run the complete retained reader there. A concrete index0 example is:
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin 22f392c6e4de87db596f8e09644a37ed92f8c047
+git show 22f392c6e4de87db596f8e09644a37ed92f8c047:topics/visible-flex-larger-amplitude/notes/2026-12-01-run124-completed-reports-manifest.json > /tmp/run124-manifest.json
 git fetch --filter=blob:none --depth=1 origin 731c78b5f597b287a7cc2487f5533854af72e1d6
-python topics/visible-flex-larger-amplitude/scripts/restore_run124_completed_reports.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run124-completed-reports-manifest.json --repo . --index 0 --variant original --output /tmp/run124-original-report-0.json
+python topics/visible-flex-larger-amplitude/scripts/restore_run124_completed_reports.py --manifest /tmp/run124-manifest.json --repo . --index 0 --variant original --output /tmp/run124-original-report-0.json
 ```
 
 Use `--variant current` after fetching `023a371e3f80d31c5b47f8df7f645ed15cb46ef8` to recover the exact current selected representation. For Run124, select indices1 and2 as needed; the manifest's index table is authoritative. These commands are a recovery recipe, not evidence that they were run during retirement. The historical object includes all original process observations and numerical outcomes. If a future full scientific reproduction is desired, the separate original-source commands and complete original budget in the manifest are used on public Actions, recording that future run's real identities. They do not fabricate the old PID, clocks or outcome.
@@ -54,3 +56,7 @@ The current numerical parent protocols use each run's own complete design/frozen
 The ordinary publisher verifies every selected current whole identity and every declared retained current/fixed source, parameter and original conclusion. It also checks both historical representations at their actual full paths, then writes a small actual administrative receipt and deletes only the selected report paths in an ordinary commit. It does not run the scientific solver or history reader as an admission condition. Root retains sole control of main, refs and dispatch.
 
 The actual receipt supplies the final byte accounting. Prior retirements are not included in this saving, and no capacity is considered released before the ordinary push succeeds.
+
+## 2026-12-08: complete administrative manifest in immutable history
+
+The ended administrative manifest is preserved whole at the fixed link and by the revised recovery commands: 12048 bytes, Git `018bbd4e4cc4601c6f8e14e5c2cb50e8a15aaa92`, SHA256 `949a56d6b31844360f8135bbe5fa7ac2b6e0cbd34268cce76a567db48480175f`. Its exact fixed-commit content was read and matches the unchanged reader's embedded full-manifest hash; the reader remains Git `155ff9d0fca17aa7e061825e2f7f8b11a7bdc3c2`. Only this administrative duplicate is removed now. The earlier scientific report saving is not counted again. Full source, independent inputs, scientific conclusions, all raw/recovery objects and unresolved branches remain. In particular the cancelled standard-forward branch has unknown scientific exits and remains wholly protected.
