@@ -15,13 +15,13 @@ from axial_lengths import extra
 from joined_material import member
 
 
-def bank(W,data,nfull):
+def bank(W,data,nfull,diagonal=None):
     ts=data['radial_nodes'] if nfull==4096 else np.unique(np.r_[np.linspace(.0001,1,93),1-np.geomspace(.00001,.12,21)])
     C=data['parent_fourier'];co=data['added_bspline'];css=data['scale'];m=int(data['mmax']);parts=int(data['parts'])
     ori=float(data['orientation']);L=W.shape[3]
     b,K,rho,f,_=raddesign(ts,W.shape,W.h)
     weights=np.gradient(ts)*f*np.exp(b);weights/=weights.sum()*nfull
-    stat=None;loss=0;contacts={};supmin=(float('inf'),0.,0.);diag=np.array([.06731396848262847,.1756892071383089,2.756996824379063]);u=2*np.pi*np.arange(nfull)/nfull
+    stat=None;loss=0;contacts={};supmin=(float('inf'),0.,0.);diag=np.array([.06731396848262847,.1756892071383089,2.756996824379063]) if diagonal is None else np.asarray(diagonal);u=2*np.pi*np.arange(nfull)/nfull
     # All old material indices and all new physical coefficients participate.
     for k in range(0,len(ts),8):
         a=slice(k,k+8);B,F,_,_=setgrid(C,W.shape,ts[a],4096,nfull,m,parts,css)
