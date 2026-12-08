@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-regular-quadratic-representation-from-composite-order-neighbors**（已证明）：[完整证明](results/R2119-a-regular-quadratic-representation-from-composite-order-neighbors.md)。同一原E的每个squarefree原素积n给真正循环n-neighbor有理D_S扭点；所有mixed邻首阶a²≥41²，étale首频CRT恰分成各单p指数和，tors迫den(J)^(1/n)|∏N_p而无合成域重复损失。非整J一次遗漏最大原素后，其余D_p生成F'的每个非平凡角色均由实际非挠点出现，B(LF')含完整regular representation，rank≥[F':Q]≥[F_T:Q]/2。每个真pole在全F_T分裂。未给整J同结论或uniform rank上界。
+
 **R2118-ordinary-frobenius-at-every-positive-contact-depth**（已证明）：[完整证明](results/R2118-ordinary-frobenius-at-every-positive-contact-depth.md)。原同Eisenstein比较的每个positive opposite q7mod12，包括3|v_qJ的inactive接触，实际Frobenius相位比较给4q=a²+3b²且2^{b−1}P|a；仅ratio−1恰损一层2。Chen8的整段triple zero由固定B_|2k−1|(G+T)给出，完全在旧U之外；simplezero为B_|2k+1|(G+T+Z)，两列每个q19mod24皆≥4P²。精确5倍点给k=0或1mod5；h+16在8层无此类额外prime。全深量词新增，未界任大k。
 
 **R2119-all-original-neighbor-characters-on-one-mordell-curve**（已证明）：[完整证明](results/R2119-all-original-neighbor-characters-on-one-mordell-curve.md)。同E全部原p的真实正quadratic characters D_p两两不同；ramification矩阵给span维s≥t1+ceil√t3，未冒称全独立。两ε靶在真实三分线域内实L=Q∛Δ统一同一Mordell B；原R=(c4,c6)在存在原p>37时必无限阶，两个剩余挠J用5/7/13真迹全排。非整J除最大p外各Y_p无限阶，故rank B(LF_T)≥t；整J大p除最大两者外亦各贡献独立character。旧反分歧R15/R2073不重复计新，未取得所需uniform rank上界。

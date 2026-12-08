@@ -373,3 +373,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 原同Eisenstein比较的每个positive opposite q7mod12，包括3|v_qJ的inactive接触，实际Frobenius相位比较给4q=a²+3b²且2^{b−1}P|a；仅ratio−1恰损一层2。Chen8的整段triple zero由固定B_|2k−1|(G+T)给出，完全在旧U之外；simplezero为B_|2k+1|(G+T+Z)，两列每个q19mod24皆≥4P²。精确5倍点给k=0或1mod5；h+16在8层无此类额外prime。全深量词新增，未界任大k。
 核验：源8d9e3579/829304d7全文9739 root/height双审；根精确Q算术核5G/5(G+Z)，整数多项式乘法核h+16 norm；全深同special fiber、相位factor与准确2层损失均核。
 实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-regular-quadratic-representation-from-composite-order-neighbors.md完整证明及五表同步。
+同一原E的每个squarefree原素积n给真正循环n-neighbor有理D_S扭点；所有mixed邻首阶a²≥41²，étale首频CRT恰分成各单p指数和，tors迫den(J)^(1/n)|∏N_p而无合成域重复损失。非整J一次遗漏最大原素后，其余D_p生成F'的每个非平凡角色均由实际非挠点出现，B(LF')含完整regular representation，rank≥[F':Q]≥[F_T:Q]/2。每个真pole在全F_T分裂。未给整J同结论或uniform rank上界。
+核验：源9c808b1a/3bc8127d全文11794根独立审；general eta权/微分、mixed a²、高阶log估值、CRT首频与每个单norm核全，root恢复runtime后从immutable源逐字取回；新actual pull三README均无变。
+实际pull回执：run47995037155/job147301329705 actual git pull --rebase：公2026-12-08T07:55:46Z已读6cd7de5dfae6cd06247111b9c59539e25461b00c，私2026-12-08T07:55:53Z已读1788b4a10ae63ade8c346fc4616fe4cdd5319ae8；根/题/私根三README原blob无变，root已核实际回执与空差异。
