@@ -39,3 +39,22 @@ A different family fixes $d=17/625$ at every phase and independently scales to i
 ### A single embedded equal-area parallel for the whole time interval
 
 The fixed offset is $d=17/625$. Integer range tests on all 190691 world cubes cover the compact fields at every temporal interpolation endpoint. The transfer bound gives reach greater than .08537845 on the unscaled surface before the offset. Hence the constant parallel is regular and embedded for every time, with reach greater than .05817845 before its equal-area dilation. The resulting positive dilation is continuous. The bound certifies the definition of the movie across the full interval. The required radius is measured from the actual initial diameter and is substantially larger. Native `48136110473`, job `147724912497`, artifact `16202420737`, 1689 B, SHA-256 `65b34e6655a0ba9f06b4898b03b8dc1ece022dfa25fbbff8352d1b3187b0a7c0`.
+
+### Directed endpoint geometry after the actual equal-area dilation
+
+For $d=17/625$ the integral of $d^2K$ vanishes by Gauss–Bonnet. Let $C=X_s\times X_u$, use the original knot-patch material units, and choose the outward normal $-C/|C|$. The increment relative to the independently enclosed pre-repair area density is the sum of the true compact-field change in $|C|$ and
+
+$$
+d\frac{G_{uu}(X_{ss}\cdot C)-2G_{su}(X_{su}\cdot C)+G_{ss}(X_{uu}\cdot C)}{|C|^2}.
+$$
+
+The directed evaluation of the first term uses $(C_{\rm new}-C_{\rm old})\cdot(C_{\rm new}+C_{\rm old})/(|C_{\rm new}|+|C_{\rm old}|)$, with the change in the cross product computed directly from the two compact displacement derivatives. The six exact Bernstein jets of each rational patch pass through every saved physical layer. On compact-support boundaries the first and second derivatives are those of the positive fifth power on the whole interval. The two actual endpoint integrations used 1549797 leaves in eight chunks. Every leaf attained the requested directed width. Adding the independent initial and terminal baseline enclosures gives
+
+$$
+238.719317277224\le A_0\le240.234749940705,\qquad
+238.339443165027\le A_1\le239.847934892319.
+$$
+
+Thus $.997644448259\le\sqrt{A_0/A_1}\le1.003968192855$. The original material-mark chord on the parallel initial image is at most 2.68889357849. On the unscaled terminal parallel it is at least 8.54919540651. The true raw normals at the two material marks have errors bounded using the certified raw reach $>.08$ and the Lipschitz bounds of the two actual intervening physical maps. The initial diameter obeys $D_0\le9.4835+2d=9.5379$. The terminal pair therefore gives $\delta_{\rm mat}\ge2.920081877948>.3D_0$. A second pair has unscaled terminal separation at least 12.08620943687, giving $\delta_E\ge1.259919872594$ on the same terminal image. These bounds use the registered labels on the repaired raw world before the separate harmonic re-registration. Both whole-time positive reach at the required radius and a single coincident intrinsic metric are open for this input.
+
+Native `48137586207`. The eight immutable compact output artifacts are `16202561587,16203900235,16202616835,16203850353` at time zero and `16202353965,16201014315,16202122802,16203505490` at time one in increasing patch order. Each output gives its outward-rounded additive bounds as signed integers of denominator $10^9$; parts zero also contain directed label intervals.

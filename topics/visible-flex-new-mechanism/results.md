@@ -357,3 +357,5 @@
 - [任有限谐波共平移的圆条带顶点判据](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)适用于波过零、容许整圆、有限指数子格，给两时精确全局极小与至多三个活波的正则形导；定真连续时间需另用同文的有向实数提升条件。
 
 - 2026-12-08 [真实全赤道的192条极射线及变分](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。48136641262贯穿两接缝、真实平柱的192射线已抵赤道，横向log峰1.35907、斜率.20652、长6.97682..7.19522（目标7.13850），有限帽口.50836遗漏这项。仅接同一真F的全部法向Jacobi载荷实步48138050833。
+
+- [常法偏移17/625真闭环面](results/R940-the-two-one-sided-rolling-radii-balance-an-actual-repaired-equal-area-torus-by-a-signed-normal-offset.md)全时嵌入，同末材料幅≥2.920081877948、像幅≥1.259919872594，初径≤9.5379；1549797有向积分叶，尚欠题厚与共同g。
