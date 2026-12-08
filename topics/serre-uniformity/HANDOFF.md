@@ -29,3 +29,15 @@ root/global/kummer均全文复审11005字source；root核arbitrary-U角比较及
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 旧run47995037155第50次启动失败已由既有请求文件触发的新run48167530304完成替代；job147836324451已核实际公/私pull与三README原blob，无规则变化。发布前另核main eef21e73ace0a5bca474b415c57ac89d2a2a9336 根/题README同版本，私QUEUE本会话进行中仍在。
+
+## 本次完成：mindef
+
+**R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs**（已证明）：[完整证明](results/R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs.md)。全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。 新增原孤立p的最小绝对定义度恰s=max((p−1)₂,(p+1)₂)，且s|[F:Q]不要求F正规；p=1(4)由全实cyclic度s实现，p=3(4)由H内有实嵌入的度s域实现，若要求Galois则最小2s。全实定义target排p=7(8)；p=3(8)须其primitive同源二次域恰一半实位分裂、一半复化。
+
+root/height/kummer均全文复核6221字continuation；root/global另核Galois最小2s。w=[c,i²]^{s/4}在H上i^{−s}、B上平、原p上−I；p=3(8)逐实际embedding轨ε_j ε_{j+2}=−1且轨长4整除。严格区分有实嵌入和全实；所有目标与点域固定M，未用局部相容性证明原异常存在。 推送错误后job147838678760公开仓库实际pull --rebase步骤已success，私库步骤仍运行且最终logs未发布；不把私库待完成步骤记作完成。
+
+本次实际同步：run48167530304/job147836324451 actual git pull --rebase：公2026-12-08T21:39:36Z已读e5b0d77c9fe1a1407418c7a9af4ea4ca3b9c1d52，私2026-12-08T21:39:42Z已读fb373a6e02e558c16b93773943ca4bfcc5b292c9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+21:42:06 UTC更新候选b20a7db8e2b92127ed5c14bb6ec36a0f5ba39d3f遇GitHub GraphQL错误，随后检查主分支未含本增补。已立即触发run48167530304/job147838678760实际rebase；公开仓库clone/checkout/pull --rebase步骤已completed/success，已再核main e3043e85c918fce877ffabe401403fc5c5486027 根/题README原blob无变后重推。私库步骤仍在运行，最终完整log尚不可取，完整回执到达后续补；上述21:39完整回执未冒作这次新回执。
