@@ -43,3 +43,13 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：hecke
+
+**R2119-one-full-lowered-hecke-integer-and-the-ring-class-obstruction-at-every-split-pole**（已证明）：[完整证明](results/R2119-one-full-lowered-hecke-integer-and-the-ring-class-obstruction-at-every-split-pole.md)。原B的D_{p^h}⊂S且p∤D_{p^h}时，Dimitrov真实Artin R=T（乘性p位unit Kummer给integral crystalline lift）把全部M=∏p^h整除同一非零H_{q,S}(ε_q(q+1))，L_S=2^10 rad(S)²、q为S外真坏prime；含固定d及全N普通probe。固定S且全部p充分大后同一个有限表非CM F满足B[M]≅F[M]，每split真pole以scalar determinant平方得trace modM²、实际endomorphism conductor f|(π−π̄)/(M√−d)，对应joint ring-class整数；逐pole r≫_{S,ε}M²(log M)^{2−ε}。无需固定S的残层结论D_p(1+√r/p)≫_ε(log p)^{1−ε}，仍不覆盖全inert或无界support的绝对原p界。
+
+核验：root逐字25376、global全稿、height§§2–4全文独审。root亲读Dimitrov§1.2/Def4.2–4.5/Th6.6、Sutherland§2.2、Pazuki1.1(1)/式50、Murty–Pasten7.1；Artinian BT与wild conductor、同一sign整M、scalar²及actual f|v/M均逐项核。
+
+
+本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

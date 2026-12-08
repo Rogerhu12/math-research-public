@@ -27,3 +27,8 @@
 新增§4共享浅pole向量筛：每p的候选k只占(P_p)^t向量中一个，精确通过比例∏(1−a_p/P_p^t)，保留任意旧pole阶及有限/实近似。新增§5用每p各域trace0元之和与w_p=(1+pz)/(1−pz)同时保高阶绝对norm1、使每域π_k^12≠1 modp²；只加一个任意指定深度2∏p^{e_p}(e_p≥2)真pole，其完整E[p^{e_p}]分解群已scalar，仍以真实doubled主idèle排全部候选k/原ℓ>37，原任意旧pole及有限局部symplectic torsion数据可保持。构造满像族不代全体原曲线。
 核验：root全文44181（母段已审）、height/kummer全文新两节独审；每域相对迹/任意高层绝对norm、deep处整个分解群、旧浅pole单位项和局部m挠symplectic连续性均支付。
 实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-one-full-lowered-hecke-integer-and-the-ring-class-obstruction-at-every-split-pole.md完整证明及五表同步。
+原B的D_{p^h}⊂S且p∤D_{p^h}时，Dimitrov真实Artin R=T（乘性p位unit Kummer给integral crystalline lift）把全部M=∏p^h整除同一非零H_{q,S}(ε_q(q+1))，L_S=2^10 rad(S)²、q为S外真坏prime；含固定d及全N普通probe。固定S且全部p充分大后同一个有限表非CM F满足B[M]≅F[M]，每split真pole以scalar determinant平方得trace modM²、实际endomorphism conductor f|(π−π̄)/(M√−d)，对应joint ring-class整数；逐pole r≫_{S,ε}M²(log M)^{2−ε}。无需固定S的残层结论D_p(1+√r/p)≫_ε(log p)^{1−ε}，仍不覆盖全inert或无界support的绝对原p界。
+核验：root逐字25376、global全稿、height§§2–4全文独审。root亲读Dimitrov§1.2/Def4.2–4.5/Th6.6、Sutherland§2.2、Pazuki1.1(1)/式50、Murty–Pasten7.1；Artinian BT与wild conductor、同一sign整M、scalar²及actual f|v/M均逐项核。
+实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
