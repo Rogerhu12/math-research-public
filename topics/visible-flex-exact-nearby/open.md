@@ -19,9 +19,9 @@ R595/R597/R599–601的完整bulk/两帽Taylor与Cauchy回落已成，其适用�
 ## 3. 同场phase完整Schur、实际新高域及uniform迭代
 
 [R609](results/R609-analytic-characteristic-labels-at-the-explicit-physical-rotation-lock.md) b931ce90已闭同R607/R608的实际解析labels：真family reset |δξ|<3.1037595e−8，完整负带/两移动根/端label/度量奇异积分后复误<2.85e−9；exact Fourier头和统一尾得到h带>.000498931358、复|h′−1|<.005901197，两端inverse共同label带.000487、真实inverse curvature |ψ′|<1.682。这不是条件KAM。旧R596 .00384893域不能搬用。
-完整Jac的新增α/ξ Schur仍open。matching已发真正355 P6有号弱phase行和同一次正/转置解；真实scalar hθ与metric移动根项在exact-label均值中逐端消掉，内部g″/n及北polar homothety保。H0是设计中心，旧h592和新affine/transport/h609的全余单付。已知bare cycles>.0031320/整显式族>.002752不足以代连续校正与phase的真实配对。
-global接同场高域：R607真实F的全时间/两根奇权积分已正式6df689c1/7d4f0c03；同场b核已过，正式结论及两根q/V/四导由amp继续。R611真实cut射击/turn小矩阵为待保存结构接口；单357秩公式不能自动覆盖原全方程。
-覆盖主线改用原物质P=0..354/Q：逐时正质量PaP消去低共法，构造真Q内Green、正翼受限elliptic和物理试/测试。若用全南初值corrector，它会把低u整个消掉，故不能用单trace saddle规避重合和全体源。真Q传播与terminal差、有限补、所有径源和两帽仍须实价。
+原d₁的新增α/ξ完整Schur仍open；[R613](results/R613-a-root-localized-control-for-the-complete-meridional-phase-system.md)b9ca6fa1已用真北根内侧另一个径向metric列关闭同R607完整355+phase线性附行，ε=2^-54、Schur>5.27e−10、逆<4.68e21。它用于选基准metric，仍需全高反馈和可用强非线性预算；最终族固定g不变。matching已发真正355 P6有号弱phase行和同一次正/转置解；真实scalar hθ与metric移动根项在exact-label均值中逐端消掉，内部g″/n及北polar homothety保。H0是设计中心，旧h592和新affine/transport/h609的全余单付。已知bare cycles>.0031320/整显式族>.002752不足以代连续校正与phase的真实配对。
+global接同场高域：R607真实F的全时间/两根奇权积分已正式6df689c1/7d4f0c03；[R612](results/R612-the-signed-phase-and-both-turning-symbols-at-the-explicit-rotation-lock.md)3bc39fff已给同场b∈(.69447969872,.70523388664)、全j主弦>.5714555、两真实q/V/四阶表。新正领真Taylor与ψ三导c2d9e3ae/29bdbf27已成。[R611](results/R611-material-weyl-reads-at-the-two-physical-turning-circles.md)205e61f1和真实P6点读保真357端口；[R614](results/R614-complete-positive-cap-coercivity-at-the-explicit-rotation-lock.md)31ef8dc2已独立闭同场全正翼zero-turn能量、原正径f和全raw=natural帽，故R607 true-turn C⁻¹条件已补。单357公式仍不能代全覆盖。
+覆盖主线改用原物质P=0..354/Q：逐时正质量PaP消去低共法，构造真Q内Green、正翼受限elliptic和物理试/测试。若用全南初值corrector，它会把低u整个消掉，故不能用单trace saddle规避重合。global的R615正给全光学有限头内真实355trace稳定替换及有限正交补；余finite普通/算术例外、高块和所有径源保留。真正terminal用两侧物理残差r_L G_S r_R，北turn共法失配仍为输出；R596 5785.702传播价不直接换点，R607整传播另验。
 取得同场全逆后，真实源强恢复、沿迭代uniform逆与累计带损都必须闭。85e5026d mean模rawGauss恒等式保实际测试、κ、缺陷；R598仍仅full raw零才消κ。
 
 ## 4. 真开握存续、固定g全时族与全部几何目标
