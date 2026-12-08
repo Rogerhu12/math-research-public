@@ -15,3 +15,13 @@
 本次实际同步：run47995037155/job147800524846 actual git pull --rebase：公2026-12-08T20:45:46Z已读b0a9173551f3358b7df303105e16b15a58ba63d2，私2026-12-08T20:51:06Z已读b2222fd72fe4caf2d6e2eb45443c9ec6b2608f64；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：singlepoint
+
+**R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes.md)。所有有限数域F上的非CM有理几何同源类目标，若tors=Z/n⊕Z/m、m|n、D=[F:Q]，则统一n³m≪εD^{2+ε}；单点阶≪D^{2/3+ε}，平方自由阶≪D^{1/2+ε}。同一真目标格距c的两个实际指数费用为p^{2a−c}与p^{a+b+c}，后者由扩线轨道和独立中心标量的嵌套指数相乘，非正规仅用≥。最大单点阶的上增长指数为1/2或2/3，分别对应G1成立或失败；失败下p²/度≤2p(p²−1)的既有Bourdon–Najman构造给精确下界，不重复记为新构造。Bourdon 2026仅有理目标j的较强1/2界已准确区分。
+
+全文两次独审及根逐式核验：原点全部深度、tame排双斜率、纯标量、同一格距c的两条独立下界与嵌套指数均成立；p²下界明确归Bourdon–Najman §3 Th3.1，Bourdon 2026 Th4/12仅按真实范围使用。原生执行重试仍不可用，小文本与actual pull继续。
+
+本次实际同步：run47995037155/job147805755073 actual git pull --rebase：公2026-12-08T20:53:29Z已读fab15f5c47250e987dcf4503a10be3da16f534a4，私2026-12-08T20:53:36Z已读9af14046b5ad4c8901deadd6dd78b870e29b5e6f；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

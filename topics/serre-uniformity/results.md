@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes.md)。所有有限数域F上的非CM有理几何同源类目标，若tors=Z/n⊕Z/m、m|n、D=[F:Q]，则统一n³m≪εD^{2+ε}；单点阶≪D^{2/3+ε}，平方自由阶≪D^{1/2+ε}。同一真目标格距c的两个实际指数费用为p^{2a−c}与p^{a+b+c}，后者由扩线轨道和独立中心标量的嵌套指数相乘，非正规仅用≥。最大单点阶的上增长指数为1/2或2/3，分别对应G1成立或失败；失败下p²/度≤2p(p²−1)的既有Bourdon–Najman构造给精确下界，不重复记为新构造。Bourdon 2026仅有理目标j的较强1/2界已准确区分。
+
 - **R2119-three-rational-cm-contacts-and-original-numerators-of-square-classes-five-and-ten**（已证明）：[完整证明](results/R2119-three-rational-cm-contacts-and-original-numerators-of-square-classes-five-and-ten.md)。原p≡1(12)且奇分子A时，真实2处ordinary迹迫2在K_p分裂，故B=|A−1728H|≡7(8)。进一步0<J<1728、A=5x²（任意奇偶）时全部p>37、p≡1(12)均满；A=10x²时3|A或p≡1(24)也全部排。用s=54000、−12288000、8000的三个真实CM接触单位，在同一原K_p和同一p^h上消费所有support；非零固定交叉行列式唯一可取p≡1(24)的大因子2161与3处ordinary −11惰性矛盾。A=10x²余支仅p≡13(24)、3∤A、按J mod3的两固定非CM有理值同余，跨全族仍为密度零而未证有限。
 
 - **R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes.md)。对所有有限数域F及几何同源于任一有理椭圆曲线的C/F（含CM），统一有#C(F)_tors≪ε[F:Q]^{1+ε}，不限制同源次数。每个原异常p的纯惯性在任意目标格上重建好超奇异曲线；形式群exact-order p^a全部根的赋值总和恰v(p)，以真实局部次数支付p^{a+b}，再与其余全部SL₂槽相乘。非CM全族的最大挠点基数上增长指数严格二择为1/2或1，分别对应Serre一致性成立或失败；前者另有√(d loglog(3d))界。有限绝对次数的该改进没有控制全奇异模数域上的相对次数。
