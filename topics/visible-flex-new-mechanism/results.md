@@ -214,3 +214,5 @@
 - [实际Q64整盘C²逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md)：48054264739精确有理细分与C¹舍入转移，σmin≥.12775925877532146、det≥.01632242820281956；2244真图变量，原完整物形与张量峰不变，不计物步。
 
 - [整谐面积分布](results/R940-marked-harmonic-area-frequencies-test-global-affine-changes-and-all-material-registrations-on-a-certified-equal-area-torus.md)将任材对应误差严升至1005.730ppm；1ppm要求两端世界仿射条件数积>1.002094910。
+
+- [95时真实五剪切世界场](results/R940-five-world-shears-bring-both-marked-periods-of-the-equal-area-torus-within-0-039-ppm-at-ninety-five-actual-phases.md)把两周期跨度降至.03814/.000391ppm，全谐密度与连续管仍欠。
