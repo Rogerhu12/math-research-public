@@ -34,3 +34,36 @@ Use the real Fourier convention for the terminal Nyquist mode. Each correction h
 The changed ring was checked on 540 meridional stations and 4096 angles. The previous peak $17.39389$ is absent on this bank. Its sampled sharpest point now has $v=.21375$, $u=2.90229$ and angular and radial normal curvatures approximately $1.0430974$ and $-.0011281$. On this ring $N\cdot A(X-.955N)>.1428497$ for $A=\operatorname{diag}(.06731396848,.17568920714,2.75699682438)$. The saved cap already has a strictly positive sampled support for the same matrix. The main remaining focal excess is in the polar disk, which reaches $1.369105$ against the trial limit $1/.955$. The complete fixed metric, continuous rank, global normal tube and simultaneous visible motion still require proof.
 
 Complete-source commit **13a51121ff4e5439d83b22b8ac9772e97b7d3c48**, blob **4cb26cd7bea7f347a131fbaec7e3eef371b4e4a9**, trigger **c81f0c9defd3bb207f57eb8e995bcd3cdbe1bd73**, run **48135266305**, job **147721934412**, artifact **16200792504** (1863080 bytes, SHA256 **7a1518a9a771f93f83acdcf3f1083a8a86f10bc4898f5bf6b7f376c2fcc0dcdf**). Screened-ring commit **14b0e3f316b0e91cccc0ef3f12cee7bbcfcf4341**, blob **4f9a9756ec5f40559e6e0d6fc94550abd1929630**, trigger **9e5bd1324e7dd938414d5fd7736e047dab1d5fdc**, run **48135868259**, job **147724057636**, artifact **16201337234** (288072 bytes, SHA256 **e6cb9a531a97a43372b8c62b51cf5db9c8c890c514c438f356f70a7a769a0efe**).
+
+
+## The full exponential at the fixed equator
+
+The cap, screened joining annulus, and exact product waist have identical position and two boundary jets at their two joins. Measuring a geodesic only to the cap rim misses the subsequent angular separation of geodesics reaching the equator. For a longitudinal coordinate $t$ increasing toward the equator and longitude $u$, put $E=|F_u|^2$, $B=F_u\cdot F_t$, $C=|F_t|^2$ and $p=\langle T,F_u\rangle$, where $T$ has intrinsic unit length. On an outward geodesic,
+
+$$
+ \dot t=\sqrt{(E-p^2)/(EC-B^2)},\qquad \dot u=(p-B\dot t)/E,\qquad
+ \dot p=\tfrac12(\partial_uG)_{ij}\dot q^i\dot q^j .
+$$
+
+On the true waist these simplify to $\dot t=\sqrt{1-(p/R)^2}$, $\dot u=p/R^2$ and $\dot p=0$. The physical Jacobi radius solves $\ddot j+K_Fj=0$. The independent endpoint identities are $L'(\omega)=p\beta'(\omega)$ and $j_{\rm eq}=\sqrt{R^2-p^2}\,\beta'(\omega)$ for an oriented polar ray whose equatorial exit longitude is $\beta$.
+
+| Same physical sphere, through the complete equator | 96 angles | 192 angles |
+|---|---:|---:|
+| Minimum and maximum length, target 7.13849650 | 6.977735 to 7.195224 | 6.976816 to 7.195224 |
+| Equatorial longitude error after removing one constant phase | .157042 | .157440 |
+| Maximum tangential component $|p|/R$ | .206517 | .206517 |
+| Minimum and maximum $j_{\rm eq}$ | 1.899584 to 5.928780 | 1.877729 to 5.928780 |
+| Maximum $|2\log(j_{\rm eq}/R)|$ | 1.359073 | 1.359073 |
+| Maximum endpoint first-variation discrepancy | .009522 | .003683 |
+| Maximum endpoint Jacobi flux discrepancy | .147424 | .034948 |
+
+All 192 traced rays reach the equator and have positive sampled Jacobi radius. The continuous annulus formula was independently evaluated against all six original world jets at five joining levels with maximum discrepancy $3.71\,10^{-10}$. These numerical comparisons do not certify the continuum between rays. The cap-only radial peak was .508361 for the same world. The full equatorial transverse error is larger, and it directly enters the next physical shape solve. Source **c9326172a2371ec1bb689df2eac8c25c92a81128**, blob **8cc337ed577d7b321205e0596b2e063d6062296f**, trigger **7af7e3aaf47853d2fdde70a9285f6d41cb12da8e**, run **48136641262**, job **147726829027**, artifact **16201228434** (1455737 bytes, SHA256 **34fc93a97faf0dceaa61ca30b8ff0c19c8a02d0350fadabc6dcedd785caf0ac3**).
+
+For a variation clamped to two jets at the cap rim write the geodesic variation at fixed arclength as $aT+bS$, with $S$ rotated positively from $T$ in the oriented material surface. Outside the cap $a$ is constant and $b$ solves the homogeneous Jacobi equation. Its exact transfer through both remaining regions only requires the already computed $j$ and an integral. With subscript 0 at the cap exit,
+
+$$
+ H=j_0 b'_0-j'_0 b_0,\qquad
+ b(\ell)=j(\ell)\left(b_0/j_0+H\int_{\ell_0}^{\ell}j^{-2}\,d\ell\right).
+$$
+
+Put $s=p/R$, $c=\sqrt{1-s^2}$. At the true flat equator the exit derivatives are $\delta L=-a+sb/c$, $\delta\beta=b/(Rc)$ and $\delta s=cb'$. In the product coordinates the longitude field is parallel, so changing the arclength of exit contributes no first-order change to $s$. Differentiating the independent endpoint flux gives $\delta\log j_{\rm eq}=\partial_\omega(\delta\beta)/\beta'-s\,\delta s/c^2$. On common interior arclength levels in the unchanged annulus or cylinder the logarithmic derivative instead is $(b_\omega+a j')/j$. The first new physical solve testing all these responses has source blob **1f81d8626330adf203c9482a046544fb43b2f34f**, trigger **c70daf171f8408c7b64420f006cc7b84071e49d5**, run **48138050833**.

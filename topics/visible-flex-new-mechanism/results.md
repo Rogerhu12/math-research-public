@@ -355,3 +355,5 @@
 - [原真圆座、两个混K射线帽和字面C²补环组成一个闭球；环的实际过焦已由保喷改形消去](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。同物极帽曲率仍过界，全域度量未完成。
 
 - [任有限谐波共平移的圆条带顶点判据](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)适用于波过零、容许整圆、有限指数子格，给两时精确全局极小与至多三个活波的正则形导；定真连续时间需另用同文的有向实数提升条件。
+
+- 2026-12-08 [真实全赤道的192条极射线及变分](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。48136641262贯穿两接缝、真实平柱的192射线已抵赤道，横向log峰1.35907、斜率.20652、长6.97682..7.19522（目标7.13850），有限帽口.50836遗漏这项。仅接同一真F的全部法向Jacobi载荷实步48138050833。
