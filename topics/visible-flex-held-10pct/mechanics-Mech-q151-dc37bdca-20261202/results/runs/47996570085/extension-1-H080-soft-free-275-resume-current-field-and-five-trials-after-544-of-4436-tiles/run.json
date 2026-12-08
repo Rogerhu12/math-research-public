@@ -1,0 +1,41 @@
+{
+  "attempt": "1",
+  "case": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+      "--plan-sha256",
+      "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "2",
+      "--kernel-cache-mib",
+      "14000",
+      "--resume",
+      "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "--resume-sha256",
+      "ec1e96e7dcbf0e660b6cc0a3ae941e1d700af5f8a73a26cdc08292b093bc5bac"
+    ],
+    "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+    "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1458, "sha256": "acd9738aefdcf72f43243efaafdf5516f5550ebe48d70bf4cb20b08030c265bd"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "60b5946103536e2e51a902845b48e5d6e1b7ee3d0cb49252f0f25a2a2184185e",
+  "run_id": "47996570085",
+  "script_sha256": "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b",
+  "solver_step": "skipped",
+  "source_fields_sha256": {},
+  "source_recovery": "failure",
+  "source_sha": "2f4b5040b9552cb7e2384833d8124a28facf2fc9"
+}
