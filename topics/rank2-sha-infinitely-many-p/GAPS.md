@@ -4,7 +4,13 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 当前未闭合的高斯单位指数上界（R1354，R1358、R1360、R1361 待正式登记）
+## 截至 R1372 的缺口：原秩二曲线的一个指定估值
+
+对固定 $D:y^2=x^3-648$ 和充分大的 $p\equiv11,17\bmod24$，首环面矩非零等价于 $v_p H_D(p+1)=2$，并蕴含整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限。更强的精确式是 $v_pH_D(p+1)=2+2v_p(\widetilde a_p^*)$。同一高权本征形式上的参考环面周期为单位；两个全局环面周期也最终非零。这使全部估值为有限偶数，仍容许每个充分大的研究素数均有 $v_p H_D(p+1)\ge4$。要借此完成目标，须排除后一种情形，或在另一条固定高秩曲线上给出达标的无穷素数。这里的 $H_D$ 保留完整旧特征、两阶乘、原 CM 周期与局部测试向量。[完整整格与首商](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)、[参考曲线的单位性](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)、[完整估值证明](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。
+
+R1365 还证明高斯两条固定曲线及其两个物理素位的四个有限单位对数在代数系数上线性独立。这个结论给出逐素数的线性无关性；R1354 所需的是原曲线某一个对数的估值在无穷素数上低于阈值。此处仍缺横向上界。
+
+## 当前未闭合的高斯单位指数上界（R1354、R1358、R1360、R1361）
 
 仍取原固定曲线 $E=C_{34}$，以及在 $D=\mathbf Q(i,\sqrt[4]{34/3})$ 完全分裂的充分大素数 $p=P\bar P$。令 $U_{E,p}$ 为其原 CM 椭圆单位在有限权 $(1,0)$ 的 Teichmüller 特征分量。记 $d_{\rm et}(p),d_{\rm ram}(p)$ 分别为 $\bar P,P$ 处在各自整 Kummer 格中的深度。对每个这样的 $p$，两个局部对数均非零。若整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 无限，则必须同时满足
 $
@@ -12,7 +18,7 @@ $
 $
 在 $\bar P$ 处，对数除以 $p$ 后计深度；在 $P$ 处，Teichmüller 特征的对数整格由 $\rho$ 生成，其中 $\rho^{p-1}=-\psi_E(P)$。这两个归一反映的是不同的局部群。无穷多个不同 $p$ 违反其中任一不等式，就可在这条固定曲线上达到目标。[原两单位的固定 Brauer 目标](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。
 
-R1358 与 R1360 的完整源稿把 $d_{\rm et}$ 的前三位化为同一椭圆曲线上固定旧挠点的留数，导数阶仍随 $p$ 变化。R1361 证明 $d_{\rm ram}=v_p(H_P(0))$，其中 $H_P$ 是 Coates–Liang–Sujatha 的原单素位整幂级数；其通常 Selmer 中心是参数 $p$。这给出了与经典临界值的精度比较，也解释了分歧端的一位额外整除。三项均为已审、待正式登记的源稿。目前没有证明指数在无穷素数上越过上述阈值。[R1358 三项公式](notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)、[R1360 旧点留数](notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)、[R1361 分歧端完整比较](notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
+R1358 与 R1360 的完整源稿把 $d_{\rm et}$ 的前三位化为同一椭圆曲线上固定旧挠点的留数，导数阶仍随 $p$ 变化。R1361 证明 $d_{\rm ram}=v_p(H_P(0))$，其中 $H_P$ 是 Coates–Liang–Sujatha 的原单素位整幂级数；其通常 Selmer 中心是参数 $p$。这给出了与经典临界值的精度比较，也解释了分歧端的一位额外整除。三项均已正式登记。目前没有证明指数在无穷素数上越过上述阈值。[R1358 三项公式](notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)、[R1360 旧点留数](notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)、[R1361 分歧端完整比较](notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
 
 对 $y^2=x^3-648,-200$ 这一固定族，原交叉旧向量为零，二阶测试只剩一项混合矩，三阶仍给至少一条曲线的充分条件。需证明同一旧投影下的完整矩在无穷个研究素数处非零。第二高斯诱导域的原环面函数已证非零；当通常 Selmer 维数为二，其原类在该反圆分变量下为正偶阶，这一方向的一阶导数已经消失。[R1352 两个 CM 域](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)、[R1355 混合二阶矩](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)、[R1356 偶阶与严格直线](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
 
