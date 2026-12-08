@@ -80,7 +80,7 @@ Proof actual_focal(I u,I V,const PolyStation &st){
     auto m=rad(square(o.d)+square(o.w)),r=(I(1)/om)*rad(square(o.f)-J<2>(w));
     auto e=physical_eta(u,w,st,o);
     auto pu=V*(m*e)/(r*o.f),zu=(-om)*(r*m*e)/o.f;
-    auto nt=(V/st.S)*o.d/(r*m);auto nz=(-I(1)/om)*o.d/m;
+    auto nt=(V/st.st.S)*o.d/(r*m);auto nz=(-I(1)/om)*o.d/m;
     auto a=r-R*e,b=R*nt,th=pu+om*o.gp,zz=zu+V*o.gp;
     array<I,3>D={a.a[1]-th.a[0]*b.a[0],b.a[1]+th.a[0]*a.a[0],zz.a[0]+R*nz.a[1]};
     array<I,3>DD={2*a.a[2]-2*th.a[0]*b.a[1]-th.a[1]*b.a[0]-sq(th.a[0])*a.a[0],
