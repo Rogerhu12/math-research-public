@@ -31,3 +31,5 @@
 2026-12-08 18:06:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 18:16:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜原生终端再次恢复并实际pull，核两份README无变化；继续Hamilton三进中央边及首球高权补证明。
+
+2026-12-08 18:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新增 .github/workflows/certify-hamilton-rank-one-pair.yml，只对本课题候选E5/E18000运行严格有理区间Fricke符号与L′证书；数学程序未在本地执行。

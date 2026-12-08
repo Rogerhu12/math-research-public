@@ -1,0 +1,28 @@
+name: Certify the two Hamilton rank-one Jacobians
+on:
+  push:
+    paths:
+      - '.github/workflows/certify-hamilton-rank-one-pair.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_rank_one_pair.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-central-derivative:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_rank_one_pair.py
+            topics/rank2-sha-infinitely-many-p/scripts/certify_a102_actual_conductor.py
+          sparse-checkout-cone-mode: false
+      - name: Install PARI for exact Tate data
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Certify both Fricke signs and central derivatives
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_rank_one_pair.py | tee /tmp/hamilton-rank-one.json
+          sha256sum /tmp/hamilton-rank-one.json
