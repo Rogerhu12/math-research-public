@@ -1,0 +1,8 @@
+{
+  "source_commit": "ef894fd4ec393fa788d55a3e2a619b32dbb2ae64",
+  "retained_current_manifest": "results/runs/48046382703/extension-1-H080-soft-sync90-three-membrane-displacements-at-the-654-middle-peak/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199722318,
+  "registry_sha256": "4a85a28216ef1ad8552d109b93b387505d385b5e89ba175e60e22b2d04100719"
+}
