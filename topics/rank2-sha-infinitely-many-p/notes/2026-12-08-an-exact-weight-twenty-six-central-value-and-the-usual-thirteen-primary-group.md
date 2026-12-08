@@ -1,11 +1,11 @@
-# An exact weight-26 central value and the usual 13-primary group of the rank-two curve
+# An exact weight-26 central value and the usual 11- and 13-primary groups of the rank-two curve
 
 On $D:y^2=x^3-648$ one fixed algebraic central value gives
 $$
   H_D(12)=348136901387680204800,\qquad
   v_{11}H_D(12)=v_{13}H_D(12)=2.                                  \tag{1}
 $$
-At the split prime $13$, the usual group $\Sha(D/\mathbf Q)[13^\infty]$ is finite. Formula (1) also gives the third digit of the original inert diagonal at $11$. The proof of usual finiteness below uses the split prime. This evaluates one weight and makes no assertion about the frequency of such valuations.
+Both usual primary groups $\Sha(D/\mathbf Q)[11^\infty]$ and $\Sha(D/\mathbf Q)[13^\infty]$ are finite. The proof uses supersingular signed control at $11$ and ordinary Katz control at $13$. This evaluates one weight and makes no assertion about the frequency of such valuations.
 
 ## The algebraic number and an integral rounding lattice
 
@@ -73,6 +73,21 @@ $$
    \le v_{13}H_D(12)=2.
 $$
 The exact Kummer sequence and cofinite generation prove finiteness of the entire usual $\Sha(D/\mathbf Q)[13^\infty]$. This calculation does not determine its order.
+
+## The usual supersingular Selmer conclusion at 11
+
+We check the finite exclusions in the [signed algebraic-weight comparison](2026-12-08-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md) on the actual pair $D,R_0=E_{5625}$. The prime $11$ is good supersingular on both curves, $K$ has class number one, and the local CM Tate lattice is free of rank one over $\mathcal O_{K,11}$. The primitive auxiliary conductor is $(90)$ for $R_0$ and the common old modulus can be $360$. The groups $(\mathcal O/360)^\times$ and their ray quotients have order prime to 11: the prime-to-residue-characteristic parts at $2,3,5$ divide $3,2,24$, respectively. Smoothing with $c=361$ gives the constant $c(c-1)$, a unit at 11. The extra Euler factor for $D$ at $(5)$ is $6/5$, also a unit. The first Lubin–Tate trace uses $1+1/11$ on both curves and the specialized dual exponentials have the same $1/12!$. These factors cancel in the ratio. A sixth root of $-648/5625$ exists in $\mathcal O_{K,11}^\times$: first take the cube root in $\mathbf Z_{11}^\times$, and then a square root in the unramified quadratic extension by Hensel's lemma. This transports the same integral signed local generator and tensor frame up to units.
+
+The primitive value $L(R_0,1)/\Omega^+_{R_0}=3$ was proved by the [rank-zero certificate](2026-12-08-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md). The ratio between the real oval period and the chosen Eisenstein period generator is a unit at 11: by the real-lattice calculation above it is a sixth root of unity times $1$ or $\sqrt{-3}$, with only powers of 2 or 3 in any change from the stated short model. Hence the rank-zero signed series $\mathscr L_{R_0}$ is a unit by the proof of [Burungale–Kobayashi–Ota, Corollary 4.11(i)](https://doi.org/10.1017/S147474802300021X), whose hypothesis is $p\ge5$ supersingular and the period-normalized value a unit. Its primitive zero-weight value $H_{R_0}(0)=6(90/\Omega_{R_0})L(R_0,1)$ is an 11-adic unit.
+
+The [two-slot calculation](2026-12-08-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md) at $p=11$ gives $H_{R_0}(12)\equiv\kappa_{R_0}^2 H_{R_0}(0)\bmod11$. Here $\kappa_{R_0}={5\choose3}5625^2$ is a unit. All old arguments are nonzero torsion of order prime to 11; the same $c$ gives integral marked reduced zeta values. The tangent-parameter proof there uses integrality through $p+5$ for $p\ge11$, and the exceptional coefficient in degree $12$ is multiplied by $12!$. Thus the displayed comparison actually gives $v_{11}H_{R_0}(12)=0$.
+
+For a generator $\gamma$ of the anticyclotomic group, $\nu_{12}=(\rho/\bar\rho)^{12}$ has $v_{11}(\nu_{12}(\gamma)-1)=1$ by the trace-zero logarithm on $1+11\mathcal O_{K,11}$. Specializing the two transported signed generators now gives the exact value
+$$
+ v_{11}\mathscr L_D(\nu_{12})
+ =v_{11}(H_D(12)/H_{R_0}(12))=2 .
+$$
+In particular the augmentation order of the integral signed series is at most 2. For the sign $+1$ branch, the signed main conjecture and base control give the upper bound on the entire usual rational Selmer corank by this augmentation order; see the [usual Selmer control proof](2026-12-07-the-two-e24-signed-systems-over-one-fixed-pure-cubic-field.md), [Agboola–Howard II, Theorems 4.2–4.3](https://arxiv.org/abs/math/0401124) and the [local splitting theorem](https://annals.math.princeton.edu/2021/194-3/p08). The hypotheses here are good supersingular $p>3$ and $p\nmid h_K$. Equivalently the control injection into the invariant signed group has finite kernel, and the characteristic order dominates the corank of its base invariants. Rank two gives the reverse bound. Thus $\operatorname{corank}_{\mathbf Z_{11}}\operatorname{Sel}_{11^\infty}(D/\mathbf Q)=2$ and $\Sha(D/\mathbf Q)[11^\infty]$ is finite as well. No group order at either prime has been calculated.
 
 ## Reproduction
 
