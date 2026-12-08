@@ -61,27 +61,27 @@ def setup():
     if (a==3).sum()!=1297196:raise ValueError('core mask')
     mask=np.fromfile(next(path.glob('*.mask')) if any(path.glob('*.mask')) else path/'levels.bin',np.uint8).reshape(301,301,301)
     hard=read('hard-inner.txt');wing=read('registered-wing.txt');seam=read('true-seam.txt')
-    x=np.row_stack([hard,wing,seam]);xyz=[];err=[]
+    x=np.vstack([hard,wing,seam]);xyz=[];err=[]
     for j in range(21):
         xyz.append(rounded((20-j)*O+j*x[:,:3],20))
         err.append((j*x[:,3]+19)//20+1)
-    core=Sites([ballrows(lattice(a==3),L),group(np.row_stack(xyz),np.concatenate(err),L)],L)
+    core=Sites([ballrows(lattice(a==3),L),group(np.vstack(xyz),np.concatenate(err),L)],L)
     b=read('hard-outer-samples.txt');s=read('true-outer-edges.txt');g=read('true-gamma.txt')
     z=rounded(243*b[:,:3]+2*hard[:len(b),:3],245)
     ez=(243*b[:,3]+2*hard[:len(b),3]+244)//245+2
-    gamma=Sites([ballrows(lattice((mask&16)>0),2*R),group(np.row_stack([b[:,:3],s[:,:3]]),np.r_[b[:,3],s[:,3]],2*R+800),group(np.row_stack([z,g[:,:3]]),np.r_[ez,g[:,3]],2*R)],2*R)
+    gamma=Sites([ballrows(lattice((mask&16)>0),2*R),group(np.vstack([b[:,:3],s[:,:3]]),np.r_[b[:,3],s[:,3]],2*R+800),group(np.vstack([z,g[:,:3]]),np.r_[ez,g[:,3]],2*R)],2*R)
     if np.any(np.array([r for _,_,r in core.bank])<=0):raise ValueError('negative containment radius')
     print('actual_sites_and_ball_radii',[(len(p),r) for p,t,r in core.bank],[(len(p),r) for p,t,r in gamma.bank],flush=True)
     return core,gamma
 def samples(n=64):
-    return np.row_stack([np.zeros(3),R*normals(n),R*.55*normals(max(8,n//3))])
+    return np.vstack([np.zeros(3),R*normals(n),R*.55*normals(max(8,n//3))])
 def score(a,c,g,s):
     xx=a[:,None,:]+s[None,:,:]
     return np.column_stack([np.max(b.deficit(xx),1) for b in [c,g]])
 def initial(c,g):
-    raw=np.row_stack([np.fromfile(f,'<i4').reshape(-1,11) for f in sorted(path.glob('actual-boundary-*.bin'))])
+    raw=np.vstack([np.fromfile(f,'<i4').reshape(-1,11) for f in sorted(path.glob('actual-boundary-*.bin'))])
     assert len(raw)==54660
-    allpts=np.row_stack([a for a,tr,r in c.bank])
+    allpts=np.vstack([a for a,tr,r in c.bank])
     tt=cKDTree(allpts)
     yl=np.floor_divide(raw[:,:3],1200)
     u,ind=np.unique(yl,axis=0,return_index=True);rows=raw[ind];rng=np.random.default_rng(375)
@@ -103,7 +103,7 @@ def initial(c,g):
     ranks=[]
     for chunk in np.array_split(xx,max(1,int(np.ceil(len(xx)/140)))):
         vals=score(chunk,c,g,samples(24));ranks.append(vals)
-    vals=np.row_stack(ranks);order=np.argsort(vals.max(1));best=[]
+    vals=np.vstack(ranks);order=np.argsort(vals.max(1));best=[]
     for i in order:
         if all(np.linalg.norm(xx[i]-q)>1400 for q in best):best.append(xx[i])
         if len(best)>=32:break
@@ -131,7 +131,7 @@ def main():
             def obj(xx):
                 ss=score(np.array([xx]),c,g,s)[0]
                 return float(max(ss))
-            f=minimize(obj,x.astype(float),method='Nelder-Mead',options={'initial_simplex':np.row_stack([x,x+np.eye(3)*430]),'maxiter':62,'xatol':3.5,'fatol':3.5})
+            f=minimize(obj,x.astype(float),method='Nelder-Mead',options={'initial_simplex':np.vstack([x,x+np.eye(3)*430]),'maxiter':62,'xatol':3.5,'fatol':3.5})
             v=np.rint(f.x).astype(int);sc=score(v[None,:],c,g,s)[0]
             pack.append((max(sc),v,sc))
         pack.sort(key=lambda z:z[0]);cache.append([(v.tolist(),sc.tolist()) for _,v,sc in pack]);best=[]
