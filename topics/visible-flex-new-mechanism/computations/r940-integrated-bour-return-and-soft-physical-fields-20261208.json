@@ -1,5 +1,5 @@
 {
-  "entry": "endpoints.py",
+  "entry": "spline.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -113,16 +113,16 @@
       "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
       "f86868e5f51f6079c0934655b5700fd077976347"
     ],
-    "endpoints.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_every_point_of_the_returned_complete_normal_graph_endpoints_by_its_exact_periodic_interpolant.py",
-      "f54a78a457e8e52cfd17039e06a63ec23650d65d"
+    "spline.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
+      "4ae5afe0478702ff5587cb45c1f0b08593678588"
     ]
   },
   "previous": [
     16155220463,
     "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "All material points of both actual normal-graph endpoint images, without repeating an optimization",
+  "subject": "All time slabs of a single physically interpolated torus and its complete degree-one material chart",
   "additional_previous": [
     [
       16157435968,
