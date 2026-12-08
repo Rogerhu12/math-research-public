@@ -294,3 +294,5 @@
 - 2026-12-08 06:50:39 UTC：真实12父六硬/软联合后继唯一触发，源84b33a25/helper f898630b，art16140848444、两当前载荷、13268/10951站全保留，H64/33真有限目标，旧H与锥不重跑。
 
 - 2026-12-08 06:55 UTC／B：[四分量完整两网](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)48004521753/J147267419030/art16143605426，首零PDE48003923250已保存。[新全三次收缩/定向滚动证和单场T+I](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)；更新共享独立workflow以取同两完整物，保全原路径。
+
+- 2026-12-08 06:56 UTC／D：[自由初末物与全O3稀疏标／软路径](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)，48003932014、48005482352两次成功。真实非圆截面后继3238a23d：定长物理曲率分布和初末体皆可变，保硬缝全迹。
