@@ -6,7 +6,7 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T13:20:47Z**, head8d7609c17c557030b485b90f79e7ad30b411c80c, run47988120975/job147486858715, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T13:29:23Z**, headbe3a5ec5cea20c05c19cc8887ae670f8d4b66dba, run47988120975/job147492335372, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Host still fails13:09; REST40311:21–24 recovered11:28. Oldpublic-2330 is incomplete. Restored10:12 budgets: SP's original7ray/10guard and conditional child completed12:32:59 at48039912780 from11f6a360; OSC's restored M68/12 naturally returned all12, Neumann.224852/CD13.407 failure. GLO's interrupted21-control/denominator run still lacks a terminal return.
 
