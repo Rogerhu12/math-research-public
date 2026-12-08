@@ -1,24 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "be22d012281c5ab8ddb1a45ef45847b942d07ca6",
-  "supplements": [
-    {
-      "number": 1450,
-      "source": "notes/2026-12-08-two-indices-at-a-split-prime-for-all-inert-divisors-of-the-point-count-of-the-curve-with-coefficient-225.md",
-      "source_blob": "0cf3e62aa4c1d2e21117641d00fc9e572ea66d89",
-      "result": "results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md",
-      "title": "同一split辅助素点数的全部惯素因子与两种有限域指数",
-      "summary": "完整双变量局部系数可放在未分歧扩张，反对角的研究素自动全裂，故去掉额外Kummer条件并容许v_p(q−1)大于同余深。负χ−8符号的同一整数权乘积指数I_q满足v_p(#E(F_q))>4v_p(I_q)即足通常主部有限；正号保留两参考Euler零和平方的交叉项，张量平方指数满足相应6倍界。两种有限域数据均先于研究素选定，所需商的无限惯素因子仍待证。"
-    }
-  ],
+  "reviewed_commit": "af4d43555b5cd5c45d586acfe6ddac1cb39b36af",
   "entries": [
     {
-      "number": 1451,
-      "source": "notes/2026-12-08-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-the-three-original-logarithmic-periods.md",
-      "source_blob": "d0ed3044a77ef1f10e1f42258980b7cd179ebe77",
-      "result": "results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md",
-      "title": "完整算术酉群与三条原对数周期的有限普通Brandt模型",
-      "summary": "二变量完整连通Fourier和、原theta相位及Schur作用给整个旧同余酉群的真实测度协变。Eisenstein自对偶二元Hermitian格的最短向量论证给精确格传递和固定有限旧状态；原测度投影为特征值π+π̄的普通树边界分布。两张真旧表及两个原标记轴的四个对数周期精确三角读取E−648、E−200、E225；全Sym^k系数和输出多项式也保留。非零高权张量与指定原对数周期非零仍有区别，无穷研究素数的非零尚待证明。"
+      "number": 1452,
+      "source": "notes/2026-12-08-the-horizontal-weil-pairing-of-the-two-rational-points-and-the-order-of-the-actual-split-prime-symbol.md",
+      "source_blob": "88cd01869acfacdc77fd8a4b341be54a28aba739",
+      "result": "results/R1452-the-horizontal-weil-pairing-and-the-order-of-the-original-split-prime-symbol.md",
+      "title": "两有理点的水平Weil配对与原有限域符号的精确主阶",
+      "summary": "固定E225的两个独立有理点在完整辅助射线条件下具有满Kummer像。JLK原Robert determinant、高权整降层及BSS第一Fitting等式给两锚公式，无须除以被测辅助素的坐标；同一研究p的所有原q符号满足d_q²=C_p b_q²至统一有界精度损失。原p处双指数归一、反向tame生成元及严格群长度给有限时v_p(C_p)=v_p#Sha(E225/Q)[p∞]，无限时C_p=0。Weil配对为单位的辅助q有正密度，但无限多个研究p上的C_p非零仍未证。"
     }
   ]
 }
