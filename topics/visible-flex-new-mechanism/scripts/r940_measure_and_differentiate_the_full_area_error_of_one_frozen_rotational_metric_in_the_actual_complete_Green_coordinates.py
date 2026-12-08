@@ -79,15 +79,28 @@ class LockedDensity:
                             knots=self.knots,coeff=self.coeff,metric_curvature_coefficient=.0144)
 
 
+def power_parts(e,p,target_positive):
+    phi=e**p/p
+    prime=e**(p-1)
+    if target_positive:
+        positive=e>0
+        weight=np.exp(np.maximum(e,0.))
+        prime=weight*(prime+positive*phi)
+        phi=weight*phi
+    return phi,prime
+
+
 def report(table, radial):
     v, logq, wt = table
     e = logq+radial.fields(v)[0]
     prob = wt/wt.sum()
-    I = np.array([prob@(e**p)/p for p in (2,6)])
+    symmetric=getattr(radial,'target_positive',False)
+    I = np.array([prob@power_parts(e,p,symmetric)[0] for p in (2,6)])
     im = int(np.argmax(abs(e)))
     return dict(I=I.tolist(), L2=float((2*I[0])**.5), L6=float((6*I[1])**(1/6)),
                 sampled_maxlog=float(abs(e[im])), signed_extreme=float(e[im]), worst_index=im,
-                log_range=[float(e.min()),float(e.max())], area=float(wt.sum())), e
+                log_range=[float(e.min()),float(e.max())], area=float(wt.sum()),
+                target_area_estimate=float(wt@np.exp(e)), weighted_positive=symmetric), e
 
 
 def green_load(rows,n,waist,green,table,radial,D,X):
@@ -102,7 +115,8 @@ def green_load(rows,n,waist,green,table,radial,D,X):
         h, dh = radial.fields(v.ravel())
         e = np.log(speed2)-2*logcosh(v)+h.reshape(v.shape)
         for j,p in enumerate((2,6)):
-            weight = w*area*e**(p-1)/area_total
+            _,prime=power_parts(e,p,getattr(radial,'target_positive',False))
+            weight = w*area*prime/area_total
             flux = 2*grad/speed2[:,:,None]
             add_work(rh[:,j],ids,B,weight,flux)
             val = np.einsum('nq,qi->ni',weight*(dh.reshape(v.shape)-2*np.tanh(v)),V,optimize=True)
@@ -128,8 +142,9 @@ def green_load(rows,n,waist,green,table,radial,D,X):
         for j,p in enumerate((2,6)):
             de=cov(B,eta[:,j],ids).reshape(-1,2)
             ell=(inv@de[:,:,None])[:,:,0]
-            tens=(e**p/p-record['I'][j])[:,None,None]*inv/(2*area_total)
-            tens-=(e**(p-1)/(area_total*t))[:,None,None]*g[:,:,None]*g[:,None,:]
+            phi,prime=power_parts(e,p,getattr(radial,'target_positive',False))
+            tens=(phi-record['I'][j])[:,None,None]*inv/(2*area_total)
+            tens-=(prime/(area_total*t))[:,None,None]*g[:,:,None]*g[:,None,:]
             tens+=.5*(g[:,:,None]*ell[:,None,:]+ell[:,:,None]*g[:,None,:])
             tens-=.5*np.sum(g*de,axis=1)[:,None,None]*inv
             tens*=(w.ravel()*a)[:,None,None]
