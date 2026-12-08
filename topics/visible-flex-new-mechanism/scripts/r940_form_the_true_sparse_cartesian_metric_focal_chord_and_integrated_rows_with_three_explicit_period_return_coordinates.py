@@ -13,6 +13,15 @@ class SiteRows:
         self.affine=np.asarray(delta)
         self.n=np.prod(shape)
 
+    @classmethod
+    def restore(cls,sites,W,shape,affine):
+        result=cls.__new__(cls)
+        result.sites=sites;result.W=W;result.shape=shape
+        result.basis=E.Basis(sites,*shape,2).b
+        result.affine=np.asarray(affine);result.n=np.prod(shape)
+        if result.affine.shape!=(3,*W.shape):raise ValueError('three saved return directions are required')
+        return result
+
     def rows(self,ids,weights):
         # weights[measurement,slot,xyz] contracts the physical world six-jet.
         ids=np.asarray(ids,int)
