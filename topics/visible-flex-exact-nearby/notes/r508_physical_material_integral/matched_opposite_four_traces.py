@@ -122,10 +122,10 @@ def run(area,part):
             x=d1[0]*d2[1];y=d1[1]*d2[0];jac=(x-y)/(4*math.pi)
             jx=(z2-z1)/dx if ix==0 else (z2-z0)/dx
             if np.min(jx)<=.1 or np.max(jx)>=24:raise ValueError('nonmonotone chart')
-            area=dt*dx/(4*math.pi)
+            triangle_area=dt*dx/(4*math.pi)
             rnd[0]+=sup[0]*sum(6.1e-7*abs(x-y)+2e-12*(abs(x)+abs(y)))/(12*math.pi)
-            rnd[1]+=6.1e-7*area*2*w1*sup[0]*np.max(jx)*n/3
-            rnd[2]+=6.1e-7*area*(4*w2*sup[1]+sup[2])*n/9
+            rnd[1]+=6.1e-7*triangle_area*2*w1*sup[0]*np.max(jx)*n/3
+            rnd[2]+=6.1e-7*triangle_area*(4*w2*sup[1]+sup[2])*n/9
             for it,(j,k0) in enumerate(orders):
                 t0=j*z0[0]-k0*z0[1];t1=j*z1[0]-k0*z1[1];t2=j*z2[0]-k0*z2[1]
                 un=np.ones(n);zz=np.zeros(n)
@@ -134,10 +134,10 @@ def run(area,part):
                         (lp,rp,rp if ix==0 else lp),(ld,rd,rd if ix==0 else ld),
                         (lm,rm,rm if ix==0 else lm),(lf,rf,rf if ix==0 else lf)):
                     H,A,V=ww
-                    pp=-np.sum(mo*jac*H)/3-area*np.sum(mo*V)/(9*j*k0)
-                    pd=1j*area*np.sum(mo*H*jx[0])/(3*k0)
-                    dp=1j*area*np.sum(mo*H*jx[1])/(3*j)
-                    dd=area*np.sum(mo*A)/(9*j*k0)
+                    pp=-np.sum(mo*jac*H)/3-triangle_area*np.sum(mo*V)/(9*j*k0)
+                    pd=1j*triangle_area*np.sum(mo*H*jx[0])/(3*k0)
+                    dp=1j*triangle_area*np.sum(mo*H*jx[1])/(3*j)
+                    dd=triangle_area*np.sum(mo*A)/(9*j*k0)
                     values[it]+=pp*np.outer(shape1,shape2)+pd*np.outer(shape1,der2)+dp*np.outer(der1,shape2)+dd*np.outer(der1,der2)
         g=gg
     return dict(part=part,orders=orders,blocks=np.stack((values.real,values.imag),axis=-1).tolist(),
