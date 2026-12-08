@@ -71,5 +71,5 @@ for shard in range(4):
 if count!=11906 or abs(length-grid[-1]+grid[0])>1e-8: raise ValueError('incomplete clock')
 for n,(field,ds,dds,eta,kw) in enumerate(full):
     prices=np.sqrt(results[n])*(1+4e-10)+1e-220
-    total=np.linalg.norm(prices[:3])*(1+2e-12)
+    total=math.hypot(prices[0],prices[1]+prices[2]*math.sqrt(19882)/141)*(1+2e-12)
     print('P46_SIGNED_TRIAL_LEAK',n,repr(prices.tolist()),repr(float(total)),eta,kw,flush=True)
