@@ -1,0 +1,68 @@
+name: Signed north turning pressure with the original polar domain
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-north-conormal.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  north:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read both rule blobs and prepare the northern physical trial
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: southern-physical-turning-trials-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trials
+      - name: Verify all original signed material members
+        run: |
+          cd "$RUNNER_TEMP/trials"
+          echo '8b892c00a9c1d9e84870433b017eb93d7f2f61fbe4cedf3fbc758e3b32a21fa4  south-turn-trial-fields.npz' | sha256sum --check
+          python - <<'PY'
+          import hashlib,json,os,numpy as np
+          from pathlib import Path
+          with np.load('south-turn-trial-fields.npz',allow_pickle=False) as z:
+              original=json.loads(str(z['bank']))
+          rows=list((Path(os.environ['RUNNER_TEMP'])/'bank').rglob('rows.bin'))
+          assert len(rows)==24 and len(original)==24
+          for p in rows:
+              with p.open('rb') as f:
+                  assert hashlib.file_digest(f,'sha256').hexdigest()==original[p.parent.name]
+          PY
+      - name: Solve the northern trial and enclose its complete outward pressure
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_north_conormal.py "$RUNNER_TEMP/bank" "$RUNNER_TEMP/north"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-north-conormal-${{ github.run_id }}
+          path: ${{ runner.temp }}/north/
+          if-no-files-found: error
+          retention-days: 7
