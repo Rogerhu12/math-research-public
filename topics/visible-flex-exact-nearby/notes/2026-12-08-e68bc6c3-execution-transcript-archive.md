@@ -11,3 +11,25 @@ Every row can be restored byte-for-byte with `git show 4581a04d88c4a2dfb9a4273b8
 | data/phase_ring_continuation/step5_ci_forward_blocks/local_parameter_plan56/block_0032_0056/artifact-all-paths.txt | 4aea06967664154e9e581628e6c49f88d34ce73c | 8850 | [full text](https://github.com/Rogerhu12/math-research-public/blob/4581a04d88c4a2dfb9a4273b841d8feedddab294/topics/visible-flex-exact-nearby/data/phase_ring_continuation/step5_ci_forward_blocks/local_parameter_plan56/block_0032_0056/artifact-all-paths.txt) |
 
 The two transcripts report already saved per-segment result hashes and interrupted/resumed execution; their full numerical lines remain in the linked history. The third file is only a generated list of paths. This manifest records 29,626 archived bytes; the net current-tree reduction subtracts the size of this short manifest. Original mathematical inputs are preserved.
+
+## Additional execution-only transcripts (2026-12-08)
+
+The following generated stdout/stderr records are archived verbatim at `3e57c08381265ffb6d7b98dd62c879b2684a5bee`. Their source programs, parameters, proof objects and current physical inputs remain present. The nine `core_uniform_flow_ci` worker logs duplicate per-leaf progress and completion summaries; the other four files record obsolete execution progress or failed attempts. Restore any row with the same `git show COMMIT:topics/visible-flex-exact-nearby/PATH` command above, using this revision.
+
+| Topic-relative path | Git blob SHA | Bytes |
+|---|---|---:|
+| data/core_uniform_flow_ci/43307149760/block_0_20/worker.log | d6ca1885acab1d4bbc2e1b193aa246b798a7374e | 3031 |
+| data/core_uniform_flow_ci/43307149760/block_100_120/worker.log | 520c7f424929ab6097e84e63bda94d67f50d79c0 | 2774 |
+| data/core_uniform_flow_ci/43307149760/block_120_140/worker.log | bfc5e8f1f43ab4bdd9be5b2f32bbbaf3619bcbfe | 2773 |
+| data/core_uniform_flow_ci/43307149760/block_140_160/worker.log | a99600bb1afd45f9bb43e8a739c606a5cf78b369 | 2773 |
+| data/core_uniform_flow_ci/43307149760/block_20_40/worker.log | bc0cfddd90f47d092e92880a075e6615d0230cb1 | 2753 |
+| data/core_uniform_flow_ci/43307149760/block_40_60/worker.log | fce480726782d58b5aa2b829cdbfd89e3438abe1 | 2752 |
+| data/core_uniform_flow_ci/43307149760/block_80_100/worker.log | 2880b6ca3f5aa739ebc08d367dcc1a2b5d01c417 | 2752 |
+| data/core_uniform_flow_ci/43307149760/block_60_80/worker.log | d54978535de4cc906bcf6b06c607dcbe6cb91a88 | 2750 |
+| data/core_uniform_flow_ci/43307149760/block_160_174/worker.log | 60e7719c58cd06de3b9f2a8dbe3da7b3bedc9aee | 1980 |
+| data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/logs/g0.log | 93d019e9fe3a69a472176538109f8933c4c5822b | 3266 |
+| notes/2026-12-06-e68bc6c3-scale86-polar-attempt1-transcript.txt | 10efb92b87ae4b0e1b672195b942bea633b53fae | 2558 |
+| notes/2026-11-13-R131-v1-failure-serialization-raw.txt | 88062aa4382322ff1d501f3c4872f04df0cf7502 | 2272 |
+| data/phase_ring_continuation/step5_parameter_density_interruptions/forward0024_uniform_v5_no_space.log | c8d791e7d79a630632e1b38fab79a48d67b1589e | 2159 |
+
+This additional archive removes 34593 bytes before the short index overhead. No source, original coefficient, original cap trace, or active computation artifact is deleted. The historical R61 exact reference manifest remains present.
