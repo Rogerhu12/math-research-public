@@ -18,7 +18,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
-[37 joint](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：**48012342081/J147293035518** 从35真增2步，log **.2265773700/Gram.2542996512**，D9.40833209947121/r.941833209947121，17531/11901站，全部原有限门。父art **16151830563/245047149B/809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf**。主0ea33e60/锥48303fa6/整场7fc61941保前合格004；末较大步有4物面翻转而拒，.1169600714过全部门。后继须记parent-local=2，保真面门、补面取向提案；不重35/36。
+[37 joint](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：**48012342081/J147293035518** 从35真增2步，log **.2265773700/Gram.2542996512**，D9.40833209947121/r.941833209947121，17531/11901站，全部原有限门。父art **16151830563/245047149B/809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf**。主0ea33e60/锥48303fa6/整场7fc61941保前合格004；末较大步有4物面翻转而拒，.1169600714过全部门。后继须记parent-local=2，保真面门、补面取向提案；不重35/36。 新取向三源6133e59c/1ba77b16/d1e125d0已推，后继host actual-thirty-seventh-sphere-face-orientation独一触；原全网格门不动。
 
 [26真腰](notes/2026-12-08-six-successive-true-waist-steps-retain-the-complete-twenty-sixth-sphere.md)：48007873646/J147278357139从20真增6步，26新锥/54真H全返。2J **.3770550366/.3858745319**，D9.522726726381334/r.9532726726381334，13268/15024站，全部原有限门；旧Q log **1.7996318528/Gram5.0474207138反增**。父art **16148526865/1627101936B/ec4bc5ab4b6e896f3a704a85941fb004df5e8509f7f53f3dcf05d44474f40078**，只取step-05原hard-offset全场/参数/两loads与根模板（含全部旧/新目标）。后继 **48017902306/J147311375720**（869cb9ba）已入科学，原60ec9722/591a489f，physical10/joint26/global26分账。
 

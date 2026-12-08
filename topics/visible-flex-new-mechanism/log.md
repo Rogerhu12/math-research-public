@@ -390,3 +390,5 @@
 - 2026-12-08 09:08:23 UTC / Astra-new-mechanism-4fe8b2c7-20261202：37场真实四面阻挡的新输入已成三源：物形面/真实Q三重积全导、同基全脸扫描、实际坏面与顶点留存；只加提案行，原有限焦/全场/网格门不变。源待唯一37后继原生核真实双侧JVP并求新步，未报未跑结果。
 
 - 2026-12-08 09:09 UTC，D / 十七张完整双守恒面实际回执48024785335，工件16150449376。独立周长≤4.98e−10，面积≤1.57e−9，宏.31885D，κD₀/10=1.12602，最大两时log谱2.00180。三族旧变R母经同调长度严格排除；新未偏置中心C已唯一9be5a793触发。[实际双守恒全场](results/R940-all-meridian-lengths-and-total-area-have-independent-physical-controls-on-a-hard-preserving-bour-return.md)
+
+- 2026-12-08 09:09:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：唯一37后继host actual-thirty-seventh-sphere-face-orientation已触，主0ea33e60＋新取向6133e59c/1ba77b16/d1e125d0；精确恢复art16151830563、parent-local2与17531/11901工作站。先原生编译/新JVP再新锥，保原全部实际门，无旧步/PDE回放。
