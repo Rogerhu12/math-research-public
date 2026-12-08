@@ -53,9 +53,11 @@ For a later scientific reproduction, use a new checkout at the corresponding ori
 In an independent checkout, fetch the desired exact historical commit. For Run68 original, for example:
 
 ~~~sh
+git fetch --filter=blob:none --depth=1 origin c5de76a9d7b09a24b68f50106fd976c1d3708573
+git show c5de76a9d7b09a24b68f50106fd976c1d3708573:topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json > /tmp/run68-completed-manifest.json
 git fetch --filter=blob:none --depth=1 origin 688c2943e246f9ffdbaccca9bc98853f41fc79f8
 python topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py \
-  --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json \
+  --manifest /tmp/run68-completed-manifest.json \
   --repo . --index 0 --variant original --output /tmp/run68-original-complete.json
 ~~~
 
@@ -68,3 +70,25 @@ The complete shared reader authenticates the whole manifest, fixed path, metadat
 The control attachment run68-run82-complete-consumer-review.json contains the root's bounded review of 122 authenticated complete known source/request/config versions and the explicit actual dynamic parent ranges of Runs159/160/163/164/165 and prepared154/155. The new exact target searches returned zero matches. A separate scan of the 47 complete own generating versions also returned zero target matches. Source I/O and actual input roles, rather than the empty search result alone, support the qualification. This is not a statement about arbitrary future consumers.
 
 The generation-chain hook adds only the exact two run/count/byte/prefix whitelist entries. All prior family behavior, Run142's two exact source-version pairs, and rejection of external numerical inputs and unknown returns remain unchanged. Run68 writes the shared reader, this explanation and its own manifest; Run82 verifies the same shared files and writes its manifest. Each is a separate ordinary CLI commit with an actual administrative receipt. Count capacity only after its real successful publication. No earlier retirement is counted again.
+
+## 2026-12-08: ended administrative manifests
+
+The two complete manifests themselves are now kept in [this immutable tree](https://github.com/Rogerhu12/math-research-public/tree/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes). This removes only 18648 bytes of ended administrative metadata from the current topic. No scientific source, parameter, conclusion, reader or nonterminal state changes; the already retired reports' bytes are not counted again.
+
+| Manifest | Bytes | Git blob | SHA-256 |
+| --- | ---: | --- | --- |
+| 2026-12-01-run68-completed-report-manifest.json | 10107 | 61d2d23237c59989b9aebebe040c0d65311e4d47 | 44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598 |
+| 2026-12-01-run82-completed-report-manifest.json | 8541 | 3d02c6c440f1137a7ef1ebee12e1f7330a7310b6 | c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2 |
+
+Both whole manifests and the unchanged reader were read; the full SHA-256 digests equal its exact whitelist. The Run68 command above first recovers its complete manifest. For Run82 use:
+
+~~~sh
+git fetch --filter=blob:none --depth=1 origin c5de76a9d7b09a24b68f50106fd976c1d3708573
+git show c5de76a9d7b09a24b68f50106fd976c1d3708573:topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json > /tmp/run82-completed-manifest.json
+git fetch --filter=blob:none --depth=1 origin 3bd298cb4abfeb025466107abdb0fcc101493429
+python topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py \
+  --manifest /tmp/run82-completed-manifest.json \
+  --repo . --index 0 --variant original --output /tmp/run82-original-complete.json
+~~~
+
+The original full scientific budgets and both original/current whole-history variants remain in those exact manifests. This administrative recovery executes no old science and is not a new admission gate for the live construction.
