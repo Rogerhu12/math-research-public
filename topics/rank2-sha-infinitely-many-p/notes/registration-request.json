@@ -1,14 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "5d7f934942df0a206fa824a506f2fda02df25853",
+  "reviewed_commit": "5132f31708b15e877a140195fa9603ab542f9a3a",
   "entries": [
     {
-      "number": 1407,
-      "source": "notes/2026-12-08-the-two-physical-serre-classes-on-the-full-degree-two-test-space.md",
-      "source_blob": "672dbc57f45f11749c2afa733fb8488190b0a2ca",
-      "result": "results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md",
-      "title": "固定三挠点上的两原整Serre类与完整双覆盖去极判据",
-      "summary": "在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。"
+      "number": 1409,
+      "source": "notes/2026-12-08-the-complete-non-torsion-fiber-and-the-two-original-weighted-logarithmic-tests.md",
+      "source_blob": "a4cbf8c4d7a61bf4719a25e615e54d4e035ee38b",
+      "result": "results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md",
+      "title": "两原质量的完整非挠等值纤维与真质量加权子球对数积分",
+      "summary": "固定比U的degree162纤维由六重原点和156个简单非挠点构成，有限点单一G_Q及G_K轨；两个指定MW有理标值整纤维亦全非挠，模7/17给26次不可约证书。证明原无权每层trace独立及不消失，并在同一物理位付完整原b_B权、真实父子相位与log积分，所有深度除有界坏父外估值恰h+k。完整总矩保留两种原权和同阶项；新非挠极在乘回差行质量后一阶逐点消去，尚未排除全原Mellin相消。"
+    },
+    {
+      "number": 1410,
+      "source": "notes/2026-12-08-the-exact-newton-weights-of-the-supersingular-derivative-and-its-original-coefficient-subsequences.md",
+      "source_blob": "fa0a4480fe453e966875e31e4eb846d657dd36b4",
+      "result": "results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md",
+      "title": "原超奇异首导的完整Newton换参、逐列精确代价与原点全部系数子列",
+      "summary": "在真实同线rankzero参考下分离唯一βz^(p+1)/p项，给全部k含carry的原Hermite导数归一与同一原signed首导的精确线性式；第ℓ列赋值恰ℓ+v((ℓ−1)!)。联合CM图、独立极化和精确纯不可分层进一步证明原点整角商每一p^a余类都有无穷单位系数；明确这些子列非零与固定原首导可能相消相容，未替代无穷研究素数的通常Sha结论。"
     }
   ]
 }
