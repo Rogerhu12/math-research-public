@@ -16,8 +16,15 @@ def pack(G):
     return G[..., [0,0,1],[0,1,1]]
 
 
-def whiten(G):
-    L=np.linalg.cholesky(G[0]);Q=np.linalg.inv(L)
+def frame(B,controls):
+    values=B@controls
+    L=np.zeros((len(values),2,2))
+    L[:,0,0]=np.exp(values[:,0]);L[:,1,0]=values[:,1];L[:,1,1]=np.exp(values[:,2])
+    return L
+
+
+def whiten(G,L):
+    Q=np.linalg.inv(L)
     return Q@G@Q.swapaxes(-1,-2)
 
 
@@ -45,8 +52,15 @@ def exact_positive(C):
 
 class SpatialTarget:
     def __init__(self,points,physical,shape=(15,17)):
-        self.shape=shape;self.z=points;self.A=whiten(physical)
+        self.shape=shape;self.z=points
         self.B=E.Basis(points,*shape,0).b[0];self.n=self.B.shape[1]
+        factor=cho_factor((self.B.T@self.B).toarray()+1e-5*np.eye(self.n))
+        L0=np.linalg.cholesky(physical[0])
+        data=np.stack([np.log(L0[:,0,0]),L0[:,1,0],np.log(L0[:,1,1])],axis=1)
+        self.frame_controls=cho_solve(factor,self.B.T@data)
+        # Both represented diagonals are positive everywhere, independently of the
+        # as-yet-unproved immersion margin of a physically changed initial surface.
+        self.A=whiten(physical,frame(self.B,self.frame_controls))
         if abs(self.B.sum(1).A.ravel()-1).max()>2e-14 or self.B.data.min()<-2e-15:
             raise ArithmeticError('periodic partition of unity')
         self.pointwise,h=price_all(self.A,19)
@@ -123,4 +137,4 @@ class SpatialTarget:
 
     def evaluate(self,sites,G):
         B=E.Basis(sites,*self.shape,0).b[0]
-        return radius(whiten(G),matrix(B@self.C))
+        return radius(whiten(G,frame(B,self.frame_controls)),matrix(B@self.C))
