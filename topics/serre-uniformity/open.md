@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-largest-simultaneous-cm-level-in-the-five-fields**（已证明）：[完整证明](results/R2119-the-exact-largest-simultaneous-cm-level-in-the-five-fields.md)。五域真E[2p]≅同一Q-CM A[2p]下，N=gcd所有真pole阶，精确E[m]≅A[m]当且仅当m|N，所有素因子惰于k。原E的全部>37异常素恰N的大素因子，Cartan域同k、各真normalizer深度v_s(N)精确；所有极同N Tate号/范数下界。新部分为所有辅助及原p的全幂：Artin最小R=T、同characteristic-zero类型的全尖点整Hecke生成，小r以Katz theta补去r算子；无提升到单一eigenform假设，含r3，不界N。
+
 **R2119-the-actual-cubic-obstruction-over-every-other-normal-base**（已证明）：[完整证明](results/R2119-the-actual-cubic-obstruction-over-every-other-normal-base.md)。任实际p≡5mod12的指定非零γ，原S3 mirror N在原fulltors、Qab、p不歧正常塔及所有不含其k=Q√−3p∆的正常底L^ab合域Ψ中仍[NΨ:Ψ]=3。真Y_p因此无6分，加入匹配k^ab即付6分；多个确非平γ的k由各自p歧彼此不同，同一省去所有k的底上联合次数精确3^t。逐底双交换子不假域独立，不把未证γ非零当排除。
 
 **R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks**（已证明）：[完整证明](results/R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks.md)。任非空真实S⊂{p>37:p≡5mod12}，原Y_S在原全tors+Qab+全部p不歧二次ab/正常不歧塔中，精确2深度=|S|+1（含cube J及tors商），下端即原E[3]四线H；H^ab付下一层。noncube允许所有不含实际H₂的正常底L^ab，含全部metabelian塔。实际半点的后续2^m除点次数noncube精确4^m，cube为4^m或4^m/2；所有非空S共同联合2-adic秩2(2^t−1)，整Fourier给显式index，未假点独立或重新记有理深度旧结论。

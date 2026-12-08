@@ -160,3 +160,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 核验：35187§8与14865§4 root全文复核；每步comm清新增L^ab、保旧正常域及源pro-p核，A3像保非零；含全3∞tors的isogeny校正及多mirror逐次度数严格验证。
 10:57 full3 ref UNKNOWN，立即actual rebase并核main五表旧基线，重建树重推；旧候选a084d97155477ddd56a302837958b208fff43497不计成功。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-exact-largest-simultaneous-cm-level-in-the-five-fields.md完整证明及五表同步。
+五域真E[2p]≅同一Q-CM A[2p]下，N=gcd所有真pole阶，精确E[m]≅A[m]当且仅当m|N，所有素因子惰于k。原E的全部>37异常素恰N的大素因子，Cartan域同k、各真normalizer深度v_s(N)精确；所有极同N Tate号/范数下界。新部分为所有辅助及原p的全幂：Artin最小R=T、同characteristic-zero类型的全尖点整Hecke生成，小r以Katz theta补去r算子；无提升到单一eigenform假设，含r3，不界N。
+核验：17830 root/global全文独审；Diamond原文Def3.1/§§4–5/Th6.1、Katz作者原文Th(1)(2)Cor(3)(4)、MS完整归一已直接核；改Katz成更短等效逐case证明，C_r≤353及2pr真模Hasse窗口、finite matrix trace pairing均核。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
