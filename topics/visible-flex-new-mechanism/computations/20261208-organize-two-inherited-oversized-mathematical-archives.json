@@ -1,0 +1,20 @@
+{
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_organize_two_inherited_markdown_archives_by_their_original_sections.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261208-organize-two-inherited-oversized-mathematical-archives.json",
+  "note_path": "topics/visible-flex-new-mechanism/notes/2026-12-08-two-historical-archives-retain-their-complete-mathematical-sections.md",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "maximum_section_bytes": 80000,
+  "maximum_topic_bytes": 200000000,
+  "archives": [
+    {
+      "path": "topics/visible-flex-new-mechanism/notes/GAPS-2026-12-06-2320-before-the-complete-cap-normal-and-rim-test.md",
+      "expected_bytes": 124001
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/gaps-archive-2026-12-04-through-the-two-moving-flat-marks.md",
+      "expected_bytes": 113152
+    }
+  ],
+  "scope": "Only reorganize the original natural Markdown sections of two inherited oversized texts. Keep original paths as complete heading indexes, every mathematical statement and relative-reference meaning, original history, and full reconstruction hashes. No arbitrary binary or data chunks, no scientific replay, ordinary terminal pull/rebase/push with README checks."
+}
