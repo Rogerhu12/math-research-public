@@ -156,7 +156,8 @@ def main():
         np.savez_compressed(out/f'actual-curved-material-sphere-world-stress-{j}.npz',
             X=X,stress=M,material_x_t_chart=labels,hard=hard,J=J,green_metric_adjoint=lam,
             physical_raw_six=np.concatenate([entry[-2] for entry in stations]),
-            material_x_t_world_tangents=np.concatenate([entry[-1] for entry in stations]),\n            illustrative_fixed_registration_v_jac_lambda_min_max=gauge)
+            material_x_t_world_tangents=np.concatenate([entry[-1] for entry in stations]),
+            illustrative_fixed_registration_v_jac_lambda_min_max=gauge)
         print('TRUE_Q2_WORLD_STRESS',j,J,identity,skew,flush=True)
         tree=cKDTree(X);mask,dm=physical_gate(X,float(base['L']))
         rawhard=float(max(np.max(abs(mask[hard])),np.max(abs(dm[hard]))))
@@ -182,7 +183,9 @@ def main():
         record=dict(J=float(J),scope='curved physical coordinates, finite trial and quadrature',
                     physical_stress_samples=len(X),rigid_dilation_work=identity,rotation_error=skew,
                     true_hard_mask_and_derivatives_roundoff=rawhard,field=idx,field_axis=int(bank.components[idx]),
-                    predicted=float(works[idx]),sampled_registered_orientation_min=float(np.min(gauge[:,1])),\n                    fixed_quadratic_gauge_pointwise_shear_half_log_max=float(.5*np.max(np.log(gauge[:,3]/gauge[:,2]))),\n                    two_new_world_prices=forward,epsilon=float(eps),
+                    predicted=float(works[idx]),sampled_registered_orientation_min=float(np.min(gauge[:,1])),
+                    fixed_quadratic_gauge_pointwise_shear_half_log_max=float(.5*np.max(np.log(gauge[:,3]/gauge[:,2]))),
+                    two_new_world_prices=forward,epsilon=float(eps),
                     derivative_fd=float(fd),derivative_error=float(rel),sampled_geometry=summary)
         np.savez_compressed(out/f'registered-curved-material-sphere-control-works-{j}.npz',
                             c=bank.centers,r=bank.radii,axis=bank.components,works=works,J=J)
