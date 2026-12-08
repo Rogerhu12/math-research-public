@@ -134,9 +134,11 @@ jobs:
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_GLOBAL_SEMICONCAVE_SIGNED_CAPS* ]]; then
             CFG=computations/20261208-price-five-whole-semiconcave-signed-roofs-through-the-same-two-sided-thickness-window.json
+            echo "CFG=$CFG" >> "$GITHUB_ENV"
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_GLOBAL_ALL_PL_GREEN_LEVEL_INTERVALS* ]]; then
             CFG=computations/20261208-exact-in-level-price-of-the-thirtieth-radial-state-and-the-fifth-independent-global-state.json
+            echo "CFG=$CFG" >> "$GITHUB_ENV"
           fi
           gh api "repos/$GITHUB_REPOSITORY/contents/$PROJECT/$CFG?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$PROJECT/$CFG"
           python - <<'PY'
