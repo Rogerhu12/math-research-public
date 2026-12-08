@@ -31,3 +31,9 @@
 由实际普通 Frobenius 与双水平因子恢复固定 Serre–Tate 坐标的两位，并把坏通常主部送到同一个固定矩的模平方条件。未使用替代权值或删除零常数项。[完整证明](results/R1324-the-double-horizontal-point-and-the-ordinary-native-moment-at-conductor-three.md)。
 
 实际同步：2026-12-08 01:54:05 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **928ce55ad118d51b38642b39dc939f6b0e490fc9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1325：两个互易环类芽与原对数进位
+
+普通与惰素两种首壳的低阶芽由同一固定周期给出。原三重对称与 Witt 对数进位严格消去两个高次 Newton 项，其余完整行仍保留。[完整证明](results/R1325-the-two-reciprocal-ring-class-jets-and-the-native-logarithmic-carries.md)。
+
+实际同步：2026-12-08 01:54:08 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6046b3cd3ad76bb101be3502982c1992f57b25c8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
