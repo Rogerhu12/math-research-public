@@ -1,0 +1,42 @@
+name: Matched scalar phase row by physical angle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-phase-material-tail.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Pull current rules and the new consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' '/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_phase_material_tail.py'
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD
+          git rev-parse HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Read the existing complex ray envelopes and price the scalar row
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16116823595/zip > input.zip
+          echo 'eb1e3c4f13b236f3eef3f6c5801a460a5ee1f0a0676f50333594225a8c1efa44  input.zip' | sha256sum -c
+          unzip -q input.zip -d input
+          python -m pip install numpy==2.2.6 -q
+          python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_phase_material_tail.py input | tee phase-row.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-scalar-phase-tail
+          path: phase-row.json
+          retention-days: 2
