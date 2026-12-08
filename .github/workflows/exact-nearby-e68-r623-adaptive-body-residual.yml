@@ -1,0 +1,155 @@
+name: Enclose the full signed cubic residual of both adaptive negative-meridian trials
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-adaptive-body-residual.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        direction: [sn, ns]
+        piece: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-${{ matrix.direction }}-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/checkpoint
+      - name: Verify each registered P7 archive and its full residual
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIECE: ${{ matrix.piece }}
+        run: |
+          set -euo pipefail
+          phys=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$phys/r623_verified_cap_synthesis.cpp" -o "$RUNNER_TEMP/cap-synth.so"
+          mkdir -p "$RUNNER_TEMP/result"
+          python - "$phys/r623_adaptive_reference_residual.py" <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,shutil,subprocess,sys,zipfile
+          base=Path(os.environ['RUNNER_TEMP'])
+          cp=base/'checkpoint/checkpoint.json'
+          doc=json.loads(cp.read_text())
+          if len(doc['identity']['edges'])!=9:raise ValueError('wrong native edges')
+          p=int(os.environ['PIECE'])
+          left,right=doc['identity']['edges'][p:p+2]
+          rows=[r for r in doc['ledger'] if left<=r['first']<r['end']<=right]
+          if not rows or rows[0]['first']!=left or rows[-1]['end']!=right or any(a['end']!=b['first'] for a,b in zip(rows,rows[1:])):
+              raise ValueError('incomplete checkpoint chain')
+          for row in rows:
+              art=row['artifact']
+              name=base/'packet.zip'
+              endpoint='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(int(art['id']))+'/zip'
+              with name.open('wb') as f:
+                  subprocess.run(['gh','api',endpoint],stdout=f,check=True)
+              with name.open('rb') as f:
+                  if hashlib.file_digest(f,'sha256').hexdigest()!=art['digest']:
+                      raise ValueError('archived data digest differs')
+              tape=base/'single-packet';tape.mkdir()
+              with zipfile.ZipFile(name) as archive:
+                  for entry in archive.infolist():
+                      path=Path(entry.filename)
+                      if path.name!=entry.filename or (path.name!='blocks.json' and not (path.name.startswith('wave-') and path.suffix=='.npz')):
+                          raise ValueError('unexpected data archive member')
+                      with archive.open(entry) as src,(tape/path.name).open('wb') as out:shutil.copyfileobj(src,out)
+              name.unlink()
+              subprocess.run([sys.executable,sys.argv[1],base/'bank',tape,cp,base/'cap-synth.so',base/'result'],check=True)
+              shutil.rmtree(tape)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adaptive-reference-residual-${{ matrix.direction }}-${{ matrix.piece }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    runs-on: ubuntu-24.04
+    needs: verify
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read both rule blobs
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: adaptive-reference-residual-*
+          path: ${{ runner.temp }}/bundles
+      - name: Join exact contiguous physical traces and norm bounds
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from fractions import Fraction as F
+          import hashlib,json,os
+          base=Path(os.environ['RUNNER_TEMP'])/'bundles'
+          result={}
+          for direction in ('south-to-north','north-to-south'):
+              pk=[]
+              for f in base.glob('*/*.json'):
+                  d=json.loads(f.read_text())
+                  if d['direction']!=direction:continue
+                  with f.with_suffix('.npz').open('rb') as b:
+                      if hashlib.file_digest(b,'sha256').hexdigest()!=d['output']:raise ValueError('changed price data')
+                  pk.append(d)
+              pk.sort(key=lambda d:d['first'])
+              if not pk or pk[0]['first']!=0 or pk[-1]['end']!=3930 or any(
+                  a['end']!=b['first'] or a['endData']!=b['firstData'] for a,b in zip(pk,pk[1:])):
+                  raise ValueError('physical polynomial has a gap')
+              use=lambda key: sum(F(d[key]) for d in pk)
+              result[direction]=dict(scope='certified dyadic 709-mode reference model residual; actual R607 shift, root shoulders and dual remainder remain',
+                  cells=sum(d['cells'] for d in pk),packets=len(pk),
+                  betaUpper=float(use('beta'))*1.000000001+1e-100,integratedGThetaUpper=float(use('integratedGTheta'))*1.000000001+1e-100,
+                  integratedRUpper=float(use('integratedR'))*1.000000001+1e-100,
+                  timeL2RUpper=float(sum(F(d['timeL2R'])**2 for d in pk))**.5*1.000000001+1e-100,
+                  initial=pk[0]['firstData'],terminal=pk[-1]['endData'])
+          print('COMPLETE_REFERENCE_POLYNOMIAL_RESIDUAL',json.dumps(result,sort_keys=True))
+          Path('complete-adaptive-body.json').write_text(json.dumps(result,sort_keys=True)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-adaptive-body-residual-${{ github.run_id }}
+          path: complete-adaptive-body.json
+          retention-days: 7
+          if-no-files-found: error
