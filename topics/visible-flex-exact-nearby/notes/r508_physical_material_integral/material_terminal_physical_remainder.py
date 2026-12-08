@@ -90,6 +90,39 @@ def regions(grid,mid,split):
     return cells
 
 
+
+def physical_cut(side):
+    # Expand in the free physical slope first. The derivative in that slope
+    # is exactly -C J at the matched anchor, including the constant mode.
+    p=cart.polar
+    q=cart.q
+    w,iw,scale,angular=map(q,[(".018316","54.61",".000712","1.098e-7"),
+                             (".009734","102.75",".000128","2.286e-7")][side])
+    mean=q("6.451e-12")/q("2.09")**2
+    gamma=F(0) if side==0 else q("1.235")*Y/16
+    t0=q(".001181283716");m0=q(".500802");p0=q("1.756438827")
+    e1=q("2.0001")*gamma;e2=q("2.0001")*gamma**2;eg=1+e1
+    linear=lambda a,b:q(".529")*a+q("1.002")*b
+    l1=linear(angular+2*gamma*t0,mean+2*gamma*m0)
+    l2=linear(e2*t0+e1*angular,e2*m0+e1*mean)
+    a=eg*angular+e1*t0;b=eg*mean+e1*m0
+    fixed=(q("1.002")/q(".998")**4*
+           (q("5.304")*a**2+q("1.109")*a*b+q("1.516")*b**2))
+    rem=e2*p0+e1*l1+eg*(l2+fixed)
+    dp=scale*(2*gamma*p0+l1+rem)
+    # Dirichlet increments in the same center normalization as the true cap.
+    ha=min(q("2.630e-10"),scale*angular/2)
+    haa=min(q("2.594e-8"),q("1.5")*scale*angular)
+    def scaled(x,dx,k):
+        x=q(x)
+        return p.jet(x,iw**k*dx+k*x*gamma,k*gamma*iw**k*dx+q(k*k)*x*gamma**2/2)
+    ww=p.jet(w,w*gamma,w*gamma**2/2);R=p.jet(5,2*q("6.451e-12"))
+    p1=scaled(".10",dp,1);a1=scaled(".002",ha,1);ct=scaled(16,haa,2)
+    S=p.add(R,p.times(a1,a1));W=p.add(S,p.times(p1,p1));lo=q("4.01")
+    flux=p.prod(p.iroot(W,lo,q(2)),p.add(p.prod(ww,p1,p.add(p.jet(1),ct),p.inverse(S,lo)),p.jet("1.001")))
+    return float(flux[2]+q(".233")*scale*rem)*(1+1e-10)
+
+
 def cut_dual(weights, h, fees):
     t=weights[:,0];nu=weights[:,2]
     s2=h*h*nu/t
@@ -121,7 +154,7 @@ def run(root,notes):
         if not np.array_equal(grid,a["nodes"]):raise ValueError("different radial partitions")
         q2=a["q2"].reshape(-1,1)
     weights=common_weights(root,grid);h=np.diff(grid)
-    fees=np.array([float(cart.cutprice(i)) for i in range(2)])*(1+1e-10)
+    fees=np.array([physical_cut(i) for i in range(2)])
     c=cut_dual(weights,h,fees)
     kt=min(np.sqrt(np.sum(ks/weights)),np.sqrt(diagonal(q2,h,np.array([0]),weights)[0][0]))*(1+1e-9)
     kc=cut_dual(weights,h,np.array([7e-25,9e-25]))
@@ -145,7 +178,7 @@ def run(root,notes):
         out.append(dict(split=split,regions=len(cells),unknownVolume=material.tolist(),
             unknownWeak=float(np.linalg.norm(material)+sum(fees)*1.00001)*(1+1e-9),
             unknownCombined=ur,unknownZero=uz,knownCombined=kt+kc,knownZero=kz,
-            unknownCut=c,retainedNonlinear=ur+kt+kc,truePhysicalResponse=float(total)*(1+1e-9)))
+            unknownCut=c,cutUnit=fees.tolist(),retainedNonlinear=ur+kt+kc,truePhysicalResponse=float(total)*(1+1e-9)))
     print(json.dumps(dict(field="Cauchy-matched R596",actualInverseResponses=out)),flush=True)
 
 
