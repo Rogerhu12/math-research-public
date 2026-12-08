@@ -1,0 +1,89 @@
+{
+  "status": "Completed new Q160 angular-cap and Cauchy-retraction calculation; retained directly from the execution before transient V8 stores reset.",
+  "precision": 160,
+  "angular": {
+    "inputRadius": {
+      "fixed": ".0005",
+      "joint": ".0002"
+    },
+    "firstDerivativeUpper": {
+      "U": "1.552412539340274",
+      "mean": ".00924025957627473",
+      "anchor": ".004606878713400001"
+    },
+    "quadraticLocalUpper": {
+      "U2": "9.135672827035426",
+      "Um": "3.195953919110492",
+      "mean2": ".023299133988278056"
+    },
+    "centerFactorUpper": "1.0100562408829212",
+    "fixed": {
+      "Q160": [
+        "18238327374195151265833245426911970338885997230906",
+        "18238327374195151265833245426911970338885997231276"
+      ],
+      "upper": "12.47916999087546",
+      "strict": "12.5"
+    },
+    "joint": {
+      "Q160": [
+        "32383308645241129130209855729246371501779863194962",
+        "32383308645241129130209855729246371501784717133936"
+      ],
+      "upper": "22.157558923014147",
+      "strict": "22.2"
+    }
+  },
+  "retraction": {
+    "width": "ell_n=1/(64+abs(n)), physical n=3j",
+    "lift": "chi(t)=t*(1-t)^3 on [0,1], zero for t>=1",
+    "integrals": {
+      "chiSquared": "1/252",
+      "derivativeSquared": "3/35"
+    },
+    "H1OperatorUpper": ".036596459555171136",
+    "strongFixed": {
+      "Q160": [
+        "10098694149158728622013663672856989901996575037206927",
+        "10098694149158728622013663672856989901996575122212875"
+      ],
+      "upper": "6909.806935010813",
+      "strict": 7000
+    },
+    "strongJoint": {
+      "Q160": [
+        "55813044922151000349934095768709575797750290785150339",
+        "55813044922151000349934095768709575797750291254953035"
+      ],
+      "upper": "38188.835028663205",
+      "strict": 38300
+    },
+    "H1FixedUpper": ".00021138620523704173",
+    "H1JointUpper": ".0011875629507698974",
+    "completeWeakFixed": {
+      "Q160": [
+        "7726281480260687689654362050999875425844690156",
+        "7726281480260687689654362050999875425844700454"
+      ],
+      "upper": ".005286536315053993",
+      "strict": ".0053"
+    },
+    "completeWeakJoint": {
+      "Q160": [
+        "43406075731801616234013269949437502392385899758",
+        "43406075731801616234013269949437502392385957604"
+      ],
+      "upper": ".029699642219404455",
+      "strict": ".0298"
+    },
+    "operatorPrices": {
+      "gradient": 25,
+      "potential": 200
+    }
+  },
+  "conditions": "Original full regular caps; complete cap tangent; retraction segment contained in the joint R600 .001 strong-jet tube. Metric, controls and auxiliary are fixed during retraction. Original gauges are still evaluated.",
+  "inputBlobs": {
+    "R597": "8754f0684c8324ebf0429eb67659d8022e96627a",
+    "R597Source": "194d1998ce9327318df9586cd5b9e48e8f506c0e"
+  }
+}
