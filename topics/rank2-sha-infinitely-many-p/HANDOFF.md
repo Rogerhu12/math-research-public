@@ -31,3 +31,13 @@ R1357、R1359 两份完整源稿已通过全文复核和独立审计，待正式
 完整范数层与所有旧局部项给出两次 Cartier 的全部 Fourier 恒等式；通过原模参数化与显式单位 Cartier 系数，把原二阶矩写成固定模曲线上完整超奇异值和。外部系数、旧同源次数和分歧导数均保留；此完整和在无穷素数处非零仍未证明。[完整证明](results/R1357-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)。
 
 实际同步：2026-12-08 04:35:40 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c40c021a0153f0426e51eb8a908d758a7b4a5ca6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1358：高斯有限权原单位的三个整数普通范数项
+
+在原未分歧局部格中，真正连通核范数把模 p³ 判据精确压到 p−1、2p−2、3p−3 三个系数；给出完整不变微分换元和两项进位算子，并明确 étale 核的 Artin–Schreier 方程。没有把单项非零当成完整单位估值上界。[完整证明](results/R1358-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)。
+
+实际同步：2026-12-08 04:35:43 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **66671b2d932837a9f8fe86b85f98ee7146c4c258**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 04:35:47 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **35c30405127b1cf0ad28ffe6968cb8e6854871df**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 04:35:55 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6cb0492d9d45d36b58d2c92efb82cd7535b35f9f**；相对前次已读提交，根 README 与本课题 README diff 均为空。

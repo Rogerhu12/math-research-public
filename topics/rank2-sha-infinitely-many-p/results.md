@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1358（高斯有限权原单位的三个整数普通范数项）**。在原未分歧局部格中，真正连通核范数把模 p³ 判据精确压到 p−1、2p−2、3p−3 三个系数；给出完整不变微分换元和两项进位算子，并明确 étale 核的 Artin–Schreier 方程。没有把单项非零当成完整单位估值上界。[完整证明](results/R1358-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)。
+
 - **R1357（两次 Cartier 操作还原原新形式与完整超奇异标量）**。完整范数层与所有旧局部项给出两次 Cartier 的全部 Fourier 恒等式；通过原模参数化与显式单位 Cartier 系数，把原二阶矩写成固定模曲线上完整超奇异值和。外部系数、旧同源次数和分歧导数均保留；此完整和在无穷素数处非零仍未证明。[完整证明](results/R1357-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)。
 
 - **R1356（第二诱导域原类的精确偶阶与领先严格直线）**。直接对原旧测试使用轨道非平凡定理，证明其环面函数非零；等变普通 Selmer 复形在 z² 上为交替矩阵。若原通常 Selmer 维数为二，则原类的阶为正偶数且首非零项落在原严格直线；因此这两条分支的一阶导数确实消失，不能代替高斯方向的非零判据。[完整证明](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
