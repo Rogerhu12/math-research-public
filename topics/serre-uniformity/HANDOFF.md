@@ -52,3 +52,13 @@ principalw bb2d5e9178cf510d36835dd8b5703a435c4c9188的正式证明、五表及H�
 
 
 本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：antidigit
+
+**R2119-cyclotomic-anti-invariant-digits-couple-auxiliary-inertia-and-original-frobenius**（已证明）：[完整证明](results/R2119-cyclotomic-anti-invariant-digits-couple-auxiliary-inertia-and-original-frobenius.md)。原−7/−8同一全N比较的两条实际辅助曲线，各单行均对每n>1|M保真Φ_mn半范数。最大p|n、j=v_pn时，真实anti比C_n(Y/X)的p位恰j（μχ反演及同一取向），主理想全乘重迫同一真ℓ：ordℓ(Y/X)=mn且v_p(vℓW)+v_p((π/π̄)^{p+1}−1)≤j。原E₀[p^h]真实射影Frob的p阶与辅助曲线真实惯性阶之积≥p^{2h−j}；j1同时给非p倍重数与最大principal-unit阶。每单行ω(D^W_M)≥τ(M)−1、logD^W_M>½τ(M)logM+(τ(M)−1)logm，不需要两行相乘或D界。7域明确Gauss三次笔且W素真最小乘性，另V素不误删；每见证保原J全部contact重数。仍无任大原M的上界。
+
+核验：root/height/global全文16519；根整系数核Gauss笔/−448及j导数，全部n的同取向μχ与精确j首位、所有2mM边界、同ℓ乘重/两真实群阶和local norm contact逐项核。
+
+
+本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。

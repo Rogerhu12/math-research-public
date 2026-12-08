@@ -106,3 +106,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 −8原全N比较下，同一J造X=去2及M因子的(A−8000B)、Y_s=X+s rad(M)B两有理2同源曲线，W_s=Y_s^{4M}+X^{4M}的奇素全真split k且E₀良好。每n>1|M取最大p、j=v_pn，按p一次选定的同一行有真ℓ_n，ordℓ(Y_s/X)=8n、v_p(ℓ_n−1)=j且p∤vℓW_s，故落实际D_p；同一行不同n互异，不假跨行互素。ω(D_M,1)+ω(D_M,2)≥τ(M)−1，log(D_M,1D_M,2)>½τ(M)logM+(τ(M)−1)log8。每个见证在Q(ζ8n)唯一degree-one处保真v(J−x_s,n)=vℓW_s及原全N Frob；3/11/83真乘、原pole精确j距离2n_r、系数p全good均保。没有D大小或素因子密度假设，也未给原p绝对界。
 核验：root、height、global全文14741；全部n的最大p导数单位、同一行全j/u、正奇Φ值精确p首位、同ℓ双非整除及row内互异、degree-one原J全重接触、fixed probes与原pole距离逐项核。
 实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-cyclotomic-anti-invariant-digits-couple-auxiliary-inertia-and-original-frobenius.md完整证明及五表同步。
+原−7/−8同一全N比较的两条实际辅助曲线，各单行均对每n>1|M保真Φ_mn半范数。最大p|n、j=v_pn时，真实anti比C_n(Y/X)的p位恰j（μχ反演及同一取向），主理想全乘重迫同一真ℓ：ordℓ(Y/X)=mn且v_p(vℓW)+v_p((π/π̄)^{p+1}−1)≤j。原E₀[p^h]真实射影Frob的p阶与辅助曲线真实惯性阶之积≥p^{2h−j}；j1同时给非p倍重数与最大principal-unit阶。每单行ω(D^W_M)≥τ(M)−1、logD^W_M>½τ(M)logM+(τ(M)−1)logm，不需要两行相乘或D界。7域明确Gauss三次笔且W素真最小乘性，另V素不误删；每见证保原J全部contact重数。仍无任大原M的上界。
+核验：root/height/global全文16519；根整系数核Gauss笔/−448及j导数，全部n的同取向μχ与精确j首位、所有2mM边界、同ℓ乘重/两真实群阶和local norm contact逐项核。
+实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
