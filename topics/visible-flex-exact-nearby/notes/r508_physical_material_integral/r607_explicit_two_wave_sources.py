@@ -192,11 +192,11 @@ def assemble(root,notes):
     encoded=rN[:,None]*Hn
     # Separate bank-to-raw parameter model, caps and residual scalar potential.
     # The raw source and both true cap laws are expanded at the original R497 field.
+    rc,rrad,parameter,w_norm,eta,testCut=retained_waves(root,nodes,E,notes)
     caps=np.asarray(rr['capHalfNorm'])
     if caps.shape!=(2,3):raise ValueError('changed reference trace')
     trace=((.000090+.000036)*caps[0,:,None]*testCut[0]+(.000017+.0000041)*caps[1,:,None]*testCut[1])*UP
     trace+=1e-22*Hn
-    rc,rrad,parameter,w_norm,eta,testCut=retained_waves(root,nodes,E,notes)
     # These rows evaluate B_ref s - g. The actual signed load uses g - B_ref s.
     er0=np.maximum(-encoded,-rc-rrad);er1=np.minimum(encoded,-rc+rrad)
     if np.any(er0>er1):raise ValueError('uncondensed and whole-dual bounds are inconsistent')
