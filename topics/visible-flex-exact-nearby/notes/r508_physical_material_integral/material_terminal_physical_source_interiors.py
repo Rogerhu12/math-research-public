@@ -7,6 +7,7 @@ from scipy.linalg import cho_factor,cho_solve
 from material_terminal_matched_endpoint import PhysicalSource
 from material_terminal_moments import Bank,MomentMeridian
 from material_terminal_wave_energy import digest
+from material_terminal_reference_action import action
 
 
 def recover(bank,e,i,l,r,edge,params,src):
@@ -34,12 +35,10 @@ def recover(bank,e,i,l,r,edge,params,src):
     for k in range(2,p):
         y=steps[k]
         z.append(y[:,k*n:]-y[:,:k*n]@np.concatenate(z,axis=0))
-    # A signed diagnostic of both endpoint equations, for joining at the
-    # actual global material nodes. The polynomial's dyadic values define
-    # the design independently of the size of this diagnostic.
-    ends=np.stack((blocks[0][0]@z[0]+blocks[0][1]@z[1]-rhs[0],
-                   blocks[0][1].T@z[0]+blocks[1][1]@z[1]-rhs[1]))
-    return np.stack(z[2:]),ends
+    # Reapply the original form in the centered basis to the dyadic trial.
+    # This does not use the near-canceling condensed endpoint equations.
+    ends,bubble=action(bank,e,l,r,z,params,src.body[i])
+    return np.stack(z[2:]),ends,bubble
 
 
 def main(o):
@@ -60,10 +59,11 @@ def main(o):
     o.out.mkdir(exist_ok=True,parents=True)
     data=np.lib.format.open_memmap(o.out/"interiors.npy",mode="w+",dtype="<f8",shape=(b-a,5,355,3))
     endpoints=np.zeros((b-a+1,355,3))
+    bubble_squares=np.empty((b-a,3))
     reference_radii=np.empty((b-a,7))
     E=MomentMeridian(354,6)
     for i in range(a,b):
-        v,m=recover(bank,E,i,*nodes[i:i+2],values[i:i+2],y,src)
+        v,m,bubble_squares[i-a]=recover(bank,E,i,*nodes[i:i+2],values[i:i+2],y,src)
         left=np.searchsorted(bank.starts,nodes[i],side="right")-1
         right=np.searchsorted(bank.starts,nodes[i+1],side="left")
         if left<0 or right<=left:raise ValueError("incomplete coefficient tube")
@@ -78,7 +78,8 @@ def main(o):
     if not np.isfinite(data).all() or not np.isfinite(endpoints).all():raise ArithmeticError("nonfinite response")
     np.save(o.out/"endpoint-residuals.npy",endpoints,allow_pickle=False)
     np.save(o.out/"reference-radii.npy",reference_radii,allow_pickle=False)
-    result=dict(referenceRadiusSHA=digest(o.out/"reference-radii.npy"),first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
+    np.save(o.out/"retained-bubble-squares.npy",bubble_squares,allow_pickle=False)
+    result=dict(retainedBubbleSHA=digest(o.out/"retained-bubble-squares.npy"),referenceRadiusSHA=digest(o.out/"reference-radii.npy"),first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
                 nodalTraceSHA=summary["files"]["values.npy"],
                 endpointResidualSHA=digest(o.out/"endpoint-residuals.npy"),
                 status="dyadic P6 response candidate for the reference operator")
