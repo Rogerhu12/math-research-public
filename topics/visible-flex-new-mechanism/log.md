@@ -218,3 +218,6 @@
 
 - 2026-12-08 03:51 UTC｜exact_jet_extension：[工作到第16步](notes/2026-12-08-five-moving-contact-steps-reduce-the-actual-torus-pair-log-below-point-four-and-reveal-two-finer-rolling-deficits.md)，47979077047/16132966123；次独113时暴露两细滚球微穿。 [三网周期实核](notes/2026-12-08-the-complete-eleventh-torus-has-a-marked-period-and-total-area-drift-before-any-choice-of-harmonic-origin.md)、[整面积/J配平](results/R940-parallel-surfaces-and-dilations-give-two-exact-global-normalizations-of-an-entire-moving-torus.md) 分件保存。
 - 题外单host .github/workflows/close-the-physical-torus-integrals-and-certify-the-actual-ambient-and-material-maps.yml 8d21c5ee/47981857955仅取第16步实际末档，核完整3D材料、两端真几何和仿射平行层，没有重跑原五步。
+
+- 2026-12-08 04:07 UTC｜exact_jet_extension：6dcad732/47981857955证第16步连续嵌入及两宏。791c6716/47982778606单独修几何，d58a8460/47983365511全初D<9.477224、宏3.29393/1.74260，最坏探到半径.95637、g log .40096，全管仍欠。
+- 题外三独特host为 .github/workflows/repair-the-sixteenth-torus-only-by-true-curvature-and-rolling-clearances.yml、enclose-the-repaired-torus-diameter-and-both-macroscopic-displacements.yml、enclose-both-complete-endpoint-focal-matrices-of-the-geometry-repaired-torus.yml，对应32f361e2/59591a1d/27da6d89；仅续真实父不重旧算。
