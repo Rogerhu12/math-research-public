@@ -1,5 +1,5 @@
 {
-  "entry": "affine.py",
+  "entry": "focal.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -109,40 +109,32 @@
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_registered_cartesian_torus_metric_with_both_actual_normal_ball_signs_and_material_motion_as_active_constraints.py",
       "987c8233f567ea60f2ae401874f3523b5d4e8ec7"
     ],
-    "finite_reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_finite_focal_change_by_a_convex_quadratic_in_physical_covariant_jets.py",
-      "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1"
+    "core.hpp": [
+      "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
+      "f86868e5f51f6079c0934655b5700fd077976347"
     ],
-    "affine.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_true_affine_cartesian_steps_for_the_whole_marked_torus_with_finite_two_sided_focal_pencils_and_all_material_tensors.py",
-      "9f813fde2e3cb4070e4a18291494ac6ea6208da1"
+    "spline.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
+      "4ae5afe0478702ff5587cb45c1f0b08593678588"
+    ],
+    "pairs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
+      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
+    ],
+    "focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
+      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
     ]
   },
   "previous": [
-    16155220463,
-    "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
+    16161484349,
+    "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Full three-Gram spatial-temporal work and both finite focal pencils on the actual eight-step Cartesian family",
-  "additional_previous": [
-    [
-      16157435968,
-      "d3afb9709021e3e81b492c53198226b56c0a0b229b7c99b32f6d03ca0a01b54b"
-    ],
-    [
-      16158979437,
-      "e6cef57f4a417dfeaaddd293ceb2e38aeb2ed0dbf9b22e0f79219c55ee95e805"
-    ],
-    [
-      16159883553,
-      "7416344cebf7cfd2f07a487d82a8284f0ac88b1923d3c8fac6b92b616cf1558f"
-    ],
-    [
-      16158809421,
-      "c32105f3a2b258902d317773b2e18b8be65af391773b0bfeef8ed7976bf87322"
-    ],
-    [
-      16162481218,
-      "bc26af93734d689a7837ad2336b2ae78dd741d374ea5eb19a5905e0cbdafc139"
-    ]
+  "subject": "Only the saved unresolved spatial cells, finite two-jet ellipticity tests for all time",
+  "additional_previous": [],
+  "restore_members": [
+    "world-time-spline-sites.bin",
+    "certified-spline-radius.txt",
+    "remaining-continuous-spatial-boxes-0.txt"
   ]
 }
