@@ -115,3 +115,8 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 
 当前原文和blob与固定完整原提交逐一相同，64个被审计manifest均保留。仅将旧枚举35063 B换1844 B恢复收据，净省33219 B。原提交bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96；路径topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part1.json；blob b729abd74c1d1a443757d08f52036af819d269d1；原SHA256 3b681dcfe8ea16ffb295d60b56a1e73b6d5e56844c83915bf3282de623bf1bce；收据commit 82bfe342af6d41b931cf4fcfc65612b94faa3541。
 原统计{"files":64,"original_bytes":1615299,"compact_bytes":1165827,"saving":449472}，所有原header/part/method/filter均在收据。须先用 git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part1.json 恢复全枚举，才可作原audit消费者输入。第2片及全部科学输入、源、数据和结论不动。
+
+## 15:58 UTC：第三个历史格式审计第2片
+
+当前原文与固定完整原提交逐字、逐blob相同。仅把旧枚举35063 B换成1844 B恢复收据，净省33219 B；全部64个科学manifest不动。原提交bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96；路径topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part2.json；blob a8f8c2756b5db3bc18858cc4b07040765f1b1e20；原SHA256 e6b4c826c0a90d8750e69fbdf049cf4570a33bc3735696e57d61bc48d130d87c；收据commit 15ebf884906bd714d6858ca3a0cf775f4f291a05。
+原统计{"files":64,"original_bytes":1614845,"compact_bytes":1165373,"saving":449472}，全部header、part、method和filter保留。恢复完整枚举后才可作为原audit消费者输入：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part2.json。所有科学输入、源、数据、banks和结论均保留。
