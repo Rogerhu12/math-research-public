@@ -279,7 +279,7 @@ def main():
     for k,controls in enumerate(cfg['controls']):
         ob=BroadCarrier(waist,L,tuple(controls));rep=ob.compute(*first,out,f'screen-{k}',False)
         trials.append(rep)
-        (out/'all-coarse-global-annulus-shapes.json').write_text(json.dumps(trials,indent=2)+'\\n')
+        (out/'all-coarse-global-annulus-shapes.json').write_text(json.dumps(trials,indent=2)+'\n')
     best=sorted(trials,key=lambda z:z['exact_PL_positive_price'])[:2]
     good=[]
     for k,rep in enumerate(best):
@@ -291,7 +291,7 @@ def main():
         good.append(dict(controls=ctr,positive=targets,raw=[r['exact_PL_raw_price'] for r in ans],
              improves_all_three_positive_prices=improvement,baseline=[r['exact_PL_positive_price'] for r in base]))
         print('ACTUAL_INDEPENDENT_GLOBAL_ANNULUS_CONTROLS',json.dumps(good[-1]),flush=True)
-        (out/'whole-annulus-refined-results.json').write_text(json.dumps(good,indent=2)+'\\n')
+        (out/'whole-annulus-refined-results.json').write_text(json.dumps(good,indent=2)+'\n')
 
 
 if __name__=='__main__':main()
