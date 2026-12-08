@@ -54,6 +54,10 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           pip --quiet install numpy==2.2.6 scipy==1.15.3
+          for f in directional-head.json ritz-clock.json ritz-coefficients.bin material47-polar-design.json; do
+            dest="$RUNNER_TEMP/cells/head/$f"
+            if [ ! -f "$dest" ]; then ln -s "$(find "$RUNNER_TEMP/cells/head" -name "$f" -type f -print -quit)" "$dest"; fi
+          done
           OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_two_transpose_meridians.py "$RUNNER_TEMP/cells"
       - uses: actions/upload-artifact@v4
         with:
