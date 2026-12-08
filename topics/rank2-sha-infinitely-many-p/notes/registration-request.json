@@ -1,30 +1,38 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "60c5f1df22c910e92d77558b5590db4867d500cf",
+  "reviewed_commit": "74d977c7a73d9a325d1c023736a3eb1e2b87c47d",
   "entries": [
     {
-      "number": 1366,
-      "source": "notes/2026-12-08-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md",
-      "source_blob": "a056d32a50e2e3e443f71084d3ba00e726d4b9aa",
-      "result": "results/R1366-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md",
-      "title": "旧惯性类型中的三个 CM 包与分离它们的 Fricke 符号",
-      "summary": "固定旧惯性类型恰容许三个 CM 包，另外两包的同一立方扭曲因子均秩至多一。三处统一子的完整字符给异号 Fricke 新线，结合有限平移的正 Gram 算子可在全部旧向量上精确选回原包；没有省略原投影后借用其他包的非零。"
+      "number": 1369,
+      "source": "notes/2026-12-08-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md",
+      "source_blob": "4c868dcba8597e7e79c6e117e12a463634f1591f",
+      "result": "results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md",
+      "title": "高权 CM 代表的紧四元数核与非零完整旧周期",
+      "summary": "在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。"
     },
     {
-      "number": 1367,
-      "source": "notes/2026-12-08-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md",
-      "source_blob": "71b533000a7b1522166b3f7609de2a5cc57735e8",
-      "result": "results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md",
-      "title": "三线性投影的一侧精确消零与余下两个高权 CM 中心值",
-      "summary": "原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。"
+      "number": 1370,
+      "source": "notes/2026-12-08-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md",
+      "source_blob": "f13099120a249988471ee9eaefde3dedaf8740b4",
+      "result": "results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md",
+      "title": "四元数整数测试向量、两个原周期与真实首商",
+      "summary": "在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。"
     },
     {
-      "number": 1368,
-      "source": "notes/2026-12-08-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md",
-      "source_blob": "03e072cff6c376154a57be6a7b984fe5c904fa48",
-      "result": "results/R1368-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md",
-      "title": "固定辅助素数保证两个移动高中心值同时最终非零",
-      "summary": "在固定普通辅助素数 7 的同一反圆分 Katz 分支，深有限字符非消失保证两个有界级数非零；Strassmann 排除所有充分大权的零点。故原两个高 CM 中心值对每个充分大研究素数同时非零，并有正密度级数上的固定七进深度；未把辅助七进结论当作研究 p 的单位性。"
+      "number": 1371,
+      "source": "notes/2026-12-08-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md",
+      "source_blob": "8c3893a0dc86e06dce9aa968dee6b6a0cc3d86d7",
+      "result": "results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md",
+      "title": "原高中心 Hecke 值的超奇异双槽首位",
+      "summary": "在同一物理旧标记与原始导子求和中证明规范双槽系数的整性及首位公式 H_C≡κ_C²H_0,C，全部阶乘和 σ 的唯一 p 分母均已支付。参考 H_R0 因秩零原值而为单位；未用未许可的高阶 GM 范围。"
+    },
+    {
+      "number": 1372,
+      "source": "notes/2026-12-08-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md",
+      "source_blob": "3e785341d54bc591f8d106939a89a5733e6792b9",
+      "result": "results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md",
+      "title": "原首环面矩与单一秩二高中心值的精确估值",
+      "summary": "对同一表示的两条完整 Waldspurger 公式取比，结合真整数 Gram、惰素唯一估值和整谱核，得到 v_p(H_D)=2+2v_p(ã_p*)。故原 M₁ 非零恰当且仅当 v_p(H_D)=2，整个通常 Sha 主部不有限强迫至少四；无穷素数处取值二仍待证明。"
     }
   ]
 }
