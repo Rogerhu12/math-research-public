@@ -14,7 +14,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：39径规、37全局、23真硬软、25几何＋16径规盘
+## A root：39径规、37全局、23真硬软、25几何＋18完整盘
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
@@ -24,9 +24,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [23真硬软](notes/2026-12-08-five-genuine-six-hard-steps-retain-the-complete-twenty-third-sphere.md)：**48020886394/J147321394320**（8be44b4a）从18真增5步，10新锥/34真H尝试（30返/4拒），2J **.3850742720/.3941223892**，D9.491089506188821/r.9501089506188821，13268/13014站，原有限门全过。旧Q log **1.6019494181/Gram3.9626973730反增**；末较大H因帽精度/椭圆拒，1/4真焦失败而1/8过。父art **16153772752/1366239745B/20dd5b3478f3ea64891867fdb3f7a033d4edc0a4c0905ceca23663b64bf8a9d4**，step-04四件/根全目标模板；10b6aee3/84b33a25、六硬/H64/33，physical10/joint26/global23分账。只续23；独立球心b8fae5b0/全失败目标账本2eecc1cd，48033882392/J147365568184（b4504390）已科学，cap提案信赖缩1/4，保全部真H64/33/焦/网格门。
 
-[25几何＋16径规C²](notes/2026-12-08-three-true-moving-waist-half-steps-retain-the-sixteenth-C2-common-metric-field.md)：**48017359115/J147309571637**（d2e6cd94）从13真增3半步，12新锥/9同基交换，log **.1413536492/Gram.1518319203**，D9.485265595787908/r.9495265595787908，18909站/1408实际双足、212482全站原门过。真腰变为[.0003776870,.0024328489]；69b530dd/几何6e8c2b79/端点73dc14a4。父art **16153477579/31025755B/6cff18a8baf0845b01e03647ca54689489053c9517389e772c71fe3832200727**，真moving-waist参数/整场两件。只续16，旧25/13不重；初48016377196仅SHA对象错，0科学步。
+[25几何＋18完整C²](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)：**48020305227/J147319448032**（4f6bd111）接实际16真增2步，8新锥/6交换，factor1/2、1/8。主6033a653/helper2adb1906联合3400F/2真Γ/612真Q/36ρ/D两PSD，log **.1341954813/Gram.1436163534**，D9.510265590130224/r.9520265590130225，19700工作站/1744双足；212482全站原门，较大更低谱端点因真几何拒。art **16159966329/42241023B/41bb2ef2a3f745a5d3d9e7b3488a44ebfa11a76988d86193fe67131796c4372a**；完整两NPZ/有效cfg只续18，不重25/16。真Γ[.0028776059,.0030355400]，有限Qdet≥.92349、SPD射线支持.08985，均不冒连续几何。
 
-[内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，已恢复48017359115实际16末件并进入科学，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆源8b9e5f5b只读证48028648359/J147347666940（239f2a59）已等上游，仅等480203末实Q，不重PDE。有限材料映射主c6b1abe2/核dbc65f26、48035783889（e53c0be0）唯一后继只等480203＋既有Q系数证，保存整映射/全新点与独立材料计数。
+[全盘Q证明与真正有限映射](results/R940-exact-Bernstein-subdivision-sharpens-the-whole-C2-material-chart-inverse-certificate.md)：首粗证 **48028648359/J147347666940**、8b9e5f5b只得β≤2.52528，**不确定，未证逆**；参数SHA **67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1**。新同函数精确Bernstein5cf83201/触 **97a6fb1d** 更细包络已唯一启，不重旧证。材料后继主c6b1abe2/核dbc65f26、**48035783889/J147372067008**（e53c0be0）已接18科学，保整个映射组合/新材点/独立材料计数；原物理不改。后续物理求解须完整恢复组合，不能只读旧基Q；连续共同g/全管仍欠。
 
 ## B global：整球Green与固定第18世界球
 
