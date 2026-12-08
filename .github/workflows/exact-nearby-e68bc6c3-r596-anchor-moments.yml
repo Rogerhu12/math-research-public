@@ -1,0 +1,45 @@
+name: Matched physical interior signed moments
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-anchor-moments.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Pull current rules and the new consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' '/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_anchor_moments.py'
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD
+          git rev-parse HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Read the one original four-hundred-cell signed shard and its physical anchor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p input/shard input/head out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107029371/zip > shard.zip
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107629334/zip > clock.zip
+          echo 'd3db3c2f3247427cab6f9cc971f1c0546c528e91b6744cb96ff2785f91294599  shard.zip' | sha256sum -c
+          echo '88b79e74bc4a135f07b678b022863c1caedf889c363fde7852d41c2ea650cc84  clock.zip' | sha256sum -c
+          unzip -jo shard.zip '*rows.bin' -d input/shard
+          unzip -jo clock.zip '*directional-head.json' -d input/head
+          python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_anchor_moments.py input out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-interior-signed-moments
+          path: out/
+          retention-days: 2
