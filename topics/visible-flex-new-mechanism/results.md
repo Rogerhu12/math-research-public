@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [整圈曲率质量残量、位置与法向控制](results/R940-a-weighted-residual-on-the-whole-curvature-circle-controls-the-world-frame-of-the-prescribed-saddle-shoulder.md)。额外12个原生外部物形步已归入[全负肩记录](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)。
+
 - [闭环面的两个实际标点及两张末面的全域内距](results/R940-the-intrinsic-distances-of-two-literal-torus-markers-exclude-a-common-metric-for-two-complete-endpoint-shapes.md)。初距≤16.38265560181，任共同度量仍欠2710/1016 ppm；原两标位置退役。
 
 - [全圈非恒腰在曲率质量坐标中的真负曲率发展](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)，接[旧连接环的严格曲率障碍](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)与[正交面积流的原生结果](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)。新整物作业48156365812另带实际第19腰原面积律六喷。
