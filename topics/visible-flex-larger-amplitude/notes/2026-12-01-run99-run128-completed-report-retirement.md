@@ -19,13 +19,15 @@ All numerical fields originate in these complete sources and parameters. Neither
 
 ## Exact original or later whole representation
 
-The [Run99 manifest](2026-12-01-run99-completed-reports-manifest.json) and [Run128 manifest](2026-12-01-run128-completed-reports-manifest.json) bind all five complete outputs, both at their original publication and at current basis, by full path, commit, bytes, Git blob and SHA256. The [shared reader](../scripts/restore_run99_run128_completed_reports.py) verifies one whole historical Git object and writes an exclusive new file. It performs no scientific work.
+The [Run99 manifest](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json) and [Run128 manifest](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json) bind all five complete outputs, both at their original publication and at current basis, by full path, commit, bytes, Git blob and SHA256. The [shared reader](../scripts/restore_run99_run128_completed_reports.py) verifies one whole historical Git object and writes an exclusive new file. It performs no scientific work.
 
 Fetch the chosen manifest entry's exact commit into an independent checkout. For example:
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin e188aafc5ba4172b610206bc54404683226ae5f7
+git show e188aafc5ba4172b610206bc54404683226ae5f7:topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json > /tmp/run99-manifest.json
 git fetch --filter=blob:none --depth=1 origin bf8f89ad884acf07240b5bf51b5f832c7794d6e8
-python topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py --repo . --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json --index 0 --variant original --output /tmp/run99-original.json
+python topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py --repo . --manifest /tmp/run99-manifest.json --index 0 --variant original --output /tmp/run99-original.json
 ```
 
 Run99 has index 0; Run128 has indices 0–3 in manifest order. Existing JSON Pointers in the preserved conclusions refer to `original`. For `current`, fetch basis `1955a85822d97744fc8836a19d5e734b38490518`. This recovers exact old observations without an expiring artifact, fragment reconstruction or invented PID/time.
@@ -35,3 +37,9 @@ Run99 has index 0; Run128 has indices 0–3 in manifest order. Existing JSON Poi
 The manifests give the complete original reproduction command and environment. Any future scientific reproduction runs in public Actions with its own actual identities and full original budgets. Unchanged Run128 source retains its original error; this recipe does not silently repair it.
 
 Only the five named ended derived report copies are eligible. Complete source, parameters, conclusions, mathematical text, raw states, meshes and true active/prepared/unknown recovery parents remain unchanged. Ordinary publication checks the declared whole identities and writes its actual receipt. No scientific replay or reader execution is an admission gate; capacity is counted after the actual ordinary commit and push.
+
+## 2026-12-08: complete ended administrative manifests in fixed history
+
+The two complete administrative manifests, rather than another scientific output, are now read at the immutable commit above. Run99 is 5858 bytes, Git blob `5590139e672146e1376ec9f08d4c87f68c64e486`, SHA256 `181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6`; Run128 is 8458 bytes, blob `143fa0642c319142e748ee3b67ea8264ed78e1a0`, SHA256 `345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436`. Both full historical objects were read and matched the unchanged reader's whitelist before publication. The reader remains blob `5b306ec65283c1622cd97df06e76d135e6d5517d`.
+
+For Run128 use the same `git show` command with `run128` in the manifest filename and a new output such as `/tmp/run128-manifest.json`; pass that path to the unchanged reader with indices0–3. Fetch the exact original/current report commit listed in that complete manifest before invoking the reader. The five report copies were retired earlier and are not counted again. This change removes only these two ended administrative duplicates after preserving exact whole recovery; all complete original source, inputs, mathematical conclusions and unresolved obligations above remain.
