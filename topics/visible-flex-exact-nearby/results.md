@@ -108,3 +108,5 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 - [R599](results/R599-an-anisotropic-material-weak-taylor-estimate-for-the-raw-gauss-equation.md)（0dfe1678）：同R596固定metric原raw映射的分量弱Taylor式，保实际E0/E1、六独立jet、自由cut通量和原完整极帽行；e≤.001时余≤e√[(181E1)²+(2551E0)²]+.112e²+.00546εcap²。每cell可用其真实jet与能量，未用H1反推强C²或Wiener迹。源8bf94ae1、精确收据a90a3893。
 - [R600](results/R600-a-joint-scalar-and-metric-weak-taylor-bound-with-the-original-polar-rows.md)（4f31b551）：原raw映射真实scalar/metric全混合弱Taylor式，γ南零北常数且两cut γτ=0；e*≤.001时余≤e*√[(367E1+6.72G1)²+(12930E0+831G1+45466G0)²]+.228e*²+.031εcap²，完整joint cap范数另须≤.0002。源3dbcc9aa、收据8084c886；非线性相位行、typefixed差及实际强响应仍独立支付。
+
+- [R601](results/R601-a-quadratic-complete-cauchy-retraction-without-angular-strip-loss.md)（947c14fd、08767eb5）：原完整极帽DN二次余的一阶角导fixed/joint<12.5/22.2ε²，同1.01 Wiener不损带；明确端lift精确补全部Cauchy，强8jet/H1增<7000/.000212及38300/.001188倍ε²。原raw体端flux与帽primitive精确抵消，整weak额外费<.0053/.0298ε²；保留自由坡和两隐式均值反演。还给出真实γ度量曲率接缝密度rB_raw的精确恒等式；非Cauchy点不冒称全H1的KW式。完整线性tangent、R600强管及R598其余假设仍须。
