@@ -46,3 +46,15 @@ targetsupport与jointSturm均已main不可变全文核同。splitcontent16883源
 
 
 本次推前实际同步：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：barecubic
+
+**R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions**（已证明）：[完整证明](results/R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions.md)。五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
+
+核验：19958全文root/height独审；五exact conductor primary逐class全核，BigInt独核五∆与G；DG simple-root及BD1.1原文直接核，明确反向真pole排CM且p|Y先finiteflat后排。
+
+splitcontent ae229f24f4583bea5f42f31c2b502cad74c9a537 已不可变blob3a48ff8427d30e378487f8aa595a51ee6077d607全文核同。contactmass cb0f6bac52845b477b15641fb2969297eb50d73a 共24906字，三代理已审，root正全文核MB零阶同一minor及全N几何；高jet由global独立重建，均待root核完再登记。裸三次本条完整双向及五表同步，仍需排任大inert exponent。
+
+
+本次推前实际同步：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。

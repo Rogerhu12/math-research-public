@@ -310,3 +310,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
 核验：root全文核16883字（初段13981及附段2902）、Kummer两段独立核通；Streng、BPR4.4(ii)、BLP2.1、FL4.1(2)及LeFourn4.1原文逐项核；R1838全证重读，global独立核全深积推论。
 实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions.md完整证明及五表同步。
+五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
+核验：19958全文root/height独审；五exact conductor primary逐class全核，BigInt独核五∆与G；DG simple-root及BD1.1原文直接核，明确反向真pole排CM且p|Y先finiteflat后排。
+实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。

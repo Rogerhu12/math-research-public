@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions**（已证明）：[完整证明](results/R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions.md)。五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
+
 - **R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor**（已证明）：[完整证明](results/R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor.md)。原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
 
 - **R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields**（已证明）：[完整证明](results/R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields.md)。全体原P(E)=∏p^{h_p}在两种实际K并存时完全去pole：P≤H₀^{3/2}D(H₀)≪εH₀^{3/2+ε}，H₀=20736∏_{s|UR}s(s+1)；至多一K簇>2√H₀，平衡cut再6/5。原r正侧辅助先去所有pole，全负/互补纤维DFT同level Sturm，逐奇次prime分配完整p^h，双pole真CRT付强化。任非Cartan aux r给P<H(T_r)，含13/17；r3非cube全P、cube除K3联合界。任大UR及单一同K仍未绝对完成。
