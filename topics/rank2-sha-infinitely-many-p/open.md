@@ -285,3 +285,11 @@ $k=p^r$ 且 $r$ 充分大时，左端等于 $h_p(r+1)+b_p$，其中 $b_p$ 为原
 在充分大的惰素处，原权二中央值可取导子 $fp$ 的单一原始 Hecke 特征，保留原周期、Gauss 因子及全部旧标记。若 $D$ 的通常主部无限，R1379 的指定归一值在原素位的估值至少为 $4+1/(p+1)$。R1382 给负主单位角色的整座塔及参考估值。对每个固定 $r$，除 $O_r((1+\log\log X)^2)$ 个 $p\le X$ 的惰素外，两条原权二值均非零且比值的代数次数大于 $r$；两行的 Galois 转移保留非零性，同时可移动素位。[对侧周期图](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)、[负主单位特化](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)、[单值非消失](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)、[共同旧层上的次数估计](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
 
 令 $m=(p-1)/2$，$p^*=(-1)^m p$。在两种分解类型上均有 $v_pH_{R_0^{(p^*)}}(m)=1$，而通常主部无限蕴含 $v_pH_{D^{(p^*)}}(m)\ge5$。分裂处原普通低权式保留全部 $p-1$ 条同源核及各核的 Teichmüller 权。在特定分裂子族上，二次值的比又由同一自守表示、相同 $p$ 测试下的两个完整旧环面周期给出。尚须在无穷多个不同 $p$ 证明原估值小于五，或由另一条已证充分条件排除无限主部。[原加权同源迹与二次值](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
+
+## 普通周期的整首导数与五、七处的数值结论（R1385–R1388）
+
+在 R1388 指定的正密度全分裂素数类，取 $m=(p-1)/2$，$X_n=(1+p)^n-1$。完整旧环面周期比在 $n=mp^r$ 的全部特化来自同一个 $R_p(X)\in\mathcal O[[X]]$。有理四元数正规化子在两个局部 $p$ 测试及无穷位上给出的相位相消，权二普通参考是单位。R1386 在真实整格上以固定好 Hecke 算子与 $U_p^2-1$ 提取秩一普通分量，给出 $R_p'(0)\bmod p$ 的有限公式；其中 $p$ 邻点的数量仍随 $p$ 增长。[相位与参考](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)、[原整格提取](results/R1386-an-integral-ordinary-family-for-the-two-original-split-toric-periods.md)。
+
+沿上述全部权取值后，得到 $\operatorname{ord}_0A_{D,p}=2\operatorname{ord}_0R_p$。通常 Selmer 余秩至多为左端，而 $D$ 有两个独立有理点。因此原导数只要非零就给整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限。尚待在无穷多个不同的研究素数处证明这个非零性质；惰素处带 Gauss 因子的权二原值具有密度一的特征零非消失，仍未提供其指定素位估值上界。[阶数及首项估值](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
+
+精确的小素数结果已覆盖 $D$ 的 $5,7,11,13$ 和 $D'$ 的 $7,11,13$。其中 $5,7$ 的局部条件、归一与完整 Euler 因子均在 R1387 核清；固定 $7$ 的闭圆盘零点界还控制不同权的三行组合。[完整证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
