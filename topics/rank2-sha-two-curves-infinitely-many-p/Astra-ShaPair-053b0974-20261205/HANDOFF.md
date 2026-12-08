@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108评论7527337316、109评论待补；110待补实际提交号，更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108评论7527337316、109–111评论待补：API content于18:49 secondary rate-limit，已退避至19:06；109/110已原生推送，111因执行器再次离线改用根17允许的小文本API回退，更早见归档。
 
 ## 文献和来源
 
@@ -30,7 +30,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 提交296b50caa89c9019ee1892342dc81396011824df。
 
-110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 本提交。
+110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 提交a98e448a9d6fe594845cfc32bd9a5a3795134f57。
+
+111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -61,3 +63,7 @@ Native publication pull receipts: [notes/native-publication-108-pull-receipts-20
 Native publication pull receipts: [notes/native-publication-109-pull-receipts-20261208.md](notes/native-publication-109-pull-receipts-20261208.md).
 
 Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
+
+- api_fallback_checked_commit: 423dde994b784c9e26e1d837d7ac246e9a098e19
+- api_fallback_checked_utc: 2026-12-08 19:07:32 UTC
+API fresh parent and rule-blob check; this is not counted as a git pull.

@@ -259,3 +259,8 @@
 ## 第110补篇
 
 [第110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。](results/R57-one-hundred-tenth-supplement-the-two-coherent-hilbert-genus-averages-for-the-original-four-colour-coefficient.md)
+
+
+## 第111补篇
+
+[第111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。](results/R57-one-hundred-eleventh-supplement-the-two-frobenius-graphs-and-the-exceptional-trace-on-the-original-quaternionic-rows.md)
