@@ -1,5 +1,5 @@
 {
-  "entry": "check_quadratic.py",
+  "entry": "paired_material.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -181,16 +181,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_deform_the_actual_closed_torus_in_twenty_three_ambient_quadratic_directions_while_preserving_the_two_marked_periods_and_equal_area.py",
       "987b8fd464401811ed29cc6c4dfed3b4f66b68ed"
     ],
-    "check_quadratic.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_stored_quadratic_torus_and_check_its_whole_material_metric_and_geometry_on_every_original_time_interval.py",
-      "0715bd05f1bb71f02856769be8c36976f707a2f0"
+    "forward_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_optimize_a_whole_periodic_cartesian_field_and_a_free_common_tensor_in_the_certified_forward_material_chart_of_the_equal_area_torus.py",
+      "7af8d5070763bad5a0dc0a3553536a5d5c2a9632"
+    ],
+    "paired_material.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_continue_the_real_forward_material_torus_with_an_independent_two_time_tensor_radius_and_the_area_normalized_rms_shape_derivative.py",
+      "eccc8b53d3abebada9a26b7680997fb736c23b47"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Check the frozen sixteen physical quadratic worlds on the complete interpolated time family, without refitting",
+  "subject": "Reopen the nonzero material-chart world field and reduce both the target-free pairs and all three tensor components",
   "additional_previous": [
     [
       16165639229,
@@ -201,12 +205,8 @@
       "77f55bebf3b8cfee5e8f9f516635a11159cfe576e3e2223a92e9c8236efd892e"
     ],
     [
-      16174290652,
-      "8a19481f9f72837b3559718d6fb76bf58bcc5e8418b7514738de356a1372060c"
-    ],
-    [
-      16172614040,
-      "82cb94a91039a6b60348e362cda387fd4d66bbf3ad3098ec3ede3acaedef89da"
+      16172789269,
+      "967b4150ed202238035624f31f52bbdc1feb834a9e6d0044f247af9065054df0"
     ]
   ],
   "restore_members": [
@@ -214,8 +214,6 @@
     "registered-chart-spline-sites.bin",
     "complete-forward-area-shear-material-charts.bin",
     "static-positive-tensor-in-the-forward-area-shear-chart.bin",
-    "complete-shape-first-offset-affinities.npz",
-    "complete-geometry-first-period-and-area-physical-stations.json",
-    "ambient-quadratic-physical-torus-and-periods.npz"
+    "full-forward-chart-world-and-common-physical-field.npz"
   ]
 }
