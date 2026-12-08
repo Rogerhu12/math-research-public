@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生13:56:17 UTC再次实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生14:25:35 UTC再次实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
 
 ## 最新已核与恢复
 
@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a已四读且root exact恒等，正式0f230a1b/immutable837576c2；三个contact轨24557修订源a8a0fbcc已root及三代理全文，固定Q2=Q/4与逐点Q*严格区分；root独补五个明确C3及J−j_d=4096d·ZQ2C3/G² exact证书，本次正式。代理继续跨q同一固定det候选清单、一般同k的十二次CM角色与原G=Y^p全pole单位Kummer行；未冻结全审不预支，不把素数个数下界当闭合。
+root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a已四读且root exact恒等，正式0f230a1b/immutable837576c2；三个contact轨正式cbdf5845/immutable257ee795，含固定Q2/逐点Q*区分与root/height五C3 exact恒等。跨q同一固定det候选清单15487源cf21d45f已四方全文，本次正式。global继续一般同k十二次CM角色与非五域原输入；kummer继续全实际pole的固定单位Kummer行（外共轭及cyclotomic符号需一起付），height继续非半线性原输入。新源未全审不预支，不把稀疏候选素的密度当实际pole排除。
 
 [open](open.md)、[GAPS](GAPS.md)所有未付量词保留：一般支持可增长，标量prime的幂剩余行可能为空，不能假设随机满秩；全体非CM E/Q绝对原p界或完整无界反例族未完成。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用；fixed E/域/S有限不替代。每条结论后继续，不以时长/环境或阶段总结停。
 
@@ -31,6 +31,16 @@ root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a
 **R2119-the-real-place-and-all-three-original-cm-contact-supports**（已证明）：[完整证明](results/R2119-the-real-place-and-all-three-original-cm-contact-supports.md)。固定A方向jet在∞给log⁺|J−j_d|⁻¹≪E_N，E_N=∏(1+1/p)(1+H)/√min(N²,(1+H)/log2N)。同一原分解J−j_d=4096d·Z(Q_d/4)C3/G²，三轨各有H/6,H/3,H/2+O(E_N)独立质量及≫H/E_N个互不交的实际接触素；删任u块余≥iH/6−O((u+1)E_N)。五bare任p≪(1+ω|Z|)²，C3及Q*同，支持素和深度任变。显式五C3及整数恒等/非零resultants附全文；未断言任意支持有界。
 
 核验：修订24557四方全文独审；固定Q2/逐点Q*已纠正，root/height独核五C3七系数exact恒等，root另核Res(C3,G)=2^12d³与五Res(Q2,C3)；可变k analytic及三轨分别扣高全付。
+
+
+本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：collective
+
+**R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications**（已证明）：[完整证明](results/R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications.md)。固定detδ且Galois/sign稳定的真实局部map候选清单D，一次全局预算就给全部q总接触质量≪|D|(1+H)/(NT)，无prime数因子。写X=a+bσ，固定[a]类只有≤4NΠ个候选，三个必有轨各需≫T/Π个不同实际trace类；保持CM环于g|N的全部质量≪HΠ·2^ω(g)(N/g)²/T。故同批近全scalar Frobenius的Q*素也须在至少√T/N^η指数上使实际两Cartan不同；大p残余两环生成全M2。任意支持上若trace类有界仍给裸p≪1+t²，未假设一般非半线性质量消失。
+
+核验：15487源四方全文，root核同一global图跨全部q/固定det与符号、dyadic及零norm纤、CRT三自由lift、所有g并集与大p同步、同一scalar质量不混淆。
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

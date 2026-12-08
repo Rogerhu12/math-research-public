@@ -370,3 +370,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 固定A方向jet在∞给log⁺|J−j_d|⁻¹≪E_N，E_N=∏(1+1/p)(1+H)/√min(N²,(1+H)/log2N)。同一原分解J−j_d=4096d·Z(Q_d/4)C3/G²，三轨各有H/6,H/3,H/2+O(E_N)独立质量及≫H/E_N个互不交的实际接触素；删任u块余≥iH/6−O((u+1)E_N)。五bare任p≪(1+ω|Z|)²，C3及Q*同，支持素和深度任变。显式五C3及整数恒等/非零resultants附全文；未断言任意支持有界。
 核验：修订24557四方全文独审；固定Q2/逐点Q*已纠正，root/height独核五C3七系数exact恒等，root另核Res(C3,G)=2^12d³与五Res(Q2,C3)；可变k analytic及三轨分别扣高全付。
 实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications.md完整证明及五表同步。
+固定detδ且Galois/sign稳定的真实局部map候选清单D，一次全局预算就给全部q总接触质量≪|D|(1+H)/(NT)，无prime数因子。写X=a+bσ，固定[a]类只有≤4NΠ个候选，三个必有轨各需≫T/Π个不同实际trace类；保持CM环于g|N的全部质量≪HΠ·2^ω(g)(N/g)²/T。故同批近全scalar Frobenius的Q*素也须在至少√T/N^η指数上使实际两Cartan不同；大p残余两环生成全M2。任意支持上若trace类有界仍给裸p≪1+t²，未假设一般非半线性质量消失。
+核验：15487源四方全文，root核同一global图跨全部q/固定det与符号、dyadic及零norm纤、CRT三自由lift、所有g并集与大p同步、同一scalar质量不混淆。
+实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
