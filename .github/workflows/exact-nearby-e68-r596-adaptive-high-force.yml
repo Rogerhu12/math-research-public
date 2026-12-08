@@ -1,0 +1,53 @@
+name: Refine selected high signed forcing intervals
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-adaptive-high-force.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refine:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          path: ${{ runner.temp }}/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47994331285
+          name: physical-high-force-${{ matrix.part }}-47994331285
+          path: ${{ runner.temp }}/old
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          src=$(find "$RUNNER_TEMP/field" -name meta.json -print -quit)
+          old=$(find "$RUNNER_TEMP/old" -name "force-$SHARD.json" -print -quit)
+          test -n "$src"
+          test -n "$old"
+          mkdir "$RUNNER_TEMP/refined"
+          node --max-old-space-size=5500 topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-adaptive-signed-high-forcing.mjs "$(dirname "$src")" "$RUNNER_TEMP/refined" "$SHARD" 16 "$(dirname "$old")"
+        env:
+          SHARD: ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: refined-material-force-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/refined/
+          retention-days: 2
+          if-no-files-found: error
