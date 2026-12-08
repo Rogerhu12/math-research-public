@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。
+
 [同一实体两帽、真开座和字面C²环](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)已成。环的有限尖曲率由17.39389实修至1.04310，六喷两端保留；完整射线改变极帽使其横向log峰.50836，极帽仍κ1.36910且全域g未过。48136641262贯穿两接缝、真实平柱的192射线已抵赤道，横向log峰1.35907、斜率.20652、长6.97682..7.19522（目标7.13850），有限帽口.50836遗漏这项。仅接同一真F的全部法向Jacobi载荷实步48138050833。
 
 [完整负返回帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)的四真轴已精确等长，但同一四振幅全盒的四条显式斜路均<5.451216；对保极/rim任配准及此固定g严迫误>.05564996，须改真实世界形。[完整射线与四条有向短路](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)。全192射线在原物/四根物实到口，后者真射长5.37609–5.60850。新全边距法向功联双焦、Gram原生48133288268。

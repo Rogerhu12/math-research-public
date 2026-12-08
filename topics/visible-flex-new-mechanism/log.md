@@ -341,3 +341,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 48135888390累计1196706新物过叶/803747余、零严格点。纯P子格后差分造成深34区间舍入放大，改从原格先取六喷控制再以共同de Casteljau权限制；旧正证仍保守有效，新请求仅续803747余盒，输入/半径/深上限均不改。
 
 - 48138168988负尾g：全710859点Gram.286041，C至3.100116前有限r|m|≤.711849；目标仍未实现。新请求用全部实际XYZ系数同时付完整双Gram含二次余项、两焦/球/正流，真实990180几何点重价接受；固定g/Q/Γ/钟/D，不把已证旧物管转给变化的新物。
+
+- 2026-12-08 [正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。

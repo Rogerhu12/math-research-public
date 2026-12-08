@@ -359,3 +359,5 @@
 - 2026-12-08 [真实全赤道的192条极射线及变分](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。48136641262贯穿两接缝、真实平柱的192射线已抵赤道，横向log峰1.35907、斜率.20652、长6.97682..7.19522（目标7.13850），有限帽口.50836遗漏这项。仅接同一真F的全部法向Jacobi载荷实步48138050833。
 
 - [常法偏移17/625真闭环面](results/R940-the-two-one-sided-rolling-radii-balance-an-actual-repaired-equal-area-torus-by-a-signed-normal-offset.md)全时嵌入，同末材料幅≥2.920081877948、像幅≥1.259919872594，初径≤9.5379；1549797有向积分叶，尚欠题厚与共同g。
+
+- 2026-12-08 [正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。

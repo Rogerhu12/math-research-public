@@ -67,3 +67,22 @@ $$
 $$
 
 Put $s=p/R$, $c=\sqrt{1-s^2}$. At the true flat equator the exit derivatives are $\delta L=-a+sb/c$, $\delta\beta=b/(Rc)$ and $\delta s=cb'$. In the product coordinates the longitude field is parallel, so changing the arclength of exit contributes no first-order change to $s$. Differentiating the independent endpoint flux gives $\delta\log j_{\rm eq}=\partial_\omega(\delta\beta)/\beta'-s\,\delta s/c^2$. On common interior arclength levels in the unchanged annulus or cylinder the logarithmic derivative instead is $(b_\omega+a j')/j$. The first new physical solve testing all these responses has source blob **1f81d8626330adf203c9482a046544fb43b2f34f**, trigger **c70daf171f8408c7b64420f006cc7b84071e49d5**, run **48138050833**.
+
+
+## A change to the entire physical sphere using the full equatorial response
+
+At the recovered parent all six angular and radial sensitivities were checked by two independently re-traced complete physical exponentials. The observed versus predicted derivative RMS values were 8.117155 versus 8.117339 for the equatorial log Jacobi radius, .372858 versus .372889 for the exit longitude, .330840 versus .330911 for obliquity, and .022165 versus .022166 for normalized exit length. Comparing the derivative point by point gave RMS differences .119587, .000379, .000385 and .0000174, respectively. Thus the coarsest derivative agreement is in the angular derivative contributing to endpoint $j$.
+
+The accepted physical step changed the pole cap while preserving both seams, the exact circular seat and the reflected cap. All 192 new physical geodesics traversed both interfaces. These are reevaluated finite results on the new world.
+
+| Measured quantity | Parent | Accepted world |
+|---|---:|---:|
+| Complete equatorial objective | .784100 | .701565 |
+| Equatorial transverse log peak | 1.359073 | 1.262579 |
+| Intrinsic cap transverse log peak | .508361 | .461820 |
+| Equatorial phase peak | .157440 | .132673 |
+| Equatorial obliquity peak | .206517 | .192226 |
+| Maximum sampled cap principal curvature magnitude | 1.369104 | 1.314643 |
+| Twice maximal Euclidean position radius | 9.435947 | 9.455072 |
+
+The endpoint lengths range from 7.011989 to 7.213652 against target 7.138496. On the original cap parameterization the Gram range widened to [.735097,1.406629]. In the physical polar coordinate system the large interior and endpoint errors remain. Neither representation gives the requested common metric. The cap still exceeds the focal budget $1/.955$. The full source and signed checks are in run **48138050833**, job **147731789829**, artifact **16201304532** (2904102 bytes, SHA256 **f24e8d8ae5ec9fec8ca746d72fc6d75b3b6e2ec8c7d3a5fba7c24993be5bda77**), including the actual complete cap coefficients, cap rays and the continued annular and equatorial states.

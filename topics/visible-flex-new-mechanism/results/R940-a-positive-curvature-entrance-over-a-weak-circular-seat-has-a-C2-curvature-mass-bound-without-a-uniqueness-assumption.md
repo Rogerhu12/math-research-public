@@ -34,3 +34,20 @@ This test is different from the [negative-curvature Cauchy development of the we
 If an exact candidate's shape **on the positive side** has a one-sided jointly real-analytic extension in $(s,\ell)$ to an open subarc of the parabolic seam, a separate stronger conclusion follows. Assume the radial metric also has such a one-sided analytic extension. Near the seam $k>0$ and one can eliminate $n=(m^2+K)/k$ in the two Codazzi equations. They are in analytic Cauchy form for $\partial_\ell k$ and $\partial_\ell m$; all normal Taylor coefficients follow recursively from the trace $(1/A,0)$. The analytic local surface of revolution with horizontal radius $AJ$ and height derivative $\sqrt{1-A^2(J')^2}$ has these traces. Equality of the Taylor series gives equality on a genuine open positive-curvature patch. The cited orbit propagation then forces the whole period at that latitude to trace the physical circle, requiring $P/(2\pi A)$ to be a positive integer. The smoothness conclusion here is expressly one-sided on the unknown physical embedding. It does not follow just from analyticity of the radial data in the interior.
 
 The actual target is the first area-coordinate target on the repaired nineteenth field, candidate member SHA256 **672b07a7dcca20111cb7b8966dc400ff1a87eb587bef9329bc191901ddba8011**, artifact **16201787505**, run **48136555135**. The later negative-entrance target is a different function. New directed source blob **9e258db2ce4a51722a4d9766dff008b857dc80d3**, trigger **274330c12e18403db14104fab1c9e871a39bb2bc**.
+
+
+## Result for the first positive entrance on the repaired nineteenth field
+
+For $A=300$, $a=3.10$, the endpoint controls of $W$ agree in the last four positions. On the last degree-five polynomial span $K$ is therefore a quadratic factor $(1-x)^2$ times a linear function. All 82 visited dyadic cells are in this single span and have nonnegative exact Bernstein controls for $K$, with strictly positive inward endpoint values at the reported stations. Thus $K>0$ in the open interval from the seam to each witness. Enclosing both $\sqrt{W(1)}$ and the supplied radius interval, with an additional $10^{-12}$ on both ends, gave $3.0050127524116<R<3.0050127524137$. The scalar recurrence and the whole arc give these strict inequalities (rounded outwards).
+
+| Radius to be supported | Upper bound on distance from flat entry | Curvature lower bound | Required lower bound for $q$ | Upper bound for $q$ |
+|---|---:|---:|---:|---:|
+| .950 | .003323084 | .0039152072 | .0037194468 | .0034904144 |
+| .619 | .004120624 | .0059828428 | .0037033796 | .0035779256 |
+| .500 | .004652318 | .0075948168 | .0037974083 | .0036396472 |
+| .250 | .006912015 | .0164679887 | .0041169969 | .0039875773 |
+| .125 | .010899716 | .0396500100 | .0049562492 | .0048528692 |
+
+Even the simple closed integral bound suffices at $r=.619$, giving $q<.0036468161$ against $q>.0037033796$. The two true endpoints of the waist arc are separated by $600\sin(6.20/600)>6.1998$. Hence the required tube radius exceeds $.61998$. This *specific* first positive-entrance area metric and the registered circular seat have no exact $C^2$ realization meeting the requested thickness. The stronger last row shows that even $r=.125$ fails. The result imposes no finite-ppm bound and does not apply to the altered area target with a genuinely negative entrance. The earlier pointwise $|K|$ bound on this target remains valid.
+
+Run **48139396151**, job **147736549560**, artifact **16203146670** (1255 bytes, SHA256 **99d694fd03c3a153650f20abc8c358330682e99da5ad94ea43d6e6d54817db10**). The exact binary spline and all its controls were recovered from the original artifact, with no repeated surface or metric fit.
