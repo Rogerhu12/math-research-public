@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields**（已证明）：[完整证明](results/R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields.md)。五域U=1且原pole阶全被4整除支，扣既有有效有界原乘积后，同一四层标记的六尖点按norm分为定义于F=Q√d的两三元组，产生真共轭C_R/C_R^τ；每原pole一侧∆=2h_q乘性、另一侧好j=128，非CM且非几何同源。全部足够大原p匹配同一固定dyadic层有理Hilbert系统，模其radical M同时保(q+1)²与H128真迹平方同余。五模型与class-number-one表、包括3处的整接触及完整降阶已付；未假定每个Hilbert形式有椭圆实现。
+
 **R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two**（已证明）：[完整证明](results/R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two.md)。实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。
 
 **R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples**（已证明）：[完整证明](results/R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples.md)。原half两真实Frey的全root-difference P根域精确为L(E)=K(2^{1/P},3^{1/P},g^{1/P})、L(E′)=K(2^{1/P},3^{1/P},u6^{1/(P/d)})，d=gcd(m,P)，同一真实odd norm指数m保留。交域恰R=K(2^{1/P},3^{1/P})，度P³与P³/d，合域P⁴/d；参考primed域下降指数恰d，未除m。2/3分离估值与实非正规p根禁入abelian K给四坐标完全独立。根差radical域不冒认E[p^h]，旧5同源不重计。

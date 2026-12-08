@@ -69,3 +69,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。
 核验：497245c1源6604全文根审；Milne Th10.3/§11原文核；eta微分与实际S/T标记、72/12 genus计数、mod4 pentagonal精确二表示及原halving torsor逐项复核。
 实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields.md完整证明及五表同步。
+五域U=1且原pole阶全被4整除支，扣既有有效有界原乘积后，同一四层标记的六尖点按norm分为定义于F=Q√d的两三元组，产生真共轭C_R/C_R^τ；每原pole一侧∆=2h_q乘性、另一侧好j=128，非CM且非几何同源。全部足够大原p匹配同一固定dyadic层有理Hilbert系统，模其radical M同时保(q+1)²与H128真迹平方同余。五模型与class-number-one表、包括3处的整接触及完整降阶已付；未假定每个Hilbert形式有椭圆实现。
+核验：4be10340全文17530根审；五组BigInt c4³+1728=d c6²、全部Minkowski norm独复；Bruin–Fisher/FS2/FLHS/FS7 primary逐条核；上游真实同一4-frame §1回核。
+实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
