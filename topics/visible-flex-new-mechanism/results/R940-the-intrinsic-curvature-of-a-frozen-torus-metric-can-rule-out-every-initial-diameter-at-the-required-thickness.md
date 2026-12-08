@@ -16,3 +16,23 @@ $$
  \left[1+\tfrac12 e^{-S}\sum_{k\ne0}|\widehat h_k|^2\right].
 $$
 The coefficients are symmetrized for the real-valued scalar field before summing them. The material extrema proposed by a numerical search are only candidates for the two independent interval evaluations. [Actual fixed-target verifier](../scripts/r940_test_the_intrinsic_curvature_of_the_actual_frozen_spatial_metric_against_both_fixed_and_free_diameter_torus_thickness.py)
+
+
+## A finite relative-tensor test on a genuine material disc
+
+Suppose the realized tensor $G$ obeys $(1-\epsilon)g\preceq G\preceq(1+\epsilon)g$. A universal lower bound on its required radius is $r_0^2=(1-\epsilon)A_{\rm low}/(144\pi)$ for any proved lower bound $A_{\rm low}$ on the target area; a separately selected working radius may instead be used. Consider a rectangle in the lifted unit material torus, centered at $p$ and embedded there. If $\delta_i$ is its coordinate halfwidth, every path to its boundary has $g$-length at least $a=\min_i\delta_i/\sqrt{\sup g^{ii}}$ with the corresponding bound for each index separately.
+
+If $K_g\le-k<0$ in this rectangle, there is no conjugate point on a radial path of length less than $a$. Two distinct minimizing geodesics producing a cut point of radius less than $a$ would form a geodesic bigon in the rectangle. It bounds a disc there, and Gauss–Bonnet would require strictly positive curvature integral. Thus comparison of radial Jacobi fields gives $A_g(B_g(p,a))\ge 2\pi(\cosh(\sqrt{k}a)-1)/k$. This ball lies in the $G$-ball of radius $\sqrt{1+\epsilon}a$. Comparison with $K_G\ge-1/r_0^2$ and the area-element lower bound force
+$$
+ (1-\epsilon)(\cosh(\sqrt{k}a)-1)/k
+ \le r_0^2\bigl(\cosh(\sqrt{1+\epsilon}a/r_0)-1\bigr).
+$$
+
+If $K_g\ge k>0$ on the same rectangle, the upper area of its metric ball is $2\pi(1-\cos(\sqrt{k}a))/k$ for $a\sqrt{k}<\pi$, since early cut points only decrease the area. A closed embedded $G$-surface with reach at least $r_0$ has injectivity radius at least $\pi r_0$. The conjugate-radius estimate uses $K_G\le1/r_0^2$. A shortest closed geodesic, in the alternative case of the global injectivity-radius lemma, has total space curvature at least $2\pi$ and space curvature at most $1/r_0$. Its length is therefore at least $2\pi r_0$. Now the $G$-ball of radius $\sqrt{1-\epsilon}a$ lies in the target ball. When this radius is less than $\pi r_0$, the required inequality is
+$$
+ r_0^2\bigl(1-\cos(\sqrt{1-\epsilon}a/r_0)\bigr)
+ \le (1+\epsilon)(1-\cos(\sqrt{k}a))/k .
+$$
+For $C^2$ realized embeddings one may first smooth them in spatial $C^2$, apply the smooth estimates with a slightly smaller curvature radius, and pass to the limit using the induced metric convergence and slightly nested balls. The bounds on their space curvatures follow from $C^2$ convergence. This argument does not differentiate a uniform tensor error.
+
+The verifier encloses each target component and its derivatives up to two on a genuine rectangle by evaluating the Fourier derivatives through order four at its center, then bounding the remaining third Taylor term by an absolute Fourier sum through order five. The coordinate distance bound, the sign and magnitude of curvature and the final trigonometric or hyperbolic area difference are all enclosed independently. A point estimate is never used in place of the curvature bound on the disc. [Disc comparison verifier](../scripts/r940_compare_real_metric_disc_areas_to_both_curvature_bounds_in_a_complete_normal_tube.py)

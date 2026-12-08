@@ -111,6 +111,11 @@ def main():
             selected_working_radius_impossible=bool(rad*rad*Klo>1),
             whole_torus_area_times_maxk_lower=float_bound(ta,False),
             every_initial_diameter_impossible=bool(ta>144*arb.pi())))
+        if (out[-1]['selected_working_radius_impossible'] or out[-1]['every_initial_diameter_impossible']):
+            import r940_compare_real_metric_disc_areas_to_both_curvature_bounds_in_a_complete_normal_tube as boxes
+            area_test=boxes.inspect(c,signed,area)
+            out[-1]['disc_area_best']=area_test['best']
+            Path(path.stem+'-directed-all-frozen-metric-disc-boxes.json').write_text(json.dumps(area_test))
     Path('true-frozen-torus-metric-curvature-and-scale-free-thickness-screen.json').write_text(json.dumps(out))
     print('RESULT '+json.dumps(dict(targets=out),separators=(',',':')),flush=True)
 if __name__=='__main__':main()
