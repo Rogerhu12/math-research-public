@@ -122,7 +122,7 @@ def cached_initial(root):
         tmin=Ball(T0)-2e-14
         hcd=high(hc.b.a[0]);hcb=high(hc.a.a[0])
         axis=rootmove*(Ball(a["oldF1"])+hcb)/(2*tmin*tmin.sqrt())
-        singular=Ball(a["singularDataChange"])+hcd/tmin.sqrt()+axis
+        singular=Ball(a["singularDataChange"])+Ball(hcd)/tmin.sqrt()+axis
         extra=Ball(max(0.,a["initialRegular"]-a["oldAllowance"]))
         extra=extra+a["firstBlockResidualPaidAgain"]+a["trialMicroDrift"]+singular
         a.update(previousUnrenormalizedAxis=a["rootAxisChange"],
