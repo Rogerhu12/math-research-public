@@ -1,0 +1,68 @@
+name: Pair the four ordered full R607 source and pressure errors
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-ordered-cap-defects.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184588883
+          name: actual-r607-body-residual-48184588883
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          name: negative-gauss-time-budgets-48066353946
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/gauss
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          name: r592-p46-complex-inputs
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/metric
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48181474794
+          pattern: adaptive-reference-residual-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified
+      - name: Combine all four true error incidences with the physical Green estimates
+        run: |
+          set -euo pipefail
+          phys=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          (cd "$RUNNER_TEMP/actual"; echo 'ee52d7660f37b4e9ed67c7f4e67053eec1bd25bcf267f1dcee58099734ae065a  sn-physical-source.npz' | sha256sum -c -; echo 'e685ed788521d7eed35fbba2684f9d5af9ed90dfc669248fdd3cb7af571fe189  ns-physical-source.npz' | sha256sum -c -)
+          python "$phys/r623_ordered_source_and_pressure_errors.py" "$RUNNER_TEMP/actual" "$RUNNER_TEMP/gauss" "$RUNNER_TEMP/metric" topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/verified" "$RUNNER_TEMP/four-physical-errors.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ordered-physical-pressure-and-volume-errors-${{ github.run_id }}
+          path: ${{ runner.temp }}/four-physical-errors.json
+          retention-days: 7
+          if-no-files-found: error
