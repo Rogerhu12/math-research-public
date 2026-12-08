@@ -127,7 +127,9 @@ def main():
         ext=np.load(previous/'complete-simultaneous-density-normal-world-steps.npz')
         if str(ext['source'])!=world.source or not np.array_equal(ts,ext['time']):raise ArithmeticError('full-field direction identity')
         shape=np.concatenate([shape,np.moveaxis(ext['coeff'],0,1)/.035],axis=1)
-    nt,nw=shape.shape[:2]
+    import simultaneous_material as mat
+    nt,nphys=shape.shape[:2];nmat=mat.VARIABLES if augmented else 0
+    nw=nphys+nmat
     diagnostics=json.loads((previous/'complete-canonical-normal-response-and-velocity-comparison.json').read_text())['phase_controls']
     for i in (0,len(ts)//2,len(ts)-1):
         z=np.arange(0,len(small),max(1,len(small)//14))
@@ -135,6 +137,11 @@ def main():
             raise ArithmeticError('saved normal fields disagree with their physical parent')
     from canonical_input_chart import positive_chart
     chart=positive_chart(previous,world)
+    chart_derivative_audit=[]
+    if augmented:
+        for t in (0.,.5,1.):
+            q,J=chart(t,small[::101]+np.array([.017,.026]))
+            chart_derivative_audit.append(mat.check(lambda v:world.jets(t,v),q,J))
     charted=[]
     for t in ts:
         q,J=chart(t,small);Wq=world.jets(t,q);T=J.swapaxes(1,2)@Wq[:,1:3]
@@ -160,7 +167,9 @@ def main():
         raise ValueError('physical constraints and saved world/time do not agree')
     all0=physical['sampled_geometry'][:,:2].tolist();initial_diameter=float(physical['sampled_geometry'][0,2])
     maxgeo=max(np.max(all0),initial_diameter);macro=physical['marks'];endpoint=physical['moments']
-    jmoment=physical['moment_jacobian'];jmacro=physical['motion_jacobian'];spl_offsets=physical['row_offsets']
+    jmoment=physical['moment_jacobian']
+    if nmat:jmoment=np.pad(jmoment,((0,0),(0,nmat),(0,0)))
+    jmacro=physical['motion_jacobian'];spl_offsets=physical['row_offsets']
     for i,t in enumerate(ts):
         iw=np.arange(i*nw,(i+1)*nw);q,J,Wq,physical_tangent=charted[i]
         pull=E.Basis(q,*SH,2);_,affine=Retract(Wq,B,1.).apply(np.zeros(6),physical['affine_response'][i].T)
@@ -169,6 +178,7 @@ def main():
             v=pull.jets(c)+extra;vT=J.swapaxes(1,2)@v[:,1:3];dd=physical_tangent@vT.swapaxes(1,2)
             dg.append(Q@(dd+dd.swapaxes(1,2))@Q.swapaxes(1,2))
         dg=np.array(dg)
+        if nmat:dg=np.concatenate([dg,mat.normalized_gram_columns(Wq,q,J,Q)])
         if augmented:derivative_blocks.append(dg)
         section=slice(spl_offsets[i],spl_offsets[i+1]);dgeo=physical['contact_jacobian'][section]
         for j,ip in enumerate(select):
@@ -180,12 +190,13 @@ def main():
                 vH=(sign+e0)*np.array([n[0]**2,2*n[0]*n[1],n[1]**2])
                 row(np.r_[iw,nt*nw+3*j+np.arange(3),last],np.r_[sign*v,-vH,-1.],e0-deficit)
         for u,J in zip(physical['contact_values'][section],dgeo):
-            if u>.945:row(iw,J,max(.9992-u,0.),'geometry',u)
+            if u>.945:row(iw[:nphys],J,max(.9992-u,0.),'geometry',u)
         print('actual local Cartesian density directions and both signed contact derivatives',i,len(dgeo),all0[-1],flush=True)
     if augmented:
         guards=np.load(previous/'additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz')
         if str(guards['source'])!=world.source:raise ArithmeticError('wrong transported physical constraints')
         for g,indices in enumerate(guards['columns']):
+            indices=(indices//nphys)*nw+indices%nphys
             j0,j1=guards['offset'][g:g+2]
             for u,x in zip(guards['values'][j0:j1],guards['rows'][j0:j1]):
                 row(indices,x,max(.99915-u,0.),'geometry',u)
@@ -201,7 +212,9 @@ def main():
     for ei,(t,i) in enumerate(((0.,0),(1.,nt-1))):
         q=mapped[ei][ids];F=world.jets(t,q);phi=E.Basis(q,*SH,2)
         _,aff=Retract(F,B,1.).apply(np.zeros(6),physical['affine_response'][i].T)
-        macro.append(F[:,0]);jmacro.append(np.array([(phi.jets(c)+aa)[:,0] for c,aa in zip(shape[i],aff)]))
+        endpoint_columns=np.array([(phi.jets(c)+aa)[:,0] for c,aa in zip(shape[i],aff)])
+        if nmat:endpoint_columns=np.concatenate([endpoint_columns,mat.position_columns(F,q)])
+        macro.append(F[:,0]);jmacro.append(endpoint_columns)
     report(out,'two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json',
            dict(seed_and_improved=witness_prices,material_sites=extra_labels,measures=measures))
     print('independent optimized signed witnesses on the actual full material chart',witness_prices,flush=True)
@@ -243,6 +256,10 @@ def main():
     bounds=[(-.009,.009)]*(nt*nw)+[(-.030,.030)]*(3*nz)+[(-.025,.025)]*2+[(-.06,.03)]
     # Freeze inactive local target increments. New spectral witnesses release
     # the same point's three coefficients, shared by all physical times.
+    if nmat:
+        for it in range(nt):
+            for im in range(nmat):
+                bounds[it*nw+nphys+im]=(-.008,.008)
     if augmented:
         opened=np.zeros(len(small),bool);opened[initial_sites]=True
         opened|=np.max(sev,axis=0)>e0-.14
@@ -299,12 +316,15 @@ def main():
         A1=hstack([M[gmask,:nt*nw],-np.ones((gmask.sum(),1))],format='csr')
         A2=hstack([M[mmask,:nt*nw],csr_matrix((mmask.sum(),1))],format='csr')
         limit=[(-.014,.014)]*(nt*nw)+[(0.,maxgeo+.005)]
+        if nmat:
+            for it in range(nt):
+                for im in range(nmat):limit[it*nw+nphys+im]=(0.,0.)
         if maxgeo>1 and max(all0[0]+all0[-1]+[initial_diameter])<.999:
             for j in vi:limit[j]=(0.,0.)
         sol=linprog(np.r_[np.zeros(nt*nw),1.],A_ub=vstack([A1,A2],format='csr'),
                     b_ub=np.r_[-np.asarray(geometric_value)[gmask],np.asarray(rhs)[mmask]],bounds=limit,method='highs')
         mode='geometry first'
-    head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nw,
+    head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nphys,material_columns=nt*nmat,material_derivative_audit=chart_derivative_audit,
               inequalities=nrconstraints,independent_targets=nz,training_base=base,training_geometry=all0,
               linearized_full_spectrum_exchange=exchange_log,initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices,initial_all_character_price=budget,initial_character_translation=wave["translation"])
     report(out,'canonical-normal-density-direction-and-geometric-constraints.json',head)
@@ -312,8 +332,15 @@ def main():
         print('actual geometry, two signed motions, and harmonic obstructions have no common linear step',head,flush=True)
         return
     c=sol.x[:nt*nw].reshape(nt,nw)
-    moved=np.einsum('tj,tjxyk->txyk',c,shape);head['linear_delta']=float(sol.fun)
-    np.savez_compressed(out/'actual-continuous-canonical-torus-world-increment.npz',time=ts,coeff=moved,weights=c,diameter_cap=cap)
+    moved=np.einsum('tj,tjxyk->txyk',c[:,:nphys],shape);head['linear_delta']=float(sol.fun)
+    rechart=c[:,nphys:]
+    if nmat:
+        positive=1-mat.derivative_bound(rechart)
+        if positive.min()<=0:raise ArithmeticError('The two continuous circle maps have lost strict monotonicity')
+        head['all_time_scalar_coordinate_derivative_lowers']=positive.tolist()
+        head['all_time_material_jacobian_lower']=float(positive.prod())
+    head['maximum_physical_control']=float(np.max(abs(c[:,:nphys])))
+    np.savez_compressed(out/'actual-continuous-canonical-torus-world-increment.npz',time=ts,coeff=moved,weights=c,material=rechart,diameter_cap=cap)
     print('feasible actual shape linear model under the complete registered tensor',head,flush=True)
     times=np.unique(np.r_[ts,(np.arange(37)+.379)/37])
     test=material((43,53),.683)
@@ -323,20 +350,38 @@ def main():
     allmom=[[] for _ in trial];allH=[[] for _ in trial];endpts=[[] for _ in trial];diam=[[] for _ in trial]
     for jt,t in enumerate(times):
         st=Station(world,t);curve=at_coeff(t,ts,moved)
-        image,J=chart(t,test)
-        marked=np.vstack([world.labels,chart(t,extra_labels)[0]]) if t==0 or t==1 else np.empty((0,2))
-        coords=np.vstack([image,checks,hgrid,marked])
-        F=world.jets(t,coords);V=E.Basis(coords,*SH,2).jets(curve)
-        m1=len(test);m2=m1+len(checks);m3=m2+len(hgrid);is_end=(t==0 or t==1)
+        is_end=t==0 or t==1
+        registered=np.vstack([test,world.labels,extra_labels]) if is_end else test
+        reference,initial_J=chart(t,registered)
+        material_coeff=at_coeff(t,ts,rechart) if nmat else None
+        images=[];transforms=[]
+        for h in trial:
+            if nmat:
+                image,J=mat.chart(reference,initial_J,h*material_coeff)
+            else:
+                image,J=reference,initial_J
+            images.append(image);transforms.append(J)
+        # Each candidate's physical surface is priced on identical world labels.
+        # Only material derivatives and the two registered endpoint witnesses
+        # use the corresponding actual composition.
+        independent=np.vstack([checks,hgrid])
+        F=world.jets(t,independent);V=E.Basis(independent,*SH,2).jets(curve)
+        images=np.asarray(images)
+        flat=images.reshape(-1,2)
+        mapped_F=world.jets(t,flat).reshape(len(trial),len(registered),6,3)
+        mapped_V=E.Basis(flat,*SH,2).jets(curve).reshape(mapped_F.shape)
+        split=len(checks)
         for j,h in enumerate(trial):
             cc,res,its=st.correction(curve,h);Y=st.evaluate(F,V,h,cc)
-            T=J.swapaxes(1,2)@Y[:m1,1:3];allG[j].append(T@T.swapaxes(1,2))
-            geo=GeometryConstraints(Y[m1:m2],cap/10,cap if is_end else None,3)
+            Ymat=st.evaluate(mapped_F[j],mapped_V[j],h,cc)
+            T=transforms[j][:len(test)].swapaxes(1,2)@Ymat[:len(test),1:3]
+            allG[j].append(T@T.swapaxes(1,2))
+            geo=GeometryConstraints(Y[:split],cap/10,cap if is_end else None,3)
             allgeo[j].append([geo.max_curvature,geo.full_sampled_chord_upper])
-            vals,o=invariants(Y[m2:m3],hold_shape);allmom[j].append(moment(o))
+            vals,o=invariants(Y[split:],hold_shape);allmom[j].append(moment(o))
             allH[j].append([*vals,o.H[1,1],float(abs(res).max()),its,st.min_response,float(np.linalg.norm(cc))])
             if is_end:
-                endpts[j].append(Y[m3:,0])
+                endpts[j].append(Ymat[len(test):,0])
                 diam[j].append(cap*float(geo.diameter.max()))
         if (jt+1)%6==0 or jt+1==len(times):
             np.savez_compressed(out/'ongoing-independent-canonical-normal-shape-evaluations.npz',
@@ -354,7 +399,7 @@ def main():
         scale=scale_at(K,matrix(0),matrix(-1),0.)
         pairs=potential_pairs(mom,K,scale,12)
         waves=[character_price(K,mom[i],mom[k],scale_at(K,matrix(k),matrix(i),0.))['upper'] for i,k in pairs]
-        rowdata=dict(step=step,full_tensor=tensor,terminal_full_character=waves[0],largest_selected_character=max(waves),
+        rowdata=dict(step=step,full_tensor=tensor,terminal_full_character=character_price(K,mom[-1],mom[0],scale)['upper'],largest_selected_character=max(waves),
               curvature=float(geo[:,0].max()),ordered_ball=float(geo[:,1].max()),
               diameters=diam[j],signed=mark,original_witness=m0,supplemental_witness=m1,actual_three_amplitudes=d[old3],maximum_endpoint_amplitude=float(d.max()),
               endpoint_amplitude_1_minus1=d[np.flatnonzero((K==(1,-1)).all(1))[0]],
@@ -370,7 +415,7 @@ def main():
     passing=[j for j,r in enumerate(rows) if j and max(r['curvature'],r['ordered_ball'])<1
              and r['diameters'][0]<=cap and min(r['signed'])>.3
              and r['full_tensor']['whole_table_primal_epsilon']<rows[0]['full_tensor']['pairwise_or_crossing_lower_epsilon']
-             and r['terminal_full_character']<=rows[0]['terminal_full_character']+1e-9
+             and r['terminal_full_character']<rows[0]['terminal_full_character']-1e-9
              and max(r['actual_three_amplitudes']-rows[0]['actual_three_amplitudes'])<2e-6]
     if passing:
         from spatial_target import SpatialTarget
