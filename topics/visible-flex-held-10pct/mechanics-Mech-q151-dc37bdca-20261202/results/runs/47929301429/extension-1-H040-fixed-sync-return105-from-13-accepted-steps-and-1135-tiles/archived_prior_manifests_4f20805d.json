@@ -1,0 +1,8 @@
+{
+  "source_commit": "f4a5e88ec37dcffb66d6daec9b90d7367c0e8b44",
+  "retained_current_manifest": "results/runs/47929301429/extension-1-H040-fixed-sync-return105-from-13-accepted-steps-and-1135-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199364295,
+  "registry_sha256": "669d8ffc00eabaad424e773c4d1a295846a01aa0ed86f7ffd078d9d6e125ed18"
+}
