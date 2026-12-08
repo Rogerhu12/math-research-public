@@ -31,7 +31,9 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 - 第68 e736b59d3cb10f1c24f17350235dcae9d54eb27c：canonical framing满局部值、高tame导保真旧角色；完整回迹仍是Hecke多项式乘原低导值。
 - 第69 f1810fba6db4a6c115bf2b2e35fc0c73f39969e2：两真CM/Hilbert90乘法列在 $F_3$ 可单边奇异，原通常椭圆双地方奇异像恰反对角，不能偷换系数。
 
-第70：原SS系数为指定second-kind/Serre对偶配对；两study类型的真实Weil函数值保原local类全阶。普通Frobenius单位范数1，惰性LT首位恰为深 $p(p+1)-1$ 的显式Kummer单位；固定Pell单位不能冒充该原eigensection。原非零仍未证。 本提交。
+第70：原SS系数为指定second-kind/Serre对偶配对；两study类型的真实Weil函数值保原local类全阶。普通Frobenius单位范数1，惰性LT首位恰为深 $p(p+1)-1$ 的显式Kummer单位；固定Pell单位不能冒充该原eigensection。原非零仍未证。 提交 d65c2144e936e9344aec4f693dffbd10ab4d061d。
+
+第71：真原CM/H90量是compact算术Singer曲线上的无分歧 $\mu_p$ torsor；第二真frame torsor杯积给非constant $H^1(\mathbf Q,J)[p]$，同q时为零。其good Hecke特征恰 $l+1$，由 $T_7=8$ 严格排除两原E投影；不提供通常主部结论。 本提交。
 
 ## 当前研究与缺口
 
@@ -39,13 +41,13 @@ root继续实际增量类的无界支撑、共同小算子后的全有限处分�
 
 ## 同步与规则
 
-native实际pull/rebase：2b0f1883c5e6c4cc8e90c476d8d78d200da6017c @2026-12-08 11:11:36 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
+native实际pull/rebase：d65c2144e936e9344aec4f693dffbd10ab4d061d @2026-12-08 11:11:52 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
 source-sync35成功，root已读完整7379B log：公795bbe83ddecafb6b24386254658f6b5aedfba17 @10:58:05、私553554c9acaf9d416af8e668b53f8ad240f70ac0 @10:59:56 UTC（2026-12-08）；run48044885327/job147403368673，两树clean、三pin无变。[完整回执和恢复记录](notes/source-sync35-and-sparse-index-recovery-20261208.md)。下一私库actual pull最迟11:59 UTC前。
 
 H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
-- public_read_commit: 2b0f1883c5e6c4cc8e90c476d8d78d200da6017c
-- public_pull_observed_utc: 2026-12-08 11:11:36 UTC
+- public_read_commit: d65c2144e936e9344aec4f693dffbd10ab4d061d
+- public_pull_observed_utc: 2026-12-08 11:11:52 UTC
 - private_read_commit: 553554c9acaf9d416af8e668b53f8ad240f70ac0
 - private_pull_observed_utc: 2026-12-08 10:59:56 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
