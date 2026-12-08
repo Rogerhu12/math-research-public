@@ -1,10 +1,18 @@
 {
-  "entry": "directed.py",
+  "entry": "confine.py",
   "programs": {
-    "directed.py": [
-      "scripts/r940_certify_the_signed_Bour_extremum_for_every_pitch_and_the_true_short_reference_route_of_the_terminal_constraints.py",
-      "bce599b21122c7774893db8b79bd19d93e3ad1e6"
+    "world.py": [
+      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+      "c22b34df8cacfe335de954920107c309725ff164"
+    ],
+    "ellipse.py": [
+      "scripts/r940_build_physical_asymmetric_rounded_ellipse_returns_around_the_complete_bour_contact_with_both_endpoint_shapes_free.py",
+      "d91c1d34d5dfef628d9947444bf1a90978fbbb1d"
+    ],
+    "confine.py": [
+      "scripts/r940_confine_the_whole_physical_sections_to_the_directional_normal_voronoi_cells_of_the_moving_torus_spine.py",
+      "97fa3695ed9c88cbc68dfa1ad11546f48fd9a325"
     ]
   },
-  "subject": "One directed run for the analytic hard extremum throughout v and the actual reference-path obstruction; zero repeated surface solves."
+  "subject": "Reject every failed arclength inversion before further scientific interpretation; use uniform bisection on the actual unwrapped arc integral."
 }
