@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2119：小Frobenius、超多项式分母与同一邻点系统**（已证明）：[完整证明](results/R2119-superpolynomial-denominators-and-the-same-original-neighbor-packets.md)。原类数一K的首层异常若有真实浅pole乘积S>1，则$\log S\ge(1/(2d)-o(1))\log^2p/\log\log p$，$d=[(K\mu_{(12,p+1)})^+:\mathbf Q]\le4$；真同CM比较时d=1。所有非整J的$\operatorname{den}(J)^{1/p}$超过每个固定p幂。完整有限地饱和Fourier矩阵给每个原PS型所有阶>4的$r\log\operatorname{den}(J)\ll p^2\log p$，故在原实S3二号域假设下，除$O(p\log\log p/\log p)$系统外，同一$A_g^{\epsilon^j}$沿原$\mathbf Q\subset F_2\subset F_6$两次增秩且解析阶≥5。若全部pole有p²深，则所有适用系统均检测每个原邻点映射，不限K类数；未宣集体高秩矛盾。
+
 - **R2118补充：倍深字符与真实浅极点**（已证明）：[完整证明](results/R2118-a-doubled-character-and-the-exact-shallow-pole-conductor.md)。仅假定原$E[p^h]$在非裂正规化子内，就有真字符$a:G_K\to(\mathbf Z_{p^2}/p^{2h})^\times$，其迹、范数为原$E[p^{2h}]$的迹、行列式；不假定原表示升层。实际有限平坦pullback/quotient支付$p$处完整Lubin–Tate惯性。$a^{12}$在真实极点$q$的惯性阶恰$p^{\max(0,2h-v_p(-v_qj))}$，所有余处未歧；浅极点剩余测试通过才有倍深主理想式。固定非主K的通过层积$\ll D_K^{4179}$；无剩余测试假设的统一式为$\gcd(P_K(E)^2,\gcd_q(-v_qj))\ll D_K^{8358}$，整$j$取内gcd零。普通虚$p$幂理想缺陷已能排每个固定$p$的无界多个K中的整$j$及全部极点$p^2$深的首层输入；相容浅极点和变化K仍留。
 
 - **R2118：原表示的全深惯性与主理想**（已证明）：[完整证明](results/R2118-full-depth-inertia-and-principal-ideals.md)。每个实际正规化子层$P=p^h$的$\lambda_h^{12}$在$p$外未歧，并对每个$p$单位主元满足$\lambda_h^{12}((\alpha))=\alpha^{12}\bmod P$。有限平坦群的实际截断、两个Frobenius系数和单位方程给完整深度；特定CM剩余扭在全部实际层为同一扭。固定$h_K>1$的全部原最高层积满足$P_K(E)\ll D_K^{8358}$，含辅助坏约化与重根模$p$。普通虚理想$\mathfrak a^{p^r}=(\alpha)$迫$\alpha^{p^2-1}=1\bmod p^{\min(h,r+1)}$；每个固定$p$可由此排无界多个$K$的$p^2$层，另有首层剩余类障碍。局部刚性已有Studnia先例，本文完整证明后消费其全局量词；变化$K$与首层相容原输入仍留。

@@ -95,3 +95,8 @@ root全文核3e7efca6并用Hattori Th2.1/Prop2.2实际degree重写det=D证明；
 root全文核18f04dfa，完整证明有限平坦商的自由性、真p处惯性与精确tame导；补无条件gcd插值和首脱层有限群证明，原表示不擅升层。R2118全深主理想已推2023cf4e；此前native非ff/磁盘/重连均已有回执归档，继续原剩余量词。
 
 实际pull回执：run47948654207/job147107803686双库actual pull：公2026-12-08 00:45:05 UTC读5b1bf6f5454cac269ad60ff17ca817d9ebcd7d96；私00:49:47读681bde228acefce49789e89a8037fdcb8e9db937，三README无变。原生部分clone /dev/shm/serre-root-20261208-0047及actual git pull --rebase已成功，00:53:26 UTC回读HEAD9c74a4ee0fb98425b41a02d1bce095a4f388a77c，公根/题README仍同上述blob。下一目标01:35，最迟01:45。 run47948654207/job147107803686 actual git pull --rebase：公2026-12-08T00:45:05Z已读5b1bf6f5454cac269ad60ff17ca817d9ebcd7d96，私2026-12-08T00:49:47Z已读681bde228acefce49789e89a8037fdcb8e9db937；三README blob无变，root已读回执及空差异。
+
+## 2026-12-08 类数一原分母与全部有限地Fourier行
+**R2119：小Frobenius、超多项式分母与同一邻点系统**（已证明）：[完整证明](results/R2119-superpolynomial-denominators-and-the-same-original-neighbor-packets.md)。原类数一K的首层异常若有真实浅pole乘积S>1，则$\log S\ge(1/(2d)-o(1))\log^2p/\log\log p$，$d=[(K\mu_{(12,p+1)})^+:\mathbf Q]\le4$；真同CM比较时d=1。所有非整J的$\operatorname{den}(J)^{1/p}$超过每个固定p幂。完整有限地饱和Fourier矩阵给每个原PS型所有阶>4的$r\log\operatorname{den}(J)\ll p^2\log p$，故在原实S3二号域假设下，除$O(p\log\log p/\log p)$系统外，同一$A_g^{\epsilon^j}$沿原$\mathbf Q\subset F_2\subset F_6$两次增秩且解析阶≥5。若全部pole有p²深，则所有适用系统均检测每个原邻点映射，不限K类数；未宣集体高秩矛盾。
+root已全文核602c2b5d及9bf29b37，正式稿纳入全部有限地饱和/共频率/单范数证明；小Frob在同一p²字符上取向，所有普通trace与重根排除付完。补单系统数值界令全深pole的r=0；不用复处高阶字符门，不把高秩当矛盾。
+实际pull回执：run47948654207/job147113534001 actual git pull --rebase：公2026-12-08T00:56:24Z已读a42af70331bd5f57ad3a39b3487a2d9e66f69cbb，私2026-12-08T00:56:31Z已读76c05357888cd817642bfc79401de8a1f60b14e9；三README blob无变，root已读回执及空差异。
