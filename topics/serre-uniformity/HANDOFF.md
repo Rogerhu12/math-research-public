@@ -1,6 +1,6 @@
 # Serre uniformity 接续
 
-会话Astra-serre-272e3495-20261206。全体非CM E/Q的绝对异常素界或完整无界反例族均未完成，继续原任务。此前本页逐字归档[HANDOFF-archive-2026-12-08-before-two_three.md](HANDOFF-archive-2026-12-08-before-two_three.md)，更早完整账沿档案链接保留；本次归档不删除旧未付量词。
+会话Astra-serre-272e3495-20261206。全体非CM E/Q的绝对异常素界或完整无界反例族均未完成，继续原任务。此前本页逐字归档[HANDOFF-archive-2026-12-08-before-shallow_fixed.md](HANDOFF-archive-2026-12-08-before-shallow_fixed.md)，更早完整账沿档案链接保留；本次归档不删除旧未付量词。
 
 ## 规则与同步
 
@@ -10,15 +10,15 @@
 
 ## 已正式索引
 
-最近正式head为ad9c4c28266e2c82835bf02abbee605a961ff75e，全结论见[results](results.md)，完整旧交接见上档。原同CM2+Cartan、primitive Frey、真实D指数、972完整谱等按已登记量词消费，不重做旧固定谱/原p扫描。所有原p扫描DONE，不扩扫描。
+最近正式head为3793f6924ca79012c7335ecdf0c7fa0ab20f2ce9，全结论见[results](results.md)，完整旧交接见上档。原同CM2+Cartan、primitive Frey、真实D指数、972完整谱等按已登记量词消费，不重做旧固定谱/原p扫描。所有原p扫描DONE，不扩扫描。
 
 ## 接续队列
 
 root负责完整正式证明及五表，global保持整体问题审视，height_recover/kummer_recover只写notes。各自模型gpt-6.2-astra/ultra。
 
-- 已根读并有完整正式稿：square端点（源2dcf8565）、五w2域（6252b0d8）、6外半稳定（73a186bf）、全部2/3幂比较（4533b33d）。以results实际路径和最近提交为准，已正式者不再重做。
-- height除数奇估值源42e4全文和Fibonacci8364字全文根已审；Fibonacci已推7108fc6a并根全文逐字核e120ed54，二者完整正式稿就绪待逐条推。固定域2-Kummer/Legendre原pole图及split/inert对端unit继续；具体prime样例不冒称原异常曲线。
-- kummer四小辅助级源e2120ce7、blob295209d0全文根核，完整正式稿就绪。固定六域最浅T源4e33aad4、blob485297e8共22716字符根全读，真实标量桥/短和/L1有效界已核。可变U14371字及三进对偶稿仍待root全文，global严格超4增益候选待源；不把未读稿列正式。
+- 已根读并有完整正式稿：square端点（源2dcf8565）、五w2域（6252b0d8）、6外半稳定（73a186bf）、全部2/3幂比较（4533b33d）。这四条都已正式（square dd37161c、fivefields b811053、semistable6 ad9c4c2、two_three 5e0ddba）；原972为9f2cb65。以results实际路径和最近提交为准，不重做。
+- height除数奇估值源42e4全文和Fibonacci8364字全文根已审；Fibonacci已推7108fc6a并根全文逐字核e120ed54，二者已正式2495c2bd与3793f692，根按精确ref逐字回读。固定halving域源6851c16d已推7334字待根全文核。固定域2-Kummer/Legendre原pole图及split/inert对端unit继续；具体prime样例不冒称原异常曲线。
+- kummer四小辅助级源e2120ce7、blob295209d0全文根核，四小级已正式eef7c605且逐字核。固定六域最浅T源4e33aad4、blob485297e8共22716字符根全读，真实标量桥/短和/L1有效界已核。可变U14371字及三进对偶稿仍待root全文，global严格超4增益候选待源；不把未读稿列正式。
 - global候选V2全文根已读，但完整R2052及R2084核查发现所有主结论已登记，整稿撤为审计草稿，不发表/不发号。现改做浅pole严格Vinogradov增益。固定X_A(6) rank≥1及固定genus2 rank2障碍均为旧账，不重做固定S或rank0路线。
 
 ## 不能消去的原量词
@@ -26,47 +26,11 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 [GAPS](GAPS.md)与[open](open.md)保全部原余项：任大D/U/R和浅pole；同一CM任大p；原half未强制、任大两块；指定Q纤维真实增秩；ordinary/offdiag全相容。generic零秩、固定S有限j、必要支撑下界均不替代绝对完成门。2509.18275v1 Lem6缺口仍在。完成一条继续下一条，不因环境/时长/阶段报告结束。
 
 
-## 新完成：two_three
+## 新完成：shallow_fixed
 
-**R2118-the-full-two-and-three-power-comparisons-at-original-poles**（已证明）：[完整证明](results/R2118-the-full-two-and-three-power-comparisons-at-original-poles.md)。已证6外半稳定原族的同一CM比较升至N=M0·2^b2·3^b3，b2/b3为全体真实极点阶的最小赋值；完整8四次域/116新六次域和原小Frob整数迹逐层杀首次差。M二进b2≤3、I三进b3≤2，原分母16或27次幂全排p>37。原split pole π≡真实Tate号 modN且q≥(N−1)^2，inert pole N|q+1。尚未排任意分母/任意U,R。
+**R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support**（已证明）：[完整证明](results/R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support.md)。已证五个w₂域U=1及6外半稳且平方分母的全部原族，T=∏_{v₂(−v_qJ)=min v₂}q有有效T≫εP(E)^(4−ε)，保全部异常p^h及任意深pole支撑。整组CM合并、低2^b真格、sl₂(F₂)三nilpotent标量首差使λ_Q恰在T分歧；三轮换原良好整数迹和固定虚二次格短和给界，非实六次L(1)有效，未用Siegel。Shapiro小导子Norm T另有精确说明，但不武断提高指数；任大T仍未消去。
 
-核验：根完整审全两三幂首差证明；从Jones–Roberts原始116项系数独立执行精确V8筛选和7/11分解证书，primary §3.4/Proposition3.1完整性与16/27排除原文已核。
-
-
-本次推前实际同步：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
-
-
-## 新完成：four_small
-
-**R2118-four-small-division-levels-bound-all-original-Cartan-depths**（已证明）：[完整证明](results/R2118-four-small-division-levels-bound-all-original-Cartan-depths.md)。已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
-
-核验：根15370字符源全文与旧fixedaux15889字符全文均核；13/17/27有理点排除及TZ原Th1.1直接核，局部环非零迹比例1/8、投影域导子及四个指数完全独立审。
-
-
-四小级正式稿06:07:06 update_ref UNKNOWN，候选4f09bc2212128b109720bf1316839114e687e356未当成功，已立即重跑actual双pull；source e2120已成功不受影响。global严格Vinogradov源823cc13c已推，根开始全文核；height固定域与split/inert真实pole图待顺序推。
-
-
-本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
-
-
-## 新完成：oddvaluation
-
-**R2117-odd-valuations-at-all-divisors-of-an-original-half-index**（已证明）：[完整证明](results/R2117-odd-valuations-at-all-divisors-of-an-original-half-index.md)。已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
-
-核验：根回读完整6689字符源42e4e1及独立核全部除数、formal group精确估值和见证路径；另补模16严格因子方向，两个完整genus2点表已在square正式证明。
-
-
-四小级此前06:07拒绝已在actual双pull后解决：eef7c6051f6e4c6e6d5096d96194ff76884ec950成功并根逐字核671641af。固定浅T源4e33与strict源823cc13均root全文审完，完整正式稿就绪；strict仅固定余族为主定理，变U/Gaussian条件传递未冒称已付。height新Lehmer退化与原p-adic单位条件是全p证明方向；明确禁止继续扩大原p有限扫描，任何有限表不计全局消费者。
-
-
-本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
-
-
-## 新完成：fibonacci
-
-**R2117-fibonacci-many-twists-at-the-original-half-divisors**（已证明）：[完整证明](results/R2117-fibonacci-many-twists-at-the-original-half-divisors.md)。已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
-
-核验：根8364字符源全文核：j_d的真实3进赋值、U_d带h因子、Kummer像−2/−3、marker图独立集、L精确支持和√2的RM倍增均独立审，未声称变L统一上界。
+核验：根22716字符源全文与global独立审均付：整组P_A、有限环trace/内共轭、三nilpotent真实λ、全T²导子、所有短和范围、period尾及有效非实L1逐项核；source4e33按精确ref全同。
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

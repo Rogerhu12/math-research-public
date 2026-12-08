@@ -273,3 +273,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
 核验：根8364字符源全文核：j_d的真实3进赋值、U_d带h因子、Kummer像−2/−3、marker图独立集、L精确支持和√2的RM倍增均独立审，未声称变L统一上界。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support.md完整证明及五表同步。
+已证五个w₂域U=1及6外半稳且平方分母的全部原族，T=∏_{v₂(−v_qJ)=min v₂}q有有效T≫εP(E)^(4−ε)，保全部异常p^h及任意深pole支撑。整组CM合并、低2^b真格、sl₂(F₂)三nilpotent标量首差使λ_Q恰在T分歧；三轮换原良好整数迹和固定虚二次格短和给界，非实六次L(1)有效，未用Siegel。Shapiro小导子Norm T另有精确说明，但不武断提高指数；任大T仍未消去。
+核验：根22716字符源全文与global独立审均付：整组P_A、有限环trace/内共轭、三nilpotent真实λ、全T²导子、所有短和范围、period尾及有效非实L1逐项核；source4e33按精确ref全同。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
