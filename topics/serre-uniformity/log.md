@@ -190,3 +190,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。
 核验：14286新源root/kummer独审、旧ordinary-class17227不可变依赖root全文复核；Lemos1.3/1.4及IngramTh3直接核原文。原q残余GL₂、CM惯性二与奇部分、Q8无sl₂平凡商、X₀=Fq而非错用原p注入，全部逐项核。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field.md完整证明及五表同步。
+固定一次D=Q(ζ₃,B₁[5])，任实际pole集且e_q≥1，取明确t被6、q、(q²−1)d_q/q^{v_qd_q}整除，Y=DQ(E[t])。每q的真实rank2普通类商必落Cl(Y)或Cl(Hilb(Y))之一，共同∏q²|h(Y)h(Hilb(Y))。原E[6]付实际六根及固定好CM模型，原Tate t′付全部q-tame ram；norm-one cyclic H非平时comm=V，精确交域保商到HY。去掉每q变化CM底，未假quotient经Hilb仍保或断言原层全有q-class。
+核验：7736正确源root/kummer完整独审；resolvent平移及六根恒等、t′/gcd(t′,d)=q²−1、二次twist不藏Tate核、D处NOS、H−1可逆及最大abelian子域精确核。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

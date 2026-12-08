@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field**（已证明）：[完整证明](results/R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field.md)。固定一次D=Q(ζ₃,B₁[5])，任实际pole集且e_q≥1，取明确t被6、q、(q²−1)d_q/q^{v_qd_q}整除，Y=DQ(E[t])。每q的真实rank2普通类商必落Cl(Y)或Cl(Hilb(Y))之一，共同∏q²|h(Y)h(Hilb(Y))。原E[6]付实际六根及固定好CM模型，原Tate t′付全部q-tame ram；norm-one cyclic H非平时comm=V，精确交域保商到HY。去掉每q变化CM底，未假quotient经Hilb仍保或断言原层全有q-class。
+
 **R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower**（已证明）：[完整证明](results/R2119-actual-ordinary-class-quotients-throughout-the-original-division-tower.md)。任原异常p>37的真实pole q，所有Mordell CM目标Fq=Q(Bc[q])均不包含于任何单一原ℓ∞除点塔（包括ℓ=q）；split q的唯一ℓ3障碍由原E3之Q8及sl₂ graded coinvariants排。故原fulltors·Mab保全部H¹(Q,Bc[q^a])及真实primitive点完整次数，原判别式mark的ordinary unram rank2商在每个有限原E[t]·M(C[s])层保留；同一层多真pole可取coprime积，原largest-pole绝对content常数沿用，无类群上界假设。
 
 **R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant**（已证明）：[完整证明](results/R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant.md)。全体j∈Z的非CM E/Q，杀q≥5纯scalar二次惯性得单一twist E₀且N=N(E₀)|N(E)。任同实际normalizer二号χ的全部已达原p幂Pχ，Pχ²≤4⌊(μ/c)/6⌋、Pχ⁴≤2N/3；N平方时≤4N/9。允许2,3 wild及任多坏素；不同二号总积≤(2√H)^dimX。真degree-one潜好迹、active j1728坏处半迹与所有原X₀(N)尖点共Whittaker因子给界；仍随原导子，不声称绝对统一。
