@@ -25,3 +25,9 @@
 实际同步：2026-12-08 01:53:54 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eb9a9959c2f080ae663ef88076f2124392212ca0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 01:54:02 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9756e41c8d399d39dbd9a4aabda321881895f6ae**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1324：双水平点与导子三的原普通矩
+
+由实际普通 Frobenius 与双水平因子恢复固定 Serre–Tate 坐标的两位，并把坏通常主部送到同一个固定矩的模平方条件。未使用替代权值或删除零常数项。[完整证明](results/R1324-the-double-horizontal-point-and-the-ordinary-native-moment-at-conductor-three.md)。
+
+实际同步：2026-12-08 01:54:05 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **928ce55ad118d51b38642b39dc939f6b0e490fc9**；相对前次已读提交，根 README 与本课题 README diff 均为空。

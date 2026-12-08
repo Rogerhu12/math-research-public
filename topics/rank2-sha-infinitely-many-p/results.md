@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1324（双水平点与导子三的原普通矩）**。由实际普通 Frobenius 与双水平因子恢复固定 Serre–Tate 坐标的两位，并把坏通常主部送到同一个固定矩的模平方条件。未使用替代权值或删除零常数项。[完整证明](results/R1324-the-double-horizontal-point-and-the-ordinary-native-moment-at-conductor-three.md)。
+
 - **R1323（一次下降三同源与六个原二邻分支）**。真实旧投影化为六个固定十二次商，原二、三挠根给全部相对符号；完整正则项与球迹在同一水平参数下保留。所需高权矩仍是原矩。[完整证明](results/R1323-one-descending-three-isogeny-and-the-complete-six-physical-two-neighbors.md)。
 
 - **R1322（导子三的原 Heegner 归位与完整第一壳）**。原导子三环面上的两张测试映射经完整局部投影返回原比值的三分之一，并给非极大 CM 点全部首壳的模三位公式。原通常主部的非零判据仍未在无穷素数上闭合。[完整证明](results/R1322-the-conductor-three-heegner-return-and-the-full-nonmaximal-first-shell.md)。
