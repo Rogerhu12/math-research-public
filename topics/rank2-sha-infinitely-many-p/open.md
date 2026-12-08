@@ -5,6 +5,14 @@
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
 
+## 同一原导数的Hamilton模型
+
+R1432已对同一 $E_{225}$ 建立另一完整输入：以 $E_{400}$ 为严格秩零参考，目标表示改为 $\pi_{300}$ 在 Hamilton 代数 $B_{2,\infty}$ 的转移。两套真有界 signed 级数在 $\Lambda[1/p]$ 中相差单位，故平凡特征处的零点阶相同，首导非零等价；不需要把两个不同的全局四元数格逐点识别。证明保留2、3、5处全部旧角色、3处uniformizer符号、同一study-prime树与Rubin局部生成元。[完整模型及比较](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
+
+Hurwitz单位给四个独立原向量和四个独立角测试。实际十六个矩为 $M=(A-B)I+B\mathbf1\mathbf1^{\mathsf t}$，其中 $A$ 是原 $E_{225}$ 首导的非零常数倍。当前仍须在无穷多个惯素处证明 $A\ne0$；四轴独立及两个通道 $A+3B,A-B$ 本身没有付出这一点。3在新代数中分裂，完整torus的uniformizer不能与整个maximal compact一起冒充有限紧旧群。
+
+R1431保留旧模型偶奇矩的全部中央环和双向尾。另有一篇完整首球证明，将原首数位写成真实 $\theta(\phi_{75}^{p})$ 整提升的第一isogeny球之指定导数；其除p Hecke关系仍缺两个角坐标，原数位正在其中，故不能从 $a_p=0$ 直接得非零。[完整首球与原角导数](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
+
 ## 最新的固定原始对与单对数检验
 
 R1422的完整补篇已证明：每个非零旧频率经固定好Hecke投影都以已知非零比例返回同一原全signed级数；至少一对固定primitive theta角色和固定旧膨胀也如此。原输出的old范数depletion须保留。R1425将两行旁角色明确选为 \(\Lambda_i=\Omega_i\epsilon_5|_K\)，四个伴随中央值严格非零；两个weight-one projective系统统一为 \(\epsilon_5|_K\) 与 \(\Omega_A^2\epsilon_5|_K\)。因此可在p惰于K、裂于Q√5的正密度集合检验同一个固定输入族。[指定旁角色全文](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)
