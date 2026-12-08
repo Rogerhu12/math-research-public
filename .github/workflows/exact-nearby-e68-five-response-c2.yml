@@ -15,7 +15,6 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       NOTES: topics/visible-flex-exact-nearby/notes
-      FIVE_C2_ROOT: ${{ runner.temp }}/five-c2
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,37 +35,37 @@ jobs:
           run-id: 48090913784
           artifact-ids: '16187221540'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/old/trace
+          path: ${{ runner.temp }}/five-c2/old/trace
       - uses: actions/download-artifact@v4
         with:
           run-id: 48090913784
           artifact-ids: '16186096069'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/old/interiors/south
+          path: ${{ runner.temp }}/five-c2/old/interiors/south
       - uses: actions/download-artifact@v4
         with:
           run-id: 48090913784
           artifact-ids: '16186034150'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/old/interiors/north
+          path: ${{ runner.temp }}/five-c2/old/interiors/north
       - uses: actions/download-artifact@v4
         with:
           run-id: 48111509277
           artifact-ids: '16195950802'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/increment/trace
+          path: ${{ runner.temp }}/five-c2/increment/trace
       - uses: actions/download-artifact@v4
         with:
           run-id: 48111509277
           artifact-ids: '16194642074'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/increment/interiors/south
+          path: ${{ runner.temp }}/five-c2/increment/interiors/south
       - uses: actions/download-artifact@v4
         with:
           run-id: 48111509277
           artifact-ids: '16195027695'
           github-token: ${{ github.token }}
-          path: ${{ env.FIVE_C2_ROOT }}/increment/interiors/north
+          path: ${{ runner.temp }}/five-c2/increment/interiors/north
       - name: Certify the exact sum and every physical C2 collar
         run: |
           set -euo pipefail
@@ -88,7 +87,7 @@ jobs:
           sync_rules
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
           python -m py_compile "$NOTES/r508_physical_material_integral/r607_five_response_c2.py"
-          python "$NOTES/r508_physical_material_integral/r607_five_response_c2.py" "$FIVE_C2_ROOT" "$NOTES" "$RUNNER_TEMP/five-c2-output" &
+          python "$NOTES/r508_physical_material_integral/r607_five_response_c2.py" "$RUNNER_TEMP/five-c2" "$NOTES" "$RUNNER_TEMP/five-c2-output" &
           five_c2_pid=$!
           (
             while kill -0 "$five_c2_pid" 2>/dev/null; do
