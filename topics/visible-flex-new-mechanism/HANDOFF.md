@@ -28,7 +28,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 并行[正线性流物理](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md) **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）只接480466及其已付全场A；用已证SPD流充分条件替轴段辅助支持，原焦/球/径/面/逆/共同张量门保留。97真实二喷FD/VJP核后才求锥，换充分条件不增物步，不重LP。当前材料图尺寸与全足逐项恢复，尚无新结果。
 
-上述根线共同g、同一物体全时C²裸管、同相双宏及冻结精化仍欠。[新细物理支撑](notes/2026-12-08-local-physical-enrichment-retains-the-whole-parent-and-checks-every-new-support-point.md)源已成：64旧场保留，128格最多256反射轨道零初值；添完整支撑结点/半结点/镜像并重映全足，径密/Γ/Q列整体重排。只接480620实际末场，尚无新物步；不能将增列当下降。
+上述根线共同g、同一物体全时C²裸管、同相双宏及冻结精化仍欠。[新细物理支撑](notes/2026-12-08-local-physical-enrichment-retains-the-whole-parent-and-checks-every-new-support-point.md)源已成：64旧场保留，128格最多256反射轨道零初值；添完整支撑结点/半结点/镜像并重映全足，径密/Γ/Q列整体重排。唯一48064391640/J147470474482（2c5dda70，a708f6fa/18a9a60c）已编译，只接480620实际末场，尚无新物步。另[水平Hopf诊断](notes/2026-12-08-the-actual-complete-disk-is-tested-through-its-horizontal-Hopf-field-and-height-one-form.md)只价480466保存的完整二喷，区分真Q共形、径向与高度闭合缺口，不冒有限绕数为严格证。
 
 ## B global：同一物形的真Green配对与几何窗
 
