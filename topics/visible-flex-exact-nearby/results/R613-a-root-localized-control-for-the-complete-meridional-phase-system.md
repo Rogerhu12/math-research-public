@@ -1,6 +1,6 @@
 # R613. A root-localized metric control makes the complete 355-meridian phase system invertible
 
-At the same explicit locked field as [R607](R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md), retain the full [R608](R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md) material operator and both actual [R609 labels](R609-actual-analytic-characteristic-labels-for-the-explicit-locked-two-cap-field.md). Freeze the former shell parameter at its selected value. There is an additional interior radial log-metric direction, specified below, for which the **absolute phase Schur entry exceeds \(5.27\,10^{-10}\) cycles per unit control**. The inverse norm of the bordered system is below \(4.68\,10^{21}\) in the material \(H^1\) product norm, with Euclidean scalar coordinates \(16\dot\eta,\dot\kappa\) and the new control, dual field norm, both gauge rows and the phase mean in cycles. This includes every radial function on physical angular orders \(0,\ldots,354\) and both actual polar maps. The fixed original shell direction has a different Schur entry. The exterior angular feedback and a nonlinear iteration at a fixed final metric remain to be supplied.
+At the same explicit locked field as [R607](R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md), retain the full [R608](R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md) material operator and both actual [R609 labels](R609-analytic-characteristic-labels-at-the-explicit-physical-rotation-lock.md). Freeze the former shell parameter at its selected value. There is an additional interior radial log-metric direction, specified below, for which the **absolute phase Schur entry exceeds \(5.27\,10^{-10}\) cycles per unit control**. The inverse norm of the bordered system is below \(4.68\,10^{21}\) in the material \(H^1\) product norm, with Euclidean scalar coordinates \(16\dot\eta,\dot\kappa\) and the new control, dual field norm, both gauge rows and the phase mean in cycles. This includes every radial function on physical angular orders \(0,\ldots,354\) and both actual polar maps. The fixed original shell direction has a different Schur entry. The exterior angular feedback and a nonlinear iteration at a fixed final metric remain to be supplied.
 
 ## The control in physical time
 
@@ -56,3 +56,24 @@ The Schur entry \(d-\ell J_e^{-1}g\) therefore exceeds \(5.27\,10^{-10}\) after 
 For a finite control \(b\) the new log radius is \(\log w+b\gamma\), so \(u\) changes by \(b\gamma'\) and \(k\) by \(-b\gamma''\). In particular \(|b|\le\epsilon/64\) preserves the negative sign everywhere on the support and adds no turning circle. The strong radial costs per unit control include \(\|\gamma''\|_\infty\le32\), \(\|\gamma'''\|_\infty<3000/\epsilon\) and \(\|\gamma^{(4)}\|_\infty<600000/\epsilon^2\). For the latter two, the normalized mollifier has \(\|m\|_\infty<90,\|m'\|_\infty<17000\); the two endpoint translates in \(\beta'\) have disjoint supports. Rescaling the control column by \(1/\sqrt\epsilon\) enlarges these costs by \(2^{27}\). The small allowed physical control and the large inverse are relevant to any subsequent nonlinear construction.
 
 [Exact-decimal scalar reduction](../notes/2026-12-08-e68bc6c3-R613-root-localized-phase-control.mjs)
+
+## A wider pulse using the actual compressed radial coefficient
+
+One can take \(\epsilon=2^{-34}\) in the same construction. The resulting phase Schur entry is **greater than \(4.60\,10^{-7}\)**, with \(\|J_e^{-1}g\|<2.023\,10^{-9}\) and full bordered inverse below \(1.27\,10^{18}\). This holds for the pure metric column itself.
+
+Let \(P\) project onto all 355 material angles, \(D=-CJ,\ Z=W^{-1/2},\ B=MJ,\ G=-J(M^2+KW)/C\). At the exact north root define \(m\) by \(P D_N Pm=PZ_N\). Positivity \(D_N>.4/7.1^{3/2}\) gives \(\|m\|_{L^2_\theta}<61,\ \|m_\theta\|_2<1062(61)\). Use the compact comparison field \(h=\gamma m\), independent of the radial variable except for \(\gamma\). It contributes zero height at the cuts and interior gauge. The direct curvature and the exact labels remain those of the preceding calculation.
+
+Set \(v_1=-J(pC-aM)\). In \(g+J_e(h,0,0)\), integrate the term \(B m\gamma'\phi_\theta\) by parts first in time, then in angle on the differentiated test. Do the time integration also on \(v_1\gamma'\phi\). The three regular covectors are then
+\[
+ \gamma'[(D-D_N)m-(Z-Z_N)]+\gamma[(Bm)_\theta+Bm_\theta-v_1],\quad
+ \gamma[Gm_\theta-B_\tau m],\quad
+ \gamma[v_0+V m-\partial_\tau v_1],
+\]
+where \(v_0\) is the pure metric value coefficient per unit \(\gamma\) and \(V=-2w^2KJ-3N/W\). Projection kills the frozen radial bracket \(D_Nm-Z_N\) exactly. Keep the additional physical term \(-Np\gamma'\phi/(w^2 C)\) separately; no derivative of \(N\) is used.
+
+The identities \(C_\tau=M_\theta+u(X_1-C)-Kp\) and \(M_\tau=(X_1)_\theta+Ka-2uM\) follow from the physical Hessian. Angular Cauchy at .015 in \(X\) gives \(|M_\theta|<296,\ |(X_1)_\theta|<1644\). The real boxes give \(|D_\tau|<2600,\ |Z_\tau|<50,\ |B|<3.22,\ |B_\tau|<3900,\ |B_\theta|<800,\ |v_1|<46,\ |(v_1)_\tau|<11000,\ |v_0|<1550,\ |V|<130\). On this short interval \(|K|<23.1\epsilon\), hence \(|G|<13\). Use the time length \(8\epsilon\) for each regular row and the global free trace bound 1.00001 for the term containing \(N\gamma'\). This gives
+\[
+ \|g+J_e(h,0,0)\|<11900000\,\epsilon^{5/2}+55\,\epsilon^2,
+ \qquad \|h\|_{H^1}<174\,\epsilon^{3/2}.
+\]
+The transport allowance becomes \(16000\epsilon\). Repeating the same signed three-lobe integration gives \(|d|>.09813\sqrt\epsilon\), while the two R609 field and scaled-amplitude components now give \(\|\ell\|<142\) by summing the squares of 140.873 and 5.727. The full feedback costs at most \(142[\|h\|+K_0\|g+J_eh\|]\). Subtraction proves the displayed pivot. The sufficient sign-preserving control range is now \(|b|\le2^{-40}\); the unit second derivative bound is still 32. [Directed wider-control price](../notes/2026-12-08-e68bc6c3-R613-wider-localized-phase-control.mjs)
