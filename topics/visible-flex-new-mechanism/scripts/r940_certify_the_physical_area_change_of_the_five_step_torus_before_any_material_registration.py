@@ -106,7 +106,7 @@ def curve(src,nx,mid):
         X.append(J([v,speed.v[0]*T[k].v[0],(speed.v[1]*T[k].v[0]+speed.v[0]*T[k].v[1])/2]))
     return X,T,Ta,speed
 def angle(n,mid):
-    z=[(2*mark.pi*((A(i)+A(1)/2)/n) if mid else (2*mark.pi*mark.bx(i,i+1,n)) for i in range(n)]
+    z=[2*mark.pi*(A(i)+A(1)/2)/n if mid else 2*mark.pi*mark.bx(i,i+1,n) for i in range(n)]
     return np.asarray([[pr.endpoints(v.cos(),Q),pr.endpoints(v.sin(),Q)] for v in z],dtype=np.int64)
 def take(x,i,active,order):
     def at(v):return I(v.l[i],v.u[i]) if np.ndim(v.l) else v
@@ -173,7 +173,7 @@ def solve(book,model,j,den,n,nx,nu):
 def main():
     book=np.load(next(pathlib.Path('.').rglob('repaired-whole-torus-after-strict-localized-world-fields.npz')))
     P=fc.pa.bsh.prep(384,12288);model=mark.mov.PeriodicMovie([fc.pa.RegularOracle(P,0.,0.,6)],24,12,P[3])
-    j=int(os.environ['PHASE_TICK']);den=2;out=[]
+    j=int(os.environ['PHASE_TICK']);den=int(os.environ.get('PHASE_DENOMINATOR','2'));out=[]
     for n,nx,nu in ((8192,64,64),(16384,128,128)):
         try:a,b=solve(book,model,j,den,n,nx,nu)
         except ArithmeticError as exc:

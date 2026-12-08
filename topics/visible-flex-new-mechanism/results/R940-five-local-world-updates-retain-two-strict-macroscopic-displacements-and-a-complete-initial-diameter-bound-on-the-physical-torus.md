@@ -43,3 +43,24 @@ Further subdivision starts only from these eight saved arrays. The new filter co
 The sole saved-box continuation is [run 47996782990](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782990). The new physical area, periods, direct focal matrices and material maps use [run 47996782910](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782910).
 
 Both 47996782990 and 47996782910 stopped at their cross-run artifact downloads on 2026-12-08 between 05:45:59 and 05:46:02 UTC. The native installation quota returned HTTP 403 before a scientific driver started. The next host stages each original artifact once per workflow with its registered size and SHA-256, honoring the native reset with the same authorization. Matrix jobs then use the verified same-run artifact. All complete scientific receipts above refer to the original successful calculations.
+
+## Three complete focal faces and two material registrations
+
+Run 47997061042 recovered the original five-step artifact with its exact SHA-256 and produced the following direct results on those five physical updates.
+
+* At $h=0,.35,.7$, both focal matrices at radius .948 are strictly positive over the entire torus, with zero unresolved rectangles in each phase. All three checks propagated the new Hessian through both nonlinear ambient layers. The final positive cells closed at 512 by 1024 on each octant. The full interval between these phases and separated contacts for this new torus remain open.
+* On 29 phases, fine quadrature gives physical area between 232.83743738 and 234.07909284. Directly scaling each image to the initial area requires factors in [.99779437,1.00045132]. The original-to-initial relative logarithmic Gram peak changes from .37538046 to .37113477. Sampled radii after the scale have minimum .95335517, and the marked terminal lower witness evaluates to 3.27752479. The measured necessary area and marked-period defects are .00265927 and .00819834. Directed integral certification is still required for these two numbers.
+* The positive-density triangular registrations fix both original marks and have inverse residual at most $4.45\times10^{-16}$. Their independent first and second derivative tests give $3.76\times10^{-9}$ and $6.54\times10^{-8}$. Coefficients from 64 by 32 and 128 by 64 physical density grids, independently evaluated at 29 times on 110 by 43 points, give determinant-ratio errors .21876527 and .08855771 against the true world surface. Full pointwise relative error of the best common SPD metric on the finer finite set lies numerically between .8668751040126207 and .8668751040126209. The analytic limiting map has the exact common area form, but the actual tangential strain of these material maps is large.
+* Directly approaching both harmonic coordinates while restoring the two original marks also fails to improve the registered peak. The global rational derivative bound admits amplitudes through 449/1024. At positive numerators 56,112,224,336,449 the 29-time grid gives respectively .37620705, .37905454, .38408386, .40225499, .42103555, all above the unshifted .37313846. Amplitude zero was retained; its 67-time held peak is .37421335. The unconstrained lifted two-coordinate inversion reached $4.58\times10^{-16}$.
+* The initial directed area driver had a mismatched bracket at line 109. Its three jobs stopped at parsing, before any integral was evaluated. Only that missing calculation is restarted, with additional phases 7/28 and 25/28 of the full motion selected by the independent area quadrature. The successful three focal faces, area-map prices and harmonic-map prices above are not repeated.
+
+| Output in 47997061042 | Artifact | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| directed-focal-of-five-physical-world-updates-at-2 | 16140665386 | 896 | `d956c1924657744268d972991f49c99fd6228f4ed5d612bb2a4066e2577978ea` |
+| directed-focal-of-five-physical-world-updates-at-1 | 16140431082 | 899 | `3a437bec3ca0e09ed3ed5a1c028bca58f5b7fde5ecaf7b1484a0630a1014a978` |
+| genuine-two-period-material-map-of-the-five-step-physical-torus | 16140345678 | 24933920 | `af85b40770bf61ab97283d0bafda88dacf2f4a477d12160d3e42ebf33c232e9f` |
+| actual-area-normalized-world-torus-and-both-marked-periods | 16139737098 | 1098730 | `754b2ed8b1919895aacd216bff31dc24beede6dd12be6c6d06a608b8a5acc4b3` |
+| directed-focal-of-five-physical-world-updates-at-0 | 16139614881 | 905 | `01e2dc8eaab64ac010796e5aaee7b6c24dadd277ef7ab23f65a3ea3a967e9a48` |
+| two-true-material-witnesses-fixed-by-the-complete-triangular-area-map | 16139029021 | 3664574 | `921f34f23dac8e11c8ab857eb41c6f5597914d488c9f462cf22ec780ce1c440f` |
+
+[The new two-periodic-Poisson physical load](../notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md) changes the real physical image to address the measured period and area-moment differences.
