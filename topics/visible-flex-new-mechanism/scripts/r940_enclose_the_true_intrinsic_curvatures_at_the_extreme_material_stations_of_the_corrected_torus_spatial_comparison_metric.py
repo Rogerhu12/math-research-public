@@ -39,7 +39,7 @@ class IntrinsicTarget:
             self.parts.append(Spline(d,(5-a,5-b)))
 
     def metric(self,x,rad=0.):
-        fields=[b.at(I(x)).expand(I(rad)*(np.max(b.first[0].mag(),axis=(0,1))+I(np.max(b.first[1].mag(),axis=(0,1))))) for b in self.parts]
+        fields=[b.at(I(x)).expand(I(rad)*(I(np.max(b.first[0].mag(),axis=(0,1)))+I(np.max(b.first[1].mag(),axis=(0,1))))) for b in self.parts]
         A,V,C,g,h,j=[[v[:,i] for v in fields] for i in range(6)]
         A=exponent(A);C=exponent(C)
         a=multiply(multiply(A,A),g)
