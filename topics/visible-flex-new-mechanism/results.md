@@ -8,6 +8,11 @@
 
 ## 新增结论
 
+- [完整曲率有符号的核与实际装片共用直径、双侧管证](results/R940-a-semiconcave-signed-core-gives-a-whole-positive-and-negative-curvature-cap-with-reach-point-nine-and-the-original-complete-seat.md) d12cb4dc。
+- [整盘 Green 缺陷的逐点度量界及圆座精确配准](results/R940-the-whole-Green-coarea-price-controls-the-uniform-registered-metric-and-the-entire-open-panel-seat.md) e75ac464。
+- [整闭两单位抬高与两网真实 Green 价格](results/R940-a-two-unit-concave-core-lift-preserves-the-whole-normal-tube-of-four-large-registered-hemispherical-carriers.md) 877504a4。
+- [非圆整柱不能由同一固有圆作用的平面轨道闭到极点](results/R940-a-noncircular-cylindrical-circle-action-cannot-close-through-regular-planar-orbits-even-when-their-planes-tilt.md) a59f3396。
+
 - [正振幅两存态之间的切向尖点与全时规律闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md) e865b2d1。新输入57时最优逐点SPD误.51570658，宏2.986475，远足连续证与共同g仍开。
 - [全时间对谱、环境改形和两材料坐标的一次真实接受](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md) 9fe703ba，仅原20物理场。独立全对log峰1.967067→1.926873，所有有限球门过；中间正曲率材钟需修正。
 
