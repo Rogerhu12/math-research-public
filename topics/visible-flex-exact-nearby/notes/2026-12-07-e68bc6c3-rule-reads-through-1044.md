@@ -153,3 +153,27 @@ R601曲率恒等式附录在04:57 CAS后即时native pull仍失败，纯规则�
 
 07:11 原中间曲率/ηξ速度新消费者实际通过，12a9fbd1/31f71547及artifact16143803530。07:28新的任意C2 scalar根区mixed收据遇main CAS409，立刻 native pull --rebase 因当前失效环境失败，随即复用纯规则job完成07:29真pull/规则读取，才补推ea28cf92/42940625。期间继续有向代数与证明，未重跑任何旧物理producer。
 07:29:14.430239Z容量 tree1213f3687d5b7b6c304c8f69cedc3ada33bc3bea：199779641B/17872files，余220359B。新大数组仍在可寻CI artifact，当前源与母bank全保。
+
+
+## Continued actual rule reads, 2026-12-08 07:33–08:15 UTC
+
+All rows below read root b9484a599d60e395cafa7258690df32bca330fc2 and topic 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 unchanged after an actual pull. Repeated jobs at one identical head are represented by the head row. Global's two early rows are its reported completed rule reads; root directly retrieved the listed later job logs.
+
+| UTC | Actual head | Run/job or consumer |
+|---|---|---|
+| 07:33:56.878146674 | b1e57a359684d873db2d8e5ca5ea2178d272bd03 | global high dual |
+| 07:38:37.643345647 | 9fe1402f083a7893a13fb95221fab8cf719a2118 | 48012385875 / 147293184905 |
+| 07:46:22.962328476 | bfd74b9ba49d1864dc13384deb41259a13244e3b | global full sidebands |
+| 07:46:52.832173071 | 83a61cdea352f79e20c893d1a66bd425ace0d48e | 48013300790 / 147296972854 |
+| 07:54:30.626536281 | e394c043cd0ab7f71fd5782e4d25baeb7a0cd238 | 48014658909 / 147300670086 |
+| 08:06:24.338757646 | 31283ecfb2356d2a8d90af7d7af35cf71fbfc038 | 48016439806 / 147306523542 |
+| 08:07:58.587309918 | 1f86c6531d7f04c2220e864385ae4967a38835b0 | 48016627862 / 147307133333; amplitude reported |
+| 08:11:03.692212 | 943b895ac100aea7c3dedd11a81b37ed80897f96 | 47986743212 / 147308901070 |
+| 08:11:20.699249643 | 581b8d1cf03720a9b63a829ad2fff712512f6cbd | 48017200254; global signed null weak block |
+| 08:15:27.955921 | ca5bbae8033e65706828ad096e9d8491060d0f4f | 47986743212 / 147311189503 |
+
+Root's native git pull --rebase retry at 08:10 again failed with the selected execution environment unavailable. Matching's 08:10:40 and global's 08:14:32 contents-CAS conflicts each prompted immediate native pull attempts; the subsequent successful actual rule pulls above supplied fresh heads and both rule checks before their retries.
+
+At 08:11:06.453442, tree 3ab08e06b6a669dc3b4c148c168555f3215a2aa4 had 199939926 topic bytes. Ordinary archive 8964451f plus 52eb6527/de269117/7c2472d1 preserved three obsolete generated step-5 manifests at immutable 943b895a with exact restore paths, input/source hashes and parameters, removing 226882 bytes. At 08:15:30.193694, tree 1791c5299c02684dbb4a15d3945b8e486887cb0f had 199723924 bytes and 17894 files, with 276076 bytes remaining. Original/current mathematical inputs and sources were retained.
+
+Root's 08:21:55 ledger CAS conflict triggered an immediate native pull attempt (environment unavailable) and successful actual pull 2026-12-08T08:22:14.414558Z, run47986743212/job147314755614, head3743f2b5e9297adf1d54519a1aa5622858bf16cd. Both full README blob hashes remained the same; root read the complete job log before retrying. Capacity at 08:22:16.160360Z was 199755810 bytes, tree7d9333395f9f29b67a6a02c57900d4158079a94f, 17898 files and 244190 bytes remaining.
