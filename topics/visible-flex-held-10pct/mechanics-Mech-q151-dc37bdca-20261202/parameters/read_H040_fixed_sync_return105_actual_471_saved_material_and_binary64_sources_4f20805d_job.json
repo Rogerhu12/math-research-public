@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-sync-return105-471-material-and-binary64-sources",
+  "script": "read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_actual_471_saved_material_and_binary64_sources_4f20805d.json",
+    "--plan-sha256",
+    "0f8ae1fd06cbfb0aa5645d4f3f313fa33be756cfe59148318479881469fd96c5",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

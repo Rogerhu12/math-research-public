@@ -1,0 +1,208 @@
+{
+  "schema": "q151-two-actual-471-material-archives-bound-to-original-readers-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 487,
+  "scope": "Two required original readbacks; zero new shell integrals and no physical continuation in this batch.",
+  "bindings": [
+    {
+      "path": "parameters/read_H040_fixed_sync_return105_actual_471_saved_material_and_binary64_sources_4f20805d.json",
+      "bytes": 2715,
+      "sha256": "0f8ae1fd06cbfb0aa5645d4f3f313fa33be756cfe59148318479881469fd96c5",
+      "git_blob": "cd85de4fbaba5148853a63caf813433969aab1f2"
+    },
+    {
+      "path": "parameters/read_H040_fixed_sync_return105_actual_471_saved_material_and_binary64_sources_4f20805d_job.json",
+      "bytes": 487,
+      "sha256": "3bd3750c7bb9287c23197887c66c45afed04fe9b7d5fd8c37ed884a2958e0575",
+      "git_blob": "3242a4f306e82ec864392045cf301fdb915fff42"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.json",
+      "bytes": 1430,
+      "sha256": "dfe59fd3fc7232c430892c71f61062a905c3b407133db57550c02a37b7dacc4e",
+      "git_blob": "6e78fd90c9eec8cf4414e95b35b9ccf485ab30dd",
+      "ref": "8c099d88226efd5f92642685f93d8194865a4c7c"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d_job.json",
+      "bytes": 476,
+      "sha256": "2eebb440a7c197b9e19c6c4c3fa2162920c93561a0831c433c0d12e5787dac6d",
+      "git_blob": "2ff7f57117e86a26f1d431f2f5059e976e8eac08",
+      "ref": "8c099d88226efd5f92642685f93d8194865a4c7c"
+    }
+  ],
+  "H040": {
+    "archive": {
+      "run_id": 48050986810,
+      "job_id": 147424426625,
+      "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+      "archive_id": 16187236809,
+      "archive_name": "q151-extension-48050986810-1-H040-fixed-sync-return105-from-26-accepted-steps-and-726-tiles",
+      "archive_bytes": 3752034,
+      "archive_sha256": "4a0bcd3d5779ddf93fc20511deaa9abb5ef2f1397d169eba8f11ce5139269627"
+    },
+    "official_artifact": {
+      "created_at": "2026-12-08T16:15:00Z",
+      "expires_at": "2026-12-13T16:14:58Z",
+      "expired": false
+    },
+    "actual_job": {
+      "id": 147424426625,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-08T11:34:09Z",
+      "completed_at": "2026-12-08T16:15:10Z",
+      "steps": [
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T11:44:31Z",
+          "completed_at": "2026-12-08T16:14:57Z"
+        },
+        {
+          "name": "Draw the actual canonical phase-history prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-08T16:14:57Z",
+          "completed_at": "2026-12-08T16:14:57Z"
+        },
+        {
+          "name": "Retain an existing grid with the original four native material fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-08T16:14:57Z",
+          "completed_at": "2026-12-08T16:14:58Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T16:14:58Z",
+          "completed_at": "2026-12-08T16:15:00Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T16:15:00Z",
+          "completed_at": "2026-12-08T16:15:00Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 12,
+          "started_at": "2026-12-08T16:15:00Z",
+          "completed_at": "2026-12-08T16:15:07Z"
+        }
+      ]
+    },
+    "small_run_publication": "Step12 failed; original run.json was not available at fixed 9a767849f46166091189a8cacd0e3821a5de0005. No original run manifest is fabricated. The required reader verifies the actual ZIP, signed producer request and job, real execution and unchanged original numerical source.",
+    "previous_actual": {
+      "commit": "cfcb7f9ff0a2e0c006ae7537ff22ea6dc1bac2c9",
+      "path": "results/runs/48046382703/extension-1-read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "bytes": 55697,
+      "sha256": "aeb892107690afb52e516a03000118edea1441e84e38b5216ba19ebb51d1bf0b"
+    },
+    "reader": [
+      "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+      "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+    ],
+    "same_archive_evidence": "Use the real 471 archive's binary64 material vectors; retain the original strict compatibility arithmetic and current prefix. Do not rename the old452 probe.",
+    "physical_stop_cause": "Pending actual readback; failure is not used as a convergence result."
+  },
+  "H080_657": {
+    "archive": {
+      "run_id": 48050986810,
+      "job_id": 147424426620,
+      "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+      "archive_id": 16187875568,
+      "archive_name": "q151-extension-48050986810-1-H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent",
+      "archive_bytes": 4339371,
+      "archive_sha256": "f51c5b109cfa513c020387d58b88fba90efd6bf5dd8ade55b95e127f5c1ead6e"
+    },
+    "official_artifact": {
+      "created_at": "2026-12-08T16:11:22Z",
+      "expires_at": "2026-12-13T16:11:21Z",
+      "expired": false
+    },
+    "actual_run": {
+      "path": "results/runs/48050986810/extension-1-H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent/run.json",
+      "bytes": 86398,
+      "sha256": "4b8d39cabba6a4a19fcf16fdfdcb2fdb5e396eb04fe8644b3ba264c6922ea62e",
+      "git_blob": "6e56e224704b93db77d7d9a8a87d548dbc4cbf37",
+      "ref": "9a767849f46166091189a8cacd0e3821a5de0005"
+    },
+    "actual_stop": {
+      "path": "results/runs/48050986810/extension-1-H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent/output/H080_sync90_middle_membrane_stop.json",
+      "bytes": 6190,
+      "sha256": "ff31d5983c54379296a4f0fc22ded41b2a9306f48c031e7d6faa7c1c09c05492",
+      "git_blob": "ad0f85defa4ac1f19f00c66099a02da0a16ed53f",
+      "ref": "948f2e2f496f61e484078f4775b8633ab8141711"
+    },
+    "stop_error": "TimeoutError",
+    "stop_message": "Saved chronological field or unfinished same-control candidate",
+    "reported_field": {
+      "path": "results/runs/48050986810/extension-1-H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent/output/middle_membrane_657/H080_sync90_measured_middle_membrane_space.json",
+      "bytes": 14674,
+      "sha256": "f6f6b839f28d74a31288dd6e02722fd002ab220545b7358470d227f8920154bd",
+      "git_blob": "fe103cda988416f692218a9161d79849fe5fcec3",
+      "ref": "948f2e2f496f61e484078f4775b8633ab8141711"
+    },
+    "reported_current": {
+      "x": "d70681b0fc979974c61f139f98485a36bc23a2120bc7fe456902d5ed7651dfa9",
+      "d": "288e0de0e87b1f58ea57ac427bca3332518b5b134d69916e78e356337aa3a941",
+      "projected_inf": 48.597569247757285,
+      "total_potential_J": 0.1907050395761787,
+      "source_rule": "g5t512_rect8"
+    },
+    "accepted_updates_reported": 11,
+    "independent_source_results": {},
+    "face_grids": {},
+    "arrays_and_unfinished_work": "The original 0469c139 reader through the actual e3229e5e entry must still verify the NPZs, current field and cursor. The 11 reported accepted iterations are not a stationarity or middle-space pass.",
+    "reader": [
+      "scripts/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+      "e3229e5ead5c8fbe7ee3364bdf0ec98ecf294f687726f680265a2e21d53cb875"
+    ]
+  },
+  "scientific_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02,
+    "unchanged": true,
+    "new_closed_gates": 0
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1156,
+    "sha256": "eb0c77c69a9835b89e2c4eb200dd83be6f088f811111c87c4ec5e88a1fd1c840",
+    "git_blob": "d319eefc0f98bd220786bae6cfc30bad1f363232"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147594782619,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T15:56:31.419319+00:00",
+    "private_completed_utc": "2026-12-08T15:56:36.921448+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T16:56:31.419Z",
+    "source": {
+      "ref": "dc316de8a599d4be419a5dc311b57fcc0ee66146",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-5-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "fa68a97873ef7b82466fab74a3ddf7cabd578f8260bb59b844e08a027332de3b"
+    },
+    "next_request_target_job_id": 147594782619,
+    "next_request_utc": "2026-12-08T16:36:00Z"
+  },
+  "native_environment": {
+    "last_attempt_utc": "2026-12-08T16:02:38Z",
+    "status": "unavailable"
+  },
+  "next": "Receive actual small results; use verified current field and saved material work for any physical continuation. Preserve accepted Q1–5 and the original seven local gaps plus the two required H080 neighbors."
+}

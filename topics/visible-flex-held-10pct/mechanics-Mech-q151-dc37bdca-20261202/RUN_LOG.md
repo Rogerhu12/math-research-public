@@ -117,3 +117,11 @@ H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，�
 实际历史parent八层根为native15761737653，和原四件H8备份不同。固定Git的原run4455 B/1e8b97fe…、cycle572929 B/3bfe259c…及原参数/实际root已核。新增标准库入口只在原run作用域访问这一注册的cycle.json；其他frame/数组anchor与archive仍用原路径，退出恢复回调，明确old_zip_recovered=false。
 
 后继outer7339 B/00f55599…直接调用原14979 B/11c966f9…的run，内参数仅允许真实continued_archive更新，CLI也保持原忽略返回值行为；pure9914 B/bee77307…分开核真实outer与原inner。六文件及空模板已交付，不改476正在运行的job，不运行空模板，不新增收敛声明。[完整来源](results/source_receipts/H080_return310_actual_native_cycle_and_future_source_wrapper_486_4f20805d.json)。H6原续算于14:39已Step7；规则第三次请求14:38获接受，新job147538797942尚待实际pull回执。
+
+## 487：接收471的两份真实材料归档
+
+H8软/同步657原job147424426620已结束，Step7在原guard报TimeoutError；数组、签名与小回执成功保存。ZIP16187875568为4339371 B/f51c5b10…；原报告14674 B/f6f6b839…记11受理步，当前投影余力48.59757仍未驻，独立源/面为空。这仅是待原pure核数组与游标的实录，不关闭原中面门。
+
+H4同步返105原job147424426625已完成数组保存，ZIP16187236809为3752034 B/4a0bcd3d…；Step12失败，原run.json尚未上主线，不能伪造其清单或以退出状态推断新场。现将两个真实档绑定已存原纯读：H4用同档binary64证据和原26步前驱，H8用原657接收器。均零新增材料积分/平衡计算，下一物理续算待实收保存工作。[本次来源](results/source_receipts/two_actual_471_material_archives_and_original_readbacks_487_4f20805d.json)。
+
+15:19读取API触发primary限流，15:26退避探测仍403，15:36恢复；两个公开网页备用读取未取得正文，未引用其为结果。规则第五次实际双pull于15:56:31.419319/15:56:36.921448 UTC完成，三README不变。原生终端16:02:38仍不可用，继续Actions与小文本。

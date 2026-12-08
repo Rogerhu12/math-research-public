@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-657-membrane-field-and-original-work-after-471",
+  "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.json",
+    "--plan-sha256",
+    "dfe59fd3fc7232c430892c71f61062a905c3b407133db57550c02a37b7dacc4e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

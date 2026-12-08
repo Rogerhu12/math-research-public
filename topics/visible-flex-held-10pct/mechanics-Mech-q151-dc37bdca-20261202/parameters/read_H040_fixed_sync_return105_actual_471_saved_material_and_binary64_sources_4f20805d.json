@@ -1,0 +1,53 @@
+{
+  "producer": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_fixed_sync_return105_resume_26_accepted_material_steps_and_726_uniform_tiles_4f20805d.json",
+    "6a5e022c522ac301d30ef1b285120f5e58e3469c1dbdf58e032a9014b1eb3874"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_fixed_sync_return105_resume_26_accepted_material_steps_and_726_uniform_tiles_4f20805d_job.json",
+    "23ee5be875b75b90da32adc709d6fc7e256437a2b5b597f08ba4944572612800"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "cfcb7f9ff0a2e0c006ae7537ff22ea6dc1bac2c9",
+    "path": "results/runs/48046382703/extension-1-read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 55697,
+    "sha256": "aeb892107690afb52e516a03000118edea1441e84e38b5216ba19ebb51d1bf0b"
+  },
+  "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+  "run_id": 48050986810,
+  "job_id": 147424426625,
+  "archive": {
+    "run_id": 48050986810,
+    "job_id": 147424426625,
+    "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+    "archive_id": 16187236809,
+    "archive_name": "q151-extension-48050986810-1-H040-fixed-sync-return105-from-26-accepted-steps-and-726-tiles",
+    "archive_bytes": 3752034,
+    "archive_sha256": "4a0bcd3d5779ddf93fc20511deaa9abb5ef2f1397d169eba8f11ce5139269627"
+  },
+  "schema": "q151-return105-continuation-with-same-archive-target-evidence-v1",
+  "entry": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "compatibility_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.py",
+    "bfb3ae94e4e6b77449f3f8c035f10b1078ded8ac296fc740dbc39ef613786cd7"
+  ]
+}
