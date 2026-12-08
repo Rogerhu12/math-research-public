@@ -1,0 +1,68 @@
+name: Measure the supported potential error on two complete physical pressures
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-local-potential.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171757146
+          name: complete-wide-south-conormal-48171757146
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48173056938
+          name: reconstructed-north-conormal-48173056938
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163368834
+          name: physical-north-conormal-48163368834
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/north-trial
+      - name: Charge the supported potential on each original trial
+        run: |
+          mkdir -p "$RUNNER_TEMP/result"
+          source_file=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_local_potential_witness.py
+          python "$source_file" south "$RUNNER_TEMP/bank" "$RUNNER_TEMP/south/south-wide-pressure-355.npz" "$RUNNER_TEMP/south/wide-trial-355.npz" "$RUNNER_TEMP/result/south-price.json"
+          python "$source_file" north "$RUNNER_TEMP/bank" "$RUNNER_TEMP/north/north-wide-pressure-355.npz" "$RUNNER_TEMP/north-trial/north-turn-trial-fields.npz" "$RUNNER_TEMP/result/north-price.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: supported-cap-potential-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
