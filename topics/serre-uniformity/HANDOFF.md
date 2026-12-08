@@ -35,3 +35,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 本次实际同步：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
 
 当前继续：同一原曲线的真实类群角色、二次合域及正接触消费者；任大D/U、全部原分母、孤立大p和指定Mordell纤维的统一秩输入仍未付。完整边界见open.md/GAPS.md；子代理仅冻结正文，root串行合入main。不以子族或阶段结果收尾。
+
+## 本次完成：quadraticspan
+
+**R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations**（已证明）：[完整证明](results/R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations.md)。原J非有理立方时，令A为全部非三倍J估值支持（含pole），W(L)由实际整组Pk≥L的二次角色生成。每δ∈W(L)去1/χ−3，哪怕实域或非实际商域，均有效满足L²≪ε(DA)^(3/4+ε)；A≤L^η时D≥cL^(4+c′)。原三分点迹检测与全部pole联合计数去掉域数及各Ki判别式代价。真邻居角色若在固定F0中有关系，必须H0∏p≥cL^(4+c′)，故相当大素无≤4关系、深h无≤4h关系。非整输入删最大素（有二层可保留）后全部复合邻居在同一Mordell曲线上非挠，给1+t+C(t,2)及t≤4时2^t真实独立方向；任大A、长关系及秩上界仍留。
+
+全文与实际Mordell母式已核；原非实六阶角色比较的已发表显式公式已回到Thorner–Zaman Lemma2.1核对，变导子与pole误差保持完整原量词。global/kummer/height对正文独立核对通过；不引入统一秩上界。
+
+本次实际同步：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
+
+当前继续：同一原曲线的真实类群角色、二次合域及正接触消费者；任大D/U、全部原分母、孤立大p和指定Mordell纤维的统一秩输入仍未付。完整边界见open.md/GAPS.md；子代理仅冻结正文，root串行合入main。不以子族或阶段结果收尾。

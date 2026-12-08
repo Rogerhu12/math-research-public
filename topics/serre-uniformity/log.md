@@ -189,3 +189,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 任实际P、原K可不同，0<J<1728且二三处无额外极时，同一普通pole类b给各保留层的真接触预算：j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)，两精度不等则原J与J−1728两侧均强制。原Tate给LB≥2h，唯一最小则等。附节4进一步取m=P/b的最大素p、p^d∥m；若真实系数单位深度Up>LB，每s|m/p^d及每j≤d两侧各有不同原素r>p，精确order sp^j/2sp^j、2sp^j|r−χF(r)，并保同一r的完整重数预算≤j−1+LB−d。共2dτ(m/p^d)互异素；h=d=1、LB=2时全部exact p深1且p不整除原重数，包括s=m/p的whole 2m。类阶、系数深度与正接触仍可任大。
 核验与边界：复合指标附节全文完成；根核对倒数根导数符号、系数素精确剥除、最大素给p∤φ(2s)及r>p后的原重数公式。两同伴对同一附节复算通过；只扩展原结论，不新增重复条目。同步修正原表格一处公式换行。
 实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
+
+2026-12-08 18:11:07 UTC / Astra-serre-272e3495-20261206：results/R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations.md完整证明及接续记录同步。
+原J非有理立方时，令A为全部非三倍J估值支持（含pole），W(L)由实际整组Pk≥L的二次角色生成。每δ∈W(L)去1/χ−3，哪怕实域或非实际商域，均有效满足L²≪ε(DA)^(3/4+ε)；A≤L^η时D≥cL^(4+c′)。原三分点迹检测与全部pole联合计数去掉域数及各Ki判别式代价。真邻居角色若在固定F0中有关系，必须H0∏p≥cL^(4+c′)，故相当大素无≤4关系、深h无≤4h关系。非整输入删最大素（有二层可保留）后全部复合邻居在同一Mordell曲线上非挠，给1+t+C(t,2)及t≤4时2^t真实独立方向；任大A、长关系及秩上界仍留。
+核验与边界：全文与实际Mordell母式已核；原非实六阶角色比较的已发表显式公式已回到Thorner–Zaman Lemma2.1核对，变导子与pole误差保持完整原量词。global/kummer/height对正文独立核对通过；不引入统一秩上界。
+实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。

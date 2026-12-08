@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations**（已证明）：[完整证明](results/R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations.md)。原J非有理立方时，令A为全部非三倍J估值支持（含pole），W(L)由实际整组Pk≥L的二次角色生成。每δ∈W(L)去1/χ−3，哪怕实域或非实际商域，均有效满足L²≪ε(DA)^(3/4+ε)；A≤L^η时D≥cL^(4+c′)。原三分点迹检测与全部pole联合计数去掉域数及各Ki判别式代价。真邻居角色若在固定F0中有关系，必须H0∏p≥cL^(4+c′)，故相当大素无≤4关系、深h无≤4h关系。非整输入删最大素（有二层可保留）后全部复合邻居在同一Mordell曲线上非挠，给1+t+C(t,2)及t≤4时2^t真实独立方向；任大A、长关系及秩上界仍留。
+
 - **R2119-the-order-of-a-split-prime-above-two-or-three-in-any-actual-cartan-quotient-field**（已证明）：[完整证明](results/R2119-the-order-of-a-split-prime-above-two-or-three-in-any-actual-cartan-quotient-field.md)。任非CM原E、任p>37及真实K，无U/V/整性/分母条件：若2或3在K split，其上普通理想类阶只能1或≥5。主2仅−7，主3仅−8/−11；二三皆裂时两类均阶≥5。任真split q的主幂使同一个好Frob整数的T12e−T12被全P⁺整除，实际pole只安全加入(q−1)²。范数关系穷尽e≤4后六核心域23/31/59/83/107/308由精确整数证书全排，107残313因split再排。任分母J=1728±23(a/b)²且a,b奇得全p>37满；结合Watkins已发表h2完整表与旧R119/R2097，任原K普通类数2亦全排。更大类阶仍开放。
 
 - **R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts**（已证明）：[完整证明](results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md)。任实际P、原K可不同，0<J<1728且二三处无额外极时，同一普通pole类b给各保留层的真接触预算：j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)，两精度不等则原J与J−1728两侧均强制。原Tate给LB≥2h，唯一最小则等。附节4进一步取m=P/b的最大素p、p^d∥m；若真实系数单位深度Up>LB，每s|m/p^d及每j≤d两侧各有不同原素r>p，精确order sp^j/2sp^j、2sp^j|r−χF(r)，并保同一r的完整重数预算≤j−1+LB−d。共2dτ(m/p^d)互异素；h=d=1、LB=2时全部exact p深1且p不整除原重数，包括s=m/p的whole 2m。类阶、系数深度与正接触仍可任大。
