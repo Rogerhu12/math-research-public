@@ -1,0 +1,86 @@
+name: Measure the explicit parameter family and its complete low adjoints
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-explicit-family-derivative.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          path: ${{ runner.temp }}/data/frames
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47926965414
+          artifact-ids: '16107957679'
+          path: ${{ runner.temp }}/data/particular
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47997931151
+          artifact-ids: '16139877506'
+          path: ${{ runner.temp }}/data/corrections
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_explicit_family_tangent.py "$RUNNER_TEMP/data"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: explicit-control-rows-${{ github.run_id }}
+          path: ${{ runner.temp }}/data/explicit-control-jet-rows.npz
+          retention-days: 2
+          if-no-files-found: error
+
+  peaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48051221793
+          artifact-ids: '16163808459'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_two_low_riesz_fields.py "$RUNNER_TEMP/cells"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-low-riesz-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/cells/full-adjoint-riesz-fields.npz
+          if-no-files-found: error
+          retention-days: 2
