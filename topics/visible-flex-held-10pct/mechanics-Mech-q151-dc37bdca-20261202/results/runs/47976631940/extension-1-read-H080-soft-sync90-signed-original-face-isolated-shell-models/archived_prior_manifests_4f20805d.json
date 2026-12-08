@@ -1,0 +1,8 @@
+{
+  "source_commit": "5ebe20f39823490d1f31ed5fca02d03fa8a27d1c",
+  "retained_current_manifest": "results/runs/47976631940/extension-1-read-H080-soft-sync90-signed-original-face-isolated-shell-models/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2265,
+  "tracked_directory_before_bytes": 199109707,
+  "registry_sha256": "5cd3e14712be6ff4b97ea8dc51b0a80e2a673ee84a5007b1dfd35dfb2232d58d"
+}
