@@ -37,3 +37,11 @@
 六个真实分支的全部相对符号归为一个固定六次数域的整数迹。通常主部无限迫同一整数序列在普通与惰素分别被平方与立方整除；六分支的真实 Hasse 商和共同 Frobenius 系数均确定。无穷次失败尚未证。[完整证明](results/R1333-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md)。
 
 实际同步：2026-12-08 01:54:39 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **73ffb9f9cda144809c40bdf4f9c24d2483dc9ae2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 补齐高斯参考的可复现证书
+
+实际同步：2026-12-08 02:05:28 UTC，Actions run 47967929147（job 147146324007）在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0769f9cdd11cfb84ddf124e586a2797dd40be19**；相对前次已读 73ffb9f9cda144809c40bdf4f9c24d2483dc9ae2，根 README 与本课题 README diff 均为空。
+
+新脚本 [certify_a102_actual_conductor.py](scripts/certify_a102_actual_conductor.py) 已在同一 run 实际成功执行，纯整数区间及完整尾项证明实际导子 665856 的两种符号表达式均正；完整算法证明、输出区间与源码/系数哈希已补入 [R1331 源稿](notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。原多导子脚本仍在失效终端的保存稿中，没有用摘要冒充恢复。新增 .github/workflows/rank2-sha-certify-a102.yml 是此次已授权计算的只读执行入口。
+
+R1331、R1334–R1338 全文已逐项核对，R1339 真实相对晶体 Frobenius 的两整列与完整两位迹也已核对，正接续正式登记。原主目标仍缺跨无穷研究素数的整分子非零；有限角色单位的全局二阶导数与原秩二曲线的扭曲分支必须区别。
