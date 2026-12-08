@@ -1,4 +1,4 @@
-name: larger-6b811939-admin6-native-restore
+name: larger-6b811939-admin19-native-restore
 on:
   push:
     branches: [main]
@@ -47,7 +47,7 @@ jobs:
         run: |
           set -euo pipefail
           git clone --filter=blob:none --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin6-repo"
-      - name: Fetch and verify the five immutable pure source programs
+      - name: Fetch and verify the six immutable pure source programs
         shell: python
         run: |
           import base64, hashlib, json, os, pathlib, urllib.request
@@ -56,7 +56,8 @@ jobs:
                   ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292),
                   ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829),
                   ('admin3-native.cjs','e96f7ff0cf695734264f5955260b277937df1e2e',10757),
-                  ('admin17-native.cjs','4ac9e36643d69aeedc74829ddd14b73d5e032441',18194)]
+                  ('admin17-native.cjs','4ac9e36643d69aeedc74829ddd14b73d5e032441',18194),
+                  ('admin19-native.cjs','b8e695133e2f4fc13077daacb691a83316d11fe3',12711)]
           for name, oid, size in jobs:
               req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
                   headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
@@ -68,7 +69,7 @@ jobs:
               with (root/name).open('xb') as target:
                   target.write(data)
               print(name, size, oid)
-      - name: Preload exact small source objects for both immutable audits
+      - name: Preload exact small source objects for three immutable audits
         shell: python
         run: |
           import hashlib, json, os, pathlib, re, subprocess, urllib.request
@@ -87,7 +88,8 @@ jobs:
           identities = {}
           total_paths = 0
           snapshots = [('d7678d9a947e61a9208d8de740e89cc00ab03f8b','admin3-audit-metadata.json'),
-                       ('f4ca9e48d154f918991f2b918eb95ea07d9ba18b','admin17-audit-metadata.json')]
+                       ('f4ca9e48d154f918991f2b918eb95ea07d9ba18b','admin17-audit-metadata.json'),
+                       ('5faa54b4ecd4dabe7c1029b2e9bd8e97a930e2d9','admin19-audit-metadata.json')]
           for snap, target_name in snapshots:
               root_tree = get('git/commits/'+snap)['tree']['sha']
               def directory(parts):
@@ -149,9 +151,9 @@ jobs:
           if result.returncode:
               print(result.stderr.decode(errors='replace')[-4000:])
               raise SystemExit(result.returncode)
-          print('Exact small-code preload',total_paths,'paths across two snapshots',len(identities),'objects',sum(identities.values()),'bytes')
-      - name: Complete seventeen-schema restoration and both full consumer-source audits
+          print('Exact small-code preload',total_paths,'paths across three snapshots',len(identities),'objects',sum(identities.values()),'bytes')
+      - name: Complete nineteen-schema restoration and all three full consumer-source audits
         shell: bash
         run: |
           set -euo pipefail
-          node "$RUNNER_TEMP/admin17-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs" "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin3-audit-metadata.json" "$RUNNER_TEMP/admin17-audit-metadata.json"
+          node "$RUNNER_TEMP/admin19-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs" "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin17-native.cjs" "$RUNNER_TEMP/admin3-audit-metadata.json" "$RUNNER_TEMP/admin17-audit-metadata.json" "$RUNNER_TEMP/admin19-audit-metadata.json"
