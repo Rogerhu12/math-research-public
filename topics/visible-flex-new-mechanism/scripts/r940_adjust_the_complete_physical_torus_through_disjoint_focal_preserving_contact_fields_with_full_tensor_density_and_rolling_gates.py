@@ -22,6 +22,7 @@ class Scene:
         self.parent=parent.Registered(shape,data)
         self.q=data['common_coeff']/int(data['unit'])
         self.extrema=data['material_time_extrema']
+        self.initial_shift=data['density_shifts']
         pressure=np.sqrt(np.sum(data['candidate_world_load']**2,axis=(0,2)))
         dual=data['candidate_sites'][np.argsort(-pressure)]
         points=list(self.extrema[:,:][np.argsort(-search.scattered(self.raw,self.parent,np.zeros((mat.NT,mat.NX,mat.NY,2)),self.q,self.extrema)),1:])
@@ -77,12 +78,22 @@ class Samples:
                 out.append(field.apply(W,dz))
         return np.stack(out,axis=1)
 
-def periodic_measure(st,c,n,m,translate=None):
+def periodic_measure(st,c,n,m,translate=None,limits=None):
     obj=object.__new__(post.Measures);obj.hs=st.hs
     obj.P=[post.adj.Periods(w[:,1:3].reshape(n,m,2,3)) for w in st.six(c)]
     if translate is None:translate=np.zeros((mat.NT,2))
-    b=obj.translate(mat.TIME,translate,12,40)
-    return obj,b
+    candidate=obj.translate(mat.TIME,translate,12,40)
+    if limits is None:return obj,candidate
+    # The previous lift remains admissible for the same physical object.
+    # An L2-optimal shift alone may raise the separate log-density maximum.
+    offers=[]
+    for alpha in (0.,1.,.5,.25,.75):
+        shift=translate+alpha*(candidate-translate)
+        d=obj.price(mat.TIME,shift,12,40)
+        violations=max(0.,(d['value']-limits['value'])/3e-6-1,
+            (d['peak_true_mesh_log_range']-limits['peak_true_mesh_log_range'])/.00012-1)
+        offers.append((violations,d['value'],alpha,shift))
+    return obj,min(offers,key=lambda z:z[:3])[3]
 
 def normal(W):
     T=W[:,1:3];C=T@T.swapaxes(1,2);inv=np.linalg.inv(C)
@@ -260,6 +271,51 @@ def cloud(labels,base):
     off=np.stack((dx.ravel(),du.ravel()),axis=1)
     return np.unique(np.vstack((base,(labels[:,None,:]+off[None]).reshape(-1,2)%1)),axis=0)
 
+def untouched_witness(st):
+    """Two unmodified material jets give a lower bound for EVERY shared SPD.
+    This is a numerical witness on the returned field at the named true labels.
+    The source registration is held fixed, the physical control sizes are free.
+    """
+    nt,npnt=len(st.hs),len(st.x)
+    margin=np.empty((nt,npnt));G=[]
+    for i,(h,W) in enumerate(zip(st.hs,st.src)):
+        anchor,r,_=st.scene.anchors(float(h))
+        dist=np.linalg.norm(W[:,None,0,:]-anchor[None,:,0,:],axis=2)
+        margin[i]=(dist-r[None]).min(axis=1)
+        T=W[:,1:3]
+        G.append(T@T.swapaxes(-1,-2))
+    g=np.asarray(G)
+    # A generalized positive eigenvalue ratio is unchanged by a common basis.
+    chol=np.linalg.cholesky(g)
+    whiten=np.linalg.inv(chol)
+    best=np.full(npnt,-1.);pair=np.full((npnt,2),-1,dtype=int)
+    for i in range(nt-1):
+        for j in range(i+1,nt):
+            ids=np.flatnonzero((margin[i]>1e-7)&(margin[j]>1e-7))
+            if not len(ids):continue
+            A=whiten[i,ids]@g[j,ids]@whiten[i,ids].swapaxes(1,2)
+            d=(A[:,0,0]-A[:,1,1])*.5
+            hi=(A[:,0,0]+A[:,1,1])*.5+np.hypot(d,(A[:,0,1]+A[:,1,0])*.5)
+            lo=np.linalg.det(A)/hi
+            score=np.maximum(np.log(hi),-np.log(lo))
+            take=score>best[ids]
+            use=ids[take];best[use]=score[take];pair[use]=[i,j]
+    if best.max()<0:raise ArithmeticError('no jointly untouched labels')
+    ind=int(np.argmax(best));i,j=pair[ind]
+    C=whiten[i,ind]@g[j,ind]@whiten[i,ind].T
+    value,vec=np.linalg.eigh(C)
+    k=int(np.argmax(abs(np.log(value))))
+    v=whiten[i,ind].T@vec[:,k];v/=np.linalg.norm(v)
+    a,b=(float(v@g[t,ind]@v) for t in (i,j))
+    actual=max(a/b,b/a)
+    if abs(np.log(actual)-best[ind])>2e-8:raise ArithmeticError('pair certificate direction')
+    summary=dict(material=st.x[ind].tolist(),phase=st.hs[pair[ind]].tolist(),
+        margins=margin[[i,j],ind].tolist(),unit_material_direction=v.tolist(),
+        directional_squared_lengths=[a,b],any_shared_spd_log_lower=.5*np.log(actual),
+        any_shared_relative_gram_lower=(actual-1)/(actual+1),
+        available_labels=int(np.sum(best>=0)))
+    return summary,best,pair
+
 def stats(w):
     p=w.H;s=np.sqrt(np.linalg.det(p))
     return [np.log(p[0,0]/s),p[0,1]/s,np.log(w.density.mean())]
@@ -289,9 +345,10 @@ def main():
     heldgeo=Samples(scene,held.hs,cloud(scene.sites,chart.grid(135,49)))
     heldmeas=Samples(scene,held.hs,chart.grid(93,47))
     fine=Samples(scene,np.linspace(0.,.7,81),(chart.grid(113,47)+[.313/113,.411/47])%1)
+    untouched,per_label,pair_labels=untouched_witness(fine)
     numerical,check=fd(scene,smallgeo)
     old=act.geo(heldgeo.six(a));geo=old
-    hm,shift=periodic_measure(heldmeas,a,93,47);den=hm.price(mat.TIME,shift,12,40);den0=den
+    hm,shift=periodic_measure(heldmeas,a,93,47,scene.initial_shift);den=hm.price(mat.TIME,shift,12,40);den0=den
     keep_area=np.ptp([stats(p) for p in hm.P],axis=0)
     base_score=fine.tensor(a,q);centers=search.peaks(fine,base_score,18)
     zz,vv,bb=search.refine(scene.raw,scene,blank(),q,centers)
@@ -301,7 +358,7 @@ def main():
     controls,center_fit_error=fit_center_grams(scene,q);seed_trials=[]
     for scale in (1.,.52,.25,.115,.052,.021):
         ac=scale*controls;scene.coefficient=ac
-        gg=act.geo(heldgeo.six(ac));dd,ss=periodic_measure(heldmeas,ac,93,47,shift)
+        gg=act.geo(heldgeo.six(ac));dd,ss=periodic_measure(heldmeas,ac,93,47,shift,den)
         den_s=dd.price(mat.TIME,ss,12,40)
         mm=mat.mark(scene,blank())[0]
         rough=float(held.tensor(ac,q).max())
@@ -345,7 +402,7 @@ def main():
             mark=mat.mark(scene,blank())[0]
             if gap<needed or mark<.3*gg['diameters'][0] or gg['diameters'][1]<=gg['diameters'][0]:
                 rec['attempts'].append([scale,'complete shell',gap,mark]);continue
-            mm,sh=periodic_measure(heldmeas,ac,93,47,shift)
+            mm,sh=periodic_measure(heldmeas,ac,93,47,shift,den)
             sp=np.ptp([stats(p) for p in mm.P],axis=0)
             dd=mm.price(mat.TIME,sh,12,40)
             if (np.any(sp>keep_area+6e-5) or dd['value']>den['value']+3e-6 or
@@ -375,7 +432,7 @@ def main():
     for h in hh:
         W,r,f=scene.anchors(float(h));cc.append(patch.inspect_centers(W,mat.at(a,h)*f[:,None]))
     final_mark,pair=mat.mark(scene,blank())
-    result=dict(centers=k,exact_target_fit_error_at_anchors=center_fit_error,price_of_analytic_anchor_target=seed_trials,nonzero_validation=numerical,six_direction_fd=check,initial_peak=first_peak,
+    result=dict(shared_metric_lower_on_unchanged_labels=untouched,centers=k,exact_target_fit_error_at_anchors=center_fit_error,price_of_analytic_anchor_target=seed_trials,nonzero_validation=numerical,six_direction_fd=check,initial_peak=first_peak,
         selected_peak=peak,held81_peak=float(fine.tensor(a,q).max()),initial_held_geometry=old,final_held_geometry=geo,
         independent_65_geometry=ag,independent_65_margin=parent.gap(ag),initial_positive_density=den0,final_positive_density=den,
         independent_four_bandwidths=density,period_area_spans=np.ptp([stats(p) for p in mu.P],axis=0).tolist(),
@@ -383,6 +440,7 @@ def main():
         all_time_ambient_lipschitz_envelope=scene.all_time_lipschitz(a),
         maximum_anchor_errors={k:float(max(v[k] for v in cc)) for k in ('position','normal','full_world_shape','changed_gram')})
     np.savez_compressed('whole-torus-after-focal-preserving-contact-field-updates.npz',six=out,phase=ht,
+        untouched_material=fine.x,untouched_time=fine.hs,untouched_log_pair_diameter=per_label,untouched_time_pair=pair_labels,
         material_sites=scene.sites,contact_controls=a,time_knots=mat.TIME,common_coeff=np.rint(mat.Q*q).astype(np.int64),
         unit=mat.Q,common_metric=H.reshape(96,32,2,2),history=np.asarray(history),time_material_extrema=contacts)
     with open('true-complete-shell-tensor-and-moving-contact-shape-response.json','w') as f:json.dump(dict(summary=result,iterations=logs),f)
