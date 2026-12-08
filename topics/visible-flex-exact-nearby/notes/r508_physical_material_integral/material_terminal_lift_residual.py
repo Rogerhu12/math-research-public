@@ -73,7 +73,7 @@ class Energy(Meridian):
         X=(row(x,self.diff)-row(x,self.add))*(4.5*self.i*self.j)+mass(v)
         return mass(d),S,X
 
-def design(cells,E,p,left,right,all_traces=False):
+def design(cells,E,p,left,right,all_traces=False,with_schur=False):
     L,R=cells[0][0],cells[-1][1];n=E.m+1
     k=np.zeros(((p+1)*n,(p+1)*n))
     nodes,weights=leggauss(p+3)
@@ -92,7 +92,12 @@ def design(cells,E,p,left,right,all_traces=False):
         z=np.zeros((p+1,n));z[0,left]=1 if left==0 else np.sqrt(2.)
         if right>=0:z[-1,right]=1 if right==0 else np.sqrt(2.)
     z[1:-1]=solve(k[n:-n,n:-n],-k[n:-n,:n]@z[0]-k[n:-n,-n:]@z[-1],assume_a='sym').reshape(z[1:-1].shape)
-    return [Ball(y.copy()) for y in z]
+    trial=[Ball(y.copy()) for y in z]
+    if with_schur:
+        if not all_traces:raise ValueError('complete traces required')
+        zz=z.reshape(((p+1)*n,2*n));S=-np.vstack((k[:n]@zz,k[-n:]@zz))/np.tile(E.sqrtT,2)[:,None]
+        return trial,(S+S.T)*.5
+    return trial
 
 def norm(a):return float(np.sqrt(np.sum(a.mag()**2))*(1+(np.size(a.c)+10)*EPS)+1e-185)
 def extension(cells,U):
@@ -110,15 +115,22 @@ def extension(cells,U):
     return ((interior+outside)*(1+60*EPS))**.5*(1+8*EPS)
 
 
-def measured(cells,E,U,local=None,calibration=None):
+def measured(cells,E,U,local=None,calibration=None,pieces=None):
     p=len(U)-1;n=E.m+1
     L,R=cells[0][0],cells[-1][1];T=Ball(R)-L
     du=[(U[j+1]-U[j])*p/T for j in range(p)];carry=Ball(np.zeros_like(U[0].c));prior=0.
     records=[];mean=Ball(np.zeros_like(U[0].c));freq=3*np.arange(n);modelprior=0.;modelcost=0.
     if U[0].c.ndim==2:freq=freq[:,None]
+    part_index=-1;end=L
     for l,r,e,s in cells:
+        if pieces is not None and l==end:
+            part_index+=1;start,end,U=pieces[part_index]
+            if start!=l:raise ValueError('disconnected frozen trial')
+            du=[(U[j+1]-U[j])*p/(Ball(end)-start) for j in range(p)]
         if local is not None:e=[(x+y)*(1+10*EPS) for x,y in zip(e,local(l,r))]
-        h=Ball(r)-l;v=restrict(U,l,r,L,R);d=restrict(du,l,r,L,R)
+        L0,R0=(L,R) if pieces is None else (start,end)
+        if not L0<=l<r<=R0:raise ValueError('bank straddles trial member')
+        h=Ball(r)-l;v=restrict(U,l,r,L0,R0);d=restrict(du,l,r,L0,R0)
         matrices=[]
         for i in range(4):
             s0,s1,s2,s3=[Ball(s[:,i1,:]) for i1 in range(4)]
