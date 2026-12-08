@@ -157,3 +157,5 @@
 - 2026-12-08 13:46 UTC，D，新等面积闭环单材图的显式张量在全时空满足 0.52g≺G≺1.48g。13908真剩余地址展开42900次，遗留0。48073466749/J147502160476/A16172517856。[证明](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)
 
 2026-12-08 13:52:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新完整C²标量正流源保实际父生成函数，1156真高度列与真正材料图/径密同解；真群有限变化入所有焦/球门，坏输入先独立恢复后自动转共同步。另修恢复交换报告零松弛常量，原运行不重。下一仅接Q64真实细分末件，保持腰参固定子族的适用范围。
+
+- 2026-12-08 13:52 UTC，B，谱高度实际球的极盘恢复径规；.012实芯/.046外缝、全临界材料连过渡|κ|<.402968，873? 实为890287全行中78368重置。两全PDE价.125230092644/.125184888557。48074595357/J147506094863/A16173637426。[连续证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)

@@ -208,3 +208,5 @@
 - [带严格连续厚度与两项大幅终差的逐相等面积实体](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)。原像任意重标强迫至少19.5310 ppm；新实体全时reach≥.94819989226。
 
 - [守两标的精确面积二式配准](results/R940-exact-area-registration-preserves-both-marked-points-but-the-harmonic-periods-of-the-complete-rescaled-torus-still-require-a-physical-change.md)仍被真实两周期排至任GL₂Z ε>27.1555ppm。
+
+- [真实非平径规极盘、正宽转换环的全材料有向曲率/支撑/直径与整球重计](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)，48074595357/A16173637426。

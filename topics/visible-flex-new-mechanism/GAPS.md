@@ -54,7 +54,7 @@
 
 ## 2026-12-08 完整静球与全时运动
 
-双倾整物的890287真足已修至双焦det余2e−5。再由真Green配准的谱高度预测做一单正流物步，两完整Q2价降为.12523009/.12518489、det余1.93e−5。全域对数密度RMS .2313，冻结g及连续管仍欠。[单场实步](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md) · [指数流三自由度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
+单正流实物已补入真非平径规极盘。全部ρ≤.046连过渡已严证|κ|<.402968、内偏支撑>.37536；890287足双焦det余1.93e−5。两完整Q2价.12523009/.12518489。剩余软环须实现同一径规并付全体连续管。[真实整物与有向证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md) · [全闭球谱高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
 
 原18冻肩物已由有向弦/径严排。19物的五个全闭价均降。放宽同一物的真极区到.00060后，两条真实裁截线拟合的35841/98817维全域价为.12762185/.12763329；.030高度步虽降两价，真径窗空。带全足焦/径、七高度系数的原生续程只恢复已存双PDE。裸原极帽全角双焦已证|κ|<.90，世界变形后的全管及冻结同g仍开。 [有向18/19对照](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md) · [拟合双价与工件](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)
 
@@ -79,6 +79,8 @@
 静态几何的全域目标是所有非轴面积矩为零；沿有界管、直径的序列使它趋零可抽出一个固定旋转度量。恰当规范和进一步正则紧性仍须付。带符号真Gauss图给每个非恒对数密度谐系数，热核给整个未算角谱的明确余量。具几何余的自由极域可造真球片，其面积矩一阶矩阵等于正Gram乘真实非零曲率；有限个局部校正不保证全阶可达。面片在双弱座、凸腰与连续裸管下允许 $d=9.62$；新的全场尚须连续裸管与精确同度量的同一个实现。[五动两个真网和首次实物下降](results/R940-two-finer-whole-sphere-registrations-admit-one-real-five-phase-physical-descent-and-a-verified-static-two-pole-shape-load.md) · [十七整图双曲率交叉价](results/R940-the-stored-static-and-moving-sphere-maps-have-independent-signed-Gauss-and-true-shape-operator-log-metric-prices.md) · [20步父真静球下降](results/R940-the-two-pole-Mobius-map-inside-positive-spherical-faces-and-ten-independent-physical-orbit-budgets-give-a-real-static-area-descent.md) · [26步父的重新求图与准确物理载荷](results/R940-the-twenty-six-step-physical-sphere-has-two-actual-polar-area-loads-with-an-exact-raw-material-scatter-and-an-independent-forward-Poisson-audit.md) · [真曲率矩和可认证的全角对数尾](results/R940-the-physical-Gauss-map-prices-every-nonconstant-log-metric-mode-and-a-finite-heat-weighted-spectrum-controls-the-uniform-relative-error.md) · [真实球片和有限矩一阶改形](results/R940-a-small-real-umbilic-patch-can-be-built-inside-a-thick-free-carrier-and-gives-an-explicit-first-order-control-of-finitely-many-global-area-moments.md)
 
 在同一正定指数流下，所有横截闭球都能用一个物理高度和一张材料配准图完整表示。配准与目标度量固定时，高度由单调谱根逐点唯一确定；零误差仍须全域一阶等式、正则性与连续管。独立的 .9482 有理环面在其原材图中，两端分别放开任意环境仿射后仍由 3072 个有向切足给共同误差下界 .095499926。该下界随实际物形和注册而变。[闭球谱根与 ppm 窗](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md) · [两状态仿射切空间](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)
+
+另一条等面积闭环面实物现对一个显式固定正定 $g$ 已给同一完整时间和材料域的 $.52g\prec G_t\prec1.48g$，42900个最后细胞全通过；距1ppm仍甚远。此前原材图和原五步物的数值门各属原对象。[同一完整材图的固定张量](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)
 
 ### 此前全局判据与工件
 
