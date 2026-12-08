@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1322（导子三的原 Heegner 归位与完整第一壳）**。原导子三环面上的两张测试映射经完整局部投影返回原比值的三分之一，并给非极大 CM 点全部首壳的模三位公式。原通常主部的非零判据仍未在无穷素数上闭合。[完整证明](results/R1322-the-conductor-three-heegner-return-and-the-full-nonmaximal-first-shell.md)。
+
 - **R1321（普通 Heegner 商的零权函数与 CM 特征）**。同一原商导数是完整 Igusa 零权亚纯函数在原 CM 点的值，真实 Hom 特征与张量分量均确定。全尖点芽含无穷维固定对数，单个原 CM 值的算术比较仍开。[完整证明](results/R1321-the-ordinary-heegner-quotient-as-a-weight-zero-function-and-its-cm-character.md)。
 
 - **R1320（水平三同源分支与权十四全局向量）**。完整水平三同源分支的原 CM 主部差为零，而所得全局权十四形式在充分大惰素处非零。指定原系数的非零仍未由全局非零推出。[完整证明](results/R1320-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md)。
