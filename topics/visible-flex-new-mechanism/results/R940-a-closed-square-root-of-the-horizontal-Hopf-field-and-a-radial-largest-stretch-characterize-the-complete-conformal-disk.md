@@ -45,3 +45,9 @@ $$
  \epsilon\ \ge\ \frac{2m_\gamma}{1+2m_\gamma}.
 $$
 Exactly compatible horizontal maps have even winding at every isolated zero enclosed by such a contour. In particular an odd isolated conformal point of a generic projected map must be resolved by changing $P$ or the candidate isothermal chart. Even winding alone gives neither a differentiable branch across all zeros nor a closed primitive. All these finite bounds apply to the specified horizontal map and chart. They do not obstruct a solver that also changes them.
+
+## The other extrema required by the saddle pole
+
+For the cylinder registration above, $H=-a/(2z)$ winds $-1$ around any positively oriented collar circle and $q=H^2$ winds $-2$. If the protected inner cap is the genuine Enneper disk with $Y=Y_0+A(u^2-v^2)$, $A\ne0$, then on its boundary $H=Az$ has winding $+1$ and $q$ has winding $+2$. The annular transition therefore carries degree $-4$ for its horizontal Hopf field, meaning the outer winding minus the inner winding. The boundary-degree statement still applies when the zero set contains curves or flat regions.
+
+For a complete exact lift whose remaining critical points of height are isolated and nondegenerate, writing $H=(Y_u-iY_v)/2$ gives $\det D(\operatorname{Re}H,\operatorname{Im}H)=-\det D^2Y/4$ at each such point. Squaring doubles that local degree. Consequently the number of height extrema in the transition **exceeds the number of height saddles there by two**. They need not all be maxima without a further hypothesis ruling out interior minima. This gives a global design constraint for joining a saddle pole to the true vertical collar. A general soft annulus may accommodate these additional critical points.
