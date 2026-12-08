@@ -1,22 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4561e7b19fd7089715ff49f6868a773be3d180d5",
+  "reviewed_commit": "38123bcd1443cf8d15ff739dd6b3c844b2cae18f",
   "entries": [
     {
-      "number": 1350,
-      "source": "notes/2026-12-08-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md",
-      "source_blob": "d115a2bf4874f8f99d34d2303024b4e4c82b0ea2",
-      "result": "results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md",
-      "title": "原二维 Beilinson–Flach 类与高斯交点的首反循环导数",
-      "summary": "完整有限特征插值与两种普通调节子的中心比较，给原二维类等于单位、秩零 companion 和真正椭圆单位类的乘积。二维主猜想接到全余子式后保留余维二零点，证明原首反循环导数非零等价于整个通常主部有限；无穷素数非零仍须另证。"
+      "number": 1352,
+      "source": "notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md",
+      "source_blob": "711592fcd0c0dd7697442202aebf9166d6c49013",
+      "result": "results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md",
+      "title": "四阶环面商的原旧测试中两个 CM 域的共同来源",
+      "summary": "在完整左右旧角色投影、非单位剩余层和固定 Hecke 投影之后，每个有贡献的第二单变量分量仍有同一个 Q(√−2) 自扭。精确两变量诱导恒等式保留原测试；固定七处的奇阶系数只区分两方向，尚未证明原完整二阶或三阶矩非零。"
     },
     {
-      "number": 1351,
-      "source": "notes/2026-12-08-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md",
-      "source_blob": "f180bc7530b450b876e777cba45d1caa4389065a",
-      "result": "results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md",
-      "title": "第二高斯 CM 域的奇异 Kato 列及唯一局部有限类",
-      "summary": "原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。"
+      "number": 1353,
+      "source": "notes/2026-12-08-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md",
+      "source_blob": "544af633c8e7d8eaa714815046e150267bde14f9",
+      "result": "results/R1353-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md",
+      "title": "其余两条高斯原分支的偶环面比与三层普通提升",
+      "summary": "对同一秩零新形式逐处核对 genus 参考与原环面测试，统一正规化和反演平移，证明原反循环 Rankin 标量为单位乘一个中心为零的偶函数的平方，至少四阶消失。两处实际普通调节子遂给原首导数的三层普通提升；没有证明首导数非零或无穷素数结论。"
     }
   ]
 }
