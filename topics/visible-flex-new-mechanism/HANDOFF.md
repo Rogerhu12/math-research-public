@@ -51,13 +51,11 @@ member complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radia
 5相真panel原47941168563：45314点J=.706866、自由负压−.104764，原图每相2–3反面；12实变过物形守卫、0步接受。全S² hard边1jet规范632564cd，六世界波9e410369，真通量5aa36a1d。邻4时双标/切体惯量加双弱座28aa7cce给全时panel管min(裸管,.965)，D9.62可用。
 新静态两真极规范64ade52c把完整圆作用减成全非轴面积矩；厚度抑制谐尾af75434e，J→0给冻结一个g后全Gram→0，另需强正则达C²。穿孔极环有限矩局部开029d219f，未获全阶统一可达半径。20步父静态/五动球两细网物理Poisson伴随47946313641唯一在跑，静态API 1961772e/2b7696db，整场源4895ef8f/aa0e559d。Hu全刚商一阶d742b1bd未给所需有限大幅。完整源、归档与适用域见[GAPS](GAPS.md)。
 
-## C exact：换真大物形，已排路线不重
+## C exact：具正厚余的完整闭环面与移动材料脊
 
-原T²同模/面积/厚度有大约.197材相，不相容连续共同g；已全部纠正。精确锁d92417b6/52da7dcd；1ppm锁 **1afb66b0/cb76b077** 给全程平均相位<.000186292，run47924507169/art16105694051。
-时间变Möbius47924658512的20联解仍Gram[.07705,15.18051]、面积模式差.61；零相本体扣刚幅约.0946，停止同极扫描，全文81579fd6。
-R1058正K翻向结论已有，不再重证。新负K反接 **fcf5cf3c/f586f001**：单腰反接改变子午转数；成对须反号且错开圆口，同口.1D厚度仅容至多4水平层，原配对端型排。
-真错位五U端型 **47940485089/J147052381408**，393216套中22452过粗径、16263过刚商上限、**0过全实际水平段双端球**；全三Gram可2.22e−16但不嵌/不厚。art16114252244/85802B/2d36801c384b03563de65b81d555c5cb378496fd43eb65c82560d47bef19f287，停止同型加样。
-连续任非旋转中态的闭测地翻向另有腰宽必要门，正正式登记；继续非翻转鞍片新实体，未得整族。
+[解析初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md) **f5f12cd2**，整轴16,777,216格清零，reach≥1.73，初径≤17.15573。[近最短横测地](results/R940-nearly-minimal-closed-meridian-geodesics-bound-the-world-motion-of-an-entire-torus-relative-to-its-moving-spine-frames.md)使保全原脊帧的精确共同g变形位移<3.97，达不到 .3D。放开脊法曲率后，[六个闭合控制](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md) **35be34f5** 严格给出具厚度、正像变化的连续小族；全横材弧长与脊处共度量二阶迹成立。
+
+大端 **47952374542/J147093490028** 六路48步均闭，独立640站闭姿误≤7.4e−11，刚商RMS最高4.923，仍严重自折。[完整固定g的两周期GC](results/R940-the-first-bending-equations-on-the-whole-circular-tube-split-into-invariant-angular-half-spaces-with-both-spatial-periods.md) **eedc84b7** 已实返47953417025，细级曲率残差RMS .55060，独立物理谱应变/位移1.58437，尚无全环首弯。下一步改按真实位移归一。旧路线与工件见[归档](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)。
 
 ## D cap：原最大球实体有真实短外法管，正价保硬双偏置
 
