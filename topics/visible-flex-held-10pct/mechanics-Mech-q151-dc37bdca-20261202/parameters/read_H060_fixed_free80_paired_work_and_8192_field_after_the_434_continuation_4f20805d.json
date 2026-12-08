@@ -1,0 +1,30 @@
+{
+  "run_id": 47914206687,
+  "job_id": 146959627476,
+  "source_commit": "c80d46380b2a0b19d3800e6a66326ec8d31bc46a",
+  "producer": [
+    "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+    "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed_free80_resume_the_paired_8192_trial_after_3333_material_tiles_4f20805d.json",
+    "8bba37b7c508db856c83953c69821e2a80d778ba4f010822e10a9169d13ffa09"
+  ],
+  "producer_job": [
+    "parameters/contact_H060_fixed_free80_resume_the_paired_8192_trial_after_3333_material_tiles_4f20805d_job.json",
+    "b6a04df6fc9156e4f9b250bfec2db7bf702dbd4a2744185cbdd6d487b06acd20"
+  ],
+  "earlier_reader": [
+    "scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+    "9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650"
+  ],
+  "archive": {
+    "run_id": 47914206687,
+    "job_id": 146959627476,
+    "source_commit": "c80d46380b2a0b19d3800e6a66326ec8d31bc46a",
+    "archive_id": 16123084372,
+    "archive_name": "q151-extension-47914206687-1-H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles",
+    "archive_bytes": 6391056,
+    "archive_sha256": "9422a52f5f996f295d2d3785c17cfbe8d0f1efd2c21463c96986f5cc42a91967"
+  }
+}

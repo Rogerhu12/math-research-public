@@ -114,7 +114,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
 
 
 def restore_catalog_locations(task):
-    """Restore sixteen immutable bookkeeping catalogs before their original validators run."""
+    """Restore twenty immutable bookkeeping catalogs before their original validators run."""
     source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
     entries = (
         ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
@@ -149,6 +149,14 @@ def restore_catalog_locations(task):
          577, "a37f5229edaabea063595239c80bfdcc250e3390000ab67343257d36cc87eb87", "804f66d1b7b1a4fb6a059af8895a3e00ab09d69c"),
         ("results/source_receipts/archived_completed_runtime_and_coordinate_transport_checks_4f20805d.json", 34679, "013e8e7aa586fe6ea70ba85053df4fef20ca3bab0313f1cc552ff195fa1b03a2", "ed1f8f6865ec18baeeeb0e210d47142a77a292b5",
          582, "06f9eff0805e073f943def8997e6875eb9ca7ef154e840d1506091ff000ca81e", "b76f88fdbe91f475dca29fbf24535fd83084e0bc"),
+        ("results/source_receipts/archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", 83603, "c46c7dbc16438a8e6bb674ac4783417d19f6662cd80bf9c04142407ed53e0781", "603360aa53635f55e3fc41e6abb4003b9fafe1e5",
+         573, "f706d1c5d9e895b6e840b3e2b99613ba7b7bedc567411f65242fc91653618dda", "f8808b79b6bc1cf2c863e324a87a8ae9dcd4f35c"),
+        ("results/source_receipts/archived_retired_held_point_spectra_4f20805d.json", 78530, "0cba8c1cd5f9dfbe718c45928d5ea612e05f3eaebf9372fb566f1ea6a7c96f20", "13d7ebd3ec133d837e1c8aff7196a3a08d72f2ad",
+         559, "68851eec32650a2ce4acafd9a5be058357f9faede7c4da7a9e027e7042274f8b", "a3f11ceb02d6fadc7d8b9267d66d670ffd1d5d7a"),
+        ("results/source_receipts/archived_retained_sources_and_completed_operations_274_02_4f20805d.json", 78367, "5213d4ee89a42e8e443733a7404d62f3f97bd23818b59b054dfde058ad7027e1", "3554f7b71f1c1520858761847019a042d5f85771",
+         581, "9a0d1f545847ea91e9f37b98708695057a3c0efd208339f020e6b887cedca94b", "14e771af81ba8a6413b6393248e6bf1316d66cea"),
+        ("results/source_receipts/archived_copied_chronological_node_receipts_second_set_4f20805d.json", 77763, "98c499c4db57b2ceef8c86306850f5c115201ec75b5e86887c3726ae5e793957", "2c82fd0642aa42eb8fcacc9972eb8a97caa3a5bf",
+         578, "bfff2bf475bb59e440c852a91e333b97ec2f6864ca4f05945c61e671d81f0f39", "66872412906dcf1e6a413792b0bcc9c09fcae128"),
     )
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()

@@ -1,25 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "446: continue the actual432 twelve-update H080 soft/synchronous90 field and its partly integrated i12 trial; preserve the original frame, material source and chronological search.",
+  "purpose": "447: read the actual434 paired8192 archive and actual435 three-column return310 archive without numerical recomputation; determine current accepted fields, source progress and measured postprocessing before continuing.",
   "jobs": [
     {
-      "name": "H080-soft-sync90-resume-twelve-updates-and-the-1979-tile-trial",
-      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "name": "read-H060-fixed-free80-paired-8192-work-after-the-434-continuation",
+      "script": "read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d.json",
-        "--request-sha256",
-        "faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--plan",
+        "{task}/parameters/read_H060_fixed_free80_paired_work_and_8192_field_after_the_434_continuation_4f20805d.json",
+        "--plan-sha256",
+        "4c0e5e1d9f944e66933dfa34dc1e075fb821ba314097b97981f4efa06ccc21f4",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H080-fixed-sync-return310-435-field-and-three-column-search",
+      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_sync_return310_field_and_three_column_search_after_the_435_continuation_4f20805d.json",
+        "--plan-sha256",
+        "d25aaa79eafe70064c148252e69d20ab61675f1a318b354c8b5d1f51fc6d7c30",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

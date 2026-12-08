@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-sync-return310-435-field-and-three-column-search",
+  "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_sync_return310_field_and_three_column_search_after_the_435_continuation_4f20805d.json",
+    "--plan-sha256",
+    "d25aaa79eafe70064c148252e69d20ab61675f1a318b354c8b5d1f51fc6d7c30",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
