@@ -1,0 +1,8 @@
+{
+  "source_commit": "938f78a6cb691d693ce98a93ea8ab416ec6c3265",
+  "retained_current_manifest": "results/runs/47945496889/extension-1-H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3816,
+  "tracked_directory_before_bytes": 199579102,
+  "registry_sha256": "dfb701f581ef4e72cfee758cb6017b3a0faec18a0902095ec37cfc61648251ce"
+}

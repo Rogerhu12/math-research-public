@@ -21694,8 +21694,8 @@
   "engineering_archived_run_manifests_4f20805d": {
     "owner_session": "Mech-q151-4f20805d-20261202",
     "registry": "results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
-    "registry_sha256": "5cd3e14712be6ff4b97ea8dc51b0a80e2a673ee84a5007b1dfd35dfb2232d58d",
-    "original_body_count": 1258,
+    "registry_sha256": "dfb701f581ef4e72cfee758cb6017b3a0faec18a0902095ec37cfc61648251ce",
+    "original_body_count": 1259,
     "restore_script": "scripts/restore_archived_run_manifests_4f20805d.py",
     "preserves_original_bytes": true,
     "recalculation_required": false
