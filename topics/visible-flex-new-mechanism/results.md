@@ -2,6 +2,8 @@
 
 **课题仍未完成。** 已证明、数值证据和未完成项分别见各正文；全域固定g、全时厚度和同一时刻双宏须在同一完整对象上满足。
 
+[完整C²球面钟的真实峰应变](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)在第54物四次交换后为1.69334035，座速误<1.46e−13；完整管和固定g容差仍开。
+
 ## 完整历史索引
 
 [本次归档入口](results/archive-20261208-index/INDEX.md)保存本归档提交前的全部索引，并链接此前历史。没有删除任何正文。旧条目的当前适用范围以[HANDOFF](HANDOFF.md)、[open](open.md)及正文为准。

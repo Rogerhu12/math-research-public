@@ -4,7 +4,7 @@
 
 整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
 
-B在第53物上用两套整帽三角网分别解自由切向钟，固定整个柱领。一次实际物形步给第54物，独立细网能量降至.0843611094，有限焦rκ=1.080370，目标三Gram log=.298939。已存原始速度与世界载荷；由同一实体构造单一C²球面钟的全峰任务48180487610只恢复这些数据。均匀应变若≤σ，真正时流以中时固定g给误差上界exp(4σ)−1，需σ≤2.49999875×10⁻⁷。全场积分、点态峰、冻结g精化各自待证。[第54实体与完整钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)。 [另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
+B在第53物上用两套整帽三角网分别解自由切向钟，固定整个柱领。一次实际物形步给第54物，独立细网能量降至.0843611094，有限焦rκ=1.080370，目标三Gram log=.298939。在同一真实面上构造的C²钟48180487610以4452系数四次接受，110337点峰2.200090→1.693340，第五锥限时无primal。均匀应变若≤σ，真正时流以中时固定g给误差上界exp(4σ)−1，需σ≤2.49999875×10⁻⁷。全场积分、点态峰、冻结g精化各自待证。[第54实体与完整钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)。 [另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
 
 B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域，给出D₀<2.634821614、去标像差>0.09693239200（绝对长度）。该新物的全时管及共同g仍须实证。原75段的真全时管与任连续材配准ε>46ppm各有独立证明。[新端点证](results/R940-the-complete-forward-charts-of-the-endpoint-corrected-torus-certify-its-true-initial-diameter-and-unmarked-physical-image-motion.md)。
 
