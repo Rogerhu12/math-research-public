@@ -4,13 +4,13 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：37径规、26全局、18真硬软、25几何＋13径规盘
+## A root：37径规、32全局、18真硬软、25几何＋13径规盘
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
-[37 joint](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：**48012342081/J147293035518** 从35真增2步，log **.2265773700/Gram.2542996512**，D9.40833209947121/r.941833209947121，17531/11901站，全部原有限门。父art **16151830563/245047149B/809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf**。主0ea33e60/锥48303fa6/整场7fc61941保前合格004；末较大步有4物面翻转而拒，.1169600714过全部门。后继须记parent-local=2，保真面门、补面取向提案；不重35/36。 新取向三源6133e59c/1ba77b16/d1e125d0已推，后继host actual-thirty-seventh-sphere-face-orientation独一触；原全网格门不动。
+[37 joint](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：**48012342081/J147293035518** 从35真增2步，log **.2265773700/Gram.2542996512**，D9.40833209947121/r.941833209947121，17531/11901站，全部原有限门。父art **16151830563/245047149B/809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf**。主0ea33e60/锥48303fa6/整场7fc61941保前合格004；末较大步有4物面翻转而拒，.1169600714过全部门。后继须记parent-local=2，保真面门、补面取向提案；不重35/36。 新取向三源6133e59c/1ba77b16/d1e125d0已推，后继48026571099/J147340629896（f8a6584d）已科学；原全网格门不动。
 
-[26真腰](notes/2026-12-08-six-successive-true-waist-steps-retain-the-complete-twenty-sixth-sphere.md)：48007873646/J147278357139从20真增6步，26新锥/54真H全返。2J **.3770550366/.3858745319**，D9.522726726381334/r.9532726726381334，13268/15024站，全部原有限门；旧Q log **1.7996318528/Gram5.0474207138反增**。父art **16148526865/1627101936B/ec4bc5ab4b6e896f3a704a85941fb004df5e8509f7f53f3dcf05d44474f40078**，只取step-05原hard-offset全场/参数/两loads与根模板（含全部旧/新目标）。后继 **48017902306/J147311375720**（869cb9ba）已入科学，原60ec9722/591a489f，physical10/joint26/global26分账。
+[32真腰](notes/2026-12-08-six-more-true-waist-steps-retain-the-complete-thirty-second-sphere-and-its-ball-center-barrier.md)：**48017902306/J147311375720** 从26真增6步，19新锥/65真H全返，2J **.3751959756/.3839678400**，D9.524014909996597/r.9534014909996597，13268/15329站，原有限门全过。旧Q log **1.8242613395/Gram5.1982149515反增**；末1/64因内球违约1.7144e−7拒，1/128接受。父art **16152485787/1636598739B/4a41679b21ee74de30eba431c541fb32078a4511cc615c9f3415d299f11d7d64**，只取step-05四件与全部目标模板。准备中心二次余项新提案，只续32；physical10/joint26/global32分账。
 
 [18真硬软](notes/2026-12-08-five-successive-six-hard-steps-retain-the-complete-eighteenth-sphere.md)：**48008231630/J147279546134** 从13真增5步，19新锥/42真H全返，2J **.4046259852/.4140440505**，D9.49101383308102/r.950101383308102，13268/12483站，全部原有限门；末32站真实端点焦证。旧Q log **1.2241968266/Gram2.401433045反增**。父art **16147604940/1410542944B/eb8e09e98c6066383ad7a4a994208d3fb5380ce26e0010dce5799f50455913bf**，最后step-04原hard-offset四件/根模板含全部目标；10b6aee3/子84b33a25、六硬/H64/33，physical10/joint26/global18分账；后继 **48020886394/J147321394320**（8be44b4a）只续此18。
 
