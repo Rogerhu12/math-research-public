@@ -460,6 +460,7 @@ def export(model,full,work,out,accepted):
 def whole_same_base_check(model,full,focal,ball_center,geometry,log_cache,direction,metric_epigraph,cfg):
     dW=P.actual_increment(model,model.z,model.coefficient_increment(direction))
     dd=float(direction[model.diameter_parameter_index])
+    center_weights=ball_center.choose_majorizers_from_direction(dW,.1*dd)
     fields=focal.linear_fields(dW,.1*dd)
     eta=np.sum(fields["convex_quadratic_coordinates"]**2,axis=1)
     inner=focal.base+fields["linear_pencil_increment"]-eta[:,None,None,None]*np.eye(2)[None,None]
@@ -487,6 +488,7 @@ def whole_same_base_check(model,full,focal,ball_center,geometry,log_cache,direct
         maximum_full_tangent_frobenius=float(tangent.max()),
         maximum_full_world_step=float(world.max()),
         maximum_proved_inside_center_violation=float(inside_center.max()),
+        same_direction_center_majorizers=center_weights,
         maximum_full_normalized_scalar_violation=float(scalars.max()),
         maximum_full_linear_metric_log_peak=float(metric_peak.max()),
         cone_metric_log_epigraph=float(metric_epigraph),
