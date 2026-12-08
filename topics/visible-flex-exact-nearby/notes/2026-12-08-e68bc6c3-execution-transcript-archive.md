@@ -76,3 +76,20 @@ The cap indexes record producer SHA256 8525697b5250b19480bd7d7cd22e5dfb5e3706f0e
 The R61 step-3 index records producer 921c53614d217d74f651640ec51c554a38a27cb5a8747e85c3753cb16f8a5495, constructor 05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9, angular scale 4, block size 516, forward orientation, delta −7832869216826619/4611686018427387904, and original synchronous exact-affine R33 input. The full knot array, input SHA values and reconstruction parameters remain at the immutable revision.
 
 The total is 285483 archived bytes before this short index addition. This ordinary current-tree archive keeps all source, original mathematical data and active computations, and preserves exact historical restoration without changing history.
+
+
+## Obsolete step-5 generated indexes (2026-12-08 08:11 UTC)
+
+At immutable revision 943b895ac100aea7c3dedd11a81b37ed80897f96, each of the three directories below contains only manifest.json. The coefficient shards indexed there are already absent. These are old retargeted/reference419 construction indexes, independent of the active threefold R497/R596 original state, signed bank, full caps and ongoing computations. Archive only these generated lists, retaining all original objects and all sources. Restore exact bytes without recomputation with git show 943b895ac100aea7c3dedd11a81b37ed80897f96:topics/visible-flex-exact-nearby/PATH.
+
+| Topic-relative path | Git blob SHA | Bytes |
+|---|---|---:|
+| data/phase_ring_continuation/step5_retargeted_reference/Q_backward/manifest.json | b6519d6020a49296d3a5c1964a303bd9de7e7b29 | 76501 |
+| data/phase_ring_continuation/step5_retargeted_reference/Q_forward/manifest.json | 61e876ac3eedae48fceb87177c1346541a4a1d85 | 76482 |
+| data/phase_ring_continuation/step5_reference419_main_field_polynomial/manifest.json | 60314cf5ae50d2a1e431f7a0c506de36ab8f2c92 | 73899 |
+
+The two Q indexes record producer SHA256 d6bcd4c3594151036108e7f6d154991b2ad7252d0afba4d5d795dfc45d64f583, opposite orientations, degree-128 positive Fourier coefficients with conjugate negative coefficients, degree-7 Bernstein time, 550 exact segments and 1032 initial grid nodes. They retain 35 input trace hashes, all 551 exact endpoints and 12 shard hashes apiece. Their exact construction takes eight exp(old dense L) selections as Bernstein controls, shares endpoint controls, and starts with the polynomial one; it does not assert an interpolation error estimate.
+
+The reference419 index records producer c5198dcc172d4c2ef271370d4fc9b1bf39c749f20e04835e4c39cccf7498734a, the original fourfold object 91040c2271fa32c42e79d2af1ee706d4362683ecbc18f1000de2521b8c136848, exact delta −7789843107295549/4611686018427387904, Fourier degree 1800, frequency scale 4, construction precision 320 bits and binary64 dyadic time. Its root/domain certificate hashes, exact time center/halfwidth and all 14 shard hashes remain in the historical manifest. This is the definition of a finite polynomial, with approximation certificates separate and unchanged.
+
+The three indexes total 226882 bytes before this short index overhead. This ordinary archive changes no history and replays no scientific calculation. The 08:11 capacity before archiving was 199939926 bytes (tree 3ab08e06b6a669dc3b4c148c168555f3215a2aa4).
