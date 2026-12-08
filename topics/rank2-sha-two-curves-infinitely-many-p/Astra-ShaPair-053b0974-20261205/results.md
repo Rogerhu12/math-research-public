@@ -336,3 +336,10 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
 
 [完整证明及附段](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)；[原文、归先与边界](notes/the-two-integral-refinement-coordinates-and-the-reference-class-20261208.md)。
+
+
+### R57第三十五：原单素Heegner类和同轨道本原参照
+
+在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
+
+[完整证明](results/R57-thirty-fifth-supplement-the-original-one-prime-heegner-class-and-its-reference.md)；[归先与范围](notes/the-original-one-prime-class-and-same-orbit-reference-20261208.md)。

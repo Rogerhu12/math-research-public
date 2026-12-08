@@ -10,7 +10,7 @@
 
 开工先读指定三停工会H/log/open、当时六issue的462评论、母R1082/R1084、私库19份BSD H和路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成原两曲无限量词的无条件定理；未公认外部论证不作黑盒。
 
-已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
+已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。TYZ Asian J.Math21(2017) Th2.1/2.6、Lem2.8、Prop2.3、Conrad Lem4.1全文及Ribet Invent100(1990) Th5.2(b)已逐项核对。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
 
 此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#84新4b0f8ac9 R1 8ed80bd1评论已读：固定p^a actual Bockstein损失分布，无横向非零，全文未当已核黑盒。#86截至本轮仍无新增。
 
@@ -18,13 +18,7 @@
 
 ## 已付的原对象接口
 
-[截至第33及BF局部补证的完整H逐字归档](notes/handoff-through-original-three-prime-classes-20261208.md)，递归保每条旧来源和回执。完整证明均在results索引。
-
-R83/R89同一MW bivector Gamma给split finite时2vGamma=length Sha、无限时Gamma=0；R160保同一Robert源两原wild比较。R57第15 7eaa34c5覆盖inert任意实际角深，第20指数强化fb5d2bc0给strong split真O/p^a属周期界；第25 bb642ef5保weak inert两局部线、usual Kummer及全primary：原lambda湮灭visible-strict Sel_m，四支持非零迫2+2并两primary有限，unit则两者为零。原非消失尚缺。
-
-第21 066a1040保两角真实截面独立；第22 29768f1e全定标原quartic单臂L为4/φ(p^a)+2v原属周期；第23 fef470e3的Gaussian两互读块使真实参考四角商unit，参考标不代原k/χ₀。第24 c5c38889/77369bab给全局非零harmonic cycle，指定原CM边系数−2c_E W_d H_B^p仍未非零。第26 16de5cd8给KS八角整性/单臂增广/Walsh两组四平方；第27 15e6f180给Gaussian W谱恰四支及det/adj首矩，未定原泛函。
-
-第28 f8ee5754原D4三重积含原单臂L及逆角色之积，BSV crystalline判据不付整δ首系数。第30 0e0c46fa给固定权12/24的真trace=unit·原W，两study型全深；65dba074追加single arithmetic cusp公式4W=nM Tr CT(βAΛE4²/E6)，显式Tate整截断与双奇首迹齐备，但首项e₀<0不代CT。当前第34直接缩短同一CT。
+[截至第34及两refinement比较的完整H逐字归档](notes/handoff-through-integral-refinement-comparison-20261208.md)，递归保所有已读来源、已登记结论和同步回执。R83/R89的MW bivector、R57第15/20/25的原通常全primary界、第21–27的真角/原定标/Gaussian参考与harmonic cycle、第28的D4载体均沿用，不重做。原nonzero输入仍缺。
 
 ## 当前继续的非消失
 
@@ -40,13 +34,15 @@ R83/R89同一MW bivector Gamma给split finite时2vGamma=length Sha、无限时Ga
 
 第34（c49ca5f6、评论7505146522）：[原双角CT的线性窗口](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)。full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
 
-第32两refinement补证：两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
+第32两refinement补证（6e038d63、评论7505352778）：两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
+
+第35：[单移动素数的原CM类与同轨道参照](results/R57-thirty-fifth-supplement-the-original-one-prime-heegner-class-and-its-reference.md)。在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
 
 ## 实际同步与提交
 
 source-sync25完成实际sparse partial clone和literal pull：公0994dbede6ee3e65cb06649d62813afbbfd9d210 @2026-12-08 03:26:23 UTC，私97e4fdcbf9e12ac9717e11d0959dde1889d034e6 @03:28:25。两树clean、三README blob未变，已逐一比较。run47978675935/job147182368077，decoded log7379B，SHA256 c3089fb7a8a77873bb92c59bd9101bfd2b2262a94ba3d153929de41a5bbd9b51；完整JSON回执见本轮note。
 
-第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 

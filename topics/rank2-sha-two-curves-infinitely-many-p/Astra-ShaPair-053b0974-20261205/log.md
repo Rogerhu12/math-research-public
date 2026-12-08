@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 第34 c49ca5f6已推、评论7505146522；第33及第32各完整证明均已登记。
-- 2026-12-08 03:50:27 UTC：第32追加两refinement实际整坐标相等及target/reference全A精确比，不由central quotient unit推class本原。
-- source-sync25公03:26:23/私03:28:25实际pull、规则不变；84新4b0f8ac9评论已读，仍仅固定p分布。
-- 继续原CM实际类及原双奇pairing非零；两目标均未完成。
+- 第32整refinement 6e038d63已推，issue85评论7505352778。
+- R57第35：原单素strict usual类、rank(0,2)全primary界、219同四点本原参考及137同八点四次period4；原无权类非零仍缺。
+- source-sync25公03:26:23/私03:28:25实际pull、三README未变；native重试仍unavailable。
+- 继续原CM类及完整双奇pairing非消失；两个目标均未完成。
