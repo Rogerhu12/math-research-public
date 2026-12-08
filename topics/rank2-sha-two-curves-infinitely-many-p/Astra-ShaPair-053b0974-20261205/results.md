@@ -536,3 +536,9 @@ with every Euler factor.
 The local tests determine the indefinite quaternion algebra of discriminant $6\prod q$. At $2$ the conductor and different exponents give the epsilon ratio $(-1)^5$, and the central sign gives division. At $3$ and the four new primes the actual depth-zero unit lines give division; at $73,137$ compactly supported split Kirillov bumps have nonzero toric integrals. The archimedean character selects a weight-one limit line. Gaussian class number one makes the probability toric integral the value at one marked, framed CM point. CST §2 (2-1), in its general Hecke-character scope, gives characteristic-zero nonvanishing equivalence with the original quartic value.
 
 At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2=-1$. The Gaussian toric functional of the two actual ordinary refinements is multiplied by $(p-\beta/\alpha)/(p+1)$ and $(p-\alpha/\beta)/(p+1)$; both have residue one. The calculation uses the $p+1$ neighbors and the genuine weight-one $V_p$ normalization. A primitive integral comparison and nonvanishing at this point remain to be proved.
+
+## R57.52 — Prove a unit reference on the same forty optimal quadratic CM classes
+
+[Complete proof](results/R57-fifty-second-supplement-a-unit-reference-on-the-same-forty-optimal-quadratic-cm-classes.md).
+
+第52：同一原40最优类上构造无权参考的真实单位；$E_1,E_{30003}$ 秩零及 full usual primary 已支付。稀疏图给 $v_I=b_0+(-1)^{|I\cap\{3,4\}|}b_1$、$b_1$ 单位，至少八个方向两 polar legs 为单位。KS 各低阶角最低估值已定；原 $\chi_0$ 差仍可能零。

@@ -1,6 +1,6 @@
 session: Astra-ShaPair-053b0974-20261205
-request: 31
-requested_utc: 2026-12-08 07:30:52 UTC
-reason: actual sparse partial clones and literal pulls of both main branches, with all three README blob pins compared; native unavailable after immediate rebase pull attempt
-last_public_actual_pull: 265e464e21059c7d4cf54c52b7df6ebe1a7c61ed observed 2026-12-08 06:55:33 UTC
-last_private_actual_pull: 28c74b9975bf412b0140d331d27648121967fd1d observed 2026-12-08 06:57:01 UTC
+request: 32
+requested_utc: 2026-12-08 08:26:04 UTC
+reason: hourly actual partial clones and literal pulls of both main branches; compare all three README pins
+last_public_actual_pull: 1784669c628b82a31f9e5589783af969b1020d03 observed 2026-12-08 08:26:04 UTC
+last_private_actual_pull: 0c4657a2a5de9bb205a2cd0320b96aab86460b9c observed 2026-12-08 07:33:36 UTC
