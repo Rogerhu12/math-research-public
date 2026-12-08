@@ -33,7 +33,10 @@ def git(*args, check=True):
 def utc():
     return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
-request = json.loads((TOPIC / "notes/registration-request.json").read_text())
+request_path = pathlib.Path(os.environ.get(
+    "RANK2_REGISTER_REQUEST", str(TOPIC / "notes/registration-request.json")
+))
+request = json.loads(request_path.read_text())
 session = request["session"]
 reviewed = request["reviewed_commit"]
 if not re.fullmatch(r"[0-9a-f]{40}", reviewed):
@@ -56,8 +59,9 @@ def pull():
     return head, utc()
 
 def ledger(head, when):
-    run = os.environ.get("GITHUB_RUN_ID", "unknown")
-    return ("\n实际同步：" + when + "，Actions run " + run
+    run = os.environ.get("GITHUB_RUN_ID")
+    executor = "Actions run " + run if run else "原生终端"
+    return ("\n实际同步：" + when + "，" + executor
             + " 在部分克隆中实际执行 git pull --rebase origin main；"
             + "本次已读 origin/main **" + head + "**；相对前次已读提交，"
             + "根 README 与本课题 README diff 均为空。\n")
@@ -248,9 +252,7 @@ def publish_with_rebase(label, handoff):
         rotate_handoff(label, new_head, staged_after)
         write_checked(handoff, handoff.read_text() + ledger(new_head, new_when))
         git("add", "--", str(handoff.relative_to(ROOT)), *staged_after)
-        git("commit", "--amend", "--no-edit")
-        if attempts >= 20:
-            raise RuntimeError("Push still blocked after rebase retries; preserve runner log")
+        git("commit", "-m", "Record synchronization after rebase for " + str(label))
         if "non-fast-forward" not in pushed.stdout and "fetch first" not in pushed.stdout:
             time.sleep(min(5 * attempts, 30))
 
@@ -357,9 +359,11 @@ for item in request["entries"]:
            + item["summary"] + "[完整证明](" + item["result"] + ")。\n")
     write_checked(index, index_text[:marker.end()] + row + index_text[marker.end():])
     log = TOPIC / "log.md"
+    origin = ("由稀疏 Git 工作流登记完整源稿。" if os.environ.get("GITHUB_RUN_ID")
+              else "由恢复后的原生部分克隆登记完整源稿。")
     line = ("\n" + when + "｜" + session + "｜R" + str(number) + "。"
-            + item["summary"] + "终端中断期间由稀疏 Git 工作流登记完整源稿。\n")
-    if item is request["entries"][0]:
+            + item["summary"] + origin + "\n")
+    if item is request["entries"][0] and os.environ.get("GITHUB_RUN_ID"):
         line += ("\n" + when + "｜" + session
                  + "｜使用 .github/workflows/rank2-sha-register-notes.yml，"
                    "以实际部分克隆与正常推送接续终端中断期间的已证结论登记。\n")

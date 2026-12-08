@@ -4,6 +4,17 @@
 
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
+
+## 最新的固定原始对与单对数检验
+
+R1422的完整补篇已证明：每个非零旧频率经固定好Hecke投影都以已知非零比例返回同一原全signed级数；至少一对固定primitive theta角色和固定旧膨胀也如此。原输出的old范数depletion须保留。R1425将两行旁角色明确选为 \(\Lambda_i=\Omega_i\epsilon_5|_K\)，四个伴随中央值严格非零；两个weight-one projective系统统一为 \(\epsilon_5|_K\) 与 \(\Omega_A^2\epsilon_5|_K\)。因此可在p惰于K、裂于Q√5的正密度集合检验同一个固定输入族。[指定旁角色全文](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)
+
+最新完整单对数证明进一步给出：两种 \((V_aG_\chi)(V_bH_{\chi'})\)、\((V_aH_\chi)(V_bG_{\chi'})\) 各能选一对固定primitive输入，其 \(U^2=-p\) 投影独自返回原首导的非零常数倍。使用只含 \(\epsilon_5(\ell)=1\) 的固定好Hecke投影及输出 \(\epsilon_5(n)=1\) 分量；新增扭曲由真实左Ω的零环面周期去掉。genus对数仍是K的原反圆分切向量。[完整单对数证明](notes/2026-12-08-each-of-the-two-single-logarithmic-theta-products-recovers-the-original-supersingular-derivative.md)
+
+R1423在 \(1\le t\le p-3\) 的整区间中，将首个物理数位写为两个真实primitive Petersson周期除p后的和，并分别证明每个周期属于p。高权复非零与这两个数位的非零、非抵消仍须区分。另一方面，R1424的两条奇邻rank1完成现有非零primitive augmentation证明：深三层binomial向量、split7环类检测、同一signed局部模的有界交叉恒等保留原归一。此结果仍未控制原rank2目标对全部tame/wild分布矩的非线性积分。[两个rank1增广的完整证明](notes/2026-12-08-nonzero-primitive-inert-augmentations-for-the-two-rank-one-completions-of-the-original-gaussian-neighbour.md)
+
+当前足够完成目标的命题是：有无穷多个上述p使 \((\mathcal N'_{A0,p}(0),\mathcal N'_{OD,p}(0))\ne(0,0)\)。首导允许任意有限正估值；无须一定在第一位为单位。再用固定二元组抽屉原理得到E225或E−200的整个通常主部在无穷p有限。这个跨素数非零命题仍未证明。
+
 ## 分裂素数的原一阶导数
 
 在 R1388–R1390 指定的正密度分裂素数族，\(R_p(X)\) 是同一个整权二环面周期比，改变证书精度保留相同的系数素位。原 Katz 商在平凡特征处的零点阶是 \(2\operatorname{ord}_0 R_p\)，并给通常 Selmer 余秩的上界。因此只要 \(R_p'(0)\ne0\)，相应 \(D\) 的整个通常主部就有限。完整有限层检验为
