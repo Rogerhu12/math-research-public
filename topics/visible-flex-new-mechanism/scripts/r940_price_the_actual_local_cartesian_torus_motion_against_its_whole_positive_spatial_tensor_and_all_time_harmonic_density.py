@@ -17,6 +17,8 @@ from global_character_center import bank as harmonic_center
 class NonlinearFamily:
     def __init__(self,path):
         self.parent=CoupledPhysicalWorld(path,'verified_endpoint_compensation')
+        from endpoint_motion_transfer import build_checker
+        self.endpoint_checker=build_checker(path)
         self.model=self.parent.model
         self.field=dict(np.load(path/'actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz'))
         self.shape=tuple(self.field['shape'])
@@ -38,12 +40,12 @@ class NonlinearFamily:
 
     def price(self,ts,steps,out):
         sparse=self.field
-        geometry=[];errors=[];worst=[];returns=[];moments=[];periods=[];marks=[];diameters=[]
+        geometry=[];errors=[];worst=[];returns=[];moments=[];periods=[];marks=[];diameters=[];endpoint_returns=[]
         for h in steps:
             H,pos=self.target(h)
             errors.append(np.linalg.inv(np.linalg.cholesky(H)))
             worst.append([]);geometry.append([]);returns.append([]);marks.append([])
-            moments.append([]);periods.append([]);diameters.append([])
+            moments.append([]);periods.append([]);diameters.append([]);endpoint_returns.append([])
         for it,t in enumerate(ts):
             q,J=self.model.chart(t,self.registered)
             v=[q,self.geom,self.held];endpoint=it==0 or it+1==len(ts)
@@ -56,7 +58,7 @@ class NonlinearFamily:
             for j,h in enumerate(steps):
                 cap=self.cap*(1+h*float(sparse['relative_cap']))
                 if h==0.:
-                    actual=raw;error=0.
+                    actual=raw;error=0.;a=np.zeros(6)
                 else:
                     a,res,_=op.return_to_target(work+h*dwork,B,1.)
                     actual=Retract(raw+h*draw,B,1.).apply(a);error=float(np.max(abs(res)))
@@ -71,7 +73,9 @@ class NonlinearFamily:
                 worst[j].append(ww)
                 geo=GeometryConstraints(check,cap/10,cap if endpoint else None,50)
                 geometry[j].append([geo.max_curvature,geo.full_sampled_chord_upper])
-                if endpoint:diameters[j].append(float(max(geo.diameter)*cap))
+                if endpoint:
+                    diameters[j].append(float(max(geo.diameter)*cap))
+                    endpoint_returns[j].append(a.copy())
                 _,harmonic=invariants(harm,(77,89));hm=unit_hodge(harmonic.H)
                 periods[j].append([hm[0,0],hm[0,1],hm[1,1],float(harmonic.density.mean())])
                 moments[j].append(moment(harmonic));returns[j].append(error)
@@ -107,6 +111,8 @@ class NonlinearFamily:
                      explicit_positive_measure_upper=envelope['positive_mixture_upper'],original_time_subset_fixed_mixture=subset_bound,
                      inherited_full_path_fixed_mixture=raw_bound,endpoint_wave=ep['upper'],
                      endpoint_three=amp,return_error=max(returns[j]),independent_hodge_area_ranges=np.ptp(H,axis=0))
+            if self.endpoint_checker is not None:
+                row['directed_motion_transfer']=self.endpoint_checker(h,sparse['xyz'][[0,-1]],endpoint_returns[j],cap)
             if base is not None:
                 row['all_new_sampled_gates']=bool(maxall<base['registered_global_target_error']
                      and np.max(G)<=1 and diameters[j][0]<=cap and min(mark)>.30
@@ -117,7 +123,8 @@ class NonlinearFamily:
             records.append(row)
             np.savez_compressed(out/f'actual-complete-local-torus-world-step-{j}.npz',time=ts,worst=W,geometry=G,
                                 marks=np.asarray(marks[j]),moments=moment_table,period_area=H,shift=lift,
-                                center=center,positive_center=mix,probability_weights=weights,step=h,cap=cap)
+                                center=center,positive_center=mix,probability_weights=weights,step=h,cap=cap,
+                                true_endpoint_returns=np.asarray(endpoint_returns[j]))
             print('actual corrected whole torus, shape, joint physical motion and one global tensor',row,flush=True)
         return records
 
