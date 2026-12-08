@@ -53,5 +53,12 @@
     0.75,
     1
   ],
-  "physical_world_amplitude": 0.00002
+  "physical_world_amplitude": 0.00002,
+  "recovery_of_zero_science_parent": {
+    "run": 47996328209,
+    "job": 147240439069,
+    "failed_step": "Read the triggering configuration and every pinned scientific source",
+    "reason": "workflow GITHUB_TOKEN installation REST quota before restore",
+    "unchanged_scientific_blob": "51b6cbe6311679b2f0d093fcfd9c8ef1706f46e9"
+  }
 }
