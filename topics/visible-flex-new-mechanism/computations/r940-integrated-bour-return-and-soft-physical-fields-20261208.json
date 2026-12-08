@@ -1,14 +1,38 @@
 {
-  "entry": "certify.py",
+  "entry": "tight_diameter.py",
   "programs": {
+    "world.py": [
+      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+      "c22b34df8cacfe335de954920107c309725ff164"
+    ],
+    "sections.py": [
+      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
+      "103cae30a951221b1ed11b45616527655d72bcf6"
+    ],
+    "free_spine.py": [
+      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
+      "16d31a17932df2737534fdad5bcd174b442d17af"
+    ],
+    "scalar_graph.py": [
+      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
+      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
+    ],
+    "balanced.py": [
+      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
+      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
+    ],
     "certify.py": [
       "scripts/r940_certify_the_entire_balanced_bour_graph_endpoint_diameters_and_displacements_with_two_exact_rigid_orientations.py",
       "c66f024913efce3a24d3d0f55437db2b45e6a6eb"
+    ],
+    "tight_diameter.py": [
+      "scripts/r940_enclose_the_initial_balanced_screw_torus_diameter_at_tube_precision_and_measure_the_intervening_physical_contact_radii.py",
+      "0815fab20c5939f44c5976c9a72808c7990065e3"
     ]
   },
-  "subject": "Certify the real signed generator at all pitches and the registered endpoint witnesses and diameters of the actual balanced graph with Arb and exact rational Davenport eigenvalue upper bounds.",
   "previous": [
     16145530638,
     "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
-  ]
+  ],
+  "subject": "Tighter directed entire initial diameter for the reach threshold, all missing midpoint pitches of the contact spine, and interior-time physical focal profiles. No rigid weights recomputed."
 }
