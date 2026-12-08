@@ -35,11 +35,18 @@ def trial_mesh(rows):
         indices.extend([i]*n)
     starts=np.array([*starts,rows[-1,3]])
     which=np.array(indices)
-    cut=int(np.argmin(abs(starts-ANCHOR)))
-    if cut!=90275 or abs(starts[cut]-ANCHOR)>1e-13:raise ValueError('center')
-    starts[cut]=ANCHOR
+    if len(starts)!=218468:raise ValueError('initial panel count')
+    cut=int(np.searchsorted(starts,ANCHOR))
+    if starts[cut]!=ANCHOR:
+        if min(starts[cut]-ANCHOR,ANCHOR-starts[cut-1])<1e-13:
+            cut=int(np.argmin(abs(starts-ANCHOR)))
+            starts[cut]=ANCHOR
+        else:
+            starts=np.insert(starts,cut,ANCHOR)
+            which=np.insert(which,cut,which[cut-1])
     h=np.diff(starts)
-    if len(h)!=218467 or np.any(h<=0):raise ValueError('panel widths')
+    print('shared interior meridian',cut,'panel count',len(h),flush=True)
+    if np.any(h<=0):raise ValueError('panel widths')
     if np.any(starts[:-1]<rows[which,0]) or np.any(starts[1:]>rows[which,1]):
         raise ValueError('a trial panel crosses a reference polynomial seam')
     return starts,h,which,cut
