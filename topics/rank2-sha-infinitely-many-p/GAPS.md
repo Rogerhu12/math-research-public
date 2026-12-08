@@ -4,7 +4,17 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 当前缺口（R1389–R1390）
+## 当前缺口（R1391–R1393）
+
+在指定的正密度分裂素数类，设 $D:y^2=x^3-648$、$D':y^2=x^3-200$。R1391 已将 $D$ 的原首导数写成一个具体权二过收敛模形式的普通投影；R1393 给出其首位的三个有限四元数范数壳及全值的逐层收敛式。首位为零时，R1390 的原始 Gross 点整除检验仍能检测任意有限正估值。R1392 以另一张固定权二表消去共同的 Katz 因子，即使 $D$ 的首导数为零，仍能单独检验 $D'$。无穷多个不同素数中至少一张目标表违反相应整除条件的证明仍缺。 [R1391](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)、[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)、[R1393](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
+
+R1392 的单曲线检验允许第一条曲线有更高阶零点。在同一原始分裂坐标下，用两张固定权二 Gross 点表计算 $N_{P,n,k}$ 和 $N_{J,n,k}$。若某些 $n,k\ge1$ 使
+\[
+ v_p N_{P,n,k}<\min\{n+k,\ 2k+v_p N_{J,n,k}\},
+\]
+则整个通常 $\Sha(D'/\mathbf Q)[p^\infty]$ 有限。这条不等式与整商在平凡字符处为单零点等价。原 $P$ 表二阶二项矩在某层不被 $p^n$ 整除，则对两曲线都有效；三阶矩在某层不被 $p^n$ 整除，则至少一条曲线有效。若后者发生在无穷多个 $p$，固定二元集合中必有一条满足主目标。
+
+## 第一个分裂素数检验（R1389–R1390）
 
 对固定秩二曲线 $D:y^2=x^3-648$，已把“某个普通首导数不为零”的充分条件化为固定权二形式的逐层整数整除检验。要闭合主目标，现可证明在所指分裂素数类中有无穷多个 $p$ 各有某层 $n\ge1$ 使 $p^n\nmid S_n$。筛掉所有大 $p$ 的首层单位仍留下后层检验；已证明的单素数 $5,7,11,13$ 与惰素数密度一的复值非消失均未给出这一频率。整 Katz 平方确定了每个零点的重数，原始点迹给首次失效的层数；尚无跨素数的失效率下界。[整平方](results/R1389-the-entire-ordinary-katz-quotient-as-the-square-of-the-original-quaternionic-period.md)、[原始整数迹](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。
 
