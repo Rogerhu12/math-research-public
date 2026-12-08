@@ -1,0 +1,49 @@
+name: Integrate the Gauss residual at two moving singular endpoints
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-singular-gauss.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  weights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_singular_gauss_time.py
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          artifact-ids: '16170227061'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/measure
+      - run: |
+          set -o pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_singular_gauss_time.py
+          tape=$(find "$RUNNER_TEMP/measure" -name negative-gauss-time-budgets.npz -type f)
+          python "$src" "$tape" | tee "$RUNNER_TEMP/weighted-gauss.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weighted-gauss-prices-${{ github.run_id }}
+          retention-days: 2
+          path: ${{ runner.temp }}/weighted-gauss.txt
