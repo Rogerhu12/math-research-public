@@ -415,3 +415,5 @@
 2026-12-08 13:51:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1411。在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 13:51:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 13:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1411 run38成功正式d4b39768；拒推后3次actual pull/rebase，最后13:51:30读9e3ebf41，两README无差。完整同号补篇6a163a37由全部原wild层恢复二次signed系数，误差p^m、全层整性与正核精度损失均证明，偶层保原BKO局部类。根及两peer全文核验；继续跨素数非零，主目标未完成。
