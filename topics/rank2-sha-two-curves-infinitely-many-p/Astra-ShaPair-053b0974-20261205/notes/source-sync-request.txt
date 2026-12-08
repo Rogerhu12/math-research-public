@@ -1,6 +1,4 @@
-source-sync-request: 46
+source-sync-request: 47
 session: Astra-ShaPair-053b0974-20261205
-requested_utc: 2026-12-08 19:26:50 UTC
-reason: native executor remains unavailable; repeat literal partial clones and pulls of both repositories and compare all three rule blobs
-previous_public_pull: 8ef11c2c37b0d7cfe1c9221b588cf3968b4df6d6 at 2026-12-08 18:49:58 UTC
-previous_private_pull: e99b0774bba73c044af7a502202fcd5f886de924 at 2026-12-08 18:42:14 UTC
+requested_utc: 2026-12-08 20:14 UTC
+Perform the existing two-repository partial-clone and literal pull workflow, preserving its read-only checks and rule-blob comparison. Native executor remains offline. Previous completed read: public 650deeadd067988e1603ef0ac8e3e0d3aa401e08 at 19:27:52 UTC; private ec8fc1cc2eb2a05cb80a6d293214522c3d5cc065 at 19:29:32 UTC. Root must read the full success log before recording completion.

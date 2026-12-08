@@ -1,5 +1,5 @@
 # log
 
-第115：同一固定覆盖保全部原β及inseparable行，四个3标单位在2473有−4I4估值阵；g(div F)^3=u^{12n}B^−64V^{96a}。单一Q源h=ψ3/3给原moving divisor、真[3]推前核及四固定flex线读数，逐有效交次数384+408q；共同原jB仍未排零。
-两原目标未完成；继续真norm3四核的水平/vertical交数及Hilbert一侧trace。
-source46两库actual pull已读，规则未变；原生离线时仅小文本API回退。
+第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。
+两个原目标未完成；继续真全β商到原±P、±Q的函数比较及Hilbert Uq−1核。
+source46两库actual pull已读；source47请求随本提交触发现有workflow，须读成功日志后记账。
