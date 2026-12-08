@@ -30,7 +30,7 @@ def perron(B):
     u = np.sqrt((B.sum(axis=2).max(axis=1))*(B.sum(axis=1).max(axis=1)))
     for _ in range(4):
         v = B.transpose(0,2,1) @ (B @ x)
-        u = np.minimum(u,np.sqrt((v/x).max(axis=1))*inflate)
+        u = np.minimum(u,np.sqrt((v/x).max(axis=(1,2)))*inflate)
         x = v/np.maximum(1e-150,v.max(axis=1,keepdims=True)) + .000001
     return u*inflate
 windows=[(0,46,47),(0,24,47),(25,39,47),(40,46,47),
