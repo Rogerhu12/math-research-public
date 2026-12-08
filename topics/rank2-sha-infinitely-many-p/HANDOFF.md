@@ -33,3 +33,5 @@ R1433完整奇邻非零证明、六期真实旧表、双模型共同ray和E50000
 在同一正密度 ray 构造非交换 Gaussian/Hamilton 两轴、真实非零奇邻及非零二层中心；两参考共同含 E28125。完整局部投影给 FG=X^{p/(p+1)}ιBG2=−BG/4+d*BG*，FH=BH/4+e*BH*，从而 FH=WFG+(U+W)BG/4。保留半对数倒数相位、W′和非零质量，证明同一素数两种真选择至少一种 U(0)+W(0)≠0；好素 principal-idele 因子相消，不会凭空给原首导的非零值。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
 
 实际同步：2026-12-08 19:09:54 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52cd0fe796b2dc989ca188fded05324c24ad8a81**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 19:09:57 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b8147762efe699c6a900bd199e8f217039e939b7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
