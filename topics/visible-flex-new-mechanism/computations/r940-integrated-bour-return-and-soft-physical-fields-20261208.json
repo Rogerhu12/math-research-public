@@ -1,5 +1,5 @@
 {
-  "entry": "marked_energy.py",
+  "entry": "physical_periods.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -125,17 +125,30 @@
       "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
       "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
     ],
-    "marked_energy.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
+    "geometry.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_free_the_registered_material_map_and_the_common_spatial_tensor_on_the_entire_rigorously_thick_bour_spline_torus.py",
+      "52597ec2782485e657bb641e042c696e5e1bd0e7"
+    ],
+    "joint_all.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_all_world_coordinates_material_coordinates_and_one_complete_spd_target_from_the_proved_thick_spline_torus.py",
+      "070a2a3413731dcbdd133b5506615da086a4eebb"
+    ],
+    "physical_periods.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
+      "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Directed whole-endpoint marked Hodge energy of the geometrically proved time-spline torus",
-  "additional_previous": [],
+  "subject": "Move the two physical marked periods and the entire area together with full material tensors at the true D0 scale",
+  "additional_previous": [
+    [
+      16163348638,
+      "e0f42e9a190d176bd851fe3e51c2a6b35a59a635ec293e82b4bf49cc6cc7bff4"
+    ]
+  ],
   "restore_members": [
     "world-time-spline-sites.bin",
     "registered-chart-spline-sites.bin"
