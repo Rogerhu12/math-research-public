@@ -26,7 +26,9 @@ R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：�
 
 第136（79d7ff8ad7209541cadd91eb1f7a988d820ffbcc，issue85评论7534859709）：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
 
-第137：八个明确Gaussian射线实现原Q、iP、Q+iP三真轨的全部入选模式；三固定轨因子及原短轨以det8估值阵给四独立Kummer角。同一广义Jac的真实Heisenberg中心在固定四radicals时自由校正C，故在完整原C与B皆零的正密度q上可指定所有四角，全部剩余有色乘积按确切等式补偿。没有新增完整B非零供给，也没有随维数/模数统一的q计数。
+第137（6ed045c4d10fa12693b292765553f07e1e9c87b6，issue85评论7534949264）：八个明确Gaussian射线实现原Q、iP、Q+iP三真轨的全部入选模式；三固定轨因子及原短轨以det8估值阵给四独立Kummer角。同一广义Jac的真实Heisenberg中心在固定四radicals时自由校正C，故在完整原C与B皆零的正密度q上可指定所有四角，全部剩余有色乘积按确切等式补偿。没有新增完整B非零供给，也没有随维数/模数统一的q计数。
+
+第138：原完整unit Mellin无条件T²使M₂恰由真实(p−1)阶矩除δ²读取；固定[1+i]商上原两行的全部系数精确为原旧标w(P)^(4j+1)有号和。以同一固定椭圆积分Z的截断log/log²给完整M₂模p读数，双usual无限再付log³及模p⁴；反号旧ray上Fermat商只在整个轨道相消后除p。剩两个完整指定迹的水平非零，非首系数或无权M0。
 
 ## 正在继续的准确接口
 
@@ -50,8 +52,10 @@ source51 run48184314556/job147895212081两库真实partial clone/pull成功；ro
 
 native最近23:37:06仍不可用；恢复即重建两库partial checkout并优先git。至少每小时两库真实pull；API fresh-parent读取不算pull。非快进立刻pull --rebase再推，禁force。native不可用按根17用小文本API回退、fresh parent和own-H lease。23:18:01 REST403后全组退避保稿继续，23:34:19根单probe恢复。
 
-H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；84增至203时已全文读f8 R1及H，root确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
+H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；23:45:31 issue84复读仍204条，无新评论。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: c73de11301a18392247c77552ea0b8718a045847
-- api_fallback_checked_utc: 2026-12-08 23:43:48 UTC
+- api_fallback_checked_commit: 074a6f0932eb63bcc89f97c1333832cc3d79dffd
+- api_fallback_checked_utc: 2026-12-08 23:48:13 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+source52于2026-12-08 23:48:12 UTC请求existing两库实际partial clone/pull；未读成功完整日志前actual读点及小时截止仍为source51，不把请求当pull。

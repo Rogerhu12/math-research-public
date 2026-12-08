@@ -426,3 +426,10 @@
 第137：八个明确Gaussian射线实现原Q、iP、Q+iP三真轨的全部入选模式；三固定轨因子及原短轨以det8估值阵给四独立Kummer角。同一广义Jac的真实Heisenberg中心在固定四radicals时自由校正C，故在完整原C与B皆零的正密度q上可指定所有四角，全部剩余有色乘积按确切等式补偿。没有新增完整B非零供给，也没有随维数/模数统一的q计数。
 
 [完整证明](results/R57-one-hundred-thirty-seventh-supplement-the-complete-products-after-removing-the-three-original-marked-orbits.md)。
+
+
+## 第138补篇：原旧标上的完整二阶Mellin读数
+
+第138：原完整unit Mellin无条件T²使M₂恰由真实(p−1)阶矩除δ²读取；固定[1+i]商上原两行的全部系数精确为原旧标w(P)^(4j+1)有号和。以同一固定椭圆积分Z的截断log/log²给完整M₂模p读数，双usual无限再付log³及模p⁴；反号旧ray上Fermat商只在整个轨道相消后除p。剩两个完整指定迹的水平非零，非首系数或无权M0。
+
+[完整证明](results/R57-one-hundred-thirty-eighth-supplement-the-complete-quadratic-mellin-digit-on-the-original-old-marks.md)。
