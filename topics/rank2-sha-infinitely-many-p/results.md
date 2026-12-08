@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1374（固定秩二 Eisenstein 族在全部惰素代数权的原 signed 比）**。Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在 K_p 上的整同构消去共同局部周期而保留全部阶乘和 Euler 因子。得到每个大惰素处同一高值比的精确估值斜率，原通常主部不有限迫 H_D(p+1) 至少含 p⁴；另给固定代数标记族及完整 PF 系数公式。[完整证明](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md)。
+
 - **R1373（原中央第三位在纯虚 CM 图上的完整二次迹）**。在全部原旧标记上隔离唯一极系数，证明精确 Fourier 交换并计算纯虚 CM 图的全部极点留数。带 Teich 权的真实代数迹保留中央项和两个端点；仅用水平阶一、二的整 Selmer 行给端点深度，不套用非法高阶整性范围。[完整证明](results/R1373-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md)。
 
 - **R1372（原首环面矩与单一秩二高中心值的精确估值）**。对同一表示的两条完整 Waldspurger 公式取比，结合真整数 Gram、惰素唯一估值和整谱核，得到 v_p(H_D)=2+2v_p(ã_p*)。故原 M₁ 非零恰当且仅当 v_p(H_D)=2，整个通常 Sha 主部不有限强迫至少四；无穷素数处取值二仍待证明。[完整证明](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。

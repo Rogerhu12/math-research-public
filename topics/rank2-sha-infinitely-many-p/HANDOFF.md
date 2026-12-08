@@ -15,3 +15,13 @@
 在全部原旧标记上隔离唯一极系数，证明精确 Fourier 交换并计算纯虚 CM 图的全部极点留数。带 Teich 权的真实代数迹保留中央项和两个端点；仅用水平阶一、二的整 Selmer 行给端点深度，不套用非法高阶整性范围。[完整证明](results/R1373-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md)。
 
 实际同步：2026-12-08 06:01:51 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7c522a3a43b09db88fbf42e604d37f943ba434e1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1374：固定秩二 Eisenstein 族在全部惰素代数权的原 signed 比
+
+Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在 K_p 上的整同构消去共同局部周期而保留全部阶乘和 Euler 因子。得到每个大惰素处同一高值比的精确估值斜率，原通常主部不有限迫 H_D(p+1) 至少含 p⁴；另给固定代数标记族及完整 PF 系数公式。[完整证明](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md)。
+
+实际同步：2026-12-08 06:01:54 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2690d1b621f968d430aba87d74c7ba561a406175**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 06:01:58 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fd74af1a5a6ee75bf86d5d3223ec2c862d7779cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 06:02:05 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **84bdae7cb110beab1b79b5fabe6b5c7ab5f86c12**；相对前次已读提交，根 README 与本课题 README diff 均为空。
