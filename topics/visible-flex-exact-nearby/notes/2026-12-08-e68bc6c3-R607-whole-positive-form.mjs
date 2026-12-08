@@ -15,7 +15,8 @@ body=once(body,"if(south>=.002757131||north>=.002777772||robin[0]>=(transfer?.ro
  "const riccatiPass=south<.002757131&&north<.002777772;");
 // The positive scalar pulse is identically zero on these true intervals.
 body=once(body,"return {summary,robin};","return {summary,robin,riccatiPass,absoluteDefect:[south,north],absoluteReserve:[.002757131-south,.002777772-north]};");
-const natural=Function(...Object.keys(Q),body+'\nreturn natural;')(...Object.values(Q));
+const names=['I','Z','U','add','sub','mul','div','sq','sqrt','exp','log','toFloat'];
+const natural=Function(...names,body+'\nreturn natural;')(...names.map(k=>Q[k]));
 const mid=JSON.parse(read('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json'));
 const outer=JSON.parse(read('./2026-12-07-e68bc6c3-R539-outer-polar-coefficient-receipt.json'));
 const input=JSON.parse(readFileSync(process.argv[2],'utf8'));
