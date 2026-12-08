@@ -31,7 +31,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[原圆管](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)任连续注册至少265.228 ppm。[新闭样条](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)全时材图Jac>.473、G±rII严格正。初径判定取有理(2658/1000)²区间下端，故D₀≤2.658，r=.2658≥D₀/10。双签材幅>.313656/.440477 D₀，δE>.0675406；全时双法弦8534489余区经真短径全清，reach≥.2658。该注册误差>.46121；[两实际端面的无标调和能量](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)证明任两端独立注册仍有≥2636.58 ppm，须改变物像。[完整三场与活动直径](notes/2026-12-08-three-genuine-fields-move-from-the-proved-spline-torus-and-leave-a-common-metric-residual.md)改物形、材料图与固定SPD，4+8步后65时log .421163、相对.485763、两签>.3097/.4508 Dcap；新整焦/双足另付，固定g未达。
+[原闭样条](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)以精确有理(2658/1000)²下端判初径，D₀≤2.658、全时reach≥.2658、δmat>.313656D₀、δE>.0675406；[两个原端面](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)任独立注册仍需≥2636.58 ppm。[八步后真正改变的全时环面](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)同一物上D₀≤2.66478、reach≥.266478、双签材幅>.30862622/.44992944D₀、δE>.07016445；该注册需相对误差>.37638302。[再两轮7步](notes/2026-12-08-three-genuine-fields-move-from-the-proved-spline-torus-and-leave-a-common-metric-residual.md)改变完整世界/材料/共同SPD。末21760变量物65相log .380593、相对.445016、两签.30737/.45510Dcap；其连续管与全共同g仍开。
 
 ## 共同完成门
 
