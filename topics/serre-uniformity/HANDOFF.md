@@ -35,3 +35,13 @@
 本次实际同步：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：archheight
+
+**R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue**（已证明）：[完整证明](results/R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue.md)。把共同保留根的极点标签分离推进到所有实号：任嵌套admissible a|a′，变化标签的同一原极点总权重≥(logH+logR∞)/3−11a′=2h(u)/3−11a′。在收缩实嵌入保留Padé消失阶，实高度以正号出现；无变化标签时P_all·R∞^{2/a′}<e⁶⁶，有嵌套对时|A|≤2160H^{3+66/logP_all}。故超该高度区间的所有真实p≡1(mod3)整层必须全部进入P/m的类群或单位损失。若另有真实Eisenstein商域，变化标签仅能落在q≥P_M²/4；每个真实该域p还使p·3^{−a_M(p²−1)/3}在所有原极点都是立方，J为有理立方时就是p自身。仍没有删除实单位或类群阻碍。
+
+根与kummer全文核对15311字正文；根另核R2101及共同Eisenstein角度§§1–2适用范围。确认两个实嵌入的成对范数、正负Z的唯一实立方根、全部有限处的分母、常数10与11、θ对所有原层共同和固定B₀的三挠切空间方向。整数2160留有余量，未以单个局部根替代F中的共同全局根。
+
+本次实际同步：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
