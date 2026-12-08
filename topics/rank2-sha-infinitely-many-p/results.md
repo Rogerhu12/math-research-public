@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1356（第二诱导域原类的精确偶阶与领先严格直线）**。直接对原旧测试使用轨道非平凡定理，证明其环面函数非零；等变普通 Selmer 复形在 z² 上为交替矩阵。若原通常 Selmer 维数为二，则原类的阶为正偶数且首非零项落在原严格直线；因此这两条分支的一阶导数确实消失，不能代替高斯方向的非零判据。[完整证明](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
+
 - **R1355（原交叉旧向量的完全消失与两条秩二曲线的混合二阶矩）**。完整旧角色线和逐 Hecke 范数层反对合证明交叉向量为零，使原二阶矩只剩两个一阶角导数的乘积，所有旧剩余层仍保留。实际模 p 混合测试来自权 p²+1 的驯模形式；选定系数和原投影的无穷素数非零仍未证明。[完整证明](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)。
 
 - **R1354（两条原高斯椭圆单位族的固定二次 Brauer 目标与整数指数）**。真正有界射线系的两条原单位族在杯积中消去全部变动特征，得到固定二次特征的 Brauer 类；有限权值处两局部坐标均非零。整数主猜想和秩零行的剩余控制给另一局部坐标的精确单位指数；若通常主部无限，原高秩单位至少被 p³ 整除。仍需无穷素数上的指数上界。[完整证明](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。

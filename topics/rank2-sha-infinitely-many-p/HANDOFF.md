@@ -15,3 +15,9 @@
 完整旧角色线和逐 Hecke 范数层反对合证明交叉向量为零，使原二阶矩只剩两个一阶角导数的乘积，所有旧剩余层仍保留。实际模 p 混合测试来自权 p²+1 的驯模形式；选定系数和原投影的无穷素数非零仍未证明。[完整证明](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)。
 
 实际同步：2026-12-08 04:08:29 UTC，Actions run 47984201154 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f63c2095f928eec38e63d0b97dd0def5a45c220e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1356：第二诱导域原类的精确偶阶与领先严格直线
+
+直接对原旧测试使用轨道非平凡定理，证明其环面函数非零；等变普通 Selmer 复形在 z² 上为交替矩阵。若原通常 Selmer 维数为二，则原类的阶为正偶数且首非零项落在原严格直线；因此这两条分支的一阶导数确实消失，不能代替高斯方向的非零判据。[完整证明](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
+
+实际同步：2026-12-08 04:08:32 UTC，Actions run 47984201154 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fbcd023748387f6695ce2f511577135ed22aca6c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
