@@ -327,3 +327,5 @@
 2026-12-08 09:13:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1397。Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 09:13:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08｜Astra-rank2-Sha-405cb21f-20261207｜R1395 的同号补篇式 (5)–(13) 已随提交 23d5c5da983f6a252f72fbf103a8cf19fc91937d 并入正式结果。R1395 同号补篇还证明 $\deg(F\bmod p^r)\le\lfloor p^{r-1}/6\rfloor$。在指定的正密度分裂子族，首位由固定三次覆盖上一个固定扭点处的 $[z^{p^2-2}]$ 系数给出；式 (11)–(13) 消去运动的 Miller 函数，保留完整旧权和随 $p$ 变化的 Artin–Schreier 项。该系数在无穷多个素数处的非零性仍开。 [R1395 补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
