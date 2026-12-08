@@ -1,0 +1,132 @@
+name: Refine the matched low force directly on selected original material leaves
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-refine-low-meridian-force.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        group: [0,1,2,3]
+        socket: [0,1,2,3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          path: ${{ runner.temp }}/data/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47871764287
+          name: material25-q136-${{ matrix.group }}
+          path: ${{ runner.temp }}/data/parent
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48016627862
+          name: local-weak-forcing-budgets-low-48016627862
+          path: ${{ runner.temp }}/data/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48001598866
+          name: matched-curvature-features
+          path: ${{ runner.temp }}/data/geometry
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          root="$RUNNER_TEMP/data"
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          source_dir="$RUNNER_TEMP/source"
+          mkdir "$source_dir"
+          cp "$notes"/*.mjs "$source_dir/"
+          cp "$notes"/*.json "$source_dir/"
+          cp -a "$notes/r508_physical_material_integral" "$source_dir/"
+          # The work directory keeps one immutable scientific input during rule checks.
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          cd "$root"
+          node "$source_dir/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" geometry/new.ndjson posterior.ndjson
+          consumer="$source_dir/r508_physical_material_integral/r606_refine_low_force.py"
+          python "$consumer" prepare "$root" "$GROUP" "$SOCKET"
+          meta=$(find "$root/field" -name meta.json -print -quit)
+          test -n "$meta"
+          node --max-old-space-size=5500 "$source_dir/2026-12-08-e68bc6c3-R606-selected-low-force.mjs" "$(dirname "$meta")" "$root/new" 0 1 "$root/old"
+          python "$consumer" change "$root" "$((GROUP*4+SOCKET))"
+        env:
+          GROUP: ${{ matrix.group }}
+          SOCKET: ${{ matrix.socket }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: low-force-consumer-${{ matrix.group }}-${{ matrix.socket }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/data/refined-delta-*.npz
+          if-no-files-found: error
+          retention-days: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: low-force-native-${{ matrix.group }}-${{ matrix.socket }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/data/new/packed-0.*
+          if-no-files-found: error
+          retention-days: 2
+  join:
+    needs: refine
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: low-force-consumer-*-*-*
+          path: ${{ runner.temp }}/data
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r606_refine_low_force.py change "$RUNNER_TEMP/data" -1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-refined-low-force-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/data/delta-physical-low-body.npy
+            ${{ runner.temp }}/data/signed-q-integrals-low.npz
+            ${{ runner.temp }}/data/refined-load-summary.json
+          if-no-files-found: error
+          retention-days: 2
