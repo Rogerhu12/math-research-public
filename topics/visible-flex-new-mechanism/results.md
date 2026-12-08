@@ -229,3 +229,6 @@
 
 - 新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
 - [Actual conformal Poisson correction and its full held-out curvature and tensor costs](results/R940-a-finite-conformal-poisson-fit-lowers-the-frozen-torus-curvature-but-misses-the-held-out-radius-and-tensor-conditions.md).
+
+- [One exact marked conformal class and total area over all 75 complete continuous quartic torus segments](results/R940-one-continuous-quartic-family-of-physical-torus-immersions-has-exactly-the-same-marked-conformal-class-and-total-area-at-every-time.md).
+- [Quadratic physical shape, a marked harmonic atlas, ambient conformal curvature correction and an external-pole certificate](results/R940-a-quadratic-world-change-and-a-marked-harmonic-chart-separate-the-two-periods-from-the-entire-moving-torus-area-density.md).
