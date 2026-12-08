@@ -1,0 +1,120 @@
+name: Test which pairs of actual saddle core feet can share a single exterior level sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-joint-material-contact-compatibility-on-the-complete-saddle-closing.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exceptional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        oct: [2,3]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          name: true-meridian-contact-cubes-octant-${{ matrix.oct }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          artifact-ids: 16119203302
+          merge-multiple: true
+          path: physical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          artifact-ids: 16118456983
+          merge-multiple: true
+          path: edge
+      - name: Collect outward-rounded material normal caps with their actual segment parameters
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/05e173006526ac299501d5a4ec6f22753777effc --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 05e173006526ac299501d5a4ec6f22753777effc
+          gh api repos/${{ github.repository }}/git/blobs/f988f5d2619ca74e305e01bf307abbd4da98a92a --jq .content | base64 -d > directed.cpp
+          test "$(git hash-object directed.cpp)" = f988f5d2619ca74e305e01bf307abbd4da98a92a
+          g++ -std=c++20 -O3 -march=native -DRECORD_MATERIAL_NORMALS directed.cpp -o cone
+          mkdir result
+          gzip -d previous/residual-*.bin.gz
+          ./cone edge/edges.txt physical/frames.txt "previous/residual-$OCT.bin" "result/material-$OCT.bin" "$OCT" | tee "result/adaptive-$OCT.txt"
+          gzip -2 result/*.bin
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-normal-caps-for-pairs-${{ matrix.oct }}
+          path: result/
+  interval-level:
+    needs: exceptional
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        oct: [0,1,2,3,4,5]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: material-normal-caps-for-pairs-*
+          merge-multiple: true
+          path: material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47957543383
+          pattern: individually-certified-saddle-cone-costs-*
+          merge-multiple: true
+          path: adaptive
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47957543383
+          name: directionally-certified-saddle-left-limit-region-${{ matrix.oct }}
+          path: prior
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47956054909
+          artifact-ids: 16121551713,16121386492
+          merge-multiple: true
+          path: feet
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Check simultaneous physical membership and finite clique covers only on unpaid boxes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/d73c16d66089008e0e8b43303c478c7dbddca974 --jq .content | base64 -d > left.cpp
+          test "$(git hash-object left.cpp)" = d73c16d66089008e0e8b43303c478c7dbddca974
+          gh api repos/${{ github.repository }}/git/blobs/f988f5d2619ca74e305e01bf307abbd4da98a92a --jq .content | base64 -d > directed.cpp
+          test "$(git hash-object directed.cpp)" = f988f5d2619ca74e305e01bf307abbd4da98a92a
+          gh api repos/${{ github.repository }}/git/blobs/e4c5fa71f77d86ff38c80442ea4446ddcad06dc7 --jq .content | base64 -d > previous-directed.cpp
+          test "$(git hash-object previous-directed.cpp)" = e4c5fa71f77d86ff38c80442ea4446ddcad06dc7
+          sed 's/^int main(/int previous_directional_executable(/' previous-directed.cpp > directed_library.cpp
+          g++ -std=c++20 -O3 -march=native directed.cpp -o hull
+          gzip -d adaptive/*.gz material/*.gz prior/*.gz
+          mkdir result
+          ./hull body/cell.bin feet/foot-2.bin feet/foot-3.bin adaptive/adaptive-2.bin adaptive/anchor-2.bin adaptive/adaptive-3.bin adaptive/anchor-3.bin material/material-2.bin material/material-3.bin "prior/multiple-$OCT.bin" "result/multiple-$OCT.bin" | tee "result/interval-$OCT.txt"
+          gzip -2 "result/multiple-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-common-empty-sphere-saddle-level-region-${{ matrix.oct }}
+          path: result/
