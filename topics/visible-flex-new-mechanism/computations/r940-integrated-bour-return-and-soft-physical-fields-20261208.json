@@ -1,5 +1,5 @@
 {
-  "entry": "whole_third.py",
+  "entry": "covector_peak.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -253,23 +253,57 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
       "f47721c116aaff0b549d057c6b46f6fdf007204a"
     ],
-    "quarticproof.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
-      "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
+    "normal_characteristics.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_check_shared_asymptotic_directions_in_the_harmonic_charts_of_the_complete_thick_isoperiodic_quartic_torus.py",
+      "8c9c59a08306deca76d479a785001d1ff305f3ec"
     ],
-    "whole_third.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_spatial_least_singular_value_and_all_three_material_derivative_orders_of_the_original_entire_quartic_torus.py",
-      "91bc823dbdc2d292c184991991e36370f0bb2183"
+    "actual_glancing.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_measure_transverse_and_glancing_shared_characteristics_of_the_actual_registered_thick_torus_metric_operator.py",
+      "74412f55e6241d5f42c6c72b46beafeab55369ea"
+    ],
+    "covector_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_construct_the_shared_material_covector_and_phase_normal_world_velocity_on_the_complete_thick_quartic_torus.py",
+      "a1f734f8ede2b50d920ea782e90331ef3993c8eb"
+    ],
+    "shared_covector.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_take_a_complete_world_step_on_the_strictly_thick_torus_using_the_exact_cancellation_of_shared_tangential_covector_derivatives.py",
+      "ccfbcd2cb15a993510a1dcc8d1e55defb427f646"
+    ],
+    "return_jets.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_exact_two_harmonic_periods_and_area_after_a_shared_covector_world_displacement_by_conjugated_physical_affine_generators.py",
+      "17c3959d7d6dc91ff7cf96b6d98ce48ac7945cd8"
+    ],
+    "covector_return.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_project_the_measured_shared_covector_direction_to_both_periods_and_area_then_restore_the_same_constraints_nonlinearly_on_each_actual_torus.py",
+      "3be1f4a899ab8859be677dac43dddaa6d1acfbfe"
+    ],
+    "covector_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_actual_two_time_generalized_spectral_and_tube_rows_for_one_shared_material_covector_and_independent_torus_normals.py",
+      "db0e3e3e753b68dfd2439e49409c31b681da2d30"
+    ],
+    "covector_peak.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
+      "ccf30f638e45fef82ff3f5c08244caa225a9e869"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Bound all physical material chart singular values and third derivatives before propagating the strict torus reach",
-  "additional_previous": [],
+  "subject": "Directly reduce the full generalized spectrum within the marked-period/area constrained physical thick torus family",
+  "additional_previous": [
+    [
+      16179384245,
+      "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
+    ]
+  ],
   "restore_members": [
     "canonical-period-world-knots.bin",
-    "canonical-period-world-slabs.txt"
+    "physical-quartic-predictor-and-intrinsic-period-data.npz",
+    "geometry-reserved-canonical-conformal-controls.npz",
+    "true-period-projected-normal-world-density-controls.npz",
+    "true-period-projected-normal-density-and-independent-physical-audit.json",
+    "exchanged-time-physical-normal-density-coefficients.npz",
+    "time-exchanged-true-density-and-all-physical-gates.json"
   ]
 }
