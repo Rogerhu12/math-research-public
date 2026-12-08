@@ -1,6 +1,6 @@
 # log
 
-- 第59原三支Kummer点及O(ap)有限ST jet已登记fd709b6c；原非消失未供。
-- native恢复后literal pull/rebase核对根/题面；请求source-sync33，两库实际回执待核收。
-- 已读93e R30/32/33、1d6e统一零估计与e643实际长窗分母；追r=2至r=3原增量。
-- 第59 issue回执遇secondary限流，正文保留退避补交；两目标未完成，持续。
+- 第59–61已登记：原CM有限jet、精确SS配对、跨两study类型的完整原Gaussian三次差分整像。
+- source-sync33公09:18:49/私09:20:26实际pull及三README pins已全文核收。
+- native第60 push重试中再断线；确认未发布后以小文本API登记，恢复先处理自有重叠；#85评论限流待补。
+- 继续原余核类无界prime support、指定CM值及真Pell几何配包；两目标未完成。
