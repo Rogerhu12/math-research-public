@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 两种真实正接触和单次观察损失
+
+**R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。
+
+全部原深度现在按实际正接触支撑作有效量化，原分母任大。该界仍随UR增长；非整J的单接触CM不因本条消失。下一须处理真实原T_ell支撑及固定CM比较，不能另择小曲线。完整全局量词及此前每项未付行继续以下原文。
+
 ## 原全部局部类型和固定潜好导子的剩余CM系统
 
 **R2118补充：全部原局部类型、两Smith因子与固定潜好导子的CM余支**（已证明）：[完整证明§§9–10](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。原像只需包含于非裂正规化子；实际旋转阶≥(p+1)/3。CDT整R=T与Savitt corrected6.23–6.24付非二扭好p的真tame类型，统一N_pg包含其p²。单一积分伴随在每原pole满足$\prod p^{b_p+d_{p,q}(b_p)}\mid q+1-\epsilon_qa_q(A)$，其中$d=\min(b,v_p(q-1),v_p t)$、裂K_p时≥min(b,h_p)。更强全部原m_p无损满足$\prod p^{m_p+d_{p,q}(m_p)}\mid\prod_{f\ {\rm exact}\ N_{\rm pg}}(q+1-\epsilon_qa_q(f))$，无C除数。固定N_pg|N_*，除一有效有限素集外，同一真CM伴随实现所有完整p^{m_p}、同一K且m_p=h_p；有限素集所见原j仅有限（无效）。变化N_*和存活CM比较素仍未绝对有界。

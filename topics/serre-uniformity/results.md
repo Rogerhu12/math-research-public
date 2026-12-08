@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。
+
 - **R2118补充：全部原局部类型、两Smith因子与固定潜好导子的CM余支**（已证明）：[完整证明§§9–10](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。原像只需包含于非裂正规化子；实际旋转阶≥(p+1)/3。CDT整R=T与Savitt corrected6.23–6.24付非二扭好p的真tame类型，统一N_pg包含其p²。单一积分伴随在每原pole满足$\prod p^{b_p+d_{p,q}(b_p)}\mid q+1-\epsilon_qa_q(A)$，其中$d=\min(b,v_p(q-1),v_p t)$、裂K_p时≥min(b,h_p)。更强全部原m_p无损满足$\prod p^{m_p+d_{p,q}(m_p)}\mid\prod_{f\ {\rm exact}\ N_{\rm pg}}(q+1-\epsilon_qa_q(f))$，无C除数。固定N_pg|N_*，除一有效有限素集外，同一真CM伴随实现所有完整p^{m_p}、同一K且m_p=h_p；有限素集所见原j仅有限（无效）。变化N_*和存活CM比较素仍未绝对有界。
 
 - **R2118补充：多个原有限表示的同一低层椭圆曲线**（已证明）：[完整证明](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。选原异常素集合且各有二扭好p，取同一全局twist E0在这些p好、全部pole半稳定；$N_0$为其潜好导子，$L$含各$N_0\prod_{s_{p,q}<a_p}q^2$。有只依L的有效整数C(L)，令$M=\prod p^{a_p}/\gcd(C(L),\prod p^{a_p})$，M>1则同一真Q曲线A实现$A[M]\simeq E_0[M]$；全部$s_{p,q}<v_pM$的真Tate深度同时保持，某$v_pM>h_p$即A非CM且该h精确。取$a_p=m_p=\min_qv_p(-v_qJ)$，A的j整、导子N0，且$M\mid\gcd_q(q+1-\epsilon_qa_q(A))$，故$M\le\min_q(\sqrt q+1)^2$。三套整Hecke分离元及DFG真有限点付全部模与同一A，无K/类群/原系数依赖；C随L、任大最小pole与无越层时CM伴随仍留。
