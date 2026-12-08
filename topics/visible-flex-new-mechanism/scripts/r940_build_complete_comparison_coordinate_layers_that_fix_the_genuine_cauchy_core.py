@@ -55,7 +55,7 @@ class CompleteTargetWithGradient:
         if error>3e-5:raise ArithmeticError(("The full saved comparison-target derivative failed",error))
         return error
 
-def rational_layer_certificate(coeff,cells,cutoff_s=.97):
+def coarse_rational_layer_certificate(coeff,cells,cutoff_s=.97):
     sc=Fraction.from_float(float(cutoff_s))
     if not (Fraction(9216,12500)<sc<1):
         raise ArithmeticError("The exact global cutoff-gradient bound is inapplicable")
@@ -69,6 +69,44 @@ def rational_layer_certificate(coeff,cells,cutoff_s=.97):
                 Lipschitz_upper=float(np.nextafter(float(L),np.inf)),
                 whole_C2_diffeomorphism=bool(L<1),literal_identity_for_q_squared_at_least=cutoff_s,
                 actual_coefficient_l1_upper=float(M),cutoff_gradient_norm_strictly_below_two=True),L
+
+def rational_layer_certificate(coeff,cells,cutoff_s=.97):
+    """Bound the true cutoff on each actual cardinal knot rectangle."""
+    certificate,coarse=coarse_rational_layer_certificate(coeff,cells,cutoff_s)
+    sc=Fraction.from_float(float(cutoff_s));side=cells+3
+    a=np.asarray(coeff).reshape(side,side,2)
+    f=[[[Fraction.from_float(float(a[i,j,k])) for k in range(2)] for j in range(side)] for i in range(side)]
+    local=Fraction(0);used=0;scale=Fraction(cells,2)
+    def minimum_absolute(x0,x1):
+        return Fraction(0) if x0<=0<=x1 else min(abs(x0),abs(x1))
+    for i in range(cells):
+        x0=Fraction(2*i-cells,cells);x1=Fraction(2*i+2-cells,cells)
+        for j in range(cells):
+            y0=Fraction(2*j-cells,cells);y1=Fraction(2*j+2-cells,cells)
+            smin=minimum_absolute(x0,x1)**2+minimum_absolute(y0,y1)**2
+            if smin>=sc:continue
+            used+=1;v=1-smin/sc
+            M=max(sum(abs(w) for w in f[i+ii][j+jj]) for ii in range(4) for jj in range(4))
+            dx=scale*max(sum(abs(f[i+ii+1][j+jj][k]-f[i+ii][j+jj][k]) for k in range(2))
+                         for ii in range(3) for jj in range(4))
+            dy=scale*max(sum(abs(f[i+ii][j+jj+1][k]-f[i+ii][j+jj][k]) for k in range(2))
+                         for ii in range(4) for jj in range(3))
+            radial_l1=max(abs(x0),abs(x1))+max(abs(y0),abs(y1))
+            bound=v**3*(dx+dy)+6*v**2*radial_l1*M/sc
+            local=max(local,bound)
+    L=min(coarse,local)
+    certificate.update(exact_Lipschitz_upper_numerator=str(L.numerator),
+        exact_Lipschitz_upper_denominator=str(L.denominator),
+        Lipschitz_upper=float(np.nextafter(float(L),np.inf)),
+        whole_C2_diffeomorphism=bool(L<1),
+        exact_coarse_Lipschitz_upper_numerator=str(coarse.numerator),
+        exact_coarse_Lipschitz_upper_denominator=str(coarse.denominator),
+        exact_cellwise_Lipschitz_upper_numerator=str(local.numerator),
+        exact_cellwise_Lipschitz_upper_denominator=str(local.denominator),
+        actual_supported_cardinal_rectangles=used,
+        actual_cardinal_control_support='4x4; derivative differences 3x4 and 4x3',
+        exact_cutoff_numerator=str(sc.numerator),exact_cutoff_denominator=str(sc.denominator))
+    return certificate,L
 
 def variables(cells,cutoff_s=.97):
     n=cells+3;ids=np.full((n,n,2),-1,int);count=0
