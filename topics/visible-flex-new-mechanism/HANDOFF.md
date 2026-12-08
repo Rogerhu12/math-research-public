@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；06:41根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe6ef2117b5d673bfc98ec5880032c7cee**、同两源8ae463c0/2470ecfe。10:58逐项核新双bootstrap/退旧48004683851均成功；新有限320min约16:17结束，**15:45前续**，新成功才退旧。不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–55的中断/恢复见log；55于11:21:04共享403、11:33:05独探恢复，native与真pull持续。再403全员停App≥12min根独探。H<10KB/open<30KB、log每批≤5行；global专责全局。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–55的中断/恢复见log；55于11:33:05、56于12:39:00根独探恢复（56首403为12:26:15），native与真pull持续。再403全员停App≥12min根独探。H<10KB/open<30KB、log每批≤5行；global专责全局。
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
@@ -28,6 +28,8 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 [新整银行径密源](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md)只消费480466真实返回；92eede5e保持原2e−8残量门，以原行/箱构造新可行epigraph，再独立同银行谱比较。原428352点超限LP仍拒、不重；物理/基Q/复合/足/D皆不变，物理若坏仍坏，仅材料计数可增；唯一48051194597/J147425039501（91f0f155，21a88838/92eede5e）已编译并只待480466实返；尚无新结果。
 
 [材料空间与全盘逆](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：已证正权有理32→64细分保旧Q的完整函数，仅末浮转换另包；612→2244真实变量。新系数以全域正det＋恒等领/degree1证明逆，不再要求DQ近恒等。唯一48054264739（95b5ea4d，ec3fb565）只接480511末件，C¹舍入界转移旧逆证，不重算。其后[完整物理细空间源](notes/2026-12-08-the-nested-material-space-enters-the-complete-C2-physical-tensor-problem.md)已以83feb4f2/91c9fb19及新正Jacobian98750a77接唯一480542：全部足/原端点门不变，当前逆证逐系数恢复，已知坏几何仅作修复输入，不冒合格物；尚无新结果。
+
+[正线性流物理源](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md)：只接480466完整末场及它已算的A，保全部焦/双足/径/网格/共同张量门；旧轴支持留诊断，不重LP，不因换充分条件增物步。实际全盘逆与全部足恢复，连续reach仍待全域包；待真实原生回执。
 
 ## B global：同一物形的真Green配对与几何窗
 
