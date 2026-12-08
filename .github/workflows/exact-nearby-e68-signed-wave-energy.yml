@@ -1,0 +1,100 @@
+name: Bound physical controls and scalar remainders on the eight small meridians
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-signed-wave-energy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-original-twenty-five-mode-degree.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R580-interior-physical-lock.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R581-signed-field-remainder.mjs
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cd topics/visible-flex-exact-nearby/notes
+          node 2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs "$RUNNER_TEMP/old.ndjson"
+          node 2026-12-08-e68bc6c3-R581-signed-field-remainder.mjs "$RUNNER_TEMP/new.ndjson"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridian-second-costs-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/old.ndjson
+            ${{ runner.temp }}/new.ndjson
+          retention-days: 1
+  energies:
+    needs: prices
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: 0, sha: "21c7061eeb499b05e27398f5ae2251f95f035d70718b7196d305b93676003cf6"}
+          - {part: 1, sha: "7f23e9a83c9115e425c6d9871d9e193a14b82bfa967eaf74fd84f0e5239032a3"}
+          - {part: 2, sha: "8cdcff0e0bd799de28c018996f87c584abdbd222c97246e2b0acf745d85af842"}
+          - {part: 3, sha: "afacbad32e67d04456d6f9d9bfb3ecff099aa6f39cfd830dc7113e573d83fb6e"}
+          - {part: 4, sha: "f205be6209691054933c4b6c59c4dba12dd03d014641ff7bfa242c5831b60c4e"}
+          - {part: 5, sha: "8af432feee43807b772d99060daf1544f1e51dad3913c4e08e4e3e4bce3249cc"}
+          - {part: 6, sha: "49cb08d85356d318122ed425f25aa00b4a50727b4a936b48d7e1a60265a85a4c"}
+          - {part: 7, sha: "e9d897dbfa50d762ad07dc9bca0a7ad25cb27784ec7797421ae6fc1fcb728554"}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_wave_energy.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: meridian-second-costs-${{ github.run_id }}
+          path: ${{ runner.temp }}/costs
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          name: small-physical-meridian-traces-47958852789
+          path: ${{ runner.temp }}/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47962796091
+          github-token: ${{ github.token }}
+          name: real-meridian-trial-interiors-${{ matrix.part }}-47962796091
+          path: ${{ runner.temp }}/inside
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_wave_energy.py --trace "$RUNNER_TEMP/trace" --inside "$RUNNER_TEMP/inside" --interior-sha ${{ matrix.sha }} --old "$RUNNER_TEMP/costs/old.ndjson" --new "$RUNNER_TEMP/costs/new.ndjson" --output "$RUNNER_TEMP/energy.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-wave-energy-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/energy.json
+          retention-days: 1
