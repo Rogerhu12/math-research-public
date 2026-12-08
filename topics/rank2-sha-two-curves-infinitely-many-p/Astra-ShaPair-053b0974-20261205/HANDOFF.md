@@ -4,7 +4,7 @@
 
 原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究p有限；达成后，固定一条曲线证余有限p的 $\Sha[p]=0$ 并处理剩余完整primary。全用 $\mathbf Q$ 上通常Kummer条件。**两目标均未完成，持续研究。** 每p择一不能当固定曲线余有限。
 
-root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点与actual周期，literature追原Pell单位的真实cohomology连接，global专职整体命题、他会/文献状态，禁止给其局部证明任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，接读#84/#86。[results](results.md)保完整索引，前61及全部更早结论保于[原完整索引](results-through-sixty-first-supplement.md)。[前61全文交接](notes/handoff-through-complete-gaussian-germ-20261208.md)递归保所有历史来源与同步。
+root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点与actual周期，literature追原Pell单位的真实cohomology连接，global专职整体命题、他会/文献状态，禁止给其局部证明任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，62–67总登记评论7514446636，接读#84/#86。[results](results.md)保完整索引，前61及全部更早结论保于[原完整索引](results-through-sixty-first-supplement.md)。[前61全文交接](notes/handoff-through-complete-gaussian-germ-20261208.md)递归保所有历史来源与同步。
 
 ## 文献核查及已接读范围
 
@@ -32,7 +32,9 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。 提交 ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4。
 
-第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。 本提交。
+第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。 提交 7770f8dff30ea4d024a45b6da18f02e1a011fe90。
+
+第68：在指定SS盘，真实canonical framing模 $p^{a+1}$ 穷尽原Kummer $W/p^a$；保原旧 $\chi_0$ 的真 $\Delta$ projector在高 $\ell$ 导塔亦满值，理性稳定子恰 $C_2^3$。全trace仍等于原低导值乘Hecke球多项式，未证明原conductor-one非零。 本提交。
 
 ## 当前原输入与精确缺口
 
@@ -40,13 +42,13 @@ root追第62增量商中原两类的无界prime support及真正高度收支，�
 
 ## 实际同步和规矩
 
-当前native literal pull/rebase：ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4 @2026-12-08 10:43:43 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
+当前native literal pull/rebase：c981d14bc898210ccee3ef246e5d0af17494a15b @2026-12-08 10:59:12 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
 
-source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。下一私库actual pull最迟11:15前核收。
+source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。source-sync35请求已以db416b59a87fa1e319607f9f10f054d4001c21a1提交（native再次断线期间的第17条小文本fallback）；请求不当实际pull，续核执行回执，最迟11:15前核收。
 
 H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4
-- public_pull_observed_utc: 2026-12-08 10:43:43 UTC
+- public_read_commit: c981d14bc898210ccee3ef246e5d0af17494a15b
+- public_pull_observed_utc: 2026-12-08 10:59:12 UTC
 - private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
 - private_pull_observed_utc: 2026-12-08 10:15:38 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2

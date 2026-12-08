@@ -37,3 +37,9 @@
 第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。
 
 [完整证明](results/R57-sixty-seventh-supplement-a-common-small-gaussian-pool-for-the-full-local-unit-groups.md)。
+
+## R57.68
+
+第68：在指定SS盘，真实canonical framing模 $p^{a+1}$ 穷尽原Kummer $W/p^a$；保原旧 $\chi_0$ 的真 $\Delta$ projector在高 $\ell$ 导塔亦满值，理性稳定子恰 $C_2^3$。全trace仍等于原低导值乘Hecke球多项式，未证明原conductor-one非零。
+
+[完整证明](results/R57-sixty-eighth-supplement-canonical-framings-and-the-old-character-in-the-tame-tower.md)。
