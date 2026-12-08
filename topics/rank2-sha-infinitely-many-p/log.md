@@ -427,3 +427,5 @@
 2026-12-08 14:10:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1413。原degree72 D行精确给mass-centered 1/x检验；完整双高输入经2处反对称奇块、3处27项及5处真Gram收缩，留下两even和两odd产品，四个系数全非零。严格Actions证书证明三对rankzero中心质量各非零且精确相消；被2处杀掉的第五候选不保留。各高阶项仍须合算，未把原D bad条件分别传给三对rankzero。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 14:10:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 14:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1413 run40正式21a63fdf及八曲严区间CI已实读，最后actual pull14:10:22读7b36b0a1，两README空差。完整四项在中心三非零质量相消，所有高阶分量保留；继续原wild有限值下降、全部分母与共同Casoratian实际研究位。私有QUEUE仍本会话进行中，原生终端502按退避续试。
