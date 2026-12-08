@@ -1,0 +1,45 @@
+name: Exact nearby P46 complete positive form envelope
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r593-positive-envelope.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R593-forty-seven-positive-form-envelope.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  new-physical-positive-form:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Actual pull and source identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R593-forty-seven-cap-inputs.json)" = 07aefaaf4fe451893e9929a21cb5861e4f9d4b4d
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R593-forty-seven-positive-form-envelope.mjs)" = 2d1683ab1b40c8ded2eb6084596ab7b452bcc2d1
+          echo "R593_ACTUAL_RULE_PULL $(git rev-parse HEAD) $(date -u +%FT%TZ)"
+      - name: New P46 whole positive envelope and five true prefixes
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes="topics/visible-flex-exact-nearby/notes"
+          node --max-old-space-size=1500 "$notes/2026-12-08-e68bc6c3-R593-forty-seven-positive-form-envelope.mjs" "$RUNNER_TEMP/r593-positive-envelope.json" | tee "$RUNNER_TEMP/r593-positive-summary.jsonl"
+      - name: Keep the new necessary envelope
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r593-p46-positive-form
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/r593-positive-envelope.json
+            ${{ runner.temp }}/r593-positive-summary.jsonl

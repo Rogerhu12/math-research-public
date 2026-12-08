@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 00:41 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-08 01:07 UTC。未完成，持续闭题。**
 [此前完整交接](https://github.com/Rogerhu12/math-research-public/blob/f72834a421bd322d7887972c8b84d6ccdc3f220e/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部递归输入、旧范围及勘误。已登记数学不重做，子题做完接着open。
 
 ## 标准、规则与实际读取
@@ -9,9 +9,9 @@
 
 每条结论即推；拒推立刻真pull --rebase、查双README再推，至少每小时真pull。终端可用即nativegit，不可用才API小文本。H<10000B，题≤200000000B；只源/参数/hash/必要短收据。保持global，不做已成证明的独立重播。两规blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-root最新真实pull：2026-12-08T00:39:08.377241+00:00原生pull --rebase读015166bfe684f88593c0884729c4103634c81e71，双规同；读号见台账。
+root最新真实pull：2026-12-08T01:05:09.789963+00:00原生pull --rebase读c9d21c11cfe76c74fdb7c6a8b5c0496ec4f7a856，双规同；读号见台账。
 
-容量run47919892325新job147043568122在22:48:41.859593@39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40实测题199057763B，17624文件，余942237B。此前51旧CI冗长执行日志1185469B已按§15移除，科学源/输入/短报告/逐blob历史见[清单](notes/2026-12-07-e68bc6c3-old-ci-log-capacity.md)。原物理输入保留。
+容量metadata-only run47919892325/job147112136087在2026-12-08T00:53:33.935017Z@62ed2ca3da2d8d25db1b085fdf757ba75a19e303实测题199459690B，17686文件，余540310B。此为新main树尺寸，无科学重跑；原物理输入保留。
 
 ## 同一实际点的已证链
 
@@ -35,7 +35,7 @@ root最新真实pull：2026-12-08T00:39:08.377241+00:00原生pull --rebase读015
 
 ## 正在进行的真计算
 
-必要input：physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。共用/workspace/e68-shared-physical-cache/terminal/{meta.json,jets.bin,ritz-coefficients.bin}勿删。原jets artifacts16031686628/16097253299。root当前partial checkout /tmp/e68-root-0031；临时工作随恢复更新。
+必要input：physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。共用/workspace/e68-shared-physical-cache/terminal/{meta.json,jets.bin,ritz-coefficients.bin}勿删。原jets artifacts16031686628/16097253299。root当前partial checkout /dev/shm/e68-root-0106；临时工作随恢复更新。
 
 matching：全709 bank、共片积分及完整κ列已证；κ费<1.701233e−8。be3cb64d同R580 [4.9485,4.9495]全部710端迹、355模真实耦合的Q6 harmonic lift在T归一后Loewner误<2.312771e−10，18块已齐，不重跑。577完整系数行SHAeb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0。b30a6332把同点完整P354连续型、两真帽/ηκ/规范及全部省径补统一为4119元上的两个有限对称序界；全部内部角高度/真conormal jumps保。两总惯量及4×4参数/规范定向分解仍待，单端设计不算整隙。
 
@@ -48,7 +48,9 @@ amplitude：**R590同场P46+ρ=α1693已成**b4d7020f；28e01572后验E<2.823182
 
 新实际CI读取：R592 2026-12-08T00:00:29Z@0ccb1bedf05cf4f22a405ec7fba47c2b1a6cc13c；P46双root 00:08:28.917101300Z@3605be2cb8e8c945e04520052939aa6d4b60e864；双README同，完整读号入台账。
 
-P46完整中央波c109eebb/9b031dac：任意点全Riemann核<62，所有途中频/常数支保；完整Born≥2阶在J2^26/30/42<.557/.031/.00000751。远低高块与全部材料积分已付，首Born/邻频及同点正帽续做。
+P46全中央核/首波/重复波3e4cc22e已成；8350e7ce真实signed非恒幅B<6.593767、s<8.408215。若同点全双帽和≤.35则J2^42高逆<20.844（当前仍为待R593的条件）。所有零/中转/北伴随保留。
+
+R593新P46完整angular列已付：J≥8192两全列<117.173423/J、13.195185/J；新signed差、logSlope及实际分数pullback2.744246/1.900754均单付，南旧.361门已改线性齐次收费。正领264a1514/真握dbe14b21已成，root新全positive envelope与完整cap四截口正在算。
 
 ## 必须继续闭合
 

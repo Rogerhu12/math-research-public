@@ -193,3 +193,12 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 所有成功读取仍是根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；此前主分支CAS竞争后即时原生pull尝试502未计成功，后续新CI/原生成功如上。
 
 - matching 2026-12-08T00:40:15.410430979Z原生实际pull读7552d9392213a874043d5804040ba6a30ab5e3c9；根/题仍同上述两blob。
+
+### R593新角列与完整正帽阶段的实际读号
+
+- global P46 signed新CI run47957936131/job147112563708，2026-12-08T00:54:30.816427214Z实际pull读de78f858ebdc0c811b6572fdd2a73c8ced9db356。
+- P46两正领新CI run47958367624/jobs147114023835、147114024772，00:57:34.053035084Z及00:57:35.502227276Z实际pull读f750a357c2156a8951f8faf9a606d1d397dcb15e。
+- global 01:04:48.391590446Z CAS竞争后立即原生pull --rebase读264a1514868142c7c123c54862a167d9214df521。
+- root 01:05:09.789963Z原生pull --rebase读c9d21c11cfe76c74fdb7c6a8b5c0496ec4f7a856。
+
+以上双README均为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，未变。容量只读job147112136087在00:53:33.935017Z读取62ed2ca3目录元数据（199459690B），该项不记为pull。宿主reset使/tmp旧clone消失、workspace再次满后，root改用剩余/dev/shm作部分clone并已实拉；失败尝试不计成功。
