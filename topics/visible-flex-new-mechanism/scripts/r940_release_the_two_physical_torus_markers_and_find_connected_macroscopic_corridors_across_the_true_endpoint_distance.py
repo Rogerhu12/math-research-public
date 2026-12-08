@@ -51,10 +51,10 @@ def path_line(a):
     # fiber, preserving periodic wrap and the chosen chord superlevel.
     ok=np.flatnonzero(a)
     if not len(ok):return []
-    idx=np.tile(np.arange(len(a)),2);a=np.tile(a,2)
     if a.all():return [np.arange(len(a))]
-    start=np.flatnonzero(~a)[0];v=idx[start:start+len(a)]
-    tr=np.r_[False,a[start:start+len(v)],False]
+    start=int(np.flatnonzero(~a)[0])
+    v=(np.arange(len(a))+start)%len(a)
+    tr=np.r_[False,a[v],False]
     l=np.where(~tr[:-1]&tr[1:])[0];r=np.where(tr[:-1]&~tr[1:])[0]
     return [v[i:j] for i,j in zip(l,r) if j-i>=3]
 def optimize(x0,g0,s0,x1,g1,s1,n,m):
@@ -95,21 +95,23 @@ def main():
     ob=[old.Endpoint(m,np.zeros_like(co),None,F(0)),old.Endpoint(m,co,(C,a['repair_proposal'][-1]),F(1))]
     saved=np.load(next(Path('fresh-curvature').rglob('released-endpoint-parabolic-shape-controls.npz')))
     chk=json.loads(next(Path('fresh-curvature').rglob('true-endpoint-curvature-transfer-and-physical-prices.json')).read_text())['checks']
-    feasible=[]
-    for s in (.25,.5,1.):
-        endpoint=[v for v in chk if v['step']==s]
-        if min(min(v['focal'],v['rolling']) for v in endpoint)>=.1*endpoint[0]['D']-.0001:feasible.append(s)
-    chosen=max(feasible,default=.25);n,b=112,60;z=old.points(n,b,0,0)
+    trials=[]
+    for initial in (v for v in chk if v['t']==0 and v['step']>0):
+        for terminal in (v for v in chk if v['t']==1 and v['step']>0):
+            margin=min(initial['focal'],initial['rolling'],terminal['focal'],terminal['rolling'])-.1*initial['D']
+            trials.append((margin>0,abs(initial['negative_mass']-terminal['negative_mass']),[initial['step'],terminal['step']]))
+    ok,_,chosen=min(trials,key=lambda v:(not v[0],v[1]))
+    n,b=112,60;z=old.points(n,b,0,0)
     pools=[];props=[]
     for j in range(2):
-        x,g=graph(Moved(ob[j],saved,j,chosen),n,b)
+        x,g=graph(Moved(ob[j],saved,j,chosen[j]),n,b)
         pins=m.registered(F(j),old.joint.marks)[2]
         pools.extend((x,g,sources(n,b,pins)))
     best=optimize(*pools,n,b)
     for value,r in best:
         for k in ('initial','terminal_source','terminal_low','terminal_high','corridor'):r[k+'_uv']=z[r[k]].tolist()
         props.append([value,r])
-    out=dict(shape_step=chosen,accepted_endpoint_geometry_sample=chosen in feasible,resolution=[n,b],selected=props)
+    out=dict(shape_step=chosen,accepted_endpoint_geometry_sample=bool(ok),resolution=[n,b],selected=props)
     Path('released-two-mark-geodesic-corridors.json').write_text(json.dumps(out,indent=2))
-    print('RESULT '+json.dumps(dict(shape_step=chosen,geometry=chosen in feasible,candidates=len(props),best=props[0] if props else None),separators=(',',':')),flush=True)
+    print('RESULT '+json.dumps(dict(shape_step=chosen,geometry=bool(ok),candidates=len(props),best=props[0] if props else None),separators=(',',':')),flush=True)
 if __name__=='__main__':main()
