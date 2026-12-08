@@ -1,0 +1,117 @@
+name: Complete C2 reconstruction of the five physical reference responses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-five-response-c2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+      FIVE_C2_ROOT: ${{ runner.temp }}/five-c2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48090913784
+          artifact-ids: '16187221540'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/old/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48090913784
+          artifact-ids: '16186096069'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/old/interiors/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48090913784
+          artifact-ids: '16186034150'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/old/interiors/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48111509277
+          artifact-ids: '16195950802'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/increment/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48111509277
+          artifact-ids: '16194642074'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/increment/interiors/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48111509277
+          artifact-ids: '16195027695'
+          github-token: ${{ github.token }}
+          path: ${{ env.FIVE_C2_ROOT }}/increment/interiors/north
+      - name: Certify the exact sum and every physical C2 collar
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            until git pull --no-stat --rebase origin main; do
+              date -u +%FT%T.%NZ
+              sleep 30
+            done
+            date -u +%FT%T.%NZ
+            git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            root_rule=$(git rev-parse HEAD:README.md)
+            topic_rule=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$root_rule" != b9484a599d60e395cafa7258690df32bca330fc2 ] || [ "$topic_rule" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 ]; then
+              git diff b9484a599d60e395cafa7258690df32bca330fc2 "$root_rule"
+              git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "$topic_rule"
+              return 1
+            fi
+          }
+          sync_rules
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -m py_compile "$NOTES/r508_physical_material_integral/r607_five_response_c2.py"
+          python "$NOTES/r508_physical_material_integral/r607_five_response_c2.py" "$FIVE_C2_ROOT" "$NOTES" "$RUNNER_TEMP/five-c2-output" &
+          five_c2_pid=$!
+          (
+            while kill -0 "$five_c2_pid" 2>/dev/null; do
+              sleep 2400
+              if kill -0 "$five_c2_pid" 2>/dev/null; then
+                if ! sync_rules; then
+                  kill -TERM "$five_c2_pid" 2>/dev/null || true
+                  exit 1
+                fi
+              fi
+            done
+          ) &
+          five_rule_guard=$!
+          trap 'kill "$five_rule_guard" 2>/dev/null || true' EXIT
+          five_c2_status=0
+          wait "$five_c2_pid" || five_c2_status=$?
+          kill "$five_rule_guard" 2>/dev/null || true
+          wait "$five_rule_guard" 2>/dev/null || true
+          exit "$five_c2_status"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-complete-c2-responses-${{ github.run_id }}
+          path: ${{ runner.temp }}/five-c2-output/
+          retention-days: 5
+          compression-level: 6
+          if-no-files-found: error
