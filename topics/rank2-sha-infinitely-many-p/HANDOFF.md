@@ -57,3 +57,9 @@
 已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[完整证明](results/R1430-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。
 
 实际同步：2026-12-08 17:40:15 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **68c9d5de4688a6dde1a49135d937a64edff61a87**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 再次环境中断与继续工作
+
+2026-12-08 17:44 UTC 起，原生终端先重连后离线；读新稿的 exec 明确返回 transport disconnected / recovery timed out。R1426–R1430 与所有此前完整结论均已正常推到 main，最新正式登记为 a258295e18b32ec96ea15f112547e68f0c6b0b3b。17:46 UTC GitHub 小文本接口恢复可用；离线期间按根规矩第8、17条保存完整文本并继续手推，恢复原生后立即再 pull、核两份 README 并补交。
+
+待接的新完整源：`notes/2026-12-08-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md`，完整稿已在对话保留，11558B，SHA256 ed417d3625d4c1001d46b11f8ee28787ce2b2496d9adcb96d0b41797940e58f6。它保留两个原分布全部Gaussian环带与中央环，并给首数位的两个原有限表；已知奇总矩非零尚不能消除偶原矩的中央环。审计代理另继续同一E225的Hamilton判别式2模型，以E400为秩零参考、π300为目标表示，检验Hurwitz24个单位的真实原作用；局部构造尚未作为主目标结论使用。
