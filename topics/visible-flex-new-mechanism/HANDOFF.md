@@ -46,6 +46,6 @@ art **16128645964/291979753B/36a9ef27e8305220386f18c526542ee864e20ea16cb09ce04b7
 
 [连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[第11步全细交换](notes/2026-12-08-five-fine-focal-steps-on-the-regular-torus-reduce-the-whole-pair-spectrum-and-increase-the-marked-displacement.md) 96bb3eca，57时1596对log .838685→.527137，实宏3.192815、D初9.495979/末12.988215、κ1.052380，三有限球门过；原连续几何证属未改初族。固定g未达。
 
-## D cap：四个真实足排除最大星体双偏置，改接两盘全自由环
+## D cap：两个保共同度量的移动鞍盘与完整外平行椭球
 
-原直径4.82的Ω+.49B及其closing已分别严排reach<.470/.476，四真足e92f991d。新物真鞍盘半宽.30与独立小球盘，全部有向物理球窗r=.483，47971755521九组0余；全时双极图φu<−.01、内外影径<2/>5。整物正径闭图与椭球分隔圈使每条P→Q材路>4.12，见[完整证明](results/R940-two-inverse-azimuths-and-one-physical-ellipsoid-close-an-entire-star-sphere-and-bound-every-path-between-its-hard-marks.md) dbbf6bcd。47971979172两全径/两坐标完成后g峰5.198/5.960，κ5253/39035，原硬六迹≤3.22e−13，物理要求未过。新移动极心47973701454先对真初径/支撑/两号焦锥硬交换再判能否接全g。
+原直径4.82的Ω及双偏置由四真足排除（e92f991d）；半宽.30星球的六个真实焦锥均留正松弛（63345a75）。新[完整移动双鞍球](results/R940-a-rounded-oblate-ellipsoid-carries-two-moving-exact-saddle-disks-with-a-uniform-complete-normal-tube-and-a-macroscopic-material-chord.md)给出同一材料S²上每相reach≥.53、初径恰4.60、材幅≥1.52、去标幅>0，与所有硬点对必要路。完整软区共同g仍未付。九时全物理六迹及36对相对度量的新工作f23fe191以弧长配准和连续保管的三维自由步直接检查此缺口。
