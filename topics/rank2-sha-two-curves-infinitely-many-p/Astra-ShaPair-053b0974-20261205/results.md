@@ -159,3 +159,8 @@
 ## 第90补篇
 
 [第90：固定1-motive的Serre独立性逐项付B/PST；每个坏split研究p排除真实检测事件密度(p−3)/(p(p−1))。故若原B^b=Y^{±12(a−1)}只在正上密度旧ray q上成立，坏split p的倒数和已有限，成功split p相对Dirichlet密度1。原等式的正密度仍未证。](results/R57-ninetieth-supplement-a-density-bound-for-agreement-with-the-fixed-miller-value-on-the-original-219-ray.md)
+
+
+## 第91补篇
+
+[第91：同一明确genus2曲线上的Z=(13/5,396/125)同时给原P,Q；两个degree2商、CM旋转的2挠平移及两种Poincaré图差的真实Cartier除子全部显式。基于W的函数为(r+1)/(r−1)、(r+i)/(r−i)，规范常数保留；未声称完整B=C^12。](results/R57-ninety-first-supplement-one-genus-two-point-for-the-original-219-pair-and-its-two-poincare-divisors.md)

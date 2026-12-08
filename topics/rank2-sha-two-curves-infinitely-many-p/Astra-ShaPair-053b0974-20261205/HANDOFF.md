@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条原曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一tree/ref/issue写者，结果仅本会目录。original追原Robert/core与完整乘积的配对；literature追原CM标、genus2二元几何；global专职跨会话、全局量词和文献。各代理只曾按一次授权上传指定未引用blob，不获ref权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)；84–89已在评论7521080615补报成功（此前两次secondary limit已解除），79–83评论7518612145，早期见归档。接读#84/#86。[结果索引](results.md)，[截至89完整交接](notes/handoff-through-the-fixed-semiabelian-scalar-and-integral-basis-20261208.md)递归保原文、全部来源与同步史。
+root唯一tree/ref/issue写者，结果仅本会目录。original追原Robert/core与完整乘积的配对；literature追原CM标、genus2二元几何；global专职跨会话、全局量词和文献。各代理仅可按一次授权上传指定未引用blob，不获ref权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)；90已在评论7521332383报告，84–89已在评论7521080615补报成功（此前两次secondary limit已解除），79–83评论7518612145，早期见归档。接读#84/#86。[结果索引](results.md)，[截至89完整交接](notes/handoff-through-the-fixed-semiabelian-scalar-and-integral-basis-20261208.md)递归保原文、全部来源与同步史。
 
 ## 文献核查与已读来源
 
@@ -14,7 +14,7 @@ BSS II Th5.4及proof、§6.4修正、Prop6.13、Cor6.16/Rem6.17/Cor6.18，III Le
 
 本轮root重读371d R31（blob1508915d484a4930fd5d30a20a465c2c6586a446）generic假设及(8a)、R17全文（2891100aa843cb2bf522abbe129e7aa695e5081c）：当前generic q不额外要求ordinary study全裂。Serre《Un critère d’indépendance…》CMH88(2013)541–554，§§1–3及Th1已读；90逐项给固定1-motive的B与PST，并处理扩大固定基域后删有限坐标。没有对可变原Brandt乘积假定独立。
 
-Castella–Sano2611.34704和Darmon–Fornea mock plectic已核范围沿用，前者不适用当前CM/未证Sha条件，后者rational alternating MW身份仍猜想。Laga–Shnidman JLMS DOI10.1112/jlms.70347的fixed special Picard/Prym源在核；不能把旧(1,2)极化面与新genus2主极化Jacobian直接认同。已登记c9 R7/R8/R13和R24都全文读，fixed Borcherds源已有；完整原乘积阶增长尚缺，轴trace的大阶不代完整收缩。
+Castella–Sano2611.34704和Darmon–Fornea mock plectic已核范围沿用，前者不适用当前CM/未证Sha条件，后者rational alternating MW身份仍猜想。Laga–Shnidman JLMS DOI10.1112/jlms.70347 §3.1 Lem3.1/3.2的pencil/descend已核；不能把旧(1,2)极化面与新genus2主极化Jacobian直接认同。Stange ANT5(2011)197–229 Def3.1/Lem3.5/Prop4.3/Th4.6和已刊2026任意isogeny division polynomial源已在本轮核；新增根/本题规则仍待恢复后fresh比较。已登记c9 R7/R8/R13和R24都全文读，fixed Borcherds源已有；完整原乘积阶增长尚缺，轴trace的大阶不代完整收缩。
 
 native高度分支：93e R32、1d6e R1、9c7e R1、b5c R1、c31 R1均保真实原pivot、完整denominator/Smith校正；仍缺同一pivot的净预算。Herblot/Bost等要求固定同一germ全部有限处jet预算，沿用旧审不重做。
 
@@ -27,13 +27,15 @@ native高度分支：93e R32、1d6e R1、9c7e R1、b5c R1、c31 R1均保真实�
 87：固定Poincaré扩张降到Q上norm-one环面扩张B与整有理点y；原generic角全深精确式保Γ/全Sha余因子，右端中央Kummer可选满阶。提交a7cd3f45ea58a92b01346b2895da1f374313849b。
 88：所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²，同一study p、全部深度唯一且𝔠_p=u_p²，valuation为usual全长；未去掉零分支。提交ffd77028130f6d1fc5da61a33a881db19efe58db。
 89：原三形给P=(-144,1980)、Q=(507,10296)，2-descent和全陪集高度≤280精确枚举证E219(Q)=E[2]⊕ZP⊕ZQ；无剩余积分指数。提交1fd0d92329d32fac357f4a8dced4f2457c2ba768。
-90：第90：固定1-motive的Serre独立性逐项付B/PST；每个坏split研究p排除真实检测事件密度(p−3)/(p(p−1))。故若原B^b=Y^{±12(a−1)}只在正上密度旧ray q上成立，坏split p的倒数和已有限，成功split p相对Dirichlet密度1。原等式的正密度仍未证。 本提交。
+90：固定1-motive的Serre独立性逐项付B/PST；每个坏split研究p排除真实检测事件密度(p−3)/(p(p−1))。故若原B^b=Y^{±12(a−1)}只在正上密度旧ray q上成立，坏split p的倒数和已有限，成功split p相对Dirichlet密度1。原等式的正密度仍未证。提交c2b2f8a5a69e552f0f732dcd29b00382c453f323。
+
+91：同一明确genus2曲线上的Z=(13/5,396/125)同时给原P,Q；两个degree2商、CM旋转的2挠平移及两种Poincaré图差的真实Cartier除子全部显式。基于W的函数为(r+1)/(r−1)、(r+i)/(r−i)，规范常数保留；未声称完整B=C^12。 本提交。
 
 ## 正在补的实际恒等式
 
 在原i约化、primary π=a+bi且π(i_q)=0的旧ray，设 f_q 的divisor=(q−1)[Q]−2b[iQ]−(q−1−2b)[O]，C_q=f_q(P)/f_q(−P)。完整原48项的多个有限q样本给B_q=C_q^12；**此普遍式及其正密度版本均未证明**。其固定一模读数Y_q=[#E219(F_q)](Q−O)有已证明的中心Kummer供给，不可把供给当原B非零。R88任择L及lift的标量也不能未经定标就叫144。
 
-真实新源C_d: d s²=3(r²−1)(2r²+1)(r²+2)，在d219、(r,s)=(13/5,396/125)的两个degree2椭圆商给P,Q。规范Hurwitz β确降到其Jacobian且实际2挠shear读原四色。原全部F_J有同一源的切线式；现追实际theta截面、常数及Poincaré/Miller互反身份。不能仅从同除子或同奇p格跳到乘积值。新的精确几何结论另稿逐段核后登记；当前不当已证B=C^12。
+真实新源C_d: d s²=3(r²−1)(2r²+1)(r²+2)，在d219、(r,s)=(13/5,396/125)的两个degree2椭圆商给P,Q。规范Hurwitz β确降到其Jacobian且实际2挠shear读原四色。原全部F_J有同一源的切线式；现追实际theta截面、常数及Poincaré/Miller互反身份。不能仅从同除子或同奇p格跳到乘积值。第91已登记上述图除子及全部常数；当前不当已证B=C^12。
 
 只有证明原指定值在无界研究p非零才达主目标；正密度恒等式足够但尚未得到。第二目标仍须固定同一原d，对余下有限p各证明完整primary有限。
 
@@ -49,6 +51,6 @@ source-sync40成功，root读全部7378B log，SHA256 2a076ae2b07979b69131537389
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-下一public pull须16:04前，private须16:07前。native14:48 root、14:55 global仍502。恢复即在/tmp自己的checkout literal pull --rebase；当前授权小文本Git API回退每次fresh parent、own-H lease、force false，保其他会提交。旧workspace路径为自己的symlink；未删他会内容。private native clone成功但其pull中断不计actual pull。
+source41在小时期限前已准备；16:03:08的native实际重试仍502，未计pull。GitHub core API自15:25:43拒绝并退避至16:26，因此本轮小时同步被执行故障延迟；恢复先申请41再读取完整actual log，绝不把API文件读取计为pull。native16:17 root仍502，15:58直接文件写入也失败。恢复即在/tmp自己的checkout literal pull --rebase；当前授权小文本Git API回退每次fresh parent、own-H lease、force false，保其他会提交。旧workspace路径为自己的symlink；未删他会内容。private native clone成功但其pull中断不计actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行，归档保原文。根12无独立批准冻结；根17 native优先及小文本回退；根18 global专职全局。凭据只CLI瞬时、不写文件或提交；nonFF立即pull --rebase重推、不force。

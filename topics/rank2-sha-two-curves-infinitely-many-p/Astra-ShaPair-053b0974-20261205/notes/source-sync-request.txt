@@ -1,6 +1,6 @@
 session: Astra-ShaPair-053b0974-20261205
-request: 40
-requested_utc: 2026-12-08 15:02 UTC
-reason: hourly actual sparse clones and literal pulls; native executor remains offline at 14:48 root and 14:55 global; conclusions 87-89 use the authorized small-text fallback
-last_public_actual_pull: 405f7b6d2a78fcd16f331f95b161f92d653ea0f3 observed 2026-12-08 14:18:04 UTC
-last_private_actual_pull: f88808135e831599f3e59f2bd0f5b6d3da96ea8d observed 2026-12-08 14:20:43 UTC
+request: 41
+requested_utc: 2026-12-08 16:26 UTC
+reason: hourly actual sparse clones and literal pulls; native remained offline at 16:17; GitHub core API was rate limited at 15:25:43 and was in backoff until 16:26; request after the backoff if the API is available
+last_public_actual_pull: 53adaaf418ac8c50e33be8485fce3a415ff520db observed 2026-12-08 15:04:24 UTC
+last_private_actual_pull: f9c8b7233cfd45bdbb8ee95704db919fbe2e4dcf observed 2026-12-08 15:07:07 UTC
