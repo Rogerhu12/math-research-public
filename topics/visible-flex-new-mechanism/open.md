@@ -6,20 +6,17 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：实际19中央核与精确闭腰已证，补外环及可实现新g
+## A root：实际19中央与闭腰已证，外环工作焦失败后检真题半径
 
-**[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)** 48055523408/J147439902569（99fd2069；83feb4f2/91c9fb19）：α1/2真接受，1437590足V→3.15e−15，d9.529040832/r.9539040832，log.1317516473/Gram.1396268547；21333工作/2716接触。真Q64全域σmin>.0161275、0余，参数0b2d3e19/Q身份43f85101，不能用旧Q界。art16184655746/476330559B/9030326c…。
+[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md) 48055523408：实际世界、Q64保留；有限1437590足V约3e−15，D9.529040832、原r.953904083，log.13175165/Gram.13962685。真Q身份43f85101/参数0b2d3e19，σmin>.0161275；不能换旧Q界。art16184655746/9030326c，父参数4e35484f。
 
-**[完整Cartesian核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)** 48103824250/J147610004365（56b7f1f5；e463ea0a）：真实物形不变，|q|≤.9两帽21928访问/12192叶/0余；两号焦矩阵严格正、A流支撑>.0368696、点球余>1.31216e−5。art16187353292/469750B/ec744adb。腰面现由[精确闭腰原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142的1637段全过。采用保留四角控制的精确积分及反射定义，与旧数值Γ独立二喷差1.99e−13；中央核不变。[外环实际续算](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48119695941累计151813叶，却找到原工作r的严格焦点反例，844余盒保留。现在从同点求κ区间及D0/10真门，须合法付半径或真改物；中央/闭腰证仍有效。
+[完整中央核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md) 48103824250，|q|≤.9，12192叶/0余；[精确闭腰及原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142，1637段/0余，表06a3eaff、art16190903387/754e59ff。四角控保留，精确积分/反射闭合；与旧数值Γ独立差1.99e−13，中央多项式不变。
 
-同份19新ρ已另严得K<−249.787，故旧18障碍不偷移而新g确退。[旧36/24曲率合格g仍被弱弧Codazzi排除](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。48090461663科学步仍pending时已16:16核准取消，终态cancelled。[新g真实重价](notes/2026-12-08-the-full-flux-target-is-repriced-on-the-nineteenth-material-map-and-then-excluded-by-its-local-Cauchy-development.md)48106872248在原Q上log.501792/Gram.651678；物半面积96.43076，目标104.92219。此g连+.012领现又被[裸C²弱弧Cauchy定理](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)严退。下一复用已证K=−(.12ℓ)²的真领至ℓ=.43，先按完整实际Cauchy圈的双焦K窗设计可实现续段，再匹配19自身面积/Q及极帽；不拟死g。
+[外环真差分续算](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48119695941累计151813叶，余844，原r严格焦点失败；真系数不对称，未约简。art16194982004/f376615c，输入1f471269。[点的严格半径窗口](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)48121924645在(.9736328125,.16015625)得局部半径[.95358207306,.95358207492]。只把工作额外.001改为真D/10+.00005（有理向上取值），D/物/Q完全不变；全部旧叶由r单调继承。新源r940_resume_every_remaining_annulus_box_above_the_true_tenth_diameter_radius.py只检844余盒；再失败就改实物，不放宽题门。
 
-其余实际分支：
-- [48062062007](notes/2026-12-08-the-complete-positive-flow-direction-retains-the-eighteenth-parent-after-ten-failed-geometry-trials.md)十试全拒、0新步，原18保留，21145工作/2736接触；art16186486582/41c0f359。48064391640在等待父场时超时，0科学步；128新物理银行未执行，不记为运行。
-- [480728固定g恢复](notes/2026-12-08-two-true-fixed-metric-restoration-steps-still-leave-nonlocal-normal-ball-violations.md)真2恢复/0joint，V→1.523e−6仍欠，21256点/3203对；art16186093961/63c99da3。其核480987余2353盒；真实KD每次约1059s，继续19完整Γ/外环全管证。
-- [480756四流恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)实际4恢复/0joint，1437590足V→2.681e−15，Gram.146601。art16189471805，原18腰/Q保留；全连续管仍欠，旧ρ已退。
+同份19ρ已被K<−249.787严退；旧36/24及新全通量g亦已由弱弧/C²Cauchy严退。保真实物形，按完整真实Cauchy圈的双焦K窗、世界闭合及自身面积/Q选可实现新g，不继续拟死目标。[另四标量流恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)48075663620有限V→2.681e−15、Gram.146601，仍是原18腰/Q身份f5a46bc8，不能混19。其他0/2恢复分支及完整源见[此前记录](https://github.com/Rogerhu12/math-research-public/blob/074287b79fcb4a185ac5da17697f8c1f82e43881/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
-[整域两喷门](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)已证；共同欠完整固定g、外环全管、原R300座凹片同相双宏及冻结精化。面板下一以同一A流检全运动支撑，复用实际.965曲率界，若过则全闭面跨片管也由正流定理给出。源/旧结论沿[前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)保留，不重做。
+共同仍欠完整g、剩余外环管与冻结精化。非恒像R300凹片/4.00钟已有生成接口及.965整管定理，须核同一精确Γ的全部假设、同相双宏；不可把纯重标当像运动。下一可对同一实际面板验A流，另保原保护slab证明。
 
 ## B global：同一冻结物上的完整Green和互补流
 

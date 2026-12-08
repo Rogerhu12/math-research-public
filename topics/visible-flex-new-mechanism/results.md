@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [实际外环焦点的严格半径窗口](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)：工作r失效，单点临界半径[.95358207306,.95358207492]仍高于D/10；只续844余盒，全部旧叶按r单调继承，未冒全管。
+
 - [B1两真实标的端时一导强迫误差>1520.2421ppm；改变局部实体和一导后两个固定正宽盘精确共g且全时仍厚、同末双宏]( results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)。
 
 - [非多项式外环的共权Taylor控制及已过149993叶](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)：48114461938尚余854盒、无严格点反例；新控制点差分核只续未决盒，完整管仍欠。

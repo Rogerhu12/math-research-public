@@ -1,0 +1,67 @@
+{
+  "source_script": "scripts/r940_resume_every_remaining_annulus_box_above_the_true_tenth_diameter_radius.py",
+  "dependency_blobs": {
+    "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
+    "scripts/seat_seed.py": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+    "scripts/changed_waist.py": "06513a039116f13dcff0027d2ffaf6d962056120",
+    "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7"
+  },
+  "parent_member": "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "parent_parameter_sha256": "4e35484fa241d48b18ec8fc3b2ebcdeb03209be831086cbfd2783df44336cf83",
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "positive_ray_numerators": [
+    30545,
+    148552,
+    2966631
+  ],
+  "inner_core_radius": 0.9,
+  "maximum_cell_visits": 1000000,
+  "certificate_seconds": 900,
+  "maximum_original_two_jet_interface_difference": 3e-9,
+  "restore": [
+    {
+      "run": 48055523408,
+      "trigger": "99fd2069aafdcf69a931cab3b5fdd13d8fa03279",
+      "artifact_id": 16184655746,
+      "artifact_bytes": 476330559,
+      "artifact_sha256": "9030326c4a674e3cb4432c038bd4a76c0a3ead2e0f87f37ebbc17a2251cee5f1",
+      "members": [
+        "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz"
+      ]
+    },
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+        "exact-waist-definition.json"
+      ]
+    },
+    {
+      "run": 48119695941,
+      "trigger": "149134e2cf21099ce94019c3e00d15d4330a2858",
+      "artifact_id": 16194982004,
+      "artifact_bytes": 738513,
+      "artifact_sha256": "f376615cbda999478bebff7d08847f0ed33755a8a4256c9c0c3fc40e0633adfc",
+      "members": [
+        "summary.json",
+        "rim-unresolved-boxes.txt",
+        "actual-annulus-exact-input.bin"
+      ]
+    }
+  ],
+  "scope": "Keep the identical actual world, exact closed waist, all material maps and D=9.52904083207455. Set r to the upward-rounded exact binary D/10 plus 1/20000; this still exceeds the mandatory actual-D0/10 gate once D0<=D is certified. Restore all 844 remaining rectangles after the old working-radius focal failure. Reuse all 151813 previous focal/support/diameter leaves by the exact monotonicity in r; do not rerun them or weaken the required one-tenth coefficient. Any further real point failure must be retained and repaired in the physical field if it crosses the required radius.",
+  "previous_summary_member": "summary.json",
+  "previous_unresolved_member": "rim-unresolved-boxes.txt",
+  "previous_directed_input_sha256": "1f4712691c6fff554a57234fe040c75e1e9d5eb8e80fade53c0560fe640a5c95",
+  "previous_run": 48119695941,
+  "previous_binary_member": "actual-annulus-exact-input.bin",
+  "previous_point_failure": "strict_true_core_focal_failure",
+  "radius_margin_numerator": 1,
+  "radius_margin_denominator": 20000
+}
