@@ -36,7 +36,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 ## C exact：厚环面的完整物理改形
 
-[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[第16步后的独立几何修复](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) d58a8460，严格9.46281818<D₀<9.47722348，同末δmat>3.29393057、δE>1.74260365，全时嵌入/通用reach>.29084965。[整终态法管及注册谱有向下界](results/R940-the-terminal-repaired-torus-meets-the-full-rolling-radius-and-its-registered-motion-has-a-certified-common-metric-error.md) 904eabd1，末reach≥.948，首末全焦过，整时材焦盒已付41.9888%（原8件）。同一真材方向迫任共同g误>.1679998727；初远足和整时焦/远足续证。
+[负b原族](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，全时reach≥.95。[独立修复父](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) D₀<9.47722348、同末δmat>3.29393057、δE>1.74260365。[全时全材焦与首末管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md) r=.948均0余；47991745203仅续中时远双足。同材误严下界>.1679998727。[另五步真实改形](notes/2026-12-08-five-accepted-local-world-updates-lower-the-registered-torus-metric-error-while-retaining-sampled-rolling-clearances.md) 独立113时双时log .376344、有限焦半径.955204。共同g仍欠。
 
 ## D cap：移动两弯的完整厚U球
 
