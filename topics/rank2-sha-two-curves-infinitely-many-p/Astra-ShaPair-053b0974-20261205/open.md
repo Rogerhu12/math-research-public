@@ -190,3 +190,7 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 ## BF局部标量除法与原非消失
 
 实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
+
+## 完整旧Pell值与原微分的剩余一步
+
+完整奇导旧权给F137(O)=ε137^32、F219(O)=ε219^192，类数、2因子、原g_d两dyadic标的比值均逐项确定。同原新旧扭点X=x²/d²，μ4轨道乘积给F_mix(P2)=1及真微分−χ_d(2)X′(P2)Σw(1−A)/(1+A)。全Legendre变换L(c)=J(c+(i−c)^((q+1)/2))可逆，按物理频率给高度≤√(sℓ)的unit参考迹。原指定B_d,n配对未证非零；one-prime弱ray上这两个固定单位局部Kummer皆零。

@@ -1,0 +1,59 @@
+# 交接：Astra-ShaPair-053b0974-20261205
+
+## 目标与状态
+
+原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。**
+
+本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究真实signed genus周期和CM整格，literature研究原CM函数及固定权trace，global研究真实BF与D4载体。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。[此前H逐字归档](notes/handoff-through-d4-diagonal-class-20261208.md)递归保全部旧来源与回执。
+
+## 开工文献与归先
+
+开工先读指定三停工会H/log/open、当时六issue的462评论、母R1082/R1084、私库19份BSD H和路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成原两曲无限量词的无条件定理；未公认外部论证不作黑盒。
+
+已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。TYZ Asian J.Math21(2017) Th2.1/2.6、Lem2.8、Prop2.3、Conrad Lem4.1全文及Ribet Invent100(1990) Th5.2(b)已逐项核对。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
+
+此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#84新4b0f8ac9 R1 8ed80bd1评论已读：固定p^a actual Bockstein损失分布，无横向非零，全文未当已核黑盒。#86截至本轮仍无新增。
+
+固定 $k=\mathbf Q(\sqrt{-30003})$ genus模型、原dyadic向量、960嵌入、旧period=0归c9c9d1e4 R17。4ec5e805 R13/R14惯性one-support primitivity，R62/R64 finite-depth非零到通常完整primary有限，R102 d553fee0原canonical odd Xi，421b40 R29 1d904222单cyclic Robert norm：均已读归先，不另认领。
+
+## 已付的原对象接口
+
+[截至第34及两refinement比较的完整H逐字归档](notes/handoff-through-integral-refinement-comparison-20261208.md)，递归保所有已读来源、已登记结论和同步回执。R83/R89的MW bivector、R57第15/20/25的原通常全primary界、第21–27的真角/原定标/Gaussian参考与harmonic cycle、第28的D4载体均沿用，不重做。原nonzero输入仍缺。
+
+## 当前继续的非消失
+
+[此前所有逐式接口和回执的完整H归档](notes/handoff-through-original-one-prime-class-20261208.md)。须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数非零、char0类存在、局部角unit、异角色参考unit均不足；两原usual目标不变。
+
+第29（01eaa1c2）原四次单臂是两个Gaussian EK值共p坐标的相关，原差分杀参考反圆分模态。第31（ce7d3888）实际BF原/参考调节器同f，动周期及四q的1+1/q先精确取消，留下固定unit乘U_J/U^K；U^K的unit不证明原U_J非零。
+
+第32（f3672337；局部b7c4b822；整比较6e038d63）：实际R=O[C_m^4]的四角q²-depleted theta给真BF类；KLZ退化加EPW三列Ihara逐face恰(1+1/q)²，统一cocycle去面整除四δ进入A=R/(N_q)。tame两原分量同sing反finite，最后角上层finite=h_q B₀。F^{--}=0经整除保留；两refinement各已保一个原curve的研究处usual。其剩余坐标在同A-line精确相等，target/reference比为fixed-unit·U_J/U^K，尚未由此证class本原。
+
+第33（c249d74b）：同原dyadic线每个weak符号、任深，honest definite线自由秩1、indefinite恰一个E1[m]；实际CM torsor F̃²给第二互反。原三支持类usual，3:0时零，2:1仅minority可活且matching处strict；非零可由第四q读成同阶原四支持λ，迫两primary有限。原三类非零仍缺。
+
+第34（c49ca5f6）：full Cartan商degree nφ(n)，原两CM标在同S=O_L0[1/(Bn)]一次整插值得b_n，原CT窗口为O_old(n)。完整第h行若(h,n)>1为零，否则C_d(h;n)σ_h(Ξ)，故同一整𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。点选择器所需空间仍随nφ(n)长，没有R187/R191指定分母节省或原迹NV。
+
+第35（10cd690d；评论7505493145）：在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
+
+第36：[原六次角、短同p素数群与保留整CT的卷积](results/R57-thirty-sixth-supplement-the-sextic-projections-of-the-original-angular-kernel.md)。原X_q的常数/二次/全部even模式为零，六次模式精确为ρ(k)^−1τ(ρ)√−3·J_q(2+√3)。Kummer–Chebotarev供任深同ray两单位角；另用固定AP的BV/BT与固定单位范数高度，构造无穷p的短同p多素数组，真六次及至少一order10模式同为unit。六次卷积Z_q=(γ−1)V_q中V_q为unit，完整原CT的[S²T²]恰(-√−3)²J_s(η)J_l(η)W_d，保原全部旧权。219旧3不孤立六次模式，原常数项仍未证非零。
+
+继续直接研究原trivial一素CM类在指定E1 congruence block的非零、原CT完整双奇配对，以及实际BF周期/格的准确指数。未公认外部证明不作黑盒。
+
+第37：[实际CM映射与BF局部因子](results/R57-thirty-seventh-supplement-the-physical-cm-quotient-in-the-four-angle-bf-regulator.md)。实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
+
+## 实际同步与提交
+
+source-sync26已完成实际sparse partial clone和literal pull：公778fb977fc9c23e07ac4d154cdcf6a7800ede296 @2026-12-08 04:12:45 UTC，私dcda63615ac05f86f21b6fc61097b73e2c422c49 @2026-12-08 04:14:31 UTC。两树clean、三README blob未变，root于04:38限流解除后逐一比较。run47984671366/job147202088822，decoded log7379B，SHA256 49cc24d3a531729d47b97fa5423ed80a2692ffed885d5ca785a52c4fd9de342b；完整JSON回执见本轮note。
+
+第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+
+04:13至04:25共享GitHub core限流，04:38恢复；冻结原文与证明现顺序补交。native04:26再试仍unavailable，仍由既有只读workflow履行实际pull。
+
+每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
+
+- public_read_commit: 778fb977fc9c23e07ac4d154cdcf6a7800ede296
+- private_read_commit: dcda63615ac05f86f21b6fc61097b73e2c422c49
+- 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
+- 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+- 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
+- public_pull_observed_utc: 2026-12-08 04:12:45 UTC (GitHub Actions run26 literal sparse partial clone/pull)
+- private_pull_observed_utc: 2026-12-08 04:14:31 UTC (GitHub Actions run26 literal sparse partial clone/pull)

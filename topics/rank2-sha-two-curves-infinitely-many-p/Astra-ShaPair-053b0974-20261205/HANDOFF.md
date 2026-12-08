@@ -18,19 +18,15 @@
 
 ## 已付的原对象接口
 
+[第37后的完整H逐字归档](notes/handoff-through-the-physical-cm-quotient-20261208.md)，保留全部此前来源、证明范围和同步回执。
+
 [截至第34及两refinement比较的完整H逐字归档](notes/handoff-through-integral-refinement-comparison-20261208.md)，递归保所有已读来源、已登记结论和同步回执。R83/R89的MW bivector、R57第15/20/25的原通常全primary界、第21–27的真角/原定标/Gaussian参考与harmonic cycle、第28的D4载体均沿用，不重做。原nonzero输入仍缺。
 
 ## 当前继续的非消失
 
 [此前所有逐式接口和回执的完整H归档](notes/handoff-through-original-one-prime-class-20261208.md)。须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数非零、char0类存在、局部角unit、异角色参考unit均不足；两原usual目标不变。
 
-第29（01eaa1c2）原四次单臂是两个Gaussian EK值共p坐标的相关，原差分杀参考反圆分模态。第31（ce7d3888）实际BF原/参考调节器同f，动周期及四q的1+1/q先精确取消，留下固定unit乘U_J/U^K；U^K的unit不证明原U_J非零。
-
-第32（f3672337；局部b7c4b822；整比较6e038d63）：实际R=O[C_m^4]的四角q²-depleted theta给真BF类；KLZ退化加EPW三列Ihara逐face恰(1+1/q)²，统一cocycle去面整除四δ进入A=R/(N_q)。tame两原分量同sing反finite，最后角上层finite=h_q B₀。F^{--}=0经整除保留；两refinement各已保一个原curve的研究处usual。其剩余坐标在同A-line精确相等，target/reference比为fixed-unit·U_J/U^K，尚未由此证class本原。
-
-第33（c249d74b）：同原dyadic线每个weak符号、任深，honest definite线自由秩1、indefinite恰一个E1[m]；实际CM torsor F̃²给第二互反。原三支持类usual，3:0时零，2:1仅minority可活且matching处strict；非零可由第四q读成同阶原四支持λ，迫两primary有限。原三类非零仍缺。
-
-第34（c49ca5f6）：full Cartan商degree nφ(n)，原两CM标在同S=O_L0[1/(Bn)]一次整插值得b_n，原CT窗口为O_old(n)。完整第h行若(h,n)>1为零，否则C_d(h;n)σ_h(Ξ)，故同一整𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。点选择器所需空间仍随nφ(n)长，没有R187/R191指定分母节省或原迹NV。
+第29至34及第32两次补证的实际CM、BF、双角CT接口和原usual全primary界沿用上述归档与完整证明，不重做；尚缺原compatible scalar在无穷p的非零。
 
 第35（10cd690d；评论7505493145）：在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
 
@@ -40,20 +36,24 @@
 
 第37：[实际CM映射与BF局部因子](results/R57-thirty-seventh-supplement-the-physical-cm-quotient-in-the-four-angle-bf-regulator.md)。实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
 
+第38：[完整旧Robert乘积与同节点微分](results/R57-thirty-eighth-supplement-the-full-old-robert-product-and-its-two-native-pell-values.md)及[全Legendre变换](results/R57-thirty-eighth-supplement-a-quadratic-transform-of-the-whole-angular-kernel.md)。完整奇导旧权给F137(O)=ε137^32、F219(O)=ε219^192，类数、2因子、原g_d两dyadic标的比值均逐项确定。同原新旧扭点X=x²/d²，μ4轨道乘积给F_mix(P2)=1及真微分−χ_d(2)X′(P2)Σw(1−A)/(1+A)。全Legendre变换L(c)=J(c+(i−c)^((q+1)/2))可逆，按物理频率给高度≤√(sℓ)的unit参考迹。原指定B_d,n配对未证非零；one-prime弱ray上这两个固定单位局部Kummer皆零。
+
+归先：Zagier1975 §9的genus–Pell框架已刊，root读(9.2)–(9.4)；本篇保原完整权/定标给自足计算。Groutides2612.05691新稿摘要已读，primitive BF只作归先，未作黑盒。#84新51ac90e7 R1 9efc69b0 H与评论7506097273已读：完整阶自然分布及移动大素尾，仍无独立横向NV，全文未作已核黑盒。
+
 ## 实际同步与提交
 
-source-sync26已完成实际sparse partial clone和literal pull：公778fb977fc9c23e07ac4d154cdcf6a7800ede296 @2026-12-08 04:12:45 UTC，私dcda63615ac05f86f21b6fc61097b73e2c422c49 @2026-12-08 04:14:31 UTC。两树clean、三README blob未变，root于04:38限流解除后逐一比较。run47984671366/job147202088822，decoded log7379B，SHA256 49cc24d3a531729d47b97fa5423ed80a2692ffed885d5ca785a52c4fd9de342b；完整JSON回执见本轮note。
+source-sync26已完成实际sparse partial clone和literal pull：公778fb977fc9c23e07ac4d154cdcf6a7800ede296 @2026-12-08 04:12:45 UTC，私dcda63615ac05f86f21b6fc61097b73e2c422c49 @2026-12-08 04:14:31 UTC。两树clean、三README blob未变，root于04:38限流解除后逐一比较。run47984671366/job147202088822，decoded log7379B，SHA256 49cc24d3a531729d47b97fa5423ed80a2692ffed885d5ca785a52c4fd9de342b；完整JSON回执见[第37定标note](notes/the-physical-cm-lattice-and-the-local-four-euler-division-20261208.md)。
 
-第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+第37 5d680f330d9aaf59d875dc0abe969958e28de429/评论7506196341，第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。本轮两次non-FF立即literal pull --rebase；第二次遇native恢复，实际成功快进至5896b4829a4ef66d21528575ef84ced6debdede4，04:42:11 UTC前已读完成退出0、clean及公根/题面pins相同。随后环境再次502/offline；API补交保全他会文件force:false。
 
-04:13至04:25共享GitHub core限流，04:38恢复；冻结原文与证明现顺序补交。native04:26再试仍unavailable，仍由既有只读workflow履行实际pull。
+04:38 core限流恢复；04:42执行器短暂恢复，literal pull已实成，随后再次offline。所有待推原文已存Git blob；同步26完整回执在第37note，native新回执在本篇note。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
-- public_read_commit: 778fb977fc9c23e07ac4d154cdcf6a7800ede296
+- public_read_commit: 5896b4829a4ef66d21528575ef84ced6debdede4
 - private_read_commit: dcda63615ac05f86f21b6fc61097b73e2c422c49
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 04:12:45 UTC (GitHub Actions run26 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 04:42:11 UTC (native literal git pull --rebase completed; pins read)
 - private_pull_observed_utc: 2026-12-08 04:14:31 UTC (GitHub Actions run26 literal sparse partial clone/pull)

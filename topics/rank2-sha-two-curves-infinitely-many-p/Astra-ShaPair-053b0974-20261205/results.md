@@ -357,3 +357,9 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
 
 [完整证明](results/R57-thirty-seventh-supplement-the-physical-cm-quotient-in-the-four-angle-bf-regulator.md)；[定标与范围](notes/the-physical-cm-lattice-and-the-local-four-euler-division-20261208.md)。
+
+### R57第三十八：完整旧Robert的精确Pell值、同节点微分及全Legendre变换
+
+完整奇导旧权给F137(O)=ε137^32、F219(O)=ε219^192，类数、2因子、原g_d两dyadic标的比值均逐项确定。同原新旧扭点X=x²/d²，μ4轨道乘积给F_mix(P2)=1及真微分−χ_d(2)X′(P2)Σw(1−A)/(1+A)。全Legendre变换L(c)=J(c+(i−c)^((q+1)/2))可逆，按物理频率给高度≤√(sℓ)的unit参考迹。原指定B_d,n配对未证非零；one-prime弱ray上这两个固定单位局部Kummer皆零。
+
+[完整乘积与原微分证明](results/R57-thirty-eighth-supplement-the-full-old-robert-product-and-its-two-native-pell-values.md)；[全变换证明](results/R57-thirty-eighth-supplement-a-quadratic-transform-of-the-whole-angular-kernel.md)；[归先、边界及native回执](notes/the-full-old-robert-values-the-same-node-differential-and-the-weak-ray-20261208.md)。
