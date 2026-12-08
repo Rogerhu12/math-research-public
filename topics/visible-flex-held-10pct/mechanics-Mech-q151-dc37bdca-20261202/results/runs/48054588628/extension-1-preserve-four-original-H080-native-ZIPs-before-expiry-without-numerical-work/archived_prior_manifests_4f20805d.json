@@ -1,0 +1,8 @@
+{
+  "source_commit": "08d1972cfa30bf6562bfeac9fdbc82ce350cb728",
+  "retained_current_manifest": "results/runs/48054588628/extension-1-preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2086,
+  "tracked_directory_before_bytes": 199991345,
+  "registry_sha256": "7a1440182d5123c833988391fc34c91512a303e68d7b022a2293c1a2e817d549"
+}
