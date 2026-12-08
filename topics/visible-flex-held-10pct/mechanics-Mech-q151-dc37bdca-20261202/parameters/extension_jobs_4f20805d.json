@@ -1,73 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 491,
+  "batch": 492,
   "jobs": [
     {
-      "name": "H040-soft-free270-continue-4-steps-and-900-tiles-from-the-verified-cycle",
-      "script": "contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+      "name": "read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation",
+      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_with_the_signed_git_cycle_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d.json",
         "--plan-sha256",
-        "9d47d68409d1a423c1c7d7aaa15176f1936a6f485ec87864d95617f07a873344",
-        "--cache",
-        "{cache}",
+        "e3fb33b5a37a4d6e78fec48b5a29917ba22add3691f24acb505141a5b5438ac6",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H080-fixed-free50-from-30-scaled-gradient-steps-and-308-trial-tiles",
-      "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_continue_30_accepted_steps_and_308_material_tiles_4f20805d.json",
-        "--plan-sha256",
-        "75fec5a3c1a1688fdca8e3bae026af1578cec1bf144b806955b7c28ca8f3ea28",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
-      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
-        "--plan-sha256",
-        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/results/runs/48111764454/extension-1-read-H080-soft-free275-after-the-472-retained-current-field/output/restore_H080_soft_free_275_current_field_and_trials.json",
-        "--resume-sha256",
-        "9e4b168350a342553fcad65dae0e3ae5b5c2a03581e42c02789bf7fbf2c29fe5"
+        "{out}"
       ]
     }
   ]

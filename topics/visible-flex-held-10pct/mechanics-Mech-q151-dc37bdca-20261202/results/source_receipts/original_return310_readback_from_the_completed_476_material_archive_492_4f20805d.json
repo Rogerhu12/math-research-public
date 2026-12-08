@@ -1,0 +1,145 @@
+{
+  "schema": "q151-original-three-column-return310-readback-after-actual476-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 492,
+  "archive": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "archive_id": 16190804519,
+    "archive_name": "q151-extension-48060405863-1-H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
+    "archive_bytes": 3131727,
+    "archive_sha256": "0c27011584d17b1b1e21ce3aca0d083e99b4d90792422e8b37b43b4b3ed257fe"
+  },
+  "physical_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+    "f1d8c7f82470580b72ad1f04d1bbd3aff0911a244a872e858eaffe9a4fd9fb3c"
+  ],
+  "previous_receipt": [
+    "results/runs/48056740499/extension-1-read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "d3092718528af2b901fe77c3d756f1b865f8b3598601a07a2ac6656cabbf8cbf"
+  ],
+  "producer": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "reader": [
+    "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+    "c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363"
+  ],
+  "files": [
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d.json",
+      "bytes": 1990,
+      "sha256": "e3fb33b5a37a4d6e78fec48b5a29917ba22add3691f24acb505141a5b5438ac6",
+      "git_blob": "eb25d006a5441d86c512dec62a4738de3fdad090",
+      "ref": "8133aa393d19bb93cc08b7c3cded0af68faad3b4"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d_job.json",
+      "bytes": 501,
+      "sha256": "acbd0c8a369150b3be678f09145ff50711eccd5f05e50e3d634daae42ebb367b",
+      "git_blob": "099a2c25fcdfe3572c4bac97656b154cea0e272b",
+      "ref": "8133aa393d19bb93cc08b7c3cded0af68faad3b4"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 637,
+    "sha256": "a453740d96971f99b1d1dd6d473964a024ae1f8862a813416f26f0c65a924a24",
+    "git_blob": "393aad15601cfe06bfe2bc7f9b2946363b6fc1d9"
+  },
+  "stop": {
+    "source": {
+      "path": "results/runs/48060405863/extension-1-H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles/output/three_column_direction_stop.json",
+      "bytes": 4675,
+      "sha256": "ec7ae35b60f120ed3351057cbf7fda3325c94cede5cf0da0f6ef4dd980f5a881",
+      "git_blob": "98e8b72e3fef3c6317278cc5591f61eb8d3a95eb",
+      "ref": "f4ca9e48d154f918991f2b918eb95ea07d9ba18b"
+    },
+    "type": "TimeoutError",
+    "error": "Saved accepted state and any completed reference border are retained",
+    "scope": "The actual original scalar evaluation reached the original M24 time guard. This alone does not identify a new current point, accepted count, residual, or completed convergence gate."
+  },
+  "execution": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "step7_started_utc": "2026-12-08T12:38:31Z",
+    "step7_completed_utc": "2026-12-08T17:08:46Z",
+    "step7_conclusion": "failure",
+    "steps8_through12": "success",
+    "publication_completed_utc": "2026-12-08T17:09:00Z",
+    "job_completed_utc": "2026-12-08T17:09:02Z"
+  },
+  "previous_only": {
+    "accepted_steps": 7,
+    "projected_inf": 0.0004883353018426263,
+    "current_trial_uniform": [
+      2041,
+      2218
+    ],
+    "actual_new_field": null
+  },
+  "binding": "Original 9809-byte reader and original physical/source/marker checks; only the observed archive and linked parameter hash fill the existing prepared request.",
+  "next": "Receive the actual current field and saved original work. If continuation is needed, bind the already published486 exact native-cycle wrapper to that actual result; do not guess the new state.",
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147654305343,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
+    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
+    "source": {
+      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
+    },
+    "next_request_target_job_id": 147654305343,
+    "next_request_utc": "2026-12-08T17:57:00Z"
+  },
+  "validation": {
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "new_scientific_convergence_claim": false,
+    "original_seven_local_gates_plus_265_275_unchanged": true,
+    "binary_data_not_transferred_through_connector": true
+  },
+  "report_progress": {
+    "source": {
+      "path": "REPORT.md",
+      "bytes": 99494,
+      "sha256": "cf688db7f42fec94536c9ad8f2825fb66386479bc35e05c4896becb1fd5f9c69",
+      "git_blob": "9800f5722eaad69f7087b7d76e895dc7f707fa9a",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "result": {
+      "path": "REPORT.md",
+      "bytes": 99936,
+      "sha256": "86fe7a8d726de0cd0936c2d132cee3a557a4a7d4f1f016c163a1a2754a42762c",
+      "git_blob": "9b68b1718ca6fcc14f53782fce5ab7366f337874"
+    },
+    "verification": {
+      "protected_prefix_bytes": 60820,
+      "protected_tail_bytes": 4754,
+      "protected_image_references": 25,
+      "report_bytes": 99936,
+      "same_original_material": true
+    },
+    "changes": "Only five existing section11.2 progress locations. The original654 accepted field, Q1–5,604-control bounds,14 incomplete-prefix qualifications and all scientific gates remain. New values cite the already published489/491 receipts without redirecting q151-9...12."
+  },
+  "execution_access": {
+    "api_primary_403_first_utc": "2026-12-08T17:20:04Z",
+    "api_single_probe_restored_utc": "2026-12-08T17:32:13Z",
+    "actual_recovery_head": "8a7721692f511a40a1abb6666d656f35dfe3d021",
+    "native_retry_utc": "2026-12-08T17:32:13Z",
+    "native_result": "Selected environment unavailable",
+    "ongoing_actions_not_interrupted": true
+  }
+}

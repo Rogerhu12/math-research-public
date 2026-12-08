@@ -159,3 +159,11 @@ H4soft270实际37127 B/554db96d…与restore14945 B/0a400d36…：当前4步/r.0
 275实际16494 B/a0f53242…已有新current0c2be765…/b3e770fb…，r.8504652139241174未驻，五候选组3840/4436余596；小restore591 B/9e4b1683…。terminal/reported_measurement/endpoint_matches仍null，不冒称最终响应；原读器已独立核current与共享工作。续用原2d160入口、b5e86计划，仅改job实际resume及名称。上述独立源/面验收尚未新闭门。[实际来源和继续参数](results/source_receipts/three_actual_held_fields_and_their_retained_material_trials_491_4f20805d.json)。
 
 657原续算已run48111764454/job147638575763、Step7真实起点17:06:35；490 H4quality已run48113301417/job147643981677，17:03在Step6。其余480/476/484原计算保持；不以排程参考时间当完成。原七门加265/275范围不变。
+
+## 492：同步返310原材料工作收档
+
+476/310实际run48060405863/job147456785642的Step7在17:08:46失败结束，8–12成功，17:09:00已发布小件。原stop4675 B/ec7ae35b…实为TimeoutError：原scalar.evaluate已调用原M24 guard，不能据此猜新驻点/步数。真实ZIP16190804519/3131727/SHA0c270115…已登记，本批原9809 B/c7e9204c…pure仅绑定该实际档与联动job SHA，原476物理、七步前驱及三列方向检查不变；新场待实读，不把旧7步/2041块冒称当前。[原停止与出处](results/source_receipts/original_return310_readback_from_the_completed_476_material_archive_492_4f20805d.json)。
+
+R7规则job147654305343于17:17:01.252626/17:17:08.725194 UTC实际双pull，公开/私有根README及课题README未变；固定52bf28d1…rules1548 B/924f3725…。私库main前后提交不同但根规则同字节，未读取或写入其研究正文。下一17:57仅重跑该独立规则job，公开期限18:17:01.252。491三续算已run48115693695，H4soft/free50/275作业147652551456/147652551410/147652551518；17:16均在Step6。490 H4quality实际Step7起点17:11:35，root下一窗口17:45。
+
+17:20:04原单小源读遇primary403后停止重复API，17:32:13统一一次探测成功；既有Actions未中断。本地终端同刻仍不可用，下一约18:02重试。限流期间按已缓存源完成五处§11.2进度替换，REPORT99936 B/86fe7a8d…：H4返105与free50各30步、275当前3840块、657未驻11步、H4soft270拒后900块。旧654合格结果、Q1–5、604采样界、14前缀限定与原60820B前/4754B尾和25图保持；新进度直接引489/491实际出处，未将未驻场称闭门。
