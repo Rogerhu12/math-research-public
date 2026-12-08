@@ -1,4 +1,6 @@
 # R766: completed cyclic-ring and whole-surface report retirement
+2026-12-08：已结束的恢复行政目录（34014 B）由上述固定可达历史整件恢复；全部原科学源码、独立参数和证明仍在原路径。恢复器继续核原全文 SHA256，不更改历史输出身份。
+
 
 Prepared 2026-12-01 from actual main `39e719bfed3dffb64ea2dd49150fed0bc5089a60`. This ordinary root README clause 15 retirement covers exactly twenty-four completed derived scientific reports. It preserves the full original generation chain, parameters, true inputs, conclusions and immutable history. No numerical reproduction, solver import, AST/fixture/preflight or archive-reader execution was performed to qualify it.
 
@@ -16,7 +18,7 @@ The actual result closes the four finite computations as failures: full-surface 
 
 ## Full retained source, parameters and true inputs
 
-The [complete manifest](2026-12-01-r766-completed-reproducible-output-manifest.json) is 34014 B / Git `4b11dd7c3a3902a010668ab73795b9479897d6e9` / SHA256 `a9a6b8ef7aa6531b5c616380af94c918684d5dd91a808a0ffe9b963880a24ced`. It binds all 13 complete sources, fixed/current full inventory, actual run, all24 current/original identities and exact history commands.
+The [complete manifest](https://github.com/Rogerhu12/math-research-public/blob/0142c836951369ea5c552d06ca6f70f8d9de6e67/topics/visible-flex-larger-amplitude/notes/2026-12-01-r766-completed-reproducible-output-manifest.json) is 34014 B / Git `4b11dd7c3a3902a010668ab73795b9479897d6e9` / SHA256 `a9a6b8ef7aa6531b5c616380af94c918684d5dd91a808a0ffe9b963880a24ced`. It binds all 13 complete sources, fixed/current full inventory, actual run, all24 current/original identities and exact history commands.
 
 All 13 Python files, totaling 137099 B, are retained under `topics/visible-flex-larger-amplitude/scripts/resume_20261126/`. Their complete bytes/SHA256 were read and their fixed/current Git paths verified. The eleven scientific files are r740_rolled_disk_seed.py, r742_tilted_disk_two_jets.py, r744_extruded_closed_two_jets.py, r754_coherent_mirror_bowed_walls_two_jets.py, r756_return_elbows_preloaded_exact_rolls.py, r758_curved_outer_collars_and_fixed_elliptical_crowns.py, r760_cartesian_curved_crown_and_lower_rate_walls.py, r764_corrugated_pre_roll_and_movable_complete_caps.py, solve_r764_corrugated_whole_sphere.py, r766_positive_boundary_curvature_and_exact_signed_ribbons.py and solve_r766_cyclic_pre_rolls_and_closed_caps.py. The complete controller run_r766_all_cyclic_metric_rings.py and publisher publish_r734_exact_conclusion.py also remain.
 
@@ -65,8 +67,11 @@ The current full representations are fixed at `39e719bfed3dffb64ea2dd49150fed0bc
 
 The complete [reader](../scripts/restore_r766_completed_output.py) is 3340 B / Git `2657d6569447bf2b1187958c15f395d1e38064e6` / SHA256 `5f1081e5f6259e339aae399c22f70806df714d6c4abb3107ada4a2f28b0a8fee`. It uses metadata before the whole small Git object, validates all four identities, and creates only a fresh output file:
 
-```text
-python topics/visible-flex-larger-amplitude/scripts/restore_r766_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r766-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
+```sh
+git fetch --filter=blob:none --depth=1 origin 0142c836951369ea5c552d06ca6f70f8d9de6e67
+git show 0142c836951369ea5c552d06ca6f70f8d9de6e67:topics/visible-flex-larger-amplitude/notes/2026-12-01-r766-completed-reproducible-output-manifest.json > /tmp/r766-complete-manifest.json
+git fetch --filter=blob:none --depth=1 origin 39e719bfed3dffb64ea2dd49150fed0bc5089a60
+python topics/visible-flex-larger-amplitude/scripts/restore_r766_completed_output.py --manifest /tmp/r766-complete-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
 ```
 
 Use indices 0 through 23; `--variant original` selects the original complete publication. The fixed Git history must be available. Each complete object is below 100000 B, and the reader rejects larger objects. No Actions artifact is required. The reader is provided for future archival recovery and was not run as an additional retirement gate.
