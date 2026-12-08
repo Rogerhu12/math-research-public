@@ -12,12 +12,12 @@ from focal_tail import floorfloat,ceilfloat
 CPP=r'''
 struct OriginalJet { V v[6]; };
 I positive_abs(I a){return I(a.l>0?a.l:(a.h<0?-a.h:0),max(a.h,-a.l));}
-void weights(int deg,I s,I *out){
+void focal_bernstein_at(int deg,I s,I *out){
     out[0]=I(1);for(int k=1;k<=deg;k++){out[k]=out[k-1]*s;
     for(int j=k-1;j>=1;j--)out[j]=(1-s)*out[j]+s*out[j-1];out[0]=(1-s)*out[0];}
 }
 I focal_at(const OriginalJet *data,V b,I u,I v,I t){
-    I a[6],bb[6],c[5];weights(5,u,a);weights(5,v,bb);weights(4,t,c);
+    I a[6],bb[6],c[5];focal_bernstein_at(5,u,a);focal_bernstein_at(5,v,bb);focal_bernstein_at(4,t,c);
     V z[6]{};
     for(int i=0;i<6;i++)for(int j=0;j<6;j++)for(int k=0;k<5;k++){
         I w=a[i]*bb[j]*c[k];const auto &node=data[36*k+6*i+j];
