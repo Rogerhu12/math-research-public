@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "305f6c6308c4c3894d09c4c3783e4468031ff621",
+  "reviewed_commit": "5d0019cb2cae46a611ac26f5771f61499a44dc0a",
   "entries": [
     {
-      "number": 1422,
-      "source": "notes/2026-12-08-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md",
-      "source_blob": "4a55090d72a7a14772f257b132dcbd2f145536cb",
-      "result": "results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md",
-      "title": "两个原有符号全导数的对数theta乘积与特征零有限斜率投影",
-      "summary": "保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。尚需证明原投影在无穷p非零。"
+      "number": 1423,
+      "source": "notes/2026-12-08-the-unique-classical-cm-lift-and-the-two-surviving-quaternionic-harmonics-in-the-physical-supersingular-moments.md",
+      "source_blob": "247fbed8f5000c5952c30707de2e9b2213513fed",
+      "result": "results/R1423-the-unique-classical-cm-lift-and-the-two-surviving-quaternionic-harmonics-in-the-physical-supersingular-moments.md",
+      "title": "原超奇异首矩的唯一特征零CM提升及两个保留谐波",
+      "summary": "显式分解Sym^(p+1)三因子并以惯性类型排除两者，开放fine群H¹与整基变换将目标Hecke因子的全特征零空间严格锁为θ(φ75^(p+2))及全部固定旧膨胀。整idempotent保原q格，逐旧向量的Lang/Cartier迹给原标量Σ(r_d/d)c_d。完整四项三积因子及原右j对称在特征零精确杀去一对谐波，原首位只读单一保留谐波Petersson投影除p的下一位；全部旧Gram系数保留。不从特征零投影非零推出研究p位非零，无穷素数命题仍开。"
     }
   ]
 }
