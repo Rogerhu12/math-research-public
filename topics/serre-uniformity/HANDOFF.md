@@ -1,15 +1,19 @@
 # Serre 一致性交接
 
-## 会话、授权与已读规则
+## 会话、完成量词与规则
 
-Astra-serre-272e3495-20261206，私QUEUE按2026-12-07登记进行中，最新核blob e314706ebdf8e14c43dd91e1edbb1855884aa0d5（本题行仍同会话/日期）。**未完成，持续原任务。** 完成只指全部非CM E/Q的绝对异常素数界，或完整无界异常反例族。根/题README、旧HANDOFF/log/open/notes已读，既有结论不重做。此前H逐字见[接触阶后完整档](HANDOFF-archive-2026-12-08-through-R2117-contact-orders.md)，内链全部旧档；root维护正式稿和五表，agents只notes，global持续全局工作。
+Astra-serre-272e3495-20261206，私QUEUE本题行仍进行中（本会话/2026-12-07），最新已读blob e314706ebdf8e14c43dd91e1edbb1855884aa0d5。**未完成，持续原任务。** 只以全部非CM E/Q的绝对异常素数界，或完整无界异常反例族为完成。根/题README及所有接手记录已读，已登记结论不重做。前H完整逐字见[全深主理想后档](HANDOFF-archive-2026-12-08-through-R2118-principal-ideals.md)，内链全部旧档。root维护正式证明及五表，agents只notes，global持续全局工作。
 
-规则blob：公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull检查README，仅变化读diff并即遵，读HEAD入H；至少每小时pull。完整结论立即完整证明及results/open/GAPS/log/H一并推；非ff立即actual pull --rebase循环，绝不force。原p扫描DONE含983/run47187329247，不重跑扩样。md<100KB、H<10KB；美元数学；根LOG不改；题log每轮≤5非空行。token只CLI/env；可复现大数据仅脚本参数run/hash。
+公根/题/私根README blob依次为b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每pull只读变化diff并即遵、HEAD入H，至少每小时；完整结论立刻完整证明和五表同时推，非ff立即actual pull --rebase循环，不force。md<100KB，H<10KB，open尽量<30KB；美元数学；根LOG不动；题log每轮≤5非空行。token只CLI/env。原p扫描DONE，含983/run47187329247，不重跑扩样。
 
-## 实际同步和环境
+## 实际同步
 
-上次双库回执run47948654207/job147092488624：公2026-12-08 00:15:39 UTC读af9f0d04cc8a31b5ec773467d7e9776f5ef3dd43；私00:15:43读0bb9861a49ab49123b33c4743e35562b2ba19011。root全文日志已读，三README blob如上、差异为空。
-终端00:20恢复后重新部分clone于/workspace/scratch/b147cc10ef34/serre-live-20261208-0023；原生actual git pull --rebase成功，00:22:57 UTC核读db3ce04d2cf5f622287e5741e290010af3df9b79，根题README blob无变、git diff为空。私库部分clone成功，随后checkout/pull进程因执行服务再次断连未给回执，不报成功。继续退避恢复；仅App可用时按根规则传<100KB文本。下一实际双库pull最迟01:15，目标00:55。
+run47948654207/job147107803686双库actual pull：公2026-12-08 00:45:05 UTC读5b1bf6f5454cac269ad60ff17ca817d9ebcd7d96；私00:49:47读681bde228acefce49789e89a8037fdcb8e9db937，三README无变。原生部分clone /dev/shm/serre-root-20261208-0047及actual git pull --rebase已成功，00:53:26 UTC回读HEAD9c74a4ee0fb98425b41a02d1bce095a4f388a77c，公根/题README仍同上述blob。下一目标01:35，最迟01:45。
+终端断连/恢复反复；公开部分clone和私库部分clone均实际完成，公库已多次actual pull。磁盘满后只迁自己clone到/dev/shm；后续重连该路径不可访问，未删其他会话内容。仅App可用时依根规则小文本写入，native可用即恢复git。原R2118 API准备对象66ac4940更新失败，经新actual pull重建树后的2023cf4ef7a4203a1940d0246c3e8cbe3f2fb156已成功推送；不能把此前本地sha当远端。
+
+## 本轮正式补充
+
+**R2118补充：倍深字符与真实浅极点**（已证明）：[完整证明](results/R2118-a-doubled-character-and-the-exact-shallow-pole-conductor.md)。仅假定原$E[p^h]$在非裂正规化子内，就有真字符$a:G_K\to(\mathbf Z_{p^2}/p^{2h})^\times$，其迹、范数为原$E[p^{2h}]$的迹、行列式；不假定原表示升层。实际有限平坦pullback/quotient支付$p$处完整Lubin–Tate惯性。$a^{12}$在真实极点$q$的惯性阶恰$p^{\max(0,2h-v_p(-v_qj))}$，所有余处未歧；浅极点剩余测试通过才有倍深主理想式。固定非主K的通过层积$\ll D_K^{4179}$；无剩余测试假设的统一式为$\gcd(P_K(E)^2,\gcd_q(-v_qj))\ll D_K^{8358}$，整$j$取内gcd零。普通虚$p$幂理想缺陷已能排每个固定$p$的无界多个K中的整$j$及全部极点$p^2$深的首层输入；相容浅极点和变化K仍留。
 
 ## 最新正式证明
 
@@ -20,22 +24,18 @@ R2112经典秩一稿已推4fd91dc0ecc40e31f4d7bfcc5049be5cbfd14cea；[完整稿]
 R2117同步接触阶已推8b9b9a9c3fdd813bcb70a5121d28aca86faab9dc；[完整稿](results/R2117-simultaneous-orders-on-both-original-contact-factors.md)。两端同一奇N，LU|N²+9、LV|N²−9、gcd(LU,LV)|6、pole/contact gcd|3，U阶3-primary至多3；真实高价、Gaussian取向、原p Kummer本征线全部付。失败只排half，再需真正二类/匹配Selmer小条件；全相容仍留。open旧全文已归档through-R2112-classical-rank-one。
 此前G生成元/升阶6335ee20已推e83606d0，三型d8f52649已推f55318e3，R2116全范数747b2cc2已推243505bb，half d7750e2e已推ae870d23。所有旧共幂/Runge/三深/marked/CM仿射/Brauer/原自动形式结论见results及旧档，母R2114约94KB不增独立证明。
 
-## 接续中的完整源
+## 接着消费的完整源
 
-1. kummer倍深实际字符18f04dfa3529d45198e871e34b23b9dd70e90cba/blob7d4fe15b7b356a922583a540f26bff7cbf378a57，notes/2026-12-08-a-character-at-twice-the-actual-cartan-level-and-its-exact-tame-conductor.md。root全文已读并核非Cartan模P²仍有真字符a、有限平坦pullback/quotient的自由性、准确浅pole导子、虚理想与P_pass≤D^4179。下一正式登记，须不宣原E[P²]正规化子。GM源已修前置e0c934bb/blob0e986a16；Studnia A.2/A.3与BFL已占局部分类型，完整独证只为消费者。全称ordinary class浅pole新稿53ec6030/blobaf209736 root尚待全文。
+1. kummer真实浅pole ordinary class全行及单pole全满像族：53ec6030/blobaf209736，notes/2026-12-08-the-ordinary-ideal-class-test-at-every-shallow-pole-and-a-one-pole-family.md。root已全文读，F=Σc_qL_q各c非零、ray extension充要、精确加权最小值至少两项已自核；gcd插值现正式。单pole变K的所有候选K′逐CM真实迹排除已全文读，准备连同完整构造正式化。
+2. classno1全部非整J分母：602c2b5d/blob a4ddcd3bbfcc77549d2150f66efc4e7599200a4f，notes/2026-12-08-small-split-frobenius-values-and-the-size-of-the-shallow-pole-support.md，root已全文自核。真实浅pole S>1时logS≥(1/(2d)−o(1))log²p/loglogp，S=1非整时所有pole深p²。其rank消费者用b8b有限行：notes/2026-12-08-saturated-fourier-rows-and-simultaneous-rank-growth-in-the-original-four-kernel-field.md，当前blob9bf29b3765ff88d9a98462ae75a51b3d445f4502全文已读；rank矩阵saturation、同一D/Bα范数付r logdenJ≪p²logp。正式稿须纳入所需完整有限地证明，所有原F2/F6假设保留。
+3. global两不同D去rank1分母：67fef3be/blob700d727c，root全文核ordinary BSD、2处D5mod8修正。混合Cartan全dyadic af9f0d04/blobf939efa4待全文；不能消费待核integral lattice或Q对应。固定四个CM二次twist的genus-Heegner稿a3900056/blob847f5302 root全文核，环导g= gcd(a,b)、未除h_g之全属和给固定分母。FH原刊单形定理已核；CCL作者版Th2.12已读（刊版2.14），待补确切刊版及R1712原应用。无小素Sha声明，指定p>163窗口12/5。
+4. height实/2、3大小129733b6 root全文已核DavidTh2.1，logloglog四次幂保留；ca1152ee prime-index/Pell/2isog待全文；a47f5ff0 divpolynomial unit待全文；a036ea9e/blob9465a2a5 compulsory小接触统一符号待全文。旧四次32547411待正式；本EDS B1=1不套B1>1定理。以上最新2/3精确价消息尚不据消息登记。
+5. global+kummer在写非主理想类二维下筛的判别式幂改进，尚未冻结；不把预计指数计作已证。global继续检查变化D和density-one增秩如何真正反向，不只优化同一固定对象。
 
-2. global秩一普通BSD及两不同D的分母去损稿67fef3be/blob700d727cc9abe4c3fe41cd4ee4e421701ee6ecbf root全文核。Li–Tian–Yan–Zhu PAMQ2025已核接受/出版与Th1.1的全部odd potentially ordinary；全族R^(11/3+eps)，Sel2维1且3cφ=1给R^(1+eps)。D在2good时可5mod8，不能误称所有D1mod8。更强混合Cartan全dyadic稿af9f0d04/blobf939efa4 root未全文消费，须核integral lattice/真正Q对应；固定四个CM二次twist的R1712 genus-Heegner修复正在写，未登记。
+## 未付完成量词
 
-3. height实/2、3大小129733b6/blobd9a708887c1b6b7e1879d5b01f71a00952b9c3ae root全文已读，David1995Th2.1原文核，实界loglogH*(logloglogH)^4不能丢幂。prime-index/Pell及固定2isog两向ca1152ee/blob2033e5f77d197c3cb553d440e71ed2670a57ae5c待全文。原p division-polynomial unit最新a47f5ff0/blob1d68c909c10e301c3827f29cb3966ac4dfe7ab2e待全文；不预设unit阶分布。四次旧稿32547411亦待，Alfaraj的B1>1不能套本EDS B1=1。
+任大R/t、变化K与所有ordinary class行相容、全部half条件相容、更高秩/大Sha、同一原theta/三spin/八面体反向非零及孤立任大p仍开。固定K有限不升全族；可选Cheb素不迫给定分母；共幂不升原表示深度；全类群不代指定等型；满像校准族不是异常反例族。旧WXX无完整库内证明仍不用。2509.18275v1 §3 Lem6强Fermat–Catalan缺口未修。做完每个子问题继续open，不在阶段结论收尾。
 
-## 仍须支付的原完成量词
+00:55 UTC原生已完成部分clone/pull及七文件编辑计划，写发布脚本时再次断连（未commit/未push）；只有App可用，依根规则8转同一完整文本发布，原生准备不算远端提交。
 
-任大真实正支撑R/t、相容CM秩/Sha、变化K判别式、原半点全部阶和Kummer检验相容、所有指定PS/SC包同时增秩，及指定原theta/三spin/八面体反向非零均未解决。固定K有效有限不升全族；Cheb可选素不迫给定分母；共同幂不升原表示深度；完整类群不代指定等型；满像校准族不是异常反例族。2509.18275v1 §3 Lem6强Fermat–Catalan缺口未修，不消费。每结论后继续open原余支，不能在阶段报告处收尾。
-
-00:29后native再次可读，但提交前actual pull运行45秒超时，尚未写入或提交本轮正式稿；转已成功双库pull的App小文本路径，不把失败命令报成功。
-
-run47948654207/job147097511314 actual git pull --rebase：公2026-12-08T00:25:11Z已读a39000567e9ee7239d06ddf82fac1a90286e6931，私2026-12-08T00:30:29Z已读dac16f348fa8bc525ff6190177c4152a0ec74e0e；三README blob无变，root已读回执及空差异。
-
-本轮原生恢复后，从已准备API对象66ac4940 cherry-pick（该API ref更新未成功），多次非ff立即rebase。已核的actual pull/README无差异记录：00:32:53读599ac2ce823314b2ca23fe0623fd29765a100a5e；00:37:00读88340680d9b81ce93dd918acf873d794db2b370f（main5b9f37a55620c49cde3a0ab86b4f347064a20745）；00:37:47读a43525f7233533232ddef1aa03fada8c4da75cbe（main206eab8cfbc14039eeacfe3e7a8cec2163d6d7be）；00:38:02读de8b928ec25b370d407be10005f14c23b2478726（main9b031dacc0a8d885f52e862037d4380283aeae2f）；00:38:47读a831be556e057c3f6c3fd30c5fa63be810ced0a2（main392becf31fbe0c8d4dc7eb768152d20eacb1ef50）；00:39:08读e7909e598abc0669c98faa2eb8cfc4863ac77432（maina036ea9e84feb381d801f5ab669bd698294ef245）；00:39:54读9085ae2c8f392013c9ed05ab0ae64f6498ea1dc2（mainf53259d8a55675b68afb06c6a63c7a0390345ff6）。以上均2026-12-08 UTC；三README仍上述blob。本轮提交尚未推成，最后确认本地508d71621911aa48c8442a8e6d2c78118bcf9db1；00:41远端核未有R2118。磁盘满后仅迁本会话两clone到/dev/shm/serre-root-20261208-0035和/dev/shm/serre-private-20261208-0035，未碰其他会话；随后执行服务重连，已有App路径继续。
-
-run47948654207/job147106018758 actual git pull --rebase：公2026-12-08T00:41:39Z已读bcb5b6b940b4d4bcba48a57435bd0ba59d33916c，私2026-12-08T00:41:46Z已读772e4488bef3157f3c1b0ce10cc520eeb7a78666；三README blob无变，root已读回执及空差异。
+run47948654207/job147107803686 actual git pull --rebase：公2026-12-08T00:45:05Z已读5b1bf6f5454cac269ad60ff17ca817d9ebcd7d96，私2026-12-08T00:49:47Z已读681bde228acefce49789e89a8037fdcb8e9db937；三README blob无变，root已读回执及空差异。
