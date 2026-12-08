@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1407（固定三挠点上的两原整Serre类与完整双覆盖去极判据）**。在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。[完整证明](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)。
+
 - **R1406（第三固定秩二曲线的完整原旧行与三角正型比较）**。加入经严格下降及独立点证书核验的固定E225；逐处证明其原2、3、5旧向量和degree90实标架。D×E324的完整27点正型比较恰为(−20000,225)与(−200,22500)两产品，三条参考均真rankzero；两轴分别只读原D′与E225。保留相同物理位、primitive90及signed/ordinary控制，给第三整通常Sha主部的原首位充分判据，跨无穷研究素数的非零仍未证明。[完整证明](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md)。
 
 - **R1405（两原秩二曲线的正型二元比较、完整三处旧投影及27点两轴恒等式）**。用norm5正型二轴变换比较D×E81与D′×E5625，逐一证明2、3、5三处完整投影非零及相对常数−1/√3；真实逆五进三次角与非零rankzero参考保留。经物理双角投影得到完整27旧点trace和另一轴恒零关系，所有odd–odd项仍在；这些恒等式尚未给出无穷素数原首位不同时为零。[完整证明](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)。

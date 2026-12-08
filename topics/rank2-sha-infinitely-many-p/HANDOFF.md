@@ -23,3 +23,9 @@
 已完整合入R1406同号补篇（0063dec909f5db05a22455e86882d63a16b289ea）：第三曲degree10真vacuum、degree90整行、同一旧R标记的Wronskian、完整三挠角投影与六sigma因式分解。新六因子为3δ、2δ、2δ、5、2+3ω、2+3ω²，重复2δ核必须保留。根手推的整数多项式为X(X+1)(X−8)²(X+4)L Ψ5(7X²−4X+16)，degree14、首项35z6；global独立Actions48060219713/job147456098172成功，根实读日志；两个整截面有理展开至z252相等、degree90即证全局恒等式；13素数的三原j_(p+1)/p均另以v坐标双验。全文与[完整CI证书](notes/2026-12-08-actions-certificate-for-the-degree-ninety-sigma-section-and-three-physical-first-digits.md)已入正文，未以有限素数表代替无穷非零。
 
 最新对齐边界：E81/E324的原参考vacua构成H⁰(O(2O))的两真实基；两轴在这两个基上分别落到同一D′行和新的225行。第三Wronskian恢复到相同标记后给x、1、−2y/x三种局部试验，但更大的双点极空间仍缺偶分量1/x，而且两轴的覆盖参数与图权尚须逐项对齐。不得由完整小空间基或非零Wronskian直接断言原Serre拉回类非零。
+
+### R1407：固定三挠点上的两原整Serre类与完整双覆盖去极判据
+
+在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。[完整证明](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)。
+
+实际同步：2026-12-08 12:56:16 UTC，Actions run 48064741542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d3f75376e751affb1941bcc75cf2d5f2c595503e**；相对前次已读提交，根 README 与本课题 README diff 均为空。

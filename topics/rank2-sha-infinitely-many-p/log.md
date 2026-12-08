@@ -391,3 +391,7 @@
 2026-12-08 12:21:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 12:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1406完整补入degree10原vacuum、同R标记Wronskian、全部九三挠零角及6/3/1阶、degree90六sigma与整数P225及共同360比𝒰。根及两peer完整审读；Actions48060219713/job147456098172独立有理展开至z252、13素数三原首位双验全部成功。正式0063dec909f5db05a22455e86882d63a16b289ea；缺偶极1/x与真实两轴Serre类的非零仍未解决。
+
+2026-12-08 12:56:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1407。在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 12:56:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
