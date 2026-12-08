@@ -1,5 +1,5 @@
 {
-  "entry": "audit_density_columns.py",
+  "entry": "free_density_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -245,17 +245,13 @@
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_actual_unfiltered_torus_density_peak_and_both_motion_branches_through_the_harmonic_coordinate_inverse.py",
       "8a46cece818007c02ac3ac30d804c9ffb2fd8d16"
     ],
-    "audit_density_columns.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_full_rectangular_density_jacobian_and_measure_its_reachable_component_on_actual_opposite_torus_phases.py",
-      "2baf29c247bd667ddd92b13b9906a9b2d5dc7253"
-    ],
-    "density_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
-      "b68ce20b5050eb24648707812c57247701f106ab"
-    ],
     "free_harmonic_density.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_pull_the_complete_pairwise_harmonic_density_range_back_to_each_actual_world_torus_and_a_free_initial_target.py",
       "eacfa80ae2f98b0e97ffadad457b68868e3c3380"
+    ],
+    "free_density_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
+      "f47721c116aaff0b549d057c6b46f6fdf007204a"
     ]
   },
   "previous": [
@@ -271,6 +267,10 @@
     [
       16180504519,
       "9e877eb66b776962bb16bd84299188664e1727f862ec1a876dbf968515300781"
+    ],
+    [
+      16184997326,
+      "1a7571a2bb81c99812c7addb0562f512abe6b2aa4d5a7e391f7211e466337073"
     ]
   ],
   "restore_members": [
@@ -278,6 +278,8 @@
     "physical-quartic-predictor-and-intrinsic-period-data.npz",
     "geometry-reserved-canonical-conformal-controls.npz",
     "true-period-projected-normal-world-density-controls.npz",
-    "true-period-projected-normal-density-and-independent-physical-audit.json"
+    "true-period-projected-normal-density-and-independent-physical-audit.json",
+    "exchanged-time-physical-normal-density-coefficients.npz",
+    "time-exchanged-true-density-and-all-physical-gates.json"
   ]
 }
