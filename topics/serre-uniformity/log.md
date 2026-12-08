@@ -96,3 +96,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 会话Astra-serre-272e3495-20261206：principalw七文件不可变全文核同；新actual-pull双仓完成，精确head三README回读同blob，只空差异。
 16:40原生pwd仍不可用；root审specialtwist/cyclodiv，height查重撤回旧signed-sixth，继续新共同二次完整层，不重复登记。
 实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-simultaneous-rational-twists-at-the-eisenstein-and-gaussian-cartan-primes.md完整证明及五表同步。
+同一原E全部真实M=Qζ₃或I=Qi的完整P层，ν_P⁶是同一个实际二号，系数p自身LT有限修正已付。M消四次角后ν_P³共同，原kC₂反号普通3类群条件给至多二/六个共同有理CM靶；dyadic真e₃或global unit范数生成μ₃时，未标二域支只一靶覆盖整n，matched支有φ_E±且正三接触迫真E[2∏P]同标；原小split三轮换可再合为一靶。I由真s≡1(3)或原相对3类群测试消三角，noncube及原kC₃普通奇类数后只可能差−3二扭；固定5处三曲同一全歧good模型的相反非零真迹排此差，故一条有理Gaussian曲线比较全部n。无预设小挠标记，原class群/条件未满足及任大p仍保留。
+核验：root、height、kummer全文26238；跨p符号和每个系数p自身惯性、有限环Hilbert90真线性全层、dyadic norm unit、matched真2N、I固定F5相反迹及M真实split探针逐项核，原R2114单深度输入已读。
+实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
