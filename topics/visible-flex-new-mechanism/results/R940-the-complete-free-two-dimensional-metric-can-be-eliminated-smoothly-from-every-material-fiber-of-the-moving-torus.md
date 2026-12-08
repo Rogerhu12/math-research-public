@@ -1,0 +1,36 @@
+# A smooth, coordinate-independent common tensor with a tunable comparison to every SPD target
+
+Let $G_i$ be the complete two-dimensional material Gram matrices at $m$ registered phases. Write $a_i=\frac12\log\det G_i$ and $X_i=e^{-a_i}G_i$. Determinant-one positive matrices form the hyperbolic plane for the distance $d(X,Y)=\operatorname{acosh}(\operatorname{tr}(Y^{-1}X)/2)$. For a candidate $H=e^bY$, the two generalized log eigenvalues of $(G_i,H)$ are $a_i-b\pm d(X_i,Y)$. The log-spectral error is exactly $|a_i-b|+d(X_i,Y)$.
+
+At fixed $Y$, put $U=\max_i(a_i+d_i)$ and $V=\max_i(-a_i+d_i)$. The exact scalar minimizer and error are $b=(U-V)/2$ and $R=(U+V)/2$. This eliminates the area scale without requiring equal determinants across phases.
+
+## A spatially regular target
+
+Lift each $X_i$ the same distance $\eta>0$ in an orthogonal direction into hyperbolic three-space, and keep $Y$ in the equatorial hyperbolic plane. The distance to that lifted point is
+
+$$d_i^\eta=\operatorname{acosh}(\cosh\eta\cosh d_i),\qquad d_i\le d_i^\eta\le d_i+\eta.$$
+
+Its Hessian on the plane is $\coth d_i^\eta (g-d d_i^\eta\otimes d d_i^\eta)$. The gradient norm is strictly below one because the target is off the plane. In fact $1-|\nabla d_i^\eta|^2=\sinh^2\eta/\sinh^2 d_i^\eta$. Each distance is strictly convex. Replace the two maxima by the unnormalized log-sum-exp with inverse scale $\beta>0$, using $d_i^\eta$ in both. Denote their half-sum by $F_{\beta,\eta}(Y)$. This function tends to infinity at infinity. Its Hessian is the sum of positive distance Hessians and two nonnegative gradient covariance matrices. It has a unique minimizer. The implicit function theorem supplies a target with the same material regularity as the input Gram data. The half-difference of the two log-sums at that minimizer supplies $b$.
+
+If $R_*$ is the optimum over all positive target tensors, the resulting actual maximum log error is between $R_*$ and $R_*+\eta+(\log m)/\beta$. This holds at each material point. It follows by bounding each log-sum between its maximum and the maximum plus $(\log m)/\beta$, and applying the two distance bounds. Under any common change of material basis $C$, all $a_i$ change by $\log|\det C|$, the $X_i$ undergo a single hyperbolic isometry, and the target changes by $H\mapsto C^T H C$. In particular the construction supplies a single tensor field on the material torus. At the finite phase list it depends on both components of shear and the area scale. Control between these phases needs an additional time estimate or an independent check.
+
+## Whole-field derivative and optimization error
+
+Let $p_i,q_i$ be the softmax weights for $a_i+d_i^\eta$ and $-a_i+d_i^\eta$. Set $w_i=(p_i+q_i)/2$, $s_i=(p_i-q_i)/2$, and $c_i=\cosh d(X_i,Y)$. At the minimizer, the Gram covector for the value of $F_{\beta,\eta}$ is
+
+$$
+L_i=\frac{s_i}{2}G_i^{-1}+
+ \frac{w_i\cosh\eta}{2\sinh d_i^\eta}
+ \left(e^{-a_i}Y^{-1}-c_iG_i^{-1}\right).
+$$
+
+This follows by differentiating the trace formula and using vanishing center gradient. For an immersion with tangent rows $T_i$ the physical two-derivative load is $2L_iT_i$. Conversion to world/material controls therefore uses their actual first-jet derivatives. A nonstationary numerical center has a separately reported residual.
+
+There are two independent comparison bounds for a proposed numerical center. A minimizing center lies in the closed hyperbolic convex hull of the $X_i$: projection decreases each distance. Its distance from any candidate $Y$ is at most $D=\max_i d_i(Y)$. Convexity gives $R_*\ge F_{\beta,\eta}(Y)-D|\nabla F_{\beta,\eta}(Y)|-\eta-(\log m)/\beta$. For any probability vectors $p,q$, use the individual true distance supporting planes, with a zero subgradient allowed at coincidence, to obtain
+
+$$
+R_*\ \ge\ \sum_i (s_i a_i+w_i d_i)
+             -D\left|\sum_iw_i\nabla d_i\right|.
+$$
+
+The actual maximum log error of the instantiated target gives the opposite bound. The implementation uses the hyperboloid model, a two-variable damped Newton iteration, both bounds, and complete world covectors. Mathematical inequalities above are exact. Numerical values require their own arithmetic and physical registration audit.
