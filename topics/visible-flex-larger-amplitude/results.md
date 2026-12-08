@@ -61,3 +61,5 @@
 - [R1421 — Explicit finite bending of a nonconstant positive-curvature disk](results/R1421-an-explicit-finite-bending-of-a-nonconstant-positive-disk.md): one exact g with analytic Cartesian cap family, full shape/rim jets, embeddedness, Δ=.21119046875 and CΔ>2 by integer checks. The material/image consequences for a full closed extension are conditional; no closed continuation is supplied.
 
 - [R1422 — A common smooth sign-changing collar for the full exact cap family](results/R1422-a-common-smooth-sign-changing-collar-for-the-exact-cap-family.md): uniform short signed extension for all a∈[1/4,4] by the continuous-time analytic-space theorem, with curvature C+O(ε). Full12 finite developments retained; numerical ε=.002 is not a validated existence width and the closed body remains open.
+
+- [R1423 — Exact full-Euclidean five-mark minimax](results/R1423-exact-euclidean-minimax-for-five-cap-marks.md): all rotations, reflections and translations; the exact a=17/10,y=13/30 cap has Cδ₅>2.004 by an independently run112-bit kernel. It is an open-cap witness; its reflected whole closure is excluded by R1424.
