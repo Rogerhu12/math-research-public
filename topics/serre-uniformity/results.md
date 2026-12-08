@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor**（已证明）：[完整证明](results/R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor.md)。原G=Y^n在同一Q*=∏q_i^m_i的实际有向素理想给联立行λ_i(c/A)+Σm_jλ_i(π̄_j)=0，并以原剩余乘法阶削减p深；精确A³G+8U³=Q(9U+D0Z)还给另一线性因子的检验。Ray–Kummer相交完全付清后，可造任意多且平衡的支持，使所有原CM Frobenius全scalar、任意预给局部测试全过，而所有方向同一上双对角矩阵仅gcd(n,∏e_i)个指数余类存活。是原参数的必要条件及真排除族，非异常反例族，也未假设一般矩阵满秩。
+
 - **R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor**（已证明）：[完整证明](results/R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor.md)。在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
 
 - **R2119-the-infinite-place-and-prime-support-of-ring-class-values**（已证明）：[完整证明](results/R2119-the-infinite-place-and-prime-support-of-ring-class-values.md)。原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。

@@ -360,3 +360,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
 核验：24086全文root/global/height/kummer独审；root逐项核NS/稳定子商自交、RH多枝、可变阶Cauchy无jlogH、Smith完整阈值和全复合Galois轨；实际ramified指数e=0与已登记Qblock exact证书一致。
 实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor.md完整证明及五表同步。
+原G=Y^n在同一Q*=∏q_i^m_i的实际有向素理想给联立行λ_i(c/A)+Σm_jλ_i(π̄_j)=0，并以原剩余乘法阶削减p深；精确A³G+8U³=Q(9U+D0Z)还给另一线性因子的检验。Ray–Kummer相交完全付清后，可造任意多且平衡的支持，使所有原CM Frobenius全scalar、任意预给局部测试全过，而所有方向同一上双对角矩阵仅gcd(n,∏e_i)个指数余类存活。是原参数的必要条件及真排除族，非异常反例族，也未假设一般矩阵满秩。
+核验：17287源root/global/height/kummer全文；root exact五恒等/不交常数核同、亲读Lenstra–Stevenhagen p18区分ray生成与Chebotarev、独核F∩R=cyclo和全orientation共同kernel、c=|A|逆量词。
+实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
