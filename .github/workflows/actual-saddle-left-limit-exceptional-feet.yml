@@ -1,0 +1,91 @@
+name: Localize all multiple feet of the new saddle closing through its endpoint radius
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-whole-left-interval-multiple-foot-cone-reduction-for-the-true-positive-saddle-closing.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exceptional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        oct: [2,3]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          name: true-meridian-contact-cubes-octant-${{ matrix.oct }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          artifact-ids: 16119203302
+          merge-multiple: true
+          path: physical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          artifact-ids: 16118456983
+          merge-multiple: true
+          path: edge
+      - name: Retain every proximal direction allowed by the actual material normals on these exceptional cells
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/05e173006526ac299501d5a4ec6f22753777effc --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 05e173006526ac299501d5a4ec6f22753777effc
+          g++ -std=c++20 -O3 -march=native cone.cpp -o cone
+          mkdir result
+          gzip -d previous/residual-*.bin.gz
+          ./cone edge/edges.txt physical/frames.txt "previous/residual-$OCT.bin" "result/foot-$OCT.bin" "$OCT" | tee "result/cone-$OCT.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-exceptional-source-cones-${{ matrix.oct }}
+          path: result/
+  interval-level:
+    needs: exceptional
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        oct: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-exceptional-source-cones-*
+          merge-multiple: true
+          path: feet
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Certify all real multiple-foot regions for outer radii from .97199 to .972
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/d73c16d66089008e0e8b43303c478c7dbddca974 --jq .content | base64 -d > hull.cpp
+          test "$(git hash-object hull.cpp)" = d73c16d66089008e0e8b43303c478c7dbddca974
+          g++ -std=c++20 -O3 -march=native hull.cpp -o hull
+          mkdir result
+          ./hull body/cell.bin feet/foot-2.bin feet/foot-3.bin "$OCT" 8 "result/multiple-$OCT.bin" | tee "result/interval-$OCT.txt"
+          gzip -2 "result/multiple-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-candidate-multiple-feet-of-the-left-radii-octant-${{ matrix.oct }}
+          path: result/
