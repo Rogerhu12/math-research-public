@@ -1,0 +1,63 @@
+name: Read both actual turn ports on the signed 4119-cell meridian mesh
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r611-turn-ports.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  turns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_true_turn_ports.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-moving-root-metric-jets-receipt.json
+      - name: Actual pull and both rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          if test "$(git rev-parse HEAD:README.md)" != b9484a599d60e395cafa7258690df32bca330fc2; then
+            git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md
+            exit 78
+          fi
+          if test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+            git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md
+            exit 78
+          fi
+          git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_true_turn_ports.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48016627862
+          artifact-ids: '16147549265'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/signed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Price the two trace loads and their full radial complements
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip --quiet install numpy==2.2.6
+          src=topics/visible-flex-exact-nearby/notes
+          bank=$(find "$RUNNER_TEMP/signed" -name signed-q-integrals-middle.npz -type f -print -quit)
+          test -n "$bank"
+          python "$src/r508_physical_material_integral/material_true_turn_ports.py" "$bank" "$src/2026-12-08-e68bc6c3-R603-moving-root-metric-jets-receipt.json" | tee "$RUNNER_TEMP/true-turn-ports.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-turn-port-loads-${{ github.run_id }}
+          path: ${{ runner.temp }}/true-turn-ports.json
+          if-no-files-found: error
