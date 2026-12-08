@@ -27,3 +27,17 @@ These are full physical matrices at the specified grids and phases. A continuum 
 
 - Fixed-center program `23292753b7d93b706f9551dfc37c887d84fc8f3d`, source blob `2f5ce62f3896e59a956257becc8d6ac32cb252c2`. Run `48031634447`, job `147357843768`, artifact `16155130474`, 4,938,812 bytes, SHA256 `d759a3201383de84b5528a1cdf7fe2e877b6a59cb2f32ab2af40778c2bf67aec`.
 - Released-center program `2db047fc175ef389e693a9ab63400a40e1675cc4`, source blob `4933a17c76bb97c524df0b8711fbf6545aa19532`. Run `48032206132`, job `147359809542`, artifact `16155220463`, 3,404,365 bytes, SHA256 `072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c`.
+
+## The complete pullback in actual harmonic material coordinates
+
+A subsequent physical program included third and fifth section harmonics, recentered every section by its true boundary arclength centroid and used a piecewise-linear time correction to the nine stored axis fields. The normalized axes retained their material arclength and the true section area parameter was solved again at every trial. Write \(U\) for the marked harmonic coordinate map, \(x=U^{-1}(y)\), \(J=DU(x)\), \(G\) for the physical metric and \(A=J^{-T}G(x)J^{-1}\). A coefficient variation induces two linear periodic Poisson problems for \(\delta U\). With a constant chart translation \(\delta s\) at the chosen phase, the complete derivative is
+\[
+\delta x=J^{-1}(\delta s-\delta U(x)),\quad
+L=[D\delta U(x)+D^2U(x)\delta x]J^{-1},\quad
+\delta A=J^{-T}[\delta G(x)+DG(x)\delta x]J^{-1}-L^TA-AL .
+\]
+The point variation is \(\delta X(x)+DX(x)\delta x\). An independent direction changing the center curve, noncentral section and chart translation gave relative full-tensor error \(3.55\times10^{-6}\), absolute position error \(8.34\times10^{-9}\), period error \(7.54\times10^{-10}\), focal derivative error \(2.69\times10^{-7}\), and diameter derivative error \(2.76\times10^{-11}\).
+
+On the unshifted harmonic material grid, the two signed displacement witnesses were only 0.25336 and 0.51058 times the initial diameter. The natural-coordinate witness could not be carried into this new registration. Pricing the actual harmonic material labels and admitting a continuous translation produced a starting pair discrepancy of 1.14203232 and witnesses of 0.340227 and 0.448696 times the sampled initial diameter. Three constrained physical steps reduced the independent pair discrepancy to 0.99565917. The final harmonic witnesses were 0.32026922 and 0.46545347 times the sampled initial diameter, the full log-density range was 0.97550893 and half the absolute difference of the sampled diameters was 0.07827362.
+
+The 17-phase acceptance grid returned a maximum focal product of 0.99852410. The separate 33-phase test found **1.00395605**, and minimum actual signed ball margin **−0.0000247324**. This final shape fails the radius test. The area root discrepancy was at most \(2.93\times10^{-15}\) on the denser quadrature. Primary run 48033722929, job 147365014489, artifact 16154962812, 968,997 bytes, SHA256 `22feddbbf9390258c3770093b871f9bbd5f4672d64f60c13014734f3525a9b5d`. Physical source `d8b96a1dab85e4b85d48b26e50b5316c3c6e6910`, blob `21970f019065a2004b8a112632b13fb8368b644b`. The later off-time contact experiment treats this field as the supplied failed input.
