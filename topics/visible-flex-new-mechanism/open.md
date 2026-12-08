@@ -46,13 +46,11 @@
 
 真统一化的简单极点正则部与已知源圆盘有精确能量关系。同一截止函数在任一合格球上给 $43.9855915732665326169472655<E_\chi<43.9855915732665326169472656$。对真实材料试函数可由其导数和紧支源计算整个球的连续梯度误差。研究中的改进把完整光滑图作为解析主部，使整个硬带的剩余载荷为零。还需认证软面的连续积分、有限矩之后的全角尾及缺陷能否趋零。[能量恒等式](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md) · [三镜和盘均值](results/R940-three-material-mirrors-recover-the-exact-two-pole-sphere-gauge-from-two-regular-flat-waist-disk-means.md)
 
-## C exact：严格厚闭环面的同度量多像与连续性条件
+## C exact：整闭环面的同度量多像和实际大折
 
-[整初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md) reach≥1.73、D≤17.15573。[六闭合控制](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md)给连续厚小族、正像幅及脊处共同二阶迹；48步大端全失败。[全物理首阶试验](notes/2026-12-08-the-full-physical-torus-velocity-and-its-mandatory-normal-acceleration-under-focal-control.md)最小应变峰.07886，有限步焦超。
+[严格初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md)给reach≥1.73、D≤17.15573；[精确紧支首弯](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)在单一光滑g上给不可数个有不同体积的厚闭像。符号集为Cantor集，连接这些像的连续等距路仍缺。[渐近回映](results/R940-every-nonzero-compact-field-on-the-actual-installed-band-changes-the-return-of-a-closed-asymptotic-leaf-to-first-order.md)的首变严格非零；[完整实幅回执](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)修正两阶导后，原幅曲率逾558，降至可采样厚度时世界RMS只1.25e−10。
 
-[负K带装进同一厚闭母](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md) **374ee703/05920944**：无穷维精确首弯，单一光滑g上不可数个全厚、体积两两不同闭像。符号集为Cantor集。连接两像仍无固定g连续路，亦无.3D。[四矩与全特征周期](results/R940-four-matched-ruling-moments-do-not-remove-the-second-order-characteristic-period-of-the-actual-compact-bending-band.md) **16c923c2** 排一交错双波旋转；真实新g上的端态线性化与跨带运动续查。
-
-[文献原式核验](notes/2026-12-08-a-new-compact-infinitesimal-band-field-does-not-yet-supply-a-continuous-flex.md)。Ghomi、Qiu、Raffaelli、Zhang原文未声称连续弯曲。新物理计算给失败双波完整二阶期的严格主系数，正在释放原生直带外运动并检测从确切等距的±端之间的中态。另有[小直径非平轴严格初环面](results/R940-the-sharp-reach-and-diameter-of-a-circular-projection-with-a-second-harmonic-height-give-a-thick-nonplanar-torus-with-meridian-slack.md)，D=6.4、reach=1，未指定末像。[更早各输入与工件](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)。
+[完整大折](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md)保新的初reach=1、D₀=6.4。未重缩纤维的整光滑族以真体积变化给δE>0；两翼k≥.63时材幅>1.928，高于1.92。该注册的任SPD共同中心误>.0367。独立真周长归一物达2.016118，实际球、焦都坏；末两翼图路5.98418低于初直弦6.4。后续需更改完整原像以修正真短路、两号球与全时共同度量。[更早各输入](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)。
 
 ## D cap　两块完整隔板和具有共同球核的移动鞍面
 
