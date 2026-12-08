@@ -156,6 +156,11 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 
 原完整逐文件审计必须先以git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME恢复，再作原consumer输入。当前收据另用独立schema，不假冒原枚举。
 
-## 16:58 UTC：早期small-metadata纯格式审计
+## 16:56 UTC：早期small-metadata纯格式审计
 
 当前全文/blob逐字核对固定原提交后，仅36219 B格式操作清单换1618 B精确恢复收据，净省34601 B；原91个科学JSON、源、参数、banks均未变。收据0ca419eaecd946695bd92eb162eb6a245937c724保所有原header与逐字完整历史入口。原blob f8036af0f1d6c4d59f7d8ba03028333fe54252ee、SHA256 81068e27f0baf84641b27d4f16465041f4d1d3f5634544db8188d074040692ce；原统计1452054/1165236/286818 B。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-small-metadata-lossless-whitespace-compaction.json。原consumer须先恢复完整枚举，当前独立schema收据不充原列表。
+
+## 17:00 UTC：十一月的只读执行范围快照
+
+原2026-11-16 17:14:31–17:22:19的活动workflow范围JSON仅是当时只读运行元数据（原资格明确no_scientific_math_execution）。当前完整全文/blob与固定原提交逐字核对后，以2814 B恢复收据替51481 B旧快照，净省48667 B；科学输入/源/数据/结论、所有当前workflow与规矩均不动。原全部23个active-run、12个literal-chain、15个operational-source、11个workflow-evidence及其他集合仍逐字在普通历史，当前保所有原资格、计数和pull-scope。它不能作后续运行的新授权或活动清单。
+原blob cd0c10d7d1388619e6c1061445ed3b79861bc354，SHA256 44dddfa2afd28832daa8bfd920361dfb18f358227fd84cd2aae68fcfe04e867a；收据commit 575d0e080d1aa6a9bd88c19e4118c9cf68dc6b02。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-16-R133-W2C-other-active-workflow-scope-audit.json，消费者须先恢复完整原JSON。
