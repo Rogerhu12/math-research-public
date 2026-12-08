@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1386（两条原分裂环面周期的整普通族与固定次数 Hecke 提取）**。直接在完整定四元代数格上证明模 p 普通降阶，固定好 Hecke 多项式连 U_p²−1 排尽 p-new 后给真正秩一整分量。全旧平移的范数与 Teich 因子逐项保留，有限半群展开和有限 DVR 的系数紧致性构造原周期比的单一整 R(X)；E² 的有限和准确给 R′(0) 模 p，未假定未证的全权盘 JL 整同构。[完整证明](results/R1386-an-integral-ordinary-family-for-the-two-original-split-toric-periods.md)。
+
 - **R1387（完整立方包的统一四零点界及通常五、七主部有限）**。固定 7 处三个真正 Euler 因子全等，原整 Katz 级数与已认证的六、十二阶值给闭圆盘上的 Weierstrass 次数界：任一非零完整三行代数组合在全部正六倍权至多四零点，两秩二行的组合至多二零点。同时核完小素数全部局部条件，证明 D 的通常 5、7 主部及 D′ 的通常 7 主部有限。[完整证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
 
 - **R1385（原分裂环面周期比值的正规化子相位与普通参考单位）**。在同一算术张量规范下逐处证明复共轭由有理正规化子控制，完整旧六个评值留下固定非零代数相位，p 与无穷两端严格相消。原分裂中央值比的指定估值因此等于单个原周期比估值的两倍；权二普通参考的真实因子为 1−α^−1，故在固定正密度素数类上为单位。[完整证明](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)。
