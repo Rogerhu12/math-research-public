@@ -1,0 +1,39 @@
+{
+  "producer": [
+    "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+    "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75"
+  ],
+  "readers": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+    ]
+  ],
+  "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+  "physical_request": [
+    "parameters/H080_soft_sync90_curvature_direction_model_after_the_1915_tile_original_material_search_4f20805d.json",
+    "327bea3aae4af22bdb0f0cb4de5c59e43aee01568b433ed251150a81ed61cdf8"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_sync90_continue_the_1915_tile_trial_then_registered_fine_gram_4f20805d_job.json",
+    "b1f48190ed84c5147b7c58ded48c4a4f835d040cd176c9e3c0cc16ed853c6e65"
+  ],
+  "expected_execution": [
+    47907403362,
+    146935583633,
+    "b7c76a2eb4d9e24f40982cadca655e49e7c7d980"
+  ],
+  "archive": {
+    "run_id": 47907403362,
+    "job_id": 146935583633,
+    "source_commit": "b7c76a2eb4d9e24f40982cadca655e49e7c7d980",
+    "archive_id": 16119479621,
+    "archive_name": "q151-extension-47907403362-1-H080-soft-sync90-finish-the-1915-tile-trial-before-fine-Gram-proposals",
+    "archive_bytes": 1003497,
+    "archive_sha256": "a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d"
+  }
+}

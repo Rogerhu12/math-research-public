@@ -1,6 +1,6 @@
 # 工程交接
 
-Mech-q151-4f20805d-20261202，R134两仓实际pull已核；30°M15及90°M17同厚井鞍净垒均通过原相邻级比较。当前工作是本目录的q151壳体工程计算。结论见[REPORT第11节](REPORT.md#11-瓣幅路径与厚度依赖)，逐量状态见[GAPS](notes/global_4f20805d/GAPS.md)，脚本、参数和实际来源见[复现入口](REPRODUCE.md)。
+Mech-q151-4f20805d-20261202，R135两仓实际pull已核；30°M15及90°M17同厚井鞍净垒均通过原相邻级比较。当前工作是本目录的q151壳体工程计算。结论见[REPORT第11节](REPORT.md#11-瓣幅路径与厚度依赖)，逐量状态见[GAPS](notes/global_4f20805d/GAPS.md)，脚本、参数和实际来源见[复现入口](REPRODUCE.md)。
 
 ## 当前工程答案
 
@@ -29,7 +29,7 @@ Mech-q151-4f20805d-20261202，R134两仓实际pull已核；30°M15及90°M17同�
 
 ## 规则、文件与恢复
 
-R134在run47761635857／attempt31／job147085046948实际完成两仓pull：公开2026-12-08 00:07:33.115513 UTC、私库00:09:27.460832 UTC，HEAD分别1101d0c4b8dab9b07386ca9a02d44e700b2d7a56／bd3cca8528bacde0c0558d54149974b5da006046；公开根、课题与私库根README均未变。1548 B原件／`9c0959283be8fd1d2fc557bcda6e9b0a40697c587ba3252f6a1b115482b3481f`。下一次实际pull须早于01:07:33 UTC，计划00:35 UTC提前触发。 [规则回执](results/runs/47761635857/extension-31-rules-refresh/output/rules.json)
+R135在run47761635857／attempt32／job147102885956实际完成两仓pull：公开2026-12-08 00:39:30.534782 UTC、私库00:39:33.941234 UTC，HEAD分别fae484640ab617e42b4cd9d1a7b3a025418c7b42／0d8447c29ff7724621933e935d41493a08a76180；公开根、课题与私库根README均未变。1548 B原件／`3845808c60faea65061f4f262182b9f48b8db85f515a349a5a1ffa1d9559dda4`。下一次实际pull须早于01:39:30 UTC，计划01:05 UTC提前触发。 [规则回执](results/runs/47761635857/extension-32-rules-refresh/output/rules.json)
 
 438实际原JSON已由440运行47937256271逐字节接收，三案完整读取、历史前缀一致，无新独立源或面网。441恢复400／407／414冻结入口并绑定这些实际输入；当前脚本、参数、原档身份见本批来源。435返310°、434 H060、432 H080软指同步、439返105°及440 H040软指270°各自仍续算，不重复启动。
 
@@ -58,3 +58,7 @@ R134在run47761635857／attempt31／job147085046948实际完成两仓pull：公�
 443源d55fc50ddfbc378d604e223346b1d7d6e5a34e35、run47950665660／job147087679309已实际恢复16目录，验证7807登记原文；六份后续纯读源码成功编译，无数值积分或平衡求解。[编译原件](results/runs/47950665660/extension-1-compile-six-pure-archive-readers-after-sixteen-catalog-recovery/output/pure_archive_reader_source_compilation.json)，1867 B／ec04b4e83b5adea14b78c630b4319e357023a5a2e7a6c4199a126174a8c66f6a。实际归档读取尚需各任务的真实输入；编译不替代运行核验。发布后16个主线小入口的模式、字节与Git blob均保持一致。
 
 442两邻角在run47949211849／job147082632152（265°）、147082632315（275°），均进入原生计算。00:19:37 UTC核十个物理步骤仍运行。当前断点、后续未绑定读档计划和正确恢复规则保存在443固定恢复记录，444只记本次实证与规则更新；不启动重复物理计算。
+
+## 445：432实际到时与纯读
+
+H080软指／同步90°的432作业已到时，实际TimeoutError已保存场或同控制候选；ZIP16119479621、1003497 B、SHA256 a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d，数组及小回执均发布成功。445只运行[实际归档纯读](parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d_job.json)。尚未收到该档的场、源和面网读数；九个其他物理任务保留各自原运行。

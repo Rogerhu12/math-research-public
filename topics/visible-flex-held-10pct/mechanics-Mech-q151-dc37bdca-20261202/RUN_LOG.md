@@ -73,3 +73,11 @@ R134的较早源码作业发布后，以及443发布后，主线16份目录均�
 R134为run47761635857、attempt31、job147085046948；公开与私库真实pull分别于2026-12-08 00:07:33.115513／00:09:27.460832 UTC完成，三份README均未变。[1548 B实际规则原件](results/runs/47761635857/extension-31-rules-refresh/output/rules.json)，SHA256 `9c0959283be8fd1d2fc557bcda6e9b0a40697c587ba3252f6a1b115482b3481f`，固定f2b570a9782a0a47d415ba0207f46efa1693f231。下一次真实pull早于01:07:33 UTC；计划00:35 UTC提前触发，为实际恢复和网络退避留出时间。
 
 00:19:37 UTC核对：原八个局部场及442两邻角均已通过恢复、数值步骤仍运行；尚无新终场数字。本次不改计算矩阵，不重启这些作业。
+
+## 445：读取432软指同步90°实际归档
+
+物理run47907403362／job146935583633、源码b7c76a2eb4d9e24f40982cadca655e49e7c7d980于2026-12-08 00:41:41 UTC到时，实际异常为`TimeoutError: Saved chronological field or unfinished same-control candidate`。数组保存、回执记录和发布均成功；ZIP16119479621、1003497 B、SHA256 `a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d`。本批[纯读入口](parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d_job.json)以已经编译并核源码的425 reader读取该真实档；绑定原432参数与作业身份，旧7步／1915块仅是输入基线，下一场及剩余游标以实际纯读为准。
+
+若实际primary已驻定，先核四源和三面是否已齐；425的无需新方向早退不能替代未完后处理。原H8 native可用原plan和新签名恢复回执续材料源，前提是精确原REPORT已可用且同场身份全匹配；已有面按同场同网格复用。现在未据假定状态派发物理续算。
+
+R135为run47761635857／attempt32／job147102885956，公开／私库实际pull于00:39:30.534782／00:39:33.941234 UTC完成，公开根、课题与私库根README均未变。[1548 B回执](results/runs/47761635857/extension-32-rules-refresh/output/rules.json)，SHA256 `3845808c60faea65061f4f262182b9f48b8db85f515a349a5a1ffa1d9559dda4`，固定7eb03c81dd6a9e18e0a7adce4c2bb6ffc1383423。下次实际pull早于01:39:30 UTC；计划01:05 UTC先触发。

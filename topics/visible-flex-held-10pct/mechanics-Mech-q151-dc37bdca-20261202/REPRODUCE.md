@@ -105,3 +105,9 @@ H2参数的measured绑定440接收的438原JSON，paired_archive=null；400经�
 443的恢复步骤与六源码编译已实际成功（run47950665660／job147087679309），[编译报告](results/runs/47950665660/extension-1-compile-six-pure-archive-readers-after-sixteen-catalog-recovery/output/pure_archive_reader_source_compilation.json)列每个源码的字节、SHA256和编译状态。实际恢复计数为16目录／7807登记原文／516所需固定来源／5本次取回，数值重算0。16个主线目录入口在较早规则作业及443发布后均按实际树元数据核对，未被恢复原文覆盖。编译只验证语法；各物理归档的运行验证仍由已登记的纯读脚本完成。
 
 [R134两仓实际pull](results/runs/47761635857/extension-31-rules-refresh/output/rules.json)于2026-12-08 00:07:33／00:09:27 UTC完成，根与课题规则未变；下次真实pull须早于01:07:33 UTC。
+
+## 445：真实432归档入口
+
+[软指同步90°纯读参数](parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d.json)绑定run47907403362／job146935583633／源b7c76a2eb4d9e24f40982cadca655e49e7c7d980及实际ZIP16119479621（1003497 B，SHA256 a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d）。原物理步骤到时，保存及发布成功。读取器校验425标记、九份冻结场／工作成员、原受理前缀与当前材料游标，然后给出实际场及恢复登记。驻定与独立源、面网是否完成由输出决定。
+
+R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](results/runs/47761635857/extension-32-rules-refresh/output/rules.json)。下一次真实pull须早于2026-12-08 01:39:30 UTC。

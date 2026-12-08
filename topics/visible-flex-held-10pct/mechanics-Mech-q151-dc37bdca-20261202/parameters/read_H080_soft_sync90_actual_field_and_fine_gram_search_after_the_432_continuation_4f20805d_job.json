@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-432-field-and-fine-Gram-material-search",
+  "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d.json",
+    "--plan-sha256",
+    "c7fa575693f9e72351e1338b5894cf4ab4fd588a66e490f28e5e684b4e011996",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
