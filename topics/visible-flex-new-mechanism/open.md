@@ -29,11 +29,11 @@
 - 装片须匹配实际初D0、裸管和完整凸腰/双圆座。[原大管面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)有自身前提，B新.90裸管用其已核较小保护slab定理。
 - 同一t材幅/像幅及全时嵌入，冻结后可复现且各<5MB真mesh；恒像、C¹,¹极限和离散时态均不替代连续C²族。
 
-## B global：能产生完整运动的静态条件
+## B global：同一厚载体的整环径规与可动区域
 
-静态圆作用须沿原完整平柱延拓周期弧长钟。凸腰、双弱座及同一连续裸管保证已证尺寸的面片真拼接，管至少为 $\min(r_{裸},.965)$。两种幅度可在靠近4的同一时间实现。径规联解已到30步，Gram峰 $.2738099163$，全局压力分支自26父另走5步，较细与满网末值.56649529/.57835184，粗图出现翻面，仍须连续误差证。 [全时面片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [两面积规的真同材增量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
+真实圆座上的面片可从一个等距旋转材料钟得到完整运动，需先实现完整载体的内禀圆作用。单个Green水平圈等号或两镜等长都不足。旧五次极区冻结时，其曲率与梯度范数的两个真微分独立，故任意外部拼接的连续总价皆有严格正下界。[统一缺陷与有限场实证](results/R940-a-fixed-polar-metric-can-force-a-strict-positive-all-level-Green-gap-for-every-smooth-exterior.md)
 
-以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物的脊顶能在原硬座上抬高2，完整连续D<8.873、reach≥.89、真负曲率开环和满秩极均保持。两独立全Green价从43.8321/43.7110降至11.8860/11.2288。当前固定负条阻止精确作用，须开放肩的实际三维物形及非平面纬圈，令全域缺陷收敛。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
+新上、下全板为真正非平Enneper发展，指定.39极盘与原圆座，余区允许实际空间变化。实物装片全时管>.93296、初径<9.31317；两真镜长6.608906597。完整135169/483841站的新物理全水平价格10.487205/10.179857，真实软廊方向斜率−3.85402432/−3.75357380；其实际双侧复核误差小于4e−7。这仍是正缺陷。须以全域可变物形求得同一径向度量并作连续误差、正则与法管检验。[全板、真实物形与原生回执](results/R940-an-entire-Enneper-polar-plate-and-an-open-joining-region-fit-the-complete-thick-macroscopic-seat.md) · [全局存在缺口](GAPS.md)
 
 ## C exact：有严格厚度与双宏的完整环面
 
