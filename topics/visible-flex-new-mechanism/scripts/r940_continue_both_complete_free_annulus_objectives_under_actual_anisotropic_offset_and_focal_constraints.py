@@ -40,18 +40,26 @@ def selected_stations(z, part, margins):
     # Each angular/radial block contributes its actual worst station for each gate.
     # All stations are rechecked on every physical trial.
     chosen = []
-    start = 0
-    for key in ('strip_shape', 'side_shape', 'cap_shape'):
+    for number, key in enumerate(('strip_shape', 'side_shape', 'cap_shape')):
+        ids = np.flatnonzero(part == number)
         shape = tuple(z[key])
-        nr, na = shape[:2]
-        grid = start + np.arange(nr * na).reshape(nr, na)
-        for rows in np.array_split(np.arange(nr), min(nr, 8)):
-            for angles in np.array_split(np.arange(na), min(na, 16)):
-                ids = grid[np.ix_(rows, angles)].ravel()
-                chosen.extend(ids[np.argmin(margins[ids], axis=0)])
-        start += nr * na
-    if start != len(part):
-        raise ArithmeticError(('registration', start, len(part)))
+        if len(shape) == 4 and np.prod(shape[:2]) == len(ids):
+            nr, na = shape[:2]
+            grid = ids.reshape(nr, na)
+            groups = (grid[np.ix_(rows, angles)].ravel()
+                      for rows in np.array_split(np.arange(nr), min(nr, 8))
+                      for angles in np.array_split(np.arange(na), min(na, 16)))
+        else:
+            # The unstructured cap records ordinary two-jets in one flat vertex array.
+            # Subdivide by its actual physical radial and azimuthal coordinates.
+            X = z['W6'][ids, 0]
+            angle = np.mod(np.arctan2(X[:, 2], X[:, 0]), 2*np.pi)
+            radii = np.hypot(X[:, 0], X[:, 2])
+            groups = (ids[rr[np.argsort(angle[rr])][aa]]
+                      for rr in np.array_split(np.argsort(radii), min(8,len(ids)))
+                      for aa in np.array_split(np.arange(len(rr)), min(16,len(rr))))
+        for subset in groups:
+            chosen.extend(subset[np.argmin(margins[subset], axis=0)])
     return np.unique(chosen)
 
 
