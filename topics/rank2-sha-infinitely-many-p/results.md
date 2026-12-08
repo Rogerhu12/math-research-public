@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1360（第三类核把高斯移动 étale 轨道化成固定旧点留数）**。特征零 sigma 核在每个非零 étale 核点只有指定简单留数；Teichmüller 权的完整截断给任意有限精度的读数公式。原模 p³ 三项因此只需固定旧分点与原点的完整留数，不再输入移动 p 分点坐标；完整和的无穷素数非消失仍待证明。[完整证明](results/R1360-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)。
+
 - **R1359（两个权一超奇异 Hecke 扩张与完整混合对应分拆）**。原两条权一截面各有非分裂 Hecke 扩张，因而对每个足够大研究素数都不能提升到固定层的全局权一形式；但原四个完整配对中前三项为零，目标只在最后一项。同核与异核的全部有序同源对给出精确抵消，不能由单截面非零推出原标量非零。[完整证明](results/R1359-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md)。
 
 - **R1358（高斯有限权原单位的三个整数普通范数项）**。在原未分歧局部格中，真正连通核范数把模 p³ 判据精确压到 p−1、2p−2、3p−3 三个系数；给出完整不变微分换元和两项进位算子，并明确 étale 核的 Artin–Schreier 方程。没有把单项非零当成完整单位估值上界。[完整证明](results/R1358-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)。
