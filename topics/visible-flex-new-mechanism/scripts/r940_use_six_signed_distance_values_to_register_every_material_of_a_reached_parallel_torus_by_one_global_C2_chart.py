@@ -1,5 +1,6 @@
 """Evaluate the six signed-distance guide, including both spatial derivatives, on each physical slice."""
 from fractions import Fraction
+from math import isqrt
 from pathlib import Path
 import json
 import numpy as np
@@ -80,8 +81,38 @@ class Model:
         return L@(np.eye(2)+y)@tr(L)
 
 
+def global_controls(data):
+    exact=lambda x: Fraction(*float(x).as_integer_ratio())
+    rup=lambda row: (Fraction(isqrt((s.numerator*2**96)//s.denominator)+1,2**48)
+                     if (s:=sum(exact(x)**2 for x in row)) else Fraction(0))
+    out={}
+    three=data.first.current
+    for key,obj in [('third',three),('fourth',data.fourth)]:
+        if obj is None:continue
+        co=obj['target_controls'].reshape(-1,3)
+        positive=min(1+min(exact(g0),exact(g2))-abs(exact(g1)) for g0,g1,g2 in co)
+        registration=max(sum(rup(row) for row in knot) for knot in obj['material_controls'])
+        out[key+'_correction_spd_lower']=str(positive)
+        out[key+'_coordinate_derivative_displacement_upper']=str(registration)
+        if not positive>0 or not registration<1:raise ValueError(('loss of whole spatial map',key,out))
+    d=data.fourth
+    if d is not None:
+        from r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus import stage
+        a=stage(d,'field_',d['world_controls'][:,:-6],2)
+        costs=[]
+        for j,w in enumerate(d['world_controls'][:,-6:]):
+            c=list(map(exact,w))
+            row=max(abs(c[0])+abs(c[3])+abs(c[4]),abs(c[1])+abs(c[3])+abs(c[5]),abs(c[2])+abs(c[4])+abs(c[5]))
+            costs.append(a[j][0]+row)
+        out['fourth_all_space_derivative_upper']=str(max(costs))
+        out['fourth_proved_global_diffeomorphism']=max(costs)<1
+    return out
+
+
 def main():
     ctx.prec=128;m=Model()
+    certified_controls=global_controls(m)
+    print('GLOBAL CONTROLS '+json.dumps(certified_controls),flush=True)
     z=np.vstack((m.first.prior['macro_material'],family.chart.grid(45,25,(.413,.379))))
     H=m.H(z);L=np.linalg.inv(np.linalg.cholesky(H));outW=[];outT=[];cur=[];prices=[];speeds=[]
     # Check the six true spatial target jets at one displaced marked phase in
@@ -120,7 +151,7 @@ def main():
         log_peak=float(abs(lv).max()),rms=float(np.mean(lv**2)**.5),half_pair_log_lower=pair/2,active_pair=ij,
         min_focal=float(pr[:,0].min()),min_rolling=float(pr[:,1].min()),initial_sample_diameter=float(pr[0,2]),
         chord_pair=pr[[0,-1],3].tolist(),material_lower=float(abs(pr[-1,3]-pr[0,3])/2),min_level_speed=min(speeds),
-        physical_derivative_check=err)
+        physical_derivative_check=err,strict_spatial_controls=certified_controls)
     Path('actual-complete-torus-in-a-globally-certified-finite-difference-material-chart.json').write_text(json.dumps(summary,indent=2))
     print('RESULT '+json.dumps(summary,separators=(',',':')),flush=True)
 
