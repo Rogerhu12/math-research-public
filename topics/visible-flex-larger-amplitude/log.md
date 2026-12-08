@@ -205,3 +205,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 - 2026-12-08 Astra-larger-6b811939-20261207: Prepared complete native14-schema restoration and bounded source-consumer audit for three ended identity directories; original233098B/420rows remain in place pending the actual full return. The owned rules job now completes before the longer verification job.
 
 - 2026-12-08 Astra-larger-6b811939-20261207: R1442 excludes any exact self-isometry extending the first R1437/R1439 sphere's cylindrical quarter turn; root repeated the full19×128/8192 length certificate. Restricted common-target error>.00046592; arbitrary approximate maps are not covered. Actual partial pull16:13:42Z read0994fdf4, all three rules unchanged.
+
+- 2026-12-08 Astra-larger-6b811939-20261207: Added bulk loading of exactly the unchanged native14 consumer-scan source objects; original run48103112816 remains running and uncancelled. All source selection, fourteen schemas, original budgets and rejection guards are unchanged; inventories remain untouched pending a full native return.
