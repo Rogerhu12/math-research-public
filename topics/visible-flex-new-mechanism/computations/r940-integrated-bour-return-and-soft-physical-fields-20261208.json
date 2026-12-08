@@ -1,34 +1,26 @@
 {
-  "entry": "physical_area.py",
+  "entry": "shoulders.py",
   "programs": {
-    "world.py": [
-      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
-      "c22b34df8cacfe335de954920107c309725ff164"
+    "shoulders.py": [
+      "scripts/r940_certify_the_complete_hard_bour_second_form_and_wide_altered_normal_graph_by_its_actual_directional_curvature_components.py",
+      "d0cec4ef04f723e31a0626e36d6a6a40879b22c0"
     ],
-    "sections.py": [
-      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
-      "103cae30a951221b1ed11b45616527655d72bcf6"
+    "shoulders.cpp": [
+      "scripts/r940_bound_the_full_hard_shape_operator_and_the_actual_balanced_normal_graph_on_both_soft_shoulders_of_the_bour_return.cpp",
+      "f45e27f7d1a144faade9b5bbaeb8e10f04210245"
     ],
-    "free_spine.py": [
-      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
-      "16d31a17932df2737534fdad5bcd174b442d17af"
+    "factor.cpp": [
+      "scripts/r940_factor_the_exact_bour_radical_as_one_positive_laurent_polynomial_and_verify_only_remaining_physical_spine_rectangles.cpp",
+      "3cb72795449e5d8e335996fb50e3618262ebfa25"
     ],
-    "scalar_graph.py": [
-      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
-      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
-    ],
-    "balanced.py": [
-      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
-      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
-    ],
-    "physical_area.py": [
-      "scripts/r940_solve_the_real_complete_area_with_moving_physical_return_radii_and_recheck_the_whole_bour_torus_geometry.py",
-      "72ea0b2a695b300726180bdebe3fc9b6aee932ac"
+    "core.hpp": [
+      "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
+      "f86868e5f51f6079c0934655b5700fd077976347"
     ]
   },
   "previous": [
-    16145530638,
-    "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
+    16147053729,
+    "0d9c0f65660d3a18ac5df88cdab8148dfc09f6b036dd1fa37b32421bb4e19aec"
   ],
-  "subject": "Release the actual return radius and wide physical cross-section of each Bour torus, solve its whole area, and independently measure nonlinear area, curvature, ball pairs, macro and the residual full metric."
+  "subject": "Use the already proved complete core reach and the actual physical second form throughout the fixed hard strip and both altered wide balanced shoulders; no old core or nonlocal pairs recalculated."
 }
