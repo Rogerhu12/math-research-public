@@ -31,3 +31,9 @@
 第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。
 
 [完整证明](results/R57-sixty-sixth-supplement-the-angular-cup-on-each-cm-class-and-the-vanishing-of-usual-unit-symbols.md)。
+
+## R57.67
+
+第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。
+
+[完整证明](results/R57-sixty-seventh-supplement-a-common-small-gaussian-pool-for-the-full-local-unit-groups.md)。

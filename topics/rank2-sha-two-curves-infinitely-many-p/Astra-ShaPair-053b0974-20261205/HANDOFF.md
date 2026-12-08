@@ -30,7 +30,9 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 第65：同3312实际idele标上，原Pell角分别是两真乘法投影的 $10368$、$52992$ 倍，导4的六dyadic标及旧单位三重商已计。固定短ray同时给两角unit且不预选study分裂型；仍需把乘法读数接到第64的原椭圆Kummer因子。 提交 79312ba1a93057ee279258b91201ccad45130b80。
 
-第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。 本提交。
+第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。 提交 ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4。
+
+第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。 本提交。
 
 ## 当前原输入与精确缺口
 
@@ -38,13 +40,13 @@ root追第62增量商中原两类的无界prime support及真正高度收支，�
 
 ## 实际同步和规矩
 
-当前native literal pull/rebase：79312ba1a93057ee279258b91201ccad45130b80 @2026-12-08 10:43:23 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
+当前native literal pull/rebase：ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4 @2026-12-08 10:43:43 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
 
 source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。下一私库actual pull最迟11:15前核收。
 
 H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: 79312ba1a93057ee279258b91201ccad45130b80
-- public_pull_observed_utc: 2026-12-08 10:43:23 UTC
+- public_read_commit: ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4
+- public_pull_observed_utc: 2026-12-08 10:43:43 UTC
 - private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
 - private_pull_observed_utc: 2026-12-08 10:15:38 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
