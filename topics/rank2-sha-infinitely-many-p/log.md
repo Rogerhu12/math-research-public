@@ -441,3 +441,5 @@
 2026-12-08 14:49:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1416。配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 14:49:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 14:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜run41–44完整日志已实读：最后实际pull14:49:51读cc51532f627d，两README均无差，全部回执记入HANDOFF。R1414正式bc513d18；R1415完整d942220c含原首数位真Gaussian整差和联合两升权梯、三次整差；R1416完整ef5f7524含无变动分母的原相反wild配对、完整p(p+1)邻表及所有标架的互补Hermite积判据。源稿与根/两peer审读均保留。继续原CM单Cartier jet、双行模p²完整同源迹和全层无变动分母原二次系数；未得无穷素数非零。14:46终端仍502，原有未提交补丁保全义务持续。
