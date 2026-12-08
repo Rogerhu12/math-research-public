@@ -23,7 +23,7 @@ SOURCE = ['a20ea6cb1ea88c66492187d8f170fc36d12f0b8e1d5c388190afc4e68946d3ff',
 UP = 1+1e-8
 
 
-def scalar(root, side, W):
+def graph(root, side, W):
     lower = side < 0
     keep = np.array([0,1,3,5,13,14] if lower else [0,1,5,6])
     p = len(keep)
@@ -177,7 +177,7 @@ def main(root,out):
     h=np.diff(nodes)
     def W(i):
         return ((h[i-1] if i else 0)+(h[i] if i<len(h) else 0))*w*(1+nn**2)/56
-    L=scalar(root,-1,W);H=scalar(root,1,W)
+    L=graph(root,-1,W);H=graph(root,1,W)
     margin=.49*(min(1.3e-9-3e-10-L[2],1.003e-7-9e-8-H[2])-3e-11)
     mu=4.79154174e-10
     windows=[(rho,margin-.49*rho-2.253431e-10-4e-15) for rho in (mu,2.43e-10)]
