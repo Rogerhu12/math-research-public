@@ -4,7 +4,20 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 高斯固定曲线已识别原圆分首导出，跨素数非零待证（截至 R1347）
+## 原高斯反圆分导数已经与通常有限性等价（截至 R1351）
+
+固定 $E:y^2=x^3-34^2x$、$K=\mathbf Q(i)$ 及 $D=K(\sqrt[4]{34/3})$。对每个充分大且在 $D$ 中完全分裂的有理素数 $p$，取原权一交点的正 CM 分支，让权变量及圆分变量独立。在其秩二全局分量 $Z^m_{+,p}$ 上，$\partial_a$ 是两变量对应的反圆分切向，$\partial_P,\partial_{\bar P}$ 是 $K$ 的两个单素位方向。已证明
+$
+\#\Sha(E/\mathbf Q)[p^\infty]<\infty
+\ \Longleftrightarrow\ \partial_a Z^m_{+,p}\ne0
+\ \Longleftrightarrow\
+  (\partial_P Z^m_{+,p},\partial_{\bar P} Z^m_{+,p})\ne(0,0).
+$
+二下降给 $E(\mathbf Q)$ 的秩恰为二。两变量原类在完整全局上同调中等于一个中心可逆因子乘真正椭圆单位类，后者由全局复形的带符号极大子式向量表示。若 Selmer 维数大于二，所有一阶导数都消失；维数恰二时，两个独立点的反圆分混合高度给非零的原反圆分导数。这补上了仅有圆分充分条件时缺少的逆向。现在须证明上述**同一个反圆分导数在无穷多个不同 $p$ 处非零**，或在其他固定秩至少二曲线或有限族上建立同样的无穷性。[两个单素位 Bockstein](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)、[两变量原类及充要条件](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md)。
+
+第二个诱导域 $\mathbf Q(\sqrt{-102})$ 上的反圆分 Bockstein 已缩至一条奇异 Kato 列与一个局部有限类的对数；其非零及超过两个有理点的 Selmer 方向仍需控制。固定立方曲线 $y^2=x^3-648$ 与 $y^2=x^3-200$ 已有同一个判别式五四元数球上的原四阶比值，完整二阶或三阶矩提供有限族途径。R1352 源稿已经复核，待正式登记；完整的五处、二处旧测试与两个 CM 域给同一原系数，第七项已经非零，目标投影下的原二阶、三阶矩仍待证。[第二诱导域](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)、[两条秩二曲线](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)、[R1352 已审源稿](notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
+
+## 此前的原圆分首导出充分条件（R1347）
 
 令 $E:y^2=x^3-34^2x$。对每个充分大且完全分裂于 $\mathbf Q(i,\sqrt[4]{34/3})$ 的素数 $p$，在两条原 CM 分支的权一交点保留圆分变量 $t$。秩二分量的原全局 Beilinson–Flach 类为 $Z_+^E=k_+U L_{C_3} z_E$，其中 $k_+U L_{C_3}$ 在增广处可逆；对侧分量为 $Z_-^{C_3}=k_-U L_Ez_{C_3}$。两条遗漏分量全恒零。若通常有理 Selmer 维数为 $s$，原 $z_E$ 至少含 $t^{s-1}$，$L_E$ 至少含 $t^s$。这确定了全局四个底类均为零以及首导出的目标空间：唯一需要证非零的是
 $$
