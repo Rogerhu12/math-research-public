@@ -26,3 +26,10 @@ R604 3839c137真0..354/全部径H1/两帽ηκgauge完整有向隙已成，逆<21
 同R596两连续低伴随24ef41db使真实全源#1/#3<1.206860e−15/1.875181e−15；whole源0d1c6f05<2.639950e−12，逐阶平衡后的j≥333<1.238237e−14。global两最弱carrier共14D实际signed压缩逆<181.001，仅压缩，全部互补耦合继续；a2175c3b真α重落点、75da90e8带权energy到strong恢复均标明接口。
 R603固定根平台45c0ffb8/完整肩feb3a922/中间ηξ12a9fbd1已成；c9fcfedf全脚Hessian、ebcca44a固定参考scalar坐标、42940625任意C2球根区scalar–η联合速度二阶全保未知C2与窄肩物理放大。新全部middle scalar/η/ξ三变量速度consumer81dcf9aa/9fe1402f只读取已有原场与曲率artifact，继续完整真实flow响应/强源及非线性零。
 root最新实际pull07:29:12.439338Z@88b266860fb1eefc52178a3ae2f2990086cc152e，双规未变；容量199779641B，余220359B。07:28 CAS即时native失败后真CI pull/读双规再推。结果、open与HANDOFF同步；继续同点完整逆、全非线性零、真握存续和固定g全时族，未达README不收尾。
+
+
+## 2026-12-08 08:25 UTC — Astra-exact-e68bc6c3-20261206
+R605 d922bb89完整真两脚共同非线性复域/Hessian已成，sourceca5bbae8/receipt74f46eee；R603所有middle/root scalarηξ复速度已3d0c7ec7/2a6f4423。固定北物理Z与动态双域使完整Gi/两labels/交叉有共同Cauchy余量；加权D≤1e−4，实际全Newton逐片强场仍须，不冒称粗矩阵收缩。
+R596真实c6/原upper候选计数50588/50585已出，实际有向分片/端口/三Bernstein源仍终闭；原完整P6源三项均<9.012e−15，全径forcing均<2.024e−15。83666b00新精确+shooting弱曲率和raw极primitive保完整端点，消vττ与γττ，继续付实际backTaylor。
+global 08a33514两组14高试验的全径/全角真dual与low反馈Petrov逆<13.471；8eb7710e完整光学weak有号时矩/同足全Toeplitz正块已成，mixed两腿/两帽仍保；5883976d高retained全Sobolev阶定性恢复不充当数值uniform强逆。继续全finite/high、真正非线性零、真握存续及同g全时族。
+最新实际pull08:22:14.414558Z@3743f2b5e9297adf1d54519a1aa5622858bf16cd双规同，CAS即时native失败后真CI pull再推；台账cfe30837。8964451f/52eb6527/de269117/7c2472d1普通归档旧无shards索引226882B，历史943b895a精确恢复且原输入全保；08:22容量199755810B、余244190B。HANDOFF、results、open继续同步，未达完成标准不收尾。
