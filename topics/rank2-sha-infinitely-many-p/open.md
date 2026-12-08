@@ -345,3 +345,9 @@ R1398 给出 $E:y^2=x^3+1$ 上一个显式 18 度截面，同时把秩二行写�
 在 $K=\mathbf Q(\sqrt{-3})$ 中取 $\pi,\bar\pi\equiv1\bmod 576$ 的原普通分裂素数。对两个已定标截面，深度 $k$、标签 $c$ 的质量乘 $\bar\pi^k$，恰等于同一截面在对面射线的指定扭点 $Q_{k,c}$ 的值。对 $c=0$，分子质量在每一层都精确为零。对 $c\ne0$，至 $X$ 只须排除 $O(\sqrt X)$ 个素数，即可使所有层、两个原位上的各个质量同时为单位。原问题需要无穷多个不同素数满足 $\int_{\mathbf Z_p^\times}\log_p\langle x\rangle\,d\mu_{1,p}(x)\ne0$。个别质量的单位性仍容许这项加权和发生抵消。 [R1400 完整证明](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md)。
 
 对本原纯野特征 $\chi$，两个截面之比满足 $R_\pi(\chi)=R_{\bar\pi}(\chi^{-1})$，并属于 $K(\chi)^+$。该等式交换两个完成。要从中对同一物理位的首导数施加奇偶限制，仍须证明固定该位的另一条反演公式。
+
+## R1401 的首数位与六个 CM 核
+
+令 $D:y^2=x^3-648$。R1401 在 $y^2=x^3+1$ 的同一 72 度标架上给出两条原截面的整多项式 $P_0,P_1$，并算出分裂与惰性处第一个可能非零的数位。在 $p=6l-1\equiv11\bmod12$ 的原惰性素数上，若式 (7) 的第二个系数模 $p$ 非零，则 $D$ 的整个通常 $\Sha[p^\infty]$ 有限。仍需证明无穷多个不同素数通过这个检验，或使原普通对数矩非零。
+
+同号补篇把分子截面的全部 72 个零点按重数写成六个固定 CM 核。令 $r=P_1/P_0$，则 $\rho=r^{24}/c_5$ 满足精确范数关系。在原 Fourier 标签中，子单元乘积的父点为 $[2\pi]Q_{k,c}$，而分子质量的加权和取父点 $[2]Q_{k,c}$。现有单个椭圆单位的范数公式仍未给出原测度的加权对数矩。 [R1401 正文与同号补篇](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)、[有限代数恒等式的执行凭据](notes/2026-12-08-actions-certificate-for-the-two-complete-old-theta-polynomials.md)。
