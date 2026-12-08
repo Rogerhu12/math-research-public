@@ -32,3 +32,5 @@ run52=48114271997/job147647312698逐条登记R1424、R1425，根已实读完整�
 旧环境16:57仍502；17:14原生以workdir=/恢复。旧/workspace/scratch/6b80cebbbeaf及recovered-0848不存在，rg搜索native_publish.py和prepared-r1409-paths.json未找到，不能声称旧未提交补丁已保全。其R1409数学正文此前已全部发布；未发布回执只以已有归档为准。已重新filter=blob:none、sparse、depth1克隆，本地当前路径 **/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717**。磁盘18GB可用，未删除他人文件。
 17:20 GitHub REST core限流403；继续原生git。各代理仅写独占新notes，根统一提交推送，避免工作树竞争。登记脚本增本地request参数与准确原生回执，并取消重试上限、改以普通新提交记rebase回执。
 16:13核私有QUEUE仍进行中（本会话/2026-12-07），blob5e9598743d52c7862b2bae172d78694aa16413b9。令牌只在命令环境；每条结论立即推送，非快进马上pull --rebase再推，不force、不改写已发布提交。
+
+实际原生同步：2026-12-08 17:24:55 UTC，git pull --rebase origin main；已读 bc277204565aeb0f1b320e9f4dbec5287048d7c3；两README相对前次diff均为空。
