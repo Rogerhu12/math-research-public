@@ -100,7 +100,7 @@ def join(root,out):
     eta = Ball.endpoints(*read['signedInterval'])
     actual = field + eta*parameters.at(0)
     # Segment restriction of the five Bernstein controls, applied to enclosures.
-    S = Ball(float(2.171e-7))
+    S = Ball(float(1.715474e-7))
     L,R = ((S-k)/(2*S) for k in (1.699864e-7,-1.699864e-7))
     def split(seq,t):
         left=[seq[0]];right=[seq[-1]]
