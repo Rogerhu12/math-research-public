@@ -1,6 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "92f58256f1dc502e410026d6c3ac3c3b5b86a8cf",
-  "sync_only": true,
-  "entries": []
+  "reviewed_commit": "ed2b523eb92d1efe0fbafa034e0c021bb270ce82",
+  "entries": [
+    {
+      "number": 1436,
+      "source": "notes/2026-12-08-the-quartic-dyadic-tests-on-the-algebra-ramified-at-three-and-the-two-ordinary-genus-fields.md",
+      "source_blob": "e6452fd34cb47a388d50f4ff3456d470e8e19ca9",
+      "result": "results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md",
+      "title": "四次环面检验的正确三进除代数及两条原signed导数",
+      "summary": "修正旧Hamilton实现：用三进自扭与正规化子的直接反交换反证确定B3∞，全division表示维数12和4、其中单位环面不变W才为二维，并算出真实z=1+δj的混合矩阵。二进相反四次线经真实j对应，两个原rank-two signed级数均与新模型相差Iwasawa单位。完整固定字符分解给两不同普通CM字段及其确切off-diagonal切线；单copy原椭圆曲线的经典holomorphic点regulator恒零。旧R1436页面保留为明确撤回记录，主目标仍未完成。"
+    }
+  ]
 }
