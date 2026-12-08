@@ -16,9 +16,9 @@
 
 [25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑，完整共g/连续管仍欠。
 
-## B global：解决整环的完整径规
+## B global：在全自由支撑中解同一Green场的两价
 
-[四分量实际真步及四模式条件数](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)给全硬端明显下降，但fine腰m2=.025901，4列σmin≈1e−11。[整段三次收缩](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)离开旧非负β盒，全部核心的真实投影2R外球、共同镜长和初D已证，接下来从同一真Green价边迹T及内部I，两项归零且保全管才焊成。
+[三次收腰和椭圆外鼓](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)有严格全时管/初径，真两硬片和完整座保留。[新物两网实测](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)硬端误降约94%、内域方差约半，fine腰m2=.006009而剩I=2.003。需要整环两者均达精确固定径规。可在自由高度和角向允许正负支撑，径向及水平凸性由同一有限步线性充分门处理。
 
 ## C exact：厚环面的完整物理改形
 

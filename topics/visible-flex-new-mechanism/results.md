@@ -490,3 +490,5 @@
 - [120个有向实际焦矩阵使真半步保留第20母体](notes/2026-12-08-directed-focal-matrices-at-120-undecided-sites-retain-the-complete-twentieth-sphere.md)：48004593153，2J.4013725697/.4106661954、13268/13756站；原几何门不放宽，旧Q共同g诊断未改善。
 
 - [三全域量共同值可动时的真实几何修复](notes/2026-12-08-restoring-the-rolling-margins-of-the-period-and-area-corrected-torus-with-a-free-common-reference.md)：独立97时×192×58最低正余.00114028，注册log.36135656，非连续域认证。[真谐和通量对全环面积矩的有向误差公式](notes/2026-12-08-a-certified-harmonic-flux-and-the-marked-period-pullback-control-area-fourier-data-on-the-complete-physical-torus.md)。
+
+- [完整三次载体的两端与全部内部层，以及带真实滚动余量的全环支撑方向](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)。

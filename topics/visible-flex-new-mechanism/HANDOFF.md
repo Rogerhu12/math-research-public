@@ -26,9 +26,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑，完整共g/连续管仍欠。
 
-## B global：硬端与内部同时定价
+## B global：同一个Green场检验余环
 
-[负肩/强极/活动片](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)均在同一厚体。[四腰分量实步](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)48004521753/art16143605426，双J .03094/.03066→.014806/.014696，腰m2仍.02601/.02590。[整段三次收缩＋椭圆外鼓](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)全高角管证>.93456、D<9.315361；同一Green的双迹和内层速度方差零才等价全径规。
+[完整弱侧新载体](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的D<9.315361、全时管>.93456。[两硬端/所有内层实际价](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)48006314470/art16143526877：双T/2 .01481/.01470→.000970/.000923，内域I 4.142/3.907→2.201/2.003。余环两项同归零时才达完整径规；现保原势反传内域压力。
 
 ## C exact：厚环面的完整物理改形
 
