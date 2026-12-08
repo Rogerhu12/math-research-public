@@ -15,3 +15,13 @@
 实际同步：2026-12-08 01:53:44 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2202a81a9cc7c1c959d4318273bc616a093bb566**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 01:53:47 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1e814b869a67776a9529ed404a45633001a282b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1323：一次下降三同源与六个原二邻分支
+
+真实旧投影化为六个固定十二次商，原二、三挠根给全部相对符号；完整正则项与球迹在同一水平参数下保留。所需高权矩仍是原矩。[完整证明](results/R1323-one-descending-three-isogeny-and-the-complete-six-physical-two-neighbors.md)。
+
+实际同步：2026-12-08 01:53:50 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9964298430ac1c5a9a6e90c8a05430a8b7d8d038**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 01:53:54 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eb9a9959c2f080ae663ef88076f2124392212ca0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 01:54:02 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9756e41c8d399d39dbd9a4aabda321881895f6ae**；相对前次已读提交，根 README 与本课题 README diff 均为空。
