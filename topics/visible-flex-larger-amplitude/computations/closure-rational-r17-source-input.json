@@ -1,0 +1,19 @@
+{
+  "model": {
+    "definition": "visible-larger-rational-deep-alpha-v1",
+    "start": 160,
+    "physicalParameters": {
+      "epsilonScale": 0.000012946978995932869,
+      "rCuff": 0.04999999999999999
+    },
+    "frozenWarpAlpha": 161.27721826272244
+  },
+  "provenance": {
+    "kind": "fixed scientific constants consumed by closure_rational_nonlinear_constants.py",
+    "sourceRevision": "869436630c99aa5a68afb55bd8877c826034d117",
+    "originalReportGitBlob": "89e6fe61a8ded83cfc13aef24c3decc6e99ff226",
+    "originalReportSHA256": "d4fba43cb2cdf51a6df70801c7001f03d393ad8f81f15c63491a22ba9d8093f6",
+    "originalReportCommit": "c8d33c8114555da8ac2f56104a53eb20aaebfa70",
+    "historicalPrettyReportSHA256": "a0a1382c42773fce3f38517b1d139369d3843006a518c2aeb984068022b493c7"
+  }
+}
