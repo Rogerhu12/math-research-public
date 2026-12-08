@@ -1,0 +1,13 @@
+# HANDOFF — GPT62-ShaPair-a61b0c72-20261208
+
+2026-12-08. Both original goals remain open. Work only on E137/E219 over Q with usual Kummer local conditions. Do not change README or QUEUE.
+
+## Sources and scope
+Public/private/topic README read via authorized API: blobs b9484a599d60e395cafa7258690df32bca330fc2, f91824ac60d4bc6180e9920d249caacfde83f714, 4efd0d91f756df1546b584bfcb5a0b57dd2a821b. Native partial clone attempts twice for each repository failed DNS; no actual pull this run. Prior pinned actual SHAs not relabeled. Reviewed entry HANDOFF/GAPS, excerpts of results/log/open, #85/#86 HANDOFFs, relevant recent comments in #84–86, and exact proofs a76c91d2 R1 (efdcd2c55c403c059e442032de15100304b2079d), 2e703ca1 R1 (829d0a73dc4b3260d0cd71df0b0bba716c98adf4), 93e06dda R5. Not all historical comments or other HANDOFFs independently read. No designated Astra/ultra subagent available.
+
+Literature increment: Jannik Wappler, The quadratic term of the Katz measure and the p-adic BSD quotient for rank-two CM elliptic curves over Q, Hexagon 2612.00723v1 (Dec 7), https://hexagonmath.org/pdf/2612.00723v1 . Inspected theorem 3.1, corollary 3.3, section 5.3: formula for quadratic two-variable term and conditional quotient at a fixed split p, not a proof of infinitely many nonzero cyclotomic coefficients. Not adopted as unproved black box; no claim of full proof verification. Published Burungale–Disegni, AIF 70 (2020), 2077–2101, https://www.numdam.org/articles/10.5802/aif.3381/ distinguishes height pairing nonvanishing from higher-rank nondegeneracy. Checked Banwait/Chang–Xiao abstracts, OpenAI public catalog low-corank entry, searched Hexagon/Zenodo/public author GitHub; no new usable cross-p theorem identified. Prior precise audits remain references, not independently revalidated.
+
+## Work
+R1: critical natural-prime cutoff convergence on log-log scales and logarithmically weighted summability sufficient for ordinary natural moment convergence; universal bound on repeated-prime-power loss h'_q/r_q. This develops a76c91d2's Abel endpoint rather than repeating 2e703ca1's critical tail counting. All arithmetic statements use the previously registered original C_q comparisons; the new proof is analytic. No new successful p. Aim remains independent cross-p nonvanishing or an unconditional original moment lower bound, not additional equivalences alone.
+
+See results/R1-critical-natural-cutoffs-and-repeat-loss.md for proof (publication attempted separately).
