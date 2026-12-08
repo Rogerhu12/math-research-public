@@ -213,3 +213,10 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 The missing input is still existence of such an original nonzero class at infinitely many study primes. The exact rank-three old row matrix and its cofactor kernel determine only the line of a class **if** the actual BF scale is nonzero. Independently selecting a nonzero Mordell–Weil kernel or a primitive local theta vector does not determine that scale. The pointwise four-prime quotient equivalence also assumes the three-prime class is nonzero.
 
 The new Hexagon quadratic-pencil statement leaves an analogous scalar zero when Selmer rank exceeds two, and the AOR BF/diagonal comparison has its explicit rank-one and nonvanishing assumptions. Neither is a substitute for the unresolved original input.
+
+
+## After R57.42: the signed and quartic unit existence problems are equivalent
+
+[R57.42](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md) proves the reverse existence comparison by moving actual signed classes with their Kummer rows onto a sparse Gaussian packet. The unknown Gaussian relative sign no longer blocks this comparison: all six original balanced signed periods survive on the chosen packet.
+
+What remains is the initial original nonzero input. The exchange theorem assumes one original signed unit at the fixed study prime. It neither creates that initial unit nor proves the weaker finite-depth nonzero input for infinitely many primes. A separate nonvanishing of the Gaussian reference or of the whole theta function still cannot be substituted. Both original targets remain unresolved.

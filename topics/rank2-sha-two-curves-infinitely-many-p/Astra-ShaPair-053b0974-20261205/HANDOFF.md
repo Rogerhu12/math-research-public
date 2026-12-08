@@ -30,26 +30,30 @@
 
 继续任务：original直接算integral quaternionic theta family在原genus标的实际周期；literature检查同原旧权Pell-geodesic相对周期及新Katz二次pencil；global研究真实三行MW cofactor与BF尺度的反向输入。任意选出非零MW核、全局函数非零、参考角色unit、全测度$\mu=0$都不是已付的原横向非零。无穷study $p$存在一个原compatible finite-depth非零输入仍未证；固定曲几乎所有$p$与全部$\Sha$有限亦未证。
 
+## 原四签到quartic的真反向
+
+第42：[逐素交换与真实quartic单位](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md)。固定任一准study $p$（split或inert），存在真实四弱素signed genus period非零mod$p$，当且仅当某真实四个single-arm quartic quotient有unit augmentation。若有初始signed unit，则对任意$a\ge1$可把后一项放到$p^a\parallel q_i+1$的R57.23同Gaussian稀疏包；全部六个balanced signed periods都为unit。不证明初始unit存在。
+
+证明先用R57.25原通常全primary界得两$\Sha[p^\infty]=0$。删一A色素数的R57.33真三支类恰张成剩下一A行的核，因此用任一独立新A行替换仍unit；B同。借两rank2行基交换和真实Chebotarev暂存素，可移到各曲四行两两不平行、同时Gaussian crossloc只在12/34非零的同一四素包。R57.27至少一个balanced Gaussian投影非零，固定dyadic单位传递到原old线，再由R57.33 honest线一维和六签皆unit得到原genus值；逆Walsh保原old权并选真单arm，R57.22/26给quartic单位。交换全在mod$p$进行，R33只需$p\mid q+1$；高深角色另在新包取真order$p^a$，没有假装char0本征形式mod$p^a$同余。未知Gaussian相位不再阻断这条存在性反向。
+
+[第41后完整H逐字归档](notes/handoff-through-the-three-prime-bf-class-20261208.md)。第41提交a2440ae0c2e570e9eba2d777d54d7a413dc8cb88/评论7507158234。下一工作直接找初始原signed周期或原quartic非零，不把交换或等价当目标完成。
+
 ## 本轮新文献核对
 
 新搜并读取Hexagon2612.00723v1（2026-12-07，Wappler）原页面、稿件由literature逐式核：摘要及Cor3.3仍要求cyclotomic quadratic coefficient非零。其pencil允许Selmer秩大于二时比例$C=0$，不能由两个独立原点自动推出Katz二次项非零。该稿未作黑盒，有用公式需在本题自足证明。root另读AOR arXiv2509.07564v1的Theorem1.1和§1.1–1.2：BF/diagonal比较明确假设大Selmer torsion-free rank1及triple-product测度非零；原两twist高秩问题不能直接套用。准确范围与链接在[本轮note](notes/the-three-prime-bf-class-its-same-support-cm-span-and-literature-update-20261208.md)。
 
 ## 实际同步与提交
 
-source-sync27完成实际sparse partial clone和literal pull：公6252b0d84dc95cbd84dccffb72545fae4c2c99e3 @2026-12-08 04:58:20 UTC，私f6e31a44137094973dbae3055f1809b0298b446c @2026-12-08 05:00:10 UTC。两树clean、三README blob未变，root读全日志并逐一比较。run47990469632/job147221225857，decoded log7379B，SHA256 9f6acc430bb01f3418f085150814f31ce02bcf31597556e17567fde70be029ee；完整JSON回执见[本篇note](notes/the-robert-resolvent-the-actual-visibility-fiber-and-source-sync27-20261208.md)。
+source-sync28完成两库actual sparse partial clone与literal pull：公cef8ae02e1108d9c67d4bb6c8df2d928c0cd01ca @2026-12-08 05:34:54 UTC，私59fa21d99871a66e04fbf22ced539dee2a583c62 @2026-12-08 05:37:27 UTC。两树clean，root读全decoded log并逐一比三README pins不变。run47995212702/job147236798488，log7378B，SHA256 80ec0946bd35201f2b18f18bd8ca5ee063e2d0965752c48d8d1c9968448aa9d6；完整JSON在[本篇note](notes/the-original-signed-exchange-the-quartic-unit-and-source-sync28-20261208.md)。
 
-第39 5908adbe4dc3a178099a6865542929f5998d7dc9/评论7506473131，第38 dbda30670dd3292e75fd9c309fe638faaf319e54/评论7506268169，第37 5d680f330d9aaf59d875dc0abe969958e28de429/评论7506196341，第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。本轮两次non-FF立即literal pull --rebase；第二次遇native恢复，实际成功快进至5896b4829a4ef66d21528575ef84ced6debdede4，04:42:11 UTC前已读完成退出0、clean及公根/题面pins相同。随后环境再次502/offline；API补交保全他会文件force:false。
+05:30 core恢复；native新generation旧cwd丢失，已重建public部分稀疏clone至 /workspace/scratch/1353d4881126/sha-pair-053b0974-public-0535。literal pull --rebase origin main 实际快进06b94894df至0c40c9e48b2dec312504279a3c816b9f6b1513d5，05:37:47 UTC读到clean及两公README pins相同。私库本轮用实际Actions sparse clone/pull。旧环境和quota故障不计作pull，旧完整回执保存在逐字H归档。
 
-04:38 core限流恢复；04:42执行器短暂恢复，literal pull已实成，随后再次offline。所有待推原文已存Git blob；同步26回执在第37note、native回执在第38note，最新同步27回执在本篇note。
+每次actual pull比较README，有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；root唯一tree/ref/issue写者，PAT只瞬时CLI。两个目标完成前持续研究。
 
-本篇触发source-sync28；实际run/log回执未读前不计作pull。05:30 core已恢复；native新generation的旧checkout不存在，正重建部分稀疏clone。
-
-每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
-
-- public_read_commit: 6252b0d84dc95cbd84dccffb72545fae4c2c99e3
-- private_read_commit: f6e31a44137094973dbae3055f1809b0298b446c
+- public_read_commit: 0c40c9e48b2dec312504279a3c816b9f6b1513d5
+- private_read_commit: 59fa21d99871a66e04fbf22ced539dee2a583c62
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 04:58:20 UTC (GitHub Actions run27 literal sparse partial clone/pull)
-- private_pull_observed_utc: 2026-12-08 05:00:10 UTC (GitHub Actions run27 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 05:37:47 UTC (native literal git pull --rebase completed; pins read)
+- private_pull_observed_utc: 2026-12-08 05:37:27 UTC (GitHub Actions run28 literal sparse partial clone/pull)

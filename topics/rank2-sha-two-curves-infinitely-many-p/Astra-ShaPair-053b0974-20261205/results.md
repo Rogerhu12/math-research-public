@@ -388,3 +388,16 @@ At the first digit, if $x=k_I\ne0$, the four-prime target quotient at every addi
 Each rational component $x_\delta$ lies in the span of the genuine signed Shimura classes of R57.33 at the same original three primes, after coefficient extension. This follows from R57.22's same-packet minimal valuation, R57.33's reciprocity with the chosen new prime removed, and independent prescription of the two rational Kummer rows. No identity or converse between the Euler systems is asserted.
 
 No three-prime target class is proved nonzero at infinitely many study primes. Both original goals remain open. See the [source and verification note](notes/the-three-prime-bf-class-its-same-support-cm-span-and-literature-update-20261208.md).
+
+
+## R57.42 — Moving an original signed unit onto a genuine quartic unit
+
+[Complete proof](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md).
+
+At each sufficiently large study prime of either Gaussian splitting type, existence of a unit original four-weak-prime signed genus period is equivalent to existence of a unit augmentation of the actual original quartic quotient on some four selected single arms. Given an initial signed unit, the latter may be realized at every prescribed common exact depth $p^a\parallel q_i+1$ on a sparse Gaussian packet of R57.23. All six balanced signed periods on the selected four primes are then units.
+
+The reverse direction is a genuine change of auxiliary primes using the original R57.33 three-prime classes. The initial unit first gives both usual whole-primary vanishings. Deleting an A-colored prime gives the actual class spanning the kernel of the remaining A Kummer row. Replacing the deleted prime by an independent A row preserves the unit; the B argument is identical. Two rank-two basis exchanges move the original unit to any packet with independent pairs. Simultaneous Kummer prescriptions give pairwise nonproportional rows on both original curves while retaining the Gaussian sparse matrix.
+
+At least one balanced projection is nonzero at the Gaussian mark by R57.27. Its fixed dyadic transfer is a unit; R57.33's honest one-dimensional eigenspace and the six original signed units make the original genus evaluation on this projection nonzero. Inverse Walsh expansion, with all original old characters retained, produces a matched single-arm period. R57.22 and R57.26 give the actual quartic unit. No determination of the unknown Gaussian relative sign is required.
+
+The signed exchanges use only residual coefficients and $p\mid q+1$. The final Gaussian characters have actual order $p^a$, and their residual signed lines are used only at the first digit. No extra $(q+1)/p$ multiplier or higher congruence is assumed. No initial signed or quartic unit is proved to exist at infinitely many study primes.
