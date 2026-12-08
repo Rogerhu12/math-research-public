@@ -85,5 +85,11 @@
   "speed_segments": 22,
   "initial_d": 9.285762481110284,
   "actual_speed_archive": 16168294635,
-  "tilted_segments": 20
+  "tilted_segments": 20,
+  "predecessor_routing_receipt": {
+    "run": 48068264700,
+    "job": 147483927930,
+    "science_steps": 0,
+    "repair": "Retain the verified exact same configuration name across the host step boundary."
+  }
 }
