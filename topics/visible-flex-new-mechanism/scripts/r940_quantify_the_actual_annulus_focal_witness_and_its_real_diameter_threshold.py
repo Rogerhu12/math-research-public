@@ -538,9 +538,9 @@ def main():
     (out/"native-stdout.txt").write_text(p.stdout);(out/"native-stderr.txt").write_text(p.stderr)
     if p.returncode:raise ArithmeticError(("Actual strict point probe failed",p.returncode,p.stderr[-800:]))
     result=json.loads(p.stdout.strip().splitlines()[-1])
-    result.update(previous_run=48119695941,strict_witness=witness,
+    result.update(previous_run=cfg.get("previous_run",48119695941),strict_witness=witness,
         directed_input_sha256=sha(binary),source_cpp_sha256=hashlib.sha256(CPP.encode()).hexdigest(),
-        continuous_focal_failure_at_the_original_working_radius=True,
+        continuous_focal_failure_at_the_supplied_working_radius=True,
         the_original_free_diameter_bound_is_not_the_exact_initial_diameter=True,
         no_previous_certified_box_was_rechecked=True,
         no_changed_physical_field_or_new_radius_claimed=True,

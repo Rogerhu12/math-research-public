@@ -1,0 +1,20 @@
+{
+  "source_script": "scripts/r940_quantify_the_actual_annulus_focal_witness_and_its_real_diameter_threshold.py",
+  "dependency_blobs": {},
+  "directed_binary_input_sha256": "fce328d31fc6f81e63c0981df1dc8638cf301d0f3d6d6d4decde9f18e5006474",
+  "restore": [
+    {
+      "run": 48123278188,
+      "trigger": "b879746ebcfd727980fe53826a5e925e86330301",
+      "artifact_id": 16195757753,
+      "artifact_bytes": 979247,
+      "artifact_sha256": "d08b68e08cbf3734fd7a6b78feda653dd0bc1c98b50b52ef48e02edf5d46b8c4",
+      "members": [
+        "actual-annulus-exact-input.bin",
+        "rim-strict-witness.json"
+      ]
+    }
+  ],
+  "scope": "Quantify the second exact off-grid focal witness after the identical world was checked at D/10+1/20000. Keep every already passed leaf. Decide whether this point violates the actual mandatory diameter radius before any physical repair; do not simply erase a failed constraint.",
+  "previous_run": 48123278188
+}

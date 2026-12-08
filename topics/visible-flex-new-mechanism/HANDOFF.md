@@ -21,11 +21,11 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 [完整中央核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md) 48103824250，|q|≤.9，12192叶/0余；[精确闭腰及原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142，1637段/0余，表06a3eaff、art16190903387/754e59ff。四角控保留，精确积分/反射闭合；与旧数值Γ独立差1.99e−13，中央多项式不变。
 
-[外环真差分续算](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48119695941累计151813叶，余844，原r严格焦点失败；真系数不对称，未约简。art16194982004/f376615c，输入1f471269。[点的严格半径窗口](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)48121924645在(.9736328125,.16015625)得局部半径[.95358207306,.95358207492]。只把工作额外.001改为真D/10+.00005（有理向上取值），D/物/Q完全不变；全部旧叶由r单调继承。新源r940_resume_every_remaining_annulus_box_above_the_true_tenth_diameter_radius.py只检844余盒；再失败就改实物，不放宽题门。
+[外环真差分续算](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48119695941累计151813叶，余844，原r严格焦点失败；真系数不对称，未约简。art16194982004/f376615c，输入1f471269。[点的严格半径窗口](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)48121924645在(.9736328125,.16015625)得局部半径[.95358207306,.95358207492]。只把工作额外.001改为真D/10+.00005（有理向上取值），D/物/Q完全不变；全部旧叶由r单调继承。48123278188在合法D/10+.00005又遇真焦失败，累计160814过叶/851余；工件16195757753/d08b68e0保全。只对新点量严格半径后改实际物；不放宽题门。
 
 同份19ρ已被K<−249.787严退；旧36/24及新全通量g亦已由弱弧/C²Cauchy严退。保真实物形，按完整真实Cauchy圈的双焦K窗、世界闭合及自身面积/Q选可实现新g，不继续拟死目标。[另四标量流恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)48075663620有限V→2.681e−15、Gram.146601，仍是原18腰/Q身份f5a46bc8，不能混19。其他0/2恢复分支及完整源见[此前记录](https://github.com/Rogerhu12/math-research-public/blob/074287b79fcb4a185ac5da17697f8c1f82e43881/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
-共同仍欠完整g、剩余外环管与冻结精化。非恒像R300凹片/4.00钟已有生成接口及.965整管定理，须核同一精确Γ的全部假设、同相双宏；不可把纯重标当像运动。下一可对同一实际面板验A流，另保原保护slab证明。
+同Γ严格凸性已由强κ>.774/全κ≥1/300直接证；B在(1.014,1.04)，原6.20圆座及硬高均满足已有.965面板定理。完整裸管/同相双宏及完整g与冻结精化仍欠，不把纯重标当像运动。
 
 ## B global：同一物形的真Green配对与几何窗
 

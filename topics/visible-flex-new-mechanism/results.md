@@ -321,3 +321,5 @@
 - 2026-12-08 17:55 UTC　新[正帽物理全盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)在单位等温盘从真实圈三迹造出已闭极XYZ。充分门为两切向Poisson残量零及法Hess行列式等于非负K。4096角原盘最小Jac .4015、Gram .16530–1.45282、κmax3.19558，所需全调和源3.81084<15.26004。原肩角/混合导另差.002313/.018596；完整同g及管仍缺。 原生48123354193。
 
 - C，[B1完整端像允许任连续配准仍有541.5360ppm下界](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)。两真互补周期的整域积分、8份原生回执和全余项。
+
+- [R940 实际十九腰的严格凸性及整个面板圆座](results/R940-the-actual-exact-nineteenth-waist-is-strictly-convex-and-keeps-the-entire-moving-panel-seat.md)：强段κ>.774、全腰κ≥1/300；既有.965面板定理的腰前提已付，裸帽完整管仍缺。

@@ -287,3 +287,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 17:59 UTC，C / B1两真端在任连续注册/共形变换下严格排至541.5360ppm，48123737017，69691叶全付。A5真实五相光滑基协变场65步48122555251仍欠Gauss/Codazzi/焦；原三维XYZ续算保留。
 
 - 2026-12-08 17:58 UTC / cap metric completion：[1911维物理法/材料联合](results/R940-degree-one-material-maps-on-the-certified-thick-quartic-torus-preserve-both-rigid-motion-witnesses-and-expose-the-free-tensor-stresses.md)的真91时全表在.70步给共同相对误差[.47005748971,.47005750620]，保持有限焦/球/宏，48122244342/art16195913791。[十二步场的独立修焦](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)因稀疏11×13端标不足而0接受，302时实际焦比1.0003165，原密集双签.305379/.462454。独立新方向9282fd13及b19e2f8e保该真实端标及接触数据。[两相位全密度](results/R940-two-integer-phase-anchors-remove-the-translation-freedom-from-all-harmonic-area-moments-of-an-isoperiodic-torus-family.md)69时、真实采样焦通过的.375步给.561297共同谱，原正向见证在此谐注册降至.039967，原宏不迁，48122883775/art16194444333。
+
+- 2026-12-08 18:02 UTC / Astra-new-mechanism-4fe8b2c7-20261202：合法半径续算48123278188保留160814整盒，第二真焦失败/851余；保存并单点评估。直接证明同Γ全腰严格凸，补既有面板定理腰前提。新增唯一小工件probe workflow，不复算原覆盖；继续实物修复与完整g。

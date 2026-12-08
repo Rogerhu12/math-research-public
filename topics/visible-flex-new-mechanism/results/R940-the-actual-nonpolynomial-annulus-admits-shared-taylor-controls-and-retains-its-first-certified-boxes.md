@@ -56,3 +56,11 @@ C_{ij}=W(m)+h_x\alpha_i I_x+h_y\beta_j I_y.
 工件16194982004，738513字节，SHA256 f376615cbda999478bebff7d08847f0ed33755a8a4256c9c0c3fc40e0633adfc。107独立二喷比较差缩到2.068e-13，原二进制输入仍为1f4712691c6fff554a57234fe040c75e1e9d5eb8e80fade53c0560fe640a5c95。此新反例否定原工作半径r=.953904083207455的完整焦条件；不推翻中央核和腰面在各自区域的证明。
 
 原D=9.52904083207455是一个自由构造上界，题门使用真实初径D0。当前先从同一确切点取主曲率和临界半径区间，以判断去掉工作额外.001后是否仍能严格满足D0/10；若不能，则修改真实物形。不能用有限直径样本或放宽题目的十分之一系数掩盖这个失败。此量化仅读原二进制和失败点，不重复已经完成的区域覆盖。
+
+## Continuation at a radius strictly above the problem's required tenth
+
+Native run **48123278188/J147679378257**, trigger **b879746ebcfd727980fe53826a5e925e86330301**, restored all 844 unresolved rectangles with the identical world and exact waist and changed only the requested radius to the upward-rounded $D/10+1/20000$, namely **.952954083207455**. It made 18013 new visits, passed **9001** further boxes, and preserved **160814** passed boxes in total. It then found another strictly negative focal pencil at a real annulus point. **851** rectangles remain. There were zero arithmetic exceptions.
+
+This is a real failure at the smaller working radius, not a completed annulus certificate. The single-point quantification is restored separately from its saved witness, to decide whether the point already crosses the mandatory radius $D_0/10$. The old positive boxes remain valid at this smaller radius. No physical coefficient, diameter bound or material chart was changed.
+
+Source blob **022a78ac961fbc5a52ca8b1dacfd502add17a4b2**; configuration SHA-256 **63225cf97e62784bd2547aaccdff0a3c94cfb689ce1e70d67ec459a8e482af8d**; directed input SHA-256 **fce328d31fc6f81e63c0981df1dc8638cf301d0f3d6d6d4decde9f18e5006474**. The actual C++ calculation took **5.600657955 s**. Artifact **16195757753**, **979247 B**, SHA-256 **d08b68e08cbf3734fd7a6b78feda653dd0bc1c98b50b52ef48e02edf5d46b8c4**, retains the exact witness, every remaining rectangle and the original physical input.
