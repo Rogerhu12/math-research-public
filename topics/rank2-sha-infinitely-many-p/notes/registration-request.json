@@ -1,14 +1,7 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "29c492ee7faebe184bffd584f5dbbab93d526c2e",
-  "entries": [
-    {
-      "number": 1379,
-      "source": "notes/2026-12-08-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md",
-      "source_blob": "61d9df747f48a83c9bc574f616fabfc64ee3dd2f",
-      "result": "results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md",
-      "title": "原惰素分支的对侧周期图与真正带 p 驯字符的低权中央值",
-      "summary": "用全次数 Newton 界在整闭圆盘构造真实 μ_(p+1) Hensel 作用，原零角的 p 深度传到对侧全部系数。逐一固定特殊 Frobenius 的线性晶体标架、原旧标记的逆共轭及每条 p 核，得到精确 primitive fp 中央值；j<p 的参考绝对估值已求出，j=0 是权二且原通常主部无限迫其估值至少 4+1/(p+1)。"
-    }
-  ]
+  "reviewed_commit": "643cd3a8db26a958a3620aec7bf39c7fe49c62b9",
+  "repair_math_links": true,
+  "expected_repairs": 17,
+  "entries": []
 }
