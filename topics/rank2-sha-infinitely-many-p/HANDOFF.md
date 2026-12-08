@@ -35,3 +35,9 @@
 实际同步：2026-12-08 07:46:18 UTC，Actions run 48013486694 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **55600116dd5e829746bc8a955d53d0567fafbc68**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 07:46:21 UTC，Actions run 48013486694 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bfd74b9ba49d1864dc13384deb41259a13244e3b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1390：固定权二分裂 Gross 点的原始整数迹与完整普通一阶导数
+
+在判别式五的固定权二旧格上取真实分裂树，逐层付清普通稳定化、父层项、完整旧环面与四个原 Katz 因子。原导数非零等价于某层 S_n 不被 p^n 整除，首个失败层还准确给出估值 n−1；首层为真 p² 行的完整 Fermat 商加权和。仍须证明这些原始同余在无穷多个研究素数处失败。[完整证明](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。
+
+实际同步：2026-12-08 07:58:30 UTC，Actions run 48015235003 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f0a8463a4520f19046c8ff88f5cde898d8135979**；相对前次已读提交，根 README 与本课题 README diff 均为空。
