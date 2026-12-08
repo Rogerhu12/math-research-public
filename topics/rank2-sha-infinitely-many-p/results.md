@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1392（两个固定 Gross 点表及第二条秩二曲线的整周期商）**。两个固定权二原始周期在完整整幂级数环中精确消去共同 Katz 因子，得到单独控制第二条秩二曲线的整商。给出只含两张原始整数表、允许第一条曲线首导为零的有限充要检测，并付清二三阶联合矩与两个真实分裂坐标支；无穷多素数的检测失败仍待证明。[完整证明](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)。
+
 - **R1391（同一权二超收敛模形式上的原始分裂环面导数）**。在完整旧范数核上构造真实权二超收敛模形式，其普通 Φ 分量的第一傅里叶系数是原环面导数的单位倍；付清全部 p 次壳、普通参考枢轴与权重微分，各未投影系数为有限代数对数和。普通投影仍保留，不能用有限截断代替；跨素数非零仍待证明。[完整证明](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)。
 
 - **R1390（固定权二分裂 Gross 点的原始整数迹与完整普通一阶导数）**。在判别式五的固定权二旧格上取真实分裂树，逐层付清普通稳定化、父层项、完整旧环面与四个原 Katz 因子。原导数非零等价于某层 S_n 不被 p^n 整除，首个失败层还准确给出估值 n−1；首层为真 p² 行的完整 Fermat 商加权和。仍须证明这些原始同余在无穷多个研究素数处失败。[完整证明](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md)。
