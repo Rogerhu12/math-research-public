@@ -1,46 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "d81dc23f4dcc9b966b6c0548af4b268628425887",
+  "reviewed_commit": "080cb8a6b8ad9826a3a150a4a0481348b8dedff7",
   "entries": [
     {
-      "number": 1380,
-      "source": "notes/2026-12-08-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md",
-      "source_blob": "746cfb66a8af41a17b0f3c47ab4976c61d60172b",
-      "result": "results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md",
-      "title": "固定立方包的两个真导数行列式与全部正偶对角值",
-      "summary": "完整旧层分布及共用周期给出 0/3/6 与 0/6/12 两个三阶满秩矩阵；独立整数证书核定两条秩二曲线的 H(3)、H(6)、H(12)。D′ 的整个通常 11、13 主部亦有限；固定 13 插值证明两曲线每个正 6 倍数对角值非零。逐条 dyadic 真商仍给原行的单位倍数。"
+      "number": 1385,
+      "source": "notes/2026-12-08-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md",
+      "source_blob": "6fabf0c48907821134a456af06fb972048a99df9",
+      "result": "results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md",
+      "title": "原分裂环面周期比值的正规化子相位与普通参考单位",
+      "summary": "在同一算术张量规范下逐处证明复共轭由有理正规化子控制，完整旧六个评值留下固定非零代数相位，p 与无穷两端严格相消。原分裂中央值比的指定估值因此等于单个原周期比估值的两倍；权二普通参考的真实因子为 1−α^−1，故在固定正密度素数类上为单位。"
     },
     {
-      "number": 1381,
-      "source": "notes/2026-12-08-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md",
-      "source_blob": "f10c119f0ff4d60dd9d85ff83f24e564590609a7",
-      "result": "results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md",
-      "title": "原普通加权等ogeny全迹及两类素数共用的二次中央值",
-      "summary": "保留原旧字符、p−1 条下降核、Gauss 和与面积因子，得到真正低权普通中央值。两类 p 的原通常主部无限均迫移动二次扭曲的同一个 K 值估值至少五；分裂子族另接同一自守表示的两个完整旧环面周期乘积。整 JL 格的统一深度上界尚未证明。"
-    },
-    {
-      "number": 1382,
-      "source": "notes/2026-12-08-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md",
-      "source_blob": "94a882a6dfce8dd7016ec40577e6761b84769ced",
-      "result": "results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md",
-      "title": "原负主单位特化与固定驯字符的参考塔",
-      "summary": "对所有 a≥1、p+1 不整除 a，完整 Tsuji 计算把对侧原中央值与真正负主单位特化逐项相接；保留 Lubin–Tate 分数格、j! 与 p 因子并严格消去同一参考格。求得 a=p^r 的全部参考绝对估值及原相对深度塔，未给原 p 上的无限多个上界。"
-    },
-    {
-      "number": 1383,
-      "source": "notes/2026-12-08-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md",
-      "source_blob": "5c501da4fbbbbd249b093c3f00a5ecfe65959cdd",
-      "result": "results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md",
-      "title": "研究素数处原单个驯权二中央值的密度一非消失",
-      "summary": "全旧 mark 的 Galois 共轭及有限首壳 Picard–Fuchs 展开，把固定非零 H(M) 接到单个原权二值的特征零非消失；得到惰素相对密度一，尤其所有充分大且 13 不整除 p+1 的惰素。共轭可移动 p 上素位，故不声称原素位估值上界。"
-    },
-    {
-      "number": 1384,
-      "source": "notes/2026-12-08-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md",
-      "source_blob": "778bdbcedba6fd9c75b0c7287a80a40f868e54f3",
-      "result": "results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md",
-      "title": "两条原驯权二值比值的无界代数次数及定量例外集",
-      "summary": "在共同 360 层和 F=Q(√−3,∛15) 中严格同步两行共轭，用固定 13 插值的非恒定比值构造非零有理行列式。对每个固定 r，p≤X 的惰素除 O_r((1+log log X)^2) 个外，两原值均非零且其比值在 F(μ_(p+1)) 中次数大于 r；此结论仍不控制原 p 素位深度。"
+      "number": 1387,
+      "source": "notes/2026-12-08-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md",
+      "source_blob": "92f65fefb29df5e8fc241f9fa4b929f3cb469ed9",
+      "result": "results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md",
+      "title": "完整立方包的统一四零点界及通常五、七主部有限",
+      "summary": "固定 7 处三个真正 Euler 因子全等，原整 Katz 级数与已认证的六、十二阶值给闭圆盘上的 Weierstrass 次数界：任一非零完整三行代数组合在全部正六倍权至多四零点，两秩二行的组合至多二零点。同时核完小素数全部局部条件，证明 D 的通常 5、7 主部及 D′ 的通常 7 主部有限。"
     }
   ]
 }
