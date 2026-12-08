@@ -123,3 +123,9 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - 同 R596 [真实α重落点](notes/2026-12-08-e68bc6c3-R596-uniform-direct-phase-retraction.md)a2175c3b在独立scalar/η强管及|δξ|≤1e−4给北Q原函数中正脚速度>.00346969；以两真脚有序返回和旋数连续性恢复固定无理目标，不假设Diophantine开集。量化新解析labels及完整强球仍单付。
 - 同 R596 [材料强jet恢复](notes/2026-12-08-e68bc6c3-R596-strong-compact-material-recovery.md)75da90e8统一全场与任意真实角Galerkin；压缩质量在X带.015/.005逆<246/58，用Codazzi免未知纯径三阶。输入必须是真正带权H¹能量及强volume，角缩δ损失已列，不能用实弱逆冒充。
 - [R604](results/R604-a-continuous-inverse-on-355-material-meridians-at-the-prescribed-R580-rotation.md)3839c137：同R580实际点完整0..354材料角、任意连续H¹径向、两真帽/ηκ及两gauge，全部LDL/径泡/四端口/两signed试验有向通过；完整shift≥29243/62500000000000，逆<2137263619。消同场0..46后47..354 Schur同界。此题当前主锚R596不同，正在以其自己完整端点证明，不能搬用本定理。
+
+- R603 [完整中间任意scalar/η/ξ复速度表](notes/2026-12-08-e68bc6c3-R603-middle-joint-velocity.md)3d0c7ec7和[两根平台/肩部完整复表](notes/2026-12-08-e68bc6c3-R603-complex-root-joint-velocity.md)2a6f4423已成：全部mixed，未知仅C²；原线性finite-angle jet用Bernstein，W/C分母用原正半平面Harnack，不混用。
+- [R605](results/R605-a-common-nonlinear-domain-and-full-joint-hessian-for-both-true-feet.md)d922bb89：两条真实非线性脚共同复域及完整joint Hessian；北物理固定Z将整个速度域置于|ImX|<.002639648，完整加权位移D≤1e−4；随时间扩张的双域给futureflow导<3、两未知labels及所有Gi交叉项。任意方向Vi≤Ki+3.6Ai，Hij≤3.6Aij+(AiVj+AjVi)/5e−5。原逐片价格可直接消费实际完整修正，不把粗矩阵冒作Newton收缩。
+- 同R596 [完整双对偶高试验](notes/2026-12-08-e68bc6c3-R596-complete-dual-high-probes.md)08a33514：两组实际14波的所有径向/全709角输出与完整低反馈，真实Petrov块逆<13.471；互补未消，不扣减剩余全有限频号。
+- 同R596 [真正光学弱时矩与同足全Toeplitz块](notes/2026-12-08-e68bc6c3-R596-signed-optical-variational-moments.md)8eb7710e：保全残差势，0阶有号势(−.5213339633,−.5212845099)；两同向真null块所有角压缩正谱(.0090644194,4.5208532283)，全offdiag保留，mixed/完整两帽仍独立。
+- 同R596 [retained光学逆的Sobolev恢复](notes/2026-12-08-e68bc6c3-R596-sobolev-optical-recovery.md)5883976d：原完整真实高逆对每个固定Sobolev阶有界，含完整两帽正缓冲；此处定性，数值高阶常数、实际全finite及沿迭代uniform强逆仍须。
