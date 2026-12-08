@@ -405,3 +405,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 21:48 UTC，D / [A支四个较短物理步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)，48156593260在147时×4245点选择1/16，焦/球.99899312/.99770041、两签.33497319/.40553760；原网共同张量上界.47071236→.47003886。B支[完整正常密度方向](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)48160683025在28905个实际法向自由度上解两个线性系统；受约束方向的全场反伴随误<1.60e−14，实际非线性返回48168188393另核。两项仍欠同一完整物上的全时共同g。
 
 - 2026-12-08 21:51 UTC，C / [两端真实世界控制](results/R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)，48168107859/art16222015957；恢复已存形续独立标位置480阶走廊，未重复物理。另48156889962首真实7×5共同H的held .21788，后续LP退出未存原全场。
+
+## 2026-12-08 21:53 UTC：全径向正靶与构造/比较分离
+
+[新完整张量](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)复用既有正矩阵基，127个真控释放密度和三个分量；极点标量和固定恒等尾保C²边界。完整双Loewner、真K的完整变分及实际非线性径网价同用；只读旧密度hull的小Arb核心包含界不重复Af积分。源码已持久化，数字结论待原生。续实际8父的48168880784/J147841111846已进入新64格物理方向。
