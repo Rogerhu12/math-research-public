@@ -15,3 +15,13 @@
 配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。[完整证明](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)。
 
 实际同步：2026-12-08 14:49:51 UTC，Actions run 48086042151 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cc51532f627d00d45d581f2aad774f1e37eaee7e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 已实读回执与当前继续点
+
+run41=48080353810/job147526383454、run42=48083284599/job147536804338、run43=48085504853/job147544775831、run44=48086042151/job147546684612的完整日志均已实读。实际pull依次为14:21:11读1ed101d626331ab04ff0517f79360a3ed8c06c9e、14:35:59读b67166bb5a01272e28afe74cfeb2bef6025a8f70、14:47:10读7faa206f9b4246687a9c335054cc599bfd121da0、14:49:51读cc51532f627d00d45d581f2aad774f1e37eaee7e（均2026-12-08 UTC）。每次根/课题README差异为空；已读blob仍b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+R1414正式bc513d189bf27d96737b4aaa6a8879d1ce3c36fc（038b7a67bddcdca236df3ab2b3527f9d9b2377c8）；R1415初稿2cac2bb171e595b9a2477f6f77cf5852bd97d166，完整联合Gaussian补篇现d942220c8f087cb92cea71c261a0d20d5a0a92dc（00c126e62c9d591558a8370abd4a44b7ca671b67，逐字回读一致），全型两升权梯及惯型p³整差均保真实周期和carry；R1416初稿bfda763ee3e7d85b2ee36cfde49ebf8222310d5e，完整frame补篇现ef5f75246598574e2ece7d4f3eeadcedc524a099（7a8ad2341e943aaa183e8b73234ab77708e43d18）。三篇均根及两peer全文审读。frame只给所有残余标架下lift无关的互补Hermite积充要条件，未冒称原加权整数非零。
+
+继续：单行Gaussian整差的唯一Cartier像、真实Frobenius/diamond标记和p−1阶CM jet；双行整差模p²的全部p+1个同源像；无变动分母原配对的全wild层有界级数、固定CM projective Hecke包及跨p原二次系数。新源仅经全文核验后登记，所有无穷素数非零命题仍未完成。
+
+14:46原生终端重试仍502。13:19未提交R1409旧准备文件仍须在恢复后先保留补丁并与已发表证明逐项合并，不能用旧HANDOFF/log覆盖现在远端；具体路径与保全清单见前归档。原生恢复义务持续，GitHub实际部分克隆/pull与正常推送仍在使用。私有QUEUE最近14:13核验仍本会话/2026-12-07进行中。
