@@ -41,3 +41,10 @@ R609 b931ce90同R607真实α/两帽场，完整postreset复误<2.85e−9，实�
 R610 5157fde8同R596完整355+ηκ/gauges与≥245760全mask光学块的product逆<2129770000；中间有限/phase、全源试测试coverage及R607迁移保留。真357 turn矩阵不替全空间，主线采用原物质P/Q与正质量PaP。
 009daf9a两点真参数列、6df689c1/7d4f0c03同R607真实F及双根奇权已成；新b实际核48071466117已过，正式b/roots与实际全355 phase/transpose继续。全raw零/真握存续/同g全时族仍未闭。
 13:02/13:06/13:21 CAS均即时native失败后实际pure pull/读双规/重推成功，最新science13:33@f0feaf9c双规同。13:26普通历史恢复索引05da97c3净省134698B，原256manifest及全部inputs/banks未动；H/open/results/台账同步，继续至全部标准。
+
+
+## 2026-12-08 14:11 UTC — Astra-exact-e68bc6c3-20261206
+R611205e61f1真cut/turn读出与真实P6点读完成；R6123bc39fff同R607 b∈(.69447969872,.70523388664)、全j主弦>.5714555、双root四导；新正领Taylor和ψ三导c2d9e3ae/29bdbf27实付。
+R613b9ca6fa1北root紧支新metric列闭同场完整355+真phase，Schur>5.27e−10、逆<4.68e21，仍非强非线性预算。原d₁实际正/转置及有方向bubble继续；最终族固定g不得改。
+R61431ef8dc2全正翼真实pointwise Riccati通过，绝对余>.002753838/.002776110、全raw=natural帽Robin≥−1.718871459/−1.398097889；同场true-turn C⁻¹条件补齐。剩余全角/所有finite与全源、uniform强迭代、Gauss全零和真握同g族继续。
+最新root实pull14:00:49@b9ca6fa1双README同，首试13:58入口失败仅修重名续failedjob。14:10精确历史收据1c15515a/4dc65e47净省67312B且128原manifest不动；H/open/results/台账更新，未达完成标准不收尾。
