@@ -65,3 +65,21 @@ The same target passed the entire family of nonnegative angular tests of the one
 ## Physical states retained
 
 The previously running world experiment continued the same twentieth sphere through seven accepted physical maps. The two horizontal section angles leave every affected point's Euclidean radius unchanged; the composed height, scale and orbit controls have their own geometry tests. The resulting twenty-seventh field has numerical diameter budget $9.3529011348$, half-areas $104.69324904$ and $104.71947624$, and four numerical norms $0.11293188,0.27789112,0.10770470,0.22552517$. These seven steps do not evade the exact fixed-target exclusion. The actual field and Green coefficients remain available for a different target. Run `48103792264`, job `147609886756`, artifact `16187763462` (74,941,811 bytes, SHA-256 `2f2e83cdbfa836bd8781f1ac167b8b4b9b890f62de11c5c7d43fe151e492a9b9`), member `full-current-transverse-scale-world-and-frozen-target-green.npz`.
+
+## The full periodic shoulder is forced by any smooth reference development
+
+Suppose the entire initial curvature $\kappa_\Gamma(s)$ is positive, and a reference solution $\bar U,\bar V$ on the full circumference has positive bounded $\bar k$ and bounded first angular derivatives of its normalized states. On every compact subinterval where $d$ is nondecreasing and the reference retains these bounds, any other $C^2$ isometric immersion with the same complete initial frame and shape has the identical full shoulder. Indeed the short starting characteristics reach initial coordinates converging uniformly to their current coordinate. The same integrable-source calculation now gives the two uniform traces $1/\kappa_\Gamma(s)$. In the relative equations, evaluating $\bar U,\bar V$ along the actual characteristics adds terms bounded by
+$$
+ \frac dJ\max(|\partial_s\bar U|,|\partial_s\bar V|)\max(|U-\bar U|,|V-\bar V|).
+$$
+This is integrable at zero. The preceding cooperative estimate applies on the entire circle, and the strictly positive reference $\bar k$ continues the comparison. On later intervals bounded away from zero the same proof permits either sign of $d'$ if $|d'/d|$ is integrable. The [long physical shoulder](R940-two-long-periodic-common-metric-saddle-shoulders-have-reach-0944-and-a-sharp-necessary-diameter-test-for-the-closed-carrier.md) supplies the initial development and angular derivative bounds for the actual $d=0.12l$ on $[0,0.43]$. This fixes both physical boundary circles of the still unknown caps.
+
+One common coordinate also removes the two different nonlinear leading speeds. At a mirror meridian let $m(0,l)=0$. Put $y(s,l)=\int_0^s Jk\,ds$, $M(l)=y(P,l)$, $p=1/k$, $q=m/k$ and $h=J'/J$. The speed offset $H$ is determined by
+$$
+ H(0,l)=0,\qquad H_y=h(q^2+Kp^2),\qquad M'=H(M,l).
+$$
+Then $y_l=m+H$ and the two characteristic speeds in $y$ are $H\pm d$. Adding the transformed conservation laws and taking their difference gives the equations at fixed $y$
+$$
+ p_l+(Hp+q)_y=h p,\qquad q_l+(Hq-Kp)_y=-h q.
+$$
+Alternatively, the first follows immediately from $s_y=p/J$ and $s_l=-(q+Hp)/J$, and the second is the weak second Codazzi balance. The conservative equations hold wherever $k>0$, including $K=0$, by a change of coordinates in the original continuous fluxes. For a true realization, $M\langle p\rangle_y=JP$, where the mean is normalized on $[0,M]$. Geometry is recovered from $F_y=pE$, $E_y=N-hpV$, $V_y=hpE+qN$ and $N_y=-E-qV$. A periodic shape computation alone still has to respect the initial frame, frame holonomy and position closure. These formulae do not postulate a positive $k$ across an entire polar disk.
