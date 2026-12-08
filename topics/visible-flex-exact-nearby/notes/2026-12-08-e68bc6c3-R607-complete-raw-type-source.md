@@ -1,0 +1,27 @@
+# The raw-to-type first variation as a distributed exterior load
+
+At the actual R607 rotation lock compare the raw first variation with the compact type-fixed derivative used by the two positive Poisson solves and the negative propagation. For a fixed-field variation \(h\) the angular weak slot, up to the joint orientation of the output, is \(\ell_\theta=\chi FJ h_\theta/C\), \(J=W^{-3/2}\). A radial log-metric variation \(\gamma\) adds only \(\ell_0=\chi w^2FJ[2\gamma(1+1/C)-\gamma'p/(w^2C)]\). Both vanish at the physical cuts. These are the exact derivatives with the flow frozen at this particular base, including the divergence term in the angular slot. The two affine gauges and the independent frozen auxiliary add nothing here. See the [actual parameter and compact-output formulas](2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md).
+
+The table gives bounds for the entire distributed type difference observed at the two true R609 exterior ports, with the opposite positive wing, whole negative interval and observing positive graph. The first two columns multiply the maximum of \(|h_\theta|/w\) on the physical .005 strip. The next two multiply the maximum of \(|\gamma|,|\gamma'|/w\). The last two apply instead to any \(P_{354}h\) and multiply the real \(\|h_\theta\|_{L^2(d\tau\,d\theta/(2\pi))}\), retaining all radial degrees and all intermediate angular orders.
+
+| \(J\) | analytic S | analytic N | metric S | metric N | material S | material N |
+|---|---:|---:|---:|---:|---:|---:|
+| 81920 | .00009055 | .00003419 | \(1.339\,10^{-7}\) | \(6.010\,10^{-8}\) | .00007444 | .00017089 |
+| 98304 | \(8.526\,10^{-11}\) | \(3.754\,10^{-11}\) | \(1.261\,10^{-13}\) | \(6.600\,10^{-14}\) | \(7.009\,10^{-11}\) | \(1.877\,10^{-10}\) |
+| 114688 | \(7.931\,10^{-17}\) | \(4.065\,10^{-17}\) | \(1.173\,10^{-19}\) | \(7.147\,10^{-20}\) | \(6.519\,10^{-17}\) | \(2.033\,10^{-16}\) |
+
+**The two real far wings and two translated collars.** Write \(\phi=\chi FJ/C\), \(R=.005,\ w_*=1.726,\ w_{\min,\chi}=.898\). On the whole positive real wing set \(a_r=F_{\max}/(b_{\min}W_{\min}^{3/2})\), using \(F_{\max}=.000278767/.000159047\) and the actual R614 positive \(-C,W\) floors. On the full complex circle use \(a_c=.79/(.898^2\cdot .242)\). These bound \(\phi\). For the strong unit input they imply bounds \(w_*a_r,w_*a_c\) on its complete product \(\ell_\theta\), including the variable field. At any intervening physical ordinate \(t\), three lines bounds the absolute product by \(u(t)=u_r(u_c/u_r)^{t/R}\); its first physical angular derivative costs \(u(t+g)/g\), \(g=\min(R-t,R/\log(u_c/u_r))\). The metric value slot uses the analogous bounds \(w_*^2 F_{\max}W_{\min}^{-3/2}[2+(2+1.513)/b_{\min}]\), \(.79[2+(2+1.531)/.242]\) without a derivative. In the material column move the single angular derivative to \(\phi h_\theta\) before composing with the spatial contour. Its real \(L^2_\theta\) bound costs \(a'_0+1062a_0\) times \(\|h_\theta(\tau)\|_2\); on the translated contour multiply \(a'_t+1062a_t\) by \(\max(g_a,\sqrt{709}\exp(1062t))\), where \(g_a\) is the complete variational material composition cost. A prime on \(a\) here denotes the preceding Cauchy bound.
+
+After this angular integration by parts only a true value density remains. For the finite material column let \(d_f\) be its real \(L^2_\theta\) multiplier and \(d_n\) its contour supremum multiplier before the composition bound. The far norm costs \(C_y d_f\), the translated source against tents of depth \(a\) costs \(J_b a\max(g_a,\sqrt{709}e^{1062t})d_n\). For a uniform analytic field or metric use \(\sqrt{L}C_y d_f\) and \(a^{3/2}J_b d_n\). Add the full zero-trace correction at depth \(l\) and the direct observation tent at \(l_{3J}\) on the outgoing wing or at \(l\) on the incoming one. These are exactly the real far and shifted positive test estimates of the [complete forced problem](2026-12-08-e68bc6c3-R607-complete-forced-shooting-ports.md).
+
+**The true negative source.** On physical width \(.0018\), \(\int\sup|F|<4.014875\,10^{-8}\). All required curvature characteristics have physical ordinate \(\le2.353704(.000759)\); retain the entire Cauchy distance \(g=.0018-2.353704(.000759)>.00001353866\). Relative to the published upper majorant for the extended true Gauss load \(\sup(q/Q) w_*^2 J_0\int\sup|F|\), the strong field and metric impulse upper bounds cost \(1/(w_*\cdot .242\,g)\) and \(2+(2+1.531)/.242\). For the finite material input combine its angular derivative factor and the derivative of the coefficient, then apply Cauchy–Schwarz in time. Since \(\sup|F|\le.14\) on the same contour, the relative factor is
+\[
+ \sqrt{.14/(4.014875\,10^{-8})}\sqrt{709}\,
+ e^{1062(2.353704)(.000759)}
+ {1062+1/g\over w_*^2(.242)} .
+\]
+This is a comparison of the explicit integral majorants. No pointwise information is inferred from the physical \(H^1\) dual residual.
+
+Finally use the initial positive conormal estimate, the distinct negative impulse and the terminal positive estimate exactly once. Add them by triangle for the two global supremum inputs, and in squares for the three disjoint material \(L^2\) pieces. With this linear row included, the [true raw joint nonlinear remainder](2026-12-08-e68bc6c3-R607-analytic-source-strong-traces.md) and the output of the fixed type-wave solve have the same physical base. The treatment still requires a separate inverse on the homogeneous matching ports.
+
+[Directed source](2026-12-08-e68bc6c3-R607-complete-raw-type-source.mjs)
