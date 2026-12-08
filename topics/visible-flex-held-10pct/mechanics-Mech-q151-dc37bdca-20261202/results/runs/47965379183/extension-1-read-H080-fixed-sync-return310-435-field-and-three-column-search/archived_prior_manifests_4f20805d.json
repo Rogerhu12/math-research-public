@@ -1,0 +1,8 @@
+{
+  "source_commit": "7917ad98009b6f514386b22fa414f439fa2afbf0",
+  "retained_current_manifest": "results/runs/47965379183/extension-1-read-H080-fixed-sync-return310-435-field-and-three-column-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2254,
+  "tracked_directory_before_bytes": 199218361,
+  "registry_sha256": "f146caad64849b67880bce4553302b1553cdb6ad238aa5659b059a25e4b9e176"
+}
