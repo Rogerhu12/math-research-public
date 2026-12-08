@@ -35,3 +35,5 @@ open已逐字归档为[截至R1444原页](notes/2026-12-08-open-through-r1444-b7
 完整有限flag空间中两端概率范数相抵，所有一维范数字符被真标记差排除，给ℓ∤N时原split赋值的统一平方根界。压缩G在保留惯素部分的稀序列上有次指数对数导数系数，最近零极与Vandermonde排除单位盘内全部亚纯零极；Taylor半径低于一时亦为亚纯半径。R1445纯p²私人素给其分裂log半径累计损失至少√Y/logY，保留全局代价，未给惯素原导数非零。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
 
 实际同步：2026-12-08 22:00:06 UTC，Actions run 48169239183 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bf15e59ada5f8e5f7b152cf426845b32b30e9c23**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 22:00:11 UTC，Actions run 48169239183 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d08a1ad9a894d12d583d967bc5f01b9a6a353a47**；相对前次已读提交，根 README 与本课题 README diff 均为空。
