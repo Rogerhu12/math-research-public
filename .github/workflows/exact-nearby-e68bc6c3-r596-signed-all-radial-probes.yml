@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         center: [3359, 13441]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
       - name: Pull both rules and the signed compact consumer
@@ -35,7 +35,7 @@ jobs:
         run: |
           set -eu
           mkdir bank out
-          python -m pip install numpy==2.2.6 scipy==1.15.3 -q
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 -q
           d=work/topics/visible-flex-exact-nearby/notes
           gh api repos/Rogerhu12/math-research-public/actions/artifacts/16136787984/zip > layout.zip
           echo '12591a041d203d3b0d1c198e31c0a2ed7e663388e24fa938a7017bfd74ed8549  layout.zip' | sha256sum -c
