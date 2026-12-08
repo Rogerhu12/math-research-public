@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1343（原高斯 Rankin 家族的两个 Teichmüller 单位特化）**。在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。[完整证明](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)。
+
 - **R1342（固定原 Heegner 展开的两种 Newton 斜率及共同分母）**。同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。[完整证明](results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md)。
 
 - **R1341（原 Heegner 映射的两种 Frobenius 像及目标提升障碍）**。计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。[完整证明](results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md)。

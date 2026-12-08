@@ -1,0 +1,79 @@
+# R1343 — 原高斯 Rankin 家族的两个 Teichmüller 单位特化
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-08-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)。以下保留全部证明正文。
+
+# Two Teichmüller unit specializations on the original Gaussian Rankin families
+
+Keep the [Gaussian packet](../notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md) over $K=\mathbf Q(i)$. Its three actual curves are $A:y^2=x^3-102x$, $B:y^2=x^3-3^2x$ and $E:y^2=x^3-34^2x$. At any sufficiently large prime $p$ split completely in $D=K((34/3)^{1/4})$, this note constructs nonzero Kummer unit components of the actual weight-two Rankin–Eisenstein specializations. The finite prime-to-$p$ character of one unit is the native Teichmüller character of $E$; the other is that of $B$. The two split-prime directions are both realized by arithmetic primes of the original two CM Hida families. In particular, one need not change to an Eisenstein component to reach a native finite character.
+
+## The two character coordinates
+
+Use arithmetic Frobenius on covariant Tate modules, and the algebraic Hecke characters of type $(1,0)$ that give the corresponding theta series. Write $c$ for the nontrivial automorphism of $K$. Orient the quartic character $\eta$ as in the linked note, so that
+$$
+ \psi_B=\psi_A\eta,\qquad \psi_E=\psi_A\eta^{-1},\qquad \eta^c=\eta^{-1}.
+$$
+At the two primes $P,\bar P$ of $K$ above $p$, choose $P$ as the ramified direction of $\psi_A$ as a $p$-adic character. Denote the Teichmüller part of the $p$-adic avatar of $\psi_T$ by $\omega_T$, for $T=A,B,E$. These finite characters are viewed as algebraic characters using the chosen embeddings. Put $\Psi=\psi_A/\omega_A$. This algebraic Hecke character still has complex infinity type $(1,0)$. Its $p$-adic avatar takes values in $1+p\mathbf Z_p$, is unramified outside $P$, and gives the principal ray direction at $P$. Indeed the inertia away from $p$ of each original CM character is finite of prime-to-$p$ order, while local reciprocity at $P$ acts by the tautological character on principal units, up to the common reciprocity convention. The quartic twists are Teichmüller characters; hence $\Psi=\psi_E/\omega_E=\psi_B/\omega_B$ as well.
+
+Let $\nu,\vartheta$ run independently over the finite characters of the pro-$p$ ray direction at $P$. For $e=+1$ or $-1$, take the two actual weight-two forms
+$$
+ f_\nu=\theta(\psi_A\nu),\qquad g_{e,\vartheta}=\theta(\eta^e\Psi\vartheta).
+ \tag{1}
+$$
+Use the ordinary stabilization for an eigenform unramified at $p$. The two Hida families of the second slot have the *same* weight-one theta eigenform $\theta(\eta)=\theta(\eta^{-1})$ and $U_p=1$. At weight $k$, before the wild finite twist, their inducing characters are $\eta^e\Psi^{k-1}$. The first CM family has inducing character $\psi_A\Psi^{k-2}$ and passes through $A$ at weight two. These are the two $K$-branches through the original $(2,1)$ packet. Residual non-Eisenstein-ness holds for both slots: in the second slot this is the absolutely irreducible standard dihedral representation for $p>2$, and in the first it follows, for all sufficiently large split $p$, from the two distinct Gaussian residual inertia characters and their interchange by conjugation.
+
+For $e=+1$ put $(C,T)=(B,E)$ and for $e=-1$ put $(C,T)=(E,B)$. At (1) the tensor of the two covariant representations is the direct sum of inductions of
+$$
+ \lambda=\psi_C\Psi\,\nu\vartheta,\qquad
+ \mathcal N\mu,\quad
+ \mu=\frac{\nu\vartheta^c}{\omega_T^c}.
+ \tag{2}
+$$
+Here $\mathcal N$ gives the cyclotomic character in a Tate module. Equation (2) follows by multiplying the two inducing characters once in the same and once in opposite CM types, using $\psi_A\psi_A^c=\mathcal N$. In the opposite-type term at the original weight one with $\nu=\vartheta=1$ the inducing character is precisely $\psi_T$. At weight two the same term is the Tate twist of the finite character $\mu$. Kummer theory on the field cut out by $\mu$ selects the $\mu^{-1}$-eigenvectors of its multiplicative group. Thus the unramified-wild endpoint selects $\omega_T^c$ on units; conjugation gives the $\omega_T$ convention. This last inversion is needed when the label is expressed as a unit projector instead of a coefficient representation.
+
+The map $(\nu,\vartheta)\mapsto\nu\vartheta^c$ has a unit determinant on the two rank-one character groups at $P,\bar P$. Its matrix is the identity when those two directions are ordered accordingly. The two principal ray directions account for the entire split pro-$p$ ray tower: the finite class group is trivial for $K$, and its global units have order four. On the line $\vartheta=\nu^{-1}$ the first factor $\lambda=\psi_C\Psi$ is fixed at every finite layer; the second factor ranges through all the anticyclotomic characters $\nu/\nu^c$ times its specified Teichmüller part. Indeed $p$ is odd, so identifying the anticyclotomic quotient by conjugation or its square changes its generator by a unit. On $\vartheta=\nu$ one obtains the cyclotomic direction on $\mu$. These are genuine weight-two specializations in both variables. No comparison between special values on different Teichmüller components is being used.
+
+## The entire complex regulator, including the missing Euler factors
+
+For every $\nu,\vartheta$ as above, the primitive Rankin series is
+$$
+ L_K(\lambda,s)L_K(\mu,s-1).
+ \tag{3}
+$$
+The second factor has a simple zero at $s=1$. The finite character $\mu$ is nontrivial, since its tame inertia at $\bar P$ contains a nontrivial Teichmüller character which no $p$-power character can cancel. The simple-zero assertion is the functional equation for the Hecke $L$-function over an imaginary quadratic field and nonvanishing at $1$ for the nontrivial dual finite character. The first factor does not vanish at $s=1$: its infinity type is $(2,0)$, and the functional equation carries this point to the line $\operatorname{Re}(s)=2$, which after unitary normalization is the line $\operatorname{Re}(s)=1$ for a Hecke character with nontrivial angular infinity type. The usual nonvanishing theorem for Hecke $L$-functions on that line applies.
+
+The modular Rankin series at the common level uses the Dirichlet series of products of the actual Fourier coefficients and the incomplete determinant $L$-factor. Its equality with (3) away from the bad primes is not sufficient. Here is the full check at $2,3,17,p$.
+
+* At the three fixed bad rational primes $A$ is additive with conductor exponent at least two and $a_\ell(f_\nu)=0$ there, since $\nu$ is unramified there. Thus the modular Rankin series has trivial local factor. At $2$ both $E$ and $B$ have ramified Gaussian characters. For $B=C_3$ the standard conductor is $288$; for $E=C_{34}$ the local curve is the quadratic twist of $C_2$ by $17$, a square in $\mathbf Q_2$, and $C_2$ has conductor $64$. The conductor formula for quadratic induction, with Gaussian discriminant $-4$, gives ramification of the underlying characters. All primitive factors at $2$ in (3) are therefore already trivial.
+* The rational prime $3$ is inert in $K$. Among $B,E$ only $E$ is good there, and $\psi_E((3))=-3$, as follows from the supersingular Frobenius square on the Gaussian curve. When $T=E$, the deleted finite Euler factor at $s-1=0$ has eigenvalue $\operatorname{Teich}(-3)^{-1}$ times a root of $p$-power order. When $C=E$, the eigenvalue of the deleted Euler factor at $s=1$ is $\psi_E((3))^2/(9\,\omega_E((3)))$ times a root of $p$-power order, with the same prime-to-$p$ part. It is different from $1$ for $p>4$ in either case.
+* At the split prime $17$ only $B$ is good. For either of its two primes $v$, $\psi_B(v)$ is a fixed Gaussian number of absolute value $\sqrt{17}$. When $T=B$, omit the finitely many rational $p$ dividing a norm of $\psi_B(v)-1$ or its conjugate. Then the deleted finite eigenvalue, even after multiplication by a $p$-power root of unity, differs from $1$. When $C=B$, its potentially deleted eigenvalue is $\psi_B(v)^2/(17\,\omega_B(v))$ times a root of unity. The fractional ideal of $\psi_B(v)^2/17$ has opposite nonzero valuations at $v,\bar v$, so this eigenvalue cannot be $1$.
+* At $p$ the local ordinary roots in the modular Rankin series are
+$$
+ \alpha_f=\alpha\,\nu(\bar P),\qquad
+ \alpha_g=\alpha\,\omega_A(\bar P)^{-1}\vartheta(\bar P),
+ \qquad \alpha=\psi_A(\bar P).
+$$
+The finite quartic characters here have value $1$ by complete splitting. The pure factor at $\bar P$ is retained by the series, with eigenvalue $\alpha_f\alpha_g$; at $P$ its tame conductor from $\Psi$ remains nontrivial. The finite character $\mu$ is ramified at $\bar P$. At $P$ it is ramified if $\nu\ne1$. When $\nu=1$ the only further omitted factor is $1-\mu(P)$ at $s=1$, with $\mu(P)=\vartheta^c(P)/\omega_A(\bar P)$. Equivalently for $\nu=1$ it is the removal of the root $\beta_A\alpha_g$ by the ordinary stabilization, where $\beta_A=p/\alpha$. For all sufficiently large $p$, $a_p(A)\not\equiv1\bmod p$: by Hasse's bound that congruence would give $a_p(A)=1$, impossible since $A$ has a rational point of order two and $a_p(A)$ is even. Hence the residual Teichmüller part of $\mu(P)$ differs from $1$. This deleted factor is a $p$-adic unit.
+
+Thus the derivative at $s=1$ of the actual modular Rankin series is nonzero at every one of the stated specializations. Lei–Loeffler–Zerbes, [Theorem 4.3.4](https://annals.math.princeton.edu/wp-content/uploads/annals-v180-n2-p06-p.pdf), gives its archimedean regulator on the actual weight-two test vectors, including the oldform case. Equivalently the mixed Hodge row and its conjugate occur explicitly in Kings–Loeffler–Zerbes, [Proposition 6.2.7 and Theorem 6.2.9](https://arxiv.org/pdf/1501.03289); for an old component use the just computed modular Euler factor or the oldform version of the preceding theorem. The complex regulator uses the ordinary Fourier eigenvectors and the original $b=1$ diagonal. It pairs a $(1,0)$ factor with a $(0,1)$ factor. The two same-type summands of the tensor have types $(2,0)$ and $(0,2)$ and do not contribute to this row.
+
+## The Kummer classes are specializations of the actual family
+
+After base change to a finite field of definition that kills the finite characters, the two selected CM factors of the Jacobians become isogenous in the corresponding coefficient embeddings: their inducing Hecke characters in the same infinity type differ by a finite character. This can be seen directly from the CM elliptic factors, or by the isogeny theorem applied to the selected degree-one CM summands of their rational Tate modules. The opposite-type subspace of their tensor, after the indicated Tate twist, is exactly the algebraic Hom part. The polarization, the relevant CM endomorphisms and the graphs of isogenies span it as a space of divisor correspondences. Consequently the character projector onto the mixed term is motivic with coefficients. On a proper lift of the Beilinson–Flach cycle (as in LLZ Theorem 4.3.4), intersection with these graph correspondences yields elements of the multiplicative group of the field, with coefficients. Galois projection gives the indicated character. Horizontal or vertical cusp corrections cannot change the mixed regulator.
+
+The real row is nonzero and annihilates the same-type part. Hence the resulting mixed motivic class is nonzero. Its image in étale cohomology is the Kummer class of that very same algebraic element. This implication uses the Kummer injection on a finitely generated group of $S$-units tensored with the chosen $p$-adic coefficient field, rather than a conjecture about injectivity of regulators for the full tensor motive. More precisely, the class is unramified outside the levels and $p$ by the construction over the corresponding open integer ring. This gives an $S$-unit Kummer class for $S=\{2,3,17,p\}$ (and the archimedean places). In the $\mu^{-1}$-part the finite valuation modules at $S$ vanish. At a ramified prime the inertia already acts nontrivially; at the remaining primes the preceding checks for the finite character give a nontrivial Frobenius. Thus the class is in the *ordinary global unit* eigenspace. Dirichlet's unit theorem over the imaginary quadratic base makes that space one-dimensional. In particular the rational Kummer class over the selected $p$-adic place is nonzero. One can see local nonvanishing of its logarithm as well: in a basis of multiplicatively independent global units modulo torsion, the logarithms at any embedding are rationally independent, and the Baker–Brumer theorem preserves independence over algebraic coefficients. The motivic class and the finite correspondence projectors above have algebraic coefficients.
+
+These are arithmetic specializations of the original ordinary Rankin class on the two indicated CM families. In [KLZ, §7.3 and Theorem 8.1.3(b)](https://arxiv.org/pdf/1503.02888) use the *first* specialization formula, with $k=k'=j=0$, permitting ordinary eigenforms whose level is divisible by $p$. The formula in the subsequent sentence for two stabilizations of prime-to-$p$ newforms is not needed. The additional multiplicative factors are
+$$
+ (1-1/(\alpha_f\alpha_g))
+ (c_0^2-\varepsilon_f(c_0)^{-1}\varepsilon_g(c_0)^{-1}).
+ \tag{4}
+$$
+The first factor is a unit because $\alpha_f\alpha_g\equiv\alpha\bmod\mathfrak m$ in the coefficient field, and $\alpha\not\equiv1$. Take $c_0=5$ for $p\ne5$. Since the two wild characters reduce to $1$, the product of the tame nebentype values in the second factor reduces to $c_0^{-1}$. In fact $\eta((c_0))=1$ by the central character of its induction, $\psi_A((c_0))=\epsilon_K(c_0)c_0$ by the trivial central character of $A$, and the nebentype of $\theta(\eta^e\Psi)$ is $\epsilon_K$ times the finite part of its inducing character on rational ideles. The residue of (4)'s smoothing factor is therefore $c_0(c_0-1)\ne0$ for large $p$. Thus both factors preserve the nonvanishing just proved. No nonzero integral index is hidden by identifying the ordinary stabilization of $A$ at $\nu=1$ with its original lattice: KLZ Proposition 7.3.1 applies to this non-Eisenstein residual family. The $g$-eigenform itself can be $p$-new.
+
+We conclude, for every sufficiently large $p$ completely split in $D$ and every pair of the two finite wild characters, that the genuine Beilinson–Flach class in (1) has a nonzero ordinary global unit projection with the exact native label (2). In particular this includes all the anticyclotomic layers with the same fixed pure companion for each $p$. It does not assert that the comparison of the modular abelian factors with a chosen elliptic-unit generator preserves the integral index of that generator.
+
+## Position relative to the usual-primary problem
+
+At $(2,1)$ the original bottom classes have zero ordinary singular projection, and their remaining global projection belongs to the Selmer group of $E$. At $(2,2)$ the opposite-type characters in (2) are finite up to the Tate twist. These two weights differ by $X=p$ in the second weight parameter based at $1+p$. The statements above provide genuine nonzero classes at that neighboring weight, for all finite characters of the two indicated ray directions. They do not give a uniform upper bound for their valuation in a specified integral cohomology lattice. A class of the form $X^n z$ can specialize there to a nonzero class for every $n$. The [four-branch conductor](../notes/2026-12-08-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md) bounds the cost of separating components of the Hecke algebra; it does not prescribe the primitivity of a particular Euler system. A quantitative comparison with the appropriately normalized elliptic-unit system, or an independent computation of the required bottom derivative, is still necessary for the claim about infinitely many usual primary groups.
