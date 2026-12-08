@@ -207,6 +207,67 @@ def two_phase_check(G):
     if max(er,ed)>4e-6:raise ArithmeticError('two-phase geometric mean and Sylvester adjoint '+str([er,ed]))
     return dict(exact_geometric_mean_error=er,independent_sylvester_load_error=ed)
 
+def physical_stress_witness(shape,v,labels,full_marks,full6):
+    """Form a broad physical descent field for actual held-ray loads."""
+    import r940_form_physical_spacetime_gaussian_jet_representers_from_the_whole_torus_common_tensor_stresses as rr
+    allW=np.asarray(full6).reshape(len(full6),-1,6,3)
+    T=allW[:,:,1:3];G=T@T.swapaxes(-1,-2)
+    N=np.cross(T[:,:,1],T[:,:,0]);N/=np.linalg.norm(N,axis=2)[:,:,None]
+    II=np.einsum('tpij,tpj->tpi',allW[:,:,3:6],N)[:,:,[0,1,1,2]].reshape(G.shape)
+    inv=np.linalg.inv(np.linalg.cholesky(G))
+    cur=np.max(abs(np.linalg.eigvalsh(inv@II@inv.swapaxes(-1,-2))),axis=(0,2))
+    chosen=[]
+    for k in np.argsort(-cur):
+        if not chosen or np.min(np.linalg.norm(allW[:,chosen,0]-allW[:,k,None,0],axis=2))>1.2:chosen.append(k)
+        if len(chosen)>=8:break
+    guarded_labels=full_marks[chosen]
+    all_h=np.linspace(0.,.7,97);all_h[::3]=KNOTS
+    W=field(shape,labels,v,all_h);gg=gram(W).swapaxes(0,1);fitG=gg[:,::3]
+    H,ii=fit(fitG,True)
+    P,D,when,sign,ray,val=center.query_loads(fitG,gg,H,ii,*FINE[-1])
+    weights=np.exp(80*(val-max(val)));weights/=weights.sum()
+    P*=weights[:,None,None,None];D*=weights[:,None,None]
+    all_load=np.zeros(gg.shape);all_load[:,::3]=P
+    all_load[np.arange(len(labels)),when]+=D
+    uses=np.any(all_load!=0,axis=(2,3))
+    j,t=np.nonzero(uses);src=W[t,j];matL=all_load[j,t]
+    ws=np.zeros_like(matL[...,0,0]);grad=np.zeros((len(ws),3));bank={}
+    for ti in np.unique(t):
+        anchor=surface6(shape,all_h[ti],guarded_labels,v)[:,0]
+        rad=returned.shell.patch.radii(anchor);m=1/(1+np.sum(1/rad));bank[ti]=(anchor,rad,m)
+        use=np.flatnonzero(t==ti);w,dw=rr.guard_samples(src[use,0],anchor,rad)
+        ws[use]=m*w;grad[use]=m*dw
+    M,forces=rr.guarded_gram_sources(src,matL,ws,grad)
+    wfield=rr.WorldStressField(all_h[t],src[:,0],M,1.3,.13,force=forces)
+    en=wfield.envelope()
+    bound=en['spatial_lipschitz']+2.391*en['displacement']
+    an=1/max(1.,bound)
+    deriv=np.zeros_like(W)
+    for ti in np.unique(t):
+        ap,rad,m=bank[ti]
+        deriv[ti]=rr.apply_guarded(wfield,all_h[ti],W[ti],ap,rad,an*m,True)
+    direct=0.
+    for ti in np.unique(t):
+        dt=deriv[ti,:,1:3];g=dt@W[ti,:,1:3].swapaxes(1,2)
+        direct+=float(np.sum(all_load[:,ti]*(g+g.swapaxes(1,2))))
+    # At other phases no weights enter the 33 defining metrics or the
+    # listed query directions, so only the cited derivatives are required.
+    checks=[]
+    for d in (.0008,.0003,.0001):
+        sides=[]
+        for sg in (-1,1):
+            moved=gram(W+sg*d*deriv).swapaxes(0,1)
+            newH,_=fit(moved[:,::3]);qG=moved[np.arange(len(labels)),when]
+            ratio=np.einsum('pi,pij,pj->p',ray,qG,ray)/np.einsum('pi,pij,pj->p',ray,newH,ray)
+            sides.append(float(np.dot(weights,sign*np.log(ratio))))
+        checks.append([d,(sides[1]-sides[0])/(2*d),abs((sides[1]-sides[0])/(2*d)-direct)])
+    return dict(weighted_query_work=direct,finite_difference=checks,source_count=len(src),
+            guard_count=len(chosen),kernel_space_width=1.3,kernel_time_width=.13,raw_envelope=en,
+            normalized_lipschitz_upper=an*bound,normalization=an),dict(riesz_time=all_h[t],
+            riesz_points=src[:,0],riesz_world_stress=M,riesz_world_force=forces,
+            riesz_anchored_material=guarded_labels,riesz_query_material=labels,riesz_query_time=all_h[when],
+            riesz_query_rays=ray,riesz_weights=weights,riesz_normalization=an)
+
 def main():
     start=time.monotonic()
     raw,surface,saved,recon=restore()
@@ -301,12 +362,19 @@ def main():
     G=gram(field(shape,worst,v,KNOTS)).swapaxes(0,1);S=np.array([[1.17,-.34],[.11,-.92]])
     try:two=two_phase_check(G)
     except ArithmeticError as exc:two=dict(independent_audit_failed=str(exc))
+    spread=[]
+    for idx in np.argsort(-err):
+        if not spread or np.min(np.linalg.norm((dense_x[spread]-dense_x[idx]+.5)%1-.5,axis=1))>.048:spread.append(idx)
+        if len(spread)>=11:break
+    try:rw,rdata=physical_stress_witness(shape,v,dense_x[spread],x,out)
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:
+        rw,rdata=dict(physical_direction_unverified=str(exc)),{}
     original,ii=fit(G,True);changed,jj=fit(S.T@G@S)
     congr=float(np.max(abs(changed-S.T@original@S))/np.max(abs(original)))
     if congr>8e-7:raise ArithmeticError('congruence equivariance '+str(congr))
     max_lower_index=int(np.argmax(di['unrestricted_log_lower']))
     result=dict(reconstruction=recon,initial_train65=seed,initial_held97=first,final_held97=prev,
-        initial_shifted_fine97=dense_initial,new_shifted_fine97=dense,initial_nested=start_levels,final_nested=end_levels,full_world_gram_load_fd=gradtest,coordinate_change_relative=congr,two_phase_sylvester=two,
+        initial_shifted_fine97=dense_initial,new_shifted_fine97=dense,initial_nested=start_levels,final_nested=end_levels,full_world_gram_load_fd=gradtest,coordinate_change_relative=congr,two_phase_sylvester=two,whole_world_gaussian_work=rw,
         shared_smoothing={'eta':FINE[-1][1],'beta':FINE[-1][0],'fit_phase_count':len(KNOTS)},
         all_time_ambient_lipschitz=post.pr.lip(c,width),all_material_map=cc,
         initial_geometry=gc0,held65_geometry=g65,held65_finite_margin=joint.gap(g65),initial_density=den0,
@@ -318,7 +386,7 @@ def main():
         fitted_log_lower=di['unrestricted_log_lower'],held_log_upper=err,shape_load_labels=worst,
         exact_stationary_gram_load_numeric=ii['metric_load'],density_shifts=shift,history=np.asarray(history),
         finite_time_material_maxima=end_sites,sampled_extreme_values=end_peaks,
-        last_world_direction=lastdirs[0] if lastdirs is not None else np.empty(0),last_material_direction=lastdirs[1] if lastdirs is not None else np.empty(0),material_time_extrema=anchors)
+        last_world_direction=lastdirs[0] if lastdirs is not None else np.empty(0),last_material_direction=lastdirs[1] if lastdirs is not None else np.empty(0),material_time_extrema=anchors,**rdata)
     with open('free-common-torus-tensor-and-full-world-step.json','w') as f:
         json.dump(dict(summary=result,iterations=reviews),f)
     print('RESULT '+json.dumps(result,separators=(',',':')))
