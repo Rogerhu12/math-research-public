@@ -1,0 +1,16 @@
+# One physical Green comparison on the two complete retained hemispheres
+
+The thirtieth radial step and the fifth global-pressure step both have the same registered central cylinder. Their physical caps differ. On each retained cap we solved the same real Dirichlet pole problem with equatorial trace zero and pole load \(2\pi\). Each physical mesh used 270593 vertices and 540928 triangles. The thirtieth radial state is the original artifact 16124585681, and the global-pressure state is the original artifact 16125058833. Both were restored and checked by their independent byte lengths and SHA-256 digests.
+
+| Full upper cap | Area | \(2\pi A-\int L_h^2\) | \(\int(F_h A'_h-L_h^2)\) | Positive price divided by \(2\pi A\) |
+|---|---:|---:|---:|---:|
+| 30 radial steps | 94.6594121595 | 2.9531739633 | 2.9934475044 | .00503301210 |
+| 26 joint and 5 global-pressure steps | 95.0514224620 | 3.0939570890 | 3.1301423337 | .00524113803 |
+
+For a discrete level of the computed Green function \(u_h\), \(L_h\) is its physical length, \(F_h=\int|\nabla u_h|\,dl\), and \(A'_h=\int |\nabla u_h|^{-1}\,dl\). On an exact Green solution the flux is constant \(2\pi\). The two columns differ for a finite-element solution. Each model in the table refers to its delivered piecewise planar world surface. Neither column is an interval enclosure for the continuous material surface. The lower number in this independent comparison belongs to the 30-step radial branch.
+
+For each sorted triangle with nodal levels \(a\le b\le c\), its intersection length is affine on \([a,b]\) and \([b,c]\), with maximum at \(b\). Both weighted integrals on that triangle multiply the length by the constant physical gradient norm or its reciprocal. Directly adding slopes across nearly coincident angular levels risks severe cancellation. Instead the implementation decomposes each nodal interval into maximal aligned dyadic blocks, adds nonnegative values at the two block endpoints, and propagates them by midpoint interpolation. On each of the 270337 resulting intervals the three total functions are affine, so the products have exact polynomial integration formulas. This removes level quadrature error for the chosen PL data. Floating-point arithmetic, finite physical faces and the discrete Green solve still contribute error.
+
+The recovered coarea areas differ from the direct triangle sums by \(1.43\times10^{-14}\) and zero. Both cases had zero constant-face area and zero area at negative levels. Their computed boundary fluxes were 6.28318527652 and 6.28318528216. Between levels .4 and 1.0 the contributions to the two positive prices were 1.18396658 and 1.17782075. Between 1.0 and 2.0 they were .72786340 and .90267542. These layers extend well beyond the immediate pole neighborhood.
+
+The source is pinned at b71d65eb0eca6336dd8bb87aecda0ab522289a07. The successful run 47972382652, job 147161401097, wrote both Green functions, the physical meshes, all interval endpoints and all three level integrals to artifact 16128897181, 39788895 bytes, SHA-256 2d3e566cbe2628fb89558dd3c82de475025bdfe8888bb1359bd1ed683b617c84. [Native receipt](https://github.com/Rogerhu12/math-research-public/actions/runs/47972382652) · [Continuous Green criterion](R940-a-single-hemisphere-Green-function-prices-the-entire-circle-action-and-yields-a-physical-negative-stress-direction.md).
