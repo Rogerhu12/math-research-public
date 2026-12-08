@@ -26,10 +26,9 @@
 
 [修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)严证全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册共g误>.16799987。[自由张量三真步](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)48024735355 的97时及三维细化对数峰 .194640→.185811，平衡相对误 .183645；65时几何余+.001055、标幅3.99981，新物全时管未证。[固定度量的整物与材料更新](results/R940-a-finite-ambient-update-contracts-every-time-gram-to-one-frozen-torus-metric-at-selected-moving-material-points.md)和[全部时段筛选](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)从同一实际3步场继续。固定g精化仍开。
 
-## D cap　Bour 闭环的物形与度量
+## D cap　Bour 闭环的全局共同度量
 
-[原固定正宽闭体](results/R940-the-hard-bour-shape-operator-and-both-balanced-shoulders-pass-through-the-full-pitch-interval-and-a-fixed-positive-collar-gives-a-thick-closed-torus.md)已严证 reach≥.267015、D₀<2.67003、δmat>.3185568D₀、δE>.179，软区共同g待解。[三族变半径母](results/R940-three-equal-area-bour-return-families-have-disjoint-length-windows-for-one-fixed-meridian-homology-class.md)由经圈同调长度排除。另一个[双守恒物](results/R940-all-meridian-lengths-and-total-area-have-independent-physical-controls-on-a-hard-preserving-bour-return.md)17态面积/周长过而κD₀/10=1.126。
-[以真实等速C为轴的新完整管](results/R940-tubular-surfaces-about-unoffset-material-bour-curves-have-one-exact-axis-speed-and-two-explicit-metric-coefficients-for-nonround-sections.md)经31步在41相×640站测中心管比例.108845，整圆壁δmat=.353077D、δE≥.15906、κD₀/10=.91801。独立13态非圆支撑的真实双守恒及材料图令log1.32557→.98606，κD₀/10≤.91351，但末两签宏.26541D。新全轴有向检验与保宏后继在做，完整共同g仍待付。
+[新未偏置轴及非圆族](results/R940-the-new-unoffset-equal-speed-bour-torus-has-strict-global-thickness-and-two-certified-marked-branches-and-survives-a-fixed-nonround-equal-area-perturbation.md)全时轴reach≥.586，真圆管reach>.26742220、初D₀<2.62284090、δmat>.35256034D₀、δE>.15500969。固定正幅非圆族保r=.264、宏>.34D及δE>.15，相对Moser固定两签标后全域面积形式精确同一；余两度量分量待闭。[较大非圆实物](results/R940-tubular-surfaces-about-unoffset-material-bour-curves-have-one-exact-axis-speed-and-two-explicit-metric-coefficients-for-nonround-sections.md)五个保双签整时步后，独立73时pair-log .874366、单一均值g的log .550493，49时κD₀/10≤.91120、宏.35350D、δE≥.16559；两无关网的内蕴周期差.0335120。续放真实空间轴消两周期/全密度。早先[另一正宽硬带族](results/R940-the-hard-bour-shape-operator-and-both-balanced-shoulders-pass-through-the-full-pitch-interval-and-a-fixed-positive-collar-gives-a-thick-closed-torus.md)原严格全管保留，三变R母均退。
 
 ## 共同完成门
 
