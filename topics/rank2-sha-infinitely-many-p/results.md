@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1338（原比值的负有限部及正负素数幂读数）**。从同一真实第一壳证明负整数有限部、互补角分量的相反 Taylor 系数和正幂端点积分都读取原算术比值。三种参考最终非零，全部归一与极限误差严格；跨素数原分子非零仍开。[完整证明](results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md)。
+
 - **R1337（同一 Rankin 单位的两条塔及三个全局二阶类）**。真实椭圆单位全塔给有限角色的两个异常导数；已证的 Mazur–Rubin–Sano 公式进一步给三个实际全局二阶类，构成三维单位空间的一组基并合回原 graph 单位。原秩二扭分支的首导仍须另证。[完整证明](results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
 
 - **R1336（完整两位 Heegner 留数在固定覆盖上的最高系数）**。保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。[完整证明](results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md)。
