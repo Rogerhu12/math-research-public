@@ -90,3 +90,11 @@
 - [本点完整Gauss源响应](notes/2026-12-08-e68bc6c3-R608-actual-source-resolvent.md)，e8be3ef1：R607全355实际raw/gauges在R608逆下H1⊕R²<2.528155e−7，componentwise法<1.543589e−7；两帽L经真Jac回添，余费<2.117e−12。未当全角强8jet。
 - [两实际点完整参数列](notes/2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)，009daf9a：两点各自X=.015真实annulus、两极/mean下η16三槽<(1.934144,0,188.511489)，ξ<(.216998,.025817,.275796)，κ<66；北全polarη<.000034432437，南η/两端ξ/直接gauges为零。
 - [R607全负带真实Gauss积分](notes/2026-12-08-e68bc6c3-R607-time-integrated-negative-gauss-residual.md)，6df689c1/7d4f0c03：12877物理片、所有窄袖、真双根齐保。权1+dS^−1/2+dN^−1/2下全F实/X=.0027/.0054<3.614119e−7/3.786329e−7/4.151977e−7，.0027上物理θ导积分<.000461331；仅新消费者复用原tape。
+
+
+### 同场转向数据、phase附行与完整正翼（14:10 UTC）
+
+- [R611](results/R611-material-weyl-reads-at-the-two-physical-turning-circles.md)，205e61f1：两实际点分别保真turn读出，C=R_S M_cut⁻¹K_N；真实P6点读及无限径泡在原元内部，不用邻节点替代。714端口两端Loewner给实际矩阵计算接口，尚未评全部矩元；P/Q与全域覆盖单独付。
+- [R612](results/R612-the-signed-phase-and-both-turning-symbols-at-the-explicit-rotation-lock.md)，3bc39fff：同R607真实b∈(.69447969872,.70523388664)，所有整数j·chord>.5714555；双root q/V及A/D/mean/diff四导全表保真P6和有限部。新[正领Taylor](notes/2026-12-08-e68bc6c3-R607-positive-collar-rates.md)c2d9e3ae及[ψ三导](notes/2026-12-08-e68bc6c3-R607-curvature-label-derivatives.md)29bdbf27同场完成，不能将Taylor二次余混作窄层普通二阶sup。
+- [R613](results/R613-a-root-localized-control-for-the-complete-meridional-phase-system.md)，b9ca6fa1/exact008f8420：真实北root内紧支径向metric新列、ε=2^-54，闭同R608完整355/连续径/ηκ/两真帽/gauges加真实phase均值；Schur>5.27e−10 cycles、全逆<4.68e21。这个列不同原d₁，不直接满足强非线性预算，也不许可最终等距族改变固定g。
+- [R614](results/R614-complete-positive-cap-coercivity-at-the-explicit-rotation-lock.md)，31ef8dc2：同R607两全正翼真实zero-turn coercivity，全部角/mean/径和真窄Hss/L保；绝对Riccati余>.002753838/.002776110。正径f与logslopes保原值，Robin≥−1.718871459/−1.398097889，C²极缝使raw=natural；补齐R611本点true-turn C⁻¹条件。全角无权H1不与turn退化能量混同。新消费者48075957226/art16175171032只读既有R608tape。
