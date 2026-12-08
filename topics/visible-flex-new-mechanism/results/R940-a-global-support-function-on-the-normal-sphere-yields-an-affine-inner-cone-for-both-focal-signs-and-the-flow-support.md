@@ -60,3 +60,41 @@ $$
    \Gamma^\alpha_{\beta\gamma}(h)(\psi)\partial_i\psi^\beta\partial_j\psi^\gamma .
 $$
 The right side is continuous. Each first derivative thus has continuous weak gradient and is $C^1$, proving the assertion. This is a spatial regularity statement at an attained exact target; it gives no time regularity or attainment from approximate Gram inequalities. For a strict approximate inequality, the alternative is to smooth the $C^1$ registration on the unchanged $C^2$ image in the $C^1$ topology, relative to any compatible prescribed open subcollar, and account for the resulting metric error.
+
+
+### Parallel tangent planes at different heights
+
+The normal variable alone acts identically on all material points with the same normal. More freedom is available on the space of oriented affine planes. With $h=F\cdot N$ and $p=F-hN$, take a smooth function $w(n,h)$ and define
+$$
+ Y=F+wN+\nabla_n w+w_h p .
+$$
+The spherical derivatives in this formula hold the scalar height fixed. Along the original surface $dh=p\cdot dN$. The differential of the displayed position is tangent and is exactly
+$$
+ dY=[(1+w_h)I+CB]\,dF,\qquad
+ C=\nabla_n^2w+(w-hw_h)I+\nabla_n w_h\otimes p+p\otimes\nabla_n w_h+w_{hh}p\otimes p .
+$$
+Indeed differentiating $\Phi n+\nabla_n\Phi+\Phi_h p$ with $\Phi=h+w$ cancels its normal part by $dh=p\cdot dN$. In the tangent part $dp$ contributes $dF-h\,dN$, and the remaining terms give $C$. This matrix is symmetric without any condition on the old principal curvatures. The earlier affine sufficient focal inequality becomes
+$$
+ I+2w_h I+BC+CB-r^2B^2\succeq0 .
+$$
+The omitted positive square is $(w_hI+CB)^T(w_hI+CB)$. As before this inequality implies positivity of the symmetric part of the actual tangent map. The diameter and the original-normal offset support use the actual $Y$. The resulting image has the same $C^2$ graph regularity as the ordinary normal-sphere construction. The support of $w$ in the space of planes must avoid the actual protected contact set. For the two hemispheres one may use reflected functions separately provided their changes vanish on an open product collar. This distinguishes a point of the free upper cap from a reflected lower normal even before varying the tangent-plane height.
+
+There is a useful explicit height relative to the closed waist. Write $h_\Gamma(n_h)=\max_{\Gamma}\Gamma\cdot n_h$, take $y_*=h_0+Z/2$ on the upper shoulder, and put $\delta=h-h_\Gamma(n_h)-y_* n_y$. Use the estimates and notation of the [full ideal shoulder](R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md). Since $V_y\ge1-\beta^2/2>0$ and the meridional coefficient in the signed second form is nonpositive (the meridional entry denoted $n$ in that result), the outward $\nu_y$ is bounded above by $\tau^2/2$. Its magnitude is at most $\delta_y$. The horizontal normal deviates from its initial direction by angle at most $\arcsin(\delta_N/|\nu_h|)$, with positive cosine. At initial arclength $x$, the deficit
+$$
+ 0\le h_\Gamma(\nu_h)-\Gamma(x)\cdot\nu_h
+ \le |\nu_h|\,[1-\cos(\arcsin(\delta_N/|\nu_h|))]/\kappa_{\min}
+$$
+follows by integrating the tangent of the convex curve in its normal-angle parameter, whose radius of curvature is at most $1/\kappa_{\min}$. Writing $b$ for this upper bound and $c=\delta_X+Z\delta_y/2$, the complete shoulder obeys $-b-c\le\delta\le c$. In particular $-.13<\delta<.06$ and $\nu_y<.000075$ for the cited $.45$ law and curvature floor. The literal cylindrical wall has $\nu_y=0$ and $\delta=0$.
+
+For a mode $w=f(n)g(\delta)$ let $S=h_\Gamma(n_h)+y_*n_y$, $a$ be its support point at height $y_*$, and $v=F-a-\delta n$. On a cap bounded away from vertical normals write $C_S=(\kappa_\Gamma|n_h|)^{-1}T_\Gamma\otimes T_\Gamma$ and $C_f=\nabla_n^2 f+fI$. Then
+$$
+ Y-F=g(fn+\nabla f)+fg'v,\quad w_h=fg',\qquad
+ C=g C_f-fg'(C_S+\delta I)+g'(\nabla f\otimes v+v\otimes\nabla f)+f g''v\otimes v .
+$$
+This follows from differentiating the support point of the horizontal strictly convex curve. A compact height bump wholly outside $[-.13,.06]$, or an upper signed normal cap supported above its proven positive bound, leaves the stated mathematical Cauchy shoulder unchanged. For any replacement by an interpolated physical shoulder, the heights and normals of that replacement must be checked separately.
+
+### Measured effect and limit of the normal-only controls
+
+On the stored thirty-second sphere, a nonzero signed curvature derivative $.0934378743$ agreed with independent differences to $4.21\,10^{-13}$. Of 27424 sampled focal violations on 110336 stations, the 175 ordinary normal caps covered 16642. The maximum sampled $r|\kappa|$ outside their supports was 1.08367832. Six true support-field changes lowered the maximum from 1.08461800 to 1.08428138. The final registered log Gram error is .24556634 and $2\max |Y|=9.5401919654$. The determinant of the full tangent map stayed at least .9483479 on the final mesh. The original closed sphere has thus changed; its complete reach and common metric remain open. The final Gram figures use the displayed normal correspondence. A smooth positive-ray registration would require a separate evaluation.
+
+Native **48172101584**, job **147852454742**, 42.83 seconds, source **c046bfcc0de16b0b4c941c1662866fd8529aaf97**, blob **5fc0073a1eee47b31daf119d99eee3c392e0e632**, trigger **0e757ed1ed6c9c679ee968c8d44cd4953334231e**. Artifact **16221923579**, 6878 bytes, SHA-256 **458c710764672211490069d00eaf084ec881cd6b28213f4fe18f34c3cf6d0b7f** has the six-step endpoint and the exact centers, radii and coefficients. The oriented-plane extension takes this endpoint as its physical parent.
