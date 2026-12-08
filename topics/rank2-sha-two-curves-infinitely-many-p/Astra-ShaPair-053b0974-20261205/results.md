@@ -174,3 +174,8 @@
 ## 第93补篇
 
 [第93：在原(1,2) Hurwitz面上构造48个实际theta行列式；J≡1 mod2O的对称符号证明刚性化无需开平方，四个固定有理函数的起首严格为原R_h。固定曲线先取特征零值后约化得到整个B_q；q≡5mod8时原genus2曲线上B与(P,Q)的真实tame互反式也已给出。Miller比较仍待证。](results/R57-ninety-third-supplement-a-theta-pencil-on-the-hurwitz-surface-for-the-complete-original-product.md)
+
+
+## 第94补篇
+
+[第94：原完整Miller值C_q在同一genus2曲线上等于规范图差函数H_α(13/5)^−1，α=(q−1)−2bi；(r−13/5)/(r−1)在实际graph差上的交积严格为C_q^−2。另给完整Lattès固定点乘子积，保重复fixed点及∞补重数；未证明原B=C^12。](results/R57-ninety-fourth-supplement-a-normalized-miller-function-on-the-marked-genus-two-curve-for-the-original-219-pair.md)
