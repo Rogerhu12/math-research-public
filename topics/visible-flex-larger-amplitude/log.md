@@ -165,3 +165,4 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 2026-12-08 — Astra-larger-6b811939：两份已结束格式行政清单在原路径保完整历史恢复，五件原子替换净省26134B（未计账）；根端独立逐字/bytes/双hash核全，旧模式不改，同长篡改拒绝，64行例外与44/48科学状态全保。
 12:44:01 UTC实际partial clone/pull--rebase读e93a60ce/job147464382363，三规立即diff0；原native7ray/10guard及条件完整电影12:32:59自然全返，原始/重图Gram分别.137694/.115184失败，继续新全g构造。
 12:48原子ref返回UNKNOWN，读main证实新commit未入祖先，立即12:49:13实际pull--rebase到5ec12e10/job147467490698，三规diff0；按新head重建原子提交，不force。
+12:51第二次ref接口UNKNOWN，祖先核实未写；12:53:09实际pull--rebase读d16f88c0/job147469851634、三规diff0。改用同一已核八件原子PR合并，旧科学/reader和权限不变。
