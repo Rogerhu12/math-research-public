@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1435（两固定四元数旧表及同一原principal数位的联合分布）**。对原 B3∞、B2∞ 两张固定 old 表和同一环类参数，在任意惯素趋无穷、任意导子深度上证明各实际 norm 属中的乘积 Brandt 分布；对深度至少二，真实 s/p^{d−1} 也与两表联合均匀。用 ALMW8.1 与 EL1.8 的原一般假设，补固定 old coset、7处无限水平、混合与 circle 常数项。原整一阶和仅得 o((p+1)N²)，原导数精确消零所迫 N 整除仍未被排除。[完整证明](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)。
+
 - **R1434（真实Hamilton首层周期的单位傅里叶支撑在惯素中依密度趋无穷）**。对固定任意阈值 d，在惯素中相对密度一的集合上，f3、f1 与 f1−f5+f3 各真实首层完整表均有多于 d 个物理 p-unit 傅里叶系数，并有阶不除任给固定数的单位角色。证明用同一表示的真实旋转单位差、固定增水平 Brandt 计数、私有素理想上的独立 Kummer 条件和有限值表的可逆递推；f3 的系数已付清整个 old 字符，是真 primitive 中央周期。第三个向量的整个 principal 级数恒零，故此结论明确不能替代原零角首导的无穷非零。[完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)。
 
 - **R1433（Hamilton真奇邻的完整单一秩一矩与两条严格中央导数证书）**。原2/3/5全部旧谱经全球ω及δ后恰只剩Ω*=η60；严格证E5、E18000解析秩一，并与R1427原primitive商比较，证明所有充分大好惯素的完整未投影奇矩非零。正密度norm2p有理邻步给原偶矩的精确两支Busemann/Möbius核；原核的无穷非零仍未证。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。

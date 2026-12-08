@@ -25,3 +25,9 @@ R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位�
 原生终端最近成功 pull 为 18:44:22 UTC、296b50caa89c9019ee1892342dc81396011824df；18:50 后反复离线，19:05 与 19:15 前后的重试仍报连接 502。当前用允许的小文本接口保存完整源稿及状态，并用既有 Git 工作流实际部分克隆、pull 和正常 push；API GET/保存不冒充 pull。原生 clone 路径为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717，恢复后先实际 pull 并只读 README 差异。每小时实际 pull 的下一截止为 20:13:18 UTC；若仍离线，登记脚本已有 sync_only 请求模式可继续真实同步。
 
 私有仓库 QUEUE 的本课题状态已是本会话“进行中”，未改为完成。只由根改共享文档；子代理仅在给定唯一窗口保存独立完整源稿。
+
+### R1435：两固定四元数旧表及同一原principal数位的联合分布
+
+对原 B3∞、B2∞ 两张固定 old 表和同一环类参数，在任意惯素趋无穷、任意导子深度上证明各实际 norm 属中的乘积 Brandt 分布；对深度至少二，真实 s/p^{d−1} 也与两表联合均匀。用 ALMW8.1 与 EL1.8 的原一般假设，补固定 old coset、7处无限水平、混合与 circle 常数项。原整一阶和仅得 o((p+1)N²)，原导数精确消零所迫 N 整除仍未被排除。[完整证明](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)。
+
+实际同步：2026-12-08 19:27:53 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **650deeadd067988e1603ef0ac8e3e0d3aa401e08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
