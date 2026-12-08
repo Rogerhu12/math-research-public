@@ -278,3 +278,5 @@
 - 75段物理四次环面族已在同一闭物上严格满足全时两标记共形周期、相同总面积、完整嵌入、reach≥.266501≥D₀/10、两材料运动及像运动。31499个精确变换后焦根经193077次访问全部封闭，原107段远双法弦已过。仍欠逐材共同g；独立12步变形的真实三Gram半径.46867756。 [全管定理](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)、[真实三Gram](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)。
 
 - 第20真物新冻结g在8213有向盒满足整纬圈和长度6.20实弱座Codazzi窗，|K|<.296288，半面积104.6452–104.7461。两网四密度范数.115313/.283758/.110096/.236749；已证门不推出该g可实现。[整径证明、真实参数与圆柱延长](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)。
+
+- **已证明（实际19步完整Cartesian核）**：[两号焦矩阵、单正定流支撑与点球的连续覆盖](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)，|q|≤.9两帽12192叶/0余；同份新ρ由独立严格K见证排除，外环与腰仍欠。

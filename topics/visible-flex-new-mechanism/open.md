@@ -6,22 +6,20 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：真实第19步已修完整离散几何，继续共同g与连续法管
+## A root：实际19步中央核已连续证明，接全通量合格新g
 
-旧源/参数/回执沿[前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)保留；只接真实末物，不重旧锥/PDE。裸S¹恒像，δE仍须原R300座凹片运动。
+**[joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)** 48055523408/J147439902569（99fd2069；83feb4f2/91c9fb19）：α1/2真接受，1437590足V→3.15e−15，d9.529040832/r.9539040832，log.1317516473/Gram.1396268547；21333工作/2716接触。真Q64全域σmin>.0161275、0余，参数0b2d3e19/Q身份43f85101，不能用旧Q界。art16184655746/476330559B/9030326c…。
 
-**[实际joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)** 48055523408/J147439902569（99fd2069；83feb4f2/91c9fb19）真正接受α1/2：1437590足V .0267041→3.15e−15，d9.529040832/r.9539040832，log .1317516473/Gram .1396268547；焦内余.00054468，21333工作/2716接触。新Q64全域σmin>.0161275，0未决，参数0b2d3e19…、Q身份43f85101…；不能复用旧Q下界。art16184655746/476330559B/9030326c…；新SPD diag[30545,148552,2966631]/2²⁰，有限支撑.0927591。新ρ也改变，旧目标曲率结论不直接迁移。
+**[完整Cartesian核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)** 48103824250/J147610004365（56b7f1f5；e463ea0a）：真实物形不变，|q|≤.9两帽21928访问/12192叶/0余；两号焦矩阵严格正、A流支撑>.0368696、点球余>1.31216e−5。art16187353292/469750B/ec744adb。外环/闭腰尚欠，未冒全reach；481005仅缺flint，补依赖前0科学循环。
 
-[旧g径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)48080142371只排原18步g/r，非C⁰ ppm否证。[实际新径g](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md)48084461965（6b1a6637/35116360）7261盒0余、|K|≤1.081242047；未改物形，接新物须重价。原18步Q64纯细分48054264739全逆已付，19步Q已真正改变。
+同份19新ρ已另严得K<−249.787，故旧18障碍不偷移而新g确退。[旧36/24曲率合格g仍被弱弧Codazzi排除](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。48090461663科学步仍pending时已16:16核准取消，终态cancelled。下一在19真实Q上重价[global新径规](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)及e=.012真产品领；不重LP/PDE/旧足。
 
-现有原生输入各自保留：
-- 48062062007/J147462406830（210046c7；a4e31595/d75c02e2）：完整18父固定SPD的向量共同步；48064391640（2c5dda70；a708f6fa/18a9a60c）只待其返，再加128局部物理银行。
-- 48072881110/J147500103466（0fe31b46；a5e69c62/14aceca6）：固定g显式恢复，单列恢复步，保存真实KD耗时，15:52仍科学中。
-- 48075663620/J147509845800（7f25ef4c；da87167e/02e95828/dde5de90）：1156真指数流＋Q64/ρ，先几何恢复后共同步，腰固定子族。
-- 48090461663/J147562378896（e5ea7704；f8ed449b/d4a13ea4）：只待480728，核Q32后接已证Q64/新ρ，真步先全径Arb再原实体门。
-- [整域两喷门](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)已证明；48098749148（b716f835）先接480728真系数封完整Cartesian核，外环/腰另欠，不冒全reach。将以实际19步另接，不回放旧步。
+其余实际分支：
+- [48062062007](notes/2026-12-08-the-complete-positive-flow-direction-retains-the-eighteenth-parent-after-ten-failed-geometry-trials.md)十试全拒、0新步，原18保留，21145工作/2736接触；art16186486582/41c0f359。48064391640（2c5dda70）只接此真返加128物理银行。
+- 48072881110/J147500103466（0fe31b46；a5e69c62/14aceca6）显式固定g恢复；48098749148（b716f835）只待其真系数做同一核证明。
+- 48075663620/J147509845800（7f25ef4c；da87167e/02e95828/dde5de90）1156指数流＋Q64，先修物理再共同步，返回只认真实门；其旧ρ仍要换。
 
-共同欠同一完整g、连续裸管、同相双宏及冻结精化；Hopf/旧40步等历史均沿前H与索引，不重做已登记结论。
+[整域两喷门](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)已证；共同欠完整固定g、外环/腰全管、原R300座凹片同相双宏及冻结精化。源/旧结论沿[前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)保留，不重做。
 
 ## B global：同一冻结物上的完整Green和互补流
 
