@@ -51,3 +51,9 @@
 实际同步：2026-12-08 17:39:53 UTC，原生部分克隆实际执行 git pull --rebase origin main；已读 origin/main **f86d3c996c6075aabf2d44acf430453d0a5675e0**，根 README 与本课题 README 相对前次已读提交 diff 均为空。
 
 实际同步：2026-12-08 17:40:04 UTC，原生部分克隆实际执行 git pull --rebase origin main；已读 origin/main **80e31894d1a4564ff548623fd2eb072fc3ca85d6**，根 README 与本课题 README 相对前次已读提交 diff 均为空。
+
+### R1430：同一完整奇邻向量的两个秩一分量与原对数总矩非零
+
+已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[完整证明](results/R1430-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。
+
+实际同步：2026-12-08 17:40:15 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **68c9d5de4688a6dde1a49135d937a64edff61a87**；相对前次已读提交，根 README 与本课题 README diff 均为空。

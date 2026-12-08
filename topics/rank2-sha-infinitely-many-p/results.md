@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1430（同一完整奇邻向量的两个秩一分量与原对数总矩非零）**。已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[完整证明](results/R1430-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。
+
 - **R1429（实际两周期的未平方相对符号与无抵消定理）**。已证在 12|n 的完整适用区间内，实际两周期满足未平方交叉恒等式，参考比为 1 mod p；同号和无抵消，且各自估值之两倍等于原秩二对角值估值。无穷多 p 的估值恰为二仍未证。[完整证明](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)。
 
 - **R1428（原始三线性参考单位与实际两周期的精确相对中心值）**。构造固定原始秩零参考，在整个 t 区间给出确定单位同余；以一般 Ichino 公式保留真实退化因子和完整周期，精确比较原两周期的平方。正文已修正特殊经典层级定理的适用范围。[完整证明](results/R1428-a-primitive-trilinear-reference-unit-and-exact-relative-central-values.md)。
