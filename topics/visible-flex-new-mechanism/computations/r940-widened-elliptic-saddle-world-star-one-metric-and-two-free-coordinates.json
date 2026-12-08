@@ -1,0 +1,26 @@
+{
+  "source_blobs": {
+    "disks.py": "4d8d2d63c8da52e4434a095c0eaef3d23afcdfed",
+    "fit.py": "8e333ed5ddfffcbc7fd9064470ddee472168c68d",
+    "common.py": "9c746f847f9609ce0f6557aaa91a7c459cb7cfd7",
+    "tensor.py": "9e91009af970367a7765d3eb4c374f6eef01d11a",
+    "capsule.py": "a679f066320af8b4a4ce50a5f086a75be5790fdb",
+    "star.py": "487bd4a8009ff4c14a64f3430601a444fb4cd596",
+    "whole.py": "0cabd93eafcd8b8d3d1edb13a6f6be36ddcae378"
+  },
+  "widened_hard_width": 0.3,
+  "collar_range": [
+    1,
+    1.06
+  ],
+  "case_log_ratio": [
+    -1.4,
+    2
+  ],
+  "current_mean_work_knots": 6,
+  "independent_times": 11,
+  "geometry_steps": 65,
+  "registration_steps": 55,
+  "all_path_separator": "Every marked path crosses the complete intermediate circle on a prolate spheroid with the two true material marks as foci. Its full focal sum is greater than 4.12 for all times.",
+  "shape": "Positive radius entire sphere. Free radial log height plus a genuinely variable two-coordinate material registration. The registration scales its complete time-Bezier hull to keep the map globally injective."
+}
