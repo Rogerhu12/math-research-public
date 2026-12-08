@@ -98,3 +98,6 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 - **R593 已证明**：[同一P46实际根的完整两帽及双向混块](results/R593-complete-physical-caps-at-the-forty-seven-mode-root.md)（2af0a6ae、b84bd7e6）。新全正form/两正领/根四导/真labels/全零中转及ε1e−8真握齐付，J2^42/46双帽和<.017336910/.006880150。新16阶径向列、九个低cut与H2^42真实混块另齐付；J32768全帽和<85.416512781、混和<.936995127。只复用确含当前metric/root的uniform scalar箱，未搬P24完整算子。
 - **R594 已证明**：[同一P46根的完整无限匹配压缩](results/R594-the-infinite-matching-compression-at-the-forty-seven-mode-rotation-root.md)（ca994a06）。全部中转、两真帽、北伴随和真mixed价在五块12权层内，剩36,657绝对频率、高逆<4.979874、余>.26252399。真正有限Schur和材料/迹范数接口、完整非线性族继续。
+
+
+- [R595](results/R595-the-complete-nonlinear-output-flow-at-the-forty-seven-mode-root.md)：同一原R590/P46点的完整全角输出流非线性价格，未借旧R501常数。输入物理角带.005→.00225，固定度量/联合metric实际material H1dual体二阶余<1.271e9 e²/1.514e10 e*²；真实原两端χ=0开领用分量式保Hss·Htt+Hst²，实C²半径.001下固定/联合系数<3000/46300，逐cell可用不同半径。原κ外源仿射；polar非线性、全逆和强源恢复仍须。主证9309da11、端部90e99e72。
