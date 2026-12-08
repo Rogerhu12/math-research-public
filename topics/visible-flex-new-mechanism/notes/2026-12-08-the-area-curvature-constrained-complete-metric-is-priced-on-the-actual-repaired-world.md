@@ -11,3 +11,7 @@
 它使开平领后的真实K为−λ²((A_f−A)/(2πR))²，值及前三导接恒常W。五次B样条的尾控制由这个四次多项式的确切blossom确定，其余W保全曲率约束。这样下一输入有可应用既有弱弧C²Cauchy筛的真负起始区；是否通过仍取实际同一g的返回值。
 
 源blobc060cee522186eb871130a232b137aaee4e480ea，配置790f359d38db43c79554df23145bb0d1fd1c4f78db925e1c752898f1431f6d92，科学6.99169秒。工件16201787505/970125B/SHA256ce47bf206280c7f4a9f00a5975ac51972111f764f2ee979fdfc7a8ca19bc2317，候选成员actual-area-coordinate-complete-metric-candidate.npz的SHA256为672b07a7dcca20111cb7b8966dc400ff1a87eb587bef9329bc191901ddba8011。真世界、材料图、钟、管半径和D均未改变，未重做旧世界优化或足搜索。
+
+## 已返回的新C²曲率质量严格门
+
+[全弱弧正曲率质量证](../results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)已用原工件W严排该binary目标支持reach≥.125，48139396151/J147736549560，零重新拟合；不依赖退化边唯一性。因而首正起始候选退役。正式精确依赖端点定义的Af/R与binary值间仍须按该文所列实际区间对应，不把未给区间的数积一致误当严格积分。后续55053572负起始g是不同目标，继续实际世界步。
