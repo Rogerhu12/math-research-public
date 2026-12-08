@@ -159,14 +159,17 @@ def main():
             if x<R-1e-6:
                 G=gg;layers=next_layers;accepted=True;break
         logs.append(dict(i=it,start=R,predicted=r.fun,degree_bound=float(L)*(1+1e-13),fd=err,trials=got,accepted=accepted))
+        np.savez_compressed(out/'incremental-cartesian-material-layer-checkpoint.npz',steps=[v for v,c in layers],controls=np.asarray([c for v,c in layers]),anchors=ac.z)
         print('canonical witness-fixed material update',logs[-1],flush=True)
         trust=min(.012,trust*1.12) if accepted else trust*.49
         if trust<.00015:break
     ht=np.unique(np.r_[wt0,(np.arange(69)+.267)/69])
     held=np.vstack([material((63,69),.214),ac.extra_points(.397,8)])
     for t in ht:world(t).oracle=True
-    parent,H0=price_all(value(wt0,pts0,[]),20)
-    if abs(parent['whole_table_primal_epsilon']-.4707100715937964)>1e-6:raise ArithmeticError(('independent true Cartesian field reproduction',parent))
+    before_G=value(wt0,pts0,[]);parent,H0=price_all(before_G,20)
+    Q0=np.linalg.inv(np.linalg.cholesky(known['target']));eig=np.linalg.eigvalsh(Q0@before_G@Q0.swapaxes(-1,-2))
+    replay_error=max(eig.max()-1,1-eig.min())
+    if abs(replay_error-.4707100715937964)>2e-8:raise ArithmeticError(('same physical field under the same stored tensor',replay_error))
     revised,H1=price_all(value(wt0,pts0,layers),20)
     before,H=price_all(value(ht,held,[]),20);after,H=price_all(value(ht,held,layers),20)
     jac=np.inf;anchorerr=0.
