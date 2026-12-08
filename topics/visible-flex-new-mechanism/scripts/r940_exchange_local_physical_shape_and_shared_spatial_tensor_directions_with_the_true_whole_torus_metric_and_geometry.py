@@ -159,7 +159,11 @@ def main(additional=None):
                     remaining=count,maximum_violation=float(worst),actual_linear_upper=float(e0+safe),
                     geometry_slack=float(np.min(rhs-M@x)),period_residual=float(np.max(abs(eq@x))))
         history.append(record);print('coupled sparse whole torus exchange',record,flush=True)
-        if retained is None or safe<retained[0]:retained=(safe,x.copy(),j)
+        if retained is None or safe<retained[0]:
+            retained=(safe,x.copy(),j)
+            np.savez_compressed(out/'lowest-actual-linear-cone-exchange-so-far.npz',
+                                direction=x,times=ts,shape=shape,e0=e0,upper=e0+safe,phase=j)
+        report(out,'actual-linear-cone-exchange-progress.json',history)
         if count==0:break
     safe,x,it=retained;pc=x[:off].reshape(nt,nw);dc=x[off:off+3*nc].reshape(3,nc).T
     cert=exact_positive(C+dc)
