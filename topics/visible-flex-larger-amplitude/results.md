@@ -31,3 +31,5 @@
 - [R1407 — 三段径向度量上存活圆扇的周期矛盾](results/R1407-a-surviving-circular-sector-excludes-the-unperturbed-three-step-waist.md)：光程<.21而半窗>.45，R382迫19/8环境周转不闭，严格排此e=0腰的周期C²正延拓；径g正则，有限非零输入继续。
 
 - [R1408 — 冻结三重接收体的第三Codazzi矩排除](results/R1408-the-third-codazzi-moment-excludes-the-frozen-threefold-receiver.md)：原两帽强迫C<2.07，所需矩超过全域容量>.340203198；完整13阶段冷源与112bit核，改变真实外环/g的路线仍开。
+
+- [R1409 — 全闭体四分相位的精确环境商与极帽曲率预算](results/R1409-the-exact-whole-surface-material-quarter-turn.md)：真嵌入三镜双体的全纬O(3)/平移商、原直径及网覆盖界；共同径g正则极给Duhamel材料位移限制。保留整体存在与像变责任。
