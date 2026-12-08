@@ -77,3 +77,8 @@
 16:24 UTC原生pwd仍报所选环境不可用，继续根规则8的文本及actual-pull后备；下一实际pull不迟于16:46:29 UTC。
 root待全文审rotation27025；height推进任p惯性，kummer推进两W主理想积；主线仍串行，未审不预计。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-local-criterion-for-exact-unmarked-cm-torsion-and-complementary-original-primes.md完整证明及五表同步。
+七个h=1、w=2真实Cartan域的任意原p>37：存在同域有理CM二扭与E[p]全线性同构，当且仅当U=1、奇四次接触支撑V|disc k，且原三分线多项式在每个k_v(v|2)的未歧12次扩张全裂、原二挠多项式在每个v|3的未歧6次扩张全裂。该残余条件等价同一A的完整E[m]≈A[m] iff m|原pole阶gcd N，含原p真实good及全部小素层。若p≡5(12)且另有任何真s≡1(3)，无需s域预设，自动得此全层结论且全部真商域相同；另任真s≡1(4)给实际ν⁶=χ_{K_s}|G_k，p≡7(12)时比较iff K_s=k，异域迫真实D8及(u,−v)分裂。有限局部判据失败不等于原p被排，仍无绝对N界。
+核验：root与global完整19219字符；根再核R294全文、containment及旧全层的每个同余/61阈值，4√353<41·3保全辅助小素，有限wild惯性、两原素自身处和D8杯积逐项付清。
+实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
