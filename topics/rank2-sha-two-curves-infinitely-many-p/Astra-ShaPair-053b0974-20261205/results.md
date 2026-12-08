@@ -254,3 +254,8 @@
 ## 第109补篇
 
 [第109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。](results/R57-one-hundred-ninth-supplement-the-order-of-the-complete-four-colour-product-on-the-original-auxiliary-primes.md)
+
+
+## 第110补篇
+
+[第110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。](results/R57-one-hundred-tenth-supplement-the-two-coherent-hilbert-genus-averages-for-the-original-four-colour-coefficient.md)

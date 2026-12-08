@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108待补实际提交号，更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108评论7527337316、109评论待补；110待补实际提交号，更早见归档。
 
 ## 文献和来源
 
@@ -28,7 +28,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 提交5f0c9c378453ac30097d015f201b6e6a7917a194。
 
-109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 本提交。
+109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 提交296b50caa89c9019ee1892342dc81396011824df。
+
+110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -40,8 +42,8 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 source43 Actions与native44两库实际pull均已成功，完整日志已读。执行器再次离线后18:37恢复，原临时目录失去；已重建两库partial checkout并实际pull，source45三规则blob仍无变、树clean。[source45回执](notes/native-source-restoration45-and-the-ordinary-study-comparison-20261208.md)。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
 
-- public_read_commit: 25d985591230da8d7920f6e7af47105764e5cb03
-- public_pull_observed_utc: 2026-12-08 18:44:10 UTC
+- public_read_commit: 8ef11c2c37b0d7cfe1c9221b588cf3968b4df6d6
+- public_pull_observed_utc: 2026-12-08 18:49:58 UTC
 - private_read_commit: e99b0774bba73c044af7a502202fcd5f886de924
 - private_pull_observed_utc: 2026-12-08 18:42:14 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
@@ -57,3 +59,5 @@ Native publication pull receipts: [notes/native-publication-107-pull-receipts-20
 Native publication pull receipts: [notes/native-publication-108-pull-receipts-20261208.md](notes/native-publication-108-pull-receipts-20261208.md).
 
 Native publication pull receipts: [notes/native-publication-109-pull-receipts-20261208.md](notes/native-publication-109-pull-receipts-20261208.md).
+
+Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
