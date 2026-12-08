@@ -15,7 +15,7 @@
 [旧连接环](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)已严退。B全圈负肩取λ=.12。第38→43物的[有向切平面](results/R940-a-global-support-function-on-the-normal-sphere-yields-an-affine-inner-cone-for-both-focal-signs-and-the-flow-support.md)焦1.084281→1.083947。再用765个环境球在固定[正流球坐标](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md)真走10步，48177515208的110336站rκ=1.080771、固定三Gram log=.298782、2|X|=9.540039；球面二喷回拉误<9e−15，16640真腰钟误<2.2e−14。[全帽切向Killing消元](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)直接在第53实体上检真实世界负载，连续管和共同g均未证。[另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
 
 ## C exact jet extension
-[新弧的精确等内距与两幅](results/R940-the-released-torus-endpoints-have-exactly-equal-intrinsic-marker-distances-and-both-macroscopic-displacements.md)已证。实际二步物放标、卸掉人工剪切后，[25时共SPD谱峰 .215172，独立 .211175，弦差/2=2.919366](results/R940-an-invertible-material-map-and-two-freely-moving-physical-markers-reduce-the-actual-torus-common-metric-peak.md)。48177594168接同物完整两足/焦/初径/共g；48177592598单核初径和两端焦。全管与1ppm仍开。
+[实际第三步](results/R940-a-third-physical-torus-step-enforces-both-rolling-feet-and-reduces-the-registered-common-tensor-error.md)由两个真物理端和释放的标点续，25时峰 .215172→.189889，双标弦差/2=2.916220。已证[六层空间形变全时可逆](results/R940-every-spatial-world-map-in-the-three-step-released-torus-is-a-global-diffeomorphism-through-the-whole-time-interval.md)；49时同料谱/靶曲率原48179323042。全时所需管与1ppm仍开。
 
 ## D cap　Bour 闭环的全局共同度量
 

@@ -424,3 +424,5 @@
 - [The 53rd physical world in its fixed positive-orbit chart](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md) gives both true sphere derivatives and the literal waist clock. [The reduced tangent-clock energy](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md) tests the resulting whole caps with free interior material trajectories.
 
 - [整时共享正谐面积测度与实际局部物理变分](results/R940-one-common-positive-harmonic-area-measure-tests-the-entire-corrected-torus-path-and-local-world-controls-act-on-both-metric-cones.md)。93时同一正测度上界 $.001058266368$，17时实际3213个局部世界方向及51个周期面积返回分量已验。
+
+- [第三步真实双足约束与共同张量](results/R940-a-third-physical-torus-step-enforces-both-rolling-feet-and-reduces-the-registered-common-tensor-error.md)；[全时六场整空间可逆](results/R940-every-spatial-world-map-in-the-three-step-released-torus-is-a-global-diffeomorphism-through-the-whole-time-interval.md)。25时峰 .189889、六个整空间导数上界逐个小于 .727。
