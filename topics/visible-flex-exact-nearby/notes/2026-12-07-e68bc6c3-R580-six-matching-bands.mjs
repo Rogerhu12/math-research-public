@@ -2,7 +2,7 @@ import {I,U,Z,ONE,add,sub,mul,div,log,exp,sqrt,scale,toFloat} from './2026-12-06
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
 const max=(a,b)=>I(a)[1]>I(b)[1]?I(a):I(b),min=(a,b)=>I(a)[1]<I(b)[1]?I(a):I(b);
 import {graphTable,reflectedTable,weightedMass,primitivePrice} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
-const peel=process.argv.includes('--free-edge'),layered=peel||process.argv.includes('--layers');
+const centered=process.argv.includes('--retained-border'),peel=centered||process.argv.includes('--free-edge'),layered=peel||process.argv.includes('--layers');
 const split=layered||process.argv.includes('--two-primitives'),sharp=split||process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
 const powers=split?[14,15,19,26,42]:sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=split?[24576,57344,524288,67108864,2**42]:sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
@@ -24,10 +24,10 @@ function g(k){
  const value=D(split?min(v,primitivePrice(k)):v,k);greenCache.set(k,value);return value;
 }
 const edges=layered?[...Array.from({length:63},(_,i)=>4800+125*i),14000,16000,18000,22000,26000,32000,48000,90000]:split?Array.from({length:41},(_,i)=>7800+150*i):wide?[12500,13000,13500,13800,14000,14300,14600,14900,15200,15500,15800,16100,16500,17000,17500]:[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
-const k0=(a,m)=>Number((wide?636n:620n)*BigInt(a)/1000n)-m,delta=m=>min(sy,P(wide?'7e23':'3e22',exp(P(wide?'-.00362':'-.00231',m))));
+const k0=(a,m)=>Number((centered?7107n:wide?6360n:6200n)*BigInt(a)/10000n)-m,delta=m=>min(sy,P(wide?'7e23':'3e22',exp(P(wide?'-.00362':'-.00231',m))));
 const cs=new Map();function loss(a,m){
  const key=split?a+','+m:m;if(cs.has(key))return cs.get(key);
- const z=split?min(sy,A(P(layered?'1.705e11':'4.25e18',exp(P('-.00362',m))),P(layered?'8.522e18':'2e23',exp(P('-.00362',A(m,P('.304',a))))))):delta(m);
+ const z=split?min(sy,A(P(layered?'1.705e11':'4.25e18',exp(P(centered?'-.003732':'-.00362',m))),P(layered?'8.522e18':'2e23',exp(P(centered?'-.003732':'-.00362',A(m,P(centered?'.2293':'.304',a))))))):delta(m);
  cs.set(key,z);return z;
 }
 function oneFree(a,b){
@@ -43,9 +43,9 @@ function oneFree(a,b){
     for(const [g0,h] of prior) low=min(low,A(h,P(g0,e)));
     const gk=g(k);prior.push([gk,low]);const z=A(P(gk,im),low);rest=rest?min(z,rest):z;
    }
-   const K=Math.floor((.636*v-m)/1.364);if(K<1)continue;
-   const active=sub(P('.636',v),P('1.364',K)),near=sub(P('.94',v),P('1.06',K));if(active[0]<0n||near[0]<0n)continue;
-   const eps=min(Xh,P(32,A(P('1.705e11',exp(P('-.00362',active))),P('8.522e18',exp(P('-.00362',near))))));
+   const K=Math.floor(((centered?.7107:.636)*v-m)/(centered?1.2893:1.364));if(K<1)continue;
+   const active=sub(P(centered?'.7107':'.636',v),P(centered?'1.2893':'1.364',K)),near=sub(P('.94',v),P('1.06',K));if(active[0]<0n||near[0]<0n)continue;
+   const eps=min(Xh,P(32,A(P('1.705e11',exp(P(centered?'-.003732':'-.00362',active))),P('8.522e18',exp(P(centered?'-.003732':'-.00362',near))))));
    const r=D(1,3*K);err=A(err,P(sub(prev,r),eps));prev=r;
    free.push([A(P(Xh,r),err),A(D(P(Xh,Xh,r),2),P(Xh,err))]);
   }
@@ -54,6 +54,15 @@ function oneFree(a,b){
  }
  const left=prices(a),right=prices(b);
  return P(D(2,3),'1.000003',left.free.map(([h,c])=>A(c,P(h,right.rest))).reduce(min));
+}
+if(centered){
+ const asinh=x=>log(A(x,S(A(1,P(x,x))))),sinhc=x=>D(sub(exp(x),exp(P(-1,x))),P(2,x));
+ const c=I('.00380'),d=I('1.756'),small=D(P(2,c),A(1,d)),large=P(d,small);
+ const af=asinh(D(A('2.883','1.145'),'.558')),ah=asinh(D('.045531','.010295'));
+ if(A('1.145',P('.558',sinhc(D(P(af,small),'.010'))))[1]>=d[0])throw Error('finite ratio');
+ const err=y=>P('.010295',sinhc(D(P(ah,y),'.0055455')));
+ const r=P(d,D(A(1,err(large)),sub(U,err(c))));
+ if(D(2,A(1,r))[0]<=I('.7107')[1]||P(c,sub(U,err(large)))[0]<=I('.003732')[1])throw Error('true ratio/height');
 }
 const memo=new Map();
 function R(a,b){
@@ -75,10 +84,10 @@ function R(a,b){
 }
 const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
-if(peel&&!process.argv.includes('--next-border')){const js=[16384,18432,24576,32768,49152,65536,131072,262144,524288],bounds=[3067.933,1757.373,641.658,292.441,118.908,69.111,23.050,9.256,4.123];
+if(peel&&!centered){const js=[16384,18432,24576,32768,49152,65536,131072,262144,524288],bounds=[3067.933,1757.373,641.658,292.441,118.908,69.111,23.050,9.256,4.123];
  const rows=js.map((j,i)=>{const v=up(oneFree(j,j));if(!(v<bounds[i]))throw Error('outer edge');return [j,v];}); console.log(JSON.stringify(rows));process.exit(0);}
 if(layered){const {priceLayers}=await import('./2026-12-07-e68bc6c3-R580-layered-comparison.mjs');
- console.log(JSON.stringify(priceLayers(R,count)));process.exit(0);}
+ console.log(JSON.stringify(priceLayers(R,count,centered)));process.exit(0);}
 const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
 const cross=(split?[1.611208,.906303,.300474,.126136,.019607]:sharp?[.906303,.906303,.300474,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
 const er=(i,j)=>wide&&Math.max(i,j)===n?cross[Math.min(i,j)]:caps[Math.min(i,j)],wave=(i,j)=>{
