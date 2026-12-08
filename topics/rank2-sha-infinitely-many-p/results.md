@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1369（高权 CM 代表的紧四元数核与非零完整旧周期）**。在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。[完整证明](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)。
+
 - **R1368（固定辅助素数保证两个移动高中心值同时最终非零）**。在固定普通辅助素数 7 的同一反圆分 Katz 分支，深有限字符非消失保证两个有界级数非零；Strassmann 排除所有充分大权的零点。故原两个高 CM 中心值对每个充分大研究素数同时非零，并有正密度级数上的固定七进深度；未把辅助七进结论当作研究 p 的单位性。[完整证明](results/R1368-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md)。
 
 - **R1367（三线性投影的一侧精确消零与余下两个高权 CM 中心值）**。原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。[完整证明](results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md)。

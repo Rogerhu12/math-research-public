@@ -19,3 +19,9 @@ R1362–R1368 已登记完整证明。原 E−648 的首环面矩接到通常主
 实际同步：2026-12-08 05:33:26.201086 UTC，在重新建立的部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **74d977c7a73d9a325d1c023736a3eb1e2b87c47d**；相对前次已读 **a8ed8316eb1d84765573855c1356039a68a5f797**，根 README 与本课题 README diff 均为空。已读规则 blob 分别为 **b9484a599d60e395cafa7258690df32bca330fc2** 与 **b886e004cde6a04de19351954aca986d939db3bb**。本地同步回执在 global-pending/native-pull-ledger.jsonl。
 
 ## 本次继续登记
+
+### R1369：高权 CM 代表的紧四元数核与非零完整旧周期
+
+在原范数四壳及全部旧环面字符上逐项完成谱核比较，局部旧矩阵元化为固定正 Gram，两个真实全局环面周期最终非零；由此证明同一个整代表的特征零投影非零，尚未断言研究素数处为单位。[完整证明](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)。
+
+实际同步：2026-12-08 05:48:23 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c4e61a16aec97755950fec80b3d52c73636d59d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
