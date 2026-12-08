@@ -64,3 +64,35 @@ terms and the other physical coefficients are charged separately.
 [Zero-test integrals and angular energies](r508_physical_material_integral/material_terminal_two_zero_tests.py) ·
 [Complete local comparison](r508_physical_material_integral/material_terminal_joint_radial_border.py) ·
 [Earlier full signed comparison](2026-12-08-e68bc6c3-R581-signed-tests-in-the-ordered-comparison.md)
+
+## Complete integrals
+
+Run 47980470665 finished all eight disjoint parts. The sums of the
+positive radial losses before the independent $9/8$ load factor are
+below $5.269058\,10^{-11}$ and $4.938644\,10^{-11}$, respectively.
+Adding the remaining physical and compression costs to the signed
+linear tests bounds the entire signed volume error relative to the
+cubic comparison on trials $(1,1),(1,3),(3,3)$ by
+$6.973075\,10^{-7}$, $6.232999\,10^{-7}$ and
+$6.520909\,10^{-7}$. The raw boundary changes stay in the endpoint
+comparison. They are independent of these volume costs.
+
+The following ranges are squared material $H^1$ energies. The
+unnormalized real cosine coefficients have weight one at zero and
+one half otherwise. The value and angular terms use the exact
+Legendre masses; the radial terms use the masses of the differentiated
+basis. Summing their directed enclosures gives the following ranges
+for the literal polynomials.
+
+| physical angular index | trial 1 | trial 3 |
+| --- | --- | --- |
+| 0–46 | (.010484990364,.010484990365) | (.197489071320,.197489071323) |
+| 47–128 | (5.9068263440,5.9068263441) | (7.1086422677,7.1086422679) |
+| 129–256 | (25.0192318657,25.0192318661) | (23.0422649958,23.0422649961) |
+| 257–354 | (33.6863686607,33.6863686610) | (31.0446589143,31.0446589146) |
+
+Run 47981877678 summed the dyadic per-mode interval endpoints as
+rationals. The five largest angular energies occur at
+332, 353, 326, 297, 301 for trial 1 and 337, 347, 334, 342, 314
+for trial 3. Each reported angular band and root index refers to
+the material trial, whose normalization uses the reference trace.
