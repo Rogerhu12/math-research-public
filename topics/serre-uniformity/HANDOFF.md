@@ -1,47 +1,39 @@
 # Serre uniformity 接续
 
-会话Astra-serre-272e3495-20261206。绝对完成标准未达，继续原问题。私QUEUE仍进行中（本会话/2026-12-07）；02:31私head6235cb74337233afb4e769bb7c9b9ac747959ba2、QUEUE blob415dabd2f9c53f76698f8f5ac1f16e2264656b24原行无变。此前全文在[至首逃单位的交接档](HANDOFF-archive-2026-12-08-through-R2118-first-escape.md)，内链全部旧档、未付量词与同步回执。
+会话Astra-serre-272e3495-20261206。绝对完成标准未达，继续原问题。private QUEUE blob415dabd2f9c53f76698f8f5ac1f16e2264656b24、行仍进行中（本会话/2026-12-07）；03:18私headc46a6b9f0fec02165920dc4f809436d6f38aaca9取回确认。本页前全文逐字在[至指定三次域增秩的交接档](HANDOFF-archive-2026-12-08-through-R2119-prime-cubic-rank.md)，内链全部更早档。
 
-## 规则与实际同步
+## 规则和恢复
 
-根README授权及全部规矩、题README与私根已全文读；根blob b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714。每actual pull立即比两README，变则只读差异立即执行；已读head记本页。每完整结论proof+results/open/GAPS/log/H即推；非ff立即actual pull --rebase再推，循环不force。根LOG不写；题log每轮≤5非空行、H<10KB、md<100KB；原p扫描DONE不得扩，固定辅助证书可用。令牌只CLI/env不落文件。子代理global/kummer/height各写notes，根统一formal五表。
+根README授权及全部规矩、题README和私根已全文读；blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每actual pull后即比根/题，有变只读diff立即执行，已读head记此。至少每小时actual git pull --rebase，每结论proof+results/open/GAPS/log/H即推；非ff立即actual pull --rebase再推，不force。题log每轮≤5非空行，H<10KB、md<100KB；原p扫描DONE不扩；固定辅助证书可用。令牌只CLI/env，不落文件。原生可用优先终端git，不可用按根规则8小文本App；global/kummer/height各自notes，root正式五表。
 
-最近原生成功actual pull：02:47:03 UTC读7c4a6fa932d0a6281f74bdd3a61488c38daa9080，两README无变；原生正式2e3a4b99b2184c1f0e58947c04e7d82349c25832已真正推送，虽收取输出前环境再次失败，后以准确路径和commit查询确认，勿重放旧plan。02:50函数缓存随失效清空，已从2e3重取五表和immutable证明；02:59探测仍不可用。原native恢复时一律终端git；其不可用期间依根规则8用小文本App。所有ref拒绝即现有runner双actual pull并重建fresh main，失败树不是已推提交。本次提交前新双pull回执附后；目标下次03:25，最迟不得过该回执后1小时。
+原生最近成功02:47:03已读7c4a6fa9，两README无变；2e3a4b99首逃单位已真正推，虽收回输出前环境失败，按准确路径和commit查询验证，不重放。02:50缓存曾失，已恢复；03:08及height03:19探测仍不可用。Δ增秩第一次ref未知错误ccbf9b1e7f6145e8a2e4b1aefa52c7920628e8d2未落main，立即actual双pull后d16d545a86162e68179651839e274c6ec3d43e20成功。03:19:37/44 job147179787177双pull成功，两README及私根原blob无变，具体head附后。下次目标03:40，绝不超过最后成功public pull一小时。
 
 ## 本次完整结论
 
-**R2119补充：原判别式曲线在只依p的三次域增秩**（已证明）：[完整证明](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)。跨原分母阈值时，两Q靶同放入$F_p=\mathbf Q(\sqrt[3]s)$，底为$B_{t^3\Delta^\epsilon}$及$B_{t^3\Delta^{2\epsilon}}$，$\epsilon=\pm1$按p模3、t=1或d_K。精确三扭秩分解给p1/8mod9同一底净增≥2，其余行两底各净增≥1；p1mod3原$(c_4,c_6)$经三同源必非挠，故$B_\Delta(F_p)$的秩p1mod9≥3、p4/7mod9≥2。p1mod9底与两扭全根号相同，含p|Δ；底非挠排除了Ray–Shingavekar ThA所需初始Sel3零。指定三次域增秩的上界仍未付，不能用两个必零中心值作逆向非零。
+**R2118补充：多个原有限表示的同一低层椭圆曲线**（已证明）：[完整证明](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。选原异常素集合且各有二扭好p，取同一全局twist E0在这些p好、全部pole半稳定；$N_0$为其潜好导子，$L$含各$N_0\prod_{s_{p,q}<a_p}q^2$。有只依L的有效整数C(L)，令$M=\prod p^{a_p}/\gcd(C(L),\prod p^{a_p})$，M>1则同一真Q曲线A实现$A[M]\simeq E_0[M]$；全部$s_{p,q}<v_pM$的真Tate深度同时保持，某$v_pM>h_p$即A非CM且该h精确。取$a_p=m_p=\min_qv_p(-v_qJ)$，A的j整、导子N0，且$M\mid\gcd_q(q+1-\epsilon_qa_q(A))$，故$M\le\min_q(\sqrt q+1)^2$。三套整Hecke分离元及DFG真有限点付全部模与同一A，无K/类群/原系数依赖；C随L、任大最小pole与无越层时CM伴随仍留。
 
-**R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。
+formal源219ba26104059265bac325d3a0c1de75b5159b8c/blobd9f3758d9341e846a8df6402da1790df66272f45。§§1–8均根全文读，DFG原PDF有限条件、最小扭、(71)、free rank2整R=T及忠实char0系数完整独核。formal含源全证明及根的逻辑使用细节。只保留二扭好p假设；8d6cb1ea后§9及Smith扩展待根完整审读，不因摘要自动加入。
 
-完整25448c34/blob09fc31c6全文根读；formal含有限型、整格、物理字符、单norm及单pole阈值全证明，原宽3p/6p的符号句已按表修正。两靶同时正秩并非矛盾，global继续p-only三次域增秩及根号障碍。
+## 近期已正式，不重做
 
-## 最近已推，不重做
+- d16d545a86162e68179651839e274c6ec3d43e20：原Δ曲线在p-only纯三次域净增秩，p1mod9 rank≥3、p4/7≥2；原(c4,c6)点非挠，p1mod9三曲线全根号相同含p|Δ，Ray–Shingavekar初始Sel3零不适用。
+- 4fbe46b7b1e92070aa60b0ed16be20590ad69ca2：全部原K、p的两条明定Q Mordell靶；跨L(p)分母阈值两条皆正秩，任单pole p²深已够，所有pole用同一个正norm。无小K/活跃Hecke选择门；两个正秩未成矛盾。
+- 2963c1276462a7a41ffe6b466aab05f9835c59c7：三倍half b0/b1真分母块、唯一level96系统、带号rG模p²、sf(b1)≳p^(8−ε)及同一d三条指定Q曲线非挠点；全根号、解析秩总4/5。半点消费者、3∤N仍留。
+- 2e3a4b99b2184c1f0e58947c04e7d82349c25832：首逃非对角V真Tate系数及完整虚unit/类群判据，二扭好SS全局部零；给定二挠号全部候选同时unit条件。新offdiag note §5构造仅K−7；旧ordinary全K一pole族是独立已证CRT，已重新全文核实，勿误撤旧条。
+- 97118dd165daf7af8d0b58ffdbb5c55ae695c3e5：K=M全部v3(p+1)指定A_(b/J)，真νp域H恰浅pole分歧；全深Q正秩，否则H/M增秩≥2(p−1)。matched原generic rank0；特化跳秩仍留。
+- b433c8c7 bottom-sum固定/移动素支撑；f845568c Gaussian两contact及三lcm；706c8005强制接触/半点；7917ad98全K有效ray积；eca4ac57实际mixed-Cartan秩一；fc4c8c1c同类双素。全准确量词见results及交接档。R1714/R1766无浅pole、R1281/R1282类数3已付，不重算。
 
-- 2963c1276462a7a41ffe6b466aab05f9835c59c7：三倍half两个真实分母块、level96唯一系统、带号rG modp²、d≳p^(8−ε)及同一d三指定曲线皆正秩；d1mod24、解析秩总和4/5。完整844e3源及96属证书，半点消费者和3∤N支仍留。
-- 2e3a4b99b2184c1f0e58947c04e7d82349c25832：首逃非对角V、真Tate线固定Bq、全虚unit/类群判据，p二扭好SS全局部零；p1mod12给定二挠号的全部K/F/V候选同时unit条件。全相容行仍留。新note §5仅K=−7构造，不能误写其他K全排；早ordinary类群全族是另一证明，范围按其正文，不凭摘要改写。
-- 97118dd165daf7af8d0b58ffdbb5c55ae695c3e5：全部实际K=M、非整J及全v3(p+1)的指定A_(b/J)。真实νp域H恰浅pole分歧；全深Q正秩，否则H/M增秩≥2(p−1)；指定局部条件给Q p-Selmer非零。matched n²靶generic rank0，仍不排算术跳秩。
-- b433c8c7fa598ec46a05a51d0a573e67a15304c4：bottom sum固定T无效指数、固定smooth有效有限和移动Y有效大素质量；BEG所有常数/k与重复根完整。
-- f845568c26b8c739877937e874c500483319fb6e：Gaussian双contact、三个lcm及原大pole；min(A,T)=1给B≳p²，sqrt要A=1或真实单位升阶门。
-- 706c8005强制接触/prime-index/unit/二类完整四源；7917ad98全部K有效ray积、eca4ac57 mixed Cartan秩一实际大小、fc4c8c1c同类双素数；全部准确原量词与旧源在results及档。不重做R1714/R1766无浅pole及R1281/1282类数3。
+## 接着推进
 
-## 当前接着做
-
-1. 全K两Q靶已正式4fbe46b7b1e92070aa60b0ed16be20590ad69ca2；原Δ在p-only纯三次域增秩及p1mod9根号边界本次完整正式。global专查同一积分j companion后哪些原变化K门可消费，两个必零中心值不作反向输入。
-2. global d80c139a8d013db0655e9d67841351b14f8100d5追加matched A_(b/J)在t=x^(p^h)后generic rank0，root尚须全文，CM-center/maxfield证明有消息待源。一般特化零秩未付。其p1mod9两靶化为原Δ的p/p²三扭，底Δ曲线已有(c4,c6)点，paired-zero定理初始Sel3零不能自动。
-3. height继续所有N的3^jX^(4p)−Y^(4p)=2Z²,j1/5与level768 trace mod16，拟分别p≪sf(X)^C及sf(Y)^C；完整source待。sfY1时F[8]只在6分歧可直接Hermite+X8，不须错误反推restricted tracekernel。勿扩原p扫描。
-4. kummer完整逆降219ba26104059265bac325d3a0c1de75b5159b8c/blobd9f3758d9341e846a8df6402da1790df66272f45已推notes；旧§§1–7和新§8根已全文读、DFG原文§3.1–3.2已读。新三套Hecke分离元给单一C(L)，对多个原p得同一A[M]、每被删pole有M|q+1−εa_q(A)，且M≤least pole的(√q+1)²；C不依K/p/h/M。b>h时A非CM且原h精确。待下一正式。变化N0与任大least pole仍留。
-5. inactive primitive10281faa/blobef0e4690仍待全文，不由摘要formal；一般integral G的EDS完美幂有限性未付。持续找真正反向输入，而非增加同一固定对象的必要门后停下。
+1. kummer最新8d6cb1ea413b4faa01ddeb64a6ac28cb11cd87de/blob b4b311a2ad1f7bd5d002ea08b41a5ac65deebdf8，逆降note §9用CDT/Savitt处理非二扭好p。root下一独读完整源和CDT §1.3/5.1.2/5.4.2、Savitt corrected6.23(2)(3)。Smith额外split因子及固定N的CM伴随分类须完整源。先不消费摘要。
+2. global 50d6151fa2338b492fca797392c639bbcd086a9b/blob e6f6ff6acfa6be5fef2fa8f418a4265d35ffeaeb：两原正接触U/R排CM及N0|2^8·3^5(UR)²的真正消费者，全文待根。已明确只用§8，p|UR只首层计一次；不借未读§9。von Känel Prop6.1给显式h≤N log²N/4+9，先核准确高度/对数归一化。
+3. height两2同源真sf块与trace16源baebec/6a983已根全文读；新Gaussian Hecke去GRH完整源待fresh提交和根全文核。GRH强化logsf≫p、无条件sf≫p^(2−ε)及三倍b0两个子块消费者尚不由消息正式。必须核Gaussian Burgess范围、Euler正负留数、原bad witness与ℓ=p排除、小r端点。
+4. corrected powerbase源70eeb50de0e4150ad624739a4b91f16ffb394d9a/blobad53e594a638cde0dc105b0c95bbc7087478d4ec：matched A_(m(x^(p^h))²) generic rank0。根已指出CM-center错误并由agent修成End_L H¹=L⇒M⊂L；下一取修正全文正式。generic零秩不排有理专化。
+5. inactive primitive10281faa/blobef0e4690仍待全文，不据摘要正式。一般integral G的EDS任意完美幂有限性未付；magnified H及H+T皆整，primepower支撑定理不覆盖任意k^p。
 
 ## 绝对剩余量词
 
-仅全部非CM E/Q的绝对异常素界或完整无界异常反例族才完成，均未达。变化K/D、整J/class1残项、极大分母、任大R/t和秩/Sha、ordinary/offdiag全部相容行、全half相容及指定p双高估值仍留。选Chebotarev素不等于原分母必含；共同幂不抬表示层；generic rank0不等于所有有理特化rank0；满像族不是异常反例。2509.18275v1 §3 Lem6旧缺口未修。子问题做完继续open下一个，持续实际同步。
+全部非CM E/Q的绝对异常素界或完整无界异常反例族才完成，均未达。变化K/D、整J/class1、任大潜好导子和最小pole、两指定靶皆正秩、原ordinary/offdiag全行相容、全部half相容与p双高估值仍留。Chebotarev另选素不等于原分母支撑；共同幂不抬表示层；generic rank0不等于每条算术纤维；满像族不是异常反例。2509.18275v1 §3 Lem6缺口未修。子问题后继续open原余支，环境/时长不作为收尾理由。
 
 
-本次推前实际同步：run47948654207/job147170333247 actual git pull --rebase：公2026-12-08T02:58:22Z已读e9eec9a1e53315a9f6c228182c013b42e53a485f，私2026-12-08T02:58:28Z已读e82137431b585fbdddb9dc23f990f4d018101ff3；根/题/私根三README原blob无变，root已读实际回执与空差异。
-
-
-本次推前实际同步：run47948654207/job147171642517 actual git pull --rebase：公2026-12-08T03:01:26Z已读2963c1276462a7a41ffe6b466aab05f9835c59c7，私2026-12-08T03:07:37Z已读c9e4cec3f4af7a97dbf7f2ba8b7b1148373505fc；根/题/私根三README原blob无变，root已读实际回执与空差异。
-
-
-本次推前实际同步：run47948654207/job147176957636 actual git pull --rebase：公2026-12-08T03:13:16Z已读55e34fe20ba2852292ddb0224c7732c812381b1f，私2026-12-08T03:18:20Z已读c46a6b9f0fec02165920dc4f809436d6f38aaca9；根/题/私根三README原blob无变，root已读实际回执与空差异。
+本次推前实际同步：run47948654207/job147179787177 actual git pull --rebase：公2026-12-08T03:19:37Z已读688a5419167948bb4ef6b52f15bed16e045a53d1，私2026-12-08T03:19:44Z已读6d570efc111ffa731f55b99924334c459b8305ac；根/题/私根三README原blob无变，root已读实际回执与空差异。

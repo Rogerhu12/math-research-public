@@ -6,6 +6,10 @@
 
 ## 当前原对象上的反向门
 
+**R2118补充：多个原有限表示的同一低层椭圆曲线**（已证明）：[完整证明](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。选原异常素集合且各有二扭好p，取同一全局twist E0在这些p好、全部pole半稳定；$N_0$为其潜好导子，$L$含各$N_0\prod_{s_{p,q}<a_p}q^2$。有只依L的有效整数C(L)，令$M=\prod p^{a_p}/\gcd(C(L),\prod p^{a_p})$，M>1则同一真Q曲线A实现$A[M]\simeq E_0[M]$；全部$s_{p,q}<v_pM$的真Tate深度同时保持，某$v_pM>h_p$即A非CM且该h精确。取$a_p=m_p=\min_qv_p(-v_qJ)$，A的j整、导子N0，且$M\mid\gcd_q(q+1-\epsilon_qa_q(A))$，故$M\le\min_q(\sqrt q+1)^2$。三套整Hecke分离元及DFG真有限点付全部模与同一A，无K/类群/原系数依赖；C随L、任大最小pole与无越层时CM伴随仍留。
+
+下一实际消费者是共同整数j曲线仍保留的原正向3/4阶惯性，以及同一原极点的完整Smith不变因子。当前正式版本只含219ba261 §§1–8的二扭好p假设；后续非二扭好局部类型、U/R支撑和模16平方自由块源均须完整审读后再消费。变化潜好导子、任大最小极点和没有越过h时的CM伴随仍是真正原余支。
+
 **R2119补充：原判别式曲线在只依p的三次域增秩**（已证明）：[完整证明](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)。跨原分母阈值时，两Q靶同放入$F_p=\mathbf Q(\sqrt[3]s)$，底为$B_{t^3\Delta^\epsilon}$及$B_{t^3\Delta^{2\epsilon}}$，$\epsilon=\pm1$按p模3、t=1或d_K。精确三扭秩分解给p1/8mod9同一底净增≥2，其余行两底各净增≥1；p1mod3原$(c_4,c_6)$经三同源必非挠，故$B_\Delta(F_p)$的秩p1mod9≥3、p4/7mod9≥2。p1mod9底与两扭全根号相同，含p|Δ；底非挠排除了Ray–Shingavekar ThA所需初始Sel3零。指定三次域增秩的上界仍未付，不能用两个必零中心值作逆向非零。
 
 现需控制同一原判别式曲线在指定Fp的新增秩，而非另选一条零秩底曲线。其非挠基点已经阻断已查的零Selmer稳定性定理；原p1mod9负根号支的两个中心值都零，不可作为未证明的反向输入。继续原有限层下降与变化导子的控制。
