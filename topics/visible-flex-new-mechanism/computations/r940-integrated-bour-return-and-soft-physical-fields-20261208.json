@@ -1,5 +1,5 @@
 {
-  "entry": "area_coords.py",
+  "entry": "area_shear.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -144,17 +144,29 @@
     "area_coords.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
       "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
+    ],
+    "area_shear.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_two_remaining_material_strain_components_by_global_hamiltonian_shears_of_the_complete_equal_area_torus.py",
+      "8e3bc509622f341257adeded8df85208ecb9dadd"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Compute both full area-material charts and their single target tensors on the actual equal-area physical family",
+  "subject": "Actual two-component material shear descent on a complete torus with exact equal area, a certified full tube and moving physical images",
   "additional_previous": [
     [
       16165639229,
       "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
+    ],
+    [
+      16168794449,
+      "6d0c6548dd3d116b4401a4a4201b8182c522e4cbd26779ce64638c530e327d1c"
+    ],
+    [
+      16164789059,
+      "0d2b825fae321b80c044fc7f25bb804c9a9690753ae23c3f9bbfba1526d223cd"
     ]
   ],
   "restore_members": [
