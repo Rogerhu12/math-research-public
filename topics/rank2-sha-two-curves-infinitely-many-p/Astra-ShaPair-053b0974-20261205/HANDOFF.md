@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-101-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：96–101评论7524297576、91–95评论7523749101；更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-101-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：96–101评论7524297576、91–95评论7523749101；102起待补实际提交号。17:21 connector core403，停止额外API并退避，原生git可用。
 
 ## 文献和来源
 
@@ -26,7 +26,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第101：完整原Hecke函数及全部移动除子真正降到原E219/Fq，真实两标为O、−P；又有保B^8的非平凡字符降到固定P¹，标值v=±73/11，逐β对为固定genus1的真二次范数。实际half-Lang Hecke式、全Cartier/resultant与规范Miller商均明确；末端原值比较仍未证明。 提交238b58343a6ef0903e261809267847a388243efe。
 
-第102：原完整Hecke两标读数在单一Gaussian椭圆线原始乘积L_q上严格保留，逐Theta交次数2q、全有效交次数O(q²)，不含half-Lang或额外网格。共同有向k、四角CH0零等价及其规范level24模单位都显式；原值比较尚缺。 本提交。
+第102：原完整Hecke两标读数在单一Gaussian椭圆线原始乘积L_q上严格保留，逐Theta交次数2q、全有效交次数O(q²)，不含half-Lang或额外网格。共同有向k、四角CH0零等价及其规范level24模单位都显式；原值比较尚缺。 提交bc277204565aeb0f1b320e9f4dbec5287048d7c3。
+
+103：原四个椭圆边界点给明确closed CH²(E²,1)链；其全椭圆投影范数比较严格经NS分解，四个Gaussian方向常数及全部(u,v)公式已付。原Theta特殊交的局部角仍须保留，不能从一般proper交常数推出原非消失。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -38,8 +40,8 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 native source restore42两库均成功，完整输出已读，两树clean、三个已读规则blob无变。[回执](notes/native-source-restore42-and-the-single-line-product-20261208.md)。source41及全部更早actual pull/log在归档逐项保留。
 
-- public_read_commit: c6ee2832cda6c134bb3b5ee8347f7e6187fe0da6
-- public_pull_observed_utc: 2026-12-08 17:23:27 UTC
+- public_read_commit: 2bdd62d2b2226c46218b076df2b8fcecb4fbaf21
+- public_pull_observed_utc: 2026-12-08 17:26:27 UTC
 - private_read_commit: 9c098df35ea196db8adcaa7fe59942ad3be7e974
 - private_pull_observed_utc: 2026-12-08 17:18:24 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
@@ -51,3 +53,5 @@ native source restore42两库均成功，完整输出已读，两树clean、三�
 H<10KB、每MD<100KB、log≤四内容行；根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。所有文件只本会目录；凭据只CLI瞬时不写文件或提交。
 
 Native publication pull receipts: [notes/native-publication-102-pull-receipts-20261208.md](notes/native-publication-102-pull-receipts-20261208.md).
+
+Native publication pull receipts: [notes/native-publication-103-pull-receipts-20261208.md](notes/native-publication-103-pull-receipts-20261208.md).
