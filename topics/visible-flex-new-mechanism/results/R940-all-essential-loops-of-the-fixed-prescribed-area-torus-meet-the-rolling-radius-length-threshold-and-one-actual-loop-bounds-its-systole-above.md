@@ -1,0 +1,23 @@
+# All essential loops of the fixed prescribed-area torus meet the rolling-radius length threshold
+
+The homotopy systole of the precise prescribed-area metric $g$ lies strictly between $5.97000939$ and $6.25507529$. For the working radius $r=.94906$, the required length $2\pi r$ lies between $5.9631$ and $5.9632$. The all-class lower bound also exceeds $2\pi(.94925)$. This settles the essential-loop test on the same fixed target used by the joint material and world continuation. Its realizability by a continuous family of thick closed surfaces remains open.
+
+## Why a short essential loop would exclude the target
+
+In each nonzero free homotopy class of a compact Riemannian torus, length minimization gives a closed geodesic. If a $C^2$ isometric embedding has reach at least $r$, its principal curvatures are bounded by $1/r$. The ambient curvature of that unit-speed geodesic is at most $1/r$, whereas Fenchel's theorem gives total curvature at least $2\pi$. Consequently every rectifiable representative in the class has length at least $2\pi r$. If an actual induced metric satisfies $G\preceq(1+\varepsilon)g$, the same representative has $G$-length at most $\sqrt{1+\varepsilon}$ times its $g$-length. Thus a single essential curve of $g$ shorter than $2\pi r/\sqrt{1+\varepsilon}$ would exclude all such realizations, independently of their parametrization. Here the complete target passes that test. A fixed work-radius test constrains the search at that radius, and a change of the initial diameter requires the corresponding change of threshold.
+
+The target is the exact normalized Fourier and cardinal-quintic metric of [the fixed-area certificate](R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md). In period-one coordinates its coframe matrix is the positive scalar $\sqrt{c}\,e^v$ times the lower triangular matrix with diagonal $e^x,e^z$ and lower-left entry $b$. The calculation uses the directed enclosure of the exact normalization $c$.
+
+## Lower bound for every nonzero winding
+
+For a closed form $\alpha$ with bound $U$ on its pointwise dual norm in $g$, every loop has length at least $|\int\alpha|/U$. Use first the globally defined closed form $ds$. The certified dual norm gives the bound $13.50756150$ whenever the first winding number is nonzero. For loops with first winding zero and second winding $q\ne0$, take
+$$\beta=b_0\,ds+6.005\,du+d\phi.$$
+The actual stored coefficient is the precise binary value used as $6.005$ in the solver and all directed comparisons. The function $\phi$ is a real periodic trigonometric polynomial with 180 frequency pairs. Hence the signed period equals that coefficient times $q$. The initial seven-harmonic search gave a numerical bound of $5.87583$. Two full higher-mode updates with independently located extrema gave a numerical bound of $5.98527$. The final certificate accounts for every point of the torus.
+
+For either covector $(p,q)$, set $a=p e^{-x}$ and $d=(q-ba)e^{-z}$. The squared comass is $(a^2+d^2)e^{-2v}/c$. Each cell bounds its value both by direct interval arithmetic and by a centered Taylor value including all first derivatives and the full Hessian remainder. Fourier derivatives use outward trigonometric roots and coefficient-mass rounding bounds. The cardinal field uses positive low-degree bases and finite differences of its actual controls. The counts of inspected and still unresolved cells were $(8643,8643)$, $(34572,24123)$, $(96492,8)$ and $(32,0)$. The exact rational sum of accepted areas is one. The resulting bound for the second class is $5.9700093914$.
+
+## A material upper witness
+
+A free two-coordinate Fourier representative of winding $(0,1)$ gave numerical length $6.20637550$. Its 1024 vertices were frozen on the lifted dyadic material lattice, including the exact final winding. The closed polygon so obtained is a separate unambiguous rectifiable representative. Splitting exactly at every crossed spatial enclosure boundary produced 1568 pieces. The sum of directed tangent-length upper bounds over the pieces is less than $6.25507529$.
+
+The curve and calibration searches were 48110562466, 48111203784 and 48111821707. The final complete enclosure used 48112610305/J147641463068, 5.63 seconds, artifact 16191412839 (12664 B), SHA-256 `e7dd2275898863c7306d89b3f0a3e4068903ae884dfe30d30f892286dbe3d990`. Kernel `42196a185bb1a79e0cd1b22343ed2c127ec817c9` and directed scalar operation correction `fe4915a1dc0d7815ffe6350600ba4f48bc210d38`. Its predecessor 48112164034 stopped on a scalar interval type error before producing a certificate.
