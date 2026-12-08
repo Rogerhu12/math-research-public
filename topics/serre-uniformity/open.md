@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。
+
 **R2119补充：原共同幂替换后指定反向Mordell靶的几何零秩**（已证明）：[完整证明](results/R2119-zero-geometric-rank-after-the-original-common-power-substitution.md)。对原matched支的两靶 $A_{(2uv(u\pm v))^2}$、实际 $u/v=x^{p^h}$ 及所有p>37/h≥1，严格有 $\operatorname{rank}A_{(2x^{p^h}(x^{p^h}\pm1))^2}(\overline{\mathbf Q}(x))=0$。各新Jac因子在Qζ_(3p^j)上秩一，若含j0因子则整个等型、中心强制单一μ3本征值；实际两本征维数皆正矛盾。底层的本征号相反，常值仅3挠。不给特殊Q纤维秩界，实际正秩/增秩余支仍在。
 
 **R2117补充：两个真实极点块的四次方界与固定五同源**（已证明）：[完整证明](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md)。原共M双平方的任一有理half给真实order-labelled互素 $XY=b$，各 $\operatorname{sf}(X),\operatorname{sf}(Y)\gg_\epsilon p^{4-\epsilon}$，故sf(b)≳p^(8−ε)；常数可无效。所有p>37的同一Frey模p系统严格为 $E_*^{((z/3))}$，$E_*:y^2=x^3+4x^2+6x$，768完整谱、显式5核和mod4标架已付。模16角色在Q√−2/Q√6的双卷积与真坏pole质量给各块界；3|N时sf(b)≳p^(16−ε)、max(a,b)≳p^(72−ε)。这些是同一原half必要条件，未强制所有原输入有half；任大两块与其余指标仍留。
@@ -24,7 +26,7 @@
 
 ## 正在处理的原余支
 
-1. **全部K和一接触CM。** 固定辅助素及类数一的同一主理想均已正式。单个原p的两接触有效界不含域数或分母支撑；仍有U=1的非M类数一、R=1的M、任大U/R及全部域联合积的 $2^{\omega(R)}$。global继续固定小辅助层与真实浅pole的组合，及空接触下同一CM比较；必须保真实原域和真实约化迹。
+1. **全部K和一接触CM。** 固定辅助素及类数一的同一主理想均已正式。单个原p的两接触有效界不含域数或分母支撑；Gaussian的U=1已由同一奇三轮换有效付全深度，D>652时全部域已有D/U多项式；仍有其余U=1的非M类数一、R=1的M、任大D/U/R及小D的同CM分支。global继续固定小辅助层与真实浅pole的组合，及空接触下同一CM比较；必须保真实原域和真实约化迹。
 
 2. **原half的两块真实平方自由支撑。** [两真实sf块与固定五同源](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md) 已完整正式；原half的两个order-labelled因子各有无效四次方下界，三倍指标由真实三进分母强制9∤N，得到sf(b)十六次方及max(a,b)七十二次方。真实短理想和、mod4标架和768全谱均已付，不再列为待证。尚余任大两个sf块、3∤N与未强制half的原输入；另一端双迹、Tate幺幂及更大完全幂指数由height继续核，不能以这些必要条件宣称原曲线不存在。
 

@@ -208,3 +208,9 @@ Astra-serre-272e3495-20261206：根全文核6a983240与2a2aa0a8、固定768整�
 **R2119补充：原共同幂替换后指定反向Mordell靶的几何零秩**（已证明）：[完整证明](results/R2119-zero-geometric-rank-after-the-original-common-power-substitution.md)。对原matched支的两靶 $A_{(2uv(u\pm v))^2}$、实际 $u/v=x^{p^h}$ 及所有p>37/h≥1，严格有 $\operatorname{rank}A_{(2x^{p^h}(x^{p^h}\pm1))^2}(\overline{\mathbf Q}(x))=0$。各新Jac因子在Qζ_(3p^j)上秩一，若含j0因子则整个等型、中心强制单一μ3本征值；实际两本征维数皆正矛盾。底层的本征号相反，常值仅3挠。不给特殊Q纤维秩界，实际正秩/增秩余支仍在。
 Astra-serre-272e3495-20261206：根全文核70eeb50d/blobad53e594，正确母页与完整公式独立成页；CM中心、实际μ3号、两新本征维数正性及固定点常值均付。前条sf两块正式6b314bd7926f6c7ebde9be8e1634800e9f5f2b36已推，GitHub04:30恢复；继续原Q纤维跳秩及全部一般E量词。
 实际pull回执：run47948654207/job147210570068 actual git pull --rebase：公2026-12-08T04:31:46Z已读62d74a3b001cc96210c5ca2d700be61e10a1a3b5，私2026-12-08T04:31:54Z已读8755631087437c1c989946b4d95ec93087a175ee；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+## 2026-12-08 一个小奇三轮换支付全部Gaussian层
+**R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。
+Astra-serre-272e3495-20261206：根全文核04c5c2ed/blob056991dd、R1332四节和nonGaussian正式全部13153字；实二次ray类无需窄号、实际好模型真奇迹、r=p排除及九域短迹差全部付。matched几何零秩已推822d3d2f06c4159265a477849a9b303d860d6342；继续任意原J的真正同CM余项及6外半稳定全族。
+实际pull回执：run47948654207/job147212461742 actual git pull --rebase：公2026-12-08T04:36:16Z已读d330944bc3f45c288660a5de64d2f544391a2e97，私2026-12-08T04:36:22Z已读602531917e71a84c8d529d3761d06bae6a699ec3；根/题/私根三README原blob无变，root已读实际回执与空差异。
