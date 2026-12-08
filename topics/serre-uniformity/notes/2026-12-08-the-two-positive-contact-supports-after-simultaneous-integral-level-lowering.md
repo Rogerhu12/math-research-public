@@ -112,3 +112,49 @@ $$
  E_0[p^{a_p-v_pD_x}]\simeq A[p^{a_p-v_pD_x}].
 $$
 If some prime survives, $A$ has integral $j$ and its two actual contacts exclude CM by §§2–3. Apply §4 at the minimum of the surviving and original Cartan depths. This bounds the remaining product of original powers by $B_L$. If none survives the original powers already divide $D_x$. In either branch the logarithmic cost is at most $B\log(4(B+1)^4)+\log B_L$. The first powers of the smaller primes cost $O(B)$ by the elementary Chebyshev bound. Since $D\mid L$ and $\prod_{r\mid D}(1+1/r)\ll_\epsilon S^\epsilon$, this proves (4) and (5).
+
+
+## 7. A uniform loss for all depths, including primes inside the Sturm interval
+
+The following argument works for the general simultaneous lower level of §8 of the Hecke source. Let $L\ge2$ contain the levels of the untwisted characteristic-zero systems in all the relevant integral deformation orders. Assume the one normalized curve $E_0$ has good or multiplicative reduction at the primes outside $L$ used for testing, with trace $t_r$ the good trace or the signed integer $\pm(r+1)$ as in §6. For the modular point at $p$, these are the actual trace evaluations whenever $r\ne p$. Put
+$$
+ d(L)=\dim S_2(\Gamma_0(L)),\qquad
+ B(n)=\max\!\left(2,\left\lceil \tfrac16 n\prod_{r\mid n}(1+1/r)\right\rceil\right).
+$$
+There is an observed nonzero integer $C_{E_0,L}$ such that
+$$
+                  \log C_{E_0,L}\ll d(L)\log(2L)                   \tag{6}
+$$
+with an effective absolute constant. For every chosen prime set and all the depths in the simultaneous descent, replace $C(L)$ by this **single** $C_{E_0,L}$. If $G/\gcd(G,C_{E_0,L})>1$, a single rational eigenform realizes every surviving modulus on the same curve. The integer uses only prime-to-$L$ elliptic observations at primes $\le L^{O(1)}$. It can vary with $E_0$; (6) is uniform.
+
+To prove this, consider all distinct embedded newforms, of weight two and trivial character, at levels dividing $L$, each system counted once. Their number is at most $d(L)$: viewed as oldforms at level $L$ they are linearly independent, as also follows by simultaneous Hecke eigencharacters away from $L$ and strong multiplicity one. We first find a region in which **every pair differs in at least three prime positions**. Regard each form as a form at level $L$. Erase all Fourier coefficients whose indices have a common prime factor with $L$ by applying $1-V_r U_r$ at $r\mid L$. Here $V_r f(z)=f(rz)$ and $U_r$ takes the sequence $(a_n)$ to $(a_{rn})$. Since $r$ divides the current level, the operation raises it by at most a factor $r$. The new level divides $L\operatorname{rad}(L)$. At a good prime $s$ one can similarly erase the multiples of $s$ by
+$$
+                      f-a_s(f)V_s f+s V_s^2 f.
+$$
+The coefficients at indices prime to $s$ stay unchanged, and the Hecke recurrence erases all the other indices. This raises the level by a factor dividing $s^2$. Successive erasures at distinct primes commute on Fourier coefficients.
+
+For two distinct embedded forms the depleted difference after any finite list of such erasures is nonzero, since strong multiplicity one distinguishes the systems away from any finite set. Apply the valence bound at the raised level; the first coefficient where the two differ has index coprime to all erased primes. Multiplicativity and the good-prime recurrence give a prime at most this index where the two $a_r$ differ. Put $B_0=B(L\operatorname{rad}(L))$. The first such prime is at most $B_0$. On erasing it, a second is at most $3B_0^3$, as the index multiplier at $s$ is $s(s+1)$. Erasing both gives a third at most $30B_0^9$. These absolute constants accommodate the integer roundings and also $B_0=2$. Thus one may use
+$$
+                   Y=40B_0^9,\qquad \log Y\ll\log(2L).
+$$
+Only distinctness is claimed for the three primes for *one pair*; different pairs need not have disjoint test sets.
+
+For each $f$ consider all mismatches $t_r\ne a_r(f)$ at primes $r\le Y$, $r\nmid L$. At most one embedded form has at most one mismatch. Otherwise two such forms would differ at at most two of the primes, contradicting the preceding paragraph. Since the $t_r$ are rational integers, the exceptional individual form $f_0$, if present, is fixed by Galois and has coefficient field $\mathbf Q$.
+
+For each other Galois orbit $\mathcal O$ choose a representative $f$ and two distinct primes $r_1,r_2$ where the observed value differs. These choices work for every conjugate because the observed value is rational. Define
+$$
+ P_{\mathcal O,r}(Z)=\prod_{f'\in\mathcal O}(Z-a_r(f'))\in\mathbf Z[Z],\quad
+ C_{E_0,L}=\prod_{\mathcal O}\prod_{i=1,2}
+                               |P_{\mathcal O,r_i}(t_{r_i})|.
+$$
+Every factor is a nonzero integer. Since $|t_r|\le r+1$ and each conjugate of $a_r(f)$ has absolute value at most $2\sqrt r$, the logarithmic cost for the orbit is at most $2\#\mathcal O\log(4(Y+1))$. Summing proves (6).
+
+For a finite original point at residue prime $p$, use one of the two assigned primes $r\ne p$ in each orbit. Form the product of $P_{\mathcal O,r}(T_r)$ for these choices, using the untwisted universal Hecke traces. It vanishes on every component in a selected orbit; its evaluation on the specified point is the reduction of an integral divisor, up to sign, of the single $C_{E_0,L}$. The integral characteristic-zero faithfulness has already been proved in the level-lowering source. If the unselected $f_0$ does not exist, or does not belong to the localized algebra, the zero identity proves $p^{a_p}\mid C_{E_0,L}$. In the other case the product times $t_g-\operatorname{tr}\rho_{A_{f_0},p}(g)$ vanishes on **all** the factors for every $g\in G_\mathbf Q$. Thus modulo $p^{a_p-v_p C_{E_0,L}}$, when this exponent is positive, all traces agree. Absolute residual irreducibility gives the isomorphism of the finite modules as in §8 of the cited source. The rational $f_0$ was uniquely selected from the same list of observed integers before fixing $p$, which proves simultaneity. Every retained prime contributes its original local conditions, including the pole conclusions of that source.
+
+In the two-contact application $U,R>1$ this gives
+$$
+             \log\prod_{\substack{p>37\ {\rm exceptional}\\p\nmid UR}}
+                                      p^{h_p}
+              \ll_\epsilon (UR)^{2+\epsilon}.                        \tag{7}
+$$
+Apply §8 of the cited source with $\Sigma(p)=\varnothing$, the level $L=2^8 3^5(UR)^2$, and the new integer (6). If a modulus survives, the integral companion is non-CM by §3, and R1838 bounds the remaining depths by $B_L$. Thus all the depth factors above small primes outside $UR$ are charged as well. No tame-type theorem at a non-quadratic-good residual prime is used for (7). If the general tame-type local theorem of §9 of the cited source is used in addition, its specified characteristic-zero type at a retained prime in $UR$ supplies the same exact inertial order there: for each such place either transport along a different retained prime, or use the type at that prime itself. Thus the all-residual-type version includes those depths in (7) too.
