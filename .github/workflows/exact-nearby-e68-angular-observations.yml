@@ -1,0 +1,48 @@
+name: Evaluate the actual material height and both angular derivatives
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-angular-observations.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  angular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_angular_observations.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/weights
+      - name: Observe the complete source and control on every physical interval
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install -q numpy
+          input=$(find "$RUNNER_TEMP/weights" -name installed-weights.npz -print -quit)
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_angular_observations.py "$input" "$RUNNER_TEMP/prices"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-height-and-angular-observations-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices/
+          retention-days: 2
+          if-no-files-found: error
