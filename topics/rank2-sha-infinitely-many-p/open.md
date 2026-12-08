@@ -2,8 +2,20 @@
 
 设 \(D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225\)。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 \(p\) 有整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。只要在任意有限素数集之外都能找到一个 \(p\)，使这三条曲线至少一条通过以下任一充分检验，抽屉原理便给出目标。目前已证 \(D\) 在 \(5,7,11,13\) 处、\(D'\) 在 \(7,11,13\) 处满足通常有限性。无穷多个不同素数的命题仍开。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
+[截至R1434的完整原页](notes/2026-12-08-open-through-r1434-99a84311283d.md)逐字保存本次压缩前全部公式，相对链接仍以课题根目录为基准。
+
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
+
+## 最新已核输入与当前检验
+
+R1435证明两固定四元数旧表及原principal数位的联合分布；对 $N=p^{d-1}$ 的原一阶整和只得 $o((p+1)N^2)$，而首导精确消零迫 $N$ 整除，尚有实质间隔。[R1435](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)
+
+R1436的四次角色模型已纠正为 $B_{3,\infty}$：三进全表示维数12或4，单位环面不变子空间才为二维；真实 $j$ 处理二进相反字符后，新旧两个原signed级数仍差单位。旧Hamilton稿及其全二维断言已撤回。两个替代普通CM字段的实际切线不等于原反圆分方向，经典holomorphic点regulator为零。[正确模型及完整比较](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md)
+
+R1437证明原Cauchy微分全域不能由有限代数微分原函数表示，且 $p$ 换位proper曲线的原全好Hecke系统在所述有限cohomology对象中为零；单一CM点对的独立算术公式仍可研究。[R1437](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md)
+
+新四次 $E_{-200}$ 行的真实旧平移只留 $E_{-50},E_{100}$ 一对，完整原奇矩非零；正密度 $p\equiv5\bmod24$ 的Gaussian ray给完整两期 $f_{d+2}=f_d$。两端、中央环及所有Busemann权均已保留。剩余是原偶矩 $M_0$ 的非零，已知 $M_1\ne0$ 不单独决定它。[完整平移、两期与严格证书](notes/2026-12-08-the-single-rank-one-pair-in-the-complete-quartic-dyadic-moment-and-its-gaussian-ray.md)
 
 ## 同一原导数与已证邻点输入
 
@@ -165,35 +177,6 @@ R1417已把原 Gaussian 整差降到一次 Cartier 读取，并保留三次整�
 
 ## 固定权二投影、超奇异读取与全精度首导
 
-R1421在最大阶的全部四元数范数壳上构造真整形式 \(H_p\)（权 \(3p-1\)），并证明
-\[
- U H_p\equiv\Lambda_{ij,p} f_{75}^{[M]}\pmod p,\qquad
- \Lambda_{ij,p}=-12(p+1)\delta\tau_p M_{ij,p}.
-\]
-这里 \(M_{ij,p}\) 是原首层完整切向矩；两原曲线的旧标签、固定分母及高 \(p\) 壳均保留。右 \(j\) 对称进一步给 \(H_p=A H_{1,p}\)，其中 \(A\) 是 Hasse 不变量，故 \(\Xi_p=\operatorname{KS}(H_{1,p}/A^2)\) 只有二重超奇异极。以固定模参数 \(b:X_1(N)\to E_{75}\)、\(b'=(1-\operatorname{Fr}^{2m})b\)、\(t=-x/y\) 写
-\[
- \Lambda_{ij,p}=\frac{c_bK_p}{\deg b'}\sum_{P\ {\rm SS}}
-                \operatorname{Res}_{P}\big((t\circ b')\Xi_p\big),\qquad
- K_p=\binom{(p-1)/2}{(p-2)/3}75^{(p+1)/6}\ne0 .
-\]
-每个贡献只需实际商曲线的四个局部系数。相应线性泛函在 \(B_p=A G,\ G\in M_4\) 上恒零，而对明确参考 \(B_p=\theta f_{75}\) 严格等于 \(1\)。因此已证明读取映射非零；仍须证明原 \(B_p\) 在它所读的方向上非零。固定权四降权不能代替这一点。[完整范数壳、四局部系数及归一化证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)
+R1421把两条原首位写成固定 $f_{75}^{[M]}$ 的标量。该标量是原超奇异二重极在固定模参数下的总留数，所需四个商曲线局部系数已全算清；读取在 $AM_4$ 上恒零、在 $\theta f_{75}$ 上为1。尚须证明实际原表生成的形式被非零读取。[完整范数壳与归一](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)
 
-R1422保留同一有限旧表 \(W(x,y)\)，令 \(l(x)=\log_p(x/\bar x)\)，并定义
-\[
- \mathcal A_{p,W}(q)=\sum_{p\nmid x,y}W(x,y)(l(y)-l(x))q^{Nx+Ny}.
-\]
-对所有适用的惰素有完整特征零恒等式
-\[
- \lim_{m\to\infty}(-p)^{-m}U^{2m}\mathcal A_{p,W}
- =24\,\frac{\log_p\gamma}{p}\,\mathcal N'_{ij}(0) f_{75}^{[M]}.
-\]
-在该证明所指定的正密度素数集，这个极限正是真正固定权二 nearly overconvergent 形式的 \(U^2=-p\) 投影。第一行 \((i,j)=(225,25)\) 的原导数为 \(\mathcal N'_{ij}(0)/(p+1)\)，第二行 \((-1800,-200)\) 为 \(-\mathcal N'_{ij}(0)/(p+1)\)。只要在无穷 \(p\) 证明至少一个这样的完整投影非零，即完成固定二元组目标；不要求它是单位。
-
-完整旧 Fourier 展开中，每个非零频率满足 \(\chi(\chi')^c=\Omega_{\rm id}^{-1}\)。其固定旁角色 \(\Lambda=\chi\chi'\) 的两个中央 Rankin 因子都非零；全部自共轭 Eisenstein 频率因原秩二中央零而消失。全部剩余项共同拥有变动分量 \(\operatorname{Ind}(\Omega_{\rm id}^{-1}\kappa_X^2)\)。对 \(X=1+T,\ \sigma=l/(2\log_p\gamma)\)，完整开圆盘上还有
-\[
- \lim_m(-p)^{-m}U^{2m}
- \sum_{p\nmid x,y}W(x,y)X^{\sigma(x)-\sigma(y)}q^{Nx+Ny}
- =-\frac{12}{p}\prod_{j\ge1}\frac{\Phi_{p^{2j}}(X)}p\,
-       \mathcal N_{ij}(T)f_{75}^{[M]} .
-\]
-每个固定 \(q\) 系数在紧子盘上一致收敛，求导恢复上式。固定旁因子非零及整个圆盘级数非零，尚未证明移动分量在原点的首导非零。[全精度投影、两类权一切向量与完整圆盘证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)
+R1422的真实固定权二 nearly overconvergent 类保留全部old Fourier频率，完整 $U^2=-p$ 投影为 $24(\log_p\gamma/p)\mathcal N'_{ij}(0)f_{75}^{[M]}$。所有实际非零频率的移动因子都是同一原 $\Omega_{\rm id}^{-1}\kappa_X^2$，旁角色中央值非零，自共轭Eisenstein频率消失；全野圆盘恒等式求导恰恢复原首导。要完成目标，须在无穷研究素数证明 $(i,j)=(225,25)$ 或 $(-1800,-200)$ 的指定投影系数非零。[全部公式及完整证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)
