@@ -417,3 +417,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 22:10 UTC：第九真世界、完整自由靶与严格真肩各归原物
 
 [64格续物](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)48168880784只新接受1步，共9步末物ce4fec79，独立焦1.517976仍败；其中心.55限制须实际定位后释放，不复算相同十案。[完整自由靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8父816d4b81上两实步得到e523c51f、独立误.248495；z(.97)>.0308142的Arb界和48个dyadic正控严格成立，数值曲率/谱仍非连续证。global48170127923直接核真Γ整GC肩三局部门全过，根亲读原日志/正式稿，未迁数值混合世界。
+
+## 2026-12-08 22:13 UTC　新两端的真内距窗口和已落地的共同张量半步
+
+[完整有向证](results/R940-the-released-torus-endpoints-have-exactly-equal-intrinsic-marker-distances-and-both-macroscopic-displacements.md)48172716398/16221984208严格通过改变初末世界后的同一标对内距、全刚体商宏幅和非同像。[实际25时联合半步](results/R940-free-torus-endpoint-markers-give-twenty-four-distance-corridors-and-one-genuine-joint-world-and-metric-step.md)48171436938/16221189190把独立谱log降.897415，两标空间弦差/2为4.07123。48173560404只从此真实半步接全材料重标、自由两标三维与共享张量。
