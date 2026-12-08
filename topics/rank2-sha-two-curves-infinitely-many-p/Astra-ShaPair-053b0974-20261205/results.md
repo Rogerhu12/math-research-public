@@ -264,3 +264,8 @@
 ## 第111补篇
 
 [第111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。](results/R57-one-hundred-eleventh-supplement-the-two-frobenius-graphs-and-the-exceptional-trace-on-the-original-quaternionic-rows.md)
+
+
+## 第112补篇
+
+[第112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。](results/R57-one-hundred-twelfth-supplement-miller-functions-for-the-two-frobenius-graphs-and-the-complete-four-marked-rows-modulo-three.md)
