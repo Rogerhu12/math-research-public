@@ -266,3 +266,37 @@ For a step with a given linear-solve defect, add the last row of (2) to the corr
 The joined cap/annulus is Cauchy-matched at intermediate iterates. Global C2 agreement of the remaining normal Hessian follows at a complete Gauss zero, where the equation is affine in that Hessian entry with nonzero circular coefficient. This result does not declare an intermediate iterate to be a closed isometric embedding.
 
 The [new source](../notes/2026-12-08-e68bc6c3-R601-cauchy-retraction.mjs) and [exact short receipt](../notes/2026-12-08-e68bc6c3-R601-cauchy-retraction-receipt.json) retain the entire calculation. The original cap and field producers are not replayed. This closes the original-cap nonlinear retraction interface; the actual full inverse, strong response, nonlinear convergence and genuinely gripped-cap persistence remain the next obligations.
+
+
+## 6. The original primitive is the exact one-sided curvature jump
+
+The boundary cancellation also has a geometric expression. At a cut put
+\(r=\sqrt{2V}\), \(a=V_\theta\), \(p=v_\tau\), and
+\(Q=w^2r^2-a^2>0\). For the auxiliary metric
+\(\gamma=(g-dr^2)/r^2\), its material components are
+\[
+ E_\gamma=(w^2r^2-p^2)/r^4,\quad
+ F_\gamma=-pa/r^4,\quad G_\gamma=Q/r^4,\quad
+ \sqrt{\det\gamma}=w^2\sqrt W/r^3.
+\]
+Orient the normal of the cut toward increasing material \(\tau\). Its signed geodesic-curvature one-form is
+\[
+ k_\gamma\,ds_\gamma
+ =\frac{\partial_\theta F_\gamma-\frac12\partial_\tau G_\gamma
+       -\frac{F_\gamma}{2G_\gamma}\partial_\theta G_\gamma}
+       {\sqrt{\det\gamma}}\,d\theta
+ =\frac r{\sqrt W}
+       \left(\frac{p(w^2-V_{\theta\theta})}{Q}-u\right)d\theta .
+\]
+The mixed derivatives cancel in this identity. Holding the entire Dirichlet trace and the material metric fixed gives exactly
+\[
+ \partial_p(k_\gamma\,ds_\gamma)/d\theta
+ =\frac r{w^2W^{3/2}}(w^2-V_{\theta\theta}-up)
+ =-rC W^{-3/2}.
+\]
+Therefore the change between the cap slope \(P(V)\) and the annular slope \(p\) is
+\[
+ (k_\gamma ds_\gamma)(p)-(k_\gamma ds_\gamma)(P(V))
+       =r\,B(V,p)\,d\theta .                              \tag{17}
+\]
+Reverse the clock at the other pole consistently. Thus the original full primitive, including all angular modes and the mean, measures the exact one-sided curvature mismatch. Formula (17) is an identity of the two smooth one-sided boundary forms. It is not an assertion of an \(H^1\) test bound for a curvature measure at a mismatched seam; the retraction above removes this mismatch before using R598.
