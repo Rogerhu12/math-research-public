@@ -231,3 +231,16 @@ $$
 控制。另两普通分支的首导出，在同一 Ohta 基上分别是 $i d_p$、$-i d_p$。因此若对无穷多个上述 $p$ 有 $d_p\ne0$，则固定 $E$ 的整个通常 $\Sha[p^\infty]$ 在这些素数处有限。[两次权二单位特化](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)；[整 Ohta 模块](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)；[圆分上同调恒等式](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
 
 至此在秩二权处已识别原类及其足够阶数。尚需控制的是 $d_p$ 在无穷个不同 $p$ 处的非零。两个权二 Teichmüller 单位和有限 Artin 特征中的三条独立全局单位均已有非零证明，它们在相应权的非零尚未限制此权一首导出。立方曲线方面，新固定秩零、一、二包有完整的两个五进环面投影；第一壳的 Frobenius 迹则把原 $F_p$ 的消失阶识别为其完整原函数可继续积分的次数。两项都保留指定原系数的跨素数问题。[固定立方包](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)；[积分阶](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
+
+## J. 原高斯反圆分导数、两个单素位方向与通常有限性（R1348–R1351）
+
+固定 $E:y^2=x^3-34^2x$、$K=\mathbf Q(i)$ 及 $D=K(\sqrt[4]{34/3})$。对每个充分大且在 $D$ 中完全分裂的有理素数 $p$，取原权一交点的正 CM 分支，让权变量及圆分变量独立。在其秩二全局分量 $Z^m_{+,p}$ 上，$\partial_a$ 是两变量对应的反圆分切向，$\partial_P,\partial_{\bar P}$ 是 $K$ 的两个单素位方向。已证明
+$$
+\#\Sha(E/\mathbf Q)[p^\infty]<\infty
+\ \Longleftrightarrow\ \partial_a Z^m_{+,p}\ne0
+\ \Longleftrightarrow\
+  (\partial_P Z^m_{+,p},\partial_{\bar P} Z^m_{+,p})\ne(0,0).
+$$
+二下降给 $E(\mathbf Q)$ 的秩恰为二。两变量原类在完整全局上同调中等于一个中心可逆因子乘真正椭圆单位类，后者由全局复形的带符号极大子式向量表示。若 Selmer 维数大于二，所有一阶导数都消失；维数恰二时，两个独立点的反圆分混合高度给非零的原反圆分导数。这补上了仅有圆分充分条件时缺少的逆向。现在须证明上述**同一个反圆分导数在无穷多个不同 $p$ 处非零**，或在其他固定秩至少二曲线或有限族上建立同样的无穷性。[两个单素位 Bockstein](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)、[两变量原类及充要条件](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md)。
+
+第二个诱导域 $\mathbf Q(\sqrt{-102})$ 上的反圆分 Bockstein 已缩至一条奇异 Kato 列与一个局部有限类的对数；其非零及超过两个有理点的 Selmer 方向仍需控制。固定立方曲线 $y^2=x^3-648$ 与 $y^2=x^3-200$ 已有同一个判别式五四元数球上的原四阶比值，完整二阶或三阶矩提供有限族途径。R1352 源稿已经复核，待正式登记；完整的五处、二处旧测试与两个 CM 域给同一原系数，第七项已经非零，目标投影下的原二阶、三阶矩仍待证。[第二诱导域](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)、[两条秩二曲线](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)、[R1352 已审源稿](notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
