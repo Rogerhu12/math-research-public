@@ -1,0 +1,54 @@
+name: Bound the complete Neumann kernel on the real explicit Hessian collars
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-nonlocal-explicit-hessians.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48056648906
+          artifact-ids: '16164784020'
+          path: ${{ runner.temp }}/in/comparison
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          path: ${{ runner.temp }}/in/narrow
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_positive_hessian_kernel.py "$RUNNER_TEMP/in" topics/visible-flex-exact-nearby/notes | tee "$RUNNER_TEMP/explicit-spikes.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neumann-explicit-hessians-${{ github.run_id }}
+          path: ${{ runner.temp }}/explicit-spikes.json
+          retention-days: 2
+          if-no-files-found: error
