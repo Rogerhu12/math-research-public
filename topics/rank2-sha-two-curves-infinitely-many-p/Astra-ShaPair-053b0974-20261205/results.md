@@ -109,3 +109,7 @@
 第79：同一真实Stark顶楔收缩给每个原单aux类在全局H¹中的MW直线，RZ_q=p^(r+t)l_q Rκ(P_q⊥)。添研究处真Tate商行后，任意原双aux读数满足 v_a H=min(a,t+2v_a det e)，无需预选MW基packet。无限分支全零，跨p非零未得。
 
 [完整证明](results/R57-seventy-ninth-supplement-the-global-one-prime-robert-line-and-the-two-prime-determinant-at-every-supersingular-depth.md)。
+
+## 第80补篇
+
+[第80：同一原g经两个73-Legendre平移给精确g3旧函数商，双侧ratio读数在整个群环满足unit×原四colour周期平方；原参考分母为unit，包括β=−1。原分子第一角仍须非零。](results/R57-eightieth-supplement-both-sides-of-the-original-split-four-colour-comparison-on-one-robert-function.md)
