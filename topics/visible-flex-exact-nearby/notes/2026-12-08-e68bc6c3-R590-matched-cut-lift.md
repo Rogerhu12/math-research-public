@@ -97,3 +97,39 @@ In the full nonlinear identity \(w^2FW^{-3/2}=-\partial_\tau G+\mathcal L\) of R
 For the full weak row use the unprojected momentum identity with its boundary primitive. Integration by parts leaves the same trace \(G(v,P_{\rm cap})\) at the old and new cuts. It converges as the cut data converge. On both shrinking intervals \(G,\mathcal L\) have uniform angular \(L^2\) norm, giving \(O(\sqrt e)\) in the dual norm against the test and its radial derivative. On the rest, along a convergent sequence of locked parameters, the original strong meridional equations give convergence of the densities to those at an R590 lock. Every such accumulation point in the certified degree domain has full norm \(<1.799200\,10^{-11}\). Compactness gives the stated \(1.800\,10^{-11}\) upper bound for sufficiently small widths. This re-solved field can move on the negative band. Its quantitative cap and label bounds require their own comparison.
 
 The [directed price](2026-12-08-e68bc6c3-R590-matched-cut-lift.mjs) consumes the same 96+480 R590 rows as the complete positive graphs. It adds the analytic collar bound to the outermost closed layer of each end. No new physical coefficient or spectral matrix is required.
+## Differentiating the matched trial in the original meridional product
+
+With the high part of the explicit correction held fixed, the projected derivative on the complete material \(PH^1\) space and the two scaled scalar inputs has inverse norm below **226065**. One can instead preserve the high Cauchy relation as the low Dirichlet trace moves. The resulting derivative has inverse norm below **248039**, and its action on the negative of the actual projected defect has product norm below **\(1.837\,10^{-13}\)**. These are full meridional statements in both orientations of the two regular cut graphs. The material gauges use their original linear definitions.
+
+For the first assertion compare to the R590 inverse 209199 in the same variables. The change of the symmetric volume form is bounded by \(3.353944\,10^{-7}\) from the gradient and potential prices above. Both cap Dirichlet traces are fixed, hence both natural DN operators are identical. The old primitive seam terms disappear. The bound \(2.122\,10^{-8}\) times the squared trace cost 1.0000161 suffices for these terms using the [actual two cut prices](2026-12-08-e68bc6c3-R590-polar-crossing.md); this uses the physical derivative cost 138 on a finite angular argument. At the south \(g=0\). At the north the \(\eta\)-differential acts by a constant metric homothety on the correction support. In units \(16\delta\eta\) its differentiated body density, up to orientation, is
+\[
+ (2g/16)w^2J\,[X+C+2Kv+F(1+\tfrac32(P^2+A^2)/W)],\qquad J=W^{-3/2}.
+\]
+Here \(P=v_\tau/w,\ A=v_\theta/w\) only in this formula. The coefficient \(g\) is unchanged. Bound \(|\Delta(P^2+A^2)|\le2|\Delta v|+|\Delta W|\), use the six true northern lift increments, and multiply the value-source supremum by \(\sqrt e\). This costs \(4.894\,10^{-13}\). At the original cut the two lower-limit contributions from differentiating the genuine cap slope cancel between states with identical Dirichlet trace. The remaining difference is the integral of \((\partial_\eta D)/16\) over the slope gap; \(|\partial_\eta D|\le 2(1.235)J[3.881+1.5(2.881)(2.57)/4.4]\) there. Its entire dual cost is \(<9.544\,10^{-16}\). The exterior column is fixed and zero on these collars and both gauges remain linear. Combining the field and amplitude bounds gives a joint perturbation \(<3.566148\,10^{-7}\). The inverse estimate follows by a Neumann series.
+
+To let the high boundary slope follow the actual polar graph, use the fixed trial above as center. For a changed pair of low Dirichlet data and amplitude, add to its prescribed high field an extension of the difference of the two true high polar slopes (new minus central), separately at each end. For physical frequencies \(n=3j,\ j\ge47\), define
+\[
+ (\mathcal L q)_n(t)=\sigma\ell_n\phi(t/\ell_n)q_n,\qquad
+ \ell_n=e/\langle n\rangle .
+\]
+It has zero Dirichlet trace and the prescribed high slope at the cut. The finite material inputs to the genuine cap map are smooth and its output is analytic in angle, justifying this modewise construction. With the unweighted physical Bessel norms, direct integration gives
+\[
+ \|(\mathcal L q)_\tau\|_2\le\sqrt e\|q\|_{H^{-1/2}},\quad
+ \|(\mathcal L q)_\theta\|_2\le .082e\sqrt e\|q\|_{H^{-1/2}},\quad
+ \|\mathcal L q\|_2\le .082e\sqrt e\,\|q\|_{H^{-1/2}}/141 .
+\]
+At a zero of the new projected system the remaining slope mismatch is low, since the high slope was imposed. Its projected primitive then vanishes, and positivity of \(PDP\) implies the full slope matches as long as the polar chart is retained.
+
+The high polar differential \(Q\,DP_c P\), \(Q=1-P\), costs \(<.022036,.003751\) from \(H^{1/2}\) to \(H^{-1/2}\). In the R484 trace orientation conjugate the true natural graph by writing \(DP_c=D_c^{-1}\Lambda_c\) plus a signed \((M_c/C_c)\partial_\theta\) term. The leading constant multiple of \(|D_\theta|\) has no high output. Specifically \(D_c/a_*=(1+a)/(1+D_0)^2\) and \(|M_c/C_c|\) in the \(1.01\) Wiener norm is at most \(1.0315 T/(1-1.013T)\), where \(T=.00125,.00021\). Use \(\|a\|\le1.013T,\ \|D_0\|\le .000343201T\), \(a_* >.22,.14\). With multiplier cost 8.447 let \(d=8.447[2\|D_0\|+\|D_0\|^2+\|a\|]/(1-\|a\|)\). The derivative minus its diagonal principal term has norm at most
+\[
+ d+(1+d)a_*^{-1}\|\Lambda_c-a_*|D_\theta|\|+
+ 8.447(1.0315T)/(1-1.013T).
+\]
+The small-cap comparisons above give \(<.000090,.000017\) in the middle factor's absolute DN difference, including the actual center and north scale. The same bound applies to arbitrary input **before** its high projection and after removal of the complete diagonal term. The north scaled-amplitude high slope costs at most \((2.47/16)[(.08+.516)c+(.003751)(2.22)]\) by the homothety identity \(P_c-DP_c[v]\) and \(\||D_\theta|v\|_{H^{-1/2}}\le\|v_\theta\|_2\). There is no southern amplitude term.
+
+Finally \(P(\mathcal L q)_\tau=0\). In radial testing subtract the angle-independent \(a_*\) from \(D_s(t)\). The price is at most the preceding short-cell \(d_D\) plus \(a_*(.001211,.000144)\) from the cap primitive chart (use \(a_*<.23,.15\)). The two off-diagonal entries are bounded by \(S<(.009508,.000702)/4.4^{3/2}\) and the angular one by \(G=2.95/4.4^{3/2}\). An entire lifted \(H^{-1/2}\) response therefore costs at most
+\[
+ \sqrt e\,\big[(d_D+a_*\delta+.082eS)^2+
+ (S+.082eG)^2+(.01\cdot.082e/141)^2\big]^{1/2}.
+\]
+For free Dirichlet variations the complete two-end trace operator costs less than 1.000009. Combining the two fields in quadrature and adding the northern amplitude in the Euclidean input norm gives the joint extra cost **\(3.918959\,10^{-7}\)**. The lifted field vanishes in both gauges and on the whole negative band. Apply the inverse inequality to the sum with the preceding fixed-trial difference. This proves the assertions at this point. Uniformly solving a prescribed fixed-width nonlinear neighborhood and controlling rotation on that neighborhood require further estimates.
