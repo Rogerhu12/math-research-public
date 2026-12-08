@@ -18,3 +18,25 @@ Each integration rectangle lies inside a single polynomial piece of the trial po
 
 * [Rounded rational test forms](../scripts/r940_build_two_crossed_closed_period_forms_on_the_complete_five_step_torus_from_its_unregistered_bishop_chart.py)
 * [Directed physical integrals](../scripts/r940_integrate_two_crossed_period_forms_for_a_registration_and_scale_independent_obstruction_on_the_actual_physical_torus.py)
+
+## Directed result on the whole five-update images
+
+Native run 48001042737 succeeded at all four stages. Job 147256073142 stored the two rational period vectors and both periodic vertex potentials in artifact 16141317799, 155572 bytes, SHA256 3b186ec17c1fc935fdc06c15d69e9a7bf323c332562ec569599334e6320b6e48. The intended phases are $h=0$ and $h=.525$. The two exposed period vectors are
+\[
+ a=(-1007,100000)/100000,\qquad b=(-100000,-48)/100000.
+\]
+Their oriented cup product is $1.0000048336$. At each resolution the intervals below enclose the complete physical surface integrals.
+
+| Arc enclosure, octant arc, full circle subdivisions | Initial energy of $a$ | Later energy of $b$ |
+| --- | --- | --- |
+| $16384,128,128$ | $[5.628156043762,5.664080317962]$ | $[.173897949647,.174602119960]$ |
+| $32768,256,256$ | $[5.637597127533,5.654567377320]$ | $[.174090883789,.174403293296]$ |
+
+The later energy uses the same period basis in the continuously registered physical tube, at its own actual embedding. The exact positive lower bound is
+\[
+ \epsilon\ ≥\ \frac{21616397585359735177}{3103413812487651792823}
+   >0.00696536101.
+\]
+This excludes a common metric at one part per million for the five-update physical torus even after arbitrary positive time-dependent conformal scaling at every material point and arbitrary continuously varying material registrations. The area-normalized movie and its explicit matched area-form registration are covered. The physical shape changes returned by subsequent world updates change the conformal structures and require their own test.
+
+The initial directed integral came from 147256277146, artifact 16141970609, 326 bytes, SHA256 c9a369e9c01235f5b7b080e55d686e13db60492beaca0ce8697e59746476c328. The later directed integral came from 147256277217, artifact 16142110517, 323 bytes, SHA256 378b18b0a633568d1ae468854d5008b90661d3bae8116ad6bc82779d28e088b8. Each reports zero failed integral layouts.
