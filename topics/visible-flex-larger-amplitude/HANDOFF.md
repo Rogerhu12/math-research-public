@@ -6,7 +6,7 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and current checkpoint
 
-Latest actual partial clone/pull--rebase: **2026-12-08T18:24:47Z**, head **842286dcabdfc36a86cf4b9c3e21377658429d7d**, run48126089671/job147702333377, return0. Full log read; immediate rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T18:33:47Z**, head **100ee4541f644d05d3a8f096bb615dd1ed646c9d**, run48131501272/job147708590187, return0. Full log read; immediate rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actually pull at least hourly and after any NFF/405; immediately inspect changed rules, compare ancestry, retry ordinary rebase, never force. API reads are not pulls. PR117 recovered after actual18:21:03Z and18:24:47Z pulls and merged as4dfa734eb9aa8e1a04aac73fbe44939724d564de. Host remains unavailable; V8 resets at18:06 and18:19/20 lost runtime stores. Completed external returns remain completed; absent returns stay pending.
 
@@ -18,7 +18,7 @@ Native17 completed all17 schemas/22 guards and both whole consumer scans; root m
 
 ## Original budgets moved to native execution
 
-[Exact inputs and pending returns](notes/2026-12-08-original-native-budgets.md) accompany the owned original-budgets workflow. The seven SP packs restore52 real eager modules/155 require occurrences; the OSC bootstrap restores25 exact original modules. Both verify all selected source bytes/Git IDs before execution. No scientific budget or stopping rule is changed. Whole-disk guard22, fourth fixed density, band69/band28 and the weak20→14→12 pipeline must return naturally. Deployment is not a completed scientific return. Separate administrative read jobs maintain the hourly actual-pull obligation without interrupting these jobs.
+[Exact inputs and pending returns](notes/2026-12-08-original-native-budgets.md) accompany the owned original-budgets workflow. The seven SP packs restore52 real eager modules/155 require occurrences; the OSC bootstrap restores25 exact original modules. Both verify all selected source bytes/Git IDs before execution. No scientific budget or stopping rule is changed. Native48131501272 is running: whole_disk147709255088 and weak_latitude147709255263. Its read_rules147708590187 completed actual pull and unchanged-rule checks. Whole-disk guard22, fourth fixed density, band69/band28 and weak20→14→12 must return naturally; no terminal scientific result yet. Separate administrative read jobs maintain the hourly actual-pull obligation without interrupting these jobs.
 
 ## Global chord and actual closure
 
@@ -26,7 +26,7 @@ R1438 gives the whole squared-radius criterion and signed moments; R1440 gives t
 
 R1444's exact four moments join actual open positive/negative donors. Root completed all4 first-input and3 lower-curvature original interval budgets plus600×5 frame checks. First input has C D0>13.398966. A distinct fixed smoothed narrow strip has C<4.09 and intrinsic diameter<1.71; no whole D/tube/closure/displacement follows.
 
-Pure pack44fab49abd66fa23d0f6d10e3f752ded3bd8f103(14610B) now has root's full proof review and all original3 grids/5a×2sign contact budgets completed. It supplies smooth-data supercritical curvature-layer balance and a bounded negative-K Bour sonic receiver. A rational capacity comparison is checked. It is pending publication, with attribution R. Caddeo and no extension of the balance theorem to arbitrary C² data. Contact and local charge do not pay an open seam. Exit pack3a41c100d9c7dbca33e5b742a6d49af2a4cc7ce5(45335B) and subsequent c46f061db7417ef93e2118adc059c63c25185351 preserve actual poses and failed whole-body budgets. Continue actual star-domain/receiver matching and all of the geometry.
+[R1445](results/R1445-supercritical-curvature-balance-and-a-bounded-sonic-receiver.md) publishes smooth-data supercritical curvature-layer balance and a real negative-K Bour sonic receiver. Root derived the full proof and exact rational capacity/C<2.645 bounds, and completed all original3 grids/5a×2sign160×50 contacts from44fab49abd66fa23d0f6d10e3f752ded3bd8f103. Classical attribution is R. Caddeo et al.; the global balance is not claimed for arbitrary C² data. Contact and local charge do not pay an open seam. Exit pack3a41c100d9c7dbca33e5b742a6d49af2a4cc7ce5(45335B) and subsequent c46f061db7417ef93e2118adc059c63c25185351 preserve actual poses and failed whole-body budgets. Continue actual star-domain/receiver matching and all of the geometry.
 
 ## Weak waist and common g
 
