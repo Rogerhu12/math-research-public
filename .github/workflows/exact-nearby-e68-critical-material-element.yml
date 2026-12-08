@@ -1,0 +1,145 @@
+name: Certify the complete radial interpolant on the critical material element
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-critical-material-element.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  segments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        side: [-1, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47998180140
+          github-token: ${{ github.token }}
+          name: common-physical-input
+          path: ${{ runner.temp }}
+      - if: ${{ matrix.side == -1 }}
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47998180140
+          github-token: ${{ github.token }}
+          name: lower-physical-input
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47998905655
+          github-token: ${{ github.token }}
+          name: matched-signed-radial
+          path: ${{ runner.temp }}/matched-radial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48001598866
+          github-token: ${{ github.token }}
+          name: matched-curvature-features
+          path: ${{ runner.temp }}/features
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159484829
+          github-token: ${{ github.token }}
+          name: certified-physical-segment-exteriors-48159484829
+          path: ${{ runner.temp }}/exteriors
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          side=${{ matrix.side }}
+          if [[ "$side" == "-1" ]]; then node "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" features/new.ndjson posterior.ndjson; else cp features/new.ndjson posterior.ndjson; fi
+          tar xf common.tar
+          if [[ "$side" == "-1" ]]; then tar xf lower.tar trace interior; fi
+          cd banks
+          inputs=()
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            inputs+=(--bank "$dir/rows.bin")
+            high="$RUNNER_TEMP/high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then high="$RUNNER_TEMP/spline/spline-high-border-0-47937527657"; fi
+            low="$RUNNER_TEMP/spline/spline-low-border-$i-47937527657"
+            (cd "$high" && sha256sum -c hashes.txt && test -s summary.json)
+            (cd "$low" && sha256sum -c hashes.txt && test -s summary.json)
+            inputs+=(--high-border "$high/border.bin" --low-border "$low/border.bin")
+          done
+          if [[ "$side" == "-1" ]]; then
+            inputs+=(--trace "$RUNNER_TEMP/trace" --zero "$RUNNER_TEMP/matched-radial/signed-radial.bin")
+            for i in {0..7}; do inputs+=(--inside "$RUNNER_TEMP/interior/real-meridian-trial-interiors-$i-47962796091"); done
+          fi
+          python "$RUNNER_TEMP/science/material_terminal_complete_element_observations.py" produce --clock ritz-clock.json --head directional-head.json --radial "$RUNNER_TEMP/radial/penalties.bin" --local "$RUNNER_TEMP/posterior.ndjson" --midpoint "$RUNNER_TEMP/features/midpoint.bin" "${inputs[@]}" --which "$side" --exterior "$RUNNER_TEMP/exteriors" --target 2032 --count 1 --retain-raw --out "$RUNNER_TEMP/local"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-element-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/local/
+          retention-days: 2
+  join:
+    needs: segments
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: complete-element-*
+          path: ${{ runner.temp }}/graphs
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_complete_element_observations.py price --exterior "$RUNNER_TEMP/graphs" --target 2032 --count 1 --out "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-critical-element-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 2
