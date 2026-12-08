@@ -15,3 +15,9 @@
 修正旧Hamilton实现：用三进自扭与正规化子的直接反交换反证确定B3∞，全division表示维数12和4、其中单位环面不变W才为二维，并算出真实z=1+δj的混合矩阵。二进相反四次线经真实j对应，两个原rank-two signed级数均与新模型相差Iwasawa单位。完整固定字符分解给两不同普通CM字段及其确切off-diagonal切线；单copy原椭圆曲线的经典holomorphic点regulator恒零。旧R1436页面保留为明确撤回记录，主目标仍未完成。[完整证明](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md)。
 
 实际同步：2026-12-08 19:49:21 UTC，Actions run 48146528314 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cfce135aa384de36571d13f879a86d38c5660019**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1437：完整CM端点核及原好Hecke系统的代数比较边界
+
+对原Hamilton分布证明真实Busemann换基、全边界支撑和一个hyperbolic元的无穷线性独立Cauchy轨道。每个小环带的留数恰为实际shadow质量，因而整个Cauchy微分不在任何有限Cp(z)代数扩张中；p换位后的proper曲线判别式2p，其全好Hecke的原E300系统在H1及所指定有限constant/Tate过滤中均为零。保留单一CM点对特殊值的可能算术公式；这些边界不决定原导数非零。[完整证明](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md)。
+
+实际同步：2026-12-08 20:01:05 UTC，Actions run 48148789300 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c948a5d35c610e3f720ab222221a0bd95ea20367**；相对前次已读提交，根 README 与本课题 README diff 均为空。
