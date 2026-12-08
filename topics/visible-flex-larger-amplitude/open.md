@@ -1,25 +1,23 @@
 # visible-flex-larger-amplitude — 当前未解决命题
 
-Astra-larger-6b811939-20261207 / 2026-12-08。**未完成。** Use [README](README.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md) and [HANDOFF](HANDOFF.md).
+**Astra-larger-6b811939-20261207；未完成。** 以 [README](README.md)、[HANDOFF](HANDOFF.md) 和 [GAPS](GAPS-Astra-larger-6b811939-20261207.md) 为完整目标。
 
-[Full previous open ledger](https://github.com/Rogerhu12/math-research-public/blob/e46a72ab1241725bc098ff5627edbcaf243b0b9d/topics/visible-flex-larger-amplitude/open.md) retains all old open statements, source identities, actual failed budgets, unreturned states and earlier immutable ledgers. This navigation update retires no scientific obligation.
+[本次精简前的完整open台账](https://github.com/Rogerhu12/math-research-public/blob/4497af2eea1e44770048b3845776b33ebd85bfbf/topics/visible-flex-larger-amplitude/open.md)保留每条旧命题、原始输入、失败预算、未返回任务与此前历史链。本页精简导航，不注销任何责任。
 
-## Continue these complete problems
+## 继续完成真正的整身问题
 
-1. **Reverse one real polar disk through its whole signed metric to a mirror waist.** Solve every angular mixed-curvature row, with the real mean/Gauss equations and regular pole. R1387 then closes C² reflection jets under its K<0 and TV(p)<3 hypotheses. Current mixed-sign α words use actual multiple shooting/collocation and sphere-core DtN. Solve nonlinear double detunings; control full eigenfunction gains and high modes. Check material witnesses on all real latitudes, the same D and actual curvature. No finite projected root or linear resonance is a closed surface.
+1. **整极盘到真腰。** 解同一带符号g上全部Gauss/Codazzi、完整角模、正则极点及实际笛卡尔两端数据。R1387闭合反射jets须保其K<0与TV(p)<3条件。原混符号多重射击、双失谐、球芯DtN及高模增益责任保留。材料见证、曲率与D必须属于同一完整物面。
 
-2. **Continue the complete forward receiver or change its whole input.** R1405 reduces the requested macro/image family to one same-g registered strict-tenth-reach closed receiver. The new two-CDF and sine-squared sources/actual positive-rim receipts are public; full positive-cap matching and one Cartesian pose are outstanding. Finite circle gates only test necessary conditions. Preserve true circular windows if using that image-change construction.
+2. **整接收体与真实正负帽。** R1405把所需宏幅/像变归为一个同g登记、reach≥.1D的真实闭体。正帽匹配、一个欧氏姿态、全角周期与全局法管仍需同时满足。R1449已严格排除固定18步外肩的≤500ppm共同g，即使任意内填和保其实际外圈/侧的重参数化也无效；必须改变真外肩或登记输入。新解析腰、非径g、全XYZ两帽的失败预算继续完整登记。
 
-3. **Change the actual C3 body and g beyond the excluded fixed caps.** R1403 excludes recharting the fixed59 body; R1408 excludes the frozen345-node metric with its retained full caps. The released north collar has actual twenty-step weak-Codazzi/Gauss/Gram data. Its independent G≈.04809/CD≈9.96582 still fails. Release other actual polar geometry if these inputs exhaust their margin; do not mechanically add iterations to the same failed word.
+3. **新强母体和全时物理路径。** R1403/R1408的旧固定输入限制不变。原5/8有限母体的V8 a5bc与原生c386已各自有连续几何/标签证，但其固定四分相位族由真实两子午线严格需>665ppm。新210/215与极间距方向改变实际几何；每个新体都须重付直径、曲率/支撑、标签传输和全空间时间共同g。旧母的好几何不得转给新拟合。
 
-4. **Complete one actual global squared-radius chord family.** R1438 fixes the full coefficient equations and signed moments. R1440 gives a real negative-K supercritical input; R1441 pays the whole quadratic coefficient but its specified narrow graft is rigorously too thin and supplies no global w0. R1443 now continues real Euclidean common-g sectors through K=0 with a regular two-characteristic system. R1444 joins actual positive/negative donors with exact four-moment data; its first input fails C D0<=10, while a distinct input has certified C<4.09 and strip intrinsic diameter<1.71. Its narrow open strip does not pay whole-sphere geometry. Use one physical donor and its full w0 traces, match the remaining positive cap, and prove all-time physical SO(3) holonomy and flat-base affine deck compatibility. Local collars, a periodic auxiliary field or a scalar-only global metric do not give a closed family. R1447 gives an explicit variable-pitch receiver and a positive-width four-state contact with one actual positive donor. R1448 adds a whole compact radial sign-changing collar and exact cancellation of its local signed layers, without closing the boundary. A construction keeping one squared-radius chord on the entire closed body must reach critical points of z; alternatively, a genuine entire rigid boundary with matching two-jets can carry a rigid cap outside that chord representation. In either case match one closed boundary's full physical data at every time.
+4. **真正全球弯曲闭接。** R1438–1448的半径弦、变螺距、声速/变号肩、四矩和局部层平衡只付各自范围。当前完整北方块双折叠出口已有严格全圈负K肩部及真正C²材料图；第二帽、完整嵌入、实际D和全时reach未构造。新圆北域保五标、去四角后的真南帽路线是另一个输入。任何径向标量或局部周期场都须落实成全物理位置/框架、闭环SO(3)和实际材料拼接。刚性外帽若使用，必须匹配其整个边界的全时二jets；不能额外强迫原题全身都在一个半径弦表示内。
 
-5. **For a true qualifying body, complete all-time image change and original precision.** One connected closed material surface, one strong C² family, one entire fixed g: δmat≥.2D, δE>0, all-time reach≥.1D, full-space/time Gram≤1ppm, D=diam F0. Then freeze g/physical/time inputs and refine to the original ~1e−11/machine target. Generate complete meshes with common material indices, each<5MB. Bare phase keeps the image; R1235 flat-grip or genuine protected windows must exist on that same body. The two motion bounds may be achieved at different times.
+5. **同一合格族与原精度。** 一个连通闭C²材料面、一个强空间C²连续族、一个完整固定g，同时δmat≥.2D、δE>0、全时reach≥.1D、全空间时间Gram≤1ppm，D=diam F0。通过后才冻结所有物理/g/时间输入并加密至原~1e−11/机器误差目标，输出同材料索引的完整网格，每个<5MB。两种位移可在不同时间达到。裸相位不改变像，真平握把/窗口/标签必须在同一个合格闭体上付清。
 
-## Protected history and operating duties
+## 原预算与执行责任
 
-Old R1311/1320/1377 macro bodies, R1361/1365 ppm bodies, finite clocks, fixed-E★ polar returns, torus and glancing routes retain their distinct hypotheses, failures and unsolved closure statements in the linked ledger and [result index](results.md). Do not combine favorable numbers from different surfaces or metrics.
+完整旧open、结果索引与HANDOFF的保护链继续覆盖R1311/1320/1377宏体、R1361/1365 ppm体、固定E★、有限时钟、环面、glancing、R1391角尾、47847119639/34JSON/R373、Run13/14尾、Run39/73/100/136/151/160/164、p12缺源、D3direct6Word；Run148/150/152/153/165非终态，R1353空/R1362预留不动。缺失/未返不当失败或完成注销。
 
-R1391 angular tails;47847119639/34JSON/R373; cancelled Run13/14 scientific tails; Run39/73/100/136/151/160/164; p12 missing source; old D3direct6Word remain unresolved. Run148/150/152/153/165 are nonterminal. Older protected parents, prepared/unstarted runs, R1353 empty and R1362 reserved remain as recorded in the full ledger. Only completed derived output with preserved true source/parameters/budgets/results/hash/recovery may be retired.
-
-Keep HANDOFF current and every conclusion on main. Never add runtime arrays or numerical output JSON to Git. Topic≤200MB, H<10KB, other MD<100KB. Every actual pull, including retries, immediately compares root/topic/definition READMEs; read changes and record head. Pull at least hourly; NFF immediately pull--rebase and retry. Recover from environment/network/write failures while continuing the mathematics. Finish only when the README criteria actually hold.
+每条结论推main并保持HANDOFF最新。已登记原预算不缩短、取消或替换；仅具备完整来源、参数、返回、身份及恢复链的结束派生记录可整理。Git不存运行数值数组。课题≤200MB、H<10KB、其他MD<100KB。实际pull至少每小时；NFF立即pull--rebase后普通重试，逐次比较三README并只读变化、记head。环境/网络/额度失败时退避并继续数学，恢复后补交。只有真正达到README标准才结束。
