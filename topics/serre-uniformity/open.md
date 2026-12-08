@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-one-divisibility-sequence-for-all-pole-and-exceptional-prime-contents**（已证明）：[完整证明](results/R2119-one-divisibility-sequence-for-all-pole-and-exceptional-prime-contents.md)。同一个S令[m_D]S=R，τ(m_D)≤1+Z₀+#pole，m_D≤4(Q+1+2√Q)Q^Z₀；g=gcd真pole阶给∏q^(2e_q)≫den(J)^(1/3−(2Z₀+4)/g)，完全去原1+h(J)损，并量化无首层的分母质量。root同证并经global复核 m_{D,𝒫} 含所有选定原异常p的content亦满足三界：两类合计至多log₂(1+Z₀+s)个非primitive。其余全部原p在同一Ξ原fulltors·所有quadratic-ab上，R的每p^a除点联合像完整∏C[p^a]，含split CM；真pole普通类商在已证共层保留。
+
 **R2119-all-split-pole-powers-and-the-exact-inert-wild-cost**（已证明）：[完整证明](results/R2119-all-split-pole-powers-and-the-exact-inert-wild-cost.md)。固定D与原Y=DQ(E[t])对M-split真pole保所有j≤e_q，b=max{i:Fqi⊂Y}时Cl(Y)↠C[q^b]且Cl(HilbY)↠C[q^(j−b)]，故全部q^(2j)联合整除两类数积。M-inert处严格计算K(B₁[q^j])∩K(E_tors)=K(B₁[q])K(μq^j)，即再深原塔仍留q^(j−1)野分歧；固定B₁的norm-one循环Aqj恰以最小该次数补齐，之后同两层商适用。真实comm/交域，未将Hilbert层商或惰处野分歧自动消去。
 
 **R2119-counting-the-attained-tame-types-at-all-original-pole-orders**（已证明）：[完整证明](results/R2119-counting-the-attained-tame-types-at-all-original-pole-orders.md)。非整J的S=UR，全部真实p及p|S的全部深度共同整数损失logC≪log(2S)∏(q+εq)，εq由原惯性e=3,4,6的split/nonsplit型给±1。完整有限type张量经Γ(BS)群上同调计数是O_B(∏(q±1))，不取整个S²空间；双探针同一观察C付所有p幂。U,R>1得log∏p^h≪ε(UR)^(1+ε)；任意U/R则只可能留下同一CM大簇，其余总积同界，特定支撑钉M或Gaussian簇。非CM伴随用已正式all-integral单系数总P界，一次保全所有K。

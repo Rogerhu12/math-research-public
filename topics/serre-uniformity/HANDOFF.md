@@ -24,3 +24,16 @@ root独占正式results与五表，各代理HOLD main。待正式：ray/Selmer19
 
 
 本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：allcontent
+
+**R2119-one-divisibility-sequence-for-all-pole-and-exceptional-prime-contents**（已证明）：[完整证明](results/R2119-one-divisibility-sequence-for-all-pole-and-exceptional-prime-contents.md)。同一个S令[m_D]S=R，τ(m_D)≤1+Z₀+#pole，m_D≤4(Q+1+2√Q)Q^Z₀；g=gcd真pole阶给∏q^(2e_q)≫den(J)^(1/3−(2Z₀+4)/g)，完全去原1+h(J)损，并量化无首层的分母质量。root同证并经global复核 m_{D,𝒫} 含所有选定原异常p的content亦满足三界：两类合计至多log₂(1+Z₀+s)个非primitive。其余全部原p在同一Ξ原fulltors·所有quadratic-ab上，R的每p^a除点联合像完整∏C[p^a]，含split CM；真pole普通类商在已证共层保留。
+
+核验：6398消息源root独算blob41dd7acb3f93a79f3380d879caec5ffe94bb1eaf核同；root/global独核单一S全divisors、各prime仅一个首次出现、2/3界<30、链每步≤Q及g指数。root新增合并原p推论由global复核，并回读joint4bb980d的split-CM完整H¹/满像条件；Ingram原文Th3与p612已直接核。
+
+
+splitinert已2033ec7bf277d563a73d919a9c1f3c267ba35470推并immutable blob2c10a600965118c212c7be587264b2bc6e93ffae核同。allcontent正式另含root联合原p的(3)(4)，global独核通过并确认split-CM也在joint原定理覆盖，不只p惰M。近线性abed97bc immutable blob739fe61a8ddf7eb0f47a82b79f5c8990853743f2核同。
+
+
+本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。

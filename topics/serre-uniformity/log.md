@@ -210,3 +210,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 固定D与原Y=DQ(E[t])对M-split真pole保所有j≤e_q，b=max{i:Fqi⊂Y}时Cl(Y)↠C[q^b]且Cl(HilbY)↠C[q^(j−b)]，故全部q^(2j)联合整除两类数积。M-inert处严格计算K(B₁[q^j])∩K(E_tors)=K(B₁[q])K(μq^j)，即再深原塔仍留q^(j−1)野分歧；固定B₁的norm-one循环Aqj恰以最小该次数补齐，之后同两层商适用。真实comm/交域，未将Hilbert层商或惰处野分歧自动消去。
 核验：10077源经消息完整恢复，root独算Git blob ae00100be595ad3bd3de7d33e844e8c21cb2078e与作者本地值同（当时未远端写入），root/kummer全证明独审。cyclic norm-one derived=q^bV、height2 primitive valuation、无限Tate塔任abelian q商仅cyclotomic与固定CM反cyclotomic最小补度均核。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-one-divisibility-sequence-for-all-pole-and-exceptional-prime-contents.md完整证明及五表同步。
+同一个S令[m_D]S=R，τ(m_D)≤1+Z₀+#pole，m_D≤4(Q+1+2√Q)Q^Z₀；g=gcd真pole阶给∏q^(2e_q)≫den(J)^(1/3−(2Z₀+4)/g)，完全去原1+h(J)损，并量化无首层的分母质量。root同证并经global复核 m_{D,𝒫} 含所有选定原异常p的content亦满足三界：两类合计至多log₂(1+Z₀+s)个非primitive。其余全部原p在同一Ξ原fulltors·所有quadratic-ab上，R的每p^a除点联合像完整∏C[p^a]，含split CM；真pole普通类商在已证共层保留。
+核验：6398消息源root独算blob41dd7acb3f93a79f3380d879caec5ffe94bb1eaf核同；root/global独核单一S全divisors、各prime仅一个首次出现、2/3界<30、链每步≤Q及g指数。root新增合并原p推论由global复核，并回读joint4bb980d的split-CM完整H¹/满像条件；Ingram原文Th3与p612已直接核。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
