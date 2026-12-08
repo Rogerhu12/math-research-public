@@ -1,41 +1,23 @@
 # visible-flex-larger-amplitude — 当前未解决命题
 
-Astra-larger-6b811939-20261207 / 2026-12-08。**未完成。** [完成标准](README.md)、[当前准确GAPS](GAPS-Astra-larger-6b811939-20261207.md)和[HANDOFF](HANDOFF.md)一起使用。
+Astra-larger-6b811939-20261207 / 2026-12-08。**未完成。** Use [README](README.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md) and [HANDOFF](HANDOFF.md).
 
-## 完整历史与当前任务
+[Full previous open ledger](https://github.com/Rogerhu12/math-research-public/blob/e46a72ab1241725bc098ff5627edbcaf243b0b9d/topics/visible-flex-larger-amplitude/open.md) retains all old open statements, source identities, actual failed budgets, unreturned states and earlier immutable ledgers. This navigation update retires no scientific obligation.
 
-[本次整理前的完整open](https://github.com/Rogerhu12/math-research-public/blob/9fb12ef9aefece16109d285feb5a5af1dddaf510/topics/visible-flex-larger-amplitude/open.md)逐字保留原22741B、Git `e1e600181653d035738b42d505fb0cb6d3944b47`。其中所有旧开放命题、原物面、源参、失败预算、未返回状态和更早固定链继续有效；原证明和科学输入未移动或删除。以前各会话的GAPS保留原文件名的历史入口。当前页合并已经过时的活动导航，不把旧未知当作解决，也不依据旧“仍在运行”文字重做已有末返。
+## Continue these complete problems
 
-须在同一材料闭面、同一个完整g和同一个强C²时间族上，同时达到δmat≥.2D、δE>0、全时reach≥.1D及全点全时Gram≤1ppm，D=diam F0(M)。同g/物理参数/时间区间冻结后必须精化到原solver或机器精度，并由程序生成多个共用材料索引的完整网格，各<5MB。材料幅度与像差可在不同时间取得；纯相移始终同像。有限采样、均方、局部带、只到C¹,¹的极限和改变输入的重算不填此命题。
+1. **Reverse one real polar disk through its whole signed metric to a mirror waist.** Solve every angular mixed-curvature row, with the real mean/Gauss equations and regular pole. R1387 then closes C² reflection jets under its K<0 and TV(p)<3 hypotheses. Current mixed-sign α words use actual multiple shooting/collocation and sphere-core DtN. Solve nonlinear double detunings; control full eigenfunction gains and high modes. Check material witnesses on all real latitudes, the same D and actual curvature. No finite projected root or linear resonance is a closed surface.
 
-## 现在继续的完整构造
+2. **Continue the complete forward receiver or change its whole input.** R1405 reduces the requested macro/image family to one same-g registered strict-tenth-reach closed receiver. The new two-CDF and sine-squared sources/actual positive-rim receipts are public; full positive-cap matching and one Cartesian pose are outstanding. Finite circle gates only test necessary conditions. Preserve true circular windows if using that image-change construction.
 
-1. **从真实负曲率腰带到同一个闭接收体。** [R1405](results/R1405-three-fixed-waist-moments-and-protected-moving-sectors.md)的三矩腰线固定r0、两轴和两圆窗，d∈[.05,.09]共用精确cosh腰带g；允许逐象限独立。真正需要找到一个完整径g闭延拓，保全部材料注册，并有strict reach>diam/10。一旦这一个接收体存在，既有窗口标记论证才给强C²像变族及>.20325D材料下界。完整源在computations/reverse_6b811939/d2_sg_three_moment_waist.js；正帽可用R1246全幅half-turn及姐妹R938全q Dirichlet响应，余下一整圈Neumann/二形返回和单一空间姿态必须真解。
-2. **整个真实物面和整个g联合求解。** C3已经换掉R1403排除的固定59控体，放开两真实极盘及全部Cartesian肩、完整纬钟和径g，维持真实两阶拼接与同纬材料标。D2整闭Cartesian也须对实际位置导数求三Gram、二形、曲率、直径与法向支撑。改变物面须重付其几何；仅换材料图不抵消固定物面的距离障碍。需要用真Gauss/Codazzi及全角二阶控制处理当前一阶误差下降而曲率尖峰仍大的情形。
-3. **固定输入的原精度和全时交付。** 找到上述真正候选后，对同一个完整g/参数/时间作实际精化，付全域误差界和全时法管，再给同材料完整mesh及存在性差距。R1400的全Codazzi核、R1401的全Gauss到闭XYZ界可用，但未提供宏几何下的非线性根。R1395/1397的指定Jacobi线、局部高阶小误差和有限投影返回不代统一逆或完整根。
+3. **Change the actual C3 body and g beyond the excluded fixed caps.** R1403 excludes recharting the fixed59 body; R1408 excludes the frozen345-node metric with its retained full caps. The released north collar has actual twenty-step weak-Codazzi/Gauss/Gram data. Its independent G≈.04809/CD≈9.96582 still fails. Release other actual polar geometry if these inputs exhaust their margin; do not mechanically add iterations to the same failed word.
 
-## 当前完整输入的实际状态
+4. **For a true qualifying body, complete all-time image change and original precision.** One connected closed material surface, one strong C² family, one entire fixed g: δmat≥.2D, δE>0, all-time reach≥.1D, full-space/time Gram≤1ppm, D=diam F0. Then freeze g/physical/time inputs and refine to the original ~1e−11/machine target. Generate complete meshes with common material indices, each<5MB. Bare phase keeps the image; R1235 flat-grip or genuine protected windows must exist on that same body. The two motion bounds may be achieved at different times.
 
-| 输入 | 已实际返回的整面信息 | 仍须解决 |
-|---|---|---|
-| 新三矩腰d=.09、缩放.32的21径×6角闭面 | 28步后独立522×160，按冻结45角g：G=.02604386、CD=9.920663、材料下界.2447033D | Gram远高于ppm；全法管与固定g精化未付，后续材料图和真实二阶几何在联合处理 |
-| 真椭圆腰、Q44完整g的LP11 | 原32步请求实返11步；冷生252控，490×104quarter：G=.034004918、CD=9.916608、材料.2018317D | 不能用有限几何样本代全域证书，也未达到共同度量要求 |
-| C3真实两帽/肩和78控同纬硬标 | 256角独审G=.07142888、CD=9.907962、材料.2027605D；同物重图G=.06948934 | 新31/153/483等整个实体与g输入分别核其真实二阶峰，不混用物面 |
+## Protected history and operating duties
 
-C3八个完整冷源和[全部有限预算](notes/2026-12-08-c3-whole-polar-redesign-and-protected-distance.md)已于537641f9主线公开；省略运行字可以从已公开59控完整重生。最新实际迭代及待并入的科学源见HANDOFF。上表都是尚未成功的计算，不是已满足全部标准的候选。
+Old R1311/1320/1377 macro bodies, R1361/1365 ppm bodies, finite clocks, fixed-E★ polar returns, torus and glancing routes retain their distinct hypotheses, failures and unsolved closure statements in the linked ledger and [result index](results.md). Do not combine favorable numbers from different surfaces or metrics.
 
-[R1403](results/R1403-polar-distances-and-the-cost-of-a-radial-metric-on-a-fixed-sphere.md)对旧59控真两帽体证明：保两极的任意径向g至少误差>.00758951；其指定相位族的任意共同g误差>.03334721。不要再仅重标那个固定体。R1402只对原Γ仍为平面测地腰的物面给条件自动宏幅；R1404付同Γ精确SG带、局部嵌入与法管并限制保留过长硬带的闭接收体，均不替新三矩输入的闭合。
+R1391 angular tails;47847119639/34JSON/R373; cancelled Run13/14 scientific tails; Run39/73/100/136/151/160/164; p12 missing source; old D3direct6Word remain unresolved. Run148/150/152/153/165 are nonterminal. Older protected parents, prepared/unstarted runs, R1353 empty and R1362 reserved remain as recorded in the full ledger. Only completed derived output with preserved true source/parameters/budgets/results/hash/recovery may be retired.
 
-## 旧完整物面与保留的其他方向
-
-R1311/1320原2228及后继带标球、R1377等已付各自宏幅/像差/几何，但各自共同g未达；R1361/1365闭ppm球足厚而材料不足且纯相移同像；ce3/e75有限钟全时ppm/法管/像差的材料全相位<.01015D。公共47815944627已完成原8方向三pass，Gram<2.75e−10但未达原约1e−11，不机械重跑。固定E★14阶4.59078e−11与另一完整g的正盘J21 5.53e−12是不同输入，不可互借。
-
-原R1384宽腰、完整正口、反向真极盘到镜腰、torus共圈匹配、有限钟时间频率、R1237–50 glancing及R1273–1303全域返回等全部旧开放问题与适用边界，见上面的固定全文、[逐条证明索引](results.md)及[较早逐项入口](results/INDEX-after-R874.md)。R1391统一角尾假设、R1398正常位移核和R1399指定正则层排除也未闭整体存在命题。换路线时先读对应原结论及真实末返，不重做其已登记部分。
-
-## 完整运行与未知责任
-
-Run156、157、158、159、162、163的实际完整预算和失败末返，以及160/164/165规则停机和科学断点，均保留于固定open及其原notes。Run148/150/151/152/153的十五job失败并不说明科学全预算已返；原exit、信号、异常和完整末态仍缺。当前原148三家仍是live-scalar/terminal=false；不将其当作可退已完成报告。Run13/14取消且科学尾未返；39/73/100/136等未知、141prepared、154/155未启、36/37/46/48/49/旧R48、RET63/75、p12缺源及其他活父均继续保护。已登记原件receipt不自动等于科学完成。
-
-已有Run143/145/146/147及其他已完成派生报告的退役，只在原科学源、全部参数、实际预算、输出SHA和逐字恢复保全后进行，详见[已完Actions恢复记录](notes/2026-12-07-generated-actions-retirement.md)及[Run147](notes/2026-12-08-completed-run147-retirement.md)。不删未知科学输入。200MB总量、H<10KB、MD<100KB及原README规矩继续遵守。
-
-每次真实pull后立即比较根、本题及定义README，只读变化并更新HANDOFF；至少每小时一次，NFF立即pull--rebase后重推。环境中断、限流或写拒时保留完整工作并退避继续，不冒执行回执。只有真正达到README的完成标准才收尾。
+Keep HANDOFF current and every conclusion on main. Never add runtime arrays or numerical output JSON to Git. Topic≤200MB, H<10KB, other MD<100KB. Every actual pull, including retries, immediately compares root/topic/definition READMEs; read changes and record head. Pull at least hourly; NFF immediately pull--rebase and retry. Recover from environment/network/write failures while continuing the mathematics. Finish only when the README criteria actually hold.
