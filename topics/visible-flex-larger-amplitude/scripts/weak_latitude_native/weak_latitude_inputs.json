@@ -25,7 +25,8 @@
         "weak_actual_sg_movie.js",
         "weak_sg_angular_primitive.js",
         "weak_sg_frequency_weld.js",
-        "weak_signed_radial_movie.js"
+        "weak_signed_radial_movie.js",
+        "weak_joint_actual_movie.js"
       ]
     ],
     [
