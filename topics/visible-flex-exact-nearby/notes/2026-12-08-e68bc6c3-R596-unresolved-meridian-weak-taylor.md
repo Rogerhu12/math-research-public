@@ -1,0 +1,29 @@
+# The unknown matched meridian in the raw reverse Taylor expansion
+
+Write \(y\) for the remaining degree-138 scalar at R596 after subtracting the two signed reference trials and the three-center quadratic interpolation. Include its metric and auxiliary parameter coordinates in \(Y=3.265\,10^{-12}\), the upper bound for the complete product norm. Fix the actual high Cauchy lift in taking this difference. The remainder after subtracting the *complete first derivative at the actual state*, in the reverse direction \(y\), has material \(H^1\)-dual norm below
+\[
+ 1.437162\,10^{-14}.
+\]
+This estimate allows arbitrary test functions in the whole annulus with both free cut traces. The value, radial-flux and angular-flux \(L^2(d\tau\,d\theta/(2\pi))\) prices are respectively below \(3.101132\,10^{-15},9.294108\,10^{-15},8.717943\,10^{-15}\). The two cut costs per unit local \(L^2\) trace are below \(7.472592\,10^{-16},5.094707\,10^{-16}\). For the two particular dangerous tests the separate signed-direction argument has much lower prices. [First-angular-jet weak form](2026-12-08-e68bc6c3-R596-first-angular-jet-weak-gauss.md)
+
+In the exact Cartan weak identity put \(R=2v,\ p_1=v_\tau/w,\ a_1=v_\theta/w,\ S=R-a_1^2,\ W=S-p_1^2\). Denote the two angular entries of \(\nabla_g^2v-g\) by \(M,C\). The three integrand multipliers can be written
+\[
+ P=-\frac{w p_1 C}{S\sqrt W}-\frac{u\sqrt W}{S},\qquad
+ A=\frac{w p_1 M}{S\sqrt W}+\frac{w a_1\sqrt W}{RS},\qquad
+ V=\frac{w^2\sqrt W}{R^2}-\frac{w(p_1P+a_1A)}R .
+\]
+At the boundary the radial primitive uses the actual polar slope. These formulas follow by substituting the covariant angular and mixed Hessians into the first-angular-jet weak identity. Throughout the line segment one can use \(|C|<10,\ |M|<3,\ W>.567,\ R<10.1,\ |p_1|<1.515,\ |a_1|<.516,\ |u|<1.003\), from the R595 and R596 field enclosures and the existing low tube. The extra frozen multiplier is affine.
+
+For a time interval with \(w\in[l,r]\), \(\|y_\tau/w\|_2,\|y_\theta/w\|_2\le Y/l\). The angular finite trace estimate gives \(|y_\theta/w|\le81Y/l\). To bound the radial derivative in supremum norm, add the three tiny center corrections back to \(y\) temporarily, calling the result \(y_0\). Its product norm is below \(Y_0=3.266\,10^{-12}\). The solved field's global \(ss\) bound \(2.356962\,10^{-5}\), the additional \(1.5\,10^{-7}\) in the first outer cells, and the signed trial bounds give \(|H_{ss}y_0|<.000030\). The mixed and angular Hessians of \(y\) are below .000034. For the latter two slots one can subtract the center corrections using their norm \(7.704\,10^{-16}\), the physical degree 138 and the quintic time mesh of minimum width greater than .000384395. For example the one-sided derivative of their quintic is a quartic; its point-evaluation cost is at most \(5\sqrt{93/h}\) times the meridional energy. The two scaled angular Hessian corrections also include \(u y_\tau/w^2\) or \(u y_\theta/w^2\). [Matched tube](../results/R596-forty-seven-meridians-and-two-complete-polar-cauchy-conditions-at-a-rotation-lock.md) · [Signed trials](../results/R590-forty-seven-complete-material-meridians-at-the-physical-rotation-lock.md)
+
+At each time use a one-sided interval of length \(h=2^{-k}\), \(4\le k\le17\). The exact relation \((y_{0,\tau}/w)'=wH_{ss}y_0\), the degree-46 angular point evaluation of norm \(\sqrt{93}\), and the relative change of \(w\) on this interval give
+\[
+ |y_\tau/w|\le 1.065\min_h
+ \left(\frac{\sqrt{93}\,Y_0}{l\sqrt h}+\frac{r\, .000030\,h}{2}\right)
+ +1.901\,10^{-12}/l.
+\]
+Here \(l,r\) bound \(w\) at the evaluation time. The factor 1.065 already includes its possible change on the entire averaging interval. At fixed path parameter partition the material domain according to eight disjoint \(w\)-ranges between .00972 and 1.727. For each coefficient keep its supremum, its first derivative in supremum and \(L^2\) norms, and its half second derivative in \(L^2\). In a product charge the smaller of the two valid \(L^\infty L^2\) cross estimates. In particular the first unscaled covariant angular Hessian variation has \(L^2\) bound \((138+|u|)Y/l^2+|\gamma'|\,|p_1|\sqrt{11.971}/l\); the additional metric-dilation derivative is \(-2\gamma(C+1)\). The mixed entry uses \(a_1,M\) with the corresponding sign. The reported integral remainder follows by summing the eight squared bounds and then using Minkowski along the parameter.
+
+At either cut \(u,\rho\) are fixed and the northern scale acts by homothety. Set \(D=w\rho|d_0|\). The true changes of the two normalized angular inputs \(T\) from the reference are less than \(1.097151126\,10^{-7}\) and \(2.285238209\,10^{-7}\). Their center changes are less than \(1.148\,10^{-10},2.327\,10^{-10}\), with \(|d_0|>2.09\). In recovering the physical difference, the extra normalization term is bounded by \(|D_b/D_A-1|\|T_b\|_{1.01}\). The known trial's angular increments divided by the corresponding lower \(D\) are below \(5.591\,10^{-13},1.044\,10^{-12}\). The fixed high lifts have zero height. Hence the R597 joint input \(e=\max(U(y),|\operatorname{mean}y|/d_0^2,|\gamma|)\) is below \(1.4\,10^{-7},2.8\,10^{-7}\), also for intermediate states using the admitted center range. Since \(n\ge3\) and \(u\le1\), the physical angular trace derivatives are bounded by \(De/2,1.5De\). Both the Taylor expansion of \(P\) at the true cap and restoration of the exact nonlinear cap slope contribute to the two boundary prices. The ordinary endpoint \(L^2\) trace norm is below 1.00001 for this interval. [R597 input norm](../results/R597-complete-nonlinear-polar-rows-at-the-cauchy-matched-root.md) · [Actual polar inputs](2026-12-08-e68bc6c3-R596-common-anchor-inclusions.md)
+
+The run 48030920668, job 147355403243, verifies these rational majorants with upward square roots. [Exact consumer](r508_physical_material_integral/material_terminal_unknown_taylor.py)
