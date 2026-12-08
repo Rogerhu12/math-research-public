@@ -1,0 +1,178 @@
+{
+  "schema": "q151-single-original-H060-sync-cycle-location-and-actual265-report-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 499,
+  "capacity_need": {
+    "published_498": {
+      "commit": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+      "parent": "916bb473c8499d8e8576388211a741c9a33d8c92",
+      "root_tree": "789de172d79cfe08cf3a8c5fc0b8c386812978fc",
+      "current_head": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+      "engineering_tree": "5ca5b6a666457f956379465575b8700c5527b14c",
+      "engineering_bytes": 199886763,
+      "files": 17,
+      "attempts": 2
+    },
+    "remaining_bytes_before_new_outputs": 113237,
+    "reason": "Actual498 H020 pure and original H6 physical results are forthcoming. Only the specified existing H060 fixed-sync cycle is relocated to its immutable original Git object."
+  },
+  "source_files": [
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/cycle.json",
+      "bytes": 939,
+      "sha256": "a375ce1bb31669b1f4f7ed4ad9513d3e974c54569f7fadc88105bad408ae634b",
+      "git_blob": "d38e1ea8c17846b115819c8e14ea14ebd2172a0b",
+      "ref": "5222af87cf9221c7d1515d453a8a4dcdac4c7864"
+    },
+    {
+      "path": "parameters/original_H060_fixed_sync_native_cycle_location_4f20805d.json",
+      "bytes": 922,
+      "sha256": "9c555ee9629e24b4da1600e49529871cdf29b2d11c7d1d0d996cd16d8c61413b",
+      "git_blob": "153c79b09dc1343c4651e54bd1129b979ecc2189",
+      "ref": "5222af87cf9221c7d1515d453a8a4dcdac4c7864"
+    },
+    {
+      "path": "scripts/restore_original_H060_fixed_sync_native_cycle_location_4f20805d.py",
+      "bytes": 4633,
+      "sha256": "29d9b69017c9b5df0e91a34fa982f2304685341c60c56fe9177c4f4db51276e1",
+      "git_blob": "7a4a4f77e7265776b68b4d14c0d9647e2863df8e",
+      "ref": "5222af87cf9221c7d1515d453a8a4dcdac4c7864"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 4418,
+      "sha256": "b387a0fbbe507008c658525f5a1e9cfa16e13bcb780ef9a288aa91a4e1ded305",
+      "git_blob": "9f99829e532c3bdfab8e60d997d2e7aa50ef54b2",
+      "ref": "5222af87cf9221c7d1515d453a8a4dcdac4c7864"
+    }
+  ],
+  "original_cycle": {
+    "ref": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/cycle.json",
+    "bytes": 327946,
+    "sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+    "git_blob": "fac21256601649275400ad1826620b3e26c63de2"
+  },
+  "original_cycle_sha256_source": {
+    "path": "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json",
+    "bytes": 3459,
+    "sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23",
+    "git_blob": "ad6cb4848225ff480bdfb201f0f81358d01deed8",
+    "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d"
+  },
+  "original_solver_step": "failure",
+  "original_source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "original_case": "contact-h060-fixed-sync-L2",
+  "validation": {
+    "helper_only_original_eight_constants_and_event_changed": true,
+    "hook_only_two_lines_167_bytes": true,
+    "rules_early_return_and_all_previous_restore_body_unchanged": true,
+    "original_cycle_body_read_over_connector": false,
+    "original_cycle_immutable_two_refs_same_blob_and_bytes": true,
+    "original_cycle_sha256_from_signed_original_run": {
+      "bytes": 327946,
+      "sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc"
+    },
+    "original_solver_step": "failure",
+    "net_capacity_reduction_bytes": 321285,
+    "python_execution": false
+  },
+  "report": {
+    "before": {
+      "path": "REPORT.md",
+      "bytes": 99989,
+      "sha256": "0aca885043e413c7dca58ac706a55eadbb3eaddb8aaa0ed6c8e88f782b7a8d8d",
+      "git_blob": "b86b5d3533772b2fe60ff89d0baefc9c0170cf94"
+    },
+    "after": {
+      "path": "REPORT.md",
+      "bytes": 99960,
+      "sha256": "d361b26f980a8ba2f147b8b1271e434fdab8e68b2143439e86bd9b51a057081e",
+      "git_blob": "77ad65af9110a829ebe6c701fceaaf5c9d7bf25f"
+    },
+    "edits": [
+      [
+        "粗层.4–.8 mm返零回近自然A，.2 mm有首圈剩余形差。",
+        "粗层.4–.8 mm返零近A；.2 mm首圈有受约束形差，非塑性残余。"
+      ],
+      [
+        "275°／局卸265°仍未驻（r=.85046521／.86250）；275°当前每指9.38406942/9.38406693 N，五候选3840/4436，余596，尚无终态；265°新组尚无游标。[265°原记录][q151-10]",
+        "275°／局卸265°未驻（r=.85046521／1.75231116），每指约9.38407／9.42384 N；五候选各3840/4436／3648/4436，均无终态。[265°实读][q151-10]"
+      ],
+      [
+        "[q151-10]: results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json",
+        "[q151-10]: results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json"
+      ]
+    ],
+    "checks": {
+      "protected_prefix_bytes": 60820,
+      "protected_tail_bytes": 4754,
+      "protected_image_references": 25,
+      "report_bytes": 99960,
+      "same_original_material": true
+    },
+    "numeric_source": {
+      "path": "results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json",
+      "bytes": 26001,
+      "sha256": "b456bccd153701dda87b15147562affd378f88d51e71674c86a7732ee26c81b5",
+      "git_blob": "e69454b62baa786b44ef2074c97aac863dab6cc8"
+    },
+    "scope": "The current265 residual, forces and saved material group come from the actual496 readback verified in497. The .2mm wording describes geometric history under the existing material-linear model, not a new plasticity computation."
+  },
+  "current_executions": {
+    "batch497": {
+      "run_id": 48132092610,
+      "job_id": 147710868435,
+      "source_commit": "b586cc8a5d25d79eac54be00717095b06d168631",
+      "observed_utc": "2026-12-08T18:43:18Z",
+      "step5": "success",
+      "step6": {
+        "status": "in_progress",
+        "started_at": "2026-12-08T18:36:36Z"
+      },
+      "step7": {
+        "status": "pending",
+        "started_at": null
+      },
+      "next_agent_query_utc": "2026-12-08T19:28:00Z"
+    },
+    "batch498": {
+      "run_id": 48133094082,
+      "source_commit": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+      "H020_pure_job_id": null,
+      "geometry657_job_id": null
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147710872945,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T18:36:46.906095+00:00",
+    "private_completed_utc": "2026-12-08T18:36:54.899084+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T19:36:46.906Z",
+    "source": {
+      "ref": "4d7a833993a56fb0e0a4bcec07a55a2db288adef",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-9-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "8d78880690afbbbe204a2c68b3226bf314523a2f18f76030fc49717425a80091"
+    },
+    "next_request_target_job_id": 147710872945,
+    "next_request_utc": "2026-12-08T19:16:00Z"
+  },
+  "native_retry": {
+    "at_utc": "2026-12-08 18:35:48 UTC",
+    "result": "Selected environment unavailable",
+    "next_retry_no_earlier_than": "2026-12-08 19:05:48 UTC"
+  },
+  "new_integrations": 0,
+  "new_equilibria": 0,
+  "new_closed_gates": [],
+  "master_jobs": 0,
+  "unmodified_acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "original_seven_local_gates_plus265_275": true
+  },
+  "new_physical_or_diagnostic_jobs": false
+}

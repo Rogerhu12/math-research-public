@@ -221,3 +221,11 @@ H2新pure16054 B/5b641b09…保原480真实ZIP与producer，计划7603 B/7ddbcf4
 native表16325 B/b0ed023b…第七row克隆原657并换新worker，旧六row完全相同；helper8360 B/754cdcc0…只联动REQUEST SHA。两原hook不变。此批只派657续算与H2 pure。[源码、实际前驱与核对](results/source_receipts/signed657_geometry_and_exact_H020_history_recovery_498_4f20805d.json)。497已推b586cc8a…，265实际run48132092610；原正在执行工况不重派。
 
 R9实际公开/私库pull18:36:46.906095/18:36:54.899084 UTC，三README均原blob、规则diff空；fixed4d7a8339…rules1548 B/8d788806…。下轮19:16独立job147710872945，公期限19:36:46.906。18:35:48终端仍不可用，19:05:48再试；Actions继续。
+
+## 499：原H6同步部分周期位置与265报告读数
+
+498已实际推4f6e723e…，17件、B199886763 B，仅余113237 B，原H2pure与H6结果即将接收。只对既知H6 fixed/sync L2旧cycle作495同体位置恢复：327946 B/SHA64d4b2d1…/blobfac21256…正文保留固定498，当前939 B小位置文件。原c23ee3…小run3459 B/0c525261…完整核，solver_step=failure，保持部分周期身份。helper仅八常量/事件名替换，第一Step6原hook仅添167 B两行；反向恢复逐字等于原495版本，原三签及index检查保持。净回收321285 B；未取大正文、未扫其它候选、未派额外作业。[原件与恢复](results/source_receipts/one_original_H060_sync_cycle_location_and_actual265_report_499_4f20805d.json)。
+
+REPORT仅将265进度改为497已核实的r1.75231116、每指约9.42384 N、3648/4436，并将q151-10指其真实receipt。0.2 mm首圈返零形差注明受约束几何历史、非塑性残余；既有线弹性模型和数据不变。正文99960 B/d361b26f…，60820 B前段、4754 B尾段及25图逐字/引用保护通过。
+
+本批master为空。497实际run48132092610/job147710868435，18:43:18观察到Step6自18:36:36进行、Step7待启；不造起点。498实际run48133094082；H2child统一接其状态并分发657给428。各原科学门仍保留。
