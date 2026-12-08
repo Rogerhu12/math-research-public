@@ -43,5 +43,6 @@
     0,
     0.25,
     0.55
-  ]
+  ],
+  "execution_note": "Restore-stage recovery of run 47972066914; its physical construction and Green solves never started. Host exports the selected configuration between steps."
 }
