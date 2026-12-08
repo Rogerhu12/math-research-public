@@ -80,7 +80,7 @@ for(let s=0;s<steps;s++){let C=data((s+1)*h),B=data((s+.5)*h);for(let i=0;i<Q;i+
     max.C=Math.max(max.C,curvature);max.minArea=Math.min(max.minArea,area);
     max.gram=Math.max(max.gram,Math.abs((E+G-2)/2)+Math.hypot((E-G)/2,F));
    }
-   if((s+1)%Math.max(1,Math.floor(steps/18))===0||s+1===steps)rings.push(fr.map(row=>row.slice()));
+   if(cap.captureWorldRing)cap.captureWorldRing((s+1)*h,fr,A);if((s+1)%Math.max(1,Math.floor(steps/18))===0||s+1===steps)rings.push(fr.map(row=>row.slice()));
   }
  }
  return {max,rim:fr,rings};
