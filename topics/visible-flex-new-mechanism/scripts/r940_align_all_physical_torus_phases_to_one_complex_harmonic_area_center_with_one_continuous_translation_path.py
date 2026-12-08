@@ -129,8 +129,10 @@ def positive_mixture(Z):
     return weights,c,float(np.max(abs(Z-c))),float(dual)
 
 
-def bank(m,H,k):
-    norms=scale_at(k,H,H,0.);A=m/norms
+def bank(m,H,k,shared_scale=None):
+    norms=scale_at(k,H,H,0.) if shared_scale is None else np.asarray(shared_scale,float)
+    if norms.shape!=(len(k),) or np.min(norms)<=0:raise ValueError("the comparison requires one positive weight per character")
+    A=m/norms
     one=np.ones(len(k));N=len(A);single=np.ptp(abs(A),axis=0)/2
     # A certified optimizer for the continuous physical measurements would
     # additionally require outward moment/phase intervals.
