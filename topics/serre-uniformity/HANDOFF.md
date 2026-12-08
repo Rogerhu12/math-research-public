@@ -45,3 +45,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：arch_budget
+
+**R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test.md)。把同一精确G延至固定复盘，真实Y下降Q故tors阶≤12；短log必零，Jensen跨所有大J计数，−p logN_p与有限处全J分母总预算精确抵消。对所有有理J含整J，只要Y tors即h(J)≤p(p−3)/4 log((p²−1)/(p−3))+O(p logp)，大复点总高度亦O(p²logp)。消费原R1838线性全深度周期界：充分大p的真p³层或任三枚≥p原层因子迫指定二次Mordell靶正Q秩；真p²整J但Y tors者每p至多O(logp)。未把正秩/浅层当已排。
+
+核验：源fc3c0b13/4a5682b2全文9637，root/height双独立审；根读Mazur原文Th7′/Cor5.2及R1838/685ed0a2全文，核同一复G、固定lattice12倍短周期、Jensen一次分配和norm抵消、三真层fielddegree≤8。原生07:33:43重试仍unavailable。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

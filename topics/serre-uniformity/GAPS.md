@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test.md)。把同一精确G延至固定复盘，真实Y下降Q故tors阶≤12；短log必零，Jensen跨所有大J计数，−p logN_p与有限处全J分母总预算精确抵消。对所有有理J含整J，只要Y tors即h(J)≤p(p−3)/4 log((p²−1)/(p−3))+O(p logp)，大复点总高度亦O(p²logp)。消费原R1838线性全深度周期界：充分大p的真p³层或任三枚≥p原层因子迫指定二次Mordell靶正Q秩；真p²整J但Y tors者每p至多O(logp)。未把正秩/浅层当已排。
+
 **R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test.md)。固定原p后，所有变化E、K、Δ但quadratic-neighbor真点Y为tors的不同非整J共同满足∏_J den(J)^(1/p)|N_p，故其总数<(p−1)/4；不同J不能各自重复消费同一norm。精确eta S变换与微分缩放给同一G(Z)，q盘全部零点深度总和≤v_𝔮S；第二Fourier系数−4给σ7S单位时唯一Q_q候选及原J单位同余。q不除order-index时唯一prime/简单根；除index的q亦由总预算覆盖，未删原浅pole。
 
 **R2118-one-oriented-discriminant-character-at-the-original-primes-and-both-contact-sides**（已证明）：[完整证明](results/R2118-one-oriented-discriminant-character-at-the-original-primes-and-both-contact-sides.md)。真实E0与同一Eisenstein伴侣的唯一2-marking给有向D*=−sB/(cy)，FY四根torsor识别全部G_Q首差scalar为χ_D*；原p=5/17mod24的实际Weil号精确(D*/p)，p=11/23为正，含p自身接触。true direct4使D*平方，所有opposite active q同时在每Q√−p分裂；split q的同一Frobenius范数坐标被完整4P或8P整除。8级另q1/3mod8，明确此−2分裂在Chen8参数内已内生，不重复算独立排除。附完整20k接触基础、finite-flat/Lie与全CRT证明，未界任大U或index。
