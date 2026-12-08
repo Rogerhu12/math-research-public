@@ -7,7 +7,8 @@ from pathlib import Path
 import numpy as np
 
 from material_terminal_load_budget import radial_file
-from material_terminal_matched_endpoint import PhysicalSource
+from material_terminal_matched_endpoint import PhysicalSource, read_weight
+from material_terminal_wave_energy import digest
 from material_terminal_merge_backward import close, inertia, solve
 
 
@@ -49,6 +50,17 @@ def run(o):
     src=PhysicalSource(o.source_arrays,o.source_hashes,o.source_scale)
     if src.cols!=3:raise ValueError("three Bernstein sources required")
     rd=radial_file(o.radial)
+    if digest(o.midpoint)!="7f5a394173eecb0a890d3274d69e83fc7491c33fc8bcc2f48122a373b3ce89a0":
+        raise ValueError("different complementary radial energy")
+    mid=read_weight(o.midpoint,b"MIDN0001",23,rd).reshape(-1,7,3)*1.125*(1+1e-9)
+    widths=rd[:,1]-rd[:,0]
+    radial_peak=0.
+    for order in range(355):
+        w2=(3*order)**2
+        M=mid[:,:,0]+w2*(mid[:,:,1]+w2*mid[:,:,2])
+        radial_peak=max(radial_peak,float(np.max(56*M[:,:2]/(widths[:,None]*(1+w2)))),
+                        float(np.max(M[:,2:]*widths[:,None]*np.arange(3,12,2)/4)))
+    if radial_peak>=1e12 or widths.min()<1e-7:raise ArithmeticError("radial reconstruction reserve")
     specL=dict(which=-1,scale=6,table="fcca04d56dea6bef5cc1e339709f36c147fc336091e7616230bdd19dbf64b0ff")
     specU=dict(which=1,scale=6,table="e1d25e939ef186ea52d6fd6c3e98e3758618e7187dfcf23c0e7fd483cb4b1848")
     paths=sorted(o.folder.rglob("segment.npz"))
@@ -108,7 +120,7 @@ def run(o):
         data.append(dict(doubledSchurLower=float(doubled)*(1+1e-12),
             exactEncodedResponseNorm=math.sqrt(float(base/sigma))*(1+1e-12),
             referenceResponseWithMeasurementError=math.sqrt(float((base+err)/residual_sigma))*(1+1e-12)))
-    print(json.dumps(dict(field="R596",fieldSize=8773825,lowerNegative=nL,upperNegative=nU,
+    print(json.dumps(dict(field="R596",fieldSize=8773825,radialPeak=radial_peak*(1+1e-9),lowerNegative=nL,upperNegative=nU,
         physicalNegative=pneg,completeNegative=count,
         signedDiagonalLower=float(a-e[0])*(1-1e-12),signedDeterminantLower=float(lo)*(1-1e-12),
         signedInverseAbsUpper=[[float(x)*(1+1e-12) for x in row] for row in cap],
@@ -120,6 +132,7 @@ def run(o):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--folder",type=Path,required=True);p.add_argument("--radial",type=Path,required=True)
+    p.add_argument("--midpoint",type=Path,required=True)
     p.add_argument("--source-arrays",nargs=3,type=Path,required=True)
     p.add_argument("--source-hashes",nargs=3,required=True)
     p.add_argument("--source-scale",type=float,default=2.**-38)
