@@ -31,3 +31,9 @@ R1400 同号补篇已证明原相容角向测度的剩余独立性、固定二�
 实际原生同步：2026-12-08T10:40:22.390922+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **77fc43237bdb587c45d1b31d28a8d0a239402849**，两 README 相对前次已读提交的 diff 均为空。
 
 实际原生同步：2026-12-08T10:40:38.745388+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **e1dc2ee442a83c5c6cd5a7e92a7781a4f545ac49**，两 README 相对前次已读提交的 diff 均为空。
+
+### R1402：多个原分裂CM射线上的同一定中心原函数与同时整性
+
+在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。[完整证明](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)。
+
+实际同步：2026-12-08 10:41:03 UTC，Actions run 48042191597 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **398f924e15265bc2bd77b6ec56928ffbabbd6ac4**；相对前次已读提交，根 README 与本课题 README diff 均为空。

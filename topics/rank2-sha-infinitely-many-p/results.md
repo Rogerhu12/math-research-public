@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1402（多个原分裂CM射线上的同一定中心原函数与同时整性）**。在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。[完整证明](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)。
+
 - **R1401（完整原 theta 行的两个显式整多项式与物理首数位）**。把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。同号补篇已并入完整六核 sigma 乘积、椭圆单位范数以及原 Fourier 标签的父点旋转。[执行凭据](notes/2026-12-08-actions-certificate-for-the-two-complete-old-theta-polynomials.md)。[完整证明](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)。
 
 - **R1400（原两条 theta 截面的精确 Fourier 对偶、全非单位测度与物理单元）**。在原共同288度标架上用完整 Heisenberg 对易与3处相位精确求得 Fourier 标量 π^k，归一加性单元等于相反射线上的单个真实扭点值；全 germ 给出非单位子测度和相同 Euler 因子。同一行比精确满足 $R_\pi(\chi)=R_{\bar\pi}(\chi^{-1})$，其值在 $K(\chi)^+$，反演同时交换两个素位；除 O_L(√X) 个例外，选定正密度进列中所有非零物理单元同时为单位，且每层原比值有至少 φ(p^k)/288 个不同还原。原对数矩的非零性仍未证明。[完整证明](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md)。
