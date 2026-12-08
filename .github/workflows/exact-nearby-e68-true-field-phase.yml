@@ -1,0 +1,158 @@
+name: Enclose the continuous physical field row of the original phase border
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-true-field-phase.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0,1,2,3]
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/*-R613-metric-mean-curvature.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R487-low-schur-physical-curvature-column.mjs
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47998180140
+          name: 'common-physical-input'
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/inputs/charts
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47927124421
+          artifact-ids: '16107629334'
+          path: ${{ runner.temp }}/inputs/clock
+      - name: Project the three physical field coefficients and test all radial complements
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cp -a "$notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          tar xf "$(find common -name common.tar -print -quit)" -C inputs
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          node --input-type=module - "$notes" <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {pathToFileURL} from 'node:url';
+          const notes=process.argv[2];
+          const {physicalSlopeCurvature}=await import(pathToFileURL(notes+'/2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column.mjs'));
+          const data=JSON.parse(readFileSync(notes+'/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'));
+          const M=physicalSlopeCurvature(data,4.061398403453756e-6,6.581255954053919e-7);
+          const Q=1n<<128n,D=100000000000n*512n,S=467141821482n,N=623092033110n;
+          const point=i=>(S*512n+(N-S)*BigInt(i))*Q;
+          let bound=0n;
+          for(let i=0;i<512;i++){const v=M.at([point(i)/D-M.southJoin[1],(point(i+1)+D-1n)/D-M.southJoin[0]]).dc;
+            for (const x of [-v[0],v[1]]) if (x>bound) bound=x;}
+          if(bound>=16025n*Q)throw Error('amplitude curvature column');
+          console.log('amplitude curvature maximum',String(bound),'over 2^128');
+          NODE
+          python science/material_terminal_actual_field_phase.py --inputs inputs --part ${{ matrix.part }} --parts 4 --label "$notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json" --out result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-field-phase-for-the-matching-border-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 2
+          if-no-files-found: error
+  join-amplitude:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48088852680
+          artifact-ids: '16178819734,16181510303,16179758142,16181036717'
+          path: ${{ runner.temp }}/parts
+      - name: Add the four time intervals before applying the common terminal density
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          export PYTHONPATH="$PWD/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral"
+          cd "$RUNNER_TEMP"
+          python - <<'PY'
+          from pathlib import Path
+          import json,numpy as np
+          from r508_material_scalar import Ball
+          a=sorted((np.load(f) for f in Path('parts').rglob('physical-eta-in-fixed-y.npz')),key=lambda f:int(f['first']))
+          if len(a)!=4:raise ValueError('missing amplitude sector')
+          z=Ball(np.zeros(4096));h=Ball(a[0]['H0'],a[0]['H0r']);i=0
+          for f in a:
+              if int(f['first'])!=i or int(f['cells'])!=9539 or not np.array_equal(f['H0'],a[0]['H0']) or not np.array_equal(f['H0r'],a[0]['H0r']):raise ValueError('incompatible terminal coordinates')
+              i=int(f['end']);z=z+Ball(f['reg'],f['regRad'])+Ball(f['sing'],f['singRad'])
+          if i!=9539:raise ValueError('incomplete time integration')
+          pi=Ball(3.141592653589793,4e-16)
+          read=(h*h*Ball.endpoints(.9729,1.0272)*z).sum()*3/(4096*pi)
+          # Q128 true amplitude curvature at the two turn slivers and
+          # integral of (slope*distance)^(-1/2) in normalized material time.
+          slip=0.000039476
+          summary=dict(center=float(read.c),widthIncludingBothTurns=float(read.r)*1.000000001+slip,
+              signedInterval=[float(read.c-read.r)-slip,float(read.c+read.r)+slip],
+              convention='cycles per one unit of scaled 16 eta, R607 true locked labels')
+          print('COMPLETE_REAL_PHASE_AMPLITUDE',json.dumps(summary))
+          Path('eta-readout.json').write_text(json.dumps(summary)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-field-mean-scaled-amplitude-${{ github.run_id }}
+          path: ${{ runner.temp }}/eta-readout.json
+          if-no-files-found: error
+          retention-days: 2
