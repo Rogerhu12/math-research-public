@@ -439,3 +439,18 @@ The conductor-one fields $AB,CD,AC,BD$ for $A=\chi_{137},B=\chi_{-219},C=\chi_{-
 R57.33's honest signed multiplicity one and the perfect self-adjoint finite-set pairing identify the actual localized lattice with its faithful Hecke algebra. The four integral functionals become four elements of that algebra. Its characteristic-zero spectrum is reduced, so the squared relation holds integrally and then at every finite coefficient precision.
 
 Multiplication by $\chi_{-4}(\operatorname{nrd}x)$ is an actual integral involution. It preserves the ramified $k_{137,2}$ toric line, reverses every new sign, and preserves the exact good traces of $E_1$. This turns the middle genus factor into the original R57.35 trivial-character marking. For a $++--$ four-prime conjugation packet whose two Gaussian relaxed cross-readings are units, R57.33 and the rank-one relaxed group of the rank-zero curve give exact principal-ideal factorizations into the original two-prime periods. At precision $p^{2b}$ the original four-prime period has truncated valuation equal to the sum of those two original truncated valuations, capped at $b$. The proof works for zero and nonprimitive original periods. It does not prove either original period nonzero.
+
+## R57.46 — global factorization of the actual three-prime genus classes
+
+[Complete proof](results/R57-forty-sixth-supplement-the-global-genus-class-and-the-original-single-prime-class.md).
+
+On the common conjugation ray, at depth $p^{2b}\mid q+1$, the actual R57.33 minority classes satisfy equalities of cyclic submodules in global Galois cohomology:
+$$
+R Z^A_{r,t,u}=R H_{219}(t,u)Y_r^{137},\qquad
+R Z^B_{r,s,t}=R H_{137}(r,s)Y_t^{219},\quad R=\mathbf Z/p^b.
+$$
+Here $Y$ denotes the original trivial-character one-prime R57.35 Heegner class; the $137$ identification is the integral Gaussian self-twist. These are equalities before assuming usual primary finiteness, and include zero and nonprimitive classes.
+
+The proof first separates arbitrary finite, possibly nonfree, modules of global classes by actual finite readings on the fixed ray. A common central scalar $-1$ gives Sah injectivity over the finite Galois number field of division points and old ray data; matrix units and finite double duality give all translation coordinates. The nonisomorphic residual representation of the rank-zero Gaussian curve permits an independent nonzero auxiliary reading. Chebotarev above genuine complex conjugation then realizes the required readings while retaining the full depth and original local markings.
+
+Apply this separation twice to R57.45: first remove its Gaussian cross-unit condition on $r,s$, then that on $t,u$. The original four-prime valuation identity consequently holds for every such packet, with no Gaussian cross-unit hypothesis. It also refines the R57.41 span statement when its actual CM summands have this ray and depth. It does not identify the scalar of the Beilinson--Flach class or prove either original $Y$ nonzero.

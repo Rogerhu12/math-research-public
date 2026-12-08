@@ -247,3 +247,9 @@ The original global comparison must still retain the old tensor, integral coeffi
 The integral Gaussian self-twist identifies the $AC$ genus factor with the original trivial $k_{137}$ period with all auxiliary signs reversed. On a common four-prime conjugation ray with two rank-zero Gaussian cross-readings units, the genuine reciprocity laws identify the other factors with the original two-prime $H_{137},H_{219}$ readings. At coefficient precision $p^{2b}$,
 $$v_b(\Lambda_{AB})=\min\{b,v_b(H_{137})+v_b(H_{219})\}.$$
 The comparison allows either original reading to be zero or a nonunit. It supplies no initial nonzero original reading. The required infinite study-prime statement and the fixed-curve whole-$\Sha$ target remain open.
+
+## After R57.46: the original global one-prime classes remain the entry point
+
+[R57.46](results/R57-forty-sixth-supplement-the-global-genus-class-and-the-original-single-prime-class.md) proves the two global cyclic-module factorizations of the actual three-prime genus classes into the original one-prime Heegner class and the other curve's original two-prime period. The two Gaussian cross-unit hypotheses of R57.45 are removed by genuine global separation on the same ray. The equality
+$$v_b(\Lambda_{r,s,t,u})=\min\{b,v_b(H_{137}(r,s))+v_b(H_{219}(t,u))\}$$
+therefore holds for all allowed four-prime packets at starting precision $p^{2b}$. This does not supply a nonzero $Y_i^{137}$ or $Y_i^{219}$, nor a scalar nonvanishing statement for the actual Beilinson--Flach class. The infinite study-prime assertion and the fixed-curve whole-$\Sha$ assertion remain unresolved.
