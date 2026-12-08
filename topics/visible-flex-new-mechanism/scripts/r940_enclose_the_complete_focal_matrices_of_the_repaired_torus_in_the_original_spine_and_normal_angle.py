@@ -6,7 +6,7 @@ import numpy as np
 from flint import arb
 import r940_certify_the_repaired_torus_initial_diameter_at_stationary_support_points_and_both_actual_endpoint_displacements as rep
 import r940_interval_vector_fields_for_the_rolling_test_on_a_gaussian_deformation_of_a_tube as ar
-mark=rep.mark;proof=mark.proof;geom=rep.geom
+mark=rep.mark;proof=mark.proof;geom=rep.geom;pa=rep.pa
 A=arb;I=ar.I;Q=10**7;R=ar.ai(A(237)/250);w2=ar.ai((A(21)/10)**2);w4=w2*w2
 def matrix_seed():
     return [[I(int(i==j)) for j in range(3)] for i in range(3)]
