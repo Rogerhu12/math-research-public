@@ -205,3 +205,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 非整J的S=UR，全部真实p及p|S的全部深度共同整数损失logC≪log(2S)∏(q+εq)，εq由原惯性e=3,4,6的split/nonsplit型给±1。完整有限type张量经Γ(BS)群上同调计数是O_B(∏(q±1))，不取整个S²空间；双探针同一观察C付所有p幂。U,R>1得log∏p^h≪ε(UR)^(1+ε)；任意U/R则只可能留下同一CM大簇，其余总积同界，特定支撑钉M或Gaussian簇。非CM伴随用已正式all-integral单系数总P界，一次保全所有K。
 核验：18792新源root/global独审；R2118两项已登记输入的§2/§9与双观察式逐项对接。root直接核CDT定义、Cor5.1.2/Th5.4.2及Savitt corrected6.23/6.24、LW §1；connected-component投影仍在固定v上独立，未假SL₂限制不可约。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-all-split-pole-powers-and-the-exact-inert-wild-cost.md完整证明及五表同步。
+固定D与原Y=DQ(E[t])对M-split真pole保所有j≤e_q，b=max{i:Fqi⊂Y}时Cl(Y)↠C[q^b]且Cl(HilbY)↠C[q^(j−b)]，故全部q^(2j)联合整除两类数积。M-inert处严格计算K(B₁[q^j])∩K(E_tors)=K(B₁[q])K(μq^j)，即再深原塔仍留q^(j−1)野分歧；固定B₁的norm-one循环Aqj恰以最小该次数补齐，之后同两层商适用。真实comm/交域，未将Hilbert层商或惰处野分歧自动消去。
+核验：10077源经消息完整恢复，root独算Git blob ae00100be595ad3bd3de7d33e844e8c21cb2078e与作者本地值同（当时未远端写入），root/kummer全证明独审。cyclic norm-one derived=q^bV、height2 primitive valuation、无限Tate塔任abelian q商仅cyclotomic与固定CM反cyclotomic最小补度均核。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
