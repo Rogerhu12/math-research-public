@@ -337,3 +337,5 @@
 - 2026-12-08 18:22 UTC　[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。 原生48127255286/48128409561。
 
 - [R940 同19实际初径与540真焦点的严格冲突](results/R940-the-actual-nineteenth-cap-violates-the-required-normal-radius-at-its-real-initial-diameter.md)：真D0≥9.52867937748而焦半径≤.93718383117；须改物形，不能换数值D/材图/工作余量。
+
+- [真实等面积环面在八分之七相位的严格焦点与双宏](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)。初末及 $t=7/8$ 的整面积和两个物理端点有向包出终标幅>2.915729、像幅>1.277843；该时刻局部reach上界0.920587628，低于题需0.94790584。原生48129269836。

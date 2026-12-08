@@ -24,9 +24,7 @@
 
 ## C exact jet extension
 
-- C，[B1完整端像允许任连续配准仍有541.5360ppm下界](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)。两真互补周期的整域积分、8份原生回执和全余项。
-
-[B1修复膜](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)有连续相似缩放使全时reach≥.94835，同末材幅≥2.878919047、像幅≥1.294344991；原102步注册即使允许逐材共形因子，固定g误差仍>1520.2421ppm。[改初面](results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)保双宏/全管，两真标各有正宽盘全时精确共g，余补域待解。独立[处方面积环面](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)固定g曲率/全面积归一/同伦环长度已证，20真联步157相有限三Gram误差.1591033，另一网见.1754592。5相硬Gauss和弱Codazzi各自有解但未同时过；续全Codazzi消元、两SE3周期及全周期三世界分量。
+[B1原完整闭族](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)全时厚度和同相双宏成立。[两互补周期严格能量](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)排原形在任连续配准及逐材共形修正下达1ppm。新等面积、真实非共形23向修正保宏且全时嵌入，精确7/8焦半径≤.920587628，必须改变实体。已从同一回件按实际法曲率、远足和两标做17节点物理修复及49相留验。[处方面积A5](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)完整面积、K界及所有同伦环长度有向过；21次真实世界改形同网.171079→.157494。两整谐图原生48127346629证正图实例但统一混合未降独立峰；改用有符号局部重标并价完整三Gram。仍需同一固定g、真正全时全域精化。
 
 ## D cap　Bour 闭环的全局共同度量
 
