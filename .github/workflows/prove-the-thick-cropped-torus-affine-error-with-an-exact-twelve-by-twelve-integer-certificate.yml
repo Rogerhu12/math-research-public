@@ -1,0 +1,43 @@
+name: Bound every endpoint affinity on the certified cropped torus
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prove-the-thick-cropped-torus-affine-error-with-an-exact-twelve-by-twelve-integer-certificate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact_principal_angles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_strict_common_metric_error_under_arbitrary_invertible_world_affinities_at_both_ends_of_a_registered_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_complete_affine_gram_response_spaces_of_two_physical_torus_phases_and_differentiate_their_principal_angle.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48034775267
+          github-token: ${{ github.token }}
+          name: exact-biquintic-cropped-torus-and-global-width-witnesses
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python scripts/r940_certify_a_strict_common_metric_error_under_arbitrary_invertible_world_affinities_at_both_ends_of_a_registered_thick_torus.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: integer-degree-twelve-effective-affine-rigidity-certificate-on-the-thick-initial-torus
+          path: |
+            topics/visible-flex-new-mechanism/integer-affine-obstruction-material-weights-and-frames.npz
+            topics/visible-flex-new-mechanism/exact-affine-tangent-space-obstructions-on-the-rational-cropped-torus.json
