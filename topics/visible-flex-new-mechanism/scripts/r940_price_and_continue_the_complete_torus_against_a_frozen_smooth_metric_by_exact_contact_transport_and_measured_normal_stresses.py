@@ -44,10 +44,10 @@ class Frame:
             eigenvalues=[float(ev.min()),float(ev.max())],rms=float(np.sqrt(np.mean(np.log(ev)**2)))),mx,HS[who//2]
 
 class Move:
-    def __init__(self,parent,contact_sites,targets,strength,radius,normal_waves=(),gaussian=None):
+    def __init__(self,parent,contact_sites,targets,strength,radius,normal_waves=(),gaussian=None,schedule=None):
         self.parent=parent;self.x=np.array(contact_sites);self.target=targets
         self.alpha=strength;self.radius=radius;self.waves=tuple(normal_waves)
-        self.gaussian=gaussian
+        self.gaussian=gaussian;self.schedule=schedule
     @lru_cache(380)
     def at(self,h):
         W=self.parent.six(h,self.x)
@@ -60,6 +60,8 @@ class Move:
             r=lift.contact.radii(ar)
             m=1/(1+np.sum(1/r))
             out+=represent.apply_guarded(rf,h,W,ar,r,scale*m,True)
+        if self.schedule is not None:
+            out+=self.schedule[0].apply(h,W,self.schedule[1])
         for nw,a in self.waves:
             out+=a*nw.six(x,[h])[0][0]
         return out
@@ -93,11 +95,17 @@ def spatial_representer(data):
     return (wf,data['riesz_anchored_material'],alpha),dict(available=True,src_rows=pos.tolist(),
         total_original_rows=len(score),lipschitz_normalization=alpha,physical_envelope=en)
 
-def normal_waves(parent,labels):
-    h=KNOTS
+def normal_waves(parent,labels,H):
+    h=HS
     W=base.field(parent,labels,ZERO,h);G=base.gram(W).swapaxes(0,1)
-    H,inf=base.fit(G,True)
-    B=np.linalg.cholesky(G);pressure=B.swapaxes(-1,-2)@inf['metric_load']@B
+    L=np.linalg.inv(np.linalg.cholesky(H))
+    eig,R=np.linalg.eigh(L[:,None]@G@L[:,None].swapaxes(-1,-2))
+    logs=80*np.log(eig);shift=np.max(abs(logs),axis=(1,2))
+    up=np.exp(logs-shift[:,None,None]);down=np.exp(-logs-shift[:,None,None])
+    weights=(up-down)/np.sum(up+down,axis=(1,2))[:,None,None]
+    rays=L[:,None].swapaxes(-1,-2)@R
+    metric_load=(rays*(weights/eig)[:,:,None,:])@rays.swapaxes(-1,-2)
+    B=np.linalg.cholesky(G);pressure=B.swapaxes(-1,-2)@metric_load@B
     val,U=np.linalg.eigh(pressure);phase=val[...,0].argmin(axis=1);ii=np.arange(len(phase))
     xi=(B[ii,phase]@U[ii,phase,:,0,None])[...,0]
     selected=[];waves=[];checks=[]
@@ -113,7 +121,7 @@ def normal_waves(parent,labels):
             T=(s+a*dv)[1:3]
             test.append(float(np.max(abs(T@T.T-G[i,v]-a*a*g2))))
         checks.append(dict(label=labels[i].tolist(),phase=float(h[v]),true_minimum=float(val[i,v,0]),
-            rank_one_gram_errors=test,**ww.data()))
+            rank_one_gram_errors=test,fixed_target_pressure_beta=80.,**ww.data()))
         waves.append(ww);selected.append((i,v))
         if len(waves)>=6:break
     return waves,checks
@@ -140,6 +148,44 @@ def log_config(sites,targets,alpha,radius,waves,a,riesz,b):
     return dict(sites=sites.tolist(),targets=targets.tolist(),contact_power=np.asarray(alpha).tolist(),contact_max_radius=radius,
         wave_controls=[dict(amplitude=a,**w.data()) for w in waves] if a else [],
         gaussian_amplitude=b,gaussian_source=riesz if b else None)
+class TimeCover:
+    """Contact sets from different actual time neighborhoods, with a partition of unity."""
+    def __init__(self,parent,frozen,frame,W,nodes=9):
+        self.parent=parent;self.frozen=frozen
+        self.knot=np.linspace(0.,.7,nodes)
+        self.width=1.4*(self.knot[1]-self.knot[0])
+        idx=np.rint(self.knot*(len(HS)-1)/.7).astype(int)
+        self.sites=[];self.targets=[]
+        G=base.gram(W);L=frame.inv
+        for t in idx:
+            indices=np.arange(max(0,t-4),min(len(HS),t+5))
+            ev=np.linalg.eigvalsh(L[None]@G[indices]@L[None].swapaxes(-1,-2))
+            error=np.max(abs(np.log(ev)),axis=(0,2))
+            order=np.argsort(-error);chosen=[]
+            for j in order:
+                if not chosen or np.min(np.linalg.norm(W[t,chosen,0]-W[t,j,0],axis=1))>1.32:chosen.append(j)
+                if len(chosen)>=7:break
+            self.sites.append(frame.x[chosen]);self.targets.append(frame.H[chosen])
+
+    def clock(self,h):
+        a=np.maximum(1-((float(h)-self.knot)/self.width)**2,0.)**5
+        return a/a.sum()
+
+    @lru_cache(2500)
+    def at(self,h,j,a):
+        return lift.moving_map(self.parent.six(h,self.sites[j]),self.targets[j],a,2.32)
+
+    def apply(self,h,W,values):
+        out=np.zeros_like(W);clock=self.clock(h)
+        for j in np.flatnonzero(clock*(np.asarray(values)!=0)):
+            out+=clock[j]*(self.at(float(h),int(j),float(values[j])).apply(W)-W)
+        return out
+
+    def describe(self,power):
+        return dict(knots=self.knot.tolist(),width=float(self.width),powers=np.asarray(power).tolist(),
+                    material_groups=[s.tolist() for s in self.sites],frozen_targets=[q.tolist() for q in self.targets],
+                    physical_max_radius=2.32)
+
 def frozen_peak_refinement(initial,current,locations,clock,expected,grid,nt):
     order=np.argsort(-expected);keep=[]
     for j in order:
@@ -163,7 +209,7 @@ def frozen_peak_refinement(initial,current,locations,clock,expected,grid,nt):
         sites=x[i,k//3];ts=h[i,k%3];vals=mx[i,k];levels.append(float(max(vals)))
     return np.column_stack((ts,sites)),vals,levels
 
-def combined_direction(parent,x,W,H,sites,target,radius,waves,gauss,rwork):
+def combined_direction(parent,x,W,H,sites,target,radius,waves,schedule,gauss,rwork):
     from scipy.optimize import linprog
     # All columns are actual fields with all six jets. The mask of a
     # moving contact belongs to at most one row at each fixed station.
@@ -210,6 +256,15 @@ def combined_direction(parent,x,W,H,sites,target,radius,waves,gauss,rwork):
     K=[curvature*(owners[tc,pc]==i) for i in range(len(sites))]
     for ww in waves:
         a,b=column(ww.six(x,HS)[0]);J.append(a);K.append(b)
+    for group in range(len(schedule.knot)):
+        z=np.zeros_like(W)
+        for ti,h in enumerate(HS):
+            weight=schedule.clock(h)[group]
+            if weight:
+                one=schedule.at(float(h),group,small).apply(W[ti])
+                two=schedule.at(float(h),group,-small).apply(W[ti])
+                z[ti]=weight*(one-two)/(2*small)
+        a,b=column(z);J.append(a);K.append(b)
     if gauss:
         z=[]
         rf,guard,normalization=gauss
@@ -221,7 +276,7 @@ def combined_direction(parent,x,W,H,sites,target,radius,waves,gauss,rwork):
     D=np.vstack((np.column_stack((J,-np.ones(len(J)))),
                  np.column_stack((K,np.zeros(len(K))))))
     rhs=np.r_[cur-cost[tt,pp,ee],np.maximum((1/rwork)-abs(kk),0.)]
-    bounds=[(-.15,.7)]*len(sites)+[(-.16,.16)]*len(waves)
+    bounds=[(-.15,.7)]*len(sites)+[(-.16,.16)]*len(waves)+[(-.12,.62)]*len(schedule.knot)
     if gauss:bounds.append((-.24,.24))
     bounds.append((-.055,.02))
     sol=linprog(np.r_[np.zeros(D.shape[1]-1),1.],A_ub=D,b_ub=rhs,bounds=bounds,method='highs')
@@ -262,19 +317,22 @@ def main():
         a0=np.argsort(-ae)[:35];f0=np.argsort(-err)[:96]
         cand=np.vstack((active.x[a0],maxima,fine.x[f0]))
         sites,H=active_sites(parent,fine,err,cand)
-        wav,press=normal_waves(parent,sites)
+        wav,press=normal_waves(parent,sites,H)
         radius=2.45+.2*j
+        schedule=TimeCover(parent,initial,fine,ww)
         cx=np.unique(np.vstack((sites,active.x[np.argsort(-ae)[:122]],fine.x[f0],chart.grid(22,11))),axis=0)
         cr=Frame(initial,cx)
         cw=base.field(parent,cx,ZERO,HS)
         rwork=max(.1*gd['diameters'][0],.948)
-        z,cone=combined_direction(parent,cx,cw,cr.H,sites,H,radius,wav,gaussian,rwork)
-        cnt=len(sites);nw=len(wav);n=cnt+nw+int(gaussian is not None)
+        z,cone=combined_direction(parent,cx,cw,cr.H,sites,H,radius,wav,schedule,gaussian,rwork)
+        cnt=len(sites);nw=len(wav);nc=len(schedule.knot);n=cnt+nw+nc+int(gaussian is not None)
         fixed=[]
         if z is not None:
             for t in (1.,.50,.24,.11,.045,.016):fixed.append(('combined',t*z))
         for c in (.30,.12,.042):
             fixed.append(('exact contact',np.r_[np.full(cnt,c),np.zeros(n-cnt)]))
+        for t in (.36,.16,.065):
+            fixed.append(('time-local contact contraction',np.r_[np.zeros(cnt+nw),np.full(nc,t),np.zeros(n-cnt-nw-nc)]))
         if nw:
             for t in (.12,-.12,.055,-.055):
                 fixed.append(('normal waves',np.r_[np.zeros(cnt),np.full(nw,t),np.zeros(n-cnt-nw)]))
@@ -295,7 +353,8 @@ def main():
             wa=[(w,float(a)) for w,a in zip(wav,v[cnt:cnt+nw]) if a]
             gb=v[-1] if gaussian is not None else 0.
             rf=(gaussian[0],gaussian[1],gaussian[2]*gb) if gb else None
-            move=Move(parent,sites,H,v[:cnt],radius,wa,rf)
+            powers=v[cnt+nw:cnt+nw+nc]
+            move=Move(parent,sites,H,v[:cnt],radius,wa,rf,(schedule,powers) if np.any(powers) else None)
             newaw=move.table(HS,active.x,aw)
             sa,ea,ta=active.measure(newaw)
             rec=dict(kind=kind,powers=v.tolist(),active=sa)
@@ -322,7 +381,7 @@ def main():
                 rec['gate']='positive density or periods';continue
             info=dict(sites=sites.tolist(),targets=H.tolist(),strength=v[:cnt].tolist(),radius=radius,
                 waves=[dict(amplitude=a,**w.data()) for w,a in wa],riesz_multiplier=float(gb),
-                riesz_source=rmeta if gb else None,selected_type=kind)
+                riesz_source=rmeta if gb else None,selected_type=kind,temporal_contact_cover=schedule.describe(powers) if np.any(powers) else None)
             best=(merit,move,newaw,sa,ea,ta,neww,sf,ef,tf,newgw,ng,ndw,origin,d,info)
             rec['gate']='all measured constraints'
         if best is None:
@@ -335,7 +394,7 @@ def main():
     # precisely the same frozen smooth tensor field on all material space.
     held=(chart.grid(131,55)+[.193/131,.437/55])%1
     h129=np.linspace(0.,.7,129)
-    overall=0.;rpeak=0.;low=np.inf;upper=0.;maxinfo=None
+    overall=0.;rpeak=0.;balanced_peak=0.;low=np.inf;upper=0.;maxinfo=None
     lower_free=0.;gapS=0.;new_best=0.;held_risks=[];held_times=[]
     for lo in range(0,len(held),192):
         x=held[lo:lo+192]
@@ -348,7 +407,9 @@ def main():
         held_times.extend(h129[np.max(score,axis=2).argmax(axis=1)])
         if float(score[ix])>overall:
             overall=float(score[ix]);maxinfo=[float(h129[ix[1]]),*x[ix[0]].tolist()]
-        rpeak=max(rpeak,float(np.max(abs(ev-1))));low=min(low,float(ev.min()));upper=max(upper,float(ev.max()))
+        rpeak=max(rpeak,float(np.max(abs(ev-1))))
+        balanced_peak=max(balanced_peak,float(np.max(abs(ev/np.cosh(ii['soft_value'])[:,None,None]-1))))
+        low=min(low,float(ev.min()));upper=max(upper,float(ev.max()))
         newH,di=base.fit(G[:,::4])
         lower_free=max(lower_free,float(max(di['unrestricted_log_lower'])))
         new_best=max(new_best,float(max(base.errors(G,newH)[0])))
@@ -364,7 +425,7 @@ def main():
     res=dict(reconstruction=replay,accepted=len(history),initial_frozen97=baseline,final_frozen97=rawf,
         initial_geometry=gbaseline,initial_density=dbaseline,initial_intrinsic_spans=span0.tolist(),
         physical_contacts=tests,gaussian_data=rmeta,initial_mark=macro,final_mark=mk,final_pair=mp,
-        held129_frozen=dict(maximum_log=overall,maximum_gram_error=rpeak,eigenvalues=[low,upper],worst=maxinfo,refined_log_levels=levels),
+        held129_frozen=dict(maximum_log=overall,maximum_gram_error=rpeak,separate_fixed_balanced_relative_error=balanced_peak,eigenvalues=[low,upper],worst=maxinfo,refined_log_levels=levels),
         separate_refit33_on_the_updated_surface=dict(lower_any_spd=lower_free,held129_log=new_best,fitted_gap=gapS),
         held65_geometry=finalgeo,held65_margin=joint.gap(finalgeo),held65_invariants=inv.tolist(),held65_density=prices)
     np.savez_compressed('complete-physical-torus-after-finite-contact-transport-and-measured-normal-corrections.npz',
