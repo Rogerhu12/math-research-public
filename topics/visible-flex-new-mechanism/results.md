@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [处方面积环面20真联步后157相几何门通过，固定度量相对谱峰.1591033](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
+
 - [固定处方面积环面全部非零同伦圈真长>5.97000939、显式代表<6.25507529，工作厚度的Fenchel必要门严过](results/R940-all-essential-loops-of-the-fixed-prescribed-area-torus-meet-the-rolling-radius-length-threshold-and-one-actual-loop-bounds-its-systole-above.md)。
 
 - [修复环面全初 reach≥.94835，规定最小逐时相似缩放后全程厚且同末双宏严格，三Gram仍欠](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)。

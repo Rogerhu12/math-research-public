@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[新修复闭环面](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)已严证 $9.4790584≤D₀≤9.4835$、全初 reach≥.94835（107733焦节点、4829058双足节点全清）。规定 $s(t)=\max(1,.94835/\mathrm{reach}(F_t))$ 后，同一明确新族全时厚度及末材幅≥2.878919047、像幅≥1.294344991均过；其真实 $s(t)^2G_t$ 待共同g。原物101结点的506次相时搜索最小焦.948574，仅数值。独立[处方面积固定g](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md)全域曲率已证，44真实物理和材料步后，另一次105时几何修复数值 D₀=9.490104、焦.949451、远足.950975、材幅2.875452，相对谱峰回升至.186821；从此场继续受限三Gram。
+[修复环面B1](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)规定 $s(t)=\max(1,.94835/\mathrm{reach}(F_t))$，已严证 $9.4790584≤D_0≤9.4835$、全时reach≥.94835、同末材幅≥2.878919047、像幅≥1.294344991；其 $s(t)^2G_t$ 尚缺共同度量。独立[处方面积环面](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)已证全域曲率和最短非平凡闭测地长>5.97000939。44步几何修复后另20个真实材料/物理联步，157相有限验 $D_0=9.4902703$、焦.9494745、远足.9507396、末材幅2.8730871，固定 $g$ 三Gram谱误差.1591033；正从此末场联解整环面Gauss–Codazzi和两条欧氏周期。
 
 ## D cap　Bour 闭环的全局共同度量
 
