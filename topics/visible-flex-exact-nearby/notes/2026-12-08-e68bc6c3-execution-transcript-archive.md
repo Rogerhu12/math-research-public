@@ -44,3 +44,17 @@ Both original files were read from main and the ordinary fixed commit 20d5dd003c
 | low193_signed_loop_ci/run-45917913526-1/execution.json | 8c8c2ba5889a3e17a90b210b5bee0dc8ff778057 / 70121 / d8079b159ef0fdcf09c202c6c95497d704002caad14c33b1b0719054497f5d48 | 99a9735d4b067c9c43990cced6a729af1d94b6a5 | 9d87e112443402b43fb58c49e872a1262bc97183 / f13763badd0010bcbad9b4d97d6f1584ef20be5e / 33969 | 36152 |
 
 The exact combined saving is 76910 bytes. Both replacement files carry the original full path/pin, original blob and SHA256, sibling path/blob, compact array SHA256, projection schema and zero-based indices. Their new SHA256 values are respectively 8821af3b0e57598464667ca02c0a64a9f090a62c63e05e84902add024e66110c and cd5f70482ff6d133e07f5e8eb21bbb223322f8df3d92f6e6ade0b3453fd47db1.
+
+## Five further exact receipt projections, 2026-12-08 21:16–21:54 UTC
+
+The original complete files are all pinned at ordinary commit 20d5dd003c204cbd7b86a9837c3b0f2191ffa425. For each file only the literal current_input_receipts and AST_receipts values were replaced by complete sibling-array pointers and explicit ordered projection indices. Global independently checked equality and byte-exact reverse restoration before writing; root reread all five replacements. Every other JSON value, including historical restoration, failure and scientific conclusion, remains verbatim. The two batches release 67157 and 84797 bytes, respectively.
+
+| execution path under notes | original blob / bytes / SHA256 | unchanged scientific sibling blob | replacement commit / blob / bytes | saving |
+|---|---|---|---|---:|
+| true_low193_grassmann_ci/run-46135063788-1/execution.json | 9119a33dfd43be0a38ce47676247aec7baf93440 / 68240 / f3de409e81db324211cb2c66f6bbff14811ed3542a3c72099ec20de87915cc15 | fc9b0804a170635862c4ce88453c64a56db7c7b0 | e75120f4575fd387a1ba6e7b85d3bdc86fef0992 / 5bbdf228122c2fc3bd6cce68e04c4904af06737c / 31998 | 36242 |
+| low193_streamed_defect_ci/run-45802396138-1/execution.json | e79f181944a844d6d0c2c78154a6047823b82d0b / 64516 / dcb4b5577bd860a7c3afb8a574fcbd1096e938a05bcf2987ea01001b3b715f6d | f902ac4fa48101b220024c88e7cbb0e5e883f5c0 | ecd38e30b948c328f2e770cebad9436f46643846 / 128af35dee7ac233f436961170b67550eac71749 / 33601 | 30915 |
+| true_low193_direct_flow_ci/run-46120139018-1/execution.json | 637f266919fae25d94b02cca7a50a50a5e678fd9 / 63045 / 2dbb23e378379a185e7e8abce731d87dc77881e585742c67849d5f95dfbc087a | 547fd08ff3fc1be4a2a8670bc53a1d70885a3227 | be689c34be38af32f4de4f127859bf9143859586 / 389e282636a37cb5d4249551ed55fd9dc7876df3 / 31640 | 31405 |
+| low193_parent_moment_ci/run-45761859526-1/execution.json | f5e356aaa8f10f02e2e4fa2cc720f69bb0ccb7d6 / 61663 / 734210f68e7d5138202050d18d0714250b1f16c6e255dcd1749dcbf7aa1fbb43 | 0b2e8385af4ac842496b6403a580660c1cb2459e | aaa4c67d862bf97cf5b3fa976de6bca00fa635d1 / 412df0c5445a71ef25ff6eb79292466a2c1b29f7 / 33834 | 27829 |
+| low193_verified_green_ci/run-44730452579-1/execution.json | 6686d0a494e98a92a58e0114b9e31d79751e1f36 / 59281 / 80907dfc24a85802f34267ed680303b001fccba729b1eca5e116f428717b66a1 | ed33ec4c46ef810ff27f9cbfceeb88eb494b722f | a92f26a2821ce029de9e4aec35489cd93b455725 / 1b7429fbd7f25cfa08ea9d1fa84593bd2e8757f3 / 33718 | 25563 |
+
+The replacements themselves retain the exact full old path, pin, byte count and SHA256, the unchanged sibling path/blob, complete array hashes, field schema and zero-based indices. Restore the original schema from the fixed commit before using an older consumer. No old producer or mathematical experiment was rerun.
