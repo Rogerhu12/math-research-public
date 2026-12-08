@@ -73,5 +73,7 @@
     }
   ],
   "green_archive": 16185270957,
-  "root_archive": 16176399747
+  "root_archive": 16176399747,
+  "parent_member": "actual-curvature-certified-radial-target.npz",
+  "input_mode": "completed_disk_loads"
 }
