@@ -1,0 +1,64 @@
+name: Whole physical opening from two certified covers of a ball
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-actual-two-whole-ball-covers-of-the-saddle-closing.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  whole-ball:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47954824210
+          artifact-ids: 16121022029
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47960055652
+          artifact-ids: 16121649156
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47963308284
+          artifact-ids: 16123997385
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47963308284
+          pattern: whole-true-saddle-closing-boundary-directions-*
+          merge-multiple: true
+          path: intake
+      - name: Test one material-independent spatial point against the true closing and all its eligible inner centers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8455ac5749389adc69b81da53f94f4144c7f5878 --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = 8455ac5749389adc69b81da53f94f4144c7f5878
+          gzip -d intake/*.gz
+          mv intake/whole-bounds.bin intake/levels.bin
+          python -m pip install numpy scipy
+          python -u whole.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-two-complete-ball-covering-check-on-the-actual-closing
+          path: result/
