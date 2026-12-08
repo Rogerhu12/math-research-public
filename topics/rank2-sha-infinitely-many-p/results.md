@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1383（研究素数处原单个驯权二中央值的密度一非消失）**。全旧 mark 的 Galois 共轭及有限首壳 Picard–Fuchs 展开，把固定非零 H(M) 接到单个原权二值的特征零非消失；得到惰素相对密度一，尤其所有充分大且 13 不整除 p+1 的惰素。共轭可移动 p 上素位，故不声称原素位估值上界。[完整证明](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)。
+
 - **R1382（原负主单位特化与固定驯字符的参考塔）**。对所有 a≥1、p+1 不整除 a，完整 Tsuji 计算把对侧原中央值与真正负主单位特化逐项相接；保留 Lubin–Tate 分数格、j! 与 p 因子并严格消去同一参考格。求得 a=p^r 的全部参考绝对估值及原相对深度塔，未给原 p 上的无限多个上界。[完整证明](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)。
 
 - **R1381（原普通加权等ogeny全迹及两类素数共用的二次中央值）**。保留原旧字符、p−1 条下降核、Gauss 和与面积因子，得到真正低权普通中央值。两类 p 的原通常主部无限均迫移动二次扭曲的同一个 K 值估值至少五；分裂子族另接同一自守表示的两个完整旧环面周期乘积。整 JL 格的统一深度上界尚未证明。[完整证明](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
