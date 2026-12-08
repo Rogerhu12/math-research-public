@@ -1,38 +1,22 @@
 {
-  "entry": "support.py",
+  "entry": "proof.py",
   "programs": {
-    "world.py": [
-      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
-      "c22b34df8cacfe335de954920107c309725ff164"
+    "new.cpp": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_new_unoffset_centerline_by_its_directed_periodic_quotient_all_spatial_two_jets_and_two_foot_chords.cpp",
+      "37d04858007890009979ad1008ea4f7b84759f05"
     ],
-    "sections.py": [
-      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
-      "103cae30a951221b1ed11b45616527655d72bcf6"
+    "proof.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_continuous_axis_and_global_diameter_tests_to_the_retained_physical_clearance_solution.py",
+      "b7661cf83739a07888707adcd17388a8a6690dde"
     ],
-    "free_spine.py": [
-      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
-      "16d31a17932df2737534fdad5bcd174b442d17af"
-    ],
-    "scalar_graph.py": [
-      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
-      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
-    ],
-    "balanced.py": [
-      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
-      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
-    ],
-    "unoffset.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
-      "e9480dbeab83723985569c919f70a645b925f912"
-    ],
-    "support.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_current_bour_tube_metric_in_area_corrected_plane_support_functions_and_two_free_material_coordinates.py",
-      "e7becacd5f70994ccaf40af1ceb0ad3263df533a"
+    "core.hpp": [
+      "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
+      "f86868e5f51f6079c0934655b5700fd077976347"
     ]
   },
   "previous": [
     16153271088,
     "5639a1f385164cacb72367c5129f0cd6b207b9f944850f4cb9ba65037e453d6b"
   ],
-  "subject": "Solve every normal-section length and total area exactly on each nonround moving unoffset torus, then vary its physical supports and two full material coordinates under actual focal and rolling checks."
+  "subject": "Certify continuous curvature, the unique positive radical, all same-pitch doubly critical chord boxes and the true initial diameter of the new unoffset shared-speed axis."
 }
