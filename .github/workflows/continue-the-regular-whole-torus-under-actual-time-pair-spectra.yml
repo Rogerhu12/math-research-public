@@ -1,0 +1,84 @@
+name: Continue a regular full-time torus and certify its endpoint and focal radius
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/continue-the-regular-whole-torus-under-actual-time-pair-spectra.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matched_curvature:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: accepted-regular-spine-physical-and-material-continuation
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/regular-clock-torus-physical-and-material-spectral-continuation.json
+            topics/visible-flex-new-mechanism/new-regular-orbit-actual-shape-and-registration-coefficients.npz
+  directed_geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_terminal_chord_and_the_continuous_focal_radius_of_the_regular_unwinding_torus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check python-flint==0.8.0
+      - run: python scripts/r940_enclose_the_actual_terminal_chord_and_the_continuous_focal_radius_of_the_regular_unwinding_torus.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuous-regular-spine-directed-physical-mark-and-focal-geometry
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/directed-terminal-mark-and-full-phase-focal-enclosures.json
+  remote_geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_all_remote_normal_chords_of_the_regular_unwinding_axis_in_time_and_both_material_parameters.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check python-flint==0.8.0 numpy==2.3.5
+      - run: python scripts/r940_cover_all_remote_normal_chords_of_the_regular_unwinding_axis_in_time_and_both_material_parameters.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-continuous-remote-chord-proof-and-unresolved-time-intervals
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/whole-continuous-remote-normal-chord-cover-for-the-regular-spine.json
