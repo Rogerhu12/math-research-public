@@ -46,3 +46,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 额外复核：height独立全文审3d05521d的Chen8 §3全P trace桥及six-cusps坐标归一，未发现缺口；根已执行opposite估值恒等式及显式5同源有理映射的整数多项式证书。原生终端06:50:57实测仍unavailable，本小时actualpull成功回执附后。
 
 本次推前实际同步：run47995037155/job147274418783 actual git pull --rebase：公2026-12-08T06:58:41Z已读3d05521d2d72aa8f0bfa7cea8270ff995ad55449，私2026-12-08T06:58:50Z已读531ad70590b22e2887d2ec59a0509e93dc3851af；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：opposite
+
+**R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues**（已证明）：[完整证明](results/R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues.md)。原half另一端每个真实q的(9U−V)(U−9V)具有恰P v_q(a)阶且唯一分块；强制3为4P次剩余，并在真实split normalizer层P联同原Tate关系迫2为P次剩余。完整Kummer/SL₂子直积证明给与两固定全P模同时全分裂的旧条件下精确相对密度1/P；非零p层radical类的一枚真实prime即可排双half。精确估值与群论根核，不重跑四个有限prime最小值，不构造异常曲线。
+
+核验：265e464e/blob13c37c93全部16224字符、原chord11654字符根已读；精确多项式恒等式及(5+3s)norm−2实核，root实际点数得F5=−2,B13=4；全层Cartan/Kummer/子直积过滤独立核；4个原p最小值计算未作为正式输入或重扫。
+
+
+本次推前实际同步：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。

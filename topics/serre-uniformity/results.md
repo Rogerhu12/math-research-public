@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues**（已证明）：[完整证明](results/R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues.md)。原half另一端每个真实q的(9U−V)(U−9V)具有恰P v_q(a)阶且唯一分块；强制3为4P次剩余，并在真实split normalizer层P联同原Tate关系迫2为P次剩余。完整Kummer/SL₂子直积证明给与两固定全P模同时全分裂的旧条件下精确相对密度1/P；非零p层radical类的一枚真实prime即可排双half。精确估值与群论根核，不重跑四个有限prime最小值，不构造异常曲线。
+
 - **R2119-independent-relative-seven-class-characters-of-the-original-cubic-twists**（已证明）：[完整证明](results/R2119-independent-relative-seven-class-characters-of-the-original-cubic-twists.md)。在原BΔ好7且W=+1、各真实异常p_i≡1 mod9并过既定分母阈值的行，两个指定cubic靶各产生两条相异普通7-class字符。L=M(BΔ[7],∛p₁,…,∛p_t)有Gal=C6²×C3^t，rk₇ Cl(L)≥2+4t、相对norm核≥4t，允许p_i|Δ且不要求同一Cartan标签。完整付清两7惯性、Kummer交集、transfer及不假Sha有限的ordinary7 parity；可变field的class上界仍未付。
 
 - **R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons**（已证明）：[完整证明](results/R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons.md)。任意六次扭A_c的真实E[8]比较统一到固定rank1曲线V²=U³−36U；全四Weil乘子已处理，5/7分量Q₃无点，1/3由有理3同源合并。给出精确J函数及实际s(B)=m/n，所有q≥5 pole阶恰8v_q(m²−3n²)，故范数为±2^i3^j z^{P_A}。level4首次scalar字符精确为F=a²−40ab−32b²，并补真全P共同好化trace证明，真实q≡7 mod24|a须q≥P_A²/16。根发现并修复radical符号后才正式；rank1与范数条件尚不界P。

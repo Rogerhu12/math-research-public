@@ -318,3 +318,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 在原BΔ好7且W=+1、各真实异常p_i≡1 mod9并过既定分母阈值的行，两个指定cubic靶各产生两条相异普通7-class字符。L=M(BΔ[7],∛p₁,…,∛p_t)有Gal=C6²×C3^t，rk₇ Cl(L)≥2+4t、相对norm核≥4t，允许p_i|Δ且不要求同一Cartan标签。完整付清两7惯性、Kummer交集、transfer及不假Sha有限的ordinary7 parity；可变field的class上界仍未付。
 核验：bf799151/blob20fa10f8全部5931字符及既有R2119补充7848字符根读；DMM原文Th3.3与定义、Nekovář ThA亲读，published metadata已核；逐条核C6²惯性、C3^t交集、不同Teichmüller字符与norm核，positive sign/真实双靶/原threshold未放松。
 实际pull回执：run47995037155/job147274418783 actual git pull --rebase：公2026-12-08T06:58:41Z已读3d05521d2d72aa8f0bfa7cea8270ff995ad55449，私2026-12-08T06:58:50Z已读531ad70590b22e2887d2ec59a0509e93dc3851af；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-exact-opposite-pole-valuations-and-simultaneous-power-residues.md完整证明及五表同步。
+原half另一端每个真实q的(9U−V)(U−9V)具有恰P v_q(a)阶且唯一分块；强制3为4P次剩余，并在真实split normalizer层P联同原Tate关系迫2为P次剩余。完整Kummer/SL₂子直积证明给与两固定全P模同时全分裂的旧条件下精确相对密度1/P；非零p层radical类的一枚真实prime即可排双half。精确估值与群论根核，不重跑四个有限prime最小值，不构造异常曲线。
+核验：265e464e/blob13c37c93全部16224字符、原chord11654字符根已读；精确多项式恒等式及(5+3s)norm−2实核，root实际点数得F5=−2,B13=4；全层Cartan/Kummer/子直积过滤独立核；4个原p最小值计算未作为正式输入或重扫。
+实际pull回执：run47995037155/job147277728042 actual git pull --rebase：公2026-12-08T07:05:53Z已读d0b0432fde4bcac1392049321a74c7a06d296086，私2026-12-08T07:10:31Z已读91fda02b54f7ece1541ac4e2574e710020807f17；根/题/私根三README原blob无变，root已核实际回执与空差异。
