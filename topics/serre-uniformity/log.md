@@ -355,3 +355,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。
 核验：26983源root/global全文、kummer§5–6独审；root直读Milne Prop4.3/Rem12.5，独核theta Haar积分/holomorphic Gaussian frame/每个maximal minor中心阶与11/123及D−15两素严格gap。
 实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor.md完整证明及五表同步。
+在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
+核验：24086全文root/global/height/kummer独审；root逐项核NS/稳定子商自交、RH多枝、可变阶Cauchy无jlogH、Smith完整阈值和全复合Galois轨；实际ramified指数e=0与已登记Qblock exact证书一致。
+实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

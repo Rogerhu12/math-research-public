@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal及五表，所有代理HOLD main。arch26983源561e0d1b已root/global全文/kummer§5–6复核，本次正式；directional固定A高jet24086源332dd375已三代理全文通过，root全文核对中；三个接触轨24557源a8a0fbcc修订了固定Q2=Q/4与逐点Q*区别，代理全审/root待全文；Kummer多支撑矩阵17287源10c4340a已global/height全审/root全文中。新稿未正式前不能预支。
+root串行formal及五表，所有代理HOLD main。arch26983源561e0d1b已root/global全文/kummer§5–6复核，本次正式；directional固定A高jet24086源332dd375已root及三代理全文通过，本次正式；三个接触轨24557源a8a0fbcc修订了固定Q2=Q/4与逐点Q*区别，代理全审/root待全文；Kummer多支撑矩阵17287源10c4340a已root/global/height全文通过，root exact五poly恒等核同，待串行正式。新稿未正式前不能预支。
 
 [open](open.md)、[GAPS](GAPS.md)保留所有未付量词：一般输入支持可增长，方向法的素因子数下界仍需继续结合原G=Y^p。全体非CM E/Q绝对异常素界或完整无界反例族未完成；fixed E/域/S有限不替代量词。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续，不因时长、环境或阶段报告停。
 
@@ -53,6 +53,16 @@ root串行formal及五表，所有代理HOLD main。arch26983源561e0d1b已root/
 **R2119-the-infinite-place-and-prime-support-of-ring-class-values**（已证明）：[完整证明](results/R2119-the-infinite-place-and-prime-support-of-ring-class-values.md)。原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。
 
 核验：26983源root/global全文、kummer§5–6独审；root直读Milne Prop4.3/Rem12.5，独核theta Haar积分/holomorphic Gaussian frame/每个maximal minor中心阶与11/123及D−15两素严格gap。
+
+
+本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：directional
+
+**R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor**（已证明）：[完整证明](results/R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor.md)。在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
+
+核验：24086全文root/global/height/kummer独审；root逐项核NS/稳定子商自交、RH多枝、可变阶Cauchy无jlogH、Smith完整阈值和全复合Galois轨；实际ramified指数e=0与已登记Qblock exact证书一致。
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

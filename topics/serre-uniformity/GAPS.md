@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor**（已证明）：[完整证明](results/R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor.md)。在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
+
 **R2119-the-infinite-place-and-prime-support-of-ring-class-values**（已证明）：[完整证明](results/R2119-the-infinite-place-and-prime-support-of-ring-class-values.md)。原N=p^a的同一全局Plücker行在CM中心的复变形消失给log⁺|J−j*|⁻¹≤[(1+1/p)w2√(2m)/9+o]H；删F_D的t个最大素幂后余量≥[d−(t+1)c(1+1/p)−o]H，逐素和∞分别付预算。D−7/−8任意分母的单素幂移位、六个classno2任意单位单素幂范数、D−15任意单位两素范数全层有界；任给t可有效造一个固定阶覆盖其≤t素范数。未假设一般类值支撑稀疏。
 
 **R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant**（已证明）：[完整证明](results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md)。任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
