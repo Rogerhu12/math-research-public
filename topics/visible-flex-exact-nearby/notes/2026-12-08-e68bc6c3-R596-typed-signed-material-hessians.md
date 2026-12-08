@@ -1,0 +1,38 @@
+# Signed material tests at the Cauchy-matched 47-mode state
+
+Use the actual R596 field and the two fixed degree-six meridians numbered 1 and 3. Keep the original R497 field, metric, field coordinate $\theta$ and Fourier cubics as the reference. The angular index is measured in $3\theta$. The compact type-preserving coefficient is $\widetilde X=(1-\chi)X+\chi Y$ with $Y=(M^2+KW)/C$, $K=k/w^2$ and $J=W^{-3/2}$. Here $X,M,C$ are the radial, mixed and angular Hessian coefficients. The two unit linear ramps of width $1/8$, centered at $4.415$ and $6.985$, are convolved with the same even probability density proportional to $\exp[-1/(1-(16t)^2)]$ on $|t|<1/16$. Subtract the second smoothed ramp from the first. This member of the R594 cutoff family has $0\le\chi\le1$ and $|\chi'|\le8$.
+
+For fixed tests $r,s$ write $a=r_\theta s_\theta$, $b=r_\tau s_\theta+r_\theta s_\tau$. At the reference put
+\[
+ H=-J(Cr_\tau s_\tau-Mb+\widetilde X a+2krs),
+ \qquad N=-3H/(2W)-J\chi K a/C.
+\]
+The three coefficients of the normalized Hessian variation, after including the factor $w^{-2}$ of the conformal coordinates, are
+\[
+ A=-J(r_\tau s_\tau-\chi Ya/C)/w^2,\quad
+ B=J(b-2\chi Ma/C)/w^2,\quad D=(1-\chi)D_0,\qquad D_0=-Ja/w^2 .
+\]
+These multiply the changes of the angular, mixed and radial Hessians respectively. Integrate the $z_{\tau\tau}$ term once in time. The derivative of $D$ is
+\[
+ (1-\chi)\{[-2u+3(pX+a_\theta^0 M)/W]D_0
+ -J(r_{\tau\theta}s_\theta+r_\theta s_{\tau\theta})/w^2\}
+ -\chi'D_0 ,
+\]
+where $p$ and $a_\theta^0$ denote the two original coordinate first derivatives used in the R497 material source. Both endpoint terms stay in the calculation. The remaining angular derivatives can be integrated exactly in the physical cosine and sine series, giving a functional in $z,z_\tau$ on the 47 physical angular modes. The [typed evaluator](r508_physical_material_integral/material_terminal_typed_hessians.py) uses the frozen complete P6 traces and interiors and the common physical time clock. For the cutoff it bounds the convolution by 2,048 monotone positive bins for the flat density and checks the active portion of each bin in the derivative. The complex angular bounds apply on $|\Im(3\theta)|\le.017$ and use $|1/C|\le50$ on the compact interval. On the two exterior pieces the original raw angular multiplier applies. A prior exterior density is used only if its header, complete size, checksum, original trace pair and time rows all agree. Otherwise the evaluator uses the original absolute-coefficient formula on those rows.
+
+For the remaining principal terms first vary the scalar $z$ with the metric fixed. Write $\Delta W=w_1+w_2$ for its linear and quadratic increments, $c=\Delta C$, $m=\Delta M$. Set
+\[
+ y_1=(2Mm+Kw_1-Yc)/C,\qquad
+ Y_z-Y-y_1=(m^2+Kw_2-cy_1)/(C+c).
+\]
+The second identity is exact. For $JY$, after its signed linear term is removed, the remainder is bounded by $|Y||\Delta J-DJ[z]|+|\Delta Y||\Delta J|+J|Y_z-Y-y_1|$. Include $J|F_b/C|$ in comparing the original typed coefficient to its raw cubic reference. For the subsequent shell and metric changes use the same quotient identity based at $v_b+z$ with the new change in $K$ as well. On transitions a convex combination costs at most the larger of the raw and typed bounds. For the entire residual potential use the actual R596 potential radius plus the absolute geometric linear term already present in $H$. On the first cell of each positive wing use the complete physical coefficient difference and separately bound the subtracted projected linear test. The true polar extension thereby enters all the costs on its support. Its high angular components do not enter the 47-mode linear test. The [principal evaluator](2026-12-08-e68bc6c3-R596-signed-principal-remainder.mjs) produces 582 closed rows with SHA-256 `fda0dffbb6aed649eb169c19d2d76ae15c5e665dfeb259686325cc6b629f6183`. The four complete suprema are below $(7.872\,10^{-8},6.502\,10^{-8},1.199\,10^{-6},4.702\,10^{-5})$.
+
+The zero-end derivative comparison can retain the original signed reference flux fit. On a panel of length $h$ let $T=h/11$, $q=1062$. With $e_i^o,e_i^n$ the old and new physical coefficient radii for that whole panel, set $\Delta_i=\max(0,e_i^n-e_i^o)$. The bank compression price is the same in both evaluations. Write $t,a,v$ for the three $L^2$ norms of the frozen test's radial derivative, angular derivative and value. If the new zero-end lower bound is still above $.0998$, its squared directional Schur loss is at most
+\[
+ \left(\sqrt{s_o}+
+ {\Delta_Dt+\Delta_S a+
+ T\{q(\Delta_S t+\Delta_G a)+\Delta_Vv\}\over\sqrt{.0998}}\right)^2 .
+\]
+Indeed each of the old norm envelopes for the three fitted polynomial residuals increases by at most its indicated price, regardless of the signed residual within its envelope. For the lower bound on the true zero-end space one can compare the two actual forms directly, using $e_i^n+e_i^o$ in place of $\Delta_i$ and the bound $e_D+2qT e_S+(qT)^2e_G+T^2e_V$. This step requires no identification of the two physical states. The [full-panel consumer](r508_physical_material_integral/material_terminal_matched_radial_transfer.py) also integrates the nonlinear and original bank prices on the three pairs using the exact Legendre masses and derivative Gram. A full R596 bordered comparison additionally requires both caps, all parameter columns and gauges, the scalar signed functional and complete field inertia.
+
+[Physical coefficient tubes](2026-12-08-e68bc6c3-R596-whole-meridian-coefficient-radius.md) · [Original signed radial tests](2026-12-08-e68bc6c3-R581-two-critical-radial-schur-tests.md)
