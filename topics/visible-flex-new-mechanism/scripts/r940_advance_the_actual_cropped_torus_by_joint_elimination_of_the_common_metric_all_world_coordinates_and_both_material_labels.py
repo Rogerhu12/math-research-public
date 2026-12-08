@@ -24,15 +24,8 @@ def restore():
     return parent,actual,dict(spin=errs,previous=replay)
 
 
-def left_weights(W,Vbasis,Mbasis):
-    """Image and focal constraints apply only to the physical map. A periodic
-    material re-registration moves the sampling labels on exactly the same image."""
-    rw,ids=cf.principal_rows(W,Vbasis,14)
-    return rw,ids
-
-
 def constraints(W,wmark,include_mark,j,last,omega,B,V,M,qmark,invariant,invrows,mu):
-    core,_=left_weights(W,B,M)
+    core,_=cf.principal_rows(W,B,14)
     extra,_=prev.active_rows(W,B,j==0)
     world_rows=core+extra
     zero=np.zeros(2*M.shape[-1])

@@ -39,53 +39,6 @@ def lower_columns(phi,E,scale):
     return np.einsum('pij,pjdk->pidk',scale,Q,optimize=True)
 
 
-def constrained_block(T,L0,L,E,dB,phi,Kregular,rows,values,peak_exponent):
-    N,C=T.shape[0],dB.shape[-1];P=3*phi.shape[1];inv=np.linalg.inv(L)
-    S=inv@T
-    eig=np.linalg.eigvalsh(S@S.swapaxes(-1,-2))
-    peak=np.max(abs(np.log(eig)),axis=1)
-    weights=1+20*(peak/max(peak.max(),1e-14))**peak_exponent
-    weights/=weights.mean();root=np.sqrt(weights/N)[:,None,None]
-    A=(root*(inv@dB)).reshape(-1,C)
-    target=(root*(E-S)).reshape(-1,3)
-    Q=(root[...,None]*lower_columns(phi,E,inv@L0)).reshape(2*N,3,P)
-    factor=cho_factor(A.T@A+np.diag(Kregular),lower=True,check_finite=False)
-    goals=np.concatenate([target[...,None],Q],axis=2)
-    direct=A.T@goals.reshape(len(A),-1)
-    free=cho_solve(factor,direct,check_finite=False).reshape(C,3,1+P)
-    constraints=np.array(rows,dtype=float).reshape(-1,C,3)
-    n=np.linalg.norm(constraints.reshape(len(rows),-1),axis=1)
-    constraints/=np.maximum(n,1e-20)[:,None,None]
-    values=np.asarray(values)/np.maximum(n,1e-20)
-    ci=cho_solve(factor,constraints.transpose(1,0,2).reshape(C,-1),check_finite=False)
-    ci=ci.reshape(C,-1,3).transpose(1,0,2)
-    gram=np.einsum('rcd,scd->rs',ci,constraints,optimize=True)
-    raw=np.einsum('rcd,cdp->rp',constraints,free,optimize=True);raw[:,0]-=values
-    multipliers=np.linalg.lstsq(gram,raw,rcond=2e-11)[0]
-    coeff=free-np.einsum('rcd,rp->cdp',ci,multipliers,optimize=True)
-    rest=goals-(A@coeff.reshape(C,-1)).reshape(len(A),3,1+P)
-    schur=Q.reshape(-1,P).T@rest[:,:,1:].reshape(-1,P)
-    rhs=-Q.reshape(-1,P).T@rest[:,:,0].ravel()
-    residual=np.einsum('rcd,cdp->rp',constraints,coeff,optimize=True);residual[:,0]-=values
-    return coeff,schur,rhs,dict(equality_error=float(abs(residual).max()),max_log=float(peak.max()),
-        sym_error=float(np.max(abs(schur-schur.T))))
-
-
-def solve(blocks,regular):
-    # The material regularizer is strictly positive, including the constant
-    # mode, and only affects this trial direction. The nonlinear objective
-    # and independent holdout use the unregularized relative tensor.
-    a=np.mean([b[1] for b in blocks],axis=0);b=np.mean([z[2] for z in blocks],axis=0)
-    S=.5*(a+a.T)+np.diag(regular)
-    beta=np.linalg.solve(S,b)
-    c=np.array([z[0][:,:,0]+z[0][:,:,1:]@beta for z in blocks])
-    return c,beta,dict(free_factor_update_norm=float(np.linalg.norm(beta)),
-        equality_error_max=max(z[3]['equality_error'] for z in blocks),
-        schur_asymmetry_max=max(z[3]['sym_error'] for z in blocks),
-        smallest_eigenvalue=float(np.linalg.eigvalsh(S)[0]),
-        linear_system_residual=float(abs(S@beta-b).max()))
-
-
 def svec(A):
     return np.stack([A[:,0,0],np.sqrt(2)*A[:,0,1],A[:,1,1]],axis=1)
 
