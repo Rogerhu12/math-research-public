@@ -1,4 +1,6 @@
 # R760 四份已结束派生报告的完整生产链与恢复责任
+2026-12-08：26547 B已结束恢复行政目录从上述可达固定提交完整恢复；原源码、独立参数及全部证明保留。原恢复器仍逐字核同一SHA256。
+
 
 本件依据根 README 第15条，为四份已经自然返回的可重生成科学报告给出普通 CLI 退件资格与恢复方法。操作是否实际成功，由随后真实发布收据及主线身份确认。本次未执行数值科学、重演、AST、fixture 或科学准入试验。
 
@@ -72,15 +74,17 @@
 
 ## 全字节历史恢复，无科学执行
 
-完整 manifest `topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json`：26547 B，Git `e0afd682004d18a2a575f31c48aba5fb691ff0a5`，SHA256 `6f5e07be38702f9430a8e6b464ed47ddec8c9216894dfc0383b8691f5f5d6b3f`。完整读器 `topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py`：3340 B，Git `c4c05bb1731c2ba5d4de43aaeada57c3f2a81ed7`，SHA256 `16abbe826247e4c319ee7c26754a632e44d55902844857743f315bdd92dcfaf4`。
+[完整 manifest](https://github.com/Rogerhu12/math-research-public/blob/611ee9b46cf0a44bad71625bfd88e368ffa3451c/topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json)：26547 B，Git `e0afd682004d18a2a575f31c48aba5fb691ff0a5`，SHA256 `6f5e07be38702f9430a8e6b464ed47ddec8c9216894dfc0383b8691f5f5d6b3f`。完整读器 `topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py`：3340 B，Git `c4c05bb1731c2ba5d4de43aaeada57c3f2a81ed7`，SHA256 `16abbe826247e4c319ee7c26754a632e44d55902844857743f315bdd92dcfaf4`。
 
 读器固定 manifest 全文 SHA 和原 run 的四个路径，先核完整历史路径 Git 与元数据大小，再核整件 bytes/SHA256/Git。输出须为新文件；不拆片，不转码，不执行 solver。选择 index0至3；`original` 与 `current` 是两种全原文表示。
 
 ```bash
+git fetch --filter=blob:none --depth=1 origin 611ee9b46cf0a44bad71625bfd88e368ffa3451c
+git show 611ee9b46cf0a44bad71625bfd88e368ffa3451c:topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json > /tmp/r760-complete-manifest.json
 git fetch --filter=blob:none --depth=1 origin 20017436cc49bf9d136b0b6ce8ce3faaa614dec1
 git fetch --filter=blob:none --depth=1 origin 586ccf9d90711aac5fa3c6f9c0f5c4ed9e2063de
-python topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output restored-r760-current.json
-python topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json --repo . --index 0 --variant original --output restored-r760-original.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py --manifest /tmp/r760-complete-manifest.json --repo . --index 0 --variant current --output restored-r760-current.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py --manifest /tmp/r760-complete-manifest.json --repo . --index 0 --variant original --output restored-r760-original.json
 ```
 
 ## 将来完整科学重新生成
