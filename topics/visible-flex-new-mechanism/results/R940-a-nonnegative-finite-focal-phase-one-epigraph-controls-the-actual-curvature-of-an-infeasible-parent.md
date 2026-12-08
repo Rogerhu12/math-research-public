@@ -4,11 +4,11 @@
 
 ## 1. 命题
 
-在一个真实材料点，令 $F$ 为秩二的二喷，$G$ 为其第一基本形式。用固定于当前父物的 $G$ 正交化坐标表示，使父切向量矩阵为 $T$ 且 $TT^\top=I$。对一个真实有限场增量 $V$ 写
+在一个真实材料点，令 $F$ 为秩二的二喷，$G$ 为其第一基本形式。用固定于当前父物的 $G$ 正交化坐标表示，使父切向量矩阵 $T$ 的两列正交归一，$T^\top T=I$。对一个真实有限场增量 $V$ 写
 $$
 \delta T=T A+n b^\top
 $$
-（依行列约定可同时转置 $A$，以下只用奇异值），并设 $\|A\|_F\le a_0<1$。令 $r>0$，允许真实半径增量满足 $0<r'=r+\delta r\le r_{\max}$。
+并设 $\|A\|_F\le a_0<1$。令 $r>0$，允许真实半径增量满足 $0<r'=r+\delta r\le r_{\max}$。
 
 采用[有限焦余项定理](R940-a-convex-quadratic-remainder-enforces-both-finite-step-focal-inequalities-for-an-actual-surface-displacement.md)的真实协变二阶增量、正权重及非负二次式 $\eta(V,\delta r)$。记该定理的两个父矩阵及其真实仿射首变为 $P_\pm$、$L_\pm(V,\delta r)$。**不要求父 $P_\pm$ 半正定。**
 
