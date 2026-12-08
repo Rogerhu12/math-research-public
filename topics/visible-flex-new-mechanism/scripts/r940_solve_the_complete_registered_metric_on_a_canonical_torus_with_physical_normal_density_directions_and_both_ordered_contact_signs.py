@@ -138,7 +138,7 @@ def main():
     A=Q@GG@Q.swapaxes(1,2);ev,vec=np.linalg.eigh(A)
     sev=np.maximum(1-ev[...,0],ev[...,1]-1);select=np.flatnonzero(sev.max(0)>e0-.10)
     if len(select)<80:select=np.argsort(-sev.max(0))[:80]
-    nz=len(select);nr=nt*nw+3*nz+1;last=nr-1
+    nz=len(select);phase_columns=nt*nw+3*nz+np.arange(2);nr=nt*nw+3*nz+3;last=nr-1
     rowid=[];colid=[];entries=[];rhs=[];kinds=[];geometric_value=[]
     def row(indices,values,bound,kind='metric',value=0.):
         values=np.asarray(values).ravel();indices=np.asarray(indices,int).ravel()
@@ -200,10 +200,27 @@ def main():
         d0=np.real(jmoment[0][:,j]*np.conj(endpoint[0][j]))/max(abs(endpoint[0][j]),1e-12)
         d1=np.real(jmoment[1][:,j]*np.conj(endpoint[1][j]))/max(abs(endpoint[1][j]),1e-12)
         row(vi,np.sign(amps[j])*np.r_[-d0,d1],1e-8,'amplitude')
+
+    # Track one common translation for all forty complex endpoint characters.
+    # The affine repair keeps both marked periods at their original endpoint values.
+    H0=unit_hodge(Station(world,0.).harmonic.H);H1=unit_hodge(Station(world,1.).harmonic.H)
+    scale=scale_at(K,H0,H1,0.)
+    wave=character_price(K,endpoint[1],endpoint[0],scale)
+    unit=np.exp(2j*np.pi*(K@wave['translation']))
+    residual=(unit*endpoint[1]-endpoint[0])/scale
+    budget=wave['upper']
+    axes=(1.,-1.,1j,-1j)
+    for j,(z,weight,k) in enumerate(zip(residual,scale,K)):
+        dz=np.r_[-jmoment[0][:,j],unit[j]*jmoment[1][:,j],
+                 2j*np.pi*unit[j]*endpoint[1,j]*k]/weight
+        directions=axes if abs(z)<1e-12 else (*axes,z/abs(z))
+        for direction in directions:
+            row(np.r_[vi,phase_columns],(np.conj(direction)*dz).real/budget,
+                1.00000002-(np.conj(direction)*z).real/budget,'joint endpoint character')
     nrconstraints=len(rhs)
     M=coo_matrix((entries,(rowid,colid)),shape=(nrconstraints,nr)).tocsr()
     sign=np.zeros(nr);sign[-1]=1.
-    bounds=[(-.009,.009)]*(nt*nw)+[(-.030,.030)]*(3*nz)+[(-.06,.03)]
+    bounds=[(-.009,.009)]*(nt*nw)+[(-.030,.030)]*(3*nz)+[(-.025,.025)]*2+[(-.06,.03)]
     sol=linprog(sign,A_ub=M,b_ub=rhs,bounds=bounds,method='highs')
     mode='complete metric'
     if maxgeo>1 or not sol.success:
@@ -219,7 +236,7 @@ def main():
         mode='geometry first'
     head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nw,
               inequalities=nrconstraints,independent_targets=nz,training_base=base,training_geometry=all0,
-              initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices)
+              initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices,initial_all_character_price=budget,initial_character_translation=wave["translation"])
     report(out,'canonical-normal-density-direction-and-geometric-constraints.json',head)
     if not sol.success:
         print('actual geometry, two signed motions, and harmonic obstructions have no common linear step',head,flush=True)
