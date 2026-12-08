@@ -138,3 +138,5 @@
 - [R1400](results/R1400-threefold-whole-sphere-codazzi-kernels-and-physical-tail-bound.md): explicit two-pole threefold Codazzi kernels, compact integration, full smooth angular tails and a necessary physical higher-mode size; specializes sister R940B11.
 
 - [R1401](results/R1401-a-closed-cartesian-sphere-from-a-controlled-gauss-residual.md): two actual polar developments joined in one pose into a genuine closed Cartesian sphere, with explicit whole Gram and actual principal-curvature bounds from full Gauss residuals.
+
+- [R1402 — 真测地腰的全角曲率与自动宏幅预算](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)：保原Γ为r_s=0平面测地腰时，reach≥D/10迫D<2.572545792并自动给四标>.201514259D；完整Fraction核及C²全柱传播，闭receiver仍待构造。
