@@ -1,0 +1,80 @@
+{
+  "state": "R580 same physical P24 zero with prescribed irrational rotation",
+  "space": "material cos(3j theta), 0<=j<=354, entire H1 meridian and (16 deltaEta,deltaKappa)",
+  "run": 47998180140,
+  "job": 147280834462,
+  "source": "7ffcf3b3db58e2a24736c33ad13a56a5bf63096a",
+  "comparison": {
+    "coefficientRadialWeightUpper": 258.4600942509885,
+    "maxWidth": 0.011979893153251098,
+    "minWidth": 0.0003703703703701322
+  },
+  "sides": [
+    {
+      "side": -1,
+      "fieldRow": 1.512638647244443e-11,
+      "portRows": [
+        4.706334972214359e-16,
+        9.33410881543178e-16,
+        1.6763764670891665e-17,
+        3.832786168610668e-17,
+        2.388308351930497e-14,
+        2.3876569989070566e-14
+      ],
+      "scalarNegative": 50588,
+      "joinCount": 52,
+      "partsDigest": "298bd0dc6d61f63cb7e614f65261cb33d5f0f011c0cdc9eb12bcc09d93d77d44"
+    },
+    {
+      "side": 1,
+      "fieldRow": 1.4166001249800179e-9,
+      "portRows": [
+        7.200345115719242e-18,
+        2.4263991140441745e-18,
+        1.552363934836065e-14,
+        1.552045807329992e-14
+      ],
+      "scalarNegative": 50585,
+      "joinCount": 50,
+      "partsDigest": "fd4b77084186d6d92a1b52acebb5fe43965033ec7f76114dae73a82b15b80ca9"
+    }
+  ],
+  "terminal": {
+    "fieldCharge": 1.4166001249800179e-9,
+    "sideFieldCharges": [
+      1.512638647244443e-11,
+      1.4166001249800179e-9
+    ],
+    "reassignedEta": [
+      "302497775315491/31250000000000000",
+      "3497775312501/31250000000000000"
+    ],
+    "shiftLower": "29243/62500000000000",
+    "inverseNormUpperExact": "62500000000000/29243",
+    "effectiveInverseAbsUpper": [
+      20947218.450152043,
+      517335.59597781574,
+      934460.7935979468
+    ],
+    "physicalScalarCounts": [
+      50588,
+      50585
+    ],
+    "terminalCount": 8773827,
+    "firstUpper": 8.973629319813928e-8,
+    "secondUpper": 0.00000201156190757969,
+    "absoluteCross": 4.967975011958961e-8,
+    "gramEntries": [
+      [
+        0.00003755878904460346,
+        -0.000003370601552594355
+      ],
+      [
+        -0.000003370601552594355,
+        0.00003590035175461064
+      ]
+    ],
+    "openFirstDiagonal": 4.989015034099143e-8,
+    "openDeterminant": 9.603002481530375e-14
+  }
+}
