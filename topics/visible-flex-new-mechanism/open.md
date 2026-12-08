@@ -28,7 +28,9 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
+新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
+
+同一冻结g与第九物形，细网径向三次将半面积差+.341594改为−.082963，独立求积−.116666；角向三次仍+.336222。误差集中侧壁58/59单元，极尾约1.2e−9。[原网与交叉实价](results/R940-two-enriched-Green-spaces-localize-the-fixed-ninth-sphere-area-defect-to-two-actual-side-cells.md)
 
 ## C exact jet extension
 
