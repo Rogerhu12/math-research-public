@@ -65,3 +65,5 @@
 - [R1423 — Exact full-Euclidean five-mark minimax](results/R1423-exact-euclidean-minimax-for-five-cap-marks.md): all rotations, reflections and translations; the exact a=17/10,y=13/30 cap has Cδ₅>2.004 by an independently run112-bit kernel. It is an open-cap witness; its reflected whole closure is excluded by R1424.
 
 - [R1424 — Equal-meridian and whole-family five-mark mirror obstructions](results/R1424-equal-meridian-and-five-mark-obstructions-for-reflected-elliptic-caps.md): the a=1.7 cap cannot have the specified D₂/waist mirror extension at reach D/10; all elliptic-cap inputs fail to pay20% using only those five marks. Exact96-bit and complete60-bit directed covers; other marks and nonmirror closures remain open.
+
+- [R1425 — A thick closed polarized endpoint pair with exact common g](results/R1425-a-thick-exact-isometric-polarized-endpoint-pair.md): same true endpoint metric, D≤3.8, reach≥.38, full-E(3) material gap>.789; complete112-bit/whole-box proof independently executed. Endpoint images are congruent; finite intrinsic symmetry forces a noncongruent intermediate image if a genuine isometric path exists. That path remains open.
