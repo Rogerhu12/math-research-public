@@ -20,13 +20,14 @@ def systoles_squared(H):
 
 
 class SharedShapeReturn:
-    def __init__(self,station):
+    def __init__(self,station,reference=None):
         self.st=station
         self.R=station.op.R
         self.b=station.old.form.b
         self.scale=station.old.scale
         self.sh=station.sh
-        self.target=station.target.copy()
+        self.target=station.target.copy() if reference is None else np.asarray(reference,float).copy()
+        self.unreturned_difference=float(abs(station.target-self.target).max())
         self.smallest_initial_response=float(station.op.smin)
 
     def common_columns(self,z):
