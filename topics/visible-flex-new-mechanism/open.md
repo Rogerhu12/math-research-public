@@ -16,9 +16,9 @@
 
 先将实际全域共同g误差降至ppm，再固定同一g、几何参数、材料钟和时间范围精化至solver/机器。需同时付真实q全局可逆、全部材料/时间连续管、装片的实际初D0及同相双宏；原面板定理只在同一物满足其座/腰/管前提时使用。恒像、C¹,¹极限、离散时态和有限法球不得当作完成。原不可行混合24步的几何缺.07010不作新可行父。
 
-## B global：同一完整体两种硬芯之间的共同度量
+## B global：完整硬肩与强极盘之间的自由共同度量
 
-[同一完整厚球](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 上，内切平行曲面的全角支撑给出宽.030的真实拼接段，保 v≤.0149 的原负曲率共同度量肩、半径.39的正则Enneper极盘、真座和可见活动片。D₀<9.315242、整时reach>.9329764，物形的镜经线长度能取相等。待解量为整个其余软环的完整度量。真实离轴权积分在其中须超过2.98。[转向预算](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md)。[原完整极盘载体的连续8层真实步](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md) 收到两网共同降量，保留全部两图六迹与Green载荷；这一价格属于插肩前的物形。新唯一原生0dc11183从已存原始真实喷流记录重建两肩并独立计算整个新半球。Hu全相替代输入须先过[自由profile宽度、曲率和端座门](results/R940-two-quantitative-profile-and-port-screens-for-the-full-smooth-Hu-phase-mechanism.md)。[全局缺口](GAPS.md)
+[真实弱极载体的全肩注册与Green实价](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md) 已完成；[新强极物形](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)同一C²闭体有两真负肩、两真实径规极盘、全时reach>.939、初D<9.314、镜经线可同长与真活动面板。其未钉软环在全球统一化中含整纬带.24a<|W|<.46a；[物理驻点证明](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)只用真实双侧外形波。当前需进入全部软环度量并保近极小序列的连续几何余，冻结后精化。47996328209求新极体的全Green、八层真实支撑变化及另一个保持全硬迹的极环实步。
 
 ## C exact：厚环面的完整物理改形
 

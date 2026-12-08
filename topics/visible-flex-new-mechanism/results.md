@@ -451,3 +451,5 @@
 - [完整支撑函数锥和三个物理网的整环变形](results/R940-a-global-support-function-cone-keeps-the-complete-broad-tube-and-admits-an-exact-nonflat-registered-shoulder.md)。
 - [固定极区的连续总价统一正下界，及两张实网的全水平伴随](results/R940-a-fixed-polar-metric-can-force-a-strict-positive-all-level-Green-gap-for-every-smooth-exterior.md)。
 - [全顶板Enneper真发展、开放连接区与整物法管](results/R940-an-entire-Enneper-polar-plate-and-an-open-joining-region-fit-the-complete-thick-macroscopic-seat.md)。
+
+- 2026-12-08 [真负肩接入后的整体双网测量](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md)，47991940000/art16137731266，正价10.312340/10.033212；[强3000倍的真实Enneper极盘及完全厚体](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)和[保整个硬盘的统一化自由纬带](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)，aa1920d6。

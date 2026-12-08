@@ -30,9 +30,9 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 [真C²盘25几何＋8径规](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：**47973408481/J147164816004**，6439.538s，64锥/55交换/830拒步热点。3400物＋36径规，初LP log.3065403→**.18785424501934456**、Gram **.20665762617259437**；212482站几何缺8.24e−16、κ1.059180306/r.943、焦内余.00118866，内球D9.41347452、支撑.00160744，物面全正。
 父art **16135082554/24905239B/e9cb518d41d4343fbc5904e5b8a5746b73eca9752660ff0ad04713cc0806e211**；参数latest-actual-C2-disks-with-a-strict-geometric-common-radial-metric.npz，whole complete-actual-C2-disks-with-their-strict-geometric-common-radial-metric.npz，14744工作站。末大试步焦过但两球微穿，均拒。后继 **47991613973/J147224946129**（触64c88061，源9ef9595c/b59c1ea2、几何162dceba）自由D同步r=.1D+.001，保选中实际拒步双足，原门不降。旧拟合/25几何/8joint不回放；不可行混合24步ef54fbaa几何缺.07010不作父。
 
-## B global：真肩、全极盘及剩余整环
+## B global：同一厚体的真负肩、强极盘与自由整环
 
-[同一带活动片的完整初体](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 38caae1e：全相reach>.9329764、初D<9.315242，双真负肩v≤.0149、.39径规极盘，两镜经线严格可同长。[剩余环的混合曲率](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md) 必须承担离轴有符号积分>2.98。[插肩前的真整域八层变形](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md) 47988622468/art16136775167，两网10.487205/10.179857→10.352864/10.073322。恢复原Cauchy资料后新拼接体另价，0dc11183。仍缺自由整环S¹共g与冻结精化。
+[整肩接入的两网实价](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md) 47991940000/art16137731266：10.312340/10.033212。[强Enneper极盘](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md) aa1920d6保同一负肩/面板，硬半径.08、极κ±.24、C²整时reach>.939/初D<9.314。[真统一化开圆环及物理两侧变分](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)给有全约束余的无限维局部极小零缺陷；近极小序列的统一余量和精确C²达成待证。完整新强极双网47996328209只恢复原肩并求新全场。
 
 ## C exact：厚环面的完整物理改形
 
