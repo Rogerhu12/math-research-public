@@ -361,3 +361,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 19:47:05 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48145532298已真partial pull并核c3ea4f6c基线16487 blob；选定对象fetch在普通have协商下漏给promisor blob，未修改参数。对照Git主源promisor-remote.c，补原生相同fetch.negotiationAlgorithm=noop及禁子模块选项，只续确定维护，不换身份/不请求REST/不重科学。
 
 - 2026-12-08 19:47:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排1175份12月1–6日旧JSON，回收5632564B；完整参数/原字节/源和历史全保，维护run 48146164847，零旧科学重算，继续整域g与法管。
+
+- 2026-12-08 19:49:34 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实读48146164847/J147760609177完成回执，1175旧JSON布局无损回收，NFF→真pull--rebase→6043c054普通推成功，题树194016761B；原参数/历史全保，旧科学零重跑，回执art16208682874已录，继续共同g与实际后继。

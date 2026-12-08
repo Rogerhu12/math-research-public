@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查成功后才退48087869825；19:16逐step核新success/旧cancel。每20min真双partial pull，320min约12-09 00:23 UTC结束，**12-08 23:50 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。此前App故障见log；#57首403为12-08 15:19:23 UTC，全员停App，根15:31:24独探恢复，根/题blob仍同。再403全员停≥12min根独探；native与真pull持续。#58于17:19:52 UTC首403，根17:32:14独探恢复、根blob同，待推草稿均保留。H<10KB/open<30KB、global专责全局。维护48106871266无损紧排367份旧JSON。两旧长文已由48121923779真pull/推送c3ea4f6c按原数学章节整理42节，全部新MD<100KB，17:44题树198258432B；原数学/参数及历史全保，未重科学计算。早12月JSON维护48137397702原生MR元数据API三次403后失败、零仓改；现以该c3ea4f6c精确树基线加正常git差量计全题大小，只取变blob/所选旧JSON，无API重试或身份切换，继续无损排版回收。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。此前App故障见log；#57首403为12-08 15:19:23 UTC，全员停App，根15:31:24独探恢复，根/题blob仍同。再403全员停≥12min根独探；native与真pull持续。#58于17:19:52 UTC首403，根17:32:14独探恢复、根blob同，待推草稿均保留。H<10KB/open<30KB、global专责全局。维护48106871266无损紧排367份旧JSON。两旧长文已由48121923779真pull/推送c3ea4f6c按原数学章节整理42节，全部新MD<100KB，17:44题树198258432B；原数学/参数及历史全保，未重科学计算。早12月维护48146164847/J147760609177成功：1175旧JSON只删字符串外空白，原参数全保；真实NFF后pull--rebase推6043c0543c5b0882c43d7dde8ee51f2ef2dee7a2，题树194016761B。计数用已核基线+真实git差量，零REST/身份切换/旧科学重算，回执art16208682874。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
