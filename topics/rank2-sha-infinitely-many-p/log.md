@@ -451,3 +451,5 @@
 2026-12-08 15:12:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1418。原相反primitive配对在全部深度等于固定有限SU2表的完整toric周期；逐odd顶点迹消偶圆分因子，给唯一有界整N_ij及原CM projective全良Hecke谱。混合商N_i0/N00的平方精确为原F_i，首导平方=(p+1)²h_i；全矩阵rank1且对角二次系数准确为−(p+1)h_i。末层一阶/二阶矩及全层Lagrange迹均有统一固定全局分母和模p^m误差，已彻底消去变动参考分母；跨无穷p的原整数非零仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 15:12:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 15:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜run45/46完整日志已读，最后actual pull15:12:15读ba8945eb，两README空差。R1417完整f50c954a包含单Cartier原jet和模p²全部同源迹；R1418完整8b624c32包含全wild层固定原CM表、有界signed混合平方根、统一有理整数误差及mixed一阶首位。根与两peer全文核验且逐字回读；15:15私有QUEUE仍本会话进行中，15:05终端502。继续全GL2原有限torus角色、双行同源系数的真实carry及原整数跨p非零，主目标未完成。
