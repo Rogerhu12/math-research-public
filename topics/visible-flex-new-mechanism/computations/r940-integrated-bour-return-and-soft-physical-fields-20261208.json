@@ -1,5 +1,5 @@
 {
-  "entry": "scalar_graph.py",
+  "entry": "balanced.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -16,9 +16,13 @@
     "scalar_graph.py": [
       "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
       "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
+    ],
+    "balanced.py": [
+      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
+      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
     ]
   },
-  "subject": "Move only the physical normal height on the real radius fibers and realize the exact hard material map independently; recheck full geometry before common metric.",
+  "subject": "Keep the identical positive hard width. Balance both physical curvature-tail moments and reprice the seven entire normal graphs in both atlases.",
   "previous": [
     16142682436,
     "2e7c3c3432c6d0609dd5eb54abc9b515a8e8c0331ac27b52530f061fe0688115"
