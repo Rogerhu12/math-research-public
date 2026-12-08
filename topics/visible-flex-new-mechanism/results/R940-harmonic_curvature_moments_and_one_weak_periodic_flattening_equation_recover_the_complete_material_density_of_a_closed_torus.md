@@ -35,3 +35,20 @@ $$
  \int(\psi_s\alpha_u-\psi_u\alpha_s)-\int d\psi^T\dot C\,dv.
 $$
 Finally differentiate the area-one normalization. These formulas give a second recovery of the log density from the actual physical two-jet and avoid differentiating a numerical inverse-chart determinant. The chart still enters when comparing different physical surfaces at the same material point. Neither a finite moment test nor a finite flattening solve supplies an immersion of a prescribed metric by itself.
+
+## Uniform residual control for all three scalar equations
+
+Use the unit flat coordinate torus for the following estimate, with its Lebesgue measure of mass one. If $C\succeq mI$, $-\operatorname{div}(C\nabla w)=f$ weakly and $\|f\|_\infty\le e$, then
+$$
+ \operatorname{osc}w\le4S^2 e/m,\qquad S=\frac{1+10^{1/4}}{2\pi}<.443.
+$$
+No derivative bound on the true solution is needed. For a function $u$ supported on at most half the torus, inverse Hausdorff–Young and Cauchy–Schwarz in frequency give $\|u-\bar u\|_4\le 10^{1/4}\|\nabla u\|_2/(2\pi)$. Here $\sum_{k\ne0}|k|^{-4}\le8\sum_{j\ge1}j^{-3}<10$. The support bound gives $|\bar u|\le \|u-\bar u\|_2\le \|\nabla u\|_2/(2\pi)$. Thus $\|u\|_4\le S\|\nabla u\|_2$.
+
+Subtract a median of $w$. For $k\ge0$ use $u=(w-k)_+$ in the weak equation with $E_k=\{w>k\}$. This gives $\|u\|_4\le S^2(e/m)|E_k|^{3/4}$, hence $|E_h|\le[S^2e/(m(h-k))]^4|E_k|^3$. Set $a=S^2 e/m$, $d=2\sqrt2\,a\sqrt{|E_0|}$ and $k_n=d(1-2^{-n})$. Induction gives $|E_{k_n}|\le |E_0|2^{-2n}$, so $w\le d\le2a$ above its median. Apply the same proof to $-w$. For $f=0$ the energy identity gives the conclusion directly.
+
+Apply this estimate to the residual of a periodic trial for each marked lift, including its degree-one linear part, and to the residual of the flattening potential. All residuals are in raw material coordinates with the same $C=J G^{-1}$. For the lift components one constant vector $c$ may be chosen so that $\|U-\widetilde U-c\|_\infty\le\eta$, where the Euclidean bound combines the two half-oscillations. For the scalar, use the actual area-one correction in both formulas. If $w=v-\widetilde v$, the difference of their normalization constants lies in $[2\min w,2\max w]$. Therefore
+$$
+ \big\|\ell\circ U-\big(-2\widetilde v+\log\!\int e^{2\widetilde v}dA\big)\big\|_\infty
+ \le 2\operatorname{osc}w.
+$$
+If the trial lift is a degree-one diffeomorphism with inverse Lipschitz constant $L$ in the material coordinates, and the trial scalar on that chart's source has Lipschitz constant $B$, evaluating the trial full density at $\widetilde U^{-1}(y-c)$ adds at most $BL\eta$. The same point localization prices a fixed material witness with a supplied world Lipschitz constant. One can instead anchor a true coordinate value at a specified material point; the component oscillation, in place of its half, then bounds the error on that gauge. Strong residuals for these scalar equations require only the physical metric and its first derivatives, true $KJ$, and the trial functions and their first two derivatives. Integral and rounding errors in the trial area normalization must be included. This gives a quantitative route to the entire log spectrum after the separate period bounds. It does not require bounding a derivative of the error of the true harmonic lifts. Actual 1ppm acceptance would additionally require sufficiently small enclosures and a frozen registered construction.
