@@ -1,0 +1,24 @@
+name: Check the cubic packet's two fixed CM jet determinants
+on:
+  push:
+    paths:
+      - '.github/workflows/check-fixed-cubic-packet-jets.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_fixed_cubic_packet_jets.py'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_eminus648_cubic_cm_contact.py'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_eminus648_exact_central_value_p11.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixed-packet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Certify the fixed Taylor determinants and record hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=topics/rank2-sha-infinitely-many-p/scripts
+          sha256sum "$path/check_fixed_cubic_packet_jets.py" "$path/check_eminus648_cubic_cm_contact.py" "$path/check_eminus648_exact_central_value_p11.py"
+          python3 "$path/check_fixed_cubic_packet_jets.py" | tee "$RUNNER_TEMP/cubic-packet-jets.txt"
+          sha256sum "$RUNNER_TEMP/cubic-packet-jets.txt"
