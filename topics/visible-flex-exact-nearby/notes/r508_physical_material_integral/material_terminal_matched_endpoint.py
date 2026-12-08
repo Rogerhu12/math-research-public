@@ -24,7 +24,8 @@ def run(o):
         raise ValueError("different material clock")
     B=Bank(o.bank,o.clock,o.head,None,o.low_border,o.high_border)
     rd=radial_file(o.radial)
-    if digest(o.local)!="e1d25e939ef186ea52d6fd6c3e98e3758618e7187dfcf23c0e7fd483cb4b1848":
+    if digest(o.local) not in ("e1d25e939ef186ea52d6fd6c3e98e3758618e7187dfcf23c0e7fd483cb4b1848",
+                                "fcca04d56dea6bef5cc1e339709f36c147fc336091e7616230bdd19dbf64b0ff"):
         raise ValueError("different six-column physical tube")
     coeff=np.array([json.loads(line) for line in o.local.read_text().splitlines()])
     if coeff.shape!=(582,8):raise ValueError("incomplete field and parameter columns")
@@ -61,10 +62,11 @@ def run(o):
         cut=[.00009,.000017],northMetric=cc,metricReference=extra,
         weightedDirect=weak.tolist(),radialSources=res.tolist(),border=budget.tolist())),flush=True)
     result=sweep(B,lambda l,r:table(l,r)[:4],o.which,(mer,aux,H),np.array([.00009,.000017+cc]),
-                 midpoint_jump=True,signed_subspace=z)
+                 midpoint_jump=True,signed_subspace=z,checkpoints=o.checkpoints)
     if z is not None:
         result.update(testGram=z.G.tolist(),activeRadial=z.active,maximumExcess=z.maximumExcess)
     result.update(referenceField="R497 signed cubics",target="R596",scale=o.scale,border=budget.tolist(),
+                  coefficientRadiusSHA=digest(o.local),
                   midpointSha256=digest(o.midpoint),physicalClockSHA=digest(o.clock),
                   omitted="directed endpoint inertia and physical restriction to signed-test span")
     o.out.write_text(json.dumps(result)+"\n")
@@ -78,6 +80,7 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path,action="append",required=True)
     p.add_argument("--inside",type=Path,action="append")
     p.add_argument("--zero",type=Path)
+    p.add_argument("--checkpoints",type=Path)
     p.add_argument("--trace",type=Path)
     p.add_argument("--which",type=int,choices=(-1,1),required=True)
     p.add_argument("--scale",type=float,default=6.)
