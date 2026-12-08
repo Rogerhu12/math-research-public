@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-08 10:57:30 UTC / 566653224a976b1abbb676b39eade0100346bee3**。
 私库最近实际终端 pull 为 **2026-12-08 10:57:22 UTC / 71c001d480594d484eda2fa88a108fab7c1e7cad**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；06:41根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602b7b0df64cac451c074534a3cd7776dee**、同两源8ae463c0/2470ecfe。06:46逐项核新双bootstrap和退旧47972033206均成功；有限320min约12:04结束，**11:30前续**，新成功才退旧。不以connector读代pull。
+native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe6ef2117b5d673bfc98ec5880032c7cee**、同两源8ae463c0/2470ecfe。10:58逐项核新双bootstrap/退旧48004683851均成功；新有限320min约16:17结束，**15:45前续**，新成功才退旧。不以connector读代pull。
 
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–50中断见log；51于05:13:14共享quota403，05:25独探仍拒、05:41恢复，期间新焦证明/4源已保存待推且native/真双pull续。04:46暂存重置按精确原回执恢复，无重算。App52于06:24:31共享403、06:25:41最后在途拒；全员静默后根06:37:45独探恢复，离线源已续推，数学/native/真pull未停。再403全员停App≥12min根独探。App53于09:25:40共享403，全员退避后根09:38:28恢复；期间新真盘映射/径密LP已缓存，native/pull续。App54于10:17:17首/10:17:33末共享403，根10:29:38独探恢复；退避时36末场/新整场primal源已缓存，native/真pull续。H<10KB/open<30KB、log每批≤5行；global专责全局。
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
