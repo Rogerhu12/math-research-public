@@ -1,6 +1,6 @@
 # Angular registration and the diameter interval of a centrally symmetric carrier
 
-Let $F(s,t)$ denote the nominal broad side with material circumference $P$ and $0\le t\le1$. The actual eighteenth world map is obtained by applying the seven Fourier fields and the eleven subsequent orbit fields already saved. The change of angular coordinate below depends on the nominal side only. It can therefore be held fixed when differentiating the actual world surface.
+Let $F(s,t)$ denote the nominal broad side with material circumference $P$ and $0\le t\le1$. The actual eighteenth world map is obtained by applying the seven archived Fourier fields, the eight orbit fields in the recovered parent, and the four subsequent orbit fields. The change of angular coordinate below depends on the nominal side only. It can therefore be held fixed when differentiating the actual world surface.
 
 Let $s_j=Pj/2048$ and $h_j(t)=|F_s(s_j,t)|$. Let $b_j$ be the equally spaced, periodic cardinal cubic B-splines centered at $s_j$ and scaled to sum to one. Define
 $$
