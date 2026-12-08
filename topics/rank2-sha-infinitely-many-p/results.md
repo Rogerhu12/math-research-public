@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1453（两个惯性辅助素与固定秩二曲线的混合有限群符号）**。对两个互异好惯素q,r，在原四次向量的完整双第一球上取两个有限圆群的混合张量符号W及指数I；令d=gcd(q+1,r+1)。每个充分大惯素因子p|d/gcd(d,I²)均证固定E225整个通常Sha[p∞]有限。全射线的互Frobenius与p自动分裂，单轴原值精确零，两个未平均局部因子恰为qr；两符号下降与两个边际使二阶混合系数不丢相位。可容辅助对无限仍未保证所需混合符号非零，无穷研究素数的见证尚待证明。[完整证明](results/R1453-two-inert-auxiliary-primes-and-one-mixed-residue-symbol-for-the-fixed-rank-two-curve.md)。
+
 - **R1452（两有理点的水平Weil配对与原有限域符号的精确主阶）**。固定E225的两个独立有理点在完整辅助射线条件下具有满Kummer像。JLK原Robert determinant、高权整降层及BSS第一Fitting等式给两锚公式，无须除以被测辅助素的坐标；同一研究p的所有原q符号满足d_q²=C_p b_q²至统一有界精度损失。原p处双指数归一、反向tame生成元及严格群长度给有限时v_p(C_p)=v_p#Sha(E225/Q)[p∞]，无限时C_p=0。Weil配对为单位的辅助q有正密度，但无限多个研究p上的C_p非零仍未证。[完整证明](results/R1452-the-horizontal-weil-pairing-and-the-order-of-the-original-split-prime-symbol.md)。
 
 - **R1451（完整算术酉群与三条原对数周期的有限普通Brandt模型）**。二变量完整连通Fourier和、原theta相位及Schur作用给整个旧同余酉群的真实测度协变。Eisenstein自对偶二元Hermitian格的最短向量论证给精确格传递和固定有限旧状态；原测度投影为特征值π+π̄的普通树边界分布。两张真旧表及两个原标记轴的四个对数周期精确三角读取E−648、E−200、E225；全Sym^k系数和输出多项式也保留。非零高权张量与指定原对数周期非零仍有区别，无穷研究素数的非零尚待证明。[完整证明](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)。
