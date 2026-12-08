@@ -1,0 +1,8 @@
+{
+  "source_commit": "055ab59b915f8b044b91cd4590c72daddad7d1cb",
+  "retained_current_manifest": "results/runs/47917888063/extension-1-H080-fixed-sync-return310-finish-2011-tiles-before-fine-Gram-proposals/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 20125,
+  "tracked_directory_before_bytes": 199536515,
+  "registry_sha256": "876604832101ea04dcf01017af294e47a16a3e137d8f19470b293b193e0c4e86"
+}
