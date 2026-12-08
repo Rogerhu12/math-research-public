@@ -71,8 +71,51 @@ enclosures as the explicit R607 field. The report retains the two parameter
 coordinates without rescaling. The physical candidate subtracts this positive
 reference response from the previously known trial.
 
-## Execution status and scope
+## Complete certified execution
 
-The [source](r508_physical_material_integral/r607_five_response_c2.py) is committed; its complete artifact has not yet been consumed.
-No numerical norm, complete Newton step, full inverse, cap-compatible global
-field, or nonlinear zero is asserted before the actual certified receipt.
+Run 48122331925, job 147675994438 completed all 4119 cells. It consumed the
+three immutable old artifacts and three new increment artifacts, checked
+every member against the original summaries, and verified every exact node
+difference. The [compact receipt](2026-12-08-e68bc6c3-R607-five-response-c2-receipt.json)
+pins the member hashes, source and helpers, the actual pull and both unchanged
+rules. Artifact 16196825330, archive SHA256
+05159adaf0aa41a5edfc83176613953ec72fd3a3d1dda52c976bf7fc89a83a39,
+contains the full targets and all per-cell certificates.
+
+Across the entire control interval the H1 norm of the exact sum before
+smoothing is below 1.028126e-19. The change from the collars is below
+9.130652e-25, with the j>=47 part below 1.052757e-30. The reconstructed
+field has H1 norm below 1.028130e-19. Its reference weak operator change
+is below 8.386143e-25. These are uniform bounds for all five Bernstein
+directions and hence for every control in the stated interval. All original
+nodal heights, including the two physical cut heights, agree exactly.
+
+The chosen collar exponents range from 28 through 60. Every collar meets the
+requested bound; budgetMisses is empty. On the largest physical angular
+strip, of width .005, the eight uniform bounds are
+
+| Physical component | Upper bound |
+|---|---:|
+| h | 2.480732e-20 |
+| h_tau/w | 1.929884e-17 |
+| h_theta/w | 1.236905e-18 |
+| H_ss | 9.999007e-7 |
+| H_stheta | 3.177768e-16 |
+| H_thetatheta | 8.720608e-16 |
+| h_tau/w^2 | 1.226797e-17 |
+| h_theta/w^2 | 1.185495e-18 |
+
+The real and .00225-strip prices and the independent high47 prices are
+retained in the receipt. The two scalar coordinates were not changed by
+smoothing: their uniform magnitudes are below 1.001760e-19 and
+1.862737e-22 in the original (16 eta,kappa) normalization.
+
+The first workflow entry failed before creating any execution job; only its
+path-context declaration was corrected. The successful run above is the
+first scientific execution of this new consumer. It does not repeat an old
+response or old physical-bank computation.
+
+This proves an explicitly defined annular C2 candidate and its actual weak
+and strong bounds. Natural-cap slope/acceleration matching, the actual
+coefficient/reference difference, the remaining true source errors and
+the full nonlinear equation still require their stated independent budgets.
