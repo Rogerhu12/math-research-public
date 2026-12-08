@@ -1,0 +1,19 @@
+{
+  "scope": "Only the missing directed defining area integral and correlated restoration of the last four endpoint coefficients of W. Price the re-locked mathematical target on the actual positive entrance; no repeated field, Gram or previous binary curvature sweep.",
+  "source_script": "scripts/r940_integrate_the_actual_radial_area_and_lock_all_four_weak_seat_endpoint_controls_before_testing_curvature.py",
+  "source_git_blob": "0d5976c99d3a3f0ba7a6a0e3993127076559ef4a",
+  "dependency_blobs": {
+    "scripts/positive_seat_mass.py": "9e258db2ce4a51722a4d9766dff008b857dc80d3"
+  },
+  "restore": [
+    {
+      "artifact_id": 16201787505,
+      "bytes": 970125,
+      "sha256": "ce47bf206280c7f4a9f00a5975ac51972111f764f2ee979fdfc7a8ca19bc2317"
+    }
+  ],
+  "input_mode": "completed_disk_loads",
+  "parent_member": "actual-area-coordinate-complete-metric-candidate.npz",
+  "member_sha256": "672b07a7dcca20111cb7b8966dc400ff1a87eb587bef9329bc191901ddba8011",
+  "area_depth": 9
+}
