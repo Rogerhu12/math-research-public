@@ -42,6 +42,24 @@ $$
 $$
 This estimate requires neither a slope bound for the unknown $u$ nor simplicity of the maximal eigenvalue.
 
+## A scalar energy coordinate and a finite material-pair test
+
+Define $H(X)=\langle A(X-O),X-O\rangle/2$. Along each flow line its derivative is $c_s>0$. On the physical graph the identity $d(H\circ F_u)=c_u(du+\beta_u)$ follows from symmetry of $A$. Thus after computing the unique zero-order candidate the full differential test is
+$
+ d(H\circ F_{s_*})^{\otimes2}=c_{s_*}(\lambda m-B_{s_*}).
+$
+This version never picks a square-root sign. The entire rank-one field must agree, including its zero set.
+
+For the approximate problem let $\delta=-\log(1-\epsilon)/(2a)$ and $X_*=F_{s_*}$. Integrating the ambient flow for $|u-s_*|\le\delta$ gives the pointwise spatial error
+$
+ |F_u(p)-X_*(p)|\le e_p,\qquad e_p=\delta e^{b\delta}|A(X_*(p)-O)|.
+$
+In particular any curve from $p$ to $q$ of target length $L$ gives $|X_*(p)-X_*(q)|\le\sqrt{1+\epsilon}\,L+e_p+e_q$. If a putative physical image also has reach at least $r$ and a certified target intrinsic distance lower bound $d_{\lambda m}(p,q)\ge l$, the complementary restriction is
+$
+ |X_*(p)-X_*(q)|\ \ge\ 2r\sin\left(\frac{\min(\sqrt{1-\epsilon}\,l,\pi r)}{2r}\right)-e_p-e_q .
+$
+This is the reach chord–intrinsic-distance estimate, followed by the triangle inequality at the two material endpoints. The upper restriction uses any explicit target path, whereas the lower one needs a true lower bound on the shortest distance. Both apply to one specified registration; moving $q$ changes the target and the candidate.
+
 ## Use for rotation-invariant material metrics
 
 In the chamber of a fixed transverse reference, let $q:S^2\to S^2$ be a material diffeomorphism onto standard spherical coordinates, $m=q^*g_{\rm round}$ and $\lambda(p)=\lambda_0(z(q(p)))$. The route to an exact member is to choose $q$ and the one-variable positive $\lambda_0$, compute $s_*$, and enforce the global derivative identity, regularity and hard registration above. On the standard material sphere the physical embedding is $F_{s_*}\circ q^{-1}$. A whole movie generally needs changing registrations. If the registered metric is held fixed on the reference sphere itself, the unique height is fixed as well. A new bare sphere satisfying the metric still needs an actual continuous tube and the panel hypotheses for the two motion witnesses.
