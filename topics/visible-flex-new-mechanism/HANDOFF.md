@@ -37,7 +37,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## C exact jet extension
 
-[B1修复膜](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)有连续相似缩放使全时reach≥.94835，同末材幅≥2.878919047、像幅≥1.294344991；原102步注册即使允许逐材共形因子，固定g误差仍>1520.2421ppm。[改初面](results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)保双宏/全管，两真标各有正宽盘全时精确共g，余补域待解。独立[处方面积环面](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)固定g曲率/全面积归一/同伦环长度已证，20真联步157相有限三Gram误差.1591033，另一网见.1754592。5相硬Gauss和弱Codazzi各自有解但未同时过；续全Codazzi消元、两SE3周期及全周期三世界分量。
+[B1修复膜](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)全时reach≥.94835，同末材幅≥2.878919047、像幅≥1.294344991。[互补两周期](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)严排原两端在任连续注册/逐材共形因子下的1ppm，误差>541.5360ppm。[两标开盘](results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)可各自全时精确共g，充分小的整补片仍受周期门。独立[处方面积环面](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)20真联步157相有限三Gram误差.1591033，另网.1754592。反常混叠在光滑基上独立价，五相65步后Codazzi RMS .085862、Gauss .437997，均未归零；正接真全XYZ与非共形物理修正。
 
 ## D cap　Bour 闭环的全局共同度量
 
