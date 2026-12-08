@@ -28,11 +28,9 @@
 
 ## B global：能产生完整运动的静态条件
 
-累计26步的完整载体相对Gram峰 $.2815716833$。若在原圆柱上实现可延拓整圈弧长钟的内在圆作用，保持凸腰、双弱座和真实连续裸管，即可装入实际尺寸的移动面片，且全时管至少为 $\min(r_{\rm bare},.965)$。邻4的宏观标记与切除体积惯量可在同一时刻证明两种幅度。当前缺少符合这些量词的精确静球。[全时装片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [全局缺口](GAPS.md)
+静态圆作用须沿原完整平柱延拓周期弧长钟。凸腰、双弱座及同一连续裸管保证已证尺寸的面片真拼接，管至少为 $\min(r_{裸},.965)$。两种幅度可在靠近4的同一时间实现。径规联解已到30步，Gram峰 $.2738099163$，另一个26+1全局压力父两网降约3.2%。 [全时面片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [两面积规的真同材增量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
 
-在真实三镜物形上，用两个平圆盘均值归一化的球图可固定极轴。全部非轴面积矩消失等价于所需圆作用；全域缺陷趋零加正则紧性可以选出一个固定径向度量。第26步父的135426/270594点真实物理变分功经独立前向检验，误差 $<5.2\,10^{-14}$。满540930点现又给出第三载荷与新试物接口。固定物理三角的全部测试空间产生不同有限目标，说明还需给近似图与真统一化的误差。[第26步载荷](results/R940-the-twenty-six-step-physical-sphere-has-two-actual-polar-area-loads-with-an-exact-raw-material-scatter-and-an-independent-forward-Poisson-audit.md) · [同一物理网的三级计算](notes/2026-12-08-one-complete-physical-sphere-and-three-harmonic-trial-spaces-isolate-the-polar-area-registration-error.md)
-
-真统一化的简单极点正则部与已知源圆盘有精确能量关系。同一截止函数在任一合格球上给 $43.9855915732665326169472655<E_\chi<43.9855915732665326169472656$。对真实材料试函数可由其导数和紧支源计算整个球的连续梯度误差。研究中的改进把完整光滑图作为解析主部，使整个硬带的剩余载荷为零。还需认证软面的连续积分、有限矩之后的全角尾及缺陷能否趋零。[能量恒等式](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md) · [三镜和盘均值](results/R940-three-material-mirrors-recover-the-exact-two-pole-sphere-gauge-from-two-regular-flat-waist-disk-means.md)
+以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物已有D<8.856、reach≥.89、真负曲率开环和两个满秩极，原硬座全保。现需改变它的实际盘形，令全域径规缺陷收敛，并在每一级保持连续法管。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
 
 ## C exact：整闭环面的同度量多像和实际大折
 
