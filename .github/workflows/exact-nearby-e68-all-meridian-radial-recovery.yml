@@ -1,0 +1,120 @@
+name: Recover the complete radial field on every material element
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-all-meridian-radial-recovery.yml']
+  workflow_run:
+    workflows: ['Resume the remaining radial segments with six workers']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+jobs:
+  recover:
+    if: github.event_name == 'push' || (github.event.workflow_run.id == 48178212446 && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-outer-polar-coefficient-receipt.json
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_all_radial_recovery.py)" = 680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          mkdir -p "$RUNNER_TEMP/physics" "$RUNNER_TEMP/result"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: github.event_name == 'push'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - if: github.event_name == 'push'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/physics/candidate
+      - if: github.event_name == 'push'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          github-token: ${{ github.token }}
+          name: negative-gauss-time-budgets-48066353946
+          path: ${{ runner.temp }}/physics/negative
+      - if: github.event_name == 'push'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48051957878
+          github-token: ${{ github.token }}
+          name: full-regular-polar-jet-extension-48051957878
+          path: ${{ runner.temp }}/physics/caps
+      - if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/physics"
+          python - <<'PY'
+          import hashlib,os,pathlib,zipfile
+          p=pathlib.Path(os.environ['RUNNER_TEMP'],'retained/common.zip')
+          with p.open('rb') as f:
+              if hashlib.file_digest(f,'sha256').hexdigest()!='e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7':
+                  raise ValueError('different signed material archive')
+          with zipfile.ZipFile(p) as z:z.extract('common.tar')
+          PY
+          tar xf common.tar banks
+          for dir in banks/material-eight-shard-*-47927124421; do
+            (cd "$dir" && sha256sum -c hashes.txt)
+          done
+      - if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: complete-angular-meridian-48178212446
+          path: ${{ runner.temp }}/physics/angles
+      - if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          owner_run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$name&per_page=100" --jq '[.artifacts[] | select(.expired==false)] | first | .workflow_run.id')
+          test -n "$owner_run" && test "$owner_run" != null
+          gh run download "$owner_run" -n "$name" -D "$RUNNER_TEMP/physics/geometry"
+      - run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          notes=topics/visible-flex-exact-nearby/notes
+          mode=coefficients
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_run" ]]; then mode=complete; fi
+          python "$notes/r508_physical_material_integral/material_terminal_all_radial_recovery.py" "$mode" "$RUNNER_TEMP/physics" "$notes" "$RUNNER_TEMP/result"
+      - if: github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
+      - if: github.event_name == 'workflow_run'
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-material-radial-jets-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
