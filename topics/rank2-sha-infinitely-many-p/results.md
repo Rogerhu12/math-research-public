@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1352（四阶环面商的原旧测试中两个 CM 域的共同来源）**。在完整左右旧角色投影、非单位剩余层和固定 Hecke 投影之后，每个有贡献的第二单变量分量仍有同一个 Q(√−2) 自扭。精确两变量诱导恒等式保留原测试；固定七处的奇阶系数只区分两方向，尚未证明原完整二阶或三阶矩非零。[完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
+
 - **R1351（第二高斯 CM 域的奇异 Kato 列及唯一局部有限类）**。原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。[完整证明](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)。
 
 - **R1350（原二维 Beilinson–Flach 类与高斯交点的首反循环导数）**。完整有限特征插值与两种普通调节子的中心比较，给原二维类等于单位、秩零 companion 和真正椭圆单位类的乘积。二维主猜想接到全余子式后保留余维二零点，证明原首反循环导数非零等价于整个通常主部有限；无穷素数非零仍须另证。[完整证明](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md)。
