@@ -1,0 +1,67 @@
+name: Bound scalar moment formation over the complete signed meridian clock
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-exact-moment-formation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  form:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          github-token: ${{ github.token }}
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          name: small-physical-meridian-traces-47958852789
+          path: ${{ runner.temp }}/wave
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          pip --quiet install numpy==2.2.6 scipy==1.15.3 gmpy2==2.2.1
+          cd "$RUNNER_TEMP/bank"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > ref.zip
+          unzip -q ref.zip ritz-clock.json directional-head.json
+          inputs=()
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            inputs+=(--bank "$dir/rows.bin")
+          done
+          p=${{ matrix.part }}
+          python "$RUNNER_TEMP/science/material_terminal_exact_moment_rounding.py" --clock ritz-clock.json --head directional-head.json --nodes "$RUNNER_TEMP/wave/nodes.npy" "${inputs[@]}" --first "$((p*4119/4))" --end "$(((p+1)*4119/4))"
