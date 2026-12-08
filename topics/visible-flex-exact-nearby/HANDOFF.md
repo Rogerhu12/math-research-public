@@ -8,12 +8,12 @@
 同一连通闭M、固定g、C²连续精确C²嵌入族；两真极开片H全时逐点固定、diam F₀(H)≥.2D；整像未配准Hausdorff≥.05D；模全部Euclid含反射分离；全时reach≥.03D。未全部兑现不收尾。每结论即推，至少每小时真pull；CAS立即pull --rebase、读双规再重推。H<10000B，题≤200000000B，Markdown<100KB；数组只存artifact。
 已读根/题blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。native17:43仍无环境；GitHub连接器与真CI pull持续可用。17:20共享403经单probe退避17:31恢复，无自动审批拒绝。
 root亲读最新实际pull：**18:17:27.886675Z @e53f16a145ff9b7530597b74ab5daf52c3c4eebf**，run47969585632/job147697427972；双规同。科学C² pull17:48:00.952696828Z @4928081359a8f2fca81a9cab98c0de85839d1580、job147675994438已亲读；matching17:53:58.204913799 @28388d9382ed346de3b9957515db45b0cf47327b、job147680632589已读。[逐次台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保存实际HEAD/time/job及读者，旧全16cubic/16Z读规在固定历史。18:17 native实际pull仍失效，已转真CI；失败和只读旧日志不算新pull。
-18:17:29实题199978902B/18174files、余21098B。后把三个旧execution重复行政段卷存至固定20d5dd003c204cbd7b86a9837c3b0f2191ffa425，4689235f/32fa1331/07cdb289合计净省60421B；完整嵌入scientific_receipt及各科学结果、源码、输入、manifest均不动。[恢复索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)保路径/blob/SHA。此前纯导航/格式审计恢复链均保；最新小审计e3e3a119原bf0c0f73已逐字复核，24个目标未动。读规页11011297净省7035B。Git写窗串行，root当前持窗。
+18:17:29实题199978902B/18174files、余21098B。后把三个旧execution重复行政段卷存至固定20d5dd003c204cbd7b86a9837c3b0f2191ffa425，4689235f/32fa1331/07cdb289合计净省60421B；完整嵌入scientific_receipt及各科学结果、源码、输入、manifest均不动。[恢复索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)保路径/blob/SHA。此前纯导航/格式审计恢复链均保；最新小审计e3e3a119原bf0c0f73已逐字复核，24个目标未动。读规页11011297净省7035B。Git写窗由root串行分配。
 
 ## 同一场与实际弱逆
 
 [R607](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)保持原v_b+ξd₁A₃+t−s+L，ηκ、两gauge、两完整polar caps、原两cut；ρ=α1693、|ξ|<1.699863e−7，raw H1dual<1.220e−15尚非零。原sH1<1.345964e−13、7jet<3.300e−9、Hss<9.985686e−5。
-[R608](results/R608-the-complete-355-mode-meridional-inverse-at-the-explicit-rotation-lock.md)ec317fa5闭355×全径H1、16ηκ、两真帽/mean及gauges，逆<4094536292。
+[R608](results/R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md)ec317fa5闭355×全径H1、16ηκ、两真帽/mean及gauges，逆<4094536292。
 [R618](results/R618-the-complete-original-control-meridional-phase-system-at-the-explicit-rotation-lock.md)a3fe0e87闭原d₁/真phase增广系统，Schur∈(−.009818896,−.00266650449)、逆<5.034e10，phase-only逆<410；不含外材料j≥355。原实际增强Gauss源b24f047d弱响应9.630e−7；不是强管。[全径外材料phase行](notes/2026-12-08-e68bc6c3-R618-the-phase-row-on-the-exterior-material-orders.md)71a884f2保真相位和全部径向，非光学投影。
 
 ## 完整源与五响应
