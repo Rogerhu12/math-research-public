@@ -1,94 +1,62 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "5b0cf448bedcc56a9c0b02e08e4ded75c19332ea",
+  "reviewed_commit": "b0769f9cdd11cfb84ddf124e586a2797dd40be19",
   "entries": [
     {
-      "number": 1322,
-      "source": "notes/2026-12-08-the-conductor-three-heegner-return-and-the-full-nonmaximal-first-shell.md",
-      "source_blob": "02861f672bfd69e63a5e69896ac7deccf71d9b4e",
-      "result": "results/R1322-the-conductor-three-heegner-return-and-the-full-nonmaximal-first-shell.md",
-      "title": "导子三的原 Heegner 归位与完整第一壳",
-      "summary": "原导子三环面上的两张测试映射经完整局部投影返回原比值的三分之一，并给非极大 CM 点全部首壳的模三位公式。原通常主部的非零判据仍未在无穷素数上闭合。"
+      "number": 1331,
+      "source": "notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md",
+      "source_blob": "360a0da65070dbda9ad8153e437f90de2ed7313a",
+      "result": "results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md",
+      "title": "四条普通 CM 分支与高斯非分裂 Rankin 格",
+      "summary": "固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。"
     },
     {
-      "number": 1323,
-      "source": "notes/2026-12-08-one-descending-three-isogeny-and-the-complete-six-physical-two-neighbors.md",
-      "source_blob": "8a054bcddd8160470401f57c81f358fd27235da2",
-      "result": "results/R1323-one-descending-three-isogeny-and-the-complete-six-physical-two-neighbors.md",
-      "title": "一次下降三同源与六个原二邻分支",
-      "summary": "真实旧投影化为六个固定十二次商，原二、三挠根给全部相对符号；完整正则项与球迹在同一水平参数下保留。所需高权矩仍是原矩。"
+      "number": 1334,
+      "source": "notes/2026-12-08-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md",
+      "source_blob": "319186624d414c4a87ed3a4f9c92d4c43c3c44af",
+      "result": "results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md",
+      "title": "高斯扭曲对角单位及原 Rankin 提升障碍",
+      "summary": "实际两张权二曲线的 BF 扭曲对角给同一个非零实二次单位；其完整原类在两条非分裂格上的指定连接像非零，因而不能提升。此权二类与原权一高秩底类的导数比较仍须证明。"
     },
     {
-      "number": 1324,
-      "source": "notes/2026-12-08-the-double-horizontal-point-and-the-ordinary-native-moment-at-conductor-three.md",
-      "source_blob": "fc72c86fdb7688567f045301b196563506e69271",
-      "result": "results/R1324-the-double-horizontal-point-and-the-ordinary-native-moment-at-conductor-three.md",
-      "title": "双水平点与导子三的原普通矩",
-      "summary": "由实际普通 Frobenius 与双水平因子恢复固定 Serre–Tate 坐标的两位，并把坏通常主部送到同一个固定矩的模平方条件。未使用替代权值或删除零常数项。"
+      "number": 1335,
+      "source": "notes/2026-12-08-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md",
+      "source_blob": "583082801aa15d7117bb7e8e59967c73742ccc37",
+      "result": "results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md",
+      "title": "六个原矩的移动高指标带及完整首阶极限",
+      "summary": "精确定位随深度移动的高指标带，算出每一固定偏移的有限部与首阶极限，并证明可交换的统一尾项界。原球迹消去常数，高阶带合回同一原导数。"
     },
     {
-      "number": 1325,
-      "source": "notes/2026-12-08-the-two-reciprocal-ring-class-jets-and-the-native-logarithmic-carries.md",
-      "source_blob": "bcfb6da432b236b9db2587998e3115aee8252879",
-      "result": "results/R1325-the-two-reciprocal-ring-class-jets-and-the-native-logarithmic-carries.md",
-      "title": "两个互易环类芽与原对数进位",
-      "summary": "普通与惰素两种首壳的低阶芽由同一固定周期给出。原三重对称与 Witt 对数进位严格消去两个高次 Newton 项，其余完整行仍保留。"
+      "number": 1336,
+      "source": "notes/2026-12-08-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md",
+      "source_blob": "e3c4f0c943a80833e861c56bf0bc059ba52a5015",
+      "result": "results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md",
+      "title": "完整两位 Heegner 留数在固定覆盖上的最高系数",
+      "summary": "保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。"
     },
     {
-      "number": 1326,
-      "source": "notes/2026-12-08-the-original-six-physical-heegner-branches-at-the-single-inert-prime-seventy-one.md",
-      "source_blob": "c747c8c615e913623732965441ad5918c522f530",
-      "result": "results/R1326-the-original-six-physical-heegner-branches-at-the-single-inert-prime-seventy-one.md",
-      "title": "原六个 Heegner 分支在惰素七十一的精确校准",
-      "summary": "在同一个原七十二挠标记上分别提升两基点，用完整 Vélu 商与原周期算出第七十二矩的两位。该单素数校准验证原归一，不能代替无穷多个素数。"
+      "number": 1337,
+      "source": "notes/2026-12-08-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md",
+      "source_blob": "bb2a26e624becee6d77232d042827b70c6136a6b",
+      "result": "results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md",
+      "title": "同一 Rankin 单位的两条塔及三个全局二阶类",
+      "summary": "真实椭圆单位全塔给有限角色的两个异常导数；已证的 Mazur–Rubin–Sano 公式进一步给三个实际全局二阶类，构成三维单位空间的一组基并合回原 graph 单位。原秩二扭分支的首导仍须另证。"
     },
     {
-      "number": 1327,
-      "source": "notes/2026-12-08-the-two-split-tate-pairings-and-a-nonsplit-lattice-in-the-original-rankin-packet.md",
-      "source_blob": "9e977ce8725abbaa84c405a48123dd1f2e821433",
-      "result": "results/R1327-the-two-split-tate-pairings-and-a-nonsplit-lattice-in-the-original-rankin-packet.md",
-      "title": "原 Rankin 包的两处分裂 Tate 配对与非分裂格",
-      "summary": "固定单位的两处 Tate 值均非零；实际非 CM 分支给正确 Hom 特征的非分裂格及精确 Selmer 复形。原 BF 类的第一层提升障碍消失，更高层和高秩原类的非零仍未自动得到。"
+      "number": 1338,
+      "source": "notes/2026-12-08-the-negative-finite-parts-and-both-prime-power-heegner-readings.md",
+      "source_blob": "c428b9f3cecff921c4d1c45c8bf1a8edbb45b5ca",
+      "result": "results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md",
+      "title": "原比值的负有限部及正负素数幂读数",
+      "summary": "从同一真实第一壳证明负整数有限部、互补角分量的相反 Taylor 系数和正幂端点积分都读取原算术比值。三种参考最终非零，全部归一与极限误差严格；跨素数原分子非零仍开。"
     },
     {
-      "number": 1328,
-      "source": "notes/2026-12-08-the-complete-third-digit-at-conductor-three-from-two-fixed-series.md",
-      "source_blob": "cdc298b453164c7dca31915afc784ec6be5a98a4",
-      "result": "results/R1328-the-complete-third-digit-at-conductor-three-from-two-fixed-series.md",
-      "title": "由两个固定级数计算导子三的完整第三位",
-      "summary": "利用完整原 Hecke 零迹消去未定环类提升，第三位只由固定周期和原映射级数给出；两种分裂型的坏条件统一为原固定微分的模平方系数条件。无穷非零仍开。"
-    },
-    {
-      "number": 1329,
-      "source": "notes/2026-12-08-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md",
-      "source_blob": "2563f6be529d8b0ea7d11b0059525e7c71600766",
-      "result": "results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md",
-      "title": "三个固定尖点对数与两位 Picard–Fuchs 微分",
-      "summary": "固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。"
-    },
-    {
-      "number": 1330,
-      "source": "notes/2026-12-08-a-universal-ramanujan-polynomial-at-the-six-fixed-physical-centers.md",
-      "source_blob": "76c2fbc12ce5ff7faf881a7cc2662fb6b62184fa",
-      "result": "results/R1330-a-universal-ramanujan-polynomial-at-the-six-fixed-physical-centers.md",
-      "title": "六个固定原中心上的统一 Ramanujan 多项式",
-      "summary": "全部原矩是六个固定代数中心的同一整数微分递推。固定 Frobenius 类上的首位与一条完整对数线非零，但首位在原和中相消，原第三位必须计算全和。"
-    },
-    {
-      "number": 1332,
-      "source": "notes/2026-12-08-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md",
-      "source_blob": "9a3f9b716d306a99efb72fbdb225364672857fe1",
-      "result": "results/R1332-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md",
-      "title": "惰素尖点系数与原 CM 的单次晶体 Frobenius",
-      "summary": "通过真实 Fermat 映射保留单次 Frobenius 的矩阵系数、扭曲因子及旧标记，精确确定尖点系数与 Gross–Hopkins 归一的乘积；仍须读取完整原留数。"
-    },
-    {
-      "number": 1333,
-      "source": "notes/2026-12-08-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md",
-      "source_blob": "c7e276160257d6424aba70d3ebbe9f8fd6b300c5",
-      "result": "results/R1333-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md",
-      "title": "两种分裂型共用的固定六次整数迹",
-      "summary": "六个真实分支的全部相对符号归为一个固定六次数域的整数迹。通常主部无限迫同一整数序列在普通与惰素分别被平方与立方整除；六分支的真实 Hasse 商和共同 Frobenius 系数均确定。无穷次失败尚未证。"
+      "number": 1339,
+      "source": "notes/2026-12-08-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md",
+      "source_blob": "c75d616ad805d1065ec18cb97318585f4e23654c",
+      "result": "results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md",
+      "title": "由同一相对晶体 Frobenius 矩阵读取完整原留数",
+      "summary": "固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。"
     }
   ]
 }
