@@ -307,3 +307,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 18:22 UTC　[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。 原生48127255286/48128409561。
 
 - 2026-12-08 18:24 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48128499814完整1055点严量，540点与真初径冲突；登记必须改19物形。48127927377三径g全价微降但本身K仍越门，退该靶，接实际外环修复及面积/Gauss双矩选新g。
+
+- 2026-12-08 18:30 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新唯一local-annulus-repair workflow从真19恢复全部严焦见证，实际局部世界P联两焦/正流/点球；支撑外|q|≤.84原物不动，Γ/Q/钟/D保留。新改区域不继旧完整管，待真返回继续。
