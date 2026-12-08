@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1315（固定四扭曲与八次同源范数）**。四个固定扭曲的完整八次同源范数给原二进特征的四行离散 Fourier 关系。两条低导子行的解析秩分别为零与一，四个邻项的一次单位均来自秩零平凡行。两条高秩行的完整和在同时坏时仍分别被 $p^4,p^5$ 整除；尚待证明其中一条全和在无穷素数处越过该界。[完整证明](results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md)。
+
 - **R1365（高斯原有限单位在两处给四个代数线性独立的对数）**。在同一嵌入与共同射线域中保留外部字符系数，四个真实全局单位处于互异字符分量；Brumer 定理及全部代数局部归一给四读数线性独立。由此排除两处读数的非零代数倍数关系，不推二次行列式或 E 的估值上界。[完整证明](results/R1365-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md)。
 
 - **R1364（原首环面矩在唯一全局高权 CM 本征线上的整数投影）**。Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化，原伴随泛函的自配对为单位。精确导子上的权 p+3 整块恰为 Θ(φ_D′^(p+2)) 一线且无 p 同余分母；保留全部旧项的真实权一乘积投影读回同一 M₁，投影跨素数为单位仍待证明。[完整证明](results/R1364-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md)。
