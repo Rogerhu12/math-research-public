@@ -270,3 +270,5 @@
 - 冻结g第15真物步，四次逐轨全球可逆物理复合α=1/2,1,1/2,1，920239站过；L²=.13095/.12583、L⁶=.29999/.26825，物理半面积104.547/104.573对真目标107.213。全域管与积分仍欠。[四步真实末场](results/R940-four-composed-world-diffeomorphisms-increase-the-whole-sphere-area-and-decrease-all-four-Green-prices-at-the-same-frozen-metric.md)
 
 - [两主曲率全界与真实弱圆座的整角Codazzi通量必要门](results/R940-the-periodic-Codazzi-flux-from-a-real-weak-circular-waist-bounds-the-positive-curvature-of-any-thick-sphere-realizing-a-given-radial-metric.md)。正K纬线即使此前有混号层，也受累计曲率与J总变差约束。
+
+- [Initial diameter and two repaired contacts; independent complete prescribed-area curvature and Gauss budgets](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md).
