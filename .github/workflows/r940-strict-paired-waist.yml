@@ -1,0 +1,33 @@
+name: Strict positive pencil waist and two real negative shoulders
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/strictly-positive-paired-curvature-closed-waist-20261208/request.json'
+permissions:
+  contents: read
+jobs:
+  continuous-waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_strictly_curved_closed_waist_and_its_synchronized_negative_gauss_shoulders.py
+            /topics/visible-flex-new-mechanism/computations/strictly-positive-paired-curvature-closed-waist-20261208/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+      - name: Certify the entire smooth waist and whole cap diameter
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_strictly_curved_closed_waist_and_its_synchronized_negative_gauss_shoulders.py topics/visible-flex-new-mechanism/computations/strictly-positive-paired-curvature-closed-waist-20261208/request.json --out strict-both-shoulders.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-strict-both-shoulders
+          path: strict-both-shoulders.json
