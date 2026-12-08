@@ -31,3 +31,9 @@
 当前继续三线：audit_frontier 的真实二变量条件对数恒等式及不交换分布关系全文正在交叉复核，扩大到完整算术群的 Schur 证明另行核相位；global_gap_review 正核 selfdual split toric 差旗是否精确切掉 tame p-power principal series，以及有限投影后全部新除子的控制；literature_and_alternative 正核同一辅助有理 q 的两个 K 素 Kolyvagin/Robert 全群环条件，包含 p 全裂、χ−8(q)=−1 的原参考单位、实际一次离散对数权和横向非零，尚未登记未闭论证。
 
 原生终端最近 22:05:48 UTC 仍报 Selected environment unavailable；继续按退避重试。实际 git 同步通过 Actions 部分克隆完成，没有把 API 读取记作 pull。open 已更新至 R1447 与两份 R1444 补证（28722B，提交 294d591be8333508948619afe96d536f3580e398）；完整旧 open 归档 notes/2026-12-08-open-through-r1446-48ed5a19f511.md。QUEUE 既有进行中状态保持；所有数学程序仍仅在 Actions 执行。
+
+### R1448：有限分裂标记层的整同余指数与完整旧空间消失
+
+完整旧角色的每一条真标记旗均与原f₀整个旧空间正交。对每个直和项只改变一个split素的有限直和，积分Galois迹和DFG固定旧层的整变形隔离给p^D e₀属于整好Hecke代数，D为各素v_p(ℓ−1)+v_p((ℓ+1)²−aℓ²)的最大值，与旗深及直和项数无关。真实inertia理想的互斥支撑保证取最大而非求和；应用后新Hecke指数可能引入其他split除子与更深旗，仍需控制全部估值，主目标未完成。[完整证明](results/R1448-the-integral-congruence-index-at-finitely-many-marked-split-places.md)。
+
+实际同步：2026-12-08 22:13:25 UTC，Actions run 48173968966 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f922d0f85d297c9f902e2cb7d3dc6a93774c4854**；相对前次已读提交，根 README 与本课题 README diff 均为空。
