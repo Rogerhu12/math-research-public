@@ -13,13 +13,13 @@ from r607_south_angular_pressure import make_pressure,evaluate
 from r607_north_conormal import NorthBank,north_bounds,north_correction
 
 MODES=np.arange(283,428)
-OUT=np.arange(709+MODES[-1])
 
 
 class Padded:
     """The immutable cubic tape ends at 708. Higher model coefficients are zero."""
-    def __init__(self,base):
+    def __init__(self,base,trial_modes):
         self.base=base
+        self.maxmode=int(trial_modes[-1])
         self.rows,self.starts,self.files=base.rows,base.starts,base.files
         self.last=None
 
@@ -27,7 +27,7 @@ class Padded:
         if self.last!=k:
             c=self.base.coeff(k)
             assert c.shape[:2]==(4,4) and np.all(c[:,:,709:]==0)
-            self.c=np.pad(c[:,:,:709],((0,0),(0,0),(0,2*MODES[-1]+1-709)))
+            self.c=np.pad(c[:,:,:709],((0,0),(0,0),(0,2*self.maxmode+1-709)))
             self.last=k
         return self.c
 
@@ -100,9 +100,9 @@ def trial(bank,nodes,out):
     return knots,fields,file
 
 
-def true_pad(bank,start,pad,tip,tip_radius,delta_fn):
+def true_pad(bank,start,pad,tip,tip_radius,delta_fn,reads):
     """Direct complete canonical-pressure defect for constant e355 on the pad."""
-    mass=np.where(OUT==0,1.,2.); freq=3*OUT
+    mass=np.where(reads==0,1.,2.); freq=3*reads
     ds=dt=0.
     for j,(header,*_) in enumerate(bank.rows):
         lo,hi=header[:2]
@@ -114,7 +114,7 @@ def true_pad(bank,start,pad,tip,tip_radius,delta_fn):
         error=(r-l)/(hi-lo)+5e-14
         center=np.array([1.,mid,mid**2,mid**3])@c[1]
         model=np.zeros((4,c.shape[-1]));model[1]=center
-        st=even_fourier_tables(model,OUT,np.array([355]))[1][:,0]/np.sqrt(2.)
+        st=even_fourier_tables(model,reads,np.array([355]))[1][:,0]/np.sqrt(2.)
         slope=2*np.sum(abs(c[1])*np.arange(4)[:,None])
         abserror=1065*(error*slope+4e-12*np.sum(abs(c[1])))+tip_radius
         rem=(st-tip)*np.sqrt(mass)
@@ -125,7 +125,7 @@ def true_pad(bank,start,pad,tip,tip_radius,delta_fn):
     return ds*(1+1e-9),dt*(1+1e-9)
 
 
-def measure(root,old,out,side):
+def measure(root,old,out,side,reuse):
     n=side=='north'
     top=-6.23092033107969 if n else 4.67141821484540
     pad=3.5e-12 if n else 4e-13
@@ -139,15 +139,21 @@ def measure(root,old,out,side):
     if digest(old)!=srcsha: raise ValueError('old reference identity')
     with np.load(old,allow_pickle=False) as zz:
         manifest=json.loads(str(zz['bank'])); nodes=zz['nodes']
+        modes=zz['modes'] if reuse else MODES
+        if reuse:
+            assert n and zz['launches'][8]==355 and np.array_equal(modes,np.arange(319,392))
+            local,fields,trial_file=zz['local'],zz['trial'][:,:,:,8:9],old
+    reads=np.arange(709+modes[-1])
     assert len(nodes)==129 and nodes[-1]==top
     anchor=(NorthBank if n else CollarBank)(root,nodes[0],top+pad+3e-15)
-    bank=Padded(anchor)
+    bank=Padded(anchor,modes)
     if len(manifest)!=24 or manifest!=bank.files: raise ValueError('original cubic identity')
     out.mkdir(exist_ok=True,parents=True)
-    local,fields,trial_file=trial(bank,nodes,out)
-    knots,polynomial=make_pressure(bank,nodes,local,OUT,MODES,fields)
-    integrated=np.isin(OUT,MODES)|(OUT==0)
-    freq=3*OUT;mass=np.where(OUT==0,1.,2.)
+    if not reuse:
+        local,fields,trial_file=trial(bank,nodes,out)
+    knots,polynomial=make_pressure(bank,nodes,local,reads,modes,fields)
+    integrated=np.isin(reads,modes)|(reads==0)
+    freq=3*reads;mass=np.where(reads==0,1.,2.)
     gx,gw=leggauss(9);gauss_certificate(gx,gw)
     basis=legvander(gx,7).T*(gw/2)*(2*np.arange(8)+1)[:,None]
     primitive=antiderivative(gx,7)
@@ -164,7 +170,7 @@ def measure(root,old,out,side):
         ext=~integrated;pr0=norm(pr[ext]*np.sqrt(mass[ext])[:,None])
         prdt=norm(pdr[ext]*np.sqrt(mass[ext])[:,None])
         prdiv=norm(pdr[ext]*np.sqrt(mass[ext])[:,None]/freq[ext,None])
-        eh,et,ea=norm(hr),norm(vr),norm(hr*(3*MODES[:,None]))
+        eh,et,ea=norm(hr),norm(vr),norm(hr*(3*modes[:,None]))
         l=a;j=max(0,bank.starts.searchsorted(l,side='right')-1)
         while l<b:
             hdr=bank.rows[j][0];lo,hi=hdr[:2]
@@ -174,7 +180,7 @@ def measure(root,old,out,side):
             if width<=0: raise ValueError('empty common cell')
             u=(coordinate(l,r,a,b,gx)+1)/2
             H,T=evaluate(hc,u,b-a);H/=np.sqrt(2.);T/=np.sqrt(2.)
-            G=H*(3*MODES[None,:,None]);P,Pt=evaluate(pc,u,b-a)
+            G=H*(3*modes[None,:,None]);P,Pt=evaluate(pc,u,b-a)
             tau=coordinate(l,r,lo,hi,gx);c=bank.coeff(j)
             coeff=np.einsum('tk,ckm->tcm',np.column_stack([np.ones_like(tau),tau,tau*tau,tau**3]),c)
             S=np.empty_like(P);Pb=np.empty_like(P)
@@ -184,11 +190,11 @@ def measure(root,old,out,side):
             qe=(A[1]*(et+6e-13*nt)+A[2]*(ea+6e-13*ng))*(1+1e-10)+1e-135
             ve=A[3]*(eh+6e-13*nh)*(1+1e-10)+1e-135
             for k in range(9):
-                d,st,sr,g,v=even_fourier_tables(coeff[k],OUT,MODES)
+                d,st,sr,g,v=even_fourier_tables(coeff[k],reads,modes)
                 Pb[k]=d@T[k]+st@H[k]
                 Q=sr@T[k]+g@H[k];V=v@H[k]
                 S[k]=V+freq[:,None]*Q
-                gram+=width*gw[k]*np.sum(Pb[k,MODES]*T[k]+Q[MODES]*G[k]+V[MODES]*H[k])
+                gram+=width*gw[k]*np.sum(Pb[k,modes]*T[k]+Q[modes]*G[k]+V[modes]*H[k])
                 for vec,mag,er,other in ((Pb[k],nt[k],pe[k],et),(Q,ng[k],qe[k],ea),(V,nh[k],ve[k],eh)):
                     z=norm(vec*np.sqrt(mass)[:,None])
                     gfee+=float(np.asarray(width*gw[k]/2*(er*(mag+other)+z*other+2e-12*z*mag)).item())*(1+1e-10)
@@ -196,14 +202,14 @@ def measure(root,old,out,side):
             P[:,integrated,0]=p0+width/2*(primitive@sp)
             sn=np.max(np.linalg.norm(ss*np.sqrt(mass[integrated])[None,:],axis=1))
             abs0=np.linalg.norm(p0*np.sqrt(mass[integrated]))
-            se=np.max(ve+(3*MODES[-1])*qe)*(1+1e-10)
+            se=np.max(ve+(3*modes[-1])*qe)*(1+1e-10)
             ei=perr+width*(18*se+1.4e-10*sn)+3e-14*abs0
             perr=(perr+width*(se+1.2e-12*sn)+6e-15*(abs0+width*sn))*(1+1e-13)+1e-135
             p0+=width*sp[0]
             rp=Pb-P;rs=Pt-S;rs[:,integrated,:]=0.
             def ln(z,weights):
                 return float(np.sqrt(width/2*np.einsum('t,m,tmq,tmq->',gw,weights,z,z,optimize=True))*(1+2e-11)+1e-140)
-            rt=np.sqrt(width)*(1+1e-12);two=np.full(len(MODES),2.)
+            rt=np.sqrt(width)*(1+1e-12);two=np.full(len(modes),2.)
             hh,pp,aa=[ln(z,two)+rt*float(e.item()) for z,e in ((H,eh),(T,et),(G,ea))]
             delta,dd=deltafn(hdr[2:6])
             gfee+=(delta[0]*pp**2+2*delta[1]*pp*aa+delta[2]*aa**2+delta[3]*hh**2)*(1+1e-10)
@@ -211,9 +217,9 @@ def measure(root,old,out,side):
                                coordinate(l,r,lo,hi,1.)+2e-14,delta,dd,(top,l,r))
             err=float(np.max(pe)+ei+pr0.item())
             dp=ln(rp,mass)+rt*err+delta[0]*pp+delta[1]*aa
-            dpt=ln(rp,mass*freq**2)+rt*freq[-1]*err+dd[0]*pp+dd[1]*aa+3*MODES[-1]*(delta[0]*pp+delta[1]*aa)
+            dpt=ln(rp,mass*freq**2)+rt*freq[-1]*err+dd[0]*pp+dd[1]*aa+3*modes[-1]*(delta[0]*pp+delta[1]*aa)
             dq=ln(rs[:,ext],mass[ext]/freq[ext]**2)+rt*(prdiv.item()+np.max(ve)/3+np.max(qe))+delta[1]*pp+delta[2]*aa
-            dqt=ln(rs,mass)+rt*(prdt.item()+np.max(ve)+freq[-1]*np.max(qe))+dd[1]*pp+dd[2]*aa+3*MODES[-1]*(delta[1]*pp+delta[2]*aa)
+            dqt=ln(rs,mass)+rt*(prdt.item()+np.max(ve)+freq[-1]*np.max(qe))+dd[1]*pp+dd[2]*aa+3*modes[-1]*(delta[1]*pp+delta[2]*aa)
             vv=delta[3]*hh
             far=r<=top-widths
             energy+=(dp**2/d0)*(1+1e-10)
@@ -227,7 +233,7 @@ def measure(root,old,out,side):
             l=r
             if r==hi:j+=1
     tip=polynomial[-1,-1,:,0].copy();tip[integrated]=p0
-    dp,dpt=true_pad(bank,top,pad,tip,perr,deltafn)
+    dp,dpt=true_pad(bank,top,pad,tip,perr,deltafn,reads)
     ep,cp=(2.37,5.97) if n else (5.46,5.12)
     tv=2e4*dp+40*1065**2+1e6*1065+cp*dpt
     energy+=pad*dp**2/floor
@@ -245,19 +251,20 @@ def measure(root,old,out,side):
     total=(port*R+Z)*(1+1e-8)+1e-100
     physical=tip.copy();physical[1:]*=np.sqrt(2.)
     fp=out/f'{side}-wide-pressure-355.npz'
-    np.savez_compressed(fp,pressure=physical,order=OUT,mode=355,trialSHA=digest(trial_file),
+    np.savez_compressed(fp,pressure=physical,order=reads,mode=355,trialSHA=digest(trial_file),
                         gram=gram,gramFee=gfee,allResidual=R,freeTrace=Z,wholePressureRadius=total,
-                        thresholds=widths,slabs=parts,prices=rates,angularRange=MODES)
-    result=dict(side=side,trialSHA=digest(trial_file),pressureSHA=digest(fp),panels=len(parts),
+                        thresholds=widths,slabs=parts,prices=rates,angularRange=modes)
+    result=dict(side=side,angularRange=[int(modes[0]),int(modes[-1])],originalTrialReused=reuse,trialSHA=digest(trial_file),pressureSHA=digest(fp),panels=len(parts),
       residual=float(R.min()),whole=float(total.min()),freeTrace=Z.tolist(),perThreshold=R.tolist(),
       diagonal=[gram-gfee-R.min()**2-1e-9,gram+gfee+1e-9],gram=gram,gramFee=gfee,
       padP=dp,padThetaP=dpt,tip355=physical[347:364].tolist())
     (out/f'{side}-wide-pressure.json').write_text(json.dumps(result,sort_keys=True))
-    print('ONE_TRUE_145_MODE_PRESSURE',json.dumps(result,sort_keys=True),flush=True)
+    print('ONE_TRUE_CONORMAL_PRESSURE',json.dumps(result,sort_keys=True),flush=True)
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for arg in ('archive','reference','out'):p.add_argument(arg,type=Path)
     p.add_argument('--side',required=True,choices=('south','north'))
-    a=p.parse_args();measure(a.archive,a.reference,a.out,a.side)
+    p.add_argument('--reuse-original',action='store_true',help='Use the verified original northern P4 column directly')
+    a=p.parse_args();measure(a.archive,a.reference,a.out,a.side,a.reuse_original)
