@@ -12,7 +12,7 @@
 
 - [两端抛物区真实52场与释放四个端态标位](results/R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)。实形已保存，固定标旧张量拟合记录完整失败范围。
 
-- [A支四个实物缩步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)和[B支28905个正常自由度](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)。48156593260的1/16物保新增全部有限几何检查，原网三Gram误差上界.47003886；48160683025验证完整正常场、物理接触和两宏约束伴随，预测密度跨度.86327947→.80450707。48168188393第2方向1/128真实三Gram .40869456→.40852432、三模同降，但四十模共平移误差上升。48170515069保2107原行，加432条真实失败足以接世界与材图同解。
+- [A支四个实物缩步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)和[B支28905个正常自由度](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)。48156593260的1/16物保新增全部有限几何检查，原网三Gram误差上界.47003886；48160683025验证完整正常场、物理接触和两宏约束伴随，预测密度跨度.86327947→.80450707。48168188393第2方向1/128真实三Gram .40869456→.40852432、三模同降，但四十模共平移误差上升。48170515069保2107原行，加432条真实失败足。48172670693的645联控在独立网将完整张量误差.408305→.406250，但四十模增7.29e−8，现以两真端形支付。
 
 - [整圈曲率质量残量、位置与法向控制](results/R940-a-weighted-residual-on-the-whole-curvature-circle-controls-the-world-frame-of-the-prescribed-saddle-shoulder.md)。额外12个原生外部物形步已归入[全负肩记录](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)。
 
