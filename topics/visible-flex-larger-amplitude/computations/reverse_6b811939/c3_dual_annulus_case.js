@@ -1,0 +1,12 @@
+'use strict';
+// One material world throughout. New angular Neumann solve, live true polar
+// traces and relative three-dimensional pose; runtime field arrays stay local.
+const Surface=require('./c3_harmonic_437_case'),Chart=require('./c3_harmonic_shoulder_chart'),I=require('./c3_inherit_time'),Disc=require('./c3_dynamic_shoulder_case'),R=require('./c3_annulus_hopf_rows'),E=require('./c3_annulus_deformation_case'),D=require('./c3_annulus_two_clocks');
+function world(get,read){const d=I.compile(read).data(get,read,Disc.fine,0),g=Surface.surface(d);return {g,L:d.L};}
+function chart(b,N,Q){const {g,L}=b,w=Chart.chart(g,L,N,Q),m=w.material;w.meridian=w.t.map((_,i)=>{const r=g(m.s[i][0],0),u=r.slice(9,12),v=r.slice(12,15);return {X:r.slice(6,9),Ft:u.map((x,j)=>x*m.St[i][0]+v[j]*m.Pt[i][0]),Fq:u.map((x,j)=>x*m.Sq[i][0]+v[j]*m.Pq[i][0])};});return w;}
+function interpolate(w,y,fo,full,order,J,Jh){const K=w.N,h=full.t.map((_,i)=>{const x=i*K/full.N,k=Math.min(Math.max(0,Math.floor(x)-1),K-3),c=Array(Jh+(order===1?0:1)).fill(0);for(let j=0;j<4;j++){let f=1;for(let v=0;v<4;v++)if(v!==j)f*=(x-k-v)/(j-v);for(let a=0;a<c.length;a++)c[a]+=f*y.values[k+j][a];}return Array.from({length:full.Q},(_,q)=>c.reduce((z,v,j)=>z+v*(order===1?Math.sin(2*Math.PI*(j+1)*q/full.Q):Math.cos(2*Math.PI*j*q/full.Q)),0));});return E.moduleOf(full,J,order,fo).residual(h);}
+function run(get,read,mode='all'){const b=world(get,read),v=chart(b,144,128),out={};if(mode==='chart'||mode==='all'){out.charts=[chart(b,72,64),v,chart(b,224,128)].map(w=>({mesh:Surface.brief(w),baseline:E.baseline(w,8)}));}
+ if(mode==='directions'||mode==='all')out.directions=[false,true].map(f=>D.direction(v,8,8,5,f));
+ if(mode==='bvp'||mode==='all'){out.blocks=[];for(const [ds,dq,J,Jh] of [[4,4,5,4],[2,2,7,6],[1,1,10,8]]){const w=R.subsample(v,ds,dq),opt={J,Jh,prior:.001,cw:5,poseW:2},a=R.solve(w,opt),c=R.solve(w,{...opt,order:2},a.field),ca=interpolate(w,a,null,v,1,J,Jh),cb=interpolate(w,c,ca,v,2,J,Jh);out.blocks.push({N:w.N,Q:w.Q,first:a.result,second:c.result,fullGridFirst:ca.summary,fullGridSecond:cb.summary});}}
+ return out;}
+module.exports={world,chart,interpolate,run};if(require.main===module){const fs=require('fs'),path=require('path'),dir=process.argv[2],get=n=>JSON.parse(fs.readFileSync(path.join(dir,n+'.json'),'utf8')),read=n=>fs.readFileSync(path.join(__dirname,n+'.js'),'utf8');console.log(JSON.stringify(run(get,read,process.argv[3]||'all')));}
