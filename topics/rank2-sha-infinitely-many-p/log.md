@@ -61,3 +61,5 @@
 2026-12-08 19:27:53 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 19:27:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1436。以导子16的实际 Ω、Ω²=q−8 构造同一 B2∞ 上 E225×E−1800 和 E−200×E25，原完整 signed 首导各与此前模型差单位。旁角色 Ωq5 的四个参考已严格秩零。E−200 三进 W1 恰由两全toric线铺满，unipotent 作用矩阵及5处两种完整匹配已算清；两weight-one的另一虚CM域分别Q√−15、Q√−10。p≡47 mod120的普通CM切向在原GK的迹为零，不能替代原K角导；其经典holomorphic二点行列式也因唯一秩二因子而为零。此新输入保留原判据，尚未证明无穷p非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 19:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜纠错：撤回刚登记的R1436旧Hamilton模型、split三进toric线和全二维W1，以及以此为前提的signed实现。根给出局部自扭S与normalizer b的反交换直接矛盾；三位此前审读者独立重核均撤回通过意见。原稿在K上base-change epsilon判据中重复加入Langlands lambda因子；Prasad1994 Th1.1及Remark明确正确约定。正式更正cc2873a6faf33342e4690172069c410bab97f305，源撤回标记3f2609cc9269dac327f08755047cac36065a1de4，索引及HANDOFF同步；历史保留，无amend。四次角色和曲线分解可独立核，正确三进除代数模型正在重算。R1432–R1435未依赖本次四次输入；主目标未完成，继续研究。
