@@ -349,3 +349,5 @@
 - [四个轴向长度精确吻合后，整个实际四参数族仍有四条严格过短的斜向全路径](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)。同文给真实极点全射线、Jacobi角散与可导的固定rim全距物理载荷。
 
 - [累计面积与曲率质量给完整旋转度量线性设计](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)：K=−2π²W_AA、两矩、极点/平领、完整g与真材料圆群。
+
+- [21时节点真实世界上的局部有符号材料重标](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)，三步改善首留验，独立137相未改峰，完整保存候选与原注册。原生48130692567。
