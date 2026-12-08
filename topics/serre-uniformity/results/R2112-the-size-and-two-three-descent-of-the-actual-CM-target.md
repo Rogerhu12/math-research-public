@@ -316,6 +316,18 @@ $$
 $$
 The small-$t$ original analytic-rank-one branch is excluded for sufficiently large $p$ in the window $R\le p^{2/5-\delta}$, for any fixed $\delta>0$. If $R_1=1$ use $R\le p^{6/11-\delta}$. This independently proved replacement does not reinstate the stronger universal $p^{2-\delta}$ window withdrawn above. Arbitrarily large $R,t$ and higher analytic rank remain.
 
+## 9. The independent mixed-Cartan replacement
+
+The [complete mixed-Cartan rank-one proof](R2112-mixed-Cartan-Heegner-maps-and-the-actual-rank-one-Mordell-bound.md) now proves, for every cube-free noncube $b$ and actual analytic-rank-one $A_b$, without a local three-isogeny-ratio condition,
+$$
+ \#\Sha(A_b/\mathbf Q)^{(6)}\operatorname{Reg}(A_b/\mathbf Q)
+ \ll_\epsilon2^d|b|^{1/3}(2R)^{1/3+\epsilon}
+ \ll_\epsilon\#\mathrm{Cl}(\mathbf Q(\sqrt[3]b))[2](2R)^{1+\epsilon},
+$$
+where $d=\dim_{\mathbf F_2}\operatorname{Sel}_2(A_b/\mathbf Q)$. All three dyadic valuations and the case $p\mid b$ are included. The proof uses separate auxiliary Heegner twists to control the two small-prime denominators of the same rational quotient, an exact three-adic degree computation for actual nonsplit-Cartan correspondences, and the established potentially ordinary BSD theorem to remove the ordinary part of the Manin coefficient. Its arithmetic appendices include the rank-zero formula and the complete period comparison. It does not use the withdrawn full rank-one BSD preprint.
+
+Under this page's original marked classes, regulator and $1+t<c_1\sqrt P$ hypotheses, bounded $d$ now gives the independent exclusion $R\le p^{2-\eta}$ for sufficiently large $p$. In the negative branch where the actual two-Selmer group has dimension one, this restores that precise small-$R$ window. With unrestricted $d$, the pure cubic two-class bound gives $R\le p^{2/(1+2\theta)-\eta}$ for the published $\theta=0.2784\ldots$. These improvements supersede the weaker windows of §8 in their stated ranges. If the actual Selmer dimensions are one and two at $2,3$, respectively, they bound the entire Sha; otherwise they bound its prime-to-six part.
+
 ## Remaining original inputs
 
 The result excludes the original point only under the stated hypotheses. It supplies no absolute upper bound for $R$, no absolute bound for the actual split-pole count $t$, and no universal oddness of the class number of $\mathbf Q(\sqrt[3]b)$. The nonvanishing criteria concern the actual single $b$ and its one collection of local orientations. They cannot be applied by choosing a different twist independently at each prime. Arbitrarily large compatible support, nontrivial cubic-field 2-class groups, higher analytic rank and the other original branches remain part of the problem.

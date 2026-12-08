@@ -6,6 +6,10 @@
 
 ## 当前原对象上的反向门
 
+**R2112补充：混合Cartan Heegner与原Mordell秩一大小**（已证明）：[完整证明](results/R2112-mixed-Cartan-Heegner-maps-and-the-actual-rank-one-Mordell-bound.md)。每个cube-free非cube $b$ 的实际解析rank1曲线$A_b:y^2=x^3+b^2$，无局部三同源比限制、含全部$v_2b=0,1,2$，$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon2^d|b|^{1/3}R^{1/3+\epsilon}\ll_\epsilon\#\mathrm{Cl}(\mathbf Q(\sqrt[3]b))[2]R^{1+\epsilon}$，$d=\dim\operatorname{Sel}_2$。两真实辅助D分别控制2/3分母；有限三进整格与实际对应次数付每个Cartan位置恰一份3，潜在ordinary BSD移除Manin普通部分。原负支两类/小t/Reg假设下，d有界恢复$R\le p^{2-\eta}$窗，一般d给$R\le p^{2/(1+2\theta)-\eta}$、$\theta=0.2784\ldots$；含$p\mid b$。仅Sel2维1且Sel3维2时控制全Sha，任大R/t与高秩仍留。
+
+原负支有界二Selmer的小R窗口现由独立完整证明恢复，不借已撤的WXX全BSD；一般二Selmer改用实际纯三次域二类群界。所有原标记类、split-pole数t与解析rank1/Reg条件保留，更高秩及任大R不因此排除。
+
 **R1712补充：固定层属Heegner和的无条件原扭窗口**（已证明）：[完整证明](results/R1712-fixed-level-genus-Heegner-points-and-unconditional-twist-windows.md)。对四个固定CM曲线$d=19,43,67,163$的每个实际解析rank1二扭$E=A_d^{(\delta)}$，有固定$b_0,\Sigma$使$b_0L'(E,1)/(\Omega_E\operatorname{Reg}E)$为正整数且被$\#\Sha(E)_{\Sigma'}$整除，$C(E)\#\Sha(E)_{\Sigma'}\operatorname{Reg}E\ll_\epsilon D^{5/6+\epsilon}$。固定模曲线上的未除类数全属和付统一分母；Nelson Th1.1直接用于固定CM角色的单位Eisenstein与真正二次扭，付导数Weyl界。原$D_F\le p^{12/5-\eta}$给rank≥2或rank1同一全局Kummer标量，$D_A\le r^{12/5-\eta}$迫rank≥2；指定原素充分大。旧完整Sha的BSD1公式仍有条件，不宣小固定素Sha已控制。
 
 四个固定CM二次扭的指定大素窗口现不再需要完整秩一BSD，但实际rank≥2、任大原平方自由扭及所有局部标量等式相容仍留；本结论不自动推广到变化Mordell靶或任意CM域。
@@ -18,7 +22,7 @@
 
 [三型界](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)已付三种精确筛后支撑的有效界、混合二次剩余限制和任多$23\bmod24$极点的half排除。三种筛后支撑可同时无界，固定支撑常数不能当全族常数。[端点一](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)的half集合有效有限，未枚举的阈值不自动小于37。双平方、真正Tate单位、非平端点和2进深度等假设均保留。
 
-[经典秩一界](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)已付同一实际解析rank1的$A_b$的$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R^{5+\epsilon}$及保留$R_1,|b|$的精细界，包含$p\mid b$。小$t$时给$R\le p^{2/5-\delta}$窗口，$R_1=1$时为$6/11-\delta$；真正Sel2维一、Sel3维二时控制整个Sha。WXX没有库内完整证明，不能据它恢复旧全族$p^{2-\delta}$窗口。更强有条件界、任大相容R/t、更高解析秩和实际二类群非平仍须处理；单$p$估值关系不能消掉素于p的分母。
+[经典秩一界](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)已付同一实际解析rank1的$A_b$的$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R^{5+\epsilon}$及保留$R_1,|b|$的精细界，包含$p\mid b$。小$t$时给$R\le p^{2/5-\delta}$窗口，$R_1=1$时为$6/11-\delta$；真正Sel2维一、Sel3维二时控制整个Sha。WXX没有库内完整证明，不能据它恢复旧全族$p^{2-\delta}$窗口；上面的独立混合Cartan证明现恢复有界d且全部原标记条件下的此窗。更强有条件界、任大相容R/t、更高解析秩和实际二类群非平仍须处理；单$p$估值关系不能消掉素于p的分母。
 
 [原仿射系统](results/R2114-the-integer-contact-coordinates-and-the-one-CM-affine-system.md)与[共同marked三次角色](results/R2114-common-marked-cubic-characters-and-two-labels-at-the-first-prime.md)要求同一$b$满足全部真实行、非零二元标签和辛号，不能逐素换靶。两个以上任大活动素、全部相位相容、原整GCD任大、三处镜像号和匹配两域的余支仍开。标记类群须另外付真实Selmer局部条件。
 

@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2112补充：混合Cartan Heegner与原Mordell秩一大小**（已证明）：[完整证明](results/R2112-mixed-Cartan-Heegner-maps-and-the-actual-rank-one-Mordell-bound.md)。每个cube-free非cube $b$ 的实际解析rank1曲线$A_b:y^2=x^3+b^2$，无局部三同源比限制、含全部$v_2b=0,1,2$，$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon2^d|b|^{1/3}R^{1/3+\epsilon}\ll_\epsilon\#\mathrm{Cl}(\mathbf Q(\sqrt[3]b))[2]R^{1+\epsilon}$，$d=\dim\operatorname{Sel}_2$。两真实辅助D分别控制2/3分母；有限三进整格与实际对应次数付每个Cartan位置恰一份3，潜在ordinary BSD移除Manin普通部分。原负支两类/小t/Reg假设下，d有界恢复$R\le p^{2-\eta}$窗，一般d给$R\le p^{2/(1+2\theta)-\eta}$、$\theta=0.2784\ldots$；含$p\mid b$。仅Sel2维1且Sel3维2时控制全Sha，任大R/t与高秩仍留。
+
 - **R2118补充：有效同类双素数与全部原Cartan深度**（已证明）：[完整证明](results/R2118-effective-same-class-primes-and-all-original-Cartan-depths.md)。每个普通类数大于一的虚二域有同一非主类的两枚相异split素$q,r\ll D\log^6(2D)$，常数绝对有效；$h_K<\log^3(2D)$时更逐指定非主类有真素丰度。格点最短向量、primitive理想计数和精确容斥独立付小类数支，不用未核的Zaman乘积步骤。对同一实际K、原最高深$h_p$与$k_p=\max(h_p,\min(2h_p,v_p(d_E)))$，$\prod p^{k_p}\ll D^{24}\log^{144}(2D)$，同准确阶m组为$(D\log^6(2D))^{2\varphi(m)}$；整j或全部pole有$P_K^2$深时$P_K\ll D^{12}\log^{72}(2D)$。同一整B_m消费所有原p，重根模p不失深度；变化D仍留。
 
 - **R1712补充：固定层属Heegner和的无条件原扭窗口**（已证明）：[完整证明](results/R1712-fixed-level-genus-Heegner-points-and-unconditional-twist-windows.md)。对四个固定CM曲线$d=19,43,67,163$的每个实际解析rank1二扭$E=A_d^{(\delta)}$，有固定$b_0,\Sigma$使$b_0L'(E,1)/(\Omega_E\operatorname{Reg}E)$为正整数且被$\#\Sha(E)_{\Sigma'}$整除，$C(E)\#\Sha(E)_{\Sigma'}\operatorname{Reg}E\ll_\epsilon D^{5/6+\epsilon}$。固定模曲线上的未除类数全属和付统一分母；Nelson Th1.1直接用于固定CM角色的单位Eisenstein与真正二次扭，付导数Weyl界。原$D_F\le p^{12/5-\eta}$给rank≥2或rank1同一全局Kummer标量，$D_A\le r^{12/5-\eta}$迫rank≥2；指定原素充分大。旧完整Sha的BSD1公式仍有条件，不宣小固定素Sha已控制。
