@@ -32,7 +32,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## B global：同一物形的真Green配对与几何窗
 
-19速度整物加22191个侧足后，两焦行列式实到−6.95e−5/−6.63e−5。双倾世界坐标的一次真步修复全部890287足，新raw主曲率/直径余2.13e−5/2e−5，两整Green价 .12601387/.12599605。真实连续管与同一固定 $g$ 仍缺。[全物回执](results/R940-two-mirrored-tilted-coordinate-changes-repair-new-focal-violations-on-the-registered-sphere-and-reduce-both-whole-Green-prices.md) · [单正流全闭球高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
+双倾整物的890287真足已修至双焦det余2e−5。再由真Green配准的谱高度预测做一单正流物步，两完整Q2价降为.12523009/.12518489、det余1.93e−5。全域对数密度RMS .2313，冻结g及连续管仍欠。[单场实步](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md) · [指数流三自由度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
 
 ## C exact jet extension
 

@@ -202,3 +202,5 @@
 
 - [双倾世界坐标在新增侧足上修复焦距并使两项完整球面目标同降](results/R940-two-mirrored-tilted-coordinate-changes-repair-new-focal-violations-on-the-registered-sphere-and-reduce-both-whole-Green-prices.md)，48068709772/A16172730567。
 - [等面积厚环面同一全局材料图与双签宏运动](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)，并有[三个完整世界面上两内蕴周期的严格物理形导](results/R940-the-two-harmonic-moduli-of-a-complete-thick-bour-torus-have-rigorously-independent-physical-shape-derivatives.md)。
+
+- [由真实球面 Green 共形因子反求单指数流高度并重解两张完整曲域的物理步](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md)，48072071508/A16172117928。
