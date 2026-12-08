@@ -263,3 +263,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
 核验：根15370字符源全文与旧fixedaux15889字符全文均核；13/17/27有理点排除及TZ原Th1.1直接核，局部环非零迹比例1/8、投影域导子及四个指数完全独立审。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-odd-valuations-at-all-divisors-of-an-original-half-index.md完整证明及五表同步。
+已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
+核验：根回读完整6689字符源42e4e1及独立核全部除数、formal group精确估值和见证路径；另补模16严格因子方向，两个完整genus2点表已在square正式证明。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-odd-valuations-at-all-divisors-of-an-original-half-index**（已证明）：[完整证明](results/R2117-odd-valuations-at-all-divisors-of-an-original-half-index.md)。已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
+
 **R2118-four-small-division-levels-bound-all-original-Cartan-depths**（已证明）：[完整证明](results/R2118-four-small-division-levels-bound-all-original-Cartan-depths.md)。已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
 
 **R2118-the-full-two-and-three-power-comparisons-at-original-poles**（已证明）：[完整证明](results/R2118-the-full-two-and-three-power-comparisons-at-original-poles.md)。已证6外半稳定原族的同一CM比较升至N=M0·2^b2·3^b3，b2/b3为全体真实极点阶的最小赋值；完整8四次域/116新六次域和原小Frob整数迹逐层杀首次差。M二进b2≤3、I三进b3≤2，原分母16或27次幂全排p>37。原split pole π≡真实Tate号 modN且q≥(N−1)^2，inert pole N|q+1。尚未排任意分母/任意U,R。

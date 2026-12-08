@@ -47,3 +47,16 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：oddvaluation
+
+**R2117-odd-valuations-at-all-divisors-of-an-original-half-index**（已证明）：[完整证明](results/R2117-odd-valuations-at-all-divisors-of-an-original-half-index.md)。已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
+
+核验：根回读完整6689字符源42e4e1及独立核全部除数、formal group精确估值和见证路径；另补模16严格因子方向，两个完整genus2点表已在square正式证明。
+
+
+四小级此前06:07拒绝已在actual双pull后解决：eef7c6051f6e4c6e6d5096d96194ff76884ec950成功并根逐字核671641af。固定浅T源4e33与strict源823cc13均root全文审完，完整正式稿就绪；strict仅固定余族为主定理，变U/Gaussian条件传递未冒称已付。height新Lehmer退化与原p-adic单位条件是全p证明方向；明确禁止继续扩大原p有限扫描，任何有限表不计全局消费者。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
