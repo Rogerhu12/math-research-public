@@ -200,6 +200,7 @@ def main():
             f"配置SHA256 {hashlib.sha256(cfg_raw).hexdigest()}。"
             "每个旧/新blob、SHA256和字节数，以及跳过文件，保存在同一原生回执。"
             "全题总字节以真实git树的API大小元数据计算，未通过partial clone惰性取全库blob。\n")
+        Path(note_path).parent.mkdir(parents=True,exist_ok=True)
         Path(note_path).write_text(note);changed.append(note_path)
         handoff=Path(PROJECT+"/HANDOFF.md");h=handoff.read_text()
         h=re.sub(r"公开最近成功的终端 pull／双 README 检查为 \*\*.*?\*\*。",
