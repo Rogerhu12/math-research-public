@@ -24,3 +24,15 @@ root独占formal/五表，代理HOLD main可冻源。contentbound10244源4277cf6
 
 
 本次推前实际同步：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：inversecm
+
+**R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family**（已证明）：[完整证明](results/R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family.md)。五CM实际全N在4√s<N的每个split好位迫几何order conductor f_s|v_s/gcd(N,v_s)；v_s|N时真F_s同构并B为指定六次剩余。四真level6 rank1族的同一指标必n≡±1(mod L_d)，L=1248624/80376408/255884400/6891502464，且给严格二次高度下界。全部p>37有效；不把与四接触族重叠的指标排除计两次。
+
+核验：5f2e3f13全文root/global/kummer独审；root实跑全部固定prime/order/lcm证书及独立generator高度，Bisson–Sutherland §2.1与V–Y Th1.3 primary已直接读；同一N/order/slot/指标和所有p>37边界全核。
+
+
+contentbound ae8831af54398765bff4e94862be6942a1574b9f 已immutable 092161d02d6562807233f5aa6f31a6e8bee60a16 全文核同；12:44与12:49 UNKNOWN均已actual pull后重建恢复，现无未决失败。global新split-only分母/每CM消理想13981源08a95174待全审；height全负纤维Sturm正核真实全部P(E)及多Cartan域无分母界；kummer全N相对任意target的GPP消费者待原文参数审查。primitivecontact源516cc6ef root/kummer全文、root独立1099点整数证书已过，随后正式。
+
+本次推前实际同步：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。

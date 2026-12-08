@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family**（已证明）：[完整证明](results/R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family.md)。五CM实际全N在4√s<N的每个split好位迫几何order conductor f_s|v_s/gcd(N,v_s)；v_s|N时真F_s同构并B为指定六次剩余。四真level6 rank1族的同一指标必n≡±1(mod L_d)，L=1248624/80376408/255884400/6891502464，且给严格二次高度下界。全部p>37有效；不把与四接触族重叠的指标排除计两次。
+
 **R2119-the-prime-to-six-divisibility-of-the-original-mark-and-the-denominator-of-j**（已证明）：[完整证明](results/R2119-the-prime-to-six-divisibility-of-the-original-mark-and-the-denominator-of-j.md)。任号∆、全部square/cube类，原R非挠则其整个prime-to6自由content m′满足(m′)²≤A(1+log denJ)，A绝对有效。精确同一S经≤6次域缩到固定B1，finite depth与ψ_n product formula给h(P)≪L+logn；固定曲线有效bounded-degree高度下界，David/BS两period线性型消去可变K/∆依赖。整J因此连孤立大p的R可除性也绝对有效有界；不强迫实际p必须除R。
 
 **R2119-the-fixed-cubic-norm-and-the-actual-dyadic-orientation-of-both-contacts**（已证明）：[完整证明](results/R2119-the-fixed-cubic-norm-and-the-actual-dyadic-orientation-of-both-contacts.md)。唯一真实S₃二标记给C_{−η}一个固定三次F及K/k的显式norm，另一C_η/z给固定k/Q norm；良prime任何接触阶都保root permutation，split的C_{−η}全部分裂二挠，inert另一槽赋精确v(z)。2∥N错扭槽由原二标记将trace从N/2提高至N，s≡3(4)再至2N；d11的实际3-contact给η和mod27。4|N必η=(−1)^h已自动，明确不另算排除。
