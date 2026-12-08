@@ -139,3 +139,7 @@ R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的�
 ## 固定权trace的原坐标非零
 
 固定旧权11选择器与全局punctured distribution给真O/p^a双角截面在最大p-Sylow商下降；权12/24的E6商上，Tr(I·M_E4³^{-1}·M_B0A)=((s+1)(ell+1)/p^{b_s+b_ell})W_d(O)。系数unit，两study型和不同aux深皆成立，不作p-trace除法；此具体迹非零未证。
+
+## 原单臂的p′ Fourier相关
+
+BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：z_tau=CΣ_omega∏omega_i(−ell_i^{-tau_i})R(omega)，两个Gaussian EK值共用同一p-primary坐标与原角权。固定两平滑因子和单位循环index精确取消；另加固定mu_p-Kummer复合选q杀所有旧角offset，与原CM点Cheb条件兼容。单臂差分仅保omega_i(ell_i²)≠1，所有反圆分Gaussian参考项及rational restriction阶≤2项均被杀；仍未得指定原属系数非零。
