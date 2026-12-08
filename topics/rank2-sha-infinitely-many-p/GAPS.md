@@ -4,7 +4,13 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 当前缺口（R1391–R1393）
+## 当前缺口（R1394–R1396）
+
+固定秩二曲线 $D:y^2=x^3-648$ 现在有同一条与素数无关的有理序列 $b_n$。令 $M=\mathbf Q(\sqrt{-2})$、$V_n=(1+\sqrt{-2}\,b_n)/(1-\sqrt{-2}\,b_n)$ 和 $d=p-(\frac{-3}{p})$。对充分大好素数 $p$，若整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 无限，则每个定义了参考周期的 $n=2dk$、$k\ge1$ 都满足 $V_n\equiv1\bmod p^{2(1+v_p k)}$，并且在 $M$ 的每个 $p$ 上素位成立。所缺的是证明无穷多个不同 $p$ 各有某个 $k$ 使同余失败。
+
+在已指定的分裂素数类上，R1395 把同一首导数定位在固定曲线的正则微分直线上。全深度的有理输入数为 $O_N(p^r)$，同一有限极点组的二类积分系数在取极限时全部消失，仍须控制余下的代数数极限。R1396 把首位的独立输入数降到 $O_N(p)$，保留了固定中心的最高阶系数和所有超奇异像。两条单曲线的已证小素数仍分别是 $D$ 的 5、7、11、13 与 $D':y^2=x^3-200$ 的 7、11、13。 [R1394](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)、[R1395 及同号补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)、[R1396](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
+
+## 分裂导数的有限计算（R1391–R1393）
 
 在指定的正密度分裂素数类，设 $D:y^2=x^3-648$、$D':y^2=x^3-200$。R1391 已将 $D$ 的原首导数写成一个具体权二过收敛模形式的普通投影；R1393 给出其首位的三个有限四元数范数壳及全值的逐层收敛式。首位为零时，R1390 的原始 Gross 点整除检验仍能检测任意有限正估值。R1392 以另一张固定权二表消去共同的 Katz 因子，即使 $D$ 的首导数为零，仍能单独检验 $D'$。无穷多个不同素数中至少一张目标表违反相应整除条件的证明仍缺。 [R1391](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)、[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)、[R1393](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
 
