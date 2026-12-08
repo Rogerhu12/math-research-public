@@ -98,3 +98,20 @@ The entire original10712-source/17-term audit and new10756-source/14-term audit 
 | scripts/restore_inline_review_identity_columns.mjs | 9130 | 58c218d887e1e76a785e6b62ad10c946e522adb4 |
 
 Only the declared metadata lists use the extended reversible identity encoding. All original scientific/unknown/recovery fields remain identical; whole-byte historical restoration is preserved. Functional saving117213B before these records. The earlier selector failure remains above. Actual partial clone/pull at18:06:23Z readb5dc8696d89bc8ef4cd0663b5be6dd03660521d8, rc0; full log and three unchanged rule hashes read immediately. Root and all three math agents lost runtime stores around18:06; completed returns stay completed, absent returns stay pending, and exact saved source reconstruction continues.
+
+### Nineteen-schema completion; conservative RET77 publication
+
+Pure validator b8e695133e2f4fc13077daacb691a83316d11fe3 (12711B, SHA256 0ecda3e7a08fbfd6d765853f00ce41300f635c48e46b879245c9d8e90c77bc21) ran every original budget at frozen main5faa54b4ecd4dabe7c1029b2e9bd8e97a930e2d9. Run48141624575/job147745096474 completed naturally:19 schemas,26 malformed-input rejections,155825 new whole bytes/198 rows, all previous17 whole documents, all original archives and Python modes. The complete source censuses covered10712/10756/10845 paths at their three immutable snapshots, with17/14/13 original search terms; union10833 small source objects143617742B over32313 paths.
+
+The first job log unexpectedly totaled122073B (SHA25603cf1a8d297c429cb6037a8b529eb1d9203d92580304bccf32a66c643d06054a). It exceeded the rule's100KB reading limit; it was not fetched again or split for reading. Read-only recovery workflow e704c184326973f178299a5798932740f37052f5, run48143789884/job147752677745, processed that original log natively and emitted a14619B small log. Its full receipt was read. It restored all352 original matching source lines from203 complete sources, each below100000B, without changing or repeating the completed original budgets. Every one of the12 specific RET50/RET77 terms had zero hits; only the generic RET50 field source_records had matches. This does not establish that all RET50 generic consumers are harmless, so RET50 remains unchanged.
+
+Root independently restored both new candidates to all155825 preceding bytes, checked all198 rows and four malformed-input guards, and matched all three native output byte counts and Git identities. The ordinary historical review reader778065339e30f445f2cc3fa5547010305d3847b1 already calls restoreInlineReview before decoding its nested closed_file_review_tables. Its complete2220B source was read. All six RET77-specific consumer terms had zero matches in the entire10845-source audit. Only RET77 and the expanded reader are now published:
+
+| Path | Before/after bytes | New Git blob |
+|---|---:|---|
+| computations/legacy-finite-warm-screens-retention-77-source-input-registry.json | 74148/39019 | 62807ab4e1cd6ce9cd3b563a665349802a22b3a6 |
+| scripts/restore_inline_review_identity_columns.mjs | 9130/9721 | e5548d74aaf5b3ac9e46ace424a819af48ff6394 |
+
+Reader commit aef47253f210c8c337a6a89610c6e1a713b28a34 preceded index commit3c2cbf17c1415020ca19f859d76a8933d40f1cb4. The codec is byte-identical; only exact whole-document locks were appended. An unused RET50 lock accepts no changed RET50 representation. Net functional saving is34538B, excluding the deferred RET50 candidate and documentation. Every scientific input/unknown field and prior recovery layer is preserved.
+
+Actual partial clone/pull--rebase in run48143789884/job147752173320 returned0 at2026-12-08T19:35:51Z, head0714fe7e8d9ba0f2e6f4f2cba7d7447f08d71aba. Full small log read; root/topic/definition remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Another V8 reset at19:31 lost live stores; completed returns were retained by their immutable source identities and receipts, with no inferred missing return.
