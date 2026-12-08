@@ -288,3 +288,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证固定有限Galois域M（只在2/3分歧）同时承载全部原divisor genus2 twists的完整二下降：P_d与P_d+T的全向量分别(1,y_d,y_d,y_d,y_d)和(1,x_d,x_d,x_d,x_d)，任半点域精确M√sf(y_d)、M√sf(x_d)。真pole平方类在固定H¹(M,J[2])/Sel₂(J/M)中单射保留，span秩等于真实x_d/y_d估值矩阵rank且≥# {r≥5:r|N}。固定Selmer无法自动吸收变化twist点；没有任大支撑或原half存在性上界。
 核验：根7334字符全文核；Schaefer corrected1998 §2.2 Prop2.2/Th2.3原文及证明直接读，五根奇数分裂确保H1真单射，任半点同核与好约化局部未歧条件完整独立核。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-all-original-depths-and-the-first-dyadic-pole-stratum.md完整证明及五表同步。
+已证任意非CM原E/Q全部异常深度积有效P(E)≤C₀(6DU)^C₁ T^(1/(4+c))，c>0绝对；非整平方分母时T只取最浅v₂极点层，否则T=1，所有深pole不计。整组CM合并、真实低2^b格、m₀=cU的多项式均匀短和与同一residue严格Vinogradov给全量词；θ→δ→α→A依次固定，大T用严格界、小T用粗Chebotarev吸收入6DU，含p|U。D/U/T仍任大，未给绝对Serre界。
+核验：根14371字符及旧sameCM§4完整接口全读；严格823cc§3的θ先选、δ=θ/24、m₀≤T^α与logU/(θlogX)条件独立核，原作者再次逐字独审确认无循环或群数损失。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

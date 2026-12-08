@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2118-all-original-depths-and-the-first-dyadic-pole-stratum**（已证明）：[完整证明](results/R2118-all-original-depths-and-the-first-dyadic-pole-stratum.md)。已证任意非CM原E/Q全部异常深度积有效P(E)≤C₀(6DU)^C₁ T^(1/(4+c))，c>0绝对；非整平方分母时T只取最浅v₂极点层，否则T=1，所有深pole不计。整组CM合并、真实低2^b格、m₀=cU的多项式均匀短和与同一residue严格Vinogradov给全量词；θ→δ→α→A依次固定，大T用严格界、小T用粗Chebotarev吸收入6DU，含p|U。D/U/T仍任大，未给绝对Serre界。
+
 - **R2117-a-fixed-field-for-both-exact-halving-classes**（已证明）：[完整证明](results/R2117-a-fixed-field-for-both-exact-halving-classes.md)。已证固定有限Galois域M（只在2/3分歧）同时承载全部原divisor genus2 twists的完整二下降：P_d与P_d+T的全向量分别(1,y_d,y_d,y_d,y_d)和(1,x_d,x_d,x_d,x_d)，任半点域精确M√sf(y_d)、M√sf(x_d)。真pole平方类在固定H¹(M,J[2])/Sel₂(J/M)中单射保留，span秩等于真实x_d/y_d估值矩阵rank且≥# {r≥5:r|N}。固定Selmer无法自动吸收变化twist点；没有任大支撑或原half存在性上界。
 
 - **R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer**（已证明）：[完整证明](results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md)。已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
