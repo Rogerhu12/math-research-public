@@ -25,6 +25,63 @@ def select_pair(w):
     return best
 
 
+def procrustes(first,last,w):
+    bx=w@first;by=w@last
+    a=first-bx;b=last-by
+    U,c,Vt=np.linalg.svd((a*w[:,None]).T@b)
+    Q=U@Vt;res=b-a@Q
+    val=np.sqrt(max(0.,float(w@(res*res).sum(axis=1))))
+    return val,res,Q,c
+
+
+def macro_witness(m):
+    from scipy.optimize import minimize_scalar, minimize
+    first=m.X[0,:,0];last=m.X[-1,:,0];n=len(first)
+    w=np.zeros(n);w[:2]=.5
+    def exact_score(w):return procrustes(first,last,w)[0]
+    for _ in range(75):
+        cur,res,_,_=procrustes(first,last,w)
+        i=np.argmax((res*res).sum(axis=1))
+        v=-w.copy();v[i]+=1
+        step=minimize_scalar(lambda h:-exact_score(w+h*v),bounds=(0.,1.),method='bounded',
+                             options={'xatol':2.e-8}).x
+        nxt=w+step*v
+        if exact_score(nxt)<cur+2.e-9:break
+        w=nxt
+    active=np.argsort(-w)[:12]
+    start=w[active]/sum(w[active])
+    def local(v):
+        m0,res,_,_=procrustes(first[active],last[active],v)
+        return -m0*m0,-(res*res).sum(axis=1)
+    sol=minimize(local,start,jac=True,bounds=[(0.,1.)]*len(active),
+                 constraints=[{'type':'eq','fun':lambda v:v.sum()-1,'jac':lambda v:np.ones(len(v))}],
+                 method='SLSQP',options={'ftol':1.e-12,'maxiter':100})
+    trial=np.maximum(0,sol.x) if sol.success else start
+    trial=trial/trial.sum()
+    if local(trial)[0]>local(start)[0]:trial=start
+    denom=2**26;ideal=denom*trial;count=np.floor(ideal).astype(int)
+    count[np.argsort(-(ideal-count))[:denom-count.sum()]]+=1
+    weights=np.zeros(n);weights[active]=count/denom
+    val,res,Q,c=procrustes(first,last,weights)
+    pair=abs(np.linalg.norm(last[0]-last[1])-np.linalg.norm(first[0]-first[1]))/2
+    m.macro_weights=weights;m.use_procrustes=bool(val>pair+1.e-5 and c[-1]>1.e-6*c[0])
+    m.macro_load=(weights[:,None]*res/max(val,1e-16),Q)
+    reflected=last@np.diag([-1.,1.,1.])+np.array([1.5,-.75,.125])
+    if abs(procrustes(first,reflected,weights)[0]-val)>1.e-10:
+        raise ArithmeticError('reflection branch or translation was not eliminated')
+    fd=None
+    if m.use_procrustes:
+        rng=np.random.default_rng(63187);v0=rng.normal(size=first.shape);v1=rng.normal(size=last.shape)
+        ds=3.e-5
+        numerical=(procrustes(first+ds*v0,last+ds*v1,weights)[0]
+                   -procrustes(first-ds*v0,last-ds*v1,weights)[0])/(2*ds)
+        stated=np.sum(m.macro_load[0]*(v1-v0@Q));fd=float(abs(numerical-stated))
+        if fd>2.e-6:raise ArithmeticError(('full current O3 physical row',fd))
+    return dict(stations=[int(k) for k in active[count>0]],numerators=[int(k) for k in count[count>0]],
+                denominator=denom,weighted_macro=val,pair_macro=pair,singular_values=c.tolist(),
+                use_weighted_row=m.use_procrustes,world_gradient_central_error=fd)
+
+
 def curvature_frame(w):
     tang=w[:,1:3]; metric=tang@tang.swapaxes(-1,-2)
     normal=np.cross(tang[:,0],tang[:,1]); jac=np.linalg.norm(normal,axis=1)
@@ -121,10 +178,14 @@ def price(m,x,s):
     world,A=m.finite(x,s)
     if A is None:return None
     val=np.linalg.eigvalsh(A);g=np.array([base.joint.sample_geometry(w) for w in world])
+    weighted=procrustes(world[0,:,0],world[-1,:,0],m.macro_weights)[0]
+    pair_macro=float(abs(g[-1,3]-g[0,3])/2)
+    macro=max(weighted,pair_macro)
+    geo=max(0.,R/g[:,:2].min()-1,g[0,2]/D-1,1-macro/(.3*D))
     co,hh=m.parts(x);safe=1+np.minimum(hh[:,0],hh[:,2])*s-abs(hh[:,1])*s/np.sqrt(2)
     out=dict(alpha=s,log=float(abs(val).max()),rms=float(np.mean(val**2)**.5),
-             radius=float(g[:,:2].min()),diameter=float(g[0,2]),macro=float(abs(g[-1,3]-g[0,3])/2),
-             geo=float(base.geometry(g)),global_shared_correction_lower=float(safe.min()),
+             radius=float(g[:,:2].min()),diameter=float(g[0,2]),macro=float(macro),pair_macro=pair_macro,
+             weighted_all_O3=weighted,geo=float(geo),global_shared_correction_lower=float(safe.min()),
              active_log=list(map(int,np.unravel_index(abs(val).argmax(),val.shape))))
     return out,world
 
@@ -180,7 +241,7 @@ def main():
     x=data['registered_six'];g=data['common_target'];z=data['material'];t=data['phase']
     if len(t)!=49:raise ValueError(('missing physical time',len(t)))
     m=material.JetTensor(x,g,z,t)
-    fd=material.check(m)
+    fd=material.check(m);markers=macro_witness(m)
     checkpoint=Path("material-coordinate-progress.json")
     checkpoint.write_text(json.dumps(dict(start_rows=len(t)*len(z),finite_difference=fd),indent=2))
     active_forms=tangency_rows(m);dirs=[];names=[];ls=[];projection=[]
@@ -225,7 +286,12 @@ def main():
         if j in (0,48):
             v=w[0,0]-w[1,0];dmark.append(v@(C[0,0]-C[1,0])/np.linalg.norm(v))
     original=np.array(prices);ch=original[-1,3]-original[0,3]
-    A.append((np.sign(ch)*(dmark[0]-dmark[1])/(.6*D))[None]);B.append([abs(ch)/(.6*D)-1])
+    if m.use_procrustes:
+        load,Q=m.macro_load
+        der=np.einsum('pd,pdv->v',load,full[-1,:,0])-np.einsum('pd,pdv->v',load@Q.T,full[0,:,0])
+        A.append((-der/(.3*D))[None]);B.append([markers['weighted_macro']/(.3*D)-1])
+    else:
+        A.append((np.sign(ch)*(dmark[0]-dmark[1])/(.6*D))[None]);B.append([abs(ch)/(.6*D)-1])
     p0=price(m,np.zeros(m.nvars),0)[0]
     clips=np.r_[np.full(m.nd,.08),np.full(m.nvars-m.nd,.09)]
     sol,stats=solve_cones(m,dirs,logdirs,np.vstack(A),np.concatenate(B),p0['log'],p0['geo'],clips,focal_rows,focal_rhs)
@@ -241,11 +307,11 @@ def main():
         if best is None or score<bestscore:
             best=rec;bestscore=score;co,hh=m.parts(s*v)
             payload=dict(accepted_world_six=Y,physical_material_coefficients=co,shared_metric_coefficients=hh)
-    out=dict(baseline=p0,accepted=best,trials=trials,fd=fd,cone=stats,normal_equations=ls,contact_projection=projection,shape=m.shape,
+    out=dict(baseline=p0,weighted_markers=markers,accepted=best,trials=trials,fd=fd,cone=stats,normal_equations=ls,contact_projection=projection,shape=m.shape,
              focal_fd_max=max(focal_checks),focal_fd_checks=len(focal_checks),
              common_metric_shape=m.hshape,directions=names,active_controls=int(m.nvars),world_controls=int(m.nd))
     np.savez_compressed('true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz',
-                        **payload,proposed=v,phase=t,material=z,normal_equation_reduced_solution=sol)
+                        **payload,proposed=v,phase=t,material=z,normal_equation_reduced_solution=sol,real_macro_weights=m.macro_weights)
     Path('full-matrix-normal-equation-material-coordinate-torus-step.json').write_text(json.dumps(out,indent=2))
     print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
 
