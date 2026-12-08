@@ -193,3 +193,24 @@ run47761635857/attempt36/job147164488486，公开及私库实际pull于02:50:47.
 [纯读440](parameters/read_H040_soft_free270_original_trial_and_fine_gram_field_after_the_440_continuation_4f20805d_job.json)沿用8825 B/7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832的原425读取器，参数1639 B/01732c1991407fd6dd3939e387086f80571ce0aa5f9ab9f1282154ce3b1252c1绑定本次实际ZIP及原440 job/source。检查完整原frame成员、旧接受前缀、原试点和材料块游标，只读原数值。本批也是43目录准备和发布兼容的真实核验，不预报成功。
 
 03:25终端恢复，原函数缓存失效；已从454与335固定提交重新整读checkpoint，并独立核字节、SHA256与Git blob，随后按454签名恢复五文档和代码。未发布的455补丁重建后计划及恢复器SHA与失效前完全一致。现有两本地main仍旧，工作区磁盘紧，继续使用可用API与CI并准备在临时盘同步；没有丢失已发布科学结果。
+
+
+## 456：455真实场、453精确矩阵及H6主源诊断
+
+455实际run47979009406/job147183550677/source f9f5ea9b081c66ff0b4b933a3be681089ca857cd，纯读和发布均成功，原件固定64860ce5c18400b2957a5397d2efd821e0a39315。实际24722 B／SHA256 `93fa963425fd5860466d9167888d0beb2809fb4756ab7dac4e6ad447ff4a5634`，恢复9761 B／`2305e232d9905d7944d6f6ad7f35338be5eb34716d3dc5f613854edcb06edf5c`。[实际原件](results/runs/47979009406/extension-1-read-H040-soft-free270-original-trial-and-fine-Gram-field-after440/output/actual_held_curvature_field_and_fine_gram_search_registration.json)
+
+H040软指／自由270°原一受理步是当前两步的精确前缀，原i1缩步已完。现x=b7ee6d21…，2457物理／2453允许方向，主余力.014065823961968702，未驻；膜／弯／总势分别.0008604445138496703／.036662108466544295／.04239381340685364 J，每指2.201075575033184／2.201075575065873 N，幅比.7401544421265883。当前i2第一细自然Gram整步1630/2218，余588；trial x=d5c61172…，delta=42a7165f…。这些为未驻迭代响应，无新独立源或物理面峰。[456物理接续](parameters/H040_soft_free270_curvature_direction_continue_two_accepted_steps_and_1630_trial_tiles_4f20805d_job.json)只更新continued_archive/receipt/restore三项，原425源码、原marker、步接受准则和数值门不改。
+
+H060固定／自由80°的452 job147172464222在03:20:20 UTC退出。原模型、约束A、W、H0及当前x/d/g身份已通过；失败行是高阶积分次数为零、投影数组原始哈希相等、总势差<1e-12 J、ctrl.allowed四条件的原复合检查。因为原输出未逐项保存，不能推断其中哪项失败。当前434的一步8192驻定结果保留；本次新增8192／独立源积分、求解、面网均为0，4096游标仍3040/4436。原ZIP16131272538为151931 B／`94af31a3219c26eba55fdb7a48d95cf8529055ec3e4b34b957083e803339ae37`。
+
+[456诊断](parameters/read_H060_fixed_free80_primary_8192_replay_checks_before_independent_tiles_4f20805d_job.json)使用原452参数及20236 B源，6937 B包装器只在原检查前保存各条件、实际投影／总势／约束／反力与环境来源。原复合check逐字保留：失败如实记录，成功也立刻在独立积分前停止；不改判据，不积分8192，不求平衡。实际投影数组只入CI归档，JSON记录容器和原始数组哈希。现有2.048938%中面空间差的两端为同G5/4096积分峰.00312345466956与.00318879103590；新4197同源峰才能与旧4185比，96×512面峰不是同一量。
+
+453实际run47976631940/job147175569197/source2c24fb9f2ee87d4d940070bbbc7114ce142550d5，原件固定f00570f95d6cb0b1c40e1a0258795a0b4d716633：[17918 B预检](results/runs/47976631940/extension-1-read-H080-soft-sync90-signed-original-face-isolated-shell-models/output/H080_signed_i12_direction_and_isolated_projected_shell_model_preflight.json)，SHA256 `9002fa4461149035167a7c3d6fb3ded34f818339606f5a2b4fce52fdf2bb7068`。两个原入口均复用原639签名face、保留原窗口且新face次数0；W/A/H0/局部块/Gram与旧值相同。独立Zen、1线程、C/C布局且NPY_DISABLE_CPU_FEATURES未设时，P、保留块、细三列块与对称模型四哈希全中原432值；精确矩阵NPZ8590077 B／`b0bc3403df7397a393235b4529a2fdf27f4aaf77e0e661f2218074c231eced8f`只在ZIP16132088882。原i12方向、12步前缀及1979/2218块均验真，exact_old_projection_recovered=true。此结果只恢复续算条件，没有新平衡或积分；原446/450失败保留，也不能把差异原因单归于导入时机。
+
+455准备实际43目录恢复于03:34:23.6600771 UTC完成：7828件原文，537所需固定来源，当次26，数值重算0。452实际36目录也为7828／537／26／0。44目录只曾静态登记；活动phase-summary原件恢复后455发布成功，修复已实际验证。
+
+### R140、R141与停止回执原件
+
+[R140及H6原件接收](results/received_452_and_R140_actual_receipts_4f20805d/import.json)由2868 B脚本、1996 B签名参数直接从整ZIP抽取四份原JSON，字节/SHA均同；没有重新生成规则或原失败记录。R140双仓真实pull为03:22:53.058000／03:22:59.131198 UTC，三README均未变；该次发布仍受活动phase-summary指针问题阻断，455已修复。
+
+[R141原生实际回执](results/rules_refresh_native_R141_4f20805d.json)1548 B／`81dd837c69646f7bbb9d2560c3993961bc109455482a30549296dd18508211dd`，双仓main pull分别03:35:10.634774／03:36:40.632920 UTC。公开blob:none部分克隆、私库tree:0稀疏索引，沿用5128 B／b815923d…规则脚本；公开根、课题和私根README均未变。旧本地两份克隆未改。下一双仓实际pull须早于04:35:10 UTC，计划04:05。公开工程克隆03:45:10又实际pull并核README未变，不以此延长私库时限。

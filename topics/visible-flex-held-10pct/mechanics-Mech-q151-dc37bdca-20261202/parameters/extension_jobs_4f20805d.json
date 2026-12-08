@@ -1,19 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "455: read the actual440 H040 soft/free270 saved archive; preserve all accepted fields and material cursors, no new numerical integrations. Restore the still-active phase-summary publication registry to its exact immutable full body.",
+  "purpose": "456: continue the exact H040 soft/free270 two-step field and original 1630-tile trial; separately observe the unchanged H060 signed-primary replay check and stop before independent integration.",
   "jobs": [
     {
-      "name": "read-H040-soft-free270-original-trial-and-fine-Gram-field-after440",
-      "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+      "name": "H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles",
+      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_free270_original_trial_and_fine_gram_field_after_the_440_continuation_4f20805d.json",
-        "--plan-sha256",
-        "01732c1991407fd6dd3939e387086f80571ce0aa5f9ab9f1282154ce3b1252c1",
+        "--request",
+        "{task}/parameters/H040_soft_free270_curvature_direction_continue_two_accepted_steps_and_1630_trial_tiles_4f20805d.json",
+        "--request-sha256",
+        "cca13e14586e4e0a1e5bf5d48f6d3526d9af9642b2378db6f74ca88688ff27cc",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H060-primary-8192-replay-checks-before-independent-material-tiles",
+      "script": "read_H060_fixed_free80_primary_8192_replay_checks_before_independent_tiles_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.json",
+        "--plan-sha256",
+        "f294eda648416d0a7646fcbab439ec4146d15844d64d13b1e209f6131b67ed56",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

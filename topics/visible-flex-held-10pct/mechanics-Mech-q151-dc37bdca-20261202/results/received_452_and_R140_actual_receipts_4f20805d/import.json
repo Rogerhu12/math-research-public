@@ -1,0 +1,61 @@
+{
+  "schema": "q151-exact-small-json-artifact-import-v1",
+  "worker_sha256": "6ef5dfac7f25896f976d4783f1bdc76a48e2158b457bbebe2667e7f13d90dfad",
+  "request_sha256": "745826e5f328c6cd7dafcb1fbadea5278f755db5b1f12f34790039fedac77b0b",
+  "new_integrations": 0,
+  "new_equilibria": 0,
+  "inputs": [
+    {
+      "archive_id": 16132050429,
+      "archive_bytes": 4251,
+      "archive_sha256": "3c70c4b5199f9d0940c3efc20031cd4e62efcfcb5d7b66b70802ee28ce6fe9e0",
+      "archive_name": "q151-extension-47761635857-37-rules-refresh",
+      "run_id": 47761635857,
+      "job_id": 147179314203,
+      "source_commit": "7ea9545c36a9de02d7f6da17908ba7edac990bf7"
+    },
+    {
+      "archive_id": 16131272538,
+      "archive_bytes": 151931,
+      "archive_sha256": "94af31a3219c26eba55fdb7a48d95cf8529055ec3e4b34b957083e803339ae37",
+      "archive_name": "q151-extension-47975698215-1-H060-fixed-free80-finish-independent-sources-on-the-accepted-8192-field",
+      "run_id": 47975698215,
+      "job_id": 147172464222,
+      "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f"
+    }
+  ],
+  "members": [
+    {
+      "archive_id": 16132050429,
+      "member": "rules.json",
+      "bytes": 1548,
+      "sha256": "2d7d6edb622d1ca6d44f7b6756998e3279b621762757a802b3a283aae3a71d93",
+      "output": "R140_rules.json",
+      "git_blob": "3de949343800191449861687185b9e29ec792c4f"
+    },
+    {
+      "archive_id": 16131272538,
+      "member": "H060_fixed_free80_independent_material_sources_and_original_face.json",
+      "bytes": 3165,
+      "sha256": "610c190129328ee1d42e8af8f6e8521b23f5ac5d2064010b83b04a5da2357722",
+      "output": "H060_fixed_free80_independent_material_sources_and_original_face.json",
+      "git_blob": "b0834c9f829318649b0ddf02a345074f74137125"
+    },
+    {
+      "archive_id": 16131272538,
+      "member": "H060_fixed_free80_independent_source_origin.json",
+      "bytes": 962,
+      "sha256": "313d13672469398d66271e3c5b9dbe1338d76011dd2ed01d5621d167bd36c7ac",
+      "output": "H060_fixed_free80_independent_source_origin.json",
+      "git_blob": "9607b5e10a4ef2b15248ae422b40084d830faa9b"
+    },
+    {
+      "archive_id": 16131272538,
+      "member": "H060_single_field_postprocessing_stop.json",
+      "bytes": 2630,
+      "sha256": "c2176eaaa3429679c2d68565181c84a1ae8b6879ed3c62707549db85c96936f8",
+      "output": "H060_single_field_postprocessing_stop.json",
+      "git_blob": "7b48c8faa42253228f8cbd7e36799e7971478d80"
+    }
+  ]
+}

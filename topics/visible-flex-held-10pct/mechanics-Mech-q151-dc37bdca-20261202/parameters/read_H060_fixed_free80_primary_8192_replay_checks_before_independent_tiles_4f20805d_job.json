@@ -1,0 +1,18 @@
+{
+  "name": "read-H060-primary-8192-replay-checks-before-independent-material-tiles",
+  "script": "read_H060_fixed_free80_primary_8192_replay_checks_before_independent_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.json",
+    "--plan-sha256",
+    "f294eda648416d0a7646fcbab439ec4146d15844d64d13b1e209f6131b67ed56",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
