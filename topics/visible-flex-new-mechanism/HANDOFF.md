@@ -29,6 +29,9 @@ art **16128645964/291979753B/36a9ef27e8305220386f18c526542ee864e20ea16cb09ce04b7
 
 [真实H(k(α))与αV同步](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md) **343cef7f/c9109fef**：47973879947/J147166386498，直接取原02-05保存方向，0新锥。四全物场新算；前三仅新图反面拒，α=.0625全原门过，两J .5931127578/.5691991375；累计26 joint＋2 global（独立于九步支）。art **16130340435/252065024B/4a3e1509ebf9e0fe5ff8c03d2062c3d481528af366436c22e4a68c6433e1e108**，whole complete-actual-hard-offset-pressure-sphere-with-finite-focal-reserves.npz，参数latest-actual-hard-offset-physical-coefficients.npz，loads latest-actual-hard-offset-world-load-{0,1}.npz。**计数勘误：四次H参数值是旧目标03–06重求；未重跑旧锥/父PDE，不能称0旧硬目标。** 下一如需同H取原工件真偏移，勿重复这四全试步。
 
+
+新 **47979718485/J147185780657** 从实际9 global父联合六真硬形＋软列；源c0fd664a/d146719f、触e5060a3a、host68d1e8b9。切线焦锥只提方向，接受逐次重求真实H并以实际全δF再付原全部门；显式原六参数界/信赖域，旧八目标参数命中则跳过重复硬求。旧父PDE不重做。
+
 ### 真C²盘严格几何后求共同g
 
 [实际第25步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)6bf3a135/a97163a4：47971672684只1全步/1新点，212482站几何缺7.06e−16，κ1.0600566519、r.943、D9.40635181、内焦min.000308355。全真C²六迹/精确开平领/弱座/物面过，**仅有限几何**。
