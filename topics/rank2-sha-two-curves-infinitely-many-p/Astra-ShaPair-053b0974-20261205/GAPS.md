@@ -50,6 +50,6 @@ a7e31c9f 的 R1（5faba099cfa03ac6d63d4d83bb8311426872a8da）在普通 $p$ 算�
 
 ## 原CM lift与两种真实乘法奇异类
 
-本批至第68篇已依序登记；第69–69篇为已写出的完整稿，继续依序提交。原非消失前件仍未证明，两个目标均未完成。
+本批至第69篇已依序登记；本清单列出的完整稿均已登记。原非消失前件仍未证明，两个目标均未完成。
 
 第68的可变canonical framing和高tame导同旧角色projector可取单位，整个trace仍可因原低导类为零而消失。它没有取消原conductor-one读数的非消失前件。第69在同短ray构造两实际Hilbert90奇异类，到了 $F_3$ 可只在一个q-place奇异；但原通常椭圆Selmer的finite像恰对角，usual-outside-two-q的singular像恰反对角。次数已是1，乘法系数仍不是原 $E_d[p]$。后续必须给真实系数连接并付全部usual局部条件，或改用原点的真Weil单位/Serre对偶读数；不将可变lift或p-relaxed class当原题完成。

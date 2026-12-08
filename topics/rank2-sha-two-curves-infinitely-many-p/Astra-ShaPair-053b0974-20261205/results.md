@@ -43,3 +43,9 @@
 第68：在指定SS盘，真实canonical framing模 $p^{a+1}$ 穷尽原Kummer $W/p^a$；保原旧 $\chi_0$ 的真 $\Delta$ projector在高 $\ell$ 导塔亦满值，理性稳定子恰 $C_2^3$。全trace仍等于原低导值乘Hecke球多项式，未证明原conductor-one非零。
 
 [完整证明](results/R57-sixty-eighth-supplement-canonical-framings-and-the-old-character-in-the-tame-tower.md)。
+
+## R57.69
+
+第69：Gaussian与 $\sqrt{-3}$ 两真CM/Hilbert90构造给同Pell量的两独立乘法singular列；原曲线在 $\mathbf Q(\sqrt3)$ 通常Selmer局部像恰对角，双q-relaxed singular像恰反对角。已证真实one-sided乘法类不能直接成为通常椭圆类，原非消失仍缺。
+
+[完整证明](results/R57-sixty-ninth-supplement-one-sided-singular-classes-from-the-two-original-cm-lifts-of-the-pell-units.md)。
