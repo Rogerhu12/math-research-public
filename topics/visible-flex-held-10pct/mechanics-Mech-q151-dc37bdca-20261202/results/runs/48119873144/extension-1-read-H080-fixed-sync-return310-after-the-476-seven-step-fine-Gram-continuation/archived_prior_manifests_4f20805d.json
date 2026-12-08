@@ -1,0 +1,8 @@
+{
+  "source_commit": "223b79523507aec24b0432849ad99199c01a8273",
+  "retained_current_manifest": "results/runs/48119873144/extension-1-read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199834032,
+  "registry_sha256": "d8c04c80affceb7553f33933448b2abd60ee26abaf8bbcb6fc9ec17a01a49a8f"
+}
