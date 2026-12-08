@@ -391,3 +391,10 @@
 第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。
 
 [完整证明](proofs/R57-one-hundred-thirty-second-supplement-a-common-quadratic-quotient-and-the-full-spectrum-of-the-original-tests.md)。
+
+
+## 第133补篇：原二阶Mellin矩与两个Robert函数的实际代数换元
+
+第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。
+
+[完整证明](proofs/R57-one-hundred-thirty-third-supplement-the-original-quadratic-mellin-moment-under-the-robert-change.md)。

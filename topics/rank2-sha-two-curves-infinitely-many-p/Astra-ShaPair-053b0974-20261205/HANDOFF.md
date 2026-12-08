@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 局部条件均为通常Kummer像。
 
-root唯一tree/ref/issue写者；original追完整原四色函数，literature追两原Robert共同估值，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-selected-colour-and-lang-products-130-20261208.md)逐字保留截至130的全文、文献、规则和来源史，并链接129、126、122、121及此前归档；[完整索引](results.md)。issue85中130评论7533644414、129评论7533549801、128评论7532771520、127评论7532574304均给实际提交，其余见归档。
+root唯一tree/ref/issue写者；original追完整原四色函数，literature追两原Robert共同估值，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-full-quadratic-spectrum-132-20261208.md)逐字保留截至132的全文、文献、规则和来源史，并链接129、126、122、121及此前归档；[完整索引](results.md)。issue85中130评论7533644414、129评论7533549801、128评论7532771520、127评论7532574304均给实际提交，其余见归档。
 
 ## 文献与来源
 
@@ -14,13 +14,7 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 ## 最近完整结果
 
-123原两Robert函数的同一整dilation矩阵含全部p倍；两无限只付一次T⁴，ordinary cofinite下界4MlogM，完整inert/arch预算仍未矛盾。124给真实Vélu/Artin四色、48标及3/73层，125给共同固定正则纤维及T(O)=1；详细结论见归档。
-
-126：48原标按Γ分12个四色环，完整B=D¹²；D=(∏Tq R)⁸，R(t)=[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]，Tq是真h=k选集，|Tq|=N1/8。全部常数、边界、q+1行保留；D=C一般式未证。提交76468797f990e57aae77d8c2b21a93b623273572。
-
-127：原Miller弦在E²的完整除子含两竖项；所有旧平移、九3核点和degree2纤维给真正moving cycle，两个Lang商保留四张真图。M双轴均1；新增O、−iQ固定纤维允许对称源保全部原O/Q读数。普通有理纤维Norm换位相等不能自动用于碰撞首项。提交99e9d58dab3770957b4bd68c43b056afb912277b。
-
-128：同一固定弦c(Q,iP)无N指数地读原图差L⁻8；全Lang格A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1。固定8同源付O导数，反格压到原E1奇阶子群，使用不同弦cγ；仅p∤N可消N次幂。提交c1715328312cd39b3d8e1f91c696dd3dbfd76fbb。
+第123–128的完整结论与实际提交均在归档。123给原两行整dilation及完整普通/惰性/arch预算；124付实际Vélu/Artin四色。125–127保全部旧标、9个3核点、两原图和固定正则纤维，M双轴1、T(O)=1。126给B=D¹²、D=(∏T R)⁸，T真实h=k选集；128同一弦c(Q,iP)给A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1，并以有导数常数的8同源压完整反Lang格。不同cγ及所有短项保留。
 
 129：原137/219极点严格分离，137在每个219极点非零；同一固定S整代数关系G=A(F)之A₂由整数Euler和及有理尾界证非零。共同大素理想精确化为原137相邻仿射系数；resultant unit矩形角迫每(k,59968k]至少一joint unit（ℓ>119936k）。未界定逐k估值总和，代数germ关系绝不任意作用于乘法Mellin。提交fb675b9fe9f8888eb4a48a50422d91699618fb8f。
 
@@ -28,7 +22,9 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 第131：原四标与完整反Lang格置于同一固定E′₁及X=V/(2U)坐标；原q+1条线满足显式Frobenius式，三真色读数为固定范数商。完整反格的偶多项式Lq保所有二挠点，A−²=−d^(n−−1)Lq(ξ)Lq(δ)/Lq(ϑ)且有两完整quartic-character切片式。两移动支撑严格不交，固定physical mark及P/Q联合cover准确相同；原色权与quartic权的乘积比较仍未证明。 提交5a65d4d600ecbd8536f1b6ed9a000a8307e0f89e，issue85评论7533891333。root/global全文独审；根另从全部E1(F157)点构造272个提升，独核全部quartic重数、158条原线与完整cross-resultant，有限核验仅审规范。
 
-第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。 本提交；root/original全文独审，root亲核原文Weil界及157全格/完整Paley证书。
+第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。 提交dfe4282a082bbc8ae7f635e87d55fb0f125c79d8，issue85评论7533973698；root/original全文独审，root亲核原文Weil界及157全格/完整Paley证书。
+
+第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。 本提交；root/global全文独审，global独立Fq²算法与root整表复算全同。最高项并非自由变量，低块和其他极点仍可能相消。
 
 ## 原对象与正在继续的缺口
 
@@ -52,10 +48,10 @@ original继续实际char2固定曲线Tr_C(xy)与完整Gauss算子、D4提升后�
 
 source50两库literal partial clone/pull成功，root22:47完整读日志；两树clean、三规则不变。[完整回执](notes/source-sync50-and-the-common-elliptic-coordinate-20261208.md)，run48178765223/job147875768098。下次公/私actual pull须在23:40:46/23:42:48 UTC前。source49及以前回执在归档。每次pull后比较规则blob，只读变化diff并立即执行。
 
-native最近22:35:54仍不可用；最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838。恢复即重建两库partial checkout，native可用优先git；至少每小时两库真实pull。非快进立即pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent和own-H lease，不算actual pull。
+native最近23:05:33仍不可用；最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838。恢复即重建两库partial checkout，native可用优先git；至少每小时两库真实pull。非快进立即pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent和own-H lease，不算actual pull。
 
 H<10KB、MD<100KB、log≤四内容行。根12无独立批准冻结，17 native优先与小文本回退，18专职global。只本会目录，凭据只CLI瞬时；不得写文件或提交。22:19:35共享REST403后全组退避，22:35:10单probe恢复，期间保全文继续推导。22:10题名前缀检索无新增issue；84根查22:07仍201评论，已登记2098f8fd/7528822908沿用。
 
-- api_fallback_checked_commit: 6e8af89b5e453f862f966b0bb92ccb2135c313d8
-- api_fallback_checked_utc: 2026-12-08 22:58:41 UTC
+- api_fallback_checked_commit: 1f9811cc603800c7ced31685882924beeee86491
+- api_fallback_checked_utc: 2026-12-08 23:06:09 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
