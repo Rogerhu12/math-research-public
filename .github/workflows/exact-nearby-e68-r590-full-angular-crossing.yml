@@ -1,0 +1,42 @@
+name: Full P46 annular multiplier crossing for all input vectors
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r590-full-angular-crossing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  angular-leakage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Actual pull and both rule identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47935483154
+          artifact-ids: 16112727462,16111891905,16110369450,16110159646
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/leak
+      - name: Bound the whole multiplier crossing on each closed coefficient-clock interval
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          python topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R590-full-angular-crossing.py "$RUNNER_TEMP/leak"
