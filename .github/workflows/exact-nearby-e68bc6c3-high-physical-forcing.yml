@@ -1,0 +1,96 @@
+name: Physical high forcing on the eight fixed meridians
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-high-physical-forcing.yml']
+permissions:
+  contents: read
+  actions: read
+env:
+  NOTES: topics/visible-flex-exact-nearby/notes
+jobs:
+  project:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes
+          sparse-checkout-cone-mode: false
+      - name: Check current research rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date --utc --iso-8601=ns
+          git rev-parse HEAD
+          a=$(git rev-parse HEAD:README.md)
+          b=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+          echo "$a $b"
+          test "$a" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$b" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: 16097253299
+          github-token: ${{ github.token }}
+          path: physical-input
+      - name: Integrate new high Fourier moments on the physical circle
+        env:
+          SHARD: ${{ matrix.part }}
+        run: |
+          src=$(find physical-input -name meta.json -print -quit)
+          test -n "$src"
+          mkdir moments
+          node --max-old-space-size=5520 "$NOTES/2026-12-08-e68bc6c3-R596-high-material-forcing.mjs" "$(dirname "$src")" moments "$SHARD" 16
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-high-force-${{ matrix.part }}-${{ github.run_id }}
+          path: moments/
+          retention-days: 1
+          if-no-files-found: error
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    needs: project
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-high-force-*-${{ github.run_id }}
+          path: data/moments
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16123517192
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          path: data/trace
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: real-meridian-trial-interiors-*-47962796091
+          run-id: 47962796091
+          github-token: ${{ github.token }}
+          path: data/interior
+      - run: python "$NOTES/r508_physical_material_integral/r596_reference_force_on_waves.py" data
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-test-energy-${{ github.run_id }}
+          path: physical-test-energy.npz
+          retention-days: 1
+          if-no-files-found: error
