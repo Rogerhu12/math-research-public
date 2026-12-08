@@ -43,3 +43,20 @@ The same ordinary-history receipt operation preserves three more old whitespace 
 |2026-11-28-legacy-native-metadata-whitespace-tenth.json|86645|7dc5cabdd383783079bcf373bd41903eb87125a7|52fd82fa664321a92384580839ae93a5ba9e51c67efbe48b76247697f336f039|26bfae4ac4af010cc62f67926b3c9a67fcbb7605|
 
 The three short receipts save269691 current-tree bytes. Their original aggregate byte counts were checked against the sum of all literal entry sizes. This bookkeeping does not rerun a scientific computation or remove any source, continuous input, mathematical output, or current bank.
+
+
+## 2026-12-08 13:26 UTC — two further historical formatting audits
+
+The following files are historical whitespace-operation enumerations. Their 256 audited data manifests remain untouched. This operation changes only the two audit enumerations to compact restoration receipts, under the same ordinary-history retention rule as the previous batches.
+
+Restore either complete audit with:
+```sh
+git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME
+```
+
+| Filename | Original bytes | Original Git blob | Original SHA256 | Receipt commit | Receipt bytes |
+|---|---:|---|---|---|---:|
+|2026-11-28-legacy-native-metadata-whitespace-ninth.json|69521|e51eb15056fd14d42a5b5544b425039ce183a00c|97dacd0d08021c4c74b4dbfb95726a3a74270db253e5c67b30322138d2d862cd|6a27d8a16f160587e20ec0e43a30ae4c5b97f67d|2161|
+|2026-11-28-legacy-native-metadata-whitespace-eighth.json|69502|b02e3f7f4a67ae165e9692decf75e7ffdbc67cdd|00044d5d95f6bd7000ad5a89837055082351caaef6d35b7ae3a8ade9ac27ed68|073c77a078c66a2fd703119df9c05201dbc243c1|2164|
+
+The actual current blobs were checked against these originals immediately before the two writes. The audit headers, original operation parameters, exact file counts and byte totals are retained in each receipt; the immutable complete audit retains every individual path and both hashes. Net tree reduction before this index entry is 134698 bytes. No mathematical source, input object, bank or conclusion is removed. Consumers of the old full enumeration must restore it, rather than interpret the short receipt as an input table.
