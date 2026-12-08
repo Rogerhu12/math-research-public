@@ -308,3 +308,10 @@ BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：
 完整Gaussian Cartan商上的真原双角截面与固定旧插值β、a₀给逐点CM选择器Λ；除指定旧cusp c₀外所有留数为0。原数精确为4W=nw₀ Tr CT(βAΛ E4²/E6)，其上仅一个算术cusp，扩域L₀(ζ_n)/L₀。给出全整Tate公式与有限Laurent截止。两独立局部定向之差首系数为8h_*²[f(ζ_n)−f(ζ_n^κ)]的单位；同真角相配首迹为Σj(n−j)J_s(1+iMj)J_ell(1+iMj)。该系数可能零，且其指数e₀<0，不能替代所需常数项；原CT非消失未证。
 
 [完整证明与附录](results/R57-thirtieth-supplement-a-fixed-weight-modular-trace-of-the-two-original-tame-angles.md)；[范围说明](notes/the-single-arithmetic-cusp-for-the-original-angles-20261208.md)。
+
+
+### R57第三十三：各signed线的全深构造与原三点通常Selmer类
+
+同一原dyadic线、任p^a及每个weak q=−1符号，definite honest eigenspace自由秩1、indefinite恰一个E₁[p^a]。两向构造以C–D原gradient与DT Ihara给本原；w在node差上=−W_q，Frob两等维线将Thorne normalization上界收紧为1，非套粗倍数。实际CM torsor的F̃²差逐标给第二互反，与第25奇异互反同原χ₀。三支持真实类属于原两usual Sel_m；3:0时全零，2:1时仅minority曲线可活，且在唯一matching支点strict。它非零恰可另选第四weak素读成同阶原λ，故两primary有限，unit则皆0；这些真实三点类在无穷p非零仍未证。
+
+[完整证明](results/R57-thirty-third-supplement-the-signed-eigenspaces-and-original-genus-divisor.md)；[归先与实际同步回执](notes/the-actual-three-prime-selmer-class-and-source-sync25-20261208.md)。
