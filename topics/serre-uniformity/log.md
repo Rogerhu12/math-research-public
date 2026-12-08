@@ -265,3 +265,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。
 核验：10814源87b569e8 root/height全文独审；Ghadermarzi Th1.2/(2.3)/Lem2.3/4.2–4.4及V–Y Th1.2/1.3原文直接核，原R非挠与joint Kummer完整依赖已读；r=a好约化、2处形式群、所有数值裕量另核。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families.md完整证明及五表同步。
+四个真正X_A(6)的rank1母族上给固定s=1657,98377,601,139729的非零原contact Brauer类；对同一指标n的±23/±7/±23/±17同余类，实际F_n与指定A反迹，且v_s(U)=1+v_s(n−δ)，H真歧恰v_s(n−δ)偶、条件密度s/(s+1)。全部twist的6d支持已付，四固定EDS这些prime-index类的完幂项有限；不排任意别的CM参考。
+核验：15288源b330d2 root/height全文并各跑BigInt；root另以有理点精确倍法核q²四行、真实分母非平方及TG深1；Silverman8(a)/ERS0.1原文直接读。非零H量词与同参考反迹、固定指数有限分别保留。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -4,13 +4,13 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生12:01仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生12:29仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
 
 ## 最新已核与当前推进
 
 正式并immutable全文核同：allcontent84db9fee、ray/Selmer43672ec7、uniformizer2a992154及norm扩充99631a93（9611b798）；one/two-pole3e0edee1；全T4057df79；actual C至多一residual pole065d92ac（cc7747c8）；37-smooth018399b2（aa8899a5）；Arai绝对pole-loss有限集b95ce69f（b474f55f）；双有向CM接触/共同projective Frob175ece9c6d0d345f4b0dc08608ed5fd1e2785873（ceaf4822bbdc0a5a5b3eadfd0197436424db9798）。更早fullN/allr/fullp/full2/full3/normalbase与其他结论沿results档案，禁止重计。
 
-11:21–11:32 GitHub403已恢复，native12:01仍不可用。11:56与12:03两次ref UNKNOWN候选均核未落main，每次立即actual pull后fresh重建，现无待处理失败。最近公12:04:04/私12:04:10实际pull，三README原blob无变；具体head本页回执。下次最迟13:04:04 UTC actual pull并核README差异。results旧93,417 bytes逐字档案results-archive-2026-12-08-before-absolutepole.md已不可变02429be6核同。
+11:21–11:32 GitHub403已恢复，native12:29再次实测仍不可用。11:56与12:03两次ref UNKNOWN候选均核未落main，每次立即actual pull后fresh重建，现无待处理失败。最近公12:04:04/私12:04:10实际pull，三README原blob无变；具体head本页回执。下次最迟13:04:04 UTC actual pull并核README差异。results旧93,417 bytes逐字档案results-archive-2026-12-08-before-absolutepole.md已不可变02429be6核同。
 
 root独占formal/五表；代理HOLD main可冻源。global继续同一原S的primitive-EDS兼容pole及单p出口；height核统一辅助r降层只保留r不整除pole阶的支持，并对照旧R1931/R1297/R2004避免重复；kummer核实际2-label的接触槽及真level6母族四个局部证书。已登记双倍层16508、Raynaud/Hattori/Arai/BC主文献都已root直接读，不以中间conditional gate重复计结论。
 
@@ -21,6 +21,19 @@ root独占formal/五表；代理HOLD main可冻源。global继续同一原S的pr
 **R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j**（已证明）：[完整证明](results/R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j.md)。整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。
 
 核验：10814源87b569e8 root/height全文独审；Ghadermarzi Th1.2/(2.3)/Lem2.3/4.2–4.4及V–Y Th1.2/1.3原文直接核，原R非挠与joint Kummer完整依赖已读；r=a好约化、2处形式群、所有数值裕量另核。
+
+
+本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：sixfamilies
+
+**R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families**（已证明）：[完整证明](results/R2119-nonzero-contact-brauer-classes-on-four-genuine-level-six-families.md)。四个真正X_A(6)的rank1母族上给固定s=1657,98377,601,139729的非零原contact Brauer类；对同一指标n的±23/±7/±23/±17同余类，实际F_n与指定A反迹，且v_s(U)=1+v_s(n−δ)，H真歧恰v_s(n−δ)偶、条件密度s/(s+1)。全部twist的6d支持已付，四固定EDS这些prime-index类的完幂项有限；不排任意别的CM参考。
+
+核验：15288源b330d2 root/height全文并各跑BigInt；root另以有理点精确倍法核q²四行、真实分母非平方及TG深1；Silverman8(a)/ERS0.1原文直接读。非零H量词与同参考反迹、固定指数有限分别保留。
+
+
+integralrough已e9ea8058db96f5b08ce397ab74673d43850e9cd5推并immutable f88bac0215051781087d3e4aee0898fc37459f4c逐字核同。auxsupport12055源5c436594已root/global/kummer全读；root直接核BMS8和Sturm原Theorem1，r=3的末项正用Raynaud/ES另补，不把Joshi–Khare全篇p≥5当作p3来源。global更强固定B1全部prime-to6 content平方分母界10244源4277cf6c待root/height全文；kummer oddslot12076源b1a3ab79待读。height继续真实ordinary反向contact，其指标排除与本条重叠须明示，不能重复计数。
 
 
 本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
