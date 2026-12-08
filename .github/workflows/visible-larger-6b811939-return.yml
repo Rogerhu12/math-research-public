@@ -1,0 +1,160 @@
+name: Larger amplitude complete fixed geometry and actual polar return
+on:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-return.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compute:
+    name: "${{ matrix.route }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency:
+      group: "visible-larger-6b811939-return-${{ matrix.route }}"
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      matrix:
+        route: [macro_three, positive_disk, mother_movie, polar_world]
+    env:
+      ROUTE: "${{ matrix.route }}"
+    steps:
+      - name: Partial clone, actual pull, immediate rule differences, frozen source
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --sparse --depth=1 https://github.com/Rogerhu12/math-research-public.git science
+          cd science
+          git sparse-checkout set topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          base=09fd13464f268ad9310ffad8fa9cf104de36e3f4
+          git fetch --filter=blob:none --depth=1 origin "$base"
+          code=0
+          git pull --rebase origin main || code=$?
+          git diff "$base" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\nREAD_HEAD ' "$code"
+          git rev-parse origin/main
+          for path in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git rev-parse "origin/main:$path"
+          done
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          test "$code" -eq 0
+          git fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach "$GITHUB_SHA"
+          git clone --filter=blob:none --sparse --depth=1 https://github.com/Rogerhu12/math-research-public.git ../rules-read
+          git -C ../rules-read sparse-checkout set --no-cone '/README.md' '/topics/visible-flex-larger-amplitude/README.md' '/topics/visible-flexible-closed-surface/README.md'
+          printf 'FROZEN_SOURCE '
+          git rev-parse HEAD
+      - name: Full necessary cold chain and independent requested computation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import datetime, hashlib, json, os, pathlib, subprocess, sys, time
+          root=pathlib.Path.cwd()
+          listing=subprocess.check_output(["git","ls-tree","-r","-l","HEAD","--","topics/visible-flex-larger-amplitude"],cwd=root/"science",text=True)
+          total=sum(int(line.split()[3]) for line in listing.splitlines() if line.split()[3].isdigit())
+          print(json.dumps({"actual_topic_bytes":total,"source":os.environ["GITHUB_SHA"]}),flush=True)
+          code=root/"science/topics/visible-flex-larger-amplitude/computations/reverse_6b811939"
+          work=pathlib.Path(os.environ["RUNNER_TEMP"])/("larger-"+os.environ["ROUTE"])
+          work.mkdir(exist_ok=True)
+          rules=root/"rules-read"
+          route=os.environ["ROUTE"]
+          heap=min(6144,max(1024,int(os.sysconf("SC_PAGE_SIZE")*os.sysconf("SC_AVPHYS_PAGES")/1048576)-1536))
+          node=["node","--max-old-space-size="+str(heap)]
+          cold=[
+            ("receiver",["c3_receiver_moment_stages.js",str(work)]),
+            ("gauss",["c3_released_case.js","gauss",str(work)]),
+            ("weak",["c3_released_case.js","weak",str(work)]),
+            ("two_collars",["c3_two_release_case.js",str(work),"fit"]),
+            ("material_chart",["c3_two_chart_case.js",str(work),"fit"]),
+            ("selected",["c3_selected_case.js","fit",str(work)])]
+          if route=="macro_three":
+              tasks=[("actual_macro_three",["circle_front/three_gram_shape.js","3"])]
+          elif route=="positive_disk":
+              tasks=[
+                ("actual_gb_full_controls",["circle_front/strong_squared_radius_cold.js","10"]),
+                ("actual_gb_positive_return",["circle_front/strong_positive_area_return.js","16"]),
+                ("actual_known_disk_120",["circle_front/positive_disk_check.js","120","4","32"]),
+                ("actual_known_disk_480",["circle_front/positive_disk_check.js","480","6","64"]),
+                ("actual_full_dirichlet_320",["circle_front/positive_disk_cold.js",json.dumps({"M":320,"J":12,"Q":128,"targets":[0.1,0.3,0.55,0.8,1]})]),
+                ("actual_full_dirichlet_768",["circle_front/positive_disk_cold.js",json.dumps({"M":768,"J":24,"Q":160,"targets":[0.2,0.45,0.7,0.88,1]})])]
+          elif route=="polar_world":
+              tasks=[
+                ("actual_full_cap_320",["circle_front/positive_disk_world_cold.js",json.dumps({"M":320,"J":12,"Q":96,"worldQ":128,"hardQ":512,"hardSteps":512})]),
+                ("actual_full_cap_640",["circle_front/positive_disk_world_cold.js",json.dumps({"M":640,"J":22,"Q":160,"worldQ":256,"hardQ":512,"hardSteps":512})])]
+          elif route=="mother_movie":
+              tasks=cold+[
+                ("actual_mother_refine",["c3_long_mother_refine.js",str(work)]),
+                ("actual_mother_product",["c3_long_mother_product.js",str(work)]),
+                ("actual_three_round_film",["c3_mother_phase_world.js",str(work),"three"])]
+          else:
+              raise ValueError("unknown complete science route")
+          fields=("J","per","Nr","retained","n2","n4","rawM","capG","rawG","gauss","rawC","capC","D","rawCD","quarterRatio","seamII","zSpread","tilt","weld","loss","max","C","CD","anchors","arc","arcCheck","grid","mirrorTotal","mirrorDifference")
+          def brief(v):
+              return {k:v[k] for k in fields if k in v}
+          def now():
+              return datetime.datetime.now(datetime.timezone.utc).isoformat()
+          last_pull=time.monotonic()
+          def pull_rules():
+              global last_pull
+              old=subprocess.check_output(["git","rev-parse","HEAD"],cwd=rules,text=True).strip()
+              p=subprocess.run(["git","pull","--rebase","origin","main"],cwd=rules,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+              diff=subprocess.check_output(["git","diff",old,"origin/main","--","README.md","topics/visible-flex-larger-amplitude/README.md","topics/visible-flexible-closed-surface/README.md"],cwd=rules,text=True)
+              head=subprocess.check_output(["git","rev-parse","origin/main"],cwd=rules,text=True).strip()
+              print(json.dumps({"actual_rule_pull":p.returncode,"head":head,"utc":now(),"output":p.stdout,"immediate_rule_diff":diff}),flush=True)
+              last_pull=time.monotonic()
+          failures=0
+          for name,args in tasks:
+              target=work/(name+".stdout")
+              print(json.dumps({"stage":name,"started":now(),"source":os.environ["GITHUB_SHA"],"heapMiB":heap}),flush=True)
+              with target.open("wb") as out:
+                  child=subprocess.Popen(node+args,cwd=code,stdout=out,stderr=subprocess.STDOUT)
+                  while child.poll() is None:
+                      time.sleep(5)
+                      if time.monotonic()-last_pull>=2700:
+                          pull_rules()
+              raw=target.read_bytes()
+              records=[]
+              decoded=raw.decode("utf-8","replace")
+              decoder=json.JSONDecoder()
+              cursor=0
+              while cursor<len(decoded):
+                  cursor=decoded.find("{",cursor)
+                  if cursor<0:
+                      break
+                  try:
+                      v,end=decoder.raw_decode(decoded,cursor)
+                  except json.JSONDecodeError:
+                      cursor+=1
+                      continue
+                  if isinstance(v,dict):
+                      records.append(v)
+                  cursor=end
+              receipt={"stage":name,"ended":now(),"exit":child.returncode,"stdout_bytes":len(raw),"stdout_sha256":hashlib.sha256(raw).hexdigest()}
+              if name.startswith("actual_") and records:
+                  receipt["result"]=records[-1]
+              elif records:
+                  final=records[-1]
+                  receipt["result"]=brief(final)
+                  if "initial" in final:
+                      receipt["initial"]=brief(final["initial"])
+                  if final.get("logs"):
+                      receipt["iterations"]=len(final["logs"])
+                      receipt["last"]=brief(final["logs"][-1])
+                  if "times" in final:
+                      receipt["times"]=[{k:v[k] for k in ("t","gram","gauss","C","D","CD0","strainRate","areaChange","volumeChange","minWorldDet","minGDet") if k in v} for v in final["times"]]
+              if child.returncode:
+                  receipt["error_tail"]=raw[-4000:].decode("utf-8","replace")
+              print(json.dumps(receipt,separators=(",",":"),allow_nan=False),flush=True)
+              if child.returncode:
+                  failures+=1
+          files=[]
+          for p in sorted(work.glob("*.json")):
+              raw=p.read_bytes()
+              files.append({"name":p.name,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()})
+          print(json.dumps({"cold_chain_returned":True,"route":route,"utc":now(),"temporary_state_identities":files,"topic_complete":False},separators=(",",":")),flush=True)
+          if failures:
+              sys.exit(1)
+          PY
