@@ -24,3 +24,11 @@
 实际同步：2026-12-08 07:08:30.456416 UTC，GitHub 分支竞争返回 409 后，原生部分克隆立即实际执行 git pull --rebase origin main；本次已读 origin/main **643cd3a8db26a958a3620aec7bf39c7fe49c62b9**，相对 **29c492ee7faebe184bffd584f5dbbab93d526c2e** 的根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 07:09:18 UTC，Actions run 48008152001 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d81dc23f4dcc9b966b6c0548af4b268628425887**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1380：固定立方包的两个真导数行列式与全部正偶对角值
+
+完整旧层分布及共用周期给出 0/3/6 与 0/6/12 两个三阶满秩矩阵；独立整数证书核定两条秩二曲线的 H(3)、H(6)、H(12)。D′ 的整个通常 11、13 主部亦有限；固定 13 插值证明两曲线每个正 6 倍数对角值非零。逐条 dyadic 真商仍给原行的单位倍数。[完整证明](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)。
+
+实际同步：2026-12-08 07:10:29 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **895f9168a1adfafdd0a44e6abfc3813cc526caa8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 07:10:33 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b42017b31caacd9d09d4f542121da90e729c8b3a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
