@@ -6,27 +6,26 @@
 
 ## A root：完整物形、严格几何与共同径向度量
 
-一个固定g全空间时间ppm、连续C²/管、同相双宏、冻结精化仍欠。初形/g/genus自由，有限空间停滞不能推出全类no-go。
+共同g全空间时间ppm、连续C²/管、同相双宏、冻结精化仍欠。初形/g/genus自由，有限空间停滞不推全类no-go。
 
 ### 直接从实际末态继续
 
-- [30 joint](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：父art16124585681，Gram.2738099162530654/log.242288741230603，13929metric/8949geom；clamp读写修复后47964540436/J147135033371真续，门不降。
-- [26 joint＋5 global](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md)：父art16125058833，三J .5903267217/.5664952929/.5783518439，13268/9717站。最粗135426 P1图反面，两细全正；只从真接受末态转两细表示。首两细47967580191 pilot未解、0步，[原门正则化](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md)47968769046/J147149189097运行。未有连续统一化证。
-- [真硬形偏移首轮](notes/2026-12-08-the-first-true-hard-offset-path-retains-zero-steps-and-its-actual-directions.md)：47963538205八真硬目标/12保留锥、0步，art16127480232保02-05方向。固定b仅缩软步不趋回可行父；改真正H(k(α))＋αV，每个H重解、全域旧门保持，禁止重复八旧硬目标。
+- [33 joint](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md)：47964540436真3步，父art16129372845，log.2413112513434984/Gram.2729171708357583，14422/9160工作点，全部原门过。宽支撑有限空间缓慢，下一保粗尺度另加独立小尺度F/Q列，真父完整恢复，不回放旧33步。
+- [26 joint＋9 global](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)：47968769046真4步，父16128645964，两J .4800473036/.4908055757，原物理/硬g/两新图/全场焦过，13268/10088站。末pilot InsufficientProgress只说明本次数值求解失败；9e98e29f修停止文案，47976013040/J147173431061从此真父以1e−3系数正则续，原门不降。
+- [真实硬形同步一新步](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md)：47973879947取保存02-05方向，α=.0625原全门过，J .5931127578/.5691991375，父16130340435；独立26 joint＋2 global支。四次H参数实际取旧目标03–06重求，已纠正0旧目标误计；0新锥/不重父PDE。下一用已存实际H偏移，勿重复四个完整试步。
 
 ### 新C²双盘已过有限几何，严格保几何解全g
 
-[实际第25步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)：47971672684/J147159009513只1新步/1遗漏点，212482站缺7.06e−16，r.943、κ1.0600566519、D9.40635181、内焦min.000308355。父art16127967379，2964工作点，全真两盘六迹、极点rank2、精确开平柱领及原弱座齐全。径规log仍.3407598，不能称共同g或连续reach已解。
-从这个真实几何可行末态构造一共同径规；几何独立硬门，物质XYZ真列与径规全变量联解。同基底全场交换和每个拒步热点都保留，旧24几何步/4拟合不重放。
-原n64不可行父的直接混合缺陷47966983405/J147143171094独立收结果；与新25父严格几何支区分。
+[实际第25步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)：47971672684，212482站缺7.06e−16，r.943、κ1.0600566519、D9.40635181、内焦min.000308355。父16127967379保2964工作点及全真双盘六迹、极点rank2、精确开平柱领、弱座。径规log仍.3407598，不能称共同g/连续reach。
+**47973408481/J147164816004**从该真25父直接联解3400物列+36共同径规列；几何独立硬约束，不让metric epigraph放松焦，实际几何≤2e−9/内焦≥5e−6；同基底全场交换及每个拒步热点均留。
+[原n64混合24步](notes/2026-12-08-twenty-four-true-mixed-disk-metric-steps-still-leave-a-geometric-defect.md)47966983405已收：log.28885但几何缺.07010/κ1.13479，不能作可行父；旧拟合/旧几何/混合24步不重做。
 
 ### 后续完整义务
 
-- 真全域共同g到ppm，保存同一径规及所有参数后精化，不以持续改g替代冻结检验。
-- 同一实物的C²、q连续全局可逆及完整裸管；有限法球/网不能当连续证。
-- 装片需用匹配实际初D0的裸管与原完整凸腰/双圆座。[较大管面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)有自身前提，B新裸.90应按其已核较小保护slab定理。
-- 同一选定t的材幅/像幅及全时嵌入，冻结后给可复现且各<5MB的真mesh。恒像、C¹,¹极限与离散时态不能替代连续C²族。
-
+- 真全域共同g到ppm，保存同一径规和全部参数后精化，持续改g不能替代冻结检验。
+- 同一实物的C²、q连续全局可逆及完整裸管；有限法球/网不当连续证。
+- 装片须匹配实际初D0、裸管和完整凸腰/双圆座。[原大管面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)有自身前提，B新.90裸管用其已核较小保护slab定理。
+- 同一t材幅/像幅及全时嵌入，冻结后可复现且各<5MB真mesh；恒像、C¹,¹极限和离散时态均不替代连续C²族。
 
 ## B global：能产生完整运动的静态条件
 
