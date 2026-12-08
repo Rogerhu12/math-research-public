@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-all-original-neighbor-characters-on-one-mordell-curve**（已证明）：[完整证明](results/R2119-all-original-neighbor-characters-on-one-mordell-curve.md)。同E全部原p的真实正quadratic characters D_p两两不同；ramification矩阵给span维s≥t1+ceil√t3，未冒称全独立。两ε靶在真实三分线域内实L=Q∛Δ统一同一Mordell B；原R=(c4,c6)在存在原p>37时必无限阶，两个剩余挠J用5/7/13真迹全排。非整J除最大p外各Y_p无限阶，故rank B(LF_T)≥t；整J大p除最大两者外亦各贡献独立character。旧反分歧R15/R2073不重复计新，未取得所需uniform rank上界。
+
 **R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles**（已证明）：[完整证明](results/R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles.md)。在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
 
 **R2117-norm-one-power-residues-at-both-inert-opposite-poles**（已证明）：[完整证明](results/R2117-norm-one-power-residues-at-both-inert-opposite-poles.md)。真实半点在q=23mod24的惰性对侧pole强制g∈T_q^(4P)，在q=11mod24强制同一全局m=2k+1满足u6^m=u2^±2于T_q/T_q^(4P)。完整q=−1modP时前者给q+1≥4P log(2q²)/log3；后者两prime可各自通过而共同m不相容。两类失败均可同时保留固定F/B真实模p迹和另一半点所需奇偶订单条件；单prime可排两half。全列数字证书根执行通过，密度不当成原pole必出现。

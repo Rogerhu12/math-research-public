@@ -363,3 +363,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
 核验：源8bd657c9/2cf269e2全文10767根审；两分支norm恒等式、非域Z/P线计数、共享m/j、完整5维Kummer及perfect-product相交逐项核；惰性基础a541f4d2不可变全文已同。
 实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-all-original-neighbor-characters-on-one-mordell-curve.md完整证明及五表同步。
+同E全部原p的真实正quadratic characters D_p两两不同；ramification矩阵给span维s≥t1+ceil√t3，未冒称全独立。两ε靶在真实三分线域内实L=Q∛Δ统一同一Mordell B；原R=(c4,c6)在存在原p>37时必无限阶，两个剩余挠J用5/7/13真迹全排。非整J除最大p外各Y_p无限阶，故rank B(LF_T)≥t；整J大p除最大两者外亦各贡献独立character。旧反分歧R15/R2073不重复计新，未取得所需uniform rank上界。
+核验：源2ba4f718/f3f5986c全文11437 root/height双审，R1318依赖根全文；5/7/13固定模型逐点枚举根执行，核matrix Hadamard秩、quartic resolvent、非Galois实三次底上GF行动与实际点非挠消费者。
+实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

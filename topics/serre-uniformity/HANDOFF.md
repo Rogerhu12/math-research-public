@@ -46,3 +46,13 @@ root负责完整正式证明及五表；global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：cross_D
+
+**R2119-all-original-neighbor-characters-on-one-mordell-curve**（已证明）：[完整证明](results/R2119-all-original-neighbor-characters-on-one-mordell-curve.md)。同E全部原p的真实正quadratic characters D_p两两不同；ramification矩阵给span维s≥t1+ceil√t3，未冒称全独立。两ε靶在真实三分线域内实L=Q∛Δ统一同一Mordell B；原R=(c4,c6)在存在原p>37时必无限阶，两个剩余挠J用5/7/13真迹全排。非整J除最大p外各Y_p无限阶，故rank B(LF_T)≥t；整J大p除最大两者外亦各贡献独立character。旧反分歧R15/R2073不重复计新，未取得所需uniform rank上界。
+
+核验：源2ba4f718/f3f5986c全文11437 root/height双审，R1318依赖根全文；5/7/13固定模型逐点枚举根执行，核matrix Hadamard秩、quartic resolvent、非Galois实三次底上GF行动与实际点非挠消费者。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
