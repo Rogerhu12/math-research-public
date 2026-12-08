@@ -1,5 +1,5 @@
 {
-  "entry": "true_focal_sites.py",
+  "entry": "stable_physical_focal.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -233,16 +233,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_finish_only_the_unresolved_spacetime_focal_cells_with_their_own_certified_period_correction_and_physical_midpoint_tests.py",
       "22fc9ec4101b618afb51cbefa1a2a64479cc67aa"
     ],
-    "true_focal_sites.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reprice_the_conservative_focal_midpoints_on_the_quartic_torus_in_original_material_derivatives_at_their_exact_dyadic_times.py",
-      "a4d3042e70e167a5be8d82f76cb3b3b16bee1a9f"
+    "stable_physical_focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_quartic_torus_curvature_boxes_using_original_derivative_nets_and_local_continuous_clock_bounds.py",
+      "d57cfb1cb1e6d6e08f029525838403bc86c75d9b"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Reprice 7714 retained physical curvature midpoints at their own exact times and original material derivatives",
+  "subject": "Certify only unfinished spacetime domains in original derivative nets with continuous local area bounds",
   "additional_previous": [
     [
       16179384245,
