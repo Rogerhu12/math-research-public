@@ -29,9 +29,9 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 [全盘Q已证逆](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：**48044176694/J147400920691**（97a6fb1d）、5cf83201在原18参数SHA **67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1** 上，192bit/856格/12精确细分/892叶证明β≤**.8722407413<1**；全盘C²逆、σmin≥.1277592、det≥.0163224、Lip逆≤7.82723。art **16159313451/2157B/b4490407ee2c1a1a89eab1e19746a3e90f0aa783450a504ab153bb5988bcfd7b**。旧480286粗界2.52528只不确定，不重。材料后继c6b1abe2/dbc65f26、**48035783889/J147372067008**已接18科学，保持原baseQ则可接新逆证，原false标志需按真基系数附证；全组合/新材点/独立计数必须保存。后续若改变基Q须重新包络；物理全管/共同g仍欠。
 [710859真材点与几何缺口](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)：**48035783889**实返1径密步、0地图；库112031→710859，末log .14005727/Gram .14620885，**同一未变物形新局部违约.0267041158**，旧网过门不冒连续管。art **16158819922/50865523B/6f31411ad701335d1bf2f24a9d69820e2362deabb5c405060abce03f0019f07b**，physical/joint18、material1，20216工作站/1744旧双足。唯一**48046623852/J147409339018**（cb441c6f）/157457c2＋28c123c6已科学，所有新点入焦/非局部两号球、显式重映旧南/腰足，真修复后才接新物步；原18基Q逆仍真复用，新基Q另证。
 
-## B global：整球Green与固定第18世界球
+## B global：同一物形的真Green配对与几何窗
 
-[同一细肩、18个真物步与两曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。48041590530/art16160246258九组1724066次实点评价给共同有限d窗[9.28565624,9.28941961]，d9.28786457；第14父另一曲域负焦足未延续到18。两曲域J=.127565/.127633，独立高斯4=.126969，互补误仍1.427/1.489/2.032；原两三角试验=.021785/.020259。[四个完整压力](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)已返，100列首轮无新增；48046269662查真嵌套通量与网外焦足。自由环连续管、真实通量及冻结g仍欠。
+同一冻结fine5/2048名义肩、七Fourier＋十二orbit映射的第18物，独立于root第18盘。嵌套196329元的共同GL3残量平方4.24146→1.20996；GL4上范数2.16772→1.71918，测试价.122194→.039300。785312新足使原d=9.287865外顶焦违约.00015588；真侧面7425次定位后，联合有限d窗[9.28565651,9.28652010]。整物连续管和精确径规仍缺。 [新原始回执](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md) · [全局缺口](GAPS.md)
 
 ## C exact jet extension
 

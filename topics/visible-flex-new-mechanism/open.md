@@ -18,9 +18,9 @@
 
 [内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，已恢复48017359115实际16末件并进入科学，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。
 
-## B global：整球Green与固定第18世界球
+## B global：同一冻结物上的完整Green和互补流
 
-[同一细肩、18个真物步与两曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。48041590530/art16160246258九组1724066次实点评价给共同有限d窗[9.28565624,9.28941961]，d9.28786457；第14父另一曲域负焦足未延续到18。两曲域J=.127565/.127633，独立高斯4=.126969，互补误仍1.427/1.489/2.032；原两三角试验=.021785/.020259。[四个完整压力](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)已返，100列首轮无新增；48046269662查真嵌套通量与网外焦足。自由环连续管、真实通量及冻结g仍欠。
+同一冻结fine5/2048名义肩、七Fourier＋十二orbit映射的第18物，独立于root第18盘。嵌套196329元的共同GL3残量平方4.24146→1.20996；GL4上范数2.16772→1.71918，测试价.122194→.039300。785312新足使原d=9.287865外顶焦违约.00015588；真侧面7425次定位后，联合有限d窗[9.28565651,9.28652010]。整物连续管和精确径规仍缺。 下一实际步须保全部新足、恢复原四行压力并首次计入加密物理伴随。有限元价随求解空间变化，不能把第18物与整改后的物形混账。[原始证据](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md) · [连续误差](results/R940-the-sharp-cellwise-transfer-of-a-Green-and-conjugate-flux-residual-only-requires-the-metric-anisotropy.md)
 
 ## C exact jet extension
 
