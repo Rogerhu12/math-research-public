@@ -204,3 +204,8 @@
 ## 第99补篇
 
 [第99：固定norm-one母函数严格等于四个双线性theta比的完整乘积（常数+1）；全部非轴及两轴étale线范数已用真实2q纤维的椭圆1/y函数计算。所有常数再消为单一Lattès resultant的二挠交叉比，真实Miller correction完整保留；原B与C比较仍缺。](results/R57-ninety-ninth-supplement-four-bilinear-sections-and-all-reciprocal-elliptic-fibres-of-the-complete-marked-norm.md)
+
+
+## 第100补篇
+
+[第100：原全部q+1行的S4自由轨及三类短轨给显式24次根；真实四个旧标轨的固定二次域恒等再付完整48/96次幂。原C由真half及Weil互反为8次幂。所有旧射线均覆盖，但这些固定2、3幂不提供大奇study p的原非消失。](results/R57-one-hundredth-supplement-the-complete-four-colour-product-is-a-ninety-sixth-power-and-the-original-miller-value-is-an-eighth-power.md)
