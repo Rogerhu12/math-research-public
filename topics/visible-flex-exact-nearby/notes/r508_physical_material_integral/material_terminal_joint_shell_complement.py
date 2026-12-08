@@ -48,10 +48,9 @@ def basis_coefficients():
     c=np.array(table,dtype=float).T
     return Ball(c,(abs(c)+1)*2e-16)
 
-def literal_moments(merged,grid_index,interval,jets,indices,bank,fit):
+def literal_moments(merged,grid,i,interval,jets,indices,bank,fit):
     y,p,q=jets
     a,b=interval
-    i=grid_index
     left,right=merged
     # Dyadic fractions keep the interpolation nodes inside the common interval.
     fractions=np.arange(9)[:,None]/8
@@ -137,7 +136,7 @@ def run(root):
             idx=np.searchsorted(grid,a,'right')-1;ki=np.searchsorted(bank.starts,a,'right')-1
             ca,cb,*_=bank.rows[ki][0];bc=bank.data(ki)
             assert b<=min(grid[idx+1],cb)
-            P,Q=literal_moments((a,b),idx,(ca,cb),(y,p,q),indices,bc,fit)
+            P,Q=literal_moments((a,b),grid,idx,(ca,cb),(y,p,q),indices,bc,fit)
             has=lo<=a and b<=hi
             edges=np.r_[a,shell[(a<shell)&(shell<b)],b] if has else np.r_[a,b]
             band=coeff_controls(bc,env['held']) if has else None
