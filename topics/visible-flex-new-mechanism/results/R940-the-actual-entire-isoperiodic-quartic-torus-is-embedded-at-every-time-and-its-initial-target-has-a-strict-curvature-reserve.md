@@ -52,3 +52,27 @@ The material labels in this test have the single prescribed translation given by
 At the continuous exact root $c_*(t)$, the norm of the difference between $D_ch_t(c_*)$ and $D_ch_t(0)$, measured after multiplication by the original right inverse on $E_t$, is at most the contraction bound $.049007$. Thus the two-dimensional restricted differential remains invertible at every physical time. Its inverse norm is bounded by the original right-inverse bound divided by $1-.049007$. This applies before the ambient conformal map. After that map the same five generators are realized by the conjugates $\Psi_b\circ A(c)\circ\Psi_b^{-1}$. This distinction allows for a physical perturbation in the outer world frame.
 
 For a continuous sufficiently small $C^2$ perturbation of the embedded surface through this compact time family, first pull the perturbed world surface back through $\Psi_b$. If the pulled-back perturbed surface is $Z_t$, use $A(c)A(c_*(t))^{-1}Z_t$ with $c-c_*(t)\in E_t$ (absorbing the positive reference scale separately). At zero perturbation this restores the original affine derivative exactly. Correct on $E_t$ near $c_*(t)$, apply $\Psi_b$ again, then scale by the exact area ratio. To see the uniform choice, the true period matrix and its affine derivative vary continuously with the nondegenerate first fundamental form in $C^0$: the weak coercive equations for the two periodic correctors yield continuous $H^1$ solutions, and the variational derivative is their quadratic energy load. Compactness in time gives one neighborhood where the corrected restricted Jacobians remain invertible, and a uniform contraction starting at $c_*(t)$ gives continuously selected roots. Small $C^1$ perturbations of this compact family of embeddings preserve its embedding property. This supplies a genuine local family of physical shape variables at fixed two periods and total area. It does not give a numerical radius for an arbitrary new normal-field experiment or a pointwise constant density.
+
+## The complete remote two-foot check
+
+Fix one physical time. Write $x=Y_t(u)$, $y=Y_t(v)$, $d=y-x$, $A=A(c(t))$, and let $s>0$ be the true area normalization. The complete physical world map is $s\Psi_b A$. The exact squared chord is
+$$
+ |s\Psi_b(Ay)-s\Psi_b(Ax)|^2
+ = \frac{s^2|Ad|^2}{D_b(Ax)D_b(Ay)}.
+$$
+For a tangent $w$ at $x$, stationarity of this squared chord at its first endpoint requires
+$$
+ D_b(Ax)\,Ad\cdot Aw
+ + |Ad|^2 (|b|^2Ax-b)\cdot Aw = 0.
+$$
+The reverse chord satisfies the same identity at $y$ with $d$ replaced by $-d$. These formulas inspect the actual transformed physical chord. In particular, substituting the untransformed perpendicularity condition would change the set of possible double normals.
+
+The previous contraction gives a more local radius bound. On its certified ball the Picard map has Lipschitz constant $q_i<1$ and moves the origin by at most $R_i/2$. The solution therefore has norm at most $R_i/[2(1-q_i)]$. Set $\delta_i=\sqrt5\,R_i/[2(1-q_i)]$. Directed area integration and the conformal distortion bounds above enclose the full physical normalization on each of the 107 clock intervals. In the two-point tests the code uses
+$$
+ |Ad\cdot Aw-d\cdot w|\le (2\delta_i+\delta_i^2)|d|\,|w|.
+$$
+It also encloses $Ax$, $Aw$, $|Ad|^2$ and the denominator factors over each actual spatial and temporal node. A strict lower chord bound greater than $2r$, or a strict sign of any of the four stationarity tests, excludes a double normal of length at most $2r$, for $r=.266501$.
+
+The close-pair test covers the entire lifted material rectangle between two patch blocks. Its derivative bound supplies an actual path of length less than $\pi r$ after the affine, conformal and area factors. Given the global two-sided focal bound at radius $r$, a length-minimizing unit-speed geodesic between two such distinct points has world curvature at most $1/r$. Its endpoint displacement dotted with its initial tangent is at least $r\sin(L/r)>0$, where $L<\pi r$ is its length. A chord normal at both endpoints cannot satisfy this inequality. The focal hypothesis is needed for this last class of pairs.
+
+The [complete two-foot verifier](../scripts/r940_cover_all_doubly_normal_chords_of_the_quartic_torus_through_its_actual_time_dependent_period_and_area_correction.py) checked every one of the 107 time intervals. It made 51,236,721 hierarchy visits and 19,564,681 fine pair visits. The completed decisions included 17,153,144 physical chord separations, 15,146,206 strict directional exclusions, and 767,423 short-path blocks. No spatial pair or temporal interval remained open. Run 48095476815, job 147580268704, artifact 16181879068, 62,680 bytes, SHA-256 `0293ebfa14459ed949b7912bb0aa859f7a15aeda6dc74ef23dffc3a6978f1f99`. Consequently, a global focal bound at the same radius suffices for the normal tube of this specific embedded family. The focal calculation and the spatially varying common metric remain separate conditions.
