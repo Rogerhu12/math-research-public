@@ -55,3 +55,7 @@
 - [真实反向特征全角形式](notes/2026-12-08-e68bc6c3-R596-opposite-characteristics-at-355.md)b7d3c5de：全角principal operator误<.000039013，真(355,355)/(356,356)作用绝对值>.000029828/.000026925，公共边Stokes费保实际连续性；[四独立真实height/flux lift](notes/2026-12-08-e68bc6c3-R596-four-independent-characteristic-traces.md)ac33648f的端角反演I+skew逆≤1含mean，实际H1延拓价15.45||a||+59.13||a′||。整个径余域和两正帽接合未以此省略。
 
 - [扩大真实参考域及实际能量位移](notes/2026-12-08-e68bc6c3-R606-reference-curvature-and-foot-energy.md)：原北逆曲率ψ_N精确输运给|X_Z|<3.969345，已保存全复iQ最大1.975132712<2；共同label域扩大.00067而全部物理轨迹仍在X=.0027。D≤1e−5下return带.00056，真α后e差≤1e−11时uniform KAM直接恢复h带>.0002773237。actual355三trial与unknown47低误的时间L²合价D<9.053449e−7；实际phase残、最终完整强响应与uniform迭代仍须。
+
+- R596 [同锁点最新原raw后验](notes/2026-12-08-e68bc6c3-R596-raw-signed-meridian-radii.md) d34aa86a：原11906物理层/19601径元、两完整帽/gauges及40633真实有号低源片，五quintic后Y<1.267372e−12、Y0<1.268104e−12、E<2.015137e−11、|ξ*|<1.715473e−7；全部signed节点和局部误密度留在run48042049480三artifact。
+- R606 [显式场完整raw余及原锁点真源响应](notes/2026-12-08-e68bc6c3-R606-explicit-meridian-residual.md) 2b9c4bf6/bbcf1c00：显式v_b+t−s_C²完整P355残差<7.856864e−15，所有355外角/帽/ηκ合并后整个raw残差<1.5330e−14；原R596同点的完整355响应进一步<3.71941e−7。两个场不混；显式候选尚未重新full-Cauchy/α，完整强响应仍开。
+- R596 [密度正规化和全历史](notes/2026-12-08-e68bc6c3-R596-material-density-reflections.md) 0b1748ad：原场Y=√(wW)U与φθ=Q/〈Q〉使det=−z²，Fτ精确消去，保独立mean及原帽共法。central全插入400阶尾<1.2e−71、φ高36阶尾<2.77e−17；φ低不是R606材料低，完整接合另付。[实际有号反射](notes/2026-12-08-e68bc6c3-R596-signed-central-reflection.md)8c42f13b给355首反射>.87722、全中间阶第二反射Re>.31748，不截第一次返回。
