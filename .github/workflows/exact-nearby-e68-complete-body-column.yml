@@ -1,0 +1,54 @@
+name: Integrate the complete signed high body against all retained material coordinates
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-complete-body-column.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47994331285
+          github-token: ${{ github.token }}
+          pattern: physical-high-force-*-47994331285
+          path: ${{ runner.temp }}/force
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          name: small-physical-meridian-traces-47958852789
+          path: ${{ runner.temp }}/trace
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_reference_body_load.py --force "$RUNNER_TEMP/force" --nodes "$RUNNER_TEMP/trace/nodes.npy" --output "$RUNNER_TEMP/body.bin"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-body-column-47-354
+          path: |
+            ${{ runner.temp }}/body.bin
+            ${{ runner.temp }}/body.energy
+            ${{ runner.temp }}/body.json
+          retention-days: 1
