@@ -385,3 +385,5 @@
 - [固定负尾完整度量下的八次真实世界步](notes/2026-12-08-eight-actual-world-steps-reduce-the-fixed-negative-collar-complete-metric-error.md)：实际d51c1aa0/48139897327，完整710859点Gram .286041→.177067，990180几何足通过；新世界无旧连续管继承，继续共同g。
 
 - [新时间点的实际焦/球超限](results/R940-four-curvature-recovery-steps-preserve-the-same-two-signed-motions-on-the-twelve-step-physical-torus.md) 三次物理修正后，388时×4189点仍在同一晚时刻测得 $1.002766/1.002315$；双签 $>.30232/.46540D$，共同度量误差 $.409822$。
+
+- [真实缝邻域的直线C²注册](results/R940-the-ruled-transverse-registration-of-a-regular-parallel-is-exact-off-its-knot-collars-and-keeps-both-material-witness-jets.md)用同一两标全图，在三相209个自由标签及三条未钉缝上记录真六迹，48148225461；[物与材两射线实价](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)在65相中无非零候选过工作焦门。

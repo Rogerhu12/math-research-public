@@ -42,3 +42,17 @@ $$
  \eta_j=\min(\eta_v,1/1024).
 $$
 Use $\eta_v$ in the preliminary value bump and $\eta_j$ in the logarithmic first-jet blend. Retain the eight-piece finite knot cover and scalar mask mesh $l=w/32$. The initial normal field error is at most $67h$ and its world derivative norm at most $22.1$. The scalar mask term adds less than $(\sqrt3/w)67/4096<1.82$. The value bump has gradient norm at most $2/\eta_v$, since the maximum of $8x(1-x^2)^3$ on $[0,1]$ occurs at $x=1/\sqrt7$. This adds at most $134/128$, giving $\|D_Mv_c\|<25$. The log correction adds less than $(1.875/12)(12.5+1.001\cdot25)$, so $\|D_M U\|<30.9$. The direction error is at most $\max(134h,25.013\eta_j)<.033$. Thus on $0\le s\le.03$, the signed-distance normal differs from the starting normal by less than $.03(.033)/(.08-.03(1.033))<.0203$, and the level speed exceeds $.945$. The two-dimensional projection bound is now $\sqrt{1-(.033/.967)^2}-.03(30.9)>.072$. Both the complete degree-one argument and the exact marked two-jet formulas apply. The larger mesh and these two supports are fixed when comparing its numerical refinements.
+
+## Three phases with one fixed mark list
+
+The [complete knot cover and ray evaluator](../scripts/r940_evaluate_the_localized_straight_material_atlas_of_the_actual_torus_with_a_complete_Bernstein_knot_cover.py) uses 49,152 Bernstein balls at each time, the two original marked positions and the larger-grid parameters above. The actual selected $h$ was $1/4096$ at all three tested phases. Every phase used the same 209 free material labels and the two protected labels. The knot limits used no additional seam mark. At material offsets $2^{-20},2^{-23},2^{-26},2^{-29}$ the full ray second-derivative separations were
+
+| Phase | $2^{-20}$ | $2^{-23}$ | $2^{-26}$ | $2^{-29}$ | Raw normal chart at $2^{-29}$ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| $0$ | .434889 | .054809 | .0068520 | .00085650 | 1.40128 |
+| $7/8$ | .101633 | .012809 | .0016013 | .00020016 | .892581 |
+| $1$ | .975232 | .123377 | .0154250 | .00192814 | 4.73329 |
+
+Across all bulk samples the largest position difference from the raw registration was $3.32\,10^{-10}$ and the largest Euclidean first-derivative difference was $6.49\,10^{-7}$ in the original material coordinates. The largest second-derivative difference was $.031260$. The data also include all six jets in the true registered coordinates. The marked six jets agree with the independent exact marked formula to $6.26\,10^{-13}$. The implicit signed-distance residual was below $2.60\,10^{-15}$. These comparisons concern the listed stations. Uniform $C^2$ regularity and the degree-one assertion follow from the proof above.
+
+Native run `48148225461`, job `147767934877`, took 97.45 seconds. Artifact `16207234885` has 105,415 bytes, SHA256 `0344f2e29cfe2b6743a57e2b1e373bdea7ec1834d3888371ae618500db096469`. Its source/host commit is `22abe645312192537e34eec55e017df37cded84a`.
