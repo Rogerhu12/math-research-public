@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1367（三线性投影的一侧精确消零与余下两个高权 CM 中心值）**。原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。[完整证明](results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md)。
+
 - **R1366（旧惯性类型中的三个 CM 包与分离它们的 Fricke 符号）**。固定旧惯性类型恰容许三个 CM 包，另外两包的同一立方扭曲因子均秩至多一。三处统一子的完整字符给异号 Fricke 新线，结合有限平移的正 Gram 算子可在全部旧向量上精确选回原包；没有省略原投影后借用其他包的非零。[完整证明](results/R1366-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md)。
 
 - **R1315（固定四扭曲与八次同源范数）**。四个固定扭曲的完整八次同源范数给原二进特征的四行离散 Fourier 关系。两条低导子行的解析秩分别为零与一，四个邻项的一次单位均来自秩零平凡行。两条高秩行的完整和在同时坏时仍分别被 $p^4,p^5$ 整除；尚待证明其中一条全和在无穷素数处越过该界。[完整证明](results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md)。

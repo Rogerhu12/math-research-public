@@ -39,3 +39,9 @@ Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化�
 固定旧惯性类型恰容许三个 CM 包，另外两包的同一立方扭曲因子均秩至多一。三处统一子的完整字符给异号 Fricke 新线，结合有限平移的正 Gram 算子可在全部旧向量上精确选回原包；没有省略原投影后借用其他包的非零。[完整证明](results/R1366-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md)。
 
 实际同步：2026-12-08 05:11:45 UTC，Actions run 47992316781 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d244c759ec450d154c297d042184947953532959**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1367：三线性投影的一侧精确消零与余下两个高权 CM 中心值
+
+原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。[完整证明](results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md)。
+
+实际同步：2026-12-08 05:11:48 UTC，Actions run 47992316781 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6411fd6764208588dade273e451c8ef19ab69bd5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
