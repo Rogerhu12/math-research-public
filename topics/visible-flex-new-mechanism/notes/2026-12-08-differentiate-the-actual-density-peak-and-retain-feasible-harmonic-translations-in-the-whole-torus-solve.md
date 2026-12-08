@@ -1,0 +1,13 @@
+# The two harmonic translations in a full physical and material step
+
+On the selected thick torus, the previous joint step could reject the same unaltered world image because it replaced the harmonic origin by a fresh optimizer of the integrated density discrepancy. On the held 41 times the integrated discrepancy decreased from 0.1024704353 to 0.1024565079, while the separate maximum log-density range increased from 0.2999079373 to 0.3019317773. The actual run and the retained material registration are recorded in [the joint computation](2026-12-08-one-conic-step-for-the-physical-image-the-registered-material-and-the-free-common-tensor-of-the-thick-torus.md).
+
+Let $\rho_i$ be the complete positive Fejér density for phase $i$. A cubic interpolation $b_i=\sum_j L_{ij}b_j$ moves the harmonic origin, with the first knot fixed. The finite constraint at canonical point $z$ and phases $i,k$ reads
+
+$$ \log \rho_i(z-b_i)-\log\rho_k(z-b_k)\le P .$$
+
+Fourier differentiation gives the full translation derivative, including the sign from the two pulls. For physical variations the exact tensor load uses one point mass of weight $1/\rho_i$ in the ordinary density adjoint at the first phase and one of weight $-1/\rho_k$ at the second. That adjoint solves both harmonic-coordinate Poisson equations and differentiates the area normalization. Contraction with the world-field jet gives the physical row. The spline for the translations and the convex time interpolation of the world coefficients have different derivative weights; both appear in the implementation. Active rows carry their own source time, target time, and target lattice coordinate. The signed translation load of the physical adjoint is checked against the independent FFT derivative.
+
+On each trial world image the original shift is always a candidate. A short epigraph problem in the translation knots can restore both the integrated discrepancy and the maximum density range. It also considers the proposed joint shift and interpolating shifts. Every candidate is priced with the same material quadrature, physical field, Fourier bandwidth, and phase set as its reference. Acceptance uses the full finite grid, followed by a second evaluation from the actual harmonic periods. If this finite-dimensional correction fails, the reported trial remains unsuccessful. These rows accompany all three components of the material Gram and the rolling constraints.
+
+This is a computational formulation. Finitely many positive Fourier modes and sampled rolling constraints alone do not certify an exact common metric or continuous reach.
