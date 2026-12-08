@@ -100,3 +100,92 @@ Thus area exactly 4π and scalar defect of a single sign force E≡0 if continuo
 \]
 with S defined by Hess w−g=hII and normal signed so h>0. To see the cancellation use ∇h=−S∇w, Δw=2+h trS and h²+|∇w|²=r². A fixed nonnegative, nonzero bump supported in a strictly positive-curvature region has nonzero derivative since S is definite there. It therefore pays the area constraint locally along a family when the remaining choices are small; it preserves external cap data. This single condition does not control the variable-sign part of E.
 
+
+## Exact latitude mean by Gauss–Bonnet, with only a two-dimensional radial shooting system
+
+In this subsection use \(\rho=\sqrt{2w}\) for the Euclidean radius and \(R(t)\) for the latitude radius of the **target** metric
+\[
+ g=A(t)^2dt^2+R(t)^2dq^2,\qquad q\pmod {2\pi}.
+\]
+Fix the material clock \(t\), a positive lapse \(A\), and the whole function \(\rho(t,q)>0\). Work on a closed band away from the poles and suppose
+\[
+ d=1-\rho_t^2/A^2-\rho_q^2/R^2>0 .
+\]
+This is positivity of the actual spherical metric \(\gamma=\rho^{-2}(g-d\rho^2)\), rather than positivity of the support of a different approximate world. Put
+\[
+ \mu(t,q)=\sqrt{\det\gamma}=AR\sqrt d/\rho^2.
+\]
+Let \(J(t)\) be the integral of geodesic curvature of the latitude in \(\gamma\), using the unit normal in the tangent plane pointing toward decreasing \(t\). An exact formula is
+\[
+ J(t)=\int_0^{2\pi}
+ \frac{R'+R\rho_t\{\rho_{qq}/(R^2-\rho_q^2)-1/\rho\}}
+      {A\sqrt d}\,dq.                                      \tag{20}
+\]
+For verification write the three components of \(\gamma\) as
+\[
+ e=(A^2-\rho_t^2)/\rho^2,\quad
+ f=-\rho_t\rho_q/\rho^2,\quad
+ k=(R^2-\rho_q^2)/\rho^2.
+\]
+The latitude curvature density is
+\((k_t/2-f_q+f k_q/(2k))/\sqrt{ek-f^2}\).
+Substitution cancels both \(\rho_{tq}\) terms; the remaining numerator is
+\[
+ \frac R{\rho^2}
+ \left[R'+R\rho_t\left(\frac{\rho_{qq}}{R^2-\rho_q^2}
+                         -\frac1\rho\right)\right],
+\]
+which proves (20). In particular no \(R''\), \(\rho_{tt}\), or derivative of a sampled second form occurs in this integral.
+
+Gauss–Bonnet on a thin annulus, with its two opposite boundary normals, gives
+\[
+ J'(t)=-\int_0^{2\pi}K_\gamma(t,q)\mu(t,q)\,dq.              \tag{21}
+\]
+Choose \(S(a)=-J(a)\) at the initial port and set \(S'=\int\mu\,dq\). At a genuine mirror waist \(J=0\), so \(S\) is the spherical area accumulated from that waist. Equations (20)–(21) imply
+\[
+ (J+S)'=\int(1-K_\gamma)\mu\,dq
+       =\int \frac{E}{d^2}\mu\,dq.                        \tag{22}
+\]
+Thus \(J+S=0\) enforces the exact **spherical-area-weighted** mean of \(K_\gamma-1\), or equivalently the displayed weighted mean of \(E\). It is not the unweighted mean of \(E\).
+
+Since \(d\) is independent of \(R'\), define functions of \(t,R\) alone:
+\[
+ \begin{aligned}
+ \mathcal A(t,R)&=\int\frac{dq}{A\sqrt d}>0,\\
+ \mathcal B(t,R)&=\int
+   \frac{R\rho_t}{A\sqrt d}
+     \left(\frac{\rho_{qq}}{R^2-\rho_q^2}-\frac1\rho\right)dq,\\
+ \mathcal V(t,R)&=\int\frac{AR\sqrt d}{\rho^2}\,dq .
+ \end{aligned}
+\]
+The exact mean equation is the explicit first-order system
+\[
+ \boxed{\quad R'=\frac{-S-\mathcal B(t,R)}{\mathcal A(t,R)},
+       \qquad S'=\mathcal V(t,R).\quad}                    \tag{23}
+\]
+For smooth input on a compact band with \(A,R,\rho,d\) bounded away from zero, its right side is locally Lipschitz in \(R,S\). There is no division by a possible zero of a mixed Gauss-type coefficient. Classical local existence and uniqueness apply until the band, radius, or positivity condition is left. Equation (23) alone gives no bound on the remaining angular part of the scalar equation.
+
+There are two genuine terminal conditions. Suppose the final port borders a regular polar cap on which \(\gamma\) is already the pullback of the round metric by its actual direction map. Let \(A_{\gamma,\mathrm{cap}}\) be that cap's actual spherical area, with the disk and orientation fixed. Gauss–Bonnet on the cap gives
+\[
+ J_{\mathrm{cap}}=A_{\gamma,\mathrm{cap}}-2\pi .
+\]
+Consequently impose
+\[
+ R(b)=R_{\mathrm{cap}}(b),\qquad
+ S(b)=2\pi-A_{\gamma,\mathrm{cap}}.                        \tag{24}
+\]
+If \(A,\rho\) at the port are the cap data, (20) and \(\mathcal A>0\) then force \(R'(b)=R'_{\mathrm{cap}}(b)\). If \(A,\rho\) agree with the cap on an open collar, uniqueness of (23) restores the complete \(R\) germ there. With only finitely many matching input jets one must check the corresponding finite transmission jets; an endpoint-flat polynomial control is not automatically an unchanged open collar.
+
+For a cap whose direction contour avoids the south pole of the direction sphere, its area is obtained from
+\[
+ \oint\frac{X\,dY-Y\,dX}
+ {\rho(\rho+Z)}
+\]
+in coordinates centered at \(o\), with the correct disk, orientation and \(4\pi\) branch. The solid-angle value and \(-J\) are independent cap checks, not interchangeable values for an imperfect cap. Two compact controls in \(A\), or in the chosen radius input, may be used to meet (24) only after their actual endpoint response has rank two and positivity holds on the whole trial.
+
+The geometric advantage of preserving \(\rho\) can also be stated exactly. Suppose the material sphere has three commuting, faithful reflection symmetries, each with a fixed curve, and both \(g\) and \(\rho\) are invariant. The centered uniformization in this result intertwines them with three distinct commuting round reflections. Their planes are mutually orthogonal, so their product acts by \(-I\). Hence the reconstructed radial graph is centrally symmetric about \(o\), even for an imperfect scalar trial, and
+\[
+ D=2\max\rho,\qquad
+ D_{\mathrm{new}}^2\le D_{\mathrm{old}}^2+8\|\delta w\|_\infty. \tag{25}
+\]
+The equality uses actual central symmetry; it is not an estimate of diameter from an arbitrary one-sided sample. Keeping \(w\) fixed while redesigning the radial metric therefore keeps this diameter exactly. It does not keep the induced metric, principal curvatures or reach fixed. Actual material displacements, the circular hard region, every angular Gauss row and the normal tube still have to be paid by the same final object and its entire motion.
