@@ -16,5 +16,6 @@
   "exact_size_baseline_bytes": 198258432,
   "exact_size_baseline_native_run": 48121923779,
   "exact_size_baseline_native_job": 147674542311,
-  "native_followup_reason": "The preceding maintenance attempt exhausted three 720-second-separated REST metadata requests without modifying the repository. This follow-up replaces that unavailable metadata dependency with a fully determined exact git delta, preserves the same authentication identity and scientific definitions, and continues real pull/rebase/README checks."
+  "native_followup_reason": "The preceding maintenance attempt exhausted three 720-second-separated REST metadata requests without modifying the repository. This follow-up replaces that unavailable metadata dependency with a fully determined exact git delta, preserves the same authentication identity and scientific definitions, and continues real pull/rebase/README checks.",
+  "promisor_protocol_fix": "48145532298 confirmed the exact baseline and successful actual pull, but ordinary have negotiation omitted requested missing blobs. Match Git's promisor-remote.c fetch_objects: fetch.negotiationAlgorithm=noop, no tags/FETCH_HEAD/submodules, blob:none, stdin with only selected OIDs. Same credentials, no REST request, no full-tree content fetch."
 }

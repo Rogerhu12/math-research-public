@@ -113,7 +113,8 @@ def ensure_blob_sizes(shas):
     # token identity switch, whole topic checkout, or old scientific rerun.
     for start in range(0,len(missing),64):
         batch=missing[start:start+64]
-        git(["fetch","--filter=blob:none","--no-tags","--no-write-fetch-head","--stdin","origin"],
+        git(["-c","fetch.negotiationAlgorithm=noop","fetch","origin","--no-tags",
+            "--no-write-fetch-head","--recurse-submodules=no","--filter=blob:none","--stdin"],
             data=("\n".join(batch)+"\n").encode())
         inspect(batch)
     absent=[sha for sha in selected if sha not in SIZE_BY_SHA]
