@@ -1,0 +1,8 @@
+{
+  "source_commit": "a8d1091ae7feaa6bea283a3e8290080a634d5539",
+  "retained_current_manifest": "results/runs/47996570085/extension-1-H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1337,
+  "tracked_directory_before_bytes": 199121069,
+  "registry_sha256": "6679e8fff3aca921f7c5baaa34820982946d53b4e4f047c44c44e5d113ee7884"
+}
