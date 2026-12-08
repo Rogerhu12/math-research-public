@@ -1,0 +1,49 @@
+{
+  "schema": "q151-H080-return310-real-native-access-producer-readback-v1",
+  "entry": [
+    "scripts/read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+    "bee77307fb4298b2043e90c810c335183d917c060ab57238317ce52437f42f76"
+  ],
+  "producer": [
+    "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+    "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f"
+  ],
+  "inner_reader": [
+    "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+    "c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363"
+  ],
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "physical_request": [
+    "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d.json",
+    "f3ea325b2d25dddd1475f58462cb11b91abb25b53c0439b7212c8bff4ee7a7ff"
+  ],
+  "physical_job": [
+    "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+    "b2caef14f60d8b5667c84a47945f96af70362f4b616c2533febd8a99f652c41a"
+  ],
+  "previous_receipt": [
+    "results/runs/48119873144/extension-1-read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "75513a02a70c9e9fd8b8e45504ef8af8d3d75727ce5426d2d235d5cd9fff63d1"
+  ],
+  "expected_execution": [
+    48123057356,
+    147678701950,
+    "3db67fea823ba51a4a59a63be545df213967cf04"
+  ],
+  "archive": {
+    "run_id": 48123057356,
+    "job_id": 147678701950,
+    "source_commit": "3db67fea823ba51a4a59a63be545df213967cf04",
+    "archive_id": 16224597493,
+    "archive_name": "q151-extension-48123057356-1-H080-fixed-sync-return310-eight-steps-and-672-tiles-exact-native-cycle",
+    "archive_bytes": 3427918,
+    "archive_sha256": "335be24044777d790213664bc6e81d99e86aedd92b7801035964c7c648841b7f"
+  }
+}
