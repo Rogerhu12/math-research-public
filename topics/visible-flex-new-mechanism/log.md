@@ -161,3 +161,5 @@
 - 2026-12-08 13:52 UTC，B，谱高度实际球的极盘恢复径规；.012实芯/.046外缝、全临界材料连过渡|κ|<.402968，873? 实为890287全行中78368重置。两全PDE价.125230092644/.125184888557。48074595357/J147506094863/A16173637426。[连续证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)
 
 2026-12-08 13:56:22 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow actual-c2-complete-scalar-flow-and-Q64-tensor.yml，唯一接已实际完成48054264739的完整Q64末件；1156真实标量世界列+2244真Q+36ρ+D，实际两阶段恢复/共同计数分开。固定SPD只从480466已付报告复用并逐项核同一物理数组，源da87167e/02e95828/dde5de90，不重旧科学。
+
+2026-12-08 13:58:55 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48054264739实际Q64全盘逆以精确细分/有向C¹扰动严证，最小奇异值≥.12775925877532146；完整误差不变、只计表示。登记art16173746433，更新H/open根线全部真实回执与四个新物理方向；标量Q64原48075663620已起，继续原完成门。

@@ -1,25 +1,29 @@
 # OPEN：完整固定度量闭族仍未完成
 
-根线新末场：[40完整联合步](notes/2026-12-08-one-true-face-constrained-update-retains-the-fortieth-complete-joint-sphere.md)同一全场相对Gram .2407871665、有限几何/朝向原门通过；六硬仍冻，连续共同g、全时法管和冻结精化仍欠。保留实际40，不能重旧39或由有限下降推趋零。
+根完整C²盘的新增真实材料足已明确暴露焦距违约，修复与新空间均接实际末件；另保留40径规末场。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
 
 ## 最终要交付的同一对象
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：39径规、37全局、27真硬软、25几何＋18完整盘
+## A root：完整盘的真实几何恢复及共同张量
 
-共同g/全时C²裸管/同相双宏/冻结精化仍欠。原阈值、完整源/工件/全部失败记录沿[此前H](notes/2026-12-08-handoff-before-the-new-full-bank-radial-minimax.md)及各note，只接真实末场，不重旧步/PDE。
+原源、全部旧结论与回执沿[本次前H](notes/2026-12-08-handoff-before-the-positive-ray-and-new-local-physical-space.md)及各note。只接真实末件，不重旧锥/PDE。静态裸S¹恒像；最终δE还须已登记圆座/凹片的同一真世界运动。
 
-[39 joint](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)：48026571099真增2；log .2170543931/Gram .2424116789，D9.402746948/r.941274695，18667/12358站、316面原门过，art16158181847。唯一后继 **48042395817/J147394792810**（5d1fdd95）11:33仍科学，原面门不改；local2/physical10/joint39。
-[37真腰](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)：48040739251真增1、0锥/8全primal/9真H，2J .37218154/.38086788；D9.524467236，旧Q Gram5.457706反增，art16158567151/step-01全模板。新37七旧提示全拒，保四已付探针，须新完整目标；计数10/26/37。
-[27六硬](notes/2026-12-08-four-six-hard-physical-steps-retain-the-twenty-seventh-sphere.md)：48033882392接23真增4、9锥/27真H；2J .3808986930/.3898666349，D9.491735327/r.950173533，原门过而旧Q Gram5.55107反增。art16160397954/step-03全模板；physical10/joint26/global27。保37/27待新完整g输入，不再仅追有限矩。
+[40完整joint](notes/2026-12-08-one-true-face-constrained-update-retains-the-fortieth-complete-joint-sphere.md)48042395817/J147394792810真增1：log .21574599/Gram .24078717、D9.400430031/r.941043003，19491/12651站及320面过原门，art16165103383；六硬仍冻。37真腰/27六硬虽有限全矩下降，旧Q Gram反增5.46/5.55，保两真末场与已付探针，停止仅追有限矩。
 
-[18完整C²](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)：48020305227接16真增2、8锥/6交换，factor1/2、1/8。6033a653/2adb1906联合3400F/2真Γ/612真Q/36ρ/D两PSD，log .1341954813/Gram .1436163534，D9.510265590130224/r.9520265590130225，19700工作站/1744双足；原212482站过门，较大更低谱端因几何拒。art16159966329/42241023B/41bb2ef2a3f745a5d3d9e7b3488a44ebfa11a76988d86193fe67131796c4372a，真Γ[.0028776059,.0030355400]。
-[全盘Q已证逆](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：48044176694/5cf83201在原18参数SHA67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1上，192bit/12精确细分/892叶给β≤.8722407413<1、σmin≥.1277592；art16159313451/2157B/b4490407ee2c1a1a89eab1e19746a3e90f0aa783450a504ab153bb5988bcfd7b。原粗界只不确定，不重；改基Q须另证，完整复合因子必须恢复。
-[710859点真实缺口](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)：48035783889返1径密步、0地图；同一未变物形新局部违约.0267041158，末log .14005727/Gram .14620885。art16158819922/50865523B/6f31411ad701335d1bf2f24a9d69820e2362deabb5c405060abce03f0019f07b；joint18/material1，20216工作站/1744旧双足。唯一 **48046623852/J147409339018**（cb441c6f）/157457c2＋28c123c6，11:33仍科学；全部新点入焦/两号非局部球，旧南/腰足显式重映，必须真修复。
-[新整银行径密源](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md)只消费480466真实返回；92eede5e保持原2e−8残量门，以原行/箱构造新可行epigraph，再独立同银行谱比较。原428352点超限LP仍拒、不重；物理/基Q/复合/足/D皆不变，物理若坏仍坏，仅材料计数可增；唯一48051194597/J147425039501（91f0f155，21a88838/92eede5e）已编译并只待480466实返；尚无新结果。
+[原18完整盘](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)48020305227原212482站log .13419548，3400F/2Γ/612Q/36ρ/D。原Q全盘逆48044176694已证σmin≥.1277592588；旧粗界不重。新增710859北盘点后同物形暴露真焦违约；[完整实返](notes/2026-12-08-the-first-complete-material-foot-physical-repair-retains-the-actual-focal-failure.md) **48046623852/J147409339018**（cb441c6f，157457c2/28c123c6）0新步、10候选全拒。全1437590足rκ−1=.0267041158，1/4试探降至.01792083仍不合格；D9.510265590/r.952026559，log .14005727/Gram .14620885，20569工作站/2524接触；art16171337018。
 
-[材料空间与全盘逆](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：已证正权有理32→64细分保旧Q的完整函数，仅末浮转换另包；612→2244真实变量。新系数以全域正det＋恒等领/degree1证明逆，不再要求DQ近恒等。只接480511末件后运行；物形、全部足和真门不变，尚无新优化结果。
+[新径密实返](notes/2026-12-08-one-new-feasible-radial-step-lowers-the-log-target-without-repairing-the-physical-field.md) **48051194597**：新可行epigraph原行残0、原2e−8门不改；log .1370988575，普通Gram反升.1469414532，物形未修，material2/joint18，art16172456021。[实际Q64全盘逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md) **48054264739/J147435562240**（95b5ea4d/ec3fb565）：精确有理细分后σmin≥.12775925877532146，完整metric峰不变，612→2244真Q列，art16173746433；只增表示计数。其向量物理后继 **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）已接真Q64；坏父必须修复，改Q另证，不以旧证明替新基。
+
+三个真实新求解：①[正SPD流支持](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md) **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）已接480466及其已付固定A，原焦/球/径/逆/张量门不减；②[两物理样条银行](notes/2026-12-08-local-physical-enrichment-retains-the-whole-parent-and-checks-every-new-support-point.md) **48064391640/J147470474482**（2c5dda70，a708f6fa/18a9a60c）只待①实际末场，64旧场＋128真新列/全支撑足；③[独立几何恢复](notes/2026-12-08-an-explicit-true-geometry-restoration-stage-keeps-the-complete-material-metric-fixed.md) **48072881110/J147500103466**（0fe31b46，a5e69c62/14aceca6）只接480466，冻结完整g、真V严格降、独立恢复计数，绝不冒合格joint；已编译并科学。
+
+另[真实标量正流＋自由Q64](notes/2026-12-08-the-whole-C2-disk-uses-an-exact-scalar-flow-and-a-genuinely-free-material-chart.md) **48075663620**（7f25ef4c，da87167e/02e95828/dde5de90）只接已返480542；1156高度/2244Q/36ρ/D，实际父生成函数全部保留，真指数有限差入焦/球；坏父先独立恢复后转共同步，腰Γ明确固定子族。输入SPD报告从480466实际工件复用前核全物理数组同一，不重LP。
+
+[Hopf实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653/J147481463892只价完整保存二喷，真Q下逐点共形下界max .13159019；14采样奇绕和偶环时期只作线索，art16171750795。根各线仍欠同一完整共同g、全时C²裸管、同相双宏和冻结精化。
+
+
+待解准确命题：在同一真实完整C²盘和其字面柱形领上，求一个全盘材料微分同胚Q和单径密ρ，使整盘真实诱导张量等于Q拉回径规张量，同时完整闭物的全部焦距及正线性流内偏支持满足给定r；随后把此同一裸S¹族与原圆座/真凹片合成同相双宏，给全时reach与固定参数的精化。有限张量下降、有限支持量或材料图可逆性各自都不足以推出此命题。
 
 ## B global：同一冻结物上的完整Green和互补流
 

@@ -210,3 +210,5 @@
 - [守两标的精确面积二式配准](results/R940-exact-area-registration-preserves-both-marked-points-but-the-harmonic-periods-of-the-complete-rescaled-torus-still-require-a-physical-change.md)仍被真实两周期排至任GL₂Z ε>27.1555ppm。
 
 - [真实非平径规极盘、正宽转换环的全材料有向曲率/支撑/直径与整球重计](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)，48074595357/A16173637426。
+
+- [实际Q64整盘C²逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md)：48054264739精确有理细分与C¹舍入转移，σmin≥.12775925877532146、det≥.01632242820281956；2244真图变量，原完整物形与张量峰不变，不计物步。
