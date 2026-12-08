@@ -197,3 +197,8 @@
 
 - 2026-12-08 02:33 UTC｜exact_jet_extension：47968059933 的20时全物理/材谱1.967067→1.926873；47969010384证强守原κ的13/24至14/24段有尖点，三旧稿已勘误。新负振幅脊全时规律，57时SPD峰.515707、材幅2.986475、初D=66/7，正式e865b2d1、H f1b28bd6。
 - 题外独立native hosts .github/workflows/exchange-the-actual-twenty-phase-spectral-and-physical-torus-constraints.yml、.github/workflows/test-all-saved-tangent-branches-and-a-regular-negative-amplitude-torus.yml已实返。新增 .github/workflows/continue-the-regular-whole-torus-under-actual-time-pair-spectra.yml（1cc60029）仅触57时整面非零谱导、全时焦/端标与远足三个新核，待原回执。#49在02:32恢复。
+
+- 2026-12-08 02:39 UTC root：24步双C²盘结果b9a25367/30d4776d；同基底补1点后47971672684只1真新步到25，有限几何缺7.06e−16，6bf3a135/a97163a4，实际末态继续求g。
+- 真硬形47963538205实际0接受，6c2398d4/68d31155；保存02-05方向，下一改真实H(k(α))与自由系数同步，原拒步不追认。
+- 题外host .github/workflows/actual-c2-disk-full-field-focal-exchange.yml df29cf7a、actual-dual-partial-pull-continuation.yml 56b606d7；新keeper47972033206先真双pull成功再退旧，保持每20min检查规则。
+- App49从02:19:49统一退避，02:32:05根独探及新源必要写恢复；双README未变，全部原验收门保持。
