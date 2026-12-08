@@ -40,7 +40,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## C exact jet extension
 
-[有理环面](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)严格达全时reach≥.94819989226、D₀≤9.4815804、同刻δmat≥2.87953019及δE≥1.29186427，调和面积排全部配准至1005.730ppm。[8+2+4实体的102材步](results/R940-a-full-anchored-material-atlas-reduces-the-four-step-torus-spectrum-and-a-curvature-compatible-target-rejects-its-first-world-step.md)在65时使相对峰.187072→.128002，但[Arb真焦及全规范化](results/R940-a-directed-single-focal-ray-retires-the-four-step-torus-geometry-and-five-world-steps-pay-part-of-a-separate-fixed-target-area-debt.md)严格证t=1/16厚度缺>.00017294756，任重注册同排，实改几何中。另一路冻结g*全域曲率过，五新世界步使57时log.213307→.204832，A(g*)≈248.62118，至少一相面积仍缺5.43%对数；D₀实搜9.490104，连续管在新物须重证。
+[原有理环面](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)全时reach≥.94819989226、同刻双宏已严过，任配准仍需≥1005.730ppm。[真实修复与新固定指标](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md)：8+2+4旧物在$t=1/16$缺焦，新实体$9.4790584≤D₀≤9.4835$、该两主焦>.950804，同刻材幅≥2.878919047、像幅≥1.294344991。全域其余焦/双足待核。独立A5同面积新固定g全域639135叶0余，$|K|<1.084989$、正负曲率积分均>14.1181；44真物理+材料步在57时将相对峰.170111→.156400，但初D9.504788与焦.948700实测越门，保真方向修形。共同g仍欠。
 
 ## D cap　Bour 闭环的全局共同度量
 
