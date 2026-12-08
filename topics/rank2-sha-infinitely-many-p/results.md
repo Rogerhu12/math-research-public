@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1455（两张真实有理对角表与双惯原符号的Mordell–Weil校准）**。两 diagonal primitive pairs 同在B3∞，完整2/3/5环面不变行给固定有理表，真实二进半径二投影概率为1/6。两个不同残域的δ-Weil张量直接给两Kummer行NormDet；完整EE、RR与原ER比较保留RR平凡角色修正、未平均qr及固定Betti/Tate常数。每个研究惯素及任意深度可正密度选择q再选择r，使已知MW张量和RR混合符号同时primitive；有限Sha时原EE与ER指数精确读通常主部阶。尚缺原混合符号在无穷研究素数上的非深消零。[完整证明](results/R1455-two-rational-diagonal-tables-and-the-mordell-weil-calibration-of-the-original-mixed-symbol.md)。
+
 - **R1454（跨研究素数的同一Brandt表、完整Hecke恒等式与真旧轨非零质量）**。原三进整相位排除不同研究p之间的全部根单位差，得到同一固定旧表。真实全局Hecke作用、射线素的Galois迹和两个不同Hodge–Tate角色识别固定有限CM扭族，继而给每个好惯辅助素的零和及射线分裂素的两个完整膨胀项。R1380与原unit Mellin积证明H_X的旧轨具有一个固定非零中心值；绝对轴对数的有限真实组合等于Brumer非零线性式。原坏条件尚未控制全部旋转旧项，不能从这个非零组合直接推出所需无穷素数。[完整证明](results/R1454-one-fixed-ordinary-brandt-table-and-the-complete-good-hecke-identities-of-the-original-theta-sections.md)。
 
 - **R1453（两个惯性辅助素与固定秩二曲线的混合有限群符号）**。对两个互异好惯素q,r，在原四次向量的完整双第一球上取两个有限圆群的混合张量符号W及指数I；令d=gcd(q+1,r+1)。每个充分大惯素因子p|d/gcd(d,I²)均证固定E225整个通常Sha[p∞]有限。全射线的互Frobenius与p自动分裂，单轴原值精确零，两个未平均局部因子恰为qr；两符号下降与两个边际使二阶混合系数不丢相位。可容辅助对无限仍未保证所需混合符号非零，无穷研究素数的见证尚待证明。[完整证明](results/R1453-two-inert-auxiliary-primes-and-one-mixed-residue-symbol-for-the-fixed-rank-two-curve.md)。

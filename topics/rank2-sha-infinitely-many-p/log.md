@@ -139,3 +139,7 @@
 2026-12-08 23:03:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1454。原三进整相位排除不同研究p之间的全部根单位差，得到同一固定旧表。真实全局Hecke作用、射线素的Galois迹和两个不同Hodge–Tate角色识别固定有限CM扭族，继而给每个好惯辅助素的零和及射线分裂素的两个完整膨胀项。R1380与原unit Mellin积证明H_X的旧轨具有一个固定非零中心值；绝对轴对数的有限真实组合等于Brumer非零线性式。原坏条件尚未控制全部旋转旧项，不能从这个非零组合直接推出所需无穷素数。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 23:03:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 23:15:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1455。两 diagonal primitive pairs 同在B3∞，完整2/3/5环面不变行给固定有理表，真实二进半径二投影概率为1/6。两个不同残域的δ-Weil张量直接给两Kummer行NormDet；完整EE、RR与原ER比较保留RR平凡角色修正、未平均qr及固定Betti/Tate常数。每个研究惯素及任意深度可正密度选择q再选择r，使已知MW张量和RR混合符号同时primitive；有限Sha时原EE与ER指数精确读通常主部阶。尚缺原混合符号在无穷研究素数上的非深消零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 23:15:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
