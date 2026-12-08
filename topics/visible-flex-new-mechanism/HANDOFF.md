@@ -41,7 +41,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
 
-冻结g第10真物步，920239点过几何，最小焦2.07e−6。两物理半面积104.1833/104.2102；同一细角八分解两求积L²=.13280/.12765、L⁶=.30380/.27190，回推面积均过严格窗。[真面积步、全导、回执](results/R940-a-tenth-physical-step-increases-the-real-sphere-area-and-decreases-both-resolved-Green-measures-with-the-target-metric-fixed.md)
+冻结g第11真物步，18组真实焦/径站开片参与，920239站最小焦6.71e−5。物理半面积104.1954/104.2220；同一解两求积L²=.13270/.12755、L⁶=.30349/.27163。全域管与连续积分待证。[真实回执及载荷归属](results/R940-the-eleventh-physical-sphere-step-releases-the-real-focal-contact-regions-at-the-same-frozen-material-metric.md)
 
 ## C exact jet extension
 

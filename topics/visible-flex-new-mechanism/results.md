@@ -258,3 +258,5 @@
 - [原始二喷的整球法管纯多项式判据及关联余项](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)和[同一真腰、按自身D₀/10立即饱和的完整弱球](results/R940-a-complete-weak-sphere-at-its-true-diameter-scaled-reach-can-saturate-radial-curvature-immediately-outside-the-fixed-waist.md)；后者可由同径门C²凸球逼近，解释为何远端活跃可容而弱极限缝上双向变分仍不可直接调用。
 
 - [四十步未滤波真实面积密度及两Poisson物荷](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)。独立几何焦超限，当前全时谱与实体约束仍联解。
+
+- 冻结g第11真物步，18组真实焦/径站开片参与，920239站最小焦6.71e−5。物理半面积104.1954/104.2220；同一解两求积L²=.13270/.12755、L⁶=.30349/.27163。全域管与连续积分待证。[真实回执及载荷归属](results/R940-the-eleventh-physical-sphere-step-releases-the-real-focal-contact-regions-at-the-same-frozen-material-metric.md)
