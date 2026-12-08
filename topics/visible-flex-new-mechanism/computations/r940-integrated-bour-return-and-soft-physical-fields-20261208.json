@@ -2,7 +2,7 @@
   "entry": "displaced.py",
   "programs": {
     "displaced.py": [
-      "scripts/r940_transfer_a_concrete_nonzero_shared_covector_displacement_through_the_entire_certified_quartic_tube.py",
+      "topics/visible-flex-new-mechanism/scripts/r940_transfer_a_concrete_nonzero_shared_covector_displacement_through_the_entire_certified_quartic_tube.py",
       "2233424a374c20d9f44655b1b2c5b7e5e08ff457"
     ]
   },
