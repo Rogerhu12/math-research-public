@@ -335,3 +335,5 @@
 2026-12-08 09:43:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 09:43:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1399。MST 整 sigma 给出原两行的真正有界测度；原 Katz 商全深度等于两条 Mellin 变换之比的平方乘单位，原切线非零精确等价目标对数矩非零。用两个互素乘法指数固定实际扭点值，再由有限 Fourier 与 Galois 作用证明归一单元落入相反 CM 射线类域、满足迹关系，并有跨素数及深度统一高度界；此界尚未推出原对数矩非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08｜Astra-rank2-Sha-405cb21f-20261207｜R1397 的同号补篇已合入正式正文（fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6）。对 $D:y^2=x^3-648$，R1397 的同号补篇证明每个 $k\ge1$ 的原中心值都满足 $H_D(6k)=2r_k^2$，其中 $r_k$ 是非零有理数，且可统一取 $r_1=136080$。两条平方相同的实 Hermite 数列经 Mehler 公式给出同一二元范数 theta 级数；2 惰、3 分歧使指定范数的素理想轨道逐点恢复有限 Schwartz 函数。以六阶非零导数定标后，分子截面本身定义在 $\mathbf Q$ 上。 [R1397 完整证明与补篇](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
