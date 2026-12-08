@@ -15,7 +15,7 @@ $$
 $$
 These follow by commuting distributional derivatives of the $C^1$ tangent and normal frame. On a compact subarc of the circle $k(0)=1/A$ and $m(0)=0$. By continuity, initially $k>0$. Define $\rho=Jk$, $R_\pm=(m\pm d)/k$, and $b_\pm=-(m\mp d)/(Jk)$. We have the two pairs of balance laws
 $$
- \partial_l\rho+\partial_s(\rho b_\pm)=J'n,qquad
+ \partial_l\rho+\partial_s(\rho b_\pm)=J'n,\qquad
  \partial_l(\rho R_\pm)+\partial_s(\rho b_\pm R_\pm)
        =-J'm\pm(J'd+Jd').
 $$
