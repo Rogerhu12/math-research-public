@@ -9,6 +9,8 @@ from scipy.spatial.distance import pdist
 import clarabel
 import r940_continue_the_actual_period_corrected_torus_under_positive_full_density_pressure_and_certified_degree_one_material_charts as post
 
+import r940_differentiate_the_same_torus_tensor_in_the_complete_world_field_both_material_coordinates_and_the_free_common_metric as joint
+
 chart = post.chart
 NT, NX, NY = 9, 12, 6
 SITES = NX*NY
@@ -255,6 +257,7 @@ def fdcheck(lay,v,q):
 
 def main():
     world=World()
+    joint_fd=joint.check_on_physical_scene(world,Basis,post.world,chart.grid)
     train=Layout(world,np.linspace(0.,.7,25),chart.grid(60,24))
     held=Layout(world,np.linspace(0.,.7,37),(chart.grid(83,31)+[.173/83,.213/31])%1)
     v=np.zeros((NT,NX,NY,2));q=np.zeros((NX,NY,3))
@@ -297,7 +300,7 @@ def main():
     six=np.array([out.transform(h,v,True).reshape(96,32,6,3) for h in out.hs])
     mid=I+symmetric(out.bs.field(q)[0]);g=out.frame@mid@out.frame.swapaxes(-1,-2)
     m,k=mark(world,v);integer=np.rint(v*Q).astype(np.int64)
-    summary=dict(fd=fd,reference_times=TIME.tolist(),initial_held=base,final_held=best,
+    summary=dict(fd=fd,joint_world_material_and_target_fd=joint_fd,reference_times=TIME.tolist(),initial_held=base,final_held=best,
         fine_initial=fine_initial,fine_final=fine_last,initial_sampled_mark=mark0,initial_physical_diameter_sample=world.sampled_D0,
         final_sampled_mark=m,pair_index=k,degree_one_det_numerator=int(chart.integral_det(integer)),
         degree_one_det_denominator=Q**2,common_tensor_coefficient_eigen_lower=positive_metric(q),
