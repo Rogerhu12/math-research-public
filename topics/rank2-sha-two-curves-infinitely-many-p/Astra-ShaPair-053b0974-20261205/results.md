@@ -375,3 +375,16 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 原Robert函数g的全E[m]加法Weil-resolvent R_w=Σ e(w,P)^−1g(U+P)由分离旧p′极点证明非零、exact角色。实际B=(J_t×E)/graph(−Q_t)的(π,ρ)=([m]X,[m]U)有限fiber精确承载原z_t；Jacobian theta-resolvent S_w补偿另一角色。原D_1处真读数为G_w([D_1])^((s²−1)/m)=e(w,Q_t(F_s²−1)Ã)，并以自足Weil reciprocity等于原mV函数的f(F_sD_1)/f(D_1)之(s+1)/m幂。函数非零不保证该点评价；固定Pell常数在weak ray仍Kummer零，不能替代S_w。
 
 [完整证明](results/R57-fortieth-supplement-the-original-robert-function-and-the-one-prime-visibility-torsor.md)；[归先、范围与actual同步回执](notes/the-robert-resolvent-the-actual-visibility-fiber-and-source-sync27-20261208.md)。
+
+
+## R57.41 — The actual three-prime BF class and its same-support original CM span
+
+[Full proof](results/R57-forty-first-supplement-the-three-prime-beilinson-flach-class-and-its-original-cm-span.md).
+
+For the actual globally divided, angularly divided target Beilinson–Flach system of R57.39 at the split ordinary study primes, the classes with at most two angular primes vanish globally. Every three-prime class satisfies the usual conditions on both original curves and has whole-zero restriction at its three selected arms. If its order at depth $p^a$ is $p^j>1$, then both original usual whole primary groups are finite of exponent at most $p^{a-j}$. A fourth permitted prime detects a target quotient of order at least $p^j$. The detection ray and all coefficient and local conditions are stated in the proof; no size bound is imposed.
+
+At the first digit, if $x=k_I\ne0$, the four-prime target quotient at every additional allowed $t$ is nonzero precisely when the selected finite reading of $x$ is nonzero. The proof pairs with $x^c$ and keeps the one potentially nonusual original study component. The three old finite rows on the four rational dual Mordell–Weil directions then have rank three, and their kernel is the line of $x^c$, with actual cofactor coordinates.
+
+Each rational component $x_\delta$ lies in the span of the genuine signed Shimura classes of R57.33 at the same original three primes, after coefficient extension. This follows from R57.22's same-packet minimal valuation, R57.33's reciprocity with the chosen new prime removed, and independent prescription of the two rational Kummer rows. No identity or converse between the Euler systems is asserted.
+
+No three-prime target class is proved nonzero at infinitely many study primes. Both original goals remain open. See the [source and verification note](notes/the-three-prime-bf-class-its-same-support-cm-span-and-literature-update-20261208.md).

@@ -204,3 +204,12 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 ## 真实visibility fiber的点评价
 
 原Robert函数g的全E[m]加法Weil-resolvent R_w=Σ e(w,P)^−1g(U+P)由分离旧p′极点证明非零、exact角色。实际B=(J_t×E)/graph(−Q_t)的(π,ρ)=([m]X,[m]U)有限fiber精确承载原z_t；Jacobian theta-resolvent S_w补偿另一角色。原D_1处真读数为G_w([D_1])^((s²−1)/m)=e(w,Q_t(F_s²−1)Ã)，并以自足Weil reciprocity等于原mV函数的f(F_sD_1)/f(D_1)之(s+1)/m幂。函数非零不保证该点评价；固定Pell常数在weak ray仍Kummer零，不能替代S_w。
+
+
+## After R57.41: a genuine three-prime class, its strict line, and the remaining scale
+
+[R57.41](results/R57-forty-first-supplement-the-three-prime-beilinson-flach-class-and-its-original-cm-span.md) now proves vanishing of the actual divided BF classes through two auxiliary primes, usualness and whole strictness at three, and the full-primary exponent bound from any finite-depth nonzero three-prime class. It also compares a nonzero first-digit BF class with the span of actual original signed Shimura classes on exactly the same support.
+
+The missing input is still existence of such an original nonzero class at infinitely many study primes. The exact rank-three old row matrix and its cofactor kernel determine only the line of a class **if** the actual BF scale is nonzero. Independently selecting a nonzero Mordell–Weil kernel or a primitive local theta vector does not determine that scale. The pointwise four-prime quotient equivalence also assumes the three-prime class is nonzero.
+
+The new Hexagon quadratic-pencil statement leaves an analogous scalar zero when Selmer rank exceeds two, and the AOR BF/diagonal comparison has its explicit rank-one and nonvanishing assumptions. Neither is a substitute for the unresolved original input.
