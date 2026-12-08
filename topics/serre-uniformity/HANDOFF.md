@@ -36,3 +36,15 @@ root独占formal/五表，代理HOLD main可冻源。contentbound10244源4277cf6
 contentbound ae8831af54398765bff4e94862be6942a1574b9f 已immutable 092161d02d6562807233f5aa6f31a6e8bee60a16 全文核同；12:44与12:49 UNKNOWN均已actual pull后重建恢复，现无未决失败。global新split-only分母/每CM消理想13981源08a95174待全审；height全负纤维Sturm正核真实全部P(E)及多Cartan域无分母界；kummer全N相对任意target的GPP消费者待原文参数审查。primitivecontact源516cc6ef root/kummer全文、root独立1099点整数证书已过，随后正式。
 
 本次推前实际同步：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：primitivecontact
+
+**R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark**（已证明）：[完整证明](results/R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark.md)。同一原R=[m]S、m全部素因子≥41，每个n>1|m有互异r∤6Dn使同一S约化阶精确3n：负D给原J=0的三倍阶接触，正D经真3-isogeny给J=6912。全负sextic twists的primitive numerator估计用局部formal深与V–Y及1099点证书严格付清，split给全惰因子torsion和r≥(n_-−1)²；负D实际p的χK(r)=χM(r)。另保原EDS至多Z₀的互异六倍阶真pole，不混两种支持。
+
+核验：516cc6ef全文root/height/kummer独审；root full rational affine BigInt与height独立复算1099/17/唯一−432三挠；EIS Th2.3与局部解释、V–Y/Ghad primary已读，bad r=ell/潜好惯性/正D dual方向与同一S全部核过。
+
+
+inverseCM63d5d4b0974cb78ccc9fb8f8c2cb1b65882688be 已immutable2c439f84233b9187eee22bc3742f47d440be7412全文核同。primitivecontact已有root/height/kummer完整独审；全负支、positive6912、不带Z₀的3n联系与另带Z₀的n-pole分清。splitcontent08a95174已root全文分析：共轭torus metric、所有nonsplit固定depth、one-sided理想Möbius与1/12权重都核过，待第二全审。height正在将actual aux本身去所有pole与互补两符号纤维合成多Cartan域全P界，未付之前不宣称完成。
+
+本次推前实际同步：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。

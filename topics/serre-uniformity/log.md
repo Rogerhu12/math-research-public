@@ -290,3 +290,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五CM实际全N在4√s<N的每个split好位迫几何order conductor f_s|v_s/gcd(N,v_s)；v_s|N时真F_s同构并B为指定六次剩余。四真level6 rank1族的同一指标必n≡±1(mod L_d)，L=1248624/80376408/255884400/6891502464，且给严格二次高度下界。全部p>37有效；不把与四接触族重叠的指标排除计两次。
 核验：5f2e3f13全文root/global/kummer独审；root实跑全部固定prime/order/lcm证书及独立generator高度，Bisson–Sutherland §2.1与V–Y Th1.3 primary已直接读；同一N/order/slot/指标和所有p>37边界全核。
 实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark.md完整证明及五表同步。
+同一原R=[m]S、m全部素因子≥41，每个n>1|m有互异r∤6Dn使同一S约化阶精确3n：负D给原J=0的三倍阶接触，正D经真3-isogeny给J=6912。全负sextic twists的primitive numerator估计用局部formal深与V–Y及1099点证书严格付清，split给全惰因子torsion和r≥(n_-−1)²；负D实际p的χK(r)=χM(r)。另保原EDS至多Z₀的互异六倍阶真pole，不混两种支持。
+核验：516cc6ef全文root/height/kummer独审；root full rational affine BigInt与height独立复算1099/17/唯一−432三挠；EIS Th2.3与局部解释、V–Y/Ghad primary已读，bad r=ell/潜好惯性/正D dual方向与同一S全部核过。
+实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
