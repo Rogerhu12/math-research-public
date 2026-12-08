@@ -1,0 +1,268 @@
+{
+  "identity": {
+    "endpoint": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+    "x": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+    "fingers": [
+      {
+        "active_area_mm2": 2.808868094095873,
+        "active_nodes": 297,
+        "peak_overlap_mm": 0.023073975444027894,
+        "pressure_normal_force_N": 8.411282594044692,
+        "peak_material": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u": 0.2045307717180855
+        },
+        "current_skin_body_mm": [
+          51.60973077415987,
+          7.864025901076235,
+          0.003927295645238619
+        ],
+        "outward_center_force_N": 8.333782523988699,
+        "center_travel_mm": 0.0,
+        "inward_from_fitted_family_mm": 1.1456898038912573
+      },
+      {
+        "active_area_mm2": 2.808868094095873,
+        "active_nodes": 297,
+        "peak_overlap_mm": 0.023073975443979933,
+        "pressure_normal_force_N": 8.411282594044414,
+        "peak_material": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u": 3.3461234253078787
+        },
+        "current_skin_body_mm": [
+          -51.609730774161825,
+          -7.8640259010696605,
+          0.0039272956458595186
+        ],
+        "outward_center_force_N": 8.333782523988235,
+        "center_travel_mm": 0.0,
+        "inward_from_fitted_family_mm": 1.1456898038912746
+      }
+    ],
+    "index": 16,
+    "grid": [
+      96,
+      512
+    ],
+    "reader": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+  },
+  "measurement": {
+    "membrane_J": 0.005989616971257539,
+    "bending_J": 0.1395171265457554,
+    "extrema": {
+      "middle_min": {
+        "strain": -0.0014592420321478015,
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.003742598214327048,
+        "u_rad": 0.20299679093019987,
+        "sample": "hotspot zoom 2"
+      },
+      "middle_max": {
+        "strain": 0.00318862876262718,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0006237663690545081,
+        "u_rad": 3.3461234253078787,
+        "sample": "hotspot zoom 2"
+      },
+      "exterior_min": {
+        "strain": -0.01833891155212992,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u_rad": 3.3453564349139358,
+        "sample": "hotspot zoom 2"
+      },
+      "exterior_max": {
+        "strain": 0.008925314882759041,
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.23169159093161854,
+        "u_rad": 1.9358837543116794,
+        "sample": "hotspot zoom 2"
+      },
+      "interior_min": {
+        "strain": -0.008238229470712639,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.2860344953836231,
+        "u_rad": 1.7855536370988863,
+        "sample": "hotspot zoom 1"
+      },
+      "interior_max": {
+        "strain": 0.021298618131344687,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.004366364583381556,
+        "u_rad": 3.3461234253078787,
+        "sample": "hotspot zoom 2"
+      }
+    },
+    "regional_strains": {
+      "shoulder side of seam": {
+        "middle_min": -0.00022663517559040123,
+        "middle_max": 0.00022904541908452244,
+        "exterior_min": -0.0006212751086556684,
+        "exterior_max": 0.0005816953028676029,
+        "interior_min": -0.0005042318148899246,
+        "interior_max": 0.0008560310278245189
+      },
+      "equator": {
+        "middle_min": -0.0014443903783245221,
+        "middle_max": 0.0031538628694598968,
+        "exterior_min": -0.017648307057447167,
+        "exterior_max": 0.008587394176959402,
+        "interior_min": -0.007525573826913164,
+        "interior_max": 0.021074727484795344
+      },
+      "cap side of seam": {
+        "middle_min": -0.0001909213872684778,
+        "middle_max": 0.00022905236848019863,
+        "exterior_min": -0.0005110393878400988,
+        "exterior_max": 0.0003990325262137884,
+        "interior_min": -0.0005042942614777689,
+        "interior_max": 0.0007264411095177781
+      },
+      "near pole": {
+        "middle_min": -6.598681881606885e-05,
+        "middle_max": 0.00021427989449925472,
+        "exterior_min": -0.0008619911252022444,
+        "exterior_max": 0.000633098920462343,
+        "interior_min": -0.00021742295532196855,
+        "interior_max": 0.0007390605541686755
+      },
+      "plus contact neighborhood": {
+        "middle_min": -0.0014568358494450643,
+        "middle_max": 0.003188410395248656,
+        "exterior_min": -0.0183321865054973,
+        "exterior_max": 0.0006061397256862423,
+        "interior_min": -0.0020927089578026735,
+        "interior_max": 0.02113420937227939
+      },
+      "minus contact neighborhood": {
+        "middle_min": -0.0014568358494498322,
+        "middle_max": 0.0031884103952433923,
+        "exterior_min": -0.018332186505498452,
+        "exterior_max": 0.0006061397256219838,
+        "interior_min": -0.002092708957838407,
+        "interior_max": 0.021134209372295747
+      }
+    },
+    "shell_J": 0.14550674351701295,
+    "von_mises_MPa": {
+      "exterior": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0031188318452725393,
+        "u_rad": 3.3453564349139358,
+        "sample": "hotspot zoom 2",
+        "MPa": 34.94236364262799
+      },
+      "interior": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.004366364583381556,
+        "u_rad": 3.3453564349139358,
+        "sample": "hotspot zoom 2",
+        "MPa": 38.766303103248205
+      }
+    },
+    "regional_von_mises_MPa": {
+      "shoulder side of seam": {
+        "exterior": 0.8546861330846487,
+        "interior": 1.134676843082742
+      },
+      "equator": {
+        "exterior": 34.024859650436305,
+        "interior": 37.91894744151683
+      },
+      "cap side of seam": {
+        "exterior": 0.7159439604774327,
+        "interior": 0.940762092016711
+      },
+      "near pole": {
+        "exterior": 1.2431072772101,
+        "interior": 0.9528570405737893
+      },
+      "plus contact neighborhood": {
+        "exterior": 34.8159154105337,
+        "interior": 38.61483217175322
+      },
+      "minus contact neighborhood": {
+        "exterior": 34.81591541056098,
+        "interior": 38.614832171764
+      }
+    }
+  },
+  "envelope": {
+    "membrane_J": 0.005989616971257539,
+    "bending_J": 0.1395171265457554,
+    "shell_J": 0.14550674351701295,
+    "middle_max_abs_strain": 0.00318862876262718,
+    "exterior_max_abs_strain": 0.01833891155212992,
+    "interior_max_abs_strain": 0.021298618131344687,
+    "surface_most_compressive_strain": -0.01833891155212992,
+    "surface_most_tensile_strain": 0.021298618131344687,
+    "exterior_von_mises_MPa": 34.94236364262799,
+    "interior_von_mises_MPa": 38.766303103248205,
+    "surface_von_mises_MPa": 38.766303103248205
+  },
+  "extrema": {
+    "middle_min": {
+      "strain": -0.0014592420321478015,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.003742598214327048,
+      "u_rad": 0.20299679093019987,
+      "sample": "hotspot zoom 2"
+    },
+    "middle_max": {
+      "strain": 0.00318862876262718,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.0006237663690545081,
+      "u_rad": 3.3461234253078787,
+      "sample": "hotspot zoom 2"
+    },
+    "exterior_min": {
+      "strain": -0.01833891155212992,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.0018712991071635238,
+      "u_rad": 3.3453564349139358,
+      "sample": "hotspot zoom 2"
+    },
+    "exterior_max": {
+      "strain": 0.008925314882759041,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.23169159093161854,
+      "u_rad": 1.9358837543116794,
+      "sample": "hotspot zoom 2"
+    },
+    "interior_min": {
+      "strain": -0.008238229470712639,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.2860344953836231,
+      "u_rad": 1.7855536370988863,
+      "sample": "hotspot zoom 1"
+    },
+    "interior_max": {
+      "strain": 0.021298618131344687,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.004366364583381556,
+      "u_rad": 3.3461234253078787,
+      "sample": "hotspot zoom 2"
+    }
+  }
+}
