@@ -1,0 +1,21 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d.py",
+    "c0140ce6573afb7cfcb6bc62fb2230d18b70b96196c50f66b9d5bcfce424b44c"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
+    "6c595dea6333d00a1b282b1a9f6437892c3c40d311b639e7bca2624e4375d962"
+  ],
+  "physical_request": null,
+  "physical_job": null,
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "original_manifest": null
+}

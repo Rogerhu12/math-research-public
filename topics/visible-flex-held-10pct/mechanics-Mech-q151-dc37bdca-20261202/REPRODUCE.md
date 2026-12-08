@@ -295,3 +295,13 @@ H2 498新pure已实际核21项读取范围，只有旧六步state/gradient两件
 后继`read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d_template.json`须待实际run/job/ZIP后填。原reader按physical_entry动态构造新Epoch；新pure仅显式核完整saved/live记录并映射根decision的实际梯度，后代仍核真实父trial_gradient。旧决定不重写，原bank/当前场/材料工作/source/face比较继续。未来执行字段此批均null，不伪装旧producer。
 
 native第八行只注册新worker对应原15723762624.zip，原路径original_material_frame/replay_3011/parent_inputs/original/15723762624.zip及真实备份源保持；helper只联动表SHA，不改变两个原input hook。
+
+## 504：只改新方向，原断点和接受判据保持
+
+`contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d_template.json`的received、parent_reader_request、direction_origin必须在501真实完整读回后绑定。首次direction_origin固定该实际501边界；以后只推进received及真实parent读器，原边界、内层d41计划和501 selector identity保持。新外层真实entry/来源另记，不伪装原b4b或501producer。
+
+原400 search已经形成完整loaded-contact/two-spring/reference-H0/last-four-total-secant矩阵；新callback直接调用原contact_phase_fine_trust.direction(matrix,g,2)，失败用原previous.diagonal(matrix,g,2)。不重复secant、不重装配额外矩阵、不改旧direction读取分支。原有限下降、pose、paired功和Armijo仍决定是否接受。记录实际route/shift/g/delta/矩阵hash/四对原s-y出处；无完整逆或矩阵出库，也不声称重算了当前非线性Hessian。
+
+模型向量NPZ使用iteration+完整文件SHA的唯一名字。原未提交输入保持原字节并可与后来同iteration另一已提交方向共存；原已提交输入不得降格。futurepure验证原成员全部覆盖、旧choice与新choice真实来源、实际原决策以及原source/face。两模板本批均不填未来执行，不新增数值作业。
+
+REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv`（固定f2393f92…，14759 B/bafa24fb…）。腰力为两侧各自absolute_load的较大值，不求和或平均；上极矩用upper_torque_Nm_absolute_load，原signed_first_value、first_angle_deg、first_leg仍在CSV。每个端部接触点切力=|Tupper|/(2×.010 m)，与16个原upper_tangential_per_finger_N完全一致。只作读数与呈现，不重算壳场；前缀/整圈和局部后继不混并。

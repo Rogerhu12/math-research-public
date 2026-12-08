@@ -1,0 +1,336 @@
+{
+  "schema": "q151-future-original-full-model-direction-implementation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 504,
+  "previous_publication": {
+    "commit": "6cc08ebd8b814b0627356a4454484e72e86a5928",
+    "parent": "4256a2b4459206bfef64df3d8ccc1ecd4158e1ad",
+    "root_tree": "70ecd55ff0f26f526a64fb482f3c1f568b08407a",
+    "current_head": "6cc08ebd8b814b0627356a4454484e72e86a5928",
+    "engineering_tree": "8fad6540e59d72d7759322715eafeb9ddf968561",
+    "engineering_bytes": 199566015,
+    "files": 13,
+    "attempts": 1
+  },
+  "science_files": [
+    {
+      "ref": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+      "path": "scripts/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
+      "bytes": 15133,
+      "sha256": "6c595dea6333d00a1b282b1a9f6437892c3c40d311b639e7bca2624e4375d962",
+      "git_blob": "b08cc4a80e7efe9303e84d236ed59511e1b2e3b8"
+    },
+    {
+      "ref": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+      "path": "parameters/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d_template.json",
+      "bytes": 5883,
+      "sha256": "607a94a2186546a870164a8eb6da16197a98dd221d830e96208b1eef860455c4",
+      "git_blob": "b6c457363f3eea16c8f7ee2d23b5a5fab8f6cb3e"
+    },
+    {
+      "ref": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+      "path": "scripts/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d.py",
+      "bytes": 12419,
+      "sha256": "c0140ce6573afb7cfcb6bc62fb2230d18b70b96196c50f66b9d5bcfce424b44c",
+      "git_blob": "9a80fdc871154bad109f6ca4e5b536aa88c7adca"
+    },
+    {
+      "ref": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+      "path": "parameters/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d_template.json",
+      "bytes": 793,
+      "sha256": "b759235567c5eae2327548edefb8fdb23a6717f5313d2bfb2053719a582e6dd4",
+      "git_blob": "ba93b69f6c6c30945d90f968f84cb6698c408c6b"
+    },
+    {
+      "ref": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+      "path": "notes/H020_full_shifted_future_direction_source_review_4f20805d.json",
+      "bytes": 4945,
+      "sha256": "b721a27eb50a7aa310ec0f8df71c28b72cd955fd833881ad76497b240de9b808",
+      "git_blob": "35f6e415ca41cff29e3955014c1a25e0228d42dd"
+    }
+  ],
+  "purpose": "Improve only future H020 search directions by using the already assembled original coupled approximation instead of discarding its off-diagonal action.No currently running job or retained trial is replaced.",
+  "received_diagnosis": {
+    "source": {
+      "ref": "2b4cdbf2ef7a08f9b2a8801f509e39fb8f5a3a23",
+      "path": "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "bytes": 91970,
+      "sha256": "3155f8032ecbd7d2e056ef2a961082c8578763dbb8f8f20dfc4a3572d2d9cb8f"
+    },
+    "accepted_steps": 8,
+    "projected_residual": 0.0011450479791428178,
+    "previous_accepted_alpha": 0.08908418128362565,
+    "actual_paired_work_Nmm": -6.83446032674234e-11,
+    "original_directional_slope_Nmm": -1.5343833783147026e-9,
+    "accepted_directional_derivative_Nmm": 6.994613159766656e-16,
+    "interpretation": "Near-zero derivative along the old direction does not make the full projected residual small.The original minimum-work selector changes candidate choice,not direction coupling.No unique cause or future speedup is proved."
+  },
+  "implementation": {
+    "matrix": "Original1931-coordinate loaded contact/two-spring tangent plus natural reference H0 and original last-four total-gradient secants;not the exact current nonlinear G5 material Hessian.",
+    "solver": [
+      "scripts/contact_phase_fine_trust_4f20805d.py",
+      "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+    ],
+    "method": "Existing symmetric shifted Cholesky/secular radius solve;on actual numerical failure or non-descent,use the original complete diagonal function.",
+    "radius": 2,
+    "curvature_filter": 1e-12,
+    "secants_applied_once": true,
+    "retained_direction_branch": "unchanged",
+    "new_direction_only": true,
+    "new_material_integration": false,
+    "full_matrix_or_inverse_saved": false,
+    "material_acceptance": "Original paired work,pose,Armijo,2e-5 stationarity and adjacent2% comparisons unchanged.",
+    "selector_producer": [
+      "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+      "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+    ],
+    "true_new_producer": [
+      "scripts/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
+      "6c595dea6333d00a1b282b1a9f6437892c3c40d311b639e7bca2624e4375d962"
+    ],
+    "future_execution": null,
+    "future_archive": null
+  },
+  "static_review": {
+    "reviewers": [
+      "root whole original files plus exact final patch reconstruction",
+      "contact_restore_428 narrow original-interface review"
+    ],
+    "source_commit": "7e380079e680e37c63e0cee57989ca41d5f93c37",
+    "compiled_or_executed": false,
+    "old_pending_directions_unchanged": true,
+    "actual_signed_source_anchors_unique": true,
+    "module_identity": "The501 module(ref) verifies the file then uses importlib.import_module(path.stem);both contexts retrieve the same sys.modules instance,so the temporary inner.run replacement reaches the cloned outer run.",
+    "orphan_contract": "Every new proposal uses its real NPZ SHA in its filename.Previous committed and uncommitted member bytes remain under the original full-inventory checks.Prior orphan files can remain alongside a separately committed direction;committed inputs cannot be downgraded.",
+    "offline_reconstruction": "Original89a8 files were read whole.Only the exact supplied orphan fix and dependent SHA fields were applied.All five final complete files matched the independently supplied7e380 byte counts,SHA256 and Git blobs while API reads were rate-limited.",
+    "no_new_scientific_gate": true
+  },
+  "active_501_last_known": {
+    "observed_at_utc": "2026-12-08T19:45:18Z",
+    "run_id": 48142297821,
+    "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+    "jobs": [
+      {
+        "case": "H020",
+        "job_id": 147747060878,
+        "step5": {
+          "start": "2026-12-08T19:28:17Z",
+          "end": "2026-12-08T19:28:23Z",
+          "conclusion": "success"
+        },
+        "step6": {
+          "start": "2026-12-08T19:28:23Z",
+          "end": "2026-12-08T19:40:25Z",
+          "conclusion": "success"
+        },
+        "step7": {
+          "start": "2026-12-08T19:40:25Z",
+          "status": "in_progress"
+        },
+        "steps10_11_12": "pending"
+      },
+      {
+        "case": "H060",
+        "job_id": 147747060841,
+        "step5": {
+          "start": "2026-12-08T19:28:21Z",
+          "end": "2026-12-08T19:28:25Z",
+          "conclusion": "success"
+        },
+        "step6": {
+          "start": "2026-12-08T19:28:25Z",
+          "end": "2026-12-08T19:41:11Z",
+          "conclusion": "success"
+        },
+        "step7": {
+          "start": "2026-12-08T19:41:11Z",
+          "status": "in_progress"
+        },
+        "steps10_11_12": "pending"
+      }
+    ],
+    "next_shared_window_utc": "2026-12-08T20:15:00Z",
+    "source": "single actual GitHub run/jobs observation shared by h2_reader_binding",
+    "new_numerical_claim": false
+  },
+  "active_503_last_known": {
+    "run_id": 48149666592,
+    "job_id": 147773148252,
+    "source_commit": "6cc08ebd8b814b0627356a4454484e72e86a5928",
+    "observed_at_utc": "2026-12-08T20:05:26Z",
+    "state": "plan success;physical job started;steps5–7pending",
+    "owner": "contact_restore_428",
+    "next_owner_window_utc": "2026-12-08T20:28:00Z"
+  },
+  "active_657_last_known": {
+    "run_id": 48133094082,
+    "job_id": 147714369058,
+    "source_commit": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+    "observed_at_utc": "2026-12-08T19:52:24Z",
+    "step7_started_at": "2026-12-08T18:52:04Z",
+    "step7_status": "in_progress",
+    "steps8_to12": "pending",
+    "next_owner_window": "2026-12-08T20:37:00Z",
+    "new_science_received": false
+  },
+  "other_physical_last_known": {
+    "observed_at": "2026-12-08 20:12:54 UTC",
+    "runs": [
+      {
+        "run_id": 48113301417,
+        "jobs": [
+          {
+            "job_id": 147643981677,
+            "name": "H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality",
+            "status": "in_progress",
+            "solver": {
+              "name": "Run the requested shell calculation",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 7,
+              "started_at": "2026-12-08T17:11:35Z",
+              "completed_at": null
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 48115693695,
+        "jobs": [
+          {
+            "job_id": 147652551410,
+            "name": "H080-fixed-free50-from-30-scaled-gradient-steps-and-308-trial-tiles",
+            "status": "in_progress",
+            "solver": {
+              "name": "Run the requested shell calculation",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 7,
+              "started_at": "2026-12-08T17:24:38Z",
+              "completed_at": null
+            }
+          },
+          {
+            "job_id": 147652551456,
+            "name": "H040-soft-free270-continue-4-steps-and-900-tiles-from-the-verified-cycle",
+            "status": "in_progress",
+            "solver": {
+              "name": "Run the requested shell calculation",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 7,
+              "started_at": "2026-12-08T17:25:00Z",
+              "completed_at": null
+            }
+          },
+          {
+            "job_id": 147652551518,
+            "name": "H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
+            "status": "in_progress",
+            "solver": {
+              "name": "Run the requested shell calculation",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 7,
+              "started_at": "2026-12-08T17:28:01Z",
+              "completed_at": null
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 48123057356,
+        "jobs": [
+          {
+            "job_id": 147678701950,
+            "name": "H080-fixed-sync-return310-eight-steps-and-672-tiles-exact-native-cycle",
+            "status": "in_progress",
+            "solver": {
+              "name": "Run the requested shell calculation",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 7,
+              "started_at": "2026-12-08T18:00:07Z",
+              "completed_at": null
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "api_status": {
+    "first_limit_utc": "2026-12-08T20:13:16Z",
+    "last_single_retry_utc": "2026-12-08T20:26:49Z",
+    "result": "Core API rate limit;no fresh501/503 numerical state received.",
+    "next_single_probe_utc": "2026-12-08T20:43:00Z",
+    "interpretation": "Read quota limit,not a convergence result or a write-permission denial."
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147769651394,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T20:01:00.036300+00:00",
+    "private_completed_utc": "2026-12-08T20:01:06.559643+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T21:01:00.036Z",
+    "source": {
+      "ref": "905c40bb40f8651df161c932508507204937b990",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-11-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "0aa074f03ecec2d52602dc76db479d7aded9bbf82d2d4c4771300198f7ce0364"
+    },
+    "next_request_target_job_id": 147769651394,
+    "next_request_utc": "2026-12-08T20:43:00Z",
+    "request_deferral": "Known core API limit;single recovery probe first.Original hourly actual-pull deadline unchanged."
+  },
+  "native_retry": {
+    "at_utc": "2026-12-08 20:37:30 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T21:07:30Z"
+  },
+  "no_new_jobs": true,
+  "remaining": "Original seven local gates plus265/275 remain.Previously accepted numerical values unchanged;REPORT opening and the same604-control force presentation clarified.",
+  "report_presentation": {
+    "previous": {
+      "path": "REPORT.md",
+      "bytes": 99965,
+      "sha256": "ac8d61ba9a7e4a03d152c63c9dece9d746cec775dc758ab554a71c7595ffd0c1",
+      "git_blob": "d0afa055735abe7021f5cad7c380ddd64dc4be8c",
+      "ref": "f2393f92021a6ae0919e5d0112d4bddb5446b450"
+    },
+    "updated": {
+      "path": "REPORT.md",
+      "bytes": 99983,
+      "sha256": "2583ef2f75f57b6cc4487e680ef560e4b9ba0d2ba73c2c9b92ac24806580a450",
+      "git_blob": "a20a9650786d092d655749e4b8cb7b407ada705e"
+    },
+    "source": {
+      "ref": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv",
+      "bytes": 14759,
+      "sha256": "bafa24fba5a9ab4d63d1751e718446ec63810b7aa7cd84cf4fe996d095465e59"
+    },
+    "rows": 16,
+    "waist_definition": "Larger of the separately recorded plus/minus absolute opening-load sample maxima; not their sum or average.",
+    "upper_definition": "Absolute upper-pole torque maximum, with signed value and first angle/leg retained separately.",
+    "upper_each_point_force": "abs(Tupper)/(2*0.010 m)",
+    "conversion_difference_against_original_CSV_N": 0,
+    "coverage": "14 incomplete high-order prefixes;two H080 compliant145-control first returns.Prefix maxima are lower bounds on the same complete discrete path;no assertion of continuous maxima.",
+    "separate_peak_angles_and_legs": true,
+    "local_refinements_not_merged_into_604": true,
+    "preserved": {
+      "protected_prefix_bytes": 60820,
+      "protected_tail_bytes": 4754,
+      "protected_image_references": 25,
+      "report_bytes": 99983,
+      "same_original_material": true
+    },
+    "new_physical_numbers": false,
+    "new_convergence_claims": false
+  }
+}

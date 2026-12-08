@@ -1,0 +1,85 @@
+{
+  "schema": "q151-H020-full-shifted-future-direction-source-review-v1",
+  "status": "Unbound future implementation; no job or new physical run",
+  "base_worker": [
+    "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+    "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+  ],
+  "matrix_sources": [
+    {
+      "path": "scripts/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d.py",
+      "sha256": "849ec61786478ee8affb9a80a836eed0868b27481a6db38d84769cc2989a8d38",
+      "functions": [
+        "shell_matrix",
+        "secant_update"
+      ]
+    },
+    {
+      "path": "scripts/contact_loaded_tangent_4f20805d.py",
+      "sha256": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+      "function": "assemble_loaded"
+    },
+    {
+      "path": "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+      "sha256": "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6",
+      "functions": [
+        "publish_step",
+        "search"
+      ]
+    }
+  ],
+  "full_direction": [
+    "scripts/contact_phase_fine_trust_4f20805d.py",
+    "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+  ],
+  "model": "Original 1931-coordinate contact/two-spring tangent plus natural reference H0 and original last-four total-gradient secant updates; not the current exact nonlinear G5 material tangent.",
+  "change": "Only the previously absent direction callback uses the existing shifted Cholesky solver; the original complete diagonal function is the numerical fallback. Matrix is already assembled once by the original search.",
+  "unchanged": [
+    "501 running job and original i8 points/work",
+    "all accepted states and both finger coordinates",
+    "original direction.npz reuse branch",
+    "original last-four matrix update and 1e-12 curvature filter",
+    "original radius 2 and finite descent checks",
+    "original paired membrane/bending/contact/spring work",
+    "original pose, Armijo, 2e-5 stationarity and 2% comparisons",
+    "published minimum-measured-work group selector and its original 501 identity",
+    "scoped historical-member donor and exact native cycle access"
+  ],
+  "provenance": "True new outer worker/plan/job/origin. Original group-policy identity stays 501. New choices carry their own producer and boundary. No synthetic old job.",
+  "source_anchor_checks": {
+    "new_direction_callback": 1,
+    "old_choice_provenance_guard": 1,
+    "completed_original_selector_audit": 1
+  },
+  "static_validation": "Unique actual signed source fragments checked byte-for-byte in JavaScript; no Python compilation, runtime or numerical integration was performed.",
+  "new_reader": "Keeps the old scaled-gradient choice branch exactly for inherited directions, and verifies new model inputs, original signed secant sources, actual route/shift/delta/gradient, current paired decisions and original scientific reader.",
+  "publication": "Matrices and inverses are not stored. Each vector NPZ is named by its actual content SHA; committed inputs and uncommitted inputs retain their bytes through the original restoration contract. A later same-iteration proposal uses a separate member. Pure readback never infers acceptance from an orphan model.",
+  "binding": "Both actual received result and direction boundary stay null until 501 has a real completed archive and complete pure receipt.",
+  "files": [
+    {
+      "path": "scripts/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
+      "bytes": 15133,
+      "sha256": "6c595dea6333d00a1b282b1a9f6437892c3c40d311b639e7bca2624e4375d962",
+      "git_blob": "b08cc4a80e7efe9303e84d236ed59511e1b2e3b8"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d_template.json",
+      "bytes": 5883,
+      "sha256": "607a94a2186546a870164a8eb6da16197a98dd221d830e96208b1eef860455c4",
+      "git_blob": "b6c457363f3eea16c8f7ee2d23b5a5fab8f6cb3e"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d.py",
+      "bytes": 12419,
+      "sha256": "c0140ce6573afb7cfcb6bc62fb2230d18b70b96196c50f66b9d5bcfce424b44c",
+      "git_blob": "9a80fdc871154bad109f6ca4e5b536aa88c7adca"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d_template.json",
+      "bytes": 793,
+      "sha256": "b759235567c5eae2327548edefb8fdb23a6717f5313d2bfb2053719a582e6dd4",
+      "git_blob": "ba93b69f6c6c30945d90f968f84cb6698c408c6b"
+    }
+  ],
+  "orphan_transaction": "No overwrites and no relaxed inherited-byte checks. Previously uncommitted members may remain alongside a separately committed direction; previously committed model members cannot be reclassified as uncommitted."
+}
