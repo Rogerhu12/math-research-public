@@ -1,0 +1,17 @@
+# A physical step reduces three intrinsic amplitude differences
+
+We start from the earlier .70 world update with its seven material-coordinate layers. That surface already differs from the 75-segment family for which $46$ ppm was [strictly excluded](R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md). The new experiment changes the surfaces at both endpoints and in between. Its independent check compares both physical candidates on the same 83 times and 2,741 material labels.
+
+For a nonzero integer pair $k$ evaluate $m_k=A^{-1}\int e^{2\pi i k\cdot U}\,dA$ in the two marked harmonic coordinates $U$. The modulus is independent of the choice of their additive origins. To differentiate $|m_k|$ take the real part after multiplication by $\overline{m_k}/|m_k|$. The two components of the adjoint source are multiples of the same scalar by $k_1,k_2$. One scalar periodic Poisson solve suffices per wave. The two signs of the endpoint finite difference at two mesh steps agree with the calculated world response to absolute errors from $8.1\,10^{-12}$ to $8.6\,10^{-10}$.
+
+The direction has 637 physical normal coefficients, two harmonic-period conditions and one area condition at each working time. It bounds the full three-component tensor, the two signs of material motion, diameter, curvature and ordered normal balls. It explicitly acts on the two measured endpoint coefficients as well as the time ranges. Final prices use the two-jet of the nonlinear period and area correction applied to each physical trial.
+
+| $k$ | Initial endpoint amplitude gap | Gap at $1/8$ of the direction | Initial all-time range | Range at $1/8$ |
+|---|---:|---:|---:|---:|
+| $(1,-1)$ | .020998535 | .020801937 | .024850212 | .024629651 |
+| $(2,0)$ | .012676625 | .012498422 | .019962269 | .019771624 |
+| $(3,1)$ | .021644836 | .021441595 | .025687997 | .025550057 |
+
+At the one-eighth step the maximum sampled $r|\kappa|$ is .99820569 and the normal-ball quotient is .99667683. The sampled initial diameter is 2.66466393. The same two signed material measures exceed .33509848 and .40554916 times the diameter cap. The largest marked-period or log-area return residual is $2.20\,10^{-12}$. The four-ray lower and one common tensor upper bound the ordinary finite error between .47153460508 and .47153460516. The preceding shape had upper bound .47147952118 on the same table. The three intrinsic quantities improved, while the material tensor error grew by .00005509. At $3/8$ the focal ratio already exceeded 1.000455. At the full step the ratios of curvature and normal balls exceeded 1.03109 and 1.02517. No continuous thickness conclusion for these new surfaces follows from the earlier 75-segment proof.
+
+[Physical amplitude adjoint](../scripts/r940_differentiate_physical_normalized_harmonic_area_amplitudes_with_one_periodic_poisson_solution_per_nonzero_mode.py) and [full physical update](../scripts/r940_move_the_returned_quartic_world_against_the_three_registration_independent_harmonic_obstructions_its_true_motion_and_all_material_grams.py), source blobs `a4ef3731f31d4df46d86a2d0d49257135975a8c8` and `87c7da4e2f16225e34876d3c901a915a42cc155c`. [Run 48128139204](https://github.com/Rogerhu12/math-research-public/actions/runs/48128139204), job 147696654214, artifact 16198067504, 387,567 bytes, SHA-256 `a2b47f6e43f541fadaba7147b90b976eb20c30a28e24bb28d0186e42e7adbccf`, contains the new coefficients and the five separately repriced trials.
