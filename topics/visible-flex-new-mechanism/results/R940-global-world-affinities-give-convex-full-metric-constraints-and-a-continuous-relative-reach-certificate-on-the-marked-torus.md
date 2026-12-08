@@ -42,3 +42,43 @@ The finite problem uses thirteen physical matrix knots, free metric entries at e
 Both predecessor runs have returned. The [fourteen-step shape](R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md) has a finer-grid focal deficit of .00008664219. The [scalar calibration of its eleven-step ancestor](R940-optimal-phase-similarities-and-a-single-spatial-scale-of-a-torus-metric-are-controlled-by-directed-cycles.md) selected unit physical scale at every time. The new job reads the fourteen-step coefficients, checks all six derivatives against the saved analytic-material rows, and restores its eleven-step ancestor from the verified source bank. It considers an initial-time correction along the actual difference of these two physical fields and a separate positive temporal similarity. Both use specified monotone quintic transitions with fixed duration. The selected correction is evaluated at the original bad sample, at independently refined focus locations, at refined initial diameter witnesses, and on a second shifted material grid. This is a finite numerical repair test. The job advances the full metric constraints only when it finds positive physical clearance and the same eight-point material witness still exceeds .3 times the new initial diameter.
 
 The two zero-frequency material directions absent from the preceding Fourier increment are also released. A time-dependent material-origin translation $p\mapsto p+d(t)$ is a diffeomorphism of the complete parameter torus and leaves every world image fixed. The search checks the actual endpoint witnesses again after each translation. The subsequent affine world solve uses that single registered shape and its complete material derivatives. Any invertible global affine map factors into a translation, an orthogonal map and a positive square root $P^{1/2}$. The first two factors leave these intrinsic, reach and quotient-displacement tests invariant.
+
+## Total area limits a nonshrinking correction
+
+Write \(A_t\) for the area of the original physical phase. The two eigenvalues of the tangent-plane restriction of \(P_t\) lie in \([1+u_t,1+2u_t]\). Consequently
+\[
+ (1+u_t)A_t\le A'_t\le(1+2u_t)A_t .
+\]
+On a two-dimensional material surface, a common relative error \(\epsilon\) implies \((1-\epsilon)A_H\le A'_t\le(1+\epsilon)A_H\), where \(A_H\) denotes the area of the one fixed target. With \(P_0=I\) put \(\lambda=(1+\epsilon)/(1-\epsilon)\). In particular
+\[
+ 0\le u_t\le\lambda A_0/A_t-1 .
+\]
+For prescribed \(u_t\) with \(u_0=0\), the exact **area-only** feasibility test is the nonempty intersection, over all phases, of the intervals \([(1+u_t)A_t/(1+\epsilon),(1+2u_t)A_t/(1-\epsilon)]\). Sufficiency at the level of total area follows by choosing \(P_t\) to be a scalar in the indicated interval of permissible eigenvalues. For continuous \(A_t,u_t\), clamping a scalar to the endpoints gives continuous choices. This area condition imposes no pointwise Gram identities.
+
+If the original phases have exactly the same area, an exactly common metric in this sufficient nonshrinking cone forces \(u_t=0\) and \(P_t=I\) at every phase. There is also a quantitative version for fixed material maps. Let \(\mu=\sup_t A_0/A_t\). From \((1+u_t)G_t\preceq G'_t\preceq(1+2u_t)G_t\), any corrected \(\epsilon\)-common metric implies that the original Gram tensors have a common, globally rescaled target with relative error at most
+\[
+ \frac{\lambda(2\lambda\mu-1)-1}{\lambda(2\lambda\mu-1)+1}.
+\]
+Indeed \(G_t\) lies between \((1-\epsilon)H/(2\lambda\mu-1)\) and \((1+\epsilon)H\); rescale \(H\) by the arithmetic midpoint of these two spectral bounds. For \(\mu=1\) this upper estimate is \(3\epsilon+O(\epsilon^2)\). It pertains to the same material registration in both comparisons. A physical family known to have equal total area thus needs additional affine directions whenever its intrinsic error substantially exceeds this scale.
+
+## Releasing the initial shape and allowing contraction
+
+For general positive \(P_0,P_T\) the orthogonally aligned squared witness is
+\[
+ m(P_0,P_T)=\operatorname{tr}(P_0 S_A)+\operatorname{tr}(P_T S_B)-
+ 2\operatorname{tr}\sqrt{P_0^{1/2} C P_T C^\top P_0^{1/2}},
+ \qquad S_A=\sum_i w_i A_iA_i^\top .
+\]
+For each \(S\succ0\) one obtains the simultaneous affine lower bound
+\[
+ m(P_0,P_T)\ \ge\
+ \operatorname{tr}[(S_A-S)P_0]+
+ \operatorname{tr}[(S_B-C^\top S^{-1}C)P_T].
+\]
+Apply the root-trace inequality above to \(X=P_0^{1/2}C P_T C^\top P_0^{1/2}\) with trial matrix \(P_0^{1/2}S P_0^{1/2}\). This handles rank-deficient \(C\). Fix a diameter scale \(\bar D\) and require each initial chord \(d\) to satisfy \(d^\top P_0 d\le\bar D^2\); this remains affine. Radius \(r=.1\bar D\) can then be used for all phases without unnecessarily restricting their diameters.
+
+The normal of the affine surface is \(P^{-1/2}n/|P^{-1/2}n|\). Its second-form entries are \(s(P,n)II_{ij}\), where \(s(P,n)=(n^\top P^{-1}n)^{-1/2}\). Use the affine upper support \(\ell(P)\) to \(s(P,n)\) from the two-point formula above. The two matrix constraints
+\[
+  TPT^\top\pm r\,\ell(P)II\succeq0
+\]
+imply both true focal inequalities even for an indefinite \(II\). The true matrices are convex combinations of \(TPT^\top\) and the corresponding constrained matrices with coefficient \(s(P,n)/\ell(P)\). These affine focal and two-foot conditions can admit tangent contractions and a changed initial shape. Sampled constraints in this larger family still require an independent continuous geometry check. The running nonshrinking experiment and this larger admissible direction set are distinct.
