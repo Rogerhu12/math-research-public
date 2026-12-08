@@ -1,6 +1,6 @@
 # 原曲线通常主部的无穷素数问题
 
-设 \(D:y^2=x^3-648\)，\(D':y^2=x^3-200\)。两者都是固定的有理秩二曲线。目标是证明一条固定曲线对无穷多个不同素数 \(p\) 有整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。只要在任意有限素数集之外都能找到一个 \(p\)，使这两条曲线至少一条通过以下任一充分检验，抽屉原理便给出目标。目前已证 \(D\) 在 \(5,7,11,13\) 处、\(D'\) 在 \(7,11,13\) 处满足通常有限性。无穷多个不同素数的命题仍开。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
+设 \(D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225\)。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 \(p\) 有整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。只要在任意有限素数集之外都能找到一个 \(p\)，使这三条曲线至少一条通过以下任一充分检验，抽屉原理便给出目标。目前已证 \(D\) 在 \(5,7,11,13\) 处、\(D'\) 在 \(7,11,13\) 处满足通常有限性。无穷多个不同素数的命题仍开。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
@@ -28,7 +28,7 @@
 \]
 右端为单位便给 \(v_pH_D(p+1)=2\) 和整个通常主部有限。原权的首位在任何这种素数都已自动消失，第一个可能非零的数位才是上式。简单零处的一阶导数、相邻 Teichmüller 分量的单位以及无权范数均未控制这个数位。[有理平方根与全局定标](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md) · [四阶扭点](results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md) · [原系数、六个 CM 核及范数](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)
 
-## 两条曲线在同一惰素处的两个显式判据
+## 三条固定曲线在同一惰素处的充分判据
 
 R1403 从 \(E_{25}\) 的真实五进旧向量构造 \(D':y^2=x^3-200\) 的分子。在同一个 \(E_1\)、同一 \(z,u,A,B,h\) 下，这一行是 \(s'=\sigma^{120}P'_1(x^3)\)，其中 \(V'_1=u^{20}P'_1(1/u)=35u+O(u^2)\)。上面 \(p\equiv11\bmod12\) 的同一素位有
 \[
@@ -38,6 +38,12 @@ R1403 从 \(E_{25}\) 的真实五进旧向量构造 \(D':y^2=x^3-200\) 的分子
 只要在任意有限素数集合之外找到一个这样的 \(p\)，令 \([u^\ell]V_1B^{72}h/A^2\) 与 \([u^\ell]V'_1 B^{120}h/A^2\) 至少一个模 \(p\) 非零，就完成固定二元组的存在性命题。两条行有各自的秩零参考及共同保留的物理微分。比较这两个系数的协变导数时，72 度与 120 度的极化均须计入。[第二条曲线的完整原证明](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
 
 R1405 在固定的 \(2,3,5\) 处保留全部旧向量。三进投影的 27 项约成两张各六项的图。在共同的 \((360,360)\) 次截面上，混合的第一个除 \(p\) 数位等于 \(D'\) 原首位的已知非零倍数。互换三进投影得到的两对为 \((E_{-45000},E_{25})\) 和 \((E_{-450},E_{2500})\)，四条曲线的中央值都非零，两项在权零相消。原秩二检验仍要控制上面两个物理首位。[二元投影、两图与混合首位](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
+
+R1406 加入第三条固定曲线 \(C=E_{225}:y^2=x^3+225\)。两点 \((-6,3),(6,21)\) 的模 5 独立性及有理二下降给出 \(\operatorname{rank}C(\mathbf Q)=2\)。在上述充分大的同一惰素 \(p\equiv11\bmod12\)，取其 90 度原截面 \(a_{225}\)，同一 Néron 微分和系数素位上的
+\[
+               a_{225}^{(p+1)}(0)/p\not\equiv0\pmod p
+\]
+充分推出 \(C\) 的整个通常主部有限。原 90 导子秩零参考 \(E_{5625}\) 在此权为单位。分裂处相应的原对角判据是 \(v_p H_{225}(p-1)<4\)。正型比较的输入 \(D\times E_{324}\) 通过完整 27 点迹恰给 \((E_{-20000},E_{225})\) 和 \((E_{-200},E_{22500})\) 两项。令两坐标分别为零，余下的是原 \(D'\) 行 \(h_{-200}(\delta z)\) 和原 \(C\) 行 \(a_{225}(2z)\)，所乘的两个固定秩零中央值均非零。因此在任意有限素数集外，只需找到一个同位素数使三条物理检验中至少一条通过。这项跨素数命题仍开。[第三条曲线及两轴原证明](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md) · [54 条固定曲线的独立证书](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)
 
 ## 普通 theta 测度的有限射线检验
 
