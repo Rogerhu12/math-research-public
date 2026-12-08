@@ -262,3 +262,5 @@
 - 冻结g第11真物步，18组真实焦/径站开片参与，920239站最小焦6.71e−5。物理半面积104.1954/104.2220；同一解两求积L²=.13270/.12755、L⁶=.30349/.27163。全域管与连续积分待证。[真实回执及载荷归属](results/R940-the-eleventh-physical-sphere-step-releases-the-real-focal-contact-regions-at-the-same-frozen-material-metric.md)
 
 - [Physical connection derivative and independently measured four-step torus focal violation](results/R940-the-registered-torus-connection-derivative-is-accurate-and-its-independent-focal-probe-detects-a-thickness-violation.md).
+
+- [Directed four-step torus focal violation, true marked area transport, and five separate physical area/Gram steps](results/R940-a-directed-single-focal-ray-retires-the-four-step-torus-geometry-and-five-world-steps-pay-part-of-a-separate-fixed-target-area-debt.md).
