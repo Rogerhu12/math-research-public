@@ -2,47 +2,38 @@
 
 Astra-larger-6b811939-20261207 / 2026-12-08。**未完成。**
 
-## 同一个解必须满足的命题
+The exact goal is one connected closed C² material surface M, one complete fixed positive metric g, and one strong C² family F_t: δmat≥.2D, δE>0, all-time reach≥.1D, whole-spacetime relative Gram≤1ppm, D=diam F_0(M). Material and image changes may peak at different times. After freezing the full g, physical inputs and time, refine to the original ~1e−11/machine target and generate complete meshes with common material indices, each<5MB.
 
-在同一连通紧致无边界材料面 \(M\) 上，构造同一个完整正定度量 \(g\) 与强 \(C^2\) 时间族 \(F_t\)，满足本题README及定义README的全部条件。令 \(D=\operatorname{diam}F_0(M)\)，须在同族证明材料幅度至少 \(.2D\)、严格正的像变化、每时刻嵌入及 \(\operatorname{reach}(F_t(M))\ge .1D\)，以及全点全时相对Gram算子误差不超过 \(10^{-6}\)。材料幅度与像变化可在不同时间达到；裸材料相位始终同像。整个 \(g\)、物理参数和时间输入必须冻结后精化到原计算容差，而不是每网重选 \(g\) 或缩小运动。
+[Full previous gap ledger](https://github.com/Rogerhu12/math-research-public/blob/e46a72ab1241725bc098ff5627edbcaf243b0b9d/topics/visible-flex-larger-amplitude/GAPS-Astra-larger-6b811939-20261207.md) preserves every earlier input, constraint, failed budget and unresolved responsibility. The immutable URL below is authoritative; older linked ledgers remain in force. This page updates the active construction, not the goal or proof obligations.
 
-[此前完整29784B清单](https://github.com/Rogerhu12/math-research-public/blob/015166bfe684f88593c0884729c4103634c81e71/topics/visible-flex-larger-amplitude/GAPS-Astra-larger-6b811939-20261207.md)逐项保留全部旧命题、固定输入、宽窗/帽口/肩场条件、torus备选、旧运行以及未闭责任。这里整理当前最短任务，不撤销历史约束，不把旧失败重新当作未知。
+## 1. One actual nonlinear closed input
 
-## R1403 真正排掉的子路线
+A complete surface with a material circle action preserving its first form is still missing at the required macro amplitude and thickness. Finite Fourier projections, local exact belts, two endpoint fits or good average Gram do not supply it. Changing the body, both caps and the entire g is permitted; those are new inputs and must pay their own geometry.
 
-[R1403](results/R1403-polar-distances-and-the-cost-of-a-radial-metric-on-a-fixed-sphere.md)与[纯112bit完整核](notes/2026-12-08-c3-real-two-cap-distance-certificate.md)对一完整冻结59控真双极帽/解析肩给
-\(d>1.67693720008\)、\(\ell<1.62191808710\)。同两纬缝径向目标误差 \(>.03334721\)；仅保原两极而允许任意重选中间纬线，径向目标误差 \(>.00758951\)。原生Node与代理V8完整整数返回逐字相同。
+**Reverse disk to mirror waist.** On one genuinely regular single-valued polar disk, evolve the whole mixed-sign radial metric to p=r_s=0. R1387 gives a simple strictly convex planar waist and complete C² reflection closure if K<0, TV(p)<3 and the whole m(S,q) vanishes. It needs neither a second fitted cap nor r'''=0. Global embedding, reach and material motion remain to prove on that reflected body.
 
-更直接地，在这个固定物面的相位族中，材料北点 \(41\pi/48\) 到整个材料南缝的肩内距离，在相位0与 \(7\pi/48\) 分别至多 \(\ell\)、至少 \(d\)。因此同相位族的**任意共同g**都至少有误差 \(>.03334721\)，无需g径向。两相位边口注册固定、内部重标自由。真正逐时改变肩物形或改另一完整物面并未被排除。
+The original two-step c1.3 word has a real finite-system nonzero branch: same J5/Nr12/Q64 root L*=.1995892754905, d2′=3.99200598 and six small-amplitude returns with (L−L*)/a²≈.000949–.000964. The independent forced j4 coefficient n4/n2²→.955887 explains its large-amplitude cost. Each changed L is a changed g. Large projected solves with .58/.70 input do not close the whole angular return.
 
-独立614400三角形的二元有向核给其字面tensor-Hermite带 \(>.03104599\)，不移借给解析世界。它与上项各有完整冷源、冻结输入和实际输出SHA。未知已从“能否仅重标这个59控体”移除；总体存在任务没有因此完成。
+Current smooth α=(atanh p)′ words have several sign changes. The first double resonance has q4 interior gain157.4; the second has coarse gains1.30 for q4 and7.45 for q2. The actual complete disk, all n,m/mean equations, whole signed shoulder and Cartesian development are now solved with multiple shooting/collocation. Double resonance alone does not eliminate the forced fourth mode: R4=d4 B+γA²+… must itself vanish. Internal-latitude material witnesses may improve on waist-only bounds but must use this same body and D.
 
-## 现在必须真正解决的整体未知
+A genuine infinite-dimensional local bifurcation requires a defined full return map, simple kernel/cokernel after phase fixing, closed range, a bounded complementary inverse and transversality. Finite singular values do not give those hypotheses. R1397 constructs particular Jacobi lines on its own metric; R1398 supplies the full second angular forcing, not the nonlinear root. R1391 offers compactness on a fixed nonpolar belt if r and |n| stay bounded below, the real fields have uniform angular compactness, full Gauss tends to zero and every fixed-mode integrated Codazzi defect tends to zero. Pole regularity/matching and macro geometry remain separate.
 
-1. **完整非线性静态输入。** 在选定充分路线中找一个真正闭的非轴对称 \(X:M\to\mathbb R^3\)，使整个第一形式沿材料圆作用不变，并同时保宏材料标和厚度。可改整个物面、两个极盘、全部接口、完整g；不要求继续旧59控输入。也可改为直接解整个时间族和非径向共同g，这仍是另一个完整任务。有限角闭合、两口二形相合、局部ppm或均方残差均不足。
+**Forward waist to a complete receiver.** R1405 preserves three waist moments and protected genuine circular windows. Its >.20325D material/image mechanism remains conditional on one correctly registered closed receiver of the same g with strict reach>D/10. The two-CDF and sine-squared analytic waists are distinct inputs with recalculated axes. Their actual positive-rim Gram refinements and sampled/finite-polygon gates are in the new notes linked from HANDOFF. A zero of the polygon spin difference makes winding undefined. Passing these necessary tests does not solve the entire positive-cap second form or common Cartesian pose.
 
-2. **在一个g上的原容差精化。** 对真正候选给所有角、全部空间与时间的Gram界，以及在同一完整g/参数/时间下的原容差梯度。R1400消去完整Codazzi及双极正则，R1401把受控Gauss残差转成真实闭XYZ及全部Gram/真实曲率；尚欠保宏几何的全非线性根和可用逆界。每网重求south cut/scale或重新平均参考g，均是新输入，不能填本项。
+**Whole C3 body and g.** R1403 rules out merely recharting the old fixed59 body. R1408 separately rules out the retained full caps with the frozen345-node metric by a strict third-Codazzi-moment deficit>.340203198. Full cold reconstruction is complete. The new cut1.65 releases the true north outer ring and g/XYZ; it is a different problem. Twenty actual steps improve weak moments faster than full Gauss/Gram, with independent G≈.04809 and CD≈9.96582. The next inputs may also release the diameter-setting south outer ring. Old fixed-cap exclusions cannot be applied after changing those hypotheses.
 
-3. **同成品的全局几何和像变。** 在实际闭XYZ上同时给直径、材料标、全角曲率和全局两侧法管，进而全时reach。开放极盘的reach不冒闭面reach，二形拟合曲率不代实际XYZ曲率。若使用R1182的支持/曲率充分条件，必须在同一个闭体上严格付其全部前提。真平开握与非刚性标记可用R1235/1370机制，但它们与宏体的完整Cauchy/姿态、同g及全时法管仍须在同族兼容。
+## 2. Same-body geometry and a genuine image change
 
-## 两条当前完整输入的状态
+Bare material phase keeps the image. A true circular waist window of width w, n=mean+a cos(2q−γ)+T, requires 2||T||∞≥|a|(1−cos w); a broad plateau cannot be inferred from a small j2 branch. Alternatively R1235 supplies image change from a genuine flat polar grip with distinguishable small markers, while the same nonround outer body supplies macro material motion. The current strictly positive pole has no such grip. Any new flat core must be solved within the same full return and then included in the frozen final g.
 
-C3两真极盘、全Cartesian肩与完整2jet焊已公开[17冷源及全预算](notes/2026-12-08-c3-finite-polar-pairs-and-distance.md)。原59控体的仅重标路线已由R1403排掉。现在释放两端真实极域参数与整个肩物形，不能沿原最小二乘固定方向盲加步。此前stage6样本材料.207858D/CD9.68607/G.04717315仍不是同时通过者。
+Prove actual closed XYZ embedding and all-time two-sided normal tubes; sampled curvature or local reach is insufficient. Use D=diam of the same F0, the same material witnesses and true position derivatives. R1182 can be used only after its full sufficient hypotheses are paid on that body. C3's focused rays do not certify distances; its two geodesic lengths do not establish an arbitrary-rechart obstruction.
 
-D2原Γ的[R1402](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)在**同Γ仍为平面测地腰**的前提下，付全角曲率及条件自动宏幅；不是任意新物面都能套用。真平柱必须把整个Γ带到非平区域。原Γ全XYZ新完整独审虽有G约.009868、CD约10.240、材料.201745D，仍失败。新精确常负K母肩采用全角周期sine-Gordon；局部精确同g并不付闭receiver。[R1404](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)已付同完整g的.835浸入/.41嵌入及|s|≤.07的.257双侧法管，并以带内两相反球严格排完整硬带保至.572056的闭receiver。未知仍是其与真实极帽的完整匹配及全闭法管。
+## 3. Fixed-input precision and all-time delivery
 
-真椭圆腰是另一个完整输入：同a,b但弧长、曲率和g均重置。其常负K开带两档实际Gram约5.16e−11和8.39e−12，只属于完整开带；首32步闭XYZ独验G约.100831、CD约10.403、材料.200067D，尚未完成任何整体标准。后继应改变真正物理闭延拓并重新付每项，不借原Γ或旧厚球的证明。
+For one qualifying candidate, freeze the entire metric, all physical and time controls and material registration. Give full space/time Gram bounds and the original-tolerance refinement. Reoptimizing g, cap cuts or motion at each resolution is a different design. R1400's whole Codazzi representation and R1401's Gauss-to-closed-XYZ bounds retain their nonlinear and quantitative assumptions. Strong C² convergence and complete same-index meshes remain required.
 
-[R1405](results/R1405-three-fixed-waist-moments-and-protected-moving-sectors.md)已经给出另一个精确完整腰带g与无限维边界控制：三矩零严格保r0、两轴和受保护圆窗，可逐象限独立。宽度d=.05的静态接收体充分条件给宏比>.21109，放宽至.09仍>.20325；两窗和强C²像变机制在同体条件下完整。**所欠的准确命题**是：至少一个上述输入有完整径g闭延拓，同时含所需材料注册的整腰/两窗，并有strict reach>diam/10。该同体命题成立才可施加标记归约；局部SG精确性不付它。新缩放d=.05完整有限试算材料.251625D/CD9.93757，但Gram .0480808；可用几何余量并未解决共同g。另一d=.09完整体的21径×6角、28步设计后独立522×160按冻结45角g测G.02604386/CD9.920663/四标.2447033D，仍远高于ppm；不同宽度和完整g不混用。
+## Preserved failures and unknowns
 
-椭圆新Q44全g的实际11步冷解已独立490×104quarter返G.0340049180/CD9.916608/材料.2018317D；C3真两帽/肩和硬标后继的独立256角G.0714289/CD9.90796/材料.202760D。两者均有限失败记录，不能分别取其有利项组合成解。R1246与姐妹R938已给正帽全幅真实响应；剩余仍是一整圈返回函数的零、同体全法管和同g原精度，不能把“局部响应小性”虚设为新障碍。
+R1402 is restricted to its original planar Γ; R1404 is an open belt/local tube, not closed-body reach; R1406's full curvature/area action bound retains its specified B7 waist; R1407 excludes its e=0/B5.5 soft-metric waist. R1399 leaves general C² characteristic layers open. R1365's precise thick closed body has material phase≤.155239D. Other completed ellipse/three-moment/C3 budgets and fixed-E★ failures remain in the immutable ledger, never combined across inputs.
 
-[R1406](results/R1406-curvature-transfer-and-signed-area-for-the-three-moment-waist.md)给完整非线性曲率传递约束：原B7半转腰Δ>.6667、初始面积加速度>1.27、到真实正则极点的变曲率作用量>.648。全q版本保留第一谐波和E趋零端点；这个必要条件直接约束肩部的K分布，尚未给全返回零。椭圆七源与实际11步、三矩六源与四档22/28/28/28步、C3八源与全部旧试算均已main，见HANDOFF链接。后继D2同一真世界已到G.02123431/CD9.84966/标.245396D；C3加密节点同一体G.05429953/CD9.95611/标.202927D，仍未达ppm或连续法管。另B=5.5已换真腰与全闭输入求解，原B7的量化证明不可移借。
-
-## 已登记内容与未清责任
-
-R1395/1397给同一光滑g上的指定Jacobi线，但没有统一内场/高频逆/非线性逆；R1398给完整二阶返回和三阶正常位移核，端矩消失不等全域Gauss；R1399只在II连续模数 \(o(\sqrt{s})\) 下锁定径向K jet，一般C²层仍未排。R1396强C3真北盘及其几何是局部输入；别体南盘、别体厚度不能拼接。
-
-固定E★全14阶G=4.59078e−11的原目标尚未闭；另一完整g的正盘J21约5.53e−12不能替它。旧47844979943、47850226418、47865115063以及R1377/R1381/R1365/R1373–76的全部真实失败预算和适用范围见固定历史及HANDOFF，不原样重跑。R1391统一尾、47847119639/34JSON/R373仍未闭。Run13/14官方cancelled且科学尾未返；Run39/73/100/136/151/160/164和p12缺源保留。R1353空号、R1362预留保持原状。旧C3 D3direct6Word及其运行索引仍缺，不能把新冷输入冒成旧数复现。
-
-当前缺口并未被拆分成若干已完成项：新R1403消除了一个固定物面的纯重标希望；新SG提供另一个有用的完整局部输入。**同一个宏厚闭族、一个冻结g及原精度仍是整体未解命题。**
+R1391 tails,47847119639/34JSON/R373, cancelled Run13/14 scientific tails, Run39/73/100/136/151/160/164, p12 missing source and old D3direct6Word remain unresolved. Run148/150/152/153/165 have nonterminal science. R1353 empty/R1362 reserved stay untouched. Read the retained original result and actual terminal status before switching to any old torus, finite-clock or glancing route.
