@@ -29,3 +29,9 @@ R1444 Euler补证源提交8ebba998c8627d4f1d113b371838f493940df141、blob4c6a3bd
 open已逐字归档为[截至R1444原页](notes/2026-12-08-open-through-r1444-b7b7c46f4aec.md)，随后更新到R1446及Euler补证，当前29563字节、blob48ed5a19f5111c29cf8d223173b522793846939d；results.md为93594字节。继续新增须先保持open约30KB、每Markdown小于100000字节及HANDOFF小于10000字节。
 
 尚在逐式审稿、未登记为定理的工作：global从完整两标记flag空间的概率范数和全cuspidal Hecke谱建立split且$\ell\nmid N$时平方根赋值上界；又以保留惯部分的稀整数序列排压缩G的分裂位亚纯零极，拟结合R1445量化其损失。lit构造同一辅助split素数第一层的两个真实标记和完整有理滤器，保留旧位与全部角角色，试把原中心值与有限谱算术限制直接比较。audit复查R1412原两行、三行Hermite行列式能否进入真正共同二变量截面的混合微分；单行次数校准不等于一个额外Lie方向。根核定R1412惯性修正必须同时含阶乘项与binomial项。所有已证结论仍未给主目标；继续证明原完整导数在无穷不同素数处非零。
+
+### R1444补证：两标记线的平方根界与压缩乘积的亚纯半径损失
+
+完整有限flag空间中两端概率范数相抵，所有一维范数字符被真标记差排除，给ℓ∤N时原split赋值的统一平方根界。压缩G在保留惯素部分的稀序列上有次指数对数导数系数，最近零极与Vandermonde排除单位盘内全部亚纯零极；Taylor半径低于一时亦为亚纯半径。R1445纯p²私人素给其分裂log半径累计损失至少√Y/logY，保留全局代价，未给惯素原导数非零。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
+
+实际同步：2026-12-08 22:00:06 UTC，Actions run 48169239183 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bf15e59ada5f8e5f7b152cf426845b32b30e9c23**；相对前次已读提交，根 README 与本课题 README diff 均为空。
