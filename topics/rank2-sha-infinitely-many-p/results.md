@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1393（原分裂导数首位及全值的三个有限四元数范数壳）**。用两个支持不交的有理 Hecke 选择子、真实权 p+1 整提升和双 Cartier 残数消去，原导数首位由三个有限范数壳精确给出且无无限投影。相同三壳序列给出全导数，误差估值至少 k−C_p；仍未证明这些原位置上的量在无穷多个素数处非零。[完整证明](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
+
 - **R1392（两个固定 Gross 点表及第二条秩二曲线的整周期商）**。两个固定权二原始周期在完整整幂级数环中精确消去共同 Katz 因子，得到单独控制第二条秩二曲线的整商。给出只含两张原始整数表、允许第一条曲线首导为零的有限充要检测，并付清二三阶联合矩与两个真实分裂坐标支；无穷多素数的检测失败仍待证明。[完整证明](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)。
 
 - **R1391（同一权二超收敛模形式上的原始分裂环面导数）**。在完整旧范数核上构造真实权二超收敛模形式，其普通 Φ 分量的第一傅里叶系数是原环面导数的单位倍；付清全部 p 次壳、普通参考枢轴与权重微分，各未投影系数为有限代数对数和。普通投影仍保留，不能用有限截断代替；跨素数非零仍待证明。[完整证明](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)。

@@ -17,3 +17,9 @@
 两个固定权二原始周期在完整整幂级数环中精确消去共同 Katz 因子，得到单独控制第二条秩二曲线的整商。给出只含两张原始整数表、允许第一条曲线首导为零的有限充要检测，并付清二三阶联合矩与两个真实分裂坐标支；无穷多素数的检测失败仍待证明。[完整证明](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)。
 
 实际同步：2026-12-08 08:20:18 UTC，Actions run 48018586567 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b842a3b5ad94cda0a40128470f3cf838802ccc29**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1393：原分裂导数首位及全值的三个有限四元数范数壳
+
+用两个支持不交的有理 Hecke 选择子、真实权 p+1 整提升和双 Cartier 残数消去，原导数首位由三个有限范数壳精确给出且无无限投影。相同三壳序列给出全导数，误差估值至少 k−C_p；仍未证明这些原位置上的量在无穷多个素数处非零。[完整证明](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
+
+实际同步：2026-12-08 08:20:21 UTC，Actions run 48018586567 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ed321a724cba667922fdf6c941130cf9f9e2ffc4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
