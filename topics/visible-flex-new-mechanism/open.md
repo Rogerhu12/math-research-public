@@ -39,6 +39,8 @@
 
 [六步真实全物理/材料续算](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1，57时全部1596对、192×48站的最大log从1.139185降.838685；实际D初9.46316、D末13.19825、宏2.91172、κ1.052561、三有限球门全过。全57套96×32六迹原档16129161184。该修正表面需独立连续几何证；已从第六步末态在47973335223全细焦/谱交换并增加材模，留全部真实试步。最终仍需同一光滑g的全域全时精化。
 
+[第11步全细交换](notes/2026-12-08-five-fine-focal-steps-on-the-regular-torus-reduce-the-whole-pair-spectrum-and-increase-the-marked-displacement.md) 96bb3eca，57时1596对log .838685→.527137，实宏3.192815、D初9.495979/末12.988215、κ1.052380，三有限球门过；原连续几何证属未改初族。下一唯一86db936e从实末态加入两足动正常及两脚球约束、连续时间极值搜索，并核本实物的周期与面积。
+
 [旧八球路径排除](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[紧支真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)保原作用范围。
 
 ## D cap　保两块真硬盘的全自由软环
