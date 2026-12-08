@@ -1,17 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "453: reuse the signed original639-coordinate face in two isolated H080 soft/sync90 projection diagnostics. Preserve the original432 direction,1979 tiles, frozen frame and all four exact matrix hashes; no new physical integration or equilibrium solve.",
+  "purpose": "455: read the actual440 H040 soft/free270 saved archive; preserve all accepted fields and material cursors, no new numerical integrations. Restore the still-active phase-summary publication registry to its exact immutable full body.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-signed-original-face-isolated-shell-models",
-      "script": "read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d.py",
+      "name": "read-H040-soft-free270-original-trial-and-fine-Gram-field-after440",
+      "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d.json",
+        "{task}/parameters/read_H040_soft_free270_original_trial_and_fine_gram_field_after_the_440_continuation_4f20805d.json",
         "--plan-sha256",
-        "81a9d55eac355e8183892218030a79298e6aed06bf6f4cb0dd43a9ff89dd2c32",
-        "--cache",
-        "{cache}",
+        "01732c1991407fd6dd3939e387086f80571ce0aa5f9ab9f1282154ce3b1252c1",
         "--grid-dir",
         "{grid}",
         "--out",

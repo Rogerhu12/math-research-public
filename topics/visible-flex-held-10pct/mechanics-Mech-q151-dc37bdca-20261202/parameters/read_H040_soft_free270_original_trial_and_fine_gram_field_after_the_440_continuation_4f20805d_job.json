@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-original-trial-and-fine-Gram-field-after440",
+  "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_original_trial_and_fine_gram_field_after_the_440_continuation_4f20805d.json",
+    "--plan-sha256",
+    "01732c1991407fd6dd3939e387086f80571ce0aa5f9ab9f1282154ce3b1252c1",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

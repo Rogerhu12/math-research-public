@@ -181,3 +181,10 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 ### 454：恢复目录位置指针
 
 八件新增指针均含原ref/path/bytes/SHA256/Git blob，原件固定1256228ff0ef0bd5dffff5566b4d5afb287d76b3。恢复器保留原校验器，先恢复精确原目录，再依原成员规则读取；禁止把指针JSON当作原目录。新恢复器94062 B/b159c0073b3364070b5a924db2ff25c9d11eb3b6c54e34f097b3880ec37e5a3c，八项清单与反向补丁核对见本批checkpoint。原数值、已完成的604图与数值作业清单均未改；44目录为静态登记，实际恢复须引用新的准备日志。
+
+
+### 455：当前440归档与活动发布目录
+
+运行[纯读取器](parameters/read_H040_soft_free270_original_trial_and_fine_gram_field_after_the_440_continuation_4f20805d_job.json)，主输出actual_held_curvature_field_and_fine_gram_search_registration.json与restore_2453_measured_field_and_material_sources.json；以真实输出的restorable、current_sources.g5t4096和compared_to_previous为准。440的Git发布失败不能代替数值结果，读取绑定已成功上传的真实ZIP，0新积分/求解。
+
+archived_prior_phase_summaries_4f20805d.json仍为旧发布器的活动输入，因此恢复其25603 B完整签名原件；该目录不再采用位置指针。44tuple版本仅有静态证据，未宣称实际恢复；当前43tuple版本93736 B/519ee53a…在下一准备日志核实。归档器自身没有改写或绕过旧schema检查。

@@ -114,7 +114,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
 
 
 def restore_catalog_locations(task):
-    """Restore forty-four immutable bookkeeping catalogs before their original validators run."""
+    """Restore forty-three immutable bookkeeping catalogs before their original validators run."""
     source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
     entries = (
         ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
@@ -193,8 +193,6 @@ def restore_catalog_locations(task):
          574, "62fabe83498506615931d95a055851654dba687b333ea4d03026f0a9938ce0ee", "0213743d94518dc9c1038ebe3ab764e83f5305b5"),
         ("results/source_receipts/archived_prior_joint_half_iteration_histories_4f20805d.json", 27046, "3c42753d8566ca96925f106cf02979f98c4335aaa7c5355edb335694a45a349f", "e066c2034e61486e65070b18061b6ddc61d3f83b",
          569, "5cf3d86948766deb6a75f24effa739ffbb6f290418ae568d55bf6128da7824ce", "ae005c2f0a41932fb4db29993f0b74f5f076f506"),
-        ("results/source_receipts/archived_prior_phase_summaries_4f20805d.json", 25603, "8baaaaee8a15cc064dc9a19d346d9399d4c3db19252e7a3b8b27085b89178daf", "77200eaeb15c6a6bc950d8aca6df09668cfaf8fd",
-         554, "c234e1b9e46906519e20b945dc4597e757fa1c351b4799bbb01444736feb6801", "0283991f0a444aa11c0fd19332a54f602d54ad4c"),
         ("results/source_receipts/archived_identical_registered_source_copies_284_01_4f20805d.json", 22567, "c0e074268536daf89c985dbdbadb1cd74bf17018ede1590aa7a14f5b615f6ffa", "7f32e347229d3b97de716c1e832c1d3daf1f1c0f",
          574, "e97b453659741d675b5fd54e3ecbac9481992a8db6e121cebc55719ec3905ae3", "9c0640c9d05a5ffe7987377f462adb2ac10d6d98"),
         ("results/source_receipts/archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json", 21333, "132c05197a3957afcd168adee79d265de1878dafe9cdb83b5732ee0324661873", "91a872f98d1b7b71e4c2b368bfdde7d1a2020db5",
