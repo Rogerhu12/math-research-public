@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 原底层和式的有效支撑限制
+
+**R2117补充：原底层和式的大素部分**（已证明）：[完整证明](results/R2117-the-part-outside-small-primes-of-the-original-bottom-sum.md)。原共M双平方首p输入的任half，令$L=\max(a,b)$、$k=\max(\Omega(a),\Omega(b))\ge2$；对任固定T，$[a+b]_{T'}\gg_{T,\epsilon}L^{1-3/(2k)-\epsilon}$、$[a^2+b^2]_{T'}\gg_{T,\epsilon}L^{2-3/(2k)-\epsilon}$，无效常数明确。完整测试端及两contact的T部分只付一次九根多项式；原$a+b$固定T光滑则有效有限。有效移动截断$Y=\log\log L$给$[a+b]_{\ell>Y}\ge\exp(\tfrac12\sqrt{\log L})$；k≥3时$Y=c(\log L\log\log L)^{1/3}$仍留至少$L^{1/6}$。无χ12号、2/3/5深度及接触导子上界门；half失败仍须原类群或matched Selmer小条件消费，已有足够大素部分的输入仍留。
+
+BEG的固定T无效界与重复根有效界分开；移动T只使用后者的显式κ和固定多项式常数。保持原ordinary类群/matched Selmer消费者，不宣smoothness由原表示自动成立。原任大支撑全相容输入仍开放。
+
 ## 原完整Gaussian接触及单一真pole的反向大小
 
 **R2117补充：原Gaussian双接触与真实大极点**（已证明）：[完整证明](results/R2117-exact-Gaussian-contacts-and-a-large-original-pole.md)。共M原双平方首p输入的任half有精确$U/2=b_{\gamma_1}^3b_{\gamma_3}$、$p\log L=(N^2+3)\widehat h(G)+O(1)$；两真$\Phi_{4p}$分支各含至少$\tfrac14p\log L$质量的$q\gg p\log L/\log^C(p\log L)$，不删三倍估值。充分大时三个实际阶lcm恢复带号N；测试端有同一真pole，其完整Gaussian湮灭理想为(N)，故由该端最大素B得$p\log L\ll B^2$，全split改为B，根分离时$p\ll\log B(\log\log B)^4$。原$a_p=1$迫$B\ge(p-2)(pd_p-3)/3-1\gg p^2\sqrt{\log p}$；$\min(a_p,T_p)=1$普遍给$B\ge(p-2)(p-3)/3-1$，另列恢复sqrt的真实单位阶门。全部有限primitive阈值、原half与类群/Selmer消费者保留；双高估值及大pole相容支仍留。
