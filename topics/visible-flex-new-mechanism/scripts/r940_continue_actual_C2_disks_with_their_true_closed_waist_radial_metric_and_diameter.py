@@ -521,6 +521,8 @@ def main(cfg,root,out):
         cfg["waist_parameters"]=exact_waist.tolist()
     model=P.DiskModel(root,cfg);model.prior_joint_steps=prior_joint;model.native_out=out
     restore_remembered_contacts(model,parent_path,cfg)
+    if len(model.retained_ball_pair_keys)<cfg["expected_retained_contact_pairs"]:
+        raise ArithmeticError("An original-material contact pair was lost from the actual parent")
     model.physical_size=model.size
     full=model.complete()
     for key,value in cfg["expected_parent_geometry"].items():
