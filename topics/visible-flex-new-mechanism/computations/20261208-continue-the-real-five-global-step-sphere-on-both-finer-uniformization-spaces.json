@@ -24,7 +24,7 @@
     "scripts/polar_joint_base.py": "8b06778f4524967bc3b20417bb37408f339ba398",
     "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
     "scripts/finite_focal_continuation.py": "3f2d14466cce71319fc9300bdc218012d19d21c1",
-    "scripts/global_physical_focal_cone.py": "7b3732f29eac1576e27aee4b6ff90ca7ff0a3c55",
+    "scripts/global_physical_focal_cone.py": "8c92f6d854f4bcd66051bdfc92991f738e00a1e3",
     "scripts/global_trial_objective.py": "0de88405ffc0f009e956cd45501e74c0d09cfa6c",
     "scripts/refined_whole_parent.py": "aa0e559d4e0f6b1e936bb2dc669e61138698b70b",
     "scripts/composed_static.py": "a40625d6e803dbd620648fdb417b913483ee90fb",
@@ -86,7 +86,7 @@
   "cone_maximum_right_scale": 20,
   "cone_column_floor": 0.0001,
   "cone_scaled_parameter_box": 1,
-  "cone_step_penalty": 1e-8,
+  "cone_step_penalty": 0.0001,
   "cone_iterations": 200,
   "cone_tolerance": 1e-8,
   "cone_raw_tolerance": 0.000002,
@@ -303,5 +303,22 @@
     "retired_condition": "coarsest P1 uniformizer has 1-2 reversed faces",
     "previously_rejected_trials_remain_rejected": true,
     "evidence": "notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md"
+  },
+  "independent_regularized_continuation": {
+    "previous_run": 47967580191,
+    "previous_job": 147145150078,
+    "new_steps_in_previous_run": 0,
+    "previous_pilot_status": "InsufficientProgress",
+    "previous_pilot_seconds": 58.33560940799998,
+    "previous_primal_residual": 1.1291496403521105e-9,
+    "previous_dual_residual": 0.000002873498744830197,
+    "previous_artifact": {
+      "id": 16125514419,
+      "bytes": 265106515,
+      "sha256": "5a2c235f2aa92eda73df880e2749ce93205872f88dc647c3c88c50a55ba740c9"
+    },
+    "previous_penalty": 1e-8,
+    "new_penalty": 0.0001,
+    "reason": "Solve a genuinely more strongly regularized direction subproblem at the same retained real physical parent. An unfinished dual convergence is not a proof of infeasibility or absence of a common descent direction. Solver status qualification, every original raw cone tolerance, strict real directional descent and every whole physical trial gate remain unchanged. No prior raw unqualified solver vector is accepted; new raw vectors are now preserved for independent future analysis."
   }
 }
