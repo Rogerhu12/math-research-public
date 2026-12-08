@@ -33,3 +33,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：wholetrace
+
+**R2119-ordinary-trace-rigidity-and-the-cubic-contact-divisor-at-the-whole-cartan-modulus**（已证明）：[完整证明](results/R2119-ordinary-trace-rigidity-and-the-cubic-contact-divisor-at-the-whole-cartan-modulus.md)。七个 h=1、w=2 实际 Cartan 域，任意个同域原素数完整层 P=∏p^h、W=max p^h，无额外惯性/除法域类数条件：共同 θ=ν⁶ 与原 cubic 支撑 U、quartic 支撑 V 给三分支。θ=1且β=ν⁴非平时，有同一有理二扭 E′、同一 CM 整数迹 t，P|(a−t)(a²+ta+t²−3q)，36q^{3/2}<P 迫 a=t；再对最大真层两条三次单位根格线先固定小素筛、后令W增长，误差有效o(1)，得 U≫εmax(P^{(8/9)e^{2/3}−ε}, W^{(4/3)e^{2/3}−ε})，第二项可用任一同β核类的整层积替换W。θ非平时真实六角整数范数得 V,|disc F|≫εmax(P^{2√e/3−ε},W^{√e−ε})，另非平β层给 U≫(p^h)^{(2/3)e^{2/3}−ε}；所有β平凡则强化V整P指数2√e。θ/β皆平凡回已付全pole-gcd单CM分支。覆盖孤立p5/11(mod12)全部系数惯性，解析输入重用R229并核Yang原文；U/V无限制仍未构成绝对p上界。
+
+核验：root/global全文，kummer原角色/共同迹/多角范数及格筛独核；R229全文、R232严格旧量词、R233全文；Yang Cor1.2(1.3)、§3.6.4/7.1.2及GL22原文；整P范数、全非零格向量与先L后W有效性逐项检查。
+
+
+本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
