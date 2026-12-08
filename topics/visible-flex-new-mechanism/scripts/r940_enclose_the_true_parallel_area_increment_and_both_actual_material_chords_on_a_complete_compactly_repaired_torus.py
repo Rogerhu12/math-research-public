@@ -38,7 +38,7 @@ def marked_value(W,sites):
     outward=first.scale(-1,first.unit(first.cross(Z[1],Z[2])))
     return first.plus(Z[0],first.scale(A(fixed.OFFSET),outward))
 
-def main():
+def prepare(include_marks=True):
     ctx.prec=144;kt=int(os.environ['TRUE_STATE'])*16;part=int(os.environ['TRUE_PART']);t=F(kt,16)
     cfg=np.load(next(Path('new-physical').rglob('local-equal-area-world-torus-with-two-period-and-unfiltered-harmonic-moment-controls.npz')))
     w=fixed.par.ActualWorld();mp=dom.Map(w.world,w.repair['controls'],w.repair['labels'],t)
@@ -50,7 +50,7 @@ def main():
     previous.store_maps(mp,M,gs);sites=local_params(w,kt)
     lines=[str(len(sites))]+[' '.join(previous.flat([a,n,k,h,iv,iq])) for a,n,k,h,iv,iq in sites]
     Path('compact-repair-sites.txt').write_text('\n'.join(lines)+'\n')
-    if part==0:
+    if part==0 and include_marks:
         def at(uv):return marked_value(previous.six(mp.true_six(tuple(uv)),gs,M),sites)
         ep=previous.local.h.registered.ep
         old,mark=ep.marked(mp,kt//16,w.world)
@@ -72,6 +72,10 @@ def main():
                 P=mp.under.data[i,j].astype(object);W=np.zeros((6,6,4),dtype='<i8');W[:,:,:3]=np.asarray((2*P*D+den)//(2*den),dtype=np.int64)
                 if np.max(abs(W))>=2**52:raise OverflowError('world rounding')
                 W.tofile(f)
+    return kt,part
+
+def main():
+    kt,part=prepare()
     core=next(Path('scripts').glob('r940_enclose_material_subpatches_of_the_repaired_torus_under_all_three_world_derivatives_using_interval_bernstein_nets.cpp')).read_text()
     core=core[:core.index('inline double mid(')]
     a=core.index('inline I readI');b=core.index('inline V readV',a)
