@@ -45,3 +45,23 @@ $$
  e_k=2\epsilon+2\pi|B_1^{-\mathsf T}k|\,C_0e .
 $$
 Under the two endpoint metrics in the reverse order one gets another bound with the source and target exchanged. The affine term and the translation are shared across all three modes in a fixed order, as required for the three closed disks above. No true equality of the endpoint periods or physical areas has entered this necessary test.
+
+## One continuous registration and arbitrarily many waves
+
+A continuous family supplies more information than individually choosing a translation for each endpoint comparison. Choose a finite set of nonzero integer waves $k_j$, let $m_j(t)$ be their nonvanishing true complex coefficients and compare with $m_j(0)$. Define the continuous lifts $\phi_j(t)=\arg(m_j(t)\overline{m_j(0)})$ starting at zero. Assume the radial tolerance conditions hold and their cosine-law half-widths $\theta_j(t)$ are continuous and strictly below $\pi$ for the whole interval. For any actual continuous registration as above the flat translation can be lifted as a real vector $v(t)$ starting at zero. On each wave the integer selecting the allowed residual phase interval cannot jump, since adjacent copies have disjoint closures. Consequently,
+$$
+ -\theta_j(t)\le\phi_j(t)+2\pi k_j\mathbin{\cdot}v(t)\le\theta_j(t)
+$$
+in the real line, without any reduction modulo $2\pi$. For the three specific waves this gives
+$$
+ |\phi_1(t)-2\phi_2(t)+\phi_3(t)|\le\theta_1(t)+2\theta_2(t)+\theta_3(t).
+$$
+It can exclude a movie whose terminal compound phase has wound by $2\pi$, although the principal terminal angle is zero. In the three-wave case one can explicitly choose residual phases $d_i=\operatorname{sgn}(c_i)\theta_i\Delta/(\sum |c_j|\theta_j)$, where $c=(1,-2,1)$ and $\Delta=c\cdot\phi$. Setting all $d_i=0$ at a zero denominator gives continuity because $|d_i|\le\theta_i$. The first two equations determine a continuous real $v(t)$ and the third follows from the real relation.
+
+For a general finite list let $K$ be the matrix with rows $k_j$. The entire system at a time is feasible precisely when for all real $c$ with $K^{\mathsf T}c=0$ one has
+$$
+ |c\cdot\phi|\le\sum_j |c_j|\theta_j .
+$$
+Indeed $\phi$ must belong to the sum of $\operatorname{range}(K)$ and the closed coordinate box with half-widths $\theta_j$. Finite-dimensional separation gives exactly these inequalities. It suffices to check the minimal linear dependencies of the wave rows. To see this, intersect the nullspace with the closed sign orthant of $c$. It is a pointed polyhedral cone. On an extreme ray the restricted nullspace on its nonzero support has dimension one, since otherwise a small positive and negative perturbation inside that support would split the ray. Every member is a nonnegative combination of these sign-compatible extreme rays. The absolute values in the right-hand sides then add exactly. In two dimensions each minimal dependency has at most three members. A nonparallel triple has coefficients $\det(k_2,k_3),\det(k_3,k_1),\det(k_1,k_2)$. Parallel pairs are tested separately. The same translation satisfies *all* the wave disks when these real-lift conditions hold.
+
+If the conditions hold at every time, one can choose the least-Euclidean-norm point of each closed feasible translation polygon, also when it is unbounded. This selection is continuous. Its negative belongs to the cone of its active constraint normals; a linearly independent subset of at most two fixed normals suffices for the optimality condition. A convergent sequence of times has a subsequence with this same active subset. The projection onto the associated affine equalities and its multipliers are continuous functions of their right-hand sides. Their limit is feasible and satisfies the same nonnegative multiplier conditions. Uniqueness of the least-norm point proves continuity without any prior uniform bound on the polygon diameters. The selection starts at zero. This proves equivalence for continuous translations of the chosen finite *coefficient data*. An actual common metric still requires the full surface and all the geometric constraints. A vanishing mode or a half-width reaching $\pi$ requires renewed branch accounting.
