@@ -38,7 +38,7 @@ def marked_value(W,sites):
     outward=first.scale(-1,first.unit(first.cross(Z[1],Z[2])))
     return first.plus(Z[0],first.scale(A(fixed.OFFSET),outward))
 
-def prepare(include_marks=True):
+def prepare(include_marks=True,all_rows=False):
     ctx.prec=144;kt=int(os.environ['TRUE_STATE'])*16;part=int(os.environ['TRUE_PART']);t=F(kt,16)
     cfg=np.load(next(Path('new-physical').rglob('local-equal-area-world-torus-with-two-period-and-unfiltered-harmonic-moment-controls.npz')))
     w=fixed.par.ActualWorld();mp=dom.Map(w.world,w.repair['controls'],w.repair['labels'],t)
@@ -67,7 +67,7 @@ def prepare(include_marks=True):
         print('DIRECTED PARALLEL WITNESSES '+json.dumps(row,separators=(',',':')),flush=True)
     den=mp.under.denom;D=2**40
     with open('world-and-trial-patches.bin','wb') as f:
-        for i in range(24*part,24*(part+1)):
+        for i in (range(96) if all_rows else range(24*part,24*(part+1))):
             for j in range(32):
                 P=mp.under.data[i,j].astype(object);W=np.zeros((6,6,4),dtype='<i8');W[:,:,:3]=np.asarray((2*P*D+den)//(2*den),dtype=np.int64)
                 if np.max(abs(W))>=2**52:raise OverflowError('world rounding')
