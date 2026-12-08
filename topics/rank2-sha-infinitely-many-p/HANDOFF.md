@@ -8,6 +8,8 @@
 
 R1398 给出 $E:y^2=x^3+1$ 上一个显式 18 度截面，同时把秩二行写成其在指定四阶扭点 $U$ 的六倍角协变导数。R1399 在指定的普通分裂素数上，把原分子导数的非零性精确化为有界测度在 $\mathbf Z_p^\times$ 上的对数矩非零。各原加性剩余类的标准化质量在对面 CM 射线类域中满足迹关系，其绝对高度对 $p$ 和层数均有一致上界。所缺的是在无穷多个不同素数处证明这个对数矩非零，或在两类素数通用的同余中证明原有理数的赋值足够小。简单零给出的是一次协变导数，通常主部所需的角度是六的倍数。 [R1398](results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md)、[R1399](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)。
 
+对本原纯野特征 $\chi$，两个截面之比满足 $R_\pi(\chi)=R_{\bar\pi}(\chi^{-1})$，并属于 $K(\chi)^+$。该等式交换两个完成。要从中对同一物理位的首导数施加奇偶限制，仍须证明固定该位的另一条反演公式。 [R1400 完整证明](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md)。
+
 已证通常主部有限的小素数为 $D$ 的 5、7、11、13 与 $D':y^2=x^3-200$ 的 7、11、13。高斯 $C_{34}$ 的反圆分首导数和 $\mathbf Q(\sqrt{-7})$ 上正负 506 的整阈值仍可作为备用。
 
 本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。08:47 在 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 恢复独立原生部分克隆；09:18:55.937108 实际拉取至 d4f6ea71f0db957c0674553541eaf4ef6e1d1a60，09:28:30.886864 再由该提交实际拉取至 fddf5c11b1b29d5fe6e582739181ca39f837f47e，两次根及课题 README 均无差异（blob b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb），原始回执均见上列完整交接归档。后续实际拉取逐次记在下方。
