@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1451（完整算术酉群与三条原对数周期的有限普通Brandt模型）**。二变量完整连通Fourier和、原theta相位及Schur作用给整个旧同余酉群的真实测度协变。Eisenstein自对偶二元Hermitian格的最短向量论证给精确格传递和固定有限旧状态；原测度投影为特征值π+π̄的普通树边界分布。两张真旧表及两个原标记轴的四个对数周期精确三角读取E−648、E−200、E225；全Sym^k系数和输出多项式也保留。非零高权张量与指定原对数周期非零仍有区别，无穷研究素数的非零尚待证明。[完整证明](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)。
+
 - **R1450（固定E225通常Sha主部的单辅助素数有限域证书）**。同一辅助有理q的两个K素同时满足原E225的p^h同余，而χ−8(q)=−1使原秩零参考的两Euler因子为单位。完整Robert双变量类、原p处积分归一和BSS两阶导出给坏Sha时反对角级数落在(p^h,T³)，两真实Gauss因子恰留下q单位。实际权Tr(f(u)/i)为整数，有限域乘积W_q的p主阶若至少p^{⌊h/2⌋+1}便证整个通常Sha[p∞]有限。相容辅助素有正密度，但所需阶的见证、尤其无限多个研究p的见证，尚待证明。[完整证明](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)。
 
 - **R1449（原二变量行的条件对数恒等式与不交换分布关系）**。对E−648、E−200、E225的同一真实二变量theta源，完整三进两图与27点投影给坏Sha假设下的整余变量对数恒等式，并保留三个秩零中心常数。全72/360维theta Schur标量和完整germ给四个不交换算子的真实测度关系，继而得到每个群词及更多相似矩阵的分布律。所有q分母以所需射线幂清除，群仍在U₂(O_K[1/p])；新算子的轴可稠密，但一个指定坏测试的有序轴在根处至多12t₀条，不能据此推出原首导无穷非零。[完整证明](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md)。

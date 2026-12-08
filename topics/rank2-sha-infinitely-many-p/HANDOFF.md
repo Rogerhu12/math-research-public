@@ -33,3 +33,9 @@
 完整双变量局部系数可放在未分歧扩张，反对角的研究素自动全裂，故去掉额外Kummer条件并容许v_p(q−1)大于同余深。负χ−8符号的同一整数权乘积指数I_q满足v_p(#E(F_q))>4v_p(I_q)即足通常主部有限；正号保留两参考Euler零和平方的交叉项，张量平方指数满足相应6倍界。两种有限域数据均先于研究素选定，所需商的无限惯素因子仍待证。[完整证明](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)。
 
 实际同步：2026-12-08 22:47:13 UTC，Actions run 48180033730 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **194cbdadb682391aa1f1a29e3d80827dfab614d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1451：完整算术酉群与三条原对数周期的有限普通Brandt模型
+
+二变量完整连通Fourier和、原theta相位及Schur作用给整个旧同余酉群的真实测度协变。Eisenstein自对偶二元Hermitian格的最短向量论证给精确格传递和固定有限旧状态；原测度投影为特征值π+π̄的普通树边界分布。两张真旧表及两个原标记轴的四个对数周期精确三角读取E−648、E−200、E225；全Sym^k系数和输出多项式也保留。非零高权张量与指定原对数周期非零仍有区别，无穷研究素数的非零尚待证明。[完整证明](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)。
+
+实际同步：2026-12-08 22:47:18 UTC，Actions run 48180033730 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **af4d43555b5cd5c45d586acfe6ddac1cb39b36af**；相对前次已读提交，根 README 与本课题 README diff 均为空。
