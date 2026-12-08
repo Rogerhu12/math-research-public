@@ -42,3 +42,14 @@ for \((a,b)=(.7,1.3),(1.3,.7),(.7,.7),(1.8,.9),(.9,1.8),(1.4,1.4)\). Add \(\epsi
 At \(\sum|c_{ab}|\le1,\ |\epsilon|\le.00002\), the added ambient displacement is at most .00002; its derivative norm is at most .000148, and the Hessian norm at most .001449. For the radial cutoff use \(\|D^2S_r\|\le\max(5.78/.9^2,1.875/(.9\cdot.4))\); the other cutoff has bounds \(1.875/1.1,5.78/1.1^2\). The sine product has first norm at most \(a+b\le3.6\) and second norm at most \(2(a+b)^2\). The product rule gives the bounds just stated, including across all zero-support boundaries. The new map acts independently on both halves, being constant on the full equatorial slab between them, so the same estimates cover both simultaneously. Applying the two-point deformation lemma a second time gives \(r_{\rm final}>.93296\) and \(D_{0,\rm final}<9.31317\). These are continuous geometric bounds for each recorded finite deformation. Equality of the whole material metrics remains open.
 
 [Physical construction and both charts](../scripts/r940_apply_the_exact_Enneper_map_to_the_entire_polar_plate_and_reopen_the_whole_soft_metric_corridor.py). The full upper material two-jets and a reflection describe both hemispheres, with genuine regular Cartesian charts at both poles. Fixed source blob `a5fa3f70813e2ac8f26c6addbd8486067f85e4bc`, configuration `09cd10376802eca04bd3340923a17c08d394a118`.
+
+## Actual complete-hemisphere check
+
+The physical length root was (L=2.278326546313053); both independently integrated mirror meridians measured 6.608906596973838. The endpoint signed differences were −.345646424216 and +.083439589657. The whole polar Cartesian metric was compared through the true material map at every retained plate site, with maximum error (4.45\cdot10^{-16}) on both grids.
+
+| True hemisphere vertices | Area | Positive all-level price before the soft step | Same physical positive step | Its opposite | World adjoint / central difference |
+|---:|---:|---:|---:|---:|---:|
+| 135169 | 81.49990 | 10.4872048399 | 10.4871277592 | 10.4872819201 | −3.854024320 / −3.854024143 |
+| 483841 | 81.16001 | 10.1798569829 | 10.1797819111 | 10.1799320541 | −3.753573800 / −3.753573439 |
+
+The single combination selected by the first grid was used on both. The second grid's largest positive contributions are 4.1418741 on levels .05 to .4 and 3.4435284 on levels 1 to 2. The chart reaches the literal pole and has the correct ordinary rank there. Independent half-body reconstruction from the accepted side and polar jets was checked to (2\cdot10^{-13}). These two finite PDE solves do not bound the continuous all-level defect. Native 47983708963, job 147198898480, artifact 16133447788, 152781630 bytes, SHA-256 `5266331094af3b00a6d361d6b70f230b387951b40f9f8b97c76cc5434e6e5558`. The artifact contains actual points, triangulations, Green fields, both adjoints, material labels, and regular physical 2-jets on both complete accepted world charts.
