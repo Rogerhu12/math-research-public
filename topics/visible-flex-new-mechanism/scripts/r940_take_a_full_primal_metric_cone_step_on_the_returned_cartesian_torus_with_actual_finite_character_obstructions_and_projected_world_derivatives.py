@@ -12,7 +12,7 @@ from primal_cones import MaterialCones
 from covector_world import material
 import covector_rows as geom
 from complete_primal import price_all
-from return_jets import invariants
+from return_jets import invariants,Retract
 from shared_covector import signed,prices
 from mode_quotient import FREQUENCIES,quotient
 from strip_minimax import price,load,values
@@ -105,11 +105,11 @@ def main():
     world(0.);sh=(75,83);mesh=material(sh,0.)
     H=unit_hodge(invariants(world(0.).actual(mesh),sh)[1].H);s=scale_at(freq,H,H,0.)
     pp=potential_pairs(bank,freq,s,15)
-    data=[]
+    pair_brackets=[]
     for i,j in pp:
         d=relative(freq,bank[i],bank[j],H,H)
-        data.append([float(ht[i]),float(ht[j]),d['lower'],d['upper'],len(d['working'])])
-    print('full-character single-translation brackets in necessary common-metric units',data,flush=True)
+        pair_brackets.append([float(ht[i]),float(ht[j]),d['lower'],d['upper'],len(d['working'])])
+    print('full-character single-translation brackets in necessary common-metric units',pair_brackets,flush=True)
     # Incorporate the old independent time/material maximum in the primal matrix constraints.
     coarse=material((39,45),.447);scan_times=ht
     gg=np.array([register(t,reference_z) for t in scan_times]);table,target=price_all(gg,20)
@@ -190,13 +190,12 @@ def main():
     for t in test:
         o=stmap.get(t)
         if o is None:o=ProjectedStation(world(t),t,b,ac,nt,chart,sh)
-        q0,J0=chart(probe,t);data={}
+        q0,J0=chart(probe,t)
         # Each function evaluates the same projected spatial increment before its own nonlinear period/area return.
         W,V=o.actual_direction(mesh,C);X,U=o.actual_direction(gp,C)
         if t in (0.,1.):
             mz,_=chart(fixed,t);Xm,Vm=o.actual_direction(mz,C)
         for l,a in enumerate(scales):
-            from return_jets import Retract
             cc,r,_=o.op.return_to_target(W+a*V,o.old.form.b,o.old.scale)
             def act(A,B):return Retract(A+a*B,o.old.form.b,o.old.scale).apply(cc)
             ww[l].append(coeff(invariants(act(W,V),sh)[1]));gh[l].append(prices(act(X,U),cap/10,t in (0.,1.)))
@@ -215,7 +214,7 @@ def main():
         print('true physical Loewner and finite harmonic character candidate',row,flush=True);result.append(row)
         np.savez_compressed(out/f'primal-character-candidate-{l}.npz',time=test,k=freq,m=mm,points=probe,H=target)
     (out/'actual-projective-primal-material-and-world-cone-harmonic-trials.json').write_text(json.dumps(
-        dict(physical=history,held=result,frequency_price=data if False else 'one-translation lower/upper independently evaluated',
-             brackets=wave_values[0][0]['upper'],fd=fd,return_error=max(rs),chart_global_derivative=float(size)),
+        dict(physical=history,held=result,absolute_wave_brackets=pair_brackets,
+             starting_terminal_wave=wave_values[0][0]['upper'],fd=fd,return_error=max(rs),chart_global_derivative=float(size)),
         default=lambda x:x.item()))
 if __name__=='__main__':main()
