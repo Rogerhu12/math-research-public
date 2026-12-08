@@ -1,0 +1,13 @@
+{
+  "source_cpp": "448578783eb3ae0316eb7e275f2e3a99c2f72b7e",
+  "point_source": "d3731a1185e39561877587484ed87a5f8968b3d8",
+  "parent_run": 47949986195,
+  "input_counts": [
+    23,
+    9053
+  ],
+  "genuine_sites": 22026,
+  "refinement_levels": 2,
+  "unit": 1e-7,
+  "geometric_radius": 0.482
+}
