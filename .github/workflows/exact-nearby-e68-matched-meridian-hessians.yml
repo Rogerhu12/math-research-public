@@ -1,0 +1,95 @@
+name: Integrate the three matched material Hessian tests
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-matched-meridian-hessians.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {part: 0, sha: '21c7061eeb499b05e27398f5ae2251f95f035d70718b7196d305b93676003cf6'}
+          - {part: 1, sha: '7f23e9a83c9115e425c6d9871d9e193a14b82bfa967eaf74fd84f0e5239032a3'}
+          - {part: 2, sha: '8cdcff0e0bd799de28c018996f87c584abdbd222c97246e2b0acf745d85af842'}
+          - {part: 3, sha: 'afacbad32e67d04456d6f9d9bfb3ecff099aa6f39cfd830dc7113e573d83fb6e'}
+          - {part: 4, sha: 'f205be6209691054933c4b6c59c4dba12dd03d014641ff7bfa242c5831b60c4e'}
+          - {part: 5, sha: '8af432feee43807b772d99060daf1544f1e51dad3913c4e08e4e3e4bce3249cc'}
+          - {part: 6, sha: '49cb08d85356d318122ed425f25aa00b4a50727b4a936b48d7e1a60265a85a4c'}
+          - {part: 7, sha: 'e9d897dbfa50d762ad07dc9bca0a7ad25cb27784ec7797421ae6fc1fcb728554'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_signed_wave_hessian.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_typed_hessians.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_directed.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_slab.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47965031583
+          github-token: ${{ github.token }}
+          name: signed-hessian-clock-47965031583
+          path: ${{ runner.temp }}/clock
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          github-token: ${{ github.token }}
+          name: verified-material47-input
+          path: ${{ runner.temp }}/input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          name: small-physical-meridian-traces-47958852789
+          path: ${{ runner.temp }}/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47962796091
+          github-token: ${{ github.token }}
+          name: real-meridian-trial-interiors-${{ matrix.part }}-47962796091
+          path: ${{ runner.temp }}/inside
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47965706353
+          github-token: ${{ github.token }}
+          name: whole-signed-meridian-hessian-${{ matrix.part }}-47965706353
+          path: ${{ runner.temp }}/first
+      - env:
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          meta=$(find "$RUNNER_TEMP/input" -name meta.json -print -quit)
+          python "$RUNNER_TEMP/science/material_terminal_typed_hessians.py" --area "$(dirname "$meta")" --clock "$RUNNER_TEMP/clock/all-clock.ndjson" --trace "$RUNNER_TEMP/trace" --inside "$RUNNER_TEMP/inside" --first-bank "$RUNNER_TEMP/first" --interior-sha "${{ matrix.sha }}" --output "$RUNNER_TEMP/density"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: typed-two-meridians-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/density/
+          retention-days: 1
