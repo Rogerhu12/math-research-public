@@ -142,6 +142,24 @@ def compose_layer(Q,coeff,cells,cutoff_s,chunk=18000):
     if np.max(np.linalg.norm(out[:,0],axis=1))>1+3e-12:raise ArithmeticError("The true new material map left the disk")
     return out
 
+def coefficient_trust_vector(ids,cells,cutoff_s,cfg):
+    nv=int(np.max(ids))+1
+    bounds=np.full(nv,cfg["coefficient_trust"])
+    if not cfg.get("cutoff_scaled_coefficient_trust",False):return bounds
+    n=cells+3
+    def dist(a,b):return 0. if a<=0<=b else min(abs(a),abs(b))
+    for i in range(n):
+        x0=-1+2*max(0,i-3)/cells;x1=-1+2*(min(cells-1,i)+1)/cells
+        for j in range(n):
+            columns=ids[i*n+j];live=columns[columns>=0]
+            if not len(live):continue
+            y0=-1+2*max(0,j-3)/cells;y1=-1+2*(min(cells-1,j)+1)/cells
+            v=max(0.,1-(dist(x0,x1)**2+dist(y0,y1)**2)/cutoff_s)
+            grad=6*v*v*(max(abs(x0),abs(x1))+max(abs(y0),abs(y1)))/cutoff_s
+            weight=v**3+(2/cells)*grad
+            bounds[live]=min(cfg["maximum_scaled_coefficient_trust"],cfg["coefficient_trust"]/max(weight,1e-10))
+    return bounds
+
 def propose(target,Q,G,ids,nv,cells,cutoff_s,old_error,cfg):
     began=time.perf_counter();n=len(Q);white=invsqrt(G);M=white@Q[:,1:3]
     H,gradient=target.at(Q[:,0],True);C=M@H@M.swapaxes(1,2)
@@ -173,7 +191,8 @@ def propose(target,Q,G,ids,nv,cells,cutoff_s,old_error,cfg):
     box=sparse.hstack((sparse.eye(nv,format="csc"),sparse.csc_matrix((nv,1))),format="csc")
     erow=sparse.csc_matrix(([-1.],([0],[nv])),shape=(1,nv+1))
     A=sparse.vstack((A,box,-box,erow),format="csc")
-    b=np.r_[b,np.full(2*nv,cfg["coefficient_trust"]),0.]
+    trust=coefficient_trust_vector(ids,cells,cutoff_s,cfg)
+    b=np.r_[b,trust,trust,0.]
     cones.append(clarabel.NonnegativeConeT(2*nv+1))
     objective=np.zeros(nv+1);objective[-1]=1.
     P=sparse.diags(np.r_[np.full(nv,1e-5),0.],format="csc")
@@ -181,7 +200,9 @@ def propose(target,Q,G,ids,nv,cells,cutoff_s,old_error,cfg):
     settings.tol_feas=settings.tol_gap_abs=settings.tol_gap_rel=cfg["cone_tolerance"]
     answer=clarabel.DefaultSolver(P,objective,A,b,cones,settings).solve()
     report=dict(status=str(answer.status),working_material_points=n,material_variables=nv,
-        actual_full_tensor_column_audit=audit,proposal_seconds=time.perf_counter()-began)
+        actual_full_tensor_column_audit=audit,proposal_seconds=time.perf_counter()-began,
+        actual_minimum_coefficient_trust=float(np.min(trust)),actual_maximum_coefficient_trust=float(np.max(trust)),
+        coefficient_trust_scaled_by_actual_cutoff_support=bool(cfg.get("cutoff_scaled_coefficient_trust",False)))
     if answer.x is None or str(answer.status) not in ("Solved","AlmostSolved"):return None,report
     x=np.asarray(answer.x);slack=b-A@x;v=slack[:6*n].reshape(-1,3)
     violation=max(float(np.max(np.linalg.norm(v[:,1:],axis=1)-v[:,0])),

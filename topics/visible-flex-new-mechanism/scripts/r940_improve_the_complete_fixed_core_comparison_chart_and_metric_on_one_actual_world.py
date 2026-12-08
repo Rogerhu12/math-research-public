@@ -54,6 +54,8 @@ def main():
         if sha(root/cfg["comparison_bundle_member"])!=cfg["comparison_bundle_sha256"]:
             raise ArithmeticError("The previous complete comparison bundle changed")
         bundle=read(cfg["comparison_bundle_member"])
+        if str(bundle["actual_frozen_world_sha256"])!=cfg.get("comparison_bundle_world_sha256",cfg["saved_world_sha256"]):
+            raise ArithmeticError("The previous comparison bundle belongs to an unexpected physical parent")
         if int(bundle["new_layer_cells"])!=cells:raise ArithmeticError("The continued complete comparison grid changed")
         model.parameter=bundle["metric_parameter"].copy()
         if not np.array_equal(model.controls(),bundle["metric_control_matrices"]):
@@ -72,7 +74,9 @@ def main():
         with np.load(root/member,allow_pickle=False) as f:
             arrays.append(np.asarray(f["material_points"]))
             if "working_points" in f:arrays.append(np.asarray(f["working_points"]))
-    if cfg.get("comparison_bundle_member"):arrays.append(bundle["complete_comparison_working_points"])
+    if cfg.get("comparison_bundle_member"):
+        arrays.append(bundle["complete_comparison_working_points"])
+        if "complete_comparison_material_bank" in bundle:arrays.append(bundle["complete_comparison_material_bank"])
     z=np.unique(np.concatenate(arrays));Q0=construction_chart.six(z);Q=compose_all(Q0.copy(),extra,cells)
     W=carrier.evaluate(z);G=W[:,1:3]@W[:,1:3].swapaxes(1,2)
     r=float(world["normal_radius"]);D=float(world["diameter_bound"]);orientation=float(world["outward_sign"])
@@ -97,7 +101,7 @@ def main():
             metric_control_count=np.asarray(model.count),exact_cutoff_numerator=np.asarray(cutoff_numerator),exact_cutoff_denominator=np.asarray(cutoff_denominator),
             full_comparison_sigma_min_lower_numerator=np.asarray(str(lower.numerator)),
             full_comparison_sigma_min_lower_denominator=np.asarray(str(lower.denominator)),
-            complete_comparison_working_points=z[work],
+            complete_comparison_working_points=z[work],complete_comparison_material_bank=z,
             actual_frozen_world_sha256=np.asarray(cfg["saved_world_sha256"]),
             fixed_world_construction_target_sha256=np.asarray(cfg["target_sha256"]),
             fixed_world_construction_material_layers_sha256=np.asarray(cfg["layers_sha256"]),

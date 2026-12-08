@@ -1,0 +1,206 @@
+{
+  "source_script": "scripts/r940_improve_the_complete_fixed_core_comparison_chart_and_metric_on_one_actual_world.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205"
+  },
+  "world_member": "latest-actual-world-against-the-fixed-negative-collar-metric.npz",
+  "world_sha256": "d51c1aa06554020085a43888dc69f3198687da4438ea52b783c0ca38d9c5e31a",
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "target_member": "actual-area-coordinate-complete-metric-candidate.npz",
+  "target_sha256": "5505357263f411c31eb4e5882b8b00c054ab3402e85b205e5a6d98ec9c26a777",
+  "layers_member": "actual-complete-material-registration-layers.npz",
+  "layers_sha256": "d16a0674eb67f59b046746330a6804e2532b2a3789cfe27750db378e06973bab",
+  "bridge_member": "actual-compact-arbitrary-Q64-plus-sixteen-layers-coordinate-bridge.npz",
+  "bridge_sha256": "9a5220c51eab89d1de89993f25d4db9b47ddf8cbf881b08c5641a2c7af0b0f25",
+  "shoulder_member": "actual-nineteenth-waist-concentrated-area-law-131072.npz",
+  "old_witness_member": "latest-full-actual-geometry-and-metric-witnesses.npz",
+  "lambda": 0.12,
+  "comparison_target_member": "actual-free-complete-radial-comparison-metric.npz",
+  "comparison_target_sha256": "e523c51f0849281a270f11afaa8618d65b4e29f5724fca3b64184a50252c735c",
+  "saved_world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+  "saved_world_sha256": "resolve_from_the_one_successful_pinned_parent_receipt_before_any_proposal",
+  "saved_witness_members": [
+    "actual-new-Cauchy-cap-full-witnesses.npz",
+    "independent-new-Cauchy-cap-witnesses.npz",
+    "actual-recovered-geometric-feet-from-the-earlier-comparison-metric-grid.npz",
+    "new-independent-area-quadrature-focal-feet.npz",
+    "actual-free-complete-radial-metric-witnesses.npz",
+    "independent-free-complete-radial-metric-witnesses.npz",
+    "actual-fixed-core-comparison-witnesses.npz",
+    "independent-fixed-core-comparison-witnesses.npz",
+    "independent-fixed-core-comparison-physical-feet.npz"
+  ],
+  "new_material_cells": 32,
+  "new_material_grid": [
+    240,
+    640
+  ],
+  "independent_material_grid": [
+    449,
+    1031
+  ],
+  "initial_stride": 160,
+  "maximum_material_steps": 60,
+  "seconds_budget": 1800,
+  "line_search_steps": 10,
+  "coefficient_trust": 0.005,
+  "cone_tolerance": 1e-9,
+  "maximum_raw_cone_violation": 0.000001,
+  "maximum_true_column_audit": 2e-8,
+  "minimum_Gram_decrease": 1e-8,
+  "radial_metric_refresh_every": 4,
+  "curvature_safety_factor": 0.9995,
+  "metric_refresh": {
+    "positive_control_floor": 0.2,
+    "control_trust": 0.35,
+    "regularizer": 0.00001,
+    "cone_tolerance": 2e-9,
+    "maximum_raw_constraint_violation": 2e-7,
+    "initial_stride": 160,
+    "curvature_radial_points": 4097,
+    "maximum_metric_steps": 3,
+    "bisection_steps": 8,
+    "line_search_steps": 12,
+    "seconds_budget": 300,
+    "maximum_curvature_roundoff": 2e-7,
+    "minimum_decrease": 1e-8
+  },
+  "await_actual_parent": {
+    "run": 48174585887,
+    "trigger": "af9394191a78d4d54710dceeca39e3d3a1b2ed82",
+    "run_attempt": 1,
+    "artifact_name": "actual-genuine-quartic-shoulder-cap-world-48174585887-1",
+    "world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+    "summary_member": "actual-new-Cauchy-cap-summary.json",
+    "members": [
+      "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+      "actual-new-Cauchy-cap-summary.json",
+      "actual-new-Cauchy-cap-full-witnesses.npz",
+      "independent-new-Cauchy-cap-witnesses.npz",
+      "actual-recovered-geometric-feet-from-the-earlier-comparison-metric-grid.npz",
+      "actual-physical-focal-direction-coverage.json",
+      "receipt.json"
+    ],
+    "expected_immediate_parent_world_sha256": "ce4fec79de4ee12430ad52ac7a44a1e84f8b25e8a2f7f6c1f391945fc718f2a1",
+    "maximum_wait_seconds": 5400
+  },
+  "scope": "Continue exactly the twelve actual globally invertible comparison layers and the one complete radial tensor f6fd3a82 on the unchanged actual seventeenth physical world 258abab5. Recompute stronger exact cellwise cutoff inverse bounds on existing coefficients without replaying their proposals. New coefficient trust uses each control's actual cutoff support, followed by exact global inversion and full nonlinear complete Gram checks. Retain the old fitting layout, every saved working and independent metric/geometric witness, and price a new 449x1031 independent grid. Keep construction Q64+16/g550 and the entire true Cauchy core frozen. No old physical step or radial fit is replayed.",
+  "restore": [
+    {
+      "run": 48139897327,
+      "trigger": "431135c267eb58960bbbe7ac60a93ade41a01441",
+      "artifact_id": 16207929784,
+      "artifact_bytes": 2834887,
+      "artifact_sha256": "9949aed760affd7570f2d19c30e20296a4009eeb29945855574230ec914bfbb2",
+      "members": [
+        "latest-actual-world-against-the-fixed-negative-collar-metric.npz",
+        "latest-full-actual-geometry-and-metric-witnesses.npz"
+      ]
+    },
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48138168988,
+      "trigger": "b3ce3d64e57bc450c71094c829934bfeb2e181a9",
+      "artifact_id": 16202169924,
+      "artifact_bytes": 949299,
+      "artifact_sha256": "19ad952509f4585d1abcc52301c90e4c001b12be7a63d8bee450cee7df19c368",
+      "members": [
+        "actual-area-coordinate-complete-metric-candidate.npz"
+      ]
+    },
+    {
+      "run": 48148062642,
+      "trigger": "7a8588e93d18958c170f54ba79c100bc01a026ff",
+      "artifact_id": 16209418640,
+      "artifact_bytes": 1164980,
+      "artifact_sha256": "1eedf73d4aa1f0145c1db2be0e08461ef3d6bcc772731549492f78bf0a515b32",
+      "members": [
+        "actual-complete-material-registration-layers.npz"
+      ]
+    },
+    {
+      "run": 48158288629,
+      "trigger": "80a983487b3aa8a9083a6b7e2bfcd3335d46396f",
+      "artifact_id": 16214442891,
+      "artifact_bytes": 2554477,
+      "artifact_sha256": "804ee8519e1bc17cebb7cf31ce70d01779116ac5e672f0d64dce2d14af73b457",
+      "members": [
+        "actual-compact-arbitrary-Q64-plus-sixteen-layers-coordinate-bridge.npz"
+      ]
+    },
+    {
+      "run": 48158130571,
+      "trigger": "099c4a871f19a475f5d8debbaf4c0ddab5460e3a",
+      "artifact_id": 16213413331,
+      "artifact_bytes": 15486652,
+      "artifact_sha256": "6d754b8bc81f98a353d1b74d5f7eac19cbf6d275cb97a83e09c078debafb3d83",
+      "members": [
+        "actual-nineteenth-waist-concentrated-area-law-131072.npz"
+      ]
+    },
+    {
+      "run": 48148886540,
+      "trigger": "c5468675bd0c11408e4498ad78c06ea6acfaaa9e",
+      "artifact_id": 16210047404,
+      "artifact_bytes": 25646,
+      "artifact_sha256": "ccc2f4b62058d0122db4c50752df213d0077239073b62f3d7ac1332398640d8b",
+      "members": [
+        "new-independent-area-quadrature-focal-feet.npz"
+      ]
+    },
+    {
+      "run": 48171154632,
+      "trigger": "4ed9afedcd3e4375383285707979928edb927c56",
+      "artifact_id": 16220549628,
+      "artifact_bytes": 206117,
+      "artifact_sha256": "b72064ec71c65738e75f7c6bac6f457c1f2f41323d1b2d3ab1d85ff158697c68",
+      "members": [
+        "actual-free-complete-radial-comparison-metric.npz",
+        "actual-free-complete-radial-metric-witnesses.npz",
+        "independent-free-complete-radial-metric-witnesses.npz"
+      ]
+    },
+    {
+      "run": 48180328626,
+      "trigger": "970776ec4aca97fbb61d66b02011eed35c3180df",
+      "artifact_id": 16225284486,
+      "artifact_bytes": 1646793,
+      "artifact_sha256": "6a9a09edcc877c7f27acd92001905f326c8fcb8b05354921bf34ab9da99ffb23",
+      "members": [
+        "actual-complete-fixed-core-comparison-chart-and-metric.npz",
+        "actual-fixed-core-comparison-witnesses.npz",
+        "independent-fixed-core-comparison-witnesses.npz",
+        "independent-fixed-core-comparison-physical-feet.npz"
+      ]
+    }
+  ],
+  "dependency_source_paths": {
+    "scripts/fixed_core_comparison_maps.py": "scripts/r940_build_complete_comparison_coordinate_layers_that_fix_the_genuine_cauchy_core.py"
+  },
+  "comparison_bundle_member": "actual-complete-fixed-core-comparison-chart-and-metric.npz",
+  "comparison_bundle_sha256": "f6fd3a8231427d59cccd1892d068b66adf4c59434559f232c0e5393039891d95",
+  "cutoff_scaled_coefficient_trust": true,
+  "maximum_scaled_coefficient_trust": 0.25,
+  "comparison_bundle_world_sha256": "258abab5e8d70be0ac148aee60d1ac55e2be133e5b0d8defb92d7f51ca5c0d7d"
+}
