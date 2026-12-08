@@ -73,6 +73,24 @@ $
 
 当前需证明：在任意有限研究素数集之外，至少一个原对数测试非零。[条件恒等式](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md) · [完整算术群与有限旧模型](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)
 
+## 同一非零质量截面的两个中心与三张原始周期表
+
+R1456使用固定 $P=\Omega/18$ 和真实 $E[6]$ 角色，得到同一个非零质量截面 $g$。若 $D$ 的通常主部无限，其 native 第一槽满足以 $G_{-8}(3\,\cdot)$ 为中心的完整条件；若 $D'$ 的通常主部无限，其 $B$ 输出满足以 $h_{-20000}(\delta\,\cdot)$ 为中心的另一完整条件。两个条件都保留全部余变量。它们的中心并未证明相等，native 角投影不能交换到输出去。第二槽操作也不能单独删除两个共角色分支中的一个；真实三进奇线与完整 Weyl 基已经确定。[两个中心与旧投影](results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md)
+
+R1457令 $T_-=s_0\boxtimes s_1$ 为真实 $E_{-8},E_{-20000}$ 对，$T_+=v_4\boxtimes v_{25}$ 为真实 $E_4,E_{25}$ 对；所有尺度、标记和固定常数均由原截面给出。写 $c=1-\alpha^{-1}$，$N(F)=J(F)/(ce(F))$，则
+$
+N(T_-)-N(T_+)-\frac{J(g)-J(B_*g)}{ce(g)}
+=\frac{k_2e(v_{2500})}{e(g)}L(h_{-200}(\delta\,\cdot)).
+$
+左端非零足以给 $D'$ 的整个通常主部有限，但当前三个原坏条件仍允许它为零。两个参考对真正提升到同一个 $B_{5,\infty}$ 上的 $\pi_{-50}$ 与 $\pi_{10}$。固定其余旧标后三进相邻项给下表，曲线参数均指 $E_d$：
+ 
+| 原参考对 | 高正列 | 高负列 |
+|---|---|---|
+| $(-8,-20000)$ | $(-648,-180000)$ | $(-72,-1620000)$ |
+| $(4,25)$ | $(324,225)$ | $(36,2025)$ |
+
+正列是秩二与已证秩零的组合，负列均为秩一与秩一。两组三进表示不同：$\pi_{-50}$ 的深度为二分之一，相邻项无原低分量；$\pi_{10}$ 深度为零，指定范数七移动精确保留 $+1/2$ 原低分量。将第一组移至正列会令全质量为零，所以不能清分母后再除掉该质量来保住第二组的半项。四变量交换在三、五处的完整共轭保持高列，并未证明原中心条件在全部好 Hecke 轨道上成立。继续工作的对象是原未归一化恒等式及所有真实旧分量。[三周期与完整三进邻项](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)
+
 ## 整同余投影后的所有新除子
 
 R1448在预先指定的有限分裂素集及各旗深上，证明原整个旧空间与每条真标记旗正交。对每个直和项只改变一个素数的有限直和，整好 Hecke 代数含
