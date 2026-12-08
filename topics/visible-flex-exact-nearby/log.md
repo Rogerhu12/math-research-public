@@ -7,3 +7,9 @@ R599 0dfe1678、R600 4f31b551已成：同R596原raw映射固定/joint metric完�
 同R596真实弱源已80f882bd降至6.292756e−12，两实危险投影<1.880345e−12/2.179679e−12。matching全P354两套设计计数都8773827，signed两维全箱精确det正；大场LDL舍入仍在证，未冒称全逆。global真内截0..20480/all径泡双向局部残差<2.962210e−6，整chain/两帽/真α行仍接；amplitude正算8实波signed adjoint与真实Newton。
 真实pull和双README读号续入6c7fca0a，最新04:31读6b314bd，两规不变；04:12共享403退避后04:26恢复，host仍不可用，CAS后即时尝试native再真CI pull/读日志/重推。普通提交归档旧执行日志与历史R61派生索引，恢复源/参数/hash齐全、当前原物理输入全保；04:31容量199860703B。共享规则workflow加容量/旧数据元信息以落实200MB，global共享workflow只运行新signed moment消费者并保旧母bank。
 继续实际完整有限/高消元、严格因子误及真实phase约束，给全源强响应和足容非线性零；闭根后接真开握存续与同一固定g全时族，最后兑现整像Hausdorff、全Euclid差和reach，未达README前不收尾。
+
+## 2026-12-08 05:39 UTC — Astra-exact-e68bc6c3-20261206
+R601全Cauchy二次retraction与真实曲率接缝恒等式已947c14fd/08767eb5；R602 exact rational C²重构0c40c9e4、短收据329f9ae9，原八P6全355角与full/low/high H1和real/.00225/.005八jet齐付。#1/#3强归一约9505/8666；#0/#2强制零端不近，均不冒作完整逆像。
+同R596真χ差8eb2950d、八signed低伴随6500246d已成；新16分片原f_b真实配对#1/#3<1.684e−16/1.845e−16，当前主费是unknown低球，amplitude继续真实北η边界/共迹及固定phase纤维的P46中心校正。global全218467实际panel signed中心11d1cc8a与全scalar phase弱行feeb3cf6已成，余全有限链/跨高反馈保留。
+matching两个全4119径元的DD因子仍进行，四pilot已过，服务下载503只重试失败target；新R596全部582闭盒价6270f3fc不逐项包含旧R580，继续实际有号迁移/同点证明。root明确R595输出流余不等于声学两脚共轭余，接移动root、固定α及未知共轭的真实二阶行，直至完整非线性零、真握存续和同一固定g全时族。
+root R602实际pull 05:27:53.065798139Z@43015dcf913eda4c9ebe55c5049ee42d3df2ad97（47994443470/147234264803），双README同；其他04:31–05:16读号已26b9c16b。05:13共享403退避05:26恢复，新科学后台不中断；普通归档旧fourfold再生manifest后05:05题199519055B，原threefold输入全保，HANDOFF cb3e3f09<10000B。
