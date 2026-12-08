@@ -1,94 +1,27 @@
-# Run68 and Run82: completed derivative reports and complete recovery
+# Run68 / Run82: complete ended reports and historical recovery
 
-This record qualifies exactly two ended observations under root README clause 15. All original source, full parameters, launch requests, existing terminal conclusions, and every actual active, prepared or unknown scientific parent remain unchanged. The operation does not run science or recover an archive as an admission test.
+Run68 supervisor PID2799 returned0 at2026-11-29T04:21:37Z; its four actual children each returned all15 reports. All four plain/prebent metric/tube branches, all three levels and13/25/49 phases returned60 report and60 whole-mesh identities. The generic root inventory counter was zero; the actual subdirectory identities remain distinct. Run82 PID2893 returned0 at04:09:19Z after all18 stages,17/33/65 fixed evaluations,three69-phase terminals and21 meshes. Both completed attempts failed the whole metric/curvature/tube conditions; Run82 metric residuals remain .96–.98.
 
-## Scope and actual returns
+The complete preceding administrative note (10294 bytes, Git `486912b4c6713c4912979d01206b76f95daae5cb`, SHA256 `de34ccb16287d5a641c10bd7c1c593cd1d75c00e98dcd1a639618787157324a5`) remains [whole at fixed history](https://github.com/Rogerhu12/math-research-public/blob/65298087c1f131481932c38a0c8102eb0a89d254/topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md). It retains the original complete consumer/source reviews, exact output variants, full scientific budgets and protected obligations. This page shortens only navigation.
 
-| Run | Original scientific source | Actual public run / job | Natural scientific return |
-| --- | --- | --- | --- |
-| 68 | 1f76f9b90902814d6884d57f986b56df4156e08a | 46203673392 / 141161320727 | Supervisor PID 2799 returned 0 at 2026-11-29T04:21:37Z. All four original processes returned 0, with 15 reports each. |
-| 82 | 91757a24c78b49cc1f00ae27bea4a05404efcf36 | 46219235403 / 141210052157 | Scientific PID 2893 returned 0 at 2026-11-29T04:09:19Z, after all 18 original stages and all terminal evaluations. |
+Original whole sources remain fixed at1f76f9b90902814d6884d57f986b56df4156e08a and91757a24c78b49cc1f00ae27bea4a05404efcf36. Their complete requests [Run68](../computations/run68-joint-periodic-quarters-request.json) and [Run82](../computations/run82-entire-periodic-temporal-lips-request.json), complete original parameters and every scientific module remain. The original conclusions [R810/Run68](2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json) and [R848/Run82](2026-11-29-R848-run82-natural-terminal-results-and-identities.json) retain all scalar failures and original JSON pointers.
 
-Both official runs, jobs and original scientific steps were read again as completed/success. The separate original PID/exit records, complete report identities and terminal conclusions establish the actual scientific scope.
+## Complete manifests and recovery
 
-Run68 evaluated all four plain/prebent metric/tube branches, all three original levels and the 13/25/49 audit phases. Its 60 original logical reports and 60 whole OBJ identities returned. Every fine physical branch missed the requested relative metric and curvature bounds. Its generic root-level inventory counter is zero; the four subdirectory process outcomes, complete report identities and whole mesh identities are separately present in the original scientific_documents. This administrative retirement preserves that original distinction.
-
-Run82 completed all 18 fit stages, three fixed-field evaluations at 17/33/65 phases per family, three 69-phase terminal evaluations and 21 meshes. The actual full metric residuals remain .96–.98; curvature, normal-chord and continuous simple-root requirements fail. Neither run supplies a certified closed isometric family or continuous global reach.
-
-The following whole terminal files remain at their existing paths:
-
-- notes/2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json: 4296 bytes, Git ccf73b036bb53053a5fce27648785e57d0a09635.
-- notes/2026-11-29-R848-run82-natural-terminal-results-and-identities.json: 5039 bytes, Git 83f9852c8c172d8ad8b0cabc370c9f4bb9663472.
-
-Their existing JSON Pointers still name the complete original primary observations. Use the whole-history recovery below to resolve those pointers; no scalar is silently discarded or replaced by a newly generated value.
-
-## Selected complete reports
-
-All paths in this table are relative to topics/visible-flex-larger-amplitude/.
-
-| Path | Current bytes / Git | Complete original bytes / Git |
-| --- | --- | --- |
-| notes/run68-joint-periodic-quarters-46203673392-1.json | 34284 / 4c8d785e6586f9e509dc61aff83e170561a833d8 | 81572 / 4a5a4e9a08c3ff84ca8eb8ab6909e95f5e886c01 |
-| notes/run82-entire-periodic-temporal-lips-46219235403-1.json | 69920 / 3ec30a060849535f934c2ba4636a62fa09bd786f | 99831 / 44d8dd462e4f610be4968ec9db0697336a8d264f |
-
-The complete original publications are 688c2943e246f9ffdbaccca9bc98853f41fc79f8 and 3bd298cb4abfeb025466107abdb0fcc101493429 respectively. The selected current representations are fixed at 7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1. Each complete manifest records both commit:path bindings, byte counts, SHA-256 and Git identities. All four complete report bodies were authenticated before qualification.
-
-## Complete inputs and generation
-
-The complete unchanged original requests contain every scientific and administrative source identity:
-
-- computations/run68-joint-periodic-quarters-request.json: 30265 bytes, Git 4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883.
-- computations/run82-entire-periodic-temporal-lips-request.json: 27589 bytes, Git 3845101b7ba0827f40958f855371d0f700266b86.
-
-Their full parameters are run68-joint-periodic-quarters-design-v1.json (10652 bytes, Git a3d47a20a360324cf8184613e2db5e45dacb35c4) and ruled-entire-periodic-temporal-lip-design-v1.json (4651 bytes, Git 137a93410680162c4f7ca7d3daa6aae0e3dfd2e6). The two generation inventories have 24 and 28 roles including their requests, representing 47 distinct complete text blobs. Every current and original fixed identity agrees; no changed-source exception is used. The original runtime frozen input records also match all 16 and 17 actual scientific inputs exactly.
-
-Run68's original supervisor starts the four original solver processes in new directories. Their analytical geometry, zero starts, seeded fits and subsequent phase/level prolongations are generated by the retained sources. The imported R740 module's separate command-line input branch is not invoked. Run82 starts its own three families from the retained explicit RNG seeds and constructs later best/last words and frozen evaluations within that invocation. Its request's historical numerical-stack mention of R780 does not introduce an R780 numerical input.
-
-Neither program needs a previous fitted file, old report, predecessor checkpoint or artifact. Scientific raw arrays, states and meshes are not deleted or moved by this operation. Exact old observation bytes are recoverable from Git; no continuing availability of an old runner or expiring artifact is assumed.
-
-For a later scientific reproduction, use a new checkout at the corresponding original scientific source commit and the complete command/environment in its manifest. Python 3.12.14, NumPy 2.2.6 and SciPy 1.15.3 are recorded. Keep every original mode, stage, resolution, iteration, phase and mesh. Run68 also needs its actual fixed R810_SOURCE_COMMIT and the newly checked public rules commit as R810_RULES_COMMIT. Reproduction belongs on the actual public Actions runner and records its own genuine run, attempt, PID and UTC. It is not executed during retirement and does not promise identical future runtime metadata.
-
-## Recover exact historical observation bytes
-
-In an independent checkout, fetch the desired exact historical commit. For Run68 original, for example:
-
-~~~sh
-git fetch --filter=blob:none --depth=1 origin c5de76a9d7b09a24b68f50106fd976c1d3708573
-git show c5de76a9d7b09a24b68f50106fd976c1d3708573:topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json > /tmp/run68-completed-manifest.json
-git fetch --filter=blob:none --depth=1 origin 688c2943e246f9ffdbaccca9bc98853f41fc79f8
-python topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py \
-  --manifest /tmp/run68-completed-manifest.json \
-  --repo . --index 0 --variant original --output /tmp/run68-original-complete.json
-~~~
-
-For Run82, select its complete manifest and fetch 3bd298cb4abfeb025466107abdb0fcc101493429. For either current representation, fetch 7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1 and select --variant current.
-
-The complete shared reader authenticates the whole manifest, fixed path, metadata size, full SHA-256 and Git hash before writing one exclusive new file. Every selected original/current report is below 100000 bytes. It neither reads a fragment of a larger object nor executes scientific code.
-
-## Consumers and ordinary publication
-
-The control attachment run68-run82-complete-consumer-review.json contains the root's bounded review of 122 authenticated complete known source/request/config versions and the explicit actual dynamic parent ranges of Runs159/160/163/164/165 and prepared154/155. The new exact target searches returned zero matches. A separate scan of the 47 complete own generating versions also returned zero target matches. Source I/O and actual input roles, rather than the empty search result alone, support the qualification. This is not a statement about arbitrary future consumers.
-
-The generation-chain hook adds only the exact two run/count/byte/prefix whitelist entries. All prior family behavior, Run142's two exact source-version pairs, and rejection of external numerical inputs and unknown returns remain unchanged. Run68 writes the shared reader, this explanation and its own manifest; Run82 verifies the same shared files and writes its manifest. Each is a separate ordinary CLI commit with an actual administrative receipt. Count capacity only after its real successful publication. No earlier retirement is counted again.
-
-## 2026-12-08: ended administrative manifests
-
-The two complete manifests themselves are now kept in [this immutable tree](https://github.com/Rogerhu12/math-research-public/tree/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes). This removes only 18648 bytes of ended administrative metadata from the current topic. No scientific source, parameter, conclusion, reader or nonterminal state changes; the already retired reports' bytes are not counted again.
-
-| Manifest | Bytes | Git blob | SHA-256 |
+| Run | Whole bytes | Git blob | SHA256 |
 | --- | ---: | --- | --- |
-| 2026-12-01-run68-completed-report-manifest.json | 10107 | 61d2d23237c59989b9aebebe040c0d65311e4d47 | 44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598 |
-| 2026-12-01-run82-completed-report-manifest.json | 8541 | 3d02c6c440f1137a7ef1ebee12e1f7330a7310b6 | c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2 |
+| [68](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json) | 10107 | 61d2d23237c59989b9aebebe040c0d65311e4d47 | 44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598 |
+| [82](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json) | 8541 | 3d02c6c440f1137a7ef1ebee12e1f7330a7310b6 | c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2 |
 
-Both whole manifests and the unchanged reader were read; the full SHA-256 digests equal its exact whitelist. The Run68 command above first recovers its complete manifest. For Run82 use:
+All complete manifests were read and matched the unchanged [reader](../scripts/restore_run68_run82_completed_reports.py)'s embedded full hashes before their earlier retirement. Each binds every whole original/current output, complete source/input and original command/environment.
 
-~~~sh
+```sh
 git fetch --filter=blob:none --depth=1 origin c5de76a9d7b09a24b68f50106fd976c1d3708573
-git show c5de76a9d7b09a24b68f50106fd976c1d3708573:topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json > /tmp/run82-completed-manifest.json
-git fetch --filter=blob:none --depth=1 origin 3bd298cb4abfeb025466107abdb0fcc101493429
-python topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py \
-  --manifest /tmp/run82-completed-manifest.json \
-  --repo . --index 0 --variant original --output /tmp/run82-original-complete.json
-~~~
+git show c5de76a9d7b09a24b68f50106fd976c1d3708573:topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json > /tmp/run68-manifest.json
+git fetch --filter=blob:none --depth=1 origin 688c2943e246f9ffdbaccca9bc98853f41fc79f8
+python topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py --repo . --manifest /tmp/run68-manifest.json --index 0 --variant original --output /tmp/run68-whole-original.json
+```
 
-The original full scientific budgets and both original/current whole-history variants remain in those exact manifests. This administrative recovery executes no old science and is not a new admission gate for the live construction.
+For Run82 choose its whole manifest, fetch original3bd298cb4abfeb025466107abdb0fcc101493429 and use index0. Either later complete representation uses7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1 and --variant current.
+
+The reader checks the fixed commit:path,size,whole SHA256/Git before exclusive creation. Recovery requires no scientific rerun,partial reconstruction or expiring artifact. Any later scientific reproduction retains the complete original source,parameters,all stages/phases/meshes and full budgets in a new public Actions execution with its own real identities. Earlier report/manifest savings are not recounted. No mathematical result,raw state,mesh,scientific module,physical input or active/prepared/unknown parent changes here.
