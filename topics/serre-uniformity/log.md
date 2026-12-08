@@ -134,3 +134,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 去除旧三色定理的3∥p+1限制，任实际p≡5mod6以n=3^a∥p+1全色塔，在原2标签/精确torsion条件下终层真和非挠。取首次非挠j，父和仅为tors而保留DFT项；真实Φ_{3^j}旋转模维2·3^{j−1}，H_j/H_{j−1}真增秩≥3^{j−1}。在H_{j−1}D的指定两个相反三扭（K≠Q√−3时）均有非挠点，D_jζ₃上非同源；含p≡8mod9、整J与孤立首层，但不武断指定j=1或a，不把CM自动供给的秩当排除。
 核验：9694完整源root/global/height全审；唯一三次子域、终端m prime3、父tors项、Φ不可约商及reflection实半维与旧层交零均逐项核。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-full-third-division-module-for-cubical-pole-factors.md完整证明及五表同步。
+五域真实E[2P]≅A[2P]下任p>37、任同余及r=0/1正规化，B cube时全排d11；其余四域由四条原3线的u/β平方类、D8同sign内自同构及4个固定好迹校掉标量，给同一A的真E[3·2^bP]≅A[3·2^bP]。所有原极在Q√3d裂；裂极同一Tate号迫π≡s_q mod m=3·2^bP，q≥(d+1)(m/2)²−m+1，惰极q≡−1modm。原R1297的p1mod3 d11/大阈值3模仅作已知基线，不重计；新证无需5,000,001阈值或新增p扫描。
+核验：14266全文root独审；primary Lemos1808.03110 Th1.4正文与刊本已核；4条模型以BigInt独算∆=−d³及c4/(−d)，V8独点数全得−1；β dyadic符号、D8标记恢复、full prime-power Tate商均核。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
