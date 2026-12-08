@@ -1,5 +1,5 @@
 {
-  "entry": "time_exchange.py",
+  "entry": "focal_tail.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -213,59 +213,59 @@
       "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
       "a7fd6e991e53e54d50afb539537010af8b951036"
     ],
-    "mobius.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
-      "1fac72dac501296700d148668bd1e47b906a2008"
+    "quarticproof.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
+      "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
     ],
-    "density_mob.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_area_density_in_a_complete_continuous_quartic_harmonic_torus_by_real_ambient_conformal_maps_and_registered_translations.py",
-      "fecca9d599012c57e1c545c7d4a4693d4b69cec3"
+    "quarticarea.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_whole_area_of_the_quartic_torus_after_its_actual_time_dependent_ambient_conformal_change.py",
+      "8a77e9674b473624d9d088eb089453d5591636f5"
     ],
-    "reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
-      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+    "fullcheck.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_a_continuous_exact_period_and_area_correction_to_the_quartic_family_from_the_retained_directed_integrals.py",
+      "24e2fbb393f53e4d17944a277138fb8cd5b4f28b"
     ],
-    "class_reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
-      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+    "exact_focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_test_both_focal_signs_on_every_registered_quartic_world_cell_after_the_exact_period_and_area_correction.py",
+      "2dd3fbbac8f3d5a76fc51e5c04282c4e2749a566"
     ],
-    "true_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_unsmoothed_entire_registered_harmonic_density_with_its_true_coordinate_jacobian_and_two_periodic_poisson_adjoint_fields.py",
-      "dbeaafbe48142e99e3149407bc26d8ccf08a35a4"
-    ],
-    "normal_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_full_normal_fields_on_the_modulus_correctable_quartic_torus_by_the_unsmoothed_harmonic_density_force_and_all_physical_tube_rows.py",
-      "f138161d3915052e72ec5b67244ca75a3126ff44"
-    ],
-    "time_exchange.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_genuine_middle_time_density_and_tube_constraints_on_one_registered_physical_torus_with_two_moving_harmonic_periods.py",
-      "796b51a443da899814a888f0c5a57d0cf5013f9a"
-    ],
-    "soft_marks.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_actual_unfiltered_torus_density_peak_and_both_motion_branches_through_the_harmonic_coordinate_inverse.py",
-      "8a46cece818007c02ac3ac30d804c9ffb2fd8d16"
+    "focal_tail.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_finish_only_the_unresolved_spacetime_focal_cells_with_their_own_certified_period_correction_and_physical_midpoint_tests.py",
+      "22fc9ec4101b618afb51cbefa1a2a64479cc67aa"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Restore true local and distant ball reserves for the continuously period-corrected physical quartics",
+  "subject": "Enclose each of the actual continuous quartic time slabs by directed spatial quadrature and temporal remainders",
   "additional_previous": [
     [
       16179384245,
       "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
     ],
     [
-      16180504519,
-      "9e877eb66b776962bb16bd84299188664e1727f862ec1a876dbf968515300781"
+      16181920523,
+      "4058d76fa39dff12947b9aa8c1b81f3c3cb9c987822ec87ce98671469b050331"
+    ],
+    [
+      16181692798,
+      "6b129fd082ac91a7c61b2ad881b4af00741411ab3d984db5292cbf9f0833bac4"
+    ],
+    [
+      16176504615,
+      "73fa14a25229eabbb378fd9024341f847f4567832aaaec9cbe496c2050aae9e4"
     ]
   ],
   "restore_members": [
     "canonical-period-world-knots.bin",
     "physical-quartic-predictor-and-intrinsic-period-data.npz",
     "geometry-reserved-canonical-conformal-controls.npz",
-    "true-period-projected-normal-world-density-controls.npz",
-    "true-period-projected-normal-density-and-independent-physical-audit.json"
+    "all-area-controls-0.txt",
+    "all-area-controls-54.txt",
+    "remaining-exact-period-focal-0.txt",
+    "remaining-exact-period-focal-54.txt",
+    "full-focal-clock-controls.txt",
+    "every-physical-time-period-newton-ball-and-remaining-addresses.json"
   ]
 }
