@@ -67,3 +67,70 @@ Cauchy–Schwarz bounds the mixed term on each physical radial cell.
 [Physical remainder prices](2026-12-08-e68bc6c3-R581-signed-field-remainder.mjs) ·
 [Directed trial integrals](r508_physical_material_integral/material_terminal_wave_energy.py) ·
 [Complete ordered endpoints](2026-12-08-e68bc6c3-R581-continuous-material-dilation.md)
+
+
+## Different comparison multipliers on disjoint time intervals
+
+The four field coefficients act locally in time. Their reference
+compression error also acts at the same time. This permits different
+$c_i\ge1$ on the material cells, with no differentiation of the
+weights. Write $T$ for the field and first-derivative feature map that
+includes the square roots of the cellwise majorants. Polar, source
+and radial-complement costs stay outside this map. The physical
+uncertainty has the representation $E=T^*\mathcal E T$ where
+$-I\preceq\mathcal E\preceq I$ pointwise in time. Consequently the
+multiplier $C(\tau)=c_i I$ commutes with $\mathcal E$. Denote
+$K_h=T^*hT$. For the same two signed Gram bounds as above,
+$$
+ -K_C+K_{\sqrt{C^2-I}}Q\,(Q^*K_C Q-L)^{-1}
+             Q^*K_{\sqrt{C^2-I}}
+ \preceq E
+ \preceq
+ K_C-K_{\sqrt{C^2-I}}Q\,(Q^*K_C Q+U)^{-1}
+             Q^*K_{\sqrt{C^2-I}} .
+$$
+A positive definite denominator suffices. To see this, take first
+$C>I$. Apply the variational inequality for $C+\mathcal E$ to the
+columns $\sqrt{C^2-I}\,TQ$. Their Gram against
+$(C+\mathcal E)^{-1}$ is bounded above by
+$Q^*T^*(C-\mathcal E)TQ\preceq Q^*K_CQ-L$, by the scalar chord on
+each time fiber. This version of the variational inequality permits
+arbitrary columns and follows by completing a square. Negating
+$\mathcal E$ gives the other side. Limits $c_i\downarrow1$ are valid
+with the displayed denominator positive; blocks with $c_i=1$
+contribute no comparison column. In particular one can retain the
+original unit majorant on either polar collar. The single global
+bound on the scalar correction still appears just once in $L,U$.
+
+
+## A positive physical quadratic form on the first high trial
+
+Let $r$ be the literal frozen high meridian, index 1. Its eight
+interior arrays and two endpoint arrays are those in runs
+47962796091 and 47958852789. Run 47971004099, job 147156790416
+integrated the four signed reference symbols on 13,776 common pieces
+covering all 4,119 elements. On every piece the time integrand has
+degree at most 15, and the angular trigonometric polynomial has
+degree at most 1,416. The directed eight-point Gauss sum and the
+2,048-point angular sum thus give the polynomial integral. The
+endpoint principal forms add between $1.35959\,10^{-34}$ and
+$1.35960\,10^{-34}$. Together the polynomial and endpoint terms
+lie in $[1.05925234816,1.05984487040]10^{-5}$. The difference
+from the original coefficient bank costs less than $3.193307\,10^{-8}$.
+
+Separately, run 47965706353 evaluated the signed linear field
+functional over 27,379 common subintervals. Its eight disjoint
+squared dual bounds sum to less than 16,377,806.541. The two
+endpoint derivative coefficients have squared projected norms
+below $5.031\,10^{-61}$ and $1.224\,10^{-66}$. Using the actual
+energy $4.505093\,10^{-11}$ and the actual endpoint derivative
+bounds gives less than $1.823189\,10^{-7}$ for this linear term.
+Adding the remaining physical terms and both polar bounds above,
+the complete R580 field quadratic form on $(r,0,0)$ lies strictly in
+$(9.89786\,10^{-6},1.12932\,10^{-5})$. For the field-plus-bank
+comparison one may take $|r^*Er|<6.94655\,10^{-7}$.
+The endpoint count on the entire bordered space remains a separate
+condition.
+
+[Direct integral](r508_physical_material_integral/material_terminal_directed_rayleigh.py) ·
+[Signed linear test](r508_physical_material_integral/material_terminal_signed_wave_hessian.py)
