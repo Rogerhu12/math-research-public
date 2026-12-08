@@ -47,3 +47,16 @@ $$
   (e^{uA}Y_{ij}+u_i A e^{uA}Y_j+u_j A e^{uA}Y_i+u_i u_j A^2 Z)\big]/d .
 $$
 These identities follow from $N\cdot X_i=0$ and $N\cdot X_{ij}=-\langle B'X_i,X_j\rangle$. They require no second material derivative of the old normal. Evaluating first derivatives in the old normal correspondence and asserting they belong to this new chart would give a different material tensor.
+
+
+### Exact regularity of an admitted material registration
+
+There is a useful distinction when testing an exact target. If $F_w^*e=g$ **as an identity** for a positive $C^1$ material metric $g$, the displayed $C^1$ map itself is $C^2$. Indeed write $F_w=K\circ\psi$ in a regular $C^2$ local chart $K$ of the recovered image and put $h=K^*e$. The $C^1$ local diffeomorphism $\psi$ obeys $\psi^*h=g$ for the $C^1$ metrics $g,h$. On a small coordinate disk $\psi$ is a weakly harmonic map. To see this, the pullback of the target area form has constant integral under small compactly supported variations (use a local primitive and the unchanged boundary), while their Dirichlet energies are at least that signed area in dimension two. At the isometry equality holds. The Euler equation therefore has scalar leading divergence operator $\partial_i(\sqrt{\det g}\,g^{ij}\partial_j)$ in each coordinate with $C^1$ uniformly elliptic coefficients and continuous right side $-\sqrt{\det g}\,g^{ij}\Gamma^\alpha_{\beta\gamma}(h)(\psi)\partial_i\psi^\beta\partial_j\psi^\gamma$. The usual interior difference-quotient estimate gives $\psi\in W^{2,2}_{\mathrm{loc}}$. Specifically test the difference-quotient equation with a cutoff squared times the difference quotient of $\psi$; uniform ellipticity absorbs its gradient, the differentiated leading coefficient is bounded, and the undifferentiated right side is $L^2$. This gives a bound uniform in the increment and hence the weak second derivatives.
+
+Differentiating the isometry identity now uses products of continuous bounded first derivatives and $L^2$ weak second derivatives. Its three cyclic forms, combined using the torsion-free Christoffel formulas, give almost everywhere
+$$
+ \partial_{ij}\psi^\alpha
+ =\Gamma^k_{ij}(g)\partial_k\psi^\alpha-
+   \Gamma^\alpha_{\beta\gamma}(h)(\psi)\partial_i\psi^\beta\partial_j\psi^\gamma .
+$$
+The right side is continuous. Each first derivative thus has continuous weak gradient and is $C^1$, proving the assertion. This is a spatial regularity statement at an attained exact target; it gives no time regularity or attainment from approximate Gram inequalities. For a strict approximate inequality, the alternative is to smooth the $C^1$ registration on the unchanged $C^2$ image in the $C^1$ topology, relative to any compatible prescribed open subcollar, and account for the resulting metric error.
