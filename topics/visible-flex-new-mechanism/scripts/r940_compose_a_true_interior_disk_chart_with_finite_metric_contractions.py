@@ -146,18 +146,44 @@ def compose_six(values,Jacobian,second):
 class ComposedDiskChart:
     def __init__(self,base,maps=()):
         self.base=base;self.maps=list(maps)
-        self.cells=base.cells
+        self.cells=base.cells;self.size=base.size
+        self.ids=base.ids;self.signs=base.signs
+        self._cached_points=None;self._cached_map_six=None
     @property
     def coefficients(self):return self.base.coefficients
-    def six(self,z):
+    @coefficients.setter
+    def coefficients(self,value):self.base.coefficients=value
+    def coefficient_increment(self,vector):
+        return self.base.coefficient_increment(vector)
+    def map_six(self,z):
         z=np.asarray(z,complex).reshape(-1)
-        point=np.column_stack((z.real,z.imag))
-        steps=[]
+        if self._cached_points is not None and np.array_equal(z,self._cached_points):
+            return self._cached_map_six
+        value=np.zeros((len(z),6,2));value[:,0,0]=z.real;value[:,0,1]=z.imag
+        value[:,1,0]=1.;value[:,2,1]=1.
+        # Propagate the complete two-jet forward, using only points in
+        # the next map's actual support. Memory is independent of map count.
         for mapping in self.maps:
-            point,J,S=mapping.mapped(point);steps.append((J,S))
-        value=self.base.six(point[:,0]+1j*point[:,1])
-        for J,S in reversed(steps):value=compose_six(value,J,S)
+            delta=value[:,0]-mapping.center
+            ids=np.flatnonzero(np.sum(delta*delta,axis=1)<mapping.radius**2)
+            if not len(ids):continue
+            point,J,S=mapping.mapped(value[ids,0])
+            next_six=np.concatenate((point[:,None,:],J,S),axis=1)
+            value[ids]=compose_six(next_six,value[ids,1:3],value[ids,3:])
+        self._cached_points=z.copy();self._cached_map_six=value
         return value
+    def six(self,z):
+        mapping=self.map_six(z)
+        value=self.base.six(mapping[:,0,0]+1j*mapping[:,0,1])
+        return compose_six(value,mapping[:,1:3],mapping[:,3:])
+    def basis(self,z):
+        mapping=self.map_six(z)
+        ids,weights=self.base.basis(mapping[:,0,0]+1j*mapping[:,0,1])
+        return ids,compose_six(weights,mapping[:,1:3],mapping[:,3:])
+    def direction_six(self,z,vector):
+        ids,weights=self.basis(z)
+        coefficients=self.coefficient_increment(vector)
+        return np.einsum("njs,nsc->njc",weights,coefficients[ids])
     def prepended(self,maps):
         return ComposedDiskChart(self.base,list(maps)+self.maps)
     def finite_report(self,z,Q=None):
