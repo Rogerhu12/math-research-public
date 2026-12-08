@@ -67,6 +67,64 @@ Both coordinates of (5) are nonzero, and no nonzero algebraic linear combination
 
 These are derivatives at the *finite* $\chi_K$ branch. Formula (5) computes the exact local character from the original nonsplit Rankin lattice on the two CM uniformizers and uses its original Beilinson–Flach graph unit. Formula (3) concerns $\bar\psi_E$ and proves that its base class vanishes for a different arithmetic reason. To apply either (1) or (5) to the whole usual Tate–Shafarevich group one still needs control of the first allowed derivative on the latter branch for infinitely many primes. The finite-character derivatives do not supply that comparison.
 
+## Three actual second-derived global elliptic-unit classes
+
+Suppose again that $p$ splits completely in $M$. Let $S$ consist of the infinite place of $K$, the two primes above $p$, and the primes ramified in $M/K$. Write
+$$
+ U=\big(\mathcal O_{M,S}^{\times}\otimes\mathbf Q_p\big)^{\chi_K}.
+$$
+After scalar extension we use $b$ as before. The two primes of $K$ over $p$ each contribute one $\chi_K$-valuation. The old ramified primes contribute none, and the ordinary unit subspace has dimension one. Thus $\dim U=3$. Choose a principal power of a prime of $F$ selected by the embedding and take the quotient of its generator by its conjugate. Dividing this element additively by the class exponent gives $v_F$ whose two valuations, at compatible primes above $\mathfrak p,\bar{\mathfrak p}$, are $(1,1)$. Here and below the second prime of $M$ used for evaluation is the complex conjugate of the first. Put $v_-=v'/h$ in the additive rationalized unit module; its valuations are $(1,-1)$. A basis of $U$ is $(b,v_F,v_-)$. Set
+$$
+ u=\log_p b,\quad f=\log_p v_F,\quad g=\log_p v_-,
+ \quad w=\log_p\bar\pi .
+$$
+The two embeddings have logarithms $u,u$ on $b$, $f,f$ on $v_F$ and $g,-g$ on $v_-$. The numbers $u$, $w$ and $g+2w$ are all nonzero by the logarithm and divisor arguments above.
+
+Take in turn the one-variable directions $\Gamma_{\mathfrak p},\Gamma_{\bar{\mathfrak p}},\Gamma_{\rm cyc}$ given by $\ell_B,\ell_{\bar B},\ell_{\rm cyc}$. No finite prime in $S$ splits completely in any of these towers. In the one-sided tower the other $p$-prime has nonzero Frobenius logarithm $w$. Each other finite prime away from the ramified $p$-prime has Frobenius given, up to a root of unity, by a generator of an ideal of positive norm (or its conjugate). Its value is a $p$-adic unit and its logarithm cannot vanish. This calculation uses the class-number-one ray description of the one-sided tower, including at primes where the finite part of $\psi_B$ ramifies: the additive CM character kills that finite part. For the cyclotomic tower the corresponding norm is an ordinary integer greater than one; both $p$-primes ramify.
+
+Let $z_\Gamma$ be the full, $S$-imprimitive, finite-character elliptic-unit system on this one-variable tower. More precisely use the Rubin–Stark normalization of Büyükboduk–Sakamoto (12); in any fixed smoothing normalization smooth both sides of its distribution by the same group-ring factor. This yields the same derived **line** for the Kato ray units. Indeed at every finite layer and every character extending $\chi_K$, the rank-one Rubin–Stark unit at the complex place is identified by its complex regulator. Kato (15.5.1) gives the same value multiplied by the smoothing Euler factor with the fixed root-of-unity/stabilizer convention. If a missing $p$-Euler factor vanishes, the ordinary-unit character component is zero by the same regulator formula and injectivity on global units. Equivalently the distribution removes that prime before evaluating at the character. Thus the full system, with both $p$-Euler factors retained, agrees up to a bounded smoothing multiplier with nonzero central value. This distinction matters in a one-sided tower: first deleting the *unramified* $p$-prime without its Frobenius factor changes the order of the class.
+
+For a generator $\gamma$ of the chosen $\Gamma$ set $t=\gamma-1$. The Iwasawa theoretic Mazur–Rubin–Sano formula, Büyükboduk–Sakamoto Conjecture 2.9 and Remark 2.10(ii), is a theorem here since $K$ is imaginary quadratic, $p$ splits and $p\nmid h_K$. In their notation $g=1$, $r=2$, $V=\{\infty,\mathfrak p,\bar{\mathfrak p}\}$. The rank-three bottom Rubin–Stark element $\Xi$ is nonzero: the primitive complex $L$-function has a simple zero, and the two split $p$-factors of the $S$-imprimitive $L$-function each have a simple zero. The regulator defining $\Xi$ is an isomorphism on this third exterior power. The theorem gives divisibility by $t^2$ in the actual Iwasawa cohomology, and identifies the specialization
+$$
+ \kappa_\Gamma=\left.t^{-2}z_\Gamma\right|_{t=0}
+ \quad\text{with}\quad
+ (\operatorname{rec}_{\Gamma,\mathfrak p}\wedge
+ \operatorname{rec}_{\Gamma,\bar{\mathfrak p}})(\Xi)
+ \tag{6}
+$$
+after evaluating the $I^2/I^3$ coefficient in the generator and ordering the two places. An overall nonzero scalar does not affect the normalization below. Formula (6) is about a global Kummer class, before applying a logarithm. Since $\Xi$ is a volume element of a three-dimensional space, two independent reciprocity rows give a nonzero vector spanning their common kernel.
+
+Here these rows can both be computed. For the logarithmic character $a\ell_B+b_0\ell_{\bar B}$ they are, in the basis $(b,v_F,v_-)$,
+$$
+ \begin{pmatrix}
+ -a u &-a f+(b_0-a)w&-a g+(b_0-a)w\\
+ -b_0 u &-b_0 f+(a-b_0)w& b_0 g+(b_0-a)w
+ \end{pmatrix}.
+ \tag{7}
+$$
+To check the first row in the $\ell_B$ direction, the character on units at $\mathfrak p$ is $-\log_p$ and its uniformizer value is $-w$. The latter follows from $\ell_B+\ell_{\bar B}=\ell_{\rm cyc}$ and from the value $w$ of the unramified conjugate character at $\mathfrak p$. At $\bar{\mathfrak p}$ the $\ell_B$ character is the unramified functional $w\operatorname{ord}_{\bar{\mathfrak p}}$. Exchanging the two places gives the other column direction, since $B/\mathbf Q$ is fixed under conjugation. These checks give every entry of (7), including the sign on $g$.
+
+For the selected three directions $(a,b_0)=(1,0),(0,1),(1,1)$ the two rows are independent, and their common kernel has nonzero coefficient of $v_F$. Normalize $\kappa_\Gamma$ to have that coefficient equal to $1$ and denote the resulting vector by $\widehat\kappa_\Gamma$. This normalization can be made directly on the class with the arithmetic functional $(\operatorname{ord}_{\mathfrak p}+\operatorname{ord}_{\bar{\mathfrak p}})/2$. Solving (7) gives
+$$
+ \begin{aligned}
+ \widehat\kappa_{\mathfrak p}
+   &=-(f+g+2w)b/u+v_F+v_-,\\
+ \widehat\kappa_{\bar{\mathfrak p}}
+   &=-(f+g+2w)b/u+v_F-v_-,\\
+ \widehat\kappa_{\rm cyc}
+   &=-fb/u+v_F .
+ \end{aligned}
+ \tag{8}
+$$
+In particular the elliptic-unit system has order exactly two in each of these towers. The three global derived classes form a basis of $U$, since $g+2w\ne0$. Their normalized combination recovers the original graph class itself by the global identity
+$$
+ \tfrac12(\widehat\kappa_{\mathfrak p}
+       +\widehat\kappa_{\bar{\mathfrak p}})
+        -\widehat\kappa_{\rm cyc}=-\frac{g+2w}{u}\,b .
+ \tag{9}
+$$
+This includes the contribution of the $p$-units, which cancels only after the indicated three classes are combined. The proof uses the original characteristic-zero $\chi_K$ subspace and gives an equality in global cohomology on every sufficiently large prime split in $M$. It does not identify different tame inertia characters in (2). In particular (9) does not assert nonvanishing of the first derived class of the rank-two curve.
+
 ### Primary sources
 
 * Kato, [*p-adic Hodge theory and values of zeta functions of modular forms*](https://www.numdam.org/item/AST_2004__295__117_0/), §15.4–15.5.
