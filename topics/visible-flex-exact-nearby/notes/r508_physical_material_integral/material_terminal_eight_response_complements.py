@@ -27,7 +27,18 @@ def projected_flux(C,V,ds,previous):
         primitive[k-1]=primitive[k-1]-q
     return ballstack([(C.at(k) if k<10 else Ball(0.))-q for k,q in enumerate(primitive)]),previous+2*first
 
-def run(root,data,inner,side,part,out,all_transposed=False):
+
+def value_mass(z,H):
+    # Exact integrated Legendre basis and physical cosine mass at each order.
+    c=[(Ball(z[0])+z[1])/2,(Ball(z[1])-z[0])/2]+[Ball(0.) for _ in range(5)]
+    for k in range(2,7):
+        coef=Ball(z[k])/(2*k-1)
+        c[k]=c[k]+coef;c[k-2]=c[k-2]-coef
+    mass=H.mag()*MASS[:,None]*sum(t.mag()**2/(2*k+1) for k,t in enumerate(c))*(1+1e-10)+1e-180
+    if not np.isfinite(mass).all():raise ArithmeticError('invalid modal observation energy')
+    return mass
+
+def run(root,data,inner,side,part,out,all_transposed=False,values_only=False):
     path=only(data,'part.json');meta=json.loads(path.read_text())
     expected=['transpose']*8 if all_transposed else ['normal','normal','transpose']+['normal']*5
     if meta['side']!=side or meta['originalMesh']!=NODE_SHA or meta['kind']!=expected:
@@ -42,6 +53,18 @@ def run(root,data,inner,side,part,out,all_transposed=False):
     if values.shape!=(total+1,355,8) or inside.shape!=(total,5,355,8) or parameters.shape!=(2,8):
         raise ValueError('shapes differ on the two sweeps')
     parameters[:,np.asarray(meta['kind'])=='transpose']=0.  # Adjoint parameters are gauge outputs.
+    if values_only:
+        if not all_transposed:raise ValueError('mode masses requested for the wrong fields')
+        q=np.empty((total,355,8))
+        for i in range(total):
+            z=np.concatenate((values[i:i+2],inside[i]),axis=0)
+            q[i]=value_mass(z,Ball(nodes[i+1])-nodes[i])
+        out.mkdir(exist_ok=True,parents=True)
+        file=out/'value-mass-squared.npz'
+        np.savez_compressed(file,first=start,end=end,side=side,mesh=NODE_SHA,names=meta['names'],
+                            order=np.arange(355),valueMassSquared=q)
+        print('ACTUAL_OBSERVATION_MASSES',start,end,digest(file),flush=True)
+        return
     a=part*total//8; b=(part+1)*total//8
     base=root/'banks';lo=sorted(root.rglob('spline-low-border-*/border.bin'))
     hi=sorted(root.rglob('spline-high-border-0-*/border.bin'))+sorted(p for p in root.rglob('spline-border-*/border.bin') if not p.parent.name.startswith('spline-border-0-'))
@@ -55,14 +78,7 @@ def run(root,data,inner,side,part,out,all_transposed=False):
         l,r=nodes[i:i+2];H=Ball(r)-l;pos=l
         errors[i-a]=sources(B,l,r,zero,details=True)[3]
         z=np.concatenate((values[i:i+2],inside[i]),axis=0)
-        if all_transposed:
-            # Exact polynomial value energy, including the physical cosine mass.
-            c=[(Ball(z[0])+z[1])/2,(Ball(z[1])-z[0])/2]+[Ball(0.) for _ in range(5)]
-            for k in range(2,7):
-                coef=Ball(z[k])/(2*k-1)
-                c[k]=c[k]+coef;c[k-2]=c[k-2]-coef
-            mode_value[i-a]=H.mag()*MASS[:,None]*sum(t.mag()**2/(2*k+1) for k,t in enumerate(c))*(1+1e-10)+1e-180
-            if not np.isfinite(mode_value[i-a]).all():raise ArithmeticError('invalid modal observation energy')
+        if all_transposed:mode_value[i-a]=value_mass(z,H)
         prefix=Ball(np.zeros((355,8)));mm=Ball(np.zeros((6,355,8)));parts=[]
         while pos<r:
             ib=bisect.bisect_right(B.starts,pos)-1;ic=bisect.bisect_right(clock[:,0],pos)-1
@@ -110,4 +126,5 @@ if __name__=='__main__':
     for a in ('root','data','inner','out'):p.add_argument('--'+a,type=Path,required=True)
     p.add_argument('--side',choices=['south','north'],required=True);p.add_argument('--part',type=int,choices=range(8),required=True)
     p.add_argument('--all-transposed',action='store_true')
-    a=p.parse_args();run(a.root,a.data,a.inner,a.side,a.part,a.out,a.all_transposed)
+    p.add_argument('--values-only',action='store_true')
+    a=p.parse_args();run(a.root,a.data,a.inner,a.side,a.part,a.out,a.all_transposed,a.values_only)
