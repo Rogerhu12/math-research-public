@@ -179,6 +179,16 @@ def main():
     physical=base_shape;best_physical=base_shape
     curvature=quadratic.curvature_signs(shape.six(0.,x),shape.six(END,x),x)
     pd=np.zeros((len(knots),3));mode='identity denominator'
+    def checkpoint(stage):
+        with open('directional-contraction-partial-scientific-ledger.json','w') as f:
+            json.dump(dict(stage=stage,source=receipt,base=base,work_begin=start,
+                work_best=best,affine_pressure=principal,all_phase=full_price,
+                projective=work,quadratic=qwork,material=matwork,
+                parent_curvature=curvature,trials=trials),f)
+        np.savez_compressed('best-reconstructible-directional-world-and-material-controls.npz',
+            P=ctrl if accepted is None else accepted,knots=knots,centers=centers,
+            projective=best_pc,quadratic=best_qd,material=best_mat,witness=support,weights=w)
+    checkpoint('whole baseline and independent projective-space responses')
     print('TRUE AFFINE RESPONSE ANGLES',principal,checks,work,full_price,flush=True)
     for it in range(6):
         if it in (2,4):
@@ -205,7 +215,8 @@ def main():
         P,info=direct.solve(E,t,knots,active,max(.025,.94*best),
             geom,gt,drows,mark,Dbar,r,trust=.12)
         rec=dict(exchange=it,mode=mode,solve=info,lines=[]);trials.append(rec)
-        if P is None:continue
+        if P is None:
+            checkpoint('conic exchange '+str(it));continue
         alpha=1.
         for line in range(6):
             C=I+alpha*(P-I)
@@ -238,6 +249,7 @@ def main():
                     p=physical.six(0.,np.array([[u1,v1],[u2,v2]])%1)[:,0]
                     d=p[0]-p[1];drows.append((-1,-1,d,float(np.linalg.norm(d))))
             alpha*=.5
+        checkpoint('physical exchange '+str(it))
     if accepted is None:accepted=ctrl
     shape=best_shape
     dense=np.unique(np.r_[np.linspace(0,END,51),old.DEFINITION[::2]])
