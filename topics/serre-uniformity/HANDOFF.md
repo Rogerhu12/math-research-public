@@ -39,3 +39,16 @@ root串行五表/正式results；各代理HOLD main，可冻proof blob。global�
 
 
 本次推前实际同步：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：allr
+
+**R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders**（已证明）：[完整证明](results/R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders.md)。五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
+
+核验：22480全文root/global独审；root另以Delta q-product、全系数行和独立Gauss消元核五行表；MS§4–6、Carayol、CEGS当前§1.4、Ash–Stevens权界及Berger2≤k≤r+1原文已核；精确同一A、r=d、r3、坏位与真Tate商均覆盖。
+
+
+待正式完整源：fullsaturation 35187（38a75…，root已全读，分原p饱和/真2深度/其他底的γ三项提交）；exactCMlevel 17830 blob01bf922ff069d73c24cd9ce44a840ad121317176已root/global全读，通过Artin R=T和整Hecke检查；three-lines19378 blobe5bcf2edd92c26629012a513dd44f0a25c2a0511已height独审，root已取回继续。各代理仍HOLD main。
+
+
+本次推前实际同步：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。

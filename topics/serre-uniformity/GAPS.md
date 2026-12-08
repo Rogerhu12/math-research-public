@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders**（已证明）：[完整证明](results/R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders.md)。五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
+
 **R2119-the-full-third-division-module-for-cubical-pole-factors**（已证明）：[完整证明](results/R2119-the-full-third-division-module-for-cubical-pole-factors.md)。五域真实E[2P]≅A[2P]下任p>37、任同余及r=0/1正规化，B cube时全排d11；其余四域由四条原3线的u/β平方类、D8同sign内自同构及4个固定好迹校掉标量，给同一A的真E[3·2^bP]≅A[3·2^bP]。所有原极在Q√3d裂；裂极同一Tate号迫π≡s_q mod m=3·2^bP，q≥(d+1)(m/2)²−m+1，惰极q≡−1modm。原R1297的p1mod3 d11/大阈值3模仅作已知基线，不重计；新证无需5,000,001阈值或新增p扫描。
 
 **R2119-the-first-nonzero-layer-in-the-full-ternary-neighbor-tower**（已证明）：[完整证明](results/R2119-the-first-nonzero-layer-in-the-full-ternary-neighbor-tower.md)。去除旧三色定理的3∥p+1限制，任实际p≡5mod6以n=3^a∥p+1全色塔，在原2标签/精确torsion条件下终层真和非挠。取首次非挠j，父和仅为tors而保留DFT项；真实Φ_{3^j}旋转模维2·3^{j−1}，H_j/H_{j−1}真增秩≥3^{j−1}。在H_{j−1}D的指定两个相反三扭（K≠Q√−3时）均有非挠点，D_jζ₃上非同源；含p≡8mod9、整J与孤立首层，但不武断指定j=1或a，不把CM自动供给的秩当排除。

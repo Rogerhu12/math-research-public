@@ -139,3 +139,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真实E[2P]≅A[2P]下任p>37、任同余及r=0/1正规化，B cube时全排d11；其余四域由四条原3线的u/β平方类、D8同sign内自同构及4个固定好迹校掉标量，给同一A的真E[3·2^bP]≅A[3·2^bP]。所有原极在Q√3d裂；裂极同一Tate号迫π≡s_q mod m=3·2^bP，q≥(d+1)(m/2)²−m+1，惰极q≡−1modm。原R1297的p1mod3 d11/大阈值3模仅作已知基线，不重计；新证无需5,000,001阈值或新增p扫描。
 核验：14266全文root独审；primary Lemos1808.03110 Th1.4正文与刊本已核；4条模型以BigInt独算∆=−d³及c4/(−d)，V8独点数全得−1；β dyadic符号、D8标记恢复、full prime-power Tate商均核。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders.md完整证明及五表同步。
+五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
+核验：22480全文root/global独审；root另以Delta q-product、全系数行和独立Gauss消元核五行表；MS§4–6、Carayol、CEGS当前§1.4、Ash–Stevens权界及Berger2≤k≤r+1原文已核；精确同一A、r=d、r3、坏位与真Tate商均覆盖。
+实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
