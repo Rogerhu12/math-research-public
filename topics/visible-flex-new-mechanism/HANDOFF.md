@@ -28,9 +28,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆新R940已推，待实Q只读认证。
 
-## B global：完整自由球的两端迹、体积分与最坏层
+## B global：自由闭球的全环Green方程
 
-[同一真物三步与全层数据](results/R940-three-actual-free-sphere-steps-reduce-both-global-prices-on-both-meshes-and-the-worst-discrete-level-pair-remains-large.md)：48016793904/art16149420127，细网(T/2,I)由(.0008818594,1.8450490)至(.0007170781,1.4836033)，127872/455424真站全过r=.934焦界、D=9.34和单SPD支撑。连续厚度仅早先小步有证。48018799027/art16147514878细网末积分对应maxrel下界.1088303，逐层全部交足峰.9953736，热点三角最小角.01339°。[跨环内换标的连续比较界](results/R940-a-thick-rotational-comparison-in-any-registered-free-annulus-chart-bounds-the-full-continuous-Green-coarea-defect.md)在指定厚径规双硬口、1ppm与D≤9.34下要求真I<.38。当前需同节点改善三角剖分、独立核真Green梯度并继续降低全域缺陷；未冻结一个已实现的共同g。
+[两步真物形](results/R940-two-actual-whole-sphere-steps-reduce-six-independent-annular-prices-including-the-full-weak-Green-equation.md)：48020694220/art16151135248同时降低两网六价；细网(T/2,I,J)从(.00071747,1.47438,.04750)到(.00060647,1.23444,.03781)，d=9.26125，两网全部有限几何过。J=0迫双端真钟；完整自由环上的严格内点极小也须J=0，达成/C²紧性未证，原.07–.08冻结圈须另放开。全残量GN [48023388338](https://github.com/Rogerhu12/math-research-public/actions/runs/48023388338)只接该实物。
 
 ## C exact：厚环面的完整物理改形
 

@@ -80,3 +80,5 @@
 - [十三个真实等面积形状与七次初径下降](results/R940-a-physical-radius-and-soft-wall-deformation-equalizes-the-complete-bour-torus-area-at-thirteen-pitches-with-a-measured-focal-deficit.md)：真面积独核差1.35e−10，后继十五相差2.90e−9、δmat约.32659D₀；初D降至2.675953，跨时κ与全g仍欠。
 
 - [真C²盘内材料图的全单元系数界与定量逆](results/R940-the-complete-C2-material-disk-has-a-certified-inverse-from-its-cellwise-cardinal-coefficients.md)：已证条件判据及Arb源码；非采样Jacobian，可保既有径向圆周作用。仅待真实48020305227新Q系数后取值，不冒已认证新场。
+
+- [两步实物同时降低六项全环价格](results/R940-two-actual-whole-sphere-steps-reduce-six-independent-annular-prices-including-the-full-weak-Green-equation.md) · [整环零值和内点极小的条件定理](results/R940-one-whole-normalized-Green-gradient-equation-forces-the-true-polar-and-waist-clocks-and-characterizes-a-fully-interior-physical-minimum.md) · [完整弱残量的物理Gauss–Newton方向](results/R940-the-whole-Green-test-residual-and-all-registered-end-traces-have-one-physical-Gauss-Newton-tangent-with-the-correct-changing-test-metric.md)。
