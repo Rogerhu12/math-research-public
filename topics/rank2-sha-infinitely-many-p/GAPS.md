@@ -21,6 +21,14 @@ $$
 
 另取固定高斯曲线 $C_{34}:y^2=x^3-34^2x$，其两个有理点经二下降独立。与秩零曲线 $C_3$ 配对产生真实的 Beilinson–Flach 单位，位于 $\mathbf Q(\sqrt{102})$ 的固定单位线。完全分裂素数处，该单位与同一 Rankin 分支的局部扩张类有非零 Tate 配对；在另一组密度 $1/4$ 的素数上，它是完整椭圆单位塔在有限特征的非零增广。固定实二次单位在相应 Katz 有限特征的两条 CM 权轴上也给非零首导数。真正的 $C_{34}$ 系数需要再扭以 $\psi_{C_3}^{-1}$，这改变驯惯性特征。其反圆分系统有非零高层，而严格 Selmer 群迫使底层全类为零。尚须控制这个**扭后**系统的消失阶或原秩二类，才可推出通常主部在无穷素数上有限。[固定秩与四个分支](notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)；[原单位与连接同态](notes/2026-12-08-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md)；[全塔、两条异常导数与扭后底层](notes/2026-12-08-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
 
+## 固定夹角、真实单位与原消失阶（2026-12-08，R1331–R1340）
+
+高斯三条曲线已固定为 $A:y^2=x^3-102x$、$E=C_{34}$、$B=C_3$。$A$ 的准确导子为 $665856$，解析秩为一，$B$ 的解析秩为零，$E$ 有两个独立有理点。对完全分裂于 $D=\mathbf Q(i,(34/3)^{1/4})$ 的充分大 $p$，同一权一 Artin 表示给 $V_A\otimes\rho=V_B\oplus V_E$。四条普通分支的中心 Beilinson–Flach 类满足两条确定的线性关系，原类的普通奇异投影为零。改变分支上的格得到非分裂扩张，其连接同态在真正的 $B\times E$ 权二扭对角单位上有非零局部 Tate 配对。再在 $K=\mathbf Q(i)$ 的两个分裂素位保留全部范数关系：三条塔的二次除导全局类确在同一三维 $p$-单位空间构成基，两个反射方向之均值减圆分方向等于固定单位 $101+10\sqrt{102}$ 的非零倍。这个比较在有限特征 $\chi_{102}$ 上完成。原 $E$ 的普通 Euler 类另有无限型特征，已知有非零高层；它的扭后底层为零。尚须证明其**第一非零阶在无穷多个 $p$ 达到足以控制整个通常主部的阶数**。[四分支及秩证书](notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)；[原扭对角单位](notes/2026-12-08-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md)；[三条塔的全局二次除导类](notes/2026-12-08-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
+
+四分支在同一整权代数 $\Lambda=\mathbf Z_p[[X]]$ 上的像也已算清。归一化商等于 $(\Lambda/(X))^{\oplus 2}\oplus\Lambda/(\delta_pX,X^2)$，其中第一项意为两个 $\Lambda/(X)$ 的直和，$\delta_p$ 是两个原 CM 普通特征的 $U_p$ 权导数之差；每个这样的 $p$ 上都有 $\delta_p\ne0$。每支的导子理想是 $X(\delta_p,X)$。这给出单独取一支时至多消耗两个整权阶的界。对原 Beilinson–Flach 类，还要控制其在共同整上同调格中的首项。单凭分支的交数，可以在该格中将任何截面再乘任意 $X^n$，无法给这个指定首项非零的素数频率。[整导子与 Fitting 理想](notes/2026-12-08-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md)。
+
+立方曲线 $y^2=x^3-648$ 的第二个入口仍是上节的原 $F'_p(0)$。R1335 中所有非零偏移的常数项在各分支按完整球迹消失，第一斜率的完整和重新给出 $F'_p(0)$。R1336 将完整模 $p^2$ 留数化为固定覆盖上一个多项式的指定最高系数。R1338 的三个负权有限部均读取同一 $F_p$，参考读数最终非零，原分子的非零仍未知。R1339 用相对 Frobenius 的两条整列 $N=F_{21}/p,D=F_{22}$ 算出原 $Q=-6N/(gD)$；恒等式 $mh_m=\operatorname{Res}Q^{\,1-\varepsilon p}f\,dt$ 的缺口仍是指定原系数的跨素数非零。这里增加了原系数的全精度表示与可计算范围；固定曲线或固定有限族上无穷多个通常主部有限的命题仍未完成。
+
 ## 截至 R1272 的原算术门与跨素数缺口
 
 固定 $E_d:y^2=X(X^2+21dX+112d^2)$，$d=506,-506$ 各有至少两个、三个独立有理点。以 [R1269](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md) 的完整权一标记及指定整标架写 $m_{n,d}$。对充分大的好惰素，通常主部无限迫使正曲线 $v_p(m_{p+1,506})\ge3$、负曲线 $v_p(m_{p,-506})\ge5$。故下式足够：
