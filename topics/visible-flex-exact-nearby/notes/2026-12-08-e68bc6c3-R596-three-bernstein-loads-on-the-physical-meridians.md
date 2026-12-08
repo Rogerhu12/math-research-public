@@ -30,3 +30,17 @@ For the original signed degree-eight forcing tapes retain the value-coefficient 
  Q_{ij}\ \geq\ \int_{I_i}r_j(t)^2\,dt .
 \]
 Run 48016627862 supplies the three arrays for \(j=0..24,25..46,47..354\) in artifacts 16148301335, 16147549265 and 16148187146. They use the same 4120 radial nodes as the signed load. For a comparison energy with weights \(w_v,w_a\) constant on each interval, sum \(Q_{ij}/[m_j(w_{v,i}+9j^2w_{a,i})]\), with \(m_0=1,\ m_j=1/2\) otherwise. The duration is already included. The other retained-row errors cost below \(8.286502\,10^{-17},4.169069\,10^{-18},8.319772\,10^{-17}\) for the three Bernstein coefficients. These numbers sum the individual positive budgets for the isolated signed polynomial integration, field identity and model errors, compact control, two parameter actions, polar rows and final arithmetic. The complementary bounds in the table use the full material \(H^1\) norm. For a derivative-only zero-node norm multiply by at most \(\sqrt{1+(1+1062^2)(\max_i|I_i|/11)^2}<1.532\).
+
+
+## Refined high-band centers and interval errors
+
+In the \(47..354\) band, use the [adaptive source evaluator](2026-12-08-e68bc6c3-R596-adaptive-signed-high-forcing.mjs). Its 16 parts in run 48020511147 copy each previously accepted interval unchanged. Each rejected original interval is divided into at most 16 children according to its measured time-model error in the angular value dual. Each child uses the same frozen two-sided Hermite field, balanced moment correction, clock, Fourier weights and determinant. The [retained correction](r508_physical_material_integral/r596_refined_force_delta.py) sorts the original two-sided radial sweep by physical time, matches every new connected component to its original union, and verifies the joint partition covers the entire 4119-element mesh. On each changed intersection, enclosed ten-point Gauss quadrature integrates the signed difference of the new and old degree-eight centers against every degree-six shape. The unchanged intervals contribute exactly zero.
+
+Run 48026691636, job 147344229149, artifact 16152222557 gives the new squared model-error integrals in \(\tau\) per element and angular index. The resulting full \(H^1\)-dual error on this band is **below \(5.263009\,10^{-18}\)**. The retained-moment arithmetic on the signed change is below \(3.013739\,10^{-28}\). Add the signed array \(\Delta_{i,k,j}\) once to each of the three original physical Bernstein body arrays at indices \(47\le j\le354\). All corrections have the positive shooting sign. The two original lower angular bands, endpoint and gauge loads, and attained linear fields can be reused with that explicit signed correction in their residual.
+
+| File in the artifact | SHA-256 |
+|---|---|
+| delta-physical-high-body.npy | a8a2c032ad2ed54707dc0619ce092431d7687693b0ca4f8ffe3d19ef99507782 |
+| signed-q-integrals-high.npz | 1b9ab1c8900618bf1c0ee4a8307c0dc2ce6cdde5b7cfe541ec7758ab96de2af7 |
+
+The second array replaces the former \(Q_{ij}\) only on this high band. A local comparison must use its own positive weights on the new array. The first array changes the physical load center and must be included whenever comparing a solution constructed with the older right-hand side. [Refinement run](https://github.com/Rogerhu12/math-research-public/actions/runs/48020511147) · [Retained coefficient run](https://github.com/Rogerhu12/math-research-public/actions/runs/48026691636)
