@@ -141,3 +141,10 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 ### 449：二十八目录固定原文恢复
 
 另八份已完成bookkeeping目录共475788 B、1148条原记录，均在固定1256228ff0ef0bd5dffff5566b4d5afb287d76b3逐字核验，并对当前主线字节数/Git blob复核。以4606 B位置指针替代，恢复器仅追加2790 B八个静态tuple及20→28说明；原schema、owner、记录、大小、SHA256与Git blob校验不改。新恢复器88540 B/caaf87da1450844f08b4c9bcb5869126fed038c7678f663debb94d31de53443e。确切清单与指针摘要见449 checkpoint，实际28目录运行核验留给下一准备步骤；不把静态签名核对当作执行成功。
+
+
+### 450：原i12与投影模型的有限诊断
+
+[预检入口](parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d_job.json)绑定原432、446参数与446实测模型。脚本SHA256 4f40e89041674a4abec1bb4ff12e7895b5afe2aaaffd3a3d21b621ef5c3fcbb8；参数70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa。输出H080_signed_i12_direction_and_projected_shell_model_preflight.json先保存A段原档验真，再分别记432/446入口captured或blocked及真实堆栈。只存真实数组到归档，不提交数组；没有新物理试点或平衡。返回成功也不表示旧模型已恢复，须读exact_old_projection_recovered及各项原哈希。
+
+命中数组同时保存P、已核对称H和原425返回的native_H_before_symmetry；前两局部块hash仍按原未对称H计算，第四模型hash按(H+Hᵀ)/2计算，原425数值过程不变。没有threadpoolctl时，仅以/proc/self/maps确认已加载OpenBLAS后允许有界Zen候选，库版本/实际线程若不可读即不声称已核。模型没命中时不能续算旧方向，仍用原432/445记录。

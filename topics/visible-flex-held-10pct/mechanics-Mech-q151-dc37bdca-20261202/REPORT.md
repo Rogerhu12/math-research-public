@@ -569,7 +569,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | 腰指/下极、角度 | 方向 | 驻定余力 | 该场响应与比较 |
 | --- | ---: | --- | --- |
 | .2 mm软/自由295° | 1931 | 2.06928691×10⁻⁵未驻 | 已受4步，每指.300970990 N，上/合矩−.00786272222 N·m；i4两短步192/2218块。 [场与游标][q151-9] |
-| .4 mm固定/自由75° | 1824 | 正权8阶7.76774116×10⁻⁵未驻 | 已受32步，每指2.582162/2.582155 N、上矩+.050256868 N·m；i32整步219/2218，暂无新面峰。 [场与游标][q151-9] |
+| .4 mm固定/自由75° | 1824 | 四正权源均驻，最大1.9910900×10⁻⁵ | 已受34步，每指2.58216769/2.58215847 N，上矩+.0502569559 N·m；96×512内面峰.61523136%，相邻空间核对待汇总。[448实场](results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/output/current_H040_free75_total_gradient_field_and_search.json) |
 | .4 mm固定/同步返105° | 650 | .01346789未驻 | 正权源已受13步，每指2.845471/2.845508 N、合矩−.047230196 N·m。i13整步试点1135/2218，余1083及原矩形，无新面峰。 [13步与游标](results/runs/47923960964/extension-1-read-H040-fixed-sync-return105-389-field-and-material-search/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json) |
 | .4 mm软/自由270° | 2447 | G5/4096、G3/4096、G5/8192均过（1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵） | 每指2.20108 N，主量源差≤.00374052%。48×512→48×1024三绝峰不变，外压/内拉1.26306%/1.25006%。2435→2447两面差17.749%/17.485%未过。 [三源对照](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
 | .6 mm固定/自由80° | 4197 | G5/8192为8.1241012×10⁻⁶，已驻 | 成对功首步已受理；每指8.33378250 N，上矩+.1290032815 N·m。独立G5/4096已3040/4436块，G3及原面网待完，空间中面门槛仍待核。[447实场](results/runs/47965379183/extension-1-read-H060-fixed-free80-paired-8192-work-after-the-434-continuation/output/actual_H060_fixed_free80_paired_material_work_and_current_8192_field.json) |

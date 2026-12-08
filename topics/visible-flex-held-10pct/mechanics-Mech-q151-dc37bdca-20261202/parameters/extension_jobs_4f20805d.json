@@ -1,59 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "448: receive the completed H040 fixed/free75 archive without recomputation; complete independent material sources at the stationary H060 fixed/free80 8192 field; continue the original H080 return310 fourth fine-Gram trial after 1997 saved tiles.",
+  "purpose": "450: authenticate the original H080 soft/sync90 i12 direction and1979-tile cursor, then capture frozen matrices before any new source integration and try bounded exact model reconstruction. No new equilibrium or physical trial is requested.",
   "jobs": [
     {
-      "name": "read-H040-fixed-free75-completed-441-total-gradient-field",
-      "script": "read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+      "name": "read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
+      "script": "read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_free75_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+        "{task}/parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.json",
         "--plan-sha256",
-        "8707b67c16ff4bb50579350b4467dd080d307e54bb3329f100d899d7290ab7ef",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "H060-fixed-free80-accepted-8192-field-and-unfinished-independent-sources",
-      "script": "contact_H060_fixed_free80_restore_the_committed_8192_pointer_with_its_paired_archive_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/contact_H060_fixed_free80_continue_independent_sources_at_the_accepted_8192_field_4f20805d.json",
-        "--request-sha",
-        "8a16b74bb58de0cd6d339eb9104f8332fcf60aa8bec607a682e16f6b511a20ba",
+        "70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles",
-      "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/contact_H080_fixed_sync_return310_continue_four_accepted_steps_and_1997_trial_tiles_with_registered_three_column_gram_4f20805d.json",
-        "--request-sha256",
-        "2c1dc942e59412f39649633fb8caaa7187e73dadecb2553e26583d9925672efa",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

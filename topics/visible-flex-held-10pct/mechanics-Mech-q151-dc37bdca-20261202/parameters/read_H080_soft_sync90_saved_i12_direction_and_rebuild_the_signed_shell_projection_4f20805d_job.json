@@ -1,0 +1,16 @@
+{
+  "name": "read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
+  "script": "read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.json",
+    "--plan-sha256",
+    "70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

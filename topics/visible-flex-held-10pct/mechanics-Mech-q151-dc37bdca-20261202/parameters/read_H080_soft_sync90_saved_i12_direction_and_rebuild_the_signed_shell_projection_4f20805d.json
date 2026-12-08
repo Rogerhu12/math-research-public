@@ -1,0 +1,20 @@
+{
+  "request_432": [
+    "parameters/H080_soft_sync90_curvature_direction_model_after_the_1915_tile_original_material_search_4f20805d.json",
+    "327bea3aae4af22bdb0f0cb4de5c59e43aee01568b433ed251150a81ed61cdf8"
+  ],
+  "request_446": [
+    "parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d.json",
+    "faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a"
+  ],
+  "failed_model": [
+    "results/runs/47958708220/extension-1-H080-soft-sync90-resume-twelve-updates-and-the-1979-tile-trial/output/fine_natural_gram_direction_model.json",
+    "ffb047eb57c2746dd5c8345bccbd3f7ae5eecb5d6fd3e6666df73db81221a7d3"
+  ],
+  "old_hashes_in_key_order": [
+    "fb836242be4b42ead552a530d112bfdef5096177588a65ff249dfb937e680b63",
+    "b2a6e7219dad26008666289c1ee41e6510b5803511ee6184182352be648b5416",
+    "70a7c3a7e1cd73e652b7df400c3ad8128f12750255676f4b0e9ce6d3878711d1",
+    "68dd97448f0064b296f146c7641347c43175578123da3bb198e2681a1a5317f0"
+  ]
+}

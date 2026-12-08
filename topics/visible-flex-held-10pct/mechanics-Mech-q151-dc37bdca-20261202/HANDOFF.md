@@ -4,7 +4,7 @@
 
 ## 当前恢复入口
 
-当前checkpoint为notes/batch449_root_runtime_incremental_checkpoint_4f20805d.json；448完整前批固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead，447固定9100747d01d40fadc4b83288c7e5270352b5a05a。根18个helper原文仍用335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，恢复后应用449的helper_overrides。REPORT本批更新H6主场及H8返回310实读；原60820 B前缀、4754 B尾段及25幅图保留。
+当前checkpoint为notes/batch450_root_runtime_incremental_checkpoint_4f20805d.json；448完整前批固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead，447固定9100747d01d40fadc4b83288c7e5270352b5a05a。根18个helper原文仍用335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，恢复后应用450的helper_overrides。REPORT本批更新H6主场及H8返回310实读；原60820 B前缀、4754 B尾段及25幅图保留。
 
 30°M15、90°M17井鞍净垒及H8软／自由270°母场已闭合，不重算。604载荷图已完成，不重画，不把局部新值当整圈峰。不开完整细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°新门槛。
 
@@ -14,7 +14,7 @@
 - H6固定／自由80°：447实际读434，成对功首步已受，x=d83ef1e8…3671，G5/8192残差8.12410116e-6过门。G5/4096源3040/4436未完，G3及面网未出。448用6524指针包装恢复accepted.json和NPZ再补源/面；其物理CLI --request/--request-sha，未来纯读CLI --plan/--plan-sha256。两种模式外层来源均须登记6524，不冒充378。
 - H8固定／同步返310°：447实际读435，4受理步，x=f10b5c6d…86b3，r=.000215155168未驻。i4细Gram方向α1试场27369e45…4a88，1997/2218。448原435参数只改continued_archive；origin保留381 baseline，不能把current_receipt改447。后续435纯读加入447 previous_receipt核4步前缀。
 
-448实际run47967771270（source10dc568f5f8e3d37cfcf138b37355ecabe0bdead）：H4纯读job147145854933、H6 job147145854943、H8返回310 job147145854972；02:04 UTC均在环境准备。所有签名见checkpoint。
+448实际run47967771270（source10dc568f5f8e3d37cfcf138b37355ecabe0bdead）：H4纯读job147145854933已成功：末34步四源均驻、两面网齐；相邻空间算术待汇总。H6 job147145854943因原母档15670344876的HTTP404提前结束，旧434场和源仍有效。H8返回310 job147145854972仍在数值步。所有签名见checkpoint。
 
 ## 其余仍运行的物理任务
 
@@ -35,8 +35,10 @@ H4软／自由270主源g5t4096；两H8邻角4436块来自G5/4096、每块2环，
 
 ## 规则与容量
 
-R137两仓实际pull 01:40:18.254779／01:41:59.043304 UTC；公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。回执固定f1f6756548cc279c134136c3f3596aeaf61d0eae，1548 B/06b32f6e41cde4006543cb2ebd48d39e07cc34f80dae83c067f41120dc96dc6a。R138约02:10只重跑规则job147132941591，实际pull须早于02:40:18.254 UTC。
+R137两仓实际pull 01:40:18.254779／01:41:59.043304 UTC；公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。回执固定f1f6756548cc279c134136c3f3596aeaf61d0eae，1548 B/06b32f6e41cde4006543cb2ebd48d39e07cc34f80dae83c067f41120dc96dc6a。R138已02:10:23触发，仅重跑规则；新job147148800157，实际结果待读，pull须早于02:40:18.254 UTC。
 
 447的20目录恢复实际成功：7817件、526所需来源、本次15、0数值重算；449再加八件、1148条已有记录；源码88540 B/caaf87da1450844f08b4c9bcb5869126fed038c7678f663debb94d31de53443e。28目录实际恢复待下一准备步骤。只回收已完整核验且可精确恢复的bookkeeping；不要API打开或编辑巨SOURCE_MANIFEST与巨archived_run_manifest登记。原447 checkpoint转固定位置指针。
 
 终端仍不可用；REST已恢复。按已知run_id用fetch_workflow_run_jobs合并轮询，API错误不能覆盖最后有效状态；被拒绝的每workflow runs URL不重试。原PAT只准CLI、不写文件或输出。发布基于最新main和README，非快进核当前头/重叠后循环重试，不force。
+
+450只派原i12/冻结矩阵预检，参数与源码见当前checkpoint。四旧hash全部精确命中才保存恢复矩阵；A段及blocked结果也须真实读取，不把作业成功等同恢复成功。449的28目录也由本批准备步骤实测。
