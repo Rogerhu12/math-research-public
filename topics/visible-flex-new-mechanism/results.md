@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [U形闭球的新全域物形](results/R940-sliding-two-fixed-bends-in-a-closed-thick-U-shaped-sphere-keeps-the-pole-distance-the-area-form-and-one-whole-Gram-component-exact.md) 4ea1b367，宽极肩版保真管.52、宏幅≥1.55及极间内距。[整纬同度量方程与两端闭合](results/R940-periodic-binormal-circle-development-reduces-the-closed-u-sphere-common-metric-to-one-real-evolution-and-one-mirrored-closing-circle.md) 778b4aa5。[四项真实计算](notes/2026-12-08-all-four-complete-sliding-U-calculations-price-the-remaining-shear-the-closed-circle-shots-and-the-forced-polar-matching.md) 46db3c2c，九时谱1.38786、十二窗校准及三组静态二三阶结果。前一[扁球的两焦距和反证](results/R940-a-two-focus-distance-sum-on-the-whole-initial-sphere-excludes-every-material-registration-of-the-rounded-oblate-family-and-its-bounded-physical-corrections.md) 740425fc独立于配准。
+
 - [真C²双盘严格共同径规8步](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：47973408481的log .3065403→.1878542450/Gram .2066576262，原有限几何门过，父16135082554；下一自由D并保留拒步双足。
 - [实际17步全局球](notes/2026-12-08-eight-actual-conditioned-pressure-steps-retain-the-complete-seventeenth-global-sphere.md)24893b02/63bd1198：两J .4226016625/.4323813180，父16131269406，有限价格不作共g证。
 - [实际10步六硬软联合球](notes/2026-12-08-one-jointly-selected-true-hard-and-soft-step-retains-the-complete-tenth-global-sphere.md)eeb5f9d6/d4da6a96：真实H与软场α=1/32接受，父16132109177；10尝试5成功返回。
