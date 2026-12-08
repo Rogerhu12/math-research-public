@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1347（高斯权一交点的原循环 Beilinson–Flach 类）**。由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。[完整证明](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
+
 - **R1346（第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶）**。在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。[完整证明](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
 
 - **R1345（新的秩零一二三次循环及五处完整环面投影）**。固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。[完整证明](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)。

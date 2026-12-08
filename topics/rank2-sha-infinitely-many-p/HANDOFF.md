@@ -33,3 +33,9 @@
 在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。[完整证明](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
 
 实际同步：2026-12-08 03:26:52 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ce6888b29c8fd65d47620d288f36ba6a49f18f2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1347：高斯权一交点的原循环 Beilinson–Flach 类
+
+由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。[完整证明](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
+
+实际同步：2026-12-08 03:26:54 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **573d2931a9f85b78d9e14c8f0d1c7e127bf7751d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
