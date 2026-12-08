@@ -1,0 +1,8 @@
+{
+  "source_commit": "1099a640121bf31c6dea9c690892574f0f69508f",
+  "retained_current_manifest": "results/runs/48021038067/extension-1-read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2086,
+  "tracked_directory_before_bytes": 199786835,
+  "registry_sha256": "feb4591d34e724d9fd63678c3f57bff8a55e611afffd93b863f691fc15ef159e"
+}
