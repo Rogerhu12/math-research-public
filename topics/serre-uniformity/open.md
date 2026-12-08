@@ -8,7 +8,7 @@
 
 ## 已付的新消费者
 
-**R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question**（已证明）：[完整证明](results/R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question.md)。完整全量词等价：Serre绝对一致性⇔所有非CM E/Q、二次χ及Q同源于E×E^χ的单个B/Q，其几何主极化模自同构类数统一有界⇔仅G_Q固定的这些类数统一有界。任单个原异常p给一真实有理B并至少(p−1)/4个不等价G_Q固定类，代表都在同一原Cartan二次域；未把不变类误写成Q上主极化。反向由Arai固定ℓ及假设uniform给M²M₂的整代数、统一degree≤M⁸的格饱和与二元正定整形约化，控制整个二次K上的E²同源类。归约不依赖Bombieri–Lang，原计数绝对上界仍完全开放；此不是完成标准的证明。
+**R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question**（已证明）：[完整证明](results/R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question.md)。完整全量词等价：Serre绝对一致性⇔所有非CM E/Q、二次χ及Q同源于E×E^χ的单个B/Q，其几何主极化模自同构类数统一有界⇔仅G_Q固定的这些类数统一有界。任单个原异常p给一真实有理B并至少(p−1)/4个不等价G_Q固定类，代表都在同一原Cartan二次域；未把不变类误写成Q上主极化。反向由Arai固定ℓ及假设uniform给M²M₂的整代数、统一degree≤M⁸的格饱和与二元正定整形约化，控制整个二次K上的E²同源类。归约不依赖Bombieri–Lang，原计数绝对上界仍完全开放；此不是完成标准的证明。 新附录给固定底域k₀=Q(i)上的等价计数：以真实D的四次Kummer角色及R(x,y)=(−y,x)扭E²，所有norm−1图商及其主极化都真定义于k₀，给同一指定源X(E,D)的同源类中≥(p−1)/4条几何不同属2曲线。它们的field of moduli是Q却均无实模型；共同精确下降障碍为(D,−1)，由Q(i)统一消去。反向仅将整格证明扩到次数≤8。这个固定同源类的统一计数上界仍开放。
 
 此前完整页面保存在[2026-12-08-open-before-classtowers.md](notes/2026-12-08-open-before-classtowers.md)；未付量词均保留。
 
