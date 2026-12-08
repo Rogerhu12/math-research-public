@@ -80,6 +80,57 @@ def common_identity(rows,u,v):
                 identity_error=float(err))
 
 
+def side_extrema(model,root,cfg,added,d,out):
+    """Find actual interior critical contacts on the declared smooth side; lower/upper bounds here are sampled."""
+    from curved_pressure_exchange import sample_metrics, transform
+    L=float(model.base.L);P=model.base.waist.period
+    with np.load(member(root/str(cfg['restore'][0]['artifact_id']),'single-frozen-fourteenth-carrier-material-coordinates-and-physical-jets-1.npz')) as f:
+        coord=f['material_two_coordinates'];sh=f['strip_shape'];side=f['side_shape'];beg=int(sh[0])*int(sh[1]);end=beg+int(side[0])*int(side[1])
+    raw=read(root,cfg['end_archive'],'single-frozen-sphere-most-recent-closed-state-1.npz',['W6'])['W6'][beg:end]
+    if added is not None:raw=transform(raw,added[0],L,added[1])
+    world=abs(raw[:,0]);params=coord[beg:end].copy();params[:,0]/=P
+    def scores(W):
+        nn,kk,a,b,diam=sample_metrics(W)
+        return np.column_stack((kk,diam,-10*(a-.005)/b))
+    val=scores(raw)
+    indices=[];keys=[]
+    for k in range(3):
+        picked=[]
+        for i in np.argsort(-val[:,k])[:20000]:
+            if picked and np.min(np.linalg.norm(world[picked]-world[i],axis=1))<.14:continue
+            picked.append(int(i))
+            if len(picked)>=12:break
+        indices.extend(picked);keys.extend([k]*len(picked))
+    center=params[indices]; keys=np.array(keys)
+    initial=val[indices,keys].copy();history=[];records=[]
+    ns=0
+    for step in range(9):
+        # The first region covers many fine raw cells. Later iterations halve the localization width.
+        du=.0026*(.5**step);dt=.0038*(.5**step)
+        dxy=np.stack(np.meshgrid(np.arange(-2,3)*du,np.arange(-2,3)*dt,indexing='ij'),axis=-1).reshape(-1,2)
+        uv=(center[:,None,:]+dxy[None,:,:]).reshape(-1,2);uv[:,0]%=1.
+        uv[:,1]=np.clip(uv[:,1],0.,1.)
+        pair,index=np.unique(uv,axis=0,return_inverse=True)
+        W=model.move(model.base.side_patch(P*pair[:,0],pair[:,1]));ns+=len(pair)
+        allscore=scores(W)[index].reshape(len(keys),len(dxy),3)
+        selected=np.argmax(allscore[np.arange(len(keys)),:,keys],axis=1)
+        rid=np.arange(len(keys))*len(dxy)+selected
+        center=uv[rid]
+        current=allscore[np.arange(len(keys)),selected,keys]
+        if step and np.any(current+2e-8<initial):raise ArithmeticError('actual extremum decreased on a grid containing its previous center')
+        initial=current
+        if step==8:records=W[index[rid]]
+        history.append([float(max(current[keys==k])) for k in range(3)])
+    best=history[-1];rupper=1/best[0]
+    np.savez_compressed(out/'refined-interior-side-world-and-normal-contacts-of-the-current-physical-sphere.npz',
+                        st=center*np.array([P,1.]),kind=keys,W6=records,attained=current,d=d,
+                        upper_d_from_curvature=10*rupper,lower_d_from_radius=best[1],upper_d_from_support=-best[2])
+    print('OFF_GRID_ACTUAL_SMOOTH_SIDE_EXTREMA',len(keys),ns,history[0],best,
+          'FOCAL_MARGIN',10/d-best[0],'SAMPLED_DIAMETER_INTERVAL',best[1],min(10*rupper,-best[2]),flush=True)
+    return dict(seeds=len(keys),probes=ns,stages=history,focal_margin=10/d-best[0],
+                sampled_d_interval=[best[1],min(10*rupper,-best[2])])
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root,out=map(Path,sys.argv[2:4]);out.mkdir(exist_ok=True)
     with np.load(member(root,cfg['parent_member'])) as f:base={k:f[k] for k in f.files}
@@ -87,11 +138,12 @@ def main():
     for j in range(1,5):
         q=read(root,cfg['end_archive'],f'accepted-single-model-three-screen-step-{j:02d}.npz')
         model.orbits.append((OrbitFields(q['centers'],q['radii'],q['components']),q['c']))
-    actual=18
+    actual=18;added=None
     if cfg.get('added_map'):
         q=read(root,cfg['stress_archive'],cfg['added_map'])
-        model.orbits.append((OrbitFields(q['centers'],q['radii'],q['components']),q['c']));actual=19
+        model.orbits.append((OrbitFields(q['centers'],q['radii'],q['components']),q['c']));actual=19;added=model.orbits[-1]
     d=float(q['d'])
+    offline=side_extrema(model,root,cfg,added,d,out)
     quality=json.loads(member(root/str(cfg['stress_archive']),'eighteenth-independent-primal-and-flux-cell-errors-1.json').read_text())
     data=read(root,cfg['chart_archive'],'eighteenth-arclength-complete-curved-sphere-fields-1.npz')
     x0=data['angles'];r0=radial_mesh(True)
@@ -102,7 +154,7 @@ def main():
     rows,n,waist,tail,summ=make_rows(atlas,x1,r1,3)
     if len(U0[0])!=n:raise ArithmeticError('nested material dimensions')
     U1=fields(rows,n,waist,tail)
-    report=dict(physical_state=actual,n=int(n),coarse_fields_from_world_state=18,geometry=win.report(d),
+    report=dict(off_grid_geometry=offline,physical_state=actual,n=int(n),coarse_fields_from_world_state=18,geometry=win.report(d),
                 identical_material_coordinate_in_both_trial_spaces=True,
                 parent_trial=parts(rows,*U0),refined_trial=parts(rows,*U1),identity=common_identity(rows,U0,U1))
     np.savez_compressed(out/'jointly-enriched-and-compactly-registered-Q2-world-Green-and-complementary-field.npz',
