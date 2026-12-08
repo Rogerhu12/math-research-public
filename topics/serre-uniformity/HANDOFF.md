@@ -19,7 +19,7 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 - 已根读并有完整正式稿：square端点（源2dcf8565）、五w2域（6252b0d8）、6外半稳定（73a186bf）、全部2/3幂比较（4533b33d）。以results实际路径和最近提交为准，已正式者不再重做。
 - height除数奇估值源42e4全文和Fibonacci8364字全文根已审；Fibonacci源7108fc6a56231742186b6e92c6610b1216a0a7eb已成功，agent按精确ref逐字核blob e120ed54f67b1cbc93a80836df807970a483c879；此前两次ref/contents拒绝后的actual双pull均完成，最近job147245219575。固定域2-Kummer/Legendre原pole图继续，具体prime样例不冒称全旧条件可相容。
 - kummer四小辅助级15370字已根读正文与1/8迹支撑、投影场改进，13/17/27/TZ primary已核、旧fixedaux完整源已核；源e2120ce7e307131e3381fa7593d482095a1ccc77已推且根全文回读blob295209d0f1fcb7ee74ce5bac0e197d08b0ae9993；正式完整稿现已就绪待逐条同步五表。新的m2/3显式miss族及m4继续；最浅2/3支撑密度源尚待根全文。
-- global一般M局部Weil号全文三段已根核数学，FK v5 Th1/5/10原文已读；须对照R2114旧负平方范围后正式。V2全文消息根已读；global取到R2052完整源后发现p23号与原p行早已登记，明确撤销新结论口径，不另发号。只保exact E[2p]在p11(24)正号与v₂J=4消费者待完整去重；R2052原文94fc704b及R294原文待根核。固定X_A(6)的rank≥1障碍是旧账，不重做rank0路线。
+- global一般M局部Weil号全文三段已根核数学，FK v5 Th1/5/10原文已读；须对照R2114旧负平方范围后正式。V2全文消息根已读；global取到R2052完整源后发现p23号与原p行早已登记，明确撤销新结论口径，不另发号。R2084又已登记v₂J=4及exact2p正号，所以整篇候选V2撤为审计草稿，不发表或发号。R2052原文92359字符94fc704b已取，R294原文7c61522e已取；后续仅查真正未付2处方向，不重复旧结论。固定X_A(6)的rank≥1障碍是旧账，不重做rank0路线。
 
 ## 不能消去的原量词
 
@@ -39,3 +39,16 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147245219575 actual git pull --rebase：公2026-12-08T05:53:32Z已读27cb352bff0648fd693fe7e0b7f7657c61527ad4，私2026-12-08T05:53:39Z已读914fd384c9a261c054430bca6fdddd9f12cbe49a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：fivefields
+
+**R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。**R2118补充：五个同CM域的全部二次幂层与奇类数**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。对d=11,19,43,67,163的原同一E[2P]≅A[2P]余支，若每个真极点阶被2^b整除，则同一E[2^bP]≅A[2^bP]。固定S₃二挠分裂域W的普通类数为奇数；原2处有完整晶体格比较，逐层首差在M₂中为边界。Rouse–Zureick-Brown的Xns⁺(16)两非CM点pole阶16排b≥4（含整J），故剩余最浅v₂仅1/2/3。五个CM模型、三次域整基和全Minkowski范围的范数已精确认证；M支与一般大D/U仍留。
+
+核验：根逐字读原五域源，整基、Minkowski全部小素范数、Chevalley单位指数、2处晶体格和逐层首差均独立核；16层原始点表已核。
+
+
+固定六域浅pole四次方完整22716字符已冻结；根四段证明要点与global独立审均已付，05:57:52 UNKNOWN之后actual双pull job147247261229成功，源现已推4e33aad4baaac3d66a5e587e7e1c62a6349f23bd；main与精确ref双回读blob485297e815d15ac641dc95520106f1e8b0a22076，root22716全文已逐字审，正在准备完整正式稿。可变U完整版也已冻结但未审，不列已证明。Fibonacci源7108fc6a已被根全文回读8364字符e120ed54，准备完整正式稿。
+
+
+本次推前实际同步：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。

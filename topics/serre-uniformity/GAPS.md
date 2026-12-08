@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。**R2118补充：五个同CM域的全部二次幂层与奇类数**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。对d=11,19,43,67,163的原同一E[2P]≅A[2P]余支，若每个真极点阶被2^b整除，则同一E[2^bP]≅A[2^bP]。固定S₃二挠分裂域W的普通类数为奇数；原2处有完整晶体格比较，逐层首差在M₂中为边界。Rouse–Zureick-Brown的Xns⁺(16)两非CM点pole阶16排b≥4（含整J），故剩余最浅v₂仅1/2/3。五个CM模型、三次域整基和全Minkowski范围的范数已精确认证；M支与一般大D/U仍留。
+
 **R2117-no-square-endpoint-at-any-original-half-index**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。**R2117补充：所有原half指标的平方端点排除**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。原共M双平方支中，若b是平方，则P₋没有Q-half；若a是平方，则P₊没有Q-half，全部p>37、全部指标和大小。j=1所需C:y²=x⁵−48x的全部Q点严格为∞、(0,0)、(−2,±8)：Jędrzejak定理给秩≤1，显式Q同源、完整模5/7群及模49切向量给四圆盘各一点；j=5用Bruin已发表Prop5的x⁵−3888x点表。原两块X,Y>1使t=1矛盾；非平方端点及未强制half仍留。
 
 **R2118补充：原972潜好导子的全层比较及CM投影域类群**（已证明）：[完整证明](results/R2118-the-original-level-972-comparison-and-its-projective-class-group.md)。若同一原二扭去掉实际乘性pole后导子|972，全部异常p>37的同一九M-CM之一满足E₀[p^m]≅A[p^m]且h=m，无辅助坏素；两个真迹唯一选A，整端点直接排。对这九M曲线及288a1的每个惰p>37，实际投影域F的anti-Cartan分量严格Hom_G(Cl(F)/p,V)=Hom_G(Cl(F)[p],V)=0。原局部ray映射仅需杀普通units且扩张唯一；未声称别的类群分量或真实elliptic lift自动消失。
