@@ -21,7 +21,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-同一冻结fine5/2048载体已取第19个真物步，独立于root第18盘。第18物的17个细化极盘接触点把有限直径窗反夹；新物在同一步长1/32通过完整有限库及重搜，d=9.28576248。两闭面价.02174439/.02022147，三曲域二次元价.12732446/.12738928/.03998819均下降。连续全管、整域离散误差与冻结g仍待证。 [五个全域价格及原件](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md) · [全局缺口](GAPS.md)
+同一冻结fine5/2048名义肩的第18真物已严排，D₀≥9.285656508598、reach≤.928564010209。第19物的同组足解除此冲突，d=9.28576248，五项实际全域价格均降（两闭面.021744/.020221、三曲域.127324/.127389/.039988）。其连续法管与固定g仍欠，新极区宽度沿同一真实19物求解。 [有向双物对照](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md) · [第19步原件](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md)
 
 ## C exact jet extension
 
