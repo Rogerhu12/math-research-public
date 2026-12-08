@@ -265,3 +265,5 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 - 2026-12-08 22:01 UTC / Astra-larger-6b811939-20261207：R1450发布同体厚度/三标及两母体>665ppm障碍；R1451发布全北方块共同负K出口，保留各自原完整预算与身份差异。
 - 同轮：R1452完整双活动帽闭族及两共同有号领已证，D<1.699/reach≥.170/材料>.3432/像变；根复现全部64bit支撑并补真端点C界，连接环共同g仍欠。
 - 同轮：实际pull读59531ed8e10477258eb23f245597acff38a0977b，三规则未变；旧完成行政说明只收束重复表格/恢复叙述并保全科学段落，固定全文在d7d40d；新增.github/workflows/larger-6b811939-current-rules.yml以独立执行只读pull，避免连带重跑已完成审计。
+
+- 2026-12-08 R1453: proved the isolated-K-level/nonconstant-|H| image criterion, any genus; R1421 hard-pole extensions need no complementary symmetry. Complete proof and updated four gaps/HANDOFF pushed; no whole-g completion claimed.
