@@ -21,3 +21,27 @@ To bound the missing interior density at \(t=h_0+\xi h_1+c(\xi)\), take \(h=t+\x
 
 
 Run 48035192935, job 147370065032, checked all 11,906 cells. The 93 lower weight masses range from .633766000715 to .999999999999. The largest raw radii left in rows 2, 3 and 5 are respectively below \(9.612\,10^{-12},1.255\,10^{-10},2.861\,10^{-10}\). Artifact 16155821935 contains the downward weight array. The 38,408 low source cells and 39,795 intermediate source cells give the full density bound \(\|w_b^2F_bJ_b\|_{L^2}<5.023091\,10^{-11}\). The complete raw interior conversion on the centered three-vertex family consequently costs **less than \(1.699061\,10^{-20}\)** in \(L^2\) and in the material weak dual. On orders \(j\ge47\) divide this value bound by \(\sqrt{1+141^2}\). For a posterior at the actual R596 field, the signed source ranges, genuine polar errors, change of the differential along the continuation and the Cauchy comparison still enter. [Verified calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48035192935)
+
+
+## The five-quintic center at the matched rotation lock
+
+One can use the physical identity immediately with the three conservative Bernstein rows of [the original centered posterior](2026-12-08-e68bc6c3-R596-centered-meridian-posterior.md). Keep its notation \(r,b,W,H,P,C,G\). Its nodal estimate \(r\) used all three enlarged coefficient intervals, so still bounds the signed raw seven-row array. It already pays the actual north constant and the remainder \(1.71713\,10^{-8}|\eta_t|\), the mean and nonconstant cut terms, accumulated integration errors and the two gauges. The physical clock encloses \(c_1,g\) directly. The pure value comparison above can be charged on the complete test in a single weak norm.
+
+For the cut derivative the R570 slope primitive costs at most \(1.1821\,10^{-10}H\). The small integrated north metric derivative, the change in its slope multiplier and the two reference forcing primitive changes together fit \(10^{-27}\), using the actual two R570 slope gaps and \(|\eta_t|<1.351391\,10^{-11}/16\). Keep the old \(0.000128\) differential change on the zero-node lift plus the full \(1.61\,10^{-7}\) reference conversion for that lift, and \(0.000130C\) for the effect of the new center along the original continuation. With \(B=1.699061\,10^{-20}+1.1821\,10^{-10}H+10^{-27}\), the complete corrected-center estimate is
+\[
+ W+4.954\,10^{-14}
+ +209199[1.000461r+b+.000128161W+.000130C+
+ B+G+6.491\,10^{-19}+9.491\,10^{-19}].
+\]
+This uses the true raw derivative and exact physical amplitude column directly. The historical discrepancy between those operators and a type-fixed comparison column is pertinent to its separate inverse construction. In this residual the complete body and cap conversions have already been paid. The certified bound \(209199\) on the inverse throughout the original continuation is unchanged.
+
+The three corrected-center bounds before restricting \(\xi\) are \(2.592881,2.203624,2.739026\) in units of \(10^{-12}\). Eight applications of the physical phase inequality, with both endpoints and the same signed Bernstein interpolation, give
+\[
+ \|z-t(\xi_*)\|_{\rm joint}<2.655650\,10^{-12},\qquad
+ \|z-h_0-\xi_*h_1\|_{\rm joint}<2.656382\,10^{-12},
+\]
+\[
+ \|z\|_{\rm joint}<2.164752\,10^{-11},\qquad
+ |\xi_*|<1.806498\,10^{-7}.
+\]
+These are estimates at the prescribed full-Cauchy R596 root. The joint norms include the two scaled coordinates. The genuine augmentation, gauges and rotation are those used to select that root. [Directed propagation](2026-12-08-e68bc6c3-R596-raw-physical-centered-posterior.mjs)
