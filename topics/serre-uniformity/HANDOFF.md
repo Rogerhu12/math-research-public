@@ -35,3 +35,13 @@ root核原正支持及首脱层完整两支，重读R2094真实惯性、二次/�
 本次实际同步：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：fourcmomega
+
+**R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets**（已证明）：[完整证明](results/R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets.md)。0<J<1728、S0空且原分子cube时，单一真实pole类b留下m=P/b。其远离原分子的每n|m有canonical根迹a/c、c^n=H，完整整数Qn为有号cube且2c−a=4w³；任p1 mod3全部层皆在此范围。真实t模9给p4/7 mod9全层入b（v3J≥6），一般q给带H^(1−n)的准确cubic符号；自身p接触另精确Qp^j=p^j y³并保p^(−2j)校正。四CM原普通纤维固定J剩余，对同一全部divisor集合给31/17非平剩余发生总≤2、9/21总≤1，含重复深度；未通过的所有原层同时落入同一类阶，不扩大原p扫描。附§5对四个真实maximal-CM比较分支d19/43/67/163，所有原p1 mod3的保留次数合计Ω(Ld)<10¹²，无预选p剩余类；一原层D>qmax+1识别全部固定普通纤维，v2/3时完整2/3同源邻居皆查。删去gcd(Ld,∏(q²−1))的层损有绝对界，其余每次prime occurrence必须增加某个真实子积集合。七probe十四fiber的BigInt证书和全部Sylow2循环精确排完，包括d43相容的11−/13−/23+三符号。单个原p数值、任大类阶及一般非比较支仍留。
+
+root全文审所有实际fibers与2/3上行穷尽，原样独立执行七probe/十四fiber BigInt证书（逐试除验素）全部通过；Q+1的pole cutoff、p|q²−1有限删层及全部n|L′共根已核。两同伴全文与独立计算一致；同时将前条首脱层的kernel称谓校为principal Cartan-unit kernel 1+2O，无命题变动。
+
+本次实际同步：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
