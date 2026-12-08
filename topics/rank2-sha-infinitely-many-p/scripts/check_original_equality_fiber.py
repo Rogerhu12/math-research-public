@@ -4,7 +4,7 @@ from hashlib import sha256
 from math import gcd, lcm
 from pathlib import Path
 
-from sympy import Poly, QQ, Rational, symbols
+from sympy import Poly, QQ, Rational, primerange, symbols
 
 
 X = symbols("X")
@@ -75,6 +75,31 @@ def kernel_divisor():
     print(sorted(divisor.items()))
 
 
+def certify_irreducibility(polynomial):
+    """Eliminate possible rational factor degrees by good finite-field reductions."""
+    _, integral = polynomial.clear_denoms(convert=True)
+    possible = set(range(1, integral.degree() // 2 + 1))
+    for ell in primerange(2, 10000):
+        if integral.LC() % ell == 0:
+            continue
+        reduction = integral.set_modulus(ell)
+        if reduction.gcd(reduction.diff()).degree() != 0:
+            continue
+        factors = reduction.factor_list()[1]
+        degrees = sorted(f.degree() for f, multiplicity in factors
+                         for _ in range(multiplicity))
+        attainable = {0}
+        for degree in degrees:
+            attainable |= {previous + degree for previous in attainable}
+        surviving = possible & attainable
+        if surviving != possible:
+            print("irreducibility witness", ell, degrees, "remaining rational degrees", sorted(surviving))
+            possible = surviving
+        if not possible:
+            return
+    raise AssertionError(f"rational factor degrees not yet excluded: {possible}")
+
+
 def main():
     print("script SHA256", sha256(Path(__file__).read_bytes()).hexdigest())
     num, den, common = physical_quotient()
@@ -91,6 +116,7 @@ def main():
     equality = num - den
     assert equality.degree() == 26
     print("finite U=1 factors", equality.factor_list())
+    certify_irreducibility(equality)
     values = []
     for x, y in [(-6, 3), (6, 21)]:
         assert y*y == x**3 + 225
@@ -98,6 +124,14 @@ def main():
         value = num.eval(mark)/den.eval(mark)
         assert value.is_Rational and value != 0 and value != 1
         print("E225 point", (x,y), "X", mark, "U(X)", value)
+        primitive_parts = []
+        for integer in (abs(int(value.p)), abs(int(value.q))):
+            for old_prime in (2, 3, 5, 7):
+                while integer % old_prime == 0:
+                    integer //= old_prime
+            primitive_parts.append(integer)
+        print("coprime numerator and denominator after removing old primes", *primitive_parts)
+        assert all(part > 1 for part in primitive_parts)
         values.append(value)
     assert values[0] != values[1]
     print("verified two distinct nonzero rational fibers, each distinct from the equality fiber")

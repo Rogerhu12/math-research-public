@@ -35,3 +35,7 @@
 R1407正式提交 e1eec42662484ae88119b270d5495a93c3eb3a2a，run36=48064741542/job147471685472成功且根实读日志；其实际拉取时间及已读d3f75376在上方。R1406完整原位同标两质量及精确norm补篇已合入17802cf8a167eaa4c47607fa821b413b8ff30bda，保留两个真实原测度和各自权重；非零有限或局部对数测试仍不能替代全Mellin导数。
 
 实际原生同步：2026-12-08T13:10:11.961573+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **36cbfcfe28b421d6e3c70268442fb6827169e986**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T13:11:11.962488+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **ea120e8843e593b929fc742c7082290f9b9ddef2**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T13:11:26.380482+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **d5f082e76d04384de02897069b882d2089415bab**，两 README diff 均为空。
