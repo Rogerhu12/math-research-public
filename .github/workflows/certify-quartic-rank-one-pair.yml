@@ -1,0 +1,33 @@
+name: Certify the quartic toric rank-one pair
+on:
+  push:
+    paths:
+      - '.github/workflows/certify-quartic-rank-one-pair.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/certify_quartic_rank_one_pair.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-central-derivatives:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/certify_quartic_rank_one_pair.py
+            topics/rank2-sha-infinitely-many-p/scripts/certify_odd_gaussian_rank_one_twists.py
+            topics/rank2-sha-infinitely-many-p/scripts/certify_a102_actual_conductor.py
+          sparse-checkout-cone-mode: false
+      - name: Install PARI for exact Tate data
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify both conductors and odd signs, then enclose the derivatives
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp -q -f <<'GP'
+          ds=[-50,100]; ns=[43200,900];
+          for(k=1,2,e=ellinit([0,0,0,0,ds[k]]); n=ellglobalred(e)[1]; w=ellrootno(e); if(n!=ns[k]||w!=-1,error("Tate data mismatch")); forprime(q=2,5,if(ellap(e,q)!=0,error("bad prime is not additive"))); print("EXACT_TATE d=",ds[k]," conductor=",n," root=",w," minimal=",ellminimalmodel(e)[1..5]));
+          GP
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_quartic_rank_one_pair.py | tee /tmp/quartic-rank-one.json
+          sha256sum /tmp/quartic-rank-one.json
