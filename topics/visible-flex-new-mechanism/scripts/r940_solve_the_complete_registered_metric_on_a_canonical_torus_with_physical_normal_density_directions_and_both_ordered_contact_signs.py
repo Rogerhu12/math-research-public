@@ -144,6 +144,9 @@ def main():
     A=Q@GG@Q.swapaxes(1,2);ev,vec=np.linalg.eigh(A)
     sev=np.maximum(1-ev[...,0],ev[...,1]-1);select=np.flatnonzero(sev.max(0)>e0-.10)
     if len(select)<80:select=np.argsort(-sev.max(0))[:80]
+    initial_sites=select.copy()
+    if augmented:select=np.arange(len(small))
+    derivative_blocks=[]
     nz=len(select);phase_columns=nt*nw+3*nz+np.arange(2);nr=nt*nw+3*nz+3;last=nr-1
     rowid=[];colid=[];entries=[];rhs=[];kinds=[];geometric_value=[]
     def row(indices,values,bound,kind='metric',value=0.):
@@ -166,8 +169,10 @@ def main():
             v=pull.jets(c)+extra;vT=J.swapaxes(1,2)@v[:,1:3];dd=physical_tangent@vT.swapaxes(1,2)
             dg.append(Q@(dd+dd.swapaxes(1,2))@Q.swapaxes(1,2))
         dg=np.array(dg)
+        if augmented:derivative_blocks.append(dg)
         section=slice(spl_offsets[i],spl_offsets[i+1]);dgeo=physical['contact_jacobian'][section]
         for j,ip in enumerate(select):
+            if augmented and sev[i,ip]<e0-.14:continue
             for col,sign in ((0,-1),(1,1)):
                 deficit=sign*(ev[i,ip,col]-1)
                 if deficit<e0-.14:continue
@@ -236,7 +241,57 @@ def main():
     M=coo_matrix((entries,(rowid,colid)),shape=(nrconstraints,nr)).tocsr()
     sign=np.zeros(nr);sign[-1]=1.
     bounds=[(-.009,.009)]*(nt*nw)+[(-.030,.030)]*(3*nz)+[(-.025,.025)]*2+[(-.06,.03)]
+    # Freeze inactive local target increments. New spectral witnesses release
+    # the same point's three coefficients, shared by all physical times.
+    if augmented:
+        opened=np.zeros(len(small),bool);opened[initial_sites]=True
+        opened|=np.max(sev,axis=0)>e0-.14
+        for ip in np.flatnonzero(~opened):
+            for k in range(3):bounds[nt*nw+3*ip+k]=(0.,0.)
     sol=linprog(sign,A_ub=M,b_ub=rhs,bounds=bounds,method='highs')
+    exchange_log=[]
+    if augmented and sol.success and maxgeo<=1:
+        derivatives=np.asarray(derivative_blocks)
+        for exchange in range(6):
+            X=sol.x;coeff=X[:nt*nw].reshape(nt,nw)
+            increment=np.einsum('td,tdpij->tpij',coeff,derivatives)
+            local=X[nt*nw:nt*nw+3*nz].reshape(nz,3)
+            delta=np.empty((nz,2,2))
+            delta[:,0,0]=local[:,0];delta[:,1,1]=local[:,2]
+            delta[:,0,1]=delta[:,1,0]=local[:,1]
+            candidates=[]
+            for orientation in (-1.,1.):
+                residual=(orientation*(A+increment-np.eye(2))
+                          -(orientation+e0)*delta[None]
+                          -(e0+X[last])*np.eye(2))
+                eigenvalues,eigenvectors=np.linalg.eigh(residual)
+                worst=eigenvalues[...,1]
+                # One strongest direction for each material site and sign
+                # keeps the tail of the spectrum from exhausting the exchange.
+                time_id=np.argmax(worst,axis=0)
+                for ip in np.flatnonzero(worst[time_id,np.arange(nz)]>2e-7):
+                    it=int(time_id[ip])
+                    candidates.append((float(worst[it,ip]),it,int(ip),orientation,
+                                       eigenvectors[it,ip,:,1].copy()))
+            candidates.sort(key=lambda item:-item[0])
+            exchange_log.append(dict(round=exchange,linear_delta=float(X[last]),
+                                     largest_residual=candidates[0][0] if candidates else 0.,
+                                     violating_site_signs=len(candidates),active_sites=int(opened.sum())))
+            if not candidates or exchange==5:break
+            for violation,it,ip,orientation,n in candidates[:320]:
+                if not opened[ip]:
+                    opened[ip]=True
+                    for h in range(3):bounds[nt*nw+3*ip+h]=(-.030,.030)
+                iw=np.arange(it*nw,(it+1)*nw)
+                v=np.einsum('a,jab,b->j',n,derivatives[it,:,ip],n)
+                target_row=(orientation+e0)*np.array([n[0]**2,2*n[0]*n[1],n[1]**2])
+                level=orientation*(n@A[it,ip]@n-1.)
+                row(np.r_[iw,nt*nw+3*ip+np.arange(3),last],
+                    np.r_[orientation*v,-target_row,-1.],e0-level)
+            nrconstraints=len(rhs)
+            M=coo_matrix((entries,(rowid,colid)),shape=(nrconstraints,nr)).tocsr()
+            sol=linprog(sign,A_ub=M,b_ub=rhs,bounds=bounds,method='highs')
+            if not sol.success:break
     mode='complete metric'
     if maxgeo>1 or not sol.success:
         from scipy.sparse import hstack,vstack,csr_matrix
@@ -251,7 +306,7 @@ def main():
         mode='geometry first'
     head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nw,
               inequalities=nrconstraints,independent_targets=nz,training_base=base,training_geometry=all0,
-              initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices,initial_all_character_price=budget,initial_character_translation=wave["translation"])
+              linearized_full_spectrum_exchange=exchange_log,initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices,initial_all_character_price=budget,initial_character_translation=wave["translation"])
     report(out,'canonical-normal-density-direction-and-geometric-constraints.json',head)
     if not sol.success:
         print('actual geometry, two signed motions, and harmonic obstructions have no common linear step',head,flush=True)
