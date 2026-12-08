@@ -1,28 +1,20 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前入口notes/batch475_root_runtime_incremental_checkpoint_4f20805d.json；474完整记录固定991621960c58039ffa92e85e7a3824de064a5802。473全文固定479092462be6268f31e44a13cdacc27d20036665。
+当前notes/batch476_root_runtime_incremental_checkpoint_4f20805d.json；前475全文固定9018b3b41f61f0497ff9020365a499b26850b2e7，经链回474/473/472/471/465。仅本工程目录，小API文件<100000 B、树<200000000 B；不改课题README/QUEUE/研究会话，不API读改大SOURCE_MANIFEST/run registry。
 
-473规划任务在12:07:28因H2纯读case名81>80失败，三个计算全未启动；474仅缩短该name，其余scripts/args保持，真正run为48056740499/source991621960c58039ffa92e85e7a3824de064a5802。单cycle新Step6亦尚未执行。
+## 476派发
 
-前入口为notes/batch473_root_runtime_incremental_checkpoint_4f20805d.json；完整472在4d2ebe9245b690d531b6d9f82a469e8f1b17a875的同名472记录，经链回471/470/468/465。仅本工程目录；课题README/QUEUE/研究会话不改，API文本<100000 B，工程树<200000000 B，不API读改大SOURCE_MANIFEST/run registry。
+一个rules-refresh真实双库稀疏pull：原5128/b815923d…脚本只stdlib与Git，现两个Step6 main仅CASE=rules-refresh跳过数值归档（+140/+154B），其余路径原样。原R155/job147447622926仍并行，12:22在Step6；public旧实际pull11:37:22，下一截止12:37:22。新run实际号待查，不能以请求代完成。
+一个H8固定同步310物理：实际464档16164591814，474pure已7步/旧6前缀真，r=.000488335302未驻；当前i7 alpha1的2041/2218继续余177块。新plan3065/e9ff2b18…仅改continued_archive，原381 current_receipt/原worker/数值不变。
 
-## 473三个作业
+## 其它实场与正在运行
 
-H4软270：外入口11417/c0f5922d…仅在父链正常导入后，提供固定Git的原cycle.json，仍核原run314394…的bytes/SHA与原member。原184a核心和3619/0e442请求不改，续有效467四步/r=.01721657527与i4的209/2218。新outer marker与Git成员回执明确不代表旧ZIP。428根据此做纯读，首次不得伪造旧producer；未来继续需真实outer/inner分支。
-H2软295：471catch实际KeyError缺六步saved_g5，原keep只保最新梯度。新纯读8817/98fc7563…仅向签名旧ZIP16134501075借该16015/89a47…成员，当前names和所有当前场检查不变；新场尚未知，不能沿六步重算。
-H8同步310：464物理job147284225756完成，Step7 failure、10/11 success、12 failure。真实ZIP16164591814/2717218/240587e4…绑定原模板，473纯读后才能知道新有效步和游标。旧6步/r=.00017291757/i6的277块保留。
+H2真实462档已7步，x b2e1b020…63127/d95a8b0e5…5127a，r=.000846008611，i7原scaled-gradient两点[1,.5]1282/2218。原keep删旧梯度，474只向祖档借该单件，当前新梯度/新步属于当前ZIP。child正准备诚实的物理恢复，不能倒回六步重算。
+472265/job147436838543已失败：原unpack报Different material-candidate checkpoint identity，小stop5173/51e4db0e…固定16e46f5c…。保留470当前场及五候选，child先比实际identity，不豁免guard。275和free50原续算另查，不从265推其结果。
+474H4软270/run48056740499/job147444161026从467四步/i4的209块续，原cycle固定Git+原run签名；未来首版pure1578/c41a…待其真实archive。H4两签后继worker7361ad77…/purede1b6480…已475保存，模板空，不启动。
+471 H4固定同步105/147424426625、H8新657/147424426620仍按原门推进；H6F51/run48027660136/job147344422693在12:18仍Step7，root预备原49323/130abd…pure待实际archive。
 
-## 其他计算
+## 输入、容量、原门
 
-472/run48054588628/source4d2ebe…三个物理：free50从24步、i24整步906/2218；软275°五候选2112/4436；局卸265°新五候选缺cursor、done/total=null，三场都未驻。第四纯保全job147436838441保存四个将到期H8原ZIP，已实得4/4 all_preserved；真实新artifact16164742411/4628768/f16adf213ad9f727f55c91bdd4385a0aaefb211fc5f97a039e444d5e823fc5bf，完整小报告3973/48b063eb…与run3440/092cace8…固定d8d4b63a…。全局代理准备明确fallback，未宣称旧入口已自动覆盖。
-471/run48050986810：H4固定同步105 job147424426625与H8软同步657 job147424426620仍Step7。H6F51/run48027660136/job147344422693于12:04仍Step7，原49323/130abd…pure待真实ZIP。各原门不变，不增全圈或辅助检查。
-
-## 容量与规则
-
-单H4旧cycle581730 B改737 B定位；739表、4412helper及134 B hook纳入原Step6，净省575708 B。固定0e0bf9f3394e0d001f684325bc3c05c84f7b593b/Gitblob c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c；恢复只改worktree、不改index。既有Step12只add当前run的receipts及SOURCE_MANIFEST，旧cycle不被重提交。115/151/43/33组未改。实际Step6结果尚待。
-R154双pull实际11:37:22.674922／11:38:51.210605 UTC，根/课题/私库README仍b9484a…/971848…/f91824…。下一public截止12:37:22，R155已12:15:19受理、actual规则job147447622926在Step6，尚待双pull。原生终端约12:00重试仍不可用，继续Actions和小文本API。PAT仅CLI/env。
-Q1–5和604图复用，原七局部门+265/275，r≤2e−5与相邻2%，近零列绝差；REPORT保护60820 B前缀、4754 B尾及25图，本批无新科学数值。
-
-## 475仅保存代码
-
-H4后继worker15040/7361ad77…和双来源pure2574/de1b6480…及两个空template已保存；原c0f592首版、a27f2c84首版pure不变。未来inner request须绑定真实新archive/receipt/restore，不启动空母场。475未改master，所以不派重复数值作业。474三job：H4 147444161026、H2 147444160985、310 147444161081，12:16均Step6；H6F51 147344422693于12:18仍Step7。
+四H8原ZIP已真实4/4保全于16164742411/4628768/f16adf213ad9f727f55c91bdd4385a0aaefb211fc5f97a039e444d5e823fc5bf；原件报告3973/48b063eb…及run3440/092cace8…固定d8d4b63a…。材料器15433/348b5909…与1545/038ccbcc…现可按准确旧身份显式调用，尚未安装所有旧下载边界，不谎称旧API有效。没有任何二进制经API或入Git。
+旧H4cycle在固定0e0bf9f…，主线为737 B定位，Step6恢复只改worktree；既有发布只暂存当前run。原115/151/43/33恢复保持。Q1–5/604图与已受结果复用，原七局部门+265/275、r≤2e−5及相邻2%，不增全圈/疲劳/辅助门。REPORT原60820 B前缀、4754 B尾及25图保留。原生终端约12:00仍不可用，继续Actions与小文本；PAT仅CLI/env。

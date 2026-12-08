@@ -1,0 +1,259 @@
+{
+  "schema": "q151-two-actual-seven-step-held-fields-and-retained-trial-work-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 476,
+  "H020_soft_free295": {
+    "source": {
+      "path": "results/runs/48056740499/extension-1-read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d",
+      "bytes": 37322,
+      "sha256": "c0e45a67acdca0dd1abb7ff8f6b35705fe36313dd6306572f33d595ce8c8b5d9",
+      "git_blob": "545f968d3ec4c8fdb991ca1ba88954837cf64f87"
+    },
+    "physical_archive": {
+      "run_id": 48000530125,
+      "job_id": 147254321362,
+      "source_commit": "a9cd4ded055a561fa23a153c42a919915b0c88f1",
+      "archive_id": 16159841568,
+      "archive_name": "q151-extension-48000530125-1-H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+      "archive_bytes": 1895758,
+      "archive_sha256": "04374c3b32aca42a2b9faa6b085e14f066e7ddfec1cefe7de2b22d36fefedbee"
+    },
+    "accepted_updates": 7,
+    "current_x_d": [
+      "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+      "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a"
+    ],
+    "actual": {
+      "source_rule": "g5t4096",
+      "x_sha256": "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+      "d_sha256": "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a",
+      "operator_identity": "fcd87cf300440cfc0a42c91b2ba347aa9cd1e704a96b1886c6cd6bca3423a08a",
+      "proper_pose": true,
+      "constraint_residual": 3.7470027081099033e-16,
+      "projected_inf": 0.0008460086106001834,
+      "membrane_J": 0.00009288099568237768,
+      "bending_J": 0.0036525992295687883,
+      "shell_J": 0.003745480225251166,
+      "finger_J": 0.00009058353682794956,
+      "contact_J": 0.000001474321765238505,
+      "total_potential_J": 0.003837538083844354,
+      "finger_N": [
+        0.3011144602761954,
+        0.30111446031339867
+      ],
+      "finger_travel_mm": [
+        0.3009709900105842,
+        0.30097099001057886
+      ],
+      "amplitude_ratio": 1.2727536672443986,
+      "upper_drive_torque_Nm": -0.007866509261520747,
+      "lower_drive_torque_Nm": 0,
+      "drive_torque_Nm": -0.007866509261520747,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.000565094793425555,
+        "middle_max": 0.0006457118089605,
+        "exterior_min": -0.004678368969341083,
+        "exterior_max": 0.0027081471774233574,
+        "interior_min": -0.003259603140576313,
+        "interior_max": 0.004380842984300175
+      }
+    },
+    "stationary": false,
+    "active_direction": "ec0aba8cfe4a1ad857f23b34c26215b120be1ff4dd96cdbe2df869cbb2707367",
+    "current_paired_work": {
+      "group": "7/00",
+      "alpha": [
+        1,
+        0.5
+      ],
+      "done": 1282,
+      "total": 2218,
+      "remaining": 936,
+      "work_file_bytes": 34721,
+      "work_file_sha256": "cbeb6a6126f0c2b07a036fc4585e27b4e1727e92d0a7d06c38d2c19cdf381ce8"
+    },
+    "source_restoration": "One exact six-step ancestor gradient was read from the signed donor; the current gradient and new accepted step belong to the current462 ZIP.",
+    "physical_resume": "Preparing explicit retained-ancestor provenance; do not rerun the six-step state.",
+    "face_grids": {},
+    "scalar_source_cursors": []
+  },
+  "H080_fixed_sync_return310": {
+    "source": {
+      "path": "results/runs/48056740499/extension-1-read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d",
+      "bytes": 22698,
+      "sha256": "d3092718528af2b901fe77c3d756f1b865f8b3598601a07a2ac6656cabbf8cbf",
+      "git_blob": "dd43533b76e586bac80348cdf581417b34dfa035"
+    },
+    "physical_archive": {
+      "run_id": 48009637808,
+      "job_id": 147284225756,
+      "source_commit": "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383",
+      "archive_id": 16164591814,
+      "archive_name": "q151-extension-48009637808-1-H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+      "archive_bytes": 2717218,
+      "archive_sha256": "240587e4afccf56783abedead4e9c4027f4a82458f7dd01132730965d30f4cb9"
+    },
+    "accepted_updates": 7,
+    "current_x_d": [
+      "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+      "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    ],
+    "actual": {
+      "source_rule": "g5t4096",
+      "x_sha256": "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator_identity": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+      "proper_pose": true,
+      "constraint_residual": 1.1102230246251565e-16,
+      "projected_inf": 0.0004883353018426263,
+      "membrane_J": 0.009940228357234439,
+      "bending_J": 0.09246689216876246,
+      "shell_J": 0.1024071205259969,
+      "finger_J": 0,
+      "contact_J": 0.0002924813644328383,
+      "total_potential_J": 0.10269960189042975,
+      "finger_N": [
+        13.270757348377945,
+        13.265626298600205
+      ],
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "amplitude_ratio": 1.3959239792279012,
+      "upper_drive_torque_Nm": -0.19891997251755358,
+      "lower_drive_torque_Nm": -0.20544503422679614,
+      "drive_torque_Nm": -0.4043650067443497,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.0013750023144785844,
+        "middle_max": 0.0026574009034287917,
+        "exterior_min": -0.01467712256723946,
+        "exterior_max": 0.007581047801323666,
+        "interior_min": -0.008667035119602064,
+        "interior_max": 0.019296110583524945
+      }
+    },
+    "stationary": false,
+    "active_direction": "a21c2ca951b2e4e4f4014dd6cd4b7b8d52f61457a1ea912c23465d06774a02c2",
+    "trial": {
+      "alpha": 1,
+      "x": "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+      "done": 2041,
+      "total": 2218,
+      "remaining": 177
+    },
+    "continuation": [
+      {
+        "path": "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+        "ref": "60d0b64a2550b32470fd8356d10262236ea9ad9c",
+        "bytes": 3065,
+        "sha256": "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a",
+        "git_blob": "b7a28a0ccf619e1689798abae2be78b927676d31"
+      },
+      {
+        "path": "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+        "ref": "60d0b64a2550b32470fd8356d10262236ea9ad9c",
+        "bytes": 682,
+        "sha256": "f1d8c7f82470580b72ad1f04d1bbd3aff0911a244a872e858eaffe9a4fd9fb3c",
+        "git_blob": "a919a060544d35d6153e81eba726aeae34f721c9"
+      }
+    ],
+    "continuation_change": "Only the real continued_archive changes; original current_receipt, worker, controls and numerical arguments remain unchanged.",
+    "face_grids": {},
+    "final_comparisons": {}
+  },
+  "H080_soft_free265": {
+    "actual_stop": {
+      "path": "results/runs/48054588628/extension-1-H080-soft-free-265-resume-470-current-field-and-registered-five-trials/output/failure_neighbor.json",
+      "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d",
+      "bytes": 5173,
+      "sha256": "51e4db0e0c5c0a0f99d5111a7f93511ed60b446e4d90adf991ea62fa7ce10079",
+      "git_blob": "fa527cecc4e0fb8eb7d2552e2a41602a9f94b975"
+    },
+    "type": "ValueError",
+    "error": "Different material-candidate checkpoint identity",
+    "previous_valid_source": {
+      "path": "results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/actual_H080_soft_free_265_current_field_sources_and_trial_progress.json",
+      "ref": "274cea031c4641c454e0e2bce3ab8303a756f57c",
+      "bytes": 13882,
+      "sha256": "e372c105d10a8d3779315f43cd372739e7de257faf3b56bdbdf3dbeada3dc78c",
+      "git_blob": "e2d6494f3f3fc7d3c8f8fd25333b36a98b479332"
+    },
+    "new_field_not_inferred": true,
+    "retained_candidates": "All five previously registered candidates are retained; inspect actual saved and requested identities."
+  },
+  "native_input_materializer": {
+    "files": [
+      {
+        "path": "scripts/materialize_four_preserved_H080_original_native_archives_4f20805d.py",
+        "ref": "3fa35271b96178b3f5c7d1669e275e70fc6fd5d6",
+        "bytes": 15433,
+        "sha256": "348b590906e519198b048f92cf5b05c6b49cb034d706d5d7825fcb942340e2ed",
+        "git_blob": "1da50e68b2dba5a8143f4caa73b51cec5bc2cfa3"
+      },
+      {
+        "path": "parameters/materialize_four_preserved_H080_original_native_archives_4f20805d.json",
+        "ref": "3fa35271b96178b3f5c7d1669e275e70fc6fd5d6",
+        "bytes": 1545,
+        "sha256": "038ccbcc84057e5407dbdc8afec7579d7dbe3f81b58a1fb4f78d5b9855502846",
+        "git_blob": "71ff2b97144e5e5bef3f04bc463ec015f65d6a2c"
+      }
+    ],
+    "backup_archive": {
+      "run_id": 48054588628,
+      "job_id": 147436838441,
+      "source_commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+      "archive_id": 16164742411,
+      "archive_name": "q151-extension-48054588628-1-preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work",
+      "archive_bytes": 4628768,
+      "archive_sha256": "f16adf213ad9f727f55c91bdd4385a0aaefb211fc5f97a039e444d5e823fc5bf"
+    },
+    "execution_status": "Prepared; not yet called at a physical download boundary.",
+    "scope": "Explicit matching original identities only; no global downloader replacement and no old API metadata fabrication."
+  },
+  "rules_fast_path": {
+    "source_worker": {
+      "path": "scripts/rules_pull_private_sparse_index_4f20805d.py",
+      "ref": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+      "bytes": 5128,
+      "sha256": "b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0",
+      "git_blob": "2a8e305909444d36c4b8c6d584bde574bd3c8fc8"
+    },
+    "changed_helpers": [
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "bytes": 94383,
+        "sha256": "b74cd3e3ae6114deac13a8406fbc6a3b0273b8a233d1f5811864672496b73e83",
+        "git_blob": "040ff9b8df72b659d670b31582877739021b4186"
+      },
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 3422,
+        "sha256": "b4f4c21692dae0024f40ed1297dbae5718691c3c86e4bdfa11b6234f07782a68",
+        "git_blob": "47676a691cd33e29076f9a7c352049af0ae69d43"
+      }
+    ],
+    "only_case": "rules-refresh",
+    "non_rules_original_code_preserved": true,
+    "reason": "Pure sparse Git clone/pull and README comparison require none of the numerical diagnostic restoration.",
+    "old_R155_request": {
+      "label": "R155",
+      "run_id": 48006481377,
+      "previous_job_id": 147423193397,
+      "source_commit": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+      "requested_utc": "2026-12-08 12:15:19 UTC",
+      "scope": "Rerun only the completed rules-refresh job for real sparse-clone main pulls.",
+      "actual_public_pull_deadline_utc": "2026-12-08T12:37:22.674922Z",
+      "actual_pull_completed": false,
+      "accepted": true,
+      "response": {
+        "success": true
+      }
+    },
+    "new_execution": null,
+    "actual_pull_deadline": "2026-12-08T12:37:22.674922Z"
+  },
+  "status": "New current force/energy values are iteration readings, not accepted static peaks. Original2e-5 stationarity and2% comparison gates remain."
+}

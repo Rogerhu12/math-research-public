@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
+  "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "--request-sha256",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

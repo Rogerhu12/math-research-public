@@ -44,6 +44,10 @@ def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", me
 
 
 def main():
+    import os
+    if os.environ.get("CASE") == "rules-refresh":
+        print("rules-refresh: no numerical archive restoration requested")
+        return
     base = Path(__file__).resolve().parents[1]
     print("Original completed optimizer diagnostics:", restore(base))
     print("Original first-level contact cycles:",

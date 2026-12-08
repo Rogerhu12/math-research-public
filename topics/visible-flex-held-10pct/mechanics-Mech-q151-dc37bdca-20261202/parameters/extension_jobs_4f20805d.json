@@ -1,15 +1,25 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 474,
+  "batch": 476,
   "jobs": [
     {
-      "name": "H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
-      "script": "contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+      "name": "rules-refresh",
+      "script": "rules_pull_private_sparse_index_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
-        "--plan-sha256",
-        "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429",
+        "--work",
+        "{grid}/rules-checkout",
+        "--out",
+        "{out}/rules.json"
+      ]
+    },
+    {
+      "name": "H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
+      "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+        "--request-sha256",
+        "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -22,34 +32,6 @@
         "270",
         "--kernel-cache-mib",
         "0"
-      ]
-    },
-    {
-      "name": "read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient",
-      "script": "read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
-        "--plan-sha256",
-        "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation",
-      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_fixed_sync_return310_after_the_464_six_step_fine_gram_continuation_4f20805d.json",
-        "--plan-sha256",
-        "7320fc126a1e8dbec6b2881973b67d0c3e33b4f55678b47135fa835b0d18d315",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
       ]
     }
   ]
