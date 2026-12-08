@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-cubic-residue-at-every-original-pole-and-only-one-retained-minus-occurrence**（已证明）：[完整证明](results/R2119-one-cubic-residue-at-every-original-pole-and-only-one-retained-minus-occurrence.md)。原非整J=A/H的分子为有号整数立方，任原层积P及真正全局幂最大指数m|P，所有n|m在每个真极点r强制：n≡1(6)则e_n是cube，n≡5(6)则2e_n是cube；e_n保留所有own-p公共因子的完整v_p(n)。故只要一个极点的2非cube，全部p≡2(3)的剩余指数总计Ω(m_−)≤1；唯一可剩p必须p|A且2p在每个真极点皆cube，所有plus前缀根也在同一p处=1。0<J<1728时m=P/b；实二次域则准确m=gcd(P/b,t)保留同一个norm-one单位指数。无大小、极点数、分母或不同K限制；仍不排b=P，也不证明必有非cube2极点。
+
 - **R2119-seven-marked-original-primes-for-every-cubic-three-line-field**（已证明）：[完整证明](results/R2119-seven-marked-original-primes-for-every-cubic-three-line-field.md)。任原非CM J=t³及有号平方自由c，若[J−1728]=[c∏_{j≤m}p_j]、1≤m≤7、原p_j≡2(3)，则标记总乘积≪(2+|c|)^A；无比较大小、三线域、类数或分母条件。真实F判别式整除24∏_{q|c,q≡1(3)}q；变化h(F)>1以P_F≪d^25直接排，七个固定非Gaussian h1域以共同非平凡ν⁶给2√e·G≤1。所有实际行的非零XOR约束及两支整数盒证书闭合余下5+2、6+1。固定c且至少一标记再给有限J和所有原层的定性界；此处未把Faltings有限性误写为全层积的统一poly(c)。
 
 - **R2119-the-moving-four-line-field-and-the-true-linear-shifted-support**（已证明）：[完整证明](results/R2119-the-moving-four-line-field-and-the-true-linear-shifted-support.md)。原J=t³真实四线域F=Q√−3(t²+12t+144)、d=|discF|可变化。d≤log^B(3P_K)时每K≠F有P_K≪_B(1+V)^(1/4−σ)，h(F)>1连同F全覆盖；d≤L^η窗口只可能漏同一个奇Page字符χ_F。给出非主理想逐类Burgess及τ=λ_Kω在T处真实惯性消去，并以单侧L′/L下界避免误漏偶字符χ_Fχ_−3。精确V=V_-rad_{≥5}(d)，V_-是真线性分子A−12B的正奇支持。固定[c∏m原p_i≡2(3)]、m≤6任意大小，或h(F)>1且m≤8，推出有限J及所有原层有界；非Gaussian h=1由实际own-p四阶有限字符与common ν⁶闭合。没有任意d/V的绝对界，固定c有限性不给有效高度。

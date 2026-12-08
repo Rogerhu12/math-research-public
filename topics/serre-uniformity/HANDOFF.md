@@ -25,3 +25,13 @@ root完整核对6760字符附录，特别嵌套比值的同域根、负地(n−1
 本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：poleminus
+
+**R2119-one-cubic-residue-at-every-original-pole-and-only-one-retained-minus-occurrence**（已证明）：[完整证明](results/R2119-one-cubic-residue-at-every-original-pole-and-only-one-retained-minus-occurrence.md)。原非整J=A/H的分子为有号整数立方，任原层积P及真正全局幂最大指数m|P，所有n|m在每个真极点r强制：n≡1(6)则e_n是cube，n≡5(6)则2e_n是cube；e_n保留所有own-p公共因子的完整v_p(n)。故只要一个极点的2非cube，全部p≡2(3)的剩余指数总计Ω(m_−)≤1；唯一可剩p必须p|A且2p在每个真极点皆cube，所有plus前缀根也在同一p处=1。0<J<1728时m=P/b；实二次域则准确m=gcd(P/b,t)保留同一个norm-one单位指数。无大小、极点数、分母或不同K限制；仍不排b=P，也不证明必有非cube2极点。
+
+root全文核对9361字符源稿：c与432消去、2/3处几何和非零、[Q_n]=[e_n]和[2c−a]=[4e_n]及LTE在二次 ramification 全计。两不同minus p<s时原z_ps在p剩余阶≤p+1<s，确保e_ps必含p，结合n=1(6)同时排两层；没有误用Q_n为cube的coprime特例。实域单位指数的独立性与ordinary class顺序逐项核对。
+
+本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
