@@ -1,5 +1,5 @@
 {
-  "entry": "confirmed_local_charts.py",
+  "entry": "short_release.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -365,28 +365,40 @@
       "topics/visible-flex-new-mechanism/computations/r940-selected-world-for-the-independent-physical-and-material-torus-corrections-20261208.json",
       "e1ab05baee83fa44c5e56af39f8e3e5717bc6200"
     ],
+    "shared_periods.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_the_two_common_marked_periods_of_the_actual_torus_in_the_physical_return_while_fixing_only_the_common_area_scale.py",
+      "98af77e1a6e47d23eea774cb233952e7eafd7d79"
+    ],
+    "released_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_transport_two_free_shared_period_coordinates_and_a_free_initial_diameter_through_the_complete_physical_metric_and_contact_constraints.py",
+      "3b5c794558485499ef9899e5e6ab4566cf8a9666"
+    ],
     "material_parent.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_selected_projected_cartesian_torus_with_its_own_material_map_and_its_saved_common_tensor.py",
       "8db0ae1ea7ec734e9899290e494d81210957aa05"
     ],
-    "local_monotone.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compose_periodic_coordinate_splines_with_one_sided_exact_control_difference_bounds_and_the_actual_material_witnesses_fixed.py",
-      "2b7a0e5961c4bb8b89956b0b137af686d1ee1b79"
+    "local_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_returned_torus_in_periodic_local_cartesian_fields_at_its_limiting_material_sites.py",
+      "d33b5d59089ad6ce135288a599013d007ea482c0"
     ],
-    "local_metric_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_exact_metric_eigenvectors_with_local_monotone_material_coordinates_on_an_actual_moving_torus.py",
-      "0f20024c6c11fbbf8df113857724f2bb46ec18f2"
+    "transverse_symbol.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_two_time_normal_metric_symbol_at_actual_asymptotic_rays_of_the_registered_whole_torus.py",
+      "b0338f4ff454064c5a63193220ea20d1003b0a9a"
     ],
-    "confirmed_local_charts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_locally_monotone_material_maps_to_a_retained_physically_feasible_projected_torus_and_validate_each_accepted_step_on_the_actual_world.py",
-      "d6fc090a1dc18e4eda0187da8979f01931cb515d"
+    "released_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_optimize_the_actual_shared_marked_periods_initial_diameter_and_local_world_coordinates_against_the_whole_material_spectrum_and_harmonic_measure.py",
+      "f2e245c27c086eea2185df59fbd3d7a3a6871248"
+    ],
+    "short_release.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_saved_free_period_and_initial_diameter_direction_inside_the_true_curvature_window_before_changing_its_material_coordinates.py",
+      "9ca2b1e4bc22ebb9a2cc097d8624bd2593e37f34"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Independent locally monotone two-coordinate correction of the returned physical torus with its full marked motion",
+  "subject": "Only new dyadic physical amplitudes of the archived free marked period and initial diameter direction",
   "additional_previous": [
     [
       16179384245,
@@ -415,6 +427,10 @@
     [
       16202829328,
       "e822456b805209c4e36b6c40d61c1af073a1957531247cfc47c0a56da9e202cd"
+    ],
+    [
+      16212327939,
+      "bbfb448ffc1a7242abf5f9ba20853a7f450ed471834edc6a88bd364bdcd12002"
     ]
   ],
   "restore_members": [
@@ -431,6 +447,10 @@
     "positive-material-map-after-the-returned-three-mode-physical-step.npz",
     "coupled-real-cartesian-and-positive-material-torus-controls.npz",
     "full-cartesian-and-material-step-3.npz",
-    "short-harmonic-character-bank-of-the-returned-cartesian-images.npz"
+    "short-harmonic-character-bank-of-the-returned-cartesian-images.npz",
+    "accepted-linear-model-of-released-periods-and-diameter.npz",
+    "free-common-period-physical-candidate-0.npz",
+    "free-common-period-physical-candidate-1.npz",
+    "true-released-shape-diameter-and-full-primal-results.json"
   ]
 }
