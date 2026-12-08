@@ -1,0 +1,59 @@
+{
+  "attempt": "1",
+  "case": "H080-soft-free-275-resume-470-current-field-and-2112-joint-trial-tiles",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+      "--plan-sha256",
+      "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "2",
+      "--kernel-cache-mib",
+      "14000",
+      "--resume",
+      "{task}/results/runs/48046382703/extension-1-read-H080-soft-free-265-and-275-after-the-462-current-field-continuations/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "--resume-sha256",
+      "4eb807f37485ea844b39b69ccb8e86607b2c5c491b6c2db0842337ae059a06c0"
+    ],
+    "name": "H080-soft-free-275-resume-470-current-field-and-2112-joint-trial-tiles",
+    "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1776, "sha256": "966b2867e4a77ae517e302868c702f92f4dba5055626fcf5bbe6711a5580d78f"},
+    "failure_neighbor.json": {"bytes": 5193, "sha256": "cc58c852dcaa036b67231a3abd2316120d376ee7a4bfabdb44fcbf32059de0df"},
+    "neighboring_fine_and_coarse_grip_response.json": {"bytes": 18006, "sha256": "5e05cbe8e9337e2f7937e3ca16894b6b8deb84bec8ba8ccefb6f1bd62830cc91"},
+    "peak_field/fine_trials.jsonl": {"bytes": 1288, "sha256": "f60df31a2d0ed04bd2fd73eb1cb92228247bda223a894ad3b8bc41208f328ab4"},
+    "peak_field/joint_trials_0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38/actual_tiles.npz": {"bytes": 121734, "npy_raw_payload_sha256": {"G.npy": "ae066a6570cd65a4451634149eb46f4ecb44c972ae8f97b129706f88cc8db238", "U.npy": "6df748f3c836954cff40f8da64a05fc20fb57df0945c61d0cc45deb249cc6c41", "area.npy": "59104be6182e2e99157af805577adddcf092def53e45722f89b1b811f8799499", "hi.npy": "87adad14902822a1f4d99f141499956d23ab2c1a4646011016a0df2cbb0bd795", "lo.npy": "c62b6c99b83206dd35bc98927c6ed4724f1f95318e7b0eedf4d613c6edcf5b97", "metadata.npy": "8104980999de3ee6a35960c806622578c0d631468ef61ea956702959de4c989a", "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"}, "sha256": "944d7d603ae1fc534f8bfc4eef48234085f8114acacf369bae6191d6e8618a07"},
+    "peak_field/joint_trials_0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38/candidates.npz": {"bytes": 78075, "npy_raw_payload_sha256": {"metadata.npy": "f551b76db3518e3ee43303a7dd882ebcb086085ea8f64f8633a3b35fd76eaecf", "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1", "vectors.npy": "069d4eb805e51703ad0bd1ab5744204ed42c7d74030ac60a2426cb0c6261ebf0"}, "sha256": "75244ef209b33e28b9e71fbfa0a6cefa01df3fde93958ee264725e7e6bb3311a"},
+    "peak_field/joint_trials_bdbab22f3c4be68a8fa8e108685c3de3b88e91ff12275abf84230a94e15c39ea/actual_tiles.npz": {"bytes": 121700, "npy_raw_payload_sha256": {"G.npy": "22d06e48c4b6a0f9e45cda87a7288ba7dc7b1220d07f2eff140a64d4f15a4401", "U.npy": "cca2914af3d359c0b23efc3b4d3e7bf96014704672bd1e4130aeb36344d0a1de", "area.npy": "199fc1b5bbebe94abc30af2cbc9fcd56068f99d6f87eee0e35209874822ee872", "hi.npy": "fbbb5b8abd0b78ae6c73071b0660991505beda463cae7e9123a031a0c40cd92c", "lo.npy": "40e0497db67bb4cfde2ad85bf4335abfb979618d81faa49856c4c79c5b7cb461", "metadata.npy": "e61fe52de4a08db57a4c56cab373d04926b72f5f31c6e5681cdf59fe0c1c74f9", "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"}, "sha256": "beb07ffdce85ec0b6545b768530ee9f166e5cf2cfb3e025ce7b0df5310f1f6fa"},
+    "peak_field/joint_trials_bdbab22f3c4be68a8fa8e108685c3de3b88e91ff12275abf84230a94e15c39ea/candidates.npz": {"bytes": 78107, "npy_raw_payload_sha256": {"metadata.npy": "dd908cdc438b7b3ad07564a020322b31af290d24ccd333d85c9124bb6e8e0d3e", "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1", "vectors.npy": "0cf15eb0a5e9df5515bf975b7237a6a7dd54ebeb53cb9830410f9d22975ef0a5"}, "sha256": "ddac5dc33a0e20eab319792baebbe483f7098b1cc85fcd5c56e4af34a4d375db"},
+    "peak_field/progress.json": {"bytes": 11323, "sha256": "e0f6428bc9fd04de1e09dade91a6b63895b63c2308b6d68a9f97e12b5c6c7e3c"},
+    "peak_field/saved_g5_0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38.npz": {"bytes": 24602, "npy_raw_payload_sha256": {"gradient.npy": "6c217ac5a9e8fee7443aaf610ecb8b062a631556e1057376e67a280131a4193e", "metadata.npy": "e357569f8ed63841e3a0769e304c926414b73f201e5952b27b788ce2d2a87424"}, "sha256": "8a3991cd897a27552071e8d3eabd27c85dc95a84bc7583678784e375b2818f93"},
+    "peak_field/states/477166a1adffaccacbc9ded6f2f59ab4ec86cc38a967dfa22be38085eed7f2f3.npz": {"bytes": 28595, "npy_raw_payload_sha256": {"d.npy": "b3e770fbb0b95896ce7f2f8d5996f126c5576122cdacba58839aee92a3a15127", "metadata.npy": "a7d7048c5017f4d3a3e0c6a7e470c0897302efc9488bb7b7959c7a157bb98b91", "x.npy": "0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38"}, "sha256": "477166a1adffaccacbc9ded6f2f59ab4ec86cc38a967dfa22be38085eed7f2f3"},
+    "peak_field/states/d005a458a3460ca4dc18cba74b722cc55822f54283fde64784176328fe4c7aed.npz": {"bytes": 28569, "npy_raw_payload_sha256": {"d.npy": "51300fbe9681d64156921de2634ee0310812a16d965749903e5c89b481b1ee00", "metadata.npy": "a5a24a83b5485d087209bb0064115785567a980f5f4cb9b958a0baa8b26f32c2", "x.npy": "9c2e42729cdeee6ddb78e66b16ad7811ed4020aa1ba37ac0011fceefd5792172"}, "sha256": "d005a458a3460ca4dc18cba74b722cc55822f54283fde64784176328fe4c7aed"},
+    "registered_blob_prefetch.json": {"bytes": 25307, "sha256": "6d45e03228f370fe57d217bb1637215ca30bf4aebf50d2caf4ce7cfb18858586"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "7b764fa8f95e6d4f776c7a92a0d4a76875cb64f3e6374e74c84449b1c2a77fd8"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "7d7b24fd980ed14467fe9120bb104e4185c009da8bc58f5bafe308a1cd3c82ea",
+  "run_id": "48054588628",
+  "script_sha256": "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875"
+}
