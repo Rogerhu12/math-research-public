@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1406，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1410，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
@@ -21,7 +21,15 @@ R1403 已从实际五进旧型求得第二条分子：同一 \(u,A,B,h\) 下使�
 
 R1405 在全部 27 项上给出的混合首位只读同一个 \(D'\) 原首位。交换三进投影所见的两对秩零中央贡献在权零相消。这些秩零贡献单独非零，权零的相消仍然容许原导数为零。[二元比较及完整投影](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
 
-R1406 已为 \(C=E_{225}\) 同时付出有理秩二、原 \(2,3,5\) 处旧特征与通常 Selmer 控制。对 \(p\equiv11\bmod12\) 的充分大素数，最短联合条件现在是上述两个原系数与 \(a_{225}^{(p+1)}(0)/p\) 三者至少一个模 \(p\) 非零。\(a_{225}\) 的原次数为 90。\(D\times E_{324}\) 的完整 27 点迹在两个坐标轴分别给出 \(h_{-200}(\delta z)\)、\(a_{225}(2z)\) 乘已知非零参考，均归于同一 360 度物理截面。此次比较扩大了可用的固定曲线族。还没有证明三者在无穷多个素数处不能同时为零。[R1406 全文](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md) · [54 曲线的秩与中央值证书](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)
+R1406 已为 \(C=E_{225}\) 同时付出有理秩二、原 \(2,3,5\) 处旧特征与通常 Selmer 控制。在已同时建立三行判据的充分大素数 \(p\equiv11\bmod12\) 上，最短联合条件是上述两个原系数与 \(a_{225}^{(p+1)}(0)/p\) 三者至少一个模 \(p\) 非零。\(a_{225}\) 的原次数为 90。\(D\times E_{324}\) 的完整 27 点迹在两个坐标轴分别给出 \(h_{-200}(\delta z)\)、\(a_{225}(2z)\) 乘已知非零参考，均归于同一 360 度物理截面。此次比较扩大了可用的固定曲线族。还没有证明三者在无穷多个素数处不能同时为零。[R1406 全文](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md) · [54 曲线的秩与中央值证书](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)
+
+## 当前最短的两行检验
+
+\(D'\) 与 \(C\) 的原 360 度截面现对**所有充分大的惰素**有同一充分条件。令 \(s_A=-27a_{225}(2z)/64,\ s_B=h_{-200}(\sqrt{-3}\,z)\)。证明在无穷多个惰素 \(p\) 上， \((s_A^{(p+1)}(0)/p,\ s_B^{(p+1)}(0)/p)\) 模 \(p\) 非零，即完成固定二元组的目标。R1407 等价地把这一位落实于两条整 Serre 类，分别在两个固定三挠点对 \(1,x\) 取总留数。其和在二重覆盖上的余项全部由 (5e) 给出，仍缺无穷多个素数处这些剩余系数的非零。两类之和为零的素数还可以检验每个单独类。[全六倍权的原比较](notes/2026-12-08-the-same-scalar-five-theta-rows-in-all-angular-weights-divisible-by-six.md) · [两原 Serre 类，式 (4)–(6)](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)
+
+R1410 也允许首位以上的消去。若无穷多个相应惰素上某个原 \(\sum_{\ell\ge1}\lambda_\ell g_\ell\) 非零，则相应通常主部有限。已知每个指数子列都有无穷多个单位，且每列的代价恰为 \(\ell+v_p((\ell-1)!)\)。缺口是同一物理位的加权总和。固定 Euler 原函数的平凡角精确检测这个总和，非平凡角则已经固定了整个原函数的半径。因而由首导消失所得的平凡角延拓，尚未构成在几乎所有素数处延拓的同一固定截面。[整角商](results/R1408-the-integral-angular-quotients-of-the-two-original-supersingular-theta-sections.md) · [Newton 展开](results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md) · [固定原函数](notes/2026-12-08-a-fixed-euler-primitive-for-the-original-mellin-derivative-and-its-full-local-radius.md)
+
+在普通分裂处，R1409 的 156 个同轨简单非挠点和逐父单元的精确估值保留了 \(s_A,s_B\) 本身。原 \(\log_p x\) 总矩还含所有标签的质量。要用这条路线，须在无穷素数处排除同阶贡献的总相消。[两套原质量的完整积分](results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md)
 
 ## 已确立的边界
 
