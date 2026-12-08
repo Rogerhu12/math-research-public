@@ -120,3 +120,11 @@ root原生部分克隆恢复至/tmp/e68-root-0031；00:39:08.377241Z实际pull -
 R592两曲率标签正文已正式441787d6a435ce73de7c808149f143d9ff1231ac（源4a43b9b6、收据0ff2ab0f）。原生部分克隆的blob物化在网络授权等待后取消，保留本地两小源文件并用根§8允许的小文本普通Contents端点完成推送；未将未成功操作记作pull。matching b30a6332已有完整4119元连续双序界，续两总惯量/4×4定向分解。
 
 2026-12-08 UTC. The read-only `.github/workflows/exact-nearby-e68-r590-directional-injection.yml` prices the signed regularized R590 injection on both full circles for the existing material-transport trial. It uses the P46 differentiated scalar and actual aligned metric.
+
+## 2026-12-08 01:48 UTC — R593完整P46两帽及R594全高反馈
+
+2af0a6ae/b84bd7e6给当前47旋转根新whole positive envelope、两新positive collars、原始根四jet及新labels的全帽，J2^42/46和<.017336910/.006880150；未把旧P24几何当新场。进一步仅用确含当前的原scalar metric/root箱，配新ψ解析带.00384893/1.671重价16阶Bell与全部640闭index格、378候选区间，九低cut及H2^42全部双向混块已源92337640/短receipt05994c84。正/径因式开方，moment/principal在真Q160 sqrt(HL)，angular两个cross保留。新root-symbol f71d6508用R592正实部的Cayley圆盘证复势门并逐窗核原root包含性，无重复producer。
+
+global ca994a06合全部负波/真帽/两向中转已把同P46高逆闭为4.979874，有限36,657。完整材料H1范数不能直接定义内部root法向迹；下一真接口使用方程和Green提升定义共法与双端Cauchy配对。matching仍在另P24锚做4119全continuous两序界和7个未定惯量方向；amplitude matched原cut试场的47残量已90f7b3c6压到7.403880e−19，正付Jac和相位/Cauchy反馈。当前尚无完整非线性闭族，不停止。
+
+最新实际pull/规则与容量见HANDOFF及read ledger；host持续502时用可用V8推进、普通API补小文本。所有完成的物理生产计算均只消费保留输入；仅纯规则/目录metadata任务为新main重读。
