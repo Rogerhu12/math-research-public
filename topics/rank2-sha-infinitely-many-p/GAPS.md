@@ -4,6 +4,16 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 高斯固定曲线已识别原圆分首导出，跨素数非零待证（截至 R1347）
+
+令 $E:y^2=x^3-34^2x$。对每个充分大且完全分裂于 $\mathbf Q(i,\sqrt[4]{34/3})$ 的素数 $p$，在两条原 CM 分支的权一交点保留圆分变量 $t$。秩二分量的原全局 Beilinson–Flach 类为 $Z_+^E=k_+U L_{C_3} z_E$，其中 $k_+U L_{C_3}$ 在增广处可逆；对侧分量为 $Z_-^{C_3}=k_-U L_Ez_{C_3}$。两条遗漏分量全恒零。若通常有理 Selmer 维数为 $s$，原 $z_E$ 至少含 $t^{s-1}$，$L_E$ 至少含 $t^s$。这确定了全局四个底类均为零以及首导出的目标空间：唯一需要证非零的是
+$$
+ d_p=(Z_+^E/t)(0)\in\mathbf Q_p\langle(-2,48),(-16,120)\rangle .
+$$
+$d_p\ne0$ 迫使 $s=2$，由已知两个独立点推出整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。主目标仍需证明这个原类在无穷多个不同素数处非零，或在另一固定秩至少二曲线上取得同样的通常结论。其余两普通分支在共同整 Ohta 基中只给 $\pm i\,d_p$。两个邻近权二的真正 Teichmüller 单位已非零，这还没有给出权一 $d_p$ 的非零。[权二单位](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)；[四支整格](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)；[原首导出的全局比较与通常 Selmer 界](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
+
+固定立方包已加入第二条秩二候选及其完整五进局部投影；原第一壳 Frobenius 的完整迹给出 Heegner 比的精确积分阶判据。它们没有给出无穷多个素数上的指定首导数非零。[立方包与局部投影](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)；[第一壳与积分阶](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
+
 ## 同一条立方曲线的全素数判据与高斯曲线的新输入（2026-12-08）
 
 固定 $E:y^2=x^3-648$，它与 $E_{24}$ 有有理三同源。对每个充分大的好素数 $p$，取两张固定模参数映射的原 Heegner 点，保留它们不同的旧特征，并运输到同一条秩一参考曲线 $A:y^2=x^3-72$。两者的反圆分群环之比在增广点给出 $F_p(t)$。惰素用奇数层点格，分裂素用普通稳定化，异常普通素数也在范围内。算术结论为
