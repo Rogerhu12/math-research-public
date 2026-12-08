@@ -135,6 +135,8 @@ class Atlas:
         K=abs(mean)+np.sqrt(np.maximum(0.,mean**2-gauss))
         d=9.267050948742597;rw=d/10
         sup=((W[:,0]-rw*normal)*normal)@np.array([1.,.116,4.])
+        if getattr(self,'observer',None) is not None:
+            self.observer(kind,x,t,W[:,0],Xs,Xt)
         margins=[float(np.min(1/rw-K)),float(np.min(sup-.005)),float(np.min(d-2*np.linalg.norm(W[:,0],axis=1)))]
         return B,ar,margins
 
