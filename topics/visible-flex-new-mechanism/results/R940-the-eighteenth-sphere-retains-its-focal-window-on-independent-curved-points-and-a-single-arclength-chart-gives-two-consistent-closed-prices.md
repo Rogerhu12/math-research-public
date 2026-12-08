@@ -2,7 +2,7 @@
 
 All nine station sets evaluate the same frozen physical carrier after the four additional world maps. The diameter parameter is $d=9.287864570762085$. Their joint finite interval is $[9.285656239596852,9.289419611957761]$ for the center-symmetric diameter, the actual principal curvatures and the normal support with the single matrix $\operatorname{diag}(1,.116,4)$. The [independent focal violation on the fourteenth shape](R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md) is absent at the matching locations on this later shape.
 
-| Eighteenth world station set | Count | Minimum observed $10/d-\max|\kappa|$ |
+| Eighteenth world station set | Count | Minimum observed $10/d-\kappa_{\max}^{\mathrm{abs}}$ |
 |---|---:|---:|
 | Original coarse physical set | 127,872 | .0001932852 |
 | Original fine physical set | 455,424 | .0001802343 |
