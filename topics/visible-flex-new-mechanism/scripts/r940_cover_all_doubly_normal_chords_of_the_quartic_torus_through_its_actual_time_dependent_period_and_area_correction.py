@@ -118,7 +118,7 @@ def setup_data():
 def main():
     n=setup_data()
     helper=pairs.EXTRA[pairs.EXTRA.index('struct SpatialBounds'):pairs.EXTRA.index('bool near_pair(')]
-    tiles=inject.BODY[:inject.BODY.index('ofstream leftover;')]
+    tiles=inject.BODY[:inject.BODY.index('ofstream leftover;')].replace('long long localok,boxok,unresolved_hits,nodes,fines;double worldbound;','')
     clock=cf.EXTRA[cf.EXTRA.index('M3 localmat'):cf.EXTRA.index('void divide_domain(')]
     Path('truepairs.cpp').write_text(quarticarea.prefix()+helper+tiles+clock+EXTRA)
     subprocess.run(['g++','-O3','-std=c++17','-ffp-contract=off','-fno-fast-math','truepairs.cpp','-o','truepairs'],check=True)
