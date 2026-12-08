@@ -369,3 +369,5 @@
 - [实际径面积定义与4个相关R²端点均已封闭](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)。16896盒真Af∈(75.81400120,75.81400227)，正式靶配弱座仍严排reach≥.125。
 
 - [逐坐标周期样条的真锚与全时正行列式](results/R940-sequential-periodic-material-spline-maps-preserve-both-witnesses-with-rational-one-sided-derivative-bounds.md) 由一阶相邻控制差给出逐纤维证书，允许任意横剪；完整三Gram仍须在实际图上重价。
+
+- [在真实法向平行体上构造跨原结点的全局C²材料图](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)，同像、同面积、同reach，任固定有限材标的世界位置与一阶导保持；原法向图仅保证全域C¹。
