@@ -99,23 +99,37 @@ class BroadCarrier:
         vs=np.broadcast_to(z[:,0],(len(yh),na))
         cyl=np.stack((vs.real,np.broadcast_to(yh[:,None],vs.shape),vs.imag),axis=-1)
         tt=np.unique(np.r_[np.linspace(0,1,nr+1),np.linspace(0,delta,nr//4+1),np.linspace(1-delta,1,nr//4+1)])
-        blocks=[];nodes=[]
+        tt=tt[np.r_[True,np.diff(tt)>1e-11]]
+        # Sample each actual ring at equal world arclength. The original s is retained at every node.
+        nref=max(24576,64*na);sr=np.linspace(0,self.waist.period,nref+1)
+        Zg,Ng=self.waist.waist_complex(sr);nn=Ng[:,0];base=Zg[:,0]-R*nn
+        he=np.hypot(eta*nn.real,nn.imag);ee=(eta**2*nn.real+1j*nn.imag)/he
+        sf=base.real*nn.real+base.imag*nn.imag
+        blocks=[];nodes=[];registered=[]
         for tv in tt:
-            w,no=self.field(s,np.full(na,tv));blocks.append(w);nodes.append(no)
+            av,yv=meridian(np.asarray(tv),self.L);fw,fp,_,_=expansion(yv[0])
+            hh=yv[1]*nn;ny=-av[1]*sf-fp*yv[1]*he
+            length=np.hypot(abs(hh),ny)
+            hh=av[0]*base+fw*ee+R*hh/length;yy=yv[0]+R*ny/length
+            edge=np.hypot(abs(np.diff(hh)),np.diff(yy));arc=np.r_[0.,np.cumsum(edge)]
+            st=np.interp(np.arange(na)/na*arc[-1],arc,sr)
+            w,no=self.field(st,np.full(na,tv));blocks.append(w);nodes.append(no);registered.append(st)
         W=np.stack(blocks);N=np.stack(nodes)
-        P=W[:,:,0];rings=np.concatenate((cyl,P))
+        P=W[:,:,0];rings=np.concatenate((cyl,P));w=expansion(H+self.L)[0];rim=P[-1][:,[0,2]]
+        # A concentric planar annulus uses every inherited material boundary node exactly once.
+        caprows=max(12,na//30);fractions=np.arange(caprows-1,0,-1)/caprows
+        xx=fractions[:,None]*rim[None,:,0];zz=fractions[:,None]*rim[None,:,1]
+        yy=np.full_like(xx,H+self.L+R);inside=np.stack((xx,yy,zz),axis=-1)
+        rings=np.concatenate((rings,inside))
         ix=np.arange(rings.shape[0]*na).reshape(-1,na)
         a=ix[:-1];b=np.roll(a,-1,axis=1);d=ix[1:];c=np.roll(d,-1,axis=1)
-        faces=[np.stack((a,b,c),-1).reshape(-1,3),np.stack((a,c,d),-1).reshape(-1,3)]
-        w=expansion(H+self.L)[0];rim=P[-1][:,[0,2]]/[eta*w,w]
-        seed=np.arange(-1.,1.01,2/(na//4));I,J=np.meshgrid(seed,seed)
-        inner=np.stack((I.ravel(),J.ravel()),axis=-1);norm=np.linalg.norm(inner,axis=1)
-        inner=inner[(norm<1-2/na)&(norm>1.e-4)]
-        inner=np.vstack((inner,[0.,0.]));plane=np.vstack((rim,inner));tri=Delaunay(plane).simplices
-        remap=np.r_[ix[-1],np.arange(len(rings)*na,len(rings)*na+len(inner))]
-        faces.append(remap[tri]);xy=inner*[eta*w,w];top=np.column_stack((xy[:,0],np.full(len(inner),H+self.L+R),xy[:,1]))
-        V=np.vstack((rings.reshape(-1,3),top));F=np.concatenate(faces)
+        faces=[np.stack((a,b,c),-1).reshape(-1,3),np.stack((a,c,d),-1).reshape(-1,3),
+               np.stack((ix[-1],np.roll(ix[-1],-1),np.full(na,rings.shape[0]*na)),axis=-1)]
+        pole=np.array([0.,H+self.L+R,0.]);top=np.vstack((inside.reshape(-1,3),pole))
+        V=np.vstack((rings.reshape(-1,3),pole));F=np.concatenate(faces)
+        if len(F)!=2*len(V)-2-na:raise ArithmeticError('hemisphere Euler count')
         u,gn,ar,rep=solve(V,F,na);levels,left,right,price=integrate(V,F,u,gn,ar);rep.update(price)
+        if abs(rep['outer_flux']-2*np.pi)>1e-5 or rep['linear_residual']>1e-5:raise ArithmeticError(('unreliable physical Green field',rep))
         T=W[:,:,1:3];G=T@T.swapaxes(-1,-2);K=np.empty_like(G)
         for j,(i,k) in enumerate(((0,0),(0,1),(1,1))):
             K[:,:,i,k]=K[:,:,k,i]=np.sum(W[:,:,3+j]*N,axis=-1)
@@ -126,7 +140,7 @@ class BroadCarrier:
         print('BROAD_TRUE_COMPLETE_HEMISPHERE',json.dumps(rep,allow_nan=False),flush=True)
         np.savez_compressed(out/f'broad-complete-green-and-material-{slot}.npz',V=V,F=F,green=u,levels=levels,
              coarea_left=left,coarea_right=right,s=s,t=tt,wall_y=yh,wall_waist_six=z,ring_six=W,
-             outward=N,upper_plane_cartesian_vertices=top,regular_plane_two_jets=np.array([[0,H+self.L+R,0],[1,0,0],[0,0,1],[0,0,0],[0,0,0],[0,0,0]]),
+             material_s_on_each_ring=np.stack(registered),outward=N,upper_plane_cartesian_vertices=top,regular_plane_two_jets=np.array([[0,H+self.L+R,0],[1,0,0],[0,0,1],[0,0,0],[0,0,0],[0,0,0]]),
              lower_reflection=np.array([1.,-1.,1.]),report=json.dumps(rep))
         return rep
 
