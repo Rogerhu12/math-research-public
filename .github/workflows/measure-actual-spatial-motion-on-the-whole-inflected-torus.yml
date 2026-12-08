@@ -1,0 +1,42 @@
+name: Normalize complete closed torus bending by physical displacement and test quadratic corrections
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/measure-actual-spatial-motion-on-the-whole-inflected-torus.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  whole_torus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_normalize_the_actual_whole_torus_bending_operator_by_spatial_work_and_test_true_quadratic_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_doubly_periodic_linear_gauss_codazzi_equations_and_both_spatial_holonomies_of_the_inflected_tube.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_soft_nonround_normal_sections_with_exact_equal_material_perimeters_on_scaled_inflected_spines.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_a_closed_inflected_asymptotic_spine_with_a_common_transverse_curvature_jet_and_true_periodic_physical_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_two_complete_torus_families_around_the_closed_inflected_asymptotic_line_with_soft_periodic_transverse_curvature.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python scripts/r940_normalize_the_actual_whole_torus_bending_operator_by_spatial_work_and_test_true_quadratic_corrections.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-physical-torus-work-and-quadratic-recovery
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/fixed-torus-physical-rayleigh-and-actual-quadratic-price.json
+            topics/visible-flex-new-mechanism/actual-physical-torus-velocities-accelerations-and-six-period-coefficients.npz
