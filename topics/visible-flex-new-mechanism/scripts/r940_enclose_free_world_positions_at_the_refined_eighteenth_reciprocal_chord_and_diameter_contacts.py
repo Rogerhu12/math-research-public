@@ -34,6 +34,15 @@ def sign(x):
     if x==0:return 0
     raise ValueError('undetermined sign of a sampled component')
 
+def natpow(x,n):
+    result=O
+    for j in range(n):result*=x
+    return result
+
+def finite(x,where):
+    if not x.is_finite():raise ArithmeticError((where,str(x)))
+    return x
+
 def exp_series(b):
     y=[b[0].exp()]
     for j in range(1,len(b)):
@@ -60,14 +69,16 @@ class Nominal:
         self.N=128;self.m=10;self.pref=[acb(0)]
         for i in range(self.N):
             a=self.half*i/self.N;b=self.half*(i+1)/self.N
-            self.pref.append(self.pref[-1]+self.strong_integral(a,b))
+            self.pref.append(finite(self.pref[-1]+self.strong_integral(a,b),('strong Taylor',i)))
+        print('ENCLOSED_STRONG_ARC',self.pref[-1],flush=True)
         xi,th=self.transition(self.pref[-1],self.half)
+        finite(xi,'final transition position');finite(th,'final transition angle')
         length=self.quarter-self.half-arb(3)/25
         xi+=300*((I*(th+length/300)).exp()-(I*th).exp())
         self.A=-xi.real
 
     def theta_coeff(self,a,L):
-        return [sum((self.poly[k]*math.comb(k,j)*a**(k-j) for k in range(j,len(self.poly))),Z) for j in range(L+1)]
+        return [sum((self.poly[k]*math.comb(k,j)*natpow(a,k-j) for k in range(j,len(self.poly))),Z) for j in range(L+1)]
     def strong_integral(self,a,b):
         h=b-a;B=hull(a.lower(),b.upper());m=self.m
         c=exp_series([I*x for x in self.theta_coeff(a,m-1)])
@@ -101,9 +112,10 @@ class Nominal:
             def phase(theta,kk):
                 return [I*theta]+[I*kk[j-1]/j for j in range(1,m+1)]
             e=exp_series(phase(th,ka))[:m]
-            bound=exp_series(phase(hull(th.lower(),(th+h*delta).upper()),kb))[m]
+            bound=finite(exp_series(phase(hull(th.lower(),(th+h*delta).upper()),kb))[m],("transition exp remainder",i,th,kb[m],box))
             pos+=delta*I*(integral_coeff(e,h)+h**(m+1)*bound/(m+1))
             th+=integral_coeff(ka[:m],h)+h**(m+1)*kb[m]/(m+1)
+            finite(th,("transition angle",i,ka[0],kb[0],kb[m]));finite(pos,("transition position",i,bound))
         return tail(pos,th,delta*low,O/300)
 
     def curve(self,s):
