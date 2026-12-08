@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [实际第16步](notes/2026-12-08-five-moving-contact-steps-reduce-the-actual-torus-pair-log-below-point-four-and-reveal-two-finer-rolling-deficits.md) 967bbb60，原系数恢复后5步使66时全对log .527137→.399767。独113×216×60为.398374，宏3.272403、D初9.499006/末12.883573、κ1.052531；两细球分别穿6.00e−8/1.01e−7。连续修正物的全管与固定g仍欠。 [同轮前父三网Hodge](notes/2026-12-08-the-complete-eleventh-torus-has-a-marked-period-and-total-area-drift-before-any-choice-of-harmonic-origin.md)、[平行层的真实积分恒等式](results/R940-parallel-surfaces-and-dilations-give-two-exact-global-normalizations-of-an-entire-moving-torus.md)。
+
 - [第11步全细交换](notes/2026-12-08-five-fine-focal-steps-on-the-regular-torus-reduce-the-whole-pair-spectrum-and-increase-the-marked-displacement.md) 96bb3eca，57时1596对log .838685→.527137，实宏3.192815、D初9.495979/末12.988215、κ1.052380，三有限球门过；原连续几何证属未改初族。
 - [完整第33步径规球及全部原门](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md) e3962c38/0246f8dc，47964540436真3步；log.241311/Gram.272917，有限表示待加局部尺度，真父16129372845。
 - [四个新实际压力步及第9步全局球](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)735e01c9/97a5b850，47968769046两J .480047/.490806；末pilot未解不能称无下降，真父16128645964。
