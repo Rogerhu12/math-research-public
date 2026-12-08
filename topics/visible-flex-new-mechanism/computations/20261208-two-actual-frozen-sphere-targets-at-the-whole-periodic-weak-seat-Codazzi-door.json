@@ -1,7 +1,7 @@
 {
   "scope": "Use outward interval arithmetic on two existing frozen metric files. Integrate the exact scalar periodic Codazzi equation from the genuine weak curvature segment and the full material orbit; evaluate the diameter-compatible necessary normal radius independently of the unchanged embedded-sphere PDE and scientific solvers.",
   "source_script": "scripts/r940_integrate_the_closed_Codazzi_flux_from_the_actual_weak_waist_for_two_fixed_radial_sphere_metrics.py",
-  "source_git_blob": "8ccec289ead41cc4e8f0244a54306c9405752f01",
+  "source_git_blob": "6f517275755e7325def13299b00b3cb02e193e47",
   "dependency_blobs": {
     "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
