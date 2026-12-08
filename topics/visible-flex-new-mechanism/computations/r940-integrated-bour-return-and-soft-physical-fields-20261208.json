@@ -1,5 +1,5 @@
 {
-  "entry": "new_density_design.py",
+  "entry": "negative_patch.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -529,16 +529,32 @@
       "topics/visible-flex-new-mechanism/scripts/r940_exchange_local_physical_shape_and_shared_spatial_tensor_directions_with_the_true_whole_torus_metric_and_geometry.py",
       "9e3f6d706ffd853e52dc186cd83c794b963187d0"
     ],
-    "new_density_design.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_optimize_one_complete_torus_log_density_with_exact_marked_periods_and_area_inside_true_curvature_and_global_physical_spectral_constraints.py",
-      "cd0a1ff2cee1550e08ba857f258a6cd9b1dd033a"
+    "actual_target_curvature.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_intrinsic_curvatures_at_the_extreme_material_stations_of_the_corrected_torus_spatial_comparison_metric.py",
+      "8735c457882afa36c441788fed702ccf00e042cd"
+    ],
+    "target_curvature.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_intrinsic_curvature_of_an_entire_two_dimensional_periodic_shared_metric_in_a_log_cholesky_frame.py",
+      "7dfd56d1d2d6d57fc0ea08a87c194b0c55fbff03"
+    ],
+    "forward_bounds.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
+      "443b5d77c01732f455e0f939c7843042ab5618de"
+    ],
+    "negative_patch.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_test_a_finite_relative_metric_tolerance_by_hyperbolic_area_growth_on_a_certified_negative_curvature_patch_of_the_shared_torus_metric.py",
+      "4aca527e337569ce0e2236330c49f93dc5c852ba"
+    ],
+    "actual_negative_curvature.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_intrinsic_curvatures_at_the_extreme_material_stations_of_the_corrected_torus_spatial_comparison_metric.py",
+      "8735c457882afa36c441788fed702ccf00e042cd"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Design a new fixed marked conformal metric under actual full torus spectra and curvature requirements",
+  "subject": "Enclose a finite-tolerance lower bound by area growth on actual negative-curvature neighborhoods",
   "additional_previous": [
     [
       16179384245,
@@ -595,6 +611,14 @@
     [
       16225563416,
       "e357b8fb94ba2f80573adfdcbb153f334341f04ef03a959b4f3ed91b5ff304f8"
+    ],
+    [
+      16225793942,
+      "2304e0fba5d3b2ce2879e1e8ce24503f2f425e9e34175c6f78476178d5c1beec"
+    ],
+    [
+      16227984711,
+      "d31727f097e443ec2f6251a4a5b143997bcab5e1f7a972c1fe616792506ff640"
     ]
   ],
   "restore_members": [
@@ -673,6 +697,8 @@
     "sparse-actual-phase-15-metric-frame-and-global-multipliers.npz",
     "sparse-actual-phase-15-focal-chord-diameter.npz",
     "sparse-actual-phase-16-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-16-focal-chord-diameter.npz"
+    "sparse-actual-phase-16-focal-chord-diameter.npz",
+    "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
+    "actual-two-dimensional-positive-tensor-curvature-extrema-and-source-sites.npz"
   ]
 }
