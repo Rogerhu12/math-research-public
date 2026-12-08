@@ -1,0 +1,34 @@
+# A lower bound for all world affinities of two registered surface images
+
+Fix a material atlas and two immersions of the same compact surface. At material sites $p$ let $T_{jp}$ be the $2\times3$ matrix of physical tangent row vectors in phase $j$, with $j=0,1$. The material frames may differ from site to site but must be the same for the two phases. The data can be the exact derivatives of continuous surfaces. Any affine transformation of a phase, including one with a reflection or a translation, induces the local metric $G_{jp}=T_{jp}P_jT_{jp}^T$ for a positive definite $3\times3$ matrix $P_j$. Each phase may choose its own matrix, including the initial phase. No curvature, diameter or macro constraint enters this bound.
+
+For $\epsilon<1$, the common inequalities $(1-\epsilon)H_p\preceq G_{jp}\preceq (1+\epsilon)H_p$ imply
+
+$$
+ -\epsilon(G_{0p}+G_{1p})\preceq G_{0p}-G_{1p}\preceq\epsilon(G_{0p}+G_{1p}).
+$$
+
+For any positive definite $A$ and symmetric $-\epsilon A\preceq B\preceq\epsilon A$, write $B=A^{1/2}SA^{1/2}$ with $\|S\|_2\le\epsilon$. The Schatten product inequality gives $\|B\|_F\le\|A^{1/2}\|_4^2\|S\|_2=\epsilon\|A\|_F$. Square and sum these inequalities with any common nonnegative material weights $w_p$.
+
+Let $K_j$ act from symmetric $3\times3$ matrices to the weighted list of symmetric $2\times2$ outputs $T_{jp}P_jT_{jp}^T$. Use the Frobenius norm on each output. With $S_j=\mathrm{im}\,K_j$, any nonzero admissible pair must satisfy
+
+$$
+ \epsilon\ \ge\
+ \inf_{a\in S_0,\ b\in S_1,\ a+b\ne0}{\|a-b\|\over\|a+b\|}
+ =\sqrt{\frac{1-\gamma}{1+\gamma}},
+ \qquad
+ \gamma=\max_{\|a\|=\|b\|=1,\ a\in S_0,b\in S_1}|\langle a,b\rangle|.
+$$
+
+Choosing the better sign and balancing the two norms attains the equality for the vector-space relaxation. The singular values of $Q_0^TQ_1$ for orthonormal range bases give the principal-angle cosines, so this expression is the tangent of half their smallest principal angle. A positive lower bound excludes every choice of two nonsingular world transformations at that accuracy, even when both endpoint diameters are free. It does not exclude a different material map or a nonaffine change of the actual images.
+
+For rational material tangents there is a short independent verification. Stack the Gram maps with weights including the factor of two on each off-diagonal component. Form the $12\times12$ symmetric matrix
+
+$$
+ B_\eta=[K_0,-K_1]^T[K_0,-K_1]
+              -\eta^2[K_0,K_1]^T[K_0,K_1].
+$$
+
+Positive definiteness implies $\epsilon>\eta$ for every possible nonzero pair. Dyadic material-frame changes, integer site weights and rational $\eta$ give an integer matrix after clearing one common denominator. Its twelve leading principal minors certify the assertion. No computed SVD is needed for this last check. Floating singular vectors guide the choice of weights and supply a physical derivative at a simple top singular value. Independent centered differences test that derivative with the weights held fixed.
+
+[Principal-angle and world-tangent response kernel](../scripts/r940_measure_the_complete_affine_gram_response_spaces_of_two_physical_torus_phases_and_differentiate_their_principal_angle.py) · [Integer verification on the fixed cropped torus](../scripts/r940_certify_a_strict_common_metric_error_under_arbitrary_invertible_world_affinities_at_both_ends_of_a_registered_thick_torus.py)
