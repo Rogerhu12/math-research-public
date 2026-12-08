@@ -8,19 +8,21 @@
 
 求完整F*e=λ(q_y)q*g_round；初F、完整q、径密度和硬形状均可变。最终必须选定同一λ/全部参数并证明q全局可逆、连续正常管、装片全时双宏及冻结精化。
 
-### 实际累计20步父态，立即接真极盘
+### 实际累计二十六步父态
 
-[原513参四个新步](notes/2026-12-07-four-further-complete-sphere-steps-release-the-two-closed-waist-angles.md)：47914830454/J146961756133，4468.860785s、17原锥/4真接受；此前16 joint与10 F步均不重做。全540930站max|log| .262293788377→.25026148371165，Gram峰.299908384311→.28435053621548856。全有限几何/1081856物理与球图面过，hardg2.84217e−14。
-末d9.407959566987/r.941795956699、c12.727903707467；帽[.8744151684,.00808356278,−.00169127732,−.000780847387]，腰[−.00440495614,−7.60355319e−8]。原Darboux48/ray25/1e−10门保持，较大试步真实几何/帽门拒。
-唯一parent **art16109616060/236742505B/SHA c9ed1fc87c5dc16756082c0947efdb381e0cbb0e12d391e5d0c302ba89229ff5**。
-完整member **complete-actual-joint-sphere-with-two-closed-waist-parameters-four-caps-and-free-modulus.npz**；11902metric/7950geom工作站全保留。
+[原六步极盘续程](notes/2026-12-07-six-real-polar-steps-retain-a-complete-twenty-six-step-sphere.md)：47930254220/J147016452471，4410.562794598s、18新锥/6真接受；累计26 joint及10旧F，全旧步零重做。
+全540930站max|log| .25026148371165→.24808720228633505，Gram峰.284350536215486→.2815716833023605。全有限几何与1081856个物理/球图面均过，hardg3.37508e−14，原弱座六迹不动。
+唯一parent **art16116315056/238577996B/SHA914f83ba4d8844c1a3618355e451389ab7ea6e03bec6660ac3dbe1d83ec934d1**；完整member complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz；保13268 metric/8791 geometry站。
+末d9.41039329931557、r.9420393299315571、c12.660214087770626。15872真极站开放；新增ρ⁴径模式保极点二阶，极区误.0498074。四帽48阶/ray25/1e−10门未降，末Darboux6.80704e−11。
+[极点兼容性](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)只付新增自由的真极点与硬领；有限列不等于全变分空间。
 
-新 **47930254220** 从该末态继续，唯一821337be触，源63ed8eaf、核57900ed7。新增真实ρ<.60极区F/q自由、三项ρ⁴起的旋转λ模式及实际极区轨道；[极点兼容性正式](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)只付新增方向极点2jet与外硬领，不冒整个实现。
-配置 [open-a-true-polar-disk](computations/20261207-open-a-true-polar-disk-in-the-retained-six-hard-parameter-sphere.json)固定真实父哈希/全部旧门；不重复或取消原科研，只读取实际末态。有限列不足全高频变分，L∞峰目标也不是global的E+全矩目标。
+### 真有限步焦约束与当前续程
 
-### 新有限步曲率守卫
-
-[原拒步与首次原生审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md)：47939907447/J147050404896的127非正交真jet已过。接入源6c6ae33a固定当前帽4/腰2，F/q/λ/模数/D仍自由，使用当前连接扣除的真实仿射增量二次余量。须继续唯一47930254220的完整真实末态，先过新球面链审计，再全场同基交换与实际非线性接受；不重复已成旧步。
+[首次失败、可逆坐标恒等式与修后源](notes/2026-12-08-a-reversible-material-coordinate-two-jet-repairs-the-finite-focal-affine-audit.md)：首47946549895在0锥/0步的新链审计中遇二阶相减2.11875e−11；保持原2e−12门，用固定实际父连接的局部二阶坐标重建全部真基/球图/标量掩膜，并将导出恢复原物质六迹。
+修后唯一 **47951337682/J147089905415**，触f2b570a9、源3f2d1446、导出基8b06778f；完整父哈希、全部旧工作站及门槛保持。
+四真实帽参与两闭腰参在这次仿射续程固定；F/q/λ/模数/D继续自由。实际双focal内锥、真点径锥与全场有限增量检查不能替代完整连续reach。
+[原127真jet核审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md)已过，连同原极盘/帽/腰审计只恢复；只新接入链重验。
+全局专线在20步父态的正确两极Möbius图积分上已得到一次真物下降；26步的全域载荷必须在本父重新求，不挪用旧梯度。
 
 ### 已完成的两腰局部部分
 
@@ -29,10 +31,10 @@
 
 ### 剩余实际命题
 
-1. 在原全谱/全几何接受门下真正改变完整F/q/λ，达到全域ppm；有限空间停滞就改自由空间、完整输入或实际全盘目标。要把极区开放接到有效全局下降，不能仅靠加几列后宣称变分达成。
-2. 在同一选定物形上取得C²、全域q微分同胚、裸体连续管以及装片全时管和同相双宏。[保原对称弱座的面板半径.965证明](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)已允许本轮D上界9.62；宏门改用近4相δmat>2.88657与δE>0。必须实际保完整凸腰、两对映弱座及真裸管，不套旧两固定相的定量δE下界。
-3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。当前峰.28435仍远未达标。
-4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体都不能替代完整C²解。
+1. 在原全谱/全几何门下真正改变完整F/q/λ，达到全域ppm；有限空间停滞就改自由空间、完整输入或真实全盘目标。当前Gram峰.2815716833远未达标。
+2. 在同一选定物形上取得C²、全域q微分同胚、裸体连续管以及装片全时管和同相双宏。[保原对称弱座的面板半径.965证明](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)已允许D上界9.62；宏门用近4相δmat>2.88657与δE>0。须实际保完整凸腰、两对映弱座及真裸管，不套旧两固定相的定量δE下界。
+3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。
+4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体不能替代完整C²解。
 
 ## B global：闭物形的全域度量与实际下降
 
