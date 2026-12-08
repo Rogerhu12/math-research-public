@@ -1,0 +1,67 @@
+name: Bound the actual torus ambient maps throughout the complete time interval
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bound-the-full-derivatives-of-the-actual-torus-ambient-motion-at-all-times.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  all_space_and_time:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48149755299
+          github-token: ${{ github.token }}
+          name: real-joint-torus-sharp-curvature-repair-and-independent-97-phase-returns
+          path: topics/visible-flex-new-mechanism/new-repair
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48168107859
+          github-token: ${{ github.token }}
+          name: actual-parabolic-endpoint-world-controls-and-both-curvature-prices
+          path: topics/visible-flex-new-mechanism/fresh-curvature
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171436938
+          github-token: ${{ github.token }}
+          name: true-released-marker-torus-movie-and-one-positive-common-tensor
+          path: topics/visible-flex-new-mechanism/actual25
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171436938
+          github-token: ${{ github.token }}
+          name: joint-released-marker-torus-world-and-positive-metric-step
+          path: topics/visible-flex-new-mechanism/accepted25
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48173560404
+          github-token: ${{ github.token }}
+          name: joint-material-moving-marker-neighborhoods-and-one-physical-torus-tensor
+          path: topics/visible-flex-new-mechanism/second-joint
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177594168
+          github-token: ${{ github.token }}
+          name: true-physical-torus-both-rolling-feet-and-full-registered-tensor
+          path: topics/visible-flex-new-mechanism/three-foot
+      - name: Bound every interpolated derivative of the actual ambient controls
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-global-space-and-time-bounds-for-all-six-torus-world-stages
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/complete-three-stage-world-derivative-enclosures.json
