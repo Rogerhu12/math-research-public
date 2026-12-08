@@ -1,0 +1,8 @@
+{
+  "source_commit": "1a55ce75164865b6f8e39a064c6ad73b1ca4c12f",
+  "retained_current_manifest": "results/runs/48111764454/extension-1-read-H080-fixed-free50-after-the-472-scaled-gradient-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2271,
+  "tracked_directory_before_bytes": 199644973,
+  "registry_sha256": "cd5d36391e906a65c71f3f6bf0566f2aebb6c84ad481fdc026754062f177f6ba"
+}
