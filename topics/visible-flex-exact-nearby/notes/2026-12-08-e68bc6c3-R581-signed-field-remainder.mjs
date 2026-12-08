@@ -45,7 +45,7 @@ const out=[];
 for(let b=0;b<2;b++){
  const width=(b?3.0599999999:2.3999999999)/240;
  for(let i=0;i<240;i++){
-  const wcap=mul(I(b?'.009734':'.01832'),exp(prod(I('1.002'),I(b?'3.060000001':'2.400000001'),I((i+1)/240))));
+  const wcap=mul(I(b?'.009734':'.01832'),exp(prod(I('1.002'),I(b?'3.060000001':'2.400000001'),div(I(i+1),I(240)))));
   const w=wcap[1]<I('.208')[1]?wcap:I('.208');
   const lo=b?T-(i+1)*width:i*width,hi=b?T-i*width:(i+1)*width;
   out.push([Math.max(0,lo-4e-12),Math.min(T,hi+4e-12),...price(rows.polar[b].jets[i],{P:I('.794'),A:I('.015'),W:I('3.46'),C:I('3.860'),M:I('.071'),X:I('4.274'),K:I(3),w},false)]);
