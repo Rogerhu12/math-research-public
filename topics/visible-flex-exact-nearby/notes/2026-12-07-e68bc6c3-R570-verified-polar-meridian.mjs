@@ -24,9 +24,9 @@ function approximateRadial(A,which,ucut,J=6,K=24,it=14){
  }
  const cut=U.map(r=>r.reduce((a,b)=>a+b,0)),B=Array.from({length:J},(_,j)=>cut[J+j+1]-cut[J-j-1]);return {U:U.map(v=>Array.from(v)),G:G.map(v=>Array.from(v)),a0:cut[J],B,BminusA:B.map((x,i)=>x-(A[i]??0)),ignoredResonant:Math.max(...Array.from({length:J},(_,i)=>Math.abs(rh[J+i+1][3*(i+1)-2])))};
 }
-function verifyRadialTrial(P,C,side,metric){
+function verifyRadialTrial(P,C,side,metric,weight){
  const {I,zero,one,two,add,sub,mul,div,absTop,neg,hex,floatHex,upper}=P;
- const {U,G,J}=C,r=I('1.01'),wt=[one],bi=n=>hex(floatHex(n)),abs=x=>[absTop(x),absTop(x)];
+ const {U,G,J}=C,r=weight===101?I('1.01'):I('1.04'),wt=[one],bi=n=>hex(floatHex(n)),abs=x=>[absTop(x),absTop(x)];
  for(let j=1;j<=4*J+4;j++)wt.push(mul(wt[j-1],r));
  function plus(a,b){return Array.from({length:Math.max(a.length,b.length)},(_,i)=>add(a[i]??zero,b[i]??zero))}
  function scale(a,k){return a.map(x=>mul(x,k))}
@@ -54,9 +54,9 @@ function verifyRadialTrial(P,C,side,metric){
  const defect=div(add(mul(I('6.42'),rg),dr),I('.909'));
  return {cut,defect,diagnostic:{trialNorm:upper(tn[1]),Gdefect:upper(rg[1]),linearDefect:upper(dr[1]),curvatureOutputError:upper(defect[1])}};
 }
-function verifyScalarTrial(P,cap,cutRow,C,cur,met,side) {
+function verifyScalarTrial(P,cap,cutRow,C,cur,met,side,weight) {
  const {I,ONE,one,zero,two,mul,div,sub,add,neg,sq,hex,floatHex,absTop,upper,cd}=P;
- const {sc,S,N,power,trace}=cap,r=I('1.01'),d=hex(floatHex(C.d)),{w,u,rho}=met,abs=t=>[absTop(t),absTop(t)],times=mul(w,mul(rho,d)),wd=mul(w,d),absRel=abs(times),sg=side?-1n:1n;
+ const {sc,S,N,power,trace}=cap,r=weight===101?I('1.01'):I('1.04'),d=hex(floatHex(C.d)),{w,u,rho}=met,abs=t=>[absTop(t),absTop(t)],times=mul(w,mul(rho,d)),wd=mul(w,d),absRel=abs(times),sg=side?-1n:1n;
  const sum=v=>v.reduce(add,zero),jmax=p=>(p.length-1)/2;
  const get=(p,j)=>p[j+jmax(p)]??zero,each=(J,fn)=>Array.from({length:2*J+1},(_,k)=>fn(k-J));
  const plus=(a,b)=>each(Math.max(jmax(a),jmax(b)),j=>add(get(a,j),get(b,j))),scale=(a,x)=>a.map(z=>mul(z,x)),om=a=>{a=a.slice();a[jmax(a)]=zero;return a;};
@@ -78,7 +78,7 @@ function verifyScalarTrial(P,cap,cutRow,C,cur,met,side) {
  const vm=div(mul(sq(d),add(one,add(D2,add(h2,mul(sq(rho),p2))))),two);
  const evm=div(mul(sq(d),add(diffSquare(wrnorm(g.D),eD),add(diffSquare(wrnorm(g.h),eh),mul(sq(rho),diffSquare(wrnorm(g.phip),ep))))),two);
  const v=trace(cutRow.slice(0,97)),p=trace(cutRow.slice(97,194));const V=v.v.map(x=>[sc(x-v.round)[0],sc(x+v.round)[1]]),B=p.v.map(x=>[sc(sg*x-p.round)[0],sc(sg*x+p.round)[1]]);
- const tail=(t,k)=>sc(cd(t.tailM*power(101n,140n,N+1)*BigInt(3*(N+1))**BigInt(k)*100n,26n*S));
+ const tail=(t,k)=>sc(cd(t.tailM*power(BigInt(weight),140n,N+1)*BigInt(3*(N+1))**BigInt(k)*100n,(weight===101?26n:25n)*S));
  const qmu=add(abs(sub(V[0],vm)),evm),b0=sub(B[0],mul(wd,get(g.h,0))),osc=[];
  let qv=add(tail(v,2),mul(absRel,eL)),traceNorm=tail(v,2),y0=add(tail(p,0),tail(v,1));
  for(let j=1;j<=N;j++){const n=I(3*j),n2=mul(n,sub(n,u)),fact=div(n,add(n,u));
@@ -99,7 +99,15 @@ function verifyScalarTrial(P,cap,cutRow,C,cur,met,side) {
  const oerr=sub(fAll,mul(abs(A0),bmean)); // shared put in an upper endpoint below (rounding only).
  const eo=[-oerr[1],oerr[1]],em=[-me[1],me[1]],intervals=[add(mean,em)];
  for(let j=1;j<=24;j++)intervals.push(div(add(mul(A0,osc[j-1]),div(eo,wt[j])),two));
- return {rawWeakWiener:upper(total[1]),normalMismatch:upper(rawH[1]),primitiveRemainder:upper(rawPrimitiveRemainder[1]),rawNormalMeanWidth:upper(bmean[1]),ellipticOnlyOsc:upper(bosc[1]),physicalMeanMisfit:upper(qmu[1]),physicalAngularMisfit:upper(qv[1]),completeScalarCenterError:upper(eD[1]),trialMean:[String(mean[0]),String(mean[1])],momentMeanError:upper(me[1]),momentOscShared:upper(oerr[1]),intervals:intervals.map(a=>a.map(String)),curvature:cur.diagnostic};
+ const wide={};if(weight===104){
+  const ci=sub(neg(cw),dc);if(ci[0]<=0n)throw Error('cut angular Hessian crosses zero');
+  let bp=tail(p,1);for(let j=1;j<=N;j++)bp=add(bp,mul(I(3*j),mul(wt[j],abs(B[j]))));
+  wide.angularPivotLower=Number(ci[0])/2**128*(1-1e-9);
+  wide.oldMixedUpper=upper(div(add(bp,mul(abs(u),va)),sq(w))[1]);
+  wide.oldSlopeUpper=upper(add(abs(B[0]),po)[1]);wide.oldThetaUpper=upper(va[1]);
+  wide.oldTraceInput=upper(div(traceNorm,mul(mul(w,rho),I('2.09')))[1]);
+ }
+ return {...wide,rawWeakWiener:upper(total[1]),normalMismatch:upper(rawH[1]),primitiveRemainder:upper(rawPrimitiveRemainder[1]),rawNormalMeanWidth:upper(bmean[1]),ellipticOnlyOsc:upper(bosc[1]),physicalMeanMisfit:upper(qmu[1]),physicalAngularMisfit:upper(qv[1]),completeScalarCenterError:upper(eD[1]),trialMean:[String(mean[0]),String(mean[1])],momentMeanError:upper(me[1]),momentOscShared:upper(oerr[1]),intervals:intervals.map(a=>a.map(String)),curvature:cur.diagnostic};
 }
 function fixedCutMetrics(P){
  const {I,zero,one,two,div,mul,ep,sub,sq,add,ONE}=P;
@@ -117,14 +125,15 @@ export function selectedCurvatureHeads(){
   return {tail:er,w:m[i].w,rho:m[i].rho};
  });
 }
-export function physicalPolarMoments(state){
+export function physicalPolarMoments(state,weight=101){
+ if(weight!==101&&weight!==104)throw Error("unpriced polar weight");
  if(state.degree!==96||state.warp!==.43)throw Error('wrong original state');
  const P=pairedFieldPrimitives(),cap=actualPolarTracePrimitives(),m=fixedCutMetrics(P);
  const ac=selectedData;
  return ac.map(({d,ac},side)=>{
   const J=7,K=28,u=Number(m[side].u[0])/2**128,C=approximateRadial(ac,side,u,J,K,12);Object.assign(C,{J,K,d});
-  const curve=verifyRadialTrial(P,C,side,m[side]);
-  return verifyScalarTrial(P,cap,state.Z[side?state.Z.length-1:0],C,curve,m[side],side);
+  const curve=verifyRadialTrial(P,C,side,m[side],weight);
+  return verifyScalarTrial(P,cap,state.Z[side?state.Z.length-1:0],C,curve,m[side],side,weight);
  });
 }
 
