@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1446（原行倾斜积分的有限首变化阶）**。两相容半线性下降使原四次模型全偶球值在K，真实j作用给所有角矩J_n∈Zp，六角不变只留6倍次数。非实斜轴使首个真实角矩不能相消，原积分沿该轴的变化有精确有限首阶。完整二球截取及第三球等质量消去给阶≤p(p+1)−6，唯一p位的圆分范数与Parseval进一步给(1/2+O(1/log p))p²。结论估计原积分的变化，仍允许其中心值M₀为零。[完整证明](results/R1446-finite-nonflatness-and-the-first-angular-degree-at-the-original-row.md)。
+
 - **R1445（密度一纯素偶深上的原分裂除子）**。在真实范数一旧群证明固定非零权差，完整A5类型和四乘四陪集筛给固定p≡17 mod24进列。两长射线类素数与短p^{2m}的圈法在每个固定深度给相对密度一，原V_{p^{2m}}有≫p^{2m}/log²p个外层分裂素处精确估值18d₀，故log D≫p^{2m}/log p。原辅助因子恰c(1)=1；逐固定深度及任意有限深度组成立，仍未控制固定p全深极限的p进估值。[完整证明](results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md)。
 
 - **R1444（原完整导数的固定有理双对数级数判据）**。由同一原范数一乘积构造固定有理系数Φ，证明在每个充分大惯素p，原完整导数为零当且仅当Φ(z)−p⁻²Φ(z^p)的全部系数p整；任意有限导数赋值均由纯深系数精确检出。非负系数和已证非挠壳给单位圆自然边界及非D有限性。复端非零及自然边界未替代无穷个p处整性失败的证明。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
