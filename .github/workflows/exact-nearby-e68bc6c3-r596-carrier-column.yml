@@ -1,0 +1,45 @@
+name: Matched material carrier polynomial
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-carrier-column.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Pull current rules and the new consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' '/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_carrier_column.py' '/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_compact_condensation.py'
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD
+          git rev-parse HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Verify the archived panel and its signed carrier column
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p input out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16136787984/zip > plan.zip
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107029371/zip > input/bank-04.zip
+          echo '12591a041d203d3b0d1c198e31c0a2ed7e663388e24fa938a7017bfd74ed8549  plan.zip' | sha256sum -c
+          echo 'd3db3c2f3247427cab6f9cc971f1c0546c528e91b6744cb96ff2785f91294599  input/bank-04.zip' | sha256sum -c
+          unzip -jo plan.zip '*compact-runs.json' '*physical-boxes.json' -d input
+          python -m pip install numpy --quiet
+          python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_carrier_column.py input out/column.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-carrier-column
+          path: out/
+          retention-days: 2
