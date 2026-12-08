@@ -18,7 +18,7 @@ template<int N>J<N> any_eta(I u,I v2,const PolyStation &st,const Data<N>&o){
 struct Geometry{I h0,hs,hss,kn,kb,knd,kbd,tw,twd;I k11,k12,k22;};
 Geometry physical_data(I u,I v){
     auto &p0=poly(v);I S=p0.st.S,om=root(S),R=p[9],v2=sq(v);
-    auto o=inputs<3>(u,true),e=any_eta(u,v2,p0,o);
+    auto o=inputs<3>(u,true);auto e=any_eta(u,v2,p0,o);
     auto m=rad(square(o.d)+square(o.w));auto r=(I(1)/om)*rad(square(o.f)-J<3>(v2));
     auto c=(I(1)/S)*o.f*o.d/(r*m),a=om*r/o.f,b=J<3>(v)/o.f;
     auto k1=clipjet<2>(om*a*e/o.f),k2=clipjet<2>(om*b/o.f);
@@ -28,7 +28,7 @@ Geometry physical_data(I u,I v){
     auto A=U-R*J1,B=V-R*J2,sp2=square(A)+square(B),sp=rad(sp2);
     auto alpha=clipjet<2>((-I(1))*o.d*o.gp/m);
     auto cross=clipjet<1>(A)*prime<1>(B)-clipjet<1>(B)*prime<1>(A)+clipjet<1>(alpha*sp2);
-    auto kn=(-I(1))*(A*J1+B*J2)/sp2, kb=(-I(1))*cross/clipjet<1>(sp*sp2);
+    auto kn=(-I(1))*(A*J1+B*J2)/sp2;auto kb=(-I(1))*cross/clipjet<1>(sp*sp2);
     auto tw=(B*J1-A*J2)/sp2;
     auto coef=J<2>(R)-sq(R)*(square(B)*k1-I(2)*A*B*k2+square(A)*k3)/sp2;
     auto hs=prime<1>(coef)/clipjet<1>(sp);
