@@ -95,6 +95,35 @@ class Coupled:
         res=index,np.concatenate([a*local for a in alpha],axis=1)
         self.cache[key]=res
         return res
+    def dual_response(self,meta,z,tau,move):
+        # SOC dual load at this linearization, before its nonlinear line search.
+        # Each phase uses the same physical sites for the spectral work; a
+        # large signed work need not survive the independent rolling rows.
+        sites=(chart.grid(14,6)+[.017,.023])%1
+        widths=np.resize([.86,1.12,1.49],len(sites))
+        g=np.zeros((material.NT,len(sites),3))
+        observations=[];memo={}
+        for lay,t,ii,upper,first in meta:
+            yz=z[first:first+3*len(ii)].reshape(-1,3)
+            use=(yz[:,0]>2e-8)
+            if not np.any(use):continue
+            ids=ii[use];y=yz[use];h=float(lay.hs[t])
+            A=material.symmetric(np.stack((y[:,0]+y[:,1],y[:,2],y[:,0]-y[:,1]),axis=1))
+            A*=1. if upper else -np.exp(tau)
+            bs=material.Basis(lay.x[ids]);v,d=bs.field(material.at(move,h))
+            Y=self.shape.scene.six(h,lay.x[ids]+v)
+            T0=(np.eye(2)+d)@Y[:,1:3]
+            grad=ambient.phys(Y[:,0],self.shape.centers(h),self.shape.widths)[1]
+            dphi=np.einsum('pid,pbd->pib',T0,grad)
+            S=lay.inverse[ids];T=S@(T0+dphi@material.at(self.c,h))
+            L=2*S.swapaxes(-1,-2)@A@T
+            if h not in memo:memo[h]=self.shape.scene.six(h,sites)[:,0]
+            b=ambient.phys(Y[:,0],memo[h],widths)[1][:,3:]
+            dNew=np.einsum('pid,pbd->pib',T0,b)
+            g+=weights(h)[:,None,None]*np.einsum('pib,pid->bd',dNew,L)[None,:,:]
+            observations.append(np.column_stack((np.full(len(ids),h),lay.x[ids],np.full(len(ids),int(upper)),y)))
+        self.pressure=dict(candidate_sites=sites,candidate_widths=widths,candidate_world_load=g,
+                           conic_rows=np.vstack(observations) if observations else np.empty((0,7)))
     def inequalities(self):
         ge=self.geo
         D0=ge['diameters'][0];rad=min([ge['focal'],*ge['radii']])
@@ -217,7 +246,7 @@ def main():
     np.savez_compressed('joint-world-common-metric-and-positive-charts-on-the-real-torus.npz',
         six=six,phase=out.hs,material=np.rint(v*material.Q).astype(np.int64),common_coeff=np.rint(metric*material.Q).astype(np.int64),
         world=c,time_knots=material.TIME,sites=sites,widths=width,common_metric=H.reshape(96,32,2,2),
-        unit=material.Q,reference_times=material.TIME,density_shifts=shift,history=np.asarray(history),earlier_material=saved['material'])
+        unit=material.Q,reference_times=material.TIME,density_shifts=shift,history=np.asarray(history),earlier_material=saved['material'],**model.pressure)
     with open('actual-simultaneous-world-material-and-common-tensor-steps.json','w') as f:
         json.dump(dict(summary=result,iterations=logs),f)
     print('RESULT '+json.dumps(result,separators=(',',':')))

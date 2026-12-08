@@ -11,6 +11,7 @@ def quantitative_map(c,Q,total_time=Fraction(7,10)):
     if int(Q)!=fixed_unit:raise ValueError('unexpected dyadic spatial denominator')
     a=np.asarray(c,dtype=object)
     if a.ndim!=4 or a.shape[3]!=2 or len(a)<2:raise ValueError('torus chart coefficient dimensions')
+    total_time=min(total_time,Fraction.from_float(.7))
     nt,n,m,_=a.shape
     def difference(v,axis,scale):return (np.roll(v,-1,axis=axis)-v)*scale
     def upper(v):return tuple(int(z) for z in np.max(abs(v),axis=(0,1,2)))

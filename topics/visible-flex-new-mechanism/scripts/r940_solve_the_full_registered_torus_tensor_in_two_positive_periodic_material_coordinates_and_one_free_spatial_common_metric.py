@@ -168,7 +168,7 @@ TEMPLATE=convert(symmetric(np.eye(3)))
 def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.,coupled=None):
     nvar=TOTAL+(0 if coupled is None else coupled.size)
     eraw,raw,H,nx,ny=keep
-    rows=[];cols=[];vals=[];rhs=[];cones=[]
+    rows=[];cols=[];vals=[];rhs=[];cones=[];dual_meta=[]
     def insert(index,A,start):
         # A[n,k,3] contains columns of the PSD slack. Clarabel uses Ax+s=b.
         rr=start+3*np.arange(len(index))[:,None,None]+np.arange(3)[None,None,:]
@@ -201,6 +201,7 @@ def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.,coupled=Non
                     indices,wc=coupled.columns(lay,t,ids,rr,material)
                     index=np.concatenate((index,TOTAL+indices),axis=1)
                     block=np.concatenate((block,(-1 if upper else nominal)*wc),axis=1)
+                if coupled is not None:dual_meta.append((lay,t,ids,upper,len(rhs)))
                 insert(index,block,len(rhs));rhs.extend(convert(base).ravel())
                 cones.extend(clarabel.SecondOrderConeT(3) for _ in ids)
     A=sp.coo_matrix((np.concatenate(vals),(np.concatenate(rows),np.concatenate(cols))),shape=(len(rhs),nvar)).tocsc()
@@ -226,6 +227,7 @@ def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.,coupled=Non
     if status not in ('Solved','AlmostSolved'):
         raise ArithmeticError('registered PSD direction '+status)
     z=np.asarray(sol.x)
+    if coupled is not None:coupled.dual_response(dual_meta,np.asarray(sol.z),tau,material)
     result=(z[:NM].reshape(NT,NX,NY,2)*DM,z[NM:TOTAL-1].reshape(NX,NY,3)*DH,
             float(z[TOTAL-1]),dict(status=status,cones=len(cones)-1,iterations=sol.iterations))
     return result if coupled is None else (*result,z[TOTAL:])
