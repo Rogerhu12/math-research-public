@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ed2b523eb92d1efe0fbafa034e0c021bb270ce82",
+  "reviewed_commit": "cfce135aa384de36571d13f879a86d38c5660019",
   "entries": [
     {
-      "number": 1436,
-      "source": "notes/2026-12-08-the-quartic-dyadic-tests-on-the-algebra-ramified-at-three-and-the-two-ordinary-genus-fields.md",
-      "source_blob": "e6452fd34cb47a388d50f4ff3456d470e8e19ca9",
-      "result": "results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md",
-      "title": "四次环面检验的正确三进除代数及两条原signed导数",
-      "summary": "修正旧Hamilton实现：用三进自扭与正规化子的直接反交换反证确定B3∞，全division表示维数12和4、其中单位环面不变W才为二维，并算出真实z=1+δj的混合矩阵。二进相反四次线经真实j对应，两个原rank-two signed级数均与新模型相差Iwasawa单位。完整固定字符分解给两不同普通CM字段及其确切off-diagonal切线；单copy原椭圆曲线的经典holomorphic点regulator恒零。旧R1436页面保留为明确撤回记录，主目标仍未完成。"
+      "number": 1437,
+      "source": "notes/2026-12-08-the-complete-cm-endpoint-kernel-of-the-hamilton-derivative-and-the-hecke-eigensystem-on-the-uniformized-curve.md",
+      "source_blob": "f5db1b4c3c1af5fb8ffc9a887186305d7d56c8ac",
+      "result": "results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md",
+      "title": "完整CM端点核及原好Hecke系统的代数比较边界",
+      "summary": "对原Hamilton分布证明真实Busemann换基、全边界支撑和一个hyperbolic元的无穷线性独立Cauchy轨道。每个小环带的留数恰为实际shadow质量，因而整个Cauchy微分不在任何有限Cp(z)代数扩张中；p换位后的proper曲线判别式2p，其全好Hecke的原E300系统在H1及所指定有限constant/Tate过滤中均为零。保留单一CM点对特殊值的可能算术公式；这些边界不决定原导数非零。"
     }
   ]
 }
