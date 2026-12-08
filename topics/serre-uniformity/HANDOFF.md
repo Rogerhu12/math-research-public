@@ -35,3 +35,13 @@ root/global全文独审及三份primary假设核对；原CM侧自身非零、g�
 本次实际同步：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：quartic_class
+
+**R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field**（已证明）：[完整证明](results/R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field.md)。对原E任一实际非分裂Cartan素p>37、任意原域K和原分母，r=dim_F₂(4Cl(K)[8])给r个显式β_i四次剩余符号；p=15(32)且K各分歧有理素为平方时必须全+。在任意兼容的固定Q-abelian Frobenius条件下，全部2^r符号向量等密，各占1/2^r；一个负号即排该K在该p。普通类和全部2/3惯性已付，K=−95,p=79给可独算负号。χ²=λ₂⁴只是既有λ¹²的可逆幂，新增的是非abelian联合剩余消费者；密度不推出原孤立p有限，class1四CM分支仍未付。
+
+root/global/height/kummer全文独审；own-p full2-Sylow、普通Cl8类的D_i独立、任意额外abelian域上commutator、实际Frobenius双反与b²可非1的均匀计数均逐项核实，79的五个有限域幂三方精确复算。另将前一Heegner证明的正定配对明确为χ和χ⁻¹向量的Hermitian Néron–Tate配对。
+
+本次实际同步：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
