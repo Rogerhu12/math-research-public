@@ -94,3 +94,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五真实CM域与孤立p≡5mod24、E[2p]实际比较下，原全部pole给两具体三同源Mordell曲线。Cl(Q√−pd)三部为零、实单位mod2非一及明示pole类型时，以全部支撑构造(a+e)×(b+1)三次剩余矩阵M；两真下降像的Hilbert互反给2rank M≤a+b+e，平衡时任意阶方阵必奇异，含d11唯一3处行。3处按真实a3=0强B²=1mod9，未偷用不可能参数。任多support的满秩算术参数独立构造不冒称存在原E；1613/h58/unit证书根独复。
 核验：冻结blob7c2e652f/21597全文root与height双审；Cohen–Pazuki Prop1.4/2.2、Mantilla–Soler Cor6.9、Milne III4/V5.4原文根核；3处π³展开、两位符号与rank不等式逐项复核；1613/h58/unit证书根独算。
 实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md完整证明及五表同步。
+同一实际W_p的γ若非立方，给唯一S3三次域T，discT=d_k f²且f|18；所有真实split pole与非3倍正J接触在T全裂，minus ray class生成遂迫Y_p∈6。任ordinary正J接触的CM Frobenius同一m，若真层P∤m也全裂，故多原p失败乘积∏P|m≤√(4q/3)，阈值q<3P²/4。原2标签Newton严格给v₂J<8时W_p在Q₂可三除，含ordinary0；并3处虚单位，普通Cl(F)[3]=0检验撤掉相应2/3不分裂限制。非零类和全局rank0均未冒称。
+核验：98e9e90f/21855全文root审；Cohen–Morra §1.1导子/判别式原文核；Cardano恒等式、3-adic log、sat-Cartan除p^s、同m多P和dyadic Newton/formal descent逐步核，height/global双审2处。
+实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。

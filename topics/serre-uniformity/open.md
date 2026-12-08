@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen**（已证明）：[完整证明](results/R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md)。同一实际W_p的γ若非立方，给唯一S3三次域T，discT=d_k f²且f|18；所有真实split pole与非3倍正J接触在T全裂，minus ray class生成遂迫Y_p∈6。任ordinary正J接触的CM Frobenius同一m，若真层P∤m也全裂，故多原p失败乘积∏P|m≤√(4q/3)，阈值q<3P²/4。原2标签Newton严格给v₂J<8时W_p在Q₂可三除，含ordinary0；并3处虚单位，普通Cl(F)[3]=0检验撤掉相应2/3不分裂限制。非零类和全局rank0均未冒称。
+
 **R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime**（已证明）：[完整证明](results/R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime.md)。五真实CM域与孤立p≡5mod24、E[2p]实际比较下，原全部pole给两具体三同源Mordell曲线。Cl(Q√−pd)三部为零、实单位mod2非一及明示pole类型时，以全部支撑构造(a+e)×(b+1)三次剩余矩阵M；两真下降像的Hilbert互反给2rank M≤a+b+e，平衡时任意阶方阵必奇异，含d11唯一3处行。3处按真实a3=0强B²=1mod9，未偷用不可能参数。任多support的满秩算术参数独立构造不冒称存在原E；1613/h58/unit证书根独复。
 
 **R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor**（已证明）：[完整证明](results/R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md)。原二挠三标签给R的三同源全部预像，并以实际奇次同源的共同kernel差构造同一个Y_p=2Z_p上方的有理W_p。γ=y(W_p)−216√(p³/∆)在所有q≥5为虚单位，在全部原pole、非3倍正J接触及p本地为立方；若2/3均不分裂且F虚、Cl(F)[3]=0则同一Y_p∈6C_p(Q)，不误推rank0或γ非零。原R的三class非零且除δ=−3的明确t/t+1立方例外外 survives torsion；该例外有prime-to-3 pole即消。八个整系数恒等式与B16两点数根独核。

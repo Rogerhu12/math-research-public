@@ -47,3 +47,16 @@
 
 
 本次推前实际同步：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：ray18
+
+**R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen**（已证明）：[完整证明](results/R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md)。同一实际W_p的γ若非立方，给唯一S3三次域T，discT=d_k f²且f|18；所有真实split pole与非3倍正J接触在T全裂，minus ray class生成遂迫Y_p∈6。任ordinary正J接触的CM Frobenius同一m，若真层P∤m也全裂，故多原p失败乘积∏P|m≤√(4q/3)，阈值q<3P²/4。原2标签Newton严格给v₂J<8时W_p在Q₂可三除，含ordinary0；并3处虚单位，普通Cl(F)[3]=0检验撤掉相应2/3不分裂限制。非零类和全局rank0均未冒称。
+
+核验：98e9e90f/21855全文root审；Cohen–Morra §1.1导子/判别式原文核；Cardano恒等式、3-adic log、sat-Cartan除p^s、同m多P和dyadic Newton/formal descent逐步核，height/global双审2处。
+
+
+后继进行中：height三色真邻和的原κ非挠证明已覆盖δ=1（附B4自足rank0）及δ=−3除t/t+1∈2Q³薄支；δ=K的p处良好二扭可分开两个三次域，待完整源审。global实际γ的半分点多项式比与3处真值；kummer统一全support、去unit/Cassels局部比t=a−b+η+e，仍待全文和独审，均未提前登记结论。root持main正式窗，其余HOLD。
+
+
+本次推前实际同步：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
