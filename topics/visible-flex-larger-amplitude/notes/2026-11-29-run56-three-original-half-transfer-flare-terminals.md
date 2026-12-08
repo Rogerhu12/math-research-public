@@ -14,4 +14,22 @@ Each finest transfer checked both entire flares at 68 scheduled phases. Maximum 
 
 The companion identity table binds the 40 original reports (1443261 bytes), 21 original compressed and uncompressed mesh digests, the original request, 21 scientific inputs, command, environment, run, child, stdout and terminal ledger. The inspected fixed requests and original 57/60 controllers contained no binding to a generated file of this Run 56. Later transfer calculations continue to use the shared scientific source.
 
-The later compact generated observation is retained in [fixed history](https://github.com/Rogerhu12/math-research-public/blob/65d888d927689c276f8e579a575d2a5544cd219e/topics/visible-flex-larger-amplitude/notes/run56-half-transfer-flare-46188700000-1.json). Its original source, complete request, full identity companion and this mathematical report remain in the current tree; exact restoration is documented in [the retirement record](2026-12-07-generated-actions-retirement.md). Earlier identities above retain their original meanings.
+The later compact generated observation is retained in [fixed history](https://github.com/Rogerhu12/math-research-public/blob/65d888d927689c276f8e579a575d2a5544cd219e/topics/visible-flex-larger-amplitude/notes/run56-half-transfer-flare-46188700000-1.json). Its original source, complete request and this mathematical report remain in the current tree. The entire companion is available at the exact historical location below. Earlier identities above retain their original meanings.
+
+## Exact ended-identity restoration, 2026-12-08
+
+The complete25850-byte companion is retained at [fixed full history](https://github.com/Rogerhu12/math-research-public/blob/1e5302202e8eb6fe5f773ee7b044f3d71a5d44e8/topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json), Git `83ed6a6e113df3aa68e61942e0777f2f6f1114af`, whole SHA256 `e7b106bfa808e1a640c412e7d6fece213e34522af9f160d027ebab83624f97f6`. Its entire body was read before retiring this duplicate identity copy. It contains every original process, command, input, report and mesh identity and both sharing maps. All18 completed stage/transfer budgets and all three71-phase/seven-mesh returns remain binding. No unfinished scientific tail is being inferred complete.
+
+| Family | Finest stage Gram | Finest stage curvature | Flare Gram | Flare curvature | Outer chord minus material upper |
+|---|---:|---:|---:|---:|---:|
+| hard heads | 0.1532354498743304 | 11.319125612993464 | 0.1532354498743304 | 11.319125612993464 | -0.0006568769348205272 |
+| free rims | 255.41574760054618 | 21750652.251131848 | 255.41574760054618 | 21750652.251131848 | -0.0006568769348211934 |
+| spatial rings | 215.08604634333886 | 1825366.6889230493 | 215.08604634333886 | 1751779.275883263 | 0.004504436399052958 |
+
+Each finest transfer used68 port phases and136 full flare sides. These preserve all numerical scientific conclusions unique to the retired identity companion, alongside the full endpoint failures above. Original request `computations/run56-half-transfer-flare-request.json` remains32263B,Git2e533c1a2799ea35d16a128cffde2a0672b5f4ca,SHA256 d3f83c9134cb041e72b49879eeb5af36f06396ce16f25f6c3e73535d1e342152,with all21 bound scientific inputs. The generic readers `scripts/completed_administrative_sharing.mjs` and `scripts/restore_ended_admin_identity_paths.mjs` remain. Sources, independent parameters, complete budgets and genuine field parents are unchanged; the earlier retired generated report is not counted again.
+
+```sh
+git fetch --filter=blob:none --depth=1 origin 1e5302202e8eb6fe5f773ee7b044f3d71a5d44e8
+git show 1e5302202e8eb6fe5f773ee7b044f3d71a5d44e8:topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json > /tmp/run56-original-and-retired-output-identities.json
+sha256sum /tmp/run56-original-and-retired-output-identities.json
+```

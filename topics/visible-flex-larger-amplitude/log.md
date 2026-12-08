@@ -56,3 +56,6 @@ C3双真实外环304控12步的六源与完整冷入口/独立预算已登记；
 R1417整肩面积/真边能必要门、同一物体复用的两路重图/图距/dual源、Gauss全帽及12→17软全回返纯源并入main；有限轴jet不冒C²物面，有限采样不冒全域证明。
 本题外更新 .github/workflows/visible-larger-6b811939-return.yml 至新protected/corrected/gauss-support完整预算；旧positive-disk/mother-film350分钟预算保留，不复跑已完成支路。
 08:43:57与409后08:52:28实际partial clone/pull/read6590832d/0312a551，立即三规diff0；宿主08:52仍失效。d069430e仅收束完结行政身份，净47651B，Run54全部18科学结论/原输入/完整历史恢复保留，未知任务未动。
+
+2026-12-08 17:04 +08 — Astra-larger-6b811939：1e530220新run48024980149两真实重图路继续；Gauss整帽09:01:43已完整返，采样C3.33259但径钟失败；原positive-disk6完整任务08:58:50自然返，所有实际失败/预算/身份已登记。
+09:00:35原生实际partial clone/pull读74feb962，三规diff0，120-entry census精确199999689B；Run56完结重复身份先保全部科学结论与整份恢复后收束净22551B，原21输入/32263B request/reader及未知分支不动。
