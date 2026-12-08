@@ -1,22 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "573d2931a9f85b78d9e14c8f0d1c7e127bf7751d",
+  "reviewed_commit": "4561e7b19fd7089715ff49f6868a773be3d180d5",
   "entries": [
     {
-      "number": 1348,
-      "source": "notes/2026-12-08-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md",
-      "source_blob": "50e2debfcc6dcb5aa236c6ba56231eb6c57b0011",
-      "result": "results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md",
-      "title": "两个单素位 Bockstein 与固定高斯曲线的严格高度线",
-      "summary": "完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。"
+      "number": 1350,
+      "source": "notes/2026-12-08-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md",
+      "source_blob": "d115a2bf4874f8f99d34d2303024b4e4c82b0ea2",
+      "result": "results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md",
+      "title": "原二维 Beilinson–Flach 类与高斯交点的首反循环导数",
+      "summary": "完整有限特征插值与两种普通调节子的中心比较，给原二维类等于单位、秩零 companion 和真正椭圆单位类的乘积。二维主猜想接到全余子式后保留余维二零点，证明原首反循环导数非零等价于整个通常主部有限；无穷素数非零仍须另证。"
     },
     {
-      "number": 1349,
-      "source": "notes/2026-12-08-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md",
-      "source_blob": "e8c43a2d99f8b7a4edbfff76cb6e9443b01fbe4f",
-      "result": "results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md",
-      "title": "两条秩二曲线在同一定四元数球上的四阶原比值",
-      "summary": "将固定 E−648、E−200 的两个原函数接到同一秩零 newform、同一判别式五四元数代数及同一真实球；两个实际秩零扭曲只作单位分母。完整第二矩非零可同时控制两曲通常主部，第三矩非零可控制至少一曲；所需跨素数非零仍未证明。"
+      "number": 1351,
+      "source": "notes/2026-12-08-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md",
+      "source_blob": "f180bc7530b450b876e777cba45d1caa4389065a",
+      "result": "results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md",
+      "title": "第二高斯 CM 域的奇异 Kato 列及唯一局部有限类",
+      "summary": "原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。"
     }
   ]
 }
