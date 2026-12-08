@@ -109,24 +109,72 @@ $$
 $$
 converges coefficientwise, is integral and telescopes to the desired decomposition of $f_d$. For each fixed positive degree, the coefficients of $[\pi^j]$ tend to zero; this is the same formal-multiplicative binomial argument as R32. The normalized source and the exact old distribution relation are unchanged. This proves (1) also in the split case, at each chosen place over $p$.
 
-## A global finite-jet consequence retaining the actual numerators
+## A global finite-jet test with the local-unit restriction retained
 
-Let $A=\mathcal O_F[S^{-1}]$ for a fixed finite set of rational primes containing all the old exclusions and denominators of the two rational source functions. Put $V_H=tA[t]/t^{H+1}$ and let
+Let $A=\mathcal O_F[S^{-1}]$ for a fixed finite set of rational primes containing all the old exclusions and denominators of the two rational source functions. Put $V_H=tA[t]/t^{H+1}$. For a place $v\mid p$, $p\notin S$, define
 $$
- M_H=\sum_{\substack{\alpha\in\mathbf Z[i],\ \alpha\equiv1\bmod N\\
-                         |\alpha|>1}}
-                   \Delta_\alpha^3 V_H\ \subseteq V_H.             \tag{6}
+ M_{H,v}=
+ \sum_{\substack{\alpha\in\mathbf Z[i],\ \alpha\equiv1\bmod N\\
+                         p\nmid N_{K/\mathbf Q}\alpha}}
+       \Delta_\alpha^3(V_H\otimes_A\mathcal O_v),
+ \qquad
+ \mathcal M_H=\{v_0\in V_H:(v_0)_v\in M_{H,v}
+                         \text{ for every }v\nmid S\}.              \tag{6}
 $$
-All endomorphism expansions in (6) are integral over $A$. The infinite sum is a submodule of a finite free noetherian module, so finitely many actual Gaussian operators already generate it for each $H$. This assertion supplies neither a fixed set independent of $H$ nor a height bound.
+The unit condition in (6) is essential. The unrestricted global sum over all Gaussian integers would equal $V_H$ unconditionally: at each $p\nmid N$ one could choose $\alpha\equiv1\bmod N$ with $p\mid\alpha$, making $\Delta_\alpha^3$ triangular with unit diagonal on positive-degree jets. Such a global sum would yield no obstruction. Formula (6) is an intersection of the genuine local unit images and does not assert one common global tuple of preimages.
+
+We make (6) a finite integral test, with an explicit bound. Put
+$$
+ q_p=\begin{cases}p,&p\text{ splits in }K,\\p^2,&p\text{ is inert in }K,\end{cases}
+ \qquad
+ B_{H,p}=3\sum_{a\ge0}\left\lfloor
+                       \frac{H}{p^a(q_p-1)}\right\rfloor .
+$$
+Then
+$$
+ \operatorname{length}_{\mathcal O_v}
+       ((V_H\otimes\mathcal O_v)/M_{H,v})\le B_{H,p}.                 \tag{7}
+$$
+Indeed $\Delta_\alpha^3(t^n)$ begins with $(\alpha^n-1)^3t^n$ and has no lower term. If $q_p-1\nmid n$, choose a local unit whose residue has nontrivial $n$th power. If $q_p-1\mid n$, choose a principal unit with logarithm of valuation exactly one. The least possible $p$-valuation of $\alpha^n-1$ is then $1+v_p(n)$. Such choices can be approximated by Gaussian integers in the old ray; at split primes impose a unit also at the other Gaussian place by the Chinese remainder theorem. Use the corresponding column for each $1\le n\le H$. The resulting triangular matrix has determinant valuation at most
+$$
+ 3\sum_{\substack{1\le n\le H\\q_p-1\mid n}}(1+v_p(n))
+ =B_{H,p}.
+$$
+Its image is contained in $M_{H,v}$, proving (7). In particular $M_{H,v}$ is the whole jet space whenever $q_p-1>H$. Only split $p\le H+1$ and inert $p\le\sqrt{H+1}$ can occur in the quotient in (6).
+
+For completeness, each remaining local image has a concrete finite Gaussian generating pool. For every unit residue class $\beta\in(\mathbf Z[i]/p)^\times$ choose $\alpha_\beta\equiv1\bmod N$, $\alpha_\beta\equiv\beta\bmod p$. The matrices
+$$
+ \Delta_{\alpha_\beta+pN(a+ib)}^3,\qquad
+                  a,b\ge0,\quad a+b\le3H                         \tag{8}
+$$
+generate the same image as all the allowed Gaussian operators at $v$. To see this, the coefficient of $t^n$ in $([\alpha]t)^j$ is a polynomial in $\alpha$ of degree at most $n$: expand the formal identity $[\alpha]t=\exp_E(\alpha\log_E(t))$. Hence the matrix of
+$$
+ \Delta_\alpha^3=[\alpha^3]^*-3[\alpha^2]^*+3[\alpha]^*-1
+$$
+on $V_H$ is polynomial in $\alpha$ of degree at most $3H$. On the residue class $\alpha=\alpha_\beta+pN(a+ib)$ this is a matrix-valued polynomial in $a,b$ of total degree at most $3H$. Its two-variable Newton expansion uses
+$\binom a r\binom b s$, $r+s\le3H$. Its finite-difference coefficients are integral linear combinations of the values in (8). Generalized binomial coefficients are integers for all integers $a,b$, including negative ones. Therefore every Gaussian value in the residue class is an integral combination of (8). Conversely (8) consists of genuine local-unit operators. This proves the claim without an integral logarithm-coordinate change.
+
+All the matrices in (8) are expansions of actual algebraic endomorphisms. By (7) their image can be tested modulo $p^{B_{H,p}}$, with the zero-bound cases omitted. Thus $\mathcal M_H$ is a finite-index $A$-lattice defined by finitely many explicit congruences. For example
+$$
+ D_H V_H\subseteq\mathcal M_H,\qquad
+                   D_H=\prod_{p\notin S}p^{B_{H,p}}.               \tag{9}
+$$
+The product is finite. Its size satisfies
+$$
+ \log D_H\le \frac32H\log H+O_S(H).                                \tag{10}
+$$
+For split primes the $a=0$ part is bounded by
+$3H\sum_{p\le H+1,\ p\equiv1\bmod4}\log p/(p-1)
+=\frac32H\log H+O(H)$, using the fixed-progression prime number theorem and partial summation. The $a\ge1$ part is $O(H)$ by convergence of the sums with an extra factor $p^{-1}$. All inert-prime terms are $O(H)$ since $\sum_p\log p/(p^2-1)$ converges. This is an upper bound for the explicitly glued integral test; it does not replace any single-dilation minor's denominator.
 
 If both original usual primaries are infinite for every $p\notin S$, then
 $$
-                         f_{137,H},\,f_{219,H}\in M_H
-                         \qquad\hbox{for every }H.                 \tag{7}
+                         f_{137,H},\,f_{219,H}\in\mathcal M_H
+                         \qquad\hbox{for every }H.                 \tag{11}
 $$
-Indeed Gaussian integers in the old congruence class are dense in the required local ring by the Chinese remainder theorem. For each place outside $S$ select a finite subpool, consisting of local units, which generates the local unit group topologically. Generation is checked by the full tame reduction and the principal units modulo $p^2$; those finite conditions can be lifted in the old ray. Products of this subpool remain in the set in (6). The already proved local statement puts each actual truncated $f_d$ in the completed image of $M_H$ at that place. Completion is faithfully flat over the localization, so its class in the finite module $V_H/M_H$ vanishes at every prime of $A$. It therefore vanishes globally, proving (7).
+At each such place choose an old-ray Gaussian pool which generates the required local unit group. Density follows from the Chinese remainder theorem; the full tame reduction and the principal units modulo $p^2$ are finite conditions ensuring topological generation. Products remain local units. The local result (1), truncated at $H$, gives the required membership in $M_{H,v}$, proving (11).
 
-Thus unbounded prime support of the actual classes $f_{d,H}$ in these finite integral cokernels would be sufficient for the first target. Neither (7) nor the local theorem proves such support. A common characteristic-zero integral tuple at all depths, a bound for its coefficients, and an archimedean or product-formula contradiction have not been supplied. The fixed original numerators remain part of (6)–(7); replacing them by a vector attaining a universal cokernel exponent would not prove the desired assertion.
+Unbounded prime support of the actual classes of $f_{137,H},f_{219,H}$ in $V_H/\mathcal M_H$ would therefore be sufficient for the first target. Neither (7) nor (10) proves this support: those bounds apply to the whole test quotient, while the actual classes might vanish or be supported at a fixed set of primes. A common global tuple of formal preimages, a height estimate for such a tuple, and an archimedean contradiction have not been supplied. The fixed original numerators remain essential throughout.
 
 ## Registered sources
 
