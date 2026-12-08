@@ -373,3 +373,5 @@
 - [在真实法向平行体上构造跨原结点的全局C²材料图](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)，同像、同面积、同reach，任固定有限材标的世界位置与一阶导保持；原法向图仅保证全域C¹。
 
 - [精确开腰的整极射线注册](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)在同一物形给全相对Gram [ .69156,1.46223 ]、log峰.379960；重新优化全3796992足SPD余>.137828，极帽焦仍过界。
+
+- [真实19+2整球及整个移动面板族的达标法管与同相双宏](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)：2330231真实新物外环叶/零余，正流补整球；r=.9529041832074551>D/10，全时面板同管；τ=3.99、4中同一相δmat>2.87757、δE>8.9e−9。共同g仍未完成。

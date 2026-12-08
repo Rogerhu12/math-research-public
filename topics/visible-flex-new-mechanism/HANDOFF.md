@@ -15,13 +15,13 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真实19加两步的剩余管证；负尾g下改真世界
+## A root：19+2整球及全时面板管/双宏已证；继续固定负尾g真改形
 
-此前全参数、旧路线和源/工件见[已存A全文](https://github.com/Rogerhu12/math-research-public/blob/431135c267eb58960bbbe7ac60a93ade41a01441/topics/visible-flex-new-mechanism/HANDOFF.md)。真实Q64身份43f85101、σmin>.0161275，D9.529040832；精确Γ表06a3eaff/48111746142全腰1637叶过，Γ全κ≥1/300，B∈(1.014,1.04)，完整6.2座/硬高/.965面板定理均已付。原19有实际D0≥9.52867937748而焦≤.93718383117，540点穿题门，已退最终物形。
+此前所有参数/旧路线见[已存A全文](https://github.com/Rogerhu12/math-research-public/blob/431135c267eb58960bbbe7ac60a93ade41a01441/topics/visible-flex-new-mechanism/HANDOFF.md)。真实Q64身份43f85101、σmin>.0161275，精确Γ06a3eaff/48111746142全腰1637叶，完整6.2座/1.08硬高不变。
 
-[局部真2步](notes/2026-12-08-two-actual-local-world-steps-repair-all-retained-annulus-focal-witnesses.md)48130537446保Γ/Q/钟/D，物参ec824bea，279321点rκ→.999851985。只中心|q|≤.84原样，旧609304外叶全在变支撑上，未冒继承。[新连续盖](notes/2026-12-08-the-same-repaired-cap-retains-1196706-leaves-and-restricts-derivatives-before-subdivision.md)48132829900→48135888390累计1196706新物叶过/803747余、零严格点/算术错；有向输入1a736d51逐字节冻结，r=.9529041832074551>D/10。88a11183→48138898947只续余盒，修纯P先差分原格六喷再共同de Casteljau限制，避免小位置差分舍入放大；旧正证仍全有效，整帽尚欠返回。
+[同一19+2整球与全时面板](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)现已严格完成几何门：ec824bea/有向输入1a736d51；48132829900→48135888390→48138898947合计2330231新物外环叶、0余/0算错/0严格点败。只继未变中心≤.84和Γ；旧未修复609304叶继承0。末次源328536c5、触88a11183、工件16202349687/36821441B，先原胞六喷再共同限制。正A流给整球reach≥r=.9529041832074551>D/10（D9.52904083207455），.965定理给全时面板同管/同凸包；τ=3.99、4中至少同一相δmat>2.87757>.3D0、δE>8.9e−9。空间C²及其时连续亦付，不冒称g。
 
-[面积W完整g](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)给K=−2π²W_AA和闭帽双矩，旧ρ/三径坏K靶已退。[首正起始binary候选](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)虽全K控[-1.06362,1.08]，现由48139396151全C²弧通量严排reach≥.125；不得再拟。[负尾g](notes/2026-12-08-the-actual-negative-collar-target-passes-its-weak-arc-screen-and-loads-the-true-world.md)48138168988/55053572保原密度和混项，λ.12四次尾在C到3.100116前数筛r|m|max.711849，全Gram.286041。431135c2→48139897327冻结此g、Q/Γ/钟/D，用全部XYZ真实系数和双完整Gram含二次余项、两焦/球/正流锥更新，全部990180几何点重价接受。任何新物不继旧连续管；仍欠共同g、全管、同相双宏和冻结精化。
+[首正起始完整W](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)正式积分版已全C²严退reach≥.125。[负尾g](results/R940-the-quartic-area-tail-keeps-a-continuous-weak-circle-focal-reserve-before-characteristics-exit.md)55053572保同α/交叉项，λ3/25四次尾；48140806819真Af∈[75.81400120117065,75.81400226138679]使全弱决定核r|S|<.745且C8>3.23严过。该g完整有限Gram.286041仍坏；431135c2→48139897327冻结g/Q/Γ/钟/D，以全XYZ、完整两Gram含二次余项、两焦/球/正流锥真更新，990180几何点重价；新物不继本已证整管。仍欠固定g全域1ppm及冻结精化/mesh，继续真实后继。
 
 ## B global：保真开座的完整极射线度量
 
