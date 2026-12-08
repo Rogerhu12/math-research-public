@@ -1,5 +1,5 @@
 {
-  "entry": "inject.py",
+  "entry": "gauss_remainder.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -213,23 +213,37 @@
       "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
       "a7fd6e991e53e54d50afb539537010af8b951036"
     ],
-    "quarticproof.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
-      "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
+    "initial_gauss.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_test_the_exact_intrinsic_gauss_curvature_and_both_focal_signs_of_the_full_initial_harmonic_quartic_target.py",
+      "c58b4a530b70d0975db902cfba638a65f81040fd"
     ],
-    "inject.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_prove_injectivity_of_every_quartic_harmonic_torus_by_direct_world_box_separation_and_a_local_material_chart_test.py",
-      "f34f3104dddf2d2c12c9dcc69416b51610e7af36"
+    "density_mob.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_area_density_in_a_complete_continuous_quartic_harmonic_torus_by_real_ambient_conformal_maps_and_registered_translations.py",
+      "fecca9d599012c57e1c545c7d4a4693d4b69cec3"
+    ],
+    "mobius.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
+      "1fac72dac501296700d148668bd1e47b906a2008"
+    ],
+    "gauss_remainder.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_resolve_true_initial_gauss_bounds_and_price_the_actual_most_curved_points_of_only_the_saved_unresolved_quartic_patches.py",
+      "bafd4e04bbff930cc49cddb47280e9942d5de071"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Execute the complete physical injectivity cover after resolving two C++ names before science",
-  "additional_previous": [],
+  "subject": "Read the true initial curvature bounds and test the strongest retained focal witnesses",
+  "additional_previous": [
+    [
+      16180116412,
+      "7b71e800dd625e58d723eccb3ee12a189ecbf0cda3165225b3a016dddc256020"
+    ]
+  ],
   "restore_members": [
     "canonical-period-world-knots.bin",
-    "canonical-period-world-slabs.txt"
+    "outstanding-initial-intrinsic-and-focal-patches.txt",
+    "initial-intrinsic-focal-quartic-certificate.txt"
   ]
 }
