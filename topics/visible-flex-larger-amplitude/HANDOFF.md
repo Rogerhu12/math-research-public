@@ -6,15 +6,15 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T16:13:42Z**, head0994fdf4d32a5778bff33c03e52516e7bc097fba, run48103112816/job147607470599, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T16:35:54Z**, head32d151ba558e7f6211fad5682a2165bc217e999e, run48107756675/job147624056147, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 All earlier405 races triggered actual pull/rebase and immediate rule reads; their exact heads/jobs and successful ref recovery remain in the predecessor.
 
 Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Host remains unavailable. Oldpublic-2330 is incomplete. Restored10:12 budgets/actual returns remain in the linked predecessor; GLO's interrupted21-control/denominator run still lacks a terminal return.
 
-No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Ended identity retirements preserve all science, inputs, budgets, readers and whole historical bytes. Never count already-retired outputs twice or touch unknown/nonterminal parents. Complete retirement records and eleven-schema native restoration receipts remain in the two administrative notes and predecessor. Native48091915744 restored five whole inventories411500B/1184rows and reran every original six-reader mode; all13 rejection guards passed.
+No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Ended identity retirements preserve all science, inputs, budgets, readers and whole historical bytes. Never count already-retired outputs twice or touch unknown/nonterminal parents. Complete retirement records and eleven-schema native restoration receipts remain in the two administrative notes and predecessor. Native48091915744 restored five whole inventories411500B/1184rows and reran every original six-reader mode; all13 guards passed. Native14's original48103112816 is uncancelled; preload48107261268 failed before execution, repaired48107756675 now runs. Three original inventories are unchanged pending the complete return.
 
-[Full predecessorf652105e](https://github.com/Rogerhu12/math-research-public/blob/f652105ee57687aaee977a0a8ce4c5d00887116e/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
+[Full predecessor327953cd](https://github.com/Rogerhu12/math-research-public/blob/327953cd20e48773a79cc556b511adcfed954294/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, ref recovery, source closure, original budget, failure and unknown responsibility through its immutable chain. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
 
 ## Proven interfaces and their scope
 
@@ -22,16 +22,13 @@ R1417 still owes continuous integrals; ε=.002 is uncertified. Tube criteria: R1
 
 R1440 gives an actual Euclidean all-time common-g negative-K sector with |du|²>c and c=1/9 matching R1438. Its scaled word has rigorous h>1.20,C<1.20; root reproduced both original32×64×9 words plus a third explicit C<2.5,h>.24 word. It pays a real local receiver, not the full closed connection. Angular speed varies with time, so no common closed longitude is claimed.
 
+R1441 constructs one smooth positive sphere metric and scalar satisfying the entire quadratic chord coefficient, with three actual Euclidean donor sectors and c=1. Its same specified narrow graft rigorously has K>56 and violates the reach/diameter bound. Root checked the full proof and both original40×96/80×32 finite runs. No global w0 or physical movie is asserted; wider metrics and true Goursat signed continuation are separate inputs.
+
 ## D2: whole physical closures on separate fixed metrics
 
 All older D2 finite words, distinct metrics, failures and cold-source obligations remain in the predecessor. Never substitute OSC's fixedN7200 metric for GLO's analytic θ/r metric. Ten R1418 cold sources are main; the unknown slow cap still has XYZ seam.15657926/q gap.31256391.
 
-R1421's exact common-g cap and R1422's signed collar are actual open inputs. R1423 proves full-E(3) Cδ₅>2.004 at a=1.7,y=13/30; R1424 excludes that radialD2/waist mirror closure and the entire elliptic family's specified-five-mark payment. Eight-mark and nonmirror routes remain open. Full S4/free-south finite budgets fail. OSC's new8mark fullq trials also fail; two genuine hard pieces and their full normal-chord constraints now guide a changed bridge.
-
-R1426–1433's indexed proofs preserve the exact thick free-g closures, full scalar/vector/trace moment constraints, mixed/four-exit common-g pieces and their exclusions. Original complete budgets remain in the predecessor; none supplies the missing exterior common g.
-
-R1434 gives genuine signed collars at all four exits and strict free-g geometric closures. All4+14+1+5 root budgets are complete, including four NaNs. Quantitative width25 and the outer common g remain open.
-R1435's complete common-g cylinder and rigid ears leave one moving disk. Strict thick receivers still have free outer g; root512/1024 budgets and the C¹-in-z stress obstruction are complete. Continuous paths remain open. New108-control/two-bubble failures owe cold sources.
+R1421–R1435's complete formulas, original budgets, exclusions and responsibilities remain in the indexed proofs and immutable predecessor. Genuine positive caps, signed collars, mixed/four-exit common-g pieces, and the complete bending cylinder retain their hard data and full scalar/vector/trace conditions. Certified thick receivers still have free outer g. The mirror/marks and closed-horizontal-pencil exclusions have only their stated scopes. Quantitative collar widths, the true outer g, and new108-control/two-bubble cold sources remain unpaid.
 
 R1436 proves a whole closed Minkowski-oval family with all-time D<10,reach≥1, endpoint mark≥2.10375 and midpoint volume growth. Root80bit135587-box/1024-ear proof is complete. Its central cylinder and genuine nonplanar collars share g0; the outer common g is unpaid.
 
@@ -41,11 +38,7 @@ The original24-module D2 slow/pulse budgets are main. Later complete original OS
 
 ## C3: one actual initial mother and every time
 
-C3 uses coherent X and actual pole jets, not the437 independent-jet table. Native15304B and V815305B are distinct words; their full identities remain in the predecessor and native-return note. Neither fitted arrays nor observations transfer between them.
-
-The full predecessor retains native/rechart/28shape/62direction budgets;28 and62 fail, and62 is not a parent.
-
-The old8-step denseCD>10. The original7ray/10guard and all6 cold stages completed at48039912780/job147386207976. Its independently qualified mother (sampleCD9.979895/mark.202480D0) ran the [complete17phase/7chart/graph/twoFD child](notes/2026-12-08-native-guarded-mother-complete-return.md): rawG.137694,mappedG.115184 fail. All original10step/80scan limits and natural stopping rules were retained. Old96-normal12-step code remains unexecuted.
+C3 uses one coherent physical X and actual pole jets. Native15304B and V815305B are distinct words; the437 independent-jet table is not a surface. The complete native/rechart/28shape/62direction failures remain in the predecessor, and failed62 is not a parent. Original7ray/10guard and all6 cold stages naturally completed at48039912780/job147386207976: after independent static qualification, the full17phase/7chart/graph/twoFD child failed rawG.137694,mappedG.115184. All10step/80scan rules, original failures and source identities remain in the complete-return note. Old96-normal12-step code remains unexecuted.
 
 R1425's exact closed same-g pair (D≤3.8,reach≥.38,mark>.78909) has congruent images. R1428 excludes exact strong-C² paths between it by positive-K shape signs (root112bit6×140 complete), without excluding C0/ppm paths.
 
