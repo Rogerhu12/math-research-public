@@ -1,0 +1,149 @@
+{
+  "schema": "q151-future-source-continuation-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 481,
+  "status": "Source and unbound parameter templates only; no new numerical job, no convergence claim.",
+  "files": [
+    {
+      "path": "scripts/select_H020_complete_paired_groups_by_measured_work_4f20805d.py",
+      "bytes": 19088,
+      "sha256": "f73c3912b2aea36cc286632512c29d14b36884b2b1e2cf53cef12cd78f9386dd",
+      "git_blob": "3a5bb6f0167e5000c6ca91bd9ab40ec4617cda63",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "scripts/contact_H020_soft_free295_new_groups_choose_minimum_measured_paired_work_4f20805d.py",
+      "bytes": 23650,
+      "sha256": "4c400fc11e42edae83e57630116c4b49ea13f1d02472d3d6a59808fa6ed3eb95",
+      "git_blob": "b700edf6e8e3e01ecf0afddc2875feb452bfcb4f",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_new_groups_choose_minimum_measured_paired_work_4f20805d_template.json",
+      "bytes": 3595,
+      "sha256": "a6ccec8e8f3bfe932d8080178a9d9f9b2a2dbf8ad159a048c3b6ded07df3a3e3",
+      "git_blob": "9bb7c818d854a7560ab41c850c1ee1015851c454",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_new_groups_with_minimum_measured_paired_work_4f20805d.py",
+      "bytes": 10207,
+      "sha256": "feef922a544e558c447dacf5ee86138761a2f2c9772bbd234a982cd832378691",
+      "git_blob": "d5cc145e9b83cfa3fe48cfbef5da69f7702fdc24",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_new_groups_with_minimum_measured_paired_work_4f20805d_template.json",
+      "bytes": 791,
+      "sha256": "ce49b86795da45e96302c1d2c41840ce6ee01e2703d103294cd4edded1884f4a",
+      "git_blob": "27101f5e8cc2b51daa67e26db62bff4b33aa10fc",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "notes/H020_future_minimum_measured_paired_work_selection_source_contract_4f20805d.json",
+      "bytes": 3420,
+      "sha256": "133c7ee96dcaf66bdea6d00fff25b5ba6889dc59430dadd52ec4835dfae32934",
+      "git_blob": "322fea7a1f80def36fb46f81b9a72bf699f08561",
+      "ref": "0e11854484734512017a3c25419ba03e3f062d57"
+    },
+    {
+      "path": "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+      "bytes": 11853,
+      "sha256": "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc",
+      "git_blob": "07c0f3a6364137019b0345810ac0a4c393f4a65e",
+      "ref": "1e3be1020d745332beea2460adb221b18ea0039a"
+    },
+    {
+      "path": "parameters/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d_template.json",
+      "bytes": 2321,
+      "sha256": "a9a5394ceac9d3163abfaccaf9b8420c8a3ecd0e2db986499a7a475d7c7c6dc4",
+      "git_blob": "8ad14286652ea55a1bbffc1484ff0e8f4eeacb16",
+      "ref": "1e3be1020d745332beea2460adb221b18ea0039a"
+    }
+  ],
+  "H020": {
+    "actual_parent": {
+      "receipt": "results/runs/48056740499/extension-1-read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "sha256": "c0e45a67acdca0dd1abb7ff8f6b35705fe36313dd6306572f33d595ce8c8b5d9",
+      "accepted_steps": 7,
+      "paired_tiles": 1282,
+      "paired_total": 2218,
+      "residual": 0.0008460086106001834,
+      "stationary": false
+    },
+    "running_execution": {
+      "run_id": 48069944256,
+      "job_id": 147489896638,
+      "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+      "last_observed": "Step7 in_progress; no actual new field read yet"
+    },
+    "new_policy": "Only groups first created after the actual immutable selector_origin are eligible for the new policy. Among the already integrated valid pair, retain the original pose, constraints, finite projected gradient and paired Armijo predicate, then select the smallest measured paired total work. Exact ties choose the lowest original index.",
+    "inherited_groups": "Keep the original first-eligible decision, saved points, direction, work and accepted s/y records. Do not apply a predicted half-step result to an unfinished or historical group.",
+    "unchanged": {
+      "stationarity": 0.00002,
+      "adjacent_relative_change": 0.02,
+      "paired_armijo": 0.0001,
+      "finger_k_N_per_mm": 1,
+      "source": "g5t4096",
+      "physical_space": "original 1935 coordinates and 1929 allowed shell directions",
+      "extra_material_integrations": 0
+    },
+    "limitation": "No guarantee of a smaller residual or fewer iterations. Extra processing of the second already integrated valid candidate can evaluate contact/spring terms; actual measured work must decide.",
+    "actual_binding_required": [
+      "received",
+      "parent_reader",
+      "parent_reader_request",
+      "selector_origin",
+      "new physical job",
+      "reader archive and execution"
+    ]
+  },
+  "H040_actual_471_reader": {
+    "physical_execution": {
+      "run_id": 48050986810,
+      "job_id": 147424426625,
+      "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+      "status": "Step7 in_progress; archive not received"
+    },
+    "previous_actual": {
+      "ref": "cfcb7f9ff0a2e0c006ae7537ff22ea6dc1bac2c9",
+      "path": "results/runs/48046382703/extension-1-read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "bytes": 55697,
+      "sha256": "aeb892107690afb52e516a03000118edea1441e84e38b5216ba19ebb51d1bf0b",
+      "accepted_steps": 26,
+      "pending_direction": 26,
+      "pending_uniform_tiles": 726,
+      "uniform_total": 2218
+    },
+    "method": "Read vector and scalar binary64 evidence from the same whole-archive-verified actual physical ZIP. Reuse the original strict Compatibility class and original physical/compact scientific checks; only bind the new 26-step baseline and actual in-archive evidence.",
+    "no_fictitious_probe": "The old 452 probe is not relabelled as the actual 471 archive. Template archive and job_id remain null until actual binding.",
+    "large_evidence": "Complete audit below 100000 bytes is a normal small JSON. Any larger complete JSON is kept only as a uint8 document_utf8 NPZ in the numerical artifact; the repository gets one small summary with raw-document and container byte counts and SHA256."
+  },
+  "validation": {
+    "static_source_read": true,
+    "original_search_diff_reviewed": true,
+    "original_reader_call_boundaries_reviewed": true,
+    "native_python_execution": false,
+    "physical_execution_of_new_policy": false,
+    "archive_reader_actual_execution": false,
+    "scientific_threshold_changed": false
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:35:00Z"
+  },
+  "scope": "No changes to the running 480 jobs, extension_jobs master, REPORT accepted numerical values, topic README/QUEUE or research-session files."
+}

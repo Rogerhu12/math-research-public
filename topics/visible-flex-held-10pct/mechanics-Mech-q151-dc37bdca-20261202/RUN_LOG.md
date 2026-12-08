@@ -87,3 +87,9 @@ Mech-q151-4f20805d-20261202：477265实际仅g签名不同，原bank未丢；478
 ## 480 — 续用原265候选与H2七步
 
 Mech-q151-4f20805d-20261202：265以原unpack核旧bank全payload，在独立epoch用当前真实g判断同五方向，原逐父下降/Armijo不改；原nativeZIP用已保全字节在准确路径预置。H2派生478入口仅加入固定Git原cycle加载，37原件/七步/1282块继续，原求解run除访问context逐字一致。[代码与参数](results/source_receipts/original_265_proposals_and_H020_native_cycle_continuations_480_4f20805d.json)。479真实双pull13:15:12.738933/13:15:16.671360 UTC，规则未变；继续七局部门，不以派发作收敛。
+
+## 481：保存实际成对功选择与同步105续档读取代码
+
+H2后继仅对新建组在原已积分有效候选中选最小实测成对总功，原姿态、约束、Armijo、gtol和2%门保持；旧组/当前1282块仍走原首个合格点规则。新增源、无实际archive的模板及限制见[481来源](results/source_receipts/future_measured_pair_selection_and_actual_return105_readback_sources_481_4f20805d.json)。当前480两个物理job继续运行，master不变。
+
+H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，原严格兼容算术和科学检查保持，基线沿用实际26步/726块。旧452 probe不冒充471；无新诊断或物理派发。超大小证据仅留artifact并给双哈希小摘要，不拆API大文本。规则run48067951205第二次实际双pull为13:55:02.781349/13:55:10.966048 UTC，三README签名不变。

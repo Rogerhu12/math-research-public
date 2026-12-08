@@ -1,0 +1,21 @@
+{
+  "schema": "q151-H020-minimum-measured-paired-work-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_new_groups_with_minimum_measured_paired_work_4f20805d.py",
+    "feef922a544e558c447dacf5ee86138761a2f2c9772bbd234a982cd832378691"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_new_groups_choose_minimum_measured_paired_work_4f20805d.py",
+    "4c400fc11e42edae83e57630116c4b49ea13f1d02472d3d6a59808fa6ed3eb95"
+  ],
+  "physical_request": null,
+  "physical_job": null,
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "original_manifest": null
+}

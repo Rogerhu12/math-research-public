@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H020-future-complete-paired-group-selection-design-v1",
+  "status": "unbound future template; no physical job or execution",
+  "baseline_cycle_wrapper": [
+    "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355"
+  ],
+  "original_search": [
+    "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+    "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+  ],
+  "unchanged_rule": {
+    "gtol": 0.00002,
+    "armijo_factor": 0.0001,
+    "constraint_residual": 1e-7,
+    "relative_adjacent_acceptance": 0.02,
+    "source": "g5t4096",
+    "springs": "both original k=1 N/mm",
+    "choice": "original diagonal(matrix,g,2) and four saved secant updates"
+  },
+  "actual_existing_field": {
+    "receipt": "results/runs/48056740499/extension-1-read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "sha256": "c0e45a67acdca0dd1abb7ff8f6b35705fe36313dd6306572f33d595ce8c8b5d9",
+    "accepted": 7,
+    "current_group": "i7/00",
+    "done": 1282,
+    "total": 2218,
+    "scope": "Reference only. The new request must bind the actual complete receipt available when this selector starts."
+  },
+  "boundary": "selector_origin is the immutable complete starting receipt. Every group already present there retains the original first-eligible rule. The registered origin stays fixed across later continuations.",
+  "policy": "For each newly registered group, use all already integrated valid points, evaluate the unchanged original pose/constraint/finite/paired-Armijo predicate, and select the smallest measured paired DeltaPi. Exact ties retain the lowest original point index.",
+  "eligibility": "armijo_eligible describes the original predicate. selected and accepted are true only for the chosen candidate. Existing groups and accepted records are not rewritten.",
+  "work": "No additional Koiter material tile evaluations are introduced by selection. A second valid candidate can require its existing ctrl.read/contact/spring postprocessing. Source/face work after stationarity remains original.",
+  "scope": "No secant prediction is treated as a measured alpha=0.5 result. No running 480 request is modified or restarted.",
+  "provenance": "Actual new outer worker/plan/job, separate per-group selection_policy/result, original b4b inner source and unchanged accepted s/y records.",
+  "reader": "Retains original member, array, prefix, source, face and accepted-step checks. Additional source audit verifies the actual valid mask, compensated work and original predicate in saved candidates, then unique minimum selection; no new physical convergence criterion.",
+  "binding": "Fill received/parent_reader/parent_reader_request and selector_origin from an actually read receipt. For the first selector execution selector_origin equals received; thereafter leave selector_origin unchanged. Create a new real outer job only after binding. Reader archive/execution remain null until actual completion.",
+  "validation": {
+    "actual_python_compile": false,
+    "actual_physical_execution": false,
+    "static_source_interfaces_reviewed": true,
+    "scope": "Source construction only; no execution or convergence claim."
+  }
+}
