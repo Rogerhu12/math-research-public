@@ -1,6 +1,6 @@
 session: Astra-ShaPair-053b0974-20261205
-request: 35
-requested_utc: 2026-12-08 10:58 UTC
-reason: hourly actual sparse partial clones and literal pulls of both main branches; compare all three README pins; native executor is offline, request via the authorized small-text fallback
-last_public_actual_pull: ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4 observed 2026-12-08 10:43:49 UTC
-last_private_actual_pull: ce0e58d73e26bd684b0b06bd804cc3631a06bbba observed 2026-12-08 10:15:38 UTC
+request: 36
+requested_utc: 2026-12-08 11:42:39 UTC
+reason: hourly actual sparse partial clones and literal pulls of both main branches; compare all three README pins
+last_public_actual_pull: 9767b4494ffa1239fb457785d7a23716885b9ef1 observed 2026-12-08 11:34:09 UTC
+last_private_actual_pull: 553554c9acaf9d416af8e668b53f8ad240f70ac0 observed 2026-12-08 10:59:56 UTC
