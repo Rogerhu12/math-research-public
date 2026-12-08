@@ -140,6 +140,6 @@ For iteration there must also be room in the label derivative ball. If the old p
  \le .0085+(M+.0085)(M_h-1)
  <.009735143<.01 .
 \]
-If only the original .01 bound is available, this last return-to-ball statement is not asserted. Likewise the proof supplies no new uniform full finite/high inverse; that remains an independent equation-level requirement.
+If only the original .01 bound is available, this last return-to-ball statement is not asserted. These derivative statements hold on the newly recovered domains. The original larger strip is not recovered, so an iteration must separately budget its accumulated strip losses. Likewise the proof supplies no new uniform full finite/high inverse; that remains an independent equation-level requirement.
 
 [Q160 consumer](2026-12-08-e68bc6c3-R605-new-analytic-labels.mjs) · [Directed receipt](2026-12-08-e68bc6c3-R605-new-analytic-labels-receipt.json). The consumer pins its original inputs and executes only the new domain and infinite-tail arithmetic.
