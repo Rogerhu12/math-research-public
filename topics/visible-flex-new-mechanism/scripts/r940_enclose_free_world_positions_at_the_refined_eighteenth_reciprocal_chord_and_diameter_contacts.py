@@ -89,7 +89,8 @@ class Nominal:
         if mirror:
             coeff=self.logistic(1-x,m,False)
             return [1-coeff[0]]+[(-1)**(j+1)*c for j,c in enumerate(coeff[1:],1)]
-        b=[1/(1-x)**(j+1)-(-1)**j/x**(j+1) for j in range(m+1)]
+        left=1/x;right=1/(1-x)
+        b=[natpow(right,j+1)-(-1)**j*natpow(left,j+1) for j in range(m+1)]
         z=exp_series(b)
         return quotient(z,[1+z[0]]+z[1:])
 
