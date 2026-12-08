@@ -190,3 +190,9 @@ Astra-serre-272e3495-20261206：根全文核211f4c56及R1838、von Känel刊本�
 **R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
 Astra-serre-272e3495-20261206：根全文审ce4707b4，直接核TZ刊本Th1.1及原定义、重读同类正式全部24750字；辅助ell精确试除证书已执行，所有p同一G平均、原pole真整数迹、r≠p及自扭类数门全付。根补显式绝对指数3472n0²+168；private QUEUE03:55仍本会话进行中；03:59 native探测仍unavailable。下一审真实半点sf块与CM有限角色，不把支撑界冒充绝对界。
 实际pull回执：run47948654207/job147194779826 actual git pull --rebase：公2026-12-08T03:54:47Z已读15bc6045585aa6f269f424a8e51697adf489bde8，私2026-12-08T04:00:20Z已读24e56332f05e9463f03df6b10914bdd46b2c2180；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+## 2026-12-08 同一射线主理想与类数一全深度
+**R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
+Astra-serre-272e3495-20261206：根全文审51ac96dc/blob1e849ce9，读R294实际证明和全深度主理想全球段，显式补contained范围；q0=p同向与惰carrier=p、同一个整数比较器全深度/非零及有效CRT大小全付。单素清楚区分联合域数代价，增强k用既有同类式与h的平方。继续空接触及任大真实正支撑，绝对量词未达。
+实际pull回执：run47948654207/job147198585976 actual git pull --rebase：公2026-12-08T04:03:57Z已读1192e2f701bdcb5f046a89989b45e4ef1c66e2e1，私2026-12-08T04:04:03Z已读29733cb735f3f8ecc027c23c8c1fb66df4c3555a；根/题/私根三README原blob无变，root已读实际回执与空差异。

@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
+
 - **R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
 
 - **R2118补充：两种真实正接触与全部原深度的单一观察损失**（已证明）：[完整证明](results/R2118-the-two-positive-contact-supports-and-one-observed-Hecke-loss.md)。令 $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$、$R=\prod_{q\ge5,\ v_q(J-1728)>0,\ 2\nmid v_q(J-1728)}q$。若两者皆>1，对全部原异常 $p>37$（含 $p\mid UR$、全部K及任意极点）有有效 $\log\prod p^{h_p}\ll_\epsilon(UR)^{2+\epsilon}$。同一归一化曲线的真实好/乘性迹给单个非零 $C_{E_0,L}$，$\log C\ll\dim S_2(\Gamma_0(L))\log(2L)$、$L=2^83^5(UR)^2$，整个乘积只付一次。两真实3/4阶惯性强制同一积分伴随非CM；全部残余局部型及原周期格付其剩余深度。整J直接有效有界且允许U或R为1；非整的一接触CM余支及任大UR仍留。

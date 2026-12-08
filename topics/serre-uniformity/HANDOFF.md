@@ -10,6 +10,10 @@
 
 ## 本次完整结论
 
+**R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
+
+源51ac96dc/blob1e849ce9的14860字根已全文核，另亲读R294 §§1–4与全深度主理想全球段；contained情形的Fp²标量延拓仍成立，formal§5明确补范围，不暗用旧fullN设置。q0=p同向、惰carrier=p的商无歧、split β¹²生K排零均付。前条固定辅助已成功4894a8ef75d65d8fb024bda228117f271466b1a5。
+
 **R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
 
 本条源ce4707b4/blob3c1ebb4a完整13225字已根全文读；TZ刊本Th1.1/定义1-3和1-6/有效脚注亲核，同类正式24750字全审。固定ell精确试除至181596，根补可用绝对指数3472n0²+168。UR前条已成功5bfac0343f515015f8c03c9fcb82a9ab96084be5。03:55最新private QUEUE仍415dabd2、本会话进行中行逐字无变。
@@ -27,7 +31,7 @@
 
 ## 接着执行
 
-1. global固定辅助素本次已正式，不再待核；继续类数一CM角色的真实CRT消费者，拟K≠M用U、K=M用R，直接消T_ell。完整源尚待冻结/全文根核，q0=p的同向类型与真split载体不能省略。
+1. global固定辅助与类数一同主理想都已正式；下一为任小固定ell的真实浅pole、多域联合积及U/R空接触。新ell2无需Lemos：U>1的真3阶惯性在E[2]存活，给trace1三轮换。新Gaussian空支和其余类数一待完整源，勿据摘要登记。
 2. height 2a2aa0a8f3c507eb32c5325c35d281a17a6ac955/blob48ad018df98fbb0490260775f5962c0e8f60f1d2：[固定5同源与各极点块四次方](notes/2026-12-08-the-five-isogeny-and-the-fourth-power-bound-for-each-original-pole-factor.md)，根全文读21021字、旧mod16基础与短和源均核。03:46独跑旧768全Brandt证书，T5/T7非有理商(T²−8)²(T²−12)²；8旧Cremona a5=[0,−2,0,2,0,2,0,−2]，两模型直接列以避LMFDB字母差。两sf块各p4、原half b合p8、三倍合p16/a,b合p72尚待正式。新另一端双迹和scalar强化仍需逐条件核，splitM不自动全2挠。
 3. corrected common-power源70eeb50de0e4150ad624739a4b91f16ffb394d9a/blobad53e594a638cde0dc105b0c95bbc7087478d4ec根已全文审：matched A_(m(x^(p^h))²) generic rank0，中心论证已改为End_L H¹=L⇒M⊂L。正式新页须用正确母页R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md；特化秩跳留。
 4. kummer在新低层(2,3,p)真实族核完整FNS谱、唯一有理系统⇒R=O及全部有限层。尚未正式，勿把唯一模p候选等同整环rank1，必须逐付泛纤维唯一/约化/忠实。
@@ -42,3 +46,6 @@
 
 
 本次推前实际同步：run47948654207/job147194779826 actual git pull --rebase：公2026-12-08T03:54:47Z已读15bc6045585aa6f269f424a8e51697adf489bde8，私2026-12-08T04:00:20Z已读24e56332f05e9463f03df6b10914bdd46b2c2180；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147198585976 actual git pull --rebase：公2026-12-08T04:03:57Z已读1192e2f701bdcb5f046a89989b45e4ef1c66e2e1，私2026-12-08T04:04:03Z已读29733cb735f3f8ecc027c23c8c1fb66df4c3555a；根/题/私根三README原blob无变，root已读实际回执与空差异。
