@@ -205,3 +205,7 @@
 
 - 2026-12-08 02:50 UTC｜exact_jet_extension：f048023d/47971680880严格全时reach≥.95、δmat>2.963939/δE>1.249653；更改物形的六个真实接受步b11839d1使57时1596对log 1.139185→.838685，完整原档16129161184。两种物形的几何责任分列。
 - 同轮题外新host .github/workflows/refine-the-sixth-torus-field-and-test-a-regular-full-turn-correction.yml（9295fc5a、47973335223）仅续原第六步全细焦/谱，并独立付44叶真实球转钟与7个k全闭六迹。a2c7c2b8给全时保持两个有号主曲率和面积、厚度双宏的真实连续大k运动，扭率剪切未消。
+
+- 2026-12-08 03:19 UTC root：47964540436真3步累计33径规、47968769046真4步累计26 joint＋9 global，e3962c38/735e01c9保全实际末态；末未解pilot不作无下降。下一在33父加局部尺度，47976013040从9父保原门正则续。
+- 47973879947从已存方向得1真同步H/软步，343cef7f/c9109fef已纠正四次H旧参数重求计数；旧锥/父PDE未重做。原混合24步ef54fbaa仍几何缺.07010，严格径规47973408481另从真25可行父续。
+- 题外host .github/workflows/actual-c2-disk-strict-geometric-radial-metric.yml 5689421b、actual-curved-hard-soft-sphere-path.yml 73470b3f、actual-nine-step-global-sphere-conditioned-focal.yml 7f640c8a仅承接上述确切父和已固定源；双README未变，真双partial pull每20min继续。
