@@ -71,7 +71,7 @@ def inv2(ax,ay,u):
     return [(ay[1]*u[0]-ay[0]*u[1])/d,(-ax[1]*u[0]+ax[0]*u[1])/d]
 
 def metric_witness(W,C,X,labels):
-    if abs(C).max()>=2:raise ValueError('the global chart Hessian estimate requires control components below two')
+    world_bound=1+math.ceil(float(abs(W).max()));chart_bound=1+math.ceil(float(abs(C).max()))
     G=[]
     for w,c,x in zip(W,C,X):
         jets=np.stack([(values(w,x+1.e-6*d)-values(w,x-1.e-6*d))/(2.e-6) for d in np.eye(2)],axis=2)
@@ -95,9 +95,9 @@ def metric_witness(W,C,X,labels):
         z=inv2(ax,ay,w);wx=exact_at(W[t],x,1,0);wy=exact_at(W[t],x,0,1)
         ds=sum((z[0]*a+z[1]*b)**2 for a,b in zip(wx,wy))
         q=10**13;n=math.isqrt((ds.numerator*q*q)//ds.denominator)
-        # Each component Hessian of physical world and chart is <=8*81^2 from the two coefficient differences.
-        # The inverse norm is <10 and the world first differential <800 in both positions.
-        err=F(3*10**11)*bad
+        # Control differences bound each second derivative by 4*81^2 times its actual coefficient bound.
+        # The inverse norm is <10 and the full world first differential <400*world_bound.
+        err=F(5*10**10*world_bound*(1+chart_bound))*bad
         intervals.append((max(F(0),F(n,q)-err),F(n+1,q)+err));residuals.append(float(bad))
     ratio=(intervals[hi][0]/intervals[1-hi][1])**2
     return dict(material_index=int(i),y=[str(c) for c in labels[i]],direction=[str(c) for c in w],numerator_phase=hi,
@@ -118,7 +118,7 @@ def main():
         if hashlib.sha256(data).hexdigest()!=expected:raise ValueError('whole world or chart coefficients changed')
         fields.append(np.frombuffer(data,'<f8').reshape(65,N,M,3)[[0,64]])
     W,C=fields
-    if abs(W).max()>=2:raise ValueError('the 800 world Lipschitz bound requires control components below two')
+    world_lip=400*(1+math.ceil(float(abs(W).max())))
     labels=[(F(i*1000+379,33000),F(j*1000+379,43000)) for i in range(33) for j in range(43)]
     y=np.array(labels,float);X=[inverse(c,y) for c in C];P=[values(w,x) for w,x in zip(W,X)]
     support=[signed_witness(P[0],P[1],s) for s in (1,-1)]
@@ -129,10 +129,10 @@ def main():
             residual=sum(abs(x[j]+d[j]-labels[i][j]) for j in (0,1))
             val=exact_at(W[t],x);integer=[round(z*POS_Q) for z in val]
             # degree-one global inverse Lipschitz <10 and world Lipschitz <800 in the unit-period material chart.
-            eps=8000*residual+sum(abs(z-F(k,POS_Q)) for z,k in zip(val,integer));err=max(err,eps)
+            eps=10*world_lip*residual+sum(abs(z-F(k,POS_Q)) for z,k in zip(val,integer));err=max(err,eps)
             point[(t,i)]=integer
     if err>=F(1,500000):raise ArithmeticError('actual attained world error too large')
-    rep=dict(vertices=len(used),position_error=float(err),diameter_upper=D,chart_inverse_upper=10,world_spatial_lipschitz_upper=800,branches=[])
+    rep=dict(vertices=len(used),position_error=float(err),diameter_upper=D,chart_inverse_upper=10,world_spatial_lipschitz_upper=world_lip,branches=[])
     for hand in (1,-1):
         best=None
         for w in support:
