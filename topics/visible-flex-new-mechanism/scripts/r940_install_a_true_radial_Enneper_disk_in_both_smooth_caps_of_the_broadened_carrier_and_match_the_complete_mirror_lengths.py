@@ -213,6 +213,19 @@ def main():
             err=max(err,float(np.max(abs(fd[:,j]-jets[:,k])/(1+abs(jets[:,k])))))
     print('BROAD_WORLD_SIX_DIFFERENCE',err,flush=True)
     if err>.003:raise ArithmeticError('world two-jet difference')
+    qs=(np.linspace(0,AA,31)[:,None]*np.exp(2j*np.pi*np.arange(168)/168)).ravel()
+    pt=qs-CC*np.conj(qs)**3;qp=np.stack((pt.real,pt.imag),axis=-1)
+    wr=top_graph(qp,H+L+R);tt=wr[:,1:3];g=tt@tt.swapaxes(-1,-2)
+    J=np.empty_like(g);J[:,0,0]=1-3*CC*(qs**2).real;J[:,1,1]=1+3*CC*(qs**2).real
+    J[:,0,1]=J[:,1,0]=3*CC*(qs**2).imag
+    dg=J.swapaxes(-1,-2)@g@J-(1+3*CC*abs(qs)**2)[:,None,None]**2*np.eye(2)
+    test=np.column_stack((np.linspace(.035,.230,27),np.linspace(.031,.121,27)))
+    ds=top_graph(test,0.);ee=[]
+    for j in range(2):
+        step=np.eye(2)[j]*1e-6;dv=(top_graph(test+step,0.)-top_graph(test-step,0.))/(2e-6)
+        for ix,col in enumerate((1+j,3+j,4+j)):ee.append(float(np.max(abs(dv[:,ix]-ds[:,col]))))
+    print('EXACT_ENNEPER_BOTH_CAPS_AND_TRUE_GRAPH_CONNECTOR',json.dumps(dict(stations=len(qs),Gram=float(abs(dg).max()),cap_jets=max(ee),axis_extra=extras.tolist())),flush=True)
+    if np.max(abs(dg))>1e-12 or max(ee)>2e-7:raise ArithmeticError('actual cap g or connector second jets')
     for j,(na,nr) in enumerate(cfg['grids']):ob.compute(na,nr,out,j)
 
 
