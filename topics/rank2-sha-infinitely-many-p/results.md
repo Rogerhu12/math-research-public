@@ -8,7 +8,7 @@
 
 - **R1398（两条原中心值行的显式 sigma 商与固定四阶扭点）**。完整求出 dyadic 与 triadic Schwartz 向量和 Weyl 相位，将原参考行降为同一 E:y²=x³+1 上18度截面 G=δσ(3z)σ(4z)/(6σ(2z)σ(δz))；原目标保留六个真实平移，所需6倍角度等于固定四阶扭点 U 处的协变导数。G 的18个零点全部确定且单重；未把不同角度的简单零点当作原 Mellin 首导数非零。[完整证明](results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md)。
 
-- **R1397（原有理平方根的两个固定 unary theta 截面与同一代数微分递推）**。Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。[完整证明](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
+- **R1397（原有理平方根的两个固定 unary theta 截面与同一代数微分递推）**。Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。同号补篇进一步给出 $H_D(6k)=2r_k^2$ 对每个 $k\ge1$ 成立，其中 $r_k\in\mathbf Q^\times$，原分子以其六阶导数定标后定义在 $\mathbf Q$ 上。[完整证明与补篇](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
 
 - **R1396（原分裂首位的一个固定 CM 中心与线性数量的独立输入系数）**。在实际单一模参数映射下，保留全部超奇异像和 Miller 常数，将原首位写为固定 CM 曲线 O 处一个精确剩余。完整最高阶系数保留；有理性和 Padé 恢复把独立局部输入或饱和模 p² 高权截面输入压到 O_N(p)，未据此宣称无限多素数非零。[完整证明](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
 
