@@ -1,0 +1,112 @@
+name: New two-foot physical mean row and its full meridian transpose
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-single-physical-phase.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 230
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47998180140
+          artifact-ids: '16139752698'
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/charts
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47927124421
+          artifact-ids: '16107629334'
+          path: ${{ runner.temp }}/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48009888488
+          artifact-ids: '16145302124'
+          path: ${{ runner.temp }}/shell
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48032898811
+          artifact-ids: '16155042101'
+          path: ${{ runner.temp }}/refined
+      - name: Assemble the signed mean on all 4119 elements
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cp -a "$notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          cp "$notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json" "$RUNNER_TEMP/label.json"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p phase-input phase-row
+          archive=$(find common -name common.tar -print -quit)
+          tar xf "$archive" -C phase-input
+          for i in {0..23}; do
+            (cd "phase-input/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+          done
+          for pair in 'charts graded-physical-charts.npz' 'clock all-clock.ndjson' 'shell full-d1-physical.npy' 'shell full-d1-physical.json' 'refined refined-d1-control.npz'; do
+            set -- $pair
+            cp "$(find "$1" -type f -name "$2" -print -quit)" phase-input/
+          done
+          OPENBLAS_NUM_THREADS=1 python science/material_terminal_phase_row.py --inputs phase-input --label label.json --out phase-row
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-two-foot-volume-row-${{ github.run_id }}
+          path: ${{ runner.temp }}/phase-row/
+          retention-days: 2
+          if-no-files-found: error
+      - name: Solve the transpose and normal pulse with one unshifted factor
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cd "$RUNNER_TEMP"
+          mv phase-row phase-input/
+          python science/material_terminal_phase_transpose.py --inputs phase-input --out phase-solution
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-two-foot-transpose-and-unit-pulse-${{ github.run_id }}
+          path: ${{ runner.temp }}/phase-solution/
+          retention-days: 2
+          if-no-files-found: error
