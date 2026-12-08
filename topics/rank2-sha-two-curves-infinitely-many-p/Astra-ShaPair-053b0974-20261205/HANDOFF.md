@@ -6,13 +6,13 @@
 
 本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究真实signed genus周期和CM整格，literature研究原CM函数及固定权trace，global研究真实BF与D4载体。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。[此前H逐字归档](notes/handoff-through-d4-diagonal-class-20261208.md)递归保全部旧来源与回执。
 
+[第39后完整H逐字归档](notes/handoff-through-global-bf-division-20261208.md)，含本轮之前全部文献核对、来源与实际pull记录。
+
 ## 开工文献与归先
 
 开工先读指定三停工会H/log/open、当时六issue的462评论、母R1082/R1084、私库19份BSD H和路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成原两曲无限量词的无条件定理；未公认外部论证不作黑盒。
 
-已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。TYZ Asian J.Math21(2017) Th2.1/2.6、Lem2.8、Prop2.3、Conrad Lem4.1全文及Ribet Invent100(1990) Th5.2(b)已逐项核对。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
-
-此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#84新4b0f8ac9 R1 8ed80bd1评论已读：固定p^a actual Bockstein损失分布，无横向非零，全文未当已核黑盒。#86截至本轮仍无新增。
+既有Finis、BFK、KS、BSV、TYZ、Conrad、Ribet、KLZ、EPW的原文核对、准确范围、erratum与他会归先完整保留在逐字H归档及文献索引。全部沿用，参考非零不作原非零。#84近期阶分布与#86原issue更新均已读明确范围，未把未核全文作黑盒。
 
 固定 $k=\mathbf Q(\sqrt{-30003})$ genus模型、原dyadic向量、960嵌入、旧period=0归c9c9d1e4 R17。4ec5e805 R13/R14惯性one-support primitivity，R62/R64 finite-depth非零到通常完整primary有限，R102 d553fee0原canonical odd Xi，421b40 R29 1d904222单cyclic Robert norm：均已读归先，不另认领。
 
@@ -44,22 +44,22 @@
 
 新文献核对：root及original逐式读Groutides刊本2407.01377 §5.2.2 Proposition5.2.2、Theorem5.2.3、(15)、§5.2.5，root读Prasad1990 Th1.2。2612.05691 ThA(A.2)、Prop6.3.3的经典primitive BF分母归先，不把新稿或其SC积分理想当黑盒；本篇给所用局部关系、全塔几何与weight-one降模完整证明。
 
+第40：[原Robert加法resolvent与真实visibility fiber](results/R57-fortieth-supplement-the-original-robert-function-and-the-one-prime-visibility-torsor.md)。原Robert函数g的全E[m]加法Weil-resolvent R_w=Σ e(w,P)^−1g(U+P)由分离旧p′极点证明非零、exact角色。实际B=(J_t×E)/graph(−Q_t)的(π,ρ)=([m]X,[m]U)有限fiber精确承载原z_t；Jacobian theta-resolvent S_w补偿另一角色。原D_1处真读数为G_w([D_1])^((s²−1)/m)=e(w,Q_t(F_s²−1)Ã)，并以自足Weil reciprocity等于原mV函数的f(F_sD_1)/f(D_1)之(s+1)/m幂。函数非零不保证该点评价；固定Pell常数在weak ray仍Kummer零，不能替代S_w。
+
 ## 实际同步与提交
 
-source-sync26已完成实际sparse partial clone和literal pull：公778fb977fc9c23e07ac4d154cdcf6a7800ede296 @2026-12-08 04:12:45 UTC，私dcda63615ac05f86f21b6fc61097b73e2c422c49 @2026-12-08 04:14:31 UTC。两树clean、三README blob未变，root于04:38限流解除后逐一比较。run47984671366/job147202088822，decoded log7379B，SHA256 49cc24d3a531729d47b97fa5423ed80a2692ffed885d5ca785a52c4fd9de342b；完整JSON回执见[第37定标note](notes/the-physical-cm-lattice-and-the-local-four-euler-division-20261208.md)。
+source-sync27完成实际sparse partial clone和literal pull：公6252b0d84dc95cbd84dccffb72545fae4c2c99e3 @2026-12-08 04:58:20 UTC，私f6e31a44137094973dbae3055f1809b0298b446c @2026-12-08 05:00:10 UTC。两树clean、三README blob未变，root读全日志并逐一比较。run47990469632/job147221225857，decoded log7379B，SHA256 9f6acc430bb01f3418f085150814f31ce02bcf31597556e17567fde70be029ee；完整JSON回执见[本篇note](notes/the-robert-resolvent-the-actual-visibility-fiber-and-source-sync27-20261208.md)。
 
-第38 dbda30670dd3292e75fd9c309fe638faaf319e54/评论7506268169，第37 5d680f330d9aaf59d875dc0abe969958e28de429/评论7506196341，第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。本轮两次non-FF立即literal pull --rebase；第二次遇native恢复，实际成功快进至5896b4829a4ef66d21528575ef84ced6debdede4，04:42:11 UTC前已读完成退出0、clean及公根/题面pins相同。随后环境再次502/offline；API补交保全他会文件force:false。
+第39 5908adbe4dc3a178099a6865542929f5998d7dc9/评论7506473131，第38 dbda30670dd3292e75fd9c309fe638faaf319e54/评论7506268169，第37 5d680f330d9aaf59d875dc0abe969958e28de429/评论7506196341，第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。本轮两次non-FF立即literal pull --rebase；第二次遇native恢复，实际成功快进至5896b4829a4ef66d21528575ef84ced6debdede4，04:42:11 UTC前已读完成退出0、clean及公根/题面pins相同。随后环境再次502/offline；API补交保全他会文件force:false。
 
-04:38 core限流恢复；04:42执行器短暂恢复，literal pull已实成，随后再次offline。所有待推原文已存Git blob；同步26完整回执在第37note，native新回执在本篇note。
-
-本篇请求source-sync27；实际run/log及两库pull回执读到后另补，不能把触发计作实拉。
+04:38 core限流恢复；04:42执行器短暂恢复，literal pull已实成，随后再次offline。所有待推原文已存Git blob；同步26回执在第37note、native回执在第38note，最新同步27回执在本篇note。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
-- public_read_commit: 5896b4829a4ef66d21528575ef84ced6debdede4
-- private_read_commit: dcda63615ac05f86f21b6fc61097b73e2c422c49
+- public_read_commit: 6252b0d84dc95cbd84dccffb72545fae4c2c99e3
+- private_read_commit: f6e31a44137094973dbae3055f1809b0298b446c
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 04:42:11 UTC (native literal git pull --rebase completed; pins read)
-- private_pull_observed_utc: 2026-12-08 04:14:31 UTC (GitHub Actions run26 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 04:58:20 UTC (GitHub Actions run27 literal sparse partial clone/pull)
+- private_pull_observed_utc: 2026-12-08 05:00:10 UTC (GitHub Actions run27 literal sparse partial clone/pull)

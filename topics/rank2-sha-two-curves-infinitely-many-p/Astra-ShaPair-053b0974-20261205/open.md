@@ -198,3 +198,7 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 ## 真全局Euler除法后的原非消失
 
 真实BF在全圆分塔整除C_S=∏(1+q^-1σ_q^-2)：局部Schwartz中心商与Prasad二分给特征零test-data除法，同一p层消共同volume得各经典点统一塔深分母，再以weight-two wild点密性和规范cocycle的Weierstrass余式整降到weight1及完整R。真face仍余H_q，去面并除四δ给z_A=H_S z̃_A；原p商恰(U_J)，Gaussian参考为unit。除后仅每refinement一原分量无条件usual，两原同时usual须εU_J=0 modm。全塔tame式先消distinguished因子，给真有限→singular k_I(τ)=−b u(1)k_{I−q}(Φ)，保持全m阶；不假下层非零。
+
+## 真实visibility fiber的点评价
+
+原Robert函数g的全E[m]加法Weil-resolvent R_w=Σ e(w,P)^−1g(U+P)由分离旧p′极点证明非零、exact角色。实际B=(J_t×E)/graph(−Q_t)的(π,ρ)=([m]X,[m]U)有限fiber精确承载原z_t；Jacobian theta-resolvent S_w补偿另一角色。原D_1处真读数为G_w([D_1])^((s²−1)/m)=e(w,Q_t(F_s²−1)Ã)，并以自足Weil reciprocity等于原mV函数的f(F_sD_1)/f(D_1)之(s+1)/m幂。函数非零不保证该点评价；固定Pell常数在weak ray仍Kummer零，不能替代S_w。

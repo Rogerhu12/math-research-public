@@ -369,3 +369,9 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 真实BF在全圆分塔整除C_S=∏(1+q^-1σ_q^-2)：局部Schwartz中心商与Prasad二分给特征零test-data除法，同一p层消共同volume得各经典点统一塔深分母，再以weight-two wild点密性和规范cocycle的Weierstrass余式整降到weight1及完整R。真face仍余H_q，去面并除四δ给z_A=H_S z̃_A；原p商恰(U_J)，Gaussian参考为unit。除后仅每refinement一原分量无条件usual，两原同时usual须εU_J=0 modm。全塔tame式先消distinguished因子，给真有限→singular k_I(τ)=−b u(1)k_{I−q}(Φ)，保持全m阶；不假下层非零。
 
 [全局整除证明](results/R57-thirty-ninth-supplement-global-removal-of-the-four-imprimitive-euler-factors.md)；[实际有限—奇异律](results/R57-thirty-ninth-supplement-the-finite-singular-law-of-the-divided-bf-system.md)；[归先与同步请求](notes/the-global-bf-division-its-actual-finite-singular-law-and-source-sync27-20261208.md)。
+
+### R57第四十：原Robert函数与单素visibility torsor的两个Weil角色
+
+原Robert函数g的全E[m]加法Weil-resolvent R_w=Σ e(w,P)^−1g(U+P)由分离旧p′极点证明非零、exact角色。实际B=(J_t×E)/graph(−Q_t)的(π,ρ)=([m]X,[m]U)有限fiber精确承载原z_t；Jacobian theta-resolvent S_w补偿另一角色。原D_1处真读数为G_w([D_1])^((s²−1)/m)=e(w,Q_t(F_s²−1)Ã)，并以自足Weil reciprocity等于原mV函数的f(F_sD_1)/f(D_1)之(s+1)/m幂。函数非零不保证该点评价；固定Pell常数在weak ray仍Kummer零，不能替代S_w。
+
+[完整证明](results/R57-fortieth-supplement-the-original-robert-function-and-the-one-prime-visibility-torsor.md)；[归先、范围与actual同步回执](notes/the-robert-resolvent-the-actual-visibility-fiber-and-source-sync27-20261208.md)。
