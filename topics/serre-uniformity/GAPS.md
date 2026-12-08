@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-hilbert-class-polynomial-of-the-original-cartan-field-and-all-same-field-depths**（已证明）：[完整证明](results/R2119-the-hilbert-class-polynomial-of-the-original-cartan-field-and-all-same-field-depths.md)。原同k全深n在Hilbert类域满足λ^12=ψ^12（由真正degree1主理想、同一切向CM型），任map轨≤nΠ∏gcd(12,p+1)；固定A方向jet给H_D原整数每个素幂及∞权，故n≪k,ε(1+ωF_D)^{2+ε}，非积分单p^h有平方界。用∆=1任local长模与全部根碰撞合计，进一步有效n≪ε|D|^{1/2+ε}(1+ωF_D)^{2+ε}。J=6912uv/(u+v)²、v2(u+v)=2使所有原k唯一−3，故任高极点及任动rough分子支持族有全p界；完整粗筛+一个split Waterhouse素排剩余p>37，真Tate单位预设B次幂。
+
 **R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole**（已证明）：[完整证明](results/R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole.md)。五原cubic的固定S3域有两个独立单位u_i及∏u=1；每个真pole（含r≡−1 modP）在norm-one群给全模P的非齐次行，可与同一Q*所有contact行联立。原CM torsion字段之外的Kummer核精确(Z/P)²×Z/M，split/inert候选比例分别3/P−3/P²+1/(P²M)、1/P，未假实际pole分布。最小残余R_P给同一非零整数D_s承全部s=(r−χ)/P真pole，log|D_s|≤s(1.5logR_P+C)；R_P=1迫每极r≫PlogP并对所有p>37排r=2P±1。
 
 **R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications**（已证明）：[完整证明](results/R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications.md)。固定detδ且Galois/sign稳定的真实局部map候选清单D，一次全局预算就给全部q总接触质量≪|D|(1+H)/(NT)，无prime数因子。写X=a+bσ，固定[a]类只有≤4NΠ个候选，三个必有轨各需≫T/Π个不同实际trace类；保持CM环于g|N的全部质量≪HΠ·2^ω(g)(N/g)²/T。故同批近全scalar Frobenius的Q*素也须在至少√T/N^η指数上使实际两Cartan不同；大p残余两环生成全M2。任意支持上若trace类有界仍给裸p≪1+t²，未假设一般非半线性质量消失。

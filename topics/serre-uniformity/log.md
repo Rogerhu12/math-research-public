@@ -384,3 +384,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五原cubic的固定S3域有两个独立单位u_i及∏u=1；每个真pole（含r≡−1 modP）在norm-one群给全模P的非齐次行，可与同一Q*所有contact行联立。原CM torsion字段之外的Kummer核精确(Z/P)²×Z/M，split/inert候选比例分别3/P−3/P²+1/(P²M)、1/P，未假实际pole分布。最小残余R_P给同一非零整数D_s承全部s=(r−χ)/P真pole，log|D_s|≤s(1.5logR_P+C)；R_P=1迫每极r≫PlogP并对所有p>37排r=2P±1。
 核验：源26039 root/height全文、前21736另global全文；root直读Milne Kummer Th5.30/Rem5.32，独核两符号Frob、primepower单射/相交、精确hyperplanes、整数D_s及五D1/D2素分解。
 实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-hilbert-class-polynomial-of-the-original-cartan-field-and-all-same-field-depths.md完整证明及五表同步。
+原同k全深n在Hilbert类域满足λ^12=ψ^12（由真正degree1主理想、同一切向CM型），任map轨≤nΠ∏gcd(12,p+1)；固定A方向jet给H_D原整数每个素幂及∞权，故n≪k,ε(1+ωF_D)^{2+ε}，非积分单p^h有平方界。用∆=1任local长模与全部根碰撞合计，进一步有效n≪ε|D|^{1/2+ε}(1+ωF_D)^{2+ε}。J=6912uv/(u+v)²、v2(u+v)=2使所有原k唯一−3，故任高极点及任动rough分子支持族有全p界；完整粗筛+一个split Waterhouse素排剩余p>37，真Tate单位预设B次幂。
+核验：35138 root全文、height§1–4、kummer§5独审；root亲读Milne12.16/12.18，逐项核degree1切向、1/(2s)权、独立c4/c6的∆1模、D变常数、Bonferroni全积/误差与split Frobenius最终排除。
+实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
