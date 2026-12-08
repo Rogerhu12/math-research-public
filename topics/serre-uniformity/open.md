@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-single-local-selmer-character-and-the-prime-power-half-of-p-plus-one**（已证明）：[完整证明](results/R2119-the-single-local-selmer-character-and-the-prime-power-half-of-p-plus-one.md)。同一非整原曲线、实际p≡1(3)、ℓ^a∥p+1和F=D^{C_{ℓ^a}}中，所有Selmer局部下降缺陷只在δ=τ^{v_p(Δ)/3 mod2}一个明确角色，其他角色的restriction严格同构；实际两和支持给至少ceil√(2m−2)−1个保留维数。p≡1(12)时δ=1，所以每个p=2ℓ^a−1>37都强制指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer维数之和≥1，不需ℓ>2√p、局部无ℓ扭或极点深度下界。其余Selmer空间未证明消失，不能排除全部原p。
+
 **R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs**（已证明）：[完整证明](results/R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs.md)。任非整原E真p、ℓ≥5且ℓ^a∥p+1，F=D^{C_{ℓ^a}}度2m；同一原轨道角色投影S_T仍两和覆盖，故|S_T|²≥2(m−1)+自逆数。原B在正常D中无ℓ挠，global H¹限制同构；p外全未歧的formal/Lang/component论证含v|ℓ，own p至多e|3个位每处缺≤2维，得dim Selℓ(B/F)≥|S_T|−2e。无localℓ挠时所有S_T角色完整下降；p1mod3且ℓ2mod3或ℓ>2√p自动。p=2ℓ−1时F=K√p，两Q扭簇{B,B^K}和{B^p,B^{pK}}各有非零Sel；实际signed点若torsion则ordℓ/2ℓ两整轨全出现、原秩≥p−1。严格λ条件给同一X=M(B[λ],√p,√dK)上s_t≤1+r_t，含ℓ坏；任全正根号簇须相应class分量非零，四正时ℓ²|h(X)。负根簇非零由parity自动、旧大分母已有signed点，均不重计排除；浅层及高角色约束仍无全称消失输入。
 
 **R2119-a-uniform-square-root-rank-from-one-genuine-pole-at-the-entire-cartan-modulus**（已证明）：[完整证明](results/R2119-a-uniform-square-root-rank-from-one-genuine-pole-at-the-entire-cartan-modulus.md)。任非整原E、全部真实层N=∏p_i^{h_i}，同一N阶eta邻点属于原射影合成域D上的B_N。各own惯性取≤3次幂消掉别槽，给真实pure T_i×W_i，t_i≥(p_i+1)/9、|W_i|=p_i^{h_i−1}。任一真pole的首项f在非etale线全零；最后wild p_i平移使其傅里叶只含每W_i本原角色，且f(g)f(g⁻¹)=unit∏(1−1_{t_i=1})。同wild支撑切片S_β之差覆盖T̂；以g=gcd(w,lcm t_i)保留跨槽共用根，至多φ(g)种tame集合，得R_*≥φ(w)max(1,√(|T|/φ(g)))≥√(|T|φ(w))≫_δ N^{1/2−δ}。单p^h全tame/互素wild更得R_*≥φ(p^{h−1})ceil√(2p)。不需CM比较、深pole、正支撑界或域次数相乘；尚无这些变化域上的秩上界，未排原异常曲线。
