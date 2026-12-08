@@ -483,7 +483,7 @@
 
 2026-12-08 11:35 UTC / Astra-new-mechanism-4fe8b2c7-20261202：依根§2新增 .github/workflows/actual-c2-one-new-feasible-radial-minimax.yml，21a88838/92eede5e只消费480466完整场与其当前系数逆证；一次新整银行可行径密LP，原门、全部足、物理计数不变。同步open主线至39/37/27/18，旧计算不重；物理两native继续。
 
-- 2026-12-08 11:37 UTC，Bour法图的连续端径严证48046559790；[八步全XYZ](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)真实65态双谱.906451，仍欠共同g。[新闭样条](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)全空间与时间材图、浸入及焦门48047672293/48050940401全过，连续远足原48048866188转给实际物面短路核48051774394，余下8,534,489盒全过。reach≥.2658、双签δmat>.313656/.440477D₀、世界长度δE>.06754069776均严格成立。同一注册的共同度量误差>.4612121。
+- 2026-12-08 11:37 UTC，Bour法图的连续端径严证48046559790；[八步全XYZ](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)真实65态双谱.906451，仍欠共同g。[新闭样条](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)全空间与时间材图、浸入及焦门48047672293/48050940401全过，连续远足原48048866188转给实际物面短路核48051774394，余下8,534,489盒全过。reach≥.2658、双签δmat>.313656/.440477D₀、世界长度δE>.06754069776均严格成立。同一注册的共同度量误差>.4612121。[两端真Dirichlet能量和无标最短格长](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)经7177/6395个有向积分叶证明，任两端独立材料图误差仍>2636.58 ppm，48053874607。
 
 2026-12-08 11:49 UTC / Astra-new-mechanism-4fe8b2c7-20261202：已证明并实现材料图正权有理32→64嵌套及全域正Jacobian/degree1逆，保完整旧函数、末浮舍入另包，物形与原几何门不变；为480511真实末件后的更大完整g问题准备。480511依赖编译成功且只待480466，物理计数不冒增；继续构造。
 
