@@ -15,7 +15,7 @@ and the lower roof to its opposite. With the same vertical boundary this is stil
 \]
 Take the boundary of \(K_a+R B^3\). Its principal curvatures with the convex sign are \(k/(1+Rk)\) for the core curvatures \(k\ge0\), hence are at most \(1/R\). The wall remains on the original \(\Gamma\). Replace its strip \(1.09<|y|<1.33\) by \((\Gamma+w(y)n,y)\), \(w=.002[4u(1-u)]^3,\ u=(|y|-1.09)/.24\). The replacement and its first two derivatives meet the old wall. It has both signs of Gaussian curvature. Its absolute principal curvatures are bounded by 1.10 and .834 as in the preceding construction.
 
-For the entire new surface \(F\), take \(r=.89,\ C=F-rN\). Off the replacement \(C=X_i+(R-r)N\) at a supporting point of \(K_a\). Since \(I\subset K_a\), \(N\cdot(C-\pi_I C)\ge R-r=.010\). On the replacement the identical original estimate uses \(|C_y|<H\) and the positive horizontal support of \(\Gamma\). The [capsule transversality and nested parallel layers](R940-a-single-transversality-test-against-the-capsule-suffices-for-the-entire-two-sided-normal-tube.md) or the ray proof in the preceding carrier note therefore gives geometric reach at least .89 for every \(a\), with one common capsule segment. Here all principal curvature bounds are strict at \(1/.89\).
+For the entire new surface \(F\), take \(r=.89,\ C=F-rN\). Off the replacement \(C=X_i+(R-r)N\) at a supporting point of \(K_a\). Since \(I\subset K_a\), \(N\cdot(C-\pi_I C)\ge R-r=.010\). On the replacement the identical original estimate uses \(|C_y|<H\) and the positive horizontal support of \(\Gamma\). The nested-layer ray proof in the preceding carrier note therefore gives geometric reach at least .89 for every \(a\), with one common capsule segment. Here all principal curvature bounds are strict at \(1/.89\).
 
 A point of \(K_a\) has \(|x|\le3.252,\ |z|\le.195,\ |y|<1.365+f_a(x)\). The maximum of \(x^2+[1.365+a-ax^2/X^2]^2\) on \(0\le x^2\le X^2\) occurs at one of its two endpoints because it is a convex quadratic in \(x^2\). Consequently the whole physical diameter including the strip is at most
 \[
@@ -36,3 +36,15 @@ The negative strip is part of the soft region. If its present embedding were hel
  (1+\kappa_\Gamma(s)w(y))^2\,ds^2+(1+w'(y)^2)\,dy^2 .
 \]
 The curves with \(s\) constant are the equatorial normal geodesics in the common distance coordinate \(\int\sqrt{1+w'^2}\,dy\). An exact isometric extension of the circle clock would therefore act on this strip by \(s\mapsto s+t\). Since \(w>0\) and \(\kappa_\Gamma\) is not constant, these particular metrics do not admit the clock. Genuine space/metric changes on the strip are available while keeping the actual specified seats open. This explicit family gives strictly feasible geometric initial shapes for the complete Green functional; convergence to zero of that functional still requires changes beyond the single parameter \(a\).
+## Whole-hemisphere measurements
+
+Native run 47967969085, job 147146449476, succeeded. Artifact 16126531678 has 42215357 bytes and SHA-256 4a2bd7f9607932fa62f7e8dc1e6ca3cfde9c085e59209c54b026c7ae3996f6b2. It includes both true Cartesian two-jets on 58113 disk nodes per hemisphere for every height and contains both independently assembled Green fields and their complete level data.
+
+| Lift | Pole height | Curved mesh 20447, positive price | Curved mesh 72636, positive price | Finer area-minus-length price | Sampled inner-ball diameter |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 2.26362544 | 43.83209 | 43.71104 | 43.53317 | 8.82510627 |
+| .7 | 2.96362544 | 26.30118 | 26.06692 | 25.99747 | 8.82980686 |
+| 1.4 | 3.66362544 | 16.50226 | 16.14016 | 16.10553 | 8.83458084 |
+| 2 | 4.26362544 | 11.88599 | 11.22875 | 11.16993 | 8.83875761 |
+
+The finer positive price fell by 74.31 percent. Dividing by the actual hemispherical area times (2\pi) gives .13638 and .02455 at the two endpoints. The four independent Cartesian two-jet finite differences had relative errors below (4.5\times10^{-7}). The finest endpoint maximum sampled absolute principal curvature was 1.109319 and the minimum Gaussian curvature was −.68814. The continuous tube proof above is independent of the discretizations. The observed Green decrease has two supporting spatial grids and two coarea integrations; a directed continuous PDE error estimate is still required for a certified decrease. In particular the fixed Cartesian radial-log peak increases to 9.2350 even as the intrinsic Green objective falls, so that one chart's raw distortion cannot replace the properly registered area test.
