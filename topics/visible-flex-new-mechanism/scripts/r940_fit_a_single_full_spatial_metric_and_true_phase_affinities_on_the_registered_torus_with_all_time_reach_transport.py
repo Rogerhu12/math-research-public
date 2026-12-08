@@ -6,6 +6,8 @@ import time
 import numpy as np
 
 import r940_solve_the_full_marked_torus_relative_matrix_inequalities_in_phasewise_world_affinities_with_a_physical_reach_and_procrustes_certificate as affine
+import r940_repair_the_fourteenth_torus_at_its_true_focal_extrema_and_initial_diameter_before_advancing_the_full_metric as repair
+import r940_release_both_rigid_material_origins_on_a_closed_torus_and_reprice_the_true_world_markers as origin
 import r940_advance_the_eleventh_periodic_torus_in_conformal_and_independent_material_directions_with_moving_macroscopic_witnesses as source
 
 
@@ -15,10 +17,14 @@ old,chart,END,MARK=source.old,source.chart,source.END,source.MARK
 def read_parent():
     scene,H,bg,replay=source.restore()
     key=os.environ.get('RETURNED_PHYSICAL_PARENT','eleven')
-    if key=='eleven':return scene,H,replay
+    if key=='eleven':return scene,H,replay,None,None,None
     if key!='advanced':raise ValueError('unrecognized physical parent')
-    d=source.prior.prev.saved.phys.read('actual-torus-after-dirac-and-material-fields-with-free-endpoint-witnesses.npz')
+    from pathlib import Path
+    loc=list(Path('saved-registered-inputs').rglob('actual-torus-after-dirac-and-material-fields-with-free-endpoint-witnesses.npz'))
+    if len(loc)!=1:raise ArithmeticError('missing or duplicated actual fourteen-step parent')
+    d=np.load(loc[0])
     bw,bq=source.cf.Basis(7,4),source.cf.Basis(3,2)
+    ancestor=scene
     for v,q in zip(d['world_steps'],d['material_steps']):
         scene=source.joint.Total(scene,bw,bq,d['clock'],v,q)
     def HH(u):
@@ -31,7 +37,7 @@ def read_parent():
         w=scene.six(float(d['phase'][j]),x[ii])
         audit.append(abs(w-d['six'][j].reshape(-1,6,3)[ii]).max(axis=(0,2)).tolist())
     if np.max(audit)>2e-7:raise ArithmeticError('advanced input physical replay')
-    return scene,HH,dict(advanced=audit,previous=replay)
+    return scene,HH,dict(advanced=audit,previous=replay),ancestor,d['witness'],d['weights']
 
 
 def field_tables(scene,H,x,t):
@@ -100,7 +106,22 @@ def evaluate(scene,metric,control,knots,x,t):
 
 
 def main():
-    tic=time.monotonic();scene,H,replay=read_parent()
+    tic=time.monotonic();scene,H,replay,ancestor,support,weights=read_parent()
+    repair_data=None;registration=None;coeff=np.empty(0)
+    if ancestor is not None:
+        scene,repair_data,ok=repair.run(scene,ancestor,H,old,chart,END,MARK,support,weights,source.response.pose_price)
+        with open('physical-repair-register-for-the-fourteenth-torus.json','w') as f:
+            json.dump(repair_data,f)
+        if not ok:
+            result=dict(parent='fourteen',full_repair=False,original=repair_data['original'],
+                actual_attempts=len(repair_data['attempts']),elapsed=time.monotonic()-tic)
+            with open('whole-affine-torus-physical-constraints-and-spatial-metric-exchange.json','w') as f:json.dump(result,f)
+            print('RESULT '+json.dumps(result,separators=(',',':')),flush=True)
+            return
+        coeff=np.array([scene.restore_amount,scene.growth,scene.width,scene.growth_width])
+        dinit=repair_data['accepted']['initial_diameter']
+        scene,registration=origin.run(scene,H,old,chart,END,support,weights,source.response.pose_price,dinit,affine.time_basis)
+        with open('entire-physical-movie-material-origin-price.json','w') as f:json.dump(registration,f)
     x=chart.grid(65,31)
     x=np.vstack([x,[[.195480620155,.3621016949],[.5075785124,.5512352941],[.1847099237,.753338983]]])
     t=np.unique(np.r_[np.linspace(0,END,33),.025,.075,.10,.1125])
@@ -146,11 +167,13 @@ def main():
     result=dict(parent=os.environ.get('RETURNED_PHYSICAL_PARENT','eleven'),starting_relative=start_relative,
         start_free_log_lower=lo,best_work_free_relative=best_relative,definition_relative=centerprice,
         definition_free_log_lower=centerlower,held119=held,geometry=geom,
+        origin_max=registration and registration['max_abs'],full_repair=repair_data is not None,repair_coefficients=coeff.tolist(),repair_margin=repair_data and repair_data['accepted']['margin'],
         continuous_nonshrinking_affine_maps=len(cert),initial_witness=float(m0),final_witness=float(actual_macro),
         exchanges=runs,seconds=time.monotonic()-tic)
     np.savez_compressed('complete-torus-world-affinities-and-one-free-analytic-two-dimensional-metric.npz',
         six=refs.reshape(48,96,32,6,3),phase=old.DEFINITION,knot_time=knots,P=best,
-        common_log_cholesky=metric.c,witness=mx[ids],weights=weights)
+        repair_coefficients=coeff,origin_knots=np.asarray(registration['knots'] if registration else []),
+        origin_controls=np.asarray(registration['directions'] if registration else []),common_log_cholesky=metric.c,witness=mx[ids],weights=weights)
     with open('whole-affine-torus-physical-constraints-and-spatial-metric-exchange.json','w') as f:
         json.dump(dict(summary=result,replay=replay),f)
     print('RESULT '+json.dumps(result,separators=(',',':')),flush=True)
