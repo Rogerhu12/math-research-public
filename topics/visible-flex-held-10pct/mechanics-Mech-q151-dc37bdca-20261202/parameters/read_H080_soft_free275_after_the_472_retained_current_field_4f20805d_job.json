@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free275-after-the-472-retained-current-field",
+  "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free275_after_the_472_retained_current_field_4f20805d.json",
+    "--plan-sha256",
+    "a5050c3db70ecb5ec7ecd26e65ef77fb8efb1965d05b16f948474275eb8b8479",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

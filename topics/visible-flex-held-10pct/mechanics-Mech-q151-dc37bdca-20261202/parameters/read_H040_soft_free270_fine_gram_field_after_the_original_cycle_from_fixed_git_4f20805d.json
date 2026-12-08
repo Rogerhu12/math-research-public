@@ -1,0 +1,48 @@
+{
+  "schema": "q151-read-h040-fine-gram-and-signed-git-cycle-v1",
+  "entry": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+    "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+  ],
+  "legacy_reader": [
+    "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+    "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832"
+  ],
+  "producer": [
+    "scripts/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+    "c0f5922d76c5835aef02f35f5cd68ace5d37f435e2a43fde2c1253ea4efb1681"
+  ],
+  "readers": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+    ]
+  ],
+  "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+  "physical_request": [
+    "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.json",
+    "363fe7bea2bbb4fe42007e8e3f6265d0fa75e25922f65115ea81c1b1366c0429"
+  ],
+  "physical_job": [
+    "parameters/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d_job.json",
+    "722a3cee63edb28401a3257825197806396b92cea385a74b7c438420bac4f1b4"
+  ],
+  "expected_execution": [
+    48056740499,
+    147444161026,
+    "991621960c58039ffa92e85e7a3824de064a5802"
+  ],
+  "archive": {
+    "run_id": 48056740499,
+    "job_id": 147444161026,
+    "source_commit": "991621960c58039ffa92e85e7a3824de064a5802",
+    "archive_id": 16189467664,
+    "archive_name": "q151-extension-48056740499-1-H040-soft-free270-continue-four-steps-with-the-original-cycle-from-fixed-Git",
+    "archive_bytes": 1446457,
+    "archive_sha256": "ca62f71ece4f0e6c9a613e80ebf5720b18fe9bb7b9c7b734549997cbc82592e2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-material-field-after-the-474-signed-Git-cycle-run",
+  "script": "read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.json",
+    "--plan-sha256",
+    "49381bdcbb0d9993358ea459cf7feb58356c03933f9fd05fb232eb0866dfeffc",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

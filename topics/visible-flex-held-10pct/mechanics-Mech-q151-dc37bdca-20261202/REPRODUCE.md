@@ -199,3 +199,11 @@ H8使用`read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent
 `results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/output/cycle.json`的小索引指向固定ce57801a685fd0c7053e68f91434da535706b442的576117 B原文；原c23ee3a79b34353470cb7570c8b8494120f6877d同路径具有同一Gitblob6443c2efe2d715c871cceeaf27faff816e5cb37e。原run3746 B/4d68fb98…登记cycle SHA62d531a9c96b2d5463ea2d603a50e8846264e5c0fc8324bd9f46ed652cef037e。
 
 第一Step6在既有fixed/free、soft/free单件恢复之后，运行`restore_original_H080_soft_sync_native_cycle_location_4f20805d.py`，核小表和索引后按固定Git恢复工作树原文、复核三签，并要求index逐字不变，随后原TAR与科学消费者继续。相对485恢复器只换登记常量和事件名；不把尚未执行的新增调用称为已实测恢复。本次无新数值作业。
+
+## 489：原场、材料工作和原接收器
+
+本批master含四项：原free50读器c0739b52…接472实际16187454497/9532460/9e11b10a…；原275读器55e67135…接16188791732/478863/74cd4276…；原H4soft270双源读器a27f2c84…接474实际16189467664/1446457/ca62f71e…；原H8657物理入口8fe09066…仅加487实际restore路径与SHA5313f3b1…，先继续i11已1501块试点。
+
+各整件参数/作业三签与完整实际artifact身份见本批来源。free50、275参数由原待绑定模板仅填已观察执行/归档；275 solver_step取真实failure，original_manifest仍null。H4soft270保原outer/inner和精确Git cycle消费来源。三读器只接收既存数组、能量、方向、决定和游标，不新增平衡。
+
+H8657的后继pure模板1197 B/1019acec…保previous_restore为本次487实际对象，future expected_execution/archive仍空，完成后才绑定。H4sync105实际63454 B/440ae7d0…当前30步、i30原trial28/2218，后继483首quality epoch的received/root_received均应指该实件，原pending不套新策略。任何后续数值仍须原驻点与相邻2%核对，当前两场不称收敛。

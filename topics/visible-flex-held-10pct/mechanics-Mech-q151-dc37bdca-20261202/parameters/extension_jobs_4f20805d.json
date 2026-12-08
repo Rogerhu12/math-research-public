@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 487,
+  "batch": 489,
   "jobs": [
     {
-      "name": "read-H040-fixed-sync-return105-471-material-and-binary64-sources",
-      "script": "read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+      "name": "read-H080-fixed-free50-after-the-472-scaled-gradient-continuation",
+      "script": "read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_actual_471_saved_material_and_binary64_sources_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_free50_after_the_472_24_step_scaled_gradient_continuation_4f20805d.json",
         "--plan-sha256",
-        "0f8ae1fd06cbfb0aa5645d4f3f313fa33be756cfe59148318479881469fd96c5",
+        "3254d973cb870178f7a65896c87b163f81bc4c266fbd9c2cf6edd5d7cdcac51e",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,13 +17,53 @@
       ]
     },
     {
-      "name": "read-H080-soft-sync90-657-membrane-field-and-original-work-after-471",
-      "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+      "name": "read-H080-soft-free275-after-the-472-retained-current-field",
+      "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.json",
+        "{task}/parameters/read_H080_soft_free275_after_the_472_retained_current_field_4f20805d.json",
         "--plan-sha256",
-        "dfe59fd3fc7232c430892c71f61062a905c3b407133db57550c02a37b7dacc4e",
+        "a5050c3db70ecb5ec7ecd26e65ef77fb8efb1965d05b16f948474275eb8b8479",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-soft-sync90-657-from-11-steps-and-the-1501-tile-trial",
+      "script": "contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.json",
+        "--plan-sha256",
+        "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0",
+        "--resume",
+        "{task}/results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+        "--resume-sha256",
+        "5313f3b193d71a1defed4d41a9a4c9123d1bf849976a3f39a8d36ea1c4d23656"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-material-field-after-the-474-signed-Git-cycle-run",
+      "script": "read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.json",
+        "--plan-sha256",
+        "49381bdcbb0d9993358ea459cf7feb58356c03933f9fd05fb232eb0866dfeffc",
         "--grid-dir",
         "{grid}",
         "--out",

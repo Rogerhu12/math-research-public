@@ -1,0 +1,36 @@
+{
+  "producer": [
+    "scripts/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+    "4158c88fd465d6c77c02266737caf363ea918d09cb9d5cba5b0800c3d958c6fb"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_fixed_free50_continue_24_accepted_steps_and_906_trial_tiles_in_the_scaled_gradient_epoch_4f20805d.json",
+    "363fb34e2168edcc2e378763a6fb9a0c59cae259fd86c263475038296e03dffa"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_fixed_free50_continue_24_accepted_steps_and_906_trial_tiles_in_the_scaled_gradient_epoch_4f20805d_job.json",
+    "7952771089464b0090ca8cd5dbf9837bd5664af255b4eed6639f22670fc20881"
+  ],
+  "baseline_reader": [
+    "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+    "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+  ],
+  "baseline_reader_plan": [
+    "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+  ],
+  "expected_execution": [
+    48054588628,
+    147436838399,
+    "4d2ebe9245b690d531b6d9f82a469e8f1b17a875"
+  ],
+  "archive": {
+    "run_id": 48054588628,
+    "job_id": 147436838399,
+    "source_commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+    "archive_id": 16187454497,
+    "archive_name": "q151-extension-48054588628-1-H080-fixed-free50-continue-24-accepted-steps-and-906-scaled-gradient-trial-tiles",
+    "archive_bytes": 9532460,
+    "archive_sha256": "9e11b10ad649afbe36504143ca54f9608b88785a5273929191c17df60417f4c0"
+  }
+}

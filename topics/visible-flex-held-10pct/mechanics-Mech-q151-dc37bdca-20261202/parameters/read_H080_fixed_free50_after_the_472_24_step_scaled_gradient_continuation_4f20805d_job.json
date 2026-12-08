@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-free50-after-the-472-scaled-gradient-continuation",
+  "script": "read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_free50_after_the_472_24_step_scaled_gradient_continuation_4f20805d.json",
+    "--plan-sha256",
+    "3254d973cb870178f7a65896c87b163f81bc4c266fbd9c2cf6edd5d7cdcac51e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
