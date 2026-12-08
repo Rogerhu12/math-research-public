@@ -191,3 +191,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 14:51:16 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48084461965实际新ρ全径7261盒0未决，K上界1.081242047<.98/r²，完整710859点Gram .208106；新目标更换另记，原物理焦未修。推完整参数/证明/回执，下一实体共同锥加入当前真径K，不再固定已否定旧目标。
 
 2026-12-08. [Whole corrected torus target](results/R940-an-exact-curvature-compatible-common-torus-target-has-both-signed-area-budgets-and-a-measured-full-tensor-cost.md), [two actual physical/material exchanges](results/R940-two-joint-world-and-marked-material-steps-reduce-the-full-common-metric-peak-on-the-returned-equal-area-torus.md).
+
+2026-12-08 14:58:34 UTC / Astra-new-mechanism-4fe8b2c7-20261202：在旧48044740231到期前续原20min双partial pull；改 .github/workflows/actual-dual-partial-pull-continuation.yml 的本会话独立并发组和唯一旧run身份，新真实双pull/README检查成功才退旧。计算和共同度量工作继续。
