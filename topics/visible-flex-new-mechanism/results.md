@@ -8,6 +8,10 @@
 
 ## 新增结论
 
+- [一次全场补点的第25个真实C²盘几何步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)，6bf3a135/a97163a4，47971672684；212482站缺7.06e−16，仅有限几何，径规log.34076，真父art16127967379。
+- [新C²盘24个实际几何步](notes/2026-12-08-twenty-four-actual-C2-disk-steps-reduce-the-real-geometric-defect.md)，b9a25367/30d4776d，父16126378294不重做。
+- [真硬形首轮0步及全部真实保留方向](notes/2026-12-08-the-first-true-hard-offset-path-retains-zero-steps-and-its-actual-directions.md)，6c2398d4/68d31155，47963538205；下一采用真实H(k(α))和自由系数同步回溯。
+
 - [完整曲率有符号的核与实际装片共用直径、双侧管证](results/R940-a-semiconcave-signed-core-gives-a-whole-positive-and-negative-curvature-cap-with-reach-point-nine-and-the-original-complete-seat.md) d12cb4dc。
 - [整盘 Green 缺陷的逐点度量界及圆座精确配准](results/R940-the-whole-Green-coarea-price-controls-the-uniform-registered-metric-and-the-entire-open-panel-seat.md) e75ac464。
 - [整闭两单位抬高与两网真实 Green 价格](results/R940-a-two-unit-concave-core-lift-preserves-the-whole-normal-tube-of-four-large-registered-hemispherical-carriers.md) 877504a4。
