@@ -142,3 +142,5 @@
 
 - [原非圆体的真实初径与新恒输运角截面的完整等面积材图](results/R940-the-frozen-asymmetric-torus-passes-its-own-diameter-scaled-sampled-thickness-and-the-constant-holonomy-torus-has-an-explicit-equal-area-world-atlas.md)。原初径严界2.614，末径真弦≥2.78029894；新截面49时测得整材张量。
 - [两独立真实周期方向和重新通过采样厚度的调和注册整环](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)。97时焦积.979596，材料两签.328743D/.416506D，任意公共正定张量的现有注册误差仍为.496622。
+
+- [Gauss Hamiltonian frame lifts and the directed rank-253 integrability test on the thick rational torus](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md).
