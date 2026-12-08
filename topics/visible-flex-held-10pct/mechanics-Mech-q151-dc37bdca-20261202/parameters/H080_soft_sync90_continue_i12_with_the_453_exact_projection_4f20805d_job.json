@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-sync90-resume-i12-with-the-exact-signed-453-projection",
+  "script": "contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d.json",
+    "--plan-sha256",
+    "2803a4dd1053eb06d2ec0f39f9f9674db45db49dd5605b03b9f007b07dcfcd74",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "q151-read-only-native-rules-refresh-origin-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "label": "R142",
+  "implementation": {
+    "path": "scripts/rules_pull_private_sparse_index_4f20805d.py",
+    "bytes": 5128,
+    "sha256": "b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0",
+    "source": "18aaa4fa1696516bf8d81d64b845279c228e04ae"
+  },
+  "receipt": {
+    "path": "results/rules_refresh_native_R142_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "23cb8cb599bd110e829b71197d19750dcceea91cdeffdea767fd9fe9fdb15c61",
+    "git_blob": "c47f638046461948145d1b60cf06f64eb1021d5c"
+  },
+  "original_output": "rules.json",
+  "execution": "Call unchanged refresh() for each repository in separate temporary sparse clones, concurrently; identical receipt schema.",
+  "roots_unchanged": true,
+  "no_private_contents_exported": true,
+  "partial_clone_filters": {
+    "math-research-public": "blob:none",
+    "math-research": "tree:0"
+  },
+  "private_sparse_index": true,
+  "next_actual_pull_before_utc": "2026-12-08T05:02:18.651969+00:00",
+  "next_planned_refresh_utc": "2026-12-08T04:35:00+00:00"
+}

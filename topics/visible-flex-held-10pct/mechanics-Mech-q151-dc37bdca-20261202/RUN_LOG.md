@@ -214,3 +214,20 @@ H060固定／自由80°的452 job147172464222在03:20:20 UTC退出。原模型�
 [R140及H6原件接收](results/received_452_and_R140_actual_receipts_4f20805d/import.json)由2868 B脚本、1996 B签名参数直接从整ZIP抽取四份原JSON，字节/SHA均同；没有重新生成规则或原失败记录。R140双仓真实pull为03:22:53.058000／03:22:59.131198 UTC，三README均未变；该次发布仍受活动phase-summary指针问题阻断，455已修复。
 
 [R141原生实际回执](results/rules_refresh_native_R141_4f20805d.json)1548 B／`81dd837c69646f7bbb9d2560c3993961bc109455482a30549296dd18508211dd`，双仓main pull分别03:35:10.634774／03:36:40.632920 UTC。公开blob:none部分克隆、私库tree:0稀疏索引，沿用5128 B／b815923d…规则脚本；公开根、课题和私根README均未变。旧本地两份克隆未改。下一双仓实际pull须早于04:35:10 UTC，计划04:05。公开工程克隆03:45:10又实际pull并核README未变，不以此延长私库时限。
+
+
+## 457：精确原投影接续H080软指／同步90°
+
+[物理包装器](scripts/contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py)19930 B／SHA256 `73d695c589678bcc69791ddef4879ba57784ec8548e335c8602f7847e97055f7`，参数2431 B／`2803a4dd1053eb06d2ec0f39f9f9674db45db49dd5605b03b9f007b07dcfcd74`，[真实外层作业](parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d_job.json)593 B／`ec23b241d1e33b8d838976100082a6122779d18c6367793d11b3ae2c4998df88`。它读取453整签名ZIP中的原矩阵，给原425.model_matrix传P_exact；原W/H0/局部块/Gram等验证及原非对称H返回均保留，再由原solver对称化。四原哈希、实际非对称H和对称结果必须同时吻合，原verify_current先成功返回才写验证通过。
+
+当前仍是432十二受理步、i12短步1979/2218（余239及95跨），余力7.70635349×10⁻⁴未驻。本批只接原未完搜索；方向、步长、Armijo、半径、梯度割线、材料源和2×10⁻⁵驻定门不改。453结果只解决原投影重建，不代表该场已收敛。
+
+外层entry/plan/job与原425 inner marker分开登记。未来从本包装归档继续时，构造器只对两个来源条件展开真实外层和inner计划，原其余恢复检查不改。[纯读适配器](scripts/read_H080_soft_sync90_material_field_after_the_exact_432_projection_4f20805d.py)11611 B／`30cb9bed8a74c5ef994b69b93a8133599498faab02e23523e7f203072a8dd490`，仍执行原H8数组／源／方向／游标读取和旧前缀比较；只有四哈希、当前初始checkpoint及原verify_current均实过才可restorable。784 B模板仅未来execution/archive为空，没有派未绑定读档。
+
+静态核验包括源码编译、原构造器两处唯一锚编译、真实453报告/run/job/命中摘要，以及445旧接受场与新纯读接口核对。大NPZ不入Git。457是此包装的首次物理执行，实际是否通过恢复或推进必须查自身回执，不能用静态核验替代。
+
+456已原生提交18aaa4fa1696516bf8d81d64b845279c228e04ae，run47983050557：H4softfree270 job147196806340、H6诊断job147196806426。第一次push非快进后立即pull --rebase，再推成功；03:58:57／03:59:16两次pull后公开根及课题README均未变。04:02两job均仍准备，未据此报新数值。456 checkpoint头的04:01 UTC是整理时间标记；实际提交与pull时刻以上述真实回执为准。
+
+### R142原生双仓拉取
+
+[R142原件](results/rules_refresh_native_R142_4f20805d.json)1548 B／SHA256 `23cb8cb599bd110e829b71197d19750dcceea91cdeffdea767fd9fe9fdb15c61`；沿原5128 B规则脚本，双仓实际pull于04:02:18.651969／04:02:26.757564 UTC完成，三README均未变。下一实际双pull早于05:02:18 UTC，计划04:35。规则克隆独立于工程发布克隆，私库正文未导出。

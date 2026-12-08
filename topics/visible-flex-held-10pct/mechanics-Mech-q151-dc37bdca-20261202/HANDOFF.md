@@ -4,7 +4,7 @@ Q0–Q5继续，七个手持局部门槛及H8软自由265/275仍影响答案。�
 
 ## 恢复与已闭合项目
 
-当前notes/batch456_root_runtime_incremental_checkpoint_4f20805d.json；完整455固定f9f5ea9b081c66ff0b4b933a3be681089ca857cd，61408 B/1c40767259e69cb4d52f91408838ca123deba281892d71af462df4de773e9fc3。18 helper来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用当前helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
+当前notes/batch457_root_runtime_incremental_checkpoint_4f20805d.json；完整456固定18aaa4fa1696516bf8d81d64b845279c228e04ae，79809 B/852d08ef9af73f5e8960e414dc35267ca8175ee0a4e2ebc3e4bbc96157c449e4；更早完整455固定f9f5ea9b081c66ff0b4b933a3be681089ca857cd。18 helper来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用当前helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
 
 30°M15、90°M17井鞍净垒，H8软自由270三源/面/空间与H4固定自由75三门均已闭合。604图在MAIN435，不重画。不开新完整细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°门槛。
 
@@ -18,7 +18,7 @@ H6固定自由80的452在主投影/能量/驻定原复合检查退出，模型A/
 
 453 run47976631940/job147175569197/source2c24fb9f2ee87d4d940070bbbc7114ce142550d5，实际17918 B/9002fa44…固定f00570f95d6cb0b1c40e1a0258795a0b4d716633。两个原入口均复用原639同场face，新面次数0。Zen/1线程/C布局/NPY禁用项未设，四矩阵hash全命中原432；NPZ8590077 B/b0bc3403df7397a393235b4529a2fdf27f4aaf77e0e661f2218074c231eced8f，只在ZIP16132088882/21314501 B/e3c7d701…。i12原delta、12步前缀与1979块也验真；0新积分/平衡。
 
-待发布最小包装：P_exact传原model_matrix，原保留块/细块/对称模型检查不改，返回原未对称H；verify_current原x/d/prefix/g/model/i和原saved_direction delta/shift不改。真实外层script/request/job单独登记，不能造旧425 job。capacity_review_447做worker，contact_restore_428审查并做纯读适配，未派物理。旧432 field r=.000770635349未驻，i12 alpha=.3586090584958998、1979/2218余239+95跨；原446/450失败仍保留。
+457已登记最小包装19930 B/73d695c5…，参数2431 B/2803a4dd…，job593 B/ec23b241…：P_exact传原model_matrix，原保留块/细块/对称模型检查不改，返回原未对称H；verify_current原x/d/prefix/g/model/i和原saved_direction delta/shift不改。真实外层script/request/job单独登记，不能造旧425 job。两位审阅者已独立核验，未来纯读11611 B/30cb9bed…、模板784 B/1a27b641…已准备，仅未来执行与归档为空。实际物理结果待新run。旧432 field r=.000770635349未驻，i12 alpha=.3586090584958998、1979/2218余239+95跨；原446/450失败仍保留。
 
 ## 其他运行
 
@@ -35,8 +35,10 @@ H6固定自由80的452在主投影/能量/驻定原复合检查退出，模型A/
 
 ## 规则、容量与原生环境
 
-R140已真实双pull03:22:53.058000/03:22:59.131198 UTC，README不变；发布失败原件本批从真ZIP接收。R141实际原生双pull03:35:10.634774/03:36:40.632920，三README仍不变，1548 B/81dd837c…原件已保存。下一双仓实际pull早于04:35:10 UTC，计划04:05。公开工程克隆03:45:10额外pull不延长私库时限。
+R140已真实双pull03:22:53.058000/03:22:59.131198 UTC，README不变；发布失败原件本批从真ZIP接收。R141实际原生双pull03:35:10.634774/03:36:40.632920，三README仍不变，1548 B/81dd837c…原件已保存。R142双pull04:02:18.651969/04:02:26.757564均完成，三README仍同，1548 B/23cb8cb5…已保存；下一实际双pull早于05:02:18 UTC，计划04:35。
 
 452实际36目录恢复7828原文、537来源/26新取回、0重算；455实际43目录同计数，发布成功。活动archived_prior_phase_summaries必须保持25603 B完整原文，不能再转指针；当前恢复器93736 B/519ee53a…有43tuple。44仅有静态历史，勿宣称实际跑过。不要API读或编辑巨SOURCE_MANIFEST与巨archived_run_manifest registry。
 
 终端03:25恢复，缓存从335/454重建。原workspace旧克隆不改；可用新公开部分克隆/tmp/q151-native-455-mwh6fuds/math-research-public。规则双克隆在/tmp/q151-rules-456-g4gn_m4g，私库用tree:0稀疏索引。共享磁盘近满，只清理本会话可重生临时物；PAT只CLI，不写文件/提交或输出。发布只本目录，真实main pull后核README；非快进立即pull --rebase、检查规矩与重叠再推，不force。
+
+456实际run47983050557/source18aaa4fa1696516bf8d81d64b845279c228e04ae，H4续算job147196806340、H6诊断147196806426，04:02仍准备。441两案约04:08结束，capacity_review_447准备实际纯读；contact_restore_428读H6诊断并追踪旧z→x0→x1接触候选锚，原因须实际复核，不改主投影hash。

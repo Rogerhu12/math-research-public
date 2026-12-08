@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "456: continue the exact H040 soft/free270 two-step field and original 1630-tile trial; separately observe the unchanged H060 signed-primary replay check and stop before independent integration.",
+  "purpose": "457: resume only the original H080 soft/sync90 i12 material trial with the signed453 exact P; original four hashes, original verify_current and physical acceptance remain unchanged.",
   "jobs": [
     {
-      "name": "H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles",
-      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "name": "H080-soft-sync90-resume-i12-with-the-exact-signed-453-projection",
+      "script": "contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/H040_soft_free270_curvature_direction_continue_two_accepted_steps_and_1630_trial_tiles_4f20805d.json",
-        "--request-sha256",
-        "cca13e14586e4e0a1e5bf5d48f6d3526d9af9642b2378db6f74ca88688ff27cc",
+        "--plan",
+        "{task}/parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d.json",
+        "--plan-sha256",
+        "2803a4dd1053eb06d2ec0f39f9f9674db45db49dd5605b03b9f007b07dcfcd74",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -22,24 +22,6 @@
         "270",
         "--kernel-cache-mib",
         "0"
-      ]
-    },
-    {
-      "name": "read-H060-primary-8192-replay-checks-before-independent-material-tiles",
-      "script": "read_H060_fixed_free80_primary_8192_replay_checks_before_independent_tiles_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.json",
-        "--plan-sha256",
-        "f294eda648416d0a7646fcbab439ec4146d15844d64d13b1e209f6131b67ed56",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
       ]
     }
   ]

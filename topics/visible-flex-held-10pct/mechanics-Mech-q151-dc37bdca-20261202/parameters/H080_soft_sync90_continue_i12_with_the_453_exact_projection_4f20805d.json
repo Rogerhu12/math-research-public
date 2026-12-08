@@ -1,0 +1,49 @@
+{
+  "schema": "q151-h080-exact-projection-wrapper-v1",
+  "wrapper_entry": [
+    "scripts/contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py",
+    "73d695c589678bcc69791ddef4879ba57784ec8548e335c8602f7847e97055f7"
+  ],
+  "inner_worker": [
+    "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+    "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75"
+  ],
+  "inner_request": [
+    "parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d.json",
+    "faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a"
+  ],
+  "projection_contract": [
+    "parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.json",
+    "70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa"
+  ],
+  "projection_diagnostic": [
+    "results/runs/47976631940/extension-1-read-H080-soft-sync90-signed-original-face-isolated-shell-models/output/H080_signed_i12_direction_and_isolated_projected_shell_model_preflight.json",
+    "9002fa4461149035167a7c3d6fb3ded34f818339606f5a2b4fce52fdf2bb7068"
+  ],
+  "projection_run": [
+    "results/runs/47976631940/extension-1-read-H080-soft-sync90-signed-original-face-isolated-shell-models/run.json",
+    "0513e94988bd969ff20be75b637032f7b34c55bb919d66ba0d52fd1c5ed779b1"
+  ],
+  "projection_job": [
+    "parameters/read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d_job.json",
+    "b5d849b80441429437b639bfe8aafcfe1af643080e31318df8bcc8d0edb3e656"
+  ],
+  "projection_archive": {
+    "run_id": 47976631940,
+    "job_id": 147175569197,
+    "source_commit": "2c24fb9f2ee87d4d940070bbbc7114ce142550d5",
+    "archive_id": 16132088882,
+    "archive_name": "q151-extension-47976631940-1-read-H080-soft-sync90-signed-original-face-isolated-shell-models",
+    "archive_bytes": 21314501,
+    "archive_sha256": "e3c7d7012b9d6e6dcff53252e3a9c5997fabe47940e0ed67de01dae3aa8b1f7b"
+  },
+  "projection_member": {
+    "file": "exact_432_projection_Zen_1.npz",
+    "bytes": 8590077,
+    "sha256": "b0bc3403df7397a393235b4529a2fdf27f4aaf77e0e661f2218074c231eced8f"
+  },
+  "face_replay_plan": [
+    "parameters/read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d.json",
+    "81a9d55eac355e8183892218030a79298e6aed06bf6f4cb0dd43a9ff89dd2c32"
+  ]
+}
