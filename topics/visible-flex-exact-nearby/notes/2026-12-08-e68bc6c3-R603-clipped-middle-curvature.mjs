@@ -32,7 +32,7 @@ for(let index=0;index<rows.length;index++){
   let k;
   try{
    const box=[a,b],v=models.map(m=>{const x=sub(box,m.southJoin);return m.evaluate(x,U,x);}),
-    dk=add(mul(eta,[0n,abs(sub(v[2].k[0],v[1].k[0]))]),active?xi:I(0));
+    dk=add(mul(eta,[0n,abs(sub(v[2].k[0],v[1].k[0]))+abs(v[2].kError)+abs(v[1].kError)]),active?xi:I(0));
    k=add(add(v[0].k[0],sym(v[0].kError)),sym(dk));
   }catch(e){if(!(e instanceof MetricSplit))throw e;}
   if(!k||k[1]>=0n){
