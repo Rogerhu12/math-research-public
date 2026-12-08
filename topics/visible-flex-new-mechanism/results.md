@@ -399,3 +399,6 @@
 
 - [实际H³ Cartesian领圈与负四次尾的严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)：单弱圆弧内一个多项式胞已迫不可能的周期法向投影；对领圈相配的任意等距注册有效。只退该精确表示，不给未证的1ppm下界；实际有限改进保作真GC负肩初值。
 - [97时独立检查接受三步环面叠加330个局部焦补](results/R940-a-focal-correction-retains-the-actual-three-step-torus-while-releasing-both-marked-first-jets-removes-only-the-local-metric-cost.md)，真实焦下采样 .954523；原四步物形上两标一阶全自由可清局部残差，全表面共同度量仍缺。
+
+- [两个实际改形环面的比较](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)：559时的紧支持母恢复采样曲率及双球；另一个自由共周期/初径试步虽改善全谱却超曲率。
+- [标记共形环面的正常速度与完整密度响应](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)：一个复周期逆给两切向速度、全部密度模及伴随，保两周期和面积有三个积分条件。
