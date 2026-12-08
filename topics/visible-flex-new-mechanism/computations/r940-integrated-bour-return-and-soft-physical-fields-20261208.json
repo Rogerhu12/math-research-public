@@ -1,5 +1,5 @@
 {
-  "entry": "union_world.py",
+  "entry": "changed_marks.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,20 +137,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "union_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
-      "f0c9d6fa36490db70a023d38315cf77274a30929"
-    ],
-    "finite_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
+    "changed_marks.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prove_signed_material_motion_and_a_metric_witness_for_the_changed_torus_with_two_spatial_splines_and_two_material_maps.py",
+      "da1249fb0ec7dcf24c9d1e38044760c8221bf8ac"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Directed whole D0 and genuine focal geometry of the altered eight-step field on all exact union knots",
+  "subject": "Exact rational endpoint macro, positions, true composite material chart and derivative of the changed torus",
   "additional_previous": [
     [
       16165639229,
