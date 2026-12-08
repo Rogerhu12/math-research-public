@@ -45,7 +45,10 @@ class Arrow(MomentMeridian):
             radial,angular,d=probe.adjust(index,radial,angular,d)
         n=self.m+1;z=list(range(n));p=self.p+1
         K=[[0. for _ in range(p)] for i in range(p)]
-        nsource=2 if probe is None else 2+probe.cols
+        nprobe=0 if probe is None else probe.cols
+        physical=getattr(self,"physical_source",None)
+        nkeep=2+nprobe
+        nsource=nkeep+(0 if physical is None else physical.cols)
         F=[np.zeros((n,nsource)) for i in range(p)];H=np.zeros((nsource,nsource));h=r-l
         for node,w,der,val in zip(self.nodes,self.weights,self.der,self.val):
             D,S,X,flux,value=self.forms(bank,l+h*node)
@@ -58,7 +61,9 @@ class Arrow(MomentMeridian):
                                 val[i]*der[j]*S.T+h*val[i]*val[j]*X)
         if probe is not None:
             extra=probe.local_sources(index,h,self.weight)
-            for i in range(p):F[i][:,2:]=extra[i]
+            for i in range(p):F[i][:,2:nkeep]=extra[i]
+        if physical is not None:
+            for i in range(p):F[i][:,nkeep:]=physical.body[index,i] / physical.scale
         if charges is not None:
             diag = [self.weight*(c0+self.omega2*(c2+self.omega2*c4)) for c0,c2,c4 in charges]
             if getattr(self, "midpoint_jump", False):
@@ -95,19 +100,25 @@ def diagonal_signs(a):
         negative+=sum(x<0. for x in eig);low=min(low,min(abs(x) for x in eig))
     return int(negative),low
 
-def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints=None,signed_subspace=None):
+def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints=None,signed_subspace=None,physical_source=None):
     p,m=6,354;n=m+1
     E=Arrow(m,p,which,rows,complete)
     E.midpoint_jump=midpoint_jump
     E.signed_subspace=signed_subspace
-    count=4 if signed_subspace is None else 4+signed_subspace.cols
+    E.physical_source=physical_source
+    first_source=2+(0 if signed_subspace is None else signed_subspace.cols)
+    nphysical=0 if physical_source is None else physical_source.cols
+    count=first_source+nphysical+2
     L,R=graded_grid(bank,.000875,.012);nodes=np.r_[L,R[-2::-1]]
     if complete is not None:nodes=complete[0]
+    if physical_source is not None and (complete is None or physical_source.body.shape[:3]!=(len(nodes)-1,p+1,n)):
+        raise ValueError("external load must use the complete physical meridian grid")
     anchor=bank.head['grid'][bank.head['anchor']]
     a=.43;j=np.arange(n);anchor_test=(1-a*a)*j*a**np.maximum(0,j-1)
     K=np.diag(.225620999*3*j*E.weight)
     if cut is not None:K+=np.diag(which*cut[0]*np.sqrt(1+9*j*j)*E.weight)
     C=np.zeros((n,count));C[0,-2]=1.
+    if physical_source is not None:C[:,first_source:first_source+nphysical]+=physical_source.cut[0]/physical_source.scale
     H=np.zeros((count,count));neg=0;small=float('inf')
     if checkpoints is not None:checkpoints.mkdir(parents=True,exist_ok=True)
     for i,(l,r) in enumerate(zip(nodes,nodes[1:])):
@@ -123,6 +134,7 @@ def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints
         K=rr-lr.T@y[:,:n];K=(K+K.T)*.5
         if (i+1)%450==0:print(json.dumps(dict(processed=i+1,negative=neg)),flush=True)
     K+=np.diag(.143429934*3*j*E.weight);C[0,-2]-=1.
+    if physical_source is not None:C[:,first_source:first_source+nphysical]+=physical_source.cut[1]/physical_source.scale
     if cut is not None:K+=np.diag(which*cut[1]*np.sqrt(1+9*j*j)*E.weight)
     v,lo=diagonal_signs(K);neg+=v;small=min(small,lo)
     H-=C.T@solve(K,C,assume_a='sym',check_finite=False)
