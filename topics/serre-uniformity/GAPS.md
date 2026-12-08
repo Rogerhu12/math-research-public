@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 原两秩门的指定三次域及反向边界
+
+**R2119补充：原判别式曲线在只依p的三次域增秩**（已证明）：[完整证明](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)。跨原分母阈值时，两Q靶同放入$F_p=\mathbf Q(\sqrt[3]s)$，底为$B_{t^3\Delta^\epsilon}$及$B_{t^3\Delta^{2\epsilon}}$，$\epsilon=\pm1$按p模3、t=1或d_K。精确三扭秩分解给p1/8mod9同一底净增≥2，其余行两底各净增≥1；p1mod3原$(c_4,c_6)$经三同源必非挠，故$B_\Delta(F_p)$的秩p1mod9≥3、p4/7mod9≥2。p1mod9底与两扭全根号相同，含p|Δ；底非挠排除了Ray–Shingavekar ThA所需初始Sel3零。指定三次域增秩的上界仍未付，不能用两个必零中心值作逆向非零。
+
+相对于前一结论，新的等价读数固定了扩域：它仅依p，不依原Δ、K或pole。尚未消去的准确输入为同一原Δ在此Fp内的真实增秩；零Selmer基底和逐点至少一中央值非零均不能自动付这个输入。此限制不改变全部非CM E/Q的完成量词。
+
 ## 所有K、所有p的两个指定Q秩门
 
 **R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。

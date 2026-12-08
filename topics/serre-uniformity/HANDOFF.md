@@ -10,6 +10,8 @@
 
 ## 本次完整结论
 
+**R2119补充：原判别式曲线在只依p的三次域增秩**（已证明）：[完整证明](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)。跨原分母阈值时，两Q靶同放入$F_p=\mathbf Q(\sqrt[3]s)$，底为$B_{t^3\Delta^\epsilon}$及$B_{t^3\Delta^{2\epsilon}}$，$\epsilon=\pm1$按p模3、t=1或d_K。精确三扭秩分解给p1/8mod9同一底净增≥2，其余行两底各净增≥1；p1mod3原$(c_4,c_6)$经三同源必非挠，故$B_\Delta(F_p)$的秩p1mod9≥3、p4/7mod9≥2。p1mod9底与两扭全根号相同，含p|Δ；底非挠排除了Ray–Shingavekar ThA所需初始Sel3零。指定三次域增秩的上界仍未付，不能用两个必零中心值作逆向非零。
+
 **R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。
 
 完整25448c34/blob09fc31c6全文根读；formal含有限型、整格、物理字符、单norm及单pole阈值全证明，原宽3p/6p的符号句已按表修正。两靶同时正秩并非矛盾，global继续p-only三次域增秩及根号障碍。
@@ -25,10 +27,10 @@
 
 ## 当前接着做
 
-1. 全K两Q靶已正式，global继续原Δ在p-only纯三次域的秩增及p1mod9根号边界；两个中心值同时零不得消费为反向非零。其完整新附录待源，未正式。
+1. 全K两Q靶已正式4fbe46b7b1e92070aa60b0ed16be20590ad69ca2；原Δ在p-only纯三次域增秩及p1mod9根号边界本次完整正式。global专查同一积分j companion后哪些原变化K门可消费，两个必零中心值不作反向输入。
 2. global d80c139a8d013db0655e9d67841351b14f8100d5追加matched A_(b/J)在t=x^(p^h)后generic rank0，root尚须全文，CM-center/maxfield证明有消息待源。一般特化零秩未付。其p1mod9两靶化为原Δ的p/p²三扭，底Δ曲线已有(c4,c6)点，paired-zero定理初始Sel3零不能自动。
 3. height继续所有N的3^jX^(4p)−Y^(4p)=2Z²,j1/5与level768 trace mod16，拟分别p≪sf(X)^C及sf(Y)^C；完整source待。sfY1时F[8]只在6分歧可直接Hermite+X8，不须错误反推restricted tracekernel。勿扩原p扫描。
-4. kummer完整逆降0261e0ef13ebf083a977e6e60c9816c6dc94ca3c/blob6f737a6a6906d15647b28774108172ab94432273已推notes；旧d77c §§1–6根已读，新§7固定I_full(L,K)待全文。DFG真整R=T、实际finite-flat/Tate点、外迹exact h及惯性差exact s_q，I_irr无h截断；Hermite有限例外P拟让I_full不依原M仍保持全部E[p^h]。根正在核DFG原文，未正式。
+4. kummer完整逆降219ba26104059265bac325d3a0c1de75b5159b8c/blobd9f3758d9341e846a8df6402da1790df66272f45已推notes；旧§§1–7和新§8根已全文读、DFG原文§3.1–3.2已读。新三套Hecke分离元给单一C(L)，对多个原p得同一A[M]、每被删pole有M|q+1−εa_q(A)，且M≤least pole的(√q+1)²；C不依K/p/h/M。b>h时A非CM且原h精确。待下一正式。变化N0与任大least pole仍留。
 5. inactive primitive10281faa/blobef0e4690仍待全文，不由摘要formal；一般integral G的EDS完美幂有限性未付。持续找真正反向输入，而非增加同一固定对象的必要门后停下。
 
 ## 绝对剩余量词
@@ -40,3 +42,6 @@
 
 
 本次推前实际同步：run47948654207/job147171642517 actual git pull --rebase：公2026-12-08T03:01:26Z已读2963c1276462a7a41ffe6b466aab05f9835c59c7，私2026-12-08T03:07:37Z已读c9e4cec3f4af7a97dbf7f2ba8b7b1148373505fc；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147176957636 actual git pull --rebase：公2026-12-08T03:13:16Z已读55e34fe20ba2852292ddb0224c7732c812381b1f，私2026-12-08T03:18:20Z已读c46a6b9f0fec02165920dc4f809436d6f38aaca9；根/题/私根三README原blob无变，root已读实际回执与空差异。
