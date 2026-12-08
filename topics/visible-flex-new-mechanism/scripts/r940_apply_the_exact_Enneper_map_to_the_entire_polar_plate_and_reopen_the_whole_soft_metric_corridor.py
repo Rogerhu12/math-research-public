@@ -100,6 +100,36 @@ def active_steps(V,L):
     return np.stack([mask*np.sin(a*x)**2*np.sin(b*z)**2 for a,b in FREQ])
 
 
+def move_soft_six(W,L,coeff,amplitude):
+    """The exact C2 material six jets of the accepted ambient world move."""
+    def chain(v,f,fp,fpp):
+        a,b=v[...,1],v[...,2]
+        return np.stack((f,fp*a,fp*b,fp*v[...,3]+fpp*a*a,fp*v[...,4]+fpp*a*b,fp*v[...,5]+fpp*b*b),axis=-1)
+    def multiply(a,b):
+        v=a*b[...,0,None]+b*a[...,0,None]
+        v[...,0]=a[...,0]*b[...,0]
+        v[...,3]+=2*a[...,1]*b[...,1]
+        v[...,4]+=a[...,1]*b[...,2]+a[...,2]*b[...,1]
+        v[...,5]+=2*a[...,2]*b[...,2]
+        return v
+    def sp(v,a,b):
+        f,fp,fpp=S((v[...,0]-a)/b)
+        return chain(v,f,fp/b,fpp/(b*b))
+    def sin2(v,k):
+        t=k*v[...,0]
+        return chain(v,np.sin(t)**2,k*np.sin(2*t),2*k*k*np.cos(2*t))
+    x,y,z=W[...,0],W[...,1],W[...,2]
+    yr=y.copy();yr[...,0]-=H+L+R
+    rr=multiply(x,x)+multiply(yr,yr)+multiply(z,z)
+    r=np.sqrt(np.maximum(rr[...,0],0.))
+    safe=np.maximum(r,.2)
+    rho=chain(rr,r,.5/safe,-.25/safe**3)
+    mask=multiply(sp(y,H,1.1),sp(rho,.4,.9))
+    profile=sum(c*multiply(sin2(x,a),sin2(z,b)) for c,(a,b) in zip(coeff,FREQ))
+    out=W.copy()
+    out[...,1]+=amplitude*multiply(mask,profile)
+    return out
+
 def evaluate(V,F,na):
     u,g,area,eq=solve(V,F,na)
     levels,left,right,rep=integrate(V,F,u,g,area)
@@ -150,6 +180,13 @@ def main():
                 Y=V.copy();Y[:,1]+=amp*dy
                 st=evaluate(Y,F,na)[-1]
                 vals.append(st['exact_PL_positive_price'])
+            finaltop=move_soft_six(top,L,coeff,ep)
+            finalside=move_soft_six(W,L,coeff,ep)
+            measured=np.vstack((finalside[:,:,0].reshape(-1,3),finaltop[:,0]))
+            original=V[-len(measured):].copy();original[:,1]+=ep*dy[-len(measured):]
+            if abs(measured-original).max()>2e-13:raise ArithmeticError('independent true position in material two-jet map')
+            np.savez_compressed(out/f'accepted-whole-physical-sphere-ordinary-jets-{j}.npz',polar_cartesian_six=finaltop,side_six=finalside,
+                                coefficients=coeff,amplitude=ep,lower_reflection=np.array([1.,-1.,1.]))
             rep.update(two_actual=vals,actual_difference=(vals[0]-vals[1])/(2*ep))
             (out/f'whole-soft-corridor-physical-price-{j}.json').write_text(json.dumps(rep,indent=2)+'\n')
             print('WHOLE_SOFT_POLAR_AND_SIDE_WORLD_STEP',json.dumps(rep,allow_nan=False),flush=True)
