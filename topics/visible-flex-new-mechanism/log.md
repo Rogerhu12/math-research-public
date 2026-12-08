@@ -318,3 +318,5 @@
 - 2026-12-08 07:10 UTC／B：[完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。 run48007379290/J147276752921/art16142994540，未回放原势。
 
 - 2026-12-08 07:13 UTC：48008601836/J147280859006仅补已失败的三层初径和双宏输入。真实数学回执16143294121/b6bf4a81；原8焦分片不重跑。
+
+- 2026-12-08 07:17:14 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47996672939实际0步但保16077/10696站及合格reserved原向量；确认后继None覆盖未试方向，已存全部回执。直接恢复尚未试的真实F/Q/rho/D更新，不重锥/PDE，完整共同g未完成。
