@@ -110,3 +110,11 @@
 原生恢复后root重新部分克隆，00:22:54.940368Z实际pull --rebase读53ec6030a3897697712c21d2c0bafe41506a66a5，根与题README未变。R590 e95a3a7a用原47完整signed trial及11906真闭片把全部j≥47余源降为2.867e−11，未漏两真帽或冻结κ；matching c5ba9a14公布五翼全部710端迹的完整真型比较；global 84bd784a把同R580已证高频压缩保留集降为29392角幅、真逆<4.995921。R592同点物理h已成，继续南北两曲率label的根密度及one-foot新组合；未宣称全有限缺口或全非线性闭合。
 
 2026-12-08 UTC. The read-only `.github/workflows/exact-nearby-e68-r590-wave-variation.yml` evaluates the differentiated field of the R590 47-mode root on both turning collars and the full negative-band exterior, using the verified coefficient export and the R590 parameter bounds. The two directed job outputs retain the new physical prices.
+
+## 2026-12-08 00:41 UTC — R592同点两曲率逆标签完整闭合
+
+新two-root run47953833028/job147098565623只消费已成R592 metric（SHA256 6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e）与原R497标量，不重跑2952域/正积分。南北各一真闭根片付当前P46四scalar disks、η及移动根，归一密度误<.000080890/.000015271；完整one-foot<1.185241e−7。合R516同一旧图与新h后两真实逆曲率ψ共同带>.00384893、复导<1.671；全部实三导和更紧正向a/χ三导保留源/定向收据，详R592。R516负带metric无额外δη已按原正文确认，正南ν支撑外；比较未偷换全正域。全角非线性零、同点完整帽/有限反馈与最终闭族仍继续。
+
+root原生部分克隆恢复至/tmp/e68-root-0031；00:39:08.377241Z实际pull --rebase读015166bfe684f88593c0884729c4103634c81e71，双规同。一次容量ls-tree -l会触发稀疏promisor取尺寸，未登记为容量证明，改用远端树元数据另查。amplitude 15b3532e完整跨带已把同点全余源降至1.800e−11；global c109eebb/9b031dac给同P46全中央核与完整重复Born，所有中转保持。
+
+R592两曲率标签正文已正式441787d6a435ce73de7c808149f143d9ff1231ac（源4a43b9b6、收据0ff2ab0f）。原生部分克隆的blob物化在网络授权等待后取消，保留本地两小源文件并用根§8允许的小文本普通Contents端点完成推送；未将未成功操作记作pull。matching b30a6332已有完整4119元连续双序界，续两总惯量/4×4定向分解。
