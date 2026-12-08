@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1384（两条原驯权二值比值的无界代数次数及定量例外集）**。在共同 360 层和 F=Q(√−3,∛15) 中严格同步两行共轭，用固定 13 插值的非恒定比值构造非零有理行列式。对每个固定 r，p≤X 的惰素除 O_r((1+log log X)^2) 个外，两原值均非零且其比值在 F(μ_(p+1)) 中次数大于 r；此结论仍不控制原 p 素位深度。[完整证明](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
+
 - **R1383（研究素数处原单个驯权二中央值的密度一非消失）**。全旧 mark 的 Galois 共轭及有限首壳 Picard–Fuchs 展开，把固定非零 H(M) 接到单个原权二值的特征零非消失；得到惰素相对密度一，尤其所有充分大且 13 不整除 p+1 的惰素。共轭可移动 p 上素位，故不声称原素位估值上界。[完整证明](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)。
 
 - **R1382（原负主单位特化与固定驯字符的参考塔）**。对所有 a≥1、p+1 不整除 a，完整 Tsuji 计算把对侧原中央值与真正负主单位特化逐项相接；保留 Lubin–Tate 分数格、j! 与 p 因子并严格消去同一参考格。求得 a=p^r 的全部参考绝对估值及原相对深度塔，未给原 p 上的无限多个上界。[完整证明](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)。
