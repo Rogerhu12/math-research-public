@@ -3,5 +3,6 @@
     "directed": "26880058d3554d7adc54b07bf181427be5b1ecd8",
     "world": "ab7c046f5b16b06f25ef3bf68897d82ba575bfd4"
   },
-  "reference": "The exact polar material belt retained on this complete returning torus is a different shape from the U sphere."
+  "reference": "The exact polar material belt retained on this complete returning torus is a different shape from the U sphere.",
+  "restore": "The checkout includes both scientific files. Verify the selected file against the same pinned Git blob."
 }
