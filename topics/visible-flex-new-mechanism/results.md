@@ -206,3 +206,5 @@
 - [由真实球面 Green 共形因子反求单指数流高度并重解两张完整曲域的物理步](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md)，48072071508/A16172117928。
 
 - [带严格连续厚度与两项大幅终差的逐相等面积实体](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)。原像任意重标强迫至少19.5310 ppm；新实体全时reach≥.94819989226。
+
+- [守两标的精确面积二式配准](results/R940-exact-area-registration-preserves-both-marked-points-but-the-harmonic-periods-of-the-complete-rescaled-torus-still-require-a-physical-change.md)仍被真实两周期排至任GL₂Z ε>27.1555ppm。
