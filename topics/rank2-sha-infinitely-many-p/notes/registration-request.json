@@ -1,15 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "8097bcbafa8201f0f59e3c6fe1faf19279594b8d",
-  "entries": [],
+  "reviewed_commit": "e5b0d77c9fe1a1407418c7a9af4ea4ca3b9c1d52",
   "supplements": [
     {
       "number": 1444,
-      "source": "notes/2026-12-08-exact-inert-radii-of-two-rational-euler-products-and-the-loss-at-split-primes.md",
-      "source_blob": "4c6a3bd364849abb46800a82e635915f5e942b69",
+      "source": "notes/2026-12-08-the-two-marked-line-bound-and-the-sparse-meromorphic-obstruction-for-the-compressed-product.md",
+      "source_blob": "3ba1f0defba81ce1654367d6bb732a5e94ae324e",
       "result": "results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md",
-      "title": "两个固定Euler乘积的精确惯素半径与真实分裂损失",
-      "summary": "从原完整乘积构造F、G，在每个好惯素处原导数为零恰给半径至少一；若赋值为ν，两个半径分别精确为p^{−(2+1/(p−1))/p^{2(ν+1)}}及p^{−(2+1/(p−1))/p^{ν+1}}。两者有复单位圆自然边界。固定权一theta的变层Petersson范数给所有分裂赋值O(N^{2/3+ε})，从而F在分裂处零点被排除，且原private primes强迫分裂处log半径损失的和发散。没有把该损失忽略成全局容量证明；无穷研究素数的原导数非零仍待证明。"
+      "title": "两标记线的平方根界与压缩乘积的亚纯半径损失",
+      "summary": "完整有限flag空间中两端概率范数相抵，所有一维范数字符被真标记差排除，给ℓ∤N时原split赋值的统一平方根界。压缩G在保留惯素部分的稀序列上有次指数对数导数系数，最近零极与Vandermonde排除单位盘内全部亚纯零极；Taylor半径低于一时亦为亚纯半径。R1445纯p²私人素给其分裂log半径累计损失至少√Y/logY，保留全局代价，未给惯素原导数非零。"
+    }
+  ],
+  "entries": [
+    {
+      "number": 1447,
+      "source": "notes/2026-12-08-the-full-conductor-one-filter-at-a-single-split-prime-for-the-original-tilted-integral.md",
+      "source_blob": "fee9916e0aae3dd61099c17a45a32126862938e3",
+      "result": "results/R1447-the-full-first-sphere-filter-at-one-split-prime-for-the-original-integral.md",
+      "title": "单辅助分裂素第一球上的完整原积分滤器",
+      "summary": "双二次域的相容范数射线素给同一辅助split素的两个真实非轴标记，全部旧态保留，q−1完整非主角色平均给原M₀系数单位。固定norm7共轭产生同一真实轨的连续标记段，有理滤器精确消去前H个完整六角项，尾估值至少6(H+1)r−log_p(6(H+1))−v_pP_H(1)。q≤C^{H+1}p^{2084(r+1)}且测试系数height O(H²)，H≈√r时若M₀=0则滤后完整周期精度/log_pq无界；所得周期本身仍缺足够算术下界，主目标未完成。"
     }
   ]
 }
