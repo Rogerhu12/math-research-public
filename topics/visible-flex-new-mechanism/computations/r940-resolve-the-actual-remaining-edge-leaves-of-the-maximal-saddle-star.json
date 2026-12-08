@@ -1,0 +1,9 @@
+{
+  "input": 47946414501,
+  "complete_body": 47939846357,
+  "new_source_disjunction": "b29da64e0992d0addf2a99239748574a1f59403d",
+  "new_actual_arc": "63807b1ecf27c25a2d08cde6fe695c9b649e228f",
+  "new_cone_solver": "e8d4dd92f46897e3380811b4d26563d6c75b0d63",
+  "additional_depth": 1,
+  "reuse": "All accepted initial octree cells stand. Each remaining true subcube is saved with feature labels and the interval of verified radii."
+}
