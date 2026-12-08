@@ -95,7 +95,7 @@ No inverse of a complex interval containing zero occurs. The directed consumer c
 
 [速度消费者](r508_physical_material_integral/r603_middle_metric_speed.py)以 Ball 算术读取原三个 SHA 固定文件及[新截断曲率](2026-12-08-e68bc6c3-R603-clipped-middle-curvature.mjs)。全部保留闭盒的原正时间权用来主化其实际交集，故端点重叠只扩大上界。得到
 \[
- |C|>.457018828705,qquad
+ |C|>.457018828705,\qquad
  \operatorname{Re}W>.647639551083,
 \]
 \[
