@@ -17,7 +17,7 @@
 root负责完整正式证明及五表，global保持整体问题审视，height_recover/kummer_recover只写notes。各自模型gpt-6.2-astra/ultra。
 
 - 已根全文复核、正式proof+五表并按提交逐字回读：972完整原谱、所有half除数无square端点、五w2域、6外半稳定、全2/3幂比较、四小辅助级、除数奇估值、Fibonacci真增秩、固定halving域、最浅T四次及严格超四次支撑界、全原深度与可变U多项式界。各精确ref与完整证明见results；最新已完成variableU为524e11c。全题仍未完成，不将支撑增长当绝对界。
-- height四次squareclass/实际pole图源741eb1da（blob51611149）12701字符已根全文审且完整JS执行通过，下一正式条目；新原p共享unit/Lehmer源750c18ad（blobd3ac4f9a）14158字符已取待全文审。其余split/inert两端unit稿、局部完整p层稿暂冻结。除数非恒定分割只在两实际因子均>1时使用。
+- height四次squareclass/实际pole图源741eb1da（blob51611149）12701字符已根全文审、完整JS通过，已正式c9da3731；新原p共享unit/Lehmer源750c18ad（blobd3ac4f9a）14158字符已全文审，核心原p/真实tested blocks结论本次正式；其opposite density部分仍待其余源核验。其余split/inert两端unit稿、局部完整p层稿暂冻结。除数非恒定分割只在两实际因子均>1时使用。
 - kummer三进对偶稿与高阶trace无U稿暂待根全文；Chen mod8全部Weil分量/边界稿及真实U反向CM方向继续。mod4重参数化须查重。固定6、genus2 rank2和全原p有限扫描均DONE。
 - global严格超4已正式bf8005e；V2 Weil稿经完整R2052/R2084查重撤销，不发表、不发号。当前审真实标记Mordell点的全处未歧ordinary类群商和真实最大pole的可除指数，另fixed7相对类群消费者冻结待核。未审结论不列正式。
 
@@ -31,6 +31,16 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 **R2117-quartic-square-classes-and-reciprocity-at-the-original-poles**（已证明）：[完整证明](results/R2117-quartic-square-classes-and-reciprocity-at-the-original-poles.md)。原负平方half的真实两块在Q(⁴√3)中满足显式squareclass与全部pole的F₂线性系统；固定且只在6歧化的M₀中全分裂、各估值奇数时，实际Legendre图若spanning-tree数奇则两块只能恒定，排除X,Y>1的half。任意有限图与额外固定分裂条件可兼容，但不构造异常曲线。恒等式可施各原指数因子，非恒定分割须另验两块>1。完整模8及两个实际素例证书均已执行。
 
 核验：全文源741eb1da/blob51611149及全部12701字符已读；根独立核class number 1、四unit squareclasses、线性式及Chebotarev disjointness，实际执行完整JS得到64×4、union256、128 residue cases和四exact orders；无新原p扫描、无未付非恒定因子假设。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：originalpunit
+
+**R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles**（已证明）：[完整证明](results/R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles.md)。原half的同一Q(√6)单位指数m在原p处满足精确深度同余；若p^l|m（l≤h），正Lehmer恒等式把真实X分成至少l+1个互素非平凡因子并给出1,p,…,p^l精确norm-one阶，且必(3/p)=1、w₆(p)≥h+1。故p≡5 mod12、ω(X)=1或w₆(p)<h+1时每个真实X-pole均为固定单位u₆的完整p^h幂剩余。补齐两norm identity的class/unit证明；仅执行单p41证书，没有扩大原p扫描。
+
+核验：750c18ad/blobd3ac4f9a全部14158字符根已读；核心p-adic、Lehmer各项正性、互素perfect powers与exact-order filtration独立核，单p41 bigint证书实得(1,1312) mod1681；opposite density段未作为本正式条目的输入。
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

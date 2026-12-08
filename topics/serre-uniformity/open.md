@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles**（已证明）：[完整证明](results/R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles.md)。原half的同一Q(√6)单位指数m在原p处满足精确深度同余；若p^l|m（l≤h），正Lehmer恒等式把真实X分成至少l+1个互素非平凡因子并给出1,p,…,p^l精确norm-one阶，且必(3/p)=1、w₆(p)≥h+1。故p≡5 mod12、ω(X)=1或w₆(p)<h+1时每个真实X-pole均为固定单位u₆的完整p^h幂剩余。补齐两norm identity的class/unit证明；仅执行单p41证书，没有扩大原p扫描。
+
 **R2117-quartic-square-classes-and-reciprocity-at-the-original-poles**（已证明）：[完整证明](results/R2117-quartic-square-classes-and-reciprocity-at-the-original-poles.md)。原负平方half的真实两块在Q(⁴√3)中满足显式squareclass与全部pole的F₂线性系统；固定且只在6歧化的M₀中全分裂、各估值奇数时，实际Legendre图若spanning-tree数奇则两块只能恒定，排除X,Y>1的half。任意有限图与额外固定分裂条件可兼容，但不构造异常曲线。恒等式可施各原指数因子，非恒定分割须另验两块>1。完整模8及两个实际素例证书均已执行。
 
 **R2118-all-original-depths-and-the-first-dyadic-pole-stratum**（已证明）：[完整证明](results/R2118-all-original-depths-and-the-first-dyadic-pole-stratum.md)。已证任意非CM原E/Q全部异常深度积有效P(E)≤C₀(6DU)^C₁ T^(1/(4+c))，c>0绝对；非整平方分母时T只取最浅v₂极点层，否则T=1，所有深pole不计。整组CM合并、真实低2^b格、m₀=cU的多项式均匀短和与同一residue严格Vinogradov给全量词；θ→δ→α→A依次固定，大T用严格界、小T用粗Chebotarev吸收入6DU，含p|U。D/U/T仍任大，未给绝对Serre界。
