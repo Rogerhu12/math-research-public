@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生11:22仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生12:01再次实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
 
 ## 最新已核与当前推进
 
@@ -37,3 +37,22 @@ directpole已3e0edee141c67c73d13beb026f4107dd196bbbe7推，immutable6fdd609cf606
 
 
 本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：residualpole
+
+**R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer**（已证明）：[完整证明](results/R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer.md)。实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。
+
+核验：16438源56475a7d6dd9afe9b7bf4c4d2d0687835e7272f7经root/height/kummer全文独审，root独核同一J′/SL₂(F₃)/Q₈、prime-to-s消核、actualC六根及奇数χ关系；Kedlaya Th5.8/5.10 primary直读。
+
+
+adelic已4057df79b3d67375446fafa7f315d8e6f2a2484a推，immutable5a09eae88aae83aa6bd1aa203888f24e5d2d4c85全文核同。高r残筛进一步候选：q−χ_M(q)的大r^a会强同E真实normalizer深度恰a并q为r-pole阶唯一最小；height正成稿，global独审，未在此当已证。kummer转原E/CM signed contact的完整norm/Brauer条件，正在全部2/3/d/原r边界审计。
+
+
+本条ref恢复：11:56:33 UNKNOWN候选92048f5fee83355f0fe139091d4ee8e637b7940a未落主线，立即rerun实际pull，当前main H回读exact原baseline。job147436882468已完成公私actual git pull --rebase及三README核对，按新head重建；原生12:01仍不可用，期间继续审查并保全raynorm/exactdepth/oriented完整源，无将失败候选当已提交。
+
+
+续恢复：12:03:46 UNKNOWN候选0dababef4038c1ce99177fff974b68cefdf37a0a同样未落，已立刻job147440926683实际pull；root回读c3548e96处H仍exact原baseline、三README同原blob，重建再推。期间root全文审7d4fe15b双倍层完整finite-flat/Lubin–Tate输入；它将高r粗部剩余门完全排除为37-smooth，14932深度不另重复登记，改用最终10448源0fdd9daaaffe1886cce96bbe710ed982d862adca。小r的Arai统一尾端独审中。
+
+
+本次推前实际同步：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

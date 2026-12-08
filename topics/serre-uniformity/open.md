@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer**（已证明）：[完整证明](results/R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer.md)。实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。
+
 **R2119-the-whole-original-division-field-and-its-first-abelian-step**（已证明）：[完整证明](results/R2119-the-whole-original-division-field-and-its-first-abelian-step.md)。任真pole q及所有B_c，F_j∩T=(F₁∩T)M(μ_q^j)，固定反cyclotomic A_qj∩T=M（也对DT）；不是仅单ℓ塔。T^ab上所有H¹的核精确为0或H¹[q]，依F₁是否⊂T；独立原marks联合像为V_j^k或qV_j^k，最多一层。M-split q有限Y=DE[t]另有独立unram循环q^(j−1)，与marked层合给Cl(Y)↠C[q^b]×Z/q^(j−1)、Cl(HilbY)↠C[q^(j−b)]，b≤1，故q^(3j−1)联合整除两类数积。
 
 **R2119-a-direct-simultaneous-projection-at-one-and-two-original-poles**（已证明）：[完整证明](results/R2119-a-direct-simultaneous-projection-at-one-and-two-original-poles.md)。对原非整J及所有真实p^h和任v，存在真pole squarefree T′|T使Π(ve(T′))≤G(M₀T/(6T′))，局部Steinberg在所有尖精确为ξ(q)^v_qn。单pole若一簇>A，则必惰且所有其余簇总积≤G(M₀/6)²，完全不含q及观察损C；任s个独立大惰簇积≤A^{s/(s−1)}，三异奇χ自动独立给q^(3/4+ε)。全χ独立时该幂界及于全P；split单簇有X₀精确4H界，双pole给四个同真J sign-product条件。

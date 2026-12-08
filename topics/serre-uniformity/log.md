@@ -235,3 +235,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任真pole q及所有B_c，F_j∩T=(F₁∩T)M(μ_q^j)，固定反cyclotomic A_qj∩T=M（也对DT）；不是仅单ℓ塔。T^ab上所有H¹的核精确为0或H¹[q]，依F₁是否⊂T；独立原marks联合像为V_j^k或qV_j^k，最多一层。M-split q有限Y=DE[t]另有独立unram循环q^(j−1)，与marked层合给Cl(Y)↠C[q^b]×Z/q^(j−1)、Cl(HilbY)↠C[q^(j−b)]，b≤1，故q^(3j−1)联合整除两类数积。
 核验：14239源98ae51bb50fa35186cac4a9eb4231e98f696ccad经root/height/kummer独审；root回核normalbase与poleclass输入。pure-q adjoint、anti q号必在q不歧、Hall交域、H¹ exact sequence、同h的联合comm满像及finite unram独立性逐项核。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer.md完整证明及五表同步。
+实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。
+核验：16438源56475a7d6dd9afe9b7bf4c4d2d0687835e7272f7经root/height/kummer全文独审，root独核同一J′/SL₂(F₃)/Q₈、prime-to-s消核、actualC六根及奇数χ关系；Kedlaya Th5.8/5.10 primary直读。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
