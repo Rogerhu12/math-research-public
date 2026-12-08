@@ -97,3 +97,15 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 - 精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-fifth.json
 
 恢复后才可作为原audit消费者输入；收据保全部原header、方法、过滤规则和统计。所有被审计原数据及本课题现行源、输入、结论和bank未动。
+
+
+## 15:08 UTC：第四个历史格式审计的两片
+
+仅换两份旧审计枚举为恢复收据；全部128个被审计manifest及所有科学输入、源、banks、结果不动。当前两片与bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96的完整原文及blob逐一一致。每片35064 B换1847 B，合计净省66434 B。
+
+| notes/下文件 | 原blob | 原SHA256 | 收据commit |
+|---|---|---|---|
+|2026-11-27-legacy-native-metadata-whitespace-fourth-part1.json|2e0f9931f7baf1266616094302376a2bf03ad21c|256573888aa27d2a6d26bfd2ebfb9c478923d1a8377c726f733590e50ea6cb34|86fc392ffa89d3f88a4489eac313993eb5672f4b|
+|2026-11-27-legacy-native-metadata-whitespace-fourth-part2.json|b7ac22a8fd8e3e09f96b84995cbecf47c1986214|48645c4b730dfeace1639a51d904485110480ca903d2842a0c88e8013e8b1fe6|697f06fc992df926d6bfa3e187b7ef76a1c189c9|
+
+两片分别64个文件；原统计第1片1615039/1165567/449472 B，第2片1616556/1167084/449472 B（原/compact/历史saving）。两份收据保留每个原header、方法、过滤规则和part号。恢复命令：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。原消费者须先恢复完整枚举，不能将短收据当原输入。
