@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1406（第三固定秩二曲线的完整原旧行与三角正型比较）**。加入经严格下降及独立点证书核验的固定E225；逐处证明其原2、3、5旧向量和degree90实标架。D×E324的完整27点正型比较恰为(−20000,225)与(−200,22500)两产品，三条参考均真rankzero；两轴分别只读原D′与E225。保留相同物理位、primitive90及signed/ordinary控制，给第三整通常Sha主部的原首位充分判据，跨无穷研究素数的非零仍未证明。[完整证明](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md)。
+
 - **R1405（两原秩二曲线的正型二元比较、完整三处旧投影及27点两轴恒等式）**。用norm5正型二轴变换比较D×E81与D′×E5625，逐一证明2、3、5三处完整投影非零及相对常数−1/√3；真实逆五进三次角与非零rankzero参考保留。经物理双角投影得到完整27旧点trace和另一轴恒零关系，所有odd–odd项仍在；这些恒等式尚未给出无穷素数原首位不同时为零。[完整证明](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)。
 
 - **R1404（原普通导数首数位、单个étale核与两个固定旧留数点）**。完整保留原Amice单元的Weyl相位、Teich提升和零质量次序，把物理首导的首数位化为单个étale p核上的有理和，再由不除次数的微分trace化为固定旧点的留数；高指数降为p−1并进一步化为一个除以p的Frobenius差分。原留数在无穷研究素数处非零仍待证明。[完整证明](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)。
