@@ -4,6 +4,12 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1378 后的全局缺口
+
+目前对同一固定曲线 $D:y^2=x^3-648$ 已证明整个通常 $\Sha[11^\infty]$ 和 $\Sha[13^\infty]$ 有限。两素数共用一次精确计算 $H_D(12)=348136901387680204800$；其估值分别为二，适用条件在两处理论中各自验证。[两小素数的完整证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)。
+
+对充分大的好素数，令 $d=p-(\frac{-3}{p})$。若 $\Sha(D/\mathbf Q)[p^\infty]$ 无限，则 $v_pH_D(d)\ge4$，且每个 $k\ge1$ 满足 $v_p(H_D(kd)/H_{R_0}(kd))\ge4(1+v_p k)$。$R_0:y^2=x^3+5625$ 的参考塔在分裂素数处恒为单位，在惰性素数、$k=p^r$ 时估值为 $2(p^r-1)/(p-1)$。这些约束把两型素数统一到同一固定序列，并给出可检查的无穷素数充分条件。所缺的是无穷多个 $p$ 的**原 Teichmüller 特征分量**违反该约束。R1378 给出的相邻特征单位首项与 $H_D(3)=2^5 3^9$ 相连；该非零值尚无回到原分量的比较。R1368 的复非零给出的正有限估值没有统一的三位上界。[惰性全部代数权](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md)；[分裂全部代数权](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)；[惰性绝对参考估值](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
+
 ## 截至 R1372 的缺口：原秩二曲线的一个指定估值
 
 对固定 $D:y^2=x^3-648$ 和充分大的 $p\equiv11,17\bmod24$，首环面矩非零等价于 $v_p H_D(p+1)=2$，并蕴含整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 有限。更强的精确式是 $v_pH_D(p+1)=2+2v_p(\widetilde a_p^*)$。同一高权本征形式上的参考环面周期为单位；两个全局环面周期也最终非零。这使全部估值为有限偶数，仍容许每个充分大的研究素数均有 $v_p H_D(p+1)\ge4$。要借此完成目标，须排除后一种情形，或在另一条固定高秩曲线上给出达标的无穷素数。这里的 $H_D$ 保留完整旧特征、两阶乘、原 CM 周期与局部测试向量。[完整整格与首商](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)、[参考曲线的单位性](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)、[完整估值证明](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。
