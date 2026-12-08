@@ -8,7 +8,7 @@ permissions:
   contents: read
 concurrency:
   group: larger-6b811939-read-pull
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   read_rules:
     runs-on: ubuntu-latest
@@ -36,19 +36,4 @@ jobs:
           printf 'DEFINITION_RULE '
           git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
           date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
-          git ls-tree -r -l origin/main -- topics/visible-flex-larger-amplitude > /tmp/larger-tree.txt
-          python3 - <<'PY'
-          from pathlib import Path
-          rows=[]
-          for line in Path('/tmp/larger-tree.txt').read_text().splitlines():
-              metadata,path=line.split('\t',1)
-              mode,kind,sha,size=metadata.split()
-              if kind=='blob':
-                  rows.append((int(size),path,sha))
-          print('TOPIC_TRACKED_BYTES',sum(size for size,path,sha in rows))
-          print('TOPIC_TRACKED_FILES',len(rows))
-          candidates=sorted((row for row in rows if '/notes/' in row[1] and row[1].endswith('.json')),reverse=True)
-          for size,path,sha in candidates[:45]:
-              print('DERIVED_OUTPUT_CANDIDATE',size,sha,path)
-          PY
           exit "$code"
