@@ -1,0 +1,8 @@
+{
+  "source_commit": "e00730e4a8c54541bedd1314bfd0cd5e996c06e1",
+  "retained_current_manifest": "results/runs/47969790894/extension-1-read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 148899,
+  "tracked_directory_before_bytes": 199379184,
+  "registry_sha256": "078809de89cb59a969d15ca2ea2aef834d50b2c26a19deea8a8514f64aa3d284"
+}
