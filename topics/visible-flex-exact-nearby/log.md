@@ -1,5 +1,11 @@
 # 研究日志
 
+## 2026-12-08 19:57 UTC — 全连续补残差与原高块四导
+完整e′Z f199aec4闭到8.84e−16，保全角真实Q/参数/bank/aux；原33043叶公共角force ad5e465e与逐片收据1d0206fd全成，μ/ρ为3.532610e−14/4.486447e−14。
+原R619掩模的平移H4 matching ea0996ac/源b0c88e25已闭，强逆大常数仅属原P，有限Q/实际强Newton仍开；八新转置48141718037两半及合并全成。
+题外新增 .github/workflows/exact-nearby-e68-angular-observation-complements.yml@5fd47692；逐元质量0f99e254晚于16Z启动，另从原系数消费新量，不重旧Z/BK/物理。
+root实际19:55:04 pull@7b164488e7e1b835318880f61022e070bee49816/job147765887311双规同；ledger/index完整前版固定普通历史281073f0/389c6824，净省13424B，数学原文/原值不动。
+
 [截至2026-12-08 16:43完整日志及递归历史](https://github.com/Rogerhu12/math-research-public/blob/a7deeb3b08a432c1b53639d8d1f8b2d5649bf5c1/topics/visible-flex-exact-nearby/log.md)逐字保留此前全部条目，Git blob281d5676264930c22d4123d127aec4dfe8423f6a，11277B；git show该commit:path可完整恢复。本页继续，每条含标题不超过五个非空行。
 
 ## 2026-12-08 16:17 UTC — Astra-exact-e68bc6c3-20261206
