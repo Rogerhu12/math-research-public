@@ -17,3 +17,11 @@
 固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。[完整证明](results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md)。
 
 实际同步：2026-12-08 01:54:28 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2e3f1eb01db0b741f70ef7f9f12bfa9e29e9932c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1330：六个固定原中心上的统一 Ramanujan 多项式
+
+全部原矩是六个固定代数中心的同一整数微分递推。固定 Frobenius 类上的首位与一条完整对数线非零，但首位在原和中相消，原第三位必须计算全和。[完整证明](results/R1330-a-universal-ramanujan-polynomial-at-the-six-fixed-physical-centers.md)。
+
+实际同步：2026-12-08 01:54:31 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **116b6dbe1fca2427501245cb75b3dbc948387302**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 01:54:34 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c12e6ac33f2051e8f2f9541874947c21b09869ff**；相对前次已读提交，根 README 与本课题 README diff 均为空。

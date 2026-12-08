@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1330（六个固定原中心上的统一 Ramanujan 多项式）**。全部原矩是六个固定代数中心的同一整数微分递推。固定 Frobenius 类上的首位与一条完整对数线非零，但首位在原和中相消，原第三位必须计算全和。[完整证明](results/R1330-a-universal-ramanujan-polynomial-at-the-six-fixed-physical-centers.md)。
+
 - **R1329（三个固定尖点对数与两位 Picard–Fuchs 微分）**。固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。[完整证明](results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md)。
 
 - **R1328（由两个固定级数计算导子三的完整第三位）**。利用完整原 Hecke 零迹消去未定环类提升，第三位只由固定周期和原映射级数给出；两种分裂型的坏条件统一为原固定微分的模平方系数条件。无穷非零仍开。[完整证明](results/R1328-the-complete-third-digit-at-conductor-three-from-two-fixed-series.md)。
