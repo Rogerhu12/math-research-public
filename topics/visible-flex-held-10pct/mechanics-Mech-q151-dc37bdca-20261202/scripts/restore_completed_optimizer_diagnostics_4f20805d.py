@@ -64,6 +64,12 @@ def main():
     restore_h060_soft_free_native_cycle()
     from restore_original_H060_soft_sync_native_cycle_location_4f20805d import run as restore_h060_soft_sync_native_cycle
     restore_h060_soft_sync_native_cycle()
+    from restore_original_H040_soft_sync_native_cycle_location_4f20805d import run as restore_h040_soft_sync_native_cycle
+    restore_h040_soft_sync_native_cycle()
+    from restore_original_H040_fixed_free_native_cycle_location_4f20805d import run as restore_h040_fixed_free_native_cycle
+    restore_h040_fixed_free_native_cycle()
+    from restore_original_H020_fixed_sync_native_cycle_location_4f20805d import run as restore_h020_fixed_sync_native_cycle
+    restore_h020_fixed_sync_native_cycle()
     base = Path(__file__).resolve().parents[1]
     print("Original completed optimizer diagnostics:", restore(base))
     print("Original first-level contact cycles:",

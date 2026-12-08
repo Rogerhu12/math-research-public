@@ -1,6 +1,6 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch506_root_runtime_incremental_checkpoint_4f20805d.json；前505固定8587c871e295632e45d76c0bc3bce587503fd462，B199102314。只本工程B；整文本API<100000 B、B树<200000000 B；不改课题README/QUEUE/研究会话，不传大数组。原七局部门+265/275未闭，持续推进，不收尾。
+当前notes/batch507_root_runtime_incremental_checkpoint_4f20805d.json；前506固定a99e8afe8e8f909f5a5749d4f968d7826a8d6bd2，B199838311。只本工程B；整文本API<100000 B、B树<200000000 B；不改课题README/QUEUE/研究会话，不传大数组。原七局部门+265/275未闭，持续推进，不收尾。
 
 ## 已接受与报告
 
@@ -33,3 +33,7 @@ R12实际公/私pull20:44:03.940522/20:45:38.558856 UTC，三README原blob，fix
 ## 506当前运行窗口
 
 R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…extension-13规则1548/350f5da2…；22:15再request job147836212294，公deadline22:39:09.726。旧R12窗口已被本段替代。native21:27:44仍不可用，下21:57:45。501 child21:45:09实际双Step7，下一22:15；428265/65721:41:57双Step7，下一22:27。根491三案22:00，494310于22:35。原七门+265/275未闭。506纯读不制造任何已收敛新数字；master仅该原纯读。
+
+## 507容量与506真实读取
+
+506纯读run48169623466/job147844385429/sourcea99e8afe…，21:52:50 queued，下一22:00根共享窗口。507只容量，master空。三原L2 H4softsync/H4fixedfree/H2fixedsync原正文584622/490181/323419 B保留固定506，小run原success/failure/failure不改；十小文件固定e703fb27…净释放1378225 B。hook5244/e8993e0b…只加6行498 B，原八恢复/TAR/规则早return不动，三helper仅常量/event改原505同体。根全小文件/原run/原大cycle元数据均核，未传大正文。后续发布以507实际fresh B为准。所有原科学门继续，不按queued或保存成功填新结果。

@@ -297,3 +297,9 @@ R12 job147798986634 Step7 20:44:00–20:45:38 success，Step12 20:45:40–20:46:
 本批只把已存3394aa5a…模板的source/run/job/archive填为这个真实执行，派未改6dbfd214…纯读，不重跑物理、不改原材料、binary64证据、Armijo、2e-5或2%。待实际输出再绑定后继；旧30步/.00151885009/28块只是上次已知边界。 [真实归档及原纯读绑定](results/source_receipts/H040_return105_actual_490_archive_and_pure_readback_binding_506_4f20805d.json)。
 
 R13实际公/私pull21:39:09.726720/21:39:13.440032 UTC，三README未变；fixed eef21e73…的extension-13-rules-refresh/output/rules.json为1548 B/350f5da2…。下一22:15重跑job147836212294，公期限22:39:09.726。21:27:44新环境仍不可用；会话缓存已从固定Git恢复，未丢提交或科学数据。501于21:45:09两案仍原Step7；265/657于21:41:57仍原Step7。
+
+## 507：三份原周期的固定Git恢复，给当前结果留容量
+
+506已推a99e8afe…，8文件/2次尝试，B199838311；真实pure run48169623466/job147844385429/source同506，21:52:50 queued。本批master为空，不重复该纯读或原物理。三份原L2：H4软指同步cycle584622 B/3f64e826…、H4固定自由490181 B/9a483c0b…、H2固定同步323419 B/f58cf465…，固定506正文完整保留。原小run分别3746/9b7c1207…、3460/c9de8c0b…、3459/97059717…，solver分别success/failure/failure，source均success；保留原状态，不据此新增覆盖或收敛判断。
+
+10件no-ref e703fb27…已逐整文本核bytes/SHA/Gitblob。三恢复器仅替原505的登记常量和事件名，反向逐字回4635/d2736ffe…；Step6只加6行498 B，反删逐字回4746/100f5894…，原八周期、rules早return、四TAR、index/消费端保持。三原大cycle只查Git元数据，不分片传输。准确净释放1378225 B。 [原run、位置及恢复身份](results/source_receipts/three_original_native_cycles_with_fixed_git_restoration_507_4f20805d.json)。REPORT、GAPS和原数值保持，原七门及265/275继续。

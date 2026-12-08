@@ -313,3 +313,7 @@ REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_gri
 ## 506：原105°quality续算的真实终档纯读
 
 `parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d_job.json`调用已签原6dbfd214…读器；source/run/job和七项archive取真实490执行，原producer/plan/job及previous_measured_run原封保持。run.json只在Actions本地读取，连接器未取其233924 B正文。原reader核全ZIP、真实outer与inner标记、旧接受前缀、原材料和binary64证据；没有额外积分或求平衡。纯读结果发布前，失败原因及新增状态均为空。不能把这次作业结束、保存成功或旧场余力当新收敛结果。
+
+## 507：三份原周期沿同体恢复机制接收
+
+新增H040_soft_sync、H040_fixed_free、H020_fixed_sync三个`original_*_native_cycle_location`表和同名restore脚本，均把原506固定Git blob恢复到原工作树路径。每次核原长度/SHA256/blob、位置文件、普通文件模式及不变index；只在缺固定commit时部分fetch。原Step6沿已有八周期之后调用这三项，再进入原四TAR和消费读器；规则刷新仍提前return。原小run为success/failure/failure，不改原计算状态。本批不新积分、不新平衡，无新数值门；完整三原身份及10件签名见507 receipt。
