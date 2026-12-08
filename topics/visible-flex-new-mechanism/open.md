@@ -22,7 +22,7 @@
 
 ## C exact：厚环面的完整物理改形
 
-[修复父全时完整 reach≥.948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365。8份续算清全部32,945,132异足余盒；本注册共g误>.1679998727。[五步后另一物](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)任连续重标/共形缩放误>.00696536101。3+2世界步的初径/全时焦另算；[再改形](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)将2模+log面积跨度压至5.26e−5，但65时焦半径.93783低于所需.94921、注册对时log .36430。保持共目标可动，续真实几何及全度量。
+[修复父全时完整 reach≥.948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365。8份续算清全部32,945,132异足余盒；本注册共g误>.1679998727。[五步后另一物](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)任连续重标/共形缩放误>.00696536101。3+2世界步的初径/全时焦另算；[再改形](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)将2模+log面积跨度压至5.26e−5；[1步真实修复](notes/2026-12-08-restoring-the-rolling-margins-of-the-period-and-area-corrected-torus-with-a-free-common-reference.md)后独立97时焦/球正余.00114028、注册对时log .36136，共g仍欠。继续整密度与全材Gram。
 
 ## D cap　完整周期螺带与非圆软返回
 
