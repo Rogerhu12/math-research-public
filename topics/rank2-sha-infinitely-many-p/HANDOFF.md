@@ -48,3 +48,7 @@ R1407正式提交 e1eec42662484ae88119b270d5495a93c3eb3a2a，run36=48064741542/j
 实际原生同步：2026-12-08T13:14:26.082555+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **ee49fd2c63d82c08de972280143dda573708e33c**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T13:14:42.645751+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **5132f31708b15e877a140195fa9603ab542f9a3a**，两 README diff 均为空。
+
+R1406同号全部六倍权补篇已完整发布 d8b397ed9d5bb8d69e66c8aabeaa71663629d921（source33ce870758759e09529fe4d9a0445c79c681d124）。根及两位独审已逐处核验2、3、5 torus、3处uniformizer、同实Hermite嵌入及原signed归一；原两曲充分条件现对所有充分大惰素数成立，包含p≡5 mod12。若两曲几乎所有usual主部均无限，同两固定截面的J_(p+1)/p模p对几乎所有有理p为零；这仍是单一原点读数，不是全p-curvature零。
+
+再次断连回执：约13:19–13:20 UTC终端离线。R1409两个新源、完整正式页、results/log/HANDOFF/open/GAPS和交接归档已在当前原生工作树准备但尚未commit；推送进程因exec recovery timeout未能建立，故没有新增实际pull。三位作者的独立源和根的完整合稿853e6981dab83312f124fb4faa0a3b02ebc28548现均已API保存；继续用正常Actions部分克隆与rebase推送登记。原生恢复后先保全上述未提交内容，与更新远端逐项对照并保留完整新稿，不能直接覆盖远端共享文件。最后已读actual pull仍是上记13:14:42.645751的5132f31708b15e877a140195fa9603ab542f9a3a，根及课题README无变化。
