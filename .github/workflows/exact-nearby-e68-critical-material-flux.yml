@@ -1,0 +1,63 @@
+name: Recover the eight real material jets on the critical cell
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-critical-material-flux.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47998180140
+          github-token: ${{ github.token }}
+          name: common-physical-input
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163461863
+          github-token: ${{ github.token }}
+          name: whole-critical-element-48163461863
+          path: ${{ runner.temp }}/data/critical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          github-token: ${{ github.token }}
+          name: negative-gauss-time-budgets-48066353946
+          path: ${{ runner.temp }}/data/force
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/data"
+          tar xf common.tar
+          for i in {0..23}; do
+            (cd "banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+          done
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          python "$notes/r508_physical_material_integral/material_terminal_critical_radial_flux.py" "$RUNNER_TEMP/data" "$notes" "$RUNNER_TEMP/actual-jets"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-critical-material-jets-${{ github.run_id }}
+          path: ${{ runner.temp }}/actual-jets/
+          retention-days: 3
