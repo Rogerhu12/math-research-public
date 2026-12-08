@@ -22,7 +22,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 [实际新ρ](notes/2026-12-08-one-new-feasible-radial-step-lowers-the-log-target-without-repairing-the-physical-field.md)48051194597：原行残0，log .1370988575，Gram反升.1469414532，material2/joint18，物形未修。[Q64全逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md)48054264739/J147435562240（95b5ea4d/ec3fb565）：σmin≥.12775925877532146、612→2244真Q列，完整metric不变、art16173746433。仅表示细分。
 
-**[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。[真实ρ新内门](notes/2026-12-08-a-new-whole-curvature-constrained-radial-target-is-priced-on-every-saved-physical-jet.md)48083211239十提案有限K过而工作τ未包全点，未送连续证，不是不可行结论。[新接收](notes/2026-12-08-preserve-each-new-radial-proposal-and-price-its-actual-whole-bank-epigraph.md)保每真c、明确提升τ至全710859真峰，曲率门不改；新L1提案不重旧LP，实体/逆证保留。
+**[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。[新整径g证](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md) **48084461965/J147541071553**（6b1a6637/35116360）：7261盒0未决，|K|≤1.081242047<.98/r²，负极原样；新全点log .2333280133/Gram .2081062207，物形焦仍坏。art16176399747，参数证SHA52206286…，只加1目标更换；后继实体锥须保真径K。480832十旧提案因工作τ未闭合而止不作不可行，记录沿note。
 
 现有五个真实物理作业：
 

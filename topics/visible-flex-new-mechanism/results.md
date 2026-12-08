@@ -232,3 +232,4 @@
 
 - [One exact marked conformal class and total area over all 75 complete continuous quartic torus segments](results/R940-one-continuous-quartic-family-of-physical-torus-immersions-has-exactly-the-same-marked-conformal-class-and-total-area-at-every-time.md).
 - [Quadratic physical shape, a marked harmonic atlas, ambient conformal curvature correction and an external-pole certificate](results/R940-a-quadratic-world-change-and-a-marked-harmonic-chart-separate-the-two-periods-from-the-entire-moving-torus-area-density.md).
+- [实际新径向闭球度量的全域曲率界](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md)：7261有向区间覆盖极盘与真实柱领，|K|<.98/r²；新完整真实Gram峰.208106，明确更换不可达目标，实体焦仍待修。
