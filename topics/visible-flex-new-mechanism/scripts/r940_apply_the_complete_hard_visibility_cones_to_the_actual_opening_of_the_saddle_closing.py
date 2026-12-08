@@ -43,7 +43,6 @@ class Cones:
         d=100*x+old.M-old.O
         # Select a tentative contact station/scale in floating point.
         # The final strict comparison uses integer units 1e-7 times denominator 4096.
-        errcell=old.ceilnorm if hasattr(old,'ceilnorm') else None
         from math import isqrt
         diag=isqrt(3*h*h)
         if diag*diag<3*h*h:diag+=1
@@ -81,8 +80,6 @@ def critical(x,c,g,n):
         out.sort(key=lambda t:-t[0]);worst.append(out[0][0]);offs.extend([u for v,u in out])
     return worst,np.array(offs)
 def records(x,c,g):
-    def rec(aa,r):
-        z=aa.shape
     # Subdividing the physical closed ball covers every point, including the interior.
     return {'world_center_1e5_from_M':x.tolist(),
             'core_cover':old.covers(x,c,hmin=50),
