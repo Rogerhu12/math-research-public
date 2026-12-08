@@ -61,6 +61,32 @@ function solveLow(side){
 }
 
 const low=[solveLow(0),solveLow(1)],lowFee=top(sqrt(add(low[0].costSquare,low[1].costSquare)));
+
+function liftedResponse(side){
+ const c=I(side?'.009734':'.018316'),H=I(side?'9.401417e-11':'7.138424e-11'),K=I(209199),j=div(U,prod(I('4.4'),sqrt(I('4.4'))));
+ const capShape=I(side?'.00021':'.00125'),aslo=I(side?'.14':'.22'),ashi=I(side?'.15':'.23');
+ const boundedDir=I(side?'.000017':'.00009'),amin=I('1.013'),delta=mul(I('.000343201'),capShape);
+ const capA=mul(amin,capShape),binv=div(sum(scale(delta,2),sq(delta),capA),sub(U,capA)),mult=I('8.447');
+ const dix=mul(mult,binv),inv=div(add(U,dix),aslo);
+ const ratio=div(mul(I('1.0315'),capShape),sub(U,capA)),off=mul(mult,ratio);
+ const highDP=sum(dix,mul(inv,boundedDir),off);
+ const ee=div(U,I(4096)),bder=I(side?'.000016911':'.000191271'),ff=I(side?'.000144':'.001211'),d=add(bder,mul(ashi,ff));
+ const S=mul(j,I(side?'.000702':'.009508')),G=mul(j,I('2.95')),A=mul(I('.082'),ee);
+ const g0=add(d,mul(S,A)),g1=add(S,mul(G,A)),gg=div(mul(I('.01'),A),I(141)),effect=mul(sqrt(ee),sqrt(sum(sq(g0),sq(g1),sq(gg))));
+ const ghat=side?prod(div(I('2.47'),I(16)),sum(mul(I('.08'),c),mul(I('.516'),c),mul(highDP,I('2.22')))):Z;
+ return {highDP,effect,amp:mul(ghat,effect),field:mul(effect,highDP)};
+}
+
+
+const comp=[0,1].map(liftedResponse),field=mul(I('1.000009'),sqrt(add(sq(comp[0].field),sq(comp[1].field)))),liftGain=sqrt(add(sq(field),sq(comp[1].amp)));
+const W=I('4.4'),j=div(U,mul(W,sqrt(W))),P2=I('2.57'),g=I('1.235'),co=add(U,prod(I('1.5'),div(P2,W))),Kmetric=I('2.52'),vb=I('2.214'),F=I('.000141'),fra=b[1].frame,ww=I('.009738'),dw=I('2.779e-12'),dj=prod(I('1.5'),j,div(dw,W));
+const q=sum(I('2.95'),I('2.881'),prod(I(2),Kmetric,vb),mul(F,co)),dco=prod(I('1.5'),sum(div(add(dw,scale(fra[0],2)),W),div(mul(P2,dw),sq(W))));
+const dq=sum(fra[3],fra[5],prod(I(2),Kmetric,fra[0]),mul(I('8.881e-6'),co),prod(F,dco));
+const de=div(prod(I(2),g,sq(ww),sum(mul(dj,q),mul(j,dq))),I(16*64));
+const dh=prod(I(2),g,j,sum(I('3.881'),prod(I('1.5'),I('2.881'),div(P2,W))));
+const ep=prod(div(dh,I(16)),sq(I('.009734')),I('9.401417e-11'),I('1.000008'));
+const ce=add(de,ep),f=add(I('3.353944e-7'),mul(I('1.0000161'),I('2.122e-8'))),fixedFee=sqrt(add(sq(ce),sq(f))),K=I(209199);
+const fixedNorm=div(K,sub(U,mul(K,fixedFee))),newGain=div(K,sub(U,mul(K,add(fixedFee,liftGain))));
 const ground=Function(...Object.keys(Q),s+'\nreturn natural;')(...Object.values(Q))(mid,outer,{jets:rows.middle,s:rows.polar[0].jets,n:rows.polar[1].jets},{field:(_base,side,region)=>region==='near'?b[side].frame:Array(6).fill(Z),amplitude:div(I('2.824e-11'),I(16)),robin:[1.719,1.399],force:.000141});
 if(ground.summary.some(r=>r.T>=.005)||top(integral)>=2.80e-15)throw Error('cut budget');
-console.log(JSON.stringify({width:'1/4096',frame:b.map(r=>r.frame.map(top)),weakIncrement:top(integral),projectedFee:lowFee,Dt:low.map(r=>r.Dt),deltaD:low.map(r=>r.diffD),T:ground.summary.map(r=>r.T),form:[0,1].map(compare),positiveF:ground.summary.map(r=>r.F),robin:ground.robin}));
+console.log(JSON.stringify({width:'1/4096',frame:b.map(r=>r.frame.map(top)),weakIncrement:top(integral),projectedFee:lowFee,Dt:low.map(r=>r.Dt),deltaD:low.map(r=>r.diffD),T:ground.summary.map(r=>r.T),capResponse:comp.map(x=>Object.fromEntries(Object.entries(x).map(([k,v])=>[k,top(v)]))),fixedEta:top(ce),fixedDifference:top(fixedFee),fixedInverse:top(fixedNorm),compatibleAdded:top(liftGain),compatibleInverse:top(newGain),firstStep:top(mul(newGain,I("7.403880e-19"))),form:[0,1].map(compare),positiveF:ground.summary.map(r=>r.F),robin:ground.robin}));
