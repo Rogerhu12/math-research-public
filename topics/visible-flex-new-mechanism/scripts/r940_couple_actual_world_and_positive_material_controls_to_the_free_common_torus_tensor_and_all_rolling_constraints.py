@@ -10,6 +10,7 @@ from scipy.spatial import ConvexHull
 from scipy.spatial.distance import pdist
 import r940_solve_the_full_registered_torus_tensor_in_two_positive_periodic_material_coordinates_and_one_free_spatial_common_metric as material
 import r940_differentiate_the_same_torus_tensor_in_the_complete_world_field_both_material_coordinates_and_the_free_common_metric as response
+import r940_minimize_the_actual_quadratic_tangent_gram_on_a_world_step_after_a_finite_torus_material_relabeling as ray
 post=material.post
 phys,act,chart,ambient=post.phys,post.act,post.chart,post.world
 
@@ -167,26 +168,36 @@ def main():
             vw=np.rint(material.Q*(v+a*dv)).astype(np.int64);v1=vw/material.Q
             q1=np.rint(material.Q*(metric+a*dq))/material.Q
             if chart.integral_det(vw)<=0 or material.positive_metric(q1)<=0:continue
-            c1=c+a*dc
-            # The smooth time interpolant is convex between adjacent coefficients.
-            if post.pr.lip(c1,width)>.55:continue
-            new.coeff=c1
-            ss=held.evaluate(v1,q1)[0]
-            if ss['peak']>=peak['peak']-8e-7:
-                rec['attempts'].append([a,'full material tensor',ss['peak']]);continue
-            gg=fe.geometry(c1);saved_gap=gap(geo)
-            required=min(.0007,saved_gap-.00002) if saved_gap>0 else saved_gap+min(.0002,-.1*saved_gap)
-            mv,_=material.mark(new,v1)
-            if gap(gg)<required or mv<.3*gg['diameters'][0] or gg['diameters'][1]<=gg['diameters'][0]:
-                rec['attempts'].append([a,'rolling or displacement',gap(gg),mv,gg['diameters']]);continue
-            spans=np.ptp(fe.invariants(c1),axis=0)
-            if np.any(spans>scale_area+5e-5):
-                rec['attempts'].append([a,'area and periods',spans.tolist()]);continue
-            hm=fe.measure(c1);shift1=hm.translate(material.TIME,shift,12,40);f=hm.price(material.TIME,shift1,12,40)
-            if f['value']>den['value']+2e-6 or f['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00010:
-                rec['attempts'].append([a,'whole positive density',f]);continue
-            c,v,metric,shift=c1,v1,q1,shift1;target=target+a*dtar;geo,den,peak=gg,f,ss
-            history.append(np.r_[c.ravel(),v.ravel(),metric.ravel()]);rec['accepted']=a;break
+            m0,m1,m2=ray.assemble(held,v1,q1,new,c,a*dc,material,ambient)
+            multiplier,ray_score,spectral_interval=ray.minimum_on_sampled_ray(m0,m1,m2)
+            rec['attempts'].append([a,'whole physical ray',multiplier,ray_score,spectral_interval])
+            candidates=[]
+            for u in sorted(set([multiplier,0.,.25,.5,.75,1.,.5*multiplier,.5+.5*multiplier])):
+                l,m=ray.eigen(m0+u*(m1+u*m2));value=ray.maximum_log(l,m)
+                if value<peak['peak']-8e-7:candidates.append((value,u))
+            for predicted,multiplier in sorted(candidates):
+                c1=c+a*multiplier*dc
+                # The smooth time interpolant is convex between adjacent coefficients.
+                if post.pr.lip(c1,width)>.55:continue
+                new.coeff=c1
+                ss=held.evaluate(v1,q1)[0]
+                if abs(ss['peak']-predicted)>3e-9:raise ArithmeticError('quadratic ray disagrees with the fresh six jets')
+                if ss['peak']>=peak['peak']-8e-7:
+                    rec['attempts'].append([a,'full material tensor',ss['peak']]);continue
+                gg=fe.geometry(c1);saved_gap=gap(geo)
+                required=min(.0007,saved_gap-.00002) if saved_gap>0 else saved_gap+min(.0002,-.1*saved_gap)
+                mv,_=material.mark(new,v1)
+                if gap(gg)<required or mv<.3*gg['diameters'][0] or gg['diameters'][1]<=gg['diameters'][0]:
+                    rec['attempts'].append([a,'rolling or displacement',gap(gg),mv,gg['diameters']]);continue
+                spans=np.ptp(fe.invariants(c1),axis=0)
+                if np.any(spans>scale_area+5e-5):
+                    rec['attempts'].append([a,'area and periods',spans.tolist()]);continue
+                hm=fe.measure(c1);shift1=hm.translate(material.TIME,shift,12,40);f=hm.price(material.TIME,shift1,12,40)
+                if f['value']>den['value']+2e-6 or f['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00010:
+                    rec['attempts'].append([a,'whole positive density',f]);continue
+                c,v,metric,shift=c1,v1,q1,shift1;target=target+a*multiplier*dtar;geo,den,peak=gg,f,ss
+                history.append(np.r_[c.ravel(),v.ravel(),metric.ravel()]);rec['accepted']=a;rec['physical_scale']=a*multiplier;break
+            if rec['accepted']:break
         new.coeff=c;logs.append(rec);print('STEP',it,rec,'kept',peak,geo,den,flush=True)
         if not rec['accepted']:break
     fine=frozen_layout(raw,new,np.linspace(0,.7,81),(chart.grid(113,47)+[.313/113,.411/47])%1)
