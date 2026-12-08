@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two**（已证明）：[完整证明](results/R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two.md)。实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。
+
 - **R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples**（已证明）：[完整证明](results/R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples.md)。原half两真实Frey的全root-difference P根域精确为L(E)=K(2^{1/P},3^{1/P},g^{1/P})、L(E′)=K(2^{1/P},3^{1/P},u6^{1/(P/d)})，d=gcd(m,P)，同一真实odd norm指数m保留。交域恰R=K(2^{1/P},3^{1/P})，度P³与P³/d，合域P⁴/d；参考primed域下降指数恰d，未除m。2/3分离估值与实非正规p根禁入abelian K给四坐标完全独立。根差radical域不冒认E[p^h]，旧5同源不重计。
 
 - **R2117-separate-quadratic-residue-tests-across-the-original-endpoints**（已证明）：[完整证明](results/R2117-separate-quadratic-residue-tests-across-the-original-endpoints.md)。真实negative-square半点的coprime两块X,Y在每个对端q|a分别受同一ρ⁴=3、同A/B约束；不是仅测乘积b。q全分裂固定M0时两块各为square，故跨端matrix C强制Cw=C(wv)=0，并与内部quartic图共用同一partition。所有指数奇时rank C=n−1禁half；双向循环incidence给任意n≥2两half均排而内部图和总Jacobi全通过。任固定额外division/Kummer分裂条件可由逐素Chebotarev同时满足；只声明真实原点若用此support则排，不虚造异常曲线。

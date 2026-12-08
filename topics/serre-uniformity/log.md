@@ -64,3 +64,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原half两真实Frey的全root-difference P根域精确为L(E)=K(2^{1/P},3^{1/P},g^{1/P})、L(E′)=K(2^{1/P},3^{1/P},u6^{1/(P/d)})，d=gcd(m,P)，同一真实odd norm指数m保留。交域恰R=K(2^{1/P},3^{1/P})，度P³与P³/d，合域P⁴/d；参考primed域下降指数恰d，未除m。2/3分离估值与实非正规p根禁入abelian K给四坐标完全独立。根差radical域不冒认E[p^h]，旧5同源不重计。
 核验：fb6beb6f/07b6360b全文7162 root/global独审；两root-triples三角系统、真实m的精确gcd、实unit无p根与Kummer交域逐项核；参考j5的(2+η)u6=22+9η精确核。
 实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two.md完整证明及五表同步。
+实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。
+核验：497245c1源6604全文根审；Milne Th10.3/§11原文核；eta微分与实际S/T标记、72/12 genus计数、mod4 pentagonal精确二表示及原halving torsor逐项复核。
+实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。

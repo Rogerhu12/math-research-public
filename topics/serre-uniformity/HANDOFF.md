@@ -16,7 +16,7 @@
 - inert norm-one a541f4d2（全部数字证书root执行）、三unit共m/j 83a61cde正式。cross-D e2c05e9f已root/height双审，6912以5/7直接真迹排；全深positive-contact20b7dfc1已双审，5倍点与h+16 norm精确核。Chen8自身−2分裂不另算新筛。
 - composite-neighbor已正式75080cdc并immutable全文核同，CRT首项低degree norm、mixed a²及遗漏最大素完整；global新复盘全部J消费者尚待全文冻结，单独不假称整J已有相同regular结论。
 - kummer辅助Frey+A4+fixed二层81495790及精确导子21/双2-fields fc08320e均已正式及immutable核同，分别root/global与root/height全文双审。Box/完整降阶/Blasius–Hida/Cremona原文根亲读；三共轭非几何同源正式482c7f72、奇pole有效rad界298bccac、完整p^h与全P界281a9b77均immutable全文核同。后者已逐项核Dimitrov最小R=T及Raynaud/SGA3 F+V真整迹。
-- height Nagell实际角色消费者af63ff17已正式及immutable核同，root/global全文双审、root实际mod1181²证书核同；经典rank0归Connell/Nagell。top-layer正式346f884f、dyadic全奇Tate/5同源正式f0d12220均immutable全文核同；跨端separate正式3907942d已immutable核同；odd radical7162源fb6beb6f根/global全文审待本次；sympOpp8429只保新有向配对比，其余与top重合不重计。非cube实际纯三次2-descent正式1784669c已root/height双审及immutable核同。三环正式4a9b9188已immutable全文核同；joint正式62dcae03、halving/allJ孤立p5正式03c1ebbf均immutable全文核同。单p源2e01b43e已根全文审并V8独复3546维class证书；wide-rootnumber8365待source后并入同一formal。ap6604源497245c1、paired17530源4be10340待根读；3Frey22789待source窗。
+- height Nagell实际角色消费者af63ff17已正式及immutable核同，root/global全文双审、root实际mod1181²证书核同；经典rank0归Connell/Nagell。top-layer正式346f884f、dyadic全奇Tate/5同源正式f0d12220均immutable全文核同；跨端separate正式3907942d已immutable核同；odd radical完整正式18fab052已immutable全文核同；sympOpp8429只保新有向配对比，其余与top重合不重计。非cube实际纯三次2-descent正式1784669c已root/height双审及immutable核同。三环正式4a9b9188已immutable全文核同；joint正式62dcae03、halving/allJ孤立p5正式03c1ebbf均immutable全文核同。单p源2e01b43e已根全文审并V8独复3546维class证书；wide-rootnumber8365源c6e39d24根全文审，原dyadic惯性新封口由height冻结中；4305整J例784维class证书根已独复。ap6604本次正式；paired17530源4be10340与3Frey22789源874bcd65已存全文，根逐段审中。
 - root写五表和正式results，global/height/kummer只notes且串行窗口，各代理沿当前继承配置。未根读的源不列完整证明。旧V2 Weil因R2052/R2084重复撤稿，Dainobu一般marked类群构造保归属。
 
 ## 尚未消去的原量词
@@ -29,6 +29,16 @@
 **R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples**（已证明）：[完整证明](results/R2117-exact-radical-fields-of-the-two-genuine-frey-root-difference-triples.md)。原half两真实Frey的全root-difference P根域精确为L(E)=K(2^{1/P},3^{1/P},g^{1/P})、L(E′)=K(2^{1/P},3^{1/P},u6^{1/(P/d)})，d=gcd(m,P)，同一真实odd norm指数m保留。交域恰R=K(2^{1/P},3^{1/P})，度P³与P³/d，合域P⁴/d；参考primed域下降指数恰d，未除m。2/3分离估值与实非正规p根禁入abelian K给四坐标完全独立。根差radical域不冒认E[p^h]，旧5同源不重计。
 
 核验：fb6beb6f/07b6360b全文7162 root/global独审；两root-triples三角系统、真实m的精确gcd、实unit无p根与Kummer交域逐项核；参考j5的(2+η)u6=22+9η精确核。
+
+
+本次推前实际同步：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：ap
+
+**R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two**（已证明）：[完整证明](results/R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two.md)。实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。
+
+核验：497245c1源6604全文根审；Milne Th10.3/§11原文核；eta微分与实际S/T标记、72/12 genus计数、mod4 pentagonal精确二表示及原halving torsor逐项复核。
 
 
 本次推前实际同步：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
