@@ -1,0 +1,367 @@
+{
+  "schema": "q151-actual-463-six-step-contact-field-and-rules-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "actual_execution": {
+    "source_commit": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+    "run_id": 48006481377,
+    "pure_job_id": 147273906634,
+    "rules_job_id": 147273906729,
+    "pure_run": {
+      "ref": "fdc9df6291703631c1fdef76b32cfd1f68f033b5",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-1-read-H080-fixed-sync-return310-after-the-448-four-step-fine-Gram-continuation/run.json",
+      "bytes": 2157,
+      "sha256": "ed9495ec5be17d8df8739a1e8e638768b397e2a10726fd97d7fa989611eb2f19",
+      "git_blob": "868bcecbd0761fc5df84b7de5d9b71dcd04a2158"
+    },
+    "rules_run": {
+      "ref": "a7d39332cad89f9941c5defb62b18c7c099eb823",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-1-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "6933c4ab14706e3334c7adc3daaf1b2278e5940513c1fcdc2865392e9363c1cb",
+      "git_blob": "0817260c480fc8adcce1a2b84a2252ffb888944b"
+    },
+    "pure_and_rules_step7": "success"
+  },
+  "actual_receipt": {
+    "ref": "a7d39332cad89f9941c5defb62b18c7c099eb823",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-1-read-H080-fixed-sync-return310-after-the-448-four-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 22345,
+    "sha256": "1dc01950e70049021cfbc8f4ec7e4cc73e727360a27ba54455901d22160102d1",
+    "git_blob": "d72c5764e55d3fe2bb03a372fb6064df3eeae9f0"
+  },
+  "archive": {
+    "run_id": 47967771270,
+    "job_id": 147145854972,
+    "source_commit": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+    "archive_id": 16141913140,
+    "archive_name": "q151-extension-47967771270-1-H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles",
+    "archive_bytes": 2425249,
+    "archive_sha256": "8c4b5e49cfe9723c0c6ac0253a47c471a61c4bb95fd4874bdb3198666cfdb165"
+  },
+  "accepted": {
+    "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "history": [
+      {
+        "i": 0,
+        "x": "c69e8235ceddf3f87f3415c0ac9f4f9c3c39735a8d218ae506835472a574c869",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.000002643194593183197,
+        "residual": 0.0002790546199706752,
+        "shift": 0.00019538809879163403
+      },
+      {
+        "i": 1,
+        "x": "e80c44647f5aadbc3a6712782985df854a7763863555bd8c2b7a0ce0f32e1c21",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00026974842008835114,
+        "shift": 27.79538029059121
+      },
+      {
+        "i": 2,
+        "x": "36b33180e8bd5831fe1c9d5aac1989d010c2931f63ad819030090cb98b106893",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.0002514862325888529,
+        "shift": 13.200200673629062
+      },
+      {
+        "i": 3,
+        "x": "f10b5c6d8705d6b9da596cff9905bb141e557310e040d379734995b7870868b3",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00021515516839623058,
+        "shift": 6.222110123870881
+      },
+      {
+        "i": 4,
+        "x": "c49b4d5f2f7a3293fd1e4e05dba6915aac492faa2dd1375dfa7f3cd1ef4188b0",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.20577492781154644,
+        "residual": 0.00033378931405099417,
+        "shift": 2.6902842113381187
+      },
+      {
+        "i": 5,
+        "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00017291757153942757,
+        "shift": 6.030203490284386
+      }
+    ],
+    "state": {
+      "source": [
+        "accepted_material_field.npz",
+        383314,
+        "29cb9ffe10d6ffb701dcf73c2cd3ee485453fbf4e5675a0b77d8acf20137632c"
+      ],
+      "payload": [
+        "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "276ce95f826168c1c6909d1803e7e992d75331603f7a8a592a9cf82c0d35e10a",
+        "bb65445eaa522d2efaeb5d1393ba9039d825f586c20f1a1efb09fecfefff9edb"
+      ],
+      "radius": 0.00006891833121010087
+    }
+  },
+  "response": {
+    "source_rule": "g5t4096",
+    "x_sha256": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator_identity": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+    "proper_pose": true,
+    "constraint_residual": 1.6653345369377348e-16,
+    "projected_inf": 0.00017291757153942757,
+    "membrane_J": 0.009940266273674395,
+    "bending_J": 0.09246685309887455,
+    "shell_J": 0.10240711937254895,
+    "finger_J": 0,
+    "contact_J": 0.0002924825215319991,
+    "total_potential_J": 0.10269960189408094,
+    "finger_N": [
+      13.270772908356458,
+      13.265628167577232
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "amplitude_ratio": 1.395924282602094,
+    "upper_drive_torque_Nm": -0.19892047875756794,
+    "lower_drive_torque_Nm": -0.2054451391333955,
+    "drive_torque_Nm": -0.4043656178909634,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0013750045364488714,
+      "middle_max": 0.0026579030617067487,
+      "exterior_min": -0.014675250056434625,
+      "exterior_max": 0.007581016801900335,
+      "interior_min": -0.008667061889413028,
+      "interior_max": 0.019294013338323347
+    }
+  },
+  "current_x_d": [
+    "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  ],
+  "current_direction": {
+    "source": [
+      "material_search_after_measured_trials/6/registered_fine_gram.npz",
+      84888,
+      "ca27289cec876bced3ab66e6d6fe7437b6e41ed3b4b196d9ad1be77196cb08dc"
+    ],
+    "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "delta": "64df6ed52bc53293511cd752cb8345918067dfe94daee09d83a1db77584af0cd",
+    "projected": "5fd632788ef40a3481d8656411c7fb7eaaa564c18ed0f64d385d1507875fdbfa",
+    "mode": "registered_fine_gram",
+    "iteration": 6,
+    "projected_work_Nmm": -1.2928519436458383e-8,
+    "radius": 0.00006891833121010087
+  },
+  "current_trials": {
+    "columns": [
+      "alpha",
+      "x",
+      "d",
+      "source"
+    ],
+    "rows": [
+      [
+        1,
+        "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        [
+          "material_search_after_measured_trials/6/64df6ed52bc53293511cd752cb8345918067dfe94daee09d83a1db77584af0cd/trial_0x1.0000000000000p+0.npz",
+          29394,
+          "27b23590d908a5f37f8c4c74b3e4f57eb38e70231fa429f84225bb338312f0d9"
+        ]
+      ]
+    ]
+  },
+  "current_measurements": [],
+  "current_material": [
+    {
+      "x": "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "rule": "g5t4096",
+      "role": "trial",
+      "uniform": {
+        "source": [
+          "original_uniform_tiles/current_source_partial.npz",
+          50736,
+          "c6c038ad692f0e1e44aed49636560f8c418c45076451025115696750056f18a6"
+        ],
+        "done": 277,
+        "total": 2218,
+        "remaining": 1941,
+        "array_sha256": [
+          "5626f20c5bcd951d91cfff1c60bb0e4cf248aa088f1c8e19485fff69eab3be4f",
+          "23a90c84d1a38c5e78f0cc4d85460cf1e37bd7a3c9c2d38cf4e39602577cef22",
+          "2272a62be990e14b3622b6817a2b5c1436bb3ec53d60617758a9b7e9d4037f6d"
+        ]
+      }
+    },
+    {
+      "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "rule": "g5t4096",
+      "role": "current",
+      "uniform": {
+        "source": [
+          "original_uniform_tiles/current_source_partial.npz",
+          50740,
+          "eed9e7788ef48cb0b54fdf31c25230ad11d0d63ffe2aa969ccd52996665a62ea"
+        ],
+        "done": 2218,
+        "total": 2218,
+        "remaining": 0,
+        "array_sha256": [
+          "e75dfad503a71f6e6d2b283230374d36e62302b1e311f5619bf7d22aefe6fc64",
+          "753bf53a66e735f551f68e9c5097678c9544b5c68332abea53156c080bb781fe",
+          "6152802f21591d4dbe6f3a01b20bfaf2497353d4fa790b5b1b46a5d6c0c324bf"
+        ]
+      },
+      "record": [
+        "/observed.json",
+        1890,
+        "1fda62266951ef6ab6023ad306907f809ce3198ac0a4ca3855656ff032baacb5"
+      ],
+      "residuals": {
+        "g5t4096": 0.00017291757153942757
+      }
+    }
+  ],
+  "current_proposal": {
+    "owner": {
+      "operator": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+      "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "projected": "5fd632788ef40a3481d8656411c7fb7eaaa564c18ed0f64d385d1507875fdbfa",
+      "radius": 0.00006891833121010087,
+      "iteration": 6
+    },
+    "delta": "64df6ed52bc53293511cd752cb8345918067dfe94daee09d83a1db77584af0cd",
+    "shift": 2.0160595553954543,
+    "source": [
+      "return310_three_column_direction_model/proposals/6.npz",
+      31200,
+      "b554a7345a07cab29178708fe7f6f7e6e0ceafcc15e65bd784dedd5dd8f44546"
+    ]
+  },
+  "original_origin": {
+    "worker": "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b",
+    "baseline": [
+      "results/runs/47914206687/extension-1-read-H080-fixed-sync-return310-after-the-381-saved-material-search/output/current_H080_sync310_material_state_and_search.json",
+      "7659157e31d378fa691a1a6d33a831c7ae1456d7bc94f0ccacc4ec754da6ce8d"
+    ],
+    "original_execution": [
+      47857640807,
+      146762934693,
+      "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c"
+    ],
+    "archive": {
+      "run_id": 47857640807,
+      "job_id": 146762934693,
+      "source_commit": "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c",
+      "archive_id": 16098319470,
+      "archive_name": "q151-extension-47857640807-1-H080-fixed-sync-return310-resume-current-3599-trial-after-254-tiles",
+      "archive_bytes": 1132167,
+      "archive_sha256": "c25d91e6e661de5f03177239fdb3aac67bf3c1ef944db08a7c07a545d7c612b8"
+    },
+    "physical_plan": [
+      "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+      "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957"
+    ],
+    "original_frame": [
+      "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/H080_sync310/actual_3599_field_and_source_members.json",
+      "420357ba851cd6599b38182926a316f9475a15d4319f2bc94e6d97bf64c0ec75"
+    ],
+    "gram_source": [
+      "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/H080_sync310/return310_common_face_peak_half_radius_comparison.json",
+      "078e631264ccf26f2d0b1df7f3c93b5343e9cd46b7ee3071b9946fd1edf67a7d"
+    ]
+  },
+  "final_comparisons": {},
+  "face_grids": {},
+  "stationary": false,
+  "primary_gate": 0.00002,
+  "new_integrations_in_pure": 0,
+  "new_equilibria_in_pure": 0,
+  "force_interpretation": "Unstationary iteration values; no accepted final hand-force or strain-peak replacement.",
+  "continuation": {
+    "plan": {
+      "ref": "238b3f41030241263abe004efde42d7c39cfe0ec",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+      "bytes": 3067,
+      "sha256": "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24",
+      "git_blob": "7fa690578d7e8d70804c6175317d034f2ddf7bb1"
+    },
+    "job": {
+      "ref": "238b3f41030241263abe004efde42d7c39cfe0ec",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+      "bytes": 676,
+      "sha256": "695e67f4e139e8dddd951b80035f00faf60ff5559ae05fc0c8103d8a1b207b70",
+      "git_blob": "c1b15151511ce4f1d429558c96022e21d02a6d59"
+    },
+    "changes": "Only continued_archive changes from the preceding448 plan; the original381 current_receipt and original worker remain.",
+    "expected_next_state": "Six accepted steps and the actual i6 alpha1 uniform cursor277/2218; no proposed decision is promoted to an accepted one.",
+    "actual_run_id": null
+  },
+  "rules": {
+    "receipt": {
+      "ref": "a7d39332cad89f9941c5defb62b18c7c099eb823",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-1-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "4544fc7a42acbdba43c7245732e9adc937cfe62991d196ee75966e4a872c006e",
+      "git_blob": "b67090d7027b24d2768a1bc4fd3c66605a8c6bb3"
+    },
+    "actual": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "a8375329778eeb96cbfa9a8d057069f2505d4d90",
+          "after": "a8375329778eeb96cbfa9a8d057069f2505d4d90",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-08T07:03:58.098690+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "825b422c2c648899cff4236cdfb37c1f1dbb8b3a",
+          "after": "825b422c2c648899cff4236cdfb37c1f1dbb8b3a",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-08T07:04:01.211451+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    },
+    "next_trigger_utc": "2026-12-08T07:40:00Z",
+    "next_actual_public_pull_before": "2026-12-08T08:03:58.098690Z"
+  }
+}

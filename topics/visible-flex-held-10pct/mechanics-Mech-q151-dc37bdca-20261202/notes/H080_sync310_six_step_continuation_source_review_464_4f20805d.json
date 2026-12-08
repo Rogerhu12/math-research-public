@@ -1,0 +1,50 @@
+{
+  "schema": "q151-continued-six-step-source-review-v1",
+  "review_commit": "238b3f41030241263abe004efde42d7c39cfe0ec",
+  "plan": {
+    "ref": "238b3f41030241263abe004efde42d7c39cfe0ec",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "bytes": 3067,
+    "sha256": "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24",
+    "git_blob": "7fa690578d7e8d70804c6175317d034f2ddf7bb1"
+  },
+  "job": {
+    "ref": "238b3f41030241263abe004efde42d7c39cfe0ec",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+    "bytes": 676,
+    "sha256": "695e67f4e139e8dddd951b80035f00faf60ff5559ae05fc0c8103d8a1b207b70",
+    "git_blob": "c1b15151511ce4f1d429558c96022e21d02a6d59"
+  },
+  "actual_receipt": {
+    "ref": "a7d39332cad89f9941c5defb62b18c7c099eb823",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-1-read-H080-fixed-sync-return310-after-the-448-four-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 22345,
+    "sha256": "1dc01950e70049021cfbc8f4ec7e4cc73e727360a27ba54455901d22160102d1",
+    "git_blob": "d72c5764e55d3fe2bb03a372fb6064df3eeae9f0"
+  },
+  "worker": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "bytes": 14979,
+    "sha256": "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  },
+  "review_status": "Independent source review reported15 assertions true; root read plan, job, actual22345-byte receipt and immutable producer manifest.",
+  "assertions": [
+    "Only continued_archive changes from the original448 plan.",
+    "Original381 current_receipt and reconstructed origin match447 and463.",
+    "Original14979-byte three-column worker unchanged.",
+    "Job changes only case name, new request path and its SHA.",
+    "continued_archive equals the448 ZIP read by463.",
+    "Pure reader completed archive restore without integrations or equilibrium solves.",
+    "Previous four accepted steps remain the exact prefix of six.",
+    "Physical3606 and allowed3599 space unchanged.",
+    "Current six-step residual fails the original2e-5 gate.",
+    "Actual i6 registered_fine_gram direction is retained.",
+    "Actual alpha1 trial coordinates are retained.",
+    "Actual uniform material cursor is277/2218.",
+    "Accepted NPZ restores all saved s/y and d.",
+    "Saved tx/td is read rather than rebuilt.",
+    "No new threshold or convergence quantity is introduced."
+  ],
+  "physical_job_run_id": null,
+  "new_integrations_in_review": 0
+}
