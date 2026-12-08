@@ -22,6 +22,11 @@ jobs:
             /topics/visible-flex-exact-nearby/README.md
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_middle_metric_speed.py
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-clipped-middle-curvature.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
       - name: Actual pull and both rule differences
         shell: bash
         run: |
@@ -52,7 +57,9 @@ jobs:
         run: |
           set -euo pipefail
           pip --quiet install numpy==2.2.6
-          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_middle_metric_speed.py "$RUNNER_TEMP/original" "$RUNNER_TEMP/middle"
+          mkdir -p "$RUNNER_TEMP/middle"
+          node topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-clipped-middle-curvature.mjs "$RUNNER_TEMP/original/r592-p46-complex-inputs/metric.json" "$RUNNER_TEMP/middle/clipped-curvature.json"
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_middle_metric_speed.py "$RUNNER_TEMP/original" "$RUNNER_TEMP/middle" "$RUNNER_TEMP/middle/clipped-curvature.json"
       - uses: actions/upload-artifact@v4
         with:
           name: actual-middle-metric-speeds-${{ github.run_id }}
