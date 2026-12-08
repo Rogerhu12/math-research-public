@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1405，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定二元组 \(D:y^2=x^3-648,\ D':y^2=x^3-200\) 已给出三种可以逐素数证明的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1406，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
@@ -10,7 +10,7 @@
 
 在分裂处，R1392 的两张固定表还可直接检验 \(D'\)，即使同一素数处 \(D\) 的导数为零也适用。两个原秩二行若在无穷多个不同素数处至少一行通过，即有一条固定曲线在无穷多个素数处通过。已证 \(D\) 的通常主部在 \(5,7,11,13\) 有限，\(D'\) 在 \(7,11,13\) 有限。[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md) · [R1387](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
-## 固定二元组的联合首数位
+## 三条固定曲线的联合首数位
 
 R1403 已从实际五进旧型求得第二条分子：同一 \(u,A,B,h\) 下使用 \(V'_1B^{120}\)，且 \(V'_1(u)=35u+O(u^2)\)。对每个适用的同一惰素 \(p\equiv11\bmod12\)，令 \(\ell=(p+1)/6\)。如果
 \[
@@ -19,7 +19,9 @@ R1403 已从实际五进旧型求得第二条分子：同一 \(u,A,B,h\) 下使�
 \]
 则 \(D,D'\) 中至少一条在这个 \(p\) 有整个通常主部有限。是否有无穷多个这样的 \(p\) 尚未证明。相同参数给出了两个可以一起检验的系数；极化次数不同，现无已知可逆 Frobenius 矩阵把它们识别为必须有一个非零的两项。[第二行、参考和同位比较](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
 
-R1405 在全部 27 项上给出的混合首位只读同一个 \(D'\) 原首位。交换三进投影所见的两对秩零中央贡献在权零相消。要用新曲线扩充原二元组，仍需同时证明其有理秩至少二、保留完整旧特征，并把通常有限性接到相应的物理数位。[二元比较及完整投影](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
+R1405 在全部 27 项上给出的混合首位只读同一个 \(D'\) 原首位。交换三进投影所见的两对秩零中央贡献在权零相消。这些秩零贡献单独非零，权零的相消仍然容许原导数为零。[二元比较及完整投影](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
+
+R1406 已为 \(C=E_{225}\) 同时付出有理秩二、原 \(2,3,5\) 处旧特征与通常 Selmer 控制。对 \(p\equiv11\bmod12\) 的充分大素数，最短联合条件现在是上述两个原系数与 \(a_{225}^{(p+1)}(0)/p\) 三者至少一个模 \(p\) 非零。\(a_{225}\) 的原次数为 90。\(D\times E_{324}\) 的完整 27 点迹在两个坐标轴分别给出 \(h_{-200}(\delta z)\)、\(a_{225}(2z)\) 乘已知非零参考，均归于同一 360 度物理截面。此次比较扩大了可用的固定曲线族。还没有证明三者在无穷多个素数处不能同时为零。[R1406 全文](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md) · [54 曲线的秩与中央值证书](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)
 
 ## 已确立的边界
 
