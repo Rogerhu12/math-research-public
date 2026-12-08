@@ -37,6 +37,30 @@ function compare(side){
  const correction=t=>div(t,sub(U,t));
  return Object.fromEntries(Object.entries({dW,dA,dF,dv,gi,vi,delta,newMinusOldNatural:correction(delta),newMinusOldRaw:add(correction(delta),old),epsGrip,relativeToOldNaturalWithGrip:correction(total)}).map(([k,x])=>[k,top(x)]));
 }
+
+function solveLow(side){
+ const c=I(side?'.009734':'.018316'),H=I(side?'9.401417e-11':'7.138424e-11'),H1=I(side?'1.326e-8':'1.010e-8');
+ const cb=I(side?'1.398':'2.88'),ratio=I(side?'.0041':'.020'),twom=I(side?'.0010':'.0066');
+ // On either original cut collar g'=0; only the north constant metric homothety remains.
+ const f=I('1.00000000001'),bM=prod(f,cb,div(twom,I(2))),small=I('0.000001');
+ const mixed=add(bM,small),mtheta=sum(prod(I(3),I('2.51'),I(97),bM),mul(I(138),small));
+ const w=mul(c,exp(mul(u,e))),dw=prod(I(2),w,sum(prod(I('2.95'),I('1.516')),prod(I('.011'),I('.516'))));
+ const ct=sum(mtheta,prod(u,sum(prod(f,ratio,cb),scale(small,2))),prod(I('2.52'),w,I('1.516')));
+ const W=I('4.4'),jj=div(U,mul(W,sqrt(W)));
+ const Dt=mul(jj,sum(ct,prod(I('1.5'),I('2.881'),div(dw,W))));
+ const [v,p,angle,rr,m,cc]=b[side].frame;
+ const Wchange=sum(scale(v,2),prod(I('3.032'),p),sq(p),prod(I('1.032'),angle),sq(angle));
+ const Dlift=mul(jj,add(cc,prod(I('1.5'),I('2.881'),div(Wchange,W))));
+ const CutW=sum(prod(I('3.032'),c,H),sq(mul(c,H)));
+ const Davg=mul(jj,sum(mul(u,H),prod(I('1.5'),I('2.881'),div(CutW,W))));
+ const mismatch=sum(mul(e,Dt),Dlift,Davg);
+ const pp=prod(sq(c),H),aa=prod(J,sq(c),H1),value=mul(J,pp);
+ const mid=mul(jj,add(mixed,m)),gg=mul(jj,I('2.95'));
+ const fr=add(mul(mismatch,pp),mul(mid,aa)),fa=add(mul(mid,pp),mul(gg,aa)),fv=mul(I('.01'),value);
+ return {Dt:top(Dt),diffD:top(mismatch),costSquare:mul(e,sum(sq(fr),sq(fa),sq(fv)))};
+}
+
+const low=[solveLow(0),solveLow(1)],lowFee=top(sqrt(add(low[0].costSquare,low[1].costSquare)));
 const ground=Function(...Object.keys(Q),s+'\nreturn natural;')(...Object.values(Q))(mid,outer,{jets:rows.middle,s:rows.polar[0].jets,n:rows.polar[1].jets},{field:(_base,side,region)=>region==='near'?b[side].frame:Array(6).fill(Z),amplitude:div(I('2.824e-11'),I(16)),robin:[1.719,1.399],force:.000141});
 if(ground.summary.some(r=>r.T>=.005)||top(integral)>=2.80e-15)throw Error('cut budget');
-console.log(JSON.stringify({width:'1/4096',frame:b.map(r=>r.frame.map(top)),weakIncrement:top(integral),T:ground.summary.map(r=>r.T),form:[0,1].map(compare),positiveF:ground.summary.map(r=>r.F),robin:ground.robin}));
+console.log(JSON.stringify({width:'1/4096',frame:b.map(r=>r.frame.map(top)),weakIncrement:top(integral),projectedFee:lowFee,Dt:low.map(r=>r.Dt),deltaD:low.map(r=>r.diffD),T:ground.summary.map(r=>r.T),form:[0,1].map(compare),positiveF:ground.summary.map(r=>r.F),robin:ground.robin}));
