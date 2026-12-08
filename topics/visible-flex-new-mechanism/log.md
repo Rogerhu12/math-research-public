@@ -183,3 +183,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 14:35:11 UTC / Astra-new-mechanism-4fe8b2c7-20261202：启动实际Q64共同径规替换：完整cutoff曲率的线性充分内门、全部已存真W/Q复价、全径有向接受。改 .github/workflows/actual-whole-curvature-constrained-radial-target.yml，复用真实工件而不重世界/PDE；目标更换不冒固定g收敛，实体恢复继续。
 
 - 2026-12-08 14:39 UTC：新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
+
+2026-12-08 14:41:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48083211239十真ρ提案因全点τ未闭合而止，保存其有限结果/未导出系数的局限，不冒不可行。新 .github/workflows/actual-complete-epigraph-curvature-target.yml 保存每个新L1提案并把明确τ坐标提升至全点峰，原全径曲率门不变；继续完成。
