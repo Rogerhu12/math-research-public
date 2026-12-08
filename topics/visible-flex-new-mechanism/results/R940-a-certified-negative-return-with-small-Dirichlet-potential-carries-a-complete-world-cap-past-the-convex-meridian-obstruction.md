@@ -46,3 +46,23 @@ From the saved hundredth field, four additional world displacements are $[\cos(u
 | 1 | .733023 to 1.261160 | .310579 | 9.517334 | 1.413278 |
 
 The complete four-length correction reduces the tangential Poisson peak from $.985383$ to $.858450$. It exceeds the focal limit at the tested radius $.955$. The lengths in this table are quadratures on the explicit world field. The independently directed target-length interval above encloses their common numerical target. Source commit **215aef7f049a58ec18969df48d63488cdfb876cd**, blob **b5159868af62774f07db90d5b21bf2acb2bf9fbc**, trigger **d45c9989b8e983d98fb384c10cceb5598bc1a3c1**, run **48129302193**, job **147700831255**, artifact **16199332028** (302648 bytes, SHA256 **02843bd1661fef26d198145bcdda073e49eb8afa1cc2654cf2ab6f45c59dc426**).
+
+## Simultaneous existence for the four exact axis lengths
+
+Take the four coefficient directions saved in artifact 16199332028 and vary each independently between $9/10$ and $11/10$ times its saved amplitude. The four complete lengths depend on disjoint scalar parameters. At a tested endpoint the true curve $X(\xi)$ is a vector polynomial on each of the finitely many true spline spans. The Fourier factors on all four axes are Gaussian integers. Every stored coefficient and every knot from the original floating-point vectors is read as its exact dyadic value.
+
+For a uniform subdivision with width $h$, write $P$ for the inscribed polygonal length and $m=\min_i|\overline{X'_i}|$ for its minimum chord speed. If $m>0$, then
+$$
+ P\le \operatorname{Length}(X)\le
+ P+\frac{h^2}{2\pi^2m}\int_0^1 |X''|^2\,d\xi .
+$$
+For any vector $v$ and nonzero mean $b$, the inequality $|v|\le (|v|^2+|b|^2)/(2|b|)$ bounds the integrated excess over the chord by $\int|v-b|^2/(2|b|)$. Apply interval Poincaré to $v=X'$. The acceleration energy is integrated by the polynomial antiderivative separately on every span, including all square-root knot endpoints. This proof allows the chord intervals to cross knots.
+
+| Axis | Complete length at $9/10$ | Complete length at $11/10$ |
+|---:|---:|---:|
+| 0 | [5.62140750, 5.62143120] | [5.59595921, 5.59598305] |
+| 1 | [5.60035803, 5.60040625] | [5.61660296, 5.61665156] |
+| 2 | [5.62140651, 5.62143020] | [5.59596013, 5.59598396] |
+| 3 | [5.60039562, 5.60044397] | [5.61656827, 5.61661705] |
+
+The independent continuous target interval lies inside $(5.60846617,5.60852683)$. Each complete length depends continuously on its amplitude, so the four sign changes yield a single $C^2$ world map with all four exact lengths. The proof concerns the explicitly retained polynomial disk and its four designated material curves. It does not impose the geodesic equations on the curves or certify a tube on that map. The values above use 512 chords at each of the eight endpoints and 224-bit ball arithmetic. Source commit **65ea7aeb83bdf6c4e813a891dead14a831a05e31**, blob **5cc2a4ce3481df48556d18b49b6d253b3f103342**, trigger **ac5bd8406007c4f8a35910e8eb5e7ef04bf1d13c**, run **48130974089**, job **147706735793**, artifact **16198583080** (1908 bytes, SHA256 **6d143b29dbaa201b884c3f3e406821a0a31cf09498454bf0d1dd87b913ed5d5c**).
