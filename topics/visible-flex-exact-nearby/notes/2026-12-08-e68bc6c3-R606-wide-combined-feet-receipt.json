@@ -1,0 +1,110 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "scope": "Actual finite-47 low y plus all signed narrow trials, fixed metric, true complex feet",
+  "sha256": {
+    "nodes.npy": "83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff",
+    "material-jets.npy": "3bf17c01170b5e8dd2cecebb0db7086595312b7a2c5c74a02f15d8f3bab13eab",
+    "physical-jets.npy": "9e0e3e01fe52e5ea8d6403040815a6c68ce60bbd724a368ef6a397f56283c40d",
+    "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+    "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+    "metric.json": "6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e"
+  },
+  "consumerSHA256": "94164636554f7d9c3fab86ff1c580827987b506e32b4e078bbfcf7570735037b",
+  "actualOriginalRoot": "R596",
+  "lowJointNorm": "1.267373e-12",
+  "globalRealLowRadialGradient": "3.253865e-9",
+  "referenceRadius": ".0018",
+  "baseRadius": ".0024",
+  "commonSouthRadius": ".0016",
+  "cauchyLoss": ".0006",
+  "maximumPhysicalThetaWidth": 0.002351994721108349,
+  "northReadout": [
+    5.547076691594754,
+    5.5470766915957395
+  ],
+  "partialReadout": [
+    1.9872218171891145,
+    1.9872218171893268
+  ],
+  "lowBodyCoefficient": [
+    56.734112035921676,
+    56.73411203691962
+  ],
+  "lowBodyValue": [
+    7.190328177330141e-11,
+    7.190328177456769e-11
+  ],
+  "trialBody": [
+    1.7516528914066647e-11,
+    1.7513680236131896e-11,
+    1.753184795018695e-11
+  ],
+  "combinedBody": [
+    8.943512972348803e-11,
+    8.943512972475496e-11
+  ],
+  "combinedPartialDisplacement": [
+    5.568630375060226e-10,
+    5.568630375088673e-10
+  ],
+  "northQuadratic": [
+    2.4162783703039832e-11,
+    2.416278370383017e-11
+  ],
+  "endpointCanceledFixedMetricFoot": [
+    1.1359791342652747e-10,
+    1.1359791342858554e-10
+  ],
+  "referenceBootstrap": [
+    0.0016000161396224348,
+    0.001600016139622469
+  ],
+  "endpointLabelValue": [
+    1.0595230436407085e-9,
+    1.0595230436493699e-9
+  ],
+  "endpointLabelXDerivative": [
+    0.000006137211029282212,
+    0.000006137211029334527
+  ],
+  "metricBodyFirstCoefficient": [
+    284.23186021148257,
+    284.2318602115351
+  ],
+  "jointLowAndMetricBodyFirst": [
+    7.534568852170149e-11,
+    7.534568852291248e-11
+  ],
+  "derivativeBody": [
+    0.0005255979563278211,
+    0.0005255979563412045
+  ],
+  "derivativeBoundary": [
+    0.000018411633087846768,
+    0.00001841163308800345
+  ],
+  "directQuadratic": [
+    2.385984487064551e-11,
+    2.385984487142658e-11
+  ],
+  "partialQuadratic": [
+    8.547710247731039e-12,
+    8.547710248010248e-12
+  ],
+  "wholeTime": [
+    1.5595021167151488,
+    1.559502116732935
+  ],
+  "exclusions": [
+    "metric mixed and second variations and moving-root nonlinear remainder",
+    "new prescribed rotation control",
+    "full-source Newton increment",
+    "a new full inverse or exact nonlinear zero"
+  ],
+  "coverageSHA256": "dc51570ec19b223acae96d1a742064ef9bd65eacffeb67c8da35d7225ce0c1cc",
+  "interpolationSHA256": "630c01569f8bc81a0dc6247dc58d153e049024af66c62bc38a05c23394a85567",
+  "run": 48054205785,
+  "job": 147436384074,
+  "artifact": 16165261209,
+  "artifactZIP_SHA256": "1d2acd0803fc442fc6c8a2d497d669e9bd1d10fb72033bcfaefc469d506841b5"
+}
