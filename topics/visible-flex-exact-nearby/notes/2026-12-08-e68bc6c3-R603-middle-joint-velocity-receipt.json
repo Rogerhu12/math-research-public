@@ -1,0 +1,115 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "sourceCommit": "81dcf9aa94beb8eee5d0d023fd4403e9ac5541c1",
+  "sourceBlob": "a488967b8cad49fab4548e163719d5e505954d22",
+  "workflowCommit": "9fe1402f083a7893a13fb95221fab8cf719a2118",
+  "execution": {
+    "run": 48012385875,
+    "job": 147293184905,
+    "actualPullUTC": "2026-12-08T07:38:37.643345647Z",
+    "actualHead": "9fe1402f083a7893a13fb95221fab8cf719a2118",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "artifact": 16144769178,
+    "artifactBytes": 393011,
+    "artifactSha256": "0ff48c56f22b24c66af098b48e7e1443855e447e9ddfb88589bdd6ea34273433"
+  },
+  "slots": [
+    "arbitrary scalar eight-jet norm",
+    "delta_eta",
+    "delta_xi"
+  ],
+  "radii": [
+    0.001,
+    1e-7,
+    0.0001
+  ],
+  "angularDomain": "physical |Im X|<=.0027, X=3 theta; velocity field only",
+  "rows": 2949,
+  "minima": {
+    "C": 0.456018828408367,
+    "W": 0.6415795500805429,
+    "k": 0.00022696133716624853
+  },
+  "plainFirst": [
+    9.425913081109687,
+    794.1433095672187,
+    0.15824727964126525
+  ],
+  "plainSecond": [
+    [
+      68.34783701230603,
+      4017.704405453926,
+      0.7433263452920312
+    ],
+    [
+      4017.704405453926,
+      61980383.994066864,
+      2273.894663745273
+    ],
+    [
+      0.7433263452920312,
+      2273.894663745273,
+      40.37715059588019
+    ]
+  ],
+  "basePartialFirst": [
+    57.72289234003456,
+    4038.024973182933,
+    0.3607651991622069
+  ],
+  "basePartialSecond": [
+    [
+      429.46996702062535,
+      20341.969699511923,
+      1.6946826626338036
+    ],
+    [
+      20341.969699511923,
+      265833435.85202855,
+      5178.497373150245
+    ],
+    [
+      1.6946826626338036,
+      5178.497373150245,
+      91.2742727151183
+    ]
+  ],
+  "baseNorthFirst": [
+    140.59399038834997,
+    9835.301407338684,
+    0.8787054301553764
+  ],
+  "baseNorthSecond": [
+    [
+      1046.047659214485,
+      49546.35113510647,
+      4.127689870044686
+    ],
+    [
+      49546.35113510647,
+      647482861.8239654,
+      12613.117264081058
+    ],
+    [
+      4.127689870044686,
+      12613.117264081058,
+      222.31412357541802
+    ]
+  ],
+  "hashes": {
+    "metric.json": "6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e",
+    "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+    "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+    "clipped-curvature.json": "f248a2f18ea2294f6315be15d8f2a3e8a843b1e7620b68da7ddb8955c112694f",
+    "middle-joint-velocity-jets.json": "d42426828b55685aa7fd0c0d905265fd3b704e97b2a7e2d5835622cd26d7a915",
+    "r603_middle_joint_velocity.py": "0ba4a68b6823d1ad605c61a5a02f3c30264181e09db4b5a06271ec0e90d87f9d"
+  },
+  "scope": [
+    "all independent scalar directions, not an eight-frame span",
+    "whole state box in the indicated complex field strip",
+    "no root platform or shoulder substituted by middle data",
+    "actual new flow domain and Gi response terms still required",
+    "per-row values allow the true nonuniform correction jets to be inserted later"
+  ]
+}
