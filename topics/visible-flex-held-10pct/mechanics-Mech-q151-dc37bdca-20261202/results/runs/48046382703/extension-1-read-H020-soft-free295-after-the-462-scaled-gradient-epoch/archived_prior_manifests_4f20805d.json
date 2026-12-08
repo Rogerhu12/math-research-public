@@ -1,0 +1,8 @@
+{
+  "source_commit": "8f69504e802ff1dcdc52ed4ef01f44e6a817b081",
+  "retained_current_manifest": "results/runs/48046382703/extension-1-read-H020-soft-free295-after-the-462-scaled-gradient-epoch/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2315,
+  "tracked_directory_before_bytes": 199793110,
+  "registry_sha256": "f4313374fc363cc9db977ecfb5f1b5f58ca5c50a8c4cbd802ec640911bb5c1f8"
+}
