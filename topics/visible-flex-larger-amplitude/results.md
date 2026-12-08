@@ -146,3 +146,5 @@
 - [R1404 — 精确SG整腰与嵌入带、双侧法管](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)：同原Γ/同cosh度量的全Fermi浸入、嵌入及开法管，另给完整对称硬带的tenth-reach长度限制；外闭接仍欠。
 
 - [R1405 — 固定三矩与受保护双旋窗](results/R1405-three-fixed-waist-moments-and-protected-moving-sectors.md)：同一个精确cosh腰带度量的无限维腰线控制、四象限独立及宽度区间；strict厚闭接收体条件下宏比>.20325且全时像变。真实闭接收体仍待构造。
+
+- [R1406 — 全幅曲率传递与真腰签名面积](results/R1406-curvature-transfer-and-signed-area-for-the-three-moment-waist.md)：半转真腰的严格面积欠额、负K初加速和全肩变曲率作用量；全q版本保第一谐波及正则极点极限。是完整闭返回的必要条件，未给存在。
