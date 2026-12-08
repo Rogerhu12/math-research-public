@@ -1,0 +1,8 @@
+{
+  "source_commit": "cbe4588d1631ad8a4b71dacc556bc55c0998eda8",
+  "retained_current_manifest": "results/runs/47956759518/extension-1-read-H080-soft-sync90-432-field-and-fine-Gram-material-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 55725,
+  "tracked_directory_before_bytes": 199302597,
+  "registry_sha256": "4dc1a4714e2ef99f8ad748e64edda75b32e50f1ee9f1292324e13a85dbf3db63"
+}
