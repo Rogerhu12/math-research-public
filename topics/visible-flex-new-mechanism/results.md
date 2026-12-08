@@ -478,3 +478,5 @@
 - [两端实际滚动截面与有向余隙](notes/2026-12-08-true-rolling-ellipse-sections-preserve-all-physical-meridian-lengths-and-expose-the-directional-radius-and-second-derivative-costs.md)，a96aa303。真实弧长反演后仍未过整厚度。
 
 - [自由D三个真步保留第11个严格几何C²径规双盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：47991613973；log.1666745507/Gram.1813697267、D9.397144976469248，16581站/384真双足，完整有限门不放宽。仅续此末场。
+
+- [六真硬控制保留第12完整母体](notes/2026-12-08-the-twelfth-true-hard-soft-sphere-retains-an-actual-half-step-with-all-six-hard-controls.md)：47996670356，真实半步两J.4520334820/.4623374974、13268/10951站；全步内球违约仍拒，旧Q诊断未改善，不称共同g。

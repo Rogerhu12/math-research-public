@@ -18,7 +18,7 @@
 
 - `latest-actual-C2-disks-with-a-free-diameter-and-strict-common-radial-metric.npz`；
 - `complete-actual-C2-disks-with-their-free-diameter-and-strict-common-radial-metric.npz`；
-- 每次原始锥/交换/真实试步及独立新列微分报告。
+- 每次原始锥状态报告、交换、真实试步及独立新列微分报告。
 
 后继只从此第11场及其保存的D、16581站、384双足继续；不能重用旧D9.42，也不再起跑旧第8场。已发布的有限球心二次余量源将直接接此工件，约束内法球包络并保留选定远足，近足/自足仍由完整实际检验支付。尚欠全连续材料/时间reach、一个冻结公共g和最终双宏观条件，原生预算结束仅表示保存继续点。
 
