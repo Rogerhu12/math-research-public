@@ -170,3 +170,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真实非cube B的原E[3] S4两block字符在W=Q∛B的exact conductor：d11为degree2 d位，四SS为两3位及两d位，同一d0须满足全部norm1单位符号及[𝔡0]=[𝔱2] in Cl(W)/2；d11两d类皆0 mod2并排n³+1六个mod11类。原V4在固定CM三线场复合H给普通Cl(H)不可约C3商，d11更有Wk普通负类；所有负prime满足16q≥N²（用已证全N同余，含q|N例外），得实际rad₃B界，不把CM自己的3图像当原S4或重述旧cycle分类。
 核验：19378主文root/height全文独审，14853补充的Cl/2三段root核；d/3同local kernel、∞正、所有bad split及真实q-power迹递推逐项核；mod11表独立V8重算，全N接口由正式exactCMlevel逐case证明。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-smooth-cube-differences-excluded-by-the-actual-three-line-character.md完整证明及五表同步。
+五域真实三线χ给全N大小筛：d11的B−n³负二次符号必有奇次素因子q满足16q≥N²或(q≡1mod3且k惰)，故B=n³±s²的负符号全排，无support限制。四SS域B=n³±s³、6d|n、(n,s)=1、所有q|s≡2mod3且16q<N²时必(3d/s)=+；明确ℓ=(d+1)/4的±ℓ³族在任大roughness仍排。B199,d163指定norm1单位独立核排；Cl(W)/2前条已付不重计。
+核验：14853完整源root/height独审；root重算B199 norm27、三根及三个平方剩余；负prime唯一线性且奇valuation、两3位与两d位乘号、全N trace在q|N及q2例外逐项核。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
