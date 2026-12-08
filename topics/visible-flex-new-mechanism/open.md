@@ -6,24 +6,25 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：完整盘的真实几何恢复及共同张量
+## A root：先修可达的完整径规，再续真实几何与共同张量
 
-原源、全部旧结论与回执沿[本次前H](notes/2026-12-08-handoff-before-the-positive-ray-and-new-local-physical-space.md)及各note。只接真实末件，不重旧锥/PDE。静态裸S¹恒像；最终δE还须已登记圆座/凹片的同一真世界运动。
+全部旧源/真实参数/回执沿[本次前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)及旧链；只续实返，不重旧锥/PDE。静态裸S¹恒像；δE还须圆座/凹片的同一真运动。
 
-[40完整joint](notes/2026-12-08-one-true-face-constrained-update-retains-the-fortieth-complete-joint-sphere.md)48042395817/J147394792810真增1：log .21574599/Gram .24078717、D9.400430031/r.941043003，19491/12651站及320面过原门，art16165103383；六硬仍冻。37真腰/27六硬虽有限全矩下降，旧Q Gram反增5.46/5.55，保两真末场与已付探针，停止仅追有限矩。
+[完整18父](notes/2026-12-08-the-first-complete-material-foot-physical-repair-retains-the-actual-focal-failure.md)48046623852/J147409339018（cb441c6f，157457c2/28c123c6）：全710859北盘/1437590足暴露rκ−1=.0267041158，10候选全拒、0新步；D9.510265590/r.952026559，log .14005727/Gram .14620885，20569工作站/2524接触，art16171337018。先前212482站的通过不再代表完整物合格。
 
-[原18完整盘](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)48020305227原212482站log .13419548，3400F/2Γ/612Q/36ρ/D。原Q全盘逆48044176694已证σmin≥.1277592588；旧粗界不重。新增710859北盘点后同物形暴露真焦违约；[完整实返](notes/2026-12-08-the-first-complete-material-foot-physical-repair-retains-the-actual-focal-failure.md) **48046623852/J147409339018**（cb441c6f，157457c2/28c123c6）0新步、10候选全拒。全1437590足rκ−1=.0267041158，1/4试探降至.01792083仍不合格；D9.510265590/r.952026559，log .14005727/Gram .14620885，20569工作站/2524接触；art16171337018。
+[实际新ρ](notes/2026-12-08-one-new-feasible-radial-step-lowers-the-log-target-without-repairing-the-physical-field.md)48051194597：原行残0，log .1370988575，Gram反升.1469414532，material2/joint18，物形未修。[Q64全逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md)48054264739/J147435562240（95b5ea4d/ec3fb565）：σmin≥.12775925877532146、612→2244真Q列，完整metric不变、art16173746433。仅表示细分。
 
-[新径密实返](notes/2026-12-08-one-new-feasible-radial-step-lowers-the-log-target-without-repairing-the-physical-field.md) **48051194597**：新可行epigraph原行残0、原2e−8门不改；log .1370988575，普通Gram反升.1469414532，物形未修，material2/joint18，art16172456021。[实际Q64全盘逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md) **48054264739/J147435562240**（95b5ea4d/ec3fb565）：精确有理细分后σmin≥.12775925877532146，完整metric峰不变，612→2244真Q列，art16173746433；只增表示计数。其向量物理后继 **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）已接真Q64；坏父必须修复，改Q另证，不以旧证明替新基。
+**[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。下一步修真实ρ并把全径K列入共同求解，原实体/逆证保留。
 
-三个真实新求解：①[正SPD流支持](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md) **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）已接480466及其已付固定A，原焦/球/径/逆/张量门不减；②[两物理样条银行](notes/2026-12-08-local-physical-enrichment-retains-the-whole-parent-and-checks-every-new-support-point.md) **48064391640/J147470474482**（2c5dda70，a708f6fa/18a9a60c）只待①实际末场，64旧场＋128真新列/全支撑足；③[独立几何恢复](notes/2026-12-08-an-explicit-true-geometry-restoration-stage-keeps-the-complete-material-metric-fixed.md) **48072881110/J147500103466**（0fe31b46，a5e69c62/14aceca6）只接480466，冻结完整g、真V严格降、独立恢复计数，绝不冒合格joint；已编译并科学。
+现有五个真实物理作业：
 
-另[真实标量正流＋自由Q64](notes/2026-12-08-the-whole-C2-disk-uses-an-exact-scalar-flow-and-a-genuinely-free-material-chart.md) **48075663620**（7f25ef4c，da87167e/02e95828/dde5de90）只接已返480542；1156高度/2244Q/36ρ/D，实际父生成函数全部保留，真指数有限差入焦/球；坏父先独立恢复后转共同步，腰Γ明确固定子族。输入SPD报告从480466实际工件复用前核全物理数组同一，不重LP。
+1. **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）已接真实Q64，自由向量F/Γ/Q/ρ。
+2. **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）接完整18父及已付固定SPD流支持A；原焦/球/径/逆/张量门不减。
+3. **48064391640/J147470474482**（2c5dda70，a708f6fa/18a9a60c）只待②实返；64旧物场＋128新局部列与全支撑足。
+4. **48072881110/J147500103466**（0fe31b46，a5e69c62/14aceca6）：完整固定g下真实几何V严格下降、独立恢复计数；全KD原门且实测耗时，不冒合格joint。
+5. **48075663620/J147509845800**（7f25ef4c，da87167e/02e95828/dde5de90）：真Q64父＋1156真指数流高度/2244Q/36ρ/D；坏父先独立恢复再共同步，腰明确固定子族。真有限指数差入全部焦/球，旧SPD报告核物理数组完全一致后复用。
 
-[Hopf实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653/J147481463892只价完整保存二喷，真Q下逐点共形下界max .13159019；14采样奇绕和偶环时期只作线索，art16171750795。根各线仍欠同一完整共同g、全时C²裸管、同相双宏和冻结精化。
-
-
-待解准确命题：在同一真实完整C²盘和其字面柱形领上，求一个全盘材料微分同胚Q和单径密ρ，使整盘真实诱导张量等于Q拉回径规张量，同时完整闭物的全部焦距及正线性流内偏支持满足给定r；随后把此同一裸S¹族与原圆座/真凹片合成同相双宏，给全时reach与固定参数的精化。有限张量下降、有限支持量或材料图可逆性各自都不足以推出此命题。
+[Hopf完整实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653：逐点自由共形下界max .13159019，14采样奇绕及偶环时期未作连续否证，art16171750795。另40完整joint 48042395817仍有限Gram .24078717，六硬冻结，不以旧有限矩下降替全误差。所有根路线仍欠同一完整g、全时C²裸管、同相双宏、冻结精化。
 
 ## B global：同一冻结物上的完整Green和互补流
 

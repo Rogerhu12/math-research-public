@@ -175,3 +175,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 14:19:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增实际Q64径规的一维有向曲率筛；只读真实末件，不重旧世界/PDE/锥。改 .github/workflows/actual-saved-radial-target-curvature.yml 运行该独立必要门；现有几何恢复继续。返回后依真实K修正或保留目标，仍未完成。
 
 - 2026-12-08 14:20 UTC：旧固定径规在v=6.5严有K>219。新固定g全纬度|K|<.580638，四真物步后细层两测度L²=.355598、L⁶=.949835，890287实足通过，细层谱峰仍2.021957。[全纬曲率与整物回执](results/R940-a-single-radial-metric-with-certified-curvature-on-every-latitude-admits-four-complete-two-measure-physical-descent-steps.md)
+
+2026-12-08 14:27:20 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48080142371用192位在真Q64目标有理s处严得K≈−259.44691，排指定r下该固定目标的精确可达性；仅0.1065s，不重世界/PDE。登记完整证明及参数/回执，保留原实体、Q逆与五个实际求解；下一输入补全径曲率条件，未完成。
