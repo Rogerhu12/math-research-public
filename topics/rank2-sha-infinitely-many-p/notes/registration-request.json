@@ -1,30 +1,46 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9295fc5a88db761dddae6c2dc7d9e017e5880b6d",
+  "reviewed_commit": "aabdc9bb1af53023d6a97ce1ad402b1369d7bd8b",
   "entries": [
     {
-      "number": 1340,
-      "source": "notes/2026-12-08-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md",
-      "source_blob": "428cee4845543bd0ccc372c09209cc7e4f242b17",
-      "result": "results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md",
-      "title": "高斯权一四分支的整正规化导子",
-      "summary": "由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。"
+      "number": 1343,
+      "source": "notes/2026-12-08-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md",
+      "source_blob": "f3bb2a02ef974f86c2bf84045bd7236eb2837591",
+      "result": "results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md",
+      "title": "原高斯 Rankin 家族的两个 Teichmüller 单位特化",
+      "summary": "在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。"
     },
     {
-      "number": 1341,
-      "source": "notes/2026-12-08-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md",
-      "source_blob": "dbb3ac1014db0874c9a45be2a38aa4055f66263d",
-      "result": "results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md",
-      "title": "原 Heegner 映射的两种 Frobenius 像及目标提升障碍",
-      "summary": "计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。"
+      "number": 1344,
+      "source": "notes/2026-12-08-the-integral-ohta-module-and-its-two-weight-one-fibers.md",
+      "source_blob": "82a7f21ff27bc6b9265eed824641b7de994b990a",
+      "result": "results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md",
+      "title": "整 Ohta 模块及两种权一纤维",
+      "summary": "由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。"
     },
     {
-      "number": 1342,
-      "source": "notes/2026-12-08-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md",
-      "source_blob": "e5d06154f46c031a5a12152814a09091a680921d",
-      "result": "results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md",
-      "title": "固定原 Heegner 展开的两种 Newton 斜率及共同分母",
-      "summary": "同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。"
+      "number": 1345,
+      "source": "notes/2026-12-08-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md",
+      "source_blob": "8349368007c3240fe4d039d899060297450c7321",
+      "result": "results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md",
+      "title": "新的秩零一二三次循环及五处完整环面投影",
+      "summary": "固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。"
+    },
+    {
+      "number": 1346,
+      "source": "notes/2026-12-08-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md",
+      "source_blob": "113cb67ac7b0764850d51c1523e5a1deac30757a",
+      "result": "results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md",
+      "title": "第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶",
+      "summary": "在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。"
+    },
+    {
+      "number": 1347,
+      "source": "notes/2026-12-08-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md",
+      "source_blob": "c2e189b9becc1288957e38100863c0d6378a4c23",
+      "result": "results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md",
+      "title": "高斯权一交点的原循环 Beilinson–Flach 类",
+      "summary": "由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。"
     }
   ]
 }
