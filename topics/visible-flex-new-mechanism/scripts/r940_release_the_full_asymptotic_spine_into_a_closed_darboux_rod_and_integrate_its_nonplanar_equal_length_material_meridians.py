@@ -23,6 +23,7 @@ class Rod:
         self.B=basis(self.t);self.Bm=basis(tw[1::2])
         self.p=14
     def material(self,c,mid=False):
+        c=np.atleast_2d(c)
         t=self.t+np.pi/self.n if mid else self.t
         u=self.mid[2] if mid else self.ta
         B=self.Bm if mid else self.B
