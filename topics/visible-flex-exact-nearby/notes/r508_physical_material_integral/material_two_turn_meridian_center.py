@@ -9,6 +9,7 @@ from types import SimpleNamespace
 
 import numpy as np
 from scipy.linalg import solve
+from scipy.linalg.lapack import dsysv
 
 from material_terminal_envelope_inertia import Arrow
 from material_terminal_load_budget import radial_file
@@ -70,7 +71,19 @@ def compute_half(path, side, out):
     gauge[0, 0] = 1 if south else -1
     root = None
     cross = np.zeros((N+2, 2) if south else (2, N+2))
+    factors = out.parent/"bk"
+    factors.mkdir(parents=True, exist_ok=True)
+    tri = np.tril_indices(N)
+    chunks = []
     for step, i in enumerate(order):
+        slot = step % 256
+        if slot == 0:
+            count = min(256, len(order)-step)
+            lp = factors/f"lower-{step:04}.npy"
+            pp = factors/f"ipiv-{step:04}.npy"
+            lower = np.lib.format.open_memmap(lp, "w+", "<f8", (count,len(tri[0])))
+            ipiv = np.lib.format.open_memmap(pp, "w+", "<i4", (count,N))
+
         form.physical_source = SimpleNamespace(body=loads, cols=N, scale=1.) if i == cell else None
         ll, lr, rr, fl, fr, inner = form.element(bank, nodes[i], nodes[i+1])
         if not south:
@@ -81,8 +94,15 @@ def compute_half(path, side, out):
             if south:
                 cross[2:, :2] += inner[2:, :2]
         pivot = graph+ll
-        work = solve(pivot, np.column_stack((lr, physical if south else gauge)),
-                     assume_a="sym", check_finite=False)
+        bk, piv, work, info = dsysv(pivot, np.column_stack((lr, physical if south else gauge)),
+                                    lower=1, lwork=64*N)
+        if info:
+            raise ArithmeticError(f"LAPACK DSYSV at element {i}: {info}")
+        lower[slot], ipiv[slot] = bk[tri], piv
+        if slot+1 == count:
+            del lower, ipiv
+            chunks.append(dict(first=int(order[step-slot]), last=int(i), count=count,
+                               sha256={v.name:digest(v) for v in (lp,pp)}))
         transfer, small = work[:, :N], work[:, N:]
         cross[:2, :2] -= gauge.T@small if south else small.T@physical
         if root is not None:
@@ -102,6 +122,10 @@ def compute_half(path, side, out):
     if root is None or not all(np.isfinite(x).all() for x in (graph, physical, gauge, root, cross)):
         raise ArithmeticError("incomplete meridian reduction")
     out.mkdir(parents=True, exist_ok=True)
+    manifest = dict(side=side, meet=int(match), mesh=NODE_SHA, n=N, chunks=chunks,
+        storage="scipy LAPACK DSYSV lower=1, numpy.tril_indices row order, raw signed IPIV",
+        include="node pivots after five local bubbles; local seven-shape condensation uses signed bank")
+    (factors/"manifest.json").write_text(json.dumps(manifest)+"\n")
     np.savez(out/"half.npz", graph=graph, physical=physical, gauge=gauge, root=root, cross=cross,
              meet=match, anchor=anchor, trace=json.dumps(trace), side=side, scale=UNIT)
     print(side, match, trace, digest(out/"half.npz"), flush=True)
