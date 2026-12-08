@@ -114,3 +114,5 @@
 - [第9至14五个真球、缺三组系数恢复及整面互补流](results/R940-five-further-whole-sphere-pressure-steps-are-retained-while-the-fine-shoulder-is-fixed-for-independent-mesh-refinement.md)。14父两闭J=.02844925/.02669478；原粗/细肩的深角重构分别3/1024和5/2048，单物精化固定细模型。
 
 - [真实空间轴改变两周期和整张非圆环度量](results/R940-real-closed-axis-and-nonround-section-variations-change-both-marked-torus-periods-and-the-complete-harmonic-metric.md)记录73时原材标与33时自由轴结果、几何和两签范围。
+
+- [完整C²有理裁时环面](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)实际初径[9.4811364,9.4815804]，同末δmat≥2.8794732、δE≥1.2917832；144384全时空rank余0，固定注册共g误>.149944823。全管尚待。

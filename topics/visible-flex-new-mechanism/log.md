@@ -424,3 +424,5 @@
 - 2026-12-08 09:56 UTC／D：严格未偏置全管及非圆等面积族 b4993324。两轮较大幅真实非圆物 run48031634447/48032206132 分别达原注册 .874366、逆调和注册 .838522；两周期仍差(.020934,.018110)。[完整物理收据](results/R940-real-closed-axis-and-nonround-section-variations-change-both-marked-torus-periods-and-the-complete-harmonic-metric.md)。
 
 - 2026-12-08 10:03:33 UTC root：真有限盘映射主c6b1abe2/核dbc65f26唯一后继，仅接480203完整张量末场＋480286已有Q系数证；完整六迹逐点复合、保全旧站和新增过渡层、精确固定Q径密LP，材料步独计，物理系数/真腰/D不变。新六硬球心48033882392已科学。
+
+- [裁时整环面的确切有理实现](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)48034775267及48035703433全幅有向，整初控制凸包1228800站，宏余≥.0349990；同材0/22整数谱给出进一步真实形变的必要量。
