@@ -41,3 +41,5 @@ R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位�
 19:27的登记包含错误 Hamilton 模型；其几何与二维旧型断言已由上面的直接自扭反证撤回。详见 [更正全文](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。下列实际同步回执保留。
 
 实际同步：2026-12-08 19:27:57 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92f58256f1dc502e410026d6c3ac3c3b5b86a8cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 19:36:20 UTC，Actions run 48143993228 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ed2b523eb92d1efe0fbafa034e0c021bb270ce82**；相对前次已读提交，根 README 与本课题 README diff 均为空。
