@@ -1,5 +1,20 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 499,
-  "jobs": []
+  "batch": 500,
+  "jobs": [
+    {
+      "name": "read-H060-F51-after-the-484-saved-material-source-continuation",
+      "script": "read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_after_the_484_continuation_of_saved_geometry_and_source_work_4f20805d.json",
+        "--plan-sha256",
+        "528672307b9717649df79f7c46fdae38405d4eb9877a03958f446f94bbeae82c",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  ]
 }

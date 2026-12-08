@@ -1,0 +1,36 @@
+{
+  "schema": "q151-H060-F51-archive-reader-v1",
+  "producer": [
+    "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+    "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+  ],
+  "registration_worker": [
+    "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+    "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+  ],
+  "registration_template": [
+    "parameters/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d_template.json",
+    "34e6c393686f0288dc09b3d30cc221d02dad1be01f9327a84b7a893b5a05c937"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed_free80_F51_continue_24_saved_columns_and_1152_source_tiles_4f20805d.json",
+    "72a70512664d2263ea1517b16c6691dbcfeff12740408621ca5b0fabe777787e"
+  ],
+  "producer_job": [
+    "parameters/contact_H060_fixed_free80_F51_continue_24_saved_columns_and_1152_source_tiles_4f20805d_job.json",
+    "8eae66682f0eb580f2d16ed6ba18d0bd69a510863c6d15024f0b7307b5666f73"
+  ],
+  "archive": {
+    "run_id": 48079465091,
+    "job_id": 147523320063,
+    "source_commit": "d9d68d59678623fe5844816c75c4a94d96af09ac",
+    "archive_id": 16201906611,
+    "archive_name": "q151-extension-48079465091-1-H060-fixed-free80-F51-continue-24-columns-and-1152-source-tiles",
+    "archive_bytes": 69864907,
+    "archive_sha256": "6a0a4e3a2763b3a7893dc189ad3340b8e92aa5aec0dd8db7e65c72ccec323cbd"
+  },
+  "previous_readback": [
+    "results/runs/48076749001/extension-1-read-H060-F51-actual-saved-geometry-and-incremental-source-work/output/actual_H060_F51_field_search_and_common_middle.json",
+    "b147983ee6ba6c7e5661cb7c24bf52a9c812f052aa8e9720bf49e9586ed2e06a"
+  ]
+}

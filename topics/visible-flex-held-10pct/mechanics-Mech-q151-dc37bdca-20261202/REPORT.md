@@ -568,7 +568,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 
 | 腰指/下极、角度 | 方向 | 驻定余力 | 该场响应与比较 |
 | --- | ---: | --- | --- |
-| .2 mm软/自由295° | 1931 | G5/4096为8.46008611×10⁻⁴未驻 | 474实读已受7步；每指.301114460 N、上矩−.00786650926 N·m；当前i7成对试点1282/2218。旧六步梯度单件来源已补。[实场与游标][q151-12] |
+| .2 mm软/自由295° | 1931 | G5/4096为.00114504798未驻 | 498实读8步，七步前缀不变；每指.301113445 N、上矩−.00786648370 N·m；i8成对试点1386/2218。旧历史state/gradient独立验签补读。[实场与游标][q151-12] |
 | .4 mm固定/自由75° | 1824 | 四正权源均驻，最大1.9910900×10⁻⁵ | 34步，每指2.58216769/2.58215847 N，上矩+.0502569559 N·m；96×512内面峰.61523136%；源／读网／空间内峰差.000069603%／.3140453%／.0000710701%，均过2%，451重放已过。[448实场](results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/output/current_H040_free75_total_gradient_field_and_search.json) |
 | .4 mm固定/同步返105° | 650 | 正权8阶.00151885009，未驻 | 487实读30步，26步前缀保留；每指2.84331888/2.84419652 N，上/下/合矩−.0265280661/−.0206719982/−.0472000643 N·m；i30 α1为28/2218，旧i26试点已受。暂无新面峰。 |
 | .4 mm软/自由270° | 2447 | G5/4096、G3/4096、G5/8192均过（1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵） | 每指2.20108 N，主量源差≤.00374052%。48×512→48×1024三绝峰不变，外压/内拉1.26306%/1.25006%。2435→2447两面差17.749%/17.485%未过。 [三源对照](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
@@ -719,7 +719,7 @@ H150五厚与D150/.6均从自然A完成0°→180°→0°（5°步73点，2.5°�
 [q151-9]: results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json
 [q151-10]: results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json
 [q151-11]: results/source_receipts/held_restart_progress_and_input_recovery_471_4f20805d.json
-[q151-12]: results/source_receipts/two_actual_seven_step_held_fields_and_retained_work_476_4f20805d.json
+[q151-12]: results/source_receipts/H020_eight_steps_and_original_H060_F51_readback_500_4f20805d.json
 
 **H150/.6只控瓣方位。** 2.5°步返135°至45°共37点近零幅，42.5°回升至.7568 mm。 [细步平台][q151-3]
 
