@@ -98,3 +98,13 @@
 - [R612](results/R612-the-signed-phase-and-both-turning-symbols-at-the-explicit-rotation-lock.md)，3bc39fff：同R607真实b∈(.69447969872,.70523388664)，所有整数j·chord>.5714555；双root q/V及A/D/mean/diff四导全表保真P6和有限部。新[正领Taylor](notes/2026-12-08-e68bc6c3-R607-positive-collar-rates.md)c2d9e3ae及[ψ三导](notes/2026-12-08-e68bc6c3-R607-curvature-label-derivatives.md)29bdbf27同场完成，不能将Taylor二次余混作窄层普通二阶sup。
 - [R613](results/R613-a-root-localized-control-for-the-complete-meridional-phase-system.md)，b9ca6fa1/exact008f8420：真实北root内紧支径向metric新列、ε=2^-54，闭同R608完整355/连续径/ηκ/两真帽/gauges加真实phase均值；Schur>5.27e−10 cycles、全逆<4.68e21。这个列不同原d₁，不直接满足强非线性预算，也不许可最终等距族改变固定g。
 - [R614](results/R614-complete-positive-cap-coercivity-at-the-explicit-rotation-lock.md)，31ef8dc2：同R607两全正翼真实zero-turn coercivity，全部角/mean/径和真窄Hss/L保；绝对Riccati余>.002753838/.002776110。正径f与logslopes保原值，Robin≥−1.718871459/−1.398097889，C²极缝使raw=natural；补齐R611本点true-turn C⁻¹条件。全角无权H1不与turn退化能量混同。新消费者48075957226/art16175171032只读既有R608tape。
+
+
+### 同场全帽、完整坐标与真实phase密度（14:45 UTC）
+
+- [R613加宽补偿列](results/R613-a-root-localized-control-for-the-complete-meridional-phase-system.md)，d641ab4d/9624d714：ε=2^-34，以实际压缩D_N反解消去首径通量，完整355+phase Schur>4.60e−7、逆<1.27e18，纯列响应<2.023e−9；固定g全族与强非线性预算未以此代付。
+- [R615全迹坐标及非齐次比较](results/R615-complete-trace-coordinates-and-the-inhomogeneous-material-comparison.md)，1314ec2f/0157775d：完整有限光学头稳定替换355真材料height，σ>.0174680236759；真两侧误为−r_L G_S r_R，所有径源/两cap/北conormal输出保留。其余有限正交补与原high不省。
+- [R607整时段材料传播](notes/2026-12-08-e68bc6c3-R607-all-interior-material-propagation.md)，ed83b924/07957bec：同实际场T12<5649.542、全Cauchy H1⊕L2双线价<5891.217；真710-history<2.992e13只保证因果解，不称边值逆。
+- [实际正形式与全极cut稳定](notes/2026-12-08-e68bc6c3-R607-positive-form-weights.md)，9735424f/522812b9：完整4096cell/600moment，α>.641387078/.703163860；U<12294.740176/486367.292887、V<8.108405，任全cut-map范≤1e−8使γ<.000123044/.004887526。仅线性图稳定，真握非线性存续未称已成。
+- [R616真两帽](results/R616-complete-physical-caps-at-the-explicit-rotation-lock.md)，0b50ae5f/a4895864及[有号Sturm分带重价](notes/2026-12-08-e68bc6c3-R616-local-spectral-cap-columns.md)4cbc667b/e9523584：J≥2^23两完整帽和<.333055，全mean/中转/两向扰动保。真北Sturm6524..23251径余R₀>1.01151782558；这是北height二次型的一项，不能直接加全Cayley对角称gap。
+- [真phase平方密度](notes/2026-12-08-e68bc6c3-R613-true-phase-density-on-the-physical-cylinder.md)，c5d5b205/d7219852：两腿整个共有物理负带实际label平方密度/原76项设计∈(.966,1.034)，旧chart、实际速度变化、h592/affine/transport/h609和H₀位移导全付；物理系数/两参数与连续泡另付。
