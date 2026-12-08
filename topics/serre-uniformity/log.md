@@ -394,3 +394,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原五域两必有contact由T²+dI²=4Q*与完整signature(p,p,2)互素式，排掉Q*及I在2d外的全部赋值同时为p倍：d11/19/43/67全原p>37，163取显式有效p>16400^16400。无需预定素支持、大小或局地矩阵秩。c奇素赋值恰2使固定Z、Q/4至少一块有非p倍真contact；含q3由已核整系数j差恒等式付清。
 核验：12137源root/height/global全文独核；root亲读BS Th1.1–1.3全部例外表、IK Th1.1(2)与Lem5.1/5.2及C,D，逐一核素幂吸收、signed bases互素、c的惰素表、原j差完整整系数恒等式。
 实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-separating-conjugate-cm-invariants-at-every-place-and-the-original-cartan-depths.md完整证明及五表同步。
+任同maximal order两异CM根、任q含2/3/D，选度≪d且q互素class理想同源；truncated交换子非零且微分0，degree≪d²杀厚度，故v_q(j_i−j_j)logq≪log d。∞相对分离d^{-C}及全部CM Hodge平均V/h_k把原同域全深界改为有效n≪(1+log d+√d log²d/h_k+log n)((1+t)UΠ)²；Siegel后无效n≪εd^ε(1+t)^{2+ε}，在d≤n^M得仅由t的平方加ε界。
+核验：18569源root/global/kummer全文独审；root亲读Conrad Prop1.1完整证明、BFZ Th1.1及Tatuzawa原刊，逐项核prime-to-q核回升、Artin characteristic identity、相对逆函数盘、hF平均、分支吸收和有效/无效常数。
+实际pull回执：run47995037155/job147550052698 actual git pull --rebase：公2026-12-08T14:54:30Z已读40c80a19deda4a000bda2a7e2010f2e322fa379e，私2026-12-08T14:54:38Z已读4f80044361818db92ba171cfcefcfc27bc6ccfa8；根/题/私根三README原blob无变，root已核实际回执与空差异。

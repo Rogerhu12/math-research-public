@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-separating-conjugate-cm-invariants-at-every-place-and-the-original-cartan-depths**（已证明）：[完整证明](results/R2119-separating-conjugate-cm-invariants-at-every-place-and-the-original-cartan-depths.md)。任同maximal order两异CM根、任q含2/3/D，选度≪d且q互素class理想同源；truncated交换子非零且微分0，degree≪d²杀厚度，故v_q(j_i−j_j)logq≪log d。∞相对分离d^{-C}及全部CM Hodge平均V/h_k把原同域全深界改为有效n≪(1+log d+√d log²d/h_k+log n)((1+t)UΠ)²；Siegel后无效n≪εd^ε(1+t)^{2+ε}，在d≤n^M得仅由t的平方加ε界。
+
 **R2119-a-nondivisible-valuation-on-two-mandatory-contact-factors**（已证明）：[完整证明](results/R2119-a-nondivisible-valuation-on-two-mandatory-contact-factors.md)。原五域两必有contact由T²+dI²=4Q*与完整signature(p,p,2)互素式，排掉Q*及I在2d外的全部赋值同时为p倍：d11/19/43/67全原p>37，163取显式有效p>16400^16400。无需预定素支持、大小或局地矩阵秩。c奇素赋值恰2使固定Z、Q/4至少一块有非p倍真contact；含q3由已核整系数j差恒等式付清。
 
 **R2119-the-hilbert-class-polynomial-of-the-original-cartan-field-and-all-same-field-depths**（已证明）：[完整证明](results/R2119-the-hilbert-class-polynomial-of-the-original-cartan-field-and-all-same-field-depths.md)。原同k全深n在Hilbert类域满足λ^12=ψ^12（由真正degree1主理想、同一切向CM型），任map轨≤nΠ∏gcd(12,p+1)；固定A方向jet给H_D原整数每个素幂及∞权，故n≪k,ε(1+ωF_D)^{2+ε}，非积分单p^h有平方界。用∆=1任local长模与全部根碰撞合计，进一步有效n≪ε|D|^{1/2+ε}(1+ωF_D)^{2+ε}。J=6912uv/(u+v)²、v2(u+v)=2使所有原k唯一−3，故任高极点及任动rough分子支持族有全p界；完整粗筛+一个split Waterhouse素排剩余p>37，真Tate单位预设B次幂。
