@@ -121,7 +121,13 @@ def main():
     bank=np.load(previous/'canonical-normal-density-physical-shape-directions.npz')
     if str(bank['source'])!=pick['source'] or not np.array_equal(ts,bank['time']):
         raise ValueError('saved physical directions have a different source or time variable')
-    raw=bank['base_six'];shape=bank['cartesian'];nt,nw=shape.shape[:2]
+    raw=bank['base_six'];shape=bank['cartesian']
+    augmented=(previous/'augmented-physical-contact-harmonic-and-signed-differentials.npz').exists()
+    if augmented:
+        ext=np.load(previous/'complete-simultaneous-density-normal-world-steps.npz')
+        if str(ext['source'])!=world.source or not np.array_equal(ts,ext['time']):raise ArithmeticError('full-field direction identity')
+        shape=np.concatenate([shape,np.moveaxis(ext['coeff'],0,1)/.035],axis=1)
+    nt,nw=shape.shape[:2]
     diagnostics=json.loads((previous/'complete-canonical-normal-response-and-velocity-comparison.json').read_text())['phase_controls']
     for i in (0,len(ts)//2,len(ts)-1):
         z=np.arange(0,len(small),max(1,len(small)//14))
@@ -145,7 +151,8 @@ def main():
         if len(values)!=len(indices):raise ValueError('row dimension')
         rowid.extend([len(rhs)]*len(values));colid.extend(indices);entries.extend(values);rhs.append(float(bound))
         kinds.append(kind);geometric_value.append(value)
-    physical=np.load(previous/'actual-canonical-physical-contact-harmonic-and-signed-differentials.npz')
+    physical=np.load(previous/('augmented-physical-contact-harmonic-and-signed-differentials.npz' if augmented else
+                               'actual-canonical-physical-contact-harmonic-and-signed-differentials.npz'))
     if str(physical['source'])!=world.source or not np.array_equal(ts,physical['time']):
         raise ValueError('physical constraints and saved world/time do not agree')
     all0=physical['sampled_geometry'][:,:2].tolist();initial_diameter=float(physical['sampled_geometry'][0,2])
@@ -170,6 +177,14 @@ def main():
         for u,J in zip(physical['contact_values'][section],dgeo):
             if u>.945:row(iw,J,max(.9992-u,0.),'geometry',u)
         print('actual local Cartesian density directions and both signed contact derivatives',i,len(dgeo),all0[-1],flush=True)
+    if augmented:
+        guards=np.load(previous/'additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz')
+        if str(guards['source'])!=world.source:raise ArithmeticError('wrong transported physical constraints')
+        for g,indices in enumerate(guards['columns']):
+            j0,j1=guards['offset'][g:g+2]
+            for u,x in zip(guards['values'][j0:j1],guards['rows'][j0:j1]):
+                row(indices,x,max(.99915-u,0.),'geometry',u)
+        print('independent failed-space and failed-time physical constraints retained',len(guards['values']),flush=True)
     from additional_signed_witnesses import improve
     cloud=np.vstack([world.labels,material((91,97),.713)])
     mapped=[chart(t,cloud)[0] for t in (0.,1.)]
@@ -249,7 +264,7 @@ def main():
     test=material((43,53),.683)
     checks=material((75,87),.353)
     hold_shape=(77,89);hgrid=material(hold_shape,0.)
-    trial=np.array([0.,.125,.375,.75,1.]);allG=[[] for _ in trial];allgeo=[[] for _ in trial]
+    trial=np.array([0.,1/64,1/32,1/16,.125,.375,.75,1.]);allG=[[] for _ in trial];allgeo=[[] for _ in trial]
     allmom=[[] for _ in trial];allH=[[] for _ in trial];endpts=[[] for _ in trial];diam=[[] for _ in trial]
     for jt,t in enumerate(times):
         st=Station(world,t);curve=at_coeff(t,ts,moved)
@@ -296,6 +311,23 @@ def main():
                             k=K,physical_moments=mom,geometry=geo,invariants=hh)
         report(out,'canonical-normal-response-physical-fields-and-complete-held-tensors.json',dict(model=head,held=rows,fd=diagnostics))
         print('actual corrected normal world, two signed motions and complete independent tensor',rowdata,flush=True)
+
+    passing=[j for j,r in enumerate(rows) if j and max(r['curvature'],r['ordered_ball'])<1
+             and r['diameters'][0]<=cap and min(r['signed'])>.3
+             and r['full_tensor']['whole_table_primal_epsilon']<rows[0]['full_tensor']['pairwise_or_crossing_lower_epsilon']
+             and r['terminal_full_character']<=rows[0]['terminal_full_character']+1e-9
+             and max(r['actual_three_amplitudes']-rows[0]['actual_three_amplitudes'])<2e-6]
+    if passing:
+        from spatial_target import SpatialTarget
+        j=min(passing,key=lambda k:rows[k]['full_tensor']['whole_table_primal_epsilon'])
+        GG=np.array(allG[j]);mask=np.arange(len(test))%3!=1
+        obs=np.unique(np.r_[0,np.arange(1,len(times),2),len(times)-1])
+        tk=SpatialTarget(test[mask],GG[obs][:,mask],shape=(13,15))
+        result=tk.fit();result['all_sites_and_times']=tk.evaluate(test,GG)
+        report(out,'explicit-positive-shared-metric-of-the-accepted-joint-torus.json',result)
+        np.savez_compressed(out/'explicit-positive-shared-metric-of-the-accepted-joint-torus.npz',
+                            control=tk.C,frame=tk.frame_controls,shape=tk.shape,candidate=j)
+        print('one global positive spatial tensor on the retained nonlinear physical surface',result,flush=True)
 
 
 if __name__=='__main__':
