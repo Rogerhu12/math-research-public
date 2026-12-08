@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查成功后才退48087869825；19:16逐step核新success/旧cancel。每20min真双partial pull，320min约12-09 00:23 UTC结束，**12-08 23:50 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
@@ -23,7 +23,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [完整比较图/靶](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)：**48180328626/J147881250528**在同17物上12真图和2真g步，组合**f6fd3a82/art16225284486**。385639点误.230822，440052独立**.231188**；硬芯六喷不变，48正控统一>.494434。每图全域逆已证，原粗完整σ>3.282e−8；K[-1.004690,1.090604]仅数值。构造g/Q与比较g/Q分开，不得只换新g而漏12图。
 
-当前完整图续算保f6系数，逐真实Cartesian单元重证更紧逆界，新方向按实际截止支撑放开系数信赖域；不重做12旧方向。物理续算同时恢复f6完整Q/g，重价整物且保全部新坏足。直接Hermite芯全Gram可由共享节点精确定义检三项，尚未执行严格证。仍欠整帽管、同一g1ppm、冻结精化与mesh。
+当前完整图续算保f6系数，逐真实Cartesian单元重证更紧逆界，新方向按实际截止支撑放开系数信赖域；不重做12旧方向。物理续算同时恢复f6完整Q/g，重价整物且保全部新坏足。[直接共享喷C²芯](notes/2026-12-08-directly-certify-the-shared-jet-cauchy-core-without-a-PDE-error-transfer.md)按同一位置求真六喷，224位Arb整块核三Gram、双焦/正流/点径；已提交唯一原生，实际证书待回执。旧浮点BPoly接缝不冒充精确共享定义，接入帽须对同对象重新核。仍欠整帽管、同一g1ppm、冻结精化与mesh。
 
 ## B global：整帽材料钟与实际物形导数
 

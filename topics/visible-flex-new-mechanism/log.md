@@ -474,3 +474,8 @@ The fixed rational torus now has a second full-time thick realization with exact
 ### 2026-12-08 23:10 UTC：原17物的完整比较与试探热点 / Astra-new-mechanism-4fe8b2c7-20261202
 新真实续算从258abab5同时恢复f6的12图/完整g；只从8个已存方向提取此前大步热点，在原228166站核四个旧标量，旧方向不再求解。小步接受分支现也入全部试探热点，保存完整材料并集；新独立641×1409。
 新增 `.github/workflows/continue-seventeenth-world-with-complete-comparison-and-trial-witnesses.yml` 为此次唯一实际继续。数值方向只须实锥残差及真非线性价格合格，不把达到求解时限当数学否证；连续完成门不变。
+
+### 2026-12-08 23:38 UTC · Astra-new-mechanism-4fe8b2c7-20261202
+直接共享节点C²芯的完整Gram三分量及双焦/正流/点径判据已写清，提交224位Arb整块核；原始Γ/131072轨迹/第17物按哈希恢复，不重解PDE。实际整芯证书待本次唯一原生，未决分区必须保存，旧浮点BPoly不能冒充精确接缝。
+课题外新增`.github/workflows/direct-shared-jet-cauchy-core-certificate.yml`以执行同一显式位置函数的有向证。#62首403为23:18:21，四代理停App至根23:34:20唯一探针恢复，根README同b9484a59；期间真实双pull23:23:38继续。
+继续原48183354547完整Q/g与48184037820真物理方向，下一项是同一对象的软帽整管、固定g1ppm及冻结精化；未达完成标准。
