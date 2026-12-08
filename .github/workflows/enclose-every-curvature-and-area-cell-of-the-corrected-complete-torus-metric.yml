@@ -1,0 +1,49 @@
+name: Enclose every material curvature and area cell of the corrected torus target
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/enclose-every-curvature-and-area-cell-of-the-corrected-complete-torus-metric.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed_target_and_finite_metric_ball:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_intrinsic_curvature_of_the_actual_frozen_spatial_metric_against_both_fixed_and_free_diameter_torus_thickness.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_a_frozen_torus_metric_by_its_true_conformal_laplacian_and_every_returned_physical_gram_component.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_curvature_and_positive_gaussian_area_of_the_complete_fourier_and_quintic_torus_metric.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48070850283
+          github-token: ${{ github.token }}
+          name: contraction-and-projective-continuation-of-the-registered-fourteenth-torus
+          path: topics/visible-flex-new-mechanism/saved-frozen
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48084285246
+          github-token: ${{ github.token }}
+          name: actual-full-free-conformal-target-and-every-world-tensor
+          path: topics/visible-flex-new-mechanism/saved-target
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - run: python scripts/r940_enclose_the_curvature_and_positive_gaussian_area_of_the_complete_fourier_and_quintic_torus_metric.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-torus-curvature-area-and-positive-budget-enclosure
+          path: |
+            topics/visible-flex-new-mechanism/complete-continuous-corrected-torus-curvature-density-and-physical-spectrum.json
