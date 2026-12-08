@@ -1,0 +1,30 @@
+# Signed preconditioning of the complete finite optical border
+
+At the fixed-width [R596 solution](2026-12-08-e68bc6c3-R596-common-anchor-inclusions.md) use the frequency set of the [compact-output inverse](2026-12-08-e68bc6c3-R594-compact-output.md). The [generator](2026-12-08-e68bc6c3-R596-finite-principal-preconditioner.mjs) produces **every nonnegative finite magnitude**, together with a signed complex Q160 reference inverse at every nonzero magnitude. With \(\alpha=(-1114+3\sqrt3)/1693\) and \(b_0=7/10\), that inverse is
+\[
+ p_j=\frac{1}{j(1+e^{2\pi i(j\alpha+b_0/j)})}
+ =\frac{1+i\cot(\pi r_j)}{2j},\qquad
+ r_j=j(1+\alpha)+b_0/j-\lfloor j(1+\alpha)+b_0/j\rfloor-\tfrac12 .
+\]
+Use the conjugate on the opposite Hardy orientation. The constant is retained with its actual two-component Cauchy data. Do not divide the constant row by this formula. The finite phase pivot acts on the scalar closing combination of the two ports; the independent finite cap and parameter equations are separate rows.
+
+The fixed set includes every potentially exceptional row below \(2^{42}\) for the entire R591 interval. It contains 36,657 magnitudes, with last index \(4377436654523\). It is safe to retain this fixed larger border across the interval: for a removal from the ordinary compression the previous comparison still holds on the remaining ordinary subprojection, with the same diagonal lower bounds and no increase in any rectangular upper bound. The directed maximum of \(|p_j|\) is below \(1.614254411\), attained to the reported precision at index \(2593798055\). The finite principal matrix at the actual \(b\), preconditioned by these entries, differs from identity by less than .075787164 in norm. Indeed the *unscaled* difference of the \(j\)-weighted diagonals is bounded by \(2\pi|b-b_0|\) uniformly in \(j\).
+
+For \(j\ge355\) within this full set the following are rigorous upper counts. The second row uses frequency-by-frequency enclosures and the entire \(b\)-interval, including both endpoints.
+
+| Bound on the weighted principal chord | 1 | 2 | 4 | 8 | 16 | 32 |
+|---|---:|---:|---:|---:|---:|---:|
+| At \(b_0\) | 3 | 9 | 27 | 63 | 127 | 227 |
+| Possible at actual \(b\) | 3 | 9 | 27 | 63 | 127 | 233 |
+
+Run \`node 2026-12-08-e68bc6c3-R596-finite-principal-preconditioner.mjs --rows\` in the notes directory to stream the ordered rows. The center is reduced modulo one before multiplying by \(\pi\), even above \(10^{12}\). Range reduction, sine and cosine Taylor polynomials, their tails and the reciprocal signs are enclosed. Each interval endpoint in a row is an integer in units of \(2^{-160}\). Without the option only the compact summary is printed. The continued-fraction and parity test uses the same outward interval and cuts as R594, and checks the size and uniqueness of the sorted set.
+
+In particular retain the at most 233 possibly small chords and the first 355 magnitudes when treating the *signed directional reference* consisting of the actual scalar principal matrix plus the mean-zero directional head. On the other finite magnitudes the compressed head has norm at most 6.593767 by the [physical signed return](2026-12-08-e68bc6c3-R590-real-first-direction.md), and the actual diagonal is bounded below by 32. This reference compression has inverse norm less than .039361. Neumann steps in the head times the exact principal inverse contract by less than .206056. The remaining different-foot, repeated-wave and cap terms may exceed this margin on the lower bands. Their signed evaluations or verified residuals enter the physical matrix before this elimination can be used for the complete return.
+
+For that evaluation first eliminate the retained high cap equations in exactly the row normalization of R594; keep the two finite cap equations, both raw polar orientations, the two interior Cauchy slots, the physical parameters and the gauges. Write the resulting linear map as \(M\) on the finite border and the scalar high row, with \(D=M_{HH}\), \(\|D^{-1}\|<5.674752\). For finite right and left lifts \(U=(W_X,X)\), \(V=(W_Y,Y)\), set \(C=V^*MU,\ R_R=P_HMU,\ R_L=P_HM^*V\). With \(S=M_{FF}-M_{FH}D^{-1}M_{HF}\), ordinary block multiplication gives the exact nonsymmetric identity
+\[
+ W_Y^*S W_X=C-R_L^*D^{-1}R_R .
+\]
+It applies also to a finite lift that does not solve the high equations. The northern test uses the actual adjoint graph. The sign, relative phase and off-diagonal parts of \(C\) must be retained. A candidate inverse \(B\) can be applied **before** estimating the right defect: if \(\|I-CB\|+5.674752\|R_L\|\|R_RB\|<1\), the finite matrix is onto and hence invertible. Gram bounds may instead be taken blockwise for the prescribed lifts. The [actual interior change of basis](2026-12-08-e68bc6c3-R594-interior-port-gram.md) places a subsequently certified material-head inverse in this matrix while preserving both sides of the reconstruction.
+
+For a nonlinear continuation that preserves the prescribed rotation, add the control \(\xi\) and its independent phase row to this finite block. In a lift with the anchor conjugacy \(h\) and circle map \(f\), \(hfh^{-1}=R_\alpha\). The linearized conjugacy defect in these label coordinates is \(\dot H(\cdot+\alpha)-\dot H+h'(f(h^{-1}\cdot))\,\dot f(h^{-1}\cdot)\), in common period units. Its mean supplies the phase row; its zero-mean part determines the normalized conjugacy correction by the Diophantine cohomology inverse, with the associated strip loss. At displaced fields one can formulate the fixed-frequency equation with an added scalar translation, requiring this translation to vanish at the final zero. The projected R596 rotation lock supplies its anchor value. Its projected scalar \(\xi\) sign alone gives no transverse lower bound after eliminating all unprojected channels. Both the bulk/hat effects of the \(\xi\) column and the phase evaluation of the reconstructed waves belong in \(C,R_L,R_R\) for the enlarged system. The required finite physical Gram matrices and a nonlinear neighborhood containing the full residual remain to be verified.
