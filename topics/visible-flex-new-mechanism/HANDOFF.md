@@ -28,9 +28,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，已恢复48017359115实际16末件并进入科学，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆源8b9e5f5b只读证48028648359/J147347666940（239f2a59）已等上游，仅等480203末实Q，不重PDE。有限材料映射主c6b1abe2/核dbc65f26、48035783889（e53c0be0）唯一后继只等480203＋既有Q系数证，保存整映射/全新点与独立材料计数。
 
-## B global：整球Green检验与真实几何
+## B global：整球Green与固定第18世界球
 
-[固定细肩的第18物理球及独立曲域核](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。48037108389/art16158510082同一物连续4步，两离散整闭价至.02178509/.02025941，d9.287865。第14父独立曲域Q2在原三网外发现焦余−.00001278；两阶网的Green/共轭差3.94/4.30。第18新弧长材图按同一世界六迹重查全部焦足及d窗，再估完整软环通量与共同g。
+[同一细肩、18个真物步与两曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。48041590530/art16160246258九组1724066次实点评价给共同有限d窗[9.28565624,9.28941961]，d9.28786457；第14父另一曲域负焦足未延续到18。两曲域J=.127565/.127633，独立高斯4=.126969，互补误仍1.427/1.489/2.032；原两三角试验=.021785/.020259。新3719d92e联四个完整目标价实际世界步。自由环连续管、真实通量及冻结g仍欠。
 
 ## C exact jet extension
 

@@ -144,3 +144,5 @@
 - [两独立真实周期方向和重新通过采样厚度的调和注册整环](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)。97时焦积.979596，材料两签.328743D/.416506D，任意公共正定张量的现有注册误差仍为.496622。
 
 - [Gauss Hamiltonian frame lifts and the directed rank-253 integrability test on the thick rational torus](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md).
+
+- [第18完整世界球：九组物理足的共同d窗与同一正弧长图双曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。全局存在与数值分辨率另辨。

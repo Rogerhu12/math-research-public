@@ -454,3 +454,5 @@
 2026-12-08 10:50 UTC｜root：18实际Q首系数界2.52528只不确定；已证原函数精确Bernstein转换/细分的全域逆准则并入192bit新源码，待同一18系数实证，不改物形/原门、不重旧包络。
 
 2026-12-08 10:50 UTC｜root：更细全Q证只读18原art16159966329与参数SHA67bcbcfd，独立新Bernstein包络已唯一启；host题外依根§2，旧480286粗证不重、物形/PDE不重。
+
+- 2026-12-08 10:52 UTC，全局B。已实收48041590530/J147392000422的第18世界球完整曲域计算，见[同物九组守卫及全闭Riesz价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)；第14独立负焦足在第18物未现。
