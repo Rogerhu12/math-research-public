@@ -36,9 +36,9 @@
 
 [旧八球路径排除](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[紧支真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)保原作用范围。
 
-## D cap　移动双鞍与全闭球共度量
+## D cap　完整厚U球与全闭面剪切
 
-[完整椭球双鞍](results/R940-a-rounded-oblate-ellipsoid-carries-two-moving-exact-saddle-disks-with-a-uniform-complete-normal-tube-and-a-macroscopic-material-chord.md)覆盖每个真实时刻与全部材料，法管≥.53、初径恰4.60、材幅≥1.52，两个已配准的开鞍盘逐材同g。原最大星体双偏置的四真足反例e92f991d与六相锥余63345a75只适用于各自旧物。当前缺口是整个连接区的一张固定g。九时f23fe191从已证整管的几何母体出发，在固定各硬盘的周期弧长坐标中比较所有36对真实相对谱，并给三维环境自由度一个全时可保管的预算。验收还须整材料、整时、真共同g和可精化的误差。
+[两焦内距和](results/R940-a-two-focus-distance-sum-on-the-whole-initial-sphere-excludes-every-material-registration-of-the-rounded-oblate-family-and-its-bounded-physical-corrections.md) 740425fc排除扁球任意注册ε<.15590及其物理修正ε<.13007。新[U闭球](results/R940-sliding-two-fixed-bends-in-a-closed-thick-U-shaped-sphere-keeps-the-pole-distance-the-area-form-and-one-whole-Gram-component-exact.md)及[宽极肩](results/R940-periodic-binormal-circle-development-reduces-the-closed-u-sphere-common-metric-to-one-real-evolution-and-one-mirrored-closing-circle.md)真reach≥.52、初径<4.91、材幅≥1.55、去标幅>0；总面积、极间距8.21035与纵向Gram恒定。[完整四项实算](notes/2026-12-08-all-four-complete-sliding-U-calculations-price-the-remaining-shear-the-closed-circle-shots-and-the-forced-polar-matching.md) 46db3c2c：十二窗最大内距和下界最小9.71131，跨时裸焦和上界9.42669（数值校验），但固定标签跨时裸弦超实际初路1.38097。实体步未接受，9时峰log1.38786；非圆的双向射击均未闭合，三组谱根的真实一阶应变至少.22564。当前工作是独立校准上述距离窗口，并在完整曲面上改形以消除跨时剪切。任意注册的扁球已退役。
 
 ## 共同完成门
 
