@@ -115,6 +115,7 @@ def solve(C,p,n,m):
     return (P-P.mean(axis=0)).reshape(n,m,2)
 
 def energy(C,p,P):
+    if len(C)!=len(p):raise ValueError("conductivity and trial quadrature use different point sets")
     rows=[]
     for idx in np.array_split(np.arange(len(p)),(len(p)+7999)//8000):
         X,Y=derivative_matrices(p[idx],*P.shape[:2])
@@ -141,7 +142,7 @@ def main():
         if check>2e-9:raise ArithmeticError(('native analytic physical source mismatch',t,check))
         for n,m,gx,gy in levels:
             p=grid(gx,gy,(.173,.269));C=conductivity(mp,mats,p)
-            P=solve(C,p,n,m);V=energy(C,test,P);Vtrain=energy(C,p,P)
+            P=solve(C,p,n,m);V=energy(Ctest,test,P);Vtrain=energy(C,p,P)
             rec=dict(time=t,dof=n*m-1,spline=[n,m],train=[gx,gy],held=[353,181],V=V.tolist(),trial_det=float(np.linalg.det(V)),quadrature_change=float(np.max(abs(V-Vtrain))),check=check)
             records.append(rec);print('ACTUAL PERIODIC TRIAL ENERGIES',json.dumps(rec),flush=True)
             out['p_'+str(t)+'_'+str(n)]=P
