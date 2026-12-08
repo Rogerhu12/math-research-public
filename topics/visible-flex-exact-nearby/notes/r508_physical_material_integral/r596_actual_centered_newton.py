@@ -193,32 +193,32 @@ def select():
     src=file.read_text()
     if hashlib.sha1(b'blob '+str(len(src.encode())).encode()+b'\0'+src.encode()).hexdigest()!='f507a536a3c68a4dd0721f2ba91134c22a54d39c':raise ValueError('meridian factorization source')
     lo=src.index('for first,last in (');hi=src.index('ports=inputs.read(',lo)
-    src=src[:lo]+"""saved_force=np.load(area/'nonlinear-low-forces.npy')
-force[:]=np.transpose(saved_force[case_selection],(1,2,0))
+    src=src[:lo]+"""force=np.transpose(np.load(area/'nonlinear-low-forces.npy'),(1,2,0))
 """+src[hi:]
     lo=src.index('target=np.zeros(');hi=src.index('params=np.linalg.solve(',lo)
-    src=src[:lo]+"""target=np.empty((2,2))
-for kk,ci in enumerate(case_selection):
-    x=cases[ci]
+    src=src[:lo]+"""target=np.empty((2,3))
+for kk,x in enumerate(cases):
     base=rows[0]+x*rows[1]
     h=base[:-2].reshape(ng,e)
     target[:,kk]=[-150339791332564632726461/2**128-h[0,0]+h[-1,0],
                   -29756493648893159442542/2**128-g@h[header['anchor']]]
 """+src[hi:]
-    # The second pair supplies the positive endpoint and an independent negative
-    # endpoint repeat used only to check the triangular solves across batching.
+    # The identical unshifted block factors serve all three new loads and
+    # both original bordered columns in a single elimination.
+    for before,after in [
+      ('right[:,:2]','right[:,:3]'),('right[:,2:]','right[:,3:]'),
+      ('sol[:,:4],sol[:,4:]','sol[:,:5],sol[:,5:]'),('border[:,2:]','border[:,3:]'),
+      ('np.zeros((e,4))','np.zeros((e,5))'),('front[:,2]','front[:,3]'),
+      ('bt[:,:2]','bt[:,:3]'),('bt[:,2]','bt[:,3]'),('np.empty((ng,e,4))','np.empty((ng,e,5))'),
+      ('M[:,2:],M[:,:2]','M[:,3:],M[:,:3]'),('Y[:,:,2:]','Y[:,:,3:]'),
+      ("enumerate(('negative-newton','unit-shell'))","enumerate(('negative','center','positive'))")]:
+        if src.count(before)!=1:raise ValueError(before)
+        src=src.replace(before,after)
     lo=src.index('    result.tofile(')
-    src=src[:lo]+"""    ci=case_selection[k]
-    original=rows[0]+cases[ci]*rows[1]
-    target=area/('newton-increment-'+str(ci)+'.bin')
-    if target.exists():
-        assert np.allclose(np.fromfile(target,'<f8'),result,rtol=2e-8,atol=1e-28)
-    else:result.tofile(target)
-    print('R596_NEW_LOW_CORRECTION',ci,hashlib.sha256(result.tobytes()).hexdigest(),float(np.linalg.norm(result[:-2])),result[-2:].tolist(),flush=True)
+    src=src[:lo]+"""    result.tofile(area/('newton-increment-'+str(k)+'.bin'))
+    print('R596_NEW_LOW_CORRECTION',k,hashlib.sha256(result.tobytes()).hexdigest(),float(np.linalg.norm(result[:-2])),result[-2:].tolist(),flush=True)
 """
-    for pair in ([0,1],[2,0]):
-        scope=dict(globals(),__file__=str(file),case_selection=pair)
-        exec(compile(src,str(file),'exec'),scope)
+    exec(compile(src,str(file),'exec'),dict(globals(),__file__=str(file)))
 
 if stage=='loads':design_load()
 elif stage=='select':select()
