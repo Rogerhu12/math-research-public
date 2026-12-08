@@ -237,3 +237,4 @@
 - [Two genuine full-Gram world and marked-material steps on the eight-step torus](results/R940-two-joint-world-and-marked-material-steps-reduce-the-full-common-metric-peak-on-the-returned-equal-area-torus.md).
 
 - 同一冻结g与第九物形，细网径向三次将半面积差+.341594改为−.082963，独立求积−.116666；角向三次仍+.336222。误差集中侧壁58/59单元，极尾约1.2e−9。[原网与交叉实价](results/R940-two-enriched-Green-spaces-localize-the-fixed-ninth-sphere-area-defect-to-two-actual-side-cells.md)
+- [Whole intrinsic curvature and its derivative from actual world and material-weight two-jets](results/R940-curvature-of-a-material-partition-of-actual-phase-metrics-uses-only-the-complete-world-two-jets.md).
