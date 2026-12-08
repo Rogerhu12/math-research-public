@@ -118,3 +118,6 @@ The [twenty-third supplement](results/R57-twenty-third-supplement-a-unit-at-the-
 
 
 The [twenty-fifth supplement](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md) also gives a separate sufficient route from a genuine $\mathcal O/p^a$ Hecke function on four weak inert supports: any nonzero original genus reading gives finiteness of both usual primaries and bounds their exponent. This removes a comparison gap. It does not construct such a function with a nonzero period, and the $p^a$ order of a CM character supplies only residual congruence modulo its own uniformizer.
+
+
+The [twenty-fourth supplement](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md) constructs the exact forward-two-isogeny projection $P=UQ$, with $UP=P$ and $P(o)=Q(o)$ at the prescribed original CM source. It proves $P$ is a nonzero function on the fully marked supersingular graph. A fixed bare rank-zero donor makes $Q(o)$ a fixed unit times the actual original double-angle reading. Nonzero somewhere on that graph does not prove nonzero at the original edge for any permitted angular pair; that evaluation remains the required horizontal input.

@@ -249,3 +249,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十五补篇：弱惰性辅助素数的原通常全深互反
 
 [完整证明](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md)。原E1-Hecke函数在新definite B上、q双inert且q≡−1，保两局部Fr行：toric Kummer奇异值属于Fr=qν，原δ的通常finite值属于Fr=δ(q)，仅匹配行能杯积。实际CM类、ambient polar quotient、两研究类型finite-flat、full Cartan选t和全深CH均逐项对接。首位非零在四支持上迫两usual Sel_p维数各2，因此两原whole-primary为0。更一般真O/p^a输入中，原λ湮灭strict Sel_m，visible数界大循环因子；四支持给两whole-primary有限且指数≤p^v。非primitive精度及未投W的函数也保留。第二十二的CM角色分支只供首位同余，原最小估值与无穷p仍未证。
+
+
+### R57 第二十四补篇：保留原双角读数的forward二次同源投影
+
+[完整证明](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)。逐行原生奇导有限symplectic Fourier、真dyadic路径和浅层原CM投影给两行新层支不交；SS微分范数构造 $P=UQ$、$UP=P$ 与原点 $P(o)=Q(o)$。Hasse零计数及真实SL₂(F311)旧权证明P整体非零。固定rank-zero裸donor可令其原点评价为原双角读数乘固定单位，不依赖角对。所有frames、微分及原旧权保留；指定CM边上的非零未证。
