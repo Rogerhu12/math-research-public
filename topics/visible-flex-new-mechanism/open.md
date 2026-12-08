@@ -4,19 +4,17 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：34径规、19全局、11真硬软、25几何＋8径规盘
+## A root：34径规、19全局、12真硬软、25几何＋11径规盘
 
-完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，原Q诊断与两全域目标分账。
+完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，旧Q诊断和全局目标分账。逐项源/工件/拒步详情见[本次压缩前H](notes/2026-12-08-handoff-after-the-nineteenth-waist-and-eleventh-C2-field.md)及各回执。
 
-[34 joint](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：47977910215/J147179806685，33父增128独立.60轨道并含92粗轨道，1350活动列；6锥/1真步α.2383786006，5075.509s。log.2386680651/Gram.2689583737，D9.41002104/r.94200210/焦余.0001038344，15765/10440站。父art16136192640/241591375B/143f9e963e0a4e2a90ba0acd8740b2ddc663f39b8a59aba0b371ba3ff4d4655f，whole/参数原joint名＋two-scale-actual-parent-basis-definition.npz。新 **47996672939/J147241611485** 触2f4dded9，源d12d4d28/driver0436b4e2，保两bank中心与全工作集，同方向优化正焦权。
+[34 joint](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：47977910215/J147179806685，真增1步后log.2386680651/Gram.2689583737、D9.41002104/r.94200210，15765/10440站；父art16136192640/241591375B/143f9e96。保92粗＋128细bank后继 **47996672939/J147241611485**，触2f4dded9、主d12d4d28/driver0436b4e2，06:38科学中。同方向焦权优化，旧目标不重跑。
 
-[19 global真腰](notes/2026-12-08-the-qualified-pilot-after-a-failed-reserve-retains-the-complete-nineteenth-sphere.md)：**47999556487/J147251075438**（触19b79516、源247d8f75）从18父新4探针/2锥，reserved001未合格，保独立合格pilot000；4真H回溯α1/8接受，8H全返回/458.820s，0旧步/探针/父PDE。两J **.4122529580/.4217742774**，D9.48441629/r.94944163，几何0缺、新旧焦内余.00004362637/.00004362177，硬g3.42e−14/物理和两新图原门全过，13268/13500站。真腰[−.002497388254233694,.0030811927426310456]、四帽固定。旧Q log1.248425/Gram2.484849仅诊断不称共同g改善。父art **16140079310/269616497B/0b12c12d98433818f57802bc72bce939e102ffba6543e2811e43154b1f5618e1**；原hard-offset whole/参数/loads名。只续19父；已拒α1/4实际焦3.77e−5但标量内界−1.93e−4，保持拒绝，下一用已有精确恒等式对未定站验证矩阵，不改物理阈值。17/18来源见note链。
+[19真腰](notes/2026-12-08-the-qualified-pilot-after-a-failed-reserve-retains-the-complete-nineteenth-sphere.md)：**47999556487/J147251075438**，18父增α1/8；2J **.4122529580/.4217742774**，D9.484416286624157/r.9494416286624158，13268/13500站，腰[−.002497388254233694,.0030811927426310456]、帽固定，原门全过；旧Q log1.248425/Gram2.484849仅诊断。父art **16140079310/269616497B/0b12c12d98433818f57802bc72bce939e102ffba6543e2811e43154b1f5618e1**，原hard-offset全场/参数/loads名。只续此19的 **48004593153/J147267653523**（触6e7769d9、主591a489f/helper f898630b）已入科学；新候选真几何过后才对未定焦点站Arb160核矩阵，不重算旧拒α1/4，保最后合格方向。
 
-[11真硬软](notes/2026-12-08-the-saved-qualified-pilot-retains-the-actual-eleventh-global-sphere.md)：47990137498/J147220138106复用修正10的pilot000，4新H均返，α1/8接受，0重锥/探针/父PDE。两J.4720108140/.4826498550，D9.43549262/r.94454926/焦内余.0000955321，13268/10437站；与17支独立。父art16137446179/279938103B/5035f140b8bbb55f9ebdd437d111142ba4a861be5e2c896ce77a3475d5fb4708；原hard-offset whole/参数/loads名。新 **47996670356/J147241605135** 触2f4dded9/源7ca25b90/helper832e2c50，保独立合格pilot且用精确实际法向余量。证明ac355562见[正权/精确法向](results/R940-rechoosing-positive-focal-weights-on-one-actual-direction-preserves-the-whole-shrinking-ray.md)；新34/11源git精确校验已过，工件原token退避中。
+[12真硬软](notes/2026-12-08-the-twelfth-true-hard-soft-sphere-retains-an-actual-half-step-with-all-six-hard-controls.md)：**47996670356/J147241605135**，11父7合格锥/11真H全返增α1/2，两J **.4520334820/.4623374974**，D9.449293072273802/r.9459293072273802，13268/10951站，真实六硬参数在回执。父art **16140848444/292025505B/9ea3eabc7e45b3054a3f441109a6896ffb4424d726f4c3fe04ea64653ebd6a2f**；原hard-offset全场/参数/loads名，H64/33。旧Q log.754257/Gram1.126032未改善。只续12，与19支独立，physical10/joint26/global12分账。
 
-[25几何＋8径规真C²盘](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：47973408481，3400物＋36径规，log.1878542450/Gram.2066576262，原独立几何全门过，212482站/14744工作站。父art16135082554/24905239B/e9cb518d41d4343fbc5904e5b8a5746b73eca9752660ff0ad04713cc0806e211。后继 **47991613973/J147224946129**（触64c88061，源b59c1ea2/几何162dceba）自由D同步r=.1D+.001，保选中拒步双足，正在科学执行；下父必须从保存D恢复。原不可行混合24步不用。
-
-共同g先须全空间时间ppm，再固定g/全部几何参数/材料钟/时段精化。原活动片定理只能用于同一实际闭体且补齐全部座/腰/管前提；恒像、离散时态、C¹,¹极限和有限法球均不能完成。
+[25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑，完整共g/连续管仍欠。
 
 ## B global：完成两处真硬端之间的径规
 
