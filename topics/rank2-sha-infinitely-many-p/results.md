@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1397（原有理平方根的两个固定 unary theta 截面与同一代数微分递推）**。Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。[完整证明](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
+
 - **R1396（原分裂首位的一个固定 CM 中心与线性数量的独立输入系数）**。在实际单一模参数映射下，保留全部超奇异像和 Miller 常数，将原首位写为固定 CM 曲线 O 处一个精确剩余。完整最高阶系数保留；有理性和 Padé 恢复把独立局部输入或饱和模 p² 高权截面输入压到 O_N(p)，未据此宣称无限多素数非零。[完整证明](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
 
 - **R1394（判别式十五 Shimura 曲线上的有理平方根及普通、超奇异原位点的共同全局序列）**。同一真实旧向量的局部积分、三处整特征线与复共轭给出固定有理数 b_n 及 Q(√−2) 中范数一的 V_n。完整周期、Euler 因子和惰性 signed 比较把两类充分大素数的坏情形同时压到 V_{2(p−ε)k}≡1 mod p^{2(1+v_p(k))}；尚未证明该同余在无限多个研究素数失败。[完整证明](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)。

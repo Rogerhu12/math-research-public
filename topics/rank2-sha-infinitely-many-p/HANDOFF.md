@@ -21,3 +21,13 @@
 在实际单一模参数映射下，保留全部超奇异像和 Miller 常数，将原首位写为固定 CM 曲线 O 处一个精确剩余。完整最高阶系数保留；有理性和 Padé 恢复把独立局部输入或饱和模 p² 高权截面输入压到 O_N(p)，未据此宣称无限多素数非零。[完整证明](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
 
 实际同步：2026-12-08 08:55:28 UTC，Actions run 48023965547 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7931688af5731f4ef69648fe6b3e5927d4fcf884**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1397：原有理平方根的两个固定 unary theta 截面与同一代数微分递推
+
+Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。[完整证明](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
+
+实际同步：2026-12-08 09:13:04 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0f95d1841afd7ded49ad839585db54d2ec6f6e86**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:13:07 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b20bef20cd34ee767ae56501fd2ebed3a66f9166**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:13:15 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8e088c8901e3a77b0c58492823d78b1c2ff7fafb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
