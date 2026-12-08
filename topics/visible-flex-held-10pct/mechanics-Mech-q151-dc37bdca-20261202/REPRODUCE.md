@@ -170,3 +170,9 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 451三项真实输出均已读，H4三门比较14754 B/64ad195d…与静态预期仅JSON数值文本格式不同；对象完全一致。H6三档清点9245 B/512b0b01…没有找到旧145数组；返105已受21步但未驻。来源、数值及失败边界见RUN_LOG/GAPS。
 
 新增八目录固定原件恢复将28扩到36，旧二十八tuple及所有校验器原样保留。91305 B恢复源码可逆删除新增八tuple并将说明改回28后，字节精确恢复88540 B/caaf87da…原件。36目录的执行证据以本批真实准备日志为准。R139实际pull已完成，R140下一实际截止03:50:47.972 UTC。
+
+### 453：恢复原639面峰、隔离两个原入口
+
+新包装器只接收四个签名输入：450原源码18091 B、450参数1001 B、原上游20833 B和原639报告28090 B。原face两行替换的源码锚必须唯一；原p.received、producer、四sites和原origin均须匹配。替换函数绑定live globals，不能用复制字典导致op.correct后续补丁失效。两个role子进程各自配置环境、恢复原输入；主进程核小回执及input/hit字节后复制至原try_profiles预期目录。旧对称H及P保存核对不改。
+
+主输出H080_signed_i12_direction_and_isolated_projected_shell_model_preflight.json，另存432_isolated_frame_capture.json与446_isolated_frame_capture.json。矩阵NPZ只留CI归档；读者须检查frame_runs.status、signed_original_face_replay、profiles及exact_old_projection_recovered，作业成功不等于旧模型恢复。失败或超时保留原已验i12方向报告，不运行新材料块、面网或平衡。代码与参数摘要见RUN_LOG；新算法入口本次首次实际执行。

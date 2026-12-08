@@ -1,0 +1,16 @@
+{
+  "name": "read-H080-soft-sync90-signed-original-face-isolated-shell-models",
+  "script": "read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_signed_original_face_and_isolated_frozen_shell_models_4f20805d.json",
+    "--plan-sha256",
+    "81a9d55eac355e8183892218030a79298e6aed06bf6f4cb0dd43a9ff89dd2c32",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

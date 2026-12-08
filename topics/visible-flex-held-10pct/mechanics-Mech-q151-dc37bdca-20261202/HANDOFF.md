@@ -4,7 +4,7 @@
 
 ## 恢复
 
-当前notes/batch452_root_runtime_incremental_checkpoint_4f20805d.json；完整451在固定9bd923519df2dbc1dd6700a853cb13e739ed0830，450固定aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a，448固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead。18个helper仍来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用452 helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
+当前notes/batch453_root_runtime_incremental_checkpoint_4f20805d.json；完整452在固定4b1e344a12c12bf376d372ae55c4c578024f531f，完整451在固定9bd923519df2dbc1dd6700a853cb13e739ed0830，450固定aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a，448固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead。18个helper仍来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用453 helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
 
 30°M15/90°M17井鞍净垒、H8软自由270母场及H4固定自由75三门已闭合。604图已在MAIN435，不重画。不开完整细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°门槛。
 
@@ -35,7 +35,7 @@ H4返105沿用原14586 B/43df6036…worker，仅later_archive改439真ZIP1612821
 
 上述最后核对02:48均数值运行中，不重复启动。H4软自由主源g5t4096；两H8邻角4436块来自4096角源每块2环，265是从270母场局卸。未驻11.37N不是新静态峰。H8返310有效母档435四步/i4/1997，下一纯读须保留原381marker并核447四步previous_receipt。
 
-H8软同步90有效432十二步/r=.000770635349；i12 alpha.3586090584958998，1979/2218。446因初始模型不同失败；450实际原方向和游标验真，但432被旧read_level保护阻断、446同进程临时模块失效，profiles为空。已找到签名28090 B/a48bd380…原639同场face，下一独立预检包装恢复它、保留原peak_windows，两个入口分进程。不得改四旧矩阵hash、放行新面网或用651面峰冒639。新的包装代码尚在准备，本批未派。422为H4专用，不直接移用H8。
+H8软同步90有效432十二步/r=.000770635349；i12 alpha.3586090584958998，1979/2218。446因初始模型不同失败；450实际原方向和游标验真，但432被旧read_level保护阻断、446同进程临时模块失效，profiles为空。已找到签名28090 B/a48bd380…原639同场face，下一独立预检包装恢复它、保留原peak_windows，两个入口分进程。不得改四旧矩阵hash、放行新面网或用651面峰冒639。453已派12466 B/6d45ffa3…独立包装，参数1241 B/81a9d55e…；每role1800秒，所有旧guard和四hash仍在。实际结果待读，不能预称命中。422为H4专用，不直接移用H8。
 
 ## 规则、容量与访问
 
@@ -44,3 +44,7 @@ R139 run47761635857/attempt36/job147164488486，双仓真实pull02:50:47.972196/
 450已实测28目录恢复、7822原文、531来源/20当次取回、0数值重算。452新增八固定目录静态tuple，恢复器91305 B/49810969b481d89cbe9078dce6b0d9d4afca0861ba7c658ff78c79df063ea099；净回收266093 B，36目录实测待本批准备。不要API读或编辑巨SOURCE_MANIFEST与巨archived_run_manifest registry。当前和固定完整checkpoint按签名恢复，不重写旧科学数值。
 
 终端02:52仍不可用，Git API和CI可用。按已知run合并轮询，403退避、不能覆盖最后有效状态。PAT仅CLI、不写文件或输出。发布基于最新main及README，非快进拉取/核重叠再推，循环不force。
+
+452 H060-fixed-free80-finish-independent-sources-on-the-accepted-8192-field：run47975698215/job147172464222，03:08核in_progress，数值以真实输出为准。
+
+452 H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles：run47975698215/job147172464533，03:08核in_progress，数值以真实输出为准。
