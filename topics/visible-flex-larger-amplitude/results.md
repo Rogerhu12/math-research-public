@@ -34,6 +34,8 @@
 
 - [R1409 — 全闭体四分相位的精确环境商与极帽曲率预算](results/R1409-the-exact-whole-surface-material-quarter-turn.md)：真嵌入三镜双体的全纬O(3)/平移商、原直径及网覆盖界；共同径g正则极给Duhamel材料位移限制。保留整体存在与像变责任。
 
-- [R1410 — 完整单调宏腰与宽圆窗](results/R1410-a-complete-macro-waist-with-a-wide-circular-window.md)：有理区间证gap>.542662375607624、真窗>1.980363826243643、腰曲率≤3.4；同一闭体D<2.71才付宏幅，正帽/全返回/reach仍欠。R1409另已扩展Dn全商与凸纬线限制。
+- [R1410 — 完整单调宏腰与宽圆窗](results/R1410-a-complete-macro-waist-with-a-wide-circular-window.md)：完整两类平滑腰；新Gaussian低曲率字严格gap>.637347094553578/.609054911256585，真窗仍>π/2。旧首负叶配原Gaussian必CD>10.76；改真g的圆经线首叶继续全返回。
 
-- [R1411 — 非径双帽Codazzi返回与两实矩控制](results/R1411-two-global-moment-controls-and-the-nonradial-codazzi-return.md)：真437肩无连续对称给两均值矩满秩；有界双边全模算子及条件连续族线性极限。全Gauss、单pose和整族几何仍欠。
+- [R1411 — 非径双帽Codazzi返回与两实矩控制](results/R1411-two-global-moment-controls-and-the-nonradial-codazzi-return.md)：非径全模双帽Codazzi满射，实际参考的Killing/同位伸缩余核排除；二态总均曲率变化≤面积×内径×II差²。光滑钟下可同时固定总均值；全Gauss/pose/reach仍欠。
+
+- [R1412 — 平方半径的全闭球响应](results/R1412-a-centred-closed-response-for-an-imperfect-squared-radius-word.md)：复用sister精确Darboux归约；全局居中均匀化把每个可容许光滑trial变成真闭径图，relative Gram逐点恰为|c−1|，实际支持及二型另算。固定输入的真零/收敛仍欠。
