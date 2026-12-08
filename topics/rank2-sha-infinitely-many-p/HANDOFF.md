@@ -27,3 +27,9 @@
 当前三线继续：audit_frontier 核跨研究素数的精确相位和固定旧 CM 表示族，并寻指定原周期的非零；global_gap_review 核两个互异惯性辅助素的完整双圆符号、所有退化 Fourier 字符及局部归一；literature_and_alternative 核两已知有理点的水平 Weil 配对与实际 Robert/Kolyvagin 符号的固定标量，尤其高权 determinant 的整比较、统一精度和通常 Sha 长度。任何条件逆向或非零 Kummer 行本身都未证明无限研究素数上的原标量非零。
 
 22:20:12 UTC 的 GitHub 403 写入没有产生修改；退避期间手工推导继续，22:41:26 UTC 单次探测恢复，随后登记成功。原生终端 22:41 UTC 仍报 Selected environment unavailable，继续退避重试；未把 API 读取记作实际 git pull。所有数学程序仍只在 Actions 执行。QUEUE 的既有进行中状态保持。结果索引当前 96407B，下一次增长接近 100000B 前须逐字归档分段；open 正按完整旧页归档后整理。
+
+### R1450补证：同一split辅助素点数的全部惯素因子与两种有限域指数
+
+完整双变量局部系数可放在未分歧扩张，反对角的研究素自动全裂，故去掉额外Kummer条件并容许v_p(q−1)大于同余深。负χ−8符号的同一整数权乘积指数I_q满足v_p(#E(F_q))>4v_p(I_q)即足通常主部有限；正号保留两参考Euler零和平方的交叉项，张量平方指数满足相应6倍界。两种有限域数据均先于研究素选定，所需商的无限惯素因子仍待证。[完整证明](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)。
+
+实际同步：2026-12-08 22:47:13 UTC，Actions run 48180033730 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **194cbdadb682391aa1f1a29e3d80827dfab614d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
