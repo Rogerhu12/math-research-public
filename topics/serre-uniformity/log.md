@@ -84,3 +84,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 既有C3惯性类型在3∤v₂J支经原三线标记消费，故原R局地可二除而全球不可。精确α=c4−12∛∆在明示odd numerator/唯一3处边界外给普通Hilbert真二扩张；dyadic全像为v₂J≥13或v₂J=4/8且odd₂J=3mod4，低行unit1无条件排全部p>37，高三倍行也付class消费者。合两实际Mordell点及36/12根数表，Cl(L)奇、δ∈C_L、J非Q₃立方时单个p≡5mod12且3∤v_pJ全排，不留2处例外；含整数J。两固定立方域3546/784维完整证书根独复，不冒称任大Cl输入已解。
 核验：330e499c13130 root/global全文核；c6e39d24根数36/12全格独复；5937局部像全文根核，R2102原表查重；3546/784两class矩阵及1680 mod64/两ordinary traces根独执行。
 实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md完整证明及五表同步。
+原二挠三标签给R的三同源全部预像，并以实际奇次同源的共同kernel差构造同一个Y_p=2Z_p上方的有理W_p。γ=y(W_p)−216√(p³/∆)在所有q≥5为虚单位，在全部原pole、非3倍正J接触及p本地为立方；若2/3均不分裂且F虚、Cl(F)[3]=0则同一Y_p∈6C_p(Q)，不误推rank0或γ非零。原R的三class非零且除δ=−3的明确t/t+1立方例外外 survives torsion；该例外有prime-to-3 pole即消。八个整系数恒等式与B16两点数根独核。
+核验：1f735988全文21450经root/height/global独立审查；两条三同源及逆、二挠三标签、共同差、实际半集Galois下降逐项核；八条二元整多项式残项全0，B16 mod5/11点数6/12根独核。
+实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。

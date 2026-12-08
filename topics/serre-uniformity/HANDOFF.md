@@ -54,3 +54,13 @@
 
 
 本次推前实际同步：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：threeKummer
+
+**R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor**（已证明）：[完整证明](results/R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md)。原二挠三标签给R的三同源全部预像，并以实际奇次同源的共同kernel差构造同一个Y_p=2Z_p上方的有理W_p。γ=y(W_p)−216√(p³/∆)在所有q≥5为虚单位，在全部原pole、非3倍正J接触及p本地为立方；若2/3均不分裂且F虚、Cl(F)[3]=0则同一Y_p∈6C_p(Q)，不误推rank0或γ非零。原R的三class非零且除δ=−3的明确t/t+1立方例外外 survives torsion；该例外有prime-to-3 pole即消。八个整系数恒等式与B16两点数根独核。
+
+核验：1f735988全文21450经root/height/global独立审查；两条三同源及逆、二挠三标签、共同差、实际半集Galois下降逐项核；八条二元整多项式残项全0，B16 mod5/11点数6/12根独核。
+
+
+本次推前实际同步：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
