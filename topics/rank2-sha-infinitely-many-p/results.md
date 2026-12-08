@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1328（由两个固定级数计算导子三的完整第三位）**。利用完整原 Hecke 零迹消去未定环类提升，第三位只由固定周期和原映射级数给出；两种分裂型的坏条件统一为原固定微分的模平方系数条件。无穷非零仍开。[完整证明](results/R1328-the-complete-third-digit-at-conductor-three-from-two-fixed-series.md)。
+
 - **R1327（原 Rankin 包的两处分裂 Tate 配对与非分裂格）**。固定单位的两处 Tate 值均非零；实际非 CM 分支给正确 Hom 特征的非分裂格及精确 Selmer 复形。原 BF 类的第一层提升障碍消失，更高层和高秩原类的非零仍未自动得到。[完整证明](results/R1327-the-two-split-tate-pairings-and-a-nonsplit-lattice-in-the-original-rankin-packet.md)。
 
 - **R1326（原六个 Heegner 分支在惰素七十一的精确校准）**。在同一个原七十二挠标记上分别提升两基点，用完整 Vélu 商与原周期算出第七十二矩的两位。该单素数校准验证原归一，不能代替无穷多个素数。[完整证明](results/R1326-the-original-six-physical-heegner-branches-at-the-single-inert-prime-seventy-one.md)。
