@@ -1,0 +1,129 @@
+// Whole initial diameter from a certified intrinsic net and the stationarity of its diameter feet.
+#include <numeric>
+using ll=long long;
+using wide=__int128;
+constexpr ll quant=100000000;
+constexpr int Kmax=2;
+const I mesh_width=I(3)/I(125);
+M extra_matrix{};V extra_origin{};
+vector<Term> extra;
+struct Box{ll a[3],b[3];};
+vector<Box> samples;
+ll cells=0,failed=0,center_fail=0,nodes=0,pairs=0,point_tests=0;
+int maxdepth=0;double actual_radius=0;
+J final_surface(const J&raw){
+    J q=parallel(raw_shape(raw));
+    for(auto&v:q)v=mul(scale0,v);
+    for(const auto&f:groups)q=corrected(q,f);
+    if(!extra.empty()){
+        J v=corrected(q,extra);
+        for(int i=0;i<6;i++)v[i]=add(v[i],mat(extra_matrix,i?q[i]:sub(q[i],extra_origin)));
+        q=v;
+    }
+    return q;
+}
+void cover(const Cell&cell,int depth,int ix,int iy){
+    cells++;maxdepth=max(maxdepth,depth);bool good=false;double rad=1e99;int axis=depth%2;
+    try{
+        J q=final_surface(hull(cell));V crossv=cross(q[1],q[2]);I area=rt(norm2(crossv));
+        if(lo(area)<=0)throw 9;V n=mul(inv(area),crossv);
+        I g=norm2(q[1]),h=norm2(q[2]),f=dot(q[1],q[2]);
+        I e=dot(n,q[3]),m=dot(n,q[4]),b=dot(n,q[5]);
+        good=true;for(int a:{-1,1}){
+            I c=I(.5*a),g0=g+c*e,h0=h+c*b,off=f+c*m;
+            good=good&&lo(g0)>0&&lo(g0*h0-sq(off))>0;
+        }
+        I U=I(ldexp(1.,-ix))*rt(g),V0=I(ldexp(1.,-iy))*rt(h);
+        axis=hi(U)>hi(V0)?0:1;rad=hi(I(.5)*(U+V0));
+        good=good&&rad<=lo(mesh_width);
+    }catch(int){good=false;}
+    if(good){
+        try{
+            J q=final_surface(point(cell,I(.5),I(.5)));Box b{};
+            for(int k=0;k<3;k++){
+                b.a[k]=(ll)floor(lo(q[0][k])*quant)-3;b.b[k]=(ll)ceil(hi(q[0][k])*quant)+3;
+                if(abs(b.a[k])>500*quant||abs(b.b[k])>500*quant||b.a[k]>b.b[k])throw 20;
+            }
+            samples.push_back(b);actual_radius=max(actual_radius,rad);return;
+        }catch(int){center_fail++;}
+    }
+    if(depth>=30||cells>6000000){failed++;return;}
+    // Split the longer certified curve bound unless a failed enclosure repeatedly locks one coordinate.
+    if(ix>iy+4)axis=1;if(iy>ix+4)axis=0;
+    Cell l=cell,r=cell;
+    for(int j=0;j<6;j++){auto seg=divide(cell.nets[j],axis);l.nets[j]=seg.first;r.nets[j]=seg.second;}
+    cover(l,depth+1,ix+(axis==0),iy+(axis==1));
+    cover(r,depth+1,ix+(axis==0),iy+(axis==1));
+}
+Box combined(Box a,const Box&b){
+    for(int i=0;i<3;i++){a.a[i]=min(a.a[i],b.a[i]);a.b[i]=max(a.b[i],b.b[i]);}
+    return a;
+}
+wide upper(const Box&a,const Box&b){
+    wide z=0;
+    for(int i=0;i<3;i++){ll d=max(a.b[i]-b.a[i],b.b[i]-a.a[i]);z+=(wide)d*d;}
+    return z;
+}
+wide lower(const Box&a,const Box&b){
+    wide z=0;
+    for(int i=0;i<3;i++){ll d=max(0LL,max(a.a[i]-b.b[i],b.a[i]-a.b[i]));z+=(wide)d*d;}
+    return z;
+}
+struct Node{Box bounds;int a,b,left,right;};
+vector<Node> tree;vector<int> idx;wide best_upper=0,best_lower=0;
+int build(int a,int b){
+    Box B=samples[idx[a]];for(int j=a+1;j<b;j++)B=combined(B,samples[idx[j]]);
+    int tag=(int)tree.size();tree.push_back({B,a,b,-1,-1});
+    if(b-a<=14)return tag;
+    int ax=0;for(int k=1;k<3;k++)if(B.b[k]-B.a[k]>B.b[ax]-B.a[ax])ax=k;
+    int m=(a+b)/2;nth_element(idx.begin()+a,idx.begin()+m,idx.begin()+b,[&](int i,int j){
+        return samples[i].a[ax]+samples[i].b[ax]<samples[j].a[ax]+samples[j].b[ax];});
+    int left=build(a,m),right=build(m,b);tree[tag].left=left;tree[tag].right=right;return tag;
+}
+void scan(int a,int b){
+    const Node&A0=tree[a],&B=tree[b];pairs++;
+    if(upper(A0.bounds,B.bounds)<=best_upper)return;
+    if(A0.left<0&&B.left<0){
+        for(int i=A0.a;i<A0.b;i++)for(int j=B.a;j<B.b;j++)if(a!=b||j<i){
+            const Box&x=samples[idx[i]],&y=samples[idx[j]];
+            best_upper=max(best_upper,upper(x,y));best_lower=max(best_lower,lower(x,y));point_tests++;
+        }
+        return;
+    }
+    if(a==b){scan(A0.left,A0.right);scan(A0.left,A0.left);scan(A0.right,A0.right);return;}
+    if(B.left<0||(A0.left>=0&&A0.b-A0.a>=B.b-B.a)){
+        int c=A0.left,d=A0.right;
+        if(upper(tree[c].bounds,B.bounds)<upper(tree[d].bounds,B.bounds))swap(c,d);scan(c,b);scan(d,b);
+    }else{
+        int c=B.left,d=B.right;
+        if(upper(A0.bounds,tree[c].bounds)<upper(A0.bounds,tree[d].bounds))swap(c,d);scan(a,c);scan(a,d);
+    }
+}
+string word(wide v){
+    if(v==0)return "0";string s;
+    while(v){s.push_back('0'+int(v%10));v/=10;}
+    reverse(s.begin(),s.end());return s;
+}
+void readgroup(istream&f,vector<Term>&arr){
+    int n;f>>n;for(int j=0;j<n;j++){
+        Term a;f>>a.degree;a.center=readV(f);a.axis=readV(f);a.direction=readV(f);
+        a.coefficient=readI(f);a.iv=inv(sq(readI(f)));arr.push_back(a);
+    }
+}
+int main(){
+    phase=0;read_parameters();nets();ifstream f("all-terminal-scale-factors.txt");
+    scale0=readI(f);scale1=readI(f);scale2=readI(f);
+    ifstream groupsin("new-groups.txt");for(auto&arr:groups)readgroup(groupsin,arr);
+    ifstream more("extra-ambient-stage.txt");readgroup(more,extra);extra_origin=readV(more);extra_matrix=readM(more);
+    if(!f||!groupsin||!more)return 7;
+    for(int i=0;i<(int)patches.size();i++){
+        cover(patches[i],0,0,0);
+        if(i%256==0)cout<<"COVER "<<i<<" "<<cells<<" "<<samples.size()<<" "<<failed<<endl;
+    }
+    if(samples.empty())return 8;
+    idx.resize(samples.size());iota(idx.begin(),idx.end(),0);build(0,idx.size());scan(0,0);
+    ofstream out("actual-integer-intrinsic-net-bounds.txt");
+    out<<cells<<" "<<samples.size()<<" "<<failed<<" "<<maxdepth<<" "<<center_fail<<" "<<pairs<<" "<<point_tests<<" "
+       <<word(best_lower)<<" "<<word(best_upper)<<" "<<quant<<"\n";
+    cout<<"ACTUAL INITIAL NET "<<cells<<" "<<samples.size()<<" "<<failed<<" "<<actual_radius<<endl;
+}
