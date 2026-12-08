@@ -53,3 +53,11 @@ H4软270的新入口只替父链中已经不可下载的原cycle读取：固定0
 ## 474：修正派发名称后继续原三项
 
 473实际run48056403242/plan147442919971于12:07:28 UTC在读请求时失败：H2纯读case名81字符，超过既有80字符上限（ValueError: Invalid case directory name）。物理矩阵全跳过，未执行Step6或数值计算。仅将该name缩为`read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient`；三个script和args全部保持，H4及310作业不改，按474重新派发。已读取原小plan日志，原文SHA256 9faa38b0184dad7dbb6b8b62f5c57666486836c549d5d62586ae97afe1f71bd1；没有把该规划失败计为物理失败。
+
+## 475：原输入已保全，保存后续来源适配代码
+
+472纯保全run48054588628/job147436838441已实际4/4完成，12:02:36–12:02:38 UTC写入真实新归档16164742411，4628768 B/SHA256 f16adf213ad9f727f55c91bdd4385a0aaefb211fc5f97a039e444d5e823fc5bf。固定d8d4b63a…的小报告3973 B/48b063eb…与run3440 B/092cace8…逐件登记NPZ长度、SHA和archive_bytes.npy原始payload，均等于原ZIP，逐字读回全真。0积分、0平衡、0原ZIP成员读取；NPZ未入Git。旧下载入口尚不会自动改走新保存位置。
+
+H4后继增加独立7361ad77…入口和两种真实来源的纯读，保留已发布c0f592…与原184a核心。仅构造器的生产来源两处改为真实outer/inner验证，原能量、接受、矩阵、历史、游标和导入时机保持；空template不能启动母场。当前474首续仍用首版代码，无新物理派发。本批不改extension_jobs；现workflow push仅监听该master路径，因此不重复启动原三项。
+
+474实际run48056740499已通过plan，H4/H2/310各为147444161026／147444160985／147444161081，12:16在Step6。R155仅规则job于12:15:19受理，actual147447622926现Step6；双pull待实际回执，原public截止12:37:22保持。

@@ -1,0 +1,282 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 475,
+  "previous_increment": {
+    "ref": "991621960c58039ffa92e85e7a3824de064a5802",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch474_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 2335,
+    "sha256": "d9155cde3186b09b7cb47c7fe4533036c78dcad06ac85fe441f511cba6100da1"
+  },
+  "files": [
+    {
+      "path": "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 15040,
+      "sha256": "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4",
+      "git_blob": "7e0cfa15565cf0fdacd41a242899c805b7309228"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d_template.json",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 2034,
+      "sha256": "e7e044672a038669621b37b5b10ca6b8c04bbe3b1503e9dfae3fe74c113e23b2",
+      "git_blob": "14e6c60ec80f1a8ef57d9dd3237c75a2fec03937"
+    },
+    {
+      "path": "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 2574,
+      "sha256": "de1b6480682a12200bdda69cef2ef53f986174208b7ca0bbb378862c16212723",
+      "git_blob": "de7b967f51eaef796bb83d082a0faaa8286ebae6"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d_template.json",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 1651,
+      "sha256": "708da0368a6c3a9059914c1060e2ba8cfab413d95f62b3b68f330b0cc99ed787",
+      "git_blob": "ccad2fbb00d39f864883a6d5053017a0a7d3e3de"
+    }
+  ],
+  "master_unchanged": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1901,
+    "sha256": "0a0e86e3bc8018de8183064dd3100bb8a4deaebe1fa09c717c0af1ee8cd54657",
+    "git_blob": "69990d8250ecb08acb5a76e3fcc44ae0a4c80ce7"
+  },
+  "new_jobs_started_by_this_commit": 0,
+  "future_H4": {
+    "physical_template": {
+      "path": "parameters/H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d_template.json",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 2034,
+      "sha256": "e7e044672a038669621b37b5b10ca6b8c04bbe3b1503e9dfae3fe74c113e23b2",
+      "git_blob": "14e6c60ec80f1a8ef57d9dd3237c75a2fec03937"
+    },
+    "pure_template": {
+      "path": "parameters/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d_template.json",
+      "ref": "7d4963548bc88527eef5cde7a168d88fd628a237",
+      "bytes": 1651,
+      "sha256": "708da0368a6c3a9059914c1060e2ba8cfab413d95f62b3b68f330b0cc99ed787",
+      "git_blob": "ccad2fbb00d39f864883a6d5053017a0a7d3e3de"
+    },
+    "first_worker": {
+      "path": "scripts/contact_H040_soft_free270_fine_gram_with_the_original_cycle_from_fixed_git_4f20805d.py",
+      "bytes": 11417,
+      "sha256": "c0f5922d76c5835aef02f35f5cd68ace5d37f435e2a43fde2c1253ea4efb1681",
+      "git_blob": "91b4615277b0c4038d5ebf23d0208b6c478a3a27"
+    },
+    "first_pure": {
+      "path": "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+      "ref": "e7cc1994655d0231a3996c1daf6c02cc8d55fb49",
+      "bytes": 12341,
+      "sha256": "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1",
+      "git_blob": "23cb324b7bcb9f4e7fcd6f287582dfdf7a88c19b"
+    },
+    "inner_template": [
+      "parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d.json",
+      "312d14728a120ed6818eac5ab7ab3277dc05d423b0c0cb771919118a4f9e6455"
+    ],
+    "binding_required_before_execution": true,
+    "transport_comparison": {
+      "cycle_reader_unchanged": true,
+      "source_transport_unchanged": true,
+      "delayed_import_unchanged": true
+    }
+  },
+  "actual_H8_original_backup": {
+    "report": {
+      "path": "results/runs/48054588628/extension-1-preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work/output/preserved_four_H080_native_archive_bytes.json",
+      "ref": "d8d4b63ab786609f15ff0edb86ec513fd4d19a50",
+      "bytes": 3973,
+      "sha256": "48b063eb728e41001ac16deb1835d3d944389196672ae3c74e917c9ac4beb3c3",
+      "git_blob": "6e89b735185b8097a12d1f2ff99ed0b764281e44"
+    },
+    "run": {
+      "path": "results/runs/48054588628/extension-1-preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work/run.json",
+      "ref": "d8d4b63ab786609f15ff0edb86ec513fd4d19a50",
+      "bytes": 3440,
+      "sha256": "092cace871b24cde9e38e6ee5ff6b93a5c0572026680df5d99444208102b9d79",
+      "git_blob": "94c6156a623fc4b523e56a11725b54764403f204"
+    },
+    "archive": {
+      "run_id": 48054588628,
+      "job_id": 147436838441,
+      "source_commit": "4d2ebe9245b690d531b6d9f82a469e8f1b17a875",
+      "archive_id": 16164742411,
+      "archive_name": "q151-extension-48054588628-1-preserve-four-original-H080-native-ZIPs-before-expiry-without-numerical-work",
+      "archive_bytes": 4628768,
+      "archive_sha256": "f16adf213ad9f727f55c91bdd4385a0aaefb211fc5f97a039e444d5e823fc5bf"
+    },
+    "containers": [
+      {
+        "original": {
+          "run_id": 46926975423,
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "archive_id": 15722124435,
+          "archive_name": "q151-extension-46926975423-1-contact-h080-fixed-free-L2",
+          "archive_bytes": 1334806,
+          "archive_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+          "observed_expires_at": "2026-12-08T13:07:21Z"
+        },
+        "status": "preserved",
+        "phase": "complete",
+        "container": {
+          "file": "native_archive_15722124435.npz",
+          "bytes": 1335950,
+          "sha256": "6c3187114a25d51c395eb21d1c8f19d6b4f0bea46ef49a565a11abcefb4b2296",
+          "array": "archive_bytes",
+          "dtype": "uint8",
+          "shape": [
+            1334806
+          ],
+          "payload_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd"
+        },
+        "byte_exact_roundtrip": true
+      },
+      {
+        "original": {
+          "run_id": 46926975423,
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "archive_id": 15723762624,
+          "archive_name": "q151-extension-46926975423-1-contact-h080-compliant-free-L2",
+          "archive_bytes": 1333681,
+          "archive_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+          "observed_expires_at": "2026-12-08T13:18:24Z"
+        },
+        "status": "preserved",
+        "phase": "complete",
+        "container": {
+          "file": "native_archive_15723762624.npz",
+          "bytes": 1334833,
+          "sha256": "defe67acfea1ab37d7dc9abd1deb3bc83b67f434eab4bcd7c69a12429e48e2fe",
+          "array": "archive_bytes",
+          "dtype": "uint8",
+          "shape": [
+            1333681
+          ],
+          "payload_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491"
+        },
+        "byte_exact_roundtrip": true
+      },
+      {
+        "original": {
+          "run_id": 46926975423,
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "archive_id": 15734418475,
+          "archive_name": "q151-extension-46926975423-1-contact-h080-compliant-sync-L2",
+          "archive_bytes": 1349631,
+          "archive_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+          "observed_expires_at": "2026-12-08T14:51:07Z"
+        },
+        "status": "preserved",
+        "phase": "complete",
+        "container": {
+          "file": "native_archive_15734418475.npz",
+          "bytes": 1350808,
+          "sha256": "bd48e88dddeb52e0911f1273a1b0fafb64b4e62d254d54b7a8149493dcc55a8d",
+          "array": "archive_bytes",
+          "dtype": "uint8",
+          "shape": [
+            1349631
+          ],
+          "payload_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c"
+        },
+        "byte_exact_roundtrip": true
+      },
+      {
+        "original": {
+          "run_id": 46926975423,
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "archive_id": 15745522640,
+          "archive_name": "q151-extension-46926975423-1-contact-h080-fixed-sync-L2",
+          "archive_bytes": 599012,
+          "archive_sha256": "d7f56d5321d8ed2cf16acec6ab0ed6ca783db3d7ba8634b156c99208b6f4bef4",
+          "observed_expires_at": "2026-12-08T15:47:45Z"
+        },
+        "status": "preserved",
+        "phase": "complete",
+        "container": {
+          "file": "native_archive_15745522640.npz",
+          "bytes": 599989,
+          "sha256": "af7815cc32e72f5db7bd7128d0daea097114eae528504a0ad7354f2e6cd6df68",
+          "array": "archive_bytes",
+          "dtype": "uint8",
+          "shape": [
+            599012
+          ],
+          "payload_sha256": "d7f56d5321d8ed2cf16acec6ab0ed6ca783db3d7ba8634b156c99208b6f4bef4"
+        },
+        "byte_exact_roundtrip": true
+      }
+    ],
+    "all_preserved": true,
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "legacy_loader_coverage": "Not yet adapted; materializer being prepared by global agent."
+  },
+  "current_execution": {
+    "run": 48056740499,
+    "source": "991621960c58039ffa92e85e7a3824de064a5802",
+    "H4": 147444161026,
+    "H2": 147444160985,
+    "H8sync310": 147444161081,
+    "status_at_1216": "Step6",
+    "H6F51": {
+      "run": 48027660136,
+      "job": 147344422693,
+      "status_at_1218": "Step7"
+    }
+  },
+  "R155": {
+    "label": "R155",
+    "run_id": 48006481377,
+    "previous_job_id": 147423193397,
+    "source_commit": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+    "requested_utc": "2026-12-08 12:15:19 UTC",
+    "scope": "Rerun only the completed rules-refresh job for real sparse-clone main pulls.",
+    "actual_public_pull_deadline_utc": "2026-12-08T12:37:22.674922Z",
+    "actual_pull_completed": false,
+    "accepted": true,
+    "response": {
+      "success": true
+    }
+  },
+  "R155_actual_job": 147447622926,
+  "R155_actual_pull_completed": false,
+  "baseline": {
+    "commit": "991621960c58039ffa92e85e7a3824de064a5802",
+    "engineering_tree": "4d62a5b0f189e64b1387bf1cb1f394bb1a87a0fa",
+    "engineering_bytes": 199486281,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "docs": {
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 9470,
+      "sha256": "243bebfc8c39e9f1d6c17164ef8861749f4c820b5d90e1fd9591a2e91c03d1d8",
+      "git_blob": "410c9183fa15f6efb38bfc5cf6d3fed8648326f9"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 14102,
+      "sha256": "40bc8b0d0519db92fb6b616a2c83d7f2be34b17f46b13336e0da3cd0f0ddf5ae",
+      "git_blob": "5db18314195233970fcf1a0ec1efaa045e9db11f"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 3821,
+      "sha256": "d1beaf2273bf97c3f09a447eec4a9971afd758abc8e1a692dd653bd71c0115d2",
+      "git_blob": "1b14b7ea9406db176f106930caea8f5415946cfb"
+    }
+  },
+  "next_actions": [
+    "Read actual H2/310 pure output and resume saved material work, without new primary restarts.",
+    "Read 472-265 actual stop; its new136715-byte artifact alone does not establish a new field.",
+    "Receive H4 input-recovered physical progress with first dual-source reader.",
+    "Continue H6F51 and H8657 original spatial checks.",
+    "Read R155 actual dual-pull output before12:37:22 deadline.",
+    "Publish and use explicit H8 original-ZIP materializer at an actually identified caller boundary."
+  ]
+}
