@@ -426,3 +426,5 @@
 - 2026-12-08 10:03:33 UTC root：真有限盘映射主c6b1abe2/核dbc65f26唯一后继，仅接480203完整张量末场＋480286已有Q系数证；完整六迹逐点复合、保全旧站和新增过渡层、精确固定Q径密LP，材料步独计，物理系数/真腰/D不变。新六硬球心48033882392已科学。
 
 - [裁时整环面的确切有理实现](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)48034775267及48035703433全幅有向，整初控制凸包1228800站，宏余≥.0349990；同材0/22整数谱给出进一步真实形变的必要量。
+
+- [C组双周期共架](results/R940-integrating-a-fixed-material-orthonormal-coframe-on-the-complete-torus-requires-its-curl-and-both-periods.md)48033941619/J147366150124接受4步，保持原两标轨，细65时D0与焦半径仍冲突，待独立物理修复及共架旋转。

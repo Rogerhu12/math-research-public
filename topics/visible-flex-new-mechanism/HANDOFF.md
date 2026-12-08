@@ -34,7 +34,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## C exact　厚环面的整形与共同度量
 
-[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)严证全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册误>.16799987。[自由张量三真步](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)的97时细化对数峰 .185811，平衡误 .183645。[3192时窗](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)仅10个过采样几何宏门；新取 [0,47/80]，标幅2.87947、采样余径.001359，内部0与22/80仍迫共g相对误≥.149945。新时窗全时管、同g精化待证。
+[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948且双宏严过，原注册误>.16799987。[裁时有理整面](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)全144384时空盒正则，初D≤9.4815804、同末δmat≥2.8794732、δE≥1.2917832，固定注册误>.149944823，全管待证。[双周期共架四真步](results/R940-integrating-a-fixed-material-orthonormal-coframe-on-the-complete-torus-requires-its-curl-and-both-periods.md)在另一实际物上97时同一固定H谱误.152124→.147807；65时焦余−.0000758032，须修复。全域共同g精化未成。
 
 ## D cap　Bour 闭环的全局共同度量
 
