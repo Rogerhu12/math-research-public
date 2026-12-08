@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-uniform-independence-in-every-repeated-joint-character**（已证明）：[完整证明](results/R2119-uniform-independence-in-every-repeated-joint-character.md)。非整原J无需cube：任两个不同实际子集（可空/嵌套/重叠、支持数无界）在同joint(D,ε)下若dependent，则遗漏更大实际R与h(J)绝对有界。n1=ca,n2=cb时P=cabR消共同c，同ε使b−a≥6；Plancherel+Norm给每Gauss负log≤.3p logp，全损≤.6RZ，深度增≥RZ，primitive点degree≤6付系数高度。若一个attained joint靶rank≤1，全joint map必须injective，character域度≥2^{|T′|−1}。原纯三次classodd/3非cube及δD∈C_L付此rank条件，含任意长even原ramification cycle，无额外支持或K猜测。
+
 **R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle**（已证明）：[完整证明](results/R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle.md)。J为非整有理cube时，同一实际D下任两不同composite orders在固定T/大height线性独立，包含不同ε：同Q twist primitive点到B0度≤2给uniform正height，Φ_n给系数仅poly(height)，每真pole的精确Gauss深度与复固定period格强制指数系数。消费者δ=±p1p2p3、三p_i≡11(24)且另有更大实际R：无向回路排后仅directed3-cycle，D1=D2D3、对应twist rank≤1，gY/6>250RlogR同时支付有限/复损失，故R与h(J)绝对有界，无预设prime大小。
 
 **R2118-complete-prime-powers-in-the-fixed-dyadic-comparison**（已证明）：[完整证明](results/R2118-complete-prime-powers-in-the-fixed-dyadic-comparison.md)。同一fixed伴随B对每个充分大原p^h∥P满足完整F[p^h]≅B[p^h]。四共轭非几何同源给LI_Ind；真实good-p/权0,1、Tate全P和二处不可约inertia付最小变形，Pρ=∅，Dimitrov R_empty=T_empty；排固定level其它eigsystems后T=O，含Artinian全部幂，trace pairing降回Z/p^h。原p好位Raynaud+SGA3 F+V=[a_q]付全幂同迹。因此T≫ε P^{4/3−ε}；固定小p和T=1以实际高属曲线/Faltings及open projective image深度界付，常数可无效，仍未界全部P。
