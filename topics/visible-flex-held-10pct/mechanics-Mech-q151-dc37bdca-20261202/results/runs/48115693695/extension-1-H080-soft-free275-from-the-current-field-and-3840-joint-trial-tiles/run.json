@@ -1,0 +1,63 @@
+{
+  "attempt": "1",
+  "case": "H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+      "--plan-sha256",
+      "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "2",
+      "--kernel-cache-mib",
+      "14000",
+      "--resume",
+      "{task}/results/runs/48111764454/extension-1-read-H080-soft-free275-after-the-472-retained-current-field/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "--resume-sha256",
+      "9e4b168350a342553fcad65dae0e3ae5b5c2a03581e42c02789bf7fbf2c29fe5"
+    ],
+    "name": "H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
+    "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py"
+  },
+  "outputs": {
+    "H080_original_native_input_15723762624.json": {"bytes": 6258, "sha256": "47afd44832e2219f47a9ea9a308d4cb307e7cdcdb6b78cc746adfb94d3fa0abc"},
+    "H080_preserved_native_input_storage.json": {"bytes": 4273, "sha256": "0068f67a58a2238d93bc553823b495d32bbfbb13ef9761e9752fd4fb3a18cd8a"},
+    "W1_native_material_capture/capture.json": {"bytes": 1773, "sha256": "28f3270b816cd9439ceae02c05f441665a2d25d943620029fc1034dabba2736e"},
+    "failure_neighbor.json": {"bytes": 5193, "sha256": "cc58c852dcaa036b67231a3abd2316120d376ee7a4bfabdb44fcbf32059de0df"},
+    "neighboring_fine_and_coarse_grip_response.json": {"bytes": 18006, "sha256": "5e05cbe8e9337e2f7937e3ca16894b6b8deb84bec8ba8ccefb6f1bd62830cc91"},
+    "peak_field/fine_trials.jsonl": {"bytes": 2372, "sha256": "ef94a21d886b64a7d57701a38d48dd76c9378412666b3255bf8c8bedc3ee0f23"},
+    "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/actual_tiles.npz": {"bytes": 121610, "npy_raw_payload_sha256": {"G.npy": "7425c06797534b1d0347ac631ba97a1c5fef2e0cadefffeb19fabae67457d8d1", "U.npy": "60242a2c70f0c899de131cb8f14c25c1c653283a2641a11f25373c3f4c69beab", "area.npy": "e6f2b44c6baa4356c0f06fe156abe6f7fa14e600b127899447ee02a9133465b7", "hi.npy": "79b29de06a4a2faf5726d48288a4c8a3eb055b462d66cbbc82e5e4296f943a49", "lo.npy": "d1fd5e6819234321065bd85100ef7d868a8d10ff53e4f6f91cb39f97d5faf374", "metadata.npy": "668143a4e443208397497677d4efa5b3154787e25c6032b971f39b0fefb2b325", "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"}, "sha256": "890706b19129d3531d5b8dc220d4f348a4b5171fcdea0337f9aa9f6554fbeb0d"},
+    "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/candidates.npz": {"bytes": 78141, "npy_raw_payload_sha256": {"metadata.npy": "c18d20564835d3b986478f6e64cf83e2b6737afa475ffd710e045905498c3695", "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1", "vectors.npy": "0d8485a7a72093c77d0357966901bcb0358264798df5871305f81b37a4192413"}, "sha256": "94a892a35e0932262a65f7cbe9e08afb7275983a9058865d2a0d5e1a545ecc47"},
+    "peak_field/joint_trials_0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38/actual_tiles.npz": {"bytes": 121656, "npy_raw_payload_sha256": {"G.npy": "b0bfb77de767fb6010e385b21bec416e92f95a386889c57d21dbc10824bcd2db", "U.npy": "2e0be6d53748f74b46487fd28951f8cc8c2df24790e0032e6928ee2955230911", "area.npy": "59104be6182e2e99157af805577adddcf092def53e45722f89b1b811f8799499", "hi.npy": "87adad14902822a1f4d99f141499956d23ab2c1a4646011016a0df2cbb0bd795", "lo.npy": "c62b6c99b83206dd35bc98927c6ed4724f1f95318e7b0eedf4d613c6edcf5b97", "metadata.npy": "bcdb709bba912cd518423be18dd9d3689cd6f28cfeb8765aa0cee197e046338f", "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"}, "sha256": "e2c9e18b4b02748c39842ae72a0dbfcd4388219fd8f7123aa03e5fed51567bdf"},
+    "peak_field/joint_trials_0c2be76531acda4b3c3c6e67e05365b08c6857a06cec8c78ba4d54c70c6d0a38/candidates.npz": {"bytes": 78075, "npy_raw_payload_sha256": {"metadata.npy": "f551b76db3518e3ee43303a7dd882ebcb086085ea8f64f8633a3b35fd76eaecf", "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1", "vectors.npy": "069d4eb805e51703ad0bd1ab5744204ed42c7d74030ac60a2426cb0c6261ebf0"}, "sha256": "75244ef209b33e28b9e71fbfa0a6cefa01df3fde93958ee264725e7e6bb3311a"},
+    "peak_field/joint_trials_430d5a5e52da4cd0d3f8a236cff63f8f7d68cad5843377616e4095158d7ede80/actual_tiles.npz": {"bytes": 121658, "npy_raw_payload_sha256": {"G.npy": "4e961513c9c232469e6f5095d93ad62e8789e25ed11580b84be0d71cfe6cc9e1", "U.npy": "a8b76bdcdbb74f3e16f5a1f4f94a8f0b94b2eb2b927bc615dff7647f817fb07b", "area.npy": "2a8bcb251bcfa9dbca684d6221103251ee0f1c63e094d3e6bfbf4b562e6af271", "hi.npy": "93f68e3b4bc078a9a86af47b0727d224f53f5443b6a13ae9425d64cff42daeb5", "lo.npy": "92e1eb9e0664a078b9ae8015fd064cbff4f8a9870c0a09907f6d697de6af21d3", "metadata.npy": "e0e4e273c00abdbae2706c3f6d174ac830f14e12377e2561f03482787762cecb", "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"}, "sha256": "c99403aa6d8e852bae566a561067a2724779391f5340ad853faa27a4c5ab8bb9"},
+    "peak_field/joint_trials_430d5a5e52da4cd0d3f8a236cff63f8f7d68cad5843377616e4095158d7ede80/candidates.npz": {"bytes": 78062, "npy_raw_payload_sha256": {"metadata.npy": "c06959e8eba2405c3b1a96fbc73170bd4693222f13d867bb5b3d3e86b13b0d48", "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1", "vectors.npy": "a1a7803e7eeb05921c62804a87b241a5740bdc4c28b84dbce8652ed23ff62076"}, "sha256": "c692aa96ffea14b27036f0d64eef5a0dba321d509f2c58ab5c1d4bdcdb83c7cc"},
+    "peak_field/progress.json": {"bytes": 11323, "sha256": "14f639e2a2fb32b0bda01eee7c52d6eb07be39869392c29b89b058093e0f724a"},
+    "peak_field/saved_g5_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e.npz": {"bytes": 24608, "npy_raw_payload_sha256": {"gradient.npy": "e089fa331ae54f70758f60b9a3a60fa5ec1a8d75907bf47abd0ffe8b7972bb8b", "metadata.npy": "73af156388e1a43ccdb43b4d977199399c6a866dfbe1c11141b5f49d7261c521"}, "sha256": "3446ba007af5c6132ffcc7660c263df75a37f8db0a0f0230ba76322a6c7e6d04"},
+    "peak_field/states/ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371.npz": {"bytes": 28588, "npy_raw_payload_sha256": {"d.npy": "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6", "metadata.npy": "e9d5b1c4002bf2bb4a23196640dd92074c50e33a3927ffcd46eb01f5a4782bc6", "x.npy": "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e"}, "sha256": "ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371"},
+    "peak_field/states/f721505d31a6d8ed229dd6a5adee3bbac23bd1528947af28f632720a78a2631e.npz": {"bytes": 28591, "npy_raw_payload_sha256": {"d.npy": "2016d23da980b9ab4ddacda270cf7d799ce9fad731c583ddbc3040754d8acd0d", "metadata.npy": "32ff3742464be50d7f59b5049a0163774ab0d56b7b4ca3c9a278240734c20afd", "x.npy": "2695cb229336003886e2e9f6a87f394ff955e8ccdea23e4f6629d2f9a06cb4ca"}, "sha256": "f721505d31a6d8ed229dd6a5adee3bbac23bd1528947af28f632720a78a2631e"},
+    "registered_blob_prefetch.json": {"bytes": 25293, "sha256": "8cad6f468a7862382d1c6f9ccefdb53886595d8ade4dc5aaa3f59265b0d16a56"},
+    "registered_blob_prefetch_summary.json": {"bytes": 793, "sha256": "f0b2e95748ce68f4f4e45401e2be794cf940ba50e8f185bdd3e88e505dada230"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "4f860901dc7118dde22d5630962da981e39337089b060426e195f7c403fc8e6f",
+  "run_id": "48115693695",
+  "script_sha256": "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75"
+}
