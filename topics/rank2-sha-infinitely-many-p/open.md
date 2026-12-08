@@ -30,6 +30,28 @@ $$
 
 当前具体未证命题：上述负号商 $n_q/\gcd(n_q,I_q^4)$ 或正号商 $n_q/\gcd(n_q,(I_q^{(2)})^6)$，是否有无限多个不同的惯素因子。辅助素可容性、行本身非零、有限群中某个别的 Fourier 分量非零，均没有证明该命题。[完整证明与两号补证](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)
 
+## 原分裂符号的固定标量与双惯辅助素数
+
+R1452在R1450的原强射线辅助素上，把同一个 $W_q$ 的指数与两已知有理点 $P=(-6,3),Q=(6,21)$ 的水平 Weil 配对比较。每个充分大惯研究素 $p$ 有固定 $C_p\in\mathbf Z_p$（一个平方）与固定精度损失 $b(p)$，使全部深度上的原指数 $d_q$、配对指数 $b_q$ 满足
+$
+d_q^2\equiv C_p b_q^2\pmod{p^{h-b(p)}}.
+$
+在每个深度，$b_q$ 为单位的原可容辅助素具有正密度。整个通常主部无限时 $C_p=0$；有限时 $v_p(C_p)=v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$。证明使用实际 Robert 类的第一 Fitting 理想等式，及同一全射线导出的全局 Tate 配对；没有把已知两点的独立性当成通常 Selmer 秩的上界。当前仍须证明无穷多个研究素数上 $C_p\ne0$。[完整水平配对](results/R1452-the-horizontal-weil-pairing-and-the-order-of-the-original-split-prime-symbol.md)
+
+R1453另取两个不同的好惯辅助素数 $q,r$，用同一原四次表的完整两个第一球，定义
+$
+\mathcal C_{q,r}=
+(\mathbf F_{q^2}^{\times}/\mathbf F_q^\times)
+\otimes_{\mathbf Z}
+(\mathbf F_{r^2}^{\times}/\mathbf F_r^\times),\qquad
+W_{q,r}=\sum_{u,v}b(u,v)(u\otimes v).
+$
+这里 $b$ 是依 $\chi_{-8}(qr)$ 选择的原实迹或除以 $\delta$ 的虚迹整数权；两边际逐点为零。令 $d=\gcd(q+1,r+1)$、$I_{q,r}=[\mathcal C_{q,r}:\langle W_{q,r}\rangle]$，则每个充分大惯素因子
+$
+p\mid d/\gcd(d,I_{q,r}^2)
+$
+都给 $E_{225}$ 的整个通常 $p$ 主部有限。全部 $p$ 射线组、两个未平均环面因子 $qr$、单轴根号及积分互反均已保留。无穷辅助素对的可容性已证，尚须证明这些整数商具有无限多个不同的惯素因子。[完整双惯符号](results/R1453-two-inert-auxiliary-primes-and-one-mixed-residue-symbol-for-the-fixed-rank-two-curve.md)
+
 ## 三条原对数测试的完整算术群和有限旧空间
 
 R1449在同一真实二变量源 $H_X,H_S$ 上保留全部三进两图、27点投影、秩零中心常数及原矩阵 $B=\left(\begin{smallmatrix}1&-2\\2&1\end{smallmatrix}\right)$。各原通常主部无限时，得到对完整余变量仍成立的条件对数恒等式。其分布协变已由R1451推进整个 $U_2(\mathcal O_K[1/p])$ 的固定旧同余群；没有用未经证明的生成元断言。
@@ -40,7 +62,14 @@ $$
 $$
 同两张旧表、同两个标记轴的四个对数周期三角地读出 $E_{-648},E_{-200},E_{225}$ 的原首导。真正 $\operatorname{Sym}^k$ 系数和输出多项式也已保留；一个固定正的六倍权有非零顶点张量，却未证明上述指定原对数周期非零。
 
-当前需证明：在任意有限研究素数集之外，至少一个原对数测试非零。新的算术群轴、有限旧值表或高权非零张量不能替代这个测试。正在检验固定辅助 Hecke 关系中的绝对轴对数；其产生的质量项须实际非零，并须证明所有左端仍由同一有限固定秩至少二曲线族的坏假设控制。[条件恒等式](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md) · [完整算术群与有限旧模型](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)
+R1454进一步证明这些旧算子在所有研究射线素上是同一张固定表；全部好惯素与射线分裂素上的真实 Hecke 恒等式保留完整平移与变量代换。利用原 unit Mellin 积和已证的全部正六倍权非零，已证明存在一个固定旧态 $h$，使 $m_X=(W(h)H_X)(0)\ne0$。绝对轴对数的一个完整有限 Hecke 组合等于
+$
+(1-\alpha^{-1})m_X
+\bigl(\lambda\log_p\lambda+\bar\lambda\log_p\bar\lambda\bigr)\ne0.
+$
+因此这一质量项的启动已经付清。尚需把左端所有旋转旧态、非轴项的绝对对数接回同一有限固定秩至少二曲线族的原坏条件；射影对数会消去此右端，轴向相减也未留下受控的原非零测试。不能把某个旧态质量或另一个周期非零替代指定首导。[固定表、完整Hecke关系与非零质量](results/R1454-one-fixed-ordinary-brandt-table-and-the-complete-good-hecke-identities-of-the-original-theta-sections.md)
+
+当前需证明：在任意有限研究素数集之外，至少一个原对数测试非零。[条件恒等式](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md) · [完整算术群与有限旧模型](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)
 
 ## 整同余投影后的所有新除子
 
