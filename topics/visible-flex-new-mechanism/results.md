@@ -8,6 +8,10 @@
 
 ## 新增结论
 
+- [整时厚且有双宏的真闭运动，逐点保持面积及两主曲率](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8。44个有向时间叶付全转长短性，大k严格保reach≥.95；真实扭率使g仍变。
+- [无尖点新闭环面全时reach与同一末态双宏有向证](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d。D₀=66/7，reach≥.95、δmat>2.963939、δE>1.249653；52次远足覆盖0余。
+- [实际57时整物理/材料六个下降步](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1。全1596对held最坏log 1.139185→.838685，末有限宏2.91172、球及焦门过，严格全时几何仍另付。
+
 - [一次全场补点的第25个真实C²盘几何步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)，6bf3a135/a97163a4，47971672684；212482站缺7.06e−16，仅有限几何，径规log.34076，真父art16127967379。
 - [新C²盘24个实际几何步](notes/2026-12-08-twenty-four-actual-C2-disk-steps-reduce-the-real-geometric-defect.md)，b9a25367/30d4776d，父16126378294不重做。
 - [真硬形首轮0步及全部真实保留方向](notes/2026-12-08-the-first-true-hard-offset-path-retains-zero-steps-and-its-actual-directions.md)，6c2398d4/68d31155，47963538205；下一采用真实H(k(α))和自由系数同步回溯。
