@@ -1,18 +1,10 @@
 {
-  "entry": "confine.py",
+  "entry": "directed.py",
   "programs": {
-    "world.py": [
-      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
-      "c22b34df8cacfe335de954920107c309725ff164"
-    ],
-    "ellipse.py": [
-      "scripts/r940_build_physical_asymmetric_rounded_ellipse_returns_around_the_complete_bour_contact_with_both_endpoint_shapes_free.py",
-      "d91c1d34d5dfef628d9947444bf1a90978fbbb1d"
-    ],
-    "confine.py": [
-      "scripts/r940_confine_the_whole_physical_sections_to_the_directional_normal_voronoi_cells_of_the_moving_torus_spine.py",
-      "be29174d5717ca585f90077026176464fff6637d"
+    "directed.py": [
+      "scripts/r940_certify_the_signed_Bour_extremum_for_every_pitch_and_the_true_short_reference_route_of_the_terminal_constraints.py",
+      "bce599b21122c7774893db8b79bd19d93e3ad1e6"
     ]
   },
-  "subject": "Use the real nearest-foot halfplanes of all sample phases to choose a single material width profile for physical sections; restore nine complete free-end shapes and both focal signs."
+  "subject": "One directed run for the analytic hard extremum throughout v and the actual reference-path obstruction; zero repeated surface solves."
 }
