@@ -34,7 +34,7 @@ jobs:
           from pathlib import Path
           import base64,hashlib,json,os,subprocess
           def gitblob(data):
-              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\\0'+data).hexdigest()
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+bytes(1)+data).hexdigest()
           config=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
           for name,(path,sha) in config['programs'].items():
               source=Path(path)
