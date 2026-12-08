@@ -1,11 +1,11 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch483_root_runtime_incremental_checkpoint_4f20805d.json；前482固定e6a18786ee62a88932d9b66cf4924f73f7e07b38。仅本工程目录；API文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不API读改大清单。
+当前notes/batch484_root_runtime_incremental_checkpoint_4f20805d.json；前483固定713205c89ddc420b1df4ab05a5738818f2c4cc6b。仅本工程目录；API文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不API读改大清单。
 
 ## 已派实际计算
 
 480/run48069944256/source886bf8…：265/job147489896573、H2/job147489896638均Step7。265原bank完整unpack后，独立新epoch用当前真实g，原五向量/parents/逐父下降与true-source Armijo保持；H2只修精确原cycle访问，沿用七步/37件/1282块，不从旧六步重算。H8 preload已登记free50/657/265/275原路径；尚待真实交付回执。
-H6F51/run48027660136/job147344422693已TimeoutError结束；真实ZIP16175186061/69864713 B/44521afc…，24几何/自然边界已存，新g5t8192材料工作2623 B，未读游标。482原pure130abd…实际run48076749001/job147513768924已Step6，先核真实续档再原位继续；尚无新F51场/应变结果。
+H6 F51：482纯读run48076749001/job147513768924成功，fixed39ea6b14…actual12917/b147983e…与restore727/6a3ecbd0…。52成员，24geometry/24natural，新增g5t8192工作1152/4436；current=null/accepted0，无新场。484原worker1b738…只填continued（plan4228/72a705…，job546/8eae…）派续余3284及原求解。下次pure previous_readback必须绑定这份482actual，逐件核保存工作与前缀。
 471/run48050986810：H4同步105/job147424426625、H8657/job147424426620；474H4软270/run48056740499/job147444161026；476310/run48060405863/job147456785642；472free50/job147436838399及275/job147436838503。最近均Step7；没有新数值闭门。保原七局部门和265/275，不增加整圈、疲劳或辅助门。Q1–5与已受604图/数值复用，REPORT99494 B与25图保持。
 
 ## 481源码与后继
@@ -17,4 +17,4 @@ H4后续质量代码已483交付空模板：outer11690/9faae73…，quality10916
 ## 规则与环境
 
 规则run48067951205第二次job147508402541已真实双pull：public13:55:02.781349/private13:55:10.966048 UTC，固定aa4bf55522c078b9977156800efbeaa64c889b78；rules1548 B/30dcddc8…，根b9484a…、topic971848…、privatef91824…不变。下次14:35仅重跑此规则job，期限14:55:02。含未结束物理job的run不能单rerun，不是限流。
-原生终端13:53:41仍unavailable，下次约14:25重试；继续Actions与小文本，PAT仅CLI/env。B基线482为199663203 B，483源稿另计；不为可选审计新增作业，已验证结果不重算。
+原生终端13:53:41仍unavailable，下次约14:25重试；继续Actions与小文本，PAT仅CLI/env。B基线483为199745404 B，482实际纯读输出与484小绑定另计；不为可选审计新增作业，已验证结果不重算。

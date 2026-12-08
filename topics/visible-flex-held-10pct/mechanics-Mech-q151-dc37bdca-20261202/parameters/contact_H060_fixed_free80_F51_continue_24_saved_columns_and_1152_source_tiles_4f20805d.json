@@ -1,0 +1,93 @@
+{
+  "schema": "q151-H060-free80-F51-signed-parent-correction-v1",
+  "entry": [
+    "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+    "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+  ],
+  "registration_worker": [
+    "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+    "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+  ],
+  "registration_template": [
+    "parameters/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d_template.json",
+    "34e6c393686f0288dc09b3d30cc221d02dad1be01f9327a84b7a893b5a05c937"
+  ],
+  "registration_request": [
+    "parameters/contact_H060_fixed_free80_register_F51_after_the_verified_461_common_G5_field_4f20805d.json",
+    "9a276df5524abc1357a33ae76febd69860e2586234f842fc88e3dd425998c282"
+  ],
+  "verified_parent_worker": [
+    "scripts/contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d.py",
+    "62d2436ff3eee7166d261ccaffd5fb4e999f8324b5fd3a7a413eaab5eb7e8617"
+  ],
+  "implementations": [
+    [
+      "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+      "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c"
+    ],
+    [
+      "scripts/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py",
+      "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8"
+    ],
+    [
+      "scripts/contact_H060_two_radii_12_phase_geometry_4f20805d.py",
+      "74718d71777736cc635a12686d83e651dc1d952fc0b8927dbe9307836c698464"
+    ],
+    [
+      "scripts/contact_source_predict_correct_4f20805d.py",
+      "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+    ],
+    [
+      "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+      "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+    ],
+    [
+      "scripts/contact_parent_stream_rule_4f20805d.py",
+      "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+    ],
+    [
+      "scripts/contact_F15_held_face_peaks_4f20805d.py",
+      "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+    ],
+    [
+      "scripts/contact_loaded_tangent_4f20805d.py",
+      "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+    ]
+  ],
+  "completed_4197_receipt": [
+    "results/runs/48021038067/extension-1-read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources/output/actual_H060_replayed_8192_field_independent_sources_and_original_face.json",
+    "4059ef706768fb6db1fd3180255ee6a8bae83b507e4bde1e569b634f0fe4e9a5"
+  ],
+  "completed_reader_request": [
+    "parameters/read_H060_fixed_free80_after_the_461_signed_replay_and_independent_sources_4f20805d.json",
+    "d119926f44590d51d267d783d427526274f3d94c240531eac62085737f5d75aa"
+  ],
+  "archive": {
+    "run_id": 47999128853,
+    "job_id": 147249716262,
+    "source_commit": "38505603724742a9de445ca124e214da7aea2666",
+    "archive_id": 16148726064,
+    "archive_name": "q151-extension-47999128853-1-H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+    "archive_bytes": 192648,
+    "archive_sha256": "a292f1189c6eb28c198e13f095e77b98bcda30bccd92c5565bbe3d6877afa87e"
+  },
+  "continued": {
+    "archive": {
+      "archive_bytes": 69864713,
+      "archive_id": 16175186061,
+      "archive_name": "q151-extension-48027660136-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak",
+      "archive_sha256": "44521afcef48f1e3b6a345c978e413382c7b1e50123ad511a068941b97264939",
+      "job_id": 147344422693,
+      "run_id": 48027660136,
+      "source_commit": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11"
+    },
+    "job": [
+      "parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d_job.json",
+      "f14a59546c09068e7c7ac68391e0d2dc847c84572a79416229e3a4fd932e0f07"
+    ],
+    "request": [
+      "parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d.json",
+      "a61e905026a6b6a78053d61a0e1e3ea4115df9842a7d3bc15464e7e560d18c5b"
+    ]
+  }
+}

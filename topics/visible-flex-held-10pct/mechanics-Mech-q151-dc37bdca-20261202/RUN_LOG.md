@@ -103,3 +103,7 @@ H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，�
 仅交付未来代码/空模板，无master改动和新物理派发。新方向保存未移位矩阵的方向功，原方向/试点/材料积分和Armijo保持，接受后以实测势降与模型预测之比调半径；旧pending方向走原半径规则。记录实际norm/mode，2e-5和2%均不改，不保证残差更小。真实outer和原43df inner来源分开核，原科学读回保持。[完整来源及限制](results/source_receipts/H040_future_measured_quality_radius_and_original_cycle_access_483_4f20805d.json)。
 
 原H4 native15726823904的run4455 B/cee7c767…及cycle570312 B/cdcb4534…固定faae9a4…可按三签读取，只有该注册和cycle成员被接管；原独立84数组anchor照常核。明确不称旧ZIP恢复/验证。根仅查大cycle元数据、未API读正文；未来delivery记真实访问计数。482 H6纯读真实run48076749001/job147513768924已Step6，游标仍待读取。
+
+## 484：H6从实测1152块与24新增列继续
+
+482纯读真实run48076749001/job147513768924成功；固定39ea6b14…12917 B/b147983e…完整核52保存成员，24几何/24自然边界列及g5t8192新增材料工作1152/4436。current=null、accepted_nodes=0，未有新平衡/应变值。今以原1b738e8e…worker只填真实continued，继续余3284块和原后续求解；其余参数完全相同，不重算已受旧源和已存新列。[本次真实来源](results/source_receipts/H060_F51_continue_actual_1152_source_tiles_and_24_columns_484_4f20805d.json)。2.0489539%原缺口仍开。

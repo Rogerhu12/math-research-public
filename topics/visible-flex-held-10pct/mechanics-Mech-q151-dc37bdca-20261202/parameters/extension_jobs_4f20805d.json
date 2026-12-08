@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 482,
+  "batch": 484,
   "jobs": [
     {
-      "name": "read-H060-F51-actual-saved-geometry-and-incremental-source-work",
-      "script": "read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "name": "H060-fixed-free80-F51-continue-24-columns-and-1152-source-tiles",
+      "script": "contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_fixed_free80_F51_after_run48027660136_saved_material_work_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_free80_F51_continue_24_saved_columns_and_1152_source_tiles_4f20805d.json",
         "--plan-sha256",
-        "ca577e01a3465f90159e7703d3571652e87b15733ffb5f553b4ad6a195afa7b7",
+        "72a70512664d2263ea1517b16c6691dbcfeff12740408621ca5b0fabe777787e",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]
