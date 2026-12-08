@@ -8,6 +8,10 @@
 
 ## 新增结论
 
+- [完整厚环面大幅展开且全时面积与体积恒](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) c8e6779f/e0bc1f53。初D=66/7、全时reach=1、两宏同时达标，原固定g有明确障碍。
+- [两条实际全纵向曲率匹配的闭脊与剩余剪切](notes/2026-12-08-two-complete-torus-spine-families-have-the-same-material-curvature-profile-and-leave-a-measurable-torsion-shear.md) 93a37db6。初末完整K分布相同；末Frenet谱仍至128/362。
+- [八个真实位置邻域排任厚的大折终面](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md) 87d9ee00。逐球可动.0281仍与固定g的1ppm相差>.0012674。
+
 - [四个真实有限焦步保存完整三十步球](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：全场Gram峰.2738099163、所有原有限门过，尚远未完成；原47951337682。
 - [三十步径规父的精确clamp序列化修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)：0新锥读回失败后修复浮点末端一致性，保持全度量/几何门。
 
