@@ -54,7 +54,8 @@ def gramjet(z,P,y):
     return fit.unpacked(np.column_stack((h0[:,0],h1[:,0],h2[:,0]))),K,np.sqrt(det)
 
 class Restore:
-    def __init__(self):
+    def __init__(self,guide_factory=None):
+        self.guide_factory=family.FixedMaterialGuide if guide_factory is None else guide_factory
         self.m=family.old.ray.FastMovie();self.m.s.m.outward=self.m.s.gauge
         self.model=phase.read('whole-continuous-shear-and-genuine-shape-six-jets-on-released-torus-markers.npz')
         self.A=phase.read('true-focal-repair-of-the-coupled-physical-and-material-torus-proposal.npz');self.raw=phase.read('released-endpoint-parabolic-shape-controls.npz')
@@ -82,7 +83,7 @@ class Restore:
         _,jr=family.transport(old,float(t)*float(P['shear_amplitude']),*self.pars)
         zbase,j0=family.transport(np.vstack((self.model['source_harmonic'],old)),t,*self.pars)
         raw,j1,res=family.chart.invert(family.ph.linear(m.co,t),zbase+family.ph.linear(m.origins,t))
-        loc=family.FixedMaterialGuide(m.phase(t),raw[:2])
+        loc=self.guide_factory(m.phase(t),raw[:2])
         W,stats=loc.evaluate(raw[2:]);ref=family.chart.grid(99,57,(.339,.163));wref=m.geo(t,ref)
         sc=family.ph.state(m,t,(wref,np.broadcast_to(np.eye(2),(len(ref),2,2)),ref),self.A['coef'])['scale']
         # The spatially constant first area normalization is common to every evaluation.
