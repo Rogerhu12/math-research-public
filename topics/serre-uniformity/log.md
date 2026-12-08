@@ -288,3 +288,8 @@ U3=1时全部实际Gaussian whole P比较为同一四次扭的二扭族；不同
 原非整J=A/H的分子为有号整数立方，任原层积P及真正全局幂最大指数m|P，所有n|m在每个真极点r强制：n≡1(6)则e_n是cube，n≡5(6)则2e_n是cube；e_n保留所有own-p公共因子的完整v_p(n)。故只要一个极点的2非cube，全部p≡2(3)的剩余指数总计Ω(m_−)≤1；唯一可剩p必须p|A且2p在每个真极点皆cube，所有plus前缀根也在同一p处=1。0<J<1728时m=P/b；实二次域则准确m=gcd(P/b,t)保留同一个norm-one单位指数。无大小、极点数、分母或不同K限制；仍不排b=P，也不证明必有非cube2极点。
 核验与边界：root全文核对9361字符源稿：c与432消去、2/3处几何和非零、[Q_n]=[e_n]和[2c−a]=[4e_n]及LTE在二次 ramification 全计。两不同minus p<s时原z_ps在p剩余阶≤p+1<s，确保e_ps必含p，结合n=1(6)同时排两层；没有误用Q_n为cube的coprime特例。实域单位指数的独立性与ordinary class顺序逐项核对。
 实际pull回执：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
+
+2026-12-08 19:25:12 UTC / Astra-serre-272e3495-20261206：results/R2119-seven-marked-original-primes-for-every-cubic-three-line-field.md完整证明及接续记录同步。
+任原非CM J=t³及有号平方自由c，若[J−1728]=[c∏_{j≤m}p_j]、1≤m≤7、原p_j≡2(3)，则标记总乘积≪(2+|c|)^A；无比较大小、三线域、类数或分母条件。真实F判别式整除24∏_{q|c,q≡1(3)}q；变化h(F)>1以P_F≪d^25直接排，七个固定非Gaussian h1域以共同非平凡ν⁶给2√e·G≤1。所有实际行的非零XOR约束及两支整数盒证书闭合余下5+2、6+1。固定c且至少一标记再给有限J和所有原层的定性界；此处未把Faltings有限性误写为全层积的统一poly(c)。 新§3把全原层总乘积升级为poly(c)，只须h(F)>1、F=Q(i)、V_->1或原k₂≠F之一；任一标记p∤c即自动满足。其余字段统一TZ号平均，F组用非主理想/共同ν⁶，k₂≠F则以原2根三循环加F负号和disc(N₂F)≪(2+d₂d)^11一次控制全组。最后F=k₂非Gaussian h1、V_-=1且全部标记被c抵消的支仍只给fixed-c定性有限性。
+核验与边界：root全文核对7274字符全层附稿：有限任意字段集的multiquad基域Q使TZ常数不按字段数相乘；系数位置q自身用R294而非错用ℓ≠q惯性；原E[2]在6d₂外无歧由cube排3阶、偶pole及偶1728接触逐项证明，degree≤12和小2/3局部有限性给真判别式费用。C3/S3与F的交分别处理，真三循环排Tate及own-coefficient，最后相同二次场明确保留。
+实际pull回执：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。

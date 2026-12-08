@@ -35,3 +35,13 @@ root全文核对9361字符源稿：c与432消去、2/3处几何和非零、[Q_n]
 本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：allfourline_levels
+
+**R2119-seven-marked-original-primes-for-every-cubic-three-line-field**（已证明）：[完整证明](results/R2119-seven-marked-original-primes-for-every-cubic-three-line-field.md)。任原非CM J=t³及有号平方自由c，若[J−1728]=[c∏_{j≤m}p_j]、1≤m≤7、原p_j≡2(3)，则标记总乘积≪(2+|c|)^A；无比较大小、三线域、类数或分母条件。真实F判别式整除24∏_{q|c,q≡1(3)}q；变化h(F)>1以P_F≪d^25直接排，七个固定非Gaussian h1域以共同非平凡ν⁶给2√e·G≤1。所有实际行的非零XOR约束及两支整数盒证书闭合余下5+2、6+1。固定c且至少一标记再给有限J和所有原层的定性界；此处未把Faltings有限性误写为全层积的统一poly(c)。 新§3把全原层总乘积升级为poly(c)，只须h(F)>1、F=Q(i)、V_->1或原k₂≠F之一；任一标记p∤c即自动满足。其余字段统一TZ号平均，F组用非主理想/共同ν⁶，k₂≠F则以原2根三循环加F负号和disc(N₂F)≪(2+d₂d)^11一次控制全组。最后F=k₂非Gaussian h1、V_-=1且全部标记被c抵消的支仍只给fixed-c定性有限性。
+
+root全文核对7274字符全层附稿：有限任意字段集的multiquad基域Q使TZ常数不按字段数相乘；系数位置q自身用R294而非错用ℓ≠q惯性；原E[2]在6d₂外无歧由cube排3阶、偶pole及偶1728接触逐项证明，degree≤12和小2/3局部有限性给真判别式费用。C3/S3与F的交分别处理，真三循环排Tate及own-coefficient，最后相同二次场明确保留。
+
+本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
