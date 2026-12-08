@@ -457,3 +457,7 @@
 2026-12-08 15:36:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1419。由实际两unary splitting构造全B×函数，matched norm与真实中间CM角色消选择；所有好素的degree-one Hecke给真正E75迹，含惯素另一支撑coset。原有限Ω0=θ75/θ25为3的sextic Kummer角色，全部旧处及Haar常数保留，Gross周期精确等于原相反wild配对；base-change因子仍是原E225与E25，未将E75无扭曲秩或别的角色代替原Sha检验。无穷p首导非零仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 15:36:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 15:45:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1420。在同一原AD乘积上校准2、3处实际SU交换的符号均为负，得到四原tensor精确符号(+,-,+,-)。新增E−1800保持完整2/3/5旧向量与固定代数尺度；两个局部投影成为真signed单位。两单位比的二阶系数为原首导乘积−2a1d1/o，两个零质量投影之和的三阶系数为原楔4(a1d2−a2d1)，没有从单位质量推出这两项非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 15:45:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
