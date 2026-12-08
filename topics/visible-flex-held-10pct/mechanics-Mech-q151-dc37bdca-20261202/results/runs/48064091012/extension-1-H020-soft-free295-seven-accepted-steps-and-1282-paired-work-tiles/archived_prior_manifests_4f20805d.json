@@ -1,0 +1,8 @@
+{
+  "source_commit": "8af8e89afab6d4d3f88c1d637bbea153ab946933",
+  "retained_current_manifest": "results/runs/48064091012/extension-1-H020-soft-free295-seven-accepted-steps-and-1282-paired-work-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199910266,
+  "registry_sha256": "a62f7547f960d93b8d436586370b69a066e919a89f4e1161cfe6911a7ebc801b"
+}
