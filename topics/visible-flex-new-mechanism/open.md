@@ -13,7 +13,7 @@
 [两帽、曲环、1.08真圆柱开座构成一张C²球](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。环尖曲率17.39389→1.043098；第三真极帽κ1.314643、2max|X|9.455072，192射均到赤道。经真实平腰注册后，全谱[.69156,1.46223]、log峰.379960（直接裸射1.26258），3,796,992足的新SPD支持>.137828；仍需降完整张量和焦。三Gram全物变分源6019b94c/0f150243，触0cb9b866只续该父，不回放旧PDE。[实际面积W正起始曲率通量](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)已对正式积分依赖和4个相关R²系数全C²严排reach≥.125；真Af∈(75.81400120,75.81400227)，可用于同密度新负尾，不转移正K否证。
 
 ## C exact jet extension
-[17/625真实等面积平行体](results/R940-the-two-one-sided-rolling-radii-balance-an-actual-repaired-equal-area-torus-by-a-signed-normal-offset.md)的两端焦已全覆盖，正在逐完整远足和真实中间时补管。其[正谐注册](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)已严过同相双宏；真实九时环境系数四步后新实体峰.415648，旧全域证只属于原实体，后继须接四步真系数与全g。另[A5](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)局部材重标未改独立峰。
+[真C²停止流注册](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)已价两完整端管及同末双宏，固定两标全图亦已实算未钉点六迹。恒面积原物内时强reach未封；相似变体另证满全时。当前只从[同一九时物/材三步的拒绝终案](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)取已存两方向分离真回溯，全新世界另价厚度/宏幅；须达单一固定g的整域误差及独立加密。
 
 ## D cap　Bour 闭环的全局共同度量
 

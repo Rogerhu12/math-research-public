@@ -377,3 +377,5 @@
 - [真实19+2整球及整个移动面板族的达标法管与同相双宏](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)：2330231真实新物外环叶/零余，正流补整球；r=.9529041832074551>D/10，全时面板同管；τ=3.99、4中同一相δmat>2.87757、δE>8.9e−9。共同g仍未完成。
 
 - [共同度量联时校正的抛物点条件](results/R940-a-nonflat-parabolic-material-point-forces-quadratic-time-contact-in-the-shared-metric-normal-symbol.md)：在精确环面的非平抛物点，固定核向的法曲率随核线转角平方消失。相邻两时的任意横应变校正若有全右逆，其范数至少按时间间距的逆平方增长；特殊可积残差仍可满足相容式。
+
+- [同一固定两标C²材料图的任意点六迹](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)与[三次物材联合步的独立焦拒收](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)，原任务48141367333/48144398264均实返。首末完整reach及同末双宏已封，新的独立材/物回溯保原阈值。
