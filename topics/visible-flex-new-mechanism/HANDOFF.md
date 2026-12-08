@@ -32,9 +32,9 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [第七实物步及真实负压力](results/R940-the-open-polar-ring-yields-a-seventh-accepted-shape-and-the-two-measured-weak-stresses-are-negative-on-common-open-patches.md)：48024987077/art16150544759，放开.07–.08极环；细网(T/2,I,J)=.000577445/1.176278/.0354215，d9.25882，全部有限门过。48026380647两网约56%面积负功，同幅七区未过几何，零新步。整球改用双硬区齐入的[圆面Riesz量](results/R940-one-weighted-Green-test-on-the-whole-reflected-sphere-controls-its-uniform-rotational-metric-without-prescribing-the-two-interior-traces.md)，不要求两内口迹已平，连续价和固定g仍缺。
 
-## C exact　厚环面的完整物理改形
+## C exact　厚环面的整形与共同度量
 
-[严格修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册共同度量误差>.16799987。[四层修复](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)末 δmat≥3.30378、δE≥1.76884。[六次物形与材料更新](notes/2026-12-08-differentiate-the-actual-density-peak-and-retain-feasible-harmonic-translations-in-the-whole-torus-solve.md)在新布局将对数峰 .239903 降至 .214583，独立81时最大Gram误差 .237559，65时几何余 .001001、材标半弦差4.00154。新物全时管仍缺。[光滑自由SPD](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)按同33时定义、97时独验，全形状更新作业48024735355在算。[自由开片应力](results/R940-a-free-patch-at-a-local-minimum-of-the-actual-full-tensor-objective-has-identical-material-grams-at-all-free-phases.md)给严格余下局部极小的必要条件。共同g尚开。
+[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)严证全时 reach≥.948、初 D<9.477224、末 δmat>3.29393、δE>1.74260，原注册共g误>.16799987。[自由张量三真步](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)48024735355 的97时及三维细化对数峰 .194640→.185811，平衡相对误 .183645；65时几何余+.001055、标幅3.99981，新物全时管未证。[固定度量的整物与材料更新](results/R940-a-finite-ambient-update-contracts-every-time-gram-to-one-frozen-torus-metric-at-selected-moving-material-points.md)和[全部时段筛选](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)从同一实际3步场继续。固定g精化仍开。
 
 ## D cap　Bour 闭环的物形与度量
 

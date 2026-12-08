@@ -96,3 +96,5 @@
 - [真实C²盘有限材料映射与固定Q的精确径密LP](notes/2026-12-08-finite-interior-disk-metric-maps-and-an-exact-radial-minimax-step.md)：显式指数映射/完整镜轨道/全域有向正Jacobian/原硬领恒等，真六迹可在任意新点重算；复用有限材料点控定理。新实际运行尚待C²末场，局部峰收缩不冒全域完成。
 
 - [未偏置真轴与非圆支撑](results/R940-tubular-surfaces-about-unoffset-material-bour-curves-have-one-exact-axis-speed-and-two-explicit-metric-coefficients-for-nonround-sections.md)在完整41相×640站测得圆管厚度窗 .108845D、实际宏 .353077D；十三相非圆物逐圈周长/真实总面积同，而材钟改变后的宏 .265412D 留为实测短板。[整闭面同时固定面积形式与有限运动标](results/R940-equal-area-nonround-bour-tori-admit-a-single-material-area-form-with-all-signed-motion-witnesses-fixed-and-arbitrary-convex-section-asymmetry.md)给真正全域的一个度量分量及任意凸截面的重心修正。
+
+- [三次自由张量物理更新](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)把97时三维细化对数峰降到 .185811。[固定共同度量的有限点控与正长度驻峰](results/R940-a-finite-ambient-update-contracts-every-time-gram-to-one-frozen-torus-metric-at-selected-moving-material-points.md)给保持全部物理滚动球的材料控制；[全时间窗](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)在同一返回物上计价双宏。
