@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查成功后才退48087869825；19:16逐step核新success/旧cancel。每20min真双partial pull，320min约12-09 00:23 UTC结束，**12-08 23:50 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
@@ -23,7 +23,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [真连接实物](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)固定core/end=.02/.45。首8步末816d4b81；精确32→64续48168880784只新接受1步，共9步末 **ce4fec79/art16221929561**，独立516097点焦1.517976、完整g0误.250663。其后十案在参数盘中心.55冻结下停滞，不能重复。新唯一续算恢复第9物全系数，实际记录每个坏焦足的旧/新有效列，解除这个额外中心冻结，只保真Cauchy芯；同时从原8物的432×1117独立布局补存全部几何坏足。全新真实XYZ步使用下述完整比较靶。
 
-[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。仍欠全帽/全时连续管、同一g1ppm、冻结精化和真实mesh。
+[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。[新比较Q层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)源码已备：χ=(1−s/.97)³₊，全dyadic L=Dx+Dy+2M<1付C²全域逆，保硬芯，实际双谱/完整梯度重价；只待48174585887的真实末物，不重其物步。仍欠全管、同一g1ppm、冻结精化和mesh。
 
 ## B global：全圈真负肩与整物有向切平面改形
 

@@ -425,3 +425,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 第9真物的唯一全空间续算已发：旧中心.55额外冻结解除，任一新方向前逐坏足记录原/新控制支撑；构造Q/g不动，新比较靶e523c51f。原8父的同432×1117独立网全部几何坏足先真实补取并保存；两个父用各自目录，绝不混同名工件。原8/9步、靶2步、GC轨迹均不重放。
 
 - 2026-12-08 22:33 UTC，D。[93时真实端部修正](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)，48174647670原生验证新体的双签、完整三Gram、四十谐模和采样几何同时通过；[真实面积约束可消去整个自由密度](results/R940-the-optimal-free-density-of-a-marked-torus-at-prescribed-conformal-coordinates-periods-and-area-has-three-explicit-bounds.md)。99bebd46仅用既存实际傅里叶数据校准全时间共中心；下一实物继续放开紧邻控制方向。
+
+## 2026-12-08 22:33 UTC：固定肩芯的完整比较坐标
+
+[新全域材料层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)及完整目标导数、真实双谱更新已写入；每层以精确dyadic控制核L=Dx+Dy+2M<1，保s≥.97硬区并付全平面C²双射。独立复核同式与全时谱拉回；只接全物理续算48174585887真实返回，不重复已有步骤。#61 App首40322:19:28/末在途22:20:00，根22:32:20唯一探恢复，根README不变；原生双pull于22:23:41/42成功。
