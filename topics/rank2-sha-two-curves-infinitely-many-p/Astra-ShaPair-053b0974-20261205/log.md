@@ -1,5 +1,5 @@
 # log
 
-第105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。
-两原目标未完成，继续原Robert类与整MW基的实际比较。
-17:44 native再次离线；同步实际pull回执见HANDOFF，API写入限流退避，证明全文已保全。
+第106：完整J(Fq)上的真实四阶字符、原标D及全部原Hecke行有精确2a谱；两Lang四度cover和包含原标的固定E⁺显式，唯一坏行的固定角校正完整保留。ζ_q给两个固定quotient及old中心Z_R−Fr Z_R；原B保留为固定4-Weil函数对真实moving norm除子的读数，Miller比较仍缺。
+两目标未完成；继续原Robert与MW规范标定及完整Miller比较。
+18:04:36 native仍502；106同次请求source43，两库actual pull只以完成日志为准。

@@ -234,3 +234,8 @@
 ## 第105补篇
 
 [第105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。](results/R57-one-hundred-fifth-supplement-the-absolute-factor-twelve-for-the-complete-four-colour-index.md)
+
+
+## 第106补篇
+
+[第106：完整J(Fq)上的真实四阶字符、原标D及全部原Hecke行有精确2a谱；两Lang四度cover和包含原标的固定E⁺显式，唯一坏行的固定角校正完整保留。ζ_q给两个固定quotient及old中心Z_R−Fr Z_R；原B保留为固定4-Weil函数对真实moving norm除子的读数，Miller比较仍缺。](results/R57-one-hundred-sixth-supplement-fixed-fourfold-lang-quotients-and-the-original-marked-point.md)

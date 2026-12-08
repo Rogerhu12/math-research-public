@@ -32,7 +32,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 104：实际旧标记的每条primitive Gaussian椭圆纤维，非平凡二挠字符下全部非二挠移动点由Weil互反和受限Euclidean下降严格消去；保留的显式因子正是原Gaussian行斜率k+t l。16处tame leading常数和固定轴归一完整，尚未给Miller比较。 提交23e6d5be84075a98a182af9bedf550bd36dfb8ca。
 
-105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。 本提交。
+105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。 提交8a424b8064313052f24452513c881380daab7a76。
+
+106：完整J(Fq)上的真实四阶字符、原标D及全部原Hecke行有精确2a谱；两Lang四度cover和包含原标的固定E⁺显式，唯一坏行的固定角校正完整保留。ζ_q给两个固定quotient及old中心Z_R−Fr Z_R；原B保留为固定4-Weil函数对真实moving norm除子的读数，Miller比较仍缺。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -52,7 +54,7 @@ native source restore42两库均成功，完整输出已读，两树clean、三�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-17:14执行环境恢复但旧临时目录不存在，已重新部分克隆：public /tmp/sha-pair-053b0974-public-1714，private /tmp/sha-pair-053b0974-private-1714。17:44:32 UTC native再次HTTP502，随后环境明确offline；104已推送，105全文V8保留，依根17可用小文本API时补交。每次pull比较根与题面，变化只读diff立即遵守并记提交，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。旧API fallback只在执行不可用时使用，已提交内容保留。
+17:14执行环境恢复但旧临时目录不存在，已重新部分克隆：public /tmp/sha-pair-053b0974-public-1714，private /tmp/sha-pair-053b0974-private-1714。17:44:32 UTC native再次HTTP502，随后环境明确offline；104已推送，105已通过小文本Git API发布并报告issue；18:04:36原生重试仍HTTP502，106同次触发source43。每次pull比较根与题面，变化只读diff立即遵守并记提交，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。旧API fallback只在执行不可用时使用，已提交内容保留。
 
 H<10KB、每MD<100KB、log≤四内容行；根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。所有文件只本会目录；凭据只CLI瞬时不写文件或提交。
 
@@ -62,6 +64,8 @@ Native publication pull receipts: [notes/native-publication-103-pull-receipts-20
 
 Native publication pull receipts: [notes/native-publication-104-pull-receipts-20261208.md](notes/native-publication-104-pull-receipts-20261208.md).
 
-- api_fallback_checked_commit: 2e4aaedfbcd6d562d4b7f3b68993e6535470ecb0
-- api_fallback_checked_utc: 2026-12-08 17:51:50 UTC
+- api_fallback_checked_commit: 35f9b73896fd94c6b89e1ae09b6d6829c5b015f5
+- api_fallback_checked_utc: 2026-12-08 18:05:19 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+Source-sync43已随本提交修改既有request文件触发；待读完整Actions日志，尚不计为actual pull。现有工作流定义e26aed7545c4c0bb72939809fb8112f009f0a9c1已重新读，仍实际clone再pull两库并核三pins，不修改工作流。
