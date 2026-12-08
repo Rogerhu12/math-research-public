@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [正振幅两存态之间的切向尖点与全时规律闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md) e865b2d1。新输入57时最优逐点SPD误.51570658，宏2.986475，远足连续证与共同g仍开。
+- [全时间对谱、环境改形和两材料坐标的一次真实接受](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md) 9fe703ba，仅原20物理场。独立全对log峰1.967067→1.926873，所有有限球门过；中间正曲率材钟需修正。
+
 - [两细域首pilot零步终止及保持原门的正则化后继](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md)，47967580191不是不可行证明，新触619962f4。
 
 - [不可行父的非负有限焦epigraph仍控制真实曲率](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md)，248fa507。
