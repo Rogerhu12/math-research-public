@@ -59,6 +59,7 @@ def main(o):
     o.out.mkdir(exist_ok=True,parents=True)
     data=np.lib.format.open_memmap(o.out/"interiors.npy",mode="w+",dtype="<f8",shape=(b-a,5,355,3))
     endpoints=np.zeros((b-a+1,355,3))
+    endpoint_absolute=np.zeros_like(endpoints)
     bubble_squares=np.empty((b-a,3))
     reference_radii=np.empty((b-a,7))
     E=MomentMeridian(354,6)
@@ -69,17 +70,22 @@ def main(o):
         if left<0 or right<=left:raise ValueError("incomplete coefficient tube")
         reference_radii[i-a]=np.max([row[0][2:9] for row in bank.rows[left:right]],axis=0)
         data[i-a]=v;endpoints[i-a:i-a+2]+=m
+        endpoint_absolute[i-a:i-a+2]+=abs(m)
         if i+1==summary["amplitudeAnchor"]:print("contains original physical gauge",flush=True)
         if (i-a+1)%80==0:print("recovered",i+1,flush=True)
     data.flush()
     ang=3*np.arange(355)
-    if a==0:endpoints[0]+=(.225620999*ang*E.weight)[:,None]*values[0]-src.cut[0]
-    if b==4119:endpoints[-1]+=(.143429934*ang*E.weight)[:,None]*values[-1]-src.cut[1]
+    for active,node,which,k in ((a==0,0,0,.225620999),(b==4119,-1,1,.143429934)):
+        if active:
+            cap=(k*ang*E.weight)[:,None]*values[node]
+            endpoints[node]+=cap-src.cut[which]
+            endpoint_absolute[node]+=abs(cap)+abs(src.cut[which])
     if not np.isfinite(data).all() or not np.isfinite(endpoints).all():raise ArithmeticError("nonfinite response")
     np.save(o.out/"endpoint-residuals.npy",endpoints,allow_pickle=False)
     np.save(o.out/"reference-radii.npy",reference_radii,allow_pickle=False)
     np.save(o.out/"retained-bubble-squares.npy",bubble_squares,allow_pickle=False)
-    result=dict(retainedBubbleSHA=digest(o.out/"retained-bubble-squares.npy"),referenceRadiusSHA=digest(o.out/"reference-radii.npy"),first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
+    np.save(o.out/"endpoint-radius.npy",endpoint_absolute*5e-14+1e-140,allow_pickle=False)
+    result=dict(endpointRadiusSHA=digest(o.out/"endpoint-radius.npy"),retainedBubbleSHA=digest(o.out/"retained-bubble-squares.npy"),referenceRadiusSHA=digest(o.out/"reference-radii.npy"),first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
                 nodalTraceSHA=summary["files"]["values.npy"],
                 endpointResidualSHA=digest(o.out/"endpoint-residuals.npy"),
                 status="dyadic P6 response candidate for the reference operator")
