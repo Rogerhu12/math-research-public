@@ -1,0 +1,162 @@
+name: Certify the complete material angular and scalar observations
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-angular-observation-prices.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/*-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-R487-directed-time-algebra.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-directions-48141718037
+          path: ${{ runner.temp }}/pricing/observation
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-endpoints-south-48141718037
+          path: ${{ runner.temp }}/pricing/south
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-endpoints-north-48141718037
+          path: ${{ runner.temp }}/pricing/north
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48090913784
+          artifact-ids: '16187221540'
+          path: ${{ runner.temp }}/pricing/old
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48111509277
+          artifact-ids: '16195950802'
+          path: ${{ runner.temp }}/pricing/increment
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48071506968
+          artifact-ids: '16173374564'
+          path: ${{ runner.temp }}/pricing/pulse
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48001598866
+          artifact-ids: '16141936990'
+          path: ${{ runner.temp }}/pricing/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/pricing/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48147157240
+          pattern: angular-observation-zero-*
+          path: ${{ runner.temp }}/pricing/zero
+      - name: Compare all eight physical point and scalar observations in both true coefficient envelopes
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cd "$RUNNER_TEMP"
+          node "$notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find pricing/geometry -name new.ndjson -print -quit)" pricing/posterior.ndjson
+          python science/material_terminal_angular_observation_prices.py pricing results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eight-true-point-observations-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/actual-angular-observations.json
+          retention-days: 2
+          if-no-files-found: error
+
+  mode-masses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      matrix:
+        side: [south, north]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-interior-${{ matrix.side }}-48141718037
+          path: ${{ runner.temp }}/inner
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-endpoints-${{ matrix.side }}-48141718037
+          path: ${{ runner.temp }}/trace
+      - name: Integrate each complete material observation in the physical angular mass
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          cd "$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python science/material_terminal_eight_response_complements.py --all-transposed --values-only --root . --data trace --inner inner --side "${{ matrix.side }}" --part 0 --out masses
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-observation-modal-masses-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/masses/value-mass-squared.npz
+          retention-days: 2
+          if-no-files-found: error
