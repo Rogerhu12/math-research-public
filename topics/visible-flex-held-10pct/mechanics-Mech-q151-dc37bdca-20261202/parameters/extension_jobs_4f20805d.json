@@ -1,37 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 510,
+  "batch": 513,
   "jobs": [
     {
-      "name": "H040-fixed-sync-return105-35-steps-385-short-trial-tiles-quality",
-      "script": "contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+      "name": "H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle",
+      "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_return105_quality_after_35_accepted_steps_and_385_short_trial_tiles_4f20805d.json",
-        "--plan-sha256",
-        "853d4cc8ceb46e7415d0c2a2c83bd53cc85b72b8249cf97ca73a2a469cd0a36e",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle",
-      "script": "contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H040_soft_free270_continue_5_accepted_steps_and_797_material_tiles_with_the_signed_git_cycle_4f20805d.json",
-        "--plan-sha256",
-        "2015f9fc4c5518b0cecf628ae79d26edc052df195bcdddeff9412312e5f7ff66",
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d.json",
+        "--request-sha256",
+        "57aa97e0c9eba8e0ea4aab0e6ccad405a7b74cf6d8e076175ddb346601c4d7e0",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -44,52 +22,6 @@
         "270",
         "--kernel-cache-mib",
         "0"
-      ]
-    },
-    {
-      "name": "H080-fixed-free50-continue-the-491-field-with-recent-total-gradient-directions",
-      "script": "contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_continue_the_491_field_with_recent_total_gradient_directions_4f20805d.json",
-        "--plan-sha256",
-        "4b45a262ef823eb05b3acf0d95ada219486cf901fed6fc8eeb84ad6e037c8a61",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-soft-free275-current-field-and-768-retained-joint-trial-tiles",
-      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
-        "--plan-sha256",
-        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/output/restore_H080_soft_free_275_current_field_and_trials.json",
-        "--resume-sha256",
-        "3c733b5601dd8dd735b38b58650810674dce67a36ba450b0e450daedb0baa08a"
       ]
     }
   ]

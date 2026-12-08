@@ -341,3 +341,7 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 512：H4软270未来质量源
 
 四件新源/模板固定a91f039c…，物理5514944…、pure f29f434…；模板transport_plan以及pure物理请求/执行/归档均空，不能直接充当实际作业。收到510实际后才绑定原7361 transport plan。细节见512 note与收执。纯读的Nmm来源与原measure相同，均为持久化observed J经原1000乘法；质量失败明确未核，先保原有效场和恢复，不改变原数值来源失败处理。
+
+## 513：同步返310°的九步保存位置
+
+按 `parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d_job.json` 执行原00f555 worker；它使用 `--request/--request-sha256`，与其它worker的plan参数名区分。当前真实509 readback36912/8ac58c01…固定defddaa6…；inner、outer、job、未来pure四签见513收执。inner固定current_receipt保持7659157e…，只把continued_archive改为真实494；当前i9方向和原1999块继续，不能替回旧672块或换另一native ZIP。
