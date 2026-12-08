@@ -1,8 +1,9 @@
 {
   "source_blobs": {
-    "directed": "26880058d3554d7adc54b07bf181427be5b1ecd8",
-    "world": "ab7c046f5b16b06f25ef3bf68897d82ba575bfd4"
+    "directed": "1d76f92e46b112b1047a8885937b13eaaff26ab9",
+    "world": "e63ac84c9167992fd3f219e5c9129f2f3e5885f6"
   },
   "reference": "The exact polar material belt retained on this complete returning torus is a different shape from the U sphere.",
-  "restore": "The checkout includes both scientific files. Verify the selected file against the same pinned Git blob."
+  "restore": "The checkout includes both scientific files. Verify the selected file against the same pinned Git blob.",
+  "new_geometry": "Continue v=0 to -0.18 with the unique centered maximal branch; the whole 64th-order integrated positive clock replaces the original tangent-half-angle registration."
 }
