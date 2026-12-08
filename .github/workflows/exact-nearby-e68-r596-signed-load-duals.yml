@@ -1,0 +1,88 @@
+name: Signed P6 load norms and complementary parameter forces
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-signed-load-duals.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  certificates:
+    strategy:
+      fail-fast: false
+      matrix:
+        script: [r596_joined_source_riesz, r596_joined_border_bubbles]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48013300790
+          artifact-ids: '16145912776'
+          path: ${{ runner.temp }}/in/joined
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          path: ${{ runner.temp }}/in/mesh
+      - uses: actions/download-artifact@v4
+        if: matrix.script == 'r596_joined_border_bubbles'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47927124421
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/in/bank
+      - uses: actions/download-artifact@v4
+        if: matrix.script == 'r596_joined_border_bubbles'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          path: ${{ runner.temp }}/in/clock
+      - uses: actions/download-artifact@v4
+        if: matrix.script == 'r596_joined_border_bubbles'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47935367082
+          pattern: spline-border-*
+          path: ${{ runner.temp }}/in/hi
+      - uses: actions/download-artifact@v4
+        if: matrix.script == 'r596_joined_border_bubbles'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47937527657
+          artifact-ids: '16112007461'
+          path: ${{ runner.temp }}/in/hi/replacement
+      - uses: actions/download-artifact@v4
+        if: matrix.script == 'r596_joined_border_bubbles'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47937527657
+          pattern: spline-low-border-*
+          path: ${{ runner.temp }}/in/lo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/${{ matrix.script }}.py "$RUNNER_TEMP/in"
+      - uses: actions/upload-artifact@v4
+        if: matrix.script == 'r596_joined_source_riesz'
+        with:
+          name: signed-material-riesz-${{ github.run_id }}
+          path: ${{ runner.temp }}/in/joined-source-riesz-prices.npy
+          retention-days: 2
+          if-no-files-found: error
