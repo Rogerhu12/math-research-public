@@ -116,7 +116,7 @@ def measures(data,notes,side):
             total=np.maximum(total,base_max+cheap)
         bound=np.max([v[3] for v in actual],axis=0);rate=bound[:,0]
         R=total+rate**2*np.exp(rate*rad)
-        last=dict(distance=rad,cells=len(actual),narrow=sum(v[2] for v in actual),rate=rate.tolist(),
+        last=dict(distance=rad,cells=len(actual),narrow=int(sum(v[2] for v in actual)),rate=rate.tolist(),
            unrestricted_second=bound[:,1].tolist(),twiceTaylor=(R*UP+1e-12).tolist(),
            minWb=np.min([v[4] for v in actual],axis=0).tolist(),atRoot=delta0.tolist())
         result.append(last)
