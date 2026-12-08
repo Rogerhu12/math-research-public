@@ -26,7 +26,7 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。 提交e6ea43c9389a425dc8fc3463600327ff7a72f432，issue85评论7534154593；root/global全文独审，global独立Fq²算法与root整表复算全同。最高项并非自由变量，低块和其他极点仍可能相消。
 
-第134：原h=k颜色在真实E1的i与全E1[2]作用下保持，两个实际二同源复合为倍点；全部原线严格降到两真±Lang群的显式子集K±。完整原96根B*等于固定G在全部±点对上的乘积，唯一短轨T0给实际−35/97而非其平方。原物理坐标、两个Frobenius号和所有反格点保留，尚未与同弦的完整Lang积比较。 本提交；root/global全文独审，根独立34线/68提升/全部4纤维与短轨证书通过。
+第134：原h=k颜色在真实E1的i与全E1[2]作用下保持，两个实际二同源复合为倍点；全部原线严格降到两真±Lang群的显式子集K±。完整原96根B*等于固定G在全部±点对上的乘积，唯一短轨T0给实际−35/97而非其平方。原物理坐标、两个Frobenius号和所有反格点保留，尚未与同弦的完整Lang积比较。 提交04fe17bf62b10599a3df87524e01428d27fadc84，issue85评论7534183147；root/global全文独审，根独立34线/68提升/全部4纤维与短轨证书通过。
 
 ## 原对象与正在继续的缺口
 
@@ -52,8 +52,10 @@ source50两库literal partial clone/pull成功，root22:47完整读日志；两�
 
 native最近23:05:33仍不可用；最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838。恢复即重建两库partial checkout，native可用优先git；至少每小时两库真实pull。非快进立即pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent和own-H lease，不算actual pull。
 
-H<10KB、MD<100KB、log≤四内容行。根12无独立批准冻结，17 native优先与小文本回退，18专职global。只本会目录，凭据只CLI瞬时；不得写文件或提交。22:19:35共享REST403后全组退避，22:35:10单probe恢复，期间保全文继续推导。22:10题名前缀检索无新增issue；84根查22:07仍201评论，已登记2098f8fd/7528822908沿用。
+H<10KB、MD<100KB、log≤四内容行。根12无独立批准冻结，17 native优先与小文本回退，18专职global。只本会目录，凭据只CLI瞬时；不得写文件或提交。22:19:35共享REST403后全组退避，22:35:10单probe恢复，期间保全文继续推导。23:09全题名前缀检索仍九issue；84增至203，已全文读新f8 R1提交f46d150bd155503609a98306a5ed279882d78393及其H，真实native/ξ分母压缩直接沿用，[收据](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: 9637e2682d48357bef975a239fa06b5c34360af9
-- api_fallback_checked_utc: 2026-12-08 23:06:51 UTC
+- api_fallback_checked_commit: 52127212feb31cc36edc1aeb1f988c19f0a241d0
+- api_fallback_checked_utc: 2026-12-08 23:11:58 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+source51于2026-12-08 23:11:56 UTC请求existing两库实际partial clone/pull；未见成功完整日志前仍以source50为actual read点及截止，不把请求计作pull。
