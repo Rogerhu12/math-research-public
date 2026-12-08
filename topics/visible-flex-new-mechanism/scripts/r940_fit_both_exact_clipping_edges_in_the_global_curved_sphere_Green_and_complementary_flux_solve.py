@@ -110,6 +110,21 @@ def main():
     else:width=float(cfg['geometry_width'])
     polar.DEL=width
     if not .00012<=width<=.00060:raise ArithmeticError('uncertified smoothing width')
+    if 'recover_width_archive' in cfg:
+        from curved_pressure_exchange import Capture,sample_metrics,window
+        from curved_green_stress import new_price
+        prior=json.loads(member(root/str(cfg['recover_width_archive']),'actual-polar-width-and-whole-prices.json').read_text())
+        if len(prior)!=8 or abs(prior[-1]['width']-width)>1e-16 or len(prior[-1]['closed'])!=2:
+            raise ArithmeticError('incomplete registered nonlinear width sweep')
+        rr=read(root,cfg['extrema_archive'],'jointly-enriched-and-compactly-registered-Q2-world-Green-and-complementary-field.npz')
+        radial=[(k,rr[k]) for k,_ in radial_mesh(True)]
+        ca=Capture(model,cfg['speed_coefficients'])
+        rows,n,waist,tail,summary=make_rows(ca,rr['angles'],radial,3)
+        value=float(new_price(rows,n,waist,tail))
+        np.savez_compressed(out/'restored-last-enriched-scalar-on-the-actual-wider-carrier.npz',J=value,width=width,n=int(n))
+        print('RECOVERED_ONLY_THE_UNSERIALIZED_ENRICHED_WHOLE_SPHERE_PRICE',width,int(n),value,flush=True)
+        print('ENRICHED_REGISTERED_GEOMETRY_FOR_RECOVERED_WIDTH',ca.window.report(d),flush=True)
+        del rows,ca
     items=[];worlds=[]
     for level,nx in enumerate(cfg['angular_intervals']):
         fine=level>0
@@ -122,10 +137,10 @@ def main():
         rows,n,waist,tail,summary=make_rows(geom,ang,radial,3)
         U=fields(rows,n,waist,tail)
         train=parts(rows,*U)
-        resp=dict(geometry_width=width,d=d,n=n,angular=len(ang)-1,training=train,material=summary,
+        resp=dict(geometry_width=width,d=d,n=int(n),angular=len(ang)-1,training=train,material=summary,
                   physical_guard=geom.window.report(d))
         save=out/f'complete-shape-with-the-actual-polar-clipping-edges-fitted-{level}.json'
-        save.write_text(json.dumps(resp,indent=2))
+        save.write_text(json.dumps(resp,indent=2,default=lambda q:q.item()))
         np.savez_compressed(out/f'global-fitted-curved-polar-primal-flux-and-closed-test-{level}.npz',
                             green=U[0],theta=U[1],stream=U[2],test=U[3],width=width,angles=ang,**dict(radial))
         print('TRUE_FITTED_COMPLETE_FAMILY_GREEN_STREAM_AND_PRESSURE',level,width,n,json.dumps(train),flush=True)
@@ -141,7 +156,7 @@ def main():
         np.savez_compressed(out/f'whole-height-exact-material-metric-and-pressure-{level}.npz',**pod,
                             angles=ang,width=width,**dict(radial))
         worlds.append(np.concatenate([rr[-2] for rr in geom.records]))
-        resp.update(pressure=J,trace=tr);save.write_text(json.dumps(resp,indent=2));del X,M,labels,hard,gauge,adj
+        resp.update(pressure=J,trace=tr);save.write_text(json.dumps(resp,indent=2,default=lambda q:q.item()));del X,M,labels,hard,gauge,adj
         del geom,rows
         blind=Fitted(model,cfg['speed_coefficients'],save_stress=True)
         hold,nn,w,tt,hm=make_rows(blind,ang,radial,4)
@@ -149,7 +164,7 @@ def main():
         check=parts(hold,*U)
         resp.update(independent=check,independent_geometry=blind.window.report(d))
         if fine:worlds.append(np.concatenate([rr[-2] for rr in blind.records]))
-        save.write_text(json.dumps(resp,indent=2));del hold,blind
+        save.write_text(json.dumps(resp,indent=2,default=lambda q:q.item()));del hold,blind
         print('INDEPENDENT_FITTED_COMPLETE_POLAR_MATERIAL_CHECK',level,n,json.dumps(check),flush=True)
 
     solve_real_height_trials(items,worlds,width,out)
