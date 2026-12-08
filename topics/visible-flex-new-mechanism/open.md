@@ -20,7 +20,7 @@
 
 ## B global：整球Green与固定第18世界球
 
-[同一细肩、18个真物步与两曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。48041590530/art16160246258九组1724066次实点评价给共同有限d窗[9.28565624,9.28941961]，d9.28786457；第14父另一曲域负焦足未延续到18。两曲域J=.127565/.127633，独立高斯4=.126969，互补误仍1.427/1.489/2.032；原两三角试验=.021785/.020259。新3719d92e联四个完整目标价实际世界步。自由环连续管、真实通量及冻结g仍欠。
+[同一细肩、18个真物步与两曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。48041590530/art16160246258九组1724066次实点评价给共同有限d窗[9.28565624,9.28941961]，d9.28786457；第14父另一曲域负焦足未延续到18。两曲域J=.127565/.127633，独立高斯4=.126969，互补误仍1.427/1.489/2.032；原两三角试验=.021785/.020259。[四个完整压力](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)已返，100列首轮无新增；48046269662查真嵌套通量与网外焦足。自由环连续管、真实通量及冻结g仍欠。
 
 ## C exact jet extension
 

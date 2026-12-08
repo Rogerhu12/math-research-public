@@ -470,3 +470,5 @@
 2026-12-08 11:05 UTC｜root：新完整物理续算两源已保存：保全有限材料组合/所有新点，显式重映射旧南半与腰足，全部新点入焦和两号球；旧基Q证按参数实复用，新基Q须新有向包络，原端点门不松。
 
 2026-12-08 11:05 UTC｜root：全材点真实物理后继已唯一启，仅等48035783889真实末件，原18逆证按真基系数复用，全部新增材点入真焦/非局部球；新增host依根§2，旧PDE/锥/已证基Q不重。
+
+- 2026-12-08 11:10 UTC，全局B。48044080924取得同物四个压力，首轮无接受；原记录保留并续48046269662，见[正文](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)。

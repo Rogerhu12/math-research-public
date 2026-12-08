@@ -152,3 +152,5 @@
 - [2026-12-08：同一实际18的材料坐标全闭盘C²逆已证](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：192bit、892叶、β≤.8722407413，无参数/物形/PDE重算；不冒物理reach/共同g。
 
 - [Three certified sheets over (1,2,3) eliminate all analytic single-valued Gauss Hamiltonians on the actual thick torus](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md).
+
+- [第18完整世界球的四个实际载荷及通量误差集中区](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)。首组100列未接受新物；九层物形局部极值和真正嵌套的全域曲面系统继查。
