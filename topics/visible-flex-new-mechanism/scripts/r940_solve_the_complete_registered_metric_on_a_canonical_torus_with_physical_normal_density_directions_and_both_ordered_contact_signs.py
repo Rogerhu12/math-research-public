@@ -282,7 +282,7 @@ def main():
             allH[j].append([*vals,o.H[1,1],float(abs(res).max()),its,st.min_response,float(np.linalg.norm(cc))])
             if is_end:
                 endpts[j].append(Y[m3:,0])
-                diam[j].append(float(geo.diameter.max()))
+                diam[j].append(cap*float(geo.diameter.max()))
         if (jt+1)%6==0 or jt+1==len(times):
             np.savez_compressed(out/'ongoing-independent-canonical-normal-shape-evaluations.npz',
                                 time=times[:jt+1],geometry=np.array(allgeo),moment=np.array(allmom),invariant=np.array(allH))
