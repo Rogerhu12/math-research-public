@@ -1,0 +1,16 @@
+{
+  "name": "read-H040-fixed-free75-final34-three-existing-convergence-comparisons",
+  "script": "compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.json",
+    "--plan-sha256",
+    "f551fd81cb010474736b750712413d3cf3eb02b0c4f760454b2ee06ffdf954f2",
+    "--expected",
+    "{task}/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
+    "--expected-sha256",
+    "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
+    "--out",
+    "{out}"
+  ]
+}

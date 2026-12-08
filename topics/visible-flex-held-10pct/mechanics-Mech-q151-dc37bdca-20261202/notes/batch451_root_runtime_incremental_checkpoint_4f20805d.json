@@ -1,0 +1,791 @@
+{
+  "schema": "q151 engineering root incremental checkpoint 451",
+  "session": "Mech-q151-4f20805d-20261202",
+  "created_utc": "2026-12-08 02:47:40 UTC",
+  "base_helpers": {
+    "ref": "2cb2906fa3eda33bbc653afcba3bc0811a746e1f",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch335_root_runtime_checkpoint_4f20805d.json",
+    "bytes": 75070,
+    "sha256": "1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b"
+  },
+  "helper_overrides": {
+    "q151_get_source": "async function getGit(path){\n const repo=load(\"q151_repo\"),key=repo+\"\\n\"+path;\n const pending=globalThis.__q151_inflight_gets||(globalThis.__q151_inflight_gets=new Map());\n const counts=globalThis.__q151_get_counts||(globalThis.__q151_get_counts={actual:0,coalesced:0});\n if(pending.has(key)){counts.coalesced++;return await pending.get(key);}\n counts.actual++;\n const promise=(async()=>{const x=await tools.mcp__codex_apps__github_fetch({url:\"https://api.github.com/repos/\"+repo+path});return eval(\"(\"+load(\"q151_api_decode_source\")+\")\")(x);})();\n pending.set(key,promise);\n try{return await promise;}finally{if(pending.get(key)===promise)pending.delete(key);}\n}",
+    "q151_job_steps_checked_source": "async function checkedJobSteps(job_id,observed_utc){\n const r=await tools.mcp__codex_apps__github_fetch_workflow_job_steps({repo_full_name:load(\"q151_repo\"),job_id});\n if(r.isError||!Array.isArray(r.structuredContent?.steps))throw Error(r.structuredContent?.error||JSON.stringify(r.content));\n const steps=r.structuredContent.steps;\n if(!steps.some(x=>x.number===7))throw Error(\"Missing numerical step for \"+job_id);\n store(\"job_\"+job_id+\"_latest\",r);store(\"job_\"+job_id+\"_last_good_utc\",observed_utc);\n return{job_id,observed_utc,steps:steps.filter(x=>[6,7,10,11,12].includes(x.number)).map(x=>({number:x.number,status:x.status,conclusion:x.conclusion}))};\n}"
+  },
+  "previous_increment": {
+    "ref": "aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch450_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 38763,
+    "sha256": "34ff4aeb86cb9fbff5e7d02cb2ca09823c8eff16b4e3d993bd801162fb70c08a",
+    "git_blob": "a4dab461f8f249950f2e8d9e64c44a6f9ecf9812"
+  },
+  "earlier_full_measurements": {
+    "ref": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch448_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 67959,
+    "sha256": "4a8aa7b82959c8b2363963994112abec55ab272b2c737290420cbaf857657609"
+  },
+  "publication_baseline": {
+    "commit": "858aa363366ceb07a7dfff00b3d31efecb8bcd13",
+    "engineering_tree": "828aa30c21b7f021ec8e2be32029440a26778825",
+    "engineering_bytes": 199231143,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.py",
+      "bytes": 12735,
+      "sha256": "7bee13036f734acc99ffb727351964e5e3d29619782659c340a15f0cec52eaf1",
+      "git_blob": "09ff41e8f9f58522aed732e7dbd8c2f38eede7c6"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.json",
+      "bytes": 1642,
+      "sha256": "f551fd81cb010474736b750712413d3cf3eb02b0c4f760454b2ee06ffdf954f2",
+      "git_blob": "a80f5b8cfc558892f303ce9f33c16e2b6f0df99d"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d_job.json",
+      "bytes": 680,
+      "sha256": "23fe9eb7529f694ad997cdd83c1db0e84b8563cab03bfc954b1d14c471fc8c85",
+      "git_blob": "6c8db474eea549de3f3c1d134804d7cabaa0f92e"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
+      "bytes": 14666,
+      "sha256": "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
+      "git_blob": "0b1ba82e9c50305002e5fc6c567cce84f6f8fe85"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.py",
+      "bytes": 9359,
+      "sha256": "26080e6663fb070c4c39c55b39c5b8af1ca45f24eef3ea6ab386a14af13dc647",
+      "git_blob": "c13c0f4f4d2987d880467ebae449058acdff8440"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.json",
+      "bytes": 1704,
+      "sha256": "3a0704ec9d9eb170a098af6f5a78b72f8275d1b5a803d2b52ef959c56a173b48",
+      "git_blob": "fcdd7f4ae27d01f63b46496d6934de2bd32ad644"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d_job.json",
+      "bytes": 479,
+      "sha256": "0b82f701b75d42bbe68efd3f1686487e64781cb2d1701de9a033d465c2965310",
+      "git_blob": "94ae429517bffceba8bb2be92e32e2705e445735"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d.json",
+      "bytes": 2213,
+      "sha256": "4603d9289fb334820e7570c4466e1a05cc8dc6fb78d95e4012d3994c9042bb6a",
+      "git_blob": "3d5dfda983efbb47fffcfac35a74ced867fccdea"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d_job.json",
+      "bytes": 499,
+      "sha256": "af449577220507d109dfb2e4dcad851651032a88bd5e9a1a55bfde21374dcf0a",
+      "git_blob": "464d2edcff70301f63972e5868342f3b28b0200d"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 2186,
+      "sha256": "8a0aeda2353d1436adc21ee33762be12205a1f2189bd83072819f588194f4793",
+      "git_blob": "cb7b505b25d3a45aafc201970945e754b7cbe1a4"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 99883,
+      "sha256": "1224e2bf4528bee4fe1ab8c405d7ca564f3dff822a016313a7de928323beb4bb",
+      "git_blob": "6d3f76f9cb559abf5735cb7bdf6f95bbba6337d2"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 23775,
+      "sha256": "299c5dea9fc3cec43c159c9a1e0ce30a970deb1888a84eba2f6913ad5e8c2cd1",
+      "git_blob": "3a6cca0ef114a912d30c7362815a1795e65c7a20"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 22973,
+      "sha256": "d2537b9556cd5338ff62891c15288791bbfe8a5d00176c00c0ac466adc18dc04",
+      "git_blob": "e22701e707a70f3ca42b201aa68e9b69a1202853"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 20953,
+      "sha256": "0df4cfeb80fdaf1bc5f1bc2b032d82172a429759bcb7a33b2d76f379f635a887",
+      "git_blob": "69d7244f54858ead61ecf4590166014ea299a689"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 5641,
+      "sha256": "4e704463ea397e88bde02213d68386c8c24c2d88b09a94974028b214cf188b4e",
+      "git_blob": "c0dc0c784a2c8146dcf88720ece2f33663be64ba"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch450_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 675,
+      "sha256": "b72017bcdac0b0df75d16957684cad57c5e73f32a41ab1a8a55611b27afa52ea",
+      "git_blob": "9c659bda6bf0999eeab810506aa2f6364b987156"
+    }
+  ],
+  "latest_documents": {
+    "report": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 99883,
+      "sha256": "1224e2bf4528bee4fe1ab8c405d7ca564f3dff822a016313a7de928323beb4bb",
+      "git_blob": "6d3f76f9cb559abf5735cb7bdf6f95bbba6337d2"
+    },
+    "gaps": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 23775,
+      "sha256": "299c5dea9fc3cec43c159c9a1e0ce30a970deb1888a84eba2f6913ad5e8c2cd1",
+      "git_blob": "3a6cca0ef114a912d30c7362815a1795e65c7a20"
+    },
+    "log": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 22973,
+      "sha256": "d2537b9556cd5338ff62891c15288791bbfe8a5d00176c00c0ac466adc18dc04",
+      "git_blob": "e22701e707a70f3ca42b201aa68e9b69a1202853"
+    },
+    "reproduce": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 20953,
+      "sha256": "0df4cfeb80fdaf1bc5f1bc2b032d82172a429759bcb7a33b2d76f379f635a887",
+      "git_blob": "69d7244f54858ead61ecf4590166014ea299a689"
+    },
+    "handoff": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 5641,
+      "sha256": "4e704463ea397e88bde02213d68386c8c24c2d88b09a94974028b214cf188b4e",
+      "git_blob": "c0dc0c784a2c8146dcf88720ece2f33663be64ba"
+    }
+  },
+  "rules": {
+    "last_completed": {
+      "label": "R138",
+      "run_id": 47761635857,
+      "attempt": 35,
+      "job_id": 147148800157,
+      "source": "7ea9545c36a9de02d7f6da17908ba7edac990bf7",
+      "receipt": {
+        "ref": "dfc06d0f932f12f5e8c54e0cfaf2aef73d015437",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47761635857/extension-35-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "73b4a7362ab10ab46244ad229b8dea1b90e8e77f62748b42b3489598eaf851d9",
+        "git_blob": "76293063c0e37ae5934022931ffae74291888aff"
+      },
+      "actual": {
+        "session": "Mech-q151-4f20805d-20261202",
+        "source_sha": "7ea9545c36a9de02d7f6da17908ba7edac990bf7",
+        "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+        "repositories": [
+          {
+            "repository": "Rogerhu12/math-research-public",
+            "read_only": true,
+            "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "71209b02e61bcd634e83f1fd6aedc00cec40ae10",
+            "after": "71209b02e61bcd634e83f1fd6aedc00cec40ae10",
+            "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-08T02:14:42.262747+00:00",
+            "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+            "public_rule_diff_since_clone": ""
+          },
+          {
+            "repository": "Rogerhu12/math-research",
+            "read_only": true,
+            "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "5f942759f9ec55f8d32939e3651ad3d1d639323c",
+            "after": "56bfc6e3cfa9c64d34093f4434e2f25b759cb9f7",
+            "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-08T02:14:47.049905+00:00"
+          }
+        ],
+        "all_pulls_completed": true
+      },
+      "next_actual_pull_before_utc": "2026-12-08T03:14:42.262Z",
+      "next_planned_trigger_utc": "2026-12-08T02:45:00Z",
+      "next_rerun_job_id": 147148800157
+    },
+    "pending": {
+      "label": "R139",
+      "run_id": 47761635857,
+      "previous_job_id": 147148800157,
+      "trigger": {
+        "utc": "2026-12-08 02:44:45 UTC",
+        "previous_job_id": 147148800157,
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "success": true
+          },
+          "isError": false
+        }
+      },
+      "actual_pull_before_utc": "2026-12-08T03:14:42.262Z"
+    }
+  },
+  "scope": {
+    "pending_held_primary_cases": 8,
+    "closed": [
+      "30deg M15 signed barrier",
+      "90deg M17 signed barrier",
+      "H080 soft free270 three sources and common faces",
+      "604-control load figure"
+    ],
+    "no_new_full_fine_cycles": true,
+    "no_fatigue_or_rank_or_M19_auxiliary_or_extra45_or_initial_two_point_five_gate": true
+  },
+  "scientific_limits": [
+    "Neighbour reactions at r about1.77477 are unbalanced iteration values, not new static peaks",
+    "265 degree is local unloading from accepted outgoing270 parent, not whole-cycle return",
+    "604 figure remains unchanged",
+    "No new full fine cycles, fatigue, rank, M19 auxiliary, extra45 or initial0-to2.5 gate",
+    "432/445 twelve-step response remains unstationary; it does not replace the accepted old-field face values or604 sampled-load peaks"
+  ],
+  "active_physical": [
+    {
+      "case": "H040 soft free270",
+      "source": "18f73cfe9148072916eadae6cfd4f37a2f58b614",
+      "run_id": 47937256271,
+      "job_id": 147041178806,
+      "baseline_accepted": 1,
+      "current_uniform_tiles": 759,
+      "uniform_tiles": 2218,
+      "worker": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "observed_utc": "2026-12-08 02:02:37 UTC",
+      "prepare_step_6": "success",
+      "numerical_step_7": "in_progress"
+    },
+    {
+      "case": "H020 soft free295",
+      "source": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+      "run_id": 47945496889,
+      "job_id": 147069936534,
+      "baseline_accepted": 4,
+      "current_uniform_tiles": 192,
+      "uniform_tiles": 2218,
+      "worker": "contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+      "observed_utc": "2026-12-08 02:02:37 UTC",
+      "prepare_step_6": "success",
+      "numerical_step_7": "in_progress"
+    },
+    {
+      "case": "H080 fixed free50",
+      "source": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+      "run_id": 47945496889,
+      "job_id": 147069936602,
+      "baseline_accepted": 13,
+      "current_uniform_tiles": 2175,
+      "uniform_tiles": 2218,
+      "worker": "contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
+      "observed_utc": "2026-12-08 02:02:37 UTC",
+      "prepare_step_6": "success",
+      "numerical_step_7": "in_progress"
+    },
+    {
+      "case": "H080 soft free265",
+      "source": "04000b7ebd7cce60b33692348c87b9b677691574",
+      "run_id": 47949211849,
+      "job_id": 147082632152,
+      "worker": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "baseline": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/actual_H080_soft_free_265_current_field_sources_and_trial_progress.json",
+        "bytes": 16240,
+        "sha256": "607b7e8dcad790635cbc3a90ac6901c49a3b6f9526da2304efb6baa9c0738321",
+        "git_blob": "ce6935480e2c65e809363912fb396734d9f40da5",
+        "ref": "ab123bcb3bf62b284c897526260e2738b2145af6"
+      },
+      "current_uniform_tiles": 3616,
+      "uniform_tiles": 4436,
+      "primary": "g5t4096",
+      "tile_rings": 2,
+      "prepare_step_6": "success",
+      "numerical_step_7": "in_progress",
+      "observed_utc": "2026-12-08 02:02:37 UTC"
+    },
+    {
+      "case": "H080 soft free275",
+      "source": "04000b7ebd7cce60b33692348c87b9b677691574",
+      "run_id": 47949211849,
+      "job_id": 147082632315,
+      "worker": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "baseline": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+        "bytes": 16183,
+        "sha256": "a948e4a3b8d1a64f03aa1fcbe48c661b3b06a37e74fc8a31a334b3a306877185",
+        "git_blob": "427fb8e2b55d1a1d16bfab20721615db8297836d",
+        "ref": "ab123bcb3bf62b284c897526260e2738b2145af6"
+      },
+      "current_uniform_tiles": 1184,
+      "uniform_tiles": 4436,
+      "primary": "g5t4096",
+      "tile_rings": 2,
+      "prepare_step_6": "success",
+      "numerical_step_7": "in_progress",
+      "observed_utc": "2026-12-08 02:02:37 UTC"
+    },
+    {
+      "case": "H080 fixed sync return310",
+      "run_id": 47967771270,
+      "job_id": 147145854972,
+      "source": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+      "numerical_step_7": "in_progress",
+      "observed_utc": "2026-12-08 02:12:09 UTC"
+    }
+  ],
+  "actual448": {
+    "run_id": 47967771270,
+    "source": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+    "jobs": {
+      "H040_fixed_free75_read": 147145854933,
+      "H060_fixed_free80": 147145854943,
+      "H080_fixed_sync310": 147145854972
+    },
+    "checked_utc": "2026-12-08 02:04:50 UTC"
+  },
+  "next_pure_reader_plans": {
+    "H080_soft_sync90": {
+      "producer": [
+        "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+        "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75"
+      ],
+      "readers": [
+        [
+          "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+          "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+        ],
+        [
+          "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+          "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+        ]
+      ],
+      "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+      "physical_request": [
+        "parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d.json",
+        "faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a"
+      ],
+      "physical_job": [
+        "parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d_job.json",
+        "0d0a0b41805e1c967c2626e25e5f08bdd5e89c09b5f86cb4e3a112a2019ab8a8"
+      ],
+      "expected_execution": [
+        47958708220,
+        147115268254,
+        "4b963df5b45aa191fe578bd76cbdfa8a6e7c82df"
+      ],
+      "archive": null,
+      "note": "446 failed before any newly verified accepted step; retain432/445 until exact model reconstruction."
+    },
+    "H040_soft_free270": {
+      "producer": [
+        "scripts/contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+        "184a1ac6161fd9bc39219b08fdd496f4e2269482cf46dccfe111ab4040f40f75"
+      ],
+      "readers": [
+        [
+          "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+          "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+        ],
+        [
+          "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+          "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+        ]
+      ],
+      "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+      "physical_request": [
+        "parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d.json",
+        "312d14728a120ed6818eac5ab7ab3277dc05d423b0c0cb771919118a4f9e6455"
+      ],
+      "physical_job": [
+        "parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d_job.json",
+        "4b14a7c4d85e16677e646a49c53a468b25f4379469d7a10c14fef4dd5ecb57a9"
+      ],
+      "expected_execution": [
+        47937256271,
+        147041178806,
+        "18f73cfe9148072916eadae6cfd4f37a2f58b614"
+      ],
+      "archive": null
+    },
+    "H060_fixed_free80": {
+      "run_id": 47967771270,
+      "job_id": 147145854943,
+      "source_commit": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+      "producer": [
+        "scripts/contact_H060_fixed_free80_restore_the_committed_8192_pointer_with_its_paired_archive_4f20805d.py",
+        "889c5e7f8d07a06ff9ec1486ae78c518c326b843720f798cf3dd88a7b9142322"
+      ],
+      "producer_request": [
+        "parameters/contact_H060_fixed_free80_continue_independent_sources_at_the_accepted_8192_field_4f20805d.json",
+        "8a16b74bb58de0cd6d339eb9104f8332fcf60aa8bec607a682e16f6b511a20ba"
+      ],
+      "producer_job": [
+        "parameters/contact_H060_fixed_free80_continue_independent_sources_at_the_accepted_8192_field_4f20805d_job.json",
+        "f0b6bd4202002759545429310798a6080a8e30ec2e667a697ada8a0d7817eebe"
+      ],
+      "earlier_reader": [
+        "scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+        "9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650"
+      ],
+      "archive": null
+    },
+    "H080_fixed_sync310": {
+      "expected_execution": [
+        47967771270,
+        147145854972,
+        "10dc568f5f8e3d37cfcf138b37355ecabe0bdead"
+      ],
+      "archive": null,
+      "physical_request": [
+        "parameters/contact_H080_fixed_sync_return310_continue_four_accepted_steps_and_1997_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+        "2c1dc942e59412f39649633fb8caaa7187e73dadecb2553e26583d9925672efa"
+      ],
+      "physical_job": [
+        "parameters/contact_H080_fixed_sync_return310_continue_four_accepted_steps_and_1997_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+        "e8e5dfd1887bdb00d4ff78b52e96313c77299acde48bc3201441200b10be9f61"
+      ],
+      "previous_receipt": [
+        "results/runs/47965379183/extension-1-read-H080-fixed-sync-return310-435-field-and-three-column-search/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+        "bebb52074884eaf388340f584c2ce0580d7c4d9fa5fe8aefbeed87fbd6dad5a4"
+      ],
+      "producer": [
+        "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+        "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+      ],
+      "physical_reader": [
+        "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+        "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+      ],
+      "compact_reader": [
+        "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+        "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+      ]
+    }
+  },
+  "completed448_H4": {
+    "receipt": {
+      "ref": "877504a4999b6f36a8ca120ed2db9c7594b6dd4b",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/output/current_H040_free75_total_gradient_field_and_search.json",
+      "bytes": 29217,
+      "sha256": "50808ec10da8034ff5c34a7d225c3ed9051099c9912a4ef679a9762c3912170b",
+      "git_blob": "0521e490dcb113d3a758d4d3991b5eb8a2b51801"
+    },
+    "source": "Physical441 accepted34; pure448 no new integration.",
+    "comparisons": {
+      "source_max_percent": 0.00006960266171312115,
+      "face_grid_max_percent": 0.31404533319661426,
+      "adjacent_inner_peak_percent": 0.00007107005214120583,
+      "all_three_pass": true,
+      "arithmetic": "independent JS executed; Python451 replay pending"
+    },
+    "expected": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
+      "bytes": 14666,
+      "sha256": "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
+      "git_blob": "0b1ba82e9c50305002e5fc6c567cce84f6f8fe85"
+    }
+  },
+  "failed448_H6": {
+    "run_id": 47967771270,
+    "job_id": 147145854943,
+    "source": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+    "failure_utc": "2026-12-08T02:11:13Z",
+    "error": "HTTP404 while recovering original145-state parent archive15670344876 before new material work",
+    "archive_id": 16125619413,
+    "archive_bytes": 6388990,
+    "archive_sha256": "491deea9d9ca0137da3f1450874dc14b28da76ebbb1e2a92b3c514e5232c4547",
+    "authoritative_current_archive": {
+      "run_id": 47914206687,
+      "job_id": 146959627476,
+      "source_commit": "c80d46380b2a0b19d3800e6a66326ec8d31bc46a",
+      "archive_id": 16123084372,
+      "archive_name": "q151-extension-47914206687-1-H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles",
+      "archive_bytes": 6391056,
+      "archive_sha256": "9422a52f5f996f295d2d3785c17cfbe8d0f1efd2c21463c96986f5cc42a91967"
+    },
+    "current_source_cursor": [
+      {
+        "rule": "g5t4096",
+        "done": 3040,
+        "total": 4436,
+        "record": {
+          "bytes": 36590,
+          "sha256": "6d9541e89472229d86cdfeb5632dc730106cde8ade9b29fadf871bfa13a1f7e1"
+        }
+      }
+    ],
+    "original_parent": {
+      "run_id": 46979218720,
+      "job_id": 143816586122,
+      "source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "archive_id": 15670344876,
+      "archive_bytes": 1337051,
+      "archive_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "cycle": {
+        "bytes": 564003,
+        "sha256": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888"
+      },
+      "states": {
+        "bytes": 876385,
+        "sha256": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d"
+      }
+    },
+    "recovery": "Locate exact retained original members;129-state ancestor is not a replacement; do not weaken original raw/state identity"
+  },
+  "capacity_source": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_archived_run_manifests_4f20805d.py",
+    "bytes": 88540,
+    "sha256": "caaf87da1450844f08b4c9bcb5869126fed038c7678f663debb94d31de53443e",
+    "git_blob": "3b247696c8b25660658e36620ab2883655f71389"
+  },
+  "capacity_recovery_proof": {
+    "run": 47965379183,
+    "job": 147137870406,
+    "source": "9100747d01d40fadc4b83288c7e5270352b5a05a",
+    "actual": {
+      "restored_original_manifest_bodies": 1246,
+      "restored_old_output_records": 2963,
+      "restored_retired_held_point_spectra": 73,
+      "restored_completed_contact_details": 26,
+      "restored_prior_phase_summaries": 49,
+      "restored_prior_numerical_cache_and_accepted_point_records": 1467,
+      "restored_original_history_import_and_boundary_replay_records": 25,
+      "restored_original_held_ritz_summaries": 57,
+      "restored_original_fold_block_indexes": 119,
+      "restored_original_coarse_readbacks": 32,
+      "restored_original_relative_links": 1108,
+      "restored_original_progress_bodies": 651,
+      "restored_bookkeeping_catalogs": 20,
+      "verified_registered_bodies": 7817,
+      "immutable_donors_needed": 526,
+      "immutable_donors_fetched": 15,
+      "numerical_recomputations": 0
+    }
+  },
+  "actual28_recovery": {
+    "run_id": 47969790894,
+    "job_id": 147152749042,
+    "source_commit": "aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a",
+    "observed_utc": "2026-12-08T02:24:19.3120886Z {",
+    "restored_original_manifest_bodies": 1251,
+    "restored_old_output_records": 2963,
+    "restored_retired_held_point_spectra": 73,
+    "restored_completed_contact_details": 26,
+    "restored_prior_phase_summaries": 49,
+    "restored_prior_numerical_cache_and_accepted_point_records": 1467,
+    "restored_original_history_import_and_boundary_replay_records": 25,
+    "restored_original_held_ritz_summaries": 57,
+    "restored_original_fold_block_indexes": 119,
+    "restored_original_coarse_readbacks": 32,
+    "restored_original_relative_links": 1108,
+    "restored_original_progress_bodies": 651,
+    "restored_bookkeeping_catalogs": 28,
+    "verified_registered_bodies": 7822,
+    "immutable_donors_needed": 531,
+    "immutable_donors_fetched": 20,
+    "numerical_recomputations": 0
+  },
+  "low_call_monitor_plan": {
+    "status": "supported typed run-jobs grouped by known run_id",
+    "physical_run_ids": [
+      47937256271,
+      47945496889,
+      47949211849,
+      47967771270
+    ],
+    "completed_source_runs": [
+      47914206687,
+      47917888063,
+      47958708220
+    ],
+    "no_unsupported_endpoint_retry": true,
+    "last_old_physical_poll": "2026-12-08 02:02:37 UTC",
+    "last448_checked": "2026-12-08 02:04:50 UTC",
+    "next_rules_check": "R139 after02:49 UTC",
+    "pure451_run_id": null
+  },
+  "next_actions": [
+    "Publish451 and read its three real outputs; do not rerun physical H4 fixed/free75.",
+    "Read R139 actual dual pulls before03:14:42.262 UTC and inspect README differences only if changed.",
+    "H6: inventory original145 NPZ in434/448/378; prepare separate truthful current4197-field postprocess from signed cycle, retaining original W/A/H0/operator and4096 owner, without falsely certifying unneeded145 arrays.",
+    "H8 soft/sync90: original i12/1979 tiles are verified; exact matrix capture blocked by639 face used for material windows and contaminated temporary module paths. Resolve signed original data and isolated process; do not allow new integration or weaken four hashes.",
+    "Read440/441/442/448 completions by known run; use actual archives and existing pure readers.",
+    "Preserve seven remaining physical convergence gates and H8soft/free265/275, accepted30M15/90M17,604 MAIN435 PNG; no full fine cycles or new auxiliary gates."
+  ],
+  "completed439": {
+    "run_id": 47929301429,
+    "job_id": 147013192377,
+    "source_commit": "1256228ff0ef0bd5dffff5566b4d5afb287d76b3",
+    "archive": {
+      "run_id": 47929301429,
+      "job_id": 147013192377,
+      "source_commit": "1256228ff0ef0bd5dffff5566b4d5afb287d76b3",
+      "archive_id": 16128219213,
+      "archive_name": "q151-extension-47929301429-1-H040-fixed-sync-return105-from-13-accepted-steps-and-1135-tiles",
+      "archive_bytes": 2751523,
+      "archive_sha256": "1321abe7cae61b5bd281a45925f1fc2f59c56c1d9357836c9faf7fb0560e6657"
+    },
+    "stop": "2026-12-08T02:37:07 UTC; TimeoutError: Accepted penalty field and gradient saved",
+    "new_state": "await actual451 pure reader"
+  },
+  "actual450": {
+    "run_id": 47969790894,
+    "job_id": 147152749042,
+    "source_commit": "aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a",
+    "receipt": {
+      "ref": "858aa363366ceb07a7dfff00b3d31efecb8bcd13",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47969790894/extension-1-read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration/output/H080_signed_i12_direction_and_projected_shell_model_preflight.json",
+      "bytes": 10378,
+      "sha256": "07f4d8b1e533b11c491c53959b5637b499d0b0fc3559b1827995289d610c771b",
+      "git_blob": "e92c5295fb8f89a380a5e75fb244e94f600885a6"
+    },
+    "archive": {
+      "id": 16127843322,
+      "name": "q151-extension-47969790894-1-read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
+      "size_in_bytes": 7096,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16127843322",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16127843322/zip",
+      "expired": false,
+      "created_at": "2026-12-08T02:38:26Z",
+      "expires_at": "2026-12-13T02:38:25Z",
+      "updated_at": "2026-12-08T02:38:26Z",
+      "digest": "sha256:48fc85e289120b3205e8433c032a871f325bc86d8572c5bfc45e781fb98b6f3d",
+      "workflow_run": {
+        "id": 47969790894,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a"
+      }
+    },
+    "direction_and_1979_tiles_verified": true,
+    "frame_runs": {
+      "432": {
+        "status": "blocked",
+        "error": "Blocked",
+        "reason": "contact_F15_held_face_peaks_4f20805d.py::read_level"
+      },
+      "446": {
+        "status": "blocked",
+        "error": "FileNotFoundError",
+        "reason": "[Errno 2] No such file or directory: '/tmp/q151-h080-compliant-path-9zujm_19/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_ritz.py'"
+      }
+    },
+    "profiles": [],
+    "exact_old_projection_recovered": false,
+    "no_new_integrations": true
+  },
+  "prepared451": {
+    "master": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 2186,
+      "sha256": "8a0aeda2353d1436adc21ee33762be12205a1f2189bd83072819f588194f4793",
+      "git_blob": "cb7b505b25d3a45aafc201970945e754b7cbe1a4"
+    },
+    "H4_arithmetic": {
+      "script": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.py",
+        "bytes": 12735,
+        "sha256": "7bee13036f734acc99ffb727351964e5e3d29619782659c340a15f0cec52eaf1",
+        "git_blob": "09ff41e8f9f58522aed732e7dbd8c2f38eede7c6"
+      },
+      "plan": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.json",
+        "bytes": 1642,
+        "sha256": "f551fd81cb010474736b750712413d3cf3eb02b0c4f760454b2ee06ffdf954f2",
+        "git_blob": "a80f5b8cfc558892f303ce9f33c16e2b6f0df99d"
+      },
+      "job": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d_job.json",
+        "bytes": 680,
+        "sha256": "23fe9eb7529f694ad997cdd83c1db0e84b8563cab03bfc954b1d14c471fc8c85",
+        "git_blob": "6c8db474eea549de3f3c1d134804d7cabaa0f92e"
+      },
+      "expected": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
+        "bytes": 14666,
+        "sha256": "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
+        "git_blob": "0b1ba82e9c50305002e5fc6c567cce84f6f8fe85"
+      },
+      "runtime": "pending"
+    },
+    "H6_inventory": {
+      "script": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.py",
+        "bytes": 9359,
+        "sha256": "26080e6663fb070c4c39c55b39c5b8af1ca45f24eef3ea6ab386a14af13dc647",
+        "git_blob": "c13c0f4f4d2987d880467ebae449058acdff8440"
+      },
+      "plan": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.json",
+        "bytes": 1704,
+        "sha256": "3a0704ec9d9eb170a098af6f5a78b72f8275d1b5a803d2b52ef959c56a173b48",
+        "git_blob": "fcdd7f4ae27d01f63b46496d6934de2bd32ad644"
+      },
+      "job": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d_job.json",
+        "bytes": 479,
+        "sha256": "0b82f701b75d42bbe68efd3f1686487e64781cb2d1701de9a033d465c2965310",
+        "git_blob": "94ae429517bffceba8bb2be92e32e2705e445735"
+      },
+      "native": {
+        "archive_id": 15670344876,
+        "archive_bytes": 1337051,
+        "archive_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+        "states_bytes": 876385,
+        "states_sha256": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d",
+        "cycle_bytes": 564003,
+        "cycle_sha256": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888",
+        "cycle_git_blob": "01c51db7231cae922d9a84bf112f753d18a8a567",
+        "original_publication": "4d45332c954e218e974cfbd2728b4686ece36072",
+        "status": "original artifact expired and no exact Git NPZ path; three donor inventory pending"
+      },
+      "runtime": "pending"
+    },
+    "H4_return105": {
+      "script": {
+        "ref": "d55fc50ddfbc378d604e223346b1d7d6e5a34e35",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py",
+        "bytes": 4783,
+        "sha256": "538c9a8b6981ffbb101b9658b627649edecbdf595cae4288a69937c16491fba2",
+        "git_blob": "971f604476f9787952cc2eeb2348a334b6d51f90"
+      },
+      "plan": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d.json",
+        "bytes": 2213,
+        "sha256": "4603d9289fb334820e7570c4466e1a05cc8dc6fb78d95e4012d3994c9042bb6a",
+        "git_blob": "3d5dfda983efbb47fffcfac35a74ced867fccdea"
+      },
+      "job": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d_job.json",
+        "bytes": 499,
+        "sha256": "af449577220507d109dfb2e4dcad851651032a88bd5e9a1a55bfde21374dcf0a",
+        "git_blob": "464d2edcff70301f63972e5868342f3b28b0200d"
+      },
+      "runtime": "pending"
+    }
+  }
+}

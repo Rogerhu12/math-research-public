@@ -1,17 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "450: authenticate the original H080 soft/sync90 i12 direction and1979-tile cursor, then capture frozen matrices before any new source integration and try bounded exact model reconstruction. No new equilibrium or physical trial is requested.",
+  "purpose": "451: reproduce the three existing H040 fixed/free75 convergence comparisons using signed small results; inventory three existing H060 donor archives for exact native states; read the completed439 H040 return105 archive. No new physical integration or equilibrium solve.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
-      "script": "read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.py",
+      "name": "read-H040-fixed-free75-final34-three-existing-convergence-comparisons",
+      "script": "compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.json",
+        "{task}/parameters/compare_H040_fixed_free75_final34_positive_sources_and_adjacent_inner_face_4f20805d.json",
         "--plan-sha256",
-        "70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa",
-        "--cache",
-        "{cache}",
+        "f551fd81cb010474736b750712413d3cf3eb02b0c4f760454b2ee06ffdf954f2",
+        "--expected",
+        "{task}/results/source_receipts/H040_fixed_free75_final34_three_existing_comparisons_expected_4f20805d.json",
+        "--expected-sha256",
+        "989e2187925ecf804f27712d240ff8e21dc84b870df0d63e6dd6128dc07738d9",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H060-native-145-state-members-in-three-signed-paired-work-archives",
+      "script": "read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.json",
+        "--plan-sha256",
+        "3a0704ec9d9eb170a098af6f5a78b72f8275d1b5a803d2b52ef959c56a173b48",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H040-fixed-sync-return105-439-field-and-current-material-trial",
+      "script": "read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d.json",
+        "--plan-sha256",
+        "4603d9289fb334820e7570c4466e1a05cc8dc6fb78d95e4012d3994c9042bb6a",
         "--grid-dir",
         "{grid}",
         "--out",

@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-native-145-state-members-in-three-signed-paired-work-archives",
+  "script": "read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_native_145_state_members_in_three_signed_paired_work_archives_4f20805d.json",
+    "--plan-sha256",
+    "3a0704ec9d9eb170a098af6f5a78b72f8275d1b5a803d2b52ef959c56a173b48",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

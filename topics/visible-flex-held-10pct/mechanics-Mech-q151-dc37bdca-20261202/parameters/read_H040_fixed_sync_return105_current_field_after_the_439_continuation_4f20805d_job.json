@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-sync-return105-439-field-and-current-material-trial",
+  "script": "read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_current_field_after_the_439_continuation_4f20805d.json",
+    "--plan-sha256",
+    "4603d9289fb334820e7570c4466e1a05cc8dc6fb78d95e4012d3994c9042bb6a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

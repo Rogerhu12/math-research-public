@@ -1,0 +1,38 @@
+{
+  "audit": [
+    "results/contact_fixed_free_resume_archive_audit_v2_4f20805d.json",
+    "779721cb613e47a019f58730adfc7d2e816636ed0ece254ef09197b643e32926"
+  ],
+  "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+  "cycle_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/output/cycle.json",
+  "cycle_git_blob": "01c51db7231cae922d9a84bf112f753d18a8a567",
+  "donors": [
+    {
+      "run_id": 47914206687,
+      "job_id": 146959627476,
+      "source_commit": "c80d46380b2a0b19d3800e6a66326ec8d31bc46a",
+      "archive_id": 16123084372,
+      "archive_name": "q151-extension-47914206687-1-H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles",
+      "archive_bytes": 6391056,
+      "archive_sha256": "9422a52f5f996f295d2d3785c17cfbe8d0f1efd2c21463c96986f5cc42a91967"
+    },
+    {
+      "run_id": 47967771270,
+      "job_id": 147145854943,
+      "source_commit": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+      "archive_id": 16125619413,
+      "archive_name": "q151-extension-47967771270-1-H060-fixed-free80-accepted-8192-field-and-unfinished-independent-sources",
+      "archive_bytes": 6388990,
+      "archive_sha256": "491deea9d9ca0137da3f1450874dc14b28da76ebbb1e2a92b3c514e5232c4547"
+    },
+    {
+      "run_id": 47850693856,
+      "job_id": 146738386057,
+      "source_commit": "26f1050e4fc2296d556c5839537e9b0180adf65f",
+      "archive_id": 16098041805,
+      "archive_name": "q151-extension-47850693856-1-H060-fixed-free80-measure-small-8192-work-from-three-complete-trials",
+      "archive_bytes": 6217059,
+      "archive_sha256": "0ae667b12b824f36a3efbe18ab0ce2f4198bb119219fa64c071a2af3d76bd458"
+    }
+  ]
+}
