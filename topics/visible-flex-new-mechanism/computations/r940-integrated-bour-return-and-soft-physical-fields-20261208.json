@@ -1,5 +1,5 @@
 {
-  "entry": "whole_tensor_direction.py",
+  "entry": "normal_characteristics.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -253,56 +253,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
       "f47721c116aaff0b549d057c6b46f6fdf007204a"
     ],
-    "real_chart.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_and_differentiate_the_exact_physical_tangent_gram_at_the_actual_inverse_harmonic_material_points.py",
-      "07e6fa3db4255b24bdd638a78f57c60254ced0fa"
-    ],
-    "density_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
-      "b68ce20b5050eb24648707812c57247701f106ab"
-    ],
-    "real_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_physical_tangent_and_inverse_chart_differentials_to_every_normal_coefficient_of_the_registered_torus.py",
-      "747298635b5aa62a56a9746e251f9e7c902fdde4"
-    ],
-    "tensor_load.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_both_registered_torus_shear_components_and_its_full_physical_area_back_to_all_world_shape_coefficients.py",
-      "54ec28b871c4b03032466b215a630d6b8e677297"
-    ],
-    "tensor_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_log_area_and_two_shear_differentials_of_the_registered_three_gram_entries_on_a_moving_torus.py",
-      "5a135464a9342aa5fd51a33d747c04ee6e8d4737"
-    ],
-    "full_gn.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_use_the_complete_physical_log_density_jacobian_in_a_constrained_joint_normal_step_with_a_fully_free_common_target.py",
-      "cda28ad0a74baf949cfaeee3c9bf67b9b74faab0"
-    ],
-    "whole_tensor_direction.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_optimize_all_three_registered_physical_metric_components_with_a_free_initial_torus_and_one_common_positive_tensor.py",
-      "473507372e6273bd1a119ccba56342e5a61bed98"
+    "normal_characteristics.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_check_shared_asymptotic_directions_in_the_harmonic_charts_of_the_complete_thick_isoperiodic_quartic_torus.py",
+      "8c9c59a08306deca76d479a785001d1ff305f3ec"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Move all actual registered Gram components, including both shears, with a free initial world and diameter",
+  "subject": "Price the joint normal-density symbol on the actual common-harmonic-class torus including endpoint translations",
   "additional_previous": [
     [
       16179384245,
       "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
-    ],
-    [
-      16180504519,
-      "9e877eb66b776962bb16bd84299188664e1727f862ec1a876dbf968515300781"
-    ],
-    [
-      16184997326,
-      "1a7571a2bb81c99812c7addb0562f512abe6b2aa4d5a7e391f7211e466337073"
-    ],
-    [
-      16186954080,
-      "0c1d3d28c4bc2996dea100bb85bd58e187b1ac749ff09184d40fe69d50764d08"
     ]
   ],
   "restore_members": [
@@ -312,8 +276,6 @@
     "true-period-projected-normal-world-density-controls.npz",
     "true-period-projected-normal-density-and-independent-physical-audit.json",
     "exchanged-time-physical-normal-density-coefficients.npz",
-    "time-exchanged-true-density-and-all-physical-gates.json",
-    "whole-free-initial-density-and-physical-coefficients.npz",
-    "actual-complete-time-canonical-density-fields-and-common-center.npz"
+    "time-exchanged-true-density-and-all-physical-gates.json"
   ]
 }
