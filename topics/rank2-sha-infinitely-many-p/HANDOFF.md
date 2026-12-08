@@ -27,3 +27,9 @@
 在同一算术张量规范下逐处证明复共轭由有理正规化子控制，完整旧六个评值留下固定非零代数相位，p 与无穷两端严格相消。原分裂中央值比的指定估值因此等于单个原周期比估值的两倍；权二普通参考的真实因子为 1−α^−1，故在固定正密度素数类上为单位。[完整证明](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)。
 
 实际同步：2026-12-08 07:24:11 UTC，Actions run 48010286279 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **efd9fadbf8503d84ac901a256c6b964212795c36**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1387：完整立方包的统一四零点界及通常五、七主部有限
+
+固定 7 处三个真正 Euler 因子全等，原整 Katz 级数与已认证的六、十二阶值给闭圆盘上的 Weierstrass 次数界：任一非零完整三行代数组合在全部正六倍权至多四零点，两秩二行的组合至多二零点。同时核完小素数全部局部条件，证明 D 的通常 5、7 主部及 D′ 的通常 7 主部有限。[完整证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
+
+实际同步：2026-12-08 07:24:15 UTC，Actions run 48010286279 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **338dcf27b55360381f1f5a6654a459b34ac35b81**；相对前次已读提交，根 README 与本课题 README diff 均为空。

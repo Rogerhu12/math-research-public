@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1387（完整立方包的统一四零点界及通常五、七主部有限）**。固定 7 处三个真正 Euler 因子全等，原整 Katz 级数与已认证的六、十二阶值给闭圆盘上的 Weierstrass 次数界：任一非零完整三行代数组合在全部正六倍权至多四零点，两秩二行的组合至多二零点。同时核完小素数全部局部条件，证明 D 的通常 5、7 主部及 D′ 的通常 7 主部有限。[完整证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
+
 - **R1385（原分裂环面周期比值的正规化子相位与普通参考单位）**。在同一算术张量规范下逐处证明复共轭由有理正规化子控制，完整旧六个评值留下固定非零代数相位，p 与无穷两端严格相消。原分裂中央值比的指定估值因此等于单个原周期比估值的两倍；权二普通参考的真实因子为 1−α^−1，故在固定正密度素数类上为单位。[完整证明](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)。
 
 - **R1384（两条原驯权二值比值的无界代数次数及定量例外集）**。在共同 360 层和 F=Q(√−3,∛15) 中严格同步两行共轭，用固定 13 插值的非恒定比值构造非零有理行列式。对每个固定 r，p≤X 的惰素除 O_r((1+log log X)^2) 个外，两原值均非零且其比值在 F(μ_(p+1)) 中次数大于 r；此结论仍不控制原 p 素位深度。[完整证明](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
