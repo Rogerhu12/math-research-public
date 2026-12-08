@@ -57,3 +57,5 @@
 - [Complete R1418 Gauss-area cold sources and actual-world checks](notes/2026-12-08-gauss-area-whole-dirichlet-calibrations.md): exact old-spindle calibration, full slow-waist return and nonzero-residual Cartesian integration check; the unknown whole cap remains open.
 
 - [R1420 — Recover the entire radial metric from the area potential](results/R1420-recovering-the-radial-metric-from-the-positive-disk-area-potential.md): the nonumbilical positive disk has a nonzero normalized metric column on every ring through its pole; exact scalar elimination leaves the full angular equation and all true boundary/pole conditions. Complete finite cold checks remain failures on the unknown slow cap.
+
+- [R1421 — Explicit finite bending of a nonconstant positive-curvature disk](results/R1421-an-explicit-finite-bending-of-a-nonconstant-positive-disk.md): one exact g with analytic Cartesian cap family, full shape/rim jets, embeddedness, Δ=.21119046875 and CΔ>2 by integer checks. The material/image consequences for a full closed extension are conditional; no closed continuation is supplied.
