@@ -1,0 +1,47 @@
+name: Full physical return around the exact Bour collar
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-closed-bour-positive-collar-and-full-round-return-20261208.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { source: directed, folder: proof }
+          - { source: world, folder: world }
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/computations/r940-closed-bour-positive-collar-and-full-round-return-20261208.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the selected physical source
+        run: |
+          set -euo pipefail
+          sha=$(jq -r --arg target "${{ matrix.source }}" '.source_blobs[$target]' 'topics/visible-flex-new-mechanism/computations/r940-closed-bour-positive-collar-and-full-round-return-20261208.json')
+          gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$sha" --jq .content | base64 -d > compute.py
+          test "$(git hash-object compute.py)" = "$sha"
+      - name: Evaluate the complete domain
+        run: |
+          python -m pip install numpy scipy python-flint
+          python -u compute.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exact-Bour-ribbon-full-torus-${{ matrix.source }}
+          path: ${{ matrix.folder }}/
+          if-no-files-found: warn
