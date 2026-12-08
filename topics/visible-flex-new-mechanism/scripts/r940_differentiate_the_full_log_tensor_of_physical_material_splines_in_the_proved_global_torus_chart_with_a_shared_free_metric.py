@@ -85,12 +85,12 @@ class JetTensor:
         x=np.zeros(self.nvars);co,_=self.parts(x)
         if kind=='curvature':
             i=int(ids[0]);a,b=axis
-            B=[self.B[j][i].toarray()[0] for j in range(6)]
+            B=[self.B[j][i:i+1].toarray()[0] for j in range(6)]
             rows=np.stack([B[0],B[1],B[2],a*a*B[3]+2*a*b*B[4]+b*b*B[5]])
             target=np.array([0.,0.,0.,1.])
         else:
             i,j=map(int,ids)
-            rows=np.stack([self.B[0][i].toarray()[0],self.B[0][j].toarray()[0]])
+            rows=np.stack([self.B[0][i:i+1].toarray()[0],self.B[0][j:j+1].toarray()[0]])
             target=np.array([.5,-.5])
         norms=np.linalg.norm(rows,axis=1);rows=rows/np.maximum(norms[:,None],1e-14)
         weights=rows.T@np.linalg.lstsq(rows@rows.T,target/np.maximum(norms,1e-14),rcond=1e-9)[0]

@@ -102,6 +102,34 @@ def sine_jets(m,z,coef):
     return value,J,np.einsum('pabm,mj->pabj',raw,coef,optimize=True)
 
 
+def shear_two(z,t,pars):
+    """The literal Hessian of both shears in the original complete material clock."""
+    Q,f,g=pars
+    U=z@Q.T
+    J=np.broadcast_to(Q.T,(len(z),2,2)).copy().astype(float)
+    H=np.zeros((len(z),2,2,2))
+    for j,c in enumerate((f,g)):
+        k=1-j;angle=2*np.pi*U[:,k];ca=np.cos(angle);sa=np.sin(angle)
+        val=c[0]+c[1]*ca+c[2]*sa
+        d=2*np.pi*(-c[1]*sa+c[2]*ca)
+        dd=-(2*np.pi)**2*(c[1]*ca+c[2]*sa)
+        Jk=J[:,:,k].copy()
+        H[:,:,:,j]+=float(t)*(H[:,:,:,k]*d[:,None,None]+np.einsum('pi,pj,p->pij',Jk,Jk,dd))
+        J[:,:,j]+=float(t)*d[:,None]*Jk
+        U[:,j]+=float(t)*val
+    out=np.linalg.inv(Q).T
+    y=(U@out)%1.;jac=J@out;h=H@out
+    old,oldjac=family.transport(z,t,*pars)
+    if max(abs(family.wrap(y-old)).max(),abs(jac-oldjac).max())>1e-12:
+        raise ArithmeticError('the exact second shear failed the independent first-jet oracle')
+    return y,jac,h
+
+
+def inverse_jets(jac,h):
+    inv=np.linalg.inv(jac)
+    return inv,-np.einsum('pib,pjc,pbck,pka->pija',inv,inv,h,inv,optimize=True)
+
+
 def registered_six(model,t,z,W,T):
     from numpy.linalg import inv, solve
     f=model.first;v=z.copy()
@@ -120,17 +148,30 @@ def registered_six(model,t,z,W,T):
         v=y
     c=family.ph.linear(f.m.co,t)
     org=family.ph.linear(f.m.origins,t)
-    pp,_,_=family.chart.invert(c,v+org)
+    # The inherited material movie composes the original two shears at t,
+    # their inverse at a*t, and a physically selected global phase translation.
+    # Reconstruct the very same raw parameters used by Restore.at.
+    at=float(t)*float(f.prior['shear_amplitude'])
+    offset=float(t)*f.prior['translation']
+    source=phase.undo(v-offset,at,f.pars)
+    motion,jt,ht=shear_two(source,float(t),f.pars)
+    earlier,ja,ha=shear_two(source,at,f.pars)
+    pp,_,_=family.chart.invert(c,motion+org)
     B=real.fit.spline_all(pp,family.chart.NX,family.chart.NY)
     y=(pp+B[0]@c-org)%1
     J=np.stack([B[i]@c for i in (1,2)],axis=1)+np.eye(2)
     H=unpack_hessian(np.stack([B[i]@c for i in (3,4,5)],axis=1))
+    motion_error=float(abs(family.wrap(y-motion)).max())
+    it,ih=inverse_jets(jt,ht)
+    J,H=compose_jets(J,H,it,ih)
+    J,H=compose_jets(J,H,ja,ha)
+    y=(earlier+offset)%1
     for m,coef in maps:
         y,K,S=sine_jets(m,y,coef);J,H=compose_jets(J,H,K,S)
     E=inv(J);hil=-np.einsum('pib,pjc,pbck,pka->pija',E,E,H,E,optimize=True)
     Hworld=unpack_hessian(W[:,3:])
     hnew=np.einsum('pia,pjb,pabd->pijd',E,E,Hworld,optimize=True)+np.einsum('pija,pad->pijd',hil,W[:,1:3],optimize=True)
-    check=max(float(abs(family.wrap(y-z)).max()),float((abs(E@W[:,1:3]-T)/(1+abs(T))).max()))
+    check=max(motion_error,float(abs(family.wrap(y-z)).max()),float((abs(E@W[:,1:3]-T)/(1+abs(T))).max()))
     if check>1e-7:raise ArithmeticError(('forward and inverse true material jets',check))
     return np.concatenate((W[:,:1],T,hnew[:,[0,0,1],[0,1,1]]),axis=1),check
 
@@ -181,6 +222,20 @@ def main():
         err.extend([float(np.linalg.norm(f-w[:,1+a],axis=1).max()/(1+np.linalg.norm(w[:,1+a],axis=1).max())),
                     float(np.linalg.norm(sec-w[:,[3+a,4+a]],axis=2).max()/(1+np.linalg.norm(sec,axis=2).max()))])
     if max(err)>.015:raise ArithmeticError(('centered signed-distance derivative check',err))
+    audit=np.vstack((m.first.prior['macro_material'],family.chart.grid(3,2,(.372,.431))))
+    aw,at,_=m.at(j0,audit)
+    aq,first_err=registered_six(m,j0,audit,aw,at)
+    material_fd=[]
+    for a in range(2):
+        steps=[]
+        for h0 in (1.0e-5,3.e-6):
+            dz=h0*np.eye(2)[a]
+            minus=m.at(j0,(audit-dz)%1)[1];plus=m.at(j0,(audit+dz)%1)[1]
+            ref_jets=aq[:,[3+a,4+a]]
+            steps.append(float(np.linalg.norm((plus-minus)/(2*h0)-ref_jets)/(1+np.linalg.norm(ref_jets))))
+        material_fd.append(steps)
+    if max(min(row) for row in material_fd)>.004:
+        raise ArithmeticError(('full material Hessian from the two flows',material_fd,first_err))
     for j in range(49):
         w,tan,rate=m.at(Fraction(j,48),z)
         reg,chk=registered_six(m,Fraction(j,48),z,w,tan);regW.append(reg);jet_checks.append(chk)
@@ -206,7 +261,7 @@ def main():
         log_peak=float(abs(lv).max()),rms=float(np.mean(lv**2)**.5),half_pair_log_lower=pair/2,active_pair=ij,
         min_focal=float(pr[:,0].min()),min_rolling=float(pr[:,1].min()),initial_sample_diameter=float(pr[0,2]),
         chord_pair=pr[[0,-1],3].tolist(),material_lower=float(abs(pr[-1,3]-pr[0,3])/2),min_level_speed=min(speeds),
-        physical_derivative_check=err,material_forward_inverse_jet_error=max(jet_checks),strict_spatial_controls=certified_controls)
+        physical_derivative_check=err,complete_material_hessian_check=material_fd,material_forward_inverse_jet_error=max(jet_checks),strict_spatial_controls=certified_controls)
     Path('actual-complete-torus-in-a-globally-certified-finite-difference-material-chart.json').write_text(json.dumps(summary,indent=2))
     print('RESULT '+json.dumps(summary,separators=(',',':')),flush=True)
 

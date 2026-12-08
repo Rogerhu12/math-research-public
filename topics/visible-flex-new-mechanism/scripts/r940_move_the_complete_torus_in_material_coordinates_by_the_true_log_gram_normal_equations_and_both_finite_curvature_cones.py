@@ -1,0 +1,254 @@
+"""Use complete material-coordinate world directions with true six-jet focal and rolling tests."""
+from pathlib import Path
+import json
+import numpy as np
+from scipy import sparse
+import clarabel
+import r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric as material
+import r940_correct_all_49_true_torus_material_slices_with_both_rolling_feet_first_and_real_affine_local_world_and_registration_fields as base
+
+R=base.TARGET_RADIUS
+D=base.INITIAL_DIAMETER
+
+
+def select_pair(w):
+    x=w[:,0]
+    area,n,*_=base.joint.data.geometry(w)
+    best=(0,0,1)
+    for k in range(0,len(x),96):
+        d=x[None]-x[k:k+96,None]
+        dd=np.einsum('ijd,ijd->ij',d,d)
+        h=np.einsum('ijd,id->ij',d,n[k:k+96])
+        rate=np.where(dd>.4**2,2*R*abs(h)/np.maximum(dd,1e-30),0)
+        i,j=np.unravel_index(rate.argmax(),rate.shape)
+        if rate[i,j]>best[0]:best=(float(rate[i,j]),k+i,j)
+    return best
+
+
+def curvature_frame(w):
+    tang=w[:,1:3]; metric=tang@tang.swapaxes(-1,-2)
+    normal=np.cross(tang[:,0],tang[:,1]); jac=np.linalg.norm(normal,axis=1)
+    if np.min(jac)<=0:raise ArithmeticError('singular actual material frame')
+    normal/=jac[:,None]
+    inv=np.linalg.inv(np.linalg.cholesky(metric))
+    b3=np.einsum('pi,pai->pa',normal,w[:,3:])
+    b=b3[:,[0,1,1,2]].reshape(-1,2,2)
+    k,u=np.linalg.eigh(inv@b@inv.swapaxes(-1,-2))
+    axes=(inv.swapaxes(-1,-2)@u).swapaxes(-1,-2)
+    return tang,normal,jac,inv,b,k,axes
+
+
+def complete_focal_rows(w,directions,geo_index,nvar,check=False):
+    tang,n,jac,L,b,k,_=curvature_frame(w)
+    rows=[];rhs=[];errors=[]
+    for sign in (-1,1):
+        severity=(sign*k).min(axis=1)
+        ids=np.argsort(severity)[:22]
+        c=directions[ids];t=tang[ids];li=L[ids];ni=n[ids]
+        dx=c[:,1:3].transpose(0,3,1,2)  # material, direction, tangent, xyz
+        dg=dx@t[:,None].swapaxes(-1,-2)
+        dg=dg+dg.swapaxes(-1,-2)
+        darea=np.cross(dx[:,:,0],t[:,None,1])+np.cross(t[:,None,0],dx[:,:,1])
+        dn=(darea-np.einsum('pvd,pd->pv',darea,ni)[:,:,None]*ni[:,None])/jac[ids,None,None]
+        db3=np.einsum('pvd,pad->pva',dn,w[ids,3:])+np.einsum('pd,padv->pva',ni,c[:,3:])
+        db=db3[:,:,[0,1,1,2]].reshape(len(ids),len(dx[0]),2,2)
+        dP=li[:,None]@(dg+sign*R*db)@li[:,None].swapaxes(-1,-2)
+        p=np.eye(2)+sign*R*(li@b[ids]@li.swapaxes(-1,-2))
+        if check:
+            for idx in (0,len(ids)//2):
+                j=int(np.linalg.norm(dP[idx],axis=(1,2)).argmax())
+                at=ids[idx];delta=directions[at,:,:,j]
+                eps=2e-6/(1+np.linalg.norm(L[at]@delta[1:3]))
+                def original(z):
+                    T=z[1:3];n0=np.cross(T[0],T[1]);n0/=np.linalg.norm(n0)
+                    b0=(z[3:]@n0)[[0,1,1,2]].reshape(2,2)
+                    return L[at]@(T@T.T+sign*R*b0)@L[at].T
+                central=(original(w[at]+eps*delta)-original(w[at]-eps*delta))/(2*eps)
+                err=float(np.linalg.norm(central-dP[idx,j])/(1+np.linalg.norm(dP[idx,j])))
+                errors.append(err)
+                if err>3e-5:raise ArithmeticError(('finite full focal pencil at actual world',sign,int(at),j,err))
+        for h in range(len(ids)):
+            q=np.zeros((3,nvar));v=dP[h];q[0,:geo_index]=-(v[:,0,0]+v[:,1,1])/2
+            q[1,:geo_index]=-(v[:,0,0]-v[:,1,1])/2;q[2,:geo_index]=-v[:,0,1];q[0,geo_index]=-1
+            a=p[h];rhs.append([(a[0,0]+a[1,1])/2,(a[0,0]-a[1,1])/2,a[0,1]])
+            rows.append(sparse.csc_matrix(q))
+    return rows,rhs,errors
+
+
+def tangency_rows(m):
+    """Linear forms on all world controls at actual near-active curvature and ball contacts."""
+    rows=[]
+    def add(j,terms):
+        accum=sparse.csr_matrix((1,3*m.n*m.m))
+        for idx,slot,vec in terms:
+            accum=accum+sparse.kron(m.B[slot][idx:idx+1],sparse.csr_matrix(vec.reshape(1,3)),format='csr')
+        row=sparse.kron(sparse.csr_matrix(m.W[j:j+1]),accum,format='csr')
+        width=np.linalg.norm(row.data)
+        if width>1e-12:rows.append(row/width)
+    for j,w in enumerate(m.X):
+        t,n,_,_,_,k,axes=curvature_frame(w)
+        for mode in range(2):
+            for i in np.argsort(-abs(k[:,mode]))[:5]:
+                if abs(k[i,mode])*R<.95:continue
+                a=axes[i,mode];axis=a@t[i];zz=a[0]**2*w[i,3]+2*a[0]*a[1]*w[i,4]+a[1]**2*w[i,5]
+                gamma=np.linalg.solve(t[i]@t[i].T,t[i]@zz)
+                sign=-np.sign(k[i,mode])
+                coeff=(a[0]**2,2*a[0]*a[1],a[1]**2)
+                add(j,[(i,v+1,2*a[v]*axis-sign*R*gamma[v]*n[i]) for v in range(2)]
+                     +[(i,v+3,sign*R*coeff[v]*n[i]) for v in range(3)])
+        rate,i,b=select_pair(w)
+        if rate>.92:
+            d=w[b,0]-w[i,0];sg=np.sign(d@n[i]);c=2*(d-sg*R*n[i])
+            coef=np.linalg.solve(t[i]@t[i].T,t[i]@d)
+            add(j,[(b,0,c),(i,0,-c),(i,1,2*sg*R*coef[0]*n[i]),(i,2,2*sg*R*coef[1]*n[i])])
+    return sparse.vstack(rows,format='csr') if rows else sparse.csr_matrix((0,m.nd))
+
+
+def normal_modes(m):
+    modes=[];labels=[]
+    for k,j in enumerate(range(0,len(m.W),4)):
+        w=m.X[j];_,n,_,_,_,kappa,v=curvature_frame(w)
+        i,q=np.unravel_index(abs(kappa).argmax(),kappa.shape)
+        modes.append(m.geometry_direction(k,'curvature',[i],v[i,q],-np.sign(kappa[i,q])*n[i]))
+        labels.append(f'curvature {j} {i} {q}')
+        _,i,b=select_pair(w);d=w[i,0]-w[b,0]
+        modes.append(m.geometry_direction(k,'rolling',[i,b],None,d/np.linalg.norm(d)))
+        labels.append(f'rolling {j} {i} {b}')
+    return modes,labels
+
+
+def price(m,x,s):
+    world,A=m.finite(x,s)
+    if A is None:return None
+    val=np.linalg.eigvalsh(A);g=np.array([base.joint.sample_geometry(w) for w in world])
+    co,hh=m.parts(x);safe=1+np.minimum(hh[:,0],hh[:,2])*s-abs(hh[:,1])*s/np.sqrt(2)
+    out=dict(alpha=s,log=float(abs(val).max()),rms=float(np.mean(val**2)**.5),
+             radius=float(g[:,:2].min()),diameter=float(g[0,2]),macro=float(abs(g[-1,3]-g[0,3])/2),
+             geo=float(base.geometry(g)),global_shared_correction_lower=float(safe.min()),
+             active_log=list(map(int,np.unravel_index(abs(val).argmax(),val.shape))))
+    return out,world
+
+
+def solve_cones(m,dirs,logdirs,A,b,basepeak,basegeo,clips,focal_rows,focal_rhs):
+    # Unknowns are physical directions, the relative geometric slack, and the log radius.
+    nv=len(dirs);geo=nv;tau=nv+1;N=nv+2
+    geom=np.column_stack((A,-np.ones(len(b)),np.zeros(len(b))))
+    linear=[geom];rhs=[b]
+    for i in range(nv):
+        for sign in (1.,-1.):
+            row=np.zeros(N);row[i]=sign;linear.append(row[None]);rhs.append([1.])
+    rows=np.zeros((2,N));rows[0,geo]=rows[1,tau]=-1;linear.append(rows);rhs.append([0.,0.])
+    coef=np.stack(dirs,axis=1)
+    for sg in (-1,1):
+        linear.append(np.column_stack((sg*coef,np.zeros((len(coef),2)))))
+        rhs.append(clips)
+    lp=np.vstack(linear);bound=np.concatenate(rhs)
+    allA=[sparse.csc_matrix(lp)];allb=[bound];cones=[clarabel.NonnegativeConeT(len(bound))]
+    peaks=abs(m.logs).max(axis=-1)
+    active=set(map(int,np.argsort(-peaks.ravel())[:220]))
+    for j in range(peaks.shape[0]):
+        active.update(j*peaks.shape[1]+int(i) for i in np.argsort(-peaks[j])[:7])
+    active.update(map(int,np.linspace(0,len(peaks.ravel())-1,95)))
+    for ind in sorted(active):
+        j,i=divmod(ind,peaks.shape[1]);g=m.R[j,i];J=logdirs[:,j,i]
+        for sg in [-1,1]:
+            q=np.zeros((3,N));q[0,:nv]=sg*.5*(J[:,0,0]+J[:,1,1]);q[0,tau]=-1
+            q[1,:nv]=-.5*(J[:,0,0]-J[:,1,1]);q[2,:nv]=-J[:,0,1]
+            vals=[-sg*.5*(g[0,0]+g[1,1]),.5*(g[0,0]-g[1,1]),g[0,1]]
+            allA.append(sparse.csc_matrix(q));allb.append(vals);cones.append(clarabel.SecondOrderConeT(3))
+    log_cones=len(cones)-1
+    allA.extend(focal_rows);allb.extend(focal_rhs);cones.extend([clarabel.SecondOrderConeT(3) for _ in focal_rows])
+    orig=sparse.vstack(allA,format='csc');b0=np.concatenate(allb)
+    settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=180
+    P=sparse.diags(np.r_[np.full(nv,1.e-7),0.,0.],format='csc')
+    def run(idx,limit_i,limit_v):
+        q=np.zeros(N);q[idx]=1
+        l=np.zeros((1,N));l[0,limit_i]=1
+        C=sparse.vstack((orig,sparse.csc_matrix(l)),format='csc')
+        ans=clarabel.DefaultSolver(P,q,C,np.r_[b0,limit_v],cones+[clarabel.NonnegativeConeT(1)],settings).solve()
+        if str(ans.status) not in ('Solved','AlmostSolved'):
+            raise ArithmeticError(('full material cone',str(ans.status)))
+        return np.array(ans.x)
+    stepI=run(geo,tau,basepeak+.055)
+    sol=run(tau,geo,min(basegeo+2e-6,max(stepI[geo],0)+1e-6))
+    return sol,dict(geometry_phase_I=float(stepI[geo]),log_epigraph=float(sol[tau]),
+                    full_log_soc_count=log_cones,linear_focal_soc_count=len(focal_rows),geometry_rows=len(b))
+
+
+def main():
+    data=np.load(next(Path('.').rglob('genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz')))
+    x=data['registered_six'];g=data['common_target'];z=data['material'];t=data['phase']
+    if len(t)!=49:raise ValueError(('missing physical time',len(t)))
+    m=material.JetTensor(x,g,z,t)
+    fd=material.check(m)
+    checkpoint=Path("material-coordinate-progress.json")
+    checkpoint.write_text(json.dumps(dict(start_rows=len(t)*len(z),finite_difference=fd),indent=2))
+    active_forms=tangency_rows(m);dirs=[];names=[];ls=[];projection=[]
+    for power in (1,4,10):
+        d,rec=m.least_squares(power,iters=52,reg=.12);ls.append(rec)
+        world=d.copy();world[m.nd:]=0
+        hh=d.copy();hh[:m.nd]=0
+        dirs.extend((world,hh));names.extend((f'world normal equations p={power}',f'metric normal equations p={power}'))
+        if active_forms.shape[0]:
+            from scipy.sparse.linalg import lsmr
+            src=world[:m.nd];dual=lsmr(active_forms.T,src,atol=1e-7,btol=1e-7,maxiter=140)
+            proj=world.copy();proj[:m.nd]-=active_forms.T@dual[0]
+            projection.append(dict(power=power,rows=active_forms.shape[0],
+                                   pre=float(np.linalg.norm(active_forms@src)),post=float(np.linalg.norm(active_forms@proj[:m.nd]))))
+            dirs.append(proj);names.append(f'world direction tangent to measured contacts p={power}')
+        checkpoint.write_text(json.dumps(dict(start_rows=len(t)*len(z),finite_difference=fd,normal_equations=ls),indent=2))
+        print('MATERIAL LSMR',power,rec,flush=True)
+    np.savez_compressed('complete-log-normal-equation-proposals.npz',controls=np.stack(dirs),phase=t,material=z)
+    extra,labels=normal_modes(m);dirs.extend(extra);names.extend(labels)
+    kept=[];tags=[]
+    for d,name in zip(dirs,names):
+        co,h=m.parts(d)
+        norm=max(abs(co).max()/.065,abs(h).max()/.07)
+        if norm>1e-9:
+            kept.append(d/norm);tags.append(name)
+    dirs=kept;names=tags
+    full=[];logdirs=[]
+    for v in dirs:
+        co,h=m.parts(v);full.append(m.spatial(co));logdirs.append(m.jvp(v))
+    full=np.stack(full,axis=-1);logdirs=np.array(logdirs)
+    A=[];B=[];dmark=[];prices=[];focal_rows=[];focal_rhs=[];focal_checks=[]
+    for j,w in enumerate(x):
+        C=full[j];_,_,cur,dk=base.joint.data.linear(w,C);prices.append(base.joint.sample_geometry(w))
+        bands,limits,errs=complete_focal_rows(w,C,len(dirs),len(dirs)+2,j%6==0)
+        focal_rows.extend(bands);focal_rhs.extend(limits);focal_checks.extend(errs)
+        for s in (-1,1):
+            a=(s*cur).ravel();ix=np.argsort(-a)[:125]
+            A.append(s*R*dk.reshape(-1,len(dirs))[ix]);B.append(1-R*a[ix])
+        Cij,b,marks=base.old.points(w,C,j==0,lim=130)
+        scale=np.concatenate([np.full(len(i),1/D if name=='diameter' else 1.) for name,i,_ in marks])
+        A.append(Cij*scale[:,None]);B.append(b*scale)
+        if j in (0,48):
+            v=w[0,0]-w[1,0];dmark.append(v@(C[0,0]-C[1,0])/np.linalg.norm(v))
+    original=np.array(prices);ch=original[-1,3]-original[0,3]
+    A.append((np.sign(ch)*(dmark[0]-dmark[1])/(.6*D))[None]);B.append([abs(ch)/(.6*D)-1])
+    p0=price(m,np.zeros(m.nvars),0)[0]
+    clips=np.r_[np.full(m.nd,.08),np.full(m.nvars-m.nd,.09)]
+    sol,stats=solve_cones(m,dirs,logdirs,np.vstack(A),np.concatenate(B),p0['log'],p0['geo'],clips,focal_rows,focal_rhs)
+    v=np.stack(dirs,axis=1)@sol[:len(dirs)]
+    trials=[];best=None;payload={}
+    for s in (1.,.75,.5,.375,.25,.125,.0625,.03125):
+        pair=price(m,v,s)
+        if pair is None:continue
+        rec,Y=pair;trials.append(rec)
+        feasible=(rec['geo']<=1e-8 and rec['log']<p0['log']) if p0['geo']<=1e-6 else (rec['geo']<p0['geo']-1e-7 and rec['log']<=p0['log']+.055)
+        score=(rec['log'],rec['geo']) if p0['geo']<=1e-6 else (rec['geo'],rec['log'])
+        if not feasible or rec['global_shared_correction_lower']<=0:continue
+        if best is None or score<bestscore:
+            best=rec;bestscore=score;co,hh=m.parts(s*v)
+            payload=dict(accepted_world_six=Y,physical_material_coefficients=co,shared_metric_coefficients=hh)
+    out=dict(baseline=p0,accepted=best,trials=trials,fd=fd,cone=stats,normal_equations=ls,contact_projection=projection,shape=m.shape,
+             focal_fd_max=max(focal_checks),focal_fd_checks=len(focal_checks),
+             common_metric_shape=m.hshape,directions=names,active_controls=int(m.nvars),world_controls=int(m.nd))
+    np.savez_compressed('true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz',
+                        **payload,proposed=v,phase=t,material=z,normal_equation_reduced_solution=sol)
+    Path('full-matrix-normal-equation-material-coordinate-torus-step.json').write_text(json.dumps(out,indent=2))
+    print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
+
+
+if __name__=='__main__':
+    main()
