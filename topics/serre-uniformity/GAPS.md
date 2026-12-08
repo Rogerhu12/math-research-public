@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-moving-four-line-field-and-the-true-linear-shifted-support**（已证明）：[完整证明](results/R2119-the-moving-four-line-field-and-the-true-linear-shifted-support.md)。原J=t³真实四线域F=Q√−3(t²+12t+144)、d=|discF|可变化。d≤log^B(3P_K)时每K≠F有P_K≪_B(1+V)^(1/4−σ)，h(F)>1连同F全覆盖；d≤L^η窗口只可能漏同一个奇Page字符χ_F。给出非主理想逐类Burgess及τ=λ_Kω在T处真实惯性消去，并以单侧L′/L下界避免误漏偶字符χ_Fχ_−3。精确V=V_-rad_{≥5}(d)，V_-是真线性分子A−12B的正奇支持。固定[c∏m原p_i≡2(3)]、m≤6任意大小，或h(F)>1且m≤8，推出有限J及所有原层有界；非Gaussian h=1由实际own-p四阶有限字符与common ν⁶闭合。没有任意d/V的绝对界，固定c有限性不给有效高度。
+
 **R2119-seven-original-gaussian-three-line-marks-without-comparability**（已证明）：[完整证明](results/R2119-seven-original-gaussian-three-line-marks-without-comparability.md)。同一原非CM曲线J=t³、真实三线域Q(i)，任固定有号平方自由c及1≤m≤7个原p_i≡11(12)，[J−1728]=[c∏p_i]推出标记乘积≪(2+|c|)^A，无大小可比或分母限制。使用所有非零二进制行和的真实Frobenius约束，重复字段先以带权距离排除，余(4,3)/(5,2)/(6,1)由文内全整数穷尽证书闭合。再以TZ基域Q、单字符最大导子及号余类平均，统一控制原曲线所有未标记字段/最高层之总乘积为poly(c)，避免逐字段常数。固定c且至少一标记时，半稳定扭转、固定p₀残余表示与Faltings给有限J；未给其有效高度，亦未覆盖任意平方类。
 
 **R2119-a-uniform-cubic-residue-obstruction-at-the-true-poles-of-every-retained-divisor**（已证明）：[完整证明](results/R2119-a-uniform-cubic-residue-obstruction-at-the-true-poles-of-every-retained-divisor.md)。同一原非整曲线0<J<1728、v₂J≥4、v₃J≥3的真实有号极点普通理想类b|P，任保留p≡1(3)或合格n≡1(6)|P/b给H=cⁿ及原极点完整重数分解c=c_id c_non；统一矩形Padé范数证明c_non≥exp(−11)c^(1/3)，常数与n、F、极点数无关。若c_non=1则所有原实际层的积P_all≤exp(66)；特别全极点q≡2(3)时所有p≡1(3)层必须被同一类b吸收，除非全层积已绝对有界。含own-p的合格块以3|v_p(n)精确补入，得剩余2(3)块预算C≤1。未给b的一致上界，亦未排任意q≡1(3)原极点。

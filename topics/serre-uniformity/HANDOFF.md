@@ -35,3 +35,13 @@ root全文核对17119字符源稿及盒上确切整数最大式；独立执行�
 本次实际同步：run47995037155/job147735725179 actual git pull --rebase：公2026-12-08T19:11:54Z已读9c439c0a2613f061c33c027b81cc14fc07311432，私2026-12-08T19:12:01Z已读848fbe6fd4e3828527d001f4ccd5ad27ffecab7b；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：movingfourline
+
+**R2119-the-moving-four-line-field-and-the-true-linear-shifted-support**（已证明）：[完整证明](results/R2119-the-moving-four-line-field-and-the-true-linear-shifted-support.md)。原J=t³真实四线域F=Q√−3(t²+12t+144)、d=|discF|可变化。d≤log^B(3P_K)时每K≠F有P_K≪_B(1+V)^(1/4−σ)，h(F)>1连同F全覆盖；d≤L^η窗口只可能漏同一个奇Page字符χ_F。给出非主理想逐类Burgess及τ=λ_Kω在T处真实惯性消去，并以单侧L′/L下界避免误漏偶字符χ_Fχ_−3。精确V=V_-rad_{≥5}(d)，V_-是真线性分子A−12B的正奇支持。固定[c∏m原p_i≡2(3)]、m≤6任意大小，或h(F)>1且m≤8，推出有限J及所有原层有界；非Gaussian h=1由实际own-p四阶有限字符与common ν⁶闭合。没有任意d/V的绝对界，固定c有限性不给有效高度。
+
+两个完整源稿29777/12821字符root及两peer全文核对；逐类理想坐标保留norm分母n、M∝dn²、小模依赖及大模T′；same-field非主理想R2118全层论证复读。TZ Th1.1、Page Lem2.1及Faltings原文已核，Siegel原作书目与原文重印链接核对；Pell族只校准分母可变，未声称构成异常曲线。§4中间遗留由§5明确接续，Gaussian六取已付同稿加权推论。
+
+本次实际同步：run47995037155/job147735725179 actual git pull --rebase：公2026-12-08T19:11:54Z已读9c439c0a2613f061c33c027b81cc14fc07311432，私2026-12-08T19:12:01Z已读848fbe6fd4e3828527d001f4ccd5ad27ffecab7b；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
