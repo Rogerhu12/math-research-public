@@ -183,7 +183,7 @@ class Collar:
 
 def main():
     sp=Spine()
-    pairs=[physical_mesh(sp,a,h) for a,h in ((.006,.8),(.018,1.0),(.045,1.2))]
+    pairs=[physical_mesh(sp,a,h) for a,h in ((.006,.8),)]
     meshes=[v[0] for v in pairs]
     print('MESH '+json.dumps(meshes),flush=True)
     choice=max([m for m in meshes if m['curvature']<1/1.716],key=lambda m:m['a'],default=meshes[0])
