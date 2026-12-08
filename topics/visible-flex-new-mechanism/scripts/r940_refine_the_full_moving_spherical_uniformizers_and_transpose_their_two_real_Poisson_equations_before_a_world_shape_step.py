@@ -101,6 +101,7 @@ class Fine(Surface):
                     np.add.at(rhs,cf[:,j],(-.0625*ww*A)*deriv*vec)
         self.balance=float(abs(rhs.sum()))
         rhs[-1]-=rhs.sum()
+        self.assembled_compact_flux_rhs=rhs.copy()
         self.lu=splu(self.stiff[:-1,:-1].tocsc())
         reg=self.lu.solve(np.stack([rhs.real[:-1],rhs.imag[:-1]],axis=1))
         self.reg=reg=np.r_[reg[:,0]+1j*reg[:,1],0j]
