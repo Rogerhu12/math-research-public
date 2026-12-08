@@ -51,3 +51,20 @@ Exactly compatible horizontal maps have even winding at every isolated zero encl
 For the cylinder registration above, $H=-a/(2z)$ winds $-1$ around any positively oriented collar circle and $q=H^2$ winds $-2$. If the protected inner cap is the genuine Enneper disk with $Y=Y_0+A(u^2-v^2)$, $A\ne0$, then on its boundary $H=Az$ has winding $+1$ and $q$ has winding $+2$. The annular transition therefore carries degree $-4$ for its horizontal Hopf field, meaning the outer winding minus the inner winding. The boundary-degree statement still applies when the zero set contains curves or flat regions.
 
 For a complete exact lift whose remaining critical points of height are isolated and nondegenerate, writing $H=(Y_u-iY_v)/2$ gives $\det D(\operatorname{Re}H,\operatorname{Im}H)=-\det D^2Y/4$ at each such point. Squaring doubles that local degree. Consequently the number of height extrema in the transition **exceeds the number of height saddles there by two**. They need not all be maxima without a further hypothesis ruling out interior minima. This gives a global design constraint for joining a saddle pole to the true vertical collar. A general soft annulus may accommodate these additional critical points.
+
+## A material-loop test that uses only first jets of the chart
+
+For a genuine oriented material diffeomorphism $Q$, the horizontal derivative in an isothermal chart is $(DP)(DQ)^{-1}$ at the physical material station. On any material loop one may therefore evaluate $q\circ Q$, $\Lambda_P\circ Q$ and $dQ$ without interpolating an inverse disk map. A radial comparison requires the actual level sets of $|Q|$. The loop test below permits any material loop.
+
+Let $q$ be nonzero with even winding along $Q(\gamma)$, choose either continuous branch $\chi^2=q$ there, and let
+$$
+ m=\min_\gamma |q|/\Lambda_P,\qquad
+ p_\gamma=\frac{|\oint_\gamma 2\operatorname{Re}[(\chi\circ Q)\,dQ]|}
+                 {2\oint_\gamma|\chi\circ Q|\,|dQ|}.
+$$
+The absolute value removes the sign choice and $0\le p_\gamma\le1$. Every lift in the stated relative tensor tolerance satisfies
+$$
+ \epsilon\ \ge\ \frac{2m(2p_\gamma-p_\gamma^2)}
+                         {1+2m(2p_\gamma-p_\gamma^2)} .
+$$
+Indeed with $\delta=\epsilon/[2m(1-\epsilon)]<1$, the field $H=Y_z$ obeys $|(H/\chi)^2-1|\le\delta$ on this loop. A single sign of $H/\chi$ lies on the principal square-root branch, for which $\operatorname{Re}\sqrt{w}\ge\sqrt{1-\delta}$ on $|w-1|\le\delta$. Factoring the difference of squares yields $|H/\chi-\sigma|\le\delta/(1+\sqrt{1-\delta})=1-\sqrt{1-\delta}$ for one constant sign $\sigma$. Since $2\operatorname{Re}(H dz)=dY$ integrates to zero, $p_\gamma\le1-\sqrt{1-\delta}$. Rearrangement gives the claimed lower bound. If $\delta\ge1$, the odd-winding threshold already implied by that inequality is at least the stated bound. This argument uses the tolerance at all points of a true physical loop. An unbounded gap between sampled stations is insufficient for a numerical certificate.
