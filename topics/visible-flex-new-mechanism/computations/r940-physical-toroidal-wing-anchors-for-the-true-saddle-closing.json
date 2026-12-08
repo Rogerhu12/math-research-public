@@ -1,0 +1,18 @@
+{
+  "generation": {
+    "commit": "2a0b1a8ce0e0558db4277ca0bb9b1b5b7daf4f11",
+    "blob": "113a03c4cbbdb05c92631de3e24acb64917920e3"
+  },
+  "visibility": {
+    "commit": "d6daecd0bd4748c93f1d8c70824662c20249b3eb",
+    "blob": "ec070d16d0f50ba9d652b03891639034f7cd0c97"
+  },
+  "predecessor": 47958926937,
+  "remaining_without_new_segments": 31269,
+  "actual_core": "Unchanged; each candidate p is certified against the original true full hard center set and its whole O segment before use.",
+  "positive_width_side": "The actual complete plane and round fillet are handled analytically through the original lower side meridian, including equality. No sampled free point is used without the remaining full material obstruction tests.",
+  "angle_steps": 320,
+  "transverse_step": "3/1000",
+  "first_interval": ".97199 to .972",
+  "physical_radius": ".49"
+}
