@@ -28,3 +28,21 @@ At five noninitial times the physical unknowns were 80 scalar control coefficien
 There were 40 accepted steps. On 42 independent times and refined material grids, the largest integrated density loss fell from $.14787706$ to $.11826235$. The largest absolute pointwise log-density error fell from $1.05913250$ to $1.05751173$. The observed harmonic period residual was below $4.19\times10^{-12}$ and the two signed sampled motion witnesses exceeded $.3098958$ and $.4384106$ times the working initial diameter cap. The independent focal and point-pair ratios reached $1.04555951$ and $1.04303302$. Thus the measured density direction gave actual physical descent, while the candidate exceeded the requested tube constraint away from its work grid. The whole-time embedding and exact marked conformal class available for the parent are recorded [in the separate geometry proof](R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md).
 
 [Physical update source](../scripts/r940_move_full_normal_fields_on_the_modulus_correctable_quartic_torus_by_the_unsmoothed_harmonic_density_force_and_all_physical_tube_rows.py), run 48089709888, job 147559683130, artifact 16180504519, 14,685 bytes, SHA-256 `9e877eb66b776962bb16bd84299188664e1727f862ec1a876dbf968515300781`. The new full-density fields and their period corrections do not yet supply a common metric at the requested precision.
+
+## All physical columns at the same harmonic material points
+
+To measure the part of the remaining density discrepancy seen by actual shape directions, fix canonical material points $z$. For each shape let $x(z)$ solve $U(x)+a=z$. A physical increment $h$ includes the derivative of the two affine period corrections. It produces $\dot G$, $\dot J$, and $\dot C$, and each harmonic derivative solves
+$$
+ -\operatorname{div}(C\nabla\dot U_i)=\operatorname{div}(\dot C\nabla U_i),
+ \qquad \int\dot U_i=0.
+$$
+For $\ell(x)=\log[J/(A\det D)]$, differentiation at the moving preimage gives
+$$
+ \dot\ell(z)=\dot J/J-\dot A/A-\operatorname{tr}(D^{-1}\dot D)
+ -(\nabla_z\ell)\cdot(\dot U(x)+\dot a).
+$$
+In the discrete calculation the first three terms are interpolated to $x$ through the same periodic quintic prefilter as the reported scalar density. The last term differentiates the actual inverse interpolant. Consequently, forward and transpose operations act on the same finite site values. The [full rectangular Jacobian](../scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py) solves the scalar periodic systems in blocks with separate residual control for each column.
+
+At times $0,1/2,1$, we used 1,755 common canonical points, 80 normal coefficients, and two translations per phase. Transpose differences in a joint direction had absolute sizes below $5.06\times10^{-13}$. The maximum discrepancy across all site values in the centered differences, using both step lengths, was below $1.25\times10^{-8}$. Removing the common spatial density between the three phases leaves a $3510\times246$ *linearized* operator. All 246 columns were numerically independent at a relative singular threshold of $10^{-5}$. Its unconstrained least-squares residual retained $7.78\%$ of the original Euclidean discrepancy norm, with a maximum component $.11496$ starting from $1.06315$. The linear solution had a physical coefficient with magnitude above $1.887$, so only a subsequent nonlinear step that pays the geometry and motion constraints can establish a physical improvement.
+
+[Independent material-point and transpose audit](../scripts/r940_validate_the_full_rectangular_density_jacobian_and_measure_its_reachable_component_on_actual_opposite_torus_phases.py), run 48097040488, job 147585881004, artifact 16184233144, 3,347,821 bytes, SHA-256 `146275da5bcca13a95212a6ec913dbe1c23ffd6b000340a5db627bb32768a7ac`.
