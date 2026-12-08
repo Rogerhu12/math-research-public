@@ -328,3 +328,10 @@
 第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。
 
 [完整证明](proofs/R57-one-hundred-twenty-third-supplement-one-integral-dilation-matrix-for-the-two-original-robert-functions.md)。
+
+
+## 第124补篇：Vélu与Artin读取完整原48标
+
+第124：原q核在S/F4的真实Vélu第八jet给原四色；三个符号在同一属2 Artin盖上读取，connected S[4]精确保旧c(M)，S[4q]同时给完整未平方Weil指数乘积。全48转移由固定3/73表逐项给出，全部2333664态独立核出每条q线反号数8至40；完整配对保所有scalar，正传输余积仍待算。
+
+[完整证明](proofs/R57-one-hundred-twenty-fourth-supplement-velu-artin-characters-and-the-forty-eight-original-torus-embeddings.md)。

@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追原联合矩阵与Hankel预算，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-miller-surface-122-20261208.md)逐字保留截至122及source48的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追原联合矩阵与Hankel预算，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-miller-surface-122-20261208.md)逐字保留截至122及source48的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中123评论7531897068、122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -20,7 +20,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。 提交aded406009c9a4f833c9e0a5e5b20f8e5745e275。
 
-第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。 本提交。
+第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。 提交fd4591337be97d337dfa008ebf4ff58367ce7f76。
+
+第124：原q核在S/F4的真实Vélu第八jet给原四色；三个符号在同一属2 Artin盖上读取，connected S[4]精确保旧c(M)，S[4q]同时给完整未平方Weil指数乘积。全48转移由固定3/73表逐项给出，全部2333664态独立核出每条q线反号数8至40；完整配对保所有scalar，正传输余积仍待算。 本提交。
 
 ## 正在继续的原对象
 
@@ -46,8 +48,8 @@ native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-pr
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: 870ed5a17fce9703c54ffeabd83ea97ac16f2207
-- api_fallback_checked_utc: 2026-12-08 21:31:33 UTC
+- api_fallback_checked_commit: 7704358e64e466e43de7c0565847ad0e838b9804
+- api_fallback_checked_utc: 2026-12-08 21:36:19 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source47后global复查issue84，已登记2098f8fd/7528822908直接沿用；没有已证明的全有限处净预算或跨p非零。122已完成根审与original独审，重点继续交积T(t)的完整零极除子，不能把T(Q)与J(O,O)直接等同。
