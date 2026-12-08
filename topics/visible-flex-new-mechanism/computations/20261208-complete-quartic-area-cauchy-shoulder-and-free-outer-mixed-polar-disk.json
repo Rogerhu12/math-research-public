@@ -78,7 +78,7 @@
     "scripts/independent_material_fields.py": "cd78ce27d34c52ee2a63df1c89bbc913eb5b790e",
     "scripts/original_mass_vectors.py": "7c38a5e4b2fadfa0c8091abd280bca44e7250ec7",
     "scripts/orthogonal_waist_sweep.py": "15879eb279b45d40afae6839172b0020522f9045",
-    "scripts/quartic_mass_shoulder.py": "bb8e882011312e5d4b22e2da6d55922ff1dc5956",
+    "scripts/quartic_mass_shoulder.py": "3de3168b1c5b686fbcb16eac47c8d3023506eb94",
     "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405"
   },
   "restore": [
@@ -120,5 +120,6 @@
       "lambda": 0.12,
       "member": "actual-nineteenth-waist-quartic-area-development-through-045.npz"
     }
-  ]
+  ],
+  "previous_zero_evolution_receipt": 48156365812
 }
