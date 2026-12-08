@@ -71,5 +71,6 @@
   "nineteenth_archive": 16165411037,
   "fourteen_archive": 16155184615,
   "geometry_width": 0.0006,
-  "fitted_archive": 16165944861
+  "fitted_archive": 16165944861,
+  "input_mode": "completed_disk_loads"
 }
