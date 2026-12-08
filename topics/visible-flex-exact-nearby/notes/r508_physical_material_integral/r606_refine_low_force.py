@@ -18,6 +18,12 @@ def prepare(root,group,piece):
     with np.load(mesh,allow_pickle=False) as f:
         grid=f["nodes"]
         if not np.array_equal(f["order"],np.arange(25)):raise ValueError("different harmonic band")
+    # The original signed integration validates the complete serialized .npy,
+    # while this compact archive stores the same dyadic vector in an .npz.
+    nodes_path=root/"mesh"/"nodes.npy"
+    np.save(nodes_path,grid,allow_pickle=False)
+    if hashlib.sha256(nodes_path.read_bytes()).hexdigest()!="83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff":
+        raise ValueError("different serialized physical grid")
     j=np.arange(25);mass=np.where(j,.5,1.)
     denom=None
     for filename,expected in (("geometry/new.ndjson","e1d25e939ef186ea52d6fd6c3e98e3758618e7187dfcf23c0e7fd483cb4b1848"),
