@@ -12,7 +12,7 @@ for(const [path,sha] of Object.entries(inputs)){
  const b=readFileSync(new URL(path,import.meta.url));
  if(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==sha)throw Error(path);
 }
-function alignedScalarRootPrices(A,roots,base,shoulders){
+export function alignedScalarRootPrices(A,roots,base,shoulders,{wFloor=['.64','1.14'],cFloor=['.55','.49']}={}){
  const {I,U,Z,add,sub,mul,div,sq,sqrt,abs,toFloat,fromFloat}=A;
  const P=(...x)=>x.reduce(add,Z),M=(...x)=>x.reduce(mul,U),N=x=>[0n,abs(x)],F=fromFloat;
  const du=(v,g=[Z,Z],h=[[Z,Z],[Z,Z]])=>({v,g,h});
@@ -32,7 +32,7 @@ function alignedScalarRootPrices(A,roots,base,shoulders){
     u1=is?a('u1'):q('alignedUFirst'),u2=is?a('u2'):q('alignedUSecond'),
     j1=is?a('jac1'):Z,j2=is?a('jac2'):Z,
     jdelta=mul(eta,j1),jmin=sub(U,jdelta),jmax=add(U,jdelta),
-    wmin=I(side?'1.59269':'1.00195'),bmin=I(side?'.49':'.55'),wlow=I(side?'1.14':'.64'),
+    wmin=I(side?'1.59269':'1.00195'),bmin=I(cFloor[side]),wlow=I(wFloor[side]),
     er=div(U,sq(wmin)),wr=F(s.w),ur=F(s.u),up=P(ur,mul(eta,u1)),
     hp=mul(e,wr),ha=hp,haa=mul(e,P(sq(wr),mul(ur,wr))),hpa=haa,
     ji=div(U,jmin),ji1=div(j1,sq(jmin)),
@@ -97,6 +97,7 @@ function alignedScalarRootPrices(A,roots,base,shoulders){
    q160:Object.fromEntries(Object.entries(values).map(([n,v])=>[n,v.map(String)]))});
  }return out;
 }
+if(process.argv[1]?.endsWith('2026-12-08-e68bc6c3-R603-aligned-scalar-root-prices.mjs')){
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 const result=alignedScalarRootPrices(A,
  read('2026-12-08-e68bc6c3-R603-moving-root-metric-jets-receipt.json'),
@@ -104,3 +105,4 @@ const result=alignedScalarRootPrices(A,
  read('2026-12-08-e68bc6c3-R603-root-alignment-shoulders-receipt.json').rows);
 const text=JSON.stringify({inputs,rows:result},null,2)+'\n';
 if(process.argv[2])writeFileSync(process.argv[2],text);else console.log(text);
+}
