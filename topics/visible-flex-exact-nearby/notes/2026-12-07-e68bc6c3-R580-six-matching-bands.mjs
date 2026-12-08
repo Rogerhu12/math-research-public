@@ -2,7 +2,8 @@ import {I,U,Z,ONE,add,sub,mul,div,log,exp,sqrt,scale,toFloat} from './2026-12-06
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
 const max=(a,b)=>I(a)[1]>I(b)[1]?I(a):I(b),min=(a,b)=>I(a)[1]<I(b)[1]?I(a):I(b);
 import {graphTable,reflectedTable,weightedMass,primitivePrice} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
-const split=process.argv.includes('--two-primitives'),sharp=split||process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
+const layered=process.argv.includes('--layers');
+const split=layered||process.argv.includes('--two-primitives'),sharp=split||process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
 const powers=split?[14,15,19,26,42]:sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=split?[24576,57344,524288,67108864,2**42]:sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
 const h1=a=>P(X,c(cutoff(a))),h2=a=>P(h1(a),X,c(cutoff(cutoff(a))));
@@ -22,11 +23,11 @@ function g(k){
  const table=wide?reflectedTable:graphTable,v=table.filter(([j])=>j<=k).at(-1)[1];
  const value=D(split?min(v,primitivePrice(k)):v,k);greenCache.set(k,value);return value;
 }
-const edges=split?Array.from({length:41},(_,i)=>7800+150*i):wide?[12500,13000,13500,13800,14000,14300,14600,14900,15200,15500,15800,16100,16500,17000,17500]:[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
+const edges=layered?[...Array.from({length:63},(_,i)=>4800+125*i),14000,16000,18000,22000,26000,32000,48000,90000]:split?Array.from({length:41},(_,i)=>7800+150*i):wide?[12500,13000,13500,13800,14000,14300,14600,14900,15200,15500,15800,16100,16500,17000,17500]:[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
 const k0=(a,m)=>Number((wide?636n:620n)*BigInt(a)/1000n)-m,delta=m=>min(sy,P(wide?'7e23':'3e22',exp(P(wide?'-.00362':'-.00231',m))));
 const cs=new Map();function loss(a,m){
  const key=split?a+','+m:m;if(cs.has(key))return cs.get(key);
- const z=split?min(sy,A(P('4.25e18',exp(P('-.00362',m))),P('2e23',exp(P('-.00362',A(m,P('.304',a))))))):delta(m);
+ const z=split?min(sy,A(P(layered?'1.705e11':'4.25e18',exp(P('-.00362',m))),P(layered?'8.522e18':'2e23',exp(P('-.00362',A(m,P('.304',a))))))):delta(m);
  cs.set(key,z);return z;
 }
 const memo=new Map();
@@ -34,11 +35,22 @@ function R(a,b){
  if(a<b)return R(b,a);if(!full)return chain(a,b);
  const id=a+','+b;if(memo.has(id))return memo.get(id);
  let ans=b>=262144?chain(a,b):null;
- for(const m of edges)for(const p of edges){const k=k0(a,m),l=k0(b,p),step=650;if(Math.min(k,l)<=step)continue;
+ let choices=edges.flatMap(m=>edges.map(p=>[m,p]));
+ if(layered){ // A floating minimum selects integers; their cost below is fully directed.
+  const rows=v=>edges.map(m=>{const k=k0(v,m);return k>650?[m,up(g(k)),up(g(k-650)),up(loss(v,m)),up(loss(v,m+650))]:null;}).filter(Boolean);
+  let best=Infinity, pair;const aa=rows(a),bb=rows(b),iv=up(im),yv=up(sy);
+  for(const [m,k,ks,e,es] of aa) for(const [p,l,ls,f,fs] of bb){const cost=k*iv+l*e*yv+ks*e*f+ls*es*f+130*es*fs;if(cost<best){best=cost;pair=[m,p];}}
+  choices=pair?[pair]:[];
+ }
+ for(const [m,p] of choices){const k=k0(a,m),l=k0(b,p),step=650;if(Math.min(k,l)<=step)continue;
   const r=A(P(g(k),im),P(g(l),loss(a,m),sy),P(g(k-step),loss(a,m),loss(b,p)),P(g(l-step),loss(a,m+step),loss(b,p)),P(130,loss(a,m+step),loss(b,p+step)));
   const bound=P(D(2,3),'1.000003',r); ans=ans?min(ans,bound):bound;}
  if(!ans)throw Error('empty outer projection'); memo.set(id,ans);return ans;
 }
+const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
+const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
+if(layered){const {priceLayers}=await import('./2026-12-07-e68bc6c3-R580-layered-comparison.mjs');
+ console.log(JSON.stringify(priceLayers(R,count)));process.exit(0);}
 const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
 const cross=(split?[1.611208,.906303,.300474,.126136,.019607]:sharp?[.906303,.906303,.300474,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
 const er=(i,j)=>wide&&Math.max(i,j)===n?cross[Math.min(i,j)]:caps[Math.min(i,j)],wave=(i,j)=>{
@@ -69,8 +81,6 @@ for(let i=0;i<n;i++){
 const sum=(u,v)=>A(...ds.flatMap((_,i)=>ds.map((_,j)=>P(u[i],I0[i][j],v[j])))),ones=ds.map(()=>U);
 const m=sub(sub(I('.5714555'),col(n,n)),sum(lhs,rhs)),inverseNorm=A(sum(ones,ones),D(P(A(1,sum(ones,rhs)),A(1,sum(lhs,ones))),m));
 if(lo(m)<(split?.28182545:sharp?.23780443:wide?.25432520:full?.015:.128)||up(inverseNorm)>(split?4.086425:sharp?4.911788:wide?4.717935:full?70:8))throw Error('reconstruction');
-const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
-const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
 function convergent(M){let b=(a[0]+a[1])/2n,c=ONE,p0=0n,q0=1n,p1=1n,q1=0n;
  for(;;){const k=b/c, p=k*p1+p0,q=k*q1+q0;if(q>M)return [p1,q1];[p0,p1,q0,q1]=[p1,p,q1,q];[b,c]=[c,b%c];}}
 function inverse(p,q){let b=p,c=q,s=1n,t=0n;while(c){const k=b/c;[b,c,s,t]=[c,b-k*c,t,s-k*t];}if(b!==1n)throw Error('not coprime');return mod(s,q);}
