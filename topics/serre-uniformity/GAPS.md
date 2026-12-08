@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level**（已证明）：[完整证明](results/R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level.md)。七类数1未标二挠支的原奇N与R=sf(den(J)^(1/N))：−7有效R≥N⁴/14336；−8有效R≥N²/1024，二分号域实或其C3在2未歧时R≥N⁴/16384；其余五域R≥N²/[17d(d+1)]。真实S3二分域的未歧C3经Minkowski产生真正良好奇迹差见证，五域以degree6 bC消去2处惯性而不丢非平C3。Buzzard确切weight2/trivial character降到dR，各变量r仅一次stabilize，固定2/d去Euler后Sturm层4d²R；偶阶pole无需入支撑。根直接引用旧R1325的已证解析prime，原E[N]全同模使同一奇迹被整个N整除，得全N无效R≫N^(12/5+η)；旧单p超二次界不重复计。全部常数性质分明，任大R仍未消去。
+
 **R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime**（已证明）：[完整证明](results/R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime.md)。原任意非CM E/Q只给一个p>37、p≡1 mod12及其真Cartan域类数1，即构造同一Q-CM A，真pole非空且N=gcd全部pole阶满足E[m]≅A[m]当且仅当m|N；N所有素因惰，E的全部>37异常素恰N的大素因、共同域k、精确深度v_r(N)。七域均涵盖，未预设E[2]、符号域或偶N；k=−7、−2时N奇，另五域N偶才自动恢复原五域标记和v₂N≤3。旧all-cusp整Hecke生成被逐项重用；−8以六个primitive theta形填满exact256 newspace并由T₃与全部竞争项的纯2范数差确定整个最小平坦Hecke代数。每个原pole仍有全N同一Tate号的CM范数条件。未给N绝对界，其他p同余及变动非类数1域仍未完成。
 
 **R2119-full-pole-multiplicities-outside-a-moving-ring-class-range**（已证明）：[完整证明](results/R2119-full-pole-multiplicities-outside-a-moving-ring-class-range.md)。原全部分母乘重w_r=v_rG log r：BEG binary Th2.5给任变化真pole集的有效H_out+C₀≥H/[c^s(R∏log r)^6]，C₀仅五form。无S的fullN共同Tate±1使split极π=±1+Nβ，#≤R者≪1+√R/N+R/N²，inert仅r=−1(N)，得全质量tail和N/N²尺度增长cutoff。实际F_r普通order f_r只按distinct f付一次log|W_f(F)|，联立得低order外真质量≥H^{1−δ}，可同时扣inert窗口；绝不以v_rW上界v_rG。Feldman有效给2H≤h(J)≪1+H；fixedS,y外真实分母质量≥(1/9−ε)h(J)−O（无效常数另标）。bounded-loss M*接入全部原p任高层，S/large-p/flat假设在相应式中明确。

@@ -32,7 +32,7 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 核验：root完整18867；global §§1–2、kummer §§3–4独审；root原推fullN共sign数格并亲读BEG2.4/2.5、Feldman原文。新§5高度与M*量词逐项核，effective与ineffective常数分开。
 
 
-七域无二标比较已正式并在f4d8a675929b6fbaf007a82b99ad38ef2002d050逐字核正式证明和五表，冻结源d1ae49a63b593666c7b68191d4ca07a7bf17fd4c。当前global继续其他p同余的真实有限角色/原小层耦合及变动K；height继续奇N原二分域的真良素与分母平方自由支撑；kummer在−7/−8两新域构造保原pole接触且所有原系数p好化的同一Frey曲线。三条均待完整证明/root审查，不先计结果。原任大支撑及绝对界仍未付。
+七域无二标比较已正式并在f4d8a675929b6fbaf007a82b99ad38ef2002d050逐字核正式证明和五表，冻结源d1ae49a63b593666c7b68191d4ca07a7bf17fd4c。当前global继续其他p同余的真实有限角色/原小层耦合及变动K；height本轮奇N原二分域见证已完整核证，继续无CM标记的真实有限相位；kummer在−7/−8两新域构造保原pole接触且所有原系数p好化的同一Frey曲线。尚未正式者须经完整证明/root审查，不先计结果。原任大支撑及绝对界仍未付。
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
@@ -46,6 +46,16 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：oddpole
+
+**R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level**（已证明）：[完整证明](results/R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level.md)。七类数1未标二挠支的原奇N与R=sf(den(J)^(1/N))：−7有效R≥N⁴/14336；−8有效R≥N²/1024，二分号域实或其C3在2未歧时R≥N⁴/16384；其余五域R≥N²/[17d(d+1)]。真实S3二分域的未歧C3经Minkowski产生真正良好奇迹差见证，五域以degree6 bC消去2处惯性而不丢非平C3。Buzzard确切weight2/trivial character降到dR，各变量r仅一次stabilize，固定2/d去Euler后Sturm层4d²R；偶阶pole无需入支撑。根直接引用旧R1325的已证解析prime，原E[N]全同模使同一奇迹被整个N整除，得全N无效R≫N^(12/5+η)；旧单p超二次界不重复计。全部常数性质分明，任大R仍未消去。
+
+核验：root/global/kummer完整18524全文独核；Buzzard2.4/2.7/3.2及Sturm9.18原文已读。根补有效常数并以R1325旧(VL.5)直接付全N新消费者，作者独核。2处全部局部例外、真实good probe与偶阶pole分支均保留。
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
