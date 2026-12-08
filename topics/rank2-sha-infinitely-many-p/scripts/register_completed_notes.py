@@ -321,7 +321,58 @@ if request.get("repair_math_links") is True:
     raise SystemExit(0)
 
 
-for item in request["entries"]:
+
+if request.get("sync_only") is True:
+    head, when = pull()
+    persist_pull_receipt("hourly-sync", head, when)
+    raise SystemExit(0)
+
+for supplement in request.get("supplements", []):
+    number = int(supplement["number"])
+    head, when = pull()
+    source = supplement["source"]
+    if not source.startswith("notes/") or ".." in pathlib.PurePosixPath(source).parts:
+        raise ValueError("supplement source must be a topic note")
+    src = TOPIC / source
+    actual = git("hash-object", str(src.relative_to(ROOT))).stdout.strip()
+    if actual != supplement["source_blob"]:
+        raise RuntimeError("supplement source changed: " + source)
+    dst = TOPIC / supplement["result"]
+    if dst.parent != TOPIC / "results" or not dst.name.startswith("R" + str(number) + "-"):
+        raise ValueError("invalid supplement destination")
+    original = dst.read_text()
+    marker = "## 补证：" + supplement["title"]
+    body = ("\n\n" + marker + "\n\n完整补证原稿见 [来源笔记](../" + source
+            + ")。以下保留全部证明正文。\n\n" + adjust_links(src.read_text(), source))
+    if marker in original:
+        if body not in original:
+            raise RuntimeError("existing supplement differs; do not overwrite")
+        persist_pull_receipt("R" + str(number) + "-supplement", head, when)
+        continue
+    if len((original + body).encode("utf-8")) >= 100000:
+        raise RuntimeError("supplement requires a separate result volume")
+    staged = []
+    handoff = TOPIC / "HANDOFF.md"
+    rotate_handoff(str(number) + "-supplement", head, staged)
+    write_checked(dst, original + body)
+    log = TOPIC / "log.md"
+    summary = supplement["summary"]
+    write_checked(log, log.read_text() + "\n" + when + "｜" + session
+                  + "｜R" + str(number) + "补证：" + supplement["title"] + "。"
+                  + summary + "完整源稿已逐字收录正式证明。\n")
+    write_checked(handoff, handoff.read_text()
+                  + "\n### R" + str(number) + "补证：" + supplement["title"] + "\n\n"
+                  + summary + "[完整证明](" + supplement["result"] + ")。\n"
+                  + ledger(head, when))
+    if len(handoff.read_bytes()) >= 10000:
+        raise RuntimeError("HANDOFF exceeds 10 KB")
+    staged += [str(p.relative_to(ROOT)) for p in (dst, log, handoff)]
+    git("add", "--", *staged)
+    git("commit", "-m", "Complete R" + str(number) + ": " + supplement["title"])
+    publish_with_rebase("R" + str(number) + "-supplement", handoff)
+
+
+for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
     source = item["source"]
