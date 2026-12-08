@@ -1,5 +1,5 @@
 {
-  "entry": "canonical_physical_contacts.py",
+  "entry": "full_density_newton.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -463,11 +463,11 @@
     ],
     "canonical_joint_normal.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_a_canonical_torus_with_physical_normal_density_directions_and_both_ordered_contact_signs.py",
-      "dd83ae348524b80a3b4099562d071b4349a570d6"
+      "e9c296558c35605e2d4997de76c83f4b0e13c61a"
     ],
     "canonical_input_chart.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_restore_the_independently_retained_positive_material_coordinates_of_the_same_canonical_torus.py",
-      "01d52679585bb22f4920c6c2b6426e5f41804799"
+      "48cdb6b5094964ac44fd3b575ad29f27234b0a28"
     ],
     "canonical_normal_bank.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_build_the_physical_normal_response_and_integrate_the_two_observed_nonrigid_velocity_corrections_on_the_selected_canonical_torus.py",
@@ -476,13 +476,25 @@
     "canonical_physical_contacts.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_price_the_real_normal_physical_contact_constraints_and_endpoint_harmonic_derivatives_before_selecting_the_material_coordinates.py",
       "7c8575b0cab43de0bfff6bce20fb97e30346898b"
+    ],
+    "additional_signed_witnesses.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_both_signed_motion_witnesses_on_the_entire_same_material_of_the_selected_canonical_torus.py",
+      "a73e6e7167dcd003a1bf2419a5513e782d47ef01"
+    ],
+    "normal_loads.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pull_each_real_contact_area_period_and_signed_motion_constraint_back_to_the_complete_scalar_normal_field_of_the_physical_torus.py",
+      "2ff73910484688accd1ada7e8487151021c22298"
+    ],
+    "full_density_newton.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_space_time_normal_newton_equation_for_a_common_canonical_density_with_actual_period_area_motion_and_curvature_constraints.py",
+      "8cc901ab382031ec77e534d70645cba70c6eb139"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Price both signed sampled principal directions, all potentially limiting ordered chord pairs and initial diameter against the selected true normal fields",
+  "subject": "Full simultaneous marked-density linear equation with true physical contact, area, period and motion cotangents",
   "additional_previous": [
     [
       16179384245,
