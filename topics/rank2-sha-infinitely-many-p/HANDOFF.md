@@ -33,3 +33,15 @@
 实际原生同步：2026-12-08T11:11:21.753416+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **3cb0b0931432d92a9ec4f77c987e1e7b5c7939eb**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T11:12:15.834820+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **f0f3aedfd0440ff767dc4d6bf803f2aa667fe812**，两 README diff 均为空。
+
+## 继续工作的精确边界与新源
+
+R1400已在8dafe86555825f27179dfc95063dae7d18b297d6合并原Poincare除差和完整二轴分布，首normal jet精确回到原导数，故无额外强迫非零项。R1403的度120整行Actions校验成功，见[证书](notes/2026-12-08-actions-certificate-for-the-second-complete-old-theta-row.md)；周期延拓证明已合并同号正文，不能将两条整个首位序列当作该参数下固定线性GM系统，但没有排除仅指定素数指标的独立比较。
+
+已审的R1404源正常推送2b0f1883c5e6c4cc8e90c476d8d78d200da6017c（blob922798244b30070deeab3e0cd0d1f8b72617f009）：[普通首位与两个固定旧留数点](notes/2026-12-08-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)，完整Teich修正保留，并降至一个分裂Frobenius差分。已审R1405源正常推送ef894fd4ec393fa788d55a3e2a619b32dbb2ae64（blobef4c7cd0dc1f3c44d3d627b31998e0282237965c）：[正型二元比较与三处全部旧投影](notes/2026-12-08-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)，D×E81与D′×E5625的完整27点关系成立，真实参考中心非零；两项仍待正式编号登记。所有三个审查者均已逐式核读。
+
+继续输入：原普通导数的整个特征零Euler积分公式、真正27点trace在theta空间中的闭包。共同二维束的模p²混合二阶由原两轴决定，不能作为排除两个原bad条件的独立约束。主目标仍未完成。
+
+实际原生同步：2026-12-08T11:14:22.060707+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **1408e3be75edef02b3f6430b8fe8b483536b4230**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T11:14:42.349654+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **5140fe2265f5a54df77056e179b9936476af3fd3**，两 README diff 均为空。
