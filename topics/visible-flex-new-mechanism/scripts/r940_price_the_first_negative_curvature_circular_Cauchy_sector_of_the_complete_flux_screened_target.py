@@ -43,7 +43,7 @@ def main():
         if not det>0:raise ArithmeticError('rotational annulus rank')
         jp=max(jp,high(abs(L*jl)))
         # K(1)=0 by the exact endpoint jets. This entire half-open interval has K<0.
-        travel=L*abs(K).sqrt()/det.sqrt()
+        travel=L*exact(high(abs(K))).sqrt()/det.sqrt()
         step=R*wt*exact(hi-lo)/(exact(lo).sqrt()+exact(hi).sqrt())
         length+=step;angle+=step*travel;velocity=max(velocity,high(travel))
     t=exact(u0);wt,ap,K=field(t,j);J=t.sqrt()*wt;jl=-(1+t*ap)/R
