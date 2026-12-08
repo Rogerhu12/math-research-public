@@ -23,3 +23,16 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：poleclass
+
+**R2119-one-ordinary-ideal-class-for-the-simultaneous-local-powers-at-all-original-poles**（已证明）：[完整证明](results/R2119-one-ordinary-ideal-class-for-the-simultaneous-local-powers-at-all-original-poles.md)。原任意非CM E/Q、任意不同实际 Cartan 域的完整原层 P=∏p^h：每个真pole q均有J∈Q_q^{×P}（split读真Tate单位、inert由q≡−1）。原F=Q√{J(J−1728)}、u+u⁻¹=2−J/432的负分支给[u]=[432]⁻¹；仅由v₂J<4/v₃J<3定义S₀。一个定向真pole理想𝔟满足 ord((432)_q mod同一norm-one S-unit像) | ord[𝔟O_S]=b |h(F)，b|P；ordinary Cl(F)还保留P[𝔟]=Σ2e_t[𝔱]。最大m=P/b时同一个norm-oneη、z有u=ηz^m；N(432η)的2赋8证明F(μ_m,∛[m]{432η})/F(μ_m)真度m，全部指定负槽有degree-one位，q1(modm)时仅该槽全裂。S₀空且F虚时全部单位消，所有真pole对432的残类阶lcm整除同一ordinary类阶，任p的不同pole可共同强制整乘积|h(F)。七域全比较下固定真ordinary probes证明F≠Q,k；d19/43/67/163有v₂J≥12、v₃J=3，故S₀自动空。任大h(F)或全局unit同解仍未排，未声称必有失败pole。
+
+核验：root/height全文；原局部Tate单位与不同K的整P、ordinary/S-class精确阶、norm-one精度及dyadic Kummer degree核；七行norm/Legendre BigInt证书；(10)所选负槽全裂范围已消歧，R2101旧恒等式不重计。
+
+
+恢复记录：17:23:11 UTC 原生终端仍不可用；GitHub core API 返回403限流。完整proof与五表已保留，按退避恢复后同推；工作期间继续逐项数学审查，未把阶段结论视为完成。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
