@@ -30,11 +30,13 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。 提交 3ea11d3c25c0af47d29146e28d722f100e7af001。
 
-第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。 本提交。
+第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。 提交 177dd82ac9c0c1bbe6dbaff46273481ba24e627c。
+
+第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。 本提交。
 
 ## 当前研究与缺口
 
-root继续原有限全局矩阵后的实际支撑与净高度。original以实际原Robert两个角的乘法H90下降、全深互反和真正边界追原混合系数；literature以同一原g的真E系数平移类核普通研究位与tame支撑，保留dyadic旧标及有理下降，不把relaxed类当通常Selmer。global维护[精确缺口](GAPS.md)。尚未取得新的成功研究p。
+root继续原有限全局矩阵后的实际支撑与净高度。original以实际原Robert两个角的乘法H90下降、全深互反和真正边界追原混合系数；literature以同一原g的真E系数平移类核普通研究位与tame支撑，保留dyadic旧标及有理下降，不把relaxed类当通常Selmer。global维护[精确缺口](GAPS.md)。根已全文核原R189（57b32716）固定点深度的正密度有界定理；75仅据其保留可选的统一精度注记，主体仍逐p取a。尚未取得新的成功研究p。
 
 ## 同步与规则
 

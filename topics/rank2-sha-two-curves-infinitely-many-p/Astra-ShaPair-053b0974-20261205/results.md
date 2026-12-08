@@ -85,3 +85,9 @@
 第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。
 
 [完整证明](results/R57-seventy-fifth-supplement-tame-tate-contributions-from-the-translated-original-robert-function-at-split-study-primes.md)。
+
+## R57.76
+
+第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。
+
+[完整证明](results/R57-seventy-sixth-supplement-a-multiplicative-descent-for-the-two-original-angles-over-the-full-division-field.md)。

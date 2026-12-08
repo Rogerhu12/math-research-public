@@ -2,7 +2,7 @@
 
 记 $E_d:y^2=x^3-d^2x$，$d=137,219$，$S_d(p)=\Sha(E_d/\mathbf Q)[p^\infty]$，取通常 Kummer 局部条件。**第一目标仍未完成。** 需要对任意有限素数集 $S$，找到 $p\notin S$ 和一个 $d$ 使 $S_d(p)$ 有限。鸽巢原理随后给同一条固定曲线在无穷多个不同 $p$ 成功。辅助素数的个数、固定 $p$ 能达到的精度及已算个例均与此量词不同。
 
-本批至第75篇已登记；三篇完整稿均已逐条提交。原非消失前件仍未证明，两个目标均未完成。
+本批至第76篇已逐条登记。原非消失前件仍未证明，两个目标均未完成。
 
 ## 两条足够的原始输入
 
@@ -31,3 +31,8 @@
 第73–74的原双角Coleman系统和Wiles互反式保持实际局部类的全部阶。惰性读数是 $(-1)^a(p+1)z_dH(O)$；普通处在原study uniformizer的双角ray上给 $\alpha^{-a}(p-\alpha)z_dH(O)$，étale dual必须配真实unramified norm lift。原mixed coefficient或原local点仍要非零；donor unit只能测量已有类。
 
 第75以同一个原正Robert函数在 $A+T_a$、$A+T_a+W_a$ 处的值，构造真实 $H^1(K,E_d[\pi^a])$ 类。一个study位primitive且非usual，另一处finite；对固定MW点的Tate配对迫有真tame贡献。双轴时可在density-one split study p上逐a选有理MW中心。完整dyadic旧标迫所有贡献q split于Gaussian域；full双轴时Frob模 $p^a$ 是标量，311过滤保原双角读数仅乘固定unit −312。这些q的旧符号与第54/55 reference ray不符，尚无原raised Euler类或原双角非零，不能由relaxed Tate贡献跳到通常Sha结论。
+
+
+## 两个原角的真正全局边界
+
+第76将真实double-cell乘法H90类降到full division field，再与任意固定原有理非挠点配全局Hilbert互反。原mixed coefficient乘该固定点的非零局部log，等于两个aux处的完整Cartan逆权幂剩余和；ordinary处理全étale primitive shell后保留unit因子。此处已经不必预先给原genus点的局部非零，但必须证明这个指定权和非零。原始某个单位不幂、某个单独conjugate residue非零、或平移构造的其他relaxed类都不等于该条件。
