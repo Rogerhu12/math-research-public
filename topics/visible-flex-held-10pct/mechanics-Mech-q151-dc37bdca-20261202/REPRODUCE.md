@@ -93,3 +93,9 @@ H2参数的measured绑定440接收的438原JSON，paired_archive=null；400经�
 [R133实际规则回执](results/runs/47761635857/extension-30-rules-refresh/output/rules.json)记23:37 UTC两仓真实pull及README未变；下次须早于2026-12-08 00:37:47 UTC。
 
 [返105°实场纯读](scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py)承接437读取的13已受步与1135块原候选。同名参数模板的source/run/job/archive待实际439归档绑定；不把原390的6步/954块断言直接用于新场。
+
+## 443扩展固定原文恢复
+
+恢复器的固定名单由8份扩为16份，新增的8份目录原文均按同一不可变提交1256228ff0ef0bd5dffff5566b4d5afb287d76b3恢复；每个入口同时登记原路径、字节数、SHA256和Git blob。先完成目录恢复，再运行原记录校验器。下一次纯读准备步骤将实际检验新增名单；当前只记录静态核验。工作流发布仅暂存本次results/runs目录及所属manifest，在最新main树上重建，恢复的目录原文不作为新输出发布。
+
+[六份纯读源码编译入口](parameters/compile_the_six_registered_pure_archive_readers_without_numerical_execution_4f20805d_job.json)只调用Python编译器核固定源码语法；不导入模块或执行物理／读档函数，数值计算数为零。
