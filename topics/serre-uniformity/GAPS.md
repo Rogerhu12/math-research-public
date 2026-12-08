@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-independent-relative-seven-class-characters-of-the-original-cubic-twists**（已证明）：[完整证明](results/R2119-independent-relative-seven-class-characters-of-the-original-cubic-twists.md)。在原BΔ好7且W=+1、各真实异常p_i≡1 mod9并过既定分母阈值的行，两个指定cubic靶各产生两条相异普通7-class字符。L=M(BΔ[7],∛p₁,…,∛p_t)有Gal=C6²×C3^t，rk₇ Cl(L)≥2+4t、相对norm核≥4t，允许p_i|Δ且不要求同一Cartan标签。完整付清两7惯性、Kummer交集、transfer及不假Sha有限的ordinary7 parity；可变field的class上界仍未付。
+
 **R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons**（已证明）：[完整证明](results/R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons.md)。任意六次扭A_c的真实E[8]比较统一到固定rank1曲线V²=U³−36U；全四Weil乘子已处理，5/7分量Q₃无点，1/3由有理3同源合并。给出精确J函数及实际s(B)=m/n，所有q≥5 pole阶恰8v_q(m²−3n²)，故范数为±2^i3^j z^{P_A}。level4首次scalar字符精确为F=a²−40ab−32b²，并补真全P共同好化trace证明，真实q≡7 mod24|a须q≥P_A²/16。根发现并修复radical符号后才正式；rank1与范数条件尚不界P。
 
 **R2119-ordinary-class-quotients-at-the-largest-original-pole**（已证明）：[完整证明](results/R2119-ordinary-class-quotients-at-the-largest-original-pole.md)。对任非整J原异常p，真实判别式点R=(c4,c6)在每个pole q的q^n层全处未歧，并可把primitive部分降到每个j≤n−v_q(m)，得到普通Cl(M(B_{−1728Δ}[q^j]))满射完整双维q^j模。Ingram–Silverman整j异常指标个数界给最大pole Q的v_Q(m)≤Z0+1，故p≥6Z0+13时首层即有双维Q类；同时保留所有pole的真m与height乘积下界。普通Kummer机制标注既有文献；明确深单pole的一般J也有该商，尚须真正消费原异常表示。

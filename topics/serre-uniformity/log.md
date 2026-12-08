@@ -313,3 +313,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 任意六次扭A_c的真实E[8]比较统一到固定rank1曲线V²=U³−36U；全四Weil乘子已处理，5/7分量Q₃无点，1/3由有理3同源合并。给出精确J函数及实际s(B)=m/n，所有q≥5 pole阶恰8v_q(m²−3n²)，故范数为±2^i3^j z^{P_A}。level4首次scalar字符精确为F=a²−40ab−32b²，并补真全P共同好化trace证明，真实q≡7 mod24|a须q≥P_A²/16。根发现并修复radical符号后才正式；rank1与范数条件尚不界P。
 核验：原全文12723及修复2147869d/blobeb64f8d0的完整差异已读；primary Chen Th1.1/1.2、§3/Cor3.4、Appendix直接核；独立2-isogeny下降给rank1、全部边界与精确pole估值核，整数多项式判别式证书实跑通过；补共同好化与两种mod2 Frobenius的scalar trace自足证明。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-independent-relative-seven-class-characters-of-the-original-cubic-twists.md完整证明及五表同步。
+在原BΔ好7且W=+1、各真实异常p_i≡1 mod9并过既定分母阈值的行，两个指定cubic靶各产生两条相异普通7-class字符。L=M(BΔ[7],∛p₁,…,∛p_t)有Gal=C6²×C3^t，rk₇ Cl(L)≥2+4t、相对norm核≥4t，允许p_i|Δ且不要求同一Cartan标签。完整付清两7惯性、Kummer交集、transfer及不假Sha有限的ordinary7 parity；可变field的class上界仍未付。
+核验：bf799151/blob20fa10f8全部5931字符及既有R2119补充7848字符根读；DMM原文Th3.3与定义、Nekovář ThA亲读，published metadata已核；逐条核C6²惯性、C3^t交集、不同Teichmüller字符与norm核，positive sign/真实双靶/原threshold未放松。
+实际pull回执：run47995037155/job147274418783 actual git pull --rebase：公2026-12-08T06:58:41Z已读3d05521d2d72aa8f0bfa7cea8270ff995ad55449，私2026-12-08T06:58:50Z已读531ad70590b22e2887d2ec59a0509e93dc3851af；根/题/私根三README原blob无变，root已核实际回执与空差异。
