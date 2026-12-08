@@ -140,6 +140,7 @@ def main():
     radius=F(int(3*rho*10**6/4),10**6)
     grid=np.linspace(-float(radius),float(radius),GRID)
     sub=np.linspace(-float(radius),float(radius),4*LAST+1)
+    grid[CENTER]=0.;sub[4*CENTER]=0.
     z=chart.grid(83,47,(.291,.731))
     H=joint.common_metric(m,z,old['coef'])
     rows=[]
@@ -166,7 +167,9 @@ def main():
                     macro=abs(x[-1]['chord']-x[0]['chord'])/2)
     before,after=map(summary,hist)
     ok=after['radius']>=R and after['macro']>.3*ray.END+.001 and after['log']<before['log']-1e-5
-    out=dict(retained=bool(ok),parent_ray=new['ray'].tolist(),old=before,proposal=after,
+    out=dict(retained=bool(ok),parent_ray=new['ray'].tolist(),old=before,proposal=after,frozen_initial_metric_floor=hist[0][0],
+             largest_held_before_time=int(np.argmax([v['log'] for v in hist[0]]))/64,
+             largest_held_proposal_time=int(np.argmax([v['log'] for v in hist[1]]))/64,
              knots=offsets.tolist(),train_cost=list(cost),raw_reach_bound=str(rho),ambient_lipschitz_upper=str(L),
              ambient_hessian_upper=str(hess),signed_radius_window=str(radius),seconds=time.monotonic()-tic)
     np.savez_compressed('actual-torus-with-area-fixed-signed-normal-time-knots.npz',coef=co,material=mat,
