@@ -1,6 +1,6 @@
 import {I,add,sub,mul,div,exp,log,sqrt,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 
-export function priceCap(side,s,j=20480) {
+export function priceCap(side,s,j=20480,withBody=false) {
  if (!Number.isSafeInteger(j)||j<20480) throw Error("external high Fourier cut");
  const m=(...v)=>v.map(I).reduce(mul),a=(...v)=>v.map(I).reduce(add);
  const d=(x,y)=>div(I(x),I(y)),r=x=>sqrt(I(x)),sq=x=>m(x,x);
@@ -66,9 +66,32 @@ export function priceCap(side,s,j=20480) {
  const capNorm=m(normal,r(n),M,momentWp),pNorm=m(normal,pow(n,d(1,6)),mult,Croot,Js);
  const WFh=a(m(capNorm,outerLift(Hh,Hhx)),m(pNorm,stH));
  const WFp=a(m(capNorm,outerLift(Hp,Hpx)),m(pNorm,stB));
- const out={weightUpper:mult,frobeniusHeight:WFh,frobeniusMomentum:WFp,capFromHeight:cutHs,capFromMomentum:cutPs,residualFromHeight:hr,residualFromMomentum:pr,s:I(s),width:rad,dist,thetaArg:angle,shear,coercivity:residue,localForm:beta,localNormSquared:K0,traceForm:M,lowLift:low,highLift:wp,weightedPrice:price};
+ const volume={};
+ if (withBody) {
+  // Entire meridional-latitude measure, first using the exact positive QJ identity.
+  const mK=I(1062),uu=I('1.002'),L=I('5.75'),Wm=I('4.427'),bmin=I('.388'),gmin=I(side?'.2326':'.4021');
+  const adverse=I(side?'2.15':'.10'),Cy=r(d(m(Wm,r(Wm),E(adverse),dif(dif(E(m(uu,L)),1),m(uu,L))),m(bmin,sq(gmin),sq(uu))));
+  const dam=d(bmin,m(Wm,r(Wm))),cb=d('1.142',bmin),cbt=d(d('1.142','.2431'),'.005');
+  const waveFar=r(a(m(sq(Cy),a(1,sq(mK))),sq(a(d(1,r(dam)),m(a(g,cbt,m(mK,cb)),Cy)))));
+  // Uniform L² substitution in the translated collar; sigma' multiplies the weighted angle slot.
+  const aj=d(m(ql,mpsi,E(neg(ht)),r('.630')),m(wu,'7.526')),ga=d(E(m(mK,dist)),r(aj));
+  const wideCb=d('2.815','.0305'),ctx=d(wideCb,dif(R,dist)),cc=d('1.142','.2431'),cross=a(ctx,m(mK,cc));
+  const weakR=t=>m(ga,J,r(a(m(sq(t),a(1,sq(mK))),sq(a(1,m(t,cross))),sq(nu))));
+  const b0=m(weakR(l),r(K0)),global=r(a(sq(waveFar),sq(b0)));
+  const bh=weakR(lh);
+  const far0=d(m(beta,r(K0),global),residue);
+  const cutSq=a(side?'912349.314':'12255.772','8.108405'),cutFac=d(m(beta,r(m(K0,cutSq))),residue);
+  const weak=m(normal,r(n),momentWp,a(bh,far0)),polar=m(normal,r(n),momentWp,cutFac);
+  const only=m(capNorm,low);
+ Object.assign(volume,{ordinaryHeight:only,positiveMaterial:weak,originalCutSource:polar,outsideEnergyDual:waveFar,collarEnergyDual:b0});
+ }
+ const out={...volume,weightUpper:mult,frobeniusHeight:WFh,frobeniusMomentum:WFp,capFromHeight:cutHs,capFromMomentum:cutPs,residualFromHeight:hr,residualFromMomentum:pr,s:I(s),width:rad,dist,thetaArg:angle,shear,coercivity:residue,localForm:beta,localNormSquared:K0,traceForm:M,lowLift:low,highLift:wp,weightedPrice:price};
  return Object.fromEntries(Object.entries(out).map(([k,v])=>[k,toFloat(v)]));
 }
 
 if(process.argv[1]?.endsWith('R596-positive-cap-analytic-ports.mjs'))
- console.log(JSON.stringify([20480,36658].map(j=>[j,priceCap(0,'.00043',j),priceCap(1,'.00033',j)])));
+ {
+ const vol=process.argv.includes('--volume');
+ const cuts=vol?[20480,24576,28672,32768,36658,40960,49152,65536]:[20480,36658];
+ console.log(JSON.stringify(cuts.map(j=>[j,priceCap(0,'.00043',j,vol),priceCap(1,'.00033',j,vol)])));
+ }
