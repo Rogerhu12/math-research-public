@@ -27,7 +27,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[原圆管](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)的平行输运角严给265.228 ppm下界。新闭体已改变整条空间轴、非圆截面及整面法向位移。用实际逆调和图对完整三分量度量和标位求导，五个接受步后独立65时最大双态对数谱差0.997716，初末采样直径2.65628/2.79217，最大焦积0.993989，双签材幅0.31386/0.44076 D₀。现放开闭面全部XYZ并独立验证真实端径；新体连续管与1 ppm共同g仍未取得。[全场和原工件](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)。
+[原圆管](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)任连续注册至少265.228 ppm。[新闭样条](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)全时材图Jac>.473、G±rII严格正。初径判定取有理(2658/1000)²区间下端，故D₀≤2.658，r=.2658≥D₀/10。双签材幅>.313656/.440477 D₀，δE>.0675406；远双法弦未全封。该注册一真切方向强迫共同g误差>.46121。[另放开全XYZ的八步物](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)独立65时双态对数谱.906451，两签材幅.314755/.440851 D₀（采样）。全新物的连续管和1 ppm共同g仍待。
 
 ## 共同完成门
 
