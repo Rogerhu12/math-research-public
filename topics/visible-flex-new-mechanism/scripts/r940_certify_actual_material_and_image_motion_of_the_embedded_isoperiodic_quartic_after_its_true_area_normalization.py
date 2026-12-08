@@ -84,7 +84,7 @@ def main():
         result.append(dict(sign=record['sign'],rho=float(lb/cap),strict_ratio=str(lb/cap),
                             witness_labels=ids,weights=weights,positive_minors=[float(x) for x in marks.verify(*xy,weights,record['sign'],F(lo,100000))]))
     raw=labels['terminal'];ids=ConvexHull(raw).vertices
-    d=squareform(pdist(raw[ids]));i,j=map(int,ids[np.unravel_index(d.argmax(),d.shape)])
+    d=squareform(pdist(raw[ids]));i,j=map(int,ids[list(np.unravel_index(d.argmax(),d.shape))])
     a,b=point(1,i),point(1,j)
     mindiam=lower_sqrt(sum((u-v)**2 for u,v in zip(a,b)))-2*terr
     de=(mindiam-cap)/2
