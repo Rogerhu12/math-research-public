@@ -2,14 +2,7 @@
 
 设 \(D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225\)。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 \(p\) 有整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。只要在任意有限素数集之外都能找到一个 \(p\)，使这三条曲线至少一条通过以下任一充分检验，抽屉原理便给出目标。目前已证 \(D\) 在 \(5,7,11,13\) 处、\(D'\) 在 \(7,11,13\) 处满足通常有限性。无穷多个不同素数的命题仍开。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
-[截至R1444的完整原页](notes/2026-12-08-open-through-r1444-b7b7c46f4aec.md)逐字保存本次整理前的全部公式和更早归档；相对链接以课题根为基准。
-
-[截至R1438的完整原页](notes/2026-12-08-open-through-r1438-359d60c1f8ef.md)逐字保留压缩前的全部检验、归一与公式，原相对链接以课题根为基准。
-
-[截至R1434的完整原页](notes/2026-12-08-open-through-r1434-99a84311283d.md)逐字保存本次压缩前全部公式，相对链接仍以课题根目录为基准。
-
-[本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
-
+[截至R1446的完整原页](notes/2026-12-08-open-through-r1446-48ed5a19f511.md)逐字保存本次整理前的全部公式、已证输入和更早归档；原相对链接以课题根为基准。
 
 ## 当前全深乘积与指定原导数
 
@@ -39,17 +32,21 @@ R_p(G)=p^{-(2+1/(p-1))/p^{\nu+1}}.
 $$
 $\Phi,F,G$ 的复单位圆自然边界均已证明。所有好分裂素处的原赋值有 $O_\epsilon(N^{2/3+\epsilon})$ 上界，保证 $F$ 的对数导数在单位盘解析；原私人素数进一步强迫 $\sum_{\ell\ {\rm split}}\log^+(1/R_\ell(F))=\infty$。因此不能略去分裂处真实损失。当前仍需证明无穷惯素处的原整性失败或有限赋值。[完整判据与Euler补证](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)
 
+R1444第二补证进一步给 $\ell\nmid N$ 时的原分裂赋值平方根界；对压缩 $G$，保留惯部分的稀系数序列排除单位盘内任何亚纯零极，其半径低于一时不能作更大亚纯延拓。R1445纯第一层使分裂半径损失至 $Y$ 的累计至少 $\gg\sqrt Y/\log Y$，仍须另付惯素原导数的非零。[两标记线与压缩半径](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)
+
 ## 原积分的有限首变化阶
 
 R1446在原 $E_{225}$ 四次模型给完整偶球的 $K$ 下降和真实 $j$ 共轭，所有角矩 $J_n\in\mathbf Z_p$，仅六的倍数可能非零。沿 $g(z)=1+z(9\delta+j(2-9\delta))$，完整积分 $M(g(z))-M_0$ 有精确首项 $a_*z^{6k_0}$，$a_*\ne0$；首阶至多 $(1/2+O(1/\log p))p^2$。这个有限阶估计控制变化，并未给 $M_0\ne0$。[完整下降、局部展开与矩界](results/R1446-finite-nonflatness-and-the-first-angular-degree-at-the-original-row.md)
 
+## 单辅助素数的完整第一层积分
+
+R1447已在同一个辅助分裂素数 $q$ 的第一球构造两个真实非轴标记和连续标记段，全部旧态及 $q-1$ 个单位方向保留。有理多项式 $P_H$ 对完整非主角色和精确消去前 $H$ 个六角项，归一结果逼近 $(1-c_q)M_0$，其中 $1-c_q$ 是研究素数处的单位。对 $v_pz=r$，余项估值至少 $6(H+1)r-\log_p(6(H+1))-v_pP_H(1)$，辅助素数满足 $p^{2r}\ll q\ll C^{H+1}p^{2084(r+1)}$。取 $H=\lfloor\sqrt r\rfloor$ 后，测试系数的对数高度为 $O_p(\log q)$；若原中心值为零，完整滤后周期的估值除以 $\log_pq$ 趋于无穷。需要的是这个指定完整周期本身的算术限制，系数高度不能替代周期高度。[完整单素数证明](results/R1447-the-full-first-sphere-filter-at-one-split-prime-for-the-original-integral.md)
+
 ## 保留完整原行的已证输入
 
-R1432的Hamilton模型保留同一 $E_{225}$ 原导数和严格秩零参考 $E_{400}$；四轴非对角的三进全导子含阶九。R1433的完整奇邻矩非零，六期表及交叉式 $F_H=WF_G+(U+W)B_G/4$ 保留全部质量、$W'$ 和野标签。R1434首球Fourier支撑在惯素密度一上无界，仍容许原principal级数恒零。R1435两个固定旧表的原一阶和只有 $o((p+1)N^2)$，未达到原消零所迫的 $N$ 整除尺度。[原模型](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md) · [完整奇邻与六补证](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md) · [支撑](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md) · [联合分布](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)
+R1432保留同一Hamilton原导数，R1433付清非零奇邻、六期表与交叉式，R1434–R1435给完整支撑和联合分布但未达到原消零尺度。R1436必须用已纠正的 $B_{3,\infty}$ 四次模型；旧Hamilton版本及全二维断言已撤回。R1437的全域Cauchy和指定proper换位限制、R1438的原奇矩及两期、R1440的完整倾斜轴和两端质量均不可删掉其适用条件。这些证明与准确相位全部保存在上方完整原页及各正式结果；它们仍允许原单积分为零。
 
-R1436的四次模型必须在 $B_{3,\infty}$，三进全表示维数12或4，单位环面不变子空间才二维；旧Hamilton版本已撤回。替代普通CM字段的切线不等于原反圆分方向。R1437排除原Cauchy微分的所述全域有限代数原函数及换位proper曲线的原全好Hecke系统，仍允许独立的单点算术公式。R1438的 $E_{-200}$ 原奇矩非零和完整两期关系保留两端及全部Busemann权，目标仍为偶矩。R1440的倾斜轴完整六项偶投影、两端质量、12反周期及13/19相位亦已付清；分布独立不排原单积分消零。[正确四次模型](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md) · [全域限制](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md) · [原奇矩](results/R1438-the-single-rank-one-pair-in-the-complete-quartic-moment-and-the-two-period-gaussian-ray.md) · [完整倾斜轴](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)
-
-R1422–R1429已付清固定旧投影、四个严格秩零参考、同号整野圆盘为零、两个原单对数各占首导一半，以及两个奇邻的非零增广。真实原周期的未平方交叉式和绝对归一保证：$n=t(p+1)$、$1\le t\le p-3$、$12\mid n$ 时原首位非零等价 $v_pH_{C_i}(n)=2$。仍须在任意有限素数集之外使两原首导至少一个非零；允许任意有限正赋值，再用固定二元组抽屉原理。[完整固定输入](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) · [两个半首导](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md) · [奇邻增广](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md) · [未平方归一](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)
+R1422–R1429已付清旧投影、严格秩零参考、两个真实单对数各给原首导一半、奇邻非零增广及未平方周期的绝对归一。对 $n=t(p+1)$、$1\le t\le p-3$、$12\mid n$，原首位非零等价 $v_pH_{C_i}(n)=2$。仍须在任意有限素数集外使固定两条原首导至少一个具有有限赋值，再用抽屉原理得到固定曲线。[全固定输入](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) · [两个半首导](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md) · [未平方归一](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)
 
 ## 分裂素数的原一阶导数
 
