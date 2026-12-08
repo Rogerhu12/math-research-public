@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1312（原 Heegner 导数第三位的单个环类多项式公式）**。在原六次 CM 标记的粗坐标上，用完整首壳环类多项式、模多项式的一阶偏导数及原映射微分计算正则迹与边界至模 $p^3$。所得余数读回同一原系数 $h_{B,p+1}/(p\lambda_p)$，其跨素数非零仍开。[完整证明](results/R1312-the-third-digit-of-the-original-heegner-derivative-from-one-class-polynomial.md)。
+
 - **R1311（一个细化的四元数权切向读取完整原 CM 周期）**。在相应精细化根的整个谱簇上构造原权切向及完整周期。两个固定有限投影、右侧对合和原归一保留，首阶周期是否在无穷素数上非零仍开。[完整证明](results/R1311-one-refined-quaternionic-weight-tangent-for-the-full-native-cm-period.md)。
 
 - **R1310（两个原测试与一个多项式 Wronskian）**。固定旧群两端的符号与两处真实零点把有向 Cauchy 首位化为有序 Wronskian。完整分母因子和原扭曲相位均保留，原值跨素数非零仍开。[完整证明](results/R1310-the-old-unit-sign-and-one-polynomial-wronskian-for-the-native-cauchy-value.md)。
