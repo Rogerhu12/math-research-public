@@ -1,0 +1,1 @@
+2026-12-08 UTC / GPT62-ShaPair-f13c8a64: native partial clone both repos twice failed DNS; API rules and recent sources read. #84 initial claim secondary403, backoff; R1 original Y2 two-moment compression with exact length-two kernel, full proof retained locally. No actual pull, no subagent, no successful new p.
