@@ -1,0 +1,8 @@
+{
+  "source_commit": "8aa54332473406009fa59a35924e8812d5a95dfb",
+  "retained_current_manifest": "results/runs/48184919976/extension-1-preserve-H040-soft270-M12-and-M16-original-ZIP-bytes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3809,
+  "tracked_directory_before_bytes": 198584954,
+  "registry_sha256": "5846589856fa5b230881b62ce7d80aa8d74985b0587c888d47f5c612d7b5e145"
+}
