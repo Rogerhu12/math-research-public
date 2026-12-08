@@ -117,8 +117,6 @@ def main():
     z=material((41,47),.418);hold=material((61,67),.726)
     ts=np.unique(np.r_[0.,(np.arange(21)+.157)/21,1.])
     more=np.unique(np.r_[0.,(np.arange(47)+.421)/47,1.])
-    # The retained physical station contains several large sparse integration
-    # operators. A streaming evaluation visits each genuinely new epoch once.
     store_train={};store_held={}
     for t in np.unique(np.r_[ts,more]):
         t=float(t);train=t in ts;test=t in more
@@ -129,6 +127,15 @@ def main():
         world.cache.pop(t,None);world.fam.cache.pop(t,None)
     G=np.stack([store_train[float(t)] for t in ts])
     F=np.stack([store_held[float(t)] for t in more])
+    from exact_harmonic_target import compare
+    gauge,chosen,best=compare(z,G,(41,47),hold,F,material((69,79),.173),(13,15),world.cap/10)
+    (out/'one-torus-target-with-prescribed-harmonic-class-and-total-area.json').write_text(json.dumps(gauge))
+    maps,density=chosen
+    np.savez_compressed(out/'one-global-positive-density-and-material-chart-with-exact-area-and-periods.npz',
+                        chart=np.stack([c for axis,c in maps]),density=density,
+                        H=gauge[best]['H_parameters'],area=float(gauge[best]['intrinsic_curvature_grid']['input_target_area']),
+                        shape=[13,15],physical_material_fraction=h,candidate=best)
+    print('one comparison metric in the required marked conformal and area class',gauge,flush=True)
     obj=SpatialTarget(z,G,shape=(13,15))
     raw=obj.C.copy();first=obj.fit();e0=obj.evaluate(hold,F)
     zc=material((35,39),.31);zh=material((69,79),.173)
