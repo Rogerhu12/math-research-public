@@ -45,11 +45,9 @@
 
 [旧八球路径排除](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[紧支真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)保原作用范围。
 
-## D cap　保两块真硬盘的全自由软环
+## D cap　移动双鞍与全闭球共度量
 
-[原正宽鞍片、平座、圆角与球帽](results/R940-the-shorter-wide-saddle-and-its-narrow-material-throat-pass-every-ordered-cross-ball-test-against-the-entire-fixed-receiver.md)的硬区保持共同度量。原最大可见星体初径恰为4.82，初两组真内距下界4.055/3.666。[真实整条角接缝](<results/R940-a-whole-contact-curve-meets-the-true-moving-saddle-corner-and-the-rounded-receiver-with-every-radial-segment-admissible.md>)提供了自由内足。对该最大星体的完整双偏置，[四真足严格反例](<results/R940-four-physical-sites-force-the-full-diameter-preserving-saddle-closing-below-radius-476.md>)给出边界reach<.476，低于所需.482。此实体退出。原初两隔板的强制内距与原软体的厚度证分属原构造。
-
-新输入保初末主标P和Q。鞍面椭圆材料域取 $s=-.375+.975r\cos\theta$、$v=.045r\sin\theta$，另一盘取以原Q为极的独立静球盘。两盘之间释放全部原平座、圆角、球弧及第二隔板。对整补环直接求各时刻三维位置并共同确定初度量，同时要求真实初面P至Q长度足够、各时结合两硬盘有双侧法管、相界二阶迹一致。此前鞍带的[内禀曲率坐标](results/R940-two-independent-intrinsic-curvature-invariants-fix-the-continuous-identity-registration-of-the-moving-saddle.md)可在其保留下的非退化开片固定连续等距配准。新整闭形和固定g尚待求。
+[完整椭球双鞍](results/R940-a-rounded-oblate-ellipsoid-carries-two-moving-exact-saddle-disks-with-a-uniform-complete-normal-tube-and-a-macroscopic-material-chord.md)覆盖每个真实时刻与全部材料，法管≥.53、初径恰4.60、材幅≥1.52，两个已配准的开鞍盘逐材同g。原最大星体双偏置的四真足反例e92f991d与六相锥余63345a75只适用于各自旧物。当前缺口是整个连接区的一张固定g。九时f23fe191从已证整管的几何母体出发，在固定各硬盘的周期弧长坐标中比较所有36对真实相对谱，并给三维环境自由度一个全时可保管的预算。验收还须整材料、整时、真共同g和可精化的误差。
 
 ## 共同完成门
 
