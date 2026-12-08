@@ -58,7 +58,7 @@ jobs:
           set -euo pipefail
           pip --quiet install numpy==2.2.6
           mkdir -p "$RUNNER_TEMP/middle"
-          node topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-clipped-middle-curvature.mjs "$RUNNER_TEMP/original/r592-p46-complex-inputs/metric.json" "$RUNNER_TEMP/middle/clipped-curvature.json"
+          node topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-clipped-middle-curvature.mjs "$RUNNER_TEMP/original" "$RUNNER_TEMP/middle/clipped-curvature.json"
           OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_middle_metric_speed.py "$RUNNER_TEMP/original" "$RUNNER_TEMP/middle" "$RUNNER_TEMP/middle/clipped-curvature.json"
       - uses: actions/upload-artifact@v4
         with:
