@@ -1,6 +1,6 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "d7771b82d8b7d9ea161b2a109bb78ed42b20f3d1",
+  "reviewed_commit": "343d17fcf2c8f73f7271d74f99edbb50f1ead23a",
   "entries": [
     {
       "number": 1394,
@@ -18,5 +18,6 @@
       "title": "原分裂首位的一个固定 CM 中心与线性数量的独立输入系数",
       "summary": "在实际单一模参数映射下，保留全部超奇异像和 Miller 常数，将原首位写为固定 CM 曲线 O 处一个精确剩余。完整最高阶系数保留；有理性和 Padé 恢复把独立局部输入或饱和模 p² 高权截面输入压到 O_N(p)，未据此宣称无限多素数非零。"
     }
-  ]
+  ],
+  "retry_reason": "Retry after concurrent results.md edit caused the 2026-12-08 08:50:14 UTC rebase conflict; preserve the independently reviewed sources and the new R1395 supplement."
 }
