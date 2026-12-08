@@ -6,7 +6,9 @@
 
 原固定 E24/E−648 与参考 E−8、E−72 的 Heegner 比，在普通与惰素处都已接到通常主部；未闭的是同一原一阶导数在无穷素数处非零。固定 K=Q(√−7) 的 ±506 曲线族仍保留原整阈值，不能用被抵消的首位代替。高斯固定曲线 C34 的原二维类及其首反循环判据已由 R1350 明确；同一原首导数在无穷素数处非零仍须证明。
 
-本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的八件原备份已于 04:53–05:01 UTC 逐字取回；原证明、整数脚本及旧交接已在 main 独立保存，正式登记等待 .github/workflows/rank2-sha-certify-253.yml 的完整整数证书成功。不得以旧共享索引覆盖后续结论。持久 Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；rank2-sha-active 窄稀疏工作树已重建，两处 core.worktree 均已修复，04:55:16 UTC 原生 pull 成功。八件原件仍在 /workspace/scratch/6b80cebbbeaf/global-pending/R1315-publish/。随后磁盘满，继续文本接口与 Actions；保留所有原件和历史回执。\n\n## 本次继续登记
+本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的八件原备份已于 04:53–05:01 UTC 逐字取回；原证明、整数脚本及旧交接已在 main 独立保存，完整整数证书已成功，R1315 的原 result 亦逐字恢复，原索引及日志条目已合入最新文件。不得以旧共享索引覆盖后续结论。持久 Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；rank2-sha-active 窄稀疏工作树已重建，两处 core.worktree 均已修复，04:55:16 UTC 原生 pull 成功。八件原件仍在 /workspace/scratch/6b80cebbbeaf/global-pending/R1315-publish/。随后磁盘满，继续文本接口与 Actions；保留所有原件和历史回执。
+
+## 本次继续登记
 
 ### R1363：原高斯未分歧单位的精确二元 Eisenstein–Kronecker 矩
 
@@ -25,3 +27,9 @@ Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化�
 在同一嵌入与共同射线域中保留外部字符系数，四个真实全局单位处于互异字符分量；Brumer 定理及全部代数局部归一给四读数线性独立。由此排除两处读数的非零代数倍数关系，不推二次行列式或 E 的估值上界。[完整证明](results/R1365-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md)。
 
 实际同步：2026-12-08 05:00:41 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **60c5f1df22c910e92d77558b5590db4867d500cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## R1315 原件及证书已恢复
+
+[完整原证明](results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md) 于 74adcfd1ca60cb6930529db45cf8a12f6b8d18d8 逐字保存并回读一致。八次同源的四条 Fourier 行中，秩零单位在原两高秩和里准确抵消；高秩 ±506 的 p⁴/p⁵ 阈值未降低。
+
+实际同步：2026-12-08 04:58:47 UTC，Actions run 47990571750 / job 147221562513 实际 git pull --rebase origin main；本次已读 origin/main **2b54ae9794b3838f083b4d2d93ad795cdc98aec6**，相对 cea494f6aab9fa03ee41960666d25fa231187095 两 README diff 空。原证书 SHA256 46bbb1159cc89d96ece070e3b3564e02a081d1071467a55b9e523e50f1462630，加独立 Machin π 界，严格给 L(+253,1)∈(0.972,0.973)、L′(−253,1)∈(11.925,13.765)。原八文件备份仍保留；不再有 R1315 待恢复项。
