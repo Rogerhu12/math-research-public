@@ -189,3 +189,56 @@ The geometric advantage of preserving \(\rho\) can also be stated exactly. Suppo
  D_{\mathrm{new}}^2\le D_{\mathrm{old}}^2+8\|\delta w\|_\infty. \tag{25}
 \]
 The equality uses actual central symmetry; it is not an estimate of diameter from an arbitrary one-sided sample. Keeping \(w\) fixed while redesigning the radial metric therefore keeps this diameter exactly. It does not keep the induced metric, principal curvatures or reach fixed. Actual material displacements, the circular hard region, every angular Gauss row and the normal tube still have to be paid by the same final object and its entire motion.
+
+
+## A true positive-curvature cap: Dirichlet inverse, its boundary form, and the missing return
+
+Let a compact smooth disk already have an actual immersion \(F_*\) with the fixed metric \(g\), \(K_g>0\), positive support \(h_*\), and a constant ambient direction \(e\) such that
+\[
+ Z=(F_*-o)\cdot e>0
+\]
+on the whole closed disk. Work, for example, in \(C^{2,\alpha}\) with sufficiently regular fixed coefficients and boundary. The hypotheses refer to this actual cap, not to an arbitrary off-equation trial. Put \(B_*=\nabla^2w_*-g\), and let \(L\) be the scalar linearization already proved above. Since \(E(w_*)=0\), \(B_*\) is definite. Actual translation gives \(LZ=0\). The divergence identity gives, with \(a=h_*^{-3}\operatorname{cof}_g B_*\),
+\[
+ h_*^{-3}L(Z\psi)
+   =Z^{-1}\operatorname{div}_g(Z^2a\nabla_g\psi).          \tag{26}
+\]
+This follows directly by expanding the right side and using \(LZ=0\). Choose \(\epsilon=\pm1\) so \(\epsilon a\) is positive definite. Compactness, strict definiteness and \(Z>0\) make \(Z^2\epsilon a\) uniformly elliptic. Its zero-Dirichlet energy is coercive by Poincare. Consequently a zero-Dirichlet solution of \(Lv=0\) vanishes, and the divergence Dirichlet problem gives an inverse for every forcing; elliptic regularity gives the corresponding Schauder inverse. There is no unverified finite-dimensional rank assumption in this assertion.
+
+The quadratic identity
+\[
+ E(w_*+v)=Lv+\det_g\nabla^2v+K_g|dv|_g^2                 \tag{27}
+\]
+then gives a unique local \(C^{2,\alpha}\) scalar solution for every sufficiently small perturbation of the complete Dirichlet function, with \(g\) fixed. This is the usual implicit-function argument with the displayed invertible derivative. Smallness preserves \(w>0,d>0\) and the definite branch. The resulting \(K_\gamma=1\) metric on a disk has its spherical development after one frame is fixed; near an embedded reference cap the developed physical cap remains embedded. This is a local statement. It does not continue a large boundary homotopy through loss of positivity, ellipticity, embeddedness or a blow-up of the inverse.
+
+There is also an exact boundary check for the linear Dirichlet-to-Neumann map. If \(Lv=0\), \(v=f\) on the boundary, and \(\nu\) is the outward \(g\)-unit conormal, then
+\[
+ \epsilon\int_{\partial M}
+ f\left(a\nabla v\cdot\nu-\frac fZ\,a\nabla Z\cdot\nu\right)ds_g
+ =\int_M Z^2\epsilon a\left|\nabla(v/Z)\right|^2dA_g
+ \ge0.                                                   \tag{28}
+\]
+The right side uses the quadratic form of \(a\). Equality holds exactly for \(v=cZ\) on a connected disk. Polarization makes the boundary form symmetric. A genuine cap therefore supplies its whole Neumann function through a well-posed problem; those values cannot be independently chosen to match an imperfect shoulder.
+
+For a rotational actual reference, write
+\[
+ g=A(t)^2dt^2+R(t)^2dq^2,\quad
+ F_*=(R\cos q,R\sin q,z),\quad
+ p=R_t/A,\quad c=\sqrt{1-p^2},\quad z_t=Ac.
+\]
+Assume \(c>0\) off the regular pole, \(z>0\), and
+\(\sigma=Rc-zp>0\). Then \(Z=z\), \(h_*=\sigma\), and the outward convention of this result gives principal curvatures
+\(-KR/c,-c/R\). With \(v=z\psi\), the full nonlinear equation (27) becomes
+\[
+ (P\psi_t)_t+Q\psi_{qq}
+ =\frac{ARz}{\sigma^3}
+       \left(\det_g\nabla^2v+K|dv|_g^2\right),\qquad
+ P=\frac{z^2c}{A\sigma^2},\quad
+ Q=\frac{z^2AK}{c\sigma^2}.                               \tag{29}
+\]
+Both coefficients are positive. A Fourier mode \(k\) has the exact radial operator \((P\psi_k')'-k^2Q\psi_k\). Smooth polar regularity is imposed on the whole disk, rather than by dropping a last ring: nonzero modes have their regular \(u^{|k|}\) branch in polar distance \(u\), while the zero mode is even. This supplies a full radial Green problem for the actual fixed metric. Numerical iteration still has to prove convergence of the nonlinear source and return the true Neumann data.
+
+Finally suppose a true cap and a true shoulder solve \(E=0\) for the same smooth metric and have matching \(w\) and normal derivative along their common material boundary. Their tangential and mixed Hessian entries then agree. The Gauss equation
+\[
+ B_{\nu\nu}B_{\tau\tau}-B_{\nu\tau}^2=K h^2
+\]
+uniquely determines the remaining normal Hessian entry since the definite cap has \(B_{\tau\tau}\ne0\). Thus the complete two-jet of \(w\), and the one-jet of \(\gamma\), match. Align one spherical position and orthonormal frame at one boundary point. The common boundary frame ODE then aligns the whole boundary and its derivatives; its connection gives matching second derivatives. The physical developments \(F=o+\sqrt{2w}\,\omega\) therefore weld in \(C^2\). This alignment uses one rigid orthogonal choice, not unrelated fits at each angle. Global development, both caps, the complete angular equation, material displacement and the normal tube remain responsibilities of the final whole-sphere construction.
