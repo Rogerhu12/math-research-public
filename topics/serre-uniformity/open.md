@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2117补充：两个真实极点块的四次方界与固定五同源**（已证明）：[完整证明](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md)。原共M双平方的任一有理half给真实order-labelled互素 $XY=b$，各 $\operatorname{sf}(X),\operatorname{sf}(Y)\gg_\epsilon p^{4-\epsilon}$，故sf(b)≳p^(8−ε)；常数可无效。所有p>37的同一Frey模p系统严格为 $E_*^{((z/3))}$，$E_*:y^2=x^3+4x^2+6x$，768完整谱、显式5核和mod4标架已付。模16角色在Q√−2/Q√6的双卷积与真坏pole质量给各块界；3|N时sf(b)≳p^(16−ε)、max(a,b)≳p^(72−ε)。这些是同一原half必要条件，未强制所有原输入有half；任大两块与其余指标仍留。
+
 **R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
 
 **R2118补充：一个固定辅助素与全部原Cartan深度**（已证明）：[完整证明](results/R2118-one-fixed-auxiliary-prime-and-all-original-Cartan-depths.md)。固定已精确认证的 $\ell_0=32977401073$，令 $T_{\ell_0}=\prod_{v_qJ<0,\ \ell_0\nmid v_qJ}q$、U/R为两真实正接触。对所有非CM原E、所有K和全部p>37深度，有有效绝对 $P(E)=\prod p^{h_p}\ll(6URT_{\ell_0})^C$。辅助扭点场的固定次数与TZ真有理素界、全符号平均及同类积界付唯一自扭域；没有二次合成域次数、原p数量或深pole的代价。若全极点阶为这固定素的倍数，得 $P(E)\ll(6UR)^C$，允许任一接触为空。T含实际原浅pole，仍可任大；未给绝对Serre界。
@@ -22,7 +24,7 @@
 
 1. **全部K和一接触CM。** 固定辅助素及类数一的同一主理想均已正式。单个原p的两接触有效界不含域数或分母支撑；仍有U=1的非M类数一、R=1的M、任大U/R及全部域联合积的 $2^{\omega(R)}$。global继续固定小辅助层与真实浅pole的组合，及空接触下同一CM比较；必须保真实原域和真实约化迹。
 
-2. **原half的两块真实平方自由支撑。** [固定5同源与四次方下界来源](notes/2026-12-08-the-five-isogeny-and-the-fourth-power-bound-for-each-original-pole-factor.md) 已根全文读，固定768完整Brandt证书也独立执行。待正式页合并真实order-labelled X/Y、mod4标架、mod16迹角色和短理想和；不能只引用一般数域Burgess而跳过实二次单位边界。三倍half的 $9\nmid N$ 要由真实三进分母强制，不能额外假设。后续另一端双迹及Tate幺幂尚由height核。
+2. **原half的两块真实平方自由支撑。** [两真实sf块与固定五同源](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md) 已完整正式；原half的两个order-labelled因子各有无效四次方下界，三倍指标由真实三进分母强制9∤N，得到sf(b)十六次方及max(a,b)七十二次方。真实短理想和、mod4标架和768全谱均已付，不再列为待证。尚余任大两个sf块、3∤N与未强制half的原输入；另一端双迹、Tate幺幂及更大完全幂指数由height继续核，不能以这些必要条件宣称原曲线不存在。
 
 3. **指定Mordell靶的增秩。** [两个全部K的有理靶](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)与[只依p的三次域](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)已正式。两靶同时正秩尚可能；p≡1 mod9的负根号行中心值同时零，不能要求逆向至少一项非零。原$(c_4,c_6)$非挠点已排现查零Selmer稳定性的初始假设。matched common-power的几何秩零已修正CM中心论证，根下一正式；特化跳秩仍不能删去。
 

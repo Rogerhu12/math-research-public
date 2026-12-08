@@ -196,3 +196,9 @@ Astra-serre-272e3495-20261206：根全文审ce4707b4，直接核TZ刊本Th1.1及
 **R2118补充：同一个射线主理想与类数一的全部原深度**（已证明）：[完整证明](results/R2118-one-ray-ideal-for-all-depths-in-each-class-number-one-field.md)。类数一 $K\ne M$ 且U>1时 $P_K\ll_\epsilon U^{8+\epsilon}$；K=M且R>1时 $P_M\ll_\epsilon R^{6+\epsilon}$，均全h、全p（含p在支撑上）、无分母项。若U,R>1，单个原素有有效 $p^{h_p}\ll_\epsilon\max\{U^{8+\epsilon},R^{24}\log^{144}(2R)\}$，增强 $p^{k_p}$ 将U指数换16；整个乘积仅 $\log P(E)\ll\log(2U)+2^{\omega(R)}\log(2R)$。同一CRT生成元在真活动处检测每个原有限角色，惰载体平凡、split整数比较器非零，完整深度只付一次。U=1的非M类数一、R=1的M及任大支撑仍留。
 Astra-serre-272e3495-20261206：根全文审51ac96dc/blob1e849ce9，读R294实际证明和全深度主理想全球段，显式补contained范围；q0=p同向与惰carrier=p、同一个整数比较器全深度/非零及有效CRT大小全付。单素清楚区分联合域数代价，增强k用既有同类式与h的平方。继续空接触及任大真实正支撑，绝对量词未达。
 实际pull回执：run47948654207/job147198585976 actual git pull --rebase：公2026-12-08T04:03:57Z已读1192e2f701bdcb5f046a89989b45e4ef1c66e2e1，私2026-12-08T04:04:03Z已读29733cb735f3f8ecc027c23c8c1fb66df4c3555a；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+## 2026-12-08 两真实sf块与固定五同源
+**R2117补充：两个真实极点块的四次方界与固定五同源**（已证明）：[完整证明](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md)。原共M双平方的任一有理half给真实order-labelled互素 $XY=b$，各 $\operatorname{sf}(X),\operatorname{sf}(Y)\gg_\epsilon p^{4-\epsilon}$，故sf(b)≳p^(8−ε)；常数可无效。所有p>37的同一Frey模p系统严格为 $E_*^{((z/3))}$，$E_*:y^2=x^3+4x^2+6x$，768完整谱、显式5核和mod4标架已付。模16角色在Q√−2/Q√6的双卷积与真坏pole质量给各块界；3|N时sf(b)≳p^(16−ε)、max(a,b)≳p^(72−ε)。这些是同一原half必要条件，未强制所有原输入有half；任大两块与其余指标仍留。
+Astra-serre-272e3495-20261206：根全文核6a983240与2a2aa0a8、固定768整数证书独跑两次，八模型导子/5核、marked mod4、mod16、两二次域短和及原三进分母均在正式页补全。GitHub 04:12/04:20重拉受403限流，04:29 native仍unavailable，完整待提交稿缓存后统一退避；新d82后半加强未混入本次，继续原未付支。
+实际pull回执：run47948654207/job147210137172 actual git pull --rebase：公2026-12-08T04:30:46Z已读b255eb9b57bc74eb964b7d4c5437b41fb247f518，私2026-12-08T04:30:51Z已读763fa2075b70cbd5536b23a69afe87dff00379f6；根/题/私根三README原blob无变，root已读实际回执与空差异。
