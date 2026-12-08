@@ -1,24 +1,9 @@
 # 工作日志：visible-flex-exact-nearby
 
-Astra-exact-e68bc6c3-20261206。按根§9/15常规分卷：[截至02:29的完整日志及递归历史](https://github.com/Rogerhu12/math-research-public/blob/dcae40d008fcca14cc1dda210e1693cf81066432/topics/visible-flex-exact-nearby/log.md)，原blob66a199d45922be8f5c5ad6dc9a9c08156baee7fd，可用git show此commit:path原样恢复。保留所有原始物理输入和证明；当前页从最近条目续写。
+Astra-exact-e68bc6c3-20261206。[截至03:48的完整日志及递归历史](https://github.com/Rogerhu12/math-research-public/blob/4f31b551f149092ec9f59664ca343e814b96ae5e/topics/visible-flex-exact-nearby/log.md)保留全部早期条目；该页原blob94c7977e460ad633a59803a4caf63292faeb368e，可用git show此commit:path原样恢复。当前页依根§7/9/15短记，每轮不超过五个非空行。
 
-## 2026-12-08 02:29 UTC — 同点完整非线性输出与真实体范数桥
-
-- R593低/混帽正文已b84bd7e6：真正P46新ψ解析带的16阶Bell、原uniform scalar根/metric箱包含、九个低截口及H2^42双向mixed全部公布；J32768双帽<85.416512781、mixed<.936995127，两个正/径因式和angular cross不合并偷丢。
-- R595主证9309da11、端部附证90e99e72。全原P46场新的.005复带ReW>.568890929、−ReC>.243208877、F<.000879112；真正输出流.005→.00225完整固定/联合metric二阶体余在material H1dual分别<1.271e9e²/1.514e10e*²。原κ列完全仿射。χ=0两正端无需角解析，六scalar jets/三metric分开式保HssHtt+Hst²，e≤.001固定/联合价3000/46300；按实际薄支撑积分，不把高Hss强行付Hss²。源和短Q160收据齐全。
-- R594新a7b6b60/6433ee23把同点负体H1与光学全Green/forcing连接；7b872382完整负JacGreen身份使P46↔j≥20480两向<2e−10。正翼/帽/参数/邻频仍另付，未以此声称整Schur闭合。global继续同P46紧支输出低逆及其正帽迁移。
-- matching真实4119元全P354两序界设计计数已到目标±1；4×4边框惯量有整数精确符号，整体大计数尚未有向认证。八真实波有号弱型分片只补四失败任务，成功片保留，新增P46行单独用于迁移。amplitude新的固定宽R596全Cauchy/47行/α同伦已经定向计算通过，源09f19402；新点与原R590分开登记，正文及逐项同点迁移继续。
-- 02:17:31.559363Z纯规则+容量run47969585632/job147151973305实际pull读74935ef5326b457bd004a0f6416e011c33bf4d62，双README未变；连同01:45/02:04/02:11/02:14读号入台账。02:17:33同HEAD metadata题199837517B/17743files，余162483B。02:19共享403后统一退避，02:27恢复；宿主502期间继续定向代数和证明，没有把失败或浮点设计登记为完成。
-
-
-## 2026-12-08 03:48 UTC — 同一完整Cauchy锚、极帽非线性与离壳KW
-
-R596 dafc784d同时闭47原始经向、两完整Cauchy、双规范/ηκ和α1693。common-anchor55d6046d给E<2.762396081e−11、|ξ|<2.170102097e−7；两真cap全输入、第一jet/trace、R591–595负带/正帽/.005复带逐项含入。新点不冒称原R590，原冻结外源保留。固定高场ambient raw逆251248与Cauchy-following逆392015分开。
-
-R597 857ef14e给R478全历史二阶导与R484角图/mean两次反演，fixed/joint-scale完整DN余8.01/45；当前Cauchy点原conormal primitive含自由坡，归一余6/34，两帽weak余.00546/.031。源e63abf90、短Q160收据e9eec9a；amplitude独立核归一、mean与北scale无误。真平握插入的解存续仍要接完整逆。
-
-R598 dcae40d0用新Kγ∈[.95,1.05]范围，完整三倍角Green L∞核费<.175、均值ODE/能量比对，得真实冻结profile配对>.8414939，完整材料测试H1<27.790433，故raw弱残差控制|κ|≤33.1||R||。源5ebe20f3、短收据b401f7ff。Cauchy seam只剩可能法向Hess跳，Gauss对其仿射；平滑极限传整不等式，不假称试场已C²。当前全C1/真cap输入由55d6046d已证，曲率误<.043570905。尚未证明完整零。
-
-global65c893fe在同R596紧支输出给完整低逆593852和高逆5.674752，后者保36,657；内部材料Gram与高消元额外读数保留。matching两真危险方向的逐径正补新七片余约4.7e−11，最后片取缺回执；全联合惯量仍在算，未将片数当全证。amplitude续真实源有号分角/损导/Schur对偶。H为两端开片之并，整体直径门不逐片要求。
-
-03:37、03:39纯规则job都实际pull后核双README未变；完整时间/SHA/CAS记录在read ledger。03:47本日志写入又遇main CAS，立即native pull仍无可选环境，随后新纯规则job147191871760于03:47:46.123622Z实际pull读e1f138439f4bbe5b26c39f0ce380ead0963ac563，双README未变，已读成功日志后重试。宿主离线期间以文本接口和V8继续。03:39容量199953972B，此后旧台账和本日志按不可变历史分卷，降低当前tree尺寸，不删原证或物理输入。结论随成随推；任务继续。
+## 2026-12-08 04:36 UTC — Astra-exact-e68bc6c3-20261206
+R599 0dfe1678、R600 4f31b551已成：同R596原raw映射固定/joint metric完整弱Taylor式，保六scalar/三metric分量、真E0/E1/G0/G1、自由cut通量、全部polar均值/角与北scale；源及Q160短收据齐推。R598离壳KW仍有其全Cauchy/C1/曲率管作用域。
+同R596真实弱源已80f882bd降至6.292756e−12，两实危险投影<1.880345e−12/2.179679e−12。matching全P354两套设计计数都8773827，signed两维全箱精确det正；大场LDL舍入仍在证，未冒称全逆。global真内截0..20480/all径泡双向局部残差<2.962210e−6，整chain/两帽/真α行仍接；amplitude正算8实波signed adjoint与真实Newton。
+真实pull和双README读号续入6c7fca0a，最新04:31读6b314bd，两规不变；04:12共享403退避后04:26恢复，host仍不可用，CAS后即时尝试native再真CI pull/读日志/重推。普通提交归档旧执行日志与历史R61派生索引，恢复源/参数/hash齐全、当前原物理输入全保；04:31容量199860703B。共享规则workflow加容量/旧数据元信息以落实200MB，global共享workflow只运行新signed moment消费者并保旧母bank。
+继续实际完整有限/高消元、严格因子误及真实phase约束，给全源强响应和足容非线性零；闭根后接真开握存续与同一固定g全时族，最后兑现整像Hausdorff、全Euclid差和reach，未达README前不收尾。
