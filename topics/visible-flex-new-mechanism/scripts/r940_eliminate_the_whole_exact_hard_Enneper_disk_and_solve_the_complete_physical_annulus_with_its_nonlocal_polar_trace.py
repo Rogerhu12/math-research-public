@@ -143,6 +143,39 @@ def solve(V,F,n,height,full=True):
     return J,data,u,adj,G
 
 
+def principal_world_wave(V,F,u,adj):
+    tri=V[F]
+    a=tri[:,1]-tri[:,0];b=tri[:,2]-tri[:,0]
+    C=np.cross(a,b);d=np.linalg.norm(C,axis=1);N=C/d[:,None]
+    grad=np.stack((np.cross(a-b,C),np.cross(b,C),np.cross(C,a)),axis=1)/d[:,None,None]**2
+    du=np.einsum('fij,fi->fj',grad,u[F]-u[F][:,:1])
+    dp=np.einsum('fij,fi->fj',grad,adj[F]-adj[F][:,:1])
+    x=tri.mean(axis=1)
+    nu=np.linalg.norm(du,axis=1);npv=np.linalg.norm(dp,axis=1)
+    # Full mirror orbit; distance from both meridian planes, both hard ends and the opposite patch is strictly positive.
+    allowed=(x[:,0]>.265)&(x[:,2]>.265)&(x[:,1]>1.60)&(x[:,1]<2.70)&(nu>0)&(npv>0)
+    eig=nu*npv/2
+    i=int(np.argmax(np.where(allowed,eig,-np.inf)))
+    if not allowed[i]:raise ArithmeticError('no real interior trace stress triangle')
+    # For J=-a'(u,p), the smaller stress direction is proportional to the difference of the two unit gradients.
+    U=du[i]/nu[i];P=dp[i]/npv[i]
+    k=U-P
+    if np.linalg.norm(k)<1e-8:k=np.cross(N[i],U)
+    k/=np.linalg.norm(k)
+    return dict(center=x[i],normal=N[i],covector=k,face=i,eigen=float(eig[i]))
+
+
+def wave(V,info):
+    width=.24;omega=22.;out=np.zeros_like(V)
+    for sx,sy,sz in [(i,j,k) for i in (-1,1) for j in (-1,1) for k in (-1,1)]:
+        D=np.array([sx,sy,sz]);p=V-info['center']*D
+        h=1-np.einsum('ij,ij->i',p,p)/width**2
+        ids=h>0
+        rr=h[ids]**4*np.sin(omega*(p[ids]@(info['covector']*D)))
+        out[ids]+=rr[:,None]*(info['normal']*D)
+    return out
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root,out=map(Path,sys.argv[2:4]);out.mkdir(exist_ok=True)
     tests=[(rr,np.deg2rad(ang),.08) for rr in (.19,.21,.23) for ang in (35,45,55)]
@@ -162,6 +195,20 @@ def main():
         np.savez_compressed(out/f'exact-hard-disk-operator-and-entire-outer-annulus-{j}.npz',V=V,F=F,
                            n=n,theta=theta,screen_eigen_multiplier=screen(n)[1],u=u,adjoint=adj,G=G,all_works=raw)
         if err>.025:raise ArithmeticError(('whole-world polar-mode adjoint',result))
+        if j==0:wave_info=principal_world_wave(V,F,u,adj)
+        real_wave=wave(V,wave_info)
+        wave_values=[]
+        for signed_amplitude in (-1.28e-6,1.28e-6):
+            deformed=V+signed_amplitude*real_wave
+            jj=solve(deformed,F,n,hy,False)[0]
+            wave_values.append(jj)
+            if jj<J:
+                np.savez_compressed(out/f'actual-mixed-annular-stress-eigenvector-wave-{j}-{int(np.sign(signed_amplitude))}.npz',
+                    V=deformed,F=F,theta=theta,amplitude=signed_amplitude,**wave_info)
+        result.update(wave_center=wave_info['center'].tolist(),wave_normal=wave_info['normal'].tolist(),
+                    wave_direction=wave_info['covector'].tolist(),wave_coarse_eigen=wave_info['eigen'],
+                    wave_linear=float(np.sum(G*real_wave)),wave_objectives=wave_values)
+
         vp=V.copy();vp[:,1]+=sign*1.5e-6*f
         JJ,trial=solve(vp,F,n,hy,False)[:2]
         result.update(trial_objective=JJ,true_direction=float(sign*raw[k]),finite_improvement=J-JJ)

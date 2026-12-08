@@ -69,3 +69,22 @@ For equally spaced \(N\) angular stations the periodic P1 interpolant has true c
 \]
 The waist multiplier adds the positive rapidly decaying aliases
 \(\sum_{k\equiv\ell} |k|(\coth(|k|H)-1)\operatorname{sinc}^4(\pi k/N)\), with the stated exact constant mode. The outer P1 trial is connected to the *actual* physical trace \(F(r_*e^{i\theta})\) at all angular stations and to \((\Gamma(s),h)\) at the other edge. Its complete energy includes both dense real Fourier blocks. The exact weak adjoint for \(T/2\) has right-hand trace loads \(|D|p\) and \(D_H(q-\bar q)\); on free facets the world force is minus the physical derivative of \(a(u,\mathrm{adjoint})\). A finite world difference tests the derivative and both resolutions search the same true admissible annular deformation. A first-order P1 exterior, finite alias truncation and floating arithmetic remain in the experiment. Its cost is one new global form; it does not recompute the previously stored pole-delta Green solves. [Physical solver](../scripts/r940_eliminate_the_whole_exact_hard_Enneper_disk_and_solve_the_complete_physical_annulus_with_its_nonlocal_polar_trace.py).
+
+
+### Realizable shape descent for the two hard traces on any free open patch
+
+Write \(J=T/2\), and let \(v\) solve the same full coercive problem with the adjoint loads \(|D|p\) and \(D_H(q-\bar q)\). If external physical variations are supported away from the two hard circles, their actual weak metric derivative \(h\) gives
+\[
+ DJ[h]=-\delta a(u,v)
+ =\int_A\left[\langle h,du\mathbin{\odot}dv\rangle_g
+        -\tfrac12\operatorname{tr}_g(h)\langle du,dv\rangle_g\right]dA_g .
+\]
+This stress has zero trace; at each point its two eigenvalues are exactly \(\pm |du|\,|dv|/2\). In particular its dependence on \(\nabla v\) is injective wherever \(du\ne0\).
+
+Suppose the admissible physical shape class allows both signs of all sufficiently small smooth ambient variations in an arbitrary **nonempty open** subset of the connected free annulus, with symmetry copies where required. The relevant complete reach and diameter constraints must have slack for those perturbations. Apply the [two-sided high-frequency real embedding tests](R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md) there. The exact coefficients on both fixed ends do not vary. On the middle annulus \(g\mapsto b^{-1}\) has bounded first and second operator derivatives in a small supremum ball of coefficients by coercivity and the inverse identity. Thus the first metric increments of size \(O(1/n)\) contribute \(O(1/n^2)\) to the double-first-variation term; the actual second metric increment converges weakly to a positive rank-one test. In the displayed derivative integration against products of the two fixed \(L^2\) gradients suffices for that limit. A physical local minimum therefore forces the stress to be positive semidefinite on the free open set. Trace zero gives stress zero. The forward harmonic function \(u\) cannot be constant on the annulus, since a polar trace test of nonzero mean would then violate the source equation. In isothermal coordinates its critical points are isolated. Hence \(dv=0\) throughout the open patch; unique continuation makes \(v\) constant on the connected annulus. Testing the adjoint by \(1\) fixes its waist mean to zero and hence \(v=0\). The two independent boundary traces in its weak equation now force \(|D|p=0\) and \(D_H(q-\bar q)=0\), which gives \(T=0\). This intermediate statement does not require the free patch to contain an entire latitude. It neither supplies an interior minimum nor controls nonradial area density in the annulus when \(T=0\).
+
+The implementation picks a real coarse facet inside the upper annulus, disjoint from both true mirror planes and both hard ends, maximizing \(|du|\,|dv|/2\) in this search. With \(n_0\) its actual unit normal and \(k\) its smaller stress eigendirection, test an actual ambient displacement
+\[
+ t\,n_0(1-|X-X_0|^2/.24^2)_+^4\sin(22\,k\cdot(X-X_0))
+\]
+and its disjoint whole reflection orbit. The maximum field, first derivative and second derivative norms are at most \(1,31,990\). Each separate sign \(|t|\le1.28\,10^{-6}\) preserves a global rolling radius greater than .933 for a baseline of reach \(>.93456\), by the all-pairs ambient transformation inequality. This finite test has its own actual field evaluation and does not rely on high-frequency asymptotics for the acceptance of a sign. Its direction and centers are fixed across the two resolutions.
