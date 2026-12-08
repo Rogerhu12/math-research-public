@@ -1,0 +1,8 @@
+{
+  "source_commit": "b81a66362045b7d4a5772540f813d13435ab12ad",
+  "retained_current_manifest": "results/runs/47761635857/extension-34-rules-refresh/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 26008,
+  "tracked_directory_before_bytes": 199523407,
+  "registry_sha256": "8ca49b1c1dd313ce270f01c60736ba85b2260cb5c0e6ffe90282ebb229c4882d"
+}
