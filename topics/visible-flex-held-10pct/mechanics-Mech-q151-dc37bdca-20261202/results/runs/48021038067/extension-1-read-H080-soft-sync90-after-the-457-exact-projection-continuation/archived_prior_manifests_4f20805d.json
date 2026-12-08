@@ -1,0 +1,8 @@
+{
+  "source_commit": "fb6beb6f3850fcb81820d342d2864ccee0123c40",
+  "retained_current_manifest": "results/runs/48021038067/extension-1-read-H080-soft-sync90-after-the-457-exact-projection-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199908578,
+  "registry_sha256": "a89533f8e3bcd961cef35dc556ff03db8d472fa471b7d17033728b30d8e5d609"
+}
