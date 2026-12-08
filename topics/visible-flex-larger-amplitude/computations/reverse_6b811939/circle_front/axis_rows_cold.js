@@ -1,0 +1,4 @@
+'use strict';
+const {run:build}=require('./multiray_soft_cold'),P=require('./soft_axis_single_g'),B=require('./axis_gauss_lift');
+function run(){let result;const ray=build({stages:2,M:256,northQ:128},(previous,fit)=>{const z=P.setup(previous,fit.x,{N:3072,fieldJ:10,fieldR:15,fieldEnd:1.10});const packets=[];for(const a of [{full:.055,release:.18,angularFlat:.24,angularEnd:.67},{full:.045,release:.25,angularFlat:.16,angularEnd:.76}]){const w=B.apply(z.d,z.model,a),v=P.scan(w.data,z.model,a.full);packets.push({full:a.full,release:a.release,denom:w.minDenom,G:v.v.max,C:v.v.C,D:v.v.D,peak:v.v.peak,peakQ:v.v.peakQ,Kgap:v.all,axisK:v.axes[0],axisGram:Math.max(v.axisDiagonal,v.axisMixed)});}const base=P.scan(z.d,z.model,.055);result={cut:z.d.release,initial:{G:base.v.max,CD:base.v.CD,Kgap:base.all},packets};});return {iterations:[ray.stage1.iterations,ray.stage2.iterations],...result};}
+module.exports={run};if(require.main===module)console.log(JSON.stringify(run()));

@@ -1,0 +1,16 @@
+'use strict';
+function smax(a,b,width){const x=(a[0]-b[0])/width;if(x>=1)return a;if(x<=-1)return b;const t=x*x,f=width*(5/16+15/8*(t/2-t*t/6+t*t*t/30)),s=15/8*x*(1-2*t/3+t*t/5),p=(1+s)/2,d=15/16*(1-t)**2/width,U=a[1]-b[1],V=a[2]-b[2];return [(a[0]+b[0]+f)/2,p*a[1]+(1-p)*b[1],p*a[2]+(1-p)*b[2],p*a[3]+(1-p)*b[3]+d*U*U,p*a[4]+(1-p)*b[4]+d*U*V,p*a[5]+(1-p)*b[5]+d*V*V];}
+const {FFT}=require('../r389_receiver_core'),B=require('./gauss_cap_trial');
+const septic=(v,d,u,w,i,j,h)=>{const a=v[i],b=h*d[i],c=h*h*u[i]/2,l=h**3*w[i]/6,A=v[j]-a-b-c-l,B=h*d[j]-b-2*c-3*l,C=h*h*u[j]-2*c-6*l,D=h**3*w[j]-6*l;return [a,b,c,l,35*A-15*B+2.5*C-D/6,-84*A+39*B-7*C+D/2,70*A-34*B+6.5*C-D/2,-20*A+10*B-2*C+D/6];};
+function seed(rows,{roll=.285,heat=.00025,radius=.62,pole=1.31,keep=512,ax=1,ay=1,polarRadius=0,polarLift=.015,polarSmooth=.002}={}){
+ const pts=[];const Q=rows.length;for(let j=0;j<Math.min(Q,keep);j++){const i=Math.floor(j*Q/Math.min(Q,keep)),z=rows[i];pts.push([...z.X.map((v,k)=>v-roll*z.N[k]),0]);}
+ pts.push([0,0,pole-radius,0]);const M=pts.length,log=Math.log(M),buf=new Float64Array(M);
+ return (th,ph)=>{const s=Math.sin(th),c=Math.cos(th),x=Math.cos(ph),y=Math.sin(ph);const bb=(radius-roll)**2,aa=bb*ax*ax,cc=bb*ay*ay,L=aa*x*x+cc*y*y,Mp=2*(cc-aa)*x*y,Mpp=2*(cc-aa)*(x*x-y*y),D=Math.sqrt(s*s*L+bb*c*c),Du=s*c*(L-bb)/D,Dv=s*s*Mp/(2*D),Duu=((c*c-s*s)*(L-bb)-Du*Du)/D,Duv=(s*c*Mp-Du*Dv)/D,Dvv=(.5*s*s*Mpp-Dv*Dv)/D;let m=-Infinity,weightC=0;for(let i=0;i<M;i++){const v=pts[i],d=s*(v[0]*x+v[1]*y)+c*v[2]+(i===M-1?D:v[3]);buf[i]=d;m=Math.max(m,d);}let w=0,U=0,V=0,UU=0,UV=0,VV=0,FX=0,FZ=0,FY=0;for(let i=0;i<M;i++){const v=pts[i],t=Math.exp((buf[i]-m)/heat),rx=x*v[0]+y*v[1],ry=x*v[1]-y*v[0],ic=i===M-1,u=c*rx-s*v[2]+(ic?Du:0),z=s*ry+(ic?Dv:0);if(ic)weightC=t;w+=t;U+=t*u;V+=t*z;UU+=t*u*u;UV+=t*u*z;VV+=t*z*z;FX+=t*rx;FY+=t*ry;FZ+=t*v[2];}
+ weightC/=w;U/=w;V/=w;FX/=w;FY/=w;FZ/=w;const g=[roll+m+heat*(Math.log(w)-log),U,V,-s*FX-c*FZ+weightC*Duu+(UU/w-U*U)/heat,c*FY+weightC*Duv+(UV/w-U*V)/heat,-s*FX+weightC*Dvv+(VV/w-V*V)/heat];if(!polarRadius)return g;const z=pole+polarLift-polarRadius;return smax(g,[polarRadius+z*c,-z*s,0,-z*c,0,0],polarSmooth);};}
+function make(pre,trace,options={}){
+ const raw=trace(pre).rows,orig=B.rim(pre,()=>({rows:raw})),F=seed(raw,options),Q=raw.length,fft=new FFT(Q);
+ const e0=raw.map((v,i)=>orig.at(i)),ph=e0.map(v=>v.phi),dv=ph.map((u,i)=>u-2*Math.PI*i/Q),pQ=fft.op(dv,1).map(z=>1+z),der=y=>fft.op(y,1).map((x,i)=>x/pQ[i]);
+ const data=e0.map((v,i)=>{const k=F(v.th[0],v.phi),d=v.th[2],dd=v.th[5];return {c0:v.h[0]-k[0],c0d:v.h[2]-k[1]*d-k[2],c0dd:v.h[5]-k[3]*d*d-2*k[4]*d-k[5]-k[1]*dd,c1:v.hr[0]-k[1],c1d:v.hr[2]-k[3]*d-k[4],c2:v.hrr[0]-k[3]};});
+ const D={};for(const k of ['c0','c1','c2']){const v=data.map(z=>z[k]),d=k==='c2'?der(v):data.map(z=>z[k+'d']),dd=k==='c0'?data.map(z=>z.c0dd):der(d);D[k]=[v,d,dd,der(dd)];}
+ const at=(i,f=0)=>{const v=orig.at(i,f),j=(i+1)%Q,ds=(j?ph[j]:ph[0]+2*Math.PI)-ph[i];for(const k of ['c0','c1','c2']){const co=septic(...D[k],i,j,ds);let z=0,p=0,s=0;for(let l=7;l>=0;l--){s=s*f+2*p;p=p*f+z;z=z*f+co[l];}v[k]=[z,0,p/ds,0,0,s/ds**2];}v.seed=F;return v;};return {at,Q};}
+module.exports={seed,make};
