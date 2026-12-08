@@ -5,13 +5,15 @@
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
 
-## 同一原导数的Hamilton模型
+## 同一原导数与已证邻点输入
 
-R1432已对同一 $E_{225}$ 建立另一完整输入：以 $E_{400}$ 为严格秩零参考，目标表示改为 $\pi_{300}$ 在 Hamilton 代数 $B_{2,\infty}$ 的转移。两套真有界 signed 级数在 $\Lambda[1/p]$ 中相差单位，故平凡特征处的零点阶相同，首导非零等价；不需要把两个不同的全局四元数格逐点识别。证明保留2、3、5处全部旧角色、3处uniformizer符号、同一study-prime树与Rubin局部生成元。[完整模型及比较](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
+R1432对同一 $E_{225}$ 建立 Hamilton $B_{2,\infty}$ 模型，以 $E_{400}$ 为秩零参考。新旧完整有界 signed 级数在 $\Lambda[1/p]$ 中相差单位，原首导非零等价；四轴矩仍只有原对角 $A$ 与非对角 $B$ 两通道。3处原线只支撑中央边，非对角四轴使用导子 $\delta^6$、阶被9整除的角色，不能用有理sextic秩一邻线代替。[R1432及完整三进补篇](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
 
-Hurwitz单位给四个独立原向量和四个独立角测试。实际十六个矩为 $M=(A-B)I+B\mathbf1\mathbf1^{\mathsf t}$，其中 $A$ 是原 $E_{225}$ 首导的非零常数倍。当前仍须在无穷多个惯素处证明 $A\ne0$；四轴独立及两个通道 $A+3B,A-B$ 本身没有付出这一点。3在新代数中分裂，完整torus的uniformizer不能与整个maximal compact一起冒充有限紧旧群。
+R1433已证真奇邻的整个未额外投影log矩非零：全球 $\omega,\delta$ 筛后恰剩 $\Omega_*=\eta_{60}$，两因子 $E_5,E_{18000}$ 有严格解析秩一证书。其六期原始Mellin表为 $(B_0,B_*,B_0/4+B_\#,0,B_0/4+B_\#,B_*)$。$\Omega^\#=\Omega(\chi_5\circ N)$ 的两因子 $E_{28125},E_{50000}$ 均秩零，固定 $C=f_2(o)\ne0$，偶signed增广为 $(p+1)C$ 单位。所有中央环、两端尾项与Busemann权均保留；原偶矩仍是同一真实分布上另一个完整核的积分。[R1433及六期、共同ray、偶参考全文](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)
 
-R1431保留旧模型偶奇矩的全部中央环和双向尾。另有一篇完整首球证明，将原首数位写成真实 $\theta(\phi_{75}^{p})$ 整提升的第一isogeny球之指定导数；其除p Hecke关系仍缺两个角坐标，原数位正在其中，故不能从 $a_p=0$ 直接得非零。[完整首球与原角导数](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
+在共同 $\mathbf Q(\zeta_8)$ ray上，两个模型的非零奇矩同时出现在正密度 $p\equiv17\pmod{24}$；相对轴倍率的log非零，但六角平均从六次项才起，两全局测度仍不同。另一完整计数把许可邻点扩到每个充分大的惯素：$\gg p$ 个真首边给 $\gg p^2$ 个原深二顶点取同一单位 $C$。然而实际分布 $\mu_5-\mu_3$ 与奇邻在整个principal支上相同，并零化全族传回核；已知首边质量能区分它们，仍须把此额外信息用于原积分。[完整邻点计数与闭包检验](notes/2026-12-08-a-positive-proportion-of-the-second-hamilton-sphere-and-the-closure-of-the-neighbour-tests.md)
+
+首同源球另给两个真实primitive periods $S_+,S_-$。在固定正密度 $p\equiv-1\pmod{m_0}$，$2v_p(S_+)=v_p\mathscr L_{225}(\nu_p^-)$、$2v_p(S_-)=v_p\mathscr L_{225}(\nu_1^-)$，故 $S_+\in p^2$，原首物理位只剩 $S_-/p$。尚须证无穷多个研究素数上 $v_p(S_-)=1$，或直接证明原完整首导有任意有限估值。[完整首球与共同秩零归一](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
 
 ## 最新的固定原始对与单对数检验
 
