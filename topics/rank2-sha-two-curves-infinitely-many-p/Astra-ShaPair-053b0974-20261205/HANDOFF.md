@@ -22,27 +22,29 @@
 
 ## 当前继续的非消失
 
-须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数/图cycle非零、局部角活动、char0 class存在或不同Gaussian标unit均不足。第30保原旧标与Néron differential，其trace不是已知Hecke特征值，固定weight不能代替独立迹下界。
+[此前所有逐式接口和回执的完整H归档](notes/handoff-through-original-one-prime-class-20261208.md)。须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数非零、char0类存在、局部角unit、异角色参考unit均不足；两原usual目标不变。
 
-第29现登记[BCG原四次单臂相关](results/R57-twenty-ninth-supplement-the-quartic-angular-coefficients-as-gaussian-eisenstein-correlations.md)：固定实单位、两平滑和旧offset完整计算，两Gaussian EK因子共用同一p坐标；单臂差分杀反圆分参考及rational restriction阶≤2项。不能把相关写成两独立矩的乘积。第31登记[两个实际BF调节器之比](results/R57-thirty-first-supplement-a-beilinson-flach-regulator-for-one-quartic-character.md)：同f使所有动周期/共线性读取消去，四个q的1+1/q须先真相消，留下原u_J/已unit的u_K乘固定unit。E30003 rank0归185a3a5c的421b40 R2；rank4残表示两原各一次，KLZ big-image和rank-one coinvariant均失效。继续直接寻找原系数的独立非零输入，不停在这些重表达。
+第29（01eaa1c2）原四次单臂是两个Gaussian EK值共p坐标的相关，原差分杀参考反圆分模态。第31（ce7d3888）实际BF原/参考调节器同f，动周期及四q的1+1/q先精确取消，留下固定unit乘U_J/U^K；U^K的unit不证明原U_J非零。
 
-第32（f3672337）：[整四角BF全球类](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)。实际R=O[C_m^4]上四角q²-depleted theta的完整ordinary Hecke/Galois格给真BF类。两层KLZ退化表配D_i=A11+(x_i/q)A22，EPW三列Ihara保证本原，逐face恰H_q²=(1+1/q)²，三角face类不假设为零。统一cocycle规一后∏(1−N_q/m)整且去面，真除∏(γ_q−1)得到A=R/(N_q)全球类；full-support特化恰BF/四δ。增广至O/m，在每q选中M-arm纯transverse、另arm有限，两原Shapiro分量同sing反finite。原类及其调节器非零仍未证明。
+第32（f3672337；局部b7c4b822；整比较6e038d63）：实际R=O[C_m^4]的四角q²-depleted theta给真BF类；KLZ退化加EPW三列Ihara逐face恰(1+1/q)²，统一cocycle去面整除四δ进入A=R/(N_q)。tame两原分量同sing反finite，最后角上层finite=h_q B₀。F^{--}=0经整除保留；两refinement各已保一个原curve的研究处usual。其剩余坐标在同A-line精确相等，target/reference比为fixed-unit·U_J/U^K，尚未由此证class本原。
 
-第33（c249d74b、评论7504894129）：[实际signed eigenspaces与原三支持类](results/R57-thirty-third-supplement-the-signed-eigenspaces-and-original-genus-divisor.md)。同一原dyadic线、任p^a及每个weak q=−1符号，definite honest eigenspace自由秩1、indefinite恰一个E₁[p^a]。两向构造以C–D原gradient与DT Ihara给本原；w在node差上=−W_q，Frob两等维线将Thorne normalization上界收紧为1，非套粗倍数。实际CM torsor的F̃²差逐标给第二互反，与第25奇异互反同原χ₀。三支持真实类属于原两usual Sel_m；3:0时全零，2:1时仅minority曲线可活，且在唯一matching支点strict。它非零恰可另选第四weak素读成同阶原λ，故两primary有限，unit则皆0；这些真实三点类在无穷p非零仍未证。
+第33（c249d74b）：同原dyadic线每个weak符号、任深，honest definite线自由秩1、indefinite恰一个E1[m]；实际CM torsor F̃²给第二互反。原三支持类usual，3:0时零，2:1仅minority可活且matching处strict；非零可由第四q读成同阶原四支持λ，迫两primary有限。原三类非零仍缺。
 
-第32局部补证：第32的实际p普通商再精确定位：KLZ8.1.7的F^{--}零经去面与四δ整除仍为零，因其Fr−1在每coefficient quotient为unit。两weight-one p-refinement依次选原E137或E219的étale商，对应该曲线分量已满足研究处usual；这是两个各自的全球类，未断同一类两分量均usual。最后一角的上层实际unram有限读数为h_q B₀，h_q=(q+1)/p^a，B₀为下方divided singular读数；通常corestr在此finite线上乘p^a，不能从低三角类直接推上层非零。
+第34（c49ca5f6）：full Cartan商degree nφ(n)，原两CM标在同S=O_L0[1/(Bn)]一次整插值得b_n，原CT窗口为O_old(n)。完整第h行若(h,n)>1为零，否则C_d(h;n)σ_h(Ξ)，故同一整𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。点选择器所需空间仍随nφ(n)长，没有R187/R191指定分母节省或原迹NV。
 
-第34（c49ca5f6、评论7505146522）：[原双角CT的线性窗口](results/R57-thirty-fourth-supplement-a-linear-window-for-the-original-two-angle-cusp-trace.md)。full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)]一次整lift成权−1的b_n，对所有study p、深a与角同时有效。RR给真实原CT只需前(9degω_old+1)n个z系数，点选择器有≥7degω_old·n的下界；固定第三类微分再给(3degω_old+2)n。完整角截面每cusp常数0，且若(h,n)>1第h行零，否则恰C_d(h;n)σ_h(Ξ)，C_d保所有old权及divisor r|h。故同一整cyclotomic 𝔅_d,n给4W=nM Tr(Ξ𝔅_d,n)。这是原CT本身的有限窗口；插值degree仍nφ(n)，没有由之得R187/R191的指定分母节省或原迹非零。
+第35（10cd690d；评论7505493145）：在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
 
-第32两refinement补证（6e038d63、评论7505352778）：两weight-one refinement的剩余p坐标在同一整A-line精确相等：非anomalous未分歧线的p·exp*为自然整同构，KLZ的ω_h亦整同构；只逐char0取消共η_f，再由A无扭降回，未除congruence ideal。原/参考类坐标满足d_tar=b_d^-1(P_old,tar E_p,tar)/(P_old,ref E_p,ref)·(U_J/U^K)d_ref，全深增广赋值按此相加。U^K为unit只允许该项相除，不保证实际d_ref本原，也不迫U_J非零。
+第36：[原六次角、短同p素数群与保留整CT的卷积](results/R57-thirty-sixth-supplement-the-sextic-projections-of-the-original-angular-kernel.md)。原X_q的常数/二次/全部even模式为零，六次模式精确为ρ(k)^−1τ(ρ)√−3·J_q(2+√3)。Kummer–Chebotarev供任深同ray两单位角；另用固定AP的BV/BT与固定单位范数高度，构造无穷p的短同p多素数组，真六次及至少一order10模式同为unit。六次卷积Z_q=(γ−1)V_q中V_q为unit，完整原CT的[S²T²]恰(-√−3)²J_s(η)J_l(η)W_d，保原全部旧权。219旧3不孤立六次模式，原常数项仍未证非零。
 
-第35：[单移动素数的原CM类与同轨道参照](results/R57-thirty-fifth-supplement-the-original-one-prime-heegner-class-and-its-reference.md)。在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
+继续直接研究原trivial一素CM类在指定E1 congruence block的非零、原CT完整双奇配对，以及实际BF周期/格的准确指数。未公认外部证明不作黑盒。
 
 ## 实际同步与提交
 
 source-sync25完成实际sparse partial clone和literal pull：公0994dbede6ee3e65cb06649d62813afbbfd9d210 @2026-12-08 03:26:23 UTC，私97e4fdcbf9e12ac9717e11d0959dde1889d034e6 @03:28:25。两树clean、三README blob未变，已逐一比较。run47978675935/job147182368077，decoded log7379B，SHA256 c3089fb7a8a77873bb92c59bd9101bfd2b2262a94ba3d153929de41a5bbd9b51；完整JSON回执见本轮note。
 
-第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+
+source-sync26已在本提交请求；待实际pull回执才更新read_commit，最迟04:26:23/04:28:25须各库实拉。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 

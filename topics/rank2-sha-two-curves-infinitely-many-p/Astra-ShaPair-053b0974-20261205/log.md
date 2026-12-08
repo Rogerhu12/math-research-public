@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 第32整refinement 6e038d63已推，issue85评论7505352778。
-- R57第35：原单素strict usual类、rank(0,2)全primary界、219同四点本原参考及137同八点四次period4；原无权类非零仍缺。
-- source-sync25公03:26:23/私03:28:25实际pull、三README未变；native重试仍unavailable。
-- 继续原CM类及完整双奇pairing非消失；两个目标均未完成。
+- 第35 10cd690d已推，issue85评论7505493145；原一素CM类及同轨道参照均完整登记。
+- 2026-12-08 04:10:35 UTC：第36原六次角、固定AP短同p数组及完整CT卷积；未推出W非零。
+- 本提交请求source-sync26；上次实际pull25公03:26:23/私03:28:25，三README未变。
+- 继续原CM指定block、完整CT与BF真实格非消失；两目标均未完成。

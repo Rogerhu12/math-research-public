@@ -343,3 +343,10 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 在k_d=Q(√−d)的实际同旧向量、单个weak t和U_t=−1上，原无权CM类z_t^d属于usual Sel_m(E_d/Q)，且在t strict；非零则原全primary指数≤p^{a−b}，unit则为零，给出rank(0,2)的完整两support湮灭论证。219同四点另genus ξ的实际像格参考λ本原，对每个真congruent g给positive两leg同unit比、−3 twist rank1及Sha[λ∞]=0；137同八点四次period恰±4。两个参考均未证明原trivial类非零。
 
 [完整证明](results/R57-thirty-fifth-supplement-the-original-one-prime-heegner-class-and-its-reference.md)；[归先与范围](notes/the-original-one-prime-class-and-same-orbit-reference-20261208.md)。
+
+
+### R57第三十六：原六次角、短同p数组与保全整CT的卷积
+
+原X_q的常数/二次/全部even模式为零，六次模式精确为ρ(k)^−1τ(ρ)√−3·J_q(2+√3)。Kummer–Chebotarev供任深同ray两单位角；另用固定AP的BV/BT与固定单位范数高度，构造无穷p的短同p多素数组，真六次及至少一order10模式同为unit。六次卷积Z_q=(γ−1)V_q中V_q为unit，完整原CT的[S²T²]恰(-√−3)²J_s(η)J_l(η)W_d，保原全部旧权。219旧3不孤立六次模式，原常数项仍未证非零。
+
+[完整证明](results/R57-thirty-sixth-supplement-the-sextic-projections-of-the-original-angular-kernel.md)；[范围及同步请求](notes/the-original-sextic-angular-kernel-and-source-sync26-20261208.md)。
