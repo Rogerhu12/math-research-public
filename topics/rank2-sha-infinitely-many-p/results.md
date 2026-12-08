@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1382（原负主单位特化与固定驯字符的参考塔）**。对所有 a≥1、p+1 不整除 a，完整 Tsuji 计算把对侧原中央值与真正负主单位特化逐项相接；保留 Lubin–Tate 分数格、j! 与 p 因子并严格消去同一参考格。求得 a=p^r 的全部参考绝对估值及原相对深度塔，未给原 p 上的无限多个上界。[完整证明](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)。
+
 - **R1381（原普通加权等ogeny全迹及两类素数共用的二次中央值）**。保留原旧字符、p−1 条下降核、Gauss 和与面积因子，得到真正低权普通中央值。两类 p 的原通常主部无限均迫移动二次扭曲的同一个 K 值估值至少五；分裂子族另接同一自守表示的两个完整旧环面周期乘积。整 JL 格的统一深度上界尚未证明。[完整证明](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
 
 - **R1380（固定立方包的两个真导数行列式与全部正偶对角值）**。完整旧层分布及共用周期给出 0/3/6 与 0/6/12 两个三阶满秩矩阵；独立整数证书核定两条秩二曲线的 H(3)、H(6)、H(12)。D′ 的整个通常 11、13 主部亦有限；固定 13 插值证明两曲线每个正 6 倍数对角值非零。逐条 dyadic 真商仍给原行的单位倍数。[完整证明](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)。
