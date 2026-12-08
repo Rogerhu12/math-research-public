@@ -4,19 +4,21 @@
 
 ## 最新完整证明
 
+- **R2112补充：同一CM靶的经典秩一实数界**（已证明）：[完整证明](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)。任实际解析rank1的$A_b:y^2=x^3+b^2$，一个真实Heegner整指数同时给$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}\ll_\epsilon(2R)^{5+\epsilon}$，包含所有原惰$p>37$及$p\mid b$。GKZ/Weil向量的实际低层给$|D|\ll N\prod_{q\mid N}(1+q^{-1})$；Manin与周期共摊，$R_1=1$时幂为$11/3+\epsilon$。真Sel2维一/Sel3维二时同界给整个Sha。原小$t$支恢复$R\le p^{2/5-\delta}$（$R_1=1$为$6/11-\delta$）排除；旧全族$p^{2-\delta}$窗口、任大R/t及更高秩仍未付。
+
 - **R2117补充：同一生成点的全部极点升阶**（已证明）：[完整证明](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)。固定$E_0:y^2=x^3+3x$的$G=(1,2)$确为自由生成元。双平方端点的$P_-$可二除迫一个奇$N$同时满足$d_q\mid N$、$v_q(N)=v_q(d_q)+v_q(v)/2-a_q$及$N^2<6\log v+27$。真$P$层Tate同余下至少一个$q\mid v$有$a_q\ge P$；首层可只用$p$。原$p$处另有$N\equiv\pm1$或$\pm3\bmod D_{p,k}$；若$a_p=1$且$v>1$，$\log v>\tfrac12p^2\log p$，原负平方比较支的所有偶PS、两parity SC指定系统在同一$F_C$上增秩。阶提升/指定秩缺失可排各half，再接真实二类和Selmer小条件；未证明剩余高升阶或全部秩增长不可能。
 
 - **R2117补充：三个二次型与筛后支撑**（已证明）：[完整证明](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)。原$P_-$可二除必有$\max(u,v)\le9\sqrt3\,V_{-2}(v)^2$，且每$q\mid u$满足$(3/q)=+$；两端全由$23\bmod24$素组成时任多极点、首$p>37$两half均排。三个固定二次式分别以$u$支撑、$v$中$(-2/q)=+$或$(6/q)=+$的子支撑为整性集，已发表BEG Th2.3/2.1给有效$P\ll L_T^C,\log\log(3H)\ll L_T^C$，其余支撑可任变。原Tate同期另锁同一$j=0/1$参数分支；浅p或3价非三倍迫$j=1$。二类/真Selmer接口保留，全部混合大支撑不宣全排。
 
 - **R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。
 
-**秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
+**秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。经典Heegner整指数的真实上界现已由本页最新R2112补充支付；更强旧全族窗口仍不恢复，单$p$估值不等式仍不能单独变为实数大小。
 
 - **R2117：原个别半点界与真实二类**（已证明）：[完整证明](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)。若$P_-$可二除，必$u$平方且每个$\ell^e\Vert v$满足$\ell^e\le15\sqrt u+63v/\ell^e$；另一点交换端点。失败时指定$\xi_\pm=z^2\pm z+1$给非零二类，平方端点且$w\ge8$时普通未歧，$w\ge9$及明确极点分裂条件给标记，双类独立且在真实匹配靶上进$\mathrm{Sel}_2$。$u=1$任支撑完美幂的可半点$v$属于绝对有效有限集，由固定二次多项式的Schinzel–Tijdeman Cor1，未枚举且不宣阈值小于37。相应类群/Selmer小条件排匹配，接R2114四次界；任大非匹配R及测试相容仍留。
 
 - **R2116：两个真实极点的同一三次特征**（已证明）：[完整证明](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)。每个$p>37$、$p\equiv2\bmod3$及任有限预检集，有无限非CM原$J$，恰两pole且各价$-4p$、两个实际Tate参数均为$p$次幂，并在预检集及$p$处与$A_1[p]$同模；所有$p'>37$却全满射。真实$\chi_b=(\lambda/\psi_1)^4$在两pole须满足相反CM取值，循环三次域的tracezero范数把全部正活动支撑送入共同字符核，给全局矛盾。可加任多任大估值一接触，单行仍各有全部相位。全局有理三次类及旧无界分母族不重计；一般相容支撑、无指定极点的原$J$仍留。
 
-- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。负号解析rank1仍成立；未支付WXX全BSD所给的rank1数值排除已撤回open，真Sha上界待付。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
+- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。负号解析rank1仍成立；WXX所给的更强全族窗口撤回仍有效，真实Sha实数上界现见本页最新经典R2112补充。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
 
 - **R2114应用补充：共同三次标记与首p同槽两取向**（已证明）：[完整证明](results/R2114-common-marked-cubic-characters-and-two-labels-at-the-first-prime.md)。各真实$2^j3^ip^t$阶有准确导子的独立有理三次字符，原pole值同由$(\chi_{-3}(r)r-1)/3$决定；两个原三次域在$2,3,p,ab(a^4-b^4)$全标记后仍有共同秩至少$N-3$的商。无需共同立方根的首$p$，指定$u=1,v=r^p$及真实剩余条件强迫同一四因子槽含两非cube活动素、取向相反；候选全失败即排原唯一$p$。极点Cheb相容不声称其全部参数缺两素；一般相容输入仍留。
 

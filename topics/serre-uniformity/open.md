@@ -12,7 +12,7 @@
 
 [R2116全参数](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)已排明确范数族的任意分母、整J及无界二号域D。一般J可不满足范数、有限局部条件或双标；列满秩不代真实二元/辛型约束。
 
-[R2112实际CM靶](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降和解析rank1。WXX无库内完整证明，rank1旧大小排除仍撤回；经典Heegner替代上界正在全文核对，尚不登记为已证。
+[R2112实际CM靶](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降和解析rank1。WXX无库内完整证明，旧全族强窗口仍撤回；[经典Heegner整指数界](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)现已给全部实际rank1靶的Sha素于6部分与Reg之积$\ll_\epsilon R^{5+\epsilon}$，并给明确小R窗口。更强全族实数界、任大R/t及高秩继续处理。
 
 原$b$的仿射行和二元约束须共同满足；条件性反向排除已付，相容输入和无绝对上界的整GCD仍留。共同marked三次商及首p同槽双取向已付；极点Cheb相容不证明其全部参数缺双素，marked类群仍须真Selmer局部条件。
 
@@ -38,7 +38,7 @@ R2112§5三挠标记、13/37真迹及本条二三下降已付；7·13·37|S、�
 
 R2108§6付同一原Gaussian接触在p11的整Eisenstein裂部分及跨p非零整数整除，D⁺1负号全排；仍须保留D⁺任大及正号。完整构造可避两接触旧幂筛，但未宣称所有其他局地筛同时相容。三挠标记已见R2112§5；继续原三次域小素消费者，不能把D⁺的依参数界写成绝对p界。
 
-R2112原两点、准确阶与极点质量已付；大小排除只保rank0。rank1上界、相容大R/t、变化CM扭及一般c₄仍待排。
+R2112原两点、准确阶与极点质量已付；rank0及经典rank1小R窗口均已付。rank1的更强全族窗口、相容大R/t、变化CM扭及一般c₄仍待排。
 
 R2111§4把一个指定二邻全挠因子精确反推整n^(1/p)的content整除和全高度≲p²logp。大分母/大高度只能转成全部偶PS的原F秩增长，不能自动排点；仍须付真实共同非零或秩上界。整J/复高占比的D_K窗口计数不得移至任意小复高的大分母原点。
 

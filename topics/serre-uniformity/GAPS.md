@@ -22,9 +22,11 @@
 
 本次确实移除了对这一个范数族的pole假设，未把每个原二号域内所有J变成它的参数。仍需一般原输入的真实支撑标签和变K反向界。满像集合的存在、任多接触与无界D都不等于绝对Serre界；即使后续证明非薄，也不能由有限个范数证书覆盖全部原有理参数。
 
-## 秩一实数大小上界尚未支付
+## 经典秩一界之后的更强全称门
 
-**秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
+**R2112补充：同一CM靶的经典秩一实数界**（已证明）：[完整证明](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)。任实际解析rank1的$A_b:y^2=x^3+b^2$，一个真实Heegner整指数同时给$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}\ll_\epsilon(2R)^{5+\epsilon}$，包含所有原惰$p>37$及$p\mid b$。GKZ/Weil向量的实际低层给$|D|\ll N\prod_{q\mid N}(1+q^{-1})$；Manin与周期共摊，$R_1=1$时幂为$11/3+\epsilon$。真Sel2维一/Sel3维二时同界给整个Sha。原小$t$支恢复$R\le p^{2/5-\delta}$（$R_1=1$为$6/11-\delta$）排除；旧全族$p^{2-\delta}$窗口、任大R/t及更高秩仍未付。
+
+**秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。同一真实Heegner整指数已付上述实数上界。所有素于6的Sha部分同除一个$I_D^2$，没有逐素乘掉实常数。旧全族更强窗口、任大R/t与更高秩仍须反向输入，单$p$部分整除本身仍不足。
 
 ## R2117后的全称缺口
 
@@ -40,7 +42,7 @@
 
 ## 1. 唯一完成量词与当前接口
 
-- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。负号解析rank1仍成立；未支付WXX全BSD所给的rank1数值排除已撤回open，真Sha上界待付。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
+- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。负号解析rank1仍成立；经典Heegner整指数界已付真实Sha上界，WXX所给的更强全族窗口撤回仍有效。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
 
 Weyl估计作用于同一真实CM靶且保固定∞型；已逐项付退化项、六次矩、直接Taylor导数及小素全BSD。两/任多素的3下降与实际二域的2下降可用，但它们的剩余、类群、R和t条件不自动来自异常性。任大相容R/t、非平2类群及更高解析秩仍须原反向输入；单素BVY旧支不计新覆盖。
 

@@ -296,6 +296,26 @@ These are lower bounds. A rank-one analogue of the real-valued upper bound (7) i
 * A. Burungale and Y. Tian, *A rank zero $p$-converse to a theorem of Gross–Zagier, Kolyvagin and Rubin*, Theorem 1.1, Annals of Mathematics 203 (2026), 1–13. https://annals.math.princeton.edu/2026/203-1/p01
 
 
+
+## 8. A classical replacement at analytic rank one
+
+The [complete classical rank-one proof](R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md) now gives, for the same actual $A_b$ at analytic rank one,
+$$
+ \#\Sha(A_b/\mathbf Q)^{(6)}\operatorname{Reg}(A_b/\mathbf Q)
+ \ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}
+ \ll_\epsilon(2R)^{5+\epsilon},
+$$
+where $R_1=\prod_{q\ge5,\ v_qb=1,\ q\equiv1(3)}q$. The theorem includes the actual original $p$-primary subgroup even when $p\mid b$. Its proof constructs a fundamental Heegner discriminant of size $\ll N\prod_{q\mid N}(1+q^{-1})$, controls the actual Manin multiplier and period simultaneously, and uses a single integral Heegner index for all primes away from six. No rank-one full-BSD assertion is used. If $R_1=1$ the exponent is $11/3+\epsilon$. If the actual two- and three-Selmer dimensions equal one and two, respectively, the same bound applies to the entire Sha group.
+
+Consequently the lower bounds of this page give
+$$
+ \frac{P\log(2R)}{(1+t)^2}\ll_\epsilon(2R)^{5+\epsilon};
+ \qquad
+ p^2\log(2R)\ll_\epsilon(2R)^{5+\epsilon}
+ \quad\text{when }1+t<c_1\sqrt P.
+$$
+The small-$t$ original analytic-rank-one branch is excluded for sufficiently large $p$ in the window $R\le p^{2/5-\delta}$, for any fixed $\delta>0$. If $R_1=1$ use $R\le p^{6/11-\delta}$. This independently proved replacement does not reinstate the stronger universal $p^{2-\delta}$ window withdrawn above. Arbitrarily large $R,t$ and higher analytic rank remain.
+
 ## Remaining original inputs
 
 The result excludes the original point only under the stated hypotheses. It supplies no absolute upper bound for $R$, no absolute bound for the actual split-pole count $t$, and no universal oddness of the class number of $\mathbf Q(\sqrt[3]b)$. The nonvanishing criteria concern the actual single $b$ and its one collection of local orientations. They cannot be applied by choosing a different twist independently at each prime. Arbitrarily large compatible support, nontrivial cubic-field 2-class groups, higher analytic rank and the other original branches remain part of the problem.

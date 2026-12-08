@@ -73,3 +73,9 @@ root全文核f2a72ae1及7e050c6e固定rank段，正式稿自含rank/torsion/生�
 三型已推f55318e3，23:17:22实际pull读d8f52649；23:20:16隔离height实际pull并推32547411，根题README均无变。H/open改写前逐字存through-R2117-three-forms；rank1旧实数窗口继续撤回，经典替代正在全文核。
 
 2026-12-07 23:22:20 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD6335ee2036615b652ddefc10950569e4dcbc3312；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 经典秩一实数界
+**R2112补充：同一CM靶的经典秩一实数界**（已证明）：[完整证明](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)。任实际解析rank1的$A_b:y^2=x^3+b^2$，一个真实Heegner整指数同时给$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}\ll_\epsilon(2R)^{5+\epsilon}$，包含所有原惰$p>37$及$p\mid b$。GKZ/Weil向量的实际低层给$|D|\ll N\prod_{q\mid N}(1+q^{-1})$；Manin与周期共摊，$R_1=1$时幂为$11/3+\epsilon$。真Sel2维一/Sel3维二时同界给整个Sha。原小$t$支恢复$R\le p^{2/5-\delta}$（$R_1=1$为$6/11-\delta$）排除；旧全族$p^{2-\delta}$窗口、任大R/t及更高秩仍未付。
+同一Heegner整指数同时控制所有素于6的Sha，低层Jacobi投影和Manin/周期共摊全部写入正式；旧强窗口撤回仍有效。
+终端offline后由已推源恢复完整稿；run47948654207/job147080645245实际双库pull公23:53:30读438b0f1f、私23:53:37读dc1bbfc2，根题私根README无变，QUEUE仍本会话进行中。旧run重跑50次startup_failure，改既有operations请求启动新run，未改workflow权限。
+提交前再实际双库pull：run47948654207/job147084019487，公2026-12-07 23:59:59 UTC已读c53f6790a7cc3a9aec13e50a4c261bf782316edb，私2026-12-08 00:00:05已读2146552337d57bfd812d5688684a5e9de89367ef，三README blob仍同上、差异为空；root全文日志已读。 远端mutation error后立即再次actual pull --rebase：run47948654207/job147085024269，公2026-12-08T00:01:48Z已读e0f22a2f06aae8db20af2c59cf47835ef06d034c，私2026-12-08T00:01:55Z已读e9440b0aaa594aa25eb5fbc1477cc1c2b276bc1c，三README无变，root日志已读。
