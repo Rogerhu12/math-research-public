@@ -1,0 +1,80 @@
+name: Join the two full-material residuals on their certified physical coefficient tubes
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-phase-pair-residual-prices.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/*-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-R487-directed-time-algebra.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48078019200
+          pattern: 'phase-pulse-interiors-*-48078019200'
+          path: ${{ runner.temp }}/inputs/p6
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48081594837
+          pattern: 'full-phase-radial-complement-*-48081594837'
+          path: ${{ runner.temp }}/inputs/z
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48071506968
+          name: 'signed-two-foot-transpose-and-unit-pulse-48071506968'
+          path: ${{ runner.temp }}/inputs/trace
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48001598866
+          artifact-ids: '16141936990'
+          path: ${{ runner.temp }}/inputs/geometry
+      - name: Price both tested meridians on the unchanged R607 envelope
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cd "$RUNNER_TEMP"
+          node "$notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find inputs -name new.ndjson -print -quit)" inputs/posterior.ndjson
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$notes/r508_physical_material_integral/material_terminal_phase_pair_costs.py" --inputs inputs --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-phase-pair-residual-prices-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+          retention-days: 2
+          if-no-files-found: error
