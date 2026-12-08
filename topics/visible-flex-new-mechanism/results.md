@@ -139,3 +139,6 @@
 - [2026-12-08：五新锥、两真取向受限步，完整第39球](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)；log .2170543931、Gram .2424116789，316面/18667×12358站全保，NumericalError不改记成功。
 
 - [2026-12-08：真正新整场primal取得真腰37，旧系数转移在新场七次明确不合格](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)；0新锥、9真H、两J至.37218/.38087，旧Q更差，不冒共同g。
+
+- [原非圆体的真实初径与新恒输运角截面的完整等面积材图](results/R940-the-frozen-asymmetric-torus-passes-its-own-diameter-scaled-sampled-thickness-and-the-constant-holonomy-torus-has-an-explicit-equal-area-world-atlas.md)。原初径严界2.614，末径真弦≥2.78029894；新截面49时测得整材张量。
+- [两独立真实周期方向和重新通过采样厚度的调和注册整环](results/R940-two-independent-physical-period-directions-and-a-restored-nonround-torus-keep-the-true-marked-harmonic-motion.md)。97时焦积.979596，材料两签.328743D/.416506D，任意公共正定张量的现有注册误差仍为.496622。
