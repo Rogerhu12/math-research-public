@@ -145,37 +145,21 @@ def main():
         if len(values)!=len(indices):raise ValueError('row dimension')
         rowid.extend([len(rhs)]*len(values));colid.extend(indices);entries.extend(values);rhs.append(float(bound))
         kinds.append(kind);geometric_value.append(value)
-    macro=[];endpoint=[];jmoment=[];jmacro=[];maxgeo=0.;all0=[];initial_diameter=0.
-    positions=material((65,73),.549)
+    physical=np.load(previous/'actual-canonical-physical-contact-harmonic-and-signed-differentials.npz')
+    if str(physical['source'])!=world.source or not np.array_equal(ts,physical['time']):
+        raise ValueError('physical constraints and saved world/time do not agree')
+    all0=physical['sampled_geometry'][:,:2].tolist();initial_diameter=float(physical['sampled_geometry'][0,2])
+    maxgeo=max(np.max(all0),initial_diameter);macro=physical['marks'];endpoint=physical['moments']
+    jmoment=physical['moment_jacobian'];jmacro=physical['motion_jacobian'];spl_offsets=physical['row_offsets']
     for i,t in enumerate(ts):
-        st=Station(world,t)
-        iw=np.arange(i*nw,(i+1)*nw)
-        W=raw[i];q,J,Wq,physical_tangent=charted[i]
-        wg=world.jets(t,positions);end=t==0 or t==1
-        ge=GeometryConstraints(wg,cap/10,cap if t==0 else None,100)
-        all0.append([ge.max_curvature,ge.full_sampled_chord_upper]);maxgeo=max(maxgeo,*all0[-1],max(ge.diameter,default=0))
-        if t==0:initial_diameter=max(ge.diameter,default=0)
-        Fp=world.jets(t,world.labels) if end else None
-        if end:
-            endpoint.append(moment(st.harmonic));macro.append(Fp[:,0])
-        dg=[];dgeo=[];jm=[];jv=[]
-        for c in shape[i]:
-            v=st.column(q,Wq,c);vT=J.swapaxes(1,2)@v[:,1:3]
-            dd=physical_tangent@vT.swapaxes(1,2)
+        iw=np.arange(i*nw,(i+1)*nw);q,J,Wq,physical_tangent=charted[i]
+        pull=E.Basis(q,*SH,2);_,affine=Retract(Wq,B,1.).apply(np.zeros(6),physical['affine_response'][i].T)
+        dg=[]
+        for c,extra in zip(shape[i],affine):
+            v=pull.jets(c)+extra;vT=J.swapaxes(1,2)@v[:,1:3];dd=physical_tangent@vT.swapaxes(1,2)
             dg.append(Q@(dd+dd.swapaxes(1,2))@Q.swapaxes(1,2))
-            gv=st.column(positions,wg,c)
-            if len(dgeo)==0 and i in (0,len(ts)//2,len(ts)-1):
-                check=ge.check(gv)
-                if check>4e-5:raise ArithmeticError(('complete active sphere and curvature differential',check))
-                diagnostics[i]['physical_contact_differential']=check
-            dgeo.append(ge.column(gv))
-            if end:
-                jv.append(st.column(world.labels,Fp,c)[:,0])
-                mv=st.column(st.Z,st.W,c);h=2e-5
-                qm=moment(invariants(st.W-h*mv,st.shape)[1]);qp=moment(invariants(st.W+h*mv,st.shape)[1])
-                jm.append((qp-qm)/(2*h))
-        dg=np.array(dg);dgeo=np.array(dgeo).T
-        if end:jmacro.append(np.array(jv));jmoment.append(np.array(jm))
+        dg=np.array(dg)
+        section=slice(spl_offsets[i],spl_offsets[i+1]);dgeo=physical['contact_jacobian'][section]
         for j,ip in enumerate(select):
             for col,sign in ((0,-1),(1,1)):
                 deficit=sign*(ev[i,ip,col]-1)
@@ -183,7 +167,7 @@ def main():
                 n=vec[i,ip,:,col];v=np.einsum('a,jab,b->j',n,dg[:,ip],n)
                 vH=(sign+e0)*np.array([n[0]**2,2*n[0]*n[1],n[1]**2])
                 row(np.r_[iw,nt*nw+3*j+np.arange(3),last],np.r_[sign*v,-vH,-1.],e0-deficit)
-        for u,J in zip(ge.values,dgeo):
+        for u,J in zip(physical['contact_values'][section],dgeo):
             if u>.945:row(iw,J,max(.9989-u,-.0003),'geometry',u)
         print('actual local Cartesian density directions and both signed contact derivatives',i,len(dgeo),all0[-1],flush=True)
     vi=np.r_[np.arange(nw),np.arange((nt-1)*nw,nt*nw)]
