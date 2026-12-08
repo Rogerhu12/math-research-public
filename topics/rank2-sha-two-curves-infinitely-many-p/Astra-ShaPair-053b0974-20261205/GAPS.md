@@ -40,6 +40,9 @@ a7e31c9f 的 R1（5faba099cfa03ac6d63d4d83bb8311426872a8da）在普通 $p$ 算�
 
 ## 原rank-two增量商及同3312标
 
-本批至第62篇已依序登记；第63–65篇为已写出的完整稿，继续依序提交。原非消失前件仍未证明，两个目标均未完成。
+本批至第63篇已依序登记；第64–67篇为已写出的完整稿，继续依序提交。原非消失前件仍未证明，两个目标均未完成。
 
 第62用原无条件基线 $\mathcal B_H$，只检验实际 $[f_d]\in\mathcal B_H/\mathcal M_H$，split增量长度恰 $L_{H,p}$、inert至多 $2L_{H,p}$，显式annihilator对数 $\frac12H\log H+O(H)$。尚缺原两类无界prime support，不得从商大推出类非零。第63给SS原点单 $c_p$ 读数。第64同3312真实类的无常数矩形及全H1循环模比较，第65同标的Pell乘法投影，只付标签和常数，不付原加法周期非零。逐点cup即使非零，也落在 $H^2(E_d[p](1))$ 且可能全来自参考Fourier槽；仍需真实usual H1连接。
+
+
+第66把逐点非零H2和usual×S-unit全球零一起证明，原Fourier贡献零，不能去twist/降次数。第67无条件统一full Gaussian unit的小旧ray池，剔除集合的logp/p可求和；这只修复共同operator名单，原actual余核support及全球小高度preimages仍缺。

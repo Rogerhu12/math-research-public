@@ -8,7 +8,7 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 ## 文献核查及已接读范围
 
-开工先核文献，已读用户指定三停工会H/log/open、六issue的462评论、母题R1082/R1084、私库19份BSD H及路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理和公理核对均保在[文献索引](notes/literature-handoff-index-20261206.md)及递归H。尚未找到完成原两曲无限p量词的无条件结论；未公认外论不当黑盒。所有已登记论断注明来源直接沿用。
+开工先核文献，已读用户指定三停工会H/log/open、六issue的462评论、母题R1082/R1084、私库19份BSD H及路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean的真正普通Dirichlet-GRH已在本会R17逐项核陈述、公理和固定树并调用；不扩成任意Hecke-GRH。其核对均保在[文献索引](notes/literature-handoff-index-20261206.md)及递归H。尚未找到完成原两曲无限p量词的无条件结论；未公认外论不当黑盒。所有已登记论断注明来源直接沿用。
 
 已全文核Cai–Shu–Tian刊本§2(2-1)，TYZ A.3只管finite-order；Finis Th1.1(i)/(ii)原scope；DD Annals172(2010)Th1.4/4.19全p Selmer parity；Gross canonical/quasi-canonical刊本Prop5.3及其证明（本次root读原扫描appendix §5），LZZ KS/ST及Kassaei Hasse简单零。BT2506.03465v2已读但E10001以显式点和DD parity替代。Wappler2612.00723/AOR2509.07564仍有原非消失前件，Hu–Wang局部socle不当global整重数一。
 
@@ -22,23 +22,25 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 第61定本c1266b42a93ce97f791c1770984931cc020652a7：两Gaussian研究类型，usual∞均迫**同一完整原** $f_d$ 属Gaussian三次差分整像。全球有限jet必须逐p仅用p-unit算子，再交成整格；不受限全Gaussian总和会无条件满，已公开改正，#85/7513345718。有限Newton池、$\log D_H\le(3/2)H\log H+O(H)$ 已证；未给原类无界prime support或共同全球tuple。
 
-第62：先付原rank-two基线，split处 $M^{(2)}/M^{(3)}$ 长度恰 $L_{H,p}$，inert处 $M^{(1)}/M^{(3)}$ 长度至多 $2L_{H,p}$；实际增量整格的显式annihilator为 $\log D_H^{\rm inc}=\tfrac12H\log H+O(H)$。普通处原类对应真 $Y_{2,b,d}$ 模一次差分，未证无界prime support。 本提交。
+第62：先付原rank-two基线，split处 $M^{(2)}/M^{(3)}$ 长度恰 $L_{H,p}$，inert处 $M^{(1)}/M^{(3)}$ 长度至多 $2L_{H,p}$；实际增量整格的显式annihilator为 $\log D_H^{\rm inc}=\tfrac12H\log H+O(H)$。普通处原类对应真 $Y_{2,b,d}$ 模一次差分，未证无界prime support。 提交 4b8fc17d642d74dbf97893d5f85581303ae4d11b。
+
+第63：研究p惰于原CM域时，真实指定CM点的有限Kummer首位由supersingular盘单系数 $c_p$ 给出，两Gaussian类型均适用；整个 $p+1$ quasi-canonical星精确消项，Honda切向规范 $U/p=-1$。给规范主部类及换CM lift的Lie位移公式；仍未证指定 $c_p\ne0$。 本提交。
 
 ## 当前原输入与精确缺口
 
-root追第62增量商中原两类的无界prime support及真正高度收支；局部可变b与联合preimage不能偷换成一套全球解析函数。original继续原指定SS系数、同标two-curve周期；literature将真Pell逐点值与真单q Heegner类杯积。该最新逐点积可给原rational twist的 $H^2(E_d[p](1))$ 非零，但含额外Tate twist及次数2，不能冒称usual $H^1$。已核其主贡献可来自未投回原曲线的参考分量，两个原unweighted因子尚无非零。继续寻找真实原类的连接或改输入，不等待用户。
+root追第62增量商中原两类的无界prime support及真正高度收支，第67将full-unit算子统一为小旧ray池；局部可变b与联合preimage不能偷换成一套全球解析函数。original继续原指定SS系数、同标two-curve周期；literature将真Pell逐点值与真单q Heegner类杯积。该最新逐点积可给原rational twist的 $H^2(E_d[p](1))$ 非零，但含额外Tate twist及次数2，不能冒称usual $H^1$。已核其主贡献可来自未投回原曲线的参考分量，两个原unweighted因子尚无非零。继续寻找真实原类的连接或改输入，不等待用户。
 
 ## 实际同步和规矩
 
-当前native literal pull/rebase：657e4443f69d3738a295fda76f15b1c20322dbc8 @2026-12-08 10:17:20 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
+当前native literal pull/rebase：c60994fbec661ce4c0734558820173e6e6407451 @2026-12-08 10:41:30 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
 
-source-sync33已全文核收：公d4f6ea71f0db957c0674553541eaf4ef6e1d1a60 @09:18:49、私a7f4c597d2472be2473717ba316d7a9c99aa545b @09:20:26 UTC；run48027963774/job147345325035 success，三pins不变。source-sync34请求提交13ce8b480a8336968fd6c2740817e7aeb184e6af，run48037292563/job147377214835，实际成功日志待核收，请求不计actual pull，10:20前更新。
+source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。下一私库actual pull最迟11:15前核收。
 
 H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: 657e4443f69d3738a295fda76f15b1c20322dbc8
-- public_pull_observed_utc: 2026-12-08 10:17:20 UTC
-- private_read_commit: a7f4c597d2472be2473717ba316d7a9c99aa545b
-- private_pull_observed_utc: 2026-12-08 09:20:26 UTC
+- public_read_commit: c60994fbec661ce4c0734558820173e6e6407451
+- public_pull_observed_utc: 2026-12-08 10:41:30 UTC
+- private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
+- private_pull_observed_utc: 2026-12-08 10:15:38 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
