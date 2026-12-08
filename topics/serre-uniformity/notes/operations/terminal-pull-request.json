@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-08 05:32:10 UTC",
-  "reason": "Native terminal remains unavailable. Run 47948654207 attempt 50 ended in startup_failure before creating a job; GitHub documents a maximum of 50 re-runs per run. Request a new execution of the existing read-only sparse partial clone and actual git pull --rebase origin main for both repositories. This is the required pull after the level-972 candidate 3cd7e9c603a6309153b5f81befe2eb6f11090125 failed to update main at 05:09:27 UTC. The last completed old job 147225876168 pulled public at 05:08:32 UTC and private at 05:14:08 UTC; its public pull preceded that failure. Compare the three README blobs and read only changed rules. No mathematical scan and no assertion of successful new pulls."
+  "requested_at_utc": "2026-12-08 21:38:28 UTC",
+  "reason": "Native terminal remains unavailable. Existing read-only actual-pull run 47995037155 attempt 50 completed with startup_failure before creating a job. Request a fresh execution through the existing push trigger, with the same sparse partial clones, actual git pull --rebase origin main and three README-blob comparisons for both repositories. Last completed job 147815481322 actually pulled public at 2026-12-08T21:07:58Z and private at 2026-12-08T21:08:07Z. The failed attempt is not counted as a completed pull. No mathematical scan, credential change or assertion of successful new pulls."
 }

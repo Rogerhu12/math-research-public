@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch**（已证明）：[完整证明](results/R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch.md)。原0<J<1728、A=10x²、3∤A且p>37、p=13(24)的全部实际p^h层，真实线性Cartan角色在同一CM接触单位v上保留2/5偏移与11/23分歧unit−1：所有非3、p局部乘积精确为χ₋₃(A)=1，故v=γ₃^{±2}而无额外整体负号。于是J=1(3)仅J≡102400000/85337 (p^h)，J=2(3)仅J≡512000/2667 (p^h)；此前四有理值严格减为两值。v₂(A)≥15只是已登记R2102输入；两固定非CM值的超奇异素仍未绝对有界。
+
 **R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs**（已证明）：[完整证明](results/R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs.md)。全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。
 
 **R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli.md)。固定全奇异模数域H及任[L:H]=D，某真实异常p出现在任几何同源目标C(L)的挠点中必有µ_p⊂L；反向µ_p⊂L时存在原E的一二扭在L获得全p²，给定目标只断言必要条件。任多个异常槽的标量号须与同一Hom二号相等。若L中根单位阶的素支撑限于任固定S，则全部目标统一#tors≪_S√D且界锐，允许S上任意深度。一般近二次增长强制同一target的实际m_R满足[L:H(µ_mR)]=D^{o(1)}及full/small挠点部分D^{o(1)}；非阿贝尔相对degree≥D^δ时得到2−δ+ε界。孤立p的H(µ_p)仍是允许的真剩余，未闭G1。
