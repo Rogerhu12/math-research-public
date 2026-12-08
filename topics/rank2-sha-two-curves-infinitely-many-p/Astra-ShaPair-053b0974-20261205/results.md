@@ -419,3 +419,10 @@
 第136：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
 
 [完整证明](results/R57-one-hundred-thirty-sixth-supplement-the-original-marked-chord-and-the-two-complete-duplication-norms.md)。
+
+
+## 第137补篇：删除三个原标轨后的完整余积
+
+第137：八个明确Gaussian射线实现原Q、iP、Q+iP三真轨的全部入选模式；三固定轨因子及原短轨以det8估值阵给四独立Kummer角。同一广义Jac的真实Heisenberg中心在固定四radicals时自由校正C，故在完整原C与B皆零的正密度q上可指定所有四角，全部剩余有色乘积按确切等式补偿。没有新增完整B非零供给，也没有随维数/模数统一的q计数。
+
+[完整证明](results/R57-one-hundred-thirty-seventh-supplement-the-complete-products-after-removing-the-three-original-marked-orbits.md)。

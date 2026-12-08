@@ -24,7 +24,9 @@ R134原色h=k在i和全部E1[2]下保持，真实两次二同源即倍点。完�
 
 R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：固定V=u²投影保两条完整unit Mellin级数；四低阶测试只用n<p，真射线上两行有不同倒数折叠。经固定整归一的两实际原生行满足log gcd(B137(m),B219(n))=o(max(m,n))，故对角累计o(M²)。证明使用全部有限处的频率unit、分离CM除域、独一最大复频率及Grieve–Wang。它尚未控制非对角换元、r≥1逆差分层的高阶子式或p依赖完整权和。
 
-第136：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
+第136（79d7ff8ad7209541cadd91eb1f7a988d820ffbcc，issue85评论7534859709）：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
+
+第137：八个明确Gaussian射线实现原Q、iP、Q+iP三真轨的全部入选模式；三固定轨因子及原短轨以det8估值阵给四独立Kummer角。同一广义Jac的真实Heisenberg中心在固定四radicals时自由校正C，故在完整原C与B皆零的正密度q上可指定所有四角，全部剩余有色乘积按确切等式补偿。没有新增完整B非零供给，也没有随维数/模数统一的q计数。
 
 ## 正在继续的准确接口
 
@@ -50,6 +52,6 @@ native最近23:37:06仍不可用；恢复即重建两库partial checkout并优�
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；84增至203时已全文读f8 R1及H，root确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: 3bcd08fcb3cd032b190dbc1d13e918c0d1163d0b
-- api_fallback_checked_utc: 2026-12-08 23:39:28 UTC
+- api_fallback_checked_commit: c73de11301a18392247c77552ea0b8718a045847
+- api_fallback_checked_utc: 2026-12-08 23:43:48 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
