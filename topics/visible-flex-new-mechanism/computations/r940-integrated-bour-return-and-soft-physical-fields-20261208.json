@@ -306,8 +306,8 @@
       "6f8eaa64a93fd43b13843df3da57cf7ab962c6d6"
     ],
     "joint_actual.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_independent_normal_and_two_material_components_together_on_the_witness_fixed_thick_quartic_torus.py",
-      "bbdecc970f3d925d95e37b83de25f303b933ef4a"
+      "topics/visible-flex-new-mechanism/scripts/r940_resume_the_full_independent_common_tensor_and_geometric_pricing_of_the_saved_anchored_joint_quartic_step.py",
+      "70fbed9cf2a9a153212798da8e8bfe60b8ed5149"
     ]
   },
   "previous": [
@@ -323,6 +323,10 @@
     [
       16194802620,
       "1d23184befe472423e15a87b25fa01ea2aaba0e2b84b4deba0aafd3eeabf0f85"
+    ],
+    [
+      16194894338,
+      "a82e9ff2a318ae92e6616a90b04060379c8227bfc5c6b1e2ac7ee113ca5340af"
     ]
   ],
   "restore_members": [
@@ -332,6 +336,7 @@
     "true-period-projected-normal-world-density-controls.npz",
     "true-period-projected-normal-density-and-independent-physical-audit.json",
     "exchanged-time-physical-normal-density-coefficients.npz",
-    "time-exchanged-true-density-and-all-physical-gates.json"
+    "time-exchanged-true-density-and-all-physical-gates.json",
+    "joint-normal-and-anchored-two-coordinate-control-on-the-thick-quartic.npz"
   ]
 }
