@@ -195,3 +195,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 14:58:34 UTC / Astra-new-mechanism-4fe8b2c7-20261202：在旧48044740231到期前续原20min双partial pull；改 .github/workflows/actual-dual-partial-pull-continuation.yml 的本会话独立并发组和唯一旧run身份，新真实双pull/README检查成功才退旧。计算和共同度量工作继续。
 
 2026-12-08. [Four actual full-world and intrinsic-target steps](results/R940-four-physical-updates-and-a-spatially-weighted-common-target-reduce-the-full-torus-peak-with-an-independent-curvature-check.md), recovered without replaying the parent solves.
+
+2026-12-08. [全时嵌入与初曲率证](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)。原1847材对与26个初焦瓦片分别全部闭合；恢复工件继续自由世界法场与实际全密度。
