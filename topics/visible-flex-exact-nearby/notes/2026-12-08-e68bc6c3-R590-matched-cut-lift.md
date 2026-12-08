@@ -67,6 +67,23 @@ For zero-turn fields let \(\mathcal E_0\) be the original natural energy and use
 \]
 Consequently \(I_g/\mathcal E_0<44.454,44.479\), \(I_v/\mathcal E_0<5.985,445.484\). Their respective combinations \(\delta_A I_g+\delta_V I_v\) have relative norm \(\delta<.000011321909,.000014945529\), bounding the full mixed pairing by Cauchy–Schwarz in both arguments. Because \(P_0\) vanishes on the support, the R519 energy resolvent proof applies to this volume perturbation exactly as to a cut perturbation, giving the sharper directed \(\delta/(1-\delta)\) values stated above, with every intermediate angular mode retained. For the additional donor perturbation add \(10^{-8}(U+8.108405)\) to \(\delta\) before taking this quotient. The estimate uses the same original two weights on each side throughout.
 
+### The complete forty-seven-mode defect of the explicit trial
+
+In fact the entire low weak Gauss row of this **fixed-width** field has norm \(<7.403880\,10^{-19}\). The cancellation concerns the physical \(P\) tests with their complete radial dependence. Put \(\bar D_c=\int_0^1D(v|_c,p_{\rm ann}+sH)\,ds\). The old R590 nonlinear primitive equation is exactly \(P(\bar D_cH)=0\). In the radial-tested principal term after weak integration one may therefore replace \(D_s(t)H\) by \((D_s(t)-\bar D_c)H\) for every \(t,s\); \(\phi'\) is independent of angle.
+
+For the original field inside the two short collars one has
+\[
+ C_\tau=M_\theta+u(X-C)-Kp,\qquad
+ W_\tau=-2w(Xp/w+M v_\theta/w),\qquad p=v_\tau .
+\]
+The first follows by differentiating \(C=(v_{\theta\theta}+up)/w^2-1\), \(M=(p_\theta-uv_\theta)/w^2\) and using \(u'=-w^2K\). This avoids an unpriced third radial derivative. In the R497 part, \(M_b=3y_x[(v_b)_{\tau y}-u(v_b)_y]/w^2\), \(x=3\theta\). The balanced scalar has degree at most 96 in the Möbius angle \(y\), and \(y_x\) as a function of \(y\) is a first-degree trigonometric polynomial with maximum below 2.51. Thus \(|(M_b)_\theta|\le3(2.51)97\|M_b\|_\infty\) by the trigonometric Bernstein inequality. The true metric differs in these two collars only by a constant dilation below \(1.00000000001\) in the squared inverse scale. The added physical part of \(M\) is of degree 138 in \(\theta\) and has norm below \(10^{-6}\), using the actual first outer R590 rows (the mixed entry is \(<1.58\,10^{-7},1.95\,10^{-7}\)). The same \(10^{-6}\) separately bounds its additions to \(X,C\). The [outer cell measurements](2026-12-07-e68bc6c3-R539-outer-polar-coefficient-receipt.json) give \(\|M_b\|\le(2.88)(.0066)/2,\ (1.398)(.0010)/2\). These are individual field bounds before differentiation, so no cancellation of distinct Fourier charts is presumed.
+
+Consequently \(|D_\tau|<.783444,.069265\) along the old field. Integrate over \(t\le 1/4096\), add the variation of \(D=-CW^{-3/2}\) under the six displayed lift jets, and add its cut variation between the original slope and the oriented primitive average. This gives \(|D_s(t)-\bar D_c|<.000191271,.000016911\) uniformly. The remaining two gradient coefficients are bounded by \(S=(\|M\|+\delta M)/4.4^{3/2}\) and \(G=2.95/4.4^{3/2}\). Let \(p_0=c^2A,\ a_0=Jc^2B\) and \(d=\sup|D_s(t)-\bar D_c|\), with \(J=.082e\) as above. The squared dual norm is bounded by the sum over both ends of
+\[
+ e[(d p_0+S a_0)^2+(S p_0+G a_0)^2+(.01 J p_0)^2] .
+\]
+The [directed source](2026-12-08-e68bc6c3-R590-matched-cut-lift.mjs) evaluates all the increments before rounding and gives the stated bound. This is a defect estimate for a specified smooth correction. Passing to a quantitative nonlinear root in a specified fixed-width neighborhood requires the corresponding derivative and continuation estimates.
+
 ## A projected solution with matching higher jets
 
 For every sufficiently small transition width there is also a genuine projected forty-seven-mode root with both gauges, the exact same rotation number, and complete Cauchy and scalar jets matching through order four at both polar seams. Its complete augmented weak Gauss source is below \(1.800\,10^{-11}\). Its metric belongs to the original \(d_1,\eta\) family, and its auxiliary coefficient remains an unknown of that system.
