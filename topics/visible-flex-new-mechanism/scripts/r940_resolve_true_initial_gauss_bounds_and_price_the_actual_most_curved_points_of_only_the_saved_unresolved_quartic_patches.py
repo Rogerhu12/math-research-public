@@ -18,7 +18,7 @@ int go(){
    I bu=dot3(N,at(x.derivative(0),s,t)),bv=dot3(N,at(y.derivative(1),s,t)),bm=dot3(N,at(x.derivative(1),s,t));
    I K=(bu*bv-sq(bm))/area2,tr=(length_sq(a)*bv+length_sq(b)*bu-2*dot3(a,b)*bm)/area2;
    I disc=sq(tr)-4*K;if(disc.l<=0)throw 8;I km=(tr-root(disc))/2,kp=(tr+root(disc))/2;
-   I chord=k==0?I(0):root(length_sq(subv(P,prior)));
+   I ds=k==0?I(0):length_sq(subv(P,prior));I chord=ds.l>0?root(ds):I(0);
    o<<idx<<" "<<u<<" "<<v<<" "<<K.l<<" "<<K.h<<" "<<km.l<<" "<<km.h<<" "<<kp.l<<" "<<kp.h<<" "<<chord.l<<" "<<chord.h<<"\n";prior=P;
  }return 0;}
 }
@@ -48,8 +48,8 @@ def main():
  d=directed_hodge.SOURCE
  Path('pointcurvature.cpp').write_text(c+d[:d.index('JetVector series(')]+BODY)
  subprocess.run(['g++','-O3','-std=c++17','-fno-fast-math','-ffp-contract=off','pointcurvature.cpp','-o','pointcurvature'],check=True)
- subprocess.run(['./pointcurvature'],check=True);r=np.loadtxt(o/'directed-initial-true-centers.txt');mx=max(abs(r[0,6]),abs(r[0,7]))
- kl=min(full[4],lo[active].min());kh=max(full[5],hi[active].max())
+ subprocess.run(['./pointcurvature'],check=True);r=np.loadtxt(o/'directed-initial-true-centers.txt');mx=max(0.,-r[0,6],r[0,7])
+ kl=min(full[4],(lo[active]-2e-5*np.maximum(1.,abs(lo[active]))).min());kh=max(full[5],(hi[active]+2e-5*np.maximum(1.,abs(hi[active]))).max())
  print('all inherited true K and unresolved exact focal-site test',N,len(active),gauss_bad,kl,kh,'worst focal lower',mx,'initial D lower',r[-1,-2],'physical product lower',mx*r[-1,-2]/10,'first witness',r[0].tolist(),flush=True)
  np.savez_compressed(o/'complete-initial-gauss-and-pending-focal-address-groups.npz',lower=lo,upper=hi,counts=counts)
 if __name__=='__main__':main()
