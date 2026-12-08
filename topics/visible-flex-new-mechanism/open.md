@@ -8,9 +8,9 @@
 
 ## A root：同一19+2新世界连续972056叶过/28494余，零严格点焦；逐字节冻结1a736d51输入只续余盒，保中心≤.84和Γ。共同g改累计面积W全曲率线性约束后价完整Gram和弱弧Cauchy，不拟已排旧目标。
 
-## B global：混K整帽四条真弧长与全Cauchy条件
+## B global：真实闭球和极点全射线
 
-[固定混K盘](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)全径192位证K∈[−.120774,1.039231]、外半负及T₋<.135109；真实百步物后用224位逐段原多项式和512弦，四条完整材料经线在同一C²映射同时精确达到目标长5.608466–5.608527（48130974089）。数值成根全幅κ1.41328、Gram[.73302,1.26117]，半幅log.23950。原.45肩角/混合导还差.002313/.018596。[全边Cauchy](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)下，切向Poisson零与法行列式=K足以给任符号精确g；近似时有仅需真二喷的全盘界。全极点射线/Jacobi新原生48131980879。旧[全正镜帽](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已排，完整共同g和管仍缺。
+[整C²闭球](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)有原R300真开柱座、两真实混K帽与共享全部6喷的可变环。540×4096环修正κ17.39389→1.04309745、Gram[.99808,1.00346]，2max|X|整物9.43595。两步[完整射线Jacobi张量](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)把横向log峰.82242→.73103→.50836，192射全到帽口；第2真物全极帽κ1.369104，未过.955管。旧四系数盒虽四径严等长，4斜路严排该g误≤.05564996。全Cauchy二喷判据保留，未知完整同g及连续管。极→新环→真实腰的后继7af7e3aa只续已存Cap射线。
 
 ## C exact jet extension
 [修复B1与有符号平行体](results/R940-the-two-one-sided-rolling-radii-balance-an-actual-repaired-equal-area-torus-by-a-signed-normal-offset.md)保留可重建完整系数。现需从常偏移体及真实[曲率/面积调和方程](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)上放开物理形与材料，重价全时焦、远双足与三Gram。原B1在任连续材料注册下被[两周期](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)排除。独立[A5原生处方面积](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)实体改形后全时局部有符号重标在首测试改峰，137相独立检验无改善，保原末场。尚无全域1ppm共同g。

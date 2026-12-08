@@ -351,3 +351,5 @@
 - [累计面积与曲率质量给完整旋转度量线性设计](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)：K=−2π²W_AA、两矩、极点/平领、完整g与真材料圆群。
 
 - [21时节点真实世界上的局部有符号材料重标](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)，三步改善首留验，独立137相未改峰，完整保存候选与原注册。原生48130692567。
+
+- [原真圆座、两个混K射线帽和字面C²补环组成一个闭球；环的实际过焦已由保喷改形消去](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。同物极帽曲率仍过界，全域度量未完成。

@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同一实体两帽、真开座和字面C²环](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)已成。环的有限尖曲率由17.39389实修至1.04310，六喷两端保留；完整射线改变极帽使其横向log峰.50836，极帽仍κ1.36910且全域g未过。
+
 [完整负返回帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)的四真轴已精确等长，但同一四振幅全盒的四条显式斜路均<5.451216；对保极/rim任配准及此固定g严迫误>.05564996，须改真实世界形。[完整射线与四条有向短路](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)。全192射线在原物/四根物实到口，后者真射长5.37609–5.60850。新全边距法向功联双焦、Gram原生48133288268。
 
 另一个75段等周期闭环面母已在同一实体严格付全时管、双宏、全H及总面积；其真实谐面积模(1,−1)的差>.01116344，迫任连续配准共同g误>46ppm。改世界物形才构成新输入。 [任配准下限](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)。
