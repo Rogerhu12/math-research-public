@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1404（原普通导数首数位、单个étale核与两个固定旧留数点）**。完整保留原Amice单元的Weyl相位、Teich提升和零质量次序，把物理首导的首数位化为单个étale p核上的有理和，再由不除次数的微分trace化为固定旧点的留数；高指数降为p−1并进一步化为一个除以p的Frobenius差分。原留数在无穷研究素数处非零仍待证明。[完整证明](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)。
+
 - **R1403（第二条秩二曲线的完整五进原向量、六核截面及同位首数位）**。从E25与E−200的原2、3、5局部向量恢复degree30参考，齐次平移条件和非零CRT槽证明参考中心非零；完整六平移给degree120整行与六个CM核，target首项35z⁶。原惰性p≡11模12的系数非零充分推出E−200通常主部有限，现与E−648形成同微分同物理位的固定二元检验，仍待无穷p不同时为零。[完整证明](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)。
 
 - **R1402（多个原分裂CM射线上的同一定中心原函数与同时整性）**。在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。[完整证明](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)。

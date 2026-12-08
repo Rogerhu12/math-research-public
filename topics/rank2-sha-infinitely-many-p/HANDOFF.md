@@ -47,3 +47,9 @@ R1400已在8dafe86555825f27179dfc95063dae7d18b297d6合并原Poincare除差和完
 实际原生同步：2026-12-08T11:14:42.349654+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **5140fe2265f5a54df77056e179b9936476af3fd3**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T11:16:54.939775+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **6a758e6f1b9753cbcfdb9e8b82983dff3ba8f627**，两 README diff 均为空。
+
+### R1404：原普通导数首数位、单个étale核与两个固定旧留数点
+
+完整保留原Amice单元的Weyl相位、Teich提升和零质量次序，把物理首导的首数位化为单个étale p核上的有理和，再由不除次数的微分trace化为固定旧点的留数；高指数降为p−1并进一步化为一个除以p的Frobenius差分。原留数在无穷研究素数处非零仍待证明。[完整证明](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)。
+
+实际同步：2026-12-08 11:17:24 UTC，Actions run 48048243258 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9984f8683e621233f2fa081c15f01d89aa14bd9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
