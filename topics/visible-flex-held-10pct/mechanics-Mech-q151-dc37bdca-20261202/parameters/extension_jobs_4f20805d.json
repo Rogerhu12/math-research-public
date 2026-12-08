@@ -1,15 +1,95 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 469,
+  "batch": 470,
   "jobs": [
     {
-      "name": "audit-remaining-completed-receiver-source-references-without-changing-originals",
-      "script": "audit_remaining_completed_receiver_source_references_4f20805d.py",
+      "name": "read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit",
+      "script": "read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/audit_remaining_completed_receiver_source_references_4f20805d.json",
+        "{task}/parameters/read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.json",
         "--plan-sha256",
-        "d0c20ec0180fb5251a980dfe9bc4ba80ff7c74fe5a4a4595cc43f13d5d02a809",
+        "05bfadfe8ec57eca5cae093a602c35f3731837545774896c92c888b35b867280",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-after-the-468-four-step-fine-Gram-continuation",
+      "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_four_accepted_steps_and_209_trial_tiles_4f20805d.json",
+        "--plan-sha256",
+        "4d2118ddc6f8889066c20c19ea27e3b4a7b0ea70d8e939eef6c6308c9b6d1860",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-soft-sync90-three-membrane-displacements-at-the-654-middle-peak",
+      "script": "contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.json",
+        "--plan-sha256",
+        "ace60d153a00ace89e6650354da59d394d6d128356278d7c4338a4fb4e6591e6",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H020-soft-free295-after-the-462-scaled-gradient-epoch",
+      "script": "read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_scaled_gradient_epoch_from_the_462_archive_4f20805d.json",
+        "--plan-sha256",
+        "fcdee439f33a574f247c62a74d081c4803424f6235be6030239b9a635ba01c3a",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-fixed-free50-after-the-462-scaled-gradient-epoch",
+      "script": "read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_free50_scaled_gradient_epoch_from_the_462_archive_4f20805d.json",
+        "--plan-sha256",
+        "5031e98546978c4e8f2dd78b96bd6ffba0dde9eac26f29da75cc4ddc64900fd5",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free-265-and-275-after-the-462-current-field-continuations",
+      "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free_265_and_275_fields_after_the_462_current_field_continuations_4f20805d.json",
+        "--plan-sha256",
+        "63cb3e61443e9e92c1365bf1d569aa454daeaed4227f4433a4ef65bd9a563981",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

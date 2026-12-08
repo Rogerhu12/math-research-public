@@ -1,0 +1,142 @@
+{
+  "schema": "q151-h080-sync90-middle-membrane-linear-657-v1",
+  "entry": [
+    "scripts/contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.py",
+    "57344d9a2de2994bfe768efabe5ec7c5b92577ebd9360855eb61cfc5c71809e7"
+  ],
+  "fixture": [
+    0.8,
+    "compliant",
+    "sync",
+    18
+  ],
+  "radius_policy": "original plus_pad radius_mm",
+  "dimensions": [
+    [
+      654,
+      647,
+      2
+    ],
+    [
+      657,
+      650,
+      2
+    ]
+  ],
+  "parent_receipt": [
+    "results/runs/48021038067/extension-1-read-H080-soft-sync90-after-the-457-exact-projection-continuation/output/actual_H080_soft_sync90_material_field_after_the_exact_432_projection.json",
+    "169c0a6ab94778a1b1ea291243b2f4d4b881d8c8da1833c6eefd5ac3cd8c9ab4"
+  ],
+  "parent_report": [
+    "results/runs/48021038067/extension-1-read-H080-soft-sync90-after-the-457-exact-projection-continuation/output/actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json",
+    "abe01ece41544ee6ae88d917f970ee36f2b37f48ff91e0ab5f26f29bbae869a9"
+  ],
+  "parent_restore": [
+    "results/runs/48021038067/extension-1-read-H080-soft-sync90-after-the-457-exact-projection-continuation/output/restore_H080_soft_sync90_654_field_and_positive_material_cursors.json",
+    "926f1677c84c42d9ffd430c94ab34d6e4dc40cc64583f1bf11ee0da81aa6f9a2"
+  ],
+  "parent_archive": {
+    "run_id": 47983889243,
+    "job_id": 147199539676,
+    "source_commit": "3eee5a799562a176ff88004a3ecae4a4485642ed",
+    "archive_id": 16148518740,
+    "archive_name": "q151-extension-47983889243-1-H080-soft-sync90-resume-i12-with-the-exact-signed-453-projection",
+    "archive_bytes": 1415228,
+    "archive_sha256": "256cc5c63938375ae33ac363d6ac5a66f95248541f0a273a318b927a1a879d20"
+  },
+  "parent_terminal_sha256": "742c983e6ba3389ba1e4b9aa78a553090aef394b32f8e743be53dfb754e3360d",
+  "parent_wrapper_plan": [
+    "parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d.json",
+    "2803a4dd1053eb06d2ec0f39f9f9674db45db49dd5605b03b9f007b07dcfcd74"
+  ],
+  "native_entry": [
+    "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+    "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+  ],
+  "native_request": [
+    "parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db"
+  ],
+  "implementations": [
+    [
+      "scripts/contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py",
+      "73d695c589678bcc69791ddef4879ba57784ec8548e335c8602f7847e97055f7"
+    ],
+    [
+      "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+      "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+    ],
+    [
+      "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+      "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+    ],
+    [
+      "scripts/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.py",
+      "128bf5bfc34313674d98a274d569430e822dcf00883eedc4d81b5d46b0a49014"
+    ],
+    [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    [
+      "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+      "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b"
+    ],
+    [
+      "scripts/contact_material_footprint_ritz_4f20805d.py",
+      "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6"
+    ],
+    [
+      "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+      "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b"
+    ],
+    [
+      "scripts/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py",
+      "34dbf7a906ecfe7405fe18a51c6919e0472b9af312ddcbf9c2c8b027680e70f8"
+    ],
+    [
+      "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py",
+      "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159"
+    ],
+    [
+      "scripts/contact_footprint_shell_embedding_4f20805d.py",
+      "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2"
+    ],
+    [
+      "scripts/contact_H040_six_window_angular_panel_source_integrals_4f20805d.py",
+      "5a7660aa7e91bcac7e6c5062c51d8210fe158516c95eb51d2e660c2d52659d82"
+    ],
+    [
+      "scripts/contact_footprint_source_work_4f20805d.py",
+      "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918"
+    ],
+    [
+      "scripts/contact_F15_held_face_peaks_4f20805d.py",
+      "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+    ],
+    [
+      "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+    ],
+    [
+      "scripts/contact_source_predict_correct_4f20805d.py",
+      "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+    ],
+    [
+      "scripts/contact_readback_4f20805d.py",
+      "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3"
+    ],
+    [
+      "scripts/contact_pressure_retained_phase_frame_4f20805d.py",
+      "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f"
+    ],
+    [
+      "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py",
+      "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622"
+    ],
+    [
+      "scripts/contact_footprint_source_tangent_4f20805d.py",
+      "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit",
+  "script": "read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.json",
+    "--plan-sha256",
+    "05bfadfe8ec57eca5cae093a602c35f3731837545774896c92c888b35b867280",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

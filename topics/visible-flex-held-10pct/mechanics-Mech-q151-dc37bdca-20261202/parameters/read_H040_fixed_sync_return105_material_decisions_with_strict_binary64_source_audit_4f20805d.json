@@ -1,0 +1,73 @@
+{
+  "producer": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_fixed_sync_return105_resume_21_accepted_material_steps_and_2009_uniform_tiles_4f20805d.json",
+    "892e452858441e93e4c80ec7663c883fc9bad46d73a9fc8bb5f35c13fc4d9ae7"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_fixed_sync_return105_resume_21_accepted_material_steps_and_2009_uniform_tiles_4f20805d_job.json",
+    "6b9a86925bbbbdbf6d0797908ebcba5c1a40bcf3f34a2ddd458ce2b04141e10a"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "96c4edf0585c3e733ee836a0160da1ef18506a56",
+    "path": "results/runs/47973766151/extension-1-read-H040-fixed-sync-return105-439-field-and-current-material-trial/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 46551,
+    "sha256": "9be4738ea250f263fde3d4005b71a16c1277ea06198db5b372f0968e8cd09ab0"
+  },
+  "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+  "run_id": 47975698215,
+  "job_id": 147172464533,
+  "archive": {
+    "run_id": 47975698215,
+    "job_id": 147172464533,
+    "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+    "archive_id": 16145967520,
+    "archive_name": "q151-extension-47975698215-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+    "archive_bytes": 3266804,
+    "archive_sha256": "7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0"
+  },
+  "floating_point_source_audit": {
+    "schema": "q151-return105-signed-binary64-target-compatibility-v1",
+    "entry": [
+      "scripts/read_H040_fixed_sync_return105_material_decisions_with_strict_binary64_source_audit_4f20805d.py",
+      "bfb3ae94e4e6b77449f3f8c035f10b1078ded8ac296fc740dbc39ef613786cd7"
+    ],
+    "upstream_reader": [
+      "scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_2009_tile_trial_4f20805d.py",
+      "2bf41eedcd978ad32f587f18b69274b9545e5862d7934ffcb8ad9339c41d35d2"
+    ],
+    "physical_reader": [
+      "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+      "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+    ],
+    "material_worker": [
+      "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+    ],
+    "native_solver": [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ]
+  },
+  "evidence_probe": {
+    "commit": "98235c9523cafc1f888befaf6c325530e42679bd",
+    "path": "results/runs/48021038067/extension-1-read-H040-return105-452-ZIP-log-members-and-signed-i21-records/output/H040_return105_452_archive_log_presence_and_i21_records.json",
+    "bytes": 9735,
+    "sha256": "c871657d39677741b9eae90b0c7ce4ddca5916c19ee1dd496fca4edb78892644"
+  }
+}

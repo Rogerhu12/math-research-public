@@ -70,3 +70,18 @@ H8同步90°的[实际24步和四源三面](results/source_receipts/H080_soft_sy
 ### 469：实际恢复与只读覆盖
 
 33件隔离验证已实际通过，见[操作收执](results/source_receipts/actual_468_isolated_restoration_and_R151_after_backoff_4f20805d.json)。[本批只读引用作业](parameters/audit_remaining_completed_receiver_source_references_4f20805d_job.json)读取执行HEAD原文；小报告≤25000 B，完整生成覆盖数据随Actions数组归档保留。尚未替换任何候选。
+
+### 470：历史源码恢复后执行
+
+新增历史接收脚本组的完整原文保留在固定335a81ca32ee3392a89aa031fe09e8c1ff8da110。当前小定位和独立表记录每件三签；它们不代表已证明没有动态调用。工程工作流现有Step6入口会先恢复新增组全部原文，再继续已有恢复步骤。任何原文或定位签名不符都会在计算前失败；接收脚本本身不会由恢复器执行。
+
+手动重放历史程序前，从工程目录执行现有入口：
+
+```bash
+python scripts/restore_archived_run_manifests_4f20805d.py
+```
+
+如仅需恢复这一新增源码组，可执行 `python scripts/restore_additional_completed_reception_programs_4f20805d.py`。该动作只恢复工作区，保留Git index中的定位文件。直接在未恢复的新检出中运行历史Node程序，不属于此复现合同。其它仓库工作流也不能据此被宣称已自动恢复。
+
+469扫描的68解析缺口与530动态未知保留在实际报告中；没有再以全库静态解析作为数值续算的额外验收门。本批五个纯读、一个物理作业及固定参数SHA保留在 `notes/batch470_root_runtime_incremental_checkpoint_4f20805d.json`，执行源提交见各run回执；数值结果仍按原驻定、材料源和相邻2%分别判断。
+复现469的引用扫描时须检出其记录的源提交335a81ca32ee3392a89aa031fe09e8c1ff8da110；后续归档改变了HEAD树，旧候选清单不能冒充同一输入。

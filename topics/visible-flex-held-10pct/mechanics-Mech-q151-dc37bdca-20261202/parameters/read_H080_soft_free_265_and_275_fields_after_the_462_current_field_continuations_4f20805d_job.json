@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free-265-and-275-after-the-462-current-field-continuations",
+  "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free_265_and_275_fields_after_the_462_current_field_continuations_4f20805d.json",
+    "--plan-sha256",
+    "63cb3e61443e9e92c1365bf1d569aa454daeaed4227f4433a4ef65bd9a563981",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

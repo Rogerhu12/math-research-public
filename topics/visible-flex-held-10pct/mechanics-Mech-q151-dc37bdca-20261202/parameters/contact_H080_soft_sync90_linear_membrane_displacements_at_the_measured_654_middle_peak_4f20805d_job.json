@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-sync90-three-membrane-displacements-at-the-654-middle-peak",
+  "script": "contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.json",
+    "--plan-sha256",
+    "ace60d153a00ace89e6650354da59d394d6d128356278d7c4338a4fb4e6591e6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
