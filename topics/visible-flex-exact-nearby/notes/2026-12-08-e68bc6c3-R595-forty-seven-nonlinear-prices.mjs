@@ -40,11 +40,12 @@ const Cmin=sub(c.Cmin,dc),Wmin=sub(c.Wmin,dw),Fmax=add(c.F,df),flow=mul(X,R);
 if(flow[1]>=d[0]||Cmin[0]<=0n||Wmin[0]<=0n)throw Error("joint holomorphic flow/denominator gate");
 const maxBulk=mul(mul(er,exp(mul(Y,R))),div(Fmax,mul(Cmin,pow(Wmin,3,2))));
 const joint=div(scale(maxBulk,2),sq(R));
-const bounds={fixedMetric:"16500000",fixedNormalized:"123800000",joint:"196000000",jointNormalized:"1474000000"};
-for(const [x,s] of [[scalar,bounds.fixedMetric],[mul(c.C,scalar),bounds.fixedNormalized],[joint,bounds.joint],[mul(c.C,joint),bounds.jointNormalized]])
+const materialFactor=mul(sq(c.w),sqrt(I("11.971"))),materialFixed=mul(materialFactor,mul(c.C,scalar)),materialJoint=mul(materialFactor,mul(c.C,joint));
+const bounds={fixedMetric:"16500000",fixedNormalized:"123800000",joint:"196000000",jointNormalized:"1474000000",materialFixed:"1271000000",materialJoint:"15140000000"};
+for(const [x,s] of [[scalar,bounds.fixedMetric],[mul(c.C,scalar),bounds.fixedNormalized],[joint,bounds.joint],[mul(c.C,joint),bounds.jointNormalized],[materialFixed,bounds.materialFixed],[materialJoint,bounds.materialJoint]])
  if(x[1]>=I(s)[0])throw Error("strict published quadratic bound");
 const enc=x=>({Q160:x.map(String),range:toFloat(x)});
-return {status:'R595 actual R590 P46 complete annular nonlinear output flow, fixed anchor and frozen auxiliary',bounds,input:{jets:jet0.map(enc),pulse:pulse0.map(enc),metric:g.map(enc),physicalStrip:".005",newDegree:138,pulseDegree:9},
+return {status:'R595 actual R590 P46 complete annular nonlinear output flow, fixed anchor and frozen auxiliary',bounds,materialWeak:{clockUpper:'11.971',factor:enc(materialFactor),fixedMetric:enc(materialFixed),joint:enc(materialJoint)},input:{jets:jet0.map(enc),pulse:pulse0.map(enc),metric:g.map(enc),physicalStrip:".005",newDegree:138,pulseDegree:9},
  complexIncrement:jet.map(enc),anchorExact:Object.fromEntries(Object.entries(anchorExact).map(([k,v])=>[k,enc(v)])),
  containingAnchor:Object.fromEntries(Object.entries(c).map(([k,v])=>[k,enc(v)])),
  fixedMetric:{radius:"1e-5",workingStrip:".003",gap:".002",flowBudget:".00025",outputStrip:".00225",L0:enc(L0),W1:enc(W1),LF:enc(LF),RF:enc(RF),majorantP:enc(P),linearMajorant:enc(lin),pOne:enc(pOne),pTwo:enc(pTwo),E0:enc(E0),E1Coefficient:enc(E1),E2Coefficient:enc(E2),XCoefficient:enc(X),YCoefficient:enc(Y),quadratic:enc(scalar),weakNormalizedQuadratic:enc(mul(c.C,scalar))},
