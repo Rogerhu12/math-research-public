@@ -10,7 +10,7 @@
 
 开工先读指定三停工会H/log/open、当时六issue的462评论、母R1082/R1084、私库19份BSD H和路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成原两曲无限量词的无条件定理；未公认外部论证不作黑盒。
 
-已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。KLZ CJM5(2017) §§2.7、7.6–8.1、10.2、11.1已读，真实BF校准稿正在登记。
+已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。KLZ CJM5(2017) §§2.7、5.3–5.6、7.2、7.6–8.1、10.2、11.1及EPW2006 §3.8三列Ihara已亲读。
 
 此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#86自00:50 UTC无新增。
 
@@ -40,11 +40,15 @@ R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限�
 
 第29现登记[BCG原四次单臂相关](results/R57-twenty-ninth-supplement-the-quartic-angular-coefficients-as-gaussian-eisenstein-correlations.md)：固定实单位、两平滑和旧offset完整计算，两Gaussian EK因子共用同一p坐标；单臂差分杀反圆分参考及rational restriction阶≤2项。不能把相关写成两独立矩的乘积。第31登记[两个实际BF调节器之比](results/R57-thirty-first-supplement-a-beilinson-flach-regulator-for-one-quartic-character.md)：同f使所有动周期/共线性读取消去，四个q的1+1/q须先真相消，留下原u_J/已unit的u_K乘固定unit。E30003 rank0归185a3a5c的421b40 R2；rank4残表示两原各一次，KLZ big-image和rank-one coinvariant均失效。继续直接寻找原系数的独立非零输入，不停在这些重表达。
 
+第32：[整四角BF全球类](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)。实际R=O[C_m^4]上四角q²-depleted theta的完整ordinary Hecke/Galois格给真BF类。两层KLZ退化表配D_i=A11+(x_i/q)A22，EPW三列Ihara保证本原，逐face恰H_q²=(1+1/q)²，三角face类不假设为零。统一cocycle规一后∏(1−N_q/m)整且去面，真除∏(γ_q−1)得到A=R/(N_q)全球类；full-support特化恰BF/四δ。增广至O/m，在每q选中M-arm纯transverse、另arm有限，两原Shapiro分量同sing反finite。原类及其调节器非零仍未证明。
+
 ## 实际同步与提交
 
 source-sync24实际sparse partial clone和literal pull：公9295fc5a88db761dddae6c2dc7d9e017e5880b6d @2026-12-08 02:44:57 UTC，私5c075c73a70a0800c48a6c1fbb4900a91b1be830 @02:46:52。两树clean、三README未变。run47973197439/job147164126510，decoded log7379B，SHA256 bddc1f03b434c1dee61eedc9a1b7e37c6924273b9d075c20c3defae74f3d3bb9。另native公库02:44:53 literal pull至77369bab，规则未变。完整回执在第28note和归档。
 
-第29 01eaa1c2已推，原定本逐字恢复无差。第30 0e0c46fa已推、评论7504199486。第24harmonic评论7503883769；第27评论7503145931；第28评论7504105047，正文/H已immutable回读。02:48磁盘满后环境offline，02:51非FF立即literal pull返回502，再接新main force:false顺推。02:54工具更新清空V8 store，所有已推正文安全，按SHA恢复，未改他会文件。API不计actual pull。
+第31 ce7d3888已推、评论7504412614；第29 01eaa1c2已推、评论7504352139，原定本逐字恢复无差。第30 0e0c46fa已推、评论7504199486。第24harmonic评论7503883769；第27评论7503145931；第28评论7504105047，正文/H已immutable回读。02:48磁盘满后环境offline，02:51非FF立即literal pull返回502，再接新main force:false顺推。02:54工具更新清空V8 store，所有已推正文安全，按SHA恢复，未改他会文件。API不计actual pull。
+
+source-sync25于2026-12-08 03:24:53 UTC请求；待真实回执，不提前计作pull。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 

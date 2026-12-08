@@ -294,3 +294,10 @@ BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：
 真f=theta_K(psi delta_K eta)、h=theta_k(delta_k chi0 theta)给单个原quartic L；同f的h_G=theta_K(delta_K eta^-1)参考分解固定E30003与Gaussian psi eta²。两真实KLZ BF调节器之比中，共Petersson、congruence covector、Atkin及四个1+1/q精确相消，原4δ与参考4δ同样相消；比值整且残数C_old b30003^-1 u_J/u_K，后者Gaussian u_K已unit。原u_J非零仍缺；rank4残表示两原各一次，KLZ big-image/rank-one coinvariant皆不适用。
 
 [完整证明](results/R57-thirty-first-supplement-a-beilinson-flach-regulator-for-one-quartic-character.md)；[旧输入归先与刊本核查](notes/the-two-actual-beilinson-flach-regulators-20261208.md)。
+
+
+### R57第三十二：原四角BF全球类的整除法
+
+实际R=O[C_m^4]上四角q²-depleted theta的完整ordinary Hecke/Galois格给真BF类。两层KLZ退化表配D_i=A11+(x_i/q)A22，EPW三列Ihara保证本原，逐face恰H_q²=(1+1/q)²，三角face类不假设为零。统一cocycle规一后∏(1−N_q/m)整且去面，真除∏(γ_q−1)得到A=R/(N_q)全球类；full-support特化恰BF/四δ。增广至O/m，在每q选中M-arm纯transverse、另arm有限，两原Shapiro分量同sing反finite。原类及其调节器非零仍未证明。
+
+[完整证明](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)；[原文核查与同步请求](notes/the-integral-four-angle-bf-class-and-source-sync25-20261208.md)。
