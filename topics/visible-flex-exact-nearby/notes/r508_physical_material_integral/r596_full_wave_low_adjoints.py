@@ -112,7 +112,7 @@ def run(root):
                 for ch,body in zip((4,5,6),(vt,v,v)):
                     col=Ball(raw[3,ch])
                     for g in (2,1,0):col=col*u+raw[g,ch]
-                    src.append(dot(col.at((slice(None),None,slice(None))),body))
+                    src.append(dot(col.at((slice(None),None,slice(355))),body))
                 eta=eta+((cb*(src[0]+src[2])+gb*src[1])*w).sum(axis=0).at(0)*ds/32
                 for jj,bor in enumerate(borders):
                     e,f=br[jj][:2];theta=local(e,f).at((slice(None),0,0)).at((slice(None),None))
