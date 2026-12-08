@@ -423,3 +423,7 @@
 
 - [Whole radial sphere, rigorously monotone cap charts, and one actual separator for every marked path](results/R940-two-inverse-azimuths-and-one-physical-ellipsoid-close-an-entire-star-sphere-and-bound-every-path-between-its-hard-marks.md). The wider family is embedded and passes the full path bound. Both evaluated soft metrics and focal radii still fail.
 - [Two complete thin-disk Cartesian annuli and their all-time held failures](results/R940-the-complete-short-elliptic-saddle-and-separate-spherical-mark-retain-the-macro-chord-but-their-first-all-time-cartesian-annuli-lose-rank.md).
+- [两条真实镜经线等长的完整外鼓核，下接真实Enneper开盘](results/R940-two-true-radial-Enneper-polar-disks-fit-a-complete-broad-carrier-with-a-protected-common-normal-tube.md)。
+- [完整支撑函数锥和三个物理网的整环变形](results/R940-a-global-support-function-cone-keeps-the-complete-broad-tube-and-admits-an-exact-nonflat-registered-shoulder.md)。
+- [固定极区的连续总价统一正下界，及两张实网的全水平伴随](results/R940-a-fixed-polar-metric-can-force-a-strict-positive-all-level-Green-gap-for-every-smooth-exterior.md)。
+- [全顶板Enneper真发展、开放连接区与整物法管](results/R940-an-entire-Enneper-polar-plate-and-an-open-joining-region-fit-the-complete-thick-macroscopic-seat.md)。
