@@ -124,3 +124,6 @@
 
 - [原 Bour 圆管在任意连续材料注册下的 265.228 ppm 下界](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)。初末法向输运角分离，定量结果也排除了这一族的充分小非圆扰动。
 - [直接改变空间轴后的五个恒定法向输运角和十五个真实非圆截面](results/R940-genuine-spatial-axis-deformations-hold-the-normal-holonomy-fixed-over-the-entire-pitch-path-and-produce-asymmetric-equal-area-tori.md)。保截面周长与总面积，十二个输入通过 sampled 焦门，完整度量归一仍有可测余差。
+
+- [Full 47-segment focal certificate at radius 0.9482, with eight original worker receipts](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
+- [Quantitative displacement bounds for a fixed number of affine time chords](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md).

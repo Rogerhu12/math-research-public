@@ -11,3 +11,18 @@ The remote check has two distinct goals. At the initial phase it must exclude ev
 For the other pairs the two physical positions and each tangent are enclosed by their own continuous nets. Distances use both axis-aligned boxes and the directed projection on the central difference vector. To test perpendicularity at the first foot, decompose \(d\cdot T=d\cdot T_0+d_0\cdot(T-T_0)+(d-d_0)\cdot(T-T_0)\). The first two terms use a common endpoint in time. The two terms involving the first foot use common spatial Bernstein coefficients before taking the range. The last term has an explicit quadratic error. A time split is performed at both feet together. Spatial splits are independent. This distinction is needed to avoid a test between different surfaces in the movie.
 
 [First directed focal kernel](../scripts/r940_enclose_both_principal_curvatures_over_every_spacetime_patch_of_the_fixed_biquintic_cropped_torus.py) · [Correlated focal remainder](../scripts/r940_test_only_unresolved_torus_focal_boxes_by_a_correlated_bernstein_taylor_bound_on_both_shape_matrices.py) · [Initial double feet and first-event verifier](../scripts/r940_test_every_remote_double_normal_and_the_earliest_rolling_contact_of_the_cropped_rational_torus.py)
+
+## Complete all-time focal result
+
+Native run 48038004484 took exactly the 1,159,475 saved subboxes from the first pass. Its 101,125 prefix tests covered 722,255 original outstanding leaves at their ancestors. The rest required 437,422 correlated tests, including descendants. All eight jobs returned zero unresolved cells. Every spatial point on all 47 closed time segments therefore satisfies both strict focal inequalities at the fixed radius (4741/5000). The remaining global calculation examines double-normal pairs. Initial bottlenecks require the entire interval of chord lengths up to twice the radius. Subsequent first events require equality.
+
+| Group | Native job | Restored leaves | Unresolved | Artifact |
+|---|---:|---:|---:|---:|
+| 0 | 147379842030 | 239566 | 0 | 16157671147 |
+| 1 | 147379841957 | 212946 | 0 | 16157976279 |
+| 2 | 147379841947 | 106710 | 0 | 16156098699 |
+| 3 | 147379841993 | 59675 | 0 | 16156279286 |
+| 4 | 147379841996 | 88158 | 0 | 16157692094 |
+| 5 | 147379841949 | 156530 | 0 | 16157306862 |
+| 6 | 147379842012 | 176953 | 0 | 16158165242 |
+| 7 | 147379842013 | 118937 | 0 | 16156762504 |
