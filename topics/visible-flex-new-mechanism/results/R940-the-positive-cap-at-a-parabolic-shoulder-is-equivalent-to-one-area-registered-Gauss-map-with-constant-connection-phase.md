@@ -110,3 +110,27 @@ Run 48120005343, job 147667702703, applied twelve accepted area-preserving spher
 | 4096 | 0.26434923 to 0.26431043 | 3.09747403 to 3.09754737 | 275.369096 | 11.20980 | 0.0926474 |
 
 The RMS of the excess of the Gauss singular value over $1/0.941$ decreased from 1.302349 to 1.301411 on the first input and from 1.542629 to 1.540690 on the second. The peak and the direct period/primitive check leave substantial closing errors. The two corrected rim registrations have separate sampled normal areas. The discrepancy against the original radial curvature measure is 3.72818 ppm and 3.43225 ppm, respectively. These runs do not certify the exact parabolic Cauchy rim or a closed positive cap. Source `d8fcda42f558f7ff98a3e4282d62d4b02ac87804`, trigger `0c5e9327b3888c3dc74bbc3c673dc0432f204bcb`, artifact 16195600516, 22199594 bytes, SHA256 `89444ef119de9c98ccb07a18cecd3393b5d1ad1e9fedaeb071d4aa1e792fbb1d`.
+
+## A direct generating map that preserves the parabolic endpoint shear
+
+Write $u$ for material longitude, $\tau$ for normalized source Gauss area, and $\alpha,w=1-N_y$ for target longitude and height. Let $c_a$ be the actual normalized area of the chosen star-shaped normal domain, $\gamma'(\alpha)=w_b(\alpha)/c_a$, and $\eta(u)=\gamma(\alpha_b(u))$. These constructions require positive longitude derivatives. With an intermediate pair $(P,U)$, set
+$$
+ S(u,P)=uP+k(P)(\eta(u)-u)+h(P)s(u),\qquad
+ {\cal V}(P,\alpha)=P\alpha+v(P)(\gamma(\alpha)-\alpha),
+$$
+and solve $\tau=S_u,\ U=S_P={\cal V}_P,\ w=c_a{\cal V}_\alpha$. On a lift the increments of the periodic terms agree after one turn. When $S_{uP},{\cal V}_{P\alpha}>0$ and the radial endpoints match, both scalar inverses exist on the whole cylinder. Subtracting the differentials gives the exact identity
+$$
+ \tau\,du-(w/c_a)\,d\alpha=d(S-{\cal V}) .
+$$
+Consequently the complete connection phase is $\gamma_{\rm frame}-u+\alpha+c_a(S-{\cal V})$ in the area-calibrated metric. An unmodified proposed $g$ still requires $c_a=c$. The trial uses $k=(P-1)P^m,\ h=-\frac23(1-P)^{3/2}P^n,\ v=P\chi(P)$, where $\chi$ rises smoothly from zero to one in the interior. The identity $\sqrt{1-\tau}=(1-t)(1+t)$ makes the shear regular in the radial physical coordinate $t$ at the parabolic boundary. There $1-\tau=\eta'(u)(1-P)+O((1-P)^{3/2})$. Setting $s(u)=\frac12\eta'(u)^{3/2}Lq/(RJ_e)$ realizes the incoming first-order angular shear. It does not prescribe the missing spatial primitive or enforce the full curvature bounds.
+
+Two sampled direct trials used the same two distinct circle reconstructions as the preceding section. The first interpolated a previously integrated primitive. Twice differentiating this interpolant in very small Gauss-angle cells produced substantial frame errors. The second fixed the interpolation at its source. A periodic quintic Hermite normal height matches the stored values and first two material derivatives in the Gauss-angle chart before its exact integral defines $\gamma$. The same selected exponent $m=21$ was retained. At the fine-grid nodes the height and first-material-derivative discrepancies are at most $2.3\cdot10^{-16}$ and $5.3\cdot10^{-13}$.
+
+| Actual angular nodes | Whole phase RMS and peak | Largest singular value and radial location | Maximum pole scatter | Maximum rim frame error |
+| --- | --- | --- | --- | --- |
+| 2048 | .4550391, 3.0056854 | 23.86888 at .95834 | 3.45881 | .162235 |
+| 4096 | .4542252, 3.0306947 | 32.73175 at .95122 | 3.50115 | .092835 |
+
+The independent round control on 2048 angles returns phase peak below $6.7\cdot10^{-13}$ and frame error below $1.9\cdot10^{-15}$. Integrating the corrected trace removes the additional interpolation error, while the earlier hard shoulder and area reconstruction errors persist. The concentrated distortion in these whole disk maps is far above the prescribed inverse radius. No control-independent obstruction follows.
+
+First trials: source `de3ceb7fec2b84abd571d39deac24d8f4546f111`, trigger `e23b760aac48e4e49d8f308b0087db2776f56e2f`, run 48121770061, job 147673979958, artifact 16196185837 (4698179 bytes, SHA256 `d6d510098768cf44af55c52e72abc29018e142a51ba26108073c518c9a5bea79`). Corrected direct trials: source `8c826d751716231f3037ec1069a0dc30747bfc1d`, trigger `a44920201f616bbf42f9b14ef098a75cdb9bc994`, run 48122432083, job 147676348512, artifact 16196490456 (4869643 bytes, SHA256 `984d6683a3bb9be4680302f4a770199dbca36739fc5944219938a4cd9efadfc8`).
