@@ -1,0 +1,8 @@
+{
+  "source_commit": "4d709dc1a7a18e2f9e3a294555322aeb6e97b431",
+  "retained_current_manifest": "results/runs/48054588628/extension-1-H080-soft-free-265-resume-470-current-field-and-registered-five-trials/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3440,
+  "tracked_directory_before_bytes": 199528236,
+  "registry_sha256": "61fac8867ca296bd0e8dd0e7aeec090fac497ef4455d0ab10b3ac9b515747021"
+}
