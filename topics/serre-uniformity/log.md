@@ -99,3 +99,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一实际W_p的γ若非立方，给唯一S3三次域T，discT=d_k f²且f|18；所有真实split pole与非3倍正J接触在T全裂，minus ray class生成遂迫Y_p∈6。任ordinary正J接触的CM Frobenius同一m，若真层P∤m也全裂，故多原p失败乘积∏P|m≤√(4q/3)，阈值q<3P²/4。原2标签Newton严格给v₂J<8时W_p在Q₂可三除，含ordinary0；并3处虚单位，普通Cl(F)[3]=0检验撤掉相应2/3不分裂限制。非零类和全局rank0均未冒称。
 核验：98e9e90f/21855全文root审；Cohen–Morra §1.1导子/判别式原文核；Cardano恒等式、3-adic log、sat-Cartan除p^s、同m多P和dyadic Newton/formal descent逐步核，height/global双审2处。
 实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors.md完整证明及五表同步。
+五域孤立p≡5mod12的实际C±上，全部pole四类型及2/3/p/d/∞局部像精确计算；任意普通Cl的V±、有限矩阵D±给两Selmer。Cassels有向差s+−s−=a−b+η+e，原邻点rank≥1给各单边rank门，t0两核各自非零。h(F−)素3时两模24的小矩阵都撤实单位测试，双split pole任意多仍平衡方阵必奇异；p17单pole给真实unit消去后的明确三次剩余。含9部class、负3局部所有例与真实a3约束，无数值p扫描，无Sha假设。
+核验：b7aa9b48/27229全源root/height独审、global局部/Cassels专审；BES Prop28/(17)/(21)及BKLOS Prop4.1/6.1/(9.2)根读primary；Q3两空间/各生成、全部pole与two branches逐项核；四个mod9 s²=c精确8次幂根独算。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
