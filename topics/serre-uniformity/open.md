@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
+
 **R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
 
 **R2118补充：同一小奇三轮换与全部Gaussian深度**（已证明）：[完整证明](results/R2118-a-small-odd-three-cycle-and-all-Gaussian-depths.md)。U=1时原二挠域为S3、真实反三次射线导子整除2；小理想给split奇素r≤16D，同一真奇迹支付全 $P_I\le65536D^2$，有效且不限分母。若原二挠号域为九个虚二次类数一域之一，U=1下全部Gaussian p>37直接排除。U>1改用P_I≪εU^(8+ε)；D>652时全K原乘积≪ε D²(Dlog⁶(2D))²⁴·(D²或U^(8+ε))。变D/U及小D的其余CM分支仍留。

@@ -12,6 +12,10 @@
 
 ## 本次完整结论
 
+**R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
+
+FNS原Lemma2.3及其完整谱排除已核，正式页附五个非CM代表的显式系数、20个惰素真迹证书、八CM向量、三残余空间的完整可运行整数代码与输出。后文GP为复现脚本，无新GP执行主张。上一general正式已成功f9d98d5120bd98e303f4c5204db83a616282c84c并不可变回读。
+
 **R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
 
 完整源a30892b6e0f1b1cccbcc45a424c3436068e73705/blob40bfb3dbe3f5a480d39b8c4ffbf880c6b8ffbf80已根全文读。正式保留全部20081字源，校正链接，补R2094旧覆盖、R294的p处方向、一次共同二扭和全量词说明。奇/偶迹只乘被选择的偶CM迹，避免未选twist的零因子；原全部深度及同一参考付清。
@@ -28,7 +32,7 @@
 
 ## 已审待正式与新推导
 
-1. kummer FNS f81d0ef1a450e248f8f08d0ab4e156dda5545cb0/blob9257fd3498a0258085cf6303bb7ac5871837da10全文11329已根审，原Lemma2.3和5/7/13固定迹证书已付。972/classgroup 16b7db36c5f9372362918e5cc8a024f1113459f2/blob303febe5965b2b401e44a1eb3acb3f4a4ca2798a全文已审，旧35轨972已执行证书与九参考真迹已核。接着逐条正式。
+1. FNS本次已正式；972/classgroup 16b7db36c5f9372362918e5cc8a024f1113459f2/blob303febe5965b2b401e44a1eb3acb3f4a4ca2798a全文已审，旧35轨972已执行证书与九参考真迹已核。接着逐条正式。
 2. 6外半稳定全族73a186bf556217682c3c3f888e13f1ac50008d1e/blob b0df600db5d833fb6ee8f0d750734473894d915d全文25350根已审。256/2304完整谱原表、9三次/62四次完整性与root精确整数证书已付；同一CM全m、平方/立方及第六幂分母排除。新2^b/3^b全文此前04:42 UNKNOWN，尚未确认main；kummer_recover恢复完整稿并核116六次域、Xns+(16)/(27)原文。
 3. height 0db59b5db3b574573139e829cdd6d2993cf70816/blob5158b8b95a3061abb8b7e69294b53d97f7055f96的实际共幂D、F[D]比较、(D,b)=1及sf各D4全文已根审；Dahmen–Yazdani Theorem2允许ℓ∥N，root小ℓ不可约由q5/7/11固定判别式证书。正式时补原另一端B双迹计算（d82尾段）。
 4. 新C:y²=x⁵−48x有理点精确Chabauty全文尚未根收到；height_recover核Jędrzejak Theorem3秩输入与mod49 Mumford/切向量，勿用未公开私人计算替代证书。j5平方分母另核Bruin Prop5。
@@ -44,3 +48,6 @@
 
 
 本次推前实际同步：run47948654207/job147220946573 actual git pull --rebase：公2026-12-08T04:56:48Z已读609c36dab454530d94a32173fff75e8ef71b540b，私2026-12-08T04:56:55Z已读055e508a49976318c45b5949c4de2e1fb0a25253；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147221568944 actual git pull --rebase：公2026-12-08T04:58:23Z已读6252b0d84dc95cbd84dccffb72545fae4c2c99e3，私2026-12-08T04:58:29Z已读0f3f40a96915d6099a365df6cd47ad79eee08656；根/题/私根三README原blob无变，root已核实际回执与空差异。

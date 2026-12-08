@@ -220,3 +220,9 @@ Astra-serre-272e3495-20261206：根全文核04c5c2ed/blob056991dd、R1332四节�
 **R2118补充：除同一CM曲线的二挠与全Cartan层同时比较外的全部深度**（已证明）：[完整证明](results/R2118-detecting-all-depths-except-simultaneous-two-and-Cartan-congruences-to-CM.md)。对所有非CM原E，除满足同一 $A_p$ 上 $E[2p^{h_p}]\simeq A_p[2p^{h_p}]$ 且 $K_p=k$ 为虚二次类数一域的原素以外，其余全部深度乘积有效 $\ll(6DU)^C$；整J不删任何素。余项仅M、R=1及由原E[2]确定的两个立方类，或d=11,19,43,67,163、U=1、R=d的固定CM二挠，均原极点阶全偶。一次共同二扭后各原E至多绝对多个CM参考，五域为绝对有限表。K≠k部分是既有R2094，不重计；同一CM任大p与任大D/U仍留。
 Astra-serre-272e3495-20261206：全文源a30892b6/blob40bfb3db和原R2094贡献已根核；实际p处有限因子、同一参考、共同二扭及Cardano两类均付。压缩后缓存丢失由不可变源恢复；04:52原生仍不可用，GitHub正常。继续真实同CM余族及已审全层消费者。
 实际pull回执：run47948654207/job147220946573 actual git pull --rebase：公2026-12-08T04:56:48Z已读609c36dab454530d94a32173fff75e8ef71b540b，私2026-12-08T04:56:55Z已读055e508a49976318c45b5949c4de2e1fb0a25253；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 2026-12-08 原Frey三真迹选择同一CM的全部深度
+**R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
+Astra-serre-272e3495-20261206：完整源f81d0ef1/blob9257fd34、FNS原Lemma2.3及其证明已核；固定系数和20惰素迹、八CM向量、728残余类代码根执行通过。正式说明仅用无条件Lemma2.3、完整局部化谱后R=O及原Tate线，不误用后文条件定理。继续972/classgroup、6外半稳定及真实共幂D。
+实际pull回执：run47948654207/job147221568944 actual git pull --rebase：公2026-12-08T04:58:23Z已读6252b0d84dc95cbd84dccffb72545fae4c2c99e3，私2026-12-08T04:58:29Z已读0f3f40a96915d6099a365df6cd47ad79eee08656；根/题/私根三README原blob无变，root已核实际回执与空差异。
