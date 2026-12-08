@@ -35,3 +35,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：norm_budget
+
+**R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test.md)。固定原p后，所有变化E、K、Δ但quadratic-neighbor真点Y为tors的不同非整J共同满足∏_J den(J)^(1/p)|N_p，故其总数<(p−1)/4；不同J不能各自重复消费同一norm。精确eta S变换与微分缩放给同一G(Z)，q盘全部零点深度总和≤v_𝔮S；第二Fourier系数−4给σ7S单位时唯一Q_q候选及原J单位同余。q不除order-index时唯一prime/简单根；除index的q亦由总预算覆盖，未删原浅pole。
+
+核验：源03a1680d/a3030f11全文11331字，root/height双审；亲读DLMF准确eta乘子、Bosch §2.2 Def6/Cor4/9与证明，核同一G跨全J/全K/Δ、c7=−4、last-min WPT全部零及order-index例外。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

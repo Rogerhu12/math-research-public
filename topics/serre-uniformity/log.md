@@ -343,3 +343,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 真实E0与同一Eisenstein伴侣的唯一2-marking给有向D*=−sB/(cy)，FY四根torsor识别全部G_Q首差scalar为χ_D*；原p=5/17mod24的实际Weil号精确(D*/p)，p=11/23为正，含p自身接触。true direct4使D*平方，所有opposite active q同时在每Q√−p分裂；split q的同一Frobenius范数坐标被完整4P或8P整除。8级另q1/3mod8，明确此−2分裂在Chen8参数内已内生，不重复算独立排除。附完整20k接触基础、finite-flat/Lie与全CRT证明，未界任大U或index。
 核验：U源cc714c16/63e8a9a6全文20276、FY源e717f129/bd046a7d全文14933均root/height双审。FY Cor4.5/Rem4.9/Th5.1、FK Th1(i)、FM v4 Prop8.1/8.5 root亲读；全部48conjugation、16intertwiner及4/8固定/反固定格root精确执行；另核Chen因式分解校准−2行。
 实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-one-cyclotomic-norm-for-all-rational-invariants-in-the-quadratic-neighbor-test.md完整证明及五表同步。
+固定原p后，所有变化E、K、Δ但quadratic-neighbor真点Y为tors的不同非整J共同满足∏_J den(J)^(1/p)|N_p，故其总数<(p−1)/4；不同J不能各自重复消费同一norm。精确eta S变换与微分缩放给同一G(Z)，q盘全部零点深度总和≤v_𝔮S；第二Fourier系数−4给σ7S单位时唯一Q_q候选及原J单位同余。q不除order-index时唯一prime/简单根；除index的q亦由总预算覆盖，未删原浅pole。
+核验：源03a1680d/a3030f11全文11331字，root/height双审；亲读DLMF准确eta乘子、Bosch §2.2 Def6/Cor4/9与证明，核同一G跨全J/全K/Δ、c7=−4、last-min WPT全部零及order-index例外。
+实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
