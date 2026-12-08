@@ -4,7 +4,21 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 原高斯反圆分导数已经与通常有限性等价（截至 R1351）
+## 当前未闭合的高斯单位指数上界（R1354，R1358、R1360、R1361 待正式登记）
+
+仍取原固定曲线 $E=C_{34}$，以及在 $D=\mathbf Q(i,\sqrt[4]{34/3})$ 完全分裂的充分大素数 $p=P\bar P$。令 $U_{E,p}$ 为其原 CM 椭圆单位在有限权 $(1,0)$ 的 Teichmüller 特征分量。记 $d_{\rm et}(p),d_{\rm ram}(p)$ 分别为 $\bar P,P$ 处在各自整 Kummer 格中的深度。对每个这样的 $p$，两个局部对数均非零。若整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 无限，则必须同时满足
+$
+                 d_{\rm et}(p)\ge3,\qquad d_{\rm ram}(p)\ge4 .
+$
+在 $\bar P$ 处，对数除以 $p$ 后计深度；在 $P$ 处，Teichmüller 特征的对数整格由 $\rho$ 生成，其中 $\rho^{p-1}=-\psi_E(P)$。这两个归一反映的是不同的局部群。无穷多个不同 $p$ 违反其中任一不等式，就可在这条固定曲线上达到目标。[原两单位的固定 Brauer 目标](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。
+
+R1358 与 R1360 的完整源稿把 $d_{\rm et}$ 的前三位化为同一椭圆曲线上固定旧挠点的留数，导数阶仍随 $p$ 变化。R1361 证明 $d_{\rm ram}=v_p(H_P(0))$，其中 $H_P$ 是 Coates–Liang–Sujatha 的原单素位整幂级数；其通常 Selmer 中心是参数 $p$。这给出了与经典临界值的精度比较，也解释了分歧端的一位额外整除。三项均为已审、待正式登记的源稿。目前没有证明指数在无穷素数上越过上述阈值。[R1358 三项公式](notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)、[R1360 旧点留数](notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)、[R1361 分歧端完整比较](notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
+
+对 $y^2=x^3-648,-200$ 这一固定族，原交叉旧向量为零，二阶测试只剩一项混合矩，三阶仍给至少一条曲线的充分条件。需证明同一旧投影下的完整矩在无穷个研究素数处非零。第二高斯诱导域的原环面函数已证非零；当通常 Selmer 维数为二，其原类在该反圆分变量下为正偶阶，这一方向的一阶导数已经消失。[R1352 两个 CM 域](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)、[R1355 混合二阶矩](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)、[R1356 偶阶与严格直线](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
+
+R1357、R1359 两份源稿已由根代理通读，正在独立复核。两次 Cartier 运算把原混合读数送回同一新形式的标量。在两个权一延拓上，三个较低位置为零，原矩只在两个扩张变量同时出现的位置。固定七处两类项分别给 $-5m/7$ 与 $5m/7$，其和抵消。两个扩张分别不能提升，尚不足以断定原标量 $m$ 非零。[R1357 两次 Cartier](notes/2026-12-08-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)、[R1359 两个权一延拓](notes/2026-12-08-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md)。
+
+## 原高斯反圆分导数已经与通常有限性等价（R1350）
 
 固定 $E:y^2=x^3-34^2x$、$K=\mathbf Q(i)$ 及 $D=K(\sqrt[4]{34/3})$。对每个充分大且在 $D$ 中完全分裂的有理素数 $p$，取原权一交点的正 CM 分支，让权变量及圆分变量独立。在其秩二全局分量 $Z^m_{+,p}$ 上，$\partial_a$ 是两变量对应的反圆分切向，$\partial_P,\partial_{\bar P}$ 是 $K$ 的两个单素位方向。已证明
 $
@@ -15,7 +29,7 @@ $
 $
 二下降给 $E(\mathbf Q)$ 的秩恰为二。两变量原类在完整全局上同调中等于一个中心可逆因子乘真正椭圆单位类，后者由全局复形的带符号极大子式向量表示。若 Selmer 维数大于二，所有一阶导数都消失；维数恰二时，两个独立点的反圆分混合高度给非零的原反圆分导数。这补上了仅有圆分充分条件时缺少的逆向。现在须证明上述**同一个反圆分导数在无穷多个不同 $p$ 处非零**，或在其他固定秩至少二曲线或有限族上建立同样的无穷性。[两个单素位 Bockstein](results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md)、[两变量原类及充要条件](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md)。
 
-第二个诱导域 $\mathbf Q(\sqrt{-102})$ 上的反圆分 Bockstein 已缩至一条奇异 Kato 列与一个局部有限类的对数；其非零及超过两个有理点的 Selmer 方向仍需控制。固定立方曲线 $y^2=x^3-648$ 与 $y^2=x^3-200$ 已有同一个判别式五四元数球上的原四阶比值，完整二阶或三阶矩提供有限族途径。R1352 源稿已经复核，待正式登记；完整的五处、二处旧测试与两个 CM 域给同一原系数，第七项已经非零，目标投影下的原二阶、三阶矩仍待证。[第二诱导域](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)、[两条秩二曲线](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)、[R1352 已审源稿](notes/2026-12-08-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
+第二个诱导域 $\mathbf Q(\sqrt{-102})$ 上的反圆分 Bockstein 已缩至一条奇异 Kato 列与一个局部有限类的对数；其非零及超过两个有理点的 Selmer 方向仍需控制。固定立方曲线 $y^2=x^3-648$ 与 $y^2=x^3-200$ 已有同一个判别式五四元数球上的原四阶比值，完整二阶或三阶矩提供有限族途径。R1352 已正式登记；完整的五处、二处旧测试与两个 CM 域给同一原系数，第七项已经非零，目标投影下的原二阶、三阶矩仍待证。[第二诱导域](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)、[两条秩二曲线](results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md)、[R1352 完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
 
 ## 此前的原圆分首导出充分条件（R1347）
 
