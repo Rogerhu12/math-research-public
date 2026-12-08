@@ -103,3 +103,5 @@
 - [R1440 — Actual Euclidean negative-K supercritical chord sector](results/R1440-euclidean-supercritical-negative-curvature-sector.md); three explicit common-g inputs, rigorous support/curvature bounds, and all original finite checks. The whole sphere is still open.
 
 - [R1439 — First R1437 map: whole embedded sphere and reach≥.158=.1D](results/R1439-certified-embedded-thick-sphere-and-phase-defect.md). Independent corrected824621-leaf focal covers and262144 support boxes; literalquarter relative Gram defect>.1088, image change zero.
+
+- [R1442 — No intrinsic extension of the first sphere's cylindrical quarter turn](results/R1442-no-intrinsic-quarter-turn-extension.md). Original full interval meridian lengths separate; quantitative bounds are restricted to the stated image-curve condition.
