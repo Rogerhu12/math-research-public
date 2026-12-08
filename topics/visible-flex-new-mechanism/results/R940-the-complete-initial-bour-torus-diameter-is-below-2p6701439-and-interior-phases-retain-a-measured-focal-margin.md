@@ -1,0 +1,21 @@
+# The initial diameter is below 2.6701439 for the complete balanced Bour torus
+
+The fixed graph, pitches, material chart and endpoint displacement certificates are those of the [balanced Bour return](R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md). The initial pitch is \(+.30521427782927824\). Every parameter in the saved field keeps its exact binary value.
+
+Both azimuth and height require a one-dimensional primitive. On a cell \(I=[x,x+h]\) use its midpoint value and enclose the integral error by \(h^2\operatorname{osc}_I(f')/8\). Indeed the constant part of a centered derivative integrates against an odd function and cancels, and the integrals of the two triangular remainders each have mass \(h^2/8\). Propagate both enclosures through 16,384 consecutive closed angular cells. Convert each continuous coordinate box of the physical spine into integers rounded outward at scale \(10^7\). A binary tree of coordinate hulls gives upper squared distances to all pairs of descendant boxes. Its exact integer traversal visits 871,179 pairs, including all pairs that could exceed an existing lower witness. The spine diameter is below 2.1332212.
+
+For the signed curvature tail the two exact return moments determine the masses of the two smoothing functions. Their primitive is monotone before interval subtraction, so endpoint evaluation encloses each term even where one argument crosses a polynomial knot. A subdivision of the normalized scalar tail into 1,024 intervals and the original hard section estimate give \(|h|<.0000675\). Taking the spine upper distance plus twice the greatest graph radius gives
+\[
+  D_0 < 2.6701439 .
+\]
+Thus a common tube of radius .267015 would suffice for this fixed family. The earlier, looser rigorous bound already suffices for its two movement certificates.
+
+Across 128 new interior pitch midpoints with 1,024 sampled spine angles per pitch, the smallest sampled local curvature radius is .535995814945 at \(v=-.473449105833\). Excluding pairs at shorter arc distance than \(\pi(.5355)/2\), the smallest sampled two-point directional radius is .580882201894. On 15 independently evaluated interior-time whole normal graphs, the largest sampled absolute principal curvature is 3.73104415581. Its product with the rigorous initial-diameter upper bound divided by ten is .99624248. These are finite interior checks. A continuous all-phase curvature and two-foot certificate remains open.
+
+The new directed and intermediate-time calculation is commit c1087fa575b2c77ac5b936978c6d1317f545cd74, run 48011917920, job 147291635397. Artifact 16146381491 has 8334 bytes and SHA256 2c263453888427929e54c4e5a650fb527193481a3d00e628b031ff4cac35edf7.
+
+## First registered whole-torus response
+
+The two harmonic coordinates of the complete torus fix its marked conformal period. Translating their mean on the true central hard circle fixes their two additive constants. The work vector included two period entries, log area, twelve nonconstant real boundary coefficients and twelve pushforward mass coefficients. The seven actual physical shapes on the \(41\times49\) material mesh had centered maximum period or log-area discrepancy .02399524, boundary RMS .00468335, and mass-mode RMS .01809014. The global inverse harmonic map of the last phase had log Gram peak 1.07487435 relative to the initial shape and displaced the hard circle in material coordinates by .10874578. It therefore does not implement the fixed hard registration. The actual world derivatives of the work vector agreed with centered differences to absolute \(4.21\,10^{-11}\).
+
+The first direction obeyed its coarse finite focal program. All six true whole-geometry tests at step lengths from 1 to 1/32 failed. At 1/32 the tested focal product was 1.0182098 and the worst rolling-ball gap was −.00044650. Zero steps were accepted. The subsequent JSON writer rejected a NumPy float32, and the finer stage did not run. Run 48010244436, job 147286134451, contains the results in its log and produced no artifact. The independent finer continuation uses true directional constraint exchange and a serialization-safe checkpoint before new optimization.
