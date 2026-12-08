@@ -225,6 +225,17 @@ def physical_stress_witness(shape,v,labels,full_marks,full6):
     W=field(shape,labels,v,all_h);gg=gram(W).swapaxes(0,1);fitG=gg[:,::3]
     H,ii=fit(fitG,True)
     P,D,when,sign,ray,val=center.query_loads(fitG,gg,H,ii,*FINE[-1])
+    B=np.linalg.cholesky(fitG)
+    normalized=B.swapaxes(-1,-2)@ii['metric_load']@B
+    signed,U=np.linalg.eigh(normalized)
+    pred=np.sum(np.trace(normalized,axis1=-2,axis2=-1),axis=1)
+    fk=signed[...,0].argmin(axis=1);ix=np.arange(len(labels))
+    xi=np.einsum('pij,pj->pi',B[ix,fk],U[ix,fk,:,0])
+    normal_stress=dict(minimum_principal_load=float(signed[...,0].min()),
+        maximum_principal_load=float(signed[...,1].max()),pointwise_sum_of_scale_work=float(np.max(abs(pred))),
+        negative_labels=int(np.sum(signed[ix,fk,0]<-1e-11)),
+        phase=KNOTS[fk].tolist(),material_covector=xi.tolist(),local_minimum=signed[ix,fk,0].tolist())
+
     weights=np.exp(80*(val-max(val)));weights/=weights.sum()
     P*=weights[:,None,None,None];D*=weights[:,None,None]
     all_load=np.zeros(gg.shape);all_load[:,::3]=P
@@ -261,9 +272,9 @@ def physical_stress_witness(shape,v,labels,full_marks,full6):
             ratio=np.einsum('pi,pij,pj->p',ray,qG,ray)/np.einsum('pi,pij,pj->p',ray,newH,ray)
             sides.append(float(np.dot(weights,sign*np.log(ratio))))
         checks.append([d,(sides[1]-sides[0])/(2*d),abs((sides[1]-sides[0])/(2*d)-direct)])
-    return dict(weighted_query_work=direct,finite_difference=checks,source_count=len(src),
+    return dict(direct_full_gram_normal_stresses=normal_stress,weighted_query_work=direct,finite_difference=checks,source_count=len(src),
             guard_count=len(chosen),kernel_space_width=1.3,kernel_time_width=.13,raw_envelope=en,
-            normalized_lipschitz_upper=an*bound,normalization=an),dict(riesz_time=all_h[t],
+            normalized_lipschitz_upper=an*bound,normalization=an),dict(riesz_time=all_h[t],negative_normal_phase=KNOTS[fk],negative_normal_covector=xi,negative_normal_pressure=signed[ix,fk,0],
             riesz_points=src[:,0],riesz_world_stress=M,riesz_world_force=forces,
             riesz_anchored_material=guarded_labels,riesz_query_material=labels,riesz_query_time=all_h[when],
             riesz_query_rays=ray,riesz_weights=weights,riesz_normalization=an)
