@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-genuine-three-torsion-auxiliaries-and-the-dyadic-discrete-series**（已证明）：[完整证明](results/R2118-genuine-three-torsion-auxiliaries-and-the-dyadic-discrete-series.md)。五域真四层标记在L=Q√d√3产生两个共轭有理3挠Frey：原两尖点组三次和给∆阶h_q/3h_q，3处∆6；每条在指定二进位vj=4，惯性真C3且剩余次数1令分解群绝对不可约。Box及完整降阶、Blasius–Hida离散级数条件给同一固定真实椭圆同伴，可择3挠代表，保τ共轭−3扭同源。CM同伴只能Q√−3；原大素radical M在真实q≡1/7 mod12时分别迫q≥M⁴/16、M²/4。不冒称全高层或非CM同伴已排。
+
 **R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields**（已证明）：[完整证明](results/R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields.md)。五域U=1且原pole阶全被4整除支，扣既有有效有界原乘积后，同一四层标记的六尖点按norm分为定义于F=Q√d的两三元组，产生真共轭C_R/C_R^τ；每原pole一侧∆=2h_q乘性、另一侧好j=128，非CM且非几何同源。全部足够大原p匹配同一固定dyadic层有理Hilbert系统，模其radical M同时保(q+1)²与H128真迹平方同余。五模型与class-number-one表、包括3处的整接触及完整降阶已付；未假定每个Hilbert形式有椭圆实现。
 
 **R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two**（已证明）：[完整证明](results/R2119-the-exact-unsigned-neighbor-trace-and-next-factor-of-two.md)。实际无号p邻点对应整数恰为B₋₁₇₂₈的真Frobenius迹a_p，(a_p−p−1)/2奇当且仅当p≡5 mod12。故任同一原非空S，Y_S可在自己的Q群再除2（共2^{|S|+1}）当且仅当S含其它余类；全5mod12时自由饱和指数二赋值恰|S|，含全部立方/整数J。eta标记微分、X0(36)及模4两平方计数逐项支付；不声称更高二层。

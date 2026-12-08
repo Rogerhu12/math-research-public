@@ -74,3 +74,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域U=1且原pole阶全被4整除支，扣既有有效有界原乘积后，同一四层标记的六尖点按norm分为定义于F=Q√d的两三元组，产生真共轭C_R/C_R^τ；每原pole一侧∆=2h_q乘性、另一侧好j=128，非CM且非几何同源。全部足够大原p匹配同一固定dyadic层有理Hilbert系统，模其radical M同时保(q+1)²与H128真迹平方同余。五模型与class-number-one表、包括3处的整接触及完整降阶已付；未假定每个Hilbert形式有椭圆实现。
 核验：4be10340全文17530根审；五组BigInt c4³+1728=d c6²、全部Minkowski norm独复；Bruin–Fisher/FS2/FLHS/FS7 primary逐条核；上游真实同一4-frame §1回核。
 实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-genuine-three-torsion-auxiliaries-and-the-dyadic-discrete-series.md完整证明及五表同步。
+五域真四层标记在L=Q√d√3产生两个共轭有理3挠Frey：原两尖点组三次和给∆阶h_q/3h_q，3处∆6；每条在指定二进位vj=4，惯性真C3且剩余次数1令分解群绝对不可约。Box及完整降阶、Blasius–Hida离散级数条件给同一固定真实椭圆同伴，可择3挠代表，保τ共轭−3扭同源。CM同伴只能Q√−3；原大素radical M在真实q≡1/7 mod12时分别迫q≥M⁴/16、M²/4。不冒称全高层或非CM同伴已排。
+核验：874bcd65源22789全文root审、kummer§4/5终审；Box Th1.1、FS Th7/8(b) primary核；实际tame3/局部绝对不可约、Vélu及同一两Tate符号/CM整数范数逐式复核。
+实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
