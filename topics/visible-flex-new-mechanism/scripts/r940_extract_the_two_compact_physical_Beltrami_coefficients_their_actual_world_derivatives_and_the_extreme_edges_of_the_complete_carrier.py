@@ -70,7 +70,7 @@ def main():
         raw=int(I[i]);row=raw//na;col=raw%na
         r=dict(raw_flat=raw,xyz=W[i,0].tolist(),q=q[i,0].tolist())
         if row>=nr:r.update(pole=raw-count);return r
-        h=reg[row] if np.ndim(reg)==1 else reg[row,col]
+        h=reg[row,col] if reg.ndim>=2 and reg.shape[1]==na else reg[row]
         m=mask[row] if mask.ndim==2 else mask[row,col]
         r.update(row=row,angle=col,s=float(s[col]),hard_region=np.asarray(h).tolist(),softmask=np.ravel(m)[:3].tolist())
         r['same_angle_world_neighbor_distances']={str(dr):float(np.linalg.norm(X[row+dr,col,0]-X[row,col,0])) for dr in (-2,-1,1,2) if 0<=row+dr<nr}
