@@ -41,7 +41,7 @@ jobs:
           test "$(git rev-parse HEAD:$NOTES/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs)" = 73f1cbb219d36b6f552184e65b1f90dec0d5b9a9
           test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/r518_pointwise_root_body.py)" = 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
           test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/projected_root_third.py)" = d5bca3ce7d6fd7e24ed50b1e0eb57974befd6f6b
-          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"r508_physical_material_integral/r607_whole_body_transfer.py"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="50cb8e9dd1c8694fe0fd53f6e5102c02c1067be4fd2f2874221305efd06493c2"'
+          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"r508_physical_material_integral/r607_whole_body_transfer.py"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="01a9e11e0024b95d3d7cafa086e48a89f8ac973b1c13aa0e7b5faf111b79edd9"'
       - name: Check actual topic capacity without filling the partial clone
         uses: actions/github-script@v7
         with:
