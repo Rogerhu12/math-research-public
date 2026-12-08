@@ -196,3 +196,7 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 ## 完整旧Pell值与原微分的剩余一步
 
 完整奇导旧权给F137(O)=ε137^32、F219(O)=ε219^192，类数、2因子、原g_d两dyadic标的比值均逐项确定。同原新旧扭点X=x²/d²，μ4轨道乘积给F_mix(P2)=1及真微分−χ_d(2)X′(P2)Σw(1−A)/(1+A)。全Legendre变换L(c)=J(c+(i−c)^((q+1)/2))可逆，按物理频率给高度≤√(sℓ)的unit参考迹。原指定B_d,n配对未证非零；one-prime弱ray上这两个固定单位局部Kummer皆零。
+
+## 真全局Euler除法后的原非消失
+
+真实BF在全圆分塔整除C_S=∏(1+q^-1σ_q^-2)：局部Schwartz中心商与Prasad二分给特征零test-data除法，同一p层消共同volume得各经典点统一塔深分母，再以weight-two wild点密性和规范cocycle的Weierstrass余式整降到weight1及完整R。真face仍余H_q，去面并除四δ给z_A=H_S z̃_A；原p商恰(U_J)，Gaussian参考为unit。除后仅每refinement一原分量无条件usual，两原同时usual须εU_J=0 modm。全塔tame式先消distinguished因子，给真有限→singular k_I(τ)=−b u(1)k_{I−q}(Φ)，保持全m阶；不假下层非零。

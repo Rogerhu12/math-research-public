@@ -1,3 +1,6 @@
-Astra-ShaPair-053b0974-20261205
-source-sync26 requested 2026-12-08 04:10:35 UTC
-Run the existing read-only partial-clone and literal-pull workflow for both repositories; compare all three pinned READMEs immediately. Previous actual pulls are source-sync25 public 03:26:23 UTC and private 03:28:25 UTC. Do not count API reads as a pull.
+session: Astra-ShaPair-053b0974-20261205
+request: 27
+requested_utc: 2026-12-08 04:56:51 UTC
+reason: actual sparse partial clones and literal pulls of both main branches, with all three README blob pins compared
+last_public_actual_pull: 5896b4829a4ef66d21528575ef84ced6debdede4 observed 2026-12-08 04:42:11 UTC
+last_private_actual_pull: dcda63615ac05f86f21b6fc61097b73e2c422c49 observed 2026-12-08 04:14:31 UTC
