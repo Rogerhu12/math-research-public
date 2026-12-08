@@ -37,7 +37,10 @@ def trial_prices(root,out):
     files={n:unique(root,n) for n in names}
     expected={"nodes.npy":"83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff",
        "material-jets.npy":"d8f529a3f3e57732275104267c6ea8b4a818250ad33ec40298739f1b7ebdfa81",
-       "physical-jets.npy":"2867e7993b7d7a2ecffdcf3ffa94f0ad5145c4cde5fc93cf46cf15761dddd551"}
+       "physical-jets.npy":"2867e7993b7d7a2ecffdcf3ffa94f0ad5145c4cde5fc93cf46cf15761dddd551",
+       "metric.json":"6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e",
+       "tube-0.03.npy":"d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+       "variation-0.03.npy":"a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107"}
     hashes={n:digest(p) for n,p in files.items()}
     for n,sha in expected.items():assert hashes[n]==sha,n
     nodes=np.load(files["nodes.npy"])
@@ -51,6 +54,7 @@ def trial_prices(root,out):
     assert np.min(tube[:,5])>.457019264 and np.min(tube[:,6])>.647640182
     assert np.max(tube[:,4])<5.224934
     strong=Ball(arraymax(np.max(physical[:,0,0],axis=1)))
+    assert float(np.max(strong.mag()))<.001
     e=Ball(1)/1000
     # Real R596 negative-band first gradients fit these already proved bounds.
     pw=Ball(1514)/1000;aw=Ball(515)/1000;umax=Ball(1002)/1000
@@ -129,7 +133,7 @@ def trial_prices(root,out):
        fixedNorthCoordinateLinearValue=lp_value.mag().tolist(),
        fixedNorthCoordinateLinearAngularDerivative=lp.mag().tolist(),
        wholeFamilyFirst=family_first,wholeFamilyQuadratic=family_remainder,
-       wholeFamilyPerFoot=(Ball(family_first)+Ball(family_remainder)).mag().item(),
+       wholeFamilyPerFoot=float((Ball(family_first)+Ball(family_remainder)).mag()),
        fixedNorthCoordinateFootRemainderQuadratic=remainder.mag().tolist(),
        signedMeanCyclesRemainderQuadratic=mean.mag().tolist(),
        conjugacyCrossTerm="Each foot adds 3 ||delta H_N'(X)||_infinity times displacement dot |a|; south conjugacy is affine.",
@@ -200,10 +204,8 @@ def low_prices(root,out):
     for side,wmin,wmax,uu,ell in [
         ("south",F(".999"),F("1.004"),F(".061"),F(1,8192)),
         ("north",F("1.572"),F("1.616"),F(".391"),F(1,16384))]:
-        first=F("1.065")*(sqrt_up(F(93))*Y0/(wmin*sqrt_up(ell))
-                          +wmax*F(".000030")*ell/2)+F("1.901e-12")/wmin
-        # sqrt_up(ell) in a denominator needs its exact lower counterpart.
         # Both dyadic lengths have an exact or irrational square root.
+        # Use an exact lower enclosure in a denominator.
         slow=F(ell)/sqrt_up(ell)
         first=F("1.065")*(sqrt_up(F(93))*Y0/(wmin*slow)
                           +wmax*F(".000030")*ell/2)+F("1.901e-12")/wmin
