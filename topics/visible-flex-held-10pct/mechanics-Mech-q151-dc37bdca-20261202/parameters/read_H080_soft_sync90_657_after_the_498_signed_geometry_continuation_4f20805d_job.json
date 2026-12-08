@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation",
+  "script": "read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_657_after_the_498_signed_geometry_continuation_4f20805d.json",
+    "--plan-sha256",
+    "a72d97024067e1d0aef3b7e084da00fb38d9616f00c4844c018f057cfe133bfc",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "q151-h040-k20-ancestry-at-the-signed-k24-consumer-v1",
+  "k20_commit": "51c1dc321993ba5a53e46a8ee73f88979469b831",
+  "sources": {
+    "consumer": [
+      "scripts/contact_soft_K24_signed_fine_grid_4f20805d.py",
+      5895,
+      "255944b788983e8d6c94278109301026895e095a2ed7dd55487190b7c52d4865"
+    ],
+    "old_loader": [
+      "scripts/contact_soft_K20_signed_fine_grid_4f20805d.py",
+      5952,
+      "a8f4a38bd961aaf2dbc3ee4cc36e533f2cae9375189cbf5312053ad43771799a"
+    ],
+    "physical_history": [
+      "scripts/contact_source_path_measured_space_4f20805d.py",
+      17411,
+      "4c58a387150b5fd47d6a0306e20feffc833364fa9bb5b7dbf952713f398d020f"
+    ],
+    "k24_producer": [
+      "scripts/contact_soft_K20_K24_same_fine_grid_4f20805d.py",
+      23576,
+      "31de386cb26e2da946e168693eaf5d682ecf8f0bb62ab6459e5772a6d3b8d5d6"
+    ],
+    "embedding": [
+      "scripts/contact_F15_ritz_order_map_4f20805d.py",
+      4781,
+      "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+    ],
+    "k24_plan": [
+      "parameters/contact_H040_soft_270_K20_K24_on_fine_pads_4f20805d.json",
+      3161,
+      "d6c7899dbe995f7b6d4070d6a5621db100ec87c79176f2f99a45c32efb22d429"
+    ],
+    "original_readback": [
+      "results/contact_H040_soft_270_fine_pad_K20_matched_physical_received_4f20805d.json",
+      43287,
+      "582b9b9c327adaf98c7216645d3a69ca9dd8eb10667b56309dd1f1256ac0eff3"
+    ]
+  },
+  "member": {
+    "run": [
+      "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/run.json",
+      8384,
+      "7d5c2ac2f71990de29a1c4f9655c655cd8e7b6554fb4b29d381f05b5884a8626"
+    ],
+    "progress": [
+      "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/output/progress.json",
+      8361,
+      "6eb114c784dfafa2bdfa0e4e479ca636f34f6dac41b0cadb54b4d00024e5f109"
+    ],
+    "summary": [
+      "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/output/ritz_summary.json",
+      61091,
+      "040f2ea9489e5d9970cef5d9c50dadaf91b4679c4d87608ab6a31f44a97f6bbe"
+    ],
+    "detail": [
+      "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/output/ritz_result.json",
+      87192,
+      "c34535ab1da03060012febf997c1e7279d78faac5296f4ef0e1ab49b06df86a6"
+    ],
+    "spectrum": [
+      "results/runs/47214967981/extension-1-contact-H040-soft-270-K16-to-K20-on-fine-pads/output/current_soft_spectrum.json",
+      44850,
+      "5f11704d0c9ab685f2b890122945994e0f1634362becb9b0356b712fa24c1f17"
+    ]
+  }
+}

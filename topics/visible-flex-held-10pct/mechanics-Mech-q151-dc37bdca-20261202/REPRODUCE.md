@@ -353,3 +353,10 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 515：三原ZIP字节的Actions内保全
 
 515两个job使用新 `preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py`。输入均为已签原run/source/name/size/SHA和实际仍有效的artifact，详见515小收执。运行输出 `preserved_registered_original_archive_byte_chunks.json` 是唯一小索引；`all_preserved=true`之前不能宣称全部保全。恢复须在Actions内核每个具名NPZ的容器SHA及metadata/payload，按chunk_index/offset拼接，最终再核原总长及整包SHA，然后才交原消费器。单块或编码内容不经连接器，原ZIP内部未在保全过程读取。
+
+
+## 516：恢复同一H040输入并继续保存的试步
+
+实际515保全输入见[三原ZIP与源签名](results/source_receipts/preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json)。515备份容器16228819173（19732623 B）与16229966571（112504524 B）只在Actions下载；物化器逐一核对原run/source/id/name/bytes/SHA、实际小receipt、NPZ容器、uint8负载、顺序偏移及整包SHA后，才写入原消费者的`folder/<id>.zip`。K20旧ZIP没有被重建；恢复器仅在原K24端点已加载后提供它所消费的四项祖先信息，并保留原比较与接续入口。
+
+按本批`parameters/extension_jobs_4f20805d.json`执行三个已签作业。H040入口为`contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py`，参数`H040_soft_free270_continue_5_steps_and_797_tiles_with_fixed_K20_ancestry_4f20805d.json`，SHA-256 `edf570c68e56e24a999bd90e40a9c0ab64c17af8d96a9894c983fbee519fc0ed`；沿原缓存、网格、输出目录，4环、270分钟、kernel-cache-mib=0。它继续508的实场与restore，514只有缺失输入的停止记录，不用作后继父场。657及275分别用原纯读入口和本批绑定的实际archive；纯读不新增平衡或材料积分。后继H040 pure模板保持actual execution/archive为空，等真实作业结束后填。

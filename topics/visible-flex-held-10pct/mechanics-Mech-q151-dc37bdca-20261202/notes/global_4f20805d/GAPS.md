@@ -86,3 +86,8 @@ H150固定自然高度150 mm，D150固定自然直径150 mm，PA12弹性模型�
 ## 已有过程的固定记录
 
 349及442–468的完整过程见[468固定全文](https://github.com/Rogerhu12/math-research-public/blob/7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md)，28765 B，SHA-256 `a5f24393feb58a693246efe6fc84bbc9919590e9b4b3b96565eeb54db33237f4`。第0–5节按真实新接收记录增量更新，已接受结论与原验收门保持。当前执行状态见[运行记录](../../RUN_LOG.md)。
+
+
+### 516 输入可恢复性与待读实际结果
+
+515两实作业已按原字节保存K24/M12/M16的5/11/18块，供原消费者还原ZIP；没有材料重算。514对510的纯读只有K20缺失停止，restorable=false、无cycle和restore，故.4 mm软/自由270°仍以508五步及797/2218为当前。新恢复入口不改已接受场、原搜索或2%门。498/657已结束待原pure；510/275为候选检查点身份不一致待原pure，不计新平衡。详见[516实际来源](../../results/source_receipts/preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json)。

@@ -1,0 +1,33 @@
+{
+  "schema": "q151-H040-free270-fine-gram-k20-ancestry-and-model-quality-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+    "476b0b40dc0b4d6f48ce2440c96e9ea30162367c8467f472729447accff826b3"
+  ],
+  "engine": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "feedback": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "transport_plan": null,
+  "quality_method": [
+    "scripts/contact_H040_soft_free270_measured_model_quality_on_new_fine_gram_directions_4f20805d.py",
+    "5514944af29cbfeee68116d718f2c0fc29559f205f5ede9372984f48ba6ab7a9"
+  ],
+  "ancestry_method": [
+    "scripts/recover_H040_soft270_K20_ancestry_at_the_original_K24_consumer_4f20805d.py",
+    "964ebba0253ed84de73b300b9130a09fc19fc9bb91c5194e6fcdf2a040492f66"
+  ],
+  "ancestry_plan": [
+    "parameters/recover_H040_soft270_K20_ancestry_at_the_original_K24_consumer_4f20805d.json",
+    "d0f2da3edddf2285f618d7b2052aab150feb9c54e59d239b41772b996dd27120"
+  ],
+  "parent_archive_materializer": null
+}

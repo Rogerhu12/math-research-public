@@ -72,3 +72,8 @@ R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…exte
 
 515 master两个短job：K24单份与M12/M16双份。新worker9303/3d259dea…，5小文件已根整读并官方metadata核对。K24 id15787883570/19710079/deba8…到期12-09T00:28:38Z；M12 id15804165732/41465820/ae8b4925…到03:04:49；M16 id15821174461/70929200/d055a50e…到08:18:34。5/11/18个≤4MB raw NPZ块，仅Actions；不能经connector搬二进制/分块。已保存状态未知，须收实际小JSON及新真实artifact。原4725MB四H8版没改。515执行号待实际触发，尽快根首查。
 428接原K24 globals里的measured_K20别名，限定真实caller/code及request，保原K24函数/尾checks/物理；不会伪造K20完整ZIP或力谱。514原pure实际run48183658766/source0c796bb3…；513run48183125499。501child23:15、265/65742823:24、native23:28:15、规则23:30。
+
+
+### 516 输入恢复与当前后继
+
+515实际成功保全三个原ZIP（5/11/18块），根已全读两小receipt并核官方作业/新容器与原plan。514只登记510缺K20停止，restorable=false；继续508五步/i5/797，不将失败档作新场。当前master请求H040原消费处恢复后的续算、498/657原pure、510/275原pure；三个新实run待观察。原七项及265/275的验收状态未变化。R16双repo实际pull完成、README未变，下次public截止2026-12-09 00:37:32.475 UTC。源与参数见[preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json](results/source_receipts/preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json)。
