@@ -2,6 +2,8 @@
 
 根19+2真实物形及其全时移动面板已具整域C²/嵌入/达标法管及同相双宏证明；新8世界/16材料的完整Gram为.148604，但该物理混合领已被证明不能精确匹配所选负尾g，现改真Gauss–Codazzi负肩。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
 
+整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
+
 ## 最终要交付的同一对象
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
@@ -12,7 +14,7 @@
 
 ## B global：全圈真负肩、固定正流图和全帽材料钟
 
-[旧连接环](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)已严退。B全圈负肩取λ=.12。第38→43物的[有向切平面](results/R940-a-global-support-function-on-the-normal-sphere-yields-an-affine-inner-cone-for-both-focal-signs-and-the-flow-support.md)焦1.084281→1.083947。再用765个环境球在固定[正流球坐标](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md)真走10步，48177515208的110336站rκ=1.080771、固定三Gram log=.298782、2|X|=9.540039；球面二喷回拉误<9e−15，16640真腰钟误<2.2e−14。[全帽切向Killing消元](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)直接在第53实体上检真实世界负载，连续管和共同g均未证。[另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
+B在第53物上用两套整帽三角网分别解自由切向钟，固定整个柱领。一次实际物形步给第54物，独立细网能量降至.0843611094，有限焦rκ=1.080370，目标三Gram log=.298939。已存原始速度与世界载荷；由同一实体构造单一C²球面钟的全峰任务48180487610只恢复这些数据。均匀应变若≤σ，真正时流以中时固定g给误差上界exp(4σ)−1，需σ≤2.49999875×10⁻⁷。全场积分、点态峰、冻结g精化各自待证。[第54实体与完整钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)。 [另一真19的理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)已整域付r=.952905双焦、内正流和点径三门，开放肩未单独付整球。
 
 ## C exact jet extension
 [实际第三步](results/R940-a-third-physical-torus-step-enforces-both-rolling-feet-and-reduces-the-registered-common-tensor-error.md)由两个真物理端和释放的标点续，25时峰 .215172→.189889，双标弦差/2=2.916220。已证[六层空间形变全时可逆](results/R940-every-spatial-world-map-in-the-three-step-released-torus-is-a-global-diffeomorphism-through-the-whole-time-interval.md)；49时同料谱/靶曲率原48179323042。全时所需管与1ppm仍开。
