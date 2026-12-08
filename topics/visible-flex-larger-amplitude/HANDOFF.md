@@ -18,6 +18,8 @@ Native04b122-entry exact census199985140B agrees with the ledger;9ebbecaf ledger
 
 R1410–1414 remain as registered; R1414 excludes only its old terminal-taper g. R1415 gives actual whole-height/two-jet weld. R1416 gives a whole Gauss support/distance-clock reduction,not existence. R1417 proves full-annulus area and full-boundary Dirichlet necessary conditions under arbitrary material diffeomorphisms,with finite primal/dual trials; numerical exclusions still owe true integrals and rounding. R1182§1/R723 already prove the positive support/Q tube criteria; do not re-register sampled substitutes.
 
+R1419 now excludes direct positive receivers within.04 in both complete n,m traces of the R1245 finite negative shoulder, uniformly through its true stopping event. The exact384-cell check is in circle_front/r1245_exit_order.js. This classical positive-disk obstruction requires a genuinely changed signed shoulder or donor; it does not exclude general C² transitions.
+
 ## D₂: one true radial metric and complete physical closure
 
 Completed original macro_three28-step native job147277652801/source7ab50a79: dense308×256 audit with2048/1840 hard prefix givesG .02276277895,CD0 9.951995609,mark .2259253047D0,sampled support.167164445,Kgap7.5016057. The different3380 fullturn18 word failsG .04793052218/CD10.06131329;75d soft22 failsG .04261444945/Kgap5.279942. Do not combine words.
