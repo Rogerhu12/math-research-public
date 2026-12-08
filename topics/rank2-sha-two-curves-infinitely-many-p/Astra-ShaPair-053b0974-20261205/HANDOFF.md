@@ -26,7 +26,9 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 第72（26f6784453a770a5310a4f63fc9c6f00ea8ed2b9）以 $H+4$ 个实际Gaussian三次算子给原逐p-unit交格的精确全局A-矩阵，基线亦精确；参数log-height $O(H)$、entries $O(H^2)$、有限原像 $O(H^3)$。算子随H变，尚无兼容无穷tuple或无界原素支撑。
 
-第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。 本提交。
+第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。 提交 2e63709f25dbb2f6262c990e8b6ae123ffbee12b。
+
+第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。 本提交。
 
 ## 当前研究与缺口
 

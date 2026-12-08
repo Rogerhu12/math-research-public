@@ -73,3 +73,9 @@
 第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。
 
 [完整证明](results/R57-seventy-third-supplement-the-marked-weil-unit-and-the-two-original-robert-angles-at-every-inert-depth.md)。
+
+## R57.74
+
+第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。
+
+[完整证明](results/R57-seventy-fourth-supplement-the-ordinary-connected-division-reading-on-the-angle-ray-of-the-study-uniformizer.md)。
