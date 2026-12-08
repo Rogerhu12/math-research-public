@@ -46,5 +46,11 @@ jobs:
           assert all("size" in e for e in blobs)
           print("TOPIC_BYTES",sum(e["size"] for e in blobs))
           print("TOPIC_BLOBS",len(blobs))
+          assets=[e for e in blobs if e["path"].endswith((".svg",".png",".jpg",".webp",".csv",".npz",".gz"))]
+          observations=[e for e in blobs if e["path"].startswith("notes/") and e["path"].endswith(".json") and 20000<=e["size"]<=100000 and not any(t in e["path"] for t in ("retention","identity","inventory","request","parameters","config","manifest","input","source"))]
+          for title,items in [("GENERATED_ASSET_CANDIDATES",assets),("OBSERVATION_CANDIDATES",observations)]:
+              print(title,"COUNT",len(items))
+              for e in sorted(items,key=lambda e:e["size"],reverse=True)[:24]:
+                  print(json.dumps({k:e[k] for k in ("path","size","sha")},ensure_ascii=False))
           PY
           test "$larger_pull_code" -eq 0
