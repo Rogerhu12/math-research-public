@@ -126,3 +126,10 @@
 原d₁真bare相位列run48101883093/art16184753645在2271真实共同片给[−.006682817985628,−.005802581035904] cycles/unit；全metric+d₁A₃和两真实脚保留。全反馈/边框仍由matching认证。此前48097481559/art16184433258直接|(ℓ−ℓhat)(p)|<2.799e−7，不是Schur闭合。
 新八列完整参考响应run48090913784/art16187221540已恢复全部355×4119×7及两参数/两gauges。五Bernstein源的全场H1≤1.021360e−19，连参数≤1.425e−19；unit两cutmean及e16η伴随亦保。真实系数/连续径余未从数值场范省掉；新16片全8Z run48102029138在算。
 [有号first-jet二次矩](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843证明原.07158角域内R/S分母下界、31点精确中心Gauss、1024角全355矩及全高尾；无hττ或γ″。32片run48098241614复用旧输入，修后零片48099802092已成，其余完成块保留。真两cut、连续径、cubic/mixed、actual−reference和C²/L仍独立，不由二次矩宣原raw零。
+
+
+## 2026-12-08 16:43：原控制完整相位门与全32块弱二次源
+
+**[R618](results/R618-the-complete-original-control-meridional-phase-system-at-the-explicit-rotation-lock.md)** a3fe0e87在原R607/原d₁上闭全部355角×任意径H1、两真极帽、16ηκ、两gauges与ξ/相位：Schur∈(−.009818896,−.00266650449)，增广逆<5.034e10。真bare与两物理侧共同Γ、两mean补偿、精确η校准及剩κ/gauge均在证内；全部feedback<.0031360765453。门run48105352037/job147615478791/art16188426739；[材料列消Hss差分](notes/2026-12-08-e68bc6c3-R608-original-control-material-difference.md)9f731d72另保真实Gauss乘子。外j≥355与非线性不属本定理，替代此前“原d₁反馈待闭”的状态。
+
+[全first-jet二次合并](notes/r508_physical_material_integral/r607_join_weak_quadratic.py)074accc2只消费既成32块，每块body/bounds及全部文件hash齐验。run48108603332/job147627085112已成：完整五列art16188259007、weak−oldstrong增量art16189847977；两真弱cut单独保留。full body9ee88de39ad9302af7fc87d1adb8cc30710ef6df69b107de0690286b5a030d12，增量95113bdb4a6115964ef70c7bab98da87b6c93f58a3a29e28aa5b5c1355145da9，cut a8f51b6437aa680659fad554c166a4fc60d527197d13c42b7371034a35837a34。全部槽model最大6.825e−23/1.325e−24/4.782e−24；全j≥355尾7.949e−23/1.528e−23/4.601e−22。旧cubic<3.702e−22只在旧selected cells，不能当全区间；连续径、完整三阶/mixed、actual−reference于s和袖/L均仍保留。原8列连续Z16片全成并已用于R618，不再列“在算”。
