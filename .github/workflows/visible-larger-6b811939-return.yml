@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        route: [macro_three, positive_disk, mother_movie, polar_world]
+        route: [repaired_movie, repaired_endpoint, polar_tail, new_positive]
     env:
       ROUTE: "${{ matrix.route }}"
     steps:
@@ -53,9 +53,36 @@ jobs:
           python - <<'PY'
           import datetime, hashlib, json, os, pathlib, subprocess, sys, time
           root=pathlib.Path.cwd()
-          listing=subprocess.check_output(["git","ls-tree","-r","-l","HEAD","--","topics/visible-flex-larger-amplitude"],cwd=root/"science",text=True)
-          total=sum(int(line.split()[3]) for line in listing.splitlines() if line.split()[3].isdigit())
-          print(json.dumps({"actual_topic_bytes":total,"source":os.environ["GITHUB_SHA"]}),flush=True)
+          # Exact Git size delta from the independently completed whole-tree census.
+          # Avoid lazily downloading every old topic blob before the science can start.
+          census_base="59880eb9be4dcd8afd447b3cf2d494b13e3fff4e"
+          census_bytes=199984085
+          science=root/"science"
+          subprocess.run(["git","fetch","--filter=blob:none","--depth=1","origin",census_base],cwd=science,check=True)
+          raw=subprocess.check_output(["git","diff","--no-renames","--raw","--no-abbrev","-z",census_base,"HEAD","--","topics/visible-flex-larger-amplitude"],cwd=science)
+          parts=raw.split(b"\0")
+          if parts[-1]!=b"" or (len(parts)-1)%2:
+              raise ValueError("unexpected complete raw Git delta")
+          changes=[]
+          for meta,path in zip(parts[:-1:2],parts[1:-1:2]):
+              fields=meta.decode("ascii").split()
+              if len(fields)!=5 or fields[4] not in ("A","D","M","T"):
+                  raise ValueError("unexpected topic entry delta")
+              changes.append((fields[2],fields[3]))
+          zero="0"*40
+          objects=sorted({sha for pair in changes for sha in pair if sha!=zero})
+          sizes={zero:0}
+          if objects:
+              listing=subprocess.check_output(["git","cat-file","--batch-check=%(objectname) %(objecttype) %(objectsize)"],cwd=science,input="\n".join(objects)+"\n",text=True)
+              for line in listing.splitlines():
+                  sha,kind,size=line.split()
+                  if kind!="blob":
+                      raise ValueError("topic delta is not a complete blob")
+                  sizes[sha]=int(size)
+          total=census_bytes+sum(sizes[new]-sizes[old] for old,new in changes)
+          print(json.dumps({"actual_topic_bytes":total,"source":os.environ["GITHUB_SHA"],"census_base":census_base,"base_bytes":census_bytes,"changed_entries":len(changes)}),flush=True)
+          if not 0<total<=200000000:
+              raise ValueError("topic byte limit")
           code=root/"science/topics/visible-flex-larger-amplitude/computations/reverse_6b811939"
           work=pathlib.Path(os.environ["RUNNER_TEMP"])/("larger-"+os.environ["ROUTE"])
           work.mkdir(exist_ok=True)
@@ -70,7 +97,20 @@ jobs:
             ("two_collars",["c3_two_release_case.js",str(work),"fit"]),
             ("material_chart",["c3_two_chart_case.js",str(work),"fit"]),
             ("selected",["c3_selected_case.js","fit",str(work)])]
-          if route=="macro_three":
+          if route=="repaired_movie":
+              tasks=cold+[
+                ("actual_coherent_position_fd",["c3_coherent_protected_case.js",str(work),"fd"]),
+                ("actual_repaired_full_movie",["c3_repaired_coherent_movie_case.js",str(work),"wide"])]
+          elif route=="repaired_endpoint":
+              tasks=cold+[("actual_repaired_endpoint",["c3_repaired_coherent_movie_case.js",str(work),"direct"])]
+          elif route=="polar_tail":
+              tasks=[("actual_polar_integer_certificate",["circle_front/polar_tail_certificate.js"])]
+          elif route=="new_positive":
+              call="console.log(JSON.stringify(require('./circle_front/turn_dirichlet_cold').cold(JSON.parse(process.argv[1]),{early:.38}).result))"
+              tasks=[
+                ("actual_new_positive_240",["-e",call,json.dumps({"M":240,"J":14,"Q":128,"worldQ":128,"hardQ":1024,"hardSteps":1040,"integrals":3200})]),
+                ("actual_new_positive_480",["-e",call,json.dumps({"M":480,"J":22,"Q":256,"worldQ":256,"hardQ":2048,"hardSteps":1960,"integrals":6400})])]
+          elif route=="macro_three":
               tasks=[("actual_macro_three",["circle_front/three_gram_shape.js","3"])]
           elif route=="positive_disk":
               tasks=[
