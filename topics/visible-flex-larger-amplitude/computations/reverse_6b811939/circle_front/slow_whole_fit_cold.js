@@ -1,0 +1,6 @@
+'use strict';
+const {make}=require('./slow_full_meridian'),{check}=require('./hard_circle_sixjet'),{develop}=require('./hard_prefix'),{FFT}=require('../r389_receiver_core'),{gates}=require('./circle_order'),W=require('./slow_whole_weld'),P=require('./pole_completed_world'),V=require('./local_cartesian_fit'),A=require('./local_cartesian_audit');
+function run(stage=2,collect=null){const g=make({peak:1.88}),Q=1024,steps=1229,f=check(g,g.shape,develop,FFT,gates,Q,steps,.55,g.cut,true),hard={Q,steps,v:Array.from(f.field.V),n:Array.from(f.field.n),m:Array.from(f.field.m),budget:{hardD:f.hardD,net:f.minS,allG:f.allG,C:f.C}};let r;
+ const cap=W.run(g,hard,{M:148,J:11,Q:128,width:.76},(d,p)=>{const cfg={nr:26,na:11,finish:1.68,Q:128,split:1},a=V.fit(V.sample(d,g,cfg),{iter:28,kw:.0006,connection:.0021,targetC:3.34,cw:1.3,peakwt:.18,scale:.12,damp:.018}),fx=stage===2?V.fit(V.sample(d,g,{...cfg,split:2}),{iter:24,kw:.0013,connection:.006,targetC:3.29,cw:2,peakwt:.32,scale:.09,damp:.036,initial:a.x}):a;
+ r={initial:P.evaluate(d,p,g,{Q:128,split:1}),stage,accepted:fx.accept,iterations:fx.history.length-1,final:fx.history.at(-1),dense:A.audit(d,g,fx.x,{...cfg,Q:256,split:3})};if(collect)collect(d,p,g,{...fx,cfg});});return{hard:hard.budget,cap,r};}
+module.exports={run};if(require.main===module)console.log(JSON.stringify(run(+(process.argv[2]??2))));

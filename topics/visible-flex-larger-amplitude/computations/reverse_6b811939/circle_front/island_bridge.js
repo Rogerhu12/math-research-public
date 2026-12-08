@@ -1,0 +1,11 @@
+'use strict';
+function step(t,h){if(t<=0||t>=1)return[t<=0?0:1,0,0];const x=Math.exp(-1/t),y=Math.exp(-1/(1-t)),w=x/(x+y);if(!w||w===1)return[w,0,0];const u=t**-2+(1-t)**-2,v=-2/t**3+2/(1-t)**3;return [w,w*(1-w)*u/h,w*(1-w)*((1-2*w)*u*u+v)/(h*h)];}
+function change(g,{k=.14,center=.347,left=.23,rise=.332,fall=.358,right=.485}={}){function at(t){const v=g.at(t);if(t<=left||t>=right)return v;
+ const A=step((t-left)/(rise-left),rise-left),B=step((right-t)/(right-fall),right-fall);B[1]*=-1;const x=t-center,ch=A[0]*B[0],cd=A[1]*B[0]+A[0]*B[1],cdd=A[2]*B[0]+2*A[1]*B[1]+A[0]*B[2],dr=k*x*x*ch/2,dp=k*(x*ch+x*x*cd/2),dd=k*(ch+2*x*cd+x*x*cdd/2),r=v.r+dr;return {...v,r,p:v.p+dp/v.h,K:(v.K*v.r+(v.dhLog*dp-dd)/v.h**2)/r};}
+ return {at,optical(w){let A=0;for(let i=0;i<4800;i++){const t=(i+.5)/4000,v=at(t);if(v.K>=0)return {first:t,A};if(Math.abs(v.p)>=w)return{first:t,A:Infinity};A+=v.h*Math.sqrt(-v.K)/Math.sqrt(w*w-v.p*v.p)/4000;}return {first:Infinity,A};}};}
+function pulses(g,{center=.348,spacing=.053,epsilon=.0065,amount=.00235}={}){
+ const left=center-.16,rise=center-.11,fall=center+2*spacing+.085,right=fall+.06;
+ function at(t){const a=g.at(t);if(t<=left||t>=right)return a;const v=[0,0,0];for(let j=0;j<3;j++){const x=(t-center-j*spacing)/epsilon,L=x>=0?1/(1+Math.exp(-x)):Math.exp(x)/(1+Math.exp(x)),z=amount*(j===1?-2:1);v[0]+=z*(Math.max(0,x)+Math.log1p(Math.exp(-Math.abs(x))))*epsilon;v[1]+=z*L;v[2]+=z*L*(1-L)/epsilon;}
+ const A=step((t-left)/(rise-left),rise-left),B=step((right-t)/(right-fall),right-fall);B[1]*=-1;const c=A[0]*B[0],cd=A[1]*B[0]+A[0]*B[1],cdd=A[2]*B[0]+2*A[1]*B[1]+A[0]*B[2],r=a.r+c*v[0],d=cd*v[0]+c*v[1],dd=cdd*v[0]+2*cd*v[1]+c*v[2];return {...a,r,p:a.p+d/a.h,K:(a.K*a.r+(a.dhLog*d-dd)/a.h**2)/r};}
+ return {at,optical(w){let A=0;for(let i=0;i<4800;i++){const t=(i+.5)/4000,z=at(t);if(z.K>=0||Math.abs(z.p)>=w)return{first:t,A:Math.abs(z.p)>=w?Infinity:A};A+=z.h*Math.sqrt(-z.K)/Math.sqrt(w*w-z.p*z.p)/4000;}return{first:Infinity,A};}};}
+module.exports={change,pulses};
