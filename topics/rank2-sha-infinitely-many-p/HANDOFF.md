@@ -33,3 +33,9 @@
 从同一真实第一壳证明负整数有限部、互补角分量的相反 Taylor 系数和正幂端点积分都读取原算术比值。三种参考最终非零，全部归一与极限误差严格；跨素数原分子非零仍开。[完整证明](results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md)。
 
 实际同步：2026-12-08 02:12:38 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f88c96172fabb81420b40ffececb82f2d6fc5eb0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1339：由同一相对晶体 Frobenius 矩阵读取完整原留数
+
+固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。[完整证明](results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md)。
+
+实际同步：2026-12-08 02:12:41 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **08f4fc5f6965c511ab17edd135f7ad93bac7e11e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
