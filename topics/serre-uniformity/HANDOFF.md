@@ -8,7 +8,7 @@
 
 ## 最新已核与恢复
 
-全部最近formal已逐字immutable核同：singlecontact/qblock修订e32e8066；classpoly db5e0f76/blob231e9284；archcontact85b6eba6/blob92d0180d；directional c6ee58a2/blobf7e919b8。13:37 V8重置从main恢复，14:00 UNKNOWN未落main并已actual pull fresh重建，无待恢复写入。最新actual pull公14:01:02、私14:06:20 UTC，三README同原blob，head见回执。
+全部最近formal已逐字immutable核同：singlecontact/qblock修订e32e8066；classpoly db5e0f76/blob231e9284；archcontact85b6eba6/blob92d0180d；directional c6ee58a2/blobf7e919b8。13:37 V8重置从main恢复，14:00 UNKNOWN未落main并已actual pull fresh重建，无待恢复写入。最新actual pull公14:27:53、私14:28:02 UTC，三README同原blob，head见回执。
 
 ## 当前推进与尚未覆盖
 
@@ -44,3 +44,11 @@ root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 14:37 同步与当前原稿
+
+原生14:25:35 UTC实测仍不可用。root在本次actual pull的固定公/私head重取三README，blob逐一等于已读版本，差异为空；已读提交与UTC见以下实际回执。collective已正式f6ec7710/immutable b18cfef6。kummer原pole固定单位稿最新版26039源25f0318154c467ed1e7e139ee36949a47a8c2edf已height全文复核，root正在全文；global一般同k角色稿含变D量化在写，先前三节源4f07a3d8已height读，新内容未付不能预支。14:27外部新检索所得仍为条件ABC/Bombieri–Lang论证和已知无证明Lean声明，未当作全问题完成。
+
+
+本次推前实际同步：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。

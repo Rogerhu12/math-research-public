@@ -375,3 +375,7 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 固定detδ且Galois/sign稳定的真实局部map候选清单D，一次全局预算就给全部q总接触质量≪|D|(1+H)/(NT)，无prime数因子。写X=a+bσ，固定[a]类只有≤4NΠ个候选，三个必有轨各需≫T/Π个不同实际trace类；保持CM环于g|N的全部质量≪HΠ·2^ω(g)(N/g)²/T。故同批近全scalar Frobenius的Q*素也须在至少√T/N^η指数上使实际两Cartan不同；大p残余两环生成全M2。任意支持上若trace类有界仍给裸p≪1+t²，未假设一般非半线性质量消失。
 核验：15487源四方全文，root核同一global图跨全部q/固定det与符号、dyadic及零norm纤、CRT三自由lift、所有g并集与大p同步、同一scalar质量不混淆。
 实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：例行actual pull后重取三README，三blob同已读版本，空差异；原生14:25:35仍不可用。
+当前完成collective f6ec7710/immutable b18cfef6；pole单位源25f03181 root全文中，一般同k/变D源仍在写，未预支。
+实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
