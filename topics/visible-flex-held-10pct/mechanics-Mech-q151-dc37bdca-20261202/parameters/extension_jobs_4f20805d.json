@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "447: read the actual434 paired8192 archive and actual435 three-column return310 archive without numerical recomputation; determine current accepted fields, source progress and measured postprocessing before continuing.",
+  "purpose": "448: receive the completed H040 fixed/free75 archive without recomputation; complete independent material sources at the stationary H060 fixed/free80 8192 field; continue the original H080 return310 fourth fine-Gram trial after 1997 saved tiles.",
   "jobs": [
     {
-      "name": "read-H060-fixed-free80-paired-8192-work-after-the-434-continuation",
-      "script": "read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
+      "name": "read-H040-fixed-free75-completed-441-total-gradient-field",
+      "script": "read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_fixed_free80_paired_work_and_8192_field_after_the_434_continuation_4f20805d.json",
+        "{task}/parameters/read_H040_fixed_free75_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
         "--plan-sha256",
-        "4c0e5e1d9f944e66933dfa34dc1e075fb821ba314097b97981f4efa06ccc21f4",
+        "8707b67c16ff4bb50579350b4467dd080d307e54bb3329f100d899d7290ab7ef",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,17 +17,43 @@
       ]
     },
     {
-      "name": "read-H080-fixed-sync-return310-435-field-and-three-column-search",
-      "script": "read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "name": "H060-fixed-free80-accepted-8192-field-and-unfinished-independent-sources",
+      "script": "contact_H060_fixed_free80_restore_the_committed_8192_pointer_with_its_paired_archive_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H080_fixed_sync_return310_field_and_three_column_search_after_the_435_continuation_4f20805d.json",
-        "--plan-sha256",
-        "d25aaa79eafe70064c148252e69d20ab61675f1a318b354c8b5d1f51fc6d7c30",
+        "--request",
+        "{task}/parameters/contact_H060_fixed_free80_continue_independent_sources_at_the_accepted_8192_field_4f20805d.json",
+        "--request-sha",
+        "8a16b74bb58de0cd6d339eb9104f8332fcf60aa8bec607a682e16f6b511a20ba",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles",
+      "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/contact_H080_fixed_sync_return310_continue_four_accepted_steps_and_1997_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+        "--request-sha256",
+        "2c1dc942e59412f39649633fb8caaa7187e73dadecb2553e26583d9925672efa",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

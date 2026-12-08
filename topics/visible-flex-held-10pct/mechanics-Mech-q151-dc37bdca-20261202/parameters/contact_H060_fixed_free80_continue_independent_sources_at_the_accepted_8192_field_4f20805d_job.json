@@ -1,0 +1,18 @@
+{
+  "name": "H060-fixed-free80-accepted-8192-field-and-unfinished-independent-sources",
+  "script": "contact_H060_fixed_free80_restore_the_committed_8192_pointer_with_its_paired_archive_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H060_fixed_free80_continue_independent_sources_at_the_accepted_8192_field_4f20805d.json",
+    "--request-sha",
+    "8a16b74bb58de0cd6d339eb9104f8332fcf60aa8bec607a682e16f6b511a20ba",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
