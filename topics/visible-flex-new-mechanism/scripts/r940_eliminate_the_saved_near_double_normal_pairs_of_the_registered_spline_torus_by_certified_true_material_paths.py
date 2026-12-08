@@ -3,6 +3,7 @@ from pathlib import Path
 import subprocess
 import spline
 SOURCE=r'''
+namespace spline_path_bounds {
 struct MetricBound {I a,b,c;};
 MetricBound unite(MetricBound a,MetricBound b){return {hull(a.a,b.a),hull(a.b,b.b),hull(a.c,b.c)};}
 array<array<vector<MetricBound>,7>,7> M0;
@@ -62,7 +63,7 @@ double upper_length(Cell a,Cell b,double aim,int nstage){
     return min({cut,(leg(a,p,true)+leg(p,b,false)).h,(leg(a,q,false)+leg(q,b,true)).h});
 }
 void halve(Cell &a,int dim,int side){double *l=dim==0?&a.x0:&a.y0,*h=dim==0?&a.x1:&a.y1;double mid=(*l+*h)*.5;if(side)*l=mid;else *h=mid;}
-int main(){
+int run(){
     setup();is_chart=false;ifstream ri("previous/certified-spline-radius.txt");double ru,D;
     if(!(ri>>ru>>D)||D<2.657||D>2.658001)return 11;
     // Use the exact certified test radius, rounding pi*r down for the strict length comparison.
@@ -87,6 +88,8 @@ int main(){
     if(!in.eof()||total!=8534489)return 13;flush();cout<<"whole saved cover at true curvature radius "<<threshold<<" input "<<total
         <<" reach-conditional exclusions "<<passed<<" still remote "<<res<<endl;return 0;
 }
+}
+int main(){return spline_path_bounds::run();}
 '''
 def main():
     Path('world').mkdir(exist_ok=True)
