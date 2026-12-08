@@ -286,3 +286,7 @@
 - 真R300圆弧的C²质量坐标Cauchy唯一性已严排第20物上新选的a(t)：ℓ=.003761时端波只达.08073，强迫径曲率−3.4081577，故reach<.293414，硬弦须>.61998。此目标虽过任意正BV角权的Codazzi侧门，仍不能作精确g；C¹,¹极限量词另欠。[证明和原生回执](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)。原已跑20→27个物步，最后d9.352901、半面积104.69325/104.71948，保新实体另选已付负肩的目标。
 
 - 第27真物的新g在每侧先保可实际嵌入的整条.43负肩，越过弱圆弧特征半长后接21个独立径控。8213完整径盒|K|<.295895、出肩首段|K|<.00335；半面积104.28089–104.35301。四新整价.110853/.278398/.105527/.224480，软帽同g及连续整管待付。[定义与原生回执](results/R940-one-new-complete-radial-sphere-metric-retains-the-entire-genuine-negative-shoulder-through-the-circular-wavefront.md)。
+
+- [同一厚四次环面上的共享渐近方向与实际Poisson括号](results/R940-interlacing-of-two-physical-second-forms-obstructs-a-lossless-joint-metric-right-inverse-on-the-complete-thick-quartic-torus.md)，在原注册的一点精确封二二形交错，迫某处共同特征。有限实算找9个切触站，尚无全局有损逆。
+- [两个任意环境Möbius变换和共同密度的五维夹角门](results/R940-a-principal-angle-between-two-five-dimensional-density-spaces-tests-all-ambient-conformal-endpoint-maps-of-a-marked-isoperiodic-torus.md)，同一共形环母的两网零平移给约.125616，数值优化平移约.0291578。正文另含任同调身份近注册的定量必要式。
+- [七步自由初物的完整三Gram及真材接触合价](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)，190时独立张量半径.430352，离网初弦和$t=1/6$真实焦给相应题量规比约1.000129；输入尚需修几何。
