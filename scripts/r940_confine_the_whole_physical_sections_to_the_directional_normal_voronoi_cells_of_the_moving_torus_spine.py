@@ -56,13 +56,15 @@ def shape(m,par,t,u,q,af):
     t0=np.arctan2(-rat*s,c);Pbar=R+2*a*ellipe(1-rat**2)/np.pi
     target=elliptic_arc(t0,rat,a)+Pbar*q[None,:]
     low=np.broadcast_to(t0-2*np.pi,target.shape).copy();high=np.broadcast_to(t0+2*np.pi,target.shape).copy()
-    f=t0+q[None,:]
-    for it in range(18):
-        ar=elliptic_arc(f,rat,a);dd=ar-target
+    for it in range(48):
+        f=(low+high)/2
+        dd=elliptic_arc(f,rat,a)-target
         low=np.where(dd<0,f,low);high=np.where(dd>=0,f,high)
-        vel=np.hypot(np.sin(f),rat*np.cos(f));df=a*vel+R*rat/vel**2
-        nxt=f-dd/df
-        f=np.where(abs(dd)<1e-14,f,np.where((nxt>low)&(nxt<high),nxt,(high+low)*.5))
+    f=(low+high)/2
+    error=float(abs(elliptic_arc(f,rat,a)-target).max())
+    if error>1e-9:
+        idx=np.unravel_index(np.argmax(abs(elliptic_arc(f,rat,a)-target)),target.shape)
+        raise ValueError(('failed true arc inverse',idx,error,float(low[idx]),float(high[idx]),float(target[idx])))
     def at(v):
         cc=np.cos(v);ss=np.sin(v);vel=np.hypot(ss,rat*cc)
         return a*cc+R*rat*cc/vel,b*ss+R*ss/vel
