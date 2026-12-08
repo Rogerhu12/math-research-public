@@ -1,0 +1,10 @@
+{
+  "entry": "world.py",
+  "programs": {
+    "world.py": [
+      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+      "c22b34df8cacfe335de954920107c309725ff164"
+    ]
+  },
+  "subject": "Physical arc integrated to exact value, slope, and transverse curvature on the same two-sided smooth contact."
+}
