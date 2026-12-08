@@ -110,3 +110,5 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - [R600](results/R600-a-joint-scalar-and-metric-weak-taylor-bound-with-the-original-polar-rows.md)（4f31b551）：原raw映射真实scalar/metric全混合弱Taylor式，γ南零北常数且两cut γτ=0；e*≤.001时余≤e*√[(367E1+6.72G1)²+(12930E0+831G1+45466G0)²]+.228e*²+.031εcap²，完整joint cap范数另须≤.0002。源3dbcc9aa、收据8084c886；非线性相位行、typefixed差及实际强响应仍独立支付。
 
 - [R601](results/R601-a-quadratic-complete-cauchy-retraction-without-angular-strip-loss.md)（947c14fd、08767eb5）：原完整极帽DN二次余的一阶角导fixed/joint<12.5/22.2ε²，同1.01 Wiener不损带；明确端lift精确补全部Cauchy，强8jet/H1增<7000/.000212及38300/.001188倍ε²。原raw体端flux与帽primitive精确抵消，整weak额外费<.0053/.0298ε²；保留自由坡和两隐式均值反演。还给出真实γ度量曲率接缝密度rB_raw的精确恒等式；非Cauchy点不冒称全H1的KW式。完整线性tangent、R600强管及R598其余假设仍须。
+
+- [R602](results/R602-exact-c2-reconstruction-of-the-eight-material-test-waves.md)（0c40c9e4）：原8条P6波全355角的精确有理Hermite C²重构，保原H¹测试；外端前三径jet零，固定metric全polar Cauchy恒等保持。#1/#3全H1改动<3.439e−5/1.876e−4、实8jet归一价<9505/8666，.00225/.005带及全低高分量全部定价。#0/#2因原均值端值，强制归零不近；未把合法方向冒成完整逆像。源d43c5fe3、短收据329f9ae9、run47994443470/artifact16137798203。
