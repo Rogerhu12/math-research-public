@@ -39,11 +39,12 @@ def unique_targets(old,directory):
     return list(unique.values())
 
 def parent_after(cfg,summary,directory,root,index):
-    if summary["new_actual_joint_hard_and_soft_steps_accepted"]!=1:
-        raise ArithmeticError("Only a genuinely accepted endpoint may be the next parent")
+    accepted=int(summary["new_actual_joint_hard_and_soft_steps_accepted"])
+    if accepted not in (0,1):
+        raise ArithmeticError("The single scientific step has an invalid acceptance count")
     old_count=int(cfg["restored_global_physical_steps"])
-    if int(summary["total_global_physical_steps"])!=old_count+1:
-        raise ArithmeticError("The real accepted global count did not increase by one")
+    if int(summary["total_global_physical_steps"])!=old_count+accepted:
+        raise ArithmeticError("The actual global count differs from its real acceptance")
     prefix="native-actual-chain-step-%02d"%index
     retained=root/prefix
     retained.mkdir()
@@ -55,7 +56,7 @@ def parent_after(cfg,summary,directory,root,index):
         os.link(path,retained/member)
     with np.load(retained/WHOLE) as a:
         total=int(a["new_global_physical_steps_accepted"])+int(a["prior_global_physical_steps_restored"])
-        if total!=old_count+1:raise ArithmeticError("The complete actual field count differs from its summary")
+        if total!=old_count+accepted:raise ArithmeticError("The complete actual field count differs from its summary")
         if int(a["new_physical_steps_accepted"])!=cfg["restored_physical_steps"]:
             raise ArithmeticError("The original physical provenance changed")
         if int(a["new_joint_steps_accepted"])+int(a["prior_joint_steps_restored"])!=cfg["restored_joint_steps"]:
@@ -64,7 +65,7 @@ def parent_after(cfg,summary,directory,root,index):
     final=summary["final_full"]
     nxt["physical_member"]=nxt["atlas_member"]=prefix+"/"+WHOLE
     nxt["parent_checkpoint_member"]=prefix+"/"+PARAMETERS
-    nxt["restored_global_physical_steps"]=old_count+1
+    nxt["restored_global_physical_steps"]=old_count+accepted
     nxt["restored_parent_joint_steps"]=0
     nxt["starting_closed_waist_parameters"]=final["released_closed_waist_parameters"]
     nxt["starting_cap_parameters"]=final["released_positive_cap_parameters"]
@@ -82,7 +83,7 @@ def parent_after(cfg,summary,directory,root,index):
         item["retained_objective_value"]=summary["whole_global_objective_values"][j]
     nxt["inherited_global_native"]=dict(run=int(os.environ["GITHUB_RUN_ID"]),
         chain_step=index,restored_joint_steps=nxt["restored_joint_steps"],
-        new_global_steps=1,total_global_steps=old_count+1,
+        new_global_steps=accepted,total_global_steps=old_count+accepted,
         new_cones=summary["actual_new_cones"],old_parent_PDE_solves=0,
         new_hard_targets=summary["actual_new_hard_target_attempts"])
     nxt["current_hard_increment_discretization"]["finite_path"]=(
@@ -141,9 +142,6 @@ def main(config,root,out):
         emit("ACTUAL_SUCCESSIVE_TRUE_WAIST_STEP",item)
         save(out/"successive-actual-step-progress.json",dict(initial_global_steps=initial_count,
             steps=steps,latest_checkpoint_directory=directory.name,completion_claimed=False))
-        if not summary["new_actual_joint_hard_and_soft_steps_accepted"]:
-            stop="The new actual base produced no accepted step; preserve it for a changed input, with no automatic replay"
-            break
         cfg=parent_after(cfg,summary,directory,root,index)
         # The artifact-relative names are explicit; a future restoration must
         # prefix them with that artifact's real id, size and digest.
@@ -153,7 +151,10 @@ def main(config,root,out):
         for j,grid in enumerate(template["global_grid_inputs"]):
             grid["mapping_member"]=grid["retained_load_member"]=(
                 "__ACTUAL_ARTIFACT_ID__/"+directory.name+"/"+LOADS[j])
-        save(out/"last-accepted-parent-config-template.json",template)
+        save(out/"latest-actual-parent-config-template.json",template)
+        if not summary["new_actual_joint_hard_and_soft_steps_accepted"]:
+            stop="The new actual base produced no accepted step; preserve it for a changed input, with no automatic replay"
+            break
     result=dict(initial_global_steps=initial_count,steps=steps,
         total_global_physical_steps=(latest["result"]["total_global_physical_steps"] if latest else initial_count),
         new_accepted_steps=sum(int(s.get("new_actual_joint_hard_and_soft_steps_accepted",0)) for s in steps),
