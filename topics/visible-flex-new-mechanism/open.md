@@ -26,7 +26,7 @@
 
 ## D cap　完整Bour环面与全体法图
 
-[完整两矩法图](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)的36时幅片/5786角盒封连续硬支；两端各8192胞和两支刚体权证真δmat/D₀>.3185568、δE>.179。[严格初径与独立中相](results/R940-the-complete-initial-bour-torus-diameter-is-below-2p6701439-and-interior-phases-retain-a-measured-focal-margin.md)：D₀<2.6701439。7相256角κ≤3.735201，普通/异号球至舍入；128新螺距最小采样脊曲率半径.535996、15新整时rκ≤.996243。硬六迹误≤5.86e−10，全软log2.113779；连续全时管未证。原41×49真周期/硬圈/密度响应首向六档物理焦球均拒，拟合后终硬圈仍偏.10875。新65×79真实整软XYZ/球与焦方向交换唯一45c4695d，初物可变，新形另价宏／管。
+[同一完整两矩Bour环面](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)两端真δmat/D₀>.3185568、δE>.179，[全初D₀<2.6701439](results/R940-the-complete-initial-bour-torus-diameter-is-below-2p6701439-and-interior-phases-retain-a-measured-focal-margin.md)。[正Laurent除根](results/R940-a-positive-laurent-quotient-proves-the-actual-bour-spine-curvature-bound-through-every-pitch-and-both-zero-radicals.md)全(v,u)脊κ<1/.53555；[37,797,888三参双足盒全过](results/R940-the-entire-bour-spine-has-uniform-reach-and-a-small-normal-tilt-controls-both-global-offset-layers-of-the-return.md)，同一全时脊reach≥.53555。|w|<.62改法图仍须真倾角/II，七时base全软log2.113779。[三整物压力步与实际硬领面积图](results/R940-three-physical-bour-pressure-steps-and-two-hard-collar-area-registrations-expose-separate-focal-and-shear-defects.md)：细网量.016610→.016433，独立末rκ1.000277；另一守硬面积图虽Jac>.432、材幅.37467D，log12.27。当前于原base实封宽肩/硬盘，同时真放R(v)、宽截面求同一整面积，再价全g。
 
 ## 共同完成门
 
