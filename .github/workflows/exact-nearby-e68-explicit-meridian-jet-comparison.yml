@@ -1,0 +1,104 @@
+name: Compare the two signed Jacobian tubes with the fully matched explicit meridian
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-explicit-meridian-jet-comparison.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/*.json
+            /topics/visible-flex-exact-nearby/notes/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          path: ${{ runner.temp }}/in/head
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          path: ${{ runner.temp }}/in/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47926965414
+          artifact-ids: '16107957679'
+          path: ${{ runner.temp }}/in/unit
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47997931151
+          artifact-ids: '16139877506'
+          path: ${{ runner.temp }}/in/correction
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          path: ${{ runner.temp }}/in/narrow
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48051957878
+          artifact-ids: '16164130488'
+          path: ${{ runner.temp }}/in/outer
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          path: ${{ runner.temp }}/in/responses
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48025282499
+          artifact-ids: '16150559781'
+          path: ${{ runner.temp }}/in/wide
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48025282499
+          pattern: source-response-interiors-*-48025282499
+          path: ${{ runner.temp }}/in/interiors
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          notes=topics/visible-flex-exact-nearby/notes
+          node "$notes/2026-12-08-e68bc6c3-R596-meridian-input-jet-rows.mjs" "$RUNNER_TEMP/in/original.json"
+          node "$notes/2026-12-08-e68bc6c3-R606-explicit-meridian-jet-allowances.mjs" "$RUNNER_TEMP/in/original.json" "$RUNNER_TEMP/in/jet-allowance.json"
+          python "$notes/r508_physical_material_integral/material_terminal_explicit_jacobian_tube.py" "$RUNNER_TEMP/in" | tee "$RUNNER_TEMP/candidate-check.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: explicit-meridian-jacobian-tube-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/candidate-check.json
+            ${{ runner.temp }}/in/jet-allowance.json
+            ${{ runner.temp }}/in/candidate-slot-comparison.npz
+          retention-days: 2
+          if-no-files-found: error
