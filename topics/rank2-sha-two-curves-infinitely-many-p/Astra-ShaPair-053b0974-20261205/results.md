@@ -554,3 +554,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-fourth-supplement-the-exceptional-split-row-and-the-complete-four-colour-product-for-the-original-curve-219.md).
 
 第54：原219完整48行四色积在异常 split q 射线上非幂，当且仅当 $\Sha(E_{219})[p]=0$ 且实际 MW finite 矩阵满秩。未除消失的 Satake-root 差。$p=29,q=17053$ 积5993、指数7，两个原点独立；固定小素例外未显式支付。异常 q 必有 $q\ge4p^2+1$。
+
+## R57.55 — Prove the full cyclic square and the ordinary primary length bound
+
+[Complete proof](results/R57-fifty-fifth-supplement-the-full-cyclic-square-and-the-ordinary-bound-for-the-split-four-colour-product.md).
+
+第55：真全 cyclic 群环中 $K_{219,q}=U(P_{219}/P_3)^2$；ordinary study p 得 $v_m(j_m(B_q)^2)\ge\min(a,\operatorname{length}_{\mathbf Z_p}\Sha_p(E_{219}))$。非零给完整通常主部长度界。惰性 p 只给 generic 首位结论；原积非零未供。
