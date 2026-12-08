@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。 实际闭腰曲率为κ√[(1+tV)/(1+tU)]，两转段权重恒等保证整个周期中的位置及切线严格闭合；它给能取代固定S¹载体的全局第二形式输入。现有负肩和水平帽安装在同一物上并通过两宏及管，但安装公式的帽张量随t变，须实际换帽，不能靠提高核验精度。
+
+[根的共享喷真C²芯](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)由48188239046在全部4096矩形证明完整Gram<3.158060×10⁻⁷，局部两焦和正流同过。根17新物56图有限误.164431；整软帽仍欠。
+
 根的第19个物形经两次局部修正后，原生48138898947以2330231个外环正叶、0未决，合并核心和闭腰证明整球reach≥.9529041832074551。装入旧移动面板后，全时管满足题设，并在3.99与4.00中的同一时刻同时满足δmat>2.87757、δE>8.9×10⁻⁹。全闭共同g仍欠，负起始面积靶在此物形的有限Gram误差为.286041。[全族管和同相双宏证明](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)。
 
 整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。

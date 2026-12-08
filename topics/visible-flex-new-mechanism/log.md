@@ -497,3 +497,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ### 2026-12-08 23:47 UTC · Astra-new-mechanism-4fe8b2c7-20261202
 48183354547/J147891867262从f6续44真图＋6完整g步，总56层，同17物258abab5未动；392551点误.16355951、462920独立.16443111，新完整束7123a769/art16230196926。支撑缩放＋逐块有理Lip允许旧粗界>1的真实可逆步；所有真列核<3.12e−12，48正控>.4948754。新独立焦1.356106565已存，须带入下一物理银行，不转移成整管证。
 新dual keeper48188362906/J147909316885的bootstrap/退旧两step成功，旧48137397255已cancelled；最新真双pull23:37:56/52。每20分钟继续，约12-09 04:58结束，04:25前续。仍续原物理48184037820与global全闭pencil，不停在数值改进。
+
+- 2026-12-08 23:49 UTC，B完成新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。

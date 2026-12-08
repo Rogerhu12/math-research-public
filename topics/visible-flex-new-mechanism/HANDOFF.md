@@ -25,9 +25,9 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全证、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义。仍欠完整闭管、全时固定g1ppm、冻结机器与mesh。
 
-## B global：整帽材料钟与实际物形导数
+## B global：完整变弯曲腰与全闭指标
 
-B第43→53物的[固定正流球图](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md)已在110336点恢复真实二喷、16640腰钟回拉误<2.2e−14。第54物放开[整帽切向钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)后，粗、细半帽积分为.08462953/.08436111，97,281点细网峰应变.138852，rκ=1.080370。同一实体的真$C^2$钟48180487610四步后全样本峰1.69334，保精确座，连续管和1ppm均待付。另一[真19理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)在z≤.45严证r=.952905双焦/内部正流/点径。
+新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。
 
 ## C exact jet extension
 [第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。[双剪两喷](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)在此父精确抵消；新材坐标5265物理控制接其实际末场。全管阈与1ppm仍开。
