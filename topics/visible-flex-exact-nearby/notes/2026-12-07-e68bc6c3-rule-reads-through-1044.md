@@ -230,3 +230,23 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 02:17:31.559363 | 新纯规则+容量 run47969585632/job147151973305；含02:15匹配线CAS后的实际pull | 74935ef5326b457bd004a0f6416e011c33bf4d62 |
 
 最后一个 job 只实际拉取、读双规则并统计 Git tree 元数据，不重放科学。在 02:17:33.774841Z，它读取同一 HEAD 的 topic tree 7951dbc457a6db26c67092a27162b2f7c4109c9d：199837517 bytes、17743 files、余162483 bytes。02:19共享API限流后统一退避，02:27单探恢复；同时宿主仍502，失败尝试未登记为pull成功。
+
+### 2026-12-08 02:28–02:52 原生恢复与实际规则读取
+
+以下均实际 git pull --rebase 后查双 README；根 b9484a599d60e395cafa7258690df32bca330fc2、题 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 均未变。
+
+| UTC | 执行者 / job | 实际 HEAD |
+|---|---|---|
+| 02:28:08.522274322 | matching 新完整 Rayleigh CI run47971004099/job147156790416 | 764b0fc7d86f8d269b48a1e2b7d51c0ea51a21c5 |
+| 02:34:44.604267 | 纯规则+容量 run47969585632/job147159916816，global CAS后 | e67b96318e4554dcacc71d0e679bc37e4848c5e2 |
+| 02:37:15.982132548 | matching 隔离 native clone | f4a5e88ec37dcffb66d6daec9b90d7367c0e8b44 |
+| 02:37:39.017106 | root 部分clone native pull | 15f128e8556645b81ee7fd6ae7bb5b60048bc79c |
+| 02:37:55.925316 | global native pull | 6c2398d4fa9597b132c18a13d35e4f4f2dea826f |
+| 02:39:23.285847644 | amplitude native pull | c1a0fb9e40d7d8341c69ae8a0b56da3a70f1cee7 |
+| 02:43:48.017148 | root 隔离 native pull | 25448c34edaea64f28151822907daf683e567f83 |
+| 02:43:48.412079 | global native pull | 25448c34edaea64f28151822907daf683e567f83 |
+| 02:52:50.400686 | 纯规则+容量 run47969585632/job147167948786，root R597 CAS后 | 445c05f97e030d3598e1f7708b0dc4fd12f8323d |
+
+02:34:46.811905Z metadata为199881743B/17747files，treebb9b9490d45605570c1760ad1cdcc9b9fa7da8f2。02:52:53.141870Z最新metadata为199905948B/17753files，treecb06f5a4388fdf7d3b02c2594be166753b29e5c9，余94052B。均只统计tree，不物化全部blob。
+
+02:41 tmpfs重置；root小workspace clone在满盘时只移走自己的可重生34MB clone，不动physical cache。02:48原生科学push进程失联，远端404确认R597两新文件未到，未声称成功。02:51:39 Contents CAS后即时原生pull仍502；02:52:37启动既有纯规则job，实际成功后补推e63abf90/e9eec9a1，主证857ef14e。被环境清走的草稿从完整会话代码及有向结果恢复，没有重播旧物理计算。
