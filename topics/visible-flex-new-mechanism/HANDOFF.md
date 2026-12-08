@@ -6,47 +6,43 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-07 23:59:27 UTC / 28e0157239c09fb4bcbb14347c847226806df512**。
 私库最近实际终端 pull 为 **2026-12-07 23:59:26 UTC / 70e5ae95919494f856da1dd5bcd1c58767bc24f7**；QUEUE本会话/2026-12-02进行中。
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；22:37及新推前双README同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
+已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；23:53与新推前双README同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **47936223960/J147037450060** 每20min真双partial pull；触 **646cdcabf7cce9b4df7e2d6fb66ea26301bd401c**，host24e8f03d/82b2e812，源8ae463c0/2470ecfe。新真bootstrap及退旧47887360052均成功；320min约12-08 04:00 UTC结束，**03:30前续，新双pull成功才退旧**。
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App45末40322:11:28，唯一22:24仍拒、22:37:19恢复；再403全员停App≥12min后根唯一探，native/数学继续。H<10KB/open<30KB；log每批≤5行。global专责全局。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46于23:37:24恢复；47的23:40:21 secondary后根23:53只读恢复，本次必要H写验证。再403全员停App≥12min、根唯一探，native/数学续。H<10KB/open<30KB、log批≤5行；global专责全局。
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；旧总索引results/archive-20261207-index/INDEX.md。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：20步完整末球，真极盘原生继续
+## A root：累计26步真极盘末球，接有限步focal
 
-求F*e=λ(q_y)q*g_round，保弱R300座6.20/钟4。连续q可逆/裸管/装片全时宏/冻结精化仍欠。
+求F*e=λ(q_y)q*g_round，保弱R300座6.20/钟4。全域ppm、连续q、裸管、装片全时宏与冻结精化仍欠。
 
-唯一20步parent **47914830454/J146961756133**：17原锥、4新真步、4468.860785s，旧16joint+10F零重做。540930站max|log| **.25026148371165**，g **.28435053621548856**；1081856物理/球图面及全有限几何过，hardg2.84217e−14、弱座六迹0。
-d **9.407959566986566**，r **.9417959566986567**；帽/腰/模数末参及全细节在原步文。
-art **16109616060/236742505B/c9ed1fc87c5dc16756082c0947efdb381e0cbb0e12d391e5d0c302ba89229ff5**。
-member complete-actual-joint-sphere-with-two-closed-waist-parameters-four-caps-and-free-modulus.npz；checkpoint latest-actual-smooth-coordinate-joint-coefficients.npz；工作11902metric/7950geom。
-[原步/失败/源/全部精度](notes/2026-12-07-four-further-complete-sphere-steps-release-the-two-closed-waist-angles.md) 8c3d90f7/cae572f4，回执bc9a94fc/0793821e；帽48/ray25原1e−10阈未降。
+### 唯一当前完整parent：原极盘6新步
 
-### 唯一正在运行的真极盘
+**47930254220/J147016452471** 已成功，4410.562794598s、18锥/6真接受，累计**26 joint**＋10旧F，旧步/旧PDE零重做。
+全540930站max|log| **.24808720228633505**，g **.2815716833023605**；全有限几何/1081856物理及球图面过，hardg3.37508e−14，原弱座六迹0。
+d **9.41039329931557**，r **.9420393299315571**，κ1.061526611992，PSDmin1.8155426453e−7，c12.660214087771；极盘误.0498074，新增极点2jet1.0582e−16。
+art **16116315056/238577996B/914f83ba4d8844c1a3618355e451389ab7ea6e03bec6660ac3dbe1d83ec934d1**。
+member complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz；checkpoint latest-actual-smooth-coordinate-joint-coefficients.npz；保**13268metric/8791geom**。
+[六新步全证据/末参/拒步](notes/2026-12-07-six-real-polar-steps-retain-a-complete-twenty-six-step-sphere.md) **7b0810d4/4b016bfb**，小回执 **ab123bcb/fccb6e61**。帽48/ray25/1e−10门未降；末Darboux6.80704e−11。
+原触821337be，源63ed8eaf，核57900ed7，配置SHA19205117eb29476db34007a50130e288d6932db614ad75a0276198c5a001a079。
+588参含279F+279q、19旧径+3极径+模数、帽4腰2+D。15,872真极站开放，ρ⁴起模式保极曲率；有限列/主L∞不冒全局全矩驻点。
+20步/更早史从上述文及[前H](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)接，不重算。
 
-**47930254220/J147016452471**；触 **821337be043a4fda2ffd8be968bfcbc1a1c18001**；23:00前仍科学段，4200s原预算，只领此run不重跑。
-源655bb392/**63ed8eafc20cf2c257be6ead21b65da6fe2228ac**；核e9eab6b5/**57900ed7dc9b782a0d094f467557c39673a2a98e**；hostce736f0d/038e8dd6。
-配置cfb36e45，computations/20261207-open-a-true-polar-disk-in-the-retained-six-hard-parameter-sphere.json。
-只恢复20步末场+原真帽cache16087856546+过审腰cache16097782543，完整hash在配置。
-F/q以未饱和ρ<.60的u²(1−u)^6 mask+12实际极轨道开放；λ加ρ⁴起3模，保模数q/λ双链。新增极2jet/外硬领0，既有帽4参仍另改II。
-[极兼容正式](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md) 53cecf48/fd0b18d6。有限列不等全部高频，L∞目标不借全局面积矩驻点定理。
-新panel **28aa7cce** 把管门提高到.965，保凸腰+对映弱座及真裸管时 **Dmax9.62可保**；用近4相宏证，不冒旧两相定量δE下界。
+### 有限步focal原生首审计已定位，正修坐标消去
 
-### 有限步focal内锥已写，等待极盘真实末态
-
-原拒步的真正瓶颈是曲率：后两.25步PSD −.0009853/−.0008466，退.125。
-[真实有限增量二次余量正式](results/R940-a-convex-quadratic-remainder-enforces-both-finite-step-focal-inequalities-for-an-actual-surface-displacement.md) **20b4da82/73d86c3d**；核d34700f1/**5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1**。
-首次原生 **47939907447/J147050404896** 全127非正交真jet过，normal3.33e−16/II3.19e−15，真−下界最小.0009833；art **16114665565/1176B/a2f1e43995f5bb3935b9f958ad3accc655f2aaa0f057bc46570ff8f1af9103c0**。
-[审计/接入细节](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md) **a0d6c3ff/5c0f1b74**；小回执cd3af675/114eb2ba。
-新driver **b8a24c32/6c6ae33a0fb64c01d58baf6e028c619f331b22e7**，scripts/r940_continue_the_true_polar_sphere_with_actual_convex_finite_focal_reserves.py。
-冻结当前帽4+腰2以保证真实F仿射；F/q/λ/模数/D仍自由。每站双focal减ηG，η≥|Cdz|²；全场有限余量/真球守卫，再原全非线性/硬迹/两整面门。pilot仅选权不接受；真实sphere接链审计待跑。
+源 **ff7d6c19/dc133b41c25fbfd887d88faf50311acfa4e17676**，scripts/r940_continue_the_true_polar_sphere_with_actual_convex_finite_focal_reserves.py。
+host **5541a041/4c95008a**，actual-polar-sphere-finite-focal-continuation.yml；唯一触 **41357e919b787b07cfd362a267729fc18103da64**，配置c9fa5f98，computations/20261207-continue-the-real-polar-parent-with-a-convex-finite-focal-reserve.json。
+首run **47946549895/J147073427342**，66.099276171s、**0锥/0步**；父log/Gram恢复差5.27e−16/6.66e−16。新165站有限场审计的原二阶减法差2.11875e−11超过2e−12门；法向误3.33e−16、二形1.5504e−10、真−内界最小4.8917e−11，0假通过。正在接固定源连接的可逆正规二jet，保持原阈，不重旧已成步。
+失败art **16115469626/3922B/985bdd5995c8a0bfb64964c009af3ccb8d7fa8af2fa4d45176f9d494185c8af3**；完整原报留存，修后唯一新触。
+冻结真实帽4+腰2，F/q/λ/模数/D仍自由。各站η≥|Cdz|²、双focal减ηG，真点径锥，全场实际球/支撑守卫与原全非线性/硬迹/两网门。
+[理论与首次独立核审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md) a0d6c3ff/5c0f1b74；正式20b4da82/73d86c3d，核5f57bd00。原127jet审计47939907447已过，art16114665565完整hash在配置；不重做。
+新panel **28aa7cce** 真半径.965、近4相宏证允许Dmax9.62；仍须完整凸腰/保位弱座和真裸管。
 
 ### 两闭腰整矩形已完成
 
-[全参数闭合与肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md) **4884a261/acd542c4**：|α|≤.05,|β|≤.06唯一平滑闭合，压缩<.070986；64参/96512角盒，κaux∈(.8699999,1.087629)，|κs|<2.284492。
-τ=v²/2阻尼系支撑≤1.2056056，角cut1.215外零，弱κ1/300及原宏标不变。JS916c6b13/0bae35b3；摘要03e1cc8d/39a27893保全输出hash。
-原腰审计47906565718全过，kernel da713533，art16097782543；不重做，独立F不替代joint。
+[全参闭合与紧支肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md) **4884a261/acd542c4**：|α|≤.05,|β|≤.06，64参/96512角盒，压缩<.070986；κaux∈(.8699999,1.087629)，|κs|<2.284492，变化止1.2056056，原弱κ1/300/宏标不变。
+原审计47906565718/art16097782543，源da713533；JS916c6b13/0bae35b3及小回执03e1cc8d/39a27893存全输出hash；独立初F不替代上述joint。
 
 ## B global：两个真实整球面积目标
 
