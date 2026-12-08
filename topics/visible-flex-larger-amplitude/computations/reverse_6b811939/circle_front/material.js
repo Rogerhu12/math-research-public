@@ -1,0 +1,12 @@
+'use strict';
+const r=.88,P=Math.PI/2,clamp=(x,lo,hi)=>Math.max(lo,Math.min(hi,x)),beta=x=>x>0?Math.exp(-1/x):0,S=x=>x<=0?0:x>=1?1:beta(x)/(beta(x)+beta(1-x));
+function material({alpha=1.28,upper=3.4,low=alpha/(r*r*upper),sigma=.065,width=.28,eps=.008,bends=[],res=2048}={}){
+ const am=P*(1/r-low)/(upper-low),H=am+width,mu=(am-eps*H/2)/(1-eps),W=2*(P-H);
+ if(!(H>mu&&mu>H/2&&H<P&&upper>1/r&&low<1/r&&low>0))throw Error('invalid waist density');
+ function cdf(c,w,z){const dt=2*w/res,x0=c-w,density=x=>Math.exp(-.5*((x-c)/z)**2)*S((w-Math.abs(x-c))/(.2*w)),u=[0];for(let i=0;i<res;i++){const x=x0+i*dt;u.push(u[i]+dt*(density(x)+4*density(x+.5*dt)+density(x+dt))/6);}return q=>{if(q<=x0)return 0;if(q>=c+w)return 1;const i=Math.min(res-1,Math.floor((q-x0)/dt)),x=x0+i*dt,h=q-x;return (u[i]+h*(density(x)+4*density(x+h/2)+density(q))/6)/u[res];};}
+ const F=cdf(mu,H-mu,sigma),G=cdf(H/2,H/2,H/5);function n(q){let a=low+(upper-low)*(1-(1-eps)*F(q)-eps*G(q));if(q>=H)return a;const x=q/H,t=1-x*x,e=Math.exp(1-1/t);for(let j=0;j<bends.length;j++){const k=Math.PI*j,s=Math.sin(k*x),c=Math.cos(k*x);a+=bends[j]*e*((1-2*x*x/(t*t))*c-k*x*s)/(H*r);}return a;}
+ const dt=P/res,th=[0],Y=[0],Z=[0],nw=[n(0)];for(let j=0;j<res;j++){const q=dt*j,a=nw[j],b=n(q+dt/2),c=n(q+dt),v=th[j],half=v+r*dt*(5*a+8*b-c)/24,full=v+r*dt*(a+4*b+c)/6;th.push(full);nw.push(c);Y.push(Y[j]+r*dt*(Math.sin(v)+4*Math.sin(half)+Math.sin(full))/6);Z.push(Z[j]+r*dt*(Math.cos(v)+4*Math.cos(half)+Math.cos(full))/6);}
+ function interp(t,row,d0,d1,i){return (1+2*t)*(1-t)**2*row[i]+t*t*(3-2*t)*row[i+1]+dt*t*(1-t)*((1-t)*d0-t*d1);}
+ const A=Y[res],B=Z[res];function init(N,m,V){const Q=N.length;for(let i=0;i<Q;i++){const j=Math.floor(4*i/Q),q=2*Math.PI*i/Q,sx=j===1||j===2?-1:1,sy=j>=2?-1:1,qq=j%2?P-q+j*P:q-j*P,k=Math.min(res-1,Math.floor(qq/dt)),t=clamp((qq-k*dt)/dt,0,1),phi=interp(t,th,r*nw[k],r*nw[k+1],k);N[i]=n(qq);if(V){const x=A-interp(t,Y,r*Math.sin(th[k]),r*Math.sin(th[k+1]),k),y=interp(t,Z,r*Math.cos(th[k]),r*Math.cos(th[k+1]),k);V.set([sx*x,sy*y,0,0,0,1,-sy*Math.sin(phi),sx*Math.cos(phi),0,-sx*Math.cos(phi),-sy*Math.sin(phi),0],12*i);}}}
+ return {r,A,B,H,W,low,upper,n,init,min:1/Math.max(...nw),max:1/Math.min(...nw)};}
+module.exports={material};
