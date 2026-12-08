@@ -1,0 +1,199 @@
+{
+  "origin": {
+    "run": "47498768423",
+    "case": "contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859",
+    "source_sha": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+    "job_id": 145607815023,
+    "receipt_path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/run.json",
+    "receipt_sha256": "91ce3f83d3ea65d0c392b60aebe0cfd383be6931de63b13886279312e3207d72",
+    "artifact_id": 15927187326,
+    "zip_sha256": "617a9865f5bdca35efbf23f02c8b0a7951de07134f737669be9f40da8af3f3aa",
+    "zip_bytes": 42649848,
+    "producer_sha256": "3961773809a1bb06a4c246403358176c9e7d74f1ad8fa5fa67d5e48d18ab1a6f",
+    "producer_plan": "parameters/contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.json",
+    "producer_plan_sha256": "45ed5612089e9a831ebaf3c8623a00030a4be522df78d13ccea818cdef7654af",
+    "summary_sha256": "7dff96058bfd07746a6ea594d55b03e910c55ab31a13fa9e440d50ae9e490609",
+    "detailed_sha256": "f7659b8ee5e21cff3a843dd7077aa9ea055ad286603f672e0827828fa8f024c2",
+    "detail_name": "ritz_result.json",
+    "progress_sha256": "290e20b6f63db56d2d7888c8e65b94012b03356b19325e53f8ed92f8ed6090a8",
+    "spectrum_name": "current_soft_spectrum.json",
+    "spectrum_sha256": "b62905cd5766984665acf0fbf10dfa95ff75cbf7577a3947a0f58fe60eb13444",
+    "spectrum_head": {
+      "dimension": 1859,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0008202709129914019,
+      "tolerance": 0.0002,
+      "projected_inf": 1.4018359806300396e-09
+    },
+    "endpoint": "completed/987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4.npz",
+    "endpoint_sha256": "987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4",
+    "x_sha256": "3d669111e3ac625a309dae72bc490ead47405f75bceac034170647f707a08d37",
+    "d_sha256": "0d60b59b148a40627e05c9bffcd7a18d9d1f3c73c7d37629973cef71fc08a363",
+    "h_mm": 0.2,
+    "index": 59,
+    "direction": "increasing",
+    "theta_deg": 295,
+    "source_endpoint": "af58dc5db64601051e4eed39e1465ac06bf9a4c375f4ceddb0d51bc4c6849110",
+    "source_operator": "3cbbeec4dc766e3c167e53f641b99a9e6f0220491ca569a348eb3de2ed899b06"
+  },
+  "model_contract": {
+    "parent": {
+      "parent": {
+        "parent": {
+          "origin": "987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4",
+          "original_operator": "cc88c5e6d0397ca6de93432f68cbb1d87e3724a115ddfd31e6686f56bde01cae",
+          "A": "89456b0056fc440e7926f7517a21e6b4585ca086eb154b228552a08366e845bc",
+          "W": "ca9569b9800730b625c4a38ba3dc4e69919d0f0ad1994266df3c7eaec419def7",
+          "H0": "585755b4a0f760cd6e8a5548680f0243807a1c2dacf347496eae51ca89083194",
+          "patches": [
+            {
+              "label": "compressive",
+              "source_peak": {
+                "chart": "shoulder",
+                "side": -1,
+                "q": 0.007085985952459212,
+                "u": 5.961816332117545
+              },
+              "sigma0": -0.007085985952459212,
+              "u0": 5.961816332117545,
+              "radius_mm": 2.0952696653280785,
+              "radius_to_equivalent_active_disk": 5.0,
+              "g_sigma_sigma": 3706.4568631619436,
+              "g_sigma_u": -1.1888514868462487e-08,
+              "g_u_u": 3706.4838663072856,
+              "sigma_bound": 0.03441600454794531
+            },
+            {
+              "label": "compressive_opposite",
+              "source_peak": {
+                "chart": "shoulder",
+                "side": -1,
+                "q": 0.007085985952459212,
+                "u": 2.8202236785277517
+              },
+              "sigma0": -0.007085985952459212,
+              "u0": 2.8202236785277517,
+              "radius_mm": 2.0952696653280785,
+              "radius_to_equivalent_active_disk": 5.0,
+              "g_sigma_sigma": 3706.4568631619436,
+              "g_sigma_u": -1.1885673241858394e-08,
+              "g_u_u": 3706.483866307285,
+              "sigma_bound": 0.03441600454794531
+            },
+            {
+              "label": "tensile",
+              "source_peak": {
+                "chart": "shoulder",
+                "side": -1,
+                "q": 0.0027717919587358208,
+                "u": 5.787709512692524
+              },
+              "sigma0": -0.0027717919587358208,
+              "u0": 5.787709512692524,
+              "radius_mm": 2.0952696653280785,
+              "radius_to_equivalent_active_disk": 5.0,
+              "g_sigma_sigma": 3706.4568632018522,
+              "g_sigma_u": -9.831947764596297e-09,
+              "g_u_u": 3706.4584791998127,
+              "sigma_bound": 0.034416004547760025
+            },
+            {
+              "label": "tensile_opposite",
+              "source_peak": {
+                "chart": "shoulder",
+                "side": -1,
+                "q": 0.0027717919587358208,
+                "u": 2.6461168591027313
+              },
+              "sigma0": -0.0027717919587358208,
+              "u0": 2.6461168591027313,
+              "radius_mm": 2.0952696653280785,
+              "radius_to_equivalent_active_disk": 5.0,
+              "g_sigma_sigma": 3706.4568632018522,
+              "g_sigma_u": -9.832682368056822e-09,
+              "g_u_u": 3706.4584791998122,
+              "sigma_bound": 0.034416004547760025
+            }
+          ],
+          "physical": 1935,
+          "allowed_shell": 1929,
+          "spring_coordinates": 2,
+          "source": "g5t512",
+          "common_face": [
+            48,
+            512
+          ],
+          "plan": "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b"
+        },
+        "source": "g5t1024",
+        "source_endpoint": "6f94667cb726a83c1f43e419ea1a77369fea07d25b8ca3181e6963e2d9e40f71",
+        "prior_operator": "fcf6c6cd262e451b94035acb398776506d2b90f0a4cc4667f99448fb7109f8b3",
+        "plan": "e5e4559cc2adb25381f5eb6fd652bdc2f4ca2a6ac16a4191c54169462a58b67b"
+      },
+      "source": "g5t2048",
+      "source_endpoint": "af58dc5db64601051e4eed39e1465ac06bf9a4c375f4ceddb0d51bc4c6849110",
+      "prior_operator": "3cbbeec4dc766e3c167e53f641b99a9e6f0220491ca569a348eb3de2ed899b06",
+      "plan": "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375"
+    },
+    "previous_operator": "f1f70d444e26aeb3715f8e71eb96708f71b3479b0b5dc456ec5b31385b8bf917",
+    "accepted": "b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d",
+    "source": "g5t4096",
+    "frame": [
+      "89456b0056fc440e7926f7517a21e6b4585ca086eb154b228552a08366e845bc",
+      "ca9569b9800730b625c4a38ba3dc4e69919d0f0ad1994266df3c7eaec419def7"
+    ],
+    "request": "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde"
+  },
+  "rule": "g5t4096",
+  "observed": {
+    "membrane_J": 9.288099568237768e-05,
+    "bending_J": 0.0036525992295687883,
+    "shell_J": 0.003745480225251166,
+    "min_area_ratio": 0.9996367694966733,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.000565094793425555,
+      "middle_max": 0.0006457118089605,
+      "exterior_min": -0.004678368969341083,
+      "exterior_max": 0.0027081471774233574,
+      "interior_min": -0.003259603140576313,
+      "interior_max": 0.004380842984300175
+    },
+    "source_rule": "g5t4096",
+    "x_sha256": "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+    "d_sha256": "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a",
+    "total_potential_J": 0.003837538083844354,
+    "contact_J": 1.474321765238505e-06,
+    "finger_J": 9.058353682794956e-05,
+    "drive_torque_Nm": -0.007866509261520747,
+    "upper_drive_torque_Nm": -0.007866509261520747,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      0.3011144602761954,
+      0.30111446031339867
+    ],
+    "finger_travel_mm": [
+      0.3009709900105842,
+      0.30097099001057886
+    ],
+    "finger_area_mm2": [
+      0.6651743219282215,
+      0.6651743219282215
+    ],
+    "C_over_C0": 0.3460843230264062,
+    "projected_C_mm": 3.106896227722933,
+    "projected_S_mm": 10.99534631472151,
+    "amplitude_ratio": 1.2727536672443986,
+    "projected_inf": 0.0008460086106001834,
+    "projected_l2": 0.0010383879882979734,
+    "constraint_residual": 3.7470027081099033e-16,
+    "operator_identity": "fcd87cf300440cfc0a42c91b2ba347aa9cd1e704a96b1886c6cd6bca3423a08a",
+    "upper_pose_min_correlation": 0.9996703041404965,
+    "lower_yaw_correlation": 0.9999845743500033,
+    "proper_pose": true
+  },
+  "x_sha256": "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+  "d_sha256": "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a",
+  "state_sha256": "86fa4abe2c1d38ee48d5b2613f740654bd36137c6e578f81cc9e73080f5bdee8",
+  "file": "states/86fa4abe2c1d38ee48d5b2613f740654bd36137c6e578f81cc9e73080f5bdee8.npz",
+  "previous": "b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2"
+}
