@@ -83,3 +83,18 @@ Run48125065505/job147686304191 naturally failed at2026-12-08T18:02:16Z. The full
 Corrected pure source4ac9e36643d69aeedc74829ddd14b73d5e032441,18194B,SHA25629482be23e008401b7eb86ead16153cdb24e7e1e61a4d486fab5b479fdba33ac, includes the actual line boundary in that exact target. Root checked the complete old program's immutable identity, exactly one resulting match, both source syntaxes, and byte-identical candidate-build code. The source now changes only the actual build assignment; every original test, archive, Python mode, rejection guard and both audit scopes stays identical. All17 schema budgets/22 guards must run again to their natural return.
 
 PR114 first merge returned405. Actual partial clone/pull at17:59:42Z read03917feb1f20ba13fac952cf7c2bc0942eb5fd00 with three unchanged rules; ordinary rebase merge then succeeded at0956c38a7f5d9e57c460c1b65a7666ab532f26f5. Its dependent old native14 job147685069431 completed at18:00:44Z and full17256B log was read, with all14/16 original checks. New run's read_rules job147685732560 actually pulled0956c38a at18:01:27Z, rc0, all three rule hashes unchanged; entire log read. Host retry remained unavailable.
+
+### Seventeen-schema native completion and publication
+
+Run48126089671/job147689786022 finished naturally, with final receipt2026-12-08T18:07:29.5480848Z. The complete log was read. New3 restored all200964 original bytes/541 rows with6 malformed-input rejections. Original14 again returned all233098/411500/453177 whole bytes, all3 archives239263B, member directory20962B, actual old/new Python22914B and16 guards. Neither original scientific nor administrative budget was shortened.
+
+The entire original10712-source/17-term audit and new10756-source/14-term audit completed. The latter has no matches. The former reproduces only the already fully reviewed old R159 unrelated flags and existing decoder; no new inventory consumer is introduced. Root rebuilt all four outputs from the immutable original texts after the V8 replacement, matched their full native sizes/Git identities, and fetched all four current preimages again atfc3ed84d3669bffdc36532468dd11b6c1834876b. All match exactly.
+
+| Published path | Bytes | Exact new Git blob |
+|---|---:|---|
+| computations/legacy-derived-json-retention-49-source-and-record-registry.json | 36548 | a3cdddd9260f0cec73321bfb5a987b3a5a836b2e |
+| computations/legacy-generated-records-retention-43-file-registry.json | 17931 | 6af0c529b0912ba1f2f2d22481a24119ad83f685 |
+| computations/legacy-large-generated-adapters-retention-66-source-input-registry.json | 27435 | c3f2f2f87129921b065d9a4e060a127e71c6918a |
+| scripts/restore_inline_review_identity_columns.mjs | 9130 | 58c218d887e1e76a785e6b62ad10c946e522adb4 |
+
+Only the declared metadata lists use the extended reversible identity encoding. All original scientific/unknown/recovery fields remain identical; whole-byte historical restoration is preserved. Functional saving117213B before these records. The earlier selector failure remains above. Actual partial clone/pull at18:06:23Z readb5dc8696d89bc8ef4cd0663b5be6dd03660521d8, rc0; full log and three unchanged rule hashes read immediately. Root and all three math agents lost runtime stores around18:06; completed returns stay completed, absent returns stay pending, and exact saved source reconstruction continues.
