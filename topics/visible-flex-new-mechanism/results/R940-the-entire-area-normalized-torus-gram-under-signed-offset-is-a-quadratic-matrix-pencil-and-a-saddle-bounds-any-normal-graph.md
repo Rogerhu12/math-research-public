@@ -37,3 +37,11 @@ $$
  1+\epsilon\ \ge\ \left(\frac{k_2-k_1}{k_2\sqrt{h_1}-k_1\sqrt{h_2}}\right)^2 .
 $$
 The two diagonal upper tests alone attain this minimum when the positive ratios $(1-k_i f)/\sqrt{h_i}$ agree. Full upper shear and the lower metric bound can strengthen it. If one normal curvature vanishes, its direction instead immediately gives $(1+\epsilon)h_i\ge1$. These tests concern fixed $H$ and the specified full material differential. Changing the material Jacobian, changing the world surface, or releasing the fixed target changes the input.
+
+### Nine time knots on the retained physical surface
+
+The physical input is the retained four-step surface with its original registration. A second signed normal offset was allowed at each of nine time knots. The cap on its magnitude was $11127/500000$ in the unscaled coordinates. The recovered lower bound for the reach of the unscaled antecedent was strictly greater than this cap. The calculation included the consequent area normalization in every entry of the metric tensor. The common tensor field used for comparison was fixed before selecting the offsets.
+
+The selected trial had offsets $0,0,-0.011127,-0.003709,-0.003709,-0.003709,0.007418,0.007418,0$. On the independent 65-time grid its largest absolute relative log eigenvalue stayed at $0.21413118295$, at the terminal time. The largest relative Gram error stayed at $0.23878515163$. The smallest sampled radius changed from $0.9563392427$ to $0.9543690710$ and the marked half chord difference stayed at $2.9539742451$. The trial was discarded. For this choice of fixed initial registration and common field, the initial surface alone gives the sampled log cost $0.12661144327$ and relative cost $0.13272206927$. Moving the terminal offset or changing the registration requires a separate calculation.
+
+The source was submitted at `41426857`. Run `48148689022`, job `147769603060`, produced artifact `16211505508` (88322 bytes, SHA-256 `2f816d83e39a4bc2d886fb736396e2467fde761ce73b2d4b0dedac3c110b5eac`). The artifact contains the complete nine-knot return and the independent per-time values. These are finite evaluations. The prior all-time reach and endpoint macro certificates refer to the original certified parent.

@@ -15,7 +15,7 @@
 [整球525物理＋306材料列](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)从第七极帽四纯材＋三真世界步，320射独立固定目标log .19419767、Gram [.82611,1.21434]、κ1.131777；末场16209827962。[原材面积生成函数](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)另从同七帽两真世界步，κ1.092261、log .305215、半面积102.30333对靶101.85833，末场16209631706；两实体均欠完整管与共同g。48150339984从前者真整腰向内做与选靶无关的正交面积圈流。
 
 ## C exact jet extension
-[真C²停止流注册](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)已价两完整端管及同末双宏，固定两标全图亦已实算未钉点六迹。恒面积原物内时强reach未封；相似变体另证满全时。当前只从[同一九时物/材三步的拒绝终案](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)取已存两方向分离真回溯，全新世界另价厚度/宏幅；须达单一固定g的整域误差及独立加密。
+[两完整端管及同末双宏](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)在原17/625平行体已证，另相似变体达全时题厚。实际保存的三步物材叠加[330局部焦补](results/R940-a-focal-correction-retains-the-actual-three-step-torus-while-releasing-both-marked-first-jets-removes-only-the-local-metric-cost.md)，97时6895点有限门过，完整新管和全域共同g精化仍缺；同标首导放开仅清局部误差，现查同标真实两端内距并以全时张量约束继续。
 
 ## D cap　Bour 闭环的全局共同度量
 
