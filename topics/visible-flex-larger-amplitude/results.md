@@ -83,3 +83,5 @@
 - [R1432 — A thick closed receiver for the mixed-curvature strip](results/R1432-a-thick-closed-receiver-for-the-mixed-curvature-strip.md): one actual smooth closed family retains the R1431 hard strip; whole-time reach>143, initial D<1418, material gap>285.58, and positive image change from actual endpoint diameters. Root checked the full normal-cone/two-point tube argument and corrected one box bound. The exterior metric still varies.
 
 - [Complete polarized-pair search and movie failures](notes/2026-12-08-polarized-pair-complete-movie-failures.md): eight original cold sources and every completed17/33-phase, higher-mode, protected-sign and arc/linear budget remain reproducible. The exact endpoint path stays excluded by R1428; this source publication does not claim a new successful movie.
+
+- [R1433 — Full common-metric four-exit mixed patch](results/R1433-full-common-metric-four-exit-mixed-patch.md): classical whole-rectangle construction, true cylindrical sides/flat corners, exact preservation of the hard strip and all two-state Herglotz moments. Root completed all4 cold grids/3 states. A closed complement with this g and its full tube remains owed.
