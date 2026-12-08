@@ -200,3 +200,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 全整J加强到所有不同实际K与全部已达p幂总积P：M=∏q^ceil(v_qN/2)≤√(6N)，存在一个n≤⌊M/6⌋使P≤2^min(dimX,ωn)√n，故P≪εN(E)^(1/4+ε)，不再带dimX指数。Σξξ(c)fξ(z/M)所有尖点valence选同一n；active ordinary quartic坏处k0共有限type归一，k>0的unram twist Fourier支撑落真实F^kI；Gaussian半迹逐coset非零，各原p由同一乘积−目标检测。仍未界varying N(E)。
 核验：aff33955完整18792与同长c696严格区分，root/global全文独审。slash逆序det=n、有限PS的T固定线与非平U频各唯一、k0归一W(a(n))=1、k>0完整local pairing、A²+B²=q的全coset非零、排good p奇指数与选≤t探针均核。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-counting-the-attained-tame-types-at-all-original-pole-orders.md完整证明及五表同步。
+非整J的S=UR，全部真实p及p|S的全部深度共同整数损失logC≪log(2S)∏(q+εq)，εq由原惯性e=3,4,6的split/nonsplit型给±1。完整有限type张量经Γ(BS)群上同调计数是O_B(∏(q±1))，不取整个S²空间；双探针同一观察C付所有p幂。U,R>1得log∏p^h≪ε(UR)^(1+ε)；任意U/R则只可能留下同一CM大簇，其余总积同界，特定支撑钉M或Gaussian簇。非CM伴随用已正式all-integral单系数总P界，一次保全所有K。
+核验：18792新源root/global独审；R2118两项已登记输入的§2/§9与双观察式逐项对接。root直接核CDT定义、Cor5.1.2/Th5.4.2及Savitt corrected6.23/6.24、LW §1；connected-component投影仍在固定v上独立，未假SL₂限制不可约。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。

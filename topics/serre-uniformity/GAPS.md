@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-counting-the-attained-tame-types-at-all-original-pole-orders**（已证明）：[完整证明](results/R2119-counting-the-attained-tame-types-at-all-original-pole-orders.md)。非整J的S=UR，全部真实p及p|S的全部深度共同整数损失logC≪log(2S)∏(q+εq)，εq由原惯性e=3,4,6的split/nonsplit型给±1。完整有限type张量经Γ(BS)群上同调计数是O_B(∏(q±1))，不取整个S²空间；双探针同一观察C付所有p幂。U,R>1得log∏p^h≪ε(UR)^(1+ε)；任意U/R则只可能留下同一CM大簇，其余总积同界，特定支撑钉M或Gaussian簇。非CM伴随用已正式all-integral单系数总P界，一次保全所有K。
+
 **R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths**（已证明）：[完整证明](results/R2119-one-fourier-coefficient-bounds-all-attained-integral-cartan-depths.md)。全整J加强到所有不同实际K与全部已达p幂总积P：M=∏q^ceil(v_qN/2)≤√(6N)，存在一个n≤⌊M/6⌋使P≤2^min(dimX,ωn)√n，故P≪εN(E)^(1/4+ε)，不再带dimX指数。Σξξ(c)fξ(z/M)所有尖点valence选同一n；active ordinary quartic坏处k0共有限type归一，k>0的unram twist Fourier支撑落真实F^kI；Gaussian半迹逐coset非零，各原p由同一乘积−目标检测。仍未界varying N(E)。
 
 **R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field**（已证明）：[完整证明](results/R2119-two-ordinary-class-groups-with-one-fixed-cm-auxiliary-field.md)。固定一次D=Q(ζ₃,B₁[5])，任实际pole集且e_q≥1，取明确t被6、q、(q²−1)d_q/q^{v_qd_q}整除，Y=DQ(E[t])。每q的真实rank2普通类商必落Cl(Y)或Cl(Hilb(Y))之一，共同∏q²|h(Y)h(Hilb(Y))。原E[6]付实际六根及固定好CM模型，原Tate t′付全部q-tame ram；norm-one cyclic H非平时comm=V，精确交域保商到HY。去掉每q变化CM底，未假quotient经Hilb仍保或断言原层全有q-class。

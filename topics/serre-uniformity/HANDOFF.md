@@ -35,3 +35,19 @@ fixedCMtwo 已6742a59190c085d0f39b25d010d45683c99ba13d推并immutable blobbdfd0b
 
 
 本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：nearlinear
+
+**R2119-counting-the-attained-tame-types-at-all-original-pole-orders**（已证明）：[完整证明](results/R2119-counting-the-attained-tame-types-at-all-original-pole-orders.md)。非整J的S=UR，全部真实p及p|S的全部深度共同整数损失logC≪log(2S)∏(q+εq)，εq由原惯性e=3,4,6的split/nonsplit型给±1。完整有限type张量经Γ(BS)群上同调计数是O_B(∏(q±1))，不取整个S²空间；双探针同一观察C付所有p幂。U,R>1得log∏p^h≪ε(UR)^(1+ε)；任意U/R则只可能留下同一CM大簇，其余总积同界，特定支撑钉M或Gaussian簇。非CM伴随用已正式all-integral单系数总P界，一次保全所有K。
+
+核验：18792新源root/global独审；R2118两项已登记输入的§2/§9与双观察式逐项对接。root直接核CDT定义、Cor5.1.2/Th5.4.2及Savitt corrected6.23/6.24、LW §1；connected-component投影仍在固定v上独立，未假SL₂限制不可约。
+
+
+all-integral总P已5f9fd9109170f2bdcf2a56dc4559d9fe42cd4513推并immutable blobfb50f176f96a9b6f1e88b0792552ae8656199307核同。11:21:24至11:32 GitHub core403，root11:22确认、原生11:22亦不可用；期间继续全文审计及保存exact源，限流时未进行ref写入。11:32恢复即rerun actual pull，本次新回执见下。待逐条推：splitinert10077消息备份hash ae00100be595ad3bd3de7d33e844e8c21cb2078e已root/kummer核；ray/Selmer19241源50416369已root/height读及root数表全核，追加显式3位纠正公式待冻结；全分母m_D源6398两段已收待存核hash41dd7acb3f93a79f3380d879caec5ffe94bb1eaf。全任务继续。
+
+
+11:34:14 nearlinear ref返回UNKNOWN，候选3c3e15fc35e0669975ad0ee7f45c5a805bdb82b1、parent9767b4494ffa1239fb457785d7a23716885b9ef1；即刻rerun actual pull。root重读main H与原baseline逐字一致而非候选，未记失败为成功。新job147424566034成功、三README同blob后按fresh main重建再推。
+
+
+本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
