@@ -387,3 +387,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 20:49:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：[真GC肩的任点完整材料输入](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)恢复原Q64/全部紧支图及十六层，逐原参考六喷核对后，用严格角剪切/面积深坐标接同一个g55053572；新独立环带完整两Gram检查，零旧优化步回放。原生小桥配置已触，题外仅新增其对应workflow；不重启已排H³物领，也不迁粗GC各迹为同函数导数。
 
 - 2026-12-08 20:53:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48158288629/J147803567334实际1.825s恢复真Q64（原紧支图0）及16层，11380原六喷逐浮点同，原/新肩完整坐标谱误2.89e−15/2.45e−15；紧凑输入9a5220c5/art16214442891已保存，省后续重复恢复476MB旧完整表。只核坐标接口，不冒新世界或GC连续误证，继续真肩外帽。
+
+- 2026-12-08 21:04 UTC，C / [全部有向标点内距](results/R940-the-intrinsic-distances-of-two-literal-torus-markers-exclude-a-common-metric-for-two-complete-endpoint-shapes.md)，48158087669/48159984403，初77站，末172681叶零余，首次直接排两叶全域任重新注册但保持两端真标位置的1ppm目标。释放真端点与物形继续。
