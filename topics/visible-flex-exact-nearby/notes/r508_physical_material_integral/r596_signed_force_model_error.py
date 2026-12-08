@@ -4,7 +4,7 @@ import hashlib
 import json
 import sys
 import numpy as np
-from material_terminal_directed_rayleigh import gl8
+from r596_selected_meridian_adjoint import gauss10
 from r508_material_scalar import Ball
 
 SHA=['43ea3d17e48d3889f087131459bc7b76bbf0d0de6d6963b0217bf7910f6ba09a',
@@ -30,7 +30,7 @@ def run(folder,band):
     ff=next(folder.rglob('nodes.npy'))
     with ff.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()=='83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff'
     nodes=np.load(ff);assert rows[0][0]==nodes[0] and rows[-1][1]==nodes[-1]
-    omega=1+9*j*j;m=np.where(j,.5,1.);x,w=gl8();one=Ball(np.ones_like(x.c))
+    omega=1+9*j*j;m=np.where(j,.5,1.);nodes10=gauss10();x,w=[Ball(z.c[:,:,0],z.r[:,:,0]) for z in nodes10];one=Ball(np.ones_like(x.c))
     pos=0;sectors=np.zeros((4,len(j)))
     for cell,(left,right) in enumerate(zip(nodes[:-1],nodes[1:])):
         h=Ball(right)-left;a=left
