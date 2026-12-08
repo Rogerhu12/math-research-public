@@ -78,9 +78,9 @@ def main():
     for a in range(2):
         d=rng.normal(size=delta.shape);d/=np.linalg.norm(d)
         pred=loads[ref]@d.ravel();errors=[]
-        for h in (1e-4,1e-5):
-            values=[np.array(traces(coarse.shape(base,delta+sg*h*d),coarse,6,False)[0]['log_traces']) for sg in (-1,1)]
-            errors.append(float(np.max(abs((values[1]-values[0])/(2*h)-pred))))
+        for step in (1e-4,1e-5):
+            values=[np.array(traces(coarse.shape(base,delta+sg*step*d),coarse,6,False)[0]['log_traces']) for sg in (-1,1)]
+            errors.append(float(np.max(abs((values[1]-values[0])/(2*step)-pred))))
         if min(errors)>2e-6:raise ArithmeticError(f'world trace derivative {errors}')
         tests.append(errors)
     # Jointly attainable first-order cancellation among all three spectral ranges.
@@ -91,6 +91,9 @@ def main():
     J=np.array(J);span=val.ptp(0) if int(np.__version__.split('.')[0])<2 else np.ptp(val,axis=0)
     gram=J@J.T;d=(-J.T@np.linalg.solve(gram+1e-9*np.trace(gram)*np.eye(3),span)).reshape(E.NK,E.NU,E.NV,3)
     d*=min(1.,.01/max(1e-14,np.max(abs(d))))
+    # Preserve the computed spectrum and derivative even if a later held-world evaluation fails.
+    provisional=dict(cutoff=CUTOFF.tolist(),coarse=data,higher=fine,derivative=tests,span=span.tolist())
+    (out/'computed-cluster-derivatives-before-full-world-trials.json').write_text(json.dumps(provisional))
     test=[];world=E.World(src)
     verification=(np.linspace(0,1,25),E.grid(33,41,.313),E.grid(83,91,.291),E.grid(47,55,.273))
     parent=phys.BudgetBatch(world,C,h,*verification)
