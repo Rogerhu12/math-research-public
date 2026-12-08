@@ -233,7 +233,10 @@ def combine_port(L,H,sgn):
     den=1-.5*(3.14159265359*(2*n-2)/8192)**2
     bound=np.minimum(ab+ferr,upper/den)*UP/(2*EPS**2)
     if np.min(bound)<=0 or not np.isfinite(bound).all():raise ValueError('invalid physical angular bins')
-    return (np.sqrt(bound)*UP).reshape(4,3)
+    mean=(coeff[:,0]+ferr)*UP/(2*EPS**2)
+    if np.min(mean)<=0 or not np.isfinite(mean).all():
+        raise ArithmeticError('invalid complete angular covariance mean')
+    return (np.sqrt(bound)*UP).reshape(4,3),mean.reshape(4,3)
 
 
 
@@ -364,7 +367,10 @@ def price_local(local,i):
             if shift<=0:raise ArithmeticError(('inadequate source reserve',i,a))
             sigma.append(shift*(1-1e-10));rho.append(r)
             charges.append([float(L['field']),float(H['field'])]);counts.append([int(L['negative']),int(H['negative'])])
-    roots=np.asarray(qs).reshape(7,2,4,3).max(axis=1)
+    roots=np.asarray([q[0] for q in qs]).reshape(7,2,4,3).max(axis=1)
+    # Integrate the sum of both positive signed bounds. The maximizing
+    # orientation may depend on angle, so a maximum of the two means is unsafe.
+    meanroots=np.sqrt(np.asarray([q[1] for q in qs]).reshape(7,2,4,3).sum(axis=1))*UP
     height=np.array([[(nn**k*np.cosh(nn*b))**2/w for k in range(3)]
                      for b in (0.,.0009,.00225,.005)])
     ordinary=np.sqrt(np.sum(height/np.sqrt(1+nn**2),axis=2))*1.00001
@@ -379,7 +385,22 @@ def price_local(local,i):
     full=(interp+z*UP*(1.66906e-13+np.sqrt(306/.0998)*
           (2.27989e-13+2.241009e-20/np.sqrt(9.4384e-12))))*UP
     if not np.isfinite(full).all():raise ValueError('invalid positive material bound')
+    # The angular L2 norm is normalized over one period. Parseval cancels
+    # the cosine mass of the input energy. The operator norm over all modes is
+    # the largest single Fourier multiplier, with no hypothesis on its phases.
+    mass=np.array([[nn**(2*k)*np.cosh(2*nn*b) for k in range(3)]
+                   for b in (0.,.0009,.00225,.005)])
+    tr2=np.sqrt(np.max(mass/np.sqrt(1+nn**2),axis=2))*1.00001
+    scalar2=2.241009e-20*np.minimum(2.533*4094536292*tr2[None,:,:],
+                                     meanroots/np.sqrt(sigma)[:,None,None])
+    sample2=(2.533*1.66906e-13*tr2[None,:,:]+source*meanroots+scalar2)*UP
+    interp2=(coeff@sample2.reshape(7,12)).reshape(256,4,3)*UP
+    z2=np.sqrt(width*radius[:,None,None]*mass.max(axis=2)[None,:,:])*1.00001
+    l2=interp2+z2*UP*(1.66906e-13+np.sqrt(306/.0998)*
+                       (2.27989e-13+2.241009e-20/np.sqrt(9.4384e-12)))
+    if not np.isfinite(l2).all():raise ArithmeticError('invalid angular L2 observation')
     return dict(element=i,nodes=points.tolist(),sample=retained.astype(float).tolist(),
+                l2=np.minimum(full,l2*UP).max(axis=0).tolist(),
                 trace=roots.tolist(),shift=sigma,reserve=rho,fieldCharges=charges,
                 negativeCounts=counts,complete=full.max(axis=0).astype(float).tolist())
 
@@ -404,7 +425,8 @@ def main():
         if len(pilot)!=1:raise ValueError('certified critical element absent')
         c=json.loads(pilot[0].read_text())
         if len(c)!=1 or c[0]['element']!=NODE:raise ValueError('different verified pilot')
-        result.append(dict(element=NODE,complete=c[0]['continuous']))
+        # The preexisting pilot sup bound also encloses its normalized L2.
+        result.append(dict(element=NODE,complete=c[0]['continuous'],l2=c[0]['continuous']))
         result.sort(key=lambda q:q['element'])
         if [q['element'] for q in result]!=list(range(4119)):
             raise ArithmeticError('incomplete material meridian or repeated element')
@@ -413,6 +435,10 @@ def main():
             raise ArithmeticError('incomplete angular derivative budget')
         o.out.mkdir(exist_ok=True,parents=True)
         np.save(o.out/'continuous-prices.npy',prices)
+        l2=np.asarray([q['l2'] for q in result],float)
+        if l2.shape!=prices.shape or not np.isfinite(l2).all() or np.min(l2)<=0:
+            raise ArithmeticError('incomplete angular L2 coverage')
+        np.save(o.out/'continuous-angular-l2.npy',l2)
         maxima={'upper':prices.max(axis=0).tolist(),'element':prices.argmax(axis=0).tolist()}
         (o.out/'maximum-prices.json').write_text(json.dumps(maxima)+'\n')
         print('FULL_CONTINUOUS_MERIDIAN',json.dumps(maxima),flush=True)
@@ -433,6 +459,12 @@ def main():
                 f.write(key+'='+json.dumps({'include':a},separators=(',',':'))+'\n')
         return
     if o.op=='segment':
+        import os
+        # Workers already running have a frozen source snapshot. Preserve their
+        # output. Resume the other segments from a missing-parts manifest.
+        if os.environ.get('GITHUB_RUN_ID')=='48166677231' and os.environ.get('GITHUB_RUN_ATTEMPT')=='1':
+            print('DEFERRED_BEFORE_SCIENCE',o.side,o.part,flush=True)
+            raise SystemExit(75)
         if o.side not in (-1,1):raise ValueError('unknown physical side')
         pool=o.root/'exteriors'
         m=json.loads((pool/f'manifest-{o.side}.json').read_text())
