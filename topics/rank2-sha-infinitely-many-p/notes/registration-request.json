@@ -1,22 +1,15 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ecd38e30b948c328f2e770cebad9436f46643846",
-  "entries": [
+  "reviewed_commit": "8097bcbafa8201f0f59e3c6fe1faf19279594b8d",
+  "entries": [],
+  "supplements": [
     {
-      "number": 1445,
-      "source": "notes/2026-12-08-a-density-one-set-of-prime-diagonals-with-many-split-prime-divisors-of-the-original-hamilton-product.md",
-      "source_blob": "ffce7149702c61e90628ea6ab01e24c8bfdc18ab",
-      "result": "results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md",
-      "title": "密度一纯素偶深上的原分裂除子",
-      "summary": "在真实范数一旧群证明固定非零权差，完整A5类型和四乘四陪集筛给固定p≡17 mod24进列。两长射线类素数与短p^{2m}的圈法在每个固定深度给相对密度一，原V_{p^{2m}}有≫p^{2m}/log²p个外层分裂素处精确估值18d₀，故log D≫p^{2m}/log p。原辅助因子恰c(1)=1；逐固定深度及任意有限深度组成立，仍未控制固定p全深极限的p进估值。"
-    },
-    {
-      "number": 1446,
-      "source": "notes/2026-12-08-finite-nonflatness-of-the-actual-angular-integral-near-the-original-coefficient-225-row.md",
-      "source_blob": "8bdef437ee4ec63954ebe5e89dbd40e70f54ff21",
-      "result": "results/R1446-finite-nonflatness-and-the-first-angular-degree-at-the-original-row.md",
-      "title": "原行倾斜积分的有限首变化阶",
-      "summary": "两相容半线性下降使原四次模型全偶球值在K，真实j作用给所有角矩J_n∈Zp，六角不变只留6倍次数。非实斜轴使首个真实角矩不能相消，原积分沿该轴的变化有精确有限首阶。完整二球截取及第三球等质量消去给阶≤p(p+1)−6，唯一p位的圆分范数与Parseval进一步给(1/2+O(1/log p))p²。结论估计原积分的变化，仍允许其中心值M₀为零。"
+      "number": 1444,
+      "source": "notes/2026-12-08-exact-inert-radii-of-two-rational-euler-products-and-the-loss-at-split-primes.md",
+      "source_blob": "4c6a3bd364849abb46800a82e635915f5e942b69",
+      "result": "results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md",
+      "title": "两个固定Euler乘积的精确惯素半径与真实分裂损失",
+      "summary": "从原完整乘积构造F、G，在每个好惯素处原导数为零恰给半径至少一；若赋值为ν，两个半径分别精确为p^{−(2+1/(p−1))/p^{2(ν+1)}}及p^{−(2+1/(p−1))/p^{ν+1}}。两者有复单位圆自然边界。固定权一theta的变层Petersson范数给所有分裂赋值O(N^{2/3+ε})，从而F在分裂处零点被排除，且原private primes强迫分裂处log半径损失的和发散。没有把该损失忽略成全局容量证明；无穷研究素数的原导数非零仍待证明。"
     }
   ]
 }
