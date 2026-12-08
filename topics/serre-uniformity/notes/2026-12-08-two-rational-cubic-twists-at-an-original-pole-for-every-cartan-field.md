@@ -30,7 +30,7 @@ $$
 $$
 Consequently above this threshold *both* indicated rational curves have positive rank. This includes every attained Cartan level $p^h$ with $h\ge2$ and a pole: already one pole with order divisible by $p^2$ gives $\log D_J\ge p^2\log(2p-1)>{\cal L}(p)$. The estimates apply to any $p>37$ here, without any density exception in $p$. Nothing in (1) gives a rank bound for arbitrary Mordell twists.
 
-For $p\equiv1\bmod3$, [R15](../results/R15-ramification-splitting-and-cube-numerator.md) gives $J=a^3/b^p$ for the reduced numerator and denominator, with $b>0$. Thus the cubic classes in the width-$3p$ and width-$6p$ tests respectively simplify to $sb$ and $s/b$. The numerator disappears. For $p\equiv2\bmod3$, the classes are respectively $sJ$ and $s/J$. In either congruence class the two signs are opposite because the width at $2$ changes.
+For $p\equiv1\bmod3$, [R15](../results/R15-ramification-splitting-and-cube-numerator.md) gives $J=a^3/b^p$ for the reduced numerator and denominator, with $b>0$. Thus the cubic classes in the width-$3p$ and width-$6p$ tests respectively simplify to $sb$ and $s/b$. The numerator disappears. For $p\equiv2\bmod3$, the classes are respectively $sJ$ and $s/J$. The exponents for widths $3p$ and $6p$ are opposite. When both entries have width $6p$, they have the same exponent.
 
 ## The actual modular elliptic curve and the marking types
 
@@ -78,3 +78,28 @@ $$
                     v_q(T_a)\ \ge\ d s_q=\frac{n_q}{p}.          \tag{3}
 $$
 To see the division in the integral, for $j=1$ the denominator $1+d$ is a unit at $q$, while for $j\ge2$ we have $q^j>1+dj$ and $v_q(1+dj)\le j-1\le d(j-1)s_q$. Thus every later term after division by the first parameter has valuation at least $d s_q$, including poles of smallest allowed order. Taking the norm of the same nonzero integer in (2) at all the different rational $q$, (3) yields $D_J\mid |N T_a|^p$ and proves (1). The argument tests one specified elliptic curve at a time; it has no averaging over possible Cartan fields or possible elliptic curves.
+
+## Rank growth over one pure cubic field determined by the prime
+
+Let $B_a$ denote $Y^2=X^3+a$ for $a\in\mathbf Q^\times$. Let $\Delta,c_4,c_6$ be the discriminant and invariants of any rational Weierstrass equation for the original $E$. Put $\epsilon=1$ for $p\equiv1\bmod3$ and $\epsilon=-1$ for $p\equiv2\bmod3$. Take $t=1$ in the first case and a rational representative of $d_K$ in the second. Put $a=\Delta^\epsilon$. Before multiplying the Mordell coefficient by $s^2$, the two types of tests have these rational forms:
+$$
+ d=6:\ B_{t^3a},\qquad d=3:\ B_{t^3a^2}.                         \tag{4}
+$$
+Indeed $J=c_4^3/\Delta$ and $J-1728=c_6^2/\Delta$ represents $d_2$. With $d=6$ the exponent in the table is $e=\epsilon$. The ratio of the coefficient $(J-1728)^3J^{2e}$ to $\Delta^\epsilon$ is a rational sixth power: for $\epsilon=1$ it is $(c_4c_6/\Delta)^6$, and for $\epsilon=-1$ it is $(c_6/c_4)^6$. With $d=3$ use $e=-\epsilon$; $J^{-2\epsilon}/\Delta^{2\epsilon}=c_4^{-6\epsilon}$. Twisting by $d_K$ supplies $t^3$. Changes of Weierstrass model or of squareclass representatives only scale the resulting equations by rational sixth powers.
+
+Let $F_p=\mathbf Q(\sqrt[3]{s})\subset\mathbf R$ for either entry of the table, taking the real cube root. Both entries determine the same field. The pair is $p,p^2$ for $p\equiv1,8\bmod9$, and the product of the entries is $(2p)^3$ in the other rows. For any $u\in\mathbf Q^\times$ there is an exact rank identity
+$$
+  \operatorname{rk} B_u(F_p)=
+  \operatorname{rk} B_u(\mathbf Q)+
+  \operatorname{rk}B_{us^2}(\mathbf Q)+
+  \operatorname{rk}B_{us^4}(\mathbf Q).                           \tag{5}
+$$
+To verify it, write $\gamma=\sqrt[3]{s}$, $M=\mathbf Q(\omega)$, $\omega$ a primitive cube root of unity, and $L=MF_p$. On $B_u(L)\otimes_{\mathbf Z}\mathbf Q$ the endomorphism $[\omega]:(X,Y)\mapsto(\omega X,Y)$ gives an $M$-vector space. A generator $\sigma$ with $\sigma\gamma=\omega\gamma$ acts $M$-linearly, and its three eigenspaces form a direct sum. Complex conjugation preserves each eigenspace by semilinearity and $c\sigma c=\sigma^{-1}$. For $j=0,1,2$ the isomorphism from $B_{us^{2j}}$ to $B_u$ over $F_p$ sends $(X,Y)$ to $(X/\gamma^{2j},Y/s^j)$. Applied to rational points, it gives exactly the $c$-fixed rational space in the $\omega^j$-eigenspace: the inverse map cancels the $\sigma$ action and is fixed by $c$. Finite-group invariants commute with rationalization, giving (5).
+
+Assume $\log D_J>{\cal L}(p)$. For $p\equiv1,8\bmod9$, (1), (4) and (5) give a rank increase of at least two on $B_{t^3a}$ from $\mathbf Q$ to $F_p=\mathbf Q(\sqrt[3]{p})$. At the other four residues, each curve in (4) has rank increase at least one over the same $F_p$. The field is independent of $E,J,K$, and of all primes supporting $\Delta$.
+
+For all $p\equiv1\bmod3$, $B_\Delta(\mathbf Q)$ already has a point of infinite order. The curve $Y^2=X^3-1728\Delta$ has the rational point $(c_4,c_6)$ and is rationally isogenous to $B_\Delta$: the usual rational three-isogeny on a Mordell curve gives $B_{-27\Delta}$ as target, followed by the change of scale $2$. At any actual pole $q$ we have $q\ge2p-1$. After extending $\mathbf Q_q$ and changing coordinates to the good model $Y^2=X^3+1$, the abscissa of the marked point has valuation $v_qJ/3<0$. It lies in the kernel of reduction. Every rational torsion order is prime to $q$ by Mazur's torsion theorem, and this kernel has no nonzero torsion of such an order. The marked point is therefore nontorsion. In particular the rank of $B_\Delta(F_p)$ is at least three for $p\equiv1\bmod9$ above the threshold and at least two for $p\equiv4,7\bmod9$ above it.
+
+In the $p\equiv1\bmod9$ row the root numbers of $B_\Delta,B_{p^2\Delta},B_{p^4\Delta}$ coincide, including when $p\mid\Delta$ in an integral model. The three are isomorphic locally at $2$ and $3$ since $p$ is a cube in both local fields. For a prime $q\ge5$ the sign for $B_u$ equals $1$ for $v_q u\equiv0\bmod6$, $(\tfrac{-1}{q})$ for odd valuation, and $(\tfrac{-3}{q})$ for valuations $2,4\bmod6$. Away from $p$ the valuations agree. At $p$ the shifts by two and four preserve parity and $(\tfrac{-3}{p})=1$. The real local signs are equal as well. See [Desjardins, *Root number of the twists of an elliptic curve*, Proposition 3.1 and the sextic-twist calculation](https://pure.mpg.de/rest/items/item_3275826_2/component/file_3275828/content).
+
+Thus when the original discriminant curve has sign $-1$ in this row, both central values vanish by their functional equations. Further, the nontorsion point rules out the initial condition $\operatorname{Sel}_3(B_\Delta/M)=0$ in [Ray–Shingavekar, *Rank distribution in cubic twist families of elliptic curves*, Theorem A](https://doi.org/10.4064/aa240824-28-11). Formula (5) gives the rank increase on the indicated original curve and prescribed extension. The converse exclusion at this stage still requires an arithmetic upper bound on that increase or a rank-zero input for one of the two specific twists.
