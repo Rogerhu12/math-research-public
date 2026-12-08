@@ -41,7 +41,7 @@ art **16128645964/291979753B/36a9ef27e8305220386f18c526542ee864e20ea16cb09ce04b7
 
 ## C exact：厚环面的完整物理改形
 
-[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[实际57时全XYZ及两材料改形](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1，六步最坏双时log 1.139185→.838685，实际有限κ1.052561、D初9.46316、宏2.91172；47973335223从第六步接全细焦/谱。固定g未达。
+[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[第11步全细交换](notes/2026-12-08-five-fine-focal-steps-on-the-regular-torus-reduce-the-whole-pair-spectrum-and-increase-the-marked-displacement.md) 96bb3eca，57时1596对log .838685→.527137，实宏3.192815、D初9.495979/末12.988215、κ1.052380，三有限球门过；原连续几何证属未改初族。固定g未达。
 
 ## D cap：四个真实足排除最大星体双偏置，改接两盘全自由环
 
