@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-supersingular-companions-and-a-census-of-original-levels-with-a-small-pole**（已证明）：[完整证明](results/R2119-supersingular-companions-and-a-census-of-original-levels-with-a-small-pole.md)。五域原偶层及同一 Bξ 的残余根基 D 下，真实共同 F 在小原极点 r 处超奇异：Kaneko 的 Δ≤4√(r/3) 给非零整积 W_F(Y)，log W≪Y^{3/4}(1+h(jF)+log Y)，得到逐个 M|r+1 的可算清单。D≤log(3M)^κ 时，有某原极点≤M^θ 的不同整数 M≤X 至多 O(X^{3θ/4+ε})，1≤θ<2；真素数幂的端点为 X/log^{3/2−3κ−ε}X。单原 p 的条件放宽到 D_p≤log(3p)^α、α<1，极点≤p^{4/3}/log⁴(3p) 时为 O(X/log^{3−2α−ε}X)，占全素数密度零；混合 M 只须一个足够大的真因子满足该条件。所有常数有效，枚举所有导子整除指定整数的有理同源类并保留同一 F；不对任一原曲线分母素因子作密度假设，任大 D 或大极点仍未排。
+
 **R2119-two-isogeny-auxiliaries-with-divisible-contacts-on-the-odd-level-cm-branches**（已证明）：[完整证明](results/R2119-two-isogeny-auxiliaries-with-divisible-contacts-on-the-odd-level-cm-branches.md)。原−7/−8未标二挠支，用同一J及整组选定M构造有理2同源辅助B；全部原pole有精确v_r(jB−j*)=mM n_r及原全奇N的split标量/inert Frobenius平方I。固定真ordinary probes（两行均含11）在B真乘且最小Δ阶为4M倍，自动降去并直接排CM。−7的W为正k范数，原惰p全免；−8一次删H的全部系数素因并乘M使每个原p真good。于是D_e只计W中e不整除的估值，同一Γ0(2¹⁰(d*D)²)的非零Hecke整数被完整M整除，每个原pole的Jacobian点数被M²整除；logM≪D^(2+ε)、logp≪D_p^(1+ε)，singlep的所有rational newforms被固定11直接排。s=1,2两条W的剩余rad互素（−8删固定7），同一原输入两边同时有下界。无额外支撑假设，仍未上界变化D或N。
 
 **R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level**（已证明）：[完整证明](results/R2119-odd-order-poles-and-genuine-two-division-witnesses-at-the-full-original-level.md)。七类数1未标二挠支的原奇N与R=sf(den(J)^(1/N))：−7有效R≥N⁴/14336；−8有效R≥N²/1024，二分号域实或其C3在2未歧时R≥N⁴/16384；其余五域R≥N²/[17d(d+1)]。真实S3二分域的未歧C3经Minkowski产生真正良好奇迹差见证，五域以degree6 bC消去2处惯性而不丢非平C3。Buzzard确切weight2/trivial character降到dR，各变量r仅一次stabilize，固定2/d去Euler后Sturm层4d²R；偶阶pole无需入支撑。根直接引用旧R1325的已证解析prime，原E[N]全同模使同一奇迹被整个N整除，得全N无效R≫N^(12/5+η)；旧单p超二次界不重复计。全部常数性质分明，任大R仍未消去。
