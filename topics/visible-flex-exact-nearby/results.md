@@ -117,3 +117,12 @@
 - [实际点全因果核和加速度变差](notes/2026-12-08-e68bc6c3-R617-explicit-optical-impulse.md)，5eafb29e/c0c579eb：sqrt(z_s z_t)|G|<45.877306、归一圆积分<96.085246，全部角/反复/波前保。3880袖三径TV<.469702990，而二径时间L¹仅3.462e−12；U₃质量与额外z^-1/2权<49.906141/268.768147，不代完整Born。
 - 两真turn全部7shape的357参考中心run48083754035/art16180405714已成，正/转置agreement1.305e−14、backward4.303e−18，数值σmin .001713400814。该数未扣真系数/连续bubble；同次南/北BK16180540963/16178909808供新源复用，不重算旧惯性。
 - [新的五控制有号残差装配](notes/r508_physical_material_integral/r607_signed_residual_rhs.py)，debcdc6b/13627f53，run48089349454/art16181206767：low/high/ξrefinement减全节点合并后的旧reference端残，再加原signed低47角Q(t)，全部7shape、两gauges和±1.715474e−7限制保留。中心max<2.088e−19；Q模型/cubic/omitted和原泡逐项保留。只是新数值RHS，实际系数于s、全径/高角、mixed与真帽/C²回添仍须认证。
+
+## 2026-12-08 16:16：同一R607的定量高阶项、真相位列与有号源
+
+[完整实际光学质量](notes/2026-12-08-e68bc6c3-R617-real-potential-mass.md)5bda1554及[全部二阶以上有序相互作用](notes/2026-12-08-e68bc6c3-R617-all-ordered-interactions.md)8a8d72d4保所有中转频率/mean/C²袖：A<2761.377、加z^-1/2权<14088.701；J2^29有序余<.039308995，2^32<.003632914。第一反向、两帽和中间有限匹配各独立，未称全gap。[第一有号方向](notes/2026-12-08-e68bc6c3-R617-signed-first-direction.md)4dbd4238给整round非均<26.987161。
+[有号径向物理头](notes/2026-12-08-e68bc6c3-R616-signed-radial-material-head.md)3a8449e5保全部Sturm中转和双方向。真实[整正翼Poisson](notes/2026-12-08-e68bc6c3-R607-whole-positive-poisson-ports.md)e5c48452及[两内向物理短领](notes/2026-12-08-e68bc6c3-R607-physical-shoulder-and-positive-graphs.md)e07dd16a保完整两极/全部径角，真P_H T12 P_H/d严格下界南.08583040061、北1.2230439422，H≥354且d≤.00014·354/H。
+[四个Fourier修正和完整正图](notes/2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.md)0994fdf4在同一真实归一labels闭共同inverse域.000865和全部无限尾；旧实jet/窄带界仍适用。J65536真实P355内面height/conormal经完整负短领/正翼的高行<1.992e−15/1.621e−16南、1.529e−15/4.797e−16北；其实际Gauss源<2.065e−20/2.963e−19。全部J≥98304且N≤J/16也有真实分频双向表，不能当剩余负带或全有限逆。
+原d₁真bare相位列run48101883093/art16184753645在2271真实共同片给[−.006682817985628,−.005802581035904] cycles/unit；全metric+d₁A₃和两真实脚保留。全反馈/边框仍由matching认证。此前48097481559/art16184433258直接|(ℓ−ℓhat)(p)|<2.799e−7，不是Schur闭合。
+新八列完整参考响应run48090913784/art16187221540已恢复全部355×4119×7及两参数/两gauges。五Bernstein源的全场H1≤1.021360e−19，连参数≤1.425e−19；unit两cutmean及e16η伴随亦保。真实系数/连续径余未从数值场范省掉；新16片全8Z run48102029138在算。
+[有号first-jet二次矩](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843证明原.07158角域内R/S分母下界、31点精确中心Gauss、1024角全355矩及全高尾；无hττ或γ″。32片run48098241614复用旧输入，修后零片48099802092已成，其余完成块保留。真两cut、连续径、cubic/mixed、actual−reference和C²/L仍独立，不由二次矩宣原raw零。
