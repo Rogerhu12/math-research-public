@@ -1,0 +1,57 @@
+{
+  "field": "R607 explicit two-cap C2 matched meridian",
+  "angularOrders": [
+    0,
+    354
+  ],
+  "inputs": {
+    "comparisonSource": "0ddec9a0df5bd0c3aed7424799aa18392c4f0d63",
+    "inputEvaluator": "f3a2db7f964ae437bb2b63f1516cc6e4f82440fd",
+    "run": 48056648906,
+    "job": 147446358261,
+    "artifact": 16164784020,
+    "slotSHA256": "6aaa234a831c20fa327dfacb99c3ddb9dc194c4b10890e8b663fbf1d56f7c2f6"
+  },
+  "directed": {
+    "source": "968b08abc09a296c40e11fab355d1dc274ac364d",
+    "run": 48061693322,
+    "job": 147461131859,
+    "artifact": 16168098501,
+    "zipSHA256": "280523dc1e3d9c16d796dcd0fae3749585837f83cdb63aa11949a1d0956892e6",
+    "pullUTC": "2026-12-08T12:38:47.063229992Z",
+    "pullHEAD": "81fde383aa3df01e386a3335a20e4635f20fe037",
+    "exceptional": [
+      1.648946e-8,
+      1.601156e-8,
+      1.55746e-8
+    ],
+    "polarBeta": [
+      125.94262651498276,
+      23.166919335580577
+    ],
+    "polarField": [
+      8.483361e-11,
+      2.132936e-10
+    ],
+    "metric": 1.204325e-11
+  },
+  "nonlocal": {
+    "source": "e93a60ce149c6890a1a40394d990d9246a451e5a",
+    "run": 48062697447,
+    "job": 147464612238,
+    "artifact": 16169075426,
+    "zipSHA256": "555f1ed186fed6f9ec670eddfbdc41267bac5d293015b9fe16d4f7830a54db9a",
+    "pullUTC": "2026-12-08T12:44:28.932626839Z",
+    "pullHEAD": "eaf443fff5b9e220585fafda9f4a5dc8eca643e3",
+    "interior": 1.985845e-12,
+    "ordinaryField": 2.132998e-10,
+    "ordinaryJoint": 2.253431e-10,
+    "completeInertia": 8773827,
+    "continuousGap": "2442279/10000000000000000",
+    "inverseNormUpper": "10000000000000000/2442279"
+  },
+  "ruleBlobs": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ]
+}
