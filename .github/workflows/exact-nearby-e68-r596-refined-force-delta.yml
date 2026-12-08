@@ -1,0 +1,93 @@
+name: Retained signed correction from selected high physical force cells
+on:
+  workflow_run:
+    workflows: ['Refine selected high signed forcing intervals']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  price:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48020511147 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          path: ${{ runner.temp }}/data/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47994331285
+          name: physical-high-force-${{ matrix.part }}-47994331285
+          path: ${{ runner.temp }}/data/old
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48020511147
+          name: refined-material-force-${{ matrix.part }}-48020511147
+          path: ${{ runner.temp }}/data/new
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_refined_force_delta.py "$RUNNER_TEMP/data" "${{ matrix.part }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retained-physical-force-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/data/refined-delta-*.npz
+          if-no-files-found: error
+          retention-days: 2
+  join:
+    needs: price
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: retained-physical-force-*
+          path: ${{ runner.temp }}/data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_refined_force_delta.py "$RUNNER_TEMP/data" -1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corrected-three-bernstein-high-reference-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/data/delta-physical-high-body.npy
+            ${{ runner.temp }}/data/signed-q-integrals-high.npz
+            ${{ runner.temp }}/data/refined-load-summary.json
+          if-no-files-found: error
+          retention-days: 2
