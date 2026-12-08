@@ -155,3 +155,7 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 |2026-11-27-legacy-native-metadata-whitespace-part4.json|35d2fd4bdba427c6654d8d9283e0b425158c0ee1|8f8fd8b15ef35372cd9a22a4973a18d41d2497f67d81141f1d87d69ff48e1b85|c057f4d28babf0b1ee13724062e662668a0062a2|
 
 原完整逐文件审计必须先以git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME恢复，再作原consumer输入。当前收据另用独立schema，不假冒原枚举。
+
+## 16:58 UTC：早期small-metadata纯格式审计
+
+当前全文/blob逐字核对固定原提交后，仅36219 B格式操作清单换1618 B精确恢复收据，净省34601 B；原91个科学JSON、源、参数、banks均未变。收据0ca419eaecd946695bd92eb162eb6a245937c724保所有原header与逐字完整历史入口。原blob f8036af0f1d6c4d59f7d8ba03028333fe54252ee、SHA256 81068e27f0baf84641b27d4f16465041f4d1d3f5634544db8188d074040692ce；原统计1452054/1165236/286818 B。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-small-metadata-lossless-whitespace-compaction.json。原consumer须先恢复完整枚举，当前独立schema收据不充原列表。
