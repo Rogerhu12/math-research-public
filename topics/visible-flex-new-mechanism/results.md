@@ -392,3 +392,4 @@
 
 - [连续半径 .89、完整原腰和双 Cartesian 帽的真实混合曲率球](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md)。
 - [一个 Green 函数的整半球充分必要条件与完整物理二变分](results/R940-a-single-hemisphere-Green-function-prices-the-entire-circle-action-and-yields-a-physical-negative-stress-direction.md)。
+- [四真实足使保直径鞍体双偏置的边界reach严格小于.476](<results/R940-four-physical-sites-force-the-full-diameter-preserving-saddle-closing-below-radius-476.md>) e92f991d。
