@@ -15,10 +15,10 @@
     "scripts/canonical_ring_metric.py": "ee7251b16f882ab7158af7c1ecf0670c63215eea",
     "scripts/capsule_geometry.py": "a679f066320af8b4a4ce50a5f086a75be5790fdb",
     "scripts/canonical_physical_base.py": "164db0bef5193ce9c89dd072e7d153349c4f1657",
-    "scripts/hard_locked_radial.py": "117546fe7e947d62c8be76385a6db609c8bee423",
+    "scripts/hard_locked_radial.py": "02640c79d3243232d4fda0e2658fbb3fd13652a3",
     "scripts/released_spindle_caps.py": "89466d5dc8ea03274e9964cd2e014cf0484a2ace",
     "scripts/released_darboux_caps.py": "5a9cde6339796ce97cb7e35382ced080046a5243",
-    "scripts/free_hard_modulus.py": "6c1446cfca4ae86ff82a5ba4563d2226d66fe356",
+    "scripts/free_hard_modulus.py": "f8b4d6d47191723a6d8a240cec49fedeaf2b3bd6",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
     "scripts/open_polar_kernel.py": "57900ed7dc9b782a0d094f467557c39673a2a98e",
     "scripts/polar_joint_base.py": "8b06778f4524967bc3b20417bb37408f339ba398",
@@ -244,5 +244,17 @@
     "prior_completed_audits_not_repeated": true
   },
   "minimum_retained_metric_sites": 13929,
-  "minimum_retained_geometry_sites": 8949
+  "minimum_retained_geometry_sites": 8949,
+  "radial_snapshot_round_trip": {
+    "failed_native_run": 47963523611,
+    "job": 147131613432,
+    "failed_before_any_new_cone": true,
+    "artifact_id": 16124623087,
+    "artifact_bytes": 1280,
+    "artifact_sha256": "e0dcc4efd5fea5452bc134d546e93072e0c788b5864d962d97a3e6c8c1513131",
+    "reader_roundoff_gate": "4 * binary64 eps * max(1, abs(eta0), abs(eta1))",
+    "restoration": "Assign declared endpoints only within the serialization bound; keep the original full parent metric reconstruction and all geometry gates unchanged. Future snapshots assign the exact same endpoint floats to the repeated clamped knots.",
+    "reader_blob": "02640c79d3243232d4fda0e2658fbb3fd13652a3",
+    "writer_blob": "f8b4d6d47191723a6d8a240cec49fedeaf2b3bd6"
+  }
 }
