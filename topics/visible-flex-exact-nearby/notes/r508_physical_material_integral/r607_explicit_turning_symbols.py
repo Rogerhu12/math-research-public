@@ -2,6 +2,7 @@
 import hashlib
 import json
 import math
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -78,7 +79,8 @@ def main(data,notes):
     fname=out/'explicit-root-input.json'
     fname.write_text(json.dumps(dict(eta='0.0000000000008449',items=items,spaces=spaces)))
     print('R607_PHYSICAL_GERM',json.dumps(spaces),flush=True)
-    subprocess.run([sys.executable,str(notes/'2026-12-07-e68bc6c3-R556-bounded-turning-data.py'),str(meta.parent),str(out/'slices.json')],check=True)
+    boxes=runpy.run_path(str(notes/'2026-12-07-e68bc6c3-R556-bounded-turning-data.py'))['boxes']
+    (out/'slices.json').write_text(json.dumps(boxes(meta,jets)))
     subprocess.run(['node','--max-old-space-size=2900','--input-type=module','-e',OBSERVER,str(notes),str(out/'slices.json'),str(fname)],check=True)
 
 OBSERVER = r"""
