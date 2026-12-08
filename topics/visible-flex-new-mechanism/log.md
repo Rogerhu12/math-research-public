@@ -293,3 +293,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 18:03 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48125023044量第二真焦半径>.9529522828仍大于D/10；保160814过盒，以D/10+1e−7续全部851余盒并一次收全真坏点。新增唯一剩余覆盖workflow，未改实物/必需比例。
 
 - 2026-12-08 18:05 UTC　[短真肩后整个凸径帽的镜经线差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已严格封闭：任径规，真实.43肩加≤.02过渡、三实镜及题设厚度给强弱极距至少差.2907。物理全盘实55步使log1.800→.449但Kmin−.3576，故仅保作新混K整盘起点；三区域允许负曲率的根19不在该排除类。
+
+- 2026-12-08 18:09 UTC，C / A5真21全XYZ节点48119597923在118相有限谱峰.171079→.157494。B1改用实际非共形对称空间仿射48124909562，独测末周期偏差1095→50.22ppm，16个异时中点仍1015.56ppm；新图形承厚与宏，未过同度量。

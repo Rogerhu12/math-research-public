@@ -46,3 +46,11 @@ $$
  \gamma_t=\max\{1,\sigma_{\max}(A_t)/\sigma_{\min}(A_t)^2,1/\sigma_{\min}(A_t)\}
 $$
 keeps the reach lower bound of every B1 phase. In the two-point reach formula, the chord grows by at least $\sigma_{\min}$ and distance to the transported tangent plane grows by at most $\sigma_{\max}$. The terminal marked chord and image diameter do not shrink, preserving the previously proved terminal lower bounds; the initial diameter is unchanged. Further constraints on the new physical shape are needed to match the two periods, the area and the full conformal density. This theorem concerns the original B1 endpoint conformal classes. It leaves such physically changed movies open.
+
+## First actual spatially nonconformal continuation
+
+The two period responses of a symmetric infinitesimal ambient affinity $B$ are evaluated with the two harmonic trial gradients $w_i$ in the world tangent plane. For the exact minimizing forms, the envelope derivative is
+$$
+ \dot H_{ij}=\int [(\operatorname{tr}B - n^T B n)w_i\cdot w_j-2 w_i\cdot B w_j]dA.
+$$
+Five trace-free symmetric world directions control two marked conformal parameters. The full two-coordinate response passed a centered physical derivative comparison with absolute error $2.29\times10^{-10}$. Across the 17 solved physical phases the smaller measured response singular value was at least .0161619. At the terminal phase the independently measured normalized period deviation fell from .00109547 to .000050222. On 16 intervening phases its maximum was still .001015564. The new actual physical family uses linearly interpolated symmetric log-affinities and the preceding continuous geometric multiplier. The largest multiplier at the solved phases was 1.07826635, so its area must be recomputed before any common metric claim. The positive geometry and displacement inequalities follow for the entire interpolated family by the singular-value argument, irrespective of the finite period accuracy. Native 48124909562, job 147685212276, artifact 16197153806, 5900 B, SHA-256 `5acb2e028249d7392d49c6603a79748fc6c065ca98559138f7e6127cfd715eaf`. [Physical source](../scripts/r940_move_the_actual_continuously_thick_torus_outside_its_endpoint_conformal_classes_by_the_two_marked_period_stresses_of_a_world_affinity.py).
