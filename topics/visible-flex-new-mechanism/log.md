@@ -442,3 +442,5 @@
 - Native 48040551000 resolved the entire initial normal-foot product and all 47 first-contact products. The cropped rational torus now has complete reach ≥.9482 and positive macro margin. The common tensor remains obstructed. [Full result](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
 
 - 2026-12-08 10:37 UTC，全局B。48037108389返回同一物四真步达18；48037206563在14父的独立曲域站测到负焦余。两项回执及后续单物复核入口见[正文](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。
+
+- 2026-12-08 10:40 UTC，全局B。第14物两曲域应力已由48041178244/J147390595590实核，见[导数与注册范围](results/R940-the-curved-closed-Green-load-at-the-fourteenth-physical-sphere-passes-two-independent-deformation-checks.md)。
