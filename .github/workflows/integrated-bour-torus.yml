@@ -46,17 +46,21 @@ jobs:
           from pathlib import Path
           import hashlib,json,os,subprocess,zipfile
           c=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
-          if 'previous' in c:
-              i,digest=c['previous']
+          refs=([c['previous']] if 'previous' in c else [])+c.get('additional_previous',[])
+          for ix,(i,digest) in enumerate(refs):
               api='https://api.github.com/repos/'+os.environ['REPOSITORY_NAME']+'/actions/artifacts/'+str(i)+'/zip'
-              cmd=['curl','-fsSL','--retry','2','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],api,'-o','saved.zip']
+              archive=Path('saved.zip' if ix==0 else f'saved-{ix}.zip')
+              cmd=['curl','-fsSL','--retry','2','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],api,'-o',str(archive)]
               subprocess.run(cmd,check=True)
-              data=Path('saved.zip').read_bytes(); assert hashlib.sha256(data).hexdigest()==digest
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==digest
               dest=Path('runset/previous');dest.mkdir(exist_ok=True)
-              with zipfile.ZipFile('saved.zip') as z:
+              with zipfile.ZipFile(archive) as z:
                   for name in z.namelist():
                       if name.endswith(('.json','.npz','.npy')):
-                          (dest/Path(name).name).write_bytes(z.read(name))
+                          p=dest/Path(name).name
+                          data=z.read(name)
+                          if p.exists() and p.read_bytes()!=data:raise RuntimeError('conflicting physical source: '+name)
+                          p.write_bytes(data)
           PY
       - name: Evaluate actual closed physical fields
         run: |
