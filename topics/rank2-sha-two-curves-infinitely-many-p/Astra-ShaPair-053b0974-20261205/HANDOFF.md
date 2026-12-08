@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追指定原CM点和真Weil单位；literature追带真实p标的Siegel单位及原E Hecke分量；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）；接读#84/#86。[完整结果索引](results.md)，[截至72的全文交接](notes/handoff-through-the-global-gaussian-presentation-20261208.md)递归保全部来源和历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追指定原CM点和真Weil单位；literature追带真实p标的Siegel单位及原E Hecke分量；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）、7516557027（73–76）；接读#84/#86。[完整结果索引](results.md)，[截至72的全文交接](notes/handoff-through-the-global-gaussian-presentation-20261208.md)递归保全部来源和历史同步。
 
 ## 文献核查与来源
 
@@ -32,7 +32,10 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。 提交 177dd82ac9c0c1bbe6dbaff46273481ba24e627c。
 
-第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。 本提交。
+第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。 提交 c8a70d79820ef51abaa75ea92d96f910a564aa43。
+
+
+第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。 本提交。
 
 ## 当前研究与缺口
 

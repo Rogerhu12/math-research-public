@@ -91,3 +91,9 @@
 第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。
 
 [完整证明](results/R57-seventy-sixth-supplement-a-multiplicative-descent-for-the-two-original-angles-over-the-full-division-field.md)。
+
+## R57.77
+
+第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。
+
+[完整证明](results/R57-seventy-seventh-supplement-rational-robert-probes-on-both-gaussian-axes-and-two-simultaneous-mordell-weil-bases.md)。

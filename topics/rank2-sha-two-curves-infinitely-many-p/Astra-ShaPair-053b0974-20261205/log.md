@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 12:12:15 UTC：登记76原cell全局H90与两真实边界；native离线，API lease无force。
-- 第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。
-- 75的可选统一精度注记补具名R189原定理链接；主体不依该注记。
-- 两目标未完成，继续真正原单辅助类的非零与同一native分母预算。
+- 2026-12-08 12:30:53 UTC：登记77同q两Gaussian方向及两原MW基的共同读取；API lease无force。
+- 第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。
+- 311倍数−312与共轭倍数ρ^(−1)都只用于原中心O；任意平移中心有不同公式。
+- 两目标未完成，继续原单/双辅助类的非消失与同一native分母净预算。
