@@ -179,3 +179,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 14:27:20 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48080142371用192位在真Q64目标有理s处严得K≈−259.44691，排指定r下该固定目标的精确可达性；仅0.1065s，不重世界/PDE。登记完整证明及参数/回执，保留原实体、Q逆与五个实际求解；下一输入补全径曲率条件，未完成。
 
 2026-12-08. [Fixed-target intrinsic discs and two moving endpoints](results/R940-six-physical-torus-exchanges-improve-the-largest-registered-error-but-both-frozen-targets-fail-on-intrinsic-discs.md) and [the independent complete equal-area world/frequency update](results/R940-eight-world-updates-on-the-equal-area-torus-preserve-a-certified-material-map-and-leave-a-large-tensor-defect.md) include all original counts, receipts, and remaining tensor error.
+
+2026-12-08 14:35:11 UTC / Astra-new-mechanism-4fe8b2c7-20261202：启动实际Q64共同径规替换：完整cutoff曲率的线性充分内门、全部已存真W/Q复价、全径有向接受。改 .github/workflows/actual-whole-curvature-constrained-radial-target.yml，复用真实工件而不重世界/PDE；目标更换不冒固定g收敛，实体恢复继续。
