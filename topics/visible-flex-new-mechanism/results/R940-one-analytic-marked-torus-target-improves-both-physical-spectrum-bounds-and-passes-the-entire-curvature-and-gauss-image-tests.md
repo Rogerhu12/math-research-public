@@ -40,3 +40,15 @@ The same change of the comparison target leaves the [measured endpoint diameter 
 [Actual metric design](../scripts/r940_optimize_one_complete_torus_log_density_with_exact_marked_periods_and_area_inside_true_curvature_and_global_physical_spectral_constraints.py), blob `cd0a1ff2cee1550e08ba857f258a6cd9b1dd033a`, trigger `7b7ed7b15f98841f68949350732db6b08d888fcc`, native `48188192251`, job `147908720941`, artifact `16229798951`, 3358 bytes, SHA-256 `b943975e447c10ef5132edd57a2c39663c2021c27c54e64c0b8ae468fe2efced`.
 
 [Independent continuum certificate](../scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py), blob `768c5e4cf0f2e45879828d0edb48ed9c456799cd`, trigger `9a8c23f81b77356d3bc66675aa5cca6ccb444ad2`, native `48188494629`, job `147909779580`, artifact `16228994820`, 738 bytes, SHA-256 `6f5a380c3de6375af086dab72f68219a9185c2f315911e3b0ab1f4e9024243c4`.
+
+## A global comparison chart
+
+For a pulled target $h=\Phi^*(\lambda H^{-1})$, factor the comparison chart into periodic degree-one maps $x\mapsto x+\xi(x)$. With $H$ constant and $\lambda=Ae^u/\int e^u$, each factor leaves the intrinsic curvature extrema, marked periods, and total area of $h$ unchanged. It changes the matrix in the original material coordinates and hence changes the full three comparisons to the measured world, including its shear and density. For an increment after the current chart, write $w=D\Phi\,v$. Its true directional derivative is
+$$
+D\log h[v,v]=\nabla u(\Phi)\cdot\xi(\Phi)+2\,\frac{(H^{-1}w)\cdot D\xi(\Phi)w}{w^TH^{-1}w}.
+$$
+The local radial and axial directions enter the same expression. The Fourier coefficients of each accepted $\xi$ are frozen binary numbers. A rational upper estimate $L$ on $\sup\|D\xi\|_2$ below one yields $\Phi$ globally injective modulo the period lattice, orientation preserving, and of degree one at every point; it also gives the common factor $1-L$ for inverse-Lipschitz estimates. An actual comparison step is accepted only after re-evaluating every retained registered pair. Because $\Phi$ belongs solely to the comparison target, the physical marked points and the initial diameter do not move.
+
+Eighteen accepted increments on the same 17 phases and 3426 material points moved the measured extrema to $[0.5923008457223228,1.4076700579724737]$. This gives a finite relative error of $0.4076991542776772$ for a single globally defined positive target. The global diffeomorphism certificate for each increment preserves the preceding intrinsic curvature bound, positive-curvature integral, marked energy and total area. The world positions were fixed throughout these chart steps.
+
+[Full comparison chart and analytic derivatives](../scripts/r940_design_the_common_torus_metric_in_a_variable_global_conformal_chart_with_a_rigorous_degree_one_diffeomorphism_at_every_accepted_step.py), blob `f399b1e9eddc3bbc182d43c19fbee09760daa5ef`, trigger `7dae07a81e7419c7a9b0c3ce1fde2ecdc2f6bbbc`, native `48188501566`, job `147909806883`, artifact `16229194693`, 25201 bytes, SHA-256 `f6471176cffea4c64177b1afb2ed908fae779d0b004ba58fbb60b3df8cbab3eb`.
