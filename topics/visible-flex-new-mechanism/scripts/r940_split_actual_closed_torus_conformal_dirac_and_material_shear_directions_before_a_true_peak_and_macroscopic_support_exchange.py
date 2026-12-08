@@ -152,10 +152,11 @@ def add_spatial_stress(W,L,B,basis,D):
 def literal_support(W,H,max_sites=560):
     Z=np.linalg.inv(np.linalg.cholesky(H));T=Z[None]@W[:,:,1:3]
     e,V=np.linalg.eigh(T@T.swapaxes(-1,-2));g=np.log(e);nt,n=g.shape[:2]
-    ids=set(np.argpartition(abs(g).ravel(),-max_sites)[-max_sites:].tolist())
+    m=min(max_sites,g.size)
+    ids=set(np.argpartition(abs(g).ravel(),-m)[-m:].tolist())
     for t in range(nt):
         for k,sg in ((0,-1),(1,1)):
-            a=np.argpartition(sg*g[t,:,k],-6)[-6:];ids.update(((t*n+a)*2+k).tolist())
+            nlocal=min(n,6);a=np.argpartition(sg*g[t,:,k],-nlocal)[-nlocal:];ids.update(((t*n+a)*2+k).tolist())
     h,p,c=np.unravel_index(sorted(ids),g.shape)
     v=V[h,p,:,c];a=np.einsum('pi,pij->pj',v,Z[p])
     y=np.einsum('pi,pid->pd',a,W[h,p,1:3])
