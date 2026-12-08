@@ -8,6 +8,9 @@
 
 ## 新增结论与近期真实计算
 
+- [第十九完整精确闭腰及原函数前三阶包络](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)：1637段/0余，保留四个实际角参数，以精确积分和双反射闭合；焦余>.00352846、正流支撑>.09263889。中央样条不变，剩余外环48114461938正接同一精确Γ。
+- [四次真实标量流几何恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)：48075663620，1437590有限足V降至2.681e−15、0新joint；末Gram.146601，旧ρ已退，保真实末场与其独立Q64身份。
+
 - [处方面积环面20真联步后157相几何门通过，固定度量相对谱峰.1591033](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
 
 - [固定处方面积环面全部非零同伦圈真长>5.97000939、显式代表<6.25507529，工作厚度的Fenchel必要门严过](results/R940-all-essential-loops-of-the-fixed-prescribed-area-torus-meet-the-rolling-radius-length-threshold-and-one-actual-loop-bounds-its-systole-above.md)。
@@ -285,7 +288,7 @@
 
 - 第20真物新冻结g在8213有向盒满足整纬圈和长度6.20实弱座Codazzi窗，|K|<.296288，半面积104.6452–104.7461。两网四密度范数.115313/.283758/.110096/.236749；已证门不推出该g可实现。[整径证明、真实参数与圆柱延长](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)。
 
-- **已证明（实际19步完整Cartesian核）**：[两号焦矩阵、单正定流支撑与点球的连续覆盖](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)，|q|≤.9两帽12192叶/0余；同份新ρ由独立严格K见证排除，外环与腰仍欠。
+- **已证明（实际19步完整Cartesian核）**：[两号焦矩阵、单正定流支撑与点球的连续覆盖](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)，|q|≤.9两帽12192叶/0余；同份新ρ由独立严格K见证排除；精确闭腰现已另证，外环仍欠。
 
 - 真R300圆弧的C²质量坐标Cauchy唯一性已严排第20物上新选的a(t)：ℓ=.003761时端波只达.08073，强迫径曲率−3.4081577，故reach<.293414，硬弦须>.61998。此目标虽过任意正BV角权的Codazzi侧门，仍不能作精确g；C¹,¹极限量词另欠。[证明和原生回执](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)。原已跑20→27个物步，最后d9.352901、半面积104.69325/104.71948，保新实体另选已付负肩的目标。
 
