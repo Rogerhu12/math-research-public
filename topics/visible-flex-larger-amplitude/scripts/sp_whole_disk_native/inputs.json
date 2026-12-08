@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "repo": "Rogerhu12/math-research-public",
+  "source": "topics/visible-flex-larger-amplitude/computations/reverse_6b811939",
+  "packs": [
+    {
+      "bytes": 68998,
+      "sha256": "d255cfe3b756d6feac7af41479fdfb253d2bf8c9690fb74e6c66cefc50372b0c",
+      "oid": "d38f749c59ad4c537654434b374094a19f1e4177"
+    },
+    {
+      "bytes": 56668,
+      "sha256": "04552d509c2c3f0ec825474f90286be221bb035732f49621479551eefa424a8b",
+      "oid": "0df4aae4369981458235fe7f2a0da2442afcc62b"
+    },
+    {
+      "bytes": 43728,
+      "sha256": "23cdff59fa7d7b6a4920c20a219b9ab5f2b5ae23b112467fe4a8b9dad2f7beeb",
+      "oid": "5b0eef3a61d88c292b146d200d50994e9103df1e"
+    },
+    {
+      "bytes": 67039,
+      "sha256": "675d760fa030a4f489a2de4f5a913b3e71c41f89ea3bcb0c04a68fd2c0ecd098",
+      "oid": "38c0cd10dec39cd24abd8d300b906d59fac67c1a"
+    },
+    {
+      "bytes": 39232,
+      "sha256": "ca82c9b1b78426c8ed6b1db24a970a8e76ec2a7ae24a91288c8da0de1c2dd072",
+      "oid": "178cf32c34c675da209fd007404f59cb396a8d6c"
+    },
+    {
+      "bytes": 60085,
+      "sha256": "e5cbfd40146c02184bdabac50421c9d75050bd4d7d07335ee8042cbaa71e1ed3",
+      "oid": "6cc2a00cccba059e6d3a1e3c1481c9822e77b1fd"
+    },
+    {
+      "bytes": 33976,
+      "sha256": "b3feb53b70e09bf339323698d39feb968ab8880311ff1ab4b5ff60ea66dcea41",
+      "oid": "7770bbe738ac0cf3b9857ba9dd183c0c3d5a0cf2"
+    }
+  ],
+  "entries": [
+    "c2_tangent_fullcap_guard.js",
+    "c2_tangent_mirror_complement.js",
+    "c2_tangent_even_band_continuation.js"
+  ],
+  "modules": [
+    {
+      "file": "c2_cap_tangent_common_rings.js",
+      "pack": 5,
+      "bytes": 7489,
+      "sha256": "806a1206251254e070baf5d2a34f527f943e72521dd82ac521f828d1ff9c7170",
+      "oid": "52130c62055f590f00a18fa3ed5d524cc088c297"
+    },
+    {
+      "file": "c2_cap_tangent_fermi.js",
+      "pack": 4,
+      "bytes": 4526,
+      "sha256": "f1e62ba1d73cbb317363c56746c2c44117f67de1028aa5f8480dc3f08579624d",
+      "oid": "87e7860739525a6afb7ed7fa82b3c54a2b59339b"
+    },
+    {
+      "file": "c2_cap_tangent_field.js",
+      "pack": 3,
+      "bytes": 7469,
+      "sha256": "b739791086b478496c73e5514850b4ac9c674f2edd191fcebac18a931519c5a3",
+      "oid": "d39fd8b9ef30381ab116ab2621c3df495d6b6ca3"
+    },
+    {
+      "file": "c2_cap_tangent_front_audit.js",
+      "pack": 3,
+      "bytes": 2904,
+      "sha256": "247f1d61a41b367501dbddef04743c42df84ccf14aa3c7b8e6a679a6b51030ed",
+      "oid": "4e438a2504f33265940e7eece4ea78ffb3874722"
+    },
+    {
+      "file": "c2_exact_caps_r1436_arc_world.js",
+      "pack": 1,
+      "bytes": 5880,
+      "sha256": "28422b003279979e4cd54f8266189295a31a2fc510a63fc314fe59949b1f5279",
+      "oid": "5ceff44e764de488a6c479a29a32545205c8927a"
+    },
+    {
+      "file": "c2_exact_caps_r1436_axis_movie.js",
+      "pack": 1,
+      "bytes": 4205,
+      "sha256": "5d403293b3214b143aaa6b817d0427ef95d01a91d4299b9a6e71a56e704075a1",
+      "oid": "76157b29e0b171a58ffb07eb018371e8dd4727ea"
+    },
+    {
+      "file": "c2_exact_caps_r1436_clock_fit.js",
+      "pack": 2,
+      "bytes": 6550,
+      "sha256": "fa8736f24ba66ba29b34c688e5b7febb1306dfe4f36bbd647c47b168d3325d32",
+      "oid": "8dcf521eda7aea5c90664231b5852cd38cd32a40"
+    },
+    {
+      "file": "c2_exact_caps_r1436_clock_jets.js",
+      "pack": 1,
+      "bytes": 2459,
+      "sha256": "1d5e903eb73895b44295bcacefd43db00ca2e1c70cdda4524ecc745e3831004c",
+      "oid": "5a32ba57f5f103a77f4c4ea716d577d68fde782d"
+    },
+    {
+      "file": "c2_exact_caps_r1436_donor.js",
+      "pack": 1,
+      "bytes": 1987,
+      "sha256": "9d23d153ca1514372c2af1b5534eab9a47f69ce1887c617661c7781b3183875d",
+      "oid": "3f47a390ee96e97407a7fe3060b5b9349e2c2679"
+    },
+    {
+      "file": "c2_exact_caps_r1436_meridians.js",
+      "pack": 1,
+      "bytes": 4145,
+      "sha256": "d1fd4b74e4e0b9335615d7fe5893f61ea0e37649ca72c4fda926e97f418b49e5",
+      "oid": "c05a1eee6cf7827402f3301bfc1e62b72341da25"
+    },
+    {
+      "file": "c2_exact_caps_r1436_unit_bridge.js",
+      "pack": 1,
+      "bytes": 4855,
+      "sha256": "8ef52294b392b144b3e3673300f7800bd8715c79eecd36d8aa640f5233aef60b",
+      "oid": "41746e78cb366811522985a0d9e9be5e850b48df"
+    },
+    {
+      "file": "c2_piecewise_positive_spin.js",
+      "pack": 5,
+      "bytes": 4978,
+      "sha256": "b3378175f2404ab0d84e336be89cf1155e67bcbc97750f5e0cb5f1d1cd448b2c",
+      "oid": "f811bbe3d92fc24577c3871a5d4a01006e80609e"
+    },
+    {
+      "file": "c2_polarized_full_kernel.js",
+      "pack": "main",
+      "bytes": 4766,
+      "sha256": "d7522043936f53c2e61e0e1748449a5b9216bfee680ed8048488e4ce894ab455",
+      "oid": "6f0e0dc7b4c624406ae1c4b09de80beda2a94438"
+    },
+    {
+      "file": "c2_polarized_linear.js",
+      "pack": "main",
+      "bytes": 5365,
+      "sha256": "db91037d47f52ca5bfb5f3778542ddccbf3d306ded4452376f7c9bd98ca2e8d1",
+      "oid": "777b2f4f88085e0e5b65d4171ce4013c6ab8bc3f"
+    },
+    {
+      "file": "c2_polarized_signed_axis.js",
+      "pack": "main",
+      "bytes": 5852,
+      "sha256": "cc42ff9c63130a5676493baba430429d4540baf1f35982090bc3d108d23f9292",
+      "oid": "ba63f2c88f5bc7879a224a5dac0e72863be39bb0"
+    },
+    {
+      "file": "c2_tangent_all_eight_marks.js",
+      "pack": 6,
+      "bytes": 1430,
+      "sha256": "76bd1204ee4c12cb10c0ef87a45398df507a8f257a5d9b35742346c9380720ea",
+      "oid": "7037b76297af1677b48a341936182f92a2d4ceb1"
+    },
+    {
+      "file": "c2_tangent_connected_mirror.js",
+      "pack": 6,
+      "bytes": 3653,
+      "sha256": "a6d8a27ab4467f97804cd407288a8945a8a453879715f63dca07240bc249c9f7",
+      "oid": "e3fa353ce57377d67bbc4bf7fb57bbae25a8d58b"
+    },
+    {
+      "file": "c2_tangent_cubic_branch.js",
+      "pack": 4,
+      "bytes": 1897,
+      "sha256": "445a088dc499eb8c06701ed81eaec93e415ce15e6fed8cfe3c3d633b01a44372",
+      "oid": "cec697e031f1cc94f43792c2e04aa4520303ee10"
+    },
+    {
+      "file": "c2_tangent_cubic_corrected.js",
+      "pack": 4,
+      "bytes": 2221,
+      "sha256": "8c06fc394801effcf314a8290859452d64f23b78cd36aeef0eecfbd5565607d5",
+      "oid": "98fff56a0e732ef61a0af159acee3ce4defa985b"
+    },
+    {
+      "file": "c2_tangent_cubic_cost.js",
+      "pack": 4,
+      "bytes": 1800,
+      "sha256": "f1e79bee466d08e71403af5dfe68c443a67ad4eb45f7c453c8e6e26f37b5923e",
+      "oid": "f77ba6f6a7820111d77c7f87b6056e210e04f5b1"
+    },
+    {
+      "file": "c2_tangent_entire_density.js",
+      "pack": 6,
+      "bytes": 1375,
+      "sha256": "31e61e6b1c03a963befdbbff9a49eb699284acd02fc42f54a2340601814a3ee6",
+      "oid": "0a23e51820a593bbc5b3d47ca6e0766137797656"
+    },
+    {
+      "file": "c2_tangent_entire_positive.js",
+      "pack": 5,
+      "bytes": 5337,
+      "sha256": "d026a423938efbfa521ea666208d3729e0af9fc7bf9b068a3a8bc83ed3b2dc4d",
+      "oid": "f73d21729dab03c306171db3a25e9338b7dd1524"
+    },
+    {
+      "file": "c2_tangent_even_band_continuation.js",
+      "pack": 6,
+      "bytes": 1447,
+      "sha256": "ce1c532db9596271893388401a3d8cefc9f5e96fd47ce5fc8ed00096aab05aca",
+      "oid": "94088fe31512a31771531ba4b99af1daccc8ef82"
+    },
+    {
+      "file": "c2_tangent_even_band_screen.js",
+      "pack": 6,
+      "bytes": 2295,
+      "sha256": "8009767c8da4a4930443cba6c8b3a4a2ac2041f2b516ad12e4a917335e571929",
+      "oid": "f976ff1378a411daf37c6664e65888a93eb6d730"
+    },
+    {
+      "file": "c2_tangent_even_signed_band.js",
+      "pack": 6,
+      "bytes": 748,
+      "sha256": "a14d0830f98f907102004f8d2a24c99cf049b265e4b75c9df655e0a86cdd06d1",
+      "oid": "5ac4e62564bab7a3d1d25e7a75810116b281e842"
+    },
+    {
+      "file": "c2_tangent_fejer_waist.js",
+      "pack": 5,
+      "bytes": 1859,
+      "sha256": "b4653dacb8fd37861af0506614236073e4844b5ee6a47e792d0fc16cadb2840b",
+      "oid": "9a5b50e763038fbc7ef0d01ae1119d881be9f594"
+    },
+    {
+      "file": "c2_tangent_fullcap_guard.js",
+      "pack": 6,
+      "bytes": 2965,
+      "sha256": "75a0d48443dda551691210b8f16c34a4dbf061a2ed50ef0f5a3ea4efcbdaad9f",
+      "oid": "f14b8063a96b55059d24e2457e3bb3217cdf09fb"
+    },
+    {
+      "file": "c2_tangent_impedance_full.js",
+      "pack": 6,
+      "bytes": 1544,
+      "sha256": "e372ba29e33bbe3fc606f91ca57d8e8411360385bf37e092fecd237ea576a24e",
+      "oid": "a436b555bdc4059f3593b9867d419a7badd3fd71"
+    },
+    {
+      "file": "c2_tangent_joint_waist_disk.js",
+      "pack": 5,
+      "bytes": 3779,
+      "sha256": "5db19721e810f87238b04ea74371f1a59bd5ce8024803670ea691a59773e1526",
+      "oid": "5436d6bd78609ee246d736b3cdb94db96bf949ff"
+    },
+    {
+      "file": "c2_tangent_meridian.js",
+      "pack": 6,
+      "bytes": 1902,
+      "sha256": "d28b901a27226d8837ede1a168d44608276f31c47bb83688246f0631242d27cb",
+      "oid": "f8d4ede368e6ee6b0817c8afe0439bb55fa3d6da"
+    },
+    {
+      "file": "c2_tangent_mirror_complement.js",
+      "pack": 6,
+      "bytes": 2380,
+      "sha256": "266aeada89086311be79a977c07d46c58b72a8fed9a97dc564791636f93dbeb1",
+      "oid": "99bee1af405a689f42d79ea41249826b27ccbb43"
+    },
+    {
+      "file": "c2_tangent_physical_return.js",
+      "pack": 3,
+      "bytes": 2923,
+      "sha256": "10d5444ea36a2201d6aee4a1808786d23b754eb14566169bbb0676d724c7f88e",
+      "oid": "ef221092ef64a58f5d66fa401d12c426fd09ddff"
+    },
+    {
+      "file": "c2_tangent_real_cap_return.js",
+      "pack": 4,
+      "bytes": 2181,
+      "sha256": "a9a343d14dd0cf1333538834486f89966de580e770145354c4c27a5e0ac899ad",
+      "oid": "7387e4fdec7b1c55170eca664e1dbf666b342bf3"
+    },
+    {
+      "file": "c2_tangent_real_positive_cap.js",
+      "pack": 4,
+      "bytes": 3993,
+      "sha256": "6ac6984e4d2200debf048e17f0c19189732416e3658d14a59a6b7127cf48f924",
+      "oid": "b4f4c15926fbcb91a7dbc85531c73eb599a82197"
+    },
+    {
+      "file": "c2_tangent_reverse_whole_waist.js",
+      "pack": 6,
+      "bytes": 3260,
+      "sha256": "64f40ebf33625136eefffe92ec3451b01de78294f00601874c3214325cc4cbe5",
+      "oid": "25c4e04c8ea0ce8cd741636529d383e05cd0e1ed"
+    },
+    {
+      "file": "c2_tangent_robin.js",
+      "pack": 3,
+      "bytes": 2486,
+      "sha256": "5aac111e4946205d1fbf41a57279f0a008e29147f0c3131f98a996617a5fed46",
+      "oid": "94735a9e8619013bde2a4322524ceac0f66beaef"
+    },
+    {
+      "file": "c2_tangent_second_transfer.js",
+      "pack": 4,
+      "bytes": 2488,
+      "sha256": "d7ccea505e5eb7550ff2d6831c3e2f089659bae506f8c596274e9c5028c4417d",
+      "oid": "1ebf51378c067cd3ae22a515ea77c900a10d89bd"
+    },
+    {
+      "file": "c2_tangent_strong_shoulder_design.js",
+      "pack": 5,
+      "bytes": 2027,
+      "sha256": "504e0b3b4a6288f131415d82268859d6e4fe03dbbdc6142f82c4e59355446e03",
+      "oid": "273abb8d8ce8f2e15137190691b38717b403a20c"
+    },
+    {
+      "file": "c2_tangent_waist_gc.js",
+      "pack": 6,
+      "bytes": 3486,
+      "sha256": "1205a8fc4b7a042fc84e1ebc7468e8080636d89a0be77baea88a4d7611bf488e",
+      "oid": "48c4f593bfca8465537b13b22b93f77ce645c726"
+    },
+    {
+      "file": "c2_tangent_whole_cubic.js",
+      "pack": 4,
+      "bytes": 3692,
+      "sha256": "414184bf4918824766c89357b92bcd56078a1b55b92d3210af12af0caf169c9c",
+      "oid": "6a4c8e1f44696690eb8bf35995e070bd72b3aa99"
+    },
+    {
+      "file": "c2_tangent_whole_rim_fit.js",
+      "pack": 5,
+      "bytes": 3134,
+      "sha256": "d29d03e3d34efb4423f2cf191a8e3e2318a92467288c2e26e4867fd4f0d1d02f",
+      "oid": "c27eff82db41e736672d01c3667c5850534e0558"
+    },
+    {
+      "file": "c3_active.js",
+      "pack": "main",
+      "bytes": 11105,
+      "sha256": "fc7c6ef2737608245ee12f4e2a21999ee69e38ad17fa9a09279f4f3a131ca9d0",
+      "oid": "bff5283fb44555e6b54cc9dbe0ef9f27e67e8767"
+    },
+    {
+      "file": "c3_active_cold.js",
+      "pack": "main",
+      "bytes": 2822,
+      "sha256": "a76a4d848256c85b703eae186c4bba3d74886c6384272882cf508c8801c0457c",
+      "oid": "d8a0738f5aaef8a458e1aa08f07d273e033d2134"
+    },
+    {
+      "file": "c3_transfer.js",
+      "pack": "main",
+      "bytes": 4099,
+      "sha256": "f591310a867480f772dbdf7dcb4208569001b16fc706f284cedd465de5eb05d6",
+      "oid": "4009f0c01b76eb5266c43386dd7d099ec5983952"
+    },
+    {
+      "file": "centered_minkowski_cap.js",
+      "pack": 0,
+      "bytes": 3545,
+      "sha256": "cb9188a9fb8a271e9679051391ed91ccd89c1ebfe7d687103bb3afa3e49af569",
+      "oid": "8605a80011b57b2a30a4bee4b47b2dff6df42954"
+    },
+    {
+      "file": "circle_front/explicit_flexible_cap.js",
+      "pack": "main",
+      "bytes": 3548,
+      "sha256": "96b5918f704706b95ef867073f5ed00437b27a89dd457d04468464f1b4697c70",
+      "oid": "c5fb0a0fb7fa089783117d55f21fb9fd248020dc"
+    },
+    {
+      "file": "common_minkowski_metric.js",
+      "pack": 0,
+      "bytes": 2123,
+      "sha256": "49dccd2b8c30082fece1778b3de8029ecc5abc0e5ea8a54e79123d958da2f80a",
+      "oid": "65af7c67b4581aff57a1a1ab0704b7561557a353"
+    },
+    {
+      "file": "minkowski_fermi.js",
+      "pack": 0,
+      "bytes": 4063,
+      "sha256": "1777325a6a1260130bbc7bedc87695108898287dc9df03f4a1f6051ff68de4f6",
+      "oid": "4cd505e22dffcbed5e5db08232bdb1014455c86e"
+    },
+    {
+      "file": "quadcheck.js",
+      "pack": "main",
+      "bytes": 3246,
+      "sha256": "5a29a6ca2c26d6ea392a1e51d48f4ef17aba39eec64bf826429e56cc934ffc2c",
+      "oid": "fca47a4a0b9cafcedbe35f425eba1bc361105a5e"
+    },
+    {
+      "file": "quadfast.js",
+      "pack": "main",
+      "bytes": 3767,
+      "sha256": "bc83fbe2bfea9168e00674cb9753bbf0fa6e70ea270376130dc9246fc592fc9f",
+      "oid": "45ef688b28014ad2d2b8d484c2b5676602a803f1"
+    },
+    {
+      "file": "r389_cap_tangent.js",
+      "pack": "main",
+      "bytes": 9466,
+      "sha256": "cb4441ede7ff3419568006b11d62ca12a0a254d9253354d0aed89920d7b653cf",
+      "oid": "80128e99cedd93f604fdf86e5c69ccd5ab56b903"
+    },
+    {
+      "file": "r389_receiver_core.js",
+      "pack": "main",
+      "bytes": 2742,
+      "sha256": "d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523",
+      "oid": "355ca08255b835eff922e124cfc0f035774772ef"
+    }
+  ],
+  "requires": 155,
+  "builtin": []
+}
