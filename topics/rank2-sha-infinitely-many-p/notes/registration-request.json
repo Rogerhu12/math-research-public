@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "7faa206f9b4246687a9c335054cc599bfd121da0",
+  "reviewed_commit": "cc51532f627d00d45d581f2aad774f1e37eaee7e",
   "entries": [
     {
-      "number": 1416,
-      "source": "notes/2026-12-08-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md",
-      "source_blob": "aea2485d3d183701ec68310e99baf5705a6855a2",
-      "result": "results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md",
-      "title": "相反wild层的无变动分母原乘积与完整SU2邻点加权整数",
-      "summary": "配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。"
+      "number": 1417,
+      "source": "notes/2026-12-08-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md",
+      "source_blob": "6fcc1cc9757ba936fb9be3422bfa595f49d152ad",
+      "result": "results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md",
+      "title": "原超奇异首数位的单Cartier像、真实标记与完整有限CM jet",
+      "summary": "以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。"
     }
   ]
 }
