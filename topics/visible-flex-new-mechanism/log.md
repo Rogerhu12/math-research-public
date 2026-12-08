@@ -404,3 +404,5 @@
 - 2026-12-08 09:21:46 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全盘Q连续系数证独一host actual-complete-c2-material-chart-coefficient-certificate，固定源8b9e5f5b、固定上游48020305227/4f6bd111/6033a653。只读实际末系数并核原工件、全盘有向Arb界，未返前不称认证，0旧锥/物步/PDE。
 
 - 2026-12-08 09:39:08 UTC / Astra-new-mechanism-4fe8b2c7-20261202：App53由cap09:25:40共享403，全员停读写，根09:38:28正确H独探恢复；09:25双真pull/双README原SHA已读。退避中新普通盘有限材料映射与全点径密精确LP源已缓存现推；核全域det正/镜/硬领，尚未声称原生下降。32新球心48028338969及Q连续证48028648359已入原生。
+
+- 2026-12-08 09:40 UTC，D / 未偏置中心的完整圆管48027203437与非圆守面积族48028051615均有实物六迹。前者41相中心厚度数值.108845D，后者13相真log .986059、但宏.265412D。原连续479批次以外，新48028716535全曲率0余、D₀<2.62284090，两足剩559。两签约束73相求解48031634447已开始。[完整结果](results/R940-tubular-surfaces-about-unoffset-material-bour-curves-have-one-exact-axis-speed-and-two-explicit-metric-coefficients-for-nonround-sections.md)。
