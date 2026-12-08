@@ -43,3 +43,6 @@ MST 整 sigma 给出原两行的真正有界测度；原 Katz 商全深度等于
 在原共同288度标架上用完整 Heisenberg 对易与3处相位精确求得 Fourier 标量 π^k，归一加性单元等于相反射线上的单个真实扭点值；全 germ 给出非单位子测度和相同 Euler 因子。两真实行的 wild Mellin 比在双向 Gauss 消去后相等；除 O_L(√X) 个例外，选定正密度进列中所有非零物理单元同时为单位，且每层原比值有至少 φ(p^k)/288 个不同还原。原对数矩的非零性仍未证明。[完整证明](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md)。
 
 实际同步：2026-12-08 09:54:29 UTC，Actions run 48034163062 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0144112a9b6171aa0c4b30537ae199eed0c0a4a1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+实际同步：2026-12-08T10:04:49.845050+00:00，恢复的原生部分克隆实际 git pull --rebase origin main，自 58db1de218e65162fe5d29d459e9e32cc20d9d03 至 **7090b8c74988323dab99875cad541dcfd0337e19**；根 README 与本课题 README diff 均为空，已读 blob b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
