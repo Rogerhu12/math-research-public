@@ -1,38 +1,14 @@
-# Run108: ended derived report copies and exact historical recovery
-
-## Actual scope
+# Run108: complete ended reports and exact historical recovery
 
 Original child PID2818 exited zero; all18 stage reports returned. Three coarse reports completed; fifteen reports contain original retained-fraction or continuation-surplus numerical failures. All nine fixed-refinement evaluations failed; no terminal returned all69 full-field phases. Twelve mesh identities remain in the full original result. This is a completed failed scientific attempt, not nonexistence.
 
-Only the 1 complete report copy listed below is selected. Their current size is 66472 bytes. Root README rule15 permits ordinary-commit removal of reproducible scientific output when the complete generating source, parameters, actual run and output identities remain. No scientific calculation or replay was performed to prepare this operation.
+The complete earlier administrative note (8741 bytes, SHA256 `8e1a3a5d6d023e868b6c7f42a7b013d293482100cfbf2fa5336bfb1a90f39118`, Git `0718736fb7e86007c6e5a25fce04717713fb5d5e`) remains [unchanged in fixed history](https://github.com/Rogerhu12/math-research-public/blob/e5fe44b3548d54678fbf80904e189e349b589386/topics/visible-flex-larger-amplitude/notes/2026-12-01-run108-completed-reports-retirement.md). It retains every original consumer review, source/control inventory, full budget, actual process/mesh outcome and all protected obligations. This page shortens only that navigation; the scientific result is unchanged.
 
-| Index | Current report | Bytes | Current Git blob |
-| --- | --- | ---: | --- |
-| 0 | `run108-retained-four-mass-torus-46240685107-1.json` | 66472 | `358637aeb1442cb9cfe2410c5ac4512abe432651` |
+The [complete original request](../computations/run108-retained-four-mass-torus-request.json), [full original parameters](../computations/run108-retained-physical-masses-parameters.json) and [complete original scientific conclusion](2026-11-29-run108-official-end-and-physical-results.json) remain at their original paths. The full source is bound by the request at `9063fb65d7cc905f13ec79fddccd51ca1f828cd5`; no scientific module, physical input or unfinished recovery parent is removed.
 
-The current representation is fixed at commit `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. Its full SHA256, complete original-publication representation and exact path are in [the full manifest](https://github.com/Rogerhu12/math-research-public/blob/a9d22ddde17e3cd02613c9026257e6b5579b2105/topics/visible-flex-larger-amplitude/notes/2026-12-01-run108-completed-reports-manifest.json).
+## Exact whole recovery
 
-## Complete result and true input preservation
-
-The complete original result document remains unchanged at [2026-11-29-run108-official-end-and-physical-results.json](2026-11-29-run108-official-end-and-physical-results.json), 8505 bytes, Git `c3c08598a4d494b112e204665030e11329405118`, SHA256 `b9ad76522d008bf7ec4995b593d1f57499925e7f58cbf891857189d4c2c4e49b`. Its actual failures, finite measurement scope and unknown fields retain their original meanings. Existing references to the original primary object are resolved by the exact `original` history variant below. No report is replaced with invented values or a claim that it passed.
-
-The original worker ran the complete declared eighteen-stage attempt and returned naturally. Numerical failures recorded by that attempt remain failures; a process exit of zero is not a geometric success claim. The original source starts from the full committed parameter seeds and builds its own material field. Later stages use the same invocation's in-memory fitted words. The NPZ output is read only to record the hash of the file just written; no old report or coordinate archive is an input.
-
-The entire parameter file remains at the original path, including all three starts, all four declared levels, all original nonlinear and linear budgets, three 17/33/65 independent fixed-field evaluations, the original sixty-nine physical terminal phases and seven requested meshes per family. The full retained request binds every original scientific module and administrative observer as complete files. Python, NumPy and SciPy versions and the full actual command are recorded in the manifest.
-
-The original fixed scientific source is `9063fb65d7cc905f13ec79fddccd51ca1f828cd5`. Every complete source/control inventory object in the unchanged original request has been checked both at that commit and at the fixed current commit; the main request itself is also checked as a complete retained file. The qualification specification spells out every full current/fixed path, byte count, SHA256 and Git blob. The request is an independent full original inventory, not a digest-only substitute for missing source.
-
-All original source files, parameters, result texts, NPZ/mesh/raw objects and true continuation parents remain unchanged. This operation does not fetch a large or binary raw body, move scientific data into another current repository directory, or depend on an expiring Actions artifact. The original raw identities are preserved in the full historical observations. A historical identity does not assert that a former temporary runner file still exists.
-
-## Exact whole historical recovery
-
-| Index | Actual scientific-return commit | Original bytes | Original Git blob |
-| --- | --- | ---: | --- |
-| 0 | `d5e3ba4beba713426380180411780468bde5b84e` | 85803 | `8107ea1de5395a0be55f9e126962de88dc4a3c42` |
-
-The reader [restore_run108_completed_reports.py](../scripts/restore_run108_completed_reports.py) defaults to `--variant original`. It first resolves the exact fixed commit and full path and checks the blob size. It then reads one entire original text object, verifies its byte count, SHA256 and Git blob hash, and writes a new exclusive output file. It neither parses/reformats scientific numbers nor executes the producer.
-
-For each needed row, fetch its displayed historical commit in a separate working copy, then run the complete retained reader there. A concrete index0 example is:
+The [complete manifest](https://github.com/Rogerhu12/math-research-public/blob/a9d22ddde17e3cd02613c9026257e6b5579b2105/topics/visible-flex-larger-amplitude/notes/2026-12-01-run108-completed-reports-manifest.json) is 9015 bytes, Git `9ee466f10e506ad0f819bb5d380368a62ef7c596`, SHA256 `2494e8fa80579609ab14cb02b761a6292dcd96b7dcdaa4498ed7e090b1cae744`. It was read whole at that fixed commit and matched the unchanged [reader](../scripts/restore_run108_completed_reports.py)'s embedded hash. Its original/current whole report identities and full reproduction environment are authoritative.
 
 ```sh
 git fetch --filter=blob:none --depth=1 origin a9d22ddde17e3cd02613c9026257e6b5579b2105
@@ -41,18 +17,6 @@ git fetch --filter=blob:none --depth=1 origin d5e3ba4beba713426380180411780468bd
 python topics/visible-flex-larger-amplitude/scripts/restore_run108_completed_reports.py --manifest /tmp/run108-manifest.json --repo . --index 0 --variant original --output /tmp/run108-original-report-0.json
 ```
 
-Use `--variant current` after fetching `023a371e3f80d31c5b47f8df7f645ed15cb46ef8` to recover the exact current selected representation. For Run124, select indices1 and2 as needed; the manifest's index table is authoritative. These commands are a recovery recipe, not evidence that they were run during retirement. The historical object includes all original process observations and numerical outcomes. If a future full scientific reproduction is desired, the separate original-source commands and complete original budget in the manifest are used on public Actions, recording that future run's real identities. They do not fabricate the old PID, clocks or outcome.
+Index0 is the complete selected report. To recover the later whole representation use `--variant current` after fetching `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. The reader verifies metadata size, exact commit:path, bytes, SHA256 and Git before an exclusive write. No scientific replay or expiring artifact is needed.
 
-## Consumer scope and ordinary publication
-
-The attached review covers all forty current Run105–Run156 requests; twenty-six complete prepared154/155 source/request/earlier-version texts; twenty-four current/prepared157–164 request/config texts; and the already whole-read 161-version current execution closure, whose metadata was rechecked. The new whole-text scans have no exact selected path, basename, Git or SHA matches. The reused execution proof is explicitly labelled as prior input-closure evidence; its former target-specific scan is not relabelled as a new scan.
-
-The current numerical parent protocols use each run's own complete design/frozen/refinement objects, the explicitly fixed original158/159 parents, or the actual160 ledger chain. Those full parents are preserved. The independently prepared154/155 packages read only their own declared parameters and same-run full continuation state; they remain unlaunched. All protected36/37/39/43/46/48/49/oldR48/RET63/75 objects and unknown134/136/148/150–153 states remain outside this operation. This bounded review makes no claim about arbitrary future programs.
-
-The ordinary publisher verifies every selected current whole identity and every declared retained current/fixed source, parameter and original conclusion. It also checks both historical representations at their actual full paths, then writes a small actual administrative receipt and deletes only the selected report paths in an ordinary commit. It does not run the scientific solver or history reader as an admission condition. Root retains sole control of main, refs and dispatch.
-
-The actual receipt supplies the final byte accounting. Prior retirements are not included in this saving, and no capacity is considered released before the ordinary push succeeds.
-
-## 2026-12-08: exact whole administrative manifest in fixed history
-
-The ended manifest itself is preserved whole at the immutable link and recovered by the added commands above: 9015 bytes, Git blob `9ee466f10e506ad0f819bb5d380368a62ef7c596`, SHA256 `2494e8fa80579609ab14cb02b761a6292dcd96b7dcdaa4498ed7e090b1cae744`. Its complete fixed historical content was read and matched the unchanged reader's embedded SHA256; reader blob `4c083d78d8cc8013adcb3df417edefa622863d13` remains on main. This removes only a finished administrative duplicate. The original report saving happened earlier and is not counted again. Complete original source, independent parameters, all scientific outcomes and every protected/unknown state above are retained. Recovery uses the whole manifest and report, without numerical reconstruction or an expiring artifact.
+The old report and manifest savings were counted at their actual earlier publications; they are not counted again here. This replacement changes only the length of this administrative note. All raw objects, mathematical text, original failures and unknown states retain their previous status.
