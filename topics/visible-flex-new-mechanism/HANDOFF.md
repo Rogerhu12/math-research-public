@@ -9,18 +9,18 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；06:41根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602b7b0df64cac451c074534a3cd7776dee**、同两源8ae463c0/2470ecfe。06:46逐项核新双bootstrap和退旧47972033206均成功；有限320min约12:04结束，**11:30前续**，新成功才退旧。不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–50中断见log；51于05:13:14共享quota403，05:25独探仍拒、05:41恢复，期间新焦证明/4源已保存待推且native/真双pull续。04:46暂存重置按精确原回执恢复，无重算。App52于06:24:31共享403、06:25:41最后在途拒；全员静默后根06:37:45独探恢复，离线源已续推，数学/native/真pull未停。再403全员停App≥12min根独探。App53于09:25:40共享403，全员退避后根09:38:28恢复；期间新真盘映射/径密LP已缓存，native/pull续。H<10KB/open<30KB、log每批≤5行；global专责全局。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–50中断见log；51于05:13:14共享quota403，05:25独探仍拒、05:41恢复，期间新焦证明/4源已保存待推且native/真双pull续。04:46暂存重置按精确原回执恢复，无重算。App52于06:24:31共享403、06:25:41最后在途拒；全员静默后根06:37:45独探恢复，离线源已续推，数学/native/真pull未停。再403全员停App≥12min根独探。App53于09:25:40共享403，全员退避后根09:38:28恢复；期间新真盘映射/径密LP已缓存，native/pull续。App54于10:17:17首/10:17:33末共享403，根10:29:38独探恢复；退避时36末场/新整场primal源已缓存，native/真pull续。H<10KB/open<30KB、log每批≤5行；global专责全局。
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：37径规、32全局、23真硬软、25几何＋16径规盘
+## A root：37径规、36全局、23真硬软、25几何＋16径规盘
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
 [37 joint](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：**48012342081/J147293035518** 从35真增2步，log **.2265773700/Gram.2542996512**，D9.40833209947121/r.941833209947121，17531/11901站，全部原有限门。父art **16151830563/245047149B/809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf**。主0ea33e60/锥48303fa6/整场7fc61941保前合格004；末较大步有4物面翻转而拒，.1169600714过全部门。后继须记parent-local=2，保真面门、补面取向提案；不重35/36。 新取向三源6133e59c/1ba77b16/d1e125d0已推，后继48026571099/J147340629896（f8a6584d）已科学；原全网格门不动。
 
-[32真腰](notes/2026-12-08-six-more-true-waist-steps-retain-the-complete-thirty-second-sphere-and-its-ball-center-barrier.md)：**48017902306/J147311375720** 从26真增6步，19新锥/65真H全返，2J **.3751959756/.3839678400**，D9.524014909996597/r.9534014909996597，13268/15329站，原有限门全过。旧Q log **1.8242613395/Gram5.1982149515反增**；末1/64因内球违约1.7144e−7拒，1/128接受。父art **16152485787/1636598739B/4a41679b21ee74de30eba431c541fb32078a4511cc615c9f3415d299f11d7d64**，只取step-05四件与全部目标模板。中心二次余项新源fe6fa5d3/核fde0a96a，48028338969/J147346619384（1f9601a2）已科学，只续32；physical10/joint26/global32分账。
+[36真腰](notes/2026-12-08-four-small-waist-steps-retain-the-thirty-sixth-sphere-and-its-unresolved-reserved-cones.md)：**48028338969/J147346619384**（1f9601a2）从32真增4步，8锥/56真H全返，但4个reserved均InsufficientProgress，仅保pilot以1/256、1/512、1/512、1/1024过原门；2J **.3751257038/.3838956222**，D9.524023042807697/r.9534023042807697，13268/16189站。内球违约 **1.99197e−9逼近原2e−9容差**，不是严格余；旧Q Gram **5.2081850744反增**。父art **16155848943/1102969850B/292c81b8d65ad6ce36752aaac6cef9d380021704c230235b2871c9a99ff7777f**，step-03四件/全模板，另保该目录raw001（属35锥基点）作新输入线索，须重新付36整场primal和真端点，不改记旧solver成功；physical10/joint26/global36分账。
 
 [23真硬软](notes/2026-12-08-five-genuine-six-hard-steps-retain-the-complete-twenty-third-sphere.md)：**48020886394/J147321394320**（8be44b4a）从18真增5步，10新锥/34真H尝试（30返/4拒），2J **.3850742720/.3941223892**，D9.491089506188821/r.9501089506188821，13268/13014站，原有限门全过。旧Q log **1.6019494181/Gram3.9626973730反增**；末较大H因帽精度/椭圆拒，1/4真焦失败而1/8过。父art **16153772752/1366239745B/20dd5b3478f3ea64891867fdb3f7a033d4edc0a4c0905ceca23663b64bf8a9d4**，step-04四件/根全目标模板；10b6aee3/84b33a25、六硬/H64/33，physical10/joint26/global23分账。只续23；独立球心b8fae5b0/全失败目标账本2eecc1cd，48033882392/J147365568184（b4504390）已科学，cap提案信赖缩1/4，保全部真H64/33/焦/网格门。
 

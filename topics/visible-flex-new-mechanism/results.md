@@ -118,3 +118,6 @@
 - [完整C²有理裁时环面](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)实际初径[9.4811364,9.4815804]，同末δmat≥2.8794732、δE≥1.2917832；144384全时空rank余0，固定注册共g误>.149944823。全管尚待。
 
 - [裁时T²的3坐标、两周期与4真物形步](results/R940-integrating-a-fixed-material-orthonormal-coframe-on-the-complete-torus-requires-its-curl-and-both-periods.md)实返97时固定Gram误.152124→.147807，独立65时焦余−.0000758032。工件16155417972。
+
+
+- [第36真腰球面和未解决的reserved锥阻挡](notes/2026-12-08-four-small-waist-steps-retain-the-thirty-sixth-sphere-and-its-unresolved-reserved-cones.md)：48028338969仅4个微小真步，reserved全InsufficientProgress；2J.3751257038/.3838956222，内球违约1.99197e−9贴原2e−9容差，旧Q Gram5.208185反增。不作严格管或共同g进展；下一使用新的整场当前primal构造而不重复旧锥。
