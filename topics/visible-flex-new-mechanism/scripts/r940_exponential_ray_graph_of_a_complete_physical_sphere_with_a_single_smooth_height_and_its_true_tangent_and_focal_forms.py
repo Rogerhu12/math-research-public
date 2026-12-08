@@ -58,7 +58,8 @@ def protected_mask(x):
     return m*b,g,h
 
 class Functions:
-    def __init__(self,span,degree=4):
+    def __init__(self,span,degree=4,mask_jet=protected_mask):
+        self.mask_jet=mask_jet
         self.span=np.asarray(span,float);self.degree=degree
         self.multi=[(i,j,k) for i in range(degree+1) for j in range(degree+1-i) for k in range(degree+1-i-j)]
         self.n=len(self.multi)
@@ -66,7 +67,7 @@ class Functions:
         q=2*(x/self.span)**2-1
         v=[chebvander(q[:,i],self.degree) for i in range(3)]
         out=np.stack([v[0][:,i]*v[1][:,j]*v[2][:,k] for i,j,k in self.multi],axis=1)
-        return protected_mask(x)[0][:,None]*out
+        return self.mask_jet(x)[0][:,None]*out
     def jets(self,x,c,order=2):
         C=np.zeros((self.degree+1,)*3)
         for ix,v in zip(self.multi,c):C[ix]=v
@@ -74,7 +75,7 @@ class Functions:
         value=lambda a:chebval3d(*q,a)
         P=value(C);Cp=[chebder(C,axis=i) for i in range(3)]
         pq=np.stack([value(h) for h in Cp],axis=1)
-        dp=pq*dq;m,dm,d2m=protected_mask(x)
+        dp=pq*dq;m,dm,d2m=self.mask_jet(x)
         df=m[:,None]*dp+dm*P[:,None]
         if order==1:return m*P,df
         H=np.empty((len(x),3,3))
