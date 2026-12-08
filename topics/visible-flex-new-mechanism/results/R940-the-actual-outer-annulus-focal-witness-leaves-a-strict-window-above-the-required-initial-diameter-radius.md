@@ -57,3 +57,22 @@ G正定且A正定，所以两号焦与正流门在降低r时均保持，位置�
 本次单点工件16194423907，68970字节，SHA256 89469bd847e0c9ddd2dcc853cb3200b48ce7dddb1afe584b16eb12b8a8c985c8。原完整二进制输入SHA256仍为1f4712691c6fff554a57234fe040c75e1e9d5eb8e80fade53c0560fe640a5c95。单点计算连编译5.200秒；没有重跑任何旧覆盖、世界优化、PDE或最近足搜索。
 
 本结果精确量化一次真实失败并保留合法的继续方向。新半径的完整外环、完整共同固定g、同相位双宏量和冻结后精化均尚未由本结果完成。
+
+## The second retained point still leaves the mandatory radius open
+
+The continuation at $D/10+1/20000$ found another genuine focal failure at
+$$
+q=(.9870271682739258,\ .0625152587890625).
+$$
+Native **48125023044/J147685583055**, trigger **7122631a903c992c560f68005392e20f9dbb4c0d**, evaluated this exact point once, without repeating the previous cover. Its directed principal-curvature intervals are
+$$
+[-1.0493704858366448,-1.0493704852928893],\qquad
+[-.938094670900891,-.9380946703571362].
+$$
+The corresponding limiting focal radius belongs to
+$$
+[.9529522828181289,\ .9529522833119236].
+$$
+This is below the supplied working radius $.952954083207455$, but is still strictly above the exact retained diameter bound divided by ten, approximately $.952904083207455$. It therefore does not yet require changing the physical field, nor does it certify any other point. The next complete residual cover uses the upward-rounded exact $D/10+1/10000000$ and retains all strict failures without stopping at the first one, so any real physical repair uses every newly exposed bad region.
+
+At the same point $\det G\in[85.30193683952622,85.30193683954322]$ and the positive-flow support is in $[.10455199190702534,.10455199190715166]$. The obstruction is focal. Source **c3814afcbbe0a8ae7e05befe29fa9ea6ebb84907**, configuration SHA-256 **3860a5ec3d227f4762747a1159b5adc901074bed133f2505ab4c1318d207d2d5**; artifact **16196772063**, **69000 B**, SHA-256 **c93be15b40e8be28acb62abdabafdbd476e50e80e32e2b21096496d0d7f9eef1**. The unchanged directed physical input is **fce328d31fc6f81e63c0981df1dc8638cf301d0f3d6d6d4decde9f18e5006474**.
