@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ba8945eb7d1c28978d3c0824e1fcd4465844b373",
+  "reviewed_commit": "ed5183d673a2759386b0311df529294f8e798581",
   "entries": [
     {
-      "number": 1419,
-      "source": "notes/2026-12-08-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md",
-      "source_blob": "7f6be0a76a354f60242a04fb2a6bbd7ea3d617bd",
-      "result": "results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md",
-      "title": "原mixed signed周期的真E75四元数转移与完整有限环面角色",
-      "summary": "由实际两unary splitting构造全B×函数，matched norm与真实中间CM角色消选择；所有好素的degree-one Hecke给真正E75迹，含惯素另一支撑coset。原有限Ω0=θ75/θ25为3的sextic Kummer角色，全部旧处及Haar常数保留，Gross周期精确等于原相反wild配对；base-change因子仍是原E225与E25，未将E75无扭曲秩或别的角色代替原Sha检验。无穷p首导非零仍待证明。"
+      "number": 1420,
+      "source": "notes/2026-12-08-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md",
+      "source_blob": "0a26447da0240ce16891fd109ccd7ac96b45f922",
+      "result": "results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md",
+      "title": "两原秩二曲线的四个完整旧交换与两个真signed单位",
+      "summary": "在同一原AD乘积上校准2、3处实际SU交换的符号均为负，得到四原tensor精确符号(+,-,+,-)。新增E−1800保持完整2/3/5旧向量与固定代数尺度；两个局部投影成为真signed单位。两单位比的二阶系数为原首导乘积−2a1d1/o，两个零质量投影之和的三阶系数为原楔4(a1d2−a2d1)，没有从单位质量推出这两项非零。"
     }
   ]
 }
