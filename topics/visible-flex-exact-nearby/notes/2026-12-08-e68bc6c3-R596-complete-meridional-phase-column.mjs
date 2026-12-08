@@ -49,7 +49,7 @@ const ell=D(7,2048),d=sq(ell),l=I('.01515'),w=I('1.595'),iw2=D(1,sq(I('1.5816'))
 const dc=A(T(iw2,A(T(A2,d),T(A(T(u,A0),p),ell))),T(2,d,'2.098')),dm=A(T(iw2,A(T(A1,ell),T(u,A1,d),T(a,ell))),T(2,d,M));
 const dw=A(T(2,A0,d),T(2,iw2,A(T(p,A0,ell),T(a,A1,d))),T(2,d,'7.531'));
 const regular=T('1.00056',l,A(T(D(w,sqrt(W)),A(dm,T(D(M,C),dc))),T('.19',A(d,D(dc,C),D(dw,T(2,W))))));
-const weight=D(T('.000104',l),T(2,sqrt(I('.002')))),clock=D(T('1.00056',l,'1.032e-9'),T(4,'.002',sqrt(I('.002'))));
+const weight=D(T('.000104',l),T(2,sqrt(I('.002')))),clock=D(T('1.00056',l,'2.18e-7'),T(4,'.002',sqrt(I('.002'))));
 const direct=sub(I('.005173085'),A(regular,weight,clock)),trueCost=T('1.010','31.509222160','.00014002'),net=sub(direct,trueCost);
 const cycles=D(T(2,3,net),T('6.283186','.919528','1.143602'));
 return {regular:out(regular),weight:out(weight),clock:out(clock),direct:toFloat(direct)[0],volume:out(trueCost),qOrdered:toFloat(net)[0],cycles:toFloat(cycles)[0]};
