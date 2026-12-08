@@ -112,8 +112,16 @@ def main(o):
     if sha(npth)!="83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff" or sha(vp)!="7a79be04eac725c993d56b7f459c6248565dcc6e5306f30a65c758922519eaad":raise ValueError("different trace")
     receipt=json.loads((o.first_bank/"signed.json").read_text())
     bankfile=o.first_bank/"row.bin"
-    if sha(bankfile)!=receipt["rowSha256"] or bankfile.open("rb").read(8)!=b"HESSR046":raise ValueError("different first signed meridian")
-    tape=np.memmap(bankfile,"<f8","r",offset=8).reshape((-1,472))
+    with bankfile.open("rb") as reader:
+        header=reader.read(8)
+    digest=sha(bankfile)
+    usable=(digest==receipt["rowSha256"] and header==b"HESSR046" and
+            bankfile.stat().st_size==8+472*8*receipt["pieces"] and
+            (receipt["first"],receipt["end"],receipt["test"],receipt["other"],
+             receipt["input"])==(left,right,1,1,o.interior_sha))
+    print(json.dumps(dict(priorDensityUsed=usable,priorSize=bankfile.stat().st_size,
+                         priorHeader=header.hex(),priorDigest=digest,expected=receipt["rowSha256"])),flush=True)
+    tape=np.memmap(bankfile,"<f8","r",offset=8).reshape((-1,472)) if usable else None
     nodes=np.load(npth);tr=np.load(vp,mmap_mode="r");inside=np.load(ip,mmap_mode="r")
     z=Scalar(o.area/"meta.json",o.area/"jets.bin");b=Basis(4096);af=PhysicalField(z,b)
     basis=wave_basis(b);cutoff=Cutoff()
@@ -141,7 +149,7 @@ def main(o):
                     base=on_cell(af,c,a,e,physical=True);ch=cutoff.values(a,e)
                     act={j:evaluate_wave(waves[j][0],l,r,a,e) for j in (1,3)}
                     for k,(js,jt) in enumerate(target):
-                        if k==0 and ch is None:
+                        if k==0 and ch is None and tape is not None:
                             f,g=old_rows(tape,idx,a,e)
                             d=None
                         else:
@@ -159,7 +167,7 @@ def main(o):
                             edges[k].append([side,val])
                     idx+=1
         if last!=r:raise ValueError("missing hierarchical time cell")
-    if idx!=len(tape):raise ValueError("unused first-column rows")
+    if tape is not None and idx!=len(tape):raise ValueError("unused first-column rows")
     for f in banks:f.close()
     ans=dict(first=left,end=right,cells=idx,dualSquared=tot.tolist(),endSquared=edges,
              hashes=[sha(o.output/f"rows{k}.bin") for k in range(3)])
