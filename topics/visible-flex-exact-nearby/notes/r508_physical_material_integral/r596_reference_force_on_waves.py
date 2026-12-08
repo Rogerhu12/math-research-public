@@ -68,5 +68,5 @@ def run(folder):
     qtrace=Ball(values[[0,-1],47:,:]);omega=Ball.endpoints(np.nextafter(np.hypot(1,freq),-np.inf)*(1-1e-14),np.nextafter(np.hypot(1,freq),np.inf)*(1+1e-14))
     traces=np.sqrt(upper(positive_sum(qtrace*qtrace*omega/2,1)))*(1+2e-14)
     np.savez_compressed('physical-test-energy.npz',cells=np.array([(a,b) for a,b,_ in stream]),upper=mass*(1+2e-10)+1e-150,end_norm_upper=traces)
-    print('R596_SIGNED_REFERENCE_FORCE',json.dumps(dict(cells=j,columns=8,center=center.c.tolist(),radius=((center.r+rad.c+rad.r)*(1+4e-15)+1e-160).tolist())))
+    print('R596_SIGNED_REFERENCE_FORCE',json.dumps(dict(cells=j,columns=8,center=center.c.tolist(),radius=((center.r+rad.c+rad.r)*(1+4e-15)+1e-160).tolist(),trace=traces.tolist(),l2=np.sqrt(mass[:,2].sum(axis=0)*(1+2e-10)+1e-150).tolist())))
 if __name__=='__main__':run(Path(sys.argv[1]))
