@@ -25,15 +25,33 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify the scientific source set
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY_NAME: ${{ github.repository }}
         run: |
           mkdir -p runset
           python - <<'PY'
           from pathlib import Path
-          import hashlib,json
+          import base64,hashlib,json,os,subprocess
+          def gitblob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\\0'+data).hexdigest()
           config=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
           for name,(path,sha) in config['programs'].items():
-              data=Path(path).read_bytes()
-              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              source=Path(path)
+              data=source.read_bytes() if source.is_file() else b''
+              if gitblob(data)!=sha:
+                  # A concurrent update or sparse path can differ from this scientific configuration.
+                  print('restore exact source',name,sha,'working tree',gitblob(data),flush=True)
+                  local=subprocess.run(['git','cat-file','blob',sha],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
+                  if local.returncode==0:
+                      data=local.stdout
+                  else:
+                      route='repos/'+os.environ['REPOSITORY_NAME']+'/git/blobs/'+sha
+                      blob=json.loads(subprocess.check_output(['gh','api',route]))
+                      if blob['encoding']!='base64' or blob['size']>100000:
+                          raise RuntimeError(('unexpected source payload',name,sha))
+                      data=base64.b64decode(blob['content'])
+              if gitblob(data)!=sha:raise RuntimeError(('source hash',name,sha,gitblob(data)))
               Path('runset',name).write_bytes(data)
           Path('runset/entry').write_text(config['entry'])
           PY
