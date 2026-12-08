@@ -1,0 +1,8 @@
+{
+  "source_commit": "3ac87476c1693a0743e422eb75a0eb0d33a17c92",
+  "retained_current_manifest": "results/runs/47958708220/extension-1-H080-soft-sync90-resume-twelve-updates-and-the-1979-tile-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199333446,
+  "registry_sha256": "40c91d0bcdc29298602299c6c9e955c52bc992b3e744647b4f304932ff9083ec"
+}
