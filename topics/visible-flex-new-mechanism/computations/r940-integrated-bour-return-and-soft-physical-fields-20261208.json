@@ -1,5 +1,5 @@
 {
-  "entry": "scaled_area.py",
+  "entry": "affine_periods.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,40 +137,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "union_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
-      "f0c9d6fa36490db70a023d38315cf77274a30929"
+    "metric_sites.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
+      "8fa535c40be412b18cbedd9c258afeaa287caf01"
     ],
-    "finite_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
-    ],
-    "union_pairs.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_screen_all_double_normal_chords_of_the_changed_two_spline_torus_with_intrinsic_paths_on_the_exact_knot_union.py",
-      "565f00ddb0ccb017dd31edeabdfb585fb7fa53a7"
-    ],
-    "path_region.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
-      "059ba948d3458ecdadd3af3692e600ad81b45f52"
-    ],
-    "registered_bounds.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_relative_metric_inequalities_of_one_fixed_tensor_on_every_registered_world_spline_through_time.py",
-      "fe85de2e77cbb8527f97085784a3d00150ac3c65"
-    ],
-    "endpoint_energy.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
-    ],
-    "scaled_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_balance_the_exact_continuous_area_of_the_proved_moving_torus_and_verify_the_stronger_tube_needed_by_its_true_scaled_images.py",
-      "701b6bd6c2f1efbc2b45637a9164d3189b328d3d"
+    "affine_periods.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
+      "6738820d81f34b80e28ebdce91293a87f09039f9"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "A truly area-preserving physical deformation with re-evaluated continuous curvature, double normals and both marked motions",
+  "subject": "Use two true torus harmonic period responses and explicit area to move the whole world by affine transformations while testing the full registered tensor",
   "additional_previous": [
     [
       16165639229,
@@ -184,6 +164,6 @@
   "restore_members": [
     "world-time-spline-sites.bin",
     "registered-chart-spline-sites.bin",
-    "unalterable-physical-areas-of-two-metric-witness-phases.txt"
+    "actual-single-quintic-common-metric-controls.bin"
   ]
 }
