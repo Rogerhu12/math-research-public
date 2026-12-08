@@ -1070,5 +1070,38 @@
       ]
     }
   ],
-  "completion_claimed": false
+  "completion_claimed": false,
+  "reproduction_correction": {
+    "raw_native_counter_old_hard_targets_repeated_is_inaccurate": true,
+    "previously_computed_hard_parameter_values_evaluated_again": 4,
+    "mapping": [
+      {
+        "new_combined_path_alpha": 0.5,
+        "old_standalone_hard_attempt": 3,
+        "hard_parameters_already_computed": true,
+        "new_complete_hard_plus_soft_field": true
+      },
+      {
+        "new_combined_path_alpha": 0.25,
+        "old_standalone_hard_attempt": 4,
+        "hard_parameters_already_computed": true,
+        "new_complete_hard_plus_soft_field": true
+      },
+      {
+        "new_combined_path_alpha": 0.125,
+        "old_standalone_hard_attempt": 5,
+        "hard_parameters_already_computed": true,
+        "new_complete_hard_plus_soft_field": true
+      },
+      {
+        "new_combined_path_alpha": 0.0625,
+        "old_standalone_hard_attempt": 6,
+        "hard_parameters_already_computed": true,
+        "new_complete_hard_plus_soft_field": true
+      }
+    ],
+    "original_cones_repeated": 0,
+    "original_parent_Poisson_solves_repeated": 0,
+    "explanation": "The four exact H evaluations use parameter values already present in old attempts 03-06. Their complete physical fields use a different synchronized soft displacement, and these complete combined trials were new. The native metadata counter 0 must not be interpreted as no repeated evaluation of H."
+  }
 }
