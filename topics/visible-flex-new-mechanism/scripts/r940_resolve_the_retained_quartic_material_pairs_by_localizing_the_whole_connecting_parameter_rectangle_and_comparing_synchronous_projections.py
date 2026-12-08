@@ -69,16 +69,16 @@ void check(const Tile&a,const Tile&b,const R4&A,const R4&B,string clk,int depth,
 int main(){
  setup();ifstream in("previous/canonical-period-world-slabs.txt");ifstream p("world/all-injectivity-incoming.txt");
  ofstream out("world/resolved-actual-quartic-pairs.txt");no.open("world/surviving-actual-quartic-pairs.txt");if(!in||!p)throw 40;
- int phase,pa,pb,s,ia,ib;string addr;double z;p>>phase>>pa>>pb>>addr;long long old=0;
+ int phase,pa,pb,s,ia,ib,depthin;string addr;double z;p>>phase>>pa>>pb>>depthin>>addr;long long old=0;
  while(in>>s>>ia>>ib){
    for(int i=0;i<3;i++)in>>z;for(auto&q:L)for(auto &r:q)for(auto&v:r){in>>z;v=I(z);}if(!p||phase!=s)continue;
    bern();X0=loadphase(s);X1=loadphase(s+1);original.clear();
-   while(p&&phase==s){int a=pa/m,b=pa%m,c=pb/m,d=pb%m;R4 ap={double(a),double(a+1),double(b),double(b+1)},bp={double(c),double(c+1),double(d),double(d+1)};
+   while(p&&phase==s){if(addr.size()!=size_t(depthin+1)||addr[0]!=\x27s\x27)throw 42;int a=pa/m,b=pa%m,c=pb/m,d=pb%m;R4 ap={double(a),double(a+1),double(b),double(b+1)},bp={double(c),double(c+1),double(d),double(d+1)};
         Tile x=get(pa),y=get(pb);string clk;for(char v:addr.substr(1))update(x,y,ap,bp,(v-48)/2,(v-48)%2,clk);
-        check(x,y,ap,bp,clk,0,s,pa,pb,addr);old++;p>>phase>>pa>>pb>>addr;
+        check(x,y,ap,bp,clk,0,s,pa,pb,addr);old++;p>>phase>>pa>>pb>>depthin>>addr;
    }out<<s<<" "<<old<<" "<<nleaf<<" "<<separatecount<<" "<<localcount<<" "<<openct<<"\n";out.flush();
  }
- cout<<"direct complete remaining quartic self-pair cover "<<old<<" "<<nleaf<<" "<<separatecount<<" "<<localcount<<" "<<openct<<endl;
+ if(old!=1847)throw 43;cout<<"direct complete remaining quartic self-pair cover "<<old<<" "<<nleaf<<" "<<separatecount<<" "<<localcount<<" "<<openct<<endl;
 }
 '''
 def main():
