@@ -55,3 +55,23 @@ Publish only the existing reversible identity-column codec on the11 named metada
 ### Second original attempt reached its own unchanged limit
 
 Run48107756675/job147624612748 was not cancelled by this session. It naturally reached its30-minute job limit at2026-12-08T17:05:58.6626425Z while the original `git ls-tree -rlz` enumeration was still waiting for blob sizes. The complete returned log was read; no final native verification receipt was produced by this attempt. The separately completed metadata-enumeration run above pays the full original fourteen-schema budget and sixteen guards, without rewriting either earlier failed history. PR111's first merge returned405; actual partial clone/pull--rebase at17:02:15Z read3db79e53573d2edbe5a7c555c8dbb53f0b7f6c53 with all three rule diffs zero, then the ordinary rebase merge succeeded at946e559ee82756ef83097682f02b09de6045e4f9.
+
+## Next three ended identity inventories: complete native17 gate
+
+Only the following candidate metadata lists change: RET49 retained_fulltexts/actual_sources_fulltext_sha256_checked/external_mirrors (169/91/79 rows), RET43 files (100 rows), and RET66 sources/complete_original_direct_input_recovery/reused_complete_metadata (65/35/2 rows). They contain file, path, hash and provenance identities. All scientific data, exact parameter recipes, unknown source responsibilities and other fields stay unchanged. RET49's original array-column order is retained; nested nullable identity objects and evidence lists remain structural metadata. No runtime numerical array is introduced or encoded.
+
+| Original path | Whole bytes | Whole SHA256 | Original Git blob |
+|---|---:|---|---|
+| computations/legacy-derived-json-retention-49-source-and-record-registry.json | 65133 | 9900dc319edc83a4f22fd13db3594296ff00bf08c11aac0c6aa9fea64c84e906 | 17c674b06e0280fc2dd97f4562aeb47ab85faa34 |
+| computations/legacy-generated-records-retention-43-file-registry.json | 51577 | c9182b5c2c4a2d4791683aa4f329a84cda0c23f58f08eca5102b78aa44f4f165 | dd07c60a9f582dbd024731b4be8e118bccb411ea |
+| computations/legacy-large-generated-adapters-retention-66-source-input-registry.json | 84254 | 5814b364735075878c5345c630a7de1c369f3d06936f01c407f4359e8a8fd33c | f47a8e1aa587389f1ba1a22005a316b4c256cd4e |
+
+New pure generator/validator82d0d92feb2ad138ba7a44edf17c51ceb8ff03f0 is18188B,SHA256227c2a10cfe5e94fd292b3e67d477cc58cf311ac941f752e2513c2706fea2275. Root V8 restored all200964 original bytes/541 rows, matched both SHA256 and Git identities, and matched the native generator's three candidates byte for byte. Native execution remains a separate pending gate. Candidate sizes36548/17931/27435B and decoder9130B would save117213 functional bytes before documentation; none is published in this deployment.
+
+Original14 tests retain233098/411500/453177 whole bytes, all3 whole239263B archives,20962B member directory,22914B old/new Python recovery and16 guards. New3 add all200964 original bytes and6 guards. Workflow budgets stay10/30 minutes. It executes the entire original17-term audit at d7678d9a947e61a9208d8de740e89cc00ab03f8b and a new declared14-term identity/schema audit at f4ca9e48d154f918991f2b918eb95ea07d9ba18b. Both complete censuses must match every actual Git path/OID and selected source's true size; all256-path batches run. This gate retires no scientific obligation.
+
+### Actual pull recovery and preserved failures
+
+PR113 encountered secondary limits17:17:39 and17:35:50, with primary API limits17:20:44 and17:26. Work continued during backoff. After read access recovered, ordinary creation and rebase merge succeeded at17:47 with main60616f33b254cdebed0acd774b07dd2e56e25f91; no force reference or alternate identity was used.
+
+Read run47988120975 was accepted for another rerun at17:48 but attempt50 ended startup_failure before any job existed. No pull or rule receipt was credited. Its attempt count is consistent with the documented rerun limit; the exact annotation was unavailable, so this is not a proved diagnosis. A distinct existing owned native14 read_rules job was then retried. Run48110765852/attempt2/job147679672720 actually partially cloned and pulled at2026-12-08T17:52:36Z, head8a424b8064313052f24452513c881380daab7a76, rc0; full log read. Immediate root/topic/definition hashes remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Dependent original verification job147680148428 finished naturally at17:53:30Z; full log read, all14 original schemas/16 guards and unchanged10712-source/17-term audit returned successfully.
