@@ -149,3 +149,8 @@
 ## 第88补篇
 
 [第88：同一ground inert pair以精确定向Stark替换行校准，所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²；𝔠_p跨q及深度唯一，v_p𝔠_p为通常Sha全长，且𝔠_p=u_p²。双倍精度得b/(a−1)jB=±u_p jY，未供u_p非零或跨研究p常数。](results/R57-eighty-eighth-supplement-one-scalar-for-the-original-four-colour-product-at-all-generic-split-primes.md)
+
+
+## 第89补篇
+
+[第89：原norm219三种形状直接给P=(-144,1980)、Q=(507,10296)；2-descent证明独立，统一duplication高度界把每个MW陪集压至|m|,n≤280，完整精确枚举证明P,Q是整MW基，含全部2挠且无剩余指数。固定Miller配对的基已明确；原完整乘积恒等式仍待证。](results/R57-eighty-ninth-supplement-the-two-integral-mordell-weil-generators-from-the-original-219-shapes.md)

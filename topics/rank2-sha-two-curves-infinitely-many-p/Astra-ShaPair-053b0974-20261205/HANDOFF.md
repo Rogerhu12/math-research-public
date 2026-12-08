@@ -34,11 +34,13 @@ Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost�
 
 87：第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。 提交a7cd3f45ea58a92b01346b2895da1f374313849b。
 
-88：第88：同一ground inert pair以精确定向Stark替换行校准，所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²；𝔠_p跨q及深度唯一，v_p𝔠_p为通常Sha全长，且𝔠_p=u_p²。双倍精度得b/(a−1)jB=±u_p jY，未供u_p非零或跨研究p常数。 本提交。
+88：第88：同一ground inert pair以精确定向Stark替换行校准，所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²；𝔠_p跨q及深度唯一，v_p𝔠_p为通常Sha全长，且𝔠_p=u_p²。双倍精度得b/(a−1)jB=±u_p jY，未供u_p非零或跨研究p常数。 提交ffd77028130f6d1fc5da61a33a881db19efe58db。
+
+89：第89：原norm219三种形状直接给P=(-144,1980)、Q=(507,10296)；2-descent证明独立，统一duplication高度界把每个MW陪集压至|m|,n≤280，完整精确枚举证明P,Q是整MW基，含全部2挠且无剩余指数。固定Miller配对的基已明确；原完整乘积恒等式仍待证。 本提交。
 
 ## 当前推进与完整缺口
 
-root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original已用真实Poincaré扩张识别generic q的中央配对为固定半阿贝尔点；87保留原Γ/通常长度余因子，88已给不同q的同一定标；续以具体广义Jacobian及原48项的固定二元几何证明非消失。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
+root当前优先核具体固定广义Jacobian坐标与完整原48项的恒等式；native矩阵净高度方向保留已登记精确缺口。original已用真实Poincaré扩张识别generic q的中央配对为固定半阿贝尔点；87保留原Γ/通常长度余因子，88已给不同q的同一定标；续以具体广义Jacobian及原48项的固定二元几何证明非消失。89已定P,Q整MW基；现有有限Fq样本B=C^12仅作证明导向，不宣称普遍恒等。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
 
 真正缺口仍是两原指定值至少一个对无穷多个研究p非零。可选的MW行列式、参考分母、非零Schwartz函数或移动AS点均不能替代它。第二目标须固定同一d，不能只在每p任选一条。
 
@@ -58,3 +60,5 @@ source-sync39成功，root读完整7379B log，SHA256 21f3f23fe75430116941a50b7c
 
 H<10KB、每MD<100KB、log≤四内容行；归档保原文。根12不设独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。凭据仅CLI瞬时。nonFF立即pull --rebase再推，不force。
 
+
+source-sync40随本提交请求两库actual sparse clone/pull。当前有效回执仍是39；取得完整job log后更新。
