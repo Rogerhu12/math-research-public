@@ -15,7 +15,7 @@ The returned whole-metric and curvature residuals fail the original target. Samp
 
 ## Complete independent generation chain
 
-The [complete manifest](2026-12-01-r774-completed-reproducible-output-manifest.json) records every full source path, size, SHA256 and Git blob, both historical variants of all twelve outputs, the fixed and current parameter inventories, current preserved evidence, actual run and exact commands. Its whole SHA256 is `4e8fdd0bdc731173a10321df6f34f8c965c151149797d25ff0dfec0292291fd3`.
+The [complete manifest](https://github.com/Rogerhu12/math-research-public/blob/654516fd70f55e82aafa3a06a3b91bacd5049297/topics/visible-flex-larger-amplitude/notes/2026-12-01-r774-completed-reproducible-output-manifest.json) records every full source path, size, SHA256 and Git blob, both historical variants of all twelve outputs, the fixed and current parameter inventories, current preserved evidence, actual run and exact commands. Its whole SHA256 is `4e8fdd0bdc731173a10321df6f34f8c965c151149797d25ff0dfec0292291fd3`.
 
 All eighteen original frozen Python files, totaling 179157 B, have been read completely and verified at both the fixed source commit and the actual current main. Their current and fixed bytes/Git/SHA256 are identical. Sixteen define the analytic seed, original reference metric, geometry, fit and diagnostics; the other two are the complete original publication/controller sources. They include the r740/r742/r744/r754/r756/r758/r760/r764/r766/r769/r771 chain, r774_common_left_body_and_complete_caps.py, solve_r774_shared_pose_complete_spheres_retry.py, run_r774_two_failed_shared_pose_studies.py and publish_r734_exact_conclusion.py.
 
@@ -54,12 +54,18 @@ All protected 36/37/43/46/48/49/old R48/RET63/RET75 objects, every actual recove
 
 ## Exact whole historical recovery
 
+The ended 23731-byte administrative manifest is retained in full at the immutable link above and has left the working tree. All complete scientific sources, unique physical inputs, proofs, actual failed conclusions and original indices remain at their current paths. The following commands restore the identical manifest to temporary storage for the unchanged SHA-checked reader.
+
 The twelve current complete objects are fixed at main `f08b77388e4b1d39cb27a3e748585356bbe6a9cd`; their original public representations are fixed at `795f30b106ddb9e1a387022d30aa4dd4bb35d788`. Current and original bytes/Git/SHA256 for each are in the full manifest. Current whole bodies were read and SHA-checked; original path/size/Git metadata was verified against the complete retained result table and index. Original SHA256 values are those already recorded in that full historical evidence. The existing row-layout identities, transparent encoder and standalone decoder remain unchanged.
 
 The complete [history reader](../scripts/restore_r774_completed_output.py) restores one whole historical object, checks its exact path, Git object, bytes and SHA256, and writes only to a fresh file. It does not perform a scientific calculation or modify refs:
 
-```text
-python topics/visible-flex-larger-amplitude/scripts/restore_r774_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r774-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
+```bash
+git fetch --filter=blob:none --depth=1 origin 654516fd70f55e82aafa3a06a3b91bacd5049297
+git show 654516fd70f55e82aafa3a06a3b91bacd5049297:topics/visible-flex-larger-amplitude/notes/2026-12-01-r774-completed-reproducible-output-manifest.json > /tmp/r774-completed-manifest.json
+git fetch --filter=blob:none --depth=1 origin f08b77388e4b1d39cb27a3e748585356bbe6a9cd
+git fetch --filter=blob:none --depth=1 origin 795f30b106ddb9e1a387022d30aa4dd4bb35d788
+python topics/visible-flex-larger-amplitude/scripts/restore_r774_completed_output.py --manifest /tmp/r774-completed-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
 ```
 
 Use indices 0 through 11 and `--variant original` for the original published representation. Both representations are complete small text objects; the reader refuses objects at or above 100000 B. The required fixed Git history must be available. The reader was supplied and statically reviewed, not executed during this qualification.

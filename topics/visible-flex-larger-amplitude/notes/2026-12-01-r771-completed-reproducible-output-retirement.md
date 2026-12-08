@@ -20,7 +20,7 @@ The numerical conclusion remains negative for the requested whole metric and lat
 
 ## Complete generating chain
 
-The [retirement manifest](2026-12-01-r771-completed-reproducible-output-manifest.json) binds all eighteen source files, their fixed paths, complete byte counts, SHA256 and Git identities, together with the full original design parameters. The sixteen scientific Python sources and two control/publication sources remain byte-for-byte at their current topic paths and at the original source commit. Their combined complete size is 176941 bytes; each file is below 100000 bytes.
+The [retirement manifest](https://github.com/Rogerhu12/math-research-public/blob/654516fd70f55e82aafa3a06a3b91bacd5049297/topics/visible-flex-larger-amplitude/notes/2026-12-01-r771-completed-reproducible-output-manifest.json) binds all eighteen source files, their fixed paths, complete byte counts, SHA256 and Git identities, together with the full original design parameters. The sixteen scientific Python sources and two control/publication sources remain byte-for-byte at their current topic paths and at the original source commit. Their combined complete size is 176941 bytes; each file is below 100000 bytes.
 
 The scientific entry is `scripts/resume_20261126/solve_r771_convex_complete_spheres.py`. The original controller invokes two independent processes with these arguments:
 
@@ -39,6 +39,8 @@ The full closure and parameters establish reproducibility under clause 15. A new
 
 ## Exact historical bytes remain recoverable
 
+The ended 23814-byte administrative manifest is retained in full at the immutable link above and has left the working tree. All complete scientific sources, unique physical inputs, proofs, actual failed conclusions and original indices remain at their current paths. The following commands restore the identical manifest to temporary storage for the unchanged SHA-checked reader.
+
 Every target has two independently fixed complete public Git identities in the manifest:
 
 - `current`: its entire pre-retirement representation at `7255a38d9031b52be2c1971e4ce256a00c78c9ec`;
@@ -48,8 +50,12 @@ Both commits retain the full files at their actual topic paths. No scientific by
 
 The [complete recovery reader](../scripts/restore_r771_completed_output.py) restores one indexed whole file. It first checks the exact manifest SHA256, then the fixed Git path, object size, whole SHA256 and Git object identity, and writes only a new output file. It performs no numerical model or optimization.
 
-```text
-python topics/visible-flex-larger-amplitude/scripts/restore_r771_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r771-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output FRESH_FILE.json
+```bash
+git fetch --filter=blob:none --depth=1 origin 654516fd70f55e82aafa3a06a3b91bacd5049297
+git show 654516fd70f55e82aafa3a06a3b91bacd5049297:topics/visible-flex-larger-amplitude/notes/2026-12-01-r771-completed-reproducible-output-manifest.json > /tmp/r771-completed-manifest.json
+git fetch --filter=blob:none --depth=1 origin 7255a38d9031b52be2c1971e4ce256a00c78c9ec
+git fetch --filter=blob:none --depth=1 origin 40341aeb2e07bbe34ea8647c962140045e10e8a5
+python topics/visible-flex-larger-amplitude/scripts/restore_r771_completed_output.py --manifest /tmp/r771-completed-manifest.json --repo . --index 0 --variant current --output FRESH_FILE.json
 ```
 
 Indices 0 through 17 select the complete manifest order. Use `--variant original` for the complete initial publication. The required commit objects must be available in the local checkout; the reader makes no network request and changes no ref. The ordinary equivalent is `git show COMMIT:FULL_PATH`, with the complete output identity checked against the manifest.
