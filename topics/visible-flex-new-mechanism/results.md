@@ -75,3 +75,6 @@
 - [14个移动接触区的完整物形、六个实际更新与未覆盖张量足](notes/2026-12-08-disjoint-smooth-ambient-fields-change-the-contact-gram-and-preserve-the-entire-world-shape-operator-of-the-torus-at-its-anchors.md)。48017628179：时材对数峰.260156→.217979，81时.216845，65时有限几何余+.001033；本支撑与当前注册的任意共享SPD相对误数值下界.181451。[自由SPD中心和完整形导](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)给整个材点上的比较门。
 
 - [六真实硬参数再5个紧邻接受步：完整第18球](notes/2026-12-08-five-successive-six-hard-steps-retain-the-complete-eighteenth-sphere.md)：48008231630，两J .404626/.414044，全部原有限门、末32站真焦区间证；旧Q完整log1.224197反增，共同g仍欠，只续step-04。
+
+- [闭Bour环面，全程厚度与开带度量](results/R940-the-hard-bour-shape-operator-and-both-balanced-shoulders-pass-through-the-full-pitch-interval-and-a-fixed-positive-collar-gives-a-thick-closed-torus.md)：42,212硬叶和1,534,713肩叶全过；一次固定a*>0得reach≥.267015、D₀<2.67003、δmat>.3185568D₀和δE>.179。
+- [十三个真实等面积形状与七次初径下降](results/R940-a-physical-radius-and-soft-wall-deformation-equalizes-the-complete-bour-torus-area-at-thirteen-pitches-with-a-measured-focal-deficit.md)：真面积独核差1.35e−10，后继十五相差2.90e−9、δmat约.32659D₀；初D降至2.675953，跨时κ与全g仍欠。
