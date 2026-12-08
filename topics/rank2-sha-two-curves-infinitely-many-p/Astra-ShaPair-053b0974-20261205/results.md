@@ -276,3 +276,9 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的真(2,1,1) ordinary三重积；它含原四次单臂L值及其逆角色因子。study p split K/inert k、两权一p-distinguished、所有finite root number+、BSV ordinary erratum适用，实际diagonal class在p crystalline iff该乘积零。空角及残表示为E137²⊕E219²。四角δ分母的整primitive比较仍缺，未由char0 class推出原augmentation非零。
 
 [完整证明](results/R57-twenty-eighth-supplement-a-self-dual-triple-product-for-the-four-selected-quartic-places.md)；[同步与适用范围](notes/the-d4-diagonal-class-and-source-sync24-20261208.md)。
+
+### R57第三十：原双角读数的固定权迹
+
+固定旧权11选择器与全局punctured distribution给真O/p^a双角截面在最大p-Sylow商下降；权12/24的E6商上，Tr(I·M_E4³^{-1}·M_B0A)=((s+1)(ell+1)/p^{b_s+b_ell})W_d(O)。系数unit，两study型和不同aux深皆成立，不作p-trace除法；此具体迹非零未证。
+
+[完整证明](results/R57-thirtieth-supplement-a-fixed-weight-modular-trace-of-the-two-original-tame-angles.md)；[适用范围与回执](notes/the-fixed-weight-original-trace-20261208.md)。编号29保留给已核BCG相关表，其规范正文正在恢复。

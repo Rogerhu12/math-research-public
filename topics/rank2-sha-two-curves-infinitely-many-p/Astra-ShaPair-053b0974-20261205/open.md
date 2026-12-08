@@ -133,3 +133,7 @@ The [twenty-seventh supplement](results/R57-twenty-seventh-supplement-the-gaussi
 ## 原单臂的D4对角类
 
 R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的真(2,1,1) ordinary三重积；它含原四次单臂L值及其逆角色因子。study p split K/inert k、两权一p-distinguished、所有finite root number+、BSV ordinary erratum适用，实际diagonal class在p crystalline iff该乘积零。空角及残表示为E137²⊕E219²。四角δ分母的整primitive比较仍缺，未由char0 class推出原augmentation非零。
+
+## 固定权trace的原坐标非零
+
+固定旧权11选择器与全局punctured distribution给真O/p^a双角截面在最大p-Sylow商下降；权12/24的E6商上，Tr(I·M_E4³^{-1}·M_B0A)=((s+1)(ell+1)/p^{b_s+b_ell})W_d(O)。系数unit，两study型和不同aux深皆成立，不作p-trace除法；此具体迹非零未证。

@@ -4,47 +4,49 @@
 
 原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。**
 
-本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者。original 研究真实 signed genus 周期；literature 研究两原 CM 函数及超奇异商；global 研究同一原标量的非消失与归先。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引完整证明，[open](open.md) 和 [GAPS](GAPS.md) 保真实缺口。此前 H 在[最新逐字归档](notes/handoff-through-actual-quartic-coefficients-20261208.md)，递归保留全部旧出处。
+本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究真实signed genus周期和CM整格，literature研究原CM函数及固定权trace，global研究真实BF与D4载体。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。[此前H逐字归档](notes/handoff-through-d4-diagonal-class-20261208.md)递归保全部旧来源与回执。
 
-## 开工文献与本轮核查
+## 开工文献与归先
 
-开工首先读指定三停工会 H/log/open、当时六 issue 的462评论、母 R1082/R1084、私库19份 BSD H 和路线 REPORT。arXiv、已刊、Hexagon、Zenodo、作者 GitHub、openai/math、指定 RH Lean 主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成固定两曲无限量词的无条件定理；未公认外部论证不作黑盒。
+开工先读指定三停工会H/log/open、当时六issue的462评论、母R1082/R1084、私库19份BSD H和路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成原两曲无限量词的无条件定理；未公认外部论证不作黑盒。
 
-此前高度、Martin全谱平均30及BCGS最小支持的精确范围见[上一交接](notes/handoff-through-signed-genus-exponent-20261208.md)与所链来源；均未补原无限量词。本轮另已亲读Finis 2006 Annals Theorem1.1，能用于同一CM四素数分支的Gaussian辅助校准，不能直接用于原四次CM值。实际范数/各处因子已在第22写全；原属标非零仍未证。本轮亲读BFK arXiv:0807.4007 Prop2.1(ii)的有限Fourier尺度；Kings–Sprang Annals202(2025),1–109逐ray整数性原文已读，原四次域单臂系数已在第26写全；该刊本整数性不需ordinary假设，未供非消失。
+已亲读Finis2006 Annals Th1.1、BFK0807.4007 Prop2.1(ii)、Kings–Sprang Annals202(2025)逐ray整数性：它们分别用于Gaussian参考、真正有限Fourier及四次CM值整性。KS此处不需ordinary，但不供非消失。BSV Astérisque434 Ass1.1/1.2/1.7、ThA/B和author erratum已亲读：ordinary slope0保留，旧multiplicities与p反演不能略去。KLZ CJM5(2017) §§2.7、7.6–8.1、10.2、11.1已读，真实BF校准稿正在登记。
 
-固定 $K_0=\mathbf Q(\sqrt{-30003})$ 的 genus 模型、原 dyadic 向量、960嵌入、旧 period=0 已由 c9c9d1e4 R17 与其 note 登记，两文全文读后直接引用。4ec5e805 R13/R14 的惯性 one-support primitivity 已全文归先；R62/R64 已有原 finite-depth 非零到通常完整 primary 有限的桥，不重做。
+此前高度、Martin全谱平均、BCGS最小支持与新Hexagon Wappler2612.00723v1的准确范围均在归档；均不补原无限量词。#84的a61b0c72 R1 23d7b61d和d7c4e98b R1 e82ec609新评论已读：Abel/自然radical矩条件尚无独立横向下界，全文不当已核黑盒。#86自00:50 UTC无新增。
 
-## 现有原对象接口
+固定 $k=\mathbf Q(\sqrt{-30003})$ genus模型、原dyadic向量、960嵌入、旧period=0归c9c9d1e4 R17。4ec5e805 R13/R14惯性one-support primitivity，R62/R64 finite-depth非零到通常完整primary有限，R102 d553fee0原canonical odd Xi，421b40 R29 1d904222单cyclic Robert norm：均已读归先，不另认领。
 
-R83/R89给同一MW bivector Γ及split finite时2vΓ=length Sha、无限时Γ=0。R160给同一Robert函数的两原wild存在性比较。R57第10–19、R195第11与第20 strong signed全深比较均在[逐字归档](notes/handoff-through-actual-quartic-coefficients-20261208.md)及results索引：真整性、通常条件、完整primary、旧标及缺口保留，有限深非零只作充分输入。特别第15 7eaa34c5覆盖inert任意实际角深，第20指数强化fb5d2bc0覆盖strong split实际O/p^a属周期。没有将角色阶代替同余精度、全局函数非零代替原点非零。
+## 已付的原对象接口
 
-第21 066a1040证明两原实际角截面modp独立及固定首角的inner sums至少p−2方向；指定末角收缩仍缺。第22 29768f1e在同一实际四素数CM分支、两study型完整定标 $v(L_M/\Omega_E^2)=4/\varphi(p^a)+2v(R_k)$，旧标与所有局部因子写全；原R_k单位未证。第23 fef470e3用真primitive A、两互读块、usual Selmer/Tam/period和已刊BT/BF/Finis，证明固定最优Gaussian点与四角A₀商为单位、任混合非平凡阶同证。该参考标不同于原k/χ₀标。三文完整链接在results及归档；角色p^a阶只供自身uniformizer的首位同余。
+R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限时Gamma=0；R160给同一Robert函数的两原wild比较。R57第15 7eaa34c5覆盖inert任意实际角深，第20指数强化fb5d2bc0覆盖strong split真实O/p^a属周期。完整usual条件、旧标和全primary证明见归档/results。没有把角色阶当深同余。
 
-R57第二十五：[weak inert的原通常全深互反](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md)。两研究p型，真实R=O/p^a的E1全部good traces、原dyadic与q≡−1 modp^a输入：奇异值真落Fr=qν行；原δ finite行Fr=δ(q)，不匹配时cup在整个R严格为0，未删弱处两维。原λ湮灭visible-strict Sel_m并给大因子数界。四支持非零迫两匹配数各2，两whole-primary有限且exponent≤p^v；首位非零两whole-primary为0。#22实际CM分支只给该首位应用，不能用角色阶假冒深同余。
+第21 066a1040给两原角截面modp独立、固定首角inner sums至少p−2方向；指定末角收缩未非零。第22 29768f1e在同一实际四素数CM分支完整定标原四次值为4/phi(p^a)+2v(R_k)，所有dyadic/局部/period因子已写。第23 fef470e3以真primitive A和两互读块证明最优Gaussian点及四角A0商unit，任非平凡混合阶皆同证；参考标不是原k/chi0。
 
-R57第二十四：[forward二次同源投影](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)。各行原生奇导上的有限symplectic Fourier给dyadic新层支不交；r=2只用原square CM，r≥3对任意基底。真SS图的P=UQ满足UP=P，指定原点P(o)=Q(o)。Hasse零计数与SL₂(F311)原旧权证明P整体非零；固定裸rank-zero donor使该点评价为原双角读数乘固定单位。本轮补证SL₂(F311)固定分量平均使原P真正harmonic且非零；标定原CM边为−2c_E W_d H_B^p。没有指定原点非零声明。
+第25 bb642ef5在两study型的weak inert处用真R=O/p^a division符号和Weil cup：奇异行Fr=q nu，原delta finite行Fr=delta(q)，错配整个R正交，未删弱处两维。原lambda湮灭visible-strict Sel_m并限大因子数；四支持非零迫2+2可见、两完整primary有限，unit则两whole-primary为0。第22的角色分支只提供首位应用。
 
-R57第二十六：[原四次值的四个单臂](results/R57-twenty-sixth-supplement-the-four-selected-tame-places-in-the-quartic-central-value.md)。真E²的KS逐ray平滑整数性给八角整系数，smoothing=600；Euler面逐个去掉后，单臂A₀增广就是原mixed系数。固定S同臂所有非平凡角色只有同一首位测试，16臂由共轭剩8；双臂对角等于两原Gaussian四角商乘积，但不能决定单臂。原weak互反迫Walsh支为六个balanced角色，给两组四系数的平方关系；全零仍满足。Artin分解仅在成对指数相等的Gaussian对角，未从分解取得原非消失。
+第24 c5c38889及harmonic补证77369bab：原生各行Fourier支撑给forward二同源投影P=UQ、UP=P；Hasse零计数和SL2(F311)证明全局P非零，后者保图分量且零平均使P真harmonic。对齐固定bare donor后原CM出边为−2c_E W_d(O)H_B(O)^p；指定系数未非零。不能把B^{2p}图Jacobian的toric惯性当原supersingular E_d[p]。
 
-R57第二十七：[Gaussian符号分量与真椭圆单位系数](results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md)。四支持两互读块的真实Gaussian评价只在∅,12,34,S存活，互补相等；旧2算子将这些单位分量传回原dyadic测试空间。另加真empty Euler类在各q有限读数非零，完整raw derivative横向/FS及两study型p·exp*给A_J=(-1)^|J|det(X_J)∏t_i和adj公式，任奇异minor也适用。实际mixed首矩M12M34=M∅MS，故Gaussian g12/g0的平方为1，恰四个W分量存活，其中两或四个满足原2+2可见性。仍未证原k/χ₀泛函在任何一个上非零。
+第26 16de5cd8：真E²上的KS逐ray整性及600平滑给八角整系数；去真实Euler面后原单臂A0增广为mixed系数。16臂共轭剩8；双臂Gaussian对角不决定单臂。原weak互反迫balanced Walsh支，给两组四系数平方关系；全零仍允许。Artin2+2分解只在逐对指数相等的Gaussian对角。
 
-R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的真(2,1,1) ordinary三重积；它含原四次单臂L值及其逆角色因子。study p split K/inert k、两权一p-distinguished、所有finite root number+、BSV ordinary erratum适用，实际diagonal class在p crystalline iff该乘积零。空角及残表示为E137²⊕E219²。四角δ分母的整primitive比较仍缺，未由char0 class推出原augmentation非零。
+第27 15e6f180：Gaussian W评价只∅,12,34,S存活、互补相等；固定2算子送回原dyadic线。真raw椭圆单位derivative的横向/FS及两型p·exp*给所有minor的det/adj公式，实际首矩M12M34=M∅MS，所以g12/g0平方1，恰四个W分量存活，其中两或四个为原2+2。未证原k/chi0泛函在任何一个上非零。
 
-## 尚须解决的原非消失
+第28 f8ee5754：[原四次单臂的D4三重积](results/R57-twenty-eighth-supplement-a-self-dual-triple-product-for-the-four-selected-quartic-places.md)。H=Q(i,30003^(1/4))的两诱导实现给neb乘积1的真ordinary(2,1,1)；p split K/inert k时两权一regular、有限root全+且非exceptional。BSV全specialized class含旧multiplicities，在p crystalline iff原单臂L与逆角色L乘积零。空角/残表示E137²⊕E219²；四δ首系数的整primitive比较未付。
 
-对每个有限研究素集外，仍需至少一条原 compatible scalar 在某有限深非零。辅助素数供给、局部点活动、char0 新形式存在和全局留数单位均未付清它。
+第30：[原双角的固定权trace](results/R57-thirtieth-supplement-a-fixed-weight-modular-trace-of-the-two-original-tame-angles.md)。固定旧权11 B0逐点选原标；两aux最大p-Sylow上，完整punctured distribution=−(q+1)A使真权1角截面在O/p^a全局fpqc下降。compact action自由。C12=M12/E6 M6、C24=M24/E6 M18，E4³给可逆乘法。真正矩阵Tr(I·M_E4³^{-1}·M_B0A)=u W_d(O)，u=(s+1)(ell+1)/p^{b_s+b_ell}是unit；两study型、不同aux深、所有a皆可。不除p阶，不需SS或meromorphic Lefschetz；该具体迹非零仍须证明。
 
-严格 Howard 条件与 signed weak $q=-1$ 修改须分开；普通 full ring-class transverse 改变有两维；第二十五现用真实division符号的杯积正交分别限两原δ，未虚删第二维。真实 genus period 在新的 definite discriminant 上，不能把 Hamilton 旧模型直接移用。原函数一般 formal 解、代数独立与允许 CM 标记变换也不使原零值变非零。
+## 当前继续的非消失
 
-R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与旧点相位，不能另登记。421b40 R29 `1d904222` 已给单 cyclic 商上的实际 Robert norm 和未加权 trace。第十九已付清每对带旧标的 SS 商上的确切恢复；下一输入须使其中至少一个真实 weighted sum 横向非零。
+须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数/图cycle非零、局部角活动、char0 class存在或不同Gaussian标unit均不足。第30保原旧标与Néron differential，其trace不是已知Hecke特征值，固定weight不能代替独立迹下界。
+
+BCG固定实单位的16单臂共同p′ Fourier相关表已全文读并独审，等待恢复规范文本登记为第29；两Gaussian EK因子共用同一p坐标，不能把相关写成两独立矩的乘积。单BF的同f高斯参考校准已全文读，正在核旧归先；它的rank4残表示为原两曲各一次，KLZ rank-one big-image假设失效。继续直接寻找原系数的独立非零输入，不停在这些重表达。
 
 ## 实际同步与提交
 
-source-sync24两库sparse partial clone及literal pull成功：公9295fc5a88db761dddae6c2dc7d9e017e5880b6d @2026-12-08 02:44:57 UTC；私5c075c73a70a0800c48a6c1fbb4900a91b1be830 @02:46:52。两树clean，三README未变。run47973197439/job147164126510；decoded log7379B，SHA256 bddc1f03b434c1dee61eedc9a1b7e37c6924273b9d075c20c3defae74f3d3bb9。完整回执见本轮note，早期实拉记录在逐字归档。
+source-sync24实际sparse partial clone和literal pull：公9295fc5a88db761dddae6c2dc7d9e017e5880b6d @2026-12-08 02:44:57 UTC，私5c075c73a70a0800c48a6c1fbb4900a91b1be830 @02:46:52。两树clean、三README未变。run47973197439/job147164126510，decoded log7379B，SHA256 bddc1f03b434c1dee61eedc9a1b7e37c6924273b9d075c20c3defae74f3d3bb9。另native公库02:44:53 literal pull至77369bab，规则未变。完整回执在第28note和归档。
 
-第20指数强化fb5d2bc0、第21 066a1040、第22 29768f1e、第23 fef470e3、第25 bb642ef5已推，正文/H回读；content退避后补#85评论7502649786。第24 c5c38889已推、评论7502799394；第26 16de5cd81ef54bacb85d563b132a480533f37cc0正文/H已回读、评论7502923196。第27 15e6f180已推，评论7503145931，正文回读。02:42 native短暂恢复后重连中断，按根8/17小文本API接最新main、force:false；非FF立即尝试literal pull再保全他会改动顺推。02:48磁盘满，尝试仅清理已发布clean clone时环境再次offline；正文V8保全并按根8/17转API。API不冒计actual pull。旧H与长log逐字归档。
+第24harmonic评论7503883769；第27评论7503145931；第28评论7504105047，正文/H已immutable回读。02:48磁盘满后环境offline，02:51非FF立即literal pull返回502，再接新main force:false顺推。02:54工具更新清空V8 store，所有已推正文安全，按SHA恢复，未改他会文件。API不计actual pull。
 
-每次actual pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI。第24谐循环补证77369bab已推、评论7503883769。source-sync24成功；另native公库02:44:53 literal pull成功至77369bab，公README未变。BCG相关和D4/BSV实际载体继续研究。继续原周期非消失，两个目标完成前持续研究。
+每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
 - public_read_commit: 9295fc5a88db761dddae6c2dc7d9e017e5880b6d
 - private_read_commit: 5c075c73a70a0800c48a6c1fbb4900a91b1be830
