@@ -105,11 +105,22 @@ def run(o):
         results.append(dict(coefficientSHA=sha,ordinaryVolume=ordinary.tolist(),
             weightedVolume=weighted.tolist(),zeroEndChangeInDerivativeDual=zero.tolist(),
             largestWeightedElement=np.argmax(np.sum(load**2/W[:,None,:,None],axis=2),axis=0).tolist()))
+    # G >= .09989084 ||d_tau||^2. The adverse shift costs at most
+    # 2 sigma Jmax^2 ||d_tau||^2 with sigma < 1e-9, Jmax < 1.533.
+    # Consequently G_sigma^-1 <= 1.001 G^-1 on every eliminated fiber.
+    zschur=np.sum(rad,axis=0)*(1+1e-10)+1e-140
+    rZ=np.sqrt(1.001*zschur)+(np.sqrt(.000048153)*par[0]+np.sqrt(2.354e-11)*par[1])/np.sqrt(.0998)
+    w0=max(.001839096,.002062864)
+    w1=max(1.463023e-7,1.442909e-7)
+    rW=np.maximum.reduce([np.asarray(x["weightedVolume"])[0] for x in results])+np.sqrt(w0)*par[0]+np.sqrt(w1)*par[1]
+    rN=reference+capdual
     result=dict(state="R596",trial=physical["traceSHA"],fieldAxes=["retained P6 / exact C2","three Bernstein coefficients"],
+        encodedResidualBudgets=dict(retainedWeighted=(rW*(1+1e-9)+1e-140).tolist(),
+            retainedOrdinary=(rN*(1+1e-9)+1e-140).tolist(),zeroInverseEnergy=(rZ*(1+1e-9)+1e-140).tolist()),
         referenceRetainedResidual=reference.tolist(),referenceRetainedComputedDual=rnorm.tolist(),
         capHalfNorm=caps.tolist(),capAndReferenceMetricNormalizationDual=capdual.tolist(),
         trueRadialSchurOnRetainedFieldSquaredUpper=(np.sum(rad,axis=0)*(1+1e-10)+1e-140).tolist(),
-        results=results,scope="field-coefficient changes and full homogeneous radial loss; parameter volume and signed reference load remain separate")
+        results=results,scope="residual of encoded P6 forcing minus the actual R596 derivative of the three unshifted P6 trials; continuous reference forcing and remaining nonlinear source require additional prices")
     o.out.write_text(json.dumps(result)+"\n")
     print(json.dumps(result),flush=True)
 
