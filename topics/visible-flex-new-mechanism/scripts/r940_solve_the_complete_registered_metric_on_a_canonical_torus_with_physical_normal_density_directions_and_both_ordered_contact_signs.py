@@ -118,7 +118,15 @@ def main():
     pick=json.loads(Path('canonical_world_selection.json').read_text())
     world=CanonicalWorld(previous,pick['source']);cap=world.lam*world.cap
     ts=np.linspace(0,1,15);small=material(SH,0.)
-    raw=[world.jets(t,small) for t in ts]
+    bank=np.load(previous/'canonical-normal-density-physical-shape-directions.npz')
+    if str(bank['source'])!=pick['source'] or not np.array_equal(ts,bank['time']):
+        raise ValueError('saved physical directions have a different source or time variable')
+    raw=bank['base_six'];shape=bank['cartesian'];nt,nw=shape.shape[:2]
+    diagnostics=json.loads((previous/'complete-canonical-normal-response-and-velocity-comparison.json').read_text())['phase_controls']
+    for i in (0,len(ts)//2,len(ts)-1):
+        z=np.arange(0,len(small),max(1,len(small)//14))
+        if abs(world.jets(ts[i],small[z])-raw[i,z]).max()>2e-9:
+            raise ArithmeticError('saved normal fields disagree with their physical parent')
     from canonical_input_chart import positive_chart
     chart=positive_chart(previous,world)
     charted=[]
@@ -126,19 +134,7 @@ def main():
         q,J=chart(t,small);Wq=world.jets(t,q);T=J.swapaxes(1,2)@Wq[:,1:3]
         charted.append((q,J,Wq,T))
     GG=np.array([v[-1]@v[-1].swapaxes(1,2) for v in charted])
-    raw_metric=np.array([W[:,1:3]@W[:,1:3].swapaxes(1,2) for W in raw])
-    logarea=.5*np.linalg.slogdet(raw_metric)[1]
-    mid=(logarea.max(0)+logarea.min(0)).reshape(SH)/2
     base,H=price_all(GG,18);Q=np.linalg.inv(np.linalg.cholesky(H));e0=base['whole_table_primal_epsilon']
-    shape=[];diagnostics=[]
-    for t,W in zip(ts,raw):
-        c,r=basis(world,t,small,W,mid);shape.append(c);diagnostics.append(r)
-    rates,rate_info=integrated_velocities(raw,small,ts,SH)
-    shape=np.concatenate([np.array(shape),rates],axis=1);nt,nw=shape.shape[:2]
-    report(out,'nonrigid-speed-and-physical-metric-velocity-projection-on-the-canonical-family.json',rate_info)
-    if max(r['adjoint'] for r in diagnostics)>2e-9:raise ArithmeticError(diagnostics)
-    np.savez_compressed(out/'canonical-normal-density-physical-shape-directions.npz',time=ts,cartesian=shape)
-    print('complete density response and its physical Cartesian realization',diagnostics,flush=True)
     A=Q@GG@Q.swapaxes(1,2);ev,vec=np.linalg.eigh(A)
     sev=np.maximum(1-ev[...,0],ev[...,1]-1);select=np.flatnonzero(sev.max(0)>e0-.10)
     if len(select)<80:select=np.argsort(-sev.max(0))[:80]
