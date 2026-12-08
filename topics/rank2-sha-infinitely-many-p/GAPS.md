@@ -4,6 +4,17 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 分裂素数上的原首导数（R1385–R1388）
+
+对固定曲线 $D:y^2=x^3-648$，取 $p\equiv1\bmod24$、在所指固定旧射线域、$D'[2]$ 及 R1388 指定有限扩张中全分裂的充分大素数，其中 $D':y^2=x^3-200$。这个素数集合有正密度。原两个环面周期给出同一整函数 $R_p(X)$，满足 $R_p(0)=0$ 与
+\[
+\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(D/\mathbf Q)
+ \le \operatorname{ord}_{0} A_{D,p}=2\operatorname{ord}_{0} R_p .
+\]
+因此，只要在无穷多个这样的 $p$ 证明 **$R_p'(0)\ne0$**，固定 $D$ 即完成目标。导数具有任意有限的正估值也足够。R1386 的固定次数 Hecke 计算已准确给出导数模 $p$，源自同一表示、同一整格与两个完整旧环面；导数为零模 $p$ 的情形仍需区分更深的非零值与精确零。[两端相位与参考单位](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)、[整周期族与有限计算](results/R1386-an-integral-ordinary-family-for-the-two-original-split-toric-periods.md)、[原阶数恒等式](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
+
+已经逐素数证明 $D$ 的整个通常主部分别在 $5,7,11,13$ 有限；$D'$ 已在 $7,11,13$ 证明。固定辅助素数 $7$ 还给完整三行组合的至多四个零点界。这个界约束的是变化的权。惰素处分解 Gauss 和、或把非零共轭值移回所求角色，仍缺原指定素位的深度上界。[五、七处的完整计算](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)。
+
 ## R1384 后的全局缺口
 
 两条固定秩二曲线 $D:y^2=x^3-648$、$D':y^2=x^3-200$ 的整个通常 $11$、$13$ 主部均已证明有限。惰素处两条原低权中央值现在可同时排除零。固定 $r$ 后，$p\le X$ 的惰素至多有 $O_r((1+\log\log X)^2)$ 个例外，其余处两值之比的代数次数超过 $r$。证明在 $F=\mathbf Q(\sqrt{-3},\sqrt[3]{15})$ 上保留完整 $360$ 层，使用同一个 Galois 自同构移动两行。它给出复值非零和共轭之间的区分；同一个自同构可以移动 $p$ 上的素位。[两曲线的小素数证书](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)、[惰素相对密度一](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)、[次数与例外集的精确结论](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
