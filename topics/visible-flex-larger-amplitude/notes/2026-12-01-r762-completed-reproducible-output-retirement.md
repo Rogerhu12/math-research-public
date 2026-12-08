@@ -1,4 +1,6 @@
 # R762 四份已结束派生报告的完整生产链与恢复责任
+2026-12-08：已结束的恢复行政目录（30521 B）由上述固定可达历史整件恢复；全部原科学源码、独立参数和证明仍在原路径。恢复器继续核原全文 SHA256，不更改历史输出身份。
+
 
 本件依据根 README 第15条，为四份已经自然返回的可重生成科学报告给出普通 CLI 退件资格与恢复方法。操作是否实际成功，由随后真实发布收据及主线身份确认。本次未执行数值科学、重演、AST、fixture 或科学准入试验。
 
@@ -75,15 +77,17 @@
 
 ## 全字节历史恢复，无科学执行
 
-完整 manifest `topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json`：30521 B，Git `1f80412a1091d96d0eda20871003a6d40e174b78`，SHA256 `cc987071b1184f2d18290906495b59da7a2ed03ecfe942d88e4ddf25f276e9bf`。完整读器 `topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py`：3340 B，Git `f27f20d2e30e65dc3979c0d48e30554204698d69`，SHA256 `6652a0dcc7c42d2b79efb43b4daa9dcb34ef62f30192f9dc0163871365bf9579`。
+[完整 manifest](https://github.com/Rogerhu12/math-research-public/blob/0142c836951369ea5c552d06ca6f70f8d9de6e67/topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json)：30521 B，Git `1f80412a1091d96d0eda20871003a6d40e174b78`，SHA256 `cc987071b1184f2d18290906495b59da7a2ed03ecfe942d88e4ddf25f276e9bf`。完整读器 `topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py`：3340 B，Git `f27f20d2e30e65dc3979c0d48e30554204698d69`，SHA256 `6652a0dcc7c42d2b79efb43b4daa9dcb34ef62f30192f9dc0163871365bf9579`。
 
 读器固定 manifest 全文 SHA 和原 run 的四个路径，先核完整历史路径 Git 与元数据大小，再核整件 bytes/SHA256/Git。输出须为新文件；不拆片，不转码，不执行 solver。选择 index0至3；`original` 与 `current` 是两种全原文表示。
 
 ```bash
+git fetch --filter=blob:none --depth=1 origin 0142c836951369ea5c552d06ca6f70f8d9de6e67
+git show 0142c836951369ea5c552d06ca6f70f8d9de6e67:topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json > /tmp/r762-complete-manifest.json
 git fetch --filter=blob:none --depth=1 origin 20017436cc49bf9d136b0b6ce8ce3faaa614dec1
 git fetch --filter=blob:none --depth=1 origin 5ef38d422c8a4e17aa357fd578b0015e338032c9
-python topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output restored-r762-current.json
-python topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json --repo . --index 0 --variant original --output restored-r762-original.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py --manifest /tmp/r762-complete-manifest.json --repo . --index 0 --variant current --output restored-r762-current.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py --manifest /tmp/r762-complete-manifest.json --repo . --index 0 --variant original --output restored-r762-original.json
 ```
 
 ## 将来完整科学重新生成
