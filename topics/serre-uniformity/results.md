@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius**（已证明）：[完整证明](results/R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius.md)。五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。
+
 - **R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion**（已证明）：[完整证明](results/R2119-ordinary-cm-contacts-at-every-original-nonsplit-cartan-level-without-a-companion.md)。去CM伴随/共同二次场假设：对任一原全N与固定有理CM j*，所有k-split q≥5正接触以E自身Frob t_q,s_q和n_q=N/gcd(N,|t_q|s_q)满足Σn_q v_q(J−j*)logq≪ε,j* N^ε(1+H)；split/ramified于k的全N部分一次整除t_qs_q。单真L=p^h在q<L²/4可用一次Frob，q≤L^(2−δ)质量=o(H)。固定有限split support占ηH即全depth/全增强积有界，含全三倍/全偶及任大分母；q=p由普通惯性实际排除，不丢该分支。一般巨大标量Frob接触余支仍留。
 
 - **R2119-ordinary-contacts-with-the-actual-cm-companion-and-projective-frobenius-depths**（已证明）：[完整证明](results/R2119-ordinary-contacts-with-the-actual-cm-companion-and-projective-frobenius-depths.md)。真E[N]≅A[N]的全部普通CM接触q，以实际好模Frob π_q定义s_q、n_q=N/gcd(N,s_q)，付Σn_q v_q(j−j_A)logq≪ε,A N^ε(1+H)，且每g|N的g|n_q质量≪A2^ω(g)(1+H)/g。覆盖j0/1728全三倍/全偶指数及五域第三接触；q≤N^(2−δ)质量=o(H)，正质量必须集中于近全N标量Frob。用真实比较先除标量再取regular centralizer两根，不偷换几何twist的整数trace；这是有真CM伴随的结论，尚非全体原E界。

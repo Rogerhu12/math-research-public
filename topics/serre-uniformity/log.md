@@ -335,3 +335,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 去CM伴随/共同二次场假设：对任一原全N与固定有理CM j*，所有k-split q≥5正接触以E自身Frob t_q,s_q和n_q=N/gcd(N,|t_q|s_q)满足Σn_q v_q(J−j*)logq≪ε,j* N^ε(1+H)；split/ramified于k的全N部分一次整除t_qs_q。单真L=p^h在q<L²/4可用一次Frob，q≤L^(2−δ)质量=o(H)。固定有限split support占ηH即全depth/全增强积有界，含全三倍/全偶及任大分母；q=p由普通惯性实际排除，不丢该分支。一般巨大标量Frob接触余支仍留。
 核验：16215源root/global/kummer全文独审；π²=tπ−q的同一整系数、Cartan代数饱和、ramified Jordan排除、q=p惯性及特殊residue的m/3厚度全核；直接复用已发表完整graph格与Smith证明。
 实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius.md完整证明及五表同步。
+五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。
+核验：源15330 root/height全文独审，Q五系数及Q|c4³−c4A³G²、Res(C4,G)=2^16d^6与Res(Q,G)=64d³全部exact BigInt证书；q3长模、2/3惯性模的simple根、H≥Nlog(N−1)、逐p^i moment及primitive norm消费者全付。
+实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。
