@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1346（第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶）**。在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。[完整证明](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
+
 - **R1345（新的秩零一二三次循环及五处完整环面投影）**。固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。[完整证明](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)。
 
 - **R1344（整 Ohta 模块及两种权一纤维）**。由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。[完整证明](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)。

@@ -27,3 +27,9 @@
 固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。[完整证明](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)。
 
 实际同步：2026-12-08 03:26:50 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f8673c805b9399421587a70baa4d308867d95821**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1346：第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶
+
+在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。[完整证明](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
+
+实际同步：2026-12-08 03:26:52 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ce6888b29c8fd65d47620d288f36ba6a49f18f2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
