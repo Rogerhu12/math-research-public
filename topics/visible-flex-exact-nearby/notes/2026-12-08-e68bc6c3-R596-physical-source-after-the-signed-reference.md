@@ -22,3 +22,13 @@ On each of the 11906 original reference source intervals choose a continuous flu
 The boundary terms cancel at every interior grid point. Integrate \(p_j^2\) and \((\widehat f_j+p_j')^2\) by ten-point Gauss quadrature with enclosed nodes and weights. The highest degree is eighteen. Add the original unrestricted magnitude error to the second component in cell \(L^2\) and apply its dual weight \(1/(1+9j^2)\). The angular factor for \(j>0\) is two. The sign convention for the physical load can reverse both components without changing these squared bounds.
 
 Run 48007308343, job 147276522182, gives reference body bounds \(3.026382\,10^{-15},1.988963\,10^{-15},1.194590\,10^{-15}\) on \(257\!:\!354,300\!:\!354,333\!:\!354\), respectively. Add the already proved \(j\ge355\) reference component in quadrature. Applying the full R596 displacement and both end charges then gives the three complete high-index estimates in the first paragraph. [Continuous signed flux calculation](r508_physical_material_integral/r596_radial_source_flux.py)
+
+
+### Angular average on the actual displaced contour
+
+For the same reference body above \(j=354\), one obtains the sharper bound \(3.497985\,10^{-16}\). On the physical line \(\Im x=s=.07158\), write \(r=e^{-s},a=\mathrm{binary64}(.43)\). The Möbius coordinate satisfies
+\[
+ e^{2|\Im y|}=\frac{1+a^2r^2-2ar\cos(\Re x)}
+ {r^2+a^2-2ar\cos(\Re x)} .
+\]
+This ratio increases with the cosine because \((1-r^2)(1-a^2)>0\). Divide \([0,\pi]\) into 2048 equal subintervals and evaluate the ratio at each left endpoint. A degree-24 even Taylor truncation bounds the cosine from above on this range and the two enclosed rational bounds on \(\pi\) enclose every endpoint. If \(q\) is the resulting square root, the R497 cosine coefficient \(c_j\) contributes at most \(c_j(q^j+q^{-j})/2\). All 195 coefficients are included. Every height stays below .18, where the R567 certificate gives \(\Re W_b>.37684\). Squaring, summing the 2048 equal slices and using reflection gives the normalized contour \(L^2\) bound .008854006 on either line. Plancherel supplies the angular tail \(<1.153032\,10^{-13}\); multiplying by \(\sqrt{\int w_b^4}\) and dividing by \(\sqrt{1+1065^2}\) gives the stated full material body bound. This estimate concerns the R497 forcing used in the expansion from that fixed state. [Directed slice calculation](2026-12-08-e68bc6c3-R596-angular-mean-square-reference-contour.mjs)
