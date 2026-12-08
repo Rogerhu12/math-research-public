@@ -2,7 +2,7 @@ import {I,U,Z,ONE,add,sub,mul,div,log,exp,sqrt,scale,toFloat} from './2026-12-06
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
 const max=(a,b)=>I(a)[1]>I(b)[1]?I(a):I(b),min=(a,b)=>I(a)[1]<I(b)[1]?I(a):I(b);
 import {graphTable,reflectedTable,weightedMass,primitivePrice} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
-const layered=process.argv.includes('--layers');
+const peel=process.argv.includes('--free-edge'),layered=peel||process.argv.includes('--layers');
 const split=layered||process.argv.includes('--two-primitives'),sharp=split||process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
 const powers=split?[14,15,19,26,42]:sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=split?[24576,57344,524288,67108864,2**42]:sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
@@ -30,6 +30,31 @@ const cs=new Map();function loss(a,m){
  const z=split?min(sy,A(P(layered?'1.705e11':'4.25e18',exp(P('-.00362',m))),P(layered?'8.522e18':'2e23',exp(P('-.00362',A(m,P('.304',a))))))):delta(m);
  cs.set(key,z);return z;
 }
+function oneFree(a,b){
+ const Xh=P('1.21582','1.21582',1918),cache=oneFree.data??=(new Map());
+ function prices(v){if(cache.has(v))return cache.get(v);
+  const margins=[...Array.from({length:99},(_,i)=>300+150*i),16000,19000,24000,30000,40000,60000,100000].reverse();
+  let prior=[],free=[],prev=U,err=Z,rest=null;
+  for(const m of margins){
+   const k=k0(v,m);
+   if(k>0){
+    const e=P(sy,loss(v,m));
+    let low=P(130,e);
+    for(const [g0,h] of prior) low=min(low,A(h,P(g0,e)));
+    const gk=g(k);prior.push([gk,low]);const z=A(P(gk,im),low);rest=rest?min(z,rest):z;
+   }
+   const K=Math.floor((.636*v-m)/1.364);if(K<1)continue;
+   const active=sub(P('.636',v),P('1.364',K)),near=sub(P('.94',v),P('1.06',K));if(active[0]<0n||near[0]<0n)continue;
+   const eps=min(Xh,P(32,A(P('1.705e11',exp(P('-.00362',active))),P('8.522e18',exp(P('-.00362',near))))));
+   const r=D(1,3*K);err=A(err,P(sub(prev,r),eps));prev=r;
+   free.push([A(P(Xh,r),err),A(D(P(Xh,Xh,r),2),P(Xh,err))]);
+  }
+  if(!rest||!free.length)throw Error('one-side projection missing');
+  const value={free,rest};cache.set(v,value);return value;
+ }
+ const left=prices(a),right=prices(b);
+ return P(D(2,3),'1.000003',left.free.map(([h,c])=>A(c,P(h,right.rest))).reduce(min));
+}
 const memo=new Map();
 function R(a,b){
  if(a<b)return R(b,a);if(!full)return chain(a,b);
@@ -45,10 +70,13 @@ function R(a,b){
  for(const [m,p] of choices){const k=k0(a,m),l=k0(b,p),step=650;if(Math.min(k,l)<=step)continue;
   const r=A(P(g(k),im),P(g(l),loss(a,m),sy),P(g(k-step),loss(a,m),loss(b,p)),P(g(l-step),loss(a,m+step),loss(b,p)),P(130,loss(a,m+step),loss(b,p+step)));
   const bound=P(D(2,3),'1.000003',r); ans=ans?min(ans,bound):bound;}
+ if(peel){const aux=min(oneFree(a,b),oneFree(b,a));ans=ans?min(ans,aux):aux;}
  if(!ans)throw Error('empty outer projection'); memo.set(id,ans);return ans;
 }
 const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
+if(peel&&!process.argv.includes('--next-border')){const js=[16384,18432,24576,32768,49152,65536,131072,262144,524288],bounds=[3067.933,1757.373,641.658,292.441,118.908,69.111,23.050,9.256,4.123];
+ const rows=js.map((j,i)=>{const v=up(oneFree(j,j));if(!(v<bounds[i]))throw Error('outer edge');return [j,v];}); console.log(JSON.stringify(rows));process.exit(0);}
 if(layered){const {priceLayers}=await import('./2026-12-07-e68bc6c3-R580-layered-comparison.mjs');
  console.log(JSON.stringify(priceLayers(R,count)));process.exit(0);}
 const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
