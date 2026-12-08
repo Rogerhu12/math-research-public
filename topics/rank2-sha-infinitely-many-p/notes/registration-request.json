@@ -1,46 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "aabdc9bb1af53023d6a97ce1ad402b1369d7bd8b",
+  "reviewed_commit": "573d2931a9f85b78d9e14c8f0d1c7e127bf7751d",
   "entries": [
     {
-      "number": 1343,
-      "source": "notes/2026-12-08-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md",
-      "source_blob": "f3bb2a02ef974f86c2bf84045bd7236eb2837591",
-      "result": "results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md",
-      "title": "原高斯 Rankin 家族的两个 Teichmüller 单位特化",
-      "summary": "在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。"
+      "number": 1348,
+      "source": "notes/2026-12-08-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md",
+      "source_blob": "50e2debfcc6dcb5aa236c6ba56231eb6c57b0011",
+      "result": "results/R1348-the-two-one-prime-bocksteins-and-the-strict-gaussian-height-line.md",
+      "title": "两个单素位 Bockstein 与固定高斯曲线的严格高度线",
+      "summary": "完整二下降给固定 C34 的秩恰二；实际广义 Jacobian 对数证明反循环混合高度非零，并给两个单素位 Bockstein 在有理点平面的确切差。至少一个单素位方向有一次初等因子；整个二阶上同调仅为一次因子才等价于通常主部有限，额外 Selmer 方向仍待排除。"
     },
     {
-      "number": 1344,
-      "source": "notes/2026-12-08-the-integral-ohta-module-and-its-two-weight-one-fibers.md",
-      "source_blob": "82a7f21ff27bc6b9265eed824641b7de994b990a",
-      "result": "results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md",
-      "title": "整 Ohta 模块及两种权一纤维",
-      "summary": "由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。"
-    },
-    {
-      "number": 1345,
-      "source": "notes/2026-12-08-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md",
-      "source_blob": "8349368007c3240fe4d039d899060297450c7321",
-      "result": "results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md",
-      "title": "新的秩零一二三次循环及五处完整环面投影",
-      "summary": "固定三条曲线的解析秩零、一、二及秩二独立点均有证明；完整局部表示给两投影同一非零归一及真实通常主部判据。六曲线整数区间证书和十五投影由 Actions 全部验证；高秩原系数的跨素数非零仍开。"
-    },
-    {
-      "number": 1346,
-      "source": "notes/2026-12-08-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md",
-      "source_blob": "113cb67ac7b0764850d51c1523e5a1deac30757a",
-      "result": "results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md",
-      "title": "第一壳 Frobenius 迹及原 Heegner 比值的精确积分阶",
-      "summary": "在真正第一壳构造紧 Frobenius 迹，求其全部谱与 Fredholm 行列式，并证明原比值零阶恰等于完整刚性函数可继续积分的次数。全函数的谱极限严格非零，指定首阶能否出现仍待算术输入。"
-    },
-    {
-      "number": 1347,
-      "source": "notes/2026-12-08-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md",
-      "source_blob": "c2e189b9becc1288957e38100863c0d6378a4c23",
-      "result": "results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md",
-      "title": "高斯权一交点的原循环 Beilinson–Flach 类",
-      "summary": "由完整插值、同一局部调节子及全局注入性，确定两 CM 分支的真实循环类为 Kato 类与对侧 L 函数之积。原中心类全部为零，秩二分量的首导出类落在固定有理点平面；其非零足以推出整个通常主部有限，另外两支只读同一导数。"
+      "number": 1349,
+      "source": "notes/2026-12-08-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md",
+      "source_blob": "e8c43a2d99f8b7a4edbfff76cb6e9443b01fbe4f",
+      "result": "results/R1349-two-rank-two-curves-in-one-fourth-order-toric-quotient-of-a-fixed-rank-zero-newform.md",
+      "title": "两条秩二曲线在同一定四元数球上的四阶原比值",
+      "summary": "将固定 E−648、E−200 的两个原函数接到同一秩零 newform、同一判别式五四元数代数及同一真实球；两个实际秩零扭曲只作单位分母。完整第二矩非零可同时控制两曲通常主部，第三矩非零可控制至少一曲；所需跨素数非零仍未证明。"
     }
   ]
 }
