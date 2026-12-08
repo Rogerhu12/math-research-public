@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1361（高斯有限单位的分歧坐标与原单素函数零点值）**。真实分歧局部对数格、整数有界测度和有限 Gauss 因子证明原 Kummer 深度等于 CLS 单素级数 H_P(0) 的估值；下降中心是参数 p。通常 Selmer 余秩 s 迫此深度至少 s，并以模 p^(s+r) 比较原经典临界值；仍需无穷素数的严格上界。[完整证明](results/R1361-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
+
 - **R1360（第三类核把高斯移动 étale 轨道化成固定旧点留数）**。特征零 sigma 核在每个非零 étale 核点只有指定简单留数；Teichmüller 权的完整截断给任意有限精度的读数公式。原模 p³ 三项因此只需固定旧分点与原点的完整留数，不再输入移动 p 分点坐标；完整和的无穷素数非消失仍待证明。[完整证明](results/R1360-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)。
 
 - **R1359（两个权一超奇异 Hecke 扩张与完整混合对应分拆）**。原两条权一截面各有非分裂 Hecke 扩张，因而对每个足够大研究素数都不能提升到固定层的全局权一形式；但原四个完整配对中前三项为零，目标只在最后一项。同核与异核的全部有序同源对给出精确抵消，不能由单截面非零推出原标量非零。[完整证明](results/R1359-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md)。

@@ -19,3 +19,9 @@
 实际同步：2026-12-08 04:36:06 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9efc69b0533c8023fc530ae5f928a512a69062f4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 04:36:15 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d330944bc3f45c288660a5de64d2f544391a2e97**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1361：高斯有限单位的分歧坐标与原单素函数零点值
+
+真实分歧局部对数格、整数有界测度和有限 Gauss 因子证明原 Kummer 深度等于 CLS 单素级数 H_P(0) 的估值；下降中心是参数 p。通常 Selmer 余秩 s 迫此深度至少 s，并以模 p^(s+r) 比较原经典临界值；仍需无穷素数的严格上界。[完整证明](results/R1361-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
+
+实际同步：2026-12-08 04:36:28 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3527486c72a8c14be6a9818addb6bc1008848654**；相对前次已读提交，根 README 与本课题 README diff 均为空。
