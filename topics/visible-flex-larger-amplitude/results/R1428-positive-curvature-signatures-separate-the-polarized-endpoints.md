@@ -70,3 +70,40 @@ The compact 286-byte JSON before the newline has SHA256
 The decimal displays are a receipt; the exact interval comparisons are in the source. No numerical output is a reproduction input.
 
 All completed R1425 search and movie failures keep their original budgets and source responsibilities. Further work uses different complete mother surfaces whose positive-curvature signatures first pass this necessary test; this result neither excludes those other inputs nor supplies their joining path.
+
+## 4. General signature test for a polarized pair
+
+Let S be an oriented C² immersion and A a C² infinitesimal bending, so in each material chart dA=Ω×dS. Here Ω is C¹. For a fixed real b put F±=S±bA, and orient both endpoints by the same material chart. Their exact common metric is I(S)+b²I(A). The matrices I±b[Ω]× are invertible, hence both endpoints are immersions.
+
+Put n=N_S, w=Ω·n and
+$$
+J=\sqrt{(1+b^2|\Omega|^2)(1+b^2w^2)},\qquad
+\lambda=\sqrt{\frac{1+b^2|\Omega|^2}{1+b^2w^2}}>0.
+$$
+The oriented normals are
+$$
+N_\pm=\frac{n\pm b\,\Omega\times n+b^2w\Omega}{J}.
+$$
+Equality of the mixed derivatives of A gives Ω_i×S_j=Ω_j×S_i. Taking an orthonormal tangent frame at a point shows that each Ω_i is tangent: its normal component must vanish. Consequently L_ij=n·(Ω_i×S_j) is symmetric and Ω_i×S_j=L_ij n.
+
+Use the convention II=-N·d²F, consistent across all three surfaces. The cofactor identity
+$$
+\operatorname{cof}(I\pm b[\Omega]_\times)
+ =I\pm b[\Omega]_\times+b^2\Omega\Omega^T
+$$
+and det(I±b[Ω]×)=1+b²|Ω|² give, by direct differentiation,
+$$
+II_\pm=\lambda II_S\mp b\lambda^{-1}L,\qquad
+\frac{II_++II_-}{2}=\lambda II_S.
+$$
+These are identities of bilinear forms on the same material tangent space, not averaged principal curvatures in different metrics.
+
+At any material point where the common endpoint Gaussian curvature is positive, II+ and II− are definite and have equal positive determinants in a common material basis. Their definite signs agree if and only if K_S>0. To prove the nontrivial direction, suppose their signs are opposite and write II+=P, II−=-Q after a common sign reversal, where P,Q are positive definite and detP=detQ. Whiten P. The positive eigenvalues of P^(-1/2)QP^(-1/2) are r and 1/r, so
+$$
+\det(P-Q)=\det P\,(1-r)(1-1/r)\le0.
+$$
+The mean-form identity therefore gives detII_S≤0. Conversely equal definite signs make their average definite, forcing K_S>0. This proves the equivalence.
+
+Thus every region of a mother surface with K_S≤0 that becomes positive-K in both polarized endpoints has the opposite-sign obstruction. If a second endpoint-positive point has K_S>0, the two tests together exclude every exact common-metric strong-C² joining path even after arbitrary relative endpoint Euclidean motions. In particular changing the frequency, profile or amplitude is not enough to evade this gate unless the resulting actual positive-K signatures change accordingly. Passing the gate supplies only a necessary condition; it does not supply a flexible movie.
+
+This deduction is algebraic and uses the already established signature-continuity argument. It requires no replacement or reduction of the original R1428 integer budget. The particular R1425 word remains excluded by its independently completed strict cell certificate.
