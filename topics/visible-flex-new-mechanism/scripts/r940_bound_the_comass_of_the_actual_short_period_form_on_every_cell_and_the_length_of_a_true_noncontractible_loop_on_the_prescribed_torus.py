@@ -53,7 +53,7 @@ def price(c,f,isbox,axis,smin):
     if axis==0:p=Jet([Ball(1.)]+[Ball(0.)]*(len(trans)-1));q=Jet([Ball(0.)]*len(trans))
     else:p,q=[Jet([a[isbox][key] for key in trans]) for a in f]
     a=p/x.exp();d=(q-a*b)/z.exp()
-    return (a*a+d*d)*(-2*v).exp()/smin
+    return (a*a+d*d)*(-2*v).exp()*smin.inv()
 
 
 def run_cal(inp,ctrl,modes,c,sc,target):
