@@ -189,3 +189,6 @@
 
 - 2026-12-08 01:57 UTC｜exact_jet_extension：新球脊厚环面全时reach=1、D₀=66/7、双宏达标、全面积体积恒；原注册与负K积分仍有缺。正式c8e6779f/e0bc1f53；旧大折的8个位置球严排已记87d9ee00。
 - 题外新增独立native workflows 4da2e2c2/a35382d9/3ac87476/1ee0b6d3/201f0956/1e41f035/9756e41c/1a4a08ea，分别复核紧支实幅修正、大折与路径、完整曲率匹配脊、平行材标及全XYZ共g；源/回执在各正式稿。新物47966404493给真实20时完整六迹，启动自由初形联合，不重旧输入。
+
+- 2026-12-08 02:02 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：47959047488真4步累计26 joint＋5 global，末三J .59032672/.56649529/.57835184、全物理/硬g/有限焦过；所有较大试步只最粗P1图反面，细两图与三价均过。f6395ad6/49d56b1d记录，原拒步不追认；cf00e5e7从实末态转两细域，源40e1b897，原物理/硬门保。
+- 同轮：新增题外host actual-c2-disk-sparse-finite-focal-correction.yml、actual-c2-disk-direct-radial-metric.yml、actual-two-finer-global-pressure-sphere-continuation.yml，分别运行真实C²盘几何、全径规、已接受全局父的两细域续程，均按根§2/§13。几何epigraph真曲率界248fa507已证；新47965749076/47966983405不重旧拟合。双README未变，真双partial pull守护继续。
