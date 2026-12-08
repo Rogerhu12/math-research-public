@@ -39,3 +39,12 @@ R1407正式提交 e1eec42662484ae88119b270d5495a93c3eb3a2a，run36=48064741542/j
 实际原生同步：2026-12-08T13:11:11.962488+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **ea120e8843e593b929fc742c7082290f9b9ddef2**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T13:11:26.380482+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **d5f082e76d04384de02897069b882d2089415bab**，两 README diff 均为空。
+### R1408：两个原超奇异theta截面的整角商与联合CM图上的超越独立
+
+在同一degree360物理线中，以固定二挠平移rigidification构造整角商；联合formal CM图的两投影满射、不同极化及有界分歧证明全部角multiplier线性独立，进而两个原角商在联合函数域代数闭包上线性独立、比值超越。证明只给整个整germ非零，未给首单位指标界或原Mellin一阶非零；无穷不同研究素数的通常Sha有限性仍待证明。[完整证明](results/R1408-the-integral-angular-quotients-of-the-two-original-supersingular-theta-sections.md)。
+
+实际原生同步：2026-12-08T13:14:10.146045+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **078d020893699152e14157e92901e6472f4daf8a**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T13:14:26.082555+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **ee49fd2c63d82c08de972280143dda573708e33c**，两 README diff 均为空。
+
+实际原生同步：2026-12-08T13:14:42.645751+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **5132f31708b15e877a140195fa9603ab542f9a3a**，两 README diff 均为空。
