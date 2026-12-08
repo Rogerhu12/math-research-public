@@ -8,6 +8,7 @@ permissions:
   contents: read
 jobs:
   whole_torus:
+    name: Integrate true full-surface fields with a normalized control batch
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     env:
