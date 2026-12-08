@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-07 23:53:00 UTC",
-  "reason": "The native execution environment is offline. Re-run attempt 50 of the previous actual-pull workflow ended in startup_failure before any job was created. Start the existing read-only partial-clone and actual git pull --rebase origin main for both repositories, compare the three README blobs and print only changed rules. The private last confirmed actual pull was 23:02:02 UTC. This request preserves the original hourly-pull requirement during recovery; it is not a mathematical scan or a claim that a pull has already succeeded."
+  "requested_at_utc": "2026-12-08 05:32:10 UTC",
+  "reason": "Native terminal remains unavailable. Run 47948654207 attempt 50 ended in startup_failure before creating a job; GitHub documents a maximum of 50 re-runs per run. Request a new execution of the existing read-only sparse partial clone and actual git pull --rebase origin main for both repositories. This is the required pull after the level-972 candidate 3cd7e9c603a6309153b5f81befe2eb6f11090125 failed to update main at 05:09:27 UTC. The last completed old job 147225876168 pulled public at 05:08:32 UTC and private at 05:14:08 UTC; its public pull preceded that failure. Compare the three README blobs and read only changed rules. No mathematical scan and no assertion of successful new pulls."
 }
