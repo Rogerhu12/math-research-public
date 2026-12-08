@@ -1,0 +1,58 @@
+name: Enclose the signed midpoint phase in the measured northern coordinate
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r617-midpoint-phase-center.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/charts
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48071466117
+          artifact-ids: '16173625023'
+          path: ${{ runner.temp }}/true-root
+      - name: Measure the signed midpoint coefficients and their uniform angular remainder
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          cd "$RUNNER_TEMP"
+          OPENBLAS_NUM_THREADS=1 python science/r617_midpoint_phase_center.py "$(find charts -name graded-physical-charts.npz -print -quit)" "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes" "$(find true-root -name root-jets.json -print -quit)" midpoint-signed-phase-center.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r617-signed-midpoint-center
+          path: ${{ runner.temp }}/midpoint-signed-phase-center.json
+          retention-days: 2
+          if-no-files-found: error
