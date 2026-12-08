@@ -1,0 +1,106 @@
+{
+  "run": 48171154632,
+  "job": 147849187756,
+  "receipt": {
+    "run": "48171154632",
+    "trigger": "4ed9afedcd3e4375383285707979928edb927c56",
+    "attempt": "1",
+    "source_blob": "7c75fee7108003b866cec9dd258a7f871c228567",
+    "config_sha256": "b62cbdbad007981e7d10ea9e98fde0d0cf083125d2f0a3960f107fb0418ad1b4",
+    "status": "completed",
+    "outer_wall_ns_including_import": 101420153308,
+    "companion_blobs": {
+      "scripts/r940_fit_a_free_complete_radial_tensor_while_freezing_the_genuine_shoulder_construction.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205"
+    }
+  },
+  "artifact": {
+    "id": 16220549628,
+    "name": "actual-free-complete-radial-comparison-metric-48171154632-1",
+    "size_in_bytes": 206117,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16220549628",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16220549628/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:03:18Z",
+    "expires_at": "2027-01-07T22:03:17Z",
+    "updated_at": "2026-12-08T22:03:18Z",
+    "digest": "sha256:b72064ec71c65738e75f7c6bac6f457c1f2f41323d1b2d3ab1d85ff158697c68",
+    "workflow_run": {
+      "id": 48171154632,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "4ed9afedcd3e4375383285707979928edb927c56"
+    }
+  },
+  "result": {
+    "initial": {
+      "maximum_error": 0.25392624966099797,
+      "minimum_relative_eigenvalue": 0.7510538819789747,
+      "maximum_relative_eigenvalue": 1.253926249660998,
+      "maximum_log_error": 0.2862778828156952
+    },
+    "final": {
+      "maximum_error": 0.24855523562804804,
+      "minimum_relative_eigenvalue": 0.751444764371952,
+      "maximum_relative_eigenvalue": 1.2485552162996552,
+      "maximum_log_error": 0.28575757299346016
+    },
+    "accepted_actual_metric_steps": 2,
+    "whole_points": 328700,
+    "working_points": 3785,
+    "curvature_radial_points": 4173,
+    "numerical_curvature_min": -0.9072430510925854,
+    "numerical_curvature_max": 0.9183304955773329,
+    "complete_positive_control_certificate": {
+      "control_matrices": 48,
+      "all_actual_dyadic_leading_minors_positive": true,
+      "uniform_eigenvalue_lower_numerator": "16314847325951165909244982464026307",
+      "uniform_eigenvalue_lower_denominator": "32932574537072841280906600376172544",
+      "uniform_eigenvalue_lower_decimal": 0.49540151522576,
+      "scalar_pole_control": true,
+      "last_five_controls_exact_identity": true
+    },
+    "continuous_curvature_certificate": false,
+    "continuous_Gram_certificate": false,
+    "fixed_physical_construction_Q_and_g": true,
+    "wall_seconds": 30.461064257999965,
+    "actual_fixed_world_sha256": "816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82",
+    "actual_new_complete_metric_sha256": "e523c51f0849281a270f11afaa8618d65b4e29f5724fca3b64184a50252c735c",
+    "original_curvature_identity_audit": 4.440892098500626e-16,
+    "strict_core_containment": {
+      "cutoff_exact": "97/100",
+      "core_depth": 0.02,
+      "true_area_depth_at_cutoff_strict_lower": "[0.0308142242571681608208754778430607953830616154215359093243120069607 +/- 3.91e-68]",
+      "density_strict_lower": "[8.40067965894938267883672865252553601069644380129349646003304877349 +/- 4.07e-66]",
+      "method": "224-bit Arb and the saved cubic control convex hull",
+      "no_old_area_integral_repeated": true
+    },
+    "identity_tail_values_bitwise_unchanged": true,
+    "independent_points": 482545,
+    "independent_metric": {
+      "maximum_error": 0.248494579988759,
+      "minimum_relative_eigenvalue": 0.7515247914257288,
+      "maximum_relative_eigenvalue": 1.248494579988759,
+      "maximum_log_error": 0.2856510810774479
+    },
+    "independent_numerical_curvature_min": -0.9072430510925854,
+    "independent_numerical_curvature_max": 0.9183305066819278,
+    "physical_geometry_on_fitting_points": {
+      "maximum_focal_ratio": 1.516915649169636,
+      "minimum_support": 0.09278865594922193,
+      "maximum_centered_point_diameter": 9.505319091789234,
+      "minimum_gram_eigenvalue": 6.046826740687113
+    },
+    "physical_geometry_on_independent_points": {
+      "maximum_focal_ratio": 1.521318569244278,
+      "minimum_support": 0.09279212993808401,
+      "maximum_centered_point_diameter": 9.505322846698137,
+      "minimum_gram_eigenvalue": 6.0418109189650036
+    },
+    "all_actual_physical_coefficients_unchanged": true,
+    "all_construction_coordinates_unchanged": true,
+    "no_continuous_geometry_or_full_Gram_certificate_inherited": true,
+    "completion_claimed": false,
+    "total_seconds": 100.70913184299991
+  }
+}

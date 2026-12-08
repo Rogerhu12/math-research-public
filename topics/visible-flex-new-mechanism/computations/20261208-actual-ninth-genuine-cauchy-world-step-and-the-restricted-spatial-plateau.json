@@ -1,0 +1,144 @@
+{
+  "run": 48168880784,
+  "job": 147841111846,
+  "receipt": {
+    "run": "48168880784",
+    "trigger": "5d22b09f768c81b2f6d2b8c1adc1b6a9410459dc",
+    "attempt": "1",
+    "source_blob": "b8e16c56c3f980662189c979399b7e92f83c156e",
+    "config_sha256": "6bd7bea1335c1456719055b26d9f53ea1df11d33c04a80ead3140f8c508b3114",
+    "status": "completed",
+    "outer_wall_ns_including_import": 677436056702
+  },
+  "artifact": {
+    "id": 16221929561,
+    "name": "actual-genuine-quartic-shoulder-cap-world-48168880784-1",
+    "size_in_bytes": 2577379,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16221929561",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16221929561/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:01:27Z",
+    "expires_at": "2027-01-07T22:01:26Z",
+    "updated_at": "2026-12-08T22:01:27Z",
+    "digest": "sha256:2fbcfd88abe1726db22073c595ad325b0a6bdf48fabeaf83ee9dc72984d8b3a7",
+    "workflow_run": {
+      "id": 48168880784,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "5d22b09f768c81b2f6d2b8c1adc1b6a9410459dc"
+    }
+  },
+  "result": {
+    "actual_accepted_world_steps": 1,
+    "initial": {
+      "maximum_focal_ratio": 1.5169156491696374,
+      "minimum_support": 0.09278865594922193,
+      "maximum_centered_point_diameter": 9.505319091789236,
+      "minimum_gram_eigenvalue": 6.067494527334878,
+      "relative_eigenvalue_min": 0.7510734202536452,
+      "relative_eigenvalue_max": 1.2539262496609989,
+      "complete_relative_Gram_error": 0.25392624966099886,
+      "complete_relative_log_error": 0.28625186867609126,
+      "geometry_merit": 0.5169156491696374,
+      "immutable_numerical_core_focal_ratio": 0.9944583326642414,
+      "immutable_numerical_core_Gram_error": 2.0760726471280577e-11
+    },
+    "final": {
+      "maximum_focal_ratio": 1.5163053653896152,
+      "minimum_support": 0.09278865594924636,
+      "maximum_centered_point_diameter": 9.505319091789236,
+      "minimum_gram_eigenvalue": 6.065221850822251,
+      "relative_eigenvalue_min": 0.7533415828997108,
+      "relative_eigenvalue_max": 1.2506374074937847,
+      "complete_relative_Gram_error": 0.2506374074937847,
+      "complete_relative_log_error": 0.2832365246920458
+    },
+    "final_geometry_merit": 0.5163053653896152,
+    "whole_new_points": 132092,
+    "independent_new_points": 516097,
+    "independent": {
+      "maximum_focal_ratio": 1.5179756009932113,
+      "minimum_support": 0.09280110950973147,
+      "maximum_centered_point_diameter": 9.505323280497516,
+      "minimum_gram_eigenvalue": 6.032475485206245,
+      "relative_eigenvalue_min": 0.7533328734717631,
+      "relative_eigenvalue_max": 1.250663017504062,
+      "complete_relative_Gram_error": 0.25066301750406206,
+      "complete_relative_log_error": 0.28324808581981414
+    },
+    "independent_geometry_merit": 0.5179756009932113,
+    "selected_blend": [
+      0.02,
+      0.45
+    ],
+    "candidates": [],
+    "outer_fit": {
+      "no_initializer_repeated": true,
+      "parent_sha256": "816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82"
+    },
+    "node_six_audit": [
+      0,
+      3.7921055184853e-15,
+      3.066991105526995e-15,
+      2.0503390651960274e-12,
+      3.9834247012038304e-12,
+      4.583111667955109e-12
+    ],
+    "independent_Cauchy_grid_six_difference": [
+      2.065627890956989e-9,
+      0.0000011452377835369232,
+      4.134687523055236e-7,
+      0.0032013276931630585,
+      0.0002732674352309561,
+      0.000532222958033568
+    ],
+    "physical_first_second_derivative_audit": [
+      0.00004842355635750138,
+      2.7556940860228262e-8,
+      1.0649877770634002e-9,
+      6.368430357493071e-8,
+      0.00002504190304260083,
+      1.3693126785055874e-9
+    ],
+    "derivative_audit_is_inherited_for_the_unchanged_position_algorithm": true,
+    "exact_dyadic_refinement_six_audit": [
+      2.0816681711721685e-17,
+      3.3306690738754696e-16,
+      3.3306690738754696e-16,
+      1.4210854715202004e-14,
+      7.549516567451064e-15,
+      1.0658141036401503e-14
+    ],
+    "immediate_parent_world_sha256": "816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82",
+    "total_world_steps": 9,
+    "full_free_XYZ_variables": 7368,
+    "fixed_complete_material_chart_and_full_target": true,
+    "all_position_derivatives_from_one_function": true,
+    "exact_Cauchy_reference_error_requires_separate_certification": true,
+    "no_old_continuous_geometry_certificate_inherited": true,
+    "continuous_completion_claimed": false,
+    "actual_new_world_sha256": "ce4fec79de4ee12430ad52ac7a44a1e84f8b25e8a2f7f6c1f391945fc718f2a1",
+    "shoulder_member_sha256": {
+      "actual-nineteenth-waist-concentrated-area-law-131072.npz": "51cde8bcc0f190956c41e516ec4e6a755fb0793242b36729d0a26a4c33d3ba88",
+      "actual-nineteenth-waist-concentrated-area-law-65536.npz": "de51e95a62286202eeff46eb8c90231f5a7ffd9b8c5e6dca06daee583968cfa5"
+    },
+    "wall_seconds": 676.712050593
+  },
+  "exact_nested_extension": {
+    "parent_sha256": "816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82",
+    "old_free_cells": 32,
+    "new_free_cells": 64,
+    "six_slot_refinement_error": [
+      2.0816681711721685e-17,
+      3.3306690738754696e-16,
+      3.3306690738754696e-16,
+      1.4210854715202004e-14,
+      7.549516567451064e-15,
+      1.0658141036401503e-14
+    ],
+    "exact_unaltered_world_before_new_proposal": true,
+    "unchanged_central_radius": 0.55,
+    "construction_Q_and_g_frozen": true
+  }
+}
