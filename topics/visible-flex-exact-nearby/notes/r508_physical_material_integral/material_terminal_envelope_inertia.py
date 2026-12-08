@@ -40,18 +40,25 @@ class Arrow(MomentMeridian):
             if index==len(aux) or levels[index]!=l or levels[index+1]!=r:raise ValueError('different radial reconstruction')
             radial,angular,d=aux[index]
             if self.which<0:charges=correction[index]
+        probe=getattr(self,'signed_subspace',None)
+        if probe is not None:
+            radial,angular,d=probe.adjust(index,radial,angular,d)
         n=self.m+1;z=list(range(n));p=self.p+1
         K=[[0. for _ in range(p)] for i in range(p)]
-        F=[0. for i in range(p)];H=np.zeros((2,2));h=r-l
+        nsource=2 if probe is None else 2+probe.cols
+        F=[np.zeros((n,nsource)) for i in range(p)];H=np.zeros((nsource,nsource));h=r-l
         for node,w,der,val in zip(self.nodes,self.weights,self.der,self.val):
             D,S,X,flux,value=self.forms(bank,l+h*node)
             D[z,z]-=self.which*radial*self.weight
             X[z,z]-=self.which*(angular*self.omega2+d)*self.weight
             for i in range(p):
-                F[i]+=w*(der[i]*flux+h*val[i]*value)
+                F[i][:,:2]+=w*(der[i]*flux+h*val[i]*value)
                 for j in range(i,p):
                     K[i][j]-=w*(der[i]*der[j]/h*D+der[i]*val[j]*S+
                                 val[i]*der[j]*S.T+h*val[i]*val[j]*X)
+        if probe is not None:
+            extra=probe.local_sources(index,h,self.weight)
+            for i in range(p):F[i][:,2:]=extra[i]
         if charges is not None:
             diag = [self.weight*(c0+self.omega2*(c2+self.omega2*c4)) for c0,c2,c4 in charges]
             if getattr(self, "midpoint_jump", False):
@@ -86,32 +93,34 @@ def diagonal_signs(a):
         negative+=sum(x<0. for x in eig);low=min(low,min(abs(x) for x in eig))
     return int(negative),low
 
-def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints=None):
+def sweep(bank,rows,which,complete=None,cut=None,midpoint_jump=False,checkpoints=None,signed_subspace=None):
     p,m=6,354;n=m+1
     E=Arrow(m,p,which,rows,complete)
     E.midpoint_jump=midpoint_jump
+    E.signed_subspace=signed_subspace
+    count=4 if signed_subspace is None else 4+signed_subspace.cols
     L,R=graded_grid(bank,.000875,.012);nodes=np.r_[L,R[-2::-1]]
     if complete is not None:nodes=complete[0]
     anchor=bank.head['grid'][bank.head['anchor']]
     a=.43;j=np.arange(n);anchor_test=(1-a*a)*j*a**np.maximum(0,j-1)
     K=np.diag(.225620999*3*j*E.weight)
     if cut is not None:K+=np.diag(which*cut[0]*np.sqrt(1+9*j*j)*E.weight)
-    C=np.zeros((n,4));C[0,2]=1.
-    H=np.zeros((4,4));neg=0;small=float('inf')
+    C=np.zeros((n,count));C[0,-2]=1.
+    H=np.zeros((count,count));neg=0;small=float('inf')
     if checkpoints is not None:checkpoints.mkdir(parents=True,exist_ok=True)
     for i,(l,r) in enumerate(zip(nodes,nodes[1:])):
         if checkpoints is not None and i%64==0:
             np.savez(checkpoints/f"state-{i:04d}.npz",graph=K,columns=C,port=H,index=i,negative=neg)
         ll,lr,rr,fl,fr,hh=E.element(bank,l,r)
-        C[:,:2]+=fl;H[:2,:2]+=hh
-        if l==anchor:C[:,3]+=anchor_test
+        C[:,:-2]+=fl;H[:-2,:-2]+=hh
+        if l==anchor:C[:,-1]+=anchor_test
         block=K+ll;v,lo=diagonal_signs(block);neg+=v;small=min(small,lo)
         y=solve(block,np.column_stack((lr,C)),assume_a='sym',check_finite=False)
         H-=C.T@y[:,n:]
-        C=-lr.T@y[:,n:];C[:,:2]+=fr
+        C=-lr.T@y[:,n:];C[:,:-2]+=fr
         K=rr-lr.T@y[:,:n];K=(K+K.T)*.5
         if (i+1)%450==0:print(json.dumps(dict(processed=i+1,negative=neg)),flush=True)
-    K+=np.diag(.143429934*3*j*E.weight);C[0,2]-=1.
+    K+=np.diag(.143429934*3*j*E.weight);C[0,-2]-=1.
     if cut is not None:K+=np.diag(which*cut[1]*np.sqrt(1+9*j*j)*E.weight)
     v,lo=diagonal_signs(K);neg+=v;small=min(small,lo)
     H-=C.T@solve(K,C,assume_a='sym',check_finite=False)
