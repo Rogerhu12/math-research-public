@@ -268,3 +268,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
 核验：根回读完整6689字符源42e4e1及独立核全部除数、formal group精确估值和见证路径；另补模16严格因子方向，两个完整genus2点表已在square正式证明。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-fibonacci-many-twists-at-the-original-half-divisors.md完整证明及五表同步。
+已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
+核验：根8364字符源全文核：j_d的真实3进赋值、U_d带h因子、Kummer像−2/−3、marker图独立集、L精确支持和√2的RM倍增均独立审，未声称变L统一上界。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

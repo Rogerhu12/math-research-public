@@ -60,3 +60,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：fibonacci
+
+**R2117-fibonacci-many-twists-at-the-original-half-divisors**（已证明）：[完整证明](results/R2117-fibonacci-many-twists-at-the-original-half-divisors.md)。已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
+
+核验：根8364字符源全文核：j_d的真实3进赋值、U_d带h因子、Kummer像−2/−3、marker图独立集、L精确支持和√2的RM倍增均独立审，未声称变L统一上界。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

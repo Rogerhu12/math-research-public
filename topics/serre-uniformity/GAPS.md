@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-fibonacci-many-twists-at-the-original-half-divisors**（已证明）：[完整证明](results/R2117-fibonacci-many-twists-at-the-original-half-divisors.md)。已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
+
 **R2117-odd-valuations-at-all-divisors-of-an-original-half-index**（已证明）：[完整证明](results/R2117-odd-valuations-at-all-divisors-of-an-original-half-index.md)。已证原half的每个d|N、d≠1,3，固定点dG的真实分母B_d*必有奇估值，精确vq(B_d*)=p·vq(b)−vq(N/d)。对每个r≥5|N有唯一order-r型见证q>r；偶端点估值者形成严格上升路径，终点为互异的b奇估值素。因此#odd(b)≥#(R\I)，含与N/b任意共同素和全部除数；没有给任大支撑或原half存在性的上界。
 
 **R2118-four-small-division-levels-bound-all-original-Cartan-depths**（已证明）：[完整证明](results/R2118-four-small-division-levels-bound-all-original-Cartan-depths.md)。已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
