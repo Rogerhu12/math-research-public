@@ -25,7 +25,7 @@ This performs the original20+24+28 attempts from zero. The final audit keeps the
 
 The last peak is at s=.360077907379,q=.220893233456: K_world=−7.31419621635 and K_g=.187409484020. Earlier −.13959 was a natural latitude-mean curvature, not this frozen g. This complete audit supersedes the old sparse-negative-grid figures; it establishes neither an exact isometry nor a movie.
 
-The actual frozen g also has a numerically located early positive-curvature island near s=.0465167–.0474604. R382/R1407 provide the structural test, but simple-root, whole-band and optical-sector bounds still need continuous justification before a strict exclusion is claimed. New sign-controlled metric designs are different inputs. One such V=.10 design has sampled optical length .96330769 above the protected halfwindow .94027744, but its genuine complete negative Cauchy development gives Gram3.17e−8 and C5.08392307. Two actual hard-rim points are2.38221948 apart, giving a sampled necessary curvature-diameter product about12.11. It fails the geometric budget. A full XYZ least-squares word with a smaller apparent C cannot replace that necessary actual Cauchy band.
+The actual frozen g also has a numerically located early positive-curvature island near s=.0465167–.0474604. R382/R1407 provide the structural test, but simple-root, whole-band and optical-sector bounds still need continuous justification before a strict exclusion is claimed. New sign-controlled metric designs are different inputs. One V=.10 design has sampled optical length .96330769 above the protected halfwindow .94027744 and Cauchy Gram3.17e−8. The earlier manual Cartesian C5.08392307 and resulting12.11 product are withdrawn from this receipt: that auxiliary audit used unsupported FFT.op(2). The FFT supports first differentiation, so a second derivative requires two successive op(1) calls. The same issue affected the first manual new-theta C claims; its coarse1024/1040 value3.40000007177 was independently re-established after correction, while its fine Cartesian audit is separate. Intrinsic curvature and Codazzi-field values must not be relabelled as measured Cartesian curvature. The old published three_gram_shape/cauchy_weld and positive-cap world already use the correct two first-derivative calls.
 
 ## Actual polar Dirichlet problem and complete Cartesian reconstruction
 
@@ -66,3 +66,33 @@ Their physical films fail. The first mother's actual mid/end H-film has Gram1.02
 The new complete public [run48007658815](https://github.com/Rogerhu12/math-research-public/actions/runs/48007658815), source7ab50a79cb6430e993a91325c08ccee99f7044ee, has four independent routes: frozen third macro word; full GB/positive Dirichlet and known-cap controls; whole cold C3 mother/movie chain; and independent320/640 actual polar worlds. The selected C3 chain is generated from the original six predecessor stages; no stored numerical word is an input. Each long route performs an actual pull and immediate three-rule differences every2700s. Status is still running when this note is written; it is not a returned native result.
 
 Earlier native scalar run47997962086/job147245853965 naturally completed at05:58:26UTC. Its selected cold JSON was15304B/SHA256660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18. Coarse first/second independent RMS3.2663103848/9.2604480399 and fine2.9508600843/11.6310879651 do not converge jointly. Complete stdout identities are1467B/9582da0f044c7ac4e76207a1bcd94a1b29cdf61ff13141d2724fccfb8e91f0cc and1468B/ea1e326a4d6876564c465bf84d6398bebdcdf7240886c11b44df5a5983378e38. These are different computations from the new nonlinear Dirichlet disks.
+
+
+## Position consistency, a new C3 surface, and the new full native returns
+
+The inherited harmonic_437_case.surface/mother reader interpolated position and independently supplied six-jets separately: linear radial interpolation and four-point angular Lagrange. Its displayed second derivatives therefore are not derivatives of that same finite position. Earlier C3 table-world curvature,Gram and support figures in this note and older notes are retained as finite diagnostics of a putative continuum; they do not certify a literal C² physical surface. Refining only the clock cannot repair this mismatch. At a checked15/16-phase point the old position-versus-jet Xss discrepancy remains1.3679174→1.3679160 under arc128→512; declaredC2.0265263 differs from position-FD1.9948479.
+
+The replacement fixes one full-angle spectral/quintic-Hermite position and obtains all its derivatives from that position,with actual cap boundary functions and their angular sensitivities. Complete1335-radial/128-angle initial evaluation now gives C2.032927168789,D0=4.924380881985,CD0=10.01090768445 and sampled support.588737879. Thus the new coherent body itself slightly fails the curvature scale; no old table margin transfers. On a fixed local new-body/inverse-clock diagnostic,arc128/256/512 Xpp FD discrepancy decreases1.2374e−5→9.55e−7→4.95e−8,and Xsp4.01e−7→2.95e−8→1.12e−8. At512,first derivatives differ by at most1.8e−11 and C2.026692661372 agrees with position-FD2.026692665251. These local differences are not a global error certificate.
+
+An additional periodic-lift error in the first replacement clock was found before its publication: only the scalar primitive is reduced modulo2π/3; world position and its frame must be evaluated at the original lifted angle. The folded-clock endpoint mark.388 is invalid. The corrected pure clock is273737363b6b7f7c3afec5a3d3482405cc756755. Whole marks and all17 phases are recomputed from the new body. Old five-source17phase diagnostics are publicly reproducible through3a98136e,but retain the explicit position/jet qualification.
+
+The old fixed D2 metric is now independently excluded in [R1414](../results/R1414-a-polar-first-derivative-certificate-for-the-old-fixed-metric.md): its checked whole parameter box has K<−32,and the same prescribed R1410 waist forces CD0>11.4248. This intrinsic certificate is independent of the withdrawn manual FFT second derivative. New whole metrics and different waists are not excluded.
+
+The complete native full-field job147256423407/run48001187512,source59880eb9be4dcd8afd447b3cf2d494b13e3fff4e,naturally returned07:14:55UTC. Its full cold selected word repeats15304B/SHA256660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18. The independent full-grid boundary-value returns are:
+
+| Grid | First bulk RMS | Second bulk RMS | Second H maximum |
+|---|---:|---:|---:|
+| 36×32 | .6766288308 | 1.6204788542 | 25.17396194 |
+| 72×64 | .6172215221 | 1.9157848370 | 115.74891014 |
+| 144×128 | .5997266538 | 1.9366365242 | 139.83685787 |
+
+The first/second complete output is4473B/SHA2565ec00a84c3ead2c08a42b4fcf0661d6636ceafcd72e7251f3be90b012acc0c1c. The separate eight-window mother direction output is13651B/2e6bafc8d7d5dc562ad275c4b7a397462fa30073e6e8701e78a9ae2bf7d37b5a; its improving directions violate the geometry budget. The native runtime succeeded; the scientific equations did not converge.
+
+Native complete macro-circle job147250715216/run47999449295,source7f115df68a94f208b456bd369004fd1ba1cc26fb,naturally returned07:21:53UTC with J11/Nr24:
+
+| α | Prefix Gram | Whole Gram | C | D | CD | Four-mark ratio |
+|---|---:|---:|---:|---:|---:|---:|
+| 1.28 | 3.9912945e−8 | .2051878039 | 3.4000145923 | 2.7573006163 | 9.3748623309 | .2312230505 |
+| 1.38 | 1.2604755e−7 | .2285695050 | 3.4000138323 | 2.8853790249 | 9.8103285960 | .2111332151 |
+
+The complete stdout identities are1018B/d9d1fce13f2b53b9a74b9c8955ebaf16284ec55b049a75665bffc0f55763d0bb and1030B/4d3e0bef1d54cf745fb86c3df6502b6573d0d513608731c6ddbce0270ea04955. These full original budgets returned; large mixed/cap errors remain. The workflows bind all cold commands and independently read source/rules. All runtime numerical arrays remain temporary.
