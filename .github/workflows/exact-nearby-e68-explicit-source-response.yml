@@ -56,7 +56,8 @@ jobs:
           test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           pip --quiet install numpy==2.2.6
           notes="$PWD/topics/visible-flex-exact-nearby/notes"
-          table=$(rg --files "$RUNNER_TEMP/in/geometry" -g new.ndjson)
+          table=$(find "$RUNNER_TEMP/in/geometry" -type f -name new.ndjson -print -quit)
+          test -s "$table"
           node "$notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$table" "$RUNNER_TEMP/in/posterior.ndjson"
           python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_explicit_source_response.py "$RUNNER_TEMP/in" topics/visible-flex-exact-nearby/notes | tee "$RUNNER_TEMP/explicit-source-response.json"
       - uses: actions/upload-artifact@v4
