@@ -1,0 +1,209 @@
+name: Restore the actual complete C2 geometry with its full material metric fixed
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-restore-the-actual-full-C2-geometry-with-the-complete-material-metric-fixed.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_c2_fixed_metric_geometry_restoration:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 340
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261208-restore-the-actual-full-C2-geometry-with-the-complete-material-metric-fixed.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/20261208-restore-the-actual-full-C2-geometry-with-the-complete-material-metric-fixed.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the directed arithmetic and array runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - name: Read the triggering configuration and every pinned scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$PROJECT/scripts" "$PROJECT/computations"
+          git show "$GITHUB_SHA:$PROJECT/$CFG" > "$PROJECT/$CFG"
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          assert cfg['source_git_blob']=='a5e69c620786a406623d1fc2459f16d039ab1780'
+          for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              assert isinstance(sha,str) and len(sha)==40,(path,type(sha).__name__)
+              dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
+              for delay in (0,2,5,11,23,60,120):
+                  time.sleep(delay)
+                  # A normal promisor-object fetch through the existing
+                  # partial git checkout, with the exact blob hash verified
+                  # below. This does not consume the installation REST pool.
+                  p=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+                  if p.returncode==0:break
+              assert p.returncode==0,(path,p.stderr.decode()[:400])
+              data=p.stdout
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              if path.endswith('.py'):compile(data,path,'exec')
+              dest.write_bytes(data)
+          PY
+      - name: Restore only the fixed upstream complete field and its actual current chart proof
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path,PurePosixPath
+          import numpy as np
+          project=Path(os.environ['PROJECT']);config_path=project/os.environ['CFG']
+          original=config_path.read_bytes();cfg=json.loads(original)
+          root=Path('retained');root.mkdir()
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          def get_json(path):
+              last=None
+              for delay in (0,15,30,60,120,300,600,900):
+                  time.sleep(delay)
+                  p=subprocess.run(['gh','api',path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+                  last=p.stderr.decode()[:400]
+              raise RuntimeError(last)
+          began=time.monotonic()
+          while True:
+              run=get_json(prefix+'runs/'+str(cfg['upstream_native_run']))
+              assert run['head_sha']==cfg['upstream_trigger']
+              if run['status']=='completed':break
+              if time.monotonic()-began>cfg['upstream_wait_seconds']:
+                  raise TimeoutError('The one selected upstream has not returned; no old field was replayed')
+              print('WAITING_FOR_ONLY_THE_FIXED_COMPLETE_PHYSICAL_FIELD',json.dumps(dict(run=cfg['upstream_native_run'],status=run['status'])),flush=True)
+              time.sleep(120)
+          assert run['conclusion']=='success',('The actual upstream needs its own source repair',run['conclusion'])
+          listed=get_json(prefix+'runs/'+str(cfg['upstream_native_run'])+'/artifacts')
+          matches=[a for a in listed['artifacts'] if a['name']==cfg['upstream_artifact_name'] and not a['expired']]
+          assert len(matches)==1
+          artifact=matches[0];digest=artifact['digest'].removeprefix('sha256:')
+          assert len(digest)==64
+          archive=Path('exact-actual-upstream.zip')
+          for delay in (0,15,30,60,120,300,600,900,1200,1200):
+              time.sleep(delay)
+              with archive.open('wb') as sink:
+                  p=subprocess.run(['gh','api',prefix+'artifacts/'+str(artifact['id'])+'/zip'],stdout=sink,stderr=subprocess.PIPE)
+              if p.returncode==0:break
+          assert p.returncode==0,p.stderr.decode()[:400]
+          assert archive.stat().st_size==artifact['size_in_bytes']
+          with archive.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest()==digest
+          retained=root/str(artifact['id'])
+          with zipfile.ZipFile(archive) as z:
+              for info in z.infolist():
+                  pp=PurePosixPath(info.filename)
+                  assert not pp.is_absolute() and '..' not in pp.parts
+              for name in (cfg['upstream_parameter_member'],'summary.json','receipt.json','exact-current-parent-config.json',cfg['positive_ray_report_member']):
+                  assert name in z.namelist(),name
+                  z.extract(name,retained)
+              receipt=json.loads((retained/'receipt.json').read_bytes())
+              assert receipt['status']=='completed'
+              assert receipt['source_blob']==cfg['upstream_source_blob']
+              assert receipt['trigger']==cfg['upstream_trigger']
+              summary=json.loads((retained/'summary.json').read_bytes())
+              parameter_path=retained/cfg['upstream_parameter_member']
+              with np.load(parameter_path) as parent:
+                  count=int(parent['total_joint_steps'])
+                  assert count==summary['total_joint_steps'] and count>=cfg['upstream_minimum_joint_steps']
+                  assert int(parent['total_geometry_steps'])==cfg['expected_prior_geometry_steps']
+                  cfg['parent_member']=str(artifact['id'])+'/'+cfg['upstream_parameter_member']
+                  cfg['expected_prior_joint_steps']=count
+                  cfg['diameter_bound']=float(parent['diameter_bound'])
+                  cfg['material_chart_cells']=int(parent['material_chart_cells'])
+                  cfg['waist_parameters']=np.asarray(parent['waist_parameters'],float).tolist()
+                  cfg['expected_retained_working_stations']=len(parent['working_disk_points'])
+                  cfg['expected_retained_contact_pairs']=len(parent['retained_ball_pair_kinds'])
+                  proof=json.loads(str(parent['actual_base_chart_certificate_json']))
+                  assert proof['full_disk_C2_diffeomorphism_certified']
+                  if proof.get('original_refined_certificate_reused'):
+                      proof_member='certified-original-base-parameters.npz'
+                  else:
+                      proof_member=Path(proof['parameter_member']).name
+                  assert proof_member in z.namelist()
+                  proof_bytes=z.read(proof_member)
+                  assert hashlib.sha256(proof_bytes).hexdigest()==proof['parameter_sha256']
+                  proof_path=root/proof_member;proof_path.write_bytes(proof_bytes)
+                  with np.load(proof_path) as certified:
+                      for key in ('material_chart_cells','material_chart_coefficients','period','extension','transition'):
+                          assert np.array_equal(parent[key],certified[key]),key
+                  cfg['exact_current_chart_proof_parameter_member']=proof_member
+          ray=json.loads((retained/cfg['positive_ray_report_member']).read_bytes())
+          assert ray['success'],('The selected actual upstream ray report needs its own diagnosis',ray['status'])
+          diagonal=np.asarray(ray['diagonal_matrix'],float)
+          assert diagonal.shape==(3,) and np.isfinite(diagonal).all() and np.all(diagonal>0)
+          assert ray['exact_binary_denominator']==2**20
+          assert np.array_equal(diagonal*2**20,np.rint(diagonal*2**20))
+          assert ray['stations']==summary['final']['stations']
+          assert ray['normal_radius']==summary['final']['normal_radius']
+          assert ray['actual_sampled_maximum_abs_curvature']==summary['final']['max_abs_curvature']
+          cfg['positive_ray_diagonal']=diagonal.tolist()
+          cfg['positive_ray_center']=[0.,0.,0.]
+          cfg['restored_parent_positive_ray_fit_report']=ray
+          cfg['parent_support_test']=summary['final'].get('geometry_support_test','axis_capsule')
+          assert cfg['parent_support_test']=='axis_capsule'
+          cfg['positive_ray_selection_provenance']=dict(upstream_run=cfg['upstream_native_run'],
+              report_member=cfg['positive_ray_report_member'],same_actual_physical_field=True,
+              the_existing_upstream_linear_program_was_not_repeated=True)
+          archive.unlink()
+          cfg['expected_parent_geometry']={key:summary['final'][key] for key in cfg['expected_parent_geometry']}
+          cfg['expected_parent_log_peak']=summary['final']['maximum_absolute_radial_log_gram_error']
+          cfg['parent_provenance']=dict(run=cfg['upstream_native_run'],trigger=cfg['upstream_trigger'],
+              source=cfg['upstream_source_blob'],artifact_id=artifact['id'],bytes=artifact['size_in_bytes'],
+              sha256=digest,actual_joint_steps=count,
+              current_physical_geometry_violation=summary['final']['maximum_actual_dimensionless_geometry_violation'])
+          cfg['original_trigger_configuration_sha256']=hashlib.sha256(original).hexdigest()
+          config_path.write_text(json.dumps(cfg,indent=2,allow_nan=False)+'\n')
+          (root/'current-base-chart-certificate.json').write_text(json.dumps(proof,indent=2,allow_nan=False)+'\n')
+          print('ACTUAL_C2_EXPLICIT_RESTORATION_PARENT_RESTORED',json.dumps(dict(provenance=cfg['parent_provenance'],
+              chart_proof_for_actual_current_coefficients=True,no_old_PDE_cone_or_certificate_replayed=True)),flush=True)
+          PY
+      - name: Restore the full true geometry without moving the complete material metric
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback,shutil
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=(project/os.environ['CFG']).read_bytes();cfg=json.loads(raw)
+          src=project/cfg['source_script'];out=Path('result');out.mkdir()
+          (out/'exact-current-parent-config.json').write_bytes(raw)
+          for name in (cfg['exact_current_chart_proof_parameter_member'],'current-base-chart-certificate.json'):
+              shutil.copyfile(Path('retained')/name,out/name)
+          sys.path.insert(0,str(src.parent))
+          sys.argv=[str(src),str(project/os.environ['CFG']),'retained',str(out)]
+          start=time.perf_counter_ns()
+          rec=dict(trigger=os.environ['GITHUB_SHA'],source_blob=cfg['source_git_blob'],
+              config_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
+              attempt=os.environ['GITHUB_RUN_ATTEMPT'])
+          try:
+              runpy.run_path(str(src),run_name='__main__');rec['status']='completed'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('ACTUAL_C2_EXPLICIT_RESTORATION_NATIVE_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-c2-explicit-fixed-metric-geometry-restoration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 45
+          if-no-files-found: warn
