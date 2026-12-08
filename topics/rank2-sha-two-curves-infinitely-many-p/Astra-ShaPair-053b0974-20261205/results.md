@@ -405,3 +405,10 @@
 第134：原h=k颜色在真实E1的i与全E1[2]作用下保持，两个实际二同源复合为倍点；全部原线严格降到两真±Lang群的显式子集K±。完整原96根B*等于固定G在全部±点对上的乘积，唯一短轨T0给实际−35/97而非其平方。原物理坐标、两个Frobenius号和所有反格点保留，尚未与同弦的完整Lang积比较。
 
 [完整证明](proofs/R57-one-hundred-thirty-fourth-supplement-the-complete-original-product-on-two-actual-lang-groups-after-doubling.md)。
+
+
+## 第135补篇：完整低阶Mellin测试与两原生系数行的共同因子
+
+第135：同一固定V=u²投影保原两条完整unit Mellin级数，四低阶测试全部只用n<p；给真正密度射线的两种倒数折叠与每个低权的精确非零式。两实际原生系数经固定归一均为整数，分离CM频率群及Grieve–Wang给所有m,n趋大时log gcd=o(max(m,n))，故对角累计o(M²)。尚未传到非对角换元、逆差分高层子式或完整p依赖Mellin加权和。
+
+[完整证明](results/R57-one-hundred-thirty-fifth-supplement-the-complete-tame-moments-and-the-joint-native-coefficient-gcd.md)。
