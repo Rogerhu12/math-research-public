@@ -12,6 +12,7 @@ from open_orbit_green import OrbitFields
 from joined_material import member
 from polar_width_sweep import hidden_height, material_feet
 import strong_polar_source as polar
+from full_height_law import data as height_data,solve_real_height_trials
 
 
 class Fitted(ArcAtlas):
@@ -109,9 +110,10 @@ def main():
     else:width=float(cfg['geometry_width'])
     polar.DEL=width
     if not .00012<=width<=.00060:raise ArithmeticError('uncertified smoothing width')
+    items=[];worlds=[]
     for level,nx in enumerate(cfg['angular_intervals']):
         fine=level>0
-        geom=Fitted(model,cfg['speed_coefficients'],save_stress=fine)
+        geom=Fitted(model,cfg['speed_coefficients'],save_stress=True)
         ang=angular_mesh(geom.P,nx)
         rr=dict(radial_mesh(fine))
         sizes=([16,8,12,8] if not fine else [32,16,24,16])
@@ -127,22 +129,30 @@ def main():
         np.savez_compressed(out/f'global-fitted-curved-polar-primal-flux-and-closed-test-{level}.npz',
                             green=U[0],theta=U[1],stream=U[2],test=U[3],width=width,angles=ang,**dict(radial))
         print('TRUE_FITTED_COMPLETE_FAMILY_GREEN_STREAM_AND_PRESSURE',level,width,n,json.dumps(train),flush=True)
+        adj,J=independent_adjoint(rows,n,waist,U[0],U[3])
+        X,M,labels,hard,gauge=physical_stress(rows,geom.records,U[0],U[3],adj,U[1])
+        tr=float(np.trace(M,axis1=1,axis2=2).sum())
+        if abs(tr-2*J)>2e-8:raise ArithmeticError(('whole fitted area-variation audit',tr,J))
         if fine:
-            adj,J=independent_adjoint(rows,n,waist,U[0],U[3])
-            X,M,labels,hard,gauge=physical_stress(rows,geom.records,U[0],U[3],adj,U[1])
-            tr=float(np.trace(M,axis1=1,axis2=2).sum())
-            if abs(tr-2*J)>2e-8:raise ArithmeticError(('whole fitted area-variation audit',tr,J))
             np.savez_compressed(out/'real-world-adjoint-on-one-seam-fitted-polar-material-sphere.npz',
                                 X=X,M=M,labels=labels,hard=hard,gauge=gauge,adjoint=adj,J=J,width=width)
-            resp.update(pressure=J,trace=tr);save.write_text(json.dumps(resp,indent=2));del X,M,labels,hard,gauge,adj
+        pod=height_data(rows,geom.records,X,M,J)
+        items.append((pod,ang,radial))
+        np.savez_compressed(out/f'whole-height-exact-material-metric-and-pressure-{level}.npz',**pod,
+                            angles=ang,width=width,**dict(radial))
+        worlds.append(np.concatenate([rr[-2] for rr in geom.records]))
+        resp.update(pressure=J,trace=tr);save.write_text(json.dumps(resp,indent=2));del X,M,labels,hard,gauge,adj
         del geom,rows
-        blind=Fitted(model,cfg['speed_coefficients'])
+        blind=Fitted(model,cfg['speed_coefficients'],save_stress=True)
         hold,nn,w,tt,hm=make_rows(blind,ang,radial,4)
         if nn!=n or tt!=tail:raise ArithmeticError('blind material mismatch')
         check=parts(hold,*U)
         resp.update(independent=check,independent_geometry=blind.window.report(d))
+        if fine:worlds.append(np.concatenate([rr[-2] for rr in blind.records]))
         save.write_text(json.dumps(resp,indent=2));del hold,blind
         print('INDEPENDENT_FITTED_COMPLETE_POLAR_MATERIAL_CHECK',level,n,json.dumps(check),flush=True)
+
+    solve_real_height_trials(items,worlds,width,out)
 
 
 if __name__=='__main__':main()
