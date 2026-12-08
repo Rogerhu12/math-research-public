@@ -1,0 +1,8 @@
+{
+  "source_commit": "21e7c278e9b8e8d4507bbe02d9981bbdddbefa74",
+  "retained_current_manifest": "results/runs/47973766151/extension-1-read-H040-fixed-sync-return105-439-field-and-current-material-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2328,
+  "tracked_directory_before_bytes": 199372734,
+  "registry_sha256": "63a79fcb604586fdd10cd7a60370411917a82b404379bc6f96f2bc387ed705f0"
+}
