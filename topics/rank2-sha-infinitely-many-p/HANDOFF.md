@@ -4,7 +4,7 @@
 
 此前完整交接与每次实际拉取回执逐字保存在 [2026-12-08-handoff-before-R1386-89f26b837bbc.md](notes/2026-12-08-handoff-before-R1386-89f26b837bbc.md)；沿其归档链读取更早记录。并读 [open](open.md)、[GAPS](GAPS.md) 与 [结果索引](results.md)。
 
-固定曲线 D:y²=x³−648 的整个通常 Sha 在 11、13 的主部都已证有限（R1376）。分裂与惰素均已接到同一固定中心值序列 H_D；在惰素处，原零角及对侧的原权二 fp 导子值均已给出（R1373–R1379）。若通常 Sha 的该主部无限，这个权二原值的标准估值至少为 4+1/(p+1)；仍要证明无穷多个不同 p 违反相应原门。另保留高斯 C34 的原反循环一阶导数及 K=Q(√−7) 上 ±506 的原整阈值。
+固定秩二曲线 $D:y^2=x^3-648$ 的整个通常主部已在 $5,7,11,13$ 证明有限；$D':y^2=x^3-200$ 已在 $7,11,13$ 证明（R1376、R1380、R1387）。在 R1388 的正密度分裂素数类，原两环面周期比给同一整函数 $R_p(X)$，其原点阶的两倍等于原 Katz 函数的阶。若 $R_p'(0)$ 非零，任何有限估值都足以推出 $D$ 的整个通常主部有限；还须在无穷多个不同 $p$ 证明这一点。R1386 的有限 Hecke 公式已给出首导数模 $p$。惰素原权二值的特征零非消失及两行次数界仍不给指定素位的深度上界。另保留高斯 C34 与 $\mathbf Q(\sqrt{-7})$ 上 $\pm506$ 的原门。[原整格](results/R1386-an-integral-ordinary-family-for-the-two-original-split-toric-periods.md)、[阶数比较](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
 
 本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。已重新部分克隆并建立 rank2-sha-active 窄稀疏工作树，Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；05:33:26 UTC 原生 git pull 成功至 74d977c7a73d9a325d1c023736a3eb1e2b87c47d，两 README diff 空，详见交接归档。后续实际拉取逐次记在下方。
 
@@ -25,3 +25,5 @@
 沿 n=((p−1)/2)p^r 的真正同一驯分支，逐项保留 n!、原二次 Gauss 和、全部旧型及同表示高低中央值，再用已构造的单一普通周期族取极限，严格得到 ord A_D=2 ord R 及首项估值关系。R′(0) 只需非零便足使整个通常主部有限，不再要求它为单位；在无穷多个不同 p 上的非零仍开。[完整证明](results/R1388-the-order-of-the-split-usual-selmer-test-as-twice-one-weight-derivative-order.md)。
 
 实际同步：2026-12-08 07:32:46 UTC，Actions run 48011396054 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10efc1580c9d7e8eeddd3a7da7f2fcda9c25804e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 07:36:33.374579 UTC，在原生部分克隆工作树实际执行 git pull --rebase origin main；本次已读 origin/main **846ab00758c6d5285908eb226e7910f715c9e803**。相对上一次原生已读 643cd3a8db26a958a3620aec7bf39c7fe49c62b9，根 README 与本课题 README diff 均为空，两个 blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
