@@ -315,3 +315,10 @@ BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：
 同一原dyadic线、任p^a及每个weak q=−1符号，definite honest eigenspace自由秩1、indefinite恰一个E₁[p^a]。两向构造以C–D原gradient与DT Ihara给本原；w在node差上=−W_q，Frob两等维线将Thorne normalization上界收紧为1，非套粗倍数。实际CM torsor的F̃²差逐标给第二互反，与第25奇异互反同原χ₀。三支持真实类属于原两usual Sel_m；3:0时全零，2:1时仅minority曲线可活，且在唯一matching支点strict。它非零恰可另选第四weak素读成同阶原λ，故两primary有限，unit则皆0；这些真实三点类在无穷p非零仍未证。
 
 [完整证明](results/R57-thirty-third-supplement-the-signed-eigenspaces-and-original-genus-divisor.md)；[归先与实际同步回执](notes/the-actual-three-prime-selmer-class-and-source-sync25-20261208.md)。
+
+
+### R57第三十二局部补证：各refinement的原usual分量与上层finite读取
+
+第32的实际p普通商再精确定位：KLZ8.1.7的F^{--}零经去面与四δ整除仍为零，因其Fr−1在每coefficient quotient为unit。两weight-one p-refinement依次选原E137或E219的étale商，对应该曲线分量已满足研究处usual；这是两个各自的全球类，未断同一类两分量均usual。最后一角的上层实际unram有限读数为h_q B₀，h_q=(q+1)/p^a，B₀为下方divided singular读数；通常corestr在此finite线上乘p^a，不能从低三角类直接推上层非零。
+
+[完整证明及附段](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)；[来源及范围](notes/the-ordinary-and-upper-finite-readings-of-the-divided-bf-class-20261208.md)。

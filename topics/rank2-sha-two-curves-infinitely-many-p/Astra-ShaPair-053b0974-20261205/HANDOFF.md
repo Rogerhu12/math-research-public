@@ -42,7 +42,9 @@ R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限�
 
 第32（f3672337）：[整四角BF全球类](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)。实际R=O[C_m^4]上四角q²-depleted theta的完整ordinary Hecke/Galois格给真BF类。两层KLZ退化表配D_i=A11+(x_i/q)A22，EPW三列Ihara保证本原，逐face恰H_q²=(1+1/q)²，三角face类不假设为零。统一cocycle规一后∏(1−N_q/m)整且去面，真除∏(γ_q−1)得到A=R/(N_q)全球类；full-support特化恰BF/四δ。增广至O/m，在每q选中M-arm纯transverse、另arm有限，两原Shapiro分量同sing反finite。原类及其调节器非零仍未证明。
 
-第33：[实际signed eigenspaces与原三支持类](results/R57-thirty-third-supplement-the-signed-eigenspaces-and-original-genus-divisor.md)。同一原dyadic线、任p^a及每个weak q=−1符号，definite honest eigenspace自由秩1、indefinite恰一个E₁[p^a]。两向构造以C–D原gradient与DT Ihara给本原；w在node差上=−W_q，Frob两等维线将Thorne normalization上界收紧为1，非套粗倍数。实际CM torsor的F̃²差逐标给第二互反，与第25奇异互反同原χ₀。三支持真实类属于原两usual Sel_m；3:0时全零，2:1时仅minority曲线可活，且在唯一matching支点strict。它非零恰可另选第四weak素读成同阶原λ，故两primary有限，unit则皆0；这些真实三点类在无穷p非零仍未证。
+第33（c249d74b、评论7504894129）：[实际signed eigenspaces与原三支持类](results/R57-thirty-third-supplement-the-signed-eigenspaces-and-original-genus-divisor.md)。同一原dyadic线、任p^a及每个weak q=−1符号，definite honest eigenspace自由秩1、indefinite恰一个E₁[p^a]。两向构造以C–D原gradient与DT Ihara给本原；w在node差上=−W_q，Frob两等维线将Thorne normalization上界收紧为1，非套粗倍数。实际CM torsor的F̃²差逐标给第二互反，与第25奇异互反同原χ₀。三支持真实类属于原两usual Sel_m；3:0时全零，2:1时仅minority曲线可活，且在唯一matching支点strict。它非零恰可另选第四weak素读成同阶原λ，故两primary有限，unit则皆0；这些真实三点类在无穷p非零仍未证。
+
+第32局部补证：第32的实际p普通商再精确定位：KLZ8.1.7的F^{--}零经去面与四δ整除仍为零，因其Fr−1在每coefficient quotient为unit。两weight-one p-refinement依次选原E137或E219的étale商，对应该曲线分量已满足研究处usual；这是两个各自的全球类，未断同一类两分量均usual。最后一角的上层实际unram有限读数为h_q B₀，h_q=(q+1)/p^a，B₀为下方divided singular读数；通常corestr在此finite线上乘p^a，不能从低三角类直接推上层非零。
 
 ## 实际同步与提交
 
