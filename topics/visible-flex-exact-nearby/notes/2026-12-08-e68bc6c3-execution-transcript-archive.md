@@ -109,3 +109,9 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 |2026-11-27-legacy-native-metadata-whitespace-fourth-part2.json|b7ac22a8fd8e3e09f96b84995cbecf47c1986214|48645c4b730dfeace1639a51d904485110480ca903d2842a0c88e8013e8b1fe6|697f06fc992df926d6bfa3e187b7ef76a1c189c9|
 
 两片分别64个文件；原统计第1片1615039/1165567/449472 B，第2片1616556/1167084/449472 B（原/compact/历史saving）。两份收据保留每个原header、方法、过滤规则和part号。恢复命令：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。原消费者须先恢复完整枚举，不能将短收据当原输入。
+
+
+## 15:35 UTC：第三个历史格式审计第1片
+
+当前原文和blob与固定完整原提交逐一相同，64个被审计manifest均保留。仅将旧枚举35063 B换1844 B恢复收据，净省33219 B。原提交bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96；路径topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part1.json；blob b729abd74c1d1a443757d08f52036af819d269d1；原SHA256 3b681dcfe8ea16ffb295d60b56a1e73b6d5e56844c83915bf3282de623bf1bce；收据commit 82bfe342af6d41b931cf4fcfc65612b94faa3541。
+原统计{"files":64,"original_bytes":1615299,"compact_bytes":1165827,"saving":449472}，所有原header/part/method/filter均在收据。须先用 git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part1.json 恢复全枚举，才可作原audit消费者输入。第2片及全部科学输入、源、数据和结论不动。
