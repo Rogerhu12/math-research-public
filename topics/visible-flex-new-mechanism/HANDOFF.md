@@ -53,11 +53,11 @@ member complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radia
 真实圆座、凸腰与双弱座给全时装片管 $\min(r_{裸},.965)$；邻4时双标与体惯量支持 $D\le9.62$（28aa7cce）。静球双极注册后，全非轴面积矩消失等价于座上圆钟延拓；厚度/直径一致给冻结径度量的极限，精确 $C^2$ 尚需正则性。20步父的5动球两网与静球内复合Möbius各获实步（47946313641/47951068475）；带曲率交叉估价5c46255d。
 26步父的两独立整球面积价 $.617664998/.593142808$，实形导与直接两Poisson线化功差 $<5.2\,10^{-14}$；一次真试物两网价都下降，所有有限几何守卫过。完整载荷及原材编号47951786355/art16119520675，API 0de88405；根F+D锥续用。另将同一540930点、1081856面保持固定，135426/270594/540930试函数所得价 $2.021792/.793323/.605319$，反面22/0/0，至满PL场能量误差平方1.949554/.431670/0（47953107167/art16119967703）。连续图误差、全矩归零及精确共同度量仍待付。[全域缺口及实算](GAPS.md)
 
-## C exact：具正厚余的完整闭环面与移动材料脊
+## C exact：严格厚闭环面的同度量多像与连续性条件
 
-[解析初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md) **f5f12cd2**，整轴16,777,216格清零，reach≥1.73，初径≤17.15573。[近最短横测地](results/R940-nearly-minimal-closed-meridian-geodesics-bound-the-world-motion-of-an-entire-torus-relative-to-its-moving-spine-frames.md)使保全原脊帧的精确共同g变形位移<3.97，达不到 .3D。放开脊法曲率后，[六个闭合控制](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md) **35be34f5** 严格给出具厚度、正像变化的连续小族；全横材弧长与脊处共度量二阶迹成立。
+[整初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md) reach≥1.73、D≤17.15573。[六闭合控制](results/R940-six-controlled-periods-produce-a-continuous-family-of-complete-thick-inflected-tori-with-moving-spines-and-common-metric-data-to-transverse-order-two.md)给连续厚小族、正像幅及脊处共同二阶迹；48步大端全失败。[全物理首阶试验](notes/2026-12-08-the-full-physical-torus-velocity-and-its-mandatory-normal-acceleration-under-focal-control.md)最小应变峰.07886，有限步焦超。
 
-大端 **47952374542/J147093490028** 六路48步均闭，独立640站闭姿误≤7.4e−11，刚商RMS最高4.923，仍严重自折。[完整固定g的两周期GC](results/R940-the-first-bending-equations-on-the-whole-circular-tube-split-into-invariant-angular-half-spaces-with-both-spatial-periods.md) **eedc84b7** 已实返47953417025，细级曲率残差RMS .55060，独立物理谱应变/位移1.58437，尚无全环首弯。下一步改按真实位移归一。旧路线与工件见[归档](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)。
+[负K带装进同一厚闭母](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md) **374ee703/05920944**：无穷维精确首弯，单一光滑g上不可数个全厚、体积两两不同闭像。符号集为Cantor集。连接两像仍无固定g连续路，亦无.3D。[四矩与全特征周期](results/R940-four-matched-ruling-moments-do-not-remove-the-second-order-characteristic-period-of-the-actual-compact-bending-band.md) **16c923c2** 排一交错双波旋转；真实新g上的端态线性化与跨带运动续查。
 
 ## D cap：原最大球实体有真实短外法管，正价保硬双偏置
 
