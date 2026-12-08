@@ -412,3 +412,10 @@
 第135：同一固定V=u²投影保原两条完整unit Mellin级数，四低阶测试全部只用n<p；给真正密度射线的两种倒数折叠与每个低权的精确非零式。两实际原生系数经固定归一均为整数，分离CM频率群及Grieve–Wang给所有m,n趋大时log gcd=o(max(m,n))，故对角累计o(M²)。尚未传到非对角换元、逆差分高层子式或完整p依赖Mellin加权和。
 
 [完整证明](results/R57-one-hundred-thirty-fifth-supplement-the-complete-tame-moments-and-the-joint-native-coefficient-gcd.md)。
+
+
+## 第136补篇：原标弦的完整固定除子及两个倍点范数
+
+第136：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
+
+[完整证明](results/R57-one-hundred-thirty-sixth-supplement-the-original-marked-chord-and-the-two-complete-duplication-norms.md)。

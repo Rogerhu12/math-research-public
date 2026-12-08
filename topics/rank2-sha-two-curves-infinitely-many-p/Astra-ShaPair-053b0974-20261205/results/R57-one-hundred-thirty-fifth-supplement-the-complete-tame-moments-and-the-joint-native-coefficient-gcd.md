@@ -4,11 +4,11 @@
 
 Keep the original 137 and 219 Robert functions $f_d$ on $E:y^2=x^3-x$, the differential $dz=dx/(2y)$, and the one Igusa chart of [R6](R6-first-division-moment-formula.md), [R129](../proofs/R57-one-hundred-twenty-ninth-supplement-the-original-two-robert-rows-and-their-common-coefficient-ideals.md) and [R133](../proofs/R57-one-hundred-thirty-third-supplement-the-original-quadratic-mellin-moment-under-the-robert-change.md) (proof blobs 5d6dee71ae6b10db023076615340280e5d6102c5, 78510360acb88af6f6edf17c23a8b932c87eccc7, 70c752c994740df3a2df955bcfc34934529d96a2). Write $u=1/x$, $V=u^2$, and define the two fixed rational functions and coefficient rows
 
-$
+$$
 
  F_d(V)=\tfrac12(f_d(u)+f_d(-u))=\sum_{n\ge1} b_{d,n} V^n .
 
-$
+$$
 
 Here $[i]$ sends $u$ to $-u$. At an ordinary prime it acts on the Igusa chart by multiplication by a fourth root of unity on the additive measure variable. All the unit Mellin tests $\Phi_r={\boldsymbol1}_{p\nmid x}\binom{L_b(x)}r$ of R133 are invariant under this multiplication. Consequently the entire Mellin series of each original row is unchanged by this projection. The coordinate $V$ is fixed independently of $p$.
 
@@ -18,11 +18,11 @@ On $E$, translation by $T_0=(0,0)$ sends $x$ to $-1/x$ and $y/x$ to $-y/x$. Thus
 
 Put $p=4e+1$, $p\ge5$, away from the fixed exceptional marks and coefficients. In the common Igusa chart $V(X)=c X^4+O(X^5)$ with $c$ a unit. With $W_n^{(r)}=\langle\Phi_r,V(X)^n\rangle\bmod p$ the exact complete original coefficients for $0\le r\le3$ are
 
-$
+$$
 
  [T^r]\mathscr F_d=\sum_{n=1}^{(r+1)e} b_{d,n}W_n^{(r)}\pmod p .
 
-$
+$$
 
 Indeed in the two-digit basis $\binom ai\binom vj$ of R133 the coefficient at the top $j=r>0$ is $\eta^r a^{p-1-r}$ as a function of all residues, where $\eta=(p-1)p/\log(b^{p-1})\bmod p$. At $r=0$ it is $a^{p-1}$. All lower $j$ have strictly smaller possible Mahler index. Hence the last nonzero index is $(r+1)(p-1)$ and its coefficient is $\eta^r(p-1-r)!$. The top $W_{(r+1)e}^{(r)}=c^{(r+1)e}\eta^r(p-1-r)!$ is a unit, with the contact-order computation of R133. In particular **all four complete tests only use native indices strictly below $p$**. The first two tests vanish unconditionally on both rows. Under simultaneous usual-primary infinity, R123 gives zero also for the last two. These formulas retain the fixed slope difference at the first allowed native coefficient and make no assertion about the sum of the other terms.
 
@@ -30,21 +30,21 @@ There is a positive-density subray where the two complete tests have different e
 
 In particular put $W_n=W_n^{(2)}$, extended by zero beyond $3e$. The two true quadratic coefficients become
 
-$
+$$
 
  \sum_{n=1}^{e-1} b_{137,n}(W_n+W_{2e-n}+W_{2e+n})
              +b_{137,e}(W_e+W_{3e}),\qquad
  \sum_{n=1}^e b_{219,n}(W_n-W_{2e+1-n}-W_{2e+1+n}).
 
-$
+$$
 
 These are identities on the entire marked rows. To check the size of a lower weight, set $r_0=\sqrt{u}=z+\cdots$ formally. Then $z(r_0)=\int_0^{r_0}(1-s^4)^{-1/2}ds$ from $(du/dz)^2=4u(1-u^2)$. For $1\le n\le e$ Lagrange inversion and Wilson give
 
-$
+$$
 
  D_z^{p-1}u^{2n}(0)\equiv -4^{n-e}\binom{2(e-n)}{e-n}\ne0\bmod p.
 
-$
+$$
 
 In fact Lagrange gives $(4n/(p-1))[r_0^{p-1-4n}](r_0/z)^{p-1}$. Replace the power by $z/r_0$ modulo $p$ to this degree; all denominators encountered are smaller than $p$. The factor $4(e-n)+1$ from its integral is $-4n\bmod p$. Multiplying by $(p-1)!$ gives the displayed value. This is, up to the common Igusa factor, $W_n^{(0)}$. In particular a nonzero first positive jet alone cannot imply a nonzero true quadratic coefficient: subtracting a multiple of this unconditional zero row from the quadratic test can kill its first weight.
 
@@ -52,24 +52,24 @@ In fact Lagrange gives $(4n/(p-1))[r_0^{p-1-4n}](r_0/z)^{p-1}$. Replace the powe
 
 There are fixed nonzero scalars $C_d$ such that $B_d(n)=C_db_{d,n}$ are rational integers for every $n$. For these complete native coefficient sequences,
 
-$
+$$
 
  \log\gcd\big(|B_{137}(m)|,|B_{219}(n)|\big)
        =o(\max\{m,n\})\qquad(\min\{m,n\}\to\infty).                    \tag{*}
 
-$
+$$
 
 In particular the diagonal sum through $M$ is $o(M^2)$, omitting any fixed initial simultaneous zero terms. The estimate includes every finite prime; the implied threshold can depend on the two fixed old functions.
 
 For the proof, partial fractions at $\mathcal S_d$ give
 
-$
+$$
 
  F_d(V)=\sum_{t\in\mathcal S_d}\frac{r_t}{V-t},\qquad
  b_{d,n}=-\sum_{t\in\mathcal S_d}\frac{r_t}{t}\,(t^{-1})^n ,
  \qquad r_t\ne0 .
 
-$
+$$
 
 Each frequency $t^{-1}=x(P)^2$ is an algebraic unit at **all** finite places. Both $P$ and $P+T_0$ have order $4d$ with at least two distinct rational prime factors. At a prime over $\ell$, if $v(x(P))<0$ then $P$ is in the formal group at the identity of the integral Weierstrass equation. This group has no nonzero prime-to-$\ell$ torsion, since multiplication by such an order is an automorphism of the formal group, including at bad reduction. Applying this observation to the nonzero prime-to-$\ell$-part of $P$ gives a contradiction. If $v(x(P))>0$, apply the same argument to $P+T_0$, whose $x$-coordinate is $-1/x(P)$. This proves the unit assertion. Clearing the finitely many denominators of the residues therefore suffices for every $n$.
 

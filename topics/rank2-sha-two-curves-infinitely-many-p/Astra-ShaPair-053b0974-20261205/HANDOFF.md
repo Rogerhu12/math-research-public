@@ -22,9 +22,9 @@ R133同一Igusa参数把原代数换元变成真实加法卷积，二阶Mellin�
 
 R134原色h=k在i和全部E1[2]下保持，真实两次二同源即倍点。完整规范96根B*=−35/97乘固定G在K±全部±点对的乘积，K±位于两真Lang群，只有K+的T0为短轨。另一号群及全常数不能删除。
 
-R135本次新登记：固定V=u²投影保两条完整unit Mellin级数；四低阶测试只用n<p，真射线上两行有不同倒数折叠。经固定整归一的两实际原生行满足log gcd(B137(m),B219(n))=o(max(m,n))，故对角累计o(M²)。证明使用全部有限处的频率unit、分离CM除域、独一最大复频率及Grieve–Wang。它尚未控制非对角换元、r≥1逆差分层的高阶子式或p依赖完整权和。
+R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：固定V=u²投影保两条完整unit Mellin级数；四低阶测试只用n<p，真射线上两行有不同倒数折叠。经固定整归一的两实际原生行满足log gcd(B137(m),B219(n))=o(max(m,n))，故对角累计o(M²)。证明使用全部有限处的频率unit、分离CM除域、独一最大复频率及Grieve–Wang。它尚未控制非对角换元、r≥1逆差分层的高阶子式或p依赖完整权和。
 
-R136完整固定除子/倍点范数稿已写出，正明确其较弱base ray与125/127固定证人ray的区别；未在本提交当作已登记结果。
+第136：原完整96根的固定因子与原弦落在同一真实点及四轨坐标，固定genus2覆盖上共同标纤维的有向除子和全部余除子、首项准确；两完整Lang范数经[2]压至同一B=x²线，一边读全多项式值，另一边读三个真实碰撞导数。弱base ray上的明确子射线使三个碰撞皆在原色补因子，保全部其他点；与125/127的χ5=−1证人类严格区分。尚未供给完整原有色乘积非零。
 
 ## 正在继续的准确接口
 
@@ -32,7 +32,7 @@ R136完整固定除子/倍点范数稿已写出，正明确其较弱base ray与1
 
 R128同一弦c(Q,D)给A+=h(−D)、h(D)h(−D)=363^N、(A+A−/K*)^N=1；仅p∤N可消N指数。R134的真点集坐标须保全部有色余积。有限参考Kummer角及删项积可由其余项补偿，不能当完整B非零。
 
-两原Mellin无条件T²，双通常无限迫T⁴。R135的真低块折叠与原生gcd现接向完整二阶测试；未把无权M0或首native jet当M2。1d6e R1已给同一九块贪心子式的native非零阶J=O(L)及复上界；9c7e R1已给全有限分母和单共振层分子扣除；f8 R1又给真实移位分母压缩，直接沿用。剩同一子式的净全局预算；阶乘、固定坏素、ordinary/inert和实际study位均须同账。R135逐行gcd不能直接传到高Smith因子或非对角行变换。[来源与适用范围](notes/source-sync51-and-the-native-determinant-budget-20261208.md)。
+两原Mellin无条件T²，双通常无限迫T⁴。R135的真低块折叠与原生gcd现接向完整二阶测试；未把无权M0或首native jet当M2。1d6e R1已给同一九块贪心子式的native非零阶J=O(L)及复上界；9c7e R1已给全有限分母和单共振层分子扣除；f8 R1又给真实移位分母压缩，直接沿用。剩同一子式的净全局预算；阶乘、固定坏素、ordinary/inert和实际study位均须同账。R135逐行gcd不能直接传到高Smith因子或非对角行变换；即使n≈p的一行有固定次p整除，其O(log p)亦与o(n)上界相容，尚需在同一对象凝聚足够多处/深度。[来源与适用范围](notes/source-sync51-and-the-native-determinant-budget-20261208.md)。
 
 ## 同步与规则
 
@@ -50,6 +50,6 @@ native最近23:37:06仍不可用；恢复即重建两库partial checkout并优�
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；84增至203时已全文读f8 R1及H，root确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: d18078134e2820aa01031ff6f95eca48ee9dc032
-- api_fallback_checked_utc: 2026-12-08 23:37:12 UTC
+- api_fallback_checked_commit: 3bcd08fcb3cd032b190dbc1d13e918c0d1163d0b
+- api_fallback_checked_utc: 2026-12-08 23:39:28 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
