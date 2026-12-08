@@ -1,0 +1,8 @@
+{
+  "source_commit": "8b373e75bf964438b139828c30cc286edcc2e1b9",
+  "retained_current_manifest": "results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2121,
+  "tracked_directory_before_bytes": 198675009,
+  "registry_sha256": "f6dc10ce37ee535d0546c975b6013b04c7a71693072a8923da3e1b175fd37f94"
+}
