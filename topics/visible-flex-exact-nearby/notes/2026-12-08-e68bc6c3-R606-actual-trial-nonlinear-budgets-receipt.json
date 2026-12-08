@@ -1,0 +1,108 @@
+{
+  "kind": "new consumer of the actual three C2 reference trials",
+  "inputs": {
+    "physicalArtifact": 16150559781,
+    "traceArtifact": 16149849698,
+    "physicalSHA": "2867e7993b7d7a2ecffdcf3ffa94f0ad5145c4cde5fc93cf46cf15761dddd551",
+    "physicalSummary": "d2a49fa7a01348e4b3ccb9b1e079f5473b249e4c043640051d072e086b6f5f26",
+    "traceSummary": "d0a7dc2f35fd796e72c8327194d1e387427d1cae98c98575b70b45a310e6f2dd"
+  },
+  "columns": [
+    {
+      "label": "left",
+      "metricEta": 8.171479018282532e-18,
+      "strongReal": 2.362364831173958e-8,
+      "volumeGradient": 1.205748784221269e-19,
+      "volumeValue": 1.0105687612894216e-20,
+      "volume": 1.2099762902073778e-19,
+      "bothFreeCuts": 6.088245720102634e-30,
+      "bothTruePolarRows": 6.364611031887812e-29,
+      "completeRawTaylor": 1.2099762909047214e-19,
+      "polarRadius": [
+        1.0764077728296629e-13,
+        4.887036006652475e-14
+      ],
+      "acousticTheta0009": 4.324192869327153e-8,
+      "rootAlignedSeven": 4.324192869331477e-8,
+      "completeFootDisplacement": 0.0000060817012091417825
+    },
+    {
+      "label": "middle coefficient",
+      "metricEta": 6.995055723855864e-19,
+      "strongReal": 2.3623645945706985e-8,
+      "volumeGradient": 1.2034338517433373e-19,
+      "volumeValue": 7.060946323442337e-21,
+      "volume": 1.205503517962539e-19,
+      "bothFreeCuts": 6.69508169470904e-30,
+      "bothTruePolarRows": 6.370753506321721e-29,
+      "completeRawTaylor": 1.2055035186665652e-19,
+      "polarRadius": [
+        1.0769532665375765e-13,
+        4.886677743841567e-14
+      ],
+      "acousticTheta0009": 4.324192571224371e-8,
+      "rootAlignedSeven": 4.3241925712286956e-8,
+      "completeFootDisplacement": 0.000006081700715462274
+    },
+    {
+      "label": "right",
+      "metricEta": 6.733410880314501e-18,
+      "strongReal": 2.362364806433431e-8,
+      "volumeGradient": 1.205897414520225e-19,
+      "volumeValue": 9.339171588021817e-21,
+      "volume": 1.2095084071397002e-19,
+      "bothFreeCuts": 7.314818734394752e-30,
+      "bothTruePolarRows": 6.376899455867775e-29,
+      "completeRawTaylor": 1.2095084078505383e-19,
+      "polarRadius": [
+        1.0774987598710344e-13,
+        4.886319486361811e-14
+      ],
+      "acousticTheta0009": 4.324192838160797e-8,
+      "rootAlignedSeven": 4.324192838165121e-8,
+      "completeFootDisplacement": 0.00000608170115098588
+    },
+    {
+      "label": "whole Bernstein family",
+      "metricEta": 8.171479018282532e-18,
+      "strongReal": 2.362364831173958e-8,
+      "volumeGradient": 1.2059000250023212e-19,
+      "volumeValue": 1.015882418715224e-20,
+      "volume": 1.2101714924700325e-19,
+      "bothFreeCuts": 7.315552046647169e-30,
+      "bothTruePolarRows": 6.376977661194098e-29,
+      "completeRawTaylor": 1.2101714931808858e-19,
+      "polarRadius": [
+        1.0774987598710344e-13,
+        4.887036006652475e-14
+      ],
+      "acousticTheta0009": 4.324192869327153e-8,
+      "rootAlignedSeven": 4.324192869331477e-8,
+      "completeFootDisplacement": 0.0000060817012091417825
+    }
+  ],
+  "localAxes": [
+    "4119 actual cells",
+    "gradient/value L2 coefficient bound",
+    "left/middle coefficient/right/whole family"
+  ],
+  "localSHA": "036fa8fd42778dc30d830614c6adb4481894101ac5809024fd32f5fb9781324c",
+  "scope": [
+    "same R596 base; true nonzero cut heights and selected slopes",
+    "sign of each Newton trial can be reversed without changing these prices",
+    "the unknown low center error y and every remaining true-source correction are excluded",
+    "complete raw Taylor, not type-fixed Taylor; no exact Cauchy-tangent assertion",
+    "phase price is whole-flow displacement, not a claim of exact rotation"
+  ],
+  "arithmetic": "input binary64 upper bounds embedded exactly in Fraction; all roots rounded upward at 256 bits",
+  "execution": {
+    "run": 48031327124,
+    "job": 147356786576,
+    "artifact": 16154157811,
+    "artifactSHA256": "10bdb673f9011936b91a6391a5961e537bebc29a0a239699b0a0a17e6dff03a2",
+    "actualPullUTC": "2026-12-08T09:37:42.305887Z",
+    "actualHead": "cc16acb4cf47e9aaf4f08c5d920b798d37e3ec5a",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  }
+}
