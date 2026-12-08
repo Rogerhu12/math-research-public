@@ -1,5 +1,5 @@
 {
-  "entry": "actual_contacts.py",
+  "entry": "spectral_exchange.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -288,13 +288,17 @@
     "actual_contacts.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_retain_and_differentiate_the_actual_off_grid_tube_and_diameter_contacts_of_the_registered_three_gram_torus.py",
       "9e9c0a4f175cfdd634522d8f890553a06f961bf9"
+    ],
+    "spectral_exchange.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_true_generalized_eigenvalue_extrema_and_off_grid_tube_contacts_of_the_complete_quartic_torus.py",
+      "771fe15ecc673016930f4860f14a1ed65ff6bbb9"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Locate and differentiate the surviving real off-grid tube and initial diameter contacts",
+  "subject": "Advance the actual maximum two-time generalized eigenvalue with retained physical contacts and free initial diameter",
   "additional_previous": [
     [
       16179384245,
@@ -303,6 +307,10 @@
     [
       16188158376,
       "10dfddb67389cb6cb57f823614f4249faf220fd09c0a7b69a19d26af37952761"
+    ],
+    [
+      16189536281,
+      "b8c16206df0bb738745401c7168af57046b3ddaf318730f337ff94f2edcd2a27"
     ]
   ],
   "restore_members": [
