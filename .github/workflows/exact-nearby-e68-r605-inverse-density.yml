@@ -1,0 +1,86 @@
+name: Read saved complete inverse density for true reference charts
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r605-inverse-density.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inverse-density:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Actual pull followed by both rule checks
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import subprocess,datetime,urllib.request,os,json,base64,difflib
+          def g(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          head=g('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=g('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  url='https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want
+                  req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                  old=base64.b64decode(json.load(urllib.request.urlopen(req))['content']).decode()
+                  new=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True),fromfile='last-read/'+path,tofile='current/'+path)),flush=True)
+                  raise RuntimeError('Changed rules: read this difference before continuing writes')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          github-token: ${{ github.token }}
+          name: r592-p46-complex-inputs
+          path: ${{ runner.temp }}/base
+      - name: Read already certified full complex inverse density
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python - <<'PY'
+          import pathlib,os,numpy as np,json,hashlib
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'base'
+          def one(name):
+              p=list(root.rglob(name))
+              assert len(p)==1
+              return p[0]
+          expected={'variation-0.03.npy':'a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107','tube-0.03.npy':'d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571'}
+          files={name:one(name) for name in expected}
+          for name,p in files.items():
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==expected[name]
+          v=np.load(files['variation-0.03.npy']);t=np.load(files['tube-0.03.npy'])
+          assert v.shape==(2952,13) and t.shape==(2952,7)
+          iq=float(np.max(v[:,7]));q=float(np.max(t[:,4]))
+          assert iq<2 and q<5.224934
+          z=dict(kind='readout of saved complete complex physical density upper endpoints',sourceRun=47949691154,artifact=16116823595,hashes=expected,rows=2952,maxInverseQ=iq,maxQ=q,minimumMinusRealC=float(np.min(t[:,5])),minimumRealW=float(np.min(t[:,6])),arithmetic='maxima and minima select exact saved binary64 endpoints; no new physical observer',scope='R592 original complete complex material strip .030 with R596 common-anchor inclusion')
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'density-readout'
+          out.mkdir()
+          (out/'inverse-density.json').write_text(json.dumps(z,indent=2)+'\n')
+          print('R605_SAVED_INVERSE_DENSITY',json.dumps(z),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r605-saved-inverse-density
+          path: ${{ runner.temp }}/density-readout
+          retention-days: 7
