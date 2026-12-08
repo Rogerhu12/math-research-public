@@ -1,5 +1,5 @@
 {
-  "entry": "balanced.py",
+  "entry": "harm_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -13,18 +13,22 @@
       "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
       "16d31a17932df2737534fdad5bcd174b442d17af"
     ],
-    "scalar_graph.py": [
-      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
-      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
+    "harm_world.py": [
+      "scripts/r940_compute_the_actual_two_periods_complete_hard_ring_and_registered_area_responses_of_a_whole_moving_bour_torus.py",
+      "7d0da55fbb0e8192d518c8f5d21d82bd608c5496"
     ],
-    "balanced.py": [
-      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
-      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
+    "period_base.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py",
+      "6b5d1b4d449457627d716e263481f4d1e70d049f"
+    ],
+    "exact_periods.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
+      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
     ]
   },
-  "subject": "Keep the identical positive hard width. Balance both physical curvature-tail moments and reprice the seven entire normal graphs in both atlases.",
   "previous": [
-    16142682436,
-    "2e7c3c3432c6d0609dd5eb54abc9b515a8e8c0331ac27b52530f061fe0688115"
-  ]
+    16145530638,
+    "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
+  ],
+  "subject": "Use the actual radius-passing seven-phase world fields. Differentiate both periods, total area, twelve registered hard-circle rows and twelve full area moments before accepting actual focal and ball constraints."
 }
