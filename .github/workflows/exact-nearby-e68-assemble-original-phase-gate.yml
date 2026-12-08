@@ -1,0 +1,98 @@
+name: Assemble the complete original physical phase Schur error at R607
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-assemble-original-phase-gate.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/*-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-R487-directed-time-algebra.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48090913784
+          artifact-ids: '16187221540'
+          path: ${{ runner.temp }}/inputs/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48090913784
+          artifact-ids: '16184373253,16187210693'
+          path: ${{ runner.temp }}/inputs/uncondensed
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48102029138
+          artifact-ids: '16188115346,16187840982,16187356606,16187336744,16187092216,16187017384,16186933127,16186748570,16186517588,16186498568,16186334210,16186329375,16186057103,16185477830,16184948712,16184459581'
+          path: ${{ runner.temp }}/inputs/complement
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48071506968
+          artifact-ids: '16173374564'
+          path: ${{ runner.temp }}/inputs/previous-fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48086016014
+          artifact-ids: '16178074042'
+          path: ${{ runner.temp }}/inputs/previous-prices
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48001598866
+          artifact-ids: '16141936990'
+          path: ${{ runner.temp }}/inputs/common-tubes
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48032898811
+          artifact-ids: '16155042101'
+          path: ${{ runner.temp }}/inputs/compact-pulse
+      - name: Pair the full eight trials with both coefficient tubes and both independent ports
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          node "$notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find inputs -name new.ndjson -print -quit)" inputs/posterior.ndjson
+          python "$notes/r508_physical_material_integral/material_terminal_original_phase_gate.py" --root inputs --out result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-phase-eight-trials-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 2
+          if-no-files-found: error
