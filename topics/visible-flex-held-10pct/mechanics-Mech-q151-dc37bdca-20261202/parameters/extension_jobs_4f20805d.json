@@ -1,21 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 477,
+  "batch": 478,
   "jobs": [
     {
-      "name": "diagnose-H080-soft-free265-original-candidate-identity-at-472-restore",
-      "script": "diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.py",
+      "name": "H020-soft-free295-seven-accepted-steps-and-1282-paired-work-tiles",
+      "script": "contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/diagnose_H080_soft_free265_original_candidate_bank_identity_at_the_472_restore_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d.json",
         "--plan-sha256",
-        "6e1cbd861761cb7fc0294ed36fb69e694620a114c41c70ac8dc98fb25a7ef5c5",
+        "b6f9e2f3c2927ef66fbf9d79bbb839037b21c7ab5ce01894025c24d9ba8661cc",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

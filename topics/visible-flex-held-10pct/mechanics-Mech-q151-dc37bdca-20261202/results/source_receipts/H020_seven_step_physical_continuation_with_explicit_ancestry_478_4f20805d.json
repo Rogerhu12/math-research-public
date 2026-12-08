@@ -1,0 +1,343 @@
+{
+  "schema": "q151-signed-ancestor-physical-continuation-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 478,
+  "files": [
+    {
+      "path": "scripts/contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d.py",
+      "bytes": 12989,
+      "sha256": "3de1de9db54b9f94490cd914b43075384e15de1e7df64a6edd3d1672324d348a",
+      "ref": "bec034c6fe2ff587d4ad15ce76d420c72f06a856",
+      "git_blob": "29e9fe8d379655e42179023610f0760a06eb3f22"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d.json",
+      "bytes": 2131,
+      "sha256": "b6f9e2f3c2927ef66fbf9d79bbb839037b21c7ab5ce01894025c24d9ba8661cc",
+      "ref": "bec034c6fe2ff587d4ad15ce76d420c72f06a856",
+      "git_blob": "9781b7ea3545d21014a77edb0489db49f9107496"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_continue_saved_epoch_with_explicit_signed_ancestor_4f20805d_job.json",
+      "bytes": 605,
+      "sha256": "d8d3bc821d08622c4c356f2bea15884cc3a07053d8f9eec2e86210733748f226",
+      "ref": "bec034c6fe2ff587d4ad15ce76d420c72f06a856",
+      "git_blob": "07fbea8b13bb557a8740d9e293ebfff09a70bce5"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_continued_epoch_with_explicit_signed_ancestor_4f20805d.py",
+      "bytes": 9258,
+      "sha256": "eafc64549bbe624b521e5b3f9c6c8f023c1d818b0f09df2f4cbaf051b62fc69a",
+      "ref": "bec034c6fe2ff587d4ad15ce76d420c72f06a856",
+      "git_blob": "2cbbec8f3c072aeb0583705a52ac8db2691673cc"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_continued_epoch_with_explicit_signed_ancestor_4f20805d_template.json",
+      "bytes": 1158,
+      "sha256": "be58ac499584d5f6a6688895cb2fe835a3fe8920c774795cd8c17fb71a824183",
+      "ref": "bec034c6fe2ff587d4ad15ce76d420c72f06a856",
+      "git_blob": "348340f30b3dc77e82cd250e6c6b49a0d574a1fd"
+    }
+  ],
+  "received": {
+    "path": "results/runs/48056740499/extension-1-read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "bytes": 37322,
+    "sha256": "c0e45a67acdca0dd1abb7ff8f6b35705fe36313dd6306572f33d595ce8c8b5d9",
+    "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d",
+    "git_blob": "545f968d3ec4c8fdb991ca1ba88954837cf64f87"
+  },
+  "archive": {
+    "run_id": 48000530125,
+    "job_id": 147254321362,
+    "source_commit": "a9cd4ded055a561fa23a153c42a919915b0c88f1",
+    "archive_id": 16159841568,
+    "archive_name": "q151-extension-48000530125-1-H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+    "archive_bytes": 1895758,
+    "archive_sha256": "04374c3b32aca42a2b9faa6b085e14f066e7ddfec1cefe7de2b22d36fefedbee"
+  },
+  "accepted_steps": 7,
+  "current_x_d": [
+    "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+    "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a"
+  ],
+  "current_projected_inf": 0.0008460086106001834,
+  "stationary": false,
+  "current_search": {
+    "iteration": 7,
+    "alphas": [
+      1,
+      0.5
+    ],
+    "done": 1282,
+    "total": 2218,
+    "remaining": 936,
+    "delta": "ec0aba8cfe4a1ad857f23b34c26215b120be1ff4dd96cdbe2df869cbb2707367"
+  },
+  "restore_members": [
+    [
+      "peak_field/measured_short_steps/accepted_000.json",
+      3423,
+      "978b84a5a35ed07e475191ad4ac494bc0480b096d05acae15e40a280b15e52b6"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_000.npz",
+      46479,
+      "435d637bd2822b35d6a9ba576a61540a5f0aa5dd288680b356a13ca2c08a2ffa"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_001.json",
+      3294,
+      "ac016e8bc3afabbef8e0a672c515143795f3e0894cbb1b9abc8142558fae191f"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_001.npz",
+      46448,
+      "d3f047837beae593203312be8c831a90a7933a03b5adaa230524ca767dce2af9"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_002.json",
+      3295,
+      "504e603184074eca7ca7f0f141a0a49e2f9cf6563c39a0ac48846ee49f10ee00"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_002.npz",
+      46429,
+      "e7ec7c72b2e5a3b10066b96ad862bda65b40ffa4fd1b5a23625bb005976d8ba3"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_003.json",
+      3292,
+      "dcc0e0f95c31ca92afe28feeb16650ed39958144d589f9bee6b7c4ce49486055"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_003.npz",
+      46394,
+      "0b3a9d9a63d8401df85552bb08cc87b543c77b4a3a6bb3d98aca8fa3848ed91c"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_004.json",
+      3311,
+      "6c9755158d51666992fd82c1d9370324c92b3432b146ab4bc2e767078fec1548"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_004.npz",
+      46404,
+      "9aaac6975762816b5e8606769a0f8ddbffed35ba3f0d87dcb5497f7fee667fd6"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_005.json",
+      3451,
+      "2bd315fbfeed6acf82f04644f3f86b09e54f420f260f648666f5b89a298b9ffe"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_005.npz",
+      46328,
+      "9478c5a0ee690e4a1f7c2a3424bb0abd296991289be56aa1902850a21b6f5a95"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_006.json",
+      3443,
+      "cb3aa1dd6c659b478eb8d937b46654e798e47602baeb7ab77ffdc85881d317db"
+    ],
+    [
+      "peak_field/measured_short_steps/accepted_006.npz",
+      46464,
+      "1c99e0f1262208d65d6edaa5993e60cf633c65e41391ad2e238cb5f1be8ec351"
+    ],
+    [
+      "peak_field/progress.json",
+      8821,
+      "d2f25f9bad5aa423b2b0b10c630a6c4110605cd601b0b608cc38956c0cb8b676"
+    ],
+    [
+      "peak_field/states/86fa4abe2c1d38ee48d5b2613f740654bd36137c6e578f81cc9e73080f5bdee8.npz",
+      19793,
+      "86fa4abe2c1d38ee48d5b2613f740654bd36137c6e578f81cc9e73080f5bdee8"
+    ],
+    [
+      "peak_field/saved_g5_b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127.npz",
+      16009,
+      "f8e50b0b4cb32a7b1d982e9a5e9f2a2effc81c6a635a599b8edc983e4f7623e4"
+    ],
+    [
+      "peak_field/paired_295_search/5/direction.npz",
+      16444,
+      "452c73882bef3cd8808c4f276bbf2ada8e82eae5ab2aa8739b105069cd299a7c"
+    ],
+    [
+      "peak_field/paired_295_search/5/choice.json",
+      248,
+      "4dc3535fd35137df72f85f11aeb32aaadde55c66201e5a3fe87373b33113d32a"
+    ],
+    [
+      "peak_field/paired_295_search/5/00/points.npz",
+      32751,
+      "a1a8ecfb088c3b51415738607d384ceec38d8ad3caa619c76c2d28dc7da05d34"
+    ],
+    [
+      "peak_field/paired_295_search/5/00/work.npz",
+      34453,
+      "1becc06d7cf29d9a35775acf006d97397cca8bc4baa8dc10c01ae81db9016ec3"
+    ],
+    [
+      "peak_field/measured_short_steps/trials_005_64.npz",
+      33697,
+      "f1b3345b358ea4a07c34ffc1fa6f7fff1a6f19f901cb0c9ac674d29ec5b836fc"
+    ],
+    [
+      "peak_field/paired_295_search/5/00/decision_0.json",
+      1091,
+      "6a7743cda8f13a7397946720dd4ebc047dd0ff949141c4e59c3c7d5dec78f528"
+    ],
+    [
+      "peak_field/paired_295_search/6/direction.npz",
+      16482,
+      "54fa24ba0286aaabeb0181a38c3db6c9f9759f369a64e1689a493e76842b59bb"
+    ],
+    [
+      "peak_field/paired_295_search/6/choice.json",
+      246,
+      "620e056ac73cd5f769bdb75953079b0d80fd72d61abcd3698f9d7d118496ddaa"
+    ],
+    [
+      "peak_field/paired_295_search/6/00/points.npz",
+      32654,
+      "0b57874a12b3dc0a8bbddb58c4e69a47a11101ed5492f2001891711f5e07c498"
+    ],
+    [
+      "peak_field/paired_295_search/6/00/work.npz",
+      30160,
+      "b20ff745e946ef2895f731dfb326a298ff6cf8e170175cc688a284ebf7280871"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/6/direction.npz",
+      16522,
+      "084dfc749afa15b160cb609a008b47df267153f936e695ebd4e7f3f143cafe25"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/6/choice.json",
+      788,
+      "6dbfe43f76be95614ecb45d74ac80b1cdcbb3d2399524cc42417aefef75ac233"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/6/00/points.npz",
+      32859,
+      "47f1254d3e6e188fbc0d71cd989c6e45fb6263b4c80e701f403d578b25d24d9e"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/6/00/work.npz",
+      34754,
+      "da1b31b7f16b8bf9c4b2b180b715c823ebe8b2557df4fedf0b34be1cd4c8ee77"
+    ],
+    [
+      "peak_field/measured_short_steps/trials_006_80.npz",
+      33936,
+      "03e3633e01c04e25e8abf873ac0aa3ff9ef8bfeaff3a90305cfa9b62e42c49a4"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/6/00/decision_0.json",
+      1083,
+      "bf133e548a6753f9259f4cc7898b4549ad81f22c0de419d2eead70e802f55865"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/7/direction.npz",
+      16509,
+      "280dad34ed557295a0cf3b15fd0254a8a06613f758d78f643a57c243694d5eb6"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/7/choice.json",
+      788,
+      "7983c356bd6a12112da3eec528c3495c33e1c1c885d1445710ca8e023e2c0e61"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/7/00/points.npz",
+      32853,
+      "2ddb92811b498ec04688d5f8226cca777fc15b514a11165dd0bbdc2e3dcd21ec"
+    ],
+    [
+      "peak_field/paired_295_scaled_gradient_epoch/7/00/work.npz",
+      34721,
+      "cbeb6a6126f0c2b07a036fc4585e27b4e1727e92d0a7d06c38d2c19cdf381ce8"
+    ]
+  ],
+  "restore_member_count": 37,
+  "restore_member_bytes": 796117,
+  "ancestry": {
+    "receipt": [
+      "results/runs/47987588547/extension-1-read-H020-soft-free295-441-paired-work-archive/output/actual_H020_soft_free295_accepted_field_and_paired_work.json",
+      "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"
+    ],
+    "gradient": [
+      "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+      16015,
+      "89a47efd9fcf470ac35e33ecd8e723541ab7150e0d1e7182073f33e66ba24cd5",
+      "9a3cfb16091a71107228492e147fdffffa517de7ce672d80f87d4fa82367eca0"
+    ],
+    "archive": {
+      "run_id": 47945496889,
+      "job_id": 147069936534,
+      "source_commit": "571cecc13ea0f86b4e64930579ba12e27a49419e",
+      "archive_id": 16134501075,
+      "archive_name": "q151-extension-47945496889-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+      "archive_bytes": 1613107,
+      "archive_sha256": "6271835470d225f404362c8f75318eae85d58b2ff539c1dbb025d664655b3abd"
+    },
+    "current_zip_contains_ancestor_gradient": false,
+    "expected_borrowed_member_count": 1
+  },
+  "implementation": {
+    "original_worker": [
+      "scripts/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+      "b4b839d94d4adb7ac513a8110b0389c1a2b4fa0c589ecbc8b7c44a887e8babdd"
+    ],
+    "original_reader": [
+      "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+      "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+    ],
+    "original_request": [
+      "parameters/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.json",
+      "d41e02916cea3993bb0a8d4bbf420bdd5ff7f1393e5d965ab5d2ec46e32f17c2"
+    ],
+    "parent_reader": [
+      "scripts/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.py",
+      "98fc75636d92231bf3a452b3cb666987af76a468292303f0fe1b013a67c3e531"
+    ],
+    "parent_reader_request": [
+      "parameters/read_H020_soft_free295_epoch_with_the_pruned_six_step_gradient_from_its_signed_ancestor_4f20805d.json",
+      "7c9f8687aee88c6c093c30c2e1d31e44bd302d6cb47c7b32f59cede2c70b1d2f"
+    ],
+    "complete_parent_readback_reproduced_before_physical_restore": true,
+    "actual_parent_bytes_and_all37_members_required": true,
+    "original_diagonal_and_paired_Armijo_unchanged": true,
+    "two_spring_coordinates_from_current_state": true,
+    "historical_member_scope": "Only the registered old gradient may be read from its signed original ancestor. Existing current members always use the original member checks; the current ZIP member list is not changed.",
+    "future_restore_membership": "The parent archive and the newly produced archive can independently contain or omit the same original gradient. Each actual member list separately determines zero or one borrowed read; both cases retain the same bytes and raw checks.",
+    "outer_origin_recorded": true,
+    "actual_new_physical_execution": null,
+    "physical_and_future_reader_not_executed_yet": true,
+    "syntax_compilation_not_claimed": true
+  },
+  "other_actual_execution": {
+    "run_id": 48063059384,
+    "job_id": 147465908447,
+    "source_commit": "a4ffe938ee0b8d3ebac372707a9ed7ab52dfcf9f",
+    "job_name": "diagnose-H080-soft-free265-original-candidate-identity-at-472-restore"
+  },
+  "rules": {
+    "run_id": 48060405863,
+    "job_id": 147456785585,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T12:31:41.596160+00:00",
+    "private_completed_utc": "2026-12-08T12:31:46.452677+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T13:31:41.596Z",
+    "source": {
+      "ref": "85bc0ec2620a138a7070dfd8e313c2aaaf83b6fe",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48060405863/extension-1-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "d25cfb6e0fb5b7579bae75aa3d982fa67863e4915dd920873b4ddb1782d2a00d"
+    },
+    "next_request_target_job_id": 147456785585
+  },
+  "interpretation": "Continue the actual seven-step field and retained paired material work. No old accepted equilibrium or completed integral is recalculated. New accepted steps remain subject to the original physical and numerical gates."
+}
