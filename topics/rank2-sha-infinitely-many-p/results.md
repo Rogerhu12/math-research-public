@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1457（三张原始普通周期表的精确关系与两组完整三进邻向量）**。由同一实际非零质量截面g及其B输出分别投影，得到N(T−)−N(T+)−(J(g)−J(B*g))/(ce(g))恰为非零固定因子乘E−200原导数。两参考对的真实theta升落在B5∞的π−50与π10，固定2、5旧标后，三进相邻六线按det平方类分别给秩二×秩零及秩一×秩一高列；前者深二分之一无低余项，后者深零保留β移动的精确+1/2低项。全零质量限制及四变量交换的全标共轭均写明，尚未获得全部Hecke轨道条件或无穷p的原导数非零。[完整证明](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)。
+
 - **R1456（同一非零质量三分平移的两个原中心化条件与完整旧投影）**。固定P=Ω/18把原S行变为同一非零质量截面；native六个真mark逐项给−648坏时的rankzero中心，B-output第二槽平移保−200坏时的另一中心，全余变量与单位log/全mass均未改变。真实E6角色精确选两branch，native投影后的纯tensor不能保另一方向条件；完整三进奇线说明第二槽操作不能删除伴项。两个其它偶槽逐旧位识别八曲并由既证中心相消推出E−100000中央非零；Hilbert90范数一环面的−1标记保留。两中心之间尚缺能迫原导数非零的实际关系。[完整证明](results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md)。
 
 - **R1455（两张真实有理对角表与双惯原符号的Mordell–Weil校准）**。两 diagonal primitive pairs 同在B3∞，完整2/3/5环面不变行给固定有理表，真实二进半径二投影概率为1/6。两个不同残域的δ-Weil张量直接给两Kummer行NormDet；完整EE、RR与原ER比较保留RR平凡角色修正、未平均qr及固定Betti/Tate常数。每个研究惯素及任意深度可正密度选择q再选择r，使已知MW张量和RR混合符号同时primitive；有限Sha时原EE与ER指数精确读通常主部阶。尚缺原混合符号在无穷研究素数上的非深消零。[完整证明](results/R1455-two-rational-diagonal-tables-and-the-mordell-weil-calibration-of-the-original-mixed-symbol.md)。
