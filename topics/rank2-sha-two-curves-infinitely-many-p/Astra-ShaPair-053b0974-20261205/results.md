@@ -125,3 +125,7 @@
 ## 第83补篇
 
 [第83：普通p的真实regular BF比较不要求study位在角域全裂，无分歧restriction免扩张度损失；BSS实际共因子以一个完整原donor packet校准。每个原惰性aux pair与single MW直线遂有79的同样精确式，覆盖两study型；仍未供无界p非零。](results/R57-eighty-third-supplement-the-two-ordinary-study-places-and-the-original-determinant-on-every-inert-tame-pair.md)
+
+## 第84补篇
+
+[第84：q≡1、a_q≡−(q+1)原例外射线上，真gradient mod m同时为cycle；全部旧CM双旗及逐分量degree-zero correction在Jacobian identity Néron torus的读取恰−j_q(B_q)，并付算术Frob负号。未作重复根处未证的E商提升。](results/R57-eighty-fourth-supplement-the-identity-torus-of-the-exceptional-quaternionic-curve-and-the-complete-219-product.md)

@@ -2,7 +2,7 @@
 
 记 $E_d:y^2=x^3-d^2x$，$d=137,219$，$S_d(p)=\Sha(E_d/\mathbf Q)[p^\infty]$，取通常 Kummer 局部条件。**第一目标仍未完成。** 需要对任意有限素数集 $S$，找到 $p\notin S$ 和一个 $d$ 使 $S_d(p)$ 有限。鸽巢原理随后给同一条固定曲线在无穷多个不同 $p$ 成功。辅助素数的个数、固定 $p$ 能达到的精度及已算个例均与此量词不同。
 
-本批至第83篇已逐条登记。原非消失前件仍未证明，两个目标均未完成。
+本批至第84篇已逐条登记。原非消失前件仍未证明，两个目标均未完成。
 
 ## 两条足够的原始输入
 
@@ -71,3 +71,8 @@
 ## 普通研究位不全分裂时的同一精度
 
 第83保留真实regular Betti identity向量，在实际无分歧p幂局域域中用primitive p exp*；不经trace故不除扩张度。两study Euler因子在整个角群环是单位，原轴的特征零消失允许混合系数只取其augmentation。BSS共顶楔给全pair共因子h_a；有限t<a时原完整donor packet与已证R89强制h_a为单位，t≥a时Fitting先使全部原读数为零。故79的单类/任意双辅助精确式现在两study型均成立，不增加成功研究p的个数。
+
+
+## 重复根处原CM角的identity torus读取
+
+第84在同q的split CD special fibre上保原48双旗、四colour与固定degree-zero correction。负号gradient在a_q≡−(q+1)时为真mod-m cycle，integral lift由incidence像饱和给出；节点gluing的完整角恰−j_q(B_q)。算术Frob同时交换两vertex halves，故原值在负投影保留。结果仅在Jacobian的identity torus；旧q≡−1 splitting中的(1−q)逆和Ribet Th6.4的character-module界都不能直接放到这里。若要转入原E[m]，须实际构造整period lift并逐个检查通常局部条件。

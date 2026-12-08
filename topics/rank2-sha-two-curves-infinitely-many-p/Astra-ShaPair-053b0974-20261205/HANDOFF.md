@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追原Robert单类和原中心的真实有限坐标；literature追原四colour系数及同旧标的几何积分；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）、7516557027（73–76）；77–78评论7518045051（secondary限流退避后13:13补交成功）；接读#84/#86。[完整结果索引](results.md)，[截至79的全文交接](notes/handoff-through-the-original-all-pair-determinant-20261208.md)递归保全部来源和历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追原Robert单类和原中心的真实有限坐标；literature追原四colour系数及同旧标的几何积分；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）、7516557027（73–76）；77–78评论7518045051（secondary限流退避后13:13补交成功）；79–83已在评论7518612145登记。接读#84/#86。[完整结果索引](results.md)，[截至79的全文交接](notes/handoff-through-the-original-all-pair-determinant-20261208.md)递归保全部来源和历史同步。
 
 ## 文献核查与来源
 
@@ -32,11 +32,13 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追原Robe
 
 第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。 提交 ba5f2b2eb4f331ad042d9827d5fc0bea4a036afe。
 
-第83：普通p的真实regular BF比较不要求study位在角域全裂，无分歧restriction免扩张度损失；BSS实际共因子以一个完整原donor packet校准。每个原惰性aux pair与single MW直线遂有79的同样精确式，覆盖两study型；仍未供无界p非零。 本提交。
+第83：普通p的真实regular BF比较不要求study位在角域全裂，无分歧restriction免扩张度损失；BSS实际共因子以一个完整原donor packet校准。每个原惰性aux pair与single MW直线遂有79的同样精确式，覆盖两study型；仍未供无界p非零。 提交 edf073560050bc7de14eefe0a937a2a71448129b。
+
+第84：q≡1、a_q≡−(q+1)原例外射线上，真gradient mod m同时为cycle；全部旧CM双旗及逐分量degree-zero correction在Jacobian identity Néron torus的读取恰−j_q(B_q)，并付算术Frob负号。未作重复根处未证的E商提升。 本提交。
 
 ## 当前推进
 
-root继续原有限全局矩阵的实际无界素支撑与净高度。original已登记真单aux有限坐标及逐点整AS函数，继续原O的角权条件；literature已登记实际四colour全n theta系数，继续同原旧标的真实Néron torus积分及scalar位的整transport。后续稿逐篇核验、独立提交，不把草稿当已登记结果。参考分母unit、可移动点几何非平凡或同q的MW基均不供指定原Euler类在无界研究p上的非零。
+root继续原有限全局矩阵的实际无界素支撑与净高度。original已登记真单aux有限坐标及逐点整AS函数，继续原O的角权条件；literature已登记原四colour的真实identity Néron torus读取，继续重复根处无除法period lift及原usual类的整transport。后续稿逐篇核验、独立提交，不把草稿当已登记结果。参考分母unit、可移动点几何非平凡或同q的MW基均不供指定原Euler类在无界研究p上的非零。
 
 ## 同步与规则
 
