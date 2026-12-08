@@ -30,16 +30,20 @@
 
 ## 两条曲线在同一惰素处的两个显式判据
 
-R1403 源稿另从 \(E_{25}\) 的真实五进旧向量构造 \(D':y^2=x^3-200\) 的分子。在同一个 \(E_1\)、同一 \(z,u,A,B,h\) 下，这一行是 \(s'=\sigma^{120}P'_1(x^3)\)，其中 \(V'_1=u^{20}P'_1(1/u)=35u+O(u^2)\)。上面 \(p\equiv11\bmod12\) 的同一素位有
+R1403 从 \(E_{25}\) 的真实五进旧向量构造 \(D':y^2=x^3-200\) 的分子。在同一个 \(E_1\)、同一 \(z,u,A,B,h\) 下，这一行是 \(s'=\sigma^{120}P'_1(x^3)\)，其中 \(V'_1=u^{20}P'_1(1/u)=35u+O(u^2)\)。上面 \(p\equiv11\bmod12\) 的同一素位有
 \[
   \frac{(s')^{(p+1)}(0)}p\equiv
        -[u^\ell]V'_1 B^{120}h/A^2\pmod p .
 \]
-只要在任意有限素数集合之外找到一个这样的 \(p\)，令 \([u^\ell]V_1B^{72}h/A^2\) 与 \([u^\ell]V'_1 B^{120}h/A^2\) 至少一个模 \(p\) 非零，就完成固定二元组的存在性命题。两条行有各自的秩零参考及共同保留的物理微分。比较这两个系数的协变导数时，72 度与 120 度的极化均须计入。[第二条曲线的完整原证明](notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
+只要在任意有限素数集合之外找到一个这样的 \(p\)，令 \([u^\ell]V_1B^{72}h/A^2\) 与 \([u^\ell]V'_1 B^{120}h/A^2\) 至少一个模 \(p\) 非零，就完成固定二元组的存在性命题。两条行有各自的秩零参考及共同保留的物理微分。比较这两个系数的协变导数时，72 度与 120 度的极化均须计入。[第二条曲线的完整原证明](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)
+
+R1405 在固定的 \(2,3,5\) 处保留全部旧向量。三进投影的 27 项约成两张各六项的图。在共同的 \((360,360)\) 次截面上，混合的第一个除 \(p\) 数位等于 \(D'\) 原首位的已知非零倍数。互换三进投影得到的两对为 \((E_{-45000},E_{25})\) 和 \((E_{-450},E_{2500})\)，四条曲线的中央值都非零，两项在权零相消。原秩二检验仍要控制上面两个物理首位。[二元投影、两图与混合首位](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
 
 ## 普通 theta 测度的有限射线检验
 
 对 \(K=\mathbf Q(\sqrt{-3})\) 中指定的分裂素数取 \(\pi,\bar\pi\equiv1\bmod576\)。原分子测度在单位群上的对数矩非零就给通常有限性。各加性单元质量的确切对面扭点取值、固定分母和复绝对值均已知。\(P_1/P_0\) 的适当固定幂也满足严格乘法范数相容。在实际 Fourier 编号中，乘法范数回到 \([2\pi]Q\)，加权的原分子分布回到 \([2]Q\)。原矩使用参考质量和每个乘性标签的 \(p\)-进对数，单元范数的非零对数并未给出这个加权和。[单元质量与对偶](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md) · [原加权测度](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)
+
+R1404 把完整普通矩写成有限层对数形式的极限。在同一物理嵌入下，各层 \(\mathcal B_{p,k}\) 非零且线性无关于代数数，误差满足 \(v_p(\log_p(1+p)H'_{1,p}(0)-\mathcal B_{p,k})\ge2k\)。纯野轨道的真父子关系为 \([\bar\pi]Q'=[\pi]Q\)，完整范数缺陷是向量扩张上的非恒定函数。校正后的迹同余仍允许这些非零形式收敛到零。若能对无穷多个 \(p\) 各找到一层使 \(v_p(\mathcal B_{p,k})<2k\)，就得到所需的无穷非零。[完整普通矩及补证](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)
 
 R1402 对任意有限非空的合格素数集 \(S\) 给出落在同一个固定域 \(K\) 的联合检验。用每个素数的一种取向、全部旧标签及深度 \(k_p\ge2\) 形成有限群环中均值为零的 \(J^\circ_{\mathbf k}\)。存在固定整数 \(D_*>0\)，使
 \[
@@ -48,7 +52,7 @@ R1402 对任意有限非空的合格素数集 \(S\) 给出落在同一个固定�
  D_*^2\Big(\prod_{p\in S}\bar\pi_p^{k_p+1}\Big)J^\circ_{\mathbf k}
        \in\mathcal O_K[G_{\mathbf k}]\quad\text{对所有 }\mathbf k.
 \]
-一个失败的整性检验给出 \(S\) 中至少一个素数对 \(D\) 有效。要得到无穷多个，须在任意给定有限素数集外找到这样的 \(S\)。现有复绝对值上界仍容许非零整系数存在。[联合检验全文](notes/2026-12-08-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)
+一个失败的整性检验给出 \(S\) 中至少一个素数对 \(D\) 有效。要得到无穷多个，须在任意给定有限素数集外找到这样的 \(S\)。现有复绝对值上界仍容许非零整系数存在。[联合检验全文](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)
 
 ## 其他有独立证明的充分条件
 
