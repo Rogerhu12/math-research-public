@@ -23,3 +23,9 @@
 根已读 run 48122981507 的完整 job 147678322489 日志，确认两次真实 pull、README 空差异和非快进后的 rebase/正常推送；R1431 最后提交为 206eb74221b89747323864ad5edddecbb4b8f7fb。17:57 UTC 原生终端重试仍报 exec-server 502，因此继续用允许的小文本接口保存，数学计算仍只用 Actions。
 
 原完备奇邻矩非零见 R1430；R1431的中央环与双向尾项全在原归一中，仍未把已知奇矩非零传成偶原矩非零。当前切换到同一 E225 的 Hamilton B_{2,∞} 模型，采用 E400 秩零参考与 π300。Kezuka–Li《A Classical Family of Elliptic Curves having Rank One and the 2-Primary Part of their Tate–Shafarevich Group Non-Trivial》(Documenta Mathematica 25, 2020) 定理2.7严格给 C5 与其3同源 E400 的中央值非零。正在完整建立此模型与原模型的 signed 级数在 Λ[1/p] 中只差单位的比较；四轴 Hurwitz 对称单独仍留下两个分量，不能宣称原导数非零。全局代理维持完成标准与全部剩余分量，审计代理付新模型全部旧标与平方比较，文献代理核原Gaussian一层数据的真实高权整提升和剩余切向分量。
+
+### R1432：原秩二首导的Hamilton模型、完整signed单位比较与四个整CM轴
+
+对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。[完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。
+
+实际同步：2026-12-08 18:06:32 UTC，Actions run 48126208212 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5dc8696d89bc8ef4cd0663b5be6dd03660521d8**；相对前次已读提交，根 README 与本课题 README diff 均为空。

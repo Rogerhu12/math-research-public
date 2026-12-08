@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1432（原秩二首导的Hamilton模型、完整signed单位比较与四个整CM轴）**。对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。[完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。
+
 - **R1431（原偶奇对数矩的全部Gaussian环带与首物理数位）**。同一实际Gaussian轴给出中央单位环、全部双向环带和两个原分布的精确收敛展开，端点无遗漏常数；保留两期旧相位并求全几何级数。原偶矩模p等于−4δ(S0+2(c/p)S1)，其中S0是完整深二层原表、S1是完整奇首层表。非零奇总矩与这个指定组合仍须作实际比较，跨素数非零未证。[完整证明](results/R1431-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md)。
 
 - **R1430（同一完整奇邻向量的两个秩一分量与原对数总矩非零）**。已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[完整证明](results/R1430-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。
