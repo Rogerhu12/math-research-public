@@ -17,7 +17,7 @@
 root负责完整正式证明及五表，global保持整体问题审视，height_recover/kummer_recover只写notes。各自模型gpt-6.2-astra/ultra。
 
 - 已根读并有完整正式稿：square端点（源2dcf8565）、五w2域（6252b0d8）、6外半稳定（73a186bf）、全部2/3幂比较（4533b33d）。这四条都已正式（square dd37161c、fivefields b811053、semistable6 ad9c4c2、two_three 5e0ddba）；原972为9f2cb65。以results实际路径和最近提交为准，不重做。
-- height除数奇估值源42e4全文和Fibonacci8364字全文根已审；Fibonacci已推7108fc6a并根全文逐字核e120ed54，二者已正式2495c2bd与3793f692，根按精确ref逐字回读。固定halving域源6851c16d已推7334字待根全文核。固定域2-Kummer/Legendre原pole图及split/inert对端unit继续；具体prime样例不冒称原异常曲线。
+- height除数奇估值源42e4全文和Fibonacci8364字全文根已审；Fibonacci已推7108fc6a并根全文逐字核e120ed54，二者已正式2495c2bd与3793f692，根按精确ref逐字回读。固定halving域源6851c16d已推7334字root全文及Schaefer原定理已核；本次完整正式。固定域2-Kummer/Legendre原pole图及split/inert对端unit继续；具体prime样例不冒称原异常曲线。
 - kummer四小辅助级源e2120ce7、blob295209d0全文根核，四小级已正式eef7c605且逐字核。固定六域最浅T源4e33aad4、blob485297e8共22716字符根全读，真实标量桥/短和/L1有效界已核。可变U14371字及三进对偶稿仍待root全文，global严格超4增益候选待源；不把未读稿列正式。
 - global候选V2全文根已读，但完整R2052及R2084核查发现所有主结论已登记，整稿撤为审计草稿，不发表/不发号。现改做浅pole严格Vinogradov增益。固定X_A(6) rank≥1及固定genus2 rank2障碍均为旧账，不重做固定S或rank0路线。
 
@@ -41,6 +41,19 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 **R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer**（已证明）：[完整证明](results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md)。已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
 
 核验：根17148字符源码全文核；TZ刊本Lemma2.1原页直接读，primitive六/三次zero-free、零核逐项比较、按rational norm非负系数/唯一大坏素、θ先于ε的统一常数均独立核。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：fixedhalving
+
+**R2117-a-fixed-field-for-both-exact-halving-classes**（已证明）：[完整证明](results/R2117-a-fixed-field-for-both-exact-halving-classes.md)。已证固定有限Galois域M（只在2/3分歧）同时承载全部原divisor genus2 twists的完整二下降：P_d与P_d+T的全向量分别(1,y_d,y_d,y_d,y_d)和(1,x_d,x_d,x_d,x_d)，任半点域精确M√sf(y_d)、M√sf(x_d)。真pole平方类在固定H¹(M,J[2])/Sel₂(J/M)中单射保留，span秩等于真实x_d/y_d估值矩阵rank且≥# {r≥5:r|N}。固定Selmer无法自动吸收变化twist点；没有任大支撑或原half存在性上界。
+
+核验：根7334字符全文核；Schaefer corrected1998 §2.2 Prop2.2/Th2.3原文及证明直接读，五根奇数分裂确保H1真单射，任半点同核与好约化局部未歧条件完整独立核。
+
+
+固定浅T正式4973a084、strict正式bf8005ea均逐字核；变U/G1源5dbd86084c01d48056899bed1aa0f1bc80ea51d4已推14371字blob696d5d91，待root全文。原终端06:15仍unavailable，继续授权GitHub小文本。global已转G4指定Q纤维，明确已知fixed Selmer不吸收真实ramified pole classes，不再扩严格指数小优化。
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

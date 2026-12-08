@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2117-a-fixed-field-for-both-exact-halving-classes**（已证明）：[完整证明](results/R2117-a-fixed-field-for-both-exact-halving-classes.md)。已证固定有限Galois域M（只在2/3分歧）同时承载全部原divisor genus2 twists的完整二下降：P_d与P_d+T的全向量分别(1,y_d,y_d,y_d,y_d)和(1,x_d,x_d,x_d,x_d)，任半点域精确M√sf(y_d)、M√sf(x_d)。真pole平方类在固定H¹(M,J[2])/Sel₂(J/M)中单射保留，span秩等于真实x_d/y_d估值矩阵rank且≥# {r≥5:r|N}。固定Selmer无法自动吸收变化twist点；没有任大支撑或原half存在性上界。
+
 - **R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer**（已证明）：[完整证明](results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md)。已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
 
 - **R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support**（已证明）：[完整证明](results/R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support.md)。已证五个w₂域U=1及6外半稳且平方分母的全部原族，T=∏_{v₂(−v_qJ)=min v₂}q有有效T≫εP(E)^(4−ε)，保全部异常p^h及任意深pole支撑。整组CM合并、低2^b真格、sl₂(F₂)三nilpotent标量首差使λ_Q恰在T分歧；三轮换原良好整数迹和固定虚二次格短和给界，非实六次L(1)有效，未用Siegel。Shapiro小导子Norm T另有精确说明，但不武断提高指数；任大T仍未消去。
