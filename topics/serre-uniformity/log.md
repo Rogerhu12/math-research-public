@@ -260,3 +260,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一真实全N比较给两个非零C_±=c₆∓wb；每k-split错号接触素s有a_s(A)=Lz、4s=L²z²+dv²及所有奇r|N的(−s/r)=−。4|N时付完整2^b trace，8|N更排整个指定C槽的k-split s≡7(8)因子。H=(C₊,D)+(C₋,−D)逐处只在这些错号奇阶prime歧；其在实际P_L=k(PE[L])所有坏位Frob皆同τ=[√−d]，给每中间F的精确split iff及真degree6/固定P₃-quartic norm。明确4|N的k(i)norm自动、level6母族未被固定3条件排除。
 核验：17706源91dfb1cbd02eb73077487f7aacd5800b85b5cf71 root/height全文核；root直接读BC原Theorem4.1(b)/degree proof。u=w/(c₄/a)真twist、2-adic det、2/3/d/poles全部Hilbert边界、nonzero H限定、CRT τ及非退化norm条件逐核。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j.md完整证明及五表同步。
+整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。
+核验：10814源87b569e8 root/height全文独审；Ghadermarzi Th1.2/(2.3)/Lem2.3/4.2–4.4及V–Y Th1.2/1.3原文直接核，原R非挠与joint Kummer完整依赖已读；r=a好约化、2处形式群、所有数值裕量另核。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

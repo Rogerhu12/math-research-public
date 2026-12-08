@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j**（已证明）：[完整证明](results/R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j.md)。整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。
+
 **R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius**（已证明）：[完整证明](results/R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius.md)。同一真实全N比较给两个非零C_±=c₆∓wb；每k-split错号接触素s有a_s(A)=Lz、4s=L²z²+dv²及所有奇r|N的(−s/r)=−。4|N时付完整2^b trace，8|N更排整个指定C槽的k-split s≡7(8)因子。H=(C₊,D)+(C₋,−D)逐处只在这些错号奇阶prime歧；其在实际P_L=k(PE[L])所有坏位Frob皆同τ=[√−d]，给每中间F的精确split iff及真degree6/固定P₃-quartic norm。明确4|N的k(i)norm自动、level6母族未被固定3条件排除。
 
 **R2119-an-absolute-finite-set-of-poles-for-loss-after-one-abelian-step**（已证明）：[完整证明](results/R2119-an-absolute-finite-set-of-poles-for-loss-after-one-abelian-step.md)。用Arai在固定M/各r≤37上、允许E变化的统一principal congruence像，pure-coordinate交换子给2b²(w−1)阶界，付2处中心与Tate符两损，3处≤2。合37-smooth定理得无条件绝对C₀：M(B_c[q])⊂T⇒q≤C₀，所有c一致；若2p−1>C₀所有原pole全部H¹/primitive joint Kummer在T^ab全满。固定有限j集之外可取83,432,853,504,001（精确整乘已核）；无条件C₀未有效算，且不是原p绝对界。

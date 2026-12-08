@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j**（已证明）：[完整证明](results/R2119-at-most-one-simple-large-prime-divisor-of-the-actual-mordell-point-for-integral-j.md)。整J时原R在六次无幂Mordell曲线上的全部≥41粗MW content为1或一次素数。真整点用Ghadermarzi；唯一奇J的2处分母4例外另以good-model Lattès/分割多项式全奇素估计、Voutier–Yabuta高度与同一S的8倍formal深证明，不留Z₀。故X=T·∏二次域L^ab上所有实际p的R Kummer群精确p^{e_p}V_h，至多一p的e_p=1。无原p绝对上界。
+
 - **R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius**（已证明）：[完整证明](results/R2119-two-oriented-cm-contacts-and-their-common-projective-frobenius.md)。同一真实全N比较给两个非零C_±=c₆∓wb；每k-split错号接触素s有a_s(A)=Lz、4s=L²z²+dv²及所有奇r|N的(−s/r)=−。4|N时付完整2^b trace，8|N更排整个指定C槽的k-split s≡7(8)因子。H=(C₊,D)+(C₋,−D)逐处只在这些错号奇阶prime歧；其在实际P_L=k(PE[L])所有坏位Frob皆同τ=[√−d]，给每中间F的精确split iff及真degree6/固定P₃-quartic norm。明确4|N的k(i)norm自动、level6母族未被固定3条件排除。
 
 此前完整结果索引逐字归档[results-archive-2026-12-08-before-absolutepole.md](results-archive-2026-12-08-before-absolutepole.md)；全部早期档案与原证明链接沿该索引保留。以下继续登记新增完整结论，旧结论不重计。
