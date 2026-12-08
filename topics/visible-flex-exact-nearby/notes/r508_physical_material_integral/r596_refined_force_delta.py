@@ -8,20 +8,28 @@ from r596_selected_meridian_adjoint import gauss10
 from r508_material_scalar import Ball
 
 
+def spans(panels):
+    """Connected components of sorted, exact dyadic closed panels."""
+    if len(panels)==0 or np.any(panels[:,0]>=panels[:,1]) or np.any(panels[1:,0]<panels[:-1,1]):
+        raise ValueError('empty or overlapping source panels')
+    cuts=np.flatnonzero(panels[1:,0]!=panels[:-1,1])+1
+    return np.column_stack((panels[np.r_[0,cuts],0],panels[np.r_[cuts-1,len(panels)-1],1]))
+
+
 def tape(directory,k):
     header=next(directory.rglob('force-'+str(k)+'.json'))
     ab=np.asarray(json.loads(header.read_text()))[:,:2]
-    if len(ab)==0 or np.any(ab[:,0]>=ab[:,1]) or np.any(ab[1:,0]!=ab[:-1,1]):
-        raise ValueError('incomplete physical time')
+    order=np.argsort(ab[:,0],kind='stable')
     x=np.memmap(header.with_suffix('.bin'),'<f8','r',shape=(len(ab),308,10))
     if header.with_suffix('.bin').stat().st_size!=x.size*8:
         raise ValueError('material moment dimensions')
-    return ab,x
+    return ab[order],x[order]
 
 
 def run(root,k):
     old,co=tape(root/'old',k);new,cn=tape(root/'new',k)
-    if old[0,0]!=new[0,0] or old[-1,1]!=new[-1,1]:
+    cover=spans(old)
+    if not np.array_equal(cover,spans(new)):
         raise ValueError('different physical domain')
     mesh=next((root/'mesh').rglob('nodes.npy'))
     if hashlib.sha256(mesh.read_bytes()).hexdigest()!='83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff':
@@ -70,7 +78,7 @@ def run(root,k):
     ar=np.sum(err[:,:2]**2/w0[:,None,:])
     for e in range(2,7):ar+=np.sum(err[:,e]**2*h[:,None]*(2*e-1)/2)
     out=root/('refined-delta-'+str(k)+'.npz')
-    np.savez_compressed(out,first=first,end=end,domain=np.array([old[0,0],old[-1,1]]),
+    np.savez_compressed(out,first=first,end=end,domain=np.array([old[0,0],old[-1,1]]),cover=cover,
                  delta=cen,q2=q2*(1+4e-10)+1e-149,nodes=nodes,
                  retainedArithmetic=np.array(np.sqrt(ar)*(1+2e-9)+1e-131))
     print('SIGNED_HIGH_REFINEMENT',json.dumps(dict(k=k,original=len(old),refined=len(new),
@@ -81,22 +89,23 @@ def run(root,k):
 
 def join(root):
     total=np.zeros((4119,7,308));rounding=np.zeros_like(total)
-    Q=np.zeros((4119,308));ar=0;nodes=None;right=None
+    Q=np.zeros((4119,308));ar=0;nodes=None;intervals=[]
     for k in range(16):
         path,=root.rglob('refined-delta-'+str(k)+'.npz')
         with np.load(path) as part:
             if nodes is None:nodes=part['nodes']
             if not np.array_equal(part['nodes'],nodes):
                 raise ValueError('different material nodes')
-            l,r=part['domain']
-            if l!=(nodes[0] if right is None else right):
-                raise ValueError('different physical partition')
-            right=r;a,b=int(part['first']),int(part['end'])
+            # Original successful consumers verified contiguous local panels.
+            intervals.extend(part['cover'] if 'cover' in part else [part['domain']])
+            a,b=int(part['first']),int(part['end'])
             d=part['delta']
             rounding[a:b]+=3e-15*(abs(total[a:b])+abs(d))+1e-164
             total[a:b]+=d
             Q[a:b]+=part['q2'];ar+=float(part['retainedArithmetic'])
-    if right!=nodes[-1]:raise ValueError('incomplete source cover')
+    edge=spans(np.asarray(sorted(intervals,key=lambda v:v[0])))
+    if not np.array_equal(edge,[[nodes[0],nodes[-1]]]):
+        raise ValueError('incomplete global source cover')
     j=np.arange(47,355);nu=.5*(1+9*j*j);h=np.diff(nodes)
     a2=np.sum(rounding[:,:2]**2/((h[:,None]*nu/56)[:,None,:]))
     for e in range(2,7):a2+=np.sum(rounding[:,e]**2*h[:,None]*(2*e-1)/2)
