@@ -15,3 +15,9 @@
 完整有限特征插值与两种普通调节子的中心比较，给原二维类等于单位、秩零 companion 和真正椭圆单位类的乘积。二维主猜想接到全余子式后保留余维二零点，证明原首反循环导数非零等价于整个通常主部有限；无穷素数非零仍须另证。[完整证明](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md)。
 
 实际同步：2026-12-08 03:44:29 UTC，Actions run 47981144385 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f650d4db2c5f02fb9a1c01e10c512af53d1b7096**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1351：第二高斯 CM 域的奇异 Kato 列及唯一局部有限类
+
+原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。[完整证明](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)。
+
+实际同步：2026-12-08 03:44:32 UTC，Actions run 47981144385 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **38123bcd1443cf8d15ff739dd6b3c844b2cae18f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
