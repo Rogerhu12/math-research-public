@@ -329,3 +329,5 @@
 - [真实75段等面积等标记共形闭环的全注册46ppm障碍](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)。原图像的三个真绝对谐面积矩跨期不合，H/A、厚度和宏运动仍严成立。新物形另付。
 
 - [负Green势与混曲率盘的充分行列式门](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md) · [弱侧真实反向转角](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)。
+
+- [R940 三径张量、精确径向等温变换与本身曲率](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)：全SPD、极点/领拼接、整个材料钟不变，真19/Q64先实价，不能套旧scalar曲率。

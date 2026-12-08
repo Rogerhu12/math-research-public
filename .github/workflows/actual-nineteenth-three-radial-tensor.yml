@@ -1,0 +1,114 @@
+name: Price the full rotational metric on the unchanged actual nineteenth world
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-price-the-complete-rotational-tensor-on-the-unchanged-nineteenth-world.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_three_radial_tensor:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261208-price-the-complete-rotational-tensor-on-the-unchanged-nineteenth-world.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_price_three_radial_tensor_functions_on_the_actual_nineteenth_world_and_Q64.py
+            /topics/visible-flex-new-mechanism/computations/20261208-price-the-complete-rotational-tensor-on-the-unchanged-nineteenth-world.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned arithmetic runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - name: Restore only the exact nineteenth world and its certified closed-waist primitive table
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path,PurePosixPath
+          project=Path(os.environ['PROJECT']);cfgpath=project/os.environ['CFG'];cfg=json.loads(cfgpath.read_bytes())
+          source=project/cfg['source_script'];raw=source.read_bytes()
+          want=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(source)],capture_output=True,check=True).stdout.decode().strip()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==want
+          compile(raw,str(source),'exec')
+          for path,sha in cfg['dependency_blobs'].items():
+              for delay in (0,2,5,11,23,60):
+                  time.sleep(delay);p=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+                  if p.returncode==0:break
+              assert p.returncode==0
+              data=p.stdout;assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              compile(data,path,'exec');dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
+          root=Path('retained');root.mkdir();out=Path('actual-three-radial-tensor');out.mkdir()
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          def get(path):
+              for delay in (0,5,15,30,60,120):
+                  time.sleep(delay);p=subprocess.run(['gh','api',prefix+path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+              raise RuntimeError(p.stderr.decode()[:600])
+          receipts=[]
+          for entry in cfg['restore']:
+              run=get('runs/'+str(entry['run']))
+              assert run['head_sha']==entry['trigger'] and run['status']=='completed' and run['conclusion']=='success'
+              matches=[a for a in get('runs/'+str(entry['run'])+'/artifacts')['artifacts'] if a['id']==entry['artifact_id']]
+              assert len(matches)==1;meta=matches[0]
+              assert not meta['expired'] and meta['size_in_bytes']==entry['artifact_bytes']
+              assert meta['digest'].removeprefix('sha256:')==entry['artifact_sha256']
+              archive=Path(str(entry['run'])+'.zip')
+              for delay in (0,5,15,30,60,120):
+                  time.sleep(delay)
+                  with archive.open('wb') as stream:
+                      p=subprocess.run(['gh','api',prefix+'artifacts/'+str(meta['id'])+'/zip'],stdout=stream,stderr=subprocess.PIPE)
+                  if p.returncode==0:break
+              assert p.returncode==0 and archive.stat().st_size==entry['artifact_bytes']
+              with archive.open('rb') as stream:actual=hashlib.file_digest(stream,'sha256').hexdigest()
+              assert actual==entry['artifact_sha256']
+              with zipfile.ZipFile(archive) as z:
+                  for member in z.namelist():
+                      pp=PurePosixPath(member);assert not pp.is_absolute() and '..' not in pp.parts
+                  for member in entry['members']:z.extract(member,root)
+              receipts.append(dict(run=entry['run'],trigger=entry['trigger'],artifact=entry['artifact_id'],bytes=entry['artifact_bytes'],sha256=actual,only_actual_saved_members_restored=entry['members']))
+              archive.unlink()
+          (out/'input-provenance.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          print('ACTUAL_NINETEENTH_EXACT_ANNULUS_INPUT_RESTORED',json.dumps(dict(inputs=receipts)),flush=True)
+          PY
+      - name: Price the complete tensor using every actual saved world and material derivative
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfgpath=project/os.environ['CFG'];cfg=json.loads(cfgpath.read_bytes())
+          source=project/cfg['source_script'];raw=source.read_bytes();began=time.perf_counter_ns()
+          p=subprocess.run([sys.executable,str(source),str(cfgpath),'retained','actual-three-radial-tensor'])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              source_blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest(),
+              config_sha256=hashlib.sha256(cfgpath.read_bytes()).hexdigest(),
+              status='completed' if p.returncode==0 else 'failed',outer_wall_ns_including_import=time.perf_counter_ns()-began)
+          Path('actual-three-radial-tensor/receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_NINETEENTH_EXACT_ANNULUS_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(p.returncode)
+          PY
+      - name: Preserve the actual tensor parameters and every complete comparison
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-nineteenth-three-radial-tensor-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-three-radial-tensor/
+          if-no-files-found: warn
+          retention-days: 30
