@@ -202,3 +202,5 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 - root 01:05:09.789963Z原生pull --rebase读c9d21c11cfe76c74fdb7c6a8b5c0496ec4f7a856。
 
 以上双README均为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，未变。容量只读job147112136087在00:53:33.935017Z读取62ed2ca3目录元数据（199459690B），该项不记为pull。宿主reset使/tmp旧clone消失、workspace再次满后，root改用剩余/dev/shm作部分clone并已实拉；失败尝试不计成功。
+
+- root R593拒推后即时实际pull --rebase 2026-12-08T01:09:08.308793+00:00：f110c80c502ab8580a4f23f4f33999aac4955658，重放HEAD 306c00a44bd8f4428a70d4102f808f6ed81c4f06；双README保持上述两blob。

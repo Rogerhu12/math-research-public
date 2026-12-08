@@ -9,7 +9,7 @@
 
 每条结论即推；拒推立刻真pull --rebase、查双README再推，至少每小时真pull。终端可用即nativegit，不可用才API小文本。H<10000B，题≤200000000B；只源/参数/hash/必要短收据。保持global，不做已成证明的独立重播。两规blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-root最新真实pull：2026-12-08T01:05:09.789963+00:00原生pull --rebase读c9d21c11cfe76c74fdb7c6a8b5c0496ec4f7a856，双规同；读号见台账。
+root最新真实pull：2026-12-08T01:09:08.308793+00:00拒推后立即原生pull --rebase读f110c80c502ab8580a4f23f4f33999aac4955658，双规同；读号见台账。
 
 容量metadata-only run47919892325/job147112136087在2026-12-08T00:53:33.935017Z@62ed2ca3da2d8d25db1b085fdf757ba75a19e303实测题199459690B，17686文件，余540310B。此为新main树尺寸，无科学重跑；原物理输入保留。
 
