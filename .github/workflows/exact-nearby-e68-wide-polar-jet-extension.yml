@@ -1,0 +1,50 @@
+name: Extend both physical endpoint jets to their full regular polar data
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-wide-polar-jet-extension.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R606-explicit-cut-extension.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cauchy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47906213426
+          name: verified-material47-input
+          path: ${{ runner.temp }}/ext/physical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48046981977
+          name: actual-candidate-cut-jets-48046981977
+          path: ${{ runner.temp }}/ext/jets
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          script="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R606-explicit-cut-extension.mjs"
+          cd "$RUNNER_TEMP/ext"
+          node "$script" "$(find physical -name meta.json -print -quit)" "$(find jets -name cut-prices.json -print -quit)" | tee extended-cuts.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-regular-polar-jet-extension-${{ github.run_id }}
+          retention-days: 2
+          path: ${{ runner.temp }}/ext/extended-cuts.json
