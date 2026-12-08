@@ -258,3 +258,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证6外半稳定原族的同一CM比较升至N=M0·2^b2·3^b3，b2/b3为全体真实极点阶的最小赋值；完整8四次域/116新六次域和原小Frob整数迹逐层杀首次差。M二进b2≤3、I三进b3≤2，原分母16或27次幂全排p>37。原split pole π≡真实Tate号 modN且q≥(N−1)^2，inert pole N|q+1。尚未排任意分母/任意U,R。
 核验：根完整审全两三幂首差证明；从Jones–Roberts原始116项系数独立执行精确V8筛选和7/11分解证书，primary §3.4/Proposition3.1完整性与16/27排除原文已核。
 实际pull回执：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-four-small-division-levels-bound-all-original-Cartan-depths.md完整证明及五表同步。
+已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
+核验：根15370字符源全文与旧fixedaux15889字符全文均核；13/17/27有理点排除及TZ原Th1.1直接核，局部环非零迹比例1/8、投影域导子及四个指数完全独立审。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

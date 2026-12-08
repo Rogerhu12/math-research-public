@@ -34,3 +34,16 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：four_small
+
+**R2118-four-small-division-levels-bound-all-original-Cartan-depths**（已证明）：[完整证明](results/R2118-four-small-division-levels-bound-all-original-Cartan-depths.md)。已证任意非CM原E/Q的全部p>37深度积P，对m=13/16/17/27各有有效P≪(6URT_m)^(13888|PGL₂(Z/m)|)，T_m仅计m不整除极点阶之真pole；四者取最小仍保全部原K和p|UR。完整局部环迹零判别、统一1/8见证比例与投影场Chebotarev给新消费者；若任一级整除全部pole阶，则P仅被6UR有效多项式界。任大UR或四个浅pole支撑仍未排。
+
+核验：根15370字符源全文与旧fixedaux15889字符全文均核；13/17/27有理点排除及TZ原Th1.1直接核，局部环非零迹比例1/8、投影域导子及四个指数完全独立审。
+
+
+四小级正式稿06:07:06 update_ref UNKNOWN，候选4f09bc2212128b109720bf1316839114e687e356未当成功，已立即重跑actual双pull；source e2120已成功不受影响。global严格Vinogradov源823cc13c已推，根开始全文核；height固定域与split/inert真实pole图待顺序推。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
