@@ -1,0 +1,8 @@
+'use strict';
+const I=require('./weak_verified_strip'),F=require('./weak_focal_cells'),C=require('./weak_focal_cover');
+const D=require('./weak_variable_cylinder_diameter'),W=require('./weak_variable_cylinder_certificate');
+const {run:fit}=require('./weak_variable_cylinder_fit');
+function quarterDefect(x){const n=8192,t=F.worktable(n);function meter(k){const rr=F.build(F.columnCov(t,k,k),x,16,12),c=rr[1][1],u=F.part(F.split(c,I.C(.5))[0].at(-1),0);return I.dot(u,u);}const left=meter(0),right=meter(n),gap=I.sub(left,right);return{left,right,gap,relativeLower:I.div(gap,right)[0]};}
+function certify(x,trace){const diameter=D.certificate(x,128),marks=W.certificate(8192),options={N:1024,rad:8,tube:true,weights:[.139,.790,.071],tau:.158},ends=I.endpieces(options),shoulder=I.verify(x,options);if(shoulder.fail||!(ends.cap>0&&ends.cylinder>0))throw Error('Directional tube support not certified');const focal=C.adaptive(x,{ang:256,rad:8,max:8,finePhi:131072,tau:.158,trace});if(!focal.certified)throw Error('Whole shoulder focal cover unfinished');const defect=quarterDefect(x);if(!(defect.relativeLower>.1088))throw Error('Quarter-phase metric separation unresolved');return{diameter,marks,ends,shoulder,focal:{certified:focal.certified,passed:focal.passed,frontMin:focal.frontMin,stats:focal.stats},defect};}
+function run(trace){const x=fit({steps:24}),hash=require('node:crypto').createHash('sha256').update(JSON.stringify(x.shape)).digest('hex');if(hash!=='eb659704c8a442c240f86c7b9e2122f2b61396028794cd35584ddf5a4df0c4e2')throw Error('A different 24-step physical word was regenerated');return certify(x.shape,trace);}
+module.exports={quarterDefect,certify,run};if(require.main===module)console.log(JSON.stringify(run(s=>console.error(JSON.stringify(s)))));

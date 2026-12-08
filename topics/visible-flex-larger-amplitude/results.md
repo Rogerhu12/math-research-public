@@ -96,8 +96,10 @@
 
 - [R1436 — Certified Minkowski-oval receiver and nonplanar collars](results/R1436-certified-minkowski-oval-receiver-and-nonplanar-collars.md): whole-time D<10,reach≥1,material≥2.10375 and positive image change; root80bit full-domain proof. Exact common-g waist/collars are retained; the outer common metric remains open.
 
-- [R1437 — Continuous D=1.58 and exact cylindrical marks for three complete C² maps](results/R1437-a-closed-material-map-with-certified-diameter-and-cylindrical-marks.md); immersion, reach, full common g and image change remain open. [Earlier complete weak-waist budgets](notes/2026-12-08-weak-waist-complete-original-returns.md).
+- [R1437 — Continuous D=1.58 and exact cylindrical marks for three complete C² maps](results/R1437-a-closed-material-map-with-certified-diameter-and-cylindrical-marks.md); the first map's embedding/reach are certified by R1439; the other maps' immersion/reach, full common g and image change remain open. [Earlier complete weak-waist budgets](notes/2026-12-08-weak-waist-complete-original-returns.md).
 
 - [R1438 — Whole-sphere squared-radius chord, actual signed disk inputs, and an all-center five-point gate](results/R1438-whole-sphere-radius-chord-and-signed-disks.md). Root120bit determinant and full32×64×9 disk checks reproduced; no whole common-g sphere is asserted.
 
 - [R1440 — Actual Euclidean negative-K supercritical chord sector](results/R1440-euclidean-supercritical-negative-curvature-sector.md); three explicit common-g inputs, rigorous support/curvature bounds, and all original finite checks. The whole sphere is still open.
+
+- [R1439 — First R1437 map: whole embedded sphere and reach≥.158=.1D](results/R1439-certified-embedded-thick-sphere-and-phase-defect.md). Independent corrected824621-leaf focal covers and262144 support boxes; literalquarter relative Gram defect>.1088, image change zero.
