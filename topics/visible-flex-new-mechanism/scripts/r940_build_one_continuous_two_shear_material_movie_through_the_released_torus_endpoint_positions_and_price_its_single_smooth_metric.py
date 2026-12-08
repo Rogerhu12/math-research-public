@@ -23,7 +23,7 @@ def wave(q,d):
             v=wrap(d)+[h,k];b=((v[1]-v[0])/den)*w
             c=v.mean()-.5*(a[0]+a[1])@b
             out.append((abs(c)*.12+2*np.pi*np.linalg.norm(b),np.r_[c,b]))
-    return sorted(out,key=lambda a:a[0])[:3]
+    return min(out,key=lambda a:a[0])
 def transport(z,t,Q,f,g):
     U=z@Q.T;D=np.broadcast_to(Q.T,(len(z),2,2)).copy().astype(float)
     for j,c in [(0,f),(1,g)]:
@@ -47,7 +47,7 @@ def match(a,b):
             _,J=transport(z,t,Q,f[1],g[1]);rr.append(np.linalg.svd(J,compute_uv=False)[:,0].max())
         out.append((max(rr)+.02*(f[0]+g[0]),Q,f[1],g[1]))
     if not out:raise ArithmeticError('two-shear interpolation')
-    return min(out,key=lambda a:a[0])
+    return sorted(out,key=lambda a:a[0])[:3]
 def select(m,obs,raw,proposal,steps):
     n,b=proposal['resolution'];positions=old.points(n,b,0,0)
     _,terminal_graph=move.graph(move.Moved(obs[1],raw,1,steps[1]),n,b)
