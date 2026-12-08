@@ -64,5 +64,6 @@
       "sha256": "10943c37f0536fe804b1d60989da0aac307b12fc34d22466a591631e5c30a500"
     }
   ],
-  "speed_coefficients": 2048
+  "speed_coefficients": 2048,
+  "previous_source_routing": "Run 48051787044 selected the earlier static cap source and returned zero outer-polar interval witnesses; the dispatch now checks the requested mathematical source."
 }
