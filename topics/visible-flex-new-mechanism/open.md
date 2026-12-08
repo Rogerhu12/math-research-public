@@ -8,7 +8,7 @@
 
 共同g全空间时间ppm、连续C²/q/管、同相双宏和冻结精化仍欠；初形/g/genus自由，有限空间停滞不推出全类否证。
 
-- [33 joint](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md)：47964540436又3真步，父16129372845，log.2413112513/Gram.2729171708。47977910215仍从此父增加128个独立.60局部F/Q轨道，原粗列和全部门保持。
+- [34 joint真父](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：**47977910215/J147179806685**从33增128个独立.60局部F/Q轨道（原92粗列完全包含），663F＋663Q、1350活动列；6锥/1真步α.2383786006359416，5075.509s。log **.23866806513569455**/Gram **.2689583737401542**，D9.4100210376/r.9420021038、κ1.0614582972、焦余.0001038344，原全门过，15765/10440站。父art **16136192640/241591375B/143f9e963e0a4e2a90ba0acd8740b2ddc663f39b8a59aba0b371ba3ff4d4655f**，whole/参数成员沿原joint名，另two-scale-actual-parent-basis-definition.npz。源f219073c/触688a5419，33父与基定义见note；只续34真场。
 - [17 global](notes/2026-12-08-eight-actual-conditioned-pressure-steps-retain-the-complete-seventeenth-global-sphere.md)：47976013040由9又8步，父16131269406，两J .4226016625/.4323813180，原物理/硬g/两图/全场焦过，13268/11942站。下一释放真腰两参保正帽，不重旧步和父PDE；未合格reserved不使用，原Q log1.07960仅诊断。
 - [10真硬软](notes/2026-12-08-one-jointly-selected-true-hard-and-soft-step-retains-the-complete-tenth-global-sphere.md)：47979718485由9父选六硬＋软场，α=1/32真正H曲线全门过，父16132109177，两J .478681386/.489416910；10尝试5成功返回。独立于17支。
 - [精确位置恢复](notes/2026-12-08-the-accepted-tenth-position-snapshot-restores-its-exact-loads-and-four-meridian-diagnostics.md)：64槽5.877e−39舍入由47982855074定位，使用原接受V且一二阶不动、np.array_equal门保。47984468966真恢复后pilot合格、reserved未收敛，2锥/0有限试步；修正父16134511533的raw-cone-000直接用于真实H曲线，001不使用，0重锥/探针/父PDE。四镜线数值未获连续积分误差界。

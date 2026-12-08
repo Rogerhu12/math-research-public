@@ -14,11 +14,11 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：33径规、17全局、10真硬软、25几何＋8径规盘
+## A root：34径规、17全局、11真硬软、25几何＋8径规盘
 
 完整F*e=λ(q_y)q*g_round，保原R300座/钟4。全域ppm、连续q/裸管、装片全时双宏及冻结精化仍欠。只续实际父，原Q诊断与两独立全域目标分账。
 
-[33 joint父](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md)e3962c38/0246f8dc：47964540436又3步，540930站log .2413112513434984、Gram .2729171708357583；D9.4102127263/r.9420212726、κ1.061431677、焦余.000108699，原全门过，14422/9160站。父art **16129372845/240399218B/46595bcc3af0e2d5deba5434e0a9cdf954d60c42da1935d8ef034c8027f5a2ba**。**47977910215/J147179806685**仍运行（04:41核）：保当前粗列，增128个独立.60局部F/Q轨道；源a24afd7e/f219073c、触688a5419。父成员/全部原门见同note/config，不回放33步。
+[34 joint真父](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：**47977910215/J147179806685**从33增128个独立.60局部F/Q轨道（原92粗列完全包含），663F＋663Q、1350活动列；6锥/1真步α.2383786006359416，5075.509s。log **.23866806513569455**/Gram **.2689583737401542**，D9.4100210376/r.9420021038、κ1.0614582972、焦余.0001038344，原全门过，15765/10440站。父art **16136192640/241591375B/143f9e963e0a4e2a90ba0acd8740b2ddc663f39b8a59aba0b371ba3ff4d4655f**，whole/参数成员沿原joint名，另two-scale-actual-parent-basis-definition.npz。源f219073c/触688a5419，33父与基定义见note；只续34真场。
 
 [17 global父](notes/2026-12-08-eight-actual-conditioned-pressure-steps-retain-the-complete-seventeenth-global-sphere.md)24893b02/63bd1198：**47976013040/J147173431061**从9又8步，两J **.4226016624922516/.4323813179773321**，D9.4721207414/r.9482120741、κ1.054588520、焦余.0000264133，原全门/两新图过，13268/11942站。20锥中6个未合格reserved不使用，另合格pilot仍付全部实际门。原Q log1.07960不是优化目标。
 父art **16131269406/293021332B/497ddaee8a6df2924ff521f1e20f17564dc8b316c6d3ec602c89c2b3819a3e73**；whole complete-actual-two-finer-pressure-sphere-with-full-field-finite-focal-safeguards.npz，参数latest-global-physical-coefficients.npz，含图loads latest-global-world-load-{0,1}.npz。下一真腰两参＋软场、正帽固定，旧9/17和父PDE不回放。
