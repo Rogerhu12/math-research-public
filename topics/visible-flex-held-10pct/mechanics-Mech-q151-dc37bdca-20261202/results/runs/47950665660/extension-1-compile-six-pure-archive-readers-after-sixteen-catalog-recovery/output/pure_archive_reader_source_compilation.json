@@ -1,0 +1,45 @@
+{
+  "scope": "Compile source only; do not import or execute any physical or readback module",
+  "source_compilation": [
+    {
+      "path": "scripts/read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py",
+      "bytes": 19773,
+      "sha256": "be99bb0bf352ef080af5c5199f9944aa91394b638e20fecd6714882b3ab1d8e3",
+      "compiled": true
+    },
+    {
+      "path": "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+      "bytes": 13816,
+      "sha256": "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87",
+      "compiled": true
+    },
+    {
+      "path": "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+      "bytes": 8825,
+      "sha256": "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832",
+      "compiled": true
+    },
+    {
+      "path": "scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py",
+      "bytes": 4783,
+      "sha256": "538c9a8b6981ffbb101b9658b627649edecbdf595cae4288a69937c16491fba2",
+      "compiled": true
+    },
+    {
+      "path": "scripts/read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
+      "bytes": 17814,
+      "sha256": "3ae5216f44caeabc663c881692be7b8b93d1042fee22343bdef11387db525ff0",
+      "compiled": true
+    },
+    {
+      "path": "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "bytes": 9809,
+      "sha256": "c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363",
+      "compiled": true
+    }
+  ],
+  "physical_archives_read": 0,
+  "numerical_integrations": 0,
+  "equilibrium_solves": 0,
+  "limit": "Compilation verifies Python syntax. Actual archive execution and numerical source checks remain with each reader."
+}
