@@ -20,3 +20,28 @@ The source and host were pinned at `27b30c0bb844d4a0c7e806adb98124389daf93e6`. N
 ## Separate full-domain calculation for the earlier B1 family
 
 The [B1 similarity movie](R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md) already has a continuous all-time thickness and displacement proof. For its original unscaled shape, the actual 111 Taylor time slabs and the first complete spatial subdivision of the two focal pencils were evaluated in run 48109865679. There were 4,958,884 evaluated nodes, 843,164 certified leaves and 1,806,774 remaining leaves at this depth. All eight jobs preserved the unresolved original cells and their dyadic spatial and time indices. These integers do not certify the unscaled full-time radius .94835. They do not affect the proven radius of the continuously scaled B1 family.
+
+## Five periodic curvature fields and their physical return
+
+The coframe of the same target can be written $\theta^1=A\,ds+B\,du$, $\theta^2=C\,du$. The connection is specified by $\omega_s=(B_s-A_u)/C$ and $\omega_u=(C_s+B\omega_s)/A$. For a symmetric candidate shape operator $S$, write $\alpha=S_{11}\theta^1+S_{12}\theta^2$, $\beta=S_{12}\theta^1+S_{22}\theta^2$. The two Codazzi equations are $d\alpha=\omega\wedge\beta$ and $d\beta=-\omega\wedge\alpha$. Gauss adds $\det S=K$. Even when these differential equations hold, descending an immersion from the universal cover to the torus needs the Euclidean frame and position to return around both generators. The code integrates two full four-by-four special Euclidean matrices and differentiates the products by the Fréchet differential of each local exponential.
+
+Five initial physical shape operators, taken from the returned world field, were continued at $33\times23$ sites over nine accepted steps each. The complete residual derivative check gave $6.86\times10^{-10}$. On a separate $63\times43$ grid the worst of the five phases' Gauss RMS errors went from .24237028 to .23576634. The corresponding Codazzi RMS errors went from .13474490 to .13337103. The final interpolated maximum principal magnitude reached 1.40479, above the working limit $1/.94906$. The two full period residuals still had nonzero norms.
+
+A periodic frame was fitted to the two prescribed connection directions. Its desired tangents were projected in both directions to the gradients of three periodic world coordinates. Actual increments kept finite retained contact jets and marked endpoint positions. Every nonzero tested physical step failed to improve the maximum logarithmic spectrum while passing the finite geometry tests. The returned physical coefficient is zero. At this new spatial and time sampling the parent relative tensor error reaches .175459173; this is an additional lower sample of the actual maximum.
+
+Source `40b468617fe1b589436771dece81bb064aee7013`, physical return `6a910ab853a55ba008e96903e0042403cfba725d`, trigger `b1d1d2b1e126c61622d17bc5bb290714107d8539`. Run 48114503463, job 147648130410, artifact 16192901861, 215883 bytes, SHA-256 `683e8c167e8f32196c23922f26bc18201b3170e1f524333ab1974c161dd710a6`.
+
+## Sub-ppm quadrature for the same prescribed-area normalization
+
+The prescribed scale is the ratio of the two original material area integrals. Their densities on each common knot cell are $\exp(x+z+2v)$, with the old or new quintic control array. Both Fourier fields have the frozen complex coefficients, and the determinant is independent of the shear entry. Apply the 12-point Gauss–Legendre rule in each variable on each of the 8643 original knot cells. We enclosed the roots using exact rational sign evaluations of $P_{12}$ and enclosed the weights using its derivative. Each one-dimensional Peano error is bounded by
+$$
+\frac{(n!)^4}{(2n+1)((2n)!)^3}\sup |(e^f)^{(2n)}|
+$$
+in the unit knot coordinate. Fourier coefficient masses bound the derivatives of $x+z$. Repeated exact-form forward differences of the quintic control array bound the spline derivatives, which vanish above order five inside each knot cell. The exponential derivative bounds follow by repeated product differentiation. Fubini and positivity of the normalized weights add the two directional errors. The $12\times12$ rule uses 1,244,592 material quadrature sites. The old and new integrated truncation bounds are respectively below $8.025\times10^{-14}$ and $9.923\times10^{-14}$. Floating evaluation and conversion errors are separately included.
+
+The exact scale belongs to the following reproducible rational interval.
+$$
+\frac{4503585445528209}{4503599627370496}< c <
+\frac{4503585447727433}{4503599627370496}.
+$$
+Its width is $4.884\times10^{-10}$ or less, under 0.000489 parts per million. This tightens one defining constant of the same target and leaves its geometry and previously certified systolic and curvature bounds intact. Source and trigger `df74fc3cfac5d0fc1644d373d1958ae32ec06fef`, native run 48115568177, job 147651914774, artifact 16192876427, 681 bytes, SHA-256 `71f77bf32e0466ee5541db4a2a5f7fd5381b26f6ad517e66667ef440c5aeda48`.

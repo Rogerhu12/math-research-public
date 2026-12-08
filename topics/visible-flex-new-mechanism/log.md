@@ -255,3 +255,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 复用原第十九实际Cartesian系数与48111746142刚证的精确Γ原函数。所有原样条格、两端C²拼接和全角反射均包含，三阶导允许拼接处两侧跳变，逐二喷共权Taylor控制后用已证同一焦/正流/点球门。未决盒及真实点反例均保留；不重已证腰面/中央，不称完成或共同g。
 
 - 2026-12-08 17:08 UTC / C，48108074928的20步真实末场已过157相有限几何验，固定g相对峰.1591033；B1未缩物111真时片首全焦核仍余1,806,774叶。[复现与量词](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
+
+- 2026-12-08 17:16 UTC / C，48114503463真5相45步Gauss–Codazzi含两SE(3)周期，全部非零XYZ回传未同时过几何和谱；48115568177以1244592有向积分点把同一固定g归一常数夹到0.000489ppm。[原字段与严格分数界](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
