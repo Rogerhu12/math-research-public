@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [两细域首pilot零步终止及保持原门的正则化后继](notes/2026-12-08-the-two-finer-pressure-pilot-needs-regularization-with-all-original-gates-retained.md)，47967580191不是不可行证明，新触619962f4。
+
 - [不可行父的非负有限焦epigraph仍控制真实曲率](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md)，248fa507。
 - [三网四个真实全局新步及最粗图分辨率阻碍](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md)，47959047488，累计26 joint＋5 global，物理全门过，转两细全域表示。
 - [两真实C²材料盘的直接径规构造与稀疏有限焦实现](notes/2026-12-08-direct-radial-metric-construction-on-the-two-true-C2-material-disks.md)，新47965749076/47966983405，不重旧拟合。
