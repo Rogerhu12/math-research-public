@@ -15,3 +15,13 @@
 本次实际同步：run47995037155/job147791200103 actual git pull --rebase：公2026-12-08T20:31:58Z已读609a3977ad712faa2950cb43ecf0a0676992a7f0，私2026-12-08T20:32:05Z已读605da05e773b1cbc0632d685e9a3922fbc8f4eca；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：torsiongap
+
+**R2119-the-torsion-growth-gap-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-torsion-growth-gap-over-all-singular-moduli.md)。固定全奇异模数域H上，任[L:H]≤d、任L上几何同源于非CM E/Q的目标C，挠点指数≪εd^{1+ε}、基数T(d)≪εd^{2+ε}，统一于源、目标及任意同源次数。真实own-p野惯性提取全adelic纯主标量，真小槽/满槽二重导群与任同源格Haar指数分别支付同一扩域次数。进一步严格二择：limsup logT(d)/logd等于1/2当且仅当Serre一致性成立，否则恰2；任统一T(d)≪d^{2−δ}就足闭合G1。实际p层生成元的域度仍≥∏p^{a−1}(p−1)/gcd(4,p−1)，故已证挠点上界不限制H上稳定循环核；未证明所需次二次改进。
+
+根完整读24761字，height独立终审，Lombardo–Tronto Th3.16与proof和DLRNS Th4.1原文已直接核对。真实pure野惯性及Σ固定点提升、固定small残余商的有界损失、不同满槽perfect独立、Haar换格的下界而非错误整除均逐项核验；全量词为有限相对度[L:H]且目标可任几何同源。增长指数二择不选择其中一项。
+
+本次实际同步：run47995037155/job147792653658 actual git pull --rebase：公2026-12-08T20:34:06Z已读13fc518a3e6f480f483cda722b85a3e1af2d2a7f，私2026-12-08T20:34:14Z已读c26edec6411fa70858f7bd7db6de347027cf1424；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
