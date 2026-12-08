@@ -156,3 +156,5 @@
 - [第18完整世界球的四个实际载荷及通量误差集中区](results/R940-the-eighteenth-complete-surface-has-four-recovered-world-pressure-loads-and-a-measured-concentration-of-flux-error-on-the-broad-side.md)。首组100列未接受新物；九层物形局部极值和真正嵌套的全域曲面系统继查。
 
 - [2026-12-08：六硬球真实23→27，保所有失败锥与真H账本](notes/2026-12-08-four-six-hard-physical-steps-retain-the-twenty-seventh-sphere.md)，两矩.38090/.38987、旧Q Gram5.55107反增，完整g未进到目标。
+
+- [2026-12-08：第18物保持不变，710859真实材料点揭出.026704局部几何违约](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)；1径密/0地图，扩库峰不冒下降，唯一新物理求解已包含全部点/两号球。
