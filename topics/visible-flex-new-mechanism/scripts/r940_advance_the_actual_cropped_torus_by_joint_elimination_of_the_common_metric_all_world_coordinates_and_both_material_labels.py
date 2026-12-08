@@ -117,7 +117,7 @@ def main():
     ht=np.unique(np.r_[np.linspace(0,END,58),old.DEFINITION])
     hx=(chart.grid(93,39)+[.205/93,.449/39])%1
     # Prior peak (from the independent seven-step audit) and nearby labels.
-    special=np.array([[.5049291338582678,.5501929824561403],[.5075785123966942,.5512352941176472]])
+    special=np.array([[.5049291338582678,.5501929824561403],[.5075785123966942,.5512352941176472],[.18470992366412214,.7533389830508475]])
     hx=np.vstack([hx,special]);Hh0=physical_metric(reference,hx);ph=bg(hx)
     gx=chart.grid(125,53);gt=np.unique(np.r_[np.linspace(0,END,53),.025,.075,.10,.1125])
     W=old.sample(scene,x,clock);Wh=old.sample(scene,hx,ht);Wg=old.sample(scene,gx,gt)
