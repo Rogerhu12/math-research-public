@@ -1,0 +1,291 @@
+{
+  "run": 48163818418,
+  "job": 147823169665,
+  "receipt": {
+    "run": "48163818418",
+    "trigger": "6a69dd15e078ee959c8c2b29e39270e21c34b690",
+    "attempt": "1",
+    "source_blob": "2ff7a10cf90f43c3778a8afcb791be941dca0af1",
+    "config_sha256": "acfed0588254ca10498be6edfa365caa4c76ad981c011d7a7421eeecc2db9e54",
+    "status": "completed",
+    "outer_wall_ns_including_import": 465942741114
+  },
+  "artifact": {
+    "id": 16218977283,
+    "name": "actual-genuine-quartic-shoulder-cap-world-48163818418-1",
+    "size_in_bytes": 1035247,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16218977283",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16218977283/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:27:36Z",
+    "expires_at": "2027-01-07T21:27:36Z",
+    "updated_at": "2026-12-08T21:27:36Z",
+    "digest": "sha256:42603d4eeefa04237b8d3a86176b3e640805f36a0438dd09f0fbeaf33a79b52f",
+    "workflow_run": {
+      "id": 48163818418,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "6a69dd15e078ee959c8c2b29e39270e21c34b690"
+    }
+  },
+  "result": {
+    "actual_accepted_world_steps": 8,
+    "initial": {
+      "maximum_focal_ratio": 2.784076127772303,
+      "minimum_support": 0.0927886559440756,
+      "maximum_centered_point_diameter": 9.51092936113133,
+      "minimum_gram_eigenvalue": 6.163374609237733,
+      "relative_eigenvalue_min": 0.7428242744719855,
+      "relative_eigenvalue_max": 1.3627379851492867,
+      "complete_relative_Gram_error": 0.3627379851492867,
+      "complete_relative_log_error": 0.3094959003020596,
+      "geometry_merit": 1.7840761277723032,
+      "immutable_numerical_core_focal_ratio": 0.9944583326642414,
+      "immutable_numerical_core_Gram_error": 2.0760726471280577e-11
+    },
+    "final": {
+      "maximum_focal_ratio": 1.516915649169636,
+      "minimum_support": 0.09278865594922193,
+      "maximum_centered_point_diameter": 9.505267450326503,
+      "minimum_gram_eigenvalue": 6.0674945273349055,
+      "relative_eigenvalue_min": 0.7510883911058865,
+      "relative_eigenvalue_max": 1.2537606139675215,
+      "complete_relative_Gram_error": 0.2537606139675215,
+      "complete_relative_log_error": 0.28623193626650845
+    },
+    "final_geometry_merit": 0.5169156491696361,
+    "whole_new_points": 130300,
+    "independent_new_points": 393217,
+    "independent": {
+      "maximum_focal_ratio": 1.5163053653896044,
+      "minimum_support": 0.09280445326377142,
+      "maximum_centered_point_diameter": 9.505319091789234,
+      "minimum_gram_eigenvalue": 6.044089178305663,
+      "relative_eigenvalue_min": 0.7510734202536407,
+      "relative_eigenvalue_max": 1.2539262496609997,
+      "complete_relative_Gram_error": 0.25392624966099975,
+      "complete_relative_log_error": 0.2862518686760973
+    },
+    "independent_geometry_merit": 0.5163053653896044,
+    "selected_blend": [
+      0.02,
+      0.45
+    ],
+    "candidates": [
+      {
+        "core": 0.02,
+        "end": 0.32,
+        "geometry_merit": 2.286744836740588,
+        "maximum_focal_ratio": 3.286744836740588,
+        "minimum_support": 0.09278865640898268,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.173486356094699,
+        "relative_eigenvalue_min": 0.7526030717433054,
+        "relative_eigenvalue_max": 1.394985848615475,
+        "complete_relative_Gram_error": 0.3949858486154749,
+        "complete_relative_log_error": 0.33288427086020783
+      },
+      {
+        "core": 0.02,
+        "end": 0.4,
+        "geometry_merit": 1.9935539699586222,
+        "maximum_focal_ratio": 2.993553969958622,
+        "minimum_support": 0.09278865594658992,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.164566538405952,
+        "relative_eigenvalue_min": 0.7474920660523527,
+        "relative_eigenvalue_max": 1.3968882930424433,
+        "complete_relative_Gram_error": 0.39688829304244333,
+        "complete_relative_log_error": 0.3342471150465124
+      },
+      {
+        "core": 0.02,
+        "end": 0.45,
+        "geometry_merit": 1.7840761277723032,
+        "maximum_focal_ratio": 2.784076127772303,
+        "minimum_support": 0.0927886559440756,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.163374609237733,
+        "relative_eigenvalue_min": 0.7428242744719855,
+        "relative_eigenvalue_max": 1.3627379851492867,
+        "complete_relative_Gram_error": 0.3627379851492867,
+        "complete_relative_log_error": 0.3094959003020596
+      },
+      {
+        "core": 0.04,
+        "end": 0.32,
+        "geometry_merit": 2.7924447167690163,
+        "maximum_focal_ratio": 3.7924447167690163,
+        "minimum_support": 0.09278858921180659,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.162882367418538,
+        "relative_eigenvalue_min": 0.7409938810443735,
+        "relative_eigenvalue_max": 1.415457082916139,
+        "complete_relative_Gram_error": 0.41545708291613903,
+        "complete_relative_log_error": 0.34745250572913633
+      },
+      {
+        "core": 0.04,
+        "end": 0.4,
+        "geometry_merit": 2.2872314023666536,
+        "maximum_focal_ratio": 3.2872314023666536,
+        "minimum_support": 0.09278858921156807,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.162812593680433,
+        "relative_eigenvalue_min": 0.7368536751849367,
+        "relative_eigenvalue_max": 1.414209536068825,
+        "complete_relative_Gram_error": 0.41420953606882494,
+        "complete_relative_log_error": 0.34657074324886733
+      },
+      {
+        "core": 0.04,
+        "end": 0.45,
+        "geometry_merit": 2.0371864892446094,
+        "maximum_focal_ratio": 3.0371864892446094,
+        "minimum_support": 0.09278849082302337,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.162810818214632,
+        "relative_eigenvalue_min": 0.7322445123642123,
+        "relative_eigenvalue_max": 1.3753754904225377,
+        "complete_relative_Gram_error": 0.3753754904225377,
+        "complete_relative_log_error": 0.3187267777815653
+      },
+      {
+        "core": 0.06,
+        "end": 0.32,
+        "geometry_merit": 3.3468723002528336,
+        "maximum_focal_ratio": 4.3468723002528336,
+        "minimum_support": 0.09278847506464677,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.1628106118303085,
+        "relative_eigenvalue_min": 0.7249720264541397,
+        "relative_eigenvalue_max": 1.4429916493779298,
+        "complete_relative_Gram_error": 0.4429916493779298,
+        "complete_relative_log_error": 0.3667184927881075
+      },
+      {
+        "core": 0.06,
+        "end": 0.4,
+        "geometry_merit": 2.6382297957824026,
+        "maximum_focal_ratio": 3.6382297957824026,
+        "minimum_support": 0.09278830636215626,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.1628106118303085,
+        "relative_eigenvalue_min": 0.7248132772793064,
+        "relative_eigenvalue_max": 1.4336578106648727,
+        "complete_relative_Gram_error": 0.43365781066487274,
+        "complete_relative_log_error": 0.36022908794505903
+      },
+      {
+        "core": 0.06,
+        "end": 0.45,
+        "geometry_merit": 2.32040497554274,
+        "maximum_focal_ratio": 3.32040497554274,
+        "minimum_support": 0.09278830368940293,
+        "maximum_centered_point_diameter": 9.51092936113133,
+        "minimum_gram_eigenvalue": 6.1628106118303085,
+        "relative_eigenvalue_min": 0.7213686796501985,
+        "relative_eigenvalue_max": 1.3926147157835707,
+        "complete_relative_Gram_error": 0.39261471578357066,
+        "complete_relative_log_error": 0.3311830705992803
+      }
+    ],
+    "outer_fit": {
+      "changed_control_nodes": 1032,
+      "strictly_unchanged_central_radius": 0.84,
+      "weighted_fit_reports": [
+        {
+          "axis": 0,
+          "stop": 7,
+          "iterations": 1000,
+          "residual": 0.44967671626628086
+        },
+        {
+          "axis": 1,
+          "stop": 7,
+          "iterations": 1000,
+          "residual": 0.7870253531693764
+        },
+        {
+          "axis": 2,
+          "stop": 7,
+          "iterations": 1000,
+          "residual": 0.1993033246954492
+        }
+      ],
+      "six_slot_max_error": [
+        0.0026589043684881464,
+        0.2963484177166005,
+        0.2309869558779094,
+        38.386003139377664,
+        16.83806810379781,
+        30.06527657214994
+      ]
+    },
+    "node_six_audit": [
+      0,
+      3.7921055184853e-15,
+      3.066991105526995e-15,
+      2.0503390651960274e-12,
+      3.9834247012038304e-12,
+      4.583111667955109e-12
+    ],
+    "independent_Cauchy_grid_six_difference": [
+      2.065627890956989e-9,
+      0.0000011452377835369232,
+      4.134687523055236e-7,
+      0.0032013276931630585,
+      0.0002732674352309561,
+      0.000532222958033568
+    ],
+    "physical_first_second_derivative_audit": [
+      0.00004842355635750138,
+      2.7556940860228262e-8,
+      1.0649877770634002e-9,
+      6.368430357493071e-8,
+      0.00002504190304260083,
+      1.3693126785055874e-9
+    ],
+    "full_free_XYZ_variables": 3675,
+    "fixed_complete_material_chart_and_full_target": true,
+    "all_position_derivatives_from_one_function": true,
+    "exact_Cauchy_reference_error_requires_separate_certification": true,
+    "no_old_continuous_geometry_certificate_inherited": true,
+    "continuous_completion_claimed": false,
+    "actual_new_world_sha256": "816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82",
+    "shoulder_member_sha256": {
+      "actual-nineteenth-waist-concentrated-area-law-131072.npz": "51cde8bcc0f190956c41e516ec4e6a755fb0793242b36729d0a26a4c33d3ba88",
+      "actual-nineteenth-waist-concentrated-area-law-65536.npz": "de51e95a62286202eeff46eb8c90231f5a7ffd9b8c5e6dca06daee583968cfa5"
+    },
+    "wall_seconds": 465.203037549
+  },
+  "initial_cauchy_audit": {
+    "node_six_errors": [
+      0,
+      3.7921055184853e-15,
+      3.066991105526995e-15,
+      2.0503390651960274e-12,
+      3.9834247012038304e-12,
+      4.583111667955109e-12
+    ],
+    "independent_two_Cauchy_input_grids_six_difference": [
+      2.065627890956989e-9,
+      0.0000011452377835369232,
+      4.134687523055236e-7,
+      0.0032013276931630585,
+      0.0002732674352309561,
+      0.000532222958033568
+    ],
+    "retained_Cauchy_input_initial_roundoff": 1.9877117986288884e-8,
+    "retained_Cauchy_input_initial_six_correction": [
+      0,
+      0,
+      0,
+      1.9877117986288884e-8,
+      0,
+      0
+    ],
+    "rigorous_continuous_Cauchy_error_certificate": false
+  }
+}
