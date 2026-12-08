@@ -59,3 +59,5 @@ At the same rotation lock, eight posterior estimates give \(|\xi_*|<2.207084287\
 [Posterior bounds, full real source and analytic tails](../notes/2026-12-07-e68bc6c3-R590-remaining-material-equations.md) · [Fixed output, two cap domains and closed-root multiplier elimination](../notes/2026-12-07-e68bc6c3-R590-complete-exterior-profile.md)
 
 The two signed trial responses and the complementary field action give the sharper complete price \(\|\Pi_{j\ge47}\mathcal N(A)\|_{(H^1_{\rm mat})^*}<2.867\,10^{-11}\). Both moving turning circles also have independent enclosures for their density means, Liouville potentials and four curvature-angle derivatives of the principal symbols. [Signed trial and annular action](../notes/2026-12-08-e68bc6c3-R590-signed-trial-angular-leakage.md) · [Actual two turning symbols](../notes/2026-12-07-e68bc6c3-R590-physical-turning-symbols.md)
+
+The full Fourier crossing of the remaining field correction improves the complete material weak residual, with both polar outputs, to \(1.800\,10^{-11}\). [Full angular crossing and residual](../notes/2026-12-08-e68bc6c3-R590-full-angular-crossing.md)
