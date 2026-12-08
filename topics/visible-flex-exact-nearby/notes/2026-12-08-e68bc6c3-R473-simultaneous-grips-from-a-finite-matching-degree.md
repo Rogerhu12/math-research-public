@@ -1,0 +1,20 @@
+# Finite matching degree and simultaneous insertion of the two open grips
+
+In the [fixed-strip reduction](2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md), the regular, forced problem may have several solutions. A nonzero matching degree suffices in place of a continuous selection of one full solution, under the following hypotheses.
+
+Let \(Y\) be a bounded open set of real finite matching coordinates. Let \(B\) be the centrally symmetric closed ball of two receiving-collar sources on one common angular strip, compact in the weaker norm used for the external fixed point. A closed strong ball compactly embedded in the weaker space can be used when it is also closed in that weaker topology. Suppose the remaining equations have been reduced on \(\bar Y\times B\) to a continuous map \(\Phi:\bar Y\times B\to\mathbb R^{\dim Y}\). Its zeros reconstruct actual full regular forced solutions, including the metric parameters, the true rotation row and all the polar and matching equations of the formulation. Assume
+\[
+ 0\notin\Phi(\partial Y\times B),\qquad \deg(\Phi(\cdot,0),Y,0)\ne0 .
+\]
+On its compact zero set \(Z\), assume these solutions give continuous donor data in the weak topology with the uniform ellipticity, strip and real geometric bounds of the two-cap insertion. This only requires a continuous reconstruction from points of the *whole reduced zero set*, which can include different solutions over the same forcing. The two true sewing defects then define a continuous \(S:Z\to B\) by the fixed-strip construction. Under these hypotheses there exists \((y,f)\in Z\) with \(f=S(y,f)\).
+
+To prove this, use the weaker norm on \(B\) and a product metric with the Euclidean norm on \(\bar Y\). For \(0<\varepsilon<1\) choose a finite \(\varepsilon\)-net \(z_i\) in \(Z\). For \(z\in\bar Y\times B\) put \(w_i(z)=\max(0,2\varepsilon-d(z,z_i))\) and \(w_0(z)=\min(1,d(z,Z))\), with the extra value zero for index 0. The total weight is positive everywhere. Let \(s_\varepsilon(z)\) be the convex average of \(S(z_i)\) and zero with these weights. On \(Z\) its uniform error is bounded by the modulus of continuity of \(S\) at \(2\varepsilon\). The centrally symmetric finite convex hull \(K=\operatorname{conv}\{\pm S(z_i)\}\) lies in \(B\), and zero belongs to its relative interior. Thus \((1-\varepsilon)s_\varepsilon\) maps into the relative interior of \(K\). The zero-dimensional case uses the unique point \(K=\{0\}\).
+
+On \(Y\times\operatorname{ri}K\) use ordinary Brouwer degree in the product with \(\operatorname{span}K\). The homotopy
+\[
+ (y,f)\longmapsto \big(\Phi(y,t f),\ f-t(1-\varepsilon)s_\varepsilon(y,f)\big),
+       \qquad 0\le t\le1,
+\]
+has no boundary zeros. The first component excludes \(y\in\partial Y\) since \(t f\in B\), and the second excludes \(f\in\partial_{\rm rel}K\). At zero time the product degree is the assumed nonzero degree. At time one there is therefore an exact point \(z_\varepsilon=(y_\varepsilon,f_\varepsilon)\in Z\) with \(f_\varepsilon=(1-\varepsilon)s_\varepsilon(z_\varepsilon)\). Compactness of \(Z\) gives a convergent subsequence; the interpolation error and the extra scaling tend to zero in the weak norm. Its limit has \(f=S(y,f)\).
+
+The recovered metric is the one at this single simultaneous solution. Both inserted caps and the exterior equation then belong to the same surface. The [fixed-strip grip construction](2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md) and [marker argument](../results/R576-three-fixed-planar-grip-markers-exclude-every-euclidean-registration.md) apply with their stated geometric hypotheses. For the present R607 search, the full nonlinear finite reduction, a boundary excluded uniformly for all the collar sources and its nonzero degree are still to be certified. The R549 degree concerns its specific projected equation and does not certify this larger degree.
