@@ -176,3 +176,8 @@ R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](
 新包装器只接收四个签名输入：450原源码18091 B、450参数1001 B、原上游20833 B和原639报告28090 B。原face两行替换的源码锚必须唯一；原p.received、producer、四sites和原origin均须匹配。替换函数绑定live globals，不能用复制字典导致op.correct后续补丁失效。两个role子进程各自配置环境、恢复原输入；主进程核小回执及input/hit字节后复制至原try_profiles预期目录。旧对称H及P保存核对不改。
 
 主输出H080_signed_i12_direction_and_isolated_projected_shell_model_preflight.json，另存432_isolated_frame_capture.json与446_isolated_frame_capture.json。矩阵NPZ只留CI归档；读者须检查frame_runs.status、signed_original_face_replay、profiles及exact_old_projection_recovered，作业成功不等于旧模型恢复。失败或超时保留原已验i12方向报告，不运行新材料块、面网或平衡。代码与参数摘要见RUN_LOG；新算法入口本次首次实际执行。
+
+
+### 454：恢复目录位置指针
+
+八件新增指针均含原ref/path/bytes/SHA256/Git blob，原件固定1256228ff0ef0bd5dffff5566b4d5afb287d76b3。恢复器保留原校验器，先恢复精确原目录，再依原成员规则读取；禁止把指针JSON当作原目录。新恢复器94062 B/b159c0073b3364070b5a924db2ff25c9d11eb3b6c54e34f097b3880ec37e5a3c，八项清单与反向补丁核对见本批checkpoint。原数值、已完成的604图与数值作业清单均未改；44目录为静态登记，实际恢复须引用新的准备日志。

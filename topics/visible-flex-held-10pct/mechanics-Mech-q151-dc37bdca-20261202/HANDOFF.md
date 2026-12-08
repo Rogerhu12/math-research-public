@@ -4,7 +4,7 @@
 
 ## 恢复
 
-当前notes/batch453_root_runtime_incremental_checkpoint_4f20805d.json；完整452在固定4b1e344a12c12bf376d372ae55c4c578024f531f，完整451在固定9bd923519df2dbc1dd6700a853cb13e739ed0830，450固定aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a，448固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead。18个helper仍来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用453 helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
+当前notes/batch454_root_runtime_incremental_checkpoint_4f20805d.json；完整453在固定2c24fb9f2ee87d4d940070bbbc7114ce142550d5，完整452在固定4b1e344a12c12bf376d372ae55c4c578024f531f，完整451在固定9bd923519df2dbc1dd6700a853cb13e739ed0830，450固定aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a，448固定10dc568f5f8e3d37cfcf138b37355ecabe0bdead。18个helper仍来自335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f、75070 B/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b，应用454 helper_overrides。REPORT原60820 B前缀、4754 B尾段和25图保留。
 
 30°M15/90°M17井鞍净垒、H8软自由270母场及H4固定自由75三门已闭合。604图已在MAIN435，不重画。不开完整细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°门槛。
 
@@ -39,7 +39,7 @@ H8软同步90有效432十二步/r=.000770635349；i12 alpha.3586090584958998，1
 
 ## 规则、容量与访问
 
-R139 run47761635857/attempt36/job147164488486，双仓真实pull02:50:47.972196/02:50:51.504454 UTC；公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。回执1548 B/9be623fe290879219ae408899256bfb628e1b0298fc4fc44c5f137c1cc6e2e3d。R140计划03:20触发，实际pull早于03:50:47.972 UTC。
+R139 run47761635857/attempt36/job147164488486，双仓真实pull02:50:47.972196/02:50:51.504454 UTC；公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。回执1548 B/9be623fe290879219ae408899256bfb628e1b0298fc4fc44c5f137c1cc6e2e3d。R140于03:18:15 UTC已提前触发；实际回执待读，双仓pull须早于03:50:47.972 UTC。
 
 450已实测28目录恢复、7822原文、531来源/20当次取回、0数值重算。452新增八固定目录静态tuple，恢复器91305 B/49810969b481d89cbe9078dce6b0d9d4afca0861ba7c658ff78c79df063ea099；净回收266093 B，36目录实测待本批准备。不要API读或编辑巨SOURCE_MANIFEST与巨archived_run_manifest registry。当前和固定完整checkpoint按签名恢复，不重写旧科学数值。
 
@@ -48,3 +48,5 @@ R139 run47761635857/attempt36/job147164488486，双仓真实pull02:50:47.972196/
 452 H060-fixed-free80-finish-independent-sources-on-the-accepted-8192-field：run47975698215/job147172464222，03:08核in_progress，数值以真实输出为准。
 
 452 H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles：run47975698215/job147172464533，03:08核in_progress，数值以真实输出为准。
+
+454又将八旧目录转为固定1256228原件的签名指针，185177→4573 B，恢复器增加2757 B、净回收177847 B。新恢复器94062 B/b159c0073b3364070b5a924db2ff25c9d11eb3b6c54e34f097b3880ec37e5a3c，仅静态36→44；反向补丁精确还原旧源码。36与44目录的真实日志仍待核，不用28目录旧证据冒替。453 job147175569197已数值运行，不重复派发。
