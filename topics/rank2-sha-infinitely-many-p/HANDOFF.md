@@ -37,3 +37,9 @@ Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在
 先证有理性和固定整数格，再以完整原始 Euler 系数及有理向外区间严格算得 H_D(12)=348136901387680204800，在 11、13 处的估值恰为二。普通及惰素原通常 Selmer 比较的具体条件逐项核清，参考值 L(E5625,1)/Ω⁺=3 另有独立整数证书，遂得两个整个通常主部有限；未计算其阶，也未断言无穷多个素数。[完整证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)。
 
 实际同步：2026-12-08 06:22:02 UTC，Actions run 48001603104 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c264bfc39afb677f4fda6ccfab8534d4dc3ecec6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1377：惰素参考周期的绝对估值与所有对角首位
+
+对固定 Picard–Fuchs 的两个超几何解逐个 p 幂区块控分母，得到全部次数的缩放整性及两阶乘二项式首位。参考曲线在无进位指标上的估值精确，原 signed 比据此给所有 k 的原角投影深度；通常主部不有限迫整份原 μ_(p+1) 平均含 p⁴。[完整证明](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
+
+实际同步：2026-12-08 06:22:05 UTC，Actions run 48001603104 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **655d1c4b14926b904d50bb0bc6c640ac3776c8c7**；相对前次已读提交，根 README 与本课题 README diff 均为空。

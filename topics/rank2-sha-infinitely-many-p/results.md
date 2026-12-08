@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1377（惰素参考周期的绝对估值与所有对角首位）**。对固定 Picard–Fuchs 的两个超几何解逐个 p 幂区块控分母，得到全部次数的缩放整性及两阶乘二项式首位。参考曲线在无进位指标上的估值精确，原 signed 比据此给所有 k 的原角投影深度；通常主部不有限迫整份原 μ_(p+1) 平均含 p⁴。[完整证明](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
+
 - **R1376（原秩二曲线的精确权二十六值及通常 11、13 主部有限）**。先证有理性和固定整数格，再以完整原始 Euler 系数及有理向外区间严格算得 H_D(12)=348136901387680204800，在 11、13 处的估值恰为二。普通及惰素原通常 Selmer 比较的具体条件逐项核清，参考值 L(E5625,1)/Ω⁺=3 另有独立整数证书，遂得两个整个通常主部有限；未计算其阶，也未断言无穷多个素数。[完整证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)。
 
 - **R1375（同一对角高中心值在全部普通分裂素数的通常 Selmer 下界）**。原 Katz 测度的完整插值与 Agboola–Howard 的同一通常分量给 v_p H_D(k(p−1))≥h_p(1+v_p k)，h_p 至少为整个有理通常 Selmer 余秩；k=p^j 的最终斜率精确为 h_p。参考曲线的有理三挠排除普通异常，所有该权值均为单位，遂与惰素接口覆盖同一固定序列的全部大素数。[完整证明](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)。
