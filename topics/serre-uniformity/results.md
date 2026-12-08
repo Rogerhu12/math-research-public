@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole**（已证明）：[完整证明](results/R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole.md)。五原cubic的固定S3域有两个独立单位u_i及∏u=1；每个真pole（含r≡−1 modP）在norm-one群给全模P的非齐次行，可与同一Q*所有contact行联立。原CM torsion字段之外的Kummer核精确(Z/P)²×Z/M，split/inert候选比例分别3/P−3/P²+1/(P²M)、1/P，未假实际pole分布。最小残余R_P给同一非零整数D_s承全部s=(r−χ)/P真pole，log|D_s|≤s(1.5logR_P+C)；R_P=1迫每极r≫PlogP并对所有p>37排r=2P±1。
+
 - **R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications**（已证明）：[完整证明](results/R2119-simultaneous-contact-budgets-and-distinct-local-cartan-identifications.md)。固定detδ且Galois/sign稳定的真实局部map候选清单D，一次全局预算就给全部q总接触质量≪|D|(1+H)/(NT)，无prime数因子。写X=a+bσ，固定[a]类只有≤4NΠ个候选，三个必有轨各需≫T/Π个不同实际trace类；保持CM环于g|N的全部质量≪HΠ·2^ω(g)(N/g)²/T。故同批近全scalar Frobenius的Q*素也须在至少√T/N^η指数上使实际两Cartan不同；大p残余两环生成全M2。任意支持上若trace类有界仍给裸p≪1+t²，未假设一般非半线性质量消失。
 
 - **R2119-the-real-place-and-all-three-original-cm-contact-supports**（已证明）：[完整证明](results/R2119-the-real-place-and-all-three-original-cm-contact-supports.md)。固定A方向jet在∞给log⁺|J−j_d|⁻¹≪E_N，E_N=∏(1+1/p)(1+H)/√min(N²,(1+H)/log2N)。同一原分解J−j_d=4096d·Z(Q_d/4)C3/G²，三轨各有H/6,H/3,H/2+O(E_N)独立质量及≫H/E_N个互不交的实际接触素；删任u块余≥iH/6−O((u+1)E_N)。五bare任p≪(1+ω|Z|)²，C3及Q*同，支持素和深度任变。显式五C3及整数恒等/非零resultants附全文；未断言任意支持有界。

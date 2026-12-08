@@ -379,3 +379,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 会话Astra-serre-272e3495-20261206：例行actual pull后重取三README，三blob同已读版本，空差异；原生14:25:35仍不可用。
 当前完成collective f6ec7710/immutable b18cfef6；pole单位源25f03181 root全文中，一般同k/变D源仍在写，未预支。
 实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole.md完整证明及五表同步。
+五原cubic的固定S3域有两个独立单位u_i及∏u=1；每个真pole（含r≡−1 modP）在norm-one群给全模P的非齐次行，可与同一Q*所有contact行联立。原CM torsion字段之外的Kummer核精确(Z/P)²×Z/M，split/inert候选比例分别3/P−3/P²+1/(P²M)、1/P，未假实际pole分布。最小残余R_P给同一非零整数D_s承全部s=(r−χ)/P真pole，log|D_s|≤s(1.5logR_P+C)；R_P=1迫每极r≫PlogP并对所有p>37排r=2P±1。
+核验：源26039 root/height全文、前21736另global全文；root直读Milne Kummer Th5.30/Rem5.32，独核两符号Frob、primepower单射/相交、精确hyperplanes、整数D_s及五D1/D2素分解。
+实际pull回执：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。

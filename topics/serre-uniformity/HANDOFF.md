@@ -48,7 +48,17 @@ root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a
 
 ## 14:37 同步与当前原稿
 
-原生14:25:35 UTC实测仍不可用。root在本次actual pull的固定公/私head重取三README，blob逐一等于已读版本，差异为空；已读提交与UTC见以下实际回执。collective已正式f6ec7710/immutable b18cfef6。kummer原pole固定单位稿最新版26039源25f0318154c467ed1e7e139ee36949a47a8c2edf已height全文复核，root正在全文；global一般同k角色稿含变D量化在写，先前三节源4f07a3d8已height读，新内容未付不能预支。14:27外部新检索所得仍为条件ABC/Bombieri–Lang论证和已知无证明Lean声明，未当作全问题完成。
+原生14:25:35 UTC实测仍不可用。root在本次actual pull的固定公/私head重取三README，blob逐一等于已读版本，差异为空；已读提交与UTC见以下实际回执。collective已正式f6ec7710/immutable b18cfef6。pole单位26039源25f03181已root/height全文且global前21736，本次正式。一般同k+全变D+全K实区间35138源368f267b549aab22573fd2fc4b4a99a9a551608f已height§1–4/kummer§5审，root已读§1、在核后续；正式前不预支。14:27外部新检索所得仍为条件ABC/Bombieri–Lang论证和已知无证明Lean声明，未当作全问题完成。
+
+
+本次推前实际同步：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：poleunits
+
+**R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole**（已证明）：[完整证明](results/R2119-fixed-cubic-units-and-full-power-residue-tests-at-every-original-pole.md)。五原cubic的固定S3域有两个独立单位u_i及∏u=1；每个真pole（含r≡−1 modP）在norm-one群给全模P的非齐次行，可与同一Q*所有contact行联立。原CM torsion字段之外的Kummer核精确(Z/P)²×Z/M，split/inert候选比例分别3/P−3/P²+1/(P²M)、1/P，未假实际pole分布。最小残余R_P给同一非零整数D_s承全部s=(r−χ)/P真pole，log|D_s|≤s(1.5logR_P+C)；R_P=1迫每极r≫PlogP并对所有p>37排r=2P±1。
+
+核验：源26039 root/height全文、前21736另global全文；root直读Milne Kummer Th5.30/Rem5.32，独核两符号Frob、primepower单射/相交、精确hyperplanes、整数D_s及五D1/D2素分解。
 
 
 本次推前实际同步：run47995037155/job147531102644 actual git pull --rebase：公2026-12-08T14:27:53Z已读d9dafd58a5328f645d166f2d9b37612d8e1dd5cd，私2026-12-08T14:28:02Z已读40532e9266eba69ddc397c127f178582c487e2b6；根/题/私根三README原blob无变，root已核实际回执与空差异。
