@@ -22,13 +22,14 @@ DEGREE = 7
 
 
 class FourierFlow:
-    def __init__(self, bank, maximum, samples):
+    def __init__(self, bank, maximum, samples, columns):
         if samples <= 2*(maximum+708) or samples % 2:
             raise ValueError("grid must resolve every retained direct product")
         self.bank = bank
         self.maximum = maximum
         self.samples = samples
         self.n = maximum+1
+        self.columns = columns
         self.freq = 3*np.arange(self.n, dtype=float)
         self.lam = np.sqrt(1+self.freq*self.freq)
         self.scale = np.full(self.n, np.sqrt(2.)/samples)
@@ -71,7 +72,7 @@ class FourierFlow:
         return min(1.,1./(self.width*rate))
 
     def physical(self, scaled):
-        field = scaled.reshape(self.n,2,2).copy()
+        field = scaled.reshape(self.n,self.columns,2).copy()
         field[:,:,0] /= self.lam[:,None]
         return field
 
@@ -89,7 +90,7 @@ class FourierFlow:
         c = odd/d
         transverse = g-odd*odd/d
         state = self.physical(flat)
-        packed = np.zeros((self.samples//2+1,2,2),dtype=complex)
+        packed = np.zeros((self.samples//2+1,self.columns,2),dtype=complex)
         packed[:self.n] = state/self.scale[:,None,None]
         vals = irfft(packed,n=self.samples,axis=0,workers=1)
         angular = irfft(packed[:,:,0]*(1j*3*np.arange(len(packed)))[:,None],
@@ -99,14 +100,14 @@ class FourierFlow:
                                c[:,None]*pressure-transverse[:,None]*angular,
                                v[:,None]*height),axis=2)
         transformed = rfft(integrands,axis=0,workers=1)[:self.n]
-        rhs = np.empty((self.n,2,2))
+        rhs = np.empty((self.n,self.columns,2))
         rhs[:,:,0] = transformed[:,:,0].real*self.scale[:,None]*self.lam[:,None]
         rhs[:,:,1] = (-(1j*self.freq[:,None])*transformed[:,:,1]
                        -transformed[:,:,2]).real*self.scale[:,None]
         return rhs.reshape(-1)*self.width*(-1 if self.backward else 1)
 
 
-def run(archive, output, direction, maximum, samples, launch, blocksize):
+def run(archive, output, direction, maximum, samples, launch, blocksize, south_pressure):
     output.mkdir(parents=True,exist_ok=True)
     start = time.time()
     bank = CollarBank(archive,SOUTH[1],NORTH[0])
@@ -120,11 +121,25 @@ def run(archive, output, direction, maximum, samples, launch, blocksize):
             raise ValueError("changed signed physical input")
     if not 1 <= launch <= maximum:
         raise ValueError("bad physical launch")
-    flow = FourierFlow(bank,maximum,samples)
     backward = direction == "north-to-south"
-    state = np.zeros((maximum+1,2,2))
+    columns = 3 if south_pressure and not backward else 2
+    flow = FourierFlow(bank,maximum,samples,columns)
+    state = np.zeros((maximum+1,columns,2))
     state[launch,0,0] = 1.  # scaled height; exact binary64 endpoints are saved
     state[launch,1,1] = 1.
+    cap_receipt = None
+    if columns == 3:
+        if digest(south_pressure) != "b847d1696daa128e5336f78f0c9d083d629773d1baee61d9bf9445db5be040b7":
+            raise ValueError("changed fully equilibrated southern pressure")
+        with np.load(south_pressure) as cap:
+            pressure = cap["pressure"]
+            if pressure.shape != (1100,17) or maximum < 1099 or launch != 355:
+                raise ValueError("incompatible full physical cap column")
+            state[launch,2,0] = 1.
+            state[:1100,2,1] = pressure[:,8]/flow.lam[launch]
+        cap_receipt = dict(member=digest(south_pressure),storedModes=1100,
+            fullTrueRemainderHminusOneThird=6.481633,
+            columnScaling="divide full pressure and the true graph remainder by lambda355")
     initial = flow.physical(state).copy()
     expected_omega = -1./flow.lam[launch]
     sample_nodes = .5*(1-np.cos(np.pi*np.arange(8)/7))
@@ -179,9 +194,9 @@ def run(archive, output, direction, maximum, samples, launch, blocksize):
             dense = ode.dense_output()
             values = dense(left+(right-left)*sample_nodes).T
             values[0],values[-1] = old,ode.y
-            poly = (inverse@values).reshape(8,maximum+1,2,2)
-            poly[0] = old.reshape(maximum+1,2,2)
-            poly[-1] = ode.y.reshape(maximum+1,2,2)
+            poly = (inverse@values).reshape(8,maximum+1,columns,2)
+            poly[0] = old.reshape(maximum+1,columns,2)
+            poly[-1] = ode.y.reshape(maximum+1,columns,2)
             poly[:,:,:,0] /= flow.lam[None,:,None]
             # Physical time always increases within the saved polynomial.
             local = (left,right)
@@ -189,7 +204,7 @@ def run(archive, output, direction, maximum, samples, launch, blocksize):
                 poly = poly[::-1].copy()
                 local = (1-right,1-left)
             buffers.append((k,(lo,hi),local,poly))
-            state = ode.y.reshape(maximum+1,2,2).copy()
+            state = ode.y.reshape(maximum+1,columns,2).copy()
             energy = np.sum(state*state,axis=(0,2))
             outer = np.sum(state[-65:]**2,axis=(0,2))
             field = flow.physical(state)
@@ -219,7 +234,9 @@ def run(archive, output, direction, maximum, samples, launch, blocksize):
     report = dict(scope="finite signed trial only; full R607 residual consumer required",
         direction=direction,modes=maximum+1,angularSamples=samples,
         physicalPairing="dtheta/(2pi); e0=1, ej=sqrt(2)*cos(3*j*theta)",
-        launch=launch,initialColumns=["(binary64(e_j/lambda_j),0)","(0,e_j)"],
+        launch=launch,columns=columns,southCap=cap_receipt,
+        initialColumns=["(binary64(e_j/lambda_j),0)","(0,e_j)"]+
+            (["(binary64(e355/lambda355),complete_south_pressure/lambda355)"] if columns==3 else []),
         endpointConvention="constant fields over both strict R612 root windows",
         southWindow=list(SOUTH),northWindow=list(NORTH),allOriginalShards=bank.files,
         originalRows=len(bank.rows),bernsteinDegree=7,cells=steps,calls=flow.calls,
@@ -241,9 +258,10 @@ if __name__ == "__main__":
     ap.add_argument("archive",type=Path)
     ap.add_argument("output",type=Path)
     ap.add_argument("--direction",choices=("south-to-north","north-to-south"),required=True)
-    ap.add_argument("--maximum",type=int,default=1024)
+    ap.add_argument("--maximum",type=int,default=1152)
     ap.add_argument("--samples",type=int,default=4096)
     ap.add_argument("--launch",type=int,default=355)
     ap.add_argument("--blocksize",type=int,default=32)
+    ap.add_argument("--south-pressure",type=Path)
     args=ap.parse_args()
-    run(args.archive,args.output,args.direction,args.maximum,args.samples,args.launch,args.blocksize)
+    run(args.archive,args.output,args.direction,args.maximum,args.samples,args.launch,args.blocksize,args.south_pressure)
