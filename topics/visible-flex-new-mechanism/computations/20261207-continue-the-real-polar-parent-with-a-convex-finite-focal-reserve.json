@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_continue_the_true_polar_sphere_with_actual_convex_finite_focal_reserves.py",
-  "source_git_blob": "dc133b41c25fbfd887d88faf50311acfa4e17676",
+  "source_git_blob": "3f2d14466cce71319fc9300bdc218012d19d21c1",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -21,7 +21,7 @@
     "scripts/free_hard_modulus.py": "6c1446cfca4ae86ff82a5ba4563d2226d66fe356",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
     "scripts/open_polar_kernel.py": "57900ed7dc9b782a0d094f467557c39673a2a98e",
-    "scripts/polar_joint_base.py": "63ed8eafc20cf2c257be6ead21b65da6fe2228ac",
+    "scripts/polar_joint_base.py": "8b06778f4524967bc3b20417bb37408f339ba398",
     "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1"
   },
   "restore": [
@@ -84,7 +84,7 @@
   "seconds_budget": 4200,
   "maximum_new_metric_sites": 256,
   "maximum_new_geometry_sites": 256,
-  "scope": "Restore only the actual final complete sphere of the original true-polar run 47930254220. Keep its four exact cap and two closed-waist parameters fixed so the new physical basis increments are genuinely affine. Continue the complete physical field, true spherical coordinates, common radial density, free annulus modulus and diameter with a rigorously derived quadratic finite focal reserve at all current geometry stations, exact affine point-diameter cones and full-field finite checks. A new pilot chooses positive quadratic weights without accepting a physical step. Retain every old station, original solver/actual/hard tolerance, both whole oriented meshes and the old accepted history. The original independent polar, cap, waist and finite-focal algebra audits are restored rather than repeated; audit the new true sphere chain. The new panel radius .965 proof supports the retained D upper bound 9.62 conditional on the prescribed convex waist and a continuous complete bare tube. Full time common metric, continuous geometry and frozen refinement remain open.",
+  "scope": "Restore only the actual final complete sphere of the original true-polar run 47930254220. Keep its four exact cap and two closed-waist parameters fixed so the new physical basis increments are genuinely affine. Continue the complete physical field, true spherical coordinates, common radial density, free annulus modulus and diameter with a rigorously derived quadratic finite focal reserve at all current geometry stations, exact affine point-diameter cones and full-field finite checks. A new pilot chooses positive quadratic weights without accepting a physical step. Retain every old station, original solver/actual/hard tolerance, both whole oriented meshes and the old accepted history. The original independent polar, cap, waist and finite-focal algebra audits are restored rather than repeated; audit the new true sphere chain. The new panel radius .965 proof supports the retained D upper bound 9.62 conditional on the prescribed convex waist and a continuous complete bare tube. Full time common metric, continuous geometry and frozen refinement remain open. Use the fixed reversible parent-connection coordinate two-jet for every field and rebuild the true ambient basis there. Audit complete-parent geometry invariance and actual new affine/JVP/VJP/finite-focal composition under unchanged gates; export only ordinary original-material jets.",
   "parent_checkpoint_member": "latest-actual-smooth-coordinate-joint-coefficients.npz",
   "restored_physical_steps": 10,
   "coordinate_parameter_scale": 0.25,
@@ -212,5 +212,30 @@
     "completed_native_seconds": 4410.562794598,
     "prior_cones": 18,
     "prior_cones_repeated": 0
+  },
+  "fixed_material_coordinate_two_jet": {
+    "source_parent_original_polar_base": "63ed8eafc20cf2c257be6ead21b65da6fe2228ac",
+    "export_adapter_source": "scripts/r940_export_original_material_jets_from_the_polar_joint_continuation.py",
+    "export_adapter_blob": "8b06778f4524967bc3b20417bb37408f339ba398",
+    "connection": "fixed actual parent Levi-Civita Christoffel coefficients in the original normalized material chart",
+    "transform": "all six-jets H_ij -> H_ij - Gamma0_ij^k A_k, including scalar masks; direct genuine ambient-basis rebuild",
+    "inverse_export": "restore the physical increment before adding the original parent; export all ordinary original-material F/Q/Y two-jets",
+    "extended_precision": "numpy.longdouble for Gamma0 and reversible subtraction; report actual mantissa bits",
+    "first_attempt": {
+      "native_run": 47946549895,
+      "job": 147073427342,
+      "trigger": "41357e919b787b07cfd362a267729fc18103da64",
+      "config_sha256": "29d75c7e438bb138bfbd78c6f7eaedfc991a1cd65d7ba1faded30bf9a358d540",
+      "source_blob": "dc133b41c25fbfd887d88faf50311acfa4e17676",
+      "new_cones": 0,
+      "new_physical_steps": 0,
+      "affine_subtraction_error": 2.1187496201946487e-11,
+      "unchanged_affine_gate": 2e-12,
+      "artifact_id": 16115469626,
+      "artifact_bytes": 3922,
+      "artifact_sha256": "985bdd5995c8a0bfb64964c009af3ccb8d7fa8af2fa4d45176f9d494185c8af3"
+    },
+    "tolerances_unchanged": true,
+    "prior_completed_audits_not_repeated": true
   }
 }
