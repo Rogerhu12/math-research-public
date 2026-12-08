@@ -165,3 +165,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真E[2p]≅同一Q-CM A[2p]下，N=gcd所有真pole阶，精确E[m]≅A[m]当且仅当m|N，所有素因子惰于k。原E的全部>37异常素恰N的大素因子，Cartan域同k、各真normalizer深度v_s(N)精确；所有极同N Tate号/范数下界。新部分为所有辅助及原p的全幂：Artin最小R=T、同characteristic-zero类型的全尖点整Hecke生成，小r以Katz theta补去r算子；无提升到单一eigenform假设，含r3，不界N。
 核验：17830 root/global全文独审；Diamond原文Def3.1/§§4–5/Th6.1、Katz作者原文Th(1)(2)Cor(3)(4)、MS完整归一已直接核；改Katz成更短等效逐case证明，C_r≤353及2pr真模Hasse窗口、finite matrix trace pairing均核。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-ramified-character-of-the-actual-three-lines-in-the-five-fields.md完整证明及五表同步。
+五域真实非cube B的原E[3] S4两block字符在W=Q∛B的exact conductor：d11为degree2 d位，四SS为两3位及两d位，同一d0须满足全部norm1单位符号及[𝔡0]=[𝔱2] in Cl(W)/2；d11两d类皆0 mod2并排n³+1六个mod11类。原V4在固定CM三线场复合H给普通Cl(H)不可约C3商，d11更有Wk普通负类；所有负prime满足16q≥N²（用已证全N同余，含q|N例外），得实际rad₃B界，不把CM自己的3图像当原S4或重述旧cycle分类。
+核验：19378主文root/height全文独审，14853补充的Cl/2三段root核；d/3同local kernel、∞正、所有bad split及真实q-power迹递推逐项核；mod11表独立V8重算，全N接口由正式exactCMlevel逐case证明。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

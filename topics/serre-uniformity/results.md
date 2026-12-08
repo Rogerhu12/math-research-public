@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-the-ramified-character-of-the-actual-three-lines-in-the-five-fields**（已证明）：[完整证明](results/R2119-the-ramified-character-of-the-actual-three-lines-in-the-five-fields.md)。五域真实非cube B的原E[3] S4两block字符在W=Q∛B的exact conductor：d11为degree2 d位，四SS为两3位及两d位，同一d0须满足全部norm1单位符号及[𝔡0]=[𝔱2] in Cl(W)/2；d11两d类皆0 mod2并排n³+1六个mod11类。原V4在固定CM三线场复合H给普通Cl(H)不可约C3商，d11更有Wk普通负类；所有负prime满足16q≥N²（用已证全N同余，含q|N例外），得实际rad₃B界，不把CM自己的3图像当原S4或重述旧cycle分类。
+
 - **R2119-the-exact-largest-simultaneous-cm-level-in-the-five-fields**（已证明）：[完整证明](results/R2119-the-exact-largest-simultaneous-cm-level-in-the-five-fields.md)。五域真E[2p]≅同一Q-CM A[2p]下，N=gcd所有真pole阶，精确E[m]≅A[m]当且仅当m|N，所有素因子惰于k。原E的全部>37异常素恰N的大素因子，Cartan域同k、各真normalizer深度v_s(N)精确；所有极同N Tate号/范数下界。新部分为所有辅助及原p的全幂：Artin最小R=T、同characteristic-zero类型的全尖点整Hecke生成，小r以Katz theta补去r算子；无提升到单一eigenform假设，含r3，不界N。
 
 - **R2119-the-actual-cubic-obstruction-over-every-other-normal-base**（已证明）：[完整证明](results/R2119-the-actual-cubic-obstruction-over-every-other-normal-base.md)。任实际p≡5mod12的指定非零γ，原S3 mirror N在原fulltors、Qab、p不歧正常塔及所有不含其k=Q√−3p∆的正常底L^ab合域Ψ中仍[NΨ:Ψ]=3。真Y_p因此无6分，加入匹配k^ab即付6分；多个确非平γ的k由各自p歧彼此不同，同一省去所有k的底上联合次数精确3^t。逐底双交换子不假域独立，不把未证γ非零当排除。
