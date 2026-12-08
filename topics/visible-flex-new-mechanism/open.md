@@ -22,7 +22,9 @@
 修后唯一 **47951337682/J147089905415**，触f2b570a9、源3f2d1446、导出基8b06778f；完整父哈希、全部旧工作站及门槛保持。
 四真实帽参与两闭腰参在这次仿射续程固定；F/q/λ/模数/D继续自由。实际双focal内锥、真点径锥与全场有限增量检查不能替代完整连续reach。
 [原127真jet核审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md)已过，连同原极盘/帽/腰审计只恢复；只新接入链重验。
-同一26父的两份真实全S²面积载荷已独立审计（3.11/5.14e−14），[两目标＋有限焦物理续程](notes/2026-12-08-the-two-actual-whole-sphere-pressures-enter-one-finite-focal-physical-cone.md) **47953468821/J147097313907** 已开始；只开F+D共280列，两网虚功同降，旧Q/λ峰保为诊断，全部原硬g/完整几何/两网门照旧。原父PDE仅恢复，每个实际新F才重求两目标；同满物nested已分出PDE欠分辨，不能冒连续误界。
+[一真新物理步及完整有限焦](notes/2026-12-08-one-actual-whole-sphere-pressure-step-passes-the-complete-finite-focal-check.md)：47953468821/J147097313907已成功，1步把两J .617664997655/.593142807770降至.597941559548/.573870130984，全有限门过；大一倍因子因第一全局图1反面拒绝。新父art16120837362，原26 joint＋1 global physical必须分账。旧固定Q的g峰.3314只作诊断。
+已直接续 **47959047488/J147116331849**：保两个新J/G及13268/9523工作站，只用原满网材映射给这个新父第一次求第三J/G。三价须真正共降、每个新图有向，全硬g/真实几何/两原网门保持；每锥失败先保存report，可用另已审计pilot的全场实际有限焦裁步，不能接受未验证锥解。
+[有限硬形偏移凸焦定理](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)允许先真实重算四帽/两腰再求仿射软补偿；尚未据此接受实际硬形变化。全局图连续误证与最终固定g仍欠。
 
 ### 已完成的两腰局部部分
 
