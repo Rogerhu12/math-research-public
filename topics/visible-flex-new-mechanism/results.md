@@ -127,3 +127,5 @@
 
 - [Full 47-segment focal certificate at radius 0.9482, with eight original worker receipts](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).
 - [Quantitative displacement bounds for a fixed number of affine time chords](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md).
+
+- [All-time reach at least 0.9482 and both terminal displacement bounds for the fixed rational torus](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md).

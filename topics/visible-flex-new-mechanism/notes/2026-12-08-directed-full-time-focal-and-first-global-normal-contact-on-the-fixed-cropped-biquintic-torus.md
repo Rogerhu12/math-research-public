@@ -26,3 +26,28 @@ Native run 48038004484 took exactly the 1,159,475 saved subboxes from the first 
 | 5 | 147379841949 | 156530 | 0 | 16157306862 |
 | 6 | 147379842012 | 176953 | 0 | 16158165242 |
 | 7 | 147379842013 | 118937 | 0 | 16156762504 |
+
+## Global rolling radius and terminal displacement
+
+Native run 48040551000 restored the same rational controls. At time zero it tested 4,720,128 unordered material-cell pairs for the complete interval of chord lengths up to twice the working radius. Across the 47 time segments it then tested the full material product for the first-contact equality. In total the 48 passes covered 226,566,144 unordered patch pairs. The intrinsic short-path test excluded 16,886,882 pairs and the coarse directed world bounds excluded 201,826,049. The remaining 7,853,213 pairs took 8,156,275 projected-jet and subdivision tests. All eight outputs have zero unresolved pairs, including the initial pass. Their row files and signed condition reports were retained.
+
+For clarity, the compact immersed initial surface is embedded. A pair at a self-intersection would have zero chord and satisfy both orthogonality equations. The initial short-path and remote checks exclude every such distinct pair. For a compact smooth embedded surface the first limiting radius of the normal tube is a focal radius or one half of a double-normal chord. A double-normal chord is perpendicular to both full tangent planes. Equivalently this follows by considering the first contact of the two endpoint normal disks, where each nonfocal parallel sheet has the original tangent plane. Tubes of every smaller radius embed at time zero by the initial tests above. If the family first reached the working radius from above at some later time, compactness gives two distinct feet at that radius, since the focal bound is strict uniformly. The two sheets are tangent at first contact, which yields a chord of length exactly twice the radius. The dynamic tests exclude such a pair. This argument applies across the shared \(C^2\) polynomial seams as the same compact regular material torus and spatial jets continue through each time knot.
+
+Consequently the entire movie satisfies
+\[
+ \operatorname{reach}(F_t(M))\ge0.9482,\qquad
+ 9.4811364\le D_0\le9.4815804,\qquad
+ \delta_{\rm mat}\ge2.8794732,\quad\delta_E\ge1.2917832 .
+\]
+Both displacement bounds refer to the same terminal time and allow every rigid motion and reflection. The continuous tube exceeds one tenth the initial diameter by at least \(0.00004196\). The initial material labels of the previously certified incompatible Gram pair still force relative error greater than \(0.149944823\) for every common SPD field. The independently advanced coordinate fields have their own geometry.
+
+| Group | Native job | Artifact | Unresolved |
+|---|---:|---:|---:|
+| 0 | 147388571860 | 16158930778 | 0 |
+| 1 | 147388571708 | 16158356730 | 0 |
+| 2 | 147388571756 | 16157997351 | 0 |
+| 3 | 147388571760 | 16157338325 | 0 |
+| 4 | 147388571709 | 16157113631 | 0 |
+| 5 | 147388571751 | 16159155319 | 0 |
+| 6 | 147388571713 | 16159396044 | 0 |
+| 7 | 147388571767 | 16157124664 | 0 |

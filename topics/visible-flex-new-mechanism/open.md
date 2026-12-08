@@ -22,9 +22,9 @@
 
 [14个实物步与固定细肩](results/R940-five-further-whole-sphere-pressure-steps-are-retained-while-the-fine-shoulder-is-fixed-for-independent-mesh-refinement.md)。48028958062/art16154652494从9真增5，整闭 $J_S$ .02844925/.02669478，d9.267051，有限几何全过。原粗肩3次/1024角、细肩5次/2048角，价逐物记。旧三组系数已恢复，独立新点全固定细肩；[连续通量夹](results/R940-one-singular-primal-and-two-divergence-free-flux-comparisons-enclose-the-entire-closed-sphere-metric-defect.md)已实测双流，尚缺曲面有向价与冻结共同g。
 
-## C exact　厚环面的整形与共同度量
+## C exact jet extension
 
-[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948且双宏严过，原注册误>.16799987。[裁时有理整面](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)全144384时空盒正则，初D≤9.4815804、同末δmat≥2.8794732、δE≥1.2917832，固定注册误>.149944823，全管待证。[双周期共架四真步](results/R940-integrating-a-fixed-material-orthonormal-coframe-on-the-complete-torus-requires-its-curl-and-both-periods.md)在另一实际物上97时同一固定H谱误.152124→.147807；65时焦余−.0000758032，须修复。全域共同g精化未成。
+Use the complete physical torus to seek one fixed spatial metric at every material point and time. The [rational cropped parent](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md) now satisfies all continuous geometry and both terminal displacements, but two labels at different phases require ε>.149944823. Its short exact [clock obstruction](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md) permits new smooth nonlinear time representations. Continue on the different actual four-step endpoint and its physical repair under original focal, remote-foot and macro tests. The exact metric-preserving coframe must become the differential of three globally periodic coordinates. Retain both material periods and a global tangent frame.
 
 ## D cap　Bour 闭环的全局共同度量
 
