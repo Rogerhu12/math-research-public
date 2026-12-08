@@ -349,3 +349,10 @@
 第126：全48原标按真实Γ作用分成12个四色环，逐环保齐次常数，故完整B=D¹²。规范D再等同唯一真实h=k选集上的固定函数[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]的总积八次方；选集大小#E1(Fq)/8，常数18/73、边界和所有原q+1行全付。D与原C的一般比较仍未证明。
 
 [完整证明](proofs/R57-one-hundred-twenty-sixth-supplement-a-four-mark-factor-of-the-complete-original-brandt-product.md)。
+
+
+## 第127补篇：原图的固定弦与保读数的对称源
+
+第127：原Miller弦在E²上的完整除子含两条竖项；全部旧root、dyadic mark及九个3核点给实际moving cycle，两个Lang商保留四张真正图。原双参范数的另一整轴严格为1，新增两个固定纤维证人允许同一对称源保两个完整图组的O、Q读数；Fr图换位给完整有限纤维范数公式，但碰撞首项仍须计算。
+
+[完整证明](proofs/R57-one-hundred-twenty-seventh-supplement-a-fixed-chord-on-the-original-graph-divisors-and-a-symmetric-source.md)。

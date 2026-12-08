@@ -4,37 +4,35 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追原联合矩阵与Hankel预算，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-miller-surface-122-20261208.md)逐字保留截至122及source48的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中125评论7532050024、124评论7532015541、123评论7531897068、122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追完整原四色函数，literature追两原Robert联合矩阵及跨p输入，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-mark-product-126-20261208.md)逐字保留截至126的结论、文献、规则、来源和同步史，链接122、121及此前归档；[完整索引](results.md)。issue85中126评论7532302442、125评论7532050024、124评论7532015541、123评论7531897068、122评论7531395253均给实际提交，早先评论见归档。
 
 ## 文献与来源
 
-开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math核查、三个停工会H/log/issue、公开母题R1082/R1084、私库19份BSD H及路线报告均已读；已登记结论直接沿用。全部read receipts在归档。RH Lean只用已核普通Dirichlet-GRH。BSS II/III、BF regular Betti、SGA7 identity component、usual parity和Serre独立性范围已付；未公认外论不用作黑盒。
+开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math核查、三个停工会H/log/issue、公开母题R1082/R1084、私库19份BSD H及路线报告均已读，收据见归档。已登记结论直接沿用。RH Lean只用已核普通Dirichlet-GRH；Bachmann v1四Lemma对应早期Lean f4299ce核验，母题dd24e9d已有1/80与薄集Cheb供给，不重登。137/219真正ordinary预算读3eb285ac，不混母题E17/E34同号R192。
 
-本轮亲读DDP Ann.174(2011) pp458–459 Prop2.1(48),(50)，核weight-one含imprimitive空字符的标准constant；117还在完整group ring证明积分，不按字符平均除m。Voevodsky同卷p437 Th6.17与MVW Lecture10原文的有限系数范围已亲读，用于下一闭循环稿。两者来源与所用准确陈述随证明附明。
+21:35定向复查openai/math与Hexagon，索引命中低corank或变曲线固定3-primary范围，未提供固定两曲线的水平定理。Banwait已亲读水平判据，仍须无穷p的真实非零。DDP Ann.174(2011) Prop2.1(48),(50)及完整积分group ring范围、Voevodsky同卷Th6.17和MVW Lecture10有限系数范围、Vélu1971原公式7–11、Elkies特征2曲线自同构原文均已亲读；所用范围随正文附明。未公认外论不作黑盒。
 
 ## 最近完整结果
 
-85–111在归档：85–90保真实Γ与通常完整主部；P,Q为原E219整MW基；若B²=C²⁴在正上密度q成立即可给所需无穷p，但此身份未证。108去普通研究处分裂附加条件；109给完整阶增长的充分标准；110与114给两nonsplit CM输入的整Hilbert表达，均未付原无限阶。
+第123：两个原Robert函数的同一固定整dilation矩阵真正实现两raw Mellin像之和；双无限只付一次T⁴。普通cofinite下界4MlogM，inert、arch及另一Gaussian矩阵的1/2 M²logM上界完整，仍未超过预算。提交fd4591337be97d337dfa008ebf4ff58367ce7f76。
 
-第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。 提交ee5bc231a96242a04129cb6ffa1d5338e257aae0。
+第124：S/F4上真实Vélu第八jet给原四色，同一属2 Artin盖读取三个字符，connected S[4]保原mark；S[4q]保完整未平方Weil指数。48标转移由固定3/73表给出，2333664态独核，每行反号8至40。剩余正传输积仍待算。提交dbabbb37ffb4fcab26a0d220d72525ec240e3487。
 
-第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。 提交aded406009c9a4f833c9e0a5e5b20f8e5745e275。
+第125：原β的F9各向同性测试与真实九点范数避撞，由固定证人给正密度q上T(O)=1；原D=divT和C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，消去a(q−1)项后剩两真Lang-shift norm、i图与constant leg。提交11b9fc74bfac71dce19d00a2475462fb00f157c3。
 
-第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。 提交fd4591337be97d337dfa008ebf4ff58367ce7f76。
+第126：48原标按真实Γ分成12个四色环，全齐次常数保留，B=D¹²。规范D是实际h=k选集Tq上固定R(t)=[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]的总积八次方，|Tq|=#E1(Fq)/8；18/73常数、边界及q+1行齐全。D=C一般式未证。提交76468797f990e57aae77d8c2b21a93b623273572。
 
-第124：原q核在S/F4的真实Vélu第八jet给原四色；三个符号在同一属2 Artin盖上读取，connected S[4]精确保旧c(M)，S[4q]同时给完整未平方Weil指数乘积。全48转移由固定3/73表逐项给出，全部2333664态独立核出每条q线反号数8至40；完整配对保所有scalar，正传输余积仍待算。 提交dbabbb37ffb4fcab26a0d220d72525ec240e3487。
-
-第125：逐原β的F9各向同性测试及真实九点范数避撞，经一个完整固定证人给正密度q上T(O)=1；原D=divT的全交积与C同由h=f_N,Q读取。全部sep/Fr图在同一固定Z归一，先字面消a(q−1)旧项，余仅两真Lang-shift norm、i图和constant leg；尚未识别原固定iP除子。 提交11b9fc74bfac71dce19d00a2475462fb00f157c3。
-
-第126：全48原标按真实Γ作用分成12个四色环，逐环保齐次常数，故完整B=D¹²。规范D再等同唯一真实h=k选集上的固定函数[(t+1)/(3(3−t))]·[((t−22)²+219)/(t²+219)]的总积八次方；选集大小#E1(Fq)/8，常数18/73、边界和所有原q+1行全付。D与原C的一般比较仍未证明。 本提交。
+第127：原Miller弦在E²上的完整除子含两条竖项；全部旧root、dyadic mark及九个3核点给实际moving cycle，两个Lang商保留四张真正图。原双参范数的另一整轴严格为1，新增两个固定纤维证人允许同一对称源保两个完整图组的O、Q读数；Fr图换位给完整有限纤维范数公式，但碰撞首项仍须计算。 本提交。全文root/original独审；root另写独立BigInt证书核两个新增纤维，不以有限核验替最终目标。
 
 ## 正在继续的原对象
 
-在旧ray、primary π=a+bi且π(iq)=0上，div f_q=(q−1)D_Q−2bD_iQ，C_q=f_q(P)/f_q(−P)。已登记的完整规范关系为(jB/12)²=γ_p^mark·jC²，generic πmodp≠±1；γ的valuation恰通常Sha主部长度，允许∞。有限样本B=C¹²不能替代一般式或正密度式。固定右端Kummer供给不等于γ非零。
+原旧ray、primary π=a+bi且π(iq)=0；E=E219、Φ=−π、P=(−144,1980)、Q=(507,10296)为原基。div f_q=(q−1)D_Q−2bD_iQ，C_q=f_q(P)/f_q(−P)。完整规范关系(jB/12)²=γ_p^mark·jC²，generic πmodp≠±1；γ的valuation为通常Sha完整主部长度（允许∞）。若B²=C²⁴在正上密度q成立即可供无穷p，但此式未证；固定右端Kummer供给不等于γ非零，有限D=C样本不作一般身份。
 
-固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。完整norm3已转实际原±P、±Q的两个范数函数，正查其全部旧弦纤维与Miller正规化。不能只凭Abel和替完整除子。
+固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。121在原E²给degree16双参范数M(t,X)，两旗读数比L⁻8，L³=B⁸V⁻12a；122完整曲面Miller有全部竖项，分±P后相消，J(O,O)=C。两原图组的T(Q)分别L⁻16(q−a−b)、L⁻16，125已付T(O)=1。不能把J一点值当另一个主除子交积。
 
-120已付旧ray但F=Q(√73)惰q的两split−3闭腿，及全q-adic边界；真实Uq+1公式与generic primitive kernel均有完整证明。非分裂torus平均与Uq不交换，导数可能经过未饱和子格；实际反例已排仅由抽象Steinberg消失传首项的做法。118完整闭循环与原B方向函数已发布；119全部正文经根审与global独审通过，原Mumford平移号、联合首项及Miller根均已付。120同q深2a→a与79不分歧选择已根审及global全文审，非仅条件性反测。
+127把Delta_z=div_v F的每个实际旧平移和完整degree2纤维明确写出；固定弦L_D的两竖项严格保留，全Lang quotient的四张图包括Fr的scheme重数。M(t,O)=M(O,X)=1；S_q=e0H(u,v)H(v,u)/(h0(u)h0(v))对称且双轴1，新增O、−iQ两固定纤维允许保原两图组所有O/Q读数。实际(1+Φ)范数在普通有理纤维互换相等，碰撞的首项仍须同参数计算，不能从普通纤维相等推出。
+
+接着算原f(u)=M(u,P+i(u−Q))/M(u,P+iΦ(u−Q))对Q、iP真实有理弦的完整交积，与同弦的全Lang网格；同时original继续Tq真实标集合与完整D/C比较，literature继续共同大素数gcd/有限处预算。只把完整证明的新结论提交，不重登已知模p shell或重复同一矩阵。
 
 ## 同步与规则
 
@@ -46,26 +44,12 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误；渠道恢复后两库actual partial clone/pull均成功，完整日志已读，三规则无变、树clean。[source47回执](notes/source-sync47-and-the-complete-exceptional-frame-20261208.md)。run48154663976/job147790667752。source48两库actual partial clone/pull亦成功，完整日志已读、三pins不变、clean；[回执](notes/source-sync48-and-the-marked-miller-surface-20261208.md)。run48162393282/job147818088671；下次公/私actual pull应在22:12:37/22:14:21 UTC之前。
+source48两库literal partial clone/pull成功，完整日志已读，三规则不变、树clean；[回执](notes/source-sync48-and-the-marked-miller-surface-20261208.md)，run48162393282/job147818088671。source49已在126提交提前请求，run48169278075/job147842527393，21:57 UTC仍queued，**未计成功或实际pull**。下次公/私实际pull须在22:12:37/22:14:21 UTC前，持续核日志。
 
-native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器离线，20:22探测仍502，恢复后重建两库partial checkout。native可用优先git；每pull只读规则diff并立即执行，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API回退只在native不可用时用，fresh parent与lease，不算actual pull。
+native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器21:57:03探测仍不可用。恢复即重建两库partial checkout。native可用优先git；每pull只读根/题面规则diff并立即执行，读提交记H；至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent与own-H lease，**不算actual pull**。
 
-H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
+H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先与小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。21:25 REST共享配额耗尽后退避，21:30:55恢复，期间保全文继续证明。issue84最后根查21:40仍201评论，已登记2098f8fd/7528822908直接沿用。
 
-- api_fallback_checked_commit: a699aa5641126632ad35361deb4aa900358977ba
-- api_fallback_checked_utc: 2026-12-08 21:47:56 UTC
+- api_fallback_checked_commit: 4ed9afedcd3e4375383285707979928edb927c56
+- api_fallback_checked_utc: 2026-12-08 21:58:22 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
-
-source47后global复查issue84，已登记2098f8fd/7528822908直接沿用；没有已证明的全有限处净预算或跨p非零。122已完成根审与original独审，重点继续交积T(t)的完整零极除子，不能把T(Q)与J(O,O)直接等同。
-
-20:40 UTC定向复查Banwait arXiv:2609.08431v1的水平问题原文，仍只给逐p判据，未发现该来源已有无穷p的输入；既有文献核查不重复登记为新结论。121双参母的pure2t位移、两旗及两级角均已根审/global全审通过。正在实际曲面上算其同规范Miller函数的全部proper/exceptional交项，没有声称完整身份。
-
-Bachmann v1四Lemma的本轮复读已对上[早期登记](notes/literature-status-20261205.md)的Lean f4299ce核验；母题12/07薄Cheb结论dd24e9d已含1/80供给，直接沿用，不重复作新进展。137/219的真正ordinary预算来源是3eb285ac，不与母题同号E17/E34的R192混用。20:54 native仍502。
-
-21:17 UTC已完整读取source48成功日志；native21:16:58仍不可用。122已评论附真实SHA；固定整数dilation矩阵与全部普通/惰素数成本继续核算，未将旧Krylov模p公式重登为新。
-
-123真实whole-matrix、large-prime joint gcd、ordinary/inert/arch各处账均已root/global独审。21:25 REST共享配额耗尽后退避，21:30:55恢复；此间保全文并继续证明，无遗漏actual pull。下一同步仍22:12/22:14 UTC前。
-
-125完整固定证人的素性、12旧符号、四个Fq²纤维及θ U/θ V均由root独立BigInt群律复算；全文root/original独审。21:35复查openai/math与Hexagon：新索引命中低corank或变曲线固定3-primary范围，未提供本题固定两曲线的水平定理，未把未经公认外论作黑盒。
-
-126已root逐式审及global全文独审，12个四色环由独立MJS重建；有限D=C核验不作一般证明。native21:43仍不可用；source49提前随本提交请求existing两库partial clone/pull，日志未读前不记成功。
