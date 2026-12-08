@@ -85,3 +85,25 @@ $$
  L=26\,\frac{1+a}{(1-a)^3}\sqrt{H_{00}(0)^2+H_{00}(0)H_{11}(0)}.
 $$
 Indeed each diagonal parameter direction has $b\le\sqrt2/(1-a)$; the Loewner bounds give the two displayed component estimates. Polarization and duality against a unit vector in the two-dimensional output give the same bilinear bound. If $\|m'(0)^{-1}\|\le\nu$, $\|m(0)-m_*\|\le\eta$, $2\nu\eta\le r$ and $\nu Lr<1$, then $x\mapsto x-m'(0)^{-1}(m(x)-m_*)$ is a contraction of the closed ball into itself. The center displacement plus the Taylor remainder is at most $\nu\eta+\nu Lr^2/2\le r$. The unique correction is continuous under continuous variation of the data with uniform strict constants. This criterion specifies an additional numerical test for an exact constant conformal class on a proposed physical path.
+
+## Exact common periods at nine nonlinear physical surfaces
+
+For nine retained physical stations from the ambient quadratic continuation, take the marked period target to be the exact initial $H$. The world surface at each station is the actual eight-step spline $X$ followed by the normal offset $X+hN$, a positive linear map, a quadratic ambient map and a final small linear predictor. The offset tangent is computed by differentiating $N=(X_u\times X_v)/|X_u\times X_v|$ before applying the two ambient Jacobians. The physical surfaces are evaluated by these formulas on the full material torus.
+
+A spatial period-one trial pair and its divergence-free flux give directed enclosures for $H_{00},H_{01}$ on every surface. The upper matrix bound is $V$. For the diagonal entries one can subtract the flux bounds $e_i$ on the energy gap, and for the cross entry one can use $|(V-H)_{01}|\le\sqrt{e_0e_1}$. These intervals include the exact target entries when evaluating the difference at the initial surface. Directed Gauss quadrature also encloses $J=m'(0)$ for two specified physical affine directions at each station. The norm of the adjugate is bounded by its Frobenius norm, giving an explicit $\nu\ge\|J^{-1}\|$. All checks use the separately stored dyadic physical parameters and trial fields.
+
+| Time | Upper bound for $\eta$ | Upper bound for $\nu$ | Radius enclosing the exact correction |
+|---|---:|---:|---:|
+| $0$ | $2.129\,10^{-8}$ | 26.141 | $1.1130\,10^{-6}$ |
+| $1/6$ | $2.865\,10^{-8}$ | 17.770 | $1.0180\,10^{-6}$ |
+| $1/4$ | $2.342\,10^{-8}$ | 17.298 | $8.102\,10^{-7}$ |
+| $1/3$ | $2.328\,10^{-8}$ | 17.467 | $8.131\,10^{-7}$ |
+| $1/2$ | $2.224\,10^{-8}$ | 17.431 | $7.753\,10^{-7}$ |
+| $2/3$ | $2.305\,10^{-8}$ | 19.892 | $9.168\,10^{-7}$ |
+| $3/4$ | $2.379\,10^{-8}$ | 20.819 | $9.902\,10^{-7}$ |
+| $5/6$ | $2.572\,10^{-8}$ | 21.072 | $1.0835\,10^{-6}$ |
+| $1$ | $2.645\,10^{-8}$ | 18.346 | $9.705\,10^{-7}$ |
+
+The largest verified contraction factor was .000818035. At time zero the identity is already the exact solution. The other eight roots yield exactly the same two independent marked harmonic periods. All nine complete surfaces can simultaneously be given the same area by individual positive similarities. Their common marked conformal class and area still leave the spatial density in a conformal parameterization to be matched. The between-station shapes require their own existence, geometry and density checks.
+
+Run 48078190160, job 147518730783, artifact 16174897527, SHA-256 `5646c6421c0b54c75306d038caa928c639b61656a1d645beb81e194cdeae3664`. Earlier starts 48077595808 and 48077734414 ended before scientific evaluation during source validation and a missing dependency import, respectively.
