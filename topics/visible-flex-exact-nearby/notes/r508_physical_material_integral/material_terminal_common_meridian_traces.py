@@ -78,10 +78,11 @@ def phase_errors(root, nodes):
     from material_terminal_complete_field_phase_cost import HASHES
     result = np.zeros((len(nodes)-1,3))
     begin = 1216
-    for k,wanted in enumerate(HASHES):
-        path = one(root/("phase"+str(k)),"actual-field-phase.npz")
-        if sha(path) != wanted:
-            raise ValueError("different physical phase coefficient enclosure")
+    files = {sha(path):path for path in root.rglob("actual-field-phase.npz")}
+    if set(files) != set(HASHES):
+        raise ValueError("different physical phase coefficient enclosures")
+    for wanted in HASHES:
+        path = files[wanted]
         with np.load(path,allow_pickle=False) as data:
             lo,hi = int(data["first"]),int(data["end"])
             if lo != begin or not np.array_equal(data["nodes"],nodes[lo:hi+1]):
