@@ -46,6 +46,41 @@ def shape_columns(R,cap,ann,reg,z):
 
 
 
+def independent_area(R,reg):
+    from numpy.polynomial.legendre import leggauss
+    def integral(edges,order,fun):
+        gx,gw=leggauss(order);total=0.
+        for lo,hi in zip(edges,edges[1:]):
+            if hi<=lo:continue
+            for v,weight in zip((lo+hi)/2+(hi-lo)*gx/2,gw):
+                total+=float(fun(v))*weight*(hi-lo)/2
+        return total
+    W=R.W
+    def world(n,order):
+        u=2*np.pi*np.arange(n)/n
+        def cap(r):
+            Fr,Fu,*_=W.jets(r,u)
+            return r*np.linalg.norm(np.cross(Fr,Fu),axis=1).mean()
+        def side(v):
+            _,Fu,Fv,*_=R.chart(v,u)
+            return np.linalg.norm(np.cross(Fu,Fv),axis=1).mean()
+        disk=integral(np.unique(np.r_[0.,W.breaks,1.]),order,cap)
+        ring=integral(np.unique(np.r_[np.linspace(0,R.w,9),R.w-np.geomspace(1e-7,.03,12)]),order,side)
+        return np.array([disk,ring,R.R*R.h])*2*np.pi
+    a=world(384,5);b=world(768,8)
+    cap=integral(np.linspace(0,W.target_length,33),8,W.target_j)
+    side=integral(np.linspace(0,R.w,13),8,lambda v:R.R*R.j(v)[0])
+    target_parts=2*np.pi*np.array([cap,side,R.R*R.h])
+    ray=2*np.pi*np.mean([f.integrate(0,L)*t for f,L,t in zip(reg.functions,reg.L,reg.thetap)])
+    # Protect the entire literal flat band; it has zero area defect in every admissible registration.
+    soft_target=target_parts[:2].sum()
+    return dict(physical_parts=b.tolist(),lower_order_world=a.tolist(),target_parts=target_parts.tolist(),
+                physical_hemisphere_area=float(b.sum()),target_hemisphere_area=float(target_parts.sum()),
+                independent_ray_area=float(ray),ray_minus_world=float(ray-b.sum()),
+                protected_waist_area=float(target_parts[2]),
+                necessary_soft_relative_area=float((b.sum()-target_parts.sum())/soft_target))
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text())
     root,out=map(Path,sys.argv[2:4]);out.mkdir(exist_ok=True)
@@ -85,6 +120,7 @@ def main():
     ms=chart.geometric_scales(R.R).ravel()
     contacts,geo=bank(W,data,4096,flow)
     base=report(R,reg,reg.x,starts,chart)
+    print('INDEPENDENT_FULL_MATERIAL_AND_RAY_AREA_ON_THE_SAME_WORLD',json.dumps(independent_area(R,reg)),flush=True)
     print('NEW_INDEPENDENT_REGISTRATION_BASE',json.dumps(dict(metric=base,geometry=geo,material_columns=len(ms))),flush=True)
     chart_history=[];world_history=[];attempts=[]
     # Solve first for registration on the already traced, immutable physical parent.
