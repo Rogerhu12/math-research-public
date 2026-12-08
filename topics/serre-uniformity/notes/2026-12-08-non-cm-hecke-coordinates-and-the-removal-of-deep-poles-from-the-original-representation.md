@@ -1,0 +1,123 @@
+# Removing deep poles while preserving the original representation
+
+Let $E/\mathbf Q$ be non-CM, $p>37$, and suppose that the image on $E[p]$ is the normalizer of a nonsplit Cartan. Denote its quadratic quotient field by $K$ and its projective field by $F$. Let $h$ be the greatest integer for which the original image at $p^h$ normalizes a lift of the nonsplit Cartan. It is finite by the open image theorem. Assume that $E$ has a quadratic twist with good reduction over $\mathbf Q_p$. This holds, for instance, for $p\equiv1\bmod12$ since the reduction is potentially supersingular and neither $0$ nor $1728$ is supersingular in this congruence class.
+
+At a pole put $s_q=v_p(-v_q j(E))$. The original Tate-line criterion gives $s_q\ge h$, and $q\notin\{2,3,p\}$. Define
+$$
+ m=\min_q s_q,\quad\min\varnothing=\infty,\qquad
+ \Sigma_a=\{q:v_qj(E)<0,\ s_q<a\}\quad(a>h).
+$$
+Take a single global quadratic twist $E_0$ good at $p$ and semistable at all poles. Indeed, at each odd pole include its prime in the twisting squareclass precisely when the quadratic splitting character is ramified. Choose the parity of its valuation at $p$ from the prescribed good twist. At an odd prime two local quadratic characters with the same restriction to inertia differ by an unramified character. Further changes at $2$ are allowed and must be charged in the conductor. Write
+$$
+ \bar\rho=E_0[p],\qquad N_0=N^{(p)}(\bar\rho),\qquad
+ L_a=N_0\prod_{q\in\Sigma_a}q^2 .
+$$
+Here $N^{(p)}$ denotes the prime-to-$p$ Artin conductor. In particular no pole divides $N_0$. The original projective field, $j$, and the integer $h$ are unchanged by this global twist.
+
+## 1. An integral elliptic curve at the lower level
+
+There is an effectively computable nonzero integer $I_{\rm irr}(L,K)$, defined explicitly in §4, with the following alternative for every $a>h$:
+
+* Either $p^{a-h}\mid I_{\rm irr}(L_a,K)$, or a non-CM elliptic curve $A/\mathbf Q$ realizes $A[p]\simeq E_0[p]$, has good reduction at $p$, and has every pole in $\Sigma_a$. Outside $\Sigma_a\cup\{p\}$ it has the same conductor exponents as $\bar\rho$.
+* For each specified $q\in\Sigma_a$ there is a separate alternative. Either $p^{a-s_q}\mid I_{{\rm irr},q}(L_a,K)$, using only the irrational orbits with $q$ in their level, or such a curve $A$ exists and has **multiplicative reduction at this particular $q$**.
+
+It follows that
+$$
+ m>h+v_p I_{\rm irr}(N_0,K)
+ \quad\Longrightarrow\quad
+ \exists\,A/\mathbf Q\ {\rm non\!-\!CM},\
+ j(A)\in\mathbf Z,\ N(A)=N_0,\ A[p]\simeq E_0[p].                 \tag{1}
+$$
+Use $a=m$ when finite, and arbitrarily large $a$ when $m=\infty$. In the nonintegral case the original curve has a pole above a prime absent from this level. When $m=\infty$ the original normalized curve already has the asserted properties. Undoing the original quadratic twist on $A$ restores $E[p]$ and preserves the new pole support. Good reduction at $p$ and the displayed conductor refer to the normalized curve.
+
+With an additional finite integer determined by the **given whole module** $M=E_0[p^h]$, the statements above preserve $A[p^h]\simeq M$. The construction in §5 tests the full $p^h$ traces of the rational factors. The distinction between the two integers matters, including when two elliptic curves have the same residual representation.
+
+## 2. The integral deformation ring
+
+We use the theorem and its integral proof in Diamond, Flach and Guo, *The Tamagawa number conjecture of adjoint motives of modular forms*, Ann. Sci. École Norm. Sup. 37 (2004), §§3.1–3.2, in particular the definitions on pp. 715–717, formulas (70)–(73), and the conclusion $R^\varnothing=T^\varnothing$ and freeness for $R^\Sigma$ on pp. 720–721. [Published paper](https://www.numdam.org/article/ASENS_2004_4_37_5_663_0.pdf#page=53)
+
+Here are the hypotheses and the passage to the finite rings actually used.
+
+1. The residual representation is odd and modular, and is absolutely irreducible even on $G_{\mathbf Q(\sqrt{p^*})}$, where $p^*=(-1)^{(p-1)/2}p$. This field differs from $K$, which is unramified and inert at $p$. In the projective dihedral image the restricted subgroup, of index at most two, therefore retains a rotation of order at least $(p+1)/2>2$ and an element outside the rotations. The two rotation eigenlines over the algebraic closure are exchanged by that element. The good supersingular curve $E_0$ gives Serre weight two.
+2. DFG work with the dual convention and a residual representation of minimal conductor among its character twists. Take duals when applying their convention, and dualize back to use the usual arithmetic Frobenius Hecke traces. Choose a conductor-minimizing residual Dirichlet twist unramified at $p$. In minimizing the conductor away from $p$ one may discard the factor of its Dirichlet modulus supported at $p$: by the Chinese remainder decomposition this changes only an unramified character at every other prime. Take its Teichmüller lift $\eta$ of order prime to $p$. All the twists of $E_0$ in this paragraph refer to representations; $\eta$ need not be quadratic. In the covariant convention the determinant of the deformation is fixed as $\chi_{\rm cyc}\eta^2$. Use a coefficient DVR large enough for the residual eigenvalues, the Teichmüller twist and the coefficient extension in DFG. A finite original point is then read over $\mathcal O/p^a\mathcal O$. Valuations and divisibilities of rational integers below are stated with $v_p(p)=1$, also for a ramified coefficient extension.
+3. The local condition at $p$ is the short crystalline (finite Fontaine–Laffaille) condition of weights $0,1$ in the usual convention. The actual module $E_0[p^a]$ is the quotient of the crystalline lattice of the **same good elliptic curve**. Its unramified Teichmüller twist remains in this category. At places in $\Sigma$ impose the unrestricted condition of DFG with determinant fixed. Outside $\Sigma\cup\{p\}$ impose their minimal condition. In our case the residual inertia everywhere away from $p$ has order prime to $p$. Its image under a minimal lift has reduction an isomorphism; the exceptional residual-inertia case of order $p$ does not arise. On the original potentially good representation the finite inertia has order dividing $24$ and reduces faithfully. At a pole outside $\Sigma_a$ the full Tate inertia is trivial modulo $p^a$ because $p^a\mid -v_qj(E)$. Tensoring with the chosen finite Teichmüller twist preserves the equality of the residual and lifted inertia in these assertions. It follows that the **actual** representation $E_0[p^a]\otimes\eta$ defines a point of $R^{\Sigma_a}$. This uses the characteristic-zero local lattice at $p$ and the Tate valuation at depth $a$.
+4. In the proof of their Theorem 3.1, $L^\Sigma$ is free of rank two over the universal $R^\Sigma$. Its Hecke image $T^\Sigma$ acts faithfully by definition, and the action of $R^\Sigma$ factors through that image, so $R^\Sigma=T^\Sigma$ integrally. This is the finite flat order in the product of the characteristic-zero coefficient factors, as in (71)–(72) and the end of the proof on p. 721. Section 3.2 realizes the trellis by the modular eigensystems under the preceding hypotheses. Consequently a polynomial in universal traces that is zero at all the characteristic-zero factors is zero at the finite point. Merely lifting the residual system would not give this assertion.
+5. Undo $\eta$ on the characteristic-zero systems and on the universal traces. The modular forms now have trivial nebentypus and level prime to $p$. At each place outside $\Sigma\cup\{p\}$ the entire finite inertial representation lifts its residual one on the common quotient of prime-to-$p$ order. This follows from minimality and the uniqueness of the characteristic-zero character on each element by Teichmüller lifting its eigenvalues. In particular scalar residual elements lift to the corresponding scalars. After untwisting, the kernels on all inertia subgroups and the invariant dimensions are those of $\bar\rho$. At $q\in\Sigma$ the untwisted wild inertia is trivial: its residual image is trivial and the kernel of reduction is pro-$p$, whereas wild inertia is pro-$q$. The new conductor exponent is at most two. Thus the modular systems in question occur among weight-two newforms at levels dividing $N_0\prod_{q\in\Sigma}q^2$. A ramified lift at one of these poles has genuine additional conductor, because the single twist made $\bar\rho$ unramified there.
+
+A CM eigenform in this residual component must be CM by $K$. Induction from a different quadratic field would give a second cyclic subgroup of index two in the residual projective dihedral group. Its rotation group of order $p+1>4$ is the unique such subgroup. Hence traces at elements outside $G_K$ vanish identically on all the CM factors of this component.
+
+## 3. Two universal traces with exact original valuations
+
+Let $t_g$ be the trace after undoing the auxiliary Dirichlet twist. Every element outside $G_K$ has trace zero modulo $p^h$ on the original module. There is an outer element with trace of **exact** valuation $h$ on $T_p(E_0)$. We give the argument because the displayed divisibilities use the maximal Cartan depth.
+
+In the original Cartan basis the complementary endomorphisms at the first exit are $V=\mathbf F_{p^2}\sigma$, with $\sigma(x)=x^p$. By the first-exit calculation, the restriction $c|_{G_F}$ is a surjective homomorphism onto $V$. Indeed the prime-to-$p$ residual projective group has vanishing positive-degree cohomology, so a vanishing restriction would make the exit a coboundary and let the Cartan lift one layer further. Its nonzero image is the whole irreducible $V$. For an outer element $\gamma$ with reduction $d\sigma$, multiplication by $B\sigma$ contributes matrix trace $\operatorname{Tr}_{\mathbf F_{p^2}/\mathbf F_p}(B\bar d)$. For $u\in G_F$ the Cartan part of $u$ reduces to a scalar unit. Comparing $u\gamma$ with $\gamma$, after removing this scalar, the first nonvanishing difference in the trace modulo $p^{h+1}$ is exactly this trace pairing on $c(u)$, times a unit. Higher digits in the Cartan part multiply a conjugate-linear element of trace zero, and on a linear contribution already divisible by $p^h$ only the residual scalar enters. The pairing is nonzero for some $u$. Thus $\gamma$ or $u\gamma$ has the asserted valuation. [First-exit note, §§1–2](2026-12-08-the-off-diagonal-class-and-the-units-of-the-original-projective-division-field.md)
+
+There is a separate trace at every true pole, even at one deeper than $h$. Choose a tame inertia element $\tau$ with $\rho_{E_0}(\tau)=1+p^s X$ on $T_p(E_0)$, where $s=s_q$ and $\bar X$ is a nonzero rank-one nilpotent. The original residual Cartan decomposition writes $\bar X=A+B\sigma$. One has $B\ne0$ because a nonzero Cartan element is invertible. Choose $\gamma$ outside $G_K$ with residual matrix $d\sigma$ such that $\operatorname{Tr}(B\bar d)\ne0$; the rotations span $\mathbf F_{p^2}$ over $\mathbf F_p$. For $a>s$ the original value of
+$$
+                        t_{\tau\gamma}-t_\gamma                                  \tag{2}
+$$
+has valuation exactly $s$ modulo $p^a$. The Cartan part $A$ multiplied by $d\sigma$ has trace zero. Both terms in (2) are outer since $\tau$ lies in $G_K$. Thus (2) vanishes on every CM factor and on every factor unramified at the specified $q$. It uses no normalizer assumption beyond depth $h$.
+
+Denote by $T$ the first outer trace (of valuation $h$) or the difference (2) (of valuation $s_q$). For each required non-CM eigenform $f$ choose a prime $r_f\nmid pL_a\operatorname{disc}K$ and let $P_f$ be the minimal polynomial of $a_{r_f}(f)$ over $\mathbf Q$. The integral identity
+$$
+                       T\prod_f P_f(t_{\operatorname{Frob}_{r_f}})=0              \tag{3}
+$$
+holds whenever the chosen orbits include every non-CM localized factor on which $T$ may be nonzero. Check it in the product of characteristic-zero fields. On a remaining factor its own polynomial kills its Hecke eigenvalue under every coefficient embedding. Additional irrelevant orbits only multiply the left hand side. The chosen Frobenius lifts can be arbitrary at the primes good for these finite-layer and modular representations.
+
+For example, select an inert auxiliary prime with $a_{r_f}(f)\ne0$ for every non-CM $f$ (possible by the quadratic self-twist criterion). Then, respectively,
+$$
+ p^{\min(h,a-h)}\mid\prod_{f}|P_f(0)|,\qquad
+ p^{\min(h,a-s_q)}\mid\prod_{f:\,q\mid N_f}|P_f(0)|.                        \tag{4}
+$$
+Indeed the original product is zero modulo $p^{a-h}$ or $p^{a-s_q}$, and its individual auxiliary traces are zero modulo $p^h$. One can take $a=s_q+h$ for the specified prime, retaining only levels supported on poles strictly shallower than $s_q+h$. Different specified primes can require different newforms. Ordinary level raising already supplies individual non-CM residual systems at Tate primes. Equations (1), (3) and (4) use the actual deformation at the higher finite layer.
+
+## 4. Eliminating every irrational coefficient field with a nonzero integer
+
+Each non-CM orbit $f$ whose coefficient field is different from $\mathbf Q$ has an inert prime $r\nmid L\operatorname{disc}K$ with **irrational** $a_r(f)$, even after discarding any finite list. If all these traces were rational, the virtual representations
+$$
+ [\rho_f]-[\rho_f\otimes\epsilon_K]
+ \quad\text{and}\quad
+ [\rho_{f^\iota}]-[\rho_{f^\iota}\otimes\epsilon_K]
+$$
+would agree for every coefficient conjugation $\iota$. Compare over a common algebraic closure at an auxiliary adic place: their traces vanish on $G_K$, agree on the dense set of exterior good Frobenius elements, and hence agree on the whole group. The positive coefficient of $[\rho_f]$ on the first side is one since $f$ has no self-twist by $K$. On the second side the only possible positive contribution is $\rho_{f^\iota}\simeq\rho_f$. This gives $f^\iota=f$ by multiplicity one, contradicting irrationality of the coefficient field. The same argument without coefficient conjugation proves the nonzero inert trace assertion for general non-CM forms.
+
+At the chosen prime define
+$$
+ \mathcal A_r=\{z\in\mathbf Z:z^2\le4r\}\cup\{r+1,-r-1\},\qquad
+ I_f(r)=\prod_{z\in\mathcal A_r}|P_f(z)|.
+$$
+This is positive because an irreducible polynomial of degree greater than one has no rational root. For the finite list of all irrational non-CM orbits at levels dividing $L$, choose two disjoint lists of auxiliary primes, one choice per orbit in each list. Let $I_{\rm irr}(L,K)$ be the product of the integers $I_f(r)$ in both lists; the empty product is one. Use only orbits of level divisible by $q$ for $I_{{\rm irr},q}(L,K)$. The lists can be found by enumeration using newforms and exact eigenvalues; the inert-trace argument proves termination. At least one entire list avoids any subsequently specified $p$. A fixed multiple of $L$ can be used instead of the exact upper level bound.
+
+If the localized component has no relevant non-CM rational eigenform, (3) holds using just the irrational forms on that list. For $r\nmid pL_a$ the original curve $E_0$ has a Frobenius trace in $\mathcal A_r$ on its characteristic-zero Tate module. In the potentially good case the residual inertia is trivial there and finite inertia of prime-to-$p$ order is detected on reduction, so it is good and the Hasse bound applies. At an omitted pole it is multiplicative, and the trace is one of the two Tate values. These alternatives include every such auxiliary prime. Thus the original value of the product of polynomials divides the fixed nonzero integer. Evaluation of (3) gives the **uncapped** exponent $a-h$ or $a-s_q$ in §1. Each factor in this division is an actual nonzero rational integer.
+
+If a relevant rational eigenform does exist, Eichler–Shimura gives an elliptic curve $A/\mathbf Q$ with the corresponding compatible system. It is non-CM, has $A[p]\simeq E_0[p]$, and has good reduction at $p$. Away from $\Sigma_a\cup\{p\}$ its characteristic-zero inertia is finite, giving potentially good reduction. When $T$ is (2), a relevant rational factor must be ramified at $q$. Its residual inertia is trivial. Potentially good elliptic inertia has order prime to $p$ and would reduce faithfully. A ramified quadratic splitting character in the potentially multiplicative case would also be detected modulo $p$. Consequently $A$ is genuinely multiplicative at the specified $q$. This proves both alternatives and (1).
+
+For instance at $p\equiv1\bmod12$ one can arrange $N_0\mid2^8\operatorname{rad}(D_{\rm odd})^2$, where $D_{\rm odd}$ is the odd part of $|\operatorname{disc}K|$. At odd primes unramified in $K$ outside $p$, potentially good inertia is in the Cartan; its element orders are among $1,2,3,4,6$. In the nonsplit Cartan every such element of determinant one is scalar since $p\equiv1\bmod12$. Remove all remaining ramified scalar quadratic characters by including those primes in the one twist. At an odd ramified prime wild inertia of odd order would have to lie in the Cartan (the quotient has order two), and again only scalar signs survive. Thus the conductor exponent is at most two. At $2$ allow the full elliptic conductor bound eight. This gives one integer depending only on $K$ in (1). Its valuation may cover the entire omitted depth.
+
+## 5. Preserving the complete given module
+
+For a fixed $M=E_0[p^h]$ enlarge the integer of §4 as follows. For every rational non-CM eigenform under consideration take a curve $A_f$ in its isogeny class. If $A_f[p^h]\not\simeq M$, select a prime $t\nmid pL_a\operatorname{disc}K$, unramified in both finite representations, such that the traces on Frobenius differ modulo $p^h$. This selection does not require $t$ to be inert.
+
+Here is the trace criterion being used. A residual semisimplification distinct from the absolutely irreducible one of $M$ is detected already modulo $p$ by characteristic polynomials and Chebotarev. Otherwise both residual representations are absolutely irreducible. Select four group elements whose matrices form a basis of the full residual matrix algebra, and lift to $\mathbf Z/p^h$. The matrix trace pairing is perfect. If all group traces agree, the Gram matrix of these matrices and their triple traces agree. They give bases on both sides, with the same multiplication table and the same coordinates for every group element (pair it with the four elements). This gives a matrix algebra isomorphism over the local ring, which is inner: use the images of the standard idempotents and off-diagonal matrix units to construct a basis. This proves the claim about a distinguishing Frobenius element if the modules differ. For a rational eigenform with absolutely irreducible residual representation every stable lattice is unique up to homothety, so an isogenous representative has the same integral module.
+
+Include the factor
+$$
+ \prod_{\substack{z\in\mathcal A_t\\
+  z\equiv\operatorname{tr}(M(\operatorname{Frob}_t))\bmod p^h}}
+             |z-a_t(A_f)| .                                            \tag{5}
+$$
+It is nonzero by the choice of $t$. The two finite Galois modules determine the test. Use the linear polynomial $X-a_t(A_f)$ in (3) at this system; the actual value lies among the factors in (5). If no relevant rational orbit has $A_f[p^h]\simeq M$, the enlarged integer still has to be divisible by $p^{a-h}$ (or by $p^{a-s_q}$). Poor valuation forces a genuine elliptic curve realizing the full $M$ and having the claimed smaller pole support. The original global cohomological and Tate tests on the reduced support can therefore be applied to another elliptic curve carrying the same full finite representation. This implication needs the integer of (5); a residual congruence alone supplies no isomorphism at the upper layer.
+
+## 6. The off-diagonal ray dimensions
+
+For any finite subset $T$ of the original poles, let $\mathcal L_T\subset H^1(\mathbf Q,V)$ be the classes unramified over $F$ outside $T$ and zero over $F$ on the full decomposition groups at $p$. By prime-to-$p$ inflation–restriction this is the equivariant ray character space, with the places over $p$ split. Each such $c$ gives a first-order point $g\mapsto(1+\epsilon c(g))\bar\rho(g)$ with $\epsilon^2=0$. Its determinant is fixed since $V$ has trace zero. Over $\mathbf Q_p$ the class is locally a coboundary, because it vanishes on decomposition over $F$ and the quotient has order prime to $p$. Thus the first-order module is locally the scalar extension of the residual finite-flat module. At every prime outside $T,p$ the same argument on inertia gives minimality.
+
+Let $J$ be the ideal generated in the untwisted integral trace ring for $\Sigma=T$ by all the outer traces, and let $\mathfrak m$ be the ambient maximal ideal. Evaluation to first order gives an injection from $\mathcal L_T$ (after residue scalar extension) into $(J/\mathfrak m J)^\vee$. Indeed a nonzero class has nonzero restriction to $G_F$, and all its coordinates are detected by the pairings of §3. One can subtract $t_\gamma$ times the residual scalar of $u$ from $t_{u\gamma}$, for all $u\in G_F$ and all outer $\gamma$; the resulting scalar evaluations separate the entire homomorphism. The same trace pairing remains perfect after scalar extension. The ideal $J$ is torsion-free over the coefficient DVR and vanishes on all CM coordinates. Thus $\dim\mathcal L_T$ is bounded by the number of embedded characteristic-zero non-CM systems in the component, counting the degrees of the local coefficient factors over the base field. With the differences (2) on inertia, the dimension of the restriction to a specified $q\in T$ is bounded by the number of such systems ramified there.
+
+If $u_+$ and $u_-$ count the split and inert poles in $T$, respectively, then
+$$
+                       \dim_{\mathbf F_p}\mathcal L_T\ge2u_++u_--1 .
+$$
+Use the ray sequence of $\mathcal O_F[1/p]$ with the product of the primes over $T$ as modulus. In the quotient by $p$ the connecting image of the ordinary localized class group's $p$-torsion can cost at most its $V$ multiplicity. The quotient of that class group by $p$ restores the same multiplicity. These kernel and cokernel modules have the same class by the exact sequences of multiplication by $p$ on a finite abelian $p$-group with Galois action; their reductions are semisimple. The localized unit module accounts for one $V$: the ordinary unit multiplicity is one by Dirichlet and the reflection eigenlines, and the permutation module of places over $p$ has no $V$ since the good supersingular twist gives the full rotation group on projective inertia. At a split pole the residual projective decomposition is trivial and $q\equiv1\bmod p$. Its residue $p$-quotient contributes two by induction. At an inert pole the decomposition is a reflection, with residue action $q\equiv-1\bmod p$, contributing one. This gives the bound with arbitrary class group. The residual existence assertion at a single Tate prime also follows from classical level raising; it is not an independent exclusion.
+
+R1714 and R1766 and the fixed Gaussian and Eisenstein calculations already give stronger minimal-depth conclusions under their fixed-model hypotheses; R1281–R1282 already exclude the entire class-number-three row at $p\equiv1\bmod3$. The present alternatives concern actual finite points at arbitrary varying $K$ and arbitrary omitted pole depths. They leave the cases where the nonzero integers pay the depth or a lower elliptic curve realizes the required module.
