@@ -1,0 +1,8 @@
+{
+  "source_commit": "778fb977fc9c23e07ac4d154cdcf6a7800ede296",
+  "retained_current_manifest": "results/runs/47945496889/extension-1-H020-soft-free295-finish-current-short-trials-and-paired-4096-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 136852,
+  "tracked_directory_before_bytes": 199687371,
+  "registry_sha256": "1eafb755594cf9c9c5ce60d1554f9860f60ceb4d916a6967e37912b67caaf66f"
+}
