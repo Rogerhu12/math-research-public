@@ -21,3 +21,9 @@
 原E225四次B3∞模型在固定Q√−10正密度射线有真实12反周期及六项完整principal投影表，唯一旁对E900/E−450严格秩零。给出两个端点的实际质量、全部Busemann因子和带1+w^{12}的完整环带式，保留13/19全局相位。十二个真实分布在每个小盘对局部解析系数独立；这只排整分布相消，原完整积分仍待证明跨素数非零。[完整证明](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)。
 
 实际同步：2026-12-08 20:48:05 UTC，Actions run 48157850506 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1c96b646383698c7e02fcc4e8cb61dd9d179c896**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1441：同一有理Hecke源与原分裂除子的有限Euler关系
+
+在固定旧标记乘射影线上构造真实有理Hecke源，完整24生成元计数给递推并下降至固定S4商，原半乘积恰为阶三分歧点值。纯惯素偶深的非零divisor无抵消且不同深度支撑不交；双独立范数变量给原split估值的有限Euler式，另一个分歧点有真实全实relative-norm Euler源与分母筛。函数独立及除子筛均未替代原标记点值估计。[完整证明](results/R1441-a-fixed-rational-hecke-source-and-finite-euler-factors-for-the-original-split-divisors.md)。
+
+实际同步：2026-12-08 20:48:08 UTC，Actions run 48157850506 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e05f58f56f109b2de487df1fc5a8be02beaae1f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
