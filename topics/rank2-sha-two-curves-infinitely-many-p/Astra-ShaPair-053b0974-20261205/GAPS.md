@@ -2,7 +2,7 @@
 
 记 $E_d:y^2=x^3-d^2x$，$d=137,219$，$S_d(p)=\Sha(E_d/\mathbf Q)[p^\infty]$，取通常 Kummer 局部条件。**第一目标仍未完成。** 需要对任意有限素数集 $S$，找到 $p\notin S$ 和一个 $d$ 使 $S_d(p)$ 有限。鸽巢原理随后给同一条固定曲线在无穷多个不同 $p$ 成功。辅助素数的个数、固定 $p$ 能达到的精度及已算个例均与此量词不同。
 
-本批至第81篇已逐条登记。原非消失前件仍未证明，两个目标均未完成。
+本批至第82篇已逐条登记。原非消失前件仍未证明，两个目标均未完成。
 
 ## 两条足够的原始输入
 
@@ -61,3 +61,8 @@
 ## 原有限局部坐标与可移动AS分布
 
 第81给真实单aux导数的有限Kummer坐标，而非恒为零的dual exponential：三LT系数的整组合等归一化log(P_Z)/p。逐点Witt整式定义perfect function field上的J，原完整角星在O的值恰此坐标。其old简单极点经AS约化的最大break为p³+p²−1；两原signed divisor独立使任何非零k线性组合都非AS平凡，因而同一primitive Gaussian division marking的移动trace对满值。该分布所量化的是移动x，原系统指定x=O；没有得到原O在无穷研究p非零。统一formal frame的可变性不能未经核对改变原角星。
+
+
+## 固定四元数theta的完整原第一角
+
+第82将所有old J与原Hurwitz颜色完整放入一个系数函数，rank-one行全部允许。Norm-qt分解按唯一Norm-q左kernel做；所有backtracking项逐深用旧权零和消去，因此全n级数恰j_q(B_q)乘固定E1新形式。其固定Q(√−219)两binary-plane theta实现只声明第一augmentation coefficient；全群环平方另由80给。q处Schwartz test的Fourier自对偶和所有旧cusp系数仍携同一未知scalar，不能由非零固定新形式或self-dual test自动断言scalar非零。

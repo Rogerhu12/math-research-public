@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 13:21 UTC：登记第81真实单aux有限坐标与原AS函数；79、80已native推送。
-- 原O读数精确，移动primitive mark的joint满值未选择O；两目标仍未完成。
-- private native pull被signal9中断，13:19 executor再offline；本提交触发source-sync38实际双库pull。
-- 小文本API回退用expected-ref lease、force false；源码完整保留，恢复后核收。
+- 2026-12-08 13:23 UTC：登记第82完整四colour的全n固定theta与实际q处test；未遗漏q-adic backtracking。
+- 81已在d00d649bb83033c08af278d5a5b9312724d3940f登记，source-sync38由同提交触发。
+- native再次offline；已授权小文本API逐条租约推送，root保全部核验稿。
+- 原scalar无界研究p非零及后续固定曲线目标仍未完成；继续真实几何transport。

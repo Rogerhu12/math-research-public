@@ -117,3 +117,7 @@
 ## 第81补篇
 
 [第81：真单aux局部有限坐标由三LT系数精确给出；逐点Witt整式J在原星O等该读数。原极点AS精确break为p³+p²−1，两原函数同标joint traces在可移动primitive torsion上满值；原O非零仍未供。](results/R57-eighty-first-supplement-the-supersingular-single-robert-coordinate-and-its-two-artin-schreier-functions.md)
+
+## 第82补篇
+
+[第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。](results/R57-eighty-second-supplement-a-fixed-quaternionic-theta-coefficient-for-the-complete-219-four-colour-index.md)

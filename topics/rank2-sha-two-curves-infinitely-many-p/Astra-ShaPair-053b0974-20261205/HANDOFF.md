@@ -28,11 +28,13 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追原Robe
 
 第80：同一原g经两个73-Legendre平移给精确g3旧函数商，双侧ratio读数在整个群环满足unit×原四colour周期平方；原参考分母为unit，包括β=−1。原分子第一角仍须非零。 提交 672ee0495adb1ce47aecc755bbe88898a5a1d6fa。
 
-第81：真单aux局部有限坐标由三LT系数精确给出；逐点Witt整式J在原星O等该读数。原极点AS精确break为p³+p²−1，两原函数同标joint traces在可移动primitive torsion上满值；原O非零仍未供。 本提交。
+第81：真单aux局部有限坐标由三LT系数精确给出；逐点Witt整式J在原星O等该读数。原极点AS精确break为p³+p²−1，两原函数同标joint traces在可移动primitive torsion上满值；原O非零仍未供。 提交 d00d649bb83033c08af278d5a5b9312724d3940f。
+
+第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。 本提交。
 
 ## 当前推进
 
-root继续原有限全局矩阵的实际无界素支撑与净高度。original已登记真单aux有限坐标及逐点整AS函数，继续原O的角权条件；literature已写实际四colour全n theta系数并核同原旧标的几何积分。后续稿逐篇核验、独立提交，不把草稿当已登记结果。参考分母unit、可移动点几何非平凡或同q的MW基均不供指定原Euler类在无界研究p上的非零。
+root继续原有限全局矩阵的实际无界素支撑与净高度。original已登记真单aux有限坐标及逐点整AS函数，继续原O的角权条件；literature已登记实际四colour全n theta系数，继续同原旧标的真实Néron torus积分及scalar位的整transport。后续稿逐篇核验、独立提交，不把草稿当已登记结果。参考分母unit、可移动点几何非平凡或同q的MW基均不供指定原Euler类在无界研究p上的非零。
 
 ## 同步与规则
 
