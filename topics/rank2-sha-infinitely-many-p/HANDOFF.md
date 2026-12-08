@@ -39,3 +39,9 @@
 固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。[完整证明](results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md)。
 
 实际同步：2026-12-08 02:12:41 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **08f4fc5f6965c511ab17edd135f7ad93bac7e11e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1340：高斯权一四分支的整正规化导子
+
+由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。[完整证明](results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md)。
+
+实际同步：2026-12-08 02:52:35 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e799df793ef8b4bbb63afc3d2473c5716834d5aa**；相对前次已读提交，根 README 与本课题 README diff 均为空。

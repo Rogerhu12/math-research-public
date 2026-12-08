@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1340（高斯权一四分支的整正规化导子）**。由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。[完整证明](results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md)。
+
 - **R1339（由同一相对晶体 Frobenius 矩阵读取完整原留数）**。固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。[完整证明](results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md)。
 
 - **R1338（原比值的负有限部及正负素数幂读数）**。从同一真实第一壳证明负整数有限部、互补角分量的相反 Taylor 系数和正幂端点积分都读取原算术比值。三种参考最终非零，全部归一与极限误差严格；跨素数原分子非零仍开。[完整证明](results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md)。
