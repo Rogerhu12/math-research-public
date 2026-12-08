@@ -1,0 +1,74 @@
+name: Measure both full angular symbols at the explicit rotation lock
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-turning-symbols.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-exact-nearby/notes
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48057339051
+          artifact-ids: '16166151488'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/quintics
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/collars
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/trial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48025282499
+          pattern: source-response-interiors-*-48025282499
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/interiors
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/base
+      - run: |
+          set -o pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r607_explicit_turning_symbols.py" "$RUNNER_TEMP/negative-data" "$NOTES" | tee "$RUNNER_TEMP/negative-data/actual-turning-symbols.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: explicit-material-turning-symbols-${{ github.run_id }}
+          retention-days: 2
+          path: |
+            ${{ runner.temp }}/negative-data/symbol-output/explicit-root-input.json
+            ${{ runner.temp }}/negative-data/actual-turning-symbols.txt
