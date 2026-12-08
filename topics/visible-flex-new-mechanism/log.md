@@ -194,3 +194,6 @@
 - 同轮：新增题外host actual-c2-disk-sparse-finite-focal-correction.yml、actual-c2-disk-direct-radial-metric.yml、actual-two-finer-global-pressure-sphere-continuation.yml，分别运行真实C²盘几何、全径规、已接受全局父的两细域续程，均按根§2/§13。几何epigraph真曲率界248fa507已证；新47965749076/47966983405不重旧拟合。双README未变，真双partial pull守护继续。
 
 - 2026-12-08 02:11 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：两细域47967580191首pilot InsufficientProgress、0新步，不能推无下降；保存真实状态/工件，619962f4将方向正则1e−8→1e−4、原solver与实际几何全部门不降，核8c92f6d8保每个原始候选但不视为接受。两盘直接径规47966983405/J147143171094运行；phase-I证明2c32d640统一列切架记号。
+
+- 2026-12-08 02:33 UTC｜exact_jet_extension：47968059933 的20时全物理/材谱1.967067→1.926873；47969010384证强守原κ的13/24至14/24段有尖点，三旧稿已勘误。新负振幅脊全时规律，57时SPD峰.515707、材幅2.986475、初D=66/7，正式e865b2d1、H f1b28bd6。
+- 题外独立native hosts .github/workflows/exchange-the-actual-twenty-phase-spectral-and-physical-torus-constraints.yml、.github/workflows/test-all-saved-tangent-branches-and-a-regular-negative-amplitude-torus.yml已实返。新增 .github/workflows/continue-the-regular-whole-torus-under-actual-time-pair-spectra.yml（1cc60029）仅触57时整面非零谱导、全时焦/端标与远足三个新核，待原回执。#49在02:32恢复。
