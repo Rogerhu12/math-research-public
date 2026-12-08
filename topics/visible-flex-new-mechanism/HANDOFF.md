@@ -45,11 +45,9 @@ B另给严格reach.89/D<8.856新初球，并推进整Green全局价；[原面板
 
 凸腰真圆座给全时装片管 $\min(r_{裸},.965)$ 及同相两幅；裸球仍须真等距。满PL三网、两极面积压力及物理父见A。新固定Cartesian双盘的64格物已有径规误.335但焦界未过；另一整帽通过内核真实抬升0,.7,1.4,2，连续reach≥.89/D<8.873，保原座和混K（016e33ae）。两个独立网的完整Green正价43.8321→11.8860和43.7110→11.2288，末极高4.26363，完整四形和两网场47967969085/art16126531678。单Green真零等价于整半球圆作用；完整自由水平圈负应力给有余时的物理下降，但尚无令缺陷趋零的全域序列。现有负条可动；若固定它或限定所有真实纬圈平面，原非圆柱均不能封极（a59f3396）。[全域缺口及实算](GAPS.md)
 
-## C exact：真实厚环面的大幅展开
+## C exact：完整三维环面的大幅展开
 
-[球面脊线的完整闭管族](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) **c8e6779f** 全时reach=1，初D₀=9.8，整时面积/实心体积精确恒，末δmat≥3.6、δE≥1.8；这对真标的全时初末内距门余>.43。原注册Gram误>.47，初/末负K积分也异。新等曲率脊线47965363201逐材点同κ与detG，末像真D13.97/14.31、材幅5.88/6.05；Frenet扭率令上谱达128/362，全管仅采样。续用真平行法标与自由截面，固定g仍欠。
-
-[此前大折的8个世界球排任厚闭补](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md) 87d9ee00；[紧支波实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)降至1.25e−10；[同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)尚无已证连续路。
+[解析闭管](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) c8e6779f/e0bc1f53，全时reach=1，初D₀=66/7、末δmat≥24/7、δE≥12/7；面积/体积恒，原Gram与负K有缺。[原20个独立场的真实谱步](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md) 9fe703ba使最坏双时log 1.96707→1.92687，第13/24与14/24之间正曲率材钟实有尖点。[严格规律的新闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md) e865b2d1：h≤.70的57时测得最优SPD误.515707、材幅2.98648，初D₀=66/7；实际全场仍须解共同g、证明全时远足。更早[八球反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)。
 
 ## D cap：四个真实足排除最大星体双偏置，改接两盘全自由环
 
