@@ -1,8 +1,10 @@
+import { administrativeInput } from './verified_stable_publication_inventory.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 
-const raw = readFileSync(process.argv[2], 'utf8');
+const {raw} = await administrativeInput(readFileSync(process.argv[2], 'utf8'), process.argv[2]);
+if(process.argv[3]==='--compact-manifest'){process.stdout.write(raw);process.exit(0);}
 const {files} = JSON.parse(raw);
 const table = files.published_file_identities;
 const tree = execFileSync('git', ['rev-parse', table.public_import + ':' + table.topic], {encoding:'utf8'}).trim();

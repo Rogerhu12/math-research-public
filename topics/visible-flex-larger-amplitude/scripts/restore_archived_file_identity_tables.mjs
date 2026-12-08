@@ -1,7 +1,9 @@
+import { administrativeInput } from './verified_stable_publication_inventory.mjs';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
-const raw = fs.readFileSync(process.argv[2], 'utf8');
-const label = 'completed_file_inventory_columns_v1';
+const {raw,archived} = await administrativeInput(fs.readFileSync(process.argv[2], 'utf8'), process.argv[2]);
+if(process.argv[3]==='--compact-manifest'){process.stdout.write(raw);process.exit(0);}
+const label = archived?'archived_file_identity_table_v1':'completed_file_inventory_columns_v1';
 function decode(table) {
   const rows = table.values.map(values => {
     const row = {};

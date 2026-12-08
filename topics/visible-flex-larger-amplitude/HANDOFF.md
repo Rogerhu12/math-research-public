@@ -6,17 +6,17 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T13:31:32Z**, head7ad39bf3683ddebd0c526a290905ffa601e189c2, run47988120975/job147493689189, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T13:46:47Z**, head8974af0384d21c9544b1b1bf03da962ede6f9008, run47988120975/job147503447521, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
-Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Host still fails13:09; REST40311:21–24 recovered11:28. Oldpublic-2330 is incomplete. Restored10:12 budgets: SP's original7ray/10guard and conditional child completed12:32:59 at48039912780 from11f6a360; OSC's restored M68/12 naturally returned all12, Neumann.224852/CD13.407 failure. GLO's interrupted21-control/denominator run still lacks a terminal return.
+Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Host remains unavailable. Oldpublic-2330 is incomplete. Restored10:12 budgets: SP's original7ray/10guard and conditional child completed12:32:59 at48039912780 from11f6a360; OSC's restored M68/12 naturally returned all12, Neumann.224852/CD13.407 failure. GLO's interrupted21-control/denominator run still lacks a terminal return.
 
-No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Native04b122-entry census199985140B matched its exact ledger. Ended identity retirements preserve all science, original inputs/budgets/readers and exact whole-history restoration; never count already-retired outputs twice, nor touch unknown/nonterminal parents. R769/R777 and Run60 retain every scientific field and whole-history recovery; Run75/76 preserve full science and genuine R780 input. Sixteen ended companions retain whole98d70aa1/c1474e32 history. Fourteen ended whitespace ledgers have strict full-object restores at their original paths; all scientific states/inputs remain.
+No runtime numerical arrays in Git, including detached blobs. Pure source, independent parameters and compact scientific receipts only. Topic≤200000000B, HANDOFF<10000B, otherMD<100000B. Push each conclusion; own log≤5lines/update; root LOG untouched. Native04b122-entry census199985140B matched its exact ledger. Ended identity retirements preserve all science, original inputs/budgets/readers and exact whole-history restoration; never count already-retired outputs twice, nor touch unknown/nonterminal parents. R769/R777 and Run60 retain every scientific field and whole-history recovery; Run75/76 preserve full science and genuine R780 input. Sixteen ended companions retain whole98d70aa1/c1474e32 history. Fourteen ended formatting ledgers and ten publication inventories have strict full-object restores, including the actual retention67 reader. All science/inputs remain.
 
-[Full predecessor5d759178](https://github.com/Rogerhu12/math-research-public/blob/5d75917839272d0db0190b039f7e0e4c2d9487f3/topics/visible-flex-larger-amplitude/HANDOFF.md) and itsc25932be/daf5eb1f/91de9742/9ebbecaf/4b534ff2 chain preserve all earlier reads, ref recovery, source closures, original budgets, failures and unknown responsibilities. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
+[Full predecessor1a153953](https://github.com/Rogerhu12/math-research-public/blob/1a153953b044a654169dd8ac56db1dfd0fa7423f/topics/visible-flex-larger-amplitude/HANDOFF.md) and its5d759178/c25932be/daf5eb1f/91de9742/9ebbecaf/4b534ff2 chain preserve all earlier reads, ref recovery, source closures, original budgets, failures and unknown responsibilities. Do not repeat registered results. See [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [open](open.md), [results](results.md), and the dated complete numerical-return notes.
 
 ## Proven interfaces and their scope
 
-R1410–1422 keep their registered scopes, original budgets and gaps in the predecessor. R1414/R1419 are scoped exclusions; R1417 still owes continuous integrals. R1421's exact cap and R1422's qualitative signed collar remain inputs; finite ε=.002 is not a proved width. R1182§1/R723 already supply tube criteria.
+R1410–1422 remain scoped in their original proofs. R1417 owes continuous integrals; ε=.002 remains uncertified. Existing tube criteria: R1182§1/R723.
 
 ## D2: whole physical closures on separate fixed metrics
 
@@ -33,7 +33,7 @@ OSC's complete original slow/pulse/last-positive failures now have24 pure cold m
 
 ## C3: one actual initial mother and every time
 
-Use the single coherent position and true cap functions, not the old437 independent two-jet table. Native selected15304B/SHA660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18 and V8 selected15305B/SHA64c3766226e45eebcbac06196afe6166fb3870937d7e6e9ca307b7d890170e94 are distinct physical words. Never transfer fitted arrays or observations between them.
+C3 uses coherent X and actual pole jets, not the437 independent-jet table. Native15304B and V815305B are distinct words; their full identities remain in the predecessor and native-return note. Neither fitted arrays nor observations transfer between them.
 
 The predecessor/74647230 retains completed native/rechart/28shape/62direction budgets. Both28 and62 fail required gates;62 is not a parent.
 
@@ -44,6 +44,8 @@ R1425 certifies an exact closed polarized pair F±=S±bA on one g*=I(S)+b²I(A),
 R1428 now excludes an exact fixed-g strong-C² immersion path between this pair, even with arbitrary endpoint rigid motions. The same material positive-K shoulder has opposite definite shape signs; the pole has equal signs. Root independently ran the full112bit6×140 transfer/sign budget. Endpoint geometry remains valid, but this input is no longer a path candidate. The general identity (II++II−)/2=λII_S shows that at common endpoint K>0 the signs agree iff the mother K_S>0. No mereC0/1ppm metric impossibility is asserted.
 
 All original even6/12, seven500-control phases/33-phase audit, two501×14 fits, signed10-level and arc/linear failures are complete, with eight pure cold sources and the full receipt now on main in notes/2026-12-08-polarized-pair-complete-movie-failures.md. Nothing is cancelled or replaced. SP now searches genuinely different k2 whole mothers with positive-K endpoint signatures first, then full Gram, material displacement and tube. The complete native7ray/10guard return is a separate failed finite word.
+
+V8 reset13:37 lost uncommitted state. OSC's old.084797 word still lacks exact cold source and two in-flight returns; rebuilt words are separate. SP resumed only the interrupted3600 budget. Fresh1a153953 census200001888B corrects the old ledger by+2244; the verified inventory batch restores the capacity limit.
 
 ## Complete budgets and remaining original responsibilities
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { legacyCanonical } from '../scripts/verified_stable_publication_inventory.mjs';
 // Restore complete historical GENERATED DESCRIPTIONS from unchanged canonical
 // files plus exact byte splices. This imports only Node standard libraries.
 // It never imports, constructs or evaluates a numerical model or old producer.
@@ -33,7 +34,7 @@ function safePath(root, relative) {
   if (!full.startsWith(path.resolve(root) + path.sep)) throw Error('Path escapes root');
   return full;
 }
-function main(argv) {
+async function main(argv) {
   let repo = null, outputRoot = null;
   const requested = [];
   for (let i = 0; i < argv.length; i++) {
@@ -69,7 +70,7 @@ function main(argv) {
   for (const m of selected) {
     let base = canonical.get(m.canonical.path);
     if (!base) {
-      base = fs.readFileSync(safePath(repo, m.canonical.path));
+      base = await legacyCanonical(repo, m.canonical, () => fs.readFileSync(safePath(repo, m.canonical.path)));
       recordCheck(base, m.canonical, m.canonical.path);
       if (!base.every(x => x < 128)) throw Error('The recorded ASCII canonical changed');
       canonical.set(m.canonical.path, base);
@@ -109,4 +110,4 @@ function main(argv) {
     parameter_and_source_strings_preserved_verbatim: true
   }) + '\n');
 }
-main(process.argv.slice(2));
+await main(process.argv.slice(2));
