@@ -32,7 +32,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## B global：同一物形的真Green配对与几何窗
 
-18冻肩物已被真弦/径严排。19物宽极帽的首个带焦/径高度步在868096足使两整域价.12762185/.12763329→.12729464/.12730165，独立六迹焦/径残−1.3e−11/−1.9e−12。真全管与冻结g仍缺。新全高度速度只接此物。完整盘还有精确水平复图消元，需全盘闭平方根和径向最大伸长。 [新实物](results/R940-a-real-global-height-change-lowers-both-fitted-Green-prices-while-passing-the-entire-868096-foot-physical-screen.md) · [完整盘充分条件](results/R940-a-closed-square-root-of-the-horizontal-Hopf-field-and-a-radial-largest-stretch-characterize-the-complete-conformal-disk.md)
+宽极帽整物已用19个可独立调节的高度速度，将两项完整 Green 目标从 .12729464/.12730165 降到 .12634768/.12632948。868096 个材料足上的焦距铅笔最小行列式为 $8.31\times10^{-8}$；真连续法管及冻结 $g$ 后的精化仍欠。两条倾斜世界坐标的新计算只从这个物形续接。[原生实物](results/R940-nineteen-independent-clamped-height-speeds-give-a-strictly-feasible-finite-step-for-both-fitted-whole-sphere-pressures.md) · [完整盘可积条件](results/R940-a-closed-square-root-of-the-horizontal-Hopf-field-and-a-radial-largest-stretch-characterize-the-complete-conformal-disk.md)
 
 ## C exact jet extension
 

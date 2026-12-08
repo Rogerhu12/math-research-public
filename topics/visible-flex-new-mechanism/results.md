@@ -193,3 +193,5 @@
 
 - [同注册闭环面两个六维切张量像的主角](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)：完整有理厚环面，两端各任意可逆仿射与任共同g仍有严格9.5499926%误差。
 - [全盘水平Hopf平方根的可积条件、奇绕与任补高度定量界](results/R940-a-closed-square-root-of-the-horizontal-Hopf-field-and-a-radial-largest-stretch-characterize-the-complete-conformal-disk.md)；[868096真实足与两个完整PDE均价的首个非零高度步](results/R940-a-real-global-height-change-lowers-both-fitted-Green-prices-while-passing-the-entire-868096-foot-physical-screen.md)。
+
+- [19 个高度速度在完整球面上的实际步与全部采样焦距余量](results/R940-nineteen-independent-clamped-height-speeds-give-a-strictly-feasible-finite-step-for-both-fitted-whole-sphere-pressures.md)，48066071092/A16168294635。
