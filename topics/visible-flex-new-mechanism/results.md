@@ -391,3 +391,6 @@
 - [真实缝邻域的直线C²注册](results/R940-the-ruled-transverse-registration-of-a-regular-parallel-is-exact-off-its-knot-collars-and-keeps-both-material-witness-jets.md)用同一两标全图，在三相209个自由标签及三条未钉缝上记录真六迹，48148225461；[物与材两射线实价](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)在65相中无非零候选过工作焦门。
 
 - [八步真实末帽的面积不变量诊断与独立焦布局](notes/2026-12-08-the-actual-eight-step-cap-has-a-numerical-area-gap-and-passes-new-focal-layouts.md)：固定g真面积区间已付，世界数积约差.001447；新增1572864点rκ<.999160，保存新足，继续真世界与完整材料。
+
+- [真实8世界步之后的16完整材料层](notes/2026-12-08-sixteen-complete-globally-invertible-material-layers-lower-the-actual-negative-collar-error.md)：全域逆及六喷复合已付，完整Gram .177067→.148604，保实体；仍欠连续g。
+- [固定面积密度的完整两侧Gram凸椭圆等价门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)：保det兼容与c>0，联合真实W和混项b，整K和负四次尾仍为线性约束；不是单角项拟合。
