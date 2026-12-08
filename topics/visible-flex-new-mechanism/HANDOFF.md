@@ -35,7 +35,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## C exact jet extension
 
-[裁时有理环面](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时 reach≥.9482，初D≤9.4815804，同刻 δmat≥2.8794732、δE≥1.2917832；原注册要求 ε>.149944823。[另一个十步真物形](results/R940-a-global-normal-field-and-one-eliminated-tangent-angle-test-a-fixed-marked-torus-metric-in-three-periodic-world-coordinates.md)在117时的独立相对峰.144716，91时采样几何余.00036982。[全材、全世界坐标与一个正定度量联合续算](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)已从该末场启动48048057473。[实材Dirac分支](results/R940-material-quaternionic-dirac-eigenspaces-on-the-real-torus-retain-six-world-periods-and-one-shared-density.md)获得端标2.87364，细场相对峰.31663、焦半径.71379。共同g及新形连续管仍开。
+[有理裁时环面](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时 reach≥.9482，D₀≤9.4815804，同刻 δmat≥2.8794732、δE≥1.2917832；原注册 ε>.149944823。[另十一真步](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)在119时相对峰.151592、log峰.155633，93时所测几何余.00034131；其连续管与固定g精化未证。[八维旋量](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)的12周期和指定路径非零有向通过；[单位化重建](results/R940-pointwise-metric-normalization-and-world-period-repair-use-the-nonvanishing-material-spin-torus-with-its-full-spatial-curl.md)28步后真Gram峰.56153、焦.92177，未过。
 
 ## D cap　Bour 闭环的全局共同度量
 

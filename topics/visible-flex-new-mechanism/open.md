@@ -25,7 +25,7 @@
 
 ## C exact jet extension
 
-[同一裁时有理母](results/R940-temporally-affine-coordinate-pieces-have-a-quantitative-macroscopic-displacement-cost-under-a-common-metric.md)已证全时厚度和同一终相的双宏，其原时钟与注册有严格误差下界。以[十个真实世界更新](results/R940-a-global-normal-field-and-one-eliminated-tangent-angle-test-a-fixed-marked-torus-metric-in-three-periodic-world-coordinates.md)的完整场、实际初时谱峰和全部滚动几何作为[自由正定共同度量、二维材图与世界坐标的Schur更新](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)起点。逐次重算全谱、曲率、远足及标幅；确定一个时空族后，仍须冻结其空间g及物理坐标独立精化。另一[材料旋量分支](results/R940-material-quaternionic-dirac-eigenspaces-on-the-real-torus-retain-six-world-periods-and-one-shared-density.md)的弱特征残差已小，但六个位置周期尚余.03824，重建物也超曲率与度量门。
+[有理裁时环面](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时 reach≥.9482，D₀≤9.4815804，同刻 δmat≥2.8794732、δE≥1.2917832；原注册 ε>.149944823。[另十一真步](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)在119时相对峰.151592、log峰.155633，93时所测几何余.00034131；其连续管与固定g精化未证。[八维旋量](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)的12周期和指定路径非零有向通过；[单位化重建](results/R940-pointwise-metric-normalization-and-world-period-repair-use-the-nonvanishing-material-spin-torus-with-its-full-spatial-curl.md)28步后真Gram峰.56153、焦.92177，未过。
 
 ## D cap　Bour 闭环的全局共同度量
 
