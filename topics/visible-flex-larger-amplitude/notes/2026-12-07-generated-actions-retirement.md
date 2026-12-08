@@ -508,8 +508,8 @@ The root independently checked exact JSON equality of all original nonidentity t
 
 |Launch|Original bytes|Current bytes|Original Git blob|
 |---|---:|---:|---|
-|R792|11808|8343|`3d8385e63b4bc59086c727f1f485779f4aff001e`|
-|R795|11685|7626|`88dce9d748f408b5153781db4c76b43a837805f3`|
-|R797|15661|10894|`2971d01ced8af3cb8b952ad8f6384d64a5979bd4`|
+|R792|11808|8480|`3d8385e63b4bc59086c727f1f485779f4aff001e`|
+|R795|11685|7763|`88dce9d748f408b5153781db4c76b43a837805f3`|
+|R797|15661|11031|`2971d01ced8af3cb8b952ad8f6384d64a5979bd4`|
 
 The separate navigation change in this note retains all scientific paragraphs, original budget statements, complete cold commands, genuine R780 input and both consuming paths, original restoration readers, earlier per-batch accounting, failures and unknown responsibilities. Its full89231-byte predecessor and the three repeated administrative identity tables are pinned near the top. No numerical output, actual physical input or unresolved run is retired here.
