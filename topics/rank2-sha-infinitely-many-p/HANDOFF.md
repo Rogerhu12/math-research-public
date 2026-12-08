@@ -29,3 +29,9 @@
 在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。[完整证明](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)。
 
 实际同步：2026-12-08 12:56:16 UTC，Actions run 48064741542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d3f75376e751affb1941bcc75cf2d5f2c595503e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+原生恢复回执：2026-12-08T13:07:26.939652+00:00 实际 git pull --rebase origin main；已读 origin/main **1f6a8d528b0e247f1779d9b3a6596a2a2f744a74**，根与课题 README diff 均空，blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。断连前本会话未发布提交 b5b16c77b08d441de4acf3ff761f874c91ae6492 已另存本地备份分支与完整补丁；其R1405新增25条非空正文已逐条确认全在远端正式稿，冲突采用完整远端新稿，未丢失证明。原未发布交接归档亦保存在 [原生归档](notes/2026-12-08-handoff-before-native-a3bb68f91424.md)，此前11:52:03读a3bb68f91424a13eac8d975930fece7a6bdfb095、11:52:13读9345a50b7e5c8bc6da626793c845e58a04ff5189均无README差异。
+
+R1407正式提交 e1eec42662484ae88119b270d5495a93c3eb3a2a，run36=48064741542/job147471685472成功且根实读日志；其实际拉取时间及已读d3f75376在上方。R1406完整原位同标两质量及精确norm补篇已合入17802cf8a167eaa4c47607fa821b413b8ff30bda，保留两个真实原测度和各自权重；非零有限或局部对数测试仍不能替代全Mellin导数。
+
+实际原生同步：2026-12-08T13:10:11.961573+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **36cbfcfe28b421d6e3c70268442fb6827169e986**，两 README diff 均为空。
