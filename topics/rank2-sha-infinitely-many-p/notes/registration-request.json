@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9345a50b7e5c8bc6da626793c845e58a04ff5189",
+  "reviewed_commit": "5d7f934942df0a206fa824a506f2fda02df25853",
   "entries": [
     {
-      "number": 1406,
-      "source": "notes/2026-12-08-the-two-positive-binary-axes-for-the-rank-two-curves-with-coefficients-minus-200-and-225.md",
-      "source_blob": "e7e2d84d27c7478acdd2f8c5269b077f25093e05",
-      "result": "results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md",
-      "title": "第三固定秩二曲线的完整原旧行与三角正型比较",
-      "summary": "加入经严格下降及独立点证书核验的固定E225；逐处证明其原2、3、5旧向量和degree90实标架。D×E324的完整27点正型比较恰为(−20000,225)与(−200,22500)两产品，三条参考均真rankzero；两轴分别只读原D′与E225。保留相同物理位、primitive90及signed/ordinary控制，给第三整通常Sha主部的原首位充分判据，跨无穷研究素数的非零仍未证明。"
+      "number": 1407,
+      "source": "notes/2026-12-08-the-two-physical-serre-classes-on-the-full-degree-two-test-space.md",
+      "source_blob": "672dbc57f45f11749c2afa733fb8488190b0a2ca",
+      "result": "results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md",
+      "title": "固定三挠点上的两原整Serre类与完整双覆盖去极判据",
+      "summary": "在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。"
     }
   ]
 }
