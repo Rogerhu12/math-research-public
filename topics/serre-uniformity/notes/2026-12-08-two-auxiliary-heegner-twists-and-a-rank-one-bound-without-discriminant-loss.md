@@ -109,7 +109,7 @@ $$
 $$
 This holds for every $R_1$. When $1+t<c_1p^{h/2}$ and the negative marked branch of R2112 gives two independent classes in $\Sha(A)[p]$, its regulator bound and (11) exclude $R\le p^{2-\epsilon}$ for sufficiently large $p$ under $\dim\operatorname{Sel}_2(A)=1$ and (1). Both conditions are imposed on this application of (11).
 
-There is also an estimate with no Selmer-dimension or isogeny-ratio assumption. Choose a single fundamental $D\in\mathcal D$ with nonzero twist value and $|D|\ll_\epsilon (2R)^{2+\epsilon}$ as furnished by the linear-level Heegner note. For $r=2,3$ let $U_r=\max(0,-v_r(T_A))$. Equation (7), the integrality of $I_D$, and the absolute bounds for $v_2(c_\varphi),v_3(c_\varphi)$ give
+There is also an estimate with no Selmer-dimension or isogeny-ratio assumption. Choose a single negative fundamental $D$ coprime to $2N$, split at every prime of $N$, with nonzero twist value and $|D|\ll_\epsilon (2R)^{2+\epsilon}$ as furnished by the linear-level Heegner note. When $2\nmid N$, this auxiliary field may be unramified inert at $2$. In that case $A$ and its unramified twist both have good reduction there. Over the unramified quadratic extension their good models become isomorphic, so their minimal differential comparison is a $2$-adic unit. Hence (5), (7), and the period bound below apply to this choice as well. The auxiliary fields $D_2,D_3$ in (6) continue to be split at $2$. For $r=2,3$ let $U_r=\max(0,-v_r(T_A))$. Equation (7), the integrality of $I_D$, and the absolute bounds for $v_2(c_\varphi),v_3(c_\varphi)$ give
 $$
   2^{U_2}3^{U_3} \ll
   2^{\max(0,v_2 T_D)}3^{\max(0,v_3 T_D)}
