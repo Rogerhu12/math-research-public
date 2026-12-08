@@ -12,11 +12,11 @@
 
 [中央核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)48103824250：|q|≤.9，12192叶/0余。[精确闭腰](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142：1637段/0余；原四控精确积分/反射闭合，表06a3eaff，art16190903387/754e59ff，中央P不变。[同Γ严格凸](results/R940-the-actual-exact-nineteenth-waist-is-strictly-convex-and-keeps-the-entire-moving-panel-seat.md)：强κ>.774，全κ≥1/300，B∈(1.014,1.04)及6.20圆座/硬高均已付。
 
-[外环](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48123278188累计160814过叶/851余，art16195757753/d08b68e0；原系数不对称，未约简。[两个真焦点](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)均尚高于D/10：后一48125023044给半径[.952952282818,.952952283312]，只是50微额外余量失败。48125828998在D/10+1e−7累计609304过叶/52175余，保1055真焦点，工件16196084003/d0dd068b；100万访问预算结束，不是全管。批量量全部点并与同帽真实直径点对严比，随后改实物；0旧盒复算，不放宽.1门。
+[外环](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48123278188累计160814过叶/851余，art16195757753/d08b68e0；原系数不对称，未约简。[两个真焦点](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)均尚高于D/10：后一48125023044给半径[.952952282818,.952952283312]，只是50微额外余量失败。48125828998在D/10+1e−7累计609304过叶/52175余，保1055真焦点，工件16196084003/d0dd068b；100万访问预算结束，不是全管。[48128499814](results/R940-the-actual-nineteenth-cap-violates-the-required-normal-radius-at-its-real-initial-diameter.md)严得实际D0≥9.52867937748，最坏已保焦半径≤.93718383117；540点穿真题门，必须改实物，不再缩工作余量。
 
 同19ρ K<−249.787，旧36/24及全通量g亦由弱弧/C²Cauchy严退；不继续拟死目标。四标量流恢复48075663620另属18腰/Q=f5a46bc8，有限V→2.681e−15，不混19。完整旧分支源见[先前H](https://github.com/Rogerhu12/math-research-public/blob/074287b79fcb4a185ac5da17697f8c1f82e43881/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
-新三径完整旋转SPD靶在同19/Q64上实价，显式等温变换保整个材料钟，先核新靶自身K/面积。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
+三径SPD全价仅降至.13711885且K仍越门，退该靶；改以实际面积/Gauss质量双矩选同周长平领新g。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
 
 ## B global：真负回转帽与全盘Poisson条件
 

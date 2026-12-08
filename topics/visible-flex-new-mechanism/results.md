@@ -335,3 +335,5 @@
 - [十二步真实环面上的四次全步曲率修复](results/R940-four-curvature-recovery-steps-preserve-the-same-two-signed-motions-on-the-twelve-step-physical-torus.md)。302时×4087点采样焦/球 $.996631/.996322$，两支真实运动下界仍 $>.30528/.46237D$，共同三Gram误差 $.408885$。
 
 - 2026-12-08 18:22 UTC　[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。 原生48127255286/48128409561。
+
+- [R940 同19实际初径与540真焦点的严格冲突](results/R940-the-actual-nineteenth-cap-violates-the-required-normal-radius-at-its-real-initial-diameter.md)：真D0≥9.52867937748而焦半径≤.93718383117；须改物形，不能换数值D/材图/工作余量。
