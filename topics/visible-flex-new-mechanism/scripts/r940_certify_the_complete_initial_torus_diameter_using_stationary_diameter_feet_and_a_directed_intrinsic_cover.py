@@ -1,0 +1,80 @@
+"""Certify the complete initial diameter for the latest accepted real torus, independently of a candidate metric."""
+from fractions import Fraction as F
+from pathlib import Path
+from math import isqrt
+from inspect import getsource
+import os, json, subprocess, tarfile
+import numpy as np
+from flint import ctx
+import r940_enclose_the_two_actual_released_material_markers_in_their_straight_guides_and_every_following_torus_world_map as marks
+
+base=marks.base
+chain=marks.chain
+
+
+def compile_kernel():
+    code=getsource(base.write_cpp).split("    Path('prove-new-endpoint-pair.cpp')")[0]
+    code=code.replace('def write_cpp():','def common():')+'    return core+cc+geom\n'
+    scope={'chain':chain,'Path':Path,'__file__':base.__file__}
+    exec(code,scope)
+    previous=Path(base.__file__).with_suffix('.cpp').read_text()
+    previous=previous[:previous.index('J actual(')].replace('groups[3]','groups[4]')
+    text=scope['common']()+previous+Path(__file__).with_suffix('.cpp').read_text()
+    Path('initial-diameter-net.cpp').write_text(text)
+    subprocess.run(['g++','-std=c++17','-O3','-fno-fast-math','-ffp-contract=off',
+                    'initial-diameter-net.cpp','-o','whole-net'],check=True)
+
+
+def write_fourth(d):
+    exact=marks.jets.exact
+    rows=[];M=[[F(0) for i in range(3)] for j in range(3)];o=[F(0)]*3
+    def row(degree,c,e,n,w,r):
+        vals=[*map(exact,c),*map(exact,e),*map(exact,n),exact(w),exact(r)]
+        return str(degree)+' '+' '.join(base.dyadic(y) for y in vals)
+    if 'world_controls' in d:
+        f=[d[f'field_0_{i}'] for i in range(4)]
+        vals=d['world_controls'][0];n=len(f[0])
+        if len(vals)!=n+12:raise ValueError('physical support schema')
+        for (c,e,b,q),w in zip(zip(*f),vals[:n]):rows.append(row(2 if q else 1,c,e,b,w,1.13))
+        for j,c in enumerate(d['pins'][0]):
+            for i,b in enumerate(np.eye(3)):
+                rows.append(row(0,c,[0]*3,b,vals[n+3*j+i],1.40))
+        for w,(j,k) in zip(vals[-6:],((0,0),(1,1),(2,2),(0,1),(0,2),(1,2))):
+            M[j][k]=M[k][j]=exact(w)
+        o=list(map(exact,d['affine_centers'][0]))
+    Path('extra-ambient-stage.txt').write_text('\n'.join([str(len(rows)),*rows,' '.join(base.dyadic(x) for x in o),
+                         ' '.join(base.dyadic(x) for row in M for x in row)])+'\n')
+
+
+def main():
+    ctx.prec=144;os.environ.update(TRUE_STATE='0',TRUE_PART='0')
+    read=base.read
+    model=read('whole-continuous-shear-and-genuine-shape-six-jets-on-released-torus-markers.npz')
+    raw=read('released-endpoint-parabolic-shape-controls.npz')
+    saved=read('true-focal-repair-of-the-coupled-physical-and-material-torus-proposal.npz')
+    first=read('joint-released-marker-torus-world-and-positive-metric-step.npz')
+    second=read('joint-material-two-moving-marker-neighborhoods-and-common-metric.npz')
+    third=read('world-material-and-all-actual-rolling-pairs-on-the-selected-torus-registration.npz')
+    fourth=read('the-full-same-material-torus-after-lexicographic-physical-and-tensor-steps.npz')
+    chain.ep.prepare(include_marks=False,all_rows=True);chain.add_fields(saved,0)
+    with tarfile.open(next(Path('original-directed-scales').rglob('terminal-gradient-oracle.tgz'))) as archive:
+        Path('all-terminal-scale-factors.txt').write_bytes(archive.extractfile('all-terminal-scale-factors.txt').read())
+    marks.prepare_groups(0,model,raw,first,second,third);write_fourth(fourth);compile_kernel()
+    subprocess.run(['./whole-net'],check=True)
+    cells,leaves,unresolved,depth,cfail,ncalls,tested,lo,hi,den=map(int,Path('actual-integer-intrinsic-net-bounds.txt').read_text().split())
+    d0=F(isqrt(lo),den);d1=F(isqrt(hi)+1,den)
+    # At either true diameter foot the ambient chord direction is normal.
+    # A global bound 2 on the principal curvatures thus costs at most
+    # (2/2) * ell^2 on each of the two tangent geodesics to a net station.
+    dmax=d1+2*F(3,125)**2
+    out=dict(stage=3+int('world_controls' in fourth),visited=cells,complete=not unresolved,
+             leaves=leaves,unresolved=unresolved,maxdepth=depth,intermediate_point_retries=cfail,
+             compared_spatial_tree_nodes=ncalls,tested_point_pairs=tested,net_diameter=[str(d0),str(d1)],
+             global_curvature_upper=2 if not unresolved else None,cover_radius='3/125',
+             diameter_upper=str(dmax) if not unresolved else None,passes_9_54=not unresolved and dmax<F(477,50))
+    Path('entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json').write_text(json.dumps(out,indent=2))
+    print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
+
+
+if __name__=='__main__':
+    main()
