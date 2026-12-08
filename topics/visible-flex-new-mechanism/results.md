@@ -394,3 +394,5 @@
 
 - [真实8世界步之后的16完整材料层](notes/2026-12-08-sixteen-complete-globally-invertible-material-layers-lower-the-actual-negative-collar-error.md)：全域逆及六喷复合已付，完整Gram .177067→.148604，保实体；仍欠连续g。
 - [固定面积密度的完整两侧Gram凸椭圆等价门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)：保det兼容与c>0，联合真实W和混项b，整K和负四次尾仍为线性约束；不是单角项拟合。
+
+- [实际H³ Cartesian领圈与负四次尾的严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)：单弱圆弧内一个多项式胞已迫不可能的周期法向投影；对领圈相配的任意等距注册有效。只退该精确表示，不给未证的1ppm下界；实际有限改进保作真GC负肩初值。
