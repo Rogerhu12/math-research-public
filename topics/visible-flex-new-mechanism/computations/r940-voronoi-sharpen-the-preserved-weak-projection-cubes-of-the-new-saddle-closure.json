@@ -1,0 +1,17 @@
+{
+  "source": "6373cead8f68e75756405aa05165b0c57871d1a2",
+  "previous_level_run": 47953474281,
+  "eligible": "only attained lower projection < .75",
+  "actual_omega_run": 47939846357,
+  "new_world_side": 0.012,
+  "retained_octants": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "reference_integer_origin": "M of source grid",
+  "world_scale": 100000
+}
