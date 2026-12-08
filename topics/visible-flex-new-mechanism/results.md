@@ -434,3 +434,5 @@
 - [改形闭环面的严格初径与同终相双宏](results/R940-the-complete-forward-charts-of-the-endpoint-corrected-torus-certify-its-true-initial-diameter-and-unmarked-physical-image-motion.md)。全端点原像、两行列式分量材幅及去标像幅均有向成立。
 
 - [第三真实环面同一时刻严格材幅、像幅](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)；[六signed-distance全界材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)。$D_0<9.657117$，两幅分别 $>2.9162103,1.1973787$；49时实谱仍大。
+
+- [三组旧初末物的全负曲率质量有向分离](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)，全材注册均无精确共同度量；[两次真实剪切与所有材料图的二阶链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)、[有向法网双足筛](results/R940-directed-stations-of-an-intrinsic-net-exclude-oppositely-oriented-bottleneck-pairs-and-bound-the-remaining-contact-radius.md)接后续实际世界场。
