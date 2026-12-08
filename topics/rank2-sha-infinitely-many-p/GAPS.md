@@ -4,6 +4,23 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 同一条立方曲线的全素数判据与高斯曲线的新输入（2026-12-08）
+
+固定 $E:y^2=x^3-648$，它与 $E_{24}$ 有有理三同源。对每个充分大的好素数 $p$，取两张固定模参数映射的原 Heegner 点，保留它们不同的旧特征，并运输到同一条秩一参考曲线 $A:y^2=x^3-72$。两者的反圆分群环之比在增广点给出 $F_p(t)$。惰素用奇数层点格，分裂素用普通稳定化，异常普通素数也在范围内。算术结论为
+$$
+ F'_p(0)\ne0\quad\Longrightarrow\quad
+             \#\Sha(E/\mathbf Q)[p^\infty]<\infty .
+$$
+因此同一条曲线上足以完成主问题的命题为
+$$
+ \#\{p:F'_p(0)\ne0\}=\infty.
+$$
+此处只要求导数在 $\mathbf Q_p$ 中非零。若反设该曲线只有有限个通常主部有限，则所有充分大的分裂、惰性好素数上原导数都为零；两型现在都对同一固定对象施加限制。无穷多个素数上的导数非零仍未证明。[惰性点格](results/R1290-odd-layer-heegner-derivatives-on-one-fixed-rank-one-curve.md)；[普通稳定化与固定 Serre–Tate 矩](results/R1316-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)。
+
+原标记已可直接算出。惰素的完整首壳环类多项式和固定 Picard–Fuchs 周期给定模 $p^3$ 的读数；另一条同导数公式经两次 Cartier 回到固定水平权二空间，再取指明的旧本征线。普通素的两槽在原 CM 点取值等于原导数乘已知非零因子；整个尖点展开含无穷多个独立素数对数，仍允许该单一 CM 值有单独的算术解释。更换到导子三的 CM 点、取完整六个旧邻点、或改变固定旧水平测试，都保留同一算术标量。全局权十四形式非零、某个普通参考矩非零、或 $F_p(t)$ 在单个 $p$ 上非有理，均未控制 $F'_p(0)$。目前的收获是确定了两型同一原输入及有限精度算法；余下的无穷素数非消失是算术问题。[环类多项式公式](results/R1312-the-third-digit-of-the-original-heegner-derivative-from-one-class-polynomial.md)；[原旧权二系数](results/R1303-two-cartier-steps-return-the-original-cubic-derivative-to-weight-two.md)；[原 CM 值](results/R1321-the-ordinary-heegner-quotient-as-a-weight-zero-function-and-its-cm-character.md)。
+
+另取固定高斯曲线 $C_{34}:y^2=x^3-34^2x$，其两个有理点经二下降独立。与秩零曲线 $C_3$ 配对产生真实的 Beilinson–Flach 单位，位于 $\mathbf Q(\sqrt{102})$ 的固定单位线。完全分裂素数处，该单位与同一 Rankin 分支的局部扩张类有非零 Tate 配对；在另一组密度 $1/4$ 的素数上，它是完整椭圆单位塔在有限特征的非零增广。固定实二次单位在相应 Katz 有限特征的两条 CM 权轴上也给非零首导数。真正的 $C_{34}$ 系数需要再扭以 $\psi_{C_3}^{-1}$，这改变驯惯性特征。其反圆分系统有非零高层，而严格 Selmer 群迫使底层全类为零。尚须控制这个**扭后**系统的消失阶或原秩二类，才可推出通常主部在无穷素数上有限。[固定秩与四个分支](notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)；[原单位与连接同态](notes/2026-12-08-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md)；[全塔、两条异常导数与扭后底层](notes/2026-12-08-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md)。
+
 ## 截至 R1272 的原算术门与跨素数缺口
 
 固定 $E_d:y^2=X(X^2+21dX+112d^2)$，$d=506,-506$ 各有至少两个、三个独立有理点。以 [R1269](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md) 的完整权一标记及指定整标架写 $m_{n,d}$。对充分大的好惰素，通常主部无限迫使正曲线 $v_p(m_{p+1,506})\ge3$、负曲线 $v_p(m_{p,-506})\ge5$。故下式足够：
