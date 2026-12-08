@@ -25,3 +25,9 @@
 用两个支持不交的有理 Hecke 选择子、真实权 p+1 整提升和双 Cartier 残数消去，原导数首位由三个有限范数壳精确给出且无无限投影。相同三壳序列给出全导数，误差估值至少 k−C_p；仍未证明这些原位置上的量在无穷多个素数处非零。[完整证明](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
 
 实际同步：2026-12-08 08:20:21 UTC，Actions run 48018586567 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ed321a724cba667922fdf6c941130cf9f9e2ffc4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1395：原分裂环面导数的固定 Hodge 类与全深度整恢复
+
+原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+
+实际同步：2026-12-08 08:39:55 UTC，Actions run 48020606576 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d7771b82d8b7d9ea161b2a109bb78ed42b20f3d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。

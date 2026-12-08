@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1395（原分裂环面导数的固定 Hodge 类与全深度整恢复）**。原导数成为固定 CM 曲线的同一有理 Hodge 直线系数，导数为零等价于整个普通开集上的单值超收敛原函数存在。用受控高权整提升和逐次 Cartier 消极点给出每一深度明确的有限对数壳测试，首个失败深度准确恢复估值；完整超奇异边界项保留，跨素数非零仍待证明。[完整证明](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+
 - **R1393（原分裂导数首位及全值的三个有限四元数范数壳）**。用两个支持不交的有理 Hecke 选择子、真实权 p+1 整提升和双 Cartier 残数消去，原导数首位由三个有限范数壳精确给出且无无限投影。相同三壳序列给出全导数，误差估值至少 k−C_p；仍未证明这些原位置上的量在无穷多个素数处非零。[完整证明](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
 
 - **R1392（两个固定 Gross 点表及第二条秩二曲线的整周期商）**。两个固定权二原始周期在完整整幂级数环中精确消去共同 Katz 因子，得到单独控制第二条秩二曲线的整商。给出只含两张原始整数表、允许第一条曲线首导为零的有限充要检测，并付清二三阶联合矩与两个真实分裂坐标支；无穷多素数的检测失败仍待证明。[完整证明](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)。
