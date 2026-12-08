@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。
+
+另一个75段等周期闭环面母已在同一实体严格付全时管、双宏、全H及总面积；其真实谐面积模(1,−1)的差>.01116344，迫任连续配准共同g误>46ppm。改世界物形才构成新输入。 [任配准下限](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)。
+
 对全径混K盘，满盘切向Poisson零使真G共形于目标。若已知|v|≤M且负曲率的Dirichlet势T满足(e^{2M}−1)T/M<1，法Hess行列式=K即推出v=0；T是径向log密度的凸泛函。另一方面同三镜弱曲线必须在原肩后反向总转>.14弧度（.941/9.62真窗>.189）。 [证明](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)。
 
 [短真肩后整个凸径帽的镜经线差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已严格封闭：任径规，真实.43肩加≤.02过渡、三实镜及题设厚度给强弱极距至少差.2907。物理全盘实55步使log1.800→.449但Kmin−.3576，故仅保作新混K整盘起点；三区域允许负曲率的根19不在该排除类。

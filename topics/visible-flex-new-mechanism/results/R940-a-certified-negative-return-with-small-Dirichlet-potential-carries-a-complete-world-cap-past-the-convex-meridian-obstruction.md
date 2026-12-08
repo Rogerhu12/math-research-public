@@ -1,0 +1,36 @@
+# A certified negative return and a complete mixed-curvature world disk
+
+The [meridian obstruction](R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md) excludes every locally convex cap after the prescribed short shoulder in the exactly mirrored class. This construction retains the 4096-angle Cartesian world field from iteration 55 of the [physical Cauchy disk](R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md) and changes the target on the entire outer return. The central and boundary density jets are fixed. Both signs of physical principal curvature are allowed. The four complete material-axis lengths, their shared target and the integrated disk equations all enter the objective.
+
+## The fixed target
+
+Write $x=\xi^2$, $g=e^{h_0(x)+b(x)}|dz|^2$, and let $b$ be the clamped cubic spline on sixteen equally spaced cells of $[0,1]$ with its first two and last three coefficients zero. The other fourteen coefficients, in their exact binary representation, belong to the artifact for the specified fixed target. The initial selection allowing signed curvature alone had sampled $T_-=.675457$; its first actual optimizer call stopped at a length mismatch between the working and full radial quadratures, before any physical update. A new selection bounded the negative Dirichlet potential directly and kept the two quadratures separate. It uses the exact convex expression for $T_-$ in the [mixed determinant criterion](R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md). The new target stays fixed through all reported physical steps.
+
+For this binary target, 192-bit directed evaluation on 32768 radial cells intersecting 32786 true knot pieces gives
+$$
+ -.120774<K_g<1.039231,\qquad T_-<.135109,\qquad
+ 2(e-1)T_-<.464310 .
+$$
+On the complete annulus $1/2\le |z|^2<1$ the target curvature is strictly negative. It reaches zero at the actual rim. The intrinsic length of every radial meridian is in $[5.60846618,5.60852682]$. Thus the negative Green-potential criterion is available for $|v|\le1/2$ if the actual tangential Poisson and normal determinant equations and orthonormal boundary data are obtained. Physical regularity and the true rim trace remain independent requirements.
+
+For reproducibility, put $q(s)=1-As+Bs^2$, $A=2c/3$, $B=c/5$, $s=t^2$. The explicit conformal radius is $\xi=t e^{-I(t)}$, with
+$$
+ I(t)=\tfrac14\log\frac{q(t^2)}{q(1)}
+       +\tfrac A4 [J(1)-J(t^2)],\qquad
+ J(s)=\frac{2}{\sqrt{4B-A^2}}\arctan\frac{2Bs-A}{\sqrt{4B-A^2}} .
+$$
+The directed calculation expands each clamped spline piece in exact rational arithmetic before pricing its value and first two derivatives. With $\lambda_0=L^2q(t^2)^2e^{2I(t)}$, the curvature numerator is $K_0-2(b'+xb'')/\lambda_0$. In the last cell $b=C(1-x)^3$ exactly. Dividing its numerator by $1-t$ and bounding $(1-x)/(1-t)$ by the interval for the derivative of $x$ up to the rim removes the endpoint cancellation. Integrating the positive part of the negative numerator times $[-\log t+I(t)]L^2tq(t^2)$ bounds $T_-$. The reported decimal upper bound includes more than $5\cdot10^{-7}$ outward margin on the printed total. If two outward machine conversions of candidate cell upper endpoints tie, replacing the chosen endpoint by its next outward binary endpoint changes the integrated total by less than $10^{-12}$: all integrands are below $200$ ($t|\log t|\le1/e$, $q\le1$, $I<1$, $L<6$ and the curvature and $b$ bounds on these cells suffice). The analytically zero polar contribution avoids the logarithm at zero.
+
+## Actual world prices
+
+| New physical iterations | Whole weighted objective | Min and max Gram eigenvalues | Largest absolute curvature | Twice the largest radius |
+| --- | --- | --- | --- | --- |
+| 0 | .10551773 | .622062, 1.272329 | 1.545326 | 9.654841 |
+| 35 | .03480723 | .827519, 1.334375 | 1.272755 | 9.585486 |
+| 100 | .02998086 | .856686, 1.339178 | 1.247096 | 9.560256 |
+
+Every checkpoint uses the same mixed metric and full physical world lattice of 4096 angular sites and 385 meridional rows. The final tangential Poisson peak is .985383, the normal determinant defect is 1.063355, and the least actual Gauss curvature is $-.700181$. All physical boundary coefficients of the input trial remain fixed. These numbers leave substantial metric and focal errors.
+
+Independent evaluation of the four actual piecewise-polynomial axial curves on the final world field gives lengths $5.754588,5.527592,5.754575,5.528103$. The two weak projected tangents make reverse turns of $1.15605$ and $1.15778$ radians. The reconstructed curves depart from their nominal mirror planes by at most $.000265$. These axial quadratures are numerical; the target length and the global radial inequalities above are directed. The real weak geometry can now turn outward, whereas the four lengths still differ. The independent source-side angular and mixed jet discrepancies at the shoulder remain those recorded for the underlying physical Cauchy disk.
+
+The first target-selection run was 48126767078, job 147691772133. Source `9833a246224dead9e69032480ba42fe48862f577`, trigger `bb646d8927f0d152d1e6d98cac21750c9e16e699`, run 48127255286, job 147693513624, artifact 16197142903 (902585 bytes, SHA256 `477ccb7c9856e150ab3bb3ee2f5c663e853cb0940290553b2312176f5804a81d`) supply the new target and first hundred complete physical iterations. Directed source `5e34c11889e0c789f4b47cdfb447389de3ea3bdc`, trigger `e53f16a145ff9b7530597b74ab5daf52c3c4eebf`, run 48128409561, job 147697628408, artifact 16198563026 (1130 bytes, SHA256 `1ddaf578f8b3fb23d8573e5b7d560009f9889cd641542265c6a4b774f82769e2`) give the separate target proof and axial prices.

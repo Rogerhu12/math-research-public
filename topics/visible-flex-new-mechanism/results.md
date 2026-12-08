@@ -333,3 +333,5 @@
 - [R940 三径张量、精确径向等温变换与本身曲率](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)：全SPD、极点/领拼接、整个材料钟不变，真19/Q64先实价，不能套旧scalar曲率。
 
 - [十二步真实环面上的四次全步曲率修复](results/R940-four-curvature-recovery-steps-preserve-the-same-two-signed-motions-on-the-twelve-step-physical-torus.md)。302时×4087点采样焦/球 $.996631/.996322$，两支真实运动下界仍 $>.30528/.46237D$，共同三Gram误差 $.408885$。
+
+- 2026-12-08 18:22 UTC　[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。 原生48127255286/48128409561。

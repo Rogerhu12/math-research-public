@@ -18,15 +18,9 @@
 
 新三径完整旋转SPD靶在同19/Q64上实价，显式等温变换保整个材料钟，先核新靶自身K/面积。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
 
-## B global：同一冻结物上的完整Green和互补流
+## B global：真负回转帽与全盘Poisson条件
 
-[短真肩后整个凸径帽的镜经线差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已严格封闭：任径规，真实.43肩加≤.02过渡、三实镜及题设厚度给强弱极距至少差.2907。物理全盘实55步使log1.800→.449但Kmin−.3576，故仅保作新混K整盘起点；三区域允许负曲率的根19不在该排除类。
-
-新[正帽物理全盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)在单位等温盘从真实圈三迹造出已闭极XYZ。充分门为两切向Poisson残量零及法Hess行列式等于非负K。4096角原盘最小Jac .4015、Gram .16530–1.45282、κmax3.19558，所需全调和源3.81084<15.26004。原肩角/混合导另差.002313/.018596；完整同g及管仍缺。
-
-两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。
-
-[第35真物](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)四Green范数.108189/.271628/.102834/.213538，半面积104.311424/104.331869，d9.333667；与同目标的27父相比共8个真物步。该目标的四张Cauchy网在外肩$z\simeq.049$出现$|\kappa|>8$，255径控的新圆周虽续至.203仍未过零。[两坐标与全角曲率窗](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。新正帽只恢复原.45抛物口，在整个盘上检查Gauss面积、世界一形式闭合和极规。全闭固定g、连续全管待付。
+[同一混K全物](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)由原真肩数值Cauchy三迹起，14径系数已全域192bit证K∈[−.120774,1.039231]、整个外半负、T₋<.135109；M=.5下负势乘积<.46431。[全盘充分门](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)需真实边正交、两切Poisson零及法行列式=K。4096角100个内开XYZ步，Gram[.85669,1.33918]、κmax1.24710、2max半径9.56026，强弱经长5.75459/5.52759对真靶5.60847–5.60853，四径独立补偿后继d45c9989。原.45肩角/混合导还差.002313/.018596。原全正帽在三实镜类已由[.2907经长差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)排除；其余混K/非镜不受此门。第35物和原正帽计算保[GAPS](GAPS.md)各自数据。
 
 ## C exact jet extension
 
