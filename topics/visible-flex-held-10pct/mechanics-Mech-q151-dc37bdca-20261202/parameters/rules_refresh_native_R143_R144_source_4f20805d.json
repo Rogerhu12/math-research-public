@@ -1,0 +1,44 @@
+{
+  "schema": "q151-native-rules-pull-source-v1",
+  "source_commit": "a6ec49e98c0d408bab791b1a4f1370a95ee2ca2a",
+  "source_script": [
+    "scripts/rules_pull_private_sparse_index_4f20805d.py",
+    5128,
+    "b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0"
+  ],
+  "entry": "refresh(name, work, token)",
+  "repositories": [
+    "Rogerhu12/math-research-public",
+    "Rogerhu12/math-research"
+  ],
+  "parallelism": 2,
+  "credential_transport": "User-authorized credential exists only in process environment and git command arguments; no credential bytes stored",
+  "records": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/rules_refresh_native_R143_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "60e5eb60a96a3675bfa6b55b55c46ef5a43ba60faea4988be737c02e6281c03d",
+      "git_blob": "0460e0057f4faefc610513d37eefc42a30909bfc"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/rules_refresh_native_R144_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "b6f25df89372ce6ec9850ad388e613c6fbe1ec26278ea9cba5b560902192efc6",
+      "git_blob": "67619884e9b26ce98d66fd9ccfde30c95a7df631"
+    }
+  ],
+  "R143": {
+    "kind": "existing sparse clones and actual pull",
+    "source_script_copy": "original bytes"
+  },
+  "R144": {
+    "kind": "new partial clones after temporary-filesystem reset and actual pull",
+    "executed_copy": {
+      "bytes": 5129,
+      "sha256": "5f316b5a56d6d438b2d4436ddfea74de3f7bbf786c87a8289276138458c0eeec",
+      "transform": "original source plus one trailing LF; original refresh function unchanged"
+    },
+    "post_run_copy_normalized_to_original": true
+  },
+  "all_readmes_unchanged": true
+}

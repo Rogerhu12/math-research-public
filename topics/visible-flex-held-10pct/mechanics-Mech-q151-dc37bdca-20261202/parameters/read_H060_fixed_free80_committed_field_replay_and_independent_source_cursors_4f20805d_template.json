@@ -1,0 +1,15 @@
+{
+  "producer": [
+    "scripts/contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d.py",
+    "45781cc48904935a06bacd7aaac0d24d12bafd80e7ecd7655bcd1f7ec56a7e63"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d.json",
+    "e69a7cc438e6c23aaa3d8ba56ab3d38204a1c7b8843c19f5d1f52f44e0f4a01c"
+  ],
+  "producer_job": [
+    "parameters/contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d_job.json",
+    "fc5eb5cd89711fe00ddb259bff1ed26745a9b17c0c2f8eefb807bf3876acaed9"
+  ],
+  "archive": null
+}

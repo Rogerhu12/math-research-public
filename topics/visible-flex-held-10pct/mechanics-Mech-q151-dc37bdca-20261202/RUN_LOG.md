@@ -246,3 +246,20 @@ H060固定／自由80°的452 job147172464222在03:20:20 UTC退出。原模型�
 本批[H2纯读](parameters/read_H020_soft_free295_paired_work_from_the_441_archive_4f20805d_job.json)、[H8纯读](parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d_job.json)沿用400/407已签读器。旧4/i4/192与13/i13/2175只是输入基线，新受理前缀、剩余试点和材料块以实际完整ZIP为准。Git小JSON已出现H2六步和H8十七步，均仍未驻；不能把小表省略当作游标丢失，也不能提前称整档可续。
 
 04:12:30 GitHub REST限流；04:13:21一次CLI配额读取实测remaining=0、reset04:25:40。暂停REST期间继续本地代码核对，04:15:53真实Git pull后根及课题README均未变并取回456诊断。04:26恢复后只查已知441两job与归档，没有重启计算。04:28实际457 H8精确P续算job147199539676及456 H4续算147196806340均在数值步骤；没有新终场回执。下一双仓pull计划04:35、截止05:02:18 UTC。
+
+
+## 459：原接触顺序恢复、两实际续档及环境恢复
+
+458来源a6ec49e98c0d408bab791b1a4f1370a95ee2ca2a、run47987588547的三个纯读job均完成并发布。H6 job147211778309回执7834 B/SHA-256 `2d580bda839dfdd1a32328be33c5dbf3429deba6474ef5600de9fb05dc4714b8`，固定04b648cc1800c66cb7d14a7683ea2933019e5820。未插桩的原z→x0→x1序列直接得到原投影037efb…，原四条件实际通过；直接x1仍得6b98…，候选集/接触梯度均不同。未作布局试验，零新8192、独立源、平衡与面点。[实际顺序](results/runs/47987588547/extension-1-read-H060-original-contact-anchor-sequence-and-exact-8192-projection/output/H060_original_contact_anchor_sequence_and_exact_8192_projected_force.json)
+
+H2 job147211778259实读23077 B/`87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd`；H8 job147211778258实读25101 B/`b5cd42c9f59801f369b0f846ba9a35d828606a1f862846007a580c62426cc6b7`，固定a42bdaa86a586e5ab742b8ca5fac91686f9c0673。H2六步x1e78d780…，r2.0697196333312162×10⁻⁵，i6的work10/2218；H8十七步x27510f8c…，r2.5118839475648804×10⁻⁵，i17活动试点2168/2218。两档旧前缀精确保留，均无新独立源/面。H2 i6的预测改善7.917×10⁻¹²、H8 i17方向功−2.8163×10⁻²³ N·mm，不能作为有效下降或驻定证据。已决定后续用单独优化阶段保留旧未完候选并登记新方向；旧接受步、所有原材料数据、原2×10⁻⁵与Armijo门不改，下一批另列真实入口。
+
+本批H6新物理入口保留原452程序、434主场和原四条件，在同一个Band对象先访问原z与x0，再真实ctrl.read(x1)，通过后才补原G5/4096剩余1396块、G3及96×512面。新生产者/参数/完整job有独立来源，未来纯读模板archive=null，不能冒作已运行。接口检查实际编译注入函数并断言warm→ctrl.read→原检查→通过回执→独立源次序，验证原记录JSON的真实LF和源参数归属；未运行大材料积分。
+
+442两个邻角档由原411读器绑定实际run47949211849、source04000b7ebd7cce60b33692348c87b9b677691574。265 ZIP16135840887/670311 B/`42ad1a4b49dbc77192c95c36653ad02f5c26016320a7b65de8278716c22e0c02`；275 ZIP16135531246/478005 B/`b110562fb5893010d40577049bc3d7828bdce918040714b2355cf4d5ad2136bd`。两数值步骤到时保存，实际归档/发布成功；本批仅整档读取，未更换原物理参数。
+
+本地04:42断开；GitHub读取继续，04:50终端恢复而/tmp已清空，已推代码/报告不受影响。工具内存保留458、三个实际回执和发布源，442计划按实读模板及实际绑定重建，3814 B/d9d405…与447 B/a480275…精确命中断开前签名。重建两个部分克隆并真实pull。R143原双pull04:36:22/04:36:30，1548 B/`60e5eb60a96a3675bfa6b55b55c46ef5a43ba60faea4988be737c02e6281c03d`；R144双pull04:51:58/04:52:03，1548 B/`b6f25df89372ce6ec9850ad388e613c6fbe1ec26278ea9cba5b560902192efc6`。公共根/课题及私库根README均不变。新工程克隆04:53:07再pull到04b648cc…，规则仍同。下次双仓pull计划05:25，最晚05:51:58 UTC。
+
+151个已完成receive程序合1,165,525 B改为固定458位置记录；指针、新表、恢复器、审查记录合161,877 B，净回收1,003,648 B。全部151件在隔离Git检出逐字恢复成功，第二次幂等，外来修改拒覆盖；0程序执行、0重算。排除所有实际incoming、604及现行load-bound入口。旧43项catalog恢复器、活动phase-summary原件和科学JSON/CSV/PNG不变。[独立位置表](parameters/completed_reception_program_locations_4f20805d.json) · [审查](notes/completed_reception_program_location_audit_459_4f20805d.json)
+
+05:04终端再次断开，当前完整172文件已保留于工具内存；改用仍可用的已授权GitHub小文本发布，按最新main构造提交、非强制条件更新并逐文件读回。PAT REST另一次实测remaining=0、reset05:25:53 UTC，暂停该入口；App已成功读取H8原ZIP的文件引用，尚因终端断开未落盘，不能把它当本地验证完成。
