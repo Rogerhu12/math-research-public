@@ -16,11 +16,9 @@
 
 先将实际全域共同g误差降至ppm，再固定同一g、几何参数、材料钟和时间范围精化至solver/机器。需同时付真实q全局可逆、全部材料/时间连续管、装片的实际初D0及同相双宏；原面板定理只在同一物满足其座/腰/管前提时使用。恒像、C¹,¹极限、离散时态和有限法球不得当作完成。原不可行混合24步的几何缺.07010不作新可行父。
 
-## B global：同一厚载体的整环径规与可动区域
+## B global：同一完整体两种硬芯之间的共同度量
 
-真实圆座上的面片可从一个等距旋转材料钟得到完整运动，需先实现完整载体的内禀圆作用。单个Green水平圈等号或两镜等长都不足。旧五次极区冻结时，其曲率与梯度范数的两个真微分独立，故任意外部拼接的连续总价皆有严格正下界。[统一缺陷与有限场实证](results/R940-a-fixed-polar-metric-can-force-a-strict-positive-all-level-Green-gap-for-every-smooth-exterior.md)
-
-新上、下全板为真正非平Enneper发展，指定.39极盘与原圆座，余区允许实际空间变化。实物装片全时管>.93296、初径<9.31317；两真镜长6.608906597。完整135169/483841站的新物理全水平价格10.487205/10.179857，真实软廊方向斜率−3.85402432/−3.75357380；其实际双侧复核误差小于4e−7。这仍是正缺陷。须以全域可变物形求得同一径向度量并作连续误差、正则与法管检验。[全板、真实物形与原生回执](results/R940-an-entire-Enneper-polar-plate-and-an-open-joining-region-fit-the-complete-thick-macroscopic-seat.md) · [全局存在缺口](GAPS.md)
+[同一完整厚球](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 上，内切平行曲面的全角支撑给出宽.030的真实拼接段，保 v≤.0149 的原负曲率共同度量肩、半径.39的正则Enneper极盘、真座和可见活动片。D₀<9.315242、整时reach>.9329764，物形的镜经线长度能取相等。待解量为整个其余软环的完整度量。真实离轴权积分在其中须超过2.98。[转向预算](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md)。[原完整极盘载体的连续8层真实步](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md) 收到两网共同降量，保留全部两图六迹与Green载荷；这一价格属于插肩前的物形。新唯一原生0dc11183从已存原始真实喷流记录重建两肩并独立计算整个新半球。Hu全相替代输入须先过[自由profile宽度、曲率和端座门](results/R940-two-quantitative-profile-and-port-screens-for-the-full-smooth-Hu-phase-mechanism.md)。[全局缺口](GAPS.md)
 
 ## C exact：有严格厚度与双宏的完整环面
 

@@ -31,9 +31,9 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 [真C²盘25几何＋8径规](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：**47973408481/J147164816004**，6439.538s，64锥/55交换/830拒步热点。3400物＋36径规，初LP log.3065403→**.18785424501934456**、Gram **.20665762617259437**；212482站几何缺8.24e−16、κ1.059180306/r.943、焦内余.00118866，内球D9.41347452、支撑.00160744，物面全正。
 父art **16135082554/24905239B/e9cb518d41d4343fbc5904e5b8a5746b73eca9752660ff0ad04713cc0806e211**；参数latest-actual-C2-disks-with-a-strict-geometric-common-radial-metric.npz，whole complete-actual-C2-disks-with-their-strict-geometric-common-radial-metric.npz，14744工作站。末大试步焦过但两球微穿，均拒。下一自由D同步r=.1D+.001，并保新拒步的具体两材料足（原只保热点），原门不降。旧拟合/25几何/8joint不回放；不可行混合24步ef54fbaa几何缺.07010不作父。
 
-## B global：全极板精确径规与真实开放整环
+## B global：真肩、全极盘及剩余整环
 
-固定.10→.24极区五次过渡的连续Green总价对所有外补有严格正下界（395eb6e5）。新物换掉这条过渡，将整个非圆顶板作Enneper真发展，保.39真极盘和原真腰片，正负两半的整廊可变。全时管>.93296、同一D₀<9.31317；真两镜长度均6.608906597。两网独立Green正价10.487205/10.179857，同一全廊真±步和两股世界压力复核，正步为10.487128/10.179782。真实两图六迹和全域载荷16133447788（2261362a）。仍缺整廊缺陷趋零的连续同g证明。[全域缺口](GAPS.md)
+[同一带活动片的完整初体](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 38caae1e：全相reach>.9329764、初D<9.315242，双真负肩v≤.0149、.39径规极盘，两镜经线严格可同长。[剩余环的混合曲率](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md) 必须承担离轴有符号积分>2.98。[插肩前的真整域八层变形](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md) 47988622468/art16136775167，两网10.487205/10.179857→10.352864/10.073322。恢复原Cauchy资料后新拼接体另价，0dc11183。仍缺自由整环S¹共g与冻结精化。
 
 ## C exact：厚环面的完整物理改形
 

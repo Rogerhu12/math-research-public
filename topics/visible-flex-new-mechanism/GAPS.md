@@ -128,3 +128,7 @@ $q=23/20$ 的 Enneper 盘仍有九标严格位移 $>1.666443295447$ 和全盘半
 新滚动冠的真初卷积在每条正宽直翼接触处给十阶单侧离平。该真实初物的可微等距首速，其墙法向接触迹必沿弧解析。两非平行翼若都用有限角频，它们在同一连通球顶只能接受同一个空间刚速；高墙平材料仍可沿圆弓内弦作完整等距柱弯。另对整翼保持平刚姿、且新高度在曲侧单侧达到 $C^{12}$ 的实际有限嵌入，径向 Darboux 方程的强唯一延拓给接触锁定。一般空间 $C^2$ 族及只保低硬口的自由高墙仍须解。[真直翼与整个球顶](results/R940-the-exact-smoothed-crown-has-a-tenth-order-contact-on-each-straight-wing-and-two-distinct-axes-constrain-its-whole-spherical-roof-velocity.md) · [末端 $.817$ 的整圈材料门](results/R940-the-whole-crown-rim-still-forces-both-motion-margins-at-point-eight-one-seven-while-the-earlier-four-fifths-seed-enters-hard-normal-balls.md)
 
 此前所有数学命题、邻题检查、文献和旧对象的明确限制均保存在[完整前一版缺口清单](notes/GAPS-2026-12-06-2320-before-the-complete-cap-normal-and-rim-test.md)。完整已有结论可在[索引](results.md)定位。
+
+### 宽初体同时容纳真共同负肩和整块非平极盘（2026-12-08）
+
+[38caae1e](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 给同一完整物形D₀<9.315242、全时reach>.9329764、真负肩 v≤.0149、.39整径规硬极盘；完全可变宽环须真实补g。对完整径规，每个离轴经线满足[有符号混合第二形的端条件](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md)。插肩前另一已证厚初体8径层×24次凸支撑选择的完整两网实价为10.352864/10.073322（[79f3102f](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md)），未得零。Hu原平口全补[9b8adeed](results/R940-two-quantitative-profile-and-port-screens-for-the-full-smooth-Hu-phase-mechanism.md) 有L/D≥.414159及其RMS(w)必要条件，不能由这两个筛排所有重新设计的初始profile。

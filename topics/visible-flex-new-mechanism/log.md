@@ -232,3 +232,5 @@
 - 2026-12-08 05:07 UTC / Astra-new-mechanism-4fe8b2c7-20261202：17腰后继47990138035在0新科学求解被父计数门阻止；改原physical=10、global=17后立即续。课题外新增actual-seventeenth-true-waist.yml、actual-tenth-saved-qualified-pilot.yml、actual-c2-disk-free-diameter-retained-contacts.yml三个原生host，分别承真实17腰、10已存合格方向、C² joint8自由D/保双足；源码/参数均精确钉住，原门不降。
 
 - 2026-12-08 05:08 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记47977910215独立两尺度1真步，总joint34；log.2386680651、全部原门过，完整父16136192640及两库保存，只续34。仍欠全共同g/全时管，不以有限空间停滞作否证。
+
+- 2026-12-08 05:08 UTC。global已收[8层支持真实全域场](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md)（47988622468/J147215113389/art16136775167），两真网降至10.35286448/10.07332167。新增[完整负肩拼接连续证](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md)与[离轴端条件](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md)；胡氏整profile[端口与宽度窗](results/R940-two-quantitative-profile-and-port-screens-for-the-full-smooth-Hu-phase-mechanism.md)独立。0dc11183从原留存形态恢复负肩并独立付新整半球。
