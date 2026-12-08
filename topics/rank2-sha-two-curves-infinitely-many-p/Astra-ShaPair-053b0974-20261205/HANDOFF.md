@@ -1,58 +1,53 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 目标与当前状态
+## 目标与状态
 
-原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究p有限；达成后，固定一条曲线证余有限p的 $\Sha[p]=0$ 并处理剩余完整primary。全用 $\mathbf Q$ 上通常Kummer条件。**两目标均未完成，持续研究。** 每p择一不能当固定曲线余有限。
+证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点与actual周期，literature追原Pell单位的真实cohomology连接，global专职整体命题、他会/文献状态，禁止给其局部证明任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，62–67总登记评论7514446636，接读#84/#86。[results](results.md)保完整索引，前61及全部更早结论保于[原完整索引](results-through-sixty-first-supplement.md)。[前61全文交接](notes/handoff-through-complete-gaussian-germ-20261208.md)递归保所有历史来源与同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追指定原CM点和真Weil单位；literature追带真实p标的Siegel单位及原E Hecke分量；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）；接读#84/#86。[完整结果索引](results.md)，[截至69的全文交接](notes/handoff-through-the-one-sided-cm-classes-20261208.md)递归保全部来源和历史同步。
 
-## 文献核查及已接读范围
+## 文献核查与来源
 
-开工先核文献，已读用户指定三停工会H/log/open、六issue的462评论、母题R1082/R1084、私库19份BSD H及路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean的真正普通Dirichlet-GRH已在本会R17逐项核陈述、公理和固定树并调用；不扩成任意Hecke-GRH。其核对均保在[文献索引](notes/literature-handoff-index-20261206.md)及递归H。尚未找到完成原两曲无限p量词的无条件结论；未公认外论不当黑盒。所有已登记论断注明来源直接沿用。
+开工先核用户指定arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math；接读三个停工会H/log/open、六issue的462评论、母R1082/R1084、私库19份BSD H及路线REPORT。固定RH Lean的实际普通Dirichlet-GRH陈述、公理与固定树核对在本会R17，不扩成一般Hecke-GRH。[文献索引](notes/literature-handoff-index-20261206.md)及归档H保全部条目。尚无可直接完成原无界p量词的外部定理；未公认外论不当黑盒。
 
-已全文核Cai–Shu–Tian刊本§2(2-1)，TYZ A.3只管finite-order；Finis Th1.1(i)/(ii)原scope；DD Annals172(2010)Th1.4/4.19全p Selmer parity；Gross canonical/quasi-canonical刊本Prop5.3及其证明（本次root读原扫描appendix §5），LZZ KS/ST及Kassaei Hasse简单零。BT2506.03465v2已读但E10001以显式点和DD parity替代。Wappler2612.00723/AOR2509.07564仍有原非消失前件，Hu–Wang局部socle不当global整重数一。
+已核CST、TYZ、Finis原scope，DD parity、Gross §§2–5和Cornut–Vatsal Th2.9/Cor2.10实际精度/水平，LZZ、Brasca/Kassaei以及Duke/Thorner已刊Hecke大筛。最新全文读Milne CFT I Prop2.14/3.4、Th3.6以及Flynn–Shnidman §§2.3–3.1，以配本会70的真Weil函数和LT单位；非消失未由这些文献提供。
 
-全文接读93e R32/R30/R33：共同小b覆盖有 $\gg\log X$ 的普通p加权和；真原germ r2整无条件，usual∞给r4。1d6e R1在4b71048c版给原native非零greedy pivot的统一O(L)零阶界；e643 R1在3c759b5d版给几乎每小b的**整个**shifted minor族大分母，不是单pivot界。f6a9 c7d124e7给实际单pivot cyclotomic pole预算及deleted-shell余子式，余子式非零/实际有限高度收支仍未证。a7e通用余核不能代原分子；R160 exact“至少一条”Miller类、R95 full tuple和R96非主二次分量范围均已读，principal不能被二次代替。
+93e R32（46fab499）给同一小b和 $\gg\log X$ 普通p加权供给、原r2无条件整而usual∞给r4；R30/R33保留原系数/原有限差分塔。1d6e R1（4b71048c）给同一原native非零greedy pivot与 $O(L)$ 行范围；f6a R1（c7d124e7）给单pivot剩余壳行列式；e643（3c759b5d）是整个minor族的大分母。新9c7e R1（1d6d72c7c77f7b334b2e9ba3e71b71feaa9736bf）给无阶乘全有限处证书、真整数单壳式及可扣普通p成本，净乘积公式预算仍未闭合。a7e通用余核不能替实际两原分子。
 
-## 已完成的实际化归
+停工94578025 R39已全文接读：每个有限S外有无穷筛出q，其 $n=(q-1)/2$ 的全部素因子均普通且不在S。原绝对模符号 $C_q\in H_1(X_0(32),\mathbf Z/n)$ 任一非零主分量足够第一目标；尚无该非零。它允许不预选研究p、不给数值下界的存在性证明。
 
-第25usual完整primary界、第33真有号互易、第38原Pell/Robert、39–41实际BF及45–50四角整尺度均沿用。51–58给原quartic的实际无限型高斯点、同40标参考unit、非平凡五阶unit、全cyclic平方及primitive校准；均未给原平凡分量unit。
+## 已证的原对象化归
 
-第59 fd709b6c93847a8bca7a093646f545969904b020：在三支不定层本身清39分量，40个真实CM Kummer类全等 $\chi_0(C)Z/40$；原finite-flat Lie读数化为有限ST jet。E10001点 $(-657,255792)$ 非挠与parity清最后分量。第60 2fba3b50c072490572ecc59a9c8c2bcd672fbcfc：原Cartier零微分的全SS主部与原度修正D的精确 residue总和；多数项非零不排总和抵消。
+第25通常完整主部界、33有号互易、38原Pell/Robert及39–50真实BF/四角整尺度沿用。51–58给真高斯点、同40标参考与非平凡五阶unit、全cyclic平方和primitive校准，仍未给原平凡分量unit。第59（fd709b6c）在三支层清39非原分量，原点读成有限ST jet。第60（2fba3b50）给全部SS主部与原度修正D的精确residue总和。
 
-第61定本c1266b42a93ce97f791c1770984931cc020652a7：两Gaussian研究类型，usual∞均迫**同一完整原** $f_d$ 属Gaussian三次差分整像。全球有限jet必须逐p仅用p-unit算子，再交成整格；不受限全Gaussian总和会无条件满，已公开改正，#85/7513345718。有限Newton池、$\log D_H\le(3/2)H\log H+O(H)$ 已证；未给原类无界prime support或共同全球tuple。
+第61定本c1266b42：两研究类型的usual∞均迫同一完整原 $f_d$ 属高斯三次差分局部整像。必须逐p只取 $p\nmid N\alpha$ 的算子；不受限总和会无条件满，首稿错误已公开改正。
 
-第62：先付原rank-two基线，split处 $M^{(2)}/M^{(3)}$ 长度恰 $L_{H,p}$，inert处 $M^{(1)}/M^{(3)}$ 长度至多 $2L_{H,p}$；实际增量整格的显式annihilator为 $\log D_H^{\rm inc}=\tfrac12H\log H+O(H)$。普通处原类对应真 $Y_{2,b,d}$ 模一次差分，未证无界prime support。 提交 4b8fc17d642d74dbf97893d5f85581303ae4d11b。
+- 第62 4b8fc17d642d74dbf97893d5f85581303ae4d11b：扣除原rank-two基线，split增量长度恰 $L_{H,p}$、inert至多 $2L_{H,p}$；显式annihilator对数 $\frac12H\log H+O(H)$。原两类无界prime support未证。
+- 第63 c8ff7c4f2400be37c87a53e36e0200b313c9dc4e：原SS CM点有限读数由指定单系数 $c_p$ 和全quasi-canonical星读取，Honda单位 $U/p=-1$；未证该系数非零。
+- 第64 dfaa86e8ef93d89e5cfd83bea748af37b964cbcd：同3312类的无常数四角平方与真H1循环模比较，Pell短ray只需 $p\parallel q+1$。
+- 第65 79312ba1a93057ee279258b91201ccad45130b80：同实际标的两Pell投影常数10368/52992全部付清，仍未接成原椭圆因子非零。
+- 第66 ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4：逐点真 $H^2(E_d[p](1))$ 非零，但原Fourier贡献为零；usual×固定S-unit全深cup零。
+- 第67 7770f8dff30ea4d024a45b6da18f02e1a011fe90：无条件小旧ray高斯池生成几乎所有p的full模p²unit群，坏p加权和有限；只统一算子，未供全球小高度preimages。
+- 第68 e736b59d3cb10f1c24f17350235dcae9d54eb27c：canonical framing满局部值、高tame导保真旧角色；完整回迹仍是Hecke多项式乘原低导值。
+- 第69 f1810fba6db4a6c115bf2b2e35fc0c73f39969e2：两真CM/Hilbert90乘法列在 $F_3$ 可单边奇异，原通常椭圆双地方奇异像恰反对角，不能偷换系数。
 
-第63：研究p惰于原CM域时，真实指定CM点的有限Kummer首位由supersingular盘单系数 $c_p$ 给出，两Gaussian类型均适用；整个 $p+1$ quasi-canonical星精确消项，Honda切向规范 $U/p=-1$。给规范主部类及换CM lift的Lie位移公式；仍未证指定 $c_p\ne0$。 提交 c8ff7c4f2400be37c87a53e36e0200b313c9dc4e。
+第70：原SS系数为指定second-kind/Serre对偶配对；两study类型的真实Weil函数值保原local类全阶。普通Frobenius单位范数1，惰性LT首位恰为深 $p(p+1)-1$ 的显式Kummer单位；固定Pell单位不能冒充该原eigensection。原非零仍未证。 本提交。
 
-第64：在 $\mathbf Q(\sqrt{-3})$ 的真73/137环类标上得无常数四角平方 $(P_A P_B)^2=(\Lambda R)^2$，两原函数可同用3312标。所有局部因子、原full-$H^1$循环模相等与usual条件已付；Pell短ray可只用 $p\parallel q+1$ 首位，深度 $2b-1\to b$。未产生非零原因子。 提交 dfaa86e8ef93d89e5cfd83bea748af37b964cbcd。
+## 当前研究与缺口
 
-第65：同3312实际idele标上，原Pell角分别是两真乘法投影的 $10368$、$52992$ 倍，导4的六dyadic标及旧单位三重商已计。固定短ray同时给两角unit且不预选study分裂型；仍需把乘法读数接到第64的原椭圆Kummer因子。 提交 79312ba1a93057ee279258b91201ccad45130b80。
+root继续实际增量类的无界支撑、共同小算子后的全有限处分母预算；预先固定的解析函数与可变局部preimage不能互换。original已把原SS系数读为指定Serre对偶，并在两study类型用真正Weil单位保全局部阶，继续原Robert probes。literature正在换成含真实p标和非恒定权的Siegel cup，核其signed level-raised E分量；纯旧Pell单位的Eisenstein cup在原E上已被杀。global维护[标准数学缺口](GAPS.md)。当前仍是同一原非消失前件的实际读取与排除，未取得新的成功研究p。
 
-第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。 提交 ad22b48d1db12be8a72a2be1ec57c1790c7a3fe4。
+## 同步与规则
 
-第67：已刊Duke Hecke大筛给旧ray的 $N\alpha\le(\log P)^B$ 同一素元池，在 $P<p\le2P$ 除 $P^{9/B+o(1)}$ 外生成整个模p²高斯unit群，含两wild方向。其≤3词给真原三次整像共算子，entry高度 $O(H\log\log P)$；删坏p只损有限加权和。未供共同全球preimages或原类非零。 提交 7770f8dff30ea4d024a45b6da18f02e1a011fe90。
+native实际pull/rebase：2b0f1883c5e6c4cc8e90c476d8d78d200da6017c @2026-12-08 11:11:36 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
-第68：在指定SS盘，真实canonical framing模 $p^{a+1}$ 穷尽原Kummer $W/p^a$；保原旧 $\chi_0$ 的真 $\Delta$ projector在高 $\ell$ 导塔亦满值，理性稳定子恰 $C_2^3$。全trace仍等于原低导值乘Hecke球多项式，未证明原conductor-one非零。 提交 e736b59d3cb10f1c24f17350235dcae9d54eb27c。
+source-sync35成功，root已读完整7379B log：公795bbe83ddecafb6b24386254658f6b5aedfba17 @10:58:05、私553554c9acaf9d416af8e668b53f8ad240f70ac0 @10:59:56 UTC（2026-12-08）；run48044885327/job147403368673，两树clean、三pin无变。[完整回执和恢复记录](notes/source-sync35-and-sparse-index-recovery-20261208.md)。下一私库actual pull最迟11:59 UTC前。
 
-第69：Gaussian与 $\sqrt{-3}$ 两真CM/Hilbert90构造给同Pell量的两独立乘法singular列；原曲线在 $\mathbf Q(\sqrt3)$ 通常Selmer局部像恰对角，双q-relaxed singular像恰反对角。已证真实one-sided乘法类不能直接成为通常椭圆类，原非消失仍缺。 本提交。
-
-## 当前原输入与精确缺口
-
-root追第62增量商中原两类的无界prime support及真正高度收支，第67将full-unit算子统一为小旧ray池；局部可变b与联合preimage不能偷换成一套全球解析函数。original继续原指定SS系数、同标two-curve周期；literature将真Pell逐点值与真单q Heegner类杯积。该最新逐点积可给原rational twist的 $H^2(E_d[p](1))$ 非零，但含额外Tate twist及次数2，不能冒称usual $H^1$。已核其主贡献可来自未投回原曲线的参考分量，两个原unweighted因子尚无非零。继续寻找真实原类的连接或改输入，不等待用户。
-
-## 实际同步和规矩
-
-当前native literal pull/rebase：e736b59d3cb10f1c24f17350235dcae9d54eb27c @2026-12-08 10:59:47 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
-
-source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。source-sync35请求已以db416b59a87fa1e319607f9f10f054d4001c21a1提交（native再次断线期间的第17条小文本fallback）；请求不当实际pull，续核执行回执，最迟11:15前核收。
-
-H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: e736b59d3cb10f1c24f17350235dcae9d54eb27c
-- public_pull_observed_utc: 2026-12-08 10:59:47 UTC
-- private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
-- private_pull_observed_utc: 2026-12-08 10:15:38 UTC
+H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
+- public_read_commit: 2b0f1883c5e6c4cc8e90c476d8d78d200da6017c
+- public_pull_observed_utc: 2026-12-08 11:11:36 UTC
+- private_read_commit: 553554c9acaf9d416af8e668b53f8ad240f70ac0
+- private_pull_observed_utc: 2026-12-08 10:59:56 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714

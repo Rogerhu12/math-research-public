@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 10:59:47 UTC：登记第69篇完整证明；native pull/rebase/push，README pins未变。
-- 第69：Gaussian与 $\sqrt{-3}$ 两真CM/Hilbert90构造给同Pell量的两独立乘法singular列；原曲线在 $\mathbf Q(\sqrt3)$ 通常Selmer局部像恰对角，双q-relaxed singular像恰反对角。已证真实one-sided乘法类不能直接成为通常椭圆类，原非消失仍缺。
+- 2026-12-08 11:11:36 UTC：登记第70篇完整证明；native pull/rebase/push，README pins未变。
+- 第70：原SS系数为指定second-kind/Serre对偶配对；两study类型的真实Weil函数值保原local类全阶。普通Frobenius单位范数1，惰性LT首位恰为深 $p(p+1)-1$ 的显式Kummer单位；固定Pell单位不能冒充该原eigensection。原非零仍未证。
 - 原通常主部的无穷研究素数量词及后续固定曲线目标仍未完成；继续指定原输入。
-- source-sync34两库actual pull及完整log已读，三README pins无变；仍未完成两目标。
+- source-sync35两库actual pull及完整log已读，三README pins无变；仍未完成两目标。
