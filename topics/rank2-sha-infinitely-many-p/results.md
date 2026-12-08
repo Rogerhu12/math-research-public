@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1332（惰素尖点系数与原 CM 的单次晶体 Frobenius）**。通过真实 Fermat 映射保留单次 Frobenius 的矩阵系数、扭曲因子及旧标记，精确确定尖点系数与 Gross–Hopkins 归一的乘积；仍须读取完整原留数。[完整证明](results/R1332-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md)。
+
 - **R1330（六个固定原中心上的统一 Ramanujan 多项式）**。全部原矩是六个固定代数中心的同一整数微分递推。固定 Frobenius 类上的首位与一条完整对数线非零，但首位在原和中相消，原第三位必须计算全和。[完整证明](results/R1330-a-universal-ramanujan-polynomial-at-the-six-fixed-physical-centers.md)。
 
 - **R1329（三个固定尖点对数与两位 Picard–Fuchs 微分）**。固定周期微分在模平方下分成完整超奇有理部分、三个尖点对数和必要的无穷远项。尖点系数有完整 Morita Gamma 公式，普通情形接到真实 CM 单位根；原嵌套对数仍保留。[完整证明](results/R1329-three-fixed-cusp-logarithms-and-the-two-digit-picard-fuchs-differential.md)。

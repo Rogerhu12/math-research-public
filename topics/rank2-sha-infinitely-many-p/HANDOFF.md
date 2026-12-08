@@ -25,3 +25,9 @@
 实际同步：2026-12-08 01:54:31 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **116b6dbe1fca2427501245cb75b3dbc948387302**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 01:54:34 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c12e6ac33f2051e8f2f9541874947c21b09869ff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1332：惰素尖点系数与原 CM 的单次晶体 Frobenius
+
+通过真实 Fermat 映射保留单次 Frobenius 的矩阵系数、扭曲因子及旧标记，精确确定尖点系数与 Gross–Hopkins 归一的乘积；仍须读取完整原留数。[完整证明](results/R1332-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md)。
+
+实际同步：2026-12-08 01:54:37 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8cc9bef140508ad643f4a366e724c1dded063b81**；相对前次已读提交，根 README 与本课题 README diff 均为空。
