@@ -118,3 +118,72 @@ $$
 The resulting difference is $O_\epsilon(X_0^{1+\epsilon}(1+\log(2X_0))/p)$. To prove (1), suppose $s\le p^{4-\epsilon_0}$ with $\epsilon_0>0$ fixed. Choose $\delta>0$ small enough that $X_0<4p^2$ with a fixed power margin. All the power-saving errors above, including the progression error, are then smaller than the main term, using Brauer–Siegel with a sufficiently small positive exponent. This is impossible for sufficiently large $p$. The finitely many smaller $p$ can be included in (1) by decreasing the constants. Multiplying the two disjoint squarefree factors proves the assertion for $b$.
 
 Finally for $3\mid N$ the [tripling identities and the second-block estimate](2026-12-08-the-two-pole-products-in-the-tripling-at-an-original-half.md) give the genuine first-block scaled denominator $b_0^p$ at $r=N/3$. The [fixed-point factorization](2026-12-08-two-prime-divisors-and-the-prime-index-of-an-original-rational-half.md) applies at that index: $r$ is odd, $3\nmid r$, and $r\notin\{\pm1,\pm2,\pm3\}$ as explained in the [preceding two-block theorem](2026-12-08-a-quadratic-hecke-character-for-each-of-the-two-pole-factors-of-an-original-half.md). Its two factors are both bigger than one, and each actual prime is still a pole of the original $b$ with the same Tate sign. The proof above needs only that signature equation and the original pole congruences. It therefore gives $\operatorname{sf}(b_0)\gg_\epsilon p^{8-\epsilon}$. Use $\operatorname{sf}(b_1)\gg_\epsilon p^{8-\epsilon}$ and $b_0\ll\max(a,b)^{1/9}\exp(O(1)/p)$ from tripling, allowing a smaller $\epsilon$ at intermediate steps, to obtain the stated exponents $16$ and $72$.
+
+## The actual Frobenius, Tate period and symplectic sign at the two endpoints
+
+The reference above supplies local information on both endpoints for every $p>37$. Let $B:y^2=x^3+8x^2-2x$ and put $s_q=a_q(B)$. At every $q\mid a$ one has
+$$
+                p\mid t_q^2-s_q^2,\qquad
+                q<p^2\ \Longrightarrow\ t_q^2=s_q^2.               \tag{5}
+$$
+In particular, if $q<p^2$ and $s_q^2-4q$ is a nonsquare modulo five, a half of $P_-$ is impossible. This tests the other endpoint in the same fixed comparison. At every $M$-split $q\mid b$ the fixed $E_*[p]$ has scalar Frobenius if and only if two is a $p$th power in $\mathbf F_q^\times$. In that case $q\ge (2p-1)^2$. Even without that power condition, a prime $q\mid b$ congruent to $19\bmod24$ satisfies $q\ge(p-1)^2$. There is a further sign when the Frobenius is nonscalar.
+
+To prove (5), put $x_0=X([N]G)$ on $y^2=x^3+3x$ in the unscaled coordinates. In the coprime chord parameters $c,d$ of the [opposite-endpoint calculation](2026-12-08-a-quartic-residue-at-the-other-endpoint-of-an-original-half-point.md), a prime $q\mid a$ has $d$ a unit, $(c/d)^2=3$ modulo $q$. Its abscissa is
+$$
+ x_0=\frac{(c^2+4cd+d^2)^2}
+ {(c^2+2cd+3d^2)(c^2-2cd-5d^2)}
+       \equiv-\frac4{c/d}\pmod q ,
+$$
+so $x_0^2=16/3$. The [fixed-point factorization, (3)–(4)](2026-12-08-two-prime-divisors-and-the-prime-index-of-an-original-rational-half.md) on the model scaled by $(9,27)$ writes $9x_0=A^2/B_N^{*2}$, $C_0^2=A^4+243B_N^{*4}$, $z=A/3^\nu$, and $3^jX^{4p}=(C_0+A^2)/3^{2\nu}$. Hence with $t=C_0/A^2$ the coefficient ratio on the Frey equation is
+$$
+             t^2=1+3/x_0^2,\qquad a_2(E)^2/a_4(E)=8/(1+t).
+$$
+At $q\mid a$ this gives $t=\pm5/4$ and ratio $32/9$ or $-32$. These are the two ratios on the rational quotient $B':y^2=x^3-16x^2+72x$ and $B$, respectively. All relevant coefficients are units since $q\ge2p-1>73$. Matching $a_2$ by a quadratic twist matches $a_4$ as well. The curves $B,B'$ are two-isogenous, so the local curve has trace $\pm s_q$. After this twist and possible isogeny, its entire unramified $p$-torsion Frobenius is identified; squaring the traces gives (5)'s congruence.
+
+For the stronger small-prime conclusion observe that $(3/q)=1$. The pairs of full-two-torsion fields of $E_*,E_*'$ and $B,B'$ are respectively $(\sqrt{-2},\sqrt6)$ and $(\sqrt2,\sqrt{-2})$, so existence of a split field in the pair is the same at this $q$. For curves related by a degree-two isogeny over an odd finite field, with rational two-kernel, their common group order is a multiple of four exactly when one curve has full rational two-torsion. Indeed if the source has just one nonzero two-point but its group order is divisible by four, a rational point of order four maps to a two-point outside the dual kernel (composing back gives its nonzero double). Thus $t_q,s_q$ have the same residue modulo four and are even. Both choices of the trace sign give this same residue. Their actual difference for the congruent sign is a multiple of $4p$. Hasse proves the equality if $q<p^2$. The five-isogeny on $E_*$ makes its discriminant $t_q^2-4q$ a square modulo five, including zero, proving the indicated exclusion.
+
+For the split primes of $b$ it is important to keep the input $q\mid XY$. At $q\mid X$ reduction of the primitive equation gives $(-2/q)=1$, and at $q\mid Y$ it gives $(6/q)=1$. These characters agree when $q$ splits in $M$, so both are $+1$ in the split case. In particular these actual split poles have residues $1,19\bmod24$, the full two-torsion of $E_*$ is rational modulo $q$, and $q=1\bmod p$ by the original Tate congruence. At $19\bmod24$ the full two-torsion gives $t_q=0\bmod4$. The congruence $t_q=\pm2\bmod p$ cannot have the even representative $\pm2$. Thus $|t_q|\ge 2p-2$ and Hasse gives the bound at $19\bmod24$.
+
+For the finer assertion use additive notation $[\,\cdot\,]$ in $\mathbf F_q^\times/\mathbf F_q^{\times p}$ and remove uniformizer powers divisible by $p$ before reduction. A Tate period $w$ satisfies $w=j^{-1}(1+O(j^{-1}))$; at this $q\ne p$ the principal units are $p$th powers. The original $j$-invariant is $-432(u^2-v^2)^2/(uv)^2$, hence its Tate period has class $-[432]$. On a split prime of the original Cartan field the decomposition group lies in the nonsplit Cartan. A repeated Frobenius eigenvalue in that Cartan is scalar. Since $q=1\bmod p$, the Tate representation on the original curve therefore has trivial projective Frobenius (and its inertia is projectively trivial). The unramified and possibly ramified quadratic twist to the Tate curve does not change that assertion. Consequently $[432]=4[2]+3[3]=0$.
+
+The Frey discriminant is $-2^9 3^{2j}X^{8p}Y^{4p}$ and $c_4=16(16z^2-6\cdot3^jX^{4p})$. Reducing $\Delta/c_4^3$ after removing powers divisible by $p$ gives the following representatives of the Frey Tate class:
+$$
+ \begin{array}{c|c|c}
+ &\text{representative}&\text{class as a multiple of }[2]\\\hline
+ q\mid X & 3^{2j}2^{-12}& k_X=-(36+8j)/3\\
+ q\mid Y & -2^{-6}3^{-j}& k_Y=(4j-18)/3 .
+ \end{array}                                                       \tag{6}
+$$
+For example at $X=0\bmod q$ substitute $z^2=-Y^{4p}/2$ into $c_4^3$; at $Y=0\bmod q$ one has $c_4=32\cdot3^j X^{4p}$ modulo $q$. All the discarded endpoint factors are actual $p$th powers. The nonzero numerators in (6) for $j=1,5$ have no prime factor bigger than $19$. Thus in both columns the period class is zero exactly when $[2]=0$.
+
+Here one uses the actual $p$-module congruence, rather than just equality at one good trace. The residual representation in the irreducible Bennett–Skinner lowering is irreducible, so its global semisimplification identifies the actual two-dimensional modules. One may also use the absence of a rational isogeny of prime degree $p>37$ on the non-CM curve $E_*$ (its $j=64/9$ is nonintegral). At a split pole of $b$ the twist to multiplicative reduction and the twist by $e$ both change Frobenius only by a scalar sign. For a Tate period of valuation divisible by $p$ and $q=1\bmod p$ the residual action is unramified, and its Frobenius is scalar precisely when the remaining unit is a $p$th power. This proves the equivalence on $E_*$. If scalar, twisting $E_*$ over $\mathbf F_q$ by the appropriate quadratic character makes its whole $p$-torsion rational. Its two-torsion remains rational since $(-2/q)=1$ as proved above. The group then contains the entire $(2p)$-torsion, so Hasse gives $(\sqrt q+1)^2\ge4p^2$.
+
+When $[2]\ne0$, define a sign $\epsilon_q$ entirely from $E_*,q,p$. Twist its unramified residual module over $\mathbf Q_q$ by the unique unramified sign that makes the Frobenius eigenvalue one. Compare with the split Tate curve of period $2q^p$: both unramified Frobenii are nonidentity unipotents. Set $\epsilon_q$ equal to the Legendre symbol of the Weil-pairing multiplier of an intertwiner of these two residual modules. This is independent of the intertwiner because the centralizer of a single nontrivial Jordan block has square determinant. The direction of this comparison does not change the symbol.
+
+At three the split signs on $E,E_*^{(e)}$ match. In Tate bases with the same Weil pairing, their tame inertia transvections have coefficients in ratio $2j/2=j$, since $v_3(\Delta_E)=2j$ and $v_3(\Delta_{E_*})=2$. These displayed models are minimal at three ($c_4$ is a unit). The determinant of every global comparison thus has squareclass $j$: an intertwiner between two upper unipotents with parameters $x,y\ne0$ has determinant in the squareclass of $x/y$. At $q$ choose the same primitive root in the two local Tate bases. The Frobenius parameter is the discrete logarithm of the residue class raised to $(q-1)/p$; (6) multiplies the parameter for $2q^p$ by $k_X$ or $k_Y$. Quadratic twisting uses isometries on the geometric modules and the normalized unipotent removes the scalar sign. Combining the local comparison with the determinant fixed at three yields
+$$
+\begin{array}{c|cc}
+ & q\mid X & q\mid Y\\\hline
+ j=1 & \epsilon_q=(-33/p)&\epsilon_q=(-42/p)\\
+ j=5 & \epsilon_q=(-285/p)&\epsilon_q=(30/p).
+\end{array}                                                       \tag{7}
+$$
+Thus at a fixed original endpoint, any two $M$-split primes with two a non-$p$th power and in the same order-parity block must give the same sign. The blocks can be computed without taking a half by comparing the reduction order of $(6,12)$ on $y^2=x^3-12x$ with that of $(1,2)$ on $y^2=x^3+3x$, as in (8) of the fixed-point factorization. One discrepant pair in a block excludes that half at arbitrary pole sizes.
+
+Finally, the reference congruence would supply a curve $E^{(e)}$ congruent to the single fixed $E_*$ modulo $p$ but geometrically nonisogenous to it: a prime of the nonempty product $XY$ gives potentially multiplicative reduction for one and good reduction for the other. This implication uses the original half as a hypothesis. In particular it does not require a uniform Frey–Mazur statement as an input.
+
+There is also a test on the same ordinary cubic field. Suppose $F_C=\mathbf Q\sqrt[3]{(u+v)/(u-v)}$ has degree three and $a$ has an $M$-split prime at which two is a non-$p$th power. If $p\nmid h(F_C)$, two is a $p$th power at every $M$-split prime $q\mid b$: a second witness at $b$ would give an ideal class of order $p$ by the two-endpoint virtual-unit calculation. Thus the scalar case of (6) applies to every such $q$, giving $q\ge(2p-1)^2$ for a half, with no bound on the remaining poles. [The two endpoint ideal classes in the actual pure cubic](../results/R2114-p-primary-ideal-classes-and-weighted-contact.md)
+
+## The fifth-power condition on the factor $X$
+
+In the notation above, a rational half with $3\mid N$ forces $X$ to have a prime whose exponent is not divisible by five. This conclusion uses the factor $X$ selected by the two-isogeny at the original endpoint.
+
+To see the exact role of three, write the abscissa of $NG$ on the scaled equation $y^2=x^3+243x$ as $9x(NG)=A^2/(B_N^*)^2$ in lowest terms. The factorization uses $t=v_3(A)\in\{0,1\}$ and $j=5-4t$. On $y^2=x^3+3x$, $G$ has order three on the nonsingular part of the reduction at three. The point $3G$ has abscissa $121/9$ and formal depth one. For odd $N$ divisible by three, the formal logarithm gives $v_3(B_N)=v_3(N)$ in the unscaled denominator. The original half has $B_N^*=b^p$ prime to three, so $v_3(N)=1$, $t=0$ and $j=5$. For $3\nmid N$, reduction to $G$ or $-G$ gives unit abscissa, $t=1$ and $j=1$.
+
+If $X=W^5$ and $3\mid N$, the original fixed-point equation then reads
+$$
+ (Y^p)^4+2z^2=(3W^{4p})^5 .
+$$
+This is a primitive nonzero integral solution, since $(z,6XY)=1$, $(X,Y)=1$ and $3\nmid Y$. The unique primitive nonzero solution at exponent five in absolute values has first entry $1$, whereas $Y>1$. The theorem therefore excludes the half. [Bennett, Ellenberg and Ng, Theorem 1, equation (2), author version p. 1](https://people.math.wisc.edu/~ellenberg/BeElNgdraftFINAL.pdf#page=1)
+
+For a test on the given curve, put $S=u^2-v^2$. If $3\nmid v_3(S)$, or $3\nmid v_p(S)$, or $v_p(S)<6$, the actual first-layer conditions force $3\mid N$ for every half. Indeed the complementary branch in the three-form parametrization gives $3\mid v_3(S)$, $3\mid v_p(S)$ and $v_p(S)\ge6$. Here the branch label in the three-form parametrization is separate from $j$ above. Consequently $b$ a fifth power excludes $P_-/2$ under any one of the three tests, since the coprime factors $X,Y$ are then fifth powers. Exchange $a,b$ for $P_+/2$. If both roots are fifth powers and one test holds, both halves are excluded at arbitrary endpoint size and support. At $v_2(S)\ge8$ their two distinct unramified classes give $4\mid h(F_C)$ when $F_C$ is the actual cubic field. If the comparison two-division fields match and $v_2(S)\ge9$, they give two independent elements of the two-Selmer group of the comparison curve. This application uses the nonzero product class of R2095. [Three-form parametrization and residual-prime branch](2026-12-08-the-three-quadratic-forms-at-an-original-half-point.md)
