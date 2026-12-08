@@ -1,0 +1,159 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "scope": "Actual narrow C2 three-coefficient fields, fixed R596 metric, complex acoustic feet",
+  "inputs": {
+    "sha256": {
+      "nodes.npy": "83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff",
+      "material-jets.npy": "3bf17c01170b5e8dd2cecebb0db7086595312b7a2c5c74a02f15d8f3bab13eab",
+      "physical-jets.npy": "9e0e3e01fe52e5ea8d6403040815a6c68ce60bbd724a368ef6a397f56283c40d",
+      "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+      "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+      "metric.json": "6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e",
+      "short-collars.json": "a9a5f8ee09c96e27855ca958a4aa9c6964c1c0cd44e295f33756225945d15d5c"
+    },
+    "actualTrialRun": 48044857846,
+    "actualTrialArtifact": 16158474961,
+    "originalTraceRun": 48018531793,
+    "baseRun": 47949691154,
+    "baseArtifact": 16116823595
+  },
+  "consumerSHA256": "414e44af77db425b841380e55aada0f9fe3f499487b2e5200fa90586a6d69164",
+  "helperSHA256": "2e0561040d8756b0a58e5e21088c2cf65488f3a9da049c8c926b3ccf8441785c",
+  "coefficientHypothesis": "sum |a_i|<=1; includes the whole nonnegative Bernstein interval",
+  "materialStripUsed": ".00225",
+  "candidateReferenceStrip": ".00067",
+  "baseReferenceStrip": ".0024",
+  "commonSouthStrip": ".00059",
+  "baseCauchyLoss": ".00173",
+  "maximumActualThetaStrip": 0.0008754647017458856,
+  "sevenJetGateAt00225": 2.1269127007607055e-8,
+  "baseGradientBounds": [
+    3.42,
+    1.17
+  ],
+  "baseMultiplier": [
+    1.9846723108378512,
+    1.9846723108514848
+  ],
+  "partialReadoutWeight": [
+    1.9872218171891145,
+    1.9872218171893268
+  ],
+  "northReadoutWeight": [
+    4.840219083609692,
+    4.840219083610484
+  ],
+  "wideNorthReadoutWeight": [
+    6.894547569886916,
+    6.894547569888044
+  ],
+  "segmentReferenceBound": [
+    0.0006072306719780884,
+    0.0006072306719782239
+  ],
+  "wholeTime": [
+    1.5595021167151488,
+    1.559502116732935
+  ],
+  "linearNorthBody": [
+    8.196082430312156e-12,
+    8.19315584200471e-12,
+    8.208489901413101e-12
+  ],
+  "linearNorthBoundary": [
+    7.926197509527748e-12,
+    7.931212589758333e-12,
+    7.936680308590885e-12
+  ],
+  "derivativeNorthBody": [
+    1.456120433598608e-7,
+    1.4564585832296437e-7,
+    1.4577357810240334e-7
+  ],
+  "derivativeNorthBoundary": [
+    5.949205710322219e-8,
+    5.953346871148798e-8,
+    5.95776379325012e-8
+  ],
+  "linearNorthValue": [
+    1.612227993983996e-11,
+    1.6124368431763102e-11,
+    1.6145170210004043e-11
+  ],
+  "linearNorthAngularDerivative": [
+    2.051041004630837e-7,
+    2.0517932703445307e-7,
+    2.0535121603490526e-7
+  ],
+  "linearPartialValue": [
+    3.173549488376063e-11,
+    3.173810218317624e-11,
+    3.174857160851112e-11
+  ],
+  "completePartialDisplacement": [
+    3.173610166045068e-11,
+    3.173870901702197e-11,
+    3.1749178510017856e-11
+  ],
+  "completeNorthRemainder": [
+    [
+      2.111248971256175e-15,
+      2.1114486699166985e-15,
+      2.1116871445791927e-15
+    ],
+    [
+      2.1114486699166985e-15,
+      2.111648397254901e-15,
+      2.1118869042439875e-15
+    ],
+    [
+      2.1116871445791927e-15,
+      2.1118869042439875e-15,
+      2.11212544991609e-15
+    ]
+  ],
+  "signedMeanCycleRemainder": [
+    [
+      6.720314197462101e-16,
+      6.720949858041125e-16,
+      6.721708946467887e-16
+    ],
+    [
+      6.720949858041125e-16,
+      6.7215856099040355e-16,
+      6.722344801229537e-16
+    ],
+    [
+      6.721708946467887e-16,
+      6.722344801229537e-16,
+      6.723104115686902e-16
+    ]
+  ],
+  "wholeFamilyFirst": 1.6145170210004043e-11,
+  "wholeFamilyQuadratic": 2.11212544991609e-15,
+  "wholeFamilyPerFoot": 1.6147282335454075e-11,
+  "coverageSHA256": "dc51570ec19b223acae96d1a742064ef9bd65eacffeb67c8da35d7225ce0c1cc",
+  "interpolationSHA256": "0bb45f7d2775330d5065ce2d76798253e717dc14d60cc86b07abede0fe9b1362",
+  "mathematicalGates": [
+    "exact density inverse chart for the full base field",
+    "analytic a_N on curvature width .010 and h_A on .00401975552",
+    "coefficient Cauchy bounds use the larger base chart",
+    "three-lines convex upper envelope for each actual material jet",
+    "both actual turning endpoints retained, partial endpoint takes its full maximum",
+    "only Hss omitted from the acoustic seven-jet gate; the field remains C2"
+  ],
+  "exclusions": [
+    "unknown low y and its actual source are not included",
+    "metric variation, moving roots, and the control correction are separate",
+    "no signed cancellation or vanishing of the linear functional asserted",
+    "no actual new alpha lock, complete Cauchy retraction, nonlinear zero, or uniform full inverse"
+  ],
+  "calculation": {
+    "run": 48046915509,
+    "job": 147410336327,
+    "artifact": 16160864199,
+    "artifactName": "r606-complex-narrow-feet",
+    "archiveSHA256": "35c6f4424d85d0e633ea9809e42574de468f1e39cec9cc47565f191450ca2a07"
+  },
+  "scopeClarification": "The exact endpoint-adapted labels remove both boundary terms on the actual perturbed trajectories; their remaining per-foot first term is bounded by the body entry. All unknown-low and metric increments remain separate."
+}
