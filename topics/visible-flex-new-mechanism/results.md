@@ -60,3 +60,5 @@
 
 
 - [恢复合格方向后实际接受第35完整径规球](notes/2026-12-08-the-retained-qualified-direction-produces-the-complete-thirty-fifth-sphere.md)：48009881029，0旧锥/PDE，首个实际系数.2970646通过，完整log.23696564/Gram.26739757、16389/10952站；后继在真实新父上继续，完整共同g仍未完成。
+
+- [两个球心半步保留第13真实C²径规场](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：48004592315，log.16667455→.15735169、Gram.17040716，D9.42603655/r.94360366，17678站/792足；整步原门拒、半步全部真实门过，共同g仍未完成。

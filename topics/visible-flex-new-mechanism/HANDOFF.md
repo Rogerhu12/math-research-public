@@ -14,7 +14,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：35径规、20全局、13真硬软、25几何＋11径规盘
+## A root：35径规、20全局、13真硬软、25几何＋13径规盘
 
 完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，旧Q诊断和全局目标分账。逐项源/工件/拒步详情见[本次压缩前H](notes/2026-12-08-handoff-after-the-nineteenth-waist-and-eleventh-C2-field.md)及各回执。
 
@@ -24,7 +24,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [13真硬软](notes/2026-12-08-twenty-eight-directed-focal-sites-retain-the-thirteenth-sphere-with-six-true-hard-controls.md)：**48005619472/J147271007376**，12父2锥/7真H全返，reserved不合格保pilot；28站Arb160全证，α1/4接受，两J **.4417627325/.4518896476**，D9.459293072273393/r.9469293072273394、13268/11242站。真实六硬参数在回执，H64/33；半步内球微违2.1857e−6仍拒。父art **16143948319/276630616B/e72229f36490f829612e0558feadcdf4ede20dbc2f9b85a4d498382d3a5191ca**，原hard-offset全场/参数/loads名。旧Q log.789332/Gram1.201926未改善。只续13、原单步84b33a25/helper f898630b，新 **48008231630**（触e274d447）已起，接续10b6aee3/子源84b33a25，最多5个紧邻真步；physical10/joint26/global13分账。
 
-[25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑；87ea4bb8已备两真闭腰＋所有移动足，等此run实际末场才接，不重11。完整共g/连续管仍欠。
+[25几何＋13径规真C²盘](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：**48004592315/J147267650932** 两个真半步，log **.1573516872/Gram.1704071587**，D **9.426036554585377/r.9436036554585377**，17678工作站/792保留双足；212482全站原有限门均过。唯一新父art **16147511536/31396717B/90e3039c594f56462465a671a27bdb40600f75f15e173f5019178ee534e5af24**，参数/全场为finite-ball-center-reserves-and[-their]-common-radial-metric名，13个rawcones全留。主05f76b77/几何85eafef9/helper fde0a96a；只续此13，87ea4bb8两真闭腰＋全部移动足已备，原11不重跑。完整径规/连续裸管仍欠；圆座、宏标与装片已有迁移命题。
 
 ## B global：全软区的两项完整 Green 误差
 

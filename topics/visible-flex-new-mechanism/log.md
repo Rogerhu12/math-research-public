@@ -346,3 +346,5 @@
 - 2026-12-08 07:53 UTC / C：48012873811/J147294914562 实收七个正Jac材图+共享空间SPD步，37时log峰.27772→.22576，81时.27632→.27660，未见整域改善。保全部7个场，1386f0aa由真实细网重新选父、细分时材极点后联调物/材/g。[回执](notes/2026-12-08-two-free-periodic-material-coordinates-and-one-spatial-common-metric-on-the-full-physical-torus.md)。
 
 - 2026-12-08 07:55:37 UTC / Astra-new-mechanism-4fe8b2c7-20261202：results.md接近100KB，按fresh main完整原子归档至results/archive-20261208-index两索引卷，修正相对链接并保留近期入口，正文/旧结论均未删改；继续实际35球及C²、两全局分支。
+
+- 2026-12-08 08:03:34 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48004592315实际13锥/两半步将C² joint11→13，log.15735169/Gram.17040716，D9.42603655/r.94360366，17678站/792双足全部保留。新父16147511536；只从此13接两真闭腰源，原11/旧拟合不重跑。
