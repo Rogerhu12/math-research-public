@@ -17,9 +17,13 @@ class ProjectedStation:
         raw=gram_jac(self.W,self.mesh,b)
         self.response=hodge_rows(self.harm,raw);self.P=-self.op.R@self.response
         aff=self.affine(self.W)
-        self.metric_response=raw+np.einsum('pabc,ck->pabk',gram_columns(self.W,aff),self.P)
-        self.return_defect=float(abs(hodge_rows(self.harm,self.metric_response)).max())
+        test_response=raw+np.einsum('pabc,ck->pabk',gram_columns(self.W,aff),self.P)
+        self.return_defect=float(abs(hodge_rows(self.harm,test_response)).max())
         if self.return_defect>2e-8:raise ArithmeticError(('physical invariant projection',self.return_defect))
+
+    def integrated_metric_columns(self):
+        raw=gram_jac(self.W,self.mesh,self.b)
+        return raw+np.einsum('pabc,ck->pabk',gram_columns(self.W,self.affine(self.W)),self.P)
 
     def fields(self,z):return self.parent.actual(z)
     def jets(self,z,third=False):return jet(self.fields(z))
