@@ -67,6 +67,36 @@ jobs:
               with (root/name).open('xb') as target:
                   target.write(data)
               print(name, size, oid)
+      - name: Preload exact bounded audit source objects in one fetch
+        shell: python
+        run: |
+          import os, pathlib, re, subprocess
+          repo = str(pathlib.Path(os.environ['RUNNER_TEMP'])/'admin6-repo')
+          snap = 'd7678d9a947e61a9208d8de740e89cc00ab03f8b'
+          listing = subprocess.check_output(['git','-C',repo,'ls-tree','-rlz',snap,'--','topics/visible-flex-larger-amplitude/','.github/workflows'])
+          identities = {}
+          count = 0
+          for row in listing.split(b'\0'):
+              if not row:
+                  continue
+              match = re.fullmatch(rb'\d+\s+blob\s+([a-f0-9]{40})\s+(\d+)\t([\s\S]*)',row)
+              assert match, 'Unexpected source metadata'
+              oid, raw_size, name = match.groups()
+              size = int(raw_size)
+              if size < 100000 and re.search(rb'\.(?:js|mjs|cjs|py|sh|yml|yaml)        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs"
+,name):
+                  count += 1
+                  identities[oid] = size
+          request = b'\n'.join(sorted(identities))+b'\n'
+          command = ['git','-C',repo,'-c','fetch.negotiationAlgorithm=noop','fetch','origin','--no-tags','--no-write-fetch-head','--recurse-submodules=no','--filter=blob:none','--stdin']
+          result = subprocess.run(command,input=request,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+          if result.returncode:
+              print(result.stderr.decode(errors='replace')[-4000:])
+              raise SystemExit(result.returncode)
+          print('Exact audit preload',count,'paths',len(identities),'objects',sum(identities.values()),'bytes')
       - name: Complete fourteen-schema restoration and bounded consumer-source audit
         shell: bash
         run: |
