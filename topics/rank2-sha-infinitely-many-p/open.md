@@ -253,8 +253,17 @@ $$
 $$
 在 $\bar P$ 处，对数除以 $p$ 后计深度；在 $P$ 处，Teichmüller 特征的对数整格由 $\rho$ 生成，其中 $\rho^{p-1}=-\psi_E(P)$。这两个归一反映的是不同的局部群。无穷多个不同 $p$ 违反其中任一不等式，就可在这条固定曲线上达到目标。[原两单位的固定 Brauer 目标](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。
 
-R1358 与 R1360 的完整源稿把 $d_{\rm et}$ 的前三位化为同一椭圆曲线上固定旧挠点的留数，导数阶仍随 $p$ 变化。R1361 证明 $d_{\rm ram}=v_p(H_P(0))$，其中 $H_P$ 是 Coates–Liang–Sujatha 的原单素位整幂级数；其通常 Selmer 中心是参数 $p$。这给出了与经典临界值的精度比较，也解释了分歧端的一位额外整除。三项均为已审、待正式登记的源稿。目前没有证明指数在无穷素数上越过上述阈值。[R1358 三项公式](notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)、[R1360 旧点留数](notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)、[R1361 分歧端完整比较](notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
+R1358 与 R1360 的完整源稿把 $d_{\rm et}$ 的前三位化为同一椭圆曲线上固定旧挠点的留数，导数阶仍随 $p$ 变化。R1361 证明 $d_{\rm ram}=v_p(H_P(0))$，其中 $H_P$ 是 Coates–Liang–Sujatha 的原单素位整幂级数；其通常 Selmer 中心是参数 $p$。这给出了与经典临界值的精度比较，也解释了分歧端的一位额外整除。三项均已正式登记。目前没有证明指数在无穷素数上越过上述阈值。[R1358 三项公式](notes/2026-12-08-the-three-integral-ordinary-norm-terms-in-the-gaussian-finite-weight-unit.md)、[R1360 旧点留数](notes/2026-12-08-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)、[R1361 分歧端完整比较](notes/2026-12-08-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
 
 对 $y^2=x^3-648,-200$ 这一固定族，原交叉旧向量为零，二阶测试只剩一项混合矩，三阶仍给至少一条曲线的充分条件。需证明同一旧投影下的完整矩在无穷个研究素数处非零。第二高斯诱导域的原环面函数已证非零；当通常 Selmer 维数为二，其原类在该反圆分变量下为正偶阶，这一方向的一阶导数已经消失。[R1352 两个 CM 域](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)、[R1355 混合二阶矩](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)、[R1356 偶阶与严格直线](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
 
 R1357、R1359 两份源稿已由根代理通读，正在独立复核。两次 Cartier 运算把原混合读数送回同一新形式的标量。在两个权一延拓上，三个较低位置为零，原矩只在两个扩张变量同时出现的位置。固定七处两类项分别给 $-5m/7$ 与 $5m/7$，其和抵消。两个扩张分别不能提升，尚不足以断定原标量 $m$ 非零。[R1357 两次 Cartier](notes/2026-12-08-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)、[R1359 两个权一延拓](notes/2026-12-08-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md)。
+
+## K. 固定秩二曲线的一列临界值（R1362–R1372）
+
+取 $D:y^2=x^3-648$，$R_0:y^2=x^3+5625$，以及充分大的素数 $p\equiv11,17\pmod {24}$。令 $H_C(n)$ 为 R1371 在固定 CM 周期与完整旧特征下定义的双 Eisenstein–Kronecker 对角系数，含 $(n!)^2$。固定辅助素数 7 已给出两条特征零中心值在所有充分大 $n\equiv0\pmod6$ 非零。研究素数自身还满足下列精确等式，其中 $\widetilde a_p^*$ 是首环面矩的完整整代表：
+\[
+ v_p H_{R_0}(p+1)=0,\qquad
+ v_p H_D(p+1)=2+2v_p(\widetilde a_p^*).
+\]
+因此 $v_p H_D(p+1)=2$ 就给 $D$ 的整个通常 $\Sha[p^\infty]$ 有限。若这个通常主部无限，必有 $p^4\mid H_D(p+1)$。因 $v_p((p+1)!)=1$，问题已缩为能否对无穷多个这样的 $p$ 证明固定对角序列 $H_D(p+1)/((p+1)!)^2$ 为 $p$-单位。固定辅助素数上的非零只保证这些估值有限。[完整旧谱核](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)、[两条整环面周期及首商](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)、[双槽约化](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)、[原矩的精确估值](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。
