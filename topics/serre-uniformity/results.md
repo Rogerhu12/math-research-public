@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2118-the-full-two-and-three-power-comparisons-at-original-poles**（已证明）：[完整证明](results/R2118-the-full-two-and-three-power-comparisons-at-original-poles.md)。已证6外半稳定原族的同一CM比较升至N=M0·2^b2·3^b3，b2/b3为全体真实极点阶的最小赋值；完整8四次域/116新六次域和原小Frob整数迹逐层杀首次差。M二进b2≤3、I三进b3≤2，原分母16或27次幂全排p>37。原split pole π≡真实Tate号 modN且q≥(N−1)^2，inert pole N|q+1。尚未排任意分母/任意U,R。
+
 - **R2118-one-CM-curve-at-every-pole-depth-outside-two-and-three**（已证明）：[完整证明](results/R2118-one-CM-curve-at-every-pole-depth-outside-two-and-three.md)。已证U=R=1的原全族（一次二扭在6外半稳定）每个真p>37满足h_p=min_q v_p(−v_qJ)，并由同一14类有理CM曲线实现全部M0；5/7/11真迹锁定I/M/−2且有限j余类仅29/385；完整256/2304谱与9/62数域核验给平方分母同2M0于M、立方同3M0于I，六次幂分母全排。任意极点支撑/高度/深度均允许，未推广到任意U/R。
 
 - **R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。**R2118补充：五个同CM域的全部二次幂层与奇类数**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。对d=11,19,43,67,163的原同一E[2P]≅A[2P]余支，若每个真极点阶被2^b整除，则同一E[2^bP]≅A[2^bP]。固定S₃二挠分裂域W的普通类数为奇数；原2处有完整晶体格比较，逐层首差在M₂中为边界。Rouse–Zureick-Brown的Xns⁺(16)两非CM点pole阶16排b≥4（含整J），故剩余最浅v₂仅1/2/3。五个CM模型、三次域整基和全Minkowski范围的范数已精确认证；M支与一般大D/U仍留。

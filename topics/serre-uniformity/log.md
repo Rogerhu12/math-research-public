@@ -253,3 +253,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证U=R=1的原全族（一次二扭在6外半稳定）每个真p>37满足h_p=min_q v_p(−v_qJ)，并由同一14类有理CM曲线实现全部M0；5/7/11真迹锁定I/M/−2且有限j余类仅29/385；完整256/2304谱与9/62数域核验给平方分母同2M0于M、立方同3M0于I，六次幂分母全排。任意极点支撑/高度/深度均允许，未推广到任意U/R。
 核验：根完整审原25350字符及新增256/2304全部谱、5/7/11真迹、9 cubic/62 quartic符号；JR1999§1.2与2014分类原页直接核验，明确既有GP证书而不声称新执行。
 实际pull回执：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-the-full-two-and-three-power-comparisons-at-original-poles.md完整证明及五表同步。
+已证6外半稳定原族的同一CM比较升至N=M0·2^b2·3^b3，b2/b3为全体真实极点阶的最小赋值；完整8四次域/116新六次域和原小Frob整数迹逐层杀首次差。M二进b2≤3、I三进b3≤2，原分母16或27次幂全排p>37。原split pole π≡真实Tate号 modN且q≥(N−1)^2，inert pole N|q+1。尚未排任意分母/任意U,R。
+核验：根完整审全两三幂首差证明；从Jones–Roberts原始116项系数独立执行精确V8筛选和7/11分解证书，primary §3.4/Proposition3.1完整性与16/27排除原文已核。
+实际pull回执：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
