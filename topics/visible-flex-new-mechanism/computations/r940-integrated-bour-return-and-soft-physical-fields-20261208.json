@@ -1,34 +1,14 @@
 {
-  "entry": "harm_world.py",
+  "entry": "certify.py",
   "programs": {
-    "world.py": [
-      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
-      "c22b34df8cacfe335de954920107c309725ff164"
-    ],
-    "sections.py": [
-      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
-      "103cae30a951221b1ed11b45616527655d72bcf6"
-    ],
-    "free_spine.py": [
-      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
-      "16d31a17932df2737534fdad5bcd174b442d17af"
-    ],
-    "harm_world.py": [
-      "scripts/r940_compute_the_actual_two_periods_complete_hard_ring_and_registered_area_responses_of_a_whole_moving_bour_torus.py",
-      "7d0da55fbb0e8192d518c8f5d21d82bd608c5496"
-    ],
-    "period_base.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py",
-      "6b5d1b4d449457627d716e263481f4d1e70d049f"
-    ],
-    "exact_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
-      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
+    "certify.py": [
+      "scripts/r940_certify_the_entire_balanced_bour_graph_endpoint_diameters_and_displacements_with_two_exact_rigid_orientations.py",
+      "c66f024913efce3a24d3d0f55437db2b45e6a6eb"
     ]
   },
+  "subject": "Certify the real signed generator at all pitches and the registered endpoint witnesses and diameters of the actual balanced graph with Arb and exact rational Davenport eigenvalue upper bounds.",
   "previous": [
     16145530638,
     "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
-  ],
-  "subject": "Use the actual radius-passing seven-phase world fields. Differentiate both periods, total area, twelve registered hard-circle rows and twelve full area moments before accepting actual focal and ball constraints."
+  ]
 }
