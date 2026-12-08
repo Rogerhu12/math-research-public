@@ -347,3 +347,5 @@
 2026-12-08 10:07:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1401。把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 10:07:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1401 正文 62bac65f8c8a909f38ef2a9e92e767f762655c62；六核与原单元范数的完整证明已在同号结果 67b800a3be4be3ff87510273fb465778b6e27ef6 合并，blob 5e6979b48b10d22771e0ba509399ed52c8118249。保留原分子、参考与两种父点，原通常主部的无穷素数量词仍开。[R1401 正文与同号补篇](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)、[有限代数恒等式的执行凭据](notes/2026-12-08-actions-certificate-for-the-two-complete-old-theta-polynomials.md)。
