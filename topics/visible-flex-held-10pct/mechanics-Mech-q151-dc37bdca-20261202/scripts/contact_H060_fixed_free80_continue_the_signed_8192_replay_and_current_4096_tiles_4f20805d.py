@@ -138,7 +138,7 @@ def run(a):
                   old['job'] == prior['job'], 'Different continued outer producer')
         return prev
 
-    def after(state,m,identity,high):
+    def record_verified_primary(state,m,identity,high):
         # Reached only after the unmodified four-part original check returns.
         check(high.traversals == 0 and native.digest(a.out/OUTER) == digest(
               (json.dumps(rec,separators=(',',':'),allow_nan=False)+'\n').encode()),
@@ -156,8 +156,8 @@ def run(a):
     body = body.replace(diagnostic.CALL,
         '                replay_anchors=warm(folder,proof,seed,origin,contract,high,ctrl,x,d,g,m,q,identity,raw)\n'
         + diagnostic.CALL)
-    body = body.replace(diagnostic.CHECK,diagnostic.CHECK+'            after(state,m,identity,high)\n')
-    scope = dict(native.run.__globals__,HERE=HERE,restore=restore,warm=warm,after=after)
+    body = body.replace(diagnostic.CHECK,diagnostic.CHECK+'            record_verified_primary(state,m,identity,high)\n')
+    scope = dict(native.run.__globals__,HERE=HERE,restore=restore,warm=warm,record_verified_primary=record_verified_primary)
     exec(compile(body,str(HERE)+'::registered_single_field','exec'),scope)
     return scope['run'](a)
 

@@ -263,3 +263,20 @@ H2 job147211778259实读23077 B/`87a9499d2810afe547e4ba1042a74097b8755c7349be630
 151个已完成receive程序合1,165,525 B改为固定458位置记录；指针、新表、恢复器、审查记录合161,877 B，净回收1,003,648 B。全部151件在隔离Git检出逐字恢复成功，第二次幂等，外来修改拒覆盖；0程序执行、0重算。排除所有实际incoming、604及现行load-bound入口。旧43项catalog恢复器、活动phase-summary原件和科学JSON/CSV/PNG不变。[独立位置表](parameters/completed_reception_program_locations_4f20805d.json) · [审查](notes/completed_reception_program_location_audit_459_4f20805d.json)
 
 05:04终端再次断开，当前完整172文件已保留于工具内存；改用仍可用的已授权GitHub小文本发布，按最新main构造提交、非强制条件更新并逐文件读回。PAT REST另一次实测remaining=0、reset05:25:53 UTC，暂停该入口；App已成功读取H8原ZIP的文件引用，尚因终端断开未落盘，不能把它当本地验证完成。
+
+
+## 460：真实停点恢复、独立优化阶段与两个邻角续算
+
+459已由小文本条件更新成功发布为faa2c34aeb677c73e2f04f2aa4a4b2d7f92d6a47，172件逐一读回匹配；首次条件更新遇瞬态错误后重新读取main并以新父提交发布，没有强推。run47991702953的H6 job147225323544在数值步退出，两邻角纯读job147225323510成功，二者小回执与数组归档均保存。
+
+H6真实stop为TypeError: 'str' object is not callable，2769 B/SHA256 a0a7fa818a38e4615d68fea777e65d3a231fc2a8aa940ebefc3ab714ed3135ac。按照实际trace和已签编译体定位，post第104行调用after位于warm、原ctrl.read和原四条件之后；外层native.run已把after绑定为用于原源码替换的字符串。459未写验证通过回执，也未增加独立材料块。460只将四处回调名改为record_verified_primary；8298 B/SHA256 62d2436ff3eee7166d261ccaffd5fb4e999f8324b5fd3a7a413eaab5eb7e8617，反向更名精确命中旧8226 B/45781cc4…原件。计划、完整CLI、原434场、3040/4436游标、原四检查及2%门不变；纯读模板只改producer SHA。作用域核对不是修后物理成功证据。
+
+H2从实际441的六步场建立新的paired_295_scaled_gradient_epoch；旧i6的direction、choice、points和10/2218 work逐字保留并标abandoned_unfinished。原search的13组分别编号80–92，旧64–76不动，避免共享材料目录同名覆盖；纯读对旧／新真实namespace分别解释组号与accepted决策。方向委托原diagonal(matrix,g,2.)，原last-four割线、两弹簧、成对材料功、Armijo和驻定条件均沿用。
+
+H8从实际441的十七步场建立held_scaled_gradient_search_since_accepted_17；原accepted、17步s/y、原i17完整日志、2168/2218当前材料游标与较早2060/2218游标均保存。方向从原395 Search.choose提取既有缩放梯度分支，实际实例的目录和来源独立登记，core407物理过程沿用。原内层标记与真实外层script/request/job分列，futurepure模板不预填未知归档。两个新入口均须在实际旧ZIP恢复及新材料计算后才报告进展；H2完整Python运行尚未进行，H8原方向片段编译曾通过，完整安装尚待实际作业。
+
+459两邻角实读固定02e32821bd4a9cacbdf6532d9e0ec39647c2122e：265实际16520 B/746885b6460ba812ba2dd723f405d77fe88729a4d2afcd01ade9f1d7c7693b68；275实际16661 B/03c6499f701c5afc670e6a7b042b421ffcde0f2db2c7f6edbe6503bab5ee9506。两者已跨入新场，r=.8484678188047247／1.7874642390567463，均未驻。265新五候选2592/4436、余1844；275新五候选544/4436、余3892。当前x/d、能量、力矩、指力、方向及材料游标签名完整记录在[小汇总](results/source_receipts/actual_459_replay_stop_and_current_two_neighbour_fields_4f20805d.json)。460保持原411 worker和两个物理参数，只将实际459 restore路径/SHA传给原--resume，不重算已接受状态。
+
+05:19工具存储也被重置，05:04起终端仍不可用；已发布459和335检查点逐字复核后恢复helper、文档和实际回执。H2/H8源码从完整原稿重建到不可变审阅提交，再由root逐件核bytes/SHA；修正旧i6文件碰撞的初稿未上main。05:29 GitHub API已恢复，继续通过授权小文本入口发布，终端恢复后接回原生git。
+
+R145在Actions run47761635857/attempt38/job147235393373实际双pull于05:36:12.227286／05:36:17.923826 UTC完成；公开根、课题README和私库根均未变。[原收执](results/runs/47761635857/extension-38-rules-refresh/output/rules.json)1548 B/52ff5424954edde270d0180e04a2b618fb82597fd102d43f287c5bfa9d4e3fd7；run.json1701 B/ba7051d975b54bd406ea050502863ea45f30dc11df0cd0e240979c134c77064f签明原规则脚本b815923d…。下次双pull计划06:10，最晚06:36:12 UTC。05:38四个原数值作业448/452/456/457仍在运行，不重复派发。

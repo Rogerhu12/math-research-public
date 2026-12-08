@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+  "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.json",
+    "--plan-sha256",
+    "a1caf954dcfdba440a491763d766da5abe2f528d8f1275ef73bad097fdba2f51",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
