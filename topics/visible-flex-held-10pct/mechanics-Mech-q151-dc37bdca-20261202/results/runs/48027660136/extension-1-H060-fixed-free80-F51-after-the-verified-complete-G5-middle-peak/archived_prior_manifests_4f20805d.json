@@ -1,0 +1,8 @@
+{
+  "source_commit": "fc01b534fd06cea3a7707c58b66cd0e07d9bdf01",
+  "retained_current_manifest": "results/runs/48027660136/extension-1-H060-fixed-free80-F51-after-the-verified-complete-G5-middle-peak/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199557187,
+  "registry_sha256": "600c1f8badcecc11b3ddbc462388bdd5e37af54b94ca73e0232a7d164cca0606"
+}
