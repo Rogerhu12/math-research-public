@@ -1,5 +1,5 @@
 {
-  "entry": "constant_radius.py",
+  "entry": "weights_and_clearance.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -32,7 +32,11 @@
     "constant_radius.py": [
       "scripts/r940_choose_one_shared_bour_metric_and_one_return_radius_by_full_spine_length_and_genuine_physical_clearance_through_the_pitch_interval.py",
       "027743191f0b0eeb6fee983abc533258cc8bfefa"
+    ],
+    "weights_and_clearance.py": [
+      "scripts/r940_hold_the_true_two_orientation_movement_witnesses_and_strict_physical_clearance_in_the_shared_bour_length_design.py",
+      "34b49d5c8973de847e8b36392fb5f296b1878bfe"
     ]
   },
-  "subject": "Vary the shared hard generator and cut and a single physical radius, using full centerline length, curvature, paired clearance and movement. Rebuild the real finite-width torus at seventeen held pitches and price each physical area and meridian."
+  "subject": "Use the two actual signed weighted world displacement witnesses for every proposed shared hard-metric change, reject any preliminary or independent tube deficit, and measure the complete closed shape at seventeen pitches."
 }
