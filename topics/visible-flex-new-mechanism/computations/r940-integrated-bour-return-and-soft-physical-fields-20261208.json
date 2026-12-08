@@ -1,5 +1,5 @@
 {
-  "entry": "newton_shapes.py",
+  "entry": "time_coupled.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -181,24 +181,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_deform_the_actual_closed_torus_in_twenty_three_ambient_quadratic_directions_while_preserving_the_two_marked_periods_and_equal_area.py",
       "08d80a57a547e9929cc06012ac089e12b6af8fdd"
     ],
-    "directed_hodge.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
-    ],
-    "continuum_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_harmonic_shape_response_on_entire_time_intervals_using_two_divergence_free_flux_trials_on_the_complete_closed_torus.py",
-      "bba288b60ddce83085c24e05e634b9869c6a6756"
-    ],
-    "newton_shapes.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_true_affine_newton_balls_for_identical_harmonic_periods_on_the_retained_full_quadratic_physical_tori.py",
-      "d8944152e6826f0423fc41a4006e9e9f28de872c"
+    "time_coupled.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_entire_interpolated_quadratic_torus_with_one_time_coupled_physical_program_for_both_periods_and_reach.py",
+      "be64e29c136cb0f089bfe8a7e2b482bf022bb8fa"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Start the genuine nonlinear common-period enclosures with the current serialization-only fix of the shape source",
+  "subject": "Repair the newly discovered interpolated focal and period peaks through one coupled physical-time epigraph",
   "additional_previous": [
     [
       16165639229,
@@ -215,6 +207,10 @@
     [
       16172614040,
       "82cb94a91039a6b60348e362cda387fd4d66bbf3ad3098ec3ede3acaedef89da"
+    ],
+    [
+      16174857038,
+      "20bb434b837e099eb490beaf73c2bc941960a3380e2361dac25ff11dc204818a"
     ]
   ],
   "restore_members": [
@@ -224,6 +220,7 @@
     "static-positive-tensor-in-the-forward-area-shear-chart.bin",
     "complete-shape-first-offset-affinities.npz",
     "complete-geometry-first-period-and-area-physical-stations.json",
-    "ambient-quadratic-physical-torus-and-periods.npz"
+    "ambient-quadratic-physical-torus-and-periods.npz",
+    "complete-quadratic-torus-held-audit.json"
   ]
 }
