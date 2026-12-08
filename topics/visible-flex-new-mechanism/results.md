@@ -519,3 +519,5 @@
 - [严格初径及整环响应回执](results/R940-the-complete-initial-bour-torus-diameter-is-below-2p6701439-and-interior-phases-retain-a-measured-focal-margin.md)。16384角胞/871179对给整物初径<2.6701439；128新螺距及15新整时的rκ实峰.996243。原41×49真两周期/硬圈/密度响应在全几何零接受，终真逆材log1.074875，细网另用真实球/焦活动约束。
 
 - [Both full Green costs fall on the truly released soft sphere](results/R940-a-single-ambient-direction-reduces-both-whole-Green-costs-after-releasing-the-incompatible-lower-layer-and-every-soft-polar-transition.md). On the fine mesh the analytic tube step has $I=1.87993563$, and the larger sampled step has $I=1.84504901$.
+
+- [Seven actual positive torus registrations relative to one varying SPD field](notes/2026-12-08-two-free-periodic-material-coordinates-and-one-spatial-common-metric-on-the-full-physical-torus.md) (48012873811/J147294914562). Finer 81-phase log .276325→.276599. [Joint work with nested time/material extrema](notes/2026-12-08-one-conic-step-for-the-physical-image-the-registered-material-and-the-free-common-tensor-of-the-thick-torus.md) resumes the saved fields.
