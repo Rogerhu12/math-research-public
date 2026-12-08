@@ -119,3 +119,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 在已付同一half多项式定理增补§5：任q≡1mod4、v_q(J−1728)>0，若q<P²（P为真实p^h层）则指定γ_p局部为cube；未分裂例外的各P乘积整除同一Gaussian Frobenius系数|b|≤√q。另v₃(J−1728)≥10且短式v₃A奇或原K₃分裂时，精度(w−6)/2>3/2及真实i半集对称删除3导子。逐项付奇接触范数核、偶接触原2标签Q_q有理导致的2幂小域下降；不重计原j0半多项式基线。
 核验：源e146c76d完整21888中新增7270由root/height全文独立核验；14618旧段逐字相同；P层饱和、真同一b乘积、局部2幂下降与3处严格阈值均核。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md完整证明及五表同步。
+仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。
+核验：root直接核primary 2305.17780 Theorem1.5正文；18199新稿全部差异已读；旧18580完整独审及torsion/DFT核验保留。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

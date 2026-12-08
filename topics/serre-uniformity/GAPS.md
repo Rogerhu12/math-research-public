@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。
+
 **R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。在已付同一half多项式定理增补§5：任q≡1mod4、v_q(J−1728)>0，若q<P²（P为真实p^h层）则指定γ_p局部为cube；未分裂例外的各P乘积整除同一Gaussian Frobenius系数|b|≤√q。另v₃(J−1728)≥10且短式v₃A奇或原K₃分裂时，精度(w−6)/2>3/2及真实i半集对称删除3导子。逐项付奇接触范数核、偶接触原2标签Q_q有理导致的2幂小域下降；不重计原j0半多项式基线。
 
 **R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。同一W_p的三Kummer类在严格小域S=Q(E[2],√p,μ3)恰原负half分点多项式G_-(e_j)/G_-(e_k)，Vélu给p/4幂，逐G_S轨道trace/corestriction付S内等式；镜域χ与原2标签χ差−3p，故全球/3处真类restriction无损。v₃J≥10且短式B非Q₃立方或原K₃=Q₃√−3时，共同good模型depth>3/2、真实2p étale比较及参考CM半集对称迫γ₃为cube。18导子降至2；合已付2处删除给同一普通Hilbert三扩张/Cl(k)检验，未假定γ非零。
