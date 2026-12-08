@@ -418,3 +418,5 @@
 - [新两端有精确等内距的一对宏标](results/R940-the-released-torus-endpoints-have-exactly-equal-intrinsic-marker-distances-and-both-macroscopic-displacements.md)和[释放标位后的完整闭面共同张量实际半步](results/R940-free-torus-endpoint-markers-give-twenty-four-distance-corridors-and-one-genuine-joint-world-and-metric-step.md)。
 
 - [固定环面材图、共形周期及总面积时的精确密度消元](results/R940-the-optimal-free-density-of-a-marked-torus-at-prescribed-conformal-coordinates-periods-and-area-has-three-explicit-bounds.md)。全部时间、全部材料点的最优普通谱误差由一个逐点条件及两个面积条件给出。另[93时的真实紧支撑端部改形](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)同时通过新有限三Gram、双签、焦与弦及四十端模。
+
+- [整体材料图、两个可动三维邻域及同一实际闭环面的公共张量](results/R940-an-invertible-material-map-and-two-freely-moving-physical-markers-reduce-the-actual-torus-common-metric-peak.md)。25时真实联合次步和完整重新配准的独立谱测量均有工件。

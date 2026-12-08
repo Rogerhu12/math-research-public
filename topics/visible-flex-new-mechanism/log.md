@@ -429,3 +429,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 22:33 UTC：固定肩芯的完整比较坐标
 
 [新全域材料层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)及完整目标导数、真实双谱更新已写入；每层以精确dyadic控制核L=Dx+Dy+2M<1，保s≥.97硬区并付全平面C²双射。独立复核同式与全时谱拉回；只接全物理续算48174585887真实返回，不重复已有步骤。#61 App首40322:19:28/末在途22:20:00，根22:32:20唯一探恢复，根README不变；原生双pull于22:23:41/42成功。
+
+## 2026-12-08 22:34 UTC　同一真实二步环面释放端标与材料原点
+
+[实际25时物](results/R940-an-invertible-material-map-and-two-freely-moving-physical-markers-reduce-the-actual-torus-common-metric-peak.md)48173560404/16223668514接受.25实体/材料联合步；48175067489/16223693836在同物完全释放两标后，整时正定目标峰.215172、空间独立.211175、双标弦差/2为2.919366。只从该实际父触发48177594168的全两足/初径/焦/完整张量方向，并对其实体独立启动48177592598的完整两端焦与初径区间证。
