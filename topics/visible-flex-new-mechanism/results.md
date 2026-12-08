@@ -333,3 +333,6 @@
 - [最大星体的真实初径等于 4.82](results/R940-the-two-directed-safe-centers-realize-the-full-4point82-diameter-of-the-maximal-saddle-body.md)。两座许可内球中心确实相距 3.84，完整初体的目标法管须达到 .482。
 - [末端平片与球弧的整片切影互斥](results/R940-the-entire-distal-planar-saddle-and-the-true-spherical-receiver-arc-have-disjoint-visible-ball-directions.md)。真实物料端宽进入有向计算，同一整小圆的两个内部切足也不能同时出现。
 - [最大星体六个完整八分体达到目标外管条件](notes/2026-12-08-six-complete-spatial-octants-of-the-actual-saddle-star-pass-the-required-exterior-normal-cone-bound.md)。另两八分体只余 23 和 9053 个边长 .002 的空间盒，已分别存下真实位置和可能材料边。
+
+- [六个真实极盘新步与累计二十六步完整球](notes/2026-12-07-six-real-polar-steps-retain-a-complete-twenty-six-step-sphere.md)。原47930254220全场Gram峰降至.2815716833023605，保全部实际几何/硬座/两网；[紧凑原生回执](computations/20261207-six-new-polar-steps-and-the-real-twenty-six-step-sphere.json)。
+- [固定可逆物质二阶坐标修复有限焦仿射审计](notes/2026-12-08-a-reversible-material-coordinate-two-jet-repairs-the-finite-focal-affine-audit.md)。保留0锥首次失败；同一试态切向项的消去严格保持两形，完整导出恢复原物质六迹，修后新链保持原门。
