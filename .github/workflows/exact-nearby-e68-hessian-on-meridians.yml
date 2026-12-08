@@ -1,0 +1,60 @@
+name: Apply the signed Hessian densities to both meridian responses
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-hessian-on-meridians.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_hessian_on_low_response.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47998180140
+          github-token: ${{ github.token }}
+          name: common-physical-input
+          path: ${{ runner.temp }}/head
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47926965414
+          github-token: ${{ github.token }}
+          name: material47-corrected-signed-responses
+          path: ${{ runner.temp }}/inputs
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47995968058
+          github-token: ${{ github.token }}
+          pattern: typed-two-meridians-*-47995968058
+          path: ${{ runner.temp }}/densities
+      - env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/science"
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          cd "$RUNNER_TEMP"
+          tar xf head/common.tar -C inputs banks/directional-head.json
+          python science/r508_physical_material_integral/material_terminal_hessian_on_low_response.py --inputs inputs --rows densities
