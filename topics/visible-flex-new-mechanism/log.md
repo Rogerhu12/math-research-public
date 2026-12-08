@@ -272,3 +272,5 @@
 
 2026-12-08 06:22 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47999556487真实18→19，8新H全返/2锥/4试步，reserved未合格仍保独立合格pilot，α1/8全门接受，两J .4122529580/.4217742774、art16140079310。α1/4实际焦过但内界负仍拒，下一矩阵区间证只使用已有精确恒等式，不改变真实门；共同g与全时证仍欠。
 - 06:23 UTC，48001042737两相有向Dirichlet积分0失败，精确杯积把五步物任逐时尺度/连续重标误差压出>.00696536101。3+2实形从其真能量差、双正图/未固定宏材及33期全物理响应继续。
+
+- 2026-12-08 06:35 UTC／B：[八层宽域真步](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md)，48000371940/J147253751428/art16141620326；首47999990459零科学。完整[四原腰曲率分量](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)有向全盒，唯一长度根导数[−2.182,−1.815]，同一整物全时厚度过。[联合可控及其定量限制](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)和[鞍点线性门](results/R940-the-linearized-entire-spherical-density-has-a-characteristic-direction-at-every-free-saddle-point.md)。

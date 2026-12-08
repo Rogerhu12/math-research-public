@@ -18,9 +18,9 @@
 
 共同g先须全空间时间ppm，再固定g/全部几何参数/材料钟/时段精化。原活动片定理只能用于同一实际闭体且补齐全部座/腰/管前提；恒像、离散时态、C¹,¹极限和有限法球均不能完成。
 
-## B global：从已保两真端的完整环带恢复共同度量
+## B global：完成两处真硬端之间的径规
 
-[完整强极物及两网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 保真周期负肩、两精确Enneper盘和同一活动片；从已存物形做八层支撑分布变化，再单独改变极盘外过渡，两网正价均降到10.2418425/10.0228045。完整环带仍需同一径规。若全非局部几何约束均有严格余，[真实双侧局部形变](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)可检验无限维局部极小；尚无可达内点与C²紧性证明。[消去两端的全环算子](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)在[同一物形实测](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)定位腰m2≈.03986。[自由开片一阶全秩](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)给有限边迹的局部可控；需要达到实际目标，同时控制全部软环内面积密度。
+[整环双边测量](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)和[已选宽域后继](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md)区分了腰与极的误差。下一实物收缩[真腰四个不同凸分量](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)，严格全盒仍容原面板，须同时价余环的真两端与内密度。任有限数据可以在[真实物形内联合局部控制](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)，但小片量及高阶条件数远不够证明全g，负K位置的主符号有渐近零方向。
 
 ## C exact：厚环面的完整物理改形
 

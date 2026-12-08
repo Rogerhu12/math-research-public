@@ -28,9 +28,9 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 [有限球心/八次全时法球式](results/R940-a-convex-ball-center-remainder-and-an-eighth-degree-polynomial-control-true-finite-rolling-steps.md) df1d6e6d；真实盘新七维中心余量及选定远足保留源已备，近足/自足仍付原完整检查，只接47991613973实际末场。
 
-## B global：同一厚体的真负肩、强极盘与自由整环
+## B global：整环真通量与内部面积密度
 
-[强极盘、真负肩及面板](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md) 同一C²球的初D<9.314、全程reach>.939。[实际双网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 47996705304/art16140336039：10.3138232/10.0346678→10.2418425/10.0228045，整软环仍欠径规。[真实物形局部极小条件](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)须有几何余；近极小序列的紧性与精确C²达成待证。[双真端通量](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md) 47998864486/art16141120432：腰m2≈.03986，两网归一能.002296/.002274；[自由实形一阶可控](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)涵盖任意有限组非恒边迹。
+[强极、负肩与活动片](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)均在同一厚体。[八层实际宽域变形](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md) 48000371940/art16141620326两网J .0338032/.0335655→.0309389/.0306638，腰m2 .03811/.03792。另[四原腰曲率测度](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)整个参数盒有唯一共长高度，初D<9.34076、全reach>.93456；待评整g。[边迹和内部面积矩](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)仅有限局部满秩，[自由鞍点](results/R940-the-linearized-entire-spherical-density-has-a-characteristic-direction-at-every-free-saddle-point.md)阻止全L²无损逆。
 
 ## C exact：厚环面的完整物理改形
 
