@@ -1,0 +1,58 @@
+{
+  "x": "d37187a27fe69fe24a6a74db6ed866ff0efff1ee123d5bc9a2b74e4ec1718a0b",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "alpha": 1.0,
+  "slope_Nmm": -6.589147813950118e-11,
+  "source_cache": {
+    "relative_path": "trial_0_0/independent/g5t8192/current_source_partial.npz",
+    "tiles": 4436,
+    "x": "d37187a27fe69fe24a6a74db6ed866ff0efff1ee123d5bc9a2b74e4ec1718a0b"
+  },
+  "accepted": false,
+  "field": {
+    "membrane_J": 0.006063466038124992,
+    "bending_J": 0.13948433690408754,
+    "shell_J": 0.14554780294221253,
+    "min_area_ratio": 0.9976494644425509,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.006664576462805478,
+      "middle_max": 0.005377977864361692,
+      "exterior_min": -0.02208011421227965,
+      "exterior_max": 0.008940057488058884,
+      "interior_min": -0.008290803662266422,
+      "interior_max": 0.022224980277399956
+    },
+    "source_rule": "g5t8192",
+    "x_sha256": "d37187a27fe69fe24a6a74db6ed866ff0efff1ee123d5bc9a2b74e4ec1718a0b",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.14567819342749014,
+    "contact_J": 0.00013039048527758933,
+    "finger_J": 0.0,
+    "drive_torque_Nm": 0.12899266329731313,
+    "upper_drive_torque_Nm": 0.12899266329731313,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      8.3326080201425,
+      8.333896887548082
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      2.8167494693192565,
+      2.8293596080728722
+    ],
+    "C_over_C0": -0.5949199082602937,
+    "projected_C_mm": -5.340763206515282,
+    "projected_S_mm": -8.193382935816581,
+    "amplitude_ratio": 1.0894558689662601,
+    "projected_inf": 37.31139194889527,
+    "projected_l2": 73.05091564181866,
+    "constraint_residual": 6.869504964868156e-16,
+    "operator_identity": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+    "upper_pose_min_correlation": 0.9997457308006474,
+    "lower_yaw_correlation": 1.0000566005425358,
+    "proper_pose": true
+  }
+}
