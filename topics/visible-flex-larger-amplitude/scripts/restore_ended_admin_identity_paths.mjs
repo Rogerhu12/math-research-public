@@ -2,9 +2,12 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {verifiedFormattingSync} from './verified_ended_formatting_objects.mjs';
 const key='ended_administrative_identity_path_prefixes';
 const digest=(kind,bytes)=>crypto.createHash(kind).update(bytes).digest('hex');
 export function restoreAdministrativeIdentityPaths(doc) {
+  if(doc.whole_formatting_record==='inventory/2c023d7925b2d593ab60185ef2c99a923b5d3045' && doc.schema==='whole-current-note-json-whitespace-inventory-v1')
+    doc=JSON.parse(verifiedFormattingSync('inventory','packed').toString('utf8'));
   const b=doc[key];
   if(!b || b.schema!=='ended-admin-identity-path-prefixes-v1' || !Array.isArray(b.prefixes)) throw Error('Unrecognized administrative path binding');
   if(!b.prefixes.every(p=>typeof p==='string' && p.length>0)) throw Error('Invalid complete prefix dictionary');
