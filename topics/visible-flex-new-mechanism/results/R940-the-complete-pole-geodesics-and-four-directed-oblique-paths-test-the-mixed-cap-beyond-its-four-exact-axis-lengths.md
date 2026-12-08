@@ -76,3 +76,41 @@ At each registered rim point the first variation of distance supplies a row on e
 | Twice maximum world radius | 9.517335 | 9.523726 |
 
 The registration-aware distance RMS on the working rays changed from $.024942$ to $.021778$ relative to the target length. The full new Gram range is $[.7448271,1.2581701]$. The determinant defect is $1.0715661$ and the physical principal-curvature maximum still exceeds $1/.955$. The rigorous path bounds for the preceding four-parameter family do not transfer to the changed field. Source commit **79920320db4b0515483bbc29d9bfd695e6c35850**, blob **a5a50adb9169e701b2ef0b590cc7f91dfad1bc3e**, trigger **6884061110c28737bd33d8685d6719f661fd2a2c**, run **48133288268**, job **147714937183**, artifact **16200282382** (1773135 bytes, SHA256 **3ccd2cfcf8f6565a0f41dab0dbd095bbe77801acbdd446315a08964f4484cf15**).
+
+## The angular metric and edge azimuth have direct world derivatives
+
+Assume the full polar chart is regular for a differentiable family of smooth immersed disks and the chosen starting frame and pole are fixed. Along a unit-speed ray use the parallel unit tangent $T$ and side $S$. Let $Z$ vary the actual physical map, $h=\delta(F^*e)$, and let $V=aT+bS$ be the variation of the intrinsic material geodesic at fixed arc length. The variational geodesic equation gives
+$$
+ a'=-\tfrac12h(T,T),\qquad
+ b''+K_F b=-\langle S,\delta\Gamma(T,T)\rangle ,
+$$
+with zero initial conditions when the physical first two jets at the pole are fixed. Primes are intrinsic arc-length derivatives. In material coordinates, for any tangent $v$,
+$$
+ \langle S,\delta\Gamma(v,v)\rangle
+ =\langle dF(S), Z_{vv}-dZ(\Gamma(v,v))\rangle
+  + B(v,v)\,\langle N,dZ(S)\rangle .
+$$
+Here $B(v,v)=\langle N,F_{vv}\rangle$ and the first physical and second coordinate derivatives are taken in the same chart. Differentiate $\langle F_k,F_{ij}\rangle=G_{km}\Gamma^m_{ij}$ to obtain this formula, which only requires two physical and two variation derivatives. The angular metric of the varying exponential chart is the pullback metric. Differentiating it at fixed intrinsic $\ell$ gives
+$$
+ \delta\log j=\tfrac12h(S,S)+\frac{\partial_\omega b+a j'}j .
+$$
+Indeed $\nabla_{\partial_\omega}T=j'S$ and $\partial_\omega=jS$. Interpolating all the rays to the same $\ell$ before taking $\partial_\omega$ is essential.
+
+At the rim, with $T^r,S^r$ referring to derivatives of the original material radius, the exit time and azimuth derivatives at fixed starting direction are
+$$
+ \delta L_b=-a-b S^r/T^r,\qquad
+ \delta\beta=b(S^\theta-S^rT^\theta/T^r).
+$$
+These formulas follow by differentiating the condition $r=1$ and the original boundary angle. A constant rotation can be subtracted from $\beta-\omega$ when the initial frame phase is free. This calculation applies on regular rays. In particular, its use on the saved piecewise $C^2$ maps is numerical and independently tested.
+
+The second full-world step recovered the first changed disk and its 192 true-ray solutions. It used 525 interior physical coefficients, 22 common arc-length levels, the endpoint-length and azimuth rows, plus the principal-curvature and Gram rows. A signed pair of independent complete geodesic solves gave the following RMS differences.
+
+| Quantity | Analytic derivative RMS | Signed difference RMS | RMS of the discrepancy |
+|---|---:|---:|---:|
+| $2\log(j/J)$ | 1.2198975 | 1.2196999 | .0012972 |
+| $L_b/L-1$ | .0288058 | .0288052 | .0000099 |
+| $\beta-\omega$ after removing its mean | .1641805 | .1641093 | .0002223 |
+
+A physical step of one quarter reduced the transverse logarithmic peak over all tested radii from $.731031$ to $.508361$ and the RMS on the fixed levels from $.265338$ to $.214165$. Normalized length RMS decreased from $.020690$ to $.016729$. Edge azimuth RMS decreased from $.106080$ to $.081861$. The new exit lengths range from $5.446807$ to $5.665224$. The new twice-maximum world radius is $9.435947$. The finer 385 by 4096 world lattice found maximum curvature $1.3691043$, compared with $1.3678759$ on the parent. The smaller working lattice had reported a slight curvature improvement. The finer original-chart Gram range is $[.7427018,1.2751447]$. The intrinsic gains therefore leave the tube and full metric open.
+
+Source commit **bb141b113e94de99419d1de9d083a7e8cfc34db9**, blob **128ab6f64e9604ee7b5afe3b6b2b7d2d795746c2**, trigger **f2c3025caaaf2e6ff5522d5b2287a090cee2eedb**, run **48134252073**, job **147718336591**, artifact **16201301595** (1771563 bytes, SHA256 **ff2bac8bf7f7750de9fff65f7a87aac99671396e70b8e8701ca0948ccfd54710**).
