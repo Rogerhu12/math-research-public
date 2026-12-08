@@ -1,0 +1,29 @@
+{
+  "owner": {
+    "parent_W": "fd51f0cbed4323bcef32b19aa18b7f31b1dfe8251737277c8709787e7efd5e6f",
+    "parent_H0": "a886b3a14864b2cd0a50e9bbb31a9704dc6446597077ed5bdf87bf02c143557b",
+    "W": "85168b888cab991423400be722139e78a6e51f16ac7807145a5bd030ae2abffd",
+    "A": "619a9bbed9c685976dc75c961c9ee284ebd54df34f2dc5342dd5327e70357802",
+    "H0": "8065161cd0fd4e15c540756344a089abeb2d225a7a17738f743fe27c7a19854b",
+    "operator": "48e2465542dcd6a21c7db68ea0c49c11fdf6053ce5f43446f1e9c979b40528b9",
+    "parent_model": "68dd97448f0064b296f146c7641347c43175578123da3bb198e2681a1a5317f0",
+    "fine_gram": "843e66e8f6fbe22d7880a22d268def54134cab6daabc4d68af81cc6b0ef94ca5",
+    "local": "22330e83f6ebe9dd45d8fb8ffc81a78daf8791c0a88686f3d722dd216155f245"
+  },
+  "info": {
+    "parent_model": "68dd97448f0064b296f146c7641347c43175578123da3bb198e2681a1a5317f0",
+    "new_local_block": "9d9f4efaa6f71d3948a0f0a2edaf5df081ba9521bb8026b13fc64362ebb6bbae",
+    "assembly": "old signed shell proposal and new measured fine local Gram"
+  },
+  "arrays": {
+    "H": {
+      "path": "reference_arrays/H.npz",
+      "npz_sha256": "e3290f05f836c20182ebbc1a2054845e710d0d472c26ac9ef1f917c34d9dc52f",
+      "raw_sha256": "425f8bd019eda8c4a4fc10aeb021c4f6e7bd5a1533fb12ccb0d750e66901164a",
+      "shape": [
+        650,
+        650
+      ]
+    }
+  }
+}
