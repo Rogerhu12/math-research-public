@@ -1,5 +1,5 @@
 {
-  "entry": "sections.py",
+  "entry": "scalar_graph.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -12,9 +12,13 @@
     "free_spine.py": [
       "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
       "16d31a17932df2737534fdad5bcd174b442d17af"
+    ],
+    "scalar_graph.py": [
+      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
+      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
     ]
   },
-  "subject": "Change both physical endpoint bodies and their transverse curvature at fixed perimeter, with independent geometry and true soft path measurements.",
+  "subject": "Move only the physical normal height on the real radius fibers and realize the exact hard material map independently; recheck full geometry before common metric.",
   "previous": [
     16142682436,
     "2e7c3c3432c6d0609dd5eb54abc9b515a8e8c0331ac27b52530f061fe0688115"
