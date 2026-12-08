@@ -14,8 +14,8 @@ R62388f3217d首次认证真南e355整压力列：对角(218.64255,218.73809)，3
 题外新增.github/workflows/exact-nearby-e68-{r607-south-conormal-witness,r607-south-angular-pressure,selected-segment-exteriors,r607-negative-wave-trials}.yml，分别5133700b/d2fd14dc/0597e6f8/38f9619d；均只读原数据并产新必要消费者，无原成功物理重算。
 a62a3970/9d87e112仅两份execution的精确重复receipt数组以原科学兄弟索引替代，逐字逆向恢复已核、净省76910B；21:00环境502/V8重置后从main恢复，未丢已推科学。实际pull和双规读至20:57:20@d2fd14dc已入台账，旧H完整固定9da4df4d。
 
-## 2026-12-08 22:00 UTC — Astra-exact-e68bc6c3-20261206
+## 2026-12-08 21:59 UTC — Astra-exact-e68bc6c3-20261206
 北完整355真柱857df663已证对角(58.296054,58.300128)、完整H−1/3余.728760；fc7aa1e6首次把全θ三槽推进完整2032元，实角二阶3.895098e−6。全4119源da2872ae继续，八强新消费者0ac3609e保全部f/scalar/Z/phase，不以三槽代完整强球。
 负波48163772573正反P7试场实际成功；旧run仅设置卡住，cc19d1f8改容量Git tree API并取消未科学旧run。高cut能量明显，c57a5e39新完整0..1860残差消费者48168663268读取原试场待跑；端口run48167176854区间仍过零，真体/双帽交叉未付。南旧73模外漏主导，下一145仅解必要355。
-题外新增.github/workflows/exact-nearby-e68-{r607-north-conormal,critical-material-element,every-material-element,r623-cap-errors,r623-cap-measurements,r623-spectral-terminal,r607-negative-wave-residual}.yml对应c0b9a748/c5ff0ca7/1357dd13/487f7a43/cbf5a54a/9f97842c/b5930949，另3c79879c为最软元八强；均新必要消费者。fdfb24f5只defer原全域run1尚未科学新段，正在运行者继续，后按成功实物筛缺段≤6，保所有成功NPZ。
+题外新增.github/workflows/exact-nearby-e68-{r607-north-conormal,critical-material-element,every-material-element,r623-cap-errors,r623-cap-measurements,r623-spectral-terminal,r607-negative-wave-residual}.yml对应c0b9a748/c5ff0ca7/1357dd13/487f7a43/cbf5a54a/9f97842c/b5930949，另.github/workflows/exact-nearby-e68-critical-material-flux.yml（3c79879c）为最软元八强；均新必要消费者。fdfb24f5只defer原全域run1尚未科学新段，正在运行者继续，后按成功实物筛缺段≤6，保所有成功NPZ。
 e75120f4/ecd38e30和be689c34/aaa4c67d/a92f26a2只归档与未改兄弟逐字可复原的重复receipt，净省67157+84797B，完整索引bf15e59a；真实pull至21:35 root/21:37 amp已入87a86db1，双规同。21:24–21:29共享403退避恢复；新H f9d018e1保全原21:13交接及所有尚开完成条件。
