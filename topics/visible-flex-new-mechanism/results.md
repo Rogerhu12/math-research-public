@@ -353,3 +353,5 @@
 - [21时节点真实世界上的局部有符号材料重标](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)，三步改善首留验，独立137相未改峰，完整保存候选与原注册。原生48130692567。
 
 - [原真圆座、两个混K射线帽和字面C²补环组成一个闭球；环的实际过焦已由保喷改形消去](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。同物极帽曲率仍过界，全域度量未完成。
+
+- [任有限谐波共平移的圆条带顶点判据](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)适用于波过零、容许整圆、有限指数子格，给两时精确全局极小与至多三个活波的正则形导；定真连续时间需另用同文的有向实数提升条件。
