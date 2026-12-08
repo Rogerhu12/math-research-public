@@ -39,3 +39,23 @@ All seven originals are still pinned at ordinary commit20d5dd003c204cbd7b86a9837
 | notes/global_genuine_waist_error_posterior_ci/run-43827705714-1/execution.json | 600c607bfc9c723f20882449f3672e0cb5e93c34 | 6f524e55b30fb9d75f00fea3be9361a235ca9267da69eb42559dbb13c27d8e7f | 42939 / 25498 | c9d41a87fe91664605c37d615d67f9a854a3a0ff |
 
 The first four replacements released65521 bytes and the last three50615 bytes. The last three originals were fetched again at the pinned commit and matched their current pre-replacement bytes and Git blob IDs. The checkpoint's full original-family admission, the posterior's parameters/validation/failed prefix and all scientific result identities were retained.
+
+## 2026-12-08 19:04–19:22 UTC — nine exact administrative recoveries
+
+All originals were read at ordinary commit20d5dd003c204cbd7b86a9837c3b0f2191ffa425 and compared with their complete current pre-replacement bytes and Git blobs. Only repeated top-level rule/capacity/input-administration fields were removed. Every retained raw JSON value, including the complete actual_scientific_receipt and all failures, was verified verbatim. Each administrative_history entry identifies the removed fields and original. Separate scientific sources, parameters, results and manifests were unchanged.
+
+| Path relative to topic | Original blob | Original SHA-256 | Bytes before / after | Replacement commit |
+|---|---|---|---:|---|
+| notes/complete_genuine_negative_sources_ci/run-43702688640-1/execution.json | aa8a4433c40f6953e88a162181835e1cd576e90e | bca0f97d7c610f8f2572e61d1e1442a8b9c256a4c5429253682b6d803e3a21c3 | 25715 / 21799 | dbdf26f0318601e280e1ca6b0585d0abfe90ddb4 |
+| notes/saved_genuine_first_column_density_one_sources_ci/run-43724817779-1/execution.json | fd469cbf2335a9c7ee30b611d7e3db05bf7a80de | 107845165a3fefa5b0fb6e244e4efd0eb90bfdddda2b93977bf8962b4636f649 | 42780 / 22073 | e28c618fc5b3a487539393c0d7f08493f22dd355 |
+| notes/factored_transport_companion_sources_ci/run-43714194714-1/execution.json | 6b5d48aa33006261f07a56cd3cf5f2ee114bcf4f | 5e5f414a53404f122fbe7c5f5ae073a86402305a7485a6afd44cda940ca5902c | 42646 / 29300 | 4f8e38a961e2b4702683a2560daed1eb84b11431 |
+| notes/direct_genuine_first_local_mixed_jets_ci/run-43721735003-1/execution.json | c202749af8d8c1045d279726249548592f66f5dd | b858853023fd93bfefbac5f8e18471c93c88d90c051999bcf35dd9bc0df8aa4e | 33627 / 24182 | 3842a1884c0e47519240f9b1e669012acd88caed |
+| notes/correlated_radial_local_sources_ci/run-43719397730-1/execution.json | 84c2a1a62fb3256351fa1483f4af95d9493bde4b | cb474bc8dfedee76dfd45a54ba4d1fae9b070d29ee2e6338ae600e4611b14485 | 18385 / 10209 | aad489b888ac7d397c7957e8b77c8da6da2a8837 |
+| notes/correlated_radial_local_sources_ci/run-43719681982-1/execution.json | f01e76243ab5857e0edde242d31faf7a1609a251 | 0781239c0753785d2b196b77cc90c0eb343d52cc73226d84d7f8f6bb23136473 | 36426 / 26668 | 5ee2f89c89eec01ea0e42ba6d8d924ceecd89c6b |
+| notes/exact_leading_inverse_density_zero_sources_ci/run-43722805762-1/execution.json | 539ea6b8c1c3ecea6806c45ab877287f50d1d0ee | ba96a4832017144ea3ccd59902e8bcb8f1b0acd1c722edadc44b763dfac6c0d0 | 46508 / 25672 | bb6d4cd594d6b5056faeffda354560715acafccf |
+| notes/regular_transport_first_local_vector_ci/run-43709396175-1/execution.json | 9663d3694ce5945a24bd686a08e977b8d0ed7f15 | 8cc43eb17f28b6b3fd82b9a220e8db86c7eb53fa7c491d0de7f8feda70bfc926 | 30270 / 23078 | 6002108d9e494d47924e2e431a8710ccc90ed4eb |
+| notes/regular_transport_second_local_vector_ci/run-43711568963-1/execution.json | 2f827880a4e13eeb521b61fe897e6c6956fd2667 | c17f7e8334bab1ac9a7d1cc821339d9295ae128809fd82c0511b3a009faaeb0b | 31958 / 21622 | 4a98ada009f3dbd77ba32275307d8be3fc08cf12 |
+
+The first two replacements released24623 bytes and the other seven79089 bytes. Before using an original consumer, restore its complete execution enumeration with git show at the fixed ordinary commit/path. Short administrative receipts do not replace original consumer inputs.
+
+The full19:02 HANDOFF is pinned at e52f81df563c1b1d1631410f351ad7400b4edcad:topics/visible-flex-exact-nearby/HANDOFF.md, Git blob f6c5030ab0e7a8f2079eac19a7f213ee0bc295f3,9165 bytes. Its recursive history retains all previous inputs, failed cases and scientific scopes. The next handoff d750115b8d94e9cbc46421f5af24a7bca3714596 records the further physical observations and R621.
