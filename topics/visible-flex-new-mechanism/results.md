@@ -274,3 +274,5 @@
 - [Initial diameter and two repaired contacts; independent complete prescribed-area curvature and Gauss budgets](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md).
 
 - 原24ρ及root旧36ρ的严格弱弧Codazzi限分别r<.335571/.059690；R300真座端弦强迫r>.61998，两个g均不可冻结精化。[有向足与量词](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。保第20真物及完整Green，d9.38253、半面积105.032/105.059，[五次独立世界步](notes/2026-12-08-five-broad-transverse-physical-steps-preserve-the-twentieth-sphere-while-its-tested-target-is-retired.md)。下一重选径规要先过真实全弧门、不计物步。
+
+- 75段物理四次环面族已在同一闭物上严格满足全时两标记共形周期、相同总面积、完整嵌入、reach≥.266501≥D₀/10、两材料运动及像运动。31499个精确变换后焦根经193077次访问全部封闭，原107段远双法弦已过。仍欠逐材共同g；独立12步变形的真实三Gram半径.46867756。 [全管定理](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)、[真实三Gram](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)。
