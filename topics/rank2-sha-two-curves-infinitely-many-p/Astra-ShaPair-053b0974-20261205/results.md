@@ -264,3 +264,9 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十七补篇：实际Gaussian W分量与椭圆单位首系数
 
 [完整证明](results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md)。四q两互读块上，Gaussian marked评价只在∅,12,34,S为单位，互补相等；固定旧2算子传回原dyadic空间。真实empty Euler类的非finite p读数允许同步强制各q的w_i非零。raw D_J当地横向与Rubin FS、两研究型整p·exp*给全子集det/adj公式，含奇异minor；实际首矩M12M34=M∅MS。因此g12/g0平方为1，Gaussian W谱恰四支，其中两或四支满足原2+2可见性。原k/χ₀周期在这些支上的非零未证。
+
+### 第24补充：原CM边的谐循环系数
+
+第24补证：同一P在原projective full marked SS图上为非零harmonic cycle；SL₂(F311)保连通分量且零平均除去常数，不除图大小。原Gaussian CM出边系数为−2c_E W_d(O)H_B(O)^p（对齐的固定旧donor），仍需此实际系数非零。B^{2p}的toric惯性与原supersingular E_d[p]不同，未建立Galois比较。
+
+完整证明追加于[R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)，同步及归先见[the-original-harmonic-edge-and-source-sync24-20261208.md](notes/the-original-harmonic-edge-and-source-sync24-20261208.md)。

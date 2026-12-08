@@ -72,3 +72,25 @@ It is algebraic by the primitive Eisenstein formula and a unit outside a fixed f
 
 
 The fixed rank-zero donor inputs are attributed to the already registered original $5A$ packet; their displayed counts only identify the normalization used here. The comparison with the original usual primary is the fifteenth supplement, and the nonzero cusp argument for the actual auxiliary weights is the twenty-first supplement. The present result proves a nonzero projected function with its exact original evaluation, not horizontal nonvanishing of that evaluation.
+
+## Harmonicity and the original CM edge
+
+For the fixed bare donor, retain its native odd factors at $5$ and $311$, and quotient the full odd marking at $N=1555d s\ell$ by rational scalars at each odd prime. The norm signs are quadratic and both angular weights are projective; the factor $c_x$ removes the differential scaling. Dual edges are now literal reverses, since $\widehat\phi\phi=[2]$ acts scalarly. The projective full $311$ marking rules out extra elliptic automorphisms modulo the central signs. Thus each vertex has three outgoing edges, counted by its actual two-torsion kernels.
+
+A cyclic-four state modulo the two generator signs is a nonbacktracking two-edge path. Its product of the two odd sections is invariant under that simultaneous sign, and $P=UQ$ depends only on the last edge. Put
+$$F(v)=\sum_{\operatorname{src}(e)=v}P(e).$$
+The relation $UP=P$ says
+$$P(e)+P(\bar e)=F(\operatorname{tgt}(e))=F(\operatorname{src}(e)).$$
+Consequently $F$ is constant on each connected component. Those components are exactly the inverse images of the orbits of multiplication by $2$ on the Weil determinant modulo determinants of the scalar subgroup. This is [Codogni–Lido, Theorem 1.6](https://doi.org/10.1016/j.jnt.2026.02.006), in the published *Journal of Number Theory* 286 (2026), 131–184, [full author copy](https://art.torvergata.it/retrieve/6dee5b82-553f-4677-88e4-12c3fa705637/G.%20Codogni%20and%20G.Lido%20Spectral%20theory%20of%20isogeny%20graphs.pdf). Hence $\mathcal S=\mathrm{SL}_2(\mathbf F_{311})$ preserves each component.
+
+On the other hand $\sum_{g\in\mathcal S}P(ge)=0$. The original angular leg is independent of its extra $311$ frame. The primitive bare donor has the quadratic Gaussian norm sign on nonzero $311$ vectors and zero at zero. Its sum over this transitive orbit is zero. The two-isogeny operation commutes with changing that frame. It follows that $|\mathcal S|F=0$. Excluding the fixed prime divisors of $|\mathcal S|$, we obtain
+$$F=0,\qquad P(\bar e)=-P(e).$$
+Thus the same nonzero $P$ is an actual cycle in $H_1(G,\overline{\mathbf F}_p)$, without dividing by the size of the graph.
+
+This identification also fixes the value at the original Gaussian CM edge. For the outgoing non-CM edge $e_B:E_d\to E_d/\langle B_0\rangle$, take the quotient differential whose pullback is the source differential. Then $c_y=c_{E_d}/2$, and the earlier calculation gives
+$$P(e_B)=\frac{c_{E_d}}2 b_d b_B^p\,W_d(O)H_B(O)^p.$$
+If desired, choose the fixed unit multiple of the donor's primitive old generator for which $f_B/(1555f_d)\in\{\pm1\}$, preserving the original first leg. This is an actual reindexing of the donor and its period normalization, as specified in its native calibration. The two non-CM branches then have matching factors $b_d=b_B=1+i$ or $1-i$. Since $p\equiv3\bmod4$, each of their outgoing values equals $c_{E_d}W_d(O)H_B(O)^p$. The outgoing edge $e_0$ whose kernel is $E_d[1+i]$ therefore has
+$$P(e_0)=-2c_{E_d}W_d(O)H_B(O)^p,$$
+and the incoming reverse has the opposite value. With unaligned native generators the preceding formula for $e_B$ remains the exact statement.
+
+Neither the nonzero homology class nor the vanishing sum at a vertex proves that this particular coefficient is nonzero. Also one must not identify its graph Jacobian with the original supersingular $E_d[p]$. The indefinite quaternionic curve of discriminant $2p$ is potentially totally toric at $p$; its Raynaud representation has only the inertia constituents $1,\omega$ on $p$-torsion. The original supersingular elliptic representation has constituents $\omega_2,\omega_2^p$. For $p>3$ these are distinct from $1,\omega=\omega_2^{p+1}$, so there is no such inertia-equivariant quotient or inclusion. Any use of the graph cycle must retain its actual original evaluation or supply a separate comparison.

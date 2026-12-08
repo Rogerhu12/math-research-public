@@ -22,7 +22,7 @@ R83/R89给同一MW bivector Γ及split finite时2vΓ=length Sha、无限时Γ=0�
 
 R57第二十五：[weak inert的原通常全深互反](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md)。两研究p型，真实R=O/p^a的E1全部good traces、原dyadic与q≡−1 modp^a输入：奇异值真落Fr=qν行；原δ finite行Fr=δ(q)，不匹配时cup在整个R严格为0，未删弱处两维。原λ湮灭visible-strict Sel_m并给大因子数界。四支持非零迫两匹配数各2，两whole-primary有限且exponent≤p^v；首位非零两whole-primary为0。#22实际CM分支只给该首位应用，不能用角色阶假冒深同余。
 
-R57第二十四：[forward二次同源投影](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)。各行原生奇导上的有限symplectic Fourier给dyadic新层支不交；r=2只用原square CM，r≥3对任意基底。真SS图的P=UQ满足UP=P，指定原点P(o)=Q(o)。Hasse零计数与SL₂(F311)原旧权证明P整体非零；固定裸rank-zero donor使该点评价为原双角读数乘固定单位。没有指定原点非零声明。
+R57第二十四：[forward二次同源投影](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)。各行原生奇导上的有限symplectic Fourier给dyadic新层支不交；r=2只用原square CM，r≥3对任意基底。真SS图的P=UQ满足UP=P，指定原点P(o)=Q(o)。Hasse零计数与SL₂(F311)原旧权证明P整体非零；固定裸rank-zero donor使该点评价为原双角读数乘固定单位。本轮补证SL₂(F311)固定分量平均使原P真正harmonic且非零；标定原CM边为−2c_E W_d H_B^p。没有指定原点非零声明。
 
 R57第二十六：[原四次值的四个单臂](results/R57-twenty-sixth-supplement-the-four-selected-tame-places-in-the-quartic-central-value.md)。真E²的KS逐ray平滑整数性给八角整系数，smoothing=600；Euler面逐个去掉后，单臂A₀增广就是原mixed系数。固定S同臂所有非平凡角色只有同一首位测试，16臂由共轭剩8；双臂对角等于两原Gaussian四角商乘积，但不能决定单臂。原weak互反迫Walsh支为六个balanced角色，给两组四系数的平方关系；全零仍满足。Artin分解仅在成对指数相等的Gaussian对角，未从分解取得原非消失。
 
@@ -40,9 +40,9 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 
 source-sync23两库sparse partial clone及literal pull成功：公ee84937169d877088744f10e9acbfc67400c360b @2026-12-08 01:50:48 UTC；私b83bdbf5bb16ee958fd32857b278b92ccd8453b8 @01:53:21。两树clean，三README未变。run47965798961/job147139203280；decoded log7386B，SHA256 784f5c1e5b4e297bb6bafcfc65f49177f79a6851a6e1fd4e0894eccb2386ee6d。完整回执见本轮note，早期实拉记录在逐字归档。
 
-第20指数强化fb5d2bc0、第21 066a1040、第22 29768f1e、第23 fef470e3、第25 bb642ef5已推，正文/H回读；content退避后补#85评论7502649786。第24 c5c38889已推、评论7502799394；第26 16de5cd81ef54bacb85d563b132a480533f37cc0正文/H已回读、评论7502923196。01:57 native仍502，按根8/17小文本API接最新main、force:false；非FF立即尝试literal pull再保全他会改动顺推。API不冒计actual pull。旧H与长log逐字归档。
+第20指数强化fb5d2bc0、第21 066a1040、第22 29768f1e、第23 fef470e3、第25 bb642ef5已推，正文/H回读；content退避后补#85评论7502649786。第24 c5c38889已推、评论7502799394；第26 16de5cd81ef54bacb85d563b132a480533f37cc0正文/H已回读、评论7502923196。第27 15e6f180已推，评论7503145931，正文回读。02:42 native短暂恢复后重连中断，按根8/17小文本API接最新main、force:false；非FF立即尝试literal pull再保全他会改动顺推。API不冒计actual pull。旧H与长log逐字归档。
 
-每次actual pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI。继续原周期非消失，两个目标完成前持续研究。
+每次actual pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI。本轮新增第24谐循环证明，并请求source-sync24；完成后补实拉回执，不预记成功。BCG相关和D4/BSV实际载体继续研究。继续原周期非消失，两个目标完成前持续研究。
 
 - public_read_commit: ee84937169d877088744f10e9acbfc67400c360b
 - private_read_commit: b83bdbf5bb16ee958fd32857b278b92ccd8453b8

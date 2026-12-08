@@ -127,3 +127,7 @@ The [twenty-sixth supplement](results/R57-twenty-sixth-supplement-the-four-selec
 
 
 The [twenty-seventh supplement](results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md) determines the actual Gaussian marked W-profile on the two-block packets and the exact first mixed coefficients of the underlying elliptic-unit system. A fixed dyadic operator transfers its nonzero balanced components to the original old test space. The original $k,\chi_0$ functional can still vanish on every one of those components. The determinant identity computes the Gaussian reference; it is not an unproved rank-two quartic Euler-system or reciprocity theorem.
+
+## 原谐循环的指定边仍须非零
+
+第24补证：同一P在原projective full marked SS图上为非零harmonic cycle；SL₂(F311)保连通分量且零平均除去常数，不除图大小。原Gaussian CM出边系数为−2c_E W_d(O)H_B(O)^p（对齐的固定旧donor），仍需此实际系数非零。B^{2p}的toric惯性与原supersingular E_d[p]不同，未建立Galois比较。
