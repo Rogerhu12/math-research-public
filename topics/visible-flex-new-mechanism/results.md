@@ -363,3 +363,5 @@
 - 2026-12-08 [正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。
 
 - [完整谐坐标材料图中的同末双宏](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)，两有理标签给材料幅≥2.9604361651、像幅≥1.259919872594，另存四次真实物形更新及其张量留验。
+
+- [四次面积负尾的连续弱圆核余量](results/R940-the-quartic-area-tail-keeps-a-continuous-weak-circle-focal-reserve-before-characteristics-exit.md)：λ=.12、d≤8时r|S|<.745，而C(8)>3.23；真Af>68即可接实际尾，未冒全肩/共同g。

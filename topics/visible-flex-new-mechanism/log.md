@@ -345,3 +345,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 [正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)在实际首个面积W与同一R300弱座严迫精确C²体reach<.125；初始弧本身已需>.61998。只排该W，不排后续负起始靶。 [整半球真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)48138050833降赤道横向log峰1.35907→1.26258、落点斜率.20652→.19223、极帽κ1.36910→1.31464，192射全到；仍欠全域g与管。
 
 - 19:16已逐step确认新双pull keeper48137397255/J147729485625 bootstrap成功并退旧48087869825；真实最新公开19:03:35 c93cc7ca、私库19:03:31 ddf844f2，两README及QUEUE会话同。下一续约23:50 UTC前。根首正起始binary W由global新弧通量门严排，负起始W不同输入继续真世界步；H压缩仅沿原全文链接，未删结论。
+
+- 四次负面积尾的整区间解析界已付：R∈[3.005,3.0051]、d≤8时|m|<.781、r≤.953给r|S|<.745，C(8)>3.23，因此弱决定核先退出弧再可能欠厚。适用实际尾只需真Af>68，等待同一已请求密度有向积分引用，不重复积分，不冒整周期肩或g实现。
