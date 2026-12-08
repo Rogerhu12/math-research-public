@@ -97,3 +97,9 @@
 第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。
 
 [完整证明](results/R57-seventy-seventh-supplement-rational-robert-probes-on-both-gaussian-axes-and-two-simultaneous-mordell-weil-bases.md)。
+
+## R57.78
+
+第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。
+
+[完整证明](results/R57-seventy-eighth-supplement-the-cartan-coefficient-of-the-one-prime-robert-derivative-and-the-supersingular-half-length.md)。

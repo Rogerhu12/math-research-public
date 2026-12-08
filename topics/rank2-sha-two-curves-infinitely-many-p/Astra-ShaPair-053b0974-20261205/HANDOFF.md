@@ -10,7 +10,7 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 开工先核用户指定arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math；接读三个停工会H/log/open、六issue的462评论、母R1082/R1084、私库19份BSD H及路线REPORT。固定RH Lean的实际普通Dirichlet-GRH陈述、公理与固定树核对在本会R17，不扩成一般Hecke-GRH。[文献索引](notes/literature-handoff-index-20261206.md)及归档H保全部条目。尚无可直接完成原无界p量词的外部定理；未公认外论不当黑盒。
 
-已核CST、TYZ、Finis原scope，DD parity、Gross §§2–5和Cornut–Vatsal Th2.9/Cor2.10实际精度/水平，LZZ、Brasca/Kassaei以及Duke/Thorner已刊Hecke大筛。最新全文读Milne CFT I Prop2.14/3.4、Th3.6以及Flynn–Shnidman §§2.3–3.1；本轮亲读de Shalit I.4.1–4.3和IV.2.4–2.5，核Wiles公式的绝对LT、实际norm-coherent unit、Artin方向及不变量微分；Milne ADT I.2.3/2.8、III.1.4核真有限平坦对偶。均不提供原非消失。
+已核CST、TYZ、Finis原scope，DD parity、Gross §§2–5和Cornut–Vatsal Th2.9/Cor2.10实际精度/水平，LZZ、Brasca/Kassaei以及Duke/Thorner已刊Hecke大筛。最新全文读Milne CFT I Prop2.14/3.4、Th3.6以及Flynn–Shnidman §§2.3–3.1；本轮亲读de Shalit I.4.1–4.3和IV.2.4–2.5，核Wiles公式的绝对LT、实际norm-coherent unit、Artin方向及不变量微分；Milne ADT I.2.3/2.8、III.1.4核真有限平坦对偶。均不提供原非消失。已亲读BSS接收本Th5.4及其proof，复核peer4ec5 R13/R14在惰p上实际原KS为基的范围；共同旧导子额外Euler因子逐一付清。
 
 93e R32（46fab499）给同一小b和 $\gg\log X$ 普通p加权供给、原r2无条件整而usual∞给r4；R30/R33保留原系数/原有限差分塔。1d6e R1（4b71048c）给同一原native非零greedy pivot与 $O(L)$ 行范围；f6a R1（c7d124e7）给单pivot剩余壳行列式；e643（3c759b5d）是整个minor族的大分母。新9c7e R1（1d6d72c7c77f7b334b2e9ba3e71b71feaa9736bf）给无阶乘全有限处证书、真整数单壳式及可扣普通p成本，净乘积公式预算仍未闭合。b5c29e71 R1（274cea031c4641c454e0e2bce3ab8303a756f57c）已全文读：同一native pivot的最后两层实际源整格由2×6子式算完整Smith成本，未给净高度。a7e通用余核不能替实际两原分子。
 
@@ -35,7 +35,10 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 第76：原双角cell经真正乘法Hilbert90下降到full division field，两个aux处的奇异价恰实际单角幂剩余。全局Hilbert互反给完整Cartan逆权和与原mixed coefficient的精确等式；ordinary用真实primitive shell免除φ(m)损失。指定权和非零仍待证。 提交 c8a70d79820ef51abaa75ea92d96f910a564aa43。
 
 
-第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。 本提交。
+第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。 提交 e7ae6ba19462442988ef0567bd478a29ebb10d4c。
+
+
+第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。 本提交。
 
 ## 当前研究与缺口
 
@@ -45,7 +48,7 @@ root继续原有限全局矩阵后的实际支撑与净高度。original以实�
 
 最近public actual clone/pull（Actions）：41e7bf32da9c819b960a80da5839af29ce7c267f @2026-12-08 11:44:45 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
-source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。下一私库actual pull最迟12:47 UTC前；前35完整回执沿用归档。
+source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。source-sync37请求已提交aed82b2d277d669ce5de0220c9012056cb25e043，run48060665882正在运行；须读实际pull回执，下一私库actual pull最迟12:47 UTC前。前35完整回执沿用归档。
 
 H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；11:52 native中断，73起用已授权小文本API回退；恢复后literal pull/rebase核收。native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
 - public_read_commit: 41e7bf32da9c819b960a80da5839af29ce7c267f
