@@ -216,3 +216,5 @@
 - [整谐面积分布](results/R940-marked-harmonic-area-frequencies-test-global-affine-changes-and-all-material-registrations-on-a-certified-equal-area-torus.md)将任材对应误差严升至1005.730ppm；1ppm要求两端世界仿射条件数积>1.002094910。
 
 - [95时真实五剪切世界场](results/R940-five-world-shears-bring-both-marked-periods-of-the-equal-area-torus-within-0-039-ppm-at-ninety-five-actual-phases.md)把两周期跨度降至.03814/.000391ppm，全谐密度与连续管仍欠。
+
+- 实极盘闭球的首个固定径规步已返，粗细整域L²=.23884/.23258、L⁶=.76272/.72387，890287实际足有限焦det余1.95e−5。正误按目标面积、负误按物理面积的连续积分可显式控制全域谱峰；拟合的径规还须通过内禀K门。[全域不等式、物形与伴随](results/R940-the-two-oppositely-weighted-Green-density-errors-control-the-entire-registered-metric-with-an-explicit-curvature-and-tube-bound.md)

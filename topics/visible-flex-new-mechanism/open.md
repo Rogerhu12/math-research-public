@@ -27,7 +27,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-单正流实物已补入真非平径规极盘。全部ρ≤.046连过渡已严证|κ|<.402968、内偏支撑>.37536；890287足双焦det余1.93e−5。两完整Q2价.12523009/.12518489。剩余软环须实现同一径规并付全体连续管。[真实整物与有向证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md) · [全闭球谱高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
+实极盘闭球的首个固定径规步已返，粗细整域L²=.23884/.23258、L⁶=.76272/.72387，890287实际足有限焦det余1.95e−5。正误按目标面积、负误按物理面积的连续积分可显式控制全域谱峰；拟合的径规还须通过内禀K门。[全域不等式、物形与伴随](results/R940-the-two-oppositely-weighted-Green-density-errors-control-the-entire-registered-metric-with-an-explicit-curvature-and-tube-bound.md)
 
 ## C exact jet extension
 
