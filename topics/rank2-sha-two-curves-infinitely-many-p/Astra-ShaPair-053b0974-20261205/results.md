@@ -595,4 +595,4 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 
 [Complete proof](results/R57-sixty-first-supplement-the-complete-original-robert-germs-in-an-integral-gaussian-third-difference-image.md).
 
-第61：在原算术点的真链向量上使用纯 $I_\psi^{r-1}$，经原完整系数/平滑算子比较与 $D\log$ 的权一等变，把两研究类型的 usual无限都送入同一完整 $f_d$ 的Gaussian三次差分整像。惯p全tame由乘积库与Nakayama付清，未换原分子。若两原在余有限p全失败，则每个有限jet均属于全Gaussian整子模；尚缺原余核类的无界prime support或高度矛盾。
+第61：两study类型的 usual无限均迫同一完整原 $f_d$ 属于Gaussian三次差分整像。全球有限jet检验必须逐p仅取 $p\nmid N\alpha$ 的局部单位算子，再交成整格 $\mathcal M_H$；原不受限全Gaussian总和会无条件满，已在c1266b42更正。该整格只涉及 split $p\le H+1$、inert $p\le\sqrt{H+1}$，显式有限Newton池可算，清分母有 $\log D_H\le(3/2)H\log H+O(H)$。原两余核类的无界prime support仍未证明。
