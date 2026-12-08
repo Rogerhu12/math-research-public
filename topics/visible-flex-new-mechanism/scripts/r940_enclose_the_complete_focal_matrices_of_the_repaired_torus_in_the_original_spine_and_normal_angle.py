@@ -11,9 +11,9 @@ A=arb;I=ar.I;Q=10**7;R=ar.ai(A(237)/250);w2=ar.ai((A(21)/10)**2);w4=w2*w2
 def matrix_seed():
     return [[I(int(i==j)) for j in range(3)] for i in range(3)]
 class Enclosure:
-    def __init__(self,lo,hi,den,n,v,blend,sc,model):
+    def __init__(self,lo,hi,den,n,v,blend,sc,model,boundary_type=mark.Boundary):
         self.x=mark.bx(lo,hi,den);self.h=self.x*7/10;self.nb=n
-        h=self.h;self.b=mark.Boundary(h,n);self.scale=ar.ai(sum(x*y for x,y in zip(rep.Hphi(self.x),sc)))
+        h=self.h;self.b=boundary_type(h,n);self.scale=ar.ai(sum(x*y for x,y in zip(rep.Hphi(self.x),sc)))
         cc=geom.polynomial(model,v,self.x);factor=1-blend*(1-self.x)**2
         self.c=[ar.ai(factor*y) for y in cc[:39]]
         self.centers=[[ar.ai(t) for t in p] for p in self.b.centers]
@@ -31,7 +31,7 @@ class Enclosure:
         for i in range(n):
             lo=int(self.b.iturn[i,0])*int(self.b.oturn[-1,0])//int(self.b.iturn[-1,1])
             hi=-(-int(self.b.iturn[i+1,1])*int(self.b.oturn[-1,1])//int(self.b.iturn[-1,0]))
-            a,b=mark.section(self.b.oturn,lo,hi)
+            a,b=self.b.time_range(i,i+1) if hasattr(self.b,"time_range") else mark.section(self.b.oturn,lo,hi)
             k=[proof.endpoints(kp[i]*rat*mark.bx(l,u,Q),Q) for l,u in zip(tab[a:b,:,0].min(0),tab[a:b,:,1].max(0))]
             klo.append([s[0] for s in k]);ku.append([s[1] for s in k])
         self.src=[(self.b.xl,self.b.xu,proof.POS),(self.b.tl,self.b.tu,proof.Q),(np.array(klo),np.array(ku),Q)]
