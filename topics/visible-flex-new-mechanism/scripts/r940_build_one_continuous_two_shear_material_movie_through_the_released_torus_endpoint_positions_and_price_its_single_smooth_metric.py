@@ -65,6 +65,38 @@ def select(m,obs,raw,proposal,steps):
                 result.append((o[0],score,r,x0,ports.copy(),v0,v1,o[1:]))
     if not result:raise ArithmeticError('no geodesic-corridor sample crosses initial price')
     return min(result,key=lambda a:(a[0],-a[1]))
+class FixedMaterialGuide(marks.local.LocalChart):
+    """The finite normal lattice and the time law are fixed for the whole movie."""
+    def __init__(self,raw,pins):
+        from types import SimpleNamespace
+        self.raw=raw;self.pins=pins.copy()
+        self.n=192;self.m=96
+        layout=old.points(self.n,self.m,0,0);table=[]
+        for p in np.array_split(layout,18):
+            x=raw(p);cross=np.cross(x[:,1],x[:,2])
+            table.append(raw.sign*cross/np.linalg.norm(cross,axis=1)[:,None])
+        self.coefficients=np.vstack(table);self.field=SimpleNamespace(samples=self.coefficients)
+        wp=raw(pins);C=np.cross(wp[:,1],wp[:,2])
+        N=raw.sign*C/np.linalg.norm(C,axis=1)[:,None]
+        self.diff=N-fit.design(pins,self.n,self.m)@self.coefficients
+        separation=np.linalg.norm(2*np.sin(np.pi*(pins[1]-pins[0])))
+        self.eta=min(.25,separation/4)
+        if self.eta<1e-7:raise ArithmeticError('crossing true markers')
+    def guide(self,p):
+        W=self.raw(p);V=np.stack([f@self.coefficients for f in fit.spline_all(p,self.n,self.m)],axis=1)
+        for pin,delta in zip(self.pins,self.diff):
+            angle=2*np.pi*(p-pin)
+            distance=np.sum(2-2*np.cos(angle),axis=1)
+            h=np.maximum(0,1-distance/self.eta**2)
+            dh=-4*np.pi*np.sin(angle)/self.eta**2
+            d2h=-8*np.pi**2*np.cos(angle)/self.eta**2
+            jet=np.empty((len(p),6))
+            jet[:,0]=h**5;jet[:,1:3]=5*h[:,None]**4*dh
+            jet[:,3:]=20*h[:,None]**3*dh[:,[0,0,1]]*dh[:,[0,1,1]]
+            jet[:,3]+=5*h**4*d2h[:,0];jet[:,5]+=5*h**4*d2h[:,1]
+            V+=jet[:,:,None]*delta
+        return V,W,(np.ones(len(p),bool),np.zeros(len(p),bool))
+
 def correct(w,sites,coef,t):
     f=float(t)*32;k=min(31,int(f));h=f-k;out=w.copy()
     for j,a in ((k,1-h),(k+1,h)):
@@ -89,8 +121,8 @@ def main():
     for j,t in enumerate(timegrid):
         pz,J=transport(z,t,Q,f,g)
         p,I,_=chart.invert(ph.linear(m.co,t),pz+ph.linear(m.origins,t))
-        loc=marks.local.LocalChart(m.s.m,m.phase(t),t,p[:2])
-        W,_=loc.evaluate(p)
+        loc=FixedMaterialGuide(m.phase(t),p[:2])
+        W,guide_qa=loc.evaluate(p)
         post=ph.state(m,t,(W,I,p),co)['W']
         ref=chart.grid(99,57,(.339,.163));wr=m.geo(t,ref)
         wr=ph.state(m,t,(wr,np.broadcast_to(np.eye(2),(len(wr),2,2)),ref),co)['W']
@@ -101,7 +133,7 @@ def main():
         T=J@I@Y[:,1:3];gram=T@T.swapaxes(1,2)
         _,N,_,_,K,_=phys.geometry(Y)
         rr=ph.par.signed_radii(Y[:,0],m.s.gauge*N,p,np.sort(m.s.gauge*K,axis=1))
-        geom.append(dict(t=float(t),det_shear=[float(np.linalg.det(J).min()),float(np.linalg.det(J).max())],curvature=float(abs(K).max()),balls=float(min(rr)),diameter=phys.diameter(Y[:,0]),marked_chord=float(np.linalg.norm(Y[0,0]-Y[1,0]))))
+        geom.append(dict(t=float(t),guide_min_speed=guide_qa["min_speed"],guide_level_error=guide_qa["level_residual"],guide_pin_correction=float(np.linalg.norm(loc.diff,axis=1).max()),det_shear=[float(np.linalg.det(J).min()),float(np.linalg.det(J).max())],curvature=float(abs(K).max()),balls=float(min(rr)),diameter=phys.diameter(Y[:,0]),marked_chord=float(np.linalg.norm(Y[0,0]-Y[1,0]))))
         G.append(gram);X.append(Y);coar.append(p);mtlist.append(J@I)
         if j%4==0 or j==len(timegrid)-1:
             np.savez_compressed(filename,**outputs,phase=np.array([float(v) for v in timegrid[:j+1]]),G=G,world_six=X,raw_labels=coar,material_first=mtlist)
