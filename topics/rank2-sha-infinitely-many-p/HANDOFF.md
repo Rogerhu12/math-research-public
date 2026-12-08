@@ -33,3 +33,5 @@
 实际同步与恢复：2026-12-08 18:16:04 UTC，原生终端恢复，原部分克隆仍在；实际执行 git pull --rebase origin main，已读 origin/main **b104d5e5c9381d6525a5f9a1315d063ac9e7e6b8**；根 README 与本课题 README 相对前次已读提交 diff 均为空。离线期已公开的同内容环带源先留存于scratch再接纳远端跟踪版本，无未发表内容丢失。之后恢复原生git统一提交。
 
 Hamilton新奇邻候选的两条曲线E5/E18000已准备严格Actions证书：scripts/certify_hamilton_rank_one_pair.py，700个精确PARI系数与固定有理区间库，分别核实际最小模型/导子、Fricke奇符号及正中央导数；运行成功前不以数据库标签代替证明。新workflow只作本课题数学计算。
+
+实际同步：2026-12-08 18:19:42 UTC，原生部分克隆执行 git pull --rebase origin main，已读 origin/main **faa562ba05ff3cfaa1ebe4f6cc39e01ace53d1b1**；两份 README 相对前次已读提交 diff 均为空。
