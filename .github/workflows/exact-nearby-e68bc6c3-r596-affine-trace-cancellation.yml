@@ -1,0 +1,61 @@
+name: Signed affine traces against matched radial bubbles
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-affine-trace-cancellation.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  angular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Pull both rules and the signed compact consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/r508_physical_material_integral/matched_compact_condensation.py" "$d/r508_physical_material_integral/matched_affine_trace_cancellation.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Locate the signed cubics and consume each required original shard once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir bank out
+          python -m pip install numpy==2.2.6 -q
+          d=work/topics/visible-flex-exact-nearby/notes
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16136787984/zip > previous.zip
+          echo '12591a041d203d3b0d1c198e31c0a2ed7e663388e24fa938a7017bfd74ed8549  previous.zip' | sha256sum -c
+          unzip -jo previous.zip physical-boxes.json -d .
+          gh api 'repos/Rogerhu12/math-research-public/actions/runs/47927124421/artifacts?per_page=100' > inventory.json
+          PYTHONPATH="$d/r508_physical_material_integral" python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          from matched_compact_condensation import load_zip,cells
+          byname={a['name']:a for a in json.load(open('inventory.json'))['artifacts']}
+          for i in range(24):
+              a=byname[f'material-eight-shard-{i}-47927124421']
+              p=pathlib.Path(f'bank/bank-{i:02}.zip')
+              with p.open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/Rogerhu12/math-research-public/actions/artifacts/{a['id']}/zip"],stdout=f,check=True)
+              if 'sha256:'+hashlib.sha256(p.read_bytes()).hexdigest()!=a['digest']:
+                  raise ValueError('signed artifact digest')
+              end=max(row[2] for row in cells(load_zip(p)))
+              print(i,a['id'],a['digest'],float(end))
+              if end<4.29: p.unlink()
+              if end>=7.11: break
+          PY
+          OPENBLAS_NUM_THREADS=1 python "$d/r508_physical_material_integral/matched_affine_trace_cancellation.py" bank physical-boxes.json out/affine-trace-prices.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-affine-trace-cancellation
+          path: out/
+          retention-days: 2
