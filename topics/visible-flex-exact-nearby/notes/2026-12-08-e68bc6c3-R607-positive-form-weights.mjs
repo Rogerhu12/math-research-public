@@ -1,0 +1,31 @@
+/* New complete positive-form weights at the actual R607 field. */
+import {readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {positiveReferenceCurvature} from './2026-12-06-e68bc6c3-R487-positive-tail-supersolution.mjs';
+import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
+import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
+import {I as I160} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+const read=n=>readFileSync(new URL(n,import.meta.url),'utf8');
+const sha=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').update(s).digest('hex');
+const template=read('./2026-12-08-e68bc6c3-R593-forty-seven-positive-form-envelope.mjs');
+if(sha(template)!=='2d1683ab1b40c8ded2eb6084596ab7b452bcc2d1')throw Error('changed whole-form algebra');
+const once=(s,a,b)=>{if(s.split(a).length!==2)throw Error('changed whole-form anchor '+a);return s.replace(a,b);};
+let body=template.slice(template.indexOf('const {ONE:'),template.indexOf('if(process.argv')).replaceAll('export function ','function ');
+body=once(body,"W=I('.630'),b=I('.38820')","W=I('.6443'),b=I(side?'.4723':'.5506')");
+body=once(body,"F=I(side?'.000052512':'.000140464')","F=I(side?'.000159047':'.000278767')");
+body=once(body,"B=I('8.154')","B=I('8.155')");
+body=once(body,"dC=I(side?'.000015183':'.000020627'),dS=I(side?'.000015833':'.000023571')",
+ "dC=I(side?'.0000000008089461':'.000000001182016'),dS=I(side?'.000113766':'.000096790')");
+const price=Function('positiveReferenceCurvature','pairedFieldPrimitives','directedR487Metric','I160',body+'\nreturn lockedPositiveForm;')(positiveReferenceCurvature,pairedFieldPrimitives,directedR487Metric,I160);
+const readJSON=n=>JSON.parse(read(n));
+const pre='./2026-12-06-e68bc6c3-';
+const data=readJSON(pre+'amplitude-frozen-conformal-metric-data.json');
+const original=readJSON(pre+'R487-final-physical-turning-circles-receipt.json');
+const coverage=readJSON(pre+'R487-low-schur-complete-material-receipt.json');
+const ranges=[['4.67141821484547','4.67141821484578'],['6.23092033107525','6.23092033108071']];
+const current={roots:ranges.map(([a,b])=>({intervalQ160:[I160(a)[0].toString(),I160(b)[1].toString()]}))};
+const rows=[0,1].map(side=>price(data,original,current,coverage,null,side));
+const convert=x=>JSON.parse(JSON.stringify(x,(_,v)=>typeof v==='bigint'?String(v):v));
+const result={field:'R607 actual full C2 polar matching, R614 whole-positive supersolutions',scaleBits:128,rootRanges:ranges,sides:convert(rows)};
+writeFileSync(process.argv[2],JSON.stringify(result)+'\n');
+console.log('R607_WHOLE_FORM',JSON.stringify(rows.map(r=>({side:r.receipt.side,form:r.receipt.form,whole:r.receipt.whole,models:r.receipt.models}))));
