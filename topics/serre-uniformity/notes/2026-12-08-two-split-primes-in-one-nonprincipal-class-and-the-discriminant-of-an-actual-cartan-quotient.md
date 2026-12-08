@@ -1,5 +1,7 @@
 # Two split primes in one nonprincipal class and the discriminant of an actual Cartan quotient
 
+**Proof status update (8 December).** The Chebyshev argument below gives its stated near-linear pair whenever $L(1,\chi_K)\ge D^{-\delta/8}$, and hence the all-discriminant estimate with a Siegel constant. The exceptional-case section used Lemma 4.2 of arXiv:1506.01635v1. The passage to (4.10) on p. 19 does not account for several prime divisors of the same product. The exceptional-case proof and its claimed abundance for each specified class are therefore unverified in the stated range. The effective Cartan estimates, including the stronger absolute logarithmic endpoint, have a separate elementary proof in [the ideal-class minima and small-prime argument](2026-12-08-effective-same-class-split-primes-near-the-discriminant-and-all-actual-cartan-depths.md). Its prescribed-class abundance applies when $h_K<\log^3(2D)$.
+
 Let $E/\mathbf Q$ be non-CM. Fix an imaginary quadratic field $K$ with ordinary class number $h_K>1$, and let $D=|\operatorname{disc}K|$. For each exceptional $p>37$ having this quadratic quotient, let $h_p$ denote its maximum actual nonsplit-Cartan-normalizer depth. Set $g_p=\gcd(12,p+1)$ and $P_K=\prod_p p^{h_p}$. Write $d_E$ for the gcd of all positive pole orders of $j(E)$, with $d_E=0$ for an integral $j$, and put $k_p=\max(h_p,\min(2h_p,v_p(d_E)))$, where $v_p(0)=+\infty$. For every $\epsilon>0$ we have the **effective** bounds
 $$
  \prod_p p^{k_p}\ll_\epsilon D^{30+\epsilon},
