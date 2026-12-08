@@ -257,3 +257,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 17:08 UTC / C，48108074928的20步真实末场已过157相有限几何验，固定g相对峰.1591033；B1未缩物111真时片首全焦核仍余1,806,774叶。[复现与量词](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
 
 - 2026-12-08 17:16 UTC / C，48114503463真5相45步Gauss–Codazzi含两SE(3)周期，全部非零XYZ回传未同时过几何和谱；48115568177以1244592有向积分点把同一固定g归一常数夹到0.000489ppm。[原字段与严格分数界](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
+
+- 2026-12-08 17:15 UTC，B / 48108762295完成8个真实全物步至35，工件16192647224。另有48113576059采用同一255径结点目标，只在完整肩切片上作四种独立评估。新完整正帽检验触0bf9c3ba。

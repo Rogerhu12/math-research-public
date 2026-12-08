@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[第35真物](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)四Green范数.108189/.271628/.102834/.213538，半面积104.311424/104.331869，d9.333667；与同目标的27父相比共8个真物步。该目标的四张Cauchy网在外肩$z\simeq.049$出现$|\kappa|>8$，255径控的新圆周虽续至.203仍未过零。[两坐标与全角曲率窗](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。新正帽只恢复原.45抛物口，在整个盘上检查Gauss面积、世界一形式闭合和极规。全闭固定g、连续全管待付。
+
 第27物所用21径控虽在32,790盒内通过全弧Codazzi，四张实际Cauchy网却都在肩口外$z\simeq.049$出现$|\kappa|>8$。这给出数值退选理由。[完整有符号曲率窗与四次物理解](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)已以255径结点反选单一全帽度量。到$z=.20297$时圈上仍强需负曲率且细材网峰1.07872，首零和全焦未过。
 
 第27真物的新g在每侧先保可实际嵌入的整条.43负肩，越过弱圆弧特征半长后接21个独立径控。8213完整径盒|K|<.295895、出肩首段|K|<.00335；从该真实肩口重置的32790盒全圈/任弧Codazzi余≥.19159409/.04366763；半面积104.28089–104.35301。四新整价.110853/.278398/.105527/.224480，软帽同g及连续整管待付。[定义与原生回执](results/R940-one-new-complete-radial-sphere-metric-retains-the-entire-genuine-negative-shoulder-through-the-circular-wavefront.md)。

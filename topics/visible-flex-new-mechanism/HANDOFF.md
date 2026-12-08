@@ -34,9 +34,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
-第27物所用21径控虽在32,790盒内通过全弧Codazzi，四张实际Cauchy网却都在肩口外$z\simeq.049$出现$|\kappa|>8$。这给出数值退选理由。[完整有符号曲率窗与四次物理解](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)现从同一实际圆周的全角可容区间反选单一新目标。
-
-负肩原场和第27真物各自保留。全软帽实现、冻结同g精化及整个运动的连续管仍欠。
+[第35真物](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)四Green范数.108189/.271628/.102834/.213538，半面积104.311424/104.331869，d9.333667；与同目标的27父相比共8个真物步。该目标的四张Cauchy网在外肩$z\simeq.049$出现$|\kappa|>8$，255径控的新圆周虽续至.203仍未过零。[两坐标与全角曲率窗](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。新正帽只恢复原.45抛物口，在整个盘上检查Gauss面积、世界一形式闭合和极规。全闭固定g、连续全管待付。
 
 ## C exact jet extension
 

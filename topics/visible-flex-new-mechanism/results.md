@@ -301,3 +301,5 @@
 - [完整Cauchy圆周的双焦曲率窗、真实肩口的统一储备及两坐标四个实际场](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。
 
 - [整闭曲面上的内禀有限位移与双足管](<results/R940-intrinsic-first-and-second-derivatives-of-a-physical-displacement-control-both-feet-of-an-entire-thick-surface.md>)。75段540675材格的三阶导/正则性全封，48115366956在实际傅里叶速度上给出严格非零步 $2^{-146}$ 和全时 reach $>.2665000202$。[同一物上的两周期与面积回投](<results/R940-a-common-tangential-covector-eliminates-its-spatial-derivatives-from-the-complete-multiphase-gram-variation.md>)保住三积分量，单方向谱提案的独立76时最大对数比反升至1.068284。
+
+- [真实27→35、四个整球Green价和面积同降](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)。
