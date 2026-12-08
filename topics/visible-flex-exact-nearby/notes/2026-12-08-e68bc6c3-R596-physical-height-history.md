@@ -38,3 +38,15 @@ For example, in the archived three-term expansion insert \(w\in[1/1.112,1.726]\)
  \tag{3}
 \]
 This follows from the physical Fourier inequality applied to \(sB\) in \(\theta\), followed by \(d\phi=r\,d\theta\). The derivative of the zero-mean primitive is the difference of the densities with its mean removed; the orthogonal mean subtraction costs one. The independent conormal does not need projection. The broad real boxes alone yield \(r_{\max}<23.776,\ r_{\min}>1/3,\ s_{\min}>.7508,\ s_{\max}<2.764,\ |s_\theta|<16.055\), using \(W_\theta=-2(v_\tau M+v_\theta C)\). At \(\omega=3.5\), the factor in (3) is below .307 and the unrestricted \(B\) in the \(f_\phi\) term costs \(1/\omega+2/3\). The entire central generator integral after free transport therefore stays below 99 by the cited density table. Its ordered expansion through 400 terms has operator tail \(<1.2\,10^{-71}\). Every intermediate Fourier mode is allowed. The projected term \(\Pi Y\) now has exactly the angle and normalization of the continuous R606 Galerkin height. The quantitative joint inverse still requires its full feedback with both polar rows, the finite optical ports and the scalar bordering rows.
+
+
+**The priced material cut and the time inverse.** The [physical-height multiplier consumer](r508_physical_material_integral/matched_physical_height_compression.py) on the original 2952 closed cells gives the following strict bounds at the common scalar weight 2.5:
+
+| Half | Factor (3) | \(\int\|f_\phi\|_\infty/2\) | \(\int z/q\) | Compared generator integral |
+|---|---:|---:|---:|---:|
+| South | .04875855 | 6.28709148 | .67601600 | 16.19469266 |
+| North | .02486388 | 5.46055689 | .29060694 | 10.25323507 |
+
+The last column applies (3) to the \(m_0+f^2\) part and the unrestricted \(1/2.5+2/3\) to the \(f_\phi\) part. It includes the \(\langle R_++R_-\rangle\) equation and all free transports. Through 103 ordered insertions the total middle operator error is below \(1.42\,10^{-18}\). [Run 48046726903, artifact 16160284123](https://github.com/Rogerhu12/math-research-public/actions/runs/48046726903), JSON including LF SHA256 `65c048570705920fba438b69a9678848c4f9af5408631937c65d386acc9573f0`.
+
+For zero initial data let \(G,G_*\) denote the physical retarded height responses of \(\mathcal L,\mathcal L_*\). With \(u=\Pi Y\), the remaining interior history equation has left member \((I+\Pi G_*V_*)u\). The resolvent identity gives the exact two-sided inverse \(I-\Pi G V_*\) on material head histories. In particular an approximate history with uniform residual \(\epsilon\) on one inward half has height error at most \((1+L_e\,|\tau_m-t_e|\int_{\rm half}\|V_*\|_\infty)\epsilon\). This posterior uses (1) and contains every intermediate angle. It does not invert a terminal boundary row.
