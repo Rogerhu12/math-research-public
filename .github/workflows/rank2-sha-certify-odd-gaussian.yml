@@ -1,0 +1,35 @@
+name: rank2-sha certify both Gaussian rank-one twists
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/rank2-sha-infinitely-many-p/scripts/certify_odd_gaussian_rank_one_twists.py
+      - .github/workflows/rank2-sha-certify-odd-gaussian.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rank2-sha-certify-odd-gaussian
+  cancel-in-progress: false
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Partial clone, actual pull, rule diff and exact central-value certificate
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_TERMINAL_PROMPT=0
+          RANK2_CERT_DIR="$RUNNER_TEMP/rank2-sha-odd-gaussian"
+          git clone --filter=blob:none --sparse --depth=1 --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RANK2_CERT_DIR"
+          cd "$RANK2_CERT_DIR"
+          git sparse-checkout set topics/rank2-sha-infinitely-many-p
+          RANK2_REVIEWED=b5b76f30ee638375899331b23c33f74de486e9e6
+          git fetch --filter=blob:none --depth=1 origin "$RANK2_REVIEWED"
+          git pull --rebase origin main
+          RANK2_HEAD="$(git rev-parse origin/main)"
+          python3 -c 'import datetime; print("ACTUAL_PULL", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"))'
+          git rev-parse origin/main
+          git diff --exit-code "$RANK2_REVIEWED" "$RANK2_HEAD" -- README.md topics/rank2-sha-infinitely-many-p/README.md
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_odd_gaussian_rank_one_twists.py
