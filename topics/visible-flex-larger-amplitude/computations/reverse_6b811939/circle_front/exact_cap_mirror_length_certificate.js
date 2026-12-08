@@ -1,0 +1,11 @@
+'use strict';
+// Exact rational/dyadic bounds for a=17/10, y=13/30, Kpole=1.
+const B=1n<<96n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),lit=(a,b=1)=>[fl(BigInt(a)*B,BigInt(b)),ce(BigInt(a)*B,BigInt(b))],lo=a=>a.reduce((x,y)=>x<y?x:y),hi=a=>a.reduce((x,y)=>x>y?x:y);
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[1],a[1]-b[0]],mul=(a,b)=>{const p=a.flatMap(x=>b.map(y=>x*y));return[fl(lo(p),B),ce(hi(p),B)];},inv=a=>{if(a[0]<=0n)throw Error('nonpositive denominator');return[fl(B*B,a[1]),ce(B*B,a[0])];},div=(a,b)=>mul(a,inv(b)),sq=a=>mul(a,a);
+function isqrt(n){if(n<0n)throw Error('sqrt');if(n<2n)return n;let t=1n<<BigInt((n.toString(2).length+1)>>1);for(;;){const y=(t+n/t)>>1n;if(y>=t)return t;t=y;}}
+const rt=a=>{const p=isqrt(a[0]*B),n=a[1]*B,q=isqrt(n);return[p,q*q===n?q:q+1n];},lt=(a,b)=>a[1]<b[0],fmt=a=>a.map(x=>Number(x)/Number(B));
+function certificate(){const a=lit(17,10),y=lit(13,30),one=lit(1),yy=sq(y),k=sub(one,yy),A=mul(a,y),b=div(y,a),W=sub(k,sq(A)),V=sub(k,sq(b)),tr=add(a,inv(a)),tau=div(mul(sq(k),rt(W)),a),dz=div(mul(lit(4),sub(mul(V,rt(V)),mul(W,rt(W)))),mul(lit(3),tr)),Y=mul(mul(lit(2),y),sub(sub(one,div(yy,lit(3))),div(mul(lit(2),sq(b)),lit(3)))),ny=div(mul(lit(2),mul(rt(V),b)),k),nz=sub(one,div(mul(lit(2),sq(b)),k)),c=sub(one,div(mul(lit(2),sq(A)),k)),horizontal=sub(div(Y,tau),ny),room=sub(lit(16),sq(horizontal));
+ if(!lt(lit(0),W)||!lt(lit(0),V)||!lt(lit(0),dz)||!lt(lit(0),horizontal)||!lt(lit(0),room))throw Error('physical sector');
+ const H=add(sub(nz,div(dz,tau)),rt(room)),T=mul(tau,add(sub(lit(22,7),lit(2)),lit(1,48)));if(!lt(H,add(lit(2),c))||!lt(H,sub(lit(2),c))||!lt(c,lit(0))||!lt(lit(-23,48),c)||!lt(T,dz))throw Error('unproved mirror obstruction');
+ return{bits:96,tauMax:fmt(tau),shortCosine:fmt(c),rimHeightDifference:fmt(dz),maxShortHeightOverTau:fmt(H),rightFirstTurn:fmt(add(lit(2),c)),leftFirstTurn:fmt(sub(lit(2),c)),equalLengthExcessBound:fmt(T),strict:true};}
+module.exports={certificate};if(require.main===module)console.log(JSON.stringify(certificate()));
