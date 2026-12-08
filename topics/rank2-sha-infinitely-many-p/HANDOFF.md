@@ -68,3 +68,7 @@
 - 2026-12-08 02:45:15 UTC；持久 Git 元数据部分克隆后 git pull --rebase；本次已读 origin/main **9295fc5a88db761dddae6c2dc7d9e017e5880b6d**；两份 README 的 diff 均空。
 
 R1315 原件仍在工作目录 global-pending/R1315-publish，正式登记尚未完成。完整旧工作树已逐文件校验 5234 件后保存为 old-checkout-recovery/active-through-r1314-with-pending-20261208.tgz，大小 31992583 字节，SHA256 8f4bfe70819f20c29430ced6ee2d19cbae5e25a806566135928e296996375e30；原工作树已清理以释放空间。最新部分克隆的 Git 元数据已保存在 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git，指向 /dev/shm/rank2-sha-worktree；若内存工作树消失，应改 core.worktree 到持久的窄稀疏工作树并恢复 index 所指文件，不重写或丢弃可能未推的 commit。02:49 起执行器再次离线，继续用已授权文本接口保存完整源稿及 Actions 实际拉取/逐条推送。主目标未完成。
+
+## 最新整数证书与规则复核
+
+Actions run 47977655507 / job 147178948038 成功。2026-12-08 03:17:47 UTC 实际 git pull --rebase，已读 origin/main **aabdc9bb1af53023d6a97ce1ad402b1369d7bd8b**；相对已读 132d320a4696f6f709f228f3205b86e488836625，两份 README diff 均空。R1345 六曲线整数区间证书与十五个完整局部投影断言全部通过，脚本 SHA256 与完整日志回执已记入原证明源稿。执行器仍不可用，R1315 原件尚待恢复；继续用文本接口及实际 Git 工作流逐条登记。
