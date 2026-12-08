@@ -16,5 +16,11 @@
       "expected_bytes": 113152
     }
   ],
-  "scope": "Only reorganize the original natural Markdown sections of two inherited oversized texts. Keep original paths as complete heading indexes, every mathematical statement and relative-reference meaning, original history, and full reconstruction hashes. No arbitrary binary or data chunks, no scientific replay, ordinary terminal pull/rebase/push with README checks."
+  "scope": "Only reorganize the original natural Markdown sections of two inherited oversized texts. Keep original paths as complete heading indexes, every mathematical statement and relative-reference meaning, original history, and full reconstruction hashes. No arbitrary binary or data chunks, no scientific replay, ordinary terminal pull/rebase/push with README checks.",
+  "repair": {
+    "previous_run": 48115753379,
+    "previous_job": 147652569474,
+    "observed": "A later top-level heading made the old splitter treat earlier level-two sections as one oversized introduction. The size guard stopped before any commit or push.",
+    "change": "Split at every original level-one or level-two section; keep all original prose and title order. Retain the exact reconstruction check and the 100KB guard. Emit every genuine native pull/README record immediately, including if a later archive guard stops."
+  }
 }

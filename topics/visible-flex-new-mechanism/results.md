@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [非多项式外环的共权Taylor控制及已过149993叶](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)：48114461938尚余854盒、无严格点反例；新控制点差分核只续未决盒，完整管仍欠。
+
 - [第十九完整精确闭腰及原函数前三阶包络](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)：1637段/0余，保留四个实际角参数，以精确积分和双反射闭合；焦余>.00352846、正流支撑>.09263889。中央样条不变，剩余外环48114461938正接同一精确Γ。
 - [四次真实标量流几何恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)：48075663620，1437590有限足V降至2.681e−15、0新joint；末Gram.146601，旧ρ已退，保真实末场与其独立Q64身份。
 

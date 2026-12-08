@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；06:41根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）已实际双bootstrap/README核成功，旧48044740231在新成功后退役。每20min真双partial pull；15:03逐step核新成功及旧cancel。有限320min约20:18结束，**19:45前续**，新实际成功才退旧；不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。此前App故障见log；#57首403为12-08 15:19:23 UTC，全员停App，根15:31:24独探恢复，根/题blob仍同。再403全员停≥12min根独探；native与真pull持续。H<10KB/open<30KB、global专责全局。原生维护48106871266已终端快进ad4c41f2：367份纯JSON仅去空白，12份gzip原样，回收1534244B，题树197580624B；全部源码/参数token及原历史保留，skip-ci未重旧计算。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。此前App故障见log；#57首403为12-08 15:19:23 UTC，全员停App，根15:31:24独探恢复，根/题blob仍同。再403全员停≥12min根独探；native与真pull持续。#58于17:19:52 UTC首403，根17:32:14独探恢复、根blob同，待推草稿均保留。H<10KB/open<30KB、global专责全局。原生维护48106871266已终端快进ad4c41f2：367份纯JSON仅去空白，12份gzip原样，回收1534244B，题树197580624B；全部源码/参数token及原历史保留，skip-ci未重旧计算。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
@@ -21,7 +21,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 **[完整Cartesian核](results/R940-the-actual-nineteenth-cartesian-cap-has-a-continuous-focal-support-and-diameter-certificate.md)** 48103824250/J147610004365（56b7f1f5；e463ea0a）：真实物形不变，|q|≤.9两帽21928访问/12192叶/0余；两号焦矩阵严格正、A流支撑>.0368696、点球余>1.31216e−5。art16187353292/469750B/ec744adb。外环尚欠，未冒全reach；481005仅缺flint，补依赖前0科学循环。
 
-[精确闭腰与原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142/J147638332163（956aa29b；7a5add6e）保留19四角控、精确积分/双反射闭合；1637段全过，1−r|κ|>.00352846、A支撑>.09263889，三jet余<9.198e−14。art16190903387/535687B/754e59ff；表06a3eaff。与旧数值Γ独立差1.990e−13，不冒完全同函数；全核不变，外环用此明确新定义。剩余外环48114461938/J147647983919（8c0ccaecc）已执行：整三jet包络＋共权Taylor网，只证尚欠环，不重腰/核。
+[精确闭腰与原函数](results/R940-the-exact-closed-nineteenth-waist-and-its-position-primitives-have-a-complete-continuous-certificate.md)48111746142/J147638332163（956aa29b；7a5add6e）保留19四角控、精确积分/双反射闭合；1637段全过，1−r|κ|>.00352846、A支撑>.09263889，三jet余<9.198e−14。art16190903387/535687B/754e59ff；表06a3eaff。与旧数值Γ独立差1.990e−13，不冒完全同函数；全核不变，外环用此明确新定义。[外环首轮](results/R940-the-actual-nonpolynomial-annulus-admits-shared-taylor-controls-and-retains-its-first-certified-boxes.md)48114461938：149993叶过/854余，无点反例；art16191514855/66009b72，二进制1f471269。新真控制点差分核只续全部余盒，镜面对称须逐系数相等；未冒全管。
 
 同份19新ρ已另严得K<−249.787，故旧18障碍不偷移而新g确退。[旧36/24曲率合格g仍被弱弧Codazzi排除](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。48090461663科学步仍pending时已16:16核准取消，终态cancelled。[新g真实重价](notes/2026-12-08-the-full-flux-target-is-repriced-on-the-nineteenth-material-map-and-then-excluded-by-its-local-Cauchy-development.md)48106872248在原Q上log.501792/Gram.651678；物半面积96.43076，目标104.92219。此g连+.012领现又被[裸C²弱弧Cauchy定理](results/R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md)严退。下一复用已证真领至ℓ=.43，按完整实际Cauchy圈双焦K窗先设计可实现续段，再匹配19面积/Q及极帽；不拟死g。
 

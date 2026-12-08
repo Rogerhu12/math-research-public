@@ -120,7 +120,8 @@ def sections(text,maximum):
     hs=headings(text);candidates=[h for h in hs if h[0]>0]
     if not candidates:raise ArithmeticError("No natural Markdown section exists")
     level=min(h[1] for h in candidates)
-    cuts=[h[0] for h in candidates if h[1]==level]
+    cuts=[h[0] for h in candidates if h[1]<=2]
+    if not cuts:cuts=[h[0] for h in candidates if h[1]==level]
     prefix=text[:cuts[0]];parts=[text[a:b] for a,b in zip(cuts,cuts[1:]+[len(text)])]
     answer=[]
     for part in parts:
@@ -163,6 +164,8 @@ def record_pull(cfg,old,receipt):
     hpath.write_text(text)
     receipt.setdefault("actual_pull_checks",[]).append(dict(at=stamp,checked_head=checked,public_main=remote,
         root_readme=cfg["root_readme_blob"],topic_readme=cfg["topic_readme_blob"]))
+    print("ACTUAL_ARCHIVE_PULL_RULE_CHECK",json.dumps(receipt["actual_pull_checks"][-1]),flush=True)
+    (OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
     return remote
 
 def main():
@@ -194,7 +197,10 @@ def main():
             if byte_hash(raw)!=pinned[str(path)]:
                 raise ArithmeticError("Archive changed since trigger; inspect its difference: "+str(path))
             if len(raw)!=item["expected_bytes"]:raise ArithmeticError("Inherited archive size changed: "+str(path))
-            prefix,parts=sections(raw.decode("utf-8"),cfg["maximum_section_bytes"])
+            text=raw.decode("utf-8")
+            print("ACTUAL_ARCHIVE_NATURAL_HEADINGS",json.dumps(dict(path=str(path),bytes=len(raw),
+                first_heading_positions=[(x[0],x[1]) for x in headings(text)[:12]],heading_count=len(headings(text)))),flush=True)
+            prefix,parts=sections(text,cfg["maximum_section_bytes"])
             index=prefix.rstrip()+"\n\n"
             index+="此历史文稿按原有数学章节整理。下列标题保留原锚点，每节正文及原相对路径含义均保留；原完整字节见提交 "+parent+" 的同一路径。\n\n"
             records=[]
