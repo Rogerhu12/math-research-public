@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生17:23 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生17:47:52 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
 
 ## 最新已核与恢复
 
@@ -50,6 +50,19 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 **R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md)。七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
 
 核验：root/global/kummer全文独审且三次重算全部Legendre矩阵；真二扭保E[2]、六probe非pole、两组消e及两枚pole存在量词分别核验。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：contactbudget
+
+**R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts**（已证明）：[完整证明](results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md)。任实际P、各原K可不同、0<J<1728及小素无额外极，原普通pole类b给d=h−vp(b)。每1≤j≤d，原J或J−1728真偶接触w在同一r≠p满足j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)；Aj来自原分母LB=vp(B^(p−1)−1)，Cj来自实际Chebyshev位或真实端点赋值。两精度不等则两侧分别强制，等时至少一侧。原Tate给LB≥min_q(vp pole阶+vp(q−χKp(q)))≥2h，唯一最小则等；h1唯一最小2时，或p入b，或真正接触同时exact residue深1及p不整除其真实重数。特殊±2保F ram、剥系数p恰一次，sinh/cosh全部余项严格支付；不同p不冒称素集互异。
+
+核验：root/global/height全文独审；两槽单位矩阵、endpoint高项严格界、同一r的完整原重数及唯一原pole log最小值核验。
+
+
+同步进行：17:47:52 UTC原生终端重试仍unavailable；已重跑actual-pull job147676906343，公pull步骤完成、私pull步骤仍进行，未伪记完成。17:55 UTC另核当前公21db8e3effcba706aaaa64d100dfc5bf6f8158f0、私e9298d2ab6bef1af8afe2c443bdd8009e1819160上的根/题/私根README，三blob均与已读相同；实际pull回执取得后补记其确切head/UTC。root另读Studnia 2611.37466 Prop4.29/Cor4.30–4.32原文以校准局部量词，未作新全球排除或未证输入；Jaswal固定层方法已见旧R1062/R1007及文献审计，不重计。
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

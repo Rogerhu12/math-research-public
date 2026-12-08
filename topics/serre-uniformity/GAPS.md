@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts**（已证明）：[完整证明](results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md)。任实际P、各原K可不同、0<J<1728及小素无额外极，原普通pole类b给d=h−vp(b)。每1≤j≤d，原J或J−1728真偶接触w在同一r≠p满足j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)；Aj来自原分母LB=vp(B^(p−1)−1)，Cj来自实际Chebyshev位或真实端点赋值。两精度不等则两侧分别强制，等时至少一侧。原Tate给LB≥min_q(vp pole阶+vp(q−χKp(q)))≥2h，唯一最小则等；h1唯一最小2时，或p入b，或真正接触同时exact residue深1及p不整除其真实重数。特殊±2保F ram、剥系数p恰一次，sinh/cosh全部余项严格支付；不同p不冒称素集互异。
+
 **R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md)。七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
 
 **R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers**（已证明）：[完整证明](results/R2119-forced-ordinary-primes-of-the-original-shifted-contact-at-retained-cartan-layers.md)。四个d=19/43/67/163精确CM分支、0<J<1728，原普通pole类阶b留下m=P/b。对每p≡1(4)的每一p^j|m，同一原J−1728的cyclotomic因子由二处+2、d处−2端点强制χ4d负的奇估值素r；原ns Cartan排错误分裂方向，故r≡1(4)、惰于k、精确order2p^j、r∤N。原ordinary Gaussian迹非零且被全N整除，r≥N²/4，原接触v_r(J−1728)≡2(4)；每(p,j)素数不同。缺这些真接触即全部p≡1(4)原层落入同一类阶b。Δ平方类−d时还给r≡−χ−3(r) mod2p^j。N可奇，任多其他接触不能替代这同一素数消费者；大类阶/大正接触仍开放。

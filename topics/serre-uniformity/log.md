@@ -174,3 +174,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
 核验：root/global/kummer全文独审且三次重算全部Legendre矩阵；真二扭保E[2]、六probe非pole、两组消e及两枚pole存在量词分别核验。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md完整证明及五表同步。
+任实际P、各原K可不同、0<J<1728及小素无额外极，原普通pole类b给d=h−vp(b)。每1≤j≤d，原J或J−1728真偶接触w在同一r≠p满足j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)；Aj来自原分母LB=vp(B^(p−1)−1)，Cj来自实际Chebyshev位或真实端点赋值。两精度不等则两侧分别强制，等时至少一侧。原Tate给LB≥min_q(vp pole阶+vp(q−χKp(q)))≥2h，唯一最小则等；h1唯一最小2时，或p入b，或真正接触同时exact residue深1及p不整除其真实重数。特殊±2保F ram、剥系数p恰一次，sinh/cosh全部余项严格支付；不同p不冒称素集互异。
+核验：root/global/height全文独审；两槽单位矩阵、endpoint高项严格界、同一r的完整原重数及唯一原pole log最小值核验。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
