@@ -359,3 +359,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 19:44 UTC，cap。登记精确环面抛物点的联时主符号条件2aa46c8a；新完整真实物理导与共同两周期、初径自由在8a614097。课题外仅改既有 `.github/workflows/integrated-bour-torus.yml` 的时限为150分钟（c279e169），留余给全时完整刚体标记、曲率和度量留验；此前已启动的两原run保持原快照。
 
 - 2026-12-08 19:47:05 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48145532298已真partial pull并核c3ea4f6c基线16487 blob；选定对象fetch在普通have协商下漏给promisor blob，未修改参数。对照Git主源promisor-remote.c，补原生相同fetch.negotiationAlgorithm=noop及禁子模块选项，只续确定维护，不换身份/不请求REST/不重科学。
+
+- 2026-12-08 19:47:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排1175份12月1–6日旧JSON，回收5632564B；完整参数/原字节/源和历史全保，维护run 48146164847，零旧科学重算，继续整域g与法管。
