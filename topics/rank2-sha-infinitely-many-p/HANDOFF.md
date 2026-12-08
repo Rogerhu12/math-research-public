@@ -21,3 +21,9 @@
 由真实普通 Frobenius 恢复惰素处原第三位，并用 Cartier 送入固定水平权十四空间。仍须读取指定原 CM 点的二阶系数。[完整证明](results/R1317-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)。
 
 实际同步：2026-12-08 01:43:48 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4381f9266a46d4dffb453d69f0b9ed4c189287b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1318：原立方导数的两个独立球周期极限
+
+两个完整有向球周期分别收敛至原切向周期，原零常数项保证旧截口无关；共同实相位不提供符号或原和的非零性。[完整证明](results/R1318-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md)。
+
+实际同步：2026-12-08 01:43:51 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ddd3aa4f3efe494d539d6ecca31595c0947853b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
