@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1436（两条原曲线的四次Hamilton模型、二维三进旧模与精确genus切向）**。以导子16的实际 Ω、Ω²=q−8 构造同一 B2∞ 上 E225×E−1800 和 E−200×E25，原完整 signed 首导各与此前模型差单位。旁角色 Ωq5 的四个参考已严格秩零。E−200 三进 W1 恰由两全toric线铺满，unipotent 作用矩阵及5处两种完整匹配已算清；两weight-one的另一虚CM域分别Q√−15、Q√−10。p≡47 mod120的普通CM切向在原GK的迹为零，不能替代原K角导；其经典holomorphic二点行列式也因唯一秩二因子而为零。此新输入保留原判据，尚未证明无穷p非零。[完整证明](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。
+
 - **R1435（两固定四元数旧表及同一原principal数位的联合分布）**。对原 B3∞、B2∞ 两张固定 old 表和同一环类参数，在任意惯素趋无穷、任意导子深度上证明各实际 norm 属中的乘积 Brandt 分布；对深度至少二，真实 s/p^{d−1} 也与两表联合均匀。用 ALMW8.1 与 EL1.8 的原一般假设，补固定 old coset、7处无限水平、混合与 circle 常数项。原整一阶和仅得 o((p+1)N²)，原导数精确消零所迫 N 整除仍未被排除。[完整证明](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)。
 
 - **R1434（真实Hamilton首层周期的单位傅里叶支撑在惯素中依密度趋无穷）**。对固定任意阈值 d，在惯素中相对密度一的集合上，f3、f1 与 f1−f5+f3 各真实首层完整表均有多于 d 个物理 p-unit 傅里叶系数，并有阶不除任给固定数的单位角色。证明用同一表示的真实旋转单位差、固定增水平 Brandt 计数、私有素理想上的独立 Kummer 条件和有限值表的可逆递推；f3 的系数已付清整个 old 字符，是真 primitive 中央周期。第三个向量的整个 principal 级数恒零，故此结论明确不能替代原零角首导的无穷非零。[完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)。

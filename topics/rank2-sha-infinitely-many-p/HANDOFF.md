@@ -31,3 +31,9 @@ R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位�
 对原 B3∞、B2∞ 两张固定 old 表和同一环类参数，在任意惯素趋无穷、任意导子深度上证明各实际 norm 属中的乘积 Brandt 分布；对深度至少二，真实 s/p^{d−1} 也与两表联合均匀。用 ALMW8.1 与 EL1.8 的原一般假设，补固定 old coset、7处无限水平、混合与 circle 常数项。原整一阶和仅得 o((p+1)N²)，原导数精确消零所迫 N 整除仍未被排除。[完整证明](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)。
 
 实际同步：2026-12-08 19:27:53 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **650deeadd067988e1603ef0ac8e3e0d3aa401e08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1436：两条原曲线的四次Hamilton模型、二维三进旧模与精确genus切向
+
+以导子16的实际 Ω、Ω²=q−8 构造同一 B2∞ 上 E225×E−1800 和 E−200×E25，原完整 signed 首导各与此前模型差单位。旁角色 Ωq5 的四个参考已严格秩零。E−200 三进 W1 恰由两全toric线铺满，unipotent 作用矩阵及5处两种完整匹配已算清；两weight-one的另一虚CM域分别Q√−15、Q√−10。p≡47 mod120的普通CM切向在原GK的迹为零，不能替代原K角导；其经典holomorphic二点行列式也因唯一秩二因子而为零。此新输入保留原判据，尚未证明无穷p非零。[完整证明](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。
+
+实际同步：2026-12-08 19:27:57 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92f58256f1dc502e410026d6c3ac3c3b5b86a8cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
