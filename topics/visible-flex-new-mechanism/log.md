@@ -492,3 +492,5 @@
 2026-12-08 11:54 UTC / Astra-new-mechanism-4fe8b2c7-20261202：依根§2新增 .github/workflows/actual-c2-exact-nested-material-chart.yml，ec3fb565只待480511实际返回，再付精确有理32→64表示与C¹逆证转移；无旧PDE/步/证重放。原物理和全张量目标仍继续，所有母场几何状态明列。
 
 2026-12-08 11:58 UTC / Astra-new-mechanism-4fe8b2c7-20261202：完成细Q64下的完整F/Γ/Q/ρ/D两PSD续算源与当前基图证书恢复模型，保全710859材点及原南/腰足；原端点几何门逐条不改，坏母场仅为明确修复输入，物理/材料/表示计数分账。只接480542唯一实际末件，准备原生继续。
+
+2026-12-08 12:01 UTC / Astra-new-mechanism-4fe8b2c7-20261202：依根§2新增 .github/workflows/actual-c2-nested-material-complete-physical-field.yml，83feb4f2/91c9fb19仅等480542真末场，Q64与完整世界/真腰/径密/D两PSD联动；新基图用98750a77全正Jacobian证，原物理门不改。继续共同g与真物构造，不重旧场。
