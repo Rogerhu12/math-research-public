@@ -35,3 +35,5 @@
 Hamilton新奇邻候选的两条曲线E5/E18000已准备严格Actions证书：scripts/certify_hamilton_rank_one_pair.py，700个精确PARI系数与固定有理区间库，分别核实际最小模型/导子、Fricke奇符号及正中央导数；运行成功前不以数据库标签代替证明。新workflow只作本课题数学计算。
 
 实际同步：2026-12-08 18:19:42 UTC，原生部分克隆执行 git pull --rebase origin main，已读 origin/main **faa562ba05ff3cfaa1ebe4f6cc39e01ace53d1b1**；两份 README 相对前次已读提交 diff 均为空。
+
+实际同步：2026-12-08 18:19:59 UTC，原生部分克隆执行 git pull --rebase origin main，已读 origin/main **06866c5f407ef0f4148a85b5def825e3590e9a11**；两份 README 相对前次已读提交 diff 均为空。
