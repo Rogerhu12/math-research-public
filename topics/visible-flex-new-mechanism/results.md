@@ -381,3 +381,5 @@
 - [共同度量联时校正的抛物点条件](results/R940-a-nonflat-parabolic-material-point-forces-quadratic-time-contact-in-the-shared-metric-normal-symbol.md)：在精确环面的非平抛物点，固定核向的法曲率随核线转角平方消失。相邻两时的任意横应变校正若有全右逆，其范数至少按时间间距的逆平方增长；特殊可积残差仍可满足相容式。
 
 - [同一固定两标C²材料图的任意点六迹](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)与[三次物材联合步的独立焦拒收](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)，原任务48141367333/48144398264均实返。首末完整reach及同末双宏已封，新的独立材/物回溯保原阈值。
+
+- [固定负尾完整度量下的八次真实世界步](notes/2026-12-08-eight-actual-world-steps-reduce-the-fixed-negative-collar-complete-metric-error.md)：实际d51c1aa0/48139897327，完整710859点Gram .286041→.177067，990180几何足通过；新世界无旧连续管继承，继续共同g。
