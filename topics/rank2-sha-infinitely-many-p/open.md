@@ -52,6 +52,8 @@ p\mid d/\gcd(d,I_{q,r}^2)
 $
 都给 $E_{225}$ 的整个通常 $p$ 主部有限。全部 $p$ 射线组、两个未平均环面因子 $qr$、单轴根号及积分互反均已保留。无穷辅助素对的可容性已证，尚须证明这些整数商具有无限多个不同的惯素因子。[完整双惯符号](results/R1453-two-inert-auxiliary-primes-and-one-mixed-residue-symbol-for-the-fixed-rank-two-curve.md)
 
+R1455进一步给两张固定有理对角表 $f_{EE},f_{RR}$，同处 $B_{3,\infty}$。两个不同残域中的实际 $\delta$-Weil 配对构成 $B_{q,r}$，其坐标为固定单位乘 $\operatorname{N}\det(w_q,w_r)$，没有把两地挠点强行识别。每个研究惯素及任意深度，都能正密度选 $q$ 再选 $r$，使这个已知两点张量和 $RR$ 原混合符号同时为单位。完整对角比较保留 $RR$ 的平凡角色修正；有限通常主部时 $EE$ 混合指数的估值恰为 $v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$，原 $ER$ 指数为其一半，深度只须超过固定精度损失。尚缺原 $EE$ 或 $ER$ 混合符号在无穷研究素数上的非深消零；两个比较符号可取单位已经付清。[两原对角表与完整校准](results/R1455-two-rational-diagonal-tables-and-the-mordell-weil-calibration-of-the-original-mixed-symbol.md)
+
 ## 三条原对数测试的完整算术群和有限旧空间
 
 R1449在同一真实二变量源 $H_X,H_S$ 上保留全部三进两图、27点投影、秩零中心常数及原矩阵 $B=\left(\begin{smallmatrix}1&-2\\2&1\end{smallmatrix}\right)$。各原通常主部无限时，得到对完整余变量仍成立的条件对数恒等式。其分布协变已由R1451推进整个 $U_2(\mathcal O_K[1/p])$ 的固定旧同余群；没有用未经证明的生成元断言。
