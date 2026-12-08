@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-the-456-fine-Gram-continuation",
+  "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_456_material_continuation_4f20805d.json",
+    "--plan-sha256",
+    "d59c9a1d389fae2d0d4423b2b7d0caaf15c12b905bbfe13402ea19ba3cace013",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

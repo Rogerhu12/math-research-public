@@ -1,0 +1,104 @@
+{
+  "schema": "q151-actual-456-H040-soft-free270-archive-before-next-read-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "recorded_utc": "2026-12-08T08:45:30Z",
+  "archive": {
+    "run_id": 47983050557,
+    "job_id": 147196806340,
+    "source_commit": "18aaa4fa1696516bf8d81d64b845279c228e04ae",
+    "archive_id": 16149529601,
+    "archive_name": "q151-extension-47983050557-1-H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles",
+    "archive_bytes": 1358617,
+    "archive_sha256": "007d6e5e0b25dfa898fbd16df9b9e06bb5a0e062f8e1f7619da62000a93e0635"
+  },
+  "physical_steps": {
+    "calculation": "failure",
+    "array_archive": "success",
+    "small_receipts": "success"
+  },
+  "source_report": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47983050557/extension-1-H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles/output/actual_H040_soft_free270_surface_curvature_space_and_measured_material_sources.json",
+    "bytes": 10421,
+    "sha256": "90b1062e7eb17573a74d3102e5eca00ddb45820670834a34ff0303c708553853",
+    "git_blob": "b715093c912f9f6d04a2759473f2398ffff631b8",
+    "ref": "99360ae113bc4199890edae51c67af8490b29a40"
+  },
+  "run": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47983050557/extension-1-H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles/run.json",
+    "bytes": 27413,
+    "sha256": "a589ee46c419d2193b34731aadc81abec1d1c8c8e89d72d23e70c6c2ef87821d",
+    "git_blob": "e464095efa0b8ac5b55ea057f98d21ed1557bf46",
+    "ref": "99360ae113bc4199890edae51c67af8490b29a40"
+  },
+  "stop": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47983050557/extension-1-H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles/output/fine_gram_material_search_stop.json",
+    "bytes": 6192,
+    "sha256": "626b62d032119b1a10f64469f66efc2d72437ea73021fbd5d72c6b10687de61e",
+    "git_blob": "975b500a052cab79b41dfa531874ddb7625ff0bc",
+    "ref": "99360ae113bc4199890edae51c67af8490b29a40"
+  },
+  "stop_type": "TimeoutError",
+  "stop_message": "Saved accepted state and any completed reference border are retained",
+  "direct_report": {
+    "accepted_updates": 4,
+    "current_x": "1a44e2163cd9b3f44812cfdb922c66b6cff9a7995ad81186c65907362eb8203f",
+    "current_d": "8165835ec7aa7c17441101a0a3295e1ac6ace51aa056df27b6393a540372fdca",
+    "projected_inf": 0.01721657527494047,
+    "stationarity_gate": 0.00002,
+    "stationary": false,
+    "membrane_J": 0.00086047401879963,
+    "bending_J": 0.03666255153668164,
+    "total_potential_J": 0.04239370745956114,
+    "finger_N": [
+      2.2008279279720786,
+      2.201005347045862
+    ],
+    "amplitude_ratio": 0.7401528695607963,
+    "source_results_present": [],
+    "face_grids_present": [],
+    "scope": "Actual producer scalar report only. Saved NPZ arrays, full accepted prefix and unfinished material cursors still await the signed pure reader."
+  },
+  "reader": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+    "bytes": 8825,
+    "sha256": "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832",
+    "git_blob": "2373a4bc277a99a52627a6fa16679589f7fab739",
+    "ref": "18aaa4fa1696516bf8d81d64b845279c228e04ae"
+  },
+  "bound_plan": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_soft_free270_after_the_456_material_continuation_4f20805d.json",
+    "bytes": 1648,
+    "sha256": "d59c9a1d389fae2d0d4423b2b7d0caaf15c12b905bbfe13402ea19ba3cace013",
+    "git_blob": "8bfe52efff23a2a595044f59a29031967d59d0f2"
+  },
+  "bound_job": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_soft_free270_after_the_456_material_continuation_4f20805d_job.json",
+    "bytes": 443,
+    "sha256": "aa72638cc0498198b344bc79d42e876924384c249306a861c95009f982391d8b",
+    "git_blob": "ef6d720743cf5c699a5ce0047d87f95e245f2000"
+  },
+  "prebound_only_archive_changed": true,
+  "current_report_promoted": false,
+  "actual466": {
+    "source_commit": "e15e7bb461c0e8708a7dc0f633e3eb9664dc8dde",
+    "run_id": 48021038067,
+    "plan_job": 147321898254,
+    "H6": 147324342039,
+    "H8softsync": 147324342062,
+    "H4probe": 147324342125,
+    "isolated_restore": 147324342123,
+    "observed_utc": "2026-12-08T08:45:30Z",
+    "state": "Plan succeeded; H6/probe/isolated restore reached Step6, H8 then queued. No result interpreted as passed."
+  },
+  "rules": {
+    "label": "R150",
+    "run_id": 48006481377,
+    "previous_job_id": 147308521399,
+    "source_commit": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+    "requested_utc": "2026-12-08 08:43:31 UTC",
+    "scope": "Rerun only the completed rules-refresh job.",
+    "reason": "Requested early while new Actions workers are queued.",
+    "actual_public_pull_deadline_utc": "2026-12-08T09:18:29.824624Z",
+    "actual_pull_completed": false
+  }
+}
