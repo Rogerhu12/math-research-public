@@ -33,8 +33,9 @@ class Map:
         self.lin=[[A(int(i==j))+sum(A(z[i,j])*a for z,a in zip(basis,cb[-6:])) for j in range(3)] for i in range(3)]
         if h==0:m0=F(23330921739831555,10**14)
         elif h==F(1,16):m0=F(23330648524606955,10**14)
-        else:raise ArithmeticError('normalization time lacks prior directed enclosure')
-        self.s=((A(F(233334319,10**6))+arb(0,2.**-44))/(A(m0)+arb(0,1.e-13))).sqrt()
+        else:m0=None
+        mean=A(m0)+arb(0,1.e-13) if m0 is not None else self.under.area()
+        self.s=((A(F(233334319,10**6))+arb(0,2.**-44))/mean).sqrt()
         self.width=[A(F(31,100)),A(F(72,100))]
         self.inv=[1/(z*z)+arb(0,8e-14) for z in self.width]
         self.n=[];self.p=[]
