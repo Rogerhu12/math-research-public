@@ -1,6 +1,6 @@
 /* New clipped-middle curvature input for R603. Original 2952 boxes remain
  * coefficient enclosures; only this new eta/xi window is subdivided here. */
-import {readFileSync,writeFileSync} from 'node:fs';
+import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {I,U,add,sub,mul,abs,sym,toFloat,fromFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric,MetricSplit} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
@@ -13,11 +13,18 @@ for(const [path,sha] of Object.entries(ids)){
  const b=readFileSync(new URL(path,import.meta.url));
  if(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==sha)throw Error(path);
 }
+function uniqueInput(root,name){
+ const found=[];
+ function walk(path){for(const d of readdirSync(path,{withFileTypes:true})){
+  const p=path+'/'+d.name;if(d.isDirectory())walk(p);else if(d.isFile()&&d.name===name)found.push(p);
+ }}
+ walk(root);if(found.length!==1)throw Error('ambiguous input '+name);return found[0];
+}
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8')),
  data=read('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'),
  old=read('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json'),
  models=[old.eta,0,1].map(eta=>directedR487Metric(data,{eta,lambda:old.lambdaMetric,order:2})),
- input=readFileSync(process.argv[2]);
+ input=readFileSync(uniqueInput(process.argv[2],'metric.json'));
 if(createHash('sha256').update(input).digest('hex')!=='6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e')throw Error('metric identity');
 const rows=JSON.parse(input),eta=I('1.000014e-7'),xi=I('.00010022'),
  rs=4.671418214845624,rn=6.230920331077978,pad=1e-10,output=[];
