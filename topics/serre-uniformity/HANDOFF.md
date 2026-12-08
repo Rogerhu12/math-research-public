@@ -14,6 +14,10 @@ R2118全深主理想已推2023cf4ef7a4203a1940d0246c3e8cbe3f2fb156；倍深字�
 
 ## 本轮完整结论
 
+**R2118补充：所有浅极点的普通类群行与单极点全族**（已证明）：[完整证明](results/R2118-ordinary-class-rows-at-every-shallow-pole-and-a-one-pole-family.md)。原$V=\mathrm{Cl}(K)[p]$上的p处缺陷F与每个真实浅pole剩余行L_q必须满足$F=\sum_{q\in S}c_qL_q$且每个$c_q\ne0$；这也是具有指定p惯性和准确tame支撑的度p反循环ray字符存在的充要条件。全深虚p幂理想的精确截断权中，低于截断的最小值须至少两次。每固定p可构造无限K及非零$\ker F$类；选真实单pole使该行不相容，再在同一CRT进程逐一排所有其他K′，得$J=1728-d(A/q^p)^2$的整进程全部$p'>37$满射，可加任多估值一正接触。全相容行与一般原J仍留。
+
+R2119上轮已推f86a69189cdddcbd0d728549a18976e0cfda2688，完整分母及有限地证明如下。
+
 **R2119：小Frobenius、超多项式分母与同一邻点系统**（已证明）：[完整证明](results/R2119-superpolynomial-denominators-and-the-same-original-neighbor-packets.md)。原类数一K的首层异常若有真实浅pole乘积S>1，则$\log S\ge(1/(2d)-o(1))\log^2p/\log\log p$，$d=[(K\mu_{(12,p+1)})^+:\mathbf Q]\le4$；真同CM比较时d=1。所有非整J的$\operatorname{den}(J)^{1/p}$超过每个固定p幂。完整有限地饱和Fourier矩阵给每个原PS型所有阶>4的$r\log\operatorname{den}(J)\ll p^2\log p$，故在原实S3二号域假设下，除$O(p\log\log p/\log p)$系统外，同一$A_g^{\epsilon^j}$沿原$\mathbf Q\subset F_2\subset F_6$两次增秩且解析阶≥5。若全部pole有p²深，则所有适用系统均检测每个原邻点映射，不限K类数；未宣集体高秩矛盾。
 
 证明分母超多项式后直接消费有限地矩阵，未调用探索稿的复处Hecke算子。小split Frobenius的同一实际p²根、产品环内无碰撞、一个D和Bα控制全部q及全部pivot已写完整。全p²深给每个系统非挠；相应原实S3假设下同F2/F6两秩与阶≥5，不构成总矛盾。
@@ -28,7 +32,7 @@ R2118全深主理想已推2023cf4ef7a4203a1940d0246c3e8cbe3f2fb156；倍深字�
 
 ## 接着完成的完整源
 
-1. ordinary class全浅pole行及单pole满像族：53ec6030/blobaf209736，notes/2026-12-08-the-ordinary-ideal-class-test-at-every-shallow-pole-and-a-one-pole-family.md。root全文读并自核F=Σc_qL_q各c非零、ray extension充要、加权最小值至少两项；gcd已正式。单pole及有限全部K′由CM真实trace逐排的完整构造已读，接着正式化。
+1. ordinary class全浅pole行及单pole满像族已正式化，见本轮；实际标准恒等式j−1728=c6²/Δ符号已修，余下全相容行继续开。
 2. 固定四个CM二次twist genus-Heegner：a3900056/blob847f5302，notes/2026-12-08-fixed-level-genus-heegner-points-on-the-two-original-quadratic-twists.md。root全文核固定分母、环导g、未除h_g全属和；CCL刊版Th2.14及FH有限局部条件原引文现已读。R1712原完整页blob068992f0已读；新5/6和12/5窗仅Sha的固定Σ外部分、指定p>163，旧有条件全Sha BSD1不能冒充已付。
 3. global两不同D消秩一分母67fef3be/blob700d727c root全文已核，2处可D5mod8修正保留。混合Cartan全dyadic af9f0d04/blobf939efa4待全文，必须核实际积分格/对应次数；不从消息登记。global继续固定CM全层扭曲曲线的同一rank1商/局部整数对数路线，尚无反向非零。
 4. height实/2、3大小129733b6已全文核DavidTh2.1；ca1152ee prime-index、a47f5ff0 division-unit、32547411 quartic待全文。最新固定小contact全文ae622119/blobeb369db6（同名small-contacts note）尚未root读：含2/3精确价、同小素统一号、χ12(ab)与原p阶、正密度两分支。后续3/5阶消息未登记，须等完整源；EDS B1=1不能套B1>1定理。
@@ -39,3 +43,4 @@ R2118全深主理想已推2023cf4ef7a4203a1940d0246c3e8cbe3f2fb156；倍深字�
 类数一非整输入现迫原分母极大及多数/全部同型增秩；整j、变化h_K>1、全部ordinary class行相容、任大R/t、更高秩/大Sha、所有half条件相容仍留。同一原theta/三spin/八面体或固定CM标曲线商的反向非消失未付。Cheb可选极点不能当给定分母必有；共同幂不使原表示升层；全类群不代指定等型；满像校准族不是异常反例族。2509.18275v1 §3 Lem6缺口仍未修。不在阶段结果收尾，完成一个子问题继续open。
 
 run47948654207/job147113534001 actual git pull --rebase：公2026-12-08T00:56:24Z已读a42af70331bd5f57ad3a39b3487a2d9e66f69cbb，私2026-12-08T00:56:31Z已读76c05357888cd817642bfc79401de8a1f60b14e9；三README blob无变，root已读回执及空差异。
+原生本次提交前回执：2026-12-08 01:04:04 UTC读63b59b722044f2586bf9d337e788c1d7352f09dd；2026-12-08 01:04:18 UTC读e334a81acacf50c53835347039ca09b575a159c7；全部actual git pull --rebase后根/题README无差异。

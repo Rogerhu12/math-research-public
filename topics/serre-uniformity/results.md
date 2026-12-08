@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2118补充：所有浅极点的普通类群行与单极点全族**（已证明）：[完整证明](results/R2118-ordinary-class-rows-at-every-shallow-pole-and-a-one-pole-family.md)。原$V=\mathrm{Cl}(K)[p]$上的p处缺陷F与每个真实浅pole剩余行L_q必须满足$F=\sum_{q\in S}c_qL_q$且每个$c_q\ne0$；这也是具有指定p惯性和准确tame支撑的度p反循环ray字符存在的充要条件。全深虚p幂理想的精确截断权中，低于截断的最小值须至少两次。每固定p可构造无限K及非零$\ker F$类；选真实单pole使该行不相容，再在同一CRT进程逐一排所有其他K′，得$J=1728-d(A/q^p)^2$的整进程全部$p'>37$满射，可加任多估值一正接触。全相容行与一般原J仍留。
+
 - **R2119：小Frobenius、超多项式分母与同一邻点系统**（已证明）：[完整证明](results/R2119-superpolynomial-denominators-and-the-same-original-neighbor-packets.md)。原类数一K的首层异常若有真实浅pole乘积S>1，则$\log S\ge(1/(2d)-o(1))\log^2p/\log\log p$，$d=[(K\mu_{(12,p+1)})^+:\mathbf Q]\le4$；真同CM比较时d=1。所有非整J的$\operatorname{den}(J)^{1/p}$超过每个固定p幂。完整有限地饱和Fourier矩阵给每个原PS型所有阶>4的$r\log\operatorname{den}(J)\ll p^2\log p$，故在原实S3二号域假设下，除$O(p\log\log p/\log p)$系统外，同一$A_g^{\epsilon^j}$沿原$\mathbf Q\subset F_2\subset F_6$两次增秩且解析阶≥5。若全部pole有p²深，则所有适用系统均检测每个原邻点映射，不限K类数；未宣集体高秩矛盾。
 
 - **R2118补充：倍深字符与真实浅极点**（已证明）：[完整证明](results/R2118-a-doubled-character-and-the-exact-shallow-pole-conductor.md)。仅假定原$E[p^h]$在非裂正规化子内，就有真字符$a:G_K\to(\mathbf Z_{p^2}/p^{2h})^\times$，其迹、范数为原$E[p^{2h}]$的迹、行列式；不假定原表示升层。实际有限平坦pullback/quotient支付$p$处完整Lubin–Tate惯性。$a^{12}$在真实极点$q$的惯性阶恰$p^{\max(0,2h-v_p(-v_qj))}$，所有余处未歧；浅极点剩余测试通过才有倍深主理想式。固定非主K的通过层积$\ll D_K^{4179}$；无剩余测试假设的统一式为$\gcd(P_K(E)^2,\gcd_q(-v_qj))\ll D_K^{8358}$，整$j$取内gcd零。普通虚$p$幂理想缺陷已能排每个固定$p$的无界多个K中的整$j$及全部极点$p^2$深的首层输入；相容浅极点和变化K仍留。

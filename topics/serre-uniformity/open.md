@@ -26,6 +26,10 @@
 
 ## 指定原自动形式和变化K
 
+**R2118补充：所有浅极点的普通类群行与单极点全族**（已证明）：[完整证明](results/R2118-ordinary-class-rows-at-every-shallow-pole-and-a-one-pole-family.md)。原$V=\mathrm{Cl}(K)[p]$上的p处缺陷F与每个真实浅pole剩余行L_q必须满足$F=\sum_{q\in S}c_qL_q$且每个$c_q\ne0$；这也是具有指定p惯性和准确tame支撑的度p反循环ray字符存在的充要条件。全深虚p幂理想的精确截断权中，低于截断的最小值须至少两次。每固定p可构造无限K及非零$\ker F$类；选真实单pole使该行不相容，再在同一CRT进程逐一排所有其他K′，得$J=1728-d(A/q^p)^2$的整进程全部$p'>37$满射，可加任多估值一正接触。全相容行与一般原J仍留。
+
+所有浅pole的系数必须同时非零；任何F零类若恰在一个实际pole上非p次幂就排原异常。字符存在的充要条件只属于ray类域，不能反推椭圆曲线存在；全部行相容的原曲线仍须其他反向输入。
+
 **R2119：小Frobenius、超多项式分母与同一邻点系统**（已证明）：[完整证明](results/R2119-superpolynomial-denominators-and-the-same-original-neighbor-packets.md)。原类数一K的首层异常若有真实浅pole乘积S>1，则$\log S\ge(1/(2d)-o(1))\log^2p/\log\log p$，$d=[(K\mu_{(12,p+1)})^+:\mathbf Q]\le4$；真同CM比较时d=1。所有非整J的$\operatorname{den}(J)^{1/p}$超过每个固定p幂。完整有限地饱和Fourier矩阵给每个原PS型所有阶>4的$r\log\operatorname{den}(J)\ll p^2\log p$，故在原实S3二号域假设下，除$O(p\log\log p/\log p)$系统外，同一$A_g^{\epsilon^j}$沿原$\mathbf Q\subset F_2\subset F_6$两次增秩且解析阶≥5。若全部pole有p²深，则所有适用系统均检测每个原邻点映射，不限K类数；未宣集体高秩矛盾。
 
 类数一且非整J时，原分母的小多项式窗口现在被排除；相应多数或全部指定系统在同一原邻点域中增秩。还缺对这些同一原因子的反向非零或统一秩界。任大分母、整J、类数大于一变化K仍须处理。
