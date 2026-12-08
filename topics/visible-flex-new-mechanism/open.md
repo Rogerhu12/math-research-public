@@ -6,25 +6,22 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：先修可达的完整径规，再续真实几何与共同张量
+## A root：真实第19步已修完整离散几何，继续共同g与连续法管
 
-全部旧源/真实参数/回执沿[本次前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)及旧链；只续实返，不重旧锥/PDE。静态裸S¹恒像；δE还须圆座/凹片的同一真运动。
+旧源/参数/回执沿[前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)保留；只接真实末物，不重旧锥/PDE。裸S¹恒像，δE仍须原R300座凹片运动。
 
-[完整18父](notes/2026-12-08-the-first-complete-material-foot-physical-repair-retains-the-actual-focal-failure.md)48046623852/J147409339018（cb441c6f，157457c2/28c123c6）：全710859北盘/1437590足暴露rκ−1=.0267041158，10候选全拒、0新步；D9.510265590/r.952026559，log .14005727/Gram .14620885，20569工作站/2524接触，art16171337018。先前212482站的通过不再代表完整物合格。
+**[实际joint19](notes/2026-12-08-the-nineteenth-complete-physical-and-material-step-repairs-all-retained-finite-geometry.md)** 48055523408/J147439902569（99fd2069；83feb4f2/91c9fb19）真正接受α1/2：1437590足V .0267041→3.15e−15，d9.529040832/r.9539040832，log .1317516473/Gram .1396268547；焦内余.00054468，21333工作/2716接触。新Q64全域σmin>.0161275，0未决，参数0b2d3e19…、Q身份43f85101…；不能复用旧Q下界。art16184655746/476330559B/9030326c…；新SPD diag[30545,148552,2966631]/2²⁰，有限支撑.0927591。新ρ也改变，旧目标曲率结论不直接迁移。
 
-[实际新ρ](notes/2026-12-08-one-new-feasible-radial-step-lowers-the-log-target-without-repairing-the-physical-field.md)48051194597：原行残0，log .1370988575，Gram反升.1469414532，material2/joint18，物形未修。[Q64全逆](results/R940-the-actual-sixty-four-cell-material-chart-retains-a-directed-global-C2-inverse.md)48054264739/J147435562240（95b5ea4d/ec3fb565）：σmin≥.12775925877532146、612→2244真Q列，完整metric不变、art16173746433。仅表示细分。
+[旧g径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)48080142371只排原18步g/r，非C⁰ ppm否证。[实际新径g](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md)48084461965（6b1a6637/35116360）7261盒0余、|K|≤1.081242047；未改物形，接新物须重价。原18步Q64纯细分48054264739全逆已付，19步Q已真正改变。
 
-**[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。[新整径g证](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md) **48084461965/J147541071553**（6b1a6637/35116360）：7261盒0未决，|K|≤1.081242047<.98/r²，负极原样；新全点log .2333280133/Gram .2081062207，物形焦仍坏。art16176399747，参数证SHA52206286…，只加1目标更换；后继实体锥须保真径K。480832十旧提案因工作τ未闭合而止不作不可行，记录沿note。
+现有原生输入各自保留：
+- 48062062007/J147462406830（210046c7；a4e31595/d75c02e2）：完整18父固定SPD的向量共同步；48064391640（2c5dda70；a708f6fa/18a9a60c）只待其返，再加128局部物理银行。
+- 48072881110/J147500103466（0fe31b46；a5e69c62/14aceca6）：固定g显式恢复，单列恢复步，保存真实KD耗时，15:52仍科学中。
+- 48075663620/J147509845800（7f25ef4c；da87167e/02e95828/dde5de90）：1156真指数流＋Q64/ρ，先几何恢复后共同步，腰固定子族。
+- 48090461663/J147562378896（e5ea7704；f8ed449b/d4a13ea4）：只待480728，核Q32后接已证Q64/新ρ，真步先全径Arb再原实体门。
+- [整域两喷门](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)已证明；48098749148（b716f835）先接480728真系数封完整Cartesian核，外环/腰另欠，不冒全reach。将以实际19步另接，不回放旧步。
 
-现有五个真实物理作业：
-
-1. **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）已接真实Q64，自由向量F/Γ/Q/ρ。
-2. **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）接完整18父及已付固定SPD流支持A；原焦/球/径/逆/张量门不减。
-3. **48064391640/J147470474482**（2c5dda70，a708f6fa/18a9a60c）只待②实返；64旧物场＋128新局部列与全支撑足。
-4. **48072881110/J147500103466**（0fe31b46，a5e69c62/14aceca6）：完整固定g下真实几何V严格下降、独立恢复计数；全KD原门且实测耗时，不冒合格joint。
-5. **48075663620/J147509845800**（7f25ef4c，da87167e/02e95828/dde5de90）：真Q64父＋1156真指数流高度/2244Q/36ρ/D；坏父先独立恢复再共同步，腰明确固定子族。真有限指数差入全部焦/球，旧SPD报告核物理数组完全一致后复用。
-
-[Hopf完整实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653：逐点自由共形下界max .13159019，14采样奇绕及偶环时期未作连续否证，art16171750795。另40完整joint 48042395817仍有限Gram .24078717，六硬冻结，不以旧有限矩下降替全误差。所有根路线仍欠同一完整g、全时C²裸管、同相双宏、冻结精化。
+共同欠同一完整g、连续裸管、同相双宏及冻结精化；Hopf/旧40步等历史均沿前H与索引，不重做已登记结论。
 
 ## B global：同一冻结物上的完整Green和互补流
 

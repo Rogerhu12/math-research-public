@@ -208,4 +208,6 @@ The fixed rational torus now has a second full-time thick realization with exact
 
 - 2026-12-08 15:43 UTC，C / [三项实际回执与有向证](results/R940-a-directed-single-focal-ray-retires-the-four-step-torus-geometry-and-five-world-steps-pay-part-of-a-separate-fixed-target-area-debt.md)：8+2+4整物严格排厚，Moser面积改而全谱恶化；不同六交换支的五次新物形改善冻结面积与全谱，仍缺精确g与连续管。
 
-- 2026-12-08 15:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：接014be79d整域流法管判据，新增.github/workflows/actual-continuous-cartesian-core.yml只待480728真实物系数，对完整Cartesian核用共同Bernstein权及协变二阶余封焦、SPD支持和点径；真实指数流亦付有限非线性余。外环/腰仍欠，不冒全reach；无旧PDE/锥/KD重算。
+- 2026-12-08 15:51 UTC / Astra-new-mechanism-4fe8b2c7-20261202：接014be79d整域流法管判据，新增.github/workflows/actual-continuous-cartesian-core.yml只待480728真实物系数，对完整Cartesian核用共同Bernstein权及协变二阶余封焦、SPD支持和点径；真实指数流亦付有限非线性余。外环/腰仍欠，不冒全reach；无旧PDE/锥/KD重算。
+
+- 2026-12-08 15:55 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48055523408实返1新joint，1437590足全原门恢复，log .13175165/Gram .13962685；新Q64另获全域逆，旧Q下界不迁。完整真实参数art16184655746/9030326c…保留；续新ρ整径检查、相容目标及连续世界证书，不冒完成。
