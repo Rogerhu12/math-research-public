@@ -62,3 +62,8 @@
 七类数1未标二挠支的原奇N与R=sf(den(J)^(1/N))：−7有效R≥N⁴/14336；−8有效R≥N²/1024，二分号域实或其C3在2未歧时R≥N⁴/16384；其余五域R≥N²/[17d(d+1)]。真实S3二分域的未歧C3经Minkowski产生真正良好奇迹差见证，五域以degree6 bC消去2处惯性而不丢非平C3。Buzzard确切weight2/trivial character降到dR，各变量r仅一次stabilize，固定2/d去Euler后Sturm层4d²R；偶阶pole无需入支撑。根直接引用旧R1325的已证解析prime，原E[N]全同模使同一奇迹被整个N整除，得全N无效R≫N^(12/5+η)；旧单p超二次界不重复计。全部常数性质分明，任大R仍未消去。
 核验：root/global/kummer完整18524全文独核；Buzzard2.4/2.7/3.2及Sturm9.18原文已读。根补有效常数并以R1325旧(VL.5)直接付全N新消费者，作者独核。2处全部局部例外、真实good probe与偶阶pole分支均保留。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-isogeny-auxiliaries-with-divisible-contacts-on-the-odd-level-cm-branches.md完整证明及五表同步。
+原−7/−8未标二挠支，用同一J及整组选定M构造有理2同源辅助B；全部原pole有精确v_r(jB−j*)=mM n_r及原全奇N的split标量/inert Frobenius平方I。固定真ordinary probes（两行均含11）在B真乘且最小Δ阶为4M倍，自动降去并直接排CM。−7的W为正k范数，原惰p全免；−8一次删H的全部系数素因并乘M使每个原p真good。于是D_e只计W中e不整除的估值，同一Γ0(2¹⁰(d*D)²)的非零Hecke整数被完整M整除，每个原pole的Jacobian点数被M²整除；logM≪D^(2+ε)、logp≪D_p^(1+ε)，singlep的所有rational newforms被固定11直接排。s=1,2两条W的剩余rad互素（−8删固定7），同一原输入两边同时有下界。无额外支撑假设，仍未上界变化D或N。
+核验：root完整22574全文，height §§1–2及global §§2–4独审；全M系数处flat条件、同一Tate号、q11非零整数、Jacobian整格平方和双W互素逐项核。Elkies三CM值/普通CM原文已读；根独立F3穷尽证书支付q3，原p不扫描。
+实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
