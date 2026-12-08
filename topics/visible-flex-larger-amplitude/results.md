@@ -1,6 +1,6 @@
 # 结论索引
 
-本课题未完成；完整责任见 [HANDOFF](HANDOFF.md)、[open](open.md) 和 [GAPS](GAPS.md)。以下均为分项证明，适用对象、未付条件及来源以正文为准；不同物面的结论不能合并成完成证明。
+本课题未完成；完整责任见 [HANDOFF](HANDOFF.md)、[open](open.md) 和 [GAPS](GAPS-Astra-larger-6b811939-20261207.md)。以下均为分项证明，适用对象、未付条件及来源以正文为准；不同物面的结论不能合并成完成证明。
 
 ## 既有结论入口
 
@@ -29,3 +29,5 @@
 - [R1406 — 全幅曲率传递与真腰签名面积](results/R1406-curvature-transfer-and-signed-area-for-the-three-moment-waist.md)：半转真腰的严格面积欠额、负K初加速和全肩变曲率作用量；全q版本保第一谐波及正则极点极限。是完整闭返回的必要条件，未给存在。
 
 - [R1407 — 三段径向度量上存活圆扇的周期矛盾](results/R1407-a-surviving-circular-sector-excludes-the-unperturbed-three-step-waist.md)：光程<.21而半窗>.45，R382迫19/8环境周转不闭，严格排此e=0腰的周期C²正延拓；径g正则，有限非零输入继续。
+
+- [R1408 — 冻结三重接收体的第三Codazzi矩排除](results/R1408-the-third-codazzi-moment-excludes-the-frozen-threefold-receiver.md)：原两帽强迫C<2.07，所需矩超过全域容量>.340203198；完整13阶段冷源与112bit核，改变真实外环/g的路线仍开。
