@@ -43,3 +43,9 @@ Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在
 对固定 Picard–Fuchs 的两个超几何解逐个 p 幂区块控分母，得到全部次数的缩放整性及两阶乘二项式首位。参考曲线在无进位指标上的估值精确，原 signed 比据此给所有 k 的原角投影深度；通常主部不有限迫整份原 μ_(p+1) 平均含 p⁴。[完整证明](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
 
 实际同步：2026-12-08 06:22:05 UTC，Actions run 48001603104 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **655d1c4b14926b904d50bb0bc6c640ac3776c8c7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1378：原 CM 截面的精确三阶接触及全部好约化类型的邻权
+
+独立整数区间证得 H_D(3)=629856，故同一固定全标记代数截面 F_D(t)=−t³/559872+O(t⁶)。对全部惰素推得移三角的所有 k 双二项式首位与精确塔估值；普通素同一移角 Katz 系的全部权值为单位，并明确保留它与原通常 Selmer 零角的区别。[完整证明](results/R1378-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md)。
+
+实际同步：2026-12-08 06:22:07 UTC，Actions run 48001603104 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **32292a4d883640c0bdc99edbe452bc76b22f337f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
