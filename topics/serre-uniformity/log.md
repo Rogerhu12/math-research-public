@@ -39,3 +39,8 @@
 同一fixed伴随B对每个充分大原p^h∥P满足完整F[p^h]≅B[p^h]。四共轭非几何同源给LI_Ind；真实good-p/权0,1、Tate全P和二处不可约inertia付最小变形，Pρ=∅，Dimitrov R_empty=T_empty；排固定level其它eigsystems后T=O，含Artinian全部幂，trace pairing降回Z/p^h。原p好位Raynaud+SGA3 F+V=[a_q]付全幂同迹。因此T≫ε P^{4/3−ε}；固定小p和T=1以实际高属曲线/Faltings及open projective image深度界付，常数可无效，仍未界全部P。
 核验：96ec1286/5ca37fed全文15974 root审；Dimitrov§1.2/Defs4.1–4.5/Th5.1、Raynaud Cor3.3.6和SGA3 VIIA4.3 primary亲读；global独审p处并提供F/V简证；固定小p的2p指数曲线与pro-p commutator深度界逐项核。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle.md完整证明及五表同步。
+J为非整有理cube时，同一实际D下任两不同composite orders在固定T/大height线性独立，包含不同ε：同Q twist primitive点到B0度≤2给uniform正height，Φ_n给系数仅poly(height)，每真pole的精确Gauss深度与复固定period格强制指数系数。消费者δ=±p1p2p3、三p_i≡11(24)且另有更大实际R：无向回路排后仅directed3-cycle，D1=D2D3、对应twist rank≤1，gY/6>250RlogR同时支付有限/复损失，故R与h(J)绝对有界，无预设prime大小。
+核验：b1113a6c/37468acb全文17950 root/kummer/global独审；同一Q twist上primitive度2、高度Φ_n、各pole严格首项、M2520同格period、三环rank≤1与绝对常数全部核。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。

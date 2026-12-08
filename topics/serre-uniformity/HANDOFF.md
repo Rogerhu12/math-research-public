@@ -52,3 +52,13 @@
 
 
 本次推前实际同步：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：triangle
+
+**R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle**（已证明）：[完整证明](results/R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle.md)。J为非整有理cube时，同一实际D下任两不同composite orders在固定T/大height线性独立，包含不同ε：同Q twist primitive点到B0度≤2给uniform正height，Φ_n给系数仅poly(height)，每真pole的精确Gauss深度与复固定period格强制指数系数。消费者δ=±p1p2p3、三p_i≡11(24)且另有更大实际R：无向回路排后仅directed3-cycle，D1=D2D3、对应twist rank≤1，gY/6>250RlogR同时支付有限/复损失，故R与h(J)绝对有界，无预设prime大小。
+
+核验：b1113a6c/37468acb全文17950 root/kummer/global独审；同一Q twist上primitive度2、高度Φ_n、各pole严格首项、M2520同格period、三环rank≤1与绝对常数全部核。
+
+
+本次推前实际同步：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。

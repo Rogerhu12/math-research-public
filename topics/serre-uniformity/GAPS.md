@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle**（已证明）：[完整证明](results/R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle.md)。J为非整有理cube时，同一实际D下任两不同composite orders在固定T/大height线性独立，包含不同ε：同Q twist primitive点到B0度≤2给uniform正height，Φ_n给系数仅poly(height)，每真pole的精确Gauss深度与复固定period格强制指数系数。消费者δ=±p1p2p3、三p_i≡11(24)且另有更大实际R：无向回路排后仅directed3-cycle，D1=D2D3、对应twist rank≤1，gY/6>250RlogR同时支付有限/复损失，故R与h(J)绝对有界，无预设prime大小。
+
 **R2118-complete-prime-powers-in-the-fixed-dyadic-comparison**（已证明）：[完整证明](results/R2118-complete-prime-powers-in-the-fixed-dyadic-comparison.md)。同一fixed伴随B对每个充分大原p^h∥P满足完整F[p^h]≅B[p^h]。四共轭非几何同源给LI_Ind；真实good-p/权0,1、Tate全P和二处不可约inertia付最小变形，Pρ=∅，Dimitrov R_empty=T_empty；排固定level其它eigsystems后T=O，含Artinian全部幂，trace pairing降回Z/p^h。原p好位Raynaud+SGA3 F+V=[a_q]付全幂同迹。因此T≫ε P^{4/3−ε}；固定小p和T=1以实际高属曲线/Faltings及open projective image深度界付，常数可无效，仍未界全部P。
 
 **R2118-the-odd-pole-layer-controls-the-original-exceptional-radical**（已证明）：[完整证明](results/R2118-the-odd-pole-layer-controls-the-original-exceptional-radical.md)。实际Chen8原点奇层T=∏_{h_q odd}q满足T≫ε rad(P)^{4/3−ε}。双2域mod4差cocycle在每个真q仅一K素处歧化；(a,b,κ,Λ)=(0,1,1,−1)强制两真迹差4 mod8，Hasse给M²级最小见证。八因子正Euler积以四个O(T)变导及Yang 3/16给T^{3/2+ε}见证；共轭单歧化消Siegel、完整2-分裂域枚举付前序effectivity。T>1有效；T=1 genus3/Faltings有限原J单列无效。不冒称全P或绝对界。
