@@ -141,3 +141,9 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - [完整匹配源高角尾](notes/2026-12-08-e68bc6c3-R596-tail-of-the-complete-matched-source.md)b20bef20：真实高lift、两个端点、所有κ源保留；j≥355/400/1120/4097弱范<3.831349e−16/3.623372e−17/4.739062e−20/6.362181e−33，一角损后的4097尾<7.819757e−29。原有限有号源新16片art16152222557把j47..354载荷不确定降至5.263009e−18；这仍是源价，完整逆响应另证。
 
 - [R606](results/R606-a-continuous-355-mode-inverse-at-the-cauchy-matched-material-lock.md)ca94dee9/41a98077：真正R596同Cauchy/P46+α点完整0..354材料角×全部径H1、两原完整帽/ηκ/gauges的连续逆，σ≥469571/10^15、逆<2129603404；同场消E46后47..354 Schur同界。所有原坐标因子误、无限径泡、四物理端口及两有号方向严格付清；旋数增广列、无限高反馈及整个真实源强响应仍须。
+
+- [完整实际Gauss首响应](notes/2026-12-08-e68bc6c3-R606-correction-of-the-actual-matched-source.md)991e05c8：同R596全355 type-fixed逆对原实际完整源的H1⊕R²响应<3.613272e−5；保持未知低y的精确逆向Taylor与低Schur相关，不把微小reference trial当真实修正。
+- [实际三trial全Taylor](notes/2026-12-08-e68bc6c3-R606-actual-trial-nonlinear-budgets.md)6028b367：完整Bernstein族逐4119元R600 Gauss体项/双自由cut/两真polar余<1.210172e−19，实际cap半径与η齐付；root对齐复foot域价D<6.081702e−6。原零端比较wave未混入。
+- [实际trial脚及低误复域](notes/2026-12-08-e68bc6c3-R606-actual-trial-feet-and-low-error.md)c8788b99：真正三trial固定metric实角每脚一阶<5.134193e−11、二次<9.015335e−17，两个turn端点保留。finite47未知低y由时间L²与完整逐片速度密度配对，不虚推全局yτθ sup；合并trial和y的完整复D<6.510152e−6，root七槽<8.251001e−7/4.714845e−7，满足统一域门槛。其余完整源修正、实际phase残和uniform迭代仍独立。
+- [原raw材料系数与转换](notes/2026-12-08-e68bc6c3-R596-raw-signed-meridian-radii.md)f85af2f4：原11906层指定人工padding的可证加项逐频扣除，保其余投影/alias/舍入，真XJ/2kJ/metric-value半径<9.612e−12/1.255e−10/2.861e−10；全||w²F_bJ||L²<5.023091e−11，三控制系数中心raw interior差<1.699061e−20，真polar/北scale另付。
+- [真实反向特征全角形式](notes/2026-12-08-e68bc6c3-R596-opposite-characteristics-at-355.md)b7d3c5de：全角principal operator误<.000039013，真(355,355)/(356,356)作用绝对值>.000029828/.000026925，公共边Stokes费保实际连续性；[四独立真实height/flux lift](notes/2026-12-08-e68bc6c3-R596-four-independent-characteristic-traces.md)ac33648f的端角反演I+skew逆≤1含mean，实际H1延拓价15.45||a||+59.13||a′||。整个径余域和两正帽接合未以此省略。
