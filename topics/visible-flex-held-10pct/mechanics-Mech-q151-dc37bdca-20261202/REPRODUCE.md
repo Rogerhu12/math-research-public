@@ -333,3 +333,7 @@ REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_gri
 `parameters/extension_jobs_4f20805d.json` 的510矩阵列出四个完整CLI与各plan SHA。输入依次为506 actual81275/f628d669…、508 soft270 actual40675/bbea129d…及restore17534/3dbfebac…、free50 actual26890/84c825fd…、soft275 actual16470/d418c706…及restore591/3c733b56…。完整路径和SHA256在510收执，均固定11cc50f4…。
 
 H4同步计划仅更新received/archive/expected_parent_execution/previous_quality_origin，最初root_received仍487；H4软内计划仅更新continued三项，由原7361外层续同一76成员。free50使用既有f0bf最近总梯度入口，首次root_received=received为真实508，原4158生产计划及17步以来接受历史保留。275只变原job名称与resume两值，原270min/2rings/14000MiB、2d160源及b5e86 plan字节保持。原i35/i5/i34及275现五候选均继续已有材料块；未来模板不是已执行结果。
+
+## 511：另两原cycle的固定Git恢复
+
+原H020 soft/sync与H040 fixed/sync L2 cycle保留固定8d53ee1fd64e984bc220567576ed1240cea16b1a。Step6既有入口新增两项同体恢复，使用本批两个 `original_*_native_cycle_location_4f20805d.json` 定位表；恢复前后核原字节、SHA256、Git blob和index。全部准确路径、原run和小文件三签在511收执。手动绕开workflow时须先运行该原恢复入口，再运行数值/只读命令。本批不改变数值CLI、模型或已接受结果。

@@ -1,0 +1,268 @@
+{
+  "schema": "q151-two-native-cycle-fixed-git-locations-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 511,
+  "original_ref": "8d53ee1fd64e984bc220567576ed1240cea16b1a",
+  "prepared_ref": "899a505bbbb39d43530f77f24c5fab3514470b49",
+  "cases": [
+    {
+      "case": "contact-h020-compliant-sync-L2",
+      "original_cycle": {
+        "bytes": 561677,
+        "sha256": "25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d",
+        "git_blob": "1b565f073b9a7b606305aaa0a560b470632a69fc",
+        "ref": "8d53ee1fd64e984bc220567576ed1240cea16b1a",
+        "path": "results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/output/cycle.json"
+      },
+      "original_run": {
+        "path": "results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/run.json",
+        "bytes": 3472,
+        "sha256": "8b5d81443383b4925c7877542897b64af21e75f989bcefccecc833eb175c944f",
+        "git_blob": "042ee9e72bcbae399de89eb24c16547f5e0ece3a",
+        "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d"
+      },
+      "solver_step": "failure",
+      "source_recovery": "success",
+      "pointer": {
+        "path": "results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/output/cycle.json",
+        "bytes": 946,
+        "sha256": "7a49401db5c749a856410c9b52a4711321ea289cccbbed053e78b8fd82729d99",
+        "git_blob": "021eb7cc8eefe06889cbef6c576c2a22a1cf10aa",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "table": {
+        "path": "parameters/original_H020_soft_sync_native_cycle_location_4f20805d.json",
+        "bytes": 930,
+        "sha256": "7aaa22f1200bc158d99175e374c3571d82ffbc959ca98a96a092d89da9cad6df",
+        "git_blob": "70155d08e1e2c5126c1703b6a4f59809b1162d4c",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "helper": {
+        "path": "scripts/restore_original_H020_soft_sync_native_cycle_location_4f20805d.py",
+        "bytes": 4635,
+        "sha256": "87ee72dd8bdabe8c81fcc3936af121b1e70f704fe5aaef9e186ffbc0e93667c6",
+        "git_blob": "534c7bdb0fdad40f64412da8c6b144e0a0ac24a3",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "helper_changes": {
+        "donor": {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_original_H040_soft_sync_native_cycle_location_4f20805d.py",
+          "bytes": 4635,
+          "sha256": "5899b6fbba6550e32407a5a78a05af51d68e9fb622a1198cc26d58387143acd0"
+        },
+        "changes": [
+          {
+            "line": 10,
+            "old": "TABLE = \"parameters/original_H040_soft_sync_native_cycle_location_4f20805d.json\"",
+            "next": "TABLE = \"parameters/original_H020_soft_sync_native_cycle_location_4f20805d.json\""
+          },
+          {
+            "line": 12,
+            "old": "TABLE_SHA256 = \"227f68bd15bf92f4f63ac3623de13b3fa5ea05985d6c6ae0245ccd087e3db956\"",
+            "next": "TABLE_SHA256 = \"7aaa22f1200bc158d99175e374c3571d82ffbc959ca98a96a092d89da9cad6df\""
+          },
+          {
+            "line": 13,
+            "old": "SOURCE = \"a99e8afe8e8f909f5a5749d4f968d7826a8d6bd2\"",
+            "next": "SOURCE = \"8d53ee1fd64e984bc220567576ed1240cea16b1a\""
+          },
+          {
+            "line": 14,
+            "old": "CYCLE = \"results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/output/cycle.json\"",
+            "next": "CYCLE = \"results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/output/cycle.json\""
+          },
+          {
+            "line": 15,
+            "old": "ORIGINAL_BYTES = 584622",
+            "next": "ORIGINAL_BYTES = 561677"
+          },
+          {
+            "line": 16,
+            "old": "ORIGINAL_BLOB = \"a82e1b4df39fb4acee98a558a96626c1c052e1ac\"",
+            "next": "ORIGINAL_BLOB = \"1b565f073b9a7b606305aaa0a560b470632a69fc\""
+          },
+          {
+            "line": 17,
+            "old": "ORIGINAL_SHA256 = \"3f64e8267ba440a93601c9e1591b8cf179baa465c404a7c771fb405701509948\"",
+            "next": "ORIGINAL_SHA256 = \"25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d\""
+          },
+          {
+            "line": 81,
+            "old": "    print(json.dumps(dict(event='original_H040_soft_sync_native_cycle_available', source=SOURCE, path=CYCLE,",
+            "next": "    print(json.dumps(dict(event='original_H020_soft_sync_native_cycle_available', source=SOURCE, path=CYCLE,"
+          }
+        ]
+      }
+    },
+    {
+      "case": "contact-h040-fixed-sync-L2",
+      "original_cycle": {
+        "bytes": 341208,
+        "sha256": "9ded4a07ee1c6ad0f4913f5f1ff6bac90b65e276500e0d795eb750cfeaec516f",
+        "git_blob": "d8c2ed2bae7f71a3833956e402c9b245196c9bc7",
+        "ref": "8d53ee1fd64e984bc220567576ed1240cea16b1a",
+        "path": "results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/output/cycle.json"
+      },
+      "original_run": {
+        "path": "results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/run.json",
+        "bytes": 3459,
+        "sha256": "00c4d48bb4bd049d2ddccdf7f0d25eb2b44bbde2581a5051488958e72eda72ae",
+        "git_blob": "1069aa06064390782c3d4b4ccf1c906147545b27",
+        "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d"
+      },
+      "solver_step": "failure",
+      "source_recovery": "success",
+      "pointer": {
+        "path": "results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/output/cycle.json",
+        "bytes": 939,
+        "sha256": "eb2e25e1a7bbf037d99cee2985ade9a641666f7d7c0115e516d418407b1ebeeb",
+        "git_blob": "86196faf8b99f42c5adea10560b61be8a8957932",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "table": {
+        "path": "parameters/original_H040_fixed_sync_native_cycle_location_4f20805d.json",
+        "bytes": 922,
+        "sha256": "31b87ec0421fd13fd87eafb2fe80d21d3ca835e540a390cc608836ae5f5f2d72",
+        "git_blob": "c784b49ab7e144e9a2298427309c9ec556b59f1c",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "helper": {
+        "path": "scripts/restore_original_H040_fixed_sync_native_cycle_location_4f20805d.py",
+        "bytes": 4633,
+        "sha256": "c1817030695707fe86bdce83bb87628e670dc96bb317b7960d2fc90cbe693513",
+        "git_blob": "0670309fa06080941fcd0a0bb1fe2ab290f8526c",
+        "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+      },
+      "helper_changes": {
+        "donor": {
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_original_H020_fixed_sync_native_cycle_location_4f20805d.py",
+          "bytes": 4633,
+          "sha256": "c9f5a844814275381c05471b47c59394910db9a4cbf4085cc3887a715f2cb427"
+        },
+        "changes": [
+          {
+            "line": 10,
+            "old": "TABLE = \"parameters/original_H020_fixed_sync_native_cycle_location_4f20805d.json\"",
+            "next": "TABLE = \"parameters/original_H040_fixed_sync_native_cycle_location_4f20805d.json\""
+          },
+          {
+            "line": 12,
+            "old": "TABLE_SHA256 = \"c259a9ea4ba7b24bc4be42866eae798b6fff25f49eb0f68c5c1654cc04e3879f\"",
+            "next": "TABLE_SHA256 = \"31b87ec0421fd13fd87eafb2fe80d21d3ca835e540a390cc608836ae5f5f2d72\""
+          },
+          {
+            "line": 13,
+            "old": "SOURCE = \"a99e8afe8e8f909f5a5749d4f968d7826a8d6bd2\"",
+            "next": "SOURCE = \"8d53ee1fd64e984bc220567576ed1240cea16b1a\""
+          },
+          {
+            "line": 14,
+            "old": "CYCLE = \"results/runs/46926975423/extension-1-contact-h020-fixed-sync-L2/output/cycle.json\"",
+            "next": "CYCLE = \"results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/output/cycle.json\""
+          },
+          {
+            "line": 15,
+            "old": "ORIGINAL_BYTES = 323419",
+            "next": "ORIGINAL_BYTES = 341208"
+          },
+          {
+            "line": 16,
+            "old": "ORIGINAL_BLOB = \"8848ccbebb131d1847e534960d443d6e10b7963a\"",
+            "next": "ORIGINAL_BLOB = \"d8c2ed2bae7f71a3833956e402c9b245196c9bc7\""
+          },
+          {
+            "line": 17,
+            "old": "ORIGINAL_SHA256 = \"f58cf465cc7eb0bcfa74323a11c6a82811acb934b6c54dcbf272157032e52bd8\"",
+            "next": "ORIGINAL_SHA256 = \"9ded4a07ee1c6ad0f4913f5f1ff6bac90b65e276500e0d795eb750cfeaec516f\""
+          },
+          {
+            "line": 81,
+            "old": "    print(json.dumps(dict(event='original_H020_fixed_sync_native_cycle_available', source=SOURCE, path=CYCLE,",
+            "next": "    print(json.dumps(dict(event='original_H040_fixed_sync_native_cycle_available', source=SOURCE, path=CYCLE,"
+          }
+        ]
+      }
+    }
+  ],
+  "hook": {
+    "previous": {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 5244,
+      "sha256": "e8993e0b29f61ba087cc688288c9218d1095675619642822320393c18e3bd344",
+      "git_blob": "64c618b2b516d285f75ab9039e2fcfe13f52a2c6",
+      "ref": "e703fb2726f1d3c67274b2722a7a59bec3c188ef"
+    },
+    "current": {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 5575,
+      "sha256": "87bed283af7332f668d8344c9b80e87501dc666af182d57044f0aca97616326d",
+      "git_blob": "3fde6a7368360a2dbf0c966e4a5415dc37313eb1",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    "diff": {
+      "add": [
+        {
+          "line": 73,
+          "text": "    from restore_original_H020_soft_sync_native_cycle_location_4f20805d import run as restore_h020_soft_sync_native_cycle"
+        },
+        {
+          "line": 74,
+          "text": "    restore_h020_soft_sync_native_cycle()"
+        },
+        {
+          "line": 75,
+          "text": "    from restore_original_H040_fixed_sync_native_cycle_location_4f20805d import run as restore_h040_fixed_sync_native_cycle"
+        },
+        {
+          "line": 76,
+          "text": "    restore_h040_fixed_sync_native_cycle()"
+        }
+      ],
+      "remove": [],
+      "exact_reverse": true,
+      "byte_delta": 331
+    }
+  },
+  "capacity_delta_bytes": -889549,
+  "original_body_bytes": 902885,
+  "source_checks": {
+    "all_small_files_read_whole": true,
+    "large_bodies_transferred_through_connector": false,
+    "original_cycle_metadata_and_original_run_outputs_match": true,
+    "helper_changed_lines_only": [
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      81
+    ],
+    "hook_reverses_to_exact_previous": true
+  },
+  "recovery_scope": "The existing Step 6 restores the exact full cycle into the working tree, checks byte length, SHA256 and Git blob, and leaves the Git index unchanged. All eleven earlier cycle restorers, original archive loaders and rules-refresh early return are unchanged.",
+  "tests": "No new numerical calculation and no repeated isolated recovery test; same-body static comparison and complete small-file readback only.",
+  "scientific_results_changed": false,
+  "master_changed": false,
+  "rules_request": {
+    "request_started_utc": "2026-12-08T22:50:05Z",
+    "target_job_id": 147856004663,
+    "expected_run": 48067951205,
+    "expected_attempt_output": "extension-15-rules-refresh",
+    "tool_return_decode_error": "File-only decoder used on mutation response; request outcome must be read from actual jobs before any retry.",
+    "actual_new_job_id": 147882137561,
+    "actual_observation_utc": "2026-12-08T22:50:23Z",
+    "job_started_utc": "2026-12-08T22:50:16Z",
+    "request_accepted": true,
+    "next_actual_pull_check_utc": "2026-12-08T22:55:00Z"
+  },
+  "running_510": {
+    "run_id": 48180510588,
+    "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1"
+  },
+  "running_509_pure": {
+    "run_id": 48179683203,
+    "source_commit": "8d53ee1fd64e984bc220567576ed1240cea16b1a"
+  }
+}

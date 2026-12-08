@@ -1,0 +1,210 @@
+{
+  "schema": "q151-root-runtime-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 511,
+  "previous": "notes/batch510_root_runtime_incremental_checkpoint_4f20805d.json",
+  "publication_baseline": {
+    "commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+    "engineering_tree": "cb7d2230573e4aa32e674ac00aa396185ef43e6d",
+    "engineering_bytes": 198888183,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "receipt": {
+    "path": "results/source_receipts/two_more_native_cycles_preserved_at_fixed_git_locations_511_4f20805d.json",
+    "bytes": 11816,
+    "sha256": "536ad9131e08dccd7d229d54c1b45cbeebf7c91535d82fa581e700b57e8de093",
+    "git_blob": "980ba9c10fb52084926739a5f67162679df1bbdc",
+    "ref": null
+  },
+  "capacity_files": [
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/output/cycle.json",
+      "bytes": 946,
+      "sha256": "7a49401db5c749a856410c9b52a4711321ea289cccbbed053e78b8fd82729d99",
+      "git_blob": "021eb7cc8eefe06889cbef6c576c2a22a1cf10aa",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "parameters/original_H020_soft_sync_native_cycle_location_4f20805d.json",
+      "bytes": 930,
+      "sha256": "7aaa22f1200bc158d99175e374c3571d82ffbc959ca98a96a092d89da9cad6df",
+      "git_blob": "70155d08e1e2c5126c1703b6a4f59809b1162d4c",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "scripts/restore_original_H020_soft_sync_native_cycle_location_4f20805d.py",
+      "bytes": 4635,
+      "sha256": "87ee72dd8bdabe8c81fcc3936af121b1e70f704fe5aaef9e186ffbc0e93667c6",
+      "git_blob": "534c7bdb0fdad40f64412da8c6b144e0a0ac24a3",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/output/cycle.json",
+      "bytes": 939,
+      "sha256": "eb2e25e1a7bbf037d99cee2985ade9a641666f7d7c0115e516d418407b1ebeeb",
+      "git_blob": "86196faf8b99f42c5adea10560b61be8a8957932",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "parameters/original_H040_fixed_sync_native_cycle_location_4f20805d.json",
+      "bytes": 922,
+      "sha256": "31b87ec0421fd13fd87eafb2fe80d21d3ca835e540a390cc608836ae5f5f2d72",
+      "git_blob": "c784b49ab7e144e9a2298427309c9ec556b59f1c",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "scripts/restore_original_H040_fixed_sync_native_cycle_location_4f20805d.py",
+      "bytes": 4633,
+      "sha256": "c1817030695707fe86bdce83bb87628e670dc96bb317b7960d2fc90cbe693513",
+      "git_blob": "0670309fa06080941fcd0a0bb1fe2ab290f8526c",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 5575,
+      "sha256": "87bed283af7332f668d8344c9b80e87501dc666af182d57044f0aca97616326d",
+      "git_blob": "3fde6a7368360a2dbf0c966e4a5415dc37313eb1",
+      "ref": "899a505bbbb39d43530f77f24c5fab3514470b49"
+    }
+  ],
+  "old_cycle_targets": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h020-compliant-sync-L2/output/cycle.json",
+      "bytes": 561677,
+      "git_blob": "1b565f073b9a7b606305aaa0a560b470632a69fc"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h040-fixed-sync-L2/output/cycle.json",
+      "bytes": 341208,
+      "git_blob": "d8c2ed2bae7f71a3833956e402c9b245196c9bc7"
+    }
+  ],
+  "old_hook": {
+    "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+    "bytes": 5244,
+    "sha256": "e8993e0b29f61ba087cc688288c9218d1095675619642822320393c18e3bd344",
+    "git_blob": "64c618b2b516d285f75ab9039e2fcfe13f52a2c6",
+    "ref": "e703fb2726f1d3c67274b2722a7a59bec3c188ef"
+  },
+  "net_capacity_delta_bytes": -889549,
+  "master_unchanged": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 3189,
+    "sha256": "99b26f84d197b1aa2a0af4eb6a5600ffc7c18081712d82815e8627a35d6a5e75",
+    "git_blob": "c520f976cd3a79e7c8bbf902e0c8f3e5f89d0043",
+    "ref": null
+  },
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99870,
+      "sha256": "c9a0d26f901967cf56f1d90bab58c5d918e59e1cd7075cddc878274d04f78908",
+      "git_blob": "058e8067c0bd83129b92b42d80c38bc6ba35ea9d",
+      "ref": null
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 22956,
+      "sha256": "b820145da444d277b24f3d8a94f6b657c2591b4fe016bae7e147c9a05d1b093e",
+      "git_blob": "cda3722c83a629487481cfb44d08885163fbf23a",
+      "ref": null
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 58897,
+      "sha256": "bfd913f8974ef58c7f971378d5631ea6c6c2384481490f27064d97d46ed2bda5",
+      "git_blob": "48f673705a754639e727ebd76ecab02bccbe35d2",
+      "ref": null
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 53293,
+      "sha256": "b4be27c977f2472014c7e381fd0e0063e15e36f29b6d6e3b76107cf6229289ab",
+      "git_blob": "6d8a983fc783e9bbe3ac3a6aef1f3c95581c2143",
+      "ref": null
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 9125,
+      "sha256": "1e812b4051c79126a002324c76c697689f3abc53f8dc7ad91c7caac934277845",
+      "git_blob": "318d35db3b657862666008ed5c615cd5b5116bfe",
+      "ref": null
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147856004663,
+    "attempt_output": "extension-14-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T22:09:45.393287+00:00",
+    "private_completed_utc": "2026-12-08T22:09:51.919367+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T23:09:45.393Z",
+    "source": {
+      "ref": "906dd88058678fe4b91a2cf2341528ee15ad34d8",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-14-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "2be6ce2032272c360b47a317698b41aaee00f308f4fa558a867f24e027fc43b7",
+      "git_blob": "df2261c4a379424e2883bb4cd5b656c25d8c1c60"
+    },
+    "next_request_target_job_id": 147856004663,
+    "next_request_utc": "2026-12-08T22:50:00Z"
+  },
+  "pending_rules": {
+    "request_started_utc": "2026-12-08T22:50:05Z",
+    "target_job_id": 147856004663,
+    "expected_run": 48067951205,
+    "expected_attempt_output": "extension-15-rules-refresh",
+    "tool_return_decode_error": "File-only decoder used on mutation response; request outcome must be read from actual jobs before any retry.",
+    "actual_new_job_id": 147882137561,
+    "actual_observation_utc": "2026-12-08T22:50:23Z",
+    "job_started_utc": "2026-12-08T22:50:16Z",
+    "request_accepted": true,
+    "next_actual_pull_check_utc": "2026-12-08T22:55:00Z"
+  },
+  "active_runs": {
+    "physical510": {
+      "run_id": 48180510588,
+      "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+      "job_ids": null
+    },
+    "pure509": {
+      "run_id": 48179683203,
+      "source_commit": "8d53ee1fd64e984bc220567576ed1240cea16b1a",
+      "job_id": null
+    },
+    "physical501": {
+      "run_id": 48142297821,
+      "job_ids": [
+        147747060878,
+        147747060841
+      ],
+      "next_check_utc": "2026-12-08T23:15:00Z",
+      "owner": "capacity_review_447/h2_reader_binding"
+    },
+    "physical265": {
+      "run_id": 48149666592,
+      "job_id": 147773148252,
+      "next_check_utc": "2026-12-08T23:24:00Z",
+      "owner": "contact_restore_428"
+    },
+    "physical657": {
+      "run_id": 48133094082,
+      "job_id": 147714369058,
+      "next_check_utc": "2026-12-08T23:24:00Z",
+      "owner": "contact_restore_428"
+    }
+  },
+  "native": {
+    "at_utc": "2026-12-08 22:28:10 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T22:58:15Z"
+  },
+  "next_root_window_utc": "2026-12-08T23:00:00Z"
+}
