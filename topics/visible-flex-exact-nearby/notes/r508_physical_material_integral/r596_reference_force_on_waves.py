@@ -2,7 +2,6 @@
 import hashlib
 import json
 import sys
-from bisect import bisect_right
 from pathlib import Path
 import numpy as np
 from material_terminal_directed_rayleigh import gl8, wave
@@ -30,6 +29,10 @@ def run(folder):
     assert all(a[1]==b[0] for a,b in zip(stream,stream[1:]))
     x,w=gl8();x=Ball(x.c[:,:,None],x.r[:,:,None]);w=Ball(w.c[:,:,None],w.r[:,:,None])
     center=Ball(np.zeros(8));rad=Ball(np.zeros(8))
+    mass=np.zeros((len(stream),3,8));freq=3*np.arange(47,355)[:,None]
+    def upper(z):return (z.c+z.r)*(1+4e-13)+1e-175
+    def positive_sum(z,axis):
+        return Ball(np.sum(z.c,axis=axis),np.sum(z.r+2e-12*np.abs(z.c),axis=axis)*(1+2e-12)+1e-175)
     parts=sorted((json.loads(q.read_text())['first'],q.parent) for q in folder.rglob('summary.json') if q.with_name('interiors.npy').exists())
     j=0;end=0
     for first,d in parts:
@@ -44,10 +47,13 @@ def run(folder):
                 seg=Ball(right)-left
                 def local(a,b):
                     return ((Ball(left)-a)+(Ball(right)-b)+seg*x)/(Ball(b)-a)
-                v=wave(cf,cf,local(l,r),h)[0];u=local(a,b)
+                v,dt,angle=wave(cf,cf*freq,local(l,r),h);u=local(a,b)
                 f=Ball(powers[:,8,None])
                 for power in range(7,-1,-1): f=f*u+powers[:,power,None]
-                center=center-(f*v*w).sum(axis=0).sum(axis=0)*seg/2
+                center=center-positive_sum(positive_sum(f*v*w,0),0)*seg/2
+                for ix,der in enumerate((dt,angle,v)):
+                    energy=positive_sum(positive_sum(der*der*w,0),0)*seg/4
+                    mass[j,ix]+=upper(energy)
                 # RMS controls the true time remainder under exact positive
                 # quadrature of the squared real P6 on this subinterval.
                 ss=(v*v*w).sum(axis=0)/2
@@ -57,5 +63,10 @@ def run(folder):
                 left=right
                 if right==b:j+=1
     assert end==len(nodes)-1 and j==len(stream)
+    # Each test has 8 reference-energy scalars at either end. These are
+    # genuine material traces of the literal high port.
+    qtrace=Ball(values[[0,-1],47:,:]);omega=Ball.endpoints(np.nextafter(np.hypot(1,freq),-np.inf)*(1-1e-14),np.nextafter(np.hypot(1,freq),np.inf)*(1+1e-14))
+    traces=np.sqrt(upper(positive_sum(qtrace*qtrace*omega/2,1)))*(1+2e-14)
+    np.savez_compressed('physical-test-energy.npz',cells=np.array([(a,b) for a,b,_ in stream]),upper=mass*(1+2e-10)+1e-150,end_norm_upper=traces)
     print('R596_SIGNED_REFERENCE_FORCE',json.dumps(dict(cells=j,columns=8,center=center.c.tolist(),radius=((center.r+rad.c+rad.r)*(1+4e-15)+1e-160).tolist())))
 if __name__=='__main__':run(Path(sys.argv[1]))
