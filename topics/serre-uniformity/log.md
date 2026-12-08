@@ -295,3 +295,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一原R=[m]S、m全部素因子≥41，每个n>1|m有互异r∤6Dn使同一S约化阶精确3n：负D给原J=0的三倍阶接触，正D经真3-isogeny给J=6912。全负sextic twists的primitive numerator估计用局部formal深与V–Y及1099点证书严格付清，split给全惰因子torsion和r≥(n_-−1)²；负D实际p的χK(r)=χM(r)。另保原EDS至多Z₀的互异六倍阶真pole，不混两种支持。
 核验：516cc6ef全文root/height/kummer独审；root full rational affine BigInt与height独立复算1099/17/唯一−432三挠；EIS Th2.3与局部解释、V–Y/Ghad primary已读，bad r=ell/潜好惯性/正D dual方向与同一S全部核过。
 实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level.md完整证明及五表同步。
+五CM实际全N=原pole gcd，唯一2标记的primitive(X,Z)满足固定cubic F(X,Z)=W Y^{N/2}。GPP Th2以实际不变split field给任意同时变化primitive目标(u,v)的 N≪rad(6dF(u,v)(uZ−vX))^C，常数不依目标高。六真实有向contact线性块各需≥N^c的新ideal支持，归成三个互素Q块C−η、z、Cη/z，最后全k-split；不计旧全c4/c6支持界，不得绝对N界。
+核验：6fd62c9全文root/global独审；GPP刊p344 Th2、pp358–359(53)–(56) primary直接核，monic disc与双向分式保field、Y∈S退路、六块非cusp/互素/第三块split逐核。
+实际pull回执：run47995037155/job147467744371 actual git pull --rebase：公2026-12-08T12:49:34Z已读0ab2a2d6c756452663a2ab61fcd8e6371aba0e8b，私2026-12-08T12:49:42Z已读c1472e518d24b216c7dfc16cb174e99b3d121662；根/题/私根三README原blob无变，root已核实际回执与空差异。

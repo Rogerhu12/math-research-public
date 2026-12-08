@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level**（已证明）：[完整证明](results/R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level.md)。五CM实际全N=原pole gcd，唯一2标记的primitive(X,Z)满足固定cubic F(X,Z)=W Y^{N/2}。GPP Th2以实际不变split field给任意同时变化primitive目标(u,v)的 N≪rad(6dF(u,v)(uZ−vX))^C，常数不依目标高。六真实有向contact线性块各需≥N^c的新ideal支持，归成三个互素Q块C−η、z、Cη/z，最后全k-split；不计旧全c4/c6支持界，不得绝对N界。
+
 **R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark**（已证明）：[完整证明](results/R2119-primitive-good-reduction-contacts-of-every-large-divisor-of-the-original-mark.md)。同一原R=[m]S、m全部素因子≥41，每个n>1|m有互异r∤6Dn使同一S约化阶精确3n：负D给原J=0的三倍阶接触，正D经真3-isogeny给J=6912。全负sextic twists的primitive numerator估计用局部formal深与V–Y及1099点证书严格付清，split给全惰因子torsion和r≥(n_-−1)²；负D实际p的χK(r)=χM(r)。另保原EDS至多Z₀的互异六倍阶真pole，不混两种支持。
 
 **R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family**（已证明）：[完整证明](results/R2119-forced-ordinary-cm-reductions-and-a-single-large-index-in-each-level-six-family.md)。五CM实际全N在4√s<N的每个split好位迫几何order conductor f_s|v_s/gcd(N,v_s)；v_s|N时真F_s同构并B为指定六次剩余。四真level6 rank1族的同一指标必n≡±1(mod L_d)，L=1248624/80376408/255884400/6891502464，且给严格二次高度下界。全部p>37有效；不把与四接触族重叠的指标排除计两次。
