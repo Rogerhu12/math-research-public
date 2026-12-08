@@ -170,8 +170,23 @@ def main():
         for u,J in zip(physical['contact_values'][section],dgeo):
             if u>.945:row(iw,J,max(.9989-u,-.0003),'geometry',u)
         print('actual local Cartesian density directions and both signed contact derivatives',i,len(dgeo),all0[-1],flush=True)
+    from additional_signed_witnesses import improve
+    cloud=np.vstack([world.labels,material((91,97),.713)])
+    mapped=[chart(t,cloud)[0] for t in (0.,1.)]
+    endpoints=[world.jets(t,z)[:,0] for t,z in zip((0.,1.),mapped)]
+    measures,witness_prices=improve(endpoints[0],endpoints[1],world.rec,cap)
+    ids=np.unique(np.concatenate([v['labels'] for v in measures]));extra_labels=cloud[ids]
+    for rec in measures:rec['labels']=np.searchsorted(ids,rec['labels'])
+    macro=[];jmacro=[]
+    for ei,(t,i) in enumerate(((0.,0),(1.,nt-1))):
+        q=mapped[ei][ids];F=world.jets(t,q);phi=E.Basis(q,*SH,2)
+        _,aff=Retract(F,B,1.).apply(np.zeros(6),physical['affine_response'][i].T)
+        macro.append(F[:,0]);jmacro.append(np.array([(phi.jets(c)+aa)[:,0] for c,aa in zip(shape[i],aff)]))
+    report(out,'two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json',
+           dict(seed_and_improved=witness_prices,material_sites=extra_labels,measures=measures))
+    print('independent optimized signed witnesses on the actual full material chart',witness_prices,flush=True)
     vi=np.r_[np.arange(nw),np.arange((nt-1)*nw,nt*nw)]
-    for rec in world.rec:
+    for rec in measures:
         ids=np.asarray(rec['labels']);w=np.asarray(rec['weights']);w=w/w.sum()
         p,q=macro[0][ids],macro[1][ids];p=p-w@p;q=q-w@q
         l,_,r=np.linalg.svd((p.T*w)@q);rot=(l*np.array([1.,1.,rec['sign']*np.linalg.det(l@r)]))@r
@@ -204,7 +219,7 @@ def main():
         mode='geometry first'
     head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nw,
               inequalities=nrconstraints,independent_targets=nz,training_base=base,training_geometry=all0,
-              initial_diameter_fraction=initial_diameter)
+              initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices)
     report(out,'canonical-normal-density-direction-and-geometric-constraints.json',head)
     if not sol.success:
         print('actual geometry, two signed motions, and harmonic obstructions have no common linear step',head,flush=True)
@@ -222,7 +237,8 @@ def main():
     for jt,t in enumerate(times):
         st=Station(world,t);curve=at_coeff(t,ts,moved)
         image,J=chart(t,test)
-        coords=np.vstack([image,checks,hgrid,world.labels if t==0 or t==1 else np.empty((0,2))])
+        marked=np.vstack([world.labels,chart(t,extra_labels)[0]]) if t==0 or t==1 else np.empty((0,2))
+        coords=np.vstack([image,checks,hgrid,marked])
         F=world.jets(t,coords);V=E.Basis(coords,*SH,2).jets(curve)
         m1=len(test);m2=m1+len(checks);m3=m2+len(hgrid);is_end=(t==0 or t==1)
         for j,h in enumerate(trial):
@@ -243,7 +259,9 @@ def main():
     for j,step in enumerate(trial):
         G=np.array(allG[j]);geo=np.array(allgeo[j]);mom=np.array(allmom[j]);hh=np.array(allH[j])
         tensor,Htarget=price_all(G,20)
-        mark=np.array(signed(*endpts[j],world.rec))/cap
+        m0=np.array(signed(*[datum[:len(world.labels)] for datum in endpts[j]],world.rec))/cap
+        m1=np.array(signed(*[datum[len(world.labels):] for datum in endpts[j]],measures))/cap
+        mark=np.maximum(m0,m1)
         d=np.abs(np.abs(mom[-1])-np.abs(mom[0]))
         def matrix(ix):return unit_hodge(np.array([[hh[ix,0],hh[ix,1]],[hh[ix,1],hh[ix,3]]]))
         scale=scale_at(K,matrix(0),matrix(-1),0.)
@@ -251,7 +269,7 @@ def main():
         waves=[character_price(K,mom[i],mom[k],scale_at(K,matrix(k),matrix(i),0.))['upper'] for i,k in pairs]
         rowdata=dict(step=step,full_tensor=tensor,terminal_full_character=waves[0],largest_selected_character=max(waves),
               curvature=float(geo[:,0].max()),ordered_ball=float(geo[:,1].max()),
-              diameters=diam[j],signed=mark,actual_three_amplitudes=d[old3],maximum_endpoint_amplitude=float(d.max()),
+              diameters=diam[j],signed=mark,original_witness=m0,supplemental_witness=m1,actual_three_amplitudes=d[old3],maximum_endpoint_amplitude=float(d.max()),
               endpoint_amplitude_1_minus1=d[np.flatnonzero((K==(1,-1)).all(1))[0]],
               independent_H_and_logarea_ranges=np.ptp(hh[:,:4],axis=0),max_nonlinear_return=float(hh[:,4].max()),
               min_response=float(hh[:,6].min()),max_return_parameters=float(hh[:,7].max()),
