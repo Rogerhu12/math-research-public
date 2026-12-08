@@ -20,3 +20,5 @@
 用全次数 Newton 界在整闭圆盘构造真实 μ_(p+1) Hensel 作用，原零角的 p 深度传到对侧全部系数。逐一固定特殊 Frobenius 的线性晶体标架、原旧标记的逆共轭及每条 p 核，得到精确 primitive fp 中央值；j<p 的参考绝对估值已求出，j=0 是权二且原通常主部无限迫其估值至少 4+1/(p+1)。[完整证明](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)。
 
 实际同步：2026-12-08 06:43:41 UTC，Actions run 48004573607 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b6d3b234b7dc2bef990100e34d6f087e8243b410**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 07:08:30.456416 UTC，GitHub 分支竞争返回 409 后，原生部分克隆立即实际执行 git pull --rebase origin main；本次已读 origin/main **643cd3a8db26a958a3620aec7bf39c7fe49c62b9**，相对 **29c492ee7faebe184bffd584f5dbbab93d526c2e** 的根 README 与本课题 README diff 均为空。
