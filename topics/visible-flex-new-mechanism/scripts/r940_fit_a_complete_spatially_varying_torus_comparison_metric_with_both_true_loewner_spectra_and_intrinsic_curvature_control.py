@@ -117,8 +117,18 @@ def main():
     z=material((41,47),.418);hold=material((61,67),.726)
     ts=np.unique(np.r_[0.,(np.arange(21)+.157)/21,1.])
     more=np.unique(np.r_[0.,(np.arange(47)+.421)/47,1.])
-    G=np.stack([gram(t,z) for t in ts])
-    F=np.stack([gram(t,hold) for t in more])
+    # The retained physical station contains several large sparse integration
+    # operators. A streaming evaluation visits each genuinely new epoch once.
+    store_train={};store_held={}
+    for t in np.unique(np.r_[ts,more]):
+        t=float(t);train=t in ts;test=t in more
+        points=np.vstack([z,hold]) if train and test else (z if train else hold)
+        result=gram(t,points)
+        if train:store_train[t]=result[:len(z)]
+        if test:store_held[t]=result[-len(hold):]
+        world.cache.pop(t,None);world.fam.cache.pop(t,None)
+    G=np.stack([store_train[float(t)] for t in ts])
+    F=np.stack([store_held[float(t)] for t in more])
     obj=SpatialTarget(z,G,shape=(13,15))
     raw=obj.C.copy();first=obj.fit();e0=obj.evaluate(hold,F)
     zc=material((35,39),.31);zh=material((69,79),.173)
@@ -132,7 +142,7 @@ def main():
     certificate=exact_positive(obj.C)
     np.savez_compressed(out/'positive-tensor-with-physical-and-intrinsic-curvature-exchanges.npz',
                         control=obj.C,frame=obj.frame_controls,shape=obj.shape,
-                        unconstrained_control=raw,selected_fraction=h)
+                        initial_control=raw,selected_fraction=h)
     summary=dict(material_fraction=h,material_coordinate_derivative_lowers=[str(v) for v in low],
                  physical_radius=r,held=[len(more),len(hold)],fit=[len(ts),len(z)],
                  initial_conformal_curvature_formula_error=variation,original_fitted_curvature=baseline,
