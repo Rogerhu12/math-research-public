@@ -423,3 +423,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 [完整有向证](results/R940-the-released-torus-endpoints-have-exactly-equal-intrinsic-marker-distances-and-both-macroscopic-displacements.md)48172716398/16221984208严格通过改变初末世界后的同一标对内距、全刚体商宏幅和非同像。[实际25时联合半步](results/R940-free-torus-endpoint-markers-give-twenty-four-distance-corridors-and-one-genuine-joint-world-and-metric-step.md)48171436938/16221189190把独立谱log降.897415，两标空间弦差/2为4.07123。48173560404只从此真实半步接全材料重标、自由两标三维与共享张量。
 
 第9真物的唯一全空间续算已发：旧中心.55额外冻结解除，任一新方向前逐坏足记录原/新控制支撑；构造Q/g不动，新比较靶e523c51f。原8父的同432×1117独立网全部几何坏足先真实补取并保存；两个父用各自目录，绝不混同名工件。原8/9步、靶2步、GC轨迹均不重放。
+
+- 2026-12-08 22:33 UTC，D。[93时真实端部修正](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)，48174647670原生验证新体的双签、完整三Gram、四十谐模和采样几何同时通过；[真实面积约束可消去整个自由密度](results/R940-the-optimal-free-density-of-a-marked-torus-at-prescribed-conformal-coordinates-periods-and-area-has-three-explicit-bounds.md)。99bebd46仅用既存实际傅里叶数据校准全时间共中心；下一实物继续放开紧邻控制方向。
