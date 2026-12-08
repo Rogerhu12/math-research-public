@@ -167,3 +167,50 @@ $$
 首位可用 [R1306](results/R1306-the-oriented-two-neighbor-cauchy-formula-for-the-original-cubic-first-digit.md) 的实际两邻 Cauchy 核 $J(s)=(s+1)/(s-1)$、$J(1)=0$ 读取。两条边的顺序、原 tame 角色、$\Gamma$ 等价类及各 $1/N(a_y)$ 均进入系数。固定曲线 $A$ 上的单留数给同一全深一阶值的另一个表达。[R1298](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)
 
 **待证命题。** 对无穷个不同的上述 $p$，存在可随 $p$ 变化的 $r$ 使原有向球和通过全深判据。首位非零是充分条件；首位为零的素数仍可由较深球和判断。当前欠缺的是对这个固定旧向量的横向非消失。
+
+
+## G. 同一原曲线的双型整数迹与真实晶体留数（R1316–R1339）
+
+本节推进 E 节的同一固定 $E=E_{-648}$（三同源于 $E_{24}$），同时覆盖充分大的普通与惰素；没有改成另一权值或另一椭圆曲线的类。令 $\epsilon=(-3/p)$、$m=p-\epsilon$。在 [R1333](results/R1333-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md) 的固定六次数域、固定整数微分递推中，$a_n$ 是一个完全不含 $p$ 的整数序列，且
+$$
+ m!h_{B,m}=\frac{\beta\,a_m}{864\cdot72^{m-1}},
+ \qquad \beta^6=1944.
+$$
+所有六个物理分支及其相对符号已经保留。若本曲线的整个通常主部无限，则
+$$
+ p^{\,2+\mathbf 1_{\epsilon=-1}}\mid a_{p-\epsilon}.
+$$
+因此一个直接的充分命题是：任意有限素数集合外，存在好素数 $p$ 使这条整除失败。可以只使用其中一种分裂型。单素数 $71$ 的完整校准和全局非零的多项式均不证明这个命题。
+
+还可使用原有的全深 $F_p'(0)$ 检验，不必强求第一位失败。[R1335](results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md) 已计算全部移动高指标带及其可求和的第一阶极限；[R1338](results/R1338-the-negative-finite-parts-and-both-prime-power-heegner-readings.md) 已给三个真正正负权读数及最终非零的原参考。它们读取同一 $F_p$，没有增加独立的未知一阶导数。全部参考非零仍不决定原分子的消失阶。
+
+### 全部两位现在只有一个真实源 Frobenius 输入
+
+在固定源族 $\mathcal E_t:y^2=x^3+tx+1$、$\Delta=27+4t^3$ 上，用真实相对晶体 Frobenius
+$$
+ (\Phi\sigma^*\omega,\Phi\sigma^*\eta)
+ =(\omega,\eta)F,\quad \sigma(t)=t^p,\quad
+ N=F_{21}/p,\quad D_\Phi=F_{22}.
+$$
+两者整，$\det F=p$，$D_\Phi\bmod p$ 是实际 Hasse 多项式。[R1339](results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md) 确定原物理单位 $g_p$，使
+$$
+ Q=-6N/(g_pD_\Phi)=\tau^\epsilon+O(t^p)
+$$
+是特征零等式，并证明
+$$
+ m h_{B,m}
+ =\operatorname{Res}_P Q^{\,1-\epsilon p}f(t)\,dt,\qquad
+ f(t)\,dt=dL_B,\quad f\in t^2\mathcal O[[t]].
+$$
+特别，原模平方读数保留完整 $Q$ 的有理部分及
+$1-\epsilon p\log(t^{-\epsilon}Q)$。相对 Frobenius 的模平方代表有 $O(p)$ 的极阶和次数；清除分母后，[R1336](results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md) 将全式送到一个固定覆盖及两个固定次数多项式的指定最高系数。
+
+尚需证明的是这个指定原留数无穷次不被 $p^2$ 整除，或由其全深版本证明无穷个 $F_p'(0)\ne0$。固定晶体的特征根非零、有限维性、非零的整体模形式、任意另一点或另一系数均未给出所需结论。
+
+## H. 高斯四分支与实际单位类（R1331、R1334、R1337）
+
+固定 $E=C_{34}:y^2=x^3-34^2x$、$B=C_3$ 和 $A:y^2=x^3-102x$。[R1331](results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md) 给出 $E$ 的两个独立点、$B$ 的解析秩零和 $A$ 的解析秩一；后者的实际导子与纯整数区间证书均完整。对完全分裂于 $\mathbf Q(i,\sqrt[4]{34/3})$ 的素数，四条实际普通 CM 分支、共同 BF 底类和非分裂 Rankin 格已比较。
+
+[R1334](results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md) 的完整权 $(2,2)$ 类给固定非零单位 $b$，是 $101+10\sqrt{102}$ 的非零代数倍；它在两条修改格上的指定连接像非零。[R1337](results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md) 进一步给真正全塔、有限角色的两条 Katz 首导，以及三个全局二阶椭圆单位类组成三维原单位空间的一组基。全部比较都在原类上完成。
+
+这仍留下具体的扭曲问题：有限角色 $\chi_{102}$ 的非零底层或二阶类，必须通过真实全塔与原投影，送到 $\bar\psi_E$ 分支的第一个允许派生类，并控制该类在无穷多个研究素数处非零。该分支的底类因秩至少二已经为零；把有限角色的底类、两个权值的系数或另一个 tame 惯性分量直接等同，均不能作此证明。
