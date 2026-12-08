@@ -38,3 +38,8 @@
 核验：root/global完整18338、height §§2–3全文。root原Wiles Se、A/B/C、(2.24)/(2.25)/Prop2.15、2.17及3.3核读；κ二进局部、普通系数p、整数DVR length及J全H¹各系统一次均支付。
 实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
 实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-common-elliptic-companion-after-bounded-loss-at-all-original-prime-powers.md完整证明及五表同步。
+原所有p^h（含固定p任高层、非flat系数p）D_{p^h}⊂S：以配对字段norm显式清Hecke幂等元得整数C_S，log(2C_S)≪(2radS)^A。规范M*=M/gcd(M,C_S)>1时同一个非CM rational F满足B[M*]≅F[M*]且在每个真pole good；M*=1则M|C_S。全部迹一次投影、有限nebentype精确消除、三个好prime见证避两p、真实惯性/∆指数支付共同F。保全同一split pole joint ring-class整数，固定S的r≫M²(log M)^{2−ε}不再丢小p高层；可变D²(1+√r gcd(M,C_S)/M)≫(log M)^{1−ε}，若D≤(loglog(3M))^κ则同一原全M的逐split pole界绝对有效。全inert及任大D仍未排。
+核验：root/height完整21294全文独核。root核pair-field norm整插值、O/p^h估值、allg同component、三见证同F、C2好化及M*=1边界；直接level-one valence支付depletion系数界，原R=T及height主要来源已亲读。
+实际pull回执：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
