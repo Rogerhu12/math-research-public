@@ -1,5 +1,5 @@
 {
-  "entry": "union_pairs.py",
+  "entry": "metric_sites.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,43 +137,24 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "union_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
-      "f0c9d6fa36490db70a023d38315cf77274a30929"
-    ],
-    "finite_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
-    ],
-    "union_pairs.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_screen_all_double_normal_chords_of_the_changed_two_spline_torus_with_intrinsic_paths_on_the_exact_knot_union.py",
-      "565f00ddb0ccb017dd31edeabdfb585fb7fa53a7"
-    ],
-    "path_region.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
-      "059ba948d3458ecdadd3af3692e600ad81b45f52"
+    "metric_sites.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
+      "8fa535c40be412b18cbedd9c258afeaa287caf01"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "All double-normal pairs on the true composite world torus, at its new verified initial radius",
+  "subject": "A single frozen smooth periodic target on the entire composite torus through every material phase",
   "additional_previous": [
     [
       16165639229,
       "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
-    ],
-    [
-      16164094254,
-      "fed025881f1376653e8e29f47458551aa712b32208d800d46c41a30947cffb9f"
     ]
   ],
   "restore_members": [
     "world-time-spline-sites.bin",
-    "registered-chart-spline-sites.bin",
-    "physical-seven-time-controls.bin",
-    "actual-knot-union-diameter-and-radius.txt",
-    "actual-knot-union-focal-slab-counts.txt"
+    "registered-chart-spline-sites.bin"
   ]
 }
