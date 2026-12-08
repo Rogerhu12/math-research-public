@@ -1,0 +1,8 @@
+{
+  "source_commit": "02da44d9adeaa856127691874799ad8cea507958",
+  "retained_current_manifest": "results/runs/48133094082/extension-1-H080-soft-sync90-657-continue-the-1501-tiles-with-signed-membrane-geometry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5211,
+  "tracked_directory_before_bytes": 198681886,
+  "registry_sha256": "da29aa1fb72e40581dbd46ca04f5eda468b83db35b674df28b07bdb8be3a645a"
+}
