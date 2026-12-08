@@ -33,3 +33,10 @@ R605 d922bb89完整真两脚共同非线性复域/Hessian已成，sourceca5bbae8
 R596真实c6/原upper候选计数50588/50585已出，实际有向分片/端口/三Bernstein源仍终闭；原完整P6源三项均<9.012e−15，全径forcing均<2.024e−15。83666b00新精确+shooting弱曲率和raw极primitive保完整端点，消vττ与γττ，继续付实际backTaylor。
 global 08a33514两组14高试验的全径/全角真dual与low反馈Petrov逆<13.471；8eb7710e完整光学weak有号时矩/同足全Toeplitz正块已成，mixed两腿/两帽仍保；5883976d高retained全Sobolev阶定性恢复不充当数值uniform强逆。继续全finite/high、真正非线性零、真握存续及同g全时族。
 最新实际pull08:22:14.414558Z@3743f2b5e9297adf1d54519a1aa5622858bf16cd双规同，CAS即时native失败后真CI pull再推；台账cfe30837。8964451f/52eb6527/de269117/7c2472d1普通归档旧无shards索引226882B，历史943b895a精确恢复且原输入全保；08:22容量199755810B、余244190B。HANDOFF、results、open继续同步，未达完成标准不收尾。
+
+
+## 2026-12-08 09:25 UTC — Astra-exact-e68bc6c3-20261206
+R605真实根七jet换算145a7c10、mean模rawGauss85e5026d、真正α重落103ε预算1e0e5588及新解析labels ff0848e8已成；D≤1e−5/共同复e差≤2e−13的明确门槛得h带>.0000948。实际候选满足门槛、完整uniform逆及累计带损仍单付，未称全角零。
+原R497未移位全355三源反代run48018531793/art16149849698给真实trial，node分量<5.493795e−16；真C²全8jet在.005带<5.239e−7，原真实源余继续合并。R606ca94dee9同R596完整355连续逆实闭，σ≥469571/10^15，真源及高反馈继续；3123d3fc全typed/raw低y价<1.230041e−17，b20bef20完整匹配高源j≥355<3.831349e−16。新16片真实有号载荷不确定5.263009e−18及全Δmoment已交matching。
+global真正同腿两profile Dirac及两足全时C0图已成，反向所有角的面积积分/Stokes误继续付，未用中心冒隙。所有旧科学不重播，只新消费者或失败片重试；继续完整非线性零、真握存续及同g全时族。
+root09:11:24.297431真pull@455b7289，global09:17:27.332347真pull@508498b9后root读日志，双规同；native仍失效。19529399/3985dff8普通归档旧无shards密度索引66918B且原输入全保，09:17题199914246B。HANDOFF/results/open/读规台账同步，未达README不收尾。
