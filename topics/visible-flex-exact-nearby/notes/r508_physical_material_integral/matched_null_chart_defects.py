@@ -23,6 +23,7 @@ RT=roots(N)
 TT=(1+RT[np.arange(M+1)*(N//(2*M))].real)*.5
 REV=np.array([int(format(i,'012b')[::-1],2) for i in range(N)])
 MCH=3.711074e-6,3.467491e-6,4.66e-6
+BASE=False
 
 
 def grid(pos):
@@ -31,7 +32,7 @@ def grid(pos):
     x=np.zeros((*pos.shape[:-1],N),complex)
     x[...,:width]=pos;x[...,N-width+1:]=pos[...,1:][...,::-1].conj()
     x=x[...,REV]
-    for p in range(1,13):
+    for p in range(1,N.bit_length()):
         m=2**p;h=m//2
         y=x.reshape((*x.shape[:-1],-1,m))
         l=y[...,:h].copy();r=y[...,h:]*RT[::N//m][:h]
@@ -69,6 +70,19 @@ def metric(m,l,r):
             +2*(zz[1]-zz[0])**2)/8+delta+1.e-11)
     kerr=kerr*(1+1.e-10)+1.e-15
     zmin=min(zz)
+    if BASE:
+        # Exact trial polynomial in the centered child variable; check its
+        # square against the whole enclosing original curvature polynomial.
+        x=(u[0]+u[1])*.5; rad=(u[1]-u[0])*.5
+        K=np.array([sum(v[q]*math.comb(q,j)*x**(q-j)*rad**j for q in range(j,len(v)))
+                    for j in range(len(v))])
+        zmid=max(math.sqrt(max(0.,-K[0])),(zz[0]+zz[1])/4+1.e-14)
+        az=np.array([zmid,(zz[1]-zz[0])/2,(zz[1]+zz[0])/2-zmid])
+        res=np.polynomial.polynomial.polyadd(K,np.convolve(az,az))
+        kerr=(sum(abs(res))+sum(k[:,1]-k[:,0])+m['remainder'][1]
+              +3e-13*(1+sum(abs(v))))*(1+1e-10)+1e-15
+        controls=[zz[0],zz[1],2*zmid-(zz[0]+zz[1])/2]
+        zmin=max(0.,min(controls)-1e-13)
     ze=min(math.sqrt(kerr),kerr/max(zmin+math.sqrt(max(0,zmin*zmin-kerr)),1.e-99))
     lw=np.array(m['lw']); L=np.polynomial.polynomial.polyval(u,np.mean(lw,axis=1))
     # exp(-L) via degree 26 Taylor on |L|<1. Its real remainder <2e-27.
@@ -78,6 +92,12 @@ def metric(m,l,r):
     # w^{-1}''=(k+u^2)/w. Its absolute value is <8 on the core.
     qe=(1.112*ze+max(zz)*we)*(1+1e-10)+1.e-13
     q=((1-TT)*zz[0]+TT*zz[1])*((1-TT)*perm[0]+TT*perm[1])
+    if BASE:
+        we=2*(sum(lw[:,1]-lw[:,0])+m['remainder'][2])+8*(r-l)**2/8+1e-12
+        zm=max(controls)+1e-12
+        qe=(1.112*ze+zm*we)*(1+1e-10)+1e-13
+        q=np.polynomial.polynomial.polyval(2*TT-1,az)*((1-TT)*perm[0]+TT*perm[1])
+        return q,qe,zm*max(perm)+1e-11
     return q,qe,max(zz)*max(perm)+1e-11
 
 
@@ -90,7 +110,7 @@ def hermite(data,j):
     k=np.arange(C.shape[-1])
     # Forward arithmetic of the four linear combinations is bounded
     # before cancellation, including both complex components.
-    s=l1(old)+l1(new)+dt*(l1(a)+l1(b))
+    s=(l1(dy) if BASE else l1(old)+l1(new))+dt*(l1(a)+l1(b))
     V=C[:,1:]*np.array([1,2,3])[None,:,None]/dt
     J=C*(1j*k)
     vnorm=np.sum(l1(V),axis=1);jnorm=1+np.sum(l1(J),axis=1)
@@ -106,8 +126,14 @@ def horner(a,t):
 
 
 def run(path,part,total):
-    arch=np.load(path/'bare-physical-charts.npz')
-    data={k:arch[k] for k in arch.files}
+    if BASE:
+        arch=np.load(path/'graded-physical-charts.npz')
+        data={'nodes':arch['nodes']}
+        for key,f in [('offset','p'),('leftSlope','l'),('rightSlope','r')]:
+            v=arch[f];data[key]=np.stack((-v.conj(),v),axis=1)
+    else:
+        arch=np.load(path/'bare-physical-charts.npz')
+        data={k:arch[k] for k in arch.files}
     ts=data['nodes'];n=len(ts)-1
     if np.any(np.diff(ts)<=0):raise ValueError('ordered chart knots')
     first,last=n*part//total,n*(part+1)//total
@@ -137,6 +163,9 @@ def run(path,part,total):
         # Uniform true D/S error takes the smaller of two independent bounds.
         rad=[min(row[8],MCH[i]+8.63*es[i]+1e-14) for i in range(2)]
         he=MCH[2]+8.63*es[4]+1e-14
+        if BASE:
+            rad=[8.63*es[i]+1e-14 for i in range(2)]
+            he=8.63*es[4]+1e-14
         sd=math.pi/N*np.sum(dnorm[0])+h/(b-a)*math.pi/(2*M)*sum(k*norm[0,k] for k in range(4))
         dmin=max(.385/(4.426**1.5),-float(D.max())-sd-rad[0]-2.e-11*(1+nD))
         A0,A1,vn,jn,ve,je=hermite(data,j)
@@ -164,4 +193,12 @@ def run(path,part,total):
          'accumulatedDesignFieldTotal':sums.tolist(),'maximumTransportDefect':maximum.tolist()}
     print(json.dumps(out,sort_keys=True))
 
-if __name__=='__main__':run(Path(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]))
+if __name__=='__main__':
+    if len(sys.argv)>4:
+        if sys.argv[4]!='--graded-baseline':raise ValueError('unknown chart')
+        BASE=True;N=8192
+        TN=1/(1-(12*3.141593/(2*M))**2/2)
+        AN=1/(1-(1672*3.141593/N)**2/2)
+        FACT=AN*TN*(1+1e-12)
+        RT=roots(N);REV=np.array([int(format(i,'013b')[::-1],2) for i in range(N)])
+    run(Path(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]))
