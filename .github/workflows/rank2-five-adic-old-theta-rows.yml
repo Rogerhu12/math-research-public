@@ -1,0 +1,30 @@
+name: Verify the two complete five-adic old theta rows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-five-adic-old-theta-rows.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_five_adic_old_theta_rows.py'
+      - 'topics/rank2-sha-infinitely-many-p/notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/check_five_adic_old_theta_rows.py
+            topics/rank2-sha-infinitely-many-p/notes/2026-12-08-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check 'sympy==1.13.3'
+      - run: python topics/rank2-sha-infinitely-many-p/scripts/check_five_adic_old_theta_rows.py
