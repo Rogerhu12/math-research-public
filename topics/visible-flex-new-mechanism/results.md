@@ -251,3 +251,6 @@
 - [A holonomy and connection estimate for the complete registered metric](results/R940-one-nontrivial-holonomy-loop-and-the-integrated-connection-difference-control-a-common-torus-metric.md).
 
 - [远处活跃约束与整腰缘局极小](results/R940-the-fixed-material-waist-has-a-strict-free-annular-neighborhood-even-when-the-distant-tube-constraints-are-active.md)：名义三镜腰在 $8.62108<d<9.586876$ 时对偏层支撑、点径和两焦均有严格全周余；远端法管取等亦允许。每个合格的 $C^2$ 局部极小若存在即为等距，紧性仍欠。
+
+- [World displacement forced by a thick torus area change](results/R940-a-tube-volume-bound-prices-the-world-displacement-needed-to-change-the-area-of-a-thick-torus.md).
+- [Positive periodic area-form transport preserving both actual witnesses](results/R940-positive-periodic-density-transport-on-a-torus-can-fix-both-witnesses-and-remove-all-spatial-area-error.md).
