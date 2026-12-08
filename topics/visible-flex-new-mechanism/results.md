@@ -367,3 +367,5 @@
 - [四次面积负尾的连续弱圆核余量](results/R940-the-quartic-area-tail-keeps-a-continuous-weak-circle-focal-reserve-before-characteristics-exit.md)：λ=.12、d≤8时r|S|<.745，而C(8)>3.23；真Af>68即可接实际尾，未冒全肩/共同g。
 
 - [实际径面积定义与4个相关R²端点均已封闭](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)。16896盒真Af∈(75.81400120,75.81400227)，正式靶配弱座仍严排reach≥.125。
+
+- [逐坐标周期样条的真锚与全时正行列式](results/R940-sequential-periodic-material-spline-maps-preserve-both-witnesses-with-rational-one-sided-derivative-bounds.md) 由一阶相邻控制差给出逐纤维证书，允许任意横剪；完整三Gram仍须在实际图上重价。
