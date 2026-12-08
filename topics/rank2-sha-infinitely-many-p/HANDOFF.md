@@ -35,3 +35,9 @@
 实际同步：2026-12-08 01:43:54 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **41d8b67d3d0c89b42fbc6d7201692ae4062d8953**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 01:43:58 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ca541ea9da688c72a9ab484805a512e3db12015**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1320：水平三同源分支与权十四全局向量
+
+完整水平三同源分支的原 CM 主部差为零，而所得全局权十四形式在充分大惰素处非零。指定原系数的非零仍未由全局非零推出。[完整证明](results/R1320-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md)。
+
+实际同步：2026-12-08 01:44:06 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **14b54a4ed2d600222900c8413ddf056391e54d1f**；相对前次已读提交，根 README 与本课题 README diff 均为空。

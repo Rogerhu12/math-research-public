@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1320（水平三同源分支与权十四全局向量）**。完整水平三同源分支的原 CM 主部差为零，而所得全局权十四形式在充分大惰素处非零。指定原系数的非零仍未由全局非零推出。[完整证明](results/R1320-the-horizontal-degree-three-branch-and-the-nonzero-global-weight-fourteen-output.md)。
+
 - **R1319（同一原立方包的全部旧水平测试）**。所有固定旧水平测试的算术首导数都是同一个原导数的明确倍数。辅助分裂素数十九的零首项能读回更高切向，但未提供新的独立非零行。[完整证明](results/R1319-all-tame-old-tests-on-the-same-cubic-packet-give-one-arithmetic-first-derivative.md)。
 
 - **R1318（原立方导数的两个独立球周期极限）**。两个完整有向球周期分别收敛至原切向周期，原零常数项保证旧截口无关；共同实相位不提供符号或原和的非零性。[完整证明](results/R1318-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md)。
