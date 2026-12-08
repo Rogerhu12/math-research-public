@@ -1,0 +1,67 @@
+name: Diagnose the existing two physical mode-355 pressure residuals
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-cap-errors.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and input reader dependencies
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: southern-physical-turning-trials-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/sfields
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159608795
+          name: south-angular-pressure-48159608795
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163368834
+          name: physical-north-conormal-48163368834
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/north
+      - name: Separate radial, angular, value, root-pad and Fourier-band contributions
+        run: |
+          here=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python "$here/r623_cap_residual_breakdown.py" "$RUNNER_TEMP/bank" "$RUNNER_TEMP/sfields/south-turn-trial-fields.npz" "$RUNNER_TEMP/south/angularly-equilibrated-south.npz" "$RUNNER_TEMP/result" --end south
+          python "$here/r623_cap_residual_breakdown.py" "$RUNNER_TEMP/bank" "$RUNNER_TEMP/north/north-turn-trial-fields.npz" "$RUNNER_TEMP/north/north-angular-pressure.npz" "$RUNNER_TEMP/result" --end north
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-of-the-355-cap-error-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
