@@ -59,3 +59,15 @@
 - R596 [同锁点最新原raw后验](notes/2026-12-08-e68bc6c3-R596-raw-signed-meridian-radii.md) d34aa86a：原11906物理层/19601径元、两完整帽/gauges及40633真实有号低源片，五quintic后Y<1.267372e−12、Y0<1.268104e−12、E<2.015137e−11、|ξ*|<1.715473e−7；全部signed节点和局部误密度留在run48042049480三artifact。
 - R606 [显式场完整raw余及原锁点真源响应](notes/2026-12-08-e68bc6c3-R606-explicit-meridian-residual.md) 2b9c4bf6/bbcf1c00：显式v_b+t−s_C²完整P355残差<7.856864e−15，所有355外角/帽/ηκ合并后整个raw残差<1.5330e−14；原R596同点的完整355响应进一步<3.71941e−7。两个场不混；显式候选尚未重新full-Cauchy/α，完整强响应仍开。
 - R596 [密度正规化和全历史](notes/2026-12-08-e68bc6c3-R596-material-density-reflections.md) 0b1748ad：原场Y=√(wW)U与φθ=Q/〈Q〉使det=−z²，Fτ精确消去，保独立mean及原帽共法。central全插入400阶尾<1.2e−71、φ高36阶尾<2.77e−17；φ低不是R606材料低，完整接合另付。[实际有号反射](notes/2026-12-08-e68bc6c3-R596-signed-central-reflection.md)8c42f13b给355首反射>.87722、全中间阶第二反射Re>.31748，不截第一次返回。
+
+
+### 同一显式C2场、实际宽域脚及完整正帽端口（12:05 UTC）
+
+- [两原polar caps的精确C2接合](notes/2026-12-08-e68bc6c3-R606-polar-cauchy-matching-of-the-explicit-meridian.md)，1ea348d1：真实value/slope/acceleration全匹配；严格径积分L的H1<3.917e−17，完整全角raw<1.861e−15。补正在原正翼，负带和实际声学脚不变。未称原非线性零。
+- [返还原高Cauchy lift](notes/2026-12-08-e68bc6c3-R606-returning-the-fixed-cauchy-lift.md)，0bf679e8：同原R596完整355真源响应<1.69815e−7，保两端Jac差和未返回H_R。原R606有限全逆有效，新显式场的Jac另验。
+- [低y整负带七槽](notes/2026-12-08-e68bc6c3-R606-low-meridian-seven-jets.md)，62ee040e：独立Hss(y0)<.000030和完整H1给实|yτ/w|<3.253865e−9；θ=.0035七槽<8.099629e−7。加actual窄s仍<1e−6；不从H1单独推强径导。
+- [真实y+s宽域脚](notes/2026-12-08-e68bc6c3-R606-wide-combined-feet.md)，bd666381：base/current/commonSouth Z=.0024/.0018/.0016；固定metric精确端标签后每脚<1.135980e−10、Z first-exit<.001600016140。新低body系数56.734113，metric首body单位284.231861；joint首body<7.534570e−11。完整metric mixed/phase/全源增量尚续。
+- [原复梯度来源审查](notes/2026-12-08-e68bc6c3-R606-corrected-complex-middle.md)，c7045de2明确撤回“旧1.514/.515仅实角”的临时判断；原Fourier加权链确证其复域，旧A/D仍有效。新增1.520/.531仅独立更宽备选。
+- [真根邻全Cauchy口](notes/2026-12-08-e68bc6c3-R596-physical-shoulder-ports.md)，a5b6f8cd：原物质355 T12的Hermitian/d下界.06406169/.68409566，保无限角中转和常数；d=.00014逆<111500/10442。
+- [完整真正帽与半权高接口](notes/2026-12-08-e68bc6c3-R596-positive-cap-analytic-ports.md)，f76fc1e9：真实两帽/远grip/mean及整负肩四CK块齐保，非交换乘子已付；j≥36658标准高行两列南<5.973e−12/3.225e−13、北<1.884e−8/7.152e−9。完整中央finite/high匹配仍open。
+- [五个有号二次项及两完整波源](notes/2026-12-08-e68bc6c3-R596-five-signed-quadratics-and-the-two-complete-wave-sources.md)，2e9de1f4：真实P6连续伴随与逐层物质转移后，同R596归一全raw q1/q3<8.634957e−18/1.968145e−17；两帽、全部355测试、ηκ/gauges均保留。两真gauge投影不能消#3 retained项，已登记避免重复。
