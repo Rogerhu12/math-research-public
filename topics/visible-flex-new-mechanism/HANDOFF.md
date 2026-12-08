@@ -27,7 +27,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 [710859点真实缺口](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)：48035783889返1径密步、0地图；同一未变物形新局部违约.0267041158，末log .14005727/Gram .14620885。art16158819922/50865523B/6f31411ad701335d1bf2f24a9d69820e2362deabb5c405060abce03f0019f07b；joint18/material1，20216工作站/1744旧双足。唯一 **48046623852/J147409339018**（cb441c6f）/157457c2＋28c123c6，11:33仍科学；全部新点入焦/两号非局部球，旧南/腰足显式重映，必须真修复。
 [新整银行径密源](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md)只消费480466真实返回；92eede5e保持原2e−8残量门，以原行/箱构造新可行epigraph，再独立同银行谱比较。原428352点超限LP仍拒、不重；物理/基Q/复合/足/D皆不变，物理若坏仍坏，仅材料计数可增；唯一48051194597/J147425039501（91f0f155，21a88838/92eede5e）已编译并只待480466实返；尚无新结果。
 
-[材料空间与全盘逆](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：已证正权有理32→64细分保旧Q的完整函数，仅末浮转换另包；612→2244真实变量。新系数以全域正det＋恒等领/degree1证明逆，不再要求DQ近恒等。只接480511末件后运行；物形、全部足和真门不变，尚无新优化结果。
+[材料空间与全盘逆](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：已证正权有理32→64细分保旧Q的完整函数，仅末浮转换另包；612→2244真实变量。新系数以全域正det＋恒等领/degree1证明逆，不再要求DQ近恒等。ec3fb565已以新宿主只接480511末件，逆证用新C¹舍入界转移、旧证不重；物形、全部足和真门不变，仅表示精化，尚无新优化结果。
 
 ## B global：同一物形的真Green配对与几何窗
 
