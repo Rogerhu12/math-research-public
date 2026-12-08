@@ -145,8 +145,11 @@ def main():
                       "worst_focal_material_points","worst_point_ball_material_points"))
     with np.load(root/cfg["independent_focal_member"],allow_pickle=False) as f:arrays.append(np.asarray(f["material_points"]))
     z=np.unique(np.concatenate(arrays));N=len(z);Q=chart.six(z);white=invsqrt(target.pullback(Q))
+    global_depth=coordinates.depth(np.sum(Q[:,0]**2,axis=1))
     r=float(cfg["normal_radius"]);D=float(cfg["diameter_bound"]);orientation=float(data["outward_sign"])
     ray=np.asarray(cfg["positive_ray_numerators"],float)/2**20
+    old_at_new=prices(old.evaluate(z),white,N,r,D,orientation,ray)
+    emit("OLD_ACTUAL_EIGHT_STEP_WORLD_ON_THE_NEW_COMPARISON_BANK",**scalars(old_at_new),new_points=N)
     candidates=[];best=None
     for begin,end in cfg["blend_candidates"]:
         carrier=GenuineShoulderCarrier(field,chart,coordinates,shoulder,begin,end)
@@ -162,6 +165,10 @@ def main():
     _,begin,end=best;carrier=GenuineShoulderCarrier(field,chart,coordinates,shoulder,begin,end)
     W=carrier.evaluate(z);state=prices(W,white,N,r,D,orientation,ray)
     initial=scalars(state);initial["geometry_merit"]=merit(state,r,D,cfg["support_floor"])
+    core=global_depth<=begin
+    initial["immutable_numerical_core_focal_ratio"]=float(1+np.max(state["focal"][core]))
+    initial["immutable_numerical_core_Gram_error"]=float(np.max(state["relative_error"][core]))
+    core_bad=initial["immutable_numerical_core_focal_ratio"]>1+cfg["maximum_finite_geometry_violation"]
     # A real first/second derivative check of the one position function.
     probe=np.linspace(0,N-1,193,dtype=int);points=z[probe];inside=abs(points)<.998;points=points[inside]
     h=2e-6;at=carrier.evaluate(points);derivative_audit=[]
@@ -199,7 +206,8 @@ def main():
                            world_points=W[worst,0],working_points=z[work])
         save(out/"actual-new-Cauchy-cap-history.json",history)
     snapshot();emit("ACTUAL_NEW_CAUCHY_CAP_WORLD_START",**initial,full_points=N,free_full_XYZ_world_variables=nv)
-    for iteration in range(cfg["maximum_steps"]):
+    if core_bad:emit("IMMUTABLE_NUMERICAL_CORE_REQUIRES_RESOLVING_ITS_CAUCHY_INTERPOLATION_ERROR",**initial)
+    for iteration in range(0 if core_bad else cfg["maximum_steps"]):
         if time.perf_counter()-began>cfg["seconds_budget"]:break
         current_merit=merit(state,r,D,cfg["support_floor"]);current_error=state["complete_relative_Gram_error"]
         local=dict(cfg);local["maximum_focal_epigraph"]=0. if current_merit<=cfg["maximum_finite_geometry_violation"] else 1.1*current_merit+.001
