@@ -7,6 +7,8 @@ import clarabel
 import r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric as material
 import r940_correct_all_49_true_torus_material_slices_with_both_rolling_feet_first_and_real_affine_local_world_and_registration_fields as base
 
+import r940_use_six_signed_distance_values_to_register_every_material_of_a_reached_parallel_torus_by_one_global_C2_chart as target_math
+
 R=base.TARGET_RADIUS
 D=base.INITIAL_DIAMETER
 
@@ -187,6 +189,11 @@ def price(m,x,s):
              radius=float(g[:,:2].min()),diameter=float(g[0,2]),macro=float(macro),pair_macro=pair_macro,
              weighted_all_O3=weighted,geo=float(geo),global_shared_correction_lower=float(safe.min()),
              active_log=list(map(int,np.unravel_index(abs(val).argmax(),val.shape))))
+    h=target_math.metric_correction(m.Htwo,m.labels,(s*hh).reshape(9,6,3),normalized_cross=True)
+    cur,area=target_math.intrinsic_curvature(h)
+    out['actual_target_curvature_range']=[float(cur.min()),float(cur.max())]
+    out['actual_target_area_mesh']=float(area[2:].mean())
+    out['maximum_world_position_displacement']=float(np.linalg.norm(world[:,:,0]-m.X[:,:,0],axis=-1).max())
     return out,world
 
 
@@ -241,6 +248,7 @@ def main():
     x=data['registered_six'];g=data['common_target'];z=data['material'];t=data['phase']
     if len(t)!=49:raise ValueError(('missing physical time',len(t)))
     m=material.JetTensor(x,g,z,t)
+    m.Htwo=data['common_target_two_jets'];m.labels=z
     fd=material.check(m);markers=macro_witness(m)
     checkpoint=Path("material-coordinate-progress.json")
     checkpoint.write_text(json.dumps(dict(start_rows=len(t)*len(z),finite_difference=fd),indent=2))
