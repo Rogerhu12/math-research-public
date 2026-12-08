@@ -179,7 +179,8 @@ def run(area,part,parts,n):
     # roots and endpoint clock uncertainty. Each piece remains independently usable.
     totals=totals*(1+2e-8)+2e-8
     return dict(part=part,parts=parts,N=n,bounds=totals.tolist(),
-                maxCoordinateInterpolation=chaprice,maxHInterpolation=mah,\n                correlatedStokes=(1+2e-8)*correlated+2e-8,localRatio=max_ratio)
+                maxCoordinateInterpolation=chaprice,maxHInterpolation=mah,
+                correlatedStokes=(1+2e-8)*correlated+2e-8,localRatio=max_ratio)
 
 if __name__=='__main__':
     import matched_opposite_principal as producer
