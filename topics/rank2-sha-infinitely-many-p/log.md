@@ -484,3 +484,5 @@
 2026-12-08 17:06:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1424。以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 17:06:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 17:07:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1425。指定Λ_i=Ω_iχ5并在同一2/3/5真实旧型中证明其出现，四个完整primitive中央值由有理区间AFE严格为正。每个原行可选固定primitive pair，其两个projective系统统一为χ5|K与Ω_A²χ5|K；给出conductor5δ、level225的显式order8射线角色。A0的所有quadratic旁角色均排除。两行只在tensor表示层相差−8扭曲，保留原旧向量与所有常数；无穷p的原首导非零仍开。终端中断期间由稀疏 Git 工作流登记完整源稿。

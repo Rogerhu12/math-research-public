@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1425（两个原导数的指定genus因子及四个严格非零伴随中央值）**。指定Λ_i=Ω_iχ5并在同一2/3/5真实旧型中证明其出现，四个完整primitive中央值由有理区间AFE严格为正。每个原行可选固定primitive pair，其两个projective系统统一为χ5|K与Ω_A²χ5|K；给出conductor5δ、level225的显式order8射线角色。A0的所有quadratic旁角色均排除。两行只在tensor表示层相差−8扭曲，保留原旧向量与所有常数；无穷p的原首导非零仍开。[完整证明](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)。
+
 - **R1424（奇Gaussian邻点的两条秩一旧完成与完整tame对数检验）**。以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。[完整证明](results/R1424-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md)。
 
 - **R1423（原超奇异首矩的唯一特征零CM提升及两个保留谐波）**。显式分解Sym^(p+1)三因子并以惯性类型排除两者，开放fine群H¹与整基变换将目标Hecke因子的全特征零空间严格锁为θ(φ75^(p+2))及全部固定旧膨胀。整idempotent保原q格，逐旧向量的Lang/Cartier迹给原标量Σ(r_d/d)c_d。完整四项三积因子及原右j对称在特征零精确杀去一对谐波，原首位只读单一保留谐波Petersson投影除p的下一位；全部旧Gram系数保留。不从特征零投影非零推出研究p位非零，无穷素数命题仍开。[完整证明](results/R1423-the-unique-classical-cm-lift-and-the-two-surviving-quaternionic-harmonics-in-the-physical-supersingular-moments.md)。
