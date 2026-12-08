@@ -34,7 +34,7 @@ R1437 certifies continuous D=1.58 and material gap>.38901327 for three closed C�
 
 R1442 proves that first sphere's entire intrinsic isometry group finite. Root repeated256/8192 boundary-curvature signature boxes and19×128/8192 meridian cells. No cylindrical phase outsideπℤ extends. Quantitative approximate-map bounds require the specified image-curve condition. No rigidity between distinct embeddings is asserted.
 
-The distinct negative-g open prefix completed24576×12000 with sampledG7.939e−7; it is not closed. All24 original D2 slow/pulse sources and budgets are main. Later OSC full source/receipt packages remain pending; new27-step fixed proper-R and shared-three-time GC words are different inputs. New candidate tubes are not inherited from R1439. GLO's interrupted21-control word remains unidentified; two new21-control words do not replace it.
+The distinct negative-g open prefix completed24576×12000 with sampledG7.939e−7; it is not closed. All24 original D2 slow/pulse sources and budgets are main. Later OSC full source/receipt packages remain pending; new27-step fixed proper-R and shared-three-time GC words are different inputs. New candidate tubes are not inherited from R1439. The moving-knot note proves a finite exact-metric obstruction for the fixed24 transported spline at h=1/40: an exact nonzero mixed-metric derivative jump cannot be cancelled by fixed-knot corrections. Root checked the full shape hash and dyadic coefficient. It gives no ppm lower bound and excludes neither changed moving knots nor refining limits. GLO's interrupted21-control word remains unidentified; two new21-control words do not replace it.
 
 ## C3 and the strong-waist alternatives
 
