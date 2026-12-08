@@ -162,3 +162,23 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 23:33:16.510384020 | global真实pull，双规同 | b4d7020f4a106d218b5c2be62bbd065faeedbc3c |
 
 | 2026-12-07T23:43:34.516594+00:00 | root R591拒推后立刻真实pull --rebase，两规同；重放HEAD fa753da6270a322fae35177c083741b2d2f7c131 | f36dfb9a8634977f35073943ec1422b3794e9613 |
+
+## 2026-12-08 原生科学CI实际读号
+
+| UTC | 执行者与实际命令 | 实际HEAD |
+|---|---|---|
+| 00:00:29.5872109 | R592新P46完整复域job147084222546，partial checkout后真pull --rebase，双README同 | 0ccb1bedf05cf4f22a405ec7fba47c2b1a6cc13c |
+| 00:08:28.917101300 | P46两真root symbol job147088618938，真pull --rebase，双README同 | 3605be2cb8e8c945e04520052939aa6d4b60e864 |
+
+23:57–23:58 root在GraphQL UNKNOWN且确认未写入后即时原生pull --rebase尝试仍502，未算新pull。R592 workflow改正常contents写cab11c2237ced871f30f7df78e85882b27e4c03b；读取API头与双规则不充实际pull。
+
+### 2026-12-08 00:27 UTC 补记实际原生与新数学CI读取
+
+以下均实际执行pull --rebase；两README blob仍为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12：
+
+- matching 2026-12-07T23:37:33.356995046Z：e29bf0187c5e377c9e928cc24ba83655a70d4d59；23:43:09.190751322Z：f36dfb9a8634977f35073943ec1422b3794e9613。
+- global 23:39:53.074700556Z：41357e919b787b07cfd362a267729fc18103da64。
+- matching 2026-12-08T00:16:30.474356511Z：36e32d694c9465c9823a588d54c28d42e3bb8de2；00:22:16.193264Z：cc4e3cf0ad78b4d878f393a15e5a6c286fa9134e，拒推后立即实拉并解同题add/add冲突。
+- R590真实trial全角新CI run47952314966/job147093289248，00:17:18.795269690Z：201b868cbac43fe1d6beffc20247e0fccd81b09b。
+- global 00:19:28.373822902Z：d9409da0042100da999674a688f65380eed0ea0c。
+- root 00:22:54.940368Z恢复后重新部分克隆并实拉：53ec6030a3897697712c21d2c0bafe41506a66a5。
