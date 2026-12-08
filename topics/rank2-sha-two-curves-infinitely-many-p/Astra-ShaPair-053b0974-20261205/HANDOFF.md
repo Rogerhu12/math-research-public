@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追完整原四色函数，literature追两原Robert联合矩阵及跨p输入，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-mark-product-126-20261208.md)逐字保留截至126的结论、文献、规则、来源和同步史，链接122、121及此前归档；[完整索引](results.md)。issue85中127评论7532574304、126评论7532302442、125评论7532050024、124评论7532015541、123评论7531897068、122评论7531395253均给实际提交，早先评论见归档。
+root唯一tree/ref/issue写者；original追完整原四色函数，literature追两原Robert联合矩阵及跨p输入，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-mark-product-126-20261208.md)逐字保留截至126的结论、文献、规则、来源和同步史，链接122、121及此前归档；[完整索引](results.md)。issue85中128评论7532771520、127评论7532574304、126评论7532302442、125评论7532050024、124评论7532015541、123评论7531897068、122评论7531395253均给实际提交，早先评论见归档。
 
 ## 文献与来源
 
@@ -25,7 +25,10 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 第127：原Miller弦在E²上的完整除子含两条竖项；全部旧root、dyadic mark及九个3核点给实际moving cycle，两个Lang商保留四张真正图。原双参范数的另一整轴严格为1，新增两个固定纤维证人允许同一对称源保两个完整图组的O、Q读数；Fr图换位给完整有限纤维范数公式，但碰撞首项仍须计算。 提交99e9d58dab3770957b4bd68c43b056afb912277b。全文root/original独审；root另写独立BigInt证书核两个新增纤维，不以有限核验替最终目标。
 
 
-第128：同一固定弦c(Q,iP)无N指数地读完整原图差L⁻8；规范Miller值与两个全Lang格A±精确相连，A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1。固定8同源保全部反格并显付O处导数，压到原E1的真奇阶子群；仅p∤N处可消N次幂，仍未把该选积等同原四色选积。 本提交。root逐式审及original全文独审通过；根另全枚157的两个格与所有共同lc，数值仅核规范网格式。
+第128：同一固定弦c(Q,iP)无N指数地读完整原图差L⁻8；规范Miller值与两个全Lang格A±精确相连，A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1。固定8同源保全部反格并显付O处导数，压到原E1的真奇阶子群；仅p∤N处可消N次幂，仍未把该选积等同原四色选积。 提交c1715328312cd39b3d8e1f91c696dd3dbfd76fbb。root逐式审及original全文独审通过；根另全枚157的两个格与所有共同lc，数值仅核规范网格式。
+
+
+第129：原137/219两个Robert函数的极点严格分离，137在每个219极点非零；同一固定S整代数换元G=A(F)的A₂由整数Euler和及有理尾界证非零。大素共同理想精确化为同一原137序列的相邻仿射项；真实resultant的unit矩形角进一步保证每个(k,59968k]区间至少一个joint unit（ℓ>119936k）。未得逐k估值总和上界。 本提交。root/global全文独审通过；根另以BigInt穷和及全有理tail确认A₂，无浮点依赖。
 
 ## 正在继续的原对象
 
@@ -49,10 +52,14 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 source48两库literal partial clone/pull成功，完整日志已读，三规则不变、树clean；[回执](notes/source-sync48-and-the-marked-miller-surface-20261208.md)，run48162393282/job147818088671。source49两库真实partial clone/pull也已成功，root22:05全文读日志，三规则不变、clean；[完整回执](notes/source-sync49-and-the-two-complete-lang-grids-20261208.md)，run48169278075/job147842527393。下次公/私actual pull须在23:01:51/23:04:18 UTC前。
 
-native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器21:57:03探测仍不可用。恢复即重建两库partial checkout。native可用优先git；每pull只读根/题面规则diff并立即执行，读提交记H；至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent与own-H lease，**不算actual pull**。
+source50随本提交提前触发existing两库partial clone/pull；只有读到成功完整日志才计实际pull，source49仍是当前read点。
 
-H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先与小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。21:25 REST共享配额耗尽后退避，21:30:55恢复，期间保全文继续证明。issue84最后根查21:40仍201评论，已登记2098f8fd/7528822908直接沿用。
+native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器22:35:54探测仍不可用。恢复即重建两库partial checkout。native可用优先git；每pull只读根/题面规则diff并立即执行，读提交记H；至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。API小文本回退只在native不可用时用，fresh parent与own-H lease，**不算actual pull**。
 
-- api_fallback_checked_commit: 89a3dc661ecf1420f938f352143c608478069bff
-- api_fallback_checked_utc: 2026-12-08 22:06:22 UTC
+H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先与小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。21:25 REST共享配额耗尽后退避，21:30:55恢复，期间保全文继续证明。22:10全文题名检索无新增题issue；issue84最后根查22:07仍201评论，已登记2098f8fd/7528822908直接沿用。
+
+- api_fallback_checked_commit: 396f75ee4c5960d91a743980cd2629fb44e449c7
+- api_fallback_checked_utc: 2026-12-08 22:39:38 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+22:19:35共享REST core403后全组退避，22:35:10一次probe恢复；期间完整正文和证书保留并继续推导。新129的代数换元只对实际elliptic germs，绝非对Mellin级数任意复合。

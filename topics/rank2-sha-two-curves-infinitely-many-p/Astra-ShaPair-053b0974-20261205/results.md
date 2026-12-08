@@ -363,3 +363,10 @@
 第128：同一固定弦c(Q,iP)无N指数地读完整原图差L⁻8；规范Miller值与两个全Lang格A±精确相连，A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1。固定8同源保全部反格并显付O处导数，压到原E1的真奇阶子群；仅p∤N处可消N次幂，仍未把该选积等同原四色选积。
 
 [完整证明](proofs/R57-one-hundred-twenty-eighth-supplement-one-fixed-chord-on-the-original-graph-and-the-opposite-lang-kernel.md)。
+
+
+## 第129补篇：两原Robert行的固定代数关系与真实共同系数理想
+
+第129：原137/219两个Robert函数的极点严格分离，137在每个219极点非零；同一固定S整代数换元G=A(F)的A₂由整数Euler和及有理尾界证非零。大素共同理想精确化为同一原137序列的相邻仿射项；真实resultant的unit矩形角进一步保证每个(k,59968k]区间至少一个joint unit（ℓ>119936k）。未得逐k估值总和上界。
+
+[完整证明](proofs/R57-one-hundred-twenty-ninth-supplement-the-original-two-robert-rows-and-their-common-coefficient-ideals.md)。
