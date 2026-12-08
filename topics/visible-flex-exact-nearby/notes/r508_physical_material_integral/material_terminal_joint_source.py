@@ -64,7 +64,32 @@ def shape_dual(data, rounding, h, weights):
     er[1:] = rounding[:, 1] + 4e-15*abs(data[:, 1])
     er[:-1] += rounding[:, 0] + 4e-15*abs(data[:, 0])
     both[1:] = mass; both[:-1] += mass
-    price = np.sum((abs(ends)+er)**2/both)
+    # The retained linear part of the radial derivative is orthogonal to
+    # every internal Legendre derivative. Keep all its interelement edges.
+    stiffness=(MASS*weights[:, 0, None]/h[:, None])*(1-2e-12)
+    both*=1-2e-12
+    ground=both.copy()
+    rhs=ends.copy()
+    for i in range(len(h)):
+        r=stiffness[i]/(ground[i]+stiffness[i])
+        ground[i+1]+=r*ground[i]
+        rhs[i+1]+=r*rhs[i]
+    x=np.zeros_like(rhs)
+    x[-1]=rhs[-1]/ground[-1]
+    for i in range(len(h)-1, -1, -1):
+        x[i]=(rhs[i]+stiffness[i]*x[i+1])/(ground[i]+stiffness[i])
+    # Certify this numerical candidate as a trial for the dyadic chain.
+    X=x.astype(np.longdouble)
+    jumps=X[:-1]-X[1:]
+    flow=stiffness.astype(np.longdouble)*jumps
+    ax=both.astype(np.longdouble)*X
+    scale=abs(ax)+abs(ends)+er
+    ax[:-1]+=flow;ax[1:]-=flow
+    scale[:-1]+=abs(flow);scale[1:]+=abs(flow)
+    defect=abs(ends.astype(np.longdouble)-ax)+er+2e-14*scale+1e-145
+    field_energy=np.sum(both*X**2)+np.sum(stiffness*jumps**2)
+    nodal=(np.sqrt(field_energy)+np.sqrt(np.sum(defect**2/both)))*(1+2e-10)
+    price=min(float(nodal)**2,np.sum((abs(ends)+er)**2/both))
     for k in range(2, 7):
         price += np.sum((abs(data[:, k])+rounding[:, k])**2*
                         h[:, None]*(2*k-1)/(4*MASS*weights[:, 0, None]))
