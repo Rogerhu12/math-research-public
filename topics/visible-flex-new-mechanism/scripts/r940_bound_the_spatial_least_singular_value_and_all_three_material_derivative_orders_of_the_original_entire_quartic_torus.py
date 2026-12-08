@@ -34,15 +34,17 @@ void half_clock(Clock c,Clock& lo,Clock& hi){
             c[j][e][r][s]=(c[j][e][r][s]+c[j+1][e][r][s])/2;
     }
 }
+double sqrt_upper(I q){return q.h>0?root(I(q.h)).h:0.;}
 long long visits,openbox;double rawmu,crossmin,rawmax[4];
 void piece(const P& x,const P& d,const Clock& c,int dx,int dy,int depth){
     visits++;I sx=I(n)*I(1<<dx),sy=I(m)*I(1<<dy);
     auto bound=[&](int i,int j){return time_hull(c,range_derivative(x,i,j,sx,sy),range_derivative(d,i,j,sx,sy));};
-    V u=bound(1,0),v=bound(0,1);I crossn=root(length_sq(cross3(u,v)));I tm=root(length_sq(u)+length_sq(v));
-    if(crossn.l>.015 && tm.h>0){
-        rawmu=min(rawmu,(I(crossn.l)/I(tm.h)).l);crossmin=min(crossmin,crossn.l);
-        rawmax[1]=max(rawmax[1],tm.h);
-        for(int total:{0,2,3})for(int a=0;a<=total;a++)rawmax[total]=max(rawmax[total],root(length_sq(bound(a,total-a))).h);
+    V u=bound(1,0),v=bound(0,1);I cv=length_sq(cross3(u,v)), sum=length_sq(u)+length_sq(v);
+    double clo=cv.l>0?root(I(cv.l)).l:0.;double thi=sum.h>0?root(I(sum.h)).h:0.;
+    if(clo>.015 && thi>0){
+        rawmu=min(rawmu,(I(clo)/I(thi)).l);crossmin=min(crossmin,clo);
+        rawmax[1]=max(rawmax[1],thi);
+        for(int total:{0,2,3})for(int a=0;a<=total;a++)rawmax[total]=max(rawmax[total],sqrt_upper(length_sq(bound(a,total-a))));
         return;
     }
     if(depth>=21){openbox++;return;}
