@@ -120,3 +120,15 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 
 当前原文与固定完整原提交逐字、逐blob相同。仅把旧枚举35063 B换成1844 B恢复收据，净省33219 B；全部64个科学manifest不动。原提交bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96；路径topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part2.json；blob a8f8c2756b5db3bc18858cc4b07040765f1b1e20；原SHA256 e6b4c826c0a90d8750e69fbdf049cf4570a33bc3735696e57d61bc48d130d87c；收据commit 15ebf884906bd714d6858ca3a0cf775f4f291a05。
 原统计{"files":64,"original_bytes":1614845,"compact_bytes":1165373,"saving":449472}，全部header、part、method和filter保留。恢复完整枚举后才可作为原audit消费者输入：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-third-part2.json。所有科学输入、源、数据、banks和结论均保留。
+
+## 16:09 UTC：next历史格式审计两片
+
+两片完整当前原文及blob均与固定原提交逐字核对。只将各35062 B旧枚举换为各1841 B恢复收据，净省66442 B；128个被审计科学manifest及全部现行输入、源、banks和结论未动。原审计完整保存在bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96，须恢复后才可作原consumer输入。
+
+| notes/下文件 | 原blob | 原SHA256 | 收据commit |
+|---|---|---|---|
+|2026-11-27-legacy-native-metadata-whitespace-next-part1.json|9f24888cdd63cc8aa388f3cfb994109681742496|988507f3568fc03e264ff8ccc4fc9b9e2128b8e3db3b715b93f03410d160d7b1|8913e55f5b4dd754fdee072d3c6c9df240ccd9bd|
+|2026-11-27-legacy-native-metadata-whitespace-next-part2.json|19534a2fdc3b6b920a603dce0b23df38a1fd72a8|edfb8cd2a7d4b3022bc8c25298fe17966de81dd046c4d4f8ab0d2b8d8ef935d4|7f12750448ecf724ed3e8bdebc93b2cdac9398e6|
+
+原统计每片64文件；part1原/compact/历史saving为1615592/1166120/449472 B，part2为1615520/1166048/449472 B。所有原header/part/method/filter均保留。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。
+第二笔CAS遇main从8913e55f进b4742dd3；16:09:10即时native pull无环境，真pure run47969585632/job147604938249在16:09:38.113220实际pull到b4742dd33ab2a6723942a8e42c4b99d0558fb526，两README原blob同，读回后重推成功。
