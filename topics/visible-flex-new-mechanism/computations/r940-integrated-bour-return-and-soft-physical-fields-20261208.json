@@ -1,5 +1,5 @@
 {
-  "entry": "shared_exact_form.py",
+  "entry": "actual_glancing.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -253,36 +253,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
       "f47721c116aaff0b549d057c6b46f6fdf007204a"
     ],
-    "quarticproof.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
-      "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
+    "normal_characteristics.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_check_shared_asymptotic_directions_in_the_harmonic_charts_of_the_complete_thick_isoperiodic_quartic_torus.py",
+      "8c9c59a08306deca76d479a785001d1ff305f3ec"
     ],
-    "quarticarea.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_whole_area_of_the_quartic_torus_after_its_actual_time_dependent_ambient_conformal_change.py",
-      "8a77e9674b473624d9d088eb089453d5591636f5"
-    ],
-    "fullcheck.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_a_continuous_exact_period_and_area_correction_to_the_quartic_family_from_the_retained_directed_integrals.py",
-      "24e2fbb393f53e4d17944a277138fb8cd5b4f28b"
-    ],
-    "exact_focal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_test_both_focal_signs_on_every_registered_quartic_world_cell_after_the_exact_period_and_area_correction.py",
-      "2dd3fbbac8f3d5a76fc51e5c04282c4e2749a566"
-    ],
-    "focal_tail.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_finish_only_the_unresolved_spacetime_focal_cells_with_their_own_certified_period_correction_and_physical_midpoint_tests.py",
-      "22fc9ec4101b618afb51cbefa1a2a64479cc67aa"
-    ],
-    "shared_exact_form.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_a_shared_normal_metric_characteristic_on_the_actual_two_registered_endpoint_tori_by_exact_spline_two_jets.py",
-      "36decd4ed76948d38205a09aa3d29eae8682c94c"
+    "actual_glancing.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_measure_transverse_and_glancing_shared_characteristics_of_the_actual_registered_thick_torus_metric_operator.py",
+      "74412f55e6241d5f42c6c72b46beafeab55369ea"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Bound the exact two endpoint shape forms at an actual original material witness",
+  "subject": "Locate common Hamilton rays and test transverse and glancing crossings on the corrected quartic torus",
   "additional_previous": [
     [
       16179384245,
