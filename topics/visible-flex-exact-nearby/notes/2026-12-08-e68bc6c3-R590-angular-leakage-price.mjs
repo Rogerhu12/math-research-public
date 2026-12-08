@@ -21,7 +21,7 @@ const field=sqrt(add(sq(g),sq(div(I(64),o)))),c1=P(I('13.261'),I('1.454'));
 const eta=scale(P(theta,S(P(c1,I('1.64')),div(S(P(T,I('1.235'),I(2860)),P(c1,I(454))),o))),1,16);
 const kap=div(P(theta,T,I(66)),o);
 const unk=P(I('8.69846e-12'),sqrt(S(sq(field),sq(eta),sq(kap))));
-const known=S(I('2.998213e-12'),P(I('2.207085e-7'),I('2.792557e-6'))),frozen=P(kap,S(I('4.362e-14'),I('1.223e-17'),P(I('2.207085e-7'),I('9.551e-12'))));
+const known=S(I('3.006169e-12'),P(I('2.207085e-7'),I('2.798161e-6'))),frozen=P(kap,S(I('4.362e-14'),I('1.223e-17'),P(I('2.207085e-7'),I('9.551e-12'))));
 const terms=[unk,known,P(I('.01'),I('2.823183e-11')),frozen,I('8.441e-13'),I('2.742e-12'),I('1.155e-13')];
 console.log(JSON.stringify([g,field,eta,kap,...terms,S(...terms)].map(t=>toFloat(t)[1])));
 
