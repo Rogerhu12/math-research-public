@@ -53,3 +53,12 @@ On \(|\Im\theta|\le b_0\) the \(k\)-th angular evaluation has coefficient modulu
 The archive gives the separate material-node and entire-cell bounds for four strips and seven angular bands. Its member physical-height-angular-observations.npz has SHA-256 027538cb4aea12442a7d2b2b7e74ba5903b0c5c23c23ddd98f4f87a0d0716b37. The high angular curvature estimate remains too large for the complete nonlinear strong neighborhood. The radial and mixed jets require the true flux equation.
 
 [Physical observation calculation](r508_physical_material_integral/material_terminal_angular_observations.py) · [Run 48137797487, job 147730897509, artifact 16201373793](https://github.com/Rogerhu12/math-research-public/actions/runs/48137797487).
+
+
+## Full angular force and signed radial complement
+
+The shared-angle calculation on the entire original clock gives the \(0,\ldots,354\) force costs \(3.532610\,10^{-14}\) and \(4.486447\,10^{-14}\) in the two common weights. The source defect \(e'=f-Ba'\) of the five-coefficient trial with its projected polar lift and auxiliary return satisfies \(Z<8.84\,10^{-16}\) on the radial derivative complement. [All angular source cells](2026-12-08-e68bc6c3-R607-complete-angular-force-measurement.md) · [Complete radial source defect](2026-12-08-e68bc6c3-R618-complete-continuous-source-complement.md).
+
+At each reserve \(r=\mu,2.43\,10^{-10}\), add to the corresponding force cost \(2.206065\,10^{-18}/\sqrt r+7.129289\,10^{-15}\sqrt{\mu/r}\) and its genuine two-cut price \(3.104920\,10^{-14},4.021176\,10^{-14}\), respectively. The retained costs are \(<1.742861\,10^{-13},2.366065\,10^{-13}\). Adding \(306Z^2/.0998\) to their squares gives diagonal roots \(<1.810296\,10^{-13},2.416169\,10^{-13}\).
+
+The four-arc comparison then yields \(\|B^{-1}f\|<2.168918\,10^{-8}\). With the original \(600\|P L\|\), both gauge residuals, all signed trial parameters and the calibrated adjoint root \(345.951078\), the phase numerator is \(<6.36266\,10^{-11}\). The pivot has magnitude \(>.0047141229\). Hence \(|\delta\xi|<1.349704\,10^{-8}\), the joint material and parameter response is \(<2.75817\,10^{-8}\), and its Euclidean product with the original control is **below \(3.07071\,10^{-8}\)**. In the first two estimates of this note one can use \(G_r<2.27989\,10^{-13}\), trial norm \(<1.66906\,10^{-13}\) and ordinary retained defect \(1.105\,10^{-17}+|\delta\xi|(3.99031\,10^{-10})\). The field alone satisfies \(\|u\|_{H^1}<1.07888\,10^{-8}\) and the physical parameter satisfies \(|\delta\eta|<1.85153\,10^{-12}\).
