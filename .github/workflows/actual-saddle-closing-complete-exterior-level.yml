@@ -1,0 +1,42 @@
+name: Certify the complete outer distance level of the closed positive saddle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-first-directed-complete-exterior-distance-level-of-the-new-closed-positive-star-body.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  all-exterior-directions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        oct: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Build the exact whole-level nearest-site enclosure and retain every unresolved cube
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/42947b657218817d01f1d1eba829845d7151fa95 --jq .content | base64 -d > gamma.cpp
+          test "$(git hash-object gamma.cpp)" = 42947b657218817d01f1d1eba829845d7151fa95
+          g++ -std=c++20 -O3 -march=native gamma.cpp -o gamma
+          mkdir -p output
+          ./gamma body/cell.bin "$OCT" 7 "output/exterior-$OCT.bin" | tee "output/gamma-$OCT.txt"
+          gzip -2 "output/exterior-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-closing-exterior-distance-level-octant-${{ matrix.oct }}
+          path: output/
