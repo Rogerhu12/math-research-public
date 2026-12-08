@@ -320,3 +320,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一MB零阶评价minor付原全N正接触质量：N^(1−ε)(X+Ylin)≪ε1+H；实际p给X/H=O(1/p)、全odd1728质量/H≤√2/3+o(1)。因而c3(A)占δH或c2(A−1728B)占(√2/3+δ)H时全部原p有效有界，含整cube-free J与整squarefree J−1728及原−3 squareclass非整cube-free numerator。另Σ_q N_unr(q)v_q(T)logq≪εN^ε(1+H)，覆盖不同K的真歧化组合；大cube/square/任大分母余支仍留。
 核验：27636字root/kummer全文独审、global独核NS/Smith/MB；Pazuki3.4(i-v)刊本直接核，单一minor及好格粘合付所有有限处，复合共同trace与实际歧化权逐项核，无ABC假设。
 实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families.md完整证明及五表同步。
+高jet同一全局饱和旗的首个非零外幂商付每个真p^a：odd1728质量/H≤(2√2/9)(1+1/p)+o(1)，rad/H≤5/6+(√2/9)(1+1/p)+o(1)。若有v_q(j−1728)=1且max(|A|,B)≤Cq³，则全真p^a≪1+log C，全部增强积有lcm界；含(12±q)³、任意预定分母及两端support，单一普通Frob余类可再排全部p>37。另rational cube的a²+12ab+144b²平方自由，及3j平方/T平方自由，均得绝对全depth界。一般原曲线仍未覆盖；ABC只作明确条件推论。
+核验：root/height全文31464独审，kummer关键节独审；Pazuki3.4(i-v)、BLR7.4 Prop3/Cor4、Waterhouse4.1(1)root直接核；k128与λ12/17精确分数0.32737245878445315<1/3；无局部minor拼接、无从残余像臆定高层。
+实际pull回执：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。

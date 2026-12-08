@@ -4,17 +4,17 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生12:56 UTC仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生13:26 UTC再次实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155，旧run达50 rerun上限。
 
 ## 最新已核与恢复
 
-12:56 UTC原生pwd实测仍selected environment不可用，按根规则8继续小文本GitHub及actual pull。最新已核正式：splitcontent ae229f24f4583bea5f42f31c2b502cad74c9a537/blob3a48ff8427d30e378487f8aa595a51ee6077d607；barecubic be830a5382f1b96d5fe356ba2b725830c3b61780/blobd1346f0f4cd99a1c887ca52503c3811de052d4c2。此前contentbound ae8831af、inversecm63d5d4b0、primitivecontactd054d647、targetsupport40474ec4、jointsturm23dfadf8均完整证明与五表同推、immutable全文核同。12:44/12:49/13:01:41 ref失败候选均立即actual pull重建成功，无待恢复写入。
+13:37 UTC functions运行时重置，尚未执行高jet写入；从main 8909d6aba7a40254b87533361267d039cdca897e恢复五表与固定源78e8722787e61af27e02ab0898beb0947b2a89ef，无重复发布。原生13:26:27 pwd仍不可用。最新已核正式contactmass 7bfcb95b577f3820949a746fa1eb1f09be648b69/blob aab82b1b1b0bcba5b4f43ce71b87ee7341852e90；splitcontent ae229f24/blob3a48ff84、barecubic be830a53/blobd1346f0f及旧结论均沿归档保留。
 
 ## 当前推进与尚未覆盖
 
-root串行formal及五表，代理HOLD main。contactmass前24906及加权appendix2730已root/kummer全文，global关键步骤独审；同一global非零minor、MB好格、局部Smith厚度、全N同trace与实际K歧化权均付，本条正式。global继续高jet的global saturated flag与全prime-power radical消费者；height继续五CM实际伴随的普通第三接触J−j_A；kummer继续五裸cubic inert exponent与真正反向CM消费者。
+root串行formal及五表，代理HOLD main。高jet全文31464已root/height独读，kummer关键节审过；本次连root消费者正式发布。height的普通CM伴随接触20892源fd1de69085ad6dc507d76a43c37d923e9b0e3139已root/kummer全文读，global再审；其一般无伴随普通contact继续补证。global继续单一任意CM接触及q=p非étale厚度，尚未登记；kummer继续五域正定Q块H/3的真实Frobenius近全N scalar消费者。不得把正在核的加强写成已证。
 
-[open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或完整无界反例族未完成。新绝对族是c3(A)占正比例H、c2(T)超过√2/3加固定正裕度；大cube/square与任大分母、五固定cubic任大inert指数、原primitive点及单K仍留。fixed E/域/S有限不替代量词；已登记结论不重计。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
+[open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或完整无界反例族未完成。新子族和高层radical界不替代大cube/square/任大分母及五裸cubic任大惰指数余支。fixed E/域/S有限不替代量词。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
 
 ## 新完成：contactmass
 
@@ -24,3 +24,13 @@ root串行formal及五表，代理HOLD main。contactmass前24906及加权append
 
 
 本次推前实际同步：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：jetcontact
+
+**R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families**（已证明）：[完整证明](results/R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families.md)。高jet同一全局饱和旗的首个非零外幂商付每个真p^a：odd1728质量/H≤(2√2/9)(1+1/p)+o(1)，rad/H≤5/6+(√2/9)(1+1/p)+o(1)。若有v_q(j−1728)=1且max(|A|,B)≤Cq³，则全真p^a≪1+log C，全部增强积有lcm界；含(12±q)³、任意预定分母及两端support，单一普通Frob余类可再排全部p>37。另rational cube的a²+12ab+144b²平方自由，及3j平方/T平方自由，均得绝对全depth界。一般原曲线仍未覆盖；ABC只作明确条件推论。
+
+核验：root/height全文31464独审，kummer关键节独审；Pazuki3.4(i-v)、BLR7.4 Prop3/Cor4、Waterhouse4.1(1)root直接核；k128与λ12/17精确分数0.32737245878445315<1/3；无局部minor拼接、无从残余像臆定高层。
+
+
+本次推前实际同步：run47995037155/job147490793680 actual git pull --rebase：公2026-12-08T13:26:54Z已读05da97c354ec069fe9b18a117fbcc032be270aee，私2026-12-08T13:32:55Z已读d4b5d3d81dba55c6c9ca5c9627798735f6249d3e；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families**（已证明）：[完整证明](results/R2119-higher-order-contact-masses-at-every-original-cartan-depth-and-cubic-scale-prime-families.md)。高jet同一全局饱和旗的首个非零外幂商付每个真p^a：odd1728质量/H≤(2√2/9)(1+1/p)+o(1)，rad/H≤5/6+(√2/9)(1+1/p)+o(1)。若有v_q(j−1728)=1且max(|A|,B)≤Cq³，则全真p^a≪1+log C，全部增强积有lcm界；含(12±q)³、任意预定分母及两端support，单一普通Frob余类可再排全部p>37。另rational cube的a²+12ab+144b²平方自由，及3j平方/T平方自由，均得绝对全depth界。一般原曲线仍未覆盖；ABC只作明确条件推论。
+
 **R2119-positive-contact-masses-and-uniformity-for-power-free-original-numerators**（已证明）：[完整证明](results/R2119-positive-contact-masses-and-uniformity-for-power-free-original-numerators.md)。同一MB零阶评价minor付原全N正接触质量：N^(1−ε)(X+Ylin)≪ε1+H；实际p给X/H=O(1/p)、全odd1728质量/H≤√2/3+o(1)。因而c3(A)占δH或c2(A−1728B)占(√2/3+δ)H时全部原p有效有界，含整cube-free J与整squarefree J−1728及原−3 squareclass非整cube-free numerator。另Σ_q N_unr(q)v_q(T)logq≪εN^ε(1+H)，覆盖不同K的真歧化组合；大cube/square/任大分母余支仍留。
 
 **R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions**（已证明）：[完整证明](results/R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions.md)。五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
