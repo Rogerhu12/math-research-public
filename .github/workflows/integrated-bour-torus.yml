@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   physical:
     runs-on: ubuntu-latest
@@ -35,6 +36,27 @@ jobs:
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
               Path('runset',name).write_bytes(data)
           Path('runset/entry').write_text(config['entry'])
+          PY
+      - name: Restore the optional previous physical fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY_NAME: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,subprocess,zipfile
+          c=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
+          if 'previous' in c:
+              i,digest=c['previous']
+              api='https://api.github.com/repos/'+os.environ['REPOSITORY_NAME']+'/actions/artifacts/'+str(i)+'/zip'
+              cmd=['curl','-fsSL','--retry','2','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],api,'-o','saved.zip']
+              subprocess.run(cmd,check=True)
+              data=Path('saved.zip').read_bytes(); assert hashlib.sha256(data).hexdigest()==digest
+              dest=Path('runset/previous');dest.mkdir(exist_ok=True)
+              with zipfile.ZipFile('saved.zip') as z:
+                  for name in z.namelist():
+                      if name.endswith(('.json','.npz','.npy')):
+                          (dest/Path(name).name).write_bytes(z.read(name))
           PY
       - name: Evaluate actual closed physical fields
         run: |
