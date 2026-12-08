@@ -118,7 +118,7 @@ def protected_spans(text):
                 valid = not escaped(text, end)
                 if delimiter == "$":
                     valid = (valid and end > offset and not text[end - 1].isspace()
-                             and text[end - 1] != "$" and not text.startswith("$", end))
+                             and text[end - 1] != "$" and not text.startswith("$$", end))
                 if valid:
                     break
                 end = text.find(stop, end + len(stop))
@@ -259,6 +259,18 @@ def publish_with_rebase(label, handoff):
             time.sleep(min(5 * attempts, 30))
 
 
+def persist_pull_receipt(label, head, when):
+    handoff = TOPIC / "HANDOFF.md"
+    staged = []
+    rotate_handoff(label, head, staged)
+    write_checked(handoff, handoff.read_text() + ledger(head, when))
+    if len(handoff.read_bytes()) >= 10000:
+        raise RuntimeError("HANDOFF exceeds 10 KB")
+    git("add", "--", *staged, str(handoff.relative_to(ROOT)))
+    git("commit", "-m", "Record synchronization for " + str(label))
+    publish_with_rebase(label, handoff)
+
+
 def repair_math_links():
     head, when = pull()
     changed = []
@@ -286,8 +298,10 @@ def repair_math_links():
 
     print("REPAIR_TOTAL", total, "FILES", len(changed), flush=True)
     if not changed:
+        persist_pull_receipt("link-repair", head, when)
         return
     if "expected_repairs" in request and total != request["expected_repairs"]:
+        print(ledger(head, when), flush=True)
         raise RuntimeError("repair count differs from the request; no files written")
     staged = []
     handoff = TOPIC / "HANDOFF.md"
@@ -332,6 +346,7 @@ for item in request["entries"]:
         if dst.read_text() != content:
             raise RuntimeError("existing result differs; do not overwrite R" + str(number))
         print("ALREADY_REGISTERED", number, flush=True)
+        persist_pull_receipt("R" + str(number), head, when)
         continue
     staged = []
     rotate_handoff(number, head, staged)
