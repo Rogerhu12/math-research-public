@@ -10,7 +10,7 @@ Only the 1 complete report copy listed below is selected. Their current size is 
 | --- | --- | ---: | --- |
 | 0 | `run109-true-anchor-covariance-torus-46240787162-1.json` | 77487 | `07fc67844c318e2b0e89cc144e6ae035019ed935` |
 
-The current representation is fixed at commit `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. Its full SHA256, complete original-publication representation and exact path are in [the full manifest](2026-12-01-run109-completed-reports-manifest.json).
+The current representation is fixed at commit `023a371e3f80d31c5b47f8df7f645ed15cb46ef8`. Its full SHA256, complete original-publication representation and exact path are in [the full manifest](https://github.com/Rogerhu12/math-research-public/blob/a9d22ddde17e3cd02613c9026257e6b5579b2105/topics/visible-flex-larger-amplitude/notes/2026-12-01-run109-completed-reports-manifest.json).
 
 ## Complete result and true input preservation
 
@@ -35,8 +35,10 @@ The reader [restore_run109_completed_reports.py](../scripts/restore_run109_compl
 For each needed row, fetch its displayed historical commit in a separate working copy, then run the complete retained reader there. A concrete index0 example is:
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin a9d22ddde17e3cd02613c9026257e6b5579b2105
+git show a9d22ddde17e3cd02613c9026257e6b5579b2105:topics/visible-flex-larger-amplitude/notes/2026-12-01-run109-completed-reports-manifest.json > /tmp/run109-manifest.json
 git fetch --filter=blob:none --depth=1 origin 18239cb5742362f5168d896a5c130f84b527a79e
-python topics/visible-flex-larger-amplitude/scripts/restore_run109_completed_reports.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run109-completed-reports-manifest.json --repo . --index 0 --variant original --output /tmp/run109-original-report-0.json
+python topics/visible-flex-larger-amplitude/scripts/restore_run109_completed_reports.py --manifest /tmp/run109-manifest.json --repo . --index 0 --variant original --output /tmp/run109-original-report-0.json
 ```
 
 Use `--variant current` after fetching `023a371e3f80d31c5b47f8df7f645ed15cb46ef8` to recover the exact current selected representation. For Run124, select indices1 and2 as needed; the manifest's index table is authoritative. These commands are a recovery recipe, not evidence that they were run during retirement. The historical object includes all original process observations and numerical outcomes. If a future full scientific reproduction is desired, the separate original-source commands and complete original budget in the manifest are used on public Actions, recording that future run's real identities. They do not fabricate the old PID, clocks or outcome.
@@ -50,3 +52,7 @@ The current numerical parent protocols use each run's own complete design/frozen
 The ordinary publisher verifies every selected current whole identity and every declared retained current/fixed source, parameter and original conclusion. It also checks both historical representations at their actual full paths, then writes a small actual administrative receipt and deletes only the selected report paths in an ordinary commit. It does not run the scientific solver or history reader as an admission condition. Root retains sole control of main, refs and dispatch.
 
 The actual receipt supplies the final byte accounting. Prior retirements are not included in this saving, and no capacity is considered released before the ordinary push succeeds.
+
+## 2026-12-08: exact whole administrative manifest in fixed history
+
+The ended manifest itself is preserved whole at the immutable link and recovered by the added commands above: 9398 bytes, Git blob `be645c82cfd82c3cbdd0489838dec82041640543`, SHA256 `6059ef180228dda5a839a584fa07391bcface10127936b84a2377e0f7f28d34d`. Its complete fixed historical content was read and matched the unchanged reader's embedded SHA256; reader blob `958b8de96eacd9f99426dd2b015aca068562bf92` remains on main. This removes only a finished administrative duplicate. The original report saving happened earlier and is not counted again. Complete original source, independent parameters, all scientific outcomes and every protected/unknown state above are retained. Recovery uses the whole manifest and report, without numerical reconstruction or an expiring artifact.
