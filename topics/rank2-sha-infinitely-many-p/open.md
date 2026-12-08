@@ -99,3 +99,16 @@ R1411 在同一物理嵌入下构造每个原 wild 轨道，保留全部旧标�
 普通一侧不要求旧射线的额外Frobenius条件。在 \(h=1\) 时阶乘修正为零。要完成目标，可在无穷多个不同素数证明某个两行值的估值小于5，或三行值小于9；也可在随 \(p\) 变化的 \(h\) 处违反完整不等式。[完整原行列式与两型补篇](results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md)
 
 R1413的 \(D\times D\) 完整旧投影给四个乘积。三个秩零乘积的中心值各自非零，合起来精确抵消；第四个含原 \(D'\) 行。其奇二进分量的系数亦已全部确定，不能将原 \(D\) 的坏素条件单独传给每一个秩零项。现须控制的是这些保留全部系数的高阶组合。[四乘积与偶极测试](results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md)
+
+
+## 原超奇异点上的Gaussian整差与固定分母的配对迹
+
+R1415在每个充分大的 \(p\equiv5\bmod12\) 构造真实整全纯形式 \(K_{C,p},K_{R,p}\)（权 \(p+2\)），满足原rankzero参考 \(K_{R,p}(\omega)\) 为单位，且 \(v_p K_{C,p}(\omega)=v_p J_C(p+1)-1\)。因而在无穷多个这些素数证明某条固定原曲线的这个CM值模 \(p\) 非零即可。完整原旧向量、协变导数和原物理微分均在式中；Gaussian普通区域上各个单独项的值不能代替整个形式的超奇异值。相同结论的两行版本以 \(\Delta(n)=J_A(n)J_B(2n)-J_A(2n)J_B(n)\) 给出：真实三次整差的CM值为单位乘 \(\Delta(p+1)/p^3\)，共同bad迫该值被 \(p^2\) 整除。全型在 \(n=2(p-\epsilon_p)\) 的两条真实升权梯保留惯型零carry、分裂型一个carry。[完整Gaussian整差、两梯与三次补篇](results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md)
+
+R1414把完整原signed商的二次系数 \(h_i\) 降到 \(\mathbf Z_p\)，有限层实trace \(R_{i,m}\in\mathbf Q\) 满足 \(h_i-R_{i,m}\in p^m\mathbf Z_p\)，并精确求出全部非 \(p\) 分母。其单层共同分母由原参考theta值的ideal控制；已证的联合高度界仍允许分母随 \(p,m\) 增长。[真实下降与全部分母](results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md)
+
+R1416改用相反primitive norm层的未除参考配对 \(T_{ii}(\zeta)\)，有一个对所有 \(p,m\) 统一的全局分母整数。首层
+\[
+ L_{i,p}=\sum_{\operatorname{ord}\zeta=p}\frac{T_{ii}(\zeta)}{2-\zeta-\zeta^{-1}}\in\mathbf Q
+\]
+经该固定整数放大后为整数，bad时被 \(p\) 整除。完整 \(p(p+1)\) 个实际自对偶邻点将它写为固定有限 \(\mathrm{SU}_2\) theta表的Bernoulli切向加权和。若在无穷多个惯素证明任一原行的该整数不被 \(p\) 整除，便达目标。无权邻接和已知为 \((p+1)\) 倍原质量，不能代替这个加权和。全部残余标架下lift无关的充要条件已精确化为所有互补原Hermite系数积模 \(p\) 为零；这只判断标架作用，尚非原值的非零定理。[原配对、全邻表与完整标架判据](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)
