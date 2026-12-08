@@ -1,0 +1,197 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "run": 48035759445,
+  "job": 147371982535,
+  "artifact": {
+    "id": 16155894872,
+    "name": "r606-actual-trial-feet-and-low-error",
+    "size": 41235,
+    "sha256": "92ad122b561403926310411f3042ae1993c33c431c3a952e7586e7442e07bd84"
+  },
+  "actualPull": {
+    "utc": "2026-12-08T10:03:48.581280Z",
+    "head": "f85af2f4b28ac9f59ca8dbec5797478a4acdddc7",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  },
+  "realTrial": {
+    "session": "Astra-exact-e68bc6c3-20261206",
+    "scope": "fixed R596 metric; real two-foot first-jet prices for the actual three reference trials",
+    "inputs": {
+      "sha256": {
+        "nodes.npy": "83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff",
+        "material-jets.npy": "d8f529a3f3e57732275104267c6ea8b4a818250ad33ec40298739f1b7ebdfa81",
+        "physical-jets.npy": "2867e7993b7d7a2ecffdcf3ffa94f0ad5145c4cde5fc93cf46cf15761dddd551",
+        "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+        "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+        "metric.json": "6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e"
+      },
+      "R592run": 47949691154,
+      "R592artifact": 16116823595,
+      "actualC2run": 48025282499,
+      "actualC2artifact": 16150559781
+    },
+    "consumerSha256": "2e0561040d8756b0a58e5e21088c2cf65488f3a9da049c8c926b3ccf8441785c",
+    "hypothesis": "sum_i |a_i| <= 1; these are the actual three tiny C2 fields",
+    "frameOrder": [
+      "left Bernstein coefficient",
+      "middle Bernstein coefficient",
+      "right Bernstein coefficient"
+    ],
+    "strongJ": [
+      2.3623648075526802e-8,
+      2.362364570949423e-8,
+      2.3623647828121534e-8
+    ],
+    "completePhysicalTime": [
+      1.5595021167151488,
+      1.559502116732935
+    ],
+    "commonXstripLower": [
+      0.002421418867876645,
+      0.0004971054032365209
+    ],
+    "physicalFootDisplacementLinear": [
+      2.106410790153507e-11,
+      2.106703373871445e-11,
+      2.1079176891700544e-11
+    ],
+    "fixedNorthCoordinateLinearValue": [
+      5.130522486800729e-11,
+      5.131235124056624e-11,
+      5.1341927963445146e-11
+    ],
+    "fixedNorthCoordinateLinearAngularDerivative": [
+      3.328366971956531e-7,
+      3.3289942610395154e-7,
+      3.329997638209251e-7
+    ],
+    "wholeFamilyFirst": 5.1341927963445146e-11,
+    "wholeFamilyQuadratic": 9.015334908081848e-17,
+    "wholeFamilyPerFoot": 5.134201811679459e-11,
+    "fixedNorthCoordinateFootRemainderQuadratic": [
+      [
+        9.00544650608133e-17,
+        9.007627028178163e-17,
+        9.010388994957508e-17
+      ],
+      [
+        9.007627028178163e-17,
+        9.009808279499725e-17,
+        9.0125710763203e-17
+      ],
+      [
+        9.010388994957508e-17,
+        9.0125710763203e-17,
+        9.015334908081848e-17
+      ]
+    ],
+    "signedMeanCyclesRemainderQuadratic": [
+      [
+        2.8665226523850144e-17,
+        2.867216734125479e-17,
+        2.868095895456656e-17
+      ],
+      [
+        2.867216734125479e-17,
+        2.867911047985384e-17,
+        2.86879047352689e-17
+      ],
+      [
+        2.868095895456656e-17,
+        2.86879047352689e-17,
+        2.86967022850034e-17
+      ]
+    ],
+    "conjugacyCrossTerm": "Each foot adds 3 ||delta H_N'(X)||_infinity times displacement dot |a|; south conjugacy is affine.",
+    "sourceConventions": "X=3 theta, H_N lift period 2pi; per-foot radians, signed difference mean divided by 2pi",
+    "exclusions": [
+      "metric variation and moving roots remain separate",
+      "complex evaluation is not claimed by this real first-jet calculation",
+      "no rotation-number smoothness on an open ball",
+      "no claim of a full inverse or nonlinear zero"
+    ]
+  },
+  "lowComplexDomain": {
+    "session": "Astra-exact-e68bc6c3-20261206",
+    "scope": "complex whole-flow domain for unknown finite-47 low y plus actual three C2 reference trials",
+    "input": {
+      "run": 48012385875,
+      "artifact": 16144769178,
+      "sha256": "d42426828b55685aa7fd0c0d905265fd3b704e97b2a7e2d5835622cd26d7a915",
+      "rows": 2949
+    },
+    "thetaStrip": "9/10000",
+    "Y": "653/200000000000000",
+    "Y0": "1633/500000000000000",
+    "metricEtaBound": "653/3200000000000000",
+    "middleDensityL2": 132.11795831786281,
+    "rootDensityL2": 3.0300504490629616,
+    "angularC0": 9.66902955771418,
+    "angularC1": 780.335021793018,
+    "sevenJetL2PerH1": 966.3646398021149,
+    "pullbackFactor": "1000001/1000000",
+    "lowScalarDisplacement": 4.2641679490762444e-7,
+    "lowMetricDisplacement": 2.032356732977813e-9,
+    "actualTrialDisplacement": "3040851/500000000000",
+    "wholeDisplacement": 0.000006510151151640603,
+    "rootSevenGates": [
+      {
+        "side": "south",
+        "firstPhysical": 4.99881874531418e-9,
+        "sevenReal": 6.905388769815897e-7,
+        "sevenTheta0009": 7.818581059711494e-7,
+        "withActualTrial": 8.251000359711493e-7,
+        "parameters": {
+          "wmin": "999/1000",
+          "wmax": "251/250",
+          "u": "61/1000",
+          "ell": "1/8192"
+        }
+      },
+      {
+        "side": "north",
+        "firstPhysical": 4.308138818808452e-9,
+        "sevenReal": 3.7822480628598693e-7,
+        "sevenTheta0009": 4.2824255162385397e-7,
+        "withActualTrial": 4.71484481623854e-7,
+        "parameters": {
+          "wmin": "393/250",
+          "wmax": "202/125",
+          "u": "391/1000",
+          "ell": "1/16384"
+        }
+      }
+    ],
+    "rootZones": [
+      [
+        "south platform",
+        "0.00008",
+        "9.624773"
+      ],
+      [
+        "north platform",
+        "0.00008",
+        "6.316520"
+      ],
+      [
+        "south shoulder",
+        "0.00006",
+        "9.898220"
+      ],
+      [
+        "north shoulder",
+        "0.00006",
+        "6.439686"
+      ]
+    ],
+    "arithmetic": "binary64 upper inputs embedded exactly in Fraction; positive Taylor and 256-bit upward square roots",
+    "exclusions": [
+      "not a true-foot residual or an alpha lock",
+      "remaining full-source inverse correction is excluded",
+      "no global y_tau_theta supremum inferred from H1",
+      "Gauss still retains the full Hss requirement"
+    ],
+    "consumerSha256": "2e0561040d8756b0a58e5e21088c2cf65488f3a9da049c8c926b3ccf8441785c"
+  }
+}
