@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes.md)。对所有有限数域F及几何同源于任一有理椭圆曲线的C/F（含CM），统一有#C(F)_tors≪ε[F:Q]^{1+ε}，不限制同源次数。每个原异常p的纯惯性在任意目标格上重建好超奇异曲线；形式群exact-order p^a全部根的赋值总和恰v(p)，以真实局部次数支付p^{a+b}，再与其余全部SL₂槽相乘。非CM全族的最大挠点基数上增长指数严格二择为1/2或1，分别对应Serre一致性成立或失败；前者另有√(d loglog(3d))界。有限绝对次数的该改进没有控制全奇异模数域上的相对次数。
+
 **R2119-the-torsion-growth-gap-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-torsion-growth-gap-over-all-singular-moduli.md)。固定全奇异模数域H上，任[L:H]≤d、任L上几何同源于非CM E/Q的目标C，挠点指数≪εd^{1+ε}、基数T(d)≪εd^{2+ε}，统一于源、目标及任意同源次数。真实own-p野惯性提取全adelic纯主标量，真小槽/满槽二重导群与任同源格Haar指数分别支付同一扩域次数。进一步严格二择：limsup logT(d)/logd等于1/2当且仅当Serre一致性成立，否则恰2；任统一T(d)≪d^{2−δ}就足闭合G1。实际p层生成元的域度仍≥∏p^{a−1}(p−1)/gcd(4,p−1)，故已证挠点上界不限制H上稳定循环核；未证明所需次二次改进。
 
 **R2119-the-original-pole-unit-at-its-own-cartan-coefficient**（已证明）：[完整证明](results/R2119-the-original-pole-unit-at-its-own-cartan-coefficient.md)。对任一原孤立(p,h)，若真实K_p=F_u=Q√(J(J−1728))，无整性/2、3约化限制，真极点的全分解群标量性使其主理想角色贡献为1；所有剩余项仅来自2、3普通纤维。全层J modp^h因此落固定有限整表；6整除分子时u^g=1，全部p≡1(12)绝对排。一般p≡1(12)经真超奇异二挠符号筛成27、1024、1600、(4±3√77)²、(5±3√14)²七值。所有非端点表值非CM，所以全体E变化的此匹配支、J modp非端点的系数素集合自然密度零；不把密度零写成有限，也不删除F_u≠K_p或端点余支。 两外区间的对应真实单位给J>1728、K_p=Q√−3(J−1728)、p≡1(3)仅余p≡7(12)且1728的2h接触或3456；J<0、K_p=Q√3J、p≡1(4)仅余p≡5(12)且0的2h接触或−5184。进一步对所有奇分子A，p≡1(12)强制B=|A−1728H|≡3(4)、K_p=Q√−B；故|A|奇平方时两外区间全部排，中间区间自动满足F_u=K_p，余五值密度零，无须预设商域。
@@ -62,7 +64,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
-**全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。
+**全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。
 
 ## 3. 路线判断与登记边界
 

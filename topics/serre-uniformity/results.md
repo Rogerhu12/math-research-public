@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes.md)。对所有有限数域F及几何同源于任一有理椭圆曲线的C/F（含CM），统一有#C(F)_tors≪ε[F:Q]^{1+ε}，不限制同源次数。每个原异常p的纯惯性在任意目标格上重建好超奇异曲线；形式群exact-order p^a全部根的赋值总和恰v(p)，以真实局部次数支付p^{a+b}，再与其余全部SL₂槽相乘。非CM全族的最大挠点基数上增长指数严格二择为1/2或1，分别对应Serre一致性成立或失败；前者另有√(d loglog(3d))界。有限绝对次数的该改进没有控制全奇异模数域上的相对次数。
+
 - **R2119-the-torsion-growth-gap-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-torsion-growth-gap-over-all-singular-moduli.md)。固定全奇异模数域H上，任[L:H]≤d、任L上几何同源于非CM E/Q的目标C，挠点指数≪εd^{1+ε}、基数T(d)≪εd^{2+ε}，统一于源、目标及任意同源次数。真实own-p野惯性提取全adelic纯主标量，真小槽/满槽二重导群与任同源格Haar指数分别支付同一扩域次数。进一步严格二择：limsup logT(d)/logd等于1/2当且仅当Serre一致性成立，否则恰2；任统一T(d)≪d^{2−δ}就足闭合G1。实际p层生成元的域度仍≥∏p^{a−1}(p−1)/gcd(4,p−1)，故已证挠点上界不限制H上稳定循环核；未证明所需次二次改进。
 
 - **R2119-the-original-pole-unit-at-its-own-cartan-coefficient**（已证明）：[完整证明](results/R2119-the-original-pole-unit-at-its-own-cartan-coefficient.md)。对任一原孤立(p,h)，若真实K_p=F_u=Q√(J(J−1728))，无整性/2、3约化限制，真极点的全分解群标量性使其主理想角色贡献为1；所有剩余项仅来自2、3普通纤维。全层J modp^h因此落固定有限整表；6整除分子时u^g=1，全部p≡1(12)绝对排。一般p≡1(12)经真超奇异二挠符号筛成27、1024、1600、(4±3√77)²、(5±3√14)²七值。所有非端点表值非CM，所以全体E变化的此匹配支、J modp非端点的系数素集合自然密度零；不把密度零写成有限，也不删除F_u≠K_p或端点余支。 两外区间的对应真实单位给J>1728、K_p=Q√−3(J−1728)、p≡1(3)仅余p≡7(12)且1728的2h接触或3456；J<0、K_p=Q√3J、p≡1(4)仅余p≡5(12)且0的2h接触或−5184。进一步对所有奇分子A，p≡1(12)强制B=|A−1728H|≡3(4)、K_p=Q√−B；故|A|奇平方时两外区间全部排，中间区间自动满足F_u=K_p，余五值密度零，无须预设商域。

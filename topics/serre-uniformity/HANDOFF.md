@@ -35,3 +35,15 @@
 本次实际同步：run47995037155/job147796305239 actual git pull --rebase：公2026-12-08T20:39:33Z已读1a24bca693f0961662d79c3510ff826ca2d0f80f，私2026-12-08T20:39:42Z已读6ff99db0c8b05d866cfd2df3d6e5d8855dd5097f；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：finitetorsion
+
+**R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes.md)。对所有有限数域F及几何同源于任一有理椭圆曲线的C/F（含CM），统一有#C(F)_tors≪ε[F:Q]^{1+ε}，不限制同源次数。每个原异常p的纯惯性在任意目标格上重建好超奇异曲线；形式群exact-order p^a全部根的赋值总和恰v(p)，以真实局部次数支付p^{a+b}，再与其余全部SL₂槽相乘。非CM全族的最大挠点基数上增长指数严格二择为1/2或1，分别对应Serre一致性成立或失败；前者另有√(d loglog(3d))界。有限绝对次数的该改进没有控制全奇异模数域上的相对次数。
+
+完整核对任意目标格的真实好超奇异商、exact-order全根赋值和、纯惯性乘积及SL₂投影指数；两独审一致。已核Bourdon–Genao v2、Bourdon 2026 Th4/12及Clark–Pollack Th1，rational-j已知范围不重复计入增量。上条文献日志20:48为时间手误，实际提交时间20:45:24 UTC。
+
+本次实际同步：run47995037155/job147796305239 actual git pull --rebase：公2026-12-08T20:39:33Z已读1a24bca693f0961662d79c3510ff826ca2d0f80f，私2026-12-08T20:39:42Z已读6ff99db0c8b05d866cfd2df3d6e5d8855dd5097f；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+同步补记：run47995037155/job147800524846 的 public actual pull --rebase 步骤已成功，private 步骤仍在运行；其后于2026-12-08 20:51:34 UTC复核公库提交0bbf50694ffdd7d4b3b1c91be1bb51350dcafded的根/课题README，blob与已读版本一致。上列完整回执仍用最近公私均完成的一轮，后续补记本轮完整输出。

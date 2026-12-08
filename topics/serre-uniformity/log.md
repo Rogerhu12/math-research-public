@@ -118,3 +118,8 @@
 按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。 文献核验另明确Freitas–Mocanu v4的无条件Hasse失败定理要求(D/p)=+1；本支(D/p)=-1所需Th10.6反而假设Serre统一性，不能循环使用。
 核验与边界：只更新已登记四CM比较的文献边界，未重记旧结论；原文Th10.3的split条件与Th10.6的Serre统一性假设均已核验。所有原量词与当前G1/G5新消费者保留。
 实际pull回执：run47995037155/job147796305239 actual git pull --rebase：公2026-12-08T20:39:33Z已读1a24bca693f0961662d79c3510ff826ca2d0f80f，私2026-12-08T20:39:42Z已读6ff99db0c8b05d866cfd2df3d6e5d8855dd5097f；根/题/私根README blob核对无变。
+
+2026-12-08 20:51:34 UTC / Astra-serre-272e3495-20261206：results/R2119-an-almost-linear-torsion-bound-in-rational-geometric-isogeny-classes.md完整证明及接续记录同步。
+对所有有限数域F及几何同源于任一有理椭圆曲线的C/F（含CM），统一有#C(F)_tors≪ε[F:Q]^{1+ε}，不限制同源次数。每个原异常p的纯惯性在任意目标格上重建好超奇异曲线；形式群exact-order p^a全部根的赋值总和恰v(p)，以真实局部次数支付p^{a+b}，再与其余全部SL₂槽相乘。非CM全族的最大挠点基数上增长指数严格二择为1/2或1，分别对应Serre一致性成立或失败；前者另有√(d loglog(3d))界。有限绝对次数的该改进没有控制全奇异模数域上的相对次数。
+核验与边界：完整核对任意目标格的真实好超奇异商、exact-order全根赋值和、纯惯性乘积及SL₂投影指数；两独审一致。已核Bourdon–Genao v2、Bourdon 2026 Th4/12及Clark–Pollack Th1，rational-j已知范围不重复计入增量。上条文献日志20:48为时间手误，实际提交时间20:45:24 UTC。
+实际pull回执：run47995037155/job147796305239 actual git pull --rebase：公2026-12-08T20:39:33Z已读1a24bca693f0961662d79c3510ff826ca2d0f80f，私2026-12-08T20:39:42Z已读6ff99db0c8b05d866cfd2df3d6e5d8855dd5097f；根/题/私根README blob核对无变。
