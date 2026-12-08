@@ -347,3 +347,5 @@
 - [厚曲面的小Hausdorff扰动传递同一材料度量误差](results/R940-a-common-metric-obstruction-persists-on-an-explicit-hausdorff-neighborhood-of-the-complete-thick-image-family.md)。75段族的全时几何距离若至多 $149\,10^{-7}$ 倍共同reach，一ppm仍被旧46ppm证排除。三复矩的[同平移门](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)也适用于尚未精确同两周期或同总面积的实际曲面。
 
 - [四个轴向长度精确吻合后，整个实际四参数族仍有四条严格过短的斜向全路径](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)。同文给真实极点全射线、Jacobi角散与可导的固定rim全距物理载荷。
+
+- [累计面积与曲率质量给完整旋转度量线性设计](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)：K=−2π²W_AA、两矩、极点/平领、完整g与真材料圆群。

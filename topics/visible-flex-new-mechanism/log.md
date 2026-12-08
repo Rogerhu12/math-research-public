@@ -321,3 +321,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08. Seven positive coordinate layers on the [one-eighth changed world](results/R940-a-real-motion-preserving-world-step-reduces-all-three-intrinsic-area-amplitude-obstructions-on-the-returned-quartic-torus.md) reduced the complete finite tensor error below its initial physical parent while preserving its three intrinsic gains. Run 48130084642, artifact 16200316606. Separately [four mode-constrained physical half-steps](results/R940-four-curvature-recovery-steps-preserve-the-same-two-signed-motions-on-the-twelve-step-physical-torus.md) on the canonical repaired family passed the work bank but failed the independent 341-time focal test at 1.019193. Run 48129212833, artifact 16200289242.
 
 - 原生维护48131538799在完成旧JSON逐词核验后因稀疏checkout尚无notes父目录而退出，未提交科学参数修改；只补建该目录后接续无损排版维护，不重算任何科学任务。
+
+- 累计面积A和纬半径平方W给完整旋转张量K=−2π²W_AA及两条闭帽矩；用五次样条全二导Bernstein界先控制新目标K。保实际Q64与圆群，接19+两真实局部改形计价，不重拟已排旧ρ/三函数数值靶。

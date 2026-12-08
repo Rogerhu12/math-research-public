@@ -27,6 +27,8 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 新[三径旋转张量](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)同19/Q64的48127927377全710859点误.13962685→.13711885，但K采[-67.72,43.37]，该靶退役；精确径规仍可用。改以实际面积/Gauss质量双矩选同周长平领新g。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
 
+新[累计面积与曲率质量](results/R940-cumulative-area-and-curvature-mass-give-a-linear-complete-rotational-metric-design.md)以W=纬半径²给K=−2π²W_AA、总Gauss质量/半径双矩及完整三函数g；保Q64圆群和开平领，用全Bernstein二导界选新g，再价同一19+2真世界完整Gram，不继旧坏K目标。
+
 ## B global：混K整帽四条真弧长与全Cauchy条件
 
 [固定混K盘](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)全径192位证K∈[−.120774,1.039231]、外半负及T₋<.135109；真实百步物后用224位逐段原多项式和512弦，四条完整材料经线在同一C²映射同时精确达到目标长5.608466–5.608527（48130974089）。数值成根全幅κ1.41328、Gram[.73302,1.26117]，半幅log.23950。原.45肩角/混合导还差.002313/.018596。[全边Cauchy](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)下，切向Poisson零与法行列式=K足以给任符号精确g；近似时有仅需真二喷的全盘界。全极点射线/Jacobi新原生48131980879。旧[全正镜帽](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已排，完整共同g和管仍缺。
