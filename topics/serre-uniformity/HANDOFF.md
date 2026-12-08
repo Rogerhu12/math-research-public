@@ -42,3 +42,13 @@
 
 
 本次推前实际同步：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：crossquadratic
+
+**R2117-separate-quadratic-residue-tests-across-the-original-endpoints**（已证明）：[完整证明](results/R2117-separate-quadratic-residue-tests-across-the-original-endpoints.md)。真实negative-square半点的coprime两块X,Y在每个对端q|a分别受同一ρ⁴=3、同A/B约束；不是仅测乘积b。q全分裂固定M0时两块各为square，故跨端matrix C强制Cw=C(wv)=0，并与内部quartic图共用同一partition。所有指数奇时rank C=n−1禁half；双向循环incidence给任意n≥2两half均排而内部图和总Jacobi全通过。任固定额外division/Kummer分裂条件可由逐素Chebotarev同时满足；只声明真实原点若用此support则排，不虚造异常曲线。
+
+核验：91782b13/6b540593全文7479 root审；c两row的同根选取、unit减符号、实际multiplicity matrix、cycle双核及Chebotarev线性不交全部核。
+
+
+本次推前实际同步：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。

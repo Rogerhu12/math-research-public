@@ -54,3 +54,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 真实R的四半点精确对应原E[3]四条线，Lemos禁Q半；沿全部真cyclic邻点半差由generic S3 centralizer统一。无符号CM endomorphism和严格η复合构造同Q靶Z_S且2^{|S|}Z_S=Y_S；其κ2(Z_S)=b_S Φκ2(R)，b_S=∏(a_p−p−1)/2。任全p≡5(12)实际子集，Y_S对全部J（含cube、整J、单个/最大异常素）无限阶且free index恰v2=|S|：非cube无2挠；cube在p好/二扭好SS使κR局部零，而理2挠半点需sqrt3且(3/p)=−1，排tors来源。原R同样free mod2非零，无额外height/第二prime门槛。
 核验：75b01591/47d79eb7全23903 root/height审，20403前缀逐字未变；root Z[z,A,B]实际稀疏poly验证两identity和倍点；Lemos1.1 primary、R294/R21完整输入已读；sign reversal/η常数/lifted unsigned及cube局部tors排除均核。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-separate-quadratic-residue-tests-across-the-original-endpoints.md完整证明及五表同步。
+真实negative-square半点的coprime两块X,Y在每个对端q|a分别受同一ρ⁴=3、同A/B约束；不是仅测乘积b。q全分裂固定M0时两块各为square，故跨端matrix C强制Cw=C(wv)=0，并与内部quartic图共用同一partition。所有指数奇时rank C=n−1禁half；双向循环incidence给任意n≥2两half均排而内部图和总Jacobi全通过。任固定额外division/Kummer分裂条件可由逐素Chebotarev同时满足；只声明真实原点若用此support则排，不虚造异常曲线。
+核验：91782b13/6b540593全文7479 root审；c两row的同根选取、unit减符号、实际multiplicity matrix、cycle双核及Chebotarev线性不交全部核。
+实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
