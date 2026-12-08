@@ -1,0 +1,41 @@
+name: larger-6b811939-ret63-identities
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/larger-6b811939-ret63-identities.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Actual partial pull and changed rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/ret63-review"
+          cd "$RUNNER_TEMP/ret63-review"
+          git pull --quiet --rebase origin main
+          for ret63_rule in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            test "$(git cat-file -s "origin/main:$ret63_rule")" -le 100000
+          done
+          git diff c403650990f2d7aee7c7c0639f1db422f98a28f8 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ACTUAL_PULL_RETURN 0\n'
+      - name: Restore all original fields and audit every eligible source
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 5 --retry-delay 3 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/1f944825d276d4cdaede67046da903067c8003bb > "$RUNNER_TEMP/ret63-pure-source.json"
+          node - "$RUNNER_TEMP/ret63-pure-source.json" "$RUNNER_TEMP/ret63-review.cjs" <<'NODE'
+          const fs=require('node:fs'),crypto=require('node:crypto'),[input,output]=process.argv.slice(2),j=JSON.parse(fs.readFileSync(input,'utf8')),b=Buffer.from(j.content,'base64');
+          if(b.length!==9157||crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b])).digest('hex')!=='1f944825d276d4cdaede67046da903067c8003bb')throw Error('Pure source identity differs');
+          fs.writeFileSync(output,b,{flag:'wx'});
+          NODE
+          node "$RUNNER_TEMP/ret63-review.cjs" "$RUNNER_TEMP/ret63-review"
