@@ -321,3 +321,9 @@ R1392 的单曲线检验允许第一条曲线有更高阶零点。在同一原�
 则整个通常 $\Sha(D'/\mathbf Q)[p^\infty]$ 有限。这条不等式与整商在平凡字符处为单零点等价。原 $P$ 表二阶二项矩在某层不被 $p^n$ 整除，则对两曲线都有效；三阶矩在某层不被 $p^n$ 整除，则至少一条曲线有效。若后者发生在无穷多个 $p$，固定二元集合中必有一条满足主目标。
 
 R1393 的有限首位读数为 $L_4-2L_2+L_0$，其中 $L_j$ 使用完整旧权、固定有理 Hecke 选择子、$\bar b$ 在所指嵌入是单位及 $\log_p\langle\bar b\rangle/\log_p(1+p)$。其全值由 $\alpha^{-k}(L_{k+4}-2L_{k+2}+L_k)$ 的极限恢复。模 $p$ 经过双 Cartier 消去全部超奇异留数；高精度只给每个固定 $p$ 的误差估值下界 $k-C_p$。因此有限的首位计算没有推出各素数的首位或全值非零。 [R1391](results/R1391-the-original-split-toric-derivative-on-one-weight-two-overconvergent-modular-form.md)、[R1392](results/R1392-two-fixed-gross-point-tables-and-an-integral-quotient-for-the-second-rank-two-curve.md)、[R1393](results/R1393-three-finite-quaternion-norm-shells-for-the-first-digit-and-the-full-split-derivative.md)。
+
+## 固定有理序列与分裂处的全深度计算（R1394–R1396）
+
+固定秩二曲线 $D:y^2=x^3-648$ 现在有同一条与素数无关的有理序列 $b_n$。令 $M=\mathbf Q(\sqrt{-2})$、$V_n=(1+\sqrt{-2}\,b_n)/(1-\sqrt{-2}\,b_n)$ 和 $d=p-(\frac{-3}{p})$。对充分大好素数 $p$，若整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 无限，则每个定义了参考周期的 $n=2dk$、$k\ge1$ 都满足 $V_n\equiv1\bmod p^{2(1+v_p k)}$，并且在 $M$ 的每个 $p$ 上素位成立。所缺的是证明无穷多个不同 $p$ 各有某个 $k$ 使同余失败。
+
+在已指定的分裂素数类上，R1395 把同一首导数定位在固定曲线的正则微分直线上。全深度的有理输入数为 $O_N(p^r)$，同一有限极点组的二类积分系数在取极限时全部消失，仍须控制余下的代数数极限。R1396 把首位的独立输入数降到 $O_N(p)$，保留了固定中心的最高阶系数和所有超奇异像。两条单曲线的已证小素数仍分别是 $D$ 的 5、7、11、13 与 $D':y^2=x^3-200$ 的 7、11、13。 [R1394](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)、[R1395 及同号补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)、[R1396](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
