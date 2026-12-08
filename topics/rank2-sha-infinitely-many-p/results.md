@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1353（其余两条高斯原分支的偶环面比与三层普通提升）**。对同一秩零新形式逐处核对 genus 参考与原环面测试，统一正规化和反演平移，证明原反循环 Rankin 标量为单位乘一个中心为零的偶函数的平方，至少四阶消失。两处实际普通调节子遂给原首导数的三层普通提升；没有证明首导数非零或无穷素数结论。[完整证明](results/R1353-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md)。
+
 - **R1352（四阶环面商的原旧测试中两个 CM 域的共同来源）**。在完整左右旧角色投影、非单位剩余层和固定 Hecke 投影之后，每个有贡献的第二单变量分量仍有同一个 Q(√−2) 自扭。精确两变量诱导恒等式保留原测试；固定七处的奇阶系数只区分两方向，尚未证明原完整二阶或三阶矩非零。[完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
 
 - **R1351（第二高斯 CM 域的奇异 Kato 列及唯一局部有限类）**。原另一诱导域的反循环 Bockstein 只有一条可能非零的 Kato 列；紧支撑对偶将其配对化为唯一局部有限类的真实对数。复共轭另限制全部奇数指数初等因子的总数至多一；局部类的代数来源、非零及额外 Selmer 方向仍未解决。[完整证明](results/R1351-the-singular-kato-column-and-its-finite-local-point-in-the-second-gaussian-cm-field.md)。

@@ -33,3 +33,9 @@
 在完整左右旧角色投影、非单位剩余层和固定 Hecke 投影之后，每个有贡献的第二单变量分量仍有同一个 Q(√−2) 自扭。精确两变量诱导恒等式保留原测试；固定七处的奇阶系数只区分两方向，尚未证明原完整二阶或三阶矩非零。[完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。
 
 实际同步：2026-12-08 04:01:10 UTC，Actions run 47983238198 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **63bd11980740f44c4e41471f9cc779df26176e11**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1353：其余两条高斯原分支的偶环面比与三层普通提升
+
+对同一秩零新形式逐处核对 genus 参考与原环面测试，统一正规化和反演平移，证明原反循环 Rankin 标量为单位乘一个中心为零的偶函数的平方，至少四阶消失。两处实际普通调节子遂给原首导数的三层普通提升；没有证明首导数非零或无穷素数结论。[完整证明](results/R1353-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md)。
+
+实际同步：2026-12-08 04:01:13 UTC，Actions run 47983238198 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5080af9c9776c1246256cbc36b2a39550445023c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
