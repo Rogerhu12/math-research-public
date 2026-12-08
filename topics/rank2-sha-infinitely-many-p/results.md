@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1416（相反wild层的无变动分母原乘积与完整SU2邻点加权整数）**。配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。[完整证明](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)。
+
 - **R1415（原首系数的Gaussian整差、真实参考单位与超奇异CM取值）**。完整物理Hermite导数经原半整权协变导和精确p整CM插值，给真Gaussian二元harmonic theta的全局一次整差；原CM值的估值恰为v_p J_C(p+1)−1，原rankzero参考为单位。全部Maass修正、原旧处向量、p5mod12六对称分支及两Gaussian方向保留，普通权切线只在整体整延拓中出现。无穷多个原超奇异CM值非零仍待证明。[完整证明](results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md)。
 
 - **R1414（原二次signed系数的有理下降、共同真实分母与整层高度）**。以同一个E25原参考统一两曲，p^(2m)真实Weyl相位消去moving radical，给Q_i(ζ)在K(ζ)实子域的精确Galois规律。Cayley反演把原整signed商降到Zp，完整有限trace实部为有理数并模p^m逼近同一二次系数。逐处Cartier相交给共同原分母ideal及含全部p外素数的分母整数；真实Parseval给联合高度log(p+1)+(m−1)logp/2+O(1)。尚无跨p统一分母界或原近似值低估值。[完整证明](results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md)。

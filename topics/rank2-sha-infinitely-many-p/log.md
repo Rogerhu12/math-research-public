@@ -437,3 +437,7 @@
 2026-12-08 14:47:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1415。完整物理Hermite导数经原半整权协变导和精确p整CM插值，给真Gaussian二元harmonic theta的全局一次整差；原CM值的估值恰为v_p J_C(p+1)−1，原rankzero参考为单位。全部Maass修正、原旧处向量、p5mod12六对称分支及两Gaussian方向保留，普通权切线只在整体整延拓中出现。无穷多个原超奇异CM值非零仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 14:47:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 14:49:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1416。配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 14:49:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
