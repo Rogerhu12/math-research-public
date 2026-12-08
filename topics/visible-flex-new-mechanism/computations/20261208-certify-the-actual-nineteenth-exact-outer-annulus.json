@@ -1,0 +1,47 @@
+{
+  "source_script": "scripts/r940_certify_the_real_outer_annulus_with_the_exact_closed_waist_primitives.py",
+  "dependency_blobs": {
+    "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
+    "scripts/seat_seed.py": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+    "scripts/changed_waist.py": "06513a039116f13dcff0027d2ffaf6d962056120",
+    "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7"
+  },
+  "parent_member": "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "parent_parameter_sha256": "4e35484fa241d48b18ec8fc3b2ebcdeb03209be831086cbfd2783df44336cf83",
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "positive_ray_numerators": [
+    30545,
+    148552,
+    2966631
+  ],
+  "inner_core_radius": 0.9,
+  "maximum_cell_visits": 300000,
+  "certificate_seconds": 900,
+  "maximum_original_two_jet_interface_difference": 3e-9,
+  "restore": [
+    {
+      "run": 48055523408,
+      "trigger": "99fd2069aafdcf69a931cab3b5fdd13d8fa03279",
+      "artifact_id": 16184655746,
+      "artifact_bytes": 476330559,
+      "artifact_sha256": "9030326c4a674e3cb4432c038bd4a76c0a3ead2e0f87f37ebbc17a2251cee5f1",
+      "members": [
+        "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz"
+      ]
+    },
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+        "exact-waist-definition.json"
+      ]
+    }
+  ],
+  "scope": "Only the remaining full outer annulus: exact third world jets, shared affine Taylor controls, the previously proved focal and positive-flow inequalities, and the original centered diameter bound. Preserve all unresolved boxes and strict true point witnesses. The exact waist and original polynomial core are already certified and are not recomputed. Completion and a common metric are not claimed."
+}
