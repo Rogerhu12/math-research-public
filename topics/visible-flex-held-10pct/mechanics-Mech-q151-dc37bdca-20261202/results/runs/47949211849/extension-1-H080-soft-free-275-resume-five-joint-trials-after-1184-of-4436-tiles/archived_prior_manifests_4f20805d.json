@@ -1,0 +1,8 @@
+{
+  "source_commit": "80f882bd080bf27ad57721b01a37ddeefe7cdb19",
+  "retained_current_manifest": "results/runs/47949211849/extension-1-H080-soft-free-275-resume-five-joint-trials-after-1184-of-4436-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5066,
+  "tracked_directory_before_bytes": 199583243,
+  "registry_sha256": "9261fae0af71e578c340f21d3c95d74fe2df95d2cb8a0d49bab1f604e2365ede"
+}
