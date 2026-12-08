@@ -487,3 +487,20 @@ $$
 \ \le p^{\lfloor v/2\rfloor}.
 $$
 Both are the usual complete primary groups. The conclusion is conditional on the stated actual nonzero augmentation; that input has not been proved for infinitely many study primes.
+
+## R57.49 — the original negative class as a study-prime horizontal edge
+
+[Complete proof](results/R57-forty-ninth-supplement-the-original-negative-class-as-a-horizontal-edge-at-the-study-prime.md).
+
+There is a density-$1/160$ set of study primes $p>19$ inert in $K=\mathbf Q(i)$ and split in $k=\mathbf Q(\sqrt{-30003})$ with $[\mathfrak p]=[P_3]$. The order-two Hilbert-class Frobenius is central and $H_k\cap K=\mathbf Q$. At each original marked class, using $(b)=P_3\mathfrak p$ and $z=\theta(\mathfrak p)$,
+$$F(Ct)=z^{-1}F(CP_3),\qquad F(Ct')=zF(CP_3).$$
+These are the two horizontal neighbors at $p$. The zero arithmetic Gaussian trace gives the sum of the remaining $p-1$ neighbors as $-(z+z^{-1})F(CP_3)$. The coefficient is a unit, so even before a family is chosen this reads the original forty-term period on each actual primitive tensor.
+
+For the common integral theta family of R57.48, divide by the four augmentation factors and augment. All phases become one and the exact original signed reading is
+$$\epsilon V_I=\sum_{j<4,h<5}(V_C-V_{CP_3})
+=\sum_{j<4,h<5}\left(V_C+\tfrac12\sum_{\mathrm{vertical}}V_{C,v}\right).$$
+The two horizontal reads are equal to $V_{CP_3}$, and all original markings remain. R57.48 covers these translates at the same period, including the other determinant coset.
+
+The spherical Whittaker vector has even-distance support; the translated vector has odd-distance support. The convergent complex split-torus integral continues to the rational function
+$$I_p=\frac{p^2-1}{(p+\nu^2)(p+\nu^{-2})},\qquad \nu=-z,$$
+which has residue $-1$ at the study place. The actual adjacent-edge test has pairing $2$, raw toric value $4I_p$, and normalized factor $2I_p$. This local unit fixes no lower bound for the global original signed value.

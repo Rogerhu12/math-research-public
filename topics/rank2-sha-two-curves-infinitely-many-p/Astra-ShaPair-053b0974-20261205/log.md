@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 第47 b605ff95已推，评论7509044597；原similitude及actual trace标已全核。
-- 第48：共同Theta0整尺度、Gaussian双本原和原全A乘积理想相等，含所有nontrivial低阶角。
-- 真augU估值v<a给两原usual whole primary指数≤p^floor(v/2)；尚无初始非零。
-- 两库source-sync30实际pull/三README同pin保最新；继续实际原点评价，不以归一判据结题。
+- 第48 7c80fbc2已推，评论7509158532；共同整尺度及全A乘积已付。
+- 第49：密度1/160 study p上，原P3负类由真实水平邻点读出；第48支付共同尺度。
+- 原签名和等于20类值加半数vertical sum，局部邻边因子2Ip为unit；不推原global非零。
+- source-sync30实际双库pull/README pins保留；继续原marked点评价、全深平方与权一改写。
