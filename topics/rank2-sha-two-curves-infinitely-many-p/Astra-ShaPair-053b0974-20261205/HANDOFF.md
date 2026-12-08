@@ -28,7 +28,9 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 
 第73：实际原双角Robert乘积给惯性LT全深norm-coherent单位；与真Weil单位的Hilbert symbol恰读原local类乘原mixed coefficient，保持最大阶。首位Steinberg/AS计算付清符号；donor只探测已有类，不供非零。 提交 2e63709f25dbb2f6262c990e8b6ae123ffbee12b。
 
-第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。 本提交。
+第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。 提交 3ea11d3c25c0af47d29146e28d722f100e7af001。
+
+第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。 本提交。
 
 ## 当前研究与缺口
 

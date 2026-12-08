@@ -79,3 +79,9 @@
 第74：普通study处在真实uniformizer双角ray上，connected-division互反系数为 α^(−a)(p−α)zH(0)；étale dual配真实unramified unit norm lift免除含p扩张度损失。该ray兼容实际auxiliary选择；原local非零未供。
 
 [完整证明](results/R57-seventy-fourth-supplement-the-ordinary-connected-division-reading-on-the-angle-ray-of-the-study-uniformizer.md)。
+
+## R57.75
+
+第75：平移原g的真E系数类在一个study位primitive非usual，迫真tame Tate贡献；双轴对density-one split p逐a成立。完整dyadic标严格排除inert q，双轴Frob为标量；311过滤保原角读数乘−312。未识别原Euler类。
+
+[完整证明](results/R57-seventy-fifth-supplement-tame-tate-contributions-from-the-translated-original-robert-function-at-split-study-primes.md)。
