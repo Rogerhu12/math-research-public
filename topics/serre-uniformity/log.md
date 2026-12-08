@@ -111,3 +111,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原−7/−8同一全N比较的两条实际辅助曲线，各单行均对每n>1|M保真Φ_mn半范数。最大p|n、j=v_pn时，真实anti比C_n(Y/X)的p位恰j（μχ反演及同一取向），主理想全乘重迫同一真ℓ：ordℓ(Y/X)=mn且v_p(vℓW)+v_p((π/π̄)^{p+1}−1)≤j。原E₀[p^h]真实射影Frob的p阶与辅助曲线真实惯性阶之积≥p^{2h−j}；j1同时给非p倍重数与最大principal-unit阶。每单行ω(D^W_M)≥τ(M)−1、logD^W_M>½τ(M)logM+(τ(M)−1)logm，不需要两行相乘或D界。7域明确Gauss三次笔且W素真最小乘性，另V素不误删；每见证保原J全部contact重数。仍无任大原M的上界。
 核验：root/height/global全文16519；根整系数核Gauss笔/−448及j导数，全部n的同取向μχ与精确j首位、所有2mM边界、同ℓ乘重/两真实群阶和local norm contact逐项核。
 实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-common-squared-ideal-character-and-quartic-support-at-an-isolated-prime.md完整证明及五表同步。
+在原曲线所有潜在好约化处几何惯性无3部分（任一实际 s≡1(mod3)，特别孤立 p≡7(mod12)，即保证）时，把任意同实际 Cartan 二次域 k 的完整原层合成 P。平方角色 λ_m²χ_{A−1728B} 给共同 dyadic 符号；每个主分裂真极 π²=±1(mod P)，同一符号使 P|y 或 P|Trπ，故 q≥P²/4，允许任意类数但只断言主素理想。主分裂测试素 4q<P 给精确普通迹，非 Gaussian 负号被整平方排除。七个 h=1、w=2 域中，或共同平方余角为1而进入已付全 pole-gcd CM 分支，或真实四次接触根基 V₄(J)≫εP^{2√e−ε}，有效且覆盖完整系数惯性；有另一实际 s≡1(mod4) 异域 k′、整模数 S 时更得 |disc k′|≫εmin(P,S)^{4√e−ε}。重用 R224 有效检测、全文核 R233 差异；无限制 V₄/变化域仍未给全体 E 的绝对原 p 界。
+核验：root全文及R224/R233全文；Pollack Prop.2.1、Garcia–Lee Th.1(B1)(B2)原文核验；global全文独审、kummer §§1–2独审；own coefficient完整层、dyadic共同符号、self-pole主idèle和零迹线性整P逐项核对。
+实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
