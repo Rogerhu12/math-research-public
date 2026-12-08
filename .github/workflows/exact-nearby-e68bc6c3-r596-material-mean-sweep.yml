@@ -1,0 +1,107 @@
+name: Matched material mean meridian preconditioner
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-material-mean-sweep.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  meaninput:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Pull both rules and the signed compact consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/r508_physical_material_integral/matched_compact_condensation.py" "$d/r508_physical_material_integral/matched_mean_preconditioner.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Locate the signed cubics and consume each required original shard once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir bank out
+          python -m pip install numpy==2.2.6 -q
+          d=work/topics/visible-flex-exact-nearby/notes
+          inventory=$(gh api 'repos/Rogerhu12/math-research-public/actions/runs/47992102050/artifacts?per_page=10' --jq '.artifacts[]|select(.name=="matched-compact-signed-condensation")|.id')
+          test -n "$inventory"
+          gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$inventory/zip" > previous.zip
+          unzip -jo previous.zip compact-runs.json -d .
+          gh api 'repos/Rogerhu12/math-research-public/actions/runs/47927124421/artifacts?per_page=100' > inventory.json
+          PYTHONPATH="$d/r508_physical_material_integral" python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          from matched_compact_condensation import load_zip,cells
+          byname={a['name']:a for a in json.load(open('inventory.json'))['artifacts']}
+          for i in range(24):
+              a=byname[f'material-eight-shard-{i}-47927124421']
+              p=pathlib.Path(f'bank/bank-{i:02}.zip')
+              with p.open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/Rogerhu12/math-research-public/actions/artifacts/{a['id']}/zip"],stdout=f,check=True)
+              if 'sha256:'+hashlib.sha256(p.read_bytes()).hexdigest()!=a['digest']:
+                  raise ValueError('signed artifact digest')
+              end=max(row[2] for row in cells(load_zip(p)))
+              print(i,a['id'],a['digest'],float(end))
+              if end<4.29: p.unlink()
+              if end>=7.11: break
+          PY
+          OPENBLAS_NUM_THREADS=1 python "$d/r508_physical_material_integral/matched_mean_preconditioner.py" collect bank compact-runs.json out/mean-runs.npz
+          sha256sum out/mean-runs.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-compact-meridian-mean-input
+          path: out/
+          retention-days: 2
+  sweeps:
+    needs: meaninput
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    steps:
+      - name: Pull rules and the signed meridian source
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/matched_mean_preconditioner.py" "$d/matched_mean_sweep.cpp" "$d/matched_compact_condensation.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          name: matched-compact-meridian-mean-input
+          path: input
+      - name: Accumulate complete signed reference channels on both sides of the interior section
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          mkdir out
+          python -m pip install numpy==2.2.6 -q
+          d=work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          OPENBLAS_NUM_THREADS=1 python "$d/matched_mean_preconditioner.py" prepare input/mean-runs.npz .
+          c++ -std=c++17 -O3 -march=native -ffp-contract=off "$d/matched_mean_sweep.cpp" -o sweep
+          read first last <<< "$(python -c 'import sys; p=int(sys.argv[1]);print(2560*p,20480 if p==7 else 2560*(p+1)-1)' "$PART")"
+          ./sweep . "$first" "$last" out/channels.bin | tee out/summary.txt
+          sha256sum out/channels.bin
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-meridian-mean-ports-${{ matrix.part }}
+          path: out/
+          retention-days: 2
