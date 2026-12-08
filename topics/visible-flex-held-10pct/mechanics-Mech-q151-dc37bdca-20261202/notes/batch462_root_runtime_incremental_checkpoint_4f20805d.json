@@ -1,0 +1,718 @@
+{
+  "schema": "q151-root-runtime-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "created_utc": "2026-12-08 06:13:09 UTC",
+  "bootstrap": {
+    "base_helpers": {
+      "ref": "2cb2906fa3eda33bbc653afcba3bc0811a746e1f",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch335_root_runtime_checkpoint_4f20805d.json",
+      "bytes": 75070,
+      "sha256": "1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b"
+    },
+    "apply_helper_overrides_from": {
+      "ref": "faa2c34aeb677c73e2f04f2aa4a4b2d7f92d6a47",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch459_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 65539,
+      "sha256": "1dfdb943e04b4d6661de8719b70792cf715f0a3d3e206f260e4a2938661a513a"
+    }
+  },
+  "previous_increment": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch461_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 41844,
+    "sha256": "36c5f50cc2b0f3b8c67a54b5a17fa3d16659b5d8033b204d51761d5615c59cd5",
+    "git_blob": "27d3c64422598a48c6dd484ed26d896fab6a194c",
+    "ref": "38505603724742a9de445ca124e214da7aea2666"
+  },
+  "full_460": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch460_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 57549,
+    "sha256": "109ded9c6e7c060479e03cc15ae7d7ad14d846b2a04120a1e093937cd54611ee",
+    "git_blob": "d2bd85d681b7f6ae4876be934c4b6d63751f4899",
+    "ref": "2f4b5040b9552cb7e2384833d8124a28facf2fc9"
+  },
+  "publication_baseline": {
+    "commit": "17d4c8c11d84fd05d31872338c79e2cc95d60508",
+    "engineering_tree": "1476eed037ea48519cb7427a183bfcba500d207b",
+    "engineering_bytes": 199097320,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 3542,
+      "sha256": "2faf73f234f05c4914779100225fe2f474a9b1ec8926a60735d18d360e2b8beb",
+      "git_blob": "976d4dd04042a6bac742c27cff56bb4ef8768042"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/actual_461_input_recovery_and_462_deferred_jobs_4f20805d.json",
+      "bytes": 10059,
+      "sha256": "29a644bb6fb721d6092c02c1f5702bcc17fa6dbd588b698fbbf691969a5965a1",
+      "git_blob": "d62c5ec2855972452995778b9a56d8693cfff0ed"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 28674,
+      "sha256": "584a53cc9e2d04a2ce0f5a926f111ab2772f98bfbf321d2f7c90fad71a43806b",
+      "git_blob": "cbdd60872dd7d3f2a940171c9927c191d0ffcb43"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 54655,
+      "sha256": "fbf14ac470cc8f6ab09c17a9f96b4e4bde0ca5d5633adcc2bbe69aa065b34773",
+      "git_blob": "ef25de8b78e82ec1fb9cfbf7776fc2057cb555e0"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 37021,
+      "sha256": "e1dde2cfbc202916ead4fd7df97973f7cfeef0a01c15a1337340709a894fdcda",
+      "git_blob": "c0161496826643e8cd26d3ce7ed6b7cd617fd858"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 8600,
+      "sha256": "238582e40abc04baf54b5b92bb9f9180a6e63430ce70da3f994d66bd81a5edd3",
+      "git_blob": "ca189d41796b66bfd9c5ff254bc58b4a7502ce3e"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/batch462_incremental_source_manifest_4f20805d.json",
+      "bytes": 6208,
+      "sha256": "2471702bdc2a5c3000bc6078fdbd5033a133ff72c0413017f7d66012183fde77",
+      "git_blob": "26da82219aeffa4cb9ff3f9c3a9961a3ca53dfa9"
+    }
+  ],
+  "latest_documents": {
+    "report": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 99784,
+      "sha256": "455a3361ea281e4de97631e0252c146971dcc00f98ea16997844e35bcb48c0c6",
+      "git_blob": "4c63161a0c8964b2a30f2557aebe428676b96ca5",
+      "ref": "2f4b5040b9552cb7e2384833d8124a28facf2fc9"
+    },
+    "gaps": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 28674,
+      "sha256": "584a53cc9e2d04a2ce0f5a926f111ab2772f98bfbf321d2f7c90fad71a43806b",
+      "git_blob": "cbdd60872dd7d3f2a940171c9927c191d0ffcb43"
+    },
+    "log": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 54655,
+      "sha256": "fbf14ac470cc8f6ab09c17a9f96b4e4bde0ca5d5633adcc2bbe69aa065b34773",
+      "git_blob": "ef25de8b78e82ec1fb9cfbf7776fc2057cb555e0"
+    },
+    "reproduce": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 37021,
+      "sha256": "e1dde2cfbc202916ead4fd7df97973f7cfeef0a01c15a1337340709a894fdcda",
+      "git_blob": "c0161496826643e8cd26d3ce7ed6b7cd617fd858"
+    },
+    "handoff": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 8600,
+      "sha256": "238582e40abc04baf54b5b92bb9f9180a6e63430ce70da3f994d66bd81a5edd3",
+      "git_blob": "ca189d41796b66bfd9c5ff254bc58b4a7502ce3e"
+    }
+  },
+  "rules": {
+    "last_completed": {
+      "label": "R146",
+      "receipt": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47999128853/extension-1-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "4a29da1b18bb62fb8c952d007de20d2c87ad59d190421cd496e96d4d2dd401af",
+        "git_blob": "4f5177f75687dfdb1c9c772065644fe88f7cf14d",
+        "ref": "17d4c8c11d84fd05d31872338c79e2cc95d60508"
+      },
+      "run": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47999128853/extension-1-rules-refresh/run.json",
+        "bytes": 1700,
+        "sha256": "cbd25bf2723a88deaaa9e91d09855650be5a32a0c74057fc14825ba948bcf171",
+        "git_blob": "11010246300fe923246aa4bd6a5a72982abb2209",
+        "ref": "17d4c8c11d84fd05d31872338c79e2cc95d60508"
+      },
+      "job_id": 147249716215,
+      "actual": {
+        "session": "Mech-q151-4f20805d-20261202",
+        "source_sha": "38505603724742a9de445ca124e214da7aea2666",
+        "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+        "repositories": [
+          {
+            "repository": "Rogerhu12/math-research-public",
+            "read_only": true,
+            "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "5c75c807307daaacc2d630cf3927bf2d8854eea5",
+            "after": "5c75c807307daaacc2d630cf3927bf2d8854eea5",
+            "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-08T06:08:19.495998+00:00",
+            "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+            "public_rule_diff_since_clone": ""
+          },
+          {
+            "repository": "Rogerhu12/math-research",
+            "read_only": true,
+            "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "b021558e745948ef0822032a1f6cac601357b190",
+            "after": "1c0bb79c9e769ae1efba1e4ae28893d7823e9588",
+            "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-08T06:09:43.211260+00:00"
+          }
+        ],
+        "all_pulls_completed": true
+      }
+    },
+    "next_planned_trigger_utc": "2026-12-08T06:45:00Z",
+    "next_actual_pull_before_utc": "2026-12-08T07:08:19.495998+00:00"
+  },
+  "scope": {
+    "pending_held_primary_cases": 7,
+    "closed": [
+      "30deg M15 signed barrier",
+      "90deg M17 signed barrier",
+      "H080 soft free270 three sources and common faces",
+      "604-control load figure",
+      "H040 fixed free75 all three comparisons, actual451"
+    ],
+    "no_new_full_fine_cycles": true,
+    "no_fatigue_or_rank_or_M19_auxiliary_or_extra45_or_initial_two_point_five_gate": true
+  },
+  "scientific_limits": [
+    "Neighbour reactions at r about1.77477 are unbalanced iteration values, not new static peaks",
+    "265 degree is local unloading from accepted outgoing270 parent, not whole-cycle return",
+    "604 figure remains unchanged",
+    "No new full fine cycles, fatigue, rank, M19 auxiliary, extra45 or initial0-to2.5 gate",
+    "432/445 twelve-step response remains unstationary; it does not replace the accepted old-field face values or604 sampled-load peaks"
+  ],
+  "actual_461": {
+    "commit": "38505603724742a9de445ca124e214da7aea2666",
+    "run_id": 47999128853,
+    "jobs": [
+      {
+        "job_id": 147249716262,
+        "name": "H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+        "source_recovery": "success",
+        "catalog_recovery": "success",
+        "numerical_step": "in_progress",
+        "new_numerical_values_read": false
+      },
+      {
+        "job_id": 147249716215,
+        "name": "rules-refresh",
+        "source_recovery": "success",
+        "catalog_recovery": "success",
+        "requested_step": "success",
+        "publication": "success"
+      }
+    ],
+    "evidence": "Actual fetch_workflow_job_steps responses. Full preparation logs were not read; no claim whether a rate-limit wait was exercised."
+  },
+  "actual_460_location": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "batch": 460,
+    "observed_utc": "2026-12-08 05:50:10 UTC",
+    "cases": [
+      {
+        "run_id": 47996570085,
+        "job_id": 147241314083,
+        "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+        "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "source_step": {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5
+        },
+        "solver_step": {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        "publication_step": {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        "log": {
+          "bytes": 69284,
+          "sha256": "408e4545c46c41c802df1da7ee06073d373341c2c698140ccff35a55b5c30eab",
+          "retry_events": [
+            "2026-12-08T05:44:46.3972396Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:47.5766195Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:49.7558479Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:53.9404758Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:45:02.1275228Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+          ],
+          "terminal_http_error": "2026-12-08T05:45:18.3449772Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+        },
+        "new_numerical_evaluations": 0
+      },
+      {
+        "run_id": 47996570085,
+        "job_id": 147241314113,
+        "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+        "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "source_step": {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5
+        },
+        "solver_step": {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        "publication_step": {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        "log": {
+          "bytes": 65698,
+          "sha256": "a162ee2dc3ddad482767982dc0080d55199800d336933383763f77c09ba67390",
+          "retry_events": [
+            "2026-12-08T05:46:04.6483225Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:46:05.8780832Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:46:08.0579380Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:46:12.2220185Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:46:20.4095851Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+          ],
+          "terminal_http_error": "2026-12-08T05:46:36.6875539Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+        },
+        "new_numerical_evaluations": 0
+      },
+      {
+        "run_id": 47996570085,
+        "job_id": 147241314130,
+        "name": "H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+        "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "source_step": {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5
+        },
+        "solver_step": {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        "publication_step": {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        "log": {
+          "bytes": 73180,
+          "sha256": "6acfeb50af951689754756086bb6427b2b70753709cfcb45fa645e11dd4c1601",
+          "retry_events": [
+            "2026-12-08T05:44:47.7745315Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:48.9579041Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:51.1090373Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:55.2882994Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:45:03.4503644Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+          ],
+          "terminal_http_error": "2026-12-08T05:45:19.6625104Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+        },
+        "new_numerical_evaluations": 0
+      },
+      {
+        "run_id": 47996570085,
+        "job_id": 147241314154,
+        "name": "H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+        "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "source_step": {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5
+        },
+        "solver_step": {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        "publication_step": {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        "log": {
+          "bytes": 73435,
+          "sha256": "59bd4a91360b9a9681d9051794e964384845c8b3484c4828750f2e1008dbc1ed",
+          "retry_events": [
+            "2026-12-08T05:44:43.2100734Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:44.3921984Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:46.5873837Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:50.7442297Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:58.9302470Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+          ],
+          "terminal_http_error": "2026-12-08T05:45:15.0902117Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+        },
+        "new_numerical_evaluations": 0
+      },
+      {
+        "run_id": 47996570085,
+        "job_id": 147241314277,
+        "name": "H080-soft-free-265-resume-current-field-and-five-trials-after-2592-of-4436-tiles",
+        "source_commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "source_step": {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5
+        },
+        "solver_step": {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        "publication_step": {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        "log": {
+          "bytes": 61910,
+          "sha256": "3a300851e651cb2b81c6d12aa39257cb5edaa14f763d134e01022b78882139f5",
+          "retry_events": [
+            "2026-12-08T05:44:53.7300491Z {\"artifact\": 15391678210, \"retry\": 1, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:54.8561917Z {\"artifact\": 15391678210, \"retry\": 2, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:44:56.9819977Z {\"artifact\": 15391678210, \"retry\": 3, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:45:01.1093406Z {\"artifact\": 15391678210, \"retry\": 4, \"error_type\": \"HTTPError\"}",
+            "2026-12-08T05:45:09.2371417Z {\"artifact\": 15391678210, \"retry\": 5, \"error_type\": \"HTTPError\"}"
+          ],
+          "terminal_http_error": "2026-12-08T05:45:25.4123107Z urllib.error.HTTPError: HTTP Error 403: Forbidden"
+        },
+        "new_numerical_evaluations": 0
+      }
+    ],
+    "credential_source": "Existing workflow step 5 uses github.token; no credential was changed or disclosed.",
+    "cause_scope": "The actual logs show HTTP403 on original artifact15391678210 metadata after the original short retries. They contain no response headers, so primary/secondary rate limit or permission cause is not yet established.",
+    "next_action": "Respect actual rate-limit headers in the existing authorized download path, without changing source artifacts, cache hashes, solver settings or credentials. Retry H6 first with the next required rules refresh; defer four other failed preparation jobs until recovery succeeds.",
+    "source_rule_docs": [
+      "https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api",
+      "https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api"
+    ]
+  },
+  "prepared462": {
+    "master": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 3542,
+      "sha256": "2faf73f234f05c4914779100225fe2f474a9b1ec8926a60735d18d360e2b8beb",
+      "git_blob": "976d4dd04042a6bac742c27cff56bb4ef8768042"
+    },
+    "jobs": [
+      {
+        "name": "H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+        "script": "contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.json",
+          "--plan-sha256",
+          "d41e02916cea3993bb0a8d4bbf420bdd5ff7f1393e5d965ab5d2ec46e32f17c2",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "4",
+          "--kernel-cache-mib",
+          "0"
+        ]
+      },
+      {
+        "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+        "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.json",
+          "--plan-sha256",
+          "a1caf954dcfdba440a491763d766da5abe2f528d8f1275ef73bad097fdba2f51",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270"
+        ]
+      },
+      {
+        "name": "H080-soft-free-265-resume-current-field-and-five-trials-after-2592-of-4436-tiles",
+        "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+          "--plan-sha256",
+          "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "2",
+          "--kernel-cache-mib",
+          "14000",
+          "--resume",
+          "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_265_current_field_and_trials.json",
+          "--resume-sha256",
+          "4dc56eba1750f137b80967123cd1d7b3ff70e01f1d4200692c5fde776335287c"
+        ]
+      },
+      {
+        "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+        "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+          "--plan-sha256",
+          "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "2",
+          "--kernel-cache-mib",
+          "14000",
+          "--resume",
+          "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+          "--resume-sha256",
+          "ec1e96e7dcbf0e660b6cc0a3ae941e1d700af5f8a73a26cdc08292b093bc5bac"
+        ]
+      }
+    ],
+    "source_files_unchanged_since_460": true,
+    "H020_choice_contract": {
+      "method": "Static inspection of the complete SHA-verified original worker and reader, followed by the epoch author's independent cached-source check.",
+      "worker": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+        "bytes": 20992,
+        "sha256": "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6",
+        "git_blob": "a20096a8089b5328db2e2e486995fc749941d2c9",
+        "ref": "38505603724742a9de445ca124e214da7aea2666"
+      },
+      "reader": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py",
+        "bytes": 19773,
+        "sha256": "be99bb0bf352ef080af5c5199f9944aa91394b638e20fecd6714882b3ab1d8e3",
+        "git_blob": "ca1d019528f265ab391f17374b4b3492ecd2b594",
+        "ref": "38505603724742a9de445ca124e214da7aea2666"
+      },
+      "observed_worker": "search stores the returned choice unchanged, uses delta for slope=float(g@delta), and does not index LP-specific choice fields.",
+      "observed_reader": "paired_search retains choice as {source,stored} and does not require c or predicted_inf.",
+      "epoch_fields": [
+        "mode",
+        "epoch",
+        "producer",
+        "source",
+        "matrix_sha256",
+        "projected_sha256",
+        "accepted_secants",
+        "radius",
+        "selection"
+      ],
+      "decision": "No missing LP field and no source modification needed.",
+      "python_execution_claim": false
+    },
+    "execution_run_unknown": true
+  },
+  "active_physical": {
+    "earlier_four": [
+      {
+        "case": "H080 fixed sync return310",
+        "run_id": 47967771270,
+        "job_id": 147145854972,
+        "source": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead",
+        "numerical_step_7": "in_progress",
+        "observed_utc": "2026-12-08 05:38:47 UTC"
+      },
+      {
+        "case": "H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+        "run_id": 47975698215,
+        "job_id": 147172464533,
+        "source": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+        "numerical_step_7": "in_progress",
+        "observed_utc": "2026-12-08 05:38:47 UTC"
+      },
+      {
+        "case": "H040 soft free270 from two accepted steps and1630 trial tiles",
+        "source": "18aaa4fa1696516bf8d81d64b845279c228e04ae",
+        "run_id": 47983050557,
+        "job_id": 147196806340,
+        "status": "numerical in_progress",
+        "observed_utc": "2026-12-08 05:38:47 UTC",
+        "numerical_step_7": "in_progress"
+      },
+      {
+        "case": "H080 soft sync90 exact-P original i12 trial",
+        "source": "3eee5a799562a176ff88004a3ecae4a4485642ed",
+        "run_id": 47983889243,
+        "job_id": 147199539676,
+        "status": "numerical in_progress",
+        "observed_utc": "2026-12-08 05:38:47 UTC",
+        "numerical_step_7": "in_progress"
+      }
+    ],
+    "H060_461": {
+      "source_commit": "38505603724742a9de445ca124e214da7aea2666",
+      "run_id": 47999128853,
+      "job_id": 147249716262,
+      "job": {
+        "name": "H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+        "script": "contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H060_fixed_free80_continue_the_signed_8192_replay_and_current_4096_tiles_4f20805d.json",
+          "--plan-sha256",
+          "e69a7cc438e6c23aaa3d8ba56ab3d38204a1c7b8843c19f5d1f52f44e0f4a01c",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270"
+        ]
+      },
+      "source_and_catalog_recovery": "success",
+      "numerical_step": "in_progress",
+      "current_434_accepted_field_unchanged": true,
+      "current_independent_source_cursor": "3040/4436 until actual new receipt",
+      "pure_reader_and_parameters": {
+        "ref": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch460_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 57549,
+        "sha256": "109ded9c6e7c060479e03cc15ae7d7ad14d846b2a04120a1e093937cd54611ee"
+      }
+    }
+  },
+  "next_pure_prebound": {
+    "location": "Full461 next_pure_prebound contains the four correct448/452/456/457 requests with archive=null. Bind only actual completed artifacts; do not reuse older stale459 values.",
+    "checkpoint_ref": "38505603724742a9de445ca124e214da7aea2666",
+    "checkpoint": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch461_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 41844,
+      "sha256": "36c5f50cc2b0f3b8c67a54b5a17fa3d16659b5d8033b204d51761d5615c59cd5",
+      "git_blob": "27d3c64422598a48c6dd484ed26d896fab6a194c"
+    }
+  },
+  "conditional_H6_next_space": {
+    "status": "Unexecuted reconstructed draft; original 10056-byte temporary body was lost, only hash cf029525b7993e903a6329ecd9f98b64d3538234ca2481921aa1a278cf0b1b9f remains. Agentcontact_restore_428 reconstructing from signed code.",
+    "trigger": "Current accepted434 field must finish G5/4096 done4436/4436 and pass its original stationary response, then the original common-G5 maximum absolute middle strain relative difference to4185 must exceed0.02.",
+    "baseline": {
+      "ref": "a6ec49e98c0d408bab791b1a4f1370a95ee2ca2a",
+      "path": "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+      "bytes": 18311,
+      "sha256": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249",
+      "middle_4185": 0.0031234546695618997,
+      "old_middle_4197": 0.0031887910359013425,
+      "old_relative": 0.020489384724130977
+    },
+    "geometry": "H060 K24/M28 original27 phases and72footprint coordinates, add24 phases3.75+7.5j; not H010 K41/M5 F3p75",
+    "physical_dimensions": [
+      4203,
+      4227
+    ],
+    "allowed_dimensions": [
+      4197,
+      4221
+    ],
+    "new_rows": [
+      4131,
+      4155
+    ],
+    "new_foot_rows": [
+      4155,
+      4227
+    ],
+    "reuse": "Exact oldx/A/W/H0 on inserted-row complement.24 new zero-state natural Hessian columns and per-material-rule24 new directional works separate. Current3040 cursor belongs only to old same-field source, not the new work.",
+    "new_unreferenced_draft": {
+      "commit": "db4543399c649c9735010020bf29c163a8d8b004",
+      "parent": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+      "worker": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+        "bytes": 31339,
+        "sha256": "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+      },
+      "template": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d_template.json",
+        "bytes": 2763,
+        "sha256": "34e6c393686f0288dc09b3d30cc221d02dad1be01f9327a84b7a893b5a05c937"
+      },
+      "review_status": "Author source review; independent review requested; root has not yet read full source.",
+      "not_executed": true,
+      "nulls": [
+        "archive",
+        "completed_4197_receipt",
+        "completed_reader_request"
+      ],
+      "not_recovered_old_lost_draft": true
+    }
+  },
+  "runtime": {
+    "native_available": false,
+    "last_attempt_utc": "2026-12-08 06:13:09 UTC",
+    "error": {
+      "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+    },
+    "tool_storage_restored": true,
+    "publisher": "Latest-main, no-force expected-head update with per-file Git blob readback."
+  },
+  "capacity": {
+    "base_bytes": 199097320,
+    "limit_bytes": 200000000,
+    "no_giant_registry_read": true
+  },
+  "next_actions": [
+    "Publish462 unchanged four deferred jobs and record actual run/jobs.",
+    "Keep461 H6 running; do not duplicate or count old source-preparation failure as new physics.",
+    "At448 completion bind actual ZIP to the correct prebound pure reader; do not guess its artifact hash.",
+    "Review conditional H6 geometry draft only; execute only if completed current commonG5 original-middle comparison fails.",
+    "Read actual source receipts, update required gates and continue original local level only.",
+    "Real double pull before07:08:19 UTC; plan06:45 trigger."
+  ]
+}

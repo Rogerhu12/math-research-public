@@ -246,3 +246,8 @@ Step5仍调用recover_inputs.py，其两处官方下载子进程改经[限流等
 包装器每次启动先运行14条无网络策略断言，实际成功标记为verified_recovery_rate_wait_policy；真正的限流等待另报github_rate_limit_wait，未经证实的403为github_403_without_rate_limit_evidence。仅日志中的实际响应头能区分原因，460日志没有这些头。[原五项停止](results/source_receipts/actual_460_five_input_recovery_failures_before_numerical_work_4f20805d.json)。当前修改静态核对并可逆复现旧recover_inputs源，完整Python路径以461真实准备日志为准。
 
 H6及rules-refresh先运行；四个其余460物理job暂不再次启动。材料、几何、2×10⁻⁵驻定及2%相邻比较均不改。后续读取448/452/456/457归档时使用461检查点中已核实际producer的prebound计划，填真ZIP后重算plan/job SHA，不执行archive=null模板。
+
+
+### 462：准备成功后的同参数续算
+
+461的原四字段与既有归档恢复已实际成功；H6在原作业继续。当前extension_jobs仅接续460的另外四个job，完整CLI逐项相同，不换接受场、不换材料模型或门槛。原H2 search不读取choice中的LP字段，new pure也只核实际缩放梯度来源，不补假诊断字段。运行事实和R146的真实双pull来源见[小登记](results/source_receipts/actual_461_input_recovery_and_462_deferred_jobs_4f20805d.json)。各新run与归档仍须实际完成后绑定futurepure。

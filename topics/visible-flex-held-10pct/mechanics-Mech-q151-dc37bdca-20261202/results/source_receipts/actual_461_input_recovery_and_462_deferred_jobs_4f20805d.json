@@ -1,0 +1,246 @@
+{
+  "schema": "q151-actual-source-recovery-and-deferred-job-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_461": {
+    "commit": "38505603724742a9de445ca124e214da7aea2666",
+    "run_id": 47999128853,
+    "jobs": [
+      {
+        "job_id": 147249716262,
+        "name": "H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+        "source_recovery": "success",
+        "catalog_recovery": "success",
+        "numerical_step": "in_progress",
+        "new_numerical_values_read": false
+      },
+      {
+        "job_id": 147249716215,
+        "name": "rules-refresh",
+        "source_recovery": "success",
+        "catalog_recovery": "success",
+        "requested_step": "success",
+        "publication": "success"
+      }
+    ],
+    "evidence": "Actual fetch_workflow_job_steps responses. Full preparation logs were not read; no claim whether a rate-limit wait was exercised."
+  },
+  "rules": {
+    "label": "R146",
+    "receipt": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47999128853/extension-1-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "4a29da1b18bb62fb8c952d007de20d2c87ad59d190421cd496e96d4d2dd401af",
+      "git_blob": "4f5177f75687dfdb1c9c772065644fe88f7cf14d",
+      "ref": "17d4c8c11d84fd05d31872338c79e2cc95d60508"
+    },
+    "run": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47999128853/extension-1-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "cbd25bf2723a88deaaa9e91d09855650be5a32a0c74057fc14825ba948bcf171",
+      "git_blob": "11010246300fe923246aa4bd6a5a72982abb2209",
+      "ref": "17d4c8c11d84fd05d31872338c79e2cc95d60508"
+    },
+    "actual": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "38505603724742a9de445ca124e214da7aea2666",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "5c75c807307daaacc2d630cf3927bf2d8854eea5",
+          "after": "5c75c807307daaacc2d630cf3927bf2d8854eea5",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-08T06:08:19.495998+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "b021558e745948ef0822032a1f6cac601357b190",
+          "after": "1c0bb79c9e769ae1efba1e4ae28893d7823e9588",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-08T06:09:43.211260+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    }
+  },
+  "H020_choice_contract": {
+    "method": "Static inspection of the complete SHA-verified original worker and reader, followed by the epoch author's independent cached-source check.",
+    "worker": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+      "bytes": 20992,
+      "sha256": "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6",
+      "git_blob": "a20096a8089b5328db2e2e486995fc749941d2c9",
+      "ref": "38505603724742a9de445ca124e214da7aea2666"
+    },
+    "reader": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py",
+      "bytes": 19773,
+      "sha256": "be99bb0bf352ef080af5c5199f9944aa91394b638e20fecd6714882b3ab1d8e3",
+      "git_blob": "ca1d019528f265ab391f17374b4b3492ecd2b594",
+      "ref": "38505603724742a9de445ca124e214da7aea2666"
+    },
+    "observed_worker": "search stores the returned choice unchanged, uses delta for slope=float(g@delta), and does not index LP-specific choice fields.",
+    "observed_reader": "paired_search retains choice as {source,stored} and does not require c or predicted_inf.",
+    "epoch_fields": [
+      "mode",
+      "epoch",
+      "producer",
+      "source",
+      "matrix_sha256",
+      "projected_sha256",
+      "accepted_secants",
+      "radius",
+      "selection"
+    ],
+    "decision": "No missing LP field and no source modification needed.",
+    "python_execution_claim": false
+  },
+  "batch462": {
+    "jobs": [
+      {
+        "name": "H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+        "script": "contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.json",
+          "--plan-sha256",
+          "d41e02916cea3993bb0a8d4bbf420bdd5ff7f1393e5d965ab5d2ec46e32f17c2",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "4",
+          "--kernel-cache-mib",
+          "0"
+        ]
+      },
+      {
+        "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+        "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.json",
+          "--plan-sha256",
+          "a1caf954dcfdba440a491763d766da5abe2f528d8f1275ef73bad097fdba2f51",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270"
+        ]
+      },
+      {
+        "name": "H080-soft-free-265-resume-current-field-and-five-trials-after-2592-of-4436-tiles",
+        "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+          "--plan-sha256",
+          "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "2",
+          "--kernel-cache-mib",
+          "14000",
+          "--resume",
+          "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_265_current_field_and_trials.json",
+          "--resume-sha256",
+          "4dc56eba1750f137b80967123cd1d7b3ff70e01f1d4200692c5fde776335287c"
+        ]
+      },
+      {
+        "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+        "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+          "--plan-sha256",
+          "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "2",
+          "--kernel-cache-mib",
+          "14000",
+          "--resume",
+          "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+          "--resume-sha256",
+          "ec1e96e7dcbf0e660b6cc0a3ae941e1d700af5f8a73a26cdc08292b093bc5bac"
+        ]
+      }
+    ],
+    "change": "Reissue the four original batch460 numerical jobs only after actual461 input and catalog recovery succeeded.",
+    "unchanged_worker_plan_and_resume": true,
+    "original460_solver_steps": "all skipped",
+    "new_numerical_values": 0,
+    "no_H060_duplicate": true,
+    "existing448_452_456_457_not_duplicated": true
+  },
+  "scientific_acceptance": {
+    "projected_inf": 0.00002,
+    "adjacent_relative": 0.02,
+    "changed": false
+  },
+  "source_identity": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+      "bytes": 8436,
+      "sha256": "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819",
+      "git_blob": "0c5b1421053c361ffcaea074fe7198dd17d8363a",
+      "ref": "b41c6dea2896488e2150038d05e3b3faf0623c0d"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/recover_inputs.py",
+      "bytes": 5451,
+      "sha256": "7fe6e9739023e0696520ff16fab3edd4a844236ea1cdfb1b44b13b275c78c71a",
+      "git_blob": "378682efcf8dc9b63368d696c2fec9c9467e8e43",
+      "ref": "b41c6dea2896488e2150038d05e3b3faf0623c0d"
+    }
+  ],
+  "recorded_utc": "2026-12-08 06:13:09 UTC"
+}

@@ -1,0 +1,158 @@
+{
+  "schema": "q151-incremental-source-manifest-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 462,
+  "base_commit": "17d4c8c11d84fd05d31872338c79e2cc95d60508",
+  "rule_readme_blobs": {
+    "public": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic": "97184886944bc839ebc52d95162523125f9608c8",
+    "private": "f91824ac60d4bc6180e9920d249caacfde83f714"
+  },
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 3542,
+      "sha256": "2faf73f234f05c4914779100225fe2f474a9b1ec8926a60735d18d360e2b8beb",
+      "git_blob": "976d4dd04042a6bac742c27cff56bb4ef8768042"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/actual_461_input_recovery_and_462_deferred_jobs_4f20805d.json",
+      "bytes": 10059,
+      "sha256": "29a644bb6fb721d6092c02c1f5702bcc17fa6dbd588b698fbbf691969a5965a1",
+      "git_blob": "d62c5ec2855972452995778b9a56d8693cfff0ed"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 28674,
+      "sha256": "584a53cc9e2d04a2ce0f5a926f111ab2772f98bfbf321d2f7c90fad71a43806b",
+      "git_blob": "cbdd60872dd7d3f2a940171c9927c191d0ffcb43"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 54655,
+      "sha256": "fbf14ac470cc8f6ab09c17a9f96b4e4bde0ca5d5633adcc2bbe69aa065b34773",
+      "git_blob": "ef25de8b78e82ec1fb9cfbf7776fc2057cb555e0"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 37021,
+      "sha256": "e1dde2cfbc202916ead4fd7df97973f7cfeef0a01c15a1337340709a894fdcda",
+      "git_blob": "c0161496826643e8cd26d3ce7ed6b7cd617fd858"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 8600,
+      "sha256": "238582e40abc04baf54b5b92bb9f9180a6e63430ce70da3f994d66bd81a5edd3",
+      "git_blob": "ca189d41796b66bfd9c5ff254bc58b4a7502ce3e"
+    }
+  ],
+  "unchanged_physical_jobs": [
+    {
+      "name": "H020-soft-free295-new-scaled-gradient-epoch-from-six-accepted-steps",
+      "script": "contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.json",
+        "--plan-sha256",
+        "d41e02916cea3993bb0a8d4bbf420bdd5ff7f1393e5d965ab5d2ec46e32f17c2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17",
+      "script": "contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.json",
+        "--plan-sha256",
+        "a1caf954dcfdba440a491763d766da5abe2f528d8f1275ef73bad097fdba2f51",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-soft-free-265-resume-current-field-and-five-trials-after-2592-of-4436-tiles",
+      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "--plan-sha256",
+        "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_265_current_field_and_trials.json",
+        "--resume-sha256",
+        "4dc56eba1750f137b80967123cd1d7b3ff70e01f1d4200692c5fde776335287c"
+      ]
+    },
+    {
+      "name": "H080-soft-free-275-resume-current-field-and-five-trials-after-544-of-4436-tiles",
+      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "--plan-sha256",
+        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/results/runs/47991702953/extension-1-read-H080-soft-free-265-and-275-after-the-442-resumed-joint-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+        "--resume-sha256",
+        "ec1e96e7dcbf0e660b6cc0a3ae941e1d700af5f8a73a26cdc08292b093bc5bac"
+      ]
+    }
+  ],
+  "original_source_publication": {
+    "commit": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+    "parent": "1ea87935448025b34c4707268963337b4fc1af5a",
+    "root_tree": "b3691de192e4265045430efa1f60267ddece2187",
+    "current_head": "2f4b5040b9552cb7e2384833d8124a28facf2fc9",
+    "engineering_tree": "b32348d4af7e380af66b37431fd1c79dcc494307",
+    "engineering_bytes": 199022399,
+    "files": 23,
+    "attempts": 1
+  },
+  "accepted_results_reused": true,
+  "science_thresholds_unchanged": true,
+  "large_arrays_committed": false
+}

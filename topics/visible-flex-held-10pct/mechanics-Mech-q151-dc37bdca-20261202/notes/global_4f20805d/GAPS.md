@@ -112,3 +112,8 @@ H2保留六步和原i6的10块，旧组64–76、新组80–92互不覆盖；H8�
 460五个作业均在读取原始artifact15391678210的metadata时经原短退避后HTTP403，source_recovery失败、solver_step=skipped，小回执发布成功；没有新物理步或材料积分。[实际五项执行证据](../../results/source_receipts/actual_460_five_input_recovery_failures_before_numerical_work_4f20805d.json)。日志未包含响应头，不能断定403是哪一类限流或权限错误。当前工作流准备步使用github.token，未更换凭据。
 
 461只给原下载器加遵守实际服务器时间头的等待，原文件SHA、原下载程序与模型均保留。先恢复H6及例行双仓pull；H2/H8新优化阶段和265/275续算等输入恢复成功后再启，不把460的失败准备当作运行过新方向。原448/452/456/457计算继续。
+
+
+## 462：准备障碍已解除，待真实新场
+
+461的H6已实际通过原字段及归档恢复并进入数值步；R146双pull完成，规则未变。462接续460被跳过的H2／H8新方向和265／275两个原作业，脚本、参数与恢复游标不变。[实际恢复及接口核对](../../results/source_receipts/actual_461_input_recovery_and_462_deferred_jobs_4f20805d.json)。尚无这些新运行的受理场，不前移驻定、独立源、应变峰或相邻空间结论。
