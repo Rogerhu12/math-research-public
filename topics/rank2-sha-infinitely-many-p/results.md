@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1421（两个原惯性首矩的完整范数壳、固定权二形式与原留数读取）**。在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。仍待证明无穷p至少一个真实标量非零。[完整证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)。
+
 - **R1420（两原秩二曲线的四个完整旧交换与两个真signed单位）**。在同一原AD乘积上校准2、3处实际SU交换的符号均为负，得到四原tensor精确符号(+,-,+,-)。新增E−1800保持完整2/3/5旧向量与固定代数尺度；两个局部投影成为真signed单位。两单位比的二阶系数为原首导乘积−2a1d1/o，两个零质量投影之和的三阶系数为原楔4(a1d2−a2d1)，没有从单位质量推出这两项非零。[完整证明](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)。
 
 - **R1419（原mixed signed周期的真E75四元数转移与完整有限环面角色）**。由实际两unary splitting构造全B×函数，matched norm与真实中间CM角色消选择；所有好素的degree-one Hecke给真正E75迹，含惯素另一支撑coset。原有限Ω0=θ75/θ25为3的sextic Kummer角色，全部旧处及Haar常数保留，Gross周期精确等于原相反wild配对；base-change因子仍是原E225与E25，未将E75无扭曲秩或别的角色代替原Sha检验。无穷p首导非零仍待证明。[完整证明](results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md)。

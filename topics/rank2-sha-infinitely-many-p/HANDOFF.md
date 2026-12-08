@@ -32,3 +32,9 @@
 ## 执行与恢复
 
 2026-12-08 15:22–15:36 UTC 共享GitHub core限流后已实际读写恢复；积存完整源稿均已补推。15:43原生终端探测仍HTTP 502（15:26独立文本apply_patch亦失败）；继续使用可用完整文本提交与Actions部分克隆实际pull。恢复时须保留13:19尚在本地的R1409准备树，按此前归档的恢复清单合并独有回执，不能将旧整份HANDOFF/log覆盖现远端。私有QUEUE最近15:15实际核验为当前会话进行中，blob cdd94fb8f097efa23c25f54672f499b1ea2d4de5。
+
+### R1421：两个原惯性首矩的完整范数壳、固定权二形式与原留数读取
+
+在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。仍待证明无穷p至少一个真实标量非零。[完整证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)。
+
+实际同步：2026-12-08 15:53:39 UTC，Actions run 48099095212 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **305f6c6308c4c3894d09c4c3783e4468031ff621**；相对前次已读提交，根 README 与本课题 README diff 均为空。
