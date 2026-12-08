@@ -1,6 +1,6 @@
 # The opposite period chart and the tame central values of the original supersingular CM branch
 
-Let \(C=E_{d_0}:y^2=x^3+d_0\) be either \(D=E_{-648}\) or \(R_0=E_{5625}\), with original finite character \(\epsilon_C\), primitive positive rational conductor generator \(f=72\) or \(90\), and oriented real period \(\Omega\) for \(dx/(2y)\). Write \(\phi((b))=\epsilon_C(b)b\), \(K=\mathbf Q(\sqrt{-3})\), and \(N\) for ideal norm. Let \(p\equiv5\bmod6\) be sufficiently large, \(e=p+1\), and \(\pi^e=p\). Fix the same algebraic and \(p\)-adic embeddings for the periods' algebraic normalizations, all old marks and the Teichmüller character. Put \(\xi_p=\mathrm{Teich}(\widehat{\phi/\bar\phi})\); explicitly, at an ideal \((b)\) prime to \(fp\),
+Let \(C=E_{d_0}:y^2=x^3+d_0\) be either \(D=E_{-648}\) or \(R_0=E_{5625}\), with original finite character \(\epsilon_C\), primitive positive rational conductor generator \(f=72\) or \(90\), and the chosen generator \(\Omega\) of its CM period lattice for \(dx/(2y)\). Write \(\phi((b))=\epsilon_C(b)b\), \(K=\mathbf Q(\sqrt{-3})\), and \(N\) for ideal norm. Let \(p\equiv5\bmod6\) be sufficiently large, \(e=p+1\), and \(\pi^e=p\). Fix the same algebraic and \(p\)-adic embeddings for the periods' algebraic normalizations, all old marks and the Teichmüller character. Put \(\xi_p=\mathrm{Teich}(\widehat{\phi/\bar\phi})\); explicitly, at an ideal \((b)\) prime to \(fp\),
 \[
        \xi_p((b))=\epsilon_C(b)^2\operatorname{Teich}(b/\bar b\bmod p).
 \]
