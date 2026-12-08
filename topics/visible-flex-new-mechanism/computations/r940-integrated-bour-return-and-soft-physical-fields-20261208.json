@@ -1,5 +1,5 @@
 {
-  "entry": "entire_intrinsic_density.py",
+  "entry": "entire_target_chart.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -533,16 +533,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_optimize_one_complete_torus_log_density_with_exact_marked_periods_and_area_inside_true_curvature_and_global_physical_spectral_constraints.py",
       "cd0a1ff2cee1550e08ba857f258a6cd9b1dd033a"
     ],
-    "entire_intrinsic_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
-      "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
+    "entire_target_chart.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_design_the_common_torus_metric_in_a_variable_global_conformal_chart_with_a_rigorous_degree_one_diffeomorphism_at_every_accepted_step.py",
+      "f399b1e9eddc3bbc182d43c19fbee09760daa5ef"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Enclose the curvature on the complete new metric and its true positive Gauss-image mass",
+  "subject": "Design a certified degree-one global target chart against every registered local-world phase",
   "additional_previous": [
     [
       16179384245,
