@@ -75,13 +75,20 @@ def main():
     # A global bound 2 on the principal curvatures thus costs at most
     # (2/2) * ell^2 on each of the two tangent geodesics to a net station.
     dmax=d1+2*F(3,125)**2
+    fourth_L=F(0)
+    if 'world_controls' in fourth:
+        allw=fourth['world_controls'];q=marks.jets.stage(fourth,'field_',allw[:,:-6],2)
+        c=list(map(marks.jets.exact,allw[0,-6:]))
+        A=max(abs(c[0])+abs(c[3])+abs(c[4]),abs(c[1])+abs(c[3])+abs(c[5]),abs(c[2])+abs(c[4])+abs(c[5]))
+        fourth_L=q[0][0]+A
     out=dict(stage=3+int('world_controls' in fourth),visited=cells,complete=not unresolved,
+             embedded_initial_certified=bool(fourth_L<1),initial_fourth_world_derivative_upper=str(fourth_L),
              leaves=leaves,unresolved=unresolved,maxdepth=depth,intermediate_point_retries=cfail,
              compared_spatial_tree_nodes=ncalls,tested_point_pairs=tested,net_diameter=[str(d0),str(d1)],
              global_curvature_upper=2 if not unresolved else None,cover_radius='3/125',
              diameter_upper=str(dmax) if not unresolved else None,passes_9_54=not unresolved and dmax<F(477,50))
-    Path('entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json').write_text(json.dumps(out,indent=2))
     if not unresolved:out['centered_marks_on_same_D0']=marked.run(fourth,dmax)['both_proved']
+    Path('entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json').write_text(json.dumps(out,indent=2))
     print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
 
 

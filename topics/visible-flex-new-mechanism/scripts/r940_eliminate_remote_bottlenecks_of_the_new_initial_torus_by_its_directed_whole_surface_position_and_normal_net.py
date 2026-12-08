@@ -26,11 +26,12 @@ def main():
     kept=np.fromfile('retained-opposite-critical-foot-pairs.bin',dtype='<i4').reshape(-1,2)
     if len(kept)!=survivors:raise ValueError('incomplete leaf pair table')
     np.savez_compressed('retained-oppositely-oriented-normal-foot-pairs.npz',ids=kept)
-    reach=min(Fraction(dmin,2*Q),Fraction(1,B)) if full else None
-    out=dict(stage=old['stage'],whole_material_cover=bool(full),station_count=len(sites),
+    embedded=bool(old['embedded_initial_certified'])
+    reach=min(Fraction(dmin,2*Q),Fraction(1,B)) if full and embedded else None
+    out=dict(stage=old['stage'],whole_material_cover=bool(full),embedded_initial_certified=embedded,station_count=len(sites),
              remaining_material_cells=remaining,cutoff_radius=str(Fraction(cutoff,2*Q)),
              remote_critical_radius_lower=str(Fraction(dmin,2*Q)) if full else None,
-             reach_lower_using_the_actual_coarse_focal_bound=str(reach) if full else None,
+             reach_lower_using_the_actual_coarse_focal_bound=str(reach) if reach is not None else None,
              compared_tree_nodes=visited,eliminated_squared_chord=sep,
              eliminated_oriented_pair=norm,eliminated_tangencies=tang,remaining_station_pairs=survivors,
              spatial_time='initial only')
