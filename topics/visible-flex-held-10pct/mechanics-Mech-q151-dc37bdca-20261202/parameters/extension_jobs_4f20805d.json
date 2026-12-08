@@ -1,5 +1,48 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 495,
-  "jobs": []
+  "batch": 496,
+  "jobs": [
+    {
+      "name": "receive-H080-sync90-657-original-493-readback-and-physical-stop",
+      "script": "receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.json",
+        "--plan-sha256",
+        "e3b36a13a53c86a3a5d5994577644923a080c400e025a00c72bdf348551666da",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H020-free295-480-current-epoch-and-paired-work",
+      "script": "read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d.json",
+        "--plan-sha256",
+        "8f7f642935090877da2e5b92c7a172fa020c71fead8eb3bce2e77f420248695f",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free265-five-proposals-and-true-material-work-after-480",
+      "script": "read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.json",
+        "--plan-sha256",
+        "e98830fd675c705c6c93311afeb80756f8cda3a80d5ed3bb736e0a6ea66e5252",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
 }

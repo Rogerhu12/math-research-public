@@ -1,0 +1,136 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 496,
+  "previous_increment": {
+    "ref": "be51747c792aed1d9aa0dbb2ee0753a20fea2dfd",
+    "path": "notes/batch495_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 10756,
+    "sha256": "35b119347dbdda923cefe3dfc21418e95c0345485f8fa2efdbf5f5340363fb31",
+    "git_blob": "abca6c77790ee3450dde1ff524b16868c952155e"
+  },
+  "receipt": {
+    "path": "results/source_receipts/two_original_480_readers_and_saved_493_small_outputs_496_4f20805d.json",
+    "bytes": 15382,
+    "sha256": "27e969ff81f2866681b61757820bef8da131c289a56c64b6105fb285c83092eb",
+    "git_blob": "c7898573f2d556a3dc0ea0beb90796f7a6c9476e"
+  },
+  "science_files": [
+    {
+      "path": "scripts/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.py",
+      "bytes": 6945,
+      "sha256": "634ee8b383009c52369da4c4e82d566c3fcf3067343623dd73567fe27cec3b51",
+      "git_blob": "64d599fdf5af1578aa4c24e1c006632f9a3a2d38",
+      "ref": "9279b72ee4673c79504767181f9a5f22d33e06c7"
+    },
+    {
+      "path": "parameters/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.json",
+      "bytes": 1588,
+      "sha256": "e3b36a13a53c86a3a5d5994577644923a080c400e025a00c72bdf348551666da",
+      "git_blob": "1ad073b2163a0599d48b54ab040a7580fa4baf95",
+      "ref": "9279b72ee4673c79504767181f9a5f22d33e06c7"
+    },
+    {
+      "path": "parameters/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d_job.json",
+      "bytes": 489,
+      "sha256": "20512ed193f942533f7b44fc6537833dcbd96ed625bffd92d336b609c3658489",
+      "git_blob": "79b4fa020e51f2e09ebeb17088722a9cf9f89159",
+      "ref": "9279b72ee4673c79504767181f9a5f22d33e06c7"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d.json",
+      "bytes": 1632,
+      "sha256": "8f7f642935090877da2e5b92c7a172fa020c71fead8eb3bce2e77f420248695f",
+      "git_blob": "caf46748664dcae0e597813db8592ddc207460c5",
+      "ref": "e4910d290cbaa7b8c80eca5d8bf763f6cae86899"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d_job.json",
+      "bytes": 465,
+      "sha256": "9bcc640ca3b22af38365e6e337462036d2e163c74ddb50ab35f1b719c75df3bd",
+      "git_blob": "acc8bf81833954fe26261efb37844f0e7f89d6d3",
+      "ref": "e4910d290cbaa7b8c80eca5d8bf763f6cae86899"
+    },
+    {
+      "path": "parameters/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.json",
+      "bytes": 1688,
+      "sha256": "e98830fd675c705c6c93311afeb80756f8cda3a80d5ed3bb736e0a6ea66e5252",
+      "git_blob": "dcdf0a14a24efe9a7675754e89ff414d2d9c8479",
+      "ref": "fffd2ff1b6a1e939b886e3bb4158e262ad0da2ee"
+    },
+    {
+      "path": "parameters/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d_job.json",
+      "bytes": 484,
+      "sha256": "5d7c2379b50b1170ecbf4d724f0a696ab96b4ec5c7b7aac1bb95ad4a0899ae80",
+      "git_blob": "0c23c09928db38b64040bfefdc064fc6136d5484",
+      "ref": "fffd2ff1b6a1e939b886e3bb4158e262ad0da2ee"
+    }
+  ],
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99989,
+      "sha256": "0aca885043e413c7dca58ac706a55eadbb3eaddb8aaa0ed6c8e88f782b7a8d8d",
+      "git_blob": "b86b5d3533772b2fe60ff89d0baefc9c0170cf94"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 32938,
+      "sha256": "4113bef7d243bfe1e0c8f884ca1578db44411ecaad18384a387a6af4fda6b615",
+      "git_blob": "fedad728bdf2a338a05571ddc9d7dc2e7f182ee3"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 38595,
+      "sha256": "029189d23cc84513d93e701aac7df480d1a37443dd9bbc9621a6b7207fec0a6e",
+      "git_blob": "f8570097c487e94f07c016de23f0889d2dc119aa"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 4159,
+      "sha256": "71d88765934d79619e549c60b01f1ea7e256eb7663f6c4c103fa83331cb3e68a",
+      "git_blob": "cccc34e2ecea3adcf96df358e631763db32ae167"
+    }
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1688,
+    "sha256": "79658fdbc824637b9d2d8a0ad856320b94886e98a631b4d5b021ae958de0c442",
+    "git_blob": "ad2e31f992e1a52c5d89f39c38f75d87d3a7ae1d"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147682661459,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:56:59.396666+00:00",
+    "private_completed_utc": "2026-12-08T17:57:07.297217+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:56:59.396Z",
+    "source": {
+      "ref": "5d07483f7886b59670c333accbb10be3c69424e2",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-8-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "f2639d4bccecb6e08936ccffc23cdd0ad6ec128ed2b39db7903a11346c8fb127"
+    },
+    "next_request_target_job_id": 147682661459,
+    "next_request_utc": "2026-12-08T18:36:00Z"
+  },
+  "baseline": {
+    "commit": "be51747c792aed1d9aa0dbb2ee0753a20fea2dfd",
+    "engineering_tree": "eb04f694267979be12a49f0d368092e1b3db8aeb",
+    "engineering_bytes": 199611042,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "new_execution": null,
+  "next_native_retry_utc": "2026-12-08T18:32:00Z",
+  "root_physical_window_utc": "2026-12-08T18:15:00Z",
+  "remaining": "Three read-only receipt jobs; then continue original numerical gates from actual preserved fields. No new convergence claim."
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "q151-h080-free265-donor-proposal-readback-v1",
+  "entry": [
+    "scripts/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+    "9acb0ede57ec3bb2ed412834ae201712d36dd27280171c5d67916252d6ca50ae"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+    "700c8a46809a13a58d958be35681ee9bac552c6733607d4699ba9278d83e3b84"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+    "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d_job.json",
+    "762deed842cd96b4393ef3a8d712899a2bbbc036785ab9e99607e0b0b038f3bf"
+  ],
+  "archive": {
+    "run_id": 48069944256,
+    "job_id": 147489896573,
+    "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+    "archive_id": 16196884136,
+    "archive_name": "q151-extension-48069944256-1-H080-soft-free265-use-five-donor-proposals-with-current-gradient",
+    "archive_bytes": 562741,
+    "archive_sha256": "b4d8f74fe1fbdc4eac243add1ddaa9b34fb1c4bdd62873253a2781cd3329594a"
+  },
+  "expected_execution": [
+    48069944256,
+    147489896573,
+    "886bf8f82d18d29c89db07b7e0642c7eb39d2c03"
+  ],
+  "solver_step": "failure",
+  "original_manifest": [
+    "results/runs/48069944256/extension-1-H080-soft-free265-use-five-donor-proposals-with-current-gradient/run.json",
+    "befc05b085393ff8badcd0df44ac4be10012809c51038738688f36c8792f5bb6"
+  ]
+}

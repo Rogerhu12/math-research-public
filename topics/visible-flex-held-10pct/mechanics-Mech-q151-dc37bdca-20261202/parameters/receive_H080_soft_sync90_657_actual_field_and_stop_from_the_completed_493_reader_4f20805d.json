@@ -1,0 +1,36 @@
+{
+  "schema": "q151-receive-completed-493-membrane-reader-v1",
+  "entry": [
+    "scripts/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.py",
+    "634ee8b383009c52369da4c4e82d566c3fcf3067343623dd73567fe27cec3b51"
+  ],
+  "reader": [
+    "scripts/read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+    "e3229e5ead5c8fbe7ee3364bdf0ec98ecf294f687726f680265a2e21d53cb875"
+  ],
+  "reader_plan": [
+    "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
+    "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe"
+  ],
+  "reader_job": [
+    "parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d_job.json",
+    "c75c8e6841028c22b843e028a6317d363485d7163cb75ed2906f1537265aa616"
+  ],
+  "archive": {
+    "run_id": 48122609983,
+    "job_id": 147677108547,
+    "source_commit": "4928081359a8f2fca81a9cab98c0de85839d1580",
+    "archive_id": 16196717077,
+    "archive_name": "q151-extension-48122609983-1-read-H080-soft-sync90-657-accepted-field-and-retained-material-after-489",
+    "archive_bytes": 53299,
+    "archive_sha256": "704b0ec2fa150aa59e69eb3dc2b344c37171eb2bb789c4c64d28a20ec028d8c7"
+  },
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "archive_helper": [
+    "../scripts/resume_a1252693/recover_artifacts.py",
+    "e00dc492192dabf4816ccf776523b4083595dd2ea5a4be23c0a6b98368eaf51a"
+  ]
+}

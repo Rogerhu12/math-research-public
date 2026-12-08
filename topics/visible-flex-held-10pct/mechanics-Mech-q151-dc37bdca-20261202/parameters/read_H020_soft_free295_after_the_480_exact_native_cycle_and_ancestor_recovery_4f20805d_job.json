@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-480-current-epoch-and-paired-work",
+  "script": "read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d.json",
+    "--plan-sha256",
+    "8f7f642935090877da2e5b92c7a172fa020c71fead8eb3bce2e77f420248695f",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

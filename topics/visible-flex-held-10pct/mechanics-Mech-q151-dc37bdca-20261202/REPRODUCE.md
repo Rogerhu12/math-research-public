@@ -247,3 +247,9 @@ free50新参数4346 B/75fec5a3…保原frame、初始/17步来源和原optimizer
 657的`contact_H080_soft_sync90_657_continue_with_measured_direction_model_quality_4f20805d.json`保持原c088内计划，实际后继恢复通过CLI绑定；新恢复来源与原内层工作分开。原657已存i11没有新模型字段，仍按原策略完成。新方向写入652×652未移位矩阵的标量Bq/矩阵hash/shape及δ/g身份，P=−α(g·δ)−α²Bq/2；只有正且有限预测才形成质量比。纯读核已记录的模型来源与受理后真实next_radius，不声称独立重算未保存完整矩阵。均无新物理job。
 
 native新增selector仅换worker，其余原注册逐值相等；表SHA联动至helper的唯一REQUEST常量，既有两个input hook保持。H6旧cycle的小索引指固定3db67fea…的483111 B/blob88f377cf…原件，原c23ee3…run登记同SHA且failure。第一Step6在既有四件恢复后调用`restore_original_H060_fixed_free_native_cycle_location_4f20805d.py`，准确恢复worktree原文、复核三签、index逐字不变后让原TAR与消费者继续；rules仍提前返回。该容量更改不改变旧数值。
+
+## 496：只接真实归档，不重复已完成的读数
+
+H2使用`read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d_job.json`，计划1632 B/8f7f6429…、job465 B/9bcc640c…；原9879接收器与480 source完全保持，只填实际ZIP/失败Step7，original_manifest=null。265使用`read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d_job.json`，计划1688 B/e98830fd…、job484 B/5d7c2379…；实际8794原manifest路径及SHA完整给出，原9acb纯读继续核两个不同epoch。
+
+`receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d_job.json`的计划1588 B/e3b36a13…、job489 B/20512ed1…绑定真正493纯档，receiver6945 B/634ee8b3…只调原签名下载器。在CI核job/head/reader/args和7/10/11success、12failure，再核完整53299 B ZIP，直接复制原actual/restore。原页在归档中逐件核签，索引明确页身份；恢复对象本身保原物理档和完整工作摘要。STOP仅在与原成员三签相同后另发，否则嵌入原actual保留。没有重新解析数值数组或执行原pure；下次物理续算用接回的真实恢复对象。

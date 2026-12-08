@@ -191,3 +191,13 @@ native表14647 B/ba1e2ba6…新增两row，仅各自复制原free50/657注册再
 原H6 fixed/free L2 cycle483111 B/5eecc8a5…留在固定494，原小run3460 B/f4f8fdaa…明确solver_step=failure。四件位置/恢复链净回收476450 B；恢复器仅签名常量/事件替换，第一Step6只添两行，worktree原文三签与index原检查保留。没有把旧部分周期标成完成或收敛。[源码、原件和核对](results/source_receipts/future_measured_direction_policies_and_original_cycle_location_495_4f20805d.json)。
 
 R8实际公开/私有pull分别17:56:59.396666/17:57:07.297217 UTC，三README未变；固定5d07483f…rules1548 B/f2639d4b…。下一18:36独立job147682661459，公开期限18:56:59.396。18:02:11终端仍不可用，18:32重试，Actions照常。
+
+## 496：480两原实档与493已完成小结果
+
+480实际H2/265 Step7分别18:03:07/18:03:10结束；H2 10/11成功、12失败，265 10–12成功。正式H2 ZIP16196462479/2171570/cf13cc1d…、265 ZIP16196884136/562741/b4d8f74f…已登记。此批沿原9879/886919…与17083/9acb0ede…pure分别核实际场/原epoch/材料工作；H2 original_manifest仍null，不制造run.json。H2具体STOP与新步数尚未读，不按failure猜超时。
+
+265 fixed b5dc8696…原run8794/befc05b0…及STOP6195/5f7bcb36…已全文核。真实栈是原search→shells→StreamedShell.evaluate→time guard。原progress11325/29e3f1e7…报current e25802f7…/9a40e0ce…、r1.7523111633041848未驻；这里只记录原指针，仍须本次pure独立核NPZ、donor与当前epoch、决定和共享游标，不能以该指针完成门或改写峰值。
+
+493原657 pure已7/10/11成功而12失败，正式53299 B纯档704b0ec2…保存。新6945 B/634ee8b3…小搬运只核真实493 job/脚本/计划/全ZIP，原actual与restore逐字复制；各原小页在纯档核签并入索引。若嵌入STOP不能还原同字节同SHA，只保原actual内STOP及其原签，不另造原件。没有重跑pure、积分或平衡；489早停原因和新场待读。[三项接收出处](results/source_receipts/two_original_480_readers_and_saved_493_small_outputs_496_4f20805d.json)。
+
+495已推be51747c…，实际B199611042，首GraphQL服务错误后freshhead非强制重试成功。新方向代码仍未绑定物理，当前491/490/494/484原计算不中断；REPORT保持99989 B，原七门+265/275和全部已受结果保持。

@@ -1,0 +1,14 @@
+{
+  "name": "receive-H080-sync90-657-original-493-readback-and-physical-stop",
+  "script": "receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d.json",
+    "--plan-sha256",
+    "e3b36a13a53c86a3a5d5994577644923a080c400e025a00c72bdf348551666da",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

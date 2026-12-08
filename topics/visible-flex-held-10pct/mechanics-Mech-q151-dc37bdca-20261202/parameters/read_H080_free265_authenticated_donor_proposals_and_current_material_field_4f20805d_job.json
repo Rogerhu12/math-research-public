@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free265-five-proposals-and-true-material-work-after-480",
+  "script": "read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.json",
+    "--plan-sha256",
+    "e98830fd675c705c6c93311afeb80756f8cda3a80d5ed3bb736e0a6ea66e5252",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

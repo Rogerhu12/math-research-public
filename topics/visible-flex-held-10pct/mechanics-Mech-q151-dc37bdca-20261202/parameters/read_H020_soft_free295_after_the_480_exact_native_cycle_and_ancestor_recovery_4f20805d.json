@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H020-signed-cycle-and-ancestor-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "8869199ad8fd14fdf896a83e9408dd007f76678dc223a14cd8cb610c674b1b5c"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.json",
+    "90ce690aead36b047554b4fb35be1b3d16814ee688a2f0bf045da52501c68947"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d_job.json",
+    "2104634e6fccaebe72764e7df7f56f401b8b46dd64e9bbee44109ff4852573c5"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": [
+    48069944256,
+    147489896638,
+    "886bf8f82d18d29c89db07b7e0642c7eb39d2c03"
+  ],
+  "archive": {
+    "run_id": 48069944256,
+    "job_id": 147489896638,
+    "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+    "archive_id": 16196462479,
+    "archive_name": "q151-extension-48069944256-1-H020-soft-free295-seven-steps-1282-tiles-with-exact-native-cycle",
+    "archive_bytes": 2171570,
+    "archive_sha256": "cf13cc1d9665a37b406483da5102d454b8cc476000edc98200a8bf93495e6803"
+  },
+  "solver_step": "failure",
+  "original_manifest": null
+}
