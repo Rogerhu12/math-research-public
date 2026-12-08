@@ -6,7 +6,7 @@ import spline,directed_hodge,quarticproof,pairs
 BODY=r'''
 struct Tile {array<P,5> time;};
 vector<Tile> all;
-long long localok,boxok,pending,nodes,fines;double worldbound;
+long long localok,boxok,unresolved_hits,nodes,fines;double worldbound;
 SpatialBounds enclosure(const Tile&p){
     auto g=spatial(p.time[0],p.time[0]);for(int k=1;k<5;k++)g=together(g,spatial(p.time[k],p.time[k]));return g;
 }
@@ -19,15 +19,15 @@ void cut(const Tile&a,Tile&l,Tile&h,int axis){
         for(int k=0;k<5;k++){l.time[k][i][j]=v[0];h.time[4-k][i][j]=v[4-k];
             for(int q=0;q<4-k;q++)v[q]=scalev(.5,addv(v[q],v[q+1]));}}
 }
-double extent(V v){double x=0;for(I a:v)x=max(x,mag(a));return x;}
+double component_width(V v){double x=0;for(I a:v)x=max(x,mag(a));return x;}
 double clocksize(const Tile&p){double v=0;for(int k=0;k<4;k++)for(int a:{0,2,5})for(int b:{0,2,5})
- v=max(v,extent(subv(p.time[k][a][b],p.time[k+1][a][b]))*4);return v;}
+ v=max(v,component_width(subv(p.time[k][a][b],p.time[k+1][a][b]))*4);return v;}
 ofstream leftover;
 void fine2(const Tile&a,const Tile&b,int s,int i,int j,int depth,const string&loc,int&visits){
     fines++;visits++;auto x=enclosure(a),y=enclosure(b);
     if(apart(x,y)){boxok++;return;}
-    if(depth>=17||visits>600){pending++;leftover<<s<<" "<<i<<" "<<j<<" "<<depth<<" "<<loc<<"\n";return;}
-    double d[5]={extent(x.u),extent(x.v),extent(y.u),extent(y.v),max(clocksize(a),clocksize(b))};
+    if(depth>=17||visits>600){unresolved_hits++;leftover<<s<<" "<<i<<" "<<j<<" "<<depth<<" "<<loc<<"\n";return;}
+    double d[5]={component_width(x.u),component_width(x.v),component_width(y.u),component_width(y.v),max(clocksize(a),clocksize(b))};
     int axis=max_element(d,d+5)-d;Tile l,h,m,q;
     if(axis==4){cut(a,l,h,2);cut(b,m,q,2);fine2(l,m,s,i,j,depth+1,loc+"8",visits);fine2(h,q,s,i,j,depth+1,loc+"9",visits);}
     else if(axis<2){cut(a,l,h,axis);fine2(l,b,s,i,j,depth+1,loc+char(48+2*axis),visits);fine2(h,b,s,i,j,depth+1,loc+char(49+2*axis),visits);}
@@ -47,7 +47,7 @@ int exec_all(int lo,int hi){
     vector<P>x,y;int j,i1,i2;double z;while(in>>j>>i1>>i2){
        for(int i=0;i<3;i++)in>>z;for(auto&q:L)for(auto &r:q)for(auto&v:r){in>>z;v=I(z);}if(!in)throw 76;
        if(j<lo||j>=hi)continue;if(x.empty())x=loadphase(j);y=loadphase(j+1);bern();
-       tiles.resize(n*m);all.resize(n*m);hier.clear();worldbound=0;localok=boxok=pending=nodes=fines=0;
+       tiles.resize(n*m);all.resize(n*m);hier.clear();worldbound=0;localok=boxok=unresolved_hits=nodes=fines=0;
        for(int i=0;i<n*m;i++){
           for(int u=0;u<6;u++)for(int v=0;v<6;v++){
              V X=x[i][u][v],d=subv(y[i][u][v],X);
@@ -56,8 +56,8 @@ int exec_all(int lo,int hi){
           tiles[i]=enclosure(all[i]);worldbound=max(worldbound,root(I(length_sq(tiles[i].x).h)).h);
        }
        window_table();hierarchy(0,0,n,m);walk(0,0,j);
-       out<<j<<" "<<nodes<<" "<<boxok<<" "<<localok<<" "<<fines<<" "<<pending<<" "<<worldbound<<"\n";out.flush();
-       cout<<"complete actual quartic injectivity "<<j<<" "<<nodes<<" local "<<localok<<" unresolved "<<pending<<endl;x.swap(y);
+       out<<j<<" "<<nodes<<" "<<boxok<<" "<<localok<<" "<<fines<<" "<<unresolved_hits<<" "<<worldbound<<"\n";out.flush();
+       cout<<"complete actual quartic injectivity "<<j<<" "<<nodes<<" local "<<localok<<" unresolved "<<unresolved_hits<<endl;x.swap(y);
     }return 0;
 }
 int main(int argc,char**argv){try{return exec_all(stoi(argv[1]),stoi(argv[2]));}catch(int e){cerr<<"closed quartic world box failure "<<e<<endl;return e;}}
