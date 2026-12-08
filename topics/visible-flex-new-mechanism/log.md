@@ -428,3 +428,5 @@
 - [裁时整环面的确切有理实现](results/R940-an-exact-cropped-periodic-biquintic-torus-has-two-certified-terminal-displacements-and-a-fixed-material-metric-obstruction.md)48034775267及48035703433全幅有向，整初控制凸包1228800站，宏余≥.0349990；同材0/22整数谱给出进一步真实形变的必要量。
 
 - [C组双周期共架](results/R940-integrating-a-fixed-material-orthonormal-coframe-on-the-complete-torus-requires-its-curl-and-both-periods.md)48033941619/J147366150124接受4步，保持原两标轨，细65时D0与焦半径仍冲突，待独立物理修复及共架旋转。
+
+- 2026-12-08 10:09:11 UTC root：按根§15撤本轮41/87KB可重算全JSON回执，notes保全部结论/脚本/参数/run/artifact/SHA，原工件无删且无历史改写；统一本轮公式为$记法，纯材料后继48035783889只等真实上游。
