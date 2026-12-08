@@ -248,3 +248,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 **R2118补充：五个同CM域的全部二次幂层与奇类数**（已证明）：[完整证明](results/R2118-dyadic-lifts-and-odd-class-numbers-for-the-five-CM-fields.md)。对d=11,19,43,67,163的原同一E[2P]≅A[2P]余支，若每个真极点阶被2^b整除，则同一E[2^bP]≅A[2^bP]。固定S₃二挠分裂域W的普通类数为奇数；原2处有完整晶体格比较，逐层首差在M₂中为边界。Rouse–Zureick-Brown的Xns⁺(16)两非CM点pole阶16排b≥4（含整J），故剩余最浅v₂仅1/2/3。五个CM模型、三次域整基和全Minkowski范围的范数已精确认证；M支与一般大D/U仍留。
 核验：根逐字读原五域源，整基、Minkowski全部小素范数、Chevalley单位指数、2处晶体格和逐层首差均独立核；16层原始点表已核。
 实际pull回执：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-one-CM-curve-at-every-pole-depth-outside-two-and-three.md完整证明及五表同步。
+已证U=R=1的原全族（一次二扭在6外半稳定）每个真p>37满足h_p=min_q v_p(−v_qJ)，并由同一14类有理CM曲线实现全部M0；5/7/11真迹锁定I/M/−2且有限j余类仅29/385；完整256/2304谱与9/62数域核验给平方分母同2M0于M、立方同3M0于I，六次幂分母全排。任意极点支撑/高度/深度均允许，未推广到任意U/R。
+核验：根完整审原25350字符及新增256/2304全部谱、5/7/11真迹、9 cubic/62 quartic符号；JR1999§1.2与2014分类原页直接核验，明确既有GP证书而不声称新执行。
+实际pull回执：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。

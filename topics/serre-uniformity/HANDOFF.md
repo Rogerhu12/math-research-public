@@ -52,3 +52,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：semistable6
+
+**R2118-one-CM-curve-at-every-pole-depth-outside-two-and-three**（已证明）：[完整证明](results/R2118-one-CM-curve-at-every-pole-depth-outside-two-and-three.md)。已证U=R=1的原全族（一次二扭在6外半稳定）每个真p>37满足h_p=min_q v_p(−v_qJ)，并由同一14类有理CM曲线实现全部M0；5/7/11真迹锁定I/M/−2且有限j余类仅29/385；完整256/2304谱与9/62数域核验给平方分母同2M0于M、立方同3M0于I，六次幂分母全排。任意极点支撑/高度/深度均允许，未推广到任意U/R。
+
+核验：根完整审原25350字符及新增256/2304全部谱、5/7/11真迹、9 cubic/62 quartic符号；JR1999§1.2与2014分类原页直接核验，明确既有GP证书而不声称新执行。
+
+
+本次推前实际同步：run47995037155/job147247261229 actual git pull --rebase：公2026-12-08T05:58:24Z已读04de28840e4bcd82c4d6e3c3c5ec880177f53acb，私2026-12-08T05:58:28Z已读09b52a8725f8638d894968ba473b7520dbbc8f42；根/题/私根三README原blob无变，root已核实际回执与空差异。
