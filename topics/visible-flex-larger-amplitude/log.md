@@ -267,3 +267,5 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 - 同轮：实际pull读59531ed8e10477258eb23f245597acff38a0977b，三规则未变；旧完成行政说明只收束重复表格/恢复叙述并保全科学段落，固定全文在d7d40d；新增.github/workflows/larger-6b811939-current-rules.yml以独立执行只读pull，避免连带重跑已完成审计。
 
 - 2026-12-08 R1453: proved the isolated-K-level/nonconstant-|H| image criterion, any genus; R1421 hard-pole extensions need no complementary symmetry. Complete proof and updated four gaps/HANDOFF pushed; no whole-g completion claimed.
+
+- 2026-12-08 UTC / Astra-larger-6b811939-20261207: added .github/workflows/larger-6b811939-ret63-identities.yml for exact administrative-row restoration and full source-consumer audit; scientific fields stay literal.
