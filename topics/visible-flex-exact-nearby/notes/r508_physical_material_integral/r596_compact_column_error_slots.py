@@ -27,7 +27,7 @@ def run(root):
     l,r=edges[:-1],edges[1:]
     fp,pp=shape.models(l,r)
     e0,e1=[np.asarray(v.e[:,0,0]) for v in (fp,pp)]
-    d0,d1=[(np.sum(abs(v.c[:,:,0,0]),axis=0)+e)*(1+2e-13)+1e-143 for v,e in ((fp,e0),(pp,e1))]
+    d0,d1=[(np.sum(abs(np.stack(v.c)[:,:,0,0]),axis=0)+e)*(1+2e-13)+1e-143 for v,e in ((fp,e0),(pp,e1))]
     ix=np.searchsorted(nodes,l,'right')-1-first;bi=np.searchsorted(starts,l,'right')-1
     length=(r-l)*(1+3e-14)
     j=np.arange(355);plus=j[:,None]+i;minus=abs(j[:,None]-i);sg=np.sign(i-j[:,None])
