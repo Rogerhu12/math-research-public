@@ -19,3 +19,9 @@
 Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化，原伴随泛函的自配对为单位。精确导子上的权 p+3 整块恰为 Θ(φ_D′^(p+2)) 一线且无 p 同余分母；保留全部旧项的真实权一乘积投影读回同一 M₁，投影跨素数为单位仍待证明。[完整证明](results/R1364-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md)。
 
 实际同步：2026-12-08 05:00:38 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0cc372bab99c0dea5400cc87e4b8b2febc20ef0e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1365：高斯原有限单位在两处给四个代数线性独立的对数
+
+在同一嵌入与共同射线域中保留外部字符系数，四个真实全局单位处于互异字符分量；Brumer 定理及全部代数局部归一给四读数线性独立。由此排除两处读数的非零代数倍数关系，不推二次行列式或 E 的估值上界。[完整证明](results/R1365-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md)。
+
+实际同步：2026-12-08 05:00:41 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **60c5f1df22c910e92d77558b5590db4867d500cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
