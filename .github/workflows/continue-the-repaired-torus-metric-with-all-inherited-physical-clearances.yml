@@ -1,0 +1,50 @@
+name: Continue the repaired torus metric with the measured upper and lower rolling clearances
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/continue-the-repaired-torus-metric-with-all-inherited-physical-clearances.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  constrained_metric:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_sixteenth_torus_by_geometry_alone_and_locate_true_two_foot_rolling_radii.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_geometry_repaired_torus_in_true_midwall_world_fields_with_both_rolling_radii_held_strictly_above_the_target.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-geometry-only-repaired-sixteenth-torus
+          run-id: 47982778606
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-geometric-repair
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_continue_the_geometry_repaired_torus_in_true_midwall_world_fields_with_both_rolling_radii_held_strictly_above_the_target.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/repaired-whole-torus-strict-localized-world-metric-steps.json
+            topics/visible-flex-new-mechanism/repaired-whole-torus-after-strict-localized-world-fields.npz
