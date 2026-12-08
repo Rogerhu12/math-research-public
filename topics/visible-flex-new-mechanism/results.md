@@ -380,3 +380,4 @@
 - [短非平环面大折的真体积、材幅和厚度失败](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md) 7a226612。
 - [鞍体双足法代价与局部互容](<results/R940-two-foot-normal-cost-and-compatibility-confine-the-true-saddle-closing-to-a-small-part-of-the-last-spatial-region.md>) 8d75dfd1。
 - [9,010条真实圆角翼段与全域剩余体积](<results/R940-real-toroidal-contact-wings-supply-new-interior-segments-for-the-full-diameter-preserving-saddle-closing.md>) 311e7e77。
+- [整条鞍角与圆角双接触曲线及真实外层方向](<results/R940-a-whole-contact-curve-meets-the-true-moving-saddle-corner-and-the-rounded-receiver-with-every-radial-segment-admissible.md>) beabd751。
