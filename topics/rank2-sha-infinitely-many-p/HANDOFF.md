@@ -33,3 +33,11 @@
 用δ整坐标的单符Hurwitz格、真实左右toric投影及四个单位陪集，证明一个固定原旧系数与单坐标共轭之和非零。两次K射线类选素后，任意有限组惯素精确偶深均有原半乘积在外层split素处估值18D*≠0，继而给无穷乘法独立及指定p次幂独立的原值。补齐有限乘积非挠，保留c(M)可能为零及全深极限估值尚未控制的边界。[完整证明](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md)。
 
 实际同步：2026-12-08 20:48:10 UTC，Actions run 48157850506 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1ba1f731bd3e7d2dce1b30c1c20070f75866c3b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 最近完整审计与继续工作
+
+R1439、R1440、R1441、R1442的正式提交依次为1c96b646383698c7e02fcc4e8cb61dd9d179c896、5e05f58f56f109b2de487df1fc5a8be02beaae1f、c1ba1f731bd3e7d2dce1b30c1c20070f75866c3b、b1040ba8745be745718663a62545a6f36fae148a。根已逐字读四份immutable完整源及run48157850506/job147802014073完整日志；各源有独立全文复核，每条正式证明实际pull后单独正常push成功，四次README差异均为空。
+
+20:14:54至20:26:52 API限流期间未冒报同步；20:39:17恢复后先补交完整HANDOFF，再依次补交冻结源。原生终端20:50:57仍502，继续退避。最近真正pull为20:48:10 UTC，已读c1ba1f731bd3e7d2dce1b30c1c20070f75866c3b；下一小时截止21:48:10 UTC。open旧全文已归档至notes/2026-12-08-open-through-r1438-359d60c1f8ef.md，当前open更新提交afb66686ce10f087f709a05689b7aacf87f1b90b，29385字节；GAPS更新f9363c28cfb66c73d458686e9b3b1c684d39997b。私有QUEUE仍为本会话进行中。
+
+audit新完成12542字节的Frei–Tinková素数线性形式补证，SHA256 1f670913abdad1514fc620b0bd5042a1d28e8d4d006b7638395ee018d10ae982：原混合样本可有非零Hecke因子及任意多个独立外层split除子，原既约分母在这些活跃样本上超过任给固定幂。根与lit已全文核证并读Cor1.6及其四条件，待单源推送和正式登记；这不控制纯对角的研究素数估值。global正把所有混合壳编码进固定有理系数级数及真实Dwork差，逐项保留与原导数的整性等价并检验复解析结构。lit继续固定辅助惯素的真实高导频带比较，保全高频尾与原一阶极限，不以已有秩零旁值收尾。
