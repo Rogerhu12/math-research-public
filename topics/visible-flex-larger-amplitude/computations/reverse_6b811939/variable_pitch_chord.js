@@ -1,0 +1,17 @@
+'use strict';
+const sc=(v,k)=>v.map(x=>x*k),add=(a,b,k=1)=>a.map((x,i)=>x+k*b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),minus=(a,b)=>add(a,b,-1);
+function radial(r,S,T,eta,sg=-1){const L=T-S,A=2*eta+L,B=eta*(eta+L),R=r*r;if(!(L>0&&eta>0&&R>eta+L))throw Error('outside radial branch');const disc=Math.sqrt((R-eta)*(R-eta-L)),kp=A-2*B/R+2*Math.sqrt(B)*disc/R,K2=sg<0?L*L/kp:kp,k=Math.sqrt(K2),
+ kr=2*B*k/(r**3*(K2-A+2*B/R)),gp=(K2-A)/(2*Math.sqrt(B)),gpp=k*kr/Math.sqrt(B),K=kr/(r*k**3);return{r,k,kr,gp,gpp,K,A,B,L,eta,S,T};}
+function integral(f,x,y,n=24){if(x===y)return 0;let s=f(x)+f(y);for(let i=1;i<n;i++)s+=(i%2?4:2)*f(x+(y-x)*i/n);return (y-x)*s/(3*n);}
+function make(S,T,eta,base,sg=-1,G0=undefined){const l=radial(base,S,T,eta,sg);if(G0===undefined)G0=base*l.gp;
+function angles(r,t){const u=eta+t-S,J=l.A-l.B/u-u;if(!(J>0&&r*r>u))throw Error('time outside positive interval');const G=G0+integral(x=>radial(x,S,T,eta,sg).gp,base,r),psi=integral(x=>-(Math.sqrt(l.B)+u*radial(x,S,T,eta,sg).gp)/(Math.sqrt(J)*(x*x-u)),base,r);return{u,J,G,psi};}
+function point(r,q,t){const z=radial(r,S,T,eta,sg),{u,J,G,psi}=angles(r,t),b=Math.sqrt(u),d=Math.sqrt(r*r-u),ang=q/Math.sqrt(J)+psi,er=[Math.cos(ang),Math.sin(ang),0],et=[-er[1],er[0],0],ez=[0,0,1],rho=Math.sqrt(J)*d,Y=q+G,height=b*Y+Math.sqrt(z.B)*r/b,F=add(sc(er,rho),ez,height),cp=Math.sqrt(J)*r/(d*z.k),sp=(Math.sqrt(z.B)+u*z.gp)*r/(b*d*z.k),bhat=add(sc(et,-b/r),ez,d/r),quad=add(sc(et,d/r),ez,b/r),U=add(sc(er,cp),bhat,sp),N=add(sc(er,-sp),bhat,cp),
+ a=(Y-r*z.gp)/z.k,zc=(Y*Y-r*r-T-S)/2,W2=z.A*r*r+z.B+2*Math.sqrt(z.B)*r*Y-(Y*Y-z.A-r*r)**2/4,
+ n=(Math.sqrt(z.B)+u*z.gp)/(z.k*Math.sqrt(u*J)*r),m=-b/(Math.sqrt(J)*r*r),ell=b/(z.k*d*d)*(Math.sqrt(J)*z.gpp*r*r/(z.k*z.k)+(Math.sqrt(z.B)+u*z.gp)/(r*Math.sqrt(J))),tr=.5*(ell+n),C=Math.abs(tr)+Math.sqrt(Math.max(0,tr*tr-z.K));return {...z,F,U,Tan:quad,N,ell,m,n,C,z:zc,a,W2,h:Math.sqrt(u*J)*a};}
+return {point,angles,radial:r=>radial(r,S,T,eta,sg),G0};}
+function check(nr=32,nq=64,nt=9,S=(1-Math.sqrt(5))/2,T=(1+Math.sqrt(5))/2,eta=(3-Math.sqrt(5))/2,r0=1.85,r1=2.35,aa=.22){
+const base=(r0+r1)/2,c=make(S,T,eta,base),D=1e-5;let gram=0,w=0,h=0,shape=0,p=0,C=0,fd=0,deriv=0,minK=0;
+for(let i=0;i<=nr;i++)for(let it=0;it<nt;it++){const t=it/(nt-1),r=r0+(r1-r0)*i/nr,R=c.radial(r),ag=c.angles(r,t).G;for(let j=0;j<=nq;j++){const a=aa*(2*j/nq-1),q=a*R.k+r*R.gp-ag,v=c.point(r,q,t);
+gram=Math.max(gram,Math.abs(dot(v.U,v.U)-1),Math.abs(dot(v.Tan,v.Tan)-1),Math.abs(dot(v.U,v.Tan)));w=Math.max(w,Math.abs(dot(v.F,v.F)-v.W2-(v.z+t)**2));h=Math.max(h,Math.abs(dot(v.F,v.N)-v.h));shape=Math.max(shape,Math.abs(v.ell*v.n-v.m*v.m-R.K));minK=Math.min(minK,R.K);C=Math.max(C,v.C);
+let Y=q+ag;p=Math.max(p,Math.abs(((Y*R.gp-r)/R.k)**2+(Y/r)**2-1-a*a));if(i%8===0&&j%8===0){let v1=c.point(r+D,q,t),v0=c.point(r-D,q,t),v3=c.point(r,q+D,t),v2=c.point(r,q-D,t),u=sc(minus(v1.F,v0.F),.5/(D*R.k)),b=sc(minus(v3.F,v2.F),.5/(D*r)),dn=sc(minus(v1.N,v0.N),.5/(D*R.k)),en=sc(minus(v3.N,v2.N),.5/(D*r));fd=Math.max(fd,...minus(u,v.U).map(Math.abs),...minus(b,v.Tan).map(Math.abs));deriv=Math.max(deriv,Math.abs(dot(dn,v.U)+v.ell),Math.abs(dot(dn,v.Tan)+v.m),Math.abs(dot(en,v.Tan)+v.n));}}}return{nr,nq,nt,S,T,eta,r0,r1,aa,gram,w,h,shape,p,C,minK,fd,deriv,densityEach:Math.log(c.radial(r0).k/c.radial(r1).k)};}
+module.exports={radial,make,check};if(require.main===module)console.log(JSON.stringify(check()));
