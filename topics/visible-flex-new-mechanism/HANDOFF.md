@@ -32,7 +32,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 B第43→53物的[固定正流球图](results/R940-the-positive-ray-coordinate-recovers-a-smooth-whole-world-from-one-normal-derivative-and-keeps-world-ball-corrections-in-the-same-registration.md)已在110336点恢复真实二喷、16640腰钟回拉误<2.2e−14。第54物放开[整帽切向钟](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)后，粗、细半帽积分为.08462953/.08436111，97,281点细网峰应变.138852，rκ=1.080370。同一实体的真$C^2$钟48180487610四步后全样本峰1.69334，保精确座，连续管和1ppm均待付。另一[真19理想肩](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)在z≤.45严证r=.952905双焦/内部正流/点径。
 
 ## C exact jet extension
-[实际第三步](results/R940-a-third-physical-torus-step-enforces-both-rolling-feet-and-reduces-the-registered-common-tensor-error.md)由两个真物理端和释放的标点续，25时峰 .215172→.189889，双标弦差/2=2.916220。已证[六层空间形变全时可逆](results/R940-every-spatial-world-map-in-the-three-step-released-torus-is-a-global-diffeomorphism-through-the-whole-time-interval.md)；49时同料谱/靶曲率原48179323042。全时所需管与1ppm仍开。
+[第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。全管阈与1ppm仍开。
 
 ## D cap　Bour 闭环的全局共同度量
 

@@ -461,3 +461,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 
 ### 2026-12-08 23:04 UTC：截止函数逐片逆界 / Astra-new-mechanism-4fe8b2c7-20261202
 已证明每真实cardinal矩形4×4控制、3×4/4×3导出差及实际径向截止的有理L上界，源码并入全域逆证；旧系数不变，后续可直接重证保存图且续新图，不重求旧方向。
+
+## 2026-12-08 23:03 UTC　同一实际第三物的两宏与全局材料方向
+
+[真两标与真像径](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)原48182223881严格过两宏。另一[新全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)在同一物理像上保两导与正切秩；49时仍依同一真实物形求共g。
