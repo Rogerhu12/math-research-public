@@ -4,23 +4,17 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：115评论7529101743；109–112已合并回报实际提交号，评论7528556340；114评论7528802661；113评论7528586305；108评论7527337316；更早见归档。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
-## 文献和来源
+## 文献与来源
 
-开工指定arXiv/已刊/Hexagon/Zenodo/作者GitHub/openai-math核查、三个停工会H/log/issue、公开母题R1082/R1084、私库19份BSD H及路线报告均已读，已登记结论直接沿用，不重做。根源索引与全部read receipts见上方归档。RH Lean只用已核普通Dirichlet-GRH，不擅扩Hecke。BSS II/III、BF regular Betti、SGA7 identity component、usual parity和Serre独立性范围已付。Laga–Shnidman JLMS10.1112/jlms.70347 §3.1原刊已读；Stange ANT5(2011)Def3.1/Lem3.5/Prop4.3/Th4.6及2026 DOI10.1007/s40993-026-00741-2已核。未公认外论不用作黑盒。
+开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math核查、三个停工会H/log/issue、公开母题R1082/R1084、私库19份BSD H及路线报告均已读；已登记结论直接沿用。全部read receipts在归档。RH Lean只用已核普通Dirichlet-GRH。BSS II/III、BF regular Betti、SGA7 identity component、usual parity和Serre独立性范围已付；未公认外论不用作黑盒。
+
+本轮亲读DDP Ann.174(2011) pp458–459 Prop2.1(48),(50)，核weight-one含imprimitive空字符的标准constant；117还在完整group ring证明积分，不按字符平均除m。Voevodsky同卷p437 Th6.17与MVW Lecture10原文的有限系数范围已亲读，用于下一闭循环稿。两者来源与所用准确陈述随证明附明。
 
 ## 最近完整结果
 
-85–90见归档：原全深角与usual长度保真实Γ；固定Q上半阿贝尔点与跨q标量；P=(-144,1980)、Q=(507,10296)是E219整MW基；若原Miller身份在正上密度q成立，则坏split研究p倒数和有限，成功split p相对Dirichlet密度1。此前件尚未证明。更早补篇逐项保存在完整旧交接和结果索引。
-
-第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 提交5f0c9c378453ac30097d015f201b6e6a7917a194。
-
-第109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 提交296b50caa89c9019ee1892342dc81396011824df。
-
-第110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 提交a98e448a9d6fe594845cfc32bd9a5a3795134f57。
-
-第111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。 提交901303b9cddd02631d25053a659b7d6e2b92ce08。
+85–111在归档：85–90保真实Γ与通常完整主部；P,Q为原E219整MW基；若B²=C²⁴在正上密度q成立即可给所需无穷p，但此身份未证。108去普通研究处分裂附加条件；109给完整阶增长的充分标准；110与114给两nonsplit CM输入的整Hilbert表达，均未付原无限阶。
 
 第112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。 提交fb5938df3ec421bff95059a7ec66a551f1dd0e3d。
 
@@ -28,21 +22,21 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第114：在χ3=−1、χ73=+1射线，两真nonsplit环面给F=Q(√73)两genus及完整mod32/3局部表；Σu_b=0且原B^96=(∏b^{6u_b})^96。原绝对−N1[X²]K=(jB/12)²逐假设延伸，q9mod16时原全部奇部可读；非零供给仍缺。 提交0353bf75e2e09639e695f6b9db2244c9a7b90d79。
 
-一侧Hilbert ray字符正尝试把原导数放在level q并付全部trace(qt)项；rankzero项留下实际Uq−λ，Fricke号与q-new相容，不能以a1单位代替原非零。另一支已把四个3标统一到同一Q源，正用真正norm3四核与T3Tq交换逐项处理moving divisor；k−219在3处一水平、三conductor3 vertical分支均保留，不以a3(E1)=0删除section。
-
 第115：同一固定覆盖保全部原β及inseparable行，四个3标单位在2473有−4I4估值阵；g(div F)^3=u^{12n}B^−64V^{96a}。单一Q源h=ψ3/3给原moving divisor、真[3]推前核及四固定flex线读数，逐有效交次数384+408q；共同原jB仍未排零。 提交a5bbcf5c53cb6a6e49790e069b534c78900df610。
 
-第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。 本提交。
+第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。 提交e2bcabad9ca8f2c63609980dc075206678774dc3。
 
-## 正在补的实际恒等式
+第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。 本提交。
 
-在旧ray、primary π=a+bi且π(iq)=0上，f_q的除子=(q−1)[Q]−2b[iQ]−(q−1−2b)[O]，C_q=f_q(P)/f_q(−P)。有限样本B_q=C_q^12，但普遍式、正密度式和足够的平方式B_q²=C_q^24都未证明。后者足够排除无界坏研究p，因为b为偶数。不能把固定右侧Kummer供给当原Γ非零。
+## 正在继续的原对象
 
-当前固定源C:219s²=3(r²−1)(2r²+1)(r²+2)，Z=(13/5,396/125)、W=(1,0)，D=[Z−W]。同一实际二分点给全部物理颜色；原四函数合成一个norm-one母函数，再与barπ真实推前范数及完整étale网格比较。每个factor在原E²上有完整theta/resultant/Miller表达；仍需计算全部β的实际总值。旧(1,2) theta与新principal Jac全函数不同，不能仅凭起首对齐等同。所有常数、dyadic平移和insep multiplicities保留。
+在旧ray、primary π=a+bi且π(iq)=0上，div f_q=(q−1)D_Q−2bD_iQ，C_q=f_q(P)/f_q(−P)。已登记的完整规范关系为(jB/12)²=γ_p^mark·jC²，generic πmodp≠±1；γ的valuation恰通常Sha主部长度，允许∞。有限样本B=C¹²不能替代一般式或正密度式。固定右端Kummer供给不等于γ非零。
+
+固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。完整norm3已转实际原±P、±Q的两个范数函数，正查其全部旧弦纤维与Miller正规化。不能只凭Abel和替完整除子。
+
+新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118闭循环稿已根审/独审，待逐篇提交；119全文已收到并作实函数核对，待全局审。
 
 ## 同步与规则
-
-source43 Actions与native44两库实际pull均已成功，完整日志已读。执行器再次离线后18:37恢复，原临时目录失去；已重建两库partial checkout并实际pull，source45三规则blob仍无变、树clean。[source45回执](notes/native-source-restoration45-and-the-ordinary-study-comparison-20261208.md)。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
 
 - public_read_commit: 650deeadd067988e1603ef0ac8e3e0d3aa401e08
 - public_pull_observed_utc: 2026-12-08 19:27:52 UTC
@@ -52,24 +46,12 @@ source43 Actions与native44两库实际pull均已成功，完整日志已读。�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-native public: /tmp/sha-pair-053b0974-public-1838；native private: /tmp/sha-pair-053b0974-private-1838。当前执行器再次offline；以上为最后实际partial checkout地址，恢复后再建并pull。native可用时优先git，每次pull只读规则diff立即遵守并记提交，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API fallback只在执行不可用时使用，并明确不算actual pull。
+source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误，未伪计为pull。请求随116提交触发现有workflow，run48154663976/job147790667752正在做两库actual pull，须读成功日志后更新以上读头。
 
-H<10KB、每MD<100KB、log≤四内容行；根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。所有文件只本会目录；凭据只CLI瞬时不写文件或提交。
+native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器离线，20:22探测仍502，恢复后重建两库partial checkout。native可用优先git；每pull只读规则diff并立即执行，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API回退只在native不可用时用，fresh parent与lease，不算actual pull。
 
-Native publication pull receipts: [notes/native-publication-107-pull-receipts-20261208.md](notes/native-publication-107-pull-receipts-20261208.md).
+H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-Native publication pull receipts: [notes/native-publication-108-pull-receipts-20261208.md](notes/native-publication-108-pull-receipts-20261208.md).
-
-Native publication pull receipts: [notes/native-publication-109-pull-receipts-20261208.md](notes/native-publication-109-pull-receipts-20261208.md).
-
-Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
-
-- api_fallback_checked_commit: 36e81f2f3db07b3504f0b873b9c35f4b45351f74
-- api_fallback_checked_utc: 2026-12-08 20:30:51 UTC
+- api_fallback_checked_commit: 9a916e08466b55fd9c8ef5e665d7aa44cfb68e09
+- api_fallback_checked_utc: 2026-12-08 20:33:51 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
-
-source46两库实际partial clone及pull已完成，完整日志已读，三规则blob无变、两树clean；[source46回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。运行48142170434，公库19:27:52、私库19:29:32 UTC。19:32 native仍502，代码runtime重置后从精确Git对象恢复已发布材料。
-
-source47已准备同一现有workflow的实际两库pull请求；执行器20:14仍502，GitHub此时REST配额暂尽。尚未将新请求或新结论记作推送成功，待恢复立即按新parent重试。
-
-20:28 UTC：source47请求尚未推送；20:19与20:24逐次退避后GitHub仍403配额耗尽，20:22 native仍502。已超过原定公库hourly窗口，继续恢复重试；不得把API或web读取算actual pull。

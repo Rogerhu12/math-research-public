@@ -289,3 +289,8 @@
 ## 第116补篇
 
 [第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。](results/R57-one-hundred-sixteenth-supplement-the-four-norm-three-quotient-surfaces-and-the-original-two-torsion-intersection.md)
+
+
+## 第117补篇
+
+[第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。](results/R57-one-hundred-seventeenth-supplement-an-auxiliary-prime-level-hilbert-eisenstein-family-for-the-complete-four-colours.md)

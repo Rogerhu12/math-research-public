@@ -1,5 +1,5 @@
 # log
 
-第116：四个真norm3商全为E+×E−，三次投影及实际弦显式，四branch逐β重排保全部九点；同一固定源给(x+d)(div G)^3=uInv^{24n}B^−64V^{96a}，每有效旧弦次数864+888q。坐标barπ范数有完整Miller式；一般β行与原二挠点交数仍保留。
-两个原目标未完成；继续真全β商到原±P、±Q的函数比较及Hilbert Uq−1核。
-source46两库actual pull已读；source47请求随本提交触发现有workflow，须读成功日志后记账。
+第117：F=Q(√73)的真实norm-type Hilbert族在level Nq，完整Λ常数由两Bernoulli和及固定整对应付清；全trace(qt)给(Uq−1)D=(jB/2)η4²η8²。固定79单位供给primitive a1，同时构造实际D满p^a而jB=0的正密度射线；故不能把首系数当原非零。
+两原目标未完成；继续真实范数的原±P/Q比较与惰F族的整子商。
+source47实际同步运行中，待读完整成功日志；仅在native离线时用小文本API。
