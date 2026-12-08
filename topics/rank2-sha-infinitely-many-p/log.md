@@ -429,3 +429,7 @@
 2026-12-08 14:10:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 14:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1413 run40正式21a63fdf及八曲严区间CI已实读，最后actual pull14:10:22读7b36b0a1，两README空差。完整四项在中心三非零质量相消，所有高阶分量保留；继续原wild有限值下降、全部分母与共同Casoratian实际研究位。私有QUEUE仍本会话进行中，原生终端502按退避续试。
+
+2026-12-08 14:35:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1414。以同一个E25原参考统一两曲，p^(2m)真实Weyl相位消去moving radical，给Q_i(ζ)在K(ζ)实子域的精确Galois规律。Cayley反演把原整signed商降到Zp，完整有限trace实部为有理数并模p^m逼近同一二次系数。逐处Cartier相交给共同原分母ideal及含全部p外素数的分母整数；真实Parseval给联合高度log(p+1)+(m−1)logp/2+O(1)。尚无跨p统一分母界或原近似值低估值。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 14:35:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

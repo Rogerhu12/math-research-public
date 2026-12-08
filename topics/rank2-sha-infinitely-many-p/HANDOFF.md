@@ -33,3 +33,9 @@ R1413 run40=48078233002/job147518878001完整回执已实读，正式提交21a63
 在研：原wild theta商的同一K域下降、共轭与角色逆的真实关系及全部非p分母；共同坏素假设下固定两/三行Casoratian在研究素位的最早可非零项；双D三对非零质量高阶的完整相消。只记录已经完整核验的结论，域下降与分母稿审读完成后再登记。
 
 实际同步：2026-12-08 14:21:11 UTC，Actions run 48080353810 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1ed101d626331ab04ff0517f79360a3ed8c06c9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1414：原二次signed系数的有理下降、共同真实分母与整层高度
+
+以同一个E25原参考统一两曲，p^(2m)真实Weyl相位消去moving radical，给Q_i(ζ)在K(ζ)实子域的精确Galois规律。Cayley反演把原整signed商降到Zp，完整有限trace实部为有理数并模p^m逼近同一二次系数。逐处Cartier相交给共同原分母ideal及含全部p外素数的分母整数；真实Parseval给联合高度log(p+1)+(m−1)logp/2+O(1)。尚无跨p统一分母界或原近似值低估值。[完整证明](results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md)。
+
+实际同步：2026-12-08 14:35:59 UTC，Actions run 48083284599 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b67166bb5a01272e28afe74cfeb2bef6025a8f70**；相对前次已读提交，根 README 与本课题 README diff 均为空。
