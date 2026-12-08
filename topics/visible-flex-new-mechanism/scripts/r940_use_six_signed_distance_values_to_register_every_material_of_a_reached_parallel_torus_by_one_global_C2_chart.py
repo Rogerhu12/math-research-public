@@ -19,6 +19,21 @@ class CenteredGuide(family.FixedMaterialGuide):
         self.raw=raw
         self.field=type('FootCount',(),{'samples':range(6)})()
 
+    def translated_foot(self,x,delta,p):
+        try:
+            return self.raw.foot(x+delta,p)
+        except ArithmeticError as first:
+            for pieces in (2,4,8,16):
+                seed=p
+                try:
+                    for k in range(1,pieces+1):
+                        answer=self.raw.foot(x+(k/pieces)*delta,seed)
+                        seed=answer[0]
+                    return answer
+                except ArithmeticError:
+                    continue
+            raise ArithmeticError('signed-distance continuation failed on the requested displacement') from first
+
     def guide(self,p):
         W=self.raw(p)
         T=W[:,1:3]
@@ -28,7 +43,7 @@ class CenteredGuide(family.FixedMaterialGuide):
         for i in range(3):
             for sign in (-1,1):
                 delta=sign*HSTEP*np.eye(3)[i]
-                q,u,n,S=self.raw.foot(W[:,0]+delta,p)
+                q,u,n,S=self.translated_foot(W[:,0],delta,p)
                 Sd=-S@np.linalg.inv(np.eye(3)-u[:,None,None]*S)
                 first=np.einsum('pi,pji->pj',n,T)
                 second=np.einsum('pki,pij,pkj->pk',tang1,Sd,tang2,optimize=True)
@@ -271,16 +286,30 @@ def main():
         material_fd.append(steps)
     if max(min(row) for row in material_fd)>.004:
         raise ArithmeticError(('full material Hessian from the two flows',material_fd,first_err))
-    for j in range(49):
+    resume=list(Path('verified-prefix').rglob('genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz'))
+    if len(resume)>1:raise ValueError('ambiguous registered prefix')
+    if resume:
+        with np.load(resume[0]) as keep:
+            if str(keep['registration_schema'])!='whole-centered-h512-two-shears-v1' or not np.array_equal(keep['material'],z) or not np.array_equal(keep['common_target_two_jets'],target_jet):
+                raise ValueError('registered prefix is for different materials or target')
+            cuts=len(keep['phase'])
+            if not np.array_equal(keep['phase'],np.arange(cuts)/48) or int(keep['stage'])!=3+int(m.fourth is not None):raise ValueError('unexpected prefix phase or world')
+            outW.extend(keep['world_six']);outT.extend(keep['registered_tangent']);regW.extend(keep['registered_six'])
+            cur.extend(keep['curvatures']);prices.extend(keep['phase_geometry']);speeds.extend(keep['phase_speeds']);jet_checks.extend(keep['phase_jet_errors'])
+            print('Retained material phases',cuts,flush=True)
+    for j in range(len(outW),49):
         w,tan,rate=m.at(Fraction(j,48),z)
         reg,chk=registered_six(m,Fraction(j,48),z,w,tan);regW.append(reg);jet_checks.append(chk)
         price=real.joint.sample_geometry(w);prices.append(price)
         outW.append(w);outT.append(tan);speeds.append(rate)
         cur.append(real.joint.data.geometry(w)[4])
         if j%6==0 or j==48:
-            np.savez_compressed('genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz',
+            np.savez_compressed('atomic-centered-materials.tmp.npz',
                                 phase=np.arange(j+1)/48,material=z,world_six=outW,registered_tangent=outT,
-                                registered_six=regW,curvatures=cur,common_target=H,common_target_two_jets=target_jet)
+                                registered_six=regW,curvatures=cur,common_target=H,common_target_two_jets=target_jet,
+                                registration_schema='whole-centered-h512-two-shears-v1',stage=3+int(m.fourth is not None),
+                                phase_geometry=prices,phase_speeds=speeds,phase_jet_errors=jet_checks)
+            Path('atomic-centered-materials.tmp.npz').replace('genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz')
             print('GLOBAL MATERIALS',j,rate,price,flush=True)
     tang=np.array(outT);G=phase.measure(tang)
     lv=np.log(np.linalg.eigvalsh(L[None]@G@tr(L)[None]))
