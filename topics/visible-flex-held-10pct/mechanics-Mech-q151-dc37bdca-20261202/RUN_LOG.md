@@ -237,3 +237,13 @@ REPORT仅将265进度改为497已核实的r1.75231116、每指约9.42384 N、364
 H6原484/run48079465091/job147523320063于18:54:36结束Step7，10/11/12成功，job18:55:33结束。实际ZIP16201906611/69864907/SHA6a0a4e3a…；原manifest23351 B/1ebcc827…及STOP4162 B/d0576b01…固定0befaac7…已核，停止发生于inherited_source→register_material_work→原time guard。本批1805 B/52867230…计划与471 B/4c48a3d0…job只派原49323 B/130abd9c…接收器，previous_readback明确482实际12917 B/b147983e…。先独立核新增材料游标与原52件/24列，不以数组ZIP尺寸猜当前场、接受步或中面门。
 
 REPORT仅更新H2实际8步及本receipt，所有原门保留。下一H2物理由child显式承接新reader的21项历史合同与原481策略，不能伪装旧读器；本批无新物理重派。[实际来源与H6接收参数](results/source_receipts/H020_eight_steps_and_original_H060_F51_readback_500_4f20805d.json)。
+
+## 501：H2八步工作与H6原3200块继续
+
+H2六件固定763e7b6…共50023 B，物理27758 B/c506a022…、计划5037 B/545b4862…、job616 B/eed9694f…，接498真实91970 B/3155f803…八步场。50件1069654 B原工作与i8 [1,.5]的1386/2218保持；原481 selector f73c3912…和数值路径不改，仅新组在原eligible候选中按真实paired work择低。新的输入层复用已实跑498历史helper：重建context/重开实际ZIP时只在原verify_inherited调用域借21项中实际缺席的历史。428核该接点及小proof来源接口，无具体阻断；未编译/运行新入口。后继pure11094 B/a9b5da56…将完整历史证据保为一份小逻辑proof，以basename/bytes/SHA和实际archive/entry/request绑定；完整STOP只留producer_stop，原数组/owner/当前场/原选择与科学门保持。未来模板1184 B/102c9f57…实际execution/archive仍空。
+
+500 H6 pure/run48136695580/job147727145546于19:11:47→19:11:50成功，12于19:12:03成功。固定1630c832…actual13001 B/56f207d7…、restore728 B/40fbcd1c…、记录页25610 B/814c7665…与工作页7110 B/a23d2952…已根全文核。24几何列/24自然列及原geometry对象与482完全同，52件保全；原g5t8192工作1152→3200/4436，新增2048、余1236。current/initial_projected_source/共同中面比较仍null、接受更新0；全A/W/H0仍只是签名，未保存完整数组。新4229 B/1f3cd70a…计划仅continued改为这个实际484档，原1b738e8e…worker与270分钟CLI保持；546 B/67996698…job直接续算，新pure模板1410 B/ec4c248a…待真档。
+
+仅指定原H6 soft/free L2 cycle作同体位置恢复：原575461 B/720328cb…/blobd388083…留固定500，原小run3746 B/d7d42622…实际solver_step=success，未套用其它cycle的failure或据此推断点数/收敛。946 B位置文件、930 B表、4635 B恢复器、4582 B hook净回收568786 B；helper仅常量/事件、hook仅164 B两行，原六调用与三签/index核对保持。未读大正文、未扫其它候选。 [两份实际工作及续算参数](results/source_receipts/H020_eight_step_continuation_and_H060_F51_3200_source_work_501_4f20805d.json)。
+
+R10真实公/私pull19:17:22.490777/19:17:30.235785 UTC，三README未变，fixedaa5de5e3…rules1548 B/fc6fefb9…。下一19:56独立job147739209257，公期限20:17:22.490。19:07:04终端仍不可用，19:37:04再试；657于19:07:18仍Step7自18:52:04，不能据此宣布几何恢复或新数值。

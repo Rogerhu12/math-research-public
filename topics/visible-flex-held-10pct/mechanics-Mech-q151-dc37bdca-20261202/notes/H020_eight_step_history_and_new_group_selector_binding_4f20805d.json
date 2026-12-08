@@ -1,0 +1,95 @@
+{
+  "schema": "q151-H020-eight-step-signed-history-selector-binding-v1",
+  "received": {
+    "commit": "2b4cdbf2ef7a08f9b2a8801f509e39fb8f5a3a23",
+    "path": "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "bytes": 91970,
+    "sha256": "3155f8032ecbd7d2e056ef2a961082c8578763dbb8f8f20dfc4a3572d2d9cb8f"
+  },
+  "proof": {
+    "path": "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/output/H020_continued_epoch_signed_six_step_history_readback.json",
+    "bytes": 19357,
+    "sha256": "10af9a5333df22082741c3a7eb7a6f2a6e2a214a0dbeef74424f5dd83b3cc199"
+  },
+  "baseline": {
+    "accepted": 8,
+    "received_prefix": 7,
+    "prefix_bytes_match": true,
+    "x_d": [
+      "5585eea34a4519cbb86712f74ac1121e92021ea56b72a4ad24ba3e18187316f9",
+      "c5d9498d86d59df9555070777c0b7e06c42ba2f15c43c17f0e1337c1a24c7e82"
+    ],
+    "source_rule": "g5t4096",
+    "projected_inf": 0.0011450479791428178,
+    "stationary": false,
+    "iteration": 8,
+    "direction": [
+      "peak_field/paired_295_scaled_gradient_epoch/8/direction.npz",
+      16508,
+      "b23bbd2274afd71c61efcbd0c33294e8c59ae27a74c27e58df68f6bac03d679b"
+    ],
+    "delta": "8199f746a73e6048016ae4a438f326ae16564644690d0943f8d8c519e14946fe",
+    "trial": [
+      "peak_field/paired_295_scaled_gradient_epoch/8/00/points.npz",
+      32788,
+      "3df7539c97f6e84c1af6a444930197c511c43fc589938b3bc914d0a19000178b"
+    ],
+    "alphas": [
+      1,
+      0.5
+    ],
+    "work": {
+      "member": [
+        "peak_field/paired_295_scaled_gradient_epoch/8/00/work.npz",
+        34689,
+        "7b0bdebbe576020cfc7c9424fda7b45079cc37d3f888f3db9932cbdade5e729f"
+      ],
+      "done": 1386,
+      "total": 2218,
+      "remaining": 832,
+      "compensated_work_sha256": "e55f305210d2d09cd357e53b1e4f9983ac753171e5897825d1257da15f55060e"
+    },
+    "existing_decisions": 0
+  },
+  "exact_retained_members": {
+    "count": 50,
+    "bytes": 1069654,
+    "list_sha256": "488bf34c6ae07580596893597c7e012129b05b76244d9686c357a2a792cd0d13"
+  },
+  "implementation": {
+    "new_worker": [
+      "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+      "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+    ],
+    "new_reader": [
+      "scripts/read_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+      "a9b5da561f2cf395dacaa2cf5856de401ca8c6fef35d93440bb863f6597dd9cf"
+    ],
+    "previous_selector": [
+      "scripts/contact_H020_soft_free295_new_groups_choose_minimum_measured_paired_work_4f20805d.py",
+      "4c400fc11e42edae83e57630116c4b49ea13f1d02472d3d6a59808fa6ed3eb95"
+    ],
+    "unchanged_selector": [
+      "scripts/select_H020_complete_paired_groups_by_measured_work_4f20805d.py",
+      "f73c3912b2aea36cc286632512c29d14b36884b2b1e2cf53cef12cd78f9386dd"
+    ],
+    "history_reader": [
+      "scripts/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+      "5b641b09205e98991764da2513cf11c16ae4bae7868940d9fec1782b2b45cc61"
+    ],
+    "history_contract": [
+      "parameters/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.json",
+      "7ddbcf45ed4e1241ccd021d0f801dac00a0a8c4c9d76971b8ace62eb95f0d062"
+    ]
+  },
+  "change": "Only the signed historical input and truthful outer/readback contract extend the published selector. Existing candidate groups, including i8 with 1386 tiles, retain their original choices. New groups choose the least measured paired work among original eligible candidates.",
+  "compact_readback": "The full historical proof remains one signed small sidecar. The actual field refers to it; expand_received verifies it before continuation. The physical stop trace is stored once in producer_stop.",
+  "validation": {
+    "source_anchors_verified": true,
+    "python_compiled": false,
+    "physics_run": false,
+    "new_material_integrations_in_preparation": 0,
+    "new_equilibria_in_preparation": 0
+  },
+  "scope_limit": "The 498 complete read establishes the eight-step current source and saved work, not stationarity or source/face convergence. Original 2e-5, Armijo, source and 2 percent requirements are unchanged."
+}
