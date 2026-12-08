@@ -1,5 +1,5 @@
 {
-  "entry": "axis.py",
+  "entry": "joint_asym.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -52,11 +52,19 @@
     "axis.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_spatial_axis_of_each_nonround_equal_area_torus_while_normalizing_its_material_arclength_and_measuring_both_closed_periods.py",
       "4933a17c76bb97c524df0b8711fbf6545aa19532"
+    ],
+    "asym.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_recenter_general_convex_planar_support_sections_by_their_true_boundary_arclength_centroid_and_price_every_world_two_jet.py",
+      "10c1d34700f4a849c3f64b6c45238e689f986309"
+    ],
+    "joint_asym.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_entire_anchored_inverse_harmonic_metric_and_price_every_world_constraint_on_an_asymmetric_equal_area_torus.py",
+      "21970f019065a2004b8a112632b13fb8368b644b"
     ]
   },
   "previous": [
-    16155130474,
-    "d759a3201383de84b5528a1cdf7fe2e877b6a59cb2f32ab2af40778c2bf67aec"
+    16155220463,
+    "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "Release complete three-dimensional axes at fixed true material arclength and cross-section perimeter and equal total area. Correct both intrinsic torus periods with their physical envelope derivatives and reprice the complete registered field and endpoint movement."
+  "subject": "Actual complete anchored harmonic metric with asymmetric area-centroid correct sections and reachable-world constraints"
 }
