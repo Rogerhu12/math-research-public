@@ -2,6 +2,8 @@
 
 设 \(D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225\)。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 \(p\) 有整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。只要在任意有限素数集之外都能找到一个 \(p\)，使这三条曲线至少一条通过以下任一充分检验，抽屉原理便给出目标。目前已证 \(D\) 在 \(5,7,11,13\) 处、\(D'\) 在 \(7,11,13\) 处满足通常有限性。无穷多个不同素数的命题仍开。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
+[截至R1444的完整原页](notes/2026-12-08-open-through-r1444-b7b7c46f4aec.md)逐字保存本次整理前的全部公式和更早归档；相对链接以课题根为基准。
+
 [截至R1438的完整原页](notes/2026-12-08-open-through-r1438-359d60c1f8ef.md)逐字保留压缩前的全部检验、归一与公式，原相对链接以课题根为基准。
 
 [截至R1434的完整原页](notes/2026-12-08-open-through-r1434-99a84311283d.md)逐字保存本次压缩前全部公式，相对链接仍以课题根目录为基准。
@@ -9,50 +11,45 @@
 [本次整理前的完整原页](notes/2026-12-08-open-through-r1401.md)保留各早期公式、固定归一、未消去项和更早归档。原页里的相对路径以课题根目录为基准。
 
 
-## 最新已核输入与当前检验
+## 当前全深乘积与指定原导数
 
-R1435证明两固定四元数旧表及原principal数位的联合分布；对 $N=p^{d-1}$ 的原一阶整和只得 $o((p+1)N^2)$，而首导精确消零迫 $N$ 整除，尚有实质间隔。[R1435](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)
-
-R1436的四次角色模型已纠正为 $B_{3,\infty}$：三进全表示维数12或4，单位环面不变子空间才为二维；真实 $j$ 处理二进相反字符后，新旧两个原signed级数仍差单位。旧Hamilton稿及其全二维断言已撤回。两个替代普通CM字段的实际切线不等于原反圆分方向，经典holomorphic点regulator为零。[正确模型及完整比较](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md)
-
-R1437证明原Cauchy微分全域不能由有限代数微分原函数表示，且 $p$ 换位proper曲线的原全好Hecke系统在所述有限cohomology对象中为零；单一CM点对的独立算术公式仍可研究。[R1437](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md)
-
-新四次 $E_{-200}$ 行的真实旧平移只留 $E_{-50},E_{100}$ 一对，完整原奇矩非零；正密度 $p\equiv5\bmod24$ 的Gaussian ray给完整两期 $f_{d+2}=f_d$。两端、中央环及所有Busemann权均已保留。剩余是原偶矩 $M_0$ 的非零，已知 $M_1\ne0$ 不单独决定它。[完整平移、两期与严格证书](notes/2026-12-08-the-single-rank-one-pair-in-the-complete-quartic-dyadic-moment-and-its-gaussian-ray.md)
-
-## 全深乘积、原点值与新的非挠输入
-
-R1439用一个固定 $K=\mathbf Q(\sqrt{-3})$ 整归一和全primitive壳给
-$
+R1439的固定原归一给
+$$
 \delta\log_p U_N\equiv-24(-p)^m c(N/p^{2m})A_p\pmod{p^{2m}},
 \qquad p^{2m}\parallel N.
-$
-在纯对角，所有或无界深度 $U_{p^{2m}}\equiv1\bmod p^{2m}$ 精确等价 $A_p=0$；若 $A_p\ne0$，深层估值为 $m+v_p(A_p)$。真实反射半乘积 $V_N$ 自身为平方；$p\equiv5\bmod12$ 的多个bad因子给 $M_b^2\mid D(V_N)(2-\operatorname{Tr}V_N)$。需要实际原分母或点值的跨素数估计，且 $c(M)=0$ 的同余本来自动。[R1439全证明](results/R1439-global-norm-one-products-at-every-depth-of-the-original-hamilton-derivative.md)
+$$
+在纯层，所有或无界深度的 $U_{p^{2m}}\equiv1\bmod p^{2m}$ 精确等价 $A_p=0$；若 $A_p\ne0$，充分深时估值恰为 $m+v_p(A_p)$。真实半乘积 $V_N$ 自身为平方，多坏素因子给原有整数整除式；混合层的 $c(M)=0$ 会使同余自动成立。[全深证明](results/R1439-global-norm-one-products-at-every-depth-of-the-original-hamilton-derivative.md)
 
-R1441把同一乘积放进固定有理Hecke源：$V_N=\mathcal R_N(\infty)$ 是固定 $S_4$ 商的阶三分歧点值。纯惯素不同深度的非零divisor支撑不交；双独立norm变量的Euler式及第二分歧点的relative-norm Euler式均完整。尚须控制这个指定标量，函数非恒、独立及split分母筛不能单独替代。[R1441](results/R1441-a-fixed-rational-hecke-source-and-finite-euler-factors-for-the-original-split-divisors.md)
+R1441把同一值写为固定有理 $S_4$ 商的阶三分歧点值 $V_N=\mathcal R_N(\infty)$，双独立范数变量及第二分歧点的相对范数Euler式均已付清。R1442在任给有限组惯素精确偶深的进列上构造外层分裂素处估值 $18D_*\ne0$ 的原乘积；R1443更保证非零辅助Hecke因子，并可同时给任意多个私人除子。函数或有限乘积的非零仍须与原全深极限比较。[R1441](results/R1441-a-fixed-rational-hecke-source-and-finite-euler-factors-for-the-original-split-divisors.md) · [R1442](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md) · [R1443](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)
 
-R1442补齐有限乘积真非挠：任意有限组惯素的任意精确偶深进列都有无穷 $N$，原 $V_N$ 在外层split素处估值 $18D_*\ne0$，可逐次给乘法及模指定素数次幂独立。其分母贡献本身大，仍未控制纯对角的全深极限。[R1442](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md)
+R1445已把分裂除子推进纯层：存在固定进列 $p\equiv b\bmod M$，其中 $b\equiv17\bmod24$，每个固定 $m\ge1$ 都对相对密度一的这些素数有 $\gg_m p^{2m}/\log^2p$ 个外层分裂素 $\ell\in(3p^{2m}/2,3p^{2m})$，在指定 $\lambda\mid\ell$ 处恰有 $v_\lambda V_{p^{2m}}=18d_0\ne0$，故 $\log D(V_{p^{2m}})\gg_m p^{2m}/\log p$。任意固定有限组深度可同时成立，辅助因子恰为 $c(1)=1$；这还没有控制固定 $p$ 的无界深度 $p$ 进赋值。[纯层完整证明](results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md)
 
-R1440在原 $E_{225}$ 四次模型的倾斜 $\mathbf Q(\sqrt{-10})$ 轴给真实12反周期、完整六项偶投影、严格秩零 $E_{900},E_{-450}$ 旁对及两端真实质量。全环带式保留单位环、$1+w^{12}$ 和13/19相位；十二个真实分布对局部解析系数独立只排整分布相消，尚不排原单积分消零。[R1440](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)
+## 固定有理级数的原素数检验
 
-R1443进一步保证混合样本的辅助Hecke因子非零，并给任意多个私人除子；纯层估值仍待控制。[R1443](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)
+R1444给固定有理双对数级数 $\Phi$，在每个充分大惯素 $p$，
+$$
+A_p=0\quad\Longleftrightarrow\quad
+\Phi(z)-p^{-2}\Phi(z^p)\in\mathbf Z_p[[z]].
+$$
+任意有限的 $v_p(A_p)$ 均在纯深系数精确检出。补证构造固定Euler乘积 $F,G$，其惯素Taylor半径在 $A_p=0$ 时至少一；若 $\nu=v_p(A_p)<\infty$，则分别恰为
+$$
+R_p(F)=p^{-(2+1/(p-1))/p^{2(\nu+1)}},
+\qquad
+R_p(G)=p^{-(2+1/(p-1))/p^{\nu+1}}.
+$$
+$\Phi,F,G$ 的复单位圆自然边界均已证明。所有好分裂素处的原赋值有 $O_\epsilon(N^{2/3+\epsilon})$ 上界，保证 $F$ 的对数导数在单位盘解析；原私人素数进一步强迫 $\sum_{\ell\ {\rm split}}\log^+(1/R_\ell(F))=\infty$。因此不能略去分裂处真实损失。当前仍需证明无穷惯素处的原整性失败或有限赋值。[完整判据与Euler补证](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)
 
-固定有理级数的全Frobenius整性现精确等价原首导为零，复自然边界已证；仍需无穷惯素整性失败。[R1444](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)
+## 原积分的有限首变化阶
 
-## 同一原导数与已证邻点输入
+R1446在原 $E_{225}$ 四次模型给完整偶球的 $K$ 下降和真实 $j$ 共轭，所有角矩 $J_n\in\mathbf Z_p$，仅六的倍数可能非零。沿 $g(z)=1+z(9\delta+j(2-9\delta))$，完整积分 $M(g(z))-M_0$ 有精确首项 $a_*z^{6k_0}$，$a_*\ne0$；首阶至多 $(1/2+O(1/\log p))p^2$。这个有限阶估计控制变化，并未给 $M_0\ne0$。[完整下降、局部展开与矩界](results/R1446-finite-nonflatness-and-the-first-angular-degree-at-the-original-row.md)
 
-R1432的Hamilton模型仍是同一 $E_{225}$ 原导数，参考 $E_{400}$ 严格秩零；完整新旧signed级数差单位。四轴只给原对角与非对角，后者三进全导子含阶九，不能换为有理sextic秩一线。[R1432及完整三进补证](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
+## 保留完整原行的已证输入
 
-R1433的完整奇邻矩非零，唯一 $E_5,E_{18000}$ 对严格秩一；六期表为 $(B_0,B_*,B_0/4+B_\#,0,B_0/4+B_\#,B_*)$，$E_{28125},E_{50000}$ 旁对严格秩零且真根 $C\ne0$。共同双轴、$\mu_5-\mu_3$ 实际反例及非交换交叉式 $F_H=WF_G+(U+W)B_G/4$ 均须保留完整质量、$W'$ 和野标签；两种选择至少一种 $U(0)+W(0)\ne0$ 仍不决定原首导。[全六补证](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)
+R1432的Hamilton模型保留同一 $E_{225}$ 原导数和严格秩零参考 $E_{400}$；四轴非对角的三进全导子含阶九。R1433的完整奇邻矩非零，六期表及交叉式 $F_H=WF_G+(U+W)B_G/4$ 保留全部质量、$W'$ 和野标签。R1434首球Fourier支撑在惯素密度一上无界，仍容许原principal级数恒零。R1435两个固定旧表的原一阶和只有 $o((p+1)N^2)$，未达到原消零所迫的 $N$ 整除尺度。[原模型](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md) · [完整奇邻与六补证](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md) · [支撑](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md) · [联合分布](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)
 
-R1434的真实首球物理单位Fourier支撑在惯素密度一上无界，含整个principal级数恒零的真实向量，故支撑不能代替目标。[R1434](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md) 首同源球的严格估值仍须 $v_p(S_-)=1$ 在无穷 $p$ 成立，或原完整首导有任意有限估值。[首球与共同归一](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
+R1436的四次模型必须在 $B_{3,\infty}$，三进全表示维数12或4，单位环面不变子空间才二维；旧Hamilton版本已撤回。替代普通CM字段的切线不等于原反圆分方向。R1437排除原Cauchy微分的所述全域有限代数原函数及换位proper曲线的原全好Hecke系统，仍允许独立的单点算术公式。R1438的 $E_{-200}$ 原奇矩非零和完整两期关系保留两端及全部Busemann权，目标仍为偶矩。R1440的倾斜轴完整六项偶投影、两端质量、12反周期及13/19相位亦已付清；分布独立不排原单积分消零。[正确四次模型](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md) · [全域限制](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md) · [原奇矩](results/R1438-the-single-rank-one-pair-in-the-complete-quartic-moment-and-the-two-period-gaussian-ray.md) · [完整倾斜轴](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)
 
-## 固定原始对与单对数检验
-
-R1422–R1425付清全旧Hecke投影、指定genus旁角色及四个严格秩零参考；R1426同号整个野圆盘为零，而两个真实单对数各给原首导的一半。[完整固定输入](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) [两个半首导](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)
-
-R1428–R1429的未平方交叉恒等与绝对归一保证两真实原始周期同号：$n=t(p+1)$、$1\le t\le p-3$、$12\mid n$ 时首位非零等价原 $v_p H_{C_i}(n)=2$，无需额外系数素位限制。[R1429](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md) R1427两个奇邻在所有充分大惯素有非零原始增广，随后完整奇矩亦非零；原偶目标仍含全非线性核。[两个秩一增广](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md) [完整奇矩](notes/2026-12-08-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)
-
-当前充分命题仍是无穷多个好素数使 $(\mathcal N'_{A0,p}(0),\mathcal N'_{OD,p}(0))\ne(0,0)$。允许任意有限正估值，再由固定二元组抽屉原理得到同一曲线的整个通常主部在无穷素数处有限。
+R1422–R1429已付清固定旧投影、四个严格秩零参考、同号整野圆盘为零、两个原单对数各占首导一半，以及两个奇邻的非零增广。真实原周期的未平方交叉式和绝对归一保证：$n=t(p+1)$、$1\le t\le p-3$、$12\mid n$ 时原首位非零等价 $v_pH_{C_i}(n)=2$。仍须在任意有限素数集之外使两原首导至少一个非零；允许任意有限正赋值，再用固定二元组抽屉原理。[完整固定输入](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) · [两个半首导](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md) · [奇邻增广](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md) · [未平方归一](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)
 
 ## 分裂素数的原一阶导数
 
