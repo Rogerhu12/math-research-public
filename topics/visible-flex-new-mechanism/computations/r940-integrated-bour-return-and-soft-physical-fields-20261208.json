@@ -1,12 +1,20 @@
 {
-  "entry": "material.py",
+  "entry": "sections.py",
   "programs": {
-    "material.py": [
-      "scripts/r940_price_weighted_material_displacements_and_real_return_side_paths_on_twelve_saved_complete_bour_tori.py",
-      "d0bdd6dd5fee63c5daa6a9443e92ec0b4e4d561a"
+    "world.py": [
+      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+      "c22b34df8cacfe335de954920107c309725ff164"
+    ],
+    "sections.py": [
+      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
+      "103cae30a951221b1ed11b45616527655d72bcf6"
+    ],
+    "free_spine.py": [
+      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
+      "16d31a17932df2737534fdad5bcd174b442d17af"
     ]
   },
-  "subject": "Restore twelve original physical families. Price their O(3) marked witnesses, actual soft paths and raw area change without another shape optimization.",
+  "subject": "Change both physical endpoint bodies and their transverse curvature at fixed perimeter, with independent geometry and true soft path measurements.",
   "previous": [
     16142682436,
     "2e7c3c3432c6d0609dd5eb54abc9b515a8e8c0331ac27b52530f061fe0688115"
