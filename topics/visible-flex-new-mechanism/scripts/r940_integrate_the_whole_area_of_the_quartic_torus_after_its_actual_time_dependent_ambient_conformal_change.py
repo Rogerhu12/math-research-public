@@ -32,7 +32,7 @@ Six physical_area(const P&w,const P&d,int dep){
     try{
         Net ww(w),dd(d);auto x=timed(ww,dd),u=timed(ww.derivative(0),dd.derivative(0)),v=timed(ww.derivative(1),dd.derivative(1));
         JetVector bt{};I mm=0,bb=0;for(int k=0;k<3;k++){bt[k].a[0]=hull(b0[k],b1[k]);bt[k].a[1]=b1[k]-b0[k];mm=mm+sq(x[k].a[0]);bb=bb+sq(bt[k].a[0]);}
-        xmax=max(xmax,root(mm).h);bmax=max(bmax,root(bb).h);
+        xmax=max(xmax,mm.h>0?root(I(mm.h)).h:0.);bmax=max(bmax,bb.h>0?root(I(bb.h)).h:0.);
         auto at=area(x,u,v,bt);ret[5]=I(omega.h)*I(mag(at.a[5]));I peano=I(331776)/(I(9)*40320*40320);double mx=0.;
         for(int j=0;j<5;j++){
             P q;for(int i=0;i<6;i++)for(int k=0;k<6;k++)q[i][k]=map2(Bl[j][0],w[i][k],Bl[j][1],d[i][k]);
