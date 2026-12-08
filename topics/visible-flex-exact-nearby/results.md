@@ -20,7 +20,9 @@ R609真实labels由[四头共轭与正图](notes/2026-12-08-e68bc6c3-R607-four-h
 
 [真正外材料phase行](notes/2026-12-08-e68bc6c3-R618-the-phase-row-on-the-exterior-material-orders.md)71a884f2使用原2952全time真实脚和全径H1，P≥J行≤13015 exp(−.000135J)，J131072/262144分别<.0001952859/4.070526e−12。run48113107622/art16192485734；这是实际材料行，不是光学投影，也不包含自由有限参数列。
 
-旧八列参考响应run48090913784/art16187221540已成；旧五源场H1≤1.021360e−19、含两参数≤1.425e−19。新weak-Cartan增量run48111509277只用已存同次BK解五个新列，全部7shape、cut和共同面2032保留；完整回代/真相位配对/强C²重构的后续回执尚须，不先由数值解宣布完整实际修正。
+完整五增量run48111509277/art16195950802及旧八列48090913784/art16187221540全部回代已成。[完整五响应annular C²](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2d036239、[receipt](notes/2026-12-08-e68bc6c3-R607-five-response-c2-receipt.json)204de353消费六原包，run48122331925/art16196825330：全355角、4119元、五Bernstein、两端不交窄袖；保全部nodal heights及两cut，H1<1.028130e−19，袖H1<9.130652e−25，reference弱改动<8.386143e−25，物理.005带Hss<9.999007e−7。真帽slope/acceleration和当前真系数仍另付。
+[混合与原force源](notes/2026-12-08-e68bc6c3-R618-mixed-cartan-and-refined-force-response.md)409667fc：完整N(t−s)−N(t)+DN_b s及.5s²的common weighted<3.372955e−16；原f_b全部low/middle/high新价<2.164361e−13。完整五Γ run48123630484/art16195343675给common weighted<5.124993e−16；全部模型、两polar、全cubic保留，非逐模对角替代。
+[完整连续κ转换](notes/2026-12-08-e68bc6c3-R607-frozen-column-source-comparison.md)06866c5f：原权W由printed K正确重建，真/reference保留扇区及两连续Z差合计单位<2e−5；仅以此替换旧20barκ，known_change<1.983e−19。Z额外bank、eta、两gauge、polar与完整aux移除均不删。
 
 ## 两真正翼、全负带、强尾与raw非线性
 
@@ -33,6 +35,10 @@ R609真实labels由[四头共轭与正图](notes/2026-12-08-e68bc6c3-R607-four-h
 [真实近turn有号传递](notes/2026-12-08-e68bc6c3-R607-signed-near-turn-material-transfer.md)1747b903及[正侧强Poisson领](notes/2026-12-08-e68bc6c3-R607-strong-positive-forcing-collars.md)c4244c9c在同R607给出新完整Hamilton/Hardy四块与两真正正翼的强恢复；保全部内部角，明确区分有限压缩图、强源尾和整个未闭匹配逆。详各原定理，未将负翼conormal直接改名为正翼解。
 
 [完整raw−type一阶外源](notes/2026-12-08-e68bc6c3-R607-complete-raw-type-source.md)e2246190保真正χFJ hθ/C与joint metric值项，完整两正翼/负带/末端射击一次计费；J114688解析scalar南/北<7.931e−17/4.065e−17倍强幅，metric<1.173e−19/7.147e−20；任意P355全径H1的对应角导价另列。两个原cut因χ=0无该项；这是原F乘的一阶差，不能塞进二阶Taylor。
+
+## 材料相位系统与规定无限高掩模的联立
+[R619](results/R619-a-phase-bordered-material-inverse-coupled-to-the-canonical-optical-exterior.md)0be7d8ab/核ef832001将完整R618与R617规定P真正耦合，P双方范数权1e26、全混合逆<5.035e10；原Gauss源高响应<2.69e−43、低反馈<9.52e−19。Q两端独立slow/fast、所有内部模和两完整caps保留；有限Q、R615 history及强范数仍开。旧忽略QΛP的5.91e−7方案未采用。
+[完整光学离锥](notes/2026-12-08-e68bc6c3-R607-optical-boundary-off-cone.md)5d07483f在真实光学输入P≤K上保两完整caps/负带/全中转到Q≥J；其输入不等同材料355。它给强匹配的可用尾价，未自行闭全逆。
 
 ## 实际无限高压缩与剩余有限补
 
