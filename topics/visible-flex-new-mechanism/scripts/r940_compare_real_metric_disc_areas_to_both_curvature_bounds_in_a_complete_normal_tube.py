@@ -74,6 +74,7 @@ def inspect(c,sites,area):
         iy=fixed.float_bound(1/c0,True)
         for physical_trial in [.0015,.0025,.004,.006,.009,.013,.018,.025,.035,.05,.07,.1,.14,.19]:
             delta=[F(math.ceil(physical_trial*t*2**39),2**39) for t in (ix,iy)]
+            if max(delta)>=F(1,2):continue
             K,a=box(dat,delta)
             if not a>0 or not (K>0 or K<0):continue
             plus=bool(K>0);k=fixed.number(fixed.float_bound(K if plus else -K,False))
