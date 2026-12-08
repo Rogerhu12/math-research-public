@@ -28,11 +28,11 @@ $$
 This test is independent of $|\log(a/b)|$.
 
 In fact the odd-valuation part of the second block has a uniform lower bound. Define $d=\operatorname{sf}(C_1)$ with its sign as in (5). Then for every $\epsilon>0$,
-$
+$$
        |d|=\prod_{\substack{q\mid b,\ 3\mid d_q\\v_q(b)\ {\rm odd}}}q
                \gg_\epsilon p^{8-\epsilon},
        \qquad \operatorname{rank}_{\mathbf Z}(Y^2=X^3+d^3)(\mathbf Q)>0.
-$
+$$
 For $d>0$ the analytic rank of this quadratic twist is at least two. The size constant here inherits the ineffectivity of Siegel's theorem. The last two sections prove the bounds and the nonzero rational point directly from the same triple index.
 
 ## The order and the exact denominators
@@ -179,3 +179,22 @@ $$
                       =D\gg_\epsilon p^{8-\epsilon}.
 $$
 This product uses just the odd exponents in the measured order-three block of the tested endpoint. The unaffected part of that endpoint, the opposite endpoint, and all contact primes may vary without restriction.
+
+## Three different quadratic twists have rational points of infinite order
+
+Keep the same signed $d$ and the same $z$ above. In fact $d=1\bmod24$. At two, (5) gives $C_1^p=4-3=1\bmod16$. Since $C_1=d e^2$ with $e$ odd, this implies $d=1\bmod8$; its residue at three was already computed. Put $t=Z/B_*$ and $z_0=Y(rG)/t$. Then
+$$
+            x=t^2,\qquad z_0^2=x^2+3,\qquad z^2=z_0^4-12.
+$$
+These identities produce points on two other fixed curves with the very same twisting character.
+
+First set $U'=2(z+z_0^2)$ and $V'=2z_0 U'$. Since $U'^2-4z_0^2U'+48=0$, one has $V'^2=U'^3+48U'$. Thus $P_0=(U'/4,V'/8)$ lies on the fixed $E:Y^2=X^3+3X$. The conjugate $P_0'$ is obtained by replacing $z$ with $-z$ and has a different abscissa. At any $q\mid d$, the rational quantities $x,z_0$ are integral, the two points have the same reduction, and the good reduction argument at ramification index two applies verbatim to their nonzero difference. It yields a rational point of infinite order on $E^{(d)}:Y^2=X^3+3d^2X$.
+
+For the third point take $X'=1/x^2$ and $Y'=zz_0/x^3$. This time
+$$
+ Y'^2=1+9X'+15X'^2-9X'^3,\qquad
+ (9Y')^2=(5-9X')^3-156(5-9X')+736 .
+$$
+The resulting point on $\mathcal B:W^2=T^3-156T+736$ is itself anti-invariant. This is the $-3$ twist of the curve obtained by quotienting $\mathcal A$ by $\langle(0,0)\rangle$: the quotient has equation $y^2=x^3-8x^2+4x$, whose short coefficients are $-52/3,-736/27$. At a prime $q\mid d$ one has $F(x)=0\bmod q$, hence $x$ is a unit since $F(0)=-3$. Also $z_0$ is a unit, because $z_0=0\bmod q$ would give $z^2=-12\bmod q$ instead of zero. The point is integral on $\mathcal B$ at $q$, has nonzero ordinate in characteristic zero, and specializes to a point of order two. The curve has good reduction at $q$ by the displayed twist and isogeny. Its double is nonzero and belongs to the torsion-free formal group. We obtain a rational point of infinite order on $\mathcal B^{(d)}$, and hence one on $\mathcal A^{(-3d)}$.
+
+The three fixed factors $E_1,E,\mathcal B$ have respectively CM by $\mathbf Q(\sqrt{-3})$, CM by $\mathbf Q(i)$, and no CM; for the last assertion $j(\mathcal B)=140608/3$. They are pairwise geometrically non-isogenous. The new two curves both have conductor $288=2^5\,3^2$ and root number $-1$, as can be checked from their weight-two newforms 288.2.a.a and 288.2.a.b. As $d=1\bmod8$ and $3\nmid d$, their twisted root numbers both equal $-\operatorname{sgn}d$. The third root number, for $E_1^{(d)}$, equals $\operatorname{sgn}d$. Thus all three Mordell–Weil groups have positive rank. For every one of the three factors of even root number, the analytic rank is at least two, by the same rank-zero theorem. The sum of their three analytic ranks is at least four for $d>0$ and at least five for $d<0$. This follows on three distinct curves. Establishing a second independent rational point on any individual even-sign factor would require a further argument. [The two conductor-288 systems and their Fricke signs](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/288/2/a/) · [The model of $\mathcal B$ in class 288.b](https://www.lmfdb.org/EllipticCurve/Q/288/b/)
