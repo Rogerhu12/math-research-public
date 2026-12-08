@@ -17,3 +17,8 @@
 任真商域k无需CM/类数1：norm1主元可在自己split浅pole r=1(P²)非unit，真实Tate symbol把该位换成唯一单位y，得同一primitive行Σp^{h−e}cL(v)=−(α^12−1)/(Pη)。单浅pole首项B为p^{h+j}次幂当且仅当π^12=1 modp^{h+j}，额外任多深pole无效。R1318二挠sign给全部候选k，射线/反范数Kummer交域兼容逐域标pole，构造任signed squarefree D、任有限P集的J=1728+D(a/(R^L b^{L²}))²，任多新deep poles而所有原ℓ>37满像。
 核验：root逐字读23459母稿及R1318§1，独立核每处主idèle的Artin正反方向、P和P²真实有限平坦character、带p类数仍可用及全部候选域ray/Kummer交域；height/kummer全文复核，root核Lenstra–Stevenhagen原文题名及ray-class degree-one出处。
 实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-two-rational-power-classes-at-every-split-pole-of-the-original-curve.md完整证明及五表同步。
+原五域每一真split pole及完整P=p^h：Tate primitive line给J为P次幂，精确c4=Z²g′(x_i)²使Z/(η/g′_i)、固定Q₂/v_i同时为P次幂，且同一cusp满足旧反范数行。外2d正估值列阶M₊与全部反范数/固定单位Kummer独立；原nonpower给四域所有p>37、163有效阈值后M₊≥P。命名cusp条件比例≤1/(PM₊)，全部≤3/(PM₊)，并有旧反范数及纯cusp ratio均通过而真Tate行失败的有效prime测试。只对split真pole新增限制，条件密度不当原Y素因子分布。
+核验：root逐字核19003全文；global/kummer分别全文独审。独立核Tate完整P、c4所有缩放、正负共轭估值Kummer分离、三cusp共用及§4先定classes后local lift的量词；未把条件密度当实际Y分布。
+实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

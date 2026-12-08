@@ -23,3 +23,13 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：splitnorm
+
+**R2119-two-rational-power-classes-at-every-split-pole-of-the-original-curve**（已证明）：[完整证明](results/R2119-two-rational-power-classes-at-every-split-pole-of-the-original-curve.md)。原五域每一真split pole及完整P=p^h：Tate primitive line给J为P次幂，精确c4=Z²g′(x_i)²使Z/(η/g′_i)、固定Q₂/v_i同时为P次幂，且同一cusp满足旧反范数行。外2d正估值列阶M₊与全部反范数/固定单位Kummer独立；原nonpower给四域所有p>37、163有效阈值后M₊≥P。命名cusp条件比例≤1/(PM₊)，全部≤3/(PM₊)，并有旧反范数及纯cusp ratio均通过而真Tate行失败的有效prime测试。只对split真pole新增限制，条件密度不当原Y素因子分布。
+
+核验：root逐字核19003全文；global/kummer分别全文独审。独立核Tate完整P、c4所有缩放、正负共轭估值Kummer分离、三cusp共用及§4先定classes后local lift的量词；未把条件密度当实际Y分布。
+
+
+本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

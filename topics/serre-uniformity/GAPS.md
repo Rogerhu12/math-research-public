@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-two-rational-power-classes-at-every-split-pole-of-the-original-curve**（已证明）：[完整证明](results/R2119-two-rational-power-classes-at-every-split-pole-of-the-original-curve.md)。原五域每一真split pole及完整P=p^h：Tate primitive line给J为P次幂，精确c4=Z²g′(x_i)²使Z/(η/g′_i)、固定Q₂/v_i同时为P次幂，且同一cusp满足旧反范数行。外2d正估值列阶M₊与全部反范数/固定单位Kummer独立；原nonpower给四域所有p>37、163有效阈值后M₊≥P。命名cusp条件比例≤1/(PM₊)，全部≤3/(PM₊)，并有旧反范数及纯cusp ratio均通过而真Tate行失败的有效prime测试。只对split真pole新增限制，条件密度不当原Y素因子分布。
+
 **R2119-principal-ideles-at-their-own-shallow-poles-and-all-original-quotient-fields**（已证明）：[完整证明](results/R2119-principal-ideles-at-their-own-shallow-poles-and-all-original-quotient-fields.md)。任真商域k无需CM/类数1：norm1主元可在自己split浅pole r=1(P²)非unit，真实Tate symbol把该位换成唯一单位y，得同一primitive行Σp^{h−e}cL(v)=−(α^12−1)/(Pη)。单浅pole首项B为p^{h+j}次幂当且仅当π^12=1 modp^{h+j}，额外任多深pole无效。R1318二挠sign给全部候选k，射线/反范数Kummer交域兼容逐域标pole，构造任signed squarefree D、任有限P集的J=1728+D(a/(R^L b^{L²}))²，任多新deep poles而所有原ℓ>37满像。
 
 **R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor**（已证明）：[完整证明](results/R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor.md)。同一真ξ两矩：Pℒ_q=24W_q log_p(π/π̄)/√−d modP²在所有Q*素含q3全成立，含u0正负与0<u<h精度。若真实cusp行加权赋值唯一最小v<h，则有f=v_p(m_q)≤v且skew指数落[h−v+f,h+v−f]或trace指数落[h,h+v−f]；v0迫p∤m且恰h。再加(ξ/ξ̄)^(p+1)=1 modp^(h+v+1)，两不同q必须同达低对数阶，h1还须两个真W残类不同；p^(h+v+1)|Z可付主元条件。全A[2P]与非零单位三符号、两地G局部P幂的CRT相容。
