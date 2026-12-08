@@ -1,0 +1,8 @@
+{
+  "source_commit": "bfdbe688f80a05e4e1b45ba7c634df0d12e78909",
+  "retained_current_manifest": "results/runs/48123057356/extension-1-H080-fixed-sync-return310-eight-steps-and-672-tiles-exact-native-cycle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2280,
+  "tracked_directory_before_bytes": 198800659,
+  "registry_sha256": "4b56b6c5f5db2cefb428df688bd80ef5270462cb9e16fd16c1dd294df5e67666"
+}
