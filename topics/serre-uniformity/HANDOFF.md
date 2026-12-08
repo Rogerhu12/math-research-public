@@ -56,3 +56,13 @@ root负责完整正式证明及五表；global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：positive_depth
+
+**R2118-ordinary-frobenius-at-every-positive-contact-depth**（已证明）：[完整证明](results/R2118-ordinary-frobenius-at-every-positive-contact-depth.md)。原同Eisenstein比较的每个positive opposite q7mod12，包括3|v_qJ的inactive接触，实际Frobenius相位比较给4q=a²+3b²且2^{b−1}P|a；仅ratio−1恰损一层2。Chen8的整段triple zero由固定B_|2k−1|(G+T)给出，完全在旧U之外；simplezero为B_|2k+1|(G+T+Z)，两列每个q19mod24皆≥4P²。精确5倍点给k=0或1mod5；h+16在8层无此类额外prime。全深量词新增，未界任大k。
+
+核验：源8d9e3579/829304d7全文9739 root/height双审；根精确Q算术核5G/5(G+Z)，整数多项式乘法核h+16 norm；全深同special fiber、相位factor与准确2层损失均核。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

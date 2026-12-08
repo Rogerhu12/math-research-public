@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-ordinary-frobenius-at-every-positive-contact-depth**（已证明）：[完整证明](results/R2118-ordinary-frobenius-at-every-positive-contact-depth.md)。原同Eisenstein比较的每个positive opposite q7mod12，包括3|v_qJ的inactive接触，实际Frobenius相位比较给4q=a²+3b²且2^{b−1}P|a；仅ratio−1恰损一层2。Chen8的整段triple zero由固定B_|2k−1|(G+T)给出，完全在旧U之外；simplezero为B_|2k+1|(G+T+Z)，两列每个q19mod24皆≥4P²。精确5倍点给k=0或1mod5；h+16在8层无此类额外prime。全深量词新增，未界任大k。
+
 **R2119-all-original-neighbor-characters-on-one-mordell-curve**（已证明）：[完整证明](results/R2119-all-original-neighbor-characters-on-one-mordell-curve.md)。同E全部原p的真实正quadratic characters D_p两两不同；ramification矩阵给span维s≥t1+ceil√t3，未冒称全独立。两ε靶在真实三分线域内实L=Q∛Δ统一同一Mordell B；原R=(c4,c6)在存在原p>37时必无限阶，两个剩余挠J用5/7/13真迹全排。非整J除最大p外各Y_p无限阶，故rank B(LF_T)≥t；整J大p除最大两者外亦各贡献独立character。旧反分歧R15/R2073不重复计新，未取得所需uniform rank上界。
 
 **R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles**（已证明）：[完整证明](results/R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles.md)。在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
