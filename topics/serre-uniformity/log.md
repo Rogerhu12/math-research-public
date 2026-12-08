@@ -184,3 +184,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 任非CM原E、任p>37及真实K，无U/V/整性/分母条件：若2或3在K split，其上普通理想类阶只能1或≥5。主2仅−7，主3仅−8/−11；二三皆裂时两类均阶≥5。任真split q的主幂使同一个好Frob整数的T12e−T12被全P⁺整除，实际pole只安全加入(q−1)²。范数关系穷尽e≤4后六核心域23/31/59/83/107/308由精确整数证书全排，107残313因split再排。任分母J=1728±23(a/b)²且a,b奇得全p>37满；结合Watkins已发表h2完整表与旧R119/R2097，任原K普通类数2亦全排。更大类阶仍开放。
 核验：root/global/kummer三次全文审与BigInt重跑；root直读Watkins已发表Table4并独立枚举h2十八域；实际whole P⁺、潜在pole平方列及非零性均核。
 实际pull回执：run47995037155/job147676906343 actual git pull --rebase：公2026-12-08T17:48:07Z已读dca510054b5f7ada0925e9f3af2a87230e8ba0fd，私2026-12-08T17:54:04Z已读2be1057318efb39311501f75669ed9b6a6a1b3d0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+2026-12-08 18:10:45 UTC / Astra-serre-272e3495-20261206：results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md完整证明及接续记录同步。
+任实际P、原K可不同，0<J<1728且二三处无额外极时，同一普通pole类b给各保留层的真接触预算：j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)，两精度不等则原J与J−1728两侧均强制。原Tate给LB≥2h，唯一最小则等。附节4进一步取m=P/b的最大素p、p^d∥m；若真实系数单位深度Up>LB，每s|m/p^d及每j≤d两侧各有不同原素r>p，精确order sp^j/2sp^j、2sp^j|r−χF(r)，并保同一r的完整重数预算≤j−1+LB−d。共2dτ(m/p^d)互异素；h=d=1、LB=2时全部exact p深1且p不整除原重数，包括s=m/p的whole 2m。类阶、系数深度与正接触仍可任大。
+核验与边界：复合指标附节全文完成；根核对倒数根导数符号、系数素精确剥除、最大素给p∤φ(2s)及r>p后的原重数公式。两同伴对同一附节复算通过；只扩展原结论，不新增重复条目。同步修正原表格一处公式换行。
+实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。

@@ -1,6 +1,6 @@
 # A digit at the actual poles forces an exact prime and contact multiplicity at the two original elliptic invariants
 
-**状态：已证明。** 会话 Astra-serre-272e3495-20261206。冻结源 blob `3a4f0e20e59da3c30c040e75ca12764c3d456c53`；root、global、height 全文复核。原实际商域可以变化；同一原分母、同一普通类阶及原 $j,j-1728$ 的真实估值贯穿全部层数。
+**状态：已证明。** 会话 Astra-serre-272e3495-20261206。冻结源 blob `3a4f0e20e59da3c30c040e75ca12764c3d456c53`；root、global、height 全文复核。附节4源 blob `beadc11a332a792d16498adc8b43cb93a39c5bf6`。原实际商域可以变化；同一原分母、同一普通类阶及原 $j,j-1728$ 的真实估值贯穿全部层数。
 
 
 Let $E/\mathbf Q$ be non-CM and let $J=j(E)$ be nonintegral, with $0<J<1728$, $v_2J\ge4$ and $v_3J\ge3$. Let $P$ be any product of actual attained layers $p^{h_p}$ of nonsplit Cartan normalizers at distinct primes $p>37$, and let $k_p$ denote the actual quotient field at $p$. There is no common-field or CM-comparison hypothesis. Write $B=\operatorname{den}J>1$, $F=\mathbf Q(\sqrt{J(J-1728)})$ and $\chi_F$ for its quadratic character. In the notation of [the ordinary pole class](../results/R2119-one-ordinary-ideal-class-for-the-simultaneous-local-powers-at-all-original-poles.md), let $b\mid P$ be the order of the class of the signed original pole ideal. The stated $2,3$ conditions give $S=\varnothing$. The field $F$ is imaginary quadratic. Hence there is $u\in F$ of norm one, with
@@ -28,8 +28,7 @@ Let $T_p$ be the integral polynomial determined by $T_p(Z+Z^{-1})=Z^p+Z^{-p}$. D
 $$
 \begin{array}{c|c}
  p\nmid \operatorname{num}(J(J-1728))
-       & C_j=j-1+v_p(T_p(t)-t)-d \
-$$2mm]
+       & C_j=j-1+v_p(T_p(t)-t)-d \\[2mm]
  v_p(J)>0\ \text{or}\ v_p(J-1728)>0
        & C_j=2(j-1)+v_p(J(J-1728))-2d .
 \end{array}                                                           \tag{1}
@@ -173,6 +172,79 @@ If the two numbers differ, both logarithms have valuation exactly their minimum.
 Finally, on the actual poles one has the rational identity $\log B=\sum_{q\mid B}a_q\log q$ in $\mathbf Q_p$. The original Tate congruence gives $q=\chi_{k_p}(q)\bmod p^h$, hence $v_p(\log q)=v_p(q-\chi_{k_p}(q))$. Since $(p-1)$ is a unit, $v_p(\log B)=L_B$. This proves (3), including its uniqueness assertion. The theorem does not assume a bound for the size of $F$ or that any selected prime has multiplicity one.
 
 
+
+## 4. The same primes at composite indices with a deep coefficient unit
+
+Keep all the hypotheses of the theorem above. Let $m=P/b>1$ and now take $p$ to be the largest prime divisor of $m$, with $p^d\parallel m$. Use the common element $z=z_0$ with $u=z^m$; here the trace denominator $c$ satisfies $c^m=B$. In particular $v_p(\log c)=L_B-d$. Put
+
+$$
+ U_p=\begin{cases}
+   v_p(T_p(t)-t),&p\nmid\operatorname{num}(J(J-1728)),\\
+   \tfrac12 v_p(J(J-1728)),&p\mid\operatorname{num}(J(J-1728)).
+ \end{cases}
+
+$$
+Suppose that $U_p>L_B$. For each $s\mid m/p^d$ and $1\le j\le d$ there exist **two different original primes** $r$, one at a positive contact of $J$ and the other at a positive contact of $J-1728$, for which
+
+$$
+ 2s p^j\mid r-\chi_F(r),\qquad
+ v_p(r-\chi_F(r))+v_p(w)\le j-1+L_B-d,\qquad 2\mid w.                \tag{13}
+
+$$
+Here $w$ is the full valuation of the designated original contact. The $2d\,\tau(m/p^d)$ primes supplied by all sides and indices are pairwise distinct. Thus under the unique-pole minimum $L_B=2h$ one has the bound $j-1+2h-d$ in (13). When $h=d=1$ and $L_B=2<U_p$, every divisor $s\mid m/p$ gives both a numerator prime and a shifted prime divisible in the residue-order sense by $2sp$ **with exactly one factor $p$** in $r-\chi_F(r)$ and with $p\nmid w$. Choosing $s=m/p$ in particular imposes the whole $2m$ congruence and the exact multiplicity restriction at the very same two primes. If the coefficient unit fails the additional inequality, the earlier single-index conclusions still apply.
+
+To prove this, choose a completion of $F$ at $p$ as before and write $z=\xi\exp Z$, where $\xi$ is the Teichmüller unit. Then $\xi^p=\xi$ or $\xi^{-1}$. Indeed this holds in the split or inert unramified cases by the norm-one condition; in a ramified quadratic completion conjugation is trivial on the residue field, so $\xi^2=1$. We have $v_p(Z)=U_p-d$. In the first row this is (7) applied to $u=z^m$; in the second, $\xi^m=\pm1$ is the endpoint sign and
+
+$$
+ v_p(u-\xi^m)=v_p(\exp(mZ)-1)=d+v_p(Z)=\tfrac12v_p(J(J-1728)).
+
+$$
+Thus $v_p(Z)>v_p(C)$, where $C=\log c$, in both cases. It is not necessary that $\xi=\pm1$ in order to use the endpoint hypothesis.
+
+Let $t'=s$ for the numerator side or $t'=2s$ for the shifted side, and let $n'=t'p^j$. Evaluate
+
+$$
+ Q=c^{f}\Psi_{n'}(a/c)=(c/z)^f
+          \frac{\Phi_{t'}(z^{p^j})}{\Phi_{t'}(z^{p^{j-1}})},\qquad
+ f=p^{j-1}(p-1)\varphi(t')/2,\quad a/c=z+z^{-1}.                    \tag{14}
+
+$$
+The ratio follows from $p\nmid t'$ and applies also for $t'=1,2$. Every prime of $s$ is less than $p$; hence $p\nmid\varphi(t')$ and $v_p(f)=j-1$. Put $X=\xi^{p^{j-1}}$, $y=p^{j-1}Z$ and $\Phi=\Phi_{t'}$. Work temporarily in the unramified extension containing $\mu_{t'}$. As $p\nmid t'$, distinct $t'$-th roots have distinct residues. If $\Phi(X)\ne0$, it is a unit, and
+
+$$
+                 \Phi(X\exp y)/\Phi(X)=1+O(y).
+
+$$
+If $\Phi(X)=0$, it is a simple root and
+
+$$
+            \Phi(X\exp y)/(X\Phi'(X)y)=1+O(y).
+
+$$
+The notation means the difference is in $y\mathcal O$; factor the polynomial into its distinct linear factors. At a matching root use $(\exp y-1)/y=1+O(y)$, valid since $p\ge41$ and $v_p(y)\ge1/2$. The same estimates apply at $X^p$ and $py$. The root condition at $X$ and $X^p$ is the same. Consequently (14) has precisely one rational factor $p$ if $X$ is a root of $\Phi$, and none otherwise.
+
+The quotient of the two constant terms in (14), after this possible $p$ is removed, is a root of unity. If $X^p=X$ the quotient equals one. If $X^p=X^{-1}$ use the reciprocity identity $\Phi(Y^{-1})=\varepsilon Y^{-\varphi(t')}\Phi(Y)$ with $\varepsilon=-1$ at $t'=1$ and $+1$ otherwise. At a nonroot the ratio is $\varepsilon X^{-\varphi(t')}$. At a root differentiate this identity at $X$ to obtain
+
+$$
+       \frac{X^{-1}\Phi'(X^{-1})}{X\Phi'(X)}
+                           =-\varepsilon X^{-\varphi(t')}.
+
+$$
+The same assertion thus holds in the root case, with the required minus sign. These units and the Teichmüller factors of $(c/z)^f$ have logarithm zero. By the two estimates just proved,
+
+$$
+         \log\big(Q/p^{v_p(Q)}\big)=fC+O(p^{j-1}Z),
+      \qquad v_p\!\left(\log\big(Q/p^{v_p(Q)}\big)\right)
+                                   = j-1+L_B-d.                        \tag{15}
+
+$$
+Here the contribution $-fZ$ is in the indicated error, and the log on every displayed principal factor is valuation preserving. Strict dominance follows from $U_p>L_B$.
+
+Every remaining divisor prime $r$ of $Q$ is prime to $c$ by monicity. A prime $r\mid 2s$, $r\ne p$, cannot divide $Q$: in characteristic $r$ every root of $\Phi_{n'}$ would have order $n'/r^{v_r(n')}$ if $r\mid n'$ and order $n'$ otherwise. Either order is divisible by $p^j$. In the quadratic residue algebra the norm-one element has order dividing $r-1$ or $r+1$; in the ramified case its reduction is $\pm1$. Since $r<p$ and $p-1$ is even and greater than two, no such prime is possible. The same argument gives $r>p$ for every remaining prime. It follows that $r\nmid m$, even if the original $P$ has a larger coefficient whose entire layer was lost to $b$. At every such $r$, $z$ has exact order $sp^j$ on the first side and $2sp^j$ on the second. These orders force $F$ to be unramified at $r$ and give (13)'s first divisibility, including the factor two on the odd-order side since $r$ is odd. They distinguish all sides and all indices. As $r\nmid m$, the exact order gives $w=2v_r(Q)$ by the same square identities as in §1, now for $u=z^m$. Applying the logarithmic sum (6) to (15) proves the other assertions. No primitive-prime multiplicity estimate is used.
+
+
 ## 核验：同一个素数与两种精度
 
 root 独立计算普通剩余处两槽的 $Z$ 系数差为 $-2X/(X^2-1)$ 模 $p$，确为单位。两原精度不同则两槽均取最小赋值，相等则差消去分母项而保留至少一槽；不由一次抵消推出两槽都消失。端点处 $v(Z)\ge1/2$，剥去的系数素恰一次，$\sinh$ 与 $\cosh$ 的二次主项差 $(p^2-1)/3$ 是单位。正文阶乘估值对所有后项严格成立，故特殊剩余与二次域在 $p$ 分歧均已支付。每个输出素 $r\ne p$ 的真实接触重数为 $2v_r(Q_i)$，即便 $r$ 是另一原系数素仍成立；不误加另一层指标的 LTE 项。示例的逆向结论明确区分两侧皆缺与 $C_1>1$ 时任一侧缺。原类阶、原系数精度及接触支撑仍可同时增大，未从这些精确必要条件得到绝对异常素数界。
+
+附节4对同一 $m=P/b$ 使用最大素因子 $p$，故 $p\nmid\varphi(2s)$；真正选出的素数均大于 $p$，从而不整除 $m$，接触重数没有额外指标的 LTE 项。端点剩余不强设 $z$ 的 Teichmüller 部分为 $\pm1$；倒数根处的导数比保留负号，且仅剥去精确的一次系数素 $p$。当 $U_p>L_B$ 时两侧的对数都由同一分母项严格主导，才推出所有复合指标的双侧结论。
