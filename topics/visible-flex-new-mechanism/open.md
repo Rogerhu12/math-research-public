@@ -23,7 +23,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-同一冻结fine5/2048名义肩的第18真物已严排，D₀≥9.285656508598、reach≤.928564010209。第19物的同组足解除此冲突，d=9.28576248，五项实际全域价格均降（两闭面.021744/.020221、三曲域.127324/.127389/.039988）。其连续法管与固定g仍欠，新极区宽度沿同一真实19物求解。 [有向双物对照](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md) · [第19步原件](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md)
+原18冻肩物已由有向弦/径严排。19物的五个全闭价均降。放宽同一物的真极区到.00060后，两条真实裁截线拟合的35841/98817维全域价为.12762185/.12763329；.030高度步虽降两价，真径窗空。带全足焦/径、七高度系数的原生续程只恢复已存双PDE。裸原极帽全角双焦已证|κ|<.90，世界变形后的全管及冻结同g仍开。 [有向18/19对照](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md) · [拟合双价与工件](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)
 
 ## C exact jet extension
 

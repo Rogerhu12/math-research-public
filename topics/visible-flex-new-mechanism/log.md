@@ -508,3 +508,4 @@
 - 2026-12-08 12:40:29 UTC / root：按根§15普通删除13份11-28/29可重算完整原生返回，共2048995B；旧请求/配置/源码/小回执保留，旧对象由7d16594d和清单blob可取，无旧科学重跑。
 
 - 2026-12-08 12:41 UTC / cap-metric：48056929403、48057480639、48057584659将[八步真修改环面](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)的初径、宏、全时焦与全双足闭合。再独立的48056882628/48059062787各接受七个真实物理/材料/目标步，后者21760变量65相log .380593/相对.445016。冻结目标的48058071030因普通五次预滤系数非SPD中止；新0e6e7c83以逐系数相对正定门重建同一物上的单一目标并实价全域。
+- 2026-12-08 12:45 UTC 全域B：48058778857真实完成两条等值裁截界上的两套整物场/物理压力。倾向下降的.030高度步不合径窗。原极帽有向1660346节点证焦距>10/9；已按原完整曲面新触带全足几何的七变元后继cf346d47。 [工件与真实数字](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)

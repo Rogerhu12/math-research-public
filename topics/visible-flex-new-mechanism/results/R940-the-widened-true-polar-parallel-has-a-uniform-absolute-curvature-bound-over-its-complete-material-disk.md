@@ -21,3 +21,7 @@ $
  V_{ij}\longmapsto DP\,V_{ij}+D^2P[E_i,E_j].
 $
 The transformed graph's two focal pencils follow from dotting with its transported unit normal and its new first fundamental form. This formula avoids differentiating the clipped graph a third time. A proof for the complete transformed pole requires directed enclosures for every world-map derivative on each box as well as the raw result above.
+
+## Direct global pencils for the sharper radius
+
+The direct mode of the [reproducible verifier](../scripts/r940_certify_the_actual_upper_and_lower_focal_bounds_of_the_widened_true_polar_parallel.mjs) certified the absolute raw parallel curvature bound .90 in 830,174 leaves, 1,660,346 node visits and maximum binary depth 27. Set $u=.90/(1+.94(.90))$ and $l=-.90/(1-.94(.90))$. On the true inner graph with six-jet metric $G$, let $H=(1-S)D^2_U b-S'\,db^2/(2e)$, pulled back to the actual chart. Its second form is $H/\sqrt{1+|\nabla_U f|^2}$. The test encloses the full two-by-two pencils $uG-H$ and $H-lG$ by their positive diagonal minors and determinants. The true square-root denominator is at least one, so both enclosing inequalities hold also for the second form. The curvature transformation then gives $|\kappa_i^{\rm pole}|<.90$ on the complete unmodified polar parallel, hence focal radius greater than $10/9$. The small analytic core and the constant flat region are covered separately as above. This conclusion concerns the original geometric source before the later world maps.
