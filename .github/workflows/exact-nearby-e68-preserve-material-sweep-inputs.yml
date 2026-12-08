@@ -1,0 +1,66 @@
+name: Preserve four verified inputs for the queued radial sweep
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-preserve-material-sweep-inputs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Read repository rules and copy the four original ZIP streams
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          mkdir "$RUNNER_TEMP/retained"
+          cd "$RUNNER_TEMP/retained"
+          python - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, zipfile
+          source = [
+              ('common',47998180140,16139752698,183841094,'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7'),
+              ('lower',47998180140,16138944392,549657980,'258b9de8875c7c83c3b1d97bb4199789ab5d7a0d27da57b73ce0decfe24d3bb2'),
+              ('radial',47998905655,16141330248,159469,'0200d56c598f3194d02e1eb3362dc9df3a4149c8f4da8dd754022635eafefb73'),
+              ('features',48001598866,16141936990,1054346,'a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d'),
+          ]
+          manifest={}
+          for key,run,aid,size,digest in source:
+              target=pathlib.Path(key+'.zip')
+              with target.open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{aid}/zip"],stdout=f,check=True)
+              with target.open('rb') as f:
+                  if target.stat().st_size!=size or hashlib.file_digest(f,'sha256').hexdigest()!=digest:
+                      raise ValueError(('original archive identity',key))
+              members={}
+              with zipfile.ZipFile(target) as z:
+                  for name in z.namelist():
+                      if name.endswith('/'):continue
+                      if name in members or pathlib.PurePosixPath(name).is_absolute() or '..' in pathlib.PurePosixPath(name).parts:
+                          raise ValueError(('invalid archive member',name))
+                      with z.open(name) as f:members[name]=hashlib.file_digest(f,'sha256').hexdigest()
+              manifest[key]=dict(run=run,artifact=aid,bytes=size,archive=digest,members=members)
+          result=json.dumps(manifest,sort_keys=True,indent=2)
+          pathlib.Path('manifest.json').write_text(result+'\n')
+          print(result)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-material-sweep-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/retained/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
