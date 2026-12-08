@@ -201,3 +201,43 @@ $$
   \ \le\ \min_{q\mid\operatorname{den}j(E)}(\sqrt q+1)^2 .}               \tag{7}
 $$
 This bounds the product of the full $p$-parts common to **all original pole orders**; those exponents can exceed the corresponding maximal Cartan depths. The left side uses one fixed constant once for the entire product, and the right side has exponent one in the size of the least pole. Neither depends on selecting a favorable pole or distributing primes among different integral companions. For a family of $p\equiv1\bmod12$ having the same $K$, the twist in §4 can be made simultaneously: pick one prime to identify and remove the scalar inertia at all other odd primes unramified in $K$, using its good twist at that prime itself. At the other chosen primes finite inertia of the potential-good model is likewise scalar before the twist and the resulting curve is good. One may then use the single upper level $2^8\operatorname{rad}(D_{\rm odd})^2$. For varying $K$ or arbitrarily large pole primes, (7) is an effective necessary condition; it supplies no absolute bound on all the original inputs.
+
+
+
+## 9. The remaining potentially good types at the residual prime
+
+The one-curve descent and the common-modulus estimate (7) extend to **all** original exceptional primes $p>37$. At a residual prime where a quadratic twist does not suffice for good reduction, the lower curve has the same potentially good tame inertial type there; its conductor now includes $p^2$. This last change is essential. We retain the good-$p$ formulation and prime-to-$p$ levels of §§1–8 in their original scope.
+
+For a finite family $\mathcal P$ normalize $E$ by one quadratic twist as in §8 at the genuine poles and at those residual primes where a quadratic twist suffices for good reduction. At the other residual primes use the resulting $E_0$ itself. Let
+$$
+ N_{\rm pg}=\prod_{\ell:\,v_\ell j(E_0)\ge0}
+                   \ell^{\,f_\ell(E_0)}
+$$
+be the full conductor contribution at all places of potentially good reduction, including every remaining additive residual prime. Take $L$ divisible by $N_{\rm pg}\prod_{q\in\Sigma(p)}q^2$ for each $p$. The constants $C(L)$ of §8 work as written and the true finite modules, simultaneous preserved poles and their valuations have precisely the same conclusions. At a retained prime $p$ with nonquadratic reduction replace “good at $p$” by “potentially good at $p$ with the specified tame type and conductor exponent two.” With $\Sigma(p)=\varnothing$ for all $p$ the single companion has integral $j$ and conductor $N_{\rm pg}$. In particular
+$$
+ \frac{\displaystyle\prod_{p\in\mathcal P}p^{m_p}}
+      {\displaystyle\gcd\!\left(C(N_{\rm pg}),\prod_{p\in\mathcal P}p^{m_p}\right)}
+       \le \min_{q\mid\operatorname{den}j(E)}(\sqrt q+1)^2                  \tag{8}
+$$
+for every nonintegral original $j$, with the same simultaneous good-fibre divisibilities as in §8. The level $N_{\rm pg}$ may vary with the input.
+
+We give the integral modularity argument at the additional residual primes. Use Conrad–Diamond–Taylor, *Modularity of certain potentially Barsotti–Tate Galois representations*, JAMS 12 (1999), §§1.2–1.3 (weak type, acceptability and strong acceptability), §5.1 (local types and Corollary 5.1.2), Theorem 5.4.2(1). For the local classification use Savitt, *On a conjecture of Conrad, Diamond, and Taylor*, Duke Math. J. 128 (2005), in the author's corrected version, Theorem 6.23(2). The latter gives the actual smooth local ring in the required level-two inertia cases. [Conrad–Diamond–Taylor](https://math.stanford.edu/~conrad/papers/cdtmaster.pdf) · [Savitt, corrected version](https://math.jhu.edu/~savitt/papers/pdfs/cdt_corrected.pdf#page=42)
+
+At a residual prime under consideration the original reduction is potentially good supersingular. For $p>3$ the degree of the tame good-reduction extension over the maximal unramified field divides $6$ or $4$. After omitting the quadratic-good cases the inertia has order $e=3,4,6$. Its special-fibre automorphism of order $e$ forces $j=0$ for $e=3,6$, or $j=1728$ for $e=4$. Supersingularity therefore gives $p\equiv-1\bmod e$. In the Weil–Deligne representation of the actual potentially Barsotti–Tate module the two inertia eigencharacters are inverse, each of order $e$; their determinant is unramified on the Weil–Deligne side. Frobenius exchanges them since $p\equiv-1\bmod e$. Write the tame type
+$$
+        \tau=\widetilde\omega_2^{\,u}\oplus
+                   \widetilde\omega_2^{\,pu},\qquad (p+1)\nmid u .
+$$
+The order $e>2$ ensures that the two characters are distinct. Its associated weight-two local automorphic type has conductor exponent two, as is also seen by its nontrivial tame inertia on both lines and zero monodromy.
+
+The residual inertia is semisimple of order prime to $p$ since $K$ is unramified at $p$ and the entire actual residual inertia lies in the nonsplit Cartan. It has distinct level-two characters, exchanged by the residual Frobenius: the original twelfth-power fundamental-character formula on inertia in R21 gives projective inertia order at least $(p+1)/\gcd(p+1,12)>2$, and a Frobenius is exterior since $K$ is inert. Thus the centralizer of the local Galois group consists of scalars even over the algebraic closure. The same argument used in §2 proves absolute irreducibility on the requisite global quadratic subgroup. The residual representation is modular. As in §2 one can minimize the prime-to-$p$ conductor by a Teichmüller Dirichlet twist unramified at $p$, and enlarge the coefficient DVR as in the cited theorems. The normalized finite determinant differs from the cyclotomic character by the prescribed prime-to-$p$ Teichmüller character.
+
+The local type ring is nonzero: the actual potentially Barsotti–Tate $T_pE_0$ defines a characteristic-zero point of that type. This is also why the reduction of this particular lattice modulo **every** $p^a$ is weakly of type $\tau$ in the precise definition in CDT §1.2 (factorization through the quotient cut out by the kernels of the characteristic-zero type points). The local centralizer and the distinct residual level-two inertia characters exclude the triangular cases of Savitt's theorem. His Theorem 6.23(2),(3) now gives the complete list
+$$
+ \{\omega_2^{1+u},\omega_2^{p(1+u)}\}
+ \quad\text{or}\quad
+ \{\omega_2^{p+u},\omega_2^{1+pu}\}
+$$
+and the fixed-type ring $\mathcal O[[B]]$, after the allowed coefficient extension. In the second case exchange $u$ and $pu$ in the unchanged inertial type: $p(1+pu)\equiv p+u\bmod(p^2-1)$. Thus both cases satisfy **the second strong-acceptability clause** of CDT §1.2, in addition to the one-variable acceptability bound. No arbitrary finite-level action is asserted to lift to characteristic zero.
+
+At the other places the finite point $E_0[p^a]\otimes\eta$ satisfies the very definition of type $(\Sigma(p),\tau)$ in CDT §1.3: at $v\notin\Sigma(p)\cup\{p\}$ residual inertia has prime-to-$p$ order and reduction is an isomorphism on the finite inertial image, by the Tate and potentially good arguments of §2. At the allowed primes the determinant is kept fixed. Theorem 5.4.2(1) identifies the universal **integral** deformation ring with its modular Hecke algebra, and Corollary 5.1.2 identifies the characteristic-zero product. These are the two assertions required to evaluate (3) and the separating-element identities at the finite point. After untwisting the forms have trivial character and weight two. At $p$ the nontrivial depth-zero nonsplit type in CDT §5.1 has conductor exponent two, giving the above upper level; away from $p$ the bounds in §2 apply. A recovered rational eigenform yields an elliptic curve. Its local representation at $p$ is potentially Barsotti–Tate of the given type (equivalently this local automorphic type has zero monodromy and the stated finite inertia), hence its elliptic curve has potentially good reduction there. Its $j$ is therefore integral at this last type of residual prime as well. Apply the purely integral and Galois arguments of §8, using the same $E_0$ at every prime. The first-exit unit calculation assuming local splitting at $p$ is not needed for (8).
