@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1331（四条普通 CM 分支与高斯非分裂 Rankin 格）**。固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。[完整证明](results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。
+
 - **R1333（两种分裂型共用的固定六次整数迹）**。六个真实分支的全部相对符号归为一个固定六次数域的整数迹。通常主部无限迫同一整数序列在普通与惰素分别被平方与立方整除；六分支的真实 Hasse 商和共同 Frobenius 系数均确定。无穷次失败尚未证。[完整证明](results/R1333-a-fixed-sextic-integer-trace-for-both-types-of-prime-in-the-original-heegner-test.md)。
 
 - **R1332（惰素尖点系数与原 CM 的单次晶体 Frobenius）**。通过真实 Fermat 映射保留单次 Frobenius 的矩阵系数、扭曲因子及旧标记，精确确定尖点系数与 Gross–Hopkins 归一的乘积；仍须读取完整原留数。[完整证明](results/R1332-the-inert-cusp-scalar-and-the-original-cm-crystalline-frobenius.md)。

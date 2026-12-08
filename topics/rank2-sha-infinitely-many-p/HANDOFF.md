@@ -45,3 +45,9 @@
 新脚本 [certify_a102_actual_conductor.py](scripts/certify_a102_actual_conductor.py) 已在同一 run 实际成功执行，纯整数区间及完整尾项证明实际导子 665856 的两种符号表达式均正；完整算法证明、输出区间与源码/系数哈希已补入 [R1331 源稿](notes/2026-12-08-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。原多导子脚本仍在失效终端的保存稿中，没有用摘要冒充恢复。新增 .github/workflows/rank2-sha-certify-a102.yml 是此次已授权计算的只读执行入口。
 
 R1331、R1334–R1338 全文已逐项核对，R1339 真实相对晶体 Frobenius 的两整列与完整两位迹也已核对，正接续正式登记。原主目标仍缺跨无穷研究素数的整分子非零；有限角色单位的全局二阶导数与原秩二曲线的扭曲分支必须区别。
+
+### R1331：四条普通 CM 分支与高斯非分裂 Rankin 格
+
+固定 C34、C3 与 A102 的秩输入完整，实际导子由 Tate 算法确定且解析秩一有已执行的纯整数证书。四条真实 CM 分支的底类及原非分裂格关系确定，高秩分量尚需非零。[完整证明](results/R1331-four-ordinary-cm-branches-and-a-nonsplit-gaussian-rankin-lattice.md)。
+
+实际同步：2026-12-08 02:12:25 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **852800ec7354bff4ea7d545f65ab4ed8a4c7b1c4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
