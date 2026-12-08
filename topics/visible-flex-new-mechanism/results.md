@@ -305,3 +305,5 @@
 - [整闭曲面上的内禀有限位移与双足管](<results/R940-intrinsic-first-and-second-derivatives-of-a-physical-displacement-control-both-feet-of-an-entire-thick-surface.md>)。75段540675材格的三阶导/正则性全封，48115366956在实际傅里叶速度上给出严格非零步 $2^{-146}$ 和全时 reach $>.2665000202$。[同一物上的两周期与面积回投](<results/R940-a-common-tangential-covector-eliminates-its-spatial-derivatives-from-the-complete-multiphase-gram-variation.md>)保住三积分量，单方向谱提案的独立76时最大对数比反升至1.068284。
 
 - [真实27→35、四个整球Green价和面积同降](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)。
+
+- 完整正帽的Gauss面积、极分解及单一连接势已归为[一个全盘方程](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。原.45两网世界法向的角导有反向；从保存 shape 重构的两圈面积差3.73/3.43ppm、极点散半径11.16/11.20，尚未实现精确帽。
