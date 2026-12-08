@@ -304,3 +304,8 @@
 ## 第119补篇
 
 [第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。](results/R57-one-hundred-nineteenth-supplement-the-four-original-elliptic-readings-of-the-signed-chord-product.md)
+
+
+## 第120补篇
+
+[第120：旧ray上F=Q(√73)惰q的完整族保两条split−3右闭腿及全部q-adic壳，双轮转定标给(Uq+1)D=(jB/2)f1。以真广义Jac除点扭子的p′ Frobenius和79独立Kummer构造generic π=i、D满p^a而jB=0的正密度原q；首项非零不传原角。](results/R57-one-hundred-twentieth-supplement-the-complete-split-reference-legs-of-the-auxiliary-level-hilbert-family.md)

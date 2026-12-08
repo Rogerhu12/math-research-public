@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-four-norm-three-quotients-116-20261208.md)逐字保留截至116的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -30,7 +30,9 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第118：generic Gaussian ray上CH²(E²,1)/p^a由四NS单位完整给出，原闭循环坐标为(2^−1,(2d)^−2,2d²,2d²)。四实际吹起函数有唯一常数及二阶接触证明；同一固定旧闭链族的规范平方根g_R=(k+rl)/(k−(1+i)l)逐颜色读出完整B，无平方或阶损失。其绝对类仍不消真实方向权重。 提交6347a37df0e7e4bac296cca75ca4b0f08354feff。
 
-第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。 本提交。
+第119：同一固定八层源给原E上两个真范数，±P、±Q的联合首项为uInv^{96n}B^−256V^{384a}，相撞亦用同一参数。全部dyadic四弦交比在原E²二次cover显式，根的平移由两条真实Miller割线及精确−8号确定；全β旧纤维与R94仍待比较。 提交59d80243b11b461090b41d0adf47dc99b76e1969。
+
+第120：旧ray上F=Q(√73)惰q的完整族保两条split−3右闭腿及全部q-adic壳，双轮转定标给(Uq+1)D=(jB/2)f1。以真广义Jac除点扭子的p′ Frobenius和79独立Kummer构造generic π=i、D满p^a而jB=0的正密度原q；首项非零不传原角。 本提交。
 
 ## 正在继续的原对象
 
@@ -38,7 +40,7 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 固定C:219s²=3(r²−1)(2r²+1)(r²+2)，R*=(13/5,396/125)，W=(1,0)，Y=2[R*−W]=ψ(P,Q)。完整norm3已转实际原±P、±Q的两个范数函数，正查其全部旧弦纤维与Miller正规化。不能只凭Abel和替完整除子。
 
-新候选在旧ray但F=Q(√73)惰q：split−3两闭腿有真贡献，必须付后再看Uq+1；非分裂torus平均与Uq不交换，取族导数可能经过未饱和子格，故抽象Steinberg无torus不变量不足。候选尚未登记为结论。118完整闭循环与原B方向函数已发布；119全部正文经根审与global独审通过，原Mumford平移号、联合首项及Miller根均已付。新的generic Kummer选择也说明120候选的首系数可真实停在Uq+1核，正文正在完成。
+120已付旧ray但F=Q(√73)惰q的两split−3闭腿，及全q-adic边界；真实Uq+1公式与generic primitive kernel均有完整证明。非分裂torus平均与Uq不交换，导数可能经过未饱和子格；实际反例已排仅由抽象Steinberg消失传首项的做法。118完整闭循环与原B方向函数已发布；119全部正文经根审与global独审通过，原Mumford平移号、联合首项及Miller根均已付。120同q深2a→a与79不分歧选择已根审及global全文审，非仅条件性反测。
 
 ## 同步与规则
 
@@ -56,8 +58,10 @@ native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-pr
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: cc2eea5e8f77a5e2099c4d9368bf12e9548c318f
-- api_fallback_checked_utc: 2026-12-08 20:38:23 UTC
+- api_fallback_checked_commit: 9336ee838894c96e296c8aee37df3f7ae37e01bd
+- api_fallback_checked_utc: 2026-12-08 20:44:57 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source47后global仅复查本题issue84新进展，最后仍是已登记2098f8fd/7528822908；没有新的全有限处预算或跨p非零。新双参母函数正用纯2t位移对齐原两个Miller支点，尚未登记其二维局部结果。
+
+20:40 UTC定向复查Banwait arXiv:2609.08431v1的水平问题原文，仍只给逐p判据，未发现该来源已有无穷p的输入；既有文献核查不重复登记为新结论。121双参母函数正逐项核对pure2t位移和两个迭代局部尺度，尚未以该候选声称原Miller身份。
