@@ -109,7 +109,6 @@ def main():
         u,W,L,aw=sleeve(m,139,q,wq);area=Area(W,L[k],aw)
         s=area.solve(target)
         if s is None:raise ValueError('no physical area continuation')
-        last=[None,i,None]
         qind,wind=profile_angles(8,46);ui,Wi,Li,awi=sleeve(m,171,qind,wind)
         independent=Area(Wi,Li[k],awi).evaluate(s)
         u=np.arange(181)*T/181
@@ -119,11 +118,14 @@ def main():
         rows.append(dict(time=i,pitch=float(vv),radius=R,soft_bulge=s,actual_area=area.evaluate(s),independent_area=independent,area_derivative=area.evaluate(s,True)[1],radius_times_curvature=radius*geo['curvature'],**geo))
         print('full actual equal-area shape',i,rows[-1],flush=True)
         # Price the physical material collar and every remote label after the real radius and normal frame change.
-        uu,qq=np.meshgrid(np.arange(65)*T/65,np.arange(73)*T/73-np.pi,indexing='ij');U=G.J(uu,1,0);Q=G.J(qq,0,1)
+        uu,qq=np.meshgrid(np.arange(65)*T/65,np.unique(np.r_[np.arange(73)*T/73-np.pi,0.,1e-6,-1e-6]),indexing='ij');U=G.J(uu,1,0);Q=G.J(qq,0,1)
         A,V=G.material_map(m,U,Q);a=A.a[0];b=V.a[0]
         raw,lf=load_field(m,a,b);F=raw+s*lf[k]
         T1=F[:,:,1,:]*A.a[1][...,None]+F[:,:,2,:]*V.a[1][...,None]
         T2=F[:,:,1,:]*A.a[2][...,None]+F[:,:,2,:]*V.a[2][...,None]
+        hardmask=np.abs(qq)<1.1e-6
+        true=G.asarray(G.hard(m,U,G.W.scale*Q),uu.shape)
+        rows[-1]['hard_position_and_tangent_error']=float(max(np.max(abs(F[:,:,0,:][hardmask]-true[:,:,0,:][hardmask])),np.max(abs(T1[hardmask]-true[:,:,1,:][hardmask])),np.max(abs(T2[hardmask]-true[:,:,2,:][hardmask]))))
         allG.append(np.stack([(T1*T1).sum(-1),(T1*T2).sum(-1),(T2*T2).sum(-1)],axis=-1))
         if i in (0,len(vtest)-1):marks.append(F[:,:,0,:].reshape(-1,3)[::5])
         record.update(held=rows)
