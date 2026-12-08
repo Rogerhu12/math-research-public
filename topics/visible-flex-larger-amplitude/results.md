@@ -95,3 +95,5 @@
 - [R1435 — A complete bending cylinder and one remaining cap](results/R1435-a-complete-bending-cylinder-and-one-remaining-common-metric-cap.md): exact whole annular g and planar tube, automatic material/image payment for any thick closure, actual rigid ears, and a finite stress constraint on the first central disk. Root ran the complete original five-state cold budget. The common-metric cap remains open.
 
 - [R1436 — Certified Minkowski-oval receiver and nonplanar collars](results/R1436-certified-minkowski-oval-receiver-and-nonplanar-collars.md): whole-time D<10,reach≥1,material≥2.10375 and positive image change; root80bit full-domain proof. Exact common-g waist/collars are retained; the outer common metric remains open.
+
+- [R1437 — Continuous D=1.58 and exact cylindrical marks for three complete C² maps](results/R1437-a-closed-material-map-with-certified-diameter-and-cylindrical-marks.md); immersion, reach, full common g and image change remain open. [Earlier complete weak-waist budgets](notes/2026-12-08-weak-waist-complete-original-returns.md).

@@ -1,0 +1,14 @@
+'use strict';const W=require('./weak_variable_cylinder_certificate'),{A,S,mul,c,div,T}=W.interval;
+const z=c(0n),one=c(1n),a=c(91n,100n),b=div(one,a),y=c(435n,1000n),y2=mul(y,y),Z=c(79n,100n),L=c(62n,100n),k2=c(266n,100n),tr=A(a,b);
+const scale=(x,i,j=1)=>mul(x,c(BigInt(i),BigInt(j))),sq=x=>mul(x,x);
+function isqrt(x){if(x<0n)throw Error('sqrt');if(x<2n)return x;let v=1n<<BigInt(Math.ceil(x.toString(2).length/2));for(;;){const w=(v+x/v)/2n;if(w>=v)return v;v=w;}}
+const sqrt=x=>[isqrt(x[0]*T),isqrt(x[1]*T)+1n],k=sqrt(k2),h=div(scale(S(one,y2),2),k),hp=div(scale(y,-4),k);
+function cap(p){const t=S(one,p),H=A(mul(p,a),mul(t,b)),J=mul(H,tr),N=sqrt(S(one,mul(J,y2))),q=[];
+ for(const e of [a,b]){const v=A(one,scale(mul(e,H),2));q.push([div(scale(mul(y,S(one,scale(mul(v,y2),1,3))),2),k),div(scale(S(one,mul(v,y2)),2),k),div(scale(mul(y,v),-4),k)]);}
+ q.push([A(Z,div(scale(S(mul(N,sq(N)),one),4,3),mul(k,tr))),div(scale(mul(mul(y,J),N),-4),mul(k,tr)),div(scale(mul(J,S(N,div(mul(y2,J),N))),-4),mul(k,tr))]);
+ const norms=[];for(let j=0;j<3;j++){const v=q.map(([f,fy,fyy])=>{const Fs=scale(div(fy,h),-1),Fss=S(div(fyy,sq(h)),div(mul(fy,hp),mul(h,sq(h))));return j===0?f:j===1?S(f,scale(mul(L,Fs),1,5)):A(S(f,scale(mul(L,Fs),2,5)),scale(mul(sq(L),Fss),1,20));});norms.push(A(A(mul(p,sq(v[0])),mul(t,sq(v[1]))),sq(v[2]))[1]);}return norms;}
+function certificate(coeff=[],N=128){const w=W.certificate(4096),xx=[z[0],BigInt(w.waistA_upper)],yy=[z[0],BigInt(w.waistB_upper)],zz=A(c(25n,1000n),scale(L,2,5)),left=A(A(sq(xx),sq(yy)),sq(zz))[1],max=[0n,0n,0n];for(let j=0;j<N;j++){const p=[c(BigInt(j),BigInt(N))[0],c(BigInt(j+1),BigInt(N))[1]];cap(p).forEach((v,i)=>{if(v>max[i])max[i]=v;});}
+ const shell=c(75n,100n),d=c(4n,100n);if([left,...max].some(x=>x>sq(shell)[0]))throw Error('Base hull does not fit');if(c(7n,16n)[0]<=mul(mul(tr,b),y2)[1]||scale(mul(mul(mul(Z,k),a),c(37n,28n)),2,3)[0]<=T)throw Error('Cap ball bound unresolved');if(coeff.length%3)throw Error('vector coefficients required');let largest=0n;const exactCap=x=>{if(!Number.isFinite(x)||Math.abs(x)>1)throw Error('coefficient');const f=new DataView(new ArrayBuffer(8));f.setFloat64(0,Math.abs(x),false);const bits=f.getBigUint64(0,false),e=Number(bits>>52n),m=e?(bits&((1n<<52n)-1n))+(1n<<52n):bits,k=(e?e-1023-52:-1074)+80;if(k>=0)return m<<BigInt(k);const q=1n<<BigInt(-k);return (m+q-1n)/q;};
+ for(let i=0;i<coeff.length;i+=3){const c=Array.from(coeff.slice(i,i+3),exactCap),s=Array.from(c).reduce((v,x)=>v+x*x,0n);if(s>largest)largest=s;if(s>d[0]**2n)throw Error('Polar collar coefficient outside hull budget');}
+ return{radialBernsteinSquaredUpper:[left,...max].map(String),scale:'2^80',largestCoefficientSquaredUpper:String(largest),coefficientScale:'2^160',checkedVectors:coeff.length/3,capAndWaistRadius:'.79',diameter:'1.58'};}
+module.exports={certificate};

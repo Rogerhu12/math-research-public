@@ -1,0 +1,5 @@
+'use strict';const G=require('./weak_variable_cylinder'),W=require('./weak_variable_cold_world'),F=require('./local_cartesian_fit');
+function run(o={}){const z=G.build(o.input),nr=o.nr??16,na=o.na??12,mesh=W.mesh(z,z.g,{N:o.N??111,Q:o.Q??144,nr,na}),s=F.fit(mesh,{initial:o.initial,iter:o.steps??24,kw:o.kw??.00035,cw:1.05,connection:.0005,damp:.015,scale:.048,peakwt:.9,targetC:6.1,minMark:.207,minSupport:.04});
+ const fine=W.audit(z,z.g,s.x,{nr,na,N:o.fineN??237,Q:o.fineQ??232});let minK=Infinity,maxK=-Infinity,charge=0,root=null,cfan=0;const N=18000,dt=(z.hi-z.lo)/N,omega=z.o.radius/z.o.rhoHi;for(let i=0;i<N;i++){const t=z.lo+dt*(i+.5),a=z.g.at(t);minK=Math.min(minK,a.K);maxK=Math.max(maxK,a.K);if(root!==null)continue;if(a.K>1e-11){root=t;continue;}if(Math.abs(a.p)>=omega){root=NaN;continue;}const h=Math.sqrt(omega**2-a.p**2);charge+=dt*Math.sqrt(Math.max(0,-a.K))/h;if(charge<z.W/2)cfan=Math.max(cfan,Math.abs(a.K*a.r/h),h/a.r);}
+ return{shape:s.x,attempt:s.history.length-1,accept:s.accept,train:s.history.at(-1),fine,waist:[z.mark,z.W,z.cov.A,z.cov.B],open:[root,charge,cfan],Krad:[minK,maxK]};}
+module.exports={run};
