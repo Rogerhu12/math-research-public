@@ -10,7 +10,7 @@ cpp=r'''
 #undef main
 #include <numeric>
 using V=array<I,3>;
-V plus(V a,V b){for(int i=0;i<3;i++)a[i]=a[i]+b[i];return a;}
+V vector_sum(V a,V b){for(int i=0;i<3;i++)a[i]=a[i]+b[i];return a;}
 V minusv(V a,V b){for(int i=0;i<3;i++)a[i]=a[i]-b[i];return a;}
 V prod(I w,V a){for(auto &v:a)v=w*v;return a;}
 V crossv(V a,V b){V z;for(int i=0;i<3;i++)z[i]=a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3];return z;}
@@ -19,7 +19,7 @@ V spline(const vector<V>&a,int i,int degree,I x){
     V v[6];for(int k=0;k<=degree;k++)v[k]=a[(i+k)%a.size()];
     for(int r=1;r<=degree;r++)for(int j=degree;j>=r;j--){
         I f=(x+I(degree-j))/I(degree-r+1)+I(-1e-9,1e-9);
-        v[j]=plus(v[j-1],prod(f,minusv(v[j],v[j-1])));
+        v[j]=vector_sum(v[j-1],prod(f,minusv(v[j],v[j-1])));
     }return v[degree];
 }
 struct Box{V p;};struct Node{V p;int lo,hi,L=-1,R=-1;};
@@ -64,7 +64,7 @@ int main(int argc,char**argv){
         for(int j=0;j<nt;j++){
             if(final&&!(i*nu+k==U0&&j==W0)&&!(i*nu+k==U1&&j==W1))continue;
             I h=1,ht=0;for(int m=1;m<=5;m++){auto v=angles[m][j];h=h+a*(A[m]*v.c+C[m]*v.s);ht=ht+a*I(m)*(-A[m]*v.s+C[m]*v.c);}
-            auto w=angles[1][j];I x=R*(h*w.c-ht*w.s),y=R*(h*w.s+ht*w.c);V point=plus(cx,plus(prod(x,N),prod(y,B)));for(auto v:point)if(!std::isfinite(v.l)||!std::isfinite(v.h)||v.h<v.l)return 8;leaf.push_back({point});
+            auto w=angles[1][j];I x=R*(h*w.c-ht*w.s),y=R*(h*w.s+ht*w.c);V point=vector_sum(cx,vector_sum(prod(x,N),prod(y,B)));for(auto v:point)if(!std::isfinite(v.l)||!std::isfinite(v.h)||v.h<v.l)return 8;leaf.push_back({point});
         }
     }
     if(final){if(leaf.size()!=2)return 5;I d=0;for(int k=0;k<3;k++)d=d+sq(leaf[0].p[k]-leaf[1].p[k]);ofstream terminal("world/terminal-diameter-lower.txt");terminal<<setprecision(17)<<root(d).l<<endl;cout<<"terminal physical cell chord lower "<<setprecision(17)<<root(d).l<<endl;return 0;}
