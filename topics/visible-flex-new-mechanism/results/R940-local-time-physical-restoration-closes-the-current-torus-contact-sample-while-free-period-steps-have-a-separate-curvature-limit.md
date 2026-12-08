@@ -22,3 +22,18 @@ Run 48149106576, job 147771055131, starts from the separately retained one-eight
 The first positive fraction changes the two shared period targets by $(3.29789507\times10^{-6},8.96659719\times10^{-5})$. Its two previous signed witnesses remain at $0.33489607,0.40555139$ times its new budget. Its three endpoint amplitude gaps decrease to $0.02053356,0.01229160,0.02074708$. All three positive trials violate sampled thickness. The largest trial also has initial measured diameter $2.66405043$, exceeding its proposed budget. The saved direction, two shape targets, physical diameter scale and independently priced true fields are in artifact 16212327939, 714,673 bytes, SHA-256 `bbfb448ffc1a7242abf5f9ba20853a7f450ed471834edc6a88bd364bdcd12002`, trigger `905c40bb40f8651df161c932508507204937b990`.
 
 A separate 3,185-variable projected experiment, run 48139750258, job 147737827413, computed fifteen common-translation wave bounds before the one-hour job limit. Its terminal bracket was $[0.0013005945508320,0.0013005945532581]$. The job returned no physical direction and produced no artifact. This run supplies no accepted surface. The retained one-eighth world remains the material-comparison parent.
+
+## Shorter physical steps with both marked periods and the initial diameter free
+
+Run 48156593260, job 147797525012, evaluated four new fractions of the saved direction from run 48149106576. The new checks include 147 phases, 4,245 metric sites and a separate $163\times177$ geometry grid. The parent comparison uses the same 106 phases and 3,408 sites that gave the previous tensor bound 0.47071235535.
+
+| Fraction | Tensor bound on the parent grid | Tensor bound on the enlarged grid | Maximum focal ratio | Maximum ordered ball ratio |
+| --- | ---: | ---: | ---: | ---: |
+| 1/128 | 0.47062820 | 0.47161904 | 0.99850899 | 0.99807683 |
+| 1/64 | 0.47054403 | 0.47151547 | 0.99857803 | 0.99802328 |
+| 1/32 | 0.47037567 | 0.47130827 | 0.99871624 | 0.99791596 |
+| 1/16 | 0.47003886 | 0.47089363 | 0.99899312 | 0.99770041 |
+
+At 1/16 the measured initial diameter is 2.66467076 and its proposed upper bound is 2.66490554. The terminal sampled diameter is 2.80413401. The two signed material witnesses are 0.33497319 and 0.40553760 times the proposed diameter bound. The shared marked-period parameters have changed by $(1.64894753\times10^{-6},4.48329859\times10^{-5})$. The maximum residual of the nonlinear work-grid period and area return is $8.89\times10^{-16}$. The largest range among the four independently measured period and log-area entries is $9.70\times10^{-7}$.
+
+The terminal 40-mode upper price on the original scale is 0.00130137899 and on the independent calibrated scale is 0.00130035144. The three physical endpoint amplitude gaps are 0.02053648, 0.01232630 and 0.02095929. These checks select the 1/16 physical state for an independent material-coordinate comparison. Its full-time tube and a uniform common metric still require certification. Artifact 16213717658 is 854,504 bytes with SHA-256 `d956ecb93cb029377f60d34851eca32911bf9fcb589e3f1915af3d75f3d78653`, trigger `60a050dc306941577314fa600191be6d9ae3f6fb`.
