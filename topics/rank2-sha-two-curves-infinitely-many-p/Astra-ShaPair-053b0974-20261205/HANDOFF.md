@@ -28,7 +28,9 @@ global于16:26恢复后读完#84/#85/#86及新issue索引；5e7ab0c4 R1提交858
 
 第96：实际p*Theta由t+(U)+t−(V)=0给出，原P,Q有同Q√73的明确物理half-lift；η=γD读全四色，NγD的额外2挠修正保留。完整Mumford母函数等同单一明确Kummer二次式的48个resultant，且C(P,Q)=g_i(Z)^(-2b)C(2A,2B)严格定标。原Hecke总值比较仍缺。 提交545804216a218e8df663fff00e068f91d7976a12。
 
-97：原四Mumford函数合成Q上单一norm-one母H；全部原q（含q≡5的必要平移）在同一物理half-lift上成为等权Hecke完整乘积c0^(2a)B_q²。给出固定正密度子射线使整个punctured barπ核及其2挠平移避全部真实theta除子，并付推前范数与拉回乘积的完整网格修正。尚未等同C_q^24；同一函数在实际共轭lift与barπ弧的正则比值三次方精确为B_q^(-8)，含(c0/cj)^(6a)常数。 本提交。
+97：原四Mumford函数合成Q上单一norm-one母H；全部原q（含q≡5的必要平移）在同一物理half-lift上成为等权Hecke完整乘积c0^(2a)B_q²。给出固定正密度子射线使整个punctured barπ核及其2挠平移避全部真实theta除子，并付推前范数与拉回乘积的完整网格修正。尚未等同C_q^24；同一函数在实际共轭lift与barπ弧的正则比值三次方精确为B_q^(-8)，含(c0/cj)^(6a)常数。 提交49dcffdaadf5da6ff6098fa7426b54a91b1ab0dd。
+
+98：完整未平方Brandt函数与原Miller值已在同一标准四输入elliptic net S=(P,iP,Q,iQ)内逐项表达。四色二阶矩的全部校正为(4xPxQ)^Kq，原C为−363^(−2b)乘两个指定net值之比；两实际标记间的等式仍未证明。 本提交。
 
 ## 正在补的实际恒等式
 
