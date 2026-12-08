@@ -42,7 +42,7 @@ def samples(c,n,odd):
     return np.fft.ifft(a).real*n
 
 
-def design(bank,layout,metric,target,K=64,N=384):
+def design(bank,layout,metric,target,K=64,N=384,refined=False):
     left,right=4.671418214845624,6.230920331077978
     data=json.loads(layout.read_text())
     clocks=[json.loads(s) for s in metric.read_text().splitlines()]
@@ -50,6 +50,9 @@ def design(bank,layout,metric,target,K=64,N=384):
     if any(a['r']!=b['l'] for a,b in zip(clocks,clocks[1:])):
         raise ValueError('clock discontinuity')
     selected=[r for r in data if r[3]>left and r[2]<right]
+    nroot=384 if refined else 0
+    graded=sorted([e+sg*.003*(i/nroot)**2 for e,sg in ((left,1),(right,-1))
+                   for i in range(1,nroot+1)]) if refined else []
     archives={};pieces=[]
     for name,offset,lo,hi,*_ in selected:
         if name not in archives:
@@ -61,7 +64,9 @@ def design(bank,layout,metric,target,K=64,N=384):
             stop=min(hi,clockEnds[i])
             if stop<=lo:raise ValueError('bad metric cut')
             if not a<=lo<stop<=b:raise ValueError('wrong cubic')
-            times=np.linspace(lo,stop,1+max(1,math.ceil((stop-lo)/.0004)))
+            times=np.linspace(lo,stop,1+max(1,math.ceil((stop-lo)/(.00028 if refined else .0004))))
+            if refined:
+                times=np.unique(np.r_[times,graded[bisect.bisect_right(graded,lo):bisect.bisect_left(graded,stop)]])
             pieces.extend((l,r,name,offset,i) for l,r in zip(times,times[1:]))
             lo=stop;i+=1
     if any(b[0]!=a[1] for a,b in zip(pieces,pieces[1:])):
@@ -104,7 +109,15 @@ def design(bank,layout,metric,target,K=64,N=384):
         angle=max(angle,float(np.max(np.abs(values(U)))))
     if not .01<minjac<=maxjac<100 or not np.isfinite(arr).all():
         raise ValueError('failed chart design')
-    np.savez_compressed(target,nodes=nodes,offset=arr,leftSlope=dl,rightSlope=dr)
+    if refined:
+        # Define the opposite polynomial by exact mirror symmetry. Remove
+        # roundoff-sized high coefficients before the independent residual test.
+        plus={}
+        for key,xx,eps in (('p',arr,5e-16),('l',dl,5e-14),('r',dr,5e-14)):
+            v=xx[:,1,:].copy();v[abs(v)<eps]=0;plus[key]=v
+        np.savez_compressed(target,nodes=nodes,**plus)
+    else:
+        np.savez_compressed(target,nodes=nodes,offset=arr,leftSlope=dl,rightSlope=dr)
     print(json.dumps(dict(pieces=n,degree=K,grid=N,maxOffset=angle,
                           sampleJacobian=[minjac,maxjac],
                           southMeanOffsets=arr[0,:,0].real.tolist(),
@@ -113,4 +126,6 @@ def design(bank,layout,metric,target,K=64,N=384):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for arg in ('bank','layout','metric','target'):p.add_argument(arg,type=Path)
-    a=p.parse_args();design(a.bank,a.layout,a.metric,a.target)
+    p.add_argument('--refined',action='store_true')
+    a=p.parse_args()
+    design(a.bank,a.layout,a.metric,a.target,256 if a.refined else 64,1536 if a.refined else 384,a.refined)
