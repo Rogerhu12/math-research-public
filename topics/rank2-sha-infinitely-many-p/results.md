@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1419（原mixed signed周期的真E75四元数转移与完整有限环面角色）**。由实际两unary splitting构造全B×函数，matched norm与真实中间CM角色消选择；所有好素的degree-one Hecke给真正E75迹，含惯素另一支撑coset。原有限Ω0=θ75/θ25为3的sextic Kummer角色，全部旧处及Haar常数保留，Gross周期精确等于原相反wild配对；base-change因子仍是原E225与E25，未将E75无扭曲秩或别的角色代替原Sha检验。无穷p首导非零仍待证明。[完整证明](results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md)。
+
 - **R1418（固定原CM表的全野层整signed首导、统一有理整数与准确平方）**。原相反primitive配对在全部深度等于固定有限SU2表的完整toric周期；逐odd顶点迹消偶圆分因子，给唯一有界整N_ij及原CM projective全良Hecke谱。混合商N_i0/N00的平方精确为原F_i，首导平方=(p+1)²h_i；全矩阵rank1且对角二次系数准确为−(p+1)h_i。末层一阶/二阶矩及全层Lagrange迹均有统一固定全局分母和模p^m误差，已彻底消去变动参考分母；跨无穷p的原整数非零仍待证明。[完整证明](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)。
 
 - **R1417（原超奇异首数位的单Cartier像、真实标记与完整有限CM jet）**。以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。[完整证明](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)。

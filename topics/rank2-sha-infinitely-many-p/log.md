@@ -453,3 +453,7 @@
 2026-12-08 15:12:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 15:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜run45/46完整日志已读，最后actual pull15:12:15读ba8945eb，两README空差。R1417完整f50c954a包含单Cartier原jet和模p²全部同源迹；R1418完整8b624c32包含全wild层固定原CM表、有界signed混合平方根、统一有理整数误差及mixed一阶首位。根与两peer全文核验且逐字回读；15:15私有QUEUE仍本会话进行中，15:05终端502。继续全GL2原有限torus角色、双行同源系数的真实carry及原整数跨p非零，主目标未完成。
+
+2026-12-08 15:36:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1419。由实际两unary splitting构造全B×函数，matched norm与真实中间CM角色消选择；所有好素的degree-one Hecke给真正E75迹，含惯素另一支撑coset。原有限Ω0=θ75/θ25为3的sextic Kummer角色，全部旧处及Haar常数保留，Gross周期精确等于原相反wild配对；base-change因子仍是原E225与E25，未将E75无扭曲秩或别的角色代替原Sha检验。无穷p首导非零仍待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 15:36:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
