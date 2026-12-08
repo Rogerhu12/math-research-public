@@ -1,5 +1,5 @@
 {
-  "entry": "augment_failed_sites.py",
+  "entry": "canonical_coupled.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -463,11 +463,11 @@
     ],
     "canonical_joint_normal.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_a_canonical_torus_with_physical_normal_density_directions_and_both_ordered_contact_signs.py",
-      "e9c296558c35605e2d4997de76c83f4b0e13c61a"
+      "fe1e2cef6f5123be9ada723a93a7d9d76f058a07"
     ],
     "canonical_input_chart.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_restore_the_independently_retained_positive_material_coordinates_of_the_same_canonical_torus.py",
-      "48cdb6b5094964ac44fd3b575ad29f27234b0a28"
+      "35d0eaad67a2f1b53f7b7d5d412a4e6e32540f8c"
     ],
     "canonical_normal_bank.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_build_the_physical_normal_response_and_integrate_the_two_observed_nonrigid_velocity_corrections_on_the_selected_canonical_torus.py",
@@ -496,13 +496,25 @@
     "augment_failed_sites.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_append_the_two_measured_full_normal_newton_fields_and_exchange_their_real_failed_focal_and_ordered_ball_sites_without_recomputing_the_previous_torus_columns.py",
       "4ab6f35472569731e70b08f3faa88b64ca559a40"
+    ],
+    "canonical_coupled.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_start_the_shared_torus_metric_and_true_shape_solve_from_the_registered_canonical_material_coordinates.py",
+      "64442af8ce223470d1fc6cdce44249c533f34189"
+    ],
+    "simultaneous_material.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compose_two_globally_positive_torus_material_shears_with_actual_world_directions_in_the_same_registered_metric_cone.py",
+      "3b7400eeca2db289249aaf47e14489532c43223e"
+    ],
+    "spatial_target.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_choose_a_single_globally_positive_spatial_torus_metric_in_the_true_initial_gram_frame_by_exchanging_complete_time_spectrum_constraints.py",
+      "1a6bda0fa4f649f93c1ac259fa1b11b899e5f4b5"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Append two genuinely evaluated full-field directions and the actual failed contact tests to the whole-torus cone",
+  "subject": "Couple 255 actual torus shape directions, 390 material coordinates and one shared metric with all 432 newly measured contact rows",
   "additional_previous": [
     [
       16179384245,
@@ -543,6 +555,10 @@
     [
       16221353054,
       "1a60ff5732b68d030c2536ccc3c31030f2da2b49bc69166cbc4a399e1f2f536a"
+    ],
+    [
+      16221909918,
+      "ea70d690e8dbe1b9a652aa4dab7741d021ef8a07a9ae77fdddc13d187331dfba"
     ]
   ],
   "restore_members": [
@@ -575,6 +591,9 @@
     "whole-normal-newton-physical-trial-2.npz",
     "whole-normal-newton-physical-trial-3.npz",
     "whole-normal-newton-physical-trial-7.npz",
-    "whole-normal-newton-physical-trial-8.npz"
+    "whole-normal-newton-physical-trial-8.npz",
+    "augmented-physical-contact-harmonic-and-signed-differentials.npz",
+    "additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz",
+    "complete-canonical-normal-response-and-velocity-comparison.json"
   ]
 }
