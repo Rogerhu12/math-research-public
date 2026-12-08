@@ -10,9 +10,9 @@
 
 母19+2整管/同相双宏已付。实际8世界d51c1aa0、16完整材料d16a0674的有限Gram.1486036903及Q全域σmin>.0014仍真；[实际H³领圈严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)禁止再把旧e2c8debb续算作为负四次g的精确路线，未宣称量化1ppm谱障碍。现在以全非恒Γ的真正宽GC负肩保Cauchy芯，接自己的实际八步外世界与十六图；完整W+b椭圆门仍可用，全部新物需重价管。与global不同母物不混参。
 
-## B global：整极帽的两种实际材料配准
+## B global：旧三阶连接环严退，整圈真负肩已换入
 
-[整球525物理＋306材料列](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)从第七极帽四纯材＋三真世界步，320射独立固定目标log .19419767、Gram [.82611,1.21434]、κ1.131777；末场16209827962。[原材面积生成函数](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)另从同七帽两真世界步，κ1.092261、log .305215、半面积102.30333对靶101.85833，末场16209631706；两实体均欠完整管与共同g。48150339984从前者真整腰向内做与选靶无关的正交面积圈流。
+[两异圆心的曲率首项](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)严格排除有限角插值连接环对任何径规的精确腰钟延拓。两旧末场仅作新物种子。48151069615五真物步曾给log .234849、κ1.086928；48150339984的两网[正交面积圈](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)在A≈10.043已给log≈.105，极端通量失真。[新的全圈负肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)取面积深z、λ=.12，z≤.45全周负主曲率绝对值<.883、正主≤κΓmax；48156365812在实际10帽重新做z≥.43外侧可变接环，并单独导出根19真腰至z=.45。完整新帽g、全管及精化仍待。
 
 ## C exact jet extension
 [两完整端管及同末双宏](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)在原17/625平行体已证，另相似变体达全时题厚。实际保存的三步物材叠加[330局部焦补](results/R940-a-focal-correction-retains-the-actual-three-step-torus-while-releasing-both-marked-first-jets-removes-only-the-local-metric-cost.md)，97时6895点有限门过，完整新管和全域共同g精化仍缺；同标首导放开仅清局部误差，现查同标真实两端内距并以全时张量约束继续。

@@ -25,9 +25,9 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [完整固定密度椭圆门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)与[负尾弱核](results/R940-the-quartic-area-tail-keeps-a-continuous-weak-circle-focal-reserve-before-characteristics-exit.md)仍有效。后继换真正宽全非恒Γ Gauss–Codazzi负肩，保真实Cauchy开芯，再联合外世界/完整g及材料，并重新付新物连续管。与global各续各自实体不混参；继续同g全域1ppm、冻结精化及mesh，不停在退役证明。
 
-## B global：整极帽的两种实际材料配准
+## B global：旧三阶连接环严退，整圈真负肩已换入
 
-[整球525物理＋306材料列](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)从第七极帽四纯材＋三真世界步，320射独立固定目标log .19419767、Gram [.82611,1.21434]、κ1.131777；末场16209827962。[原材面积生成函数](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)另从同七帽两真世界步，κ1.092261、log .305215、半面积102.30333对靶101.85833，末场16209631706；两实体均欠完整管与共同g。48150339984从前者真整腰向内做与选靶无关的正交面积圈流。
+[两异圆心的曲率首项](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)严格排除有限角插值连接环对任何径规的精确腰钟延拓。两旧末场仅作新物种子。48151069615五真物步曾给log .234849、κ1.086928；48150339984的两网[正交面积圈](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)在A≈10.043已给log≈.105，极端通量失真。[新的全圈负肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)取面积深z、λ=.12，z≤.45全周负主曲率绝对值<.883、正主≤κΓmax；48156365812在实际10帽重新做z≥.43外侧可变接环，并单独导出根19真腰至z=.45。完整新帽g、全管及精化仍待。
 
 ## C exact jet extension
 [原B1端图](results/R940-two-complementary-period-energies-exclude-every-continuously-registered-conformal-realization-of-the-actual-thick-torus-end-images.md)任注册至少541.536ppm。新[17/625平行体](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)有真C²全图、初径≤9.5379，首末reach≥.95379、同末材料幅≥2.9604361651/像幅≥1.259919872594；连续相似变体达全时题厚。另[实收非零三步物材和330焦补](results/R940-a-focal-correction-retains-the-actual-three-step-torus-while-releasing-both-marked-first-jets-removes-only-the-local-metric-cost.md)，97时6895点最小焦/两号足.951128→.954523、二标2.954837、Gram峰.227260。新物全管待证；四步物放开两标首导使标峰1.31e−12、全域采样log仍.25186。现核同标真内距，续完整物形和单一光滑g。

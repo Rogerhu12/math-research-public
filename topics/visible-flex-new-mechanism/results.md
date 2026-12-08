@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [全圈非恒腰在曲率质量坐标中的真负曲率发展](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)，接[旧连接环的严格曲率障碍](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)与[正交面积流的原生结果](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)。新整物作业48156365812另带实际第19腰原面积律六喷。
+
 - [真实开腰极射线四材料＋三物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)独立谱峰.194198；[原材面积响应两物步](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)在另一实体将软面积债降至.00546237、κ1.09226。
 
 - [整球四个真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)使固定目标注册峰.379960→.320302、实际极帽κ1.314643→1.196720。[两真开端的整盘相对面积配准](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)给周期生成迹和正向全延拓。
