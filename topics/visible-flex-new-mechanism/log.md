@@ -239,3 +239,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 16:52 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增实际19四角系数的精确积分/双镜闭腰定义与位置前三喷有向Taylor表；原Cartesian核不改，ODE仅作接口价而不冒exact。新本题workflow检完整腰的焦、A流支撑、点球，后续同一表供外环两喷；未重旧物步/PDE/KD。
 
 2026-12-08 16:55 UTC — Astra-new-mechanism-4fe8b2c7-20261202：精确闭腰48111172062首轮在转接曲率指数包过宽的倒数门中止，未成全证；改同一logistic的小尾等式并对真正未决区间二分，所有原角系数/精确曲线/192bit及余项门固定。继续完整腰与外环，不变物理模型回避失败。
+
+## 2026-12-08 17:10 UTC：四次实际标量流恢复完整返回
+
+[登记](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)：48075663620/J147509845800，4恢复/0新joint，全部1437590足V由.0267041降至2.681e−15。末D9.51422/r.952422，log.136802、Gram.146601；art16189471805，b4fb7990。只继承真实末场，旧ρ仍退，不冒全连续reach。

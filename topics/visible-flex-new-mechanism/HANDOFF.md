@@ -26,7 +26,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 其余实际分支：
 - [48062062007](notes/2026-12-08-the-complete-positive-flow-direction-retains-the-eighteenth-parent-after-ten-failed-geometry-trials.md)十试全拒、0新步，原18保留，21145工作/2736接触；art16186486582/41c0f359。48064391640在等待父场时超时，0科学步；128新物理银行未执行，不记为运行。
 - [480728固定g恢复](notes/2026-12-08-two-true-fixed-metric-restoration-steps-still-leave-nonlocal-normal-ball-violations.md)真2恢复/0joint，V→1.523e−6仍欠，21256点/3203对；art16186093961/63c99da3。其核480987余2353盒；真实KD每次约1059s，继续19完整Γ/外环全管证。
-- 48075663620/J147509845800（7f25ef4c；da87167e/02e95828/dde5de90）1156指数流＋Q64，先修物理再共同步，返回只认真实门；其旧ρ仍要换。
+- [480756四流恢复](notes/2026-12-08-four-real-scalar-flow-restorations-repair-every-retained-finite-geometry-gate.md)真4恢复/0joint，1437590足V→2.681e−15，D9.51422/r.952422、log.136802/Gram.146601；22080工作/2818对。art16189471805/552275118B/b4fb7990。旧18腰/Q身份f5a46bc8不混19，旧ρ已退；真实物形保留，全连续管仍欠。
 
 [整域两喷门](results/R940-two-world-jets-and-a-single-positive-linear-flow-give-a-continuous-polynomial-test-for-the-reach-of-a-closed-sphere.md)已证；共同欠完整固定g、外环/腰全管、原R300座凹片同相双宏及冻结精化。源/旧结论沿[前H](notes/2026-12-08-handoff-before-registering-the-actual-radial-curvature-failure.md)保留，不重做。
 
