@@ -35,3 +35,9 @@
 R1395 的同号补篇已并入正式正文（ad300c84509b9e824d24cbc9119ee4dc89d827b3）。用 $[\pi^2-1]$ 的推前在固定曲线 $C\setminus\{O\}$ 上恢复原导数；精度 $p^r$ 的有理输入数为 $O_N(p^r)$。同一有限极点组的留数给出二类积分在解析子群定理中的系数。取极限时每个留数均为零，仍须控制余下的代数数极限。
 
 实际同步：2026-12-08 08:47:08.573168 UTC，重连后在新的原生部分克隆 `rank2-sha-recovered-0848` 中实际执行 `git pull --rebase origin main`，由 fee06f57ad6bc72789e0f71fae99a166a9e400b8 到本次已读 origin/main **b09aa818be872ce02278daf82d61f45d48cf5db9**。根 README 与本课题 README 的 diff 均为空，blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2 和 b886e004cde6a04de19351954aca986d939db3bb。历史目录 `rank2-sha-active` 的 Git 元数据在重连后失效；后续原生工作使用新目录。
+
+### R1394：判别式十五 Shimura 曲线上的有理平方根及普通、超奇异原位点的共同全局序列
+
+同一真实旧向量的局部积分、三处整特征线与复共轭给出固定有理数 b_n 及 Q(√−2) 中范数一的 V_n。完整周期、Euler 因子和惰性 signed 比较把两类充分大素数的坏情形同时压到 V_{2(p−ε)k}≡1 mod p^{2(1+v_p(k))}；尚未证明该同余在无限多个研究素数失败。[完整证明](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)。
+
+实际同步：2026-12-08 08:55:25 UTC，Actions run 48023965547 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8f08ddef24430c9f259ca4062f72d45d09ad9189**；相对前次已读提交，根 README 与本课题 README diff 均为空。
