@@ -37,3 +37,9 @@
 普通与惰素两种首壳的低阶芽由同一固定周期给出。原三重对称与 Witt 对数进位严格消去两个高次 Newton 项，其余完整行仍保留。[完整证明](results/R1325-the-two-reciprocal-ring-class-jets-and-the-native-logarithmic-carries.md)。
 
 实际同步：2026-12-08 01:54:08 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6046b3cd3ad76bb101be3502982c1992f57b25c8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1326：原六个 Heegner 分支在惰素七十一的精确校准
+
+在同一个原七十二挠标记上分别提升两基点，用完整 Vélu 商与原周期算出第七十二矩的两位。该单素数校准验证原归一，不能代替无穷多个素数。[完整证明](results/R1326-the-original-six-physical-heegner-branches-at-the-single-inert-prime-seventy-one.md)。
+
+实际同步：2026-12-08 01:54:10 UTC，Actions run 47966312616 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f687699571564ab513ff3053c0101bda2591b11f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
