@@ -456,3 +456,5 @@
 2026-12-08 10:50 UTC｜root：更细全Q证只读18原art16159966329与参数SHA67bcbcfd，独立新Bernstein包络已唯一启；host题外依根§2，旧480286粗证不重、物形/PDE不重。
 
 - 2026-12-08 10:52 UTC，全局B。已实收48041590530/J147392000422的第18世界球完整曲域计算，见[同物九组守卫及全闭Riesz价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)；第14独立负焦足在第18物未现。
+
+- Actual Hamiltonian torus experiment 48043681649 retained 24 global rotations in both candidate libraries. Its normalized frame metric was exact at the sampled nodes, but the three periodic world coordinates had peak relative error 10.55714 and focal radius 0.000005766. The seven-step thick-input continuation runs separately. [Results](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md).
