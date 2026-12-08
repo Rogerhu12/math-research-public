@@ -1,0 +1,78 @@
+name: Mixed meridian remainder and refined signed force sensitivity
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-cartesian-mixed-meridian.yml']
+  workflow_dispatch:
+permissions: {contents: read, actions: read}
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16141936990'
+          run-id: 48001598866
+          path: ${{ runner.temp }}/physical/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16158487197'
+          run-id: 48033266594
+          path: ${{ runner.temp }}/physical/low
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16147549265'
+          run-id: 48016627862
+          path: ${{ runner.temp }}/physical/middle
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16152222557'
+          run-id: 48026691636
+          path: ${{ runner.temp }}/physical/high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16166151488'
+          run-id: 48057339051
+          path: ${{ runner.temp }}/physical/explicit
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16158474961'
+          run-id: 48044857846
+          path: ${{ runner.temp }}/physical/collars
+      - name: Pay the two true meridian directions and the updated time-Riesz force supports
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd topics/visible-flex-exact-nearby/notes
+          python r508_physical_material_integral/material_terminal_mixed_cartan_fields.py "$RUNNER_TEMP/physical" . "$RUNNER_TEMP/prices"
+          python r508_physical_material_integral/material_terminal_refined_force_sensitivity.py "$RUNNER_TEMP/physical" "$RUNNER_TEMP/prices"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mixed-meridian-and-force-prices-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices/
+          if-no-files-found: error
+          retention-days: 2
