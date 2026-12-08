@@ -14,6 +14,9 @@ Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续原任务
 
 ## 最新正式结论
 
+**R2117补充：两原接触因子的同一生成点阶**（已证明）：[完整证明](results/R2117-simultaneous-orders-on-both-original-contact-factors.md)。双平方端点任一half必有同一奇$N$，活动$U=u+v$、$V=u-v$的真实$q^{v_qS}$阶lcm满足$L_U\mid N^2+9,L_V\mid N^2-9$，且$\gcd(L_U,L_V)\mid6$、两者与原pole阶lcm的gcd均整除3。任$q\mid U$若G阶有$3\bmod4$且$>3$素因子即两half皆排；其3部分至多3。平方根定向给$u^{1/2}\pm v^{1/2}$的gcd6和同一Gaussian $N+3i$；原$p$的非零Kummer平移须在同一相容本征线。无Wieferich假设，能在任大准确$4p$活动接触并保全部所列CM/Tate标签实现失败，再接真实二类/匹配Selmer小条件；全相容原输入仍留。
+
+
 **R2112补充：同一CM靶的经典秩一实数界**（已证明）：[完整证明](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)。任实际解析rank1的$A_b:y^2=x^3+b^2$，一个真实Heegner整指数同时给$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}\ll_\epsilon(2R)^{5+\epsilon}$，包含所有原惰$p>37$及$p\mid b$。GKZ/Weil向量的实际低层给$|D|\ll N\prod_{q\mid N}(1+q^{-1})$；Manin与周期共摊，$R_1=1$时幂为$11/3+\epsilon$。真Sel2维一/Sel3维二时同界给整个Sha。原小$t$支恢复$R\le p^{2/5-\delta}$（$R_1=1$为$6/11-\delta$）排除；旧全族$p^{2-\delta}$窗口、任大R/t及更高秩仍未付。
 
 完整稿自含GKZ粗判别式与线性层投影、Pastén小Manin素一致界、Edixhoven大素支撑、实际p坏约化时的指数假设和同一I_D素于6整除。源note f1a3fdcc58ca4786458d388bb6ae83624564e8a4 / 7541d30dae2614b077b93f5534cff31cef765a45 root全文读；GKZ、Strömberg、Edixhoven、Pastén与Matar–Nekovář原文已核，Matar corrected0.3/0.11本轮重读。WXX未付输入撤回仍有效，更强全族窗口不可偷偷恢复。
@@ -24,7 +27,7 @@ R2117三型d8f52649/14f0b984已推f55318e3；R2116整个范数族747b2cc2/11757f
 
 ## 正在接续的原输入
 
-1. height接触阶V2已推06abd575/blobbc980eda51f68d530e06f07ea7132797b91cac09；实/2、3大小已推129733b6/blobd9a708887c1b6b7e1879d5b01f71a00952b9c3ae。root已全文读，David1995Th2.1原文核。下一正式稿：同一G在U/V接触和极点的兼容；root新增U的3-primary至多3，故gcd(L_U,L_V)|6、pole与各active contact gcd|3，height复核通过。高价以真实m或m/3，不只模q。原p Kummer平移和定向Gaussian条件亦待同稿正式登记。实距离界带(logloglogH)^4，不删此幂。prime-index/Pell源ea9ec401正在上传。
+1. height接触阶V2已推06abd575/blobbc980eda51f68d530e06f07ea7132797b91cac09；实/2、3大小已推129733b6/blobd9a708887c1b6b7e1879d5b01f71a00952b9c3ae。root已全文读，David1995Th2.1原文核。上述接触阶现已正式登记，root新增U的3-primary至多3，故gcd(L_U,L_V)|6、pole与各active contact gcd|3，height复核通过。高价以真实m或m/3，不只模q。原p Kummer平移和定向Gaussian条件亦待同稿正式登记。实距离界带(logloglogH)^4，不删此幂。prime-index/Pell源ea9ec401正在上传。
 
 2. kummer完整深度稿已推3e7efca60058fc7d0e185d53f054b2f0256816f2/blob41bdc103c32b12f445ded64a5bd22646ada32ef1，notes/2026-12-08-full-depth-inertia-and-principal-ideals-for-the-original-cartan-representation.md。root已取得全文，接着核Raynaud/BK有限层而非完整BT抬升、原主理想同余和固定K所有p^h的一个非零乘积。q_i split K而原p inert K自动不同。GM图商的全h接触深度与反向正在写，不凭消息登记。
 
@@ -37,3 +40,5 @@ R2117三型d8f52649/14f0b984已推f55318e3；R2116整个范数族747b2cc2/11757f
 任大tame导子与原正支撑、相容CM秩/Sha、变化K、指定原theta/三spin/八面体反向非零和孤立任大p仍须覆盖。可选Cheb素不迫给定分母；固定K/曲线常数不升全族；共同幂不升表示深度；完整类群不代指定等型。未修2509.18275v1 §3 Lem6强Fermat–Catalan缺口，不用其断言。做完此子问题继续open的原缺口。
 
 远端mutation error后立即再次actual pull --rebase：run47948654207/job147085024269，公2026-12-08T00:01:48Z已读e0f22a2f06aae8db20af2c59cf47835ef06d034c，私2026-12-08T00:01:55Z已读e9440b0aaa594aa25eb5fbc1477cc1c2b276bc1c，三README无变，root日志已读。
+
+run47948654207/job147088077183 actual git pull --rebase：公2026-12-08T00:07:26Z已读1101d0c4b8dab9b07386ca9a02d44e700b2d7a56，私2026-12-08T00:13:09Z已读4b46fcf187e771893098ecbd8939059a082041cc；三README blob无变，root已读回执及空差异。

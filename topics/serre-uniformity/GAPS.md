@@ -4,6 +4,12 @@
 
 本次压缩前逐字全文见[至R2112三挠标记缺口档案](GAPS-archive-2026-12-07-through-R2112-marked.md)；旧§1的全部已登记覆盖、准确量词与撤回说明均保存。以下保留原§§2–6的实际缺口，较新正式结论以本节和results为准。
 
+## 两原接触因子的同步阶条件
+
+**R2117补充：两原接触因子的同一生成点阶**（已证明）：[完整证明](results/R2117-simultaneous-orders-on-both-original-contact-factors.md)。双平方端点任一half必有同一奇$N$，活动$U=u+v$、$V=u-v$的真实$q^{v_qS}$阶lcm满足$L_U\mid N^2+9,L_V\mid N^2-9$，且$\gcd(L_U,L_V)\mid6$、两者与原pole阶lcm的gcd均整除3。任$q\mid U$若G阶有$3\bmod4$且$>3$素因子即两half皆排；其3部分至多3。平方根定向给$u^{1/2}\pm v^{1/2}$的gcd6和同一Gaussian $N+3i$；原$p$的非零Kummer平移须在同一相容本征线。无Wieferich假设，能在任大准确$4p$活动接触并保全部所列CM/Tate标签实现失败，再接真实二类/匹配Selmer小条件；全相容原输入仍留。
+
+每个真实contact保其准确m或m/3深度；三-primary由实际[i]作用降至3，不能只看norm多付3。所有order/eigenline相容、类群或Selmer同时够大和非匹配任大R继续保留。
+
 ## 同一原生成点及原异常素数的同步条件
 
 **R2117补充：同一生成点的全部极点升阶**（已证明）：[完整证明](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)。固定$E_0:y^2=x^3+3x$的$G=(1,2)$确为自由生成元。双平方端点的$P_-$可二除迫一个奇$N$同时满足$d_q\mid N$、$v_q(N)=v_q(d_q)+v_q(v)/2-a_q$及$N^2<6\log v+27$。真$P$层Tate同余下至少一个$q\mid v$有$a_q\ge P$；首层可只用$p$。原$p$处另有$N\equiv\pm1$或$\pm3\bmod D_{p,k}$；若$a_p=1$且$v>1$，$\log v>\tfrac12p^2\log p$，原负平方比较支的所有偶PS、两parity SC指定系统在同一$F_C$上增秩。阶提升/指定秩缺失可排各half，再接真实二类和Selmer小条件；未证明剩余高升阶或全部秩增长不可能。

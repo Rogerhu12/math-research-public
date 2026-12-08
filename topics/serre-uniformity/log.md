@@ -79,3 +79,8 @@ root全文核f2a72ae1及7e050c6e固定rank段，正式稿自含rank/torsion/生�
 同一Heegner整指数同时控制所有素于6的Sha，低层Jacobi投影和Manin/周期共摊全部写入正式；旧强窗口撤回仍有效。
 终端offline后由已推源恢复完整稿；run47948654207/job147080645245实际双库pull公23:53:30读438b0f1f、私23:53:37读dc1bbfc2，根题私根README无变，QUEUE仍本会话进行中。旧run重跑50次startup_failure，改既有operations请求启动新run，未改workflow权限。
 提交前再实际双库pull：run47948654207/job147084019487，公2026-12-07 23:59:59 UTC已读c53f6790a7cc3a9aec13e50a4c261bf782316edb，私2026-12-08 00:00:05已读2146552337d57bfd812d5688684a5e9de89367ef，三README blob仍同上、差异为空；root全文日志已读。 远端mutation error后立即再次actual pull --rebase：run47948654207/job147085024269，公2026-12-08T00:01:48Z已读e0f22a2f06aae8db20af2c59cf47835ef06d034c，私2026-12-08T00:01:55Z已读e9440b0aaa594aa25eb5fbc1477cc1c2b276bc1c，三README无变，root日志已读。
+
+## 2026-12-08 两原接触的同一生成点阶
+**R2117补充：两原接触因子的同一生成点阶**（已证明）：[完整证明](results/R2117-simultaneous-orders-on-both-original-contact-factors.md)。双平方端点任一half必有同一奇$N$，活动$U=u+v$、$V=u-v$的真实$q^{v_qS}$阶lcm满足$L_U\mid N^2+9,L_V\mid N^2-9$，且$\gcd(L_U,L_V)\mid6$、两者与原pole阶lcm的gcd均整除3。任$q\mid U$若G阶有$3\bmod4$且$>3$素因子即两half皆排；其3部分至多3。平方根定向给$u^{1/2}\pm v^{1/2}$的gcd6和同一Gaussian $N+3i$；原$p$的非零Kummer平移须在同一相容本征线。无Wieferich假设，能在任大准确$4p$活动接触并保全部所列CM/Tate标签实现失败，再接真实二类/匹配Selmer小条件；全相容原输入仍留。
+root全文核bc980eda并补三-primary去除多余3、pole/contact gcd3；原高价、平方根取向及p-Kummer平移全部写入正式。旧开放原文逐字归档后压缩，全部完成量词保留。
+实际pull回执：run47948654207/job147088077183 actual git pull --rebase：公2026-12-08T00:07:26Z已读1101d0c4b8dab9b07386ca9a02d44e700b2d7a56，私2026-12-08T00:13:09Z已读4b46fcf187e771893098ecbd8939059a082041cc；三README blob无变，root已读回执及空差异。
