@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-own-prime-depth-of-real-pole-units-and-circular-unit-budgets**（已证明）：[完整证明](results/R2119-the-own-prime-depth-of-real-pole-units-and-circular-unit-budgets.md)。一般原非CM曲线非整J、任真实p^h及任实F=Q√(J(J−1728))（不等同Cartan域），S0空且一真q处432非p幂时，min(h,t_pu)≤ν=v_p h_F+δ_p(ε)=t_p(C_D)。保精确class loss β得min(t_pu,h−β)=min(δ,h−β)；own正接触w给t_pu=floor((w−1)/2)，p-rational时w≤2，真cube numerator接触直接排除。p∤D时对应B_{p−1,χ_D}非unit必要条件。任S0的norm-one S-unit基以所有小位估值和自身p日志作方阵A，固定c_p=A⁻¹((-e_t),L_pu)，class loss与det A总损≤ν；h>ν迫c_p整且所有真q的l_q432+E_qc_p≡0 modp^{h−ν}，逐真残差给h≤ν+d_q。另保全部principal-generator非unit行的精确列成员判据；ram p、p|h_F及多pole未删。未证明ν统一有界或真残差必失败。
+
 **R2119-full-rotation-rank-and-a-two-sum-basis-for-the-marked-neighbors-of-any-original-curve**（已证明）：[完整证明](results/R2119-full-rotation-rank-and-a-two-sum-basis-for-the-marked-neighbors-of-any-original-curve.md)。任原非CM E/Q、全部K/Δ/正接触支撑及真p>37，用同一eta邻点轨道V。缺任阶n>1角色迫整数实范数N_{p,n}满足(H_J^{1/p})^{φ(n)}|N≤(p+1)^{(p−1)φ(n)/4；共同实对称使分母门改进为4logH_J>p(p−1)log(p+1)。全轨torsion由CM-abelian/真own-p惯性统一界住，再用整数Ramanujan projector消去复period，得h(J)≤p(p−3)log((p²−1)/(p−3))/4+O(p logp)，含整J；三真层≥p或一真pole阶含p²均迫全部非平角色。非整J无需任何高度门：同一q的归一log首项满足f(t)f(t⁻¹)=unit·(1−δ₁)，故实际角色S+S=Ĉ且R²≥2p+|S∩Ĉ[2]|，R≥ceil√(2p)，真line field秩≥ceil(R/2)。不同真p的阶>27模式由自身惯性与别槽≤3阶分开，可在共同原Mordell曲线上相加。所有域仍随原输入变化，未给这些秩的统一上界或绝对p界。
 
 **R2119-a-rank-one-return-and-a-quadratic-count-for-exponents-seven-modulo-twenty-four**（已证明）：[完整证明](results/R2119-a-rank-one-return-and-a-quadratic-count-for-exponents-seven-modulo-twenty-four.md)。四原CM序列的p≡7 mod24惰k支：用真正canonical半点差U_U=H_U(i)−H_X(i)（ε=+故独立原3-line i）把unsigned trace a_p改为b_p=(a_p−p−1)/2。v2(a_p)=2而v2(b_p)=1，原G在H二-primitive，故真A/F的全部2层各至多缺一层。参考n=2或4至少一项非零，c固定后真有理空间秩1（n2自逆另证）；参考n'=4或8至少一项非零，因此此整支无r阈值地给原j/指标O(p²)计数，属1+n'(p−1)²/4。固定参考n2/4后，真F投影若零则r²hhat(G)≤p(p−1)log(p+1)/12+O_d(logr loglogr)；否则同一非零整数m≪_d p(1+r/√logp)在所有真q、所有位使[m]S_A达到v_qZ深度，LCM(o_u q^{(e_q−t_u)+})|m且总缺口≤1，兼容r=p。primitive生成点用非有理x或y的degree≤4及p全tame歧判别式给hhat≳logp，未假定x总非有理，也未把m说成奇数。大小r两支及真实首返回仍不能排绝对大p。
@@ -39,6 +41,11 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli.md)。固定全奇异模数域H及任[L:H]=D，某真实异常p出现在任几何同源目标C(L)的挠点中必有µ_p⊂L；反向µ_p⊂L时存在原E的一二扭在L获得全p²，给定目标只断言必要条件。任多个异常槽的标量号须与同一Hom二号相等。若L中根单位阶的素支撑限于任固定S，则全部目标统一#tors≪_S√D且界锐，允许S上任意深度。一般近二次增长强制同一target的实际m_R满足[L:H(µ_mR)]=D^{o(1)}及full/small挠点部分D^{o(1)}；非阿贝尔相对degree≥D^δ时得到2−δ+ε界。孤立p的H(µ_p)仍是允许的真剩余，未闭G1。
 
 **R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes.md)。所有有限数域F上的非CM有理几何同源类目标，若tors=Z/n⊕Z/m、m|n、D=[F:Q]，则统一n³m≪εD^{2+ε}；单点阶≪D^{2/3+ε}，平方自由阶≪D^{1/2+ε}。同一真目标格距c的两个实际指数费用为p^{2a−c}与p^{a+b+c}，后者由扩线轨道和独立中心标量的嵌套指数相乘，非正规仅用≥。最大单点阶的上增长指数为1/2或2/3，分别对应G1成立或失败；失败下p²/度≤2p(p²−1)的既有Bourdon–Najman构造给精确下界，不重复记为新构造。Bourdon 2026仅有理目标j的较强1/2界已准确区分。
+
+
+### 一般原输入的新约束及仍须支付的量词
+
+最新全旋转轨道定理已覆盖每个非整原 $J$ 的任意真实 $p>37$：同一分母素数给角色两和覆盖及秩 $\ge\lceil\sqrt{2p}\rceil$；大总高度时（含整 $J$）全部非平角色出现。最新实极点域定理在任意实际实二次 $F$ 保留全部 $2,3$ 位、普通类数与自身局部单位深度，消去未知的全局单位参数，得到同一固定向量在所有真实极点的必要残差。它们缩小了 G1/G4/G5 的可容许原输入，但仍须证明：这些指定变化域上的秩不能如此增长，或至少一个实际单位残差必失败。当前没有这两个全称结论；孤立大 $p$、任大 $K,D,U$ 和整 $J$ 的浅层不能据此删除。
 
 ## 2. 仍须证明的原命题
 
