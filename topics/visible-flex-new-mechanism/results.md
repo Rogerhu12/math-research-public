@@ -309,3 +309,5 @@
 - [真实27→35、四个整球Green价和面积同降](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)。
 
 - 完整正帽的Gauss面积、极分解及单一连接势已归为[一个全盘方程](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。原.45两网世界法向的角导有反向；从保存 shape 重构的两圈面积差3.73/3.43ppm、极点散半径11.16/11.20，尚未实现精确帽。
+
+- 2026-12-08 17:40 UTC　两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。 [完整结果](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。

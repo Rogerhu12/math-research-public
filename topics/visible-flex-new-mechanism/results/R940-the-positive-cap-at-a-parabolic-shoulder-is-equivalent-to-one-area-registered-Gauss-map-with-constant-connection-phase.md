@@ -99,3 +99,14 @@ For the saved 2,048- and 4,096-point shoulder arrays, differentiating the litera
 On the finer registration the Gauss-area identity after the explicit calibration has algebraic residual $1.27\times10^{-14}$, and the recovered rim frame still differs from the original world frame by $.09265$. Closing the pole by a single smooth radial cutoff gave Gram eigenvalues as small as $3.11\times10^{-7}$ and as large as $8.09\times10^{10}$ on the tested region. Thus this initial complete normal map does not supply a positive cap with the required physical boundary and metric. The exact reduction, boundary restrictions and necessary phase equation remain applicable to other registrations.
 
 Source `bcf60f689785fbd644f4e5e4fe9d6fb885853f28`/`6864fa691bcb1ed5e3262a90c37a8480c5089e86`, trigger `0bf9c3bae7f7c1650efe5a6bf33d0fd1e8cd5524`, run `48116615956`, job `147655638341`, artifact `16191598503` (7,275,424 bytes, SHA-256 `b2556c780f40d21ee2896602edf67506c62317140e564232d9804fe441861cbd`). The archive holds the circle data used by each evaluated chart, its radial quadrature, world primitive and measured Gram spectra. The physical input was the original `16067485333` archive; no subsequent 35-step Green surface was substituted at the rim.
+
+## Finite Hamiltonian changes of the two retained registrations
+
+Run 48120005343, job 147667702703, applied twelve accepted area-preserving spherical Hamiltonian maps to each reconstructed boundary input. Each map was the exact rotation along latitudes around its own axis by the derivative of its one-variable Hamiltonian. Its support missed the hard rim. Centered phase norms use the full sampled disk with the source area weights.
+
+| Angular samples | Phase RMS before and after | Peak centered phase before and after | Maximum Gauss singular value before and after | Final pole scatter | Final rim frame error |
+| --- | --- | --- | --- | --- | --- |
+| 2048 | 0.26468625 to 0.26465384 | 3.09655091 to 3.09659025 | 140.744925 | 11.15868 | 0.162722 |
+| 4096 | 0.26434923 to 0.26431043 | 3.09747403 to 3.09754737 | 275.369096 | 11.20980 | 0.0926474 |
+
+The RMS of the excess of the Gauss singular value over $1/0.941$ decreased from 1.302349 to 1.301411 on the first input and from 1.542629 to 1.540690 on the second. The peak and the direct period/primitive check leave substantial closing errors. The two corrected rim registrations have separate sampled normal areas. The discrepancy against the original radial curvature measure is 3.72818 ppm and 3.43225 ppm, respectively. These runs do not certify the exact parabolic Cauchy rim or a closed positive cap. Source `d8fcda42f558f7ff98a3e4282d62d4b02ac87804`, trigger `0c5e9327b3888c3dc74bbc3c673dc0432f204bcb`, artifact 16195600516, 22199594 bytes, SHA256 `89444ef119de9c98ccb07a18cecd3393b5d1ad1e9fedaeb071d4aa1e792fbb1d`.

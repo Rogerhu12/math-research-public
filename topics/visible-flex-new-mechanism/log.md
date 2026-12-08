@@ -269,3 +269,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 17:33 UTC，B / 48116615956完整正曲率极盘Gauss域注册，圆对照过、真实原法向纬圈插值未过，两组shape重构与合极残量已分账。后继0c5e9327恢复两组整域注册，仅新价Hamiltonian连接势。
 
 - 2026-12-08 17:37 UTC / C，48120261276真初末切量得B1固定图误差>1520.2421ppm，已证新局部实体和图中两正宽共同平盘全时成立。48119598012的234种整体弱Codazzi矩在凸包内可行，强Gauss仍差.112874 RMS。[双盘及原图限制](results/R940-two-moving-displacement-witnesses-of-a-strictly-thick-torus-can-carry-open-flat-material-disks-of-one-metric-throughout-the-movie.md)。[独立A5整Codazzi松弛](results/R940-twenty-contact-constrained-world-and-material-steps-on-the-prescribed-area-torus-pass-an-independent-157-phase-geometry-test.md)。
+
+- 2026-12-08 17:40 UTC　两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。 [完整结果](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。
