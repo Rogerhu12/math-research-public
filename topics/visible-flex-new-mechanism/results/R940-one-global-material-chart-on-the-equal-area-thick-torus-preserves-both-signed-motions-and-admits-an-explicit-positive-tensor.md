@@ -41,3 +41,15 @@ $$
        \preceq (1+\epsilon) DK^Tg(K)DK .
 $$
 One-ppm common metric closure remains open.
+
+### Uniform certificate on the closed torus for the entire time interval
+
+For the fixed quintic tensor of this note and the same chart $K$, the entire family satisfies
+$$
+ .52g\prec G_t\prec1.48g \qquad (0\leq t\leq1).
+$$
+Both motion estimates and the normal tube above apply to this registered family. The tensor is positive because its coefficient matrices are positive definite and the tensor-product B-spline basis gives nonnegative weights summing to one.
+
+The two raw-coordinate pencils in the previous display were tested on the common spatial knot partition for the world and material fields, crossed with each of the 68 time intervals. The physical area scaling uses its directed interval on the actual time subset. The first traversal accepted 6,232,218 leaves and saved 3,814,069 unresolved addresses. The next traversal restricted the target to each material knot rectangle intersecting the chart image. It evaluated the target and its first derivatives at the center of the clipped rectangle with directed Bernstein weights. The three second-derivative enclosures control the Taylor remainder on the entire clipped rectangle. A single shear, chosen for conditioning, is applied by congruence to both sides of each physical matrix inequality. The enclosure has vanishing spatial width as the chart image shrinks. Accepted ancestors cover all requested descendants.
+
+The second traversal inspected 1,049,702 boxes and ended with 13,908 open addresses. The last traversal recovered the full encoded sequence of spatial and temporal halvings for each address, repeated the same test at that subcell, and continued subdivision only there. It inspected 42,900 boxes, accepted 28,404 leaves and left zero unresolved. The three successive runs were 48070972535, 48072550093 and 48073466749. Their artifact SHA-256 digests in the same order are `514dbe954cc189d63ab3b1f59795c198fc5e83444df0420f919b143d1a7fa84a`, `6d6df29c72e0f490da60c893e08b26812b49dc0fa6ba444c5b3e91519554e866` and `ac98f2ec9a3123fd027d69864756be9d17b8b07c744b63ba3382d535cf178776`. The last job was 147502160476 and the artifact was 16172517856. The 137-time evaluation above gives a separate finite measurement. A complete one-ppm family remains open.
