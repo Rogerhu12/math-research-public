@@ -1,0 +1,72 @@
+name: Join both directed meridian factors at the actual physical ports
+on:
+  workflow_run:
+    workflows: ['Check captured meridian block factors against their physical form']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47991328566 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47988068280
+          github-token: ${{ github.token }}
+          pattern: physical-segment-*-47988068280
+          path: ${{ runner.temp }}/pieces/pilot
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47991328566
+          github-token: ${{ github.token }}
+          pattern: complete-physical-segment-*-47991328566
+          path: ${{ runner.temp }}/pieces/rest
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47953742924
+          github-token: ${{ github.token }}
+          name: meridian-radial-complement-47953742924
+          path: ${{ runner.temp }}/radial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47959532843
+          github-token: ${{ github.token }}
+          pattern: midpoint-jump-complement-*-47959532843
+          path: ${{ runner.temp }}/midpoint
+      - env:
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          background=$!
+          trap 'kill "$background" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          args=()
+          for i in {0..3}; do args+=(--midpoint "$RUNNER_TEMP/midpoint/midpoint-jump-complement-$i-47959532843/midpoint.bin"); done
+          python "$RUNNER_TEMP/science/material_terminal_merge_backward.py" "${args[@]}" "$RUNNER_TEMP/pieces" "$RUNNER_TEMP/radial/penalties.bin"
