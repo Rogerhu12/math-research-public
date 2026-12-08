@@ -1,0 +1,109 @@
+{
+  "session": "Astra-exact-e68bc6c3-20261206",
+  "claim": "R603 fixed-scalar pure-metric velocity derivatives on the complete clipped middle; no complete-flow or full Newton closure claimed",
+  "run": 48008481611,
+  "job": 147280368092,
+  "actualPull": {
+    "utc": "2026-12-08T07:11:33.186186166Z",
+    "head": "63f481af623e49065b90a5377baee3647c72f253",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  },
+  "artifact": {
+    "id": 16143803530,
+    "bytes": 530360,
+    "sha256": "02923188116d8c01791f6764f0bc02824a951bd07f7561ebd50773a03e89cf9d"
+  },
+  "curvature": {
+    "rows": 2949,
+    "visitedBoxes": 3103,
+    "minimum": 0.000226961337166481,
+    "maxPieces": 5,
+    "sha256": "f248a2f18ea2294f6315be15d8f2a3e8a843b1e7620b68da7ddb8955c112694f"
+  },
+  "summary": {
+    "session": "Astra-exact-e68bc6c3-20261206",
+    "scalar": "actual R596 fixed field",
+    "controls": [
+      "delta_eta",
+      "delta_xi"
+    ],
+    "radii": [
+      1e-7,
+      0.0001
+    ],
+    "totalControlEnclosureAboutOriginalMetric": [
+      1.000014e-7,
+      0.00010022
+    ],
+    "velocityAngularDomain": "physical |Im X| <= .0027, X=3 theta; field only, not an asserted new complete flow tube",
+    "includedClosedRows": 2949,
+    "middleWholeWeightTimeUpper": 1.559450118701496,
+    "minima": {
+      "k": 0.00022696133716624853,
+      "C": 0.45701882870584176,
+      "W": 0.6476395510834408
+    },
+    "maxMetricJets": [
+      1.2467964000000354e-7,
+      3.8750793121968786e-7,
+      0.0007363359523953026
+    ],
+    "unweightedFirstIntegral": [
+      790.1757549154903,
+      0.157509576589512
+    ],
+    "unweightedSecondIntegral": [
+      [
+        61619898.65868124,
+        2263.2930879393716
+      ],
+      [
+        2263.2930879393716,
+        40.18952590443544
+      ]
+    ],
+    "basePartialFootWeightedFirst": [
+      4017.952742092138,
+      0.35908333804340903
+    ],
+    "baseNorthReadoutWeightedFirst": [
+      9786.412050782727,
+      0.8746089693512663
+    ],
+    "basePartialFootWeightedSecond": [
+      [
+        264279327.58577827,
+        5154.3525271483895
+      ],
+      [
+        5154.3525271483895,
+        90.85011286072118
+      ]
+    ],
+    "baseNorthReadoutWeightedSecond": [
+      [
+        643697564.972234,
+        12554.30835639992
+      ],
+      [
+        12554.30835639992,
+        221.28100960495127
+      ]
+    ],
+    "hashes": {
+      "metric.json": "6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e",
+      "tube-0.03.npy": "d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571",
+      "variation-0.03.npy": "a4ee609b17a7a9870f7559f09bcd243ae632c77df704f3665c0078dc16dd8107",
+      "clipped-curvature.json": "f248a2f18ea2294f6315be15d8f2a3e8a843b1e7620b68da7ddb8955c112694f",
+      "middle-metric-speed-jets.json": "f23de2979cc2e5197a1639d0911675f3f029b787574d32703c0b2d809b4fe7ac",
+      "r603_middle_metric_speed.py": "3e91ab50b823cf78530e9382f5549fa8238975ad05fa826a30fc4b74682c2cce"
+    },
+    "exclusions": [
+      "root platforms and shoulders priced separately",
+      "not a full foot Hessian: response-derivative terms remain",
+      "not a proof that the actual full Newton correction fits this control box",
+      "base Green weights require the appropriate real or complex trajectory domain"
+    ]
+  }
+}
