@@ -23,7 +23,7 @@ def wave(q,d):
             v=wrap(d)+[h,k];b=((v[1]-v[0])/den)*w
             c=v.mean()-.5*(a[0]+a[1])@b
             out.append((abs(c)*.12+2*np.pi*np.linalg.norm(b),np.r_[c,b]))
-    return min(out,key=lambda a:a[0])
+    return sorted(out,key=lambda a:a[0])[:3]
 def transport(z,t,Q,f,g):
     U=z@Q.T;D=np.broadcast_to(Q.T,(len(z),2,2)).copy().astype(float)
     for j,c in [(0,f),(1,g)]:
@@ -53,6 +53,12 @@ def select(m,obs,raw,proposal,steps):
     _,terminal_graph=move.graph(move.Moved(obs[1],raw,1,steps[1]),n,b)
     by_src={}
     result=[]
+    test=chart.grid(13,7,(.331,.583))
+    initial_chart,I,_=chart.invert(ph.linear(m.co,F(0)),test+ph.linear(m.origins,F(0)))
+    aa=move.Moved(obs[0],raw,0,steps[0]).world(initial_chart)
+    T=I@aa[:,1:3];base=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+    end_object=move.Moved(obs[1],raw,1,steps[1])
+    used=set()
     for score,r in proposal['selected']:
         ids=r['initial'];start=r['terminal_source'];q=np.asarray(r['corridor']);x0=positions[ids];v0=forward(m,F(0),x0)
         if start not in by_src:by_src[start]=dijkstra(terminal_graph,indices=start)
@@ -61,8 +67,17 @@ def select(m,obs,raw,proposal,steps):
             frac=abs(ds[k])/(abs(ds[k])+abs(ds[k+1])+1e-16)
             end=np.vstack((positions[start],(positions[q[k]]+frac*wrap(positions[q[k+1]]-positions[q[k]]))%1))
             for ports in (end,end[::-1]):
-                v1=forward(m,F(1),ports);o=match(v0,v1)
-                result.append((o[0],score,r,x0,ports.copy(),v0,v1,o[1:]))
+                v1=forward(m,F(1),ports)
+                for o in match(v0,v1):
+                    sig=tuple(np.round(np.r_[o[1].ravel(),o[2],o[3]],10))
+                    if sig in used:continue
+                    used.add(sig)
+                    test_end,J=transport(test,F(1),*o[1:])
+                    pp,E,_=chart.invert(ph.linear(m.co,F(1)),test_end+ph.linear(m.origins,F(1)))
+                    Y=end_object.world(pp);tangent=base@J@E@Y[:,1:3]
+                    err=abs(np.log(np.linalg.eigvalsh(tangent@tangent.swapaxes(1,2))))
+                    physical_score=.5*float(err.max())+.0001*o[0]
+                    result.append((physical_score,score,r,x0,ports.copy(),v0,v1,o[1:]))
     if not result:raise ArithmeticError('no geodesic-corridor sample crosses initial price')
     return min(result,key=lambda a:(a[0],-a[1]))
 class FixedMaterialGuide(marks.local.LocalChart):
@@ -143,7 +158,7 @@ def main():
     H=marks.center(G[control,2:2+nt]);frame,offset=fit.frame_coefficients(tgrid,np.linalg.inv(np.linalg.cholesky(H)))
     V=fit.explicit_whitener(z,frame,offset)
     measure=V[None]@G@V.swapaxes(1,2)[None]
-    result=dict(shape_steps=steps,shear_cost=stress,actual_initial_raw=P0.tolist(),actual_terminal_raw=P1.tolist(),coarse_intrinsic_price=pair['target'],
+    result=dict(shape_steps=steps,endpoint_relative_tensor_selection_score=stress,actual_initial_raw=P0.tolist(),actual_terminal_raw=P1.tolist(),coarse_intrinsic_price=pair['target'],
                 macro=abs(geom[-1]['marked_chord']-geom[0]['marked_chord'])/2,
                 common_target_fit_controls=fit.price(measure[control,2:2+nt]),independent_all=fit.price(measure[:,2+nt:]),geometry=geom)
     np.savez_compressed(filename,**outputs,phase=np.arange(25)/24,G=G,world_six=X,raw_labels=coar,material_first=mtlist,common_positive_log_cholesky=frame,common_origin=offset)
