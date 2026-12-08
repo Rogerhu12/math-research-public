@@ -189,7 +189,7 @@ def main(root,out):
     for strip in ['0','.0009','.00225','.005']:
         for k in range(3):
             dual=max(angular_max(K,strip,k) for K in matrices)
-            ordinary=np.sqrt(np.sum(((nn**k)*np.cosh(float(strip)*nn))**2/(w*np.sqrt(1+nn**2))))*1.00001
+            ordinary=float(np.sqrt(np.sum(((nn**k)*np.cosh(float(strip)*nn))**2/(w*np.sqrt(1+nn**2)))))*1.00001
             # At the retained node the complementary point covector vanishes.
             choices=[]
             for rho,sigma in windows:
