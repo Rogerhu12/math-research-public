@@ -38,3 +38,9 @@
 实际同步：2026-12-08 04:55:16 UTC，原生终端完成窄稀疏工作树重建后实际 git pull --rebase origin main；本次已读 origin/main **cea494f6aab9fa03ee41960666d25fa231187095**，相对 0a06854fd2ef7d3f6808cabdb88ac75f4e5c77bc，两份 README diff 均为空。后续复制原稿时磁盘写满，原备份无损，改从完整原件读取并通过文本接口逐字保存。原证明回读已验证与本地原件完全相同，SHA256 93cad327391c2346f28431b89a9c937d4877d2af8d00c356ab731ab98fb56da1。
 
 R1362 最新全文及 E5625 CI 附节已于 17de99e757400b52a74b51a64e135c30625f147a 保存，blob 7002a0de2dfce7914abb20cf80653d4d5ba08547；根与两独立审阅者均通过原单因子证明。R1363 已通过根与全局审阅；R1365 四真实单位对数的线性独立也已两方审阅通过，明确不推出二次行列式或估值上界。R1364 正核原完整权 p+3 CM 本征投影。
+
+### R1362：原 E−648 通常主部的单广义权一因子判据
+
+以固定 D′=E−200 为真实源，秩零参考 E5625 的独立整数证书完成归一。原一阶矩非零即迫 E−648 整个通常主部有限；完整旧环面与交叉消项把该矩化为仅一槽广义权一的超奇异配对，仍须证明无穷素数处非零。[完整证明](results/R1362-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md)。
+
+实际同步：2026-12-08 05:00:32 UTC，Actions run 47990833606 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0bd4446b406dbf8b95f3f1faa90cfe6f45edc761**；相对前次已读提交，根 README 与本课题 README diff 均为空。

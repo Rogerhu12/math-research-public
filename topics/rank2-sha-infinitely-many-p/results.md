@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1362（原 E−648 通常主部的单广义权一因子判据）**。以固定 D′=E−200 为真实源，秩零参考 E5625 的独立整数证书完成归一。原一阶矩非零即迫 E−648 整个通常主部有限；完整旧环面与交叉消项把该矩化为仅一槽广义权一的超奇异配对，仍须证明无穷素数处非零。[完整证明](results/R1362-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md)。
+
 - **R1361（高斯有限单位的分歧坐标与原单素函数零点值）**。真实分歧局部对数格、整数有界测度和有限 Gauss 因子证明原 Kummer 深度等于 CLS 单素级数 H_P(0) 的估值；下降中心是参数 p。通常 Selmer 余秩 s 迫此深度至少 s，并以模 p^(s+r) 比较原经典临界值；仍需无穷素数的严格上界。[完整证明](results/R1361-the-ramified-coordinate-of-the-gaussian-finite-unit-and-the-one-prime-value-at-zero.md)。
 
 - **R1360（第三类核把高斯移动 étale 轨道化成固定旧点留数）**。特征零 sigma 核在每个非零 étale 核点只有指定简单留数；Teichmüller 权的完整截断给任意有限精度的读数公式。原模 p³ 三项因此只需固定旧分点与原点的完整留数，不再输入移动 p 分点坐标；完整和的无穷素数非消失仍待证明。[完整证明](results/R1360-a-third-kind-kernel-eliminates-the-gaussian-etale-orbit-to-every-finite-precision.md)。
