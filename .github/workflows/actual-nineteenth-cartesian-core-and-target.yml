@@ -1,0 +1,143 @@
+name: Enclose the true nineteenth physical core and screen its new intrinsic target
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-enclose-the-actual-nineteenth-C2-core-and-its-new-radial-target.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_continuous_core:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 360
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261208-enclose-the-actual-nineteenth-C2-core-and-its-new-radial-target.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_returned_nineteenth_cartesian_field_and_its_true_radial_target.py
+            /topics/visible-flex-new-mechanism/computations/20261208-enclose-the-actual-nineteenth-C2-core-and-its-new-radial-target.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install directed elementary arithmetic and the unchanged array evaluator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends g++ libmpfr-dev
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Restore and compile the exact triggering source and pinned interface definitions
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          main=project/cfg['source_script'];raw=main.read_bytes()
+          want=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(main)],capture_output=True,check=True).stdout.decode().strip()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==want
+          compile(raw,str(main),'exec')
+          for path,sha in cfg['dependency_blobs'].items():
+              for delay in (0,2,5,11,23,60,120):
+                  time.sleep(delay);p=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+                  if p.returncode==0:break
+              assert p.returncode==0
+              data=p.stdout;assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              compile(data,path,'exec');dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
+          PY
+      - name: Restore only the actual returned complete geometry coefficients
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path,PurePosixPath
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          root=Path('retained');root.mkdir()
+          out=Path('actual-core-certificate');out.mkdir()
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          def get(path):
+              for delay in (0,15,30,60,120,300,600,900):
+                  time.sleep(delay);p=subprocess.run(['gh','api',path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+              raise RuntimeError(p.stderr.decode()[:600])
+          began=time.monotonic()
+          while True:
+              run=get(prefix+'runs/'+str(cfg['upstream_native_run']))
+              assert run['head_sha']==cfg['upstream_trigger']
+              if run['status']=='completed':break
+              if time.monotonic()-began>cfg['upstream_wait_seconds']:raise TimeoutError('Only the actual upstream is accepted; it has not returned')
+              print('WAITING_ONLY_FOR_THE_ACTUAL_CORE_PARENT',run['id'],run['status'],flush=True)
+              time.sleep(120)
+          assert run['conclusion']=='success'
+          matches=[a for a in get(prefix+'runs/'+str(run['id'])+'/artifacts')['artifacts']
+                   if a['name']==cfg['upstream_artifact_name'] and not a['expired']]
+          assert len(matches)==1;meta=matches[0];target=Path('actual-return.zip')
+          assert meta['id']==cfg['upstream_artifact_id'] and meta['size_in_bytes']==cfg['upstream_artifact_bytes']
+          assert meta['digest'].removeprefix('sha256:')==cfg['upstream_artifact_sha256']
+          for delay in (0,15,30,60,120,300,600,900):
+              time.sleep(delay)
+              with target.open('wb') as stream:
+                  p=subprocess.run(['gh','api',prefix+'artifacts/'+str(meta['id'])+'/zip'],stdout=stream,stderr=subprocess.PIPE)
+              if p.returncode==0:break
+          assert p.returncode==0 and target.stat().st_size==meta['size_in_bytes']
+          with target.open('rb') as stream:digest=hashlib.file_digest(stream,'sha256').hexdigest()
+          assert digest==meta['digest'].removeprefix('sha256:')
+          with zipfile.ZipFile(target) as z:
+              for member in z.namelist():
+                  pp=PurePosixPath(member);assert not pp.is_absolute() and '..' not in pp.parts
+              receipt=json.loads(z.read('receipt.json'))
+              assert receipt['status']=='completed' and receipt['trigger']==cfg['upstream_trigger']
+              assert receipt['source_blob']==cfg['upstream_source_blob']
+              z.extract(cfg['parent_member'],root)
+              z.extract(cfg['positive_ray_report_member'],root)
+          import numpy as np
+          with np.load(root/cfg['parent_member'],allow_pickle=False) as data:
+              assert int(data['total_joint_steps'])==cfg['expected_actual_joint_steps']
+          provenance=dict(run=run['id'],trigger=run['head_sha'],source_blob=cfg['upstream_source_blob'],
+              artifact_id=meta['id'],bytes=meta['size_in_bytes'],sha256=digest,
+              only_actual_retained_coefficients_used=True,no_old_scientific_computation_replayed=True)
+          (out/'input-provenance.json').write_text(json.dumps(provenance,indent=2)+'\n')
+          print('ACTUAL_CORE_INPUT_RESTORED',json.dumps(provenance),flush=True)
+          PY
+      - name: Certify the complete new two dimensional core or save its strict witness and unresolved cells
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg_path=project/os.environ['CFG'];cfg=json.loads(cfg_path.read_bytes())
+          source=project/cfg['source_script'];data=source.read_bytes()
+          out=Path('actual-core-certificate');before=time.perf_counter_ns()
+          radial_cfg={**cfg['actual_new_radial_screen'],'parent_member':cfg['parent_member']}
+          screen=out/'actual-new-radial-screen-input.json';screen.write_text(json.dumps(radial_cfg,indent=2)+'\n')
+          radial_source=project/'scripts'/'actual_radial_target.py'
+          radial=subprocess.run([sys.executable,str(radial_source),str(screen),'retained',str(out/'actual-new-radial-screen')])
+          if radial.returncode:raise SystemExit(radial.returncode)
+          p=subprocess.run([sys.executable,str(source),str(cfg_path),'retained',str(out)])
+          receipt=dict(trigger=os.environ['GITHUB_SHA'],source_blob=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest(),
+              config_sha256=hashlib.sha256(cfg_path.read_bytes()).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
+              attempt=os.environ['GITHUB_RUN_ATTEMPT'],status='completed' if p.returncode==0 else 'failed',
+              outer_wall_ns_including_import=time.perf_counter_ns()-before)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_CONTINUOUS_CORE_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(p.returncode)
+          PY
+      - name: Preserve the actual new continuous core certificate
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-nineteenth-cartesian-core-and-target-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-core-certificate/
+          if-no-files-found: warn
+          retention-days: 30
