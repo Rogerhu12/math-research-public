@@ -50,3 +50,51 @@ Here \(l=(3/5)(\mu'/(2\mu)\pm H)\) in the inward coordinate; \(H\) in this last 
 With \(N=1+j\), R530 (15)–(16) give columns \(m_s=\sqrt{3N/(2R_*)},\ m_f=\sqrt{3NR_*/2}\). For \(j\ge20480\), \(.3N^{2/3}<R_*<4N^{2/3}\) follows from \(x/(x+2/3)^{1/3}\le\Gamma(x+2/3)/\Gamma(x)\le x^{2/3}\), \(x=3j/\omega+1/6,\ 4<\omega<5,\ .6<r_A<1\). Thus \(m_s,m_f\) are bounded by \(3N^{1/6},3N^{5/6}\), and their inverses by \(3N^{-1/6},3N^{-5/6}\). Shift the optical Fourier integral to height .0038 directed by the high sign. The phase contributes \(e^{-.0038(j-2.4K)}\) in either orientation. For the forward norm the three nonzero matrix coefficients before the common square-sum are bounded together by \(2.4[(7.7\sqrt{1+3K}+4\,10^6)3N^{1/6}+4500(3N^{5/6})]\). The inverse uses \(3N^{-1/6}/.25+3N^{-5/6}(6000+119\sqrt{1+3K})/.15\). Sum the geometric square tail allowing \(1/N\) in the exponent for polynomial growth. The [directed calculation](2026-12-08-e68bc6c3-R594-material-optical-bridge.mjs) includes the zero material frequency, both signs and both Cauchy slots.
 
 For a general \(H^1\) field the conormal at an interior turning circle must be defined by the PDE and a domain-side Green pairing with the specified forcing. There is no normal-derivative trace operator on arbitrary \(H^1\) fields. The preceding volume estimate supplies precisely such test pairings on the stated separated angular bands. To cover the finite Schur problem one still needs the adjacent frequency blocks, positive-domain forcing and the physical augmenting columns on this same field.
+
+## The complete negative-volume bridge from the first retained cut
+
+On the same P46 point sharpen the preceding material \(H^1\) operator and its \(H^1\)-dual transpose as follows. These prices include the entire time interval and start at the first R594 retained ordinary frequency.
+
+| Optical \(J\) | Material \(K\) | Norm upper bound |
+|---:|---:|---:|
+| 20480 | 46 | \(3.00\,10^{-6}\) |
+| 20480 | 354 | .01349 |
+| 22528 | 354 | \(5.37\,10^{-6}\) |
+| 24576 | 354 | \(2.13\,10^{-9}\) |
+| 32768 | 354 | \(5.20\,10^{-23}\) |
+| 65536 | 4119 | \(2.70\,10^{-10}\) |
+| 73728 | 4119 | \(6.22\,10^{-24}\) |
+
+**Incident contour.** Put \(\sigma=.00397,\ d=10^{-9}\) and let the angular Cauchy disk radius in physical \(\theta\) be \(\epsilon=10^{-6}\). Only the high incident datum is in the R592 final label. The low material test is a Fourier mode in \(X=3\theta\). On every ordered path the exact \(QJ\) identity holds for all switches, with the two complete R592 adverse rates on the .030 material strip. The material ordinate, including the endpoint disks and short cut motion, is below \(3.417419\sigma/.86+16\epsilon+.0001<.016\). Hence the material test phase exponent is at most \(.04112k\). At a root the derivative of its normalized physical angle with respect to the original normalized finite northern launch has modulus at most \(1.117978(1.418831)e^{.262029}/.86\). This follows from the same identity, allowing one backwards and one forwards passage over each latitude. The root adjacent to a final layer can be reached from the test by the common drift in time at most \(d\), moving physical \(\theta\) by at most \(12d\). The material test exponent on either short layer, including both angular disks and an additional .0001 reserve, is therefore below \(.0097k\). Both endpoints and all remaining paths stay within the .030 tube by this continuation argument.
+
+On a root disk \(r=h'H_0'e^{\int H}/Q_N\) in either incident parametrization, with the corresponding signed integral. The R592 inequalities give \(.55<|r|<3\), using the zero-length leg at the northern root. The derivative of the finite launch with respect to physical \(\theta\) on the southern root, or its northern counterpart, is bounded by \(3(2.221)3/.9575<21\). On radius \(2\epsilon\), \(\sigma+42\epsilon+10^{-7}<.00401975552\). For the high phase integrate the four successive R592 derivative-error bounds for \(h'-1\) to \(\sigma\). Subtract also \(1.0425(42\epsilon)+1.5\,10^{-7}\) for the disks and short motion. The remaining phase height exceeds .00384. This controls the analytic branches on the disks directly by the finite foot, without imposing an output conjugacy on the low material mode.
+
+**Integrated regular coefficient bound.** Let \(B=-C,\ p=v_\tau,\ F= B_{11}C-M^2-kW/w^2\), \(g=-u+2p(z^2-w^2F/W)/(w^2B)\), \(l=2(v_\theta-Mp/B)/(w\sqrt W)\). For every fixed material time these are analytic in the Möbius angle on width .07. The [centered-field arithmetic](2026-12-08-e68bc6c3-R590-centered-field.mjs) gives \(|F|<355,\ |p|<2.176,\ |v_\theta|<2.185,\ |M/B|<12\) there. In particular \(|l|/2<36\). On the real circle the [complete R590 material determinant](2026-12-08-e68bc6c3-R590-interior-graph-impulse.md) has modulus below .000108061; the first positive real column of the [three-density calculation](2026-12-07-e68bc6c3-R556-complete-riemann-kernel.md), with the R590 enclosures, gives \(\int z\|l\|_{\mathbb R}/2<2.715\). Three lines at width .016 followed by Hölder in the real material clock give, for \(a=.016/.07\),
+\[
+ F_c=(.000108061)^{1-a}355^a,\qquad
+ \int z\|l\|_{.016}/2 \le 2.715^{1-a}(36\cdot.669)^a .
+\]
+There is no strip assumption across a time knot. In the formula for \(g\) the geometric \(z^2\) and the actual off-shell \(F\) are retained separately. Its integrated absolute half-price is at most
+\[
+ .55(1.56)+\frac{2.176(.96)(.669)}{.99^2(.45)}
+       +\frac{2.176(1.56)F_c}{.45(.64)} .
+\]
+The remaining two regular column terms in the actual three-density system are bounded by the larger of \(2.74 e^{.006102}z\) and \(2e^{.255927}z/[2.74(.45)]\), plus \(3(1.724)^2 e^{.255927}F_c/[2.74(.45)(.64)z]\). The first of the two \(z\) coefficients is larger. Using \(\int z<.669,\int z^{-1}<5.156\) bounds the entire regular exponent by **10.7**. The singular multiplier on a propagated interval remains \(2.443/\sqrt{z_sz_t}\). The characteristic switching and the two travel orientations use the same bound.
+
+**End layers and interior \(H^1\) recovery.** All regular Cauchy-system angular derivative row sums of principal coefficients are bounded here in the following sense: the coefficient of the differentiated triple has row norm at most 132 and the remaining matrix has row norm below \(10^5\). Indeed \(|c_0|<12,|a|<119,\ |bZ|=|z^2/(QwW)|<14\) on .07. On the displaced disks each \(\theta\)-derivative of these coefficients costs at most \(8/.05\) times the corresponding broad-strip bound by Cauchy in \(y\). The zeroth-order potential is covered by the same \(10^5\) using the full \(F_c\). Picard on time \(d\), spending \(\epsilon/q\) per factor in order \(q\), costs \(<2\), since \(ed(132/\epsilon+10^5)<1/2\). For \(N=1+j\) each incoming normalized trace triple on the smaller disk costs at most
+\[
+ I_j=2.4\,10^7 N^{1/6}+13500N^{5/6}
+\]
+times \(e^{-.00384j}\). In particular the derivative of the whole incoming slow height is bounded by \(3(7.7)N^{1/6}/\epsilon\) using the larger disk. The two coefficients of the physical momentum have the bounds from the preceding root matrix.
+
+At the cut \(z_s>\sqrt{2d},\ z_s<\sqrt{36d}\). Conversion of the triple into the summed three-density norm costs below 1550; the inverse conversion to \((y,p)\) at the opposite cut also costs below 1550. These bounds follow from \(Q=wB/\sqrt W,\ f^2=z/(wW)\) and the signed R592 drift integrals. For the interior, recovery of \((y,y_\theta,y_\tau)\) from unit density mass costs at most \(120/\sqrt{z_t}\). For example \(y_\tau=p/A-c_0y_\theta\) costs at most \([119(.96)/(2\sqrt{.99(.64)})+12\sqrt{1.724(14)}/2]/\sqrt{z_t}\). At distances \(d\) to .0008 from the two physical roots, \(z_t^2\ge2t\) in inward time. On the remaining interval \(z_t^2>.00175\). Hence \(\int z_t^{-2}<1.56/.00175+\log(.0008/d)<31^2\). Including the singular propagation factor gives an interior \(L^2\)-in-time recovery cost \(2.443(120)(31)/(2d)^{1/4}<1.4\,10^6\), after injection and the regular exponential. In the final layer propagate each of the three low test triples backwards to the cut for time at most \(d\). The same Cauchy derivative bounds give a test triple norm at most \(20000+400k\) times its endpoint exponential. Its temporal norm gains \(\sqrt d\). On the initial short layer the incoming regular triple itself gives the three tested outputs with cost below \(140\) before angular measure and before the short-system factor two. The initial Jacobian \(|d\theta/du_0|<2\) by \(3Q_e r_e/h'\); both short-system factors, both short layers, all three outputs and signed modes are included in the upper constants below.
+
+Set \(D(b)=\sqrt{(1-e^{-2(.00384-1/(1+J))})(1-e^{-2b})}\). Square summation, using at most \(1/(1+J)\) in the exponent for the growth of \(I_j\), bounds the full norm by
+\[
+ 128(1550) I_J e^{10.7-.00384J}
+ \left[
+ \frac{1.4\,10^6 e^{.04112K}}{D(.04112)}+
+ \frac{2(1550)(55000)\sqrt d\,(20000+400K)e^{.0097K}}{D(.0097)}
+ \right].
+\]
+Inside the last term \(2.443/\sqrt{z_sz_t}<55000\) at the two cuts. The [directed strip and whole-volume calculation](2026-12-08-e68bc6c3-R594-sharp-material-volume.mjs) verifies all seven entries. These are genuine bounds on the negative-band weak-source map and on the projected physical waves. Multiplication by a material coefficient which changes Fourier order, positive-region volume terms, and the retained finite Schur rows remain to be paid when assembling the global system.
