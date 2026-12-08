@@ -1,0 +1,27 @@
+{
+ "source": "dc3ad24acc7d395f40b9370d1ae5d55c674f9099",
+ "run": 47953742924,
+ "job": 147098252218,
+ "tape": {
+  "original": 2795,
+  "leaves": 4119,
+  "maximumDepth": 3,
+  "depthCounts": {
+   "0": 1816,
+   "1": 1715,
+   "2": 384,
+   "3": 204
+  },
+  "diagnosticMaxDiagonalRatio": 0.017959143544816255,
+  "uniformComplementCoercivity": 0.0998,
+  "maxTrueToAffine": [
+   0.0000345549618038664,
+   0.00001140256566411708,
+   0.007067672481937622,
+   0.01178669749868106
+  ],
+  "sha256": "a7f843378db8820729306d80ee6172721e1185fe3a1cc8c850d6ccdb4e250cc6"
+ },
+ "artifact": 16119148689,
+ "archiveSha256": "30c9d17bb4506b6a22feaf64e5862ab14e1c7a9a489dcb436be0ddeff207af62"
+}
