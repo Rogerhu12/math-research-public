@@ -39,17 +39,27 @@ R1403 从 \(E_{25}\) 的真实五进旧向量构造 \(D':y^2=x^3-200\) 的分子
 
 R1405 在固定的 \(2,3,5\) 处保留全部旧向量。三进投影的 27 项约成两张各六项的图。在共同的 \((360,360)\) 次截面上，混合的第一个除 \(p\) 数位等于 \(D'\) 原首位的已知非零倍数。互换三进投影得到的两对为 \((E_{-45000},E_{25})\) 和 \((E_{-450},E_{2500})\)，四条曲线的中央值都非零，两项在权零相消。原秩二检验仍要控制上面两个物理首位。[二元投影、两图与混合首位](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)
 
-R1406 加入第三条固定曲线 \(C=E_{225}:y^2=x^3+225\)。两点 \((-6,3),(6,21)\) 的模 5 独立性及有理二下降给出 \(\operatorname{rank}C(\mathbf Q)=2\)。在上述充分大的同一惰素 \(p\equiv11\bmod12\)，取其 90 度原截面 \(a_{225}\)，同一 Néron 微分和系数素位上的
+R1406 加入第三条固定曲线 \(C=E_{225}:y^2=x^3+225\)。两点 \((-6,3),(6,21)\) 的模 5 独立性及有理二下降给出 \(\operatorname{rank}C(\mathbf Q)=2\)。在每个充分大的惰素 \(p\equiv5\bmod6\)，取其 90 度原截面 \(a_{225}\)，同一 Néron 微分和系数素位上的
 \[
                a_{225}^{(p+1)}(0)/p\not\equiv0\pmod p
 \]
 充分推出 \(C\) 的整个通常主部有限。原 90 导子秩零参考 \(E_{5625}\) 在此权为单位。分裂处相应的原对角判据是 \(v_p H_{225}(p-1)<4\)。正型比较的输入 \(D\times E_{324}\) 通过完整 27 点迹恰给 \((E_{-20000},E_{225})\) 和 \((E_{-200},E_{22500})\) 两项。令两坐标分别为零，余下的是原 \(D'\) 行 \(h_{-200}(\delta z)\) 和原 \(C\) 行 \(a_{225}(2z)\)，所乘的两个固定秩零中央值均非零。因此在任意有限素数集外，只需找到一个同位素数使三条物理检验中至少一条通过。这项跨素数命题仍开。[第三条曲线及两轴原证明](results/R1406-the-third-fixed-rank-two-cubic-curve-and-the-two-positive-binary-axes.md) · [54 条固定曲线的独立证书](notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md)
+
+## 两条 360 度原截面的同位检验
+
+在 \(E_1\) 的同一不变微分和系数嵌入下，写 \(s_A(z)=-27a_{225}(2z)/64,\ s_B(z)=h_{-200}(\sqrt{-3}\,z)\)。两行各有自己的秩零参考。保全 \(2,3,5\) 处驯标及导子后，比较公式适用于每个 \(6\mid n\)。因此，对每个充分大的惰素 \(p\equiv5\bmod6\)，包括 \(5\bmod12\) 一支，一条曲线的通常主部若无限，必有对应的 \(s^{(p+1)}(0)/p\equiv0\bmod p\)。普通分裂素数的 \(p+1\) 阶系数因 \(\mu_6\) 对称性在特征零就等于零。要用此检验，只需在无穷多个惰素使两行有一行非零。[全六倍权与两个原参考](notes/2026-12-08-the-same-scalar-five-theta-rows-in-all-angular-weights-divisible-by-six.md)
+
+R1407 将两条除 \(p\) 首位分别写成 \(H^1(E_1,\Omega^1(-2O))\) 中的整类，用同两个固定三挠点上的主部对 \(1,x\) 取总留数。两类的和在固定二重覆盖上满足式 (5e) 的两个条件，当且仅当其和为零。若其中一项失败，至少一条原曲线通过。两项都成立时仍可分别检验两类。最高极相消及减去 \(f^p\) 后的下一极系数，均已计入剩余留数。[固定三挠点的两条原 Serre 类](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)
+
+R1408 证明两条超奇异整角商在联合 CM 图的函数域上独立。R1410 进一步给出同一原首导的收敛展开 \(\mathscr D'_s(0)=\sum_{\ell\ge1}\lambda_\ell g_\ell\)，其中 \(v_p(\lambda_\ell)=\ell+v_p((\ell-1)!)\)。每个 \(p^a\) 剩余类的系数 \(g_\ell\) 中都有无穷多个单位。尚需在指定素位控制整和。固定原函数 \(I_s(z)=\int_0^zs(v)\,dv/v\) 的平凡角在相同规范下可越过单位圆，当且仅当该首导等于零。其完整原函数在惰处的精确收敛半径为 \(p^{-p/(p^2-1)}\)，六次和十二次角的障碍矩阵已满秩，短整性窗口尚未给出相应的全局代数化推论。[整角商](results/R1408-the-integral-angular-quotients-of-the-two-original-supersingular-theta-sections.md) · [原首导与全部 Newton 系数](results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md) · [固定原函数与两角](notes/2026-12-08-a-fixed-euler-primitive-for-the-original-mellin-derivative-and-its-full-local-radius.md)
 
 ## 普通 theta 测度的有限射线检验
 
 对 \(K=\mathbf Q(\sqrt{-3})\) 中指定的分裂素数取 \(\pi,\bar\pi\equiv1\bmod576\)。原分子测度在单位群上的对数矩非零就给通常有限性。各加性单元质量的确切对面扭点取值、固定分母和复绝对值均已知。\(P_1/P_0\) 的适当固定幂也满足严格乘法范数相容。在实际 Fourier 编号中，乘法范数回到 \([2\pi]Q\)，加权的原分子分布回到 \([2]Q\)。原矩使用参考质量和每个乘性标签的 \(p\)-进对数，单元范数的非零对数并未给出这个加权和。[单元质量与对偶](results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md) · [原加权测度](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)
 
 R1404 把完整普通矩写成有限层对数形式的极限。在同一物理嵌入下，各层 \(\mathcal B_{p,k}\) 非零且线性无关于代数数，误差满足 \(v_p(\log_p(1+p)H'_{1,p}(0)-\mathcal B_{p,k})\ge2k\)。纯野轨道的真父子关系为 \([\bar\pi]Q'=[\pi]Q\)，完整范数缺陷是向量扩张上的非恒定函数。校正后的迹同余仍允许这些非零形式收敛到零。若能对无穷多个 \(p\) 各找到一层使 \(v_p(\mathcal B_{p,k})<2k\)，就得到所需的无穷非零。[完整普通矩及补证](results/R1404-the-physical-first-derivative-on-one-etale-kernel-and-the-two-old-residue-points.md)
+
+R1409 对同次的 \(s_A,s_B\) 保留了两套原质量和同层的 \(\log_p x\)。比值为 1 的固定纤维除六重原点外，含 156 个简单非挠点，组成单一 \(\operatorname{Gal}(\overline{\mathbf Q}/K)\) 轨。除有界数目的父单元外，逐个子球加权和的估值已精确算出。总首导还要把所有父单元及同阶项相加，非挠点处的对数极在乘回差行质量时逐点抵消。[等值纤维及完整质量加权积分](results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md)
 
 R1402 对任意有限非空的合格素数集 \(S\) 给出落在同一个固定域 \(K\) 的联合检验。用每个素数的一种取向、全部旧标签及深度 \(k_p\ge2\) 形成有限群环中均值为零的 \(J^\circ_{\mathbf k}\)。存在固定整数 \(D_*>0\)，使
 \[
