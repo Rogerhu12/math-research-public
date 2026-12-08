@@ -1,0 +1,44 @@
+{
+  "plan_sha256": "585cec7b519aac424b5a12f86526f0e9df4f28810b564a755437992ca2550bda",
+  "entry_sha256": "e9b13484a23bc44cd681304879795a986cd7b7bf940c40f9ee2a23d5e2ebe1d4",
+  "producing_run": "48067951205",
+  "attempt": "13",
+  "job": "compute",
+  "case": "rules-refresh",
+  "source_sha": "ee49fd2c63d82c08de972280143dda573708e33c",
+  "runtime_scope": "These runtime settings belong to the capture interpreter. A subprocess that generated this cache may have selected a different CPU dispatch.",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "machine": "x86_64",
+    "cpu": {
+      "model": "AMD EPYC 7763 64-Core Processor",
+      "numpy_active": [
+        "MMX",
+        "SSE",
+        "SSE2",
+        "SSE3",
+        "SSSE3",
+        "SSE41",
+        "POPCNT",
+        "SSE42",
+        "AVX",
+        "F16C",
+        "FMA3",
+        "AVX2"
+      ]
+    },
+    "runner_os": "Linux",
+    "image_version": "20261129.15.1",
+    "core": null,
+    "numpy_disabled_cpu_features": null
+  },
+  "cases": [],
+  "captured": false,
+  "new_equilibria": 0,
+  "new_integrations": 0,
+  "original_carrier_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+  "grid": "ritzgrid6_48_128_0.05000_2.npz",
+  "scope": "Historical equality is tested on the four material arrays and their radial nodes. Other cache identities are newly measured."
+}
