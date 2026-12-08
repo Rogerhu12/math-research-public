@@ -8,6 +8,12 @@
 
 ## 新增结论
 
+- [真C²双盘严格共同径规8步](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：47973408481的log .3065403→.1878542450/Gram .2066576262，原有限几何门过，父16135082554；下一自由D并保留拒步双足。
+- [实际17步全局球](notes/2026-12-08-eight-actual-conditioned-pressure-steps-retain-the-complete-seventeenth-global-sphere.md)24893b02/63bd1198：两J .4226016625/.4323813180，父16131269406，有限价格不作共g证。
+- [实际10步六硬软联合球](notes/2026-12-08-one-jointly-selected-true-hard-and-soft-step-retains-the-complete-tenth-global-sphere.md)eeb5f9d6/d4da6a96：真实H与软场α=1/32接受，父16132109177；10尝试5成功返回。
+- [精确接受V读回、两锥零步与四镜诊断](notes/2026-12-08-the-accepted-tenth-position-snapshot-restores-its-exact-loads-and-four-meridian-diagnostics.md)：47982855074定位64槽舍入；47984468966恢复后保合格pilot、拒未收敛reserved，下一真实曲线试既有000方向。
+
+
 - [整终态法管及注册谱有向下界](results/R940-the-terminal-repaired-torus-meets-the-full-rolling-radius-and-its-registered-motion-has-a-certified-common-metric-error.md) 904eabd1，终态全焦/远足0余，整reach≥.948；首末同一可辨材方向的真实二次型给所有共同g误>.1679998727。八份任意时材焦已付精确28854507553/68719476736，保存全部余盒。另见[首末整面焦检](results/R940-both-complete-endpoint-tori-of-the-geometry-repair-pass-the-focal-test-at-radius-0-948.md)。
 
 - [第16步后的独立几何修复](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) d58a8460，严格9.46281818<D₀<9.47722348，同末δmat>3.29393057、δE>1.74260365，全时嵌入/通用reach>.29084965。113时真两足及焦连续寻优最小.95636995，工作.948的整域证待付；注册pair log .40096389。 [完整几何修复实验](notes/2026-12-08-a-geometry-only-repair-on-the-actual-sixteenth-torus-opens-both-rolling-margins-before-the-next-metric-update.md)、[未修第16步的真嵌入和双宏](results/R940-the-sixteenth-physically-deformed-torus-is-a-continuous-embedded-movie-with-both-required-macroscopic-displacements.md)。[圆管初g对任意新嵌入的测地经线一谐余量](results/R940-a-thick-realization-of-the-original-circular-tube-metric-keeps-each-geodesic-fiber-close-to-its-first-spatial-harmonic.md)另有固定度量假设。
