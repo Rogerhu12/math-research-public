@@ -45,3 +45,24 @@ The three corrected-center bounds before restricting \(\xi\) are \(2.592881,2.20
  |\xi_*|<1.806498\,10^{-7}.
 \]
 These are estimates at the prescribed full-Cauchy R596 root. The joint norms include the two scaled coordinates. The genuine augmentation, gauges and rotation are those used to select that root. [Directed propagation](2026-12-08-e68bc6c3-R596-raw-physical-centered-posterior.mjs)
+
+
+## The signed low forcing on the original 19,601 elements
+
+Reassemble the four original \((j=0,\ldots,24)\) time streams from all sixteen signed physical interval refinements of run 48033266594. The [meridian input and posterior](r508_physical_material_integral/r596_centered_low_physical_load.py) checks every old parent, true end time, angular count and radius before replacing those four streams. The 38,408 original low pieces become 40,633 pieces; the SHA-256 of their assembled clocks and polynomial bytes is <code>56ab594fbeecdf86669a7b9632175623b16f3db3a2ff642bafda591cbf333297</code>. Keep the original \(25,\ldots,46\) force, both true polar rows, the physical amplitude clock, all 19,601 radial elements, and the gauges. Apply the raw-radius conversion above on the identical 11,906 physical coefficient cells. Run 48042049480 completed all three Bernstein controls. Their complete signed retained nodal defects are bounded by \(3.220977,1.575051,3.423784\) in units of \(10^{-18}\).
+
+For direct reproduction, pass the following upward-rounded rows, in the established order \(r,b,W,H,P,C,v,d_\tau,d_\theta\), to <code>posterior(rows)</code> in the [directed calculation](2026-12-08-e68bc6c3-R596-raw-physical-centered-posterior.mjs).
+
+```text
+3.220976168e-18 7.183596658e-19 2.054012369e-15 1.431266200e-11 9.666697032e-12 7.703752658e-16 1.536990245e-13 7.755659352e-13 4.576598066e-14
+1.575050685e-18 3.734639528e-19 1.155526772e-15 1.684830188e-11 1.159030302e-11 7.447465741e-16 1.940363948e-13 3.413598610e-13 5.057817756e-14
+3.423783930e-18 7.183850185e-19 2.054777250e-15 1.942399923e-11 1.351390963e-11 7.284980155e-16 2.343122867e-13 6.786315441e-13 5.624048096e-14
+```
+
+At the same full-Cauchy rotation lock this gives
+\[
+ \|z-t(\xi_*)\|_{\rm joint}<1.267372\,10^{-12},\qquad
+ \|z-h_0-\xi_*h_1\|_{\rm joint}<1.268104\,10^{-12},\qquad
+ \|z\|_{\rm joint}<2.015137\,10^{-11},\qquad |\xi_*|<1.715473\,10^{-7}.
+\]
+The three artifacts 16157899155, 16159311871 and 16160220529 retain the signed physical nodal arrays, their rounding intervals, the two gauges and separate derivative and value error densities for further adjoint pairings.
