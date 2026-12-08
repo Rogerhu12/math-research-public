@@ -1,5 +1,5 @@
 {
-  "entry": "focal_tail.py",
+  "entry": "allremote.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -229,9 +229,13 @@
       "topics/visible-flex-new-mechanism/scripts/r940_test_both_focal_signs_on_every_registered_quartic_world_cell_after_the_exact_period_and_area_correction.py",
       "2dd3fbbac8f3d5a76fc51e5c04282c4e2749a566"
     ],
-    "focal_tail.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_finish_only_the_unresolved_spacetime_focal_cells_with_their_own_certified_period_correction_and_physical_midpoint_tests.py",
-      "22fc9ec4101b618afb51cbefa1a2a64479cc67aa"
+    "inject.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prove_injectivity_of_every_quartic_harmonic_torus_by_direct_world_box_separation_and_a_local_material_chart_test.py",
+      "f34f3104dddf2d2c12c9dcc69416b51610e7af36"
+    ],
+    "allremote.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_doubly_normal_chords_of_the_quartic_torus_through_its_actual_time_dependent_period_and_area_correction.py",
+      "34c12bc64fbd436d9b22f2ed52365b37f4d9d6fc"
     ]
   },
   "previous": [
@@ -249,10 +253,6 @@
       "4058d76fa39dff12947b9aa8c1b81f3c3cb9c987822ec87ce98671469b050331"
     ],
     [
-      16181692798,
-      "6b129fd082ac91a7c61b2ad881b4af00741411ab3d984db5292cbf9f0833bac4"
-    ],
-    [
       16176504615,
       "73fa14a25229eabbb378fd9024341f847f4567832aaaec9cbe496c2050aae9e4"
     ]
@@ -263,9 +263,6 @@
     "geometry-reserved-canonical-conformal-controls.npz",
     "all-area-controls-0.txt",
     "all-area-controls-54.txt",
-    "remaining-exact-period-focal-0.txt",
-    "remaining-exact-period-focal-54.txt",
-    "full-focal-clock-controls.txt",
     "every-physical-time-period-newton-ball-and-remaining-addresses.json"
   ]
 }
