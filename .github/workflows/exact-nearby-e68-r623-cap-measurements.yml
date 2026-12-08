@@ -1,0 +1,142 @@
+name: Test physical negative-wave endpoints against the two certified mode-355 caps
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-cap-measurements.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - terminal: north
+            wave: '16216633878'
+            endpoint: '08b60e2eb2f90658e9d2e0fe83ba8770a9529222d18dfc39893b00ec80f0baf6'
+            run: '48163368834'
+            cap: physical-north-conormal-48163368834
+            pressure: north-angular-pressure.npz
+          - terminal: south
+            wave: '16219256725'
+            endpoint: '199a8ac7603b6c40be7452ed7e836245f91d61cb0ae3d769073009e5d46a7fb7'
+            run: '48159608795'
+            cap: south-angular-pressure-48159608795
+            pressure: angularly-equilibrated-south.npz
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read the two rule files and install the numerical reader
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install -q 'numpy<3' requests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.cap }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cap
+      - name: Retrieve only the signed endpoints and metadata from the original ZIP
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WAVE: ${{ matrix.wave }}
+          EXPECTED: ${{ matrix.endpoint }}
+        run: |
+          python - "$GITHUB_REPOSITORY" "$WAVE" "$RUNNER_TEMP/ends" <<'PY'
+          from pathlib import Path
+          def fetch_endpoint_members(repo,artifact,folder):
+              # Fetch the central directory and two compressed members of a multi-GB ZIP.
+              import io
+              import os
+              import zipfile
+              import requests
+              ses=requests.Session()
+              response=ses.get(f'https://api.github.com/repos/{repo}/actions/artifacts/{artifact}/zip',
+                  headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN']},
+                  allow_redirects=False,timeout=60)
+              if response.status_code not in (302,307):
+                  raise ValueError(('artifact redirect', response.status_code))
+              url=response.headers['Location']
+          
+              def part(a,b):
+                  with ses.get(url,headers={'Range':f'bytes={a}-{b}','Accept-Encoding':'identity'},
+                               stream=True,timeout=90) as r:
+                      if r.status_code!=206:
+                          raise ValueError(('missing range',r.status_code))
+                      prefix,size=r.headers['Content-Range'].split('/')
+                      if prefix!=f'bytes {a}-{b}':
+                          raise ValueError(('wrong byte range',prefix,a,b))
+                      buf=r.content
+                      if len(buf)!=b-a+1:
+                          raise ValueError('short ZIP range')
+                      return buf,int(size)
+          
+              _,length=part(0,0)
+          
+              class RangeFile(io.RawIOBase):
+                  def __init__(self):
+                      self.pos=0
+          
+                  def seekable(self):
+                      return True
+          
+                  def seek(self,offset,whence=0):
+                      self.pos=(0,self.pos,length)[whence]+offset
+                      if self.pos<0:
+                          raise ValueError('negative archive offset')
+                      return self.pos
+          
+                  def tell(self):
+                      return self.pos
+          
+                  def read(self,size=-1):
+                      stop=length if size<0 else min(length,self.pos+size)
+                      if self.pos>=stop:
+                          return b''
+                      if stop-self.pos>16000000:
+                          raise ValueError('unexpected archive metadata length')
+                      data,n=part(self.pos,stop-1)
+                      if n!=length:
+                          raise ValueError('archive changed')
+                      self.pos=stop
+                      return data
+          
+              folder.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(RangeFile()) as z:
+                  for target in ('endpoints.npz','wave-trial-summary.json'):
+                      names=[i for i in z.infolist() if Path(i.filename).name==target]
+                      if len(names)!=1 or names[0].file_size>16_000_000:
+                          raise ValueError(('ambiguous archive member',target))
+                      (folder/target).write_bytes(z.read(names[0]))
+          
+          
+          import sys
+          fetch_endpoint_members(sys.argv[1],int(sys.argv[2]),Path(sys.argv[3]))
+          PY
+          cd "$RUNNER_TEMP/ends"
+          echo "$EXPECTED  endpoints.npz" | sha256sum --check
+      - name: Enclose each literal endpoint against its true opposite conormal
+        env:
+          TERMINAL: ${{ matrix.terminal }}
+          PRESSURE: ${{ matrix.pressure }}
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_endpoint_measurements.py "$RUNNER_TEMP/ends/endpoints.npz" "$RUNNER_TEMP/ends/wave-trial-summary.json" "$RUNNER_TEMP/cap/$PRESSURE" "$RUNNER_TEMP/$TERMINAL-ports.json" --terminal "$TERMINAL"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-355-terminal-${{ matrix.terminal }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/${{ matrix.terminal }}-ports.json
+          if-no-files-found: error
+          retention-days: 7
