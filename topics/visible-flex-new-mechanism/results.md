@@ -133,3 +133,5 @@
 - [第18个真物理步、双Green价与新增负焦足](results/R940-four-further-physical-steps-decrease-the-two-Green-tests-on-one-frozen-surface-and-an-independent-curved-grid-finds-an-earlier-focal-violation.md)。单物、两个PL测试及曲域独立核的适用范围见正文。
 
 - [定曲域应力与两网真实双向变形差分](results/R940-the-curved-closed-Green-load-at-the-fourteenth-physical-sphere-passes-two-independent-deformation-checks.md)。两完整世界应力场已存，固定第14物导误低于3e−9；旧试验图实有反面。
+
+- [Three true coframe-driven shape corrections after geometric repair of the four-step cropped torus](results/R940-the-returned-four-step-torus-recovers-geometric-slack-and-accepts-three-exact-coframe-driven-world-updates.md).
