@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1420，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1422，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
@@ -66,3 +66,16 @@ R1418的完整相反配对现直接给原首导的全层有理近似，统一固
 R1419将原两目标连同各自真实秩零参考放入同一 \(\pi_{E_{75}}\)，有限环面角色仍分别为 sextic Kummer \(3\) 的 \(\Omega\) 与 \((\chi_{-8}\circ N)\Omega\)。两原首导读取同一个二进十顶球；同时为零恰杀中心和整个距离二球，距离一三点本来恒零。更深球的原读取尚未由这两个导数控制，不能用局部表示不可约性跳过这一点。R1420的两个真单位则给精确的首导乘积和二次楔；常数项的非零未排除它们同时为零。[真转移及二进球](results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md) · [四旧交换和两单位](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)
 
 R1417的完整两位 isogeny 球已经逐项计算：真实 Eisenstein 权、Honda 导子修正和高 Hermite 系数共同作用，使两个高输入自动相消，只剩原 \(-\Delta(p+1)/((p+1)!(2p+2)!)\)。这条路线没有另一个独立高系数可供非零论证。[全文和自动相消补篇](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)
+
+
+## 原权二分量的非零性
+
+R1421已把两个原首位都写成同一个固定 \(f_{75}^{[M]}\) 的标量，等于固定模参数下超奇异二重极的总留数。真正商曲线只需四个局部系数；该线性读取在所有 \(A M_4\) 上为零，在 \(B=\theta f_{75}\) 上严格为 \(1\)。缺口因此是**实际原表所生成的 \(B_p\)** 在这个非零读取下的值，而非读取本身是否存在。尚未证明无穷多个 \(p\) 的任一原值非零。[R1421 全文与两个补篇](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)
+
+R1422进一步在明确正密度惯性素数上构造实际固定权二 nearly overconvergent 类，其 \(U^2=-p\) 投影为
+\[
+ 24(\log_p\gamma/p)\,\mathcal N'_{ij}(0)f_{75}^{[M]} .
+\]
+这是特征零的原导数，可有任意有限正估值。在无穷多个研究素数证明 \((i,j)=(225,25)\) 或 \((-1800,-200)\) 的这个投影非零，即给原固定秩二曲线族的整个通常主部有限。
+
+该证明已完整处理所有旧 gcd 层、旧 Euler 因子、权一非genus与genus切向量以及真实有限斜率空间。补篇又证明：所有真正出现的频率都是尖点频率，固定旁角色 \(\Lambda\) 的中央值非零，而移动的原角色始终是同一个 \(\Omega_{\rm id}^{-1}\kappa_X^2\)。全圆盘恒等式已建立，求导确实返回原 \(\mathcal N'_{ij}(0)\)。现仍须证明此**指定投影系数**非零；Artin 单位对数的线性独立性、固定旁 Rankin 因子的非零性及其他有限 wild 特化的非零，都未单独解决它。[R1422 全文及固定角色补篇](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)
