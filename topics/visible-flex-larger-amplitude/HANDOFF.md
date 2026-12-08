@@ -36,7 +36,7 @@ Use the single coherent position and true cap functions, not the old437 independ
 
 The predecessor/74647230 retains completed native/rechart/28shape/62direction budgets. Both28 and62 fail required gates;62 is not a parent.
 
-The old8-step word fails denseCD10.2626204282. The original7ray/10guard and all6 cold stages completed at48039912780/job147386207976. Its independently qualified mother (sampleCD9.979895/mark.202480D0) ran the entire17phase/7chart/graph/twoFD child: rawG.137694,mappedG.115184 fail. All original10step/80scan limits and natural stopping rules were retained. Old96-normal12-step code remains unexecuted.
+The old8-step word fails denseCD10.2626204282. The original7ray/10guard and all6 cold stages completed at48039912780/job147386207976. Its independently qualified mother (sampleCD9.979895/mark.202480D0) ran the [complete17phase/7chart/graph/twoFD child](notes/2026-12-08-native-guarded-mother-complete-return.md): rawG.137694,mappedG.115184 fail. All original10step/80scan limits and natural stopping rules were retained. Old96-normal12-step code remains unexecuted.
 
 R1425 certifies an exact closed polarized pair F±=S±bA on one g*=I(S)+b²I(A), b=.20299755139146575. Complete root shooting and whole-box certificates give D≤3.8,C<2.62,reach≥.38,full-E(3) material gap>.78909875. Their images are congruent; their intrinsic isometry group is finite.
 
