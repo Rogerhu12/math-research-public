@@ -168,7 +168,7 @@ def main():
                 okay=(st['metric']<state['metric']-1e-5 and st['rms']<state['rms']-1e-6 and
                       st['focal']<min(1.,max(.9998,initial['focal']+.00001)) and st['ball']<min(1.,max(.9999,initial['ball']+.00001)) and min(st['macro'])>.302 and
                       max(lengths(c[-1]))<.024)
-                trials.append([alpha,st,okay])
+                trials.append([alpha,st,bool(okay)])
                 if okay:
                     C,h,state=c,k,st;states.append([j,alpha,st]);accepted=True
                     print('accepted full-world motion in the audited material torus',j,alpha,st,flush=True);break
@@ -185,7 +185,8 @@ def main():
             independent_peak=float(a[:,1].max()),independent_rms=float(np.sqrt(np.mean(a[:,2]**2))),
             independent_eigen=[float(a[:,3].min()),float(a[:,4].max())],independent_geometry=a[:,5:7].max(0).tolist(),
             independent_signed=macro,endpoint_control_sup=float(max(lengths(C[-1]))))
-    (o/'complete-forward-field-and-free-tensor-steps.json').write_text(json.dumps(result,indent=1))
+    print('retained physical and metric evaluation',result['independent_peak'],result['independent_geometry'],result['independent_signed'],len(states),flush=True)
+    (o/'complete-forward-field-and-free-tensor-steps.json').write_text(json.dumps(result,indent=1,default=lambda value:value.item()))
     print('independent full physical field in the original strictly oriented chart',
           {k:v for k,v in result.items() if k not in ('independent','attempts','accepted')},'steps',len(states),flush=True)
 if __name__=='__main__':main()
