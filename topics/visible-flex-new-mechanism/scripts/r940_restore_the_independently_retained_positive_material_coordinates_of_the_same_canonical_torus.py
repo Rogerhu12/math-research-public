@@ -7,6 +7,18 @@ from local_metric_shear import LocalCoordinates
 
 def positive_chart(path,world):
     def identity(t,z):return z,np.broadcast_to(np.eye(2),(len(z),2,2))
+    if world.source=='three-corrections-and-time-windows':
+        carried=np.load(path/'held-hazard-localized-physical-world-and-harmonic-table.npz')
+        tested=np.load(path/'new-compact-support-physical-audit.npz')
+        Q=np.linalg.inv(np.linalg.cholesky(carried['common']));z=carried['site']
+        ids=np.unique(np.r_[np.linspace(0,len(tested['time'])-1,5,dtype=int),np.argmax(tested['metric'])])
+        errors=[]
+        for j in ids:
+            F=world.jets(tested['time'][j],z);T=F[:,1:3]
+            a=np.linalg.eigvalsh(Q@(T@T.swapaxes(1,2))@Q.swapaxes(1,2))
+            e=max(1-a.min(),a.max()-1);errors.append(abs(e-tested['metric'][j]))
+        if max(errors)>1.5e-7:raise ArithmeticError(('same physical field and its original tested tensor',errors))
+        print('actual compact physical field against independently archived all-site tensor prices',len(ids),len(z),max(errors),flush=True)
     data=json.loads((path/'independent-complete-canonical-torus-local-spline-metric.json').read_text())
     if data['source']!=world.source:raise ValueError('the world and material map refer to different physical fields')
     if data['accepted']==0 or data['independent_new']['whole_table_primal_epsilon']>=data['independent_old']['whole_table_primal_epsilon']:
