@@ -1,0 +1,16 @@
+'use strict';
+const Shape=require('./three_gram_shape'),J=require('./joint_world'),F=require('../mirror_full_collar/fixed_refine'),W=require('./two_mode_meridian_word'),G=require('./alpha_metric'),{material}=require('./material');
+const {graft}=require('./true_turn_metric'),{make}=require('./circle_polar_tail'),{prepare}=require('./fixed_band_weld'),{convert}=require('./metric_data');
+const bands=[[0,3,.30],[4,7,.29],[8,15,.18],[16,31,.09],[32,64,.06]];
+function denseMetric(model,x,s0,end,pole,N=9600){let min=[Infinity],max=[-Infinity],last=null,zeros=[];for(let i=0;i<N;i++){
+ const t=pole*i/N,z=model.at(t),r=z.r,h=z.h,v=h*z.p/r,lh=z.dhLog??(model.at(t+3e-6).h-model.at(t-3e-6).h)/(6e-6*h);let a=0,b=0,ad=0,bd=0,bdd=0;
+ for(const [j,y,d,e] of J.radial(t,s0,end,21)){const A=x[j*31+29],B=x[j*31+30];a+=y*A;b+=y*B;ad+=d*A;bd+=d*B;bdd+=e*B;}
+ const p=Math.exp((b-a)/2)*(z.p+.5*r*bd/h),k=Math.exp(-a)*(z.K+(-v*bd-.5*bdd-.25*bd*bd+.5*ad*(v+.5*bd)+.5*lh*bd)/(h*h));
+ if(k<min[0])min=[k,t,p];if(k>max[0])max=[k,t,p];if(last!==null&&k*last<0)zeros.push(t);last=k;}return {min,max,signChanges:zeros.length,firstSampleAfterRoot:zeros[0]};}
+function audit(stage=Shape.design(3),iter=18){const {word,prior,settings:p}=stage,d=Shape.init(p.alpha,p.J,p.rad,p.S,p.Q,null,prior),f=Shape.freezeMetric(d,word.x),w=W.parameters(F.x,{...F.base,alpha:[1.28,...F.base.alpha.slice(1)]});w.circleLow=1.28/(.88**2*3.4);w.switchLeaf=[.185,.32,.48,.52,.645];const g=G.create(w),m=make(graft(g,f,.28,.17,.462,.82,1600),g,1.35,1.88),waist=material({alpha:1.28}),o={R:21,J:9,Qfront:1024,steps:1040,bands};
+ const train=prepare(require,d,word.x,m,waist,o),original=convert(train.data,m),s0=original.release,ax0={...m.at(s0),s:s0};
+ const fit=J.runFit({prepared:original,iter,targetC:3.38,cw:1.1,damp:2.5e-6,dampFloor:2e-9,axw:.02,ax0,kw:.000035,scale:.035,peakPenalty:.65,peakScale:.05});
+ const fine=Shape.init(p.alpha,p.J,p.rad,2*p.S,2*p.Q,null,prior,{prefixQ:2048,prefixSteps:1840,prefixStride:10,capY:d.base.capY,keepWz:d.base.world.wz}),z=prepare(require,fine,word.x,m,waist,{...o,fixedLow:train.low.slice(0,4),completeRest:true,cutAt:s0+1e-9});if(Math.abs(z.data.release-s0)>1e-9)throw Error('missing pinned cut');
+ let worst=[0],sum=0,num=0,support=Infinity;const data=convert(z.data,m),actual=J.evalWorld(data,fit.x,false,{axw:.02,ax0,checkK(s,kg,row){for(let i=0;i<row.length;i++){const kx=row[i].kk,de=Math.abs(kx-kg);if(de>worst[0])worst=[de,s,2*Math.PI*i/data.Q,kx,kg];sum+=de*de;num++;}},observe(s,r,rows){for(let i=0;i<rows.length;i++){const q=2*Math.PI*i/data.Q,c=Math.cos(q),b=Math.sin(q),xy=v=>[c*v[0]-b*v[1],b*v[0]+c*v[1],v[2]],a=rows[i].a,X=xy(a[0]),U=xy(a[1]),V=xy(a[2]),N=[U[2]*V[1]-U[1]*V[2],U[0]*V[2]-U[2]*V[0],U[1]*V[0]-U[0]*V[1]],h=Math.hypot(...N),A=[.85,1.76,.39];support=Math.min(support,N.reduce((l,u,k)=>l+A[k]*(u/h)*(X[k]-.285*u/h),0));}}}).metrics;
+ return {iterations:fit.history.length-1,training:fit.history.at(-1),fixedRelease:s0,actual,rings:data.gs.length,Q:data.Q,Gprefix:z.front.G,CPrefix:z.front.C,radialMetric:denseMetric(m,fit.x,s0,2.0587115585231923,d.base.sPole),Kgap:worst,rmsK:Math.sqrt(sum/num),positiveDiagonalMarginOuter:support};}
+module.exports={audit,denseMetric};if(require.main===module)console.log(JSON.stringify(audit()));
