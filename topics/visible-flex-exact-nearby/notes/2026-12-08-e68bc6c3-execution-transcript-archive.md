@@ -93,3 +93,16 @@ The two Q indexes record producer SHA256 d6bcd4c3594151036108e7f6d154991b2ad7252
 The reference419 index records producer c5198dcc172d4c2ef271370d4fc9b1bf39c749f20e04835e4c39cccf7498734a, the original fourfold object 91040c2271fa32c42e79d2af1ee706d4362683ecbc18f1000de2521b8c136848, exact delta −7789843107295549/4611686018427387904, Fourier degree 1800, frequency scale 4, construction precision 320 bits and binary64 dyadic time. Its root/domain certificate hashes, exact time center/halfwidth and all 14 shard hashes remain in the historical manifest. This is the definition of a finite polynomial, with approximation certificates separate and unchanged.
 
 The three indexes total 226882 bytes before this short index overhead. This ordinary archive changes no history and replays no scientific calculation. The 08:11 capacity before archiving was 199939926 bytes (tree 3ab08e06b6a669dc3b4c148c168555f3215a2aa4).
+
+
+## Obsolete reference-density index (2026-12-08 09:11 UTC)
+
+Actual pull 455b7289367b2079c984f80157f3ccead0723d69 measured 199936118 topic bytes. At that immutable revision, data/phase_ring_continuation/step5_forward419_reference_density contains only manifest.json; its indexed coefficient shards are already absent. Archive only this 66918-byte generated index (Git blob f0749951aa0dcd272af0f02c44f9dd9c453e5432), leaving original mathematical objects, all producers, active threefold inputs and current signed banks intact.
+
+Exact restoration, without numerical recomputation:
+
+```sh
+git show 455b7289367b2079c984f80157f3ccead0723d69:topics/visible-flex-exact-nearby/data/phase_ring_continuation/step5_forward419_reference_density/manifest.json
+```
+
+Its producer SHA256 is c6b650d28b8b7e2c4bc3e9cba528ce10af0980636bf9b0b9d4728465d9010fee. It defines a finite degree-3500 Fourier/time-degree-47 dyadic coordinate density, frequency scale 1, precision 320 bits, 64 complex-time samples on radius 5/4, for forward segment 419 and branch sign −1. The exact reference interval is [4466727694628647/9007199254740992,282639970307159/562949953421312]. The target object is the obsolete fourfold 91040c2271fa32c42e79d2af1ee706d4362683ecbc18f1000de2521b8c136848, exact target delta −7789843107295549/4611686018427387904; reference polynomial manifest SHA256 7cc7689a4aefb837f3ceab69479bc54a092f1d7381a44977bb6e40e06e6d9e50. All input, shard and coefficient-error records remain in the exact historical manifest. This finite-polynomial index does not replace an analytic error certificate.
