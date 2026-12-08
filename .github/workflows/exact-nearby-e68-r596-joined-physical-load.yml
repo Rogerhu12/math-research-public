@@ -1,0 +1,137 @@
+name: Three signed physical meridian residual loads
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-joined-physical-load.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  columns:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48008663377
+          pattern: five-physical-field-loads-*
+          path: ${{ runner.temp }}/in/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48009888488
+          artifact-ids: '16145302124'
+          path: ${{ runner.temp }}/in/shell
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48005076416
+          artifact-ids: '16143112867,16141869811'
+          path: ${{ runner.temp }}/in/body
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48003258050
+          artifact-ids: '16142805137'
+          path: ${{ runner.temp }}/in/material-source-band-high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47927124421
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/in/bank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          path: ${{ runner.temp }}/in/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47906213426
+          artifact-ids: '16096828789'
+          path: ${{ runner.temp }}/in/cap
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47935367082
+          pattern: spline-border-*
+          path: ${{ runner.temp }}/in/hi
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47937527657
+          artifact-ids: '16112007461'
+          path: ${{ runner.temp }}/in/hi/replacement
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47937527657
+          pattern: spline-low-border-*
+          path: ${{ runner.temp }}/in/lo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_joined_physical_load.py "$RUNNER_TEMP/in" "${{ matrix.part }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-joint-Part-${{ matrix.part }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/in/joint355-*
+            ${{ runner.temp }}/in/joint-ends-*
+          retention-days: 2
+          if-no-files-found: error
+  join:
+    needs: columns
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: signed-joint-Part-*
+          path: ${{ runner.temp }}/in/pieces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          path: ${{ runner.temp }}/in/mesh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_joined_physical_load.py "$RUNNER_TEMP/in" -1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joined-physical-meridian-rhs-${{ github.run_id }}
+          path: ${{ runner.temp }}/in/joined-physical-*
+          retention-days: 2
+          if-no-files-found: error
