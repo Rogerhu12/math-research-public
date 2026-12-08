@@ -28,7 +28,7 @@ function inputs(a){
   outer.push([r,err,A(P(X,r),err)]);
  }const v={outer,z};cached.set(a,v);return v;
 }
-function ordered(high,low){
+export function ordered(high,low){
  const one=(a,b)=>{let v=P(130,sq(Y));
   const src=inputs(a),dst=inputs(b);
   for(const [r,e,h]of src.outer)v=mn(v,A(D(P(r,sq(X)),2),P(X,e),P(h,dst.z)));
