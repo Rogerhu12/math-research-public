@@ -68,17 +68,144 @@ def write_checked(path, text):
         raise ValueError(str(path) + " would exceed 100 KB")
     path.write_bytes(data)
 
+LINK = re.compile(r"\[([^\]\n]*)\]\(([^)\n]*)\)")
+OPENING = re.compile(
+    r"(?m)^ {0,3}(?P<fence>`{3,}|~{3,})(?P<info>[^\n]*)(?:\n|$)"
+    r"|(?P<ticks>`+)|(?P<tex>\\[\[(])|(?P<dollars>\${1,2})"
+)
+PREFIX = "../notes/"
+
+
+def escaped(text, offset):
+    start = offset
+    while start and text[start - 1] == "\\":
+        start -= 1
+    return (offset - start) % 2 == 1
+
+
+def protected_spans(text):
+    """Return disjoint half-open math and code intervals in source order."""
+    spans = []
+    offset = 0
+    while opening := OPENING.search(text, offset):
+        start, offset = opening.span()
+        fence = opening["fence"]
+        if fence:
+            if fence.startswith("`") and "`" in opening["info"]:
+                offset = opening.end("fence")
+                continue
+            end_fence = re.compile(
+                r"(?m)^ {0,3}" + re.escape(fence[0]) + "{"
+                + str(len(fence)) + r",}[ \t]*(?:\n|$)"
+            ).search(text, offset)
+            offset = end_fence.end() if end_fence else len(text)
+        elif escaped(text, start):
+            continue
+        elif ticks := opening["ticks"]:
+            closing = re.compile(r"(?<!`)" + ticks + r"(?!`)").search(text, offset)
+            if not closing:
+                continue
+            offset = closing.end()
+        else:
+            delimiter = opening.group()
+            stop = {"\\(": "\\)", "\\[": "\\]"}.get(delimiter, delimiter)
+            # A single opening dollar touches its math on the right. An
+            # escaped terminator is data. Double dollars may span paragraphs.
+            if delimiter == "$" and (offset == len(text) or text[offset].isspace()):
+                continue
+            end = text.find(stop, offset)
+            while end >= 0:
+                valid = not escaped(text, end)
+                if delimiter == "$":
+                    valid = (valid and end > offset and not text[end - 1].isspace()
+                             and text[end - 1] != "$" and not text.startswith("$", end))
+                if valid:
+                    break
+                end = text.find(stop, end + len(stop))
+            if end < 0:
+                continue
+            offset = end + len(stop)
+        spans.append((start, offset))
+    return spans
+
+
+def span_checker(text):
+    spans = iter(protected_spans(text))
+    current = next(spans, None)
+
+    def contains(position):
+        nonlocal current
+        while current and position >= current[1]:
+            current = next(spans, None)
+        return current is not None and current[0] <= position
+
+    return contains
+
+
+def rebase_link(match, source):
+    target = match.group(2)
+    if (re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:", target)
+            or target.startswith(("#", "/")) or any(c.isspace() for c in target)):
+        return match.group()
+    file, mark, anchor = target.partition("#")
+    resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), file))
+    new = posixpath.relpath(resolved, "results")
+    return "[" + match.group(1) + "](" + new + mark + anchor + ")"
+
+
 def adjust_links(text, source):
-    def replace(m):
-        target = m.group(2)
-        if (re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:", target)
-                or target.startswith(("#", "/")) or any(c.isspace() for c in target)):
-            return m.group(0)
-        file, mark, anchor = target.partition("#")
-        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), file))
-        new = posixpath.relpath(resolved, "results")
-        return "[" + m.group(1) + "](" + new + (mark + anchor if mark else "") + ")"
-    return re.sub(r"\[([^\]\n]*)\]\(([^)\n]*)\)", replace, text)
+    protected = span_checker(text)
+    return LINK.sub(lambda m: m.group() if protected(m.start()) else rebase_link(m, source), text)
+
+
+def check_link_formatter():
+    source = "notes/example.md"
+    for original, expected in [
+        (r"$[t](A)$ $$[n](B)$$ \([q](C)\) \[[r](D)\]",
+         r"$[t](A)$ $$[n](B)$$ \([q](C)\) \[[r](D)\]"),
+        ("[proof](proof.md#result)", "[proof](../notes/proof.md#result)"),
+        (r"[the $p$-adic and \(q\) tests](companion.md)",
+         r"[the $p$-adic and \(q\) tests](../notes/companion.md)"),
+        ("`[x](a)`\n~~~text\n[x](b)\n~~~\n```\n[x](c)\n```\n",
+         "`[x](a)`\n~~~text\n[x](b)\n~~~\n```\n[x](c)\n```\n"),
+    ]:
+        if adjust_links(original, source) != expected:
+            raise AssertionError("link formatter failed for " + repr(original))
+
+
+def confirmed_repair(text, source_text, source):
+    """Remove legacy prefixes only on complete lines replayed from this source."""
+    legacy = LINK.sub(lambda m: rebase_link(m, source), source_text)
+    fixed = adjust_links(source_text, source)
+    versions = {}
+    for before, after in zip(legacy.splitlines(True), fixed.splitlines(True), strict=True):
+        # Identical lines can occur in different math/code contexts.
+        versions.setdefault(before, set()).add(after)
+    protected = span_checker(text)
+    output = []
+    count = 0
+    position = 0
+    for line in text.splitlines(True):
+        choices = versions.get(line, set())
+        wanted = next(iter(choices)) if len(choices) == 1 else line
+        trial = line
+        if wanted != line:
+            edits = [
+                old.start(2)
+                for old, new in zip(LINK.finditer(line), LINK.finditer(wanted))
+                if old[1] == new[1] and old[2] == PREFIX + new[2]
+                and protected(position + old.start())
+            ]
+            for at in reversed(edits):
+                trial = trial[:at] + trial[at + len(PREFIX):]
+            if trial == wanted:
+                count += len(edits)
+            else:
+                trial = line
+        output.append(trial)
+        position += len(line)
+    return "".join(output), count
+
 
 def rotate_handoff(number, head, staged):
     h = TOPIC / "HANDOFF.md"
@@ -110,6 +237,77 @@ def rotate_handoff(number, head, staged):
     )
     write_checked(h, compact)
     staged.append(str(archive.relative_to(ROOT)))
+
+def publish_with_rebase(label, handoff):
+    attempts = 0
+    while True:
+        pushed = git("push", "origin", "HEAD:main", check=False)
+        print(pushed.stdout, flush=True)
+        if pushed.returncode == 0:
+            print("PUBLISHED", label, git("rev-parse", "HEAD").stdout.strip(), flush=True)
+            break
+        attempts += 1
+        new_head, new_when = pull()
+        staged_after = []
+        rotate_handoff(label, new_head, staged_after)
+        write_checked(handoff, handoff.read_text() + ledger(new_head, new_when))
+        git("add", "--", str(handoff.relative_to(ROOT)), *staged_after)
+        git("commit", "--amend", "--no-edit")
+        if attempts >= 20:
+            raise RuntimeError("Push still blocked after rebase retries; preserve runner log")
+        if "non-fast-forward" not in pushed.stdout and "fetch first" not in pushed.stdout:
+            time.sleep(min(5 * attempts, 30))
+
+
+def repair_math_links():
+    head, when = pull()
+    changed = []
+    total = 0
+    for result in sorted((TOPIC / "results").glob("R*.md")):
+        original = result.read_bytes().decode("utf-8")
+        if "](" + PREFIX not in original:
+            continue
+        protected = span_checker(original)
+        if not any(protected(m.start()) and m[2].startswith(PREFIX)
+                   for m in LINK.finditer(original)):
+            continue
+        source_match = re.search(r"^完整原稿见 \[来源笔记\]\(\.\./(notes/[^)\n]+)\)", original, re.M)
+        if not source_match:
+            continue
+        source = source_match[1]
+        if ".." in pathlib.PurePosixPath(source).parts:
+            raise ValueError("invalid source link in " + result.name)
+        source_text = (TOPIC / source).read_bytes().decode("utf-8")
+        corrected, count = confirmed_repair(original, source_text, source)
+        if count:
+            print("SOURCE_CONFIRMED_REPAIR", result.name, count, source, flush=True)
+            changed.append((result, corrected))
+            total += count
+
+    print("REPAIR_TOTAL", total, "FILES", len(changed), flush=True)
+    if not changed:
+        return
+    if "expected_repairs" in request and total != request["expected_repairs"]:
+        raise RuntimeError("repair count differs from the request; no files written")
+    staged = []
+    handoff = TOPIC / "HANDOFF.md"
+    rotate_handoff("link-repair", head, staged)
+    for path, content in changed:
+        write_checked(path, content)
+        staged.append(str(path.relative_to(ROOT)))
+    write_checked(handoff, handoff.read_text() + ledger(head, when))
+    if len(handoff.read_bytes()) >= 10000:
+        raise RuntimeError("HANDOFF exceeds 10 KB")
+    git("add", "--", *staged, str(handoff.relative_to(ROOT)))
+    git("commit", "-m", "Restore source-confirmed mathematical notation in registered proofs")
+    publish_with_rebase("link-repair", handoff)
+
+
+check_link_formatter()
+if request.get("repair_math_links") is True:
+    repair_math_links()
+    raise SystemExit(0)
+
 
 for item in request["entries"]:
     number = int(item["number"])
@@ -165,21 +363,4 @@ for item in request["entries"]:
     staged += [str(p.relative_to(ROOT)) for p in (index, log, handoff)]
     git("add", "--", *staged)
     git("commit", "-m", "Register R" + str(number) + ": " + item["title"])
-    attempts = 0
-    while True:
-        pushed = git("push", "origin", "HEAD:main", check=False)
-        print(pushed.stdout, flush=True)
-        if pushed.returncode == 0:
-            print("PUBLISHED", number, git("rev-parse", "HEAD").stdout.strip(), flush=True)
-            break
-        attempts += 1
-        new_head, new_when = pull()
-        staged_after = []
-        rotate_handoff(number, new_head, staged_after)
-        write_checked(handoff, handoff.read_text() + ledger(new_head, new_when))
-        git("add", "--", str(handoff.relative_to(ROOT)), *staged_after)
-        git("commit", "--amend", "--no-edit")
-        if attempts >= 20:
-            raise RuntimeError("Push still blocked after rebase retries; preserve runner log")
-        if "non-fast-forward" not in pushed.stdout and "fetch first" not in pushed.stdout:
-            time.sleep(min(5 * attempts, 30))
+    publish_with_rebase(number, handoff)
