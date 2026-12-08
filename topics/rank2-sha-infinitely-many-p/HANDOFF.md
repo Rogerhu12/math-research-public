@@ -49,3 +49,9 @@
 实际同步：2026-12-08 18:43:31 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7591e7fd20a034b5b4dce94934e035e97bcacc87**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 18:43:43 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **aef0beff3acac223a97a1a55723983a7833306cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### Certify the fixed nonzero distance-two vertex and its even signed unit
+
+Actions 48132369129/job147711658781严格给E50000的exact real modular symbol=1及L(1)∈[1.386098212083,1.386098212084]；与已证E28125组成完整Ωχ5秩零母，证明固定原距离二顶点f(h²o)=u#(o)非零及Θ₂^−(0)=(p+1)u#(o)为整单位。其log导数仍保留，原偶首导没有由单位中心代替。 [完整补证明](notes/2026-12-08-the-nonzero-distance-two-hamilton-vertex-and-the-unit-augmentation-of-its-even-signed-measure.md)。
+
+实际同步：2026-12-08 18:43:54 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9bca0c310a844380934e3cfdd80e3bd2f4a444d1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
