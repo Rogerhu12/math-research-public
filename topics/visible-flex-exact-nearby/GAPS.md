@@ -27,3 +27,5 @@
 ## 固定度量上的可见闭族
 
 [两真开握的同带接口](notes/2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md)已经给出与植入半径无关的接收角带及同时不动点：须对这条带上全部允许的双领源完成正则极帽解，保证捐献领、标量与度量的统一强界及所需弱连续性。也可在[有限非零度与双握的联合条件](notes/2026-12-08-e68bc6c3-R473-simultaneous-grips-from-a-finite-matching-degree.md)下同时选根，所需完整有限度尚待验证。两条路线都在一个同时解上定下最终 $g$，再建立全时精确、逐点握持与 $C^2$ 连续性。两极开片的并作为 $H$；[R576 三标记](results/R576-three-fixed-planar-grip-markers-exclude-every-euclidean-registration.md)可在共同平握区排除包含反射的全部欧氏配准。最后将[R494 几何估计](results/R494-complete-geometry-transfer-to-the-final-phase-corrected-threefold-scalar.md)的两个加权一阶误差各 $\le2.5\,10^{-5}$ 和 Hessian 误差 $\le.23$ 落实到同一最终族；由整像分离 $>.21080102,D<4.212$ 和全时 reach $\ge1/7.5$ 验证原题的 $\operatorname{diam}F_0(H)\ge.2D,\delta_{\rm hold}\ge.05D,\delta_{\rm E}>0$ 与全时 reach $\ge.03D$。
+
+[单个植握真零的几何收尾](notes/2026-12-08-e68bc6c3-R473-the-closed-gripped-phase-and-geometric-margins.md)已核北帽曲率 7.1、支撑 $>1.96470$ 和两侧法向层；两极共用同一旋向，全族三标记位移取 $<.00009572$ 保留 5% 余量。实际同解仍待构造。
