@@ -76,11 +76,8 @@ def main():
     T=np.unique(np.r_[pt,picked,.85,.9,.95,.975]);clock=np.unique(np.r_[T,(T[:-1]+T[1:])/2])
     st=states(fam,ct,cc,cap,clock,(57,65),(121,131),grid(37,41,.193).reshape(-1,2))
     C=np.array([interp(t,pt,old) for t in T[1:]]);first=marks(st[0],C,T)
-    choices=[]
-    for alpha in (0.,.35,.7,1.):
-        trial=C.copy();trial[:,:-2]*=alpha
-        d,_=measured(st,trial,T,first);choices.append((score(d),trial,d,alpha))
-    _,C,begin,blend=min(choices,key=lambda v:v[0])
+    # The previous complete four-way initialization on these 33 times selected zero physical amplitude with its carried translations.
+    C[:,:-2]=0.;blend=0.;begin,_=measured(st,C,T,first)
     print('joint full-time collocation initialization',len(clock),picked,blend,begin,flush=True)
     z=sample(C,T,1.);ph=st[-1];mv,mj,recs=sm.marked_load(ph,z[:-2],ph.shift+z[-2:],first)
     rng=np.random.default_rng(7531);d=rng.normal(size=DIM);d/=np.linalg.norm(d);eps=1e-6
@@ -94,7 +91,7 @@ def main():
         trial=C.copy();trial[-1]+=sign*eps*d
         yy=marks(ph,trial,T);mvals.append([weighted(yy,r) for r in recs])
     fd=(np.array(mvals[1])-np.array(mvals[0]))/(2*eps);me=max(abs(fd-mj@d))
-    if me>3e-5:raise ArithmeticError(('signed harmonic inverse mismatch',fd,mj@d))
+    if me>3e-5:raise ArithmeticError(('signed harmonic inverse mismatch',fd,mj@d,[(r['rotation_gap'],r['regularizing_mass']) for r in recs]))
     dz=[]
     for sign in [-1,1]:
         q=ph.state(z[:-2]+sign*eps*d[:-2],ph.shift+z[-2:]+sign*eps*d[-2:],False)[0];dz.append(q['energy'])
