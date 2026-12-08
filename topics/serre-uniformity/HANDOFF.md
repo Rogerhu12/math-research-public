@@ -27,3 +27,9 @@ Watkins已发表Table4的全域分类已核；root独立reduced forms枚举和Bi
 本次实际同步：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
 
 当前继续：同一原曲线的真实类群角色、二次合域及正接触消费者；任大D/U、全部原分母、孤立大p和指定Mordell纤维的统一秩输入仍未付。完整边界见open.md/GAPS.md；子代理仅冻结正文，root串行合入main。不以子族或阶段结果收尾。
+
+## 连续中断后的可恢复状态
+
+18:20 UTC工具运行时再次替换，最后fa0981d24e69d704b0310fd57ab6d6bf72e00dce已推并逐文件核同，无在途ref更新。18:17:30 UTC原生环境复测仍不可用。18:21恢复时五表sha仍与上述已核版本相同，根/题规无变。为避免缓存再次丢失时重写同步代码，保存小文本接续脚本[github-text-continuation](notes/2026-12-08-github-text-continuation.js)，读取当前五表、核对规矩、fresh tree/CAS和非快进立即actual rebase的逻辑均可恢复；脚本不含凭据，也不自动运行。
+
+已完成但本页经归档压缩的新增：contactallindices附§4已推3873d65f67ed0b583eaff21dcf29cfeef7157723；quadraticspan已推fc3ed84d3669bffdc36532468dd11b6c1834876b；class3及伙伴最终fa0981d24e69d704b0310fd57ab6d6bf72e00dce。当前Gaussian cube完整源blob acd5abf3ffb4c195bd441ca32a7856875dd4f8fe（30749字符），root已读前10500，余文与依赖正在继续；不提前计证明。另两个代理继续任类数真实ideal character和原cubic cyclotomic全指标消费者。
