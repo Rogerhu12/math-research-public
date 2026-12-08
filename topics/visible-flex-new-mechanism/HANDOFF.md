@@ -32,7 +32,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 ## C exact：厚环面的完整物理改形
 
-[修复父全时全材焦与首末管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md) r=.948均0余，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365；注册共g误>.1679998727。中间首次异足77.018亿次后余32945132混层盒。[另五步真实物](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md) 9.46730829≤D₀≤9.47343157、同末δmat≥3.28216569/δE≥1.73314661；全时已证reach≥.19148335，.948另查。原标保持的一步材层独立81时双时log .36273343，面积与两周期开始独价，共同g仍欠。
+[修复父](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md)全时全材焦、首末管均过r=.948；D₀<9.477224，末δmat>3.29393/δE>1.74260，注册共g误>.16799987。中时首次异足原余32945132混层盒，47997060625只续此余域。[另五步物](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md) D₀<9.473432、δmat>3.28216/δE>1.73314，全时reach≥.19148335，h=0/.35/.7全焦过.948。其五个[全域面积有向包](notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md)使任重标共g误>.00221990183。47998588586两Poisson真3步第三父独立J .0001056853→.0001003225、25时谱.364760，几何仍属采样。整族共同g欠。
 
 ## D cap　完整螺旋环带与闭环面返回
 

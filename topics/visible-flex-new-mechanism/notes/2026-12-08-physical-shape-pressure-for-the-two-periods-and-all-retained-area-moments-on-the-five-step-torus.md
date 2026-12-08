@@ -32,3 +32,25 @@ The new compact and affine physical controls act directly on the entire saved fi
 * [Physical torus moment and period adjoint](../scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py)
 * [True world perturbations, central-difference test, held objective and rolling checks](../scripts/r940_take_complete_world_steps_on_the_five_step_torus_using_its_periods_and_full_pushforward_area_pressure.py)
 * [Five-step source with its two proven displacements](../results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md)
+
+## Directed total areas and the first physical updates
+
+All stages of native run 47998588586 at input commit bb5a44d57f445da261d4283d2df1ebc1b6124b5d succeeded. For the original five-update embedding the final whole-surface integral enclosures below use 16384 axis subintervals and a 128 by 128 remainder layout. The integers in the source receipts have denominator 100000000000.
+
+| Tick out of 28 | Physical time | Entire area interval | Job / artifact | Bytes | Artifact SHA256 |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 0.000 | [232.94915379384, 233.14549349428] | 147248012793 / 16140167141 | 327 | 5bf4b8d84e54536b07cf2d57cf57938d12b6881ba18bb3d2436095ebd58cdd67 |
+| 7 | 0.175 | [232.74495538557, 232.92909043708] | 147248012683 / 16139713338 | 330 | a542437567052eda7ad2ad3faba5c4fbafc77f914922f19879680620bf16c164 |
+| 14 | 0.350 | [233.07942807343, 233.27806801048] | 147248012788 / 16140845195 | 329 | cf3a5a809ace4286247f67301390b6f6f9edb42892640141e38f6cfb943301da |
+| 25 | 0.625 | [233.96555070774, 234.19218840675] | 147248012737 / 16140044214 | 331 | 3384cfed846267c138042be7cbff3405b0f3698ca0f787d8ee91db614c8f4aeb |
+| 28 | 0.700 | [233.92671298841, 234.15432987113] | 147248012759 / 16139538600 | 329 | 6462170dbd30e492a2c67901382a19db453e81b16b3252e5b51bb5cfb6016ab6 |
+
+If any fixed positive metric realizes all these images to relative eigenvalue error $\epsilon<1$ by any smooth choice of material registrations, their areas lie between $(1-\epsilon)A_g$ and $(1+\epsilon)A_g$. The larger area at tick 25 exceeds the smaller at tick 7 by at least $1.03646027066$. Hence the original five-update **physical images** force
+\[
+ \epsilon\ge\frac{23396555070774-23292909043708}{23396555070774+23292909043708}>0.00221990183.
+\]
+This applies even after optimizing all material labels and the comparison metric. The separately defined area-normalized shapes have a different physical scale at each time and must be tested separately.
+
+The shape-pressure calculation at job 147248012691 used the same five-update parent and changed its full world embedding three times. Its complete output is artifact 16140407580, 24299659 bytes, SHA256 336478d05c7df9a65acbaaa35c0f37fd161db0098138054a79f7d0c9f6fd0c28. The two independent physical directional derivatives were $8.2206194535\,10^{-5}$ and $-2.1922065894\,10^{-4}$. At the three central-difference scales the errors fell by factors close to sixteen at each reduction by four, reaching $4.17\,10^{-12}$ and $4.58\,10^{-12}$ respectively. All retained Fourier modes used the two Poisson adjoints.
+
+Three nonzero physical steps of sizes $.001,.0004,.0004$ reduced the independent 15-time objective from $0.0001056852524054$ to $0.0001003225279619$. The fourth direction exhausted the tried scales under its diameter and geometry gates. On the 25-time physical layout the worst registered two-time logarithmic Gram spread changed from $.3660851776$ to $.3647595523$. The new sampled minimum focal radius is $.9541036286$, the minimum among the three sampled rolling radii is $.9544856501$, the initial and final sampled diameters are $9.4709294852$ and $12.9562031461$, and the sampled fixed-pair half-chord change is $3.2890666821$. The new ambient update has global first-derivative envelope $.011744221$ before adding the identity. These sampled geometry and spectral diagnostics concern the returned three-update successor. The directed areas in the table concern its input. The successor still requires a full spatial and temporal common-metric and reach certificate.

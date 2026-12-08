@@ -459,3 +459,5 @@
 - [新五步环面三个完整焦面、两真材料图的失败及周期面积压力](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md)，配[两条周期Poisson伴随](notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md)。
 
 - [完整强极盘/负肩球的两套全Green物理场与两次真实形变](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md)；[两端硬域解析消元后的1ppm能量界](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)。
+
+- 五步环面任重标的共同度量误差严格超过 .00221990183。全物四个试步中三个接受，双周期和所有截断 Fourier 矩的独立代价下降。[全域面积、七份工件及新母的物理谱](notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md)
