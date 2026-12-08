@@ -55,9 +55,14 @@ def model(a,X,y,beta,eta,full=True):
     grad=np.einsum('pt,pti->pi',weights,gd)
     gu=np.einsum('pt,pti->pi',p,gd);gv=np.einsum('pt,pti->pi',q,gd)
     coth=c0*co/den
-    unit=np.eye(2)[None]*np.sum(weights*coth,axis=1)[:,None,None]
-    outer=np.einsum('pt,pti,ptj->pij',weights*(beta-coth),gd,gd)
-    hess=unit+outer-.5*beta*(gu[:,:,None]*gu[:,None,:]+gv[:,:,None]*gv[:,None,:])
+    # A sum of explicit positive terms avoids O(beta) cancellation when
+    # the two most expensive phases are on one hyperbolic geodesic.
+    perp=gd[:,:,[1,0]]*np.array([-1.,1.])
+    unit=np.eye(2)[None]*np.sum(weights*coth*(np.sinh(eta)/den)**2,axis=1)[:,None,None]
+    outer=np.einsum('pt,pti,ptj->pij',weights*coth,perp,perp)
+    cvp=gd-gu[:,None];cvq=gd-gv[:,None]
+    hess=unit+outer+.5*beta*(np.einsum('pt,pti,ptj->pij',p,cvp,cvp)+
+                             np.einsum('pt,pti,ptj->pij',q,cvq,cvq))
     return f,.5*(u-v),grad,hess,B,(p,q,d0,d,c0,den,work)
 
 def solve(data,stages=((24.,.01),(96.,.002),(450.,.0004),(2000.,.00008)),initial=None,need_load=False):
@@ -148,17 +153,26 @@ def target_pullback(data,y,target_load,beta,eta):
     E=lorentz_matrix(B.swapaxes(1,2))
     dy=np.exp(b)[:,None]*np.einsum('pij,pkij->pk',L,E)+.5*tb[:,None]*(gp-gq)
     k=-np.linalg.solve(Hess,dy[...,None])[...,0]
-    K=np.einsum('pik,pk->pi',B,k)
-    adjK=lorentz_matrix(K*np.array([1.,-1.,-1.]))
-    kwork=np.einsum('pti,pi->pt',work,k)
-    kg=np.einsum('pti,pi->pt',gd,k)
     plus=np.einsum('pti,pi->pt',gd-gp[:,None,:],k)
     minus=np.einsum('pti,pi->pt',gd-gq[:,None,:],k)
-    ca=tb[:,None]*wi+.5*beta*(p*plus-q*minus)-wi*(co/den)*kwork
-    cd=tb[:,None]*si+.5*beta*(p*plus+q*minus)-wi*(c0*co/den)*kg
-    zi=np.linalg.inv(z)
-    dD=(co/(2*den))[...,None,None]*(np.exp(-a)[...,None,None]*np.linalg.inv(lorentz_matrix(y))[:,None]-c0[...,None,None]*zi)
-    J=.5*ca[...,None,None]*zi+cd[...,None,None]*dD+(.5*wi*co*np.exp(-a)/den)[...,None,None]*adjK[:,None]
+    ca=tb[:,None]*wi+.5*beta*(p*plus-q*minus)
+    cd=tb[:,None]*si+.5*beta*(p*plus+q*minus)
+    length=np.linalg.norm(work,axis=2)
+    radial=np.zeros_like(work);radial[...,0]=1.
+    np.divide(work,length[...,None],out=radial,where=length[...,None]>0.)
+    perp=radial[:,:,[1,0]]*np.array([-1.,1.])
+    kr=np.einsum('pti,pi->pt',radial,k);kp=np.einsum('pti,pi->pt',perp,k)
+    radial_response=co*c0*np.sinh(eta)**2/den**3
+    tangent=cd[...,None]*gd+wi[...,None]*(
+        radial*(radial_response*kr)[...,None]+perp*((co/den)*kp)[...,None])
+    # This is minus the covector, as a tangent vector at X. Hyperbolic
+    # parallel transport and the radial/transverse cross Hessian avoid
+    # subtracting large terms from the implicit inverse Hessian.
+    tang3=np.einsum('pij,ptj->pti',B,tangent)
+    ip=np.sum(tang3*x*np.array([1.,-1.,-1.]),axis=2)
+    moved=tang3-(ip/(1+c0))[...,None]*(x+y[:,None])
+    J=.5*(ca[...,None,None]*np.linalg.inv(z)+
+          np.exp(-a)[...,None,None]*lorentz_matrix(moved*np.array([1.,-1.,-1.])))
     ri=np.linalg.inv(ref)
     return ri[:,None].swapaxes(-1,-2)@J@ri[:,None]
 

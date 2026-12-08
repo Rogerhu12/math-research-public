@@ -56,6 +56,8 @@ def audit(shape,x,v,hs,stages=FINE):
     G=g[:,ix[:len(KNOTS)]];gg=g[:,ix[len(KNOTS):]]
     H,info=fit(G,stages=stages)
     log,rel=errors(gg,H)
+    inv=np.linalg.inv(np.linalg.cholesky(H));E=inv[:,None]@gg@inv[:,None].swapaxes(-1,-2)
+    info['audit_time']=hs[np.max(abs(np.log(np.linalg.eigvalsh(E))),axis=2).argmax(axis=1)]
     balanced=np.cosh(info['soft_value'])[:,None,None]*H
     bg,br=errors(gg,balanced)
     old_ratio=info['log_upper']-info['unrestricted_log_lower']
@@ -67,8 +69,33 @@ def audit(shape,x,v,hs,stages=FINE):
         upper_site=x[j].tolist(),lower_site=x[k].tolist())
     return report,log,H,balanced,info
 
+def actual_peak_refinement(shape,v,sites,initial_time,values,grid=(113,47),nt=97):
+    order=np.argsort(-values);keep=[]
+    for j in order:
+        if not keep or min(np.sum((((sites[j]-sites[k]+.5)%1-.5)*[grid[0]/3,grid[1]/3])**2)
+                           +(nt*(initial_time[j]-initial_time[k])/(4*.7))**2 for k in keep)>1:keep.append(j)
+        if len(keep)>=9:break
+    coords=sites[keep];time=initial_time[keep];score=values[keep];levels=[]
+    dx,du=np.meshgrid([-1.,0.,1.],[-1.,0.,1.],indexing='ij')
+    offset=np.stack([dx.ravel()/grid[0],du.ravel()/grid[1]],axis=1)
+    for size in (.5,.25,.125,.0625):
+        x=(coords[:,None,:]+size*offset[None])%1
+        xx=x.reshape(-1,2);H,_=fit(gram(field(shape,xx,v,KNOTS)).swapaxes(0,1))
+        ti=np.clip(time[:,None]+size*.7*np.array([-1.,0.,1.])[None]/(nt-1),0.,.7)
+        hh=np.broadcast_to(ti[:,None,:],(len(time),len(offset),3)).ravel()
+        xi=np.repeat(np.arange(len(xx)),3);out=np.empty(len(hh))
+        for h in np.unique(hh):
+            take=np.flatnonzero(hh==h);ind=xi[take]
+            G=gram(surface6(shape,h,xx[ind],v))
+            out[take]=errors(G[:,None],H[ind])[0]
+        out=out.reshape(len(time),-1)
+        best=out.argmax(axis=1);r=np.arange(len(time))
+        coords=x[r,best//3];time=ti[r,best%3];score=out[r,best]
+        levels.append(float(score.max()))
+    return np.column_stack([time,coords]),score,levels
+
 def spectrum_rows(shape,x,c,v,stages=FINE):
-    hs=np.linspace(0.,.7,97);fit_ids=np.arange(0,97,3)
+    hs=np.linspace(0.,.7,97);fit_ids=np.arange(0,97,3);hs[fit_ids]=KNOTS
     W=field(shape,x,v,hs);gg=gram(W).swapaxes(0,1);gg_fit=gg[:,fit_ids]
     H,info=fit(gg_fit,True,stages)
     paired,direct,query,sig,ray,val=center.query_loads(gg_fit,gg,H,info,*stages[-1])
@@ -164,6 +191,22 @@ def cone(shape,ev,geo,tar,window,shift,values,Jw,Jm):
     return dc,dv,ds,z[phys.ITARGET:phys.ITARGET+3]*phys.TARGET_SCALE,dict(
         predicted=float(z[-1]),constraints=len(rhs),iterations=sol.iterations,max_linear_violation=float(np.max(M@z-rhs)))
 
+def two_phase_check(G):
+    from scipy.linalg import solve_sylvester
+    actual=G[:,[0,-1]];A,B=actual[:,0],actual[:,1]
+    validation_stages=((32.,.014),(90.,.005))
+    H,inf=fit(actual,True,validation_stages)
+    ai=np.linalg.inv(A);dr=np.sqrt(np.linalg.det(B)/np.linalg.det(A))
+    exact=(B+dr[:,None,None]*A)/np.sqrt(np.trace(ai@B,axis1=1,axis2=2)+2*dr)[:,None,None]
+    P=np.broadcast_to(np.array([[.37,-.21],[-.21,.56]]),H.shape)
+    JJ=center.target_pullback(actual,inf['hyperbolic_center'],P,*validation_stages[-1])
+    K=ai@exact;Z=np.array([solve_sylvester(k,k.T,p) for k,p in zip(K,P)])
+    expected=np.stack([K@Z@K.swapaxes(1,2),Z],axis=1)
+    er=float(np.max(abs(exact-H))/max(1.,np.max(abs(H))))
+    ed=float(np.max(abs(expected-JJ))/max(1.,np.max(abs(expected))))
+    if max(er,ed)>4e-6:raise ArithmeticError('two-phase geometric mean and Sylvester adjoint '+str([er,ed]))
+    return dict(exact_geometric_mean_error=er,independent_sylvester_load_error=ed)
+
 def main():
     start=time.monotonic()
     raw,surface,saved,recon=restore()
@@ -184,8 +227,9 @@ def main():
     den=high.density(c,shift);den0=den
     seed,r0,_,_,_=audit(shape,train_x,v,hs65)
     first,fr,_,_,_=audit(shape,held_x,v,hs97);prev=first
-    dense_initial,_,_,_,_=audit(shape,dense_x,v,hs97)
-    anchors=held_x[np.argsort(-fr)[:80]]
+    dense_initial,d0,_,_,source_info=audit(shape,dense_x,v,hs97)
+    start_sites,start_peaks,start_levels=actual_peak_refinement(shape,v,dense_x,source_info['audit_time'],d0)
+    anchors=np.unique(np.vstack((held_x[np.argsort(-fr)[:80]],start_sites[:,1:])),axis=0)
     base_mark=mat.mark(shape,v)[0]
     history=[];reviews=[];gradtest=None;lastdirs=None
     print('INITIAL',recon,seed,first,den,gc,flush=True)
@@ -196,8 +240,19 @@ def main():
         ids=np.argsort(-r0)[:105]
         x=np.unique(np.vstack([train_x[ids],anchors,sites]),axis=0)
         H,soft,Jw,Jm=spectrum_rows(shape,x,c,v)
-        if gradtest is None:gradtest=fd(shape,x,c,v,Jw,Jm,soft)
-        dc,dv,ds,dt,disc=cone(shape,ev,gc,target,window,shift,np.r_[soft['soft_value'],soft['observed_log']],Jw,Jm)
+        if gradtest is None:
+            try:
+                gradtest=fd(shape,x,c,v,Jw,Jm,soft)
+                two_phase_check(gram(field(shape,x[:5],v,KNOTS)).swapaxes(0,1))
+            except ArithmeticError as exc:
+                reviews.append(dict(iteration=iteration,accepted=0.,derivative_guard=str(exc)))
+                print('DERIVATIVE GUARD',str(exc),flush=True)
+                break
+        try:
+            dc,dv,ds,dt,disc=cone(shape,ev,gc,target,window,shift,np.r_[soft['soft_value'],soft['observed_log']],Jw,Jm)
+        except ArithmeticError as exc:
+            reviews.append(dict(iteration=iteration,accepted=0.,conic_guard=str(exc)))
+            print('CONE GUARD',str(exc),flush=True);break
         lastdirs=(dc,dv,ds,dt);rec=dict(iteration=iteration,cone=disc,attempts=[],accepted=0.);reviews.append(rec)
         base_measure=high.measure(c);mark0=mat.mark(shape,v)[0]
         original=len(anchors)
@@ -234,6 +289,7 @@ def main():
         shape.coeff=c;print('STEP',iteration,rec,flush=True)
         if not rec['accepted'] and len(anchors)==original:break
     dense,err,H,Hrel,di=audit(shape,dense_x,v,hs97)
+    end_sites,end_peaks,end_levels=actual_peak_refinement(shape,v,dense_x,di['audit_time'],err)
     ag=joint.Evaluation(shape,hs65,169,57,117,55);g65=ag.geometry(c);m=ag.measure(c)
     densities=[m.price(mat.TIME,shift,k,n) for k,n in ((6,24),(12,40),(20,48),(28,64))]
     x=chart.grid(96,32);hs=np.linspace(0,.7,57)
@@ -243,12 +299,14 @@ def main():
     # the actual worst material fibers, with the same analytic target rule.
     worst=dense_x[np.argsort(-err)[:12]]
     G=gram(field(shape,worst,v,KNOTS)).swapaxes(0,1);S=np.array([[1.17,-.34],[.11,-.92]])
+    try:two=two_phase_check(G)
+    except ArithmeticError as exc:two=dict(independent_audit_failed=str(exc))
     original,ii=fit(G,True);changed,jj=fit(S.T@G@S)
     congr=float(np.max(abs(changed-S.T@original@S))/np.max(abs(original)))
     if congr>8e-7:raise ArithmeticError('congruence equivariance '+str(congr))
     max_lower_index=int(np.argmax(di['unrestricted_log_lower']))
     result=dict(reconstruction=recon,initial_train65=seed,initial_held97=first,final_held97=prev,
-        initial_shifted_fine97=dense_initial,new_shifted_fine97=dense,full_world_gram_load_fd=gradtest,coordinate_change_relative=congr,
+        initial_shifted_fine97=dense_initial,new_shifted_fine97=dense,initial_nested=start_levels,final_nested=end_levels,full_world_gram_load_fd=gradtest,coordinate_change_relative=congr,two_phase_sylvester=two,
         shared_smoothing={'eta':FINE[-1][1],'beta':FINE[-1][0],'fit_phase_count':len(KNOTS)},
         all_time_ambient_lipschitz=post.pr.lip(c,width),all_material_map=cc,
         initial_geometry=gc0,held65_geometry=g65,held65_finite_margin=joint.gap(g65),initial_density=den0,
@@ -259,7 +317,8 @@ def main():
         unit=mat.Q,metric_sites=dense_x,log_metric_targets=H,relative_balanced_targets=Hrel,
         fitted_log_lower=di['unrestricted_log_lower'],held_log_upper=err,shape_load_labels=worst,
         exact_stationary_gram_load_numeric=ii['metric_load'],density_shifts=shift,history=np.asarray(history),
-        last_world_direction=lastdirs[0],last_material_direction=lastdirs[1],material_time_extrema=anchors)
+        finite_time_material_maxima=end_sites,sampled_extreme_values=end_peaks,
+        last_world_direction=lastdirs[0] if lastdirs is not None else np.empty(0),last_material_direction=lastdirs[1] if lastdirs is not None else np.empty(0),material_time_extrema=anchors)
     with open('free-common-torus-tensor-and-full-world-step.json','w') as f:
         json.dump(dict(summary=result,iterations=reviews),f)
     print('RESULT '+json.dumps(result,separators=(',',':')))
