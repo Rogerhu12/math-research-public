@@ -45,3 +45,9 @@ Hamilton新奇邻候选的两条曲线E5/E18000已准备严格Actions证书：sc
 原Hamilton测试在3处只支撑中央边；四Hurwitz轴的3处向量互相正交，非对角分量只可用36个导子δ⁶且阶被9整除的完整环面角色，不能用任何有理sextic秩一伴随代替。原对角首导仍待无穷非零。 [完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。
 
 实际同步：2026-12-08 18:27:19 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5a0a8bb3904ccfc9bff6eb64cb0a8600909363cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1432 ternary transition
+
+已证D=diag(4,1)在同一完整单位角色的两条3处直线上有原投影−1/2、目标投影范数平方3/4，(1+2D)v纯落到Ω*=η60。给出真有理norm22旧操作及额外11处零因子，再以固定Q(√−2)ray class把该唯一奇步移至正密度研究p；原p侧换根权重不能丢弃。 [完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。
+
+实际同步：2026-12-08 18:27:31 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b7b531f4f1406c6a103e0ceee33ca8af7ede91a0**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -35,3 +35,5 @@
 2026-12-08 18:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新增 .github/workflows/certify-hamilton-rank-one-pair.yml，只对本课题候选E5/E18000运行严格有理区间Fricke符号与L′证书；数学程序未在本地执行。
 
 2026-12-08 18:27:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1432 ternary spectrum。原Hamilton测试在3处只支撑中央边；四Hurwitz轴的3处向量互相正交，非对角分量只可用36个导子δ⁶且阶被9整除的完整环面角色，不能用任何有理sextic秩一伴随代替。原对角首导仍待无穷非零。
+
+2026-12-08 18:27:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1432 ternary transition。已证D=diag(4,1)在同一完整单位角色的两条3处直线上有原投影−1/2、目标投影范数平方3/4，(1+2D)v纯落到Ω*=η60。给出真有理norm22旧操作及额外11处零因子，再以固定Q(√−2)ray class把该唯一奇步移至正密度研究p；原p侧换根权重不能丢弃。
