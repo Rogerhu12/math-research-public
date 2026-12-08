@@ -301,3 +301,10 @@ BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：
 实际R=O[C_m^4]上四角q²-depleted theta的完整ordinary Hecke/Galois格给真BF类。两层KLZ退化表配D_i=A11+(x_i/q)A22，EPW三列Ihara保证本原，逐face恰H_q²=(1+1/q)²，三角face类不假设为零。统一cocycle规一后∏(1−N_q/m)整且去面，真除∏(γ_q−1)得到A=R/(N_q)全球类；full-support特化恰BF/四δ。增广至O/m，在每q选中M-arm纯transverse、另arm有限，两原Shapiro分量同sing反finite。原类及其调节器非零仍未证明。
 
 [完整证明](results/R57-thirty-second-supplement-an-integral-four-angle-beilinson-flach-class.md)；[原文核查与同步请求](notes/the-integral-four-angle-bf-class-and-source-sync25-20261208.md)。
+
+
+### R57第三十附录：原双角的单个算术cusp留数
+
+完整Gaussian Cartan商上的真原双角截面与固定旧插值β、a₀给逐点CM选择器Λ；除指定旧cusp c₀外所有留数为0。原数精确为4W=nw₀ Tr CT(βAΛ E4²/E6)，其上仅一个算术cusp，扩域L₀(ζ_n)/L₀。给出全整Tate公式与有限Laurent截止。两独立局部定向之差首系数为8h_*²[f(ζ_n)−f(ζ_n^κ)]的单位；同真角相配首迹为Σj(n−j)J_s(1+iMj)J_ell(1+iMj)。该系数可能零，且其指数e₀<0，不能替代所需常数项；原CT非消失未证。
+
+[完整证明与附录](results/R57-thirtieth-supplement-a-fixed-weight-modular-trace-of-the-two-original-tame-angles.md)；[范围说明](notes/the-single-arithmetic-cusp-for-the-original-angles-20261208.md)。
