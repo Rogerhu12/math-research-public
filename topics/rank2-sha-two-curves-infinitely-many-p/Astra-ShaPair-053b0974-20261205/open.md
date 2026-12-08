@@ -141,3 +141,7 @@ R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的�
 ## 原单臂的p′ Fourier相关
 
 BCG固定实单位epsilon的真原ray cocycle给16单臂共同p′ Fourier表：z_tau=CΣ_omega∏omega_i(−ell_i^{-tau_i})R(omega)，两个Gaussian EK值共用同一p-primary坐标与原角权。固定两平滑因子和单位循环index精确取消；另加固定mu_p-Kummer复合选q杀所有旧角offset，与原CM点Cheb条件兼容。单臂差分仅保omega_i(ell_i²)≠1，所有反圆分Gaussian参考项及rational restriction阶≤2项均被杀；仍未得指定原属系数非零。
+
+## 两个BF调节器的实际剩余比值
+
+真f=theta_K(psi delta_K eta)、h=theta_k(delta_k chi0 theta)给单个原quartic L；同f的h_G=theta_K(delta_K eta^-1)参考分解固定E30003与Gaussian psi eta²。两真实KLZ BF调节器之比中，共Petersson、congruence covector、Atkin及四个1+1/q精确相消，原4δ与参考4δ同样相消；比值整且残数C_old b30003^-1 u_J/u_K，后者Gaussian u_K已unit。原u_J非零仍缺；rank4残表示两原各一次，KLZ big-image/rank-one coinvariant皆不适用。

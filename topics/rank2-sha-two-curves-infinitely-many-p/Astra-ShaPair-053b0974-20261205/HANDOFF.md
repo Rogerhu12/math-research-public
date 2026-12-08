@@ -38,13 +38,13 @@ R83/R89给同一MW bivector Gamma及split finite时2vGamma=length Sha、无限�
 
 须在无穷study p，至少一原compatible scalar于某有限深非零。全局函数/图cycle非零、局部角活动、char0 class存在或不同Gaussian标unit均不足。第30保原旧标与Néron differential，其trace不是已知Hecke特征值，固定weight不能代替独立迹下界。
 
-第29现登记[BCG原四次单臂相关](results/R57-twenty-ninth-supplement-the-quartic-angular-coefficients-as-gaussian-eisenstein-correlations.md)：固定实单位、两平滑和旧offset完整计算，两Gaussian EK因子共用同一p坐标；单臂差分杀反圆分参考及rational restriction阶≤2项。不能把相关写成两独立矩的乘积。单BF的同f高斯参考校准已全文读，正在核旧归先；它的rank4残表示为原两曲各一次，KLZ rank-one big-image假设失效。继续直接寻找原系数的独立非零输入，不停在这些重表达。
+第29现登记[BCG原四次单臂相关](results/R57-twenty-ninth-supplement-the-quartic-angular-coefficients-as-gaussian-eisenstein-correlations.md)：固定实单位、两平滑和旧offset完整计算，两Gaussian EK因子共用同一p坐标；单臂差分杀反圆分参考及rational restriction阶≤2项。不能把相关写成两独立矩的乘积。第31登记[两个实际BF调节器之比](results/R57-thirty-first-supplement-a-beilinson-flach-regulator-for-one-quartic-character.md)：同f使所有动周期/共线性读取消去，四个q的1+1/q须先真相消，留下原u_J/已unit的u_K乘固定unit。E30003 rank0归185a3a5c的421b40 R2；rank4残表示两原各一次，KLZ big-image和rank-one coinvariant均失效。继续直接寻找原系数的独立非零输入，不停在这些重表达。
 
 ## 实际同步与提交
 
 source-sync24实际sparse partial clone和literal pull：公9295fc5a88db761dddae6c2dc7d9e017e5880b6d @2026-12-08 02:44:57 UTC，私5c075c73a70a0800c48a6c1fbb4900a91b1be830 @02:46:52。两树clean、三README未变。run47973197439/job147164126510，decoded log7379B，SHA256 bddc1f03b434c1dee61eedc9a1b7e37c6924273b9d075c20c3defae74f3d3bb9。另native公库02:44:53 literal pull至77369bab，规则未变。完整回执在第28note和归档。
 
-第30 0e0c46fa已推、评论7504199486。第24harmonic评论7503883769；第27评论7503145931；第28评论7504105047，正文/H已immutable回读。02:48磁盘满后环境offline，02:51非FF立即literal pull返回502，再接新main force:false顺推。02:54工具更新清空V8 store，所有已推正文安全，按SHA恢复，未改他会文件。API不计actual pull。
+第29 01eaa1c2已推，原定本逐字恢复无差。第30 0e0c46fa已推、评论7504199486。第24harmonic评论7503883769；第27评论7503145931；第28评论7504105047，正文/H已immutable回读。02:48磁盘满后环境offline，02:51非FF立即literal pull返回502，再接新main force:false顺推。02:54工具更新清空V8 store，所有已推正文安全，按SHA恢复，未改他会文件。API不计actual pull。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
