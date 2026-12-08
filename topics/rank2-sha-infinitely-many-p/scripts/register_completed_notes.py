@@ -104,7 +104,7 @@ def rotate_handoff(number, head, staged):
         "同一原首导数在无穷素数处非零仍须证明。\n\n"
         "本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把"
         "指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。"
-        "R1315 的八件原备份已逐字取回；原 note、result、整数脚本和旧交接均已在 main 保存并回读一致。Actions run 47990571750 的独立 Machin π 界与完整原整数证书成功；原索引和日志条目已合并，不再有该项待恢复工作。持久 Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；rank2-sha-active 窄稀疏工作树及两处 core.worktree 已修复，04:55:16 UTC 原生 pull 成功。八原件仍在 global-pending/R1315-publish/。随后磁盘满，继续文本接口与 Actions，保留原件与全部历史回执。\n\n"
+        "R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。已重新部分克隆并建立 rank2-sha-active 窄稀疏工作树，Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；05:33:26 UTC 原生 git pull 成功至 74d977c7a73d9a325d1c023736a3eb1e2b87c47d，两 README diff 空，详见交接归档。后续实际拉取逐次记在下方。\n\n"
         "## 本次继续登记\n"
     )
     write_checked(h, compact)
