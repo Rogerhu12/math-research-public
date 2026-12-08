@@ -49,11 +49,20 @@ def run(root,data,inner,side,part,out,all_transposed=False):
     if (len(paths),len(lo),len(hi))!=(24,24,24):raise ValueError('incomplete signed bank')
     B=Bank(paths,base/'ritz-clock.json',base/'directional-head.json',None,lo,hi);clock=B.clock
     x,w=gauss10();T=legendre_transform(x,w);zsq=np.zeros((b-a,355,8));num=0
+    mode_value=np.zeros_like(zsq) if all_transposed else None
     errors=np.empty((b-a,4));zero=lambda l,r:np.zeros(6)
     for i in range(a,b):
         l,r=nodes[i:i+2];H=Ball(r)-l;pos=l
         errors[i-a]=sources(B,l,r,zero,details=True)[3]
         z=np.concatenate((values[i:i+2],inside[i]),axis=0)
+        if all_transposed:
+            # Exact polynomial value energy, including the physical cosine mass.
+            c=[(Ball(z[0])+z[1])/2,(Ball(z[1])-z[0])/2]+[Ball(0.) for _ in range(5)]
+            for k in range(2,7):
+                coef=Ball(z[k])/(2*k-1)
+                c[k]=c[k]+coef;c[k-2]=c[k-2]-coef
+            mode_value[i-a]=H.mag()*MASS[:,None]*sum(t.mag()**2/(2*k+1) for k,t in enumerate(c))*(1+1e-10)+1e-180
+            if not np.isfinite(mode_value[i-a]).all():raise ArithmeticError('invalid modal observation energy')
         prefix=Ball(np.zeros((355,8)));mm=Ball(np.zeros((6,355,8)));parts=[]
         while pos<r:
             ib=bisect.bisect_right(B.starts,pos)-1;ic=bisect.bisect_right(clock[:,0],pos)-1
@@ -92,7 +101,8 @@ def run(root,data,inner,side,part,out,all_transposed=False):
     if not np.isfinite(zsq).all() or np.min(zsq)<0:raise ArithmeticError('invalid squared radial remainder')
     out.mkdir(exist_ok=True,parents=True)
     name=out/'eight-radial-complements.npz'
-    np.savez_compressed(name,first=start+a,end=start+b,side=side,derivativeSquared=zsq,parameterError=errors,names=meta['names'])
+    extra={} if mode_value is None else {'valueMassSquared':mode_value}
+    np.savez_compressed(name,first=start+a,end=start+b,side=side,derivativeSquared=zsq,parameterError=errors,names=meta['names'],**extra)
     print('BK_EIGHT_RADIAL',json.dumps(dict(first=start+a,end=start+b,subcells=num,sha=digest(name),
         derivative=(np.sqrt(zsq.sum(axis=(0,1)))*(1+1e-9)).tolist())),flush=True)
 if __name__=='__main__':
