@@ -1,0 +1,29 @@
+name: Certify the second even Hamilton companion
+on:
+  push:
+    paths:
+      - '.github/workflows/certify-hamilton-even-companion.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_even_companion.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  central-value:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_even_companion.py
+            topics/rank2-sha-infinitely-many-p/scripts/certify_a102_actual_conductor.py
+          sparse-checkout-cone-mode: false
+      - name: Install PARI for Tate data and modular symbols
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify the modular symbol and enclose the central value
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_hamilton_even_companion.py | tee /tmp/hamilton-even-companion.json
+          sha256sum /tmp/hamilton-even-companion.json
+
