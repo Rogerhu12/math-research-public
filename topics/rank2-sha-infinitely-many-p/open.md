@@ -85,3 +85,17 @@ R1411 在同一物理嵌入下构造每个原 wild 轨道，保留全部旧标�
  {2-\zeta_j-\zeta_j^{-1}},\qquad H(0)-S_m\in p^m\mathcal O.
 \]
 只要某层满足 \(v_p(S_m)<m\)，整个通常主部便有限；可随素数改变层数。各层增量属于 \(p^{j-1}\mathcal O\)。对模 \(p^r\) 的正核改写，前 \(m-r+1\) 层为非负平方，最后 \(r-1\) 层保留真实未平方核。全正改写自动只保模 \(p\) 精度。仍须证明任意有限素数集外存在这样的成功检验。[完整 wild 轨道、signed 次数和精度公式](results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md)
+
+
+## 同一个固定行列式在两种素数处的联合检验
+
+取三条原导数序列 \(J_A,J_B,J_D\)，其中前两行的物理次数为360，第三行72。令 \(K_A(n)=J_A(n),K_B(n)=J_B(n),K_D(n)=5^{n/2}J_D(n)\)（\(n\)为正偶数），并对两行或三行的集合 \(I\) 定义固定数列 \(U_I(n)=\det(K_i(jn))_{i\in I,\,1\le j\le |I|}\)。R1412证明：设 \(\epsilon_p=(\frac{-3}{p})\)，若集合中所有曲线的整个通常 \(p\)-主部均无限，则在每个充分大好素数及所有 \(h\ge1\)，
+\[
+ v_p U_I(2(p-\epsilon_p)h)\ge w_I(1+v_p h)
+ +{\bf1}_{\epsilon_p=-1}\sum_{j=1}^{|I|}
+ \left(v_p((2jh)!)+v_p\binom{2(p+1)jh}{2jh}\right),
+ \qquad w_I=\begin{cases}5,&|I|=2,\\9,&|I|=3.\end{cases}
+\]
+普通一侧不要求旧射线的额外Frobenius条件。在 \(h=1\) 时阶乘修正为零。要完成目标，可在无穷多个不同素数证明某个两行值的估值小于5，或三行值小于9；也可在随 \(p\) 变化的 \(h\) 处违反完整不等式。[完整原行列式与两型补篇](results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md)
+
+R1413的 \(D\times D\) 完整旧投影给四个乘积。三个秩零乘积的中心值各自非零，合起来精确抵消；第四个含原 \(D'\) 行。其奇二进分量的系数亦已全部确定，不能将原 \(D\) 的坏素条件单独传给每一个秩零项。现须控制的是这些保留全部系数的高阶组合。[四乘积与偶极测试](results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md)
