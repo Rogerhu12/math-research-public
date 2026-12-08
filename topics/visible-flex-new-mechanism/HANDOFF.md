@@ -14,11 +14,11 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：39径规、37全局、27真硬软、25几何＋18完整盘
+## A root：40径规、37全局、27真硬软、25几何＋18完整盘
 
 共同g/全时C²裸管/同相双宏/冻结精化仍欠。原阈值、完整源/工件/全部失败记录沿[此前H](notes/2026-12-08-handoff-before-the-new-full-bank-radial-minimax.md)及各note，只接真实末场，不重旧步/PDE。
 
-[39 joint](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)：48026571099真增2；log .2170543931/Gram .2424116789，D9.402746948/r.941274695，18667/12358站、316面原门过，art16158181847。唯一后继 **48042395817/J147394792810**（5d1fdd95）11:33仍科学，原面门不改；local2/physical10/joint39。
+[40 joint](notes/2026-12-08-one-true-face-constrained-update-retains-the-fortieth-complete-joint-sphere.md)：48042395817/J147394792810实增1，factor .4493250111；log .2157459899/Gram .2407871665，D9.400430031/r.941043003，19491/12651站、320面原门过。art16165103383/245865734B/e5e0d05e35062384a5ce5a612a4d87ea855ac8545cb364e28501c3c7891fc60b；4新锥/3交换，六硬仍冻。local2/physical10/joint40；保留末场接新完整目标，不冒全时证明。
 [37真腰](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)：48040739251真增1、0锥/8全primal/9真H，2J .37218154/.38086788；D9.524467236，旧Q Gram5.457706反增，art16158567151/step-01全模板。新37七旧提示全拒，保四已付探针，须新完整目标；计数10/26/37。
 [27六硬](notes/2026-12-08-four-six-hard-physical-steps-retain-the-twenty-seventh-sphere.md)：48033882392接23真增4、9锥/27真H；2J .3808986930/.3898666349，D9.491735327/r.950173533，原门过而旧Q Gram5.55107反增。art16160397954/step-03全模板；physical10/joint26/global27。保37/27待新完整g输入，不再仅追有限矩。
 
