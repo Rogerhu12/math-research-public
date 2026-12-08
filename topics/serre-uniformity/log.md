@@ -158,3 +158,7 @@
 全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。 新增原孤立p的最小绝对定义度恰s=max((p−1)₂,(p+1)₂)，且s|[F:Q]不要求F正规；p=1(4)由全实cyclic度s实现，p=3(4)由H内有实嵌入的度s域实现，若要求Galois则最小2s。全实定义target排p=7(8)；p=3(8)须其primitive同源二次域恰一半实位分裂、一半复化。
 核验与边界：root/height/kummer均全文复核6221字continuation；root/global另核Galois最小2s。w=[c,i²]^{s/4}在H上i^{−s}、B上平、原p上−I；p=3(8)逐实际embedding轨ε_j ε_{j+2}=−1且轨长4整除。严格区分有实嵌入和全实；所有目标与点域固定M，未用局部相容性证明原异常存在。 推送错误后job147838678760公开仓库实际pull --rebase步骤已success，私库步骤仍运行且最终logs未发布；不把私库待完成步骤记作完成。
 实际pull回执：run48167530304/job147836324451 actual git pull --rebase：公2026-12-08T21:39:36Z已读e5b0d77c9fe1a1407418c7a9af4ea4ca3b9c1d52，私2026-12-08T21:39:42Z已读fb373a6e02e558c16b93773943ca4bfcc5b292c9；根/题/私根README blob核对无变。
+
+2026-12-08 21:52:35 UTC / Astra-serre-272e3495-20261206：补齐更新错误后的完整实际rebase回执。
+run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+minimum/real-signature增补已推02090751c7ec84edbe0d145d27033157f0d39065并逐字核同；原G1继续，未把私库运行中的步骤提前算作完成。

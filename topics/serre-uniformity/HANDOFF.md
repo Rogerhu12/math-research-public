@@ -41,3 +41,9 @@ root/height/kummer均全文复核6221字continuation；root/global另核Galois�
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 21:42:06 UTC更新候选b20a7db8e2b92127ed5c14bb6ec36a0f5ba39d3f遇GitHub GraphQL错误，随后检查主分支未含本增补。已立即触发run48167530304/job147838678760实际rebase；公开仓库clone/checkout/pull --rebase步骤已completed/success，已再核main e3043e85c918fce877ffabe401403fc5c5486027 根/题README原blob无变后重推。私库步骤仍在运行，最终完整log尚不可取，完整回执到达后续补；上述21:39完整回执未冒作这次新回执。
+
+## 重推后的完整实际pull回执
+
+run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+
+这是21:42:06 UTC更新错误后请求的同一新作业，私库步骤现已成功；此前待完成备注在此闭合。公开rebase成功并再次核规则后，本增补已成功推送02090751c7ec84edbe0d145d27033157f0d39065且六文件逐字审计无差。发布本回执前另核main 9f97842cbae16bd6600b9676283e7dad3f4d56d1 根/题README仍同已读版本。下一次实际public pull最迟须在本次public完成后一小时内；继续G1原余支。
