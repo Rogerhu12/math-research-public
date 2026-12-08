@@ -15,3 +15,13 @@
 本次实际同步：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：forcedpole
+
+**R2119-a-compulsory-noncubic-two-at-an-original-eisenstein-pole**（已证明）：[完整证明](results/R2119-a-compulsory-noncubic-two-at-an-original-eisenstein-pole.md)。在真实F_u=Q(√−3)、非整J=A/H、A为整数立方、v₂J≥6且v₃(J−1728)=4时，原范数一单位的非平凡三次单位部分与Eisenstein互反律强制存在真实q|H，使2非q模立方且3∤v_qH。无需指定分母素数。结合已付共同极点定理，全部真实p≡2(mod3)深度的乘积只能为1或单一一次p；该p必须整除A、满足p≡5(mod9)，且2p在每个原极点都是立方。包含任大互素X,Y的J=1728X⁶/(X⁶+3Y²)异奇偶族。此处只记录该原极点结论，尚不宣称一般E的绝对界。
+
+根与kummer全文复核；逐项支付π≡1(mod3)的唯一主生成元、2与3处实际单位、所有极点共用μ₃值、全P保留和原p|A处的互反乘积。已把Cox位置纠正为§4A Theorem4.12并以Fernando §3核对约定。
+
+本次实际同步：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
