@@ -32,3 +32,15 @@ $$
 Positive definiteness implies $\epsilon>\eta$ for every possible nonzero pair. Dyadic material-frame changes, integer site weights and rational $\eta$ give an integer matrix after clearing one common denominator. Its twelve leading principal minors certify the assertion. No computed SVD is needed for this last check. Floating singular vectors guide the choice of weights and supply a physical derivative at a simple top singular value. Independent centered differences test that derivative with the weights held fixed.
 
 [Principal-angle and world-tangent response kernel](../scripts/r940_measure_the_complete_affine_gram_response_spaces_of_two_physical_torus_phases_and_differentiate_their_principal_angle.py) · [Integer verification on the fixed cropped torus](../scripts/r940_certify_a_strict_common_metric_error_under_arbitrary_invertible_world_affinities_at_both_ends_of_a_registered_thick_torus.py)
+
+## Exact results on the thick rational torus
+
+The input is the fixed 48-phase spatially biquintic torus with all-time reach at least 0.9482, initial diameter at most 9.4815804 and a common terminal material/image displacement witness. The integer jet table is taken directly from native artifact 16154279425, SHA-256 `54ba5ca65cc79b50d76bc1da3c6dd44b5412e40a538071e53fcaef7ca37f2832`. Each comparison uses all 3,072 registered material nodes. The lower bounds apply to every pair of nonsingular global world affinities, including pairwise unrelated initial and final matrices, and every positive common tensor field. Translations have no effect on the test.
+
+| Phase pair | Certified strict lower bound on relative Gram error | Floating relaxation used to suggest the witness |
+|---|---:|---:|
+| 0 and 18/80 | 0.077043653 | 0.078615973 |
+| 0 and 30/80 | 0.089415948 | 0.091240763 |
+| 0 and 47/80 | 0.095499926 | 0.097448904 |
+
+Native run **48065505081**, job **147474371224**, verified all twelve leading principal minors for each of the three rational lower bounds. No lower bound relies on the floating minimizer. Artifact **16167869878** holds three complete integer matrices and their exact minors, together with all material weights and dyadic tangent frames. It has 55,345 bytes and SHA-256 `9af0c7e2c26085d1aae7e4d608a826ea9f355bd2b8bf093cc8038b5a8636ff27`. A new material map changes the response matrices and requires a new check. These three numbers therefore do not transfer to the separately deformed fourteenth torus.

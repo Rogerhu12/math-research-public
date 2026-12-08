@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[有理裁时母](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时reach≥.9482，D₀≤9.4815804，同刻δmat≥2.8794732、δE≥1.2917832；原注册ε>.149944823。[另十四真步](results/R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md)的121时相对峰.14965982、八标2.89906098，95时焦.94853709低于.1D₀约.00008664，须先修。对十一父[保厚相似缩放](results/R940-optimal-phase-similarities-and-a-single-spatial-scale-of-a-torus-metric-are-controlled-by-directed-cycles.md)全0，125时仅空间密度达.14368950。后继接十四原件的实际全形修复与[全仿射及共用SPD](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)；共同g与新物连续管仍开。
+[有理裁时母](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时reach≥.9482、D₀≤9.4815804，同刻δmat≥2.8794732、δE≥1.2917832。固定注册原ε>.149944823；[即使两端各自任意空间仿射](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)，3072点整矩阵仍严迫ε>.095499926。另[十四真步](results/R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md)121时相对峰.14965982、八标2.89906098，细焦低于.1D₀约.00008664；[全物理修复及共同SPD](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)原48061962448在途。新物连续管与共同g仍开。
 
 ## D cap　Bour 闭环的全局共同度量
 
