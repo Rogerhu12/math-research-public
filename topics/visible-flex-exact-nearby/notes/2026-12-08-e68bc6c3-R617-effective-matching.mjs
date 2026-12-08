@@ -100,12 +100,12 @@ const cuts=(j,k)=>{const F=exp(D(sub(P('.000749447',k),P('.000299227',j)),8));
  return [A(D(P(r,X,X),2),P(X,e)),A(P(r,X),e),A(P('96.086',Y,e),D(P(gp,Y,Y),P(2,k)))];};
 const min=(x,y)=>x[1]<y[1]?x:y;
 function repeat(a,b){return P(D(2,3),'1.000003',A(min(a[0],b[0]),min(P(a[1],b[2]),P(b[1],a[2]))));}
-function schur(j,k,T,hpower){
+export function schur(j,k,T,hpower,edges=cuts,firstX=X){
  const H=I(2n**BigInt(hpower)),L=I(j),s=I('17.1'),B=I(27),beta=I('2.23'),K=I('150000000'),e=I(19),em=I('.508'),eh=I('.002436'),eps=I('1e-8');
- const glo=cuts(j,k),ghi=cuts(H,D(H,8)),goo=repeat(glo,glo),ghe=repeat(ghi,glo),gee=repeat(ghi,ghi);
+ const glo=edges(j,k),ghi=edges(H,D(H,8)),goo=repeat(glo,glo),ghe=repeat(ghi,glo),gee=repeat(ghi,ghi);
  const Vo=A(6000,P(3,goo)),Ve=A(6000,P(3,ghe));
  const p=(eA,eB,vA,vB,one)=>A(D(P('.817',one?P(eA,vB):A(P(eA,vB),P(eB,vA))),L),D(P(eA,eB,A(1,D(Vo,L))),L));
- const fo=A(P(D(2,3),'1.000003',X),P(2,A(s,beta)),B);
+ const fo=A(P(D(2,3),'1.000003',firstX),P(2,A(s,beta)),B);
  const fe=firstR(H,I('8e-11')),fc=firstR(D(H,8),I('2e-10'));
  const Coo=A(fo,goo,P('1.155',e),p(e,e,Vo,Vo,true)),Coe=A(fc,eps,ghe,P('1.155',em),p(e,em,Vo,Ve,false));
  const Cee=A(fe,gee,P(eh,A(D(1,S(3)),D(P(pi,A(T,'.708')),H))),p(em,em,Ve,Ve,true));
@@ -118,6 +118,8 @@ function schur(j,k,T,hpower){
  if(r[1]>=U[0]||m[0]<=0n) return [j,T,up(goo),up(r),lo(m),null];
  const norm=A(D(ir,d),D(P(A(1,D(P(v0,ir),S(d))),A(1,D(P(v1,ir),S(d)))),m));
  return [j,T,up(goo),up(r),lo(m),up(norm)];}
+export {cuts as originalEdges};
+export let enumerateDyadic;
 {const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
 function convergent(M){let b=(a[0]+a[1])/2n,c=ONE,p0=0n,q0=1n,p1=1n,q1=0n;
@@ -134,17 +136,19 @@ function count(M,N,T,emit){const [p,q]=convergent(M),inv=inverse(p,q),B=I('.708'
  return n;}
 
 
+enumerateDyadic=count;
+const isEntry=typeof process!=='undefined'&&process.argv[1]?.endsWith('R617-effective-matching.mjs');
 // The sparse part of the finite border, in ascending decimal magnitude, one per line.
 // Node invocation: node THIS.mjs --emit 229376 1150 48 229376 281474976710656
 // Last two integers select a half-open shard; the canonical dyadic sieve is unchanged.
-if(typeof process!=='undefined'&&process.argv[2]==='--emit'){
+if(isEntry&&process.argv[2]==='--emit'){
  const [start,T,power,from,to]=process.argv.slice(3).map(BigInt);
  if(!(0n<start&&start<=from&&from<=to&&to<=2n**power))throw Error('invalid finite-border shard');
  let m=start,n=1n;while(n<=m)n*=2n;
  for(;m<to;m=n,n*=2n){if(n<=from)continue;const rows=[];
   count(m,n,T,j=>{if(j>=from&&j<to)rows.push(j);});rows.sort((a,b)=>a<b?-1:a>b?1:0);
   for(const j of rows)process.stdout.write(j.toString()+'\n');}
-}else {const table=[];for(const [j,k,T,h] of [[220000,17300,1500,48],[229376,20300,1150,48],[235000,22500,1020,48],[240000,24200,920,48],[246000,26300,830,48],[262144,32200,730,48],[240000,24200,920,49],[240000,24200,920,50]]){
+}else if(isEntry){const table=[];for(const [j,k,T,h] of [[220000,17300,1500,48],[229376,20300,1150,48],[235000,22500,1020,48],[240000,24200,920,48],[246000,26300,830,48],[262144,32200,730,48],[240000,24200,920,49],[240000,24200,920,50]]){
  let M=BigInt(j),N=1n;while(N<=M)N*=2n;let ex=0;while(M<2n**BigInt(h)){ex+=count(M,N,T);M=N;N*=2n;}table.push([...schur(j,k,T,h),h,ex,j+ex]);
 }
 console.log(JSON.stringify(table));}}
