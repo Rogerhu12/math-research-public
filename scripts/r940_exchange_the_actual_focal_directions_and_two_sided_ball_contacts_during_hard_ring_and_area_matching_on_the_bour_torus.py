@@ -55,8 +55,9 @@ def focals(W,ell,stations):
         tangent=np.einsum('nm,nmk->nk',t,T)
         mat=R*sign[:,None,None]*second[:,:,None]*N[:,None,:]-2*R*abs(kk)[:,None,None]*first[:,:,None]*tangent[:,None,:]
         use=(R*abs(kk)>.55)&(np.max(abs(mat),axis=(1,2))>1e-15)
-        rows.extend(mat[use].reshape(use.sum(),-1));vals.extend((R*abs(kk))[use])
-    return np.asarray(rows),np.asarray(vals)
+        if use.any():
+            rows.extend(mat[use].reshape(-1,B.shape[-1]*3));vals.extend((R*abs(kk))[use])
+    return np.asarray(rows).reshape(-1,B.shape[-1]*3),np.asarray(vals)
 
 def hit_row(W,ell,ij,sg,force):
     i,j=np.unravel_index(ij,W.shape[:2]);T=W[i,j,1:3];L=ell[i,j]
@@ -130,8 +131,7 @@ def main():
             additions=[[] for _ in cur]
             for factor in proposals:
                 step=factor*delta;ct=c+step
-                if abs(ct[0]).max()>.0001001:
-                    continue
+                ct[0]=np.clip(ct[0],-.0001,.0001);step=ct-c
                 test=work(fine,ell,ct);peak=[];loc=[]
                 for W in test:
                     k=local(W)[2]*R
