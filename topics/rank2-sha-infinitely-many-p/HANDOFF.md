@@ -25,3 +25,9 @@ Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在
 实际同步：2026-12-08 06:01:58 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fd74af1a5a6ee75bf86d5d3223ec2c862d7779cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 06:02:05 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **84bdae7cb110beab1b79b5fabe6b5c7ab5f86c12**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1375：同一对角高中心值在全部普通分裂素数的通常 Selmer 下界
+
+原 Katz 测度的完整插值与 Agboola–Howard 的同一通常分量给 v_p H_D(k(p−1))≥h_p(1+v_p k)，h_p 至少为整个有理通常 Selmer 余秩；k=p^j 的最终斜率精确为 h_p。参考曲线的有理三挠排除普通异常，所有该权值均为单位，遂与惰素接口覆盖同一固定序列的全部大素数。[完整证明](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)。
+
+实际同步：2026-12-08 06:02:08 UTC，Actions run 47998842026 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **13666040856b0a500586576c10e2af1c75b61552**；相对前次已读提交，根 README 与本课题 README diff 均为空。

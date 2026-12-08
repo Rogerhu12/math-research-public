@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1375（同一对角高中心值在全部普通分裂素数的通常 Selmer 下界）**。原 Katz 测度的完整插值与 Agboola–Howard 的同一通常分量给 v_p H_D(k(p−1))≥h_p(1+v_p k)，h_p 至少为整个有理通常 Selmer 余秩；k=p^j 的最终斜率精确为 h_p。参考曲线的有理三挠排除普通异常，所有该权值均为单位，遂与惰素接口覆盖同一固定序列的全部大素数。[完整证明](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)。
+
 - **R1374（固定秩二 Eisenstein 族在全部惰素代数权的原 signed 比）**。Tsuji 的同一椭圆单位特化与原 Rubin signed 类逐项相接，两曲在 K_p 上的整同构消去共同局部周期而保留全部阶乘和 Euler 因子。得到每个大惰素处同一高值比的精确估值斜率，原通常主部不有限迫 H_D(p+1) 至少含 p⁴；另给固定代数标记族及完整 PF 系数公式。[完整证明](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md)。
 
 - **R1373（原中央第三位在纯虚 CM 图上的完整二次迹）**。在全部原旧标记上隔离唯一极系数，证明精确 Fourier 交换并计算纯虚 CM 图的全部极点留数。带 Teich 权的真实代数迹保留中央项和两个端点；仅用水平阶一、二的整 Selmer 行给端点深度，不套用非法高阶整性范围。[完整证明](results/R1373-the-complete-quadratic-trace-on-purely-imaginary-cm-graphs-for-the-first-central-digit.md)。
