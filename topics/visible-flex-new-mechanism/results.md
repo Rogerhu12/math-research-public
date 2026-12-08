@@ -82,3 +82,5 @@
 - [真C²盘内材料图的全单元系数界与定量逆](results/R940-the-complete-C2-material-disk-has-a-certified-inverse-from-its-cellwise-cardinal-coefficients.md)：已证条件判据及Arb源码；非采样Jacobian，可保既有径向圆周作用。仅待真实48020305227新Q系数后取值，不冒已认证新场。
 
 - [两步实物同时降低六项全环价格](results/R940-two-actual-whole-sphere-steps-reduce-six-independent-annular-prices-including-the-full-weak-Green-equation.md) · [整环零值和内点极小的条件定理](results/R940-one-whole-normalized-Green-gradient-equation-forces-the-true-polar-and-waist-clocks-and-characterizes-a-fully-interior-physical-minimum.md) · [完整弱残量的物理Gauss–Newton方向](results/R940-the-whole-Green-test-residual-and-all-registered-end-traces-have-one-physical-Gauss-Newton-tangent-with-the-correct-changing-test-metric.md)。
+
+- [六次物形与材料更新](notes/2026-12-08-differentiate-the-actual-density-peak-and-retain-feasible-harmonic-translations-in-the-whole-torus-solve.md)从新布局的 .239903 降到 .214583，独立81时Gram峰 .237559。[全三分量的自由开片应力定理](results/R940-a-free-patch-at-a-local-minimum-of-the-actual-full-tensor-objective-has-identical-material-grams-at-all-free-phases.md)给同一光滑张量中心的局部变分必要条件。
