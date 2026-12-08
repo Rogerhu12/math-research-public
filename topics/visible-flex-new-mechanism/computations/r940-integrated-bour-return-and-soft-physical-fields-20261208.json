@@ -1,5 +1,5 @@
 {
-  "entry": "physical_periods.py",
+  "entry": "log_gn.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -136,17 +136,21 @@
     "physical_periods.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
+    ],
+    "log_gn.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_all_three_spatial_log_metric_components_of_the_moving_thick_torus_and_solve_the_joint_reduced_gauss_newton_system.py",
+      "11c1d9149e3133300c79560d23a65e0c7b484755"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Move the two physical marked periods and the entire area together with full material tensors at the true D0 scale",
+  "subject": "True full three-component log-tensor Gauss Newton with physical periods, area, actual D and material chart",
   "additional_previous": [
     [
-      16163348638,
-      "e0f42e9a190d176bd851fe3e51c2a6b35a59a635ec293e82b4bf49cc6cc7bff4"
+      16165639229,
+      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
     ]
   ],
   "restore_members": [
