@@ -75,7 +75,9 @@ def main():
     lc=np.load(prev/'positive-material-map-after-the-returned-three-mode-physical-step.npz')
     middle=list(zip(lc['steps'],lc['controls']))
     xyz=np.load(prev/'coupled-real-cartesian-and-positive-material-torus-controls.npz')['coefficients']
-    lc=np.load(prev/'anchored-material-correction-on-the-new-three-dimensional-world.npz');last=list(zip(lc['steps'],lc['controls']))
+    # The preceding wave audit retained its physical moment bank. Its optional three trial chart layers did not reach disk.
+    # Start from the fully retained Cartesian step and its own complete material chart.
+    last=[]
     tb=np.load(prev/'short-harmonic-character-bank-of-the-returned-cartesian-images.npz');freq=tb['k'];bank=tb['m'];ht=tb['times']
     known=np.load(prev/'full-cartesian-and-material-step-3.npz');reference_z=known['z']
     rec=json.loads((prev/'independent-canonical-reserve-tube-and-physical-marks.json').read_text())[-1]
@@ -113,6 +115,9 @@ def main():
     # Incorporate the old independent time/material maximum in the primal matrix constraints.
     coarse=material((39,45),.447);scan_times=ht
     gg=np.array([register(t,reference_z) for t in scan_times]);table,target=price_all(gg,20)
+    source_Q=np.linalg.inv(np.linalg.cholesky(known['target']));replay_spectrum=np.linalg.eigvalsh(source_Q@gg@source_Q.swapaxes(-1,-2))
+    replay_error=max(replay_spectrum.max()-1,1-replay_spectrum.min())
+    if abs(replay_error-.4707100715937964)>2e-8:raise ArithmeticError(('the retained actual physical field under its own stored SPD reference',replay_error))
     Q=np.linalg.inv(np.linalg.cholesky(target));eu=np.linalg.eigvalsh(Q@gg@Q.swapaxes(-1,-2))
     worst=np.maximum(eu[:,:,-1]-1,1-eu[:,:,0])
     iz=np.argsort(-worst.max(0))[:300];it=np.argsort(-worst.max(1))[:14];del gg,eu
