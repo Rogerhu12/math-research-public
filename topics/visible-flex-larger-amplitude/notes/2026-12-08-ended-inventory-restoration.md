@@ -24,3 +24,9 @@ Actual review of280 delivery objects and276 recovery/provenance source bodies fo
 |scripts/restore_inline_review_identity_columns.mjs|5069|6241|
 
 Functional net change−192321B. This saving is counted once; the preceding six-inventory batch is not counted again. All science and unfinished original responsibilities are retained.
+
+## Next three inventories: native validation prepared
+
+The current RET51 source/record registry (66419B/ef005ee6), RET54 source/input registry (70350B/78fe7a29) and RET75 source/input registry (96329B/12a588f8) were read as complete small JSON objects. Only eleven named identity-row directories,420 rows in total, are proposed for the already verified column representation. All original inputs, parameters, conclusions, unknown hashes and old-source distinctions remain unchanged. The exact original full bytes are locked. Current GitHub content matches all three identities. No inventory has yet been rewritten by this stage.
+
+Pure native program924d07f0ba7610adb42f5f40e178749df276ea2e (9218B) will restore every233098 original bytes, reject three corrupt variants, and rerun the entire original five-plus-six native budget with the expanded reader. It also searches the whole current set of code/workflow texts below100000B for direct consumers. The owned workflow separates its actual partial pull/rule check into a completed job before the longer reader test, so the read receipt can be inspected immediately. Publication of the three inventories waits for the complete native return.

@@ -7,36 +7,55 @@ on:
 permissions:
   contents: read
 jobs:
-  verify:
+  read_rules:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      GITHUB_TOKEN: ${{ github.token }}
+    timeout-minutes: 10
     steps:
       - name: Partial clone, actual pull, immediate rules check
         shell: bash
         run: |
           set -euo pipefail
-          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin6-repo"
-          cd "$RUNNER_TEMP/admin6-repo"
-          admin6_before=$(git rev-parse HEAD)
-          admin6_code=0
-          git pull --rebase origin main || admin6_code=$?
-          git diff "$admin6_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin-read"
+          cd "$RUNNER_TEMP/admin-read"
+          admin_before=$(git rev-parse HEAD)
+          admin_code=0
+          git pull --rebase origin main || admin_code=$?
+          git diff "$admin_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$admin_code"
+          printf 'READ_HEAD '
           git rev-parse origin/main
-          date -u '+ADMIN6_READ_UTC %Y-%m-%dT%H:%M:%SZ'
-          test "$admin6_code" -eq 0
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          test "$admin_code" -eq 0
           test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
-      - name: Fetch and verify the three immutable pure source programs
+  verify:
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Partial object checkout for immutable historical-reader inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin6-repo"
+      - name: Fetch and verify the four immutable pure source programs
         shell: python
         run: |
           import base64, hashlib, json, os, pathlib, urllib.request
           root = pathlib.Path(os.environ['RUNNER_TEMP'])
           jobs = [('admin6-gen.cjs','9a08899fb39c9a17cee65bb0ce8071acf8b64051',15467),
                   ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292),
-                  ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829)]
+                  ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829),
+                  ('admin3-native.cjs','924d07f0ba7610adb42f5f40e178749df276ea2e',9218)]
           for name, oid, size in jobs:
               req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
                   headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
@@ -48,8 +67,8 @@ jobs:
               with (root/name).open('xb') as target:
                   target.write(data)
               print(name, size, oid)
-      - name: Verify the five new whole inventories and the complete original six-reader native budget
+      - name: Complete fourteen-schema restoration and bounded consumer-source audit
         shell: bash
         run: |
           set -euo pipefail
-          node "$RUNNER_TEMP/admin5-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs"
+          node "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs"
