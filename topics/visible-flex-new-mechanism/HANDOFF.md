@@ -28,7 +28,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 另[真实标量正流＋自由Q64](notes/2026-12-08-the-whole-C2-disk-uses-an-exact-scalar-flow-and-a-genuinely-free-material-chart.md) **48075663620**（7f25ef4c，da87167e/02e95828/dde5de90）只接已返480542；1156高度/2244Q/36ρ/D，实际父生成函数全部保留，真指数有限差入焦/球；坏父先独立恢复后转共同步，腰Γ明确固定子族。输入SPD报告从480466实际工件复用前核全物理数组同一，不重LP。
 
-[Hopf实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653/J147481463892只价完整保存二喷，真Q下逐点共形下界max .13159019；14采样奇绕和偶环时期只作线索，art16171750795。根各线仍欠同一完整共同g、全时C²裸管、同相双宏和冻结精化。
+[Hopf实返](notes/2026-12-08-the-returned-complete-disk-has-distinct-horizontal-Hopf-and-height-closure-defects.md)48067559653/J147481463892只价完整保存二喷，真Q下逐点共形下界max .13159019；14采样奇绕和偶环时期只作线索，art16171750795。[实际Q64径规K筛](notes/2026-12-08-screen-the-actual-Q64-radial-target-before-freezing-its-curvature.md)只取480542实际ρ及开领，192位价K=−2e⁻ʰ(h′+sh″)，先核固定目标与r是否相容，不重世界/PDE；结果待返。根各线仍欠同一完整共同g、全时C²裸管、同相双宏和冻结精化。
 
 ## B global：同一物形的真Green配对与几何窗
 

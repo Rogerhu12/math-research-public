@@ -1,0 +1,20 @@
+{
+  "source_script": "scripts/r940_enclose_the_intrinsic_curvature_of_the_actual_saved_radial_target.py",
+  "source_git_blob": "61d7182db96e7ffe02303587a91b48696c5f3807",
+  "upstream_native_run": 48054264739,
+  "upstream_trigger": "95b5ea4dc9ab9da476a63f090129e16fb429fae6",
+  "upstream_source_blob": "ec3fb56576e7011da657388d104b44337b7f309f",
+  "upstream_artifact_id": 16173746433,
+  "upstream_artifact_bytes": 102226788,
+  "upstream_artifact_sha256": "1c4d1587e30db27e04320198b4d7553d77f8a83a54418380a9011a441afcd93a",
+  "upstream_parameter_member": "latest-actual-C2-complete-field-with-the-nested-material-chart.npz",
+  "parent_member": "actual-parent.npz",
+  "expected_joint_steps": 18,
+  "expected_material_steps": 2,
+  "expected_chart_cells": 64,
+  "precision_bits": 192,
+  "maximum_interval_checks": 100000,
+  "interval_seconds": 120,
+  "scope": "Read only the true returned Q64 target's exact binary knots, 36 log-density coefficients, period and collar parameters. Price K=-2 exp(-h)(h'+s h'') in its actual material disk, including the genuine smooth cylindrical blend and pole. A rational sample violation is enclosed both for the binary runtime scale and exact 2pi/period; no old world/PDE/cone/chart inverse or nearest-foot computation is repeated. A strict obstruction concerns this exact target at the specified returned normal radius; it is not a C0 approximate metric lower bound, nor a no-go for other targets or other radii. Neither a physical nor a material step is counted.",
+  "completion_claimed": false
+}

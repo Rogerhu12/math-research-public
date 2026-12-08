@@ -171,3 +171,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 · 48076774913/16173739833. [整谐面积分布](results/R940-marked-harmonic-area-frequencies-test-global-affine-changes-and-all-material-registrations-on-a-certified-equal-area-torus.md)将任材对应误差严升至1005.730ppm；1ppm要求两端世界仿射条件数积>1.002094910。
 
 - 2026-12-08 · 48075551020/16174373205. [95时真实五剪切世界场](results/R940-five-world-shears-bring-both-marked-periods-of-the-equal-area-torus-within-0-039-ppm-at-ninety-five-actual-phases.md)把两周期跨度降至.03814/.000391ppm，全谐密度与连续管仍欠。
+
+2026-12-08 14:19:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增实际Q64径规的一维有向曲率筛；只读真实末件，不重旧世界/PDE/锥。改 .github/workflows/actual-saved-radial-target-curvature.yml 运行该独立必要门；现有几何恢复继续。返回后依真实K修正或保留目标，仍未完成。
