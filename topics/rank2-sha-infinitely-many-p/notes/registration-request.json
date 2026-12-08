@@ -1,38 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "cea494f6aab9fa03ee41960666d25fa231187095",
+  "reviewed_commit": "60c5f1df22c910e92d77558b5590db4867d500cf",
   "entries": [
     {
-      "number": 1362,
-      "source": "notes/2026-12-08-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md",
-      "source_blob": "7002a0de2dfce7914abb20cf80653d4d5ba08547",
-      "result": "results/R1362-one-generalized-weight-one-factor-in-the-usual-selmer-test-for-e-minus648.md",
-      "title": "原 E−648 通常主部的单广义权一因子判据",
-      "summary": "以固定 D′=E−200 为真实源，秩零参考 E5625 的独立整数证书完成归一。原一阶矩非零即迫 E−648 整个通常主部有限；完整旧环面与交叉消项把该矩化为仅一槽广义权一的超奇异配对，仍须证明无穷素数处非零。"
+      "number": 1366,
+      "source": "notes/2026-12-08-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md",
+      "source_blob": "a056d32a50e2e3e443f71084d3ba00e726d4b9aa",
+      "result": "results/R1366-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md",
+      "title": "旧惯性类型中的三个 CM 包与分离它们的 Fricke 符号",
+      "summary": "固定旧惯性类型恰容许三个 CM 包，另外两包的同一立方扭曲因子均秩至多一。三处统一子的完整字符给异号 Fricke 新线，结合有限平移的正 Gram 算子可在全部旧向量上精确选回原包；没有省略原投影后借用其他包的非零。"
     },
     {
-      "number": 1363,
-      "source": "notes/2026-12-08-an-exact-two-variable-eisenstein-kronecker-moment-of-the-original-gaussian-etale-local-unit.md",
-      "source_blob": "ba3eb96bb773979da87dc4d9d59dae4bb58efaaa",
-      "result": "results/R1363-an-exact-two-variable-eisenstein-kronecker-moment-of-the-original-gaussian-etale-local-unit.md",
-      "title": "原高斯未分歧单位的精确二元 Eisenstein–Kronecker 矩",
-      "summary": "完整第三类留数核在固定旧点收敛，原点主部逐项趋零且 Bernoulli 常数由度零除子抵消。原局部单位读数精确等于双单位上的 x⁻¹ω(y)⁻¹ 矩；保留真正有限 Teichmüller 特征和全部单位因子，尚未得到横向深度上界。"
+      "number": 1367,
+      "source": "notes/2026-12-08-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md",
+      "source_blob": "71b533000a7b1522166b3f7609de2a5cc57735e8",
+      "result": "results/R1367-the-vanishing-trilinear-projection-and-the-two-remaining-critical-cm-powers.md",
+      "title": "三线性投影的一侧精确消零与余下两个高权 CM 中心值",
+      "summary": "原差商的正侧因真实 L(E−648,1)=0 对每个旧测试在特征零消失；存活侧的四个原始 L 因子和除 p 后的单位门均明确。对已整差商先作同余换权，还原同一完整四元数旧函数的齐次核，证明原良 Hecke 投影因子为 p 单位，未省略旧项间相消。"
     },
     {
-      "number": 1364,
-      "source": "notes/2026-12-08-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md",
-      "source_blob": "7e8c7cadda2c452c2cbde7c027857793232407c7",
-      "result": "results/R1364-the-isolated-global-cm-eigenform-and-the-actual-weight-one-product-for-the-first-toric-moment.md",
-      "title": "原首环面矩在唯一全局高权 CM 本征线上的整数投影",
-      "summary": "Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化，原伴随泛函的自配对为单位。精确导子上的权 p+3 整块恰为 Θ(φ_D′^(p+2)) 一线且无 p 同余分母；保留全部旧项的真实权一乘积投影读回同一 M₁，投影跨素数为单位仍待证明。"
-    },
-    {
-      "number": 1365,
-      "source": "notes/2026-12-08-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md",
-      "source_blob": "9b995ce6c4ea983b7df4cbbe2e53c9b727ce360a",
-      "result": "results/R1365-the-two-places-of-the-gaussian-finite-unit-give-four-independent-logarithms.md",
-      "title": "高斯原有限单位在两处给四个代数线性独立的对数",
-      "summary": "在同一嵌入与共同射线域中保留外部字符系数，四个真实全局单位处于互异字符分量；Brumer 定理及全部代数局部归一给四读数线性独立。由此排除两处读数的非零代数倍数关系，不推二次行列式或 E 的估值上界。"
+      "number": 1368,
+      "source": "notes/2026-12-08-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md",
+      "source_blob": "03e072cff6c376154a57be6a7b984fe5c904fa48",
+      "result": "results/R1368-simultaneous-eventual-nonvanishing-of-the-two-moving-central-hecke-values-at-one-auxiliary-prime.md",
+      "title": "固定辅助素数保证两个移动高中心值同时最终非零",
+      "summary": "在固定普通辅助素数 7 的同一反圆分 Katz 分支，深有限字符非消失保证两个有界级数非零；Strassmann 排除所有充分大权的零点。故原两个高 CM 中心值对每个充分大研究素数同时非零，并有正密度级数上的固定七进深度；未把辅助七进结论当作研究 p 的单位性。"
     }
   ]
 }
