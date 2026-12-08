@@ -1,0 +1,11 @@
+'use strict';
+const A=require('./threefold_interval_v2'),P=require('./c3_finite_cap_enclosure');
+const input={N:[-0.6373874328779764,0.18700464488031748,2.340068138418881],S:[3.015868418216342,0.186822052780853,0.6451901351157134],lambda:4.931736839561859,H:4.514479509000958};
+function bound(p,opt,read){const mod={exports:{}},src=read('c3_finite_cap_enclosure'),a='const target=exact(S);let tick=1,base=2**26;',b='tick+=inc;}step(sub(target,frac(tick,base)));',c='return {y,count};}';
+ for(const t of [a,b,c])if(!src.includes(t))throw Error('polar parent changed');
+ const start=opt[0],delta=opt[1],Q=192,code=src.replace(a,'const target=exact(S),sites=[];let tick=1,base=2**26;const take=t=>{if(t>='+start+'&&(sites.length===0||t-sites.at(-1).s>='+delta+'||t===S))sites.push({s:t,y:y.map(v=>v.slice())});};').replace(b,'tick+=inc;take(tick/base);}step(sub(target,frac(tick,base)));take(S);').replace(c,'return {y,count,sites};}');
+ new Function('module','require','process',code)(mod,require,{argv:[]});const x=mod.exports.radial(...p);let m=A.zero[1],step=A.zero[1];
+ for(let i=0;i<x.sites.length;i++){const t=x.sites[i],r=P.ring(p[0],t,Q,Q/6),angle=A.idiv(A.mul(P.pi,t.y[0]),Q),row=A.max(r.frames.map(v=>v[0][2][1]));m=A.max([m,row+angle[1]]);if(i)step=A.max([step,A.sub(P.exact(t.s),P.exact(x.sites[i-1].s))[1]]);}
+ const hi=A.max([P.exact(x.sites[0].s)[1],m+A.idiv([step,step],2)[1]]);return {hi,steps:x.count,rings:x.sites.length,meridianStep:A.out([step,step])[1],bound:A.out([hi,hi])[1]};}
+function run(read){const n=bound(input.N,[1.72,1/32],read),s=bound(input.S,[.29,1/128],read),minS=A.sub(P.exact(input.H),A.mul(P.exact(input.lambda),[s.hi,s.hi]))[0];if(n.hi>=A.frac(178,100)[0]||minS<=A.frac(298,100)[1])throw Error('cap entered active axial interval');delete n.hi;delete s.hi;return {input,n,s,minSouthWorld:A.out([minS,minS])[0]};}
+module.exports={input,run};if(require.main===module){const fs=require('fs'),path=require('path');console.log(JSON.stringify(run(n=>fs.readFileSync(path.join(__dirname,n+'.js'),'utf8'))));}
