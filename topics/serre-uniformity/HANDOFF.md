@@ -42,3 +42,15 @@
 
 
 本次推前实际同步：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：noncube
+
+**R2119-two-descent-on-actual-neighbors-in-the-original-cubic-resolvent**（已证明）：[完整证明](results/R2119-two-descent-on-actual-neighbors-in-the-original-cubic-resolvent.md)。非cube原J的真3-line纯三次L上，对实际有理neighbor twist以t=δD∈C_L（任意unique-prime支持）得Sel₂维≤1+h₂(L)，含split2直接偶估值修补。odd h_L时正root号迫rank0；3|v₂J且t局部1/−3使两ε根号相反；3∤v₂J时明确两dyadic Kummer线深1/5、共用唯一正unit，覆盖奇v₂(∆D)及偶且指定unit1mod4，无root假设。可与原R比较但须真实joint(D,ε)取得。t1/−3另用Das–Jha强迫指定2ℓ三次域3-rank2及2 cubic residue；保even类群/剩余unit/未取得角色边界。
+
+核验：源8e5a9bbe/4253db0b全文17047 root/height双审；BSPT§1与Lemma1.3、DD1.4、Das–Jha(0.1)/D/2.4、Desjardins3.1原文核；Kezuka仅3∤m引文范围已明确；2处四Kummer代表/正unit/所有joint量词独立核。
+
+最新文献核验：2026-12-07 Alpöge statements_only 的Serre阈2^(2^161)仍无proof。root/global直接读原样镜像cf33598912f22fb27710f3dc09dba2623aa1c0af的Statements/SerreUniformityQuestion.lean（blob93cc8d725330a933823c3030e982ee23a6738187），主定理:=sorry；Comparison只有显式h:Statement、hCM下的蕴含，不能计完成。
+
+
+本次推前实际同步：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
