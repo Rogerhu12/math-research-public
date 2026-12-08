@@ -1,0 +1,50 @@
+name: Fit the entire widened saddle radial sphere and both material coordinates
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-widened-elliptic-saddle-world-star-one-metric-and-two-free-coordinates.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  whole:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ['-1.4', '2.0']
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      CASE: ${{ matrix.case }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/computations/r940-widened-elliptic-saddle-world-star-one-metric-and-two-free-coordinates.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the pinned world sphere and material registration operators
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r filename sha; do
+            gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$sha" --jq .content | base64 -d > "$filename"
+            test "$(git hash-object "$filename")" = "$sha"
+          done < <(jq -r '.source_blobs|to_entries[]|[.key,.value]|@tsv' 'topics/visible-flex-new-mechanism/computations/r940-widened-elliptic-saddle-world-star-one-metric-and-two-free-coordinates.json')
+      - name: Evaluate the true full family and its physical derivatives
+        run: |
+          set -euo pipefail
+          python -m pip install numpy scipy
+          python -u whole.py "$CASE"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-wide-star-and-material-case-${{ matrix.case }}
+          path: result/
+          if-no-files-found: warn
