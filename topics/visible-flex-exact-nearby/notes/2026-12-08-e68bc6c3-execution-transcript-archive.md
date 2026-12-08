@@ -23,3 +23,19 @@ Only repeated administration was replaced; the complete embedded mathematical re
 | notes/genuine_positive_Ai_cutoff_strong_correction_ci/run-43740173506-1/execution.json | c32b8e3f3aca08d338784504c2cce5054d203bc6 | 75f780f60446bd2a47fe286e72ca24fad929e3486c12d9ecbea42f42b9b1a817 | 46253 / 30571 | 07cdb2891be7ba6e2cb30ffacd6be348e50dfbec |
 
 The additional pure formatting audit notes/2026-11-27-lossless-metadata-whitespace-compaction.json was reduced from10806 to1865 bytes in e3e3a11932b7e64697acf3806f69759701e65263. Original commit bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96, blob f5c284e1e5389bd8df4fef09694dfcb561c2ee92, SHA-256 e4fb35a03457ddfdb77dd1564f321e47a67e2c9df966daf1959f3d22bfd32091; root fetched that fixed original again and verified equality. Its24 target files were not changed.
+
+## Further exact administrative recoveries at 18:39–18:53 UTC
+
+All seven originals are still pinned at ordinary commit20d5dd003c204cbd7b86a9837c3b0f2191ffa425. The paths are relative to topics/visible-flex-exact-nearby/. Each retained JSON value was compared verbatim, without numerical parsing or reformatting. Separate scientific files, source, inputs and manifests were unchanged.
+
+| Path | Original blob | Original SHA-256 | Bytes before / after | Replacement commit |
+|---|---|---|---:|---|
+| notes/fixed_negative_Newton_trajectory_ci/run-46149703541-1/execution.json | 716d47242c1ea9f443c2a9e82ed30b15509fc377 | 9dfe7c0fa1ff6a1a4aba1cb0ea1427e7d97775bd4d6de7d7b9c4cb14bdf72230 | 25847 / 5305 | 619f7b25a629c7f39671e19ff5b497b3f2581141 |
+| notes/four_step_physical_mean_ci/run-43887930151-1/execution.json | 0ebb3de6e9faf2607e9e44d8d61df88427bbe1f2 | 0e49ca32ccf5548abe2db0c7928ec0e3eac09c368621fc378bbf5ee4b5cf7eab | 22053 / 3250 | 044d1e41627746b081f6bbdca5e72611b053c8bb |
+| notes/global_genuine_waist_error_completion_ci/run-43831678361-1/execution.json | 403b8a68243fe55b43a2ed30abaef62270d03049 | 94f7ecabe34a6133206b86cb8bda61a56be9a62463a493ea950dc638a044c518 | 39696 / 15444 | 94c3b7db85ed143519f40acb0ff4f9a4811ab61e |
+| notes/genuine_reference_signed_root_forcing_ci/run-43692226895-1/execution.json | 56ae6e1a1d0848b49cc6bc265ccfd5b71de3e38f | 4abbe1fff48c2ced17e60dd94e855858757788d3d1c8164025c187f3f53ccc40 | 23306 / 21382 | 2ee50fbacf9d797226d9df048b862b71f19ea7e9 |
+| notes/fixed_negative_Newton_checkpoint_ci/run-46152299586-1/execution.json | 5e9d25a21e358f0260d82fa85a09ac20c81f0f96 | c348503bcab66f2c44399767ebd9f51e5d58523f13d330e2054d9bb7d7362d01 | 26857 / 8625 | ddf7b67fa5c708dfaa28e84956bc855bf9fc185f |
+| notes/positive_Newton_ordinary_source_ci/run-44765046846-1/execution.json | 78c187f1da1e74595de18c36025b036822bf309d | fb7782433762b9e1d4e69c78f319b7b5b15cfae827311cf600654e655bf89198 | 18244 / 3302 | 7cf83277a42e8e7e27248a53449e8e7d0ced8023 |
+| notes/global_genuine_waist_error_posterior_ci/run-43827705714-1/execution.json | 600c607bfc9c723f20882449f3672e0cb5e93c34 | 6f524e55b30fb9d75f00fea3be9361a235ca9267da69eb42559dbb13c27d8e7f | 42939 / 25498 | c9d41a87fe91664605c37d615d67f9a854a3a0ff |
+
+The first four replacements released65521 bytes and the last three50615 bytes. The last three originals were fetched again at the pinned commit and matched their current pre-replacement bytes and Git blob IDs. The checkpoint's full original-family admission, the posterior's parameters/validation/failed prefix and all scientific result identities were retained.
