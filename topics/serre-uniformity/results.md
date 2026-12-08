@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2117-no-square-endpoint-at-any-original-half-index**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。**R2117补充：所有原half指标的平方端点排除**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。原共M双平方支中，若b是平方，则P₋没有Q-half；若a是平方，则P₊没有Q-half，全部p>37、全部指标和大小。j=1所需C:y²=x⁵−48x的全部Q点严格为∞、(0,0)、(−2,±8)：Jędrzejak定理给秩≤1，显式Q同源、完整模5/7群及模49切向量给四圆盘各一点；j=5用Bruin已发表Prop5的x⁵−3888x点表。原两块X,Y>1使t=1矛盾；非平方端点及未强制half仍留。
+
 全部既有索引逐字保存在[至R2115完整索引档案](results-index-archive-2026-12-07-through-R2115.md)，内链全部更早索引；正式证明仍在原results/文件，归档不撤回任何结论。下列保留最新入口；全部原完成量词和未付问题见[open.md](open.md)及[GAPS.md](GAPS.md)。
 
 ## 最新完整证明

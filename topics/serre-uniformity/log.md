@@ -238,3 +238,8 @@ Astra-serre-272e3495-20261206：完整源0db59b5d/blob5158b8b9及原另一端B�
 **R2118补充：原972潜好导子的全层比较及CM投影域类群**（已证明）：[完整证明](results/R2118-the-original-level-972-comparison-and-its-projective-class-group.md)。若同一原二扭去掉实际乘性pole后导子|972，全部异常p>37的同一九M-CM之一满足E₀[p^m]≅A[p^m]且h=m，无辅助坏素；两个真迹唯一选A，整端点直接排。对这九M曲线及288a1的每个惰p>37，实际投影域F的anti-Cartan分量严格Hom_G(Cl(F)/p,V)=Hom_G(Cl(F)[p],V)=0。原局部ray映射仅需杀普通units且扩张唯一；未声称别的类群分量或真实elliptic lift自动消失。
 Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九CM真迹另执行；实际小素惯性和v3N≤5原文已读。类群p-kernel/cokernel用半单性，唯一p素局部类为零才进flat tangent；ray仅杀ordinary units且唯一，不自动生成elliptic lift。继续square、五域2^b及6外半稳全层。
 实际pull回执：run47995037155/job147238952925 actual git pull --rebase：公2026-12-08T05:38:46Z已读6eb99f6f2c3f784b36b926562ec1d566d0b26a05，私2026-12-08T05:38:53Z已读d39b19e9c5b0d660060ce0b429e0228029a0b555；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-no-square-endpoint-at-any-original-half-index.md完整证明及五表同步。
+**R2117补充：所有原half指标的平方端点排除**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。原共M双平方支中，若b是平方，则P₋没有Q-half；若a是平方，则P₊没有Q-half，全部p>37、全部指标和大小。j=1所需C:y²=x⁵−48x的全部Q点严格为∞、(0,0)、(−2,±8)：Jędrzejak定理给秩≤1，显式Q同源、完整模5/7群及模49切向量给四圆盘各一点；j=5用Bruin已发表Prop5的x⁵−3888x点表。原两块X,Y>1使t=1矛盾；非平方端点及未强制half仍留。
+核验：根已逐字审核原始两类四次幂方程、Q同源、完整Mumford群与模49切向量；Jędrzejak与Bruin原始定理已核，所有原指标量词已核。
+实际pull回执：run47995037155/job147245219575 actual git pull --rebase：公2026-12-08T05:53:32Z已读27cb352bff0648fd693fe7e0b7f7657c61527ad4，私2026-12-08T05:53:39Z已读914fd384c9a261c054430bca6fdddd9f12cbe49a；根/题/私根三README原blob无变，root已核实际回执与空差异。

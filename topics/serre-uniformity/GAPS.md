@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-no-square-endpoint-at-any-original-half-index**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。**R2117补充：所有原half指标的平方端点排除**（已证明）：[完整证明](results/R2117-no-square-endpoint-at-any-original-half-index.md)。原共M双平方支中，若b是平方，则P₋没有Q-half；若a是平方，则P₊没有Q-half，全部p>37、全部指标和大小。j=1所需C:y²=x⁵−48x的全部Q点严格为∞、(0,0)、(−2,±8)：Jędrzejak定理给秩≤1，显式Q同源、完整模5/7群及模49切向量给四圆盘各一点；j=5用Bruin已发表Prop5的x⁵−3888x点表。原两块X,Y>1使t=1矛盾；非平方端点及未强制half仍留。
+
 **R2118补充：原972潜好导子的全层比较及CM投影域类群**（已证明）：[完整证明](results/R2118-the-original-level-972-comparison-and-its-projective-class-group.md)。若同一原二扭去掉实际乘性pole后导子|972，全部异常p>37的同一九M-CM之一满足E₀[p^m]≅A[p^m]且h=m，无辅助坏素；两个真迹唯一选A，整端点直接排。对这九M曲线及288a1的每个惰p>37，实际投影域F的anti-Cartan分量严格Hom_G(Cl(F)/p,V)=Hom_G(Cl(F)[p],V)=0。原局部ray映射仅需杀普通units且扩张唯一；未声称别的类群分量或真实elliptic lift自动消失。
 
 **R2117补充：原half的真实共同完全幂指数**（已证明）：[完整证明](results/R2117-the-full-common-perfect-power-exponent-of-an-original-half.md)。令m=gcd_{q|b}v_qb、D为pm的去2/3/5部分，同一原Frey严格 $E[D]\simeq E_*^{(e)}[D]$ 且(D,b)=1；各q|b的原带号点数被2D整除，故q≥(√(2D)−1)²。另一端q|a有同一B的真迹差被4D整除，含q|D。各sf(X),sf(Y)≫εD^(4−ε)，sf(b)≫εD^(8−ε)，允许固定原p而m变大，常数可无效。完整ℓ^s下降、九小ℓ不可约、q|D单位根及坏pole质量已付；half未强制与任大两块仍留。
