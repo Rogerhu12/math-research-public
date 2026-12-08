@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "read-H020-soft-free295-after-the-462-scaled-gradient-epoch",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H020_soft_free295_scaled_gradient_epoch_from_the_462_archive_4f20805d.json",
+      "--plan-sha256",
+      "fcdee439f33a574f247c62a74d081c4803424f6235be6030239b9a635ba01c3a",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H020-soft-free295-after-the-462-scaled-gradient-epoch",
+    "script": "read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1764, "sha256": "a274c37953ab79aa2aef046f19a8d57cfdb92d09664b09e215d966cf9a42932e"},
+    "registered_blob_prefetch.json": {"bytes": 24721, "sha256": "7de0d61abbec3ad2b8cb75f8feb62bdf17f319edc3ca2679421d1c927246ce13"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "4a6ebaf4e5fa1c843153f3b1e4e8d7f5f27b2339811960f0eb73683d23d0f45d"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "774b6645f0a11a7e9684d3f63c6b5303cc594fabe677b19ba46a79c4262bb5f7",
+  "run_id": "48046382703",
+  "script_sha256": "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b"
+}
