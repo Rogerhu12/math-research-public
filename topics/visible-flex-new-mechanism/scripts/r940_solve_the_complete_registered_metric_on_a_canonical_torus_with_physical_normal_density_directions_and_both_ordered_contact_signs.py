@@ -113,7 +113,7 @@ def report(out,name,data):
     (out/name).write_text(json.dumps(data,default=serial))
 
 
-def main():
+def main(start_material="accepted_archived"):
     previous=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     pick=json.loads(Path('canonical_world_selection.json').read_text())
     world=CanonicalWorld(previous,pick['source']);cap=world.lam*world.cap
@@ -136,11 +136,11 @@ def main():
         if abs(world.jets(ts[i],small[z])-raw[i,z]).max()>2e-9:
             raise ArithmeticError('saved normal fields disagree with their physical parent')
     from canonical_input_chart import positive_chart
-    chart=positive_chart(previous,world)
+    chart=positive_chart(previous,world,start_material)
     chart_derivative_audit=[]
     if augmented:
         for t in (0.,.5,1.):
-            q,J=chart(t,small[::101]+np.array([.017,.026]))
+            q,J=chart(t,(small[::101]+np.array([.017,.026]))%1.)
             chart_derivative_audit.append(mat.check(lambda v:world.jets(t,v),q,J))
     charted=[]
     for t in ts:
@@ -324,7 +324,7 @@ def main():
         sol=linprog(np.r_[np.zeros(nt*nw),1.],A_ub=vstack([A1,A2],format='csr'),
                     b_ub=np.r_[-np.asarray(geometric_value)[gmask],np.asarray(rhs)[mmask]],bounds=limit,method='highs')
         mode='geometry first'
-    head=dict(selected=pick,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nphys,material_columns=nt*nmat,material_derivative_audit=chart_derivative_audit,
+    head=dict(selected=pick,start_material=start_material,mode=mode,linear_status=sol.message,success=sol.success,physical_columns=nt*nphys,material_columns=nt*nmat,material_derivative_audit=chart_derivative_audit,
               inequalities=nrconstraints,independent_targets=nz,training_base=base,training_geometry=all0,
               linearized_full_spectrum_exchange=exchange_log,initial_diameter_fraction=initial_diameter,initial_signed_witnesses=witness_prices,initial_all_character_price=budget,initial_character_translation=wave["translation"])
     report(out,'canonical-normal-density-direction-and-geometric-constraints.json',head)
