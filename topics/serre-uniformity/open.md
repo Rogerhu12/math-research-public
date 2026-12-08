@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons**（已证明）：[完整证明](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)。按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。
+
 **R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue**（已证明）：[完整证明](results/R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue.md)。把共同保留根的极点标签分离推进到所有实号：任嵌套admissible a|a′，变化标签的同一原极点总权重≥(logH+logR∞)/3−11a′=2h(u)/3−11a′。在收缩实嵌入保留Padé消失阶，实高度以正号出现；无变化标签时P_all·R∞^{2/a′}<e⁶⁶，有嵌套对时|A|≤2160H^{3+66/logP_all}。故超该高度区间的所有真实p≡1(mod3)整层必须全部进入P/m的类群或单位损失。若另有真实Eisenstein商域，变化标签仅能落在q≥P_M²/4；每个真实该域p还使p·3^{−a_M(p²−1)/3}在所有原极点都是立方，J为有理立方时就是p自身。仍没有删除实单位或类群阻碍。
 
 **R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family**（已证明）：[完整证明](results/R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family.md)。完整排除子族：任非CM E/Q若U₃=V₄=1且v₃j=3、v₃(j−1728)=4，则所有p>37的原模p表示都满；不限制j的实符号、3处单位符号或分子是否立方。真实E[2]的Newton三循环使I₃=C₃或C₆，商域未分歧于3，V₄条件再把K限为Q(i)或Q(√−2)。前者由已付Gaussian三次差消去排除；后者对11、17、19的真实好约化迹完整取Hasse范围，整数积gcd=2¹⁵·3⁶·5⁸·19·23，无p>37。故J=1728X⁶/(X⁶+3Y²)的整个非CM族已全部满射，包含无界分子、分母及素支集。
@@ -46,7 +48,7 @@
 
 ## 正在处理的原余支
 
-1. **全部K和同一CM的原同时比较。** 非同CM全部深度现已有效 $\ll(6DU)^C$；K≠k本已由R2094付清，新补的是同一CM在2和原p^h的实际同时比较。剩余精确为M的原E[2]指定两个立方类，或d=11,19,43,67,163的U=1、R=d、固定CM二挠，原极点皆偶。一次共同二扭后参考数绝对有界，仍须排同一原E与同一CM在任大p的比较；M的U与一般原曲线的D/U仍可增长。Gaussian空U和九域直接排除均已正式，不再重做。
+1. **全部K和同一CM的原同时比较。** 非同CM全部深度现已有效 $\ll(6DU)^C$；K≠k本已由R2094付清，新补的是同一CM在2和原p^h的实际同时比较。剩余精确为M的原E[2]指定两个立方类，或d=11,19,43,67,163的U=1、R=d、固定CM二挠，原极点皆偶。一次共同二扭后参考数绝对有界，仍须排同一原E与同一CM在任大p的比较；M的U与一般原曲线的D/U仍可增长。Gaussian空U和九域直接排除均已正式，不再重做。 对有理立方J，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)另给全P的D₂多项式界，唯一额外固定D₂余支为四CM d=19,43,67,163、同一E[6p]与x⁴−12x²+48=3dy²；六层同模各自已有无限有理j，尚须排变化p。
 
 2. **原half的两块真实平方自由支撑。** [两真实sf块与固定五同源](results/R2117-the-two-squarefree-pole-factors-and-the-fixed-five-isogeny.md) 已完整正式；原half的两个order-labelled因子各有无效四次方下界，三倍指标由真实三进分母强制9∤N，得到sf(b)十六次方及max(a,b)七十二次方。真实短理想和、mod4标架和768全谱均已付，不再列为待证。尚余任大两个sf块、3∤N与未强制half的原输入；另一端双迹及真实完全幂D比较现已正式；Tate幺幂/配对与平方端点由height继续，不能以这些必要条件宣称原曲线不存在。
 

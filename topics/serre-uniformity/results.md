@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons**（已证明）：[完整证明](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)。按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。
+
 - **R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue**（已证明）：[完整证明](results/R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue.md)。把共同保留根的极点标签分离推进到所有实号：任嵌套admissible a|a′，变化标签的同一原极点总权重≥(logH+logR∞)/3−11a′=2h(u)/3−11a′。在收缩实嵌入保留Padé消失阶，实高度以正号出现；无变化标签时P_all·R∞^{2/a′}<e⁶⁶，有嵌套对时|A|≤2160H^{3+66/logP_all}。故超该高度区间的所有真实p≡1(mod3)整层必须全部进入P/m的类群或单位损失。若另有真实Eisenstein商域，变化标签仅能落在q≥P_M²/4；每个真实该域p还使p·3^{−a_M(p²−1)/3}在所有原极点都是立方，J为有理立方时就是p自身。仍没有删除实单位或类群阻碍。
 
 - **R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family**（已证明）：[完整证明](results/R2119-the-original-three-cycle-and-surjectivity-on-the-eisenstein-denominator-family.md)。完整排除子族：任非CM E/Q若U₃=V₄=1且v₃j=3、v₃(j−1728)=4，则所有p>37的原模p表示都满；不限制j的实符号、3处单位符号或分子是否立方。真实E[2]的Newton三循环使I₃=C₃或C₆，商域未分歧于3，V₄条件再把K限为Q(i)或Q(√−2)。前者由已付Gaussian三次差消去排除；后者对11、17、19的真实好约化迹完整取Hasse范围，整数积gcd=2¹⁵·3⁶·5⁸·19·23，无p>37。故J=1728X⁶/(X⁶+3Y²)的整个非CM族已全部满射，包含无界分子、分母及素支集。
