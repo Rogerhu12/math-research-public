@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1413，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1416，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
@@ -50,3 +50,10 @@ R1411 证明真正原始 \(p^{2j-1}\) 阶 theta 值确定同一 \(H(0)\)，完�
 R1412将72与360度原行归于同一固定数列 \(K_D(n)=5^{n/2}J_D(n),K_A=J_A,K_B=J_B\)。集合中全部通常主部无限，迫其两行行列式在 \(n=2(p-(\frac{-3}p))\) 处被 \(p^5\) 整除，三行则被 \(p^9\) 整除；所有更高采样层的完整阶乘修正见原文。这个条件已同时覆盖普通和超奇异的全部充分大好素数。当前还须证明某一固定两行或三行数列在无穷研究素数处低于这个门槛。特征零的非零，以及另一辅助素位的估值，均未给出所需的研究位结论。[同一个固定行列式](results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md)
 
 R1413保留 \(D\times D\) 的完整四个旧乘积，严格证明三个秩零中央贡献各非零且精确相消。原偶极 \(1/x\) 的中心化测试来自 \(D\) 的72度行；另两原Serre类仍在不同的360度测试中。完整局部谱没有把这些不同测试自动识别，也没有使三个秩零项的高阶系数分别消失。[双高行的四项](results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md)
+
+
+## 原CM整差与无变动分母的整数
+
+R1415已把 \(p\equiv5\bmod12\) 的原首数位写成一个整权 \(p+2\) Gaussian形式在原超奇异点的值，并证明同一真实参考值为单位。两行三次整差的CM值为单位乘 \(\Delta(p+1)/p^3\)，共同bad迫其被 \(p^2\) 整除；全型两梯则严格保留分裂素上的额外一个carry。仍需在无穷研究素数排除相应整除，不能用普通Gaussian族的非零q展开代替原点取值。[R1415及完整联合补篇](results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md)
+
+R1414的有理实trace已逼近同一个 \(h_i\in\mathbf Z_p\)，但除参考时的非p分母随层变化。R1416的相反wild配对消去了这些变动分母，首层原Green迹在统一固定整数放大后真正属于 \(\mathbf Z\)，bad时属于 \(p\mathbf Z\)。它的固定有限 \(\mathrm{SU}_2\) 表保留全部 \(p(p+1)\) 个邻点和 \(k^2/2-1/12\) 的实际切向权。已证无权谱、相同参考单位或所有标架的lift判据，均未证明原加权整数在无穷p不被p整除；这就是此路线还需补的命题。[R1414](results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md) · [R1416及完整frame证明](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)
