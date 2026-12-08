@@ -68,18 +68,20 @@ def run(fourth,verified_D0=None):
     # Thus 4 sin^2(angle/2) <= 2(1-sqrt(1-.022^2)) < .02201^2.
     e=F(2201,100000);v=F(22,1000)
     assert (1-e**2/2)**2<1-v*v
-    offset=F(17,625);chords=[];factors=[];details=[]
+    offset=F(17,625);chords=[];factors=[];details=[];boxes=[]
     for j in range(2):
         a=F(scale_words[1],Q) if j==0 else F(scale_words[3]*scale_words[5],Q*Q)
         lip=a*prod(1+F(t['all_knots'][-1 if j else 0][0]) for t in L.values() if isinstance(t,dict))
-        log=old['dyadic_endpoints'][j];points=[];errors=[]
+        log=old['dyadic_endpoints'][j];points=[];errors=[];endpoint=[]
         for i in (0,4):
             eo=F(log[i][1],Q)
             err=lip*offset*(eo+2*eo*eo+e+2*e*e)
             x=[(F(z[0],Q),F(z[1],Q)) for z in log[i+1:i+4]]
             y,amin,amax,amount,stretch=world(fourth,j,x);points.append(y);errors.append(stretch*err)
+            endpoint.append(dict(center_box=[[str(a),str(b)] for a,b in y],euclidean_error=str(stretch*err)))
             details.append(dict(stage=j,old_guide_error_upper=str(eo),raw_to_world_lipschitz_upper=str(lip),
                                 old_to_centered_world_position_error_upper=str(err)))
+        boxes.append(endpoint)
         lo,hi=norm([add(b,neg(a)) for a,b in zip(*points)])
         chords.append((max(F(0),lo-sum(errors)),hi+sum(errors)));factors.append((amin,amax,amount))
     D=F(old['D0_upper'])*factors[0][1]+2*factors[0][2]
@@ -87,6 +89,7 @@ def run(fourth,verified_D0=None):
     endD=F(old['terminal_diameter_lower'])*factors[1][0]-2*factors[1][2]
     dm=(chords[1][0]-chords[0][1])/2;im=(endD-D)/2
     out=dict(stage=3+int('world_controls' in fourth),D0_upper=str(D),end_diameter_lower=str(endD),
+             true_mark_centers_and_ball_errors=boxes,registered_marks=old['registered_marks'],
              chord_bounds=[[str(x) for x in c] for c in chords],delta_mat_lower=str(dm),delta_E_lower=str(im),
              headroom_to_required_macro=str(dm-3*D/10),both_proved=bool(dm>3*D/10 and im>0),endpoint_transfer=details,
              bounds_for_display=[float(x) for x in (D,endD,chords[0][1],chords[1][0],dm,im,dm-3*D/10)])

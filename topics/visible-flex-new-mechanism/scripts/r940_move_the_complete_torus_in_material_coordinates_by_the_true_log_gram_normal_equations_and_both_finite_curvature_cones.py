@@ -239,6 +239,9 @@ def price(m,x,s):
     out['actual_target_curvature_range']=[float(cur.min()),float(cur.max())]
     out['actual_target_area_mesh']=float(area[2:].mean())
     out['maximum_world_position_displacement']=float(np.linalg.norm(world[:,:,0]-m.X[:,:,0],axis=-1).max())
+    # Cardinal B-spline and time hat weights are nonnegative and sum to one,
+    # which bounds the true world displacement at every surface material.
+    out['endpoint_world_control_norms']=[float(np.max(np.linalg.norm(s*co[i],axis=-1))) for i in (0,-1)]
     masses=[signed_curvature_integral(ww) for ww in world]
     out['physical_smooth_mass_span']=float(np.ptp([v['smooth'] for v in masses]))
     out['physical_raw_negative_mass_span']=float(np.ptp([v['raw'] for v in masses]))
