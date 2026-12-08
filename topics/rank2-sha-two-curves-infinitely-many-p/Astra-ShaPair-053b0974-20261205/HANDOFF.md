@@ -30,13 +30,13 @@
 
 第60：原 finite-flat 商的差分 $\omega$ 满足 Cartier 零，Igusa 构造一个全局 $G$，有 $dG=\omega$、仅在SS点有精确 $p$ 阶主部。原度修正CM点的首位等于 $\sum_s w_s a_s^{-2}b_s^{2-p}e_s(D)^p$；对偶截面由原标记D构造，选择无关。多数单项非零不排总和抵消，尚无无界p的原总和非零。 提交 2fba3b50c072490572ecc59a9c8c2bcd672fbcfc。
 
-第61：在原算术点的真链向量上使用纯 $I_\psi^{r-1}$，经原完整系数/平滑算子比较与 $D\log$ 的权一等变，把两研究类型的 usual无限都送入同一完整 $f_d$ 的Gaussian三次差分整像。惯p全tame由乘积库与Nakayama付清，未换原分子。若两原在余有限p全失败，则每个有限jet均属于全Gaussian整子模；尚缺原余核类的无界prime support或高度矛盾。 提交 f84845d92bf845b4c4b94ae1fc44c15dd16cd248。
+第61：两study类型的 usual无限均迫同一完整原 $f_d$ 属于Gaussian三次差分整像。全球有限jet检验必须逐p仅取 $p\nmid N\alpha$ 的局部单位算子，再交成整格 $\mathcal M_H$；原不受限全Gaussian总和会无条件满，已在c1266b42更正。该整格只涉及 split $p\le H+1$、inert $p\le\sqrt{H+1}$，显式有限Newton池可算，清分母有 $\log D_H\le(3/2)H\log H+O(H)$。原两余核类的无界prime support仍未证明。 首稿f84845d92bf845b4c4b94ae1fc44c15dd16cd248，现定本c1266b42a93ce97f791c1770984931cc020652a7。
 
 ## 当前原输入与协作
 
 original正在将第59首位写成原特纤上有理primitive与SS逐项配对，非恒定/多数单项非零不当成固定点或总和非零。literature已把Pell角放进真offdiagonal Rankin–Artin变形，实际局部Bockstein仍读原四支周期；reference lift受阻不创造原周期。root在第61已给跨两study类型的完整原函数Gaussian联合三次整除；继续原有限jet余核类的无界prime support及真高度收支。多生成元的各p整分解不冒称一套全球共同preimage。
 
-第59证明及交接已在main。09:07及09:18提交#85回执评论遇GitHub secondary rate limit，正文完整保留并退避补交，不记作已发布。两次ref API内部错误后用Contents API安全登记小文本；没有force。native恢复后已literal rebase拉取第59；第60在两次nonFF后再断线，候选dc93dee021dc8385f171cea1984542603bccc558未在main。已确认文件历史为空后用小文本API登记第60、61；恢复时先处理该自有重叠提交。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
+第59–61已在main，09:07/09:18限流后的合并回执已成功补交#85/7513012794；第61全球单位条件改正另在issue补记。两次ref API内部错误后用Contents API安全登记小文本；没有force。native恢复后已literal rebase拉取第59；第60在两次nonFF后再断线，候选dc93dee021dc8385f171cea1984542603bccc558未在main。已确认文件历史为空后用小文本API登记第60、61；恢复时先处理该自有重叠提交。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
 
 ## 实际同步与规矩
 
