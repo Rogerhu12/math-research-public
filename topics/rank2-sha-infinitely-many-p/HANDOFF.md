@@ -33,3 +33,9 @@ R1444完整证明提交3118cdba8f59c70741777dc0840a6099ffda14a7，完整源7276�
 实际同步：2026-12-08 21:17:51 UTC，Actions run 48163522902 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d3317b4752ad380e39b36b7ca6f4af6e5b58d412**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 21:17:54 UTC，Actions run 48163522902 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ecd38e30b948c328f2e770cebad9436f46643846**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1445：密度一纯素偶深上的原分裂除子
+
+在真实范数一旧群证明固定非零权差，完整A5类型和四乘四陪集筛给固定p≡17 mod24进列。两长射线类素数与短p^{2m}的圈法在每个固定深度给相对密度一，原V_{p^{2m}}有≫p^{2m}/log²p个外层分裂素处精确估值18d₀，故log D≫p^{2m}/log p。原辅助因子恰c(1)=1；逐固定深度及任意有限深度组成立，仍未控制固定p全深极限的p进估值。[完整证明](results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md)。
+
+实际同步：2026-12-08 21:21:17 UTC，Actions run 48164178214 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8c6b2253d20bf8a19b143a0d5d0bca545888f86c**；相对前次已读提交，根 README 与本课题 README diff 均为空。

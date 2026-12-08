@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1445（密度一纯素偶深上的原分裂除子）**。在真实范数一旧群证明固定非零权差，完整A5类型和四乘四陪集筛给固定p≡17 mod24进列。两长射线类素数与短p^{2m}的圈法在每个固定深度给相对密度一，原V_{p^{2m}}有≫p^{2m}/log²p个外层分裂素处精确估值18d₀，故log D≫p^{2m}/log p。原辅助因子恰c(1)=1；逐固定深度及任意有限深度组成立，仍未控制固定p全深极限的p进估值。[完整证明](results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md)。
+
 - **R1444（原完整导数的固定有理双对数级数判据）**。由同一原范数一乘积构造固定有理系数Φ，证明在每个充分大惯素p，原完整导数为零当且仅当Φ(z)−p⁻²Φ(z^p)的全部系数p整；任意有限导数赋值均由纯深系数精确检出。非负系数和已证非挠壳给单位圆自然边界及非D有限性。复端非零及自然边界未替代无穷个p处整性失败的证明。[完整证明](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)。
 
 - **R1443（非零原Hecke因子的同时外层素除子）**。固定原旧扇区后，用Frei–Tinková无条件Chebotarev素数线性形式定理，在任给有限研究惯素偶深上取得N=P²q，补因子c(M)非零且单研究素数时为单位，并有任给多个外层分裂素处的精确估值18D*。逐项证明最大交换子域兼容性，原既约分母在这些活跃混合样本上超过任给固定幂；可指定选中因子的局部角度，但剩余因子保留精确补偿，未得到原完整导数非零。[完整证明](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)。
