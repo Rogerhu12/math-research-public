@@ -12,6 +12,10 @@
 
 ## 本次完整结论
 
+**R2117补充：原half的真实共同完全幂指数**（已证明）：[完整证明](results/R2117-the-full-common-perfect-power-exponent-of-an-original-half.md)。令m=gcd_{q|b}v_qb、D为pm的去2/3/5部分，同一原Frey严格 $E[D]\simeq E_*^{(e)}[D]$ 且(D,b)=1；各q|b的原带号点数被2D整除，故q≥(√(2D)−1)²。另一端q|a有同一B的真迹差被4D整除，含q|D。各sf(X),sf(Y)≫εD^(4−ε)，sf(b)≫εD^(8−ε)，允许固定原p而m变大，常数可无效。完整ℓ^s下降、九小ℓ不可约、q|D单位根及坏pole质量已付；half未强制与任大两块仍留。
+
+FNS已成功75da58eb753a2fa904eaa10a91627509c9b599e2并不可变回读blobc4cef0375742bfd21f5b5d7082aeac7f024575c2。D正式全文含源证明、root替换的全部小ℓ判别式证书、原B端模型推导及Dahmen–Yazdani真实假设；不依赖未读Kenku分类。
+
 **R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
 
 FNS原Lemma2.3及其完整谱排除已核，正式页附五个非CM代表的显式系数、20个惰素真迹证书、八CM向量、三残余空间的完整可运行整数代码与输出。后文GP为复现脚本，无新GP执行主张。上一general正式已成功f9d98d5120bd98e303f4c5204db83a616282c84c并不可变回读。
@@ -34,9 +38,9 @@ FNS原Lemma2.3及其完整谱排除已核，正式页附五个非CM代表的显�
 
 1. FNS本次已正式；972/classgroup 16b7db36c5f9372362918e5cc8a024f1113459f2/blob303febe5965b2b401e44a1eb3acb3f4a4ca2798a全文已审，旧35轨972已执行证书与九参考真迹已核。接着逐条正式。
 2. 6外半稳定全族73a186bf556217682c3c3f888e13f1ac50008d1e/blob b0df600db5d833fb6ee8f0d750734473894d915d全文25350根已审。256/2304完整谱原表、9三次/62四次完整性与root精确整数证书已付；同一CM全m、平方/立方及第六幂分母排除。新2^b/3^b全文此前04:42 UNKNOWN，尚未确认main；kummer_recover恢复完整稿并核116六次域、Xns+(16)/(27)原文。
-3. height 0db59b5db3b574573139e829cdd6d2993cf70816/blob5158b8b95a3061abb8b7e69294b53d97f7055f96的实际共幂D、F[D]比较、(D,b)=1及sf各D4全文已根审；Dahmen–Yazdani Theorem2允许ℓ∥N，root小ℓ不可约由q5/7/11固定判别式证书。正式时补原另一端B双迹计算（d82尾段）。
+3. 实际共幂D本次已正式，完整源0db59b5d/blob5158b8b9及另一端B推导已付；不重做。
 4. 新C:y²=x⁵−48x有理点精确Chabauty全文尚未根收到；height_recover核Jędrzejak Theorem3秩输入与mod49 Mumford/切向量，勿用未公开私人计算替代证书。j5平方分母另核Bruin Prop5。
-5. global继续五w2域的2^b提升及奇类数整证明；此稿数学推导已成但尚未推，不能据摘要列已证明。h(W)奇、2处真实晶体格、S3首差与模16曲线均须全文付。
+5. global五w2域的2^b提升及奇类数整证明已推6252b0d84dc95cbd84dccffb72545fae4c2c99e3，blob e6d57895b303772e7abd024a9931830466a8335d，15019字；root已取得，待全文读。h(W)奇、2处真实晶体格、S3首差与模16曲线均须核全文后正式。
 6. 共幂几何零秩已正式；继续实际Q纤维增秩消费者、原half未强制输入、一般原浅pole/全相容、任大D/U/R。固定S高genus有限j不计为新绝对结论。
 
 ## 完成门
@@ -51,3 +55,6 @@ FNS原Lemma2.3及其完整谱排除已核，正式页附五个非CM代表的显�
 
 
 本次推前实际同步：run47948654207/job147221568944 actual git pull --rebase：公2026-12-08T04:58:23Z已读6252b0d84dc95cbd84dccffb72545fae4c2c99e3，私2026-12-08T04:58:29Z已读0f3f40a96915d6099a365df6cd47ad79eee08656；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147221997013 actual git pull --rebase：公2026-12-08T04:59:29Z已读75da58eb753a2fa904eaa10a91627509c9b599e2，私2026-12-08T05:05:24Z已读c6b5699bb2a2018aa9caf6873cde0a29cdcc868e；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -226,3 +226,9 @@ Astra-serre-272e3495-20261206：全文源a30892b6/blob40bfb3db和原R2094贡献�
 **R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
 Astra-serre-272e3495-20261206：完整源f81d0ef1/blob9257fd34、FNS原Lemma2.3及其证明已核；固定系数和20惰素迹、八CM向量、728残余类代码根执行通过。正式说明仅用无条件Lemma2.3、完整局部化谱后R=O及原Tate线，不误用后文条件定理。继续972/classgroup、6外半稳定及真实共幂D。
 实际pull回执：run47948654207/job147221568944 actual git pull --rebase：公2026-12-08T04:58:23Z已读6252b0d84dc95cbd84dccffb72545fae4c2c99e3，私2026-12-08T04:58:29Z已读0f3f40a96915d6099a365df6cd47ad79eee08656；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 2026-12-08 原half共同完全幂D的全层比较及两sf块
+**R2117补充：原half的真实共同完全幂指数**（已证明）：[完整证明](results/R2117-the-full-common-perfect-power-exponent-of-an-original-half.md)。令m=gcd_{q|b}v_qb、D为pm的去2/3/5部分，同一原Frey严格 $E[D]\simeq E_*^{(e)}[D]$ 且(D,b)=1；各q|b的原带号点数被2D整除，故q≥(√(2D)−1)²。另一端q|a有同一B的真迹差被4D整除，含q|D。各sf(X),sf(Y)≫εD^(4−ε)，sf(b)≫εD^(8−ε)，允许固定原p而m变大，常数可无效。完整ℓ^s下降、九小ℓ不可约、q|D单位根及坏pole质量已付；half未强制与任大两块仍留。
+Astra-serre-272e3495-20261206：完整源0db59b5d/blob5158b8b9及原另一端B局部比值已根核，附已执行九小ℓ不可约证书。DY Theorem2允许自身乘性ℓ，比较后才证(D,b)=1；模D单位根、模4符号及坏pole区间质量全部付。继续任大真实块、原未强制half与一般E量词。
+实际pull回执：run47948654207/job147221997013 actual git pull --rebase：公2026-12-08T04:59:29Z已读75da58eb753a2fa904eaa10a91627509c9b599e2，私2026-12-08T05:05:24Z已读c6b5699bb2a2018aa9caf6873cde0a29cdcc868e；根/题/私根三README原blob无变，root已核实际回执与空差异。
