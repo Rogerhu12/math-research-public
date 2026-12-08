@@ -1,5 +1,5 @@
 {
-  "entry": "whole_meridians.py",
+  "entry": "unoffset.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -21,22 +21,14 @@
       "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
       "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
     ],
-    "physical_area.py": [
-      "scripts/r940_solve_the_real_complete_area_with_moving_physical_return_radii_and_recheck_the_whole_bour_torus_geometry.py",
-      "8182662fae849d30d02fd0f8bff61f762451d3af"
-    ],
-    "reduce_initial.py": [
-      "scripts/r940_contract_the_true_initial_diameter_of_the_equal_area_bour_family_by_an_area_projected_world_shape_program.py",
-      "395ba7b933b5ced448a99153ddf119df43973686"
-    ],
-    "whole_meridians.py": [
-      "scripts/r940_solve_all_physical_meridian_lengths_and_the_whole_area_together_on_a_single_fixed_radius_bour_return.py",
-      "ca381953d0f2befd7ff8bcbc833c742cac7c0b87"
+    "unoffset.py": [
+      "scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
+      "e9480dbeab83723985569c919f70a645b925f912"
     ]
   },
-  "subject": "From the new genuinely shared generator, restore all actual meridian circumferences and one full area by two nested shape controls, then price untouched hard traces, actual metric, shear, geometry, rolling spheres and both movement signs.",
   "previous": [
     16151213845,
     "f99ed5a5bd72e787cd8dfc82771d207406bb3b2acf9555b1b44c3536cabc32d9"
-  ]
+  ],
+  "subject": "Rebuild four unoffset equal-material-speed Bour centerlines and compare their full circular and noncircular tori across 25 phases with two independent motion witnesses."
 }
