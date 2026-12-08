@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2118：原表示的全深惯性与主理想**（已证明）：[完整证明](results/R2118-full-depth-inertia-and-principal-ideals.md)。每个实际正规化子层$P=p^h$的$\lambda_h^{12}$在$p$外未歧，并对每个$p$单位主元满足$\lambda_h^{12}((\alpha))=\alpha^{12}\bmod P$。有限平坦群的实际截断、两个Frobenius系数和单位方程给完整深度；特定CM剩余扭在全部实际层为同一扭。固定$h_K>1$的全部原最高层积满足$P_K(E)\ll D_K^{8358}$，含辅助坏约化与重根模$p$。普通虚理想$\mathfrak a^{p^r}=(\alpha)$迫$\alpha^{p^2-1}=1\bmod p^{\min(h,r+1)}$；每个固定$p$可由此排无界多个$K$的$p^2$层，另有首层剩余类障碍。局部刚性已有Studnia先例，本文完整证明后消费其全局量词；变化$K$与首层相容原输入仍留。
+
 - **R2117补充：两原接触因子的同一生成点阶**（已证明）：[完整证明](results/R2117-simultaneous-orders-on-both-original-contact-factors.md)。双平方端点任一half必有同一奇$N$，活动$U=u+v$、$V=u-v$的真实$q^{v_qS}$阶lcm满足$L_U\mid N^2+9,L_V\mid N^2-9$，且$\gcd(L_U,L_V)\mid6$、两者与原pole阶lcm的gcd均整除3。任$q\mid U$若G阶有$3\bmod4$且$>3$素因子即两half皆排；其3部分至多3。平方根定向给$u^{1/2}\pm v^{1/2}$的gcd6和同一Gaussian $N+3i$；原$p$的非零Kummer平移须在同一相容本征线。无Wieferich假设，能在任大准确$4p$活动接触并保全部所列CM/Tate标签实现失败，再接真实二类/匹配Selmer小条件；全相容原输入仍留。
 
 - **R2112补充：同一CM靶的经典秩一实数界**（已证明）：[完整证明](results/R2112-a-classical-real-rank-one-bound-for-the-actual-CM-target.md)。任实际解析rank1的$A_b:y^2=x^3+b^2$，一个真实Heegner整指数同时给$\#\Sha^{(6)}\operatorname{Reg}\ll_\epsilon R_1^2|b|^{2/3}(2R)^{7/3+\epsilon}\ll_\epsilon(2R)^{5+\epsilon}$，包含所有原惰$p>37$及$p\mid b$。GKZ/Weil向量的实际低层给$|D|\ll N\prod_{q\mid N}(1+q^{-1})$；Manin与周期共摊，$R_1=1$时幂为$11/3+\epsilon$。真Sel2维一/Sel3维二时同界给整个Sha。原小$t$支恢复$R\le p^{2/5-\delta}$（$R_1=1$为$6/11-\delta$）排除；旧全族$p^{2-\delta}$窗口、任大R/t及更高秩仍未付。
