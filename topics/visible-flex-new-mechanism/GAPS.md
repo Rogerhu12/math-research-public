@@ -54,6 +54,10 @@
 
 ## 2026-12-08 完整静球与全时运动
 
+同一冻结fine5/2048载体已取第19个真物步，独立于root第18盘。第18物的17个细化极盘接触点把有限直径窗反夹；新物在同一步长1/32通过完整有限库及重搜，d=9.28576248。两闭面价.02174439/.02022147，三曲域二次元价.12732446/.12738928/.03998819均下降。连续全管、整域离散误差与冻结g仍待证。 [五个全域价格及原件](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md)
+
+五步闭环面已在同一族上证得所有时刻 reach≥.2658、初径≤2.658、材料幅>.313656D₀、去标幅>.06754。该指定影像族的端面无法承载题设精度的共同度量。方向 (95,96) 的两端调和能量比>1.00528748254587，连续同位重注册仍需误差>2636.77033437 ppm。最短整数格能量另给任意两端映射类下>2636.584 ppm。原指定同材图的更大误差>.46121210仅属该图；更改真实空间形状要重新付这些量。 [全时法管与两宏](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md) · [两端真实调和能量](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)
+
 第18冻结物的极盘五个真实位置已严格排除原d，并将必要d窗收至[9.285656508598,9.286520124050]。新窗宽.000863615452，全reach下界仍缺。[有向回执](results/R940-an-interval-enclosure-of-the-actual-outer-pole-chords-tests-the-diameter-selected-before-curved-mesh-refinement.md)。
 
 在第18闭球上，五个真实材料位置和一对反足已严格给出 D₀≥9.285656508598、reach≤.928874652834。[区间回执](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)。另一个独立的五次样条Bour环面已严格具备全时reach≥.2658、D₀≤2.658、δmat>.313656D₀及δE>.06754，最后8,534,489个近对区间全部封闭。该同一对象的指定材料注册仍需误差>.46121210；任意重新注册及新八步物形另计。[同一环面的完整证明](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)。

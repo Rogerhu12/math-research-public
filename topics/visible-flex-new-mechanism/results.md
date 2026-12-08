@@ -174,3 +174,5 @@
 - 第18冻结物的极盘五个真实位置已严格排除原d，并将必要d窗收至[9.285656508598,9.286520124050]。新窗宽.000863615452，全reach下界仍缺。[有向回执](results/R940-an-interval-enclosure-of-the-actual-outer-pole-chords-tests-the-diameter-selected-before-curved-mesh-refinement.md)。
 
 - [环面全物理与一个正定度量的联合更新](results/R940-a-single-spatial-torus-metric-is-eliminated-jointly-with-every-physical-phase-and-both-material-coordinate-directions.md)在真实第十一步的119时相对峰.151592。独立的[单位旋量物理重建](results/R940-pointwise-metric-normalization-and-world-period-repair-use-the-nonvanishing-material-spin-torus-with-its-full-spatial-curl.md)在28步后仍有.561528相对误差和.002638球缺额。
+
+- [五个全域价格同降的第十九物，真实加密伴随及有限直径修复](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md)

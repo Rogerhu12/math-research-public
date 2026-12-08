@@ -21,7 +21,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-同一冻结fine5/2048名义肩、七Fourier＋十二orbit映射的第18物，独立于root第18盘。嵌套196329元的共同GL3残量平方4.24146→1.20996；GL4上范数2.16772→1.71918，测试价.122194→.039300。785312新足使原d=9.287865外顶焦违约.00015588；真侧面7425次定位后，联合有限d窗[9.28565651,9.28652010]。整物连续管和精确径规仍缺。 下一实际步须保全部新足、恢复原四行压力并首次计入加密物理伴随。有限元价随求解空间变化，不能把第18物与整改后的物形混账。[原始证据](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md) · [连续误差](results/R940-the-sharp-cellwise-transfer-of-a-Green-and-conjugate-flux-residual-only-requires-the-metric-anisotropy.md)
+同一冻结fine5/2048载体已取第19个真物步，独立于root第18盘。第18物的17个细化极盘接触点把有限直径窗反夹；新物在同一步长1/32通过完整有限库及重搜，d=9.28576248。两闭面价.02174439/.02022147，三曲域二次元价.12732446/.12738928/.03998819均下降。连续全管、整域离散误差与冻结g仍待证。 [五个全域价格及原件](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md) · [全局缺口](GAPS.md)
 
 ## C exact jet extension
 
