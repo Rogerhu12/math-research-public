@@ -1,4 +1,4 @@
-name: Compare the complete R607 body with the certified R524 transport
+name: Renormalize the complete R607 body on the saved closed cover
 on:
   workflow_dispatch:
   push:
@@ -41,7 +41,7 @@ jobs:
           test "$(git rev-parse HEAD:$NOTES/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs)" = 73f1cbb219d36b6f552184e65b1f90dec0d5b9a9
           test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/r518_pointwise_root_body.py)" = 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
           test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/projected_root_third.py)" = d5bca3ce7d6fd7e24ed50b1e0eb57974befd6f6b
-          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"r508_physical_material_integral/r607_whole_body_transfer.py"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="8d59dae9d1f24b8e263db075ee15a5665cd5b74e4ac2cb0a051df98d0f8e7e82"'
+          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"r508_physical_material_integral/r607_whole_body_transfer.py"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="50cb8e9dd1c8694fe0fd53f6e5102c02c1067be4fd2f2874221305efd06493c2"'
       - name: Check actual topic capacity without filling the partial clone
         uses: actions/github-script@v7
         with:
@@ -65,17 +65,17 @@ jobs:
           path: ${{ runner.temp }}/body-data/phase
       - uses: actions/download-artifact@v4
         with:
-          run-id: 48135495290
-          artifact-ids: '16202371315'
+          run-id: 48184080967
+          artifact-ids: '16228436549'
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/body-data/physical
+          path: ${{ runner.temp }}/body-data/reused
       - uses: actions/download-artifact@v4
         with:
           run-id: 48066353946
           artifact-ids: '16170227061'
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/body-data/gauss
-      - name: Price the complete body comparison
+      - name: Reuse old common faces and price the radial primitive identity
         run: |
           set -o pipefail
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
@@ -84,13 +84,14 @@ jobs:
           p=pathlib.Path(os.environ['NOTES'])/'r508_physical_material_integral/r607_incoming_body_transfer.py'
           assert hashlib.sha256(p.read_bytes()).hexdigest()=='7ccd7c742b96ada741c119c2d8f5ccaa63c0a3f907e9896fe796f582e5dd6dbd'
           PY
-          python "$NOTES/r508_physical_material_integral/r607_whole_body_transfer.py" "$RUNNER_TEMP/body-data" "$NOTES" | tee "$RUNNER_TEMP/body-data/whole-body.txt"
+          python -m py_compile "$NOTES/r508_physical_material_integral/r607_whole_body_transfer.py"
+          python "$NOTES/r508_physical_material_integral/r607_whole_body_transfer.py" "$RUNNER_TEMP/body-data" "$NOTES" | tee "$RUNNER_TEMP/body-data/renormalized-body.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-complete-body-transfer-${{ github.run_id }}
+          name: true-renormalized-body-transfer-${{ github.run_id }}
           retention-days: 7
           if-no-files-found: error
           path: |
-            ${{ runner.temp }}/body-data/full-body/*.json
-            ${{ runner.temp }}/body-data/whole-body.txt
+            ${{ runner.temp }}/body-data/renormalized-body/*.json
+            ${{ runner.temp }}/body-data/renormalized-body.txt
