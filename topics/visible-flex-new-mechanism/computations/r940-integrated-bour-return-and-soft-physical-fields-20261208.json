@@ -1,5 +1,5 @@
 {
-  "entry": "spline.py",
+  "entry": "pairs.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -116,29 +116,16 @@
     "spline.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
       "4ae5afe0478702ff5587cb45c1f0b08593678588"
+    ],
+    "pairs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
+      "cd8f4260124a4a055da10b53f00e0d34f4e76ecf"
     ]
   },
   "previous": [
-    16155220463,
-    "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
+    16161484349,
+    "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "All time slabs of a single physically interpolated torus and its complete degree-one material chart",
-  "additional_previous": [
-    [
-      16157435968,
-      "d3afb9709021e3e81b492c53198226b56c0a0b229b7c99b32f6d03ca0a01b54b"
-    ],
-    [
-      16158979437,
-      "e6cef57f4a417dfeaaddd293ceb2e38aeb2ed0dbf9b22e0f79219c55ee95e805"
-    ],
-    [
-      16159883553,
-      "7416344cebf7cfd2f07a487d82a8284f0ac88b1923d3c8fac6b92b616cf1558f"
-    ],
-    [
-      16158809421,
-      "c32105f3a2b258902d317773b2e18b8be65af391773b0bfeef8ed7976bf87322"
-    ]
-  ]
+  "subject": "Paired true material boxes on all space-time slabs, reusing the returned 65 closed spline control arrays",
+  "additional_previous": []
 }
