@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b67166bb5a01272e28afe74cfeb2bef6025a8f70",
+  "reviewed_commit": "7faa206f9b4246687a9c335054cc599bfd121da0",
   "entries": [
     {
-      "number": 1415,
-      "source": "notes/2026-12-08-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md",
-      "source_blob": "46f6ad65738de50d886259ea053f9d46c4d20614",
-      "result": "results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md",
-      "title": "原首系数的Gaussian整差、真实参考单位与超奇异CM取值",
-      "summary": "完整物理Hermite导数经原半整权协变导和精确p整CM插值，给真Gaussian二元harmonic theta的全局一次整差；原CM值的估值恰为v_p J_C(p+1)−1，原rankzero参考为单位。全部Maass修正、原旧处向量、p5mod12六对称分支及两Gaussian方向保留，普通权切线只在整体整延拓中出现。无穷多个原超奇异CM值非零仍待证明。"
+      "number": 1416,
+      "source": "notes/2026-12-08-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md",
+      "source_blob": "aea2485d3d183701ec68310e99baf5705a6855a2",
+      "result": "results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md",
+      "title": "相反wild层的无变动分母原乘积与完整SU2邻点加权整数",
+      "summary": "配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；实际加权整数在无穷p的不整除仍待证明。"
     }
   ]
 }
