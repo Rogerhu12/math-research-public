@@ -47,6 +47,7 @@ jobs:
           project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
           assert cfg['source_git_blob']=='69b530dd4b7fb691e650e9ad5ab2fee31759fe87'
           for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              assert isinstance(sha,str) and len(sha)==40,(path,type(sha).__name__)
               dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
               for delay in (0,2,5,11,23,60,120):
                   time.sleep(delay)
