@@ -1,0 +1,14 @@
+'use strict';
+function cubic(x){const a=Math.abs(x),h=Math.sign(x);if(a>=2)return[0,0,0];if(a>=1)return[(2-a)**3/6,-h*(2-a)**2/2,2-a];return [2/3-a*a+a**3/2,h*(-2*a+1.5*a*a),-2+3*a];}
+function support(t,q,s0,s1,R,Q,r){const h=(s1-s0)/(R+3),dq=Math.PI/(2*Q),x=(t-s0)/h,y=q/dq,list=[],circ=new Map();if(t<=s0||t>=s1)return list;
+ for(let i=Math.floor(y)-1;i<=Math.floor(y)+2;i++){let k=i,flip=1;if(k<0){k=-k;flip=-1;}if(k>Q){k=2*Q-k;flip=-1;}const b=cubic(y-i);if(!b.some(v=>v))continue;for(let component=0;component<3;component++){if(component===1&&(k===0||k===Q))continue;const key=3*k+component,t=circ.get(key)||[0,0,0];for(let z=0;z<3;z++)t[z]+=(component===1?flip:1)*b[z]/dq**z;circ.set(key,t);}}
+ for(let i=Math.max(2,Math.floor(x)-1);i<=Math.min(R+1,Math.floor(x)+2);i++){const [B,Bx,Bxx]=cubic(x-i),D=Bx/h,E=Bxx/(h*h),offset=(i-2)*3*(Q+1);
+ for(const [k,[a,b,c]] of circ){const comp=k%3,t=[0,0,0],v=[0,0,0],w=[0,0,0];t[comp]=a;v[comp]=b;w[comp]=c;if(comp<2){const j=1-comp,sign=comp===0?1:-1;v[j]=sign*a;w[j]=2*sign*b;w[comp]-=a;}
+ list.push({id:offset+k,jets:[t.map(x=>B*x),t.map(x=>D*x),v.map(x=>B*x/r),t.map(x=>E*x),v.map(x=>D*x/r),w.map(x=>B*x/(r*r))]});}}return list.sort((a,b)=>a.id-b.id);}
+const dot=(v,w)=>v[0]*w[0]+v[1]*w[1]+v[2]*w[2];
+function invariants(a,g,deriv=false){const [X,U,V,A,B,C]=a,e=dot(U,U),f=dot(U,V),v=dot(V,V),cr=[U[1]*V[2]-U[2]*V[1],U[2]*V[0]-U[0]*V[2],U[0]*V[1]-U[1]*V[0]],det=dot(cr,cr),N=cr.map(y=>y/Math.sqrt(det)),l=dot(A,N),m=dot(B,N),n=dot(C,N),K=(l*n-m*m)/det,H=(v*l+e*n-2*f*m)/(2*det),rad=Math.sqrt(Math.max(0,H*H-K)),val=H+(H<0?-rad:rad),curv=Math.abs(val),h=g.h,p=g.p/g.r,ee=e/h**2-1,ff=f/h,gg=v-1,gram=Math.abs((ee+gg)/2)+Math.hypot((ee-gg)/2,ff);
+ const con=[dot(U,A)/h**3-g.dhLog/h,dot(V,A)/h**2,dot(U,B)/h**2,dot(V,B)/h-p,dot(U,C)/h+p,dot(V,C)];let helper=null;
+ if(deriv){const va=A.map((z,i)=>(n*z-2*m*B[i]+l*C[i])/det),ku=(v*dot(U,va)-f*dot(V,va))/det,kv=(e*dot(V,va)-f*dot(U,va))/det,ta=[m-val*f,val*e-l],tb=[val*v-n,m-val*f],t=Math.hypot(...ta)>Math.hypot(...tb)?ta:tb,tt=Math.sqrt(t[0]**2*e+2*t[0]*t[1]*f+t[1]**2*v),u=tt>1e-14?t[0]/tt:0,w=tt>1e-14?t[1]/tt:0,wvec=U.map((z,i)=>u*z+w*V[i]),acc=A.map((z,i)=>u*u*z+2*u*w*B[i]+w*w*C[i]),au=(v*dot(U,acc)-f*dot(V,acc))/det,av=(e*dot(V,acc)-f*dot(U,acc))/det;
+ helper=([dx,du,dv,da,db,dc])=>{const de=2*dot(U,du),df=dot(V,du)+dot(U,dv),dg=2*dot(V,dv),nu=dot(N,du),nv=dot(N,dv),na=dot(N,da),nb=dot(N,db),nc=dot(N,dc);return [de/h**2,df/h,dg,(n*na-2*m*nb+l*nc-K*(v*de-2*f*df+e*dg))/det-ku*nu-kv*nv,Math.sign(val)*(u*u*na+2*u*w*nb+w*w*nc-au*nu-av*nv-2*val*(u*dot(wvec,du)+w*dot(wvec,dv))),(dot(du,A)+dot(U,da))/h**3,(dot(dv,A)+dot(V,da))/h**2,(dot(du,B)+dot(U,db))/h**2,(dot(dv,B)+dot(V,db))/h,(dot(du,C)+dot(U,dc))/h+p*0,dot(dv,C)+dot(V,dc)];};}
+ return {gram,K,H,C:curv,N,rows:[ee,ff,gg,K-g.K,curv,...con],helper};}
+module.exports={support,cubic,invariants};
