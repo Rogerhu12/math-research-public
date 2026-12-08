@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1311（一个细化的四元数权切向读取完整原 CM 周期）**。在相应精细化根的整个谱簇上构造原权切向及完整周期。两个固定有限投影、右侧对合和原归一保留，首阶周期是否在无穷素数上非零仍开。[完整证明](results/R1311-one-refined-quaternionic-weight-tangent-for-the-full-native-cm-period.md)。
+
 - **R1310（两个原测试与一个多项式 Wronskian）**。固定旧群两端的符号与两处真实零点把有向 Cauchy 首位化为有序 Wronskian。完整分母因子和原扭曲相位均保留，原值跨素数非零仍开。[完整证明](results/R1310-the-old-unit-sign-and-one-polynomial-wronskian-for-the-native-cauchy-value.md)。
 
 - **R1309（完整原立方导数的双步收缩变换）**。完整未平方的有向球面对数转化为一元解析算子。每次双步施行在端点差上额外给一个研究素数因子，逐层校正因而带确定精度收敛到原导数。第一位与有向双邻式相同，极限在无穷素数处非零仍待证。[完整证明](results/R1309-a-contracting-two-step-transfer-for-the-entire-native-cubic-derivative.md)。
