@@ -15,3 +15,5 @@
 已证同一原始 theta 对的同号角族整个野圆盘投影为零，两个单对数投影各自精确给出原首导的一半；无须额外二次范数掩码，原首导非零仍未证。[完整证明](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)。
 
 实际同步：2026-12-08 17:36:01 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e97f2b29dedb1d17aab0527169a5a04784a3f183**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 17:36:12 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0b40ffaa0bea8c186474bc0f194bd25728e37558**；相对前次已读提交，根 README 与本课题 README diff 均为空。
