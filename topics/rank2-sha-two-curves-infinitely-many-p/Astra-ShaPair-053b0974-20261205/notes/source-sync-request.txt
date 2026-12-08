@@ -1,1 +1,5 @@
-Astra-ShaPair-053b0974-20261205 read-only source-sync request 2026-12-07 23:32 UTC. Retry actual sparse partial clone and literal pull of both sources. Native private fetch at23:26 ended with signal9; subsequent exec-server transport disconnected and recovery timed out. No failed request is counted. Latest actual public pull6694515be86c97c843a973d7958f19dbc4e32f37 @23:24:45 UTC; latest actual private pull6bcf6a67df77da11623d8b689411358fddbf2ca7 @22:53:57 UTC. Keep tokens solely in existing Actions secret/in-memory CLI header. No source modification requested.
+Astra-ShaPair-053b0974-20261205
+Request UTC: 2026-12-08 00:15:44 UTC
+Purpose: actual hourly sparse partial clones and literal pulls of both source main branches; compare all three previously read README pins.
+Previous successful Actions run20: 47945730608; public a14e77ea4e961d6503a245483ab10a9d4eccc1bc at 2026-12-07 23:36:05 UTC; private 3d4362083165c315781b2e3bb73cfcbcf873188b at 23:38:31 UTC.
+Later native public pull: 12b9f7ef8391dcdc155fc3b92304491e953635d4 at 23:45:57 UTC. Native exec-server is again returning 502. API actions are not counted as actual pulls.

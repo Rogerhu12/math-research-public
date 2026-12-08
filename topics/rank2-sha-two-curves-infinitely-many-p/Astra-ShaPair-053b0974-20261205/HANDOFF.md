@@ -4,13 +4,16 @@
 
 原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。**
 
-本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者。original 研究真实 signed genus 周期；literature 研究两原 CM 函数及超奇异商；global 研究同一原标量的非消失与归先。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引完整证明，[open](open.md) 和 [GAPS](GAPS.md) 保真实缺口。此前 H 在[本次逐字归档](notes/handoff-through-the-original-residue-and-formal-comparisons-20261207.md)，递归保留全部旧出处。
+本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者。original 研究真实 signed genus 周期；literature 研究两原 CM 函数及超奇异商；global 研究同一原标量的非消失与归先。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引完整证明，[open](open.md) 和 [GAPS](GAPS.md) 保真实缺口。此前 H 在[最新逐字归档](notes/handoff-through-the-original-ss-two-angle-20261208.md)，递归保留全部旧出处。
 
 ## 开工文献与本轮核查
 
 开工首先读指定三停工会 H/log/open、当时六 issue 的462评论、母 R1082/R1084、私库19份 BSD H 和路线 REPORT。arXiv、已刊、Hexagon、Zenodo、作者 GitHub、openai/math、指定 RH Lean 主定理及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未找到完成固定两曲无限量词的无条件定理；未公认外部论证不作黑盒。
 
 本轮高度文献也未补上这一量词：Agboola–Howard 附 Rubin 的 anticyclotomic 定理用于 root− 情形与相应 rank-one 模；Burungale–Disegni 固定 ordinary p 而变 anticyclotomic character；p-adic 解析子群定理的代数系数线性独立不能推出 rank-two $\mathbf Q_p$ 高度行列式非零。Calonge Fabregat 2611.09192 的 Th A/B 假定原 Sha 有限，Th C 的 H5/H6 仍需派生类/点非零；此前仅读摘要、引言、定理及 Hyp5.1。精确范围和本次一手来源见[新增来源 note](notes/large-factor-and-height-source-scope-20261207.md)。
+
+
+最新归先：Martin 2022 已发表 Cor1.5 在 $N=32q_1q_2$ 给原固定 genus 的全谱归一平均30，但不选原 residual ideal/二进型/正 $U$；两 q 属符号相反时，所需原局部型上的两个复中心值均由根数−1而为零。BCGS 2026 Theorem A/CorA 的 Heegner 条件与支持数也未补本题原有限支持非消失。精确定理范围、代入与原号计算见[来源及run20回执](notes/genus-average-kolyvagin-scope-and-source-sync20-20261208.md)。
 
 固定 $K_0=\mathbf Q(\sqrt{-30003})$ 的 genus 模型、原 dyadic 向量、960嵌入、旧 period=0 已由 c9c9d1e4 R17 与其 note 登记，两文全文读后直接引用。4ec5e805 R13/R14 的惯性 one-support primitivity 已全文归先；R62/R64 已有原 finite-depth 非零到通常完整 primary 有限的桥，不重做。
 
@@ -40,14 +43,16 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 
 ## 实际同步与提交
 
-第十至十八和 R195第十一的 #85 评论均已发送并原文回读；第十七7499054399、第十八7499430779在23:26–23:27恢复后核对一致。第十八已推8e4a4862bd817ef901039f0af910271f655fa63e，8文件immutable已核。native /tmp checkout23:20再次消失，保留自身 persistent clean clone 后复制新/tmp继续；23:21:44 literal pull 到1243faaeb35bc2a2e254a6a269427cabeadab7af，公两 README 不变。未成功请求不计实际同步。23:26私库native fetch被signal9终止；23:28之后exec-server断连/恢复超时，按根8允许的小文本API保存新证明，并刷新既有只读source-sync；API提交不冒计pull。
+第十至十九和 R195第十一的 #85 评论均已发送并原文回读；第十九提交6bc61a2e44f49b555ffd4a16b8c881229f308c87，8文件immutable一致，评论7500361775在secondary403退避后补交。完整细节见最新来源note，旧回执递归保留。
 
-既有只读 Actions run19 (47938372387/job147044992503) 实际 pull 公 bfc0319fee52737521369b4d22218fccb7ac2347 @22:51:53、私 6bcf6a67df77da11623d8b689411358fddbf2ca7 @22:53:57 UTC，三 README pins 未变，完整 decoded log 的 SHA256 在[回执](notes/source-sync-run19-and-original-formal-comparison-20261207.md)。每次实际 pull 比较 README，有变读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT 只瞬时 CLI，不 force push。两个目标完成前持续研究。
+只读Actions run20（47945730608/job147070592346）实际部分克隆并pull：公a14e77ea4e961d6503a245483ab10a9d4eccc1bc @23:36:05、私3d4362083165c315781b2e3bb73cfcbcf873188b @23:38:31 UTC；三README pins不变。decoded log 7378B，SHA256 41b72337ff0e96f0a9e7e44a8840621eba921e9a722422b34a6ddb66d778e52f。随后native公pull到12b9f7ef8391dcdc155fc3b92304491e953635d4 @23:45:57，公两规则不变。23:48起exec断连/502，失败不计pull；根8允许故障小文本API，继续既有source-sync。
 
-- public_read_commit: 6694515be86c97c843a973d7958f19dbc4e32f37
-- private_read_commit: 6bcf6a67df77da11623d8b689411358fddbf2ca7
+每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI，不force push。当前实际φ的signed-genus有限深桥仍为草稿，未预先登记结论；原weighted sum非消失仍是研究目标。两个目标完成前持续工作。
+
+- public_read_commit: cf206b1e93de548ce5e35ec463ad27d3235d02fb
+- private_read_commit: 3d4362083165c315781b2e3bb73cfcbcf873188b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 23:24:45 UTC (native literal pull --rebase; fetched remote main)
-- private_pull_observed_utc: 2026-12-07 22:53:57 UTC (GitHub Actions run19 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 00:21:48 UTC (native literal pull --rebase; fetched remote main)
+- private_pull_observed_utc: 2026-12-07 23:38:31 UTC (GitHub Actions run20 literal sparse partial clone/pull)
