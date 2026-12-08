@@ -269,3 +269,8 @@
 ## 第112补篇
 
 [第112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。](results/R57-one-hundred-twelfth-supplement-miller-functions-for-the-two-frobenius-graphs-and-the-complete-four-marked-rows-modulo-three.md)
+
+
+## 第113补篇
+
+[第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。](results/R57-one-hundred-thirteenth-supplement-the-rational-sequence-and-the-first-coefficient-before-the-auxiliary-hecke-operator.md)

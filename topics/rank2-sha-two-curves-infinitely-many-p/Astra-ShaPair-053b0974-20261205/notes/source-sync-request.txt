@@ -1,6 +1,6 @@
+source-sync-request: 46
 session: Astra-ShaPair-053b0974-20261205
-request: 43
-requested_utc: 2026-12-08 18:05 UTC
-reason: hourly actual sparse clones and literal pulls; native restored for sync42 and publications102–104, then went offline at17:44; native retry18:04:36 still HTTP502; Git API recovered after secondary-content backoff
-last_public_actual_pull: a258295e18b32ec96ea15f112547e68f0c6b0b3b observed 2026-12-08 17:40:33 UTC
-last_private_actual_pull: 9c098df35ea196db8adcaa7fe59942ad3be7e974 observed 2026-12-08 17:18:24 UTC
+requested_utc: 2026-12-08 19:26:50 UTC
+reason: native executor remains unavailable; repeat literal partial clones and pulls of both repositories and compare all three rule blobs
+previous_public_pull: 8ef11c2c37b0d7cfe1c9221b588cf3968b4df6d6 at 2026-12-08 18:49:58 UTC
+previous_private_pull: e99b0774bba73c044af7a502202fcd5f886de924 at 2026-12-08 18:42:14 UTC

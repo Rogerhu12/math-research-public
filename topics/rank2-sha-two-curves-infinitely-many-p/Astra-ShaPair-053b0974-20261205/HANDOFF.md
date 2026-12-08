@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追同母函数的原角、真Miller及移动交数，literature追新F=√73、norm3双nonsplit母式，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108评论7527337316、109–111评论待补：API content于18:49 secondary rate-limit，已退避至19:06；109/110已原生推送，111因执行器再次离线改用根17允许的小文本API回退，更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：109–112已合并回报实际提交号，评论7528556340；108评论7527337316；更早见归档。
 
 ## 文献和来源
 
@@ -14,27 +14,19 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追同母
 
 85–90见归档：原全深角与usual长度保真实Γ；固定Q上半阿贝尔点与跨q标量；P=(-144,1980)、Q=(507,10296)是E219整MW基；若原Miller身份在正上密度q成立，则坏split研究p倒数和有限，成功split p相对Dirichlet密度1。此前件尚未证明。更早补篇逐项保存在完整旧交接和结果索引。
 
-第102：原完整Hecke两标读数在单一Gaussian椭圆线原始乘积L_q上严格保留，逐Theta交次数2q、全有效交次数O(q²)，不含half-Lang或额外网格。共同有向k、四角CH0零等价及其规范level24模单位都显式；原值比较尚缺。 提交bc277204565aeb0f1b320e9f4dbec5287048d7c3。
+第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 提交5f0c9c378453ac30097d015f201b6e6a7917a194。
 
-第103：原四个椭圆边界点给明确closed CH²(E²,1)链；其全椭圆投影范数比较严格经NS分解，四个Gaussian方向常数及全部(u,v)公式已付。原Theta特殊交的局部角仍须保留，不能从一般proper交常数推出原非消失。 提交588448f53bf1b594a595b7987c42f5c4c4bc3da7。
+第109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 提交296b50caa89c9019ee1892342dc81396011824df。
 
-第104：实际旧标记的每条primitive Gaussian椭圆纤维，非平凡二挠字符下全部非二挠移动点由Weil互反和受限Euclidean下降严格消去；保留的显式因子正是原Gaussian行斜率k+t l。16处tame leading常数和固定轴归一完整，尚未给Miller比较。 提交23e6d5be84075a98a182af9bedf550bd36dfb8ca。
+第110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 提交a98e448a9d6fe594845cfc32bd9a5a3795134f57。
 
-第105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。 提交8a424b8064313052f24452513c881380daab7a76。
+第111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。 提交901303b9cddd02631d25053a659b7d6e2b92ce08。
 
-第106：完整J(Fq)上的真实四阶字符、原标D及全部原Hecke行有精确2a谱；两Lang四度cover和包含原标的固定E⁺显式，唯一坏行的固定角校正完整保留。ζ_q给两个固定quotient及old中心Z_R−Fr Z_R；原B保留为固定4-Weil函数对真实moving norm除子的读数，Miller比较仍缺。 提交0d273fe2d7ee5356457a1e7258b17df55bb32992。
+第112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。 提交fb5938df3ec421bff95059a7ec66a551f1dd0e3d。
 
-第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。 提交3ee0620dfbd93763ce7998bbfc987e3091f4f448。
+第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。 本提交。
 
-108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 提交5f0c9c378453ac30097d015f201b6e6a7917a194。
-
-109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 提交296b50caa89c9019ee1892342dc81396011824df。
-
-110：两个真实nonsplit CM环面给F=Q(√3)的两coherent genus平均；完整dyadic与73耦合轨道精确算出原jB/12。于是w_b=χ8(qb)(1+1_{73|b})Σ_{e|(3(73q)²−b²)/2}(−292/e)、Σw=0，完整Fq×中B^64=(∏b^{3w})^64；原无限阶供给仍缺。 提交a98e448a9d6fe594845cfc32bd9a5a3795134f57。
-
-111：原ζ_*Theta在固定degree16覆盖加法面有两真Fr图与全部exceptional反对角；原颜色投影把其例外系数精确化为固定非CM E*:y²=x(x−1)(x+2)之a_q。真β基变保64/128全角，独立Cheb可令该例外为m次幂；两剩余图的原chord全式与相撞leading保留，仍缺总值非零。 提交901303b9cddd02631d25053a659b7d6e2b92ce08。
-
-112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。 本提交。
+正在并行核对另一条χ3=−1、χ73=+1射线的两个真实nonsplit环面与F=Q(√73)全部局部因子；其三点B=C12只作诊断。112的原秩二平移正则单位已证非扭，向原零点角读数的真实移动交数仍在计算。
 
 ## 正在补的实际恒等式
 
@@ -66,6 +58,8 @@ Native publication pull receipts: [notes/native-publication-109-pull-receipts-20
 
 Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
 
-- api_fallback_checked_commit: c7b3d64590c73f67d3786d986f4576d9d6347270
-- api_fallback_checked_utc: 2026-12-08 19:16:59 UTC
+- api_fallback_checked_commit: 5f23da2c44c477cdc0acd6d6c796fb5299534dda
+- api_fallback_checked_utc: 2026-12-08 19:26:51 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+source46已请求现有Actions执行两库literal partial clone与pull；请求不算完成，待读日志并登记真实read commits。19:26 native探测仍502。issue85的109–112评论退避后成功7528556340。
