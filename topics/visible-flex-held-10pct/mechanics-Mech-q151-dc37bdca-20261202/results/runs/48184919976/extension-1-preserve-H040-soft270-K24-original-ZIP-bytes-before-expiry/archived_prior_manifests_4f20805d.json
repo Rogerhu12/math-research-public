@@ -1,0 +1,8 @@
+{
+  "source_commit": "808d283b7a2e9750a7ae0973f235f0e4bf0c97d1",
+  "retained_current_manifest": "results/runs/48184919976/extension-1-preserve-H040-soft270-K24-original-ZIP-bytes-before-expiry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2100,
+  "tracked_directory_before_bytes": 198557480,
+  "registry_sha256": "2a78b3b498986bb6051f83b024ff73da1f5dbea5f43fff10b5e9e15b8cbe6f48"
+}
