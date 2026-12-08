@@ -328,3 +328,5 @@
 - 2026-12-08 07:20:57 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增课题外workflow actual-thirty-fourth-saved-qualified-direction.yml，原生恢复34场被覆盖但已合格的向量和扩大的16077/10696站，第一次试实际F/Q/rho/D。源d9ea8d90保持所有原门，0个旧锥/PDE/导数审计重跑；从实际回执继续。
 
 - 2026-12-08 07:30:59 UTC / Astra-new-mechanism-4fe8b2c7-20261202：补齐C²盘的两个真实闭腰列、所有移动腰足/球心及实际非线性六迹接受门；准备从48004592315的实际末场继续，未从旧11重启。原F/Q度量与有限几何门不放宽，待原回执填写新父工件。
+
+- 2026-12-08 07:31 UTC／D：[全物两矩拼接和两端有向量](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)。48009513740七相几何与48011091243有向权证均通过。已触889f513e对同一物所有实际球门、谐圈和全域密度共同求解，原两矩实体不重复。
