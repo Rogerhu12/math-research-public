@@ -134,3 +134,8 @@
 ## 第85补篇
 
 [第85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。](results/R57-eighty-fifth-supplement-the-two-gaussian-places-over-an-exceptional-split-prime-and-the-complete-four-colour-product.md)
+
+
+## 第86补篇
+
+[第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。](results/R57-eighty-sixth-supplement-an-exceptional-period-lift-and-the-usual-elliptic-classes-of-the-original-cm-points.md)

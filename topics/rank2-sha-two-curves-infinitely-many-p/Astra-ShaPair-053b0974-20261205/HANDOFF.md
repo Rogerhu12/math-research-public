@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–85待合并登记。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–86待合并登记。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
 
 ## 文献核查与已读来源
 
@@ -30,9 +30,11 @@ Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost�
 84：例外q的真gradient/cycle在Jacobian identity torus读取完整原角−j_q(B_q)，尚不自行给E扭点商。提交ba0089ed4b14c1f398e52b91491f393e55c8687b。
 85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。 本提交。
 
+86：第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。 本提交。
+
 ## 当前推进与完整缺口
 
-root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original在真实Poincaré扩张中识别generic q的中央配对，须保留原Γ/通常长度余因子。literature的例外period lift、非自由isotypic模、原CM class通常降回已成完整草稿，root尚核good-to-Iwahori接口；未登记前不当结论。split长短Gaussian轴新稿另行核验。
+root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original在真实Poincaré扩张中识别generic q的中央配对，须保留原Γ/通常长度余因子。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
 
 真正缺口仍是两原指定值至少一个对无穷多个研究p非零。可选的MW行列式、参考分母、非零Schwartz函数或移动AS点均不能替代它。第二目标须固定同一d，不能只在每p任选一条。
 

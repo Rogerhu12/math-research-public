@@ -81,3 +81,8 @@
 ## 两个Gaussian地方与原四colour全深值
 
 第85把同一split q的两个不同K地方保留到真实Euler系统修正及所有face二阶矩；单类在原MW平面、empty类为零使交叉Euler项仍正确消失。例外全深处 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，t是完整通常Sha长度；同q双倍精度再降回给(j_q B_q)=(Γ_pΔ_q)。惯性study generic z≠±1时用实际ratio域的Ind系数群环、共同core和usual Selmer商给平方值的全长整除。两个结果都保留真实Γ或Sha余因子；可选Δ_q单位不等于原角非零。例外残值−1但不满更深Frobenius同余时，只能在已满足的较浅精度用例外式。
+
+
+## 原例外角确为通常椭圆类的有限读取
+
+第86在同一原exceptional ray取π=−1+p^a u、u及Tr u均unit，令m=p^a。旧gradient在m²深度为monodromy radical，以z=(Fr_q+q)y给canonical lift；全Galois CH代数使mz=0，period是(q−1)ξ/m。实际模块可含两种长度，不作重复根处multiplicity-one。96单取向CM flags（137保原192 transports）与degree correction给真实全局usual类，polarized读取等unit×原unsquared角。再用两个fresh弱素数的constructive图序列、全球Tate配对和已刊p-parity，任何order p^b非零角使完整usual主部指数≤p^(a−b)。该篇已付从identity torus到原usual类的接口；剩余仍是至少一个原角对无穷研究p非零，不是任意局部Schwartz/移动标点非零。
