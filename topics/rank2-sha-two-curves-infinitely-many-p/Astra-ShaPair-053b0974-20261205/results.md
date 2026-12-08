@@ -25,3 +25,9 @@
 第65：同3312实际idele标上，原Pell角分别是两真乘法投影的 $10368$、$52992$ 倍，导4的六dyadic标及旧单位三重商已计。固定短ray同时给两角unit且不预选study分裂型；仍需把乘法读数接到第64的原椭圆Kummer因子。
 
 [完整证明](results/R57-sixty-fifth-supplement-the-two-pell-units-on-the-actual-3312-original-class-labels.md)。
+
+## R57.66
+
+第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。
+
+[完整证明](results/R57-sixty-sixth-supplement-the-angular-cup-on-each-cm-class-and-the-vanishing-of-usual-unit-symbols.md)。

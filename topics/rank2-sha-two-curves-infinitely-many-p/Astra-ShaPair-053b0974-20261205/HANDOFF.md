@@ -28,7 +28,9 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 第64：在 $\mathbf Q(\sqrt{-3})$ 的真73/137环类标上得无常数四角平方 $(P_A P_B)^2=(\Lambda R)^2$，两原函数可同用3312标。所有局部因子、原full-$H^1$循环模相等与usual条件已付；Pell短ray可只用 $p\parallel q+1$ 首位，深度 $2b-1\to b$。未产生非零原因子。 提交 dfaa86e8ef93d89e5cfd83bea748af37b964cbcd。
 
-第65：同3312实际idele标上，原Pell角分别是两真乘法投影的 $10368$、$52992$ 倍，导4的六dyadic标及旧单位三重商已计。固定短ray同时给两角unit且不预选study分裂型；仍需把乘法读数接到第64的原椭圆Kummer因子。 本提交。
+第65：同3312实际idele标上，原Pell角分别是两真乘法投影的 $10368$、$52992$ 倍，导4的六dyadic标及旧单位三重商已计。固定短ray同时给两角unit且不预选study分裂型；仍需把乘法读数接到第64的原椭圆Kummer因子。 提交 79312ba1a93057ee279258b91201ccad45130b80。
+
+第66：固定3312实际逐点 Pell×Heegner cup对同一无穷研究p给两原rational twists的真 $H^2(E_d[p](1))$ 非零，固定代数数高度已付。两乘法数组均均值零，故其原椭圆Fourier输入贡献严格零；另证通常类与固定S-unit的全深cup为零（可变p未分歧扩域亦然）。它不提供原usual H1非零。 本提交。
 
 ## 当前原输入与精确缺口
 
@@ -36,13 +38,13 @@ root追第62增量商中原两类的无界prime support及真正高度收支，�
 
 ## 实际同步和规矩
 
-当前native literal pull/rebase：dfaa86e8ef93d89e5cfd83bea748af37b964cbcd @2026-12-08 10:43:01 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
+当前native literal pull/rebase：79312ba1a93057ee279258b91201ccad45130b80 @2026-12-08 10:43:23 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
 
 source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。下一私库actual pull最迟11:15前核收。
 
 H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: dfaa86e8ef93d89e5cfd83bea748af37b964cbcd
-- public_pull_observed_utc: 2026-12-08 10:43:01 UTC
+- public_read_commit: 79312ba1a93057ee279258b91201ccad45130b80
+- public_pull_observed_utc: 2026-12-08 10:43:23 UTC
 - private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
 - private_pull_observed_utc: 2026-12-08 10:15:38 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
