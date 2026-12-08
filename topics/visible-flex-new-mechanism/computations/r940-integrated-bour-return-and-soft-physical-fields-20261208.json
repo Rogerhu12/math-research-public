@@ -1,18 +1,14 @@
 {
-  "entry": "confine.py",
+  "entry": "free_spine.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
       "c22b34df8cacfe335de954920107c309725ff164"
     ],
-    "ellipse.py": [
-      "scripts/r940_build_physical_asymmetric_rounded_ellipse_returns_around_the_complete_bour_contact_with_both_endpoint_shapes_free.py",
-      "d91c1d34d5dfef628d9947444bf1a90978fbbb1d"
-    ],
-    "confine.py": [
-      "scripts/r940_confine_the_whole_physical_sections_to_the_directional_normal_voronoi_cells_of_the_moving_torus_spine.py",
-      "97fa3695ed9c88cbc68dfa1ad11546f48fd9a325"
+    "free_spine.py": [
+      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
+      "16d31a17932df2737534fdad5bcd174b442d17af"
     ]
   },
-  "subject": "Reject every failed arclength inversion before further scientific interpretation; use uniform bisection on the actual unwrapped arc integral."
+  "subject": "Genuine two-ended physical design: vary f,z,g, contact radius, sign and two pitches; screen all physical metrics and reconstruct the whole retained soft and hard surface on the shortlisted ribbons."
 }
