@@ -6,6 +6,10 @@
 
 ## 当前原对象上的反向门
 
+**R2118补充：首逃层与原投影分点域的单位**（已证明）：[完整证明](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)。任原p>37的最大Cartan层h，原projective域F上有满的二维非对角类V，恰在$v_p(-v_qJ)=h$的浅pole有非零惯性。每个系数由真实Tate线固定$B_q=-A_qv/\bar v$，惰pole为$\epsilon_qd_qA_q$；全部pole满足同一V-unit迹和及完整虚S-unit/类群延拓判据。p处二扭好SS时该处真整格类为零；空浅集迫$\operatorname{Cl}(\mathcal O_F[1/p])/p$有V商，单惰浅pole迫V-unit全为p次。p1mod12时给定原二挠号即可有效枚全部K及F/V；同一合成域的unit非零集对全部候选同时排，条件比例$(1-1/p)^m$且与全部指定ordinary一维行独立。任多深pole不限；实际全零/相消行或兼容类群仍留，选素存在不冒充原输入必有。
+
+新的单位行使用原表示的真Tate标记，普通对角行通过不保证这些行通过。所有实际浅pole的行仍可能全零或相消；p处非二扭好情形保留真实局部项。共同Chebotarev构造只验证可同时检测的pole配置，未将这些素强加给原曲线；全相容配置继续开放。
+
 **R2119补充：原倍深字符检测指定Mordell曲线**（已证明）：[完整证明](results/R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md)。实际$K=M=\mathbf Q(\sqrt{-3})$、非整J及原首p>37，定向三次比较b、$c=b/J$；真实$\nu_p$给唯一H/M，度1或p，恰在$p\parallel-v_qJ$的原pole分歧。全pole为$p^2$深则$\operatorname{rank}_{\mathbf Q}A_c>0$；否则同一$A_c$在H/M增秩至少$2(p-1)$。所有浅pole上$A_c$加性或好纤维无p挠时，原$\operatorname{Sel}_p(A_c/\mathbf Q)\ne0$，$3\nmid-v_qJ$是充分门。真实full level$3p^2$的CM型及首槽负角付全$v_3(p+1)$、无分母/接触导子上界。matched支给$x^3+y^3=(uv(u\pm v))^2z^3$正秩，几何generic rank0完整证明；另一个twist的显点不能代用。指定靶rank0/Selmer0可排对应输入，一般原靶任大秩及整J/其他K仍留。
 
 新条件作用在同一$b/J$扭曲；matched族的generic rank0仅排自动截面，不排有理特化跳秩。必须继续证明该实际靶的反向零秩/Selmer消失，或用别的原始输入覆盖其任大秩；不能以另一三次扭的可见点填本侧。

@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 原首逃层的实际非对角全局行
+
+**R2118补充：首逃层与原投影分点域的单位**（已证明）：[完整证明](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)。任原p>37的最大Cartan层h，原projective域F上有满的二维非对角类V，恰在$v_p(-v_qJ)=h$的浅pole有非零惯性。每个系数由真实Tate线固定$B_q=-A_qv/\bar v$，惰pole为$\epsilon_qd_qA_q$；全部pole满足同一V-unit迹和及完整虚S-unit/类群延拓判据。p处二扭好SS时该处真整格类为零；空浅集迫$\operatorname{Cl}(\mathcal O_F[1/p])/p$有V商，单惰浅pole迫V-unit全为p次。p1mod12时给定原二挠号即可有效枚全部K及F/V；同一合成域的unit非零集对全部候选同时排，条件比例$(1-1/p)^m$且与全部指定ordinary一维行独立。任多深pole不限；实际全零/相消行或兼容类群仍留，选素存在不冒充原输入必有。
+
+全文证明p处整格同框、唯一V-unit重数、全部虚S-unit延拓及真实Bq相位；不是只记录范数存在性。全K同时枚举只在p1mod12、给定原二号下进行，m重复表示先删。单位检测与ordinary行不等价，但所有新行同时通过仍不排；旧R1714/R1766空浅结论不重算。
+
 ## 同一原倍深字符的指定三次靶
 
 **R2119补充：原倍深字符检测指定Mordell曲线**（已证明）：[完整证明](results/R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md)。实际$K=M=\mathbf Q(\sqrt{-3})$、非整J及原首p>37，定向三次比较b、$c=b/J$；真实$\nu_p$给唯一H/M，度1或p，恰在$p\parallel-v_qJ$的原pole分歧。全pole为$p^2$深则$\operatorname{rank}_{\mathbf Q}A_c>0$；否则同一$A_c$在H/M增秩至少$2(p-1)$。所有浅pole上$A_c$加性或好纤维无p挠时，原$\operatorname{Sel}_p(A_c/\mathbf Q)\ne0$，$3\nmid-v_qJ$是充分门。真实full level$3p^2$的CM型及首槽负角付全$v_3(p+1)$、无分母/接触导子上界。matched支给$x^3+y^3=(uv(u\pm v))^2z^3$正秩，几何generic rank0完整证明；另一个twist的显点不能代用。指定靶rank0/Selmer0可排对应输入，一般原靶任大秩及整J/其他K仍留。
