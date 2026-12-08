@@ -8,6 +8,13 @@
 
 ## 新增结论
 
+- [两个真开平领Cartesian盘的完整C²构造空间及固定坐标充要式](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md)
+- [超二次残量给整球一致坐标误与所有面积矩的有界误差](results/R940-a-certified-plane-residual-above-exponent-two-controls-everywhere-the-smooth-sphere-registration-and-all-of-its-area-moments.md)
+- [同一材料坐标中第26→27个实物的两项独立面积矩降量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
+- [两实盘物理Beltrami场、完整26步盘多项式及真长边](notes/2026-12-08-the-complete-26-step-sphere-has-a-bounded-sampled-two-disk-field-and-a-long-soft-material-edge.md)
+- [紧支两软盘的全平面收缩与整球物理面积矩误差](results/R940-the-new-smooth-two-disk-register-admits-a-full-plane-contraction-and-a-certified-physical-area-moment-error-budget.md)
+- [真平柱整带上的光滑亚纯种子、两盘支持及初次真实校正](results/R940-a-global-meromorphic-seed-exact-on-the-whole-waist-confines-the-conformal-correction-to-two-known-Euclidean-disks.md)
+
 - [一个实际整球双压力新步与完整有限焦检查](notes/2026-12-08-one-actual-whole-sphere-pressure-step-passes-the-complete-finite-focal-check.md)。原47953468821两J约3.2%共降；更大步因1反面拒，全部原门保持。新三网从真实末父续，不重旧PDE。
 - [真实有限硬形偏移保持仿射软补偿的凸焦约束](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)。用实际b=H(k1)−H(k0)，全部锥/信赖界含b；外回溯重算硬形，不能把αb当精确硬片。
 
