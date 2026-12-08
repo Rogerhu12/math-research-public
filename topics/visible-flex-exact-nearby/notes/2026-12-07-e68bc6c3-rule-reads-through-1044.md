@@ -65,3 +65,26 @@ The following three further pulls also left both rules unchanged; root read all 
 The latter measured the complete topic at18:55:28.108555:199969721 bytes,18198files,30279 remaining, tree d6f3f68211e4b770027c371d19eac4a0f7a04e63. These are actual pre-metadata values.
 
 At19:02 root read the completed CAS-recovery job147727230371/run47969585632: actual pull18:59:45.214287Z at dd66ed9d3ba9f28cb1ff6796f7ae82bd9ee01dcf, both README blobs unchanged. The18:59:21 archive-index write had encountered remote608c45c5ee73cbb7453ad6e007c4c643ced4769d instead of expected2c6e41d3abc55b91fc4ba84fc1f1a3c98528f98e. An immediate native pull at18:59:27 again returned unavailable environment; the continuing actual CI pull preceded the retry. At18:59:47.198386 the topic was again199969721 bytes/18198 files/tree d6f3f68211e4b770027c371d19eac4a0f7a04e63,30279 remaining.
+
+## Actual rule reads through19:28 UTC
+
+Root personally read each complete job receipt here; the agents' preceding reads are also identified. Every actual pull checked the unchanged root/topic blobs b9484a599d60e395cafa7258690df32bca330fc2 and7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Reading old scientific logs is not a new pull.
+
+| UTC on2026-12-08 | Full HEAD | Run/job and readers |
+|---|---|---|
+|19:03:44.667993|6fc42c5a939e121393eef47f1711b7b70c44d770|47969585632/147729995031; root|
+|19:05:00.223630629|a5f17d92ba4370cf2ccaad56e6278eda8a993702|48137797487/147730897509; matching and root; three angular slots|
+|19:09:42.888228|e0127a57b21d2b4af97ad1f598421b73f089aa36|47969585632/147734181633; root|
+|19:15:36.630156|7e9e9c61034ec3f5308749ae3af081d223344ed7|47969585632/147738399871; root|
+|19:23:24.383552|857521eb77838a7b11935ed143ca54e4ee5853e3|47969585632/147743874961; matching and root|
+|19:24:07.921322|e1e8c1d7805df1a2f16b484bbe5b334b172df8b0|47969585632/147744387941; matching and root; CAS recovery|
+|19:24:51.603655074|2ca4366eca9f8fe87c7eb38bda2f1510d616bed0|48141718037/147744862500; matching and root; eight new adjoints|
+|19:25:20.664513|c8ba5934670cacff28578ea882c4eea2e26bd683|47969585632/147745238809; amplitude and root|
+|19:26:38.797029|5f23da2c44c477cdc0acd6d6c796fb5299534dda|47969585632/147746127946; global and root|
+|19:28:10.008418|e678d413c4b396fcb76f226c93e36b54b1f04dac|47969585632/147747167006; root|
+
+After the19:23 pull the first observation source hit CAS (expected main prefix b7af680b, remote3f3fb2d4). Matching immediately attempted native git pull --no-stat --rebase; no execution environment was available. The19:24:07 real CI pull and rule reads preceded successful source d6828ff048269099db86823e0de3d185334c3b26. No force push was used. Root's further native pull before reviewing the19:28 job also found the selected environment unavailable.
+
+Complete topic capacities:19:03:47.485564,199993391B/18200files/tree f6e83b5c894810b79566e1161906591ed1dbec69;19:09:45.247041,199979132B/18202/tree5bbc68ee6100e95a0c92305dc491686ca4a577cb;19:15:38.388743,199989936B/18203/tree b7896cbc6031da2d59667855248977264eba1b8e. After seven verbatim-science administrative recoveries,19:23:27.394118 and19:24:09.603631 both measured199910847B/18203/tree c77cb2dc45c338b550c8765797e9662e204b03df. At19:25:22.730431:199923217B/18205/tree24719722fb21d4c9e81ffd2e298eae53ee77b5f0;19:26:40.837251:199939764B/18207/tree13fc49492480970d8ac64e8f3e5bc860fb91e4f2. Latest19:28:12.415369:199963522B/18210/tree d58e29c356e954dc2840deab8aa014ec132ab49e,36478 remaining before metadata.
+
+The temporary root execution runtime was reset at19:31. All six current navigation files were fetched again and matched their preceding Git blobs. No external write from the interrupted preparation occurred; the scientific commits and all nineteen current administrative recoveries remain intact. Native failure did not stop the mathematical work or the verified CI pulls.
