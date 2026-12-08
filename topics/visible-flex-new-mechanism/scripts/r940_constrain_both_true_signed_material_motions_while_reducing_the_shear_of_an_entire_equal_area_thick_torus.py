@@ -16,13 +16,28 @@ def positions(obj,z,area):
     s=np.sqrt(area/obj.area)
     return s*R.Y,s*J.swapaxes(-1,-2)@R.Ty
 
+def quat(q):
+    w,x,y,z=q
+    return np.array([[w*w+x*x-y*y-z*z,2*(x*y-w*z),2*(x*z+w*y)],
+                     [2*(x*y+w*z),w*w-x*x+y*y-z*z,2*(y*z-w*x)],
+                     [2*(x*z-w*y),2*(y*z+w*x),w*w-x*x-y*y+z*z]])
+
 def witness(X,Y,w,sign):
+    # log-trace-exp upper bounds the rigid correlation, giving a smooth lower bound even at a multiple optimal rotation.
     w=np.maximum(0.,w);w=w/w.sum()
-    a=w@X;b=w@Y;u,_,vh=np.linalg.svd((X-a).T@(w[:,None]*(Y-b)))
-    rot=(u*np.array([1.,1.,sign*np.sign(np.linalg.det(u@vh))]))@vh
-    e=Y-b-(X-a)@rot
-    r=np.sqrt(np.sum(w*(e*e).sum(1)))
-    return r/diam,w[:,None]*e/(diam*r)
+    A=X-w@X;A=A.copy();A[:,0]*=sign;B=Y-w@Y
+    cov=A.T@(w[:,None]*B);eye=np.eye(4)
+    K=np.zeros((4,4))
+    for i in range(4):K[i,i]=np.sum(quat(eye[i])*cov)
+    for i in range(4):
+        for j in range(i):
+            K[i,j]=K[j,i]=.5*(np.sum(quat(eye[i]+eye[j])*cov)-K[i,i]-K[j,j])
+    eig,U=np.linalg.eigh(K);beta=1600.
+    prob=np.exp(beta*(eig-eig[-1]));tot=prob.sum();prob/=tot
+    corr=eig[-1]+np.log(tot)/beta
+    rot=sum(prob[i]*quat(U[:,i]) for i in range(4))
+    r=np.sqrt(np.sum(w*(np.sum(A*A,axis=1)+np.sum(B*B,axis=1)))-2*corr)
+    return r/diam,w[:,None]*(B-A@rot)/(diam*r)
 
 class ActiveMotion:
     def __init__(self,first,last,z,q):
@@ -77,6 +92,7 @@ def main():
     for e in (1e-6,2e-7):
         fd=(motion.eval(q+e*direction)[0]-motion.eval(q-e*direction)[0])/(2*e)
         tests.append(float(max(abs(fd-J@direction))))
+    print("motion smooth envelope values and branch derivatives",v,J@direction,fd,tests,flush=True)
     if min(tests)>1e-6:raise ArithmeticError('true endpoint signed-motion derivative '+str(tests))
     baseline=prices(world,C,q,37,43,33);history=[];retained=q.copy()
     for stage in range(2):
