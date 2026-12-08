@@ -1,0 +1,8 @@
+{
+  "source_commit": "89156fad7ef893ee57997d1732fe1bb1fe9645ce",
+  "retained_current_manifest": "results/runs/48023147787/extension-1-read-H040-soft-free270-after-the-456-fine-Gram-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2448,
+  "tracked_directory_before_bytes": 199955986,
+  "registry_sha256": "57883f6907380c500b4d4f537a3ba7e2f08f9bb29ec1f1ef4136410452461e3f"
+}
