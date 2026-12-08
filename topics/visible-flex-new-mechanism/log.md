@@ -227,3 +227,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 16:28 UTC — Astra-new-mechanism-4fe8b2c7-20261202：旧JSON词法维护48096022657在git子进程超时，只留started回执，未冒称瘦身成功。改用完整tree元数据计尺寸及不带-l的ls-tree，避免部分克隆为查尺寸拉全题blob；写入仍终端pull/rebase/push，全部参数原token和历史保留，无科学回放。
 
 2026-12-08 16:30 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新度量重价宿主的pip标量含冒号空格，改YAML字面块（此前0科学job）；只完成有限新价，新增局部Cauchy疑点未付前不长拟合。目录维护树尺寸已秒级读到，遇一旧请求本来非完整JSON；原字节不改、记录后继续其余合法定义，无科学回放，200MB门保留。
+
+- 2026-12-08 / Astra-new-mechanism-4fe8b2c7-20261202：仅去掉367份11月JSON请求的词法空白，全部参数原样、旧字节见63938800f57e9d601aa6b15af7a5a899eff6d305；按根§15移出1份可重算结果，总计回收1535830B；维护run 48106871266，未重放旧科学任务，继续全域共同度量与法管。

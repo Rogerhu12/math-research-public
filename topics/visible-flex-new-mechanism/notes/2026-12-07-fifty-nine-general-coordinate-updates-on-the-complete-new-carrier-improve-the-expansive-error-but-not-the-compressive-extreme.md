@@ -39,6 +39,6 @@
 
 工件 **16070184255**，**124113260 B**，SHA256 `9ab96726c70f67b2b995cec494ba5cb8311a59969a8d10da9014acfb44673146`；[原生工件](https://github.com/Rogerhu12/math-research-public/actions/runs/47846138434/artifacts/16070184255)。
 
-`complete-actual-two-dimensional-coordinate-jets-on-the-new-carrier.npz` 存原始Y六迹、归一化q六迹、原实际F六迹、hard mask、面表、源坐标变换、完整面积权重及原轨道／系数／周期。`latest-actual-two-dimensional-coordinate-field-on-the-new-carrier.npz` 存全部当前参数和实际工作坐标六迹；历史文件保存完整接受及拒绝过程。[机器结果](../computations/20261207-fifty-nine-general-coordinate-updates-on-the-new-complete-carrier-result.json)同时记录双端谱，下一步从这些真实字段恢复，不重复59步。
+`complete-actual-two-dimensional-coordinate-jets-on-the-new-carrier.npz` 存原始Y六迹、归一化q六迹、原实际F六迹、hard mask、面表、源坐标变换、完整面积权重及原轨道／系数／周期。`latest-actual-two-dimensional-coordinate-field-on-the-new-carrier.npz` 存全部当前参数和实际工作坐标六迹；历史文件保存完整接受及拒绝过程。完整机器结果按根规矩15移出当前树；原字节在 63938800f57e9d601aa6b15af7a5a899eff6d305 的 computations/20261207-fifty-nine-general-coordinate-updates-on-the-new-complete-carrier-result.json，以及上列同一SHA256原生工件内。全部源、配置和真实参数均保留；下一步从这些真实字段恢复，不重复59步。
 
 完整闭族、固定g、全时厚度与同末两种宏幅的共同验收仍未完成。

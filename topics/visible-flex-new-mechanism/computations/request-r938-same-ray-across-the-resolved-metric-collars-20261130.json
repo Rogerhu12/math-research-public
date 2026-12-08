@@ -1,18 +1,1 @@
-{
-  "source_sha256": {
-    "topics/visible-flex-new-mechanism/scripts/r938_registered_darboux_shooting_and_true_enneper_frames.py": "32776f350de1da536aaf60bbb160b9f7d549b66fe25818b9150dcd7fa36b0bf3",
-    "topics/visible-flex-new-mechanism/scripts/r936_geometric_turn_and_registered_Enneper_shoulder.py": "58855b470d3e3859fc50bea95d355db8878961c262013fe55a2f79c413e69dfd",
-    "topics/visible-flex-new-mechanism/scripts/r938_refine_real_positive_darboux_ray_and_relative_pose.py": "fb34bb87014f32baecc1f8dbcb8f86e0bdd2174cbd83779d22a66e6f880a7e39",
-    "topics/visible-flex-new-mechanism/scripts/r938_same_control_ray_across_resolved_metric_collars.py": "d558ed3b50efa6117ad7e046dbd3ef7a9fe204a035fdb931621913fa7daf2ad9",
-    ".github/workflows/visible-r938-same-ray-across-the-resolved-metric-collars-20261130.yml": "76e491136dc3acdf6b2aaccb3de09f61b4df106bb794df28c1425ac20b0a3c1a"
-  },
-  "material": "R924",
-  "parent_run": 46333225643,
-  "parent_artifact": 15338149844,
-  "parent_sha256": "8746867d3b329217352d73ebb0d5983fd0039f1a29cbdc6967302938ed1c3a03",
-  "angular_mark": "pi/2",
-  "compare_all_three_actual_32_coordinates": true,
-  "independent": "DOP853 on all true structural changes, all detected K sign changes, and their logarithmic smoothing neighborhoods",
-  "integration": "Original CF4; CF4 with extended precision coefficients and independent material splits at both 1/2048 hard-collar transitions; retain only improvement of an independently integrated signed endpoint.",
-  "whole_surface": false
-}
+{"source_sha256":{"topics/visible-flex-new-mechanism/scripts/r938_registered_darboux_shooting_and_true_enneper_frames.py":"32776f350de1da536aaf60bbb160b9f7d549b66fe25818b9150dcd7fa36b0bf3","topics/visible-flex-new-mechanism/scripts/r936_geometric_turn_and_registered_Enneper_shoulder.py":"58855b470d3e3859fc50bea95d355db8878961c262013fe55a2f79c413e69dfd","topics/visible-flex-new-mechanism/scripts/r938_refine_real_positive_darboux_ray_and_relative_pose.py":"fb34bb87014f32baecc1f8dbcb8f86e0bdd2174cbd83779d22a66e6f880a7e39","topics/visible-flex-new-mechanism/scripts/r938_same_control_ray_across_resolved_metric_collars.py":"d558ed3b50efa6117ad7e046dbd3ef7a9fe204a035fdb931621913fa7daf2ad9",".github/workflows/visible-r938-same-ray-across-the-resolved-metric-collars-20261130.yml":"76e491136dc3acdf6b2aaccb3de09f61b4df106bb794df28c1425ac20b0a3c1a"},"material":"R924","parent_run":46333225643,"parent_artifact":15338149844,"parent_sha256":"8746867d3b329217352d73ebb0d5983fd0039f1a29cbdc6967302938ed1c3a03","angular_mark":"pi/2","compare_all_three_actual_32_coordinates":true,"independent":"DOP853 on all true structural changes, all detected K sign changes, and their logarithmic smoothing neighborhoods","integration":"Original CF4; CF4 with extended precision coefficients and independent material splits at both 1/2048 hard-collar transitions; retain only improvement of an independently integrated signed endpoint.","whole_surface":false}
