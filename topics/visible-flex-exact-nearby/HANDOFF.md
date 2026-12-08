@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 08:20 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-08 08:25 UTC。未完成，持续闭题。**
 [07:39完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/da7b093bbc36150283428fea49adb58696ba1774/topics/visible-flex-exact-nearby/HANDOFF.md)保存全部旧输入、结论、范围与勘误；已登记科学不重做。私QUEUE179150e进行中。
 
 ## 目标、规则及实际同步
@@ -9,7 +9,7 @@
 
 每结论即推；拒推即时真pull --rebase并查双README再循环，至少每小时真pull。native失效依根规则用小文本API、CI/V8继续，失败不记成功。H<10000B、题≤200000000B、单Markdown<100KB；只留源/参数/hash/必要短收据。已读根/题blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-最新root真pull08:15:27.955921Z，run47986743212/job147311189503读ca5bbae8033e65706828ad096e9d8491060d0f4f，两README同；先前08:11:03.692212Z同run/job147308901070读943b895ac100aea7c3dedd11a81b37ed80897f96同。root08:10原生重试仍环境不可用；global08:14CAS后立刻原生实试及上述08:15真pull，已读日志。其余读号见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+最新root真pull08:22:14.414558Z，run47986743212/job147314755614读3743f2b5e9297adf1d54519a1aa5622858bf16cd，两README同。08:21台账CAS即时native pull仍环境不可用，真CI pull后读日志再推。前08:15:27读ca5bbae8、08:11:03读943b895a；全部HEAD/时刻/读规及agent记录见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)cfe30837。
 
 08:15:30.193694Z容量tree1791c5299c02684dbb4a15d3945b8e486887cb0f：199723924B/17894files，余276076B；其后R605约21KB。08:11余仅60074B，按8964451f[恢复索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)普通归档三份旧无shards step5manifest226882B（52eb6527/de269117/7c2472d1）。943b895a可逐字恢复；所有原输入、源、当前threefold bank全保，勿物化全题blob。
 
@@ -55,7 +55,7 @@ R596真实582盒、4119零端泡、1127g″全Schur4e8f01d2；泡coercivity>.099
 0cf3b96b源特异双端resolvent保所有物理端口/径inhomogeneity；真近点y全355有L*⁻¹F(v*)=y+L*⁻¹(F(vapp)+Rback)，勿先截y高再放大低误。原fb j≥47 H1*<1.545640e−14、完整P6源SHA27af9a34c596052ca0e76d604b28c367f8c0c03444c7a47aabac447d218eb45a。
 
 **amplitude** 24ef41db真实两连续低transpose、两帽ηκgauge齐全，全Gauss源#1/#3有号<1.206860e−15/1.875181e−15，原fb<1.684e−16/1.845e−16。五真实P46 literal及d1+A3完整载荷f4c7b604；5552a163修原HBOD正负，与shooting同号。
-48013300790/art16145912776三Bernstein真正整body形4119×7×355×3，SHAa20ea6cb1ea88c66492187d8f170fc36d12f0b8e1d5c388190afc4e68946d3ff；0..46 P1取消<1.1960e−16/6.7799e−17/1.1968e−16，全P6dual各<9.012e−15、全径零端 forcing各<2.024e−15。原ηZ费用由真P5/P4相消<4.251e−18；实际model/Taylor余另保。继续全真实源响应及新的离壳无径二阶弱曲率形式，未以小弱源当强解。
+48013300790/art16145912776三Bernstein真正整body形4119×7×355×3，SHAa20ea6cb1ea88c66492187d8f170fc36d12f0b8e1d5c388190afc4e68946d3ff；0..46 P1取消<1.1960e−16/6.7799e−17/1.1968e−16，全P6dual各<9.012e−15、全径零端 forcing各<2.024e−15。原ηZ费用由真P5/P4相消<4.251e−18；实际model/Taylor余另保。83666b00真+shooting弱曲率/两raw极primitive已消vττ和γττ，所有边界保留；继续实际三源非线性余，不以弱源当强解。
 
 **global** 原8770runs/218467panels/709 signed全chain11d1cc8a，全部零端泡、node transfer、两真帽和每个有限频号保留；完整36657有限/high仍接。
 08a33514两组14真实高波的全径dual/全709远输出已付；新14维Petrov真实左试含完整低反馈逆<13.471，互补残差<.036031/.073708，非整高块。
