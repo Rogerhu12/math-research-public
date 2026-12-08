@@ -58,3 +58,24 @@ For unit trial and exact normals, the error in $N\cdot A(X-O-r_0N)$ is at most $
 **Certificate data.** Partition one complete periodic mass circle times the entire depth interval. The inputs are lower and upper profile and period bounds, initial $L^1$ and weighted frame/position errors, enclosed residual integrals in both curvature equations and the period equation, the two depth and two angular residuals for the frame and position, and bounds for the trial's angular total variation and frame derivatives. Periodicity, the world sign, and the origin gauge are part of the data. A positive upper ODE comparison for $(e,b,b_U,b_X)$ gives the full world and normal discrepancies above. Interfaces between trial cells need either continuous traces or explicit jump charges in those integrals.
 
 The normalized-curvature PDE trial, the independently advanced world frame, and a single Hermite position interpolant in the material chart are three different representations. The latter has its own exact derivatives. To transfer an exact-PDE support or focal estimate to that interpolant requires its own verified normal or second-form comparison as applicable. Conversely, a direct interval certificate on the interpolant does not certify the ideal Gauss–Codazzi metric, and a small two-grid discrepancy in material second derivatives is not a PDE residual certificate.
+
+
+### Relative supremum error for the second form
+
+A bound for the frame in the sup norm leaves the second form open. Put $P=\log r$, $Q=\log s$ and $\Delta=\max(\|P-\tilde P\|_\infty,\|Q-\tilde Q\|_\infty)$ on the unit mass circle. The first source in these variables is $(1/(2z)+H)e^{Q-P}-1/(2z)+Hd^2e^{Q+P}$, and the second interchanges $P,Q$. For two states, the first exponential contributes a positive divided difference times $(Q-\tilde Q)-(P-\tilde P)$. At an active absolute maximum this has favorable sign in the respective sign inequality. The remaining exponential costs at most $2Hd^2M^2\Delta$. Accordingly
+$$
+ D^+\Delta\le 2Hd^2M^2\Delta+
+ (\|v-\tilde v\|_\infty+|c-\tilde c|)
+ \max(\|\tilde P_\xi\|_\infty,\|\tilde Q_\xi\|_\infty)
+ +\max(\|R_r/\tilde r\|_\infty,\|R_s/\tilde s\|_\infty).
+$$
+Use the preceding integral comparison for the velocity and period terms. Integration above $\epsilon>0$ followed by the positive continuous initial trace removes the degenerate endpoint. The same maximum argument works in a closed backward domain when its two true speeds and all inflow values have been enclosed.
+
+The factors $e^{\pm\Delta}$ enclose the ratios of the true and trial $k=2/(r+s)$ and of $-n=2d^2rs/(r+s)$ by homogeneity, monotonicity and positivity. At zero the latter quantities both vanish. Since $m/d=\tanh((P-Q)/2)$, $|m-\tilde m|\le d\Delta$. Thus a weak circular arc receives a relative error in its small longitudinal curvature. The trial's logarithmic angular derivatives occur in place of its unweighted curvature-radius derivatives.
+
+For values at the same material point, integrate $x_\xi=Lp/J$ with the same material origin. Control of its inverse, using a positive lower slope, and the trial's angular moduli must be added to the error bounds at the same $\xi$. An angular displacement at most $\eta$ adds at most $\eta\max(\|\tilde P_\xi\|_\infty,\|\tilde Q_\xi\|_\infty)$ to the logarithmic error. In the resulting common $x,z$ chart, the ideal world derivatives are
+$$
+ X_x=JT,\quad X_z=V/J,\quad X_{xx}=-J J_\ell V+J^2 kN,\quad
+ X_{xz}=J_z T+mN,\quad X_{zz}=(nN-J_z V)/J^2 .
+$$
+With $u=x/R$, each $u$ derivative contributes a factor $R$. These formulas and the frame bounds require no derivative of $k$. A comparison to the true derivatives of a single Hermite position, including all first- and second-derivative terms of any blend, is still necessary for the physical joining region. None of the sup residual integrals has yet been certified numerically for the archived two-grid calculation.
