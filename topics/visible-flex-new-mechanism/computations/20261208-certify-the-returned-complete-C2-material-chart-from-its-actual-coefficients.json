@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r940_bound_the_complete_C2_material_chart_from_its_cardinal_coefficients.py",
+  "source_git_blob": "8b9e5f5b251491d19d50a33798f23c74edce767a",
+  "upstream_native_run": 48020305227,
+  "upstream_trigger": "4f6bd1116fec99afa0d5276d7ba7086187022017",
+  "upstream_source_blob": "6033a653488cd3f421438bb883716136f2cfde28",
+  "upstream_artifact_name": "actual-c2-material-chart-full-tensor-48020305227-1",
+  "upstream_parameter_member": "latest-actual-C2-disks-with-a-true-waist-material-chart-and-one-pulled-back-radial-metric.npz",
+  "upstream_wait_seconds": 12600,
+  "precision_bits": 192,
+  "scope": "Read only the returned coefficients of the one fixed actual upstream C2 material-chart solve. Enclose every whole disk cell from exact retained binary coefficients and directed radial cutoffs. The sufficient norm bound is allowed to fail; such a failure is not a failed actual diffeomorphism. Do not repeat any physical update, cone, harmonic or Poisson solve. This is a continuous-domain certificate for Q only, not the physical metric, reach or complete movie."
+}

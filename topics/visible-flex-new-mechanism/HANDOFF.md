@@ -26,7 +26,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [25几何＋13径规C²](notes/2026-12-08-two-finite-ball-center-half-steps-retain-the-thirteenth-C2-common-metric-field.md)：48004592315/J147267650932真增2半步，log **.1573516872/Gram.1704071587**，D9.426036554585377/r.9436036554585377，17678工作站/792双足、212482全站原门过。父art **16147511536/31396717B/90e3039c594f56462465a671a27bdb40600f75f15e173f5019178ee534e5af24**，finite-ball-center-reserves参数/全场名。后继真闭腰 **48017359115/J147309571637**（d2e6cd94）69b530dd/几何6e8c2b79/端点73dc14a4已科学；初48016377196仅旧几何SHA对象错，0科学步。两真腰、全部移动足及正焦门保留。
 
-[内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆新R940已推，待实Q只读认证。
+[内部Q与完整双侧张量](notes/2026-12-08-the-true-interior-C2-chart-retains-the-radial-circle-action-in-the-complete-tensor-solve.md)：主 **6033a653488cd3f421438bb883716136f2cfde28**/helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**。**48020305227/J147319448032**（4f6bd111），host actual-c2-material-chart-complete-tensor，只等48017359115成功末件，核真实触/源/摘要/计数/全部站足；联合F/Γ/ρ/D/Q两PSD、原焦球/球心/网格门，旧步不重。Q平领恒等保径向圆周作用；实际场另价单SPD流有限余量。未冒连续管；原圆座/宏标/装片迁移已证。全盘Q系数界/定量逆源8b9e5f5b只读证host已独一触，仅等480203末实Q，不重PDE。
 
 ## B global：完整球的Green检验与全域径规
 
