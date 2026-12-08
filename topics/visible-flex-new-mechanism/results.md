@@ -166,3 +166,5 @@
 - [Bour 全时样条物与材料图](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)：64个整时间区间严格全域正Jac，D₀≤2.658，G±0.2658 II全域严格正。真双足另列。
 
 - [一个真八维材料旋量空间的全时闭周期](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)。独立有向矩和420条件的整数合同证给原系数至真空间距离小于7.32704e−10，全部六世界均值及两条基环12分量恒零。局部旋度、逐材等度量及真实管仍未通过。
+
+- [第18闭球五个区间真足与反足直径](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)
