@@ -195,3 +195,5 @@
 - [全盘水平Hopf平方根的可积条件、奇绕与任补高度定量界](results/R940-a-closed-square-root-of-the-horizontal-Hopf-field-and-a-radial-largest-stretch-characterize-the-complete-conformal-disk.md)；[868096真实足与两个完整PDE均价的首个非零高度步](results/R940-a-real-global-height-change-lowers-both-fitted-Green-prices-while-passing-the-entire-868096-foot-physical-screen.md)。
 
 - [19 个高度速度在完整球面上的实际步与全部采样焦距余量](results/R940-nineteen-independent-clamped-height-speeds-give-a-strictly-feasible-finite-step-for-both-fitted-whole-sphere-pressures.md)，48066071092/A16168294635。
+
+- [正定指数流给全闭球一个完备物形坐标，固定注册的最大谱根唯一确定其物理高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)，含重复特征值、有限误差及两足距离门。
