@@ -27,3 +27,9 @@ R1433完整奇邻非零证明、六期真实旧表、双模型共同ray和E50000
 对每个充分大的惯素，以固定全旧水平的 Brandt–Ramanujan 计数得到正比例的真首邻及二层相同秩零单位值。实际同一表示的 μ5−μ3 保留整个奇矩并消灭全部同旧首邻传回核；真实首边单位质量将它与 μ1 区分。已逐字核全稿和 Voight、Deligne 原始定理，尚未由这些数据推出原零角首导非零。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
 
 实际同步：2026-12-08 19:09:51 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9191855646c0c0a5805276642ca80afc554efb6b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1433补证：非交换双轴的完整二层周期与同一秩零因子比较
+
+在同一正密度 ray 构造非交换 Gaussian/Hamilton 两轴、真实非零奇邻及非零二层中心；两参考共同含 E28125。完整局部投影给 FG=X^{p/(p+1)}ιBG2=−BG/4+d*BG*，FH=BH/4+e*BH*，从而 FH=WFG+(U+W)BG/4。保留半对数倒数相位、W′和非零质量，证明同一素数两种真选择至少一种 U(0)+W(0)≠0；好素 principal-idele 因子相消，不会凭空给原首导的非零值。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
+
+实际同步：2026-12-08 19:09:54 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52cd0fe796b2dc989ca188fded05324c24ad8a81**；相对前次已读提交，根 README 与本课题 README diff 均为空。
