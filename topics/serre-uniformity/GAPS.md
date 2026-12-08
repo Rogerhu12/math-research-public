@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 所有K、所有p的两个指定Q秩门
+
+**R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。
+
+精确新余支为：对每个无界原p及变化K、J，若原分母超过阈值，则两条表中指定扭的Q秩均为正；需排除此原同时正秩族，或以不同原对象继续。一个深pole已充分，不能将所有pole全深误添为必要假设。旧R1931/R2113作用于原邻域扩域的指定标准表示；新结论直接给Q靶，不重复登记它们。全量词并未由两个必要rank条件闭合。
+
 ## 原三倍half的两个块与同一平方自由核
 
 **R2117补充：原half的三倍分母、固定96系统及三扭**（已证明）：[完整证明](results/R2117-the-tripling-pole-products-and-three-original-quadratic-twists.md)。原共M双平方首p的half支$N=3r$有$B_r=b_0^p$、$B_{3r}/(3B_r)=b_1^p$及$\log b_1=8\log b_0+O(\mathcal D(N)/p)$，真实带号$rG=(s/3)G\bmod p^2$。同一Frey模p表示必为$\mathcal A:y^2=x(x+1)(x+3)$，约束每个原pole；$(3/q)=-1$者$q\ge(p-1)^2$。有号$d=\operatorname{sf}(\chi_M(b_1)b_1)\ne1$、$d\equiv1\bmod24$，真实双负好素迹差与Burgess迫$|d|\gg_\epsilon p^{8-\epsilon}$（无效）；同一d在$y^2=x^3+d^3$、$y^2=x^3+3d^2x$及$\mathcal A^{(-3d)}$上皆有非挠Q点，三者几何不同源，解析秩总和≥4/5按d正/负。任大d与同时正秩、$3\nmid N$及未强制half的原输入仍留。

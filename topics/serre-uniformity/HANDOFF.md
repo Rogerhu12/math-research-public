@@ -10,12 +10,13 @@
 
 ## 本次完整结论
 
-**R2117补充：原half的三倍分母、固定96系统及三扭**（已证明）：[完整证明](results/R2117-the-tripling-pole-products-and-three-original-quadratic-twists.md)。原共M双平方首p的half支$N=3r$有$B_r=b_0^p$、$B_{3r}/(3B_r)=b_1^p$及$\log b_1=8\log b_0+O(\mathcal D(N)/p)$，真实带号$rG=(s/3)G\bmod p^2$。同一Frey模p表示必为$\mathcal A:y^2=x(x+1)(x+3)$，约束每个原pole；$(3/q)=-1$者$q\ge(p-1)^2$。有号$d=\operatorname{sf}(\chi_M(b_1)b_1)\ne1$、$d\equiv1\bmod24$，真实双负好素迹差与Burgess迫$|d|\gg_\epsilon p^{8-\epsilon}$（无效）；同一d在$y^2=x^3+d^3$、$y^2=x^3+3d^2x$及$\mathcal A^{(-3d)}$上皆有非挠Q点，三者几何不同源，解析秩总和≥4/5按d正/负。任大d与同时正秩、$3\nmid N$及未强制half的原输入仍留。
+**R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。
 
-完整844e3b05327d065f71be3942d2191ef93a636f52/blobc581d1514ab4d1f536772906aa7019619b9f6384全文根读；formal收原证明并补96新空间的属/旧空间完整证书。Bennett–Skinner原文case(i)、Lemma2.1/3.3及irreducibility、Burgess cube-free输入与独立双Euler/hyperbola证明、1641721固定素、288.a2/b2模型与Fricke+皆核。三非挠点来自同一d；偶root sign只给解析rank≥2，未声称每曲线MW rank≥2。3∤N及全部half强制消费者仍保留。
+完整25448c34/blob09fc31c6全文根读；formal含有限型、整格、物理字符、单norm及单pole阈值全证明，原宽3p/6p的符号句已按表修正。两靶同时正秩并非矛盾，global继续p-only三次域增秩及根号障碍。
 
 ## 最近已推，不重做
 
+- 2963c1276462a7a41ffe6b466aab05f9835c59c7：三倍half两个真实分母块、level96唯一系统、带号rG modp²、d≳p^(8−ε)及同一d三指定曲线皆正秩；d1mod24、解析秩总和4/5。完整844e3源及96属证书，半点消费者和3∤N支仍留。
 - 2e3a4b99b2184c1f0e58947c04e7d82349c25832：首逃非对角V、真Tate线固定Bq、全虚unit/类群判据，p二扭好SS全局部零；p1mod12给定二挠号的全部K/F/V候选同时unit条件。全相容行仍留。新note §5仅K=−7构造，不能误写其他K全排；早ordinary类群全族是另一证明，范围按其正文，不凭摘要改写。
 - 97118dd165daf7af8d0b58ffdbb5c55ae695c3e5：全部实际K=M、非整J及全v3(p+1)的指定A_(b/J)。真实νp域H恰浅pole分歧；全深Q正秩，否则H/M增秩≥2(p−1)；指定局部条件给Q p-Selmer非零。matched n²靶generic rank0，仍不排算术跳秩。
 - b433c8c7fa598ec46a05a51d0a573e67a15304c4：bottom sum固定T无效指数、固定smooth有效有限和移动Y有效大素质量；BEG所有常数/k与重复根完整。
@@ -24,10 +25,10 @@
 
 ## 当前接着做
 
-1. global完整25448c34edaea64f28151822907daf683e567f83/blob09fc31c68be70ec9bb4492aa55038dffcc90f90f：任原K、任p>37、非整J两指定Q曲线B_s；rank0⇒logdenJ≤p(p−1)/2·log[p(p+1)/(p−1)]。root全文核，单一整数norm覆盖所有pole，任一个p²深pole即两靶正秩。与R1931/R2113区别：Q上直接两靶、不需活跃Hecke系统/原S3或S4/小K/额外小层纠缠。待下一正式提交；不能把两正秩当矛盾。
+1. 全K两Q靶已正式，global继续原Δ在p-only纯三次域的秩增及p1mod9根号边界；两个中心值同时零不得消费为反向非零。其完整新附录待源，未正式。
 2. global d80c139a8d013db0655e9d67841351b14f8100d5追加matched A_(b/J)在t=x^(p^h)后generic rank0，root尚须全文，CM-center/maxfield证明有消息待源。一般特化零秩未付。其p1mod9两靶化为原Δ的p/p²三扭，底Δ曲线已有(c4,c6)点，paired-zero定理初始Sel3零不能自动。
 3. height继续所有N的3^jX^(4p)−Y^(4p)=2Z²,j1/5与level768 trace mod16，拟分别p≪sf(X)^C及sf(Y)^C；完整source待。sfY1时F[8]只在6分歧可直接Hermite+X8，不须错误反推restricted tracekernel。勿扩原p扫描。
-4. kummer继续DFG最小/非最小R=T与原整数I_irr：非CM非有理form在K惰辅助素有非有理迹，真实原曲线整数迹有限集可付p^(a−h)整除I；须写全局二次twist、N0及local模p^a条件。Ribet旧level raising存在性非新。
+4. kummer完整逆降0261e0ef13ebf083a977e6e60c9816c6dc94ca3c/blob6f737a6a6906d15647b28774108172ab94432273已推notes；旧d77c §§1–6根已读，新§7固定I_full(L,K)待全文。DFG真整R=T、实际finite-flat/Tate点、外迹exact h及惯性差exact s_q，I_irr无h截断；Hermite有限例外P拟让I_full不依原M仍保持全部E[p^h]。根正在核DFG原文，未正式。
 5. inactive primitive10281faa/blobef0e4690仍待全文，不由摘要formal；一般integral G的EDS完美幂有限性未付。持续找真正反向输入，而非增加同一固定对象的必要门后停下。
 
 ## 绝对剩余量词
@@ -36,3 +37,6 @@
 
 
 本次推前实际同步：run47948654207/job147170333247 actual git pull --rebase：公2026-12-08T02:58:22Z已读e9eec9a1e53315a9f6c228182c013b42e53a485f，私2026-12-08T02:58:28Z已读e82137431b585fbdddb9dc23f990f4d018101ff3；根/题/私根三README原blob无变，root已读实际回执与空差异。
+
+
+本次推前实际同步：run47948654207/job147171642517 actual git pull --rebase：公2026-12-08T03:01:26Z已读2963c1276462a7a41ffe6b466aab05f9835c59c7，私2026-12-08T03:07:37Z已读c9e4cec3f4af7a97dbf7f2ba8b7b1148373505fc；根/题/私根三README原blob无变，root已读实际回执与空差异。

@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2119补充：全部原Cartan域的两个有理Mordell靶**（已证明）：[完整证明](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)。任原p>37、任K及非整J，按p mod9明定两项s及$d=3,6$、$e\equiv-dp/3\bmod3$、$\delta=d_2^{[d=6]}d_K^{[p\equiv2(3)]}$，每条$B_s=A_{sJ^e}^{(\delta)}$的Q零秩都迫$\log\operatorname{den}J\le\frac{p(p-1)}2\log\frac{p(p+1)}{p-1}$。原首槽给正整数$N(T_a)$且同一个norm消费所有pole；任一个pole有$p^2\mid-v_qJ$即两条Q靶都正秩，其余pole可全浅。p1mod3时两个宽度的三次类化成sb与s/b。无小K/原S3或S4/活跃Hecke选择及分子界门；两靶同时正秩、小分母和整J仍留。
+
 - **R2117补充：原half的三倍分母、固定96系统及三扭**（已证明）：[完整证明](results/R2117-the-tripling-pole-products-and-three-original-quadratic-twists.md)。原共M双平方首p的half支$N=3r$有$B_r=b_0^p$、$B_{3r}/(3B_r)=b_1^p$及$\log b_1=8\log b_0+O(\mathcal D(N)/p)$，真实带号$rG=(s/3)G\bmod p^2$。同一Frey模p表示必为$\mathcal A:y^2=x(x+1)(x+3)$，约束每个原pole；$(3/q)=-1$者$q\ge(p-1)^2$。有号$d=\operatorname{sf}(\chi_M(b_1)b_1)\ne1$、$d\equiv1\bmod24$，真实双负好素迹差与Burgess迫$|d|\gg_\epsilon p^{8-\epsilon}$（无效）；同一d在$y^2=x^3+d^3$、$y^2=x^3+3d^2x$及$\mathcal A^{(-3d)}$上皆有非挠Q点，三者几何不同源，解析秩总和≥4/5按d正/负。任大d与同时正秩、$3\nmid N$及未强制half的原输入仍留。
 
 - **R2118补充：首逃层与原投影分点域的单位**（已证明）：[完整证明](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)。任原p>37的最大Cartan层h，原projective域F上有满的二维非对角类V，恰在$v_p(-v_qJ)=h$的浅pole有非零惯性。每个系数由真实Tate线固定$B_q=-A_qv/\bar v$，惰pole为$\epsilon_qd_qA_q$；全部pole满足同一V-unit迹和及完整虚S-unit/类群延拓判据。p处二扭好SS时该处真整格类为零；空浅集迫$\operatorname{Cl}(\mathcal O_F[1/p])/p$有V商，单惰浅pole迫V-unit全为p次。p1mod12时给定原二挠号即可有效枚全部K及F/V；同一合成域的unit非零集对全部候选同时排，条件比例$(1-1/p)^m$且与全部指定ordinary一维行独立。任多深pole不限；实际全零/相消行或兼容类群仍留，选素存在不冒充原输入必有。
