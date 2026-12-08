@@ -5,7 +5,9 @@ from fixed_mark_charts import Anchors
 from local_metric_shear import LocalCoordinates
 
 
-def positive_chart(path,world):
+def positive_chart(path,world,start_material="accepted_archived"):
+    if start_material not in ("accepted_archived","canonical_identity"):
+        raise ValueError("An explicit starting material map is required")
     def identity(t,z):return z,np.broadcast_to(np.eye(2),(len(z),2,2))
     if world.source=='three-corrections-and-time-windows':
         carried=np.load(path/'held-hazard-localized-physical-world-and-harmonic-table.npz')
@@ -19,6 +21,9 @@ def positive_chart(path,world):
             e=max(1-a.min(),a.max()-1);errors.append(abs(e-tested['metric'][j]))
         if max(errors)>1.5e-7:raise ArithmeticError(('same physical field and its original tested tensor',errors))
         print('actual compact physical field against independently archived all-site tensor prices',len(ids),len(z),max(errors),flush=True)
+    if start_material=='canonical_identity':
+        print('Starting the simultaneous material/physical optimization in the registered canonical coordinates',flush=True)
+        return identity
     data=json.loads((path/'independent-complete-canonical-torus-local-spline-metric.json').read_text())
     if data['source']!=world.source:raise ValueError('the world and material map refer to different physical fields')
     if data['accepted']==0 or data['independent_new']['whole_table_primal_epsilon']>=data['independent_old']['whole_table_primal_epsilon']:
