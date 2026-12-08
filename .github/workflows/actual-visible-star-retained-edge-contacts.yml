@@ -1,0 +1,86 @@
+name: Resolve only saved material-edge leaves of the maximal saddle star
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-resolve-the-actual-remaining-edge-leaves-of-the-maximal-saddle-star.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  refine-physical-arc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47946414501
+          artifact-ids: 16117281763
+          merge-multiple: true
+          path: prior
+      - name: Verify both physical directed discriminants and enclose all new arc contacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/b29da64e0992d0addf2a99239748574a1f59403d --jq .content | base64 -d > proof.mjs
+          test "$(git hash-object proof.mjs)" = b29da64e0992d0addf2a99239748574a1f59403d
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = 8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = fd128008551af8365c82aaca549c86af9f1e2b92
+          gh api repos/${{ github.repository }}/git/blobs/63807b1ecf27c25a2d08cde6fe695c9b649e228f --jq .content | base64 -d > arc.py
+          test "$(git hash-object arc.py)" = 63807b1ecf27c25a2d08cde6fe695c9b649e228f
+          mkdir -p bank
+          node proof.mjs | tee bank/physical-cones.txt
+          python -m pip install numpy python-flint
+          python arc.py prior/hard-edges.txt bank/edges.txt | tee bank/coverage.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: narrower-true-arc-and-complete-cone-disjunction
+          path: bank/
+  saved-leaves:
+    needs: refine-physical-arc
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        octant: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: narrower-true-arc-and-complete-cone-disjunction
+          path: bank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47946414501
+          name: complete-initial-visible-body-edge-cone-octant-${{ matrix.octant }}
+          path: leaf
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Compile the verified follow-up and process only retained cells
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.octant }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/e8d4dd92f46897e3380811b4d26563d6c75b0d63 --jq .content | base64 -d > edge.cpp
+          test "$(git hash-object edge.cpp)" = e8d4dd92f46897e3380811b4d26563d6c75b0d63
+          g++ -std=c++20 -O3 -march=native edge.cpp -o check
+          gzip -d "leaf/remaining-$OCT.bin.gz"
+          mkdir -p result
+          ./check bank/edges.txt body/hard-outer.txt 1 "$OCT" "result/rem-$OCT.bin" "leaf/remaining-$OCT.bin" | tee "result/counts-$OCT.txt"
+          gzip -2 "result/rem-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refined-material-edge-contacts-octant-${{ matrix.octant }}
+          path: result/
