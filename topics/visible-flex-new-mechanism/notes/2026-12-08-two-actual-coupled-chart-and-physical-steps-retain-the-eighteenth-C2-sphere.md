@@ -1,6 +1,6 @@
 # Two actual coupled chart and physical steps retain the eighteenth C2 sphere
 
-**可信度：实际有限场数值证据。全盘材料逆的首界不确定；连续裸管和固定共同度量尚未完成。**
+**可信度：实际有限场数值证据；全盘材料逆后来已独立证明，见[同一实际18的连续逆证](2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)。连续裸管和固定共同度量尚未完成。**
 
 Run [48020305227](https://github.com/Rogerhu12/math-research-public/actions/runs/48020305227), job 147319448032, trigger **4f6bd1116fec99afa0d5276d7ba7086187022017**, restores only the [actual sixteenth C2 field](2026-12-08-three-true-moving-waist-half-steps-retain-the-sixteenth-C2-common-metric-field.md). Its driver is **6033a653488cd3f421438bb883716136f2cfde28** and actual material-chart helper **2adb190681383f472daf5eeefaab6ef4e1e271bb**. Effective configuration SHA256 is **76e7f58b78ee192b6a0af1a3243d534d00b8cdced560a7195e4e5dae8e5077ac**.
 

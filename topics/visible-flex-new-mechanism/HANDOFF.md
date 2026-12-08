@@ -26,7 +26,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 [25几何＋18完整C²](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)：**48020305227/J147319448032**（4f6bd111）接实际16真增2步，8新锥/6交换，factor1/2、1/8。主6033a653/helper2adb1906联合3400F/2真Γ/612真Q/36ρ/D两PSD，log **.1341954813/Gram.1436163534**，D9.510265590130224/r.9520265590130225，19700工作站/1744双足；212482全站原门，较大更低谱端点因真几何拒。art **16159966329/42241023B/41bb2ef2a3f745a5d3d9e7b3488a44ebfa11a76988d86193fe67131796c4372a**；完整两NPZ/有效cfg只续18，不重25/16。真Γ[.0028776059,.0030355400]，有限Qdet≥.92349、SPD射线支持.08985，均不冒连续几何。
 
-[全盘Q证明与真正有限映射](results/R940-exact-Bernstein-subdivision-sharpens-the-whole-C2-material-chart-inverse-certificate.md)：首粗证 **48028648359/J147347666940**、8b9e5f5b只得β≤2.52528，**不确定，未证逆**；参数SHA **67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1**。新同函数精确Bernstein5cf83201/触 **97a6fb1d** 更细包络已唯一启，不重旧证。材料后继主c6b1abe2/核dbc65f26、**48035783889/J147372067008**（e53c0be0）已接18科学，保整个映射组合/新材点/独立材料计数；原物理不改。后续物理求解须完整恢复组合，不能只读旧基Q；连续共同g/全管仍欠。
+[全盘Q已证逆](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：**48044176694/J147400920691**（97a6fb1d）、5cf83201在原18参数SHA **67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1** 上，192bit/856格/12精确细分/892叶证明β≤**.8722407413<1**；全盘C²逆、σmin≥.1277592、det≥.0163224、Lip逆≤7.82723。art **16159313451/2157B/b4490407ee2c1a1a89eab1e19746a3e90f0aa783450a504ab153bb5988bcfd7b**。旧480286粗界2.52528只不确定，不重。材料后继c6b1abe2/dbc65f26、**48035783889/J147372067008**已接18科学，保持原baseQ则可接新逆证，原false标志需按真基系数附证；全组合/新材点/独立计数必须保存。后续若改变基Q须重新包络；物理全管/共同g仍欠。
 
 ## B global：整球Green与固定第18世界球
 

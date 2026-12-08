@@ -148,3 +148,5 @@
 - [第18完整世界球：九组物理足的共同d窗与同一正弧长图双曲域价](results/R940-the-eighteenth-sphere-retains-its-focal-window-on-independent-curved-points-and-a-single-arclength-chart-gives-two-consistent-closed-prices.md)。全局存在与数值分辨率另辨。
 
 - [2026-12-08：F/真Γ/真Q/ρ/D完整两PSD联动取得第18 C²闭球](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)，两真步、原几何拒更低谱大步；首连续Q粗界不确定，已换精确Bernstein细包络。
+
+- [2026-12-08：同一实际18的材料坐标全闭盘C²逆已证](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：192bit、892叶、β≤.8722407413，无参数/物形/PDE重算；不冒物理reach/共同g。
