@@ -47,7 +47,7 @@ def measure(F,t,z,r):
     return dict(time=float(t),curvature=float(abs(k[a,sg])),signed_rkappa=float(k[a,sg]),
                 focal_station=z[a].tolist(),focal_xyz=X[a].tolist(),ball_test_witness=value,
                 ball_base=z[h].tolist(),ball_other=z[j].tolist(),ball_sign=s,ball_chord=float(np.linalg.norm(X[h]-X[j])),
-                signed_ball_threshold_pass=bool(value<=1+3e-10),area_min=float(area.min()),
+                signed_ball_threshold_pass=bool(value<=1.),near_threshold_indicator=bool(abs(value-1.)<3e-10),area_min=float(area.min()),
                 q_det_min=float(det.min())),W
 
 
