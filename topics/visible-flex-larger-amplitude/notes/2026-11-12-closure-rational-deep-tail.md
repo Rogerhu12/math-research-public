@@ -18,8 +18,8 @@
 
 已完成的46模浅 cut 线性诊断：
 
-- [s256](2026-11-12-closure-rational-trace-m46-s256.json) 与 [s512](2026-11-12-closure-rational-trace-m46-s512.json)；
-- 两次的 far176→192 全46模斜率/射影列在浮点上相同；
+- [s256](https://github.com/Rogerhu12/math-research-public/blob/c8d33c8114555da8ac2f56104a53eb20aaebfa70/topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-trace-m46-s256.json) 与 [s512](2026-11-12-closure-rational-trace-m46-s512.json)；
+- s256 的 far176→192 全46模斜率/射影列在浮点上相同；s512 的实际 far 列表只有192；
 - s256→s512 仍有径向积分误差：m2斜率差7.49e-6，m16差9.73e-3，最差相对差约1.48%在m76；最大预条件射影差2.73e-6在m40；
 - 这些旧诊断使用均匀 RK4，不能把深度饱和叫作径向收敛，更不能叫作精确非线性 trace。
 
@@ -35,3 +35,19 @@
 - 完整输入config、ready模型/源码hash、trace、gzip状态均保存；浅头指纹保持；elapsed512.2秒，peak child RSS387676KiB，gzip56028B。
 
 这只是新 g 上有限 Fourier/有限 nonlinearDepth 的收敛响应。far Robin 仍是线性图，不是 R17 的完整非线性深图；该结果没有将任意浅高度提升为可闭合数据。下一工作是从可算深度向 N4096 的尺度化传播/严格余项接口，以及强前缀与真实图的匹配。完整闭图、reach和强幅度仍未完成。
+
+## 2026-12-08: completed linear-table retirement
+
+Astra-larger-6b811939-20261207 read the complete s256 table and its generator, fixed port and analytic metric adapter. Only the completed derived s256 table is retired from the current tree under root rule 15: 46024 bytes, Git `7b1396269e451fedf6cd33ec3c90b7120f45c6b7`, SHA256 `04a9c00c975526e403771f87c1552ad5ef260a0ec50019a5cb7a834e92169290`. The immutable link above retains its exact original bytes. Its two actual blocks contain all 46 even modes 2 through 92 at far176 and far192, with 256 RK4 steps per profile. No part of an unfinished solve is being removed.
+
+The retained independent input is `computations/alternative-neck-provider-smallcut30-port32-r2048.json`, Git `e472f89b381b790057d6b15d209d447385029090`, SHA256 `7d3f77821453ccd81ca8eaba9634c899127455b76ec1b95ba27fb130503d4100`. The reader uses its parameters, not its sampled DN columns. The separately fixed metric has protectCell160, rational deep alpha65/64, original shallow warp161.27721826272244, and unchanged physical controls in that port. The source weighted factory and root cell module still have the original hashes `740e672edee58cff7a15f89d75e181577dd439c1c62777c57d0d0ab1af32141e` and `d074799099e27401456449343c8f490ec60cdec7eb0d02758f024f541d409575`.
+
+Numerical re-evaluation uses the retained `computations/closure_rational_cut_trace.mjs` and `closure_rational_tail_model.mjs`:
+
+```sh
+node computations/closure_rational_cut_trace.mjs --port computations/alternative-neck-provider-smallcut30-port32-r2048.json --out /tmp/rational-m46-s256.json --source-topic ../visible-flexible-closed-surface --modes 46 --steps 256 --far 176,192
+```
+
+Restore the pinned source scripts and root cells before that command; the source-origin sidecar is `{"source_revision":"869436630c99aa5a68afb55bd8877c826034d117"}`, as in the [existing source recovery recipe](2026-12-06-199e704e-full-tangent-prepare.md). The original reader SHA256 is `4b48afa045bef00e3fbcc46151869f9c95594e2673014384827849dad6da520a`; removing only the later `peakRSSKiB:process.resourceUsage().maxRSS,` report line from the current reader reproduces that hash exactly. The old s256 adapter identity is `bd95d50be51fa302993bf2e45dd372b74d465ee9762e74b73d6cc8a1eff93eb8`; current bounded-cache and source-constant metadata have separate identities. Thus a current re-evaluation is not relabelled as the old execution or claimed to reproduce its whole metadata bytes. No repeat numerical run was required for this retirement.
+
+For exact historical output, use `git show c8d33c8114555da8ac2f56104a53eb20aaebfa70:topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-trace-m46-s256.json > /tmp/rational-original-s256.json` and check the original count/hash. The s512 report remains unchanged because the R17 exact-arithmetic script uses its fixed model constants. The R17 ledger, all proofs, original scientific parameters and nonlinear warm-start states are retained. This storage change pays no new tail matching or closed-surface condition.
