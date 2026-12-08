@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [一个实际整球双压力新步与完整有限焦检查](notes/2026-12-08-one-actual-whole-sphere-pressure-step-passes-the-complete-finite-focal-check.md)。原47953468821两J约3.2%共降；更大步因1反面拒，全部原门保持。新三网从真实末父续，不重旧PDE。
+- [真实有限硬形偏移保持仿射软补偿的凸焦约束](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)。用实际b=H(k1)−H(k0)，全部锥/信赖界含b；外回溯重算硬形，不能把αb当精确硬片。
+
 - [双偏置的双侧滚动球与全内开体等价](results/R940-the-actual-double-offset-saddle-has-the-requested-tube-exactly-when-its-entire-inner-ball-opening-recovers-the-body.md)。[左极限把多足精确缩到原剩余足盒](results/R940-only-the-stored-exceptional-core-feet-can-obstruct-the-left-limit-tube-of-the-actual-saddle-closing.md)；[该初体整个外层已严过七个八分体](results/R940-seven-complete-regions-of-the-actual-saddle-closing-have-the-full-required-outer-normal-radius-through-the-left-endpoint-limit.md)，只余一域的2,838盒。完整初管和全时共同度量仍待证。
 
 - [固定源的精确整球正则能量与真正连续图误差](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md)
