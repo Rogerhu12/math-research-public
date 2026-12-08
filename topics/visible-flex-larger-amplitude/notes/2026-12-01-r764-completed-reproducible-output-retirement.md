@@ -14,7 +14,7 @@ The result explicitly closes these four finite attempts as failures of the whole
 
 ## Complete input and generation chain
 
-The [complete retirement manifest](2026-12-01-r764-completed-reproducible-output-manifest.json) is 21831 B, Git `0ea850cd77bd0bed9a63474e39dfe45973b8d78f`, SHA256 `dd74a6df86a4a0db5df0a5a5ecb2f27b0aef8195d93f1fce9ccef578ec94f3cf`. It retains every complete source identity, all original commands and parameters, the real run, and both complete historical representations of each output.
+The [complete retirement manifest](https://github.com/Rogerhu12/math-research-public/blob/e9841c9cca62afe1cefb03b2cd27b0013feed0c5/topics/visible-flex-larger-amplitude/notes/2026-12-01-r764-completed-reproducible-output-manifest.json) is 21831 B, Git `0ea850cd77bd0bed9a63474e39dfe45973b8d78f`, SHA256 `dd74a6df86a4a0db5df0a5a5ecb2f27b0aef8195d93f1fce9ccef578ec94f3cf`. This ended administrative manifest has left the working tree; its exact 21831 bytes remain at the linked immutable commit, with the unchanged Git/SHA256 above. All scientific sources, unique parameters, proofs, outcomes, original indices and the unchanged complete reader remain on main. It retains every complete source identity, all original commands and parameters, the real run, and both complete historical representations of each output.
 
 Eleven complete retained Python files total 111243 B. Their bytes, SHA256 and Git identities are identical at the fixed original source commit and the current verified main. Nine scientific files define the analytical original geometry, original metric, basis, fit and audit. The other two are the original controller and publisher. Every source remains in `topics/visible-flex-larger-amplitude/scripts/resume_20261126/`.
 
@@ -73,8 +73,12 @@ Each current representation is fixed at `f08b77388e4b1d39cb27a3e748585356bbe6a9c
 
 The complete [history reader](../scripts/restore_r764_completed_output.py) is 3345 B, Git `11ecf91655885c491749c326f5ca278ec74a7fc3`, SHA256 `3757ef1bc8ac28eadea5eb539095cd77e1551e7ad417dea44f160cd0ba863c3d`. It reads one whole fixed historical object after metadata checks, verifies the exact path/Git/bytes/SHA256, and writes only a new file. It never runs science or changes refs:
 
-```text
-python topics/visible-flex-larger-amplitude/scripts/restore_r764_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r764-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
+```bash
+git fetch --filter=blob:none --depth=1 origin e9841c9cca62afe1cefb03b2cd27b0013feed0c5
+git show e9841c9cca62afe1cefb03b2cd27b0013feed0c5:topics/visible-flex-larger-amplitude/notes/2026-12-01-r764-completed-reproducible-output-manifest.json > /tmp/r764-completed-manifest.json
+git fetch --filter=blob:none --depth=1 origin f08b77388e4b1d39cb27a3e748585356bbe6a9cd
+git fetch --filter=blob:none --depth=1 origin df08b6a9be5cd73386323f253b7e56ac27fcd906
+python topics/visible-flex-larger-amplitude/scripts/restore_r764_completed_output.py --manifest /tmp/r764-completed-manifest.json --repo . --index 0 --variant current --output FRESH_OUTPUT.json
 ```
 
 Use indices 0 through 11; use `--variant original` for the original published representation. Both variants are complete files below 100000 B. Required Git history must be available; this route does not depend on Actions artifact expiry. The reader was supplied and statically read, not executed as a new retirement condition.
