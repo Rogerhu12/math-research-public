@@ -1,0 +1,85 @@
+{
+  "schema": "q151-actual-R148-rules-pulls-v1",
+  "request": {
+    "label": "R148",
+    "source_commit": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+    "run_id": 48006481377,
+    "previous_job_id": 147273906729,
+    "requested_utc": "2026-12-08 07:37:20 UTC",
+    "scope": "Only the completed rules-refresh job; not the physical or pure jobs.",
+    "actual_public_pull_deadline_utc": "2026-12-08T08:03:58.098690Z",
+    "actual_pull_completed": true,
+    "actual_job_id": 147292681076,
+    "actual_attempt_observed": true,
+    "actual_public_pull_utc": "2026-12-08T07:46:47.878607+00:00",
+    "actual_private_pull_utc": "2026-12-08T07:46:52.293289+00:00",
+    "receipt": {
+      "ref": "a583f4878757b0bd6a61adad0e4183f247e2bea2",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "5513e7e8222b3534209a05c430142dbaeb5d32c68b33b9058ba8d5879ae445b4",
+      "git_blob": "e999a0e2715b902484b22cce2358889be3ba1bac"
+    },
+    "run": {
+      "ref": "a583f4878757b0bd6a61adad0e4183f247e2bea2",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-2-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "5cfb292a0ae6dcdc2f1f8ea399a968be78e97e0155ed8b314bafd830033d7e6c",
+      "git_blob": "5cf319c8021f2a4457d418ceea9820b3ec6c2965"
+    },
+    "next_trigger_utc": "2026-12-08T08:10:00Z",
+    "next_actual_public_pull_before_utc": "2026-12-08T08:46:47.878607Z"
+  },
+  "rules": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "source_sha": "32d796ff3243ab70908c284b07f4d5e956398ef7",
+    "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+    "repositories": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "read_only": true,
+        "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "success"
+          }
+        ],
+        "status": "actual_pull_completed",
+        "before": "83a61cdea352f79e20c893d1a66bd425ace0d48e",
+        "after": "83a61cdea352f79e20c893d1a66bd425ace0d48e",
+        "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "root_matches_last_read": true,
+        "completed_utc": "2026-12-08T07:46:47.878607+00:00",
+        "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "public_rule_diff_since_clone": ""
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "read_only": true,
+        "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "success"
+          }
+        ],
+        "status": "actual_pull_completed",
+        "before": "7750da5504ce168a60fcc64409aec4be2ce95b5d",
+        "after": "7750da5504ce168a60fcc64409aec4be2ce95b5d",
+        "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "root_matches_last_read": true,
+        "completed_utc": "2026-12-08T07:46:52.293289+00:00"
+      }
+    ],
+    "all_pulls_completed": true
+  },
+  "run": {
+    "ref": "a583f4878757b0bd6a61adad0e4183f247e2bea2",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-2-rules-refresh/run.json",
+    "bytes": 1700,
+    "sha256": "5cfb292a0ae6dcdc2f1f8ea399a968be78e97e0155ed8b314bafd830033d7e6c",
+    "git_blob": "5cf319c8021f2a4457d418ceea9820b3ec6c2965"
+  },
+  "note": "The job rerun request named only rules-refresh. Actual extension2 contains only rules-refresh; no new numerical result is inferred from the latest-attempt listing of completed earlier jobs."
+}

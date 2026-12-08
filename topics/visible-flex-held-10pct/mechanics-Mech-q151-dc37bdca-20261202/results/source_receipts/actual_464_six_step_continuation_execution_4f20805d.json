@@ -1,0 +1,172 @@
+{
+  "schema": "q151-actual-batch464-publication-and-execution-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "publication": {
+    "commit": "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383",
+    "parent": "088f46964e73e0255808968ad207bd04ae6218cf",
+    "root_tree": "b3fde3dce8ec62505855d3ab92eaf4972e66dc8e",
+    "current_head": "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383",
+    "engineering_tree": "45b816275109323fd5bf1f968dc561819f3c9300",
+    "engineering_bytes": 199338282,
+    "files": 18,
+    "attempts": 2
+  },
+  "actual_run_id": 48009637808,
+  "actual_job_id": 147284225756,
+  "actual_case": "H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+  "observed_utc": "2026-12-08 07:29:22 UTC",
+  "last_observed_steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2
+    },
+    {
+      "name": "Run actions/setup-python@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3
+    },
+    {
+      "name": "Install the recorded numerical environment",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4
+    },
+    {
+      "name": "Recover the four SHA-verified source fields",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5
+    },
+    {
+      "name": "Restore completed optimizer diagnostics for existing readers",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6
+    },
+    {
+      "name": "Run the requested shell calculation",
+      "status": "in_progress",
+      "conclusion": null,
+      "number": 7
+    },
+    {
+      "name": "Draw the actual canonical phase-history prefix",
+      "status": "pending",
+      "conclusion": null,
+      "number": 8
+    },
+    {
+      "name": "Retain an existing grid with the original four native material fields",
+      "status": "pending",
+      "conclusion": null,
+      "number": 9
+    },
+    {
+      "name": "Preserve finite-element and Ritz coefficient arrays",
+      "status": "pending",
+      "conclusion": null,
+      "number": 10
+    },
+    {
+      "name": "Record source, output, and array hashes",
+      "status": "pending",
+      "conclusion": null,
+      "number": 11
+    },
+    {
+      "name": "Commit the small numerical receipts",
+      "status": "pending",
+      "conclusion": null,
+      "number": 12
+    },
+    {
+      "name": "Post Run actions/setup-python@v5",
+      "status": "pending",
+      "conclusion": null,
+      "number": 23
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "pending",
+      "conclusion": null,
+      "number": 24
+    }
+  ],
+  "job_source": {
+    "name": "H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+    "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "args": [
+      "--request",
+      "{task}/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+      "--request-sha256",
+      "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "0"
+    ]
+  },
+  "source_request": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "bytes": 3067,
+    "sha256": "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24"
+  },
+  "scientific_progress": "Both preparation stages passed and the original numerical step is in progress. No new numerical field received.",
+  "native_executor": {
+    "checked_utc": "2026-12-08T07:19:52Z",
+    "status": "environment_unavailable"
+  },
+  "future_pure_prebound": {
+    "request": {
+      "expected_execution": [
+        48009637808,
+        147284225756,
+        "b2dc5cc9e0ee0642387ef2bb05ab044fc584f383"
+      ],
+      "archive": null,
+      "physical_request": [
+        "parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+        "6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24"
+      ],
+      "physical_job": [
+        "parameters/contact_H080_fixed_sync_return310_continue_six_accepted_steps_and_277_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+        "695e67f4e139e8dddd951b80035f00faf60ff5559ae05fc0c8103d8a1b207b70"
+      ],
+      "previous_receipt": [
+        "results/runs/48006481377/extension-1-read-H080-fixed-sync-return310-after-the-448-four-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+        "1dc01950e70049021cfbc8f4ec7e4cc73e727360a27ba54455901d22160102d1"
+      ],
+      "producer": [
+        "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+        "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+      ],
+      "physical_reader": [
+        "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+        "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+      ],
+      "compact_reader": [
+        "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+        "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+      ]
+    },
+    "expected_archive_name": "q151-extension-48009637808-1-H080-fixed-sync-return310-from-six-accepted-steps-and-277-fine-trial-tiles",
+    "archive_must_be_actual": true
+  }
+}

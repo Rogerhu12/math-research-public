@@ -1,0 +1,108 @@
+{
+  "schema": "q151-452-actual-archive-and-465-pure-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "archive": {
+    "run_id": 47975698215,
+    "job_id": 147172464533,
+    "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+    "archive_id": 16145967520,
+    "archive_name": "q151-extension-47975698215-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+    "archive_bytes": 3266804,
+    "archive_sha256": "7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0"
+  },
+  "official_artifact": {
+    "id": 16145967520,
+    "name": "q151-extension-47975698215-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+    "size_in_bytes": 3266804,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16145967520",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16145967520/zip",
+    "expired": false,
+    "created_at": "2026-12-08T07:41:51Z",
+    "expires_at": "2026-12-13T07:41:49Z",
+    "updated_at": "2026-12-08T07:41:51Z",
+    "digest": "sha256:7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0",
+    "workflow_run": {
+      "id": 47975698215,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "4b1e344a12c12bf376d372ae55c4c578024f531f"
+    }
+  },
+  "stop": {
+    "ref": "e2c05e9f458e8b099fca5cf6361e36879697b9c9",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47975698215/extension-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles/output/actual_positive_material_source_stop.json",
+    "bytes": 5156,
+    "sha256": "1cbe96440a87c590a28308384804f18773aa9f3a5d40110922eb96d0b6e73c03",
+    "git_blob": "1af07388259c5e1fa5ab45a62ade41e208eb4b08"
+  },
+  "actual_stop": {
+    "type": "TimeoutError",
+    "error": "Accepted penalty field and gradient saved"
+  },
+  "physical_source_manifest": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47975698215/extension-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles/run.json",
+    "bytes": 175502,
+    "git_blob": "9c999ab5db5b5da99387bd2b9df751424c2398d0",
+    "body_read": false,
+    "reason": "Original exceeds100000-byte read bound; actual job, source parameters and ZIP are the binding evidence.",
+    "ref": "83a61cdea352f79e20c893d1a66bd425ace0d48e",
+    "archive_location": {
+      "ref": "a583f4878757b0bd6a61adad0e4183f247e2bea2",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48006481377/extension-2-rules-refresh/archived_prior_manifests_4f20805d.json",
+      "bytes": 355,
+      "sha256": "a437ec18e025774fcc82d1100aee7c9da6bada6ca5e500138c10bfef7ecec3b7"
+    }
+  },
+  "reader": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_2009_tile_trial_4f20805d.py",
+    "bytes": 4783,
+    "sha256": "2bf41eedcd978ad32f587f18b69274b9545e5862d7934ffcb8ad9339c41d35d2"
+  },
+  "read_request": {
+    "ref": "c0f02a548537d3222504dee7e8f3574096ffa6e3",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_after_the_452_material_continuation_4f20805d.json",
+    "bytes": 2220,
+    "sha256": "52b7972ba4b52e6d9270b828f186bc45353d0e4f5ed589973793dbcd20dfb331",
+    "git_blob": "192d998c4cc61adadc94523bd4cb4b62f857ba3f"
+  },
+  "read_job": {
+    "ref": "c0f02a548537d3222504dee7e8f3574096ffa6e3",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_fixed_sync_return105_after_the_452_material_continuation_4f20805d_job.json",
+    "bytes": 494,
+    "sha256": "6d164dc34bb3dea6cd9477c12753b95a9caf90365e70b0cead8514785e7b79e9",
+    "git_blob": "9935b771daf253d820f26cb4b914c3caad46aa85"
+  },
+  "change": "Only archive=null in the verified prebound plan is replaced by the real452 artifact.",
+  "previous_actual": {
+    "ref": "96c4edf0585c3e733ee836a0160da1ef18506a56",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47973766151/extension-1-read-H040-fixed-sync-return105-439-field-and-current-material-trial/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 46551,
+    "sha256": "9be4738ea250f263fde3d4005b71a16c1277ea06198db5b372f0968e8cd09ab0",
+    "git_blob": "220fe4bbaf157260e7e93d70633bdbe28654174a"
+  },
+  "previous_field_source_review": {
+    "actual_receipt": {
+      "ref": "96c4edf0585c3e733ee836a0160da1ef18506a56",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47973766151/extension-1-read-H040-fixed-sync-return105-439-field-and-current-material-trial/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "bytes": 46551,
+      "sha256": "9be4738ea250f263fde3d4005b71a16c1277ea06198db5b372f0968e8cd09ab0"
+    },
+    "result": "No concrete unit, scale or stagnation defect identified from original worker/reader source and actual451 parent/trial.",
+    "reviewer_only_static": true,
+    "new_integrations": 0,
+    "changes": 0,
+    "important": [
+      "Parent uses actual rect8 projected gradient; uniform-only residual is a different source and cannot replace it.",
+      "Curvature estimates have Nmm units and yield dimensionless alpha.",
+      "Last four accepted energy drops remain above machine spacing of42.673Nmm.",
+      "Actual i21 alpha1 has2009/2218 uniform tiles with no rectangle/projected/decision yet; do not call it rejected or failed."
+    ],
+    "future": "Receive actual452 archive and use its saved parent/cursor; no restart or new gate."
+  },
+  "new_measured_452_field": null,
+  "new_primary_stationarity": null,
+  "new_convergence_comparisons": null,
+  "new_integrations_in_receipt": 0,
+  "actual_pure_run": null
+}
