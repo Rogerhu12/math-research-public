@@ -30,7 +30,7 @@ function spectrum(a) {
 }
 function waist(Q,control=0) {
   const B=5.5, R=.88, scale=R/(1+B/4), d=.09, cut=3*Math.PI/8;
-  const density=phi=>{
+  const density=typeof control==='function'?control:phi=>{
     const u=(phi-cut)/d;
     const v=u<=-1?0:u>=1?1:1/(1+Math.exp(-2*u/(1-u*u)));
     const H=Math.PI/3,t=phi/H,w=1-t*t;
@@ -85,11 +85,12 @@ function waist(Q,control=0) {
 function run(Q=512,N=1536,fraction='cut',emitRim=0,wordName='soft',control=0) {
   if(Q%4 || Q<32 || !Number.isInteger(Q) || !Number.isInteger(N) || N<32)
     throw new Error('Use a multiple of four in angle and positive radial resolution.');
-  if (!['soft','signed'].includes(wordName)) throw new Error('Use soft or signed.');
-  const word=wordName==='soft'?softChanges:defaultChanges; const model=createMeridian(word);let tr=model.summary(256).zeroK.tau;
+  const custom=wordName && typeof wordName==='object';
+  if (!custom && !['soft','signed'].includes(wordName)) throw new Error('Use soft or signed.');
+  const word=custom?wordName.changes:(wordName==='soft'?softChanges:defaultChanges); const model=createMeridian(word);let tr=model.summary(256).zeroK.tau;
   if(fraction==='cut') {
-    if(wordName!=='soft')throw new Error('The fixed tau cut belongs to the soft word.');
-    tr=tauCut;
+    if(!custom && wordName!=='soft')throw new Error('The fixed tau cut belongs to the soft word.');
+    tr=custom?wordName.tauCut:tauCut;
   }
   else if(fraction<0){let left=tr,right=tr+.04; const target=-fraction;
     if(model.at(right).K<target)throw new Error('Positive rim is outside local bracket.');
