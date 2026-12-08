@@ -101,3 +101,7 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 
 - [R595](results/R595-the-complete-nonlinear-output-flow-at-the-forty-seven-mode-root.md)：同一原R590/P46点的完整全角输出流非线性价格，未借旧R501常数。输入物理角带.005→.00225，固定度量/联合metric实际material H1dual体二阶余<1.271e9 e²/1.514e10 e*²；真实原两端χ=0开领用分量式保Hss·Htt+Hst²，实C²半径.001下固定/联合系数<3000/46300，逐cell可用不同半径。原κ外源仿射；polar非线性、全逆和强源恢复仍须。主证9309da11、端部90e99e72。
+
+- [R596](results/R596-forty-seven-meridians-and-two-complete-polar-cauchy-conditions-at-a-rotation-lock.md)（dafc784d）：同一固定宽原47材料经向/两完整Cauchy/α1693根。common-anchor附证55d6046d逐项含R591–595、真cap均值和全输入；紧后验E<2.762396081e−11、|ξ|<2.170102097e−7，完整未投影源<1.804e−11。固定高场ambient raw逆251248与Cauchy-following逆392015是不同算子。[同一点双逆块](notes/2026-12-08-e68bc6c3-R596-two-inverse-blocks.md)65c893fe给紧支输出完整E46逆593852和R594高逆5.674752，真实内部Gram及负体反馈保留；全有限接合仍须。
+- [R597](results/R597-complete-nonlinear-polar-rows-at-the-cauchy-matched-root.md)（857ef14e）：原两个完整regular极帽的全角与mean二阶隐式图，fixed/joint-scale归一DN余8.01e²/45e*²；真实Cauchy点原conormal primitive含自由坡，归一费6/34；合为实际material H1dual两帽余.00546e²/.031e*²。两次隐式反演、全部模式及北exact scale齐付，真植握后的解存续另付。
+- [R598](results/R598-a-quantitative-off-shell-kazdan-warner-estimate-at-the-matched-root.md)（dcae40d0）：在当前全Cauchy/真帽/C1盒内，原物理输出的离壳KW控制 \(|\kappa|\le33.1\|\mathcal R\|_{(H^1_{\rm mat})^*}\)。新的完整Green核L∞费<.175使真实曲率[.95,1.05]下配对>.8414939、材料测试H1<27.790433；Cauchy接缝正则化及实际R596全输入已证。未提前置κ=0，也未从该估计推得全逆或完整零。源5ebe20f3、短Q160收据b401f7ff。
