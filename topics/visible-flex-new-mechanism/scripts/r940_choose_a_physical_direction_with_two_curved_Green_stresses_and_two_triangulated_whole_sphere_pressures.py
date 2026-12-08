@@ -78,6 +78,35 @@ def gradient_columns(bank,level):
     return np.array(work)
 
 
+def quadrature_breakdown(rows,regs,green,angle,stream):
+    """The certificate is conditional on true integrals; this routine prices the same expressions discretely."""
+    gap2=0.;active_m=[];capacity=[];names=['waist','strip','side','outer_top','inner_top','pole']
+    stats=np.zeros((6,4));cells=[]
+    for (ids,V,B,w,A,area),reg in zip(rows,regs):
+        def derivative(a):
+            return np.einsum('nqik,ni->nqk',B,a[ids]-a[ids][:,:1],optimize=True)
+        u=green[ids]@V.T;gu=derivative(green);dh=derivative(angle);dh[:,:,0]+=1
+        rot=np.einsum('nqij,nqj->nqi',A,dh);rot=np.stack((-rot[:,:,1],rot[:,:,0]),axis=2)
+        diff=gu-rot
+        ga=np.einsum('nqi,nqij,nqj,nq->nq',diff,A,diff,w)
+        speed=np.einsum('nqi,nqij,nqj->nq',gu,A,gu)/area;f=1/np.cosh(u)
+        dm=(w*area*f*f).ravel();ds=(w*area*speed).ravel()
+        active_m.append(dm);capacity.append(ds);k=reg[0];gap2+=ga.sum()
+        dr=derivative(stream)-(f/np.sqrt(speed))[:,:,None]*gu
+        err=np.einsum('nqi,nqij,nqj,nq->nq',dr,A,dr,w)
+        stats[k]+=[ga.sum(),err.sum(),dm.sum(),(w*area).sum()]
+        for j in np.argsort(-ga.sum(axis=1))[:3]:
+            cells.append((float(ga[j].sum()),names[k],float(reg[1].reshape(ga.shape)[j].mean()),float(reg[2])))
+    m=np.concatenate(active_m);cap=np.concatenate(capacity);rank=np.argsort(-(m/cap))
+    cc=np.cumsum(cap[rank]);cm=np.cumsum(m[rank])
+    j=int(np.searchsorted(cc,gap2));used=0. if j==0 else float(cc[j-1]);benefit=0. if j==0 else float(cm[j-1])
+    if j<len(rank):benefit+=(gap2-used)*m[rank[j]]/cap[rank[j]]
+    return dict(per_chart={name:row.tolist() for name,row in zip(names,stats)},
+                chart_columns=['squared_primal_flux_mismatch','squared_stream_mismatch','sech_squared_mass','area'],
+                squared_green_flux_budget=float(gap2),sampled_bathtub_angular_norm_bound=float(2*np.sqrt(benefit)),
+                largest_angular_cells=sorted(cells,reverse=True)[:16])
+
+
 def reprice(level,W):
     out=[];beg=0
     for row,B in zip(level['rows'],level['frames']):
@@ -133,6 +162,9 @@ def main():
             raise ArithmeticError('the actual end-state material chart has changed')
         rows,n,waist,tail,summary=make_rows(atlas,angles,radial,3)
         g,p,theta=data['green'],data['test'],data['theta']
+        quality=quadrature_breakdown(rows,atlas.rows,g,theta,data['stream'])
+        (out/f'eighteenth-independent-primal-and-flux-cell-errors-{j}.json').write_text(json.dumps(quality,indent=2))
+        print('EIGHTEENTH_Q2_LOCAL_DECOMPOSITION',j,json.dumps(quality),flush=True)
         lam,J=independent_adjoint(rows,n,waist,g,p)
         X,M,labels,hard,gauge=physical_stress(rows,atlas.rows,g,p,lam,theta)
         if abs(np.trace(M,axis1=1,axis2=2).sum()-2*J)>5e-8:raise ArithmeticError('dilation work')
