@@ -14,7 +14,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：34径规、19全局、11真硬软、25几何＋8径规盘
+## A root：34径规、19全局、11真硬软、25几何＋11径规盘
 
 完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，原Q诊断与两全域目标分账。
 
@@ -24,9 +24,9 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 [11真硬软](notes/2026-12-08-the-saved-qualified-pilot-retains-the-actual-eleventh-global-sphere.md)：47990137498/J147220138106复用修正10的pilot000，4新H均返，α1/8接受，0重锥/探针/父PDE。两J.4720108140/.4826498550，D9.43549262/r.94454926/焦内余.0000955321，13268/10437站；与17支独立。父art16137446179/279938103B/5035f140b8bbb55f9ebdd437d111142ba4a861be5e2c896ce77a3475d5fb4708；原hard-offset whole/参数/loads名。新 **47996670356/J147241605135** 触2f4dded9/源7ca25b90/helper832e2c50，保独立合格pilot且用精确实际法向余量。证明ac355562见[正权/精确法向](results/R940-rechoosing-positive-focal-weights-on-one-actual-direction-preserves-the-whole-shrinking-ray.md)；新34/11源git精确校验已过，工件原token退避中。
 
-[25几何＋8径规真C²盘](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：47973408481，3400物＋36径规，log.1878542450/Gram.2066576262，原独立几何全门过，212482站/14744工作站。父art16135082554/24905239B/e9cb518d41d4343fbc5904e5b8a5746b73eca9752660ff0ad04713cc0806e211。后继 **47991613973/J147224946129**（触64c88061，源b59c1ea2/几何162dceba）自由D同步r=.1D+.001，保选中拒步双足，正在科学执行；下父必须从保存D恢复。原不可行混合24步不用。
+[25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129**（触64c88061、源b59c1ea2/几何162dceba）从8父真增3步，16锥/4389.857s；log **.1666745507/Gram.1813697267**，D **9.397144976469248/r.9407144976469248**，原有限几何全门过。212482站、**16581工作站/384保留双足**。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**；whole/参数为free-diameter-and-strict-common-radial-metric名。后继须真恢复此D与全站/双足，禁重跑8父。球心后继源7964809b/40fa07e1、helper fde0a96a已备，下一只接此11场。
 
-[有限球心/八次全时法球式](results/R940-a-convex-ball-center-remainder-and-an-eighth-degree-polynomial-control-true-finite-rolling-steps.md) df1d6e6d；真实盘新七维中心余量及选定远足保留源已备，近足/自足仍付原完整检查，只接47991613973实际末场。
+[有限球心/八次全时法球式](results/R940-a-convex-ball-center-remainder-and-an-eighth-degree-polynomial-control-true-finite-rolling-steps.md) df1d6e6d；七维球心余量和远足保留，近足/自足仍付原检查。连续全时管与共同g未完成。
 
 ## B global：整环真通量与内部面积密度
 

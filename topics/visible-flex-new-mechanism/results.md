@@ -476,3 +476,5 @@
 
 - [全实pitch连续分支、宏标真短路及平面截面的整度量](results/R940-the-entire-signed-bour-branch-and-a-short-return-route-exclude-the-artificial-chord-while-registering-all-genuine-planar-sections.md)，35ac5f4f。
 - [两端实际滚动截面与有向余隙](notes/2026-12-08-true-rolling-ellipse-sections-preserve-all-physical-meridian-lengths-and-expose-the-directional-radius-and-second-derivative-costs.md)，a96aa303。真实弧长反演后仍未过整厚度。
+
+- [自由D三个真步保留第11个严格几何C²径规双盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：47991613973；log.1666745507/Gram.1813697267、D9.397144976469248，16581站/384真双足，完整有限门不放宽。仅续此末场。
