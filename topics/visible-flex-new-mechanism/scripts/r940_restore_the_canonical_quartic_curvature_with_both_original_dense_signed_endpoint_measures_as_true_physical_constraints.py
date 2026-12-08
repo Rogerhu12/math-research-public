@@ -1,6 +1,5 @@
 """Restore the new held focal contacts of the twelve-step harmonic-chart family, with fixed diameter cap and independent whole-tensor prices."""
 from pathlib import Path
-from shared_covector import signed
 from normal_density import Samples
 import json
 import numpy as np
@@ -100,16 +99,19 @@ def main():
             v=sites(t,p,state,keep);v.isfirst=(t==0.)
             v.positions=Samples(p.c,v.x,p.n,p.b).field(v.h)[:,0]@v.L.T*v.scale
             sides.append(v);X.append(v.positions)
-        value=np.array(signed(*X,rr))/(cap*lam)
-        if not der:return value
-        rows=[]
+        value=[];rows=[]
         for i,r in enumerate(rr):
             w=np.asarray(r['weights'],float);w=w/w.sum();q=np.asarray(r['labels'],int);a,b=X[0][q],X[1][q]
             ma,mb=w@a,w@b;U,d,V=np.linalg.svd(((a-ma).T*w)@(b-mb));sg=r['sign']*np.linalg.det(U@V)
-            rot=(U*np.array([1.,1.,sg]))@V;rc=dict(r,T=rot,translation=mb-ma@rot,lower=value[i]*cap*lam)
+            rot=(U*np.array([1.,1.,sg]))@V;tr=mb-ma@rot
+            lower=float(np.sqrt(w@np.sum((a@rot+tr-b)**2,axis=1)))
+            value.append(lower/(cap*lam))
+            if not der:continue
+            rc=dict(r,T=rot,translation=tr,lower=lower)
             row=sum(embed(fd.endpoints(*X,rc,cap*lam,side)[None,:-2],t,T) for t,side in zip((0.,1.),sides))
             rows.append(-row)
-        return value,vstack(rows,format='csr')
+        value=np.asarray(value)
+        return (value,vstack(rows,format='csr')) if der else value
     assert np.max(abs(baseline/lam-motions(C)))<5e-10 and motions(C).min()>.3015
     print('retained physical witnesses and restored baseline',len(keep),motions(C),flush=True)
     def bank(it):
