@@ -375,3 +375,5 @@
 - [精确开腰的整极射线注册](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)在同一物形给全相对Gram [ .69156,1.46223 ]、log峰.379960；重新优化全3796992足SPD余>.137828，极帽焦仍过界。
 
 - [真实19+2整球及整个移动面板族的达标法管与同相双宏](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)：2330231真实新物外环叶/零余，正流补整球；r=.9529041832074551>D/10，全时面板同管；τ=3.99、4中同一相δmat>2.87757、δE>8.9e−9。共同g仍未完成。
+
+- [共同度量联时校正的抛物点条件](results/R940-a-nonflat-parabolic-material-point-forces-quadratic-time-contact-in-the-shared-metric-normal-symbol.md)：在精确环面的非平抛物点，固定核向的法曲率随核线转角平方消失。相邻两时的任意横应变校正若有全右逆，其范数至少按时间间距的逆平方增长；特殊可积残差仍可满足相容式。
