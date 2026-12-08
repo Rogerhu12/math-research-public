@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1452（两有理点的水平Weil配对与原有限域符号的精确主阶）**。固定E225的两个独立有理点在完整辅助射线条件下具有满Kummer像。JLK原Robert determinant、高权整降层及BSS第一Fitting等式给两锚公式，无须除以被测辅助素的坐标；同一研究p的所有原q符号满足d_q²=C_p b_q²至统一有界精度损失。原p处双指数归一、反向tame生成元及严格群长度给有限时v_p(C_p)=v_p#Sha(E225/Q)[p∞]，无限时C_p=0。Weil配对为单位的辅助q有正密度，但无限多个研究p上的C_p非零仍未证。[完整证明](results/R1452-the-horizontal-weil-pairing-and-the-order-of-the-original-split-prime-symbol.md)。
+
 - **R1451（完整算术酉群与三条原对数周期的有限普通Brandt模型）**。二变量完整连通Fourier和、原theta相位及Schur作用给整个旧同余酉群的真实测度协变。Eisenstein自对偶二元Hermitian格的最短向量论证给精确格传递和固定有限旧状态；原测度投影为特征值π+π̄的普通树边界分布。两张真旧表及两个原标记轴的四个对数周期精确三角读取E−648、E−200、E225；全Sym^k系数和输出多项式也保留。非零高权张量与指定原对数周期非零仍有区别，无穷研究素数的非零尚待证明。[完整证明](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)。
 
 - **R1450（固定E225通常Sha主部的单辅助素数有限域证书）**。同一辅助有理q的两个K素同时满足原E225的p^h同余，而χ−8(q)=−1使原秩零参考的两Euler因子为单位。完整Robert双变量类、原p处积分归一和BSS两阶导出给坏Sha时反对角级数落在(p^h,T³)，两真实Gauss因子恰留下q单位。实际权Tr(f(u)/i)为整数，有限域乘积W_q的p主阶若至少p^{⌊h/2⌋+1}便证整个通常Sha[p∞]有限。相容辅助素有正密度，但所需阶的见证、尤其无限多个研究p的见证，尚待证明。[完整证明](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)。
