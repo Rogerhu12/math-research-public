@@ -110,3 +110,47 @@ root ledger写入CAS409后立即native pull无环境，再发实际CI；20:39:12
 每条原双README blob都未变；root另亲读北完整正式证及其实际pull记录。首负波在blob:none部分checkout上用ls-tree -l查询字节，触发海量懒blob请求；cc19d1f8改为真实Git tree API精确计数并仅取消旧run48162155350，成功新run保存所有新试场，不重复已成科学。21:19完整题199922528B/18230files、tree342f02bfc5b609a7e94d1003709236fc45b1f449、余77472。21:35:19.291840Z完整题199965783B/18234files、treec9259a1b844d4b9dba26c0e5b710ded2987ef9fd、余34217。
 
 21:24:01共享API再次403；21:26单probe仍403，21:29:42恢复200。21:24:55原生重试仍Selected environment unavailable。期间保持数学推导/可恢复草稿，未把失败/旧日志回读记作新pull。端口workflow CAS409后amp立即native尝试失败，root实际CI rebase/pull21:35已完成，amp读双规后再推cbf5a54a成功。
+
+## 21:56–22:42 actual pulls, the moving-root comparison, and resumed segments
+
+| Actual UTC 2026-12-08 | Complete HEAD | Run/job and reader |
+|---|---|---|
+|21:56:14.200060150Z|8356e2c6278976807a23984742fc70a260eaae5f|48168663268/147840359185, root personally read, full saved forward residual|
+|21:56:40.375340617Z|766db8d7146fbd8ade92d09f7b44f51f2adfb09d|48168663268/147840359630, root/global personally read, full saved reverse residual|
+|22:00:12.166829556Z|9f97842cbae16bd6600b9676283e7dad3f4d56d1|48170098791, amp personally read, both spectral terminal witnesses|
+|22:01:47.076063981Z|59531ed8e10477258eb23f245597acff38a0977b|48171757146/147851250087, amp personally read, expanded single southern column|
+|22:02:05.661856466Z|930dc0cbdebb0a64810f5fd3e2648a9ff4f17345|48170352555/147846338518, matching personally read, complete 2032 radial recovery|
+|22:02:42.205120545Z|010e9eb6b146dabb3e2125e8a7a8ea39ea84f62c|48171659202/147850918117, matching personally read, four exact retained input archives|
+|22:08:41.639256849Z|a3d8c4e7817f214b3026910e22328833ac9272f4|48173056938/147855784712, amp personally read, northern conormal reconstruction|
+|22:36:31.699201503Z|d2e52c7ec21b2cbbd4385fe2a1d78ae075b4974e|48178158508/147873633086, root personally read, true incoming body data|
+|22:36:56.399767786Z|b1aacebaebbc389b32a24b55f1941214b6b56eba|48178212446/147873821782, matching personally read, resumed sweep planner|
+|22:39:59.100Z|fb675b9fe9f8888eb4a48a50422d91699618fb8f|48177949606/147872899091, amp personally read, reverse adaptive piece 7|
+|22:42:28.533462Z|67d77ba555e587f7defaaab241a8b78013bd10a1|47969585632/147877346045, root and amp personally read, actual rebase/pull after conormal workflow CAS|
+
+Every listed pair of rule blobs remained
+b9484a599d60e395cafa7258690df32bca330fc2 and
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. The 102 original sweep segments'
+individual actual pulls and repeated block pulls are also preserved, read
+from their original log ZIP by the resumed planner, as
+original-actual-rule-pulls.json in its signed-angular-sweep-partition
+artifact. That planner found 26 complete usable segments and schedules only
+the 76 missing segments with at most six running simultaneously.
+
+22:17:20.480Z, adaptive setup measured tree
+328145418281d2aed52d411744866d51e1ec861f at 199972554 bytes / 18243 files.
+22:36:33.298Z, the incoming-body job measured tree
+77037c8e05a15eaed5fd435807949c09d6dd237d at 199982477 bytes / 18244 files.
+22:42:30.463669Z, the actual pull job measured tree
+541f2a58d1353c1a4f8b1df3842f8a4d1043a5ea at 199934759 bytes / 18246 files,
+with 65241 bytes available. These are actual recursive Git-tree sizes,
+not lazy-fetching ls-tree -l estimates.
+
+22:19:32 shared API 403 stopped connector traffic. Root's 22:25:05 probe
+still failed; 22:34:54 succeeded with the unchanged root rule, followed by
+the unchanged topic-rule read. Native execution at 22:23:33 was still
+unavailable. Mathematical work and recoverable drafts continued.
+At 22:41:49 the new cap-pricing workflow encountered a non-fast-forward
+contents CAS conflict; amp immediately attempted native pull, which failed.
+Root started the pure job at 22:42:13, read the actual later pull above,
+and amp independently read it before successfully retrying cd5904e65.
+Failed probes and old-log rereads are not counted as fresh pulls.
