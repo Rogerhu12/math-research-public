@@ -101,7 +101,7 @@ class Collar:
         self.normal_base=np.cross(Dt,Dz);self.normal_base/=np.linalg.norm(self.normal_base,axis=-1)[...,None]
         self.V=[];self.der=[]
         for j in range(5):
-            val,fp,fpp=profile(z,j);fp=fp/xiz;fpp=fpp/xiz
+            val,fp,fpp=profile(z,j);fp=fp/xiz;fpp=fpp/(xiz*xiz)
             P=-u*fp/(2*np.sqrt(Dv));Q=u*val-w*fp/(2*np.sqrt(Dv))
             Pt=-ut*fp/(2*np.sqrt(Dv))-P*vt/(2*Dv)
             Qt=ut*val-wt*fp/(2*np.sqrt(Dv))+w*fp*vt/(4*Dv**1.5)
@@ -126,6 +126,18 @@ class Collar:
                         self.der.append(np.stack((df[:,None,:]*f1[None,:,None],f0[:,None,:]*fz[None,:,None]),axis=-2))
         self.V=np.stack(self.V,axis=-1);self.der=np.stack(self.der,axis=-1)
 
+    def independent_position_derivatives(self):
+        z=self.z;at=np.polynomial.legendre.legvander(z,len(z)-1)
+        dat=np.stack([Legendre.basis(j).deriv()(z) for j in range(len(z))],axis=1)
+        mat=np.linalg.solve(at.T,dat.T).T
+        y=self.V[...,:5];d=self.der[...,:5]
+        computed=np.einsum('jk,tkah->tjah',mat,y)
+        zerr=float(np.max(abs(computed-d[...,1,:,:]))/np.max(abs(d[...,1,:,:])))
+        terr=float(np.max(abs(derivative(y)-d[...,0,:,:]))/np.max(abs(d[...,0,:,:])))
+        xz=float(np.max(abs(np.einsum('jk,tkh->tjh',mat,self.X)-self.initial[...,1,:]))/np.max(abs(self.initial[...,1,:])))
+        if zerr>2e-7 or xz>2e-6:raise ArithmeticError(('independent position versus declared z derivative',zerr,xz))
+        return dict(relative_dz=zerr,relative_dt=terr,base_dz=xz)
+
     def geometry(self,c,static):
         X=self.X+self.V@c;D=self.initial+self.der@c
         TT=derivative(D[...,0,:]);TZ=derivative(D[...,1,:])
@@ -139,6 +151,7 @@ class Collar:
         B=np.stack((dot(TT),dot(TZ),dot(TZ),dot(ZZ)),axis=-1).reshape(X.shape[:2]+(2,2))
         ci=np.linalg.inv(np.linalg.cholesky(D@D.swapaxes(-1,-2)))
         k=np.linalg.eigvalsh(ci@B@ci.swapaxes(-1,-2))
+        if static is None:return float(abs(k).max())
         x0,n0=static;xx=np.vstack((x0,X.reshape(-1,3)));nn=np.vstack((n0,normal.reshape(-1,3)))
         rr=1.716;out=xx+rr*nn;inn=xx-rr*nn;tree=cKDTree(xx)
         return dict(collark=float(abs(k).max()),ordinary=float(min(tree.query(out)[0].min(),tree.query(inn)[0].min())-rr),
@@ -148,7 +161,8 @@ class Collar:
         total=self.V.shape[-1]
         if norms is None:
             norms=np.sqrt(np.sum((self.V*self.weights[...,None,None])**2,axis=(0,1,2)))
-        self.V/=norms;self.der/=norms
+        if not getattr(self,'normalized',False):
+            self.V/=norms;self.der/=norms;self.normalized=True
         ref=self.initial+eps*self.der[...,0]
         self.G=ref@ref.swapaxes(-1,-2)
         self.Ci=np.linalg.inv(np.linalg.cholesky(self.G))
@@ -176,13 +190,28 @@ def main():
     C=10/choice['a']
     x0,n0,xi,x=pairs[meshes.index(choice)][1];outside=(abs((xi/C-1.8)/.65)>=1)|(abs(x)>choice['a']/2)
     static=(x0[outside],n0[outside])
-    trains=Collar(sp,C,40,32,3,5);held=Collar(sp,C,88,72,3,5)
+    trains=Collar(sp,C,48,36,3,5);held=Collar(sp,C,128,80,3,5)
+    verification=held.independent_position_derivatives()
     # Set one absolute nonzero amplitude and keep it at all subsequent phases.
     W=trains.initial;I=np.linalg.inv(np.linalg.cholesky(W@W.swapaxes(-1,-2)))
     DY=I@trains.der[...,0];p=float(np.linalg.eigvalsh(DY@DY.swapaxes(-1,-2)).max())**.5
     eraw=.013/p;eps=eraw*np.linalg.norm(trains.V[...,0]*trains.weights[...,None])
     norm=trains.coordinates(eps);held.coordinates(eps,norm)
     nr=len(norm);unit=np.zeros(nr);unit[0]=1.
+    # Reprice the original nonzero slope setting before choosing a different
+    # working amplitude that leaves focal margin on this explicit changed input.
+    probe=[held.geometry(sign*eps*unit,None) for sign in (-1,1)]
+    initial_eps=eps;choices=[]
+    for exponent in range(28):
+        candidate=initial_eps*2.0**(-exponent)
+        kappas=[held.geometry(sign*candidate*unit,None) for sign in (-1,1)]
+        choices.append([exponent,candidate,kappas])
+        if max(kappas)<.56:
+            eps=candidate
+            break
+    else:raise ArithmeticError('no curved-collar focal allowance')
+    eraw*=eps/initial_eps
+    trains.coordinates(eps,norm);held.coordinates(eps,norm)
     V=(trains.V*trains.weights[...,None,None]).reshape(-1,nr)
     # Keep one actual material projection on the chord between the known endpoints.
     A=V[:,0]@V;A=A/float(A@unit)
@@ -206,7 +235,8 @@ def main():
                            physical_rms=float(np.linalg.norm(V@v)),free_coefficients=float(np.linalg.norm(v-target*unit)),geometry=held.geometry(v,static)))
         coefs.append(v)
     out=dict(physical_surface=meshes,C=C,raw_amplitude=eraw,amplitude_in_world_rms=eps,relative_peak_gradient=.013,
-             true_inner_width=float(held.u.max()),true_outer_width=float(held.u.min()),rows=prices)
+             true_inner_width=float(held.u.max()),true_outer_width=float(held.u.min()),rows=prices,independent=verification,
+             original_fixed_slope_focal=probe,actual_chosen_gradient=.013*eps/initial_eps,working_trials=choices)
     print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
     with open('actual-fixed-sign-metric-seven-phase-whole-surface-relative-collar.json','w') as f:json.dump(out,f)
     np.savez_compressed('relative-whole-torus-seven-actual-states-and-changed-metric.npz',z=held.z,t=held.t,
