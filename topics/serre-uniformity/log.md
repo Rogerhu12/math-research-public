@@ -220,3 +220,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域实际三线χ的指定Frob/精确ramification存在性等价W中有限V_T的单位—Cl(W)[2]—Cl(W)/2方程；可行χ给候选S4域，未等同实际E。所有allowed twists D_b的Sel₂在11局部全零；四域strict-at-3子群于d全部落同一固定d₀线。给一曲两点整参数族与五域逐项有限域证书，排任意粗糙正非cube B及无穷不同W，含原exact全N小素检验。
 核验：19241源root/height全文独审，root有限域独算roots/points/参数恢复/Legendre全通过；ray充分性、transfer到S4、strict-at-3量词及CRT/Eisenstein均逐项核；Stoll §1 primary直接读。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md完整证明及五表同步。
+使用真正z=c₄+b_Rt^e与Norm(z)=c₆²定χ_t1(3)=−、χ_t2(t/t₀−1)=−(m/3)，并给所有d处uniformizer真值及固定(B,d,d₀)至多一个m mod3。全Sel₂(D_b)无需strict-at-3，满足同一d₀坐标η₀=[(mB/3)(−1)^v₃b(b/3^v₃b|3)]^j₃。构造D₁、D₋₁两点均3处非零、d处零的整参数族，两符号相反而矛盾；五域数表及任意粗糙正B、无穷不同W均完整，非另造候选χ。
+核验：13451源f73174695b72dcfa4bffec91384b4365e0137749经root/height全文独审；root独算五域全部参数等式、根和Legendre。e2标签、2-torsion derivative3、Hilbert self-pairing、完整Selmer局部norm、双twist相反符号及CRT均核。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。

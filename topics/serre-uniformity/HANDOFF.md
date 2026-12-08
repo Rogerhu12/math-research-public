@@ -47,3 +47,13 @@ splitinert已2033ec7bf277d563a73d919a9c1f3c267ba35470推并immutable blob2c10a60
 
 
 本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：raysymbol
+
+**R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups**（已证明）：[完整证明](results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md)。使用真正z=c₄+b_Rt^e与Norm(z)=c₆²定χ_t1(3)=−、χ_t2(t/t₀−1)=−(m/3)，并给所有d处uniformizer真值及固定(B,d,d₀)至多一个m mod3。全Sel₂(D_b)无需strict-at-3，满足同一d₀坐标η₀=[(mB/3)(−1)^v₃b(b/3^v₃b|3)]^j₃。构造D₁、D₋₁两点均3处非零、d处零的整参数族，两符号相反而矛盾；五域数表及任意粗糙正B、无穷不同W均完整，非另造候选χ。
+
+核验：13451源f73174695b72dcfa4bffec91384b4365e0137749经root/height全文独审；root独算五域全部参数等式、根和Legendre。e2标签、2-torsion derivative3、Hilbert self-pairing、完整Selmer局部norm、双twist相反符号及CRT均核。
+
+
+本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
