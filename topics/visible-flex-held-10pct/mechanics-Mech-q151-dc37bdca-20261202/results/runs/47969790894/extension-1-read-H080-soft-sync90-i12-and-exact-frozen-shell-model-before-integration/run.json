@@ -1,0 +1,39 @@
+{
+  "attempt": "1",
+  "case": "read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.json",
+      "--plan-sha256",
+      "70b564f7e6645bb04b5e1d30f8c98b95412fa5bd5b3feea9cb9e8cf8de3b41fa",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-soft-sync90-i12-and-exact-frozen-shell-model-before-integration",
+    "script": "read_H080_soft_sync90_saved_i12_direction_and_rebuild_the_signed_shell_projection_4f20805d.py"
+  },
+  "outputs": {
+    "H080_signed_i12_direction_and_projected_shell_model_preflight.json": {"bytes": 10378, "sha256": "07f4d8b1e533b11c491c53959b5637b499d0b0fc3559b1827995289d610c771b"},
+    "W1_native_material_capture/capture.json": {"bytes": 1779, "sha256": "421f7d05567a9c7866e51003774db0a9b3674e8ec05e0fe9f5820bdee25f85ac"},
+    "registered_blob_prefetch.json": {"bytes": 24761, "sha256": "9d1dd136202e6266c0afdf1c5743c7b1101eabe9cf265cb1445706213c4cc30f"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "9f4d068952d764ba5c4b534925366d8a75f8c1ad1613509be456d18736c6bb4b"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "0de40c39e11bc54a1328b2c4cfe32a962e1bf8fd851699e97bc757da2da6f931",
+  "run_id": "47969790894",
+  "script_sha256": "4f40e89041674a4abec1bb4ff12e7895b5afe2aaaffd3a3d21b621ef5c3fcbb8",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "aae9ad1ddf1813f3dea31e1b63bdc318dcf8448a"
+}
