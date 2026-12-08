@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-two-parameter-flags-121-20261208.md)逐字保留截至121的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
+root唯一tree/ref/issue写者；original追实际原曲线的完整函数，literature追Hilbert族与原角，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-two-parameter-flags-121-20261208.md)逐字保留截至121的结论、规则、来源和同步史，并链接更早全部归档；[索引](results.md)。issue85中122评论7531395253、121评论7531031684、120评论7530737461、119评论7530591895、118评论7530528344、117评论7530452456、116评论7530324503、115评论7529101743、114评论7528802661、113评论7528586305、109–112评论7528556340均给真实提交。
 
 ## 文献与来源
 
@@ -26,7 +26,7 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。 提交ee5bc231a96242a04129cb6ffa1d5338e257aae0。
 
-第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。 本提交。
+第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。 提交aded406009c9a4f833c9e0a5e5b20f8e5745e275。
 
 ## 正在继续的原对象
 
@@ -38,22 +38,22 @@ root唯一tree/ref/issue写者；original追实际原曲线的完整函数，lit
 
 ## 同步与规则
 
-- public_read_commit: 609a3977ad712faa2950cb43ecf0a0676992a7f0
-- public_pull_observed_utc: 2026-12-08 20:32:25 UTC
-- private_read_commit: f2c904028be4b1b663365415c696a83a50eec82b
-- private_pull_observed_utc: 2026-12-08 20:35:07 UTC
+- public_read_commit: e2968b19ae98cf43a1729880bd07170cc7c677ec
+- public_pull_observed_utc: 2026-12-08 21:12:37 UTC
+- private_read_commit: 79ab8ffb979945d25fe0e36ae5ff40264328c1c3
+- private_pull_observed_utc: 2026-12-08 21:14:21 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误；渠道恢复后两库actual partial clone/pull均成功，完整日志已读，三规则无变、树clean。[source47回执](notes/source-sync47-and-the-complete-exceptional-frame-20261208.md)。run48154663976/job147790667752；下次公/私实际pull应在21:32:25/21:35:07 UTC之前。
+source46两库真实partial clone及pull成功，完整日志已读、规则无变、树clean；[回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。source47因20:14–20:30 REST配额与native502延误；渠道恢复后两库actual partial clone/pull均成功，完整日志已读，三规则无变、树clean。[source47回执](notes/source-sync47-and-the-complete-exceptional-frame-20261208.md)。run48154663976/job147790667752。source48两库actual partial clone/pull亦成功，完整日志已读、三pins不变、clean；[回执](notes/source-sync48-and-the-marked-miller-surface-20261208.md)。run48162393282/job147818088671；下次公/私actual pull应在22:12:37/22:14:21 UTC之前。
 
 native最后路径/tmp/sha-pair-053b0974-public-1838与/tmp/sha-pair-053b0974-private-1838；执行器离线，20:22探测仍502，恢复后重建两库partial checkout。native可用优先git；每pull只读规则diff并立即执行，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API回退只在native不可用时用，fresh parent与lease，不算actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行。根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。文件只本会目录，凭据只CLI瞬时不写文件或提交。
 
-- api_fallback_checked_commit: 830c2fd221d6292b7032725bfe1451bb35d65aa8
-- api_fallback_checked_utc: 2026-12-08 21:11:32 UTC
+- api_fallback_checked_commit: daa872d2b5b2a8b2967d327a9411c4979cec17ac
+- api_fallback_checked_utc: 2026-12-08 21:20:40 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source47后global复查issue84，已登记2098f8fd/7528822908直接沿用；没有已证明的全有限处净预算或跨p非零。122已完成根审与original独审，重点继续交积T(t)的完整零极除子，不能把T(Q)与J(O,O)直接等同。
@@ -62,4 +62,4 @@ source47后global复查issue84，已登记2098f8fd/7528822908直接沿用；没�
 
 Bachmann v1四Lemma的本轮复读已对上[早期登记](notes/literature-status-20261205.md)的Lean f4299ce核验；母题12/07薄Cheb结论dd24e9d已含1/80供给，直接沿用，不重复作新进展。137/219的真正ordinary预算来源是3eb285ac，不与母题同号E17/E34的R192混用。20:54 native仍502。
 
-21:06 UTC核public最新根/题面blob均未变；native21:04仍不可用。source48请求随本提交触发现有两库actual partial clone/pull，完整成功日志读完前不记完成。原源deadline仍21:32:25/21:35:07 UTC。
+21:17 UTC已完整读取source48成功日志；native21:16:58仍不可用。122已评论附真实SHA；固定整数dilation矩阵与全部普通/惰素数成本继续核算，未将旧Krylov模p公式重登为新。
