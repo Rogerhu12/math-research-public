@@ -36,3 +36,13 @@ root负责完整正式证明及五表；global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：threeunit
+
+**R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles**（已证明）：[完整证明](results/R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles.md)。在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
+
+核验：源8bd657c9/2cf269e2全文10767根审；两分支norm恒等式、非域Z/P线计数、共享m/j、完整5维Kummer及perfect-product相交逐项核；惰性基础a541f4d2不可变全文已同。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

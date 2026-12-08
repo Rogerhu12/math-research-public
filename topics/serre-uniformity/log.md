@@ -358,3 +358,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 真实半点在q=23mod24的惰性对侧pole强制g∈T_q^(4P)，在q=11mod24强制同一全局m=2k+1满足u6^m=u2^±2于T_q/T_q^(4P)。完整q=−1modP时前者给q+1≥4P log(2q²)/log3；后者两prime可各自通过而共同m不相容。两类失败均可同时保留固定F/B真实模p迹和另一半点所需奇偶订单条件；单prime可排两half。全列数字证书根执行通过，密度不当成原pole必出现。
 核验：源a3b9941c/64fe6d57全文19581已root审；完整展示JS root执行62ms全通过，核两quadratic因式分解、共享k、p^h Kummer独立、Goursat full product及solvable/2-field相交。
 实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles.md完整证明及五表同步。
+在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
+核验：源8bd657c9/2cf269e2全文10767根审；两分支norm恒等式、非域Z/P线计数、共享m/j、完整5维Kummer及perfect-product相交逐项核；惰性基础a541f4d2不可变全文已同。
+实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

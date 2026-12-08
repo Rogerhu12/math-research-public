@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles**（已证明）：[完整证明](results/R2117-three-norm-one-units-and-one-global-exponent-at-split-opposite-poles.md)。在每个q=1mod24P的真实对侧pole，g/u2/u6三坐标必须同属两分支共六条线，且全部prime共用同一m,j；P可非素且p|m仍有效。先证2,3,g,u2,u6完整Kummer秩5，再保留固定quartic、两参考完整模p及原有rational power条件，给精确联合必要密度界。原p精确深度同余进一步降至每prime至多12线；两个prime可各自通过而j互斥，单split prime亦能排两half。未假定实际pole随机或必含拒绝prime。
+
 **R2117-norm-one-power-residues-at-both-inert-opposite-poles**（已证明）：[完整证明](results/R2117-norm-one-power-residues-at-both-inert-opposite-poles.md)。真实半点在q=23mod24的惰性对侧pole强制g∈T_q^(4P)，在q=11mod24强制同一全局m=2k+1满足u6^m=u2^±2于T_q/T_q^(4P)。完整q=−1modP时前者给q+1≥4P log(2q²)/log3；后者两prime可各自通过而共同m不相容。两类失败均可同时保留固定F/B真实模p迹和另一半点所需奇偶订单条件；单prime可排两half。全列数字证书根执行通过，密度不当成原pole必出现。
 
 **R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test**（已证明）：[完整证明](results/R2119-the-complex-disk-total-height-and-actual-Cartan-depths-of-the-quadratic-neighbor-test.md)。把同一精确G延至固定复盘，真实Y下降Q故tors阶≤12；短log必零，Jensen跨所有大J计数，−p logN_p与有限处全J分母总预算精确抵消。对所有有理J含整J，只要Y tors即h(J)≤p(p−3)/4 log((p²−1)/(p−3))+O(p logp)，大复点总高度亦O(p²logp)。消费原R1838线性全深度周期界：充分大p的真p³层或任三枚≥p原层因子迫指定二次Mordell靶正Q秩；真p²整J但Y tors者每p至多O(logp)。未把正秩/浅层当已排。
