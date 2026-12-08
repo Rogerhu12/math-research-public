@@ -61,3 +61,18 @@ Integrate the Jacobi equation with this $\ell$ simultaneously. The final first-v
 All tested rays reached the rim. On the corrected field the smallest material radial cosine was $.9741358$, while the largest world angle obliquity cosine against the boundary tangent was $.2259631$. Refining 96 starting angles and 384 steps to the reported grid reduced the numerical discrepancies in the two independent endpoint identities from $.012984$ and $.030959$ to $.001751$ and $.006345$. The interval proof in the first section requires no numerical minimizing-geodesic assertion.
 
 At a fixed physical material rim point, with the pole and boundary held fixed and a smooth branch of geodesics, the derivative of its geodesic length in world direction $Z$ is $\int T_{\rm unit}\cdot dZ$. The endpoint-angle term is already removed by using the same physical rim label. This yields a physical load from all the actual rays. Source commit **c38cde4dde8aa137c0eb6add5d1da24bbacff4f3**, blob **f94d7f4f49db127b35654d6bff398c9198468f6e**, trigger **a416474825ce355e3a7dc0942a68a3b8ad11d0f2**, run **48131980879**, job **147710274854**, artifact **16200086530** (3628478 bytes, SHA256 **20190b94021a803b8e98c87f9c9267f0834f9b612237d6a7590243ed39aa3d1c**).
+
+## One complete physical step from the distance variations
+
+At each registered rim point the first variation of distance supplies a row on every world coefficient. The finite physical change used 7 interior radial splines, 25 real angular functions and three Cartesian components, with zero two-jets on the original pole and rim. The same least-squares direction used 280 current principal-curvature constraints and 280 true material Gram constraints. The selected trial used one eighth of the coupled direction. New nonlinear geodesics were solved on each candidate field that met the initial size and rank filters. The retained field was then evaluated on all 385 by 4096 physical sites and a separate 192-angle, 768-radial-step geodesic grid.
+
+| Quantity | Four-control starting field | New physical field |
+|---|---:|---:|
+| Minimum exit length | 5.376091 | 5.405814 |
+| Maximum exit length | 5.608497 | 5.611473 |
+| Largest interior $|2\log(j/J)|$ | .822419 | .731031 |
+| Largest absolute logarithmic Gram eigenvalue in the original material chart | .310579 | .294604 |
+| Maximum absolute principal curvature | 1.413279 | 1.367876 |
+| Twice maximum world radius | 9.517335 | 9.523726 |
+
+The registration-aware distance RMS on the working rays changed from $.024942$ to $.021778$ relative to the target length. The full new Gram range is $[.7448271,1.2581701]$. The determinant defect is $1.0715661$ and the physical principal-curvature maximum still exceeds $1/.955$. The rigorous path bounds for the preceding four-parameter family do not transfer to the changed field. Source commit **79920320db4b0515483bbc29d9bfd695e6c35850**, blob **a5a50adb9169e701b2ef0b590cc7f91dfad1bc3e**, trigger **6884061110c28737bd33d8685d6719f661fd2a2c**, run **48133288268**, job **147714937183**, artifact **16200282382** (1773135 bytes, SHA256 **3ccd2cfcf8f6565a0f41dab0dbd095bbe77801acbdd446315a08964f4484cf15**).
