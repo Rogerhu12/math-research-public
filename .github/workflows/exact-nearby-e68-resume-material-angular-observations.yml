@@ -1,0 +1,386 @@
+name: Resume the remaining radial segments with six workers
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-resume-material-angular-observations.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '4'
+jobs:
+  partition:
+    runs-on: ubuntu-latest
+    outputs:
+      segments: ${{ steps.map.outputs.segments }}
+      joins: ${{ steps.map.outputs.joins }}
+      any: ${{ steps.map.outputs.any }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159484829
+          github-token: ${{ github.token }}
+          name: certified-physical-segment-exteriors-48159484829
+          path: ${{ runner.temp }}/exteriors
+      - id: map
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          mkdir -p "$RUNNER_TEMP/check"
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_complete_angular_sweep.py config "$RUNNER_TEMP" "$RUNNER_TEMP/map.txt"
+          python - <<'PY'
+          import json, os, pathlib, re, subprocess
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])
+          keys={k:json.loads(v)['include'] for k,v in (line.split('=',1) for line in (root/'map.txt').read_text().splitlines())}
+          run=48166677231
+          prefix=f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{run}"
+          def list_rows(url,key):
+              pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',url+'?per_page=100']))
+              return [i for page in pages for i in page[key]]
+          states={}
+          for job in list_rows(prefix+'/jobs','jobs'):
+              m=re.fullmatch(r'segments \((-?1), (\d+), (\d+), (\d+)\)',job['name'])
+              if m:
+                  if job['status']!='completed':raise ValueError(('original segment still active',job['name']))
+                  side,part,first,end=map(int,m.groups())
+                  states[(side,part)]=(first,end,job['conclusion'])
+          artifacts={a['name']:a for a in list_rows(prefix+'/artifacts','artifacts') if not a['expired']}
+          missing=[];sources={}
+          for row in keys['segments']:
+              side,part=row['side'],row['part']
+              first,end,status=states[(side,part)]
+              if (first,end)!=(row['first'],row['end']):raise ValueError('physical partition changed')
+              names=[f'angular-prices-{side}-{part}',f'physical-node-exteriors-{side}-{part}']
+              present=[name in artifacts for name in names]
+              if status=='success':
+                  if present!=[True,True]:raise ValueError(('successful segment archive missing',side,part))
+                  sources[(side,part)]=run
+                  continue
+              sources[(side,part)]=int(os.environ['GITHUB_RUN_ID'])
+              missing.append(dict(row,priorPrices=present[0],priorFaces=present[1]))
+          # The original cuts and the two verified turning cells can feed
+          # their Wiener and acoustic consumers as soon as the two sides exist.
+          targets=(0,4118,1216,3159)
+          def priority(row):
+              ranks=[k for k,t in enumerate(targets) if row['first']<=t<row['end']]
+              return min(ranks,default=4),row['first'],row['side']
+          missing.sort(key=priority)
+          for row in keys['joins']:
+              row['lowerRun']=sources[-1,row['lo']]
+              row['upperRun']=sources[1,row['hi']]
+          # One original run log archive covers the initial reads and every
+          # periodic actual pull. Keep exact UTC and HEAD for the rule ledger.
+          import zipfile
+          logfile=root/'original-sweep-logs.zip'
+          with logfile.open('wb') as f:subprocess.run(['gh','api',prefix+'/logs'],stdout=f,check=True)
+          reads={}
+          root_rule='b9484a599d60e395cafa7258690df32bca330fc2'
+          topic_rule='7e2b93d66ee7dc61b0962cd6f2545dceb01daf12'
+          with zipfile.ZipFile(logfile) as z:
+              for member in z.namelist():
+                  if not member.endswith('.txt'):continue
+                  lines=z.read(member).decode('utf-8-sig',errors='replace').splitlines()
+                  for i,line in enumerate(lines[:-3]):
+                      t=re.search(r' (20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d\.\d+Z)$',line)
+                      if t is None:continue
+                      values=[x.split()[-1] if x.split() else '' for x in lines[i+1:i+4]]
+                      if re.fullmatch('[0-9a-f]{40}',values[0]) and values[1:]==[root_rule,topic_rule]:
+                          reads.setdefault((t[1],values[0]),[]).append(member)
+          receipt=[{'utc':t,'head':h,'logMembers':names} for (t,h),names in sorted(reads.items())]
+          (root/'check/original-actual-rule-pulls.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          manifest={'sources':[[s,k,v] for (s,k),v in sorted(sources.items())],'missing':missing}
+          (root/'check/resume-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              for key,data in [('segments',missing),('joins',keys['joins'])]:
+                  print(key+'='+json.dumps({'include':data},separators=(',',':')),file=f)
+              print('any='+str(bool(missing)).lower(),file=f)
+          print('SIGNED_SEGMENTS_REUSED',len(sources)-len(missing),'remaining',len(missing))
+          PY
+          cp "$RUNNER_TEMP/exteriors/common-partition.json" "$RUNNER_TEMP/check/partition.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-angular-sweep-partition
+          path: ${{ runner.temp }}/check/
+          retention-days: 3
+  segments:
+    if: needs.partition.outputs.any == 'true'
+    needs: partition
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJSON(needs.partition.outputs.segments) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - if: matrix.priorPrices
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48166677231
+          github-token: ${{ github.token }}
+          name: angular-prices-${{ matrix.side }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/segment-output/prices
+      - if: matrix.priorFaces
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48166677231
+          github-token: ${{ github.token }}
+          name: physical-node-exteriors-${{ matrix.side }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/segment-output/exterior
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159484829
+          github-token: ${{ github.token }}
+          name: certified-physical-segment-exteriors-48159484829
+          path: ${{ runner.temp }}/exteriors
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          side=${{ matrix.side }}
+          python - "$side" <<'PY'
+          import hashlib, pathlib, sys, zipfile
+          rows=[
+              ('common','.', 'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7'),
+              ('features','features','a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d'),
+          ]
+          if sys.argv[1]=='-1':
+              rows.extend([('lower','.','258b9de8875c7c83c3b1d97bb4199789ab5d7a0d27da57b73ce0decfe24d3bb2'),
+                           ('radial','matched-radial','0200d56c598f3194d02e1eb3362dc9df3a4149c8f4da8dd754022635eafefb73')])
+          for key,where,sha in rows:
+              path=pathlib.Path('retained',key+'.zip')
+              with path.open('rb') as f:
+                  if hashlib.file_digest(f,'sha256').hexdigest()!=sha:raise ValueError(('archive identity',key))
+              with zipfile.ZipFile(path) as z:z.extractall(where)
+          PY
+          if [[ "$side" == "-1" ]]; then node "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" features/new.ndjson posterior.ndjson; else cp features/new.ndjson posterior.ndjson; fi
+          tar xf common.tar
+          if [[ "$side" == "-1" ]]; then tar xf lower.tar trace interior; fi
+          cd banks
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            high="$RUNNER_TEMP/high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then high="$RUNNER_TEMP/spline/spline-high-border-0-47937527657"; fi
+            low="$RUNNER_TEMP/spline/spline-low-border-$i-47937527657"
+            (cd "$high" && sha256sum -c hashes.txt && test -s summary.json)
+            (cd "$low" && sha256sum -c hashes.txt && test -s summary.json)
+          done
+          PYTHONPATH="$RUNNER_TEMP/science" python - "$side" "${{ matrix.part }}" <<'PY'
+          import hashlib,json,os,pathlib,sys,tempfile,zipfile
+          from material_terminal_complete_angular_sweep import prepare_side
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])
+          side,part=map(int,sys.argv[1:])
+          faces=root/'segment-output/exterior';prices=root/'segment-output/prices'
+          for d in (faces,prices):d.mkdir(parents=True,exist_ok=True)
+          first,end=json.loads((root/f'exteriors/manifest-{side}.json').read_text())['segments'][part][:2]
+          expected=set(range(first,end))-{2032}
+          def complete_files(directory,stem):
+              result=set()
+              for f in directory.glob(stem+'*.npz'):
+                  i=int(f.stem.split('-')[-1])
+                  with zipfile.ZipFile(f) as z:
+                      if z.testzip() is not None:raise ValueError(('incomplete previous file',f))
+                  result.add(i)
+              return result
+          good=complete_files(prices,f'graph-{side}-')
+          ext=complete_files(faces,f'exterior-{side}-')
+          if good!=ext or not good<=expected:
+              raise ValueError(('unpaired original checkpoint requires targeted recovery',good^ext))
+          if good!=expected:
+              with tempfile.TemporaryDirectory(dir=root) as td:
+                  prepare_side(root,side,first,end,good|{2032},pathlib.Path(td),faces,prices)
+          summary=[]
+          for i in sorted(expected):
+              f=faces/f'exterior-{side}-{i}.npz'
+              if not (prices/f'graph-{side}-{i}.npz').is_file():raise ValueError(('missing physical price',i))
+              with f.open('rb') as src:summary.append([i,f.name,hashlib.file_digest(src,'sha256').hexdigest()])
+          (faces/f'physical-exteriors-{side}.json').write_text(json.dumps(summary)+'\n')
+          print('MATERIAL_SEGMENT_RESTORED',side,part,len(good),'new',len(expected-good),flush=True)
+          PY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          if-no-files-found: ignore
+          name: angular-prices-${{ matrix.side }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/segment-output/prices/
+          retention-days: 3
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          if-no-files-found: ignore
+          name: physical-node-exteriors-${{ matrix.side }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/segment-output/exterior/
+          retention-days: 3
+  joins:
+    if: always() && needs.partition.result == 'success' && (needs.segments.result == 'success' || needs.segments.result == 'skipped')
+    needs: [partition, segments]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJSON(needs.partition.outputs.joins) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-angular-sweep-partition
+          path: ${{ runner.temp }}/graph
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ matrix.lowerRun }}
+          github-token: ${{ github.token }}
+          name: angular-prices--1-${{ matrix.lo }}
+          path: ${{ runner.temp }}/graph/low
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ matrix.upperRun }}
+          github-token: ${{ github.token }}
+          name: angular-prices-1-${{ matrix.hi }}
+          path: ${{ runner.temp }}/graph/high
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_complete_angular_sweep.py join "$RUNNER_TEMP/graph" "$RUNNER_TEMP/result" --part "${{ matrix.part }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuous-angular-prices-${{ matrix.part }}
+          path: ${{ runner.temp }}/result
+          retention-days: 3
+  aggregate:
+    runs-on: ubuntu-latest
+    needs: joins
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163461863
+          github-token: ${{ github.token }}
+          name: whole-critical-element-48163461863
+          path: ${{ runner.temp }}/completed/critical
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: continuous-angular-prices-*
+          path: ${{ runner.temp }}/completed/parts
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_complete_angular_sweep.py aggregate "$RUNNER_TEMP/completed" "$RUNNER_TEMP/whole"
+          python - <<'PY'
+          import json, os, pathlib, numpy as np
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])
+          edges=np.full((4120,4,3),np.inf)
+          clock=np.full(4120,np.nan)
+          from sys import path
+          path.insert(0,'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          from material_terminal_complete_element_observations import SAMPLES
+          left=list(SAMPLES).index(0); right=list(SAMPLES).index(1)
+          occupied=set()
+          for f in (p/'completed/parts').rglob('continuous-angular-observations.json'):
+              for r in json.loads(f.read_text()):
+                  i=r['element']
+                  if i in occupied:raise ValueError('repeated radial price')
+                  occupied.add(i)
+                  values=np.asarray(r['sample'],float)
+                  endpoints=np.asarray(r['nodes'],float)
+                  if values.shape!=(7,4,3) or endpoints.shape!=(2,):raise ValueError('radial archive format')
+                  for k,j in [(0,left),(1,right)]:
+                      edges[i+k]=np.minimum(edges[i+k],values[j])
+                      if np.isfinite(clock[i+k]) and clock[i+k]!=endpoints[k]:raise ValueError('inconsistent dyadic clock')
+                      clock[i+k]=endpoints[k]
+          if occupied!=set(range(4119))-{2032}:raise ValueError('incomplete radial endpoint archive')
+          if not np.isfinite(edges).all() or np.any(edges<=0) or not np.all(np.diff(clock)>0):
+              raise ValueError('uncovered physical trace')
+          np.save(p/'whole/certified-node-prices.npy',edges)
+          np.save(p/'whole/material-nodes.npy',clock)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-angular-meridian-${{ github.run_id }}
+          path: ${{ runner.temp }}/whole
+          retention-days: 3
