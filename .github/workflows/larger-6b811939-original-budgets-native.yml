@@ -6,12 +6,10 @@ on:
         description: Explicitly repeat the completed four original disk budgets
         type: boolean
         default: false
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/larger-6b811939-original-budgets-native.yml
-      - topics/visible-flex-larger-amplitude/scripts/sp_whole_disk_native/**
-      - topics/visible-flex-larger-amplitude/scripts/weak_latitude_native/**
+      repeat_completed_weak_latitude:
+        description: Explicitly repeat the completed original latitude pipeline
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -67,6 +65,7 @@ jobs:
           done
           exit "$rc"
   weak_latitude:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.repeat_completed_weak_latitude }}
     needs: read_rules
     runs-on: ubuntu-latest
     timeout-minutes: 60
