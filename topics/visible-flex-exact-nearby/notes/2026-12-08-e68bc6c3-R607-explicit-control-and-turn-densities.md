@@ -29,3 +29,7 @@ For \(|\delta\xi|\le3.104\,10^{-8}\), transport the physical angle by \(V_e=-h_\
  +h_\theta W_\theta/(2w^2CW)+(uX/C+Fp/(CW))R'_e .
 \]
 Use \(|W_\theta|\le2(|pM|+|a|(|C|+2))\), \(w\le1.726\), \(|\eta'|<5.544\,10^{-7}\). The three absolute costs per unit parameter are less than \(4.951,107.216,.007766\) south and \(2.877,17.934,.001555\) north. Starting on .002352, the two physical angular displacements are below \(1.240\,10^{-8},1.392\,10^{-8}\), remaining inside .00236. The log-density changes are below \(3.4820\,10^{-6},6.461\,10^{-7}\).
+
+The [R549 clock enclosure](2026-12-07-e68bc6c3-R549-expanded-smooth-x-column.md) covers \(|\xi|\le6\,10^{-6}\). Its interval transport factor contains 1 and its symmetric regular term contains 0, so its signed averaged interval also contains \(I(\xi,0)=\int d''/(2n)\). For \(|\eta|<10^{-11}\), the [support bounds](2026-12-08-e68bc6c3-R596-uniform-direct-phase-retraction.md) give \(|g''|<5.484,\ J_2<6.872682,\ J_0<.076398\). Thus \(|I(\xi,\eta)|<.006783502108+5.484\,10^{-11}J_2<.006783503\), and the integral with \(|d''|\) is below .076398.
+
+For the tentative label \(Z+k(Z)\) with \(|k_Z|\le2.02\,10^{-5}\), the [R605 real north comparison](2026-12-08-e68bc6c3-R605-explicit-phase-reset-budget.md) gives \((Z+k)_\theta/Q_p\ge(1-2.02\,10^{-5})[3(.87443078)/.919527625130]e^{-.00003}>2.85272631\). The tentative root seven-jet change is within \(2\,10^{-6}\), with \(|\delta\eta|<7.922\,10^{-14}\).
