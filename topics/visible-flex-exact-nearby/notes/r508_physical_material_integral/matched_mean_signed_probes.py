@@ -122,8 +122,14 @@ def interval_gram(modes,trial,h,x,dx,co):
         for s,weight in RULE:
             bs=np.array([1-s,s,s*s-s,2*s**3-3*s*s+s,5*s**4-10*s**3+6*s*s-s],float)
             ds=np.array([-1,1,2*s-1,6*s*s-6*s+1,20*s**3-30*s*s+12*s-1],float)
-            y=tr@bs; p=(tr@ds)/hh
-            ya=at@np.abs(bs);pa=(at@np.abs(ds))/hh
+            y=tr@bs
+            # Compute the affine derivative from its signed endpoint increment.
+            # The two endpoint values are exact dyadic trial data; subtracting
+            # them has relative error at most one rounding, including Sterbenz.
+            jump=tr[:,:,1]-tr[:,:,0]
+            p=(jump+tr[:,:,2:]@ds[2:])/hh
+            ya=at@np.abs(bs)
+            pa=(np.abs(jump)*(1+1e-15)+1e-290+at[:,:,2:]@np.abs(ds[2:]))/hh
             t=x[sl]+float(s)*dx[sl]; w=float(weight)*hh
             vals=((cs[:,:,:,3]*t[:,None,None]+cs[:,:,:,2])*t[:,None,None]+cs[:,:,:,1])*t[:,None,None]+cs[:,:,:,0]
             for i in range(n):
@@ -166,7 +172,8 @@ def spectrum(g,err):
 
 
 def main():
-    bank,plan,mean,out=map(Path,sys.argv[1:])
+    bank,plan,mean,out=map(Path,sys.argv[1:5])
+    prior=Path(sys.argv[5]) if len(sys.argv)==6 else None
     runs=json.loads(plan.read_text());rows=np.load(mean)['runs']
     coeff=bank_rows(bank,runs)
     if not np.array_equal(rows[:,5:],coeff[:,0].reshape(len(rows),16)):
@@ -184,7 +191,18 @@ def main():
     co=coeff[ii]; sums={}
     for center in (3359,13441):
         modes=list(range(center-3,center+4))
-        trial=np.stack([design(j,h,x,dx,co[:,0],cut) for j in modes])
+        if prior is None:
+            trial=np.stack([design(j,h,x,dx,co[:,0],cut) for j in modes])
+        else:
+            source=prior/f'trial-{center}.npz'
+            certified={3359:'8d2e10c7dc01db41606492ae87cd57094730f5473b5bb7302e784c4030795bde',
+                      13441:'242fa5157a33d3b1223d99dfe607696b8fddba87e66fe42ed5f39f028edf8369'}
+            if hashlib.sha256(source.read_bytes()).hexdigest()!=certified[center]:
+                raise ValueError('wrong incoming trial')
+            with np.load(source) as data:
+                if not np.array_equal(nodes,data['nodes']) or not np.array_equal(modes,data['modes']):
+                    raise ValueError('trial mesh/orders disagree')
+                trial=data['coefficients']
         G,err,norm=interval_gram(modes,trial,h,x,dx,co)
         blocks={}
         for first,last in ((0,7),(0,6),(1,7),(0,4),(1,5),(2,6),(3,7),(2,4),(3,5),(3,4)):
@@ -192,7 +210,10 @@ def main():
             blocks[str((modes[first],modes[last-1]))]=spectrum(G[s,s],err[s,s])
         dest=out/f'trial-{center}.npz'
         # Shared nodes are binary64 data. Barycentric endpoint values are shared exactly.
-        np.savez_compressed(dest,nodes=nodes,coefficients=trial,modes=modes)
+        if prior is None:
+            np.savez_compressed(dest,nodes=nodes,coefficients=trial,modes=modes)
+        else:
+            dest=source
         sums[center]=dict(modes=modes,gram=G.tolist(),radii=err.tolist(),norm_squared=norm.tolist(),
                           spectrum=blocks,trial_sha256=hashlib.sha256(dest.read_bytes()).hexdigest())
         print(center,[(key,z['gap']) for key,z in blocks.items()],flush=True)
