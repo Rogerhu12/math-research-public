@@ -163,9 +163,10 @@ def measure(opts):
             e=clock[n];L=max(e["l"],l);R=min(e["r"],r);n+=1
             br=np.unique(np.r_[L,z.times[(z.times>L)&(z.times<R)],np.array([x for x in (5.05,6.) if L<x<R]),R])
             for aa,bb in zip(br,br[1:]):
-                pp=np.linspace(aa,bb,opts.parts+1)
+                pp=np.unique(np.linspace(aa,bb,opts.parts+1))
+                if pp[0]!=aa or pp[-1]!=bb:raise ValueError("changed physical subcell endpoints")
                 for a,bb0 in zip(pp,pp[1:]):
-                    if a!=last or not a<bb0:raise ValueError("missing signed test subcell")
+                    if a!=last or not a<bb0:raise ValueError(f"noncontiguous cell {i}: {a.hex()}, {bb0.hex()}, previous {last.hex()}")
                     base=on_cell(AF,e,a,bb0,physical=True)
                     rv=evaluate_wave(ar,l,r,a,bb0)
                     sv=evaluate_wave(ass,l,r,a,bb0) if opts.test!=opts.other else rv
