@@ -1,0 +1,35 @@
+# The actual cubic Kummer obstruction over every other normal base
+
+Let \(E/\mathbf Q\) be non-CM and let \(p>37\), \(p\equiv5\pmod {12}\), be an actual nonsplit-normalizer prime. Keep its rational discriminant \(\Delta\), its signed neighbor \(Y_p=2Z_p\), and its actual three-isogeny lift \(W_p\). The [marked three-isogeny theorem](./R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md) defines the specific cubic class, and the [mirror theorem](./R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md) identifies the corresponding \(S_3\) extension and its quadratic resolvent. Only those actual classes that are nontrivial are considered below.
+
+The local inputs used in this proof are proved in [the marked division fields, §1](./R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks.md): \(v_p(\Delta)\) is even; the original Cartan character is unramified at \(p\); and a pro-two tame inertia generator acts by a scalar on all original prime-to-\(p\) torsion. These statements apply simultaneously to other original curves with this same attained \(p\).
+
+## 1. Persistence over the abelian closures of all other normal bases
+
+Take one actual $p=5\bmod12$ and the signed point $W_p$ and its dual-isogeny Kummer class $\gamma$ of [the mirror cubic theorem](./R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md). Assume this specific class is nontrivial. Let $N$ be its $S_3$ normal closure and $k=\mathbf Q(\sqrt{-3p\Delta})$ its quadratic resolvent. Define $\Psi$ to contain the full original division field, $\mathbf Q^{\rm ab}$, all $p$-unramified normal extensions, and $L^{\rm ab}$ for every finite Galois $L/\mathbf Q$ with $k\not\subset L$, taking their compositum. One may again include the full division fields of all original curves sharing this attained $p$. Then
+$$
+                         [N\Psi:\Psi]=3.                           \tag{C1}
+$$
+In particular the same $\gamma$ stays a noncube after base change to $\Psi$: the mirror theorem identifies its Kummer extension over $\mathbf Q(\sqrt{-3},\sqrt{p\Delta})$ with the compositum of that biquadratic field and $N$, and the biquadratic base is already in $\mathbf Q^{\rm ab}$. Thus the actual marked point still does not lift through the indicated three-isogeny over $\Psi$. The class can be trivial on other original inputs; (C1) makes no assertion of its nontriviality in those cases.
+
+Suppose $N$ were contained, using finitely many such bases $L_1,\ldots,L_m$. The chosen pro-two $i\in I_p$ maps to a transposition of $N$: $k$ is ramified at $p$ because $v_p(\Delta)$ is even and $p>3$. Choose $g\in G_{\mathbf Q^{\rm ab}}$ inducing a generator of $A_3$. Then $c=[i,g]$ acts by a nonidentity three-cycle in $N$. Its only possible nontrivial components in the original torsion towers are in their normal pro-$p$ kernels: on $E'[p]$ both $i$ and $g$ fix the Cartan field, and the prime-to-$p$ action of $i$ is scalar. On all $p$-unramified normal extensions and on $\mathbf Q^{\rm ab}$ the commutator is trivial.
+
+For each $j$ choose $h_j\in G_{L_j}$ nontrivial on $k$. Replace $c$ by $[h_j,[h_j,c]]$. The first bracket fixes $L_j$ by normality, and the second kills $L_j^{\rm ab}$. Every previously cleared normal field stays fixed, and the original components remain in their normal pro-$p$ kernels. On $A_3$ conjugation by $h_j$ is inversion, so each bracket takes the current element to its inverse square. Repeating twice preserves a nonidentity three-cycle. We have produced an element of $G_{\mathbf Q}$ whose order on the entire finite compositum is a power of $p$ while its order on $N$ is three. This contradiction proves noncontainment, and (C1) follows because $k\subset\Psi$. The exclusion is simultaneous over all the different normal bases; for the matching quadratic base one has $N\subset k^{\rm ab}$.
+
+## 2. Independent realized obstructions and the exact sixth-division condition
+
+Let $T$ be a finite set of distinct actual primes of the same $E$, all greater than 37 and congruent to five modulo twelve. Let $T_0\subseteq T$ consist of any primes for which the **actual** cubic class $\gamma_p$ of the signed point $W_p$ in the mirror theorem is nontrivial. Here $W_p$ follows the notation of that theorem and denotes its three-isogeny lift, not a half selected in the two-primary theorem. Write $N_p$ for its $S_3$ field and $k_p=\mathbf Q(\sqrt{-3p\Delta})$ for its quadratic resolvent. The latter fields are pairwise distinct, since $k_p$ is ramified at $p$ and at each $r\in T\setminus\{p\}$ its defining squareclass has even valuation. Let $\Psi_0$ be the compositum of $\mathbf Q^{\rm ab}$, $\mathbf Q(E_{\rm tors})$, all finite normal fields unramified at every $p\in T_0$, and all $L^{\rm ab}$ for finite Galois $L/\mathbf Q$ containing **none** of the fields $k_p$, $p\in T_0$. Then
+$$
+       \operatorname{Gal}\bigl(\Psi_0\textstyle\prod_{p\in T_0}N_p
+                              \bigm/\Psi_0\bigr)
+                            \simeq(\mathbf Z/3)^{|T_0|}.           \tag{C2}
+$$
+For each $p$ the normal field $N_r$ for $r\ne p$ lies in $k_r^{\rm ab}$, an allowed factor of the enlarged tower omitting $k_p$ alone. All the defining factors of $\Psi_0$ are in that same tower. Section 1 therefore gives degree three even after adjoining all preceding $N_r$ to $\Psi_0$. Successive degree multiplication and the fact that every $k_p$ is in $\Psi_0$ give (C2).
+
+For one such $p$, over the corresponding tower $\Psi$ of §1 the actual $Y_p=2Z_p$ lacks a sixth part. In fact $Z_p=\widehat\phi(W_p)$, where $\phi:C_p\to C'_p$ is the original three-isogeny. If $3Q=Z_p$, the difference $\phi(Q)-W_p$ lies in $\ker\widehat\phi$ and can be removed by adjusting $Q$ by a point of $C_p[3]$. Both curves have all torsion over $M^{\rm ab}\subseteq\Psi$ since $M$ differs from the $p$-ramified $k_p$. The same torsion observation corrects the possible order-two difference when passing from a sixth part of $Y_p$ to a third part of $Z_p$. Thus existence of a sixth part is equivalent to the vanishing of the marked isogeny class in $\Psi$ and contradicts §8. After adjoining $k_p^{\rm ab}$ the mirror Kummer field splits and a sixth part exists. No nonempty set of nontrivial $\gamma_p$ is assumed; (C2) applies to the classes that actually survive.
+
+## 3. Exact scope
+
+The normal bases are allowed to vary without degree, discriminant or rank bounds. The condition that a base omit the specific mirror quadratic is essential: its own abelian closure already contains the cubic extension. The simultaneous degree formula concerns the subset of primes for which the actual marked classes are nonzero; it neither constructs a nonzero class from an abstract Selmer dimension nor assumes one exists for every original input.
+
+Complete sources: [division towers, §8](../notes/2026-12-08-rational-divisions-of-the-actual-mordell-point-in-the-original-division-and-quadratic-abelian-towers.md), [joint realized obstructions, §4](../notes/2026-12-08-joint-kummer-images-and-distinct-realized-obstructions-of-the-original-mordell-marks.md).

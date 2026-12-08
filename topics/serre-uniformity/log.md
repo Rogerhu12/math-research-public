@@ -154,3 +154,9 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任非空真实S⊂{p>37:p≡5mod12}，原Y_S在原全tors+Qab+全部p不歧二次ab/正常不歧塔中，精确2深度=|S|+1（含cube J及tors商），下端即原E[3]四线H；H^ab付下一层。noncube允许所有不含实际H₂的正常底L^ab，含全部metabelian塔。实际半点的后续2^m除点次数noncube精确4^m，cube为4^m或4^m/2；所有非空S共同联合2-adic秩2(2^t−1)，整Fourier给显式index，未假点独立或重新记有理深度旧结论。
 核验：原35187§7与联合14865§3逐行root复核；i-fixed half校正、G_Qab交换子、S4/D8 derived无固定线、逐底双comm、cube norm mod4及联合整投影均明证。
 实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-cubic-obstruction-over-every-other-normal-base.md完整证明及五表同步。
+任实际p≡5mod12的指定非零γ，原S3 mirror N在原fulltors、Qab、p不歧正常塔及所有不含其k=Q√−3p∆的正常底L^ab合域Ψ中仍[NΨ:Ψ]=3。真Y_p因此无6分，加入匹配k^ab即付6分；多个确非平γ的k由各自p歧彼此不同，同一省去所有k的底上联合次数精确3^t。逐底双交换子不假域独立，不把未证γ非零当排除。
+核验：35187§8与14865§4 root全文复核；每步comm清新增L^ab、保旧正常域及源pro-p核，A3像保非零；含全3∞tors的isogeny校正及多mirror逐次度数严格验证。
+10:57 full3 ref UNKNOWN，立即actual rebase并核main五表旧基线，重建树重推；旧候选a084d97155477ddd56a302837958b208fff43497不计成功。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

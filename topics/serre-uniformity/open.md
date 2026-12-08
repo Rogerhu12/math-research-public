@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-actual-cubic-obstruction-over-every-other-normal-base**（已证明）：[完整证明](results/R2119-the-actual-cubic-obstruction-over-every-other-normal-base.md)。任实际p≡5mod12的指定非零γ，原S3 mirror N在原fulltors、Qab、p不歧正常塔及所有不含其k=Q√−3p∆的正常底L^ab合域Ψ中仍[NΨ:Ψ]=3。真Y_p因此无6分，加入匹配k^ab即付6分；多个确非平γ的k由各自p歧彼此不同，同一省去所有k的底上联合次数精确3^t。逐底双交换子不假域独立，不把未证γ非零当排除。
+
 **R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks**（已证明）：[完整证明](results/R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks.md)。任非空真实S⊂{p>37:p≡5mod12}，原Y_S在原全tors+Qab+全部p不歧二次ab/正常不歧塔中，精确2深度=|S|+1（含cube J及tors商），下端即原E[3]四线H；H^ab付下一层。noncube允许所有不含实际H₂的正常底L^ab，含全部metabelian塔。实际半点的后续2^m除点次数noncube精确4^m，cube为4^m或4^m/2；所有非空S共同联合2-adic秩2(2^t−1)，整Fourier给显式index，未假点独立或重新记有理深度旧结论。
 
 **R2119-original-prime-saturation-and-joint-kummer-images**（已证明）：[完整证明](results/R2119-original-prime-saturation-and-joint-kummer-images.md)。任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。

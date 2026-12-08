@@ -28,3 +28,16 @@ root串行五表/正式results；各代理HOLD main，可冻proof blob。global�
 
 
 本次推前实际同步：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：full3
+
+**R2119-the-actual-cubic-obstruction-over-every-other-normal-base**（已证明）：[完整证明](results/R2119-the-actual-cubic-obstruction-over-every-other-normal-base.md)。任实际p≡5mod12的指定非零γ，原S3 mirror N在原fulltors、Qab、p不歧正常塔及所有不含其k=Q√−3p∆的正常底L^ab合域Ψ中仍[NΨ:Ψ]=3。真Y_p因此无6分，加入匹配k^ab即付6分；多个确非平γ的k由各自p歧彼此不同，同一省去所有k的底上联合次数精确3^t。逐底双交换子不假域独立，不把未证γ非零当排除。
+
+核验：35187§8与14865§4 root全文复核；每步comm清新增L^ab、保旧正常域及源pro-p核，A3像保非零；含全3∞tors的isogeny校正及多mirror逐次度数严格验证。
+
+
+10:57:18 full3更新ref返回GitHub UNKNOWN（候选a084d97155477ddd56a302837958b208fff43497）；立即实际pull--rebase，job147403576778于10:57:38/46公私成功，三README同blob。重读main H与原基线逐字相同，未把UNKNOWN记成功；在新head重建完整树后继续推。
+
+
+本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
