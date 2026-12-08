@@ -1,5 +1,5 @@
 {
-  "entry": "tight_metric.py",
+  "entry": "spectral_restoration.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,50 +137,40 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
-    "union_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
-      "f0c9d6fa36490db70a023d38315cf77274a30929"
+    "log_gn.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_all_three_spatial_log_metric_components_of_the_moving_thick_torus_and_solve_the_joint_reduced_gauss_newton_system.py",
+      "11c1d9149e3133300c79560d23a65e0c7b484755"
     ],
-    "finite_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
+    "fine_joint.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_every_world_material_and_common_torus_control_and_exchange_actual_trial_contact_and_period_rows.py",
+      "7df6de102ef34553308ba79e5d830f6c8d7571f0"
     ],
-    "positive_target.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_preserve_positive_quintic_control_matrices_while_freezing_the_common_tensor_of_the_changed_torus.py",
-      "7d89764d3bce72ca43ae068b9ab607f5817c3dff"
+    "fine_space.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_refine_every_world_material_and_common_torus_control_and_exchange_actual_trial_contact_and_period_rows.py",
+      "7df6de102ef34553308ba79e5d830f6c8d7571f0"
     ],
-    "registered_bounds.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_relative_metric_inequalities_of_one_fixed_tensor_on_every_registered_world_spline_through_time.py",
-      "fe85de2e77cbb8527f97085784a3d00150ac3c65"
+    "spectral_restoration.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_actual_failed_focal_and_normal_ball_contacts_while_coupling_three_physical_spectral_clusters_to_the_complete_torus_metric.py",
+      "c6ce7eb8db7d76741ddbfda670a3fc52566a3670"
     ],
-    "endpoint_energy.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
-    ],
-    "tight_metric.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_tighten_the_proved_uniform_relative_error_of_the_same_whole_time_bour_torus_and_its_frozen_positive_quintic_tensor.py",
-      "3d3424c28ded6334db14021ca33d0f66703ca3f6"
+    "cluster_shape.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_measure_low_laplace_spectra_on_the_refined_bour_torus_and_move_actual_world_coordinates_against_three_spectral_clusters.py",
+      "0da1d1d6026d04b9b19eb2ab64441e5c3359ea20"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Tight whole-time relative metric upper on the same positive target without rebuilding the target or the proved physical areas",
+  "subject": "Genuine finite-step geometry restoration and three scalar Laplace clusters in the full refined material metric direction",
   "additional_previous": [
     [
-      16165639229,
-      "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
-    ],
-    [
-      16167453910,
-      "0590638bc294759fd67dbebf630b530b476ae919b1fa7dafde6aa5bd7344bb34"
+      16168380909,
+      "4f6aa580d9da1aeecb5042428e90ed08fb49fef56e579b0a7271fc735e8d1c7b"
     ]
   ],
   "restore_members": [
     "world-time-spline-sites.bin",
-    "registered-chart-spline-sites.bin",
-    "actual-single-quintic-common-metric-controls.bin",
-    "unalterable-physical-areas-of-two-metric-witness-phases.txt"
+    "registered-chart-spline-sites.bin"
   ]
 }
