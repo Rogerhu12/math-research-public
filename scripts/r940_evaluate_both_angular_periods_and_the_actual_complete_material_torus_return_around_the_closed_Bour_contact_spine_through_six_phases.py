@@ -1,5 +1,6 @@
 """Evaluate the whole torus return, its clamped exact Bour annulus and every physical two-jet."""
 from pathlib import Path
+from math import comb
 import numpy as np, json
 from scipy.interpolate import CubicSpline
 from scipy.optimize import minimize_scalar
@@ -50,7 +51,7 @@ def raw(v,n):
     u=2*np.pi*np.arange(n)/n;f,d,z0,m,g=dat(u)
     def speed(u):
         f,d,_,m,g=dat(u);return abs(d)*f/(m*np.sqrt(f*f-v*v))
-    i=np.argmax(speed(u[:n//2]));res=minimize_scalar(lambda z:-speed(z),bounds=(u[i]-np.pi*3/n,u[i]+np.pi*3/n),method='bounded',options={'xatol':1e-15})
+    centered=u[:n//2]-np.pi/2;i=np.argmax(speed(centered));res=minimize_scalar(lambda z:-speed(z),bounds=(centered[i]-np.pi*3/n,centered[i]+np.pi*3/n),method='bounded',options={'xatol':1e-15})
     root=0. if v==0 else res.x;om=1. if v==0 else speed(root)
     r=np.sqrt(f*f-v*v)/om;dr=f*d/(om*om*r);h=-z0 if v==0 else np.sign(np.sin(u-root))*np.sqrt(np.maximum(0.,m*m-dr*dr))
     pu=v*h/(f*r);zu=-om*r*h/f;pa=numericalperiodic(pu);z=numericalperiodic(zu);ang=pa+om*g;co=np.cos(ang);si=np.sin(ang)
@@ -62,10 +63,20 @@ def raw(v,n):
     if min(b)<=0 or np.max(abs((T*nvec).sum(-1)))>1e-4:raise ValueError(('contact-frame',v,b.min(),b.max()))
     alpha=spline(a/b);nu=.12/max(1.,max(abs(alpha(u,1))))
     return dict(v=v,root=root,om=om,rad=spline(r),ang=spline(ang),z=spline(z+v*g),G=G,N=spline(nvec),B=spline(B),alpha=alpha,b=spline(b),nu=nu,C=C,spine=gamma)
-def field(model,us,qs,outer=.055,inner=.000005):
-    U=Jet(us,1,0);Q=Jet(qs,0,1);b=compose(model['b'],U);h=sn(.5*Q);c=cs(.5*Q);l=c*c+b*b*h*h;cw=(c*c-b*b*h*h)/l;sw=2*b*h*c/l
+def field(model,us,qs,outer=.025,inner=.000005):
+    U=Jet(us,1,0);Q=Jet(qs,0,1);b=compose(model['b'],U)
+    order=64
+    mean=comb(2*order,order)/4**order
+    if b.a[0].min()<=0 or mean*b.a[0].max()>=1:raise ValueError('circle registration loses its derivative')
+    c=np.cos(qs/2);s=np.sin(qs/2)
+    h=c**(2*order);hp=-order*s*c**(2*order-1)
+    primitive=sum((2*comb(2*order,order-j)/4**order/j)*np.sin(j*qs) for j in range(1,order+1))
+    w=Q+(b-1)*chain(Q,primitive,h-mean,hp)/(1-mean)
+    cw=cs(w);sw=sn(w)
     ua=U+compose(model['alpha'],U)*sw*ex((cw-1)/model['nu']**2)
-    soft=[compose(model['G'],ua,k)+R*(cw*compose(model['N'],ua,k)+sw*compose(model['B'],ua,k)) for k in range(3)]
+    radial_soft=compose(model['rad'],ua);angle_soft=compose(model['ang'],ua)
+    contact=[radial_soft*cs(angle_soft),radial_soft*sn(angle_soft),compose(model['z'],ua)]
+    soft=[contact[k]+R*((cw-1)*compose(model['N'],ua,k)+sw*compose(model['B'],ua,k)) for k in range(3)]
     rad=compose(model['rad'],U);ang=compose(model['ang'],U)+model['om']*scale*Q
     hard=[rad*cs(ang),rad*sn(ang),compose(model['z'],U)+model['v']*scale*Q]
     qq=np.abs(qs);qqsafe=np.maximum(qq,inner);t=np.clip(np.log(qqsafe/inner)/np.log(outer/inner),0,1)
@@ -79,16 +90,16 @@ def field(model,us,qs,outer=.055,inner=.000005):
 def geometry(W):
     T=W[...,1:3,:];N=np.cross(T[...,0,:],T[...,1,:]);nn=norm(N);N=N/nn[...,None];G=T@T.swapaxes(-1,-2);v,V=np.linalg.eigh(G);A=(V/np.sqrt(v)[...,None,:])@V.swapaxes(-1,-2);H=(W[...,3:,:]*N[...,None,:]).sum(-1)[...,[0,1,1,2]].reshape(G.shape);k=np.linalg.eigvalsh(A@H@A);return G,N,float(np.abs(k).max()),float(nn.min())
 def main():
-    out=Path('world');out.mkdir(exist_ok=True);summ=[];times=[-.18,-.12,-.06,0.,.03,.06]
-    for n,nu,nq in [(1024,160,112),(2048,256,168)]:
+    out=Path('world');out.mkdir(exist_ok=True);summ=[];times=[0.,-.02,-.05,-.09,-.135,-.18]
+    for n,nu,nq in [(2048,128,128),(4096,256,192)]:
         u=np.linspace(0,2*np.pi,nu,endpoint=False);q=np.unique(np.r_[np.linspace(-np.pi,np.pi,nq,endpoint=False),0.,np.geomspace(1.5e-6,.1,45),-np.geomspace(1.5e-6,.1,45)])
         U,Q=np.meshgrid(u,q,indexing='ij');Gs=[];Xs=[];rows=[]
         for phase in times:
             m=raw(phase,n);W=field(m,U,Q);G,N,k,area=geometry(W);Gs.append(G);X=W[...,0,:];Xs.append(X)
             xx=X.reshape(-1,3);nt=N.reshape(-1,3);r=.295;t=cKDTree(xx);balls=[float(t.query(xx+sign*r*nt)[0].min()-r) for sign in [-1,1]]
             opp=float(cKDTree(xx+r*nt).query(xx-r*nt)[0].min()-2*r)
-            row=dict(v=phase,omega=m['om'],root=m['root'],actual_k=k,min_area=area,ball=balls,opposite=opp);rows.append(row)
-            if n==2048:
+            row=dict(v=phase,omega=m['om'],root=m['root'],actual_k=k,min_area=area,contact_stretch=[float(m['b'](u).min()),float(m['b'](u).max())],ball=balls,opposite=opp);rows.append(row)
+            if n==4096:
                 np.savez_compressed(out/f'whole-physical-torus-{phase}.npz',u=u,q=q,W=W.astype(np.float32),G=G.astype(np.float32),N=N.astype(np.float32),spine=m['spine'],v=phase)
         worst=0.;hard=0.;hilabel=None;hs=np.abs(q)<4.9e-6
         for i in range(len(times)):
