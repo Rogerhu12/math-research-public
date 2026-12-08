@@ -84,3 +84,5 @@
 - [两步实物同时降低六项全环价格](results/R940-two-actual-whole-sphere-steps-reduce-six-independent-annular-prices-including-the-full-weak-Green-equation.md) · [整环零值和内点极小的条件定理](results/R940-one-whole-normalized-Green-gradient-equation-forces-the-true-polar-and-waist-clocks-and-characterizes-a-fully-interior-physical-minimum.md) · [完整弱残量的物理Gauss–Newton方向](results/R940-the-whole-Green-test-residual-and-all-registered-end-traces-have-one-physical-Gauss-Newton-tangent-with-the-correct-changing-test-metric.md)。
 
 - [六次物形与材料更新](notes/2026-12-08-differentiate-the-actual-density-peak-and-retain-feasible-harmonic-translations-in-the-whole-torus-solve.md)从新布局的 .239903 降到 .214583，独立81时Gram峰 .237559。[全三分量的自由开片应力定理](results/R940-a-free-patch-at-a-local-minimum-of-the-actual-full-tensor-objective-has-identical-material-grams-at-all-free-phases.md)给同一光滑张量中心的局部变分必要条件。
+
+- [两真步保留第37完整球面及四个实际翻转面的拒步](notes/2026-12-08-two-qualified-real-steps-retain-the-complete-thirty-seventh-sphere.md)：48012342081，log.2265773700/Gram.2542996512，D9.40833209947121，17531/11901站；两大步虽点态几何过而物网格翻转，原门不删。只接art16151830563实际末场。
