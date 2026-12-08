@@ -370,3 +370,10 @@
 第129：原137/219两个Robert函数的极点严格分离，137在每个219极点非零；同一固定S整代数换元G=A(F)的A₂由整数Euler和及有理尾界证非零。大素共同理想精确化为同一原137序列的相邻仿射项；真实resultant的unit矩形角进一步保证每个(k,59968k]区间至少一个joint unit（ℓ>119936k）。未得逐k估值总和上界。
 
 [完整证明](proofs/R57-one-hundred-twenty-ninth-supplement-the-original-two-robert-rows-and-their-common-coefficient-ideals.md)。
+
+
+## 第130补篇：真实换色行与完整椭圆格的显式多项式
+
+第130：原四标以真norm3/11 involutions逐项消去所有保持颜色的行，三个保留指示由同一实际3/11层读取；v商上的指定根亦无额外符号。完整反Lang弦积恰为显式degree n多项式PW=gcd(X(X^((q−1)/2)−1),(X−4d²)^((q−1)/4)+1)的三个固定取值，全部2挠与u=0短项已付。两边真实选择集合及筛权的比较仍缺。
+
+[完整证明](proofs/R57-one-hundred-thirtieth-supplement-the-four-colour-product-and-the-elliptic-chord-on-two-selected-sets.md)。
