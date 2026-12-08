@@ -36,24 +36,26 @@ $$\epsilon U_{J(I)}=u c_I^2\quad\text{于未分歧 }O/p^a.$$
 
 第55：真全 cyclic 群环中 $K_{219,q}=U(P_{219}/P_3)^2$；ordinary study p 得 $v_m(j_m(B_q)^2)\ge\min(a,\operatorname{length}_{\mathbf Z_p}\Sha_p(E_{219}))$。非零给完整通常主部长度界。惰性 p 只给 generic 首位结论；原积非零未供。 提交 341225826f5434e88e30af6296d2c872ea3c775a。
 
-第56：primitive Morita/Néron frame 给 $v(e_K)\ge v(R_{\rm old})$；native-k Finis 校准、真实 normalizer、全局 pairings 的尺度已支付。新增所有 split-K p 的 canonical ordinary 单点和两 refinement 单位公式，包括 k 惰性时 Finis1.1(ii)。指定点单位足够回原两通常主部为零，尚无指定点单位。 本提交。
+第56：primitive Morita/Néron frame 给 $v(e_K)\ge v(R_{\rm old})$；native-k Finis 校准、真实 normalizer、全局 pairings 的尺度已支付。新增所有 split-K p 的 canonical ordinary 单点和两 refinement 单位公式，包括 k 惰性时 Finis1.1(ii)。指定点单位足够回原两通常主部为零，尚无指定点单位。 提交 3d94ae034298881617eea4b515905dbc37365d33。
+
+第57：无需旁系 rank-zero 前件，直接隔离39个真实三支 Kummer 分量。原类阶 $p^j$ 可在第四 prime 的指定 physical 点无损保留，并得全部40点值等于 $\chi_0(C)\Lambda/40$。适用任意前三原 weak primes、两study类型及全深。正阶仍是待解输入。 本提交。
 
 ## 原始输入仍欠缺
 
-[当前全局缺口](GAPS.md)逐项保持原量词。至少要在无界 p 上取得某一实际原有号周期在某有限 $p^a$ 精度非零；并不要求首位单位。归结到原三支类、指定 CM 点、水平差或原四色积，都没有产生这个非零。清除旁 Fourier 分量时不能同时搬入被清除的无权参考单位。之后固定曲线的余有限消失另需证明，不能从每个 p 择一零以鸽巢推出。
+[当前全局缺口](GAPS.md)逐项保持原量词。root并读R160固定Miller原函数、R95共同全jet tuple和R96真源分母下界；R96给quadratic分量，不能代principal。literature接R38真dyadic Pell单位到同40类的实际比较，original集中原principal点有限平坦/有限ST jet。至少要在无界 p 上取得某一实际原有号周期在某有限 $p^a$ 精度非零；并不要求首位单位。归结到原三支类、指定 CM 点、水平差或原四色积，都没有产生这个非零。清除旁 Fourier 分量时不能同时搬入被清除的无权参考单位。之后固定曲线的余有限消失另需证明，不能从每个 p 择一零以鸽巢推出。
 
 ## 同步与规则
 
-本轮 native literal pull --rebase 已读公 main c2cdbcb7e6f09eb39c48a78fe2bda051e56046b4，2026-12-08 08:32:29 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
+本轮 native literal pull --rebase 已读公 main 3d94ae034298881617eea4b515905dbc37365d33，2026-12-08 08:44:46 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
 
-source-sync31实际私库pull为0c4657a2a5de9bb205a2cd0320b96aab86460b9c，2026-12-08 07:33:36 UTC；run48011308838/job147289644515完整log已读、三pins同值，回执见第51note。第52另发source-sync32请求；排队和API ref不算actual pull，必须读取完成回执。下一次私库实际pull最迟08:33前核收。
+source-sync32 已 actual partial clone 及 literal pull 两库：公194625eee06d24eb8847582379230f3e960f1c49 @2026-12-08 08:29:07 UTC；私ded164f99e7a0a47ac654b1e0956259a73a6f3ca @08:30:39 UTC。run48019880277/job147318055724成功，root读全部log、两树clean、三README pins同值。[完整回执](notes/source-sync32-and-native-publication-recovery-20261208.md)。下一次私库实际pull最迟09:30前核收。
 
 H<10KB，所有MD<100KB，open/GAPS已归档旧长清单；log≤四内容行。只写本会目录及授权既有source-sync。两个目标完成前持续。
 
-- public_read_commit: c2cdbcb7e6f09eb39c48a78fe2bda051e56046b4
-- public_pull_observed_utc: 2026-12-08 08:32:29 UTC
-- private_read_commit: 0c4657a2a5de9bb205a2cd0320b96aab86460b9c
-- private_pull_observed_utc: 2026-12-08 07:33:36 UTC
+- public_read_commit: 3d94ae034298881617eea4b515905dbc37365d33
+- public_pull_observed_utc: 2026-12-08 08:44:46 UTC
+- private_read_commit: ded164f99e7a0a47ac654b1e0956259a73a6f3ca
+- private_pull_observed_utc: 2026-12-08 08:30:39 UTC
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

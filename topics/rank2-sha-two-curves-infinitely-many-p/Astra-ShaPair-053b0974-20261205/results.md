@@ -566,3 +566,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-sixth-supplement-an-integral-calibration-of-the-reciprocal-gaussian-weight-one-reading.md).
 
 第56：primitive Morita/Néron frame 给 $v(e_K)\ge v(R_{\rm old})$；native-k Finis 校准、真实 normalizer、全局 pairings 的尺度已支付。新增所有 split-K p 的 canonical ordinary 单点和两 refinement 单位公式，包括 k 惰性时 Finis1.1(ii)。指定点单位足够回原两通常主部为零，尚无指定点单位。
+
+## R57.57 — Isolate the original genus period at one prescribed optimal CM point
+
+[Complete proof](results/R57-fifty-seventh-supplement-isolating-the-original-genus-period-at-one-prescribed-optimal-cm-point.md).
+
+第57：无需旁系 rank-zero 前件，直接隔离39个真实三支 Kummer 分量。原类阶 $p^j$ 可在第四 prime 的指定 physical 点无损保留，并得全部40点值等于 $\chi_0(C)\Lambda/40$。适用任意前三原 weak primes、两study类型及全深。正阶仍是待解输入。
