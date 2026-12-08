@@ -71,6 +71,8 @@ class Arrow(MomentMeridian):
                 offset=0
             for k in range(offset,p):
                 K[k][k][z,z]-=diag[k]
+        if charges is not None and hasattr(probe,"add_local_radial"):
+            probe.add_local_radial(index,self.weight,K)
         for k in range(p-1,1,-1):
             inputs=np.column_stack([K[j][k].T for j in range(k)]+[F[k]])
             factor,lower=cho_factor(K[k][k],lower=True,check_finite=False)
