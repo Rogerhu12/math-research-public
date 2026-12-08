@@ -1,0 +1,148 @@
+name: Recover and price the C2 meridian source responses
+on:
+  workflow_run:
+    workflows: ['Recover all unshifted meridian trace responses to the joined physical loads']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  interior:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47998180140
+          github-token: ${{ github.token }}
+          name: common-physical-input
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48013300790
+          github-token: ${{ github.token }}
+          name: joined-physical-meridian-rhs-48013300790
+          path: ${{ runner.temp }}/physical-load
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          github-token: ${{ github.token }}
+          name: unshifted-signed-source-traces-48018531793
+          path: ${{ runner.temp }}/trace
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          tar xf common.tar
+          python - <<'PY'
+          import json, numpy as np
+          from pathlib import Path
+          root=Path("physical-load")
+          data=json.loads((root/"joined-physical-load.json").read_text())
+          gauges=np.array(data["gauges"],dtype="<f8")
+          if gauges.shape!=(2,3) or np.max(np.abs(gauges))>3.07e-25: raise ValueError("different physical gauges")
+          np.save(root/"gauges.npy",gauges,allow_pickle=False)
+          PY
+          cd banks
+          inputs=()
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            inputs+=(--bank "$dir/rows.bin")
+            high="$RUNNER_TEMP/high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then high="$RUNNER_TEMP/spline/spline-high-border-0-47937527657"; fi
+            low="$RUNNER_TEMP/spline/spline-low-border-$i-47937527657"
+            (cd "$high" && sha256sum -c hashes.txt && test -s summary.json)
+            (cd "$low" && sha256sum -c hashes.txt && test -s summary.json)
+            inputs+=(--high-border "$high/border.bin" --low-border "$low/border.bin")
+          done
+          load="$RUNNER_TEMP/physical-load"
+          gsha=$(sha256sum "$load/gauges.npy" | cut -d' ' -f1)
+          python "$RUNNER_TEMP/science/material_terminal_physical_source_interiors.py" --clock ritz-clock.json --head directional-head.json --part ${{ matrix.part }} --trace "$RUNNER_TEMP/trace" "${inputs[@]}" --source-arrays "$load/joined-physical-body.npy" "$load/joined-physical-cuts.npy" "$load/gauges.npy" --source-hashes a20ea6cb1ea88c66492187d8f170fc36d12f0b8e1d5c388190afc4e68946d3ff 78d4a5b984a7ddfe68bd3ad0487a10b5e7579b45f0d849c76167a4d6a802ef26 "$gsha" --out "$RUNNER_TEMP/interior"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-response-interiors-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/interior
+          retention-days: 1
+  physical:
+    needs: interior
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r602_c2_meridian_frames.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_c2_source_response.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          github-token: ${{ github.token }}
+          name: unshifted-signed-source-traces-48018531793
+          path: ${{ runner.temp }}/trace
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: source-response-interiors-*-*
+          path: ${{ runner.temp }}/interiors
+      - env:
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_c2_source_response.py --trace "$RUNNER_TEMP/trace" --interiors "$RUNNER_TEMP/interiors" --out "$RUNNER_TEMP/physical"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c2-physical-source-prices-${{ github.run_id }}
+          path: ${{ runner.temp }}/physical
+          retention-days: 1
