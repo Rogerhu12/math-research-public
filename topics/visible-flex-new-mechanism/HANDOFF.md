@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-08 03:16:08 UTC / 8d6cb1ea413b4faa01ddeb64a6ac28cb11cd87de**。
 私库最近实际终端 pull 为 **2026-12-08 03:16:08 UTC / 643439a036a977fb5cde0f683c2cdf9a5068bc5f**；QUEUE本会话/2026-12-02进行中。
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；03:17根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
+已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；03:20根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、host56b606d7/40f9dc5b、源8ae463c0/2470ecfe。新真双bootstrap与退旧47936223960均已成功（02:41 job逐项核）；续320min约07:55 UTC结束，**07:25前续**，新双pull成功才退旧。不以connector读代pull。
 
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46于23:37:24恢复；47的23:40:21 secondary后根23:53只读恢复，00:00必要H写已验证恢复。48在01:14:22后恢复；49在02:19:49发生，02:32:05根读及02:32新源写恢复；再403全员停App≥12min、根唯一探，native/数学续。H<10KB/open<30KB、log批≤5行；global专责全局。
@@ -20,7 +20,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 ### 径规与全局实际末父
 
-[33 joint父](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md) e3962c38/0246f8dc：47964540436/J147135033371从30父又3真步，540930站log .2413112513434984、Gram .2729171708357583，D9.4102127263/r.9420212726、κ1.061431677、焦余.000108699；原硬g/1081856物面/坐标及全几何门过，保14422metric/9160geom。art **16129372845/240399218B/46595bcc3af0e2d5deba5434e0a9cdf954d60c42da1935d8ef034c8027f5a2ba**；whole complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz，参数latest-actual-smooth-coordinate-joint-coefficients.npz，均须本art限定。原80+12宽支撑空间下降缓慢，下一在真33父保粗尺度并增独立局部F/Q函数；02640c79/f8b4d6d4保精确端点，全部原门不降。
+[33 joint父](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md) e3962c38/0246f8dc：47964540436/J147135033371从30父又3真步，540930站log .2413112513434984、Gram .2729171708357583，D9.4102127263/r.9420212726、κ1.061431677、焦余.000108699；原硬g/1081856物面/坐标及全几何门过，保14422metric/9160geom。art **16129372845/240399218B/46595bcc3af0e2d5deba5434e0a9cdf954d60c42da1935d8ef034c8027f5a2ba**；whole complete-actual-joint-sphere-with-a-free-polar-disk-and-its-matched-radial-metric.npz，参数latest-actual-smooth-coordinate-joint-coefficients.npz，均须本art限定。原80+12宽支撑空间下降缓慢，**47977910215/J147179806685**从真33父保粗尺度、增128个独立.60局部F/Q轨道；源a24afd7e/f219073c、触688a5419、hostcd70b70f；02640c79/f8b4d6d4保精确端点，全部原门不降。
 
 [26 joint＋9 global父](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)735e01c9/97a5b850：47968769046/J147149189097从5父真4步，两细J **.4800473036431282/.49080557567184124**，D9.4300630715/r.9440063071、κ1.059224759、原全物理/硬g/网/全场有限焦与两新图过。保13268/10088站；原Q只诊断且直接复制，不能把其log.69354称优化。
 art **16128645964/291979753B/36a9ef27e8305220386f18c526542ee864e20ea16cb09ce04b7700e78a23a5d0**；whole complete-actual-two-finer-pressure-sphere-with-full-field-finite-focal-safeguards.npz、参数latest-global-physical-coefficients.npz、含完整材料图loads latest-global-world-load-{0,1}.npz。末pilot InsufficientProgress，非“无下降”证明；新源9e98e29f修该误导停止文案，系数惩罚1e−4→1e−3、原全部门保，**47976013040/J147173431061**真续，触02e03798/host7f640c8a。
