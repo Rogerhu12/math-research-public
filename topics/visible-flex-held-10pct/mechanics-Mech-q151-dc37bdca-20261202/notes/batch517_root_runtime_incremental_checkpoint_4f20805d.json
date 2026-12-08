@@ -1,0 +1,180 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 517,
+  "previous_publication": {
+    "commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "parent": "a7bc1288472a9d3fa0d59326a73c9b565a804dad",
+    "root_tree": "f1052a62c12c3e553b36592584cfbfddd3129a39",
+    "current_head": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "engineering_tree": "b923d74c57d6ee226ca8b4c18e0d1f1bd4d7bc1d",
+    "engineering_bytes": 198722274,
+    "files": 23,
+    "attempts": 2
+  },
+  "baseline": {
+    "commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "engineering_tree": "b923d74c57d6ee226ca8b4c18e0d1f1bd4d7bc1d",
+    "engineering_bytes": 198722274,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "current_docs": {
+    "report": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+      "bytes": 99886,
+      "sha256": "c15e8f1d0e856d6d35e612f0f3117404c86ba7ff7a5f12eda408909593426d15",
+      "git_blob": "4e7d5e2c39afcdc96fc70175215ba704abc12c70"
+    },
+    "gaps": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 23600,
+      "sha256": "e5224e62891c533e4c2d5df24169d40399e286ddf3ae4cbbf0eb0c0fde161c77",
+      "git_blob": "23a2f11c3d141acce96b2c832bce304f1b455e20"
+    },
+    "log": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 65634,
+      "sha256": "7cd5d793fd8fb27482580ac6dbad563a71dacdeb1516468ea0b6d2c1d72e40fc",
+      "git_blob": "cc0e26e4bd75fcc89a442b4ee8e621d3495ef00e"
+    },
+    "reproduce": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 57639,
+      "sha256": "d8554fc7101a64f9aadf19c02ddc4e9e97459343216d60eae8d77405c0042949",
+      "git_blob": "b4c418d7b3d78376f87dfab015ef70a2f131cc9b"
+    },
+    "handoff": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 13293,
+      "sha256": "24d4da6ca7a9b967e9be41529e3d2459c9dd852804b967ef6248a60e71cff50f",
+      "git_blob": "4c05cf9917a7e8f0417ddf51ffef4d0c2bb541df"
+    }
+  },
+  "receipt": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json",
+    "bytes": 8556,
+    "sha256": "8f2a46ba70b571a0502c2a567b86545e7ccf7787e8d430d69115ce4c187aa19a",
+    "git_blob": "ad9219f1b27c2acdb612db20c1342795b2a13471"
+  },
+  "capacity_files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h020-compliant-free-L2/output/cycle.json",
+      "bytes": 946,
+      "sha256": "4c72097ec5ea177622b7a3c758d6ee2b2d805ed0dfbb8bf8b90128483b997098",
+      "git_blob": "06549ceae987b32829528f08211a21c511b0c659"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/original_H020_soft_free_native_cycle_location_4f20805d.json",
+      "bytes": 930,
+      "sha256": "d1e5f9ae922215d05a5886c903aa159e81b463c486a48d1c70b3aec22138849f",
+      "git_blob": "4ce6ac51cf162cc601042d7b1c0ff6fd642bb819"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_original_H020_soft_free_native_cycle_location_4f20805d.py",
+      "bytes": 4635,
+      "sha256": "9e04da99b120acf1a49e14c0d16657c38a7d2bb270cc1d2ba5a02e3cc6e70f9d",
+      "git_blob": "6bfb009a5d70adee5547b8d8cdf7ceb67a05aee2"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h020-fixed-free-L2/output/cycle.json",
+      "bytes": 939,
+      "sha256": "c1b6fdaf92b93416ed526333625bdbd3771f44dc4c32d962c4140864d18b8e95",
+      "git_blob": "32764cf593ac915febd55a0a9da092b23933b979"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/original_H020_fixed_free_native_cycle_location_4f20805d.json",
+      "bytes": 922,
+      "sha256": "4fb80334f4c30938aa624949ab503a0d9e6435221670997c40fa1ef68b14012d",
+      "git_blob": "8cf61c4a381a6b975495e31416bf9b9f69e49404"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_original_H020_fixed_free_native_cycle_location_4f20805d.py",
+      "bytes": 4633,
+      "sha256": "5d68728c96467a1583137c319fe9c367bceee9dde5dc60bf702837142f0b818a",
+      "git_blob": "b58072192fc9fccdd8eb0d295bcce2b8ed964994"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 5906,
+      "sha256": "0d513a62c1af0599804840044c88837c0610b581ad2f6a59195d8d8c028bf449",
+      "git_blob": "22550e88b34c8292b96dbc0f6f1e9ac964e62f81"
+    }
+  ],
+  "old_cycles": [
+    {
+      "ref": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h020-compliant-free-L2/output/cycle.json",
+      "bytes": 361297,
+      "sha256": "b8d65bccfd93ffdfe3820161909e9b3d91e101444334b9444f0a285dc3de2c40",
+      "git_blob": "63393f0cb669fc3bdcbcd33d468946ef8517c90c"
+    },
+    {
+      "ref": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h020-fixed-free-L2/output/cycle.json",
+      "bytes": 333535,
+      "sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3",
+      "git_blob": "cb713859a92fe757616d43c3945f503c98776060"
+    }
+  ],
+  "master": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+    "bytes": 1833,
+    "sha256": "876f1d7302ba20b8216103679a348c97e9586cbe24a4f891894167a457437981",
+    "git_blob": "df20c3f5c1ca29f658e2f27bbbb4cab0b2893495"
+  },
+  "actual_516": {
+    "run": 48189787898,
+    "source_commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "jobs": {
+      "H040": 147914385599,
+      "H080_657_reader": 147914385731,
+      "H080_275_reader": 147914385952
+    },
+    "last_step": 6,
+    "last_observed_utc": "2026-12-08T23:47:56Z"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147909388616,
+    "attempt_output": "extension-16-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T23:37:32.475660+00:00",
+    "private_completed_utc": "2026-12-08T23:39:38.437915+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T00:37:32.475Z",
+    "source": {
+      "ref": "40f05c57beefc33dee6683faa0a795e316963c8e",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-16-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "21705ba109dd4b04b72a65ec091334c4aad19030845be976e835ea7ad8f5e45a",
+      "git_blob": "5c2a77d6a26974a7bf9befbcd492e83f59ee0797"
+    },
+    "next_request_target_job_id": 147909388616,
+    "next_request_utc": "2026-12-09T00:17:00Z"
+  },
+  "native": {
+    "at_utc": "2026-12-08T23:31:27Z",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-09T00:01:27Z"
+  },
+  "next": {
+    "root_516": "2026-12-09T00:03:00Z",
+    "root_510_513": "2026-12-09T00:09:00Z",
+    "root_native": "2026-12-09T00:01:27Z",
+    "root_rules_request": "2026-12-09T00:17:00Z",
+    "child_501": "2026-12-09T00:15:00Z",
+    "agent428_503": "2026-12-09T00:22:00Z"
+  },
+  "actual501": {
+    "at_utc": "2026-12-08T23:45:13Z",
+    "H020": 147747060878,
+    "H060": 147747060841,
+    "both_step7": true
+  },
+  "capacity_case_correction": "The original H020 soft/free46926975423 prefix is361297 bytes and failure; it is not the distinct586577-byte native input used by later H020 restoration. H040 soft/free46926975423 was already a737-byte location and was left unchanged."
+}

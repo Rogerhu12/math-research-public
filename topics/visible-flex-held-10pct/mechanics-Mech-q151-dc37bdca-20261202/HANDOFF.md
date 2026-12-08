@@ -77,3 +77,8 @@ R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…exte
 ### 516 输入恢复与当前后继
 
 515实际成功保全三个原ZIP（5/11/18块），根已全读两小receipt并核官方作业/新容器与原plan。514只登记510缺K20停止，restorable=false；继续508五步/i5/797，不将失败档作新场。当前master请求H040原消费处恢复后的续算、498/657原pure、510/275原pure；三个新实run待观察。原七项及265/275的验收状态未变化。R16双repo实际pull完成、README未变，下次public截止2026-12-09 00:37:32.475 UTC。源与参数见[preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json](results/source_receipts/preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json)。
+
+
+### 517 容量保持
+
+两份旧H020自由下极native cycle按同体方案保存到固定516提交，现Step6有15个原周期恢复调用，原四TAR与消费者不变；H040软/自由早已是737 B位置，未再处理。代码释放681496 B，目录实际值以本次发布回读为准。当前数值master仍516（三作业），不新增物理或诊断作业。详见[517来源](results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json)。

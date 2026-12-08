@@ -368,3 +368,8 @@ K20旧完整ZIP和terminal NPZ没有被重建或冒认恢复。428正限定原K2
 本批在原K24调用点恢复它实际消费的K20四项资料；K20完整ZIP、末态数组不冒称恢复。K24/M12/M16各原ZIP由515实际备份在原读取目标处恢复，再经过原archive/branch_archive检查。现有五步与试点不变，只在缺失的新方向使用512既有质量策略；原Armijo、2e-5和2%门保持。附两个原pure：498/657运行到23:22:18 UTC停止且上传/提交成功；510/275在23:11:42以候选检查点身份不一致停止，先读原结果而不推断新失稳。新实run尚未取得。
 
 R16实际public/private pull完成于2026-12-08 23:37:32.475660/23:39:38.437915 UTC，README均未变。根在23:17限流后停API，23:35连接中断、23:36恢复；期间已运行作业不取消。详见[516签名与原作业]( results/source_receipts/preserved_H040_inputs_and_the_actual_514_657_275_sources_516_4f20805d.json )。
+
+
+## 517：两份H020原周期继续保存在固定Git
+
+516后目录为198722274 B，多案小结果仍在回库。原H020软/自由361297 B与固定/自由333535 B的cycle在固定07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407与原小run的c23ee3a79b34353470cb7570c8b8494120f6877d提交是相同普通Git blob；SHA由完整原run记录读取。本批以946/939 B位置表代其当前长正文，并沿511同体helper在原Step6恢复原字节、原路径及不变index。原两run皆solver_step=failure，仍保留该身份；不新增周期计算。原13调用和四TAR流程不变，新四行加入两恢复调用。代码净释放681496 B，实际目录由发布后的tree计；详见[517原数与签名](results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json)。
