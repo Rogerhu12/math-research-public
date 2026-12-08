@@ -111,3 +111,9 @@ H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，�
 ## 485：为实际续算回执保留容量
 
 当前H8 soft/free原cycle573920 B在固定d9d68…与原run所在c23ee3…同为Gitblobfa5d903f…，原run3746 B/dbde884b…登记cycle SHA64a99acc…。改为1128 B小位置记录；新增签参数和沿479仅替常量的worktree恢复，原index不变，已有科学消费者照常核。四文件净回收566879 B，不API读取/传输大正文，不重算周期，不改历史或派新job。[位置与三签](results/source_receipts/original_H080_soft_free_cycle_history_location_485_4f20805d.json)。484 H6已实际run48079465091/job147523320063，仍待新场。
+
+## 486：同步返310真实native单成员与后继来源
+
+实际历史parent八层根为native15761737653，和原四件H8备份不同。固定Git的原run4455 B/1e8b97fe…、cycle572929 B/3bfe259c…及原参数/实际root已核。新增标准库入口只在原run作用域访问这一注册的cycle.json；其他frame/数组anchor与archive仍用原路径，退出恢复回调，明确old_zip_recovered=false。
+
+后继outer7339 B/00f55599…直接调用原14979 B/11c966f9…的run，内参数仅允许真实continued_archive更新，CLI也保持原忽略返回值行为；pure9914 B/bee77307…分开核真实outer与原inner。六文件及空模板已交付，不改476正在运行的job，不运行空模板，不新增收敛声明。[完整来源](results/source_receipts/H080_return310_actual_native_cycle_and_future_source_wrapper_486_4f20805d.json)。H6原续算于14:39已Step7；规则第三次请求14:38获接受，新job147538797942尚待实际pull回执。

@@ -1,0 +1,231 @@
+{
+  "schema": "q151-H080-return310-true-native-cycle-source-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 486,
+  "status": "Source and unbound future templates only; no new physical or probe execution.",
+  "files": [
+    {
+      "path": "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+      "bytes": 12383,
+      "sha256": "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a",
+      "git_blob": "ef032fd1e4da5e79a22668cb5ef3737363c5ae01",
+      "ref": "8b4dc4664650849eb1ee07394476eb45e8e665e8"
+    },
+    {
+      "path": "parameters/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.json",
+      "bytes": 2660,
+      "sha256": "0ab96fb56a46ffeb2ed2b336da4ba138b48657a5bf05c3943e6fe4c8f8c9db59",
+      "git_blob": "02ed50c4b32f84ce25dc4f8b9f10db2818a04acd",
+      "ref": "8b4dc4664650849eb1ee07394476eb45e8e665e8"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "bytes": 7339,
+      "sha256": "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f",
+      "git_blob": "9add01b3d1d5a0f0a1304c7c82c85a37d0cff6bf",
+      "ref": "e2214db5723be663ac7ad08ec1cfd989e7cd2107"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d_template.json",
+      "bytes": 1008,
+      "sha256": "d3732fedbca85de210507671206bef14f9dfdbddbadbde9b5e7da6be7d7eaa18",
+      "git_blob": "4ef5fb171020aeacf8722b31d1a5f10efb25bda6",
+      "ref": "e2214db5723be663ac7ad08ec1cfd989e7cd2107"
+    },
+    {
+      "path": "scripts/read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "bytes": 9914,
+      "sha256": "bee77307fb4298b2043e90c810c335183d917c060ab57238317ce52437f42f76",
+      "git_blob": "d3886efbf337fd6cb17bcce9f40b490bd51ac7a9",
+      "ref": "e2214db5723be663ac7ad08ec1cfd989e7cd2107"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d_template.json",
+      "bytes": 1220,
+      "sha256": "68777f93a225d4ef5da12d09e34f1f556790226fe94696f16c2aff8917562115",
+      "git_blob": "ac50632ac0c2c6f000844ffcd143a28710597ebb",
+      "ref": "e2214db5723be663ac7ad08ec1cfd989e7cd2107"
+    }
+  ],
+  "actual_native_source": {
+    "artifact_id": 15761737653,
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "run": "47149935428",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "zip_bytes": 1424079,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4"
+  },
+  "actual_root_evidence": {
+    "path": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/output/progress.json",
+    "bytes": 13083,
+    "sha256": "185fd9dd2332fe1e0e47f9973d214c5d56ae54e4c46de561385cab8a1a239edb",
+    "git_blob": "8b4e703fe6cfe9219f535b0443378c3abb27fc36",
+    "ref": "62be35c03c21b1729a9e89955b3b2e8e54d56ef8"
+  },
+  "actual_root_parent_contract_depth": 8,
+  "actual_source_registration": {
+    "path": "parameters/contact_H080_sync_M20_return310_direct_material_phases_4f20805d.json",
+    "bytes": 5474,
+    "sha256": "2d25e4959c42f9977a787978bc3a467dfbbcaab9189fc463891eb34367de4226",
+    "git_blob": "ce6ca1e2a8ef316122ede387b1ac1fa785f532ba",
+    "ref": "860d9da76b83ecca255170a236e3d850e0d63684"
+  },
+  "original_manifest": {
+    "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "bytes": 4455,
+    "sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "git_blob": "4c894ebcf1508ee5c4fb52b8dd736eb58b38a42b",
+    "ref": "42ac6daa4a1dd4c74d5ea43af3373fb34037a7c4"
+  },
+  "original_cycle": {
+    "ref": "faae9a4bc7dc1fb6b368711ca0eb79b81b1d8c3f",
+    "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/cycle.json",
+    "bytes": 572929,
+    "sha256": "3bfe259ce048fe8797deb604f0b1f1806480065c82ad6270b0f79d34301e5116",
+    "git_blob": "d5395c38faed6a25876447a9565d37f61a22472e"
+  },
+  "cycle_body_read_via_connector": false,
+  "original_cache_relative": "replay_grid/retained_inputs/parent_inputs/registered-ritz/15761737653.zip",
+  "access": {
+    "consumer": [
+      "scripts/contact_measured_finer_pad_field_4f20805d.py",
+      "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
+    ],
+    "source_reader": [
+      "scripts/contact_source_path_inputs_4f20805d.py",
+      "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+    ],
+    "actual_member": "cycle.json",
+    "scope": "Both the original source-path archive callback and the actual fine-pad module alias are scoped. Already-loaded, normally imported and importlib-loaded consumers keep the original loading order. On exit both callbacks restore, and any retained callback delegates to the original.",
+    "original_verification": "The signed actual historical parent contract has exactly eight parent_contract links and identifies native artifact 15761737653. The exact fixed Git run and cycle are checked by bytes, SHA256 and Git blob; the original member reader still checks the original run output.",
+    "other_inputs": "Every other archive registration and the original frame/array checks remain unchanged.",
+    "old_zip_recovered": false,
+    "old_zip_hash_verified": false,
+    "covered_by_previous_four_H080_preserved_archives": false
+  },
+  "original_physical_search": {
+    "worker": [
+      "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+      "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+    ],
+    "registered_request": [
+      "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+      "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+    ],
+    "unchanged": "The new outer directly calls the original run(child) inside the input-access context. The signed inner request differs from the current original request only in its actual continued_archive. Original 381 marker, frame, three-column search, current receipt, numerical arguments, source/face work and physical gates remain.",
+    "actual_outer": "Real new worker/parameter/job, ORIGIN, STOP and native delivery are separate from the original numerical worker and inner marker. No original job is fabricated.",
+    "binding_required": [
+      "actual inner_request",
+      "received current material readback",
+      "expected_parent_execution"
+    ],
+    "numeric_options": {
+      "tile_rings": 4,
+      "minutes": 270,
+      "kernel_cache_mib": 0,
+      "stationarity_tolerance": 0.00002,
+      "relative_adjacent_gate": 0.02
+    }
+  },
+  "last_received_field": {
+    "source": {
+      "path": "results/runs/48056740499/extension-1-read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "bytes": 22698,
+      "sha256": "d3092718528af2b901fe77c3d756f1b865f8b3598601a07a2ac6656cabbf8cbf",
+      "git_blob": "dd43533b76e586bac80348cdf581417b34dfa035",
+      "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d"
+    },
+    "accepted_steps": 7,
+    "accepted_state": {
+      "source": [
+        "accepted_material_field.npz",
+        441838,
+        "909a47c28868ee032d12acfe72376720a0e401dcc014884f1ebc72a7e705101e"
+      ],
+      "payload": [
+        "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "4bbc0973304d5e578aab2812962a08d38848b3bf11012f0e0aa5da3f72a48fea",
+        "574e016dc2e8b980e22b54e450983a4505769daec9a88ccd10b00a309b666c3e"
+      ],
+      "radius": 0.00013783666242020174
+    },
+    "current_x_d": [
+      "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+      "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    ],
+    "residual": 0.0004883353018426263,
+    "stationarity_pass": false,
+    "current_trial_tiles": 2041,
+    "total_trial_tiles": 2218,
+    "scope": "These are the previous actual seven-step quantities; the currently running 476 result is not inferred."
+  },
+  "running_original_execution": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "last_observed_utc": "2026-12-08T14:14:45Z",
+    "step": 7,
+    "status": "in_progress"
+  },
+  "reader": {
+    "original": {
+      "path": "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+      "bytes": 9809,
+      "sha256": "c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363",
+      "git_blob": "72908a8734bff49753cf063f523fb8dacf465e0b",
+      "ref": "860d9da76b83ecca255170a236e3d850e0d63684"
+    },
+    "source_adaptations": "Only actual outer script/source/attempt and the separately verified original inner marker are adapted. Original material, frame, source, face, three-column proposal, accepted history and immediate predecessor checks remain.",
+    "native_record": "The actual delivery record is read only when present; it is not a claim that the original native ZIP was recovered.",
+    "large_outputs": "No big array is transmitted or committed. The actual current-field JSON retains the original 100000-byte limit.",
+    "binding_required": [
+      "actual physical_request",
+      "physical_job",
+      "previous_receipt",
+      "expected_execution",
+      "completed archive"
+    ]
+  },
+  "validation": {
+    "all_six_sources_read": true,
+    "original_14979_worker_run_read": true,
+    "original_9809_reader_interfaces_read": true,
+    "original_consumer_only_native_cycle": true,
+    "root_and_registration_native_sources_equal": true,
+    "source_anchor_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "native_python_execution": false,
+    "physical_execution": false,
+    "new_convergence_claim": false,
+    "final_cli_matches_original_ignored_return_value": true,
+    "final_cli_source_ref": "e2214db5723be663ac7ad08ec1cfd989e7cd2107"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:38:27Z",
+    "next_request_accepted": true,
+    "new_job_id": 147538797942,
+    "new_pull_actual_readback_pending": true
+  },
+  "scope": "No master update and no change to the running 476 computation. Use the future wrapper only if a continuation is needed after the actual current result is received."
+}

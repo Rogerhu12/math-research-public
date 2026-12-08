@@ -1,0 +1,22 @@
+{
+  "schema": "q151-H080-return310-original-search-with-exact-native-cycle-v1",
+  "entry": [
+    "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+    "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f"
+  ],
+  "inner_worker": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "original_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+  ],
+  "native_access": [
+    "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+    "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a"
+  ],
+  "inner_request": null,
+  "received": null,
+  "expected_parent_execution": null
+}
