@@ -100,7 +100,7 @@ def missed(A,delta,target,e0,de,limit,tolerance):
     return [r[1:] for r in rays],count,(rays[0][0] if rays else 0.)
 
 
-def main():
+def main(additional=None):
     from scipy.sparse import load_npz
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     bank=np.load(p/'complete-sparse-cartesian-torus-stations-and-shared-positive-tensor.npz')
@@ -117,6 +117,9 @@ def main():
     nw=3*np.prod(shape)+3;nt=len(ts);nc=len(C);off=nw*nt;ng=off+3*nc+4
     endpoint=np.load(p/'two-actual-sparse-cartesian-endpoint-character-and-mark-rows.npz')
     M,rhs,eq,scores,wave=fixed_constraints(endpoint,phases,cap,world,nw,nc)
+    if additional is not None:
+        ext,limits=additional(p,ts,nw,ng)
+        M=vstack([M,ext],format="csr");rhs=np.r_[rhs,limits]
     gate=abs(np.linalg.eigvalsh(matrix(C))[:,0]);bounds=[]
     for _ in ts:bounds.extend([(-.004,.004)]*(nw-3)+[(-.018,.018)]*3)
     bounds.extend([(-a,a) for a in np.tile(np.minimum(.055,.23*gate),3)])
