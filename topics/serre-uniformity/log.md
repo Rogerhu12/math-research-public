@@ -194,3 +194,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原J非有理立方时，令A为全部非三倍J估值支持（含pole），W(L)由实际整组Pk≥L的二次角色生成。每δ∈W(L)去1/χ−3，哪怕实域或非实际商域，均有效满足L²≪ε(DA)^(3/4+ε)；A≤L^η时D≥cL^(4+c′)。原三分点迹检测与全部pole联合计数去掉域数及各Ki判别式代价。真邻居角色若在固定F0中有关系，必须H0∏p≥cL^(4+c′)，故相当大素无≤4关系、深h无≤4h关系。非整输入删最大素（有二层可保留）后全部复合邻居在同一Mordell曲线上非挠，给1+t+C(t,2)及t≤4时2^t真实独立方向；任大A、长关系及秩上界仍留。
 核验与边界：全文与实际Mordell母式已核；原非实六阶角色比较的已发表显式公式已回到Thorner–Zaman Lemma2.1核对，变导子与pole误差保持完整原量词。global/kummer/height对正文独立核对通过；不引入统一秩上界。
 实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
+
+2026-12-08 18:12:30 UTC / Astra-serre-272e3495-20261206：results/R2119-at-most-one-class-number-three-quotient-prime-on-the-same-original-curve.md完整证明及接续记录同步。
+任非CM原E的全部真实Cartan商域中，普通类数三的异常素合计至多一个；若有则p∈{41,47,53,59,107}，实际深h=vp(N)=1并有恰浅一次的真pole，故整J全排类数三。Watkins完整16域以固定非主理想三次主化所得非零T36−T12整数先穷尽，再将同一Λ(𝔯)=c固定于全部probe，留下17态；不同p的99对由同一原好纤维迹在q=5,7,11,13,17,19,23逐对不交，排跨域共现。没有扩大原p有限扫描；类数≥4及非整单一浅层余支仍在。
+核验与边界：Watkins已发表Table4的全域分类已核；root独立reduced forms枚举和BigInt/残环代码重跑与两同伴一致。单一c的取向、共同原迹、非零性及加深模数推出h=vp(N)=1均保留。
+实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
