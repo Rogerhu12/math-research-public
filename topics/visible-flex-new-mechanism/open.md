@@ -35,11 +35,13 @@
 
 以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物已有D<8.856、reach≥.89、真负曲率开环和两个满秩极，原硬座全保。现需改变它的实际盘形，令全域径规缺陷收敛，并在每一级保持连续法管。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
 
-## C exact：整闭环面的同度量多像和实际大折
+## C exact：完整三维展开环面的真实共同度量
 
-[严格初环面](results/R940-a-complete-analytic-torus-containing-the-inflected-asymptotic-circle-has-reach-at-least-1-73-and-diameter-at-most-17-15573.md)给reach≥1.73、D≤17.15573；[精确紧支首弯](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)在单一光滑g上给不可数个有不同体积的厚闭像。符号集为Cantor集，连接这些像的连续等距路仍缺。[渐近回映](results/R940-every-nonzero-compact-field-on-the-actual-installed-band-changes-the-return-of-a-closed-asymptotic-leaf-to-first-order.md)的首变严格非零；[完整实幅回执](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)修正两阶导后，原幅曲率逾558，降至可采样厚度时世界RMS只1.25e−10。
+[全时严格厚的轴展开](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) **c8e6779f/e0bc1f53**。初D₀=66/7、全时reach=1、面积和体积恒，末δmat≥24/7、δE≥12/7，双标全时内距有余；原注册Gram误>.47且圆末负K积分不符。[重新分布整根曲率](notes/2026-12-08-two-complete-torus-spine-families-have-the-same-material-curvature-profile-and-leave-a-measurable-torsion-shear.md)保存逐材κ和全部K值，Frenet剪切仍大。
 
-[完整大折](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md)保新的初reach=1、D₀=6.4。未重缩纤维的整光滑族以真体积变化给δE>0；两翼k≥.63时材幅>1.928，高于1.92。该注册的任SPD共同中心误>.0367。独立真周长归一物达2.016118，实际球、焦都坏；末两翼图路5.98418低于初直弦6.4。后续需更改完整原像以修正真短路、两号球与全时共同度量。[更早各输入](notes/2026-12-07-handoff-before-the-finite-focal-continuation-and-the-whole-sphere-global-objective.md)。
+[完整平行法标](notes/2026-12-08-the-parallel-normal-material-frame-on-a-curvature-matched-spine-gives-a-complete-twenty-state-unwinding-torus-input.md)消Gsu并保20态，真短端材幅3.02035、像幅1.66994，固定注册的最优共同SPD误.75459。全弧许用半径.95、D₀上限9.50；远足仅采样。[首轮放开初形与全部XYZ](notes/2026-12-08-the-first-five-free-initial-whole-torus-steps-expose-fine-time-and-focal-violations-of-the-coarse-correction.md)有5个粗步，细真场焦1.74345、反球缺.002796、mean-g峰4.05934。当前真全时对谱及环境场、两材坐标核 **ddeb0b72/c18a6b6d**，所有物理门用真实组合后的场重验。尚需同时解决全时固定g与严格全管、固定输入细化。
+
+[旧折的八球路径反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)、[此前小波真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)、[旧厚母同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)。
 
 ## D cap　两块完整隔板和具有共同球核的移动鞍面
 
