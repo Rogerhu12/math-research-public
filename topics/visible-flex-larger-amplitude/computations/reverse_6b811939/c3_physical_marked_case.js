@@ -1,0 +1,17 @@
+'use strict';
+const Initial=require('./c3_joint_transport_case'),Original=require('./c3_coherent_protected_case'),Train=require('./c3_whole_calibration_case'),Moment=require('./c3_area_modulus_response'),Mode=require('./c3_modulus_physical_modes'),Joint=require('./c3_physical_marked_moments'),Material=require('./c3_marked_material_shape'),Body=require('./c3_whole_calibrated_movie'),Guard=require('./c3_marked_material_guards'),Clocks=require('./c3_free_annulus_clocks'),Chart=require('./c3_rechart_protected_metric'),Graph=require('./c3_true_material_distances'),Energy=require('./c3_boundary_energy');
+function run(a,w,emit=()=>{},fine=false){
+ const old=Train.train(a,w,undefined,emit),o={N:44,Q:32,arc:72},cap=42,stencil=2,ms=Joint.modes(a.b),zero=ms.map(()=>0),z28=old.words.at(-1);
+ const objective0=Moment.data(a,w,0,o),initial=Joint.prepare(objective0),g0=Moment.evaluate(objective0,[1.45,1.3],[0,0]),paths=Joint.witness(initial,zero,cap,stencil,false),rim=Joint.prepare(Moment.data(a,w,1,o)),preRef=[g0.area,g0.cap,paths.B.length,paths.A.length];
+ const pre=Joint.solve(rim,preRef,cap,stencil,zero.map((_,i)=>z28[i]||0),12,h=>emit({pre:h}));
+ const base=Material.data(a,w,0,o),metric=Mode.evaluate(base,zero),p0=Joint.witness(base,zero,cap,stencil,false),ref=[metric.area,metric.cap,p0.A.length,p0.B.length],words=[zero],sites=[...old.sites,pre.at[0]],phases=[0,.25,.5,.75,1];
+ for(const [j,t] of phases.slice(1).entries()){
+  const f=(1-Math.cos(Math.PI*t))/2,start=pre.x.map((u,i)=>(old.words[j+1][i]||0)+f*(u-(z28[i]||0))),m=Material.data(a,w,t,o),initial=Material.chart(m,start,undefined,4),target=Material.pull(m,initial.v),v=Joint.solve(m,ref,cap,stencil,start,9,h=>emit({materialStep:{t,...h}}),{material:target,merit:.08,regularization:.035}),polish=Material.chart(m,v.x,initial.v,3);
+  words.push(v.x);sites.push(v.at[0]);emit({fit:{t,steps:v.history.length,rows:v.rows,intervalGaugeG:polish.g,rms:polish.rms,CD0:v.CD0}});
+ }
+ const guards=Guard.run(a,w,words,160),opts={N:fine?96:68,Q:fine?48:34,arc:fine?160:128,K:6,J:2,M:2,sites,phases:Array.from({length:17},(_,i)=>i/16),modes:ms,variation:Joint.variation},m=Body.sample(a,w,words,opts),slice={...m,rows:m.rows.filter(r=>phases.includes(r.time)),o:{...opts,phases,goal:.05,peakWeight:5}},fit=Chart.fit(slice,7,undefined,h=>emit({wholeChartStep:h})),actual=Chart.evaluate(m,fit.x);
+ const distances=Graph.compare(m,fine?70:48,fine?3:2),capRows=Clocks.compare(m,phases,fine?850:600),energy=Energy.compare(m,[0,.5,1],2,fine?850:600),G=Math.max(...m.states.map(s=>s.g)),CD0=Math.max(...m.states.map(s=>s.CD0));
+ return {budget:{precalibration:[52,32,64,10],pre:[44,32,72,12],material:[44,32,72,4,9,3],shapeFields:ms.length,independent:[opts.N,opts.Q,opts.arc,17],wholeChartSteps:7},D0:a.actual.D0,guards,states:m.states,rawG:G,peakCD0:CD0,materialEnd:m.states.at(-1).seven,minSupport:Math.min(...m.states.map(s=>s.support)),material:{g:actual.g,rms:actual.rms,det:actual.continuity.detLower,pin:actual.pinError,phases:actual.phases},distances,capRows,energy};
+}
+module.exports={run};
+if(require.main===module){const fs=require('fs'),p=require('path'),d=process.argv[2],get=k=>JSON.parse(fs.readFileSync(p.join(d,k+'.json'),'utf8')),read=k=>fs.readFileSync(p.join(__dirname,k+'.js'),'utf8'),emit=z=>console.log(JSON.stringify(z)),a=Initial.initial(get,read,()=>{});emit(run(a,Original.word(a.b),emit,process.argv[3]==='fine'));}
