@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1357（两次 Cartier 操作还原原新形式与完整超奇异标量）**。完整范数层与所有旧局部项给出两次 Cartier 的全部 Fourier 恒等式；通过原模参数化与显式单位 Cartier 系数，把原二阶矩写成固定模曲线上完整超奇异值和。外部系数、旧同源次数和分歧导数均保留；此完整和在无穷素数处非零仍未证明。[完整证明](results/R1357-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)。
+
 - **R1356（第二诱导域原类的精确偶阶与领先严格直线）**。直接对原旧测试使用轨道非平凡定理，证明其环面函数非零；等变普通 Selmer 复形在 z² 上为交替矩阵。若原通常 Selmer 维数为二，则原类的阶为正偶数且首非零项落在原严格直线；因此这两条分支的一阶导数确实消失，不能代替高斯方向的非零判据。[完整证明](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
 
 - **R1355（原交叉旧向量的完全消失与两条秩二曲线的混合二阶矩）**。完整旧角色线和逐 Hecke 范数层反对合证明交叉向量为零，使原二阶矩只剩两个一阶角导数的乘积，所有旧剩余层仍保留。实际模 p 混合测试来自权 p²+1 的驯模形式；选定系数和原投影的无穷素数非零仍未证明。[完整证明](results/R1355-the-crossed-old-vector-and-the-mixed-second-moment-of-the-two-rank-two-curves.md)。

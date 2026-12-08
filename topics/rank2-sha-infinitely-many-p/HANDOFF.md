@@ -25,3 +25,9 @@ R1357、R1359 两份完整源稿已通过全文复核和独立审计，待正式
 直接对原旧测试使用轨道非平凡定理，证明其环面函数非零；等变普通 Selmer 复形在 z² 上为交替矩阵。若原通常 Selmer 维数为二，则原类的阶为正偶数且首非零项落在原严格直线；因此这两条分支的一阶导数确实消失，不能代替高斯方向的非零判据。[完整证明](results/R1356-the-parity-and-leading-strict-line-of-the-second-field-beilinson-flach-classes.md)。
 
 实际同步：2026-12-08 04:08:32 UTC，Actions run 47984201154 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fbcd023748387f6695ce2f511577135ed22aca6c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1357：两次 Cartier 操作还原原新形式与完整超奇异标量
+
+完整范数层与所有旧局部项给出两次 Cartier 的全部 Fourier 恒等式；通过原模参数化与显式单位 Cartier 系数，把原二阶矩写成固定模曲线上完整超奇异值和。外部系数、旧同源次数和分歧导数均保留；此完整和在无穷素数处非零仍未证明。[完整证明](results/R1357-both-cartier-operations-recover-the-original-newform-and-its-supersingular-scalar.md)。
+
+实际同步：2026-12-08 04:35:40 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c40c021a0153f0426e51eb8a908d758a7b4a5ca6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
