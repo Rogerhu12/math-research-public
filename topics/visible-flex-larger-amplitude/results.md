@@ -144,3 +144,5 @@
 - [R1403 — 同一物面的距离障碍与共同度量价格](results/R1403-polar-distances-and-the-cost-of-a-radial-metric-on-a-fixed-sphere.md)：112bit核严格排固定59控物面的保极径g ppm；同相位族的任意共同g误差>.03334721。完整极程比较及任意重标紧性，闭族仍待构造。
 
 - [R1404 — 精确SG整腰与嵌入带、双侧法管](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)：同原Γ/同cosh度量的全Fermi浸入、嵌入及开法管，另给完整对称硬带的tenth-reach长度限制；外闭接仍欠。
+
+- [R1405 — 固定三矩与受保护双旋窗](results/R1405-three-fixed-waist-moments-and-protected-moving-sectors.md)：同一个精确cosh腰带度量的无限维腰线控制、四象限独立及宽度区间；strict厚闭接收体条件下宏比>.20325且全时像变。真实闭接收体仍待构造。
