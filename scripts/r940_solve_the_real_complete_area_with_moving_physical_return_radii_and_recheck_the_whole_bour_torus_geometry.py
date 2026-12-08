@@ -102,7 +102,7 @@ def main():
     q,wq=profile_angles(6,36);qh0=np.unique(np.r_[q,np.arange(253)*T/253-np.pi,0.,np.linspace(8e-5,16e-5,13),-np.linspace(8e-5,16e-5,13)])
     winner=pick[2];target=winner[0]['target'];k=winner[0]['profile']
     Rcurve=PchipInterpolator(np.array(v)[::-1],np.array([a['radius'] for a in winner])[::-1])
-    vtest=np.array(sorted(set(v+[(x+y)/2 for x,y in zip(v[:-1],v[1:])]),reverse=True)
+    vtest=np.array(sorted(set(v+[(x+y)/2 for x,y in zip(v[:-1],v[1:])]),reverse=True))
     rows=[];marks=[];allG=[];checks=[]
     for i,vv in enumerate(vtest):
         R=float(Rcurve(vv));m=build(z,vv,R,4096)
