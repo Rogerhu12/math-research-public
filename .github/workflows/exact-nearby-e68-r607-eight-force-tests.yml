@@ -1,0 +1,141 @@
+name: Physical force model tested on eight complete meridional transposes
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-eight-force-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  FILE: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_eight_force_tests.py
+  TOPIC_RULE: topics/visible-flex-exact-nearby/README.md
+  OPENBLAS_NUM_THREADS: 1
+jobs:
+  test_energy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read current rules and verify physical source
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object "$TOPIC_RULE")" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$FILE"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48148344636
+          artifact-ids: '16209492130,16209596964'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-pairing-input/targets
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-pairing-input/form
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48033266594
+          artifact-ids: 16158487197
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-pairing-input/low
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48016627862
+          artifact-ids: 16147549265
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-pairing-input/middle
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48026691636
+          artifact-ids: 16152222557
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-pairing-input/high
+      - name: Assemble reciprocal physical norms on the untouched meridian grid
+        run: |
+          python -m pip install 'numpy<3' --quiet
+          python "$FILE" pack --input "$RUNNER_TEMP/physical-pairing-input" --output "$RUNNER_TEMP/eight-packed.npz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eight-physical-test-cache-${{ github.run_id }}
+          path: ${{ runner.temp }}/eight-packed.npz
+          if-no-files-found: error
+          retention-days: 3
+  contribution:
+    needs: test_energy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      max-parallel: 8
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - uses: actions/download-artifact@v4
+        with:
+          name: eight-physical-test-cache-${{ github.run_id }}
+          path: ${{ runner.temp }}/physical-obs-tests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48135495290
+          name: complete-angular-force-${{ matrix.part }}-48135495290
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-obs-force
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48020511147
+          name: refined-material-force-${{ matrix.part }}-48020511147
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-obs-centers
+      - env:
+          PART: ${{ matrix.part }}
+        run: |
+          python -m pip install 'numpy<3' --quiet
+          python "$FILE" shard --pack "$RUNNER_TEMP/physical-obs-tests/eight-packed.npz" --input "$RUNNER_TEMP/physical-obs-force" --original "$RUNNER_TEMP/physical-obs-centers" --part "$PART" --output "$RUNNER_TEMP/pair-cost-$PART.npz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eight-physical-force-piece-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/pair-cost-*.npz
+          if-no-files-found: error
+          retention-days: 3
+  total:
+    needs: contribution
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - uses: actions/download-artifact@v4
+        with:
+          name: eight-physical-test-cache-${{ github.run_id }}
+          path: ${{ runner.temp }}/physical-obs-tests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: eight-physical-force-piece-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/physical-obs-prices
+      - run: |
+          python -m pip install 'numpy<3' --quiet
+          python "$FILE" finish --pack "$RUNNER_TEMP/physical-obs-tests/eight-packed.npz" --input "$RUNNER_TEMP/physical-obs-prices" --output "$RUNNER_TEMP/eight-test-prices.npz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-eight-physical-force-tests-${{ github.run_id }}
+          path: ${{ runner.temp }}/eight-test-prices.npz
+          if-no-files-found: error
+          retention-days: 5
