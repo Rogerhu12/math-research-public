@@ -1,0 +1,69 @@
+name: South physical turning data with original signed material coefficients
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-south-physical-dtn.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  south:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read both current rules and prepare the signed-conormal design
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          pattern: material-eight-shard-*-47927124421
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original-signed-matrices
+      - name: Verify the original retained matrix members
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          import os
+          root=Path(os.environ['RUNNER_TEMP'])/'original-signed-matrices'
+          for part in range(24):
+              d=root/f'material-eight-shard-{part}-47927124421'
+              expected={fields[-1]:fields[0] for line in (d/'hashes.txt').read_text().splitlines() if (fields:=line.split())}
+              p=d/'rows.bin'
+              with p.open('rb') as stream:
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==expected['rows.bin']
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-signed-material-models-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/original-signed-matrices/*/rows.bin
+            ${{ runner.temp }}/original-signed-matrices/*/hashes.txt
+          if-no-files-found: error
+          retention-days: 7
+      - name: Lift physical harmonics through the true southern collar reference
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_south_physical_dtn.py "$RUNNER_TEMP/original-signed-matrices" "$RUNNER_TEMP/south-designed-trials"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: southern-physical-turning-trials-${{ github.run_id }}
+          path: ${{ runner.temp }}/south-designed-trials/
+          if-no-files-found: error
+          retention-days: 7
