@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-quartic-square-classes-and-reciprocity-at-the-original-poles**（已证明）：[完整证明](results/R2117-quartic-square-classes-and-reciprocity-at-the-original-poles.md)。原负平方half的真实两块在Q(⁴√3)中满足显式squareclass与全部pole的F₂线性系统；固定且只在6歧化的M₀中全分裂、各估值奇数时，实际Legendre图若spanning-tree数奇则两块只能恒定，排除X,Y>1的half。任意有限图与额外固定分裂条件可兼容，但不构造异常曲线。恒等式可施各原指数因子，非恒定分割须另验两块>1。完整模8及两个实际素例证书均已执行。
+
 **R2118-all-original-depths-and-the-first-dyadic-pole-stratum**（已证明）：[完整证明](results/R2118-all-original-depths-and-the-first-dyadic-pole-stratum.md)。已证任意非CM原E/Q全部异常深度积有效P(E)≤C₀(6DU)^C₁ T^(1/(4+c))，c>0绝对；非整平方分母时T只取最浅v₂极点层，否则T=1，所有深pole不计。整组CM合并、真实低2^b格、m₀=cU的多项式均匀短和与同一residue严格Vinogradov给全量词；θ→δ→α→A依次固定，大T用严格界、小T用粗Chebotarev吸收入6DU，含p|U。D/U/T仍任大，未给绝对Serre界。
 
 **R2117-a-fixed-field-for-both-exact-halving-classes**（已证明）：[完整证明](results/R2117-a-fixed-field-for-both-exact-halving-classes.md)。已证固定有限Galois域M（只在2/3分歧）同时承载全部原divisor genus2 twists的完整二下降：P_d与P_d+T的全向量分别(1,y_d,y_d,y_d,y_d)和(1,x_d,x_d,x_d,x_d)，任半点域精确M√sf(y_d)、M√sf(x_d)。真pole平方类在固定H¹(M,J[2])/Sel₂(J/M)中单射保留，span秩等于真实x_d/y_d估值矩阵rank且≥# {r≥5:r|N}。固定Selmer无法自动吸收变化twist点；没有任大支撑或原half存在性上界。

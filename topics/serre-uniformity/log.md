@@ -293,3 +293,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证任意非CM原E/Q全部异常深度积有效P(E)≤C₀(6DU)^C₁ T^(1/(4+c))，c>0绝对；非整平方分母时T只取最浅v₂极点层，否则T=1，所有深pole不计。整组CM合并、真实低2^b格、m₀=cU的多项式均匀短和与同一residue严格Vinogradov给全量词；θ→δ→α→A依次固定，大T用严格界、小T用粗Chebotarev吸收入6DU，含p|U。D/U/T仍任大，未给绝对Serre界。
 核验：根14371字符及旧sameCM§4完整接口全读；严格823cc§3的θ先选、δ=θ/24、m₀≤T^α与logU/(θlogX)条件独立核，原作者再次逐字独审确认无循环或群数损失。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-quartic-square-classes-and-reciprocity-at-the-original-poles.md完整证明及五表同步。
+原负平方half的真实两块在Q(⁴√3)中满足显式squareclass与全部pole的F₂线性系统；固定且只在6歧化的M₀中全分裂、各估值奇数时，实际Legendre图若spanning-tree数奇则两块只能恒定，排除X,Y>1的half。任意有限图与额外固定分裂条件可兼容，但不构造异常曲线。恒等式可施各原指数因子，非恒定分割须另验两块>1。完整模8及两个实际素例证书均已执行。
+核验：全文源741eb1da/blob51611149及全部12701字符已读；根独立核class number 1、四unit squareclasses、线性式及Chebotarev disjointness，实际执行完整JS得到64×4、union256、128 residue cases和四exact orders；无新原p扫描、无未付非恒定因子假设。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
