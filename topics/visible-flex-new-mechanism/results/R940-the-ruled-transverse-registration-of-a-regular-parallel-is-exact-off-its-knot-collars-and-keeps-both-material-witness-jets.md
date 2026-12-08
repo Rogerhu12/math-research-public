@@ -1,0 +1,34 @@
+# A straight-line registration of the actual signed parallel coincides with the raw formula off the knot collars
+
+Fix the raw $C^2$ embedding $X_t$ and signed distance $u_t$ of the [complete regular parallel](R940-the-two-one-sided-rolling-radii-balance-an-actual-repaired-equal-area-torus-by-a-signed-normal-offset.md). Its raw reach exceeds $r=.08$ throughout. This registration maps the same material torus to the same level $d=17/625$ and keeps the two original macroscopic labels and their first derivatives. The direction at the starting point is held fixed along each straight segment. An arbitrary query therefore only requires the starting direction jet and a scalar terminal level solve. The [global stopped world flow](R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md) is a different atlas.
+
+Let $K_t$ be the world image of the union of all material knot lines of the $96\times32$ raw mesh. One can also take a specified Hausdorff-continuous compact superset of this union. A finite explicit choice uses the two families of quintic Bernstein traces of the rational source before the ambient maps. Divide each original boundary edge into eight equal pieces. For each piece with controls $a_0,\ldots,a_5$ and its true midpoint $a$, take the closed ball centered at the final ambient image of $a$ with radius $L_t\max_j|a_j-a|$. Here $L_t$ is any specified continuous derivative upper bound for the complete ambient map. The convex hull property and the mean-value inequality cover the entire true knot. The finite ball centers/radii are continuous in time. A usable $L_t$ is the product over layers of their derivative bounds, using the induced operator norm of each affine part plus the sum of the suprema of the nonaffine elementary summands. The product can be enlarged by a fixed constant. This construction defines $K_t$ by the complete finite data and never uses a finite point cloud as if it were the true knot line.
+
+Set $w=1/128$, $l=w/32$. On the cubic world lattice of spacing $l$, sample the scalar $\operatorname{clip}(2-\operatorname{dist}(x,K_t)/w,0,1)$, and interpolate by centered tensor cardinal quintics. The resulting $\chi_t$ is $C^4$, equals one throughout the $(w-3\sqrt3l)$-neighborhood of $K_t$ and vanishes at distances at least $2w+3\sqrt3l$. Its world gradient norm is at most $\sqrt3/w$, by the first-difference derivative identity for cardinal splines.
+
+For the two true registered raw mark positions $P_i$ take
+$$
+\eta_t=\min(w/8,|P_1-P_2|/4),\qquad h_t=\eta_t/512.
+$$
+They are positive and continuous on the whole time interval. On the world lattice $h_t$ take the same centered cardinal quintic field $V$ of the collar normals as in the stopped-flow construction. At each raw starting point $X$ only samples at distance $3\sqrt3 h_t$ contribute. Along the lattice segments needed for a first difference the norm of $D\nabla u_t$ is at most $1/(r-(3\sqrt3+1)h_t)$. Thus
+$$
+|V(X)-N|\le 66h_t,\qquad \Vert DV(X)\Vert\le21.7 .
+$$
+The second estimate bounds each of the three column norms by $1/(r-(3\sqrt3+1)h_t)$. On the raw surface form $v=(1-\chi)N+\chi V(X)$. This is $C^2$ across every raw seam because $\chi=1$ on an open neighborhood of their entire union. Away from this union the raw normal is at least $C^2$. For the derivative from the induced raw metric to Euclidean space,
+$$
+\|D_M v\|\le21.7+(\sqrt3/w)66h_t <21.73 .
+$$
+
+First correct the marked values by adding $(N_i-v(P_i))(1-|X-P_i|^2/\eta_t^2)_+^4$ on each disjoint mark ball. Call the result $v_c$. Then $|v_c-N|\le132h_t$ and $\|D_Mv_c\|<22.77$. The bump gradient costs at most $8/\eta_t$, and only one such correction can be active. To correct the marked first jet, write $b_i=f(\log(\eta_t/|X-P_i|)/12)$, where $f=0$ below zero, $f=1$ above one, and $f(a)=10a^3-15a^4+6a^5$ between. At $P_i$ use one. Its derivatives through order two match at both ends and $|X-P_i|\,|Db_i|\le1.875/12$. On its support blend $v_c$ with $A_i(X)=N_i-S_i(X-P_i)$ using $b_i$, where $S_i$ is the raw world shape operator extended by zero on its normal. Denote this final material direction by $U$.
+
+If $|X-P_i|\le\eta_t$, the two raw feet can be joined on the surface with length at most $2r\arcsin(|X-P_i|/(2r))<1.001|X-P_i|$, by the reach chord bound. Therefore $|A_i-v_c|\le(12.5+1.001\cdot22.77)|X-P_i|$. The convex blend and its cut-off term give $\Vert D_M U\Vert<28.4$. We also have $|U-N|<.025$ directly from $|A_i-N|\le(12.5+1.001\cdot12.5)\eta_t$ and $|v_c-N|\le132h_t$. All these bounds concern the fixed actual raw surface.
+
+Consider $Z(p,s)=X(p)+sU(p)$ for $0\le s\le.03$. Since $U$ differs from its initial unit normal by less than $.025$, comparison with $X+sN$ and the signed-distance Hessian bound gives
+$$
+|\nabla u_t(Z)-N|\le .03(.025)/(.08-.03(1+.025))<.0153 .
+$$
+Consequently $\partial_s u_t(Z)>.95$ and $.03\cdot.95>d$. At every raw unit tangent vector $T$ the component of $T+sD_TU$ perpendicular to $U$ has norm at least $\sqrt{1-(.025/.975)^2}-.03(28.4)>.14$. Thus $(p,s)\mapsto Z$ has invertible differential everywhere. For each level $e\in[0,d]$ there is a unique first hit $s(p,e)$. Its restriction to the two material directions is an immersion; composing it with the raw normal projection gives a local diffeomorphism of the compact torus, homotopic to the identity through these very levels, hence a degree-one covering. The hit at $d$ is a global $C^2$ embedding onto the complete parallel, continuously in movie time in $C^2$.
+
+Where the material point lies outside the support of both the knot cut-off and the active mark corrections the ray is exactly the original normal. At a marked point, $U=N$ and $D_MU=-S_i$, so the hit is $X+dN$ and its first derivative is $(I-dS_i)DX$. Its second derivative uses only the matched raw two-jet, with the same marked formula as the stopped-flow chart. The same two macroscopic material and image lower bounds hold. Independent prices of the whole re-registered Gram and of any subsequent new physical image remain necessary.
+
+For direct second derivatives, put $V_i=X_i+sU_i$, $n=\nabla u_t(Y)$, $s_i=-n\cdot V_i/(n\cdot U)$ and $Y_i=V_i+s_i U$. Define $Q_{ij}=X_{ij}+sU_{ij}+s_iU_j+s_jU_i$. With $S_d=-D^2u_t(Y)$, use $s_{ij}=(Y_i\cdot S_dY_j-n\cdot Q_{ij})/(n\cdot U)$ and $Y_{ij}=Q_{ij}+s_{ij}U$. No third derivative at an original knot enters a terminal event.
