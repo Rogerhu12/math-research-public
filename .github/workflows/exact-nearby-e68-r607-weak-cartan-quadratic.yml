@@ -1,0 +1,92 @@
+name: New first-jet Cartan moments on every physical angle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-weak-cartan-quadratic.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48045497802
+          name: five-quadratic-inputs-48045497802
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weak-input
+      - name: Retain each new block and check actual rules throughout the calculation
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            until git pull --no-stat --rebase origin main; do
+              date -u +%FT%T.%NZ
+              sleep 30
+            done
+            date -u +%FT%T.%NZ
+            git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            root_rule=$(git rev-parse HEAD:README.md)
+            topic_rule=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$root_rule" != b9484a599d60e395cafa7258690df32bca330fc2 ] || [ "$topic_rule" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 ]; then
+              git diff b9484a599d60e395cafa7258690df32bca330fc2 "$root_rule"
+              git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "$topic_rule"
+              return 1
+            fi
+          }
+          sync_rules
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -m py_compile "$NOTES/r508_physical_material_integral/r607_signed_weak_cartan.py"
+          python "$NOTES/r508_physical_material_integral/r607_signed_weak_cartan.py" "$RUNNER_TEMP/weak-input" "$PART" 32 "$RUNNER_TEMP/weak-output" &
+          cartan_pid=$!
+          (
+            while kill -0 "$cartan_pid" 2>/dev/null; do
+              sleep 2400
+              if kill -0 "$cartan_pid" 2>/dev/null; then
+                if ! sync_rules; then
+                  kill -TERM "$cartan_pid" 2>/dev/null || true
+                  exit 1
+                fi
+              fi
+            done
+          ) &
+          rule_guard=$!
+          trap 'kill "$rule_guard" 2>/dev/null || true' EXIT
+          cartan_status=0
+          wait "$cartan_pid" || cartan_status=$?
+          kill "$rule_guard" 2>/dev/null || true
+          wait "$rule_guard" 2>/dev/null || true
+          exit "$cartan_status"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-weak-cartan-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/weak-output/
+          retention-days: 3
+          compression-level: 6
+          if-no-files-found: error
