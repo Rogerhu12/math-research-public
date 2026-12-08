@@ -30,11 +30,13 @@ R57第二十二：[原四星分支的实际周期定标](results/R57-twenty-seco
 
 R57第二十三：[固定Gaussian顶点的真实单位](results/R57-twenty-third-supplement-a-unit-at-the-optimal-gaussian-cm-point-on-four-prime-packets.md)。每个足够大研究p、任意a，可选无大小界的四双inert q，精确$v_p(q+1)=a$，让E1四处transverse残Selmer的矩阵为两可逆2×2块。真实primitive CM abelian variety的usual Selmer零、四当地Tam及period给BF全轨估值4；Finis逐项下界逼每满支角精确4/φ(p^a)。同一新B/Π在固定最优Gaussian class h=1的两共轭值均单位，整四角去面商为A₀真unit，故同S任非平凡混合阶也精确。未把此第一标当原k/χ₀第二标，也未宣CM格本身=A₀。
 
+R57第二十五：[weak inert的原通常全深互反](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md)。两研究p型，真实R=O/p^a的E1全部good traces、原dyadic与q≡−1 modp^a输入：奇异值真落Fr=qν行；原δ finite行Fr=δ(q)，不匹配时cup在整个R严格为0，未删弱处两维。原λ湮灭visible-strict Sel_m并给大因子数界。四支持非零迫两匹配数各2，两whole-primary有限且exponent≤p^v；首位非零两whole-primary为0。#22实际CM分支只给该首位应用，不能用角色阶假冒深同余。
+
 ## 尚须解决的原非消失
 
 对每个有限研究素集外，仍需至少一条原 compatible scalar 在某有限深非零。辅助素数供给、局部点活动、char0 新形式存在和全局留数单位均未付清它。
 
-严格 Howard 条件与 signed weak $q=-1$ 修改须分开；普通 full ring-class transverse 改变有两维，不能每 support 只扣一维。真实 genus period 在新的 definite discriminant 上，不能把 Hamilton 旧模型直接移用。原函数一般 formal 解、代数独立与允许 CM 标记变换也不使原零值变非零。
+严格 Howard 条件与 signed weak $q=-1$ 修改须分开；普通 full ring-class transverse 改变有两维；第二十五现用真实division符号的杯积正交分别限两原δ，未虚删第二维。真实 genus period 在新的 definite discriminant 上，不能把 Hamilton 旧模型直接移用。原函数一般 formal 解、代数独立与允许 CM 标记变换也不使原零值变非零。
 
 R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与旧点相位，不能另登记。421b40 R29 `1d904222` 已给单 cyclic 商上的实际 Robert norm 和未加权 trace。第十九已付清每对带旧标的 SS 商上的确切恢复；下一输入须使其中至少一个真实 weighted sum 横向非零。
 
@@ -43,11 +45,11 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 run22最新实际pull：公6a55fd42393c88ee311eecd91f75a2d47597fb62 @2026-12-08 01:09:47 UTC；私c687d8dbcc9e42b808617a59f969d2c3b36944b4 @2026-12-08 01:12:34 UTC。两树clean，三README pins未变。decoded log 7379B、SHA256 1b01ad0fa527d89af450a417cecc19122bd73378740faf3a83b9dc1e2b35ef65；失败的01:16 API取log不改变该实际成功记录。
 
 
-第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52与01:12被secondary content限流，正文保存后加倍退避待补。第二十一066a1040fcade2b27e7968f8999d5334e416576a原生已推；第二十二29768f1ee3ca2ac4368e532f43ab1cf547e3221e小文本API已推、正文与H原文回读一致；评论正文均暂存。source22两库actual成功且三README未变，回执于01:36 core恢复后取回。01:11 native再次断连/45s恢复超时，01:16及01:20 probe502；01:38仍502时使用根8/17的小文本API，非force接最新main；原目标研究持续。旧H逐字归档。
+第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52与01:12被secondary content限流，正文保存后加倍退避待补。第二十一066a1040fcade2b27e7968f8999d5334e416576a原生已推；第二十二29768f1e、第二十三fef470e39f086f781d3654e82398ce20b335617c小文本API已推、正文与H原文回读一致；评论正文均暂存。source22两库actual成功且三README未变，回执于01:36 core恢复后取回。01:11 native再次断连/45s恢复超时，01:16及01:20 probe502；01:38仍502时使用根8/17的小文本API，非force接最新main；原目标研究持续。旧H逐字归档。
 
 更早run21及native回执均逐字保存在最新归档；当前以run22的两库actual记录为准。
 
-每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库；API读写不冒计pull。H<10KB、MD<100KB，PAT只瞬时CLI，不force。继续原属周期/双角weighted真正非消失；两个目标完成前持续工作。
+每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库；API读写不冒计pull。H<10KB、MD<100KB，PAT只瞬时CLI，不force。本次另请求既有source-sync23补下一个小时双库actual拉取。继续原属周期/双角weighted真正非消失；两个目标完成前持续工作。
 
 - public_read_commit: 6a55fd42393c88ee311eecd91f75a2d47597fb62
 - private_read_commit: c687d8dbcc9e42b808617a59f969d2c3b36944b4

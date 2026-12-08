@@ -244,3 +244,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十三补篇：四星族在固定Gaussian最优顶点的单位
 
 [完整证明](results/R57-twenty-third-supplement-a-unit-at-the-optimal-gaussian-cm-point-on-four-prime-packets.md)。对每个足够大两类型p和任意a，逐次Chebotarev选择四双inert q，保持六原点测试并令E1 relaxed/transverse矩阵为两可逆互读块。真实primitive A的全usual Selmer零、四q各一次Tam、实际系数格/period/双tors和BT/BF已刊定理给全primitive轨估值4；Finis逐项下界逼各值恰4/φ(p^a)。同一新B的固定Gaussian最优类值与共轭均单位；全四角积分去面商在A0是单位，因而同S不同非平凡p次阶也满足各1/φ(m_i)之和。没有原k属标单位、没有无穷原成功p声明。
+
+
+### R57 第二十五补篇：弱惰性辅助素数的原通常全深互反
+
+[完整证明](results/R57-twenty-fifth-supplement-signed-reciprocity-at-the-weak-inert-primes.md)。原E1-Hecke函数在新definite B上、q双inert且q≡−1，保两局部Fr行：toric Kummer奇异值属于Fr=qν，原δ的通常finite值属于Fr=δ(q)，仅匹配行能杯积。实际CM类、ambient polar quotient、两研究类型finite-flat、full Cartan选t和全深CH均逐项对接。首位非零在四支持上迫两usual Sel_p维数各2，因此两原whole-primary为0。更一般真O/p^a输入中，原λ湮灭strict Sel_m，visible数界大循环因子；四支持给两whole-primary有限且指数≤p^v。非primitive精度及未投W的函数也保留。第二十二的CM角色分支只供首位同余，原最小估值与无穷p仍未证。
