@@ -33,3 +33,5 @@
 - [R1408 — 冻结三重接收体的第三Codazzi矩排除](results/R1408-the-third-codazzi-moment-excludes-the-frozen-threefold-receiver.md)：原两帽强迫C<2.07，所需矩超过全域容量>.340203198；完整13阶段冷源与112bit核，改变真实外环/g的路线仍开。
 
 - [R1409 — 全闭体四分相位的精确环境商与极帽曲率预算](results/R1409-the-exact-whole-surface-material-quarter-turn.md)：真嵌入三镜双体的全纬O(3)/平移商、原直径及网覆盖界；共同径g正则极给Duhamel材料位移限制。保留整体存在与像变责任。
+
+- [完整单调宏腰与宽圆窗](notes/2026-12-08-balanced-macro-waist-and-wide-circle-certificate.md)：有理区间证gap>.542662375607624、真窗>1.980363826243643、腰曲率≤3.4；同一闭体D<2.71才付宏幅，正帽/全返回/reach仍欠。R1409另已扩展Dn全商与凸纬线限制。
