@@ -18,7 +18,7 @@ function spline(y,k){
    p[i]=[a,b,c,10*A-4*B+.5*C,-15*A+7*B-C,6*A-3*B+.5*C];
  }return (i,t)=>{const a=p[i];let u=0,v=0,w=0;for(let j=5;j>=0;j--){w=w*t+2*v;v=v*t+u;u=u*t+a[j];}return [u,v/h,w/(h*h)];};
 }
-function world(metric,cut,tip,wb,v,{Q=256,symmetry=2,sub=1,trueRim=null}={}){
+function world(metric,cut,tip,wb,v,{Q=256,symmetry=2,sub=1,trueRim=null,collect=null}={}){
  if(Q<16||(Q&(Q-1))||!(sub>=1&&Number.isInteger(sub)))throw Error("world needs a power-of-two angular grid and positive integer subdivisions");
  const M=v[0].length-1,J=v.length-1,ref=response(metric,cut,tip,wb,M,J,2*symmetry*(3*J+1),symmetry),L=tip-cut,h=1/M;
  const zjet=ref.G.map((g,i)=>{const A=g.A,p=g.p,c=g.v;return [g.z,-L*A*c,i?L*L*(A*g.logAp*c+A*A*g.K*g.r*p/c):-L*L*A*A*Math.sqrt(g.K)];});
@@ -72,6 +72,8 @@ function world(metric,cut,tip,wb,v,{Q=256,symmetry=2,sub=1,trueRim=null}={}){
      if(C>maxC){maxC=C;atC=[(i+1)/M,T*j/Q];}if(err>maxG){maxG=err;atG=[(i+1)/M,T*j/Q];}
      maxD=Math.max(maxD,2*norm(X[j]));minSupport=Math.min(minSupport,supp);if(i===M-1)ef.push({X:X[j],U:u,T:t.map(v=>v/Math.sqrt(G)),N});
    }if(i===M-1)edge=ef;
+   if(collect){const t=tip-L*(i+1)/M,m=metric(t),A=Xxx.map((u,j)=>u.map((b,k)=>b/(la*la)-m.logAp*U[j][k]/m.A));
+     collect({t,r,metric:m,X,U,A,Vcols:Xq.map(c=>c.map(v=>v/r)),Bcols:Uq.map(c=>c.map(v=>v/r)),Ccols:Xqq.map(c=>c.map(v=>v/(r*r)))});}
  }
  let seam=null;if(trueRim){const dist=(a,b)=>Math.hypot(...a.map((x,j)=>x-b[j]));seam={};for(const key of ['X','U','T','N'])seam[key]=Math.max(...edge.map((z,i)=>dist(z[key],trueRim[i][key])));}
  return {maxG,maxC,minSupport,maxD,poleC:cp,atG,atC,fdU,fdXxx,seam,edge};
