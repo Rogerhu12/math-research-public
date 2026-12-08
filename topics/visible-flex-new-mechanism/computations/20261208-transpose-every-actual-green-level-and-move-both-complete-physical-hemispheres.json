@@ -1,0 +1,22 @@
+{
+  "source_script": "scripts/r940_transpose_the_exact_all_levels_of_one_physical_hemisphere_green_function_and_apply_its_global_shape_pressure.py",
+  "source_git_blob": "e5d2a7fe2f1d6f88bd1ffad04442a827946b5aad",
+  "dependency_blobs": {
+    "scripts/complete_green_ranges.py": "b71d65eb0eca6336dd8bb87aecda0ab522289a07"
+  },
+  "restore": [
+    {
+      "artifact_id": 16133291347,
+      "bytes": 179079852,
+      "sha256": "e7a344fde1a25f417cf680efd37bff2ba1ffb351abc50b8cae7e935386a71e45"
+    }
+  ],
+  "parent_member": "broad-enneper-physical-Green-and-both-caps-final-0-1.npz",
+  "input_mode": "completed_disk_loads",
+  "members": [
+    "broad-enneper-physical-Green-and-both-caps-final-0-1.npz",
+    "broad-enneper-physical-Green-and-both-caps-final-0-2.npz"
+  ],
+  "amplitude": 0.00012,
+  "scope": "Restore both physical meshes, the original Green solutions and every affine coarea coefficient. Compute one new transposed equation per mesh, apply twelve true support variations and price the same pair of complete actual bodies on both grids."
+}
