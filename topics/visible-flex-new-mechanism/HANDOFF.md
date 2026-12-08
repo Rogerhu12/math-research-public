@@ -26,9 +26,9 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 后继唯一链：480466→[一次新可行径密](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md) **48051194597/J147425039501**（91f0f155，21a88838/92eede5e）→[精确Q32→64](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md) **48054264739**（95b5ea4d，ec3fb565）→[完整Q64物理](notes/2026-12-08-the-nested-material-space-enters-the-complete-C2-physical-tensor-problem.md) **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）。各已编译，只消费上游实际末件；第一步保持2e−8原残量门，旧超限LP不重；细分仅表示计数，612→2244真实Q列，C¹舍入转移旧逆证；改Q用正Jacobian98750a77，不再要求近恒等。坏父几何明列为修复义务，不冒合格物。
 
-并行[正线性流物理](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md) **48062062007**（210046c7，a4e31595/d75c02e2/3e7764ef）只接480466及其已付全场A；用已证SPD流充分条件替轴段辅助支持，原焦/球/径/面/逆/共同张量门保留。97真实二喷FD/VJP核后才求锥，换充分条件不增物步，不重LP。当前材料图尺寸与全足逐项恢复，尚无新结果。
+并行[正线性流物理](notes/2026-12-08-one-proved-positive-linear-ray-replaces-only-the-auxiliary-axis-support-test.md) **48062062007/J147462406830**（210046c7，a4e31595/d75c02e2/3e7764ef）只接480466及其已付全场A；用已证SPD流充分条件替轴段辅助支持，原焦/球/径/面/逆/共同张量门保留。97真实二喷FD/VJP核后才求锥，换充分条件不增物步，不重LP。当前材料图尺寸与全足逐项恢复，尚无新结果。
 
-上述根线共同g、同一物体全时C²裸管、同相双宏及冻结精化仍欠。局部新增更细物理支撑正在准备，须先添全部新结点并重映足，不能将增加列数当成实际下降。
+上述根线共同g、同一物体全时C²裸管、同相双宏及冻结精化仍欠。[新细物理支撑](notes/2026-12-08-local-physical-enrichment-retains-the-whole-parent-and-checks-every-new-support-point.md)源已成：64旧场保留，128格最多256反射轨道零初值；添完整支撑结点/半结点/镜像并重映全足，径密/Γ/Q列整体重排。只接480620实际末场，尚无新物步；不能将增列当下降。
 
 ## B global：同一物形的真Green配对与几何窗
 

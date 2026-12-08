@@ -185,3 +185,5 @@
 
 - [八次真实物理修正后的整个闭环面](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)在全部时间有向证明D₀≤2.66478、reach≥.266478、δmat>.30862622D₀、δE>.07016445；原注册共同误差>.37638302。二次[全三Gram续接与空间时间基加密](notes/2026-12-08-three-genuine-fields-move-from-the-proved-spline-torus-and-leave-a-common-metric-residual.md)的末物65时普通相对误差.445016。
 - [两真裁截界上的完整曲域压力与真实高度试步](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)；[原极帽全域双焦](results/R940-the-widened-true-polar-parallel-has-a-uniform-absolute-curvature-bound-over-its-complete-material-disk.md)；[全族高度可积条件](results/R940-one-nonexpansive-world-height-law-repairs-an-entire-material-movie-exactly-under-a-rank-one-compatibility-condition.md)；[全时单SPD与至多十足对偶](results/R940-one-can-eliminate-the-linear-ray-metric-and-center-independently-of-a-frozen-material-metric-over-the-entire-movie.md)。
+
+- [R940：零初值细物理样条保留全部现物形与旧方向](./results/R940-an-exact-zero-enrichment-adds-local-C2-physical-directions-without-replacing-the-current-closed-disk-field.md)；开柱领二喷不变，严格增空间须新结点跳跃见证；空间增加不等于物步或收敛。
