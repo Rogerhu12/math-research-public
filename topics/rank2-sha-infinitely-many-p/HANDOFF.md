@@ -49,3 +49,5 @@ R1362–R1372 已完整登记。对固定秩二曲线 $D:y^2=x^3-648$、充分�
 实际同步：2026-12-08 05:48:45 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **24f37f9f83611cfd2c09550069e4c73d6412527e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 05:48:48 UTC，Actions run 47997100675 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f445f7c1395a8d0c02f6e287c7ee0d20d698680b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08T05:51:12.481728+00:00，新原生部分克隆实际执行 git pull --rebase origin main，本次已读 origin/main **654516fd70f55e82aafa3a06a3b91bacd5049297**；相对前次原生已读 **74d977c7a73d9a325d1c023736a3eb1e2b87c47d**，根 README 与本课题 README 的 diff 均为空。回执已存 global-pending/native-pull-ledger.jsonl。
