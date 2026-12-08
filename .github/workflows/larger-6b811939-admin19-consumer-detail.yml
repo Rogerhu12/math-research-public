@@ -1,0 +1,149 @@
+name: larger-6b811939-admin19-consumer-detail
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-admin19-consumer-detail.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Partial clone, actual pull, immediate rules check
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin-read"
+          cd "$RUNNER_TEMP/admin-read"
+          admin_before=$(git rev-parse HEAD)
+          admin_code=0
+          git pull --rebase origin main || admin_code=$?
+          git diff "$admin_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$admin_code"
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          test "$admin_code" -eq 0
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+  inspect_receipt:
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Read the completed large receipt natively and resolve every full source hit
+        shell: python
+        run: |
+          import base64, hashlib, json, os, pathlib, re, subprocess, urllib.error, urllib.request
+          repo='Rogerhu12/math-research-public'
+          snap='5faa54b4ecd4dabe7c1029b2e9bd8e97a930e2d9'
+          job=147745096474
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])
+          checkout=root/'admin19-details'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  return None
+          def api(part):
+              request=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+part,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(request,timeout=60) as response:
+                  return json.load(response)
+          meta=api('actions/jobs/'+str(job))
+          assert meta['run_id']==48141624575 and meta['conclusion']=='success'
+          request=urllib.request.Request('https://api.github.com/repos/'+repo+'/actions/jobs/'+str(job)+'/logs',headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN']})
+          try:
+              response=urllib.request.build_opener(NoRedirect).open(request,timeout=60)
+          except urllib.error.HTTPError as error:
+              assert error.code in (302,303,307)
+              location=error.headers['Location']
+              assert location.startswith('https://')
+              with urllib.request.urlopen(urllib.request.Request(location),timeout=60) as response:
+                  raw=response.read(2000000)
+          else:
+              with response:
+                  raw=response.read(2000000)
+          assert len(raw)==122073
+          lines=raw.decode('utf-8-sig').split('\n')
+          line=[x for x in lines if '{"newInventories":2,' in x][-1]
+          receipt=json.loads(line[line.index('{'):])
+          a=receipt['existingSeventeen']; b=a['existingFourteen']; c=b['existingFive']; d=c['existingSix']
+          assert [receipt['newInventories'],receipt['wholeBytes'],receipt['rows'],receipt['rejections']]==[2,155825,198,4]
+          assert [a['newInventories'],a['wholeBytes'],a['rows'],a['rejections']]==[3,200964,541,6]
+          assert [b['wholeBytes'],b['rows'],b['rejections']]==[233098,420,3]
+          assert [c['wholeBytes'],c['rows'],c['rejections']]==[411500,1184,5]
+          assert d=={'restored':6,'bytes':453177,'independentFullArchives':3,'oldAndNewWholeBytes':239263,'ret65MemberDirectory':20962,'ret65OriginalPythonBytes':22914,'oldAndNewPython':True,'rejections':8}
+          assert receipt['sourceAudit']['sourceFiles']==10845 and receipt['sourceAudit']['terms']==13
+          assert a['sourceAudit']['sourceFiles']==10756 and b['sourceAudit']['sourceFiles']==10712
+          source=api('git/blobs/b8e695133e2f4fc13077daacb691a83316d11fe3')
+          program=base64.b64decode(source['content'])
+          assert len(program)==12711 and hashlib.sha1(b'blob 12711\0'+program).hexdigest()=='b8e695133e2f4fc13077daacb691a83316d11fe3'
+          text=program.decode()
+          tail=text.split('const docs=',1)[1]
+          docs,end=json.JSONDecoder().raw_decode(tail)
+          tail=tail[end:]
+          assert tail.startswith(',schemas=')
+          schemas,end=json.JSONDecoder().raw_decode(tail[len(',schemas='):])
+          terms=[]
+          for path,identity in docs.items():
+              terms.extend([path.rsplit('/',1)[-1],identity[2],schemas[path]])
+              terms.extend(x for x in identity[3] if x not in ('files','sources'))
+          assert len(terms)==13
+          reported=set()
+          for value in receipt['sourceAudit']['matchingLines']:
+              match=re.match(re.escape(snap)+r':([^:]+):(\d+):',value)
+              assert match
+              reported.add((match.group(1),int(match.group(2))))
+          paths=sorted({p for p,n in reported})
+          subprocess.run(['git','clone','--filter=blob:none','--no-checkout','--single-branch','--branch','main','https://github.com/'+repo+'.git',str(checkout)],check=True,stdout=subprocess.DEVNULL)
+          listing=subprocess.check_output(['git','-C',str(checkout),'ls-tree','-rz',snap,'--',*paths])
+          objects={}
+          for row in listing.split(b'\0'):
+              if not row: continue
+              match=re.fullmatch(rb'\d+\s+blob\s+([a-f0-9]{40})\t([\s\S]*)',row)
+              assert match
+              oid,name=match.groups()
+              objects[name.decode()]=oid.decode()
+          assert set(objects)==set(paths)
+          subprocess.run(['git','-C',str(checkout),'-c','fetch.negotiationAlgorithm=noop','fetch','origin','--no-tags','--no-write-fetch-head','--recurse-submodules=no','--filter=blob:none','--stdin'],input=('\n'.join(sorted(set(objects.values())))+'\n').encode(),check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+          stats=subprocess.check_output(['git','-C',str(checkout),'cat-file','--batch-check=%(objectname) %(objecttype) %(objectsize)'],input=('\n'.join(objects[p] for p in paths)+'\n').encode()).decode().splitlines()
+          sizes={}
+          for p,row in zip(paths,stats):
+              oid,kind,size=row.split()
+              assert oid==objects[p] and kind=='blob' and int(size)<100000
+              sizes[p]=int(size)
+          assert len(stats)==len(paths)
+          counts={t:0 for t in terms}
+          files={t:set() for t in terms}
+          found=set()
+          specific=[]
+          for path in paths:
+              body=subprocess.check_output(['git','-C',str(checkout),'cat-file','blob',objects[path]])
+              assert len(body)==sizes[path]
+              assert hashlib.sha1(('blob '+str(len(body))+'\0').encode()+body).hexdigest()==objects[path]
+              for n,line in enumerate(body.decode().split('\n'),1):
+                  matched=[term for term in terms if term in line]
+                  if matched:
+                      found.add((path,n))
+                      for term in matched:
+                          counts[term]+=1; files[term].add(path)
+                      if any(term!='source_records' for term in matched):
+                          specific.append({'path':path,'line':n,'terms':matched})
+          assert found==reported, 'The original complete audit hit list was not exactly reconstructed'
+          r77='computations/legacy-finite-warm-screens-retention-77-source-input-registry.json'
+          r77terms=[r77.rsplit('/',1)[-1],docs[r77][2],schemas[r77],*docs[r77][3]]
+          result={'original_job':job,'original_log_bytes':len(raw),'original_log_sha256':hashlib.sha256(raw).hexdigest(),'original_full_budgets':{'schemas':19,'rejections':26,'new_whole_bytes':155825,'new_rows':198,'old_seventeen_complete':True,'old_archives_and_Python_complete':True},'original_audits':[10712,10756,10845],'frozen_snapshot':snap,'hit_lines':len(reported),'hit_files':len(paths),'all_full_sources_below_100000':True,'hit_list_restored_exactly':True,'terms':[{'term':term,'lines':counts[term],'files':len(files[term])} for term in terms],'r77_specific_hits':sum(counts[x] for x in r77terms),'specific_hits':specific,'candidate_outputs':receipt['outputs']}
+          encoded=json.dumps(result,separators=(',',':'))
+          assert len(encoded.encode())<30000
+          print(encoded)
+          
