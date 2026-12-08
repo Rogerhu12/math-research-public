@@ -82,3 +82,17 @@ The normal of the affine surface is \(P^{-1/2}n/|P^{-1/2}n|\). Its second-form e
   TPT^\top\pm r\,\ell(P)II\succeq0
 \]
 imply both true focal inequalities even for an indefinite \(II\). The true matrices are convex combinations of \(TPT^\top\) and the corresponding constrained matrices with coefficient \(s(P,n)/\ell(P)\). These affine focal and two-foot conditions can admit tangent contractions and a changed initial shape. Sampled constraints in this larger family still require an independent continuous geometry check. The running nonshrinking experiment and this larger admissible direction set are distinct.
+
+### Directional opposite-ball separation with contraction allowed
+
+Let the current centers of two tested opposite balls differ by $d+\sigma r(n_i+n_j)$, where $d=x_j-x_i$, both normals have unit length, and \(\sigma\) is $+1$ or $-1$. Choose $z$ to be that nonzero vector normalized. Write \(P=A^TA\) with \(A\) invertible and \(s_i=(n_i^TP^{-1}n_i)^{-1/2}\). The deformed center difference, projected onto the unit vector \(Az/|Az|\), has numerator
+
+\[
+ z^TPd+\sigma r\sum_{a=i,j}(z\cdot n_a)s_a .
+\]
+
+Thus a sufficient condition for true separation is a lower bound on this numerator by \(2r\sqrt{z^TPz}\). To construct convex constraints about the actual parent $P=I$, write \(c_a=\sigma r(z\cdot n_a)\). If \(c_a>0\), introduce one scalar \(y_a\) with \(\begin{psmallmatrix}P&y_an_a\\ y_an_a^T&1\end{psmallmatrix}\succeq0\). Its Schur complement gives \(|y_a|\le s_a\), so \(c_ay_a\) is a lower bound. The same scalar can be shared by every contact at this station and phase. If \(c_a<0\), use the lower bound \(c_a[1+n_a^T(P-I)n_a/2]\), from concavity of \(s_a\). Replace the right side by its affine upper bound \(2r[1+z^T(P-I)z/2]\). The resulting single affine row and at most two shared positive-semidefinite constraints contain a feasible choice at the parent whenever the actual pair is separated. At the parent the bound equals the actual signed separation margin, including its first derivative along any differentiable affinity if the positive auxiliaries follow \(s_a\). Unit direction differentiation adds no derivative at a nonzero vector aligned with its supporting normal.
+
+The program excludes self feet and short sampled secants from this finite directional exchange. Imposing a fixed support direction at identical feet could constrain a true equality artificially. Remote checked pairs give individual sufficient conditions. Certification of the entire surface still requires a near-diagonal argument and all untested remote feet over all times. The same contraction-enabled source assembles the two focal pencils, ordinary-ball rows, actual initial diameter, all-time common tensor rows, and the lower bound with two free endpoint affinities. It is not the nonshrinking stage of run 48061962448.
+
+Implementation `scripts/r940_build_directional_focal_chord_initial_diameter_and_two_moving_endpoint_constraints_for_affine_surface_deformations.py`.
