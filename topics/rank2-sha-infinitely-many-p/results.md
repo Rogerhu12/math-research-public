@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1379（原惰素分支的对侧周期图与真正带 p 驯字符的低权中央值）**。用全次数 Newton 界在整闭圆盘构造真实 μ_(p+1) Hensel 作用，原零角的 p 深度传到对侧全部系数。逐一固定特殊 Frobenius 的线性晶体标架、原旧标记的逆共轭及每条 p 核，得到精确 primitive fp 中央值；j<p 的参考绝对估值已求出，j=0 是权二且原通常主部无限迫其估值至少 4+1/(p+1)。[完整证明](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)。
+
 - **R1378（原 CM 截面的精确三阶接触及全部好约化类型的邻权）**。独立整数区间证得 H_D(3)=629856，故同一固定全标记代数截面 F_D(t)=−t³/559872+O(t⁶)。对全部惰素推得移三角的所有 k 双二项式首位与精确塔估值；普通素同一移角 Katz 系的全部权值为单位，并明确保留它与原通常 Selmer 零角的区别。[完整证明](results/R1378-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md)。
 
 - **R1377（惰素参考周期的绝对估值与所有对角首位）**。对固定 Picard–Fuchs 的两个超几何解逐个 p 幂区块控分母，得到全部次数的缩放整性及两阶乘二项式首位。参考曲线在无进位指标上的估值精确，原 signed 比据此给所有 k 的原角投影深度；通常主部不有限迫整份原 μ_(p+1) 平均含 p⁴。[完整证明](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
