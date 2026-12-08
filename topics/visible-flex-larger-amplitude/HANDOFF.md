@@ -6,9 +6,9 @@ The goal is one connected closed C² material surface, one strong C² family and
 
 ## Rules, ownership and recovery
 
-Private QUEUE is in progress at 4b44e0c870ee12afb3033e6bdf1956871055b5c0. Both repos were really partially cloned. Root/topic/definition README blobs already read are b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. API comparisons after the latest failed native attempts and the 03:13 Contents409 found those same three blobs. API head88f76cd2f427e27ce5077bf3254ffc6bf1a8143e was read after409; retry succeeded at ea456a63. These API reads are not git pulls.
+Private QUEUE is in progress at 4b44e0c870ee12afb3033e6bdf1956871055b5c0. Both repos were really partially cloned. Root/topic/definition README blobs already read are b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Failed-host/API409 retries checked the same blobs;409 retry succeeded at ea456a63. API checks were not pulls.
 
-Last root **actual pull/read**: 02:37UTC, 6bf3a135e2f78d4fcbe1044b2b78286696732c73, immediate three-rule diff0. Global independently pulled/read3bf9beff6da4c644231f5cc94f11e5a675586e3c then, same blobs. Next hourly native retry is due by03:37; failed-host attempts continue meanwhile. Every actual pull, including NFF rebase, must immediately compare rules, read only changes and record the read head. Never force.
+Latest **actual partial clone/pull/read**: owned Actions run47980512271/job147188412712, 03:39:34UTC, head857271d470ab9396556960bb4aaf77c84d66e933. Previous owned run47979897581/job147186372771 actually pulled/read09fd13464f268ad9310ffad8fa9cf104de36e3f4 at03:34:51. Both returned0, immediately compared all three rules (diff0/same blobs), and their complete native logs were read. Last local pull was02:37 head6bf3a135e2f78d4fcbe1044b2b78286696732c73. The read-only workflow is `.github/workflows/visible-larger-6b811939-read-pull.yml`; H changes do not trigger it. Next hourly actual pull is due04:39. After every pull compare rules immediately, read only differences and record the head; never force.
 
 Native `active/native/public-2330` retains the science files, but .git is incomplete: the verified02:41 /tmp metadata copy disappeared; re-init/fetch6bf then failed ENOSPC. Exec is unavailable since02:48. Its old HANDOFF/log/results/R1406 drafts were superseded on main. Rebuild partial/sparse metadata and actually pull/read rules before merging anything. Do not push old drafts or move persistent .git into /tmp.
 
@@ -26,9 +26,9 @@ R1407 strictly excludes the e=0/B5.5 waist on the specified soft three-step metr
 
 ## D2: full actual receiving problem
 
-Old ellipse/LP11 and four three-moment designs have complete main cold closures and failure budgets; see prior H. They do not solve the full problem. Old Γ/C3 D3direct6Word reconstruction remains unresolved.
+Old completed ellipse/three-moment failures and reconstruction obligations remain in the linked previous H.
 
-The [two original sources/eight native budgets](notes/2026-12-08-three-step-shoulder-and-finite-waist.md) are main. The finite e=.00048 input still fails R423. The initial angular-spectrum note does not certify the propagated tail.
+The original e=.00048 waist fails R423 despite refined open-rim Gram; all eight native budgets remain in its main receipt.
 
 Current common sources are in `computations/reverse_6b811939/`: three_moment_polar_metric.js; three_moment_cauchy_circle.js (backwards-compatible density/whole-g hook, blob2af5c6b99168e9d37d5e0a3fcecb8eed1973e29e); three_moment_circle_tests.js; two_cdf_receiver.js. All are main, last ea456a63. New hook adds162B without duplicating the 11KB parent.
 
@@ -44,11 +44,11 @@ Root's alternate ρ=σ[1+5.5η+.3sin²φ(1−η)] has gap.60668551566, window1.6
 
 ## C3: changed physical collar, same-body audits
 
-The initial eight-source C3 redesign is main in [this note](notes/2026-12-08-c3-whole-polar-redesign-and-protected-distance.md). The nine additional reconstruction/certificate sources for R1408 are main through b58126c9, including c3_receiver_moment_stages.js. Thirteen-stage reconstruction needs no generated controls or target table: start from the public59 independent coefficients plus[1,1,1,0,0], then the literal source budgets. The complete interval kernel on its actual frozen target had the identical326B native/V8 output recorded in R1408. Seven cold stages through joint have returned; six remain. Do not call the whole native chain complete.
+The initial eight-source C3 redesign is main in [this note](notes/2026-12-08-c3-whole-polar-redesign-and-protected-distance.md). The nine additional reconstruction/certificate sources for R1408 are main through b58126c9, including c3_receiver_moment_stages.js. Thirteen-stage reconstruction needs no generated controls or target table: start from the public59 independent coefficients plus[1,1,1,0,0], then the literal source budgets. The complete interval kernel on its actual frozen target had the identical326B native/V8 output recorded in R1408. Ten cold stages through metric have returned; three remain. Do not call the whole native chain complete.
 
 The new real north cut is S=1.65 instead of2.340068. Release the full .690068 outer ring together with g and XYZ. The initial247-control10-step body has independent Q128/525-station G.04986133, Gauss defect2.48237, C2.011710, D4.932372, CD9.92250 and marked ratio.202921. Seam two-jets agree≈1e−11. New tested moment ratio .490714 removes the old obstruction but is not existence. South rays have focused, so are not a distance clock.
 
-Spatial is solving the whole k0/3/6/9 integrated Codazzi rows plus Gauss/Gram and two actual geodesic-Jacobi returns. The second ten-step old process never returned after reset; it is not counted. The released-collar six-source23598B closure with note8bcece2acee38ad6f82526f5520f7fa614f9d66a is preserved as pure source blobs and is next for main.
+Spatial is solving the whole k0/3/6/9 integrated Codazzi rows plus Gauss/Gram and two actual geodesic-Jacobi returns. The second ten-step old process never returned after reset; it is not counted. The released-collar six-source/4853B-note closure is main a47d7cb7a2c1fe3f3a51cdb8d6335a1b9d764858; see notes/2026-12-08-c3-released-north-collar-and-whole-codazzi.md.
 
 ## Capacity and unresolved history
 
