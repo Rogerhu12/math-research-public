@@ -1,22 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "0518f871ef1fc3f56e42b0c7fc65d26c28a7cd5b",
+  "reviewed_commit": "68c9d5de4688a6dde1a49135d937a64edff61a87",
   "entries": [
     {
-      "number": 1424,
-      "source": "notes/2026-12-08-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md",
-      "source_blob": "ade5a7e06dac830b213176ea39e2e3ac8fa90745",
-      "result": "results/R1424-an-odd-gaussian-neighbour-with-two-rank-one-old-completions-and-its-full-tame-logarithmic-test.md",
-      "title": "奇Gaussian邻点的两条秩一旧完成与完整tame对数检验",
-      "summary": "以2、3、5处真实型构造E405及E10125两辅助秩一行，另有严格Actions中央导数区间证书。正密度范数p旋转及固定不交换嵌入给保留全tame/wild角色的完整核，逐点导数精确估值1/2；原完整分布积分和primitive augmentation的归一化仍须证明，未从局部核非零推出原秩二首导非零。"
-    },
-    {
-      "number": 1425,
-      "source": "notes/2026-12-08-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md",
-      "source_blob": "fdf0ca80f3e9a622691c9facc32b619cb0667dad",
-      "result": "results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md",
-      "title": "两个原导数的指定genus因子及四个严格非零伴随中央值",
-      "summary": "指定Λ_i=Ω_iχ5并在同一2/3/5真实旧型中证明其出现，四个完整primitive中央值由有理区间AFE严格为正。每个原行可选固定primitive pair，其两个projective系统统一为χ5|K与Ω_A²χ5|K；给出conductor5δ、level225的显式order8射线角色。A0的所有quadratic旁角色均排除。两行只在tensor表示层相差−8扭曲，保留原旧向量与所有常数；无穷p的原首导非零仍开。"
+      "number": 1431,
+      "source": "notes/2026-12-08-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md",
+      "source_blob": "b5e525de60b583eb88eb0e8c916e078ace75e9de",
+      "result": "results/R1431-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md",
+      "title": "原偶奇对数矩的全部Gaussian环带与首物理数位",
+      "summary": "同一实际Gaussian轴给出中央单位环、全部双向环带和两个原分布的精确收敛展开，端点无遗漏常数；保留两期旧相位并求全几何级数。原偶矩模p等于−4δ(S0+2(c/p)S1)，其中S0是完整深二层原表、S1是完整奇首层表。非零奇总矩与这个指定组合仍须作实际比较，跨素数非零未证。"
     }
   ]
 }
