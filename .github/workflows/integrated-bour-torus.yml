@@ -56,7 +56,7 @@ jobs:
               dest=Path('runset/previous');dest.mkdir(exist_ok=True)
               with zipfile.ZipFile(archive) as z:
                   for name in z.namelist():
-                      if name.endswith(('.json','.npz','.npy')):
+                      if name.endswith(('.json','.npz','.npy')) or Path(name).name in c.get('restore_members',[]):
                           p=dest/Path(name).name
                           data=z.read(name)
                           if p.exists() and p.read_bytes()!=data:raise RuntimeError('conflicting physical source: '+name)
