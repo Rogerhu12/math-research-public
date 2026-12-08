@@ -83,11 +83,7 @@ jobs:
               assert match, 'Unexpected source metadata'
               oid, raw_size, name = match.groups()
               size = int(raw_size)
-              if size < 100000 and re.search(rb'\.(?:js|mjs|cjs|py|sh|yml|yaml)        shell: bash
-        run: |
-          set -euo pipefail
-          node "$RUNNER_TEMP/admin3-native.cjs" "$RUNNER_TEMP/admin6-repo" "$RUNNER_TEMP/admin6-gen.cjs" "$RUNNER_TEMP/admin6-verify.cjs" "$RUNNER_TEMP/admin5-native.cjs"
-,name):
+              if size < 100000 and re.search(rb'\.(?:js|mjs|cjs|py|sh|yml|yaml)$',name):
                   count += 1
                   identities[oid] = size
           request = b'\n'.join(sorted(identities))+b'\n'
