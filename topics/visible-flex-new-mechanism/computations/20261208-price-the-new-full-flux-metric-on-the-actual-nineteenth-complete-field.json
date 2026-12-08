@@ -46,5 +46,11 @@
     }
   ],
   "scope": "Directly price the one fixed curvature-and-Codazzi screened target plus the actual product collar on every retained nineteenth true world and material jet. Change neither physical nor material coefficients. Do not refit density or repeat a world/PDE/cone/KD/inverse proof. This finite pricing does not itself certify the complete continuous metric error.",
-  "completion_claimed": false
+  "completion_claimed": false,
+  "runtime_repair": {
+    "previous_trigger": "c8d3685e217f920fdc6167ed70b1973f02eb5ba5",
+    "previous_run": 48105728420,
+    "change": "Use a YAML literal block for the pip command whose --only-binary option contains a colon followed by a space. The original invalid workflow launched no scientific job.",
+    "target_status": "This target has further local-Cauchy compatibility questions; this run only performs the finite price and does not launch an expensive fixed-target physical optimization."
+  }
 }

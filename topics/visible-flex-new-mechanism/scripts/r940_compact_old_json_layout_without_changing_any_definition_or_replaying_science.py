@@ -185,7 +185,15 @@ def main():
                 # A concurrent substantive change is never overwritten.
                 skipped.append(dict(path=path,expected=item["blob"],actual=current))
                 continue
-            new=compact(data)
+            try:
+                new=compact(data)
+            except (ValueError,ArithmeticError) as exc:
+                # Some historical request blobs are not complete JSON. Preserve
+                # those original bytes exactly, record the path, and continue.
+                skipped.append(dict(path=path,expected=item["blob"],actual=current,
+                    reason="Original bytes cannot be losslessly compacted as complete JSON: "+str(exc)))
+                print("NATIVE_ORIGINAL_DEFINITION_PRESERVED",path,str(exc),flush=True)
+                continue
             if len(new)>len(data):new=data
             if new==data:continue
             Path(path).write_bytes(new);changed.append(path)

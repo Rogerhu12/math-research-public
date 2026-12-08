@@ -34,7 +34,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the pinned arithmetic runtime
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the exact source definitions and the two actual returned inputs
         env:
           GH_TOKEN: '${{ github.token }}'

@@ -1928,5 +1928,11 @@
     "observed": "The native maintenance timed out in a captured git subprocess and uploaded only its started receipt; no completed mutation is claimed.",
     "repair": "Use exact tree API blob-size metadata and git ls-tree without -l, then local-only sizes for changed blobs, instead of lazily fetching every topic object. Add per-command phase progress and bounded git timeouts. Preserve all numeric tokens, strings, order and original history.",
     "no_scientific_computation_repeated": true
+  },
+  "original_definition_preservation_repair": {
+    "previous_run": 48106103214,
+    "previous_job": 147618153557,
+    "observed": "Tree metadata is now read in under a second; one retained old request has an incomplete JSON string. It was not changed or published.",
+    "change": "Preserve every malformed historical blob byte for byte, record its path, compact only other complete unmodified JSON definitions. Keep the same strict directory size and minimum gain gates."
   }
 }
