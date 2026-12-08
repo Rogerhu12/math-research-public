@@ -320,3 +320,5 @@
 - 2026-12-08 07:13 UTC：48008601836/J147280859006仅补已失败的三层初径和双宏输入。真实数学回执16143294121/b6bf4a81；原8焦分片不重跑。
 
 - 2026-12-08 07:17:14 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47996672939实际0步但保16077/10696站及合格reserved原向量；确认后继None覆盖未试方向，已存全部回执。直接恢复尚未试的真实F/Q/rho/D更新，不重锥/PDE，完整共同g未完成。
+
+- 2026-12-08 07:18 UTC／B：[完整两轴移动](results/R940-an-external-axial-length-correction-loses-the-actual-tube-and-a-length-bracket-inside-one-convex-rolling-set-avoids-that-loss.md)48008576878/J147280689144/art16144269551，双成本降但真焦半径<.742167；新凸集内非线性长度根另路，更新独立workflow。

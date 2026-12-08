@@ -500,3 +500,5 @@
 - [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。
 
 - [三个压力后再走两步的完整三层环面真实初径/双宏与.95全时焦的首批余域](notes/2026-12-08-three-layer-torus-first-focal-pass-and-independent-recovery-of-its-initial-width.md)：D₀≤9.4863071088、同末δmat≥3.2902929966/δE≥1.7285331886。原支持job未出工件，单独用整数树取得真值。
+
+- [两轴后加长度补偿导致真焦排除，凸支撑集合内取真长度根的替换](results/R940-an-external-axial-length-correction-loses-the-actual-tube-and-a-length-bracket-inside-one-convex-rolling-set-avoids-that-loss.md)。

@@ -148,3 +148,5 @@ $q=23/20$ 的 Enneper 盘仍有九标严格位移 $>1.666443295447$ 和全盘半
 [48006314470的真实T与I](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)在同一宽宏载体上全域同时下降；fine T/2=.00092324、I=2.003075，仍未正证共同g。可达方向不应只改硬端，新的全环高度/角向支持使两目标共同价，曲率及全D的有限步充分约束在此真实物上为半空间。
 
 [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。 整体径规仍须两真价同归零。为恢复可大步调节的全域圈长自由，应同时改变完整收缩/椭圆扩展两高度律，并使两完整镜线的长度差恢复为零。
+
+宽带径向律自由时不可先过曲率锥再其外恢复镜长。[两轴后补偿的实际弱镜焦点](results/R940-an-external-axial-length-correction-loses-the-actual-tube-and-a-length-bracket-inside-one-convex-rolling-set-avoids-that-loss.md)把看似两目标皆降的载体排除，仅其真实物理载荷保留。两可行终点包住长度根并以凸内门覆盖整段是新的可执行修法。
