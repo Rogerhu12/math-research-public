@@ -4,13 +4,13 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–86正文已备；13:56评论遇secondary content limit，退避至14:16后补交。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–86正文已备；13:56、14:16评论均遇secondary content limit，内容创建退避至14:56 UTC后补交。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
 
 ## 文献核查与已读来源
 
 开工先核用户指定arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math；接读三个停工会H/log/open、六issue的462评论、母R1082/R1084、私库19份BSD H及路线REPORT。固定RH Lean实际普通Dirichlet-GRH陈述、公理与固定树核对在R17，不扩成一般Hecke-GRH。[文献索引](notes/literature-handoff-index-20261206.md)及归档保全部条目。尚无可直接完成原无界p量词的外部定理；未公认外论不当黑盒。
 
-已亲读BSS接收本Th5.4及proof、§6.4零对角修正、Prop6.13；本轮增读II Cor6.16、Rem6.17、Cor6.18和III 1902.07002 Lem3.10、Th3.14全部条件及core-rank式。真Ind有限群环上的core/cartesian条件已逐处核，不假定其为PID。BF2206.09874 Prop3.1/3.3用真实regular Betti输入和完整角色比较。DD Annals172(2010)Th1.4原文为全部E/Q及全部p的通常Selmer parity，已重新读原文。
+已亲读BSS接收本Th5.4及proof、§6.4零对角修正、Prop6.13；本轮增读II Cor6.16、Rem6.17、Cor6.18和III 1902.07002 Lem3.10、Th3.14全部条件及core-rank式。真Ind有限群环上的core/cartesian条件已逐处核，不假定其为PID。BF2206.09874 Prop3.1/3.3用真实regular Betti输入和完整角色比较。DD Annals172(2010)Th1.4原文为全部E/Q及全部p的通常Selmer parity，已重新读原文。87增读SGA7 I VIII7.1(b)及IX1.4的identity-component Poincaré extension，不用IX猜想1.3；BSS II Lem3.10证明及III Rem3.13(i)也已全文核。
 
 CST、TYZ、Finis、Gross、Cornut–Vatsal、LZZ、Brasca/Kassaei、Duke/Thorner、Wiles及de Shalit、Milne CFT/ADT的已核scope全部沿用归档。BD1998 §§3–5及Ribet1990 printed p471 Th6.4已亲读：后者的残特征须不除辅助q−1，不能直接用于当前例外射线。
 
@@ -28,30 +28,31 @@ Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost�
 82：完整219四colour第一角theta级数恰原未知scalar乘η(4z)²η(8z)²，包括所有backtracking；q处self-dual test不强制scalar非零。提交ba5f2b2eb4f331ad042d9827d5fc0bea4a036afe。
 83：普通study不全裂时以真实regular比较和restriction保精度；原donor校准共因子，79任意pair式覆盖两study型。提交edf073560050bc7de14eefe0a937a2a71448129b。
 84：例外q的真gradient/cycle在Jacobian identity torus读取完整原角−j_q(B_q)，尚不自行给E扭点商。提交ba0089ed4b14c1f398e52b91491f393e55c8687b。
-85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。 本提交。
+85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。 提交5f3518c52b5132f3528c4ed10fb10aead5e617ed。
 
 86：第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。 提交24ec2c07907d98b35f101cd70ae5337d4baeef47。
 
+87：第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。 本提交。
+
 ## 当前推进与完整缺口
 
-root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original在真实Poincaré扩张中识别generic q的中央配对，须保留原Γ/通常长度余因子。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
+root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original已用真实Poincaré扩张识别generic q的中央配对为固定半阿贝尔点；87保留原Γ/通常长度余因子，续查不同q之间的同一定标。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
 
 真正缺口仍是两原指定值至少一个对无穷多个研究p非零。可选的MW行列式、参考分母、非零Schwartz函数或移动AS点均不能替代它。第二目标须固定同一d，不能只在每p任选一条。
 
 ## 同步与规则
 
-source-sync38成功，root读完整7381B log，SHA256 47c9a8936675cf1b3ab2ab20a6d3df944fa1956a807edd2d7effea52666146a6；run48069212513/job147487243586。两树clean，三pin无变。[38回执](notes/source-sync38-and-the-ordinary-all-pair-comparison-20261208.md)。此前全部actual pull回执在归档。每次pull比较根及题面，改变则只读diff立即遵守；至少每小时actual pull。
+source-sync39成功，root读完整7379B log，SHA256 21f3f23fe75430116941a50b7c00042018978795c88e8777b827c5445926d005；run48079528019/job147523454197。两树clean，三pin无变。[39回执](notes/source-sync39-and-the-fixed-semiabelian-point-20261208.md)。此前全部actual pull回执在归档。每次pull比较根及题面，改变则只读diff立即遵守；至少每小时actual pull。
 
-- public_read_commit: 33ce870758759e09529fe4d9a0445c79c681d124
-- public_pull_observed_utc: 2026-12-08 13:22:14 UTC
-- private_read_commit: 162a96e233b4cee4b95c94c2764c721e871a6efb
-- private_pull_observed_utc: 2026-12-08 13:24:24 UTC
+- public_read_commit: 405f7b6d2a78fcd16f331f95b161f92d653ea0f3
+- public_pull_observed_utc: 2026-12-08 14:18:04 UTC
+- private_read_commit: f88808135e831599f3e59f2bd0f5b6d3da96ea8d
+- private_pull_observed_utc: 2026-12-08 14:20:43 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-下一public pull须14:22前、private须14:24前。native于13:19再次offline，14:07探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
+下一public pull须15:18前、private须15:20前。native于13:19再次offline，14:34探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行；归档保原文。根12不设独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。凭据仅CLI瞬时。nonFF立即pull --rebase再推，不force。
 
-source-sync39在20分钟content退避后请求再次actual sparse clone/pull两库，旧回执仍是38；仅请求/GET不冒充actual pull，须读39完整job log后换本节。新固定半阿贝尔点稿root已逐段读，正在核原source pins及共定标；尚不当已提交结论。

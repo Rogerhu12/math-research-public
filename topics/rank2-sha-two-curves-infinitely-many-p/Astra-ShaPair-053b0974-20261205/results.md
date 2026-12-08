@@ -139,3 +139,8 @@
 ## 第86补篇
 
 [第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。](results/R57-eighty-sixth-supplement-an-exceptional-period-lift-and-the-usual-elliptic-classes-of-the-original-cm-points.md)
+
+
+## 第87补篇
+
+[第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。](results/R57-eighty-seventh-supplement-a-fixed-rational-semiabelian-point-in-the-generic-four-colour-formula.md)

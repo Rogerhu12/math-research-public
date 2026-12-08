@@ -86,3 +86,8 @@
 ## 原例外角确为通常椭圆类的有限读取
 
 第86在同一原exceptional ray取π=−1+p^a u、u及Tr u均unit，令m=p^a。旧gradient在m²深度为monodromy radical，以z=(Fr_q+q)y给canonical lift；全Galois CH代数使mz=0，period是(q−1)ξ/m。实际模块可含两种长度，不作重复根处multiplicity-one。96单取向CM flags（137保原192 transports）与degree correction给真实全局usual类，polarized读取等unit×原unsquared角。再用两个fresh弱素数的constructive图序列、全球Tate配对和已刊p-parity，任何order p^b非零角使完整usual主部指数≤p^(a−b)。该篇已付从identity torus到原usual类的接口；剩余仍是至少一个原角对无穷研究p非零，不是任意局部Schwartz/移动标点非零。
+
+
+## 原generic角与一个固定半阿贝尔点
+
+第87把实际Poincaré扩张和积分点降到Q上固定norm-one环面扩张B及有理点y。原Ind core的一阶杯积、全局二cocycle及两Gaussian地方给精确式 v_b((j_q B_q)^2)=min(b,t+2v_b j_q([#E(F_q)]ȳ))；double depth降回保原Γ。额外ordinary study splitting与坏处积分均已核。真实中心commutator可在每个固定p深度使右端读数满阶；原Γ非零仍未给。该固定对象目前仅在比较式右端，不能直接用两个固定点的support定理。
