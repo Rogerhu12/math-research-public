@@ -108,3 +108,12 @@
 - [实际正形式与全极cut稳定](notes/2026-12-08-e68bc6c3-R607-positive-form-weights.md)，9735424f/522812b9：完整4096cell/600moment，α>.641387078/.703163860；U<12294.740176/486367.292887、V<8.108405，任全cut-map范≤1e−8使γ<.000123044/.004887526。仅线性图稳定，真握非线性存续未称已成。
 - [R616真两帽](results/R616-complete-physical-caps-at-the-explicit-rotation-lock.md)，0b50ae5f/a4895864及[有号Sturm分带重价](notes/2026-12-08-e68bc6c3-R616-local-spectral-cap-columns.md)4cbc667b/e9523584：J≥2^23两完整帽和<.333055，全mean/中转/两向扰动保。真北Sturm6524..23251径余R₀>1.01151782558；这是北height二次型的一项，不能直接加全Cayley对角称gap。
 - [真phase平方密度](notes/2026-12-08-e68bc6c3-R613-true-phase-density-on-the-physical-cylinder.md)，c5d5b205/d7219852：两腿整个共有物理负带实际label平方密度/原76项设计∈(.966,1.034)，旧chart、实际速度变化、h592/affine/transport/h609和H₀位移导全付；物理系数/两参数与连续泡另付。
+
+
+### 完整无限返回、实际帽重价与新有号源（15:11 UTC）
+
+- [R617同场无限Frobenius返回](results/R617-the-infinite-frobenius-return-at-the-explicit-rotation-lock.md)，66c81354：充分大J可逆且limsup逆<1.749918，principal diagonal graph domain上Fredholm index0。C²物理缝保P一导连续，无δ势；射线第一Born、反向紧核、全级数尾与稀疏例外反馈齐付。尚无实际有限cut/gap。
+- [R616真实曲率和子领重价](notes/2026-12-08-e68bc6c3-R616-real-curvature-and-subcollar-prices.md)，2243551a/ddf1f42b/3f59f76f：同R607旧1693精确Fourier头+全部uniform尾、17实际proper-prefix与完整Sturm中转，两完整帽J≥2^21和<.346420、2^22<.265472、2^42<.002435169；两向真实polar cut扰动保留。
+- [实际点全因果核和加速度变差](notes/2026-12-08-e68bc6c3-R617-explicit-optical-impulse.md)，5eafb29e/c0c579eb：sqrt(z_s z_t)|G|<45.877306、归一圆积分<96.085246，全部角/反复/波前保。3880袖三径TV<.469702990，而二径时间L¹仅3.462e−12；U₃质量与额外z^-1/2权<49.906141/268.768147，不代完整Born。
+- 两真turn全部7shape的357参考中心run48083754035/art16180405714已成，正/转置agreement1.305e−14、backward4.303e−18，数值σmin .001713400814。该数未扣真系数/连续bubble；同次南/北BK16180540963/16178909808供新源复用，不重算旧惯性。
+- [新的五控制有号残差装配](notes/r508_physical_material_integral/r607_signed_residual_rhs.py)，debcdc6b/13627f53，run48089349454/art16181206767：low/high/ξrefinement减全节点合并后的旧reference端残，再加原signed低47角Q(t)，全部7shape、两gauges和±1.715474e−7限制保留。中心max<2.088e−19；Q模型/cubic/omitted和原泡逐项保留。只是新数值RHS，实际系数于s、全径/高角、mixed与真帽/C²回添仍须认证。
