@@ -56,3 +56,24 @@ The implementation uses a globally defined spatially $C^3$ extension. For $a=|c\
 An independent centered-difference check exercised the projective slab, both transition intervals and both seams. As the spatial increment went from $0.003$ through $0.001$ to $0.0003$, the largest six-jet second derivative error went from $0.005286$ through $0.000609$ to $0.0000555$; first derivative errors were $0.000140$, $0.0000156$ and $0.00000140$. The clipped extension is used to remove any possible ambient denominator pole. True time and material monitoring remains necessary for curvature, opposite rolling balls and both endpoint displacements.
 
 [Complete denominator six-jet implementation](../scripts/r940_realize_an_entire_family_of_projective_denominator_deformations_of_a_thick_torus_and_its_two_world_derivatives.py)
+
+## A single obstruction and shape load involving every sampled phase
+
+For positive time weights $b_t$ with sum one, let $\Pi_t$ be the Euclidean orthogonal projector onto the weighted Gram response space of phase $t$. Stack all entries of a hypothetical common tensor into $h$ using the same nonnegative spatial weights and orthonormal Frobenius packing at every time. The relative metric bound gives $\operatorname{dist}(h,\operatorname{im}K_t)\le\epsilon\|h\|$. Consequently
+
+$$
+ \epsilon^2\ge1-\lambda_{\max}\left(\sum_t b_t\Pi_t\right).
+$$
+
+This elimination uses one candidate tensor across all phases. It relaxes its positivity and the positivity of the world matrices, so it gives a necessary lower bound. With $N$ phases, the nonzero eigenvalues come from a matrix of size at most $6N$. Every computed set of nonnegative weights gives a separate valid bound. The program selects new weights using the projection of the top eigenvector onto each phase space, then freezes those weights for the physical derivative.
+
+Write $f=\sqrt{1-\lambda_{\max}}$ and let $h$ be a unit top eigenvector. At a simple top eigenvalue and $f>0$ its variation under independent physical changes is
+
+$$
+ df=-\sum_t\frac{b_t}{f}\,
+   \left\langle (I-\Pi_t)h,\ \delta K_t K_t^\dagger h\right\rangle .
+$$
+
+The formula follows by differentiating the least-squares projection with the residual orthogonal to its fitted six columns. The source returns the actual tangent loads on all material sites and phases, checks the nine exact affine null directions, probes the nonaffine denominator variation, and checks a centered finite difference while keeping the time weights and material frames fixed. A multiple active eigenspace does not give this single Fréchet derivative. This formula does not assert the existence of a common metric or a material map.
+
+[All-phase projector and physical derivative](../scripts/r940_differentiate_the_all_phase_common_tensor_obstruction_after_eliminating_every_global_affinity_of_the_closed_torus.py)
