@@ -20,7 +20,7 @@ jobs:
           sparse-checkout: |
             /README.md
             /topics/visible-flex-exact-nearby/README.md
-            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
       - uses: actions/download-artifact@v4
         with:
           run-id: 47927124421
