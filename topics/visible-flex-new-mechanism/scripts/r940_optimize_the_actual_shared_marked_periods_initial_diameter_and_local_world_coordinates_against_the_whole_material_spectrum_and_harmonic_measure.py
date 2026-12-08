@@ -11,7 +11,7 @@ from projected_world_cones import finite_support,potential_pairs
 from primal_cones import MaterialCones
 from covector_world import material
 from complete_primal import price_all
-from return_jets import invariants
+from return_jets import invariants,Retract
 from shared_covector import signed,prices
 from scaled_waves import scale_at,relative,unit_hodge
 from strip_minimax import price
@@ -102,13 +102,21 @@ def main():
     for t in sample:
         w=source.get(t)
         if w is None:w=station(t)
+        q,J=w.source.chart(pts)
+        WM,VM=w.shared.direction(mesh,C,beta);WX,VX=w.shared.direction(gx,C,beta)
+        WQ,VQ=w.shared.direction(q,C,beta)
+        if t in (0.,1.):
+            xm=w.source.chart(family.fixed)[0];WP,VP=w.shared.direction(xm,C,beta)
         for j,h in enumerate(trials):
-            physical,info=w.returned(C,beta,h)
-            g=family.gram(t,pts,physical);q=w.source.chart(family.fixed)[0] if t in (0.,1.) else None
-            if q is not None:end[j].append(physical(q)[:,0])
-            geom[j].append(prices(physical(gx),family.cap*(1+h*dl)/10,t in (0.,1.)))
-            inv,oo=invariants(physical(mesh),shape);meas[j].append(moments(oo,freq));grams[j].append(g)
+            correction,info=w.shared.correction(WM,VM,beta,h)
+            def at(W,V):return Retract(W+h*V,w.shared.b,w.shared.scale).apply(correction)
+            X=at(WQ,VQ);T=J.swapaxes(1,2)@X[:,1:3];g=T@T.swapaxes(1,2)
+            if t in (0.,1.):end[j].append(at(WP,VP)[:,0])
+            geom[j].append(prices(at(WX,VX),family.cap*(1+h*dl)/10,t in (0.,1.)))
+            inv,oo=invariants(at(WM,VM),shape);meas[j].append(moments(oo,freq));grams[j].append(g)
             alls[j].append([info['residual'],info['min_jacobian_singular_value'],*inv])
+        if len(alls[0])%20==0:
+            print('independent physical world and all four returned shape targets',len(alls[0]),len(sample),flush=True)
     result=[]
     for j,h in enumerate(trials):
         G=np.asarray(grams[j]);mm=np.asarray(meas[j]);gg=np.asarray(geom[j]);data=np.asarray(alls[j])
