@@ -1,0 +1,6 @@
+'use strict';
+function make(baseMetric,ref,start=1.42,end=1.92){
+ const ticks=Array.from({length:521},(_,j)=>ref.at(13*j/520)),remember=new Map();function raw(s){if(remember.has(s))return remember.get(s);let l=0,b=ticks.length-1;while(b-l>1){const i=(l+b)>>1;if(ticks[i].s<s)l=i;else b=i;}let t=(l+(s-ticks[l].s)/(ticks[b].s-ticks[l].s))/40,v=ref.at(t);for(let i=0;i<3&&Math.abs(v.s-s)>1e-14;i++){t=Math.max(0,t+(s-v.s)/v.r);v=ref.at(t);}remember.set(s,v);return v;}
+ function at(s){if(s<start)return baseMetric.at(s);if(s>=end){const u=raw(s);return {h:1,dhLog:0,r:u.r,p:u.p,K:u.K};}const u=raw(s),v=baseMetric.at(s),x=(s-start)/(end-start),l=end-start,e=Math.exp(-1/x),b=Math.exp(-1/(1-x)),f=e/(e+b),k=1/x**2+1/(1-x)**2,y=f>0&&f<1?f*(1-f)*k/l:0,yy=f>0&&f<1?f*(1-f)*((1-2*f)*k*k-2/x**3+2/(1-x)**3)/l**2:0,h=(1-f)*v.h+f,hu=(1-f)*v.h*v.dhLog+y*(1-v.h),r=(1-f)*v.r+f*u.r,ru=(1-f)*v.h*v.p+f*u.p+y*(u.r-v.r),ruu=(1-f)*(v.h*v.dhLog*v.p-v.h**2*v.K*v.r)-f*u.K*u.r+2*y*(u.p-v.h*v.p)+yy*(u.r-v.r);return {h,dhLog:hu/h,r,p:ru/h,K:(hu*ru/h-ruu)/(h*h*r)};}
+ function point(s,r){const v=at(s);return [v.h*v.h,(v.r/r)**2];}return {at,point,optical:baseMetric.optical};}
+module.exports={make};
