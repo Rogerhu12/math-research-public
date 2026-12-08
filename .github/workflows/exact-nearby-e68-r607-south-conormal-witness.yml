@@ -1,0 +1,56 @@
+name: Signed south turning flux with a full physical energy witness
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-south-conormal-witness.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  south:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read both current rules and prepare the full conormal witness
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: southern-physical-turning-trials-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trials
+      - name: Enclose all weak residuals and read the southern flux
+        run: |
+          cd "$RUNNER_TEMP/trials"
+          echo '8b892c00a9c1d9e84870433b017eb93d7f2f61fbe4cedf3fbc758e3b32a21fa4  south-turn-trial-fields.npz' | sha256sum --check
+          cd "$GITHUB_WORKSPACE"
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_south_conormal_witness.py "$RUNNER_TEMP/bank" "$RUNNER_TEMP/trials/south-turn-trial-fields.npz" "$RUNNER_TEMP/witness"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-conormal-witness-${{ github.run_id }}
+          path: ${{ runner.temp }}/witness/
+          if-no-files-found: error
+          retention-days: 7
