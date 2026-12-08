@@ -1,0 +1,96 @@
+name: Pair the refined signed loads with both complete material waves
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r596-pair-quadratic-waves.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48013300790
+          artifact-ids: '16145912776'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/joined
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48033266594
+          artifact-ids: '16158487197'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/low
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48016627862
+          artifact-ids: '16147549265'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/middle
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48026691636
+          artifact-ids: '16152222557'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/high
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48032898811
+          artifact-ids: '16155042101'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/shape
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/waves
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47962796091
+          pattern: real-meridian-trial-interiors-*-47962796091
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/waveparts
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48045497802
+          pattern: signed-quadratic-*-48045497802
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/test-sources/quadratic
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r596_signed_quadratic_wave_loads.py" "$RUNNER_TEMP/test-sources"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joined-signed-quadratic-waves-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/test-sources/full-wave-source.json
+            ${{ runner.temp }}/test-sources/signed-low-quadratic-body.npy
+          retention-days: 2
+          if-no-files-found: error
