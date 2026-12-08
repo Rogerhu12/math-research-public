@@ -28,8 +28,12 @@ def bern(d,x):
 
 
 def trial(J):
-    n,m=J.shape[:2];ncell=n*m;dim=4*n*4*m
-    controls=body.control(J).reshape(-1,6,6,3)
+    n,m=J.shape[:2]
+    return trial_controls(body.control(J).reshape(-1,6,6,3),n,m)
+
+
+def trial_controls(controls,n,m):
+    ncell=n*m;dim=4*n*4*m
     p=controls.astype(float)/body.D
     x,w=np.polynomial.legendre.leggauss(7);x=(1+x)/2;w=w/2
     z=lagrange();basis=[Polynomial([float(c) for c in poly]) for poly in z]
