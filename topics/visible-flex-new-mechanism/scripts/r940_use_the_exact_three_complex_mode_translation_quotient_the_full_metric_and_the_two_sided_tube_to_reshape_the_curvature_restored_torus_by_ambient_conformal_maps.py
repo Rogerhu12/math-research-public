@@ -37,11 +37,21 @@ class Station:
         self.e=np.exp(2j*np.pi*(ss.o.U.reshape(-1,2)@FREQUENCIES.T))
         zz=grid(*geoshape,.313).reshape(-1,2);self.x,self.n,self.cur=self.st.shape(zz)
         self.ext=extrema(self.x,self.n,self.cur)
+        # Keep actual off-grid curvature and material pairs from this very parent.
+        # The signed curvature transform is exact at each of those feet after the ambient map.
+        extra=contacts(self.st,geoshape,self.t in (0.,1.))
+        zf=extra['focal_sites'];zp=extra['ball_pairs'];xr,nr,kr=self.st.shape(np.vstack([zf,zp[:,:2]]))
+        ex=np.stack([kr.max(1),-kr.min(1)],axis=1)
+        if len(zp):
+            src=xr[len(zf):];ch=self.st.jets(zp[:,2:])[:,0]-src
+            sk=2*np.einsum('pi,pi->p',nr[len(zf):],ch)/np.sum(ch*ch,axis=1)
+            ex[len(zf):]=np.maximum(ex[len(zf):],np.stack([sk,-sk],axis=1))
+        self.x=np.vstack([self.x,xr]);self.n=np.vstack([self.n,nr]);self.cur=np.vstack([self.cur,kr]);self.ext=np.vstack([self.ext,ex])
         self.ends=None;self.dpair=None;self.closed=None
         if self.t in (0.,1.):
             q=RealWorldSamples(ph,v[:-2],ph.shift+v[-2:],marks)
             self.ends=q.scale*(q.Wraw[:,0]@q.L.T)
-            pair=contacts(self.st,geoshape,True)['diameter_pairs']
+            pair=extra['diameter_pairs']
             self.dpair=(self.st.jets(pair[:,:2])[:,0],self.st.jets(pair[:,2:])[:,0])
         self.rec=rec
         # A genuinely unconstrained normal check is needed for the loaded quotient, independent of the Mobius shortcut.
@@ -93,16 +103,19 @@ def price(st,B,T,lam,derivative=False):
     peak,ah,al=pair_peaks(ell,ab);R=float(peak.max())
     geometry=max(max(s['geometry']) for s in q)
     witnesses,Ja,Jb=signed(q[0],q[-1],st[0].rec,lam*st[0].cap)
+    over=max(geometry-.9986,0.); repair=over>2e-4
     if derivative:
-        for j,d in enumerate(q):add(embed(d['JG'],clock[j],T),np.maximum(.9986-d['geometry'],0.))
+        for j,d in enumerate(q):
+            if repair:add(embed(d['JG'],clock[j],T),.9986+over-d['geometry'],-over)
+            else:add(embed(d['JG'],clock[j],T),np.maximum(.9986-d['geometry'],0.))
         add(embed(q[0]['jd'],0.,T),np.maximum(lam*.9999-q[0]['diam'],0.))
         h=int(np.argmax(q[-1]['diam']));add(-embed(q[-1]['jd'][h],1.,T),[q[-1]['diam'][h]-1.015*lam])
-        add(-embed(Ja,0.,T)-embed(Jb,1.,T),witnesses-.302)
+        add(-embed(Ja,0.,T)-embed(Jb,1.,T),witnesses-.3008)
         use=np.argsort(-peak)[:min(550,len(peak))];sp=np.zeros((len(use),nv))
         for j,t in enumerate(clock):
             ii=np.flatnonzero(ah[use]==j);sp[ii]+=embed(q[j]['je'][use[ii]],t,T)
             ii=np.flatnonzero(al[use]==j);sp[ii]-=embed(q[j]['je'][use[ii]],t,T)
-        add(sp,R-peak[use],-.27*R)
+        add(sp,R+(.0006 if repair else 0.)-peak[use],0. if repair else -.27*R)
     pr=[];loads={}
     for i in range(len(q)):
         for j in range(i):
@@ -115,7 +128,7 @@ def price(st,B,T,lam,derivative=False):
     if derivative:
         for entry in pr[:min(len(pr),150)]+[terminal]:
             v,i,j=entry[:3];v0=terminal[0] if entry==terminal else worst
-            gi,gj=loads[i,j];add(embed(gi,clock[i],T)+embed(gj,clock[j],T),[v0-v],-v0)
+            gi,gj=loads[i,j];add(embed(gi,clock[i],T)+embed(gj,clock[j],T),[v0*(1.0015 if repair else 1.)-v],0. if repair else -v0)
     result=dict(pair=R,quotient=worst,critical_pair=pr[0],terminal=terminal,motion=witnesses.tolist(),
             geometry=geometry,diam=float(q[0]['diam'].max()),endD=float(q[-1]['diam'].max()),
             focal=max(s['focal'] for s in q),ball=max(s['ball'] for s in q),
@@ -129,14 +142,21 @@ def main():
     base=np.load(prev/'geometry-reserved-canonical-conformal-controls.npz');fam=Family(prev)
     rec=json.loads((prev/'frozen-two-signed-dense-endpoint-measures.json').read_text())
     marks=np.load(prev/'actual-endpoint-labels-for-the-two-rotation-components.npz')['canonical']
-    T=np.linspace(0.,1.,15);B=np.zeros((len(T),3));ref=None
+    parent=np.load(prev/'independent-physical-modes-metric-and-tube.npz');risk=parent['geometry'][:,:2].max(1)
+    hot=[]
+    for i in np.argsort(-risk):
+        t=float(parent['times'][i])
+        if risk[i]<.995:break
+        if all(abs(t-v)>.008 for v in hot):hot.append(t)
+        if len(hot)>=18:break
+    T=np.unique(np.r_[np.linspace(0.,1.,15),T0,hot]);B=np.zeros((len(T),3));ref=None
     def initialize(t,z,sh,sp):
         nonlocal ref
         ph,ref=normal.inputs(fam,interp(t,base['times'],base['coeff']),t,sh,(9,11),z,cap,ref)
         ph.r=cap*lam/10
         return Station(ph,coeff(T0,C,t),z,sp,marks,rec)
     z=grid(39,45,.523).reshape(-1,2);ts=np.unique(np.r_[T,T0,np.arange(1,18,2)/18])
-    st=[initialize(t,z,(71,79),(79,89)) for t in ts]
+    st=[initialize(t,z,(79,89),(117,129) if t in hot else (85,95)) for t in ts]
     baseprice,_,q=price(st,B,T,lam);v,g,h,meta=quotient(q[0]['m'],q[-1]['m'],SCALES);check=[]
     for s,cot in [(st[0],g),(st[-1],h)]:
         s0=s.closed;ph=s.ph;S=physical_load(s0.o,cot);load=ph.deriv(2*S@s0.o.T,s0.L,s0.dL,s0.T)
@@ -158,12 +178,16 @@ def main():
             if abs(cand).max()>.06:continue
             nq,_,_=price(st,cand,T,lam)
             tries.append([a,nq['pair'],nq['quotient'],nq['terminal'][0],nq['geometry'],nq['diam'],min(nq['motion'])])
-            if (nq['geometry']<max(.9992,cur['geometry']+1e-8) and nq['diam']<lam and
-                min(nq['motion'])>.302 and nq['endD']>1.015*lam and
-                nq['pair']<cur['pair']-1e-9 and nq['quotient']<cur['quotient']-1e-9 and
-                nq['terminal'][0]<cur['terminal'][0]-1e-9):
+            repairing=cur['geometry']>.9988
+            if repairing:
+                better=(nq['geometry']<cur['geometry']-1e-7 and nq['pair']<baseprice['pair']+.003 and
+                        nq['quotient']<=1.015*baseprice['quotient'] and nq['terminal'][0]<=1.015*baseprice['terminal'][0])
+            else:
+                better=(nq['geometry']<=.9992 and nq['pair']<cur['pair']-1e-9 and
+                        nq['quotient']<cur['quotient']-1e-9 and nq['terminal'][0]<cur['terminal'][0]-1e-9)
+            if better and nq['diam']<lam and min(nq['motion'])>.3008 and nq['endD']>1.015*lam:
                 B=cand;accept=True;break
-        log.append(dict(i=it,accepted=accept,eta=sol.fun,trials=tries));print('actual Mobius and common translation quotient',log[-1],flush=True)
+        log.append(dict(i=it,phase_one=cur['geometry']>.9988,accepted=accept,eta=sol.fun,trials=tries));print('actual Mobius and common translation quotient',log[-1],flush=True)
         np.savez_compressed(out/'physical-conformal-controls-on-the-changed-canonical-torus.npz',times=T,coefficients=B)
         tr=min(.006,1.15*tr) if accept else .48*tr
         if tr<.00015:break
