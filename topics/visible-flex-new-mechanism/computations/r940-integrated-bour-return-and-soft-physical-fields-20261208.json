@@ -1,5 +1,5 @@
 {
-  "entry": "focal.py",
+  "entry": "marks.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -121,20 +121,22 @@
       "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
       "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
     ],
-    "focal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
+    "marks.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
+      "ff41c7f90ec1c7967799860250d3bc47e8306d16"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Only the saved unresolved spatial cells, finite two-jet ellipticity tests for all time",
+  "subject": "Price true material marks and one complete infinitesimal tangent in the proved whole-time atlas",
   "additional_previous": [],
   "restore_members": [
     "world-time-spline-sites.bin",
+    "registered-chart-spline-sites.bin",
     "certified-spline-radius.txt",
-    "remaining-continuous-spatial-boxes-0.txt"
+    "continuous-chart-coverage.txt",
+    "continuous-spatial-coverage.txt"
   ]
 }
