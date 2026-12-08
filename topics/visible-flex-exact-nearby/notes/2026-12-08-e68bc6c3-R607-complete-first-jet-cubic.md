@@ -49,3 +49,16 @@ from the same strip. The genuine annular cut flux has independent full-angular a
 The common partition contains all original fit, scalar, quintic, metric-clock and compact-profile boundaries. Its cells cover all 4119 original elements without a selection mask. On each common cell the model is valid throughout time. Multiply its squared bounds by the outward length, sum in the containing original element, then sum the disjoint pieces. Both genuine cuts use the endpoint-containing cell bounds. All positive floating operations receive a relative buffer and an outward adjacent representable number; denominator subtraction is rounded down. The per-cell and accumulation guards of the original input reader remain active. Files record every element's squared three-slot bound, the cut entries, maximal denominator changes, parameter interval and complete source hashes.
 
 The original complete polar Taylor bound stays separately payable. This result concerns the known path \(h,\gamma\); mixed terms involving the old response, its actual-coefficient change, narrow C2 sleeves, final polar restoration, the full inverse, strong recovery and uniform nonlinear iteration are separate obligations. The whole-path calculation does not assert a raw Gauss zero.
+
+
+## Completed whole-domain certificate
+
+All sixteen disjoint pieces succeeded in [run 48111684746](https://github.com/Rogerhu12/math-research-public/actions/runs/48111684746). They cover the 4119 original elements and 36,386 common subcells. The [receipt](2026-12-08-e68bc6c3-R607-complete-first-jet-cubic-receipt.json) pins every job, artifact, ZIP and inner array SHA-256. Adding their squared bounds with an extra relative \(10^{-8}\) buffer gives:
+
+| Remainder slot | Full angular \(L^2\) | Entire material tail \(|j|\ge355\) |
+|---|---:|---:|
+| \(P\) | \(2.333817\,10^{-27}\) | \(4.795032\,10^{-30}\) |
+| \(A\) | \(4.241264\,10^{-28}\) | \(8.727937\,10^{-31}\) |
+| \(V\) | \(1.322329\,10^{-26}\) | \(2.722264\,10^{-29}\) |
+
+The joint full three-slot norm is below \(1.344\,10^{-26}\). At the southern and northern genuine annular cuts the complete \(P\) remainder is below \(2.231797\,10^{-30}\) and \(3.896515\,10^{-31}\), respectively; their high tails are below \(4.594891\,10^{-33}\) and \(8.022258\,10^{-34}\). The cut covectors remain separate from the bulk norm. The largest relative denominator changes are less than \(7.858156\,10^{-10},1.731411\,10^{-9},2.435446\,10^{-7}\) for \(R,S,W\), far inside the imposed .01 limit. The original complete polar remainder is retained separately. This replaces the old selected-cell cubic obligation for the known path on the whole domain.
