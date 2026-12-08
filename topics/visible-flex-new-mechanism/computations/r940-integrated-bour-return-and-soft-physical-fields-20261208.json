@@ -1,5 +1,5 @@
 {
-  "entry": "audit.py",
+  "entry": "solve.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -73,32 +73,40 @@
       "topics/visible-flex-new-mechanism/scripts/r940_match_both_marked_harmonic_periods_by_a_rank_two_physical_correction_on_each_true_holonomy_preserving_nonround_axis.py",
       "c5fe3efd19e6d5670e558c208087cf294c3e00ab"
     ],
+    "graph.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_use_a_whole_physical_normal_displacement_to_release_all_planar_material_sections_of_the_holonomy_controlled_torus.py",
+      "0c94264fce15afb4464731038b1728d29f62f186"
+    ],
+    "solve.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_both_periods_and_the_registered_whole_harmonic_mass_by_true_spatial_normal_forces_on_the_complete_closed_bour_torus.py",
+      "93168aae407477f508d529c5e671da4fe8eaaa98"
+    ],
+    "density.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compare_the_full_smoothed_pushforward_densities_of_actual_torus_harmonic_coordinates_and_differentiate_their_maximum_time_range.py",
+      "8799d8a320bffb1a25bb71b8011bf5cbcf507fd9"
+    ],
     "center.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_complete_free_common_torus_tensor_in_the_hyperbolic_plane_and_differentiate_the_actual_metric_radius.py",
       "d2f19fbd26ae743a35fbc5263c6721e5c726eb6a"
     ],
-    "audit.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_best_common_material_tensor_and_recover_the_harmonic_density_on_the_whole_constant_holonomy_torus.py",
-      "c631406e3849d75275636a8df87ad9f34b04d286"
+    "r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
+      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
     ]
   },
   "previous": [
     16155220463,
     "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "Restore a physical nonround path passing off-time geometry, then evaluate the same signed marks and the best complete common tensor in actual harmonic coordinates",
+  "subject": "Actual entire normal graph with both marked Green periods, anchored full torus density stress, real offset focal and motion gates",
   "additional_previous": [
     [
       16157435968,
       "d3afb9709021e3e81b492c53198226b56c0a0b229b7c99b32f6d03ca0a01b54b"
     ],
     [
-      16159080431,
-      "070243434e34cb914e38cfb59b039763e75ae289f5e383adb303dadb64477eee"
-    ],
-    [
-      16159270986,
-      "de96f3344f5540cb5d36515f49aca8d137e93d8f9ad82b4895a618addfefeaab"
+      16158979437,
+      "e6cef57f4a417dfeaaddd293ceb2e38aeb2ed0dbf9b22e0f79219c55ee95e805"
     ]
   ]
 }
