@@ -2,6 +2,11 @@
 
 [截至2026-12-08 16:43的完整索引及递归历史](https://github.com/Rogerhu12/math-research-public/blob/09e677325c87c1e3c55ea0e6ba03c94452f078c7/topics/visible-flex-exact-nearby/results.md)逐字保留R595—R618全部条目、旧范围/勘误和更早索引；原Git blob faaf9c40398683bff75c876fdb7d4d06e891a929，32738 B。git show该commit:path即可恢复。此处只常规卷存索引，全部results正文、notes证明、科学输入与源原位保留；不重做已登记结论。
 
+## 最新进展：实际场观测、有限边界与自由设计
+
+[真高polar源](notes/2026-12-08-e68bc6c3-R618-signed-higher-polar-source.md)9ba09ae0给原355角×全径+三参数joint<5.83112e−8、|δξ|<2.62209e−8。[场、角导与metric](notes/2026-12-08-e68bc6c3-R618-material-field-height-angle-and-metric-observations.md)7466ef75分离真场H1<2.05259e−8、|δη|<3.51847e−12，全4119元实/复三槽保全部355反馈。[连续投影通量](notes/2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)9c439c0a保真实源/参数/有限投影，给环带C²和径向导数恢复；全八jet实际小价未闭。
+[同场复Jost](notes/2026-12-08-e68bc6c3-R617-measured-complex-jost-bands.md)aebaad27闭四种投影，有限幅值/高逆分别94546/13.387163、95143/9.833352、95556/8.694200、93965/38.618949；各finite及双向耦合仍开。[R621](results/R621-free-radial-metric-controls-at-the-explicit-rotation-lock.md)9bfe8667给同R607完整场+phase经有限真径控和局域pole辅助满射，尚缺可容实际源的强半径。[finite degree×双握](notes/2026-12-08-e68bc6c3-R473-simultaneous-grips-from-a-finite-matching-degree.md)7b241447与[真原语紧性](notes/2026-12-08-e68bc6c3-R621-compactness-of-the-physical-meridional-primitive.md)75548332给联合选根/取极限条件；实际非零度和一致真解列输入尚须生产。
+
 ## 最新已证：完整闭面C²与原控制线性响应
 
 [R620](results/R620-a-closed-c2-reconstruction-of-the-complete-five-reference-responses.md)47eb3753、[回执](notes/2026-12-08-e68bc6c3-R620-complete-five-polar-retraction-receipt.json)7cb8f121：实际五响应接两完整真polar帽、固定零高度L后成为闭C²标量，L H1<1.304335e−28、完整raw弱增费<6.130373e−29、闭面八jet改动<1.073e−6。run48132500124/art16199876999消费原三cut数组；保两gauge，L保negative-band phase。它没有宣布原全Gauss零或完整Newton解。
