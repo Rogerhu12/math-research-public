@@ -195,3 +195,134 @@ The actual pull was at 2026-12-08T01:10:14.1341429Z, head
 3e9c256bf4d9734a018c9bd2bf494313a0c1043e; both README blobs were unchanged. The complete formula calculation was then executed with the directed Q160 algebra in the available JavaScript runtime. No completed physical producer was replayed.
 
 This establishes both complete cap operators at the same R590 point and supplies the cap input of R594. The finite exceptional block, full nonlinear angular correction, removal of the augmented parameter at a complete zero, and construction of the fixed-metric closed family remain separate obligations.
+
+
+## 8. Nine lower cuts and complete two-cut blocks
+
+The following additional strict bounds use the same R590 point, original complete cap, genuine-grip budget and Frobenius normalization. Only the pure radial column is sharpened by the new finite-annulus calculation below. The positive form, finite moment, angular and complete principal terms are those of sections 1--6.
+
+| \(J\) | South | North | Sum |
+|---:|---:|---:|---:|
+| 16384 | 18.366009644 | 392.793116605 | 411.159126248 |
+| 24576 | 11.837739111 | 164.352847525 | 176.190586636 |
+| 32768 | 8.904520489 | 76.511992292 | 85.416512781 |
+| 49152 | 6.247511434 | 23.087137870 | 29.334649304 |
+| 65536 | 4.967450730 | 16.048937342 | 21.016388072 |
+| 131072 | 3.161688587 | 8.144476232 | 11.306164818 |
+| \(2^{20}\) | 1.147050221 | 2.052687946 | 3.199738166 |
+| \(2^{23}\) | .503212249 | .982281854 | 1.485494103 |
+| \(2^{26}\) | .229684073 | .482007961 | .711692034 |
+
+For \(H=2^{42}\), define the complete two-sided price
+\[
+ {\cal C}_e(H,L)=
+ \max\{\|\Pi_H B_e\Pi_L\|,\|\Pi_L B_e\Pi_H\|\}.
+\]
+Both orientations satisfy the following table. All zero and intermediate channels remain inside \(B_e\).
+
+| \(L\) | South | North | Sum |
+|---:|---:|---:|---:|
+| 16384 | .303077547 | 1.452412190 | 1.755489736 |
+| 24576 | .238844176 | .996115566 | 1.234959741 |
+| 32768 | .204933038 | .732062090 | .936995127 |
+| 49152 | .168940077 | .462017445 | .630957522 |
+| 65536 | .149801444 | .395390144 | .545191588 |
+| 131072 | .117534896 | .295042394 | .412577289 |
+| \(2^{20}\) | .072791134 | .153289871 | .226081004 |
+| \(2^{23}\) | .050268620 | .107028156 | .157296775 |
+| \(2^{26}\) | .035040179 | .075249611 | .110289790 |
+
+### 8.1 Complete scalar containers and a new analytic column
+
+The actual moving-root and metric containment in section 5 applies separately to the original wider Langer collars, direct Riccati comparison, weighted continuation and [R578 averaged scalar envelope](R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md). Their physical coefficient is a scalar metric function. None of their old angular labels or whole cap conclusions is assumed here.
+
+The [new same-point root-symbol appendix](../notes/2026-12-07-e68bc6c3-R590-physical-turning-symbols.md) makes the containment and complex-potential gates explicit. Here is also a direct reason the previous very wide complex upper gates suffice. R592 gives \(\Re W>.647640182\), \(\Re b>.457019264\) on material width .030 at both true roots. These functions are positive real on the real circle. If \(f\) maps a disk of radius .030 into the right half-plane, its Cayley transform and Schwarz's lemma give
+\[
+ |f(x+iy)|\le
+ \frac{.030+|y|}{.030-|y|}\,f(x),\qquad |y|\le.008.
+\]
+The ratio is at most \(19/11\). The actual real bounds \(W<4.427\), \(b<7.61\) therefore give, in particular, the wider gates
+\[
+ |W|<52,\quad |b|<114,\quad |W|>.64,\quad |b|>.45.
+\]
+One can alternatively bound \(b\) from the two original \(J|C|\) groups; the resulting common complex bound is below 30.2 and still below 114.
+
+The R592 root-density bounds give
+\[
+ |dy/dx|<q_e\bigl|(dy/dX)/Q_e\bigr|<2.1
+\]
+for the inverse normalized curvature chart. Its image of width .001, together with a physical-angle disk of radius .0005, stays inside material width .008, since the explicit Möbius derivative is below 2.6 there. The exact formula
+\[
+ V=\frac{q_0^2}{2w^2b^2}
+ \left(-W_{\theta\theta}+\frac{W_\theta^2}{W}
+                   +\frac{b_\theta W_\theta}{b}\right)
+\]
+and Cauchy on that physical disk give \(|V|<2\,10^{11}\) on curvature width .001. The real bound \(|V_x|<9\) follows from the actual root derivatives.
+
+Thus the established three-lines argument applies to the actual new potential. For \(p=1,\ldots,13\),
+\[
+ \|V^{(p+1)}\|_{\mathbb R}
+ \le9p!e^p\left(\frac{1120000}{31p}\right)^p.              \tag{8}
+\]
+For the actual new inverse label use (3) through derivative three and
+\[
+ \|\psi^{(n+1)}\|_{\mathbb R}
+ \le n!\,1.671/(.00384893)^n,\quad n\ge3.                  \tag{9}
+\]
+In particular the old .0049 inverse strip and its old third derivative are not used.
+
+The entire finite Sturm range is partitioned using the 28 endpoints in the published finite-annulus kernel. All 640 closed index cells are retained. For each of the 378 candidate intervals use the exact Bell-polynomial column formula through order 16, the whole derivative recurrence
+\[
+ D_{n+2,k}\le D_{n,k+1}
+ +\frac19\sum_{r=0}^{n}{n\choose r}V_rD_{n-r,k},
+\]
+and the whole fractional alternative, including the constant mode. Each inequality uses the actual (3), (4), (8), (9). Dynamic minimization adds positive estimates for disjoint complete intervals; it does not omit any intervening eigenvalue.
+
+For the northern scalar oracle use the proved upper envelopes at
+\(\lambda=512,768,1024,1280,\ldots,3072\). The last value is .084942716. Above 3072 one may also use
+\[
+ |R_0(\lambda)|<.084942716\,3072/\lambda.                  \tag{10}
+\]
+Indeed the R578 endpoint price contains the value of the continuous weighted Langer bound \(B(3072)\). The weighted-continuation theorem proves that \(\lambda B(\lambda)\) decreases once its two gates hold; both hold at 3072. Formula (10) follows from that continuous bound. It does not infer scaled monotonicity of a piecewise-constant lookup.
+
+At every final \(K\ge65536\), the source keeps the complete infinite continuation, with its scaled-tail gate. The first-derivative, higher-derivative and fractional choices apply to the same entire column. At \(J=32768\), for example, the new pure radial prices are below .110140551 and 63.857004943; all nonradial terms are then added, producing the first table.
+
+### 8.2 Two external cuts and all internal modes
+
+The whole-space factorizations in [R586](R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md) are algebraic and apply with the present coefficients. For the positive form \(W(K_0+K_1)W\), its two full column squares \(P_e(H),P_e(L)\) give
+\[
+ {\cal C}_{+,e}(H,L)\le\sqrt{P_e(H)P_e(L)}.
+\]
+The cuts used to bound the two columns may differ. At \(H=2^{42}\) use the separately certified positive-form bounds .004754684 and .008977778 from section 6.
+
+For the scalar radial multiplier use its exact factorization
+\[
+ |\mathcal R|^{1/2}\operatorname{sgn}(\mathcal R)
+                         |\mathcal R|^{1/2}.
+\]
+Its two newly priced full column squares give the analogous geometric mean. No geometric mean of two complete cap norms is used.
+
+For the exact anticommutator moment
+\(\frac12(\Delta M+M\Delta)\), both finite products are retained. At a fixed Sturm cut its exterior factors have powers \(H^{-5/6}L^{-5/6}\), and its whole high spectral term has \(H^{-1/6}L^{-1/6}\). The complete bilinear formula is the scalar moment formula at
+\(G=\sqrt{HL}\), evaluated as a directed Q160 interval.
+
+For the angular part, the actual version of (7) is
+\[
+ Q_e\{U_a\ell_H\ell_L+
+ X_K(\ell_Hf_L+f_H\ell_L)
+ +\beta_2s_K(4.5c_e)K^{-1/3}f_Hf_L\}.                     \tag{11}
+\]
+Both distinct cross products are included. The source minimizes only over certified \(K=8192,\ldots,1048576\).
+
+For one triangular annulus of the complete conformal kernel, the mixed derivative bound has the two external factors \(H^{-5/6}L^{-5/6}\). Consequently its price is
+\(\min\{Ar,t_2r^{-2/3}(HL)^{-5/6}\}\). The full conformal formula, including all annuli, the geometric tail, far region and all cutoff atoms, is therefore evaluated at the same directed \(G\). The potential/gamma weighted columns have factors \(H^{-1/2}L^{-1/2}\). The unchanged diagonal gamma term has the sharper denominator \(\max(H,L)\), which is safely enlarged by using \(G\). The constant channel of the conjugated operators remains present.
+
+Adding these five full components gives the second table and the reverse blocks.
+
+### 8.3 New source and necessary exact receipt
+
+The [new lower/mixed source](../notes/2026-12-08-e68bc6c3-R593-forty-seven-low-mixed-caps.mjs) validates sixteen existing Git blobs. It specializes the complete current form kernel to the nine new cuts, specializes the finite-annulus coefficients to (3), (8), (9), and uses the published uniform scalar oracle (10). It then prices all nine genuine two-cut products. The small calculations were executed in the live directed Q160 runtime, with the whole intermediate form data retained for the mixed consumer. No old physical observer or successful field producer was repeated.
+
+The [short exact receipt](../notes/2026-12-08-e68bc6c3-R593-forty-seven-low-mixed-receipt.json) contains both end upper integers and their sum at every cut, both end upper integers for every mixed block, and the selected complete radial partitions and derivative orders. It is sufficient to recover every table entry; the large regenerable intermediate arrays are not committed.
+
+These estimates apply directly to the same-point R594 high matching compression. The finite-dimensional coupling, its material/trace norm interface and the nonlinear closed family are still required.
