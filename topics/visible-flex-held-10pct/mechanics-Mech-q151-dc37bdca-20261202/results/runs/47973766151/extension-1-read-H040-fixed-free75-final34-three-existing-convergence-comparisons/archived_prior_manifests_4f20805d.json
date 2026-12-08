@@ -1,0 +1,8 @@
+{
+  "source_commit": "f96d5b3992ebcee77de567ac1b62c016ede873cb",
+  "retained_current_manifest": "results/runs/47973766151/extension-1-read-H040-fixed-free75-final34-three-existing-convergence-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2101,
+  "tracked_directory_before_bytes": 199322018,
+  "registry_sha256": "a9780bba4f32438267e92a7a998b27fd25a1ce7aef7330b8a1c91a82ca02aba7"
+}
