@@ -6,11 +6,17 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 原全部局部类型和固定潜好导子的剩余CM系统
+
+**R2118补充：全部原局部类型、两Smith因子与固定潜好导子的CM余支**（已证明）：[完整证明§§9–10](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。原像只需包含于非裂正规化子；实际旋转阶≥(p+1)/3。CDT整R=T与Savitt corrected6.23–6.24付非二扭好p的真tame类型，统一N_pg包含其p²。单一积分伴随在每原pole满足$\prod p^{b_p+d_{p,q}(b_p)}\mid q+1-\epsilon_qa_q(A)$，其中$d=\min(b,v_p(q-1),v_p t)$、裂K_p时≥min(b,h_p)。更强全部原m_p无损满足$\prod p^{m_p+d_{p,q}(m_p)}\mid\prod_{f\ {\rm exact}\ N_{\rm pg}}(q+1-\epsilon_qa_q(f))$，无C除数。固定N_pg|N_*，除一有效有限素集外，同一真CM伴随实现所有完整p^{m_p}、同一K且m_p=h_p；有限素集所见原j仅有限（无效）。变化N_*和存活CM比较素仍未绝对有界。
+
+这里有效的是有限素集的构造，无效的是由固定p全level曲线/Faltings得到的有限j；后者不从完整p模块或同一K升为整体CM。无C的全newspace点数也随N与实际pole增长。原一般N、整/非整J和剩余CM伴随系统仍是目标，须继续原正接触及特化限制。
+
 ## 原多个有限表示的同一低层曲线
 
 **R2118补充：多个原有限表示的同一低层椭圆曲线**（已证明）：[完整证明](results/R2118-one-lower-elliptic-curve-for-the-original-finite-representations.md)。选原异常素集合且各有二扭好p，取同一全局twist E0在这些p好、全部pole半稳定；$N_0$为其潜好导子，$L$含各$N_0\prod_{s_{p,q}<a_p}q^2$。有只依L的有效整数C(L)，令$M=\prod p^{a_p}/\gcd(C(L),\prod p^{a_p})$，M>1则同一真Q曲线A实现$A[M]\simeq E_0[M]$；全部$s_{p,q}<v_pM$的真Tate深度同时保持，某$v_pM>h_p$即A非CM且该h精确。取$a_p=m_p=\min_qv_p(-v_qJ)$，A的j整、导子N0，且$M\mid\gcd_q(q+1-\epsilon_qa_q(A))$，故$M\le\min_q(\sqrt q+1)^2$。三套整Hecke分离元及DFG真有限点付全部模与同一A，无K/类群/原系数依赖；C随L、任大最小pole与无越层时CM伴随仍留。
 
-相对旧逐个有理伴随和原projective-field常数，此处付清的是同一个A、整个有限模以及只依L的一次C(L)。真正消掉全部极点须取各a_p为最小原pole深度，保留的潜好导子可增长。若所有保留深度≤h，A可能CM；原非CM E并不因此变CM。不得把有效固定L结论或任大q的点数上界替换成绝对素界；非二扭好p的扩展尚未纳入此正式文件。
+相对旧逐个有理伴随和原projective-field常数，此处付清的是同一个A、整个有限模以及只依L的一次C(L)。真正消掉全部极点须取各a_p为最小原pole深度，保留的潜好导子可增长。若所有保留深度≤h，A可能CM；原非CM E并不因此变CM。不得把有效固定L结论或任大q的点数上界替换成绝对素界；非二扭好p的扩展已由本次§9纳入，变化N_pg和无越层CM边界仍在。
 
 ## 原两秩门的指定三次域及反向边界
 
