@@ -1,0 +1,86 @@
+name: Measure the continuous radial defects of the eight physical observations
+on:
+  workflow_run:
+    workflows: ['Test the material curvature and frozen coordinate by signed transposition']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complement:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48141718037 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47998180140
+          artifact-ids: '16139752698'
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-interior-${{ matrix.side }}-48141718037
+          path: ${{ runner.temp }}/inner
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48141718037
+          name: angular-observation-endpoints-${{ matrix.side }}-48141718037
+          path: ${{ runner.temp }}/trace
+      - name: Integrate the full physical radial complement at the new observations
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          tar xf "$(find common -name common.tar -print -quit)" -C inputs
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          python science/material_terminal_eight_response_complements.py --all-transposed --root inputs --side "${{ matrix.side }}" --part "${{ matrix.part }}" --data trace --inner inner --out result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: angular-observation-zero-${{ matrix.side }}-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/eight-radial-complements.npz
+          retention-days: 2
+          if-no-files-found: error
