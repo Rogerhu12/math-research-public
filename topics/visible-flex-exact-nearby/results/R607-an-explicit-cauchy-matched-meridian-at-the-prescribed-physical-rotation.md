@@ -1,0 +1,29 @@
+# R607. An explicit two-cap C² meridian at the prescribed physical rotation
+
+There is a real parameter (|\xi|<1.699863\,10^{-7}) for which the explicit field
+\[
+ v_b+\xi d_1 A_3+t(\xi)-s(\xi)+L(\xi)
+\]
+has physical rotation number exactly \(\alpha_{1693}\), agrees through order two with both full regular polar caps, and has full physical raw Gauss residual below **\(1.220\,10^{-15}\)** in the material \(H^1\) dual. The exterior multiplier has been removed in this residual. Here the signed meridian \(t=h_0+\xi h_1+c(\xi)\), the 355-mode narrow-collar field \(s\), the two scalar parameters and both positive wing corrections \(L\) are taken at the same parameter of the [explicit R606 family](../notes/2026-12-08-e68bc6c3-R606-explicit-polar-family.md). Vanishing of the complete Gauss residual remains open.
+
+### Real geometry on the interpolation
+
+On \(|\xi|\le S=\operatorname{binary64}(2.171\,10^{-7})\), interpolate field and log-radius from the bare shell to the explicit trial. The polar correction \(L\) vanishes near the negative band. The new [five-quintic consumer](../notes/r508_physical_material_integral/r596_explicit_family_tangent.py) encloses every Bernstein control on all 19,601 original elements with the endpoint reconstruction errors. The real bounds on \((|t|,|t_\tau|,|t_\theta|,|t_{\theta\theta}|,|t_{\tau\theta}|,|t_{\tau\tau}|)\) are \((2.867\,10^{-12},3.530\,10^{-11},1.296\,10^{-12},4.334\,10^{-11},7.992\,10^{-11},1.2000\,10^{-8})\). Run 48057339051, job 147446149717, artifact 16166151488 records the full table (SHA-256 `a3989245b769e7c4d2fa537f6a2fcfb6c28526f39583490d576ff8c647e89ecd`). The [narrow response](../notes/2026-12-08-e68bc6c3-R606-explicit-meridian-residual.md) has seven real physical acoustic slots below \(3.300\,10^{-9}\); its eighth slot satisfies \(|H_{ss}|<9.985686\,10^{-5}\), including all internal collars.
+
+The [Q160 calculation](../notes/2026-12-08-e68bc6c3-R607-explicit-rotation-faces.mjs) uses \(w>.998, |u|<4.42\), and \(w>1.5814,|u|<.40\) on the pulse. In the three reference Hessians the additional terms are respectively \(-u t_\tau,-u t_\theta,+u t_\tau\) before division by \(w^2\). The pulse envelopes are \((\ell^2,\ell,1)\) for \(d_1,d'_1,d''_1\), with \(\ell=7/2048\). The total amplitude is bounded by \(1.3514\,10^{-11}/16+10^{-17}\). For \(\gamma=\log(w/w_b)\) use \(|\gamma|\le1.235|\eta|+S\ell^2, |\gamma'|\le24.2|\eta|+S\ell\). Insert these in [R588 (7)–(8)](R588-forty-seven-material-control-and-true-rotation-faces.md). The five actual changes \((|\Delta X|,|\Delta M|,|\Delta C|,|\Delta W|,|\Delta K|)\) are below \((.000100072,4.022\,10^{-9},4.998\,10^{-9},2.343\,10^{-8},8.895\,10^{-8})\).
+
+These bounds verify the inputs of the [physical volume estimate](../notes/2026-12-07-e68bc6c3-R562-crossing-turn-lock.md) directly. The changes in \(X/C,M/C\) are below .000260 and .000000049, both within .001. The full unprojected \(|XC-M^2-KW|<.000763\) and \(|Fp/(CW)|<.00827\). The change of \(uX/C\), together with this flux and the old flux, raises the log suffix bound .015657 to less than .03035 on the full interval of length below 1.561. Its exponential is less than 1.06. The relative factors on \(D^{-1},w,w^{-1},W^{-1/2}\) are below 1.005 by the same five entries and \(-C_b>.386,W_b>.629\). At both moving simple roots the original endpoint integration remains valid. On the interior pulse support alone the curvature clock may change by \(2.18\,10^{-7}\) where \(n^2>.002\). The ratio for powers \(n,n^{-1},n^2\) is less than 1.00012. Enlarging the material gradient entries 1.514 and .514 to 1.515 and .515 costs at most 1.002 in the positive volume coefficients, including their angular point evaluations. Allow a further overall factor 1.005 for these last two costs.
+
+### Two parameter faces
+
+For the endpoint charts let \(Q=-wC/\sqrt W\). At a turning time \(R_e\), a scalar tangent \(h\) and metric tangent move the physical angle chart with velocity
+\[
+ V_e=(-M/C)R'_e-h_\theta/(w^2C).
+\]
+Both legs have this same velocity there. Thus their common chart removes the two endpoint terms, with the actual metric root velocities included. The derivative of the logarithm of the transported density is the fixed-clock variation of \(\log Q\), plus \((uX/C+Fp/(CW))R'_e+Q^{-1}\partial_\theta(h_\theta/(w\sqrt W))\). On the interpolation at fixed \(\xi\) the charts obey the 1.010 factor of R588: the non-pulse variation in \(C,W\) is bounded by the five entries above with the pulse removed; \(|h_{\theta\theta}|/w^2<2\,10^{-8}\), \(|h_\theta|/w<4\,10^{-9}\), \(|W_\theta|<85\) and the two time shifts are below \(2.1|\eta|\). The charts commute with reflection and use a single terminal primitive.
+
+Put \(C_m=1.010\sqrt{(2m/14)(12.080690)^2+(60.322166/16)^2}\) for indices \(0,\ldots,m\). The [verified Bernstein norms](../notes/2026-12-08-e68bc6c3-R596-centered-meridian-rotation.mjs) give \(\|t\|<1.942403\,10^{-11}+7.70379\,10^{-16}\), and \(\|s\|<1.346\,10^{-13}\) throughout. In the original terminal primitive the signed bare slope exceeds \(a=.00517906290\) at every starting angle; the shell-free comparison costs \(c=2.535\,10^{-10}\). The signed one-foot excess at either outer face, in its respective direction, exceeds
+\[
+ aS-c-1.005(C_{46}\|t\|+C_{354}\|s\|)>2.4400\,10^{-10}.
+\]
+Reflection and inversion of the negative foot strictly order the two true return lifts on opposite sides of the R516 irrational reference. Strict order against an irrational smooth return gives opposite rotation signs by R553. Rotation number is continuous along this explicit family. Hence there is a lock, and the same inequality for variable \(|\xi|\) shows every lock has \(|\xi|<1.699863\,10^{-7}\). This lies inside the R606 physical residual window \(1.715474\,10^{-7}\); the physical residual and both Cauchy matches apply at this parameter.
