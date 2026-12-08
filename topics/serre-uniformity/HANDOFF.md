@@ -25,3 +25,13 @@ root/height/kummer均全文审2772418bffafa07f76d53857093b0fe613857ae7；逐项�
 本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_rotation_characters
+
+**R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold**（已证明）：[完整证明](results/R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold.md)。四原CM序列、全部原p>37惰k、任意真Z素支撑、r=p及两Weil乘子：若同一真F的p+1个实际Mordell邻点缺任一阶n>1旋转角色，则单个非零整数D_{p,n}满足Z^{6φ(n)}|D_{p,n}≤(p+1)^{(p−1)φ(n)/2}。统一torus移动∞后余图只差affine频率与单位相位；同一q的全部φ(n)系数共轭可在同一频率同时取6v_qZ，全部q合入同一个范数；Parseval的p²−1给上界。故12logZ>(p−1)log(p+1)时真F单轨道的p个非平凡角色全非零，单一真pole的v_qZ≥⌈(p−1)/12⌉亦足够。Bosser–Surroca固定rank1的有效椭圆对数界给缺失时r²hhat(G)≤p(p−1)log(p+1)/12+C_d log(2r)loglog(3r)。因此r>C_d p√log(p+1)时全部非平凡角色同时出现，尤其每个已由CM参考支持的n>2都给真A/F同一real-cyclotomic秩一空间里的非零比例。此前小核eigenpacket范数及单q日志行列式不包含这整个实际循环表示；r小支及全体原p仍未排除。
+
+完整证明99d6d817f9a4213e7598d68f9555be67dd6aa1ae由root/global核通；root查Bosser–Surroca原PDF Prop4.1/Th4.2及旧superpolynomial全文对应Appendix范围。核n=2、n=p+1、even n、两ε共同eta相位、同frequency全部系数共轭和全部q一个physical范数，没有错误再乘p−1重数；height误差为log r loglog r，单pole推论按q≥2p−1直接加强。
+
+本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

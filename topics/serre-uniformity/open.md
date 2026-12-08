@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold**（已证明）：[完整证明](results/R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold.md)。四原CM序列、全部原p>37惰k、任意真Z素支撑、r=p及两Weil乘子：若同一真F的p+1个实际Mordell邻点缺任一阶n>1旋转角色，则单个非零整数D_{p,n}满足Z^{6φ(n)}|D_{p,n}≤(p+1)^{(p−1)φ(n)/2}。统一torus移动∞后余图只差affine频率与单位相位；同一q的全部φ(n)系数共轭可在同一频率同时取6v_qZ，全部q合入同一个范数；Parseval的p²−1给上界。故12logZ>(p−1)log(p+1)时真F单轨道的p个非平凡角色全非零，单一真pole的v_qZ≥⌈(p−1)/12⌉亦足够。Bosser–Surroca固定rank1的有效椭圆对数界给缺失时r²hhat(G)≤p(p−1)log(p+1)/12+C_d log(2r)loglog(3r)。因此r>C_d p√log(p+1)时全部非平凡角色同时出现，尤其每个已由CM参考支持的n>2都给真A/F同一real-cyclotomic秩一空间里的非零比例。此前小核eigenpacket范数及单q日志行列式不包含这整个实际循环表示；r小支及全体原p仍未排除。
+
 此前完整页面保存在[2026-12-08-open-before-integral_normal_bases.md](notes/2026-12-08-open-before-integral_normal_bases.md)；未付量词均保留。
 
 **R2119-integral-normal-bases-of-the-two-actual-marked-orbits-and-all-pole-tests**（已证明）：[完整证明](results/R2119-integral-normal-bases-of-the-two-actual-marked-orbits-and-all-pole-tests.md)。四原CM序列p≡1 mod6。每个ℓ≥5、n=ℓ^a∥p+1、ℓ∤a_p，原CM n色和S_i(A)生成Md(D_n)/tors的完整Zℓ正规基；ℓ≠r时真F同样，实际换基f∈Zℓ[C_n]为单位，f(1)=r且f(σ)=f(σ⁻¹)。关键是原G在H自由部分ℓ-primitive、每个角色非零后Nekovář给总秩n，以及Fℓ[C_n]的唯一socle；ℓ≡5 mod6时ℓ∤a_p自动。每个真q|Z上，Md(D_n)所有点的约化阶均素于ℓ；可用全部参考和直接测试，不只一条G。令P=Q(A[p])、B0=P·Q(√−3)、Bt=B0(Md[ℓ^t])，完整同时除点域Nt满足Gal(Nt/Bt)=(O/ℓ^t)^n，该除点结论也覆盖ℓ≡1 mod6、ℓ≠d且ℓ∤a_p：两个普通CM位的惯性填满两个互补因子。已付P/H标量交域、整格饱和、分裂或惰性CM惯性与高层central−1消上同调。四个明确有限Frobenius fiber的全部返回比例为ℓ^{−t(2n,n+1,n,n)}，扣除原G已知返回后另需ℓ^{−t(2n−2,n−1,n−1,n−1)}；这是有限域测试比例，不是固定r真实分母的密度。任ℓ的实际缺层≤vℓ(a_p)+vℓ(r)，r∤p+1且无共同非二阶角色则p+1|2a_p²，只落三固定Pell方程、至X有O(logX)候选；v2(p+1)≥4给参考n≤16，≥6给真A/F共同n≤64。两种不同5 mod6素因子即覆盖任意r；仍未界所有原p或原q。
