@@ -1,6 +1,6 @@
 # log
 
-- 第59–61已登记：原CM有限jet、精确SS配对、跨两study类型的完整原Gaussian三次差分整像。
-- source-sync33公09:18:49/私09:20:26实际pull及三README pins已全文核收。
-- native第60 push重试中再断线；确认未发布后以小文本API登记，恢复先处理自有重叠；#85评论限流待补。
-- 继续原余核类无界prime support、指定CM值及真Pell几何配包；两目标未完成。
+- 第61定本c1266b42保留逐p单位算子；不受限全Gaussian总和会无条件满，已明确更正。
+- 新有限jet整格仅需有限prime和Newton池，log D_H≤(3/2)H log H+O(H)；原类无界support尚待证。
+- 第59–61合并issue回执7513012794已补交；source33两库actual pull及三README已核收。
+- 继续原CM值、两Pell同标作用及原局部单位联合像；两目标未完成。
