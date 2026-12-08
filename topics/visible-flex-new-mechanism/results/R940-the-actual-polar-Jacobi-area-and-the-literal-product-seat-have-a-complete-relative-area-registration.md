@@ -60,3 +60,27 @@ $$
 This follows by integrating the pointwise determinant square root: its ratio is between $1-\epsilon$ and $1+\epsilon$. If $\gamma=1$, only the two independent anisotropic components of the full metric remain after this registration. Equality of area alone leaves both of them free. The physical reach, focal bounds, seat, and world image are unchanged. The complete-family construction still needs one common metric at every point and time, and the ordered exponential chart assumptions must be verified for any proposed physical sphere.
 
 This is the relative version of the previously used area-generating-function construction for the actual complete pole rays, with both smooth open ends specified. The physical example and source traces are in [the complete joined sphere](R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md).
+
+
+## The original physical material disk avoids a geodesic chart
+
+The same construction works directly in any positive physical polar material chart $F(t,u)$ matching the actual open cylindrical waist. Set
+$$
+m=|F_t\times F_u|,\quad M(t,u)=\int_0^t m(v,u)\,dv,\quad B=F_t/m,\quad C=F_u-BM_u|_t .
+$$
+Then $B,C$ are the two tangent vectors at fixed $u,M$, respectively, and $|B\times C|=1$. Write $a=|B|^2$, $b=B\cdot C$. The complete physical metric in $(M,u)$ has matrix
+$$
+\begin{pmatrix}a&b\\b&(1+b^2)/a\end{pmatrix}.
+$$
+This construction uses the actual first derivatives and their area integral. It requires a positive meridional orientation and a regular polar disk rather than an ordered exponential map from the pole. For a $C^2$ coordinate map after mass inversion one needs $M$ to be $C^2$ away from the pole. Sufficient hypotheses are $m$ jointly $C^1$, with its second angular derivative continuous and locally integrable in the meridional integral. A piecewise smooth native parameter is also allowed if the two jets of the physical material chart match across the joins. The smooth Cartesian area density at a regular pole gives the regular radial inversion described above. These are regularity assumptions on the physical input.
+
+Take equal half-areas and use $M=S_u,\ \alpha=S_A$, $S=Au+h(A,u)$ as above. In a literal native cylinder with $F=C(u)+y e_y$ and $|C'|=R$, the prescribed collar simply has $h=H_e(u)$ up to an additive constant or the chosen longitude shift, and $H_e'=M_e-A_e$. The full common-metric equation on the punctured disk is equivalent to the following system with $S_{Au}>0$:
+$$
+ J^2 S_{AA}=a S_{uu}+b,\qquad
+ J^2 a S_{Au}^2=1+(a S_{uu}+b)^2 .
+$$
+Here $a,b$ are evaluated at the actual physical point $(S_u,u)$ and $J$ at the known target area $A$. For the proof, express the physical metric in intermediate coordinates $(A,u)$ by $dM=S_{Au}\,dA+S_{uu}\,du$. The mixed component is $S_{Au}(aS_{uu}+b)$. The target $dA^2/J^2+J^2d\alpha^2$ has mixed component $J^2S_{AA}S_{Au}$. Comparing these components gives the first equation. The $AA$ component gives the second equation after this substitution. The remaining component follows from equality of both determinants $S_{Au}^2$. The first equation is hyperbolic on any compact subannulus where $a,J^2>0$. No global solvability or regularity at a focal point is inferred from the differential type.
+
+A useful explicit initial function for the cylindrical native chart is $S=au+B_0(a)H_e(u)$, with $a$ here denoting cumulative rescaled target area and $B_0$ a smooth scalar staircase from zero near the pole to one on the open waist. With the notation $a_e=\langle M_e\rangle$ from above, define $H_e'=M_e-a_e$. The rank condition is $1+B_0'(a)(M_e-a_e)>0$, and both hard regions have their prescribed map. The positive interpolation above supplies a choice of transition. If the original physical and target areas differ, the radial ratio $\gamma$ must still be retained in the physical comparison. In particular this change of variables never adjusts the original target silently.
+
+The actual implementation uses native cap, annulus and product first derivatives on the previously accepted seventh physical cap. It optimizes a single periodic, compactly supported generating function and checks the determinant identity, the collar and the entire Gram. Source **09de0f0563524a71199c7563b658dea0dad28582**, blob **472c2248922ea275b9415f7bcbd170e9a7b144b4**, trigger **d418ab28acac5ff0a50ef9efa8da6e5f43a96abc**. The fixed physical parent is artifact **16206329133**.
