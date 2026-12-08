@@ -23,7 +23,7 @@ d34aa86a同原锁点Y<1.267372e−12、Y0<1.268104e−12、E<2.015137e−11、|�
 实际原三RHS反代run48018531793/art16149849698；三列是Bernstein系数，中列非中点，Newton负号。原8interiors在manifest不重解。窄领run48044857846/art16158474961保共同p、pp和外cut前三jet，节点δ=h2^−k、k20..30。全H1<1.345964e−13，接合改变<4.989245e−19；.005带Hss<.000099856860、其余七槽<1.416462e−7。material/physical轴与原宽版本同；component-norms是范，local-h1第三轴full/low/high。
 ce0f02e3 [显式完整余](notes/2026-12-08-e68bc6c3-R606-explicit-meridian-residual.md)：v_b+t(ξ*)−s，≤354余<1.783276e−15，≥355全709符号价<4.57485e−16，完整raw<1.842e−15，κ仍明付。
 **1ea348d1** [两真极帽C²接合](notes/2026-12-08-e68bc6c3-R606-polar-cauchy-matching-of-the-explicit-meridian.md)：原两cut在Wiener1.04全regular caps实际斜率差<1.728482e−14/1.185598e−14、加速度差<5.393e−12/5.209e−12。δ=2^−16两quintic把value/p/pp全接上；严格径积分H1<3.917e−17，弱增加<1.841e−17，**同两原帽完整C²场全角raw<1.861e−15**。正支撑远离负带/根，真实声学脚逐点不变。非零仍非解。
-matching已算全|ξ|≤binary64(2.171e−7)族同帽C²后raw<2.100e−15，证明待推；不能把selected ξ*旧价直接冒成全族。新增17元h1+g0共同有号原语run48053218240/job147433536261/art16165172634，全径每unit补范<9.421716e−10；其余7原片已读不重跑。
+matching已算全|ξ|≤binary64(2.171e−7)族同帽C²后raw<2.124e−15，证明待推；不能把selected ξ*旧价直接冒成全族。新增17元h1+g0共同有号原语run48053218240/job147433536261/art16165172634，全径每unit补范<9.421716e−10；其余7原片已读不重跑。
 下一验证显式场自己的真Jac：实际t真实tt<1.2e−8，先核已有异质符号盒，窄s Hss按小支持/L1/端迹计，不能把原逆隙直接乘全域sup。
 
 ## 实际复脚、metric与真phase
