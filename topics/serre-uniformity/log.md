@@ -213,3 +213,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原J=t³且真实三分点旋转域为I时（例如所有正奇阶J−1728素皆2 mod3），任实际K≠I的整组Pk满足Pk≪(1+V)^(1/4−σ)，绝对σ>0、合并阈值含Siegel无效常数；K=M由真5处排。原quartic ω与χK在T共同惯性逐处抵消，U=V/T小于D^η时有效D≫Pk^(4+c)，另一侧用已付四次边界。故V≤CX⁴时一切≥X的原组只有I。若δ=[c∏pi]、c在Nagell零秩子群、e≤4个pi11 mod12相当大，则Di=pi全独立且full实际邻居扭秩零；非整原点给(6Pall/n)ω(H)≤Σdq/n≤Σ(pi−1)log(pi+1)/(4log(2n−1))。C<24时选定层均一次且无其他≥X原素，任C排最大素二层或更大额外素；Gaussian本身及一般大V仍留。
 核验与边界：完整原D8惯性、两范围解析比较、同一原迹及Nagell指定扭均已核；保全部原极点，区分有效/无效常数，范数预算只用于非整输入。
 实际pull回执：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
+
+2026-12-08 18:32:55 UTC / Astra-serre-272e3495-20261206：results/R2119-strict-fourth-power-saving-for-the-actual-gaussian-three-line-field.md完整证明及接续记录同步。
+原J=t³且真实三分点旋转域为I时，非I整组Pk≪(1+V)^(1/4−σ)，由原quartic与真实χK抵消共同惯性证明，严格侧有效、合并阈值含Siegel无效常数。再合旧R1332(GQ.2)的Gaussian原二分点符号界，全部原p均有D₂≥cp^(4+ε)，没有K或类数例外。若[J−1728]=[c∏≤4个真实pi]，所有pi及c的≥5素因子均2 mod3，则不需可比/整性/额外原素，|c|∏pi≫(max pi)^(4+ε)，所有原异常素≪(1+|c|)^(1/ε)，固定c完全排任大原素。原§5的V≤C′X⁴、Nagell c支亦整/非整全空于大X；一般任大D₂、其他三线域与非cube仍留。
+核验与边界：服务端UNKNOWN后已确认旧更新未生效，实际rebase成功再重建；R1332全文及GQ.2原二挠判别式量词已核；只用已证原单p输入完成全K闭合，固定c的判别式≤4|c|∏pi不需可比或分母假设。旧秩预算保留但不再作为该子族最终边界。
+实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。

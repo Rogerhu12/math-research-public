@@ -37,7 +37,7 @@ where $c,\eta>0$ and the implicit constant in the second bound are effective. Bo
 In particular, for fixed $C>0$ and all sufficiently large $X$, if $V\le C X^4$, every group of size $P_K\ge X$ has the single field $I$, regardless of how many fields were initially possible. At such a size there cannot be a constituent prime $p=1\bmod4$, since the field $I$, ramified at two with defining radicand $-1$, requires $p=3\bmod4$ by [R2097 §1](../results/R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md). The lower bound on $X$ here inherits the ineffectivity in (2).
 
 For an application to the marked characters, suppose
-$[J-1728]=[\pm p_1\cdots p_e]$ with $1\le e\le4$ distinct actual primes $p_i\equiv11\bmod12$ in $[X,CX]$. There is no assumption of another larger original prime, of a rational rank bound, of nonintegrality, or of the class numbers of their fields. For sufficiently large $X$, all these fields are $I$. In particular the actual real characters of their signed Mordell neighbors are the independent classes $[p_i]$. There is no directed mutual-ramification triangle or four-term character collision among them. Section 5 proves that the full signed twist has rank zero and bounds the product of all remaining original layers times the number of true poles. More generally the same conclusion about the sole large field holds when all primes of $V$ are $2\bmod3$ and $V\le CX^4$, without requiring them to be coefficient primes.
+$[J-1728]=[\pm p_1\cdots p_e]$ with $1\le e\le4$ distinct actual primes $p_i\equiv11\bmod12$ in $[X,CX]$. There is no assumption of another larger original prime, of a rational rank bound, of nonintegrality, or of the class numbers of their fields. For sufficiently large $X$, all these fields are $I$. In particular the actual real characters of their signed Mordell neighbors are the independent classes $[p_i]$. There is no directed mutual-ramification triangle or four-term character collision among them. Section 5 proves the full signed twist has rank zero and bounds all remaining layers. Section 6 then combines the earlier Gaussian theorem to exclude the entire stated large-prime family, also for integral inputs and without comparability in the fixed-support version. More generally the same conclusion about the sole large field holds when all primes of $V$ are $2\bmod3$ and $V\le CX^4$, without requiring them to be coefficient primes.
 
 ## 1. The original projective quartic and the Gaussian-base condition
 
@@ -251,6 +251,49 @@ In particular, when $C<24$, none of the specified coefficients can lift to its s
 
 For $H>1$ the regular-representation theorem applied after omitting the maximum yields a rational representation of rank at least $2^{e-1}$ on $B_{-1728\Delta}$ over the compositum of the other $e-1$ real quadratic fields. If a larger actual coefficient exists, or if the maximum selected prime attains depth at least two, all $e$ characters would occur, including the impossible zero-rank twist above. This agrees with the sharper numerical exclusion in (12). For $H=1$ the identification of all fields, independence, and the zero-rank conclusion for the rational $Y_S$ still hold, whereas (11),(12) use an actual pole. The Gaussian quotient itself is not bounded by (2); the statement restricts the actual field, torsion twist and remaining depth product in (10), without assuming that a general Mordell rank is bounded.
 
+
+
+
+## 6. Completing the four-prime-support application with the earlier Gaussian theorem
+
+Put $D_2=|\operatorname{disc}\mathbf Q(\sqrt{J-1728})|$, with $D_2=1$ for a trivial squareclass. There are absolute constants $\epsilon_0,c_*>0$ such that, whenever the original rational cube has $k_3=I$, **every** actual exceptional prime $p>37$, including those with $K_p=I$, satisfies
+$
+                         D_2\ge c_*p^{4+\epsilon_0}.                 \tag{13}
+$
+The constant here inherits a Siegel ineffectivity. No integrality, common quotient field or class-number assumption is added. This statement is about the original prime level; it does not substitute a conjectured comparison at $p^h$ for a proved prime-level comparison.
+
+Indeed every prime of $V$ divides $D_2$, since its valuation on $J-1728$ is odd. If $K_p\ne I$, (2) gives
+$p\ll(1+D_2)^{1/4-\sigma}$. If $K_p=I$, the rational cube has
+$
+ U_0=\prod_{q\ge5,\ v_q(J)>0,\ 3\nmid v_q(J)}q=1.
+$
+The previously proved [R1332, (GQ.2), §§3–4](R1332-original-Gaussian-cubic-difference-removal-and-variable-sign-witness.md) therefore gives
+$D_2\gg p^{4+\eta_0}$ for an absolute $\eta_0>0$. Its quadratic field is exactly the actual two-division sign field $\mathbf Q(\sqrt{J-1728})$, not the Gaussian Cartan quotient. That theorem also proves it is nontrivial on this branch. Choose a positive $\epsilon_0$ no larger than both strict exponent savings and decrease $c_*$ to absorb the bounded range. This proves (13).
+
+For clarity, the registered Gaussian input uses the same original $E$. Its conclusion $E[p]\simeq A_t[p]$ compares it with a rational quartic twist of $y^2=x^3-x$. The actual $S_3$ two-division field has cubic conductor dividing two over its quadratic sign field. A genuine three-cycle prime has an odd good-fibre trace on $E$, whereas every such $A_t$ has an even trace because it has a rational point of order two. Thus the difference is nonzero and has absolute value at most $4\sqrt q$. The two-dimensional Artin comparison in R1332 gives a prime $q\ll D_2^{1/2-\eta_1}$ using its stated subconvex estimates. This is the precise already proved input to (13); neither a free choice of Mordell twist nor a uniform rank theorem enters.
+
+Here is a stronger closed consequence than the comparable-prime application of §5. Fix a nonzero signed squarefree integer $c$ all of whose prime factors at least five are $2\bmod3$; factors two and three are allowed. Suppose
+$
+ [J-1728]=[c\,p_1\cdots p_e],\qquad 1\le e\le4,                       \tag{14}
+$
+where the $p_i>37$ are distinct **actual exceptional primes** of this one curve and are all $2\bmod3$. Their sizes may be arbitrarily different, and their quotient fields are unrestricted. Then all exceptional primes of this curve are bounded by a constant depending only on $c$. More quantitatively, with absolute constants and the same $\epsilon_0$ after weakening it if necessary,
+$
+ |c|\prod_{i=1}^e p_i\gg \left(\max_i p_i\right)^{4+\epsilon_0},
+ \qquad
+ \text{every actual }p\ll (1+|c|)^{1/\epsilon_0}.                     \tag{15}
+$
+Consequently for fixed $c$ no examples in (14) exist once even the largest selected original prime is sufficiently large. This includes both integral and nonintegral $J$ and requires no extra coefficient prime or bound on any class group.
+
+To prove this, every $q\mid V$ must occur in the squareclass support in (14). Each such $q\ge5$ is $2\bmod3$, so §1 gives $k_3=I$ automatically under the original hypotheses. Let $Q=\max_i p_i$. The fundamental-discriminant formula, including the possible factor at two, gives
+$
+ D_2\le4|c|\prod_i p_i\le4|c|Q^4.
+$
+Apply (13) first to the actual prime $Q$. This gives the first inequality in (15) and $Q\ll |c|^{1/\epsilon_0}$. Hence
+$D_2\ll |c|^{1+4/\epsilon_0}$. Applying (13) again to any other actual exceptional prime yields its second inequality. Cancellations between the squareclass of $c$ and the product in (14) only decrease $D_2$, so they introduce no exception. The case with no selected prime and fixed such $c$ follows directly from $D_2\le4|c|$.
+
+In particular the fixed-$c$ Nagell-support cases of §5 are completely excluded at large original primes, rather than merely losing an extra prime or a second layer. The more general §5 assumptions $V\le C'X^4$ also close completely: its proof shows that every true pole has even order, so the odd part of $D_2$ above three is exactly $V$ and $D_2\le24V$. Equation (13) contradicts any selected $p_i\ge X$ for sufficiently large $X$. This last observation retains variable $c$ whenever that explicit $V$ bound holds.
+
+These are complete exclusions for the stated original support conditions. General rational cubes with increasing $D_2$, non-Gaussian three-line fields, arbitrary noncube invariants, and the full absolute Serre-uniformity question remain outside this conclusion.
 
 
 ## 同一原对象的依赖核对
