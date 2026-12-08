@@ -42,7 +42,7 @@ R1425 certifies an exact closed polarized pair F±=S±bA on one g*=I(S)+b²I(A),
 
 R1428 now excludes an exact fixed-g strong-C² immersion path between this pair, even with arbitrary endpoint rigid motions. The same material positive-K shoulder has opposite definite shape signs; the pole has equal signs. Root independently ran the full112bit6×140 transfer/sign budget. Endpoint geometry remains valid, but this input is no longer a path candidate. The general identity (II++II−)/2=λII_S shows that at common endpoint K>0 the signs agree iff the mother K_S>0. No mereC0/1ppm metric impossibility is asserted.
 
-All even6/12, seven500-control phases/33-phase audit, two501×14 fits, signed10-level/80-scan and arc-clock failures are complete and retained; compact full receipt cb7da7ec974241cceb37e14248b103beb6eea4bf and pure sources await main insertion. Nothing is cancelled or replaced. SP now searches genuinely different k2 whole mothers with positive-K endpoint signatures first, then full Gram, material displacement and tube. The distinct native7ray/10guard responsibility continues unchanged.
+All original even6/12, seven500-control phases/33-phase audit, two501×14 fits, signed10-level and arc/linear failures are complete, with eight pure cold sources and the full receipt now on main in notes/2026-12-08-polarized-pair-complete-movie-failures.md. Nothing is cancelled or replaced. SP now searches genuinely different k2 whole mothers with positive-K endpoint signatures first, then full Gram, material displacement and tube. The distinct native7ray/10guard responsibility continues unchanged.
 
 ## Complete budgets and remaining original responsibilities
 
