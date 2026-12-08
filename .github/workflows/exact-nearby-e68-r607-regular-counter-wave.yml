@@ -1,0 +1,144 @@
+name: Enclose both differentiated waves at the explicit rotation lock
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-regular-counter-wave.yml']
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  NOTES: topics/visible-flex-exact-nearby/notes
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48057339051
+          artifact-ids: '16166151488'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/quintics
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/collars
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/trial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48025282499
+          name: c2-physical-source-prices-48025282499
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/target
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48025282499
+          pattern: source-response-interiors-*-48025282499
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/interiors
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/negative-data/frozen
+      - run: |
+          set -euo pipefail
+          data="$RUNNER_TEMP/negative-data"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r607_bivariate_jet_envelope.py" "$data"
+          meta=$(find "$data/frozen" -type f -name meta.json -print -quit)
+          node "$NOTES/2026-12-08-e68bc6c3-R617-explicit-wave-clock.mjs" "$meta" "$data/r607-wave-clock.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r607-wave-rectangle-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 2
+          path: |
+            ${{ runner.temp }}/negative-data/actual-r607-bivariate-jets.npz
+            ${{ runner.temp }}/negative-data/r607-wave-clock.json
+  differentiate:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r607-wave-rectangle-${{ github.run_id }}
+          path: ${{ runner.temp }}/price
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/price/frozen
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r607_counter_regular_wave.py" "$RUNNER_TEMP/price" 16 "${{ matrix.part }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: counter-wave-${{ matrix.part }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 2
+          path: |
+            ${{ runner.temp }}/price/r607-counter-regular-*.json
+            ${{ runner.temp }}/price/r607-integrated-wave-*.npz
