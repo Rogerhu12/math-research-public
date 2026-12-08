@@ -2,9 +2,11 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import * as A from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+import './2026-12-08-e68bc6c3-R607-wide-joint-feet.mjs';
 const inputs={
   "2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs": "7f6bc48900087f2fd2fe174210849a15fe3d9ab9",
   "2026-12-07-e68bc6c3-R556-full-return-kam.mjs": "a53a9b4d78c7b637e015696ff7454a7f4a3c6fa4",
+  "2026-12-07-e68bc6c3-R549-projected-rotation-drift.mjs": "e600ac5f41341129bd53d09697d6ecb44c646914",
   "2026-12-07-e68bc6c3-R592-forty-seven-complex-variation.py": "eb89e634b6f4ae3f44ceb20270dbd8587be26bf9",
   "2026-12-08-e68bc6c3-R607-wide-joint-feet.mjs": "3c3d948cbaa50949623c1b79f54e9f7810db4798",
   "2026-12-08-e68bc6c3-R607-wide-joint-feet-receipt.json": "c1ffed15ef96dbcf359043063f85b1acd91c4c42",
@@ -59,8 +61,8 @@ export function phaseBodyNeighborhood(A){
  const Wratio=div(wl,dw),Cratio=div(cl,dc),Qratio=M(sqrt(add(U,div(DW,wl))),wrel,Cratio),
  cr=M(rr,Qratio),cmadd=div(DM,dc),xadd=div(DS,dc);
  const pr=I("1.003"),sw=sqrt(iwn),wInv=mul(wi,wrel),cmax=div(add(MM,mul(z,mul(sqrt(W),wi))),cl),xmax=div(S,cl),pmax=p;
- const bpadd=P(M(ur,cmadd,sw,wInv),M(du,cmax,sw,wInv),M(rr,z,dp,iwn,sq(wInv)));
- const baadd=P(M(ur,xadd,sw,wInv),M(du,xmax,sw,wInv),M(rr,z,cmadd,pmax,iwn,sq(wInv)),M(rr,z,add(mul(cr,cmax),cmadd),dp,iwn,sq(wInv)));
+ const bpadd=P(M(ur,cmadd,sw,wInv),M(du,cr,cmax,sw,wInv),M(rr,z,dp,iwn,sq(wInv)));
+ const baadd=P(M(ur,xadd,sw,wInv),M(du,Cratio,xmax,sw,wInv),M(rr,z,cmadd,pmax,iwn,sq(wInv)),M(rr,z,add(mul(cr,cmax),cmadd),dp,iwn,sq(wInv)));
  const gradadd=M(P(mul(cmadd,pmax),mul(add(mul(cr,cmax),cmadd),dp),I("2e-6")),sw,wInv);
  const confadd=mul(I(2),P(M(rr,z,e,iwn),M(cmadd,wm,wrel,sw)));
  const coeffRatios={bz:M(rr,Wratio),bp1:M(cr,sqrt(Wratio),wrel),bp2:M(rr,Wratio,sq(wrel)),ba1:M(Cratio,sqrt(Wratio),wrel),ba2:M(rr,cr,Wratio,sq(wrel)),grad:M(cr,sqrt(Wratio),wrel),conf1:M(rr,Wratio),conf2:M(cr,wrel,sqrt(Wratio))};
@@ -100,7 +102,16 @@ export function completeControlBody(A,neighborhood){
 export function actualPhysicalGates(A){
  const{I,U,add,sub,mul,div,sq,sqrt,exp,toFloat}=A;
  const g=div(I(7),I(2048)),dx=I("3.104e-8"),da=I("1e-13");
+ const M=(...v)=>v.reduce(mul,U),P=(...v)=>v.reduce(add,A.Z),c=I(".4"),w=I(".52"),ss=I("16.2"),mm=I("6.1"),pp=I("18.3");
+ const ht=P(
+  mul(I(400),add(div(I(".4"),c),div(pp,w))),
+  mul(ss,P(div(I(".004"),c),div(M(I(".4"),I(115)),sq(c)),div(I(30),w),div(M(pp,I(1400)),sq(w)))),
+  div(M(I(30),sq(mm)),mul(w,c)),div(M(pp,I(2),mm,I(30)),mul(w,c)),
+  M(pp,sq(mm),P(div(I(1400),M(sq(w),c)),div(I(115),M(w,sq(c))))),
+  div(M(I(30),I(".004")),c),div(M(pp,I(23)),c),div(M(pp,I(".004"),I(115)),sq(c)));
+ const align=add(mul(ht,I("2.069e-13")),mul(I(36),I("6.47e-9")));
  const v={
+ rootHPrime:ht,rootAlignment:align,
  gamma:add(mul(I("1.2351"),da),mul(sq(g),dx)),
  gammaPrime:add(mul(I("24.2"),da),mul(g,dx)),
  gammaSecondNorm:add(mul(I("2501"),da),div(dx,sq(I("1.5814")))),
@@ -111,7 +122,7 @@ export function actualPhysicalGates(A){
  psi:mul(I("1.671"),div(exp(I(".0000635")),mul(sub(U,I(".000025")),sub(U,I(".005903"))))),
  commonImage:mul(I(".00049"),sub(U,I(".005903")))
  };
- for(const[k,t]of Object.entries({gamma:"4.87e-13",gammaPrime:"1.2e-10",gammaSecondNorm:"1.27e-8",hSeven:"1e-6",hSS:".00015",zRatio:"1.001",zInverseRatio:"1.001",psi:"1.682"}))if(v[k][1]>=I(t)[0])throw Error(k);
+ for(const[k,t]of Object.entries({gamma:"4.87e-13",gammaPrime:"1.2e-10",gammaSecondNorm:"1.27e-8",hSeven:"1e-6",hSS:".00015",zRatio:"1.001",zInverseRatio:"1.001",rootHPrime:"40000000",rootAlignment:".00001",psi:"1.682"}))if(v[k][1]>=I(t)[0])throw Error(k);
  if(v.commonImage[0]<=I(".000487")[1])throw Error("common inverse strip");
  return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,{decimal:toFloat(x),q160:x.map(String)}]));
 }
