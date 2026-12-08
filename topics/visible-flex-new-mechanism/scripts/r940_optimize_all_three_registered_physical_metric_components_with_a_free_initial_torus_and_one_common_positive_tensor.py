@@ -105,18 +105,31 @@ def main():
     st=prior.timeold.states(fam,ct,cc,cap,clock,(57,65),(133,143),z)
     lam=1.;trust=.0028;old=C.copy();events=[];initial=core.dynamic(st,C,T,z,lam)
     print('whole true Gram field initial',len(T),len(st),initial,flush=True)
-    for step in range(5):
-        cur,g,c,A=core.dynamic(st,C,T,z,lam,True);J,L=full_matrices(st,C,T,z)
-        Q=np.zeros((len(g),len(g)));Q[:-1,:-1]=full_normal(J,L,clock,T);Q[-1,-1]=.2
-        del J
-        qp=core.solve_qp(Q,g,c,A,trust,cur['excess'])
+    for step in range(7):
+        cur,g,c,A=core.dynamic(st,C,T,z,lam,True);repair=cur['excess']>2.e-8
+        if repair:
+            Q=np.eye(len(g))
+        else:
+            J,L=full_matrices(st,C,T,z)
+            Q=np.zeros((len(g),len(g)));Q[:-1,:-1]=full_normal(J,L,clock,T);Q[-1,-1]=.2
+            del J
+        if repair:
+            # Phase I changes the geometry first. Every accepted trial must reduce the measured largest violation.
+            direction_gradient=np.zeros_like(g);Quse=.025*Q
+        else:
+            direction_gradient=g;Quse=Q
+        qp=core.solve_qp(Quse,direction_gradient,c,A,trust,cur['excess'])
         if qp.x is None or qp.info.status_val not in (1,2,7):
             trust*=.5;continue
         dc=qp.x[:-2].reshape(C.shape);dl=qp.x[-2];moved=False
         for alpha in (1.,.5,.25,.125,.0625):
             try:trial=core.dynamic(st,C+alpha*dc,T,z,lam+alpha*dl)
             except (ArithmeticError,ValueError,np.linalg.LinAlgError):continue
-            if prior.score(trial)<prior.score(cur)-1e-7 and min(trial['macro'])>.30:
+            if repair:
+                acceptable=trial['excess']<max(2e-8,cur['excess']-max(1e-8,1e-4*cur['excess']))
+            else:
+                acceptable=trial['excess']<=2e-8 and trial['loss']<cur['loss']-1e-7
+            if acceptable and min(trial['macro'])>.30:
                 C+=alpha*dc;lam+=alpha*dl;events.append([step,alpha,trial,qp.info.status]);moved=True
                 print('accepted physical full-tensor direction',events[-1],flush=True);break
         trust=min(.0035,trust*1.13) if moved else trust*.5
