@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1434（真实Hamilton首层周期的单位傅里叶支撑在惯素中依密度趋无穷）**。对固定任意阈值 d，在惯素中相对密度一的集合上，f3、f1 与 f1−f5+f3 各真实首层完整表均有多于 d 个物理 p-unit 傅里叶系数，并有阶不除任给固定数的单位角色。证明用同一表示的真实旋转单位差、固定增水平 Brandt 计数、私有素理想上的独立 Kummer 条件和有限值表的可逆递推；f3 的系数已付清整个 old 字符，是真 primitive 中央周期。第三个向量的整个 principal 级数恒零，故此结论明确不能替代原零角首导的无穷非零。[完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)。
+
 - **R1433（Hamilton真奇邻的完整单一秩一矩与两条严格中央导数证书）**。原2/3/5全部旧谱经全球ω及δ后恰只剩Ω*=η60；严格证E5、E18000解析秩一，并与R1427原primitive商比较，证明所有充分大好惯素的完整未投影奇矩非零。正密度norm2p有理邻步给原偶矩的精确两支Busemann/Möbius核；原核的无穷非零仍未证。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
 
 - **R1432（原秩二首导的Hamilton模型、完整signed单位比较与四个整CM轴）**。对同一E225以E400为严格秩零参考构造π300在B_{2,∞}的真转移，完整付出2/3/5角色及3处uniformizer标记。两有理normalizer把Hermitian周期还原同一signed平方；与同一局部Rubin生成元比较，证明新旧完整级数在Λ[1/p]中只差单位，原首导非零等价。Hurwitz24给四个独立原向量及四个独立角测试，完整16矩只有原对角A与非对角B两通道；A在无穷p非零仍未证明。[完整证明](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)。

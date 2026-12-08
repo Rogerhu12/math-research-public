@@ -39,3 +39,9 @@ R1433完整奇邻非零证明、六期真实旧表、双模型共同ray和E50000
 实际同步：2026-12-08 19:10:01 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **39c2ee1af168974ce254b6fdcad64ec8bf002206**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 19:10:04 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **991b89c7b20d397360203d5a97217e204bdd922d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1434：真实Hamilton首层周期的单位傅里叶支撑在惯素中依密度趋无穷
+
+对固定任意阈值 d，在惯素中相对密度一的集合上，f3、f1 与 f1−f5+f3 各真实首层完整表均有多于 d 个物理 p-unit 傅里叶系数，并有阶不除任给固定数的单位角色。证明用同一表示的真实旋转单位差、固定增水平 Brandt 计数、私有素理想上的独立 Kummer 条件和有限值表的可逆递推；f3 的系数已付清整个 old 字符，是真 primitive 中央周期。第三个向量的整个 principal 级数恒零，故此结论明确不能替代原零角首导的无穷非零。[完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)。
+
+实际同步：2026-12-08 19:13:18 UTC，Actions run 48139390619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2f64f21cf1116885c2297dd7958515cbb02df2dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
