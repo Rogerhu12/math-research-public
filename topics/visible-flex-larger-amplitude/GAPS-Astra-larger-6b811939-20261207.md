@@ -24,7 +24,7 @@ R1415–1420的整边界高度/两jet、Gauss支持与面积势、精确度量�
 
 所有旧全17/33相、高500控、两个501×14中相、10档真有号标延续及独立arc/linear完整失败预算已随八份纯冷源和全收据完整入main，见notes/2026-12-08-polarized-pair-complete-movie-failures.md。后继为不同k2整母体，先核每个正K区域的端态定号，再求全g/全时/真实法管；通过必要签名门也不等于已有路径。
 
-原native初母体7ray/10guard恢复48039912780另行继续；其真实父、I₀、D₀、原7振幅/10步/80扫描和条件17相责任不被新端态替换。
+原native7ray/10guard恢复48039912780已12:32:59自然完整返回，六冷段/七振幅/十步上限八十扫描和静态资格后的17相/7重图/图距/两FD均全跑；原始Gram.137694、重图.115184失败，详见[notes/2026-12-08-native-guarded-mother-complete-return.md](notes/2026-12-08-native-guarded-mother-complete-return.md)。原父及I₀/D₀与新k2不同，不转移系数或证书。
 
 ## 3. 沿同一条电影证整个空间和时间的法管
 
