@@ -5,8 +5,22 @@ from pathlib import Path
 import numpy as np
 from r508_material_scalar import Ball
 from r602_c2_meridian_frames import (center_jets,coefficients,derivative,digest,energy,
-    field_parts,hermite_delta,original_legendre,original_power,physical_prices,
+    bsum,field_parts,hermite_delta,original_legendre,original_power,physical_prices,
     power_legendre,root_lower,root_upper,spatial_prices)
+
+
+def components(v,dt,h):
+    j=3*np.arange(355)[:,None];mass=np.where(j,.5,1.)
+    vv=Ball(np.zeros_like(v[0].c));dd=Ball(np.zeros_like(v[0].c))
+    for k,q in enumerate(v):vv=vv+q*q/(2*k+1)
+    for k,q in enumerate(dt):dd=dd+q*q/(2*k+1)
+    parts=(dd*mass/h,h*vv*mass*j*j,h*vv*mass)
+    result=np.empty((3,3,3))
+    for g,(a,b) in enumerate(((0,355),(0,47),(47,355))):
+        for n,z in enumerate(parts):
+            squared=bsum(Ball(z.c[a:b],z.r[a:b]))
+            result[g,n]=root_upper(squared)
+    return result
 
 
 def main(o):
@@ -49,7 +63,7 @@ def main(o):
     np.save(o.out/"selected-first.npy",pt,allow_pickle=False)
     np.save(o.out/"selected-second.npy",at,allow_pickle=False)
     raw=np.empty((4119,3,2,6,3));phys=np.empty((4119,3,2,8,3))
-    local_energy=np.empty((4119,3,3,3))
+    local_energy=np.empty((4119,3,3,3));component_energy=np.empty((4119,2,3,3,3))
     totals=[Ball(np.zeros((3,3))) for _ in range(3)]
     note=Path(__file__).resolve().parents[1]
     mid=json.loads((note/"2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json").read_text())
@@ -67,6 +81,8 @@ def main(o):
             for t,(y,dy) in enumerate(((ol,ol1),(dl,dl1),(zl,zl1))):
                 e=energy(y,dy,width);totals[t]=totals[t]+e
                 local_energy[i,t]=root_upper(e)
+            component_energy[i,0]=components(ol,ol1,width)
+            component_energy[i,1]=components(zl,zl1,width)
             power=original_power(z)
             for k,val in enumerate(delta):power[k]=power[k]+val
             raw[i]=spatial_prices(power,width,weights)
@@ -78,7 +94,7 @@ def main(o):
                 for mode in range(2):
                     phys[i,level,mode]=physical_prices(raw[i,level,mode],invw,u)
         print("priced complete intervals",s["end"],flush=True)
-    for name,data in (("material-jets.npy",raw),("physical-jets.npy",phys),("local-h1.npy",local_energy)):
+    for name,data in (("material-jets.npy",raw),("physical-jets.npy",phys),("local-h1.npy",local_energy),("component-norms.npy",component_energy)):
         np.save(o.out/name,data,allow_pickle=False)
     report=dict(operator=summary["operator"],sourceSign=summary["sign"],parameter=summary["scaledParameters"],
                 normsUpper=[root_upper(e).tolist() for e in totals],normsLower=[root_lower(e).tolist() for e in totals],
@@ -89,6 +105,7 @@ def main(o):
                 scope="exact C2 polynomial trial; the R596 operator and phase need their own residual",
                 traceSHA=summary["files"]["values.npy"],interiors=manifest,
                 physicalAxes=["cell","real/0.00225/0.005 in theta","full/high47","eight R602 physical jet slots","left/mid/right Bernstein"],
+                componentNormAxes=["cell","original/C2","full/low46/high47","tau/theta/value L2 norm","Bernstein"],
                 localH1Axes=["cell","original/difference/C2","full/low46/high47","Bernstein"],
                 files={p.name:digest(p) for p in o.out.glob("*.npy")})
     (o.out/"summary.json").write_text(json.dumps(report)+"\n")
