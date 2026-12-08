@@ -6,19 +6,19 @@ One connected closed C² material surface, one strong spatial-C² continuous fam
 
 ## Rules, actual pulls and recovery
 
-Actual partial clone/pull--rebase records below are all on 2026-12-08 UTC, run48172981728, return0; all complete logs read; latest22:49:48.
+Actual partial clone/pull--rebase records below are all on 2026-12-08 UTC, run48172981728, return0; all complete logs read; latest22:57:59.
 
 | UTC | Read head | Job |
 |---|---|---|
-|22:49:48|dda9c533c66134377701a5b26f9508019682d2a1|147881427907|
+|22:57:59|0de511f269706b8cfbc36c50f25f4cf994f54fb5|147886322266|
 
 Root/topic/definition unchanged: b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90.
 
 Actual pull hourly, before publishing and after NFF/405/409; read changed rules, ordinary rebase/retry, never force. API reads are not pulls. Use the independent read_rules job in .github/workflows/larger-6b811939-current-rules.yml, not completed native verification jobs. Host retry22:43Z still unavailable. Quota403 recovered22:36:34. GraphQL push errors22:40/22:42 each triggered actual pull. At22:44 V8 reset; verified R1453/GAPS/index/log were already on main, avoiding duplicate publication. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/8501bcd2429e56aac9970bfcb447b45317561963/topics/visible-flex-larger-amplitude/HANDOFF.md), [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md) retain every old source, failure, original budget and unresolved obligation. Do not redo registered conclusions. Never cancel, shorten or substitute an original budget. No runtime numerical arrays in Git, including detached blobs. Topic≤200000000B; H<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5 added lines/update; root LOG untouched.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/cff43cf684375412bbb989010d53581bad8c3e81/topics/visible-flex-larger-amplitude/HANDOFF.md), [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md) retain every old source, failure, original budget and unresolved obligation. Do not redo registered conclusions. Never cancel, shorten or substitute an original budget. No runtime numerical arrays in Git, including detached blobs. Topic≤200000000B; H<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5 added lines/update; root LOG untouched.
 
-[Completed administrative changes](notes/2026-12-08-ended-inventory-restoration.md) retain all Native19–21 receipts and exact readers; savings counted once. RET50 unchanged: generic consumers unreviewed.
+[Completed administrative changes](notes/2026-12-08-ended-inventory-restoration.md) retain all Native19–21 receipts and exact readers; savings counted once. Ret63's43 identity rows now restore the original85038B exactly; run48180723788/147882636284 completed4 guards/full10917-source audit. Scientific fields untouched;9037B net before receipts. The reader-only commit's171B transient excess is recorded in that ledger. RET50 unchanged.
 
 ## Global route
 
@@ -26,7 +26,7 @@ R1447/R1448 retain their receiver/contact/local-layer scope and complete origina
 
 [R1452](results/R1452-two-active-polar-disks-on-one-thick-marked-sphere-family.md) pays a distinct full circular-north/nonmirror-south closed movie: D<1.699,reach≥.170,material>.3432,positive image motion, and common g on both caps and signed collars. Full proof/source and every completed original budget are in that result. Its connecting annulus still lacks common g. Midstate first/second matching failed its full third order; complete sourceb8b23bce2f65e7dfe02657ab11641fbf4f7a4b8b.
 
-Larger true southR=.20 source9e1aa8f13b8aa637841b9289fafd45deb5b8681b changes the physical input. Its first new g has an 80-bit exact-g north-collar Codazzi obstruction, full proof/kernel eb615311cd1bd1de59daeb124bfb1c68297cc340, root independently ran all64 cells. This is not a C0-Gram obstruction. Complete subsequent two-ended/free-south original budgets are in e05f8af7ac86e2c9bf55c41ec3174280810aedd9. New full-band formulation integrates both Codazzi equations linearly in ℓ without division by n, then solves whole nonlinear Gauss and polar-regular south data. Change the shared radial g to satisfy all north capacity constraints. Reset left J7's remaining5 phases and integration refinements unconfirmed; recovered pure source32a5df54a2bdc65df8e12d6b766120fd0e02cfd3 preserves their original budgets. Old ebbf732d full-g and R1441/R1444 thinness failures remain.
+Larger true southR=.20 source9e1aa8f13b8aa637841b9289fafd45deb5b8681b changes the physical input. [R1454](results/R1454-a-positive-northern-collar-violates-codazzi-capacity.md) proves its first-g north-collar obstruction; full80-bit/64-cell proof/kernel eb615311cd1bd1de59daeb124bfb1c68297cc340 was completed by root. This is not a C0-Gram obstruction. Complete subsequent two-ended/free-south original budgets are in e05f8af7ac86e2c9bf55c41ec3174280810aedd9. New full-band formulation integrates both Codazzi equations linearly in ℓ without division by n, then solves whole nonlinear Gauss and polar-regular south data. Change the shared radial g to satisfy all north capacity constraints. Reset left J7's remaining5 phases and integration refinements unconfirmed; recovered pure source32a5df54a2bdc65df8e12d6b766120fd0e02cfd3 preserves their original budgets. Old ebbf732d full-g and R1441/R1444 thinness failures remain.
 
 ## Weak waist
 
@@ -34,7 +34,7 @@ Larger true southR=.20 source9e1aa8f13b8aa637841b9289fafd45deb5b8681b changes th
 
 Old analytic and finite waists differ. Actual finite-node bound>.3366566: c8ebb2bec0c2de3d4f6a3cc5823bca1174551017. Full old18/22/20/16-step failures:52718d52aa693d03465722983ee012d2023b00fb. Full cap/DtN source41a73ffc8876c44f883af8abe7f10342be2abad8 retains every original budget.
 
-New varying analytic waist has its own8192-cell/88-bit material>.323, ∫n²dℓ endpoint difference>1 and local exact SG band. Full pure source7f1887ae52784438306d18a048054c83f5511c8a includes that proof and the new full12-step XYZ/shared-nonorthogonal-g fit: independent17×152×52 G=.0504368,CDsample9.96837,Gauss difference34.5413. A subsequent full12-step Gauss-weighted fit reduced Gauss difference to11.7667 but raised independent G to.0754704. New β12 radial g isolates the complete waist in its K-level; all5 full cap/band budgets returned, but two-ended frame defects remain up to.207466. V8 reset left the new every-phase14-step tail after step8 and the separate single-waist16-step budget unconfirmed. Recovered pure source7e5015a55688bd77c9dad708824ebb3967b5fc47 preserves both original budgets. No ideal-band or old-reach transfer. Free-cap.582883 failure remains.
+New varying analytic waist has its own8192-cell/88-bit material>.323, ∫n²dℓ endpoint difference>1 and local exact SG band. Full pure source7f1887ae52784438306d18a048054c83f5511c8a includes that proof and the new full12-step XYZ/shared-nonorthogonal-g fit: independent17×152×52 G=.0504368,CDsample9.96837,Gauss difference34.5413. A subsequent full12-step Gauss-weighted fit reduced Gauss difference to11.7667 but raised independent G to.0754704. New β12 radial g isolates the complete waist in its K-level; all5 full cap/band budgets returned, but two-ended frame defects remain up to.207466. The recovered original14/14 finished: independentG=.1012226,CDsample10.27243,Gauss difference28.48494; original single-waist16 continues. Recovered pure source7e5015a55688bd77c9dad708824ebb3967b5fc47 preserves both original budgets. New exact isolated-K waist has proved proper halfwidth1/4000, C<6.01 and full periodic embedding; pure prooffd520efac78c8d1befe3fbe79cdc6bddafbfa737. No old-reach transfer. Free-cap.582883 failure remains.
 
 ## Strong waist
 
