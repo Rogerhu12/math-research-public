@@ -9,8 +9,14 @@ from canonical_joint_normal import report
 
 class IntrinsicTrial(NonlinearFamily):
     def __init__(self,path):
+        released_member='common-period-and-area-released-time-local-shape-direction.npz'
+        if (path/released_member).exists():
+            self.field_member=released_member
         super().__init__(path)
         c=np.load(path/'complete-positive-chart-of-the-curvature-controlled-harmonic-torus-target.npz')
+        self.original_H=c['H'].copy()
+        self.original_area=float(c['area'])
+        self.field_normalizer=float(c['normalizer'])
         self.intrinsic=TargetChart(c['density_frequencies'],c['density_coefficients'],
                                    np.linalg.inv(c['H']),float(c['area']),float(c['normalizer']))
         z=self.registered
@@ -31,6 +37,11 @@ class IntrinsicTrial(NonlinearFamily):
         L=rigorous_lipschitz(k,c)
         if L>=1:raise ArithmeticError('new chart increment not certified')
         v,D=field(self.q,k,c)
+        inc=np.asarray(self.field.get('shared_period_area_increment',np.zeros(3)))
+        a,b=self.original_H[0]+h*inc[:2]
+        H=np.array([[a,b],[b,(1.+b*b)/a]])
+        self.intrinsic.M=np.linalg.inv(H)
+        self.intrinsic.density_scale=self.original_area*np.exp(h*inc[2])/self.field_normalizer
         target=self.intrinsic.metric(self.q+v,(np.eye(2)+D)@self.J)
         return target,dict(positive=True,previous_factors=[1-x for x in self.previous_chart],
                            exact_last_factor=[(1-L).numerator,(1-L).denominator])
