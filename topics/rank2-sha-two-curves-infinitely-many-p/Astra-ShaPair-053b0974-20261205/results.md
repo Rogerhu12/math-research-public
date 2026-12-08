@@ -249,3 +249,8 @@
 ## 第108补篇
 
 [第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。](results/R57-one-hundred-eighth-supplement-the-ordinary-study-places-in-the-complete-split-four-colour-comparison.md)
+
+
+## 第109补篇
+
+[第109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。](results/R57-one-hundred-ninth-supplement-the-order-of-the-complete-four-colour-product-on-the-original-auxiliary-primes.md)

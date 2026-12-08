@@ -1,5 +1,5 @@
 # log
 
-第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。
-两个原目标未完成；继续原完整Frobenius图与Hilbert整数和的非零。
-第107已登记issue85评论7526786750；每次pull的规则与来源见HANDOFF。
+第109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。
+两个原目标未完成；继续原完整Hilbert整数乘积与两Frobenius图。
+108已实推5f0c9c378453ac30097d015f201b6e6a7917a194；source45两库已pull且规则无变。

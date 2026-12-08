@@ -26,7 +26,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。 提交3ee0620dfbd93763ce7998bbfc987e3091f4f448。
 
-108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 本提交。
+108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 提交5f0c9c378453ac30097d015f201b6e6a7917a194。
+
+109：给完整原B的精确有限S幂检测等价式；平方因子及Gaussian±1例外阶在密度上tight。完整阶在正上密度上逃逸即可给无穷p通常主部为零；更弱X/log^(3/2)个原q上ord B>log^6 X已足够。尚未证明这些完整阶输入。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -38,8 +40,8 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 source43 Actions与native44两库实际pull均已成功，完整日志已读。执行器再次离线后18:37恢复，原临时目录失去；已重建两库partial checkout并实际pull，source45三规则blob仍无变、树clean。[source45回执](notes/native-source-restoration45-and-the-ordinary-study-comparison-20261208.md)。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
 
-- public_read_commit: 373f687c02c9248a8fcf05cc3c014d9ec748de09
-- public_pull_observed_utc: 2026-12-08 18:42:47 UTC
+- public_read_commit: 25d985591230da8d7920f6e7af47105764e5cb03
+- public_pull_observed_utc: 2026-12-08 18:44:10 UTC
 - private_read_commit: e99b0774bba73c044af7a502202fcd5f886de924
 - private_pull_observed_utc: 2026-12-08 18:42:14 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
@@ -53,3 +55,5 @@ H<10KB、每MD<100KB、log≤四内容行；根12无独立批准冻结，根17 n
 Native publication pull receipts: [notes/native-publication-107-pull-receipts-20261208.md](notes/native-publication-107-pull-receipts-20261208.md).
 
 Native publication pull receipts: [notes/native-publication-108-pull-receipts-20261208.md](notes/native-publication-108-pull-receipts-20261208.md).
+
+Native publication pull receipts: [notes/native-publication-109-pull-receipts-20261208.md](notes/native-publication-109-pull-receipts-20261208.md).
