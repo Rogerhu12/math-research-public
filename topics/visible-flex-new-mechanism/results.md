@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [双偏置的双侧滚动球与全内开体等价](results/R940-the-actual-double-offset-saddle-has-the-requested-tube-exactly-when-its-entire-inner-ball-opening-recovers-the-body.md)。[左极限把多足精确缩到原剩余足盒](results/R940-only-the-stored-exceptional-core-feet-can-obstruct-the-left-limit-tube-of-the-actual-saddle-closing.md)；[该初体整个外层已严过七个八分体](results/R940-seven-complete-regions-of-the-actual-saddle-closing-have-the-full-required-outer-normal-radius-through-the-left-endpoint-limit.md)，只余一域的2,838盒。完整初管和全时共同度量仍待证。
+
 - [固定源的精确整球正则能量与真正连续图误差](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md)
 - [三镜固定极轴，只需硬平带两个盘平均](results/R940-three-material-mirrors-recover-the-exact-two-pole-sphere-gauge-from-two-regular-flat-waist-disk-means.md)
 - [同一540930物点的三个嵌套势空间](notes/2026-12-08-one-complete-physical-sphere-and-three-harmonic-trial-spaces-isolate-the-polar-area-registration-error.md)
