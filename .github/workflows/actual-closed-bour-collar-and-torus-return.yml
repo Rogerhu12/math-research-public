@@ -25,6 +25,8 @@ jobs:
         with:
           sparse-checkout: |
             topics/visible-flex-new-mechanism/computations/r940-closed-bour-positive-collar-and-full-round-return-20261208.json
+            scripts/r940_certify_the_complete_contact_spine_of_a_positive_width_exact_Bour_band_and_its_full_torus_return_at_the_rotational_reference.py
+            scripts/r940_evaluate_both_angular_periods_and_the_actual_complete_material_torus_return_around_the_closed_Bour_contact_spine_through_six_phases.py
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -33,7 +35,11 @@ jobs:
         run: |
           set -euo pipefail
           sha=$(jq -r --arg target "${{ matrix.source }}" '.source_blobs[$target]' 'topics/visible-flex-new-mechanism/computations/r940-closed-bour-positive-collar-and-full-round-return-20261208.json')
-          gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$sha" --jq .content | base64 -d > compute.py
+          if [[ "${{ matrix.source }}" == directed ]]; then
+            cp 'scripts/r940_certify_the_complete_contact_spine_of_a_positive_width_exact_Bour_band_and_its_full_torus_return_at_the_rotational_reference.py' compute.py
+          else
+            cp 'scripts/r940_evaluate_both_angular_periods_and_the_actual_complete_material_torus_return_around_the_closed_Bour_contact_spine_through_six_phases.py' compute.py
+          fi
           test "$(git hash-object compute.py)" = "$sha"
       - name: Evaluate the complete domain
         run: |
