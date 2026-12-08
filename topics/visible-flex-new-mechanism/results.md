@@ -221,3 +221,5 @@
 
 - 旧固定径规在v=6.5严有K>219。新固定g全纬度|K|<.580638，四真物步后细层两测度L²=.355598、L⁶=.949835，890287实足通过，细层谱峰仍2.021957。[全纬曲率与整物回执](results/R940-a-single-radial-metric-with-certified-curvature-on-every-latitude-admits-four-complete-two-measure-physical-descent-steps.md)
 - [实际Q64目标在指定法半径的有向曲率违例](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)：有理s处K≈−259.44691而r⁻²≈1.10332；淘汰这份精确目标/r，保留实体与材料逆证。
+
+- [归一双面积泛函的真物理高频二变与单纬圈单径权的完整局部极小结论](results/R940-one-free-material-latitude-and-one-radial-target-direction-exclude-positive-local-minima-of-the-normalized-two-area-error.md)。
