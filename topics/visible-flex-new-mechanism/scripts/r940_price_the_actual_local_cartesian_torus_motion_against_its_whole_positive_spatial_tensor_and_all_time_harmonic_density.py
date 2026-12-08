@@ -1,0 +1,117 @@
+"""Evaluate the nonlinear physical family and its one global material tensor after a sparse two-cone step."""
+from pathlib import Path
+import numpy as np
+import geometry as E
+from canonical_joint_normal import material,at_coeff,B,K,moment,report
+from coupled_physical_world import CoupledPhysicalWorld
+from canonical_geometry_rays import GeometryConstraints
+from return_jets import Retract,PeriodAreaReturn,invariants
+from shared_covector import signed
+from spatial_target import frame,matrix,exact_positive
+from scaled_waves import scale_at,unit_hodge
+from strip_minimax import price
+from global_character_center import bank as harmonic_center
+
+
+class NonlinearFamily:
+    def __init__(self,path):
+        self.parent=CoupledPhysicalWorld(path,'verified_endpoint_compensation')
+        self.model=self.parent.model
+        self.field=dict(np.load(path/'actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz'))
+        self.shape=tuple(self.field['shape'])
+        self.cap=float(self.field['cap'])
+        self.original=np.load(path/'actual-whole-compact-endpoint-corrected-torus-samples.npz')
+        self.work=material((67,73),0.);self.held=material((77,89),0.)
+        self.geom=np.vstack([material((75,87),.353),material((31,37),.751)])
+        self.registered=np.vstack([self.model.sites,material((31,37),.279),material((43,53),.173)])
+        self.target_basis=E.Basis(self.registered,*self.field['target_shape'],0).b[0]
+        self.target_frame=frame(self.target_basis,self.field['frame'])
+        self.work_basis=E.Basis(self.work,*self.shape,2)
+
+    def target(self,h):
+        C=self.field['target']+h*self.field['target_increment'];positive=exact_positive(C)
+        L=self.target_frame
+        return L@matrix(self.target_basis@C)@L.swapaxes(1,2),positive
+
+    def price(self,ts,steps,out):
+        sparse=self.field
+        geometry=[];errors=[];worst=[];returns=[];moments=[];periods=[];marks=[];diameters=[]
+        for h in steps:
+            H,pos=self.target(h)
+            errors.append(np.linalg.inv(np.linalg.cholesky(H)))
+            worst.append([]);geometry.append([]);returns.append([]);marks.append([])
+            moments.append([]);periods.append([]);diameters.append([])
+        for it,t in enumerate(ts):
+            q,J=self.model.chart(t,self.registered)
+            v=[q,self.geom,self.held];endpoint=it==0 or it+1==len(ts)
+            if endpoint:v.append(self.model.chart(t,self.model.registered)[0])
+            query=np.vstack(v);splits=np.cumsum(list(map(len,v)))[:-1]
+            field=at_coeff(t,sparse['times'],sparse['xyz'])
+            raw=self.parent.jets(t,query);work=self.parent.jets(t,self.work)
+            draw=E.Basis(query,*self.shape,2).jets(field);dwork=self.work_basis.jets(field)
+            op=PeriodAreaReturn(work,np.zeros_like(work),B,1.,(67,73))
+            for j,h in enumerate(steps):
+                cap=self.cap*(1+h*float(sparse['relative_cap']))
+                if h==0.:
+                    actual=raw;error=0.
+                else:
+                    a,res,_=op.return_to_target(work+h*dwork,B,1.)
+                    actual=Retract(raw+h*draw,B,1.).apply(a);error=float(np.max(abs(res)))
+                parts=np.split(actual,splits);Y,check,harm=parts[:3]
+                T=J.swapaxes(1,2)@Y[:,1:3]
+                WT=errors[j]@T;lam=np.linalg.eigvalsh(WT@WT.swapaxes(1,2))
+                err=abs(lam-1)
+                ww=[]
+                for group in (slice(None,len(self.model.sites)),slice(len(self.model.sites),len(self.model.sites)+31*37),slice(len(self.model.sites)+31*37,None)):
+                    local=err[group];i,ih=np.unravel_index(np.argmax(local),local.shape)
+                    ww.append([float(local[i,ih]),int(i),int(ih)])
+                worst[j].append(ww)
+                geo=GeometryConstraints(check,cap/10,cap if endpoint else None,50)
+                geometry[j].append([geo.max_curvature,geo.full_sampled_chord_upper])
+                if endpoint:diameters[j].append(float(max(geo.diameter)*cap))
+                _,harmonic=invariants(harm,(77,89));hm=unit_hodge(harmonic.H)
+                periods[j].append([hm[0,0],hm[0,1],hm[1,1],float(harmonic.density.mean())])
+                moments[j].append(moment(harmonic));returns[j].append(error)
+                if endpoint:marks[j].append(parts[3][:,0])
+            if it%10==0:print('true periodic Cartesian world and registered metric',it,len(ts),flush=True)
+        base=None;records=[]
+        for j,h in enumerate(steps):
+            moment_table=np.array(moments[j]);H=np.array(periods[j]);hodge=lambda row:np.array([[row[0],row[1]],[row[1],row[2]]])
+            sc=scale_at(K,hodge(H[0]),hodge(H[-1]),0.);ep=price(K,moment_table[-1],moment_table[0],sc)
+            cap=self.cap*(1+h*float(sparse['relative_cap']));mark=np.asarray(signed(*marks[j],self.model.measures))/cap
+            # One common matrix of physical phase translations and a single positive
+            # measure witness for the entire complete bank, independent of the physical mark registration.
+            envelope,lift,center,mix,weights=harmonic_center(moment_table,hodge(H[0]),K)
+            W=np.asarray(worst[j]);G=np.asarray(geometry[j])
+            maxall=float(np.max(W[:,:,0]));amp=np.abs(abs(moment_table[-1])-abs(moment_table[0]))[self.model.idx3]
+            row=dict(step=float(h),registered_global_target_error=maxall,
+                     error_on_three_site_sets=W[:,:,0].max(axis=0),geometry=G.max(axis=0),initial_diameter=diameters[j][0],
+                     terminal_diameter=diameters[j][1],cap=cap,positive_controls=self.target(h)[1],signed=mark,
+                     harmonic_center_lower=envelope['lower'],harmonic_center_upper=envelope['upper'],
+                     explicit_positive_measure_upper=envelope['positive_mixture_upper'],endpoint_wave=ep['upper'],
+                     endpoint_three=amp,return_error=max(returns[j]),independent_hodge_area_ranges=np.ptp(H,axis=0))
+            if base is not None:
+                row['all_new_sampled_gates']=bool(maxall<base['registered_global_target_error']
+                     and np.max(G)<=1 and diameters[j][0]<=cap and min(mark)>.30
+                     and ep['upper']<=base['endpoint_wave']+2e-10
+                     and max(amp-base['endpoint_three'])<=1e-8
+                     and envelope['positive_mixture_upper']<=base['explicit_positive_measure_upper']+2e-10)
+            else:base=row
+            records.append(row)
+            np.savez_compressed(out/f'actual-complete-local-torus-world-step-{j}.npz',time=ts,worst=W,geometry=G,
+                                marks=np.asarray(marks[j]),moments=moment_table,period_area=H,shift=lift,
+                                center=center,positive_center=mix,probability_weights=weights,step=h,cap=cap)
+            print('actual corrected whole torus, shape, joint physical motion and one global tensor',row,flush=True)
+        return records
+
+
+def main():
+    p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
+    family=NonlinearFamily(p)
+    ts=np.unique(np.r_[family.original['time'],family.field['times'],(np.arange(19)+.249)/19])
+    ans=family.price(ts,(0.,1./32,.125,.375,1.),out)
+    report(out,'all-nonlinear-local-cartesian-world-steps-with-one-spatial-tensor-and-a-shared-harmonic-measure.json',
+           dict(time_count=len(ts),true_material_points=len(family.registered),true_geometry_points=len(family.geom),rows=ans))
+
+
+if __name__=='__main__':main()
