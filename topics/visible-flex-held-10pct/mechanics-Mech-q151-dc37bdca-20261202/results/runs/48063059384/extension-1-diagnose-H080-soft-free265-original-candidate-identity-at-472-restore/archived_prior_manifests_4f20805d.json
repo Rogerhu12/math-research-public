@@ -1,0 +1,8 @@
+{
+  "source_commit": "46cec86f1993b17c7c8a458979790dcf73a01aa9",
+  "retained_current_manifest": "results/runs/48063059384/extension-1-diagnose-H080-soft-free265-original-candidate-identity-at-472-restore/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 47269,
+  "tracked_directory_before_bytes": 199924480,
+  "registry_sha256": "98ae45423de201b71c2b072c90d2c160dc89cc5940ca416c32c4d9aec0d1c0a4"
+}
