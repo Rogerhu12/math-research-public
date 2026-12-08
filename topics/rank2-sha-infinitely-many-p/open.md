@@ -333,3 +333,9 @@ R1393 的有限首位读数为 $L_4-2L_2+L_0$，其中 $L_j$ 使用完整旧权�
 R1397 把 $b_n$ 的两行改写为固定椭圆曲线 $y^2=x^3+1$ 上两个代数 theta 截面的同次导数。两个局部向量保留不同的原始二进字符。固定多项式算子给出每一权的两条数列；Cartier 公式同时给出分裂与惰性处的首层递推。惰性处第 $k(p+1)$ 项的首位为 $k!(c_p d)^k u_{i,0}$（$k<p$）。秩二行的 $u_{1,0}=0$，故无穷素数问题落在其后整除深度；高度上界 $h(b_n)\le\frac12\log(n!)+O(n)$ 仍容许目前所有必要同余成立。 [R1397](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
 
 R1395 同号补篇还证明 $\deg(F\bmod p^r)\le\lfloor p^{r-1}/6\rfloor$。在指定的正密度分裂子族，首位由固定三次覆盖上一个固定扭点处的 $[z^{p^2-2}]$ 系数给出；式 (11)–(13) 消去运动的 Miller 函数，保留完整旧权和随 $p$ 变化的 Artin–Schreier 项。该系数在无穷多个素数处的非零性仍开。 [R1395 补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+
+## 原中心值的有理平方与普通对数矩（R1397–R1399）
+
+对 $D:y^2=x^3-648$，R1397 的同号补篇证明每个 $k\ge1$ 的原中心值都满足 $H_D(6k)=2r_k^2$，其中 $r_k$ 是非零有理数，且可统一取 $r_1=136080$。两条平方相同的实 Hermite 数列经 Mehler 公式给出同一二元范数 theta 级数；2 惰、3 分歧使指定范数的素理想轨道逐点恢复有限 Schwartz 函数。以六阶非零导数定标后，分子截面本身定义在 $\mathbf Q$ 上。 [R1397 完整证明与补篇](results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md)。
+
+R1398 给出 $E:y^2=x^3+1$ 上一个显式 18 度截面，同时把秩二行写成其在指定四阶扭点 $U$ 的六倍角协变导数。R1399 在指定的普通分裂素数上，把原分子导数的非零性精确化为有界测度在 $\mathbf Z_p^\times$ 上的对数矩非零。各原加性剩余类的标准化质量在对面 CM 射线类域中满足迹关系，其绝对高度对 $p$ 和层数均有一致上界。所缺的是在无穷多个不同素数处证明这个对数矩非零，或在两类素数通用的同余中证明原有理数的赋值足够小。简单零给出的是一次协变导数，通常主部所需的角度是六的倍数。 [R1398](results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md)、[R1399](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)。
