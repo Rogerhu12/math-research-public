@@ -1,26 +1,34 @@
 {
-  "entry": "nonlocal.py",
+  "entry": "area.py",
   "programs": {
-    "nonlocal.py": [
-      "scripts/r940_verify_the_doubly_critical_chord_bound_on_the_full_two_parameter_bour_spine_geometry.py",
-      "af9e689e009c0d58c80b6c795fee5c96bb6334c5"
+    "world.py": [
+      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+      "c22b34df8cacfe335de954920107c309725ff164"
     ],
-    "nonlocal.cpp": [
-      "scripts/r940_certify_all_nonlocal_pairs_of_the_continuous_bour_spine_against_its_two_material_tangent_planes.cpp",
-      "909a2905b3ff83e1167f12764fe3e1dfa3104f53"
+    "sections.py": [
+      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
+      "103cae30a951221b1ed11b45616527655d72bcf6"
     ],
-    "factor.cpp": [
-      "scripts/r940_factor_the_exact_bour_radical_as_one_positive_laurent_polynomial_and_verify_only_remaining_physical_spine_rectangles.cpp",
-      "3cb72795449e5d8e335996fb50e3618262ebfa25"
+    "free_spine.py": [
+      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
+      "16d31a17932df2737534fdad5bcd174b442d17af"
     ],
-    "core.hpp": [
-      "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
-      "f86868e5f51f6079c0934655b5700fd077976347"
+    "scalar_graph.py": [
+      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
+      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
+    ],
+    "balanced.py": [
+      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
+      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
+    ],
+    "area.py": [
+      "scripts/r940_register_the_complete_bour_return_by_two_positive_conditional_area_integrals_while_fixing_the_entire_hard_open_annulus.py",
+      "4758781c429e1736ec1f1cb64ad440fd4a2aa1cf"
     ]
   },
   "previous": [
-    16145914711,
-    "64bdd50c75a91cd1e0a05b39d25dec90ad030069baa0a280abc4d00a250be532"
+    16145530638,
+    "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
   ],
-  "subject": "All nonlocal pairs of the proved curvature-passing spine, using true integrated phase and height boxes, exact shorter-arc bounds and both true tangents. No prior curvature or movement sweep."
+  "subject": "Actual full hard-annulus-fixed area-normalizing material registration and nonlinear twist response, with true world six jets, all seven-time relative metrics and fresh marked motion."
 }
