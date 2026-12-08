@@ -183,3 +183,6 @@
 - 2026-12-08 01:03 UTC：47953468821原实返1 global physical步，两J降至.597941559548/.573870130984，全有限门过；较大步因1图反面拒。原档16120837362与13e7663e/1eb70a41说明及小回执已推，第二锥末status原源漏存明确披露。
 - 2026-12-08 01:03 UTC：新增题外host .github/workflows/actual-three-global-pressure-sphere-finite-focal-continuation.yml（22dffbdd/68234df9），只为新真实父＋三真实整球压力；小UTF8、源hash、原档hash、原门、原材映射完整。新trigger bded6132、run47959047488/J147116331849；原两父PDE/接受步零重做，每失败先存，再按全场实际有限焦审计pilot裁步。
 - 2026-12-08 01:03 UTC：45dd6647/326efc2a付真实有限硬形偏移的凸焦校正定理，未冒已接受新硬形。H保00:59实际双pull与已读三README blob，双根新写前无变化；有限Q/径度量原47951337682独立仍跑。
+
+- 2026-12-08 01:46 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：47951337682真4步累计30 joint，Gram峰.2738099163，原几何/硬g过；记录f956f8e0/b5db81c9并从新工件16124585681续。首次读回47963523611在0锥因clamp末端浮点不一致拒绝，4525eb62/85307689仅修端点序列化、原父门不降，新触e3a99da5。
+- 同轮：新增题外workflow actual-hard-offset-sphere-finite-focal-correction.yml（b9b83dd1），为真实有限硬形b加仿射软修正运行47963538205；三网47959047488继续。原双盘拟合47963022321已完成但几何未可行，转真实局部稀疏纠曲。App48退避后01:26读/01:27写恢复，双README未变，真双pull守护继续。
