@@ -146,7 +146,7 @@ jobs:
           script: |
             const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
             const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'work'),latest=path.join(work,'latest');
-            const exec=(file,args,enc)=>cp.execFileSync(file,args,enc?{encoding:'utf8'}:{stdio:'inherit'});
+            const runProcess=(file,args,enc)=>cp.execFileSync(file,args,enc?{encoding:'utf8'}:{stdio:'inherit'});
             const read=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
             let position=Number(process.env.RECOVERED_END);
             if (position) {
@@ -167,17 +167,17 @@ jobs:
             }
             for (let p=0;p<8;p++) {
               if(position>=Math.floor((p+1)*3930/8))continue;
-              exec('git',['pull','--no-stat','--rebase','origin','main']);
-              const rootHash=exec('git',['hash-object','README.md'],true).trim();
-              const topicHash=exec('git',['hash-object','topics/visible-flex-exact-nearby/README.md'],true).trim();
+              runProcess('git',['pull','--no-stat','--rebase','origin','main']);
+              const rootHash=runProcess('git',['hash-object','README.md'],true).trim();
+              const topicHash=runProcess('git',['hash-object','topics/visible-flex-exact-nearby/README.md'],true).trim();
               if(rootHash!=='b9484a599d60e395cafa7258690df32bca330fc2' ||
                  topicHash!=='7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')throw Error('rule file changed');
-              console.log(new Date().toISOString(),exec('git',['rev-parse','HEAD'],true).trim(),rootHash,topicHash,'native piece',p);
+              console.log(new Date().toISOString(),runProcess('git',['rev-parse','HEAD'],true).trim(),rootHash,topicHash,'native piece',p);
               const args=[path.join(tmp,'solver','r623_adaptive_cap_wave.py'),path.join(tmp,'bank'),
                 path.join(tmp,'cap',process.env.CAP_FILE),work,path.join(tmp,'client','upload.cjs'),
                 '--direction',process.env.CAP_DIRECTION,'--piece',String(p)];
               if(position)args.push('--resume',latest);
-              exec('python',args);
+              runProcess('python',args);
               position=read(path.join(latest,'checkpoint.json')).end;
               if(position!==Math.floor((p+1)*3930/8))throw Error('missing end of physical piece');
             }
