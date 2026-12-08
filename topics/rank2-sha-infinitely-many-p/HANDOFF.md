@@ -33,3 +33,9 @@ Hasse–Serre 序列及惯性权排除证明原超奇异 Hecke 整块全局化�
 [完整原证明](results/R1315-four-fixed-twists-and-the-four-degree-eight-cm-isogeny-norms.md) 于 74adcfd1ca60cb6930529db45cf8a12f6b8d18d8 逐字保存并回读一致。八次同源的四条 Fourier 行中，秩零单位在原两高秩和里准确抵消；高秩 ±506 的 p⁴/p⁵ 阈值未降低。
 
 实际同步：2026-12-08 04:58:47 UTC，Actions run 47990571750 / job 147221562513 实际 git pull --rebase origin main；本次已读 origin/main **2b54ae9794b3838f083b4d2d93ad795cdc98aec6**，相对 cea494f6aab9fa03ee41960666d25fa231187095 两 README diff 空。原证书 SHA256 46bbb1159cc89d96ece070e3b3564e02a081d1071467a55b9e523e50f1462630，加独立 Machin π 界，严格给 L(+253,1)∈(0.972,0.973)、L′(−253,1)∈(11.925,13.765)。原八文件备份仍保留；不再有 R1315 待恢复项。
+
+### R1366：旧惯性类型中的三个 CM 包与分离它们的 Fricke 符号
+
+固定旧惯性类型恰容许三个 CM 包，另外两包的同一立方扭曲因子均秩至多一。三处统一子的完整字符给异号 Fricke 新线，结合有限平移的正 Gram 算子可在全部旧向量上精确选回原包；没有省略原投影后借用其他包的非零。[完整证明](results/R1366-the-three-cm-packets-in-the-old-inertial-type-and-the-separating-fricke-sign.md)。
+
+实际同步：2026-12-08 05:11:45 UTC，Actions run 47992316781 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d244c759ec450d154c297d042184947953532959**；相对前次已读提交，根 README 与本课题 README diff 均为空。
