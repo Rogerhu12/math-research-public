@@ -74,13 +74,18 @@
 
 完整 manifest `topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json`：25147 B，Git `33a5d43b0812c117b3f8158a4c61559d7c9f34bf`，SHA256 `56cd849c333f553418804e01a68e0931ad2f594b8d8dd0a21f5662dc026be04c`。完整读器 `topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py`：3340 B，Git `3c37f501eca0076acd3bdb5f446685699a53d0d9`，SHA256 `8c68561c81bebec9e87a774bc9c604229652e6baa905e4197c831e1bc687f948`。
 
+
+本已结束批次的25147 B行政 manifest 现从工作树移出，完整原字节固定在 `950b3bb156754e9c6be99b67ff052e5e2ec6c3e0:topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json`；Git 与 SHA256 仍为上列身份。仅这一行政元数据文件退出工作树，全部数学稿、失败结论、完整生产源、独立参数、原索引及3340 B历史读器保留。先按下列两行恢复完整 manifest 到临时目录，再运行原 SHA-checked 读器；不改变任何科学输入或旧输出身份。
+
 读器固定 manifest 全文 SHA 和原 run 的四个路径，先核完整历史路径 Git 与元数据大小，再核整件 bytes/SHA256/Git。输出须为新文件；不拆片，不转码，不执行 solver。选择 index0至3；`original` 与 `current` 是两种全原文表示。
 
 ```bash
+git fetch --filter=blob:none --depth=1 origin 950b3bb156754e9c6be99b67ff052e5e2ec6c3e0
+git show 950b3bb156754e9c6be99b67ff052e5e2ec6c3e0:topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json > /tmp/r758-completed-manifest.json
 git fetch --filter=blob:none --depth=1 origin 20017436cc49bf9d136b0b6ce8ce3faaa614dec1
 git fetch --filter=blob:none --depth=1 origin da7bed4972575f9b424af2ea2b4245cf75c693ad
-python topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json --repo . --index 0 --variant current --output restored-r758-current.json
-python topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json --repo . --index 0 --variant original --output restored-r758-original.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py --manifest /tmp/r758-completed-manifest.json --repo . --index 0 --variant current --output restored-r758-current.json
+python topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py --manifest /tmp/r758-completed-manifest.json --repo . --index 0 --variant original --output restored-r758-original.json
 ```
 
 ## 将来完整科学重新生成
