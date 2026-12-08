@@ -36,17 +36,17 @@
 
 original正在将第59首位写成原特纤上有理primitive与SS逐项配对，非恒定/多数单项非零不当成固定点或总和非零。literature已把Pell角放进真offdiagonal Rankin–Artin变形，实际局部Bockstein仍读原四支周期；reference lift受阻不创造原周期。root在第61已给跨两study类型的完整原函数Gaussian联合三次整除；继续原有限jet余核类的无界prime support及真高度收支。多生成元的各p整分解不冒称一套全球共同preimage。
 
-第59–61已在main，09:07/09:18限流后的合并回执已成功补交#85/7513012794；第61全球单位条件改正另在issue补记。两次ref API内部错误后用Contents API安全登记小文本；没有force。native恢复后已literal rebase拉取第59；第60在两次nonFF后再断线，候选dc93dee021dc8385f171cea1984542603bccc558未在main。已确认文件历史为空后用小文本API登记第60、61；恢复时先处理该自有重叠提交。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
+第59–61已在main，09:07/09:18限流后的合并回执已成功补交#85/7513012794；第61全球单位条件改正已在#85/7513345718补记。两次ref API内部错误后用Contents API安全登记小文本；没有force。native在10:08恢复，literal pull --rebase取main；已逐项确认自有候选dc93dee021的第60证明与main同blob ed23932bd8206e89a04a3c6967e8c444cff0062f，其余均被后来交接覆盖，跳过该重复候选，保留main的第61修正及全部新元数据。没有新增成功研究p，继续求无界p上至少一个实际原读数的有限精度非零。
 
 ## 实际同步与规矩
 
-本次 native literal pull --rebase 公main 1a354a68f211116d66b149d81c109df08ea7df7c，2026-12-08 09:34:33 UTC；每次pull比较公根与题面pin，有变仅读diff立即照办。
-source-sync33：公d4f6ea71f0db957c0674553541eaf4ef6e1d1a60 @09:18:49 UTC；私a7f4c597d2472be2473717ba316d7a9c99aa545b @09:20:26 UTC（2026-12-08）；run48027963774/job147345325035成功，root逐字读全部log，两树clean，三pins无变。[完整回执](notes/source-sync33-and-the-supersingular-residue-reading-20261208.md)。下一私库actual pull最迟10:20前核收。
+本次 native literal pull --rebase 公main 2d7c060201b9e8c080bed16b6b396a6aa26ba968，2026-12-08 10:10:44 UTC；每次pull比较公根与题面pin，有变仅读diff立即照办。
+source-sync33：公d4f6ea71f0db957c0674553541eaf4ef6e1d1a60 @09:18:49 UTC；私a7f4c597d2472be2473717ba316d7a9c99aa545b @09:20:26 UTC（2026-12-08）；run48027963774/job147345325035成功，root逐字读全部log，两树clean，三pins无变。[完整回执](notes/source-sync33-and-the-supersingular-residue-reading-20261208.md)。source-sync34已请求；请求不计actual pull，继续核收两库完整成功日志，最迟10:20前更新。
 
 H<10KB，全部MD<100KB，log≤四内容行；旧H/open/GAPS已存本会notes，当前open/GAPS只列确切缺口。根12不设强制冻结/独立验收闸门；native可用时优先git。nonFF立即literal pull --rebase后重推，直至成功，不force。凭据只命令行瞬时使用。
 
-- public_read_commit: 1a354a68f211116d66b149d81c109df08ea7df7c
-- public_pull_observed_utc: 2026-12-08 09:34:33 UTC
+- public_read_commit: 2d7c060201b9e8c080bed16b6b396a6aa26ba968
+- public_pull_observed_utc: 2026-12-08 10:10:44 UTC
 - private_read_commit: a7f4c597d2472be2473717ba316d7a9c99aa545b
 - private_pull_observed_utc: 2026-12-08 09:20:26 UTC
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
