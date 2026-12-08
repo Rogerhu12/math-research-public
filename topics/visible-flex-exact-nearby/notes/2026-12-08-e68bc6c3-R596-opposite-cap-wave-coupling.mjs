@@ -3,7 +3,7 @@ import {I,add,sub,mul,div,exp,log,sqrt,toFloat} from './2026-12-06-e68bc6c3-R487
 // K and J are frequencies in Z. The drift, canonical multiplier and cap
 // trace estimates are evaluated in x=Z/3, with physical frequency 3K.
 export function oppositeCap(J) {
- if(!Number.isSafeInteger(J)||J<196608)throw Error('exterior cutoff');
+ if(!Number.isSafeInteger(J)||J<4096)throw Error('exterior cutoff');
  const a=(...v)=>v.map(I).reduce(add),m=(...v)=>v.map(I).reduce(mul);
  const d=(x,y)=>div(I(x),I(y)),r=x=>sqrt(I(x)),l=x=>log(I(x)),E=x=>exp(I(x));
  const neg=x=>sub(I(0),I(x)),dif=(x,y)=>sub(I(x),I(y)),mn=(x,y)=>I(x)[1]<I(y)[1]?I(x):I(y);
@@ -19,7 +19,7 @@ export function oppositeCap(J) {
   return a(cap,free);
  }
  function oneSide(side) {
-  let sum=m('1e13',off(1023));
+  let sum=m('1e13',off(1023,'1e12'));
   for(let k=1024;k<65536;k+=256){
    const v=k<20480?'1e12':65000;
    sum=a(sum,m(mn(off(k+255,v),v),d(pairTail(k,side),1+k)));
