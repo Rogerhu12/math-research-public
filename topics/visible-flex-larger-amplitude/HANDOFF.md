@@ -6,7 +6,7 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules, actual pull and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T16:35:54Z**, head32d151ba558e7f6211fad5682a2165bc217e999e, run48107756675/job147624056147, return0. Entire log read; immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T16:50:22Z**, head1e1b3a65e83141326e5f773b42d6b381d9777551, run48110765852/job147634853681, return0. Entire log read; immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actually pull at least hourly and before publication clusters. Read changed rules immediately even after failed pulls; API reads are not pulls. NFF/unknown writes require actual rebase, rule reads, ancestry check and ordinary replay; never force. Host remains unavailable; latest retry16:34 UTC failed. Available execution continues.
 
@@ -14,7 +14,7 @@ Actually pull at least hourly and before publication clusters. Read changed rule
 
 No runtime numerical arrays in Git, including detached blobs. Pure sources, fixed independent parameters and compact receipts only. Topic≤200000000B; HANDOFF<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5lines/update; root LOG untouched. Never cancel, shorten or replace an original budget.
 
-Native48091915744 restored five entire inventories411500B/1184rows and all original six-reader modes; all13 guards passed. Native14 original48103112816/job147608080237 hit its30-minute limit without a receipt;48107261268 failed parsing before execution. Second48107756675 remains live. New pure e96f7ff0 uses complete immutable metadata to avoid lazy size fetching; all14 restorations/16 guards/search scope remain. Three original inventories233098B/420rows remain unchanged pending a complete return and consumer audit. Preserve all science and unknown parents when retiring ended identities. Both administrative notes and the predecessor contain exact whole-byte recovery records.
+Native48091915744 restored five entire inventories411500B/1184rows and all original six-reader modes; all13 guards passed. Native14 original48103112816/job147608080237 hit its30-minute limit without a receipt;48107261268 failed parsing before execution. Second48107756675 remains live. New pure e96f7ff0 runs at48110765852 with immutable metadata; all14 restorations/16 guards/search scope remain. Three original inventories233098B/420rows remain unchanged pending a complete return and consumer audit. Preserve all science and unknown parents when retiring ended identities. Both administrative notes and the predecessor contain exact whole-byte recovery records.
 
 ## New actual chord construction
 
@@ -26,7 +26,7 @@ R1441 constructs one smooth positive sphere metric and scalar satisfying the ent
 
 R1443 gives a genuine two-characteristic reconstruction of those remaining equations on the supercritical region, with actual all-time Euclidean development. Its normalized rank-loss system crosses K=0 without division by the vanishing factor; one rational corner has Kξ=32/55. An actual R1440 sector extends through a negative-to-positive collar while preserving its physical donor on an open set. Root reviewed the algebra, existence and uniform rank estimates and independently completed all6 original finite budgets. Fixed.012×.035 numerical diagnostics do not certify the analytic width. Whole loops need affine flat-base deck compatibility and identity physical SO(3) holonomy for every time; the complete sphere and tube remain open.
 
-The next GLO input starts from the same true positive cap, makes a signed continuation around a whole polar disk and tracks physical holonomy. It is separate from R1441's excluded narrow metric. New whole-g/w0 finite fits and their full failed budgets await cold publication; no scalar-only success pays w0.
+R1443's addendum now preserves one true positive cap in a common-g signed polar disk with a complete regular closed latitude. The simply connected development pays its physical period for all time at sufficiently small width; root reproduced all5 original finite grids. Its outer closed surface remains unpaid. New whole-g/w0 fits and the diagonal two-donor bridge still require their own certificates and cold publication.
 
 ## D2: closed geometry and a missing whole common g
 
