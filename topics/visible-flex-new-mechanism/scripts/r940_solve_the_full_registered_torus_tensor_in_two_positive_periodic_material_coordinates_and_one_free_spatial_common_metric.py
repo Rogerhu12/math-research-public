@@ -67,9 +67,9 @@ class World:
         self.shape=post.PhysicalScene(chart.Current(book,base),last['time_knots'],last['controls'],last['sites'],last['widths'])
         self.ci=last['exact_chart_integer']/int(last['chart_unit'])
         self.shift=last['chart_translations']
-        from pathlib import Path
-        receipt=json.loads(next(Path('.').rglob('simultaneous-translation-invariant-shape-response-and-actual-torus-steps.json')).read_text())
-        self.sampled_D0=float(receipt['summary']['final_geometry']['D0'])
+        from scipy.spatial import ConvexHull
+        initial=last['six'][0,:,:,0,:].reshape(-1,3)
+        self.sampled_D0=float(np.max(pdist(initial[ConvexHull(initial).vertices])))
         self.identity=bool(np.max(abs(self.ci))==0 and np.max(abs(self.shift))==0)
     def six(self,h,x):
         if self.identity:
