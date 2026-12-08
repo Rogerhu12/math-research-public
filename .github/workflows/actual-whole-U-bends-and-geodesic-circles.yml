@@ -1,0 +1,51 @@
+name: True sphere with two rearranged bends
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-sliding-u-sphere-joint-true-distance-circles-and-geometric-shear-20261208.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  whole:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { task: world, folder: result }
+          - { task: flow, folder: flow_result }
+          - { task: potential, folder: path_result }
+          - { task: taylor, folder: taylor_result }
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/computations/r940-sliding-u-sphere-joint-true-distance-circles-and-geometric-shear-20261208.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore exact sources
+        run: |
+          set -euo pipefail
+          while IFS=$'\t' read -r f s; do
+            gh api "repos/${GITHUB_REPOSITORY}/git/blobs/$s" --jq .content | base64 -d > "$f"
+            test "$(git hash-object "$f")" = "$s"
+          done < <(jq -r '.source_blobs|to_entries[]|[.key,.value]|@tsv' 'topics/visible-flex-new-mechanism/computations/r940-sliding-u-sphere-joint-true-distance-circles-and-geometric-shear-20261208.json')
+      - name: Run the selected complete physical calculation
+        run: |
+          python -m pip install numpy scipy
+          python -u "${{ matrix.task }}.py"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: whole-sliding-u-sphere-${{ matrix.task }}
+          path: ${{ matrix.folder }}/
+          if-no-files-found: warn
