@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [四个真实有限焦步保存完整三十步球](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：全场Gram峰.2738099163、所有原有限门过，尚远未完成；原47951337682。
+- [三十步径规父的精确clamp序列化修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)：0新锥读回失败后修复浮点末端一致性，保持全度量/几何门。
+
 - [两个真开平领Cartesian盘的完整C²构造空间及固定坐标充要式](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md)
 - [超二次残量给整球一致坐标误与所有面积矩的有界误差](results/R940-a-certified-plane-residual-above-exponent-two-controls-everywhere-the-smooth-sphere-registration-and-all-of-its-area-moments.md)
 - [同一材料坐标中第26→27个实物的两项独立面积矩降量](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md)
