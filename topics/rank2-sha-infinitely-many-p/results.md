@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1533（普通原平均的固定CM矩阵与同一特征零整解）**。完整原G的ordinary Euler为G−(π/p)G∘[π]；真Mellin量是90/Ωp乘[〈90〉]H_p((1+p)(1+X)−1)。usual Sha∞使原Teich平均mod p阶≥5(p−1)，并有λ<p时精确阶公式。固定Néron格的Sylvester块秩式(5)和最大minor式(6)扣清全det恒零与强制CM因子；安全筛仅给普通X/log²X、惯性X/log³X。另在joint generation、系数残差独立且至少一个principal log为p单位的明确条件下，四阶固定CM差分方程的唯一零常数解整，当且仅当原Mellin量被X⁴整除；坏ordinary因此强制同一固定germ在该p全整。尚未证明额外non-Wieferich素数数量或固定解在无穷这些p非整，未将高度与稀疏筛算成矛盾。[完整证明](results/R1533-the-original-ordinary-average-in-fixed-cm-jet-matrices-and-one-fixed-integral-equation.md)。
+
 - **R1532（三组原scalar-five行的共同四次CM表示与全部超奇异混合项）**。用导子16的明确四次反圈角色，把(-648,324)、(-20000,225)、(-200,22500)放进同一固定π♯及B=(-3,-1)。旧3位用实际右Ω⁻¹相位，范数5操作的δ偶部为唯一未加j的原输出线；旧2、5及固定7轴操作均保留。两个实际非零质量平移满足完整第二变量上的超奇异中心化条件。p+1阶换标的全部r+1个混合项和低Taylor卷积由(8)–(11)精确给出，p≡11mod12内角质量系数为单位，但原未平移总质量零，平移态的其它未知混合项仍在；未据此声称原系数跨p非零。[完整证明](results/R1532-one-fixed-quartic-cm-representation-and-the-complete-supersingular-mixed-coefficient.md)。
 
 - **R1531（原完整角权的整椭圆Fourier对偶与真加法矩阵）**。在E[p^h]上Tr/p^h给完美整配对，辛Weil Fourier为整对合；原G_s(P+Q)的固定Néron参数矩阵有O(m²)行列式高度，其m=p^(2h)惯性约化亏恰4或6，由固定Kronecker函数的primitive Gauss与绝收Hecke首系数支付。有限平坦商环的整Smith因子另精确为一个0、j−1个p^h和其余单位；固定Taylor截断仅在mod p与其同格，不免费继承高Smith。原二层binom(j,2)角权的Fourier均值修正由原零质量全消，给完整p⁻¹原Robert读数与同旧标Kronecker读数的特征零恒等式；任深primitive角权同样自对偶，全部低层端点修正已计。尚需这些原角读数的无穷研究素数非零，常数秩亏或别处首系数非零不替代它。[完整证明](results/R1531-the-complete-original-angular-weight-under-integral-elliptic-fourier-transform.md)。
