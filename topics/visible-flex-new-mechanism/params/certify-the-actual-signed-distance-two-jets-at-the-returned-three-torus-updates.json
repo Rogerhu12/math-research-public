@@ -1,0 +1,19 @@
+{
+  "time": "1/2",
+  "source_records": [
+    48223380611,
+    48222779415,
+    48225271587
+  ],
+  "source_positions": "interval-middle-phase-world-chords-and-all-normal-cones.json",
+  "per_group": [
+    0,
+    1,
+    2,
+    5,
+    6
+  ],
+  "geometric_sigma_range": "(-2/25,2/25)",
+  "derivatives": "material, from the actual normalized-centered signed-distance direction",
+  "raw_coordinates": "96*p1 and 32*p2 in each patch"
+}
