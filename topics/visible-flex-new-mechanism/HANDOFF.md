@@ -29,7 +29,7 @@ q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构�
 
 ## B global：完整变弯曲腰与全闭指标
 
-[新手性柱腰与93实体](results/R940-a-chiral-cylindrical-seat-admits-an-explicit-simultaneous-quarter-phase-panel-and-a-new-physical-cap-with-winding-meridians.md)的指定刚座给可复现同时四标>.85、去标惯量差>.56v（需同一全闭径规载体和管）。实体7+42+44步，独立11781足Gram .285413、短径水平路.978431，焦1.313314、通量+.027002未过；几何与共同g仍须同物收敛。 [原双镜折返门](results/R940-the-short-axis-geodesic-of-a-large-oval-forces-horizontal-detours-and-excludes-every-mirror-axis-fold-on-the-first-inverse-polar-metric.md)与[首参考整管](results/R940-an-inverse-designed-polar-height-mode-and-both-horizontal-components-close-on-a-free-cylindrical-waist-with-a-directed-whole-tube.md)各自保留。
+[手性柱腰与159真实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)：93→147→159均为实际改形。51336新足焦1.53158→1.04325→1.03128（r=.284），独立全Gram峰.28541→.18210→.19809，RMS降至.06195。五种带质量边界谱在同一159物的独立网均降；任内部重注册的严格门需真通量/试势有向积分。仍缺同一球整管与完整共同g；真开座凹片同相双宏的几何条件独立保留。
 
 ## C exact jet extension
 

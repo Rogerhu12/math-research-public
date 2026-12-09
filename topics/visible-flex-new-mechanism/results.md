@@ -457,3 +457,5 @@
 - [全管半步之后的三个真实世界更新](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，同一加密表三Gram、调和能量差及自有初径双宏。
 
 - [三步末物的严格Hodge与二十三个空间物控后的同物有向运动幅度](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- [带质量的整盘边界能量与159实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)，任内部配准必要门及变分双边界。
