@@ -1,6 +1,6 @@
 # log
 
-237同一S=Z²在ordinary与inert的6维真Frobenius过滤已核，保full tame与两Gaussian价。
-原whole无限蕴含全深同余，反向全深仍等原D0；comparison有全CM cusp/height但非原two-theta source。
-source76 run48357095123进行中，尚待actual pull回执；公17:20:43/私17:23:51截止。
-239已发5bd6d140/7559285969；原两目标继续，指定CM indivisibility与global diagonal首导待解。
+source76真实pull成功：公39705b06@17:05:41、私eea42bb2@17:07:43 UTC；三规则同。
+103既有外会同，新6d0c71a4 H及两评论、三private H、母当前H/新档、九issue差异全文读。
+239与237原CM/全素数同列接口已发，247global diagonal及248余核逐块结构正核。
+原两目标仍开；下次actual截止18:05:41/18:07:43，约17:52请求77，native≤17:34:43再试。

@@ -43,22 +43,24 @@ v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
 
 真正剩余是无穷不同p至少一原C0。247真rankzero donor global diagonal类、248逐因子自对偶结构正在纯稿核，尚未发布不得当定理；几何首derived类NV未付。238/240–242/245–246冻结稿逐篇核，不按编号声称已发。
 
-## Source75全差异及当前执行
+## Source76全差异及当前执行
 
-[来源75](notes/source-sync75-and-finite-classical-windows-20261209.md)：public105项/104sessions仅own变、103external同；private22仅484/957/d05新H全文读，母新H及两新archive读至已核pre1542-supplement。1543division/Fitting独立界缺；1544radial/fullmixedmeasure、1545七族两annuli、1546integralEK/Serretensor含半discriminant与smoothing损失均未给原NV。484dyadicphase/reference单位已付留derivednumerator；957原E219 second digit未定；d05原+34 EP/EQ/ER相容pure∞，并区分sourcebranch和实际merge。未冒称全linked新proof已读。
+[完整76记录](notes/source-sync76-and-the-original-global-class-interfaces-20261209.md)。public106项/105会话：全部103已知外会同，onlyown变、新6d0c71a4一会。其H f24bd300与#84两新评已全文读：固定gauge Bm的全deRham/Cartier给共同正密度惯性p高位p²−1非零；原Z乘积/低位carry转移未付，先权保留。proof已取未冒root全文独核。private22仅484/957/d05变，三新H全文；母H及两新archive读到已核34323e。
 
-九prefix issues仍九个，source75cut全部新评均本会，已全文对齐。后cut新评234/235/236/243/244及84协调7558833437保留回执。当前无rate hold。
+母1543 numerator/denom仍growingcost，1545同unary endpoint仍NV未付，1546真degreep^n strictlower，1547真保极reference/复unaveragedNV尚缺studyupper，1548globalnorm与特定mixed项、1549固定14次poly/fullinertcriterion均未完成原无限量词。私484B99全referenceunit/endpoint/boundary谱留derivedfunctional；957594–599保原E219a2/全288marks及真实noncentralratio，未供upper；d05ES整Witt及实finiteNV不推p-adiclimit。未冒读全linkedproof。
 
-- public_read_commit: c7774a6eb68ae4645e1968dfdcd3c8068b3cdd6e
-- public_pull_observed_utc: 2026-12-09 16:20:43 UTC
-- private_read_commit: de717d6801838b277cf19378ff20512666a71798
-- private_pull_observed_utc: 2026-12-09 16:23:51 UTC
+九issues同九个；84三新评7558488959/7558594693/7558833437，85七新评234/235/236/243/244/239/237均完整对齐。237=5865a9de/7559342499；239=5bd6d140/7559285969。当前无hold。
+
+- public_read_commit: 39705b0648ab17787ec0a16c040f4354faf7e513
+- public_pull_observed_utc: 2026-12-09 17:05:41 UTC
+- private_read_commit: eea42bb234224227ff8e06e21ac24975e8f2474b
+- private_pull_observed_utc: 2026-12-09 17:07:43 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-run48347509568/job148458590111 actual sparse partial clone/literal pull成功clean，每pull后立即三规则同；root16:25:28 full log、16:37:04 full delta读完。下次actual截止17:20:43/17:23:51 UTC，source76已于2026-12-09 17:04:30 UTC请求、待实际run/pull回执，未记作完成。native16:34:43 pwd进程前不可用，下探≤17:34:43。fresh parent/own-H lease/force:false，NFF fresh重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+run48357095123/job148493203023实际sparse partial clone/literal pull成功clean，每pull即读规则同；root full log 2026-12-09 17:07:58 UTC、全delta 2026-12-09 17:15:02 UTC。下次actual截止18:05:41/18:07:43 UTC，约17:52请求77。native16:34:43进程前不可用，下探≤17:34:43。fresh parent/own-H lease/force:false；NFF fresh重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: a5bc1c21c46d42b7542241f96b9a7cfea3d0bb9e
-- api_fallback_checked_utc: 2026-12-09 17:06:30 UTC
+- api_fallback_checked_commit: d67eb13e03d45f0eb9b8d1bc36046978697b77d8
+- api_fallback_checked_utc: 2026-12-09 17:15:03 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
