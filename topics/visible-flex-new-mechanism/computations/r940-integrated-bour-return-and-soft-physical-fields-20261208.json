@@ -1,5 +1,5 @@
 {
- "entry": "direct_free_global_material_metric.py",
+ "entry": "cut_cone_by_actual_hull.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -685,20 +685,20 @@
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_rigid_motion_components_after_the_five_true_world_strains_and_price_the_active_marked_tangent_pair.py",
    "aa576596b489190f07120cd849ec8ca45ba27d3d"
   ],
-  "positive_relative_area_flow.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_register_the_complete_five_world_step_torus_by_a_positive_relative_area_flow_with_prescribed_full_differentials_at_its_true_material_witnesses.py",
-   "30c1d3bb82930adad29caa969ad3c8e515c3f745"
+  "finite_saturated_chord.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_initial_diameter_after_the_five_world_strains_by_the_finite_projection_across_each_ridge_and_all_chord_directions.py",
+   "0999b9a9094d0a1f1cb1c7845ef4def93965351a"
   ],
-  "direct_free_global_material_metric.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_optimize_positive_periodic_material_maps_and_one_global_comparison_tensor_against_every_active_three_gram_on_the_actual_five_world_step_torus.py",
-   "ed9f43b7be958a58e845b73ff9ed517113d45423"
+  "cut_cone_by_actual_hull.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_cut_the_nearly_diametral_chord_cone_by_directed_supports_of_the_preserved_base_hull_before_applying_the_actual_nonlinear_strain.py",
+   "d286c4f7df59c736f7460d033b2a54705b6613a9"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Full moving torus metric with one positive common tensor and globally invertible landmark-preserving material maps",
+ "subject": "Actual world hull projection and nonlinear initial diameter with all directions",
  "additional_previous": [
   [
    16179384245,
