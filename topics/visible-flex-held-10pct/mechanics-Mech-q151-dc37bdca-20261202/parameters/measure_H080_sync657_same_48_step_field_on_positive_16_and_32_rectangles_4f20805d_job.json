@@ -1,0 +1,22 @@
+{
+  "name": "measure-H080-sync657-same48-field-positive16-32-and-saved-arrays",
+  "script": "measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json",
+    "--plan-sha256",
+    "290f570abdb1e8bf3fbf68dd76552e87d31767c2c5c949e1dfa0f5ec47334934",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

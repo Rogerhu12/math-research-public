@@ -1,0 +1,483 @@
+{
+  "schema": "q151-engineering-continuation-batch-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 563,
+  "purpose": "Measure only previously uncomputed positive 16/32 local rectangles at the actual unchanged 48-step field.",
+  "source_review": {
+    "new_program": [
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+        "bytes": 27127,
+        "sha256": "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2",
+        "git_blob": "3955e21c5d0cf376c662c29bd5eb2afa442814ed",
+        "ref": "5d290c9cf1937bae116f2a7fb3d50014bf18336a"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json",
+        "bytes": 2837,
+        "sha256": "290f570abdb1e8bf3fbf68dd76552e87d31767c2c5c949e1dfa0f5ec47334934",
+        "git_blob": "11451cd3d6168ebcd8e271f864321a97b11124b4",
+        "ref": "5d290c9cf1937bae116f2a7fb3d50014bf18336a"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d_job.json",
+        "bytes": 596,
+        "sha256": "a377a85f24c55b1dfd091f8a062fdd4b6b1da063719d0554d4f6ce481cc0aa35",
+        "git_blob": "ebe238189464c1a5953172afd27c42dfcd8e6847",
+        "ref": "5d290c9cf1937bae116f2a7fb3d50014bf18336a"
+      }
+    ],
+    "root_whole_original_and_final_source_read": true,
+    "optional_statistics_exact_diff": [
+      {
+        "kind": " ",
+        "a": 254,
+        "b": 254,
+        "text": "                eigenvalue_or_condition_number_claim=None)"
+      },
+      {
+        "kind": " ",
+        "a": 255,
+        "b": 255,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 256,
+        "b": 256,
+        "text": ""
+      },
+      {
+        "kind": "+",
+        "b": 257,
+        "text": ""
+      },
+      {
+        "kind": "+",
+        "b": 258,
+        "text": "def optional_record(root,name,compute):"
+      },
+      {
+        "kind": "+",
+        "b": 259,
+        "text": "    try:"
+      },
+      {
+        "kind": "+",
+        "b": 260,
+        "text": "        value=dict(available=True,observation=compute())"
+      },
+      {
+        "kind": "+",
+        "b": 261,
+        "text": "        # The same whole-file bound applies to diagnostic output."
+      },
+      {
+        "kind": "+",
+        "b": 262,
+        "text": "        check(len(encoded(value))<100000,'Optional observation exceeds the whole-file bound')"
+      },
+      {
+        "kind": "+",
+        "b": 263,
+        "text": "    except Exception as exc:"
+      },
+      {
+        "kind": "+",
+        "b": 264,
+        "text": "        value=dict(available=False,error=dict(type=type(exc).__name__,message=str(exc),"
+      },
+      {
+        "kind": "+",
+        "b": 265,
+        "text": "                   trace=traceback.format_exc()[-2000:]))"
+      },
+      {
+        "kind": "+",
+        "b": 266,
+        "text": "    save(root/name,value)"
+      },
+      {
+        "kind": "+",
+        "b": 267,
+        "text": "    body=(root/name).read_bytes()"
+      },
+      {
+        "kind": "+",
+        "b": 268,
+        "text": "    return dict(available=value['available'],source=[name,len(body),sha256(body).hexdigest()])"
+      },
+      {
+        "kind": "+",
+        "b": 269,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 257,
+        "b": 270,
+        "text": "def run(a):"
+      },
+      {
+        "kind": " ",
+        "a": 258,
+        "b": 271,
+        "text": "    request=prior.actual(a.plan,a.plan_sha256)"
+      },
+      {
+        "kind": " ",
+        "a": 259,
+        "b": 272,
+        "text": "    p=json.loads(prior.signed(request))"
+      },
+      {
+        "kind": " ",
+        "a": 315,
+        "b": 328,
+        "text": "              ctrl.operator_identity==frame['operator'] and"
+      },
+      {
+        "kind": " ",
+        "a": 316,
+        "b": 329,
+        "text": "              dict(W=inner.raw(ctrl.W),A=inner.raw(ctrl.A),H0=inner.raw(ctrl.shell._reference))==frame['frame'] and"
+      },
+      {
+        "kind": " ",
+        "a": 317,
+        "b": 330,
+        "text": "              sites==c['sites'],'Different reconstructed physical field, source windows or original gate')"
+      },
+      {
+        "kind": "+",
+        "b": 331,
+        "text": "        statistics={"
+      },
+      {
+        "kind": "+",
+        "b": 332,
+        "text": "            'saved_shell_proposal':optional_record(a.out,'H080_657_saved_shell_proposal_scale_at_the_same_field.json',"
+      },
+      {
+        "kind": "+",
+        "b": 333,
+        "text": "                lambda:matrix_scale(inner,a.out,doc)),"
+      },
+      {
+        "kind": "+",
+        "b": 334,
+        "text": "            'saved_trial_algebra':optional_record(a.out,'H080_657_original_i43_i48_saved_array_algebra.json',"
+      },
+      {
+        "kind": "+",
+        "b": 335,
+        "text": "                lambda:saved_trial_algebra(inner,a.out,doc,ctrl,state['records'],p['algebra_search_pages'],"
+      },
+      {
+        "kind": "+",
+        "b": 336,
+        "text": "                                          (BASE/p['received'][0]).parent))}"
+      },
+      {
+        "kind": "-",
+        "a": 318,
+        "text": "        save(a.out/'H080_657_saved_shell_proposal_scale_at_the_same_field.json',matrix_scale(inner,a.out,doc))"
+      },
+      {
+        "kind": "-",
+        "a": 319,
+        "text": "        save(a.out/'H080_657_original_i43_i48_saved_array_algebra.json',"
+      },
+      {
+        "kind": "-",
+        "a": 320,
+        "text": "             saved_trial_algebra(inner,a.out,doc,ctrl,state['records'],p['algebra_search_pages'],"
+      },
+      {
+        "kind": "-",
+        "a": 321,
+        "text": "                                 (BASE/p['received'][0]).parent))"
+      },
+      {
+        "kind": " ",
+        "a": 322,
+        "b": 337,
+        "text": "        rule=make(5)"
+      },
+      {
+        "kind": " ",
+        "a": 323,
+        "b": 338,
+        "text": "        try:"
+      },
+      {
+        "kind": " ",
+        "a": 324,
+        "b": 339,
+        "text": "            check(rule.name=='g5t512' and json.loads(json.dumps(rule.stream.rule))==c['rule'] and"
+      },
+      {
+        "kind": " ",
+        "a": 346,
+        "b": 361,
+        "text": "                 accepted_source=doc['accepted_state']['source'],original_pending_unchanged=True,"
+      },
+      {
+        "kind": " ",
+        "a": 347,
+        "b": 362,
+        "text": "                 uniform_source=row['uniform'],old_rectangle_source=row['rectangles'],old_material_record=row['source'],"
+      },
+      {
+        "kind": " ",
+        "a": 348,
+        "b": 363,
+        "text": "                 exact_compiled_kernel_sha256=compiled_sha,positive_sources=data,comparisons=comparisons,"
+      },
+      {
+        "kind": "+",
+        "b": 364,
+        "text": "                 optional_observations=statistics,"
+      },
+      {
+        "kind": " ",
+        "a": 349,
+        "b": 365,
+        "text": "                 original_gtol=ctrl.p.gtol,new_equilibria=0,new_accepted_steps=0,"
+      },
+      {
+        "kind": " ",
+        "a": 350,
+        "b": 366,
+        "text": "                 original_4_8_reintegrated=False,uniform_reintegrated=False,"
+      },
+      {
+        "kind": " ",
+        "a": 351,
+        "b": 367,
+        "text": "                 numerical_difference_gate_added=False,surface_tolerance_unchanged=True,"
+      }
+    ],
+    "strong_current_field_checks_unchanged": true,
+    "original_panel": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+      "bytes": 9602,
+      "sha256": "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b",
+      "git_blob": "ce7d96a8baa981dd01b8b8ec169a24fe2dd81b8c",
+      "ref": "dd403dbb90088c9af8428efa49d846a727eeb37c"
+    },
+    "original_kernel_unique_anchors": 8,
+    "retained_original_node_baseline": true,
+    "same_95_groups": true,
+    "baseline_counters_and_witnesses_preserved": true,
+    "old_uniform_not_reintegrated": true,
+    "old_4_8_not_reintegrated": true,
+    "old_history_untouched": true,
+    "new_positive_orders": [
+      16,
+      32
+    ],
+    "no_optimizer_entry": true,
+    "old_740_members_preserved": true,
+    "old_pending_is_different_point": true,
+    "proposal_H_is_not_current_coupled_Hessian": true,
+    "no_new_acceptance_gates": true,
+    "native_selector": {
+      "original": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 23423,
+        "sha256": "bdc866bf759aadfbbc41f3e20cd21aa4b2dc7060813cdaf512c448a38f52211d",
+        "git_blob": "4511058dc1c76b6e076e5b377240a0619d0219ee"
+      },
+      "new": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 24874,
+        "sha256": "a34c929d6cbe7941ebdfb3e8df2ed5fbacef1b7be4e780f10fbb705510156eee",
+        "git_blob": "08a665cc2a0aec0e1c23afe4f78d25b8bd17635c"
+      },
+      "old_rows": 10,
+      "new_rows": 11,
+      "all_original_rows_byte_serialization_unchanged": true,
+      "added_row": {
+        "worker": [
+          "scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+          "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2"
+        ],
+        "grid_relative": "original_frames/compliant_native/15734418475.zip",
+        "native_registration": [
+          "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+          "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+          "native_cycle"
+        ],
+        "original": {
+          "run": "46926975423",
+          "case": "contact-h080-compliant-sync-L2",
+          "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+          "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+          "artifact_id": 15734418475,
+          "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+          "zip_bytes": 1349631
+        },
+        "path_sources": [
+          [
+            "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+            "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+          ],
+          [
+            "scripts/contact_H080_compliant_natural_A_first_return_4f20805d.py",
+            "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058"
+          ]
+        ]
+      }
+    },
+    "preloader": {
+      "old_sha256": "b758a4ce881dcc8fa93bf4f078521bb7dd648f693fd524f4138e15fcbd3cea72",
+      "new_sha256": "9689d54a57aa88ce40aa4cb5f0a25b9dc665fb0f05c5e282063f8334665fe78f",
+      "bytes": 8360,
+      "only_table_SHA256_changed": true
+    },
+    "native_path": "original_frames/compliant_native/15734418475.zip",
+    "local_python_compile_or_execution": false
+  },
+  "independent_review": {
+    "agent": "capacity_review_447",
+    "complete_final_worker_read": true,
+    "concrete_blockers_remaining": 0,
+    "original_joined_patches_assignment_confirmed": true,
+    "read_only_statistics_do_not_gate_core_source": true,
+    "local_python_execution": false
+  },
+  "current_field_source": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/H080_sync657_48_steps_and_local_source_precision_562_4f20805d.json",
+    "bytes": 61268,
+    "sha256": "d73d14a2be31196dff4aa3642c550dc5519a10fc99bdc9e0bda86d3a3a0d704d",
+    "git_blob": "850e89e62f226ee6cfe4c599264a24ca84a703ed"
+  },
+  "current_field_source_commit": "af0bdba35e9796143bff2ac34ff1fad054669c66",
+  "numerical_results_received": false,
+  "new_equilibria_requested": 0,
+  "new_material_work_requested": "Only same95 positive rectangles at orders16/32",
+  "actual_561": {
+    "run_id": 48314064338,
+    "observed_utc": "2026-12-09T13:59:17Z",
+    "H040": {
+      "job_id": 148338711286,
+      "step7_started_at": "2026-12-09T13:49:29Z",
+      "status": "in_progress"
+    },
+    "H060": {
+      "job_id": 148338711291,
+      "step7_started_at": "2026-12-09T13:52:43Z",
+      "status": "in_progress"
+    },
+    "next_watch": "2026-12-09T14:29:00Z"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148343539342,
+    "attempt_output": "extension-36-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T13:43:59.382842+00:00",
+    "private_completed_utc": "2026-12-09T13:44:03.419592+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T14:43:59.382Z",
+    "next_request_target_job_id": 148343539342,
+    "next_request_utc": "2026-12-09T14:23:59.382Z",
+    "source": {
+      "ref": "41a356c93edf0d41f3745b79480ba6abe12a1f45",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-36-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "27809c9ee37cf65f143d0ee75de11118f5f3721a3e6c44626082e49e8a37434b",
+      "git_blob": "02d51191619b2b9cc31951d12217fba3a72f9dcb"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "native": {
+    "recorded_utc": "2026-12-09T13:59:46Z",
+    "status": "unavailable_before_command",
+    "error": "Selected environment is unavailable before pwd",
+    "next_utc": "2026-12-09T14:31:46.000Z"
+  },
+  "report_unchanged": true,
+  "original_GAPS_anchor_restored": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+    "commit": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+    "bytes": 33536,
+    "sha256": "9d51345121e65250c079cdddd01ae980191a126aae44811f74f23dd61f5e8f1d",
+    "heading": "## 4 高幅逃逸垒"
+  },
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+      "bytes": 27127,
+      "sha256": "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2",
+      "git_blob": "3955e21c5d0cf376c662c29bd5eb2afa442814ed"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json",
+      "bytes": 2837,
+      "sha256": "290f570abdb1e8bf3fbf68dd76552e87d31767c2c5c949e1dfa0f5ec47334934",
+      "git_blob": "11451cd3d6168ebcd8e271f864321a97b11124b4"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d_job.json",
+      "bytes": 596,
+      "sha256": "a377a85f24c55b1dfd091f8a062fdd4b6b1da063719d0554d4f6ce481cc0aa35",
+      "git_blob": "ebe238189464c1a5953172afd27c42dfcd8e6847"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 24874,
+      "sha256": "a34c929d6cbe7941ebdfb3e8df2ed5fbacef1b7be4e780f10fbb705510156eee",
+      "git_blob": "08a665cc2a0aec0e1c23afe4f78d25b8bd17635c"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 8360,
+      "sha256": "9689d54a57aa88ce40aa4cb5f0a25b9dc665fb0f05c5e282063f8334665fe78f",
+      "git_blob": "ad4cb5526e1764ce1a519128944bb171ce068414"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 764,
+      "sha256": "f164f0e886e7cc86f08f570edea77a9f90d5daeceb01c2500f89a5a42436f68a",
+      "git_blob": "0aa3776b618aa8cb04ed6224a2fb52f2628c0976"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 13913,
+      "sha256": "3cc94716dca12d77be95616c1ceeceedbe7e6c3319be64274a72ba6fcc1ac5b5",
+      "git_blob": "8944fc0663d2a1e5db1952191279ce01a613e7e9"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 13504,
+      "sha256": "223c6583d54f7ee890194ffae62647f49f71f3d26c5378033021bfc3ec8d6a02",
+      "git_blob": "4541a6af4390e106697301b82ac2f4e73dff6e9f"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 5236,
+      "sha256": "758c1873e37f1e1b9c67ee842b1ded726daea850c7cbda316737b8a70f4e79c6",
+      "git_blob": "7e5551b79fef9136e6b66d200fa3c37d6966c2a8"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 4727,
+      "sha256": "b299c056ae35d5f7718f1378c525740a857f7ddc638d9c8e3439131718aeb65a",
+      "git_blob": "8271f07f438e4f825364339a54c3a50c35df0320"
+    }
+  ],
+  "new_acceptance_gates": []
+}

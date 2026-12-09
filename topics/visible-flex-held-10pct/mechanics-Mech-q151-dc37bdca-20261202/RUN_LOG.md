@@ -63,3 +63,13 @@ H060新afa8bfb6…从545完整4436块和78原输入继续；c1f3d7ae…先保存
 561实际run48314064338，H040 job148338711286/H060 job148338711291，13:47:08 UTC仍Step6，尚无新物理数。H060的归一正权、冻结几何杠杆与未恢复高列的行误差估计已独立源码复核；这不代替实际H0/六姿态与原尺度预算。
 
 第三页另40件历史结果正文893151 B保留固定dd403dbb…；74→114，净减860090 B，旧74项、三项entry_sources和第一Step6不动。新增名单及表两常量逆改等于原9916 B/2bfff7fb…helper；原件逐bytes/SHA/blob和当前树核对。R36两库实际pull13:43:59.382842/13:44:03.419592 UTC，三README未变。主计算清单仍561；[本批来源](notes/batch562_actual_657_field_and_local_source_precision_4f20805d.json)及[657数值](results/source_receipts/H080_sync657_48_steps_and_local_source_precision_562_4f20805d.json)保存完整来源。
+
+## 563 — 当前48步场的16/32正矩形与已存数组观察
+
+新2e9bf0f4…worker只在真实657 frame重建后、原initial measure前返回同点观测；主入口不调用优化器。当前48步x/d、完整2218 uniform、95矩形原节点基线和各自owner已严格绑定。新正权16/32规则仍为原95子域；原4/8、uniform、旧试点均不重积。原740工作成员复制至输出逐件签验，重建在独立scratch，末i48不同点的2218+21/95不混用。
+
+原panels 9602 B/ddbf3d11…的Gauss、节点、积分核和ctrl.read保持；仅高阶列表、独立owner/cursor、保留row0与witness，原0/3/4计数按同95域重计并核对。新compiled kernel记录真实SHA。旧650壳proposal尺度及i43/i48原x/d/δ/W的代数另成小JSON；未算采样物理位移则留null，不把旧H说成当前耦合切线。两个附属观察各自available/error，核心来源或frame校验仍严格。主差值尚未产生，普通总势差仍不冒称配对功。
+
+原native selector仅从6f7d9c85…行克隆第11项、替新worker身份；原original_frames/compliant_native/15734418475.zip、registration与path_sources全同，旧10行序列化逐字保持。helper仅更新表SHA。root与447分别整读源码，核原循环、捕获时序与optional差分；本地Python不可用，不声称已编译/运行。原生13:59:46 UTC仍在pwd执行前失败，下一14:31:46。
+
+561两原物理job已进Step7：H4自13:49:29、H6自13:52:43；13:59:17实查仍运行。563单独派同点观察，不重启这两项。原2e−5、相邻2%、已受源/面比较保持。[563源码与审阅](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json)。

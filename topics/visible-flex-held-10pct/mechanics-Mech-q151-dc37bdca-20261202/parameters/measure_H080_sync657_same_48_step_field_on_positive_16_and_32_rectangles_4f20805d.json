@@ -1,0 +1,57 @@
+{
+  "schema": "q151-H080-657-same-current-positive-16-32-v1",
+  "entry": [
+    "scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+    "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2"
+  ],
+  "prior_worker": [
+    "scripts/contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "6f7d9c85fb6321f0ba78240e6ec0e22560c9379e2a8828c09417dbf66e62d0b2"
+  ],
+  "prior_plan": [
+    "parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+    "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3"
+  ],
+  "panel_kernel": [
+    "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+    "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b"
+  ],
+  "received": [
+    "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/actual_H080_soft_sync90_657_recent_total_gradient_field_and_models.json",
+    "9e024573a2cde82570ad30de6667139fd6e764ca9d0afa8b230abd03926f612f"
+  ],
+  "restore": [
+    "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "811e5fb6cc3b0160179c14a457a1b3ab40ed871bf388eac4a98fbaeb722bbfcd"
+  ],
+  "orders": [
+    16,
+    32
+  ],
+  "current_point": [
+    "5852964fccdb4a206627a842bc3dc6b43447a96b5dc1a052001160076ba09f9c",
+    "53eb2fbdc4fabc65be53dbee3538e079584563b59c53444f2530d1bdc7234b03"
+  ],
+  "accepted_count": 48,
+  "retained_inventory_sha256": "bb10535bd4de1ba4c37885a7521e2d8f9c2dc3c46a0b929a9142addad341e27d",
+  "algebra_search_pages": [
+    [
+      "H080_membrane_search_records_005.json",
+      23549,
+      "fd00f27def29b8f4dfe7e529c9316d490e56fc360835f60b2a111da7874a8043"
+    ],
+    [
+      "H080_membrane_search_records_006.json",
+      22264,
+      "9b96b841e0f53a76a2164c39e24661ebb9686ed0b86fae69a22295b4f6cca3b8"
+    ]
+  ],
+  "scope": {
+    "uniform": "The signed 2218/2218 current accepted field, not any i48 trial.",
+    "baseline": "The complete row 0 of the same point's 95-rectangle checkpoint and its exact original witnesses.",
+    "new_work": "Original positive kernel at orders 16 and 32 on the same 95 domains; no new state, optimizer, contact operator, field history or acceptance threshold.",
+    "pending": "Retain all 740 original members, including the i48 trial's 2218 uniform and 21/95 rectangle cursor, byte for byte.",
+    "matrix": "Read the existing 650 shell proposal only; do not call it the current coupled Hessian.",
+    "algebra": "Original i43 and i48 stored parent/trial arrays and existing frame W; no new material integration or invented sampled displacement."
+  }
+}

@@ -59,3 +59,13 @@ H060计划d445e133…完整旧场与科学source项同原61cf9faa…；新坐标
 局部16/32阶观测正准备，尚无新run/结果。需复用当前接受点的uniform2218与原矩形数组的原节点基线，只对原95正子域补高阶积分，使用独立rule/owner；不能复用末i48不同点的21/95。原源低阶不充分时不能把“低阶也驻定”增作新门。未来任何新源、数值坐标或配对功更改均须真实版本与原2e−5/2%条件相容；当前记录仍未收敛。
 
 历史位置表74→114，本批40正文固定dd403dbb90088c9af8428efa49d846a727eeb37c，原表74项与三项来源覆盖不变。helper仅新增40确切results basename及表bytes/SHA两常量；逆改恢复原9916 B/2bfff7fb…。读取老正文时按表核当前位置、固定Git路径和恢复后bytes/SHA/blob，仍只改工作树。没有执行老计算；当前actual/restore未转换为位置。master保持561两原物理续算，源码/参数及本批逐件签名见[562记录](notes/batch562_actual_657_field_and_local_source_precision_4f20805d.json)。
+
+## 563：只补当前657点的16/32正子域
+
+master本批唯一job measure-H080-sync657-same48-field-positive16-32-and-saved-arrays；script为scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py（27127 B/2e9bf0f4…），plan为parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json（2837 B/290f570a…），完整CLI见同stem的_job.json。实际run/job与结果须从官方输出回读，提交不是数值成功。
+
+收到原actual/restore后，恢复740件原工作并逐签保留；以原8fe内层与真实冻结几何构造完整fresh frame，但在原initial measure前返回观察。原均匀重积、旧4/8积分和求解入口均禁止，已有natural/material input必须存在。当前2218块和95矩形row0/witness复用；高阶在独立same_current_positive_16_32目录保存真实rule/owner、逐域cursor与16/32向量。若时间停止，STOP只报实际done/total和哈希。
+
+两附属统计仅读已有数组，分别保存available、实际error或observations；任何缺失不填猜值。核心当前点、740成员、规则、frame、uniform/rectangle payload仍强验，不能因附属统计失败放宽。既有652坐标norm不是实际657系数或采样位移；映射重放只报告真实差，未做新接受步。原2e−5和2%不增加矩阵条件数或旧低阶驻定门。
+
+preload表23423→24874 B，SHA a34c929d…，只有第11项新worker；原10项与native路径完整不变。helper保持8360 B，仅REQUEST表SHA变为9689d54a…版本。原Step5/Step6流程无新增旁路。两561物理工作继续；REPORT仍以已实际回收的48步为准。逐件bytes/SHA/blob及逆改核对见[563来源](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json)。
