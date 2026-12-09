@@ -1,6 +1,6 @@
 # log
 
-- Source79 actual public5c850c58/private51710964、规则同；全部source增量与九issues已读。
-- R251/252/253已推，原usual全Selmer与跨p非零缺口保留。
-- 83a R1/R8/R9先权已精确重核，取消旧Hom/absolute-cup结论重登记。
-- 继续actual target-donor over N、整primitive/规范尺度与指定norm ideal；两目标OPEN。
+- R254：actual target-donor over N整primitive/单位ambiguity与BKS许可规范的真实λ_B尺度，未得原NV。
+- Source79已推32aa7211、issue84/7564051082；三规则同、全source增量已读。
+- 83a R1/R8/R9直接引用，不重登原pair Hom/absolute cup。
+- 继续指定study-p norm ideal及full usual excess约束；两目标OPEN。

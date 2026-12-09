@@ -41,6 +41,12 @@ NT JEMS25 Th5.5/5.7原文已读；DFG ASENS37 Th0.2/3.7、固定Σ/η及离散fi
 
 BKS规范须现在明确固定Remark2.1（Néron Ω+、只删p），既往另倍数时(z_b,k_b,b_x^0)同时缩放。指定norm-ideal首位比较正在核，尚不作NV断言。original_cycle核同一E′:y²=x³+3x的真adjoint/raised-Heegner自项；唯一tangent不自动通过local Frobenius self-test。R242 self-Poincaré strict塔稿待登记；绝对cup草稿已属83a R9先权，不再发。
 
+## R254：actual donor tensor的整原像与真实研究p尺度
+
+[完整证明](results/R57-two-hundred-fifty-fourth-supplement-the-integral-donor-tensor-and-the-original-local-row.md)。只登记target/donor=(137,411)/(219,73)及N=Q√−3的新比较，83a R1/R8/R9原pair先权直接引用。固定四次扭C_m的实际adjoint整格、DFG固定Σ/非零η及全深propagated duality给同S原像和唯一χ−3/角投影；full finite ambiguity恰ε3=2+√3单位线，在N仍只这一线，真实Weil contraction将其杀掉。
+
+现在明确取BKS Remark2.1 Néron/只删p规范；rankzero wholeSha有限和非异常local Kummer给actual relaxed integral lattice=p^−1 Zp，所以k_b=#B(Fp)L/(pΩ)、v_p k_b=−1且z_b primitive。原primitive反圆group coordinate下，v_p λ_B(x)=v_p log u_x，p^(h+1)|λ_B iff canonical flat unit class mod p^h为0。root全文和DFG/BKS/Wiles原文已读、独审通过；没有推原λ_B非零，也未把它的首位单位当Sha充分条件。
+
 ## Source79：完整读点和规则
 
 [完整源差异记录](notes/source-sync79-and-the-original-mixed-priority-20261209.md)。run48389826110/job148610243795全success，root全文log已读。literal部分稀疏clone+pull成功，逐次读根/题README，clean、三规则同。

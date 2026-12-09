@@ -188,3 +188,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.253 — the first division field and two original strict characters
 
 [Full proof](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md). For every sufficiently large study prime of either type, an infinite whole primary for either original curve forces an infinite S-split everywhere-unramified pro-p group over the common first division field. The proof includes the genuine relative relation bound, a weighted finite-group-algebra inequality, the exact ordinary Frobenius order exclusion, and the inert-character calculation. No independent finiteness statement for that tower is proved.
+
+## R57.254 — Integral actual donor tensor and original local row
+
+[Complete proof](results/R57-two-hundred-fifty-fourth-supplement-the-integral-donor-tensor-and-the-original-local-row.md). With the original-pair R1/R8/R9 priority cited directly, this proves all-depth fixed-S primitives for the actual target–rankzero donor over N, the full integral real-unit ambiguity and its zero oriented contraction. BKS Remark2.1 normalization, actual rank-zero integral duality and the primitive group coordinate give v_p(k_b)=-1 and the exact flat-unit test for λ_B/p. No original nonvanishing or full usual-Selmer upper bound is inferred.

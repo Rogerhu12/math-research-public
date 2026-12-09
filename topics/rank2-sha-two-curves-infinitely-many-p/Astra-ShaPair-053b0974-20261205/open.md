@@ -203,3 +203,7 @@ The whole-plane geometric section and its exact ordinary row are now identified.
 ### R57.253: an independent bound for the first nonabelian tower is still missing
 
 For all sufficiently large split or inert p, even one infinite original whole primary forces the S-split unramified pro-p tower of Q(i)(E137[p],E219[p]) to be infinite. This supplies no contradiction without an independent arithmetic finiteness theorem. Class-field finiteness controls the abelianization only. The weighted relation calculation must not be treated as a supply of successful study primes.
+
+### After R57.254: actual integral value remains unevaluated
+
+The target–donor tensor now has compatible fixed-S integral primitives and a unique oriented χ−3 reading. In the explicitly fixed BKS/Néron/group frame λ_B/p is integral and its first unit digit is a specified flat Kummer class. The real ε3 ambiguity and all angular tensor components are killed by the actual contraction. Their separate nonzero values cannot prescribe this class. Even a unit first MW row does not by itself bound the higher ordinary excess (R252); continue the actual norm-ideal arithmetic and full usual-Selmer constraint.
