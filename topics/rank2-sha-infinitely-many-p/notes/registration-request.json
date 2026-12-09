@@ -1,104 +1,56 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "2f3ea0f5dd6a9bd02604e0a736a0e1c529ec986d",
+  "reviewed_commit": "8637dea38bfcdf4e3b9ce9584a92cf3d4614bce1",
   "supplements": [
     {
-      "number": 1543,
-      "source": "notes/2026-12-09-a-denominator-bound-for-the-rational-artin-value-of-the-fixed-division-point.md",
-      "source_blob": "1908f472da296d2e1b1f84ac37d0bf723bb20fba",
-      "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
-      "title": "原仿射 Artin 临界值的分母界",
-      "summary": "以原线性 torsion resolvent 的整系数、复网格平方和及实用群行列式，给出所有深度真实线性 L 值的标记上界；合并 R1546 的整 norm 张量，得到原有理 A_n(1)、A_n(2) 的显式分母界。全过程保留原 old Euler 与 p Euler；该界尚不足以压住严格像。"
+      "number": 1546,
+      "source": "notes/2026-12-09-the-strict-adjoint-image-on-the-one-sided-ordinary-division-tower.md",
+      "source_blob": "6ffaa31290aa5f0a7c4d4b94e7568ec9b55fd534",
+      "result": "results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md",
+      "title": "正密度普通素数的单侧严格伴随像",
+      "summary": "在 p 全裂于固定 K(E[2]) 的正密度集合上，付清两普通位的残余不变量、DFG 两个整离散伴随群以及相反位局部 π-completion 为零。同一固定 R 的 degree p^n 域 Y_π,n 于是有真实严格像长度至少 b_p n-min(e_π(R),n)，与本条正整临界值恰在同一域。"
     },
     {
-      "number": 1543,
-      "source": "notes/2026-12-09-an-upper-bound-for-the-study-prime-numerator-of-the-rational-affine-artin-value.md",
-      "source_blob": "dcf37f2e98bb3e95280d942502fa3d4ac11e0354",
-      "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
-      "title": "原仿射 Artin 临界值的分子界",
-      "summary": "真实 Y_n 上 old-prime 分母逐项控制为固定常数乘域度，使用未拆分整 norm 收缩、固定平滑与实际 Euler；函数方程和凸性给出复值界，再由二次代数性与乘积公式得到标记分子界。与上一条合成实际有理商的双边估计，仍保留随域度增长的余项。"
+      "number": 1547,
+      "source": "notes/2026-12-09-four-algebraic-references-preserving-the-native-ordinary-pole-and-a-nonzero-unaveraged-complex-limit.md",
+      "source_blob": "0029f8c98943bae4016cb08243219c41c27f8b86",
+      "result": "results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md",
+      "title": "四个保原极的真代数参考与未平均非零复极限",
+      "summary": "完整旧 Fourier 反演给固定域 rational references，原点 residue 准确为1/d，故每个有限参考保持原第四极条件。真实未平均表在辅助 d≫N^3 时有非零复极限；固定旧代数测试进一步使整份读数落在固定域，极限为非零代数数乘π实常数的负二次幂。实际辅助分母按三残数与CRT逐项付清，尚不能推出研究素数单位。"
     },
     {
-      "number": 1543,
-      "source": "notes/2026-12-09-a-level-uniform-bound-for-the-anticyclotomic-torsion-resolvents-of-the-fixed-marked-curve.md",
-      "source_blob": "cde050590d88143a26a2bcccc310719d5eb68124",
-      "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
-      "title": "任意深度单个反分圆 torsion resolvent 的统一界",
-      "summary": "按 primitive projective line 的最短格向量计数并作 tame block 的平方和，得到所有深度 primitive wild 角色的真实线性临界值标记上界 log(C log(2p))/log p，趋于零且与深度无关。所控制的是原线性 CM 扭曲，未把它换成仿射 Kummer 分子。"
+      "number": 1547,
+      "source": "notes/2026-12-09-an-integral-extrapolation-to-the-original-four-references-and-two-fay-modes-of-the-same-fivefold-table.md",
+      "source_blob": "6dfea12e0bab27427def31860a2e30cddcfbfdc1",
+      "result": "results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md",
+      "title": "原参考的整有限差分与同一表的两个准确 Fay 模式",
+      "summary": "实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。"
     },
     {
-      "number": 1543,
-      "source": "notes/2026-12-09-integral-radial-congruences-for-the-actual-affine-kummer-characters-on-a-linear-division-field.md",
-      "source_blob": "7d704638e0d997203ec902782f0228f53140e0a7",
-      "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
-      "title": "原仿射 Kummer 角色的整径向同余",
-      "summary": "在真实 V_j 上保留 p 导子，用 forward Poincare isogeny 和 norm 张量将标记成本准确压为 D_j/2+a。完整加法群环的两个实际 smoothing 给 radial values 相邻差被 p^{2(j-h)} 整除；e=0 的双 smoothing 消去 augmentation 项并给 min(j-1,2(j-h+1)) 的下界。未使用非整 character projector。"
+      "number": 1548,
+      "source": "notes/2026-12-09-the-inflation-pairing-and-the-old-layers-of-the-integral-norm-obstruction-on-the-affine-division-tower.md",
+      "source_blob": "1f83205ca3f1de6dd11406f0506d296ae5004e49",
+      "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
+      "title": "整 norm 的 inflated 障碍与下半线性塔",
+      "summary": "真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。"
     },
     {
-      "number": 1544,
-      "source": "notes/2026-12-09-low-additive-frequencies-of-the-native-fivefold-multiplication-table-and-algebraic-tests-in-a-fixed-number-field.md",
-      "source_blob": "bba0185da110a07a5330d0aa38ca66c9e43a4870",
-      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
-      "title": "原表的低加性频率与固定域代数测试",
-      "summary": "给出每个真实 Fourier 频率的对数界和精确绝对正则化系数。以固定旧 torsion 的 Kronecker 投影构造真正固定数域测试，并以有限 Möbius 筛将逼近成本压到 o(log N)；原标记及对侧分母逐项付清。正则化非零尚未替代未平均边界值。"
-    },
-    {
-      "number": 1544,
-      "source": "notes/2026-12-09-both-ordinary-directions-in-the-same-fourier-table-and-the-full-slope-three-bound-on-the-etale-direction.md",
-      "source_blob": "7e2ff858655dc25b2ceb25b90c918e5014b43dd0",
-      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
-      "title": "同一个完整理想层表中的两普通方向",
-      "summary": "推广到同时含 π、barπ 以及任意辅助理想的真实表；h_π≥4 时对所有输出和辅助深度得到 n=0 整、n=1 下界 -5、n≥2 下界 -3n。零频率与非单位输出均按实际 Ramanujan 和推下处理，固定另一方向深度的有界性仍等价原第四极条件。"
-    },
-    {
-      "number": 1545,
-      "source": "notes/2026-12-09-two-integral-unary-theta-measures-and-the-first-logarithmic-moment-of-the-original-coefficient-225-section.md",
-      "source_blob": "a1a77a4d889163ffafee65e321ac93b77fd5e819",
-      "result": "results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md",
-      "title": "两个整 unary theta 测度与同一固定系数序列",
-      "summary": "在原积分 theta 群中构造兼容的对称整 splitting，原 ratio 测度成为两个 unary 测度的推前；全七分支参考确有单位，原 usual 无限等价首槽一个 logarithmic moment 为零。固定全局 reduced frame 及 Hurwitz 系数逐项付清，给每个 k≡0 mod(p-1) 的精确矩及坏素数所迫二阶整除。"
-    },
-    {
-      "number": 1545,
-      "source": "notes/2026-12-09-the-curvature-recurrences-of-the-original-unary-theta-section-and-all-multiples-of-its-supersingular-angle.md",
-      "source_blob": "085c41d2b00f8273a839932acd341e88fae5ddd5",
-      "result": "results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md",
-      "title": "固定 unary 截面的全曲率递推与惰性角的全部倍数",
-      "summary": "同一全局 u_k 在普通和惰性处分别满足全阶 u_{n+p}=a_p u_{n+1} 与 u_{n+p+1}=dκ(n+1)u_n。剥去第一个非整 sigma 项并证明统一收敛半径，构造整 restricted interpolation N_p(X)，精确读取每个 u_{a(p+1)}；保留指定 tame 角而不以邻角非零替代。"
-    },
-    {
-      "number": 1545,
-      "source": "notes/2026-12-09-an-integral-difference-equation-and-the-finite-norm-one-orbit-sums-for-the-supersingular-unary-theta-section.md",
-      "source_blob": "a07d0e606f92f33b464c29094b69c4a31d2ca406",
-      "result": "results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md",
-      "title": "惰性原判据的整差分方程",
-      "summary": "从原各层有限平坦 graph 系数和完整 norm-one theta 乘子推出唯一候选 (T-1)F=λU_μ；同时保留所有 ξ≠1 的真实修正。在通常主群无限时证明 N_p(X)∈pX O〈X〉，故 N_p(0)=0，并给出第二位真实系数同余。"
-    },
-    {
-      "number": 1545,
-      "source": "notes/2026-12-09-the-one-supersingular-unary-period-and-the-full-content-of-every-balanced-hamilton-shell.md",
-      "source_blob": "b773560ef54ce5b2b5c0435bc6a1b6dba361683e",
-      "result": "results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md",
-      "title": "单个惰性 unary 期间与每层原 Hamilton 壳的完整 content",
-      "summary": "证明 T-1 在 μ_{p+1} 不变整 formal line 上为到 sB 的同构，无条件得到唯一整 F_*；非零 torsion 轨均值由真实 primitive 稳定子相位自动消失，只有 B=O 项留下。于是 J_p^in=F_*(0)=-2N_p(0)/b 精确等于原 signed 期间，并有每层 min(2m,content H_m)=min(2m,m+v_p J_p^in)。N_p(0)非零与整个 usual p主群有限双向等价，跨素数无限性尚待证明。"
+      "number": 1548,
+      "source": "notes/2026-12-09-the-conjugate-first-column-and-two-local-unit-pairings-on-the-field-of-a-single-division-point.md",
+      "source_blob": "af12af42fbef4a99c2a64bea43db4ed5563ff681",
+      "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
+      "title": "共轭首列直接进入原单点域的乘法 Kummer 群",
+      "summary": "以原共轭Kummer首列和输入真CM角色构造cyclotomic中心，紧支cup目标为两个真实local-unit坐标。其核单射进Y本身的严格普通Kummer群，含free rank≥b_p-1且无e_p(R)损；ordinary两单侧degree p^n域各自成立。原同标核上全部decomposable norm tests又精确读取这两个单位方向，顶层integral transfer无p损。"
     }
   ],
   "entries": [
     {
-      "number": 1547,
-      "source": "notes/2026-12-09-the-exact-native-fourier-boundary-value-and-its-common-cm-distribution-on-shrinking-spectral-intervals.md",
-      "source_blob": "8b57842bd1f9fddcf2875a872abd682813bb1b6d",
-      "result": "results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md",
-      "title": "原 Fourier 边界值与同一 CM 谱分布",
-      "summary": "原始未平均系数等于特定五个 Hecke 因子的精确 w=0 边界值；完整共尾理想层的 unit 概率和给出真正 conductor-dependent congruence。宽度 1/log N 的谱平均在每个固定频率准确等于非零有限因子和，并以统一频率多项式界收敛到同一原 χ 的 CM 分布。明确区分此平均与原 w=0 点值，且排除不适用的反分圆正性槽。"
-    },
-    {
-      "number": 1548,
-      "source": "notes/2026-12-09-the-projective-kummer-realization-and-the-global-norms-of-the-strict-classes-on-the-affine-division-tower.md",
-      "source_blob": "cc85419f5d1cf05cd94a919c8f4d96e5bef72433",
-      "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
-      "title": "严格像的 projective Kummer 实现与全局范数",
-      "summary": "将原长度 b_p n-min(e,n) 的严格像整地嵌入较小 projective compositum 上 θ^{-1} Kummer 子模，不因 p 指数 restriction 丢失。标量反演使全非循环 translation 扩张的 Hasse norm 与 weak-approximation 障碍均为偶部，故原奇严格 Kummer 类有真正全局 norm 代表且原像在 Σ 全为 N次方；剩余为 Σ 外除子 N整倍的独立类群问题。"
+      "number": 1549,
+      "source": "notes/2026-12-09-the-fixed-degree-fourteen-polynomial-of-the-coefficient-225-theta-section-and-its-full-inert-order.md",
+      "source_blob": "dfa8dccb9be3d0aded347a5568e8972d895f1d04",
+      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
+      "title": "完整惰性主部判据的显式十四次多项式",
+      "summary": "原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。"
     }
   ]
 }
