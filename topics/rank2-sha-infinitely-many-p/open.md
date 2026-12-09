@@ -4,7 +4,15 @@
 
 [本页在R1484前的完整归档](notes/2026-12-09-open-before-R1484-93f20194e93e.md)保留全部此前公式、未决入口及更早归档，只有相对链接基准作了调整。以下把当前最直接的任务放在前面；归档中的未决命题仍可继续使用。
 
-## 当前前沿：R1488–R1492已付清的投影与仍需的非零
+## R1494–R1495：已经取得的实际首导与条件坐标
+
+R1494在原AH-II全局椭圆单位上完成了整除和标记比较：$z=tZ$，且无论通常Selmer余维是否多出Sha方向，$Z_0$始终在真实strict Mordell–Weil直线上。若多出方向则整个$Z_0$为零；否则其系数为原Rubin二阶项除以已证非零的指定混合高度。两个显式Robert乘积的联合根式域精确等于这个**原首导**两点组合的除法域，次数为$p^{2\max(n-v_p(d),0)}$。实际辅助素数处的两个幂剩余读取同一个$d$。下一待证点是原乘积在无穷研究$p$处不是所有层的幂；原始Mordell–Weil组合自身的除法域满射已经证明，不能替代此点。[R1494](results/R1494-the-global-robert-derivative-and-its-actual-two-point-division-fields.md)
+
+R1495给原列塔的真实ordinary算子和全部系数权重。完整旧图落在单一projective CM轨道，且固定旧纤维上的每个实际等型代表保留原条件首阶；这只比较同一个研究参数处的值。两变量完整条件给积分$I^2$，近对角转动的误差无有限Fourier额外分母。与此同时，原$H_X$全部可能补方向仅$(0,1),(2,1)$，原$H_S$仅$(0,1)$；完整条件对数再强制没有非零shear，包括任意中心标量。须构造能控制别的实际旧状态的算术关系，不能由CM等型或原条件自行断言任意旋转仍消失。[R1495](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)
+
+现正在逐字核查的三个后续构造是：固定private理想范数将原有理函数精确送到同一Robert单位；Robert首导的有限层式降到首邻Vélu曲线的固定old标Miller函数；所有平移椭圆零分量分解后余截面的真实有限层Fourier分母。它们尚未登记为已证，也尚未提供无穷研究$p$的非零命题。
+
+## 当前前沿：R1488–R1493已付清的投影与仍需的非零
 
 **第二虚二次CM分支已经实际检验。** R1488选出了原旧表中具有两个虚二次CM结构的真实非零傅里叶行，物理第二槽的膨胀是 $6$。第二CM场的角导数乘积，其第 $103$ 个系数非零。R1490保留旧 $2,3,5$ 的真实局部向量，证明两条第二CM场普通分支的整条线性Petersson族相同，因而这个差的原普通投影恰为零。不能把该系数非零或四条分支的存在用作原 $J_{w,p}$ 非零。[R1488](results/R1488-a-visible-doubly-cm-factor-and-its-four-ordinary-branches.md)、[R1490](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)
 
@@ -13,18 +21,18 @@
 **辅助轴滤子与完整旧格已能整控制。** R1491在原 $\pi_{1296}$ 的普通表上构造真实有限有理轴算子，保持原质量和首导，杀掉指定有限双向矩。若 $u=\lfloor(H-1)/(p-1)\rfloor$，精确最优分母代价是 $e_H=2(u+v_p(u!))$；$H=p-1$ 时无分母。双根滤子保持原两变量条件零。辅助素数可同时使所有Artinian提升不新分歧、整个树球旧格自对偶且球投影系数为单位。仍须证明真实非对角研究旋转后的原首导受控；只对原向量或对角平移的条件恒等式不够。[R1491](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)
 
 **惯素数的超收敛和完整投影缺口已经补上。** 对惯于 $K$ 且分裂实际有限组实二次自扭场的研究素数，集合密度至少 $1/16$，R1492把完整原Hamilton角导数级数 $\mathscr D$ 构造成真正权二超收敛尖点形式，并证明
-$
+$$
 \mathcal P_{<1}\mathscr D=-24A_p f_{300}^{(30)}/\delta.
-$
+$$
 两个signed根、全部prime-to-$p$ contents、旧三处Euler因子和原未细分球向量均保留。其微分无超奇异环带留数；在proper modular cohomology的完整原 $f_{300}$ 旧分量中，右边就是整个类，不留额外unit-root方向。每个Fourier系数还等于原 $E_{225}[p]$ 固定端点上的实际除点范数相对积分之和。单个绝对 $d\log$ 在穿孔椭圆曲线上只有Tate斜率一，不能丢掉端点后替代这个比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
 
 **惯性高度与通常有限性的反向也已补齐。** R1493在全部良好惯p证明指定混合高度不在任何有限代数对数线性张成中；其Mordell–Weil反循环配对非退化。真实signed Bockstein与几何高度只在至少一边strict的地方比较，已足以证明已知两维 $F=K_p$ 子空间非退化；额外Sha方向仍被保留。对充分大适用惯p，
-$
+$$
 A_p\ne0\quad\Longleftrightarrow\quad
 \operatorname{ord}_{t=0}\mathscr L_{225}=2
 \quad\Longleftrightarrow\quad
 \#\Sha(E_{225}/\mathbf Q)[p^\infty]<\infty .
-$
+$$
 这使惯性投影也成为双向判据，尚须证明无穷多个研究素数通过它。[R1493](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)
 
 现在惯性路线要付的是这一**原分量**对无穷多个研究素数非零，或把它与已知非零混合高度的真实标记扩张连接。超收敛源本身非零、相对路径的存在、适用素数正密度均不单独完成任务。普通路线同时继续检查原测度在实际Igusa塔及有限CM分支投影下的条件零是否保持；任何尚未付清的真作用或共同相位都不得作为已证输入。
