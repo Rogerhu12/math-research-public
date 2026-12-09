@@ -1,0 +1,169 @@
+name: Measure the two original material residuals on every native cubic and both turning cells
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-native-reference-defects.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+        piece: [0,1,2,3,4,5]
+    env:
+      RULE_SIDE: ${{ matrix.side }}-${{ matrix.piece }}
+      SIDE: ${{ matrix.side }}
+      PIECE: ${{ matrix.piece }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the numerical source and prepare the fixed angular arithmetic
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/phys"
+          cd "$RUNNER_TEMP/phys"
+          python -m py_compile r623_native_reference_material_defects.py
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC r623_verified_cap_synthesis.cpp -o "$RUNNER_TEMP/nativefft.so"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/native/bank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/native/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          artifact-ids: '16247041386'
+          path: ${{ runner.temp }}/native/nominal
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48229793236
+          artifact-ids: '16249881685'
+          path: ${{ runner.temp }}/native/turn-south
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48229793236
+          artifact-ids: '16250060546'
+          path: ${{ runner.temp }}/native/turn-north
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: two-meridian-physical-traces-${{ matrix.side }}-48222798908
+          path: ${{ runner.temp }}/fields/traces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: two-meridian-physical-interiors-${{ matrix.side }}-48222798908
+          path: ${{ runner.temp }}/fields/interior
+      - name: Read exact cubic intersections, physical moments, and the unretained primitive
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          parent=$$
+          (while sleep 2200; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          guard=$!
+          trap 'kill "$guard" 2>/dev/null || true' EXIT
+          python "$t/phys/r623_native_reference_material_defects.py" piece "$t/native" "$t/fields" "$SIDE" "$PIECE" 6 "$t/nativefft.so" "$t/result"
+          cp "$t/bk-rules/"*.jsonl "$t/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-cubic-weak-${{ matrix.side }}-${{ matrix.piece }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
+  collect:
+    needs: physical
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/native/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          path: ${{ runner.temp }}/native/extra
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: original-cubic-weak-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/native/pieces
+      - name: Join the original shared material nodes and both physical weight families
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cp -a "$t/bk-rules" "$t/native/rules"
+          python "$PHYS/r623_native_reference_material_defects.py" join "$t/native" "$t/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-native-material-reference-defects-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
