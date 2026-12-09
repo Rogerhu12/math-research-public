@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1497（固定Hamilton壳通过真实同源范数恢复原Robert系统）**。固定原Hamilton壳的private split理想，将原E225有理函数的同源范数商精确写成两old拉回及Robert函数的非零整数次幂。右μ6自由轨道给真六次根，范数固定性消去全部未知常数；原导子在2与δ的primitive惯性逐项杀去两old项，故同一TpE系统等于−d倍实际Robert类，smoothing比例在除有限素数后为单位，无t或p损。有限χ导数的两根式域因此完全相同。另从BFK/BKT实际单位矩及Gm Tate比较读取原壳切值log V和纯塔A_p，未声称整个polylog étale比较。固定壳的非零private赋值仍未给无穷研究p上的首导非零。[完整证明](results/R1497-a-fixed-hamilton-shell-recovers-the-original-robert-system.md)。
+
 - **R1496（原Robert首导的惯性剩余、首邻同源与完整Miller乘积）**。把真实(7)-平滑Robert两根式整下降到Bn=K(fp^n)Dn，保留c反号及全部χ权。联合Kummer满射与末层射线无交使辅助惯素ℓ可同时满足Frob=c、v_p(ℓ+1)=n恰好并独立指定两点的真实平移；norm-one圆上的单一幂剩余精确读取原d。首p循环同源的Vélu范数中每个未知归一常数逐s配对消去，继而用固定old点的Miller函数和真实τ(7)权得到−42倍比较。第一层的带i重数主除子经Weil互反给原首导的完整Miller乘积，未损失一个p次幂，所有旧标和指数保留。尚须证明该指定完整乘积对无穷研究p非幂，单项或primitive两点组合非零不替代它。[完整证明](results/R1496-the-marked-inert-robert-residue-and-its-first-isogeny-miller-formula.md)。
 
 - **R1495（原始列塔ordinary测度、真实谱分量及全部条件消失坐标）**。保留原列测度与Sym^k系数证明实际Igusa U_p=α^{k+1}[α]及tame Hecke，双步完整邻接含回溯给真实中央Weil因子的projective谱；原完整旧图各落单一norm-twist轨道，固定旧纤维上每个实际等型分量等于原表的固定比例，故完整条件首阶可转移到该代表而不擅自旋转。两单位首阶为积分I²条件，近对角转动有无有限Fourier分母的定量界。进一步由真unit-mask的代数germ、复Hermitian界及Haar一致下界把全部p依赖补方向限制为实际椭圆零线；真六阶式证明H_X仅(0,1),(2,1)，H_S仅(0,1)。径向非单位环与一个实际混合矩证明任何完整条件log消失坐标都无非零shear，包括允许任意中心标量的情形。不把条件传播到未控制的old状态，也未证明无穷研究p上的首导非零。[完整证明](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)。

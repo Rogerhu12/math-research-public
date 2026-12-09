@@ -307,3 +307,7 @@
 2026-12-09 07:09:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1496。把真实(7)-平滑Robert两根式整下降到Bn=K(fp^n)Dn，保留c反号及全部χ权。联合Kummer满射与末层射线无交使辅助惯素ℓ可同时满足Frob=c、v_p(ℓ+1)=n恰好并独立指定两点的真实平移；norm-one圆上的单一幂剩余精确读取原d。首p循环同源的Vélu范数中每个未知归一常数逐s配对消去，继而用固定old点的Miller函数和真实τ(7)权得到−42倍比较。第一层的带i重数主除子经Weil互反给原首导的完整Miller乘积，未损失一个p次幂，所有旧标和指数保留。尚须证明该指定完整乘积对无穷研究p非幂，单项或primitive两点组合非零不替代它。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 07:09:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 07:19:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1497。固定原Hamilton壳的private split理想，将原E225有理函数的同源范数商精确写成两old拉回及Robert函数的非零整数次幂。右μ6自由轨道给真六次根，范数固定性消去全部未知常数；原导子在2与δ的primitive惯性逐项杀去两old项，故同一TpE系统等于−d倍实际Robert类，smoothing比例在除有限素数后为单位，无t或p损。有限χ导数的两根式域因此完全相同。另从BFK/BKT实际单位矩及Gm Tate比较读取原壳切值log V和纯塔A_p，未声称整个polylog étale比较。固定壳的非零private赋值仍未给无穷研究p上的首导非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 07:19:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
