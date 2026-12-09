@@ -91,6 +91,31 @@ $
 
 正列是秩二与已证秩零的组合，负列均为秩一与秩一。两组三进表示不同：$\pi_{-50}$ 的深度为二分之一，相邻项无原低分量；$\pi_{10}$ 深度为零，指定范数七移动精确保留 $+1/2$ 原低分量。将第一组移至正列会令全质量为零，所以不能清分母后再除掉该质量来保住第二组的半项。四变量交换在三、五处的完整共轭保持高列，并未证明原中心条件在全部好 Hecke 轨道上成立。继续工作的对象是原未归一化恒等式及所有真实旧分量。[三周期与完整三进邻项](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)
 
+
+## 完整三进旁分支与新的原始反对称输入
+
+R1458对上表两组负列证明了完整 ordinary trivial-tame 分布恒零：逐个非平凡纯 wild 角色的全球根号为负，primitive 球父项逐纤维消去，最后由有界性消去平凡角色。R1461进一步用 CM 范数自扭证明，固定其余全部旧标、仅在 $3$ 处作负范数类移动时，原分裂研究素整树上的值都为零，包含全部角、两端父项及所有测试核。正范数类和同时改变其他旧位的移动不适用此消零。[完整 wild 分布](results/R1458-vanishing-of-the-complete-ordinary-wild-distributions-in-the-two-rank-one-ternary-sectors.md) · [范数自扭与整个紧群首阶项](results/R1461-two-residual-ordinary-packets-and-the-full-compact-ternary-first-jet.md)
+
+R1459只在第一输出槽移 $Q=\Omega/9$，保留原 $C$ 第二槽中心及 native $s_0$ 中心。真实两个选择都给非零的 $s_0\boxtimes E_{324}+\omega^2E_{-648}\boxtimes E_4$；输出为 $E_{-180000}\boxtimes E_{225}$ 与 $E_{-1800}\boxtimes E_{22500}$。不能以两个选择互减消掉第二项。两种原选择的残项各处于同一 $\pi_{-40}$、$\pi_{100}$ 的低高行，原正六倍权矩已证其转移比例非零；若 $D,D'$ 都坏，则 $\pi_{-40}$ 整个 $\mathrm{GL}_2(\mathbf Z_3)$ 旧紧轨的原单位环质量与首对数均零。四变量余项仍会因此遮住正高行非零质量。[第一槽的完整双项](results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md)
+
+R1460完整计算 $B_{5,\infty}$ 的范数七壳。其两个非轴 Möbius 代换为
+$
+h_A(t)=(4t+1)/(5t-4),\quad h_B(t)=(t-2)/(-10t-1).
+$
+每个旧角色须配真实研究素 $\mu_6$ 角色，而且先复合 $h_i$ 再作角投影。此前命名曲线只占平凡角，另五角与两个原低线均不能删除；原十二角核微分独立尚未证明它们的积分非零。[保留全部角的 Hecke 式](results/R1460-the-complete-good-seven-relation-with-all-old-and-study-prime-angular-components.md)
+
+R1462构造一个新的完整原始二元截面 $F$，在与 R1406 相同的实际 $B$ 和 $72/360$ 度框架下有
+$
+\Pi F=c_N(s_0\boxtimes r-r\boxtimes s_0),\qquad
+\Pi B_*F=c_O b_0\boxtimes b,\qquad c_Nc_O\ne0,
+$
+其中 $s_0,r$ 分别属于秩零 $E_{-8},E_{-32}$，$b_0,b$ 分别属于原 $E_{-20000},E_{-200}$。两个截面同时旋转不变，故任一单槽平均已等于 $\Pi$。若 $D'$ 坏，$B_*F$ 的两槽都满足以 $m(b_0)$ 为中心且保留全部余变量的条件。原对数精确为
+$
+J(F)=2c_Nc\,e(s_0)e(r)(m(s_0)-m(r)),\qquad
+J(B_*F)=-c_Oc\,e(b_0)L(b).
+$
+这是同一原始截面的两个坐标读法；未经平均的五进图必须完整保留，不能在施加 $B$ 前把 $F$ 换成 $\Pi F$。两曲线对同属 $\pi_{-2}$，五处两个非平立方角色各有局部投影范数 $1/5$。当前继续完整五处关系和实际研究素核；这个局部非零尚未证明右端原 $L(b)$ 在无穷研究素上非零。[完整原始截面与相位](results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md)
+
 ## 整同余投影后的所有新除子
 
 R1448在预先指定的有限分裂素集及各旗深上，证明原整个旧空间与每条真标记旗正交。对每个直和项只改变一个素数的有限直和，整好 Hecke 代数含
