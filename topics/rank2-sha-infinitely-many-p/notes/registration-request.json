@@ -1,14 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ead2988a869285886773c6852636d815ed429f61",
+  "reviewed_commit": "559f0cadf154210903d04581d28caf7cdfafbe2b",
   "entries": [
     {
-      "number": 1501,
-      "source": "notes/2026-12-09-the-exact-finite-index-and-the-translation-support-of-the-two-original-ordinary-theta-graphs.md",
-      "source_blob": "e24817428683e9a5cfda48def681ca264099a429",
-      "result": "results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md",
-      "title": "原两theta图的整有限商、统一频带逆与不可省略的真实平移",
-      "summary": "原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。"
+      "number": 1502,
+      "source": "notes/2026-12-09-fixed-torsion-differentials-after-cartier-descent-and-the-complete-weighted-hamilton-germ-at-an-inert-prime.md",
+      "source_blob": "898551f97ea335b8f029b47179b5cbfe7a9cdcab",
+      "result": "results/R1502-fixed-old-torsion-differentials-and-the-nonzero-complete-weighted-robert-germ.md",
+      "title": "固定旧挠点的Cartier微分与实际全权Robert形式函数的非消失",
+      "summary": "在原648标及真平滑下构造有理C_p和规范第二类Z_p，证明其加法、真实旧torsion值及三个完整Cartier下降式；用Lin–Wang已刊五临界点定理保证每个实际旧极的Z(B)非零，六元轨三留数列逐p保持满秩。Honda参数及Z_p在k(E)上超越，三个全形式微分因而独立。进一步对真正全部tame×wild加权函数取形式子群的阿贝尔闭包，区分42个全局标签与其余满投影，找到不被任何行抵消的实际极，证明全函数在每个充分大惯p非零。原指定第p²(p²−1)项及无穷p上的非幂仍须证明。"
+    },
+    {
+      "number": 1503,
+      "source": "notes/2026-12-09-a-full-angular-trace-of-weight-one-in-the-first-anticyclotomic-field-of-the-coefficient-225-curve.md",
+      "source_blob": "3815468d14770f55de9b1370bc2a6c20203e043d",
+      "result": "results/R1503-the-full-anticyclotomic-trace-and-its-exact-third-digit-test.md",
+      "title": "第一个反圆分层中的完整原标角迹及精确第三数字判据",
+      "summary": "在p≡−1模90的原固定曲线上，把完整old对数导数按所有循环p²子群的实际角度聚合为全局ξ_p∈D_1。两级真实同源范数及Néron微分证明正赋值，父项逐线付清。二次群环权模p等于σ²(σ−1)^(p−3)，结合D_1,p唯一weak break一，严格得ν_D(ξ_p)≥3，且等于3恰当原局部首导为单位；对p|k的高阶情形保留正确单向界。原norm分布、逆different及无穷固定射线还给真无权迹为零。判据仍未证明在无穷研究p取到最小值。"
     }
   ]
 }
