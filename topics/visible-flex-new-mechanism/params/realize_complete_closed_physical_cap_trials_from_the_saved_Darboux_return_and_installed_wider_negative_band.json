@@ -1,0 +1,15 @@
+{
+  "source": "7e70b4561d6b1a9a04b8a55868876eeabedbad35",
+  "spatial_parent": 48381081638,
+  "spatial_artifact": 16325771306,
+  "spatial_sha256": "04dd3aa11e9030099e05845b4b88c5ffde1fb41e905394b68dd5cef7edbeabbf",
+  "whole_pole_return": 48385071777,
+  "pole_artifact": 16323643873,
+  "pole_sha256": "924f46221358da71c6554e70c015b46466145085d3968a17d8262d9c4cb54ffd",
+  "clamped_world_directions": 8,
+  "independent": [
+    171,
+    274
+  ],
+  "world_collar_width": 0.06
+}
