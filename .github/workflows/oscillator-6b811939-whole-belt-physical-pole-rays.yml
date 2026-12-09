@@ -60,6 +60,6 @@ jobs:
                   assert pathlib.PurePath(name).name==name
                   if name.endswith('.js'): ((pathlib.Path('.') if name=='r389_receiver_core.js' else p)/name).write_text(data)
           b=subprocess.check_output(['node','--max-old-space-size=5000','disk/read_registered_pole.js'])
-          z=json.loads(b); assert len(z)==3 and min(a['minJ'] for a in z)>0
+          z=json.loads(b); assert [(a['N'],a['nq']) for a in z]==[(420,40),(840,72),(1440,96)]
           print(b.decode().strip()); print('Full cold stdout',len(b),hashlib.sha256(b).hexdigest())
           PY
