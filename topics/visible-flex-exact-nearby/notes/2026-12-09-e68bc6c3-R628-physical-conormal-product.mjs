@@ -76,7 +76,7 @@ const tmp=new URL('./.r628-full-angular-conormal-'+process.pid+'.mjs',import.met
 writeFileSync(tmp,code,{flag:'wx'});
 try{
  const {angularProductAtWitness}=await import(tmp.href), packet=readBalancedMeridianInput(process.argv[2]);
- const source=process.argv[3],out=process.argv[4];
+ const source=join(process.argv[3],'calibrated-original-polar-rows-48288526509'),out=process.argv[4];
  for(let e=0;e<2;e++){
   const row=angularProductAtWitness(packet.cutState,JSON.parse(readFileSync(join(source,'calibrated-cap-'+e+'.json'))));
   writeFileSync(join(out,'calibrated-cap-'+e+'.json'),JSON.stringify(row)+'\n');
