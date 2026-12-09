@@ -15,8 +15,9 @@ C=C.replace(needle,'''I gd=t0*t2-sq(t1);
  if(gd.l>0){
    I trace=(t2*b0-2*t1*b1+t0*b2)/gd,det=(b0*b2-sq(b1))/gd;
    I discriminant=nonnegative(sq(trace)-4*det);
-   center_k[0]=.5*(trace-root(discriminant));
-   center_k[1]=.5*(trace+root(discriminant));
+   I gap=discriminant.l>0?root(discriminant):I(0,nextafter(sqrt(discriminant.h),INFINITY));
+   center_k[0]=.5*(trace-gap);
+   center_k[1]=.5*(trace+gap);
  }
  '''+needle)
 C+=r'''
@@ -76,6 +77,6 @@ def main():
     base=spline.CPP.split('int main(int argc,char**argv){')[0].replace('constexpr int n=81,m=73;',f'constexpr int n={K.shape[1]},m={K.shape[2]};')
     Path('point-scale.cpp').write_text(base+finite_cov.SOURCE.split('double nupper')[0]+PRE+C)
     subprocess.run(['g++','-O3','-std=c++17','-ffp-contract=off','-fno-fast-math','point-scale.cpp','-o','point-scale'],check=True)
-    outp=subprocess.run(['./point-scale'],check=True,capture_output=True,text=True).stdout;print(outp,flush=True)
+    pr=subprocess.run(['./point-scale'],capture_output=True,text=True);print(pr.stderr[-1800:],flush=True);pr.check_returncode();outp=pr.stdout;print(outp,flush=True)
     (out/'world-time-spline-sites.bin').unlink();(out/'endpoint-point-and-normalization-counts.txt').write_text(outp)
 if __name__=='__main__':main()
