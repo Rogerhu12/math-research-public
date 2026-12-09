@@ -15,10 +15,10 @@ Write \(\Theta_{b,tN,\sigma}\) for the original R607 partial evolution in \(Z_\s
  \max(T_\sigma',1/T_\sigma')\le\Lambda=\exp(.000072405547/.0009),\qquad
  |T_\sigma(Y)-Y|\le m .
 \]
-The real speed difference for the unshifted selected field in \(Y\) has integral at most \(\Lambda(5.181350\,10^{-6})+3.056446\,10^{-8}\). The scalar term uses the exact parameter derivative \(B\circ T_\sigma/T_\sigma'\); the second term is the pure-metric comparison. Along **any** real trajectory the unsigned change of the two endpoint readouts from this part together is bounded by
+The real speed difference for the unshifted selected field in \(Y\) has integral at most \(\Lambda(1.00002)(5.181350\,10^{-6})+3.056446\,10^{-8}\). The scalar term retains the original aligned-clock Jacobian factor \(1.00002\) and uses the exact parameter derivative \(B\circ T_\sigma/T_\sigma'\); the second term is the pure-metric comparison. Along **any** real trajectory the unsigned change of the two endpoint readouts from this part together is bounded by
 \[
- E=2(1.222896)(1.01011)[\Lambda(5.181350\,10^{-6})+3.056446\,10^{-8}]
-       <.00001394851 .                                                   \tag{1}
+ E=2(1.222896)(1.01011)[\Lambda(1.00002)(5.181350\,10^{-6})+3.056446\,10^{-8}]
+       <.00001394880 .                                                   \tag{1}
 \]
 
 Now follow the actual trajectory of \(v_*+a\), for each sign. Evaluate \(X=Z_\sigma^{-1}(T_\sigma(Y))\) there. Write \(Q=-wC/\sqrt W\), \(z=w\sqrt{-K}\), and use a star or a \(b\) subscript for the unshifted new field or the original R607 field, evaluated at the aligned material times. The part of \(dL_\sigma\) due to the additional constant is exactly
