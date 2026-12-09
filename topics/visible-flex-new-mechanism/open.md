@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-Γ20第60静球有连续reach≥1.01及D<10.099882590。修订真边的负K闭带覆盖$-1/16\le s\le1/4$，其中两侧1/64的所有有序法球已严过。[真负带法管](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。第87实体安装宽带后，独立盘log峰约.1483，有限点径10.092896。整盘以实边形算子、正则极点和六圈世界闭合联解，自由径规使独立极点散度1.48383降到.098255，Codazzi峰仍2.768。其八列C²实体回投有15级全拒，径靶细网|K|=1.170879；20模边矩仅部分符号支分离。当前从实际场逐角解三维端点方程，整帽共长子午线和剩余两项Gram另价。完整共同径规、混合全管仍欠。[整盘与真实回执](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md)。
+Γ20第60静球已证reach≥1.01及D<10.099882590。修订真边的负K带两侧各1/64的全部有序法球已证。[真负带法管](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。在宽带第87静球上释放夹持径规及8列世界场，4个接受步使独立log峰.1508764降至.1464502，细焦.9999883、有限球比.995757，尚欠该物连续管与1ppm。另一单极实体经注册逆图及逐角三维端点方程已有7个真实步，后13步的独立回放在跑。整Cartesian极架返回的独立姿态散幅.0407895、点散度半径.0703334，仍须修实体。[单极与全张量](results/R940-the-corrected-gamma20-rim-and-one-flat-pole-are-joined-by-a-smooth-unit-tangent-endpoint-equation-at-every-cap-angle.md)；[全极架与实际四步](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
 
 
 ## D cap　Bour闭环的全局共同度量
