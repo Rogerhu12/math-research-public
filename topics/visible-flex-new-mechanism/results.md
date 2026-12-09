@@ -370,3 +370,5 @@
 - [真实八层cut线与独立第九层复用接口](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)及[512物整圈切弦幅门](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)；原有盘的线性场缺足够内部放大，仍须真非线性物。
 
 - [Rim-normal Jacobi density and its physical variation from two spatial jets](results/R940-the-jacobi-density-of-the-real-rim-normal-geodesics-has-a-covariant-physical-shape-response-using-only-two-spatial-jets.md)
+
+- [Joined quintic torus with a new whole-time tube at its true diameter and both terminal material motions](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#a-complete-change-of-the-physical-transition-and-a-sharp-initial-diameter)
