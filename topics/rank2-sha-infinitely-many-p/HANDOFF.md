@@ -39,3 +39,9 @@ $\alpha^2/\bar\alpha=\alpha^3/\chi_{\rm cyc}$ 的原纯三次 twist 被立方消
 先用 residual 消失与 wild 群环 Nakayama 杀掉基底类群的整个所需 tame 块，再用真交换子 transgression、Ext 的 tame 消失及全部局部 strict 条件证明 $\ker c\simeq\ker(\partial_x:M_n\to S_n)/S_nx$。因此长度恰为 $\ell M_n-n-\ell\operatorname{im}\partial_x$，最后一项至多 $n$。这是一条准确的单行 cup 方程；若原 strict rank 为 $1+b\ge3$，它仍留下至少 $b-1$ 个真方向，不能靠已知 MW 高度或高阶提升障碍把它们排除。继续求独立的跨研究素数上界。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
 
 实际同步：2026-12-09 14:25:59 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ecb878c7dbe2f7a834c62e3b043345f9fa714638**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540补证：有限 sigma 截断给出的原两系数完整式
+
+用同一固定模型的超几何积分 $V$、zeta 系数 $U$ 与 $B=\sigma(z(u))/u$，严格恒等式 $t^bD_b(t^{-1})=gB(\beta^6tg^6)B(t)^{-p}$ 计算秩 $b=(p-1)/6$ 的真实 étale 除子多项式。全部两位只需固定级数前 $b$ 项及 $\beta\bmod p^3$，唯一潜在 $p$ 分母由 $(1-\beta^{p-1})/p$ 支付。非零核上 $H=-pZ=D^2\psi_\beta/(2D\psi_\beta)=X^2Y(3D_b''/D_b'+(7S+4c)/(2S(S+c)))$；原两迹遂仅含 $D_b$、其两导数及四个固定旧 $R_s$。除以 $p$ 之前按两位多项式取余，保留全部 carry。还没有证明该完整系数跨研究素数非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:34:38 UTC，Actions run 48325483459 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7acc4e6057355405fa8f9422b4b87c48c516c5a4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
