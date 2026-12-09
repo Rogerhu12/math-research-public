@@ -98,3 +98,7 @@ The integral source and complete Gaussian spectral packet are now fixed in one c
 ## After R57.181: the true 72-mark horizontal sum
 
 The original first-order predicate is now exactly the first coefficient of the rational ordinary conductor-73 toric period over Q(sqrt(-3)), with the unique tame character cancelling the horizontal fibre. Its literal 72 off-axis neighbors include the transported angular generators, not just projective flags. The complete signed sum in (6), computed from the first Brandt response, must be proved nonzero for an unbounded set of study primes. The class-number-one untwisted period is a unit reference and cannot replace the quadratic 73 test.
+
+## After R57.182: the full logarithmic test on fixed theta spaces
+
+The two original moments are now exact second derivatives of bounded three-variable unit measures built from fixed algebraic theta tensors. Formula (11) retains the whole logarithm of kappa*x_1*x_2^2*x_3; no direction logarithm or mixed term can be removed. The finite operators Q_pi=M/bar_pi describe the trivial-character average only. The five polynomial contractions in (12) follow from unconditional zero-order vanishing and do not evaluate the logarithmic weight. The remaining work is nonvanishing of the complete second derivative for unbounded study primes, or a common nonzero algebraic numerator with a net all-place bound. Nontrivial torsion-character projections must carry their own phases.

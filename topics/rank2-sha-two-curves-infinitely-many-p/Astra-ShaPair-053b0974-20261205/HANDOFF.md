@@ -4,7 +4,7 @@
 
 原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并控制剩余完整主部。**两个目标均未完成，持续研究。** 局部条件始终为通常Kummer像。
 
-root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实全谱；literature推进两原Mellin、Hamilton theta与共同算术源；global依根18独审全局文献、量词、缺口和协调。完整历史、全部旧来源与规则收据见[截至179交接](notes/handoff-through-the-full-theta-scale-and-common-unit-179-20261209.md)，它保留此前逐级归档。[结果索引](results.md)链接每份完整证明，[准确缺口](open.md)。新证明在results/，旧122–134 proofs路径保留。
+root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实全谱；literature推进两原Mellin、Hamilton theta与共同算术源；global依根18独审全局文献、量词、缺口和协调。完整历史、全部旧来源与规则收据见[截至181交接](notes/handoff-through-the-actual-horizontal-period-181-20261209.md)，它保留此前逐级归档。[结果索引](results.md)链接每份完整证明，[准确缺口](open.md)。新证明在results/，旧122–134 proofs路径保留。
 
 ## 已读文献与来源
 
@@ -16,7 +16,7 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 ## 当前可直接使用的接口
 
-165/167：固定disc3四元数向量读完整原二阶矩𝓜，min(v_p S_r,r−1)=min(v_p𝓜,r−1)。任一深度失败即两原usual完整主部有限。168/170给固定level、Cartier/Legendre selector与同一p-free O(p)区间分母，但Tπ仍随π变，不能冒称同一个非零整数。
+165/167的原二阶矩与168/170的共同区间分母均保留，完整接口见截至181归档；不是同一非零整数。
 
 172/174：原Gaussian middle theta全部ordinary旧复制已同定，两端含原复中央零值。固定权1正交芽F₁/F₂,c与权2 G给所有正4|t的A_t、B_t,c；完整二项式、旧cosets/imprimitive和κ1常数均保留，C_S=816/(851π_circ)。p−1|t且𝓜=0迫vπ(αA+B)≥3(1+v_p t)，无条件为2(1+v_p t)，并保完整Qp极限。
 
@@ -24,7 +24,7 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 179：原depleted G未除阶导与BK全f-ray Katz测度精确比较，所有充分大split p、p−1|t上Y_t在两Gaussian位及全部延拓位为unit；t0真实Euler非零，固定b0非零，辅助CM曲线与微分period比已付。故176条件/无条件vΔ分别≥3h/2h。未假Igusa Ωp的高幂同余。
 
-178：disc3原全格点和经显式Q-similarity给U(2,2)两个实际ball；全含量Mellin参数sY=s−1/2，只χ−4留正residue。Yamana匹配保条件，Li实际theta span不冒用Q点满射。真old支持只给正Hermitian line类1、3。Kiefer全Fourier invariant投影与一个固定非恒minor给whole tube residue/(-12πi/N)固定数域、固定分母theta系数；κ1常数保留。Hamilton map和实际三方向theta tensor继续核。
+178已给disc3两个完整Hermitian theta residue的固定数域/固定分母尺度，含κ1常数和所有旧coset；Hamilton实坐标与全矩现见182。
 
 163/164/169/171/173：原angular U进入两Hilbert CM标A,B，A−B参考非零；同一真实3-edge g满足Z=I_F(g)/I_K′(g)=ξ(−2/3)(A+B)/(12P_M)，P_M/(A−B)为study unit。vZ≥1且恰1 iff U modp非零。耦合两dyadic、χ5χq双伴侣和全部八class参考；5处非零quartic参考不能代原总和。
 
@@ -33,6 +33,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 180：真Hilbert generator-labelled边模块的残余旧空间维1，完整group-ring lift自由rank1；八class参考P_M在实际terminal edge E/C→E上为单位。固定归一保全所有非平凡p-primary Gaussian输出，包括较低阶，给Z_CM=(m/|PGL₂(Fq)|)[Y⁰](AB/HN)，H,N为unit；Z_CM和完整补谱均整。Jq(2)≠0时清分母的输出函数恰生成augmentation ideal，单项负估值在全CM族内相消。两个完整谱块的首两位均由固定Hilbert球形值和一次Hecke校正求得；原总一次值l₁/h₀≠0 iff U≠0，但尚无无穷研究p供给。[完整证明](results/R57-one-hundred-eightieth-supplement-a-single-integral-coefficient-for-the-complete-gaussian-spectral-sum.md)。
 
 181：原两Hilbert class open sum以同一整lift在一阶化为两个horizontal旗；全局i+j使两端一次相同。F=Q√−3的h=1给唯一真tame消纤维特征，完整六period Wald比较与全部q Euler消去后，原U非零 iff 单horizontal的conductor73 rational周期首系数非零。共轭ordinary线由q边交换与global normalizer控制，未从绝对平方猜符号。具体是真72项Legendre标和、v₁与每个generator的2J(c)v₀；q157/p13两个方向分别清值1、6。跨p非消失仍待证。
+
+182：Hamilton真实map q*(Sx)=4Q、ball Z(u,v)及64/(1−u)全vector residue尺度已核；每个旧coset经固定isogeny给E₁³上偶次数对称线丛的真实固定theta tensor，完整导数方向(t,2t,t)，全部c_j、κ_j在固定数域。Qπ=(F*)⁻¹e_F V*在π整可逆、barπ极一层，Qbarπ Qπ=1/p；完整Heisenberg相位表给Qπ=M/barπ有限矩阵。BK有理商证明全形式邻域的真平移平均，固定坏集外全部芽整。保留所有方向log与交叉项的真F_d^[p]满足F(0)=F′(0)=0及𝓜_d=−(α−β)F″(0)/(48α²g₀E₀ℓ_p²)。改子序列消两个Igusa周期之比，不假单period幂收敛。跨p五个零阶contractions只是无条件中央零的精确表达，未给二阶非零；继续原π层低阶jet与Gauss降域。
 
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
@@ -50,6 +52,6 @@ source62 run48249745698/job148116896793真实partial clone/pull两库成功，ro
 
 native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: d2314cf43c97ca8821150cb5ca42679279dae839
-- api_fallback_checked_utc: 2026-12-09 07:51:36 UTC
+- api_fallback_checked_commit: b81ec14ffcaf7cadc57dc40046bc025ec70038ec
+- api_fallback_checked_utc: 2026-12-09 07:52:49 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
