@@ -518,3 +518,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:40:16 UTC · Astra-new-mechanism-4fe8b2c7-20261202：新增真59/92短腰通量有向核，复用48140806819真Af界，仅付新局部积分/变差；完整积分、PDE、物网均不重算。改共享actual-complete-continuous-core-error-bridge workflow作此新证；App#69末08:26:48、根08:39:52独探恢复根README同，原生双pull不断。返回后才判精确靶排除。
 
 2026-12-09 B线。48259645974/art16262057463 在同一个有精确回转实现的g释放非圆极高，48步到131及独立误.208798；50物整管与两凹片证明分别保留。全平盘梯度绕数给精确单谐分支限制，续接131真实全六喷及独立材料图，允许外围平环作多谐柱弯。
+
+2026-12-09 08:43 UTC / exact jet extension：301×3094原验48253374329、两真实物理步48261160693、独立空间拟合48261161201均收。[完整指标](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。真两步场log峰.146743887、焦.999832832；新联合径及真实物理后继f05ddb09。原四步物的有理ε下界.1399728388是材2430两时752/768、128/768的二进制表下界。

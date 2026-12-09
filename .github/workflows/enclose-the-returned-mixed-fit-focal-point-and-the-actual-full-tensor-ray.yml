@@ -1,0 +1,50 @@
+name: Enclose one returned mixed-jet focal point and the actual two-step torus Gram ray
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/enclose-the-focal-witness-of-the-actual-distinct-mixed-fit-and-the-two-phase-physical-gram-ray.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_off_knot_focal_violation_of_the_returned_mixed_jet_physical_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_missing_mixed_jets_of_a_complete_periodic_torus_to_true_irregular_spatial_data_and_a_curvature_reserve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_rebuild_one_complete_periodic_spatial_torus_from_the_selected_four_physical_steps_and_enclose_its_own_endpoint_diameters.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_one_exact_principal_curvature_ray_of_the_returned_spatial_torus_with_its_actual_initial_diameter.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: fitted-301-phase-spatial-torus-with-a-curvature-reserve-and-independent-endpoint-bounds
+          run-id: '48261161201'
+          path: fitted
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: expanded-physical-torus-under-verified-finite-loewner-rays-and-new-geometry-contacts
+          run-id: '48261160693'
+          path: current
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_off_knot_focal_violation_of_the_returned_mixed_jet_physical_torus.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: distinct-mixed-fit-exact-focal-and-actual-two-step-registered-gram-and-macro-inequalities
+          path: |
+            exact-returned-mixed-jet-level-focal-ray.json
+            actual-two-step-torus-directed-binary-floor-and-genuine-endpoint-budget.json

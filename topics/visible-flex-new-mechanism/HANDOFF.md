@@ -33,7 +33,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## C exact jet extension
 
-[四次真实三维更新和完整共同张量](results/R940-four-actual-supported-world-and-free-tensor-steps-reduce-both-metric-errors-and-retain-the-normalized-rolling-tests.md)，48248867071/art16258600637。此体真初径≤9.530759448，末材料/像幅≥2.879964993/1.132196149；241×2125站log峰.13805966、RMS .04462176，r=.9531三几何比.998564/.997003/.997430。[独立空间重建](results/R940-the-periodic-spatial-reconstruction-retains-both-macroscopic-endpoint-bounds-but-fails-its-interior-focal-test.md)真初径与内胞法曲率给D₀|κ|/10≥1.0059228238，已严格退役。[中点图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)处理内距≤2r的异号足。原四步体的301时复验48253374329运行中；连续全管、1ppm及固定g精化仍待完成。
+[301时、3094材的真实六层场与后续两次三维/整张量更新](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。原四步物在新增材点出现焦比1.004219566、log峰.176701407。48261160693/art16264341165的两个实际更新降到峰.146743887/RMS .045077457，焦/普通/异号.999832832/.996387436/.996558473；仍欠连续整管、共同g 1ppm及冻结精化。独立混合喷多项式末双宏有界，内胞焦比1.761585，另行有理复核。后继[将初D与全部真实半径导联立](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，实际两步父不重算。
 
 ## D cap　Bour 闭环的全局共同度量
 
