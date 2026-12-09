@@ -1,0 +1,308 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 532,
+  "actual_readback": {
+    "path": "results/runs/48225498913/extension-1-read-H080-fixed-sync-return310-after-the-513-exact-native-cycle-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 38632,
+    "sha256": "af291e71d9021827849608e56ed6f179aea4ca4bec951d935f60bd5668cd51e6",
+    "git_blob": "f0a08fc5208433739a8437e3cf2aab9049c98eff",
+    "ref": "b57da97f9ee3a9333e3b742247a26ea734b2a1a8"
+  },
+  "pure_execution": {
+    "run_id": 48225498913,
+    "job_id": 148036117988,
+    "source_commit": "c0d2500143c827cc55c6c2d7daed33d8d89a01aa",
+    "completed": true,
+    "source_integrations": 0,
+    "equilibrium_solves": 0
+  },
+  "physical_archive": {
+    "run_id": 48183125499,
+    "job_id": 147891141385,
+    "source_commit": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13",
+    "archive_id": 16247415902,
+    "archive_name": "q151-extension-48183125499-1-H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle",
+    "archive_bytes": 3842128,
+    "archive_sha256": "38ea3a8064da31396317b3035796a3ea73f32ca3a19364c8ac6e45f14884ca14"
+  },
+  "original_producer": [
+    "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+    "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f"
+  ],
+  "physical_request": [
+    "parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d.json",
+    "57aa97e0c9eba8e0ea4aab0e6ccad405a7b74cf6d8e076175ddb346601c4d7e0"
+  ],
+  "physical_job": [
+    "parameters/H080_fixed_sync_return310_continue_nine_steps_and_1999_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+    "1c4b29285a8b9f74d7ccf06c93c698da67c3e8c52b839001406498f95f74791b"
+  ],
+  "actual_stop": {
+    "source": [
+      "H080_return310_native_cycle_outer_stop.json",
+      6192,
+      "e2b37ff1de3f338ed25c17910105b13a7ae05a63cc22082bc9f6e39e460fae35"
+    ],
+    "type": "TimeoutError",
+    "error": "Saved accepted state and any completed reference border are retained"
+  },
+  "accepted_count": 10,
+  "previous_accepted_count": 9,
+  "accepted_prefix_verified": {
+    "previous_accepted": 9,
+    "current_accepted": 10,
+    "old_prefix_identical": true,
+    "original_381_receipt_identical": true,
+    "original_origin_identical": true,
+    "actual_timeout": true
+  },
+  "current": {
+    "source_rule": "g5t4096",
+    "x_sha256": "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator_identity": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+    "proper_pose": true,
+    "constraint_residual": 1.942890293094024e-16,
+    "projected_inf": 0.0001348164614848905,
+    "membrane_J": 0.009940271061528453,
+    "bending_J": 0.09246685506091752,
+    "shell_J": 0.10240712612244597,
+    "finger_J": 0,
+    "contact_J": 0.00029247575190384365,
+    "total_potential_J": 0.10269960187434982,
+    "finger_N": [
+      13.27063285452703,
+      13.265527251711841
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "amplitude_ratio": 1.3959243066156193,
+    "upper_drive_torque_Nm": -0.19891599728253637,
+    "lower_drive_torque_Nm": -0.20544557006165134,
+    "drive_torque_Nm": -0.4043615673441877,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0013750040754060664,
+      "middle_max": 0.002657980228790528,
+      "exterior_min": -0.014681474177895325,
+      "exterior_max": 0.007581019217213167,
+      "interior_min": -0.008667059212651275,
+      "interior_max": 0.01930023056403527
+    }
+  },
+  "current_x_d": [
+    "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  ],
+  "accepted_state": {
+    "source": [
+      "accepted_material_field.npz",
+      617466,
+      "8c534212643d0600aa5d16ee6725f49d128f228d9ff6477991fcbc3ae94fac73"
+    ],
+    "payload": [
+      "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+      "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "e340c6421c525832b23f956c40402c77c064f343baf06af91aae28abb309b645",
+      "4a3e11aabea22aaeb64fe2bca2eb9cc36683753cf0ee4bee17960169497fb22b"
+    ],
+    "radius": 0.00002648546808061496
+  },
+  "newly_accepted_step": {
+    "i": 9,
+    "x": "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "alpha": 1,
+    "residual": 0.0001348164614848905,
+    "shift": 25.534564998434107
+  },
+  "latest_direction": {
+    "source": [
+      "material_search_after_measured_trials/10/registered_fine_gram.npz",
+      84884,
+      "23de2e0a80c0486e8383b980213d57469fa1d748bffe914b8f288e34f33ec57e"
+    ],
+    "x": "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "delta": "178ccb32dea55602da1faee6ffe9878bcb8432c5c620fc95e38c550e7b25f38d",
+    "projected": "d7527e0a4f3b49fb951e612e04073484d4fd881cb2631fb401f37ddb03f479de",
+    "mode": "registered_fine_gram",
+    "iteration": 10,
+    "projected_work_Nmm": -1.5075954485943429e-9,
+    "radius": 0.00002648546808061496
+  },
+  "actual_trials": {
+    "columns": [
+      "alpha",
+      "x",
+      "d",
+      "source"
+    ],
+    "rows": [
+      [
+        1,
+        "4cc52439a104bb1e650eab8fc430c5f2d1e90d9c35beb90fb8ee6cc7af872341",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        [
+          "material_search_after_measured_trials/10/178ccb32dea55602da1faee6ffe9878bcb8432c5c620fc95e38c550e7b25f38d/trial_0x1.0000000000000p+0.npz",
+          29414,
+          "e2ade3d5f8c9129dcf733254ec3a3485a7cbab1d8b33f821793d7664d30f974b"
+        ]
+      ],
+      [
+        0.40208578313025956,
+        "07809fe4ccc6e7d6c2a69e60ff5bd32a731fc817738f3af252fe0fc9a609506f",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        [
+          "material_search_after_measured_trials/10/178ccb32dea55602da1faee6ffe9878bcb8432c5c620fc95e38c550e7b25f38d/trial_0x1.9bbc6022ec8ecp-2.npz",
+          29424,
+          "155c6ccbd3cb0fa339de9f5c42f24c1a7e555eef11b901e03f3794d7b35658c6"
+        ]
+      ]
+    ]
+  },
+  "measurements": {
+    "columns": [
+      "trial",
+      "source",
+      "mode",
+      "accepted",
+      "residual",
+      "projected",
+      "difference_Nmm",
+      "armijo_Nmm",
+      "delta_Nmm",
+      "energy_Nmm",
+      "slope_Nmm",
+      "trial_derivative_Nmm"
+    ],
+    "rows": [
+      [
+        0,
+        [
+          "material_search_after_measured_trials/10/178ccb32dea55602da1faee6ffe9878bcb8432c5c620fc95e38c550e7b25f38d/decision_0x1.0000000000000p+0.json",
+          543,
+          "f959707b993864ba6134c4f62f51ae9cf31fbfe59b4bd96a040bb2e6b3dafbb5"
+        ],
+        "registered_fine_gram",
+        false,
+        0.0001461725043159878,
+        "9d95f4491c9e6893fb11a83c0b4346e42cb0a5d51b295758bd39087fe8df7a18",
+        3.6712322071252856e-10,
+        -1.5075954485943428e-13,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        0,
+        [
+          "material_search_after_measured_trials/10/178ccb32dea55602da1faee6ffe9878bcb8432c5c620fc95e38c550e7b25f38d/measurement_0x1.0000000000000p+0.json",
+          752,
+          "38d3f1bae28bbb153d33ea256161739c32f7b11935cffc18c5a2e287c3ea75cb"
+        ],
+        "registered_fine_gram",
+        null,
+        0.0001461725043159878,
+        "9d95f4491c9e6893fb11a83c0b4346e42cb0a5d51b295758bd39087fe8df7a18",
+        null,
+        -1.5075954485943428e-13,
+        3.6712322071252856e-10,
+        102.69960187471693,
+        -1.5075954485943427e-9,
+        2.2415752600034134e-9
+      ]
+    ]
+  },
+  "unfinished_trial": {
+    "x": "07809fe4ccc6e7d6c2a69e60ff5bd32a731fc817738f3af252fe0fc9a609506f",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "rule": "g5t4096",
+    "role": "trial",
+    "uniform": {
+      "source": [
+        "original_uniform_tiles/current_source_partial.npz",
+        50736,
+        "e7db101373178e590cf847a681ce138b2f265b9dd3c3f41c50d6630e8de18f3d"
+      ],
+      "done": 493,
+      "total": 2218,
+      "remaining": 1725,
+      "array_sha256": [
+        "2e58d35d72ce530a88c6b90edc8e7bdf916d57795f7c96081fbe2bc4a6105cb7",
+        "7247decc67315d56c5aad5d071846df9722ef22e3e292a9954e8b37abf0d9934",
+        "7f6dbce820f9c356a38397bb795dc6fa1e1d9378366c792b0c0d6e9ca5eff523"
+      ]
+    }
+  },
+  "final_comparisons": {},
+  "face_grids": {},
+  "convergence": {
+    "stationarity_limit": 0.00002,
+    "stationarity_passed": false,
+    "source_and_three_surface_comparisons": "original open gates; no new terminal result",
+    "strain_extrema": "quadrature nodes only, not converged common-face extrema"
+  },
+  "continuation": {
+    "review": {
+      "inner_changed": [
+        "continued_archive"
+      ],
+      "outer_changed": [
+        "inner_request",
+        "received",
+        "expected_parent_execution"
+      ],
+      "original_current_receipt_preserved": true,
+      "actual_10_step_prefix": {
+        "previous_accepted": 9,
+        "current_accepted": 10,
+        "old_prefix_identical": true,
+        "original_381_receipt_identical": true,
+        "original_origin_identical": true,
+        "actual_timeout": true
+      },
+      "original_worker_and_options": true,
+      "actual_archive_only": {
+        "run_id": 48183125499,
+        "job_id": 147891141385,
+        "source_commit": "4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13",
+        "archive_id": 16247415902,
+        "archive_name": "q151-extension-48183125499-1-H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle",
+        "archive_bytes": 3842128,
+        "archive_sha256": "38ea3a8064da31396317b3035796a3ea73f32ca3a19364c8ac6e45f14884ca14"
+      }
+    },
+    "parameters": [
+      {
+        "path": "parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_inner_4f20805d.json",
+        "bytes": 3061,
+        "sha256": "c667d77ad4b84aaec86111f80715bbb0b589d135ec6a1741bbb90d513f0570a8",
+        "git_blob": "c2698ab6375483ca87ccd0e53cddb92aa4ae7940"
+      },
+      {
+        "path": "parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d.json",
+        "bytes": 1553,
+        "sha256": "004f40f2f8f851e2cfcc11df31a848c09b9dce4663b56d0b2cdbff3d7c5198f7",
+        "git_blob": "aeb7b154c6cef625224bd42b51f148c2699967b7"
+      },
+      {
+        "path": "parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+        "bytes": 631,
+        "sha256": "1ac0122b5b98b345efffc34723aaad23a141983840898c87693b33f9928e2a1b",
+        "git_blob": "701d0100c726951165223ae871631541e550dbd3"
+      },
+      {
+        "path": "parameters/read_H080_fixed_sync_return310_after_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d_template.json",
+        "bytes": 1903,
+        "sha256": "9913ed5417fe45dd39bc834998fe9f93eb9d5d473631e04eb89be51070e7f863",
+        "git_blob": "bbcc018508bf4a81d1cd6ba2d6962e860656a43f"
+      }
+    ],
+    "original_381_receipt_unchanged": true,
+    "only_real_archive_and_outer_source_binding_changed": true,
+    "result_pending": true
+  }
+}

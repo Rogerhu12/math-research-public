@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-ten-steps-493-short-trial-tiles-native-cycle",
+  "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d.json",
+    "--request-sha256",
+    "004f40f2f8f851e2cfcc11df31a848c09b9dce4663b56d0b2cdbff3d7c5198f7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

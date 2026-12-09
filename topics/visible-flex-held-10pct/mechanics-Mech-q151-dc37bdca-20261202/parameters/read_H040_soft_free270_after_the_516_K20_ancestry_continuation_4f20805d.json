@@ -1,0 +1,68 @@
+{
+  "schema": "q151-read-h040-free270-with-embedded-k20-ancestry-v1",
+  "entry": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+    "e8ab4657d219d32ba4dc5389761eca082132d0a18e2bc55cc699787ee92a3949"
+  ],
+  "legacy_reader": [
+    "scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+    "7ce77b5be3b3f9f6f3b43a211ac1c1cf7620edb4b238df098eb2c25bd92ba832"
+  ],
+  "producer": [
+    "scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+    "476b0b40dc0b4d6f48ce2440c96e9ea30162367c8467f472729447accff826b3"
+  ],
+  "readers": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "580ae0e06a51f3d70eec99cac77ef2c401e16334f473dfa5c918de4313849390"
+    ]
+  ],
+  "reader_case": "read-held-curvature-current-field-and-fine-gram-material-search",
+  "physical_request": [
+    "parameters/H040_soft_free270_continue_5_steps_and_797_tiles_with_fixed_K20_ancestry_4f20805d.json",
+    "edf570c68e56e24a999bd90e40a9c0ab64c17af8d96a9894c983fbee519fc0ed"
+  ],
+  "physical_job": [
+    "parameters/H040_soft_free270_continue_5_steps_and_797_tiles_with_fixed_K20_ancestry_4f20805d_job.json",
+    "8ae33b50caf22b221ee9a7871655771a1d5aa31ee9e870e330c4f4ea09d60544"
+  ],
+  "expected_execution": [
+    48189787898,
+    147914385599,
+    "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407"
+  ],
+  "archive": {
+    "run_id": 48189787898,
+    "job_id": 147914385599,
+    "source_commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "archive_id": 16249821538,
+    "archive_name": "q151-extension-48189787898-1-H040-soft-free270-continue-5-steps-and-797-tiles-with-K20-ancestry",
+    "archive_bytes": 1907510,
+    "archive_sha256": "edce9d504c15fc23744ecd9069a2db85b3923baaa2b8875c74db626a12552074"
+  },
+  "original_cycle_reader": [
+    "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+    "a27f2c84c8eb8475e1077b6d0e8c0ad9f63bb1e84094bf90ce8871ab835209f1"
+  ],
+  "continuation_worker": [
+    "scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+    "476b0b40dc0b4d6f48ce2440c96e9ea30162367c8467f472729447accff826b3"
+  ],
+  "base_reader": [
+    "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+    "de1b6480682a12200bdda69cef2ef53f986174208b7ca0bbb378862c16212723"
+  ],
+  "engine": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "quality_reader": [
+    "scripts/read_H040_soft_free270_fine_gram_material_field_and_measured_model_quality_4f20805d.py",
+    "f29f434232315fb9989b2ed9e08b0591dd39fda0d2c6acabed20703b935a9730"
+  ]
+}

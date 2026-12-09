@@ -1,0 +1,125 @@
+{
+  "schema": "q151-root-runtime-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 532,
+  "observed_utc": "2026-12-09T04:49:09Z",
+  "prior_checkpoint": {
+    "commit": "bce5d422f329f8899ed1e417965c84c7087927c4",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch531_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 10444,
+    "sha256": "dcd4545298d4c894acdc8ad293ccd0a8778de397e4e8e9306d63d9ab525098b7"
+  },
+  "scope": "Q0 original seven held gates plus 265/275 neighbours; no new numerical acceptance gates.",
+  "changes": {
+    "H080_sync_return310": {
+      "reader": [
+        48225498913,
+        148036117988,
+        "c0d2500143c827cc55c6c2d7daed33d8d89a01aa"
+      ],
+      "receipt": [
+        "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/return310_ten_steps_and_493_short_trial_tiles_532_4f20805d.json",
+        "af40ddd6c57af34834b1c1ae9c502dd99b35df6abd75f0bc3e5c712e6fdadcbc"
+      ],
+      "accepted_steps": 10,
+      "original_nine_prefix_identical": true,
+      "residual": 0.0001348164614848905,
+      "stationary": false,
+      "current_trial": {
+        "iteration": 10,
+        "alpha": 0.40208578313025956,
+        "tiles": 493,
+        "total": 2218,
+        "decision": null
+      },
+      "continuation_job": {
+        "name": "H080-fixed-sync-return310-ten-steps-493-short-trial-tiles-native-cycle",
+        "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+        "args": [
+          "--request",
+          "{task}/parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d.json",
+          "--request-sha256",
+          "004f40f2f8f851e2cfcc11df31a848c09b9dce4663b56d0b2cdbff3d7c5198f7",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--kernel-cache-mib",
+          "0"
+        ]
+      },
+      "actual_future_execution": null
+    },
+    "H040_soft_free270": {
+      "physical": [
+        48189787898,
+        147914385599,
+        "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407"
+      ],
+      "solver_step": "failure",
+      "small_receipts_step": "success",
+      "archive": {
+        "id": 16249821538,
+        "bytes": 1907510,
+        "sha256": "edce9d504c15fc23744ecd9069a2db85b3923baaa2b8875c74db626a12552074"
+      },
+      "read_plan": [
+        "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_soft_free270_after_the_516_K20_ancestry_continuation_4f20805d.json",
+        "3a1ed613bfbf755c52ac6979510a11ab71984cb13ac19da8040071af8115cc4e"
+      ],
+      "actual_future_read_execution": null,
+      "numeric_update": "await actual complete pure read"
+    },
+    "H040_sync_return105": {
+      "valid_read": "527 actual 42 steps; residual .001379675897400828; original i42 alpha1 1771/2218 undecided",
+      "proposal_draft_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9",
+      "root_and_independent_static_review": "no concrete blocker; old pending trial unchanged; only future missing direction uses recent TOTAL gradient pairs",
+      "native_python_execution": false,
+      "dispatched": false
+    },
+    "H060": {
+      "recovery": [
+        48224529078,
+        148032832346,
+        "98124310cd9a155c33c4a96b58ef4cbc65ff9dc9"
+      ],
+      "actual_A_raw": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+      "expected_A_raw": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+      "verified_stages": 0,
+      "next": "Input-only diagnostics on constructor's existing A/W/H0 and actual loaded source/runtime; no relaxed hash and no new equilibrium.",
+      "F51_binding": null
+    },
+    "H080_free50": {
+      "run": 48226643053,
+      "job": 148039945346,
+      "source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+      "observed": "Step7 in_progress since 04:29:24Z; no new scientific output",
+      "next_check_utc": "2026-12-09T05:25:00Z"
+    }
+  },
+  "rules": {
+    "run": 48067951205,
+    "attempt": 23,
+    "job": 148042151114,
+    "public_pull": "2026-12-09T04:17:46.287360Z",
+    "private_pull": "2026-12-09T04:19:32.962524Z",
+    "readmes_changed": false,
+    "next_request": "2026-12-09T04:57:00Z",
+    "public_deadline": "2026-12-09T05:17:46.287Z"
+  },
+  "other_next_checks": {
+    "H2": "05:05 owner h2_reader_binding",
+    "H265": "05:05 owner contact_restore_428",
+    "H080_soft_sync657": "04:55 root",
+    "H275": "05:35 root",
+    "native": "04:50 root"
+  },
+  "capacity": "530/531 complete checkpoint originals retained at fixed 531 commit with signed pointers; future 164 historical source archive requires actual native signatures before any replacement.",
+  "convergence": "Original seven plus 265/275 remain open; iteration counts, material tiles and job completion are not convergence."
+}

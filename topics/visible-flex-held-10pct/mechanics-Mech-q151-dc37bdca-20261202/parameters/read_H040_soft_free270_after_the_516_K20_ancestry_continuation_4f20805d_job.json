@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-the-516-K20-ancestry-continuation",
+  "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_516_K20_ancestry_continuation_4f20805d.json",
+    "--plan-sha256",
+    "3a1ed613bfbf755c52ac6979510a11ab71984cb13ac19da8040071af8115cc4e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
