@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148115975417 actual git pull --rebase：公2026-12-09T07:08:42Z已读591cb9b904e5c5164cab2abc72f85fb10471ac52，私2026-12-09T07:15:13Z已读a6621ff3359d00d7179407229a0fcaed586ee720；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：four_targets_index
+
+**R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan**（已证明）：[完整证明](results/R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan.md)。原两width表各添一真C-quadratic线，成为四个指定Q靶：B₀=A_(sJ^e)^(d₂^[d6]dK^[p2mod3])，B₁=A_(sJ^e)^(p* d₂^[d6]dK^[p3mod4])。从有理新形式A_s^(p*)及V⊗det二号出发，外coset平均号精确(-1/p)，p*只入一次；2/3角色与e不变。任一靶rank0皆给logden≤L/2、完整h≤L/2+Cp²；过阈四靶全正秩，同width在真实p分歧二次F上两eigenspace非零。实质无K假设消费者：p5mod12且p2/5mod9、j=2/1、[J]_Q³=[2p^j]时width3新靶即y²=x³+p³，两同源2下降证明rank0。原整/非整J均继承height，p充分大时深度1且唯一最大，其他r≤(1/√2+o)p；非整全pole为3N倍，N<p(p−1)/12。旧同时扭type/Cartan-character只列单位与此不同；孤立第一层仍未绝对排。
+
+修正四靶页补写的2-isogeny群指数解释：ker(hatφ)的非零Q点若为φ(P)，则[2]P=0，由E(Q)[2]={O,T}立刻矛盾；不再把这个检验写成order4原像。式2^(r+1)=|α||α′|/2、两个descent像与rank0结论不变。此次仅修准确证明措辞，不登记第二次消费者；全部四靶与原范围保留。
+
+本次实际同步：run48167530304/job148115975417 actual git pull --rebase：公2026-12-09T07:08:42Z已读591cb9b904e5c5164cab2abc72f85fb10471ac52，私2026-12-09T07:15:13Z已读a6621ff3359d00d7179407229a0fcaed586ee720；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
