@@ -15,3 +15,5 @@
 固定原Hamilton壳的private split理想，将原E225有理函数的同源范数商精确写成两old拉回及Robert函数的非零整数次幂。右μ6自由轨道给真六次根，范数固定性消去全部未知常数；原导子在2与δ的primitive惯性逐项杀去两old项，故同一TpE系统等于−d倍实际Robert类，smoothing比例在除有限素数后为单位，无t或p损。有限χ导数的两根式域因此完全相同。另从BFK/BKT实际单位矩及Gm Tate比较读取原壳切值log V和纯塔A_p，未声称整个polylog étale比较。固定壳的非零private赋值仍未给无穷研究p上的首导非零。[完整证明](results/R1497-a-fixed-hamilton-shell-recovers-the-original-robert-system.md)。
 
 实际同步：2026-12-09 07:19:43 UTC，Actions run 48251034282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b34a5e9177312eac0a7612c14a6392deeaa6c8a3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 07:19:45 UTC，Actions run 48251034282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c7c793ab63b3a91230f39617bc1360c5d3d5ee5c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
