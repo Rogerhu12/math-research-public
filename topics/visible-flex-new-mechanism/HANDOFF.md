@@ -7,15 +7,17 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-09 12:22:19 UTC / d23dfdf71c0bf2c6bfbaeb96af880ef5fda85c8e**。
 私库最近实际终端 pull 为 **2026-12-09 12:22:18 UTC / 04498f8974c31f77569169f0bf75b3332db2b87e**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成真实双partial-pull与双README bootstrap，随后旧48224068705确认cancelled。仍用8ae463c0/2470ecfe每20min双pull、320min；约13:25 UTC到期，**12:50前续接**，先新bootstrap成功再退旧。
+native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完成真实双partial-pull与双README bootstrap，退旧步骤亦成功；继续8ae463c0/2470ecfe每20min双pull、320min，约17:40 UTC到期，**17:00前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小文本connector＋native。App#69末08:26:48、根08:39:52唯一探恢复，根README同；再403全组退避≥12min根独探。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，真全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#70末12:23:28、根12:36:00唯一必要H探恢复；再403全组退避≥12min根独探。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，真全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root：完整新宽负肩与双模刚座
+
+新高q短核与外突大余量参考已唯一触1ae70b5d：q(0)=3.5,r(0)=.51,X±.02,ν峰.995、曲率坡2.4、ρ.4；源r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py。原生直接价整个参考几何与真未匹配2/3线，不把预计h/E或全线τ冒作该物完成。历史source_files重复映射无损共享维护0d513315已触，全部原回执必须逐字恢复才推，不删科学输入。
 
 [本次之前完整H](notes/2026-12-09-handoff-before-the-completed-broad-negative-collar-and-the-two-mode-port.md)保所有旧g排除、真实物/失败/维护/源及前一严格腰，沿链不重算。59g整腰通量与short-round g局部通量已退原配对；63设置物/62物95层保种。法角Γ20五格和窄弧长过渡八尾都未给有效完整肩，其全部真状态保工件。
 [新宽过渡腰与完整指定负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252/J148240407807/art16273522963：强半径1.3、弱20、过渡弧长1.2、弱半长3.1，A4.7383/B1.6257/q5.501535/R3.502386。严证全柱腰D<9.479/r1.01管；未来完整D<10.1同相材幅>3.10238388、惯量>3.9245e−12；必要可用D<10.3/r1.03，材余仍>.01238、腰焦103/130、惯量>3.7e−12。
