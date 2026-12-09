@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level**（已证明）：[完整证明](results/R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level.md)。原全层 $N$ 的positive-contact determinant新增真实小位权重：$L_2=v_2J-9$（$v_2J>12,3\nmid v_2J$），$L_3=v_3J-9/2$（$v_3J\ge5,[2J]_{\mathbf Q_3^3}\ne1$，含三倍赋值的noncube unit）。两真good模型与同一惯性平方在整个truncation给order3图，故与全部旧 $q\nmid6N$ 正接触同时满足 $G_N(X+L_2\log2+L_3\log3)\le3\cdot2^{\omega(N)-1}C(H,d_N)$；任何固定正质量比例迫全 $N$ 有效有界。新消费者为全部真实 $F_t$、$t=6^{3k+1}$ 内任意整原 $J$，其全 $N$ 绝对有效有界，含 $p\nmid t$：非canonical由既证整值唯一性，canonical的2/3真接触共同支付几乎全部height。旧single-prime已覆盖单处主导的canonical $2^n,3^n,5\cdot3^n$，明确不重计；未判一般少质量输入消失。
+
 此前完整页面保存在[2026-12-08-open-before-moving_root_position-121b8271c387.md](notes/2026-12-08-open-before-moving_root_position-121b8271c387.md)；未付量词均保留。
 
 **R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field**（已证明）：[完整证明](results/R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field.md)。任整数 $t\ge3$ 的真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$，同一原E二挠根唯一写作有理affine归一的 $\rho_i=c\theta_i^2+(ct+a)\theta_i$。设 $Q=(4t^2-27)_{3'},B=|(4a^2-3c^2)(a^2-3c^2)|,M=\gcd(Q,B^2)$。全部原层积 $N$ 在 $M<Q$ 时有效 $N\ll(1+\log M)\log(2+\log M)$，无 $d_T$ 成本，且该支自动真非整；$M=Q$ 时非整 $N\log(2N)\ll1+h([a:c])$，整 $N/d_T\ll1+h([a:c])$。固定 $M$ 的任何原异常 $p>37$ 更迫 $t$ 在有效有限表，允许参数高度无界；固定root-position高度故对充分大 $t$ 全满像。关键是每个原判别式素的真实线性标值，余数成本由同一 $M$ 支付，再移入固定PID $\mathbf Q(\sqrt3)$ 的三log BW及ST。容许所有原分母、各素独立深度、$r_q$任奇偶、$p\nmid t$，不需cubic class、rank或固定素支撑；任大重叠 $M$ 及参数高度仍保留。
