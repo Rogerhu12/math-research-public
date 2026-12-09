@@ -28,6 +28,8 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 165的四ordinary配置保持全部真字符。平行支实际b137或b219任一非零即两原通常主部都有限；交叉支落在固定E1/E30003秩零全局线，f1²=unit·L137^ιL219，ord f1≥2+(s137+s219)/2。完整有限类的binom(j,2)和读实际二阶项，无1/pⁿ。参考zeta非零只给归一，不给该二阶项非零。
 
+[166完整证明](results/R57-one-hundred-sixty-sixth-supplement-two-hilbert-cm-embeddings-and-the-complete-auxiliary-transfer.md)：166：显式h=1+√73−6(i+j)把两真Hilbert CM嵌入对齐，四原k类标延拓为A,B,A,B；73分歧中点为非平凡类，两个真实dyadic投影合费1/9。保全部q²层角与双轴后，648(q²−1)Pχ[s|r]=(a73−2eχ)𝒰(ξ)(A+eχB)，𝒰=−2q−ξ(73)𝒮(ξ)²。完整Λ还含2(q²−1)N_m/m；𝒰≡−2−J(18/73)²T² mod(pᵉ,T³)，是一单位但未使原U非零。非平凡角色及增广球面测试严格分开；每个有理小环与两个轴的实际余项已付。
+
 [167完整证明](results/R57-one-hundred-sixty-seventh-supplement-one-rational-quaternionic-test-vector-and-integer-second-moments.md)：167：在R165同一三元组上固定E′:y²=x³+30003x、disc3四元数代数及一份整数值有理测试向量v。两实际toric标m0、m分别给非零E1/E30003参考与原E137/E219乘积，完整局部Gauss规范使ordΘm=ordf1。全部旧标保留的球面整数S_r满足min(v_p S_r,r−1)=min(v_p𝓜,r−1)，𝓜为真正普通二阶矩；任一深度p^(r−1)不整除S_r即两原通常完整Sha主部都有限。尚未证明这种失败对无穷不同p发生。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP，div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞）；须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
@@ -50,6 +52,6 @@ source58 run48229105808/job148048109079真实partial clone/pull两库成功；ro
 
 167提交5352d1fca01ceecda133b0f66eab7ba47ded61b1已报issue85 7540993202；165提交50dc438a5818e909b92e813762ec76558d77f848已报issue85 7540743720；164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报7540442285。此前提交/issue见归档。04:09:12扫全题九issue，04:38增量84/86空、85仅本会登记，无新外会结论。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: d6b2d6938ffed418f2d9a09e7f81fed000c1c4f8
-- api_fallback_checked_utc: 2026-12-09 05:06:39 UTC
+- api_fallback_checked_commit: a5dbec08af59fe28b039b347b00469cdc73df75a
+- api_fallback_checked_utc: 2026-12-09 05:08:37 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

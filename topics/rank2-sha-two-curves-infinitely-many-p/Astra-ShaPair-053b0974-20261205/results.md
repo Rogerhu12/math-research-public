@@ -577,3 +577,10 @@
 167：在R165同一三元组上固定E′:y²=x³+30003x、disc3四元数代数及一份整数值有理测试向量v。两实际toric标m0、m分别给非零E1/E30003参考与原E137/E219乘积，完整局部Gauss规范使ordΘm=ordf1。全部旧标保留的球面整数S_r满足min(v_p S_r,r−1)=min(v_p𝓜,r−1)，𝓜为真正普通二阶矩；任一深度p^(r−1)不整除S_r即两原通常完整Sha主部都有限。尚未证明这种失败对无穷不同p发生。
 
 [Complete proof and correction checks](results/R57-one-hundred-sixty-seventh-supplement-one-rational-quaternionic-test-vector-and-integer-second-moments.md).
+
+
+## R57.166 — Two Hilbert CM embeddings and the complete auxiliary transfer
+
+166：显式h=1+√73−6(i+j)把两真Hilbert CM嵌入对齐，四原k类标延拓为A,B,A,B；73分歧中点为非平凡类，两个真实dyadic投影合费1/9。保全部q²层角与双轴后，648(q²−1)Pχ[s|r]=(a73−2eχ)𝒰(ξ)(A+eχB)，𝒰=−2q−ξ(73)𝒮(ξ)²。完整Λ还含2(q²−1)N_m/m；𝒰≡−2−J(18/73)²T² mod(pᵉ,T³)，是一单位但未使原U非零。非平凡角色及增广球面测试严格分开；每个有理小环与两个轴的实际余项已付。
+
+[Complete proof](results/R57-one-hundred-sixty-sixth-supplement-two-hilbert-cm-embeddings-and-the-complete-auxiliary-transfer.md) · [Finite verification script](scripts/r166-two-hilbert-cm-embeddings-and-the-auxiliary-transfer.mjs).
