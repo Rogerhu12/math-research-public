@@ -548,3 +548,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 - 2026-12-09 09:22 UTC：启动唯一48251202412真实末态的固定新g/短柱后继；源实现g维数0、位置平移与六喷核验、完整g/高度进联合哈希，全部老失败足保留。候选改为真正XYZ/Q/D交换LP，仍全非线性接受；原科学未重算，尚不记接受步。
 
 2026-12-09 09:31 UTC B：第三回转g虽有厚参考球，却被[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排与实际非圆椭圆腰的精确厚配对（r≥.938违约>1.04154）；已成249物整平域、有限软环.220232/焦.994022保为换靶种子。新全角上下端线性约束直接用于选另一个g。
+
+- 2026-12-09 09:38 UTC：新局部角弧Codazzi门用|m|≤(1−r²K)/(2r)，必要r²(ΘCK+∫K)≤rQ₀+ℓ+ΘTV；新参考ξ1/40诊断违约，提交仅256新短胞有向判别，旧面积/曲率/几何不重；准备换符合局部门的新g。
