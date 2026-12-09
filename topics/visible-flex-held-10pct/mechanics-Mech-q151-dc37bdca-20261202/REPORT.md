@@ -572,7 +572,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | --- | ---: | --- | --- |
 | .2 mm软/自由295° | 1931 | G5/4096为.00018427031未驻 | 每指.301044070 N、上矩−.00786467784 N·m；独立源、面网与中面空间比较待核。[实场与游标][q151-12] |
 | .4 mm固定/自由75° | 1824 | 四正权源均驻，最大1.9910900×10⁻⁵ | 34步，每指2.58216769/2.58215847 N，上矩+.0502569559 N·m；96×512内面峰.61523136%；源／读网／空间内峰差.000069603%／.3140453%／.0000710701%，均过2%，451重放已过。[448实场](results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/output/current_H040_free75_total_gradient_field_and_search.json) |
-| .4 mm固定/同步返105° | 650 | 正权8阶.00491849378，未驻 | 每指2.84396930/2.84422038 N，上/下/合矩−.0265332946/−.0206714324/−.0472047270 N·m；独立源、面网与外/内面空间比较待核。[实场][q151-11] |
+| .4 mm固定/同步返105° | 650 | 正权8阶.00137967590，未驻 | 每指2.84479181/2.84490416 N，上/下/合矩−.0265344865/−.0206823886/−.0472168750 N·m；独立源、面网与外/内面空间比较待核。[实场][q151-11] |
 | .4 mm软/自由270° | 2447 | G5/4096、G3/4096、G5/8192均过（1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵） | 每指2.20108 N，主量源差≤.00374052%。48×512→48×1024三绝峰不变，外压/内拉1.26306%/1.25006%。2435→2447两面差17.749%/17.485%未过。 [三源对照](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
 | .6 mm固定/自由80° | 4197 | G5/8192、G5/G3/4096余力8.1241／7.2721／11.7515×10⁻⁶，均驻 | G5 4436块、G3 2614块及原面已核。每指8.33378250 N，上矩+.1290032815 N·m；共同G5中面.00312345466956→.00318879153885，差2.048954%，F51材料4192/4436，尚无新场。[游标][q151-12] [同场与下一层](results/source_receipts/H060_free80_4197_common_G5_verified_and_F51_binding_4f20805d.json) |
 | .8 mm固定/自由50° | 1869 | 正权8阶1.00058305×10⁻⁴未驻 | 每指13.06292693/13.06291070 N、上矩+.406940872 N·m；独立源与中面空间比较待核。[实场][q151-11] |
@@ -720,7 +720,7 @@ H150五厚与D150/.6均从自然A完成0°→180°→0°（5°步73点，2.5°�
 [q151-8]: results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json
 [q151-9]: results/source_receipts/three_actual_held_continuations_and_native_input_preservation_472_4f20805d.json
 [q151-10]: results/source_receipts/H080_free265_six_accepted_decisions_and_448_material_tiles_522_4f20805d.json
-[q151-11]: results/source_receipts/H080_free50_actual_41_steps_and_saved_i41_trial_after_510_4f20805d.json
+[q151-11]: results/source_receipts/four_held_fields_with_the_527_H040_and_H080_readbacks_4f20805d.json
 [q151-12]: results/source_receipts/H020_ten_steps_H060_4192_source_tiles_521_4f20805d.json
 [q151-13]: results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json
 
