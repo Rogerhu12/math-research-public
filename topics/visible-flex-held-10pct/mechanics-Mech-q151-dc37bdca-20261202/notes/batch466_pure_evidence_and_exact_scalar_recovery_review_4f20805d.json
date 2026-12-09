@@ -1,119 +1,12 @@
 {
-  "schema": "q151-batch466-pure-evidence-and-capacity-source-review-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "probe": {
-    "review_commit": "05ac761aa9475a0716297fad2036b1225c3748be",
-    "files": [
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.py",
-        "bytes": 9732,
-        "sha256": "ed3d8f1dd202913b708ee6d53799203057f41751bb6290a8ce68ad846a3d2273",
-        "git_blob": "5ad8c275c4a87b3cc9dbfb6eb2757f22be504d3d",
-        "ref": "05ac761aa9475a0716297fad2036b1225c3748be"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.json",
-        "bytes": 2042,
-        "sha256": "61f02c9cba35e127ebeeb59b93faf850d0503f319a76693939144ce4a5a9c71b",
-        "git_blob": "d91427457980fac99044223f05de19b685d309da",
-        "ref": "05ac761aa9475a0716297fad2036b1225c3748be"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d_job.json",
-        "bytes": 464,
-        "sha256": "5f107e8ca6ca10dba87183704343e5725be2ac71b004433b211e19a7ee6656ca",
-        "git_blob": "4a203a06195c16084e8416a0beb7b1eef491db9f",
-        "ref": "05ac761aa9475a0716297fad2036b1225c3748be"
-      }
-    ],
-    "author_static_review": true,
-    "independent_static_review": true,
-    "root_full_source_review": true,
-    "executed": false,
-    "work": "Read actual signed452 ZIP member names, three i21 JSON originals, direction arrays and available same-parent gradient; exact rational summaries of saved vectors only. No numerical integration, equilibrium or changed acceptance."
+  "schema": "q151-historical-engineering-review-fixed-git-v1",
+  "original": {
+    "ref": "3fa1f409dbae0a0a8323037aa9d0b53b68a44dc4",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch466_pure_evidence_and_exact_scalar_recovery_review_4f20805d.json",
+    "bytes": 6288,
+    "sha256": "08cc55a70f19e498d94dc1c8a053701d4249873f6fc9af750d3b77759b6ecee5",
+    "git_blob": "bfc50b9c58606edb63bcee2210fb788989a4578d",
+    "url": "https://github.com/Rogerhu12/math-research-public/blob/3fa1f409dbae0a0a8323037aa9d0b53b68a44dc4/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch466_pure_evidence_and_exact_scalar_recovery_review_4f20805d.json"
   },
-  "capacity": {
-    "review": "204b562b3fa44d39940b1abbe9011854596e0141",
-    "files": 39,
-    "net_delta": -121405,
-    "pointer_count": 33,
-    "original_total_bytes": 169631,
-    "original_manifest_reversed_bytes": 93736,
-    "original_manifest_reversed_sha256": "519ee53a4c9e7d6770b48a3bc637adb69d68420dd3822511389fff12f3b7eff7",
-    "workflow_unchanged_sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
-    "excluded_points": {
-      "initial_registered": "a44888b642cdfae7260abea1f587314e2c1e38be4f6c2d7c9480906776963662",
-      "current": "9578105fe51d1c4a611ae581029331ddf0a98912fa409c0649b15ce994d130f0"
-    },
-    "isolated_verification": "not executed yet",
-    "sources": [
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.json",
-        "bytes": 1111,
-        "sha256": "d6dd1e54b4499f4b6773e593ef17490019f56b17ff9154d61a5800614ac8562c",
-        "git_blob": "947d0237fdf066278bad90630bac574983aeb0c1",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_job_4f20805d.json",
-        "bytes": 421,
-        "sha256": "010949b24aea368bb5236fd75510d1eaec45d6d24308129ced6668c3f1041e07",
-        "git_blob": "706226c7dfb04d34e1c012e79581367f6bb769c0",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/archived_unstationary_H040_return105_scalar_reports_4f20805d.json",
-        "bytes": 20193,
-        "sha256": "a3e2d457b7cf02868b81a611ced3debf35492b23b146b661f55247c36df7c830",
-        "git_blob": "6bfc87943607beb90b35fa855f442323ca6e4ca0",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_archived_run_manifests_4f20805d.py",
-        "bytes": 93891,
-        "sha256": "96fa880818157949f30932fa9a67aa4fc5af930ac6602648884413fe67f062b6",
-        "git_blob": "dc11ee86c71d7f071261f65f827ead6c22895a7b",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_unstationary_H040_return105_scalar_reports_4f20805d.py",
-        "bytes": 7301,
-        "sha256": "ebe1b4d49bd02e811c7044f0055793b5a4062cc0d52db37b38fe39cb4943d41f",
-        "git_blob": "d719cb548a790a04a59a9d16b71d02a929e5ed8e",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      },
-      {
-        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.py",
-        "bytes": 11191,
-        "sha256": "5daadfdba68fa8f6a4dd8cddcba23e01deb7de735389f97d62a57a585f1bae8d",
-        "git_blob": "9d9edff67972ba44ea349ceaceec152874846766",
-        "ref": "204b562b3fa44d39940b1abbe9011854596e0141"
-      }
-    ],
-    "author_original_reads": 33,
-    "independent_static_review": true,
-    "root_source_review": true,
-    "pointers_reconstructed_and_compared_to_review_tree": 33,
-    "immutable_original_bytes": 169631,
-    "preserved_fully_verified_pure": {
-      "path": "results/runs/47973766151/extension-1-read-H040-fixed-sync-return105-439-field-and-current-material-trial/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
-      "bytes": 46551,
-      "sha256": "9be4738ea250f263fde3d4005b71a16c1277ea06198db5b372f0968e8cd09ab0",
-      "git_blob": "220fe4bbaf157260e7e93d70633bdbe28654174a",
-      "source_read_complete": true,
-      "accepted_prefix_matches": true,
-      "accepted_steps": 21
-    },
-    "actual_isolated_test": "Pending this Actions job. No dynamic pass is claimed.",
-    "standard_publication_scopes_unchanged": true
-  },
-  "unchanged": {
-    "material_model": true,
-    "physical_spaces": true,
-    "Armijo_constant": 0.0001,
-    "stationarity_gate": 0.00002,
-    "adjacent_relative_gate": 0.02,
-    "REPORT": "c510f1df70d6c9c0ef44fac0964b1fb88d37f4324dcf228892cd2ab15fabf86e",
-    "accepted_results_recalculated": false
-  }
+  "scope": "Complete original engineering process review retained at the immutable same-directory Git path. Scientific sources, programs, arrays and acceptance rules are unchanged."
 }
