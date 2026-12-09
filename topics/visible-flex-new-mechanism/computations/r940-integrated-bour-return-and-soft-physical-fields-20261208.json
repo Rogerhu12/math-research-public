@@ -1,5 +1,5 @@
 {
- "entry": "full_period_harmonic_direction.py",
+ "entry": "moving_quadratic_world_recovery.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -697,20 +697,20 @@
    "topics/visible-flex-new-mechanism/scripts/r940_return_the_two_marked_harmonic_periods_of_the_actual_five_step_torus_before_spending_independent_world_conformal_freedom_on_its_exact_area_and_tube.py",
    "71b9ca195a5457980681344c32c6951b3323e5ec"
   ],
-  "registered_period_return.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_register_the_new_physically_period_corrected_torus_by_complete_periodic_harmonic_lifts_and_reprice_for_both_signed_motion_witnesses.py",
-   "871087812af70457d528c8901739942c98ff1f72"
+  "period_focal_repair.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_repair_the_independent_focal_violation_of_the_period_corrected_area_normalized_torus_with_real_both_signs_and_new_time_space_contacts.py",
+   "acb54f36ba453f9cf81e8aed09853e846b1e6804"
   ],
-  "full_period_harmonic_direction.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_both_marked_period_returns_the_positive_harmonic_atlas_and_the_true_normalized_metric_of_the_same_world_torus.py",
-   "9ed900bdf589d734ce8673503411b7d8e0cc92a2"
+  "moving_quadratic_world_recovery.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_flatten_localized_true_contact_feet_on_the_returned_torus_with_moving_quadratic_world_patches_before_normalizing_the_area.py",
+   "f1654e32c6887eb17a26a1624a49e427b367ec26"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Three-state independent differentiation of the physical torus harmonic map through two variable periods and both moving area integrals",
+ "subject": "New local world shapes at both principal-curvature and remote rolling-ball feet on the physically period-returned torus",
  "additional_previous": [
   [
    16179384245,
@@ -879,6 +879,10 @@
   [
    16246759944,
    "2ebf4090add734acca76180188e37ca3066a0d8706f88219bca9232a651a92d5"
+  ],
+  [
+   16249444087,
+   "e6514d90fe04c6605ca029b8ba6c23c0fa624d17259e7d8c5ccf7068b104e3cf"
   ]
  ],
  "restore_members": [
@@ -990,6 +994,7 @@
   "coupled-nonuniform-world-strains-on-both-registered-torus-endpoints.npz",
   "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz",
   "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz",
-  "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz"
+  "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz",
+  "initial_diameter_preserving_period_return_with_focal_recovery_and_new_feet.npz"
  ]
 }
