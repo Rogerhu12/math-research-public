@@ -1,0 +1,39 @@
+name: Larger 6b811939 exact identity preparation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-identity-prepare.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-identity-preparation
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_ADMIN_WORK: /tmp/larger-6b811939-admin2
+      LARGER_ADMIN_RECIPE: 049e59dbbd253e778be00f8857b3f79e0968172f
+      LARGER_ADMIN_DRIVER: a51f9a103b5ce1db76fdaf187b71916aa8ded0ea
+    steps:
+      - name: Verify exact administrative restoration without scientific execution
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$LARGER_ADMIN_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_ADMIN_DRIVER" > "$LARGER_ADMIN_WORK/driver.py"
+          python3 "$LARGER_ADMIN_WORK/driver.py"
+      - name: Preserve the complete administrative preparation receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: larger-6b811939-exact-identity-preparation
+          path: |
+            /tmp/larger-6b811939-admin2/prepared-files.json
+            /tmp/larger-6b811939-admin2/whole-identity-manifest.json
+            /tmp/larger-6b811939-admin2/restoration-result.json
+          if-no-files-found: warn
+          retention-days: 90
