@@ -2,6 +2,16 @@
 
 Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见[HANDOFF](HANDOFF.md)，全局接口见[GAPS](GAPS.md)。[19:34完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/98cd9f80aa05e522befaa38e8e0b4e18aa7ede1f/topics/visible-flex-exact-nearby/open.md)逐字保全部原范围、失败和路线；Git blob dab8d3c3f683668fa0b5a399d14b15884800501d，8544B，SHA256 13efc6b4677772a2e50f24d0b92c9344f0063c2e756b084de3b429d28cf9f86b。下列只列真实剩余，不重做已成科学。
 
+## 2026-12-09 15:17 的实际剩余工作
+
+[完整物理R634](results/R634-a-signed-block-of-the-physical-finite-matching-matrix.md)已从原91316真矩阵消掉1575实际坐标，保两帽、双时间、全无限P及所有原控制/观测的反馈；完整扩大外部的新逆<191.630562、图范<203.415。当前需解的是其**89741剩余实际Schur方程**，不能沿用旧P的39.321250作为新外逆。已成的order64方向预条件与14433同向near块只覆盖指定方向row，不代余物理项。下一多类分块须保真raw/补偿行、全部双臂和相互返回，逐次给真剩余方程及新外逆。
+
+原两高P7跳矩阵的精确非零已判明；[两完整闭C²场](notes/2026-12-09-e68bc6c3-R633-two-coalesced-closed-physical-fields.md)也已由短格聚合、共jet和完整正翼/真极盘构造，不再把“没有任何C²代表”列为缺口。当前是**对新同场重验完整K/r/s、原源/355低载、真实ηκ/双gauge/phase与强域**。旧R633逆及y只属旧弱trial，不能平移。新正域4×4真Gram与7×355全载已成功；宽.005角带必要|y_R|<4.68e−20不含实际非零下界。继续比较P7/P4有号端jet、以真正root为中心的非零二次桥/跨格袖和较窄强角域，保数值face高度变更及全部root费用。
+
+[真实闭材料K](notes/2026-12-09-e68bc6c3-R633-two-closed-material-directions.md)已可逆，z=Vα+zc、Q*A zc=0是真精确坐标；原R628软α1/3<2.10727e−12/3.69040e−13，纯软四阶后余<4.513e−28已闭。尚需实际6二次/8三次有号系数，以及**zc补场、原两高、metric/aux/pulse和phase的全部联合反应**。不能把该补空间当H1正交或推其能量小，亦不能将小α解释成完整非线性已收缩。仍须有效uniform强Gauss邻域、全raw零/辅助消除和同零的固定g全时族。
+
+下文保留各接口的原详细输入与递归工作记录；此前“完整finite尚91316”“K尚未测”“尚无C²高代表”的进度由本节和15:16 results更新，原场的数值结论仍保持原范围。
+
 ## 1. 同一场的所有有限匹配、完整径向与无限反馈
 
 主输入始终[R607](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)的v_b+ξd₁A₃+t−s+L、同ηκ/两gauges/两真帽/全部C²接缝，真ρ=α1693、|ξ*|<1.699864e−7。原raw<1.220e−15但非零。
