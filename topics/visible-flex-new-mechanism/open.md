@@ -1,6 +1,6 @@
 # OPEN：完整固定度量闭族仍未完成
 
-已登记母19+2及其全时面板具整域C²/嵌入/达标法管与同相双宏；其混合领不能精确匹配所选负尾g。真Gauss–Codazzi路线现有59物/92层，其完整靶也被新的严格腰通量排除，正在保真实物、换完整可嵌参考g。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
+已登记母19+2及其全时面板具整域C²/嵌入/达标法管与同相双宏；其混合领不能精确匹配所选负尾g。真Gauss–Codazzi旧路线保63物/95层；两种完整靶先后被全腰与局部角弧通量排除，正在以严格通过整腰/双宏余量的新半径20圆座作新输入。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
 
 整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
 
@@ -8,11 +8,10 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：真负肩后更换已被严格排除的完整靶
+## A root：新精确圆座腰与受控全角负肩
 
-[原有A段](https://github.com/Rogerhu12/math-research-public/blob/222a9d2a63500ec88edf4a6a4bf88d19ce34ede6/topics/visible-flex-new-mechanism/open.md)保全部已登记母19+2、三次混合领退役、28物以前和有限Hermite正误差底；不得重做。现在已到真59物/92层，独验完整Gram.110491502、焦1.009382441。原细世界和完整材料/靶须成对恢复。
-[59/92完整靶严格退役](results/R940-the-fifty-ninth-complete-radial-target-violates-a-directed-whole-waist-codazzi-flux-bound.md)：只复用既有真Af并新增896短径胞，得CK>3.131、完整腰TV<.086888167，所有r≥.4违反整个纬圈Codazzi；不声称有限1ppm下界或全类否证。保留真实物场，改用带完整可嵌参考帽的新g，足够长的真负肩和小平极座保留，外围内在平环的真实法位移不能锁死。
-[全80胞真芯六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)与[整真硬区径界](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)均已付，不再计算旧网。新外帽仍须同一完整固定g、整域曲率/非局部reach、最终全时双宏及固定g精化。精确嵌套方向48251202412只从真59物接续，其若返回不同g不能继承旧g的证否。
+[旧A及全部已付证明](https://github.com/Rogerhu12/math-research-public/blob/c847da9944195f7b52262d5ee7c7156d840d3d70/topics/visible-flex-new-mechanism/open.md)保原母19+2、真芯5210112矩形及整硬区径界，不重做。真实62物/95层修焦后整帽平移1得到63设置物，0新优化步；原59靶由全腰通量排除，新厚回转参考又被[局部角弧通量](results/R940-the-new-thick-round-reference-is-incompatible-with-the-actual-weak-waist-by-a-local-angular-flux.md)排除与原Γ的精确厚配对，均不声称有限C0误差下界。
+[新半径20圆座腰](results/R940-a-new-twenty-radius-circular-seat-waist-has-strict-thickness-and-quarter-phase-macro-reserves.md)48274682104已证：A4.069078/B1.292055、整柱D<8.540071、r.89全腰管，未来整D8.9预算同相材幅>2.76702且惯量差>4.2003e−12。新负肩取β′=.6 I_{ell/.2}(9,9)、C′=(R/20)sinβ、ell至1.2；弱核焦有余且特征可覆盖原半弱弧，但全圈GC、完整帽/固定g、全域管及冻结精化须由新对象另付。原事件正按1024/2048/4096真角及全模位置六喷核价，保实际停前沿，不继旧quartic肩或旧帽。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

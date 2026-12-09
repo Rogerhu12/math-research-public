@@ -1,0 +1,17 @@
+{
+  "maximum_weak_meridian_curvature": "3/5",
+  "curvature_ramp_length": "1/5",
+  "negative_collar_length": "6/5",
+  "new_angular_resolutions": [
+    1024,
+    2048,
+    4096
+  ],
+  "relative_tolerance": 1e-9,
+  "absolute_tolerance": 2e-12,
+  "maximum_meridian_step": 0.0005,
+  "maximum_numerical_focal_before_stop": 1.025,
+  "saved_meridian_intervals": 48,
+  "seconds_per_new_resolution": 1500,
+  "scope": "One genuinely new Cauchy problem: the exact twenty-radius closed waist, beta_prime=(3/5) I_{ell/(1/5)}(9,9), beta(0)=0, C=R+(R/20)*integral sin(beta), K=-C''/C, and the complete periodic world frame. The local weak rotational model is a design check only. Reprice actual all-mode position jets; compare distinct angular resolutions; retain every true stopped frontier. No old quartic shoulder or old target computation is replayed."
+}
