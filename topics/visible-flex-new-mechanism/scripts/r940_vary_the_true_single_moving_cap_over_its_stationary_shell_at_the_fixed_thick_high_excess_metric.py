@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.interpolate import PchipInterpolator
-from scipy.optimize import linprog
+from scipy.optimize import linprog, least_squares
 from scipy.spatial import ConvexHull, cKDTree
 from scipy.spatial.distance import cdist
 import r940_optimize_the_complete_gram_in_the_solved_harmonic_chart_and_both_full_material_motion_signs as full
@@ -42,13 +42,57 @@ class HighExcessDensity:
         return self.h(xx),self.hp(xx)*((s>=0)&(s<=1))
 
 
+def inverse_marks(inverse,target):
+    """Damped Newton from nearby mapped nodes, then per-cell least squares for unresolved targets."""
+    nearest=inverse.tree.query(np.c_[target.real,target.imag],k=20)[1]
+    sol=np.zeros_like(target)
+    valid=np.zeros(len(target),dtype=bool)
+    for start in (0,1,3,5,9,14,19):
+        todo=np.flatnonzero(~valid)
+        if not len(todo):break
+        ztar=target[todo];x=inverse.x[nearest[todo,start]].copy()
+        for _ in range(48):
+            y,dx,dy=inverse.at(x);e=ztar-y;res=abs(e);det=(dx.conj()*dy).imag
+            pending=np.flatnonzero((res>2e-10)&(abs(det)>1e-14))
+            if not len(pending):break
+            step=np.zeros_like(x)
+            step[pending]=((e[pending].conj()*dy[pending]).imag+1j*(dx[pending].conj()*e[pending]).imag)/det[pending]
+            changed=False
+            for level in range(20):
+                if not len(pending):break
+                tr=x[pending]+2.**(-level)*step[pending]
+                ok=(abs(tr)<=1.+1e-11)&(abs(inverse.at(tr)[0]-ztar[pending])<res[pending])
+                if np.any(ok):
+                    x[pending[ok]]=tr[ok];changed=True
+                pending=pending[~ok]
+            if not changed:break
+        y,dx,dy=inverse.at(x);ok=(abs(y-ztar)<8e-9)&((dx.conj()*dy).imag>1e-12)
+        sol[todo[ok]]=x[ok];valid[todo[ok]]=True
+    for i in np.flatnonzero(~valid):
+        z=target[i]
+        def fun(v):
+            x=np.array([complex(*v)]);y=inverse.at(x)[0][0]-z
+            return np.array([y.real,y.imag])
+        def jac(v):
+            _,a,b=inverse.at(np.array([complex(*v)]))
+            return np.array([[a[0].real,b[0].real],[a[0].imag,b[0].imag]])
+        for j in nearest[i]:
+            x=inverse.x[j]
+            q=least_squares(fun,[x.real,x.imag],jac=jac,xtol=3e-15,ftol=3e-15,gtol=3e-15,max_nfev=100)
+            if abs(complex(*q.x))<1.0000000001 and np.linalg.norm(q.fun)<8e-9 and np.linalg.det(jac(q.x))>1e-12:
+                sol[i]=complex(*q.x);valid[i]=True;break
+    if not valid.all():
+        raise ArithmeticError('unresolved harmonic marks '+str(target[~valid][:8]))
+    return sol,float(np.max(abs(inverse.at(sol)[0]-target)))
+
+
 def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
     inverse=marks.Inverse(mesh,N,m,v)
     counts=64
     rings=np.r_[np.geomspace(.0004,.13,15),np.linspace(.15,.985,28)]
     ang=2*np.pi*np.arange(counts)/counts
     z=(rings[:,None]*np.exp(1j*ang)).ravel()
-    x,error=inverse(z)
+    x,error=inverse_marks(inverse,z)
     w=branch.state(ref,cfg,base,np.maximum(abs(x),1.e-13),np.angle(x))
     jets=w.evaluate(p,co)
     pos=jets[:,0]
@@ -220,8 +264,11 @@ def main():
     if sha!=cfg['world_sha']:raise ValueError('wrong world')
     raw=np.load(wp);p=raw['pose'].copy();co=raw['coefficients'].copy();base=raw['base_coefficients']
     ref=disk.FastProfile(rp,cfg['reference_parameters']);fixed=HighExcessDensity(ref.true)
-    fields=np.load(uf);cache=price_cached_field(ref,cfg,raw,fields,fixed)
-    print('SAME_PHYSICAL_AND_HARMONIC_RESTORED_TRUE_HIGH_EXCESS_GRAM',json.dumps(cache),flush=True)
+    fields=np.load(uf)
+    if str(fields['predecessor'])!=sha:raise ValueError('cached harmonic source mismatched')
+    cache=cfg['completed_cached_gram_price']
+    if abs(fixed.center-cache['whole_thick_reference_center_density'])>1e-7:raise ValueError('reference recovery')
+    print('RESTORED_PREVIOUSLY_RETURNED_COMPLETE_GRAM',sha,cfg['cached_price_run'],flush=True)
     def geomgrid(specs):
         pts=[ref.bank(*spec) for spec in specs]
         r,t=(np.concatenate(x) for x in zip(*pts));return branch.state(ref,cfg,base,r,t)

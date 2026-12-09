@@ -44,8 +44,8 @@
     ]
   ],
   "training_mesh": [
-    44,
-    80
+    68,
+    112
   ],
   "independent_mesh": [
     84,
@@ -96,5 +96,30 @@
   "reused_harmonic_artifact": 16303034347,
   "guaranteed_reference_spans": 28,
   "stationary_rounding": 0.34,
-  "reference_parameters_sha": "55faac162067cdad5dfc5dbf8414d1ba3c9b2465f2e44ac9f6e66b1656c6c8ad"
+  "reference_parameters_sha": "55faac162067cdad5dfc5dbf8414d1ba3c9b2465f2e44ac9f6e66b1656c6c8ad",
+  "cached_price_run": 48342574586,
+  "completed_cached_gram_price": {
+    "whole_thick_reference_center_density": 1109.492767306135,
+    "area": 8.075251293371625,
+    "world_over_target": [
+      0.3707116177942209,
+      2.4296342198137855
+    ],
+    "relative_peak": 1.4296342198137855,
+    "scale_invariant_shear_radius": 0.5536783366701484,
+    "upper_foot": [
+      0.433741329552952,
+      0.02493222758511083
+    ],
+    "lower_foot": [
+      0.19598674070731004,
+      0.004024970132605507
+    ],
+    "physical_log_rms": 0.4412455957499469,
+    "reused_harmonic_grid": [
+      68,
+      112
+    ],
+    "area_quadrature": 68992
+  }
 }
