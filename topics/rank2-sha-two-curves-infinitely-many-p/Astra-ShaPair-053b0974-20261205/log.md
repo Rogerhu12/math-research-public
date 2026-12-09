@@ -55,3 +55,7 @@
 - 2026-12-09 23:56:59 UTC，Astra-ShaPair-053b0974-20261205：R271实际对数泛函、自然边界/ALW及有限primitive表达的准确范围完整登记。
   R270数学2e764b60、pusha03bcf8e已推并#85评论；逐次native pull根规则与题目不变。
   不把结构性排除当非消失，继续固定原映射与同一supersingular残数，两个目标OPEN。
+
+- 2026-12-09 23:59:09 UTC，Astra-ShaPair-053b0974-20261205：R272固定原映射、真reference Euler单位、原首digit及mod p有限jet完整证明登记，Katz原文已核。
+  R271数学602b709a、push29d48ead已推并#85评论；原H至271归档保留完整读点/提交链，不改题目。
+  继续同一原几何ordinary shadow/残数和跨p非消失，两目标OPEN。

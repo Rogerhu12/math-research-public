@@ -1,44 +1,28 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 原目标、继承与文献
+## 原目标、继承及文献现状
 
-固定 E137/E219，证明无穷不同 study p 中至少一条在 Q 上通常 Kummer 条件的完整 Sha[p∞] 有限；随后同一条几乎所有 p 的 Sha[p]=0，并控制剩余各完整主部。**两个目标 OPEN，持续研究。** root 唯一 git/API/issue 写者；global_review 专做整体缺口、同行和来源审查，另两代理作局部推导。原题README不改；母题与私库只读。
+固定 E137/E219，无穷不同 study p 中至少一条在 Q 上通常 Kummer 条件的完整 Sha[p∞] 有限；再证同一条几乎所有 p 的 Sha[p]=0，并控制其余有限完整主部。**两个目标 OPEN，持续研究。** root 唯一 git/API/issue 写者，global_review 专作总体缺口和来源审查。母题、私库和既存题目README只读。
 
-[至R267完整交接](HANDOFF-through-R57-267-and-native-recovery84.md)递归保留初始六渠道文献、三个停会H/log、全部前缀issue、R1082/R1084和私有指定来源的已读范围。已登记结论直接引用、不重复做。未公认外部论证不用黑盒；Lean仅用主定理已核的陈述。PAT只瞬时CLI；API读不算actual pull。新详细私有来源审计仅保本地，不能重新公开。
+[至R271交接](HANDOFF-through-R57-271-and-source84.md)递归保初始六渠道文献、三个停会H/log、全部前缀issue、R1082/R1084及私有指定来源实际已读范围。已登记结果直接引用、不重做；未公认外部论证不能黑盒；Lean只用主定理一致无额外公理的陈述。PAT仅瞬时CLI；新详细私有审计保持本地。
 
-最新已核：LLZ 1112.5579 Prop2.29/Th3.2确为同一Kato类的两个局部投影；GPRJ2025 Th2.5/2.11/6.21/6.22及7.16、Loeffler2018 Prop2.10/Lem3.3/Prop4.1支持固定权有限角色比较；Kwon–Sun1.2/Rem3.3给所用两个固定CM形式的深角色NV。BLLV2019已有第二精化关系明确优先引用，未套其3.9.1的大像假设。Calonge H5、Agboola restricted height及Jaswal原CNV均未变成原无穷study p上界；详细来源沿归档。
+本轮新增主要已核 LZZ Duke167(2018) Th1.5.1/1.5.3、Def4.2.5、Lem4.1.9/4.3.3、Cor4.3.5，以及 Katz ICM1978 §§II–IV pp369–371；原 finite-character GPR/Loeffler/Kwon–Sun、LLZ真Kato投影及 BLLV先权继承。Pila含导数ALW由global核原文，root读完整应用证明。任何源中的旧假设/finiteχ/辅助扭曲均未换成无穷原study p。
 
-## 已付接口及不可删的whole缺口
+## 已付全群接口与限制
 
-[结果索引](results.md)、[准确G1/G2清单](open.md)。R244原usual X=(R/T)²⊕C，C/TC对偶整个VpSha；R248保偶重excess。R247真BSV中心是原Θ′×rankzero Kato。R251/252真primitive首项可全在excess。R255同一bounded-height Robert单位给共同norm理想，R256已证cap/Jordan约束仍缺upper。R257固定B⊕A⊕W的whole usual恰原群；R258辅助层W不可删。R259双donor±J图和Gaussian balanced全层零、R260真全深四读取都没有whole strict生成。
+[结果索引](results.md)、[准确缺口](open.md)。R244原usual X=(R/T)²⊕C，C/TC对偶完整VpSha；R248保偶重。R251/252真实primitive首项仍可全在excess。R255/256同一Robert范数理想与cap/Jordan约束无upper；R257原B⊕A⊕W usual接收whole原群，R258/259辅助层W不可删。R260全深四读取未证strict全生成。
 
-R261真critical primed quotient和双Artin精化饱和plane；R262极点≤e−1且最高留数唯一logY；R263真BGG/CG ordinary companion及指定根exact pole=e−1。R264原全局式 X0,B=0、X0,A=T·unit·zA，ord_HA X0,A=2+length Xstrict(A)≥3+corank usual Sha。无穷study p第三全局系数非零仍未付；局部regulator阶不能换成global阶，有限Sha也未推出strict length1。
+R263实际ordinary companion的critical pole恰e−1，R264其原分量X0,A=T·unit·zA，global阶=2+length Xstrict(A)≥3+corank Sha，未有无穷p第三系数NV。R265惯性primitive原usual首类不知全生成；R266两raw胚中心为同一U_A，联合饱和含W真nonfinite。R267 m11全tame χ−11的singular独立与四严格区间已付，但不反证maximal p-primary；证书仅既有一次运行，旧stdout/精确时刻不存，不虚报不复跑。
 
-R265两个惯性精化沿权线各给非零原usual primitive首项。R266固定权双cyclotomic胚皆非零，两个primitive中心恰同一U_A；联合饱和为U_A⊕Hrel(W)，第二项真singular。不能把泛点两维当两个原有限独立方向。R267固定m11 primitiveχ₋₁₁分量的两local singular独立，四CM中心值严格外向区间已付；完整证书代码已附、用先前一次运行不复跑，原stdout/精确时刻不存不虚报。全tame共同除法因此失败，但maximal p-primary子系统杀此角色，不在该反证范围。
+R268全tame/full-depth统一cochain格给两bounded signed系统；R269证明两opposite-parity系统及derived皆纯W，原A全m投影零，两m1中心也零。固定第一root的两raw胚泛独立不受影响；equal-sign A行还有growth1/2。R269数学012771619b65763e42364c1cc3c83888f3d2da59、pushd9206f897362025082b4784ed53a913b49df9669，#85/7569830479，#84/7569830724。
 
-## R268：全tame统一有界的两signed系统
+R270真正相对Waldspurger原period R_d满足R_d²=unit·K(aD₀^−s)，ord R_d=1+length C_d/2，R_d′非零恰原whole有限；保旧logD₀(t)、p-depletion和s/T尺度。R271证明精确无穷log差分算子、原矩无常系数递推及全平移有限primitive表达排除；不排中心另有算术公式，也未证中心非零。R270数学2e764b60a37b71ab4f0bbfef9d52a0ce5bd1b8d8/pusha03bcf8ec66cb15cc0df66e7ec07b8b5946d5b30/#85-7569893190；R271数学602b709aa76957ab7cf93c9899972582bbbb40c7/push29d48ead9bc4841505152372133f0477da0ba3a0，已#85评论。
 
-[完整证明](results/R57-two-hundred-sixty-eighth-supplement-two-bounded-signed-systems-and-integral-division.md)。固定p的四实际类H_s除L0·L1,s再除X后，给同一p^D在全部m与cyclotomic深度皆整的两个bounded Euler系统。证明在真实cochain格上：commutator g0−1为unit，先保限制moments的统一bound再规范化全cocycle，避开LZ2.4.6的H²分母。两系统m1函数非零；不称原中心非零。
+## R272：固定原映射及精确首位模p数据
 
-保真unramified Euler factors得 d0C0=(1+r)(x−r⁻¹y)、d0C1=(1−r)(x−r⁻¹y)，其中d0=log(1+p)。真消失组合还能全层整除ground参数，所得第三系统可能零。始终保P_A P_W；不得删W因子套rank-one whole bound。正在登记后续pure-W定位，并推进真正(2,1) Gaussian p-primary来源和固定原模曲线的第一Mellin系数，global继续判断G1是否实际缩短。
+[完整证明](results/R57-two-hundred-seventy-second-supplement-the-fixed-ramified-morphism-and-first-ordinary-digit.md)。构造同一固定fine模曲线X上的G0/G137/G219与Gaussian CM点x，旧有限toric权用实际有理Gaussian旋转实现，系数只用实际CM端同态/有理分母。G0不分歧，两原G非恒且分歧e≥2；固定Gauss–Manin水平比v是单位倍Serre–Tate log。真参考Euler (1−1/barπ)(1−π/barπ²)使c0,p−1为单位，不能只由G0不分歧推出。完整整理想比较给c_d,p−1/p模p非零恰原Θ_d′模p非零，因此是whole有限充分判据。
 
-## R269：两有界signed系统实际全在W
-
-[完整证明](results/R57-two-hundred-sixty-ninth-supplement-the-pure-cubic-bounded-systems.md)。真实四精化off-diagonal regulator及ramified Frob符号、CM局部Hodge方向、深角色原A usual零，把每个tame m的两bounded系统都定位到W；全bounded measure的无限character零使A分量恒零。第三derived系统也在W（可能零）。m1两个中心都零，原两raw中心满足y=((1+μ)/(1−μ))²x。有限χ与完整群环均保，不把prime-to-p结论偷换p-primary。全tame bounded rank-one系统因而不给A上界；equal-sign A行仍growth1/2，需要新整性或新源。
-
-R268数学fe517dab61b5dfe399a332aa96b44fe727ff1351、push0487eaf51e2b77bb7b7ca132910061cccd6c83c0、#85/7569677720。全局审查确认该pure-W只对四refinement组合，不能据此否定R266固定G的两个raw胚泛独立。
-
-## R270：原模曲线上的校准 Waldspurger 读取
-
-[完整证明](results/R57-two-hundred-seventieth-supplement-calibrated-waldspurger-on-the-original-curve.md)。以同一 Gaussian rank-zero E1 作参考、保原 dyadic/旧素/研究 p 测试，LZZ 相对插值严格抵消共同 Γ/period/adjoint 因子，真实两符号 toric 胚由同一有理 j 对应识别。得到 R_d²=unit·K(aD₀^−s)，ord R_d=1+length C_d/2，原 R_d′非零恰完整 usual Sha 主部有限。精确一阶泛函含全部旧 log D₀(t) 项与 unit 上 log⟨x⟩ 矩；s→T须除 log D₀(γ)。不把正权空间 jet 非零、有限角色点对数或任意参考常数变成无穷 p 原导数非零。
-
-R269数学012771619b65763e42364c1cc3c83888f3d2da59、pushd9206f897362025082b4784ed53a913b49df9669；#85/7569830479、#84/7569830724。继续固定原几何与独立横向非零。
-
-## R271：保旧权的全对数算子
-
-[完整证明](results/R57-two-hundred-seventy-first-supplement-logarithmic-functional-calculus.md)。把真实 toric 测度推至 y=D₀(t)⟨x⟩，保旧质量项，给 hP′(0)=Σ(−1)^(n+1)Δ_h^nP(0)/n 的收敛恒等式。真实正权矩没有常系数线性递推：旧平移与根单位 sieve 后，按 GL₂⁺(Q) commensurability 分组的模微分有自然边界；Pila 含导数ALW排除跨组消去。故原测度无限支集，全平移log泛函不等有限普通primitive/导数/点评值组合。仅全胚结论，不排中心额外算术公式，也不证 P′非零。
-
-R270数学2e764b60a37b71ab4f0bbfef9d52a0ce5bd1b8d8、pusha03bcf8ec66cb15cc0df66e7ec07b8b5946d5b30，已在#85登记。
+首位精确等[v^p]Σ_{j≤p/e} b_{j−1}s_d(t(v))^j/j；所有j<p，逆坐标只用至p−e+1≤p−1，所以仅需原标记代数映射/连接的模p数据，不需p²lift。普通Cartier值在分歧点自动零，不能代替这一divided系数。仍缺无穷不同study p非零；正在继续实际ordinary shadow/同一supersingular残数及新的(2,1)Gaussian源，global保持whole缺口。
 
 ## 真实提交与同步
 
