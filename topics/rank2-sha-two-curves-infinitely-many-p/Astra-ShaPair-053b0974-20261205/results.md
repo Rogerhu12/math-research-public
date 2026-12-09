@@ -558,3 +558,9 @@
 - [162：同一个真实critical cusp二阶泛函L，四真平移1,A=R137,B=R876,AB的Hankel矩阵全项算明；两个原行的指定(A,B)块为[[160,t],[t,1280]]。原t=L(R120012Φ)由E30003的Tunnell精确480/272计数及Agboola–LLZ保证非零。p≡5mod8时det=2·320²−t²在Qp非零；若原x=y=0，全H仍rank4。四真Hecke线由T5/T13分别投影；按product character逐列重排的数组却可rank2，故不把两个不同rank混同。不主张符号的Qp规范为p整单位，也未得原x或y非零。](results/R57-one-hundred-sixty-second-supplement-a-nonsingular-pair-of-original-critical-cusp-period-tests.md)
 
 - **R57.163（已证明，中间进展）** [163：真非回溯Brandt Uq两简单CM支特征值λ[2a]²；原两端矩阵各秩一，zero-to-reference首项λU/(λ−λ′)，zero-to-zero二阶λU²/[16(λ−λ′)²]。对立diamond的真toric读数在A=(O/pᵉ)[T]/T³逐项匹配；原P0/P1首项U/[16(λ−λ′)]，参考P2/P1首项(W−V)/[32(λ−λ′)]，不混两者。raw q157二阶minor=2，保两支和余sector；未得原U无穷p非零。](results/R57-one-hundred-sixty-third-supplement-the-two-genuine-ordinary-projections-of-the-original-angular-brandt-transfer.md)。
+
+## R57.164 — The full ordinary toric line and two split Hilbert class marks
+
+164：在完整Λ修正对立diamond投影，标记矩阵乘gλ²且gλ在(pᵉ,T³)为1；真正toric比R0首项U/[16(λ−λ′)]。显式D4 Hilbert类域给F0=Q√73上两个真CM标A、B，固定quartic参考保证A−B≠0；保留平方比较((A+B)/(A−B))²=(R0R2)²。A/B+B/A二阶为−4(U/[16(λ−λ′)])²，任一非平凡p幂角色v(1+B/A)=1当且仅当原U modp非零。仍须无穷研究p满足严格估值。
+
+[Complete proof](results/R57-one-hundred-sixty-fourth-supplement-the-full-ordinary-toric-line-and-two-split-hilbert-class-marks.md) · [Finite verification script](scripts/r164-full-ordinary-line-and-two-hilbert-marks.mjs).

@@ -10,6 +10,12 @@ $$
 $$
 研究素数 $p$ 必须无穷多个不同值；对固定 $p$ 增加辅助素数 $q$ 或有限深度不够。之后必须固定同一个 $d$，证明除有限多个 $p$ 外 $\Sha(E_d)[p]=0$，并控制剩余每个完整主部，才能推出整个 $\Sha(E_d)$ 有限。
 
+## 当前两个具体比较
+
+R163–164已把原完整角和 $U=J(B_q)/3$ 放到真正的普通toric线上，再放到 $F_0=\mathbf Q(\sqrt{73})$ 上两个实际CM标值 $A_\xi,B_\xi$。参考 $A_\xi-B_\xi\ne0$ 已证明，零阶则 $A_1+B_1=0$。对任一非平凡 $p$ 幂角色，按 $v(\xi(g)-1)=1$ 规范，
+$$v(1+B_\xi/A_\xi)=1\iff U\not\equiv0\pmod p.$$
+这给严格估值的充分入口；无穷研究 $p$ 的严格性仍未证明。两值各自非零、二阶对称比有公式均不排除其和的高阶相消。R160–162的两个critical原二阶读数也仍可同时为零；四平移完整矩阵非退化不改变这个缺口。
+
 ## 完整原值的水平非零
 
 原量是完整四色乘积 $B_q$ 与原Miller值 $C_q=f_q(P)/f_q(-P)$，不是某个删项积或固定参考单位。R107–108已付
@@ -116,3 +122,7 @@ original继续完整有色余积及固定弦的原值；literature继续真实�
 
 163：真非回溯Brandt Uq两简单CM支特征值λ[2a]²；原两端矩阵各秩一，zero-to-reference首项λU/(λ−λ′)，zero-to-zero二阶λU²/[16(λ−λ′)²]。对立diamond的真toric读数在A=(O/pᵉ)[T]/T³逐项匹配；原P0/P1首项U/[16(λ−λ′)]，参考P2/P1首项(W−V)/[32(λ−λ′)]，不混两者。raw q157二阶minor=2，保两支和余sector；未得原U无穷p非零。
 待证仍为：对无穷不同研究p至少一个原P0的完整指定导数非零。非平凡class参考非零、两简单分量存在及其对称rank-one分解均不消去这一原读数。
+
+## R164：完整普通线与两个Hilbert类标
+
+164：在完整Λ修正对立diamond投影，标记矩阵乘gλ²且gλ在(pᵉ,T³)为1；真正toric比R0首项U/[16(λ−λ′)]。显式D4 Hilbert类域给F0=Q√73上两个真CM标A、B，固定quartic参考保证A−B≠0；保留平方比较((A+B)/(A−B))²=(R0R2)²。A/B+B/A二阶为−4(U/[16(λ−λ′)])²，任一非平凡p幂角色v(1+B/A)=1当且仅当原U modp非零。仍须无穷研究p满足严格估值。 [证明](results/R57-one-hundred-sixty-fourth-supplement-the-full-ordinary-toric-line-and-two-split-hilbert-class-marks.md)。
