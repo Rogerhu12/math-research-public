@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
+
 [77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)同相双宏已证，reach/D₀<.07956；椭圆50物全管双宏。103旧物任内部重标的1ppm边钟扫角<.000036641。[147双帽与156单帽](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)各有新真15/24步。单帽固定高经长g本身同底壳可实现（D<3.35、reach≥.34）；非圆真物独立D3.03872，两号材标下界.30495/.41337D，完整g误.96690、焦1.10167、球穿.000311。双帽另一相两号.30315/.36848D、焦1.29675。连续同g和全管均欠。
 
 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
