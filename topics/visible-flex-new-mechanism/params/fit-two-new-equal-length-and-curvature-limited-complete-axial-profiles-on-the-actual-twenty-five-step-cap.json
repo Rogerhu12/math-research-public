@@ -1,0 +1,19 @@
+{
+  "source": "4435f2fbef8bcfb2d14e6a5762bd70b5bfbe288f",
+  "parent_actual_run": 48293064464,
+  "parent_job": 148265273614,
+  "parent_artifact": 16278714001,
+  "parent_sha256": "e3669209ba9d000b99dec6447dfcad5a6966e90c8b363d1cffd268f24bc8b119",
+  "previous_actual_steps": [
+    11,
+    14
+  ],
+  "source_shoulder": 48285914252,
+  "axial_physical_lengths_before": [
+    5.637635990165592,
+    3.852996603939136
+  ],
+  "guarded_axis_radius": 1.01,
+  "diameter_limit": 10.1,
+  "entire_surface_action": "Evaluate both complete arclength-controlled axial curves from the saved shoulder tangents and extend the selected differences in all three world coordinates to the actual intact material disk. Independently reprice radial g, both focal signs, all mirrored sphere pairs and the real center."
+}
