@@ -271,3 +271,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 48222822688/J148027045109实际39.543s，16384×32完整矩形未决0，位置3e8d96dc真相对Gram<2.930837e−8、det>.999999980。自然加权源上界60.5209、r/s上界310.955、框残5.13848e−4，不能把有限源1.028e−4/M304迁入；整误差桥仍未成。art16246636000完整保有向Fourier缓存aa709942及真腰盒ab62b594。下一包络保同一角/深变量的Taylor模型，不重已有PDE、有限表及DFT；入口/其余深环/全闭任务继续。
 
 - 2026-12-09 03:49 UTC C：48223380611/J148028915715/art16245848480，实际97相全列环面三个中时点各41真位置，严格排该物 $D_0/10$。后继物沿原48222779415接。[证明](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
+
+## 2026-12-09 03:51:22 UTC：提前续实际双 partial pull
+
+当前48188362906仍活跃、约04:58结束；现提前触发同一8ae463c0/2470ecfe同步源的下一320min有限维护。新独立concurrency组先实跑双partial clone/pull及根/题README差异检查，成功才验证旧run/head/path并退48188362906。旧未先取消；私QUEUE仍核本会话/2026-12-02进行中。此仅实际同步，无科学重算。
