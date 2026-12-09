@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-relative_fermat_at_true_poles.md](notes/2026-12-08-GAPS-before-relative_fermat_at_true_poles.md)；未付量词均保留。
+
+**R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field**（已证明）：[完整证明](results/R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field.md)。在任意实际S3二分域 $L$（判别式与导子可无界），若原非整 $J$ 的同一Legendre参数满足 $\lambda,1-\lambda\in L^{\times p}$，一个真实极点即使六个共轭点在每个Fermat循环商约化成三个尖点对。非超椭圆商的三尖和只有常数截面，三条实际形式对数独立，增广像为 $\mathrm{sgn}\oplus\mathrm{Std}^2$；三个超椭圆商为 $\mathrm{sgn}\oplus\mathrm{Std}$。故裸Fermat Jacobian从Q到L的相对秩至少 $5p-16$，各三次子域逐商至少增2或1；与圆分域线性无交时相对秩再乘 $p-1$。同一实际六次点不在 $X+Y=1$。旧R1302五固定域不重计；纯p二分域已旧有界；未给一般全局幂前件或统一零秩消费者。
+
 此前完整页面保存在[2026-12-08-GAPS-before-prescribed_fermat_jacobians.md](notes/2026-12-08-GAPS-before-prescribed_fermat_jacobians.md)；未付量词均保留。
 
 **R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels**（已证明）：[完整证明](results/R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels.md)。固定正奇三次幂类 $b>1$、有限 $S_0$ 及实际 $\sqrt[3]{J}/4\equiv5\bmod8$，先定 Frobenius 与射线类域后，允许任多正奇 $1728$ 接触素数在该域完全分裂。消去它们在纯三次域的二下降类而保所有指定局地类；同一个非零原迹整除全部实际异常整层积。进一步令 $A=\prod_{q\mid b,q\ge5}q$，把全部 $q\le C(S_0)A\log^5(3A)$ 加入射线模，按原商负根移去新接触后的 $d_0$ 分组得 $P_{d_0}^2\ll_{S_0}A\log^5(3A)$。特别 $b=p,p^2$ 的任意实际 Cartan 商下，原 $p$ 有只依赖 $S_0$ 的有效界。新增接触素数的数量、乘积及原分母不进入界。较弱的聚合射线平方条件目前只付 $M=\mathbf Q(\sqrt{-3})$；未证明任意原支持满足这些射线条件。

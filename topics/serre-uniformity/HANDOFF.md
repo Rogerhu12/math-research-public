@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：relative_fermat_at_true_poles
+
+**R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field**（已证明）：[完整证明](results/R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field.md)。在任意实际S3二分域 $L$（判别式与导子可无界），若原非整 $J$ 的同一Legendre参数满足 $\lambda,1-\lambda\in L^{\times p}$，一个真实极点即使六个共轭点在每个Fermat循环商约化成三个尖点对。非超椭圆商的三尖和只有常数截面，三条实际形式对数独立，增广像为 $\mathrm{sgn}\oplus\mathrm{Std}^2$；三个超椭圆商为 $\mathrm{sgn}\oplus\mathrm{Std}$。故裸Fermat Jacobian从Q到L的相对秩至少 $5p-16$，各三次子域逐商至少增2或1；与圆分域线性无交时相对秩再乘 $p-1$。同一实际六次点不在 $X+Y=1$。旧R1302五固定域不重计；纯p二分域已旧有界；未给一般全局幂前件或统一零秩消费者。
+
+根全文核7f12f54及R1302，独立重证非超椭圆三尖RR评价、e<q−1的逐项积分、S3左正则核、超椭圆符号/标准两个非挠类；不假单商具有右S3作用。每个q≥2p−1且[L:Q]=6使原输入的形式核无挠。圆分放大补完整迹配对，不混用可能有交的L。全局幂条件保留，不以必要秩增长冒充一般p排除。
+
+本次实际同步：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
