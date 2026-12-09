@@ -1,0 +1,35 @@
+name: Measure both intrinsic maximal flat disks of the moving sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/maximal-flat-disk-areas-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  flat-components:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_areas_of_the_maximal_flat_disks_in_two_complete_moving_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_polar_area_slack_for_the_strictly_curved_closed_waist_and_two_exact_negative_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_strictly_curved_closed_waist_and_its_synchronized_negative_gauss_shoulders.py
+            /topics/visible-flex-new-mechanism/computations/maximal-flat-disk-areas-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Arb
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+      - name: Price the two maximal polar disks
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_areas_of_the_maximal_flat_disks_in_two_complete_moving_spheres.py' 'topics/visible-flex-new-mechanism/computations/maximal-flat-disk-areas-20261209/request.json' --out flat-disk-area.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: intrinsic-flat-components
+          path: flat-disk-area.json
