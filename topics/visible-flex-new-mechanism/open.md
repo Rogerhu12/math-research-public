@@ -27,9 +27,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-原75段全厚、两周期与总面积均回原值，任注册仍有严格46 ppm障碍。原208片另一整厚双宏物任注册误差$>.0015192766$。其后[初变平行段](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)与[自由双端谐图物](results/R940-eight_world_directions_and_one_globally_positive_tensor_reduce_two_unresolved_contacts_on_the_same_harmonic_torus.md)是不同实体。后者的原步、季度步均由[真实初弦与子胞双足](results/R940-directed_initial_chords_and_reproducing_subcell_witnesses_exclude_the_actual_reach_of_two_harmonic_world_tori.md)严格排管。
-
-[六截形新闭环](results/R940-one_compatible_material_translation_path_selects_a_real_harmonic_torus_from_six_physical_sections_at_each_time.md)的[完整真初相](results/R940-the_complete_initial_world_of_the_jointly_scaled_harmonic_torus_is_embedded_and_meets_the_required_reach.md)已严格嵌入，全部6699空间片、1552387焦盒及284305双足块无余，$D_0\le11224846/4194304$、$r=11224846/41943040\ge D_0/10$。保持这个初相的[完整物理凸合＋同一正张量](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)满步使独立谱峰.571925降至.526646，焦/球.989827/.989280，双签$>.31725187/.37898470D_0$、绝对去标$>.09695768$。正核该满步全部动态焦与双足。全时共同g的1 ppm及固定精化仍欠。
+[完整物理凸合满步](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)的332个闭时间段全域严证嵌入和两号管，$D_0\le11224846/4194304$、$r=11224846/41943040\ge D_0/10$。同一终相两签材料幅$>.31725187/.37898470D_0$、绝对去标$>.09695768$；但[初末整面积](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md)严迫任注册、任共同g误差$>.02136097547$。原75段与208片其它厚母各有46 ppm及1519 ppm的独立障碍。新逐时真实等面积母保持已证初面，终相两签$>.31325457/.37417354D_0$且绝对去标$>.06616229$。正用全部面积导同时改变真实物形、焦/远足与三Gram；原满步的动态管不迁。1 ppm及固定精化仍欠。
 
 ## 共同完成门
 

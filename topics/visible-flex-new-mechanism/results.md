@@ -283,3 +283,5 @@
 - [Full-step endpoint areas and signed motion of the equal-area torus](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md).
 
 - [Half-amplitude Γ20 sphere, true full static reach ≥1.01, diameter <10.069431157 and independent cap metric](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md). Run `48329327864`, 338,136 new block pairs, zero undecided.
+
+- [All 332 intervals of the full-step harmonic torus meet the tube and motion conditions](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md).
