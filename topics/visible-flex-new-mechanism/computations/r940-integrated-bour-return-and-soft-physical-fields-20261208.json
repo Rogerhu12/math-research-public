@@ -1,5 +1,5 @@
 {
-  "entry": "true_world_scale_and_entire_positive_tensor.py",
+  "entry": "complete_static_harmonic_torus_reach.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -932,21 +932,29 @@
     "true_world_scale_and_entire_positive_tensor.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_scale_each_actual_world_section_and_solve_its_complete_positive_common_tensor_with_unlinearized_spectral_and_contact_constraints.py",
       "c649dfd1cce1bc7cf95c99ee96065faf597e964d"
+    ],
+    "complete_static_harmonic_torus_reach.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_surface_of_the_new_jointly_scaled_harmonic_torus_by_actual_bernstein_focal_and_global_double_normal_covers.py",
+      "f3cca74e60ffb3f229db5b21d5404bd297bda937"
+    ],
+    "spatial_double_pairs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
+      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
+    ],
+    "intrinsic_path_rectangles.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
+      "059ba948d3458ecdadd3af3692e600ad81b45f52"
     ]
   },
   "previous": [
     16294218799,
     "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
   ],
-  "subject": "Fix the actual initial shape, release exact world scale on all times and the full positive common material metric without linearizing either spectrum",
+  "subject": "Cover the complete genuine initial physical torus once by outward Bernstein focal, short intrinsic-path and all-pair double-normal tests",
   "additional_previous": [
     [
-      16292932600,
-      "4b2d74ba220010cb4b9cabdff9c2b092c9d625112f266a610c25b2dbae0f424d"
-    ],
-    [
-      16288781876,
-      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
+      16294064334,
+      "788c2429c06c457c883d092c52f027d2122158468fc2b00a661116e896178f40"
     ]
   ],
   "restore_members": []
