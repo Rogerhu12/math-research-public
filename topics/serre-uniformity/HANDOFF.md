@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：two_special_values_power_index
+
+**R2119-two-special-values-for-the-full-original-legendre-power-index**（已证明）：[完整证明](results/R2119-two-special-values-for-the-full-original-legendre-power-index.md)。全实真实S₃二分域、own正非三倍接触p^a及ordinary dyadic marks下，设t为同一w的真实global p-root指数。C_a=L(μp^a)/k实二次为abelian CM；完整ordinary Kummer翻译商给a−t≤dA，dA为已刊Brumer–Stark整Θ在有限环角色γ·cyclo modp^a的valuation，无复角色替代高层。已开根端的各χkω^m精确p^t类给t≤dB，dB是明确floor整数和的最小valuation；full cyclotomic norm在minus分量满，即使扩域degree含p也无损。遂a≤dA+dB，一阶两端非零modp就排原p，不需预设h_F或单位injectivity；A少一层又强真root，实际匹配pole质量≤2/3即反排。平滑Euler选χ₃非平凡故为unit，ordinary/ray接口与所有原量词均保；没有假设这些指定特殊值普遍非零。
+
+根全文独核5f104615：原w的max-root、圆分底上的纯根注入、C₃ irreducibility/Nakayama、ordinary局地未歧及翻译角色；DK作者已刊PDF Intro(1)–(4)/Th1.2确为Cl^T普通ray映射而非Cl_S；T Euler恒1−γ⁻¹且unit。Stickelberger floor系数方向、η逆角色、minus Hilbert商与全Qab交平后的norm满、Teich高精度和a−t+t预算均核。R1402/R1310/R2114精确主命题重核并明分覆盖；修pole-mass正式链接。
+
+本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

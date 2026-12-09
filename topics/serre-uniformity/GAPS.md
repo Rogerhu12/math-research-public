@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-two_special_values_power_index.md](notes/2026-12-08-GAPS-before-two_special_values_power_index.md)；未付量词均保留。
+
+**R2119-two-special-values-for-the-full-original-legendre-power-index**（已证明）：[完整证明](results/R2119-two-special-values-for-the-full-original-legendre-power-index.md)。全实真实S₃二分域、own正非三倍接触p^a及ordinary dyadic marks下，设t为同一w的真实global p-root指数。C_a=L(μp^a)/k实二次为abelian CM；完整ordinary Kummer翻译商给a−t≤dA，dA为已刊Brumer–Stark整Θ在有限环角色γ·cyclo modp^a的valuation，无复角色替代高层。已开根端的各χkω^m精确p^t类给t≤dB，dB是明确floor整数和的最小valuation；full cyclotomic norm在minus分量满，即使扩域degree含p也无损。遂a≤dA+dB，一阶两端非零modp就排原p，不需预设h_F或单位injectivity；A少一层又强真root，实际匹配pole质量≤2/3即反排。平滑Euler选χ₃非平凡故为unit，ordinary/ray接口与所有原量词均保；没有假设这些指定特殊值普遍非零。
+
 **R2119-a-gaussian-contact-parity-for-every-original-cartan-field**（已证明）：[完整证明](results/R2119-a-gaussian-contact-parity-for-every-original-cartan-field.md)。任实际K=Q√−D及全部已达层积P_K，Y=(287496−J)/(287496−1728)在每个q|D,q∤42自动平方；Hilbert给强正奇Gaussian接触的精确奇偶，分母号e_K=χ_K(denJ)≡denJ modP_K保留。接触q1(4)有P_K|a_q(A*)/2、q≥P_K²；q3(4)用同一原整层主理想式付α¹²−barα¹²含11。进一步J=287496+Ht²，H任正squarefree、素因皆1mod4且prime42，t在2,3,7 unit且H整，则每个K在奇数个ℓ|H惰，全部实际层总积整除M_H=lcm|aℓ(A*)/2|。H=1或5时所有p>37满射，无1728支持/分母界；每个任大H也可用只涉及M_H因子的普通同余筛给无穷非整全满射族。H5且t≡19 mod169有正奇13接触，明确越过旧−7 norm及R2051族；任一般J仍不声称绝对界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-original_fermat_phase_mass.md](notes/2026-12-08-GAPS-before-original_fermat_phase_mass.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent**（已证明）：[完整证明](results/R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent.md)。自己的 $p$ 有非三倍正J接触、实际二分分裂域L全实时，k为实际实二次预解域且p在k未歧惰。若同一原λ与1−λ在L内均为p^s次幂，用六个真实标签的交替积及ω投影构造k(ζ_p)普通类群χ_k·ω分量的精确p^s阶元；它在minus部且对Q(ζ_p)范数零，圆分导子只用p。核心首π位为非Fp的6(2Ybar−1)，与CM单位/自身共轭比只能为根单位相撞，付精确阶。class-field/Kummer配对把首层降回k，迫p|h(k)或实基本单位ε_k^(p²−1)≡1 modp²。结合变化小F的真实类群/局地单位核及ordinary dyadic条件，给只检查度≤3域的明确原首层排除。所有k/F可无界；不假设这四个测试自动通过。 §4另付至少 $1+\lfloor(\sqrt p-1)/6\rfloor$ 个不同奇角色χ_k·ω^m，各有精确p^s阶的独立ordinary类。有限矩C_m(y0)及6周期乘法平移首非零位置给符号性√p下界；relative p-rank或p-valuation不足即可排对应原全局幂层，未预设变化类群上界。 §5再将独立角色数加强到 $\lceil h-h\log(4(p-2)/3)/(2\log p)\rceil=(1/4+O(1/\log p))p$，其中h=(p−1)/2。有限6周期和等于Dirichlet L(0)后，整数乘积及Parseval控制模p零矩；p5(12)的Legendre矩由h(−3p)<p必非零，再迫k′=Q√(p disc k)有p|h(k′)或ε_k′^(p−1)≡1 mod𝔭³。各条件仍作用于同一原全局幂分支，不假设变化普通类群或单位核自动小。
 
 **R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496**（已证明）：[完整证明](results/R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496.md)。任实际M商，令 $J_*=287496$、$X=(J-J_*)/(J-1728)$、$\mathcal C=\{q\ge5:(3/q)=-1,\ v_q(J-J_*)>0\ {\rm odd}\}$。真极点在X中消去，原正奇1728接触的(3/q)=+1，故精确 $(-1)^{|\mathcal C|}=(3,X)_2(3,X)_3$。d=sf(−3(J−1728))偶且v3(J−1728)<6或d在Q3平方时，C非空。每个q5(12)的固定Gaussian曲线迹满足2P_M|a_q*、q≥P_M²；q7(12)的非零Eisenstein整数t_q=(π⁶−barπ⁶)/√−3被P_M整除，且每层p^h|π−ζbarπ，4q≥max(L_M,P_M^{1/D})²，D≤3由真实角数付。偶d行所有这些q同时在每个Q√−p分裂。无ray/秩/固定三次幂类；旧p8共同三次域范围不重计。只迫真实新正接触和共同gcd测试，任大移分子尚未受控。
-
-**R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles**（已证明）：[完整证明](results/R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles.md)。在任意变化的实际二分域 $F\subset L$，选全部满足自己的 $v_pJ>0,3\nmid v_pJ$ 的已达层积 $N=\prod p^{a_p}$。对原三标 $w_i=-1/T_i$ 令 $t_p=\max\{t\le a_p:w_1\in F^{\times p^t}\}$、$M=\prod p^{a_p-t_p}$。同一个 $B=L(\mu_N,2^{1/N})$ 上真扩张 $B(w_i^{1/N})/B$ 为普通 everywhere-unramified 商 $(\mathbf Z/M)^2$，且2、3、所有选定p和所有真实极点全split。原极点的局地类恰由同一个16生成；加根2一次消掉全部，标准二生成类不被该有理根或圆分底吞没。$v_2J<8$ 无额外前提即 $M=N$；极点处2的实际全阶也整除M。小F内另付 $a_p-t_p\le c_p+e_p$ 的普通理想类与p局地单位核损失；类数p互素且单位映射模p单射时，真pole的2非p幂或实际split-L/inert-K的有限Frobenius条件排除该层。一般大类群/单位缺陷仍无上界，未冒充绝对p界。
-
-此前完整页面保存在[2026-12-08-GAPS-before-elliptic_source_boundary.md](notes/2026-12-08-GAPS-before-elliptic_source_boundary.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-relative_fermat_at_true_poles.md](notes/2026-12-08-GAPS-before-relative_fermat_at_true_poles.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
