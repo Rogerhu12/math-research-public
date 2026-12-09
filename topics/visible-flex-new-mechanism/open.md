@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[整正帽Gauss质量与Hu活动区](results/R940-the-spherical-area-of-a-complete-positive-curvature-component-obstructs-a-changing-transverse-shear-and-a-Hu-donor.md)：新共同圆端、整径收缩及物理横剪的全族reach≥.82、D₀<7.97、同相δmat>2.4443349及δE>0。48210468907全帽细网末log7.6203，均迹13.6108。初末剪幅不同使唯一大正分量质量严格改变，任重标不能精确等距；原Hu移动供盘整正分量质量<2π，也不能代这整帽。后继真实空间须使抛物圈的全弧长κg函数与分量质量同时相同，仍欠跨缝完整共同g。
+[从真腰跨整抛物圈的共同g](results/R940-a-single-registered-metric-crosses-the-complete-parabolic-circle-of-the-moving-waist-and-reaches-inside-both-positive-caps.md)：变腰经正解析核平滑，完整圆柱、负K环及圈外真宽正K环共用J(s,v)²ds²+dv²；软补盘用正曲率加高调全面积，小固定强度下全族reach≥.82、初D<7.85、同相δmat>2.425及δE>0。实际有限强度10的48212993486细场整肩Gram<2.24e−10，负质量.00085959。剩余相同边数据之外两整个正盘的共同g未得；η趋零受双凸刚性阻挡。新ae00f4c3由原肩末场接全盘并在固定边调和坐标比较。
 
 ## C exact jet extension
 [第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。[双剪二阶材链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)已修正；[旧三物负曲率质量](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)有向分离。[真实环面5,427列微分](results/R940-all-5427-shape-and-common-metric-columns-differentiate-the-signed-focal-pencils-rolling-pairs-and-log-metric-on-the-real-torus-data.md)在七相93材上逐行核了7,812行，两号焦、滚动、整log、弦的一次差分归一误均小于 $1.46\times10^{-10}$。全管阈与1ppm仍开。

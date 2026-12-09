@@ -209,3 +209,5 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：新真弧长Gauss输入实际提交
 
 [新坐标及源](notes/2026-12-09-a-new-short-core-uses-the-true-entrance-arclength-Gauss-coordinate-and-only-density-deviations.md)以ξ=s0/R、jmap=RκΓ令入口守恒密度恒R，状态只存P−R和射线ξ−u；射线曲率真评价、只插值演化偏差。131072新Gauss点/16384材/80深度/步≤.0000625，入口六喷须无投影精确零，完成后同源位置7864320点。此为不同数值输入，不重原椭圆角图或.45 PDE；原34物后继不动。待native。
+
+2026-12-09 global B：全期混型共同领/正K补盘及小负质量限制已1a3506fb；原生48212993486、ae00f4c3固定父全盘后继。两新.github/workflows宿主分别开发真共同领、只恢复它的实际端波，不重算其GK。

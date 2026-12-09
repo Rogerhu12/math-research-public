@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [完整变腰从负K跨抛物圈至正K开领的共同张量与全管闭补](results/R940-a-single-registered-metric-crosses-the-complete-parabolic-circle-of-the-moving-waist-and-reaches-inside-both-positive-caps.md)。有限强度10/32另列真实通过相与失秩相。
+
 - [完整圆端横剪、真实正分量全曲率与Hu迁用边界](results/R940-the-spherical-area-of-a-complete-positive-curvature-component-obstructs-a-changing-transverse-shear-and-a-Hu-donor.md)，含两网全整帽价格。
 
 [固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。
