@@ -332,3 +332,5 @@
 - [独立的平极分量钉住真谐钟的整条内迹](results/R940-an-isolated-flat-polar-disk-fixes-the-entire-inner-trace-of-the-harmonic-clock-on-the-outward-cap.md)：在真实极盘刚外K>0的条件下，给定高经长g在半径.02的实际极圈必须为单一相位的确定第一谐。自由Dirichlet零点漂移不能作为精确实现时的自由度。
 
 - [R940：十三帽控真败、较大外侧高度类与首Morse胞内部实体坡度自由](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md) — 48353947613只接受四极小真步；冻结其实际末帽改变首胞log w，保全端germ及无限尾。
+
+- [真实圆盘配准的调和坐标位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)，截断等周直接给面积控制的线性上界及刚极区的有限误差检验。
