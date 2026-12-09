@@ -1,0 +1,37 @@
+name: Cover both normal focal signs on the full actual equal-area polarized-sphere arc
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-polarized-sphere-all-area-level-cap-geometries.yml]
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    env:
+      SHARD: ${{ matrix.shard }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Run all prescribed interval boxes for this disjoint radial range
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","aa7fde6a2c0d783bfa48e64b6d02db69cb5b4409"]:
+              b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
+              for n,s in json.loads(b)['files'].items():
+                  if n.endswith('.js'):
+                      assert pathlib.Path(n).name==n
+                      pathlib.Path(n).write_text(s)
+          PY
+          node prepare_r1470_level_kernel.js
+          lo=(0 43 85 127 169 211 253 295)
+          hi=(43 85 127 169 211 253 295 337)
+          node r1470_level_tube_cover.js "${lo[$SHARD]}" "${hi[$SHARD]}"
