@@ -276,3 +276,23 @@ A search among actual control-knot sections chose the stored binary64 time $0.01
 For this restriction the physical initial diameter is at most $2.596093039345$. The proper and improper motion bounds are greater than $0.30418186725D_0$ and $0.57675149359D_0$. The terminal image changes by more than $0.20463371599$ in absolute length. On the actual finite comparisons the fixed-metric peak dropped from $0.39463307$ to $0.34093518$ and the measured log energy span from $0.17914024$ to $0.15534316$. The required normalized radius at the new initial section exceeds the radius used in the preceding cover. The new window therefore requires its own radius check.
 
 [True interior endpoint registration and time restriction](https://github.com/Rogerhu12/math-research-public/actions/runs/48395696553), job 148631356999, trigger `00fb010823c19d7bb2bd0acb908220c257da7a33`, artifact 16329869181, 5586 bytes, SHA-256 `3d0b7257eac7689a9e6f58bce198320e0dc2e82e7640738823338f23e39c4639`.
+
+### A nonconformal half step reduces the registered tensor error and the measured period span
+
+At each selected physical knot, five trace-free symmetric ambient matrices act on the raw quintic before its conformal transformation. The program interpolates one coefficient field in physical time, quantizes it with denominator $2^{24}$ and reconstructs all 333 integer spatial nets. It recomputes the physical area normalization, the registered tensors, both signed curvature extrema and the separated secants. The marked Dirichlet derivative agreed with a central difference to $1.98\times10^{-11}$ at the initial section.
+
+| Gain | Actual fixed-reference peak | Geometric ratio using the estimated new diameter | Measured log energy ratio at 140/0 |
+|---:|---:|---:|---:|
+| $0$ | 0.39463307 | 0.99892313 | 0.17714779 |
+| $1$ | 0.39680435 | 1.00393985 | 0.17156269 |
+| $1/2$ | 0.38689448 | 0.99887105 | 0.17429452 |
+| $1/4$ | 0.39075367 | 0.99871482 | 0.17570589 |
+| $1/8$ | 0.39269079 | 0.99872096 | 0.17642302 |
+| $1/16$ | 0.39366133 | 0.99882818 | 0.17678446 |
+| $-1/8$ | 0.39674868 | 1.00132138 | 0.17788022 |
+
+For the selected half step the directed endpoint check gives $D_0<2.561251681043$, marked motions above $0.31585561482D_0$ and $0.58105310022D_0$, and absolute unmarked motion above $0.20898226690$. The finite geometry recomputed against this new certified diameter has maximum ratio $0.998796479$. Both the frozen comparison metric and its single material chart were unchanged in this comparison. The continuous geometry and the exact energy ratio for these new physical nets are evaluated independently.
+
+[Anisotropic physical step, all trial gains and its actual endpoint bounds](https://github.com/Rogerhu12/math-research-public/actions/runs/48394852183), job 148628333004, trigger `8244eb60b3f797419d1b916057106700e5f1fa04`, artifact 16330524883, 90638 bytes, SHA-256 `d1e5376eb4e941ffa2f44c4138eb3f2ffd011bc278d20dff64f01b75b2b85651`.
+
+On the earlier unmodified $80/256$ family the returned open-cell point tests gave lower focal ratios between $0.9753680$ and $0.9933085$ on its five unresolved slabs. They certify point values and leave a whole-cell upper bound to determine. The first point-test dispatch 48396235619 stopped before inspecting its input because the text member was not restored. Reading that member from the verified first archive produced [the actual five-slab return](https://github.com/Rogerhu12/math-research-public/actions/runs/48396574209), job 148634475583, trigger `8103373d0a6d1bf7eb61b84b48c8a41ccf9be56f`, artifact 16331860716, 8169 bytes, SHA-256 `d8a11a91f13750e2a8ff63a9f54eb12570c23b9efec3f65197b974a4b496b623`.

@@ -434,3 +434,4 @@
 
 - [Γ20真实全极架与四个物理步](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。独立整帽log峰.15087640降至.14645022，完整极架的另一独立分支仍有.04078949弧度散幅。
 - [实际切取后的两号材料运动与独立初径](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，48395696553。
+- [真实各向异性半步的固定谱下降及两端有向几何](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，48394852183。
