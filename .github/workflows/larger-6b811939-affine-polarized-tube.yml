@@ -1,0 +1,67 @@
+name: Larger affine polarized full tube
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-affine-polarized-tube.yml]
+permissions:
+  contents: read
+concurrency:
+  group: larger-6b811939-affine-polarized-tube
+  cancel-in-progress: false
+jobs:
+  cover:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - start: 0
+            stop: 84
+          - start: 84
+            stop: 168
+          - start: 168
+            stop: 253
+          - start: 253
+            stop: 337
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_PURE_BLOB: 39f2aab555d90c04c290ec97b1d5214f8223990f
+      LARGER_START: ${{ matrix.start }}
+      LARGER_STOP: ${{ matrix.stop }}
+    steps:
+      - name: Restore complete pure interval kernel
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_AFFINE_WORK="$RUNNER_TEMP/larger-affine-tube"
+          mkdir -p "$LARGER_AFFINE_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_AFFINE_WORK/pure.json"
+          python3 - <<'PY'
+          import base64,json,os,pathlib
+          root=pathlib.Path(os.environ["LARGER_AFFINE_WORK"])
+          raw=(root/"pure.json").read_bytes()
+          p=json.loads(raw)
+          if p.get("encoding")=="base64":raw=base64.b64decode(p["content"]);p=json.loads(raw)
+          assert len(raw)<100000
+          for name,source in p["files"].items():
+              assert "/" not in name and len(source.encode())<100000
+              (root/name).write_text(source)
+          print("PURE_SOURCE",os.environ["LARGER_PURE_BLOB"],"bytes",len(raw))
+          print("ORIGINAL_BUDGET",json.dumps(p["originalBudget"]))
+          PY
+      - name: Complete all original cells through declared depth
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/larger-affine-tube"
+          node affine_polarized_tube_cover.js "$LARGER_START" "$LARGER_STOP" 2>&1 | tee stdout.txt
+      - name: Preserve full input and terminal scalar receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: larger-affine-tube-${{ matrix.start }}-${{ matrix.stop }}
+          path: ${{ runner.temp }}/larger-affine-tube/*.json
+          if-no-files-found: error
+          retention-days: 30
