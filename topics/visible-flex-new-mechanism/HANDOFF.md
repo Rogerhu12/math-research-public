@@ -19,7 +19,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [此前完整H](notes/2026-12-09-handoff-before-the-actual-thirty-nine-interior-core-cells.md)沿链保留全部源/配置/工件与退役路线；Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[46物/79层](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)实际48223200090/J148028312581/art16249882660，配对4710d2f3+207ab3b4/state c4a6ed30，D9.511622028494326/r.9511622028494328；1044708独立点Gram.13309531/焦1.01072367仍失败。后继48231662050只续此对，历史拒试足永久强制、96箱、新733×1499+.347，待回。[再后继](notes/2026-12-09-only-a-changed-returned-world-can-enter-the-new-diameter-reward-direction.md)只在其实际物改变后加入+.1ΔD，全部旧门不减，新761×1543+.731；旧方向不重算。
+[51物/84层实际](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e；D9.508514630495597/r.9508514630495598。五新步后409560旧bank焦.999471过，但1098768独立Gram.12198827/焦1.00240594仍失败；永久25304足。第六方向全部α因Gram不降被拒，6锥均MaxTime、60→32迭代，非最优。后继48238514602已只接此实际配对加+.1ΔD，全旧门不减，新761×1543+.731，待回；旧方向不重算。
 
 真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。[整真硬区直径](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)用V_z和已证M303接Γ缓存全角半径，已触新实际读数；不重PDE、不迁当前舍入物或外帽。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
 
