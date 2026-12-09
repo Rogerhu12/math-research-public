@@ -222,3 +222,40 @@ amp新增两高源前两笔1768b64d/93d9976c成功，第三workflow遇外部main
 matching亲读新同场stencil run48278941495/job148216026319 actual **10:13:55.216884403@5d52b544bac966be7eae15b547d7ca342586c542**，两规原同。正式[49a773ec两原窗口弱式](2026-12-09-e68bc6c3-R628-joint-weak-measurement-on-two-meridian-windows.md)记录与既成R596转置法的区别：新56实际stencil、完整五control/两权/355×11紧支测试及去重复算术，无首pivot条件的原扰动集已将旧界降>190倍；没有重报旧方法为新结论。art16271027817 ZIP3abe2ba274072a308df65ad270afd437181fc622ff6d3d2053e4d8f120245426。
 
 root10:26再试native仍unavailable，不计pull。原root wave rectangle art16189166166实际未过期（至12/10 16:28），field SHA d15767269365d312b06b2f8c374a9e2910b4649476f700a91b12fa644a9b8a59；后续只提取未定价的第四导/全根time余，不重新生成原波或低阶包。
+
+
+## 10:38–11:14：原第四阶、两端全355与512原格的新源
+
+以下真实pull由相应agent亲读，root另亲读最后pure和两个新core日志；根/题README均仍为 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。只有实际pull完成时刻计入本表，失败native不计。
+
+|UTC|完整HEAD|run / job|用途|
+|---|---|---|---|
+|10:38:36.665234841|a5ad2310b671c55669eed92d1bde791bf2c4feac|48283197492 / 148230909678|amp同一北mixed收紧|
+|10:41:21.091292|c75ea0b3104a91ad1c12d63a1935baf320346cbb|48227060959 / 148232520881|amp CAS实际pull|
+|10:42:13.475666118|043911f1e0b5c20da7aaec3bed54a52122be0820|48283805379 / 148233024872|两新北high真实posterior|
+|10:44:02.392600|3098633b6577bd9ccbb98df8441c26f57280cee5|48227060959 / 148234169637|global CAS实际pull|
+|10:48:53.889263|7355fe63e0898ea9352165f1c35b2662bb17f37c|48284956935 / 148237029160|root原第四阶首次reader，科学下载前失败|
+|10:51:02.502525|80953b2fb8bb1f33ee103de6961d2e03c3b97a8a|48227060959 / 148238336741|global南true源CAS后真pull|
+|10:52:32.508196|05ec9208647019c9a534071a1df7dff39c7e6474|48227060959 / 148239238181|再次外部main CAS后真pull|
+|10:53:40.888607183|a6d1ee1421adbc6556248c63bf61fd25f3359397|48285753315 / 148239834944|南全355真实系数/弱Gauss/完整帽|
+|10:54:48.387806543|d681d03d017556ff00fb851670f2780e2cc506ff|48285954951 / 148240559815|七区实际g/g′与原输入prepare|
+|10:55:43.758898|7025b96e613bc58dc1bcf78334318237a430a138|48286110268 / 148241107201|root原114片四阶/两缝/Q160全成功|
+|11:08:48.615454|67cbd4cd8abf261b083ef8a9efc673a08116d726|48227060959 / 148249002572|matching帽新reader第二笔CAS后真pull|
+
+root 11:11亲读最后pure完整日志，双README原blob无变。实容量11:08:51.130344：tree **ec7ba3a9e80c1115b789f8779a709528186a7346**，18469blobs、**199656763B**、余343237B。该tree已含matching首件3726B；后续6297B、global正式12163B、root正式12354B和本元数据按净字节续计。之前10:41 treef21f67577a21eb3c65af6a5f39e6418a717eae11实199549680B、10:44实199560635B、10:51/52实199623346B。没有把估计容量冒作最新tree实测。下一root actualpull须≤12:08 UTC。
+
+北新[561b9684两high/共同mixed](2026-12-09-e68bc6c3-R623-northern-pressure-radii-and-two-high-extensions.md)保全部原输入/两新输出SHA；原high同中心的四北范降至.002928807/.003706720/.003123975/.003957776；另两新high energy 9.356202e−6/2.433472e−6，必须用新对应signed center。新真energy art16272537687 NPZ6bd6e9fbbcc1b1bb5b65de9725f17fc67b66ef06c8825989d4c474daddb646e8。没有把候选零jump等同真实误差。
+
+南新355的10实际pull在run48284810513完整rules.jsonl：10:48:00.479271025@aac96d00d0e2ceab1c0e8355565c413b84159f5c至10:49:16.423209807@7355fe63e0898ea9352165f1c35b2662bb17f37c，amp逐条读原双规。join art16274530488 ZIPc1e4322308f3dadb49cee62decf406dce12949d8cf610f24b004ae6986fd1545；母矩16272817948 NPZ6422be762e4c7a698214097f0c20b979de065a9dbc38304a542e98d2685ceb48。
+南名义/rootpad run48286208025的24实际pull于10:56:18.564026412–10:58:43.636200777，完整HEAD/UTC在art16273723336/rules.jsonl，amp已逐条读原双规。其ZIPc237897e0055adfdddb8b9ab74e5160ee1d02a67f4dc0e5260426fc3dd187acb。四价157–159仍大，继续对同一P4残量的频率分能与新high后验，不把这个上界说成真实误差下界。
+
+[c2eef70b南真系数/可观测μ](2026-12-09-e68bc6c3-R623-southern-material-coefficient-grams-and-the-observable-polar-means.md)逐项证明2243原交叠、weakχ、完整真帽和direct mixed+DWR的精确rank-one合并，art16274387284 NPZea525b4f8d1777c07f769b4a86d3b1dc22bfe937ba293e8eeebed7a12e63b437。两端相同实际U_H的mean保相关，未删mean。
+
+[1c7b0aaf原物理第四阶](2026-12-09-e68bc6c3-R624-original-physical-root-fourth-jets.md)保所有源码、原ZIP/成员与新输出SHA。原reader首次401在科学执行前，由workflow63013775只修认证redirect边界并重试；成功48286110268新增114真实片和仅两处原quintic跳，base/P6/held域原样。新art16272888955 ZIP98d5e28ee4c0871ed24adae0677897a67873d93b84783f5fe5ad19958f2c1182，JSONa91eec4183a97a34e90c58ab7620bf2f8ef4ad21e32657c443da575164b04e03。两个原ZIP逐字续存16274223312，ZIPfcbc5e8f216686ef5726bab573c31e71e134ef3aed68591a1a2de18e9b5b0650、14111188B、12/16到期。northern q4<3.284294e−47确为原Q160模型新读取，不由小q3猜零。
+
+[d096bd51真label/sine](2026-12-09-e68bc6c3-R624-true-northern-label-and-sine-charge.md)源c493653b的20有理门root已独跑全过；真实双ρ/双空间标号费用.189191/.087344/.039683已可与完整physical根负余同账，仍留time/density/seams与后史，不宣告完整传播。
+
+[1eb5cb6c七区费用](2026-12-09-e68bc6c3-R628-retained-source-costs-on-seven-meridian-intervals.md)固定512格且无旧17held脉冲，补集重新正项加总。新七区prepare真正生成27103片Q160 12阶g/g′，末log宽2.074e−23、g_N约−1.18962884432206，输入119364500B在art16273054614 ZIP572207faeb598f885c81605b2b561a9a33688a263e7cd4829d91eec2adbd4a90；32包正在测新508格并复用原4格。workflow首轮48285248476零jobs因YAML冒号语法，d681d03d改block scalar后正常；未把首轮算科学失败或重算原四格。
+
+
+root本轮H首笔遭外部main并发CAS（非文件正文变更），已停止余四笔，11:14:40立即触发pure。root亲读48227060959/job148252588574 actual pull **11:14:56.832394@10b47866f9e83bc283b225a5a5fec283521bd020**，根/题双原README blob同。实际容量11:14:58.788922：tree **41ff693b7d2ba17495e87ffabb7eea3356f27911**、18472blobs、**199687577B**、余312423B。随即重推本组，未force。下一root实际pull≤12:14 UTC。
