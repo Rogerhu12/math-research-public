@@ -1,0 +1,18 @@
+name: Optimize a positive material return on the independently sampled closed torus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/reprice-the-true-image-preserving-material-shears-on-the-returned-independent-gaussian-torus.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  restore:
+    uses: ./.github/workflows/continue-the-real-241-phase-torus-with-the-complete-harmonic-landmark-loads.yml
+    with:
+      audit_returned_world: true
+      harmonically_relabel: false
+      returned_world_run: '48241234598'
+      adaptive_contact_run: '48265145849'
+      independent_vector_pair_run: '48281844062'
+      preserved_image_material_run: '48283957149'
