@@ -60,3 +60,5 @@
 - [R1483](results/R1483-a-strict-waist-metric-floor-and-a-true-arclength-replacement.md): same archived waist has a strict>21.1448ppm literal-clock obstruction;new actual arc registration retains a conditional>.2015D marker,without a closed common-g extension.
 
 - [R1484](results/R1484-a-thick-analytic-sphere-with-three-regular-bending-modes.md): one actual native thick sphere has three simultaneous regular modes and six nonrigid infinitesimal fields;all original root/tube covers complete. Finite movie and macroscopic deformation remain open.
+
+- [R1485](results/R1485-a-global-second-order-bending-on-the-thick-sphere.md): SAME R1484 exact native mother admits a global analytic second-order correction of Y2+cY6; all pole/compatibility conditions proved, c nonzero; finite common-g movie remains open.
