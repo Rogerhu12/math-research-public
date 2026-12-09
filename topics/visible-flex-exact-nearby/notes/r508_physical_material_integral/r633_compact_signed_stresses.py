@@ -315,4 +315,18 @@ def run(root,profilep,out):
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     for k in ('root','profilep','out'):parser.add_argument(k,type=Path)
-    run(**vars(parser.parse_args()))
+    args=parser.parse_args()
+    checkpoint=Path(__file__).with_name('r633-compact-stress-receipt.json')
+    if checkpoint.exists():
+        saved=checkpoint.read_bytes()
+        if hashlib.sha256(saved).hexdigest()!='a4ba14c980c0419cff927213776c184c35ae84a532a077038809742d5a44dccb':
+            raise ValueError('changed first native compact measurement')
+        audit=json.loads(saved)
+        if audit['profile']!=hashlib.file_digest(args.profilep.open('rb'),'sha256').hexdigest():
+            raise ValueError('different physical compact profile')
+        args.out.mkdir(exist_ok=True,parents=True)
+        (args.out/'compact-signed-closed-stresses.json').write_bytes(saved)
+        from r633_signed_closed_combinations import run as joint
+        with np.load(args.profilep) as f:joint(args.root,args.out,dict(rows=audit['rows'],rules=audit['rules'],edges=f['edges']))
+    else:
+        run(**vars(args))

@@ -92,6 +92,23 @@ def run(root,out,compact=None):
     # time L2, while the alternative weak split uses cutoffs shared across cells.
     chosen=(c[:,2]<np.minimum(c[:,3],c[:,4]))&(h>D('1e-6'))&(c[:,10]>.5)
     ends=np.r_[0,np.logical_and(chosen[:-1],chosen[1:]).astype(D),0]
+    if compact is not None:
+        # Remove WHOLE connected components of the old open nodal selector
+        # whose support intersects the physical pulse; removing isolated
+        # nodes instead could introduce a new weak derivative at a seam.
+        edge=compact['edges']
+        hit=(nodes[:-1]<edge[-1]) & (nodes[1:]>edge[0])
+        forbidden=np.r_[hit,False] | np.r_[False,hit]
+        old_ends=ends.copy()
+        jump=np.diff(np.r_[0,ends,0])
+        starts=np.flatnonzero(jump==1);stops=np.flatnonzero(jump==-1)
+        if len(starts)!=len(stops):raise ValueError('invalid selector components')
+        for start,stop in zip(starts,stops):
+            if np.any(forbidden[start:stop]):ends[start:stop]=0
+        sh=np.maximum(ends[:-1],ends[1:])
+        ds=np.abs(np.diff(ends))/h
+        if np.any(ends>old_ends) or np.any(np.abs(np.diff(ends))>np.abs(np.diff(old_ends))) or np.any(sh[hit]):
+            raise ValueError('weak derivative changed outside its paid bound')
     sl=np.minimum(ends[:-1],ends[1:])
     gp=((1-sl)*c[:,13]+sh*c[:,2])*UP+TINY
     R=np.sum(reg,axis=1)
@@ -153,7 +170,7 @@ def run(root,out,compact=None):
                 ordinary[k]+=(np.linalg.norm(slots)+D(priorhalf['physicalCut']))**2
                 zn=bulk[:,0]+D('.061151')*h[s]*(BAND*bulk[:,1]+bulk[:,2])
                 zsq[k]+=(D(priorhalf['referenceDerivative'])+np.linalg.norm(zn)*UP+TINY)**2
-                info.append(dict(slots=slots.astype(float).tolist(),jointPhysical=np.sqrt(np.sum(d**2/w[s],axis=0)).astype(float).tolist(),
+                info.append(dict(coefficientDerivative=float(np.linalg.norm(zn)*UP+TINY),turnEnergy=en[(1216,3159)[si]-l,:,k].astype(float).tolist(),slots=slots.astype(float).tolist(),jointPhysical=np.sqrt(np.sum(d**2/w[s],axis=0)).astype(float).tolist(),
                                  energy=np.sqrt(np.sum(en[:,:,k]**2,axis=0)).astype(float).tolist()))
             # The three physical coefficient changes in K have two equivalent
             # forms, -dB(H-X,Y)-dB(H,X) or -dB(H-Y,X)-dB(H,Y).
@@ -181,6 +198,7 @@ def run(root,out,compact=None):
             prices.append(dict(ordinary=float(r),derivative=float(zz),charge=float((r*r+18*(1+1/D('.065'))/D('.0998')*zz*zz)*UP/size)))
         result[key]=dict(normalizedTrial=z,charges=prices,halves=halves,originalBorders=br)
     rules=[json.loads(t) for folder in (root/'proj',root.parent/'bk-rules') for n in folder.rglob('*.jsonl') for t in n.read_text().splitlines()]
+    if compact is not None:rules.extend(compact.get('rules',[]))
     if len(rules)<3:raise ValueError('missing pull log')
     out.mkdir(exist_ok=True,parents=True)
     p=out/('signed-physical-combination-prices.json' if compact is None else 'compact-repriced-closed-meridian.json')

@@ -198,3 +198,11 @@ root亲读全19396B band源及27B最后det下界差异，最终19423B/ed7a21026f
 root全文独审真正free cap及7联合行证明和6043B Fraction核，并在原CI S2010a7c/Nc92a583输入独立0退出：S全部5行右逆<353.69、N<3.36525、S j2/4与N0..4同七行<9.83149，error<.786134。14个真实中纬方向是同解，不作两假直和；真H^(1/3) trace全dyad与772 pressure保全。实际Schur61970域此前已消南端，不能据此直接减7。
 
 原生actualpull 2026-12-09T21:25:21.736120+00:00，origin/main e28861087a58eafba5611d1ef6d602a1856db05c；local rebased HEAD e28861087a58eafba5611d1ef6d602a1856db05c。两README逐blob核原同，无新差异。
+
+21:21:22.392513415Z@4429beba8c980434ed2b680f40d028010d2f9a04 run48408120918/j148675911263实际pull两规原同。紧支实际测量JSON SHA a4ba14c980c0419cff927213776c184c35ae84a532a077038809742d5a44dccb 已成功，后whole joint因旧弱selector触紧支报错；修复保留该原测量，删除相交的整个1节点连通分量（含旧坡），逐节点/边验sigma及|sigma_prime|不增，未重跑旧943片也未宣称完整价已过。
+
+原生actualpull 2026-12-09T21:35:45.273482+00:00，origin/main e5677168e3700413ecf35bdf400a635b3a469e1d；local rebased HEAD e5677168e3700413ecf35bdf400a635b3a469e1d。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:36:25.027731+00:00，origin/main e72c5b3abe96f64f6e96ab3874c88fd12d1f3794；local rebased HEAD 5c6011d378ae22134a822b68a57ecd64c357e680。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:36:59.430247+00:00，origin/main ef51681949afebcfaf982ba753abe0678203f412；local rebased HEAD 0c57fe8f9ea657ad3bc3520c5cbe86e9c27905a2。两README逐blob核原同，无新差异。
