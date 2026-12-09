@@ -104,3 +104,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.233：原第一tame商与single-Y固定幂Gauss关系
 
 [完整证明](results/R57-two-hundred-thirty-third-supplement-the-tame-conductor-one-quotient-and-fixed-power-gauss-congruences-for-the-two-single-slot-sequences.md)。直接local Gauss及完整old conductor给conductor-one ε=−ν((1+i))，C_p^1/μ4上全period零，故first/odd bins具四旋转反号；even zero为212先权。forward/reverse原seed使single-Y primitive quotient平方tame为1。S=Z²在三个t、所有大惯p均有精确全深exp关系，主项仅同原D；未选t不假几何。固定t-ratios全深无条件相消，但两原曲线之间不相消。rootactual13685B全文读，尚无原NV。
+
+
+## R57.234：有限经典窗口与原proper周期的严格拓扑
+
+[完整证明及root补证](results/R57-two-hundred-thirty-fourth-supplement-finite-classical-windows-and-the-original-proper-period.md)。两原target每个有限q窗口可由真实经典weight2 cusp形式匹配，但完整triple L含原rank2中央零，Harris–Kudla杀整个E′ oldspace，包括所有old vectors、两weight1无穷位和全部finite traces。actual Euler截断只有逐系数稳定，固定Gaussian ray CRT给每尾一个归一unit差，故连q-sup Cauchy也不成立。另固定曲线/同strict邻域，RR构造exact cusp微分匹配任有限jet，proper类仍全0。与225/229真正固定Banach U迭代谱隙严格分开；不由这项推出D0或D非零。root actual15028B稿及HK指定primary章节全文核，无新数值。

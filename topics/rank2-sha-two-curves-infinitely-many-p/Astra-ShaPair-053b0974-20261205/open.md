@@ -129,3 +129,8 @@ R230已经使两原specified characters在同一实际CM点Hecke span的raw read
 ## 固定single-Y二次幂的tame与跨t消项
 
 R233已在所有大惯p消真正tame，包括原第一星及odd深；同S=Z²的全深exp主项精确保原D。三个t的固定ratio无条件满足两次Gauss整性，因为同一个D相消。须在某个原绝对S而非这些ratio上证明违反完整条件；不能以此把unselected t的形式序列视为overconvergent源，也不能把不同t可局部选优合成未构造的single全处代数对象。
+
+
+## 有限经典窗口之后的真实拓扑输入
+
+R234已完整证明两原target的经典有限窗全在E′ old投影核内，且其Euler截断不在q-sup范数收敛。同固定level和strict邻域亦有exact微分匹配任意有限cusp jet。这封住“有限系数/同邻域即可交换proper投影”的缺口；229的实际U迭代谱隙仍有效。继续构造与固定Banach类、真正代数cycle或完整regulator相容的几何关系，不能以经典窗口全零推原D0，也不能以窗口非零推原proper类非零。

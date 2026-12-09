@@ -1,6 +1,6 @@
 # log
 
-233原first/odd tame商及同S=Z²的全深惯性关系发表；跨t ratio消同D但不迫原NV。
-230已f1c44e04/comment7557888211，84协调7557930956；source75 run48347509568进行中。
-actual截止公16:32:19/私16:35:13，尚待full successful log；三规则读取后再记commit。
-原两目标均开；235–243真实CM类、mixed/height及proper period接口继续完整审查。
+234完整经典有限窗的E′ old投影0；q-sup/固定邻域两反例与实际Banach谱隙区分。
+source75实际公16:20:43 c7774a6e、私16:23:51 de717d68；三规则同，所有新H/archive/issue差异已读。
+下次pull截止17:20:43/17:23:51，约17:06请求76；native16:34:43进程前不可用。
+原两目标均开；真实CM全核、single-Y、mixed height/完整Selmer及proper regulator继续。
