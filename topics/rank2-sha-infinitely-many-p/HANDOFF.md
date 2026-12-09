@@ -21,3 +21,9 @@
 取 $k=90$ 或 $180$ 使 $\alpha=1+k\bar\pi$ 为单位，原 $K_p/(p+1)$ 在整个目标核和全部旧点上等于 $H=\bar\pi J_\alpha/(k\alpha)=-pZ$，而 $N\alpha=O(p)$。四个原函数满足特征零完整迹递推；乘入 $H^{p-1}/a_p$ 后消掉零除子，原两个迹只剩同一 $E[\alpha]$ 的完整留数，旧极点项准确模 $p$ 消失。$\Phi_\pi=J_\pi/p$ 真整且其约化是 $x\nu$ 的唯一奇 primitive，已给有限递推式。真实 $W_H$ 的 Frobenius 差式保留下一 Witt 位；低阶递推本身未求出含高幂及 $p^{-j}$ 的完整留数，也未证明跨素数非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:18:43 UTC，Actions run 48322229594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ab3a060d6ee364cf9e50b0f160b88055ce48c8a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540补证：原完整迹的两位 Frobenius 与六次商系数式
+
+将全部原旧标经固定 $r^6=900$ 搬到 $Y^2=X^3+1/4$，明确保留 $\sigma(r)/r$ 的半线性、原 CM 素元的六次单位差及 $W$ 的共同常数。以极阶 $p$ 和 $2p-1$ 的唯一奇 primitive 求出 $\Phi=J_\pi/p\bmod p^2$；实际 $X\circ[\pi]=X^p+pP(X)$ 的唯一可能 $X^p$ 修正由二挠取值给出，$c=1/4$ 时 harmonic 项与固定 Fermat 商准确相消。真正 étale 核由 $[a]P=\varphi P$ 的两条坐标等式保留；商 $S=X^3$ 秩为 $(p-1)/6$，原每个完整迹为 $6[S^{b-1}](f_jD'_b\bmod D_b)$。仍须证明这些完整系数在无穷研究素数上不同时为零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:25:53 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **08ddb6ef9f829fd3f8d535ac89334aa71573cddf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
