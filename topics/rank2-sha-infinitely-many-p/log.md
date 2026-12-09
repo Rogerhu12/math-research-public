@@ -57,3 +57,7 @@
 2026-12-09 14:25:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1541补证：零字符位移部分的准确紧支撑 cup 方程。先用 residual 消失与 wild 群环 Nakayama 杀掉基底类群的整个所需 tame 块，再用真交换子 transgression、Ext 的 tame 消失及全部局部 strict 条件证明 $\ker c\simeq\ker(\partial_x:M_n\to S_n)/S_nx$。因此长度恰为 $\ell M_n-n-\ell\operatorname{im}\partial_x$，最后一项至多 $n$。这是一条准确的单行 cup 方程；若原 strict rank 为 $1+b\ge3$，它仍留下至少 $b-1$ 个真方向，不能靠已知 MW 高度或高阶提升障碍把它们排除。继续求独立的跨研究素数上界。完整源稿已逐字收录正式证明。
 
 2026-12-09 14:34:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1540补证：有限 sigma 截断给出的原两系数完整式。用同一固定模型的超几何积分 $V$、zeta 系数 $U$ 与 $B=\sigma(z(u))/u$，严格恒等式 $t^bD_b(t^{-1})=gB(\beta^6tg^6)B(t)^{-p}$ 计算秩 $b=(p-1)/6$ 的真实 étale 除子多项式。全部两位只需固定级数前 $b$ 项及 $\beta\bmod p^3$，唯一潜在 $p$ 分母由 $(1-\beta^{p-1})/p$ 支付。非零核上 $H=-pZ=D^2\psi_\beta/(2D\psi_\beta)=X^2Y(3D_b''/D_b'+(7S+4c)/(2S(S+c)))$；原两迹遂仅含 $D_b$、其两导数及四个固定旧 $R_s$。除以 $p$ 之前按两位多项式取余，保留全部 carry。还没有证明该完整系数跨研究素数非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 14:34:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1542。对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\to A\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 14:34:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

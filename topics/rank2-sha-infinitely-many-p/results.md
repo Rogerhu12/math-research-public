@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1542（一条全局代数系数读取原普通四阶门）**。对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\to A\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。[完整证明](results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md)。
+
 - **R1541（整个通常主部无限强制的原Heisenberg层）**。用固定E225伴随模及其Tate twist的Diamond–Flach–Guo定理，在全部大inert p同时排除α²及其对偶的finite Selmer。原严格MW线x切出的X_n/V_n保持唯一标记；若通常Sha余秩b>0，则以同一x及b−1列真实strict lift给兼容、处处未分歧且旧位与p全裂的Heisenberg_d(O/p^n)。其中心准确给S_n⊗_{G_n,α²}I_x Cl(X_n)↠S_n^{b−1}，而基底V_n的同平方字符类群商为零。基域随n增长，inhomogeneous中心不受基底伴随消失直接排除。仍需无穷研究p上这条真实augmentation类群商的独立上界。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
 
 - **R1540（全部普通层原质量的同一固定椭圆函数）**。对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
