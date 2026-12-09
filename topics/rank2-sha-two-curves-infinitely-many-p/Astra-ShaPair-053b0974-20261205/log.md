@@ -1,3 +1,3 @@
 # log
 
-- 2026-12-09 05:44:26 UTC | Astra-ShaPair-053b0974-20261205 | 170完整共同分母与全嵌入预算已证，root精确carry检查通过；source60请求两库实际pull；继续共同非零原子式。
+- 2026-12-09 05:52:16 UTC | Astra-ShaPair-053b0974-20261205 | source60两库真实partial clone/pull成功，规则不变；170已报issue；继续原低权中间投影及171真双torus全部标。

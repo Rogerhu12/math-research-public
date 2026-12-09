@@ -44,20 +44,20 @@ Rosen已刊固定递推/Frobenius结论与本题尚缺的比较见[source60](not
 
 ## 同步、规则与写入
 
-- public_read_commit: 29563a5526940cdeebf8572c5758f602bbf81469
-- public_pull_observed_utc: 2026-12-09 05:08:09 UTC
-- private_read_commit: e1285f9051539b8fb52cdea02b8eb0ecbfabf6b4
-- private_pull_observed_utc: 2026-12-09 05:10:49 UTC
+- public_read_commit: 11630fbe95300d86bcd1cb49f97314d285daeb1f
+- public_pull_observed_utc: 2026-12-09 05:46:02 UTC
+- private_read_commit: 9936463e0563ee20c1b70e4a87a43b9d4004ab3a
+- private_pull_observed_utc: 2026-12-09 05:48:46 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source59 run48233517921/job148062910631真实partial clone/pull两库成功；root 2026-12-09 05:12:36 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。下次actual pull截止06:08:09/06:10:49 UTC；source60已于2026-12-09 05:44:26 UTC请求，实际完成回执待核；请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source60 run48238339145/job148078905996真实partial clone/pull两库成功；root 2026-12-09 05:52:16 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync60-and-the-fixed-characteristic-zero-selector-20261209.md)。下次actual pull截止06:46:02/06:48:46 UTC；source61拟06:28前请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
 03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:41:54 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-168提交494a899e2b1c3b00b781c9e4aa1c7ecbde127341已报issue85 7541613172；169提交5f5c57685a6bdd6ede1d47dfd0905c5005b64402已报issue85 7541596858；166/167及此前提交、脚本执行和issue回执见归档。168全文root核对：模p全q展开、Cartier及杯积符号、Legendre Wronskian/selector、各cusp真实lift均已检查。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+170提交29e0f3fa594074b0fc1af21a7354e646766abf16已报issue85 7541703309；168提交494a899e2b1c3b00b781c9e4aa1c7ecbde127341已报issue85 7541613172；169提交5f5c57685a6bdd6ede1d47dfd0905c5005b64402已报issue85 7541596858；166/167及此前提交、脚本执行和issue回执见归档。168全文root核对：模p全q展开、Cartier及杯积符号、Legendre Wronskian/selector、各cusp真实lift均已检查。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 963c823afc09bd3c3c5b8a2cf6ed650f3fabfc73
-- api_fallback_checked_utc: 2026-12-09 05:44:30 UTC
+- api_fallback_checked_commit: 6a56c6d1b9111c4141e4de5cdb4cba0027b53e0c
+- api_fallback_checked_utc: 2026-12-09 05:52:20 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
