@@ -195,3 +195,13 @@ Their Q160 upper integers are, respectively:
 | 4 | 1780594440728513006958585095618948777307613293389 |
 
 The consumer emits every one of the sixty intervals, both selected derivative orders, its directed radial envelope, and the infinite-tail interval. It pins seven source/proof blobs, including the unchanged scalar bands and the real-jet statement. The independent adjoint review checked the Jacobian, derivative 33, periodic Sturm grouping, common operator powers, and the complete scaled tail. The original all-cap matrix and its low/control/phase rows still require the other four cap terms and their same-field reassembly.
+
+## Actual execution
+
+The new calculation ran successfully in [run 48350336405](https://github.com/Rogerhu12/math-research-public/actions/runs/48350336405), job 148468799167, from workflow commit `d559ed598ccf60eab1712a4ac500e70d4a168ef8`. All four upper integers above matched the independent evaluation exactly. Every row had sixty contiguous finite intervals from zero through 65536 and one complete tail starting there.
+
+The actual pull at 2026-12-09 16:32:41.666929 UTC returned `d559ed598ccf60eab1712a4ac500e70d4a168ef8`. The root and topic README blobs were `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`; both matched the previously read rules.
+
+Artifact **16307431886**, `r634-common-sturm-48350336405`, expires 2026-12-16 16:32 UTC. Its ZIP SHA256 is `61b2d654b712dffd124cbb69190f9b8b6fcead2dfcbf1f18a22546187dac3c87`. The 4-row full spectral record `common-sturm-columns.json` has SHA256 `e9e9e494868e01d31755da9ba9b981785c3bc38e907e279a6649f4ef7d65716c`; the executed source has SHA256 `9b0840e5d4a840673e6c690ed74654fbcbd8004f4995998dda2a3bc565a9bd90` and Git blob `60a33876144be30a3856d60cca05513b8d8937b4`. All pinned sources and the execution receipt are included.
+
+The same job read the completed physical mother artifact **16305342573** from run 48346825216. It verified the original full 46 cap rows with all five terms, the 64 ordered three-reaction rectangles, and the 64 scalar boxes against their original payload hashes. It did not rerun their producers. The copied cap row summary has SHA256 `0fb32616ccb1ff373febdc083df3556f185f25c5ff5ca98329a756392a894718`; the exact ordered material summary has SHA256 `aeecf2327c981082e8590297fdb498445d491c6b8796d3c1514ecc0f3fc6d6a2`. They retain the other four cap terms for the subsequent complete matching comparison.
