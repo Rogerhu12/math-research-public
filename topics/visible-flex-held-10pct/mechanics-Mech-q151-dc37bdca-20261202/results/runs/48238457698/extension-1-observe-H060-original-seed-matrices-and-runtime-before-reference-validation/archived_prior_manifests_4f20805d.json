@@ -1,0 +1,8 @@
+{
+  "source_commit": "46ee4ea54d57ff3f5a93268fd7352dd6b805e70d",
+  "retained_current_manifest": "results/runs/48238457698/extension-1-observe-H060-original-seed-matrices-and-runtime-before-reference-validation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2544,
+  "tracked_directory_before_bytes": 199991790,
+  "registry_sha256": "dd78d6420d8f10979d6f37ae47eb517f2373dc8f3013d23931c3a17c24a7c492"
+}
