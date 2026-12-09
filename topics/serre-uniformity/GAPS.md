@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md](notes/2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md)；未付量词均保留。
+
+**R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field**（已证明）：[完整证明](results/R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field.md)。任整数 $t\ge3$ 的真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$，同一原E二挠根唯一写作有理affine归一的 $\rho_i=c\theta_i^2+(ct+a)\theta_i$。设 $Q=(4t^2-27)_{3'},B=|(4a^2-3c^2)(a^2-3c^2)|,M=\gcd(Q,B^2)$。全部原层积 $N$ 在 $M<Q$ 时有效 $N\ll(1+\log M)\log(2+\log M)$，无 $d_T$ 成本，且该支自动真非整；$M=Q$ 时非整 $N\log(2N)\ll1+h([a:c])$，整 $N/d_T\ll1+h([a:c])$。固定 $M$ 的任何原异常 $p>37$ 更迫 $t$ 在有效有限表，允许参数高度无界；固定root-position高度故对充分大 $t$ 全满像。关键是每个原判别式素的真实线性标值，余数成本由同一 $M$ 支付，再移入固定PID $\mathbf Q(\sqrt3)$ 的三log BW及ST。容许所有原分母、各素独立深度、$r_q$任奇偶、$p\nmid t$，不需cubic class、rank或固定素支撑；任大重叠 $M$ 及参数高度仍保留。
+
 **R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family**（已证明）：[完整证明](results/R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family.md)。对任奇 $t=9u$、$D_0=12u^2-1$ 的全部素赋值 $r_q$ 奇、真实二分三次域 $F_t$，若原 $\mathrm{den}J=D_0^e$，不加任何异常表示假设即证明充分大 $t$ 只有 $e=1,3$；$e=3$ 唯一 $J=256t^2(t^2+54)^3/(4t^2-27)^3$，两分母指数都有真实原曲线实现。把原 $w$ 真实除以 $V^e$ 后，三单位全局指数由arch BW控制；分歧处三个对数的固定degree4 Padé矩阵恒det $S^{12}$，所有原分母素给同一整数的 $D_0^6$ 整除，含固定坏素；Yu原刊定理的真 $e_{\mathfrak q}=2,f_{\mathfrak q}=1$ 上界迫 $e\le11$，小指数再用全q有理范数迫 $e=1,3$。Schinzel–Tijdeman Cor1 使 $\gcd r_q=1$ 对充分大 $t$，故实际全层 $N\mid e\gcd r_q$ 排全部 $p>37$，无 $p\mid t$、class或固定素支撑前提；余有限 $t$ 由真pole的 $N\mid q^2-1$ 给全 $N$ 有效绝对界。额外分母块和各q独立指数仍保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md](notes/2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-moving_cubic_joint_depth.md](notes/2026-12-08-GAPS-before-moving_cubic_joint_depth.md)；未付量词均保留。
-
-**R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic**（已证明）：[完整证明](results/R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic.md)。真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 中，$p\parallel t$ 的两个显式普通单位 $1\pm\theta$ 在 $p$ 的两级对数独立，实际普通单位映射全深度单射。$t$ 奇且 $9\mid t$ 时，实预解式的显式单位亦有恰一阶 $p$ 对数，免去两域的单位深度前提。对非整原 $J$ 令 $g_p=\lfloor v_pJ/3\rfloor,\ b_p=\min_{q\mid\mathrm{den}J}v_p(-v_qJ)$，证明 $g_p\le v_ph_k$ 或 $b_p\le v_ph_F+v_ph_k$，以及全部实际层乘积整除 $h_Fh_k$；如 $p^2\le t\le p^3$，充分大 $p$ 不容同时 $g_p\ge4,b_p\ge10$。全选定首层乘积在 $g\ge G,b\ge B\ge G$ 时 $\ll t^{1/G+2/B}\log(2t)^{1/G+2/B}$。另对积分 $J,v_2J\ge8$、任 $t\ge4$，自动 own 正非三接触且无条件 $v_pJ\in\{1,2\}$，故所有 $p>37,p\parallel t$ 满像；$t$ 奇或 $3\nmid v_2t>0$ 自动满足二处前提。$J=256t^2$ 的真实同域非平方 $c_4$ 族达到赋值2。任大 $t$、最低分母/接触及二处S-unit余支仍保留。 完整提升：积分普通单位行对每个 $r=v_p(t)>0,3\nmid r$ 无条件精确 $0<v_pJ\le2r$ 且非三倍；两真单位对数的首赋值 $r/3,2r/3$ 分数部分不同，使超界的原 $w$ 必为全局 $p$ 幂，违实迹刚性。$J=256t^2$ 每个 $r$ 都达界，故实际全部层满足 $a_p\le\lfloor2r/3\rfloor$、$N^3\mid t^2$；特别 $p^2\parallel t$ 的积分二层对任大 $t$ 全排，不声称例子达到异常层。
-
-此前完整页面保存在[2026-12-08-GAPS-before-wild_cyclotomic_free_classes.md](notes/2026-12-08-GAPS-before-wild_cyclotomic_free_classes.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
