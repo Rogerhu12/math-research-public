@@ -94,3 +94,7 @@ root整合真正共同源、算术归一、非零对象及净预算，并负责�
 ## After R57.180: compute the actual combined first coefficient
 
 The integral source and complete Gaussian spectral packet are now fixed in one common scale. At input augmentation the full two-block constant terms cancel, and the combined first coefficient is exactly l_1/h_0, with h_0 a unit. It is nonzero modulo the study prime if and only if the original U is nonzero; its numerical value retains the reference-period unit and sign. The output augmentation generator from R57.177 does not by itself evaluate the identity-group coefficient of the full Y-ring. The remaining task is to control this actual l_1, or the original full second moment, for unbounded study primes. R57.180 does not discard the rational cuspidal complement or the quadratic-determinant Steinberg type.
+
+## After R57.181: the true 72-mark horizontal sum
+
+The original first-order predicate is now exactly the first coefficient of the rational ordinary conductor-73 toric period over Q(sqrt(-3)), with the unique tame character cancelling the horizontal fibre. Its literal 72 off-axis neighbors include the transported angular generators, not just projective flags. The complete signed sum in (6), computed from the first Brandt response, must be proved nonzero for an unbounded set of study primes. The class-number-one untwisted period is a unit reference and cannot replace the quadratic 73 test.

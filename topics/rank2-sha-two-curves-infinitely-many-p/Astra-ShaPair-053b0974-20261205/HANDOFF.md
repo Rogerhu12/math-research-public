@@ -32,6 +32,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 180：真Hilbert generator-labelled边模块的残余旧空间维1，完整group-ring lift自由rank1；八class参考P_M在实际terminal edge E/C→E上为单位。固定归一保全所有非平凡p-primary Gaussian输出，包括较低阶，给Z_CM=(m/|PGL₂(Fq)|)[Y⁰](AB/HN)，H,N为unit；Z_CM和完整补谱均整。Jq(2)≠0时清分母的输出函数恰生成augmentation ideal，单项负估值在全CM族内相消。两个完整谱块的首两位均由固定Hilbert球形值和一次Hecke校正求得；原总一次值l₁/h₀≠0 iff U≠0，但尚无无穷研究p供给。[完整证明](results/R57-one-hundred-eightieth-supplement-a-single-integral-coefficient-for-the-complete-gaussian-spectral-sum.md)。
 
+181：原两Hilbert class open sum以同一整lift在一阶化为两个horizontal旗；全局i+j使两端一次相同。F=Q√−3的h=1给唯一真tame消纤维特征，完整六period Wald比较与全部q Euler消去后，原U非零 iff 单horizontal的conductor73 rational周期首系数非零。共轭ordinary线由q边交换与global normalizer控制，未从绝对平方猜符号。具体是真72项Legendre标和、v₁与每个generator的2J(c)v₀；q157/p13两个方向分别清值1、6。跨p非消失仍待证。
+
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
 ## 同步、规则与写入
@@ -48,6 +50,6 @@ source62 run48249745698/job148116896793真实partial clone/pull两库成功，ro
 
 native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 49af636ca57ad79ab4c5b49b3a97988b07e9641b
-- api_fallback_checked_utc: 2026-12-09 07:48:44 UTC
+- api_fallback_checked_commit: d2314cf43c97ca8821150cb5ca42679279dae839
+- api_fallback_checked_utc: 2026-12-09 07:51:36 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
