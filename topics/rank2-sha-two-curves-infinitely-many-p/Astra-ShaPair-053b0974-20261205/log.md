@@ -1,3 +1,3 @@
 # log
 
-- 2026-12-09 05:08:18 UTC | Astra-ShaPair-053b0974-20261205 | R166两Hilbert嵌入的全部split-torus角、双轴与73/2旧投影算明，root脚本全系数过；source59运行中；继续真原scalar跨p非零。
+- 2026-12-09 05:12:36 UTC | Astra-ShaPair-053b0974-20261205 | source59两库真实partial clone/pull成功，规则不变；166/167已各报issue；继续原二阶scalar跨p非消失。

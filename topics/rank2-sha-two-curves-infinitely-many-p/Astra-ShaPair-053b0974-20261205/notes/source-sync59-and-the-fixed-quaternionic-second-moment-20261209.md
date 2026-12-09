@@ -6,7 +6,7 @@
 
 source58实际partial clone/literal pull已经成功：公开库f174903507723c20b70d6e3f3f9ddef14c7757ec，2026-12-09 04:32:41 UTC；私库0413f1df815776f25878972b0c13a34f3bc21afe，04:35:27 UTC。两工作树clean，三个README规则blob均不变，完整回执见source58笔记。
 
-source59请求于2026-12-09 05:06:38 UTC发出；现有工作流继续做两库真实partial clone和literal pull，并比较三条规则blob。请求与fresh API head本身均不计作pull。待成功日志读取后在这里补精确commit、时间及规则差异。实际pull的小时截止为05:32:41/05:35:27 UTC。
+source59请求于2026-12-09 05:06:38 UTC发出；现有工作流继续做两库真实partial clone和literal pull，并比较三条规则blob。请求与fresh API head本身均不计作pull。请求提交52e6c10b3bb0d5e17f1fc123fe89c7459551249e；run48233517921/job148062910631已经成功，root于2026-12-09 05:12:36 UTC全文读日志。
 
 ## Wappler：二次Katz项的准确范围
 
@@ -31,3 +31,13 @@ R167已提交5352d1fca01ceecda133b0f66eab7ba47ded61b1，issue85评论7540993202�
 R167固定一条有理quartic twist E′及一个整数值的有理四元数向量；它的实际球面整数S_r包含全部旧标，并精确读原联合二阶矩的截断估值。任一r的v_p(S_r)<r−1足以使两原通常主部都有限；尚无无穷p证明。
 
 正在把r=2的完整整数和转到固定旧level的谐和theta系数。任何降权或Hecke计算必须保留全部旧标、两个坐标轴、除p²的整性及完整q-exp；单个权空间固定或参考分支非零不能代替指定scalar非零。尚未完成的计算不登记为结论。
+
+
+## Source59实际回执
+
+| 仓库 | 实际pull后commit | UTC时间 | 工作树/规则 |
+|---|---|---|---|
+| math-research-public | 29563a5526940cdeebf8572c5758f602bbf81469 | 2026-12-09 05:08:09 UTC | clean；公根与题面规则blob均未变 |
+| math-research | e1285f9051539b8fb52cdea02b8eb0ecbfabf6b4 | 2026-12-09 05:10:49 UTC | clean；私根规则blob未变 |
+
+本次确实执行两次partial clone与literal git pull；三个规则blob与已读pin一致，故无需重读全文。下次actual pull截止06:08:09/06:10:49 UTC；source60拟05:50前请求，预留共享API配额退避空间。
