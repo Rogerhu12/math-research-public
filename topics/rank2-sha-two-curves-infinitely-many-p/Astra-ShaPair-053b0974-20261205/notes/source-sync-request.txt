@@ -1,6 +1,5 @@
-Source sync 83 requested on 2026-12-09.
-Session Astra-ShaPair-053b0974-20261205.
-Use the unchanged actual sparse partial-clone and literal-pull workflow for both main branches.
-Previous successful Source82 run 48415263726, job 148701511486: public 796b3df1692844618d07370731c1bdcc947484b6 at 22:00:43 UTC; private 533c68ae0a0a49d86d56ab7e76b7dc1a982629f9 at 22:03:21 UTC. Full job log read, all three rule blobs unchanged. Next private actual-pull deadline is 23:03:21 UTC.
-Latest successful native public pull 5ee7ef8fd088f5bb0654835ddf26fa151da040db at 22:06:55 UTC, both rules unchanged. The local environment is again offline with 502 before CreateProcess. No later local attempt is a pull receipt.
-GitHub secondary-rate responses at 22:08:41 and 22:20:29 caused whole-team network backoff; research continued using preserved complete texts and primary non-GitHub literature. This trigger is not a completed pull. Read the complete new job log before recording success, then compare all three rule blobs immediately and finish the source increments separately.
+Source sync 84 requested on 2026-12-09, session Astra-ShaPair-053b0974-20261205.
+Use the unchanged sparse partial-clone and literal-pull workflow on both main branches.
+Previous successful Source83 run 48423288350, job 148730015072: public 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd at 22:44:56 UTC; private 7772227eed1a41042d94bd565066954a260621e2 at 22:47:29 UTC. Full 7379-byte job log read; all three root/topic rule blobs unchanged. Next private actual-pull deadline 23:47:29 UTC.
+Last successful native public pull cffd7ea770e7c0c54c5e0ba2ee307560891b2ad1 at 23:22:32 UTC. R266 native follow-up failed at index-pack with No space left on device, and the host then went offline. No failed local attempt or API metadata read is an actual-pull receipt.
+The existing workflow emits only commit/time/rule metadata, not private source contents. Read the complete new job log before recording success; compare rule blobs immediately and audit source increments separately, keeping new detailed private-source audit local.

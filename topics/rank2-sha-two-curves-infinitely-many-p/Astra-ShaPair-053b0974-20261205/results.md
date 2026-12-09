@@ -240,3 +240,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.265 — Finite leading classes of two supersingular refinements
 
 [Complete proof](results/R57-two-hundred-sixty-fifth-supplement-finite-leading-classes-of-two-supersingular-refinements.md). The genuine cyclotomic evaluations in the weight-(2,3) tensors lie in the original usual group. Each individual refinement yields a nonzero usual leading class along the stated weight lines, using the actual local quotient and the two nonzero Gaussian Frobenius coordinates. Every coefficient of the lowest homogeneous part is usual. The donor pair spans its relaxed group, while independence or full generation on the original target is not inferred. The stronger big-image condition fails in this CM neighbourhood.
+
+- **R57 Supplement 266 — proved:** [The common cyclotomic universal-norm line](results/R57-two-hundred-sixty-sixth-supplement-the-common-cyclotomic-universal-norm-line.md). Actual fixed-weight finite-character interpolation gives two nonzero BF germs; individual primitive centres span the same original finite line, while joint saturation contains the genuine nonfinite cubic line. No whole-Selmer upper bound.
