@@ -1,0 +1,225 @@
+{
+  "source_script": "scripts/r940_integrate_the_actual_continuous_local_weight_core_GC_bridge.py",
+  "source_blob": "6b601b20dc16802ec8797651b71829c6c3b6c9e1",
+  "collector_script": "scripts/r940_restore_the_actual_complete_continuous_core_cell_cover.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+    "scripts/directed_waist_primitives.py": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+    "scripts/direct_core_certificate.py": "69f715e131e382eb7897addc72614dcaca1aecad",
+    "scripts/natural_cross_form_gc_defects.py": "57f7a6793fcf3e5704cc0c81ccd7d79166fb7676",
+    "scripts/directed_core_ring.py": "26afe3656053b8754ad4a804ceff03db63e85f1a"
+  },
+  "precision_bits": 192,
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "position_sha256": "3e8d96dc3007e2d62d22ef9b7bdf3409668c31f6aea6c960c9c75e8211491d80",
+  "comparison_M": 303,
+  "expected_terminal_depth": 0.02,
+  "expected_depth_slabs": 318,
+  "maximum_parent_wait_seconds": 14400,
+  "parent_poll_seconds": 120,
+  "group_parent": {
+    "run": 48231505375,
+    "trigger": "930dffd1ea1ad351d0f5429b56d44055e8ada2cb",
+    "run_attempt": 1,
+    "source_blob": "aa1284193018255bb72f22eddb97d5f3426e5b1f",
+    "configuration_blob": "aabe7dd899bed4de01b59a6ac61431988f21dc5a",
+    "artifact_name_pattern": "actual-untouched-core-depth-group-{group}-48231505375-1",
+    "depth_groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    ],
+    "expected_dependency_blobs": {
+      "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+      "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+      "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+      "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+      "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+      "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+      "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+      "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+      "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+      "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+      "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+      "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+      "scripts/directed_waist_primitives.py": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+      "scripts/direct_core_certificate.py": "69f715e131e382eb7897addc72614dcaca1aecad",
+      "scripts/natural_cross_form_gc_defects.py": "57f7a6793fcf3e5704cc0c81ccd7d79166fb7676",
+      "scripts/directed_core_ring.py": "26afe3656053b8754ad4a804ceff03db63e85f1a",
+      "scripts/common_variable_core.py": "be916b6c676c0edf33928f664e8184ac442a4f33",
+      "scripts/exact_depth_moments.py": "d6a8bb63f01084f83b1633ac0841a479f7e7a12f"
+    },
+    "waist_Taylor_sha256": "25862aa60df444385a47c1c00db4ef9a77e02d19dbed6f6c8bc55b86d45513a9"
+  },
+  "restore": [
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48227441124,
+      "trigger": "b883dab4b66697c3bdc512218403b620fde05c88",
+      "run_attempt": 1,
+      "artifact_id": 16247489745,
+      "artifact_bytes": 20237729,
+      "artifact_sha256": "7f80772eb2465d4c506aede55c49ad4133872f3554409be3760890b0205afdfc",
+      "destination_subdir": "first",
+      "members": [
+        "actual-desingularized-first-core-summary.json",
+        "actual-desingularized-first-core-continuous-bounds.npz",
+        "receipt.json",
+        "resolved-effective-input.json"
+      ],
+      "receipt_expectations": {
+        "source_blob": "9b9b6af81fb49512eb7e859ceaf14310932d0505",
+        "config_sha256": "901c34261f2fa7c103712478ae5c55f2a07815b1641899abcda7207520d0a874",
+        "original_configuration_sha256": "900f71b8ce286231411ee4c7ee622fcb5046e6055f38d02dc51fe3ce9498b010"
+      },
+      "cell": {
+        "depth_cell": 0,
+        "summary_member": "first/actual-desingularized-first-core-summary.json",
+        "bounds_member": "first/actual-desingularized-first-core-continuous-bounds.npz",
+        "bounds_sha256": "f2298dcb8d08d479e0556049a005d86d4bec30d102403dcfad3da7b52860acca"
+      }
+    },
+    {
+      "run": 48229984035,
+      "trigger": "d980b7b47aa6ad399b7de4ee3c60066dfb4b601e",
+      "run_attempt": 1,
+      "artifact_id": 16250390376,
+      "artifact_bytes": 6954790,
+      "artifact_sha256": "22d887015454d32f189fc08e5a12cd2b61401401121a2273dfeb04f56d9c4eee",
+      "destination_subdir": "last",
+      "members": [
+        "actual-exact-depth-moment-terminal-ring-summary.json",
+        "actual-exact-depth-moment-terminal-ring-bounds.npz",
+        "receipt.json",
+        "resolved-effective-input.json"
+      ],
+      "receipt_expectations": {
+        "source_blob": "d6a8bb63f01084f83b1633ac0841a479f7e7a12f",
+        "config_sha256": "305f139df35323c8d485d4095eaa021bbe984d9b1a857806eed815b964b5687e",
+        "original_configuration_sha256": "49c69a5ebcdd41d306a8fc6f68d764c5c26588211be293d82ed358b684c2fde4"
+      },
+      "cell": {
+        "depth_cell": 79,
+        "summary_member": "last/actual-exact-depth-moment-terminal-ring-summary.json",
+        "bounds_member": "last/actual-exact-depth-moment-terminal-ring-bounds.npz",
+        "bounds_sha256": "f7d814ef1ab0876308e24c840924bfe1e61ae5674c79f34e67be9400ecd19ad5"
+      }
+    }
+  ],
+  "scope": {
+    "reuse_only_actual_full_cell_bounds": true,
+    "all_eighty_cells_required_before_integration": true,
+    "no_old_PDE_DFT_or_point_profiles_recomputed": true,
+    "no_sampling_substituted_for_continuous_cells": true,
+    "actual_producer_and_artifact_binding_required": true,
+    "no_closed_cap_or_completion_claimed": true
+  }
+}
