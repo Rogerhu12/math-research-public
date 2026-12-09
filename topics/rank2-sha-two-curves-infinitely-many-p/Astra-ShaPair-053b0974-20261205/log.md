@@ -1,6 +1,6 @@
 # 本会日志
 
-- R57.176/178：两原Hamilton行的共同整数norm、原disc3 residue的完整Hermitian theta span及固定算术尺度已证。
-- R57.179：全S-depleted Katz插值证明共同Y_t在所有充分大split weight rays为unit，分子非零仍待证。
-- R57.177后的完整p-primary CM族与补谱系数继续核对，原首未定digit尚未知。
-- source62两库actual pull于07:11:34/07:13:59 UTC完成；两个目标均未完成，持续研究。
+- R57.176/178/179：两原Hamilton行、完整theta尺度与共同Y_t在split weight rays的单位性已证。
+- Greenberg已刊定理给两实际固定导子族除有限权外复中央非零，实际旧投影的因子与packet相消继续核。
+- 完整p-primary CM族与补谱首两系数在审，实际边方向校正及全有限旗核验已完成。
+- source62两库actual pull为07:11:34/07:13:59 UTC；两个目标未完成，持续研究。
