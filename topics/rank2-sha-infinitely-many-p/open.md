@@ -6,6 +6,34 @@
 
 当前主对象为 $E_{225}:y^2=x^3+225$，有理秩和解析秩准确二；原有限族还含 $E_{-648},E_{-200}$，另有固定非CM秩二曲线 $389a1:y^2+y=x^3+x^2-2x$。有限个已证通常主部、单素数算法及等价判据不替代无穷素数结论。全部旧问题逐字保存在 [本次更新前的完整页](open-through-r1558-first-cartan-comparisons-20261209.md)，沿其中链接保留更早问题；下列只重排目前可继续的具体工作。另读 [GAPS](GAPS.md)、[完整结果索引](results.md) 与 [HANDOFF](HANDOFF.md)。
 
+## 2026-12-09 22:23：原输入的新接口与正在补的传递
+
+**同一原矩阵的首圈和余项。** R1557的整monic根基把加权中心精确保精度地放到整条反对角线；但在$h=n+2$仍有真$p^{-1}$极点。消去该负格后，small Schur模$p$就是原先低阶Hankel，不能由高中心零推其降秩。两Gauss比较det的全部正负赋值已有固定乘积公式，首带的整小块也已算出；这不自动给原marked小块同样结论。
+
+R1561进一步支付全部真首圈极点后的analytic tail。设$M=ph$，惯$\delta=1$、普$\delta=0$，$P_{1,\epsilon}=S_p+H_p$，其中$S_p$是所有首圈真实principal parts，则
+\[
+ \|H_p\|_{p^{-4/M}}\le p^{\delta-4(p-2)/M}.
+\]
+在$p>17,m\ge2h$，原矩阵的$h$个最大负Smith准确为$q+1$（$b$次）和$q$（$h-b$次），其中$2m-h-1=qh+b$；其余块的分母指数至多
+$\lfloor\delta+4(2m-p)/M\rfloor$。这是各p的native符号，**不能把相反符号的首圈log删去或免费合成一个固定核**。全p算术任务转到真实剩余块及其与已付Gauss比较的列关系。
+
+**真正正则的代数frame和同det剪切。** 固定$k,L$，令$j=2,\ldots,k+1$，
+$z_j=KA^{Lj-1}$，
+$\omega_{j,\epsilon,P}=t^6f_2W\,P(K/A)A^{2Lj-2+\epsilon}K^{1-\epsilon}dt$。
+原PF点$(t,A,K,A',K')=(0,1,0,0,1)$处一切正则，$D_tz_j=1$。同一组整数插值权把
+$\mathcal D_j^p(\mathcal D_j(\omega/dz_j))/(p+1)!$
+读回$[Z^{p+\epsilon}]PY$至任意固定$p^k$。取五个场还同时读所有$1\le l<p$的原$y_{l(p+\epsilon)}$，不随$l,p$增加场数。惯性初始frame剪切$A\mapsto A+\lambda K$给
+$y_i(\lambda)=\sum_d\binom id\lambda^{i-d}y_d$，由Pascal双边unit变基保每个原principal det；特征$p$的五个场沿同一条$b\partial_\lambda$。第一除$p$后的整个剪切多项式已有固定$y_6$单位的非native项，坏条件只落原$\lambda=0$角。**下一具体计算是这组正则场的模$p^2,p^3$提升和原marked剩余块，不能用首层剪切非零或单个角整除替代全connection。** 完整源及R1561保留所有factorial。
+
+**普通单sphere的独立正输入与原Hecke输出。** R1559的同一CM frame已给水平二阶平方等于垂直二阶平方，原mod$p$测试是深度二sphere上的Fermat商平方和$S_{p,2}$。同一B3旧表产生固定level整theta $F_{p,0}$，全q展准确满足
+\[
+ T_p(T_p+1)\bar F_{p,0}=12S_{p,2}\,\mathrm{Ha}^4\bar f_{225}^{(30)}.
+\]
+必须保$F[p^2]+F[p]$的第二项。两个固定split aux的双axis masks保持compact toric trivial；三固定good norm shells的真二差为非零$2h^2\log_p(2)^2$。完整非紧local因子为$(\ell+1)/(\ell+1+a_\ell)$。R1562又把global原$\Pi$投影算成两个真实旧Hecke平移的有理多项式；其增广通常非零，唯一$c=-1$情况只多一个简单零。投影后再保两个incidences的有限shell仍能非零，但**重新插mask的读取与原unmarked研究p测度不同**；有限$p^d$块可用更大的aux隔离，aux是在深度之后选择。当前要补的是这两个实际读取之间的非零传递及固定aux下的深度成本。
+
+**无界p上的真Heegner与usual Selmer上界已经得到的范围。** R1560固定$E_{17}:y^2=x^3-17x$、$F$及$M=13^e$；正比例$q$的窗口中有$p\parallel(q+1),p>x^\gamma$，固定度真迹$U_q$模$p$非零。某个$M$惯性非平的有界阶$\alpha$上，$L=J_{q,M}$的usual Selmer恰一维，$L'=J_{q,Mp}$恰为原迹生成的$k[C_p]$；两域该$\alpha$的整个usual $\Sha[p^\infty]$皆零。这是原曲线的真实无界研究p结论，但仍是变域非平分量。其prime-to-p范数杀掉该分量，**没有给固定$E/\mathbf Q$平凡槽上界**。继续实际未扭$q$导数、全理想类迹和固定辅助塔的底迹，不能把变域或非平角色数量当完成。
+
+
 ## 一、固定225曲线的惯性原端点
 
 ### 全精度目标与已经支付的固定核
