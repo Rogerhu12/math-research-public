@@ -1,0 +1,151 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48231524558,
+    "job_id": 148056342160,
+    "source_commit": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+    "attempt": 1,
+    "name": "read-H040-soft-free270-after-the-516-K20-ancestry-continuation",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T05:07:05Z",
+        "completed_at": "2026-12-09T05:07:06Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T05:07:07Z",
+        "completed_at": "2026-12-09T05:07:08Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T05:07:08Z",
+        "completed_at": "2026-12-09T05:07:08Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T05:07:08Z",
+        "completed_at": "2026-12-09T05:07:14Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48231524558,
+    "job_id": 148056342160,
+    "source_commit": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+    "archive_id": 16252060188,
+    "archive_name": "q151-extension-48231524558-1-read-H040-soft-free270-after-the-516-K20-ancestry-continuation",
+    "archive_bytes": 31852,
+    "archive_sha256": "62ba0ab7980a770624c0aca5099ff3b05ce5990772a08111fe7c1e1ff18b99c6"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "e8ab4657d219d32ba4dc5389761eca082132d0a18e2bc55cc699787ee92a3949"
+    ],
+    "plan": [
+      "parameters/read_H040_soft_free270_after_the_516_K20_ancestry_continuation_4f20805d.json",
+      "3a1ed613bfbf755c52ac6979510a11ab71984cb13ac19da8040071af8115cc4e"
+    ],
+    "job": {
+      "name": "read-H040-soft-free270-after-the-516-K20-ancestry-continuation",
+      "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_the_516_K20_ancestry_continuation_4f20805d.json",
+        "--plan-sha256",
+        "3a1ed613bfbf755c52ac6979510a11ab71984cb13ac19da8040071af8115cc4e",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H040_soft270_original_532_pure_JSON_outputs_4f20805d.json",
+    "71ad3c48a15b053a4e73c8f481d1e325d009631378aaf06034c98a019969b1be"
+  ],
+  "delivery_execution": {
+    "run_id": "48239841748",
+    "attempt": "1",
+    "source_commit": "129ccfec1c908d30ada144aa09feadc167654a8e",
+    "case": "receive-H040-soft270-pure-JSON-from-original-532-archive"
+  },
+  "members": [
+    {
+      "member": "H040_free270_measured_direction_quality_006.json",
+      "bytes": 2295,
+      "sha256": "040e556f7731c1b6965d209ca41b7f358988345a6b7fe6a4e4afe6997a753365",
+      "published": "original_532_reader/H040_free270_measured_direction_quality_006.json"
+    },
+    {
+      "member": "H040_original_radial_and_angular_archive_15787883570.json",
+      "bytes": 4455,
+      "sha256": "63d914e58a129767c8568decb7540ec1b753051b9eed953bd2dd65e6882044cb",
+      "published": "original_532_reader/H040_original_radial_and_angular_archive_15787883570.json"
+    },
+    {
+      "member": "H040_original_radial_and_angular_archive_15804165732.json",
+      "bytes": 6476,
+      "sha256": "dbe9519e6961d764bc8d8054abe3e4af327f4a6106bcbc8f379dfe52ebca4a4d",
+      "published": "original_532_reader/H040_original_radial_and_angular_archive_15804165732.json"
+    },
+    {
+      "member": "H040_original_radial_and_angular_archive_15821174461.json",
+      "bytes": 8831,
+      "sha256": "3044512d350e92623d6324a23c462947345aae885b2ecb122e0a000ff52c5001",
+      "published": "original_532_reader/H040_original_radial_and_angular_archive_15821174461.json"
+    },
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1768,
+      "sha256": "8f2b47241fcfb160c6e86cc59812cf8411599c9783966ef585b44d6f11597cc4",
+      "published": "original_532_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "actual_held_curvature_field_and_fine_gram_search_registration.json",
+      "bytes": 51262,
+      "sha256": "ed60b9d021f2f5f0127ea7dfbd0c7a495159ef3ed70cb492c4bba086281e3762",
+      "published": "original_532_reader/actual_held_curvature_field_and_fine_gram_search_registration.json"
+    },
+    {
+      "member": "registered_blob_prefetch.json",
+      "bytes": 25279,
+      "sha256": "64e53a09ac2a85d8d5412013b778fa856661855d60a2875ebf6ed6285606f7c9",
+      "published": "original_532_reader/registered_blob_prefetch.json"
+    },
+    {
+      "member": "registered_blob_prefetch_summary.json",
+      "bytes": 800,
+      "sha256": "c1ca02e444c2690e9ce8dcc6a858c5948b0c3300ec2c9498f4700e860d5eb68f",
+      "published": "original_532_reader/registered_blob_prefetch_summary.json"
+    },
+    {
+      "member": "restore_2453_measured_field_and_material_sources.json",
+      "bytes": 18887,
+      "sha256": "8af758607d107bb834d26dd706a29341bb711b1236c7a5a97de7b679bf2b4a5b",
+      "published": "original_532_reader/restore_2453_measured_field_and_material_sources.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
