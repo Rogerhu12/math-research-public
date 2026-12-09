@@ -69,3 +69,22 @@ Only reviewed whole-file path/SHA256 identity pairs are shared. All 446 role lab
 |same-run10-complete-reference-solver-prepared-delivery.json|39811|c1d6fda4050d5dadddcdd6dfd395248444a6211de96aa337c73e1219bc1feb1b|2d01702c2cb9b4bb0172f5fba5907c782721fc43|17617|
 
 The four new whole-file restore gates and all preceding gates run natively before commit. Direct V8 execution of the actual updated ordinary reader has separately reproduced every complete old byte string, SHA256 and Git blob framing for all eleven files. Reader increase 2144B; four-file reduction 52109B; net saving49965B. No large scientific output was read or partitioned.
+
+## Ten further reviewed whole-file role maps — R1495
+
+Only the whole source path/SHA256 pairs in1486 literal role slots change to references. All role labels, scientific parameters, results, exact numerical lexemes, budgets, commands, selectors and pending/failed status remain literal. The previous133 identity rows are unchanged;165 individually reviewed whole-file pairs extend the shared table to298. The metadata table moves intact into scripts/reviewed_whole_source_identity_tables.mjs, imported by the ordinary reader; both modules are below100000B. No source body, numerical field or code fragment is encoded in that table.
+
+|File in computations/|Old full UTF-8 bytes|Old full SHA256|Old full Git blob|New bytes|
+|---|---:|---|---|---:|
+|complete-run10-N4096-detached-closure-delivery.json|34166|b3626781cc88517b5e7e70e5b580ba3460bc7c716eef1d36dbad458f424de3ef|bad1e7e579a6c01645a6ad6c0192a34b7c766d16|23232|
+|complete-run10-normal-and-continuous-geometry-fee-delivery.json|61908|4be9b2f8c083af029dc86c102d19a29eea633c11e4d11880361a2ecb82ee9e04|c84919a952930ea4af7c610e38d9b84672f57a21|52366|
+|fixed-fejer-meridian-producer-R722-complete-R716-moment-delivery.json|98885|868c8bcc5904fb93d1f1c88623fe775d9cc37018ed1f8ffb20a17dd7f0b3d8aa|bbf55f78919ee8dc9224019e78823797ff548705|83028|
+|fixed-fejer-meridian-batched-complete-R716-moment-delivery.json|78553|ef20c5d943b7353ce2d43b1db0b7f2c6de15afdd07002ac721c6353be92a016a|379442124bf2aa9183c644e8383bcb71b05832cc|62690|
+|fixed-fejer-J1845-complete-accurate-normal-geometry-fees-delivery.json|76276|5136c7335fd40b94da2cd4713d7ef35526f686966500f3876a152cd6ffb63985|66305ecf5dc5337ffb06affc174aeab9ce4fd091|58672|
+|fixed-fejer-frequency-M320-complete-delivery.json|71864|d78ecdfd6038193c87f520ea50da6deec7ad7cfbf0d97e3cb98549fe47bafc73|5fd8fb8a46dfc9ea824d220de8011345f0d4f17f|44152|
+|public09-radial-J1845-complete-source-delivery.json|68010|0ac43db4b704e9e02d5f5bfe3df551a0f4e7aaceb84200965f02300545e93cc3|e5e53b490259e0709ac9dc7bd063266b9420b051|51783|
+|fixed-fejer-meridian-producer-bound-complete-same-field-phase-mesh-delivery.json|67888|f0ea8a58757b7f3ce0d34e7cccab0589d2d18b8c104de0e191d289fdb53d19a5|09d6607726bcb9d00e14d300ab356eccece85169|51131|
+|fixed-fejer-stage-point-complete-delivery.json|63397|e4cf61412475ce5ec4a2e5c5bf2b1f3c13e6e60535b42c11b601b49a8aea1fe3|bd9e063d92e83324ef5294e93522f4ac53f11d0c|36670|
+|fixed-fejer-N4096-complete-source-and-parameter-delivery.json|59571|0082789c386d77d3d5ef3642d2cb8d8fa78ba4e829d68b638eff6a4b5c288853|fccb6ba5e73cafd3a20a57a9ba1c2251d03acdcf|44736|
+
+Actual updated-reader V8 execution restored all21 prior/new shared-family documents to complete identical bytes, SHA256 and Git framing. Native publication runs30 current whole-document gates and all historical stages. The two new modules total100970B versus the old85919B reader; source-role document reduction172058B, net saving157007B. The referenced61908B normal-fee source can be recovered by the same ordinary reader before an older role-dictionary restore; its old identity is preserved above. No file above100000B was read, divided, or repackaged. All existing recovery chains continue.

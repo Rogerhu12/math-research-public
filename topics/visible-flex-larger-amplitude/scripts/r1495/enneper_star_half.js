@@ -1,0 +1,19 @@
+'use strict';
+// Exact mathematical model uses real pi. Each finite control is an independent dyadic scalar.
+const {con,add,sub,sc,mul,div,inv,sq,sqrt,sin,cos,atan,tanh,exp,pow}=require('./enneper_jets');
+const one=con(1),a=.7,Z=.94,bend=x=>mul(pow(x,3),add(con(10),mul(x,add(con(-15),sc(x,6))))),lerp=(u,v,b)=>add(u,mul(b,sub(v,u)));
+function aa(r,th){let d=sc(sq(r),1/3),sn=sin(sc(th,4)),cs=cos(sc(th,4)),den=sub(one,mul(d,cs)),im=sc(mul(d,sn),-1);return sub(atan(div(im,den)),th)}
+function thetaAt(r,ph){let d=r[0]**2/3,t=-ph[0];for(let i=0;i<12;i++){let c=Math.cos(4*t),sn=Math.sin(4*t),F=-t+Math.atan2(-d*sn,1-d*c)-ph[0],fp=-1+4*d*(d-c)/(1-2*d*c+d*d);t-=F/fp;}let th=con(t),dd=sc(sq(r),1/3);for(let i=0;i<2;i++){let c=cos(sc(th,4)),df=add(con(-1),div(sc(mul(dd,sub(dd,c)),4),add(sub(one,sc(mul(dd,c),2)),sq(dd))));th=sub(th,div(sub(aa(r,th),ph),df));}return th;}
+function hard(r,th){let u=sq(r),d=sc(u,1/3),ro=mul(r,sqrt(add(sub(one,sc(mul(d,cos(sc(th,4))),2)),sq(d)))),z=add(con(Z),mul(u,cos(sc(th,2))));return {ro,z,U:div(z,pow(ro,3)),D:sqrt(add(sq(z),sq(ro)))}}
+function radius(U,D){let u2=sq(U),d2=sq(D),v0=Math.min(d2[0],Math.cbrt(d2[0]/Math.max(u2[0],1e-200)));for(let i=0;i<10;i++)v0-=(v0+u2[0]*v0**3-d2[0])/(1+3*u2[0]*v0**2);let v=con(v0);for(let i=0;i<2;i++)v=sub(v,div(sub(add(v,mul(u2,pow(v,3))),d2),add(one,sc(mul(u2,sq(v)),3))));return sqrt(v);}
+function prep(x0,q0,opt={}){let x=[x0,1,0,0,0,0],q=[q0,0,1,0,0,0],b=bend(x),r=add(con(a),sc(x,opt.dr??.06)),ph=lerp(aa(r,q),sc(q,-1),b),th=thetaAt(r,ph),h=hard(r,th),u=lerp(h.U,sc(sub(one,x),opt.c??.24),b);
+return {x,q,b,r,ph,u,h};}
+function world(g,opt={},coeff=[]){let {x,q,b,ph,u,h}=g,d0=con(opt.d??1.42);
+if(coeff.length){let w=con(0),rad=one,y=sub(sc(x,2),one),kq=opt.kq??4;for(let j=0;j<coeff.length;j++){let k=j%kq;if(j&&k===0)rad=mul(rad,y);if(coeff[j])w=add(w,sc(mul(rad,k?cos(sc(ph,2*k)):one),coeff[j]));}d0=add(d0,mul(pow(sub(one,x),3),sc(tanh(w),opt.amp??.37)));}
+let d=lerp(h.D,d0,b),ro=radius(u,d),z=mul(u,pow(ro,3));return [mul(ro,cos(ph)),mul(ro,sin(ph)),z];}
+const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+function geom(J){let [X,A,B,AA,AB,BB]=J[0].map((_,j)=>J.map(v=>v[j])),E=dot(A,A),F=dot(A,B),G=dot(B,B),nx=cross(A,B),area=Math.hypot(...nx),det=area**2,N=nx.map(v=>v/area),ll=dot(AA,N),m=dot(AB,N),n=dot(BB,N),H=(G*ll+E*n-2*F*m)/(2*det),K=(ll*n-m*m)/det,C=Math.abs(H)+Math.sqrt(Math.max(0,H**2-K));return {E,F,G,C,H,K,d:Math.hypot(...X),sig:dot(X.map((v,i)=>i===2?3*v:v),N),n2:1+2*N[2]**2,area};}
+function err(v,t){let E=t.E-t.F*t.F/t.G,g=(v.G-t.G)/t.G,f=(v.F-t.F-(v.G-t.G)*t.F/t.G)/Math.sqrt(E*t.G),e=(v.E-t.E-2*t.F/t.G*(v.F-t.F)+(v.G-t.G)*(t.F/t.G)**2)/E;return [e,f,g,Math.abs((e+g)/2)+Math.hypot((e-g)/2,f)];}
+function audit(nx,nq,opt={},coeff=[]){let mx=0,C=2,D=0,sigma=Infinity,area=Infinity,ep=null,cp=null,rr=[0,0,0],sum=0;for(let i=0;i<=nx;i++){let x=i/nx,row=[];for(let j=0;j<nq;j++){let q=2*Math.PI*j/nq;row.push(geom(world(prep(x,q,opt),opt,coeff)));}let t={E:0,F:0,G:0};for(let v of row)for(let k in t)t[k]+=v[k]/nq;for(let j=0;j<nq;j++){let v=row[j],e=err(v,t);sum+=e[3]**2;if(e[3]>mx){mx=e[3];ep=[x,2*Math.PI*j/nq,...e.slice(0,3)]}for(let k=0;k<3;k++)rr[k]=Math.max(rr[k],Math.abs(e[k]));if(v.C>C){C=v.C;cp=[x,2*Math.PI*j/nq,v.H,v.K]}D=Math.max(D,2*v.d);sigma=Math.min(sigma,Math.abs(v.sig)/v.n2);area=Math.min(area,v.area);}}
+return {nx,nq,opt,meanRadiusGram:mx,components:rr,rms:Math.sqrt(sum/((nx+1)*nq)),peakGram:ep,C,peakC:cp,centeredSampleD:D,CDbar:C*D,minAbsQsupport:sigma,minArea:area};}
+module.exports={a,Z,prep,world,geom,err,audit,hard,aa,thetaAt};if(require.main===module)console.log(JSON.stringify(audit(+process.argv[2]||48,+process.argv[3]||96)));

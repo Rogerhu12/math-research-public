@@ -85,3 +85,7 @@
 ## R1494 — exact global stresses and reduced mean-curvature action
 
 [Proof](results/R1494-exact-rotation-stresses-and-reduced-mean-curvature-potential.md): fifth compatibility uses only cubic fields; the exact action differential gives B=8C and directed K2=20K5. Real-ray e6 and signed e7 supply the two transverse compatibility conditions. All corrected direct/stress and action cross-check budgets retained;no fifth/sixth common zero or finite movie proved.
+
+## R1495 — one genuine embedded two-Enneper-cap movie
+
+[Full geometry proof and complete evaluator](results/R1495-two-enneper-caps-on-one-embedded-macroscopic-movie.md): strongC² globalembedding,D0<3.6,fullE(3)material>.23235D0,andpositiveimageHausdorffquotient. Hardcaps haveexactmetric andm_Q>.5;oppositeinteriorballs strictlyexclude reach>=.1D0 throughoutthiscap/D<3.6 controlclass (reach<.229). Wholemetricfails. Thisfiniteanalyticwaistclass cannot haveexactradialg;nofiniteppm exclusion. [R1492](results/R1492-three-finite-endpoint-pairs-with-continuous-diameter-and-material-bounds.md) also nowincludesown112bitbounds for two new boostwords,material>.2090/.2184D0.
