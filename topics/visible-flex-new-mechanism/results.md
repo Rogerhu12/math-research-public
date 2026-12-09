@@ -512,3 +512,5 @@
 - [Γ20整圈同一极框的有向经长界](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
 - [整圈横截抛物出口和正帽的标量全边配对](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)。全腰开放类的真实实体推进、两号曲率与正支撑，整圈Dirichlet 和 Neumann 配对。
+
+- [新联合半步全332时段管及双号材料幅](results/R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md)。48433725426封完57,277焦胞和4,522,299次弦对，真实H仍排任同伦重标达1ppm。
