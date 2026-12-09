@@ -128,7 +128,7 @@ def run(a):
         if not present:
             git(root, "fetch", "--no-write-fetch-head", "--no-tags", "--depth=1",
                 "--filter=blob:none", "origin", SOURCE)
-        payload = git(root, "archive", "--format=tar", SOURCE, "--", *paths)
+        payload = git(root, "-c", "tar.umask=0022", "archive", "--format=tar", SOURCE, "--", *paths)
         sources = {}
         with tarfile.open(fileobj=io.BytesIO(payload), mode="r:") as archive:
             for member in archive:
@@ -139,7 +139,8 @@ def run(a):
                       "Unexpected or repeated fixed-Git member")
                 size, object_id = requested[name]
                 check(member.size == size and member.mode & 0o777 == 0o644,
-                      "Different source size or mode: " + name)
+                      "Different source size or mode: " + name + "; expected bytes=" + str(size) +
+                      " mode=0644; actual bytes=" + str(member.size) + " mode=" + format(member.mode & 0o777, "04o"))
                 data = archive.extractfile(member).read()
                 check(len(data) == size and blob(data) == object_id, "Different source Git blob: " + name)
                 data.decode("utf-8", errors="strict")
