@@ -21,7 +21,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 [59物/92层](notes/2026-12-09-the-actual-fifty-ninth-world-and-ninety-two-comparison-layers.md)长锥48247543299/J148109649412/art16261079985实返3次α=.5，353577d9+46c24ea6/state d1dfe96b；D9.35416676736/r.935416676736，1261652独验Gram.1104915016/焦1.009382441，39403永久坏足。末第四锥违反3.162e−6>原3e−6门，未接受；只续真59/92。
 
-[粗方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)48251202412/J148121743733已恢复唯一真59/92并进科学段；16胞精确回原细阵、焦余.01、全部旧足/门保留。[新四通量检查及LP草案](notes/2026-12-09-four-new-whole-radial-flux-checks-before-selecting-the-next-physical-target.md)也只取长锥实返g；样本TV不冒严格上界，LP暂不触发，先确认靶的整体相容性。
+[粗方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)48251202412/J148121743733已恢复唯一真59/92并进科学段；16胞精确回原细阵、焦余.01、全部旧足/门保留。[新四通量检查及LP草案](notes/2026-12-09-four-new-whole-radial-flux-checks-before-selecting-the-next-physical-target.md)已实返48257182596/art16261816146：59/92靶腰Q/Y、极Y数值违反1.80354/5.79496/2.76753；[实际诊断](notes/2026-12-09-the-returned-complete-radial-target-has-new-large-codazzi-flux-diagnostics.md)。样本TV不是上界，正在作该短径段有向证；LP暂不触发，先改靶相容性。
 
 [80胞全芯六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/art16253134754，位置3e8d96dc对同真GC，5210112矩形已全证，C0<6.908e−11、一阶<3.548e−8、Gram转移<1.004e−7；不重付。真肩至.45且r/s<303。[整真硬区D<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/art16256319297也已实证；不含外帽。
 
