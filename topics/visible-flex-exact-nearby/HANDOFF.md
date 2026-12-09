@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T23:19:44.352425+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T23:22:52.739531+00:00。未完成，继续闭题。**
 [完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/0a9031eb69cd45bb0030a7ad53fed0a797ac3195/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:19:44.352425+00:00@d31195cde003cff295bc271b45d0f0be00ff1cf2**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:22:52.739531+00:00@bb105c3172d8c2afb6776a19ab2c7456f2707ce3**，两规diff空；下次实际pull不迟于一小时。
 host22:17及23:13中断，23:16原生恢复但磁盘重置；已重建blob:none sparse并回terminal git，全部源以Git对象恢复，旧收据保前交接。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
 
 ## 固定对象与真正缺口
@@ -22,14 +22,14 @@ host22:17及23:13中断，23:16原生恢复但磁盘重置；已重建blob:none 
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a与[全Q32尾/单臂](notes/2026-12-09-e68bc6c3-R634-the-whole-angular-midpoint-remainder-and-the-two-single-arms.md)0f30d00b保130真种子/双半3930格/原χF/C/根pad/全∞尾。SS/SN/NN误<.127987065/.083951754/.013509240，B<.009268311。原实际匹配外臂继续。
 [双mean与Γ](notes/2026-12-09-e68bc6c3-R634-both-original-mean-frobenius-rows.md)保6个joint18×18；同端detS(.51405806,1.60544218)、N(−1.35927270,−.63067954)。[完整帽高度](notes/2026-12-09-e68bc6c3-R634-both-complete-physical-cap-height-forms.md)两0..4真块均4+/1−、σmin S>.649291/N>.768770。
 [全真自由行](notes/2026-12-09-e68bc6c3-R634-true-cap-defects-on-the-physical-midpoint-waves.md)同130种子上S2/4与N0..4七行右逆<9.83149，真H⅓∞尾和freeL²都保。
-run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对与临界压力](notes/2026-12-09-e68bc6c3-R634-ten-true-cap-incidences-and-all-critical-pressure-errors.md)现补全双轮廓∞压力尾<1.394e−18、实际端臂和七二次项合价，程序已提交启动；实际有号正隔离仍待输出，不提前申报。[同材料钟全传播](results/R634-two-contour-material-clock-propagation.md)已证双向/双角号/mean，输入(rY,P,Mu)带.0023749到末端(P,Mu)带.0018024，范<1.30e7；有理核实际通过。真帽压力解析输入与两条全Schur外臂继续，原三控制全部保留。
+run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对与临界压力](notes/2026-12-09-e68bc6c3-R634-ten-true-cap-incidences-and-all-critical-pressure-errors.md)现补全双轮廓∞压力尾<1.394e−18、实际端臂和七二次项合价，程序已提交启动；run48427805294/art16346161275已成，原25项有8项隔零；[两真小块](results/R634-two-true-physical-cap-minors.md)det<−11.805/−6.701，全部外Schur/控制仍另付。[同材料钟全传播](results/R634-two-contour-material-clock-propagation.md)已证双向/双角号/mean，输入(rY,P,Mu)带.0023749到末端(P,Mu)带.0018024，范<1.30e7；有理核实际通过。真帽压力解析输入与两条全Schur外臂继续，原三控制全部保留。
 
 ## 原355全连续逆与完整失败记录
 
 [c=1e−8全原B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)c127bb40：原全355/全连续径Z/两帽mean/16ηκ双gauge，24lower+原upper+完整terminal计8773827，逆≤1e8、原source reserve保。产品逆<5.495434e8/held<5.499637e8。
 [同一原状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)：actual whole held H1<7.158933e−10、unheld<7.104796e−10；q投影<5.078041e−10并非整个高角带。原W/全部P6+Z联合，Γr=6.035906e−14；局部3035/3080无held支持。
 [两面及四物理观测完整失败](notes/2026-12-09-e68bc6c3-R633-two-directed-faces-at-one-millionth.md)：原48面run48370656076，lower50589/upper50584，whole8773831、rank2最佳8773829非8773827。97段内只两处L−U=1，真节点1709/2822；再全97+两帽+旧Q+新T的10×10实测run48420120053仍全部失败、最佳8773829。21个global pivot差异净+3，不能从单局部振型断全局符号。
-新罚是L*G_up^-1 L≤P4的正收缩，Q_Z仅旧两轴全付。真4观测Gram已独立得λmin>.92927671；两C²四元试场H1²<2.981854/1.591156，不是新特征场。下一用整个97段链/旧端口小Schur选实际全节点方向，不重复局部计数；旧1e−8证保留。
+新罚是L*G_up^-1 L≤P4的正收缩，Q_Z仅旧两轴全付。真4观测Gram已独立得λmin>.92927671；两C²四元试场H1²<2.981854/1.591156，不是新特征场。整个97段链/旧端口小Schur的全98节点方向已实装，分别以+2/+4/+6真全Gram验证完整门，程序已投而未申报通过；不重复局部计数，旧1e−8证保留。
 
 ## 两原材料测试的完整局部费用
 

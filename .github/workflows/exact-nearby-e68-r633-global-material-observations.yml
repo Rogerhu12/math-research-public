@@ -1,0 +1,247 @@
+name: Test distributed observations on the complete material chains
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-global-material-observations.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_global_material_observation_search.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_global_material_observation_certificate.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  STEM: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('GLOBAL_NODE_MATERIAL_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the retained program and install its numerical dependencies
+        run: |
+          set -euo pipefail
+          cp -a "$STEM" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_global_material_observation_search.py" "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: millionth-two-directed-material-faces-48370656076
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: input/original-terminal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 'millionth-material-*-*-48370656076'
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: input/meridian
+      - name: Read the physical nodal fields and select directions on both full chains
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > original.zip
+          echo '3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  original.zip' | sha256sum -c -
+          python - <<'PY'
+          from pathlib import Path
+          import shutil,tarfile,zipfile
+          with zipfile.ZipFile('original.zip') as bundle:
+              hit,=[m for m in bundle.namelist() if Path(m).name=='lower.zip']
+              with bundle.open(hit) as src,open('lower.zip','wb') as out:
+                  shutil.copyfileobj(src,out)
+          Path('original.zip').unlink()
+          with zipfile.ZipFile('lower.zip') as z:
+              hit,=[m for m in z.namelist() if Path(m).name=='lower.tar']
+              with z.open(hit) as src,tarfile.open(fileobj=src,mode='r|*') as tar:
+                  for member in tar:
+                      if member.name.lstrip('./')=='trace/values.npy' and member.isfile():
+                          with tar.extractfile(member) as data,open('input/values.npy','wb') as out:
+                              shutil.copyfileobj(data,out)
+                          break
+                  else:raise ValueError('missing original trace')
+          Path('lower.zip').unlink()
+          PY
+          echo '7a79be04eac725c993d56b7f459c6248565dcc6e5306f30a65c758922519eaad  input/values.npy' | sha256sum -c -
+          python -u "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py" select input output
+          cp rules.json output/select-rules.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributed-material-proposals-${{ github.run_id }}
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
+  face:
+    needs: select
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        key: [domain, range]
+        side: [-1, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('GLOBAL_NODE_MATERIAL_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the retained program and install its numerical dependencies
+        run: |
+          set -euo pipefail
+          cp -a "$STEM" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_global_material_observation_search.py" "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: millionth-two-directed-material-faces-48370656076
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: input/original-terminal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 'millionth-material-${{ matrix.side }}-*-48370656076'
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: input/meridian
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributed-material-proposals-${{ github.run_id }}
+          path: input/proposals
+      - name: Enclose all 97 original directed graphs with the new physical rows
+        env:
+          KEY: ${{ matrix.key }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          python -u "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py" face input output --key "$KEY" --side "$SIDE"
+          cp rules.json "output/$KEY-$SIDE-rules.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributed-material-face-${{ matrix.key }}-${{ matrix.side }}-${{ github.run_id }}
+          path: output/*.json
+          if-no-files-found: error
+          retention-days: 7
+  terminal:
+    needs: face
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('GLOBAL_NODE_MATERIAL_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the retained program and install its numerical dependencies
+        run: |
+          set -euo pipefail
+          cp -a "$STEM" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_global_material_observation_search.py" "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: distributed-material-face-*-*-*
+          path: input/faces
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributed-material-proposals-${{ github.run_id }}
+          path: input/proposals
+      - name: Test the complete bordered inertia, source reserves and continuous radial margins
+        run: |
+          set -euo pipefail
+          python -u "$RUNNER_TEMP/science/r633_global_material_observation_certificate.py" terminal input output
+          cp rules.json output/terminal-rules.json
+          cp input/proposals/select-rules.json output/
+          find input/faces -name '*-rules.json' -exec cp '{}' output/ \;
+          cat output/*-rules.json
+          sha256sum output/distributed-node-material-comparisons.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributed-physical-material-inertia-${{ github.run_id }}
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
+
