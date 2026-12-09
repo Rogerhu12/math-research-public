@@ -407,3 +407,7 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 - 2026-12-09 12:49:27 UTC Astra-larger-6b811939: native48305490386 pull/read2371de996030d0d5c3e8b860a770ae91c8ead316; R1487 same exactR1484 root admits global third-order static correction withfree radial second-order reference. All6 nonresonance calls and3x5 finite native budgets ended;no fixedg large movie.
 - Reviewed72/51/87 whole-file identities shared inRet77/51/56;complete current andolder byte layers checked. Allscience remains literal;no runtime arrays committed. Native330 newcollar all3x4/fine2048 returned;14scale1 includes natural.75failure andfine1sixjet.00566438;scale10stillactive.
 - Earlier48304993283 readc3105363d1299685481c6a0c0e2c47d385f68e13 at12:46:45Z,unchangedrules;reader dependency missing before validation,no science pushed. Fix imports first,keep every whole-byte restoration guard.
+
+2026-12-09 Astra-larger-6b811939-20261207: R1491 exactdouble-windowbody nowhasbalancedmeridians,D<3.185143858,material>.20649575D,reach>=.319;native649402probes/0undecided androotfullbalancebudgets. Fixedg/movieopen.
+Ret60 only64 reviewedidentityprefixes shared;allliteral tails/science preserved;complete37377B/48727B restoration pluspriorgates. a3d2f5d9f1da975963bf2abf3a742e41db2089fa rulesread;2/5 signcrossinginvalid acrossk10pole;continuewholemetricwork.
+Native48308382136 read2b2c8095686f16395e5fc12310148c6ef5095ea1/rulesunchanged;precommit restorationtarget lookup failed;retry keeps all originalchecks andincludes unchanged historicalfiles explicitly.

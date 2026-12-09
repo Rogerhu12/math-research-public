@@ -68,3 +68,5 @@
 - [R1488](results/R1488-height-independent-two-mode-compatibility.md): for the SAME exact closed r and polar normalization, a(H),b(H) scale exactly H^-2 and c is height independent; global second-order correction exists at every H>0, with new geometry unpaid.
 
 | [R1487](results/R1487-global-third-order-static-deformation-with-a-free-radial-reference.md) | 同一严格母面允许二阶改变径向参考度量时，三阶全极相容与全局修正成立；原6个高模区间预算全返，固定g强幅仍未付。 |
+
+- [R1491](results/R1491-a-thick-two-window-sphere-with-exact-mirror-balance.md): one exact closed two-window receiver has a true equal-meridian root,continuousD<3.185143858,material>.20649575D andreach>=.319 onthe SAME parameterbox;fullnormal-tubeproof andoriginalcompletebudgets included. Fixedg/image-changingmovie remainsopen.
