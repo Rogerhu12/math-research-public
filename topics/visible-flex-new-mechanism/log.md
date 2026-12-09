@@ -41,3 +41,5 @@
 - B 2026-12-09 10:45 UTC — Original 249 continuation 48268258817/J148179112254 accepted twelve actual steps and timed out inside a later proposal. Artifact 16271773571 (10453 bytes, SHA256 571478d50790e578aeb18cfc947c63f00a81fb68906d01addc3e650325050560) retains the last physical and material coefficients. End working Gram .21477474/.21514450. [The mixed inner-port test](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md) gives the two rigid-pose coefficients and a simultaneous central oscillator seed. The new sixth-reference physical continuation uses the saved 261st object.
 
 - 2026-12-09 10:44 UTC / root：48283477448在原工件签名重定向处401，0条新尾进入科学；已将API授权限于初请求，唯一重接此前未开始的8个尾控制，未重负段或腰证明。
+
+- B 10:49 UTC — [The 293rd actual physical sphere and its selected full reference](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md). Run 48284280493 accepted 32 new steps after the timed-out parent's twelve saved advances. The selected reference has a complete directed tube. Fixed-target continuation now starts at the accepted last coefficients.

@@ -149,3 +149,5 @@
 - [可动末形环面的整时管与任末放大真双宏](results/R940-a-continuous-physical-scale-restores-the-entire-rolling-tube-on-the-endpoint-moving-torus-and-keeps-both-marked-motions.md)。原物四层全域正管、统一真放大及完全显式保守选择；末两签和去标量在两者均有严格下界。
 
 - [双中央角核、完整平内座的混合倾斜和平移](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md)，含三参数谱调整、四参数无理行程与偏心容量界。
+
+- [261与293实际整球、所选第六参考的独立材网与全回转证](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)
