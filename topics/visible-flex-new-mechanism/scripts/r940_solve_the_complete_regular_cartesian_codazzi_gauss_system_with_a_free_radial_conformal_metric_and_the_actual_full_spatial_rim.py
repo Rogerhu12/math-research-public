@@ -39,11 +39,11 @@ def radials(z,orders):
         arr.append([a(z),a.deriv()(z),4*(a.deriv()(z)+z*a.deriv(2)(z))])
     return np.asarray(arr).transpose(2,1,0)
 class Model:
-    def __init__(self,B,h,scale,clk,K,C,n,m,sp=19,order=11):
+    def __init__(self,B,h,scale,clk,K,C,n,m,sp=19,order=11,include_pole=False):
         dense,rr,U,kk=metric(B,h,scale,clk,K,2201)
-        t=np.linspace(.003,1,n);ang=np.arange(m)*2*np.pi/m
+        t=np.linspace(0 if include_pole else .003,1,n);ang=np.arange(m)*2*np.pi/m
         self.t=t;self.r=PchipInterpolator(dense,rr)(t);self.U=PchipInterpolator(dense,U)(t)
-        S=PchipInterpolator(dense,np.log(U));lp=S.derivative()(t)
+        S=PchipInterpolator(dense,np.log(U));lp=S.derivative()(t);lp[0]=0 if include_pole else lp[0]
         self.X=(t[:,None]*np.cos(ang)).ravel();self.Y=(t[:,None]*np.sin(ang)).ravel();z=self.X**2+self.Y**2
         self.oldK=np.repeat(PchipInterpolator(dense,kk)(t),m);self.iU2=1/np.repeat(self.U**2,m)
         self.lx=(lp[:,None]*np.cos(ang)).ravel();self.ly=(lp[:,None]*np.sin(ang)).ravel()
