@@ -1,0 +1,28 @@
+{
+  "restored_state": "restored-frozen-compact/actual-final-radial-minimax.npz",
+  "restored_state_sha256": "81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99",
+  "expected_order": [
+    16,
+    256
+  ],
+  "expected_beta": 0.0838538890451812,
+  "artifact_id": 16344846059,
+  "artifact_zip_sha256": "fc8030e5b27b2e717f1ff788b2eeb207336e170b818290e5b92dcf28312f1692",
+  "control_trust_boxes": [
+    0.1,
+    0.05,
+    0.025,
+    0.0125,
+    0.00625,
+    0.003125
+  ],
+  "amplitude_per_control_trust": 0.2,
+  "maximum_pole_amplitude": 1,
+  "shape_steps": 8,
+  "construction_tolerance": 1e-9,
+  "baseline_corrector_steps": 4,
+  "corrector_steps": 20,
+  "maximum_physical_gauss_defect": 0.003,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "scope": "joint pole-amplitude and six-parameter construction from the actual fifth control field; same complete finite acceptance gates, not an isometric time family"
+}
