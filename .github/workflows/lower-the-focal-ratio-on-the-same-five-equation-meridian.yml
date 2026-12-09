@@ -1,0 +1,36 @@
+name: Reduce the full focal ratio on the same five-equation physical meridian
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/lower-the-focal-ratio-on-the-same-five-equation-meridian-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  actual_positive_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_whole_positive_darboux_disk_with_higher_boundary_modes_and_shoot_its_actual_material_reflection_trace.py
+            /topics/visible-flex-new-mechanism/scripts/r940_lower_the_complete_focal_ratio_while_retaining_all_five_reflection_equations_on_the_same_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_complete_reflected_disk_through_its_fifth_order_load_with_free_turning_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_shoot_the_complete_fifth_order_positive_disk_and_mixed_annulus_on_the_certified_airy_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_focus_the_actual_second_angular_mode_of_isometric_positive_disks_and_develop_their_full_nonlinear_rims.py
+            /topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
+            /topics/visible-flex-new-mechanism/computations/lower-the-focal-ratio-on-the-same-five-equation-meridian-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy numba
+          OPENBLAS_NUM_THREADS=1 python 'topics/visible-flex-new-mechanism/scripts/r940_lower_the_complete_focal_ratio_while_retaining_all_five_reflection_equations_on_the_same_meridian.py' 'topics/visible-flex-new-mechanism/computations/lower-the-focal-ratio-on-the-same-five-equation-meridian-20261209/request.json' positive-cap-fields
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-focal-ratio-and-all-five-whole-reflection-conditions
+          path: positive-cap-fields/
