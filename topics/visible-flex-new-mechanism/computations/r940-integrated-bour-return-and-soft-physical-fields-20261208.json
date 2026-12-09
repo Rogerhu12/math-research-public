@@ -1,5 +1,5 @@
 {
- "entry": "moving_quadratic_world_recovery.py",
+ "entry": "initial_diameter_conformal_release.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -701,16 +701,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_repair_the_independent_focal_violation_of_the_period_corrected_area_normalized_torus_with_real_both_signs_and_new_time_space_contacts.py",
    "acb54f36ba453f9cf81e8aed09853e846b1e6804"
   ],
-  "moving_quadratic_world_recovery.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_flatten_localized_true_contact_feet_on_the_returned_torus_with_moving_quadratic_world_patches_before_normalizing_the_area.py",
-   "f1654e32c6887eb17a26a1624a49e427b367ec26"
+  "initial_diameter_conformal_release.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_conformal_world_parameter_of_the_two_period_torus_and_measure_its_diameter_per_square_root_of_area_together_with_all_contacts.py",
+   "b9edd0eb64457bf498d03445f6ba436737aca293"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "New local world shapes at both principal-curvature and remote rolling-ball feet on the physically period-returned torus",
+ "subject": "Release the true initial area and diameter together under changing ambient conformal maps, and reprice all tube and metric tests",
  "additional_previous": [
   [
    16179384245,
