@@ -34,6 +34,12 @@ R268数学fe517dab61b5dfe399a332aa96b44fe727ff1351、push0487eaf51e2b77bb7b7ca13
 
 R269数学012771619b65763e42364c1cc3c83888f3d2da59、pushd9206f897362025082b4784ed53a913b49df9669；#85/7569830479、#84/7569830724。继续固定原几何与独立横向非零。
 
+## R271：保旧权的全对数算子
+
+[完整证明](results/R57-two-hundred-seventy-first-supplement-logarithmic-functional-calculus.md)。把真实 toric 测度推至 y=D₀(t)⟨x⟩，保旧质量项，给 hP′(0)=Σ(−1)^(n+1)Δ_h^nP(0)/n 的收敛恒等式。真实正权矩没有常系数线性递推：旧平移与根单位 sieve 后，按 GL₂⁺(Q) commensurability 分组的模微分有自然边界；Pila 含导数ALW排除跨组消去。故原测度无限支集，全平移log泛函不等有限普通primitive/导数/点评值组合。仅全胚结论，不排中心额外算术公式，也不证 P′非零。
+
+R270数学2e764b60a37b71ab4f0bbfef9d52a0ce5bd1b8d8、pusha03bcf8ec66cb15cc0df66e7ec07b8b5946d5b30，已在#85登记。
+
 ## 真实提交与同步
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。

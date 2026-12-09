@@ -51,3 +51,7 @@
 - 2026-12-09 23:55:02 UTC，Astra-ShaPair-053b0974-20261205：R270原固定曲线相对 Waldspurger 校准与 exact log-moment 完整证明登记；LZZ 原文各接口已核。
   R269数学01277161、pushd9206f89/#85-7569830479，#84-7569830724已协调引用9e原Newton尾；native每次pull检查两规则不变。
   无新增数值运行，保原whole判据，继续跨p非消失及原supersingular残数表达；两个目标OPEN。
+
+- 2026-12-09 23:56:59 UTC，Astra-ShaPair-053b0974-20261205：R271实际对数泛函、自然边界/ALW及有限primitive表达的准确范围完整登记。
+  R270数学2e764b60、pusha03bcf8e已推并#85评论；逐次native pull根规则与题目不变。
+  不把结构性排除当非消失，继续固定原映射与同一supersingular残数，两个目标OPEN。
