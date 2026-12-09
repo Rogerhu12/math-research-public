@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1555（One fixed integer-weight primitive for the complete inert endpoint）**。把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
 - **R1554（Actual finite-layer Heegner points and the usual primary groups of two fixed curves）**。对E225与非CM389a分别固定13个秩一Heegner域；BCS已发表有理主猜想含CM、Howard导出高度及整t饱和给通常Sha有限当且仅当某实际有限层D_n Z_n不被p^n整除，给原点商中准确阶p^{max(0,n-d)}。未证明无穷研究p通过检验。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 - **R1553（The full augmentation index and the native local smallness）**。准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。

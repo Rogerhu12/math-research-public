@@ -219,3 +219,7 @@
 2026-12-09 19:20:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Common supersingular reductions and the full span of fixed Heegner windows。一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:27:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Saturation of one cyclic Heegner orbit and simultaneous prime exchange。原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:27:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555。把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 19:27:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

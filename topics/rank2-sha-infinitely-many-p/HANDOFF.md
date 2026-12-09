@@ -33,3 +33,9 @@
 原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:27:40 UTC，Actions run 48386106834 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7e70b4561d6b1a9a04b8a55868876eeabedbad35**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1555：One fixed integer-weight primitive for the complete inert endpoint
+
+把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 19:27:43 UTC，Actions run 48386106834 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **54397cc3a6c61531f5b9e072cf4d43be96bcde5c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
