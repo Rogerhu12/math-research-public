@@ -10,3 +10,9 @@ $$
 -\int\frac{|b-\alpha a-\gamma Ja|^2}{2\gamma}\,du\,ds .
 $$
 The first two terms involve only the saved rim polygon and exact trigonometric coefficients. The integral on the flat centre sector is $\tfrac14\int|W'-JW|^2du$, where $W$ is the boundary polygon of that sector. The rest of the disk uses the actual Hermite–Fourier surface derivatives and the bilinear stream derivatives on each subrectangle. A broad terminal enclosure still contributes its entire upper bound. The four parts add the exterior boundary and the centre exactly once. Any positive resulting lower bound on relative error is specific to this physical cap with these boundary labels. Physical changes to its interior are being solved separately.
+
+### First complete stream pair
+
+The solved stream fields gave sampled dual value $3.154045696$, with sampled anti-conformal energy $0.012648512$. The first full directed enclosure used 25,679,636 rectangle tests. Its lower energy was $3.12181427196$ and gives no positive lower bound on relative distortion. The subsequent enclosure reuses the exact saved stream coefficients. It bounds the correlated degree-ten Gram polynomials, encloses the cancellation of the two stream derivatives at each cell corner, and limits work per individual physical rectangle. Every original rectangle now exports an integral enclosure suitable for further refinement.
+
+Run 48325453324. Stream job 148379177815, artifact 16294952188 (880,165 bytes, SHA-256 `0c4e09d1b2e90444699aadadf401272a8260a9f134be0e9fad06ec9829cbe9a6`). The original complete lower-bound receipt is artifact 16297352306, SHA-256 `f5b344d565f6c301f04b77ac997de37ce30ae136ed08fbb372e971e4477bb0c5`.
