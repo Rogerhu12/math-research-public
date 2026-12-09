@@ -188,3 +188,54 @@ $$
 As the unit residue of $r\bmod q$ varies, this takes all three values. For at most one of them can $\pi/\bar\pi=-\eta\bmod p$, since $q\ne p$ and $\mu_3$ injects. Choose any other value at each such $q$. These conditions have pairwise coprime moduli away from $3p$, so CRT and Dirichlet give the asserted $r$. Then every possible triple-contact disagreement is eliminated already modulo $p$. The pole depth $p^a$ excludes every possible coefficient prime different from $p$ by the genuine Tate valuation condition. All parameters are nonintegral and hence non-CM, without a claimed global exceptional example.
 
 For a version using just the cubic readout, one may make the same choices using $(pJ^h/\mathfrak q)_3\ne1$ when $p=2,5\bmod9$; the variation exponent $-p^ah$ is then prime to three. When $p=8\bmod9$, the cubic-only criterion instead needs $p$ noncubic at each selected split contact. There are arbitrarily many such primes of arbitrary size, even after requiring $(-q/p)=-1$: $M(\sqrt[3]p)$ has group $S_3$, with unique quadratic subfield $M$, and is disjoint from $\mathbf Q(\sqrt{p^*})$, $p^*=(-1)^{(p-1)/2}p$. Specify a three-cycle on the first extension and the sign $-(-1/p)$ on the second. Chebotarev realizes both. For every fixed $m$ the finitely many $q=2\bmod3$ restrictions on $p$ in the single-pole construction can also be met by infinitely many $p$: the quadratic fields $\mathbf Q(\sqrt{-q})$ for distinct such $q\ge5$ and $M$ have independent squareclasses, so choose splitting in the former fields and inertness in $M$. The independent requirement $(-7/p)=-1$ from the dyadic unit test can be included since $7=1\bmod3$. These constructions verify the exact exclusion for the parameters given. They do not show that every wild-three original curve meets the residue criteria, or that earlier height windows fail on all these constructed curves.
+
+
+## The same cubic test at split coefficient primes and a first-layer pole certificate
+
+Let $p>37$ be any genuine nonsplit-normalizer prime, with any quadratic quotient $K$, for any non-CM $E/\mathbf Q$ of invariant $J=m/n$. There is no wild-three assumption in the following local test. Write $\chi=\chi_M(p)=(-3/p)$, $h=(p-\chi)/3$, and
+$$
+                             C_{p,J}=[pJ^{-\chi h}]
+                   \in\mathbf Q^\times/\mathbf Q^{\times3}.         \tag{18}
+$$
+Let $q\ge5$ be a positive numerator contact with $3\mid v_qJ$. For $q=1\bmod3$ use the same primary $\pi$, symbol $\eta=(J/\mathfrak q)_3$, and integer $A_q(J)=\eta\pi+\bar\eta\bar\pi$ as in (17). If the true signs disagree, then $q\ne p$ and
+$$
+\begin{array}{c|c}
+ q\bmod3 & \text{necessary conditions for }\chi_K(q)\ne\chi_M(q)\\ \hline
+ 1 & (-q/p)=\chi,\quad (C_{p,J}/\mathfrak q)_3=1,\quad
+                   p^a\mid A_q(J)\text{ at each attained exponent }a\\
+ 2 & (-q/p)=-1 .
+\end{array}                                                         \tag{19}
+$$
+Again $A_q(J)$ is a nonzero integer independent of $p,K$. According as $p\equiv\pm1,\pm2,\pm4\bmod9$, the single cubeclass tested at every ordinary contact is respectively $p$, $pJ$, $pJ^2$. When $q=p$ and $v_pJ>0$ the special fibre with invariant zero must be supersingular, so $p=2\bmod3$ and the true signs already agree.
+
+The good quadratic twist, its $j=0$ reduction and its exact ordinary trace $\pm A_q(J)$ are independent of the splitting of $p$ in $M$. The $q=2\bmod3$ argument uses the *original* nonsplit Cartan and retains exactly the same necessary condition. For $q=1\bmod3$ in disagreement, exterior trace zero on $E[p^a]$ gives $p^a\mid A_q(J)$. Equivalently $\pi/\bar\pi=-\eta\bmod p\mathcal O_M$, since $\eta^3=1$. If $p$ is inert in $M$, the preceding proof gives (19). If $p$ splits in $M$, the two eigenvalues of the good Frobenius are nonzero elements $b,-b$ of $\mathbf F_p$ when its trace vanishes there; thus $-q=b^2$ and $(-q/p)=+1$.
+
+In this second case choose $\mathfrak p\mid p$ in $M$. Its generator $\varpi=1\bmod3\mathcal O_M$ and the conjugate generator of the other place satisfy $\varpi\bar\varpi=p$, with no residual unit factor. Raising $\pi/\bar\pi=-\eta\bmod\mathfrak p$ to the even exponent $h=(p-1)/3$ and using the definition of cubic symbols gives
+$$
+  \eta^h=(\pi/\mathfrak p)_3 /(\bar\pi/\mathfrak p)_3
+         =(\pi/\mathfrak p)_3(\pi/\bar{\mathfrak p})_3
+         =(\varpi/\mathfrak q)_3(\bar\varpi/\mathfrak q)_3
+         =(p/\mathfrak q)_3 .
+$$
+For the second equality, conjugation takes $(\pi/\bar{\mathfrak p})_3$ to $(\bar\pi/\mathfrak p)_3$ and acts by inversion on $\mu_3$. Both applications of cubic reciprocity use primary elements of different norms $q,p$; neither involves the supplementary law for a unit. This proves (18) and (19) at every ordinary contact.
+
+**On the original signed-numerator branch.** Suppose $3\nmid mn$, and $b=v_2J$ equals zero or is positive and prime to three, as in [R2053](R2053-a-signed-numerator-product-for-every-original-cartan-field.md). Take $B,T$ from (1) and set $\epsilon=\chi_M(m)$. The previously proved sign identity, together with its full-level Tate input, says
+$$
+                    B\equiv \epsilon\,(\chi_K\chi_M)(T)\bmod P_K.
+$$
+If $d-(\epsilon B/d)\not\equiv0\bmod p^a$ for any divisor $d\mid B$, at least one $q\mid T$ must pass (19) for this same coefficient. This is a finite test on the actual $J,p^a$ for any number and sizes of numerator contacts. For $p=1\bmod3$ the signed original numerator is a cube. If $n=t^p$ is its actual denominator, (18) then becomes $[pt^h]$: $J=m/t^p$ and $p=1\bmod3$. Only the original pole-depth divisibility is used to take this integer $p$th root. No cube condition on the denominator is needed.
+
+An integer retaining all ordinary trace tests at once is useful when the coefficient is not specified in advance. Put
+$$
+ g=\gcd_{d\mid B}|d-\epsilon B/d|,\qquad
+ V=\operatorname{lcm}\!\left(g,\ \{\,|A_q(J)|:q\mid T,\ q=1\bmod3\,\}\right).
+$$
+When $g=0$ use $\operatorname{lcm}(0,x)=0$. Take the product of the indicated actual $p^a$ at primes $p$ for which $(-q/p)=+1$ at every $q\mid T$ with $q=2\bmod3,\ q\ne p$. This product divides $V$. Indeed if a given level fails the baseline, a genuine disagreement is required; it cannot be at $p$ or at a supersingular contact and its ordinary $A_q(J)$ is divisible by the full $p^a$. If the baseline is correct all its divisor congruences hold, so $p^a\mid g$. Distinct primes may have different actual quotient fields or different witnesses. If all members of $T$ are split in $M$, the product tested here comprises all attained levels, without a size restriction on $T$.
+
+**One nonintegral pole with arbitrary ordinary numerator contacts.** Fix any $p>37$ with $p=1\bmod3$, any $a\ge1$, and any signed integer cube $m=c^3$ prime to $6p$. Suppose $(-q/p)=+1$ for each $q=2\bmod3$ of triple-odd valuation in $m$. All $q=1\bmod3$ in $m$ are unrestricted. There are infinitely many primes $r$ such that every non-CM curve of invariant
+$$
+                              J=m/r^{\,p^a}
+$$
+is surjective at every coefficient prime $>37$. Its complete set of true poles satisfies the individual unsigned depth and residue tests even for the level $p^a$.
+
+In fact first choose $r\equiv-\epsilon\bmod p^a$, with $\epsilon=\chi_M(m)$. At each $q=1\bmod3$ in $T$ the local cubic symbol of $J$ is $(r/\mathfrak q)_3^{-p^a}$ because $m$ is a cube. Its three values are all available as $r$ varies over nonzero residues modulo $q$. At most one of them gives $\pi/\bar\pi=-\eta\bmod p\mathcal O_M$: the three roots of unity are already distinct modulo either prime over $p$. Choose any other residue at every such $q$. These moduli are pairwise coprime and different from $p$, so the Chinese remainder theorem and Dirichlet's theorem give infinitely many $r\nmid6m$. The unsigned tests at the only pole hold, and its depth rules out all coefficients other than $p$. A hypothetical actual $p$ must disagree at some numerator contact because $r\equiv-\epsilon\bmod p$. The supersingular contacts fail their quadratic test and all ordinary contacts fail their exact trace test. This proves the claimed full surjectivity. Neither ordinarity at a fixed bounded place nor a nonintegral reference curve is assumed. If the cube-only test is desired in place of the exact trace, one may choose its label nontrivial at every ordinary contact whenever $p=4,7\bmod9$; if $p=1\bmod9$, that weaker test is simply the symbol of $p$, while the exact trace remains adjustable. The conditions may in particular be applied with nonempty and arbitrarily large $T$, outside the support-free implication of R2053.
