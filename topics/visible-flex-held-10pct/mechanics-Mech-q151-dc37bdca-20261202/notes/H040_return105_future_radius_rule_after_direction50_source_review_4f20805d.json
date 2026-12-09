@@ -1,0 +1,130 @@
+{
+  "schema": "q151-H040-return105-future-radius-source-review-v1",
+  "status": "prepared; static source review only; no local Python compilation or physical execution",
+  "original_proposal_producer": [
+    "scripts/contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+    "bc996027687b5737a867a1059a10b4f8f6dafce0dd4f6bd92dca2e5d53dd030d"
+  ],
+  "original_material_reader": [
+    "scripts/read_H040_return105_recent_total_gradients_after_the_unique_direction_record_fix_4f20805d.py",
+    "05106875f342a64fa8677d6c88cc00e9b7fb8950a6c6f6329ee25cc3e855d785"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_allow_measured_radius_expansion_after_direction50_policy_4f20805d.json",
+    "b3aa5aef40dbe23330b4789b4f59c8e862e353bc460c7a56fb841b6b8fd4ee8d"
+  ],
+  "actual_predecessor": {
+    "accepted_steps": 50,
+    "pending_direction": 50,
+    "saved_material_tiles": 1036,
+    "received": [
+      "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "85e73e9d598e8922236570d45785718f858bc58debf632150fc725dea69c2593"
+    ],
+    "previous_readback": [
+      "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/H040_return105_actual_total_gradient_producer_and_records.json",
+      "8a395b781994c9b46f708fd65f4cfee3b26e7d869593acf783374d24432a6b00"
+    ],
+    "archive": {
+      "archive_bytes": 6394756,
+      "archive_id": 16277235115,
+      "archive_name": "q151-extension-48245721990-1-H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
+      "archive_sha256": "e3a5ec13767cd9cd1e960f3a968da4d3b3e006a2409bd318f9865077d15137ca",
+      "job_id": 148103640472,
+      "run_id": 48245721990,
+      "source_commit": "567e2fa61cf425d612398d217c4d81fa08ce783b"
+    }
+  },
+  "measured_reason": {
+    "commit": "08e45ca438296fca01197e9a41bd03348090b57c",
+    "path": "results/runs/48304325804/extension-1-read-H040-return105-completed-total-direction-scale-records/output/H040_return105_completed_total_direction_scale_observation.json",
+    "bytes": 7190,
+    "sha256": "1b0b90da925dab490b40de4225e2257fcf6fbcaf26d4aca3da5cd374c8421ead"
+  },
+  "change": "Only TOTAL directions generated at i >= 51 use the original signed quality_radius with the actual TOTAL mode. Its existing thresholds and short-step behavior are unchanged. Direction i50 and all earlier directions retain the protected TOTAL rule.",
+  "proposal_identity": "The existing proposal epoch remains the actual old bc996 /88a6 model identity because the direction algorithm and model inputs are unchanged. The actual new producer has a separate radius-policy epoch, real entry/job/origin, and an immutable per-direction policy source.",
+  "unchanged": [
+    "all fifty accepted states and true gradients",
+    "current direction i50 and its 1036 material tiles",
+    "current radius until the original i50 decision updates it",
+    "all original saved directions and models",
+    "L-BFGS scalar gamma, pairs and two-loop algorithm",
+    "original paired/source integration, Armijo, stationarity 2e-5 and adjacent 2-percent limits",
+    "original fallback directions and their quality-radius paths"
+  ],
+  "source_adaptations": [
+    {
+      "name": "settings proposal epoch",
+      "count": 1
+    },
+    {
+      "name": "restore retained files",
+      "count": 1
+    },
+    {
+      "name": "search construction",
+      "count": 1
+    },
+    {
+      "name": "pure radius call",
+      "count": 1
+    }
+  ],
+  "runtime_guards": [
+    "Each source replacement is a complete unique original source string and is reverse-checked.",
+    "The actual new entry is verified by the original settings and actual-job contract; the proposal epoch alone preserves the signed old model owner.",
+    "The first radius-policy ancestor is the signed actual 50-step readback; later ancestors must show this real radius-policy producer and verified policy epoch.",
+    "Every inherited radius-policy member remains byte-identical and is checked again after the original restoration.",
+    "Only an uncommitted pending TOTAL direction with no trial or decision may lack its policy sidecar; a restored choose may complete that record. Accepted or evaluated new TOTAL directions cannot lack the source."
+  ],
+  "restoration_source": {
+    "path": "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "bytes": 14586,
+    "sha256": "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132",
+    "function": "later_files",
+    "actual_rule": "Original signed whole ZIP restores HISTORY/* .npz and .json and material_fields/* .npz/.json plus accepted_material_field.npz. New per-direction JSON is within that original rule."
+  },
+  "new_members": [
+    "return105_direction_history/<i>=51/total_radius_policy_direction.json"
+  ],
+  "pure_audit": "Original 051 scientific and TOTAL-model checks execute unchanged except its sole protected-radius call dispatches using the actual direction's signed policy sidecar. Old i<=50 uses original protected_radius; new i>=51 TOTAL uses original be5 quality_radius. New per-direction sources, restoration and inherited bytes are additionally verified. Actual outer identity is new; no new integrations or bitwise replay claim.",
+  "files": [
+    {
+      "path": "parameters/contact_H040_return105_allow_measured_radius_expansion_after_direction50_policy_4f20805d.json",
+      "bytes": 2988,
+      "sha256": "b3aa5aef40dbe23330b4789b4f59c8e862e353bc460c7a56fb841b6b8fd4ee8d",
+      "git_blob": "e733e2649b5af08c8d33c2dc6365ac351189d1fb"
+    },
+    {
+      "path": "scripts/contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
+      "bytes": 11145,
+      "sha256": "cbd2ed6225da7288c5c901f0e2af47e73ccbcfbf4c3de4e95da53005503cec33",
+      "git_blob": "994103c0ed7396df9f6a07701136c3257b724f88"
+    },
+    {
+      "path": "scripts/read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
+      "bytes": 8244,
+      "sha256": "69a1e5bfda7ee448febe018e28608b76d38e6dca92092a2fb77449af6e45add0",
+      "git_blob": "90a4b68d200595d33690cc6fd77467d7696cd5c2"
+    },
+    {
+      "path": "parameters/contact_H040_return105_50_steps_1036_tiles_and_future_radius_expansion_4f20805d.json",
+      "bytes": 3244,
+      "sha256": "9a8c3b8770ee05a4e2ac90c10ab9678842a6f8526e86cbb0816bae6ce02c2f7d",
+      "git_blob": "069050f8493e50d6d99b1d673796dccda46a1a95"
+    },
+    {
+      "path": "parameters/contact_H040_return105_50_steps_1036_tiles_and_future_radius_expansion_4f20805d_job.json",
+      "bytes": 591,
+      "sha256": "d8ce0399cc7312e206f93e347617eb02058a9b198f442cc1a189eb6d0289ad3c",
+      "git_blob": "30bf8807a7070eb7e021bc7904c4a2c8e94e8128"
+    },
+    {
+      "path": "parameters/read_H040_return105_after_50_steps_and_future_radius_expansion_4f20805d_template.json",
+      "bytes": 2191,
+      "sha256": "2080932e916735b4406493cfa8298c73d1e8580e77d486dbaf436ba8fe8f50e0",
+      "git_blob": "fdf0a20a03198b44aa30aa978590aa042d85cb0c"
+    }
+  ],
+  "prepublication_correction": "The radius-threshold source was copied from the actual original quality epoch; an initially truncated administrative SHA was corrected before publication."
+}

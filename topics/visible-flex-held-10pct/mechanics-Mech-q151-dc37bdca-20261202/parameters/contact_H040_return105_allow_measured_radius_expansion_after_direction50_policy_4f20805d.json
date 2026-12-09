@@ -1,0 +1,57 @@
+{
+  "schema": "q151-H040-return105-total-radius-policy-v1",
+  "first_new_direction": 51,
+  "protected_through_direction": 50,
+  "actual_total_direction_mode": "recent positive total-gradient L-BFGS with scalar inverse seed",
+  "proposal_worker": [
+    "scripts/contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+    "bc996027687b5737a867a1059a10b4f8f6dafce0dd4f6bd92dca2e5d53dd030d"
+  ],
+  "proposal_helper": [
+    "scripts/propose_H040_return105_recent_total_gradients_at_the_unique_new_direction_record_4f20805d.py",
+    "88a6b6a4e537571ab54e554624e44a16044026318cb616839beaf6ce8289cfab"
+  ],
+  "proposal_policy": [
+    "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+    "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5"
+  ],
+  "radius_implementation": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "radius_thresholds": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "new_total_radius_function": "quality_radius with the actual TOTAL mode; no additional protected-mode wrapper",
+  "old_total_radius_function": "original proposal helper protected_radius",
+  "anchor_received": [
+    "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "85e73e9d598e8922236570d45785718f858bc58debf632150fc725dea69c2593"
+  ],
+  "anchor_readback": [
+    "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/H040_return105_actual_total_gradient_producer_and_records.json",
+    "8a395b781994c9b46f708fd65f4cfee3b26e7d869593acf783374d24432a6b00"
+  ],
+  "anchor_archive": {
+    "archive_bytes": 6394756,
+    "archive_id": 16277235115,
+    "archive_name": "q151-extension-48245721990-1-H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
+    "archive_sha256": "e3a5ec13767cd9cd1e960f3a968da4d3b3e006a2409bd318f9865077d15137ca",
+    "job_id": 148103640472,
+    "run_id": 48245721990,
+    "source_commit": "567e2fa61cf425d612398d217c4d81fa08ce783b"
+  },
+  "measured_policy_evidence": {
+    "commit": "08e45ca438296fca01197e9a41bd03348090b57c",
+    "path": "results/runs/48304325804/extension-1-read-H040-return105-completed-total-direction-scale-records/output/H040_return105_completed_total_direction_scale_observation.json",
+    "bytes": 7190,
+    "sha256": "1b0b90da925dab490b40de4225e2257fcf6fbcaf26d4aca3da5cd374c8421ead"
+  },
+  "proposal_algorithm_changed": false,
+  "existing_direction_changed": false,
+  "current_radius_changed": false,
+  "source_integrations_for_policy": 0,
+  "scientific_acceptance_changed": false,
+  "new_total_protected_radius_mode": false
+}

@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-50-steps-1036-tiles-and-future-model-quality-radii",
+  "script": "contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_50_steps_1036_tiles_and_future_radius_expansion_4f20805d.json",
+    "--plan-sha256",
+    "9a8c3b8770ee05a4e2ac90c10ab9678842a6f8526e86cbb0816bae6ce02c2f7d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

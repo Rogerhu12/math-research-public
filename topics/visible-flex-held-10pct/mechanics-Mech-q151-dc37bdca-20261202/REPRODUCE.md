@@ -43,3 +43,11 @@ H6逐阶段保存：两归档矩阵→真实4197子场作用→freshM20→已存
 ## 560：657真实原档交付
 
 master唯一job receive-H080-sync657-original-558-successful-reader-JSON。参数55c63bd1…绑定原run48306190196/job148311181508/source2d51e9d9…、ZIP185361 B/5ca4868f…及原10789733…读取器的完整plan/job。233fdd87…薄入口仅改6d95206a.run的ZIP/合计预算两个完整唯一边界；逆替换等于原函数，原collect、download、write_exact保持。两Step6只新增该CASE以跳过无关数值恢复；各旧完整源码三签在[560记录](notes/batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json)。输出original_558_reader内保留原文件名和正文，实际总JSON bytes由交付回执给出，预算上限不作为实际大小。
+
+## 561：保存点的两个物理续算
+
+master含H040-return105-50-steps-1036-tiles-and-future-model-quality-radii及H060-free80-F51-move-the-545-field-in-all-4221-allowed-coordinates。各自完整job/plan和源码三签列[561记录](notes/batch561_future_H040_radius_updates_and_full_H060_physical_motion_4f20805d.json)，原270分钟存档时限保持；时间到保存工作，不作为工程完成。
+
+H040新policy b3aa5aef…直接引用原c2a3ee0e…完整64字符政策SHA；计划9a8c3b87…的received/archive/root/previous与原d1439abd…完全同。只在原函数的唯一接点恢复未来TOTAL半径更新，逆替换核原源码；旧i50仍受旧规则。新逐方向JSON在原HISTORY恢复范围内，未提交方向只有尚无trial/decision时可补policy，已作决策不能缺源。未来pure模板2080932e…尚无运行/档号，须实际获得后填。
+
+H060计划d445e133…完整旧场与科学source项同原61cf9faa…；新坐标从原完整物理basis建立，实际A/Q/H0及原108列分开记身份。自然H0先按33个128行块保存并与旧登记比较；之后的行预算不挡自然矩阵计算。旧高列未逐值取回时，正权/极向谐波及冻结几何杠杆给保守有限精度估计，不把F27角向观测冒称旧M28权重。无法支持旧尺度时保留unsupported并继续真场，原验收不替为新Q尺度。344f7d9c…pure核每点六积分、真实恢复/配对功及原门，未来模板6117292f…运行字段留空。数组仅存Actions并登记哈希。

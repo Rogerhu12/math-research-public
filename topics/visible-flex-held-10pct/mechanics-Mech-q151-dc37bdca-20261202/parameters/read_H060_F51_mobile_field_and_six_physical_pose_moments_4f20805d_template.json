@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_mobile_field_and_six_physical_pose_moments_4f20805d.py",
+    "344f7d9c21e324729607599b1baf838dbb3e582b5cf3bf6d8da944dff5dedd48"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+    "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+  ],
+  "physical_plan": [
+    "parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
+    "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b"
+  ],
+  "physical_job": [
+    "parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d_job.json",
+    "cc92c0439c9ea42be5c6df440623634fa851e6167ee7c8fc34f26523ce3d6f59"
+  ],
+  "reader_case": null,
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}
