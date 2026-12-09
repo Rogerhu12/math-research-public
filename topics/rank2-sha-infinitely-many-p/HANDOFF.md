@@ -21,3 +21,9 @@
 原level24300形式的Fricke对称与真实两槽测度给中心2k阶差分。固定C(h)=4M^h J_4h,2h−J_5h,h准确等于3M^2h I_3h模p^{4e}；其二阶极限非零等价通常Sha有限。剥(5h)!后的生成函数具有原理想索引的无穷真单极，保阶乘p损。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
 
 实际同步：2026-12-09 19:20:23 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7c31c8648441abc26c00e2bf4cee2a7eec2f9948**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：Common supersingular reductions and the full span of fixed Heegner windows
+
+一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:20:25 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5aeadd58ca0100464ee2373571379a1feaaeb71**；相对前次已读提交，根 README 与本课题 README diff 均为空。

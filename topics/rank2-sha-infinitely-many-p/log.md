@@ -215,3 +215,5 @@
 2026-12-09 19:20:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Integral two-index critical values with actual linear-size full-rank minors。以原有限轨道双微分给J_ab∈Z[1/30]，全原CM权复插值证明O(d)索引矩阵真满秩；固定2×2子式在每个足够大权非零并给原7主项。任阶有理整数外推从非中央绝对收敛值返回原二阶读数，保全部period、Euler及tame条件。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:20:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Two critical coefficients of one original CM period polynomial。原level24300形式的Fricke对称与真实两槽测度给中心2k阶差分。固定C(h)=4M^h J_4h,2h−J_5h,h准确等于3M^2h I_3h模p^{4e}；其二阶极限非零等价通常Sha有限。剥(5h)!后的生成函数具有原理想索引的无穷真单极，保阶乘p损。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:20:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Common supersingular reductions and the full span of fixed Heegner windows。一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。完整源稿已逐字收录正式证明。
