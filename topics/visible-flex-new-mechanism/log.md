@@ -282,3 +282,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 48351392924/J148472627959/art16307397883 retains true residual(.7607085274,−.2342780898) and no accepted true correction. Independent ν/κ slightly exceed working limits, explicitly retained. The larger complete class R≤1.47,H≤2.7,κ≤2.49 gives reach≥.4,D<3.992 by the full radial-height cross-distance proof. Thirteen controls start from the actual nine terminal coefficients plus zeros; working H2.699/κ2.485 has real room. [Full result and exact receipt](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md).
 
 2026-12-09 16:55 UTC：同一B闭环已付真实嵌入截面整g与独立全时物场价格，九次正材剪1.163057→.691963；固定其实际单位与共同面积继续改真实世界。[结果](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+2026-12-09 16:56 UTC · Astra B：证明实际极盘组成独立平分量时的完整真内迹，双谐物理荷已入源b68cd252，独立148父split实核62afb337。

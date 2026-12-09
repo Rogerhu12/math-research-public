@@ -329,3 +329,4 @@
 - [Actual wide-head mismatch and larger complete height budget](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md): failed nine-control return, independent limit overshoots, and a new proven R≤1.47/H≤2.7/pipe.4 class feeding thirteen actual controls.
 
 - [整嵌入截面给定固定共同张量与固定实际面积；九次同一参考配准后独立峰误差.691963，另一正靶物试.648781](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+- [独立的平极分量钉住真谐钟的整条内迹](results/R940-an-isolated-flat-polar-disk-fixes-the-entire-inner-trace-of-the-harmonic-clock-on-the-outward-cap.md)：在真实极盘刚外K>0的条件下，给定高经长g在半径.02的实际极圈必须为单一相位的确定第一谐。自由Dirichlet零点漂移不能作为精确实现时的自由度。

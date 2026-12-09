@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[独立的平极分量钉住真谐钟的整条内迹](results/R940-an-isolated-flat-polar-disk-fixes-the-entire-inner-trace-of-the-harmonic-clock-on-the-outward-cap.md)：在真实极盘刚外K>0的条件下，给定高经长g在半径.02的实际极圈必须为单一相位的确定第一谐。自由Dirichlet零点漂移不能作为精确实现时的自由度。
+
 [首个负曲率物理开条带严排旧弯曲物的精确半转](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)：在.997<r<.998所有旧世界修正为零，两镜法测地的同距K首系数差4ad²。已付有限g/宏仍属原物；新物须释放出生带或换肩，冻结轴对称负领也不给局部非轴核。
 
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
