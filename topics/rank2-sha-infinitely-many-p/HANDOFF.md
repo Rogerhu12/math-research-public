@@ -27,3 +27,5 @@
 两处分离λ投影构成真实D12不变G，M=−M_A/12非零、原J=0；(wc)^2=−21给三态原J=(1,−1,0)log(z7)M。完整7相位的X7精确消一个自由参考J，留3J_+−δlog(z7)M_A/12；左边未被原坏条件迫零。原13奇角的四个primitive12逐个中心乘积非零，Hecke域恰Q√3，不能删除或当有理椭圆twist。全部7/13好球有明确代表，旧格真降60维；7全8邻无λ只消完整study投影，n-even仍逐inverse角色抵消J_+。[完整证明](results/R1472-a-zero-centered-original-distribution-and-the-complete-seven-thirteen-readings.md)。
 
 实际同步：2026-12-09 02:49:02 UTC，Actions run 48216046816 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4234f33189864923cd62f3b7d5944d2e7f4cddd1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 02:49:05 UTC，Actions run 48216046816 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **05161c8443ff18e5420d78fabdca013f0e027485**；相对前次已读提交，根 README 与本课题 README diff 均为空。
