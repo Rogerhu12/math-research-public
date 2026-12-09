@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field.md)。四固定 CM 真同指标 B_p(G_d)=Z^p>1 的点阶 t=ℓ 或2ℓ 中，进一步完整排掉 ℓ≡1 mod3，故剩余大素 ℓ 必须在 Eisenstein 域惰。取 αᾱ=ℓ，P=αG、P′=ᾱG 的两个 norm-one V 值及 doubling/有理2扭平移积；任何非单位因子都令同一原 [6n]G 形式化、故 J_p 接触同一 j(A_d)。π_q² 非标量时优化 jet 迫因子总深度有界，余因子在模 p 只给±号，得到固定有限 k 值表。精确双矩恒等式恢复有限几何点表；用 p 处两相反非零 ℓ-CM 线与 rational2扭平移迫所有 G_Q 仅置换 [3]P、[3]P′，因此其和下降到固定有限 M_d(Q) 表。Tr α 与 Tr(ζα) 同时有界，矛盾 Nα=ℓ→∞。此处 ℓ 非另一个异常系数；不假 fine6 局部取向，不扫原 p。仍保留惰性 ℓ、一般 r/p 无界与全部 G1 变化输入。
+
 此前完整页面保存在[2026-12-08-open-before-two_local_digits_ordinary-de1a63f5e069.md](notes/2026-12-08-open-before-two_local_digits_ordinary-de1a63f5e069.md)；未付量词均保留。
 
 **R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md)。四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。

@@ -154,3 +154,8 @@
 结构结果，未新增原 p 排除：两条三次 cuspidal Cartan 行仍由显式 E_z、C_z 的 Frobenius 迹 Fourier 和表示；新附 X:x³=y^p−y 的实际 PGL₂ 作用、C² 商 H:Y²=T⁶+4 及 F_p 下降，准确两椭圆商为 E16 的 D 二扭和 E4。固定点公式直接恢复同一 cubic cuspidal 角色；degree (p+1)/2 与 (2,2) 同源在允许 pole q 上整分裂。X/F_p² maximal 给 Fr²=−p，cup∘Fr 产生完美对称格，反射使 T_ε(a) 是原始投影坐标平方乘单位。由此两行同位共同单位精确等价 N 平移生成 e_C²Λ 全格（G12）；整个商的饱和、正定性和表示不可约均未证明该 N 生成，保留为明确缺口。
 核验与边界：根独立核算实际群作用、n/2 次商与非平凡下降、六固定点迹和 maximal 点数；亲读 Stacks 64.14.4、Milne AV II Lemmas1.2–1.3/Remark1.4。原文旧 Fourier 恒等式完整保留，新结构不计 G1 覆盖，不把整极化分裂误作 N-生成。
 实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+2026-12-09 14:09:50 UTC / Astra-serre-272e3495-20261206：results/R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field.md完整证明及接续记录同步。
+四固定 CM 真同指标 B_p(G_d)=Z^p>1 的点阶 t=ℓ 或2ℓ 中，进一步完整排掉 ℓ≡1 mod3，故剩余大素 ℓ 必须在 Eisenstein 域惰。取 αᾱ=ℓ，P=αG、P′=ᾱG 的两个 norm-one V 值及 doubling/有理2扭平移积；任何非单位因子都令同一原 [6n]G 形式化、故 J_p 接触同一 j(A_d)。π_q² 非标量时优化 jet 迫因子总深度有界，余因子在模 p 只给±号，得到固定有限 k 值表。精确双矩恒等式恢复有限几何点表；用 p 处两相反非零 ℓ-CM 线与 rational2扭平移迫所有 G_Q 仅置换 [3]P、[3]P′，因此其和下降到固定有限 M_d(Q) 表。Tr α 与 Tr(ζα) 同时有界，矛盾 Nα=ℓ→∞。此处 ℓ 非另一个异常系数；不假 fine6 局部取向，不扫原 p。仍保留惰性 ℓ、一般 r/p 无界与全部 G1 变化输入。
+核验与边界：根完整核对 q 上 [6α]G 接触、Frobenius平方中央化、K,D 双矩与反 k 倒数关系、固定候选同一位专门化、2阶/3阶相减下降；height 另独审通过。此为原同指标直接排除整条 split-ℓ 支，未声称 prime-order 惰性支消失。
+实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
