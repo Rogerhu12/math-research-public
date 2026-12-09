@@ -15,3 +15,9 @@
 完整四Gauss与先Fricke后U的归一给原norm-one theta的真固定球投影；全部M尾项与实共轭消去其余球型成分，probability trace准确亏2a−1，未归一整迹为原P_a乘单位。原19系数与投后−7λ均已分开支付。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 实际同步：2026-12-09 23:49:15 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **742f2f0907c82f3306079bb11383c5201185a494**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563补证：Simultaneous integer values retaining the original derivative at every native prime
+
+有理Cayley节点与逐项CRT构造真整数序列：乘法版保完整原ideal，加法Z²版精确保一导且全前缀log高度O(X²)。二项返回仅余lcm(1,…,K)分母，Pascal标度及共深度det乘积均付；实际高度与坏新增亏的比较仍开放。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-09 23:49:18 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fb4e9ea601a1c46fda06b765b71f0effe55170a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
