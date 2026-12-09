@@ -1,4 +1,4 @@
-name: Verified second-order mode matching on the archived analytic meridian
+name: Global cubic return on the certified three-mode meridian
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -17,14 +17,12 @@ jobs:
       LEVEL: ${{ matrix.level }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Read the previously certified physical word
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: checked-three-mode-meridian-domain
-          run-id: 48294081694
-          repository: Rogerhu12/math-research-public
-          github-token: ${{ github.token }}
           path: ${{ runner.temp }}
+          run-id: 48294081694
+          github-token: ${{ github.token }}
       - name: Run the complete global frame and material-grid budget
         shell: bash
         run: |
@@ -32,7 +30,7 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["e519aaaf847ee3099ad68b170481c28d5b737b99","fba218aeb7af2c2b1d28b38367624b38d7e7ce79"]:
+          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","d7b9f14ab69157901525959a64417f07ea56ec7f"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
@@ -40,4 +38,4 @@ jobs:
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          node --max-old-space-size=6750 r1475_check_artifact_and_second_mode.js
+          node --max-old-space-size=6750 r1485_artifact_third_fields_and_pole_tests.js
