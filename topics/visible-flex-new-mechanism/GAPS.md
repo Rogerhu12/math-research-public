@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[手性腰边界曲率定理](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)严排现有有限物理角带对任径规的精确匹配，任何内重注册均无效。腰的真实 $K/\delta^2$ 极限必须常数；普通整数模不能与弱圆弧的四分之一频相配。147/159的数值改善及还原中的厚度种子保留，继任物必须用全圈非谐四阶边迹或真负肩。
+
 [正K出腰](results/R940-positive-curvature-interior-regularity-and-a-scalar-mass-coordinate-equation-at-a-parabolic-cylindrical-waist.md)已推出C²二形的散度退化标量方程。旧有限手性Γ若把五阶法跳携入正曲率内带，任何内部重注册都无法精确实现光滑g；仅有曲线上的圆弧尚不足以援引正K唯一性。
 
 [手性柱腰与159真实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)：93→147→159均为实际改形。51336新足焦1.53158→1.04325→1.03128（r=.284），独立全Gram峰.28541→.18210→.19809，RMS降至.06195。五种带质量边界谱在同一159物的独立网均降；任内部重注册的严格门需真通量/试势有向积分。仍缺同一球整管与完整共同g；真开座凹片同相双宏的几何条件独立保留。

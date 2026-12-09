@@ -467,3 +467,5 @@
 - [1/8空间二次物的真实有向Hodge下降与十五段局部焦清单](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - [正曲率帽内法向五喷跳与抛物腰质量坐标方程](results/R940-positive-curvature-interior-regularity-and-a-scalar-mass-coordinate-equation-at-a-parabolic-cylindrical-waist.md)，连续二形的精确退化标量系统。
+
+- [手性柱腰边界内禀曲率与任有限角模全模板排除](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)，覆盖任意连续内重注册所得到的同一物理图像。
