@@ -1,0 +1,12 @@
+{
+  "source": "dd148910f795977caa35ac62fd0101d74db5cae7",
+  "existing_genuine_midpoint_run": 48274574302,
+  "new_shape_runs": [
+    48274102493,
+    48279781125,
+    48281844062
+  ],
+  "phase": "1/2",
+  "recompute_implicit_parent": false,
+  "orientation": "same raw material coordinates for the true half-time jets; separately continue four true registered endpoint position intervals; both rolling signs and true D0 bounds"
+}
