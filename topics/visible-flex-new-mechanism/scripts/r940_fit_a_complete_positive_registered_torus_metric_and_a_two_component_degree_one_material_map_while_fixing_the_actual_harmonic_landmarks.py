@@ -278,6 +278,18 @@ def main():
         uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
         working_tensor_range=[float(f[:,1].min()),float(f[:,2].max())],sampled_material_det=float(f[:,3].min()),unchanged_witness_lower=world.f.signed(ends).tolist(),
         initial_diameter_upper=CAP,independent_points=len(independent.s[0].u),independent_times=len(independent.s))
+    # Store full flat-reference spectral intervals at the actual post-map sites.
+    # These are sufficient to price a curvature-constrained scalar comparison
+    # without integrating the physical family or solving the harmonic fields again.
+    flat=np.linalg.inv(np.linalg.cholesky(world.B));registered=[]
+    for st in independent.s:
+        c=mix(st.t,cs.tem,C);B0,Bx,By=st.aff
+        J=np.eye(2)+np.stack((Bx@c,By@c),axis=-1);I=np.linalg.inv(J)
+        G=I.transpose(0,2,1)@st.G@I
+        lam=np.linalg.eigvalsh(flat@G@flat.T)
+        registered.append(np.column_stack(((st.u+B0@c)%1,lam)))
+    np.savez_compressed(out/'saved_positive_flat_comparison_spectrum_at_every_new_material_site_for_curvature_constrained_density_design.npz',
+        data=np.stack(registered),times=f[:,0],base_tensor=world.B,parent_area=independent.s[0].A,material_count=independent.n)
     np.savez_compressed(out/'complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz',
         time=cs.tem,material_shape=cs.shape,target_shape=cs.tshape,free_coefficients=x,terminal_pivots=cs.piv,terminal_free=cs.free,reference_marks=marks,
         physical_parent_times=world.shape['times'],independent=f,independent_before=zero,target_only=target,material_only=material)
