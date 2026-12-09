@@ -224,3 +224,11 @@ Root已全文核HH新reader：有限a0的完整355 pp逆及双least-square真实
 原生actualpull 2026-12-09T21:43:14.379820+00:00，origin/main a78f6481624e7dd2b7ac9f3cb133179e85fd4349；local rebased HEAD e9a3030337a0ba872adda23c094a23b42ef1dc90。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T21:43:48.466707+00:00，origin/main 60c2bad78eaacfdf70373f459a80842d77fe6e60；local rebased HEAD 3a9e240a251a21fb59f57bda3cdb1d9d1f2c12ee。两README逐blob核原同，无新差异。
+
+Root完整读18元正式与原18 JSON（e67293f1），并独立Fraction复核κ<1.155322743670e−15、η<6.177083297797e−15。原48完整失败已push e2886108、七真cap右逆b464d74c。所有结论均同原实际响应，不把q高带Gram赋未知h，不把355逆赋61970。 上次实际pull 21:44:27.506869+00:00@a3796a8d23f5e7823e75436a2db52b2e7ad66256核两规原同；仅本地HANDOFF字节guard要求精简旧摘要，未形成被拒提交。
+
+原生actualpull 2026-12-09T21:47:39.199789+00:00，origin/main 37bba9b1d958f5d812fefd8d0b7382c0a7c19e95；local rebased HEAD 37bba9b1d958f5d812fefd8d0b7382c0a7c19e95。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:48:21.367205+00:00，origin/main a68287798badfc561a477f95ea70a3a0f9a13905；local rebased HEAD 500e1748957dd3cce5f2191c812202439c5c6344。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:48:49.836222+00:00，origin/main 9e6e8bdebad7ed52a72bfd53e74f0cd47ca45038；local rebased HEAD 045a59991fc7ecd6e7853f32a937fd77eca79ffe。两README逐blob核原同，无新差异。
