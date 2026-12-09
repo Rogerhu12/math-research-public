@@ -1,0 +1,22 @@
+{
+  "source": "5b2dd8341d89939429fb2951f2281c995acd60b3",
+  "first": 48368042985,
+  "second": 48384405274,
+  "second_art": 16324784846,
+  "mean_shape_radius": 1.01,
+  "maximum_boundary_even_modes": [
+    22,
+    38
+  ],
+  "meshes": [
+    [
+      52,
+      40
+    ],
+    [
+      95,
+      64
+    ]
+  ],
+  "normalized_probe": "unfiltered measured complete rim in dimensionless arclength"
+}
