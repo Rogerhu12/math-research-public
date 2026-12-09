@@ -4,9 +4,9 @@
 
 ## Actual rules, publication and continuity
 
-Actual sparse clone/pull--rebase on2026-12-09 01:27:10 read 962a19cbf3e6b2317522fe0b188f85d1e7b491f0, return0; publication run48204859269. Three rule diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. PreviousR1461 pull01:19:34 read43ccf4775820295d55c9f88c5f2715e03bf75cd1; run48203743088/job147962309199 pushed667c0d8f94e720c077fa2bb152bc0dff5980c3f6,199976195B. All older pulls and obligations are in the [preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/667c0d8f94e720c077fa2bb152bc0dff5980c3f6/topics/visible-flex-larger-amplitude/HANDOFF.md).
+Actual sparse clone/pull--rebase on2026-12-09 01:41:47 read 2f0d5d1c94901d5db8704a44845294f055ebe931, return0; publication run48206899233. Three rule diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. PreviousR1462 pull01:27:10 read962a19cbf3e6b2317522fe0b188f85d1e7b491f0; run48204859269/job147966066204 pushed61f6786bdb64e3a510861d699310cf1cf23cd879,199985218B. All older pulls and obligations are in the [preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/61f6786bdb64e3a510861d699310cf1cf23cd879/topics/visible-flex-larger-amplitude/HANDOFF.md).
 
-Pull hourly/before publication; immediately pull--rebase/retry after NFF, never force. Read changed rule diffs and record head. Host01:11 unavailable; primary403 recovered00:30. Actions/V8 work continues. PrivateQUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Pull hourly/before publication; immediately pull--rebase/retry after NFF, never force. Read changed rule diffs and record head. Host01:39 unavailable; primary403 recovered00:30. Actions/V8 work continues. PrivateQUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md). Do not redo conclusions or shorten/cancel/substitute original budgets. No runtime arrays in Git/detached blobs. Topic≤200000000B,H<10000B,otherMD<100000B; ownlog append≤5lines/update, rootLOG untouched. The [administrative ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves Ret63's corrected171B transient excess. RET54/99/83/70/62 and newRET68/30 change only administrative identity tables; the normal reader restores each full preceding file. Sources, inputs, science and unknowns are unchanged.
 
@@ -20,13 +20,15 @@ R1461 proves the same full bf5e cap plus everyr≥R Frenet exterior is a global 
 
 StrongR1421 north+.23 and oldscale.64–.65 aligned pose fails its reach/chord gate; orthogonalD2 pose fails its specifiedC/support gate. These do not exclude general3D shoulders.
 
+Root's three new true long-Fejér static shoulders cut.80/.90/.95, native cap.62/.74/.86 all complete18/20/22 steps; independent G.592901/.682620/2.705812,C3.24259/3.97549/4.69931. Pure full source df44fb3ea066570d70e13808673564f6b544e067; compact registration follows. These are failures of those finite bodies, not a general obstruction.
+
 Full static phases/tilts/offsets and two7-input continuations all fail; source8727443ab515b7b90d641a1019113db81cdf9ad9 preserves all original budgets and phase-wrap error/correction. New smooth rotational mothers match truek2 to first order, but both7-input full-amplitude fits fail. Source34279be92dec1fb08b24898eeb622643bc0b9e62 retains complete budgets; truek4 matching now forces further profile/port changes. R1383's genuine exact-metric polar graphs reduce the phase movie to a static radial-g receiver, but that new mother must pay its own whole metrics.
 
 ## Exact space belt and actual whole-g work
 
-R1459 gives the full analytic rectifying family r1.05,epsilon.04,|s|≤.1,h∈[0,π/2]: commong=ds²+1.05²da²,embedded,C<2.84,stripD<2.952,material>.64006 absolute. Any closed embedded centrally symmetric extension over the same interval has δE>0, by the isolated invariant geodesic lemma. Actual shoulders and closedD0/reach are still missing.
+R1459 gives the full analytic rectifying family r1.05,epsilon.04,|s|≤.1,h∈[0,π/2]: commong=ds²+1.05²da²,embedded,C<2.84,stripD<2.952,material>.64006 absolute. Any closed embedded centrally symmetric extension over the same interval has δE>0, by the isolated invariant geodesic lemma. R1463 pays complete C² shoulder maps, their initial D0 and material ratio; closed embedding, reach and fullg are still missing.
 
-Latest complete space sources/receipts46c055dc096d024150e31801246668652ae68a8c retain the earlier pure parents. Original169/20,91,96/9,24/7 and four physical equal-length bodies all finish and fail wholeg; lastindependentG.164494,C3.32780,D0cloud2.98564. All9 signed local refinements finish near2e−11 Gram, not whole shoulders. New100-control complete body has rigorouslyD0<3.198 andmaterial/D0>.2001438 (original207294boxes/201951leaves/0unknown); R1463 reserved, source7bb47f898940cc15459f5f3d89eec15f53b9bd11. This same body still hasG.1659187 andsampleC3.34094. Its reach/fullg remain open; cap-entryC bound2.62663 was retained, no unproved.320 transfer.
+Latest complete space sources/receipts46c055dc096d024150e31801246668652ae68a8c retain the earlier pure parents. Original169/20,91,96/9,24/7 and four physical equal-length bodies all finish and fail wholeg; lastindependentG.164494,C3.32780,D0cloud2.98564. All9 signed local refinements finish near2e−11 Gram, not whole shoulders. New100-control complete body has rigorouslyD0<3.198 andmaterial/D0>.2001438 (original207294boxes/201951leaves/0unknown); R1463 now registered, complete source7bb47f898940cc15459f5f3d89eec15f53b9bd11, generated word4703B/SHA256 f26422f4e1939ee3ddceb37f289a184fd82a4385eb416c48f0ef0080cd43f4a9. Its new D<2.992 refinement is reserved R1464, not yet registered here; original207294-box budget remains. This same body still hasG.1659187 andsampleC3.34094. Its reach/fullg remain open; cap-entryC bound2.62663 was retained, no unproved.320 transfer.
 
 ## Analytic varying waist and caps
 
