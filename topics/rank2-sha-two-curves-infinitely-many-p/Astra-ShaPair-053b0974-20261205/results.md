@@ -727,3 +727,8 @@
 ## R57.193 — Integral comparison with the positive Katz branch
 
 [R57-one-hundred-ninety-third-supplement-the-integral-comparison-with-the-positive-anticyclotomic-katz-branch.md](results/R57-one-hundred-ninety-third-supplement-the-integral-comparison-with-the-positive-anticyclotomic-katz-branch.md) proves (n_d)=(r_d K_m) in the full integral Iwasawa algebra for both original rows at all sufficiently large ordinary split primes. The true old local forms, periods, Euler terms and calibration are retained. The calibration is a unit outside O(√X) primes; every branch has the same finite order as its positive Katz series. The original quadratic coefficient across p remains open.
+
+
+## R57.194：两ordinary竖直塔固定完整反角正号
+
+[完整证明](results/R57-one-hundred-ninety-fourth-supplement-the-positive-inverse-diagonal-identity-through-two-ordinary-vertical-towers.md)。原整群环3H(X,X⁻¹)=P_F73(X)P_F73(X⁻¹)，不再由平方关系损失半深度。q-free模p非零与old norm fiber完整，局部p-group以及真实p/13两塔的同一代数归一固定正号；p≡1 mod12及13范围。没有由原总系数的非零证明无穷研究p。

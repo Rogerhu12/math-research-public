@@ -155,3 +155,6 @@ The individual and discriminant-three joint tests now cover all sufficiently lar
 ### After R57.193
 
 The complete integral Hamilton-to-positive-Katz comparison is proved. Outside the O(√X) calibration exception their principal ideals agree; at every sufficiently large ordinary p their orders agree. The remaining assertion is nonzero original [T²]K_m at infinitely many p. Neither mu=0 nor finite-character nonvanishing controls it. Private R553/R556 remain on their distinct inverse-y branch until a full comparison is supplied.
+
+
+194给其ordinary范围内完整反角正号与p^e全精度。反角平方约束本身不控制原正角最低非零项。后续197的全study扩张需待单独完整登记。
