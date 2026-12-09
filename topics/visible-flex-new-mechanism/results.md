@@ -299,3 +299,5 @@
 - [第17物整材料盘正Jac与两自由径规全高斯曲率](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。第17物整体共同g仍待求。
 
 - [第10物全域焦矩阵与第20物三次新几何步](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。两物分别定价。
+
+- [全谐图三张量与真两签同解](results/R940-the-entire-harmonic-disk-tensor-the-two-marked-motion-signs-and-the-rigid-collar-have-one-family-wide-sufficiency-test.md)以及[逐个实证整闭管径的径规凸类](results/R940-a-convex-family-of-radial-harmonic-metrics-each-has-an-explicit-whole-thick-reference-with-two-outward-lids.md)。径密可拟合，五次控制的半正定条件连同闭参照的两焦、全嵌入和初径一并支付。非圆实帽仍各自付管与两宏。
