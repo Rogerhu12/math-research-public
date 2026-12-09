@@ -5,6 +5,7 @@ import json,time
 import numpy as np
 from scipy.optimize import linprog
 import r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world as edge
+import r940_freeze_the_entire_previous_disk_registration_to_the_identity_on_the_actual_new_open_cauchy_collar as bridge
 from r940_compose_two_exactly_monotone_annular_material_coordinates_without_the_old_cubic_outer_rim_attenuation import Annular,Proof
 OUT="actual-new-physical-cap-with-radial-and-angular-positive-material-factors"
 def tensor(p,q):return np.einsum("ni,nj->nij",p,q)
@@ -12,7 +13,15 @@ def tensor(p,q):return np.einsum("ni,nj->nij",p,q)
 class Table:
     def __init__(self,w,H,reg,q0,q1,shear,x,q,h,clock,K,layer,n,m):
         ev=edge.fit.current.Evaluator(w,H,reg,q0,q1,shear,n,m,False);ev.evaluate(x,q,h)
-        P,Q,D=ev.data[:3];self.G=P@P.swapaxes(-1,-2);r=np.linalg.norm(Q,axis=1);th=np.arctan2(Q[:,1],Q[:,0])
+        P,oldQ,oldD=ev.data[:3];self.G=P@P.swapaxes(-1,-2)
+        Q,D=bridge.evaluate(ev.r,ev.u,w,reg,q0,q1,q,shear)
+        # Validate the uncompressed zero-order and derivative functions independently of the new chart.
+        ii=np.unique(np.linspace(0,len(Q)-1,1501).astype(int))
+        probe,probeD=bridge.evaluate(ev.r[ii],ev.u[ii],w,reg,q0,q1,q,shear,1.)
+        self.original_chart_reconstruction=[float(abs(probe-oldQ[ii]).max()),float(abs(probeD-oldD[ii]).max())]
+        if max(self.original_chart_reconstruction)>5e-9:raise ArithmeticError(("original chart reconstruction",self.original_chart_reconstruction))
+        self.full_compression_change=[float(abs(Q-oldQ).max()),float(abs(D-oldD).max())]
+        r=np.linalg.norm(Q,axis=1);th=np.arctan2(Q[:,1],Q[:,0])
         self.r=r;self.t=th;ur=Q/r[:,None];ut=np.column_stack((-ur[:,1],ur[:,0]))
         self.dr=np.einsum("nij,nj->ni",D,ur);self.dt=np.einsum("nij,nj->ni",D,ut)/r[:,None]
         self.H=H;self.h=h;self.K=K;self.S=w.S;self.clock=clock;self.layer=layer
@@ -109,7 +118,7 @@ def main():
     end=stats(I.evaluate(Z)[0],I);bound=P.directed(Z)
     np.savez_compressed(OUT+".npz",correction=Z,radial_centers_widths=L.ch,parent_world=pf.name)
     result=dict(initial=base,final=end,working_final=first,held_final=held,new_factors_global_positive=bound,
-            parent_geometry=parent["geometry"],parent_shears=parent["directed_two_shear_factors"],new_chart_derivative_fd=error,
+            parent_geometry=parent["geometry"],parent_shears=parent["directed_two_shear_factors"],new_chart_derivative_fd=error,exact_open_identity_radius=bridge.INNER,uncompressed_chart_reconstruction=I.original_chart_reconstruction,changed_original_chart_sup_finite=I.full_compression_change,
             fixed_physical_coefficients=len(x),source_parent=48368042985,runtime_s=time.perf_counter()-t,history=history)
     Path(OUT+".json").write_text(json.dumps(result,separators=(",",":"),allow_nan=False))
     print("INDEPENDENT REAL WORLD AND THE TWO NEW ANNULAR CLOCKS",json.dumps(result,separators=(",",":")),flush=True)
