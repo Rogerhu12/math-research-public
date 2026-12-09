@@ -46,3 +46,8 @@
 
 2026-12-09 16:57 UTC / 本条初次CAS写入返回Action failed且main已前移；立即实际pull --rebase并核规则后重建同一待提交结论，无force。
 run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变；QUEUE无变，本课题仍为本会话进行中。
+
+2026-12-09 17:00:08 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md完整证明及接续记录同步。
+核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。
+核验与边界：GLOBAL watcher逐页读两作者原稿，根复核Sweeting ThA、§1.1、Hyp8.5.4/Remark8.5.5及CLW ThA、Prop2.12、Th5.2和§5.5。不得从模糊large-image术语单独推mod-p满像；本边界使用明示ℓ||N残分歧门槛。非普通conditional与basic trace primitivity分别记录，不把some derived nonzero计新增原p排除。
+实际pull回执：run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。
+
 - **R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank**（已证明）：[完整证明](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)。固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。
 
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-08-before-mordell_rough_divisor_packet-27c989ff4602.md](results-archive-2026-12-08-before-mordell_rough_divisor_packet-27c989ff4602.md)；旧结论不重计，按需要读取对应证明。
