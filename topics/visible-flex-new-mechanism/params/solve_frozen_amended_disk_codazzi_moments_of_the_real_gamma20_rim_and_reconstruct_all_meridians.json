@@ -1,0 +1,18 @@
+{
+  "source": "206bab9d7c06cf7dba11d3d6c68316fe6edcfa1b",
+  "physical_run": 48368042985,
+  "artifact": 16322896944,
+  "sha256": "b4a136a1e17a91138bbedf2666d9909f6bb79579b1b64215ee77dc8eabb63dae",
+  "comparison": "actual returned entire radial field, including amended collar",
+  "maximum_even_fourier_mode": 32,
+  "free_means_even_to": 12,
+  "free_radial_modes_per_harmonic": 5,
+  "working_mesh": [
+    93,
+    96
+  ],
+  "independent_mesh": [
+    191,
+    256
+  ]
+}
