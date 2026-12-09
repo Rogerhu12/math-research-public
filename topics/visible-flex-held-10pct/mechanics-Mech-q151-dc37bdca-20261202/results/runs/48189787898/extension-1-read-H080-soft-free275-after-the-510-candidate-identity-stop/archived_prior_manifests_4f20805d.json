@@ -1,0 +1,8 @@
+{
+  "source_commit": "dcbdff7c3f866672b9d711590ae1039218b4da1c",
+  "retained_current_manifest": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198082452,
+  "registry_sha256": "e0c2683e4ba14d97de739208b908df3d4813916e54eeb21cba91597c8fe618c3"
+}
