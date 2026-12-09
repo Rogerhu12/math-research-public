@@ -321,3 +321,5 @@
 2026-12-09 22:26:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：The complete weight-two Hecke output and two split-axis markings。同一原W的全q展T_p(T_p+1)F=12S_p,2 Ha⁴ f225^(30)模p，所有n与p层及缺首列补项均付。两固定split axis在三shell给36相位log²2二差，完整非紧toric factor=(ℓ+1)/(ℓ+1+aℓ)，未将raw shell非零视作原Hecke像非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:26:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：Positive-period differential identities for both original coefficient tests。固定整数插值在同p导数阶保两原系数任意p^k精度，并同读有界degree多项式测试；D₊=T−US₀完全去A且原weighted角精确有(p+1)因子。Gauss对照首带完整正负Smith可算，未赋原marked低块虚设满秩。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:26:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：Both divided p-th derivatives at a genuine regular algebraic frame point。取z_j=KA^(Lj−1)及正period微分，原点Dt z=1，消除ambient K/t极点；两原值精确经D_j^p(D_jg)/(p+1)!及整数插值读回。显式普通t-PF式支付regular邻域，保原第一次除p，不把单槽条件升成全p-curvature零。完整源稿已逐字收录正式证明。

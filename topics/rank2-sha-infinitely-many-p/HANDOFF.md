@@ -39,3 +39,9 @@ open已更新为d501bc5eda977a54ffe9f1376b3493a416b6b826（23778B），GAPS补�
 固定整数插值在同p导数阶保两原系数任意p^k精度，并同读有界degree多项式测试；D₊=T−US₀完全去A且原weighted角精确有(p+1)因子。Gauss对照首带完整正负Smith可算，未赋原marked低块虚设满秩。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 22:26:17 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b656a76fa36a31a4ff4d9f5044cccfff542401bc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561补证：Both divided p-th derivatives at a genuine regular algebraic frame point
+
+取z_j=KA^(Lj−1)及正period微分，原点Dt z=1，消除ambient K/t极点；两原值精确经D_j^p(D_jg)/(p+1)!及整数插值读回。显式普通t-PF式支付regular邻域，保原第一次除p，不把单槽条件升成全p-curvature零。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:26:19 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ac55eee3d42a08db482f3da6ca1ba7ea2c76986f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
