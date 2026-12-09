@@ -1,0 +1,9 @@
+{
+  "source": "0208862cf9f6f746add9a79b5f67b19e3c31717f",
+  "parent_run": 48257862020,
+  "sha256": "adada29c36b747b205fb84280c1b37e5e0ad2e42994a3c0fa1eb95324c05fd87",
+  "iterations": 48,
+  "target_radius": 0.95,
+  "registered_polar_rim_height_max_for_exact": 3.352554,
+  "radial_target": "frozen-radial-target-with-a-whole-rotating-reference-cap.npz"
+}
