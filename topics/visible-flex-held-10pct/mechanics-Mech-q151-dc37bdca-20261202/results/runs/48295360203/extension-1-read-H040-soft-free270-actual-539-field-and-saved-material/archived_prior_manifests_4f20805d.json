@@ -1,0 +1,8 @@
+{
+  "source_commit": "b6e78dbef1a00b85892e8c4ed8248cc86d88a5b5",
+  "retained_current_manifest": "results/runs/48295360203/extension-1-read-H040-soft-free270-actual-539-field-and-saved-material/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3264,
+  "tracked_directory_before_bytes": 199968653,
+  "registry_sha256": "4cb4910e56940986cddb8d5c5e2abac3d4cfee743c0a5945ab94a2190d4982a0"
+}
