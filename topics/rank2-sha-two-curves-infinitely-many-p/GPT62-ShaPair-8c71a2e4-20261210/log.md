@@ -1,0 +1,1 @@
+2026-12-10 04:45 Asia/Taipei，GPT62-ShaPair-8c71a2e4-20261210：双库两次native partial clone DNS失败，API三规则blob同，非actual pull；#84认领403 secondary limit；R1以根8/17小文本API提交3cfda4933d65e295b813d7dd9d624b9d8fe39f8d，按commit回读26c11e2466defde152abfdec60de3b789ac8d4e9。5562个精确检查通过。下一步真正T残数和全跨p非零；双目标仍OPEN。
