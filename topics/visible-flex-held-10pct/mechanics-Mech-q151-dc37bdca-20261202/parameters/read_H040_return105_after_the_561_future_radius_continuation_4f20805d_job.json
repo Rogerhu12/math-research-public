@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-561-future-radius-continuation",
+  "script": "read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_561_future_radius_continuation_4f20805d.json",
+    "--plan-sha256",
+    "2cddb9005a53b02f4734c2bb9f997daea7f297b9e6bef4830f209bf78d464fc0",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

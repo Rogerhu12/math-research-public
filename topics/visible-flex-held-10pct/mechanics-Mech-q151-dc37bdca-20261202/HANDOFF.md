@@ -101,3 +101,9 @@ H2实读12步/r=.00020966231368585927，当前i12两候选1896/2218；原worker�
 ## 581 free50下一执行
 
 使用contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py（770647…）及46137a6d…plan，原53步/i53/288原样续。新增输入小回执H080_free50_measured_K32_reference_and_native_controls.json须实际存在、六行预算通过；旧A/x/d未重开，current A/W/operator仍须原签。future pure模板已绑真producer_job，真实archive/execution仍待本次run。K32/K36保全因579 Step6前置Git失败按相同job重派，两个exact guards只对该字节保全CASE早退。H6和H8同步579运行不重复派。
+
+## 582 当前H4安排与真实规则
+
+本清单仅派H4固定561原档纯读及H4软指7步/i7短试1824块续算。每项从本批source取得真实run/job再监看；不要重复派仍在运行的H2、H6、free50。579 H8同步Step7 18:32:51–18:33:42失败、10/11/12成功，先读STOP；581原K32/K36保全全步成功，先读实际回执。两邻点saved/live浮点差已收回，能量和旧尺度仍null，恢复兼容修正须单独审原search和direction owner。
+
+R43实际pull公开18:32:08.077455、私有18:32:12.694084 UTC；三README不变。下次19:12:08.077向job148556662684请求，实际pull最晚19:32:08.077；原生下一18:54:19。全部来源见[582](notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)。

@@ -101,3 +101,7 @@ H8同步返310°的新实场来自557物理归档16313551091，经577原reader�
 ## 581 free50原输入一致性
 
 [581完整登记](notes/batch581_free50_verified_K32_controls_and_original_input_preservation_4f20805d.json)明确区分历史原A/x/d的签名与实际读到的K32矩阵。原W633/H0从实际后继子阵逐位核验；六行误差按实际重装行与独立K32限制行、五级历史相对F范数预算组合。所有当前物理operator与53步检查仍由原数值入口执行。未来pure另核新输入来源小回执；原数组parser与半径记录核验保留。若实际一致性检查不通过，只保留错误和已有块，不能宣布新平衡。
+
+## 582 两个H4原合同
+
+[582登记](notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)列出五个软指参数/读回模板和两个固定返程读回参数的完整三签。软指原job为H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry，270分钟、tile-rings4、cache0；当前唯一未完field游标1824/2218，不重算7个已接受点。固定返程纯读绑定561真实run/job/source/ZIP，原69a1 reader和原cbd2生产者保持。新软指pure的执行和archive继续留空，待真实结束再绑定。

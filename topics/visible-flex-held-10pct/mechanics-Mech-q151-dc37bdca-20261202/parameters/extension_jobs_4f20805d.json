@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 581,
+  "batch": 582,
   "jobs": [
     {
-      "name": "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "name": "read-H040-return105-after-561-future-radius-continuation",
+      "script": "read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H080_fixed_free50_original_K32_and_K36_measured_archives_4f20805d.json",
+        "{task}/parameters/read_H040_return105_after_the_561_future_radius_continuation_4f20805d.json",
         "--plan-sha256",
-        "5b42962a224ac77125cc7647153fe2f9bdc3940de7a808e24c80f3169c7a848f",
+        "2cddb9005a53b02f4734c2bb9f997daea7f297b9e6bef4830f209bf78d464fc0",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "name": "H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
-      "script": "contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+      "name": "H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry",
+      "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.json",
+        "{task}/parameters/H040_soft_free270_continue_7_steps_and_1824_short_trial_tiles_with_K20_ancestry_4f20805d.json",
         "--plan-sha256",
-        "46137a6d50a0d7fe02c13c0e81e7b1501f197b9aa467929578995c8f838d910f",
+        "c355beba2d42b6e9c6666acc879605cf50f654aae8ebac60a94e1d1bd7626577",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -33,7 +33,9 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

@@ -1,0 +1,53 @@
+{
+  "schema": "q151-return105-total-radius-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
+    "69a1e5bfda7ee448febe018e28608b76d38e6dca92092a2fb77449af6e45add0"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
+    "cbd2ed6225da7288c5c901f0e2af47e73ccbcfbf4c3de4e95da53005503cec33"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_return105_50_steps_1036_tiles_and_future_radius_expansion_4f20805d.json",
+    "9a8c3b8770ee05a4e2ac90c10ab9678842a6f8526e86cbb0816bae6ce02c2f7d"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_return105_50_steps_1036_tiles_and_future_radius_expansion_4f20805d_job.json",
+    "d8ce0399cc7312e206f93e347617eb02058a9b198f442cc1a189eb6d0289ad3c"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "71843c45f7e690d010c66a98e351f0fac36252d7",
+    "path": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 36671,
+    "sha256": "85e73e9d598e8922236570d45785718f858bc58debf632150fc725dea69c2593"
+  },
+  "source_commit": "eeee12a7f73d5f8d900fc9d4b61771d45fd63967",
+  "run_id": 48314064338,
+  "job_id": 148338711286,
+  "archive": {
+    "run_id": 48314064338,
+    "job_id": 148338711286,
+    "source_commit": "eeee12a7f73d5f8d900fc9d4b61771d45fd63967",
+    "archive_id": 16318370861,
+    "archive_name": "q151-extension-48314064338-1-H040-return105-50-steps-1036-tiles-and-future-model-quality-radii",
+    "archive_bytes": 7510876,
+    "archive_sha256": "988bad111dc77f0a40e067b362bd89114346bb7b51d451ee237086e939c22566"
+  }
+}
