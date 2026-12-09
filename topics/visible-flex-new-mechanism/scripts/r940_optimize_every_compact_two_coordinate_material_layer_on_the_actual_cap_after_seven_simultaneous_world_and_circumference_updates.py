@@ -20,6 +20,7 @@ def load():
 
 
 def regular(O,H,W,x,rad,nu,full=False):
+    if 2048%nu:raise ValueError("the physical Fourier parent requires an exact 2048-angle stride")
     us=np.arange(nu if full else nu//4+1)*2*np.pi/nu
     wr=[]
     for k in range(0,len(rad),7):
@@ -37,11 +38,17 @@ def main():
     begin=time.perf_counter();p,H,W,x,ret,original=load();O=maps.Clock(H)
     a=np.unique(np.r_[p.d.nodes[:-1],np.linspace(0,p.D,67),p.total-.45*p.ri])
     b=np.unique(np.r_[np.linspace(0,p.D,123),(p.d.nodes[:-1]+p.d.nodes[1:])/2,p.total-.305*p.ri])
-    banks=[regular(O,H,W,x,a,128),regular(O,H,W,x,b,192)]
+    banks=[regular(O,H,W,x,a,128),regular(O,H,W,x,b,256)]
     pe=np.asarray(original["held"]["material_peaks"]);pe[:,1]=branch.fresh.quarter(pe[:,1])
     retained=np.unique(np.round(np.vstack((ret,pe)),10),axis=0)
     wb=branch.fresh.Sites(p,W,H,branch.fresh.between.Points(p.d),retained[:,0],retained[:,1])
     jets=wb.calc(x,False)["sh"]["w"];banks.append(maps.Table(O,H,retained[:,0],retained[:,1],jets))
+    # Validate the coordinate convention against the prior physical Cholesky pricing at identical actual sites.
+    alias=base.Bank(p,W,H,a[:12],128,False)
+    check=regular(O,H,W,x,a[:12],128,True)
+    target_logs=check.price(full=True)[2];direct_logs=alias.calc(x,False)["log"]
+    agree=float(np.max(abs(target_logs-direct_logs)))
+    if agree>3.e-10:raise ArithmeticError(("physical frame common baseline mismatch",agree))
     test=banks[0];ids=np.arange(13,1200,51);rng=np.random.default_rng(20261209);y0=.003*rng.normal(size=O.sz)
     def physical_target(e):
         v,u,j=O.apply(test.w[ids],test.v[ids],test.j[ids],e*y0)
@@ -56,7 +63,7 @@ def main():
     if fd_err>2e-7:raise ArithmeticError(("actual moving-target derivative",fd_err))
     maps_y=[];bounds=[];rec=dict(complete=False,parent=48307147322,positive_chart_parent=48300291857,
         physical_parent_stats=original["held"],full_gauss=H.circle.interval_proof(H.coeff),
-        physical_metric_linearization_error=fd_err,nr=O.n,harmonics=O.k,accepted=0,history=[])
+        physical_metric_linearization_error=fd_err,parent_frame_agreement=agree,nr=O.n,harmonics=O.k,accepted=0,history=[])
     def save():
         np.savez_compressed(OUT+"-checkpoint.npz",controls=np.asarray(maps_y),whole_squared_lipschitz_bounds=np.asarray(bounds),
             parent_world=x,parent_circumference=H.coeff,grid=O.n,harmonics=O.k,radial_interval=np.array([O.a,O.b]))
