@@ -1,0 +1,8 @@
+{
+  "source_commit": "ae073f8e39a9a8ed77edbc30e9997261f8883a44",
+  "retained_current_manifest": "results/runs/48067951205/extension-21-rules-refresh/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199410966,
+  "registry_sha256": "9e47eab41dd6f1ad92c0729a756714073433940f4779f5751de93da4aa7968f7"
+}
