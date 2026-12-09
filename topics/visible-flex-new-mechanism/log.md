@@ -394,3 +394,8 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 [整环联络源及真实物理位置与六喷]( results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)。48238312750/art16253008467保两端起边，独立全矩阵与焦仍欠。
 
 2026-12-09 05:47 UTC。C的48238409198/J148079140876在[两图真实初径](results/R940-the-directional-control-width-cross-term-sharpens-a-two-chart-affine-torus-diameter-without-repeating-its-intrinsic-net.md)上给D0≤9.5478533321，超过0.3D的材标余≥.03609461927，同末像幅≥1.1530848211。真实241时场48236667424继续。
+
+
+## 2026-12-09 05:56:35 UTC — 用实际真腰缓存核整真硬区直径
+
+[完整公式](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)：V_z=nN/J，|n|≤Mλ²z²，故真位置距Γ+(h+ell)ey≤Mλ²z⁴/12；连裸柱和反射下肩的全直径≤2[sqrt(RΓ²+(h+Z)²)+Mλ²Z⁴/12]。冻结M303/λ3/25/Z9/20，原Γ Taylor25862aa6全部16384整胞读Horner半径；入口实际f2298证只重用曲率下界核已有续延门，高度只读46物4710d2f3参数。所有原run/source/config/artifact/成员摘要绑定；不重复PDE、DFT、曲率覆盖或原优化，不先声称8.9门已过，更不迁自由外帽/舍入位置。

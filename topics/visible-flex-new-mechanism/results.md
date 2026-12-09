@@ -48,3 +48,5 @@
 - [The whole-convex-hull and the full initial diameter](results/R940-the-complete-nonlinear-convex-hull-bound-reduces-the-same-initial-torus-diameter-to-2-632816509409.md). The complete unchanged initial torus has $D_0\le2.632816509409$. The [explicitly rescaled registered world](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md) has directed endpoint motion above $.30309097986D_0$ for both orthogonal signs and absolute unmarked motion above $.07198851710$.
 
 - [两材钟修正按同一入射方向估初径](results/R940-the-directional-control-width-cross-term-sharpens-a-two-chart-affine-torus-diameter-without-repeating-its-intrinsic-net.md)，真实初径≤9.5478533321、同末双宏过；1134方向实际仅4个需按控点投影。
+
+- [整个真Cauchy硬区的直径界](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)：只用V标架列得位置预算Mλ²z⁴/12，再接真实腰全角半径；新缓存核验待回，不当作自由外帽或当前舍入物的直径/管证。

@@ -21,7 +21,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [46物/79层](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)实际48223200090/J148028312581/art16249882660，配对4710d2f3+207ab3b4/state c4a6ed30，D9.511622028494326/r.9511622028494328；1044708独立点Gram.13309531/焦1.01072367仍失败。后继48231662050只续此对，历史拒试足永久强制、96箱、新733×1499+.347，待回。[再后继](notes/2026-12-09-only-a-changed-returned-world-can-enter-the-new-diameter-reward-direction.md)只在其实际物改变后加入+.1ΔD，全部旧门不减，新761×1543+.731；旧方向不重算。
 
-真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
+真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。[整真硬区直径](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)用V_z和已证M303接Γ缓存全角半径，已触新实际读数；不重PDE、不迁当前舍入物或外帽。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
 
 [首胞](notes/2026-12-09-the-actual-first-core-cell-has-a-complete-desingularized-continuous-certificate.md)48227441124/art16247489745以z³去奇异，32768胞全过，权源≤8.44539e−7。末胞[精确差分](notes/2026-12-09-the-actual-terminal-core-bounds-close-the-depth-moment-loss.md)48229984035/art16250390376，65536胞全过，权源≤2.37221e−4/Gram≤4.17907e−12；DFT aa709942/ΓTaylor25862aa6全复用。
 [内部1–39实际](notes/2026-12-09-the-actual-first-thirty-nine-interior-core-cells-all-have-continuous-bounds.md)48231505375的组0/1/2，art16251624015/16252459189/16251243738，2555904新胞全过、权源≤2.334835e−5/Gram≤2.683847e−13。连首胞覆盖至binary(.01)，后三组40–78正在续；0/79及已付胞不重算。[全芯积分后继](notes/2026-12-09-the-complete-continuous-core-error-bridge-awaits-only-its-actual-cell-cover.md)c5796953已冻192bit/M303/318层和5210112胞，逐实际父源/配置/摘要绑定后才执行；局部权恢复六喷，不用W上界除残差。整芯真桥待回，外帽/闭族全g1ppm、全时管/同相双宏、冻结机器及真mesh仍欠。
