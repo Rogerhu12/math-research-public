@@ -164,16 +164,20 @@ def main():
     _,ii=np.unique(np.rint(raw*36000).astype(np.int64),axis=0,return_index=True);raw=raw[np.sort(ii)];BB=Basis(raw,*SH,2)
     test=np.unique(np.r_[times,ts[::5],(np.arange(68)+.43)/68,1.]);part=np.unique(np.r_[hit[::3],np.linspace(0,1,32),ts[[0,139,140,141,-1]],tau])
     hg=(43,47);bh=Basis(points(hg),*SH,1);target=invariants(Pstar,hg,bh);gs=gauss10();frozen=moments(I(K0[0]/DEN),gs,2)
-    rec=[];allp=[];curves=[];gains=[]
+    rec=[];allp=[];curves=[];gains=[];physical_witnesses=[]
     def evaluate(hstep,gain):
         cand=K+(gain[:,None,None,None]*increment+128)//256;dn,dd=true_cap(cand[0]);D=arb(int(dn))/int(dd)
-        rr=dn/(10*dd)*np.sqrt(Astar/area_and_gradient(cand[0]/DEN,BA));vv=[]
+        rr=dn/(10*dd)*np.sqrt(Astar/area_and_gradient(cand[0]/DEN,BA));vv=[];feet=[]
         for t in test:
             P=mix(ts,t,cand)/DEN;s=np.sqrt(Astar/area_and_gradient(P,BA));y,J=mapped(qh,t,f,c,ix,u)
             T=s*(J@Basis(y,*SH,1).jets(P)[:,1:3])
             W=s*BB.jets(P);G=W[:,1:3]@W[:,1:3].swapaxes(1,2)
             st=Stage(W,None,raw,raw,G,np.zeros((*TARGET,3)),rr,fun)
             vv.append([*range0(T@T.swapaxes(1,2),HH),*st.price[2:]])
+            k0=np.unravel_index(np.argmax(abs(st.k)),st.k.shape)[0]
+            i,j=np.unravel_index(np.argmax(abs(st.edge)),st.edge.shape)
+            feet.append([*raw[k0],*raw[i],*raw[int(st.ids[i,j])]])
+        physical_witnesses.append(feet)
         vv=np.asarray(vv);allp.append(vv);lo,hi=vv[:,0].min(),vv[:,1].max();e=max(1.-lo,hi-1.)
         hf=np.array([invariants(mix(ts,t,cand)/DEN,hg,bh) for t in part])
         debt=np.max(abs(hf-target),axis=0)
@@ -225,7 +229,7 @@ def main():
     np.savez_compressed(o/'entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz',
                         increment=inc,unit_control_update=increment,work=times,held=test,tested_steps=[z['step'] for z in rec],prices=allp,
                         diagnoses=diagnostics,selected=sel,gains=gains,harmonic_times=part,
-                        class_histories=curves,clock_layers=u['layers'],clock_nodes=u['nodes'],weights=wts,denominator=int(u['denominator']))
+                        class_histories=curves,objective_peak_coordinates=np.asarray(physical_witnesses)[sel],protected_focal_sites=np.asarray(all_peaks).reshape(-1,2),clock_layers=u['layers'],clock_nodes=u['nodes'],weights=wts,denominator=int(u['denominator']))
     report(o,'actual_masked_full_coframe_and_two_period_response_with_spatially_fixed_tight_spline_patches.json',
            dict(physical_seed=seed_label,world_variables=3*N,material_torus_shape=SH,time_controls=len(times),target_time=tau,
                 actual_diameter_certificates=cap_cache,class_vector=[11,12],clock="actual returned positive layers",two_endpoint_baseline=sg,parent_strict_obstruction=geo.get('strict_obstruction'),selection=kind,positive_area=str(pos),trials=rec,selected=sel))
