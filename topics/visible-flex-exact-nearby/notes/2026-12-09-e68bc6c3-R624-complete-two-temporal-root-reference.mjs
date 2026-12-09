@@ -69,4 +69,30 @@ for(const [power,target] of rows){
  table.push({J:"2^"+power,marginLowerNumerator:margin[0].toString(),claimed:target,
  angularUpperNumerator:angular[1].toString(),tailUpperNumerator:tail[1].toString(),betaUpperNumerator:beta[1].toString()});
 }
-console.log(JSON.stringify({allGatesPassed:true,gates,denominator:Q.toString(),gamma:gamma.map(String),CB:CB.map(String),CP:CP.map(String),twoTemporalGap:gap.map(String),firstFourierMomentUpper:M1[1].toString(),table},null,2));
+
+// Full signed root-leading density: the additional R625 terms are retained.
+const mu0=dec("2.273511263"),qnPsi=mul(dec(".919528"),dec("1.16163"));
+const prefCube=div(mul(q(4,9),sq(sq(qnPsi))),sq(mu0));
+lt(prefCube,q(1,8),"actual complex leading prefactor below one half");
+const Lmu=div(dec("95.719262"),mul(q(2),mu0));
+const deltaZ=add(add(mul(q(3,7),div(dec(".000001"),mul(q(6),mu0))),mul(q(6,35),mul(dec(".036445105"),Lmu))),add(mul(q(11,140),sq(dec(".036445105"))),div(dec("1.823234824"),q(14))));
+lt(deltaZ,dec(".27"),"complete signed leading density difference");
+const deltaC=mul(q(1,2),deltaZ);
+lt(deltaC,dec(".135"),"complex leading angular difference");
+const fullM1=add(q(80000),mul(dec(".27"),sq(invOneMinus)));
+lt(fullM1,q(950000),"complete signed leading Fourier moment");
+const fullL=add(dec("279.26"),div(dec(".27"),a));
+lt(fullL,q(762),"complete signed leading real derivative");
+const fullLead=div(mul(gap,dec("37.32868")),c3),fullTable=[];
+for(const [power,target] of [[22,".4667"],[24,"1.4874"],[26,"1.8505"]]){
+ const J=q(1n<<BigInt(power)),CH=add(dec("55.822"),div(q(762),J));
+ const angular=div(mul(dec("1.68"),q(950000)),J);
+ const tail=div(mul(q(5,36),CH),sq(root(mul(J,s0),3)));
+ const beta=div(mul(mul(mul(q(6),root(s0,3)),gp),mul(add(q(2),div(gp,J)),CH)),sq(root(J,3)));
+ const margin=sub(sub(sub(fullLead,angular),tail),beta);
+ gt(margin,dec(target),"full signed leading actual collar J=2^"+power);
+ fullTable.push({J:"2^"+power,marginLowerNumerator:margin[0].toString(),claimed:target,
+ angularUpperNumerator:angular[1].toString(),tailUpperNumerator:tail[1].toString(),betaUpperNumerator:beta[1].toString()});
+}
+
+console.log(JSON.stringify({allGatesPassed:true,gates,denominator:Q.toString(),gamma:gamma.map(String),CB:CB.map(String),CP:CP.map(String),twoTemporalGap:gap.map(String),firstFourierMomentUpper:M1[1].toString(),table,fullLeadingFirstMomentUpper:fullM1[1].toString(),fullTable},null,2));
