@@ -402,3 +402,5 @@
 - [Every ordered foot pair of the complete true signed 1/64 annulus is certified at radius 1.01](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md).
 
 - [Full regular-pole Codazzi boundary problem on the actual broad cap](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md).
+
+- [The wider signed negative-curvature band is installed into the actual twelve-step cap and globally repriced](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md).
