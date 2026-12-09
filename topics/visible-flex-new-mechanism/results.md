@@ -203,3 +203,5 @@
 - [Elliptic world 464 with genuinely moving ear-start lines](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md). Independent upper/lower Gram errors 0.153505/0.153095 after 25 further physical steps.
 
 - [五个实际仿射量上的A/M显式归正与两周期](results/R940-area_and_total_mean_curvature_can_be_eliminated_exactly_on_the_affine_parallel_torus_before_its_two_periods_are_returned.md)，329时实物的焦/球1.223074/1.207406，原正签见证.292204D，作为独立失败登记。
+
+- [All continuous soft-cap focal boxes close and eleven new physical steps repair the independent inter-grid peaks](./results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). The reconstructed soft disk has global focal and diameter certificates. The separate 26-step physical cap returns a sampled log peak 0.164343.
