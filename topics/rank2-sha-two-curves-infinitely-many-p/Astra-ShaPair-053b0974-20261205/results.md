@@ -564,3 +564,9 @@
 164：在完整Λ修正对立diamond投影，标记矩阵乘gλ²且gλ在(pᵉ,T³)为1；真正toric比R0首项U/[16(λ−λ′)]。显式D4 Hilbert类域给F0=Q√73上两个真CM标A、B，固定quartic参考保证A−B≠0；保留平方比较((A+B)/(A−B))²=(R0R2)²。A/B+B/A二阶为−4(U/[16(λ−λ′)])²，任一非平凡p幂角色v(1+B/A)=1当且仅当原U modp非零。仍须无穷研究p满足严格估值。
 
 [Complete proof](results/R57-one-hundred-sixty-fourth-supplement-the-full-ordinary-toric-line-and-two-split-hilbert-class-marks.md) · [Finite verification script](scripts/r164-full-ordinary-line-and-two-hilbert-marks.mjs).
+
+## R57.165 — Four ordinary refinements of one diagonal class for the two original twists
+
+165：同一primitive三元组的四ordinary配置给四原字符的完整表；付2处(2,4,5)导子、γ³旧向量及非零局部因子。平行配置的真正第一导数b137/b219任一非零即两原usual Sha主部都有限，D_n z_n=pⁿb_n−res b0读实际étale类。交叉配置落在同一固定E1/E30003秩零全局线，f1²=unit·L137^ιL219且ord f1≥2+(s137+s219)/2；无1/pⁿ的binom(j,2)有限群读数给真实第二系数。对应toric几何为固定disc3。仍未证明指定导数无穷p非零。
+
+[Complete proof and exact source versions](results/R57-one-hundred-sixty-fifth-supplement-four-ordinary-refinements-of-one-diagonal-class-for-the-two-original-twists.md).

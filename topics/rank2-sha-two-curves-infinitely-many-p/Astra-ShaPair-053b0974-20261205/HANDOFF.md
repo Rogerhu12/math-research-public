@@ -20,6 +20,8 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 
 新增Krisman三个超越性原文、Bachmann2612.09531及Jaswal2612.00638的实际条件已核；原周期到所需对数矩阵/全精度行同余的比较尚缺，[完整范围](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。未以尚未独立build的新Lean声明作黑盒。
 
+root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1与Lemma6.2.2；作者CV列AJM accepted最终28页稿。BSV正式Astérisque434 ThA/Rem1.3(3)/(95)、Dimitrov–Nyssen Th4及Hsieh §6.5实际积分均已读；165单独补2处缺失的旧向量计算与weight-one real multiplication条件。
+
 ## 最近结论与精确接口
 
 143–154完整étale Mellin、原差、同调cycles、整数壳及所有坏估值尾均已登记，细节、证据和旧规范见截至162归档，不重做。原source raw radial=JB·f32；原target留平凡old块，外形相同不等于scalar相等。
@@ -31,6 +33,8 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 163：真非回溯Brandt Uq两简单CM支为λ[2a]²；真正端点矩阵各秩一，zero-to-reference首项λU/(λ−λ′)，zero-to-zero二阶λU²/[16(λ−λ′)²]。raw二阶minor不能省余sector。161旧四类的quartic参考非零及原U,V,W均已保留，完整证明见索引。
 
 [164完整证明](results/R57-one-hundred-sixty-fourth-supplement-the-full-ordinary-toric-line-and-two-split-hilbert-class-marks.md)：164：在完整Λ修正对立diamond投影，标记矩阵乘gλ²且gλ在(pᵉ,T³)为1；真正toric比R0首项U/[16(λ−λ′)]。显式D4 Hilbert类域给F0=Q√73上两个真CM标A、B，固定quartic参考保证A−B≠0；保留平方比较((A+B)/(A−B))²=(R0R2)²。A/B+B/A二阶为−4(U/[16(λ−λ′)])²，任一非平凡p幂角色v(1+B/A)=1当且仅当原U modp非零。仍须无穷研究p满足严格估值。
+
+[165完整证明](results/R57-one-hundred-sixty-fifth-supplement-four-ordinary-refinements-of-one-diagonal-class-for-the-two-original-twists.md)：165：同一primitive三元组的四ordinary配置给四原字符的完整表；付2处(2,4,5)导子、γ³旧向量及非零局部因子。平行配置的真正第一导数b137/b219任一非零即两原usual Sha主部都有限，D_n z_n=pⁿb_n−res b0读实际étale类。交叉配置落在同一固定E1/E30003秩零全局线，f1²=unit·L137^ιL219且ord f1≥2+(s137+s219)/2；无1/pⁿ的binom(j,2)有限群读数给真实第二系数。对应toric几何为固定disc3。仍未证明指定导数无穷p非零。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
@@ -52,8 +56,8 @@ source58 run48229105808/job148048109079两库真实partial clone/pull成功，ro
 
 native最近2026-12-09 04:28:35 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报issue85 7540442285；162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报issue85 7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报issue85 7540442285；162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 98c219b1631aa54f97951ea7d3d3dfbb7e06f62f
-- api_fallback_checked_utc: 2026-12-09 04:46:57 UTC
+- api_fallback_checked_commit: f9a2be1b55c5aba08cb7f32bd993a16394091d42
+- api_fallback_checked_utc: 2026-12-09 04:50:54 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
