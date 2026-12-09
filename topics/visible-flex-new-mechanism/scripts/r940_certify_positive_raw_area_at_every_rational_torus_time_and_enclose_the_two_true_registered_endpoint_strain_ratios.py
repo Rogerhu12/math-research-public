@@ -113,14 +113,14 @@ def bound(panel,dm):
     return rec(panel,0)
 def full(world,frames,coeff):
     R=world['controls'];den=int(world['denominator']);dC=world['material_weight_controls'][:,:,None]
-    names=('rational_world','co_moving_quartic','co_moving_positive_corrected_pairs')
+    names=('rational_world','co_moving_quartic','co_moving_positive_plain_pairs','co_moving_positive_corrected_pairs')
     vals={n:[] for n in names};leaves={n:0 for n in names}
     qlist=[(F(1,8),F(3,8)),(F(5,8),F(1,4)),(F(5,16),F(7,8))]
     for j in range(len(world['time'])-1):
         C=R[4*j:4*j+5]
         for name in names:
             m=Coeff(C,den) if name==names[0] else Coeff(C,den,frames['shift'][j],frames['quaternion'][j])
-            for slot in (range(4) if name==names[2] else [-1]):
+            for slot in (range(4) if name in names[2:] else [-1]):
                 best=F(0);num=0
                 for q in qlist:
                     d=[at(dC,q,2**20,o)[0] for o in ((0,0),(1,0),(0,1))]
@@ -129,7 +129,7 @@ def full(world,frames,coeff):
                         D,DD,N=entire(J,d);dm=1+max(F(0),d[0])
                     else:
                         J=np.array([m.jet(k,q) for k in (slot,slot+1)]);M=(J[0]+J[1])/2;B=np.zeros(M.shape,object)
-                        for a,di in zip(coeff['control'][j,slot],[(2,0),(0,2),(2,2)]):
+                        for a,di in zip(coeff['control'][j,slot] if name==names[3] else (0,0,0),[(2,0),(0,2),(2,2)]):
                             if a:
                                 U=(m.jet(slot,q,di)+m.jet(slot+1,q,di)+m.jet(slot,q,tuple(-v for v in di))+m.jet(slot+1,q,tuple(-v for v in di)))/2
                                 B=B+F(float(a))*(U-2*M)
