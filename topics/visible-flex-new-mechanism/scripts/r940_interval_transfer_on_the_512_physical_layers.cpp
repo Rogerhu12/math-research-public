@@ -60,18 +60,18 @@ int main(int argc,char** argv){
     double fbound,bbound;
     if(kind!=0){
      const I U=Q/w,V=lam*w/(Q*r*r);
-     const double mu=ub(d*(m/r+std::max(U.b,V.b)));
-     if(mu>=.8)throw std::runtime_error("substep norm too large at "+std::to_string(si));
-     // e^mu <= 1/(1-mu); elementwise perturbation around the exact frozen flow.
-     const I e=I(mu)/(1-I(mu));
-     const double pu=mag(Q/w-Q/wm),pv=mag(lam*(w-wm)/(Q*r*r));
-     const I extra=d*(2*e+e*e)*std::max(pu,pv);
-     flow.a=flow.a+sym(extra.b);flow.d=flow.d+sym(extra.b);
-     flow.b=flow.b+sym(ub(d*pu+extra));flow.c=flow.c+sym(ub(d*pv+extra));
-     const I common=(1+e)*std::max(mag(f),mag(b));
-     const I factor=1/(1-m*d/r);
-     fbound=ub(factor*(mag(f)+d*U*common));
-     bbound=ub(factor*(mag(b)+d*V*common));
+     // Elementwise exponential of the nonnegative matrix with equal diagonals.
+     const I UD=d*U.b,VD=d*V.b,diag=d*m/r;
+     if(diag.b>=1 || ub(UD*VD)>=1)throw std::runtime_error("substep majorant too large");
+     const I e=1/((1-diag)*(1-UD*VD));
+     const I ju=d*mag(Q/w-Q/wm),jv=d*mag(lam*(w-wm)/(Q*r*r));
+     const I ee=e*e;
+     const double diagerr=ub(ee*(UD*jv+VD*ju));
+     flow.a=flow.a+sym(diagerr);flow.d=flow.d+sym(diagerr);
+     flow.b=flow.b+sym(ub(ee*(ju+UD*UD*jv)));
+     flow.c=flow.c+sym(ub(ee*(jv+VD*VD*ju)));
+     fbound=ub(e*(mag(f)+UD*mag(b)));
+     bbound=ub(e*(mag(b)+VD*mag(f)));
     }else{
      // f_rr=0 exactly, and g=w(f_r-mf/r).
      const I fleft=(flow.a*total.a+flow.b*total.c)+(flow.a*total.b+flow.b*total.d)*x;
@@ -88,7 +88,7 @@ int main(int argc,char** argv){
   }
   const I gain=total.a+total.b*x,at=total.a+total.b*mid;
   out.gainlo=mign(gain);out.gainhi=mag(gain);
-  if(out.gainlo==0)throw std::runtime_error("height changes sign over enclosure: stage "+std::to_string(si));
+  if(out.gainlo==0)throw std::runtime_error("height changes sign over enclosure: stage "+std::to_string(si)+" gain "+std::to_string(gain.a)+","+std::to_string(gain.b)+" input "+std::to_string(x.a)+","+std::to_string(x.b));
   // det(total)=1 for the true physical traceless system, for every fixed Q.
   const I bymid=(total.c+total.d*mid)/at;
   const double extent=ub(I(rad)/(I(out.gainlo)*out.gainlo));

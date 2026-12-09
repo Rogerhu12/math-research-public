@@ -71,9 +71,14 @@ def main():
         cells.append((r,h,high,low))
         r += 3*h
     constant = rational(".000001")
-    A = rational(".999").union(rational("1.001")) * (-arb(49)).exp()
-    ri = rational(".99").union(rational("1.01"))
-    vi = rational(".37").union(rational(".38"))*A
+    # exp(49)<=d7<=exp(49)+2. The physical IVP comparison is (9)--(11)
+    # in the actual infinite-tail cone theorem, evaluated at t=3/2.
+    unit_error=rational("1e-19")
+    A = (1-unit_error).union(1+unit_error)*(-arb(49)).exp()
+    rem=20*A**2
+    ri=1-rational("15/16")*A+(-rem).union(rem)
+    rem=20*A**3
+    vi=rational("3/8")*A-rational("9/256")*A**2+(-rem).union(rem)
     s7=(r+constant)/(ri-A*A)
     germ_width=s7*A*A
     w7=rational("1e-7")*s7*vi

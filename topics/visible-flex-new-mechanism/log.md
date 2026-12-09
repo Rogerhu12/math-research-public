@@ -324,3 +324,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:59 UTC，[五层全管闭环的Dirichlet下界及真实物步](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48367334703以20,660叶证(11,12)能量140/0>1.21336643584，任材图任共g误>.09639905638。48365612544的24/256世界物步降同网.471398→.452622。5/32真初相的三条路径有正像动，尚未给足两签。新物全管独验48367633057。
 
 - 2026-12-09 17:58 UTC：[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)；48356094309真实17步与独立119136点，48364925246真实6点通量检查。新512层有向传递覆盖整终锥及连续层。
+
+- 2026-12-09 18:02 UTC：512层首次有向运行48368523687在第512胞高度包跨0，未得模传递证。保原物及各胞，改逐分量Duhamel界和原已证Morse首喷展开，独核真终锥。
