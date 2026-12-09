@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","0217a30502532a6d3c1d243f8d77d5343b3b852d","b8b55d2341fe02dee0ef37461d5139119eb8c94f","af2026acd2305350f3330f7995a067aeaa96f97b","de2c10ac99cd068f690e49197d14f7107bc9c3c9","4756cb9a33c87ff6c5f172587f65a7485bfb953a","c0a3bb745b328f09e0e2b6a932cf2791765f7d3d","8417ad3012c22f0333feeef88220b4ae44ab87f2","9359b1b6b57cf6299b4d47a8c39aa55cc50f6432","ee0ae72d1128e90c55268aff6f468aa5e60428af"]:
+          for oid in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","0217a30502532a6d3c1d243f8d77d5343b3b852d","b8b55d2341fe02dee0ef37461d5139119eb8c94f","af2026acd2305350f3330f7995a067aeaa96f97b","de2c10ac99cd068f690e49197d14f7107bc9c3c9","4756cb9a33c87ff6c5f172587f65a7485bfb953a","c0a3bb745b328f09e0e2b6a932cf2791765f7d3d","8417ad3012c22f0333feeef88220b4ae44ab87f2","9359b1b6b57cf6299b4d47a8c39aa55cc50f6432","1d91ffb8d342a5257560bdd7dd1241456a114765"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
