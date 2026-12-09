@@ -1,0 +1,273 @@
+name: Evaluate both physical turning loads through the complete ordered material comparisons
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-ordered-two-turn-reactions.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+
+  MONITOR: |
+    parent=$$
+    (while sleep 2200; do
+       bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }
+     done) &
+    monitor=$!
+    trap 'kill "$monitor" 2>/dev/null || true' EXIT
+jobs:
+  panels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 205
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [-1, 1]
+        wing: [south, north]
+    env:
+      RULE_SIDE: ${{ matrix.side }}-${{ matrix.wing }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48229793236
+          artifact-ids: '16250060546,16249881685'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/work/correctors
+      - name: Open exact historical material inputs for this new local source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/work"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > original.zip
+          echo '3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  original.zip' | sha256sum -c -
+          python - <<'PY'
+          import os,shutil,zipfile
+          from pathlib import Path
+          names=['common','features']
+          if os.environ['SIDE']=='-1':
+              names+=['lower','radial']
+          with zipfile.ZipFile('original.zip') as directory:
+              for name in names:
+                  hits=[v for v in directory.infolist() if Path(v.filename).name==name+'.zip']
+                  assert len(hits)==1,(name,directory.namelist())
+                  with directory.open(hits[0]) as reader, open(name+'.zip','wb') as writer:
+                      shutil.copyfileobj(reader,writer)
+                  where=Path({'features':'features','radial':'matched-radial'}.get(name,'.'))
+                  where.mkdir(exist_ok=True)
+                  with zipfile.ZipFile(name+'.zip') as z:z.extractall(where)
+                  Path(name+'.zip').unlink()
+          PY
+          rm original.zip
+          tar xf "$(find . -name common.tar -print -quit)"
+          if [[ "$SIDE" == "-1" ]]; then
+            tar xf "$(find . -name lower.tar -print -quit)" trace interior
+            node "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          else
+            cp "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          fi
+      - name: Condense the selected source cell and both reusable flanks
+        env:
+          SIDE: ${{ matrix.side }}
+          WING: ${{ matrix.wing }}
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          python -u "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py" panels "$RUNNER_TEMP/work" "$SIDE" "$WING" "$RUNNER_TEMP/new"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/new/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ordered-turn-panels-${{ matrix.side }}-${{ matrix.wing }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/
+          retention-days: 7
+          if-no-files-found: error
+  terminal:
+    needs: panels
+    runs-on: ubuntu-24.04
+    timeout-minutes: 125
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - side: 1
+            artifact: '16258104877'
+            digest: '78be800954add562458962f961199fb15139ca9774ae280d3999c254a9684d04'
+          - side: -1
+            artifact: '16258591158'
+            digest: '3e4beff68058051bad2e65ba88b13fd73eafdd9e8fdaba82db0baf07273cdd82'
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Verify this entire preserved source segment archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: ${{ matrix.artifact }}
+          DIGEST: ${{ matrix.digest }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pair/old"
+          cd "$RUNNER_TEMP/pair/old"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT/zip" > reserved.zip
+          echo "$DIGEST  reserved.zip" | sha256sum -c -
+          unzip -q reserved.zip
+          rm reserved.zip
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ordered-turn-panels-${{ matrix.side }}-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/pair/new
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weights
+      - name: Assemble all original panels and extract the signed terminal matrices
+        env:
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          mkdir -p "$RUNNER_TEMP/pair/radial"
+          python - "$RUNNER_TEMP/weights" "$RUNNER_TEMP/pair/radial" <<'PY'
+          import hashlib, io, sys
+          from pathlib import Path
+          import numpy as np
+          p,=Path(sys.argv[1]).rglob('installed-weights.npz')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='3b722cd74c8817af821c1a154a2fd195e2625374f7814d920f07c919e7a15231'
+          with np.load(p,allow_pickle=False) as z:nodes=z['nodes']
+          b=io.BytesIO();np.save(b,nodes,allow_pickle=False)
+          assert hashlib.sha256(b.getvalue()).hexdigest()=='83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff'
+          np.save(Path(sys.argv[2])/'nodes-only.npy',nodes,allow_pickle=False)
+          PY
+          python -u "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py" terminal "$RUNNER_TEMP/pair" "$SIDE" "$RUNNER_TEMP/terminal"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/terminal/"
+          find "$RUNNER_TEMP/pair/new" -name '*.rules.jsonl' -exec cp {} "$RUNNER_TEMP/terminal/" \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ordered-actual-turn-terminal-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/terminal/
+          retention-days: 7
+          if-no-files-found: error
+  reactions:
+    needs: terminal
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ordered-actual-turn-terminal-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/terminal
+      - name: Compute the two directed material reactions and their cross terms
+        run: |
+          set -euo pipefail
+          python -u "$RUNNER_TEMP/science/r623_ordered_turn_material_reactions.py" reactions "$RUNNER_TEMP/terminal" "$RUNNER_TEMP/reactions"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/reactions/"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          work=Path(os.environ['RUNNER_TEMP'])
+          rows=[]
+          for base in (work/'terminal',work/'reactions'):
+              for path in sorted(base.rglob('*.rules.jsonl')):
+                  rows.extend(json.loads(line) for line in path.read_text().splitlines())
+          assert {r['job'] for r in rows}=={'panels','terminal','reactions'}
+          assert all(r['rootReadme']=='b9484a599d60e395cafa7258690df32bca330fc2' and
+                     r['topicReadme']=='7e2b93d66ee7dc61b0962cd6f2545dceb01daf12' for r in rows)
+          print('ALL_ORDERED_MATERIAL_PULLS',json.dumps(rows,sort_keys=True))
+          (work/'reactions'/'actual-pulls.json').write_text(json.dumps(rows,sort_keys=True)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ordered-two-root-material-reactions-${{ github.run_id }}
+          path: ${{ runner.temp }}/reactions/
+          retention-days: 7
+          if-no-files-found: error
