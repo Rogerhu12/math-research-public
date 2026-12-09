@@ -1,4 +1,4 @@
-name: Larger 6b811939 two-sided short-window actual static feasible designs
+name: Larger 6b811939 captured weighted static feasible designs
 on:
   workflow_dispatch:
   push:
@@ -16,13 +16,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Restore complete pure source and run all three original physical designs
+      - name: Restore complete pure source and run both original weighted physical designs
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          oid="fc97bdad38188bbfdb63e2c24cf266959b0ac25c"
+          oid="c56cbf6ce9690b6100d1e9767c394e0feb60cc40"
           raw=base64.b64decode(subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,"--jq",".content"]))
           assert len(raw)<100000
           assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
@@ -31,20 +31,23 @@ jobs:
           folder.mkdir(parents=True,exist_ok=True)
           for name,source in json.loads(raw)["files"].items():
               if not name.endswith(".js"):continue
-              if name=="../r389_receiver_core.js":target=root/"r389_receiver_core.js"
-              else:
-                  assert pathlib.Path(name).name==name
-                  target=folder/name
+              assert name=="r389_receiver_core.js" or (name.startswith("circle_front/") and pathlib.Path(name).name==name.removeprefix("circle_front/"))
+              target=root/name
               assert len(source.encode())<100000
               target.write_text(source)
           PY
           cd "$RUNNER_TEMP/larger-short-static-feasible/circle_front"
-          node static_window_feasible_fit.js | tee "$RUNNER_TEMP/larger-short-static-feasible/complete.log"
+          node - <<'JS'
+          const fs=require('fs'),trace=fs.createWriteStream('../complete.log');
+          console.log=(...args)=>{const s=args.join(' ');trace.write(s+'\n');if(s.startsWith('FEASIBLE_INPUT ')||s.startsWith('FEASIBLE_COMPLETE ')||s.startsWith('FEASIBLE_ALL_COMPLETE '))process.stdout.write(s+'\n');};
+          require('./static_window_feasible_fit').main();
+          trace.end();
+          JS
       - name: Preserve actual runtime controls and complete scalar receipts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-bidirectional-static-feasible-original-budgets
+          name: actual-captured-weighted-static-original-budgets
           path: |
             ${{ runner.temp }}/larger-short-static-feasible/complete.log
             ${{ runner.temp }}/larger-short-static-feasible/circle_front/feasible-runtime-*.json
