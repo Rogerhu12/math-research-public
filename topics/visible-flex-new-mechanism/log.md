@@ -277,3 +277,5 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 当前48188362906仍活跃、约04:58结束；现提前触发同一8ae463c0/2470ecfe同步源的下一320min有限维护。新独立concurrency组先实跑双partial clone/pull及根/题README差异检查，成功才验证旧run/head/path并退48188362906。旧未先取消；私QUEUE仍核本会话/2026-12-02进行中。此仅实际同步，无科学重算。
 
 - 2026-12-09 03:53 UTC C：48222779415/J148026892962/art16246344227，三次实际物理/度量联动接受，峰log到.155625，独立新增相与新物严格球法转移已接续。[记录](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)
+
+- 2026-12-09 03:54 UTC D：48223005888五个新物理步；48224057701/J148031215012定向证双签 $.30326416925/.46651097063D_0$、绝对去标 $.06749997$ 与指定注册下完整共同谱误差 $>.39930704789365$。独立焦/球过有限网，连续全管仍待付。[记录](results/R940-five-nonuniform-world-steps-on-both-endpoints-preserve-an-initial-diameter-bound-and-reduce-the-full-registered-torus-metric-error.md)
