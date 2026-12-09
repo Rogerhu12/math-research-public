@@ -1,0 +1,30 @@
+name: Certify a whole closed donor focus and its rotational normal tube
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/certify-the-closed-donor-focus-root-and-whole-tube-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_donor_second_mode_reflection_root_and_the_entire_closed_rotational_tube.py
+            /topics/visible-flex-new-mechanism/computations/certify-the-closed-donor-focus-root-and-whole-tube-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_donor_second_mode_reflection_root_and_the_entire_closed_rotational_tube.py' 'topics/visible-flex-new-mechanism/computations/certify-the-closed-donor-focus-root-and-whole-tube-20261209/request.json' directed-focus.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-closed-donor-focus
+          path: directed-focus.json
