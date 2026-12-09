@@ -334,3 +334,5 @@
 - [R940：十三帽控真败、较大外侧高度类与首Morse胞内部实体坡度自由](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md) — 48353947613只接受四极小真步；冻结其实际末帽改变首胞log w，保全端germ及无限尾。
 
 - [真实圆盘配准的调和坐标位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)，截断等周直接给面积控制的线性上界及刚极区的有限误差检验。
+
+- [旧首曲带的统一正误差](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)，正弯曲参数紧窗内，以局部双向紧化覆盖任意内帽。

@@ -290,3 +290,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 48353947613/J148481846924/art16309316284返回：三格SLSQP均不可行，四真步仅1/4096至1/65536，末残差(.759854,−.234569)，h2.56411814、独立采样κ2.484921；完整系数/源/参数/SHA已入[结论](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)。同文严格将R1.47/H2.7/rho.4类的r≥1上帽高度放宽到1.6，仍D<3.992。继续冻结这顶实际十三末帽，在首宽Morse胞内改log w并保入口/出口全germ及n≥2尾；不是再跑同一饱和平台空间。
 
 - 2026-12-09 17:08 UTC：[真实圆盘配准的调和坐标位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)已给完整证明。实际148物节点钟与真Dirichlet钟留待分辨，未借有限极点偏心作严格排除。
+
+- 2026-12-09 17:12 UTC：B已录真实148物及四项分导数，旧固定首曲带紧参数类的零误差下确界已排；87个新入口世界列独立接续，保固定平面圆领。
