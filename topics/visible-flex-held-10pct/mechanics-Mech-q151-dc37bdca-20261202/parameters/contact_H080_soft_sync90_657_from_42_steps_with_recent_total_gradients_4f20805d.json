@@ -1,0 +1,27 @@
+{
+  "schema": "q151-H080-657-recent-total-physical-v1",
+  "entry": [
+    "scripts/contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "6f7d9c85fb6321f0ba78240e6ec0e22560c9379e2a8828c09417dbf66e62d0b2"
+  ],
+  "legacy_worker": [
+    "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+    "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+  ],
+  "legacy_plan": [
+    "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+    "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a"
+  ],
+  "proposal_helper": [
+    "scripts/propose_H080_soft_sync90_657_from_recent_total_gradients_in_652_coordinates_4f20805d.py",
+    "3f62743aa932993a5874a0d9e9b3a67eabadedae3e2a403f54ef1e9186f216b5"
+  ],
+  "proposal_policy": [
+    "parameters/contact_H080_soft_sync90_657_recent_total_gradient_policy_4f20805d.json",
+    "1540edddcaa9c5c001d740e3531e329d6105b25fda0f1ec5eeeae11f6534756d"
+  ],
+  "initial_restore": [
+    "results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+  ]
+}

@@ -1,74 +1,76 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 540,
+  "batch": 541,
   "jobs": [
     {
-      "name": "H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
-      "script": "contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
-        "--plan-sha256",
-        "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "restore-H060-verified-K12-and-replay-original-K16-reference-order",
-      "script": "restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.json",
-        "--plan-sha256",
-        "5ab495e83137957fdacff163e9f220718da9a6f52934a89bfaa80b341252a93b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "read-H080-soft-free265-live-decisions-after-the-522-six-step-continuation",
-      "script": "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_free265_saved_tiles_and_live_decisions_after_the_522_six_step_continuation_4f20805d.json",
-        "--plan-sha256",
-        "862406ee438f325df7220b2f8d434038069e1841898de6ca1bedd2d32fb3f43e",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "receive-H080-soft275-original-537-failed-reader-JSON",
+      "name": "receive-rules-R27-JSON-from-original-successful-archive",
       "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H080_soft275_original_537_failed_reader_JSON_outputs_4f20805d.json",
+        "{task}/parameters/receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json",
         "--plan-sha256",
-        "ff76b57fa8c59e9ccf194df3eb4bfc33b124f6608b8f043db8c162bded04a64f",
+        "d7ea4070c115214208af9ac65992ad20becaaee4600fe22ee2ce2d875962ffce",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
       ]
+    },
+    {
+      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+      "script": "read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+        "--plan-sha256",
+        "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-soft-sync90-657-42-steps-and-original-i42-before-recent-total-directions",
+      "script": "contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+        "--plan-sha256",
+        "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0",
+        "--resume",
+        "{task}/results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+        "--resume-sha256",
+        "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_free265_continue_eight_accepted_decisions_and_the_registered_five_proposals_4f20805d.json",
+        "--plan-sha256",
+        "4bb16488cd73ff5507aaa912429ef1038dcf32d4e653a1c8f68e70bc42536035",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ],
+      "name": "H080-soft-free265-eight-accepted-decisions-and-five-saved-proposals",
+      "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "schema": "q151-read-H080-657-recent-total-v1",
+  "entry": [
+    "scripts/read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
+    "107897333f03134fe11a3b27e28b20fd82b9d67b7d20b7cf8e3ea6d50177d482"
+  ],
+  "producer": [
+    "scripts/contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "6f7d9c85fb6321f0ba78240e6ec0e22560c9379e2a8828c09417dbf66e62d0b2"
+  ],
+  "original_reader": [
+    "scripts/read_H080_soft_sync90_657_middle_membrane_work_and_common_grid_4f20805d.py",
+    "0469c139fd57b912077f0080e10b38b6adc11523b685c316b6fe83779c8d4047"
+  ],
+  "geometry_reader": [
+    "scripts/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+    "2960043a218c710f5007188c722daf0a3b8ed74157effcf26c5856e29bfa8cf9"
+  ],
+  "radius_reader": [
+    "scripts/read_H080_soft_sync90_657_field_and_signed_direction_model_quality_4f20805d.py",
+    "1cab8c34396fa5be05f6ba5115b1b8da7cd37078e6373597cf966b007ae4d153"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+    "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d_job.json",
+    "a8b10b940b8e3f75a24381a94aeeb619e46cffac81c77852d02fbc05d3701b01"
+  ],
+  "previous_restore": [
+    "results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+  ],
+  "expected_execution": null,
+  "archive": null
+}

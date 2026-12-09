@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+  "script": "read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+    "--plan-sha256",
+    "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

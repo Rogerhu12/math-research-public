@@ -1,0 +1,122 @@
+{
+  "schema": "q151-H080-soft-free275-519-snapshot-retirement-source-review-v1",
+  "physical_source": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "base_readback": [
+    "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+    "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+  ],
+  "actual_failed_readback": [
+    "results/runs/48245721990/extension-1-receive-H080-soft275-original-537-failed-reader-JSON/output/original_537_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "b0650a0fb5f2d4c9e07c0dbcc4bb6e3ced0bccec8afe476b510ef2b02381feb8"
+  ],
+  "source_archives": {
+    "current": {
+      "run_id": 48198843510,
+      "job_id": 147945675989,
+      "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+      "archive_id": 16253125197,
+      "archive_name": "q151-extension-48198843510-1-H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+      "archive_bytes": 647335,
+      "archive_sha256": "8579567510097bd18fe45f17c7e0523670511757774fdea93996166fd10e1ed7"
+    },
+    "prior": {
+      "run_id": 48180510588,
+      "job_id": 147881974526,
+      "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+      "archive_id": 16228536633,
+      "archive_name": "q151-extension-48180510588-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles",
+      "archive_bytes": 263037,
+      "archive_sha256": "89df6977ea02473c076a7f6c25f36074b455bda8b28986ea117af9cb7b793147"
+    }
+  },
+  "previous": [
+    "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7"
+  ],
+  "previous_state": [
+    "peak_field/states/ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371.npz",
+    28588,
+    "ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371"
+  ],
+  "middle_state": [
+    "peak_field/states/d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148.npz",
+    28576,
+    "d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148"
+  ],
+  "final_state": [
+    "peak_field/states/8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de.npz",
+    28591,
+    "8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de"
+  ],
+  "previous_pointer": [
+    "peak_field/progress.json",
+    11323,
+    "14f639e2a2fb32b0bda01eee7c52d6eb07be39869392c29b89b058093e0f724a"
+  ],
+  "previous_point": [
+    "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
+    "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6"
+  ],
+  "final_pointer": [
+    "peak_field/progress.json",
+    11324,
+    "eb0e0744e6178f628f9cf8e3ae7d14bb04b4490c151a8000c339ed99ab932cd2"
+  ],
+  "final_point": [
+    "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+    "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077"
+  ],
+  "known_prior_cursor": 768,
+  "known_current_cursor": 3616,
+  "total_source_tiles": 4436,
+  "source_chain": [
+    [
+      "scripts/contact_F15_30deg_fine_4f20805d.py",
+      "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+    ],
+    [
+      "scripts/contact_pressure_phase_stationary_4f20805d.py",
+      "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69"
+    ],
+    [
+      "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+      "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+    ],
+    [
+      "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+      "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef"
+    ],
+    [
+      "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+      "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+    ],
+    [
+      "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+    ],
+    [
+      "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+      "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+    ]
+  ],
+  "source_behavior": [
+    "The signed 519 restore copies every registered prior peak_field JSON/NPZ from its original producer archive using the prior signed output reference before entering the unchanged search.",
+    "The registered 519 producer adds four audit callbacks to the shared search. It invokes the original keep on accept.",
+    "The shared search retains its accepted points through the original phase-stationary keep, which calls the F15 snapshot writer and removes superseded saved_g5 arrays.",
+    "The original snapshot writes the new state and then progress.json, setting previous to the prior state signature. It removes exactly the old previous state when that file still has its own registered digest."
+  ],
+  "verified_during_current_read": [
+    "Read the complete official 519 ZIP, check the actual physical origin, and run the original 55e/e5ef checks for field, prior candidate bank, material cursor, trial coordinates, completed material evaluations, and live-gradient Armijo decisions.",
+    "Require exactly accepted decisions 0 then 3, with parent indices -1 and 0. Match both physical state byte triples, coordinates, travels and full observations to their completed candidates; check the final pointer names the middle state. Snapshot NPZ metadata contains the field and model, while the previous-state name is recorded by the pointer.",
+    "Only the registered 516 current state is eligible for the missing-member branch. Its prior member and its retirement remain explicit, separate from members actually present and eligible for restore. Every other missing-member test and the existing superseded-gradient rule remain active."
+  ],
+  "science": {
+    "new_material_integrals": 0,
+    "new_equilibria": 0,
+    "acceptance_rules_changed": false
+  },
+  "verification": "Source review only. The two accepted decisions and state arrays are verified from the signed physical ZIP when this reader runs."
+}

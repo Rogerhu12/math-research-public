@@ -1,0 +1,44 @@
+{
+  "schema": "q151-free275-519-signed-snapshot-retirement-readback-v1",
+  "entry": [
+    "scripts/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+    "e554152d5e8e6bce71eb7d79988911b3dc19eec8cb37858eb831a74918d07461"
+  ],
+  "base_reader": [
+    "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+    "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+  ],
+  "failed_reader_receipt": [
+    "results/runs/48245721990/extension-1-receive-H080-soft275-original-537-failed-reader-JSON/output/original_537_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "b0650a0fb5f2d4c9e07c0dbcc4bb6e3ced0bccec8afe476b510ef2b02381feb8"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+    "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free275_preserve_768_tiles_with_the_live_decision_gradient_4f20805d_job.json",
+    "d5d06c9b4dbdf321b270e977fc3360c1552517300d1ae694d023b1e3a0a7ed16"
+  ],
+  "reader_case": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+  "archive": {
+    "run_id": 48198843510,
+    "job_id": 147945675989,
+    "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+    "archive_id": 16253125197,
+    "archive_name": "q151-extension-48198843510-1-H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+    "archive_bytes": 647335,
+    "archive_sha256": "8579567510097bd18fe45f17c7e0523670511757774fdea93996166fd10e1ed7"
+  },
+  "expected_execution": [
+    48198843510,
+    147945675989,
+    "66fc37de9074d06872f1fcbb14426a014b9eadb2"
+  ],
+  "solver_step": "failure",
+  "original_manifest": null
+}

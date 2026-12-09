@@ -1,0 +1,36 @@
+{
+  "schema": "q151-H080-657-recent-total-scalar-inverse-policy-v1",
+  "history_window": 4,
+  "physical_size": 657,
+  "shell_allowed_size": 650,
+  "total_size": 652,
+  "spring_coordinates": 2,
+  "source_rule": "g5t512_rect8",
+  "positive_curvature_relative": 1e-9,
+  "maximum_unit_step": 1,
+  "direction_mode": "recent positive 652-total-gradient L-BFGS with scalar inverse seed",
+  "inverse_seed": "positive scalar identity",
+  "stored_shell_secant_y_used": false,
+  "protected_radius_mode": true,
+  "source_integrations_for_proposal": 0,
+  "original_inner": [
+    "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+    "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+  ],
+  "original_radius_helper": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "original_radius_policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "scientific_acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_change": 0.02,
+    "changed": false
+  },
+  "preserved_pending": "All existing directions, trials, decisions and material cursors use their original route and model.",
+  "step_coordinates": "Full signed alpha*delta; the first 650 coordinates equal the stored accepted secant_s. Both spring coordinates come from that same signed delta. Endpoint x/d and total gradients remain independently signed.",
+  "fallback": "Original complete shifted direction and its original unshifted quadratic model; no inverse matrix is stored."
+}

@@ -29,3 +29,13 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 第一Step6新增 `scripts/restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d.py`（6708 B/41279506…），按 `parameters/H080_soft_sync90_657_historical_semantic_page_locations_4f20805d.json`（4576 B/32f4d598…）还原旧516九页。完整原文固定Git、原/定位bytes/SHA/blob和原actual签名均在表中；只操作对应九条工作树路径，前后索引须相等。可单独执行恢复器的 `--verify-only`，或正常运行后使用旧消费者。当前537页面不在表中。
 
 275纯交付准确CASE加入两个Step6的现有早退集合，其它CASE恢复顺序保持。交付仍核原run/job/source、步骤结论、ZIP三签和真实成员，不运行原pure或物理求解。R26实pull和规则记录见run48067951205的extension-26-rules-refresh；README无差异。
+
+## 541的精确续算与纯读
+
+当前master只含三项：[参数与来源](notes/batch541_preserved_grip_work_and_total_gradient_continuations_4f20805d.json)保存各job完整路径/SHA。657真实原537 restore b5eb472f…绑定42步，旧i42继续；新近四个TOTAL梯度对仅产生未来提议，原能量验收及门槛保持。此独立producer的初始plan固定，后续恢复只在job的resume参数更新，不能换旧历史owner。native表只为新worker增加原始网格的同一保存入口。
+
+265沿原f67dec31…worker，plan只换真实prior_receipt与continued；无cursor的当前五候选仍保留，由原Epoch.group处理，不能臆造已有积分进度。275新pure读取原519 ZIP16253125197/647335 B/85795675…；540是失败pure JSON的交付来源，不能代替物理归档。新reader严格核指定旧state的退休链，其它来源与缺失检查均沿原e5ef177e…。
+
+旧487五页由scripts/restore_H080_soft_sync90_657_487_semantic_pages_4f20805d.py按parameters/H080_soft_sync90_657_487_semantic_page_locations_4f20805d.json在第一Step6恢复。表列固定Git完整原件及定位文件的bytes/SHA/blob；恢复只改工作树，前后索引须同。当前537页面不在表中。
+
+第四项仅从R27真实小ZIP取回rules.json；参数receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json逐项绑定真实run/job/attempt、步骤结论、ZIP三签，输出original_R27_reader/rules.json。两Step6只对此准确CASE早退，不影响275纯读或两物理续算。旧506三个actual已签侧页按parameters/H040_return105_506_semantic_record_locations_4f20805d.json在第一Step6恢复，helper及三签见本批记录。

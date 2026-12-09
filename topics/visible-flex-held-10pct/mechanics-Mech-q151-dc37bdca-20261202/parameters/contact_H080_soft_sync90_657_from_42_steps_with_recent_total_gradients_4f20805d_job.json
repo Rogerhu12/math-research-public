@@ -1,0 +1,26 @@
+{
+  "name": "H080-soft-sync90-657-42-steps-and-original-i42-before-recent-total-directions",
+  "script": "contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+    "--plan-sha256",
+    "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0",
+    "--resume",
+    "{task}/results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "--resume-sha256",
+    "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+  ]
+}

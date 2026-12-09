@@ -1,0 +1,36 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "case": "receive-rules-R27-JSON-from-original-successful-archive",
+  "original_execution": {
+    "run_id": 48067951205,
+    "job_id": 148127663849,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "attempt": 27,
+    "case": "rules-refresh"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48067951205,
+    "job_id": 148127663849,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "archive_id": 16259202378,
+    "archive_name": "q151-extension-48067951205-27-rules-refresh",
+    "archive_bytes": 1746,
+    "archive_sha256": "e688e6119a58c26705d6a82b19cb50664fd714f6bcbabd7c442923b19b574920"
+  },
+  "original_request": null,
+  "required_members": [
+    "rules.json"
+  ],
+  "output_prefix": "original_R27_reader",
+  "publication_budget_bytes": 25000
+}

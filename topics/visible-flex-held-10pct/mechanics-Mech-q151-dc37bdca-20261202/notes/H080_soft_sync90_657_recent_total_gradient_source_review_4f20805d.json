@@ -1,0 +1,166 @@
+{
+  "schema": "q151-H080-657-recent-total-source-review-v1",
+  "scope": "Future absent directions only; no physical or readback job is dispatched by this review.",
+  "implementations": [
+    {
+      "path": "parameters/contact_H080_soft_sync90_657_recent_total_gradient_policy_4f20805d.json",
+      "bytes": 1737,
+      "sha256": "1540edddcaa9c5c001d740e3531e329d6105b25fda0f1ec5eeeae11f6534756d"
+    },
+    {
+      "path": "scripts/propose_H080_soft_sync90_657_from_recent_total_gradients_in_652_coordinates_4f20805d.py",
+      "bytes": 17119,
+      "sha256": "3f62743aa932993a5874a0d9e9b3a67eabadedae3e2a403f54ef1e9186f216b5"
+    },
+    {
+      "path": "scripts/contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "bytes": 12532,
+      "sha256": "6f7d9c85fb6321f0ba78240e6ec0e22560c9379e2a8828c09417dbf66e62d0b2"
+    },
+    {
+      "path": "scripts/read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
+      "bytes": 22741,
+      "sha256": "107897333f03134fe11a3b27e28b20fd82b9d67b7d20b7cf8e3ea6d50177d482"
+    },
+    {
+      "path": "parameters/contact_H080_soft_sync90_657_recent_total_gradient_continuation_4f20805d_template.json",
+      "bytes": 1113,
+      "sha256": "8c744934bc799b2346b4c83731b1fd21e3af568409e94a7395e72ebce2b47547"
+    },
+    {
+      "path": "parameters/read_H080_soft_sync90_657_recent_total_gradients_and_original_material_sources_4f20805d_template.json",
+      "bytes": 1144,
+      "sha256": "952ec53ba2db699c0f11bfee8a6dd25e11aedade9d2bcd1b8a85ffe071c6c1c9"
+    }
+  ],
+  "physical_source": [
+    "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+    "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+    "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a"
+  ],
+  "inner": [
+    "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+    "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+  ],
+  "inner_request": [
+    "parameters/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.json",
+    "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6"
+  ],
+  "original_search": [
+    "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+    "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+  ],
+  "original_after": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "original_readback": {
+    "path": "scripts/read_H080_soft_sync90_657_middle_membrane_work_and_common_grid_4f20805d.py",
+    "bytes": 35833,
+    "sha256": "0469c139fd57b912077f0080e10b38b6adc11523b685c316b6fe83779c8d4047",
+    "git_blob": "18834705ae24e5ed0e1b216759785e7211f2cefd",
+    "fixed": "129ccfec1c908d30ada144aa09feadc167654a8e"
+  },
+  "current_record_from_root": {
+    "accepted": 42,
+    "primary_rect8_residual": 0.0399447582,
+    "pending_i": 42,
+    "alpha": 1,
+    "uniform": [
+      2218,
+      2218
+    ],
+    "rectangles": [
+      42,
+      95
+    ],
+    "restore": [
+      "results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+      "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+    ],
+    "note": "This pointer is not bound into either empty template. The actual latest received restoration is checked again when preparing a physical job."
+  },
+  "proposal_contract": {
+    "coordinates": {
+      "physical": 657,
+      "shell_allowed": 650,
+      "springs": 2,
+      "total": 652
+    },
+    "gradient": "The original direction.npz stores full g. Original 0469 search compares its raw hash with the same field's actual positive-order-8 projected_total.",
+    "steps": "Use original accepted alpha*delta, verify first650 bitwise against secant_s and use the same delta tail for both spring coordinates. Verify signed trial and decision endpoints. Do not assert subtraction of rounded endpoint d values reproduces alpha*delta.",
+    "differences": "TOTAL endpoint difference from the following signed direction.g, or the current original measured g. Never use stored shell secant_y as a TOTAL difference.",
+    "window": 4,
+    "filter": "Original 1e-9 relative positive curvature with finite positive norms and y squared.",
+    "seed": "Positive gamma I, gamma=(last selected s dot y)/(last selected y dot y), without legacy accumulated shell h.",
+    "direction": "Original full-radius cap on the 652-coordinate L-BFGS two-loop proposal; finite actual descent required.",
+    "curvature": "For delta=c*(-H_LBFGS*g), use -c*(delta dot g) as this inverse-model directional curvature. This is not the original h quadratic form or a measured tangent.",
+    "fallback": "No eligible pair, nonfinite or non-descent proposal: call the complete original direction(h,g,radius), retain its shift and unshifted h quadratic form.",
+    "existing": "Saved direction/trial/decision and partial material work never enter the new proposal call.",
+    "radius": "Only the new TOTAL mode is explicitly added to the original protected-mode branch. Old measured models and complete fallback retain their original mode and feedback.",
+    "acceptance": "Original full source, two springs, pose, 13 lengths, true energy Armijo, 2e-5 stationarity and original spatial/source comparisons unchanged.",
+    "models": "Content-addressed NPZ under original WORK; never overwrite old orphan bytes. Pure labels unreferenced model files uncommitted and infers no direction or acceptance from them."
+  },
+  "provenance": {
+    "outer_origin": "H080_657_recent_total_physical_origin.json",
+    "outer_restoration": "H080_657_recent_total_restored_workspace.json",
+    "outer_stop": "H080_657_recent_total_physical_stop.json",
+    "original_inner_origin": "H080_sync90_middle_membrane_physical_origin.json",
+    "current_job_not_forged_as_old": true,
+    "first_restore": "Requires real initial_restore with actual old measured-radius producer proof and real previous job. Later restore requires the new actual outer proof.",
+    "continuation": "Keep the bound physical plan fixed, including initial_restore; update actual --resume only. The original inner receipt retains its original entry/plan; recent_total_producer records the real new wrapper/plan/job/execution.",
+    "native_preload": "Before dispatch, add the new worker identity by cloning the current 290470 source row in the unified native-preload selector. Preserve its exact real artifact and target paths; this package does not modify the selector."
+  },
+  "pure_contract": {
+    "original_numeric_receive_unmodified": true,
+    "original_old_work_coverage_unmodified": true,
+    "old_quality_records": "Verify under original 79cf/290470 implementation and plan, separately from new models.",
+    "new_models": "Verify actual original g, accepted full step and retained650 prefix, endpoint TOTAL differences, recorded curvature selection, gamma relation, radius scale, model and actual original decisions.",
+    "two_loop_bitwise_replayed": false,
+    "floating_reductions_independently_replayed": false,
+    "original_matrix_reconstructed": false,
+    "complete_semantic_pages": "Use the existing original pages function for complete direction/quality/orphan records; every ordinary JSON is subject to the original 100000-byte writer guard.",
+    "new_source_integrations": 0,
+    "new_equilibria": 0
+  },
+  "static_checks": {
+    "source_anchors": [
+      {
+        "kind": "new direction call",
+        "text": "            delta,shift=direction(h,v[1],radius)",
+        "actual_count": 1
+      },
+      {
+        "kind": "new direction record",
+        "text": "            journal.write_arrays(path,dict(owner,shift=float(shift)),x=x,d=d,g=v[1],delta=delta)",
+        "actual_count": 1
+      },
+      {
+        "kind": "full corrector environment line",
+        "actual_count": 1
+      },
+      {
+        "kind": "full original decision line",
+        "actual_count": 1
+      },
+      {
+        "kind": "full two-line radius block",
+        "actual_count": 1
+      },
+      {
+        "kind": "original protected-mode line",
+        "text": "    protected = mode == 'new diagonally preconditioned projected gradient'",
+        "actual_count": 1
+      }
+    ],
+    "python_compiled": false,
+    "python_executed": false,
+    "physical_run": false,
+    "performance_measured": false,
+    "limitations": "Actual positivity and convergence improvement are unknown until the original physical producer reaches a new missing direction. No stored full inverse or new material evaluation is requested."
+  },
+  "review_note_is_execution_input": false
+}

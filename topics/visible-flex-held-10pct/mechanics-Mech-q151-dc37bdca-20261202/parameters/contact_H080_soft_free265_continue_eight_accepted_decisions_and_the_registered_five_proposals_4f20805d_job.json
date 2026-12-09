@@ -1,0 +1,16 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free265_continue_eight_accepted_decisions_and_the_registered_five_proposals_4f20805d.json",
+    "--plan-sha256",
+    "4bb16488cd73ff5507aaa912429ef1038dcf32d4e653a1c8f68e70bc42536035",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ],
+  "name": "H080-soft-free265-eight-accepted-decisions-and-five-saved-proposals",
+  "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
+}
