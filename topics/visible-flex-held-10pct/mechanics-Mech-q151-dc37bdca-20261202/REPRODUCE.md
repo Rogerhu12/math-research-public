@@ -87,3 +87,9 @@ Free50仍用573原job；精确geometry输入现在与native一样分有token准�
 本批另派四个纯读：两邻角用21130 B/c8c6082b…直接读取574已存17数组；每个2978 B的plan绑定原567六个raw、原1 N/mm刚度断言、真实job/origin/STOP和完整238 KB归档。np.generic递归转成原生标量修JSON输出类型；保存原NPZ逐字副本，material/contact/frame调用均0。活能量、旧投影、W和原尺度oracle未存或未加载，全部留null，不能补成通过结果。
 
 557两原pure入口保持：H8 sync ba9741b0…、H4 soft e8ab4657…；仅将真实run/job/source及七项ZIP填入原模板，不填模板不存在的manifest/solver字段。两参数2343 B/67ba6d06…与3028 B/2a6b373e…。H4 Step12失败不改变其10/11已成功的正式档。五job名称和argv已逐项按原workflow预检，max-parallel4允许第五项排队。
+
+## 578 实际存档与原文恢复
+
+[本批逐件三签](notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)登记15份历史汇总正文的完整固定Git来源；正常Step6先执行page3恢复器，数值脚本仍在原路径读取原bytes/SHA/blob。本次只追加确切名字，旧224项及原规则不变。没有从定位说明推导新的数值。
+
+H8同步返310°的新实场来自557物理归档16313551091，经577原reader逐件读回；完整12步历史、i12方向和短试步781块保持。H6完成档16307489998经577原pure核84批及全部66块；新的搜索参考矩阵与历史H0分开登记。两邻点577已产出JSON，后续只交付既成文件；Step12失败不触发重新积分。

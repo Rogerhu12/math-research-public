@@ -1,5 +1,9 @@
 # q151 薄壳工程验收缺口
 
+## 578 当前增量
+
+H8固定同步返310°已实读12步，r=6.922745806443195e−5仍未驻；i12短试步781/2218继续。H6原有序自然矩阵84/84已独立核完整，但尚无新4221平衡，原尺度及共同中面门继续开放。577两个邻点读数组成功、提交失败，先接收原JSON后才解释差值。其余原七项及两邻点门不变，详见[578三签记录](../batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)。以下较早编号记录保留其当时含义。
+
 会话 Mech-q151-4f20805d-20261202。原2e−5驻定、相邻2%门槛不变。[完整固定原件](https://github.com/Rogerhu12/math-research-public/blob/a4460e23d04dd6bca90cb9c297e4860c256e104f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md)（33536 B，SHA256 `9d51345121e65250c079cdddd01ae980191a126aae44811f74f23dd61f5e8f1d`）保存截至532全部分项、原数值和历史；[工程报告](../../REPORT.md)、[当前运行](../../HANDOFF.md)、[复现](../../REPRODUCE.md)。
 
 ## 仍须完成的原七项和两邻点

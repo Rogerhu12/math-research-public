@@ -10,10 +10,25 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 71122
-REGISTRY_SHA256 = "bdfacff32f88a48c56fb4a26462461a22a7a97309b1fc119d43ae32730e05df9"
+REGISTRY_BYTES = 75622
+REGISTRY_SHA256 = "9453ab27ea51f19bd85d183f9c8d1a9d08395a612e49910ddb6cc83b7a1e6f41"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
+    "contact_three_fixed_gap_measured_axes_4f20805d.json",
+    "contact_phase_nested_common_n8_t64_4f20805d.json",
+    "contact_L2_observed_4f20805d.json",
+    "contact_three_remaining_native_controls_4f20805d.json",
+    "contact_16_native_endpoint_closure_received_4f20805d.json",
+    "contact_H080_returned_phase_source_axes_4f20805d.json",
+    "contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json",
+    "contact_held_cycle_peak_sampling_4f20805d.json",
+    "contact_H060_source2048_H080_sync_pad_H020_second_turn_4f20805d.json",
+    "contact_H040_soft_295_275_G5_source_received_4f20805d.json",
+    "contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.json",
+    "contact_L2_release_poses_4f20805d.json",
+    "contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json",
+    "contact_H080_soft_sync_45_source_and_releases_received_4f20805d.json",
+    "contact_H020_fixed_90_and_sync270_H040_soft_sync115_actual_4f20805d.json",
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
     "free_shell_H150_four_thicknesses_actual_L2_zero_and_30well_received_4f20805d.json",
     "free_shell_H150_K25_two_cases_received_4f20805d.json",

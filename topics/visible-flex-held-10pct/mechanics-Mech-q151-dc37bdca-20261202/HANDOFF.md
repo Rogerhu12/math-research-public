@@ -1,5 +1,13 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
+## 578 当前接续（此前运行记录保留）
+
+最新固定科学回读在3b8bcf382124cbcbe0dd6e6d4e6f4d5f23183b94。H8同步返310°实际12步/r6.922745806443195e−5，i12短步α.2959931973444518已781/2218；根已准备原a85e外层及11c9 worker不变的下一输入，尚未派算。H6原pure15709 B/f51a130e…已核完整84批/66块，根已绑定原03f5矩阵交付器与afa8移动入口；新H0不冒作原2f4523，c357门仍保留。K32/K36真档保全参数已准备，随下一主清单派发。
+
+577两邻点Step7/10/11成功但Step12失败；447负责原样接收已完成小JSON，不能重做数组诊断。H4软pure148520079144自17:59:29仍Step6；根下一18:20整页查。428独占561 H4固定/573 H2原工况，18:02两案仍Step7，下次18:32。657新32源epoch继续准备，48步/740旧件和原i48保全；paired值用于有限精度接受，Neumaier补偿不能称严格误差上界。
+
+R42实际公开/私有pull17:50:52.368015/17:50:57.731848 UTC，三README未变；下一18:30:52.368请求job148526689598，期限18:50:52.368。原生下一18:21:17。当前page3为239行，17件净减973934 B。完整来源、当前场及准备输入见[578记录](notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)。
+
 完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [572来源](https://github.com/Rogerhu12/math-research-public/blob/39705b0648ab17787ec0a16c040f4354faf7e513/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json) · [复现](REPRODUCE.md)。
 
 ## 当前实场：657局部源精度
