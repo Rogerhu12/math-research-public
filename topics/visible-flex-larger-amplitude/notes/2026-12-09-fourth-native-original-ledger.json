@@ -14,6 +14,26 @@
       "three_diffs_empty": true,
       "topic_bytes": 199377915,
       "scientific_executions": 0
+    },
+    "R1527": {
+      "main": "508f57ac0861946c7b06172cb2d970dd7aa1f0c7",
+      "run": 48432071985,
+      "job": 148761037354,
+      "reads": [
+        [
+          "2026-12-09T23:37:04Z",
+          "b0deef81c01d68fb4e58d4902aebd4ca205fc90f"
+        ],
+        [
+          "2026-12-09T23:37:11.432905+00:00",
+          "06a90bcc3af2c68558f601881bb54d2020e2ed63"
+        ]
+      ],
+      "three_diffs_empty": true,
+      "topic_bytes": 199413072,
+      "source_packages": 2,
+      "literal_files": 4,
+      "scientific_executions": 0
     }
   },
   "osc": {
@@ -268,6 +288,9 @@
       "run": 48431093204,
       "job": 148757599390,
       "scope": "All62metadata entries and4full small sources read. Proposed5076B proof duplicates the full C2 arbitrarymeanF planar-latitude theorem, so no newR1530 or duplicate main proof."
+    },
+    "graph_potential_formulation": {
+      "scope": "New full physical graph height f and potentialU onfixedCartesianplane with hardtiltedinnerdisk/horizontaloutercollar. Hess_gU tracefree0 givesKillingY=JgradU and fullmovieR_-h X∘flowY. Residualr givesrelativeGramboundexp(2|h|r)-1. Smoothfields/actualflow/topological joins/fulltube stillmustbecomputed;notasolution."
     }
   },
   "glo": {
@@ -280,7 +303,16 @@
         "6b6e6213c29721f1462209e3afaca67f8e1551a0",
         7099
       ],
-      "scope": "Smallerwholeppm sufficientN3350/r.317orN3750/r.2801, plus exactfourmarkE3sup phasegatearccos4/17 ontheactualR1285clock. Conditionalfinitecontinuationtarget,notachievedmovie/refinement. Originalbudgetsunchanged."
+      "scope": "Classical exactconstantBohr-Favard givesN3350/r.317orN3750/alltimer.2801 forwholeppm IF actual projectedmovieexists. Exact originalfourlabelE3sup C4²=.32x+.1458x²/(2-x) clears20%atcosalpha4/17; midpoint1349/850<7/4givesR1286qualitativeimagewithout.30extra. .30onlyforimagegap1e-4. No largecontinuationorrefinement supplied;oldbudgetsunchanged.",
+      "result": "R1528"
+    },
+    "actual_alpha_world_trial": {
+      "source": [
+        "7ad3dec94e2e026c6d5bea8c0d84b9dc6a7067e2",
+        5776
+      ],
+      "budget": "New original two-waveR1285 full-XYZ periodic8x8basis withfixedg0/fourworldmarks,15x15training,39x41independent,10physicalalphas x12GN xup to45PCG/7backtracking. Allcompleted; nottheoldtenwaveLaurentRun165.",
+      "result": "IndependentGmax.00450441,.00914746,.0194210,.0426079,.0843837,.146760,.234106,.316988,.361539,.395124 atalpha .025,.05,.1,.2,.35,.55,.8,1.05,1.2,arccos4/17. TerminalindependentRMS.18953065. No wholemetric/tube; literalreturnandvenue receiptpending,do notinventnative run."
     }
   },
   "operations": {
