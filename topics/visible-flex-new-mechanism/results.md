@@ -64,3 +64,5 @@
 - [R940 全真弧长芯的实际连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)：5210112连续矩形、318层无失败；同一3e8位置到真GC的C0<6.908e−11、一阶<3.548e−8、二阶已逐项包围，归一化Gram转移<1.004e−7；外帽与闭族不随之完成。
 
 - [新解析椭圆腰与完整圆极盘](results/R940-an-analytic-elliptic-waist-and-two-complete-round-polar-faces-give-a-thick-moving-input-with-one-free-annulus.md)给出同一闭体真管≥.98、D<9.70、同相材幅≥3.05、去标像差>0；全圆极盘/回转领、整腰和正宽真负肩已具同g，余一个含镜副本的软环要达全角无关。曲率半径1.13863–23.24417。[高斯双体积分](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)保证任一小刚动扫盘+严格裸宏/管即可同相真变像，免特定R300或质心条件。
+
+- [两个整曲率与正Gauss质量严格通过的新闭环目标](results/R940-two-registered-torus-densities-have-directed-global-curvature-and-positive-gauss-mass-after-exact-area-normalization.md)，329084站、73时；[两张实际嵌入曲面的全三Gram参照](results/R940-two-embedded-reference-metrics-tested-against-the-full-registered-four-step-torus.md)，153223独立站。
