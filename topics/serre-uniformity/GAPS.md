@@ -68,6 +68,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 3. 路线判断与登记边界
 
+**R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups**（已证明；结构性Selmer消费者）：[完整证明](results/R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups.md)。任实际K及同K全部已达N，在同一Mestre扭上于两指定惰极取t≈+1/−1浅一层，两点的真实component矩阵行为±(1,−1)、±(1,1)，行列式为单位。其余极点局部可除，配对互反迫ordinary Sel_N(C^K)在两选位皆零，并给strict-U的裂商(Z/N)²。未选split-K、奇极深、q≡1(4)或本地全二挠之位可在同族使双方finite条件为零，从U删除；余strict位全被两选极包含时就是ordinary两群的裂正合列。R1890已有任K单极商不重计；仍须同一扭上伴侣非零局地类，未给G1绝对界。
+
 **2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。
 
 **R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity**（已证明；路线边界）：[完整证明](results/R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity.md)。路线边界，非G1新增覆盖：C own-good、p>3，独立Heegner域H上残像p′且绝对不可约时，任split multiplicative q有p|c_q即迫basic y_H全球p可除，SS亦适用。亲验Jetchev connected条件与Howard比较，Matar–Nekovář primitive定理给一维Selmer，level-p component quotient直接为Fp，不误用高层m>v_p(c_q)。Poitou–Tate产生反号dual类，prime-to-p残像下显式双class Chebotarev及单非零局地pairing矛盾。两原rotation curves若各有primitive basic迹，其multiplicative poles必须K-split且两支nonsplit；同为additive的pole不受此推论限制。只给首层全球可除，不声称全P或全Tamagawa乘积整除。

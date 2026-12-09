@@ -28,7 +28,7 @@ height_recover转任意原E的实际Selmer类与两点桥；不能用Mestre泛�
 
 本地全文检索发现Moon-Black 2612.00111已在2026-12-07完整六幂交域note与实际cubic phase消费者引用；auxiliary_orbits先比对原覆盖，避免重计。height_recover核查2612.02165分裂Kummer密度的指定素集与混合二扭边界。root已核2612.01909v1 §20.3的D_Q为所有root-group平均之和，在本题cubic cuspidal表示上为零，不能给G12；不登记为新增排除。
 
-本地推送前同步：actual git pull --rebase于2026-12-09T19:20:58.784486+00:00完成，已读origin/main提交0c3c50aa9a73b00a24ba942959463e4814b82a52；公根/题README blob核对无变。
+本地推送前同步：actual git pull --rebase于2026-12-09T19:30:00.398911+00:00完成，已读origin/main提交0772b444bbe7a89d15e34e90cc417ddf4d94cd2e；公根/题README blob核对无变。
 
 ## 新完成：任p≡1(3)的辅助五像
 
@@ -36,4 +36,11 @@ height_recover转任意原E的实际Selmer类与两点桥；不能用Mestre泛�
 
 root亲读Zywina 1508.07660 §1.3/Th1.4的G9生成元和全分类，核所有q（含2/3/5/own p）的相对惯性。auxiliary_orbits另核模11/13同论仅重述旧空支，不登记新覆盖。Moon–Black 2612.00111v2 Lem7.13的2处附加证明有独立反例，未用于此命题，也未声称推翻其奇数level应用。
 
-下一条完整稿为本地two_inert_mestre_selmer.md：任K、至多二选惰性原极点的ordinary伴侣Selmer定位零及strict-U裂正合列；root已全文核，待单独登记推送。global指出旧−2 conic点在新选t≈±1处必为可除，不能拼旧primitive局地条件。私仓已浅部分克隆，原生pull第一次180秒超时后自动退避重试；最近已完成私pull仍18:46:47Z，队列本会话进行中已本地核。
+
+## 新完成：同一Mestre扭的两个指定惰极
+
+**R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups**（已证明；结构性Selmer消费者）：[完整证明](results/R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups.md)。任实际K及同K全部已达N，在同一Mestre扭上于两指定惰极取t≈+1/−1浅一层，两点的真实component矩阵行为±(1,−1)、±(1,1)，行列式为单位。其余极点局部可除，配对互反迫ordinary Sel_N(C^K)在两选位皆零，并给strict-U的裂商(Z/N)²。未选split-K、奇极深、q≡1(4)或本地全二挠之位可在同族使双方finite条件为零，从U删除；余strict位全被两选极包含时就是ordinary两群的裂正合列。R1890已有任K单极商不重计；仍须同一扭上伴侣非零局地类，未给G1绝对界。
+
+root逐核全文及§4四种删除strict位的条件。真正未付：同一扭曲上伴侣Selmer类在选位非零；R1890单极已付，旧−2 conic的Q在t≈±1局地为smooth二挠因而奇N可除，不可拼接。任整J、全部split poles、ordinary units相消与孤立任大p仍开。global保持全局专职；height_recover继续真实单位类消费者；auxiliary_orbits回到G12两条指定cubic cuspidal行的整N生成。
+
+原生私pull已连续180秒超时三次，继续恢复；浅clone的非sparse-index达153MB，正尝试只保根文件的sparse-index和有界深度pull。私队列现读仍本会话进行中；最近完成私pull仍2026-12-09T18:46:47Z/a39747eb03bb2d02c9812da7000687fa303afe64。
