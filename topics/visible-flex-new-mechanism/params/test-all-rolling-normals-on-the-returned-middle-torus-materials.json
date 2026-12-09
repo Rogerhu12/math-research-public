@@ -1,0 +1,18 @@
+{
+  "geometry_run": 48216376570,
+  "supplement": 48218972674,
+  "source_stage": 3,
+  "mid_phase": "1/2",
+  "raw_reach_lower": "2/25",
+  "raw_ray_signed_distance": "17/625",
+  "centered_difference_step": "1/512",
+  "dyadic_position_quantization": "2^40",
+  "unconstrained_normal": "rank-three rational slab polytope, every compatible signed triple",
+  "radius_tests": [
+    "updated_initial_diameter_lower/10",
+    "191/200",
+    "19/20"
+  ],
+  "source": "34cea85fe03c3c207f84fa9fa61a7bef12de46a0",
+  "cpp": "bf2b64cd1ec98b301725a6dad497ae0711ab6dbc"
+}
