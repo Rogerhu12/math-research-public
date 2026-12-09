@@ -67,7 +67,8 @@ def clock_mark(hp,g,side):
 
 
 def lifted_score(geo,hr,cfg):
-    return cfg['geometry_weight']*geo['defect']+np.sqrt(max(1.e-12,hr['merit']))
+    return (cfg['geometry_weight']*geo['defect']+np.sqrt(max(1.e-12,hr['merit']))
+            +cfg['harmonic_macro_weight']*max(0.,cfg['harmonic_macro_target']-hr['registered_four_mark_ratio']))
 
 
 def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
@@ -75,7 +76,7 @@ def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
     rows=[];rhs=[]
     rho=rep['radius'];D=rep['diameter']
     def add(A,d,n,limit):
-        A=np.atleast_2d(A);block=np.zeros((len(A),k+3));block[:,:k]=A;block[:,k]=d
+        A=np.atleast_2d(A);block=np.zeros((len(A),k+4));block[:,:k]=A;block[:,k]=d
         if n:block[:,k+n]=-1
         rows.append(block);rhs.append(np.broadcast_to(limit,len(A)).copy())
     vals=core.calc_values(met,rho)
@@ -89,11 +90,9 @@ def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
     _,close=pair.cross_lids(J[:,0],met,rho,True)
     for ii,jj,X,Y,dr,cut in close:
         add(free.scatter(w,cols,ii,X)+free.scatter(w,cols,jj,Y),dr*cfg['ratio'],2,1.e-5-cut)
-    W,der=pair.pole(w.ref,p,A)
-    macro=np.zeros((1,k));macro[0,:5]=-der/D
-    add(macro,W/D**2,0,W/D-min(.303,rep['macro_four_mark_at_prescribed_pole']-.00001))
     B=hp['harmonic_pole_horizontal_radius'];fac=(1. if B<np.sqrt(2)*A else 0.)-np.sin(1/128)
-    add(-fac*hB/D,clock_mark(hp,rep,side)/D,0,clock_mark(hp,rep,side)-min(.303,clock_mark(hp,rep,side)-.00001))
+    mc=clock_mark(hp,rep,side)
+    add(-fac*hB/D,mc/D,3,mc-cfg['harmonic_macro_target'])
     width,i,j,u,v=pair.widths(J[:,0],dirs,cfg['cube'])
     pick=np.argsort(width)[-80:];F=np.zeros((len(pick),k))
     for idx,X in [(i[pick],u[pick]),(j[pick],v[pick])]:
@@ -104,9 +103,9 @@ def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
     add(F,-1.,0,D-width[pick])
     # True linear loading from the two solved disk potentials. It has no target-metric parameters.
     obj=np.r_[gradient/(2*np.sqrt(max(1.e-12,hp['merit']))),0.,
-              cfg['geometry_weight'],cfg['geometry_weight']]
+              cfg['geometry_weight'],cfg['geometry_weight'],cfg['harmonic_macro_weight']]
     add(gradient,0.,0,max(.000015,.003*hp['merit']))
-    bounds=[(-trust,trust)]*k+[(-.12,.12),(0.,None),(0.,None)]
+    bounds=[(-trust,trust)]*k+[(-.12,.12),(0.,None),(0.,None),(0.,None)]
     sol=linprog(obj,A_ub=np.vstack(rows),b_ub=np.concatenate(rhs),bounds=bounds,
                 method='highs',options={'time_limit':95})
     return (sol.x[:k] if sol.success else None),sol.message
@@ -154,7 +153,7 @@ def main():
             trial=bank.evaluate(p2,co2);mm,gg=geom(bank,trial,p2,dirs,side,cfg)
             vv=core.calc_values(mm,gg['radius'])
             for z in (2,3):keep[z].update(map(int,np.argpartition(vv[:,z],-25)[-25:]))
-            if gg['height_floor']<=-.40 or gg['rank']<.04 or gg['macro_four_mark_at_prescribed_pole']<min(.30012,g['macro_four_mark_at_prescribed_pole']-1.e-9):continue
+            if gg['height_floor']<=-.40 or gg['rank']<.04:continue
             if cfg['geometry_weight']*gg['defect']>score:continue
             hh=intrinsic(*hbank,p2,co2,cfg,False)
             hh['registered_four_mark_ratio']=clock_mark(hh,gg,side)
