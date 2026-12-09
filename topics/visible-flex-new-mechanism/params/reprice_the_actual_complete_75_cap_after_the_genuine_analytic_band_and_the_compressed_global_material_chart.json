@@ -1,0 +1,17 @@
+{
+  "actual_base": 48367203778,
+  "actual_installed_true_band": 48369428133,
+  "chart_compression_radius": "1-2^-28",
+  "disks": [
+    [
+      81,
+      146
+    ],
+    [
+      169,
+      270
+    ]
+  ],
+  "common_chart_source": "6536d9299ffffb7fbfdf9241c8ea8e1ac5c013e0",
+  "source": "3400b65d51f59c8782518fca109e6ec8c2078e79"
+}

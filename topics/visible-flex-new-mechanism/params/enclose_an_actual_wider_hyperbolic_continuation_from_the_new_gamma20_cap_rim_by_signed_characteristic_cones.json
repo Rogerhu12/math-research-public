@@ -1,0 +1,17 @@
+{
+  "actual_corrected_rim_run": 48365132421,
+  "full_bicollar_physical_run": 48367203778,
+  "genuine_band_radius_work": 1.01,
+  "angle_intervals": 8192,
+  "dyadic_bits": 39,
+  "requested_widths": [
+    "1/1024",
+    "1/256",
+    "1/64",
+    "1/32",
+    "1/16",
+    "1/8",
+    "1/4"
+  ],
+  "source": "3400b65d51f59c8782518fca109e6ec8c2078e79"
+}
