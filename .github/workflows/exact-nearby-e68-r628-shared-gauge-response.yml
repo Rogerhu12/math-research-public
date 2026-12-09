@@ -1,0 +1,71 @@
+name: Evaluate the two physical constraints and the complete controlled source in one weight
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-shared-gauge-response.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_shared_gauge_response.py
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the current rules and compile the complete signed functional
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the two rational upper forms and measured principal weights
+        run: |
+          mkdir -p "$RUNNER_TEMP/data"/{trial,rank,source,native}
+          cd "$RUNNER_TEMP/data"
+          while read -r id dir sha; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            echo "$sha  $id.zip" | sha256sum -c -
+            if [[ "$dir" == trial ]]; then
+              unzip -j -o "$id.zip" '*selected-cells.tar.gz' -d trial
+              unzip -j -o "$id.zip" '*retained-cell-squares.npz' -d rank
+            else
+              unzip -q "$id.zip" -d "$dir"
+            fi
+            rm "$id.zip"
+          done <<'SOURCES'
+          16281137145 source 809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e
+          16273054614 trial 572207faeb598f885c81605b2b561a9a33688a263e7cd4829d91eec2adbd4a90
+          16281650406 native 8f39fe25cf4633abe0fc86bba32df522d77f9e097f623ea77489fe96168c0fba
+          16258440697 native 85659e63d161c94b60099cd9e262dd67e85786c03ec4602c84c7a5edbd00c63c
+          SOURCES
+      - name: Combine the complete source with the genuine constraint covariance
+        run: |
+          python "$SCI" "$RUNNER_TEMP/data" "$RUNNER_TEMP/result/shared-gauge-response.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-source-and-constraint-response-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
