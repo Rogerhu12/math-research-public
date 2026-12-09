@@ -57,7 +57,7 @@ jobs:
         run: |
           python -m pip install -q numpy
           python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
-          python -c 'import hashlib,pathlib; assert hashlib.sha256(pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py").read_bytes()).hexdigest()=="30c78f8e232c5f93d7c04d82e0bb7985ea15ac4b51cd9b6db21352ed77346696"'
+          python -c 'import hashlib,pathlib; assert hashlib.sha256(pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py").read_bytes()).hexdigest()=="9d7da19268b8e0a34177b606224a8c60a7b74733412b7e76636076fff95e535d"'
           python - <<'PY'
           from pathlib import Path
           import sys,json
