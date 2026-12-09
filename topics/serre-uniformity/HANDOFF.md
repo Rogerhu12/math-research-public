@@ -25,3 +25,13 @@ root推导并逐项追踪BW全部常数，仅依support数量r；global独立审
 本次实际同步：run48167530304/job148272855794 actual git pull --rebase：公2026-12-09T11:49:21Z已读cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8，私2026-12-09T11:55:06Z已读cd331b6497f993277ed1483045fcc0c361bb06ef；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：two_ramified_denominator_powers
+
+**R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family**（已证明）：[完整证明](results/R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family.md)。对任奇 $t=9u$、$D_0=12u^2-1$ 的全部素赋值 $r_q$ 奇、真实二分三次域 $F_t$，若原 $\mathrm{den}J=D_0^e$，不加任何异常表示假设即证明充分大 $t$ 只有 $e=1,3$；$e=3$ 唯一 $J=256t^2(t^2+54)^3/(4t^2-27)^3$，两分母指数都有真实原曲线实现。把原 $w$ 真实除以 $V^e$ 后，三单位全局指数由arch BW控制；分歧处三个对数的固定degree4 Padé矩阵恒det $S^{12}$，所有原分母素给同一整数的 $D_0^6$ 整除，含固定坏素；Yu原刊定理的真 $e_{\mathfrak q}=2,f_{\mathfrak q}=1$ 上界迫 $e\le11$，小指数再用全q有理范数迫 $e=1,3$。Schinzel–Tijdeman Cor1 使 $\gcd r_q=1$ 对充分大 $t$，故实际全层 $N\mid e\gcd r_q$ 排全部 $p>37$，无 $p\mid t$、class或固定素支撑前提；余有限 $t$ 由真pole的 $N\mid q^2-1$ 给全 $N$ 有效绝对界。额外分母块和各q独立指数仍保留。
+
+root逐字复核2e39d258ccbd8a2ab581b44c444a439a19dce957全部17381字并独推三局部对数方向、S参数变换、same-integer整除与e3真实root变换；root在V8独立重算12×12矩阵det=84 mod1009，aux和global各独立全文复核并独算同证书。root直接打开Yu原刊pp337–339及Schinzel–Tijdeman1976 p199 Cor1，核f=1、添i不改completion、无multiplicative-independence附加前提及两个simple roots有效有限性。固定C收全部小分母损失，即使D0仅含11/13亦不丢。旧一般Tate、phase-mass与D增长界不重计；本条新排任大真实F/原J及p不除t的完整规定分母支。
+
+本次实际同步：run48167530304/job148272855794 actual git pull --rebase：公2026-12-09T11:49:21Z已读cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8，私2026-12-09T11:55:06Z已读cd331b6497f993277ed1483045fcc0c361bb06ef；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
