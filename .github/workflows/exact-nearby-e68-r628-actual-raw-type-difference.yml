@@ -1,0 +1,145 @@
+name: Measure the raw and type-fixed derivatives on the actual R628 closed direction
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-actual-raw-type-difference.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Verify the two inputs and check the reader
+        run: |
+          set -euo pipefail
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_actual_raw_type_difference.py
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16256655921" --jq .digest)" = sha256:f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16225684784" --jq .digest)" = sha256:07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343" --jq .digest)" = sha256:3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          python -m pip install --only-binary=:all: numpy==2.2.6 requests
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48244898832
+          name: all-material-real-jets-48244898832
+          path: ${{ runner.temp }}/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - name: Measure the compact physical difference on all modes and prescribed tests
+        run: |
+          set -euo pipefail
+          python - "$GITHUB_REPOSITORY" "$RUNNER_TEMP/features" <<'PY'
+          from pathlib import Path
+          def fetch_member(repo,artifact,folder):
+              # Read only the original feature member of the retained archive.
+              import io
+              import os
+              import zipfile
+              import requests
+              ses=requests.Session()
+              response=ses.get(f'https://api.github.com/repos/{repo}/actions/artifacts/{artifact}/zip',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']},
+                  allow_redirects=False,timeout=60)
+              if response.status_code not in (302,307):
+                  raise ValueError(('artifact redirect', response.status_code))
+              url=response.headers['Location']
+          
+              def part(a,b):
+                  with ses.get(url,headers={'Range':f'bytes={a}-{b}','Accept-Encoding':'identity'},
+                               stream=True,timeout=90) as r:
+                      if r.status_code!=206:
+                          raise ValueError(('missing range',r.status_code))
+                      prefix,size=r.headers['Content-Range'].split('/')
+                      if prefix!=f'bytes {a}-{b}':
+                          raise ValueError(('wrong byte range',prefix,a,b))
+                      buf=r.content
+                      if len(buf)!=b-a+1:
+                          raise ValueError('short ZIP range')
+                      return buf,int(size)
+          
+              _,length=part(0,0)
+          
+              class RangeFile(io.RawIOBase):
+                  def __init__(self):
+                      self.pos=0
+          
+                  def seekable(self):
+                      return True
+          
+                  def seek(self,offset,whence=0):
+                      self.pos=(0,self.pos,length)[whence]+offset
+                      if self.pos<0:
+                          raise ValueError('negative archive offset')
+                      return self.pos
+          
+                  def tell(self):
+                      return self.pos
+          
+                  def read(self,size=-1):
+                      stop=length if size<0 else min(length,self.pos+size)
+                      if self.pos>=stop:
+                          return b''
+                      if stop-self.pos>16000000:
+                          raise ValueError('unexpected archive metadata length')
+                      data,n=part(self.pos,stop-1)
+                      if n!=length:
+                          raise ValueError('archive changed')
+                      self.pos=stop
+                      return data
+          
+              folder.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(RangeFile()) as z:
+                  for target in ('features.zip',):
+                      names=[i for i in z.infolist() if Path(i.filename).name==target]
+                      if len(names)!=1 or names[0].file_size>16_000_000:
+                          raise ValueError(('ambiguous archive member',target))
+                      (folder/target).write_bytes(z.read(names[0]))
+          import hashlib
+          import sys
+          import zipfile
+          folder=Path(sys.argv[2])
+          fetch_member(sys.argv[1],16222497343,folder)
+          data=(folder/'features.zip').read_bytes()
+          if hashlib.sha256(data).hexdigest()!='a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d':
+              raise ValueError('different signed physical meridian features')
+          with zipfile.ZipFile(folder/'features.zip') as z:
+              paths=[n for n in z.namelist() if Path(n).name=='energies.bin']
+              if len(paths)!=1:
+                  raise ValueError('ambiguous meridian energy member')
+              (folder/'energies.bin').write_bytes(z.read(paths[0]))
+          PY
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_actual_raw_type_difference.py "$RUNNER_TEMP/field/all-material-real-jets.npz" "$RUNNER_TEMP/geometry/full-material-coefficient-budgets.json.gz" "$RUNNER_TEMP/features/energies.bin" "$RUNNER_TEMP/joint"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-closed-direction-raw-type-${{ github.run_id }}
+          path: ${{ runner.temp }}/joint/
+          if-no-files-found: error
+          retention-days: 7
