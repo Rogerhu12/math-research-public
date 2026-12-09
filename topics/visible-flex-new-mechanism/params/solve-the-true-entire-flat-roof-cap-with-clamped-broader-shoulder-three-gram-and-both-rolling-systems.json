@@ -1,0 +1,15 @@
+{
+  "source_commit": "0a5e4e972e55adb5c795a13cb122b993133e1ae7",
+  "parent_shoulder": 48285914252,
+  "parent_world": 48290597864,
+  "parent_artifact": 16275774374,
+  "parent_digest": "f839bc367d38764dc9436d62703441cae4aaeb3bae7f43a5e916b3da3fa8fc3c",
+  "cap_radial_cells": 17,
+  "angular_harmonics": 7,
+  "maximum_iterations": 11,
+  "hard_edge_positions_and_twojets": "preserved exactly by deleting the first three endpoint B-spline columns",
+  "physical_guards": "both focal directions and full ordered ordinary and opposite rolling pairs on the complete mirrored surface sample",
+  "requested_D": 10.1,
+  "requested_r": 1.01,
+  "comparison": "positive logarithmic radial speed and radius over every ring, Euclidean polar neighborhood with common scale"
+}
