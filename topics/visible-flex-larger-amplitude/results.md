@@ -36,3 +36,5 @@
 - [R1473](results/R1473-a-qualitative-fixed-curvature-strain-gap-from-elliptic-signs.md): incompatible fixed endpoint elliptic signs force some positive metric-error gap under uniform curvature. No numerical tolerance is excluded.
 
 - [R1474](results/R1474-a-bounded-global-gauss-bridge-between-the-registered-endpoints.md): the actual registered R1470 shapes admit a whole smooth Gauss bridge with their curvature ceiling. Full Codazzi and intermediate positions remain unpaid.
+
+- [R1475](results/R1475-thick-polarized-endpoints-with-matched-total-mean-curvature.md): new thick common-g endpoints exactly match total mean H and admit a bounded all-time Gauss+mean-H tensor bridge. Codazzi and the actual common-g position movie remain open.
