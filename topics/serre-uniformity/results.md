@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window**（已证明）：[完整证明](results/R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window.md)。同一原首逃p^{h+1}，split浅极D保留St，惰浅极R满足v_p(q+1)>h时其q²中间与两端cusps全部保留相同最低π阶和首单位项。因而B*=⌊I(L)/(6·2^{e0+|D|}∏_{q∈R}(q+1))⌋，真实good惯性首逃或深pole共振必在此窗，同K层积2N_K−1≤B*，小pole被排时N_K²≤4B*。给出任U⊂R的同时中间cusp矩阵、翻转误差在p|L时的积分控制及全部width，未把inert St商误当整个W切空间；原导子和浅极仍变化。
+
 - **2026-12-09-ordinary-double-points-marked-by-the-original-cartan-torsion**（已证明）：[完整证明](notes/2026-12-09-ordinary-double-points-marked-by-the-original-cartan-torsion.md)。同一原反等距Cartan图的genus2 Jacobian，经补同源u到E²：统一大p后像恰有p²−1个普通节点，全部非挠，{±节点}与原ker(u)\{0}/±真Galois等变，故其Kummer标记有同一实际Cartan域mod±的剩余域。Baker–Poonen+已刊GGK对C³差像deg≤768给三点torsion packet差阶的一致界，再由Merel和原K上椭圆子簇/商排三重与相切。任有限秩Γ内节点满足2#nodes≤c(2,2)^{1+rankΓ}，原标记张成秩≫logp；同域上各实际δ扭的秩和同受下界。变化域/节点秩没有上界，未排G1。另校正Gao–Gu的Q(i)-simple分支并保留其高度条件，三新预印本不作证明输入。
 
 - **R2119-an-external-prime-product-bound-for-the-two-fixed-cubic-cartan-rows**（已证明）：[完整证明](results/R2119-an-external-prime-product-bound-for-the-two-fixed-cubic-cartan-rows.md)。固定两原C行的同位共同理想下降到实cyclotomic域：e=k mod2、U=(E1−E2)/(ζp−ζp^{-1})^e整，脱p理想范数J|gcd(M_B,M_G)，每允许q的坏频率及深度正由各实素位min(vB,vU)计，避免rational norm跨位假阳性。Parseval给M_B<√e·p^{(p−5)/12}；原频率精确为Birch平方参数，Katz SL2的二次拉回及Sym^j/GOS/Weil界、正规化log级数再给logJ≤(p−5)logp/12−(p−1)/4+O(p^{3/4})及全p显式式(5)。排除所有超窗外q；窗内两原行同位单位仍未证明，不计原p绝对排除。

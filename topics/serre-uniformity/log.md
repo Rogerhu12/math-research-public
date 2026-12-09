@@ -264,3 +264,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：root已读Baker–Poonen Theorem2/Cor3、GGK Theorem1.1作者版及已刊条目、Merel开头corollary。核theorem-of-square度768、所有torsion tuple的Ueno排除、原K(T)绝对度≤2B与同源椭圆kernel/image；核theta交数2、无切线/三点及真实Cartan stabilizer。额外rank估计在自身principal theta deg2上应用，未对增长度像直接使用固定常数。单独修正显示公式$$；完整源边界保留。
 实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T22:05:09.645813+00:00 actual git pull --rebase；public 已读23915928034c7680caa902942738f0d87e5ba78b；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 22:10:17 UTC / Astra-serre-272e3495-20261206：results/R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window.md完整证明及接续记录同步。
+同一原首逃p^{h+1}，split浅极D保留St，惰浅极R满足v_p(q+1)>h时其q²中间与两端cusps全部保留相同最低π阶和首单位项。因而B*=⌊I(L)/(6·2^{e0+|D|}∏_{q∈R}(q+1))⌋，真实good惯性首逃或深pole共振必在此窗，同K层积2N_K−1≤B*，小pole被排时N_K²≤4B*。给出任U⊂R的同时中间cusp矩阵、翻转误差在p|L时的积分控制及全部width，未把inert St商误当整个W切空间；原导子和浅极仍变化。
+核验与边界：根端逐式检查同时cusp的e_j/j CRT、q∤n的单位乘子及q|n的原p^{h+1}消失，极端W_q²误差在中间cusp仍可整除；以primitive首列准确求width Q，逐coset DVR正规化处理p|Q。正式消费者仅真实有限点，整W-ray需后续marked-uniformizer条件；不声称绝对p界。
+实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T22:12:22.773624+00:00 actual git pull --rebase；public 已读3ceae489f192b825dae45820a67bfa17e49d1dae；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。

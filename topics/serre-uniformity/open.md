@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window**（已证明）：[完整证明](results/R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window.md)。同一原首逃p^{h+1}，split浅极D保留St，惰浅极R满足v_p(q+1)>h时其q²中间与两端cusps全部保留相同最低π阶和首单位项。因而B*=⌊I(L)/(6·2^{e0+|D|}∏_{q∈R}(q+1))⌋，真实good惯性首逃或深pole共振必在此窗，同K层积2N_K−1≤B*，小pole被排时N_K²≤4B*。给出任U⊂R的同时中间cusp矩阵、翻转误差在p|L时的积分控制及全部width，未把inert St商误当整个W切空间；原导子和浅极仍变化。
+
 **R2119-summing-all-joint-sign-fibres-at-the-steinberg-cusps**（已证明）：[完整证明](results/R2119-summing-all-joint-sign-fibres-at-the-steinberg-cusps.md)。同一原曲线、任浅极保留集D及任a0∈A=Gal(H/Q)，令κ_U=∏_{q∈U}Frob_H(q)、M(a)=∏_{χ_s(a)=−1}s^{h_s}，所有真实St sign lifts同时给2^{e0}Σ_{U⊂D}(2M(a0κ_U)−1)≤I(L_D)/6。每个符号纤维都在原p^{h+1}非零，首单位项≥2M(a)−1；W_U将F_a精确换至F_{aκ_U}，全部对应cusps各自DVR正规化后累加，不要求最低π阶相同。此比只取AL核的2N−1界多计其余正项，仍依赖原导子及浅极。
 
 此前完整页面见[notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md](notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md)。
