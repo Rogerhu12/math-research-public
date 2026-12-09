@@ -1,0 +1,87 @@
+{
+  "schema": "q151-exact-git-completed-publication-merge-receipts-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+  "scope": "Six old rules-refresh publication merge receipts R43 through R48. Their complete original publication and deferred-source facts remain at the immutable source. Only the administrative source_manifest_merge_4f20805d.json files are located here. The existing Step6 helper restores and verifies original worktree bytes before subsequent consumers. This page does not replace rules.json, run.json, numerical outputs, original inputs, or current R49/R50 receipts.",
+  "original_bytes": 131934,
+  "files": [
+    {
+      "path": "results/runs/48067951205/extension-43-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "918580f08b7b8b48b7f75b3597edc978ba0d80bbbde1711c3e82cffec0729883",
+      "git_blob": "28378448d036fe725d4304b88f149f3f530aea0b",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "1416df2aeb17cd0c48696880458066888cd4353d1c31340692d697a841f4718f",
+        "git_blob": "52d12400ed05642dab8d7881af999ce9743096a3"
+      }
+    },
+    {
+      "path": "results/runs/48067951205/extension-44-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "89beff3fc9ea15796d08788374c0fe7d8ec4804b4ba988cc0f65f301fa7162d9",
+      "git_blob": "9c42c1f052cdf7730393d8141a8cfbab55b5f76b",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "80193e874483b1abd574850389ce7c356939bfd568d9c5a6194c6620862d6645",
+        "git_blob": "9bda5e28a5b285d72a031f39a5b21a477214a7ca"
+      }
+    },
+    {
+      "path": "results/runs/48067951205/extension-45-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "9f7e087d55369e74f77e7171bfaff44184160b5ba3ccd715c71309976b4e806d",
+      "git_blob": "7bbaf0f5547411cf884b6bf94e06355967c69f74",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "d6042372c3551cd115f6d152839e092ecf6fd3dc9f9e9ba2781017dc001cd383",
+        "git_blob": "5da01c4985f0712b4dcfaa203769c75a00b4081c"
+      }
+    },
+    {
+      "path": "results/runs/48067951205/extension-46-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "a113aa69ff48e979f6ba682b4e1a577f53a9b20407c7a8c690c754dfa8c3af98",
+      "git_blob": "e0981ea4473af4cb31492f38ac4c19f204265ead",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "26789c3c7c3343b6f35ad03b3ee9c7c75fff88a93af556268c2b6978b1f1fc79",
+        "git_blob": "c49ee63b035ce7d0ce0b81ddedf3140b31d0110b"
+      }
+    },
+    {
+      "path": "results/runs/48067951205/extension-47-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "b5e8c817d23970d91b41dac110b28f81e9628689fdee9695bf59b4d57a7f645d",
+      "git_blob": "99c49735b367e0741f3adeff026f1f04c3f1d3a2",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "70b009cac51e766f2d1e9f3e95a14edd6d4d20befd0bc9a13e42d2af11c5c77a",
+        "git_blob": "9141448ad5bf5a839ef4ddbc601900c82e8b5188"
+      }
+    },
+    {
+      "path": "results/runs/48067951205/extension-48-rules-refresh/source_manifest_merge_4f20805d.json",
+      "git_mode": "100644",
+      "bytes": 21989,
+      "sha256": "68d85ed0df790ded7e8de6465516a53a045da82801588e61739384de78d4d5f8",
+      "git_blob": "264e1d7dedf0467f38ee4daed63890dd79d50b52",
+      "record_type": "publication_merge_receipt",
+      "pointer": {
+        "bytes": 624,
+        "sha256": "b4709319a7dfdd556f2f0d68a9f38d3b515897240a98479a0892236b70835318",
+        "git_blob": "ac4b7c8b3307f0b9830feaf19b312c3c7f5107d9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "q151-historical-administrative-merge-capacity-review-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+  "scope": "Old administrative publication receipts only; six original full UTF-8 files were read and validated. No new solver or numerical acceptance condition.",
+  "registration": [
+    "results/source_receipts/archived_historical_rules_refresh_publication_merge_receipts_R43_to_R48_4f20805d.json",
+    4076,
+    "66bbab14ea257ff8b22f96eb6cf86be67e5bf0a3080226292aac71dc4d2f628e"
+  ],
+  "original_receipts": 6,
+  "original_bytes": 131934,
+  "location_bytes": 3744,
+  "helper": {
+    "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "old": [
+      98299,
+      "bb1d7f4fe0a818245e9ca1697ea55e85db0cf7dbe969d3b9f43e77fb59433b1c",
+      "904c20f802b45069b60839532b8a040655851e96"
+    ],
+    "new": [
+      98685,
+      "e2adfc8443fe6a53ded9f03e1191e3d590ce2bb9f52d751e9bcd96dee5b10372",
+      "215dae1a0683f321c99c6c8a6b47482cdf85cd00"
+    ],
+    "delta": 386,
+    "changes": "One catalog tuple and its filename-specific hard digest. Removing those exact two additions reproduces the signed original helper byte for byte. Existing path checks, pointer validation, fixed-Git restoration and post-restore byte/SHA/blob verification are unchanged."
+  },
+  "excluded_previous_pages": [
+    {
+      "path": "results/source_receipts/archived_historical_publication_merge_receipts_through_R42_4f20805d.json",
+      "entries": 42,
+      "sha256": "02b6c3315a3809808e4e80e5d4d196c5902dd3d8f2b3e4c23345d0f7b90ef1dc"
+    },
+    {
+      "path": "results/source_receipts/archived_historical_delivery_and_preservation_merge_receipts_590_4f20805d.json",
+      "entries": 16,
+      "sha256": "31e5f8af88ec1fa98414bc7ccf379375331606a1fdb2ffca4c8672c405bd16ec"
+    }
+  ],
+  "bounded_metadata_check": {
+    "fixed": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+    "other_known_historical_runs_present": 12,
+    "other_cases_checked": 23,
+    "ordinary_merge_receipts_already_717_bytes": 22,
+    "absent_merge_receipt": 1,
+    "large_unarchived_receipts_in_that_group": 0,
+    "scientific_array_or_output_bodies_read": 0
+  },
+  "restoration": "The existing closed_source_statistics branch recognizes only each registered full path, record_type, mode and signed location triple. A location schedules exact original fixed-Git restoration; actual original bytes are verified before subsequent consumers. No new workflow or restore stage.",
+  "verification": {
+    "whole_original_texts": 6,
+    "original_schema": "q151-owned-manifest-publication-v1",
+    "whole_original_git_blob_verified": true,
+    "old_helper_reverse_diff_byte_equal": true,
+    "executed": false,
+    "main_updated": false,
+    "dispatched": false,
+    "stage": "No-ref preparation by delegated agent; root subsequently read all six original texts and all six locations in full, checked three signatures, and reversed the two exact helper additions."
+  },
+  "net_tree_reduction_bytes": 120885,
+  "publication_context": {
+    "batch": 593,
+    "parent_scientific_commit": "2256d727a6ed5704e82411f81e87c380e545bb79",
+    "parent_engineering_bytes": 199547998,
+    "workflow_dispatch": false,
+    "master_unchanged": true,
+    "latest_actual_rule_refresh": 50,
+    "public_pull": "2026-12-09T23:14:42.365799+00:00",
+    "private_pull": "2026-12-09T23:14:47.613843+00:00",
+    "README_differences": false,
+    "actual_592": {
+      "run_id": 48433006823,
+      "source_commit": "2256d727a6ed5704e82411f81e87c380e545bb79",
+      "H080_job": 148764429152,
+      "read_581_job": 148764429239,
+      "read_failure_context_job": 148764429213,
+      "observed_utc": "2026-12-09T23:44:19Z",
+      "all_at_step6": true
+    },
+    "handoff_update": {
+      "before_bytes": 8459,
+      "after_bytes": 8420,
+      "sha256": "39b005a82c98c783b7d18a8bd92760785e5a3e34c78711e00655e1a4cb3050f5"
+    }
+  }
+}

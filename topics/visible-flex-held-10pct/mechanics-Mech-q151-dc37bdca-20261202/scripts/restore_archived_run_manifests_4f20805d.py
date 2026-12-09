@@ -308,6 +308,8 @@ def main():
                   "q151-exact-git-completed-publication-merge-receipts-v1", "closed_source_statistics"),)
     catalogs += (("archived_historical_delivery_and_preservation_merge_receipts_590_4f20805d.json",
                   "q151-exact-git-completed-publication-merge-receipts-v1", "closed_source_statistics"),)
+    catalogs += (("archived_historical_rules_refresh_publication_merge_receipts_R43_to_R48_4f20805d.json",
+                  "q151-exact-git-completed-publication-merge-receipts-v1", "closed_source_statistics"),)
     catalogs += (("archived_coarse_free_and_held_readbacks_4f20805d.json",
                   "q151-original-git-coarse-readbacks-v1", "coarse_compressed_readback"),)
     catalogs += (("archived_original_K17_fixed_amplitude_and_angle_paths_4f20805d.json",
@@ -418,6 +420,7 @@ def main():
                 "archived_completed_source_timing_and_cache_reports_4f20805d.json": "d5fae20b4b0cdd1be905fb0d53e694d8372cab22df8a5261c4032266b78b7ecb",
                 "archived_historical_publication_merge_receipts_through_R42_4f20805d.json": "02b6c3315a3809808e4e80e5d4d196c5902dd3d8f2b3e4c23345d0f7b90ef1dc",
                 "archived_historical_delivery_and_preservation_merge_receipts_590_4f20805d.json": "31e5f8af88ec1fa98414bc7ccf379375331606a1fdb2ffca4c8672c405bd16ec",
+                "archived_historical_rules_refresh_publication_merge_receipts_R43_to_R48_4f20805d.json": "66bbab14ea257ff8b22f96eb6cf86be67e5bf0a3080226292aac71dc4d2f628e",
             }
             if hashlib.sha256(body).hexdigest() != source_digests[filename]:
                 raise ValueError("Different registered source timing and cache reports")
