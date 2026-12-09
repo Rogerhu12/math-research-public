@@ -1,0 +1,188 @@
+name: Verify new common intervals of the meridional jet cover
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-paired-material-cells.yml']
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Resume the remaining radial segments with six workers']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: same-physical-jet-cover
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '2'
+jobs:
+  plan:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.id == 48178212446
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.inventory.outputs.matrix }}
+      any: ${{ steps.inventory.outputs.any }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: signed-angular-sweep-partition
+          path: ${{ runner.temp }}/original
+      - id: inventory
+        run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py plan "$RUNNER_TEMP/original" "$RUNNER_TEMP/new-map"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-physical-plan-${{ github.run_id }}
+          path: ${{ runner.temp }}/new-map/
+          retention-days: 7
+          if-no-files-found: error
+  price:
+    needs: plan
+    if: needs.plan.outputs.any == 'true'
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - run: python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: paired-physical-plan-${{ github.run_id }}
+          path: ${{ runner.temp }}/map
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48206459880
+          github-token: ${{ github.token }}
+          name: meridional-positive-energies-48206459880
+          path: ${{ runner.temp }}/physical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/explicit
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182008860
+          github-token: ${{ github.token }}
+          name: calibrated-physical-trial-observations-48182008860
+          path: ${{ runner.temp }}/trial
+      - if: matrix.p0 >= 0
+        run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py calculate "$RUNNER_TEMP" "$RUNNER_TEMP/result-${{ matrix.p0 }}" --part "${{ matrix.p0 }}"
+      - if: matrix.p0 >= 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-material-jet-prices-v1-${{ matrix.p0 }}
+          path: ${{ runner.temp }}/result-${{ matrix.p0 }}/
+          retention-days: 7
+          if-no-files-found: error
+      - if: matrix.p1 >= 0
+        run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py calculate "$RUNNER_TEMP" "$RUNNER_TEMP/result-${{ matrix.p1 }}" --part "${{ matrix.p1 }}"
+      - if: matrix.p1 >= 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-material-jet-prices-v1-${{ matrix.p1 }}
+          path: ${{ runner.temp }}/result-${{ matrix.p1 }}/
+          retention-days: 7
+          if-no-files-found: error
+      - if: matrix.p2 >= 0
+        run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py calculate "$RUNNER_TEMP" "$RUNNER_TEMP/result-${{ matrix.p2 }}" --part "${{ matrix.p2 }}"
+      - if: matrix.p2 >= 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-material-jet-prices-v1-${{ matrix.p2 }}
+          path: ${{ runner.temp }}/result-${{ matrix.p2 }}/
+          retention-days: 7
+          if-no-files-found: error
+      - if: matrix.p3 >= 0
+        run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py calculate "$RUNNER_TEMP" "$RUNNER_TEMP/result-${{ matrix.p3 }}" --part "${{ matrix.p3 }}"
+      - if: matrix.p3 >= 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-material-jet-prices-v1-${{ matrix.p3 }}
+          path: ${{ runner.temp }}/result-${{ matrix.p3 }}/
+          retention-days: 7
+          if-no-files-found: error
+  collect:
+    if: always() && needs.plan.result == 'success'
+    needs: [plan,price]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - run: python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: paired-physical-plan-${{ github.run_id }}
+          path: ${{ runner.temp }}/map
+      - run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py assemble "$RUNNER_TEMP" "$RUNNER_TEMP/cover"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-material-jet-cover-${{ github.run_id }}
+          path: ${{ runner.temp }}/cover/
+          retention-days: 7
+          if-no-files-found: error
