@@ -1,0 +1,36 @@
+name: Move the whole convex cap and its parabolic circle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/move-the-whole-convex-core-and-change-its-contraction-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  true_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_core_contraction_and_shear_the_physical_parabolic_circle_before_the_outer_offset.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_polar_outline_and_the_physical_parabolic_latitude_in_the_equal_area_sphere_family.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/move-the-whole-convex-core-and-change-its-contraction-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy
+      - name: Evaluate the changed physical caps in complete area coordinates
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_core_contraction_and_shear_the_physical_parabolic_circle_before_the_outer_offset.py' 'topics/visible-flex-new-mechanism/computations/move-the-whole-convex-core-and-change-its-contraction-20261209/request.json' --out moved-core.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moving-core-and-physical-shear
+          path: moved-core.json
