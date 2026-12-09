@@ -120,3 +120,8 @@ The determinant ambiguity on SU has been resolved on full U, and the compatible 
 ## After R57.186: the entire trace is available
 
 Use Tr_S G=Theta73 F_Pi, including both73 marks, the fixed dyadic norm function, all prime-power coefficients, the second narrow component and the cancelled norm line. The one-sided ideal character requires J_q(2+sqrt(3))=0, compatible with the original auxiliary ray; q157 does not satisfy it, while q9829 does. The finite Kummer tensor from the two horizontal right kernels is nonzero but does not control the moving norm-one complement. Continue the exact two-auxiliary-place mixed response of this full trace, with its genuine norm-line corrections. A degree-zero tame deformation response is not automatically a nonzero primary derived-Hecke cup or an arithmetic regulator.
+
+
+## After R57.187: a fixed rational numerator is available
+
+The moving old-column combination can be replaced, with explicit study units and at every finite precision, by the same rational sequence A_d,t=Z_d,t,1 or by either prescribed right Fourier mode. This is more than an existence criterion for an unspecified component. Prove the necessary valuations of these actual fixed sequences across infinitely many study primes; merely finding a nonzero higher-weight term remains insufficient. The finite coefficient lambda_s belongs to the weight-two compression after the complete integral shell comparison. Any use of a higher-weight toric product must construct that separate Brandt projection and retain all its local factors. The all-label first derivatives are now zero individually, so an oriented full-three-slot reflection may use that stronger fact; it cannot be deduced from the earlier zero-center statement alone.
