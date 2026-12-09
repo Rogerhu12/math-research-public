@@ -18,3 +18,6 @@ The original infinite-study-prime and subsequent whole-Sha goals both remain ope
 
 
 Actual publication pull: {"attempt": 1, "actual_pull": true, "origin_main": "3a219577f48108e3d8ea1748792bf8a12bd745c7", "local_head": "690b12d55c73874c29bebb6ed82f0a659294cb08", "observed_utc": "2026-12-09 19:09:50 UTC", "rule_blobs": {"README.md": "b9484a599d60e395cafa7258690df32bca330fc2", "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"}, "rules_unchanged": true}
+
+
+Actual publication pull: {"attempt": 2, "actual_pull": true, "origin_main": "e5c39915510544966d496671eee0dc43952835d6", "local_head": "78235339b1603ff96046e5550a1116d5dabd91b2", "observed_utc": "2026-12-09 19:10:07 UTC", "rule_blobs": {"README.md": "b9484a599d60e395cafa7258690df32bca330fc2", "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"}, "rules_unchanged": true}
