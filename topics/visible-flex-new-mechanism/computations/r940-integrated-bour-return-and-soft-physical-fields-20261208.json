@@ -1,5 +1,5 @@
 {
-  "entry": "new_signed_material_points.py",
+  "entry": "true_synchronized_point_tests.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1123,7 +1123,7 @@
     ],
     "affine_conformal_rows.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_period_energy_and_both_normalized_spectral_ends_under_anisotropic_world_changes_before_the_released_torus_conformal_maps.py",
-      "c02c41b297295982e34a56c764648a0dba659aa6"
+      "cbb0d49f14035009be2b66f4e7cba0635e9b0afe"
     ],
     "next_anisotropic_torus.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
@@ -1191,7 +1191,7 @@
     ],
     "spatial_quadratic_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_both_marked_harmonic_periods_the_full_tensor_and_all_geometric_rows_through_twenty_three_integrable_quadratic_world_fields.py",
-      "9370e96d74e0102cb28111ba50d4b914d15b99c9"
+      "cf59e270ec5255154904d624af4f1a9482713ce9"
     ],
     "real_quadratic_world_trial.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_apply_spatially_varying_quadratic_world_controls_to_the_actual_returned_torus_while_lowering_its_full_period_spectrum_and_fixed_material_strain.py",
@@ -1205,60 +1205,36 @@
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_directed_curvature_on_each_remaining_selected_world_slab_before_replaying_only_its_unresolved_focal_and_tangent_pairs.py",
       "9b43cc7c30aeba4f9145f1d41a5a5675c9fdf983"
     ],
-    "embedded_affine_candidate.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_an_area_normalized_affine_embedding_of_a_single_actual_torus_section_to_the_entire_true_material_gram_bank.py",
-      "7d00994f9fc94d0bc082a374155319c4c9ebba6d"
+    "telescoped_second_curvature_slab.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_finish_the_second_torus_time_slab_by_telescoping_actual_conformal_area_differences_from_its_identical_first_surface.py",
+      "bf0ef0f6f337746f0133a59b123d97734e7b9f07"
     ],
-    "selected_embedded_reference.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_choose_one_fixed_equal_area_embedded_reference_from_the_actual_quadratic_torus_and_compare_all_registered_grams_on_independent_grids.py",
-      "36963332199f95d2ada6fb9041726b4e2885c243"
+    "conformal_weight_covariance.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_covariance_of_the_actual_conformal_weight_and_area_vector_in_every_cell_of_the_last_quadratic_torus_slab.py",
+      "700a4a478364dd9f996d8b3803848186e032396e"
     ],
-    "off_knot_physical_rows.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_return_off_knot_torus_contact_loads_to_every_actual_world_control_and_preserve_signed_material_supports_under_positive_charts.py",
-      "cead3441c49c7c4f1d1eeb8865ed9d309b1052ed"
+    "covariance_slab_verdict.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_decide_the_only_open_quadratic_world_slab_with_covariant_area_moments_and_true_point_curvature_before_further_subdivision.py",
+      "59c1b2d0d528ea4afd628b0bc079a96792adb350"
     ],
-    "after_positive_chart_physics.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_step_the_world_after_positive_material_registration_with_true_off_knot_tangential_focal_and_both_signed_material_constraints.py",
-      "e9cc039a604578edc63b0a9a21d206f43496d1aa"
-    ],
-    "positive_registered_final_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
-      "993077f18fc784ead6a5835e5323f0a50e5bde35"
-    ],
-    "large_periodic_world_loads.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_back_the_actual_conformal_torus_metric_harmonic_focal_and_two_foot_loads_to_all_periodic_world_spline_controls.py",
-      "6b7bbd644c6d5cce479cbdb4d1a63a052cfea469"
-    ],
-    "full_spline_active_program.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_two_signed_torus_witnesses_and_a_temporally_coupled_active_spectral_program_in_actual_periodic_world_controls.py",
-      "6454ca2b7138433354ad855480b513aca00bbf87"
-    ],
-    "full_periodic_world_driver.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_optimize_a_true_periodic_world_displacement_against_registered_spectral_contacts_both_harmonic_periods_and_physical_two_foot_witnesses.py",
-      "47785c44cbbd6caad3c6698bd7ab4d500c521dcf"
-    ],
-    "registered_torus_changed_physical_proof.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_the_changed_harmonic_matrix_and_full_time_tube_of_an_accepted_physically_integrated_registered_torus_control_step.py",
-      "710a6958b7a816133d2dbdb53d6fac9413668316"
-    ],
-    "wide_registered_world_price.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compare_both_returned_physical_torus_steps_to_the_same_fixed_embedded_metrics_on_independent_space_and_time_grids.py",
-      "9e7ef5c21b7f6119aaaa9df1dabfde80b952301f"
-    ],
-    "new_signed_material_points.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_fresh_signed_motion_witnesses_at_arbitrary_material_points_of_the_globally_positive_registered_torus.py",
-      "743920dbf9a6ea024f8e0fd22106b22bc8975799"
+    "true_synchronized_point_tests.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_separate_the_two_physical_clocks_at_actual_curvature_maxima_of_the_only_remaining_quadratic_torus_slab.py",
+      "182e4d3147af53078ccd14c28dd748cfbc7c3d59"
     ]
   },
   "previous": [
-    16338869364,
-    "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
+    16339554500,
+    "a13131c9e5cca5d4b1466a7888b48d2a3ef429fc3b36d4854d576054e3ff11a1"
   ],
-  "subject": "Compute actual signed Procrustes witnesses at freely chosen material positions on the accepted spatially varying world including its anchored registration",
+  "subject": "Compute actual complete conformal areas at directed material extrema on the surviving slab with a frozen physical time at each witness",
   "additional_previous": [
     [
-      16339723006,
-      "a8b880b902ca314da719cbcf050beab2a682088649572bdc4c54d92f4832a5a0"
+      16337232970,
+      "b890b591de197f54331ec6a5f05c2cc2810036d28392732543d26f15bb373b9e"
+    ],
+    [
+      16338725776,
+      "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
     ],
     [
       16336715014,
