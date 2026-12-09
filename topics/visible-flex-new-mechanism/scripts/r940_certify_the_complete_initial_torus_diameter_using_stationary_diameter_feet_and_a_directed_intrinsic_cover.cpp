@@ -9,7 +9,33 @@ M extra_matrix{};V extra_origin{};
 vector<Term> extra;
 struct Box{ll a[3],b[3];};
 vector<Box> samples;
-ofstream station_stream;
+ofstream station_stream, focal_stream;
+constexpr int focal_scale=1<<20;
+int focal_bound(I g,I h,I f,I e,I b,I m,bool whole_cell){
+    // Positivity of both pencils certifies all smaller radii by convexity.
+    // A strictly negative direction at a genuine station gives an upper bound.
+    auto test=[&](int k){
+        bool positive=true,negative=false;
+        for(int sign:{-1,1}){
+            I step(ldexp(double(sign*k),-20));
+            I a0=g+step*e,c0=h+step*b,off=f+step*m,det=a0*c0-sq(off);
+            positive=positive&&lo(a0)>0&&lo(det)>0;
+            negative=negative||hi(a0)<0||hi(c0)<0||hi(det)<0;
+        }
+        return whole_cell?positive:negative;
+    };
+    if(whole_cell){
+        int a=focal_scale/2,bound=2*focal_scale;
+        if(!test(a))throw 23;
+        if(test(bound))return bound;
+        while(bound-a>1){int k=a+(bound-a)/2;if(test(k))a=k;else bound=k;}
+        return a;
+    }
+    int a=0,bound=8*focal_scale;
+    if(!test(bound))return bound+1;
+    while(bound-a>1){int k=a+(bound-a)/2;if(test(k))bound=k;else a=k;}
+    return bound;
+}
 int source_patch=0;
 double parameter_speed[2]={0,0};
 ll cells=0,failed=0,center_fail=0,nodes=0,pairs=0,point_tests=0;
@@ -26,7 +52,7 @@ J final_surface(const J&raw){
     return q;
 }
 void cover(const Cell&cell,int depth,int ix,int iy,long long uidx=0,long long vidx=0){
-    cells++;maxdepth=max(maxdepth,depth);bool good=false;double rad=1e99,su=0,sv=0;int axis=depth%2;
+    cells++;maxdepth=max(maxdepth,depth);bool good=false;int lower_focal=0;double rad=1e99,su=0,sv=0;int axis=depth%2;
     try{
         J q=final_surface(hull(cell));V crossv=cross(q[1],q[2]);I area=rt(norm2(crossv));
         if(lo(area)<=0)throw 9;V n=mul(inv(area),crossv);
@@ -40,6 +66,7 @@ void cover(const Cell&cell,int depth,int ix,int iy,long long uidx=0,long long vi
         I U=I(ldexp(1.,-ix))*rt(g),V0=I(ldexp(1.,-iy))*rt(h);
         axis=hi(U)>hi(V0)?0:1;rad=hi(I(.5)*(U+V0));
         good=good&&rad<=lo(mesh_width);
+        if(good)lower_focal=focal_bound(g,h,f,e,b,m,true);
     }catch(int){good=false;}
     if(good){
         try{
@@ -54,7 +81,11 @@ void cover(const Cell&cell,int depth,int ix,int iy,long long uidx=0,long long vi
                 rec[5+2*k]=b.a[k];rec[6+2*k]=b.b[k];
                 rec[11+2*k]=(ll)floor(lo(nn[k])*quant)-3;rec[12+2*k]=(ll)ceil(hi(nn[k])*quant)+3;
             }
+            int radii[2]={lower_focal,focal_bound(norm2(q[1]),norm2(q[2]),dot(q[1],q[2]),
+                dot(nn,q[3]),dot(nn,q[5]),dot(nn,q[4]),false)};
+            if(radii[0]>=radii[1])throw 24;
             station_stream.write((char*)rec,sizeof rec);
+            focal_stream.write((char*)radii,sizeof radii);
             parameter_speed[0]=max(parameter_speed[0],su);parameter_speed[1]=max(parameter_speed[1],sv);
             samples.push_back(b);actual_radius=max(actual_radius,rad);return;
         }catch(int){center_fail++;}
@@ -129,11 +160,12 @@ int main(){
     ifstream more("extra-ambient-stage.txt");readgroup(more,extra);extra_origin=readV(more);extra_matrix=readM(more);
     if(!f||!groupsin||!more)return 7;
     station_stream.open("directed-initial-position-normal-and-material-grid.bin",ios::binary);
+    focal_stream.open("directed-initial-focal-bounds.bin",ios::binary);
     for(int i=0;i<(int)patches.size();i++){
         source_patch=i;cover(patches[i],0,0,0);
         if(i%256==0)cout<<"COVER "<<i<<" "<<cells<<" "<<samples.size()<<" "<<failed<<endl;
     }
-    station_stream.close();if(!station_stream||samples.empty())return 8;
+    station_stream.close();focal_stream.close();if(!station_stream||!focal_stream||samples.empty())return 8;
     ofstream bounds_file("whole-grid-parameter-speeds.txt");
     bounds_file<<(ll)ceil(parameter_speed[0]*1000000)+3<<" "<<(ll)ceil(parameter_speed[1]*1000000)+3<<"\n";
     idx.resize(samples.size());iota(idx.begin(),idx.end(),0);build(0,idx.size());scan(0,0);

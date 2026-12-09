@@ -66,10 +66,14 @@ def main():
     cells,leaves,unresolved,depth,cfail,ncalls,tested,lo,hi,den=map(int,Path('actual-integer-intrinsic-net-bounds.txt').read_text().split())
     d0=F(isqrt(lo),den);d1=F(isqrt(hi)+1,den)
     stations=np.fromfile('directed-initial-position-normal-and-material-grid.bin',dtype='<i8').reshape(-1,17)
-    if len(stations)!=leaves:raise ValueError('unrecorded cover station')
+    focal=np.fromfile("directed-initial-focal-bounds.bin",dtype="<i4").reshape(-1,2)
+    unit=2**20
+    if len(stations)!=leaves or len(focal)!=leaves:raise ValueError("unrecorded cover station or curvature bound")
+    if np.min(focal[:,0])<unit//2 or np.any(focal[:,1]<=focal[:,0]):raise ArithmeticError("inconsistent actual focal enclosures")
     speeds=list(map(int,Path('whole-grid-parameter-speeds.txt').read_text().split()))
     np.savez_compressed('directed-initial-position-normal-and-material-grid.npz',integer_stations=stations,
                         coordinate_denominator=den,derivative_upper_millionths=np.array(speeds),
+                        focal_bounds=focal,focal_radius_unit=unit,
                         unresolved=unresolved,curvature_upper=2,net_radius=np.array([3,125]))
     # At either true diameter foot the ambient chord direction is normal.
     # A global bound 2 on the principal curvatures thus costs at most
@@ -87,6 +91,18 @@ def main():
              compared_spatial_tree_nodes=ncalls,tested_point_pairs=tested,net_diameter=[str(d0),str(d1)],
              global_curvature_upper=2 if not unresolved else None,cover_radius='3/125',
              diameter_upper=str(dmax) if not unresolved else None,passes_9_54=not unresolved and dmax<F(477,50))
+    lower=F(int(focal[:,0].min()),unit);upper=None
+    hit=int(focal[:,1].min())
+    if hit<=8*unit:upper=F(hit,unit)
+    desired=max(F(477,500),dmax/10) if not unresolved else F(477,500)
+    id_up=int(focal[:,1].argmin())
+    need=-(-(desired.numerator*unit)//desired.denominator)
+    out["direct_focal_bounds"]=dict(entire_initial_lower=str(lower) if not unresolved else None,
+        true_station_upper=None if upper is None else str(upper),upper_station=id_up,
+        upper_raw_patch=stations[id_up,:5].tolist(),desired_radius=str(desired),
+        target_uncertain_cells=int(np.sum(focal[:,0]<need)),
+        strictly_below_required_from_true_initial_chord=bool(upper is not None and upper<d0/10),
+        initial_diameter_lower=str(d0))
     if not unresolved:out['centered_marks_on_same_D0']=marked.run(fourth,dmax)['both_proved']
     Path('entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json').write_text(json.dumps(out,indent=2))
     print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)

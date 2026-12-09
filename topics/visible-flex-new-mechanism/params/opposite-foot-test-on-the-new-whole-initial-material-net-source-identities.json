@@ -3,7 +3,7 @@
   "source_workflow_name": "Bound the entire latest initial torus through an intrinsic cover and exact width",
   "root_physical_run": 48180737026,
   "sources": {
-    "r940_eliminate_remote_bottlenecks_of_the_new_initial_torus_by_its_directed_whole_surface_position_and_normal_net.py": "4f6773261b207bfb7be3457113672b35f4a6c019",
+    "r940_eliminate_remote_bottlenecks_of_the_new_initial_torus_by_its_directed_whole_surface_position_and_normal_net.py": "c3188dfff9e363b2e74b954f8fbbbfa9fa496b0c",
     "r940_eliminate_remote_bottlenecks_of_the_new_initial_torus_by_its_directed_whole_surface_position_and_normal_net.cpp": "407069ece6c021f2d6f8ea82527cef01b229dab5"
   }
 }
