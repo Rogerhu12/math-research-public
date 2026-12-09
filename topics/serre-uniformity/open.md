@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md](notes/2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md](notes/2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md](notes/2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md)；未付量词均保留。
@@ -22,9 +24,9 @@
 
 **R2119-tame-torsion-abelian-sylows**（已证明）：[完整证明](results/R2119-tame-torsion-abelian-sylows.md)。任实际异常p>37，原完整T=Q(E_tors)去掉own p全部wild inertia正规闭包后的最大tame子域，其所有p-Sylow都是阿贝尔，不限制其它位置分歧。真实wild首grade的反toral分量，经complex conjugation、rotation平均和与原满K_h的comm，在闭包中给纯p槽SL₂^(h+1)；所有别系数的p-Sylow在交换torus内，故任adelic p-Sylow的comm正落被杀纯槽。因而任有限B⊂T在p tame时，其T内且p未歧的整个pro-p扩张已abelian，B可非正规且度可含p。前两ray交式遂对任S直接升到最大非Ab pro-p对象；不能把原T本身当tame，也未给绝对p界。
 
-此前完整页面保存在[2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md](notes/2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md)；未付量词均保留。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。
 
 **R2119-small-inert-prime-generators-for-the-entire-projective-ray-component**（已证明）：[完整证明](results/R2119-small-inert-prime-generators-for-the-entire-projective-ray-component.md)。任S真极的p-split exponent-p ray群C_S，其整个W-isotypic（包括T(E_tors)之外的类域商）由r≤⌊[SL₂:Γ0(N_pg∏S q²)]/(6·2^e)⌋、r∤pL且K惰的理想类W投影生成。每r至多供一个W，无GRH/类数前件。任ray ψ给真实dual-number全局变形，p-split使局部strict常值；good-p用FL底层cokernel、长度与Nakayama给全系数trace=T_p且导数零，非quadratic用实际weak type Rτ→k→k[ε]、CDT/Savitt与Up0。Hecke导数、共同AL号及Sturm检测整个Hom空间。恢复实际Φ另需Φ在p split（非quadratic为ν_p>h）；原导子仍可变，不计绝对排除。
 

@@ -225,3 +225,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 恢复同步补记：新私库部分克隆/checkout完成，但随后actual pull --rebase在180秒超时，未计成功；21:19已重跑既有actual-pull工作流job148652991317，等待新实际回执，期间继续数学与提交。
 
 最新实际同步：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。
+
+2026-12-09 21:28:13 UTC / Astra-serre-272e3495-20261206：results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md完整证明及接续记录同步。
+同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。
+核验与边界：root全文独审图核isotropy、degree除以deg(q)²、non-square条件的每p赋值、norm-surjective stabilizer与SL₂整提升、同K−d及精确极小值；复读旧mother Arai→全conductor，亲读Arai Th1.2/Lem2.3/2.8、Gaudron–Remond2014 Th1.1与Remond2018 Th1.1，未把高度/Coleman前件删除。真实ground-field polarization hom与ground-field line bundle作了区分。此为已证结构和严格等价，不重计原surface/count构造，不计新增G1排除。
+实际pull回执：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。

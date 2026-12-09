@@ -36,3 +36,17 @@ root全文独审所有ray ψ进入全局最小/非最小问题的条件，而非
 
 最新实际同步：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。
 下次每小时同步以两处最新完成时刻起算。私库本地checkout成功但pull超时的尝试不代替这份完整实际回执。
+
+## 本次完成：rational_polarization_degree_spectrum
+
+**R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。
+
+root全文独审图核isotropy、degree除以deg(q)²、non-square条件的每p赋值、norm-surjective stabilizer与SL₂整提升、同K−d及精确极小值；复读旧mother Arai→全conductor，亲读Arai Th1.2/Lem2.3/2.8、Gaudron–Remond2014 Th1.1与Remond2018 Th1.1，未把高度/Coleman前件删除。真实ground-field polarization hom与ground-field line bundle作了区分。此为已证结构和严格等价，不重计原surface/count构造，不计新增G1排除。
+
+本次实际同步：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+全W ray生成已推3cb92b59dec63acc18deaee9a6ac6bec9d37fa22且全文件审计一致，适用所有own-p类型；恢复真实Φ仍保p处分解为零前件。最新actual pull公21:19:32Z、私21:19:40Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8/c263f998018b765ddf19491dbc2ee2d3a90ceca3，三README无变，私QUEUE本会话进行中。下次小时deadline22:19:32/40Z。
+
+继续三专线：auxiliary_orbits_2111攻两指定C行同频G12=(B,C)单位；Gu2612.00561已被旧archive审过，split Mellin与base-p估值不付external-q两行，不重计。height_recover_2111攻共同ray二次型及全W生成的真正新消费者，单窗Hasse组合只是旧Sturm。global_recover_2111继续无条件原p输入，最小极化界仍缺；Hamada2612.00794旧contact结果已付，不重计。全体非CM绝对p界/无界异常反例均未完成。
