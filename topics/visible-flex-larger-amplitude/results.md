@@ -145,3 +145,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1515 — three actual spindle motions fail every unknown initial shoulder
 
 [Complete proof](results/R1515-three-spindle-motions-forced-intrinsic-shortcuts.md),scripts/r1515. A true initial surface point forced between opposite-side normal balls gives an intrinsic shortcut with a same-r convex maximum. For the three stated new placements its upper bounds1.236778/1.199052/1.070686 are below actual final chords1.409297/1.337523/1.254544. All9 original78bit checks complete;relative-operator error floors>.1298/.1088/.1571. Self-contained short-chord proof,old distinct24-input theorem and exact source closure retained. Arbitrary skew component conventions require conditioning;changed placements and other motions are outside scope. Full task open.
+
+## R1516 — full normal-height law and curvature-weight necessary tests
+
+[Complete proof](results/R1516-boundary-gauss-normal-law-and-curvature-weight-cap-tests.md),scripts/r1516. A global Stokes primitive determines the full law of N·e under KdA from the true normal boundary and intrinsic totalK,without Gauss injectivity/hemisphere or monotone-longitude assumptions. For K>0 the metric law of1/K yields quantile projected-area bounds;the vector inequality |V0-tV2|<=integral|1-tK|dA permits signedK. All4 original OSC returns remain numerical diagnostics with explicit unproved directed errors. Complete three-package/six-module literal source closure retained;zero scientific reruns. No sufficient filling/whole-task claim.

@@ -50,6 +50,18 @@
           "33ecafe76a889758e57bb1dc5a733138d6f62661"
         ]
       ]
+    },
+    "R1515": {
+      "commit": "388a91c3940132c0b2e65d4b5fd0da0db0c27bf1",
+      "run": 48402429361,
+      "job": 148655478984,
+      "topic_bytes": 199814136,
+      "reads": [
+        [
+          "2026-12-09T20:52:03Z",
+          "27e8ae016f5fcd750cf71805371a2210015b0678"
+        ]
+      ]
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -62,7 +74,19 @@
     "noninteger7200_plus12_complete": "c4f61ad233bc248747bd3e1645b0957e940d873a",
     "second_order_full3row_source": "a67bbeb320d6e2634d8366ff86452f09069dd348",
     "second_order_42plus6plus30_complete": "9ef2472fc54517967a98832c515eed189752952a",
-    "second_order_scope": "Actual nonlinear XYZ changes and full six jets on .003..cut OPEN cores only. Strong-amplitude G falls roughly .074 to .035 with cubic residual scaling, not ppm. Full centers/outer shoulders/tube/closed movie remain unpaid."
+    "second_order_scope": "Actual nonlinear XYZ changes and full six jets on .003..cut OPEN cores only. Strong-amplitude G falls roughly .074 to .035 with cubic residual scaling, not ppm. Full centers/outer shoulders/tube/closed movie remain unpaid.",
+    "whole_closed_newton_source": "b606d5b8c5ce59d76ca86d15758e1417b80c3d1d",
+    "whole_closed_newton_trigger": "16079b39f9cd6f7534b279d5030bd31dc0fbfb69",
+    "whole_closed_newton_run": 48402600960,
+    "whole_closed_newton_job": 148656093622,
+    "whole_closed_newton_read": [
+      "2026-12-09T20:52:26.159027751Z",
+      "388a91c3940132c0b2e65d4b5fd0da0db0c27bf1"
+    ],
+    "whole_closed_newton_all_returns": "ce8b96b77b9bc1e902399ad65b17ea9be88d4faf",
+    "whole_closed_newton_artifact": 16333637980,
+    "whole_closed_newton_artifact_bytes": 6693,
+    "whole_closed_newton_status": "All6 closed physical words/84Newton steps completed. Independent213x220 Gram .3235255..456855,CDcloud34.29..59.53,support-.101..194. Failed;sampled marks and image quadrupole diagnostics do not certify alltime material/reach/image."
   },
   "osc": {
     "whole_roof_proof_and_volume_source": "5273aaf13c35752f3ab6517f7abc57eedb2239b8",
@@ -81,14 +105,46 @@
       ]
     ],
     "independent_volume_proof_source": "a61ea514a36316fdec6dace09d58b5acdcb99350",
-    "roof_scope": "Actual closed geometric word,claimed continuous reach .285,D0<2.83,E3 material>.57,positive volume change. The same material registration has a strict whole-g floor>.64. Root review of proof underway;not a closed common-g completion."
+    "roof_scope": "Actual closed geometric word,claimed continuous reach .285,D0<2.83,E3 material>.57,positive volume change. The same material registration has a strict whole-g floor>.64. Root review of proof underway;not a closed common-g completion.",
+    "full_area_old_original": "0e498c534b40949402d6ed9a5e1112a5fd13eb9e",
+    "full_area_corrected_original": "5deddc9e858c1772ee7b957b691b309a9b00bba5",
+    "full_area_correction": "Convexity of the section is unnecessary and not presumed;regular inner parallels,positive support,radial degree one justify signed turning number and area formula.",
+    "new_actual_exterior_source": "1322d53ff998d1522b770caadb206e00493f650a",
+    "new_actual_exterior_trigger": "4b50bbda05ad37841e2b86f9feea807dfcfc1bf8",
+    "new_actual_exterior_status": "Independent changed-body72controls/side-phase x18steps with4heldout phases;pending actual returns."
   },
   "glo": {
     "new_lapse7_and_PMP_jointLP": "56253e8bc8ce246ee9d6e657f45d8e107297853e",
     "short_width4_two_grids_complete": "d5ed5976654adddd34ee8dfcb9c88badc4fa91d5",
     "old_two27word_anisotropic_runs": "UNKNOWN after native host went offline;no final receipts recovered",
     "independent_native_recovery_trigger": "09af82ba99f65556e71b3a1be0eb48a40487700c",
-    "independent_scope": "Four jobs preserve the complete short-width 128/256 budgets and two27word96/160 budgets;separately identified actual execution,not inferred old tails."
+    "independent_scope": "All4 original declared budgets returned on independent runner;original2unknown tails remain unknown. Source bundle contains full artifact and ZIP identities. FiniteGauss/PMP/jointLP tests are not sufficient spatial fillings.",
+    "independent_native_complete": "e95a3aa2234c2cfde5fc78618352749e620a2369",
+    "independent_native_run": 48401599045,
+    "independent_jobs": [
+      148652515070,
+      148652515532,
+      148652515689,
+      148652515700
+    ],
+    "independent_reads": [
+      [
+        "2026-12-09T20:47:07.674531923Z",
+        "33ecafe76a889758e57bb1dc5a733138d6f62661"
+      ],
+      [
+        "2026-12-09T20:47:07.818663388Z",
+        "33ecafe76a889758e57bb1dc5a733138d6f62661"
+      ],
+      [
+        "2026-12-09T20:47:07.894190885Z",
+        "33ecafe76a889758e57bb1dc5a733138d6f62661"
+      ],
+      [
+        "2026-12-09T20:47:10.847499160Z",
+        "422cf8e3e4cb51baa5a5206430cc82b5e709f52b"
+      ]
+    ]
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged."
 }
