@@ -386,3 +386,5 @@
 - [The exact periodic band has true focal price below 0.924 on the entire signed interval from −1/32 to 1/8](results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md). [The globally invertible clock on the installed cap still gives peak log 0.142557 on the finer whole-disk table](results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md).
 
 - [Directed decrease of the same marked physical period across the two world updates](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#directed-decrease-of-the-obstructing-physical-period)
+
+- [Twelve actual corrected cap steps and the independent whole disk](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)

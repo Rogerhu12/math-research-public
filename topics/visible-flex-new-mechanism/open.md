@@ -27,7 +27,8 @@
 
 ## C exact jet extension
 
-Γ20第60静球全域reach≥1.01、D<10.099882590。另在第75完整实体改造两侧边喷，真弧长钟和新剪切均全域可逆，整闭位置改量<2.481e−7。实际装入有共同径规的真GC开带，其两侧$|s|\le2^{-30}$全焦$1.01\|S\|<.914092$；4096角的实际接头log型Gram误<3.18e−12，软帽整网log .143186。原第60物管不迁此新体。507候选选54新世界列联动材图与自由径靶48368042985。[60整管](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)、[修订整物与真实开带](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
+Γ20第60静球已严证reach≥1.01、D<10.099882590。修订边喷后，真负K径规闭圈带已覆盖$-1/16\le s\le1/4$，其中$-1/32\le s\le1/8$全焦$1.01\|S\|<.923447$。第75物实装微带，完整材图Jac>.017446，细盘log峰.142557。此后54新世界列与材图、径靶联解，12步实收；独立151×252峰.144044，RMS .085106，有限焦.998296、点D10.092896。当前物的完整管及1ppm仍待证；新物上正核1/64实体宽带、Fermi射线、正环材图。[真带](./results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)、[实体与原生回执](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
+
 
 ## D cap　Bour闭环的全局共同度量
 
