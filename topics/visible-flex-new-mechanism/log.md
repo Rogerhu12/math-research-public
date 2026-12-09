@@ -79,3 +79,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 11:37 UTC — 真实改变初形并保同面积、全管与双宏
 
 [有向新族](results/R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md) 的初径上界2.65521983、全时厚度>.2670418922、同末两签>.3065979790/.4717844755D 与绝对像动>.0835356647。两端的有向面积/平均曲率积分与真标均来自48292271109。另一个[十步物形与297控制共同靶](results/R940-ten-world-and-positive-tensor-steps-and-twelve-directed-anchor-balls-on-the-twice-offset-moving-torus.md)独立完整g降到.446188，尚有焦/球1.008294/1.007922；已按所存真热足进入连续物理回退48292558379。新初形上的共同g另付。
+
+## 2026-12-09 11:37:52 UTC — 保存的紧窗端线之后只发展新接段
+
+从48291602747的T1.1/1.15、q右分数1/4、左坡4两真中央输入发新κ控制；左log径长.5/.75，右.01/.02，6控制同时检两模齐次线与真正r/w/高度/焦。中央段不重算。端目标是共纯幂界面，还不是真平尾；所有新的曲率/高度都算入，暂不冒非线性闭物。
