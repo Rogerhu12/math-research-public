@@ -245,3 +245,5 @@
 2026-12-09 19:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556。全部充分大ordinary p上的同一weight行以真正norm twists与原双Katz测度比较，Gauss、两endpoint Euler和scaled Fricke完整保留；坏usual Sha强迫W0∈p⁴、W2∈p²，深层至少p−2项二阶增长当且仅当有限侧。无穷p非零仍未完成。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 19:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 19:57:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：The integral modular-symbol measure and the two original Hessian entries。全部有限character及两Euler使CM归一MTT轴严格等同一双Katz测度推送；整行mod p⁴精确化为W0 mod p⁴及W2 mod p²。固定weight2的p²-cusp二次Fermat和读cyclotomic，W0/p²−(d/2)W2以同单位读原anti Hessian，未混同二者。完整源稿已逐字收录正式证明。
