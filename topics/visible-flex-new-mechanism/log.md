@@ -56,8 +56,12 @@ D 2026-12-09 10:54 UTC. [同一有限接触尺度](results/R940-a-fixed-material
 
 D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-normal-updates-on-the-rolling-torus-reduce-the-harmonic-period-spread-and-test-twelve-normalized-area-amplitudes.md)含97方向、16非零、七步尝试中四全步，391时独立等面积谱与焦/球仍超。已推[全双侧cut的面积与初径标量消元](results/R940-the-midpoint-of-the-two-directed-cut-radii-maximizes-thickness-at-prescribed-area-on-every-parallel-torus.md)。48287263982继续同一实际四步末形的第二次正规偏移。
 
-## 2026-12-09 11:17 UTC — 新2/3中央端口实算与严格尾界任务
+## 2026-12-09 11:16 UTC — 新2/3中央端口实算与严格尾界任务
 
 48285315592/J148238291947/art16273886778已真得中央τ≈.10654745669353/λ、c≈.23368534106579，独立世界喷投影误<4.27e−16。99db640f的水平原函数使两水平系数全线精确为零。本次保存实际回执并提交384bit/order30/步1/128的新有向ODE与两无穷尾；尚不称有限平领/非线性闭族。open A同步到已完成的较宽ell1.2负肩及C的完整帽边值任务，保其余分支。
 
 - 2026-12-09 11:20 UTC：[完整平极分量与软环真实恢复](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：同一已证厚回转g冻结，329物后将整个半径.589856887平分量接到非圆外帽，实际38物步。独立263×271整域谱误.206400/.211498、焦.990664/.997926、正流>.174944，整平极分量Gram≤7.67e−15。50物才有原连续全管、同相双宏；恢复外帽的整管与外区共同g仍欠。[Hu双模](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md)已拼两端平尾的2、3线性核；[三个曲率矩与刚板倾斜](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md)消有限输出边与径向一阶奇模，余整奇模非线性逆及同物宏管。 实际38步 run48288308584 / A16275321907；新固定物/固定g注册源499a2dd1。
+
+## 2026-12-09 11:19:29 UTC — 新中央双模的全部尾项已入严格区间
+
+48289742128/J148253753123/art16275193379真成功；2304个有向ODE/积分格与显式Gaussian两尾使τ∈[.10654745669360881,.10654745669361185]/λ、c∈[.23368534106579242,.23368534106579247]。全水平原函数还化简为明确Gaussian/r式，真证两端和uS端项消失。新完整证明保source/config/output SHA及原生回执。未冒实际有限平座、非线性族或宏/管；根转紧窗真实端数据，B继续全odd有限端逆。

@@ -164,3 +164,5 @@
 - [Three curvature moments for a plane projection and a right inverse for the inner tilt](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md).
 
 - [Whole corrected elliptic exterior, the four-ear flat component and frozen comparison](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md#frozen-reference-four-corrected-ears-and-the-complete-euclidean-component).
+
+- [新2/3中央双模端口严格整线倾斜与平移](results/R940-the-new-central-two-mode-rigid-port-has-strictly-positive-whole-line-tilt-and-shift-coefficients.md)：48289742128真384bit ODE/积分及两∞尾给τ∈[.10654745669360881,.10654745669361185]/λ、c∈[.23368534106579242,.23368534106579247]；两个水平项精确零。仅新中央模型，有限真尾/非线性闭物仍待付。
