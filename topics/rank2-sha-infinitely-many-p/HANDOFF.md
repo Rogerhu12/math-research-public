@@ -15,3 +15,9 @@
 对同一无界研究p，真α槽usual Sel_p(L)=kU，ramified p层Sel_p(L′)=k[C_p]X，两域该α的整个usual Sha[p∞]皆零。全joint evaluation、原finite–singular值、prime-to-p q惯性局部误差均支付；α非平且变域，仍未给固定E/Q平凡槽上界。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
 
 实际同步：2026-12-09 22:06:44 UTC，Actions run 48416565338 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d30c11972d424cf07c5e599dce36a9136589dc9f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561：The analytic tail and integral frame of the original Euler kernels
+
+原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:06:47 UTC，Actions run 48416565338 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **36d951928bf5c9e605e231fccc7b239f849fdb01**；相对前次已读提交，根 README 与本课题 README diff 均为空。

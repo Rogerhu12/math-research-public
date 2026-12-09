@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1561（The analytic tail and integral frame of the original Euler kernels）**。原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
 - **R1560（Bounded-degree native Heegner traces and saturated cyclic orbits at unbounded primes）**。固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
 
 - **R1559（Fixed boundaries and weight-two readings of the original ordinary geodesic derivatives）**。固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。

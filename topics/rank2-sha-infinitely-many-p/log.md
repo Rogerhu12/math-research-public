@@ -313,3 +313,7 @@
 2026-12-09 22:06:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：Three fixed horizontal shells and the actual holomorphic sphere reading。原B3旧表给12S_p,2=F_p[p²]+F_p[p]，保缺首列的p补项。三个固定good norm shells经固定radial插值或一固定aux双flag读取，二差精确2h²log_p(2)²非零；完整µ6²、72相位及去标投影均支付，尚需全局原π投影/移动p端传递。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:06:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：Usual Selmer equality on the bounded nontrivial Heegner character and its p-layer。对同一无界研究p，真α槽usual Sel_p(L)=kU，ramified p层Sel_p(L′)=k[C_p]X，两域该α的整个usual Sha[p∞]皆零。全joint evaluation、原finite–singular值、prime-to-p q惯性局部误差均支付；α非平且变域，仍未给固定E/Q平凡槽上界。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:06:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561。原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 22:06:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
