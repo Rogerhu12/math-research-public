@@ -26,6 +26,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
             /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_complete_torus_in_material_coordinates_by_the_true_log_gram_normal_equations_and_both_finite_curvature_cones.py
             /topics/visible-flex-new-mechanism/params/world-tensor-in-the-actual-centered-material-chart.json
@@ -113,6 +114,20 @@ jobs:
           github-token: ${{ github.token }}
           name: all-49-closed-tori-in-a-globally-certified-two-jet-material-chart
           path: topics/visible-flex-new-mechanism/verified-input
+      - name: Carry the actual upstream field decision into the physical state
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          base=Path('topics/visible-flex-new-mechanism')
+          root=base/'centered-physical-upstream-identity.json'
+          note=json.loads(root.read_text())
+          choice=json.loads((base/'verified-input'/'actual-centered-torus-physical-source-selection.json').read_text())
+          if note['root_physical_run']!=choice['attempted_root_run']:raise ValueError('mismatched original torus')
+          note['use_returned_result']=choice['use_returned_result']
+          note['original_source_decision']=choice
+          root.write_text(json.dumps(note))
+          PY
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - name: Evaluate the complete physical inputs
         working-directory: topics/visible-flex-new-mechanism

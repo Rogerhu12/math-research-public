@@ -10,7 +10,7 @@ permissions:
   actions: read
 jobs:
   true_coupled_material_and_world_tensor:
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48180737026 && github.event.workflow_run.conclusion == 'success')
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48180737026 && contains(fromJSON('["success","failure","timed_out"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-24.04
     timeout-minutes: 230
     env:
@@ -24,6 +24,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_six_signed_distance_values_to_register_every_material_of_a_reached_parallel_torus_by_one_global_C2_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_all_49_true_torus_material_slices_with_both_rolling_feet_first_and_real_affine_local_world_and_registration_fields.py
@@ -220,7 +221,14 @@ jobs:
           github-token: ${{ github.token }}
           name: all-the-same-materials-on-49-times-of-the-third-actual-torus
           path: topics/visible-flex-new-mechanism/same-materials-parent
+      - name: Select the actual returned field or the last completed physical torus
+        id: parent_selection
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          SOURCE_GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
       - uses: actions/download-artifact@v4
+        if: steps.parent_selection.outputs.restore == '1'
         with:
           run-id: 48180737026
           github-token: ${{ github.token }}
@@ -235,5 +243,6 @@ jobs:
           name: all-49-closed-tori-in-a-globally-certified-two-jet-material-chart
           if-no-files-found: warn
           path: |
+            topics/visible-flex-new-mechanism/actual-centered-torus-physical-source-selection.json
             topics/visible-flex-new-mechanism/genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz
             topics/visible-flex-new-mechanism/actual-complete-torus-in-a-globally-certified-finite-difference-material-chart.json

@@ -141,7 +141,9 @@ def main():
     one = read("joint-released-marker-torus-world-and-positive-metric-step.npz")
     two = read("joint-material-two-moving-marker-neighborhoods-and-common-metric.npz")
     three = read("world-material-and-all-actual-rolling-pairs-on-the-selected-torus-registration.npz")
-    four = read("the-full-same-material-torus-after-lexicographic-physical-and-tensor-steps.npz")
+    from r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients import select_checkpoint
+    saved_fourth=select_checkpoint()
+    four={} if saved_fourth is None else saved_fourth
     maps,controls = [correction.a.MaterialMap(root["macro_material"])],[three["material_controls"]]
     if "world_controls" in four:
         maps.append(correction.Material(root["macro_material"]))

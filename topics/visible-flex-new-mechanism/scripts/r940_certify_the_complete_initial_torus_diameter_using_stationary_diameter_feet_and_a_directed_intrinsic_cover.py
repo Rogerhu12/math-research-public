@@ -72,7 +72,9 @@ def main():
     first=read('joint-released-marker-torus-world-and-positive-metric-step.npz')
     second=read('joint-material-two-moving-marker-neighborhoods-and-common-metric.npz')
     third=read('world-material-and-all-actual-rolling-pairs-on-the-selected-torus-registration.npz')
-    fourth=read('the-full-same-material-torus-after-lexicographic-physical-and-tensor-steps.npz')
+    from r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients import select_checkpoint
+    saved_fourth=select_checkpoint()
+    fourth={} if saved_fourth is None else saved_fourth
     chain.ep.prepare(include_marks=False,all_rows=True);chain.add_fields(saved,0)
     with tarfile.open(next(Path('original-directed-scales').rglob('terminal-gradient-oracle.tgz'))) as archive:
         Path('all-terminal-scale-factors.txt').write_bytes(archive.extractfile('all-terminal-scale-factors.txt').read())

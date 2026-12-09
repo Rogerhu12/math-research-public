@@ -10,7 +10,7 @@ permissions:
   actions: read
 jobs:
   true_coupled_material_and_world_tensor:
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48180737026 && github.event.workflow_run.conclusion == 'success')
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48180737026 && contains(fromJSON('["success","failure","timed_out"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-24.04
     timeout-minutes: 230
     env:
@@ -24,6 +24,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_same_two_material_witnesses_after_the_certified_centered_chart_and_the_actual_full_affine_world_step.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_torus_diameter_using_stationary_diameter_feet_and_a_directed_intrinsic_cover.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_torus_diameter_using_stationary_diameter_feet_and_a_directed_intrinsic_cover.cpp
@@ -222,7 +223,14 @@ jobs:
           github-token: ${{ github.token }}
           name: true-physical-torus-both-rolling-feet-and-full-registered-tensor
           path: topics/visible-flex-new-mechanism/three-foot
+      - name: Select the actual returned field or the last completed physical torus
+        id: parent_selection
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          SOURCE_GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
       - uses: actions/download-artifact@v4
+        if: steps.parent_selection.outputs.restore == '1'
         with:
           run-id: 48180737026
           github-token: ${{ github.token }}
@@ -249,6 +257,7 @@ jobs:
           name: latest-entire-initial-torus-intrinsic-grid-and-width
           if-no-files-found: warn
           path: |
+            topics/visible-flex-new-mechanism/actual-centered-torus-physical-source-selection.json
             topics/visible-flex-new-mechanism/directed-initial-position-normal-and-material-grid.npz
             topics/visible-flex-new-mechanism/actual-initial-focal-oracle-and-verified-world-inputs.tgz
             topics/visible-flex-new-mechanism/actual-integer-intrinsic-net-bounds.txt

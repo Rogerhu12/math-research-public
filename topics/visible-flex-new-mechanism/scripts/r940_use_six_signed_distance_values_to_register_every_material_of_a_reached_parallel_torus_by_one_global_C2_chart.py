@@ -53,10 +53,9 @@ class CenteredGuide(family.FixedMaterialGuide):
 
 
 def parent_four():
-    files=list(Path('.').rglob('the-full-same-material-torus-after-lexicographic-physical-and-tensor-steps.npz'))
-    if len(files)!=1:raise ValueError(('missing genuine fourth proposal',len(files)))
-    v=np.load(files[0])
-    return v if 'world_controls' in v else None
+    from r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients import select_checkpoint
+    data=select_checkpoint()
+    return data if data is not None and "world_controls" in data else None
 
 
 class Model:

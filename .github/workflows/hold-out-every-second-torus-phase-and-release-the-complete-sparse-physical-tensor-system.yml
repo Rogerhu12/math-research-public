@@ -26,6 +26,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
             /topics/visible-flex-new-mechanism/params/continue-one-actual-centered-material-torus-on-the-97-phase-grid.json
             /topics/visible-flex-new-mechanism/params/full-97-phase-held-geometry-and-complete-sparse-tensor-identities.json
             /topics/visible-flex-new-mechanism/scripts/r940_recompute_the_new_material_coordinate_torus_on_all_97_real_phases_and_an_independent_grid_with_every_rolling_pair_and_one_fixed_metric.py
@@ -125,7 +126,9 @@ jobs:
           from pathlib import Path
           c=json.loads(next(Path('topics/visible-flex-new-mechanism/reduced-physical').rglob('centered-physical-upstream-identity.json')).read_text())
           if int(c['root_physical_run'])!=48180737026:raise ValueError('wrong original torus')
-          with open(os.environ['GITHUB_OUTPUT'],'a') as out:print('run='+str(int(c['centered_run'])),file=out)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+              print('run='+str(int(c['centered_run'])),file=out)
+              print('restore='+str(int(c['use_returned_result'])),file=out)
           PY
       - uses: actions/download-artifact@v4
         with:
@@ -280,6 +283,7 @@ jobs:
           name: all-the-same-materials-on-49-times-of-the-third-actual-torus
           path: topics/visible-flex-new-mechanism/same-materials-parent
       - uses: actions/download-artifact@v4
+        if: steps.center.outputs.restore == '1'
         with:
           run-id: 48180737026
           github-token: ${{ github.token }}
@@ -312,6 +316,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
             /topics/visible-flex-new-mechanism/params/continue-one-actual-centered-material-torus-on-the-97-phase-grid.json
             /topics/visible-flex-new-mechanism/params/full-97-phase-held-geometry-and-complete-sparse-tensor-identities.json
             /topics/visible-flex-new-mechanism/scripts/r940_recompute_the_new_material_coordinate_torus_on_all_97_real_phases_and_an_independent_grid_with_every_rolling_pair_and_one_fixed_metric.py
