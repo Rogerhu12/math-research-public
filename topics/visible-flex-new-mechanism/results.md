@@ -487,3 +487,5 @@
 - [Directed integrable world, complete marked harmonic response and remaining geometric cells](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md) — 48417438000: ratio $[1.17594076674985,1.17594354257903]$, common error $>0.08160962632$ under isotopic registration; complete separated pairs and 14 pending curvature slabs.
 
 - [Γ20北法向支撑的实际第五实体，48416711231](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。同一真方向半步通过独立log峰及有限四球、焦和径门。
+
+- [完整手性腰的真负Cauchy肩及其同二喷接帽](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)。
