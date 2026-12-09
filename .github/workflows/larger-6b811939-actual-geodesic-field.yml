@@ -1,4 +1,4 @@
-name: Larger actual geodesic field input 15
+name: Larger actual common curvature feedback
 on:
   workflow_dispatch:
   push:
@@ -15,9 +15,9 @@ jobs:
     timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
-      LARGER_PURE_BLOB: 4fdb66197cf389303094ccb6c037d7d066e3c87f
+      LARGER_PURE_BLOB: 789baa7f596e435e2435a967821239d597c6e975
     steps:
-      - name: Run the original complete 85-variable 24-step physical budget
+      - name: Run all original common curvature feedback inputs
         shell: bash
         run: |
           set -euo pipefail
@@ -35,7 +35,7 @@ jobs:
               assert "/" not in name and name.endswith(".js") and len(content.encode())<100000
               (root/name).write_text(content)
           print("PURE_SOURCE",os.environ["LARGER_PURE_BLOB"],"bytes",len(raw))
-          print("ORIGINAL_BUDGET",json.dumps(p["originalBudgets"]["optimizer"]))
+          print("ORIGINAL_BUDGET",json.dumps(p["originalBudget"]))
           PY
           cd "$LARGER_GEODESIC_WORK"
           node runner.js > stdout.txt 2>&1
@@ -44,7 +44,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: larger-geodesic-15-complete-runtime
+          name: larger-common-curvature-24-complete-runtime
           path: ${{ runner.temp }}/larger-geodesic-15/*.json
           if-no-files-found: error
           retention-days: 30
