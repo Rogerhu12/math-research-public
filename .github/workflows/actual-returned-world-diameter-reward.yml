@@ -1,19 +1,19 @@
-name: Continue the actual reduced-diameter world with longer joint cone solves
+name: Continue the actual returned world with exact nested physical directions
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/computations/20261209-continue-only-the-returned-diameter-reward-world-with-longer-cone-solves.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
-  true_joint_actual_longer_cone_successor:
+  actual_nested_coarse_physical_successor:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 180
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261209-continue-only-the-returned-diameter-reward-world-with-longer-cone-solves.json
+      CFG: computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -32,8 +32,8 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_comparison_coordinate_layers_that_fix_the_genuine_cauchy_core.py
             /topics/visible-flex-new-mechanism/scripts/r940_recover_actual_rejected_trial_feet_without_repeating_a_physical_proposal.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_seventeenth_physical_cap_with_the_complete_comparison_chart_and_all_rejected_trial_witnesses.py
-            /topics/visible-flex-new-mechanism/scripts/r940_form_actual_joint_world_comparison_metric_and_diameter_reward_cones.py
-            /topics/visible-flex-new-mechanism/computations/20261209-continue-only-the-returned-diameter-reward-world-with-longer-cone-solves.json
+            /topics/visible-flex-new-mechanism/scripts/r940_form_true_joint_directions_on_an_exact_nested_coarse_world_basis.py
+            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -140,7 +140,10 @@ jobs:
           pair=json.loads((root/parent['pair_member']).read_bytes())
           assert pair==summary['actual_pair'] and summary['full_historical_bank_preserved']
           assert summary['total_world_steps']>=parent['minimum_total_world_steps']
-          assert summary['actual_accepted_joint_steps']>0 and summary['actual_new_world_steps']>0
+          assert summary['actual_accepted_joint_steps']>=0 and summary['actual_new_world_steps']>=0
+          if summary['actual_accepted_joint_steps']==0:
+              assert parent['zero_accepted_parent_steps_are_reported_as_zero_and_only_allow_this_new_direction_space']
+              assert summary['actual_new_world_steps']==0 and summary['total_world_steps']==56
           assert summary['all_saved_historical_rejected_trial_feet_mandatory']
           assert summary['total_complete_comparison_layers']>79
           def sha256(path):
@@ -148,9 +151,9 @@ jobs:
           world_sha=sha256(root/parent['world_member'])
           comparison_sha=sha256(root/parent['comparison_member'])
           assert world_sha==pair['world_sha256']
-          assert world_sha!=parent['expected_immediate_parent_world_sha256']
+          if summary['actual_new_world_steps']>0:assert world_sha!=parent['expected_immediate_parent_world_sha256']
           assert comparison_sha==pair['comparison_sha256']
-          assert pair['actual_joint_state_sha256']!=parent['forbidden_unchanged_joint_state_sha256']
+          if summary['actual_accepted_joint_steps']>0:assert pair['actual_joint_state_sha256']!=parent['forbidden_unchanged_joint_state_sha256']
           import numpy as np
           with np.load(root/parent['world_member'],allow_pickle=False) as physical:
               assert str(physical['immediate_parent_world_sha256'])==parent['expected_immediate_parent_world_sha256']
@@ -182,7 +185,7 @@ jobs:
           (out/'input-provenance.json').write_text(json.dumps(receipts,indent=2)+'\n')
           print('ACTUAL_TRUE_JOINT_COVERED_WORLD_INPUT_RESTORED',json.dumps(dict(inputs=receipts)),flush=True)
           PY
-      - name: Take true joint directions with full physical trial prices and global raw Hessian controls
+      - name: Take new nested physical directions with all original nonlinear fine-world gates
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
@@ -205,7 +208,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: actual-true-joint-diameter-reward-world-${{ github.run_id }}-${{ github.run_attempt }}
+          name: actual-true-joint-nested-world-${{ github.run_id }}-${{ github.run_attempt }}
           path: actual-true-joint-covered-world/
           if-no-files-found: warn
           retention-days: 30

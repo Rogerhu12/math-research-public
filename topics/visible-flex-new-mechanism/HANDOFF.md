@@ -23,6 +23,8 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [新极腰路径](notes/2026-12-09-the-actual-comparison-pole-and-four-new-physical-waist-paths.md)48250025307/J148117835817/art16258448150，五逆点与四新路径实算；最长弦5.342742<最短试路5.657444，简单门无数值正下界，非严格距离证。旧空dense-output失败修复，非空值不变。长锥恢复48247543299仍真运行。07:10:13原生题树198749388B/17333文件，仍<200MB。
 
+[粗尺度新方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)只接长锥48247543299真正返回末态，16胞cardinal二倍细分回原细阵、原全部足/门保留；粗仿射完整六喷先核，预测焦余加强至.01。父若零步如实继承其新增足，不重做旧方向；新原生尚待。
+
 [全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
 
 [整理想硬区直径](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/J148101667558/art16256319297，源7b4d8fd4，整柱和两真肩至z9/20严格D<8.862209<8.9。半径用16384胞旧ΓTaylor新计，M303位移预算5963949/400000000；未借当前舍入外帽或闭体。旧宿主三trigger空、恢复器缺父effective文件的0科学失败均已记，改取真父原配置blob后首次实算成功。
