@@ -1,0 +1,32 @@
+name: Certify the true five-equation two-action meridian and its full homogeneous spectrum
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/certify-the-two-action-three-turning-point-reflection-meridian-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_action_three_turning_point_meridian_and_its_whole_even_reflection_spectrum.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_piecewise_airy_meridian_and_its_fixed_high_frequency_action.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_third_order_reflection_load_and_both_nonresonant_modes_of_a_thick_closed_base.py
+            /topics/visible-flex-new-mechanism/computations/certify-the-two-action-three-turning-point-reflection-meridian-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: python-flint numpy
+          OPENBLAS_NUM_THREADS=1 python 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_action_three_turning_point_meridian_and_its_whole_even_reflection_spectrum.py' 'topics/visible-flex-new-mechanism/computations/certify-the-two-action-three-turning-point-reflection-meridian-20261209/request.json'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-complete-two-action-physical-meridian
+          path: two-action-meridian-certificate.json
