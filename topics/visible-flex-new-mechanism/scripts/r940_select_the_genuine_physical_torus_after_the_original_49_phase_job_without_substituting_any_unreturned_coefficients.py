@@ -1,6 +1,8 @@
 """Select an authenticated torus checkpoint after the original 49-phase job concludes."""
 import json
 import os
+import time
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -49,8 +51,26 @@ def github(route):
     req=Request("https://api.github.com/repos/"+repo+route,headers={
         "Authorization":"Bearer "+os.environ["SOURCE_GITHUB_TOKEN"],
         "Accept":"application/vnd.github+json","User-Agent":"actual-torus-source-selection"})
-    with urlopen(req,timeout=60) as result:
-        return json.load(result)
+    deadline=time.monotonic()+1200
+    for attempt in range(5):
+        try:
+            with urlopen(req,timeout=60) as result:
+                return json.load(result)
+        except HTTPError as err:
+            body=err.read().decode(errors="replace")
+            quota=err.code in (403,429) and ("rate limit" in body.lower() or err.headers.get("X-RateLimit-Remaining")=="0")
+            if not quota and err.code not in (500,502,503,504):
+                raise
+            pause=min(60.,4.*2**attempt)
+            if quota:
+                pause=max(pause,float(err.headers.get("Retry-After","0") or 0),
+                          float(err.headers.get("X-RateLimit-Reset","0") or 0)-time.time()+2.)
+        except (URLError,TimeoutError):
+            pause=min(60.,4.*2**attempt)
+        if attempt==4 or time.monotonic()+pause>deadline:
+            raise RuntimeError("the original artifact inventory did not return inside the bounded retry window")
+        print("Waiting for the original authenticated artifact inventory",round(pause,1),flush=True)
+        time.sleep(pause)
 
 
 def main():
