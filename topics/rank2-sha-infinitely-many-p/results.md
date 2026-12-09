@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1541（整个通常主部无限强制的原Heisenberg层）**。用固定E225伴随模及其Tate twist的Diamond–Flach–Guo定理，在全部大inert p同时排除α²及其对偶的finite Selmer。原严格MW线x切出的X_n/V_n保持唯一标记；若通常Sha余秩b>0，则以同一x及b−1列真实strict lift给兼容、处处未分歧且旧位与p全裂的Heisenberg_d(O/p^n)。其中心准确给S_n⊗_{G_n,α²}I_x Cl(X_n)↠S_n^{b−1}，而基底V_n的同平方字符类群商为零。基域随n增长，inhomogeneous中心不受基底伴随消失直接排除。仍需无穷研究p上这条真实augmentation类群商的独立上界。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
+
 - **R1540（全部普通层原质量的同一固定椭圆函数）**。对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 - **R1539（仅检测原ordinary证书的固定椭圆Hurwitz级数）**。以原Néron函数J=−y/x定义H_n，实际椭圆伪测度等于Ω_p^{-1}乘经典Bernoulli伪测度加整测度，故仅平tame分支有准确一阶单位极。固定Hecke级数l₅的Dwork方程消掉全部五个Igusa因子；所得H(T)=D_zΣa_n(H_n/n)⁴zⁿ于z=l₅(T)，在每个大ordinary p整恰等价于原C_p∈X⁴。惯性位由真Lubin–Tate尺度和四个(n−1)!证明整条原有理级数无条件整。故每个新增大分母素数都是原曲线整个通常主部有限的证书；复Gevrey阶仍为4，尚须证明这条固定有理级数使用无穷不同分母素数。[完整证明](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)。

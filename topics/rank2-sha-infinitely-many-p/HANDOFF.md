@@ -39,3 +39,9 @@
 对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:07:58 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9d15709d9c2909a9de6c1dad6260aa3461920e0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1541：整个通常主部无限强制的原Heisenberg层
+
+用固定E225伴随模及其Tate twist的Diamond–Flach–Guo定理，在全部大inert p同时排除α²及其对偶的finite Selmer。原严格MW线x切出的X_n/V_n保持唯一标记；若通常Sha余秩b>0，则以同一x及b−1列真实strict lift给兼容、处处未分歧且旧位与p全裂的Heisenberg_d(O/p^n)。其中心准确给S_n⊗_{G_n,α²}I_x Cl(X_n)↠S_n^{b−1}，而基底V_n的同平方字符类群商为零。基域随n增长，inhomogeneous中心不受基底伴随消失直接排除。仍需无穷研究p上这条真实augmentation类群商的独立上界。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
+
+实际同步：2026-12-09 14:08:01 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **db0e8ecddb534e27bd93ec22308a56907a1656a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
