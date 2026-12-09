@@ -140,3 +140,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 2026-12-09 13:40 UTC C. 48314433887 four groups consumed all 12554 leftover real boundary addresses. Canonical soft-cap and reflected-copy pairs are completely certified at r=1.01. Physical cap 34 separately retains log peaks .159201/.158253. [Proof and receipts](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
 
 - [真实有限步法球锥与两焦矩阵在新谐配准的实测](results/R940-the_finite_signed_cut_cone_accepts_harmonic_material_support_steps_but_the_fixed_endpoints_retain_the_worst_full_metric.md)，445步后全g峰.509077未动、新焦1.001950超限，已另开两端整形。
+
+- 13:48 UTC，48316430481以完整极盘和真实双端喷严格排除77截面原靶误差≤.003，见[加权角作用与两端曲率预算](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)。下一物形与完整径靶都自由。

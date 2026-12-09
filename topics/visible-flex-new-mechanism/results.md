@@ -236,3 +236,5 @@
 - [A single C² world joins the original exact product waist and the certified soft cap](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md).
 
 - [真实有限步法球锥与两焦矩阵在新谐配准的实测](results/R940-the_finite_signed_cut_cone_accepts_harmonic_material_support_steps_but_the_fixed_endpoints_retain_the_worst_full_metric.md)，445步后全g峰.509077未动、新焦1.001950超限，已另开两端整形。
+
+- [真实刚极至圆边的近径最短路排除77双帽原冻结度量的3000 ppm窗](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)。仅需已指定的两开端数据，内部物面及注册均可改变。
