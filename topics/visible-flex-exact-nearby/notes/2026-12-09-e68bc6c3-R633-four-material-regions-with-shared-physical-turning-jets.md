@@ -74,3 +74,19 @@ The four computations use the signed turning targets from run 48338339831 and th
 | north negative | 16301759513 | `3a209254eac4728ec2ced83c76e8c7f677805517b62b2322b337e6868ad1c43d` |
 
 The joint artifact retains the seven actual checkouts and both rule blobs for each. The four regional jobs pulled `6e461067387fb4834415fc87fc73c94934a4f795` and the join pulled `8c3d3e0668e2c53cd4e0f2f9b005c88554212b0e` at 15:50:00.888505355 UTC. The two root-target inputs include their own preceding rules records.
+
+## Direct evaluation on the two intermediate contours
+
+The same two closed fields now have whole-surface bounds **26,141,254 at .00114** and **35,726,948 at .0012** in the physical angular variable. These replace the 31,855,552 and 46,297,687 interpolated entries above. The largest directed upper bound on each width occurs in material element 1754, in the angular–angular Hessian slot (zero-based slot 5).
+
+The computation selected each material element whose earlier joint bound on either contour exceeded \(1.35\,10^7\). It read ten original reverse-direction P7 archives, recovered 9,786 groups with their actual common jets, and evaluated the two extra Fourier weights on 6,504 groups affecting 446 material elements. Their already published profiles at \(0,.0009,.005\) were recomputed and had zero recorded discrepancy on all selected cells. Each narrower new bound retains the unchanged forward column and includes the complete positive region, root brackets and cross-group shoulders. The other material cells retain their existing strict bounds. The coefficient norms sufficient for a contribution at most .001 on the two intermediate widths are respectively \(3.8252\,10^{-11}\) and \(2.7989\,10^{-11}\). The coupled source coefficients on these particular fields still require the full low-space elimination.
+
+The same two fields also have a certified full scalar matrix before that elimination. Add the signed negative change above to the old scalar matrix, and add the two positive-semidefinite positive-wing error Grams. On the off-diagonal use the sum of the two sidewise products in the preceding energy table. The result is
+\[
+ .0006832383904<G_{FF}<.0007181994926,\quad
+ .0000019079567<G_{FR}=G_{RF}<.0000077414793,\quad
+ .0001395312728<G_{RR}<.0001484005611 .
+\]
+The smaller eigenvalue exceeds .00013942106, using the lower diagonals and upper absolute off-diagonal. The low meridian, physical parameters, gauges and rotation border enter the coupled matrix separately.
+
+Run 48344700133, job 148448444554, artifact 16305902435, executed the reader at `89f00c0d1dc160b437ea686276d670acabe5b09b` and workflow `.github/workflows/exact-nearby-e68-r633-direct-intermediate-physical-jets.yml` at `3248044dcd68daa1014249bb9e2621bd0fbb6ca2`. The ZIP SHA-256 is `625a76929a89bd9725cdf517a77c3dc8a9e49bf2707d41263dfbb46548870ac4`, the full NPZ is `09dcbd76ff31959eb75ba3ca31af451082e70d325d35d305ef343946e4880697`, and the JSON is `365bf37582b4e66b8d99efff9a7ad0293977e270a0864fd18141974e38439055`. The eight-entry checkout table retains the original seven. The new actual pull was 16:06:21.071451266 UTC at `a69cabbcef7d9dc9d9db42453b0ad6d573ee7e11` with root and topic rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
