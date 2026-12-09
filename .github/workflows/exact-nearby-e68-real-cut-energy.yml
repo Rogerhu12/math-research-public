@@ -1,0 +1,85 @@
+name: Bound the exact localized energy of the two measured physical cut fields
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-real-cut-energy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '4'
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199768551
+          github-token: ${{ github.token }}
+          name: refined-physical-cut-price-${{ matrix.side }}-48199768551
+          path: ${{ runner.temp }}/prices
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48188984009
+          github-token: ${{ github.token }}
+          name: calibrated-meridional-endpoint-48188984009
+          path: ${{ runner.temp }}/cut
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/tube
+      - name: Read current rules and freeze signed model
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          cd "$RUNNER_TEMP"
+          echo 'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7  retained/common.zip' | sha256sum -c -
+          unzip -qo retained/common.zip
+          tar xf common.tar
+          for i in {0..23}; do
+            (cd "banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            d="high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then d=spline/spline-high-border-0-47937527657; fi
+            (cd "$d" && sha256sum -c hashes.txt)
+            (cd "spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+          done
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Use the measured cellwise height, retained source and true polar load
+        run: |
+          set -euo pipefail
+          python "$RUNNER_TEMP/science/material_terminal_local_cut_energy.py" "$RUNNER_TEMP" "$RUNNER_TEMP/prices" ${{ matrix.side }} "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: localized-meridional-cut-field-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+          if-no-files-found: error
