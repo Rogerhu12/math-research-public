@@ -25,3 +25,13 @@ root与height_recover逐式独审两fibres、所有共轭的field equality、各
 本次实际同步：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_mestre_strict_two_points
+
+**R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists**（已证明）：[完整证明](results/R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists.md)。对任实际异常原E，一条显式Mestre二扭族同时适用全部p>37及不同K：两个给定Q点真独立且其格在所有素s≥13饱和，并在原每个pole对所有(m,2q)=1真局地m可除。固定E上两x-map度4、x(P1±P2)精确度8给height Gram=2h(t)I+O(1)；Gaussian参数的新ram素ℓ给所有非挠点hhat≥logℓ/6−O，而短relation的Qheight≤(2logℓ+C)/s，统一排全部s≥13。t≡1 modq^{d_q+1}使2P约化为光滑二挠，4P formal后degree2范数下降，故无需任何K的符号选择。每K的companion实际Sel_{N_K}含(Z/N_K)²，所有basic Heegner迹（含torsion）皆属于N_K C′(H)；非挠时真free index含全部原N_K，无额外rank前件。至少≫_E X^{1/7}/logX个不同twist到X；不假其中必有非挠或低content迹。
+
+root全文独审Gaussian CRT、固定四个rational map无公因子、真实ordinate斜率/四倍formal、统一s≥13的常数余量、binary degree14计数、actual finite-Selmer与Matar index消费；global独审PASS。补明存在实际p>37的前提以保证D素皆≥5，并明确optimal quotient后minimal isogeny。未借HIT/generic rank代替本原性，也未假族中必有non-tors basic trace。
+
+本次实际同步：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

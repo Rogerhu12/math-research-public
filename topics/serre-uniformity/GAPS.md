@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_exact_neighbour_descent-6d98fccbc6e1.md](notes/2026-12-08-GAPS-before-mordell_exact_neighbour_descent-6d98fccbc6e1.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_mestre_strict_two_points-6f7f4b1cfddc.md](notes/2026-12-08-GAPS-before-original_mestre_strict_two_points-6f7f4b1cfddc.md)；未付量词均保留。
 
-[邻元精确下降](results/R2119-exact-descent-through-the-bounded-eisenstein-neighbour-and-the-combined-order-divisor.md)：原logp>CW⁴窗口完整小ideal无例外等(α_s)，原u和bar u都fix G，强6n₀tV_s|r−s。固定ratio余支须满足更大reduction-index下界。
+[两显式严格原点](results/R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists.md)：同一Mestre族同时所有K、p>37，真独立全p饱和两点在每个pole严格零；companion全部basic迹真N_K可除，无原rank假设。仍须该族中实际冲突迹。
 
 ## 2. 仍须证明的原命题
 
@@ -23,6 +23,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 [原两Q曲线的秩差消费者](results/R2119-rational-ranks-and-heegner-indices-for-the-rotation-field-quadratic-twist.md)现给真实pole权数d后的Sha完整P阶子群及每个basic指数P整除。要据此排原level仍须实际秩差与相应Sha指数上界或小Heegner指数；这些输入不由原normalizer自动给出。
 
 [非CM同余数的平方整除](results/R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve.md)现以全部原实际层测试同一非CM r_C/m_C；可固定一个显式共同二扭取得平方。要变成绝对素界仍缺不随原E增长的上界；§4更深两Heegner log和也未强制相反digit。
+
+[两显式严格原点族](results/R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists.md)已去掉所构造二扭族上的rank/defect前件：同一C的两个点同时对全p饱和且全pole strict，故任K的C^K所有basic迹N_K可除。族数≫_E X^{1/7}/logX，但尚未强其中有不满足整除的原迹或小Sha，不能把族多当作冲突。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 
