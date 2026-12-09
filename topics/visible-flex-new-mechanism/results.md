@@ -366,3 +366,5 @@
 - [真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)：新512层的两条真实切线与逐点全世界二喷，继续至无穷边界；含适于局部精化的Wronskian接口。
 
 - [R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)：48368603408真实两模数值根，独验<4.23e−13；实际cut/帽幅约1/.784，未获内局域化或有限族。
+
+- [真实八层cut线与独立第九层复用接口](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)及[512物整圈切弦幅门](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)；原有盘的线性场缺足够内部放大，仍须真非线性物。

@@ -340,3 +340,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 48368603408/J148534281487/art16317560161实际返回；三工作整步及两真QP整步保留全部174候选。独验两线残差<4.23e−13，H2.496754285，采样κ2.487087411；全帽场j2最大在cut，j3cut/全帽最大.78350745。匹配未付有限幅cut门，不把大pole归一因子误作内放大。完整结论[R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)，继续改变帽形/局域化目标，保留该真实末态。
 
 - 2026-12-09 18:15 UTC：按原切弦定理，对真实512层物整条积分w² sqrt(1−c²/r²)，实际截面标签c=.985、安装圆1.52；早期定理不重证，两个真线核的有限幅匹配另价。
+
+- 2026-12-09 18:18 UTC：真实cut两线48371190348两模只精算前8层达6.23e−27/4.70e−26；整物实际角切弦48371849457给exact cut位移<.001519394。对固定外口/纯两模相位，内放大合范需>265；实帽样点仅约1.62。

@@ -29,7 +29,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## B global：完整变弯曲腰与全闭指标
 
-[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽169两签.30571/.41375D、焦1.05591、固定g谱误.58732。87列单调出生层的精确配对已退役；[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)也已证明。全闭共同g及同物厚度仍欠。
+[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽169两签.30571/.41375D、焦1.05591、固定g谱误.58732。87列单调出生层的精确配对已退役；[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)也已证明。[真实cut线](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)已严到10⁻²⁵，[整圈有限幅界](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)精确<.001520。内帽仍需大幅非线性共同g及同物厚度。
 
 ## C exact jet extension
 
