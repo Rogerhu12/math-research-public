@@ -18,3 +18,16 @@
 
 本条终端已恢复，接续 native actual pull/push；先前离线小文本提交留在归档。Gaussian 原分歧素读数已推 6671d0a0b386621f69fd8a4cb0536fc9c2d544cc，本文末节消费其真实 ordinary class 关系。
 终端补充回执：2026-12-09T23:42:33.827314+00:00 actual git pull --rebase；public 已读2256d727a6ed5704e82411f81e87c380e545bb79；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：mirror_ring_classes_and_ten_integral_invariants
+
+**R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field.md)。整 $J>1728$、指定 $p\equiv5(12)$ 与 $[J]_3=[2p^j]$、原 $K=\mathbf Q\sqrt{-3D_0}$ 支中，同一 $\mathfrak p\mid p$ 在全部小惰探针的乘积 conductor 上属于 $3\operatorname{Pic}(\mathbf Z+f\mathcal O_{\mathbf Q\sqrt{-D_0}})$。由 $(p,D_0)$ 列出至多 $|\mathrm{Cl}(\mathbf Q\sqrt{-D_0})[3]|$ 个真实二分域候选，类数不被3除时唯一显式；每个须通过既有普通 p 类群平面商。每候选三次域的真实整元满足 $(u)=\mathfrak l_2^2\mathfrak P_p^j$，在该理想的迹零格上得到一条整二元三次 $H=1$，每域至多十个原 $J$。实际三次域内 p 是唯一≥5全歧素，故每域十个的界跨所有系数素仍成立；变化域尚未界。
+
+完整核对所有小惰探针的实际好二扭、二分域的 Cardano 立方类、2/3/分母的理想指数、同时 ring-class 主化、Cl[3] 扭子及规范 norm-one 代表、原 Legendre 普通商、两处唯一局部因子、迹零理想格的整范数式和解到 J 的确定性。Bennett (2001) Th1.4 p1509 原文已核；仅用每一 H=1 至多十解，不宣称每个候选无解或 D0 绝对有界。
+
+本次实际同步：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+ordinary mirror/实际 jet 已终端推送 2494485317aa5c439462c953a95443bd8c6f04ab。本条正 J 稿完整，与尚在去重的负 J 稿分开；每域有限候选不替代任变原域的绝对界。
+终端补充回执：2026-12-09T23:47:46.314972+00:00 actual git pull --rebase；public 已读5bb2ae698fc3346ccd47f967fa430dc3c628177c；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
