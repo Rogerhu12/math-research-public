@@ -102,3 +102,9 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T19:29:45.940790+00:00，origin/main 0772b444bbe7a89d15e34e90cc417ddf4d94cd2e；local rebased HEAD 0772b444bbe7a89d15e34e90cc417ddf4d94cd2e。两README核上述原blob无变；再次nonff时仍立即pull/rebase并核规。
 
 原生actualpull 2026-12-09T19:33:42.433049+00:00，origin/main 48ef10a2f253f746d6f720a54e767fbf44189988；local rebased HEAD 14d5c043d2a9a00ccc34841641e7458046b13620。两README核上述原blob无变；再次nonff时仍立即pull/rebase并核规。
+
+2026-12-09T20:02:59.269380Z重建真正partial clone并actual pull@f2333dc7e42d546a6d834a8bf2ba4f7b05b2c519；两README b9484a59/7e2b93d6核原同。断线前四份execution索引未推成功，原记录仍原blob；未声称省空间。新全主部run48384778392正式完整39893B已从原blob623eb9及确证正文恢复，SHA256 b1d04ee426f5cb26a029c570de709d5faab6574d983ee2cb2dfa3b55c6a29d22。
+
+原生actualpull 2026-12-09T20:04:33.288873+00:00，origin/main aae4f2ad666914606ca1b5dba42e15e302229ffb；local rebased HEAD aae4f2ad666914606ca1b5dba42e15e302229ffb。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:05:04.277562+00:00，origin/main 50cd15a216bc1df0535c320afa8f12fd06c65000；local rebased HEAD 5af47d85fc964f31183655b30dcb5befbf446dec。两README逐blob核原同，无新差异。

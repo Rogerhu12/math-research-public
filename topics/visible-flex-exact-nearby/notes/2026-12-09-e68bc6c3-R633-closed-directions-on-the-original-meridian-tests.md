@@ -217,3 +217,36 @@ For the regular potential, bound \(2|k_A-k_b|J_A + 2|k_b||J_A-J_b|\) with the re
 For either ray the separately estimated high-high weak potential is below \(3.60\,10^{-14}\). At the larger reserve the northern radial, angular, and value components of the remaining normal-source estimate are below \((.28710,.19729,.00775)\) and \((.44083,.35527,.15730)\), respectively. Both fully debited scalar intervals still include zero.
 
 Source f62c76083bff2142af8565cf1beff3e0062ae72c and workflow 9c1209ed92c39be2b87e265cd00e0cc35dc83178 produced run 48380093260, job 148575427681. Its actual pull was 18:57:40.777009754 UTC at the workflow commit. The root and subject rule blobs were b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Artifact 16323438440 has ZIP SHA256 e0ff9a40810b3178748a08c2eb2ac3c66ae62010301c1520adc474fabbbbef08 and JSON member SHA256 d822b69c41de3df2c3c28a93b96671ceb2d0c0a4e4c57760c0bdf857552316d8. [Weak potential evaluator](r508_physical_material_integral/r633_weak_gauss_on_closed_responses.py)
+
+## Principal coefficients on the four recovered responses
+
+The two complete closed fields and their two normal and two transposed low responses are the same ones used above. The following bounds include the entire original meridian, both regular polar maps and the shared material node. Each dual norm is for the unnormalized ray. The last column includes the continuous radial complement and is divided by the squared Euclidean ray length.
+
+| Common floor | Ray | Ordinary norm, either orientation | Radial derivative norm | Squared comparison charge |
+|---:|:---:|---:|---:|---:|
+| $4.79154174\,10^{-10}$ | $+$ | .047381198 | .000596643 | .002604515 |
+| $4.79154174\,10^{-10}$ | $-$ | .164212581 | .000656334 | .020306654 |
+| $2.43\,10^{-10}$ | $+$ | .048005573 | .000596643 | .002651564 |
+| $2.43\,10^{-10}$ | $-$ | .165968471 | .000656334 | .020723564 |
+
+The common raw Gauss test is $\beta z+\alpha z_\theta$. The value multiplier from the high field is $3H^\#/W$. For the low response use $3\eta X/W$ or $3\eta Y/W$, where the continuous piecewise-linear taper vanishes at both outer cuts. Pay the complementary physical value term directly on the taper. The angular multiplier is $\lambda\chi H^\#_\theta/(w^2 C)$ together with the corresponding low term. The common selector $\lambda$ is linear between the original nodes, with binary nodal values. The strong angular comparison on each element is bounded by $(1-\inf\lambda)g_{\rm typed}+(\sup\lambda)g_{\rm raw}$. Where $\chi=1$ the numerator identity for $(M^2+KW)/C$ and the time-integrated direct comparison give independent upper bounds on the same coefficient. Both cutoff transitions, all four cubic header errors, the full angular tail and the remaining $2kJ$ change enter separately.
+
+On the support of $\chi$, $C_\tau=M_\theta+u(X-C)-Kp$ in the weak sense across every actual collar. Angular Cauchy on the physical .005 strip bounds the angular derivative of $1/C$. The complete test extends by zero over each regular cap. For the retained test $z$, the three columns below act on the local $L^2$ norms of $(z_\tau,z_\theta,z)$ to bound the three $H^1$ slots of the product.
+$$
+\begin{pmatrix}
+1062|\alpha|+|\beta| & |\alpha_\tau| & |\beta_\tau| \\
+0 & 1062|\alpha|+|\alpha_\theta|+|\beta| & |\beta_\theta| \\
+0 & |\alpha| & |\beta|
+\end{pmatrix}.
+$$
+The factor 1062 is the highest physical frequency of the original test. The multiplier and $N_A$ retain their complete angular spectra. On the original radial complement use the same matrix with $(1,1062\vartheta,\vartheta)$, where $\vartheta=.061151h$ on an element of length $h$. The signed three-term radial Riesz calculation retains its original numerical radii.
+
+For the signed finite model, each retained moment sees only field orders through $354+708=1062$. Their products have degree at most 1770 on the 4096-point grid. In normalized physical $L^2$, every exact radix-two butterfly divided by $\sqrt2$ is unitary. The original quadrant-reduced binary twiddle error is below $4\,10^{-15}$. The rounded complex product and sum give a normalized layer perturbation below $8\,10^{-15}$. Twelve layers, the real folding and the Nyquist addition cost less than $3\,10^{-13}$ in the inverse-mass moment norm. The stored Bernstein and Gaussian evaluation allowance is a common pointwise grid bound and Parseval transfers it to that same norm. Together with the retained $3\,10^{-9}$ operator-product arithmetic allowance, this permits dividing the historical squared common allowance in `fieldSlotErrorSquared` by 709. The actual coefficient comparison uses the whole high field. The signed radial cross uses its pre-existing independent radius.
+
+The direct signed $K'$ uses all seven moments of each complete coalesced and bridged field with the same low responses. The low self-pair keeps both actual cut heights, and the four original physical border terms keep their signed coordinates. Intersecting the direct and reference enclosures gives
+$$
+K'_+\in[.000162026275,.000239614889],\qquad K'_-\in[-.003311724719,.000375707853].
+$$
+The northern angular source upper for the negative ray is .151487. Adding the comparison charges in the table leaves zero in both paid intervals. These measurements consequently give no sign certificate for the new Schur block.
+
+[Principal comparison source](r508_physical_material_integral/r633_closed_principal_operator_prices.py) at `36dd153c88e1f3744fcfea39b51b78695947708e`, workflow commit `0c3c50aa9a73b00a24ba942959463e4814b82a52`. Run `48384778392`, job `148592139944`, artifact `16325292195`. ZIP SHA256 `e211721cfcc9cb99ca58cf8f33e995c042365b59ebc09a1d9ae0acb21efe7791`, member `all-principal-closed-responses.json` SHA256 `d814411eb9fec39761c041ab0b36cf96ae0bc3d093362c3093104b5f337a5ff0`. The actual pull at 19:21:05.050857472 UTC read `46185a1076d9d5492ef4020ff9a834a76476ae0c`, root rule blob `b9484a599d60e395cafa7258690df32bca330fc2` and topic rule blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
