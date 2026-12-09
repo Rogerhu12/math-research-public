@@ -70,7 +70,7 @@ class Slice:
         for a,(ids,f,n) in zip(c,self.dr):
             if a:W[ids]+=a*f[:,:,None]*n
         return W
-    def eval(self,c,A0,active=False):
+    def eval(self,c,A0,active=False,return_active_indices=False):
         W=self.value(c);X=W[:,0];T=W[:,1:3];N,rho,g,k,U=frame(W)
         ar=rho[:self.n].mean();s=np.sqrt(A0/ar);F=k*RAD/s
         S=self.Q@T;eut,vec=np.linalg.eigh(S@S.transpose(0,2,1));mg=eut*s*s
@@ -113,7 +113,8 @@ class Slice:
                 else:
                     v=vec[i,:,k0]@self.Q[i]
                     part[j,l]=sg*(2*s*s*((v@dT)@(v@T[i]))+2*mg[i,k0]*ds)
-        return stats,s*X[self.mark_ids],feet,part,np.asarray(values),np.asarray(types)
+        answer=(stats,s*X[self.mark_ids],feet,part,np.asarray(values),np.asarray(types))
+        return (*answer,rows) if return_active_indices else answer
 
 class Bank:
     def __init__(self,w,tset,shape,off,add,marks,labels,control):
