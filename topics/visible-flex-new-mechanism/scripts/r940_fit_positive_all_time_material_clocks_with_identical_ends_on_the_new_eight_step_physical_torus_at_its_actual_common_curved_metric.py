@@ -34,15 +34,14 @@ class Atlas:
         self.bs=np.array([a.toarray() for a in Basis(self.z,self.nx,self.ny,1).b])
         self.G=[]
         self.cells=[];self.weights=[]
+        raw=b['jets']
         for i,t in enumerate(self.t):
             P=at_coeff(t,w['knots'],w['physical'])
-            W=b['jets'][i] if i==0 else None
-            if i==0:self.raw=b['jets']
-            T=self.raw[i,:,1:3]+bs.jets(P)[:,1:3];self.G.append(T@T.swapaxes(1,2))
+            T=raw[i,:,1:3]+bs.jets(P)[:,1:3];self.G.append(T@T.swapaxes(1,2))
             x=t*self.nb;j=min(int(x),self.nb-1);a=x-j;a=a*a*(3-2*a)
             self.cells.append((j,(j+1)%self.nb));self.weights.append((1-a,a))
         self.G=np.array(self.G)
-        del self.raw
+        del raw
 
     def price(self,c,rows=False):
         vals=[];active=[];rr=[];bb=[];det=1e9
