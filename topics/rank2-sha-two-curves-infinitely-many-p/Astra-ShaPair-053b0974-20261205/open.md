@@ -43,6 +43,8 @@ R154现在正面同定整条未投影raw radial theta为J(Bq)·f₃₂(X^(219q))
 
 R156进一步把原q≡5(mod8)完整差读成F=Q√219同一split ray整群环Hilbert系数的两真测试，固定Tj之外的f0已经全消；norm与ratio标记仍互不替代。每个ratio类有96实际ideals、dyadic正负各48，尚无其带实际norm logarithm的联合scalar恒等或无穷p非零。c9同F及原single-axis Eisenstein/Petersson输入已引用，不重做为新路线。
 
+R158现已付真实固定5/11理想移位：source三非平凡class×两dyadic块各为完整JB·f32/6，target留平凡old块且各非平凡moving Fourier逐shift皆0。分数格和任意5/11估值都对应原物理壳，非只形式移动谱。genus两e₂块给真参考诱导域，但tensor里仍有公共1⊕χ−219，不能凭两参考rankzero宣布原JB非零。继续比较原实际scalar，特别真正一腿genus twist后的双pivot权是否保原值。
+
 ## 两条原Mellin级数不能同时落入四阶零
 
 令 $\mathscr F_{d,p}(T)$ 为同一Igusa参数、通常局部条件下的原unit Mellin级数。它们无条件在 $T^2$ 内；若两个通常主部均无限，则两个级数在 $T^4$ 内。需要在无穷多个不同ordinary $p$ 上排除这两个实际四阶条件同时成立，或另给等价原非零输入。第一目标已可由至少一个完整二阶系数在 $\mathbf Q_p$ 中非零得到，允许任意有限正估值；取得模 $p$ 单位是较强的充分入口。

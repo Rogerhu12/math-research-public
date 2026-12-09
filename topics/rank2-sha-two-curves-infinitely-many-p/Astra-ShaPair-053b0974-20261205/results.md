@@ -540,3 +540,8 @@
 ## 第157补篇
 
 [157：两原Robert函数在任意étale层的每个primitive odd角色log和都非零；同层两d全部±代表值的p-log还在Qbar上线性独立。复Green/Gauss公式保所有2、d、p导子，以L_K(1,Ξ⁻¹)非零先证代数乘法独立，再用Brumer。第一层完整R_pd=Σω(a)⁻¹logg_d(aS1)满足2+corank通常Sha≤v_p(R_pd)<∞；由原rank2及p-parity，v≤3即完整主部有限。没有跨p估值上界，代数独立不排两估值同时≥4。](results/R57-one-hundred-fifty-seventh-supplement-primitive-finite-characters-and-the-first-layer-valuation.md)
+
+
+## 第158补篇
+
+[158：固定norm5的真整CM框及norm11双特征线给完整old ideal-class投影。5/11分数理想格与每个物理整数壳双向对齐，任意高估值尾不删；source平凡class块为0，三非平凡ν的两个dyadic块各恰JB·f32/6。target全部非平凡moving角色在每个shift为0，全Lang留平凡old块。genus的e₂=0/1真双诱导域分别√73/√−3与√3/√−73，但共同1⊕χ−219成分未消，不从rank-zero参考推出scalar非零。root核15168原行和八11枝。](results/R57-one-hundred-fifty-eighth-supplement-fixed-five-and-eleven-shifts-of-the-original-radial-and-lang-series.md)
