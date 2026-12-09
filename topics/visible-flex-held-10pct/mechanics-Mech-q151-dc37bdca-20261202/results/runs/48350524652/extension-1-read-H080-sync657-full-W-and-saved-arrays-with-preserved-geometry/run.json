@@ -1,0 +1,56 @@
+{
+  "attempt": "1",
+  "case": "read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.json",
+      "--plan-sha256",
+      "770243204ff392040334d0b73190981773452bd121fb5d25995e600a336300b1",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "0"
+    ],
+    "name": "read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry",
+    "script": "read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py"
+  },
+  "outputs": {
+    "H080_657_actual_complete_W_at_the_48_step_field.npz": {"bytes": 3177532, "npy_raw_payload_sha256": {"W.npy": "85168b888cab991423400be722139e78a6e51f16ac7807145a5bd030ae2abffd", "metadata.npy": "009eead4a035cf62833f1231e6d37573b917c0a6f1ac906cf36038f940fb7cf2"}, "sha256": "8bd2fd343abe34ee28a777222a438ce7158f530708d34ab0ffa21cbac3c27c99"},
+    "H080_657_corrected_i43_i48_saved_array_algebra.json": {"bytes": 17205, "sha256": "d7b5b5d0771ca32c17cd8906f383e540479c1b072517fc156eaed7552011553e"},
+    "H080_657_full_W_and_three_column_source_scales.json": {"bytes": 16697, "sha256": "695b162f5de47875211ee593dc35655da7f454252c82c7eac498cefe7af86314"},
+    "H080_657_original_740_members_preserved.json": {"bytes": 880, "sha256": "7641b03ca839debb82b325efa96b644eaf019e1223eacfb96bb105392e11486f"},
+    "H080_657_original_geometry_capture_zip_delivery.json": {"bytes": 8772, "sha256": "4e0bab85fec992bc4a55ba5464de1f8feee902d3c8b050633c84ae4a51bf3f9c"},
+    "H080_657_preserved_geometry_readonly_origin.json": {"bytes": 3173, "sha256": "ce26fec3251de414c06cbe28450dc36baa1cb0f788943f5bf8e8a070c7c506c2"},
+    "H080_657_readonly_original_workspace_verified.json": {"bytes": 2021, "sha256": "fbc968153469419ac2b4a838a21e5452aea35c5caf34efa861d8177cc7fdb649"},
+    "H080_657_readonly_saved_arrays_origin.json": {"bytes": 2569, "sha256": "3c8bee79350ba1f9284cf1e1354ee7ca34d28e25b080fa41e186716123175c0f"},
+    "H080_657_reused_original_shell_proposal_scale.json": {"bytes": 2107, "sha256": "0c3547da65a906261f5794fef300cca45f82d3b3d2f787d11abf49a80c0ce23a"},
+    "H080_657_saved_arrays_and_full_projection_after_positive16_32.json": {"bytes": 7201, "sha256": "ecaae600c5a1ea70ff066e29a28d47357c54a01c7c6c061b53b828d4fd479f3c"},
+    "H080_original_native_input_15734418475.json": {"bytes": 5086, "sha256": "98501873eac8a1857a92d8e3b7730b19a29baba0b8c5371de71addde006beedf"},
+    "H080_preserved_native_input_storage.json": {"bytes": 3101, "sha256": "770411c4c357cec67dbcd76c4cd977f05e930a50352434c846dbe2d67ed9bf01"},
+    "W1_native_material_capture/capture.json": {"bytes": 1444, "sha256": "73bfd914b72beac698efb1ab093eb92bc20e3b289cad0adde41d13439afd1b08"},
+    "registered_blob_prefetch.json": {"bytes": 25833, "sha256": "53c852b2c7fdf48e0471c03f3230df09d1159ce6c085d52999e80aab4ea5c7ed"},
+    "registered_blob_prefetch_summary.json": {"bytes": 798, "sha256": "89ffcd0918ae583f69580fb4f976e4e91c5d980f5e8001f27699b2a515412cd6"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "cbaa6f8e8bdb62bede4f84bb9892d0801fe1a45a1f3e98504edc16c2f7fb28a2",
+  "run_id": "48350524652",
+  "script_sha256": "76a9dd26595d91ec62af378fa5f38971fe447afd871d0bac083d5a61422691f1",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "44edd46e38812ee552de3153f0cd11f59c7cca0a"
+}
