@@ -1,15 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "277dbe54ff8a98941382cfa4f8ffdf08b18a2130",
+  "reviewed_commit": "772ecec49928e7176577e2dc7bba0f89119aa7dc",
   "supplements": [
     {
       "number": 1557,
-      "source": "notes/2026-12-09-sharp-complex-size-of-the-same-rational-near-principal-minors.md",
-      "source_blob": "080ef0aa0f0d03924d9482b9dde1fc19d33e21b9",
+      "source": "notes/2026-12-09-exact-weighted-corners-in-integral-polynomial-bases-and-the-small-schur-complement-of-the-first-marked-euler-kernel.md",
+      "source_blob": "8c05870ee4266e812d1fb1b1996fa0ae889bdc2d",
       "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
-      "title": "Sharp complex size of the same rational primitive minors",
-      "summary": "固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。"
+      "title": "Exact integral weighted corners and the true small Schur block",
+      "summary": "原weighted中心通过整monic根基在同一principal determinant全部反对角精确保精度；h=n+2仍有真p⁻¹极点。消去完整负格后small Schur modp恰原低Hankel，native高角本身未给其rank；ordinary原R与f₂W的真J-shift同时保留Euler零因子。"
+    },
+    {
+      "number": 1559,
+      "source": "notes/2026-12-09-the-rotary-symmetry-and-the-single-horizontal-sphere-for-the-definite-quadratic-coefficient.md",
+      "source_blob": "0d5710cc02c339bea1bdecf92008a0931f192fe3",
+      "result": "results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md",
+      "title": "Rotary symmetry and the original horizontal quadratic sphere",
+      "summary": "同一Katz measure/CM微分及真旧sign给水平T_p²=D_p(Y)D_p(ιY)，二阶平方精确相等且无未知c_p。modp原二阶是单个深度二球面Fermat商平方和；父项保留后才在p孩子平方和消失。四原twist的普通Stark 2×2 determinant因同一Artin商恒零，未提供独立非消失。"
+    },
+    {
+      "number": 1557,
+      "source": "notes/2026-12-09-two-explicit-gauss-determinants-and-the-complete-first-pole-lattices-and-residue-digits-of-the-original-euler-kernels.md",
+      "source_blob": "515e2d736feec1281b84d28755009dcee27f08f5",
+      "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
+      "title": "Explicit Gauss determinants and exact native first-pole lattices",
+      "summary": "两Gauss比较det有固定乘积公式，全部正负赋值可逐项支付。真P₁首圈残数比精确为±3T(α)，前两digit说明固定常数相减仅省总length一；m≥h的整个pure-pole trace lattice给精确Smith两相邻指数，仍需支付analytic tail。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1560,
+      "source": "notes/2026-12-09-bounded-degree-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md",
+      "source_blob": "37cd90e8e92699198c93451793c73e2bc2a57ebe",
+      "result": "results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md",
+      "title": "Bounded-degree native Heegner traces and saturated cyclic orbits at unbounded primes",
+      "summary": "固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。"
+    }
+  ]
 }
