@@ -1,0 +1,87 @@
+name: Bound the interior radial complement from the two real trace graphs
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-physical-cell-complement.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {side: south, lowRun: 48166677231, lowPart: 0, highPart: 0}
+          - {side: north, lowRun: 48178212446, lowPart: 51, highPart: 49}
+          - {side: interior, lowRun: 48166677231, lowPart: 25, highPart: 23}
+          - {side: northern-turn, lowRun: 48178212446, lowPart: 39, highPart: 38}
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ matrix.lowRun }}
+          github-token: ${{ github.token }}
+          name: angular-prices--1-${{ matrix.lowPart }}
+          path: ${{ runner.temp }}/low
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: angular-prices-1-${{ matrix.highPart }}
+          path: ${{ runner.temp }}/high
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48206459880
+          github-token: ${{ github.token }}
+          name: meridional-positive-energies-48206459880
+          path: ${{ runner.temp }}/physical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/explicit
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182008860
+          github-token: ${{ github.token }}
+          name: calibrated-physical-trial-observations-48182008860
+          path: ${{ runner.temp }}/trial
+      - name: Compare both rules and apply the local energy identity
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_paired_cell_complement.py "$RUNNER_TEMP" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-cell-complement-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+          if-no-files-found: error
