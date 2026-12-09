@@ -15,19 +15,17 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：自由柱腰的有限实际解
+## A root：实际六控末场与大幅续接
 
-此前完整源、母面/二阶、固定β精化、全部真试态和回执见[本节切换前全文](notes/2026-12-09-handoff-before-the-integrated-compact-continuation.md)，沿链保留，不重做。
+[本次切换前H全文](notes/2026-12-09-handoff-before-positive-local-radial-integration.md)保全部母面/二阶/旧固定β、真Gauss恒等式、旧失败及源回执。构造改变g不是等距时间，不重旧科学。
 
-原β=.09176558865438002的K20由C完成字面半转闭合与精确腰C²，随后真Cartesian纠正；同g机器精化继续，宏观仍远欠，纯材相位δE=0。根改径规的构造步不算等距时间；真六控.070的β=.08342402093668691，独网Gauss .000925870，.075因全模.00373488被拒。
+[五个完整主率选择步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263/J148730962821接收5步。当前原生末态 **81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99**，K16/N256、q=.070、β=.0838538890451812；六控完整值在note。art16344846059/ZIPfc8030e5，末文件actual-final-radial-minimax.npz。主率样值3.13235→2.90785，新1063×504字面C²闭三Gram8.40645e−8、真竖见证.0370951。第6轮各半径在1.03..2.66e−9 corrector停滞，全拒；不能说无下降。
 
-[真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。
+此前[积分.070恢复](notes/2026-12-09-integral-compact-continuation-and-the-first-curvature-minimax-trial.md)48417365891/d0d4是不同g；.075K16/K20失败、K24旧零行错误无末态，均保。局部样条[物理拟合失败](notes/2026-12-09-the-physical-height-only-spline-transfer-loses-its-degenerate-endpoint-control.md)与[完整V转移](notes/2026-12-09-the-complete-radial-greville-transfer-preserves-the-actual-cap-but-not-the-square-newton-step.md)已分清：后者48424936643 N256/384真实投影>.886、闭三Gram约1.3e−7，但平方LU两次零接收。
 
-从48415005754未过旧3e−12门的真实K16末态3aef6bf5启动积分腰图续接，采用C已独验630d792e接口/cc5b74bb基，腰前三导严格零，逐候选实算字面闭XYZ三Gram。此构造阶段单列1e−9物理corrector容差（相对全模门.003仍严六阶），全Gauss≤.003且实际闭Gram有限峰≤1ppm才能接为构造输入；旧失败保留，最终同g全域及冻结精化仍另付。
+下一改 **0093a27c正局部积分基**：P为七次局部B样条，V=a+∫(y−t)t²Pdt，六点Gauss逐结点正累积，严格腰前三导零；只恢复81789f38，不重旧Newton。继承完整实际Cartesian/J门，平方校正附线性真残，失败可作完整物理LSMR下降，1e−9/.003/1ppm门不改。C已提供任六控/β/position的整域三Gram/真管接口，须每个新物各自重算质量和系数，不能迁旧证。
 
-[积分实际恢复与失败全录](notes/2026-12-09-integral-compact-continuation-and-the-first-curvature-minimax-trial.md)：48417365891经20真Newton接收.070原生积分态d0d4c4de，β=.08342353875070287，物理残9.92451e−10、全Gauss.000142158、795×440实际C²闭合三Gram2.57278e−7。工件16341697960/f3f27bfc。仅encode曾丢失正投影，不能再转换冒充同物。.075 K16/K20两态失败，K24旧standard零行长错无末态。48419527854首次六控试算因复积分丢虚部导致导数独验.1995，未接任何LP；[五个真径控步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263接收5步，末β=.0838538890451812、81789f38/art16344846059，q仍.070；主率样值3.13235→2.90785，新1063×504闭Gram8.40645e−8/真竖见证.0370951。第6步各半径在1.03..2.66e−9 corrector停滞全拒，不冒无下降。六控/β完整值及所有失败在该note；C重算末场自身整域核，不迁原g。各g改动只是构造。另局部七次径样条首轮48424181767在N256/384仅物理两喷转移后腰投影−173/−19582，两个Newton均零接收；[全失败](notes/2026-12-09-the-physical-height-only-spline-transfer-loses-its-degenerate-endpoint-control.md)。新6a9aab96直接Greville插值完整V，两个Jd按物理响应归一，再独验真正投影/闭XYZ；不沿用d0d4的旧误差。
-
-同一最终物尚需全域完整g、冻结精化、全时闭嵌入和reach≥.1D0、同相δmat≥.3D0及δE>0；不能把小幅高精度或直径代理当完成。
+同一最终物仍欠宏观同g非恒像全时族、全时管及最终冻结精化；小幅静态像不完成。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

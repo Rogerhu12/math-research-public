@@ -1,0 +1,31 @@
+{
+  "restored_state": "restored-frozen-compact/actual-final-radial-minimax.npz",
+  "restored_state_sha256": "81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99",
+  "expected_beta": 0.0838538890451812,
+  "artifact_id": 16344846059,
+  "artifact_zip_sha256": "fc8030e5b27b2e717f1ff788b2eeb207336e170b818290e5b92dcf28312f1692",
+  "degree": 7,
+  "orders": [
+    [
+      16,
+      256
+    ],
+    [
+      20,
+      320
+    ]
+  ],
+  "target_amplitudes": [
+    0.0725,
+    0.075,
+    0.08,
+    0.085,
+    0.09,
+    0.1
+  ],
+  "construction_tolerance": 1e-9,
+  "corrector_steps": 24,
+  "maximum_physical_gauss_defect": 0.003,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "scope": "new positive local integral representation of the actual fifth six-control field; complete geometry gates are repeated; construction, not an isometric time path"
+}

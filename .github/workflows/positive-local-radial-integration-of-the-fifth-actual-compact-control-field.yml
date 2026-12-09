@@ -1,0 +1,110 @@
+name: Continue the fifth actual compact field with positive local radial integration
+on:
+  push:
+    paths:
+      - '.github/workflows/positive-local-radial-integration-of-the-fifth-actual-compact-control-field.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_compact_finite_darboux:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_fifth_actual_compact_control_field_with_positive_local_radial_integration.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py
+            /topics/visible-flex-new-mechanism/computations/20261209-positive-local-radial-integration-of-the-fifth-actual-compact-control-field.json
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py
+            /topics/visible-flex-new-mechanism/scripts/r940_supply_the_integrated_waist_radial_chart_with_a_free_metric_beta_and_six_true_profile_and_physical_weight_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_a_local_clamped_radial_spline_chart_for_the_actual_compact_Darboux_equation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_compact_Darboux_carrier_in_local_clamped_radial_splines.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_positive_local_integral_weights_to_continue_the_actual_compact_darboux_equation.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned numerical runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Restore only the exact accepted six-control field
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,io,os,time,urllib.request,zipfile
+          from pathlib import Path
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16344846059/zip'
+          for attempt in range(4):
+              try:
+                  req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'local-spline-compact-field'})
+                  req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+                  with urllib.request.urlopen(req,timeout=120) as response:data=response.read()
+                  break
+              except Exception:
+                  if attempt==3:raise
+                  time.sleep(3**attempt)
+          assert hashlib.sha256(data).hexdigest()=='fc8030e5b27b2e717f1ff788b2eeb207336e170b818290e5b92dcf28312f1692'
+          target=Path('restored-frozen-compact/actual-final-radial-minimax.npz')
+          with zipfile.ZipFile(io.BytesIO(data)) as archive:
+              names=[n for n in archive.namelist() if Path(n).name==target.name]
+              assert len(names)==1
+              restored=archive.read(names[0])
+              target.parent.mkdir(exist_ok=True)
+              for name in archive.namelist():
+                  leaf=Path(name).name
+                  if leaf.startswith('amplitude-') and '-shape-' in leaf and leaf.endswith('.json'):
+                      (target.parent/leaf).write_bytes(archive.read(name))
+          assert hashlib.sha256(restored).hexdigest()=='81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99'
+          target.parent.mkdir(exist_ok=True);target.write_bytes(restored)
+          print('RESTORED_ACTUAL_FROZEN_FIELD',len(restored),hashlib.sha256(restored).hexdigest())
+          PY
+      - name: Transfer the actual height two-jet and continue the full local spline equation
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_continue_the_fifth_actual_compact_control_field_with_positive_local_radial_integration.py');config=Path('topics/visible-flex-new-mechanism/computations/20261209-positive-local-radial-integration-of-the-fifth-actual-compact-control-field.json')
+          expected={'topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_compact_Darboux_carrier_in_local_clamped_radial_splines.py':'6b00bb5fddfaf23175f68fb57c1d847409ddfc92','topics/visible-flex-new-mechanism/scripts/r940_use_positive_local_integral_weights_to_continue_the_actual_compact_darboux_equation.py':'0093a27c776829448ad4a9397b16032fe1c45325','topics/visible-flex-new-mechanism/scripts/r940_use_a_local_clamped_radial_spline_chart_for_the_actual_compact_Darboux_equation.py':'6a9aab96a53186ecab787f55327e25ae3aeaae42','topics/visible-flex-new-mechanism/scripts/r940_supply_the_integrated_waist_radial_chart_with_a_free_metric_beta_and_six_true_profile_and_physical_weight_derivatives.py':'630d792e61e1203b23a29fa79a9cf9de3fe1a15f','topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py':'f1b085376479f64f4201d628f12656ecfb9097e2','topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py':'aaa6c3b2aed05743b95f0a432152c655bb7c732d','topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py':'c3edcef07a9e5d0c4144b4050b49118c338613a7','topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py':'68df7411400fb836edcbb912c63088e78183ae80','topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py':'e2ab8cfc8aea039175fd10612238a08c474413df','topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py':'1bdf5c06339d2cd7f0ab1c32f9aafcda11b9cbb0','topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py':'f18d0d005e375490bf1d16809b191d80a9dacf5e','README.md':'b9484a599d60e395cafa7258690df32bca330fc2','topics/visible-flex-new-mechanism/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
+          pins={}
+          for path in [source,config]+[Path(name) for name in expected]:
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if str(path) in expected:assert actual==expected[str(path)],(str(path),actual,expected[str(path)])
+              pins[str(path)]=actual
+          compile(source.read_bytes(),str(source),'exec')
+          out=Path('positive-local-radial-integration');out.mkdir()
+          identity=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins)
+          (out/'input-identity.json').write_text(json.dumps(identity,indent=2)+'\n')
+          began=time.perf_counter_ns()
+          completed=subprocess.run([sys.executable,str(source),str(config),str(out)])
+          receipt=dict(**identity,status='completed' if completed.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('COMPACT_FINITE_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(completed.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: positive-local-radial-integration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: positive-local-radial-integration/
+          retention-days: 30
