@@ -1,0 +1,121 @@
+name: E68 R634 actual two-cap and single-cap material wave reactions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-material-cap-reactions.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-material-cap-reactions.mjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reactions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.json
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Read the original two physical positive forms
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48079016666'
+          artifact-ids: '16176081441'
+          path: work/positive
+      - name: Read the actual material turning symbols
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48073824027'
+          artifact-ids: '16174101216'
+          path: work/turns
+      - name: Restore the signed input rows and price all 64 ordered full-wave rectangles
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes/')
+          out=pathlib.Path('work/results')
+          out.mkdir(parents=True,exist_ok=True)
+          def one(folder,name):
+              matches=list(pathlib.Path(folder).rglob(name))
+              if len(matches)==1: return matches[0]
+              candidates=[]
+              for p in pathlib.Path(folder).rglob('*'):
+                  if not p.is_file(): continue
+                  try:
+                      t=p.read_text()
+                      if name=='actual-turning-symbols.txt' and 'R607_TWO_ACTUAL_SYMBOLS ' in t:
+                          candidates.append(p)
+                      elif name=='r607-positive-form.json':
+                          j=json.loads(t)
+                          if isinstance(j,dict) and len(j.get('sides',[]))==2 and all('prefix' in row.get('receipt',{}) for row in j['sides']):
+                              candidates.append(p)
+                  except (UnicodeError,ValueError): pass
+              if len(candidates)!=1: raise ValueError((folder,name,[str(p) for p in candidates]))
+              return candidates[0]
+          positive=one('work/positive','r607-positive-form.json')
+          turns=one('work/turns','actual-turning-symbols.txt')
+          source=root/'2026-12-09-e68bc6c3-R634-material-cap-reactions.mjs'
+          def digest(path):
+              return hashlib.sha256(path.read_bytes()).hexdigest()
+          rc=subprocess.run(['node',str(source),str(out),str(positive),str(turns)]).returncode
+          if rc: raise SystemExit(rc)
+          data=json.loads((out/'actual-three-cap-reactions.json').read_text())
+          if len(data['rectangles'])!=64 or len(data['caps'])!=46:
+              raise ValueError('incomplete physical table')
+          files={str(p):digest(p) for p in [source,positive,turns,*sorted(out.glob('*.json'))]}
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          report={'head':head,'inputs':[[48079016666,16176081441],[48073824027,16174101216]],
+                  'sha256':files,'rectangles':64,'physicalSides':2}
+          (out/'material-cap-reaction-receipt.json').write_text(json.dumps(report,sort_keys=True)+'\n')
+          print('E68_MATERIAL_CAP_REACTION_RECEIPT',json.dumps(report,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r634-material-cap-reactions-${{ github.run_id }}
+          path: work/results
+          if-no-files-found: warn
+          retention-days: 7
