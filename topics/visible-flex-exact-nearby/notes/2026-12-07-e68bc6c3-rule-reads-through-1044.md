@@ -286,3 +286,9 @@ root完整读已成两元6412B正式：whole a−a0经两个least-square延拓�
 原生actualpull 2026-12-09T22:13:23.615359+00:00，origin/main c1858fc2aa9ceccca490738faa07ca50f6746913；local rebased HEAD 65139861b31ba66576d419c0df492d28ffb3ffc8。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:13:40.518482+00:00，origin/main b638099b58c20e1ca0f79e23e6444a7ae802ccea；local rebased HEAD 92af8a26c34451a2964ed77e809ffa332101e14e。两README逐blob核原同，无新差异。
+
+root完整审两异常段新reader/wf：原segment只增可选observer None及2个只读保存回调，未改任何算术。四worker只重建必要40/44格×两面并核各原整数，留每叶/39或43接点同真向量域；浮点eigh/SVD只选择明确二进制trace试向，完整10×10两面/真Gram/双帽未过前不宣称补空间。科学源快照、真实pull/35min核规保留。
+
+原生actualpull 2026-12-09T22:13:58.430829+00:00，origin/main 1d33a60e6c5d8dda531370852879590e779f4fae；local rebased HEAD 1d33a60e6c5d8dda531370852879590e779f4fae。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:14:26.849786+00:00，origin/main 4f1cd5750ddf8cdacc31e1bf96d0e635e76efa8f；local rebased HEAD 329aae691637c8743aec9dd323794a8919357f0d。两README逐blob核原同，无新差异。

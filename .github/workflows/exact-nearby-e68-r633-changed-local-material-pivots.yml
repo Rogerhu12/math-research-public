@@ -1,0 +1,183 @@
+name: Locate the changed local material pivots on the two ordered faces
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-changed-local-material-pivots.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+
+  MONITOR: |
+    parent=$$
+    (while sleep 2200; do
+       bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }
+     done) &
+    monitor=$!
+    trap 'kill "$monitor" 2>/dev/null || true' EXIT
+
+jobs:
+  panels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        side: [-1, 1]
+        packet: ['09', '16']
+    env:
+      RULE_SIDE: side-${{ matrix.side }}-packet-${{ matrix.packet }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_changed_material_pivots.py" "$RUNNER_TEMP/science/material_terminal_matched_segment.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48338167897
+          name: closed-taylor-input-${{ matrix.packet }}-48338167897
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/work/rows
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48412490971
+          name: signed-material-segment-counts-48412490971
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/work/counts
+      - name: Open exact historical material inputs for the two local pivot measurements
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/work"
+          cd "$RUNNER_TEMP/work"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > original.zip
+          echo '3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  original.zip' | sha256sum -c -
+          python - <<'PY'
+          import os,shutil,zipfile
+          from pathlib import Path
+          names=['common','features']
+          if os.environ['SIDE']=='-1':
+              names+=['lower','radial']
+          with zipfile.ZipFile('original.zip') as directory:
+              for name in names:
+                  hits=[v for v in directory.infolist() if Path(v.filename).name==name+'.zip']
+                  assert len(hits)==1,(name,directory.namelist())
+                  with directory.open(hits[0]) as reader, open(name+'.zip','wb') as writer:
+                      shutil.copyfileobj(reader,writer)
+                  where=Path({'features':'features','radial':'matched-radial'}.get(name,'.'))
+                  where.mkdir(exist_ok=True)
+                  with zipfile.ZipFile(name+'.zip') as z:z.extractall(where)
+                  Path(name+'.zip').unlink()
+          PY
+          rm original.zip
+          tar xf "$(find . -name common.tar -print -quit)"
+          if [[ "$SIDE" == "-1" ]]; then
+            tar xf "$(find . -name lower.tar -print -quit)" trace interior
+            node "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          else
+            cp "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          fi
+
+      - name: Record every actual internal pivot and the transferable leaf panels
+        env:
+          PACKET: ${{ matrix.packet }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          python -u "$RUNNER_TEMP/science/r633_changed_material_pivots.py" produce "$RUNNER_TEMP/work" "$PACKET" "$RUNNER_TEMP/shifted" --side "$SIDE"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/shifted/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-pivots-${{ matrix.side }}-${{ matrix.packet }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/shifted/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+  compare:
+    needs: panels
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      matrix:
+        packet: ['09', '16']
+    env:
+      RULE_SIDE: compare-${{ matrix.packet }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull main and read the two rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: local-pivots-*-${{ matrix.packet }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/panels
+      - name: Compare the certified counts and record the physical trace trials
+        env:
+          PACKET: ${{ matrix.packet }}
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u "$PHYS/r633_changed_material_pivots.py" pair "$RUNNER_TEMP/panels" "$PACKET" result
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl result/
+          find "$RUNNER_TEMP/panels" -name '*.rules.jsonl' -exec cp '{}' result/ \;
+          cat result/*.rules.jsonl
+          sha256sum result/*.npz result/*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-node-proposals-${{ matrix.packet }}-${{ github.run_id }}
+          path: result
+          if-no-files-found: error
+          retention-days: 7

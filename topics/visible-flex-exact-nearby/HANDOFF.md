@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T22:13:40.518482+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T22:14:26.849786+00:00。未完成，继续闭题。**
 [完整21:25交接](https://github.com/Rogerhu12/math-research-public/blob/b464d74c21a7e0be9d5e4ba27fdd7f59e152f4ab/topics/visible-flex-exact-nearby/HANDOFF.md)保全部前证、输入、失败与递归历史（9911B/blob0ad67c73951c1198ae3a28e8e844b61f4e57bf42）。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T22:13:40.518482+00:00@b638099b58c20e1ca0f79e23e6444a7ae802ccea**（origin/main；local 92af8a26c34451a2964ed77e809ffa332101e14e），两规原同；下次≤23:13 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T22:14:26.849786+00:00@4f1cd5750ddf8cdacc31e1bf96d0e635e76efa8f**（origin/main；local 329aae691637c8743aec9dd323794a8919357f0d），两规原同；下次≤23:14 UTC。
 旧execution以a32accec及b464d74c固定Git对象索引，科学源/输入/证明全保；六件原SHA/完整字节/读法见各索引。
 
 

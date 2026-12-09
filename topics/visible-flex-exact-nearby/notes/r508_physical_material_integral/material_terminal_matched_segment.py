@@ -28,7 +28,7 @@ def comparison_columns(raw, field, width):
     return columns, product
 
 
-def run(o, *, source=None, lower_material_shift=None, directed_material_shift=None):
+def run(o, *, source=None, lower_material_shift=None, directed_material_shift=None, observer=None):
     if digest(o.clock) != "f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d":
         raise ValueError("different material clock")
     table_hash = digest(o.local)
@@ -132,6 +132,8 @@ def run(o, *, source=None, lower_material_shift=None, directed_material_shift=No
         charges[offset] += err[5*n:6*n]
         charges[offset+1] += err[6*n:7*n]
         ports += err[7*n:]
+        if observer is not None:
+            observer.element(i, E, err)
         stack.append((i,i+1,E))
         while len(stack)>1:
             a,b,A = stack[-2]
@@ -141,6 +143,8 @@ def run(o, *, source=None, lower_material_shift=None, directed_material_shift=No
             if b-a != c-b and i+1 != o.end:
                 break
             graph,err,nc,cert = join(A,C,W(a),W(b),W(c),weights,o.slices)
+            if observer is not None:
+                observer.interface(a, b, c, A, C, nc, cert)
             pivots = max(pivots,cert)
             neg += nc
             charges[b-o.first] += err[:n]
