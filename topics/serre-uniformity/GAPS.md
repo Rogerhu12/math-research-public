@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_own_prime_nonreal_neighbour-5c04bac8d328.md](notes/2026-12-08-GAPS-before-mordell_own_prime_nonreal_neighbour-5c04bac8d328.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_noncm_squared_congruence-94d416be667b.md](notes/2026-12-08-GAPS-before-original_noncm_squared_congruence-94d416be667b.md)；未付量词均保留。
 
-[三次邻元的系数素](results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md)：p|V_r迫r≫p√loglogp，排全部固定ratio此支；p∤V_r仍开。
+[非CM同余数平方](results/R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve.md)：原M|r_C，无mult时M²|r_C，own good时同阶整除m_C；全mult split有更深两基本log和。仍须这些实际整数上界或非零digit。
 
 ## 2. 仍须证明的原命题
 
@@ -21,6 +21,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 [部分CM theta全深同余](results/R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field.md)已把逐点必要条件扩到任K、两类群均可含p、全实际P及全部own潜在SS类型；任split pole完整循环迹全P可除，nonsplit偶类阶亦有交错迹。无mult时该像条件无新限制。另[实际旋转自扭比较](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)给整J在内的同导子两原Q曲线规范digit关系。尚须原点的实际冲突digit，不能从split Euler零推回CM basic trace零，G1仍开。
 
 [原两Q曲线的秩差消费者](results/R2119-rational-ranks-and-heegner-indices-for-the-rotation-field-quadratic-twist.md)现给真实pole权数d后的Sha完整P阶子群及每个basic指数P整除。要据此排原level仍须实际秩差与相应Sha指数上界或小Heegner指数；这些输入不由原normalizer自动给出。
+
+[非CM同余数的平方整除](results/R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve.md)现以全部原实际层测试同一非CM r_C/m_C；可固定一个显式共同二扭取得平方。要变成绝对素界仍缺不随原E增长的上界；§4更深两Heegner log和也未强制相反digit。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 

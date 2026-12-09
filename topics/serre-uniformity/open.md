@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve**（已证明）：[完整证明](results/R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve.md)。同一非CM原E的任有限实际P_p=p^{a_p}层积M：任二扭C有M|r_C，若无multiplicative reduction则M²|r_C；own good的对应层乘积（或平方）整除最优非CM类的modular degree。可仅由E坏约化显式选一个共同二扭，使所有真pole additive，并在全部可二扭好化的系数p同时得平方整除。真正P²来自原P层矩阵diagonal字符、transfer exact trivial neb及partial ray theta，不是新增normalizer层；(f+f′)/2的混合inert指数逐项核，无误当乘法。§4全mult在K split时精度b₁=min(2a,各真pole深度)，同一两Heegner规范log之和落Euler像至p^{b₁}；一边basic torsion且有split pole时另一边真局地p^{b₁}可除。陈2002首层是away-pN弱同余，完整坏系数由本stabilization支付。没有任何绝对模次数上界。
+
 此前完整页面保存在[2026-12-08-open-before-mordell_own_prime_nonreal_neighbour-3fb1d0edb152.md](notes/2026-12-08-open-before-mordell_own_prime_nonreal_neighbour-3fb1d0edb152.md)；未付量词均保留。
 
 **R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences**（已证明）：[完整证明](results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md)。四固定原B_r=Z^p>1，若系数p整除V_r=(r²+δr+1)/3，则r≫_d p√loglogp，全部固定r/p支排。更精确，p>W=e^{C_d(1+(r/p)²)}且p|V_r时，每个别的素ℓ|V_r均须logp≪_dℓ。实际ordinary Frobenius λ|β与νλ同向norm比较先把[p]G锁到G或固定real Q_*的μ₃轨道；正号强非零Rν⁴−1模p零，负号提升两个真代数等式到特征0。d-adic两源depth 1/2、1/6给限制级数A≡z、B≡z³，同一Fp_d残根的Jac −3/12/60及swap对称迫ν=±barν，违背split prime的共轭互素。与已付small-divisor界合并给全ratio结论；p∤V_r余支保留。

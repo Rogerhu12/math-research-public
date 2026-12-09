@@ -35,3 +35,13 @@ root全文独审固定域高度提升、同一real Q_*共轭符号、d-place两�
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_noncm_squared_congruence
+
+**R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve**（已证明）：[完整证明](results/R2119-squares-of-the-attained-cartan-levels-in-the-congruence-number-and-modular-degree-of-a-non-cm-curve.md)。同一非CM原E的任有限实际P_p=p^{a_p}层积M：任二扭C有M|r_C，若无multiplicative reduction则M²|r_C；own good的对应层乘积（或平方）整除最优非CM类的modular degree。可仅由E坏约化显式选一个共同二扭，使所有真pole additive，并在全部可二扭好化的系数p同时得平方整除。真正P²来自原P层矩阵diagonal字符、transfer exact trivial neb及partial ray theta，不是新增normalizer层；(f+f′)/2的混合inert指数逐项核，无误当乘法。§4全mult在K split时精度b₁=min(2a,各真pole深度)，同一两Heegner规范log之和落Euler像至p^{b₁}；一边basic torsion且有split pole时另一边真局地p^{b₁}可除。陈2002首层是away-pN弱同余，完整坏系数由本stabilization支付。没有任何绝对模次数上界。
+
+root亲读doubled-character原证明(1)–(3)与局地有限平坦段、ARS已刊Th2.1及Chen原Lemma1.4/Prop1.5/定义，核 exact neb、全部bad conductor、mixed inert indices、整格Smith/faithfully-flat下降。global独审PASS。§4明确同一H和两各自固定Manin单位，不把任意Néron log直接相加；只在另一边torsion时移除unit得到实际可除性。原生终端16:28:23重试仍不可用，继续既有授权小文本路径。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
