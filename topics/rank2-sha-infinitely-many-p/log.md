@@ -271,3 +271,5 @@
 2026-12-09 20:23:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 20:36:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The ordinary reciprocity function on the original Cartan Heegner traces。Buium–Poonen 的原 ordinary-locus 函数逐项等真实算术微分 character；完整 Picard/q-log trace 非零即给通常 Sha 有限，所有深度仍准确保留共同 λ_p，不由局部 Fourier 单位替代全局非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:36:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The actual rank-one Heegner subgroup and its local isogeny index。真实 rank-one 因子上的 Hecke-Heegner 子群在 C(Q_p) 开；若原类全零则实际 arithmetic index i_C≥b_C，其中 b_C 是 Ψ 在 C[p^a] 上的实际像深度，local cokernel 精确 p^{b_C}，保留投影分母与 integral gluing。完整源稿已逐字收录正式证明。

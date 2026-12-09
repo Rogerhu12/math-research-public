@@ -113,3 +113,65 @@ To see this first take a multiple in the formal group. The order-two character t
 The first Fourier coefficient in (1) is a unit. The sum in (2) imposes both the cyclic derivative and the complete ideal-class trace. A unit coefficient before these operations gives no lower bound for their value. The geometric isogeny and its rational Heegner subgroup identify which traces are required.
 
 **Primary source.** Buium–Poonen, [Independence of points on elliptic curves arising from special points on modular and Shimura curves, II](https://math.mit.edu/~poonen/papers/local.pdf), Theorems 3.5 and 3.17, Lemma 4.7, and identities (4.8), (4.77)–(4.79).
+
+
+## 补证：The actual rank-one Heegner subgroup and its local isogeny index
+
+完整补证原稿见 [来源笔记](../notes/2026-12-09-the-analytic-rank-one-heegner-subgroups-and-the-local-index-in-the-cartan-isogeny-test.md)。以下保留全部证明正文。
+
+# The analytic-rank-one Heegner subgroups and the local index in the Cartan isogeny test
+
+Use the objects $Y,J,B_q,M=p^a,\Psi,P_F$ and the orientation of [the Cartan isogeny construction](../notes/2026-12-09-a-finite-isogeny-on-the-nonsplit-cartan-jacobian-reading-the-original-one-prime-heegner-classes.md). Assume $E(\mathbf Q_p)[p]=0$. This holds at every indicated sufficiently large supersingular prime and every good ordinary prime with $a_p(E)\not\equiv1\bmod p$. We give a sufficient criterion involving local indices of nonzero Heegner points on analytic-rank-one modular factors with different conductor from $E$.
+
+Write $\mathbb T$ for the algebra of integral common Hecke correspondences away from $Nqp$, acting on $B_q$. The torsion quotient satisfies
+$$
+                     \Psi T_l=a_l(E)\Psi\quad(l\nmid Nqp).                   \tag{1}
+$$
+To check the possible descent ambiguity, pull both sides back to the full-projective-frame cover. There the quotient on torsion is induced by the sum $B(z)$ of the degeneracy maps. The prime-to-$Nq$ correspondence transports the $q$-frame and commutes with every degeneracy map; as a correspondence on Jacobians the equality is exact upstairs. For one connected geometric component of the cover the cokernel of its map on abelian fundamental groups modulo $M$ is cyclic: after deleting the branch locus it is a quotient of the cyclic deck group of that component, and filling the punctures only takes a further quotient. Thus the image of the difference in (1) is cyclic. It is Galois stable, and the irreducible $E[p]$ contains no Galois-stable subgroup of order $p$. This proves (1), including integrally at depth $a$. It implies that vanishing at every $P_F$ forces vanishing after every integral Hecke correspondence, by functoriality of Kummer.
+
+## A finite index in a known-rank factor
+
+Let $C\subset B_q$ be the simple factor over $\mathbf Q$ attached to a Galois orbit of weight-two newforms $g$ of conductor precisely $Nq^2$, trivial character and signs $w_N=w=-1$. Use its embedded image inside $J$, so no unidentified isogeny denominator is discarded. Multiplicity is one by local newvector theory at $N$ and the Cartan newform isogeny at $q$. Let $K_g$ be its Hecke field of degree $d=\dim C$. Suppose $L'(g,1)\ne0$ and the root sign is minus. Write $e_g$ for the rational Hecke idempotent on $B_q$ cutting out $C$ and choose an integer $D>0$ with $D e_g\in\mathbb T$. Define
+$$
+                 H_C=\sum_F \mathbb T\,D e_g(4P_F)\ \subset C(\mathbf Q),
+$$
+where the fields satisfy the conditions of the Cartan construction. One may also impose $p$ split in $F$.
+
+Some summand is nontorsion. Indeed for fundamental quadratic $\chi_F$ prime to $Nq$ with $N$ split and $q$ inert, the twist has sign plus because $\chi_F(-Nq^2)=-1$. Such seed characters exist by elementary prime progressions. Friedberg–Hoffstein's nonvanishing theorem with specified local components gives infinitely many such fields with $L(g\otimes\chi_F,1)\ne0$, including after prescribing splitting at $p$. The Cartan Gross–Zagier formula gives
+$$
+ \widehat h(e_gZ_F,e_gZ_F)>0
+     \quad\Longleftrightarrow\quad
+              L'(g,1)L(g\otimes\chi_F,1)\ne0,                               \tag{2}
+$$
+where writing positivity for the rational orbit means that its height is nonzero, or equivalently that its projection has nonzero height at a contributing embedding. In applying this formula one projects the degree-zero normalization of the complete Hilbert class trace, with the trivial ring class character. At the inert $q$ the Cartan order has units containing the unramified quadratic torus modulo scalars, the actual one-dimensional Cartan-fixed space is torus-fixed, and its trivial-character local period has positive norm. At $N$ the split Cartan-Heegner orientation is the standard split-newvector one. These are exactly the Cartan order and test described by Kohen–Pacetti in the proof of Theorem 3.7, applying Zhang's Theorem 6.1 to the isotypic projection inside the Jacobian. The two involution signs identify this projected trace with $e_gP_F$. This argument neither uses the fixed zero $L(E,1)$ nor requires an indivisibility assertion for the rank-one point.
+
+In fact the closure of $H_C$ is open in $C(\mathbf Q_p)$. To see this, take a rational nontorsion point $U\in H_C$. The cyclic subgroup generated by $U$ is Zariski dense in $C$: its closure is defined over $\mathbf Q$, and a proper positive-dimensional identity component would contradict simplicity over $\mathbf Q$. No algebraic hyperplane in $\operatorname{Lie}C$ contains $\log U$, by the $p$-adic analytic subgroup theorem: such a hyperplane would contain the Lie algebra of a proper algebraic subgroup containing a nonzero multiple of $U$. Each of the $d$ eigenspaces of $K_g$ in the tangent space has multiplicity one, as seen on the differentials of the conjugate weight-two forms. Thus $\log U$ has nonzero component in each eigenspace. The vectors $\log(tU)$ for $t$ in an order of $K_g$ from $\mathbb T$ span a $d$-dimensional space over $\mathbf Q_p$: after scalar extension the evaluation matrix of a field basis under the $d$ embeddings is invertible and the diagonal entries from the logarithm are nonzero. This proves openness. In particular
+$$
+                       i_C=v_p[C(\mathbf Q_p):\overline{H_C}]
+$$
+is an actual finite integer for every such $(p,q,C,D)$. The same proof works for any finite sum of distinct multiplicity-one factors satisfying (2), by using integral multiples of the further rational Hecke projections to supply independent subspaces. One can use the smaller index coming from the joint subgroup before making the further projections.
+
+## The finite flat comparison
+
+Let $b_C\in[0,a]$ be defined by
+$$
+                    \Psi(C[M])=E[p^{b_C}].
+$$
+Any submodule of $E[M]$ stable under the Galois action is of this form: divide out its common power of $p$, reduce, use irreducibility, and apply Nakayama. The value zero is permitted. Let $A_C=C/\ker(\Psi|_{C[M]})$, where in this quotient only the finite kernel inside $C[M]$ is used. Its isogeny $v_C:A_C\to C$ induced by multiplication by $M$ has kernel $E[p^{b_C}]$. The group $C$ and its isogenous $A_C$ have good reduction at $p$. On their abelian schemes over $\mathbf Z_p$ this kernel is the standard finite flat $E[p^{b_C}]$. Indeed the kernel of an isogeny of abelian schemes is finite flat, and the generic isomorphism with $E[p^{b_C}]$ extends with its inverse by the full faithfulness of the generic-fiber functor on finite flat $p$-groups over an absolutely unramified DVR for $p>2$.
+
+The length of the cokernel on invariant differentials equals the length of the conormal module of the kernel, namely $b_C$ (pullback by $[p^{b_C}]$ on $\omega_E$ is multiplication by $p^{b_C}$). Both reductions have the same number of rational points by isogeny over the residue field. The change of measure on the two compact groups now gives
+$$
+       [C(\mathbf Q_p):v_C A_C(\mathbf Q_p)]
+          =p^{b_C}\,\# E[p^{b_C}](\mathbf Q_p)=p^{b_C}.                       \tag{3}
+$$
+The corresponding local Kummer map still has this image order after including $E[p^{b_C}]\hookrightarrow E[M]$, since $H^0(\mathbf Q_p,E[p^{a-b_C}])=0$. On $C(\mathbf Q_p)$ it is precisely $\Psi_*\delta_M$.
+
+If the original one-prime class vanishes for every permitted $F$ at this $p,q,a$, (1) places $H_C$ in $v_CA_C(\mathbf Q_p)$, which is closed. Hence (3) proves the necessary bound
+$$
+                              b_C\le i_C.                                    \tag{4}
+$$
+Conversely the strict inequality $i_C<b_C$ forces at least one of the actual rational prime-conductor Heegner classes for $E$ to be nonzero, and gives finiteness of $\Sha(E/\mathbf Q)[p^\infty]$. All quantities in (4) concern the auxiliary modular factor, its finite flat congruence quotient, and conductor-one Heegner points. Neither the rank-two regulator of $E$ nor an order assumption on its Shafarevich–Tate group enters their definitions. For a certificate it suffices to upper bound $i_C$ by using finitely many actual Heegner traces and computing their local index, retaining $D$.
+
+The result gives finiteness of the auxiliary index, not a bound uniform as $q$ varies. Geometric surjectivity on $B_q[M]$ does not imply $b_C=a$ on a chosen factor. Even when $b_C>0$, the integral Hecke projections and the Heegner-point index can contribute to $i_C$. Proving a favorable inequality for infinitely many distinct study primes remains necessary for this criterion.
+
+**Sources.** S. Zhang, [Gross–Zagier formula for GL(2), II](https://archive.ymsc.tsinghua.edu.cn/pacm_download/355/9133-gzes.pdf), §6, and Kohen–Pacetti, [Cartan Heegner points](https://arxiv.org/pdf/1403.7801), §§2–3. Friedberg–Hoffstein, [Nonvanishing theorems for automorphic L-functions on GL(2)](https://annals.math.princeton.edu/1995/142-2/p04). Fuchs–Pham, [p-adic analytic subgroup theorem](https://arxiv.org/pdf/1502.00768), Theorem 2.2. For the extension of the finite flat kernel use Raynaud, *Schémas en groupes de type $(p,\ldots,p)$*, Corollaire 3.3.6.
