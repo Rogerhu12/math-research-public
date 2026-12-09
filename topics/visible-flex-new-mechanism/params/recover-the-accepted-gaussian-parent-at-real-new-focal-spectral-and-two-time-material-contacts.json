@@ -9,5 +9,11 @@
     48281844062
   ],
   "source_revision": "a1838aa2fbefa353cc6e63579afb7d28c651d0b3",
-  "retention": "complete previously returned 303 by 3108 bank plus selected extra argument pairs and materials; every new two-jet comes from the original true evaluator and each subsequent physical layer"
+  "retention": "complete previously returned 303 by 3108 bank plus selected extra argument pairs and materials; every new two-jet comes from the original true evaluator and each subsequent physical layer",
+  "startup_only_retry": {
+    "run": 48283085035,
+    "job": 148230515543,
+    "scientific_steps": 0,
+    "reason": "git sparse-checkout add rejects --no-cone; the existing non-cone checkout now includes all evaluator source at its original checkout step"
+  }
 }

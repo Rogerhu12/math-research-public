@@ -8,6 +8,9 @@ on:
       harmonically_relabel:
         type: boolean
         default: false
+      preserved_image_material_run:
+        type: string
+        default: ''
       independent_vector_pair_run:
         type: string
         default: ''
@@ -38,6 +41,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            ${{ inputs.independent_vector_pair_run && '/topics/visible-flex-new-mechanism/scripts/' || '' }}
             /topics/visible-flex-new-mechanism/scripts/r940_search_the_actual_returned_torus_for_off_grid_spatial_and_temporal_contacts_and_rebuild_their_complete_material_bank.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_time_physical_gram_rays_while_fixing_both_landmark_positions_and_releasing_their_tangent_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_to_every_focal_and_rolling_row_and_release_the_two_principal_tangent_stretches.py
@@ -499,9 +503,6 @@ jobs:
         with:
           name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
           path: topics/visible-flex-new-mechanism/true-adaptive-time-and-material-contacts-on-the-returned-cross-time-physical-torus*
-      - name: Restore all evaluator imports at this exact checkout
-        if: ${{ inputs.independent_vector_pair_run }}
-        run: git sparse-checkout add --no-cone '/topics/visible-flex-new-mechanism/scripts/'
       - uses: actions/download-artifact@v4
         if: ${{ inputs.independent_vector_pair_run }}
         with:
@@ -524,13 +525,31 @@ jobs:
           name: exact-all-time-pair-and-full-metric-physical-step-on-the-actual-torus
           path: topics/visible-flex-new-mechanism/real-pair-vector
       - name: Evaluate all subsequent physical layers at true off-grid and two-time contacts
-        if: ${{ inputs.independent_vector_pair_run }}
+        if: ${{ inputs.independent_vector_pair_run && !inputs.preserved_image_material_run }}
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_continue_the_interpolated_true_world_and_tensor_at_the_new_off_grid_geometry_and_time_pair_contacts_on_the_accepted_torus.py
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && inputs.independent_vector_pair_run }}
+        if: ${{ always() && inputs.independent_vector_pair_run && !inputs.preserved_image_material_run }}
         with:
           name: actual-independent-grid-of-the-returned-world-at-focal-spectral-and-temporal-pair-contacts
           path: |
             topics/visible-flex-new-mechanism/true-off-grid-physical-and-temporal-pair-contacts-on-the-new-complete-gaussian-torus*.json
             topics/visible-flex-new-mechanism/true-off-grid-physical-and-temporal-pair-contacts-on-the-new-complete-gaussian-torus*.npz
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.preserved_image_material_run }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.preserved_image_material_run }}
+          name: actual-independent-grid-of-the-returned-world-at-focal-spectral-and-temporal-pair-contacts
+          path: topics/visible-flex-new-mechanism/fresh-pair-contacts
+      - name: Re-evaluate the actual material arguments with both certified landmark identities
+        if: ${{ inputs.preserved_image_material_run }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_relabel_the_actual_gaussian_torus_through_globally_positive_material_shears_under_the_complete_time_pair_and_tensor_extrema.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.preserved_image_material_run }}
+        with:
+          name: exact-image-preserving-material-return-of-the-two-anchored-gaussian-torus
+          path: |
+            topics/visible-flex-new-mechanism/actual-positive-material-return-with-all-time-pair-and-held-world-torus-prices*.json
+            topics/visible-flex-new-mechanism/actual-positive-material-return-with-all-time-pair-and-held-world-torus-prices*.npz
