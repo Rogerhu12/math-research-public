@@ -1,0 +1,122 @@
+name: Exact nearby canonical duplicate process receipts
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-canonical-process-receipts.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  canonical-receipts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Preserve each exact process receipt once and link its identical evidence copies
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,subprocess,base64,urllib.request,json,hashlib,pathlib,difflib,datetime,time
+          topic='topics/visible-flex-exact-nearby/'
+          base='https://api.github.com/repos/Rogerhu12/math-research-public'
+          auth='AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+os.environ['GH_TOKEN']).encode()).decode()
+          def git(*args,stdin=None,check=True):
+              p=subprocess.run(['git','-c','http.https://github.com/.extraheader='+auth,*args],input=stdin,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+              if p.stdout and args[0] in ('pull','push'): print(p.stdout.decode(),flush=True)
+              if p.returncode and check:
+                  print(p.stderr.decode(),flush=True)
+                  raise RuntimeError('git operation failed, exit '+str(p.returncode))
+              return p
+          def g(*args):return git(*args).stdout.decode().strip()
+          def api(path):
+              req=urllib.request.Request(base+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              return json.load(urllib.request.urlopen(req,timeout=45))
+          def checked_pull():
+              git('pull','--no-stat','--rebase','origin','main')
+              head=g('rev-parse','HEAD')
+              print('E68_CANONICAL_ACTUAL_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+              for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),(topic+'README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+                  got=g('rev-parse','HEAD:'+path);print('E68_RULE_BLOB',path,got,flush=True)
+                  if got!=want:
+                      old=base64.b64decode(api('/git/blobs/'+want)['content']).decode()
+                      new=g('show','HEAD:'+path)
+                      print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True))),flush=True)
+                      raise RuntimeError('Read changed rules before continuing')
+              return head
+          head=checked_pull()
+          tree=api('/git/commits/'+head)['tree']['sha']
+          for component in ['topics','visible-flex-exact-nearby']:
+              tree=next(r['sha'] for r in api('/git/trees/'+tree)['tree'] if r['path']==component and r['type']=='tree')
+          meta=api('/git/trees/'+tree+'?recursive=1')
+          if meta.get('truncated'):raise RuntimeError('incomplete topic tree')
+          rows=[r for r in meta['tree'] if r['type']=='blob']
+          original_size=sum(r['size'] for r in rows)
+          spec=[{"sha":"3e4bc986e99da0a07832e3a945b99e5699af5320","canonical":"notes/cached_cap_adjoint_proposal_ci/run-43662395328-1-cached-cap-adjoint-proposal/evidence/original-processes/visible-exact-complete-quarter-cap-plan-43623547711-1.json","expectedCopies":19,"size":11904},{"sha":"c9886ff87866939588a443e74d15d457c8f6ff34","canonical":"notes/Taylor_Hessian_Green_ci/run-43634452052-1-Taylor-Hessian-cut-Green/evidence/original-quarter-process.json","expectedCopies":11,"size":16508},{"sha":"427172879f5f1afcc2b16ca1c1d61d52346bb265","canonical":"notes/body_mean_norm_ci/run-43588192611-1-complete-mean-norm-and-phase-direction/evidence/original-complete-body-process.json","expectedCopies":10,"size":17777},{"sha":"b7601424a25cf8cff595de09305f58374c290a0d","canonical":"notes/complete_Z_source_ci/run-43612904296-1-complete-Z-sources-plan/evidence/original-repair-process.json","expectedCopies":8,"size":22379},{"sha":"d9d9c3f55dc0a1d4c2cb85d15f666b09a7461732","canonical":"notes/complete_cut_Z_source_ci/run-43615251195-1-complete-cut-Z-finish/evidence/original-pilot-artifact-process.json","expectedCopies":10,"size":16602},{"sha":"f9b8de3760b0cb9b80e072a1919314d865fe4809","canonical":"notes/complete_cap_cut_ci/run-43587619797-1-complete-cap-and-true-cut/evidence/original-complete-cap-process.json","expectedCopies":10,"size":15346}]
+          groups=[]
+          for group in spec:
+              copies=[r for r in rows if r['sha']==group['sha'] and r['mode']=='100644']
+              if len(copies)!=group['expectedCopies']:raise RuntimeError('Changed receipt copy count; inspect current metadata')
+              if any(r['size']!=group['size'] or not r['path'].startswith('notes/') for r in copies):raise RuntimeError('Unexpected canonical input')
+              if not any(r['path']==group['canonical'] for r in copies):raise RuntimeError('Canonical receipt missing')
+              groups.append((group,copies))
+          index='notes/2026-12-08-e68bc6c3-execution-transcript-archive.md'
+          paths=['README.md',topic+'README.md',topic+'log.md',topic+index]
+          paths += [topic+r['path'] for group,copies in groups for r in copies]
+          git('sparse-checkout','set','--no-cone','--stdin',stdin=('\n'.join('/'+p for p in paths)+'\n').encode())
+          saved=0;records=[];changed=[]
+          root=pathlib.Path.cwd().resolve()
+          for group,copies in groups:
+              canonical=root/(topic+group['canonical']);original=canonical.read_bytes()
+              blob=hashlib.sha1(b'blob '+str(len(original)).encode()+b'\0'+original).hexdigest()
+              if blob!=group['sha']:raise RuntimeError('Canonical blob differs')
+              digest=hashlib.sha256(original).hexdigest();links=[]
+              for row in copies:
+                  p=root/(topic+row['path'])
+                  if p.read_bytes()!=original:raise RuntimeError('Evidence receipt is not byte-identical')
+                  if p==canonical:continue
+                  target=os.path.relpath(canonical,p.parent)
+                  p.unlink();p.symlink_to(target)
+                  if p.resolve()!=canonical or p.read_bytes()!=original:raise RuntimeError('Canonical link did not preserve complete receipt')
+                  saved+=row['size']-len(target.encode())
+                  changed.append(topic+row['path']);links.append(row['path'])
+              records.append(dict(canonical=group['canonical'],blob=blob,sha256=digest,bytes=len(original),copies=len(copies),links=links))
+          idx=root/(topic+index);old_idx=idx.read_bytes()
+          block='\n## Exact duplicate process receipts, 2026-12-09\n\n'
+          block+='Six groups of old, byte-identical process receipts retain one complete canonical JSON each. Their other evidence paths are ordinary Git mode-120000 relative links to that same canonical file. Opening any path on the Linux research runners returns the original bytes and SHA-256, including every scientific value, source hash and old rule check. No producer, numerical array, or distinct receipt is removed. The prior regular files remain at commit '+head+'. On a system that checks out symlinks as plain text, resolve the stored relative target before reading JSON.\n\n'
+          block+='The source is **.github/workflows/exact-nearby-e68-canonical-process-receipts.yml**; run '+os.environ['RUN_ID']+'. Every link target and full byte equality was checked before the ordinary commit. Exact changed paths are recoverable from its Git diff and the mode-120000 entries; each target is in this same topic.\n\n'
+          for r in records:
+              block+='- Canonical **'+r['canonical']+'**: '+str(r['bytes'])+' bytes, '+str(r['copies'])+' identical copies; original blob '+r['blob']+', SHA256 '+r['sha256']+'.\n'
+          idx.write_bytes(old_idx+block.encode());changed.append(topic+index)
+          log=root/(topic+'log.md');old_log=log.read_bytes()
+          now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+          entry='\n## '+now+' — Astra-exact-e68bc6c3-20261206\n已证：六组完全相同的旧 process 收据保留完整 canonical，其他路径用仓内相对符号链接；逐路径读回原字节与 SHA256，所有数值和原输入仍可直接取得。\n题外新增 canonical-process-receipts workflow 仅规范化已存在的重复证据并核规推送；原 producer 与科学数组没有重算。\n本轮 actual pull '+head+'，双 README 仍原 blob；完整路径/哈希见 execution-transcript-archive 索引与本提交 diff。\n继续：真实根部 signedD–Bessel 算子证明、完整低边框反馈和原连续零解。\n'
+          log.write_bytes(old_log+entry.encode());changed.append(topic+'log.md')
+          result_size=original_size-saved+len(block.encode())+len(entry.encode())
+          if result_size>200000000:raise RuntimeError('Topic capacity exceeded')
+          git('config','user.name','github-actions[bot]')
+          git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          git('add','--',*changed)
+          git('commit','-m','Deduplicate identical historical process receipts with verified canonical links')
+          print('E68_CANONICAL_RESULT',json.dumps(dict(input_head=head,groups=records,removed_duplicate_bytes=saved,estimated_topic_bytes=result_size),sort_keys=True),flush=True)
+          attempt=0
+          while True:
+              attempt+=1
+              pushed=git('push','origin','HEAD:main',check=False)
+              if pushed.returncode==0:break
+              print('E68_CANONICAL_PUSH_RETRY',attempt,pushed.stderr.decode(),flush=True)
+              checked_pull()
+              time.sleep(min(20,2*attempt))
+          print('E68_CANONICAL_COMMIT',g('rev-parse','HEAD'),flush=True)
+          PY
