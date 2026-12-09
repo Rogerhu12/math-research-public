@@ -79,3 +79,12 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 1768b64d与2d1f5bc1已给北全355×355真实共同Dirichlet误差：名义+真实系数+根补+完整polar四K<15.247393/15.250442/16.114779/16.116629，原两高DWR <.000796917/.000858870/.000842252/.000907651。完整北压力误目前仍被mixed评价费主导；继续从保存共同FFT收紧，并给新的near355/remote全谱P4真实误。原b₀中心已经在X/Y里，所有新反应必须用同一signed差，参数、phase、skew和其余finite不能省。
 
 49a773ec新联合弱式的四原元在最坏原R596允许集下改善>190倍；它仍只是同场局部测试。matching正在把既成33043叶、全4119×355与两cut/aux/所有端点重合成完整有号响应；补集直接重加，不相减上界，不重移已回添κ。
+
+
+## 11:14接续：新的实输入及仍需合成的完整费用
+
+[d096bd51真label/sine](notes/2026-12-09-e68bc6c3-R624-true-northern-label-and-sine-charge.md)已给完整双时间费用.189191/.087344/.039683；连whole根后J2^22/24/26余>.281209/1.337956/1.735017。[1c7b0aaf原114片四阶/两缝](notes/2026-12-09-e68bc6c3-R624-original-physical-root-fourth-jets.md)把真实D0²H、θD0H、pure B导、q4和全部实际跳量补齐，不能再把第四阶数据本身列为缺口。接着用同一实际场闭N−N0、samefoot密度和固定s seam；以后完整history和finite边值逆仍开。
+
+[561b9684北新high及tight mixed](notes/2026-12-09-e68bc6c3-R623-northern-pressure-radii-and-two-high-extensions.md)已给原high四北范.002928807/.003706720/.003123975/.003957776；新两high实际energy 9.356202e−6/2.433472e−6，须配对应新signed中心。[c2eef70b南全355真系数/两端极mean](notes/2026-12-09-e68bc6c3-R623-southern-material-coefficient-grams-and-the-observable-polar-means.md)已证明μL₀U_H,0在direct mixed与DWR间精确共用，非mean/帽余仍全部付。新的两端mixed与完整南4097 high已产，继续同一S的负域、root移动、参数/phase、Z及skew；南名义157–159大项正在同P4逐频分能，不能把单项上界当实际下界。
+
+[1eb5cb6c七区费用](notes/2026-12-09-e68bc6c3-R628-retained-source-costs-on-seven-meridian-intervals.md)已精确分配512原格并重加补集；run48285954951已完成Q160实际g/g′/原输入prepare，32个真联合弱源包运行，原四格按SHA复用。辅助极帽d,A的重选也已进入同Dirichlet回价新reader；必须重算整个geom并经R484两差分回到同一准确P(V_b)，不得改变真实场、Cauchy、帽、北η或gauges。
