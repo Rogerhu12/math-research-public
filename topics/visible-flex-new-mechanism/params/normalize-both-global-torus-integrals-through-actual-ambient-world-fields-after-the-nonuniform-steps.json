@@ -1,0 +1,33 @@
+{
+  "completed_parent": 48274102493,
+  "parent_job": 148199214445,
+  "parent_artifact": 16270466412,
+  "parent_sha256": "7260e3dee914b796dfd21fbffda2fe26887928a89cf6d977b64dd5101845796d",
+  "parent_real_time_knots": 17,
+  "expected_world_updates": 2,
+  "directed_ancestor_run": 48274574302,
+  "endpoint_transport_precision": 180,
+  "normal_sites_grid": [
+    13,
+    9
+  ],
+  "world_gaussian_width": 1,
+  "independent_quadrature_grid": [
+    28,
+    19
+  ],
+  "primal_scalar_search": 15,
+  "line_search_fractions": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/64",
+    "1/128"
+  ],
+  "strict_diameter_and_two_macros": true,
+  "finite_global_integrals_require_quadrature_error": true,
+  "full_periodic_torus_and_all_actual_times": true
+}
