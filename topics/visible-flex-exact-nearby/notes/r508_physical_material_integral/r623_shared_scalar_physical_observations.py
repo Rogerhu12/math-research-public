@@ -45,7 +45,7 @@ def tap(row):
 
 def origin(path,side):
     # Sources verifies all 24 original banks and both disjoint curvature bands.
-    return Sources(path/"model",side,path/"geometry")
+    return Sources(path/"model"/"original-parameter-bundle-48218474371",side,path/"geometry")
 
 
 def root_phase_rows(base,element,nodes):
