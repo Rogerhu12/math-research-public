@@ -1,0 +1,8 @@
+{
+  "source_commit": "2a4bd89a39e8255def25226a11fd6c9c840accc5",
+  "retained_current_manifest": "results/runs/48267852095/extension-1-preserve-H080-native-phase-border-and-geometry-capture/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2776,
+  "tracked_directory_before_bytes": 199768685,
+  "registry_sha256": "e42216a2b1c0dafc59d58c81d2d6242875df13bfce5df6cabc7394cd90f7f0c0"
+}
