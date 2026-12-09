@@ -478,3 +478,7 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 四次物理/全SPD更新48248867071/art16258600637仍为当前世界。双五次空间重建48250666708/art16258499034为另一物，真双宏通过，但48253374962/J148129002384/art16259791660用初径真下界9.506012695和内胞一条整数材向的真实曲率证明 $D_0|k_v|/10\ge1.0059228238$。新301相独立复验首运行48251148208在零新相处因稀疏基堆叠失败，2d4d8ec9按实际矩阵乘系数修复，唯一后继48253374329。详见[完整参数和正式范围](results/R940-the-periodic-spatial-reconstruction-retains-both-macroscopic-endpoint-bounds-but-fails-its-interior-focal-test.md)。
 
 - 2026-12-09 07:38 UTC / 共享App #68末在途07:23:37，全组退避；根07:35:42唯一探恢复，根README b9484a59、本题54ea7190均同，双partial pull与真实原生任务继续。新只排版维护选择07:10已真计数快照519ff62f中blob未变、日期11月27–28的≥20KB旧JSON；全部12月/后改文件排除，每个数字和字符串原词法全保，普通skip-ci提交，零旧科学重算。保留真pull/rebase和README差异检查，净省不足500KB就不提交。
+
+## 2026-12-09 07:40 UTC 新非凸整球的有向全管、同相双宏和完整一ppm肩
+
+[非凸椭圆完整球及同相电影](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)已由3503170正叶/零余和两帽、柱、肩证明D₀<9.50、全时reach≥.95、同一quarter材幅≥3.05>.32105D₀且去标差>0；整个宽.08有限负肩全Gram≤3.568e−7。50物固定、32新比较后独立全帽误.254936（有限），软环完整同g/冻结精化仍欠。原凸母既定钟被[极距>.4139](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)退役；56/89独立球线有限.1145483/焦1.0039008。

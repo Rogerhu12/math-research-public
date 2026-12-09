@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## B global：完整变弯曲腰与全闭指标
 
-[变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。
+[非凸椭圆完整球及同相电影](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)已由3503170正叶/零余和两帽、柱、肩证明D₀<9.50、全时reach≥.95、同一quarter材幅≥3.05>.32105D₀且去标差>0；整个宽.08有限负肩全Gram≤3.568e−7。50物固定、32新比较后独立全帽误.254936（有限），软环完整同g/冻结精化仍欠。原凸母既定钟被[极距>.4139](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)退役；56/89独立球线有限.1145483/焦1.0039008。
 
 ## C exact jet extension
 

@@ -83,6 +83,6 @@
 
 - [变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。
 
-- [真实椭圆肩及全弯曲帽的全域定向核验](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)：宽.08肩整体几何已过，首400000次过200022叶，尚196完整参数域。
+- [真实椭圆肩及全弯曲帽的全域定向核验](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)：3503170正叶、0余，完整新嵌入、reach≥.95、同相双宏；整个宽.08肩完整相对Gram≤3.568e−7，余软环独立有限.254936。
 
 - [四次完整共同张量与实体更新](results/R940-four-actual-supported-world-and-free-tensor-steps-reduce-both-metric-errors-and-retain-the-normalized-rolling-tests.md)把原表log峰降至.13805966；[独立双五次整物](results/R940-the-periodic-spatial-reconstruction-retains-both-macroscopic-endpoint-bounds-but-fails-its-interior-focal-test.md)有更大双宏，但整数焦见证 $D_0|k_v|/10\ge1.0059228238$，排尽该物的工作半径。
