@@ -1,11 +1,19 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1493及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1495及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
 
-## R1488–R1492之后优先支付的原分量非零
+## R1494–R1495：已经取得的实际首导与条件坐标
+
+R1494在原AH-II全局椭圆单位上完成了整除和标记比较：$z=tZ$，且无论通常Selmer余维是否多出Sha方向，$Z_0$始终在真实strict Mordell–Weil直线上。若多出方向则整个$Z_0$为零；否则其系数为原Rubin二阶项除以已证非零的指定混合高度。两个显式Robert乘积的联合根式域精确等于这个**原首导**两点组合的除法域，次数为$p^{2\max(n-v_p(d),0)}$。实际辅助素数处的两个幂剩余读取同一个$d$。下一待证点是原乘积在无穷研究$p$处不是所有层的幂；原始Mordell–Weil组合自身的除法域满射已经证明，不能替代此点。[R1494](results/R1494-the-global-robert-derivative-and-its-actual-two-point-division-fields.md)
+
+R1495给原列塔的真实ordinary算子和全部系数权重。完整旧图落在单一projective CM轨道，且固定旧纤维上的每个实际等型代表保留原条件首阶；这只比较同一个研究参数处的值。两变量完整条件给积分$I^2$，近对角转动的误差无有限Fourier额外分母。与此同时，原$H_X$全部可能补方向仅$(0,1),(2,1)$，原$H_S$仅$(0,1)$；完整条件对数再强制没有非零shear，包括任意中心标量。须构造能控制别的实际旧状态的算术关系，不能由CM等型或原条件自行断言任意旋转仍消失。[R1495](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)
+
+现正在逐字核查的三个后续构造是：固定private理想范数将原有理函数精确送到同一Robert单位；Robert首导的有限层式降到首邻Vélu曲线的固定old标Miller函数；所有平移椭圆零分量分解后余截面的真实有限层Fourier分母。它们尚未登记为已证，也尚未提供无穷研究$p$的非零命题。
+
+## R1488–R1493之后优先支付的原分量非零
 
 R1488的真实V4傅里叶行给出了第二虚二次CM场与四条普通分支，但R1490的局部旧向量计算证明两条第二CM场分支的整条原Petersson投影相同。该角差的第103系数虽然非零，其原普通投影仍为零。这条已计算的差不能充当首导非零证据；也未据此断言整个DFT表或共同投影为零。[R1490](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)
 
@@ -14,9 +22,9 @@ R1489把指定普通混合高度排除在每个有限的代数常数及代数数
 R1491付清原普通表的有限双向轴滤子、精确分母代价 $2(u+v_p(u!))$、所有Artinian提升的辅助不分歧、完整树球旧格自对偶及单位球回投。双根滤子保留原raw两变量条件零。未付的是非对角研究旋转下同一个原首导；原向量的零、轴平移的零和紧平均后的零不能相互偷换。[R1491](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)
 
 R1492已把惯性原Hamilton导数构造成真正超收敛权二尖点源，并在一组密度至少 $1/16$ 的惯性研究素数证明
-$
+$$
 \mathcal P_{<1}\mathscr D=-24A_p f_{300}^{(30)}/\delta.
-$
+$$
 其proper modular cohomology的完整原旧分量就是右边。原 $E_{225}$ 的除点范数给固定 $E[p]$ 端点的相对积分表示；绝对 $d\log$ 的Tate斜率不能代替标记端点。现在不再欠超收敛性、旧Euler恢复、contents或小斜率筛选，欠的是原分量在无穷研究素数的非零或一个真实标记扩张比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
 
 R1493再给每个良好惯p的非零混合高度及适用惯p的双向判据：$A_p\ne0$、$\operatorname{ord}_0\mathscr L_{225}=2$ 与整个通常 $\Sha(E_{225}/\mathbf Q)[p^\infty]$ 有限等价。signed模无条件至少有两个长度一项；额外Sha项没有被略去。必须证明指定原Robert/Hamilton导数非零，不能用任意strict Mordell–Weil向量或其存在的除点塔替代。[R1493](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)
@@ -56,10 +64,10 @@ R1480已去掉全旧split原端点的安全坐标假设：所有 $V_N$ 均unit�
 现在可直接使用原全局元素 $V_\ell$ 在其自身壳素数的残余。固定充分大惯研究素 $p$，取同时满足两张表 fullold 射线的 split $\ell$，令 $h=v_p(\#E_{225}(\mathbf F_\ell))/2$、$k=v_p(\ell-1)$、$D_{H,\ell}=\operatorname{ind}_\lambda(V_\ell)$。全部24生成元及第一列消失的右 $\lambda$ 例外已完整核算，得 $D_{H,\ell}=24s\,c_{1,H}/\delta$。两个参考 $E_{400}$、$E_{-1800}$ 的 Euler 因子分别保留。
 
 当 $k\ge4h$ 时，原群环二次项给整的 $D_{H,\ell}^2/n_\ell$，与两已知有理点的水平 Weil 配对指数 $b_\ell$ 满足
-$
+$$
  \frac{D_{H,\ell}^2}{n_\ell}\equiv C_{H,p}b_\ell^2
        \pmod {p^{h-b(p)}}.
-$
+$$
 $C_{H,p}$ 与 $\ell,h$ 无关，$3C_{H,p}$ 是 $\mathbf Z_p$ 中的平方。通常主部无限时 $C_{H,p}=0$；有限时 $v_p(C_{H,p})=v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$。每个深度有正密度辅助素使 $b_\ell$ 为单位。另在 $k\ge3h$ 支，原二阶 tensor 的充分门改善为 $v_p(n_\ell)>4v_p(I_\ell^{(2)})$。[原首残余与校准](results/R1475-the-original-hamilton-residue-divided-by-the-point-count-and-its-mordell-weil-calibration.md)
 
 这解决了把Hamilton自身有限域读数接回原两点/通常Sha标量的比较；未解决的是该固定原标量在无穷不同研究素数上非零。接下来的 mixed $n\ell$ 壳必须保全部 primitive Hecke 减项和两条真实右核修正；若只给原等式的形式重写或再次给辅助素可容性，尚未获得新的非零约束。
@@ -99,13 +107,13 @@ $$
 第一输出槽三分选择 R1459保留的两项系数都非零，两个选择投影成比例，无法互减去掉 $D$ 项。R1460范数七关系已付清全部旧二、三、五位与研究素六角：必须使用 $P_\xi[\Psi(h_i t)]$，不能把 $\Psi$ 原来的平凡角先投影后搬动。额外角核的微分独立也没有证明指定原积分非零。[R1459](results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md) · [R1460](results/R1460-the-complete-good-seven-relation-with-all-old-and-study-prime-angular-components.md)
 
 R1462给新的同一 raw $F$，原投影为 $E_{-8},E_{-32}$ 两秩零行的反对称积，输出投影仅为原 $E_{-20000}\boxtimes E_{-200}$，两比例严格非零；六交叉 dyadic cells 按真奇偶消去、三对角相位同向，五处完整图已保留。若 $D'$ 坏，输出两槽都满足其原中心条件。两个坐标的对数分别是
-$
+$$
 2c_Nc\,e(s_0)e(r)(m(s_0)-m(r))
-$
+$$
 与
-$
+$$
 -c_Oc\,e(b_0)L(b).
-$
+$$
 当前要用同一 $\pi_{-2}$ 的完整关系约束后者，仍不得把局部五处非平立方投影范数 $1/5$ 当作全局原对数非零，或把 $\Pi$ 与 $B$ 交换。此路线已新增实际原输入，但无穷多个不同研究素上的通常有限性尚未证明。[R1462](results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md)
 
 
@@ -114,10 +122,10 @@ $
 R1455已把原双惯辅助素条件中的两个比较量同时取单位：每个研究惯素及每个深度，都有正密度的依次选择 $q,r$，使已知两点的真实 $\delta$-Weil 张量 $B_{q,r}$ 与原 $RR$ 混合符号均为单位。两原对角表已构造，平凡角色修正及实际 Robert 类的积分精度已保留。有限通常主部时 $EE$ 混合指数估值恰为 $v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$，原 $ER$ 指数为其一半；无限情形仍允许两个目标符号在任意深度消零。故比较量存在性已解决，尚缺目标原符号在无穷研究素数上的非深消零。[两对角表与校准](results/R1455-two-rational-diagonal-tables-and-the-mordell-weil-calibration-of-the-original-mixed-symbol.md)
 
 R1456在同一个固定三分平移 $g$ 上得到两个以秩零行归一的完整中心条件，但 $m(s_0)$ 与 $m(s_1)$ 没有被证明相等。真正 native 角投影不能透过 $B$，第二槽 Weyl 操作不能去掉共角色伴项。R1457将差精确写为三个原周期：
-$
+$$
 N(T_-)-N(T_+)-\frac{J(g)-J(B_*g)}{ce(g)}
 =\frac{k_2e(v_{2500})}{e(g)}L(h_{-200}(\delta\,\cdot)).
-$
+$$
 所有参考质量、尺度与旧标均固定非零，故缺口就是左端在无穷不同研究素上的非零，而不是归一未知。[两个中心](results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md) · [三张周期表](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)
 
 R1457亦付清两参考对在 $B_{5,\infty}$ 的真正 $\pi_{-50},\pi_{10}$ 提升及其不同三进邻线。固定其它旧标的正高列为 $(-648,-180000)$、$(324,225)$，负高列为两组秩一乘秩一。指定范数七移动在 $\pi_{10}$ 原低行留下精确 $+1/2$，但 $\pi_{-50}$ 正高列的质量为零；不能除以这个零质量制造非零约束。需要证明原整个中心条件对实际 Hecke 作用后每一分量仍可控制；完整四变量交换保持高列，本身不完成该闭合。当前继续计算范数七全部旧向量及原未归一化周期，不把只在三处成立的投影扩大为全部旧位结论。
