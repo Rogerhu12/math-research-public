@@ -25,7 +25,13 @@ def standard(parameters):
     for row in parameters.astype(np.longdouble):
         p=ch.chebmul(row[1:],np.array([.375,.5,.125],np.longdouble))
         V=ch.chebint(p,m=2,lbnd=-1,scl=.5);V[0]+=row[0];rows.append(V)
-    return np.asarray(rows,float)
+    # NumPy removes trailing exact zero coefficients. Supply the theoretical common width even when an entire angular row is zero.
+    width=parameters.shape[1]+3
+    array=np.zeros((len(rows),width),dtype=float)
+    for i,row in enumerate(rows):
+        if len(row)>width:raise ArithmeticError("integrated polynomial exceeded its exact degree")
+        array[i,:len(row)]=row
+    return array
 
 def encode(old,K,N):
     # Make a localized low-degree endpoint correction, then divide algebraically by y^2.

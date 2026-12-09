@@ -17,7 +17,11 @@ class Wide(frozen.IntegratedPosition):
             d=ch.chebint(yp,lbnd=np.longdouble(-1),scl=np.longdouble(.5))
             v=ch.chebint(d,lbnd=np.longdouble(-1),scl=np.longdouble(.5));v[0]+=row[0]
             P.append(poly);D.append(d);V.append(v)
-        self.expanded=tuple(np.stack(x) for x in (V,D,P));self.cache={}
+        def padded(rows,width):
+            a=np.zeros((len(rows),width),np.longdouble)
+            for i,row in enumerate(rows):a[i,:len(row)]=row
+            return a
+        self.expanded=(padded(V,N+3),padded(D,N+2),padded(P,N-1));self.cache={}
     def wave(self,ys):
         key=ys.tobytes()
         if key in self.cache:return self.cache[key]
