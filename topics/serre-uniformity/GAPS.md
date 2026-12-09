@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-primitive-central-values-without-a-prime-factor-count-on-the-actual-rotation-order**（已证明）：[完整证明](results/R2119-primitive-central-values-without-a-prime-factor-count-on-the-actual-rotation-order.md)。三类真实Eisenstein theta原角色平均首次去掉ω(p+1)上界：exact频d的正规化权1/φ(d)，coherent split-prime方向选择使四积primitive，模p碰撞转真实比例与除数计数给短向量≪εR^εd^{1/4}；三段dyadic总误差≪(logp)^{-1/8}。实际prime-to-p导子尺度C（含bad自身p的约并）下，每η>0，p>cη(1+C)^{1+η}使每正号CM系数轨rank0、每负号轨multiplicity1，无ω条件。一条缺失的CM半轨用O_M partial Ramanujan给2logdenJ≤p(p−1)log(p+1)及hJ≤p(p−2)log((p²−1)/(p−2))/2+O(p logp)；故深真pole p²、三原attained factors或高高度真实消费。更容a≤18(logp)^1/4，固定k完整primary parts覆盖余cofactor≤log^.25p时有限短和给真正发生轨，直接p≪k,η(1+C)^{1+η}无需height。z∈9Z₃、ω(U/p^f)≤1相应得到绝对界，允许ω(p+1)无界但须上述height/depth或cofactor条件。一般小高度且cofactor大的真primitive支撑仍未证明；负号单rank1不构成矛盾。
+
 **R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles**（已证明）：[完整证明](results/R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles.md)。任意真实K、符号及ω(p+1)的非整J，去掉order≤18后的同一邻点轨道秩≥⌈√(2p)⌉−∑_{d≤18}φ(d)。5处有界惯性与dihedral Frobenius给所有B(DM)非扭点绝对正高度；每个深真pole q取k_q=⌊(v_qdenJ/p−1)/6⌋、X_q=DM(B[q^{k_q}])，真实q^k局部除法与Sah单元保证ordinary Kummer注入。高rotation CM类分量同时落在到DM及KM(B[q^k])的两个实际范数核，无prime-to-q扩张假设。小整系数组合计数给m log a≤2Σr_q log(q^{k_q})，条件m(a−1)√(1+hJ+logp)<c∏q^{k_q}。全部pole≥7p且hJ≪logdenJ时强一个r_q≫√p/log^{3/2}p；乘积≥p²则≫√p，attained depth≥2且任固定多项式arch高度亦得≫√p。浅pole、任意arch高度及这些ordinary类分量的上界仍未支付。
 
 此前完整页面保存在[2026-12-08-GAPS-before-faithful_cubic.md](notes/2026-12-08-GAPS-before-faithful_cubic.md)；未付量词均保留。
