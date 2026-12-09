@@ -21,3 +21,22 @@
 以完整level90及真平滑循环子群在fine elliptic变形曲线上构造整权一函数。Gross准典范升起、逐对象的Fr_q旧标识别及实际同源微分的tame不变性，把ξ_p第三数字精确降为第2(p+1)项。经Howe/Mazur–Messing整带过滤晶体比较、原曲面的universal extension两图和GH quasilog基，计算规范第二类方向的残余比例为−a_p；GH水平Hodge两坐标保留1−u^(p+1)/p。最终用独立于p的原固定水平germ H=Σh_n w^n 得h_(p+1)∈pO、h_(2p+2)∈O，且原首导为单位当且仅当h_(2p+2)+2a_p²h_(p+1)/p模p非零。仍需该固定组合的横向非零证明。[完整证明](results/R1504-two-fixed-characteristic-zero-coefficients-for-the-actual-robert-unit-test.md)。
 
 实际同步：2026-12-09 08:19:58 UTC，Actions run 48259812946 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9cadbf795ec517103c458850d9e82de3c4c5d693**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根会话全稿、原文与推送核验（2026-12-09 08:26 UTC）
+
+根与三位协作分别全读并独核以下不可变源；根将每份正式正文逐字与源比较，除两种相对链接搬移完全相同，并完整读两个单项job与一个双项job。所有实际pull后两README差异为空；双项job确实逐项提交、逐项正常push，中间再次pull。
+
+|结果|正式提交 / blob|run / job|实际pull及已读SHA|正常push|
+|---|---|---|---|---|
+|R1501|1a8bbb1425801caea8d5d64723846b72d28029d7 / 2cf9bdad4a2420c9a6fb8eb88c6b38555250e1d3|48258801523 / 148147107619|08:13:23 UTC；559f0cadf154210903d04581d28caf7cdfafbe2b|08:13:26 UTC|
+|R1502|e8df8e5098577377fffa308795eaf39552a3890f / 73d7d085c72b9a152e456392d7e1b0f889c1de59|48259546495 / 148149640589|08:18:12 UTC；0208862cf9f6f746add9a79b5f67b19e3c31717f|08:18:14 UTC|
+|R1503|3f968ab433b620c48955ea908d0ce160755f1c0a / bd3a0b38aea1403da5cb64e5089da6e795184977|48259546495 / 148149640589|08:18:14 UTC；e8df8e5098577377fffa308795eaf39552a3890f|08:18:16 UTC|
+|R1504|d5f0b6558bca0c8662b67744376b8e805cda5282 / 33f0c8aa2ab23fababf6601540b420f44f69583e|48259812946 / 148150560237|08:19:58 UTC；9cadbf795ec517103c458850d9e82de3c4c5d693|08:20:00 UTC|
+
+源：R1501 c98baf89eaeed4cffa7045d06569d7e85f99a354 / e24817428683e9a5cfda48def681ca264099a429（23658B）；R1502 e07085b0803f63c102bb9d063e1a5c4844067b96 / 898551f97ea335b8f029b47179b5cbfe7a9cdcab（21001B）；R1503 7e5dd34662a559ec2f6a30d68e00b6ffdbe8529d / 3815468d14770f55de9b1370bc2a6c20203e043d（11815B，仅从先前全核稿去两字节公式空白）；R1504 3dec76f05ca4ef1125302ba39daffdf1f25aa64c / 2c43ea38247f9450f53d4ad35a02f890fb34d02b（18367B）。
+
+根另实读Lin–Wang Annals2010 Th1.3、Lemma2.3、Ex2.6的五个临界点；Gross原扫描Prop5.3(2)(3)；GH原8.5、13.8、21.6/13–18及22.4与晶体连接；Howe2.6.1；Fonseca–Matthes2025 Example2.1及全局不变微分。这些主文精确支持所用输入。原full90/H_s标记先由Fr_q=[−p]和étale唯一升起核定；formal tame map仅用于微分比较。
+
+根README blob b9484a599d60e395cafa7258690df32bca330fc2；课题README blob b886e004cde6a04de19351954aca986d939db3bb。08:25 UTC 再试原生工作树pull，命令开始前environment unavailable；不计实际同步。实际拉取已由上述job完成。私库QUEUE最近07:49:51核为本会话进行中。
+
+当前继续：固定水平H系数与原中心Hecke L值、真实无平滑old函数的全n阶乘整性，以及同一GH完整权的长系数关系正在冻结交审。原两系数组合仍未证无穷研究p非零；整形式函数非消、单个特征零系数非消、辅助变量无穷性均不替代此步。
