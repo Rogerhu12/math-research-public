@@ -52,12 +52,12 @@ Rosen已刊固定递推/Frobenius结论与本题尚缺的比较见[source60](not
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source60 run48238339145/job148078905996真实partial clone/pull两库成功；root 2026-12-09 05:52:16 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync60-and-the-fixed-characteristic-zero-selector-20261209.md)。下次actual pull截止06:46:02/06:48:46 UTC；source61拟06:28前请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source60 run48238339145/job148078905996真实partial clone/pull两库成功；root 2026-12-09 05:52:16 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync60-and-the-fixed-characteristic-zero-selector-20261209.md)。下次actual pull截止06:46:02/06:48:46 UTC；source61于2026-12-09 06:27:26 UTC请求，待核真实回执；请求本身不算pull。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
-03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:41:54 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
+03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。06:27:27 source61首fresh-head遇共享配额403，未写入；06:29:38单probe恢复，先重试真实pull请求。native最近06:27:35 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报issue85 7541987906；170提交29e0f3fa594074b0fc1af21a7354e646766abf16已报issue85 7541703309；166/167及此前提交、脚本执行和issue回执见归档。168–172均root全文核对。172亲读EPW最终Th2.1.1与Harris–Kudla§§2/5，并独立核全深log/提升精度。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+172提交04887892c8b67a7d208634b37a645a7fe8090031已报issue85 7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报issue85 7541987906；170提交29e0f3fa594074b0fc1af21a7354e646766abf16已报issue85 7541703309；166/167及此前提交、脚本执行和issue回执见归档。168–172均root全文核对。172亲读EPW最终Th2.1.1与Harris–Kudla§§2/5，并独立核全深log/提升精度。06:14全题九issue及103个会话目录与05:14快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 2d9b15df7b8ae57e89e1efa3d412f549de4ecb41
-- api_fallback_checked_utc: 2026-12-09 06:13:51 UTC
+- api_fallback_checked_commit: 150d39990d7bbc4df1eac43a02feb7b39aa49cda
+- api_fallback_checked_utc: 2026-12-09 06:29:45 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
