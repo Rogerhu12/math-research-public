@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：odd_pole_group
+
+**R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist**（已证明）：[完整证明](results/R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist.md)。任原K=M四width6 cubeclass行与实际C:y²=x³+d³b² rank≤1，若有任一odd truepole，则全部C(Q)无扭且R=nG、(n,6)=1；原R有理半点的切线quartic正是原E的三等分线，Lemos排其有理根。每q oddpole的ramified quadratic使全Q点约化2tors，而R为formal、n奇，遂所有非零Q的U皆q非整，所有p>37有效。大p且|n|<p时同G在各q精确−vqU=−vqJ/3，任mG再加2vq m；与own-p最小深度同一G同时达成。odd-pole mass W给n²(W−O1)≤H+O1，一pole已有|n|≤(1/√12+o1)√p，W≥(1/25+ε)H即R=±G真生成全部Q群。负偶d的h3-free p8分支B(d)奇非空，任独立q-integral U点即排首层且容许p|r；不假定该比较点自有，不虚构异常曲线。 再去Sodd非空前件：C(Q)/2C(Q)由原R非零类生成，任何独立给定非2倍Q都在每q≥5|d与R同约化，故q为odd pole当且仅当vqU_Q<0；一个q处U整已自动证Q非2倍。全q-integral U点遂使Sodd空，和B(d)非空矛盾，不需p-unit。
+
+全文核同一Q上rational sixth-power同构、原半点斜率quartic与原E三线、Lemos已刊Th1.1；q处分歧反号与formal log阈值2/(q−1)使tors注入2tors且实际p指数排之，n奇直接令G formal，无预乘2损失。绝对固定A1 Weil/canonical高度权重逐项付，W/3及H/3常数匹配。无Sodd版保odd tors对mod2无贡献，未知parity点的非零2约化自动证非double；只使用实际d/指定Q群，未假定所需比较点必存在。
+
+本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

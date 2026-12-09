@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-odd_pole_group.md](notes/2026-12-08-GAPS-before-odd_pole_group.md)；未付量词均保留。
+
+**R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist**（已证明）：[完整证明](results/R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist.md)。任原K=M四width6 cubeclass行与实际C:y²=x³+d³b² rank≤1，若有任一odd truepole，则全部C(Q)无扭且R=nG、(n,6)=1；原R有理半点的切线quartic正是原E的三等分线，Lemos排其有理根。每q oddpole的ramified quadratic使全Q点约化2tors，而R为formal、n奇，遂所有非零Q的U皆q非整，所有p>37有效。大p且|n|<p时同G在各q精确−vqU=−vqJ/3，任mG再加2vq m；与own-p最小深度同一G同时达成。odd-pole mass W给n²(W−O1)≤H+O1，一pole已有|n|≤(1/√12+o1)√p，W≥(1/25+ε)H即R=±G真生成全部Q群。负偶d的h3-free p8分支B(d)奇非空，任独立q-integral U点即排首层且容许p|r；不假定该比较点自有，不虚构异常曲线。 再去Sodd非空前件：C(Q)/2C(Q)由原R非零类生成，任何独立给定非2倍Q都在每q≥5|d与R同约化，故q为odd pole当且仅当vqU_Q<0；一个q处U整已自动证Q非2倍。全q-integral U点遂使Sodd空，和B(d)非空矛盾，不需p-unit。
+
 **R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters**（已证明）：[完整证明](results/R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters.md)。固定原不可约二除域F而任J/二次扭曲/真pole，取同一E全部实际层N和J=A/D；任固定有理c=u/v的Z_c=|vA−uD|有logZ_c=H+o(H)，其1−o(1)对数质量在q>N^(1/4−ε)；c1728窗口1/3，非分支有理split-Legendre比较值窗口1/2且这些大q完全分裂于F正规闭包，不同固定c的大q互异。来自原derivative理想的单个height O_F(1+H/N)因子及Yu精确q^f有限处估计，f=1/2/3按原F剩余次数。任固定原二除有理参数的primitive线性形式Λ，N≪(1+P⁺|Λ|)^(4+ε)，并有N≪B_Λ log(2B_Λ)，B_Λ=2+Σ_{q|Λ,q∉Σ}q^f(1+logq)^4，真pole及指数任变。固定S定性旧R2099不重计；有理参数J1728子类不存在，故不把比较窗口套成空子类的3+ε。各大量素均可已出现，尚非全体绝对界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-prescribed_poles.md](notes/2026-12-08-GAPS-before-prescribed_poles.md)；未付量词均保留。
@@ -27,12 +31,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。
 
 **R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan**（已证明）：[完整证明](results/R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan.md)。原两width表各添一真C-quadratic线，成为四个指定Q靶：B₀=A_(sJ^e)^(d₂^[d6]dK^[p2mod3])，B₁=A_(sJ^e)^(p* d₂^[d6]dK^[p3mod4])。从有理新形式A_s^(p*)及V⊗det二号出发，外coset平均号精确(-1/p)，p*只入一次；2/3角色与e不变。任一靶rank0皆给logden≤L/2、完整h≤L/2+Cp²；过阈四靶全正秩，同width在真实p分歧二次F上两eigenspace非零。实质无K假设消费者：p5mod12且p2/5mod9、j=2/1、[J]_Q³=[2p^j]时width3新靶即y²=x³+p³，两同源2下降证明rank0。原整/非整J均继承height，p充分大时深度1且唯一最大，其他r≤(1/√2+o)p；非整全pole为3N倍，N<p(p−1)/12。旧同时扭type/Cartan-character只列单位与此不同；孤立第一层仍未绝对排。
-
-**R2119-the-width-six-three-isogeny-test-and-even-original-poles**（已证明）：[完整证明](results/R2119-the-width-six-three-isogeny-test-and-even-original-poles.md)。真实width6指定靶A_(s/J)^(δ)，δ=d₂dK允许任正负奇基本判别式：p2/5mod9取s=2p²/2p，p8取p或p²；令m=cf⁺(s/(4J))，m素支撑皆1mod3且惰δ、(m,6)=1、两镜像域的虚域h不被3除，则Sel₃≤1，明确m1/4/7及δ符号、三符号W+行给零Selmer/rank0。每q|m由原C3共轭号必是真pole，无需预设K(q)；δ/K未歧再迫阶偶，−v_qJ=p t_q且t_q≡2v_qm(6)，故m^(2p)|denJ。rank0得logden≤L/2、m≤[p(p+1)/(p−1)]^((p−1)/8)，m>1时同曲线全N/p<(p−1)/8。p处取消强v_pJ≡j>0与δ_p裂，¼-height排整/非整二层且p唯一最大。负号行若logden>L/2则真rank1与Sha₃=0；局部相容示例只付指定有限处，不造global例，任大首层仍未界。
-
-**R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target.md)。同一实际p若有指定Mordell靶rank0又达到p²，则J必整；¼-height与正接触质量给U≪p^(1/(2√2))、K外奇接触V≪p^(1/(3√2))及D₂≪|discK|V。平凡k₂排；一般k₂≠K有|discK|≫εp^(24/5−14/(15√2)−ε)。进一步直接接已登记R2090：k₂≠Q,Qi且K不包含于k₂(i)时，指数升为8−1/(3√2)−ε，常数仍无效。k₂=K直接接旧R2095、整J令其V_e=1，得有效|discK|≫p^(4−1/(2√2))/log⁵p，保首脱m=2/3/4。故每个固定K的全部own reduction与整/非整J在rank0前件下充分大p无第二层；变化K、孤立第一层及双正秩仍未界。
-
-**R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target.md)。任一实际指定Mordell靶rank0，完整原height统一 h(J)≤L(p)/2+Cp²=(1/4+o(1))p²log p（含整J，C有效绝对）。固定D_(3,∞) Brandt系数空间的短闭步迹、stabilizer权与6正则树球多项式给a5=0系统O(p/log p)；T5先消其余系统，整Hecke对应范数exp(Cp)，归一周期≥exp(−Cp)。全部真实输入平移的Schur–Plancherel给实处首系数平方，和各有限pole的同一Norm精确抵消，无重复算范数。接旧sharp cubic/Gaussian full-layer lower bound，整J的非三倍v_pJ或δ3/9排足够大p的二层；任另一异常r与p若一者有非三倍正接触则不许r≥p，p有接触时r≤(1/√2+o)p、两者皆有时≤(1/(2√2)+o)p。新3同源变量m消费者必有own cubic接触，故其整/非整二层均排且p为唯一最大；第一层孤立p仍未绝对界。
 
 ## 2. 仍须证明的原命题
 
