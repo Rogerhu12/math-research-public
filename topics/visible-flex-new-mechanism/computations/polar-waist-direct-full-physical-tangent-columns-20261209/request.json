@@ -1,0 +1,20 @@
+{
+  "initial_moments_run": 48196687726,
+  "initial_artifact": 16233763123,
+  "second_foliation_outer_support_radius": ".22",
+  "common_flat_polar_radius": ".1",
+  "grids": [
+    {
+      "ns": 1800,
+      "nmer": 300,
+      "nu": 120,
+      "nz": 115
+    },
+    {
+      "ns": 3600,
+      "nmer": 550,
+      "nu": 240,
+      "nz": 220
+    }
+  ]
+}
