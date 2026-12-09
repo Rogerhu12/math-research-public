@@ -1,6 +1,8 @@
 # 离完成还缺什么
 
-[整球五阶实价](results/R940-the-complete-fifth-reflection-load-of-the-thick-Airy-sphere-and-the-coupled-third-sixth-harmonic-control.md)给同一Airy母第五二模8.19407/8.19534（两网）；低阶同零的继任形第五仍7.3759。六模响应过零时应合查两个仿射荷的行列式。[另一个非平面闭口](results/R940-a-quarter-turn-roto-reflection-glues-two-darboux-disks-along-a-nonplanar-terminal-curve.md)以四分之一角旋反粘两整盘，2 mod 4模改查端曲率k，其余查m。新母首Dirichlet核和整帽三/五阶正在实价，尚无一张同g大幅闭族。
+大幅变腰已有.82整管与同相双宏，余两共g环。[三转号经线](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)上五个闭合条件已联解，独立网一次/三次/五次二模为3.70e−9/−1.23e−7/−3.02e−6；本物有限Dκ/10=.97171。四分之一旋反口低阶根有更大焦余，五阶仍84577。固定g七阶及有限幅真实闭帽、整管和双宏待核。
+
+[静帽变成全时凹片族](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)还需同一裸球的周期等距流在R300的6.20开放圆座严格给s+τ。补区按此流，固定材料圆盘内按τ/300刚动凹片，在平开领拼成共同g*。原19+2的起始直径、整管和两标/惯量保证τ=3.99或4同相双宏；改帽须对新物保径与管和定理几何输入。无开座和实际凹片的单一S¹重排δE=0。根新的冻结GC芯首0层32768胞、末79层65536胞已各实际覆盖，中间1–78及全芯到真GC误差仍待证。
 
 [单一厚闭球的全偶角反射核](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)：24片真经线四参有向根使镜腰f′=0、首弯U′=0、三次I₃=0、作用量S=2π/15。D₀<6.547648、reach≥.67。48225376068严格排全n≥334及133个有限模式，48225620018从原件压根盒后将余32全清；所有偶n≥4非共振，唯一非刚偶核为n=2。已得同固定g的C²整球四阶路径；第五阶及以后奇阶各有一个真正标量，未付同一g全幅或宏。
 

@@ -29,7 +29,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## B global：完整变弯曲腰与全闭指标
 
-大幅变腰支已有.82整管与同相双宏，余两共g环。独立[厚Airy球](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)已全偶角除n2核及同g四阶闭路径。[整球五阶实价](results/R940-the-complete-fifth-reflection-load-of-the-thick-Airy-sphere-and-the-coupled-third-sixth-harmonic-control.md)给同一Airy母第五二模8.19407/8.19534（两网）；低阶同零的继任形第五仍7.3759。六模响应过零时应合查两个仿射荷的行列式。[另一个非平面闭口](results/R940-a-quarter-turn-roto-reflection-glues-two-darboux-disks-along-a-nonplanar-terminal-curve.md)以四分之一角旋反粘两整盘，2 mod 4模改查端曲率k，其余查m。新母首Dirichlet核和整帽三/五阶正在实价，尚无一张同g大幅闭族。
+大幅变腰已有.82整管与同相双宏，余两共g环。[三转号经线](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)上五个闭合条件已联解，独立网一次/三次/五次二模为3.70e−9/−1.23e−7/−3.02e−6；本物有限Dκ/10=.97171。四分之一旋反口低阶根有更大焦余，五阶仍84577。固定g七阶及有限幅真实闭帽、整管和双宏待核。
 
 ## C exact jet extension
 
