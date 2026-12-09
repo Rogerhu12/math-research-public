@@ -1,0 +1,11 @@
+{
+  "source_commit": "dcb7dfd33daf61ec02248a9ce9fe3aa9b3ade983",
+  "parent_run": 48293064464,
+  "hard_source_run": 48285914252,
+  "meridian_laws": [
+    11,
+    37
+  ],
+  "objective": "maximum common bend-radius of each fixed unit tangent program",
+  "conditional_diameter": 10.1
+}
