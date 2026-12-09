@@ -45,3 +45,9 @@
 以原G的connected Fourier与étale平移构造全双变量Katz测度，支付实际CM分支的square Selmer presentation，得全augmentation总次数至少通常Selmer余秩；真双Euler格和同一I_h∈Z[1/30]给普通素数整除增长及无period比值极限=(4/3)^d，其中16/9等价整个通常主部有限。未证明跨素数无穷。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
 
 实际同步：2026-12-09 18:55:25 UTC，Actions run 48379625206 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **90042b80450bce5444599795d4bc5c2547406e2e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：The actual first two-input iterated period and its tame trace
+
+实际α=dZ/Z²、β=YdZ/Z的长度≤6全部p次残数归为五个字母计数；首新αββ准确为原theta Hadamard平方的完整有限tame trace，保留非平η与η逆配对，说明须补对角输入才能由原坏门推此消失。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 19:01:58 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c0c6c4b9cf0befa2e3e11e028142ee081cdcdf33**；相对前次已读提交，根 README 与本课题 README diff 均为空。

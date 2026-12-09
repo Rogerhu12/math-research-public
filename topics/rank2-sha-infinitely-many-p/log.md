@@ -195,3 +195,5 @@
 2026-12-09 18:55:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Infinite monodromy span and nonzero Hankel minors of the fixed inert kernels。原两个固定惯性核的解析延拓空间均无限维，故不满足任何有限阶代数系数线性微分方程；其有理系数Hankel矩阵有任意大的非零子式。给Cauchy上界，同时保留所选行号控制与坏素数统一秩下降为尚缺命题。完整源稿已逐字收录正式证明。
 
 2026-12-09 18:55:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Both original Katz directions and one rational sequence at split and inert primes。以原G的connected Fourier与étale平移构造全双变量Katz测度，支付实际CM分支的square Selmer presentation，得全augmentation总次数至少通常Selmer余秩；真双Euler格和同一I_h∈Z[1/30]给普通素数整除增长及无period比值极限=(4/3)^d，其中16/9等价整个通常主部有限。未证明跨素数无穷。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:01:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：The actual first two-input iterated period and its tame trace。实际α=dZ/Z²、β=YdZ/Z的长度≤6全部p次残数归为五个字母计数；首新αββ准确为原theta Hadamard平方的完整有限tame trace，保留非平η与η逆配对，说明须补对角输入才能由原坏门推此消失。完整源稿已逐字收录正式证明。
