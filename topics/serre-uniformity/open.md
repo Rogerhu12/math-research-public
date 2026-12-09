@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-ordinary_mirror_ranks_and_type_jet-67b9af38bdb4.md](notes/2026-12-08-open-before-ordinary_mirror_ranks_and_type_jet-67b9af38bdb4.md)；未付量词均保留。
+
+**R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value**（已证明）：[完整证明](results/R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value.md)。整 $J$ 原曲线令 $r=\mathrm{mult}_W\mathrm{Cl}(F)[p]$、$r'=\mathrm{mult}_{W^\vee(1)}\mathrm{Cl}(\mathbf Q(E[p]))[p]$，则 $\mathrm{mult}_W\operatorname{loc}_pV=1+r-r'$、$|r-r'|\le1$。$r>r'$ 保证一个真实理想幂生成元的非零类型读数，强 $\nu\ge h+1$；孤立自身首层必须 $r=r'$。同一生成元的精确本位读数为 $c_\tau[Z^{N-\theta N-p}](\bar U'/\bar U)$，按原标记跨 p 位相加，上分歧 break 恰 $N-\theta N-p+1$。另付规范单位可除性给同一 cyclotomic 底上的普通 $p^b$ 平面商，及与小 Gaussian 分歧素的指定 ordinary class 关系合用的点态排除。
+
 此前完整页面保存在[2026-12-08-open-before-gaussian_ramified_prime_actual_artin-44f85aaf46e5.md](notes/2026-12-08-open-before-gaussian_ramified_prime_actual_artin-44f85aaf46e5.md)；未付量词均保留。
 
 **R2119-the-gaussian-coordinate-at-an-actual-ramified-prime-is-a-first-exit-artin-value**（已证明）：[完整证明](results/R2119-the-gaussian-coordinate-at-an-actual-ramified-prime-is-a-first-exit-artin-value.md)。同一原曲线、实际 $r\equiv1\bmod4$ 分歧素的 Gaussian Frobenius $a+b\iota$ 在已达 $p^h$ 层满足 $\Phi_h([\mathfrak r])=(b/(ap^h))\bar\iota$；以全部真实浅极构成的宽 p-ray 商中指定素理想类消失，便使 $b$ 再多一重 p。整 $J$ 时这给 $r\ge4p^{2h+2}+1$，且允许任意普通类数。已证有限 $(p,K)$ 域/标记枚举判据；并把原 $r$ 的 ordinary class 关系转成非齐次实际类型读数，在 $r<4p^4+1$ 时迫使自身最初深度恰为一。
@@ -21,10 +25,6 @@
 此前完整页面保存在[2026-12-08-open-before-type_character_kills_torsion_crossratios-9d9d58030e22.md](notes/2026-12-08-open-before-type_character_kills_torsion_crossratios-9d9d58030e22.md)；未付量词均保留。
 
 **R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field.md)。指定p5(12)、[J]₃=[2p^j]在原三次预解域的正S单位范数平方空间给无ordinary类数假设的ray字符。整J>1728且K=−3D0有全r|D0的选定Frob乘积1；任有理J、单r的原K，每个ℓ2(3)、5≤ℓ<p²/4且K-inert时ω=nθ−12m在Lℓ是rational scalar×square。全部m个辅助素产生独立字符和至多六个2/3局部sign值，旧Gaussian/dyadic比较素的相对上密度≤2^-mΣ binom(m,u)min(1,6/2^(2+u))≤(3/2)(3/4)^m。每有限筛仍留无穷比较素，不给r点态或绝对p界。
-
-此前完整页面保存在[2026-12-08-open-before-actual_rotation_ramification_cubic_ordinary_class-10077a5881cd.md](notes/2026-12-08-open-before-actual_rotation_ramification_cubic_ordinary_class-10077a5881cd.md)；未付量词均保留。
-
-**R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent**（已证明）：[完整证明](results/R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent.md)。原指定cube class的三次预解域L=Q∛(2p^j)，ω=nθ−12m的principal ideal精确给Σ_{r>3|dK}[𝔯]=δ₃[𝔳₃]于ordinary Cl(L)/2；δ₃是原J的明确3-adic分支，每𝔯为实际选定degree-one prime。任真分母均计入；K=−3D0且r5(12)时由(p,r)唯一决定。若有合格非零class字符，S4诱导域与Gaussian ring-class域分离，单r旧比较素恰一半不合格。未假定类数偶或原靶rank，ordinary Cl/2=0时测试自动。
 
 ## 已核对但不计新增覆盖的结构结果
 

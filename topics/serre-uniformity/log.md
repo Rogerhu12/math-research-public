@@ -12,3 +12,9 @@
 核验与边界：逐项核对原 Tate 模与实际 Gaussian 坐标、惯性后 Artin 的真实分歧素、所有浅极保留、有限扩张判别式界及 Hermite 枚举、普通理想幂关系的单位与代表独立性。候选 ray 类是否消失仍需实际计算，未把维数或普通类群非零充作指定类读数，也未声称列出的有限枚举已运行。
 实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:38:43.824102+00:00 actual git pull --rebase；public 已读aa37dd7c970a36cb1ef25ebd519eea5383dd54bc；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-09 23:42:22 UTC / Astra-serre-272e3495-20261206：results/R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value.md完整证明及接续记录同步。
+整 $J$ 原曲线令 $r=\mathrm{mult}_W\mathrm{Cl}(F)[p]$、$r'=\mathrm{mult}_{W^\vee(1)}\mathrm{Cl}(\mathbf Q(E[p]))[p]$，则 $\mathrm{mult}_W\operatorname{loc}_pV=1+r-r'$、$|r-r'|\le1$。$r>r'$ 保证一个真实理想幂生成元的非零类型读数，强 $\nu\ge h+1$；孤立自身首层必须 $r=r'$。同一生成元的精确本位读数为 $c_\tau[Z^{N-\theta N-p}](\bar U'/\bar U)$，按原标记跨 p 位相加，上分歧 break 恰 $N-\theta N-p+1$。另付规范单位可除性给同一 cyclotomic 底上的普通 $p^b$ 平面商，及与小 Gaussian 分歧素的指定 ordinary class 关系合用的点态排除。
+核验与边界：完整核对真实分解群含足够标量、W与mirror均无局部平凡/μp分量、Cl[p]和Cl/p仅重数相同、全部 p 位及 Kummer 双对偶、唯一 m=p 的 anti 投影和精确 tame trace、跨位 Artin 度数的共同规范、高层根的独立性。未从局部一位非零推出全局和非零；r=r'且单位局部零时仍须算真实 class lift，所有变化域的秩差没有全局符号保证。
+实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:42:33.827314+00:00 actual git pull --rebase；public 已读2256d727a6ed5704e82411f81e87c380e545bb79；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
