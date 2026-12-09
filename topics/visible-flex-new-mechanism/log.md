@@ -235,3 +235,4 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 - 2026-12-09 [132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)。48331117232与48339356007保同一真实上帽；独立谐极材幅.30453D，换单静壳后实际D和焦门另价。
 
 2026-12-09 15:54 UTC，第10物全域reach≥1.01、D0<10.098881，5848余足0未决。48341480182/J148436824316/art16302204395。另27物独立log .168062、焦1.009638。[全文](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。
+- 2026-12-09 [真实高余经长固定g与同一下壳](results/R940-one-high-excess-fixed-harmonic-metric-has-a-thick-realization-with-the-same-shallow-stationary-shell-as-the-moving-cap.md)。完整参照D<3.35、reach≥.34；同132物/同68992足完整谱由低高靶峰911改为[.370712,2.429635]，实际物形余门分开。

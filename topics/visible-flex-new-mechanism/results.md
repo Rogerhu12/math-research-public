@@ -306,3 +306,4 @@
 - 2026-12-09 [132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)。48331117232与48339356007保同一真实上帽；独立谐极材幅.30453D，换单静壳后实际D和焦门另价。
 
 - [Γ20第10物整嵌入、全管和初径终证](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。48341480182，最后5848真材路径全过。
+- 2026-12-09 [真实高余经长固定g与同一下壳](results/R940-one-high-excess-fixed-harmonic-metric-has-a-thick-realization-with-the-same-shallow-stationary-shell-as-the-moving-cap.md)。完整参照D<3.35、reach≥.34；同132物/同68992足完整谱由低高靶峰911改为[.370712,2.429635]，实际物形余门分开。
