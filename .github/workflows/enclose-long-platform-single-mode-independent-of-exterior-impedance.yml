@@ -1,48 +1,43 @@
-name: Continue the actual unresolved chiral-cap radial normal pencils
+name: Reduce the full material Gram on the nonharmonic chiral cap
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json
+      - topics/visible-flex-new-mechanism/computations/20261209-registered-physical-metric-descent-with-preserved-nonharmonic-curvature-trace.json
 permissions:
   contents: read
   actions: read
 jobs:
-  cover:
-    strategy:
-      fail-fast: false
-      matrix:
-        chart: [pole, waist]
-        slice: [0, 1, 2, 3]
+  exchange:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py
-            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json
+            /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_attained_three_dimensional_chiral_cap_by_two_complete_periodic_cubic_shears.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_screened_boundary_energy_and_its_world_shape_derivative_on_the_complete_chiral_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/computations/20261209-registered-physical-metric-descent-with-preserved-nonharmonic-curvature-trace.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48413854940
           name: chiral-cap-with-a-common-intrinsic-fourth-waist-trace
           path: parent
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48415582979
-          name: true-nonharmonic-chiral-cap-continuous-${{ matrix.chart }}
-          path: old
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py topics/visible-flex-new-mechanism/computations/20261209-registered-physical-metric-descent-with-preserved-nonharmonic-curvature-trace.json parent report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: nonharmonic-chiral-pencil-continuation-${{ matrix.chart }}-${{ matrix.slice }}
+          name: trace-preserving-physical-descent-on-the-complete-chiral-cap
           path: report/
