@@ -19,7 +19,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [此前完整H](notes/2026-12-09-handoff-before-the-actual-thirty-nine-interior-core-cells.md)沿链保留全部源/配置/工件与退役路线；Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[46物/79层](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)实际48223200090/J148028312581/art16249882660，配对4710d2f3+207ab3b4/state c4a6ed30，D9.511622028494326/r.9511622028494328；1044708独立点Gram.13309531/焦1.01072367仍失败。后继48231662050只续此对，全部历史拒试足永久强制、96物理箱、新733×1499+.347，待回；旧方向不重算。
+[46物/79层](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)实际48223200090/J148028312581/art16249882660，配对4710d2f3+207ab3b4/state c4a6ed30，D9.511622028494326/r.9511622028494328；1044708独立点Gram.13309531/焦1.01072367仍失败。后继48231662050只续此对，历史拒试足永久强制、96箱、新733×1499+.347，待回。[再后继](notes/2026-12-09-only-a-changed-returned-world-can-enter-the-new-diameter-reward-direction.md)只在其实际物改变后加入+.1ΔD，全部旧门不减，新761×1543+.731；旧方向不重算。
 
 真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
 
