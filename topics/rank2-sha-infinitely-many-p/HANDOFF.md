@@ -33,3 +33,11 @@ R1505与R1506均经根、作者及两位其他协作分别全读并独立核算�
 对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\log_p\#\Sha[p^a]\le v_p(V_{p,j})$（$p^{a-1}\mid j$），不预设Sha有限。固定整导子递推给 $J_m\in\mathbf Z[1/30]$；精确首值 $V_{p,1}=\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\le3$ 蕴含整个通常 $\Sha[p^\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\nmid J_p$ 在无穷多个研究素数成立。[完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)。
 
 实际同步：2026-12-09 09:17:41 UTC，Actions run 48269203623 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e318802d4f51ab37125a4acc281b4721025b42e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根会话 R1507 核验与继续（2026-12-09 09:20 UTC）
+
+R1507源497890e5d870a95de9a74b3ed7212b8ae325621c / fb590899ebef454a238820dd47e33b323d29df69（28089B，SHA256 c3dcc33f5d8e1a9a2d6b4780fd302ecf258ce4d1b1b8b1a5aa7ecc7b4c844843）已经作者、根与另外两位协作各自全文审阅。根独立读出版Kataoka–Sano Hyp2.3、3.12–14、3.16及Th3.20、有限图(3.4.1)，并读Kataoka Osaka Prop3.3–4，核完真实全局二项复形、局部末行、余子式与Smith截断；未以新预印本的一般Fitting断言作黑箱。
+
+Actions run48269203623 / job148182363451已成功；根已全读job。09:17:41 UTC部分克隆内实际pull到5e318802d4f51ab37125a4acc281b4721025b42e，两README差异空。根另按该不可变提交核验根README blob b9484a599d60e395cafa7258690df32bca330fc2、课题README blob b886e004cde6a04de19351954aca986d939db3bb，均未变。09:17:44正常push正式R1507至08efc881d98469759b8293e33262c8ac7e10f041，正式blob f4d44cd3db807eec637e0d37c0f95f9814cb417d。全部正式正文与冻结源逐字匹配，仅相对链接迁移。
+
+继续三个具体入口：原 $J_p$ 在同一648点上的固定一元分式及第二个非中心值；原半整数权theta经精确整除后与 $A/E_4$ 校准在同权空间的比较；完整Hamilton旧表在其自身辅助素数处的原余数阶及跨研究素数的矩估计。后两项与尚未冻结的展开都仍是正在证明，未冒列为已证。原 $D^pZ$ 的手算符号已在审稿中校正为 $+a_p$（因 $D^{p-1}x=-a_p$）；此前口头负号没有进入R1507正文。QUEUE于08:52:08 UTC核验仍为本会话进行中。原生环境下一次恢复重试与09:17:41后的小时同步继续执行。
