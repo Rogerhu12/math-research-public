@@ -1,0 +1,46 @@
+name: True angular world heights of both complete thick moving caps
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/actual-bounded-angular-world-heights-on-both-entire-caps-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical-heights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_horizontal_and_vertical_principal_curvatures_of_the_complete_area_corrected_caps_with_exact_area_restitution.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_polar_area_map_at_the_true_moved_points_in_the_same_two_tangent_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/actual-bounded-angular-world-heights-on-both-entire-caps-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical integration dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48197556375
+          artifact-ids: 16232958857
+          path: accepted
+      - name: Reprice complete physical area-restored caps with actual height fields
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          parent=$(find accepted -name direct-whole-polar-tensors.json -print -quit)
+          test -n "$parent"
+          python 'topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_horizontal_and_vertical_principal_curvatures_of_the_complete_area_corrected_caps_with_exact_area_restitution.py' 'topics/visible-flex-new-mechanism/computations/actual-bounded-angular-world-heights-on-both-entire-caps-20261209/request.json' "$parent" --out true-physical-area-restored-heights.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-world-heights-with-global-geometry-and-relative-area
+          path: true-physical-area-restored-heights.json
