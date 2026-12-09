@@ -1,0 +1,20 @@
+{
+  "central_cutoffs": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "new_quadrature_orders": [
+    48,
+    96
+  ],
+  "cells_per_unit": 4,
+  "positive_height_scales": [
+    0.25,
+    1,
+    4
+  ],
+  "source_of_new_algebra": "results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md at ca3f443eb8df42a461c236f143ee0eca5852c369",
+  "scope": "Only the new two-resonance untruncated central oscillator. This is not the original Hu profile, not a finite annulus with flat collars, and not a proved nonlinear donor. Actual first-order world-jet extraction is independently checked. No previously paid profile or optimization is rerun."
+}
