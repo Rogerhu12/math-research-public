@@ -1,0 +1,312 @@
+{
+  "schema": "q151-actual-H020-twelve-steps-and-H080-neighbour-restoration-573-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "read_at_utc": "2026-12-09 16:21:58 UTC",
+  "H020": {
+    "source": {
+      "ref": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48340078746/extension-1-read-H020-free295-verified-native-restore-and-total-secants-after-551/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "bytes": 72827,
+      "sha256": "010971af066c170e853c1fd00ef5363bfa0eb2925ab4008e75727a537ff0b0ab",
+      "git_blob": "c458aa655f8e8c7e9659900e6c44e96258711539"
+    },
+    "physical_archive": {
+      "run_id": 48281265843,
+      "job_id": 148224247446,
+      "source_commit": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d",
+      "archive_id": 16300292164,
+      "archive_name": "q151-extension-48281265843-1-H020-soft-free295-eleven-steps-verified-native-summary-owner",
+      "archive_bytes": 3147167,
+      "archive_sha256": "5736612978f673fde16a6171774c3007f361ca5af269a10adae2b612bc2273ea"
+    },
+    "worker": [
+      "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+      "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+    ],
+    "physical_request": [
+      "parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d.json",
+      "67bf131fa6c98e4fde86c04dd1c40b293d34ce9f63564e14e78b216b044fd348"
+    ],
+    "physical_job": [
+      "parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d_job.json",
+      "c7f9a0fa09a91e432efa6bd97fa40bf05ca2f8fb6ab293b69686e5eedc32f2cd"
+    ],
+    "accepted_steps": 12,
+    "current_x_d": [
+      "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+      "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5"
+    ],
+    "current_field": {
+      "pointer": [
+        "peak_field/progress.json",
+        8825,
+        "de760b0afbff27edf523de7885642cbf02e042bf21fd76a498ea07a0fb7a5588"
+      ],
+      "state": {
+        "member": "peak_field/states/a11ad9cc6d8419771600f3c4ac2f0849c3f7e54db55cbb702be9bf492268a3fa.npz",
+        "bytes": 19788,
+        "sha256": "a11ad9cc6d8419771600f3c4ac2f0849c3f7e54db55cbb702be9bf492268a3fa"
+      },
+      "actual": {
+        "source_rule": "g5t4096",
+        "x_sha256": "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+        "d_sha256": "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5",
+        "operator_identity": "fcd87cf300440cfc0a42c91b2ba347aa9cd1e704a96b1886c6cd6bca3423a08a",
+        "proper_pose": true,
+        "constraint_residual": 3.469446951953614e-16,
+        "projected_inf": 0.00020966231368585927,
+        "membrane_J": 0.00009288162940183331,
+        "bending_J": 0.0036525992331874237,
+        "shell_J": 0.003745480862589257,
+        "finger_J": 0.00009058357640757863,
+        "contact_J": 0.000001473644583234926,
+        "total_potential_J": 0.0038375380835800705,
+        "finger_N": [
+          0.30102317947701124,
+          0.30102317927222766
+        ],
+        "finger_travel_mm": [
+          0.3009710557637664,
+          0.300971055763841
+        ],
+        "amplitude_ratio": 1.2727537915130058,
+        "upper_drive_torque_Nm": -0.007864133818242967,
+        "lower_drive_torque_Nm": 0,
+        "drive_torque_Nm": -0.007864133818242967,
+        "quadrature_strain_extrema": {
+          "middle_min": -0.0005652152804943148,
+          "middle_max": 0.0006457609623824249,
+          "exterior_min": -0.004678358263847663,
+          "exterior_max": 0.0027081449224067443,
+          "interior_min": -0.0032597362952605314,
+          "interior_max": 0.00438088144471154
+        }
+      },
+      "stationary": false,
+      "gradient": [
+        "peak_field/saved_g5_3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d.npz",
+        16032,
+        "686bdb8f780a24ca474e9f7204a2364531dcaece0ba086b38adc273b98f22bd3",
+        "c07f1c29243682172d8645ee55aebc3867c0b826a3912e99e279202708a5cbcc"
+      ]
+    },
+    "latest_accepted": {
+      "parent": [
+        "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+        "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2"
+      ],
+      "endpoint": [
+        "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+        "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5"
+      ],
+      "record": [
+        "peak_field/measured_short_steps/accepted_011.json",
+        4564,
+        "e76dec08d27b6ff46a721790b01c437a2d90fdfaec41faf788bae335f5073983"
+      ],
+      "vector": [
+        "peak_field/measured_short_steps/accepted_011.npz",
+        46385,
+        "4882f8ad9dc62728446bf751f88a2b25b68f7ab5eea725b36baeaf4fb35d084f"
+      ],
+      "alpha": 0.000012721662047820822,
+      "projected_inf": 0.00020966231368585927,
+      "mode": "paired source work"
+    },
+    "pending_search": {
+      "iteration": 12,
+      "parent": [
+        "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+        "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5"
+      ],
+      "direction": [
+        "peak_field/paired_295_scaled_gradient_epoch/12/direction.npz",
+        16529,
+        "6361141d8e2c9cfd5feab2466515437c4e277c6e78d1f141b60e60027f3f71dd"
+      ],
+      "delta": "fb2e4f52bc816e606af01292020e2c8d9d40fd753eb418947de8023ade6dda6a",
+      "trials": [
+        {
+          "points_member": [
+            "peak_field/paired_295_scaled_gradient_epoch/12/00/points.npz",
+            32889,
+            "6dc85b332bf94c907c69c33479014d065aab50a530641eda6bfccd9b24714907"
+          ],
+          "points": [
+            [
+              "3fc9b67cb8d9e2236a785b4a9806316d2e5806abb56516a57c437c27c847ac32",
+              "31cf1292ff55b49777651abe138c71858809f375e9fdcda931c9aa78d2841c9a"
+            ],
+            [
+              "3c68c758b2b223b5e128962bc11a0e4214bd850f03cad2df8e929091f8b0ed47",
+              "c2a4e2d661157c9a993ed549154dec988b8f91edf556f15d7b8713744cb9840a"
+            ]
+          ],
+          "alphas": [
+            1,
+            0.5
+          ],
+          "source": {
+            "member": [
+              "peak_field/paired_295_scaled_gradient_epoch/12/00/work.npz",
+              34748,
+              "e4973e77240d8fe7902d145057a80eb27d375d55274bc0c26aacbccc37bcb848"
+            ],
+            "done": 1896,
+            "total": 2218,
+            "remaining": 322,
+            "compensated_work_sha256": "af53c16ccec1e1ce815cb280e9bb857de1245745716e5b3d50f1b4bd71dfa20c"
+          },
+          "selection_policy": {
+            "source": [
+              "peak_field/paired_295_scaled_gradient_epoch/12/00/selection_policy.json",
+              1212,
+              "ab9d1668deb3aff6ec7deb647d98de6b3a6b3f81f1a996442cf06eafa6de89d7"
+            ],
+            "stored": {
+              "selector": {
+                "schema": "q151-H020-minimum-measured-paired-work-selector-v1",
+                "producer": [
+                  "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+                  "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+                ],
+                "implementation": [
+                  "scripts/select_H020_complete_paired_groups_by_measured_work_4f20805d.py",
+                  "f73c3912b2aea36cc286632512c29d14b36884b2b1e2cf53cef12cd78f9386dd"
+                ],
+                "initial_receipt": [
+                  "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+                  "3155f8032ecbd7d2e056ef2a961082c8578763dbb8f8f20dfc4a3572d2d9cb8f"
+                ],
+                "namespace": "peak_field/paired_295_scaled_gradient_epoch",
+                "inherited_points_sha256": "8208cdbee0bcabef78c939587cad8a74e214e6a1cd5ecfb9e507d2bbc728dd2c",
+                "choice": "minimum measured paired difference among original eligible candidates",
+                "tie_break": "lowest original candidate index",
+                "inherited_policy": "original first eligible candidate; no historical re-selection"
+              },
+              "iteration": 12,
+              "group": 0,
+              "points_member": [
+                "peak_field/paired_295_scaled_gradient_epoch/12/00/points.npz",
+                32889,
+                "6dc85b332bf94c907c69c33479014d065aab50a530641eda6bfccd9b24714907"
+              ]
+            }
+          }
+        }
+      ],
+      "choice": {
+        "source": [
+          "peak_field/paired_295_scaled_gradient_epoch/12/choice.json",
+          1582,
+          "a40449bac2cb1fb460735f62286ab00a654a40f35853234ae575766bd9462d44"
+        ],
+        "stored": {
+          "mode": "full shifted model with verified measured total secants",
+          "producer": [
+            "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+            "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+          ],
+          "epoch": "peak_field/paired_295_scaled_gradient_epoch",
+          "policy": [
+            "scripts/H020_measured_total_secants_from_accepted_and_rejected_rays_4f20805d.py",
+            "a6b485368de86233290664820b2f774c853b60745e931182185a0b57cdeb4651"
+          ],
+          "source": [
+            "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/output/original_542_reader/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+            "9c2bfe8a5879fc7a4ae1af1c7e9142aa817493b4ba50aaf524ed1799d15748e9"
+          ],
+          "inputs": [
+            "peak_field/measured_total_secant_models/012_50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d.npz",
+            37005,
+            "50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d"
+          ],
+          "base_matrix_sha256": "7dbc16c90b896757e33d836c01c60937797b5a5e3bb5e8cee09698cc7b7e7b1e",
+          "matrix_sha256": "9e59af8c2ab0d41b52602b0d372e8693e6d5cdb056f013644ad6824741deb95d",
+          "projected_sha256": "7eb7883abc427e54bff6c274c32343f60a5c8e331a86bb8c842a67ff3346bd02",
+          "delta": "fb2e4f52bc816e606af01292020e2c8d9d40fd753eb418947de8023ade6dda6a",
+          "radius": 2,
+          "shift": 0.000018751032873653216,
+          "actual_slope_Nmm": -2.628471156297585e-7,
+          "actual_direction_norm": 0.11944175668414304,
+          "numerical_fallback": null,
+          "original_direction": [
+            "scripts/contact_phase_fine_trust_4f20805d.py",
+            "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+          ],
+          "new_material_integrations": 0
+        }
+      },
+      "namespace": "peak_field/paired_295_scaled_gradient_epoch",
+      "status": "new_optimizer_epoch"
+    },
+    "search_source": {
+      "ref": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48340078746/extension-1-read-H020-free295-verified-native-restore-and-total-secants-after-551/output/H020_paired_paired_search_0000.json",
+      "bytes": 75201,
+      "sha256": "bc9339d17c928402fbe932f86cf20c81404315f0e31b9152535bff58cb7769fb",
+      "git_blob": "99e3dab022f347822da37392a2d020647c5fce18"
+    },
+    "readback_proof": {
+      "ref": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48340078746/extension-1-read-H020-free295-verified-native-restore-and-total-secants-after-551/output/H020_full_shifted_direction_readback.json",
+      "bytes": 19278,
+      "sha256": "0254148b8977810592b9e5a09b61c36727a9948275b3b33d941f29565162859c",
+      "git_blob": "1ab129272f4f511e4a94bebaa791b3f51b3efb65"
+    },
+    "stop": {
+      "source": [
+        "H020_full_shifted_direction_epoch_stop.json",
+        9995,
+        "8bd1d1da59c0c4fc10ab0999cee8b9300c4f8e827b93e1ad9f6b22f02b4a72e9"
+      ],
+      "type": "TimeoutError",
+      "error": "Retain completed new virtual work, reference border and accepted physical state",
+      "full_trace_in": "producer_stop",
+      "key": "H020_full_shifted_direction_epoch_stop.json"
+    },
+    "independent_sources": [],
+    "face_grids": {},
+    "accepted": false,
+    "original_stationarity_tolerance": 0.00002
+  },
+  "H080_neighbor_failures": [
+    {
+      "degree": 265,
+      "source": {
+        "ref": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48340078746/extension-1-H080-soft-free265-continue-one-step-and-1962-material-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 1424,
+        "sha256": "9e43f4f6be4b35bb2d6a5462890fa6fadb772d67b3c38af72ed143b1dab177f6",
+        "git_blob": "581f6fcbd1d04fbd1efbd655145cd9d9636636a4"
+      },
+      "error": "Different live physical state",
+      "where": "original physical worker search(), observed physical_total/travel_total/energy exact equality",
+      "new_accepted_fields": 0,
+      "pending_material_tiles_preserved": {
+        "done": 1962,
+        "total": 4436
+      },
+      "interpretation": "Restore/replay equality failure before a new search step; no mechanical instability inferred."
+    },
+    {
+      "degree": 275,
+      "source": {
+        "ref": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48340078746/extension-1-H080-soft-free275-continue-one-step-and-1567-material-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 1424,
+        "sha256": "9e43f4f6be4b35bb2d6a5462890fa6fadb772d67b3c38af72ed143b1dab177f6",
+        "git_blob": "581f6fcbd1d04fbd1efbd655145cd9d9636636a4"
+      },
+      "error": "Different live physical state",
+      "where": "original physical worker search(), observed physical_total/travel_total/energy exact equality",
+      "new_accepted_fields": 0,
+      "pending_material_tiles_preserved": {
+        "done": 1567,
+        "total": 4436
+      },
+      "interpretation": "Restore/replay equality failure before a new search step; no mechanical instability inferred."
+    }
+  ],
+  "scope": "Existing actual fields and saved cursors only. No new solver output, no stationarity acceptance and no adjacent-level closure inferred. Original tolerance and two-percent criteria unchanged."
+}

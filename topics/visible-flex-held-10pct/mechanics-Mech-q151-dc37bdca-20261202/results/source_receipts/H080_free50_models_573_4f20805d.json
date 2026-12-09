@@ -1,0 +1,160 @@
+{
+  "schema": "q151-H080-free50-recorded-radius-clipping-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 573,
+  "actual_document": {
+    "path": "results/runs/48342876840/extension-1-receive-H080-free50-original-570-saved-model-JSON/output/original_570_model_reader/H080_free50_actual_saved_recent_models_and_ordinary_decisions.json",
+    "bytes": 57468,
+    "sha256": "5fc21814f8f43d35adb01883a6b10a905ca0c40079dd9d4b7e8c6a3fbb9e5650",
+    "git_blob": "27f1f6625304f01b2dc39541f99dbc5ff9bb05aa",
+    "ref": "f84d0f767f842d1d216f793a3b298f0f9da6b0c4"
+  },
+  "byte_identical_delivery": {
+    "path": "results/runs/48342876840/extension-1-receive-H080-free50-original-570-saved-model-JSON/output/received_original_completed_job_JSON_members.json",
+    "bytes": 3996,
+    "sha256": "d2bffba58f789c61d411a08a94bea00138441f7fb90052084ca9a3cb6465332d",
+    "git_blob": "90b80ce63b5741f10ee78d2388c33455bbd4c94d",
+    "ref": "f84d0f767f842d1d216f793a3b298f0f9da6b0c4"
+  },
+  "original_execution": {
+    "run_id": 48340078746,
+    "job_id": 148431907596,
+    "source_commit": "589647c7ca88274ba18e40da1802b8fc4daa5cd6",
+    "attempt": 1,
+    "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T15:45:00Z",
+        "completed_at": "2026-12-09T15:45:03Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T15:45:04Z",
+        "completed_at": "2026-12-09T15:45:05Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T15:45:05Z",
+        "completed_at": "2026-12-09T15:45:05Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T15:45:05Z",
+        "completed_at": "2026-12-09T15:45:10Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0
+  },
+  "delivery_execution": {
+    "run_id": "48342876840",
+    "attempt": "1",
+    "source_commit": "d8ae2820da2dc5da4f0da101997bdd9c85967a8b",
+    "case": "receive-H080-free50-original-570-saved-model-JSON"
+  },
+  "physical_archive": {
+    "run_id": 48273504952,
+    "job_id": 148197242752,
+    "source_commit": "fe4d0e9457f9d009ee6fbd9ff80a0f1a9d046e7e",
+    "archive_id": 16294886282,
+    "archive_name": "q151-extension-48273504952-1-H080-fixed-free50-continue-47-accepted-steps-and-913-uniform-tiles",
+    "archive_bytes": 17341725,
+    "archive_sha256": "1a941471f403d4fc2edbc3d699f59184f24213b6450e8c39204dc9da59fd68bb"
+  },
+  "original_sources": [
+    [
+      "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+      "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+    ],
+    [
+      "scripts/propose_H080_fixed_free50_from_recent_positive_total_gradient_pairs_4f20805d.py",
+      "9261e062b93a0111a7056c0b0bba46b45a457f9335033b28716d0e1a4ff91da9"
+    ],
+    [
+      "parameters/contact_H080_fixed_free50_recent_positive_total_gradient_policy_4f20805d.json",
+      "47a8986aa19a3ac5f81b1e20d31914af5dfc82f7bfeb7fba54b36f2fda72c395"
+    ],
+    [
+      "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+    ],
+    [
+      "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+    ]
+  ],
+  "statistics": {
+    "directions": 19,
+    "accepted_completed_directions": 18,
+    "iteration_range": [
+      35,
+      53
+    ],
+    "accepted_iteration_range": [
+      35,
+      52
+    ],
+    "all_radius_limited": true,
+    "radius": 8.339528579536762e-7,
+    "scale_min": 0.0006386254662346832,
+    "scale_max": 0.022981633978367718,
+    "norm_over_radius_min": 0.9999999999999999,
+    "norm_over_radius_max": 1.0000000000000002,
+    "all_completed_alpha_one": true,
+    "next_radius_unchanged_for_completed": true,
+    "ordinary_drop_parent_ULPs_min": 655,
+    "ordinary_drop_parent_ULPs_max": 1086,
+    "ordinary_difference_model_ratio_min": 0.9368436496655669,
+    "ordinary_difference_model_ratio_max": 1.0243258613746555,
+    "current_iteration": 53,
+    "current_decisions": 0,
+    "current_scale": 0.004998331663545918,
+    "current_unscaled_norm": 0.00016684624272452804
+  },
+  "scope": {
+    "coordinate_norm": "Original allowed-coordinate norm, not a physical displacement in mm.",
+    "ordinary_difference": "Original trial-minus-parent potential subtraction. Parent ULP count does not bound all energy integration errors.",
+    "model_prediction": "Derived inverse-BFGS quadratic: q=-scale*(delta dot g); prediction=-alpha*slope-alpha^2*q/2. This is a finite-arithmetic model diagnostic, not a measured physical tangent or paired work.",
+    "paired_work_computed": false,
+    "new_material_integrations": 0,
+    "new_equilibria": 0,
+    "current_scientific_field_unchanged": true,
+    "original_stationarity_gate": 0.00002,
+    "adjacent_relative_gate": 0.02
+  },
+  "next_numerical_policy": {
+    "reason": "Every recorded recent TOTAL proposal was radius-limited; eighteen full accepted steps left that radius unchanged. The signed f0bf source puts TOTAL into its no-growth branch.",
+    "preserve_existing_through_iteration": 53,
+    "preserve_current_uniform_tiles": 288,
+    "preserve_current_uniform_total": 2218,
+    "from_future_iteration": 54,
+    "planned_change": "Only future TOTAL proposals use the existing aa4f conditional growth; diagonal fallback and all saved old work retain the old rule. No extra rho threshold or new seed/source is introduced.",
+    "source_and_job": "Separate actual outer producer and reader to be signed before dispatch."
+  },
+  "numerical_table": {
+    "path": "results/H080_free50_saved_model_scalars_573_4f20805d.csv",
+    "bytes": 3922,
+    "sha256": "ba2aa70ee657656e1facfdd58081aab9862eb9b586996e33845841cbd463b627",
+    "git_blob": "4f60d1b4f0d72b959ee1d14d3676d6551134f4e0",
+    "generator": {
+      "path": "scripts/export_H080_free50_recorded_model_scalars_573_4f20805d.js",
+      "bytes": 2087,
+      "sha256": "efee17e18fe198f87bfb472def164335f5851bd7da64324cb0a3bef11d6673f6",
+      "git_blob": "a969b70adcf23415d1d97f071fda6abaef4d1e53"
+    },
+    "execution_scope": "The csvFrom function was executed against the signed original JSON in the available JavaScript runtime; the exported Node filesystem CLI was not run locally."
+  }
+}

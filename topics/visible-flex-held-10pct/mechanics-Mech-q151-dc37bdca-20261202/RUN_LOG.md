@@ -59,3 +59,11 @@ R39实际公开/私有pull15:42:27.030854/15:42:31.199279 UTC，三README未变�
 另15份历史根级contact收据427351 B完整固定dd403dbb…，新位置7521 B；第三页164→179，旧164行和全部来源保持。17件净减414133 B，helper只两表常量和15个明确basename，逆改逐字等原15968 B/23dc3fde…。保留原unfinished/prefix历史标记，当前活动场actual/restore与物理参数不变。当前五文档无这15个名字的直接链接，既有恢复流程继续取完整原件。[逐件来源与接收合同](notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json)。
 
 15:52工具运行时重置后，由固定29260934…原helper包恢复，重新核已推571正文、R39实际规则及所有待交文件。未产生新的科学计算或丢弃已存工作；570其它四项继续按原提交运行。
+
+## 573 — 已存模型的实际缩放与两项续算
+
+572原JSON交付已实收：57468 B/5fc21814…，19个原TOTAL方向全部被半径8.33952858e−7截短；18个已完成方向均接受α1却保持该半径。普通势能下降655–1086个父势能ULP，下降/逆BFGS预测为.936844–1.024326；这些不是配对功或全部积分误差界。新外层保留i53及288/2218块，i≥54的TOTAL接受更新恢复原条件扩张；i54仍用旧半径，最早i55才可能用扩大半径。原proposal、退化fallback、Armijo和验收不变，真实外层与旧proposal来源分别标明。CSV由原JSON导出，V8纯函数结果逐字同；完整Node文件CLI未在本地运行。
+
+H2实际12步、r=.00020966231368585927仍未驻；i12两候选α1/.5已积1896/2218，余322，原worker继续270分钟。570两邻点在原search的保存/实时physical_total、travel_total及势能精确一致检查处停止，未接受新步；原1步与1962/1567功块保持。错误不作力学解释，下一步只读比较同点数组。[模型来源](results/source_receipts/H080_free50_models_573_4f20805d.json)；[实场/错误](results/source_receipts/H020_twelve_steps_and_H080_neighbor_restore_failures_573_4f20805d.json)。
+
+573只派两项已核续算；H6自然H0分阶段与657确切geometry原件恢复另批。无本地执行证据，实际Actions结果分别回读后再判断。

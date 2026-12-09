@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-twelve-steps-and-1896-measured-total-secant-tiles",
+  "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_continue_twelve_steps_and_1896_total_secant_tiles_4f20805d.json",
+    "--plan-sha256",
+    "3cedb99be261571df810afbdc60dd5ea3a995dbc2d5e42eeb6eae6836cca37c3",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

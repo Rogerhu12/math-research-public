@@ -53,3 +53,7 @@ H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job4
 唯一job receive-H080-free50-original-570-saved-model-JSON（49字符）直接调用scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py（9381 B/6d95206a…）。plan2252 B/a65f3fca…、job422 B/415d9d1e…只绑定原570实际job、archive和source，原模型worker21769 B/70002cee…及plan3368 B/fbbe2870…登记不变。原JSON复制到original_570_model_reader，附每件完整大小/哈希；required主件是H080_free50_actual_saved_recent_models_and_ordinary_decisions.json。两个既有恢复守卫仅再添这个精确只读CASE，反向去除逐字等8175/e9b73398…和96129/92725bad…，其它CASE不变。
 
 第三页表56674 B/0a46b5bd…、helper17054 B/8826a998…，新增15个历史根级收据的完整dd403来源；原164行及单件来源不变。历史数值、unfinished/prefix标签与已接受结论均按原件保留。完整三签、当前运行和原门限见[572记录](notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json)。
+
+## 573 已存模型与原工作续算
+
+`export_H080_free50_recorded_model_scalars_573_4f20805d.js`接受工程目录内原模型JSON路径及目标CSV路径，先核5fc21814…全文SHA；输入固定在run48342876840的original_570_model_reader，输出`results/H080_free50_saved_model_scalars_573_4f20805d.csv`（3922 B/ba2aa70e…）。只抽取原19行，无新积分。新H8真实外层`contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py`保留53接受步及未决i53，独立pure核原ed2记录和未来radius记录；H2原0aed入口续12步/1896块。完整请求和哈希见[573清单](notes/batch573_actual_models_and_retained_H020_H080_continuations_4f20805d.json)。

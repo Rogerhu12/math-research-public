@@ -1,0 +1,40 @@
+{
+  "entry": [
+    "scripts/read_H080_fixed_free50_future_conditional_radius_and_original_total_models_4f20805d.py",
+    "2737fb25b12f8452a87dd1ceae8a8ce9a3e0cf3e45b5f76c5d0f1b7b8ba9f9fe"
+  ],
+  "producer": [
+    "scripts/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py",
+    "03f8f0af7fd36f49d77f6e68618a06ac422d28983eb247077149e62a47223e7d"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.json",
+    "8e79d55f83cf9a317fbf2d829fd3b3bdae536ed4c8a17ae01241f260947d51d6"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d_job.json",
+    "14fbe8fb783a8baec7b714d8a2101a32a2c942dbd8171cb10cec848f43282fb6"
+  ],
+  "original_reader": [
+    "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+    "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d"
+  ],
+  "baseline_reader": [
+    "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+    "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+  ],
+  "baseline_reader_plan": [
+    "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": null,
+  "original_recent_reader": [
+    "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+    "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+  ]
+}

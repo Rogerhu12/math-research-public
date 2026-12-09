@@ -1,19 +1,47 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 572,
+  "batch": 573,
   "jobs": [
     {
-      "name": "receive-H080-free50-original-570-saved-model-JSON",
-      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+      "name": "H080-free50-53steps-i53-288tiles-future-radius-growth",
+      "script": "contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H080_free50_original_570_saved_model_JSON_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.json",
         "--plan-sha256",
-        "a65f3fcaa8edb6f2fbdc2eacf0ada8992ec0a998043482a39803651347c5b3bb",
+        "8e79d55f83cf9a317fbf2d829fd3b3bdae536ed4c8a17ae01241f260947d51d6",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H020-soft-free295-twelve-steps-and-1896-measured-total-secant-tiles",
+      "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_continue_twelve_steps_and_1896_total_secant_tiles_4f20805d.json",
+        "--plan-sha256",
+        "3cedb99be261571df810afbdc60dd5ea3a995dbc2d5e42eeb6eae6836cca37c3",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

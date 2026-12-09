@@ -1,0 +1,20 @@
+{
+  "name": "H080-free50-53steps-i53-288tiles-future-radius-growth",
+  "script": "contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.json",
+    "--plan-sha256",
+    "8e79d55f83cf9a317fbf2d829fd3b3bdae536ed4c8a17ae01241f260947d51d6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

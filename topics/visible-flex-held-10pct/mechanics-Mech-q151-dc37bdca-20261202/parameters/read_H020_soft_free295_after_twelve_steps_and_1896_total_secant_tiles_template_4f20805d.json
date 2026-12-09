@@ -1,0 +1,27 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_continue_twelve_steps_and_1896_total_secant_tiles_4f20805d.json",
+    "3cedb99be261571df810afbdc60dd5ea3a995dbc2d5e42eeb6eae6836cca37c3"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_continue_twelve_steps_and_1896_total_secant_tiles_4f20805d_job.json",
+    "34c99f59e3ea0702dd502df7d2733a73137361a4599a3c61af2bb4a8c54fa097"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "original_manifest": null
+}
