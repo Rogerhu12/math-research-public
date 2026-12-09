@@ -1,0 +1,27 @@
+name: Price all finite cyclic phases on the genuinely longer cap
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-all-cyclic-long-cap-phases-and-the-genuine-falling-ramp.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_compensated_phase_motion_for_a_cyclic_long_cap.py
+            /topics/visible-flex-new-mechanism/computations/20261209-all-cyclic-long-cap-phases-and-the-genuine-falling-ramp.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_compensated_phase_motion_for_a_cyclic_long_cap.py topics/visible-flex-new-mechanism/computations/20261209-all-cyclic-long-cap-phases-and-the-genuine-falling-ramp.json report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-cyclic-phase-bound
+          path: report/
