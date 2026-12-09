@@ -1,4 +1,4 @@
-name: High harmonic meridian full 110 step continuation
+name: Strict triple resonance, curvature, diameter and global tube on a smooth sphere
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -23,7 +23,7 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["e519aaaf847ee3099ad68b170481c28d5b737b99","e33a8ab7128e6d15276e420cd5ba0a213e641d32"]:
+          for p in ["e519aaaf847ee3099ad68b170481c28d5b737b99","9cadf2161db8b4f1dde7ae0e2f54c1b84a6c08b4","904702b896c3ccb0c02b8826e30db3e54787c96e"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
@@ -31,4 +31,10 @@ jobs:
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          node --max-old-space-size=6750 r1475_original_20_degree_110_steps.js
+          node --max-old-space-size=6750 r1475_certify_rotation_sphere_three_modes.js
+      - name: Keep this execution's mathematical parameter cube and complete terminal enclosures
+        uses: actions/upload-artifact@v4
+        with:
+          name: checked-three-mode-meridian-domain
+          path: ${{ runner.temp }}/three-mode-certified-domain.json
+          if-no-files-found: error
