@@ -1,0 +1,202 @@
+# Complete real signed ray prefixes at the R607 lock
+
+For either characteristic direction of the true R607 field, let
+\(p_\sigma(s,\xi)=\int_0^s U(v,\xi+\sigma v)\,dv\), with the complete
+cosecant-subtracted potential, both true labels and all narrow sleeves.
+The first directed consumer of the saved physical covers proves
+\[
+ \sup_{\sigma,s,\xi}|p_\sigma(s,\xi)|<708.716147.
+\]
+On the physical southern and northern half-intervals the corresponding
+inward primitives are bounded by \(200.568250\) and \(669.797809\).
+The complete integral along either ray is separately \(<38.918339\).
+These are bounds on the actual potential, including its pure third
+time derivative. They do not identify material time with optical time
+inside a supremum, and do not by themselves price the complete return.
+
+## The exact primitive before absolute values
+
+Use the notation of the
+[directional identity](2026-12-07-e68bc6c3-R515-directional-optical-phase-primitive.md).
+Put \(q=-k,\ z=\sqrt q,\ r_\sigma=H_{\sigma,\theta}/Q\), and
+\(P=\log(\sqrt h)\). Let \(\mathcal T_e=\mathcal A_e/Q\) be the normalized
+inward material primitive, and set
+\[
+ P_q=-q_t/(48q^{3/2}),\qquad W_e=\mathcal T_e-P_q .
+\]
+The inward orientation is \(\epsilon=1\) in the south and \(-1\) in the
+north. With the appropriate inward ray sign, the primitive is the sum
+\[
+ {5\over36s_e}-{5q_t\over24r_\sigma q^{3/2}}
+ -{2W_e+\epsilon g/(2z)-\sigma P_\theta/Q\over r_\sigma}
+ +{5\over36}\left[{\pi\over S}\cot{\pi s_e\over S}-{1\over s_e}\right]
+ -\sigma C_e .
+\]
+It follows directly by integrating
+\(-L_\sigma L_{-\sigma}P\), retaining the full physical residual in
+\(g\), and using the same finite material parts as the complete body.
+In particular the first two displayed terms must be combined before
+taking magnitudes.
+
+Let \(A(t)=\int_0^t z\), \(T(t)=\int_0^t A q_{tt}\), and
+\(x=3T/(2q^{3/2})=3Aq_t/(2q^{3/2})-1\).
+The first two terms equal
+\[
+ {5\over36s_e}\left[1-{s_e\over A r_\sigma}(1+x)\right].
+\]
+The program intersects the two formulas for \(x\). It computes the same
+positive action and bare-foot integrals as the
+[signed physical mass](r508_physical_material_integral/r607_signed_action_mass.py).
+Writing \(k=\exp L\), \(Z=\int z k\), the curvature-label secant gives
+\(s_e=Z a/\bar q\) and \(r_\sigma=k f'_\sigma/\bar q\).
+If \(m\le f'\le M\), \(|f''|\le B\), and the half-distance of the two
+curvature arguments is \(u=3Z/\bar q\), then
+\[
+ {a\over f'_\sigma}\in
+ [1/(1+\delta/m),1+\delta/m]\cap[m/M,M/m],
+ \qquad \delta=\min(M-m,Bu).
+\]
+Every interval here covers both feet and every angle; all the original
+closed material cells remain present.
+
+For \(0<s_e<S\), the magnitude of the displayed regular cotangent
+difference is increasing with \(s_e\). It is evaluated at the upper
+endpoint using 32 sine/cosine Taylor terms, a \(10^{-50}\) remainder
+on each, and outward decimal arithmetic. The interval for \(\pi\) and
+the exact locked length
+\(S=\pi(1114-3\sqrt3)/(3\cdot1693)\) are retained.
+
+## The actual material body and the radial comparison
+
+The [complete renormalized comparison](2026-12-08-e68bc6c3-R607-complete-renormalized-body-transfer.md)
+bounds
+\(\mathcal T_e-(\widehat{\mathcal T}_e+P_{q_\eta}-P_{q_0})\)
+throughout each half, by .002791674015 and .062551340796.
+Thus
+\[
+ W_e=(\widehat{\mathcal T}_e-P_{q_0})
+       +(P_{q_\eta}-P_q)+\text{the certified error}.
+\]
+Here \(q_\eta\) excludes the compact \(\xi\) pulse.
+
+For the old primitive, write \(q_0=t\mu\), \(\mu_0=\mu(0)\) and
+\(R_\mu=(\mu-\mu_0)/t\). Its exact regular difference is
+\[
+ \widehat{\mathcal T}_e-P_{q_0}
+ =\widehat B_e+(f_{1,e}+h_c)/\sqrt t,\quad
+ h_c={1\over48}\left[
+ {-R_\mu\over\sqrt\mu\sqrt{\mu_0}(\sqrt\mu+\sqrt{\mu_0})}
+ +{\mu_t\over\mu^{3/2}}\right].
+\]
+Use the complete old bounds
+\(|\widehat B_e|\le(1.616,5.151)\) and
+\(|f_{1,e}|\le(.120,1.246)\).
+The old root core contains \(\mu^{(j)}/j!\); hence
+\(q_{tt}=2\mu_t+t\mu_{tt}\) there.
+The cumulative maximum of this core and all encountered saved ordinary
+\(q_{tt}\) cells bounds both \(|\mu_t|\) and \(|R_\mu|\) by one half of that
+maximum. Intersect those bounds with the actual \(q_0/t\) and \(q_{0,t}\)
+intervals. Every old clock cell meeting the queried closed row, padded
+by \(2\cdot10^{-14}\), is included.
+
+The remaining pulse comparison is paid on its full parameter segment:
+\[
+ |P_{q_\eta}-P_q|
+ \le {1.699863\,10^{-7}\over48}
+ \left({|\mathrm{pulse}'|\over q^{3/2}}
+       +{3|q_t|\,|\mathrm{pulse}|\over2q^{5/2}}\right).
+\]
+The pulse hull covers all intersected probability cells and the zero
+outside its support, using the corrected complete-body routine.
+No new body solution is produced.
+
+The real field estimates give
+\[
+ |g|\le1.004+2(1.517\cdot1.726)
+ \left({q\over .898^2(.385)}+{|F|\over(.385)(.628)}\right),
+\]
+and
+\[
+ |P_\theta/Q|\le
+ { (1.517\cdot1.726)(1.17)/.385+.517\cdot1.726
+       \over .898\sqrt{.628}}.
+\]
+The consumer obtains the actual residual upper bound
+\(|F|<.000737170597\) from the saved 12877-row complete Gauss tape,
+the old scalar allowance and the old curvature maximum on the full
+20726-row cover. It does not replace that tape by an unrelated clock.
+The true endpoint derivatives obey
+\(|C_S|<15.547262,\ |C_N|<8.161577\).
+
+## The root collars and absolute fallback
+
+The genuine all-time single-foot bounds from the
+[finite-mask comparison](2026-12-09-e68bc6c3-R617-signed-first-insertion-on-the-finite-mask.md)
+give \(.7369<r_\pm<1.2169\).
+Since \(\ell=2zr_+r_-/(r_++r_-)\),
+\[
+ {ds/d\tau\over\ell}
+ \le {1+(1.2169/.7369)\over2}
+ <1.325688696<1.34164624.
+\]
+Use the last conservative factor uniformly.
+
+On each .0008 collar the
+[actual two power majorants](2026-12-08-e68bc6c3-R617-real-potential-mass.md)
+integrate to \(7.129497+21.209019\) in the south and
+\(23.448799+.728640\) in the north. The present version additionally
+pays the whole pure-third mass 49.906141 and the restored-acceleration
+mass .000012005 on each collar. This deliberately gives the valid
+collar bounds 104.976666 and 99.393973. No assertion that these large
+pure-third masses are concentrated on the collars is needed.
+
+After the collar, accumulate the signed retained potential interval's
+absolute mass on every original row. At each row intersect the analytic
+primitive bound with the collar bound plus that accumulated ray mass.
+Overlapping rows at the .0008 seam are counted positively. This also
+supplies a completely independent absolute fallback within the same
+saved input cover. The strongest bounds in this first version occur
+near inward distance .0009 on each side.
+
+Finally the
+[true complete one-leg gauge](2026-12-09-e68bc6c3-R617-complete-true-directional-gauge.md)
+has \(q_{\rm leg}=-\tfrac12\int_0^S U\),
+\(\bar q_{\rm leg}=3\pi b\), \(b<.70523388664\) and
+\(\|q_{\rm leg}-3\pi b\|<3(4.270832155224)\).
+Thus the whole ray costs \(<38.918339\).
+On the northern physical half, subtract its inward tail from that
+whole integral. This gives the claimed complete southern prefix bound.
+The same formulas cover the opposite ray by the established reflection
+relation.
+
+## Reproducible receipt and scope
+
+The first source is fixed at
+[4c56ef86](https://github.com/Rogerhu12/math-research-public/blob/4c56ef86a3cdb1c6e01175d17e6a41b1ff8486e9/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_ray_prefix.py),
+SHA256 20f08f04a0a3eb1bf23dec2b08ba51a6a5d873b8d649260e56634422168bc082.
+Workflow ee13593aca52a7414c0d6f8c864ec189083d95c2 completed
+[run 48202502790](https://github.com/Rogerhu12/math-research-public/actions/runs/48202502790),
+job147958118656. The actual pull at 01:10:32.275365136Z read that
+same commit and the unchanged root/topic rule blobs.
+
+The result is artifact16236937144, ZIP SHA256
+758b3851ac73d538543c9d2014fa1bce9c6fd75f5c0a272b4e1d42f1a40aa4ef.
+The result JSON SHA256 is
+c2d5b59393e04fc32dcb952fe1f59b16346ffb85516cfd17a3618bbfe21419dc;
+all per-row prefixes are retained, SHA256
+f361ee8e227667041dc913958e297d9797b62b1ea8000df36f6e67ed1cb34e84.
+
+All sixteen old potential tapes and their clock, the old body/common
+faces, the new saved third slots, and the complete Gauss tape were copied
+unchanged into artifact16237197415, ZIP SHA256
+c12b247ee93e6e59ed758408bba9dc12d53283a681308a06e0da8a8457b719e5.
+Their complete file manifest has SHA256
+7fbebe5766db9a0c553bce589cff9c203f80cddb176807c197b8c251ff7f98fd.
+No characteristic, wave, old body trial or metric producer was repeated.
+
+The saved mass-times-prefix sums use material time. They are not
+\(\int ds\,\sup_x|U(s,x)|\,\operatorname{osc}p(s,x)\).
+Any ordered-return application must keep a valid ray-kernel Schur
+argument or explicitly prove the required common-time conversion.
+The two polar forms, low intermediate visits, all three matching
+projections, phase and continuous radial domain remain separate.
