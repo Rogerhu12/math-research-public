@@ -1,0 +1,133 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48259074655,
+    "job_id": 148148113835,
+    "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+    "attempt": 1,
+    "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T08:21:22Z",
+        "completed_at": "2026-12-09T08:21:25Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T08:21:25Z",
+        "completed_at": "2026-12-09T08:21:26Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T08:21:26Z",
+        "completed_at": "2026-12-09T08:21:26Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T08:21:26Z",
+        "completed_at": "2026-12-09T08:21:30Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48259074655,
+    "job_id": 148148113835,
+    "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+    "archive_id": 16262406852,
+    "archive_name": "q151-extension-48259074655-1-read-H020-free295-live-decision-gradient-after-the-526-continuation",
+    "archive_bytes": 36480,
+    "archive_sha256": "fd05f2a0823637231ed89ca7969fa6152c3f95b23dd086420bfc1741f6f2ff66"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "2eabcb539fdf2ecced73210e0e234046c79e945548d7bafb9407d4b0117ab94c"
+    ],
+    "plan": [
+      "parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+      "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612"
+    ],
+    "job": {
+      "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
+      "script": "read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+        "--plan-sha256",
+        "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json",
+    "2e756c241a1006c055bc97a8c4b5f26a0cea6e0ee2f4582327e4bbd156c69ea1"
+  ],
+  "delivery_execution": {
+    "run_id": "48265462409",
+    "attempt": "1",
+    "source_commit": "899fed236a60eb5efdd9bc1bab9e779d16c5d983",
+    "case": "receive-H020-free295-original-542-successful-reader-JSON"
+  },
+  "members": [
+    {
+      "member": "H020_full_shifted_direction_readback.json",
+      "bytes": 19261,
+      "sha256": "fe6c3307392bbb2532c169ed9cf9ab653146cddd2f771c6cad694660e1f1775e",
+      "published": "original_542_reader/H020_full_shifted_direction_readback.json"
+    },
+    {
+      "member": "H020_paired_paired_search_0000.json",
+      "bytes": 60743,
+      "sha256": "7cdcd63a1d371e9a8bb095d78ad4940860aac2acb4bca20554df363cbdb6067e",
+      "published": "original_542_reader/H020_paired_paired_search_0000.json"
+    },
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1810,
+      "sha256": "ffb15c15babab9f27fcc3f8dd49189cf525dc1383a96922c6bcc915a7f3bd278",
+      "published": "original_542_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "bytes": 65855,
+      "sha256": "9c2bfe8a5879fc7a4ae1af1c7e9142aa817493b4ba50aaf524ed1799d15748e9",
+      "published": "original_542_reader/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json"
+    },
+    {
+      "member": "registered_blob_prefetch.json",
+      "bytes": 25321,
+      "sha256": "7a9b4da618d790ae4f749137f69b84d5c2521835aa7f71a565869b2c9d9d47f0",
+      "published": "original_542_reader/registered_blob_prefetch.json"
+    },
+    {
+      "member": "registered_blob_prefetch_summary.json",
+      "bytes": 799,
+      "sha256": "37b0d04da3fee3f3c0f6b73298428fb8392dc5ac7cc04cb7874eabea7f43746e",
+      "published": "original_542_reader/registered_blob_prefetch_summary.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
