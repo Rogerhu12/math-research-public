@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-width-six-three-isogeny-test-and-even-original-poles**（已证明）：[完整证明](results/R2119-the-width-six-three-isogeny-test-and-even-original-poles.md)。真实width6指定靶A_(s/J)^(δ)，δ=d₂dK允许任正负奇基本判别式：p2/5mod9取s=2p²/2p，p8取p或p²；令m=cf⁺(s/(4J))，m素支撑皆1mod3且惰δ、(m,6)=1、两镜像域的虚域h不被3除，则Sel₃≤1，明确m1/4/7及δ符号、三符号W+行给零Selmer/rank0。每q|m由原C3共轭号必是真pole，无需预设K(q)；δ/K未歧再迫阶偶，−v_qJ=p t_q且t_q≡2v_qm(6)，故m^(2p)|denJ。rank0得logden≤L/2、m≤[p(p+1)/(p−1)]^((p−1)/8)，m>1时同曲线全N/p<(p−1)/8。p处取消强v_pJ≡j>0与δ_p裂，¼-height排整/非整二层且p唯一最大。负号行若logden>L/2则真rank1与Sha₃=0；局部相容示例只付指定有限处，不造global例，任大首层仍未界。
+
 **R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target.md)。同一实际p若有指定Mordell靶rank0又达到p²，则J必整；¼-height与正接触质量给U≪p^(1/(2√2))、K外奇接触V≪p^(1/(3√2))及D₂≪|discK|V。平凡k₂排；一般k₂≠K有|discK|≫εp^(24/5−14/(15√2)−ε)。进一步直接接已登记R2090：k₂≠Q,Qi且K不包含于k₂(i)时，指数升为8−1/(3√2)−ε，常数仍无效。k₂=K直接接旧R2095、整J令其V_e=1，得有效|discK|≫p^(4−1/(2√2))/log⁵p，保首脱m=2/3/4。故每个固定K的全部own reduction与整/非整J在rank0前件下充分大p无第二层；变化K、孤立第一层及双正秩仍未界。
 
 **R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target.md)。任一实际指定Mordell靶rank0，完整原height统一 h(J)≤L(p)/2+Cp²=(1/4+o(1))p²log p（含整J，C有效绝对）。固定D_(3,∞) Brandt系数空间的短闭步迹、stabilizer权与6正则树球多项式给a5=0系统O(p/log p)；T5先消其余系统，整Hecke对应范数exp(Cp)，归一周期≥exp(−Cp)。全部真实输入平移的Schur–Plancherel给实处首系数平方，和各有限pole的同一Norm精确抵消，无重复算范数。接旧sharp cubic/Gaussian full-layer lower bound，整J的非三倍v_pJ或δ3/9排足够大p的二层；任另一异常r与p若一者有非三倍正接触则不许r≥p，p有接触时r≤(1/√2+o)p、两者皆有时≤(1/(2√2)+o)p。新3同源变量m消费者必有own cubic接触，故其整/非整二层均排且p为唯一最大；第一层孤立p仍未绝对界。

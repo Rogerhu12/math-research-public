@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：width_six_selmer
+
+**R2119-the-width-six-three-isogeny-test-and-even-original-poles**（已证明）：[完整证明](results/R2119-the-width-six-three-isogeny-test-and-even-original-poles.md)。真实width6指定靶A_(s/J)^(δ)，δ=d₂dK允许任正负奇基本判别式：p2/5mod9取s=2p²/2p，p8取p或p²；令m=cf⁺(s/(4J))，m素支撑皆1mod3且惰δ、(m,6)=1、两镜像域的虚域h不被3除，则Sel₃≤1，明确m1/4/7及δ符号、三符号W+行给零Selmer/rank0。每q|m由原C3共轭号必是真pole，无需预设K(q)；δ/K未歧再迫阶偶，−v_qJ=p t_q且t_q≡2v_qm(6)，故m^(2p)|denJ。rank0得logden≤L/2、m≤[p(p+1)/(p−1)]^((p−1)/8)，m>1时同曲线全N/p<(p−1)/8。p处取消强v_pJ≡j>0与δ_p裂，¼-height排整/非整二层且p唯一最大。负号行若logden>L/2则真rank1与Sha₃=0；局部相容示例只付指定有限处，不造global例，任大首层仍未界。
+
+主代理全文核15551字826c01源，亲读R2102原dyadic表、Cohen–Pazuki Def1.3、Watkins§1.1实际根号/导子及DD 3∞-parity；正δ的Scholz取实δ、负δ取实−3δ均方向正确。重算δ=d₂dK宽六角色、m=cf(s/(4J))反向立方类、q正接触时d₂裂/K惰的反交换、真pole偶阶与2p/2N精确系数。补负号行仅在原分母过阈才得正MW rank与Sha₃=0。对δ=−7,−47,17,73的class数由完整reduced forms核，2/3/p/δ/K/m所有模型同一cubeclass且局部squareclass吻合；weakapprox不升级为全局d₂相等或异常表示存在。新增真实原width6而非把原width3改名，m1重叠明确不重计。 上次ref写入被拒后，run48167530304/job148115975417已实际pull --rebase，3 README无变，按新head重新成提交并续推。
+
+本次实际同步：run48167530304/job148115975417 actual git pull --rebase：公2026-12-09T07:08:42Z已读591cb9b904e5c5164cab2abc72f85fb10471ac52，私2026-12-09T07:15:13Z已读a6621ff3359d00d7179407229a0fcaed586ee720；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
