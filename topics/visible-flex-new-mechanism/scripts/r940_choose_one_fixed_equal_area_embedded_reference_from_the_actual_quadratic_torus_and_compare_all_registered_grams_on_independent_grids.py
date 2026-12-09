@@ -68,7 +68,17 @@ def costs(G,H):
 
 def main():
     ctx.prec=160;o=Path('world');o.mkdir(exist_ok=True);K,ts,g,oldtimes=load_world()
-    seed=np.unique(np.r_[np.arange(0,len(ts),6),0,24,140,150,len(ts)-1])
+    import zipfile,io,hashlib
+    with zipfile.ZipFile(Path('..')/'saved.zip') as ar:
+        files={Path(name).name:name for name in ar.namelist()}
+        receipt=json.loads(ar.read(files['directed_harmonic_periods_on_the_selected_successive_ellipsoidal_and_quadratic_world.json']))
+        for j,sha in receipt['physical_hashes'].items():
+            if hashlib.sha256(K[int(j)].astype('<i8').tobytes()).hexdigest()!=sha:raise ArithmeticError('reference world identity')
+        geometry=np.load(io.BytesIO(ar.read(files['slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz'])))
+    counts=geometry['counts'];closed={int(v[0]) for v in counts if int(v[5])==0 and int(v[-1])==0}
+    candidates0=np.unique(np.r_[np.arange(0,len(ts),6),0,24,140,150,len(ts)-1])
+    seed=np.asarray([j for j in candidates0 if int(j) in closed or int(j)-1 in closed],dtype=int)
+    if not len(seed):raise ArithmeticError('no certified embedded reference sections')
     q=points((23,27),.371);A=Basis(points((67,75),.417),*SH,1)
     times=np.unique(np.r_[ts[seed],np.linspace(0,1,68)])
     G=bank(K,ts,g,q,A,times);used=[]
@@ -97,7 +107,7 @@ def main():
     M=np.array(best['P'],np.int64);H,area=target(T,Z,M/PDEN)
     ref=old_reference(g,q2);previous=costs(GG,ref);uncorrected=costs(GG,T@T.swapaxes(-1,-2));new=costs(GG,H)
     info=dict(actual_section=i,time=ts[i],physical_tensor_ticks=M.tolist(),tensor_denominator=PDEN,
-              samples=q2.shape[0],times=len(held),material_layers=g['selected_layers'],
+              samples=q2.shape[0],times=len(held),material_layers=g['selected_layers'],certified_closed_adjacent_slabs=[j for j in (i-1,i) if j in closed],
               area_factor=area,screened=used,candidates=candidates,
               original_frozen_target=float(previous.max()),identity_at_new_section=float(uncorrected.max()),
               current_new_frozen_target=float(new.max()),physical_endpoints=g['proof'])
