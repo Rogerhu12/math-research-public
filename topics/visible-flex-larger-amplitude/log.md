@@ -530,3 +530,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1522 exactfullE3polecosts/actualsame-labelshortpaths;globalGAPSrewritten;README read2422ee013b044263840c2ee98c883de1060f111b;full task OPEN.
 - Updated .github/workflows/larger-6b811939-publish-note.yml toverifyandremove73exactarchivedconfigduplicates;7canonicalfiles/fullmanifest/restorerretained,all80namesrestoredinscratch,zero science;Nelderproducer-gapdataunchanged.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1523 proves reach/D0<.099 for the four actual inward cuffs; corrects lower-witness selector scope; retains16 literal source packages and completed original cap receipts. README read7b9294c39ec3e5d44114e9cda077fc2c859da259; full goal OPEN.
+- Retargeted .github/workflows/larger-6b811939-publish-note.yml to publish this proof/source batch, preserving the actual pull/rebase/rule checks; original numerical returns remain only in Actions.

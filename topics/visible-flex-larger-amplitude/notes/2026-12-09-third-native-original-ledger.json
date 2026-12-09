@@ -157,6 +157,17 @@
         "original_file": "original-three-moment-speed.json",
         "original_sha256": "67ed8d16e980c16b7639dd7c6d7383e1007f696e0a9ad586bb524c339ac83879"
       }
+    },
+    "R1522": {
+      "main": "8e87f794a691ae50bd66b7db7ebb5bdf980022c1",
+      "run": 48417085965,
+      "job": 148708034515,
+      "read_head": "2422ee013b044263840c2ee98c883de1060f111b",
+      "read_utc": "2026-12-09T22:10:12Z",
+      "three_diffs_empty": true,
+      "topic_bytes": 199615322,
+      "restored_config_names": 80,
+      "scientific_executions": 0
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -307,12 +318,59 @@
       ],
       "rules_unchanged": true,
       "all_returns": "4b7a9b0f9ae9abfd3b04ca5c0daf11a55e78b00d",
-      "scope": "All24192terminated:19581hardfails,4182actualsame-labelshortcuts,429samplephaseballconflicts,zeroadvance. Finitegridonly,nocontinuousclassimpossibility."
+      "scope": "All 24192 terminated, with the original finite selector counts retained. The aggregate hard test mixes true curvature/placement exclusions with failure of a selected LOWER material witness; this count is not a mathematical infeasibility theorem for every rejected word. No candidate advanced."
     },
     "column1800": {
       "original_source_and_receipts": "81030efd1be269ab1f32b37f6414b29c2b428689",
       "bytes": 11153,
       "scope": "All1800+12complete;changednear-pathgeometrybutCD>=77.60/G>=.99999/mark~.12. Shortest-pathnumericnonexclusionnotsuccess."
+    },
+    "inward_cuffs32768": {
+      "source": "cf0e4564038d8aca7f9e19e842645450b558be25",
+      "bytes": 4738,
+      "run": 48416792434,
+      "job": 148706982968,
+      "read_utc": "2026-12-09T22:07:56.160631244Z",
+      "read_head": "1a81f913647fa823708ded35dec53c8cfa44a02e",
+      "three_diffs_empty": true,
+      "original_return_blob": "2ce96cd26c852d184e2f05b1d79fdb8203fa6f6c",
+      "original_return_bytes": 2812,
+      "original_return_sha256": "749f112a787067f8a0be172ebe370c70d8b5b95ee4b745458fd190770dfdbfee",
+      "archive_run": "48422393192",
+      "counts": {
+        "total": 32768,
+        "mixed_hardware": 29125,
+        "sampled_ball": 3639,
+        "selected": 4
+      },
+      "proof": "R1523",
+      "scope": "All four selected reflected inward-cuff inputs are rigorously excluded independently by true tangent-ball diameter plus focal bound. Other finite rejects retain their separate diagnostic scope. Never infer true material inadequacy from D>5L for a lower witness L.",
+      "prepared_not_started_shoulder": "d20b982f456b6bb77cc561102bb81e53eccc702e"
+    },
+    "fixed_asymmetric_receiver": {
+      "source": "2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f",
+      "bytes": 7133,
+      "run": 48418622397,
+      "job": 148713453951,
+      "read_utc": "2026-12-09T22:17:47.409047601Z",
+      "read_head": "cdf613c921780beacfa06392ea8d94fd3c8f402a",
+      "three_diffs_empty": true,
+      "return_blob": "4c13b453b66f68643e003c12aa76e7376ec7bee6",
+      "return_bytes": 1337,
+      "scope": "Original 32768 budget completed. One coarse survivor failed independent receiver curvature; zero passed to a full shoulder. New support-function body is a different physical input.",
+      "new_proof": "fcb9376dc2ebca441a9cc1bbaa35d7e43f414b66",
+      "new_source": "3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193",
+      "new_budget": "All16384 complete;55coarse/20independent hard candidates, no full shoulder yet.",
+      "new_completion": {
+        "run": 48419710033,
+        "job": 148717318725,
+        "read_utc": "2026-12-09T22:23:48.697637323Z",
+        "read_head": "0adda4ae6be3504b13542f64246d957ace7ee2ad",
+        "three_diffs_empty": true,
+        "return_blob": "8ebb74a546e597e7e014fbe2e398eaf94435dbb4",
+        "return_bytes": 13057,
+        "scope": "Finite hard geometry and lower material witnesses only; full shoulder/common-g/tube unpaid."
+      }
     }
   },
   "osc": {
@@ -469,6 +527,27 @@
         148701943445
       ],
       "scope": "All16/20stepsand160x101independentgridscomplete;worldG .110..300,U.018..047,L~1.074,initialradius~1.44,someCD>10. Notclosedcommon-gcompletion."
+    },
+    "complete_original_budget_notes": {
+      "first": "notes/2026-12-09-positive-pole-original-budgets.md",
+      "second": "notes/2026-12-09-four-ruled-belt-original-continuations.md",
+      "third": "notes/2026-12-09-shared-torsion-two-ended-original-returns.md",
+      "source_manifest": "scripts/r1523/source-manifest.json",
+      "scope": "All original attempts and independent audits retained. Different physical inputs, source byte-length failures and positive-K interpolation failures remain separate. No raw arrays in Git."
+    },
+    "S4_new_core": {
+      "source": "39395b3c9a04144d800de79cb8d61456b7727fe6",
+      "bytes": 5153,
+      "run": 48417333958,
+      "job": 148708923148,
+      "directed_source": "3cfc8486532e14e269a2ab4260d34d2a52c8ef6a",
+      "directed_bytes": 9551,
+      "directed_run": 48418946479,
+      "directed_job": 148714624311,
+      "read_utc": "2026-12-09T22:19:34.412550369Z",
+      "read_head": "0b9645544d82ae6f936b701650a59710c0c5f857",
+      "three_diffs_empty": true,
+      "scope": "New common torsion, not an old waist relabel. 112bit directed closure branch and actual four-label E3 quotient>.56; full closed common metric and tube remain unpaid. Directed continuous D/C work pending. Additional north-lapse 48+4 budget failed; next changes real cuts."
     }
   },
   "glo": {
@@ -543,12 +622,14 @@
       "driver_current_sha256": "7b7a8618b44ce21de07c671164abe0ec22725c57ffd995b947a48d6da2e054cb",
       "manifest_expected_driver_sha256": "f7d0b0bff82c1bbf1314216a19947d5a5e24ef5929b980dc822c46f123551331",
       "scope": "DoNOTdelete;sourcegapalreadyregisteredRET93,notrelabelledcoldsourceasoriginal."
-    }
+    },
+    "S4_scope": "J exchanges the two actual band boundaries including both spatial jets. Copying one north disk suffices for south boundary data, but full S4 requires north half-turn compatibility. Finite initial normal-ball span gives ~1.5126 for inward orientation, ~2.3738 for the opposite; no continuous whole-body tube inferred."
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
     "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun.",
-    "local_runtime": "Offline/reconnectingmessagesaround21:54..22:00;nativeGitpublicationandscientificjobscontinued. No stop or reassignment of old tails."
+    "local_runtime": "Offline/reconnectingmessagesaround21:54..22:00;nativeGitpublicationandscientificjobscontinued. No stop or reassignment of old tails. Another exec-server unavailable/reconnecting/offline episode around22:16..22:20; native Actions continued.",
+    "github_primary_limit": "2026-12-09T22:27:28UTC: two small create_blob calls received primary403. Prepared text retained; no original budget restarted; backed off while native jobs and mathematics continued."
   },
   "administrative_second_extension": {
     "prepared_blob": "cb99f6b7830fc960fc01d7154559b63972894c79",

@@ -173,3 +173,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1522 — exact full-E3 pole witnesses and their same-label path prices
 
 [Complete proof](results/R1522-full-E3-pole-witnesses-and-intrinsic-short-path-costs.md). Fixed equator withantipodalpoleshasexactmarkedcost2Rd/sqrt((R+H)²+d²);same-offsetupper/lowerpolesinsteadcostd. Alltranslations/reflectionsareincluded. Actualinitialmonotoneplanepathtothesamefixedcuffforcesh>=2rd/(r−d) forexactg. Thesechosenwitnessesarethen<=.1692D0orD0/6;ifwitnessalonepays20%,operatorerror>=.0673or5/69. Differentcorrespondences/nonmonotonepaths/otherfullbodymarksareoutside scope. No scientificbudgetrun;fulltaskOPEN.
+
+## R1523 — actual inward cuffs violate the whole-body reach ratio
+
+[Complete proof](results/R1523-inward-cuffs-global-tangent-ball-exclusion.md), a quantitative application of R1454. In the specified reflected embedded pose, opposite cuff interior balls imply $D_0\ge2\sqrt{r_c^2+(z_R+\tau)^2}+2\tau$. The actual side gives $\tau\le21b/20$ and $z_R\ge21b/20$; all four literal inputs have $r_c/b>15/4$, forcing $\tau/D_0<.099$. This excludes every unknown shoulder on those inputs. It does not exclude the entire finite search: failing a chosen lower material witness is not an upper bound on true displacement. Sixteen literal source packages and all original cap-budget receipts are retained; raw output remains in Actions. Full task OPEN.
