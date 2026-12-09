@@ -1,0 +1,13 @@
+# The corrected Gamma20 rim requires polar distance exceeding 5.37863
+
+Consider any cap with this fixed corrected full material boundary and its inward tangent, admitting a rotational intrinsic metric with one regular polar point. Assign to a boundary point its angle obtained from true normalized rim arclength. Each radial geodesic has the same length $L$, the same terminal point $p$, and terminal unit tangent $-U(\cos\omega_i,\sin\omega_i)$ for one common isometric linear map $U:\mathbb R^2\to\mathbb R^3$. Assume absolute principal curvature at most $1/1.01$. This is an exact rotational metric condition.
+
+For a unit support direction $w$, each geodesic has unit speed, and its tangent on an endpoint window of duration $b$ stays within angle $s/1.01$ of that endpoint's tangent $T$. Consequently its loss in the $w$ projection on the window is at least
+$$
+ D_b(w\cdot T)=\int_0^b[1-\cos(\max(0,\arccos(w\cdot T)-s/1.01))]ds .
+$$
+Use two disjoint endpoint windows and the obvious bound by length on the middle piece. Supporting tangents to the decreasing convex function $D_b$ give linear rows in $p$ and the two columns of $U$. In a positive weighted sum, the worst common frame costs the nuclear norm of the $3\times2$ combined load; its exact value is $\sqrt{|m_1|^2+|m_2|^2+2|m_1\times m_2|}$. A residual pole coefficient has the conservative bound $|p|\le L+|P_0|$. All input angular phases arise from the same true arclength and frame rather than separately optimized terminal directions.
+
+The real rim's perimeter is in $[22.3914193301,22.3914533486]$ with the directed quadrature. The opposite pair alone gives $L\ge4.76106$. Two positive rows selected among 96 material points and 410 directions strengthen the directed bound to $L\ge5.378633852514032$. This estimate applies to every pole and frame of this fixed rim cap. The continuum near-metric question additionally requires quantitative control of the geodesics. Run `48431373376`, job `148758570952`, artifact `16346153709`, ZIP SHA `5069aed227b7a2cedcba92399f5d9c070046adb53f60999dd53bb0f6b61c561b`, source commit `2df1cb897015a718d950db73d33a3faedbb85dc6`.
+
+The separate nine-proposal actual Gamma20 run `48396273519` accepted two of nine physical changes in 11965.61 seconds. Held log-spectral peaks were $.143180,.145681,.143351$; the sampled ball ratio was at most $.996243$ and the sampled diameter $10.097305$. An independent focal search found $1.000638499$ at $(.865024976,2.996352632)$ although the sampled focal maximum was $.999998745$. The finite returned world is the unique parent of the next physical/chart, rim-normal and clamped-stream experiments. Job `148633409457`, artifact `16346164310`, ZIP SHA `7fe40010686803a75ed00fef348c96044693cb4929f2997d1a4308ccda6028e3`.
