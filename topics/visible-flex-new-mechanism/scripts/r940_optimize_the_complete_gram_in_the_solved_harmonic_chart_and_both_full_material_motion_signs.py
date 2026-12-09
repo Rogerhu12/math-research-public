@@ -169,7 +169,7 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
     return responses,choices,float(error)
 
 
-def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None):
+def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_price=None,fixed_density=None):
     r,theta,quad,vid,B,DB=mesh
     F=w.evaluate(p,co)[:,1:3]
     def reduced(area,inv,factor,v,U,grad):
@@ -189,8 +189,12 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None):
         sign,jac=np.sign((gu[:,0].conj()*gu[:,1]).imag),((gu[:,0].conj()*gu[:,1]).imag)
         if np.min(lo)<=1.e-12:raise ArithmeticError('singular harmonic Gram')
         hi_log=np.log(hi);lo_log=np.log(lo)
-        h,dr,coeff,reg,diag=radial_fit(abs(u)**2,wn,-.5*(hi_log+lo_log),
-                                       cfg['radial_metric_spans'],cfg['curvature_ceiling'])
+        if fixed_density is None:
+            h,dr,coeff,reg,diag=radial_fit(abs(u)**2,wn,-.5*(hi_log+lo_log),
+                                           cfg['radial_metric_spans'],cfg['curvature_ceiling'])
+        else:
+            h,dr=fixed_density.value(abs(u)**2);coeff=np.array([h.min(),h.max()]);reg=0.
+            diag={'analytic_rotating_center_density':fixed_density.center}
         val=(h+hi_log)**2+(h+lo_log)**2;norm2=float(wn@val)
         large=np.exp(h)*hi;small=np.exp(h)*lo
         if sign.min()<=0:raise ArithmeticError('folded harmonic quadrature')
@@ -199,7 +203,7 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None):
                  actual_world_over_target_sup=float(max((1/small-1).max(),(1-1/large).max())),
                  target_over_world_sup=float(max((large-1).max(),(1-small).max())),
                  area=float(total),quadrature=len(wn),least_harmonic_jac_coordinate=float(jac.min()))
-        mk,choices,inverse_error=full_marks(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient,weights)
+        mk,choices,inverse_error=(marker_price or full_marks)(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient,weights)
         rep['true_signed_mark_witness']=[a[0] for a in mk];rep['inverse_error']=inverse_error
         if not gradient:return rep,choices,coeff
         slope=np.divide(hi_log-lo_log,disc,out=2/t.copy(),where=disc>1.e-10*t)
