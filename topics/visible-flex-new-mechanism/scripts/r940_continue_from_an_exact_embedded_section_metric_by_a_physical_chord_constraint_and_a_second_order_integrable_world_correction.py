@@ -11,6 +11,7 @@ import numpy as np
 from scipy.sparse import hstack,vstack,eye,csr_matrix
 from scipy.sparse.linalg import splu
 from scipy.ndimage import spline_filter
+from scipy.optimize import minimize
 from flint import arb,ctx
 from geometry import Basis
 from registered_harmonic_balanced import points
@@ -20,7 +21,7 @@ from certify_complete_areas_and_material_motion import at
 from eight_actual_world_and_one_full_tensor import Stage,TARGET
 from joint_after_post_parallel import compiled
 from constant_area_parallel_repair import report
-from actual_between_site_two_contacts import dlower
+from actual_between_site_two_contacts import dlower,directed,foc,pair
 
 CS=(11,29)
 def stackv(U):return U.transpose(2,0,1).ravel()
@@ -77,6 +78,21 @@ def rigid_rows(W,B):
     return csr_matrix(np.stack(rigid))
 def state(W,G,q,r,func):
     return Stage(W,None,q,q,G,np.zeros((*TARGET,3)),r,func)
+def sharp(P,st,q,lower_d):
+    pairK=np.stack((P,P));out=[]
+    for kind in (0,1):
+        v=abs(st.k) if kind==0 else abs(st.edge)
+        i,j=np.unravel_index(v.argmax(),v.shape)
+        x=q[i].copy() if kind==0 else np.r_[q[i],q[st.ids[i,j]]]
+        fn=foc if kind==0 else pair
+        if kind and np.linalg.norm((x[:2]-x[2:]+.5)%1.-.5)<1.e-6:
+            out.append('0');continue
+        def objective(z):return -fn(pairK,0,np.r_[0.,z])
+        opt=minimize(objective,x,method='L-BFGS-B',bounds=list(zip(x-.009,x+.009)),options={'maxiter':40})
+        z=opt.x if np.isfinite(opt.fun) and opt.fun<=objective(x) else x
+        val,_=directed(pairK,0,np.r_[0.,z],kind)
+        out.append(str((lower_d*val/10).lower()))
+    return out
 def extend(K,sign,func):
     nu,de=direct_diameter(K);D=nu/de;r=D/10
     q=points((43,55),.365);qh=points((65,79),.617)
@@ -133,12 +149,13 @@ def extend(K,sign,func):
         norm=lambda v:sum(w*w for w in v).sqrt()
         opening=(norm(pb[0]-pb[1])-norm(pa[0]-pa[1])).lower()
         direct=float((opening/(2*(arb(nu)/de))).lower())-1.e-12
+        measured=sharp(X,st,qh,DL) if max(st.price[2:])>.98 else []
         met=max(1-st.price[0],st.price[1]-1)
         out=dict(section_index=sign,step=frac,metric=met,held=st.price.tolist(),two_label_lower=direct,
-                 projected_chord=float(row@control),material_points=sel.tolist(),nested_jet_error=proof,initial=initial)
+                 directed_obstruction=measured,projected_chord=float(row@control),material_points=sel.tolist(),nested_jet_error=proof,initial=initial)
         print('physical continuation from an exact section metric and directed chord',out,flush=True)
         raw.append(X);ids.append(frac);metrics.append(out)
-        if max(st.price[2:])>1.45 or st.price[0]<.01:break
+        if any(arb(x)>1 for x in measured) or max(st.price[2:])>1.45 or st.price[0]<.01:break
     return raw,ids,metrics,dict(compliance=float(compli[pick]),first_strain_l2=float(np.linalg.norm(mat(F,I,dd)@v)),
            second_uncancelled_l2=float(np.linalg.norm(mat(F,I,dd)@acc+quadratic)),initial=initial,
            directed_initial_diameter_lower=str(DL),constraints=len(keys))
