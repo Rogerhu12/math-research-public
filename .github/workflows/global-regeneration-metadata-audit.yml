@@ -34,28 +34,19 @@ jobs:
           assert not raw['truncated']
           rows=[p for p in raw['tree'] if p['type']=='blob']
           print('CENSUS',len(rows),sum(x['size'] for x in rows))
-          pats=r'(?:output|result|run|report|certificate|certified|receipt|numerical|metrics|field|return|trajectory|history|diagnostic|manifest|data|parameters|config)'
-          groups=collections.defaultdict(list)
-          for x in rows: groups[str(pathlib.PurePosixPath(x['path']).parent)].append(x)
-          def sm(xs):return sum(x['size'] for x in xs)
-          print('TOP_STRENGTH')
-          for d,xs in sorted(groups.items(),key=lambda item:-sm(item[1]))[:55]:
-              nfiles=len(xs)
-              ct=collections.Counter(pathlib.PurePosixPath(x['path']).suffix for x in xs)
-              print('DIR',sm(xs),nfiles,d,dict(ct.most_common(5)))
-          print('OUTPUT_GROUP')
-          gg=[]
-          for d,xs in groups.items():
-              if not d.startswith('scripts/'):continue
-              yy=[x for x in xs if re.search(r'[.](?:json|jsonl|npz|csv|tsv|out|data|gz|txt|log|npy|jsons|bin)$',x['path'],re.I)]
-              if sm(yy)>160000:
-                  gg.append((sm(yy),d,len(yy),[x['path'].split('/')[-1] for x in yy[:3]],[x['path'].split('/')[-1] for x in xs if re.search('produce|generat|manifest|restore|rebuild|solver|driver',x['path'].split('/')[-1],re.I)][:4]))
-          for g in sorted(gg,reverse=True)[:85]: print('OUTPUT',json.dumps(g))
-          print('LARGEST_OUTPUT')
-          cand=[x for x in rows if re.search(r'[.](?:json|jsonl|npz|csv|tsv|out|data|gz|txt|log|npy|bin)$',x['path'],re.I)]
-          for x in sorted(cand,key=lambda x:-x['size'])[:36]:print('FILE',x['size'],x['sha'],x['path'])
-          dup=collections.defaultdict(list)
-          for x in rows: dup[x['sha']].append(x)
-          for amount,yy in sorted(((x[0]['size']*(len(x)-1),x) for x in dup.values() if len(x)>1),key=lambda v:-v[0])[:24]:
-              print('DUP',amount,len(yy),yy[0]['size'],yy[0]['sha'],yy[0]['path'],yy[-1]['path'])
+          paths={x['path']:x for x in rows}
+          patterns=('accepted-ready-extracted','-ready-extracted','accepted-ready-source','-accepted-ready.json')
+          cand=[x for x in rows if any(p in x['path'] for p in patterns) and x['path'].startswith('notes/')]
+          print('TARGETS',len(cand),sum(x['size'] for x in cand))
+          for x in cand:
+              print('TARGET',json.dumps(x))
+              stem=x['path'].split('-accepted-ready')[0].split('-ready-extracted')[0]
+              for y in rows:
+                  p=y['path']
+                  if p.startswith(stem) and ('manifest' in p or p==stem+'.json.gz' or p==stem+'.json' or p==stem+'-resource.json' or 'retention' in p or 'archive' in p):
+                      print('INPUT',y['size'],y['sha'],p)
+          for x in rows:
+              v=x['path'].split('/')[-1]
+              if ('strong_archive_accepted_fullflow' in v or 'retention' in v and ('legal' in v or 'ready' in v) or 'ready' in v and 'retained' in v):
+                  print('RELATED',x['size'],x['sha'],x['path'])
           PY
