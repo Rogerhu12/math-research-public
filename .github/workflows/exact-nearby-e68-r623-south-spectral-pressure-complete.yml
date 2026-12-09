@@ -1,0 +1,184 @@
+name: Complete the southern Fourier-weighted pressure on the remaining material blocks
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-south-spectral-pressure-complete.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  remaining:
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20]
+    env:
+      RULE_SIDE: ${{ matrix.block }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/new/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          artifact-ids: '16274530488'
+          path: ${{ runner.temp }}/new/basis
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/new/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          path: ${{ runner.temp }}/new/extra
+      - name: Locate the one existing group containing this trial block
+        id: packet
+        env:
+          BLOCK: ${{ matrix.block }}
+        run: echo "first=$((3*(BLOCK/3)))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          name: south-material-turn-fields-${{ steps.packet.outputs.first }}-48284810513
+          path: ${{ runner.temp }}/new/fields
+      - name: Recover the original R614 positive coefficient certificate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          mkdir -p "$t/geometry"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/geometry"
+      - name: Select a continuous pressure and bound its full Fourier-weighted residual
+        env:
+          BLOCK: ${{ matrix.block }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python -m py_compile "$PHYS/r623_north_material_mixed_centers.py" "$PHYS/r623_south_spectral_pressure.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$PHYS/r623_verified_cap_synthesis.cpp" -o "$t/fft.so"
+          python "$PHYS/r623_south_spectral_pressure.py" "$t" "$BLOCK" "$t/fft.so" "$t/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-spectral-pressure-${{ matrix.block }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          if-no-files-found: error
+          retention-days: 7
+  assemble:
+    needs: remaining
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: south-spectral-pressure-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/rows
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48290102895
+          pattern: south-spectral-pressure-*-48290102895
+          merge-multiple: true
+          path: ${{ runner.temp }}/rows
+      - name: Check the original complete envelope for the same 23 launch blocks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="$RUNNER_TEMP"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16273723336/zip" > "$t/old.zip"
+          echo "c237897e0055adfdddb8b9ab74e5160ee1d02a67f4dc0e5260426fc3dd187acb  $t/old.zip" | sha256sum -c -
+          unzip -q "$t/old.zip" -d "$t/reference"
+      - name: Compare the complete pressures and preserve the directed block budgets
+        run: |
+          python - <<'PY'
+          import hashlib, json, math, os
+          from pathlib import Path
+          home=Path(os.environ["RUNNER_TEMP"])
+          old=json.loads(next((home/"reference").rglob("south-model-residual-prices.json")).read_text())["blocks"]
+          rows=sorted((json.loads(f.read_text()) for f in (home/"rows").glob("south-spectral-pressure-*.json")),key=lambda a:a["block"])
+          assert [a["block"] for a in old]==[a["block"] for a in rows]==list(range(23))
+          assert [j for a in rows for j in a["launches"]]==list(range(355))
+          pilot={"0":"8011e3022704afd9a0334f4fb69857848f602d271f4daa24719923bc283c7c48","19":"f9bdc514fbb6e8f003112197c827f47fc4b99811339e0e78a07d08e45315a000","21":"e3d6ed41713997ccb71cf1e5f20eee7f1d4a1704deeb8bea2a78d819782b0cf3","22":"dd931a38dcb17597a7d34f8c4cb1fb4aa611c8f05f1e7b4f7a774c7ff4418d7d"}
+          for orig,row in zip(old,rows):
+              i=row["block"]
+              assert row["launches"]==list(range(orig["first"],orig["last"]+1))
+              with (home/"rows"/f"south-spectral-pressure-{i:02d}.npz").open("rb") as f:
+                  assert hashlib.file_digest(f,"sha256").hexdigest()==row["memberSHA"]
+              if str(i) in pilot: assert row["memberSHA"]==pilot[str(i)]
+          best=[[min(old[b]["prices"][j][-1],rows[b]["prices"][j][-1]) for j in range(6)] for b in range(23)]
+          mask=[[rows[b]["prices"][j][-1] <= old[b]["prices"][j][-1] for j in range(6)] for b in range(23)]
+          prices=[math.sqrt(math.fsum(v[j]**2 for v in best))*1.00000001+1e-100 for j in range(6)]
+          out=home/"out";out.mkdir()
+          result=dict(prices=prices,chosenSpectral=mask,originalRun=48286208025,
+                      pilotRun=48290102895,old=old,blocks=rows,perBlock=best,
+                      scope="Original signed 709 model and moving-root pad for the same 355 prescribed traces; actual coefficient and polar comparisons separate.")
+          (out/"all-south-spectral-prices.json").write_text(json.dumps(result,sort_keys=True,allow_nan=False)+"\n")
+          print("COMPLETE_SOUTH_SPECTRAL_PRICE",json.dumps(prices))
+          PY
+          cat "$RUNNER_TEMP/rows/"*.rules.jsonl "$RUNNER_TEMP/bk-rules/"*.rules.jsonl > "$RUNNER_TEMP/out/rules.jsonl"
+          test "$(wc -l < "$RUNNER_TEMP/out/rules.jsonl")" -eq 24
+          cat "$RUNNER_TEMP/out/rules.jsonl"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-south-spectral-pressures-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
