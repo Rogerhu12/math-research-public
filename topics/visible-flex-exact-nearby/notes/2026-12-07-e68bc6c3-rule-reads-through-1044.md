@@ -186,3 +186,7 @@ root亲读全19396B band源及27B最后det下界差异，最终19423B/ed7a21026f
 完整free帽新reader9843B和题外wf5435B由root全文独审；全11原ZIP、真实两帽trial、完整130中纬种子与全部dyad>256高度尾，采用真实H^(1/3) trace与压力作用。首次native运行已exit0并保两5×66偶行/64奇列严格零；两mean联行尚不够，联合秩证书继续。未把局部已知块作为61970整体逆。
 
 原生actualpull 2026-12-09T21:03:01.040539+00:00，origin/main 635829b6a3af216890c89f8a8264c41e8d5cc46c；local rebased HEAD 635829b6a3af216890c89f8a8264c41e8d5cc46c。两README逐blob核原同，无新差异。
+
+21:12本地/tmp再次重置，21:14:37.383472Z实际blob:none partial clone/pull到9ab295de8ee8b3d952bd8b68f300cc17f17b65bb，两规原同。root亲读compact profile j148660761285在20:59:26.186224402Z@eff1370689409508dcf41af1eb2d9fcc24a1dd52与free cap j148663582400在21:03:28.282630Z@7d2bdf798cb9b1b9eb2f38b60f2bfee64bf30622，均原双规则。root亲读18格h-return j148663396782：21:03:16.210259Z同7d2bdf79双原规则、结果e67293f1e9434f003f9fa54d621bef7fe3d1c95d783c0d3803f9fa6c17e9a528。新compact stresses以同943片/513物理模/四原回代和全P6/Z保当前实场；原sh是choices()两布尔端点的max，源码新增严格binary assert并用sh!=0，未把小实数设零；wf限55min。完整K/r/s重新合并继续，未报告S闭合。
+
+原生actualpull 2026-12-09T21:20:43.678459+00:00，origin/main 3cb92b59dec63acc18deaee9a6ac6bec9d37fa22；local rebased HEAD 3cb92b59dec63acc18deaee9a6ac6bec9d37fa22。两README逐blob核原同，无新差异。

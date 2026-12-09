@@ -78,7 +78,7 @@ def joint_energy(f,v,lo,hi,ar,nodes):
     return out
 
 
-def run(root,out):
+def run(root,out,compact=None):
     old=read_json(root/'prev','physical-closed-scalar-posterior.json',PREVIOUS)
     worn=read_json(root/'paid','all-principal-closed-responses.json',PAID)
     rb=read_json(root/'riesz','complete-weighted-material-riesz.json',RIESZ)
@@ -95,6 +95,9 @@ def run(root,out):
     sl=np.minimum(ends[:-1],ends[1:])
     gp=((1-sl)*c[:,13]+sh*c[:,2])*UP+TINY
     R=np.sum(reg,axis=1)
+    if compact is not None:
+        from r633_compact_signed_stresses import reduced_coefficients
+        gp,R=reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,compact["edges"])
     hf=[];rm=[]
     for di,pin in zip(('sn','ns'),HFILES):
         with loc(root/'high',di+'-closed-material-flux.npz',pin) as d:
@@ -119,6 +122,9 @@ def run(root,out):
         HM=weak_forms(H,c,W,sh,ds,1,0)
         ordinary=np.zeros(2,dtype=D);zsq=np.zeros(2,dtype=D)
         charge=np.zeros(2,dtype=D);halves=[]
+        extra=None if compact is None else compact["rows"][key]
+        if extra is not None:
+            charge+=np.array([z["fullMagnitude"] for z in extra["mixed"]],dtype=D)
         for si,(side,l,r) in enumerate((('south',0,2032),('north',2032,4119))):
             s=slice(l,r)
             if (si,j) not in paid_energy:
@@ -170,14 +176,14 @@ def run(root,out):
         prices=[]
         for k in range(2):
             r=min(D(prior['charges'][k]['ordinary']),(np.sqrt(ordinary[k])+D(prior['weakTotal'][k])+
-                  D(rb['rows'][key]['rieszCenterUpper'][k])+D(rb['rows'][key]['inputMomentArithmetic'][k]))*UP+TINY)
-            zz=min(D(prior['charges'][k]['derivative']),(np.sqrt(zsq[k])+D(prior['weakDerivative'][k]))*UP+TINY)
+                  D(rb['rows'][key]['rieszCenterUpper'][k])+D(rb['rows'][key]['inputMomentArithmetic'][k])+(0 if extra is None else D(extra['ordinary'][k])))*UP+TINY)
+            zz=min(D(prior['charges'][k]['derivative']),(np.sqrt(zsq[k])+D(prior['weakDerivative'][k])+(0 if extra is None else D(extra['radialDerivative'][k])))*UP+TINY)
             prices.append(dict(ordinary=float(r),derivative=float(zz),charge=float((r*r+18*(1+1/D('.065'))/D('.0998')*zz*zz)*UP/size)))
         result[key]=dict(normalizedTrial=z,charges=prices,halves=halves,originalBorders=br)
     rules=[json.loads(t) for folder in (root/'proj',root.parent/'bk-rules') for n in folder.rglob('*.jsonl') for t in n.read_text().splitlines()]
     if len(rules)<3:raise ValueError('missing pull log')
     out.mkdir(exist_ok=True,parents=True)
-    p=out/'signed-physical-combination-prices.json'
+    p=out/('signed-physical-combination-prices.json' if compact is None else 'compact-repriced-closed-meridian.json')
     p.write_text(json.dumps(dict(rows=result,fields=identity,rules=rules),allow_nan=False,sort_keys=True)+'\n')
     print('SIGNED_COMBINED_RESPONSES',json.dumps(result,sort_keys=True),'PULLS',json.dumps(rules),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
 
