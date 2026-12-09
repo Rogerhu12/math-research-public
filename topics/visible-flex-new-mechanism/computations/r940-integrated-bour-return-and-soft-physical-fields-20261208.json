@@ -775,14 +775,14 @@
   ],
   "actual_direct_cartesian_density_exchange.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_update_both_the_direct_world_spline_and_its_curvature_admissible_shared_density_under_focal_chord_and_motion_constraints.py",
-   "a09d688fc2c973922e80cc1be9b2699faaac234f"
+   "45fcaa9caf0728e9dfa8cfd7f3bd63fa3b3e4f5a"
   ]
  },
  "previous": [
   16259101512,
   "c2e947c651317916856349b64d4be75949f00c6b86214053a71d8794b0aad156"
  ],
- "subject": "Repair the real direct spline torus at its own tight diameter while preserving both motions and marked intrinsic constraints",
+ "subject": "Resume the direct Cartesian shape and common density at the actual active-index derivative check",
  "additional_previous": [
   [
    16259048135,
