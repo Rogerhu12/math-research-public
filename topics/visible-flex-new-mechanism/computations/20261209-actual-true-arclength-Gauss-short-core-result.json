@@ -1,0 +1,180 @@
+{
+  "native": {
+    "run": "48213277418",
+    "trigger": "32c603479296b50c61e2083cf1ef14d695460c14",
+    "attempt": "1",
+    "source_blob": "57c1609b43500b8053bf26b8b78e9deaa33433af",
+    "config_sha256": "1ed4b36c165195a2c6164e1ee4af8ac8448e4ee5e08693391b0ac00cc21d96e0",
+    "status": "completed",
+    "outer_wall_ns_including_import": 56446902678
+  },
+  "artifact": {
+    "id": 16241956811,
+    "bytes": 235147401,
+    "sha256": "38fa24dd1890fd2a7ca1d86d81f3a1f7e16ae0d4e64e04b4dca8865bcedb28e2"
+  },
+  "result": {
+    "status": "completed",
+    "new_actual_evolution": {
+      "actual_direct_member": "actual-arclength-Gauss-short-core-direct-correction-six-jets.npz",
+      "actual_direct_sha256": "d1b9aaf6d107df7452a01c211ea57ec544cf21d831729f476edad10f1116b5b3",
+      "Gauss_angles": 131072,
+      "material_angles": 16384,
+      "depth_intervals": 80,
+      "actual_steps": 320,
+      "true_entrance_arclength_Gauss_coordinate": true,
+      "entrance_conserved_density_exactly_constant": true,
+      "no_interpolation_of_the_order_one_entrance_reciprocal_on_material_rays": true,
+      "exact_zero_incoming_correction_without_projection": true,
+      "entrance_correction_sixjets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fixed_Gauss_jacobian_mean": 0.9999999999999998,
+      "maximum_original_material_variation": 1.4704464735129e-12,
+      "maximum_original_second_variation": [
+        5.354527253560234e-9,
+        7.990612857462734e-10
+      ],
+      "maximum_period_defect": 2.1316282072803006e-14,
+      "evolution_seconds": 47.276272011
+    },
+    "new_actual_position_defects": {
+      "status": "completed",
+      "actual_new_position_member": "actual-position-consistent-Fourier-shared-depth-core.npz",
+      "actual_new_position_sha256": "3e8d96dc3007e2d62d22ef9b7bdf3409668c31f6aea6c960c9c75e8211491d80",
+      "original_direct_six_jets_sha256": "d1b9aaf6d107df7452a01c211ea57ec544cf21d831729f476edad10f1116b5b3",
+      "all_original_Fourier_modes_retained": true,
+      "all_angular_derivatives_from_the_same_actual_position": true,
+      "exact_shared_depth_C2_and_exact_angular_periodicity_by_definition": true,
+      "exact_initial_correction_twojet_is_zero": true,
+      "actual_material_evaluations": 7864320,
+      "angular_nodes": 16384,
+      "depth_intervals": 80,
+      "minimum_measured_reciprocal": 0.9582124616687236,
+      "maximum_measured_reciprocal": 300.00104016777493,
+      "finite_maxima": {
+        "r": 300.00104016777493,
+        "s": 300.0010401677698,
+        "r_x": 41768.92651453684,
+        "s_x": 41768.926514512525,
+        "residual_r": 1.9855580408907085,
+        "residual_s": 1.985558136094795,
+        "frame_residual": 9.03636877407751e-9,
+        "position_z_residual": 2.111322099306538e-14,
+        "first_x_residual": 9.335100152841143e-14,
+        "second_xx_residual": 2.537465383227472e-10,
+        "second_xz_residual": 5.7554036638854614e-11,
+        "second_zz_residual": 6.389677635418953e-9
+      },
+      "new_to_previous_finite_peak_ratios": {
+        "r": 0.999144538791652,
+        "s": 0.9991445387940584,
+        "r_x": 1.0222837822416277,
+        "s_x": 1.0222837822388735,
+        "residual_r": 0.00779391956812346,
+        "residual_s": 0.007793919899298186,
+        "frame_residual": 0.003868974789938103,
+        "position_z_residual": 0.003362743133030823,
+        "first_x_residual": 0.002338121074446444,
+        "second_xx_residual": 0.004662690661754838,
+        "second_xz_residual": 0.006725132576103131,
+        "second_zz_residual": 0.0038689747893552065
+      },
+      "actual_new_worst_addresses": {
+        "residual_r": {
+          "depth_cell": 79,
+          "angular_cell": 9592,
+          "depth_offset": 0.875,
+          "angular_offset": 0.75,
+          "z": 0.01996875,
+          "u": 3.678773550747496,
+          "value": -1.9855580408907085
+        },
+        "residual_s": {
+          "depth_cell": 79,
+          "angular_cell": 6791,
+          "depth_offset": 0.875,
+          "angular_offset": 0.25,
+          "z": 0.01996875,
+          "u": 2.60441175643209,
+          "value": -1.985558136094795
+        },
+        "frame_residual": {
+          "depth_cell": 79,
+          "angular_cell": 9588,
+          "depth_offset": 0.875,
+          "angular_offset": 0.25,
+          "z": 0.01996875,
+          "u": 3.677047822361125,
+          "value": 9.03636877407751e-9
+        },
+        "second_zz_residual": {
+          "depth_cell": 79,
+          "angular_cell": 9588,
+          "depth_offset": 0.875,
+          "angular_offset": 0.25,
+          "z": 0.01996875,
+          "u": 3.677047822361125,
+          "value": 6.389677635418953e-9
+        }
+      },
+      "previous_position_worst_addresses": {
+        "residual_r": {
+          "depth_cell": 79,
+          "angular_cell": 699,
+          "depth_offset": 0.875,
+          "angular_offset": 0.75,
+          "z": 0.01996875,
+          "u": 0.5367015281614888,
+          "value": -254.75731735948244
+        },
+        "residual_s": {
+          "depth_cell": 79,
+          "angular_cell": 3396,
+          "depth_offset": 0.875,
+          "angular_offset": 0.25,
+          "z": 0.01996875,
+          "u": 2.6048911254283045,
+          "value": -254.757318749656
+        },
+        "frame_residual": {
+          "depth_cell": 79,
+          "angular_cell": 3396,
+          "depth_offset": 0.875,
+          "angular_offset": 0.75,
+          "z": 0.01996875,
+          "u": 2.6052746206252757,
+          "value": 0.0000023355977396332627
+        },
+        "second_zz_residual": {
+          "depth_cell": 79,
+          "angular_cell": 3396,
+          "depth_offset": 0.875,
+          "angular_offset": 0.75,
+          "z": 0.01996875,
+          "u": 2.6052746206252757,
+          "value": 0.000001651516999541845
+        }
+      },
+      "maximum_normalized_singular_cancellation_audit": 9.094647054929836e-10,
+      "finite_profiles_sha256": "b27fd970f3585dd3f2011fd3cc14ab9ce5180f9ddc6c5510d2ac112dc6a06cec",
+      "worst_addresses_sha256": "306d123c4b80dd3059f385ca33dd6b8e818bfa846ea1eb46c1c06957fc9acb15",
+      "no_previous_evolution_or_old_function_point_defects_repeated": true,
+      "no_continuous_residual_or_exact_GC_distance_certificate_claimed": true,
+      "old_Gram_certificate_does_not_automatically_transfer_to_this_new_object": true,
+      "no_outer_world_changed": true,
+      "no_completion_claimed": true,
+      "wall_seconds": 8.728638079000007
+    },
+    "original_point45_shoulder_and_old_short_core_not_replayed": true,
+    "original_true_waist_and_area_law_unchanged": true,
+    "all_current_outer_worlds_unchanged": true,
+    "no_completion_claimed": true,
+    "wall_seconds": 56.01390079500001
+  }
+}

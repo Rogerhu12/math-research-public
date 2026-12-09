@@ -211,3 +211,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 [新坐标及源](notes/2026-12-09-a-new-short-core-uses-the-true-entrance-arclength-Gauss-coordinate-and-only-density-deviations.md)以ξ=s0/R、jmap=RκΓ令入口守恒密度恒R，状态只存P−R和射线ξ−u；射线曲率真评价、只插值演化偏差。131072新Gauss点/16384材/80深度/步≤.0000625，入口六喷须无投影精确零，完成后同源位置7864320点。此为不同数值输入，不重原椭圆角图或.45 PDE；原34物后继不动。待native。
 
 2026-12-09 global B：全期混型共同领/正K补盘及小负质量限制已1a3506fb；原生48212993486、ae00f4c3固定父全盘后继。两新.github/workflows宿主分别开发真共同领、只恢复它的实际端波，不重算其GK。
+
+## 2026-12-09：真弧长输入实际降残，统一交叉量约定
+
+[48213277418/J147994652174实际结果](notes/2026-12-09-the-true-arclength-short-core-has-zero-entry-jets-and-a-smaller-terminal-GC-defect.md)：入口六喷无投影全零；新位置3e8d96dc/art16241956811的7864320点GC1.985558、zz6.3897e−9。仍须全胞加权桥。旧点模块~m=IIxz/J的残差内部一致且可作任意近似，但不应称目标正交交叉量；新模块明确改为IIxz及真导数，C独核单位关系，不回改旧工件。
