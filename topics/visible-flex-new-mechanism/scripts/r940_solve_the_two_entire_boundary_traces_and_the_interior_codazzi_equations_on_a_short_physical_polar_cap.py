@@ -245,7 +245,9 @@ def main():
             zz=[y for y in yy if 'parameters' in y]
             if zz:
                 item=zz[-1];params=np.asarray(item['parameters']);od=len(params)-pb.nr
-                x[:min(od,pb.dm)]=params[:min(od,pb.dm)];if 'budget_meridian' not in case:x[-pb.nr:]=params[-pb.nr:]
+                x[:min(od,pb.dm)]=params[:min(od,pb.dm)]
+                if 'budget_meridian' not in case:
+                    x[-pb.nr:]=params[-pb.nr:]
             u=ap.start(x)
         else:
             old,z=last;op=old.pb;px=z[old.nt:]
