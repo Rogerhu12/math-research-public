@@ -1,0 +1,71 @@
+name: Verify the 92-bit whole step36 diameter and preserved marker on one native frozen word
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-step36-native-radius-certificate.yml']
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read current repository and subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Verify cold sources, rebuild the finite word once and run both complete interval covers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          source = "cb7fb2f742eda8f5c38c1955a1bf927f3d914c0e"
+          def blob_id(data):
+              return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\x00"+data).hexdigest()
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+source,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"User-Agent":"oscillator-radius-certificate"})
+          with urllib.request.urlopen(req,timeout=90) as res:
+              raw=base64.b64decode(json.load(res)["content"])
+          assert len(raw)==62902 and blob_id(raw)==source
+          pkg=json.loads(raw)
+          assert set(pkg["files"])==set(pkg["manifest"]) and len(pkg["files"])==20
+          root=pathlib.Path("cold-src").resolve()
+          out=pathlib.Path("verified-step36").resolve()
+          root.mkdir()
+          out.mkdir()
+          for rel,value in pkg["files"].items():
+              p=pathlib.PurePosixPath(rel)
+              assert not p.is_absolute() and ".." not in p.parts
+              dest=root/p
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              data=value.encode()
+              assert blob_id(data)==pkg["manifest"][rel]["git"] and len(data)==pkg["manifest"][rel]["bytes"]
+              dest.write_bytes(data)
+          env={**os.environ,"RADIUS_WORD_PATH":str(out/"physical-word.json")}
+          ans=subprocess.run(["node","--require",str(root/"capture_artifact.cjs"),str(root/"circle_front/nonmirror_frozen_radius_cold.js"),"rebuild"],env=env,stdout=subprocess.PIPE,check=True)
+          obj=json.loads(ans.stdout)
+          (out/"radius-interval-certificates.json").write_bytes(ans.stdout)
+          data=(out/"physical-word.json").read_bytes()
+          assert len(data)==obj["bytes"] and hashlib.sha256(data).hexdigest()==obj["sha256"]
+          for key,bits in [("word",0),("box",32)]:
+              c=obj[key]
+              assert c["bits"]==92 and c["Q"]==512 and c["boxBits"]==bits and c["pass"]
+              assert 5*int(c["markLower92"])>int(c["diameterUpper92"])
+          print("scientific source package",source,"verified",len(pkg["files"]),"files")
+          print(ans.stdout.decode().strip())
+          print("certificate stdout",len(ans.stdout),hashlib.sha256(ans.stdout).hexdigest())
+          print("frozen word",len(data),hashlib.sha256(data).hexdigest())
+          PY
+      - name: Preserve this run's exact native word and both complete certificates
+        uses: actions/upload-artifact@v4
+        with:
+          name: step36-native-frozen-word-and-both-92bit-certificates
+          path: verified-step36/
+          if-no-files-found: error
+          retention-days: 90
