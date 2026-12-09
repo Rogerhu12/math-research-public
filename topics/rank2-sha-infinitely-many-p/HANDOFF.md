@@ -51,3 +51,9 @@
 实际α=dZ/Z²、β=YdZ/Z的长度≤6全部p次残数归为五个字母计数；首新αββ准确为原theta Hadamard平方的完整有限tame trace，保留非平η与η逆配对，说明须补对角输入才能由原坏门推此消失。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 19:01:58 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c0c6c4b9cf0befa2e3e11e028142ee081cdcdf33**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：Linear row bounds for the actual nonzero Hankel minors
+
+直接Wronskian零点重数界与真正旧代数因子的field norm，证明两个固定惯性核的Pade接触阶O(N)；因此每阶r的非零Hankel子式可在O(r)行内找到，常数在研究p之前固定。仍须建立同一矩阵的坏素数秩下降与分母成本。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 19:02:01 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7c3e8525b13b4032e7b5fbf5dffbd9964c440608**；相对前次已读提交，根 README 与本课题 README diff 均为空。
