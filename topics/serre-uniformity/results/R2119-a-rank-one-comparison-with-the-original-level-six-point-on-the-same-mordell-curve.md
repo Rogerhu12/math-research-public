@@ -217,3 +217,11 @@ The branch (11) has the literal potentially supersingular local invariant $v_pJ>
 Kęstutis Česnavičius, Michael Neururer and Abhishek Saha, *The Manin constant and the modular degree*, arXiv:1911.09446v3 (2022), Introduction, PDF pp. 2–3: integrality of the Néron-normalized Manin constant and its good-reduction prime support. The argument above needs only this established good-prime assertion, not the conjecture that the constant is one.
 
 Somnath Jha, Dipramit Majumdar and Pratiksha Shingavekar, *3-Selmer groups, ideal class groups and the cube sum problem*, arXiv:2207.12487v2 (2025), Theorems 4.1–4.2, PDF pp. 14–15. Their notation is $E_a:y^2=x^3+a$, so our $A_p,A_{p^2}$ are their $E_{p^2},E_{p^4}$. Both displayed Selmer dimensions at $p\equiv8\pmod9$ are two. The separately registered three-isogeny calculation gives the same rational rank upper bound, so this external comparison does not supply an unproved finiteness assertion for the Tate–Shafarevich group.
+
+
+## The other mother row on the explicit branch
+
+In the special branch (11), with $P\in\{p,p^2\}$ the cube class of $J$, the *other* width-six mother parameter is $s=P$. Its untwisted target is
+$A_{P/J}^{(d_2K_p)}\simeq_{\mathbf Q}A_1$, because $d_2=K_p=M$. This target already has rank zero. Thus the quarter-leading height and squared trace-norm inequalities on that special branch also follow from the earlier rank-zero mother theorem. They are not separately new height consumers there.
+
+The general rank-one comparison (1) retains arbitrary $D$ and compares the actual nontorsion level-six point with the individual modular outputs on the same curve. In particular for $p\equiv8\pmod9$ but varying $d_2$, the other row is $A_1^{(d_2M)}$, whose rank zero has not been assumed. The explicit branch (11) supplies a definite rational rank-one group and the actual small index (10); further use of that group's specified local images or of independent rational points is additional arithmetic information, beyond merely reusing its previously available height bound.

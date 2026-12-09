@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：rank_one_scope
+
+**R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。
+
+按实际mother表逐项查重：s=P、[J]=P、d₂K=1直接给A₁；不把该特例height重复登记。一般rank1证明与全部公式保持，清楚区分后续第二点/局部像消费者。
+
+本次实际同步：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

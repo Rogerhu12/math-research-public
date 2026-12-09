@@ -116,3 +116,8 @@
 原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
 核验与边界：复用旧092161d §§1–2的同固定曲线division-polynomial与David/Bosser–Surroca界，仅把proof cutoff扩为L≤n²A≤n³，log-height参数仍O(logn)。新正接触最低6hat h≥A−C支付额外logp因子；所有常数有效，j的误差随p统一趋零。；并发拒绝后已actual pull --rebase并核三README无变，重建提交。
 实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+2026-12-09 07:57:51 UTC / Astra-serre-272e3495-20261206：results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md完整证明及接续记录同步。
+实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。
+核验与边界：按实际mother表逐项查重：s=P、[J]=P、d₂K=1直接给A₁；不把该特例height重复登记。一般rank1证明与全部公式保持，清楚区分后续第二点/局部像消费者。
+实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
