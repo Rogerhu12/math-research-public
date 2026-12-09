@@ -1,0 +1,43 @@
+name: Finish the 196 outstanding continuous cells of the actual nonconvex elliptic sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/resume-only-the-196-open-elliptic-sphere-interval-cells-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_resume_only_the_uncovered_elliptic_annulus_geometry_rectangles.cpp
+            /topics/visible-flex-new-mechanism/computations/resume-only-the-196-open-elliptic-sphere-interval-cells-20261209/request.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48251012486
+          name: directed-full-elliptic-physical-sphere-envelope
+          path: incoming
+      - name: Check assigned unresolved boxes with the unchanged interval kernel
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off 'topics/visible-flex-new-mechanism/scripts/r940_resume_only_the_uncovered_elliptic_annulus_geometry_rectangles.cpp' -o resume
+          mkdir result
+          budget=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["budget_per_group"])' 'topics/visible-flex-new-mechanism/computations/resume-only-the-196-open-elliptic-sphere-interval-cells-20261209/request.json')
+          set -o pipefail
+          ./resume incoming/field.txt incoming/unresolved-cells.txt result/unresolved.txt ${{ matrix.group }} 4 "$budget" | tee result/proof.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-real-elliptic-sphere-geometry-group-${{ matrix.group }}
+          path: result/
