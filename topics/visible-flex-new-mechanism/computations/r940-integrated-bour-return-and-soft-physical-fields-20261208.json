@@ -1,5 +1,5 @@
 {
- "entry": "actual_point_focal_remainders.py",
+ "entry": "restricted_conformal_remainder.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1140,13 +1140,21 @@
   "actual_point_focal_remainders.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_test_true_material_point_curvatures_in_only_the_five_unresolved_time_slabs_of_the_independently_conformal_torus.py",
    "cb9a2ada0738c1d209973a05842b6c6dc2395b38"
+  ],
+  "restricted_conformal_area.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_area_normalizer_on_sixteen_true_blend_subintervals_of_each_remaining_conformal_torus_slab.py",
+   "c61e84b712f2234fa2d6cf5f1de642446844b647"
+  ],
+  "restricted_conformal_remainder.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_29425_saved_focal_cells_of_the_released_conformal_torus_using_their_actual_restricted_area_and_map_clocks.py",
+   "83099f3d295cee211a05fb1080b223d3f0d283e9"
   ]
  },
  "previous": [
   16330069009,
   "42c5502f4cd58036d99112241fa0ba6ca8a23b633624212d5990a5da509f1f2b"
  ],
- "subject": "Directed true-point tests using the 29425 returned focal addresses and the real lower initial diameter",
+ "subject": "Replay the exact 29425 unresolved addresses with sixteen true blend and parameter bins on only the five saved slabs",
  "additional_previous": [
   [
    16328537404,
