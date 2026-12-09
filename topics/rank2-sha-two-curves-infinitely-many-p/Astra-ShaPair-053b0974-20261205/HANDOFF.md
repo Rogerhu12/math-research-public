@@ -18,7 +18,7 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 167的Disegni I ThA/C.1–3/§10.1、II正式稿AppendixB及2024勘误全文已读：C.3用cK/2；split研究p使判别式校正为1、S_p,ns为空。2024高度/交数修正及I§8.2商修正均不改所用正号toric公式。Gauss导子因子逐项比较，未冒称period为p-unit。
 
-新增Krisman、Bachmann2612.09531、Jaswal2612.00638的输入和缺失比较见[source58](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。未以尚未独立build的新Lean声明作黑盒。Wappler2612.00723的二次pencil仍允许通常Selmer维数>2时整项消失；cubic-Chabauty2604.20662的秩二应用另假设Conj4.8，且对象为V_pE(1)。将随source59保存原文范围。
+新增Krisman、Bachmann2612.09531、Jaswal2612.00638的输入和缺失比较见[source58](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。未以尚未独立build的新Lean声明作黑盒。Wappler2612.00723的二次pencil仍允许通常Selmer维数>2时整项消失；cubic-Chabauty2604.20662的秩二应用另假设Conj4.8，且对象为V_pE(1)。原文范围见[source59](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。
 
 ## 最近结论与真实接口
 
@@ -44,12 +44,12 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source58 run48229105808/job148048109079真实partial clone/pull两库成功；root04:37:04 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。下次actual pull截止05:32:41/05:35:27 UTC；source59拟05:10前请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source58 run48229105808/job148048109079真实partial clone/pull两库成功；root04:37:04 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。下次actual pull截止05:32:41/05:35:27 UTC；source59已于2026-12-09 05:06:38 UTC请求；待实际日志，不将请求计pull。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
 03:15与04:19两次API配额耗尽及退避/恢复细节见归档；04:30:57恢复后先完成source58。native最近04:52 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-165提交50dc438a5818e909b92e813762ec76558d77f848已报issue85 7540743720；164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报7540442285。此前提交/issue见归档。04:09:12扫全题九issue，04:38增量84/86空、85仅本会登记，无新外会结论。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+167提交5352d1fca01ceecda133b0f66eab7ba47ded61b1已报issue85 7540993202；165提交50dc438a5818e909b92e813762ec76558d77f848已报issue85 7540743720；164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报7540442285。此前提交/issue见归档。04:09:12扫全题九issue，04:38增量84/86空、85仅本会登记，无新外会结论。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 901b3874d7ec88bc0b0b0643e911b2ecb2faa6bb
-- api_fallback_checked_utc: 2026-12-09 05:05:21 UTC
+- api_fallback_checked_commit: d6b2d6938ffed418f2d9a09e7f81fed000c1c4f8
+- api_fallback_checked_utc: 2026-12-09 05:06:39 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
