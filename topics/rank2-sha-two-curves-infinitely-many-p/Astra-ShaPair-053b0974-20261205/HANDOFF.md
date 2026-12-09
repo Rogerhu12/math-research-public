@@ -20,6 +20,8 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 新增Krisman、Bachmann2612.09531、Jaswal2612.00638的输入和缺失比较见[source58](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。未以尚未独立build的新Lean声明作黑盒。Wappler2612.00723的二次pencil仍允许通常Selmer维数>2时整项消失；cubic-Chabauty2604.20662的秩二应用另假设Conj4.8，且对象为V_pE(1)。原文范围见[source59](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。
 
+新period-map、naive-transcendence及短区间行列式的实际假设见[原文范围](notes/actual-period-maps-and-cross-prime-integer-inputs-20261209.md)。
+
 ## 最近结论与真实接口
 
 143–162的完整étale Mellin、原Robert反向log积分、Hilbert joint系数、primitive有限角色非零、真二维反中心、原critical两cusp矩及Hankel各已登记。原x=y=0仍兼容Hankel满秩；逐列product-character重排不是共同换基。原完整radial theta=JB·f32，不能靠丢旧块获得非零。
@@ -36,6 +38,8 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 两原Mellin无条件T²，双通常无限迫双T⁴。首目标只须无穷不同p至少一份完整M₂∈Qp非零，允许有限正估值。135逐行native gcd=o(max)不控制p依赖权、逆差分高Smith或非对角换元。1d6e/9c7e/f8的九块Padé真贪心子式已有非零阶、全分母及移位压缩；仍缺同一非零子式的净全局预算，L=J不符九块约束，不重做已闭入口。
 
+[169完整证明](results/R57-one-hundred-sixty-ninth-supplement-the-original-hilbert-numerator-as-one-rational-cm-period.md)：169：在同一真实Hilbert向量上切出共轭有理closed-orbit局部段；全rational k单位平均只余平凡与一个quadratic两通道。后者通过χq∘N点态有理twist，完整L乘积含根号−1的Π⊗χq，故其全局trivial toric functional恒0。于是原I1(fcl)=2(A+B)/(q+1)，无剩余q角或Jacobi因子。固定odd-coset元的理想为bR73；原有理PGL2谱全部列出，真权均保，单个J(2)分量不代完整原scalar。仍须无穷研究p的这一真period首系数非零。
+
 ## 同步、规则与写入
 
 - public_read_commit: 29563a5526940cdeebf8572c5758f602bbf81469
@@ -48,10 +52,10 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 source59 run48233517921/job148062910631真实partial clone/pull两库成功；root 2026-12-09 05:12:36 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。下次actual pull截止06:08:09/06:10:49 UTC；source60拟05:50前请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
-03:15与04:19两次API配额耗尽及退避/恢复细节见归档；04:30:57恢复后先完成source58。native最近04:52 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
+03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:13:26 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-166提交f468092c060f00e9529c15b476025b9054a4a894已报issue85 7541050449；167提交5352d1fca01ceecda133b0f66eab7ba47ded61b1已报issue85 7540993202；165提交50dc438a5818e909b92e813762ec76558d77f848已报issue85 7540743720；164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报7540442285。此前提交/issue见归档。04:09:12扫全题九issue，04:38增量84/86空、85仅本会登记，无新外会结论。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+166提交f468092c060f00e9529c15b476025b9054a4a894已报issue85 7541050449；167提交5352d1fca01ceecda133b0f66eab7ba47ded61b1已报issue85 7540993202；165提交50dc438a5818e909b92e813762ec76558d77f848已报issue85 7540743720；164提交d5958f4abbd77f91c22ab51d194d6f88825d10b4已报7540676377；163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报7540442285。此前提交/issue见归档。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 184876c570dc018d1b7bed56628241e5d0dafb4b
-- api_fallback_checked_utc: 2026-12-09 05:13:09 UTC
+- api_fallback_checked_commit: 7e31f44935f151bb73a6854a1bd856ec56ccf806
+- api_fallback_checked_utc: 2026-12-09 05:38:54 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

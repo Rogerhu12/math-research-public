@@ -584,3 +584,10 @@
 166：显式h=1+√73−6(i+j)把两真Hilbert CM嵌入对齐，四原k类标延拓为A,B,A,B；73分歧中点为非平凡类，两个真实dyadic投影合费1/9。保全部q²层角与双轴后，648(q²−1)Pχ[s|r]=(a73−2eχ)𝒰(ξ)(A+eχB)，𝒰=−2q−ξ(73)𝒮(ξ)²。完整Λ还含2(q²−1)N_m/m；𝒰≡−2−J(18/73)²T² mod(pᵉ,T³)，是一单位但未使原U非零。非平凡角色及增广球面测试严格分开；每个有理小环与两个轴的实际余项已付。
 
 [Complete proof](results/R57-one-hundred-sixty-sixth-supplement-two-hilbert-cm-embeddings-and-the-complete-auxiliary-transfer.md) · [Finite verification script](scripts/r166-two-hilbert-cm-embeddings-and-the-auxiliary-transfer.mjs).
+
+
+## R57.169 — The original Hilbert numerator as one rational CM period
+
+169：在同一真实Hilbert向量上切出共轭有理closed-orbit局部段；全rational k单位平均只余平凡与一个quadratic两通道。后者通过χq∘N点态有理twist，完整L乘积含根号−1的Π⊗χq，故其全局trivial toric functional恒0。于是原I1(fcl)=2(A+B)/(q+1)，无剩余q角或Jacobi因子。固定odd-coset元的理想为bR73；原有理PGL2谱全部列出，真权均保，单个J(2)分量不代完整原scalar。仍须无穷研究p的这一真period首系数非零。
+
+[Complete proof](results/R57-one-hundred-sixty-ninth-supplement-the-original-hilbert-numerator-as-one-rational-cm-period.md) · [Finite verification script](scripts/r169-the-single-rational-cm-period-and-the-quadratic-companion.mjs).
