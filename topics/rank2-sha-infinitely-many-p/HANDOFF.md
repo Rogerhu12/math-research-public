@@ -21,3 +21,9 @@
 原V_N是E225上g=−x/y的完整有限有理函数比值在原点的刚性化值；保δI而非δq的标记、全部24生成元与Robert常数，证真除点范数。六次对称的高权harmonic theta来自所有整壳，primitive去content保d^k。惯p的真实积分Lubin–Tate坐标与p除点trace给pb_(p²−1)≡1，进而(1/p)U_p²Θ_(p²−1)≡−12A_p/δ·f300^(30p) mod p，含p³和更深层的准确消失。高权迹与原native A是同一读数，尚不推出无穷p非零。[完整证明](results/R1485-division-norms-on-e225-and-the-native-positive-weight-hamilton-coefficient.md)。
 
 实际同步：2026-12-09 04:49:04 UTC，Actions run 48231289301 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **be6a6edb9f9502b980e3a82edb519d0ace177f61**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1486：两个非零对角环质量与完整普通平凡线
+
+在π1296=π−48完整12维三型中精确求单位固定平面和δ的两线。全平凡toric线因determinant genus在整个split研究树（含parents与有限characters）为零。改为χ−2∘N的深2真自对(E6,E6)与χ5∘N的第一5自对(E−6000,E−6000)，逐项norm8十二影和norm5六影保完整相位，得到质量−3(1−α^-1)^2与2δ(1−α^-1)^2，native J均因真j正号而零。所有norm2/6最短移回原225时三处δ号不合，深2donor也不能被单一移位塞回第一层；有限加权全移位的消尾仍待解决。[完整证明](results/R1486-two-nonzero-diagonal-masses-and-the-complete-trivial-ordinary-line.md)。
+
+实际同步：2026-12-09 04:52:52 UTC，Actions run 48231752567 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **86ba8edcffdac357a8a260f05160b4236a442a24**；相对前次已读提交，根 README 与本课题 README diff 均为空。
