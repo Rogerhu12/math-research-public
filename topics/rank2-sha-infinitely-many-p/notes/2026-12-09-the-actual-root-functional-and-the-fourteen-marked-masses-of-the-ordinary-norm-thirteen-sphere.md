@@ -100,3 +100,10 @@ $$
       =-\frac{\log_p(\bar y/y)}{12}\,I_{v_a}(U;o).                 \tag{7}
 $$
 Here $\bar y/y$ is a unit at the study prime and is not a root of unity because its two split thirteen-adic valuations are nonzero and opposite. Its $p$-adic logarithm is nonzero. Equation (7) gives an actual nonzero sum for each prime on the stated ray. The old projection mixes the complete old torus characters; the two terms of this sum have not been identified as logarithms of rank-two lines alone. In particular (7) does not establish nonvanishing of any one of the original marked rank-two derivatives for infinitely many primes.
+
+There is a sharper description of (7) on each original toric line. At thirteen $n_0o=\bar y\,o$ since $n_0=\bar y j\delta$ and $j\delta$ is an integral unit there. For a component $w$ with full old compact character $\nu$ whose product on the principal sixth roots is one, put $a_\nu=\nu_{235}(y)$. Its value on $\bar y$ at these places is $a_\nu^{-1}$ since $y\bar y=13$ is rational and the central character is trivial. Rational transport by $\bar y$ acts at the study prime by $t\mapsto(\bar y/y)t$. It gives the two exact formulas
+$$
+ I_w(U;n_0o)=a_\nu I_w(U;o),\qquad
+ I_w(L;n_0o)=a_\nu \{I_w(L;o)+\log_p(\bar y/y) I_w(U;o)\}.
+$$
+On the other term, $n_0=j\delta y$ and $\nu_{235}(\delta)=1$ on this component. The study action of the rational $j$ is $t\mapsto-1/t$, so $I_{R(n_{0,235})w}(L;o)=-a_\nu I_w(L;o)$. These formulas exhaust the straight test: the two thirteen-vertices are fixed by the compact original $K_{13}$ torus, and the test is invariant under its global sixth-root markings at $p$. Components with nontrivial sixth-root character give zero on both sides; inversion by $j$ preserves this exclusion. Thus the primitive logarithm $I_w(L;o)$ cancels separately on each contributing character in (7). The nonzero right side measures the weighted sum of their masses. A deduction about a primitive derivative requires an independent determination of one term beyond (7).
