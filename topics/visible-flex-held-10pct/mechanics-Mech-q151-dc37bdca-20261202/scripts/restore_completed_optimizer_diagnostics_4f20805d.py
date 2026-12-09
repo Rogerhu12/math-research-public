@@ -54,6 +54,7 @@ def main():
                                   "preserve-H080-pressure36-original-15823038465-ZIP-bytes",
                                   "receive-rules-R28-JSON-from-original-successful-archive",
                                   "receive-rules-R34-JSON-from-original-successful-archive",
+                                  "receive-H080-sync657-original-558-successful-reader-JSON",
                                   "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
                                   "preserve-H080-sync-M20-original-15826895782-and-signed-H0",
                                   "receive-H020-free295-original-542-successful-reader-JSON",

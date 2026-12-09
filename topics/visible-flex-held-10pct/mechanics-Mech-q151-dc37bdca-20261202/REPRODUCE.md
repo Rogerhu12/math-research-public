@@ -39,3 +39,7 @@ H6逐阶段保存：两归档矩阵→真实4197子场作用→freshM20→已存
 [559来源](notes/batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json)列真实H4尺度7190 B/1b0b90da…及H6完整观测24026 B/e304dfc6…，两者均来自已完成原作业，未新增材料积分或平衡。H4策略改动只拟作用于尚未保存i≥51方向；实际新代码和运行尚不在本提交，不能把方案算成改善后的结果。
 
 第三页34→74；新增40个闭合Q1–5读取/核对JSON，每个完整原文已按固定dd403dbb…逐件UTF8读并与当前Git身份核对。原34行和entry_sources不变，helper只在确切basename集合追加40名及替登记两常量，逆删恢复原7073 B/c2e22be8…。没有当前手持actual/restore改为位置，原门与master保持。恢复后的旧正文在工作树，索引仍短位置；不要重跑已接受计算来填这些历史文件。
+
+## 560：657真实原档交付
+
+master唯一job receive-H080-sync657-original-558-successful-reader-JSON。参数55c63bd1…绑定原run48306190196/job148311181508/source2d51e9d9…、ZIP185361 B/5ca4868f…及原10789733…读取器的完整plan/job。233fdd87…薄入口仅改6d95206a.run的ZIP/合计预算两个完整唯一边界；逆替换等于原函数，原collect、download、write_exact保持。两Step6只新增该CASE以跳过无关数值恢复；各旧完整源码三签在[560记录](notes/batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json)。输出original_558_reader内保留原文件名和正文，实际总JSON bytes由交付回执给出，预算上限不作为实际大小。

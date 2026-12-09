@@ -1,0 +1,14 @@
+{
+  "name": "receive-H080-sync657-original-558-successful-reader-JSON",
+  "script": "receive_H080_sync657_original_558_successful_reader_JSON_outputs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H080_sync657_original_558_successful_reader_JSON_outputs_4f20805d.json",
+    "--plan-sha256",
+    "55c63bd1dd7b2a1c85be99fd5d79b7fdfc660f99728c1489c322c6818ce03f16",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

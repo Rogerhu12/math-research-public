@@ -1,0 +1,64 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_H080_sync657_original_558_successful_reader_JSON_outputs_4f20805d.py",
+    "233fdd87579f9d26b2707e0b4cb50ba623468b527cbd98b57f299d543847c0a0"
+  ],
+  "case": "receive-H080-sync657-original-558-successful-reader-JSON",
+  "implementation": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "original_execution": {
+    "run_id": 48306190196,
+    "job_id": 148311181508,
+    "source_commit": "2d51e9d9303c9790536f0c731f03f712802d7324",
+    "attempt": 1,
+    "case": "read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48306190196,
+    "job_id": 148311181508,
+    "source_commit": "2d51e9d9303c9790536f0c731f03f712802d7324",
+    "archive_id": 16287706341,
+    "archive_name": "q151-extension-48306190196-1-read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation",
+    "archive_bytes": 185361,
+    "archive_sha256": "5ca4868f45f2ada198c473c5c5f27656bbe61990844d46670a9ac4fe300cdff9"
+  },
+  "original_request": {
+    "entry": [
+      "scripts/read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
+      "107897333f03134fe11a3b27e28b20fd82b9d67b7d20b7cf8e3ea6d50177d482"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d.json",
+      "36094488bbcf0a67c3870f61f13c0f503571c842d97528c3b1b4d765a42a1977"
+    ],
+    "job": {
+      "name": "read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation",
+      "script": "read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d.json",
+        "--plan-sha256",
+        "36094488bbcf0a67c3870f61f13c0f503571c842d97528c3b1b4d765a42a1977",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "required_members": [
+    "actual_H080_soft_sync90_657_recent_total_gradient_field_and_models.json",
+    "restore_H080_soft_sync90_657_middle_membrane_work.json"
+  ],
+  "output_prefix": "original_558_reader",
+  "publication_budget_bytes": 1500000
+}

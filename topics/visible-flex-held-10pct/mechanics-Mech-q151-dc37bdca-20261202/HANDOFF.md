@@ -1,12 +1,12 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [559来源](notes/batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json) · [复现](REPRODUCE.md)。
+完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [560来源](notes/batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json) · [复现](REPRODUCE.md)。
 
-## 当前559：两观测已实读，657原JSON待交付
+## 当前560：交付657已成功reader的完整JSON
 
 H6观察器df9d80a1…实际全成功；完整24026 B/e304dfc6…固定a3d2f5d9f1da975963bf2abf3a742e41db2089fa。六姿态归一最大1.3319323802501037e−15；M28可比列相对5.020294338590714e−25。原高1152列仍未逐值恢复，H0/全行误差预算及同物理新坐标正继续。556 fixed2baae992…STOP5399fcfe…显示原辅助gauge/observables逐位比较阻止保存行误差，0新材料/平衡。558先保存实际547旧M20与554新M28对应行，再从545嵌套原档核真实4197 x并保存子场作用，之后观察freshM20、原F51辅助行差和完整4227场六积分。仅观察副本改两处：将已知辅助数组断言改数值观察；用同72真实_native_columns拼接直接积分basis，避开无关observable重建。原物理worker/guard不动；78实件逐raw，3+3 B/H缺失只核登记。原4436块不重积。
 
-657541/job148131885693实际Step7于12:21:59结束，10/11成功、12失败；ZIP16283086406/8562511 B/40522801…已绑定原10789733…pure。558只替原699188a6模板的expected_execution/archive，旧42步、r8=.03994475822168771与i42进度仍为上一次有效场，558原pure148311181508实际7/10/11成功、12因200386926 B超限失败；原ZIP16287706341/185361 B/5ca4868f…保全，整件JSON交付准备中，新数仍未收到。收到实场后按原余力/位移/配对功趋势判断未来方向，不自动续机械小步。
+657541/job148131885693实际Step7于12:21:59结束，10/11成功、12失败；ZIP16283086406/8562511 B/40522801…已绑定原10789733…pure。558只替原699188a6模板的expected_execution/archive，旧42步、r8=.03994475822168771与i42进度仍为上一次有效场，558原pure148311181508实际7/10/11成功、12因200386926 B超限失败；原ZIP16287706341/185361 B/5ca4868f…保全，560已派完整原JSON交付，原233fdd87薄入口只改实际ZIP/合计预算两边界，新数仍未收到。收到实场后按原余力/位移/配对功趋势判断未来方向，不自动续机械小步。
 
 ## 已启动557与其它原运行
 
@@ -18,6 +18,6 @@ H2 551/job148224247446与H8free548/job148197242752，根13:08:15都查为原Step
 
 R35原JSON固定08e45ca438296fca01197e9a41bd03348090b57c，results/runs/48067951205/extension-35-rules-refresh/output/rules.json，1548 B/0f4a992b…。两库实际pull13:03:23.391912/13:03:27.312720 UTC，三README未变。下一13:43:23.391请求job148317388029，期限14:03:23.391。原生13:24:09再试；已于12:52:09确认环境不可用。
 
-第三页34→74，另40份旧Q1–5读取/核对记录正文726961 B固定dd403dbb…，净减685669 B；原34条/entry_sources与第一Step6 hook不动。本提交master不改。原当前科学actual/restore完整。旧RUN_LOG/REPRODUCE在固定15c7…，当前入口列三签。数组仅Actions/脚本/哈希，整件小UTF8经集成，非快进按真实main重合，不强推。
+第三页34→74，另40份旧Q1–5读取/核对记录正文726961 B固定dd403dbb…，净减685669 B；原34条/entry_sources与第一Step6 hook不动。559未改master；560 master唯一657原JSON交付，两Step6仅加第16个确切CASE，原15项不变。原当前科学actual/restore完整。旧RUN_LOG/REPRODUCE在固定15c7…，当前入口列三签。数组仅Actions/脚本/哈希，整件小UTF8经集成，非快进按真实main重合，不强推。
 
 保守余力上界超阈只说明暂不能确认驻定，不等同真实旧列超阈。capacity_review_447保留全局工作。15核心helper固定29260934c5d67347a6234977bf6498b9c2f03714，notes/transport_helpers_after_tool_context_reset_4f20805d.json。

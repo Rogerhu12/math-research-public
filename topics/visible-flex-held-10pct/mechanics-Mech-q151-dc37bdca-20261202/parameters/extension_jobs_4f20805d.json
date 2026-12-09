@@ -1,31 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 558,
+  "batch": 560,
   "jobs": [
     {
-      "name": "measure-H060-signed-M20-and-554-M28-rows-before-observing-F51-geometry",
-      "script": "measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.py",
+      "name": "receive-H080-sync657-original-558-successful-reader-JSON",
+      "script": "receive_H080_sync657_original_558_successful_reader_JSON_outputs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.json",
+        "{task}/parameters/receive_H080_sync657_original_558_successful_reader_JSON_outputs_4f20805d.json",
         "--plan-sha256",
-        "0cebe1ea4801df842855a75bb92933dac489ac829538e244ccbf81366a8ffebb",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation",
-      "script": "read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d.json",
-        "--plan-sha256",
-        "36094488bbcf0a67c3870f61f13c0f503571c842d97528c3b1b4d765a42a1977",
+        "55c63bd1dd7b2a1c85be99fd5d79b7fdfc660f99728c1489c322c6818ce03f16",
         "--grid-dir",
         "{grid}",
         "--out",
