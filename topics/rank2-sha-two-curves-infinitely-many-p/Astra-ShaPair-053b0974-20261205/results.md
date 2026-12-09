@@ -647,3 +647,8 @@
 177：两Ichino与五Wald（四个torus域、K−两标）完整L/Ad、Haar及旧norm比较，得到原单分量v(Zτ)=v(Dξ)−ν，ν=v(q−1)，Dξ=(q−λ0)/(λ0−1)−J(χ2,ξ^−2)。若Jq(2)非零，则完整全球余谱也满足v(Zrem)=v(Zτ)=1−ν<0，且v(1+Zrem/Zτ)≥ν，恰等ν仍当且仅当原U非零。Gaussian abelian ray与2^(1/p) Kummer扩张的交已付；对每个足够大研究p、每个深度都有正密度原q满足此前件。未将这个逐p辅助供给代原U的跨p非消失。
 
 [Complete proof and normalizations](results/R57-one-hundred-seventy-seventh-supplement-the-valuation-of-a-whole-rational-spectral-remainder.md) · [Exact moving-place script](scripts/r177-actual-triple-and-toric-valuation.mjs).
+
+
+## R57.176 — 两条原Hamilton行的同一整数分母
+
+[完整证明](results/R57-one-hundred-seventy-sixth-supplement-two-hamilton-rows-and-one-integral-common-numerator.md)。分别构造E137、E219的原toric二阶矩，保持真实旧向量及通常Kummer条件；非零即可分别读各原完整主部。共同depleted Petersson norm和真实old标签恒等式后，在PEL Hodge frame上逐项比较CM periods，用有限实际对角jet校准，得到固定数域中Y_t≠0与整数X=Y_tZ，高度≤2t logt+O(t)。双行子式Δ的全部全局成本≤4t logt+O(t)，双usual无限迫vΔ≥2vY+3(1+v_p t)，无条件为2vY+2(1+v_p t)。尚未证明Δ非零或净跨素数预算。root全文复核，并亲读Eischen §§3.1–3.3及Fonseca §5的适用范围。

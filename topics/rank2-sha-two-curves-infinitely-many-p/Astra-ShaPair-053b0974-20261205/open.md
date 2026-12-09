@@ -75,3 +75,8 @@ R159真二维Katz为ZG，G∈(X,Z)^s，s为原usual corank；control、shifted-F
 ## 分工
 
 root整合真正共同源、算术归一、非零对象及净预算，并负责唯一tree/ref/issue写入；original继续原完整周期与实际余谱；literature继续两个原Mellin和174后的两原Hamilton来源；global仅做全局文献、量词、缺口和跨会协调。任何新参考或一个谱项非零，都须重新检查是否读到原指定量和无穷不同p。
+
+
+### R57.176：真实共同子式的剩余任务
+
+两原Hamilton行现在使用同一非零Y_t；整化后的Δ_{t,c}=X_A,t,1 X_B,t,barc−X_B,t,1 X_A,t,barc满足完整条件/无条件估值，且高度上界已包括全部未除阶乘和固定period成本。有限old标签和为零不推出Δ非零，也不允许跨不同p平均。待做：证明某个实际Δ非零并取得足够的统一净预算，或直接控制原二阶矩。共同Y_t在研究处是否单位须另给原Katz插值证明，当前不得据此抹去2v(Y_t)。

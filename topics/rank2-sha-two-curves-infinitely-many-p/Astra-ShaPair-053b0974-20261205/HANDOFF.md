@@ -20,7 +20,9 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期和真实�
 
 165/167：同一primitive三元组与固定disc3四元数向量读完整原二阶矩𝓜，min(v_pS_r,r−1)=min(v_p𝓜,r−1)。任一深度失败即两原usual完整主部有限。168/170的固定level、Cartier/Legendre selector和Gaussian carry给O_X(p)窗及同一p-free区间分母，但Tπ仍随π变，不是同一个非零整数。
 
-172/174：两个Gaussian middle theta的全部ordinary旧复制已同定，两端字面含原复中央零值。对全部正4|t给固定A_t∈Q、B_t,c∈Q(i)，c只有限old类；研究p−1|t时𝓜=0迫vπ(αA_t+B_t,c)≥3(1+v_p t)，并保全Qp极限。固定权1正交芽F₁/F₂,c与固定权2Gaussian芽G给A_t=F₁[t,t]/(C_S binom(2t,t)G[2t])，B同分母，C_S=816/(851π_circ)，G[2t]>0。全部旧cosets/imprimitive、κ1常数和二项式保留；分子非消失及共同算术成本仍待推进。176正处理两原Hamilton行与CM框架；178正核同一全格点sum的实际酉群section。
+172/174：两个Gaussian middle theta的全部ordinary旧复制已同定，两端字面含原复中央零值。对全部正4|t给固定A_t∈Q、B_t,c∈Q(i)，c只有限old类；研究p−1|t时𝓜=0迫vπ(αA_t+B_t,c)≥3(1+v_p t)，并保全Qp极限。固定权1正交芽F₁/F₂,c与固定权2Gaussian芽G给A_t=F₁[t,t]/(C_S binom(2t,t)G[2t])，B同分母，C_S=816/(851π_circ)，G[2t]>0。全部旧cosets/imprimitive、κ1常数和二项式保留；分子非消失及共同算术成本仍待推进。176已完成两原Hamilton行与CM框架，详下；178正核同一全格点sum的实际酉群section。
+
+176：两个原Hamilton旧向量逐地给出，各自二阶矩非零即对应usual完整主部有限。两行全部旧projection共用同一depleted norm，实际old标签有Σ_{a(c)=b(c)=−1}B_{B,t,c}=0。PEL Hodge frame、CM线性坐标与有限真实jet校准给同一固定数域整数Y_t≠0、X_{d,t,s}=Y_tZ_{d,t,s}，高度≤2t logt+O(t)。真双行子式Δ高度≤4t logt+O(t)；双usual无限迫vΔ≥2vY+3(1+v_p t)，无条件为2vY+2(1+v_p t)。全部period、undivided factorial及坏处分母已付；Δ非零仍未知。
 
 163/164/169/171/173：真原angular U进入Hilbert两CM标A,B；A−B参考非零。一个真实3-edge向量已给I_F(g)/I_K′(g)=ξ(−2/3)(A+B)/(12P_M)，P_M/(A−B)为研究单位。v原比≥1，恰1当且仅当U modp非零。两个dyadic必须耦合，χ5χq双伴侣先保全；5处真trace和平移平均另给非零quartic参考−2i，但未控制原总和。
 
@@ -42,10 +44,10 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期和真实�
 
 source61 run48244196802/job148098512376真实partial clone/pull两库成功，root 2026-12-09 06:34:09 UTC全文读，clean，三规则不变。[完整收据与Taylor定理范围](notes/source-sync61-and-the-actual-cm-taylor-congruences-20261209.md)。下次actual pull截止07:31:14/07:33:48 UTC；source62已于2026-12-09 07:10:16 UTC请求；实际完成另记。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
-06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近06:27:35 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
+06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近source62期间07:11 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
-175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+177提交e569f5edc5bd3ccae661118b1864ee8f97d53da4已报issue85 7543245947；175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 519ff62f14ac683d3edc2eb49822e5a2b1b0d2b2
-- api_fallback_checked_utc: 2026-12-09 07:10:17 UTC
+- api_fallback_checked_commit: 9ddab45b35569f48f544ed9ca224c5faa9b323ea
+- api_fallback_checked_utc: 2026-12-09 07:13:22 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
