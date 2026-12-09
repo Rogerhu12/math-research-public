@@ -207,7 +207,7 @@ def prepare_depth_derivatives(low,high,h):
     for order in range(1,len(low)):nets.append((nets[-1][1:]-nets[-1][:-1])*(len(low)-order)/ai(h))
     return nets
 
-def correction_models(nets,moments,h,R,N,nz,izpart,sl):
+def correction_models(nets,moments,h,R,N,nz,izpart,sl,depth_moments=None):
     t=I(2*izpart+1)/(2*nz);hu=ai(arb.pi()/N);hz=ai(h)/(2*nz)
     orders=[(oz,ou) for oz in range(3) for ou in range(4-oz)]
     evaluated={j:evaluate_net(net[:,:,:,sl],t) for j,net in enumerate(nets)}
@@ -222,8 +222,12 @@ def correction_models(nets,moments,h,R,N,nz,izpart,sl):
                 for k in range(3):
                     if i+j<=Q:coefficients[k][INDEX[(i,j)]]=value[k]
                     else:omitted[k]=uadd(omitted[k],value[k].mag())
-        bounds=I(moments[:,ou+lu+1,:])
-        for order in range(oz):bounds=(bounds[1:]+bounds[:-1])*(len(moments)-1-order)/ai(h)
+        if depth_moments is None:
+            bounds=I(moments[:,ou+lu+1,:])
+            for order in range(oz):bounds=(bounds[1:]+bounds[:-1])*(len(moments)-1-order)/ai(h)
+        else:
+            # Exact Fourier depth differences are formed before absolute moments.
+            bounds=I(depth_moments[oz,:len(nets)-oz,ou+lu+1,:])
         rem=(I(np.max(bounds.hi,axis=0))*hu**(lu+1)/math.factorial(lu+1)/(ai(R)**ou)).hi
         result[(oz,ou)]=[T.poly(coefficients[k],uadd(omitted[k],rem[k])) for k in range(3)]
         tails[str((oz,ou))]=max(float(uadd(np.max(omitted[k]),rem[k])) for k in range(3))
@@ -256,105 +260,101 @@ def materialize_entry_jets(F,z):
         (2,1):scale(add(add(scale(fx,T(6)),scale(fxz,6*z)),scale(fxzz,z.square())),z)}
     return jets,(D,Dx,Dz)
 
-def entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta):
+def entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta,inverse_k=None,inverse_J2=None):
     D,Dx,Dz=entry
+    p=T(1)/k if inverse_k is None else inverse_k
+    invJ2=T(1)/J2 if inverse_J2 is None else inverse_J2
     m2=dot(D,N);m2x=dot(Dx,N)+dot(D,Nx);m2z=dot(Dz,N)+dot(D,Nz)
-    n2=(z.square()*m2.square()-lam.square())/k
-    n2x=2*z.square()*m2*m2x/k-(z.square()*m2.square()-lam.square())*kx/k.square()
-    R2d=(2*m2+z*m2z-z*n2x/J2+2*beta*z*m2)/lam
-    ratio=z*m2/lam;p=T(1)/k
+    numerator=z.square()*m2.square()-lam.square()
+    n2x=2*z.square()*m2*m2x*p-numerator*kx*p.square()
+    R2d=(2*m2+z*m2z-z*n2x*invJ2+2*beta*z*m2)/lam
+    ratio=z*m2/lam
     r=(T(1)+ratio)*p;s=(T(1)-ratio)*p
-    px=-kx/k.square();qx=(z/lam)*(m2x-m2*kx/k)/k
-    weighted=(kappa/k).square()
+    px=-kx*p.square();qx=(z/lam)*(m2x-m2*kx*p)*p
+    weighted=(kappa*p).square()
     wr=weighted*(-(T(1)+ratio)*R1+k*R2d)
     ws=weighted*(-(T(1)-ratio)*R1-k*R2d)
     return p,r,s,px+qx,px-qx,wr,ws
 
 
 def prices(jets,base,z,R,entry_mode=False):
-    """Natural cross form and stable geometry; all operations enclose boxes."""
+    """Natural cross form and stable geometry, with identical denominators reused."""
     entry=None
     if entry_mode:jets,entry=materialize_entry_jets(jets,z)
     G0,T0,TT0,TTT0=base;zero=T(0);one=T(1);ey=[zero,one,zero]
-    lam=T(3)/25;c=lam.square()/6;J2=one+c*z**4;J=J2.sqrt()
-    j=2*c*z**3;Jz=j/J;beta=j/J2;d=lam*z
-    ellz=one/J;ellzz=-j/(J2*J)
+    lam=T(3)/25;c=lam.square()/6;z2=z.square();z3=z2*z;z4=z2.square()
+    J2=one+c*z4;J=J2.sqrt();invJ=one/J;invJ2=one/J2
+    j=2*c*z3;beta=j*invJ2;d=lam*z
+    ellz=invJ;ellzz=-j*invJ2*invJ
     dx=vector(jets[(0,1)]);dz=vector(jets[(1,0)])
     dxx=vector(jets[(0,2)]);dxz=vector(jets[(1,1)]);dzz=vector(jets[(2,0)])
     dxxx=vector(jets[(0,3)]);dxxz=vector(jets[(1,2)]);dxzz=vector(jets[(2,1)])
     Xx=add(T0,dx);Xz=add(scale(ey,ellz),dz)
-    Xxx=add(TT0,dxx);Xxz=dxz;Xzz=add(scale(ey,ellzz),dzz)
-    # True arclength identities |T0|=1, T0_y=0 and TT0=kappa*N0
-    # are proved for the retained waist, not inferred from samples.
+    # Exact arclength identities are inherited from the retained true waist.
     N0=cross(T0,ey)
     kappa=T0[0]*TT0[2]-T0[2]*TT0[0]
     kp=T0[0]*TTT0[2]-T0[2]*TTT0[0]
-    e=2*dot(T0,dx)+dot(dx,dx)-c*z**4
+    e=2*dot(T0,dx)+dot(dx,dx)-c*z4
     f=dot(T0,dz)+ellz*dx[1]+dot(dx,dz)
     h=2*ellz*dz[1]+dot(dz,dz)
     ex=2*dot(TT0,dx)+2*dot(Xx,dxx)
-    ez=2*dot(Xx,dxz)-4*c*z**3
+    ez=2*dot(Xx,dxz)-4*c*z3
     fx=dot(TT0,dz)+dot(T0,dxz)+ellz*dxx[1]+dot(dxx,dz)+dot(dx,dxz)
     fz=dot(T0,dzz)+ellzz*dx[1]+ellz*dxz[1]+dot(dxz,dz)+dot(dx,dzz)
     hx=2*ellz*dxz[1]+2*dot(dz,dxz)
     hz=2*ellzz*dz[1]+2*ellz*dzz[1]+2*dot(dz,dzz)
-    E=J2+e;F=f;GG=one/J2+h
-    # Expand det around the exactly known cylindrical background.
-    det_minus_base=(e+c*z**4)/J2+J2*h+e*h-f.square()
-    det=one/J2+det_minus_base;sdet=det.sqrt();sE=E.sqrt()
+    E=J2+e;F=f;GG=invJ2+h
+    det_minus_base=(e+c*z4)*invJ2+J2*h+e*h-f.square()
+    det=invJ2+det_minus_base;sdet=det.sqrt();sE=E.sqrt()
+    invsdet=one/sdet;invdet=invsdet.square()
+    invsE=one/sE;invE=invsE.square()
     correction=add(add(cross(T0,dz),scale(cross(dx,ey),ellz)),cross(dx,dz))
     ellz_minus_sdet=-det_minus_base/(ellz+sdet)
-    deltaN=scale(add(correction,scale(N0,ellz_minus_sdet)),one/sdet)
+    deltaN=scale(add(correction,scale(N0,ellz_minus_sdet)),invsdet)
     N=add(N0,deltaN)
     L=kappa+dot(TT0,deltaN)+dot(dxx,N)
-    m=dot(dxz,N)
-    Nc=ellzz*deltaN[1]+dot(dzz,N)
-    k=L/J2
+    m=dot(dxz,N);Nc=ellzz*deltaN[1]+dot(dzz,N);k=L*invJ2
     if np.any(k.lo<=0) or np.any(kappa.lo<=0):raise ArithmeticError("The true cell positive k or kappa is unresolved")
-    n=(m.square()-d.square())/k
-    Nx=scale(add(scale(Xx,GG*L-F*m),scale(Xz,E*m-F*L)),-one/det)
-    if entry_mode:Nz=scale(add(scale(Xx,GG*m-F*Nc),scale(Xz,E*Nc-F*m)),-one/det)
+    inverse_k=one/k;inverse_k2=inverse_k.square();m2_minus_d2=m.square()-d.square()
+    n=m2_minus_d2*inverse_k
+    Nx=scale(add(scale(Xx,GG*L-F*m),scale(Xz,E*m-F*L)),-invdet)
+    if entry_mode:Nz=scale(add(scale(Xx,GG*m-F*Nc),scale(Xz,E*Nc-F*m)),-invdet)
     small_xx=sub(dxx,scale(deltaN,kappa))
-    kx=(kp+dot(TTT0,deltaN)+dot(dxxx,N)+dot(Nx,small_xx))/J2
-    mx=dot(dxxz,N)+dot(dxz,Nx)
-    nx=2*m*mx/k-(m.square()-d.square())*kx/k.square()
-    # Independently identical true-Codazzi form in small metric defects.
-    # 2*g_F*DeltaGamma is the g-covariant Koszul derivative of e.
-    def raised(a,b):return ((GG*a-F*b)/det,(E*b-F*a)/det)
+    kx=(kp+dot(TTT0,deltaN)+dot(dxxx,N)+dot(Nx,small_xx))*invJ2
+    def raised(a,b):return ((GG*a-F*b)*invdet,(E*b-F*a)*invdet)
     dGxx=raised(ex/2+J2*j*F,fx-ez/2+J2*j*h)
     dGxz=raised(ez/2-beta*e,hx/2-beta*F)
-    dGzz=raised(fz-hx/2+beta*F,hz/2+beta*h)
     delta_n=J2*Nc-n
-    delta_nx=J2*(ellzz*Nx[1]+dot(dzz,Nx)+dot(dxzz,N))-nx
-    R1_connection=beta*delta_n+(dGxz[0]*L+dGxz[1]*m-dGxx[0]*m-dGxx[1]*Nc)/J2
-    R2_connection=delta_nx/J2+dGzz[0]*L+dGzz[1]*m-dGxz[0]*m-dGxz[1]*Nc
-    # Preserve the shared polynomial variables through the small-Codazzi form.
-    R1=R1_connection;R2=R2_connection
+    R1=beta*delta_n+(dGxz[0]*L+dGxz[1]*m-dGxx[0]*m-dGxx[1]*Nc)*invJ2
     if entry_mode:
-        p,r,s,rx,sx,wr,ws=entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta)
+        p,r,s,rx,sx,wr,ws=entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta,inverse_k,invJ2)
     else:
-        p=one/k;qoverd=m/(d*k);r=p+qoverd;s=p-qoverd
-        px=-kx/k.square();qxoverd=(mx-m*kx/k)/(d*k)
+        mx=dot(dxxz,N)+dot(dxz,Nx)
+        nx=2*m*mx*inverse_k-m2_minus_d2*kx*inverse_k2
+        delta_nx=J2*(ellzz*Nx[1]+dot(dzz,Nx)+dot(dxzz,N))-nx
+        dGzz=raised(fz-hx/2+beta*F,hz/2+beta*h)
+        R2=delta_nx*invJ2+dGzz[0]*L+dGzz[1]*m-dGxz[0]*m-dGxz[1]*Nc
+        invd=one/d;p=inverse_k;qoverd=m*invd*p;r=p+qoverd;s=p-qoverd
+        px=-kx*inverse_k2;qxoverd=(mx-m*kx*p)*invd*p
         rx=px+qxoverd;sx=px-qxoverd
-        weighted_factor=(kappa/k).square()
-        wr=weighted_factor*(-(one+m/d)*R1+(k/d)*R2)
-        ws=weighted_factor*(-(one-m/d)*R1-(k/d)*R2)
-    invspeed_diff=-e/(J*sE*(J+sE))
-    speed_det_diff=J2*(F.square()-E*h)/(sdet*(sE+J*sdet))
-    delta_n=J2*Nc-n
-    omega=(hx-F*(2*j+ez)/E)/(2*sdet)
+        weighted_factor=(kappa*p).square();ratio=m*invd
+        wr=weighted_factor*(-(one+ratio)*R1+k*invd*R2)
+        ws=weighted_factor*(-(one-ratio)*R1-k*invd*R2)
+    inv_sum_speed=one/(sE+J)
+    inv_sum_det_speed=one/(sE+J*sdet)
+    defect_det=F.square()-E*h
+    invspeed_diff=-e*invJ*invsE*inv_sum_speed
+    speed_det_diff=J2*defect_det*invsdet*inv_sum_det_speed
+    omega=(hx-F*(2*j+ez)*invE)*invsdet/2
     cm=m*invspeed_diff
-    cn=Nc*speed_det_diff-F*m/(sE*sdet)+delta_n/J
+    cn=Nc*speed_det_diff-F*m*invsE*invsdet+delta_n*invJ
     frame=norm([omega,cm,cn])*T(2).sqrt()
-    bx=T(-e.mag(),e.mag())/(sE+J)
-    bz=norm([F/sE,-(J2*(F.square()-E*h))/(J*sE*(J*sdet+sE))])
-    bxx=norm([ex/(2*sE),sE*(fx-ez/2)/sdet-F*ex/(2*sE*sdet)-j*speed_det_diff])
-    bxz=norm([j*invspeed_diff+ez/(2*sE),(E*hx-F*(2*j+ez))/(2*sE*sdet)])
-    bzz=norm([(fz-hx/2)/sE,-j*speed_det_diff/J2.square()+sE*hz/(2*sdet)-F*(fz-hx/2)/(sE*sdet),delta_n/J2])
-    row=(e/J2).mag()+f.mag()
-    row=np.maximum(row,(h*J2).mag()+f.mag())
-    # The row additions above also need a final outward rounding.
-    row=up(row)
+    bx=T(-e.mag(),e.mag())*inv_sum_speed
+    bz=norm([F*invsE,-J*defect_det*invsE*inv_sum_det_speed])
+    bxx=norm([ex*invsE/2,sE*(fx-ez/2)*invsdet-F*ex*invsE*invsdet/2-j*speed_det_diff])
+    bxz=norm([j*invspeed_diff+ez*invsE/2,(E*hx-F*(2*j+ez))*invsE*invsdet/2])
+    bzz=norm([(fz-hx/2)*invsE,-j*speed_det_diff*invJ2.square()+sE*hz*invsdet/2-F*(fz-hx/2)*invsE*invsdet,delta_n*invJ2])
+    row=up(np.maximum((e*invJ2).mag()+f.mag(),(h*J2).mag()+f.mag()))
     return dict(weighted_source=np.maximum(wr.mag(),ws.mag()),B=np.maximum(rx.mag(),sx.mag()),
         minimum_reciprocal=np.minimum(r.lo,s.lo),maximum_reciprocal=np.maximum(r.hi,s.hi),
         p_lower=p.lo,k_abs=k.mag(),m_abs=m.mag(),n_abs=n.mag(),

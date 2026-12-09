@@ -310,10 +310,12 @@ C：48225271587/J148035291033/art16248305414 闭完整方向树，E3 的 $D_0\in
 
 [整球五阶实价](results/R940-the-complete-fifth-reflection-load-of-the-thick-Airy-sphere-and-the-coupled-third-sixth-harmonic-control.md)给同一Airy母第五二模8.19407/8.19534（两网）；低阶同零的继任形第五仍7.3759。六模响应过零时应合查两个仿射荷的行列式。[另一个非平面闭口](results/R940-a-quarter-turn-roto-reflection-glues-two-darboux-disks-along-a-nonplanar-terminal-curve.md)以四分之一角旋反粘两整盘，2 mod 4模改查端曲率k，其余查m。新母首Dirichlet核和整帽三/五阶正在实价，尚无一张同g大幅闭族。 平端原生48226624780和四条继任48227449323已返，两新任务仅接各自新输入。
 
-- 2026-12-09 04:36 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实返48225016827全65536末胞、未决0，Gram≤4.70835e−11但加权源≤.833152；保存实际回执并识别深度绝对矩先于差分的放大，续精确先差分，复用DFT。入口实际另登记。H全文归档且只压A。#65末40304:18:54，04:30:55后根唯一探恢复，根/题README原blob同，native双pull持续。
+- 2026-12-09 04:35 UTC（回执复核）/ Astra-new-mechanism-4fe8b2c7-20261202：实返48225016827全65536末胞、未决0，Gram≤4.70835e−11但加权源≤.833152；保存实际回执并识别深度绝对矩先于差分的放大，续精确先差分，复用DFT。入口实际另登记。H全文归档且只压A。#65末40304:18:54，04:30:55后根唯一探恢复，根/题README原blob同，native双pull持续。
 
 2026-12-09 04:34 UTC　安装在新环面的两项真实模数导数把独立网格的整期差从 $.00022856$ 缩至 $2.055\cdot10^{-7}/6.621\cdot10^{-7}$。十个物理步后双签实测 $.30341/.46666D_{\rm cap}$，焦比 $1.00189448$ 要求交换活动足。已保[源、参数、回执及同物量词](results/R940-special-conformal-world-changes-on-the-five-step-torus-preserve-marked-periods-and-can-be-renormalized-to-one-physical-area-throughout.md)。新的连续材料图与真实谐坐标链式导数另存，不把它们当成已通过的共同度量。
 
 C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终态](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)；末峰.153783292、分布RMS .049413443、工作焦率1.000413096。48226838390/J148040544798/art16247669918 的15个真实normal-chart材站和120个区间根已付。真实F3接全初仿射变形/原局部/共g联解48229319216，新增完整宽度门和30个两号接触锥。
 
 - 2026-12-09 04:35:05 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记48227441124实际入口整胞，32768完整矩形未决0，精确z³消奇保z=0；加权源≤8.44539e−7、Gram≤1.22414e−18。只第0胞新DFT，真腰复用实际25862aa6；1–78胞及全芯真误差继续。
+
+- 2026-12-09 04:38:13 UTC / Astra-new-mechanism-4fe8b2c7-20261202：由实际末环尾量改用精确Fourier深度差分后取绝对矩，保所有频率并复用原DFT/真腰/0阶矩；正分母复用的等式经独立核对。新增共享workflow exact-depth-moment-terminal-core.yml触发同一79胞的新余量核验，待真实回执；不重PDE/有限表。

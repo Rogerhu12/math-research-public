@@ -1,0 +1,95 @@
+{
+  "source_script": "scripts/r940_tighten_the_actual_terminal_ring_with_exact_Fourier_depth_moments.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+    "scripts/directed_waist_primitives.py": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+    "scripts/direct_core_certificate.py": "69f715e131e382eb7897addc72614dcaca1aecad",
+    "scripts/natural_cross_form_gc_defects.py": "57f7a6793fcf3e5704cc0c81ccd7d79166fb7676",
+    "scripts/directed_core_ring.py": "26afe3656053b8754ad4a804ceff03db63e85f1a"
+  },
+  "dependency_source_paths": {
+    "scripts/common_variable_core.py": "scripts/r940_tighten_the_retained_terminal_core_with_common_variable_Taylor_models.py"
+  },
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "position_member": "position_parent/actual-position-consistent-Fourier-shared-depth-core.npz",
+  "position_sha256": "3e8d96dc3007e2d62d22ef9b7bdf3409668c31f6aea6c960c9c75e8211491d80",
+  "position_parent_trigger": "32c603479296b50c61e2083cf1ef14d695460c14",
+  "position_parent_source_blob": "57c1609b43500b8053bf26b8b78e9deaa33433af",
+  "waist_Taylor_member": "directed_parent/actual-true-waist-common-variable-Taylor-models.npz",
+  "waist_Taylor_sha256": "25862aa60df444385a47c1c00db4ef9a77e02d19dbed6f6c8bc55b86d45513a9",
+  "precision_bits": 192,
+  "total_Taylor_degree": 6,
+  "depth_subdivisions": 4,
+  "angular_batch": 256,
+  "seconds_budget": 2400,
+  "await_actual_parent": {
+    "run": 48225016827,
+    "trigger": "bf65b9aaa65ab62c37ca5106f7cbfc80b6192722",
+    "source_blob": "67686135baea990edebe861f45927af5d2961099",
+    "run_attempt": 1,
+    "artifact_name": "actual-common-variable-terminal-core-48225016827-1",
+    "maximum_wait_seconds": 7200,
+    "members": [
+      "actual-true-waist-common-variable-Taylor-models.npz",
+      "actual-common-variable-terminal-ring-summary.json",
+      "receipt.json"
+    ],
+    "artifact_id": 16247976821,
+    "artifact_bytes": 17573625,
+    "artifact_sha256": "c32afb3fba042f5152b114268393a8f7432bbe09888c7ee76aa0fec3ce5c1e48"
+  },
+  "restore": [
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48213277418,
+      "trigger": "32c603479296b50c61e2083cf1ef14d695460c14",
+      "artifact_id": 16241956811,
+      "artifact_bytes": 235147401,
+      "artifact_sha256": "38fa24dd1890fd2a7ca1d86d81f3a1f7e16ae0d4e64e04b4dca8865bcedb28e2",
+      "members": [
+        "actual-position-consistent-Fourier-shared-depth-core.npz",
+        "receipt.json"
+      ],
+      "destination_subdir": "position_parent"
+    },
+    {
+      "run": 48222822688,
+      "trigger": "0eba7305d4dfb2163df19f98a9bfbfefa9c6dff2",
+      "artifact_id": 16246636000,
+      "artifact_bytes": 89244520,
+      "artifact_sha256": "6d915fd564d4ff95410287996a3ae7831ae260e3fc7f157b9bd7b0e8a3ac5f31",
+      "members": [
+        "actual-certified-angular-Fourier-Taylor-controls.npz",
+        "actual-complete-depth-ring-summary.json",
+        "receipt.json"
+      ],
+      "destination_subdir": "fourier_parent"
+    }
+  ],
+  "scope": "Tighten only the remaining wide full-cell GC envelopes of the same frozen terminal ring after the actual common-variable run 48225016827 identified excessive depth-jet remainders. Reuse every paid DFT coefficient interval and all true-waist Taylor data. Newly form the first and second depth derivatives of the exact Fourier Bernstein control nets in 192-bit complex balls before summing absolute full-frequency moments; retain all 8193 slots including the real Nyquist convention. Reuse paid zeroth depth-order moments. Propagate these new remainder bounds through the same total-degree-six common-variable representation, reusing identical positive denominators to avoid redundant inverse work. No position, mode set, PDE, finite profile, original DFT or true-waist Taylor construction is repeated or changed. Report actual new bounds, input remainders and any unresolved rectangles; no whole-core bridge or completed closed family is inferred.",
+  "Fourier_cache_member": "fourier_parent/actual-certified-angular-Fourier-Taylor-controls.npz",
+  "Fourier_cache_sha256": "aa709942964181453d182bfe791f8eb45dd35230dd62193fa5cb5e780812e43e",
+  "Fourier_parent_trigger": "0eba7305d4dfb2163df19f98a9bfbfefa9c6dff2",
+  "Fourier_parent_source_blob": "26afe3656053b8754ad4a804ceff03db63e85f1a"
+}
