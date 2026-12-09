@@ -1,39 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4f42dc41457c820caae02881229d0eac845b9a7a",
+  "reviewed_commit": "992cdc54f0fa35f17d8817c7fb3700f49346238e",
   "supplements": [
     {
-      "number": 1551,
-      "source": "notes/2026-12-09-thirteen-fixed-rank-one-twists-detect-the-strict-mordell-weil-line-by-anticyclotomic-heights.md",
-      "source_blob": "b1e173cdcb185fa6f317edbd07a0584a4f205f7d",
-      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
-      "title": "Thirteen fixed rank-one twists detect the strict Mordell–Weil line",
-      "summary": "以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。"
-    },
-    {
-      "number": 1551,
-      "source": "notes/2026-12-09-a-classical-anticyclotomic-boundary-whose-kernel-is-the-rational-tate-module-of-the-original-tate-shafarevich-group.md",
-      "source_blob": "086e63f533459d8424b84c6498d16400721b5595",
-      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
-      "title": "A classical anticyclotomic boundary with kernel equal to the original rational Tate–Shafarevich module",
-      "summary": "用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。"
-    },
-    {
       "number": 1550,
-      "source": "notes/2026-12-09-higher-integral-galois-differences-of-a-fixed-elliptic-function-in-the-opposite-division-tower.md",
-      "source_blob": "9b245b4436b3e8f135e15d8fc4fb38c5b9d91fa1",
+      "source": "notes/2026-12-09-the-diagonal-integral-galois-difference-on-simultaneous-opposite-ordinary-division-towers.md",
+      "source_blob": "36d0f2825bfaf691ad6ce2ee7fc86813f2f1968b",
       "result": "results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md",
-      "title": "Higher integral Galois differences of the original function in the opposite division tower",
-      "summary": "原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。"
-    },
-    {
-      "number": 1551,
-      "source": "notes/2026-12-09-a-rank-one-robert-norm-ideal-and-the-full-graded-class-group-dual-to-the-original-rational-sha.md",
-      "source_blob": "c63b0250558f8a2948a1bf50c8edb218e67b287b",
-      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
-      "title": "A rank-one Robert norm ideal and the full class-group quotient dual to the original rational Sha",
-      "summary": "真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。"
+      "title": "The original integral Galois difference on simultaneous opposite division towers",
+      "summary": "用同一固定 G 和共同相容 CRT 除点，将全体单塔四阶门准确提升为真正混合塔的对角整差分；支付全部 parent Euler 因子、其他 wild 分量的整可逆性及真实 ρ_i 迹，相容三级原像均为实际 S 整数。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1552,
+      "source": "notes/2026-12-09-the-full-cartier-image-of-the-marked-unary-theta-form-and-its-canonical-isogeny-through-the-first-divided-coefficient.md",
+      "source_blob": "d3083a2f7e267001eee647875b6a08e612a7ff34",
+      "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
+      "title": "The full Cartier image and the original inert first Bockstein",
+      "summary": "原完整 unary theta 的 canonical isogeny trace 给原中心准确6p阶 Cartier 零；节点极界、Riccati 方程及真实 trace 第一变分消去所有未知 Frobenius/Hodge 项。原 N_p(0) mod p 成为同一固定旧标记函数、单个 Jacobi–Padé 行、短补周期对数的两个明确有限域系数之差，所有除p边界保留。"
+    }
+  ]
 }
