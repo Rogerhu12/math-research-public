@@ -500,3 +500,8 @@
 ## 第149补篇
 
 [149：同一固定old二次标对经每个真norm-q四元数行，同时读取完整source和Miller目标；同一实际整数三元壳n·n=219q²保mod8原色及真实Lang号−χ(n_i n_j)。全部非q良位的linear-factor估值恰为同一个moving标对被固定矩阵交换的深度；commutator四倍、双旗首项和所有反号均保。进一步去根式得(B/C¹²)^N=f0^(−12b) red(H_q^N V_q^(6b))，H_q∈Q×、V_q∈Q(i)范数1。其全球S-unit化会分别约束两部，但不是所需单𝔮比较的必要条件；净交数相消及固定phase尚未证。](results/R57-one-hundred-forty-ninth-supplement-one-original-cm-pair-and-one-ternary-hecke-orbit-for-the-complete-discrepancy.md)
+
+
+## 第150补篇
+
+[150：在真正148原普通线中逐项构造6个moment，精度T³/T²/T，全部权只需p²层。统一Γ逆作用与正Up作用，保真实u=barπ[barπ]；每p同一个48(p+1)维scalar Manin矩阵逐次重建h0/h1/h2，缺陷、Fermat商/carry、plus、Up及C0归一全显式。存在来自原线，唯一性来自scalar α plus恰一维，归一杀核；故两完整原M₂ modp由同一系统精确给出，219保1/2。另给degree≤26的广义α投影。四p数值仅审核，尚未排无界p上两原坐标同时零，也不排modp零但Qp非零。](results/R57-one-hundred-fiftieth-supplement-one-finite-modular-symbol-system-for-both-original-quadratic-coefficients.md)

@@ -52,6 +52,8 @@ R140已给真实[π]的规范自反商、两个旧轨相反的Hermite乘数，�
 
 R148已用真正d=1完整级数建立共同整单位分母，两个原比严格落在同一全ordinary同调Λ线；它们是固定闭cusp cycles C137和C876在真基C0下的坐标（第二条保因子2）。所以可直接研究这两个确切固定路径的T²坐标。full Hecke Λ-rank one并不把cusp integrals变成有限固定Hecke trace多项式，尚未排两坐标同时T⁴。两个quarter-weight原值虽已严格在K且非零，完整变分母与高阶极点仍使其p估值可≥4；固定数域及复Euler-product近1不提供所需估值上界。
 
+R150已付完整原T²的有限scalar读取：同一个48(p+1)维Manin矩阵经三个精确inhomogeneous层给两个坐标，真Fermat商与carry项都在；6-moment/degree≤26 α投影没有丢低块。还需证明这两个具体输出对无穷不同p不同时为零，或在双modp零时用首目标较弱的Qp非零入口。矩阵、输入数、真实对数和carry随p变化；有限维/可算性不等于固定数域上的有限Frobenius判据，四数值例不作无穷供给。
+
 ## 同一真实Padé子式的净乘积公式预算
 
 本项不再含“寻找原生零阶估计”的缺口。1d6e R1（4b71048c4221be8ed1e94a73f3762f7e2458e905）已给九块真列的同一贪心非零子式、$J=O(L+1)$及复绝对值上界。9c7e R1（1d6d72c7c77f7b334b2e9ba3e71b71feaa9736bf）已给它的逐有限处分母和真实共振层分子扣除。f8 R1（f46d150bd155503609a98306a5ed279882d78393）又压缩真实移位jet的逐素分母；来源和适用范围见[同步51笔记](notes/source-sync51-and-the-native-determinant-budget-20261208.md)。

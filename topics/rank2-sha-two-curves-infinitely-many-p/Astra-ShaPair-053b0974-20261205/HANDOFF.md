@@ -28,7 +28,9 @@ R123–142全文与提交在归档/结果索引。保所有原标、全部余项
 
 148（382b307b205769d80b34e5b1f016e1137a90057b）：原d=1完整Mellin的常数(1−barπ⁻¹)f1(O)为整单位，故R_d=F_d/(√d F1)是真Zp[[T]]比，保完整M₂非零与估值。primitive野角色以全部dyadic常数精确对应同一ordinary CM gν；两比为固定闭plus cusp cycles C137/C0、C876/(2C0)。full localized ordinary Hecke与signed homology均秩1，C0经固定T97−98及ordinary degeneracy原始性测试确为整基。quarter weights的真原比在K且非零，有完整Euler-product大小式；变分母未控，仍允许T⁴。
 
-149：同一固定old二次标对经每个真norm-q四元数行，同时读取完整source和Miller目标；同一实际整数三元壳n·n=219q²保mod8原色及真实Lang号−χ(n_i n_j)。全部非q良位的linear-factor估值恰为同一个moving标对被固定矩阵交换的深度；commutator四倍、双旗首项和所有反号均保。进一步去根式得(B/C¹²)^N=f0^(−12b) red(H_q^N V_q^(6b))，H_q∈Q×、V_q∈Q(i)范数1。其全球S-unit化会分别约束两部，但不是所需单𝔮比较的必要条件；净交数相消及固定phase尚未证。
+149（a143f4515dd4d9fa134dd8249219b4e5919878fd）：同一固定old二次标对经每个真norm-q四元数行，同时读取完整source和Miller目标；同一实际整数三元壳n·n=219q²保mod8原色及真实Lang号−χ(n_i n_j)。全部非q良位的linear-factor估值恰为同一个moving标对被固定矩阵交换的深度；commutator四倍、双旗首项和所有反号均保。进一步去根式得(B/C¹²)^N=f0^(−12b) red(H_q^N V_q^(6b))，H_q∈Q×、V_q∈Q(i)范数1。其全球S-unit化会分别约束两部，但不是所需单𝔮比较的必要条件；净交数相消及固定phase尚未证。
+
+150：在真正148原普通线中逐项构造6个moment，精度T³/T²/T，全部权只需p²层。统一Γ逆作用与正Up作用，保真实u=barπ[barπ]；每p同一个48(p+1)维scalar Manin矩阵逐次重建h0/h1/h2，缺陷、Fermat商/carry、plus、Up及C0归一全显式。存在来自原线，唯一性来自scalar α plus恰一维，归一杀核；故两完整原M₂ modp由同一系统精确给出，219保1/2。另给degree≤26的广义α投影。四p数值仅审核，尚未排无界p上两原坐标同时零，也不排modp零但Qp非零。
 
 原E219的Φ=−π、P=(−144,1980)、Q=(507,10296)、D=iP，div fq=(q−1)D_Q−2bD_iQ。107–108的完整式(jB/12)²=γp^mark·jC²读通常Sha完整长度（允许∞）。须对无穷不同p给γ非零。109充分计数为≫X/log^(3/2)X个原q≤X有ordB>log^6X，尚未供给。
 
@@ -48,11 +50,11 @@ R123–142全文与提交在归档/结果索引。保所有原标、全部余项
 
 source55 run48208785771/job147979378799两库真实partial clone/pull；root 2026-12-09 02:00:47 UTC全文读，clean、三规则不变。[回执与文献范围](notes/source-sync55-and-the-actual-ordinary-symbols-20261209.md)。下次actual pull截止2026-12-09 02:55:59/02:58:00 UTC。每pull后只读规则差异立即照新规。
 
-native最近2026-12-09 01:43 UTC重试仍不可用（pwd未执行）；恢复优先重建两库partial checkout及git。API fresh parent不算pull；按根17小文本fallback，own-H lease，禁force。非快进立刻fresh parent/rebase重试。此前限流已恢复，142–144/145/146/147的issue85评论依次7536496288/7536610994/7536768183/7536949555，均已发送。148的issue评论01:46遇secondary403，全文保留；01:56单次重试仍secondary403，继续退避，约02:17再单试。149新增报告一并保留。
+native最近2026-12-09 01:43 UTC重试仍不可用（pwd未执行）；恢复优先重建两库partial checkout及git。API fresh parent不算pull；按根17小文本fallback，own-H lease，禁force。非快进立刻fresh parent/rebase重试。此前限流已恢复，142–144/145/146/147的issue85评论依次7536496288/7536610994/7536768183/7536949555，均已发送。148的issue评论01:46遇secondary403，全文保留；01:56单次重试仍secondary403，继续退避，约02:17再单试。149/150新增报告一并保留；原评论到147均已成功。
 01:28前后V8缓存重置，全部已证结果已提交，无丢失；root从147恢复H/open/results及发布器，子代理未刊稿从历史恢复。01:41恢复三个interrupted子代理，仍原分工。H<10KB，MD<100KB，log≤四内容行；新证明在results/。只本会目录，凭据只CLI瞬时。
 
 01:16:52全题九issue，84仍205条；01:42:59再读84的since01:16:52增量仍空。根全文读1d6e/9c7e并接用f8证明，未重复其结论。
 
-- api_fallback_checked_commit: 1557e1041e7a8e9a30e525ea6cc79b0d13568cc5
-- api_fallback_checked_utc: 2026-12-09 02:02:39 UTC
+- api_fallback_checked_commit: fe67bf8d4b29e3172aac0246b7bca4090817ca4a
+- api_fallback_checked_utc: 2026-12-09 02:08:05 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
