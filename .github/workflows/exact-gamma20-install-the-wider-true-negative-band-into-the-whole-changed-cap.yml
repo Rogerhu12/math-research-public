@@ -73,14 +73,14 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world.py
             /topics/visible-flex-new-mechanism/scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_every_increment_of_the_two_gamma20_material_shears_on_all_cartesian_knot_spans_by_linear_bernstein_rows.py
-            /topics/visible-flex-new-mechanism/params/reprice_the_complete_seventy_fifth_cap_with_its_replaced_circle_and_two_sided_physical_collar.json
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
-        with:
-          python-version: '3.12.14'
+            /topics/visible-flex-new-mechanism/params/install_the_wider_true_signed_hyperbolic_band_in_the_returned_changed_cap_and_reprice_its_complete_world.json
             /topics/visible-flex-new-mechanism/scripts/r940_put_the_wider_certified_negative_curvature_surface_into_the_complete_returned_world_and_reprice_all_real_material_tangents.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_two_sided_periodic_cauchy_solution_inside_the_repriced_closed_cap_using_integrated_jet_differences.py
             /topics/visible-flex-new-mechanism/scripts/r940_trace_the_complete_corrected_rim_orthogonal_geodesics_and_their_covariant_world_shape_response_on_the_actual_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_entire_previous_disk_registration_to_the_identity_on_the_actual_new_open_cauchy_collar.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
       - run: python -m py_compile scripts/r940_put_the_wider_certified_negative_curvature_surface_into_the_complete_returned_world_and_reprice_all_real_material_tangents.py scripts/r940_install_the_actual_two_sided_periodic_cauchy_solution_inside_the_repriced_closed_cap_using_integrated_jet_differences.py scripts/r940_trace_the_complete_corrected_rim_orthogonal_geodesics_and_their_covariant_world_shape_response_on_the_actual_cap.py scripts/r940_freeze_the_entire_previous_disk_registration_to_the_identity_on_the_actual_new_open_cauchy_collar.py  scripts/r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world.py scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py scripts/r940_bound_every_increment_of_the_two_gamma20_material_shears_on_all_cartesian_knot_spans_by_linear_bernstein_rows.py
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - uses: actions/download-artifact@v4
