@@ -1,5 +1,8 @@
 name: Refine unresolved focal cells of the actual third torus at its own diameter ratio
 on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/params/refine-the-existing-initial-torus-cells-at-the-actual-diameter.json']
   workflow_run:
     workflows: ['Bound the entire latest initial torus through an intrinsic cover and exact width']
     branches: [main]
@@ -9,7 +12,7 @@ permissions:
   actions: read
 jobs:
   refine:
-    if: github.event.workflow_run.id == 48215384430 && github.event.workflow_run.workflow_id == 446207223 && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_attempt == 1
+    if: github.event_name == 'push' || github.event.workflow_run.id == 48215384430 && github.event.workflow_run.workflow_id == 446207223 && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_attempt == 1
     runs-on: ubuntu-24.04
     timeout-minutes: 270
     steps:

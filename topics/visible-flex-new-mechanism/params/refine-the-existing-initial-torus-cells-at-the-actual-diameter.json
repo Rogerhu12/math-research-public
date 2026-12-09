@@ -1,0 +1,8 @@
+{
+  "verified_original_diameter_run": 48215384430,
+  "artifact": 16242013850,
+  "artifact_sha256": "ef55680e0a0e7bffd7ce51af3031b25c6112c5b41ef7900fa21f3a80435ba87d",
+  "base_cells": 648028,
+  "reach_required_radius_upper_exact": "476728783/500000000",
+  "source_in_35858ee3": true
+}
