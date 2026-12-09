@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 789a44bd2d6a8490bc96882f4c147fea92f52878
+      LARGER_EDIT_BLOB: df870d066830eee3e65763355255b8e7f6051faf
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -122,6 +122,15 @@ jobs:
               restored=subprocess.check_output(["node",reader,p])
               assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
               print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
+          for e in obj.get("restore_ended",[]):
+              reader=e["reader"]
+              assert reader.startswith("topics/visible-flex-larger-amplitude/scripts/") and ".." not in reader.split("/")
+              assert int(git("cat-file","-s","origin/main:"+reader))<100000
+              pathlib.Path(reader).write_bytes(git("show","origin/main:"+reader))
+              restored=subprocess.check_output(["node",reader,e["path"]])
+              assert len(restored)==e["bytes"] and hashlib.sha256(restored).hexdigest()==e["sha256"]
+              assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==e["git_blob_sha"]
+              print("RESTORED_OLDER_ADMIN",e["path"],len(restored),hashlib.sha256(restored).hexdigest())
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
@@ -144,8 +153,9 @@ jobs:
           for p,s in d["rules"].items():assert git("rev-parse","origin/main:"+p).decode().strip()==s
           hp=pathlib.Path("topics/visible-flex-larger-amplitude/HANDOFF.md")
           text=hp.read_text()
-          text,count=re.subn(r"Actual sparse clone/pull--rebase on\d{4}-\d\d-\d\d \S+ read [0-9a-f]{40}","Actual sparse clone/pull--rebase on"+now.strftime("%Y-%m-%d %H:%M:%S")+" read "+head,text,count=1)
-          assert count==1
+          matches=[v for v in text.splitlines() if v.startswith("Actual sparse clone/pull--rebase ")]
+          assert len(matches)==1
+          text=text.replace(matches[0],"Actual sparse clone/pull--rebase "+now.strftime("%Y-%m-%d")+" read"+head+" at"+now.strftime("%H:%M:%S")+",native"+os.environ["GITHUB_RUN_ID"]+". Three README diffs checked against"+d["baseline"]+". Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.",1)
           tag="Native run"+os.environ["GITHUB_RUN_ID"]+" README reads: "
           prior=next((line for line in text.splitlines() if line.startswith(tag)),None)
           trail=prior or tag+os.environ["LARGER_PULL_UTC"]+"@"+os.environ["LARGER_PULL_HEAD"]
