@@ -1,0 +1,113 @@
+name: Bound complete R607 signed ray prefixes from saved physical covers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r617-signed-ray-prefix.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prefixes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+      - name: Actual pull and read-rule checks
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/r518_pointwise_root_body.py)" = 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
+          python - <<'PY'
+          import hashlib,os,pathlib
+          d=pathlib.Path(os.environ['NOTES'])/'r508_physical_material_integral'
+          for name,want in [('r617_signed_ray_prefix.py','20f08f04a0a3eb1bf23dec2b08ba51a6a5d873b8d649260e56634422168bc082'),('r607_signed_action_mass.py','b31c229f847536e165e086c9ee8fc38e9624b6702e652101b443ded4120924e9'),('r607_whole_body_transfer.py','01a9e11e0024b95d3d7cafa086e48a89f8ac973b1c13aa0e7b5faf111b79edd9')]:
+              assert hashlib.sha256((d/name).read_bytes()).hexdigest()==want,name
+          PY
+      - name: Measure complete topic size from metadata
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const {execFileSync}=require('node:child_process');
+            const treeSha=execFileSync('git',['rev-parse','HEAD:topics/visible-flex-exact-nearby'],{encoding:'utf8'}).trim();
+            const r=await github.rest.git.getTree({...context.repo,tree_sha:treeSha,recursive:'1'});
+            if(r.data.truncated)throw Error('truncated topic tree');
+            const blobs=r.data.tree.filter(x=>x.type==='blob');
+            const bytes=blobs.reduce((n,x)=>n+x.size,0);
+            core.info(JSON.stringify({utc:new Date().toISOString(),tree:treeSha,files:blobs.length,bytes}));
+            if(bytes>200000000)throw Error('topic capacity exceeded');
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48106058654
+          artifact-ids: '16189166166,16188551445,16189716045,16186899873,16186904142,16188826552,16188219303,16189167104,16188044540,16189745230,16188678553,16189690375,16187988088,16189500469,16188264293,16187209004,16190130417'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ray-prefix-inputs/potential
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184080967
+          artifact-ids: '16228436549'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ray-prefix-inputs/old-body
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48189829923
+          artifact-ids: '16232095942'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ray-prefix-inputs/true-body
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          artifact-ids: '16170227061'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ray-prefix-inputs/gauss
+      - name: Integrate the new signed-prefix enclosure
+        run: |
+          set -o pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -m py_compile "$NOTES/r508_physical_material_integral/r617_signed_ray_prefix.py"
+          mkdir -p "$RUNNER_TEMP/ray-prefix-output"
+          python "$NOTES/r508_physical_material_integral/r617_signed_ray_prefix.py" "$RUNNER_TEMP/ray-prefix-inputs" "$NOTES" "$RUNNER_TEMP/ray-prefix-output" | tee "$RUNNER_TEMP/ray-prefix-output/execution.txt"
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])
+          files=sorted(p for p in (root/'ray-prefix-inputs').rglob('*') if p.is_file())
+          manifest=[dict(path=str(p.relative_to(root/'ray-prefix-inputs')),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in files]
+          (root/'ray-prefix-output'/'saved-inputs.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          for name in ['ray-prefix.json','ray-prefix-rows.json','saved-inputs.json']:
+              p=root/'ray-prefix-output'/name
+              print('PREFIX_OUTPUT_SHA256',name,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-true-signed-ray-prefix-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: warn
+          path: ${{ runner.temp }}/ray-prefix-output/
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: preserved-signed-prefix-inputs-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: error
+          path: ${{ runner.temp }}/ray-prefix-inputs/
