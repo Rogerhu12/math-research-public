@@ -1,14 +1,14 @@
 # R1464 — 两条原行的二进不变平面与真实有理二面体作用
 
-**状态：相位归一更正中；本文旧版的相关复系数暂不用于后续消项。主目标尚未完成。**
-
-2026-12-09 勘误提示：统一右作用与柱坐标后，实际环面本征字符对应其共轭紧函数；二、五处的相关 Fourier 系数须共轭，三处不变。R1463 的原反序参考系数应为 $\omega/16$，相应 R1464 五项相位亦须同步。正在逐式替换并交叉核验，完整旧正文暂留供差异检查。
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
 
 完整原稿见 [来源笔记](../notes/2026-12-09-two-native-rows-on-an-invariant-dyadic-plane-for-the-norm-sixteen-comparison.md)。以下保留全部证明正文。
 
 # A fixed midpoint vector and the two native rows of the norm-sixteen comparison
 
-Use the ordinary split study ray, algebra $K+jK$, prime $p$, unit root and period convention of [the complete norm-sixteen computation](../notes/2026-12-09-the-complete-norm-sixteen-operator-on-the-two-reference-periods-of-the-curve-with-coefficient-750.md). Thus $K=\mathbf Q(\delta)$, $\delta^2=-3$, $\omega=(-1+\delta)/2$, $j^2=-1$, $jz=\bar z j$, and $h=\delta+jy$, $y=4+\omega$, $h^2=-16$. Write $H(t)=(\delta t-\bar y)/(yt-\delta)$ for the involution on the split study tree. We work in the same transfer of $\operatorname{AI}_K\phi_{750}$ throughout. All local vectors use the unitary phases of that computation, including its ternary and quinary bases. We shall distinguish the two ordered pairs
+Use the ordinary split study ray, algebra $K+jK$, prime $p$, unit root and period convention of [the complete norm-sixteen computation](../notes/2026-12-09-the-complete-norm-sixteen-operator-on-the-two-reference-periods-of-the-curve-with-coefficient-750.md). Thus $K=\mathbf Q(\delta)$, $\delta^2=-3$, $\omega=(-1+\delta)/2$, $j^2=-1$, $jz=\bar z j$, and $h=\delta+jy$, $y=4+\omega$, $h^2=-16$. Write $H(t)=(\delta t-\bar y)/(yt-\delta)$ for the involution on the split study tree. The first version took the functions $\chi(z)$ for the actual toric labels $\chi$ in the column models at two and five. In these models the action is $R(g)F(z)=J(g^{-1},z)F(g^{-1}z)$, where $J$ is the real spherical multiplier on the norm-sixteen involution. Before restoring the determinant twist the physical vector of label $\chi$ is $F_\chi(z)=\bar\chi(z)$: on the compact torus $R(t)F_\chi(z)=\chi(t)F_\chi(z)$. The corrected coefficients below conjugate the local Fourier coefficients at two and five. The ternary basis is given by the action of the representation itself. In particular the five coefficients in (9) have changed in the first, second and fifth positions. The elliptic curves in each position use the original toric labels. The real matrices (8), (10) and (11) retain their entries.
+
+We work in the same transfer of $\operatorname{AI}_K\phi_{750}$ throughout. All local vectors use the unitary phases of that computation, including its ternary and quinary bases. We shall distinguish the two ordered pairs
 $$
  A=(22500,25),\qquad D=(-180000,-200).
 $$
@@ -16,7 +16,7 @@ They differ by $\tau=\chi_{-2}\circ N_{K/\mathbf Q}$ on the toric line. At three
 
 ## Three quadratic characters and the midpoint
 
-At two remove the twist $\chi_{-2}(\det)$ to use the compact picture on $T=\mathcal O_{K,2}^{\times}/\mathbf Z_2^\times$. The old vectors for $A,D$ in this picture are $f=\gamma^2$ and $\alpha f$, respectively, where $\gamma(\omega)=\omega^{-1}$ is the residual cubic and
+At two remove the twist $\chi_{-2}(\det)$ to use the compact picture on $T=\mathcal O_{K,2}^{\times}/\mathbf Z_2^\times$. The old vectors for $A,D$ in this picture are $f=F_{\gamma^2}$ and $\alpha f$, respectively, where $\gamma(\omega)=\omega^{-1}$ is the residual cubic and
 $$
    \alpha=\chi_{-2}\circ N,\quad \beta=\chi_2\circ N,\quad
    \varepsilon=\alpha\beta=\chi_{-4}\circ N.
@@ -37,18 +37,18 @@ The explicit action in the stripped compact picture is
 $$ (R(h)F)(z)=(-1)^k2^{k-2}F(hz),$$
 where $k$ is the valuation of the common scalar in the primitive column $hz$ before division to return to $T$. On the four exterior shells this is their common-segment length, and on $C_4$ it is four. The removed determinant twist is one at $16$. In particular the multiplier is one on $C$. Set
 $$
-                      m_2(z)=4\gamma^2(z_*){\bf1}_C(z).             \tag{2}
+                      m_2(z)=4f(z_*){\bf1}_C(z).             \tag{2}
 $$
 Then $R(h)m_2=m_2$ exactly. It is the joint cut in the first line of (1) applied to $f$. If $M_\eta$ denotes multiplication by a torus character in the compact picture, the exact pullback is $R(h)^{-1}M_\eta R(h)=M_{\eta\circ h}$. Thus the second line of (1) implies the equality of whole vectors
 $$          (1+M_\varepsilon)R(h)f=(1+M_\varepsilon)R(h)M_\alpha f.$$
 These compact multipliers have been specified as local linear operations. A general uncut pullback has higher conductor: $\alpha(hz)$ has exact level seven and $\varepsilon(hz)$ has exact level six. Inside $C_4$, the two branches beyond the last vertex are transported to original first-level directions. Subsequent subdivisions there correspond to the original refinements shifted by four levels. The original primitive characters change in the last digit on every ball at their conductor, including those two branches. Conversely no more than four levels can be added by the segment. The same conductor assertion holds after multiplying by $f$ or $\alpha f$, which are constant on $C_4$.
 
-There is also an entirely finite Fourier check. Put $u=R(h)f$. Its Fourier coefficient at $\chi$ is $-\omega\bar\chi(z_*)/4$ for $n=1,3$, $\delta\omega\bar\chi(z_*)/12$ for $n=5$, and zero otherwise, with $n$ the conductor. Write $J(z)={\bf1}_{z\equiv z_*\bmod2}$. Then
+There is also an entirely finite Fourier check. Put $u=R(h)f$. Its Fourier coefficient at $\chi$ is $-\bar\omega\chi(z_*)/4$ for $n=1,3$, $-\delta\bar\omega\chi(z_*)/12$ for $n=5$, and zero otherwise, with $n$ the conductor. Write $J(z)={\bf1}_{z\equiv z_*\bmod2}$. Then
 $$
 \begin{aligned}
- (1-M_\alpha)u&=\tfrac{\omega}{4}(1-\alpha)(1+3\beta J),\\
- (1+M_\beta)u&=\tfrac{\omega}{4}(1+\beta)(1-3\alpha J),\\
- (1+M_\varepsilon)u&=\tfrac{\omega}{4}(1+\varepsilon)(1-3J).
+ (1-M_\alpha)u&=\tfrac{\bar\omega}{4}(1-\alpha)(1+3\beta J),\\
+ (1+M_\beta)u&=\tfrac{\bar\omega}{4}(1+\beta)(1-3\alpha J),\\
+ (1+M_\varepsilon)u&=\tfrac{\bar\omega}{4}(1+\varepsilon)(1-3J).
 \end{aligned}                                                       \tag{3}
 $$
 For all three identities the conductor-five characters cancel in pairs since multiplication by any of the three quadratics preserves that conductor. For the remaining coefficients one uses the subgroup $\{1,\alpha,\beta,\varepsilon\}$, its three translates by the residual cubic (including the trivial translate), and $\sum_{a=0,\pm1}\gamma(z/z_*)^a=3J(z)$. Thus the second and third cut preserve different members of the four reference and rank-two columns of the original norm-sixteen formula.
@@ -57,12 +57,12 @@ For all three identities the conductor-five characters cancel in pairs since mul
 
 For a representative $z_m=z_*(1+4\omega)$ of $C$, the coefficients of (2) on the stripped toric characters are
 $$
- m_\chi=\frac{\gamma^2(z_*)}{3}\bar\chi(z_m) \quad(n\le3),\qquad
+ m_\chi=\frac{f(z_*)}{3}\chi(z_m) \quad(n\le3),\qquad
  m_\chi=0\quad(n>3).                                                \tag{4}
 $$
 There are twelve terms. In particular $z_m$ and $z_*$ agree modulo four and differ in the last level-three digit. All primitive level-three characters change by $-1$ in (4) relative to using $z_*$. The coefficients at $\gamma^2,\alpha\gamma^2$ are $1/3,-1/3$.
 
-At three choose the original $v_-$ with toric labels $X=\omega$ acting by one and $\delta$ by $-1$, and at five the original stripped $\gamma_5$ with actual character $\epsilon_5\gamma_5$, where $\epsilon_5=\chi_5\circ N$. Let $w_{00}$ have (2) at two, these vectors at three and five and the common remaining factors. For a test $K_0$ on the split study tree invariant under multiplication of the slope by $\mu_6$, rational $\omega,\delta$ impose their complete old eigencharacters. On the twelve dyadic terms the required cubic is exactly $\gamma^2$ and the sign of $\delta$ must be positive. Among the four dyadic quadratics only $1,\alpha$ have this sign: $N\delta=3$. Consequently in these fixed local normalizations the exact whole distribution on these tests is
+At three choose the original $v_-$ with toric labels $X=\omega$ acting by one and $\delta$ by $-1$, and at five the original stripped vector $F_{\gamma_5}$ with actual character $\epsilon_5\gamma_5$, where $\epsilon_5=\chi_5\circ N$. Let $w_{00}$ have (2) at two, these vectors at three and five and the common remaining factors. For a test $K_0$ on the split study tree invariant under multiplication of the slope by $\mu_6$, rational $\omega,\delta$ impose their complete old eigencharacters. On the twelve dyadic terms the required cubic is exactly $\gamma^2$ and the sign of $\delta$ must be positive. Among the four dyadic quadratics only $1,\alpha$ have this sign: $N\delta=3$. Consequently in these fixed local normalizations the exact whole distribution on these tests is
 $$
             I_{w_{00}}(K_0)=\tfrac13\big(I_{f_A}(K_0)-I_{f_D}(K_0)\big).
                                                                         \tag{5}
@@ -72,9 +72,9 @@ Here $f_D$ uses precisely $M_\alpha f$ with the *unchanged* other places. In par
 Write $w_{ij}$ for the vectors in which the ternary and quinary factors of $w_{00}$ are further translated by $h_3^i,h_5^j$, $i,j\in\{0,1\}$. With the complete transformed test, rational invariance gives
 $$        I_{w_{1-i,1-j}}(K)=I_{w_{ij}}(K\circ H)                    \tag{6}
 $$
-for every locally analytic test, with the two vertices and their parents transported by the same root-fixing $H$. At two (2) was fixed, rather than replaced by one of its toric projections. The four choices in (6) are thus actual fixed old states. Equivalently combining $(v_-\pm R(h_3)v_-)$ and $(\gamma_5\pm R(h_5)\gamma_5)$ gives whole $h_{\rm old}$-eigenvectors with the product of the two chosen signs. Both local pairs of vectors are independent: the two ternary ones are on opposite depth-three blocks and the quinary translation has components outside the initial line.
+for every locally analytic test, with the two vertices and their parents transported by the same root-fixing $H$. At two (2) was fixed, rather than replaced by one of its toric projections. The four choices in (6) are thus actual fixed old states. Equivalently combining $(v_-\pm R(h_3)v_-)$ and $(F_{\gamma_5}\pm R(h_5)F_{\gamma_5})$ gives whole $h_{\rm old}$-eigenvectors with the product of the two chosen signs. Both local pairs of vectors are independent: the two ternary ones are on opposite depth-three blocks and the quinary translation has components outside the initial line.
 
-For completeness, the full expansion for $w_{11}$ before any filtering uses all three coefficients of (4) of the preceding note at three, denoted by $t_\sigma$, and all four of (5) there at five, denoted by $s_{b,e}$. Thus $v'_+,v'_-,e'_0$ have coefficients $\omega^2/2,-\omega^2/2,-\omega/\sqrt2$. The characters $\gamma_5,\gamma_5^{-1},\epsilon_5\gamma_5,\epsilon_5\gamma_5^{-1}$ in the stripped picture have coefficients $1/2,\omega^{-1}/2,1/2,-\omega^{-1}/2$. With the same unit vectors $f_{\chi,\sigma,b,e}$ and sixth-root characters $\xi_{\chi,\sigma,b,e}$ as there, allowing also $n=0,2$ at two, the two readings are
+For completeness, the full expansion for $w_{11}$ before any filtering uses all three coefficients of (4) of the preceding note at three, denoted by $t_\sigma$, and all four of (5) there at five, denoted by $s_{b,e}$. Thus $v'_+,v'_-,e'_0$ have coefficients $\omega^2/2,-\omega^2/2,-\omega/\sqrt2$. The character vectors $F_\chi$ for $\chi=\gamma_5,\gamma_5^{-1},\epsilon_5\gamma_5,\epsilon_5\gamma_5^{-1}$ in the stripped picture have coefficients $1/2,\omega/2,1/2,-\omega/2$. With the same unit vectors $f_{\chi,\sigma,b,e}$ and sixth-root characters $\xi_{\chi,\sigma,b,e}$ as there, allowing also $n=0,2$ at two, the two readings are
 $$
 \begin{aligned}
  I_{w_{00}}(K\circ H)&=\sum_{\chi,\sigma,b,e}m_\chi t_\sigma s_{b,e}\,
@@ -96,16 +96,16 @@ For a straight sixth-root-invariant test (7) initially selects 24 terms, since e
 
 Let the superscript $+$ retain the odd conductors in the stripped compact picture. This is the part with the local norm-genus sign of the initial line. Define
 $$
- s_0=12\omega{\bf1}_{C_3},\qquad s_m=12\omega{\bf1}_{C},\qquad
+ s_0=12\bar\omega{\bf1}_{C_3},\qquad s_m=12\bar\omega{\bf1}_{C},\qquad
  s_\infty=R(h)s_0
- =12\omega\left(\tfrac14{\bf1}_{T\setminus C_1}
+ =12\bar\omega\left(\tfrac14{\bf1}_{T\setminus C_1}
                       -\tfrac12{\bf1}_{C_1\setminus C_2}\right).
 $$
-Here $\omega=\gamma^2(z_*)$. The last equality follows since $h^{-1}C_3=T\setminus C_2$, using the weights on the first two shells. On each nontrivial residual cubic $\chi$ the coefficient of $s_\infty$ is $-2\omega\bar\chi(z_*)$: the integral of $\bar\chi$ off $C_1$ is $-\bar\chi(z_*)/3$, and its integral on $C_1\setminus C_2$ is $\bar\chi(z_*)/6$. There are no coefficients of conductor three there. The coefficients of $s_0$ on conductors one and three are $\omega\bar\chi(z_*)$ in both cases; those of $s_m$ have the same sign at one and opposite sign at three. Therefore $s_0^++s_m^++s_\infty^+=0$ as actual local vectors. Define
+Here $f(z_*)=\bar\omega$. The last equality follows since $h^{-1}C_3=T\setminus C_2$, using the weights on the first two shells. On each nontrivial residual cubic $\chi$ the coefficient of $s_\infty$ is $-2\bar\omega\chi(z_*)$: the integral of $\chi$ off $C_1$ is $-\chi(z_*)/3$, and its integral on $C_1\setminus C_2$ is $\chi(z_*)/6$. There are no coefficients of conductor three there. The coefficients of $s_0$ on conductors one and three are $\bar\omega\chi(z_*)$ in both cases; those of $s_m$ have the same sign at one and opposite sign at three. Therefore $s_0^++s_m^++s_\infty^+=0$ as actual local vectors. Define
 $$
          a_2=-s_\infty^+/2,\qquad b_2=(s_0^+-s_m^+)/2 .
 $$
-They have disjoint support, exactly the two conductor-one and six conductor-three characters, respectively, with coefficients $\omega\bar\chi(z_*)$ on their supports. Thus $s_0^+=a_2+b_2,\ s_m^+=a_2-b_2$ and
+They have disjoint support, exactly the two conductor-one and six conductor-three characters, respectively, with coefficients $\bar\omega\chi(z_*)$ on their supports. Thus $s_0^+=a_2+b_2,\ s_m^+=a_2-b_2$ and
 $$
  R(h)a_2=-(a_2+b_2)/2,\qquad R(h)b_2=(-3a_2+b_2)/2.              \tag{8}
 $$
@@ -118,14 +118,14 @@ $$
 $$
 remain. The respective coefficients in the same unit toric bases are
 $$
-             1/2,\quad 1/2,\quad\omega^2/2,\quad
-             -\omega^2/2,\quad -1/\sqrt2 .
+             \omega/2,\quad \omega/2,\quad\omega^2/2,\quad
+             -\omega^2/2,\quad -\omega^2/\sqrt2 .
 $$
-For example the last has stripped dyadic label $\gamma^2$, the singleton $e'_0$ at three, and the inverse cubic with extra parity at five; its old product coefficient before multiplying by eight is $(-1/4)(-\omega/\sqrt2)(-\omega^2/2)$. The reversed positive reference in (9) is related to the original $A$ by $j$, with the logarithm sign reversed. The penultimate and first entries in (9) are different fixed periods. The displayed relation uses the actual marked vectors for these pairs and is independent of a rank inference from the size of a local coefficient.
+For example the last has stripped dyadic label $\gamma^2$, the singleton $e'_0$ at three, and the inverse cubic with extra parity at five; its old product coefficient before multiplying by eight is $(-1/4)(-\omega/\sqrt2)(-\omega/2)$. The reversed positive reference in (9) is related to the original $A$ by $j$, with the logarithm sign reversed. The penultimate and first entries in (9) are different fixed periods. The displayed relation uses the actual marked vectors for these pairs and is independent of a rank inference from the size of a local coefficient.
 
 For all the states in (8), tensoring with the two local spans in (6) gives an eight-dimensional space stable under the three respective local involutions. Moving all three together is the rational change of variable (6). Separately moving just one is an adelic operation and does not give (6) with the other two positions held fixed.
 
-There is a second rational transformation which also preserves this dyadic two-space and acts on the original study logarithm without introducing another logarithm. Set $n=j\delta\omega$, so $n^2=-3$. It fixes the original dyadic root and the midpoint. Indeed its semilinear multiplier is $r\overline{\delta\omega}\equiv1+5\omega\bmod8$ in the compact picture, whereas $z_*/\bar z_*\equiv1+\omega\bmod8$ (use $z_*\equiv2+\omega$). Their quotient is rational modulo four but not modulo eight: it is congruent to $5+4\omega$ modulo eight. Thus it interchanges $C_3,C$ and fixes the third direction. The determinant character at two is $\chi_{-2,2}(3)=1$. Hence $R(n)a_2=a_2,\ R(n)b_2=-b_2$; this follows equally from its permutation of $s_0,s_m$ and the linear relation among the positive parts. At the split study prime the slope map of $n$ is $t\mapsto\zeta/t$ for a sixth root $\zeta$, since $j$ acts by $-1/t$ and $\delta\omega/\overline{\delta\omega}\in\mu_6$. Thus it preserves $U$ and sends $L$ to $-L$ exactly. At three it acts on the original $v_-$ by $-v'_-$, since it is $j$ times $\delta\omega$ and the latter has eigenvalue $-1$. At five it sends the original stripped $\gamma_5$ to $-\omega^{-1}\gamma_5^{-1}$ in the true representation: the $\delta\omega$ eigenvalue is the product of the actual $\delta$ and $\omega$ characters and $j$ acts by conjugation with rational residue multiplier. All other good components are spherical units. Consequently for any old ternary/quinary tensor $v$ occurring in the orbit, with their simultaneous $n$ operator denoted by $n_{35}$, the native observations obey
+There is a second rational transformation which also preserves this dyadic two-space and acts on the original study logarithm without introducing another logarithm. Set $n=j\delta\omega$, so $n^2=-3$. It fixes the original dyadic root and the midpoint. Indeed its semilinear multiplier is $r\overline{\delta\omega}\equiv1+5\omega\bmod8$ in the compact picture, whereas $z_*/\bar z_*\equiv1+\omega\bmod8$ (use $z_*\equiv2+\omega$). Their quotient is rational modulo four but not modulo eight: it is congruent to $5+4\omega$ modulo eight. Thus it interchanges $C_3,C$ and fixes the third direction. The determinant character at two is $\chi_{-2,2}(3)=1$. Hence $R(n)a_2=a_2,\ R(n)b_2=-b_2$; this follows equally from its permutation of $s_0,s_m$ and the linear relation among the positive parts. At the split study prime the slope map of $n$ is $t\mapsto\zeta/t$ for a sixth root $\zeta$, since $j$ acts by $-1/t$ and $\delta\omega/\overline{\delta\omega}\in\mu_6$. Thus it preserves $U$ and sends $L$ to $-L$ exactly. At three it acts on the original $v_-$ by $-v'_-$, since it is $j$ times $\delta\omega$ and the latter has eigenvalue $-1$. At five it sends the original stripped vector $F_{\gamma_5}$ to $-\omega^{-1}F_{\gamma_5^{-1}}$ in the true representation: the $\delta\omega$ eigenvalue is the product of the actual $\delta$ and $\omega$ characters and $j$ acts by conjugation with rational residue multiplier. All other good components are spherical units. Consequently for any old ternary/quinary tensor $v$ occurring in the orbit, with their simultaneous $n$ operator denoted by $n_{35}$, the native observations obey
 $$
  \begin{array}{c|cc}
              &U&L\\ \hline
