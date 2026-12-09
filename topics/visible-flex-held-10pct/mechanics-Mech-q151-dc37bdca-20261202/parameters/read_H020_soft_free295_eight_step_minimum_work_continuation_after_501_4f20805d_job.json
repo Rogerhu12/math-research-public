@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-501-current-and-minimum-measured-paired-work",
+  "script": "read_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_eight_step_minimum_work_continuation_after_501_4f20805d.json",
+    "--plan-sha256",
+    "ac10b0b40dab544cb87b221a67e7055634beb22f58b2685675fdcd360d579b23",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

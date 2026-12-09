@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+  "script": "contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+    "--plan-sha256",
+    "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}

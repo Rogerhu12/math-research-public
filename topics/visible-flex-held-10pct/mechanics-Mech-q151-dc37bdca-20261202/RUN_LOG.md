@@ -380,3 +380,12 @@ R16实际public/private pull完成于2026-12-08 23:37:32.475660/23:39:38.437915 
 516纯读两案均成功，小actual/restore已固定356c32f8c4281c4a862b1610a76006eebbdf8cac。657原498续算从11步到24步：r8=.04460676369385448、r4=1.949593452381906，均未过2e-5；Π=.19070503936813027 J。实际几何24/24项通过，355工作成员；197旧项逐字不变、1报告更新、1游标推进及1受理前缀扩展。i24整步原uniform1915/2218，余303，未决；STOP为保存未完试点的TimeoutError。新共同中面对照与面网仍为空，原654已接受结果保留。
 
 275纯读对510真实ZIP验证的current、joint group、origin、frame、initial、terminal、source、face及5项outputs与508逐值相同，原5候选、768/4436材料块保全。错误仍在读取bank身份；现场差异字段未测，不预先称只有梯度不同。518先按原657入口/计划，仅换真实restore继续24步后的试点；275适配另按实际来源准备。详见[518来源](results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json)。
+
+
+## 519：275保留原材料工作、501两案实际归档读回
+
+516已确认275的五候选与768/4436块原样保存。本批在原候选读取点逐项记录九键身份；有真实材料游标时，除g外八项、原提议负载及每个实际x/d必须相同，才沿原材料owner补余块。当前真实总梯度始终用于原根/子Armijo接受判断，未改能量、pose、约束、finite或验收门。未来无bank或bank尚无材料游标时仍走原严格搜索，不冒称继承768块。配套pure先沿原55e读场，附加来源失败保原场并撤销新restore成功声明。第九native selector只复用原275已保全ZIP位置；原八项和预置算法保持。
+
+501两项已实际完成：H020于2026-12-09 00:10:41 UTC、H060于00:11:40结束Step7，均failure，Step10–12均success。实际ZIP分别16233780354/2496979 B、16231399446/69864888 B；尚未读STOP，不按时长猜Timeout。两个原pure只绑定真实归档，H060 previous保持500的56f207…，不退回482。新数值须等纯读；当前8步/1386块与24列/3200块不提前改写。
+
+00:17:55 UTC读取接口返回primary403，已暂停新增API并退避，现有Actions继续。本批完整文本离线保留；R17实际public/private pull为00:17:10.106766/00:17:14.959930 UTC，三README未变。00:43:21接口恢复后，原H060 pure的471 B job已整读并沿原out/grid顺序绑定；当前五物理均仍Step7。详见[519源、归档和输入]( results/source_receipts/registered_275_trials_with_live_decisions_and_actual_501_read_bindings_519_4f20805d.json )。

@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H020-minimum-work-signed-history-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+    "a9b5da561f2cf395dacaa2cf5856de401ca8c6fef35d93440bb863f6597dd9cf"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+    "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_resume_eight_steps_and_1386_tiles_then_minimum_measured_groups_4f20805d.json",
+    "545b4862fd80c89c19b86e5ad29a180b43a4aecdea86cbcdb31971cc00f1828c"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_resume_eight_steps_and_1386_tiles_then_minimum_measured_groups_4f20805d_job.json",
+    "eed9694fafd2fa1362af163211cc403d01ed2bd70886bf1c0ff97c4fadc8df52"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": [
+    48142297821,
+    147747060878,
+    "f2393f92021a6ae0919e5d0112d4bddb5446b450"
+  ],
+  "archive": {
+    "run_id": 48142297821,
+    "job_id": 147747060878,
+    "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+    "archive_id": 16233780354,
+    "archive_name": "q151-extension-48142297821-1-H020-soft-free295-eight-steps-1386-tiles-and-new-group-minimum-work",
+    "archive_bytes": 2496979,
+    "archive_sha256": "776ba3ff228393d16b41058166a1d8fc74642c5b409cb22f331f968807061e4f"
+  },
+  "solver_step": "failure",
+  "original_manifest": null
+}

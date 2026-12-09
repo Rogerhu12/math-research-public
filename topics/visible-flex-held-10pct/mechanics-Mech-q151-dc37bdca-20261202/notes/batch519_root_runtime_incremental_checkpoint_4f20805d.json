@@ -1,0 +1,273 @@
+{
+  "schema": "q151-root-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 519,
+  "prepared_utc": "2026-12-09T00:44:00Z",
+  "previous_publication": {
+    "commit": "6c13e85ed002db1fb65bb591e1667436b4112935",
+    "engineering_tree": "1e78209260e41dd0f80dade70589be97063581ec",
+    "engineering_bytes": 198493901,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "source_receipt": {
+    "path": "results/source_receipts/registered_275_trials_with_live_decisions_and_actual_501_read_bindings_519_4f20805d.json",
+    "bytes": 20931,
+    "sha256": "bdf00fd058f66467b577fe6b1bef4b65576ed96ce6a0e13ef4af5004b234d2a6",
+    "git_blob": "f5a73e1d15f1ddb7bb008cdcd13516e273631fe4"
+  },
+  "documents": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99975,
+      "sha256": "a030d50913f2244aaa9678bc5b94a118c8418295182b0052b0c7e35d751435d0",
+      "git_blob": "9c2d91d0d4d40555d27ab8bc4cb13b6d34a484e4"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 24304,
+      "sha256": "0be64d528add4724f17c82a9a92e1fdcb3f0735db0f33fded2a849f8019d3cca",
+      "git_blob": "9f7fe4bc9797c10bc89e3097a19139f1409fd5ec"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 68262,
+      "sha256": "994afabdcc26ad7edac9425f62018a6a82cda3815705fa54508b469a7a47b65b",
+      "git_blob": "ed0c328f0f1b7588fb78f298b185d7d82baf6160"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 59716,
+      "sha256": "00d7cb3349768f9bac6f0e506b61d603fb0329e30555af8a67de28b4b5fc2090",
+      "git_blob": "5f31553ff5ff2f6d440aebe9c03cf649d3ea30dd"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 8598,
+      "sha256": "c20374e76e0844e24bb68b0d0488a02ee3729a8b0876b9839c07d51709925362",
+      "git_blob": "c126662a2fa6ac99386d4d910f24017750ba1d12"
+    }
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1845,
+    "sha256": "0082ce52c0687551c87e88d79351e0fe79ff1c678803f6a25c3545538f970f4d",
+    "git_blob": "c66a9017aeeca00462132373409e7aff7a3a10eb"
+  },
+  "scientific_values_unchanged": true,
+  "original_gates_unchanged": true,
+  "backoff": {
+    "active": false,
+    "observed_at": "2026-12-09T00:17:55Z",
+    "type": "GitHub primary rate limit",
+    "request_id": "549B:231921:28BF18:38F9DE:6B189E29",
+    "reset_header": null,
+    "next_single_probe": "2026-12-09T00:38:00Z",
+    "recovered_at": "2026-12-09 00:43:21 UTC"
+  },
+  "pending_cli_check": null,
+  "next_execution": null,
+  "root_rules_request": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "success": true
+    },
+    "isError": false
+  },
+  "next_windows": {
+    "rules_request": "2026-12-09T00:57:00Z",
+    "rules_public_deadline": "2026-12-09T01:17:10.106766Z",
+    "native": "2026-12-09T01:01:46Z",
+    "root_510_513_516_518": "2026-12-09T01:15:00Z",
+    "agent428_503": "2026-12-09T00:50:00Z",
+    "new519": "first real dispatch query after publication"
+  },
+  "running_516": [
+    {
+      "id": 147914385599,
+      "name": "H040-soft-free270-continue-5-steps-and-797-tiles-with-K20-ancestry",
+      "head_sha": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+      "status": "in_progress",
+      "steps": [
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T23:46:49Z",
+          "completed_at": "2026-12-09T00:05:17Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 7,
+          "started_at": "2026-12-09T00:05:17Z",
+          "completed_at": null
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "pending",
+          "conclusion": null,
+          "number": 11,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ]
+    }
+  ],
+  "running_518": [
+    {
+      "id": 147926431572,
+      "name": "H080-soft-sync90-657-continue-24-steps-and-the-1915-tile-trial",
+      "head_sha": "6c13e85ed002db1fb65bb591e1667436b4112935",
+      "status": "in_progress",
+      "steps": [
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T00:09:12Z",
+          "completed_at": "2026-12-09T00:24:23Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 7,
+          "started_at": "2026-12-09T00:24:23Z",
+          "completed_at": null
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "pending",
+          "conclusion": null,
+          "number": 10,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "pending",
+          "conclusion": null,
+          "number": 11,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ]
+    }
+  ],
+  "provenance_notes": "No actual numerical values are inferred from queued jobs, elapsed time, successful archive preservation or static review. Actual 501 solver failures are not yet classified. The preserved 508/516 free275 group remains the valid current group until a real new field is read.",
+  "source_file_table": "See the fixed 519 source receipt cited above; it contains all exact source/plan/reader signatures.",
+  "native_retry": {
+    "time": "2026-12-09 00:31:46 UTC",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+  },
+  "prepublication_checks": {
+    "original_report_unchanged": true,
+    "original_25_images_unchanged": true,
+    "three_actual_plan_bindings": true,
+    "eight_original_native_selectors_unchanged": true,
+    "preloader_request_sha_only": true,
+    "H6_CLI_verified": true,
+    "actual_R17_readme_unchanged": true
+  },
+  "original_H6_CLI": {
+    "path": "parameters/read_H060_F51_after_the_484_continuation_of_saved_geometry_and_source_work_4f20805d_job.json",
+    "bytes": 471,
+    "sha256": "4c48a3d00d4b062b61b17d12d3eeec4b7eaa89e733bf44f463016118a8a0548d",
+    "git_blob": "ae2690f530e60bcde57d8ab73bd68855714f1e6d",
+    "fixed_commit": "6c13e85ed002db1fb65bb591e1667436b4112935"
+  },
+  "actual_R17_rules": {
+    "file": {
+      "path": "results/runs/48067951205/extension-17-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "3489e674d8c26c3dd933af2e146036c61726f1b0106b50df26c428bdb41ab72f",
+      "git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+      "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+    },
+    "ref": "518db8eb244375c275b31a67d39538b216b32fe7",
+    "document": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "ee49fd2c63d82c08de972280143dda573708e33c",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "6d22daef44002346e892b79c3b280365eaa93a59",
+          "after": "6d22daef44002346e892b79c3b280365eaa93a59",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-09T00:17:10.106766+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+          "after": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-09T00:17:14.959930+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    },
+    "job_id": 147930712346,
+    "run_id": 48067951205,
+    "public_completed_utc": "2026-12-09T00:17:10.106766+00:00",
+    "private_completed_utc": "2026-12-09T00:17:14.959930+00:00",
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_readme": "f91824ac60d4bc6180e9920d249caacfde83f714"
+  }
+}

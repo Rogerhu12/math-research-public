@@ -1,0 +1,37 @@
+{
+  "schema": "q151-free275-original-material-owner-live-gradient-v1",
+  "entry": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "reader": "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+  "legacy_plan": [
+    "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd"
+  ],
+  "reference_readback": [
+    "results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "d418c706c412fc405e26ca127bb4d7ae4d01a842a014d432a2e5c22f5f6639ed"
+  ],
+  "numeric_options": {
+    "minutes": 270,
+    "tile_rings": 2,
+    "kernel_cache_mib": 14000
+  },
+  "received": [
+    "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7"
+  ],
+  "continued": [
+    "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/restore_H080_soft_free_275_current_field_and_trials.json",
+    "5fb8d00d2cede18e02f435dff6094073cd587c414abfec3c26c7f14d2012ae92"
+  ],
+  "previous_producer_plan": [
+    "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd"
+  ],
+  "previous_producer_job": [
+    "parameters/contact_H080_soft_free275_continue_the_current_field_and_768_joint_trial_tiles_4f20805d_job.json",
+    "957f454bb8c9af17f1d0c71ee6be288e67f91d6422485fe118e4292798b5b889"
+  ]
+}

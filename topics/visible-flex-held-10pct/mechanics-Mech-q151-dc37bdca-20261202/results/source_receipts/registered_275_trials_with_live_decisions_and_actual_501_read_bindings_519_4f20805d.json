@@ -1,0 +1,469 @@
+{
+  "schema": "q151-actual-275-preserved-work-and-501-pure-read-bindings-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 519,
+  "prepared_utc": "2026-12-09T00:44:00Z",
+  "previous_publication": {
+    "commit": "6c13e85ed002db1fb65bb591e1667436b4112935",
+    "engineering_tree": "1e78209260e41dd0f80dade70589be97063581ec",
+    "engineering_bytes": 198493901,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "scope": "Only the existing q151 engineering directory. Preserve all accepted scientific results and original convergence criteria.",
+  "free275": {
+    "readback": {
+      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 16450,
+      "sha256": "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7",
+      "git_blob": "9223fb3cf873388daee5809b3721d4803ca987b1",
+      "fixed_commit": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    },
+    "restore": {
+      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "bytes": 588,
+      "sha256": "5fb8d00d2cede18e02f435dff6094073cd587c414abfec3c26c7f14d2012ae92",
+      "git_blob": "292a25db16895a9c9af14d826ccaacecf2af23b9",
+      "fixed_commit": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    },
+    "producer": {
+      "archive": {
+        "run_id": 48180510588,
+        "job_id": 147881974526,
+        "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+        "archive_id": 16228536633,
+        "archive_name": "q151-extension-48180510588-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles",
+        "archive_bytes": 263037,
+        "archive_sha256": "89df6977ea02473c076a7f6c25f36074b455bda8b28986ea117af9cb7b793147"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T22:50:33Z",
+          "completed_at": "2026-12-08T22:50:50Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T22:50:50Z",
+          "completed_at": "2026-12-08T23:05:10Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T23:05:10Z",
+          "completed_at": "2026-12-08T23:11:42Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T23:11:42Z",
+          "completed_at": "2026-12-08T23:11:44Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T23:11:44Z",
+          "completed_at": "2026-12-08T23:11:44Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-08T23:11:44Z",
+          "completed_at": "2026-12-08T23:11:53Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T23:11:57Z"
+    },
+    "preservation_checks": {
+      "current": true,
+      "current_joint_trial_group": true,
+      "origin": true,
+      "frame": true,
+      "initial": true,
+      "terminal": true,
+      "independent_sources": true,
+      "face_grids": true,
+      "outputs": true
+    },
+    "new_source_review_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f",
+    "implementation": "The original candidate/material owner is verified at the actual shared-search call. For an inherited material cursor only g may differ after all other original keys, proposal bytes and all candidate coordinates match. Actual live total gradients remain the decision gradients. The original Armijo, pose, constraint, finiteness checks, candidates and material accumulation are unchanged.",
+    "retained_current_group": {
+      "done": 768,
+      "total": 4436,
+      "candidates": 5,
+      "parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "bank_sha256": "94a892a35e0932262a65f7cbe9e08afb7275983a9058865d2a0d5e1a545ecc47",
+      "cursor_sha256": "890706b19129d3531d5b8dc220d4f348a4b5171fcdea0337f9aa9f6554fbeb0d"
+    },
+    "future_empty_groups": "A legitimately new bank without a material cursor, or an as-yet-unbuilt group, follows the complete original strict key/unpack/search path. It receives no inherited-owner exception. A true zero cursor is verified normally.",
+    "native_input": {
+      "previous_plan": {
+        "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 19074,
+        "sha256": "4538232618da45121c5736af252b5f2ed5d7d4b96840d5dc55924b49a93e364f",
+        "git_blob": "c64a9e6f0373577640bf5c0e685a0e874cd28cea",
+        "fixed_commit": "948f54625af4e0cf3216d5e4091eaa5538fdd2ab"
+      },
+      "new_plan": {
+        "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 21970,
+        "sha256": "98d981e61b218a2e43ee8a2f6efa8c9c41c2ac200ba290daeef31619d94e0959",
+        "git_blob": "ea352b8e7af008a7b8cb6ef68159655bcc08471b"
+      },
+      "previous_entry": {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "bytes": 8360,
+        "sha256": "3d928991e3b70da4f64c4d9190bf27f3aee305930707874a26f1577d9980c1af",
+        "git_blob": "02ab28d1f50dbbe7357b67dbc1cef2ed0ba23463",
+        "fixed_commit": "948f54625af4e0cf3216d5e4091eaa5538fdd2ab"
+      },
+      "new_entry": {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "bytes": 8360,
+        "sha256": "704d5198879cd3629471fae22a753fb763c9d8b123f4f93736972479a4f45c9e",
+        "git_blob": "6d7b6e41afb56ea9d72c858d326e7b21f5407fe7"
+      },
+      "old_eight_selectors_unchanged": true,
+      "new_selector": {
+        "worker": [
+          "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+          "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+        ],
+        "grid_relative": "original_material_frame/replay_3011/parent_inputs/original/15723762624.zip",
+        "native_registration": [
+          "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
+          "a35ce76f50e809ec8ce2bc7d25e4c175943294ef8f19b53097b829d279b23d91",
+          "original"
+        ],
+        "original": {
+          "run": "46926975423",
+          "case": "contact-h080-compliant-free-L2",
+          "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+          "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+          "artifact_id": 15723762624,
+          "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+          "zip_bytes": 1333681
+        },
+        "path_sources": [
+          [
+            "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+            "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+          ],
+          [
+            "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+            "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+          ],
+          [
+            "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+            "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef"
+          ],
+          [
+            "scripts/contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py",
+            "d250eb4b7e07063b28d3971f44c5f24d9ec544970787e924ac24cd29e8186a84"
+          ],
+          [
+            "scripts/contact_H080_pressure36_measured_4096_4f20805d.py",
+            "5608b5f79f49be0db576537228d806ab408e38a4c9e6deb6f48aa77327617dac"
+          ],
+          [
+            "scripts/contact_H080_pressure36_measured_2048_4f20805d.py",
+            "520fd66dbe6aa86b23b4e2d0cd8de5e75cafc91f5c2fd603bfb89509fceb420c"
+          ],
+          [
+            "scripts/contact_H080_pressure36_measured_1024_4f20805d.py",
+            "1eb4444dee0f23e49fc1812692a75ae94673eb35e3ef84c34c8b54fae8c07a8d"
+          ],
+          [
+            "scripts/contact_H080_pressure36_measured_terminal_4f20805d.py",
+            "d735c6e6dd52bbb737558902ff0d57d4a8f66299eb3c0fcf3090996603b962c6"
+          ],
+          [
+            "scripts/contact_measured_finer_pad_field_4f20805d.py",
+            "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
+          ]
+        ]
+      },
+      "preloader_algorithm_unchanged": true,
+      "preloader_change": "Only REQUEST SHA256; the original entry still performs preparation and installation at the original registered ZIP path."
+    },
+    "new_execution": null,
+    "actual_live_identity_difference": null,
+    "static_review_only": true
+  },
+  "read_completed_501": {
+    "observed_jobs_utc": "2026-12-09T00:15:13Z",
+    "source": "One shared official jobs read and one artifacts read by the assigned reader agent; no archive body crossed the connector.",
+    "H020": {
+      "archive": {
+        "run_id": 48142297821,
+        "job_id": 147747060878,
+        "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+        "archive_id": 16233780354,
+        "archive_name": "q151-extension-48142297821-1-H020-soft-free295-eight-steps-1386-tiles-and-new-group-minimum-work",
+        "archive_bytes": 2496979,
+        "archive_sha256": "776ba3ff228393d16b41058166a1d8fc74642c5b409cb22f331f968807061e4f"
+      },
+      "steps": {
+        "solver": {
+          "number": 7,
+          "conclusion": "failure",
+          "started_at": "2026-12-08T19:40:25Z",
+          "completed_at": "2026-12-09T00:10:41Z"
+        },
+        "artifact_upload": "success",
+        "small_hash_receipt": "success",
+        "small_results_commit": "success"
+      },
+      "job_completed_at": "2026-12-09T00:11:05Z",
+      "physical_stop_not_yet_read": true,
+      "new_numerical_values": null
+    },
+    "H060": {
+      "archive": {
+        "run_id": 48142297821,
+        "job_id": 147747060841,
+        "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+        "archive_id": 16231399446,
+        "archive_name": "q151-extension-48142297821-1-H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles",
+        "archive_bytes": 69864888,
+        "archive_sha256": "e83b49ad47462d86cd81f3514a46edaf6a7813ede803b2b8674c3b6d18a004a2"
+      },
+      "steps": {
+        "solver": {
+          "number": 7,
+          "conclusion": "failure",
+          "started_at": "2026-12-08T19:41:11Z",
+          "completed_at": "2026-12-09T00:11:40Z"
+        },
+        "artifact_upload": "success",
+        "small_hash_receipt": "success",
+        "small_results_commit": "success"
+      },
+      "job_completed_at": "2026-12-09T00:11:58Z",
+      "previous_readback": [
+        "results/runs/48136695580/extension-1-read-H060-F51-after-the-484-saved-material-source-continuation/output/actual_H060_F51_field_search_and_common_middle.json",
+        "56f207d7fb2b000cb1047c38056d722cc20904975af0f61be0611a17d281bea4"
+      ],
+      "physical_stop_not_yet_read": true,
+      "new_numerical_values": null,
+      "original_pure_job": {
+        "path": "parameters/read_H060_F51_after_the_484_continuation_of_saved_geometry_and_source_work_4f20805d_job.json",
+        "bytes": 471,
+        "sha256": "4c48a3d00d4b062b61b17d12d3eeec4b7eaa89e733bf44f463016118a8a0548d",
+        "git_blob": "ae2690f530e60bcde57d8ab73bd68855714f1e6d",
+        "fixed_commit": "6c13e85ed002db1fb65bb591e1667436b4112935"
+      },
+      "original_CLI_preserved_except_plan": true
+    },
+    "pure_readers_unchanged": true,
+    "new_equilibria_in_readers": 0,
+    "new_integrations_in_readers": 0
+  },
+  "source_files": [
+    {
+      "path": "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+      "bytes": 20597,
+      "sha256": "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314",
+      "git_blob": "d04c2a506f33d104e2683fb8b62e726df7fb9012",
+      "fixed_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f"
+    },
+    {
+      "path": "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "bytes": 20100,
+      "sha256": "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720",
+      "git_blob": "7702d726e084107c4f5b4629a0ac0f4be2f43388",
+      "fixed_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d_template.json",
+      "bytes": 1090,
+      "sha256": "dcc869cdd33063c7ac333ea709da1291425f3e4ab1d53e9e864c29ae9e2a6985",
+      "git_blob": "a612b184521b3d542f5d472d167d986ef33a9c58",
+      "fixed_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+      "bytes": 1968,
+      "sha256": "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8",
+      "git_blob": "b310bbf126224e94e02c9ef8770a908da0d0ba17",
+      "fixed_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f"
+    },
+    {
+      "path": "parameters/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d_template.json",
+      "bytes": 905,
+      "sha256": "0dae1e0e6b0443a6b7d04bf301f54b844ce1fd86b640e251dfad760fd30c5ff8",
+      "git_blob": "aa22b7a7c05812e1cb2441a99a67e4c8463f1b41",
+      "fixed_commit": "fe74b918345bf2b8b0603d1f3dd0ab220d16817f"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free275_preserve_768_tiles_with_the_live_decision_gradient_4f20805d_job.json",
+      "bytes": 637,
+      "sha256": "d5d06c9b4dbdf321b270e977fc3360c1552517300d1ae694d023b1e3a0a7ed16",
+      "git_blob": "130190e4e0d883a051a352712f6bc42595efc7fd"
+    },
+    {
+      "path": "parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d_template.json",
+      "bytes": 1090,
+      "sha256": "38362c6f72d2e500789d7d7ea5d616ba59cb832e2bc51feaff201727bdcd0f96",
+      "git_blob": "ffdf0cdcff4e9e84426a291353eed6c4d24e8c15"
+    },
+    {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 21970,
+      "sha256": "98d981e61b218a2e43ee8a2f6efa8c9c41c2ac200ba290daeef31619d94e0959",
+      "git_blob": "ea352b8e7af008a7b8cb6ef68159655bcc08471b"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 8360,
+      "sha256": "704d5198879cd3629471fae22a753fb763c9d8b123f4f93736972479a4f45c9e",
+      "git_blob": "6d7b6e41afb56ea9d72c858d326e7b21f5407fe7"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_eight_step_minimum_work_continuation_after_501_4f20805d.json",
+      "bytes": 1663,
+      "sha256": "ac10b0b40dab544cb87b221a67e7055634beb22f58b2685675fdcd360d579b23",
+      "git_blob": "00b7df9fe2febe9cac360e87d94f3a2b03f0207a",
+      "fixed_commit": "aa772baa29a5c8f6ddeb7482452c02a4080df3b6"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_eight_step_minimum_work_continuation_after_501_4f20805d_job.json",
+      "bytes": 467,
+      "sha256": "b5d445ab832598631fc1fb714d8ef2d6a1137af62c3bcd7627226dfc1aef1dbe",
+      "git_blob": "204a0133a47b8281f67809e394de8a93787f8b1e",
+      "fixed_commit": "aa772baa29a5c8f6ddeb7482452c02a4080df3b6"
+    },
+    {
+      "path": "parameters/read_H060_F51_after_the_501_saved_material_source_continuation_4f20805d.json",
+      "bytes": 1801,
+      "sha256": "f54c4c1b29a67fe3701ff49720c03f1e644cd76bba5d0c22ed7d05acca9794b2",
+      "git_blob": "ddda6b8c3b13fb006bbaf3f44e286771c87a5636"
+    },
+    {
+      "path": "parameters/read_H060_F51_after_the_501_saved_material_source_continuation_4f20805d_job.json",
+      "bytes": 459,
+      "sha256": "5d6159a3b35942390734fd37040b1f71f2bb92f4da9cfb71b783835ee15a17ad",
+      "git_blob": "ae1acf498e46392788fa5c7d9092b132eee3c1a1"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1845,
+    "sha256": "0082ce52c0687551c87e88d79351e0fe79ff1c678803f6a25c3545538f970f4d",
+    "git_blob": "c66a9017aeeca00462132373409e7aff7a3a10eb"
+  },
+  "runtime": {
+    "api_backoff": {
+      "active": false,
+      "observed_at": "2026-12-09T00:17:55Z",
+      "type": "GitHub primary rate limit",
+      "request_id": "549B:231921:28BF18:38F9DE:6B189E29",
+      "reset_header": null,
+      "next_single_probe": "2026-12-09T00:38:00Z",
+      "recovered_at": "2026-12-09 00:43:21 UTC"
+    },
+    "actual_R17_rules": {
+      "file": {
+        "path": "results/runs/48067951205/extension-17-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "3489e674d8c26c3dd933af2e146036c61726f1b0106b50df26c428bdb41ab72f",
+        "git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+        "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+      },
+      "ref": "518db8eb244375c275b31a67d39538b216b32fe7",
+      "document": {
+        "session": "Mech-q151-4f20805d-20261202",
+        "source_sha": "ee49fd2c63d82c08de972280143dda573708e33c",
+        "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+        "repositories": [
+          {
+            "repository": "Rogerhu12/math-research-public",
+            "read_only": true,
+            "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "6d22daef44002346e892b79c3b280365eaa93a59",
+            "after": "6d22daef44002346e892b79c3b280365eaa93a59",
+            "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-09T00:17:10.106766+00:00",
+            "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+            "public_rule_diff_since_clone": ""
+          },
+          {
+            "repository": "Rogerhu12/math-research",
+            "read_only": true,
+            "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "attempts": [
+              {
+                "attempt": 1,
+                "status": "success"
+              }
+            ],
+            "status": "actual_pull_completed",
+            "before": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+            "after": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+            "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+            "root_matches_last_read": true,
+            "completed_utc": "2026-12-09T00:17:14.959930+00:00"
+          }
+        ],
+        "all_pulls_completed": true
+      },
+      "job_id": 147930712346,
+      "run_id": 48067951205,
+      "public_completed_utc": "2026-12-09T00:17:10.106766+00:00",
+      "private_completed_utc": "2026-12-09T00:17:14.959930+00:00",
+      "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "private_root_readme": "f91824ac60d4bc6180e9920d249caacfde83f714"
+    },
+    "next_public_pull_deadline": "2026-12-09T01:17:10.106766Z",
+    "next_rules_request": "2026-12-09T00:57:00Z",
+    "native_retry": {
+      "time": "2026-12-09 00:31:46 UTC",
+      "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+    },
+    "observed_ongoing_at": "2026-12-09T00:44:00Z",
+    "ongoing": [
+      "48180510588/147881974417",
+      "48180510588/147881974477",
+      "48183125499/147891141385",
+      "48189787898/147914385599",
+      "48193268146/147926431572"
+    ]
+  },
+  "acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "open_original_seven_and_265_275": true,
+    "accepted_values_unchanged": true
+  }
+}

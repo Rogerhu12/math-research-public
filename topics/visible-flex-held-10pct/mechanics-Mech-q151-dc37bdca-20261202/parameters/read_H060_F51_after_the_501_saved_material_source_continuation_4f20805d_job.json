@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-after-the-501-saved-material-source-continuation",
+  "script": "read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_after_the_501_saved_material_source_continuation_4f20805d.json",
+    "--plan-sha256",
+    "f54c4c1b29a67fe3701ff49720c03f1e644cd76bba5d0c22ed7d05acca9794b2",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

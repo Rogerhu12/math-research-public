@@ -1,0 +1,21 @@
+{
+  "schema": "q151-free275-original-material-owner-live-gradient-v1/read",
+  "entry": [
+    "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+    "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+    "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8"
+  ],
+  "physical_job": null,
+  "reader_case": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+  "archive": null,
+  "expected_execution": null,
+  "solver_step": null,
+  "original_manifest": null
+}
