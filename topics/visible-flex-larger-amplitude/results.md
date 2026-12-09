@@ -10,10 +10,10 @@
 | [R1464](results/R1464-registered-cap-jets-tighten-the-same-spatial-diameter.md) | 同一物面D0<2.992、材料比>.21392379；原358612盒全返，整身g、嵌入和reach未付。 |
 | [R1465](results/R1465-full-connection-defects-control-the-actual-metric-and-curvature.md) | 全Gauss/Codazzi残差的绝对积分控制真XYZ三Gram与曲率，适用于非径Fermi g；帽、闭体与管仍另付。 |
 | [R1466](results/R1466-exact-two-cap-material-motion-and-the-cylindrical-limit.md) | Exact whole S4 cap material quotient; large-aspect finite inputs lower cap curvature. Whole closure remains open. |
-
 | [R1467](results/R1467-tilted-cap-pairs-material-motion-and-separation.md) | Tilted paired caps: full-Euclidean material lower bound and continuous cap separation; whole g and closure remain open. |
-
 | [R1468](results/R1468-curvature-variation-and-oriented-circular-parallels.md) | Actual vector areas bound the curvature variation needed to join differently oriented circular parallels. |
+
+| [R1469](results/R1469-two-harmonic-fluxes-control-the-conformal-part-of-moving-disks.md) | Two actual harmonic boundary fluxes determine the conformal part; absolute density and certified geometric bounds remain required. |
 
 ## 当前构造入口
 

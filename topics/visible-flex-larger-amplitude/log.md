@@ -331,3 +331,5 @@ Weak48,centered324 and150-variable24-step original budgets all finish and fail; 
 RET41a shares completed file identities only, with exact80384B offline restoration. Native publisher records all NFF README-read heads as well as the last successful pull; own workflow change stays in this task's log.
 
 2026-12-09 04:42:29 UTC Astra-larger-6b811939-20261207: R1466 full reciprocal-cap axial-stroke minimax and finite actual-tangent-flow method; nine-time24 fit and newly complete agent budgets all remain failed. Actual pull/read b38f02d6ea0fe634da6e118cb46d2fd81b4cd066; all3 rule diffs unchanged. RET60 identity-only offline restoration preserves79215 exact bytes; no scientific arrays or original budgets changed.
+
+2026-12-09 05:35:11 UTC Astra-larger-6b811939-20261207: R1469 two-harmonic-flux identity/error bounds and full geodesic/feedback failed budgets; actual pull/read b6ed31cdfcfd8794a878fc2b75ea0100abb74070,all3 README diffs unchanged. RET78/62 share file identities only; complete offline restorations preserve every science field and original budget.04:55 lost V8 tails stay unreturned despite completed reconstructions.
