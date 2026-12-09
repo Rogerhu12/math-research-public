@@ -480,3 +480,8 @@
 ## 第145补篇
 
 [第145：在原固定16-sheet曲线上以h≡i mod2的真CM两图构造特征零函数，完整Norm落回原E的±D；一般纤维两值均1，所选q处为L^∓64，给144实际图类的16倍。固定除3域及全8支证书付P+T−处随q变化的全部行；逐坏位提高h的真实不可分阶，保所有Θ高接触，其他良位两值均1。全水平零极WPT范数精确留下L^−128；它恢复完整刚性化，尚未等同Miller或落入固定有限候选。](results/R57-one-hundred-forty-fifth-supplement-the-characteristic-zero-norm-at-the-original-two-elliptic-marks.md)
+
+
+## 第146补篇
+
+[第146：原完整差Dq的固定次幂若在正上密度原q上落入有限个固定代数数约化的有限候选乘积，指数仅依π及固定A的Frobenius多项式系数，则坏split p倒数和有限。原mixed交换子固定全部unit Kummer层；Zarhin半单与Larsen–Pink使固定A[p]纯像无p群商，仍可保持整个A矩阵不动而扫满中心。检测率为(p−3)/(p−1)²·(1−J/p)。不要求固定unit有扭性；真实水平余项尚未落入此有限候选。](results/R57-one-hundred-forty-sixth-supplement-fixed-multiplicative-phases-and-fixed-abelian-frobenius-data.md)
