@@ -1,5 +1,5 @@
 {
- "entry": "new_broad_contact_recovery.py",
+ "entry": "raw_similarity_common_metric_scale.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -721,16 +721,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
    "ca1ea7261abad04c258cf20bef26cbe5b0e38b00"
   ],
-  "new_broad_contact_recovery.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_create_time_and_space_reserves_around_the_independent_focal_contacts_of_the_actual_broad_world_torus_before_any_further_material_change.py",
-   "053976d8c1e8134c349b8e862af059eb70013931"
+  "raw_similarity_common_metric_scale.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_choose_the_actual_time_dependent_world_similarity_and_the_common_metric_scale_on_one_registered_torus_using_both_tube_sides_and_end_motion.py",
+   "c95721d1f21d6a119897b1d386f2cbb0b87d2c12"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Correct the actual omitted focal contacts of the broad moving-world family with time-and-space refinement and true ordered-ball constraints",
+ "subject": "Choose the physical time scales and one common comparison scale on the raw registered torus with the actual motion and reach windows",
  "additional_previous": [
   [
    16179384245,
