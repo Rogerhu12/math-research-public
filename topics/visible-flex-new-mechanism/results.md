@@ -311,3 +311,4 @@
 - [Wide first Morse cell and larger thick closure budget](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md): actual d1=3 head, new two cut directions, finite head prices; analytic R1.45/pipe.4 class has D<3.862. New continuous geometry and pole matching remain required.
 
 - [Gamma20第34物全正材图与全径曲率，第40物真双剪的六个新物形步](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
+- 2026-12-09 [双帽147、单帽156及双签光滑导](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)。两类真物分别保自己的材标；新单帽固定已证厚参照的完整g继续实降。

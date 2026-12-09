@@ -29,7 +29,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## B global：完整变弯曲腰与全闭指标
 
-[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)已证同相双宏，但reach/D₀<.07956。椭圆50物已证全管双宏，464物两网g误.153505/.153095。[103物任内部配准](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)在1ppm下连续边钟扫角须<.000036641。[132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)的109→132共23真步；独立谐极四标.3045305D、焦1.38508。换.34静下壳后D3.05936、焦1.12763、局部球穿.004437、正负标>.28637/.41585D；真g与管、双宏仍须在同一物闭合。
+[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)同相双宏已证，reach/D₀<.07956；椭圆50物全管双宏。103旧物任内部重标的1ppm边钟扫角<.000036641。[147双帽与156单帽](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)各有新真15/24步。单帽固定高经长g本身同底壳可实现（D<3.35、reach≥.34）；非圆真物独立D3.03872，两号材标下界.30495/.41337D，完整g误.96690、焦1.10167、球穿.000311。双帽另一相两号.30315/.36848D、焦1.29675。连续同g和全管均欠。
 
 ## C exact jet extension
 

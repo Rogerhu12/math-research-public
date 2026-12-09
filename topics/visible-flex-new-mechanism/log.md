@@ -250,3 +250,4 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 ## 2026-12-09 — Whole wide-head geometry passed
 
 48345137642/J148450018643/art16306201118 encloses every actual first/second well (5340 Taylor cells), the full entry (4096 intervals), both exceptional joins and the uniform remainder. R∞<1.444237927, added h<.018369518, whole H<2.541734163 and κ<2.428958230. The new complete reference now strictly has reach≥.4 and D<3.862. No matched pole or nonlinear branch is claimed. Full proof and source/output hashes are appended to [the wide-head result](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md).
+- 2026-12-09 [双帽147、单帽156及双签光滑导](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)。两类真物分别保自己的材标；新单帽固定已证厚参照的完整g继续实降。
