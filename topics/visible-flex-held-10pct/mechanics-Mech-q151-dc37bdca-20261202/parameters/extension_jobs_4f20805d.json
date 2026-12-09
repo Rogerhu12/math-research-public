@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 525,
+  "batch": 526,
   "jobs": [
     {
-      "name": "restore-H060-original-K12-to-M28-reference-matrices-only",
-      "script": "rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+      "name": "H020-soft-free295-i10-1994-tiles-with-explicit-live-decision-gradient",
+      "script": "contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_keep_i10_candidates_and_bind_live_gradient_4f20805d.json",
         "--plan-sha256",
-        "8fd4c494d046ed1c2c486e1f47f49874bdb3901489096abf89f641d37d46af10",
+        "5df301aa413234443156de6300e2fb5c0d5045f51f969735c725982fd576526d",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -17,7 +17,11 @@
         "--out",
         "{out}",
         "--minutes",
-        "270"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-i10-1994-tiles-with-explicit-live-decision-gradient",
+  "script": "contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_keep_i10_candidates_and_bind_live_gradient_4f20805d.json",
+    "--plan-sha256",
+    "5df301aa413234443156de6300e2fb5c0d5045f51f969735c725982fd576526d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

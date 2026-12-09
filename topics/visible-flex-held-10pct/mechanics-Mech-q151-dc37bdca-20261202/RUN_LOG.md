@@ -437,3 +437,10 @@ H060本轮真实STOP3944 B/e3b8eb84…是原15782136398 archive恢复子进程�
 524 H020真实job147973868012 Step7自01:59:58至02:10:56 failure，10–12success，档16240957815/2547814/67dc0969…；原manifest61745 B/6fe89006…固定08c7d1b…有153输出。已越过上一恢复回调故障，71件和十受理前缀均核回；新STOP9213 B/2295dade…在i10 saved direction严格身份比较处。现场投影e8f09e…与原choice66213a…不同，不据此称浮点小差或新场；原1994/2218材料仍保真。继续定位明确双来源适配，不改旧owner来冒认积分。
 
 R20实际public/private main pull02:16:57.292253/02:17:00.945719 UTC，三README未变、差异空，固定d2df0381…的1548 B/939cef3b…原件已整读。下一02:57请求job147989318307，公开期限03:16:57.292。native02:30:13仍不可用；原七门与265/275继续，REPORT科学正文和25 PNG引用不变。
+
+
+## 526：保存候选来源与现场受理梯度分别核验
+
+524故障实际是原direction.npz身份检查失败；保留原检查的其它字段和材料payload，新增显式现场梯度来源，不把旧owner的projected改成现场值。新入口32444 B/318949d2…保524已奏效的调用时globals修复；原Proposal、reference、selection_context、direction_context和_clone逐段相同。原计划只改entry并增加saved_candidate_policy与observed_failure，519十步/i10/1994来源不动。现场父点x/d/g及试点g各存不可变NPZ；pure验证原候选及积分、实际梯度、原左结合Armijo表达式和实际s/y。已完成拒步按原登记更新步长，不覆盖或重放旧决策；已选未安装事务若来源不全则保据停止。root与428完成独立静态核对，本地Python仍不可用，运行结果待实际回读。[精确来源](notes/H020_524_saved_candidate_and_live_gradient_source_contract_4f20805d.json)。
+
+525 H060仅输入恢复已在bf172b52e3d434efd12fffbc417a9716a394431e触发run48216267964/job148004838879；03:03:54 UTC Step6进行中、Step7待定，尚未观察原矩阵重建结果。R21真实公/私pull于02:57:39.096077/02:57:42.195400 UTC完成，三README未变、差异为空；固定a0b87b84…的1548 B/e9c89889…已整读。下一03:37请求job148007578971，公开期限03:57:39.096。native03:00:49仍不可用，下03:30。原七项与265/275继续；REPORT 99702 B及原科学值不变。

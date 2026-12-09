@@ -1,0 +1,130 @@
+{
+  "schema": "q151-H020-524-saved-candidate-live-gradient-source-evidence-v1",
+  "actual_failure": {
+    "execution": [
+      48207150681,
+      147973868012,
+      "4035654b73e8a92e062a23fb7cdbc841d845b421"
+    ],
+    "worker": [
+      "scripts/contact_H020_soft_free295_full_shifted_directions_with_live_restore_callbacks_4f20805d.py",
+      "070de8f63297a246c684193dfbc39b51f767a4b735c755f28f2931364c4f0446"
+    ],
+    "archive": {
+      "run_id": 48207150681,
+      "job_id": 147973868012,
+      "source_commit": "4035654b73e8a92e062a23fb7cdbc841d845b421",
+      "archive_id": 16240957815,
+      "archive_name": "q151-extension-48207150681-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore",
+      "archive_bytes": 2547814,
+      "archive_sha256": "67dc09695f530ee5512adbbe17664152d6139ba0893c0ce324b57d2d173c7292"
+    },
+    "step7": {
+      "conclusion": "failure",
+      "started_at": "2026-12-09T01:59:58Z",
+      "completed_at": "2026-12-09T02:10:56Z"
+    },
+    "stop": {
+      "commit": "fd15da01ae88a7dc527024a8b30977d9a9183b32",
+      "path": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore/output/H020_full_shifted_direction_epoch_stop.json",
+      "bytes": 9213,
+      "sha256": "2295daded81430c3a930a46438826da76329e3a33067b365d37dbdab8ad492aa",
+      "git_blob": "dfa92fec561845a2f0f5e9ec00045ef54f0913af"
+    },
+    "restoration": {
+      "commit": "fd15da01ae88a7dc527024a8b30977d9a9183b32",
+      "path": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore/output/H020_full_shifted_direction_epoch_restored.json",
+      "bytes": 12791,
+      "sha256": "8d79b2e01a769ea74ac6407bf598d87d89fb59fb72780af71aa15dcb3e8e0d69",
+      "git_blob": "3c723897c6a4379feee6b7525d9b844a453a42f9"
+    },
+    "entry": {
+      "commit": "fd15da01ae88a7dc527024a8b30977d9a9183b32",
+      "path": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore/output/H020_paired_scaled_gradient_epoch_entry.json",
+      "bytes": 1277,
+      "sha256": "80cf029662f5917c71f0b8d210c39bac0f3bf85ad3bc61b14353c12b47243364",
+      "git_blob": "2d431da91a192e74087645de2ace3682a7ab5c29"
+    },
+    "manifest": {
+      "commit": "08c7d1b58a6d251b742184392140b6ef1ba9eb84",
+      "path": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restorerun.json",
+      "bytes": 61745,
+      "sha256": "6fe89006c71df7fb1b1b75c5b4ed5fccb46d8fc036014396ea972301acdb5ed1",
+      "git_blob": "3a90f087574ae37cd681f2528cd814caf82992ff",
+      "reviewed_by": "root and contact_restore_428",
+      "outputs": 153
+    },
+    "error": {
+      "type": "ValueError",
+      "message": "Different saved direction or trial in /home/runner/work/_temp/q151-output/peak_field/paired_295_scaled_gradient_epoch/10/direction.npz",
+      "location": "Original ab27 read_bank strict owner and payload check"
+    },
+    "source_scope": "The real run reached the restored ten-step state and existing i10 direction. No new accepted field is inferred."
+  },
+  "valid_parent": {
+    "receipt": [
+      "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "34ab80e6d431a499b05db60981bc26cb718a05c4d4de20962f969d8f8f53c8cc"
+    ],
+    "accepted_steps": 10,
+    "current_x_d": [
+      "a503992222bc4edff2f9f92be5f986c8cd28dfd3bd8d8e7c759db6899d4d5184",
+      "8250edc63d3624589997fc7f345b5399e47092a8d0fa713c08374ffdb273e6a0"
+    ],
+    "material_gradient": "bf2f622c45a274bfdc6d363183917834073d99f5133eef013471e279bcff8ba1",
+    "iteration": 10,
+    "choice": {
+      "commit": "fd15da01ae88a7dc527024a8b30977d9a9183b32",
+      "path": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore/output/peak_field/paired_295_scaled_gradient_epoch/10/choice.json",
+      "bytes": 788,
+      "sha256": "6efa1ea253851d4b70aec898f462b903917774b8aadb03c065c9ecdfc163c1cc",
+      "git_blob": "d569198246936857285ae9fa197ef6aebd467f51"
+    },
+    "saved_proposal_projected": "66213aaa03d671c81ecf4f606443dca979c5f3fe82c6c4279039f7c81314ae22",
+    "actual_524_entry_projected": "e8f09e2bb64e2e5be682cea387f04078aa77af72caa5dae1a2d890a62b9c72a4",
+    "direction": [
+      "peak_field/paired_295_scaled_gradient_epoch/10/direction.npz",
+      16532,
+      "4767623d96baa2481dcfac2aeda1403ac74ed822e914670ff9b752b0c7ddb608"
+    ],
+    "delta": "aae7f2f1c2a918a8088c91b9a3b0e442228e5f8de2c9af18241738596f608d78",
+    "points": [
+      "peak_field/paired_295_scaled_gradient_epoch/10/00/points.npz",
+      32799,
+      "4da1ae78622042eb695b872ee75420fe093b95a6cf3cb4da590ad7bc401207a5"
+    ],
+    "work": [
+      "peak_field/paired_295_scaled_gradient_epoch/10/00/work.npz",
+      34723,
+      "267708815f5c08f9ba87431b92746e877486c4c20e893be49f07f015c2d03a95"
+    ],
+    "alphas": [
+      1,
+      0.5
+    ],
+    "done": 1994,
+    "total": 2218,
+    "decisions": []
+  },
+  "source_contract": {
+    "comparison": "At runtime read the original NPZ owner. Require the whole owner, except projected, to equal the actual current owner; run the original read_bank payload and finite checks against the real saved owner.",
+    "candidates": "Keep the original direction, candidate coordinates, material-group identity and compensated sums. Reject any other identity difference.",
+    "decisions": "Use the unmodified actual ctrl.read total projected gradient for slope and Armijo. Save actual parent x,d,g and candidate g in immutable signed numerical members.",
+    "accepted_secants": "Keep original s=alpha*delta and y=actual trial total gradient minus actual live parent total gradient. Preserve the original group_key; state both sources in the observation.",
+    "original_rules": [
+      "13 candidate groups",
+      "two independently moving spring coordinates",
+      "original paired-work formula",
+      "proper-pose and original constraint checks",
+      "original Armijo inequality",
+      "2e-5 stationarity",
+      "original 2 percent comparison",
+      "minimum measured paired work within new complete groups"
+    ],
+    "old_completed_rejections": "Keep all actual original decisions. Derive the original next alpha only from their recorded slope and endpoint derivative; do not reselect or integrate those groups.",
+    "incomplete_selected_transaction": "Preserve its actual evidence and stop before any replacement; do not call it exhaustion or acceptance.",
+    "numerical_claim": "Different gradient hashes are recorded without attributing an error magnitude or BLAS cause. No bitwise dot replay is claimed.",
+    "execution_status": "Source-only review. No Python execution, material integration, or physical job was run for this patch."
+  },
+  "signature_scope": "The manifest pointer removed_original_bytes=1429 was not the present run length. The actual manifest was independently located at the fixed commit above."
+}
