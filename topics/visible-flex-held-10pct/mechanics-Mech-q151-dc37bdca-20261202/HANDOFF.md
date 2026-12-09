@@ -115,3 +115,9 @@ R43实际pull公开18:32:08.077455、私有18:32:12.694084 UTC；三README不变
 ## 584 新派两项
 
 清单H060-plain-M28-original-shell-ordered-natural-reference与H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions；前者20分钟阶段，后者原270/4/0。H6新矩阵只核原输入恢复，579物理搜索继续，c357不变。657旧48步/740件/i48来源保留，新TOTAL为空、R1e−8，初态复用真实563。完成后按真实Step7和完整ZIP绑定各自pure，先审原矩阵/实际成对功，再判断驻定与2%。源与参数见[584](notes/batch584_positive32_paired_coupled_search_and_original_plain_M28_inputs_4f20805d.json)。
+
+## 585 三项H8续算与监看分工
+
+清单为H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase，以及H080-free265/275-same-parent-force-replay-and-1962/1567-tiles。三者原270分钟；共享native/Step6不改。完成后绑定各自新pure模板，先核实际输入交付和同点恢复，再读驻定/2%。[585来源及逐项核验](notes/batch585_original_pending_H080_searches_with_preserved_phase_and_measured_parent_replay_4f20805d.json)。
+
+H4两作业已结束，428读取固定pure与软指STOP；H6旧579取消且输出步骤跳过，447读原因并监看584普通M28与657。H2归428，下一19:33；free50仍独立。R43下一19:12:08.077请求，实际pull期限19:32:08.077；原生下一19:27:38。不能以取消或恢复成功代替新的物理结果。

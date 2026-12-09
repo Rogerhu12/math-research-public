@@ -1,33 +1,13 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 584,
+  "batch": 585,
   "jobs": [
     {
-      "name": "H060-plain-M28-original-shell-ordered-natural-reference",
-      "script": "accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.json",
-        "--plan-sha256",
-        "c03f4d8b0828db85071446c4493992836154e2094d579fb33404ee8392e928d6",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "20"
-      ]
-    },
-    {
-      "name": "H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions",
-      "script": "contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d.json",
-        "--plan-sha256",
-        "e47941e41f9e1772a7e58eb668bab4c02a4dd34f2e2b82f74e815617f4460840",
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_twelve_steps_and_781_short_trial_tiles_with_preserved_M20_frame_and_phase_4f20805d.json",
+        "--request-sha256",
+        "f0d29ac49d4a5c570d5f33c29dfd424a955eb7231b93ca1691d8da291de42355",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -40,6 +20,44 @@
         "270",
         "--kernel-cache-mib",
         "0"
+      ],
+      "name": "H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
+      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py"
+    },
+    {
+      "name": "H080-free265-same-parent-force-replay-and-1962-tiles",
+      "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free265_resume_the_registered_parent_with_measured_replay_4f20805d.json",
+        "--plan-sha256",
+        "1306a2f57af634e32053ceb86bb25d37faf050ccf52d6a8fbb9d61ec5f0d8bbd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-free275-same-parent-force-replay-and-1567-tiles",
+      "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free275_resume_the_registered_parent_with_measured_replay_4f20805d.json",
+        "--plan-sha256",
+        "3b0b43cacc234769197801b6337d7a827385b63d790375eebcb582e621689e10",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

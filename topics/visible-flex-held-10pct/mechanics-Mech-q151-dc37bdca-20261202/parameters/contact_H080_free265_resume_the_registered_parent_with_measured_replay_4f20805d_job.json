@@ -1,0 +1,18 @@
+{
+  "name": "H080-free265-same-parent-force-replay-and-1962-tiles",
+  "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free265_resume_the_registered_parent_with_measured_replay_4f20805d.json",
+    "--plan-sha256",
+    "1306a2f57af634e32053ceb86bb25d37faf050ccf52d6a8fbb9d61ec5f0d8bbd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+    "a807271f17a161b168a7c7a31bc4ec56b89d5a8cb148f2c80bbd2bb41c0b058a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_resume_the_registered_parent_with_measured_replay_4f20805d.json",
+    "1306a2f57af634e32053ceb86bb25d37faf050ccf52d6a8fbb9d61ec5f0d8bbd"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_resume_the_registered_parent_with_measured_replay_4f20805d_job.json",
+    "65e6270e319fc2e624cf676418f5f7cca1e4e0e23f3bd0472340d4210585200d"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "reader_case": null
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "q151-H080-sync-twelve-phase-border-original-zip-from-preserved-chunks-v1",
+  "entry": [
+    "scripts/materialize_preserved_H080_sync_twelve_phase_border_15850530439_4f20805d.py",
+    "29b63d5221987f31adb2e9483aa76a39eee7cceda738f751727b8264484de3a5"
+  ],
+  "preserver": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "bindings": [
+    {
+      "original": {
+        "run_id": 47320763566,
+        "source_commit": "fd7863319bf491defe59ea05dc396ce506d311a6",
+        "archive_id": 15850530439,
+        "archive_name": "q151-extension-47320763566-1-contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+        "archive_bytes": 707117,
+        "archive_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1"
+      },
+      "preservation_request": [
+        "parameters/preserve_H080_twelve_phase_border_and_exact_native_geometry_4f20805d.json",
+        "c269077f249a88f595ef2b2a83df5d218897fd45ad36204c43962c9c327f09f4"
+      ],
+      "backup": {
+        "run_id": 48267852095,
+        "job_id": 148177813633,
+        "source_commit": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "archive_id": 16265678089,
+        "archive_name": "q151-extension-48267852095-1-preserve-H080-native-phase-border-and-geometry-capture",
+        "archive_bytes": 87489326,
+        "archive_sha256": "0d45a261e9fc94a9e4a6c28682e54a781825eca473c5dd368dfb1a571b987c4c"
+      },
+      "receipt": {
+        "member": "preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 10888,
+        "sha256": "43f8c1e038eebf7b7a7d9eb0edde813f946922b05c970ad6ea0dd1fc662a5431"
+      }
+    }
+  ],
+  "evidence": {
+    "fixed_commit": "3a373118fe27c202330dd1f411da24aef4608199",
+    "receipt_path": "results/runs/48267852095/extension-1-preserve-H080-native-phase-border-and-geometry-capture/output/preserved_registered_original_archive_byte_chunks.json",
+    "receipt_bytes": 10888,
+    "receipt_sha256": "43f8c1e038eebf7b7a7d9eb0edde813f946922b05c970ad6ea0dd1fc662a5431",
+    "original_expiry_recorded": "2026-12-09T13:58:08Z",
+    "original_record_index": 0,
+    "original_chunk": {
+      "file": "original_archive_15850530439_part_0000.npz",
+      "bytes": 707219,
+      "sha256": "0f07832d7218c55b9579cd56a74cb3b3e3164e4c2fd02afe3390499a6e14ce5c",
+      "array": "archive_bytes",
+      "dtype": "uint8",
+      "shape": [
+        707117
+      ],
+      "chunk_index": 0,
+      "chunk_count": 1,
+      "offset": 0,
+      "payload_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+      "byte_exact_roundtrip": true
+    }
+  },
+  "scope": "Restore only the exact 15850530439 phase-border ZIP at its original consumer path. Preserve original source_path_inputs run/ZIP/member/raw checks; no numerical array, physical source, integration, or accepted work changes."
+}
