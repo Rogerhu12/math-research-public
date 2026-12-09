@@ -1,5 +1,5 @@
 {
-  "entry": "actual_remaining_successive_cells.py",
+  "entry": "telescoped_second_curvature_slab.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1204,14 +1204,22 @@
     "actual_remaining_successive_cells.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_directed_curvature_on_each_remaining_selected_world_slab_before_replaying_only_its_unresolved_focal_and_tangent_pairs.py",
       "9b43cc7c30aeba4f9145f1d41a5a5675c9fdf983"
+    ],
+    "telescoped_second_curvature_slab.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_finish_the_second_torus_time_slab_by_telescoping_actual_conformal_area_differences_from_its_identical_first_surface.py",
+      "bf0ef0f6f337746f0133a59b123d97734e7b9f07"
     ]
   },
   "previous": [
-    16338725776,
-    "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
+    16337232970,
+    "b890b591de197f54331ec6a5f05c2cc2810036d28392732543d26f15bb373b9e"
   ],
-  "subject": "Check each of the fifteen remaining physical slabs of the accepted spatially quadratic torus at its own diameter; restore only the actual quadratic coverage bank and the defining world archives",
+  "subject": "Cover just the 32463 residual descendants in slab 1 of the true quadratic torus. Reuse the certified physical hull and all other directed slabs.",
   "additional_previous": [
+    [
+      16338725776,
+      "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
+    ],
     [
       16336715014,
       "4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87"
