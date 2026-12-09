@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "82204ab80834a92fc96934cfaf2a78d6263c9d70",
+  "reviewed_commit": "75b1a91138d8aa44275149179a36fb080e457aff",
   "entries": [
     {
-      "number": 1490,
-      "source": "notes/2026-12-09-the-two-ordinary-branches-from-the-second-cm-field-give-the-same-projected-petersson-family.md",
-      "source_blob": "5f7e5b87d1af66de5c178e75cb053ce7328be2f2",
-      "result": "results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md",
-      "title": "第二CM域的两条分支具有相同原普通投影",
-      "summary": "对R1488物理Y槽的指定双CM行，在线性Petersson积分中用实际二重自扭、旧3完整simple角色及ramified uniformizer构造非零局部三线性泛函，算得旧3符号−与真实6-dilation在旧2的符号−相消。因此两条J普通分支整族投影相等，反向导数在完整原f300普通旧空间投影为零；逐个K1旧基和p普通空间已控制。其103处非零Fourier系数确在该投影核中；结论只及指定行，不宣整个原Hamilton导数非零。"
+      "number": 1491,
+      "source": "notes/2026-12-09-finite-split-axis-operators-on-the-original-ordinary-table-and-the-integral-auxiliary-oldspace.md",
+      "source_blob": "c9587d69ff5a1873c2dc29059dd882c60c829d34",
+      "result": "results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md",
+      "title": "原普通表的有限轴滤子与整个辅助旧空间的整性",
+      "summary": "在原1296普通表以真实单辅助分裂素数平移构造有限有理滤子Q_H，保持原M、J并杀掉指定有限双向矩，精确最优分母2(u+v_p(u!))与小剪切精度均已证明。H=p−1可零分母；双根版本保留原raw两变量条件恒等式。选择两Frobenius残余坐标排新分歧，证明任意Artinian提升在该辅助素数不分歧，并逐层正交分解整个树球旧格使其自对偶；同一CRT选择给p单位球投影，能无精度损失回原向量。仍须支付非对角旋转下的实际原首导，未由单一邻域推所有旋转。"
     }
   ]
 }
