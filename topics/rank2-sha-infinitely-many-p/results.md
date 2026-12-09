@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1494（真实Robert首导、两点Kummer除法域及其精确次数）**。在实际AH-II扭椭圆单位上证明全局可整除t，原首导始终落在通常strict Mordell–Weil直线，并以R1493非零混合高度给其系数等于原Rubin二阶项；额外Sha方向存在时整个首导为零。以真实Robert范数兼容单位、χ扭及有限群导数写出两项显式乘积U0,n、U1,n，证明其联合根式域恰为同一首导两点组合的p^n除法域，次数p^{2max(n−v_p(d),0)}；Sah注入、联合Kummer满射、全部局部无分歧及实际Frobenius残余式均保留。不把primitive Mordell–Weil组合的非零域冒充原Robert单位域，也未证明d在无穷研究素数非零。[完整证明](results/R1494-the-global-robert-derivative-and-its-actual-two-point-division-fields.md)。
+
 - **R1493（惯性混合高度、signed Bockstein与原首导的通常有限性双向判据）**。对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。[完整证明](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)。
 
 - **R1492（惯素数原Hamilton导数的真超收敛源与完整小斜率投影）**。在惯K且分裂全部实际real self-twist fields的研究素集（密度至少1/16），以DLR真实ordinary/vertical切向和GPJ反权Bol同权下降，构造原全Hamilton表的weight2超收敛尖点源D；旧3分歧Euler、全部contents和两signed根均保留。严格证明P_{<1}D=−24 A_p f300^(30)/δ，包含原未细分球向量，并由等变residue序列付清proper modular cohomology；原f300完整旧分量没有额外unit-root类。用E225上的实际division norms把每个Fourier系数写成固定E[p]端点的相对积分，明确其单个绝对dlog为Tate斜率1不能代替目标；未宣A_p在无穷p非零。[完整证明](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)。

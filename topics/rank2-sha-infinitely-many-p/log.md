@@ -295,3 +295,7 @@
 2026-12-09 06:15:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1493。对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 06:15:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 06:45:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1494。在实际AH-II扭椭圆单位上证明全局可整除t，原首导始终落在通常strict Mordell–Weil直线，并以R1493非零混合高度给其系数等于原Rubin二阶项；额外Sha方向存在时整个首导为零。以真实Robert范数兼容单位、χ扭及有限群导数写出两项显式乘积U0,n、U1,n，证明其联合根式域恰为同一首导两点组合的p^n除法域，次数p^{2max(n−v_p(d),0)}；Sah注入、联合Kummer满射、全部局部无分歧及实际Frobenius残余式均保留。不把primitive Mordell–Weil组合的非零域冒充原Robert单位域，也未证明d在无穷研究素数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 06:45:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
