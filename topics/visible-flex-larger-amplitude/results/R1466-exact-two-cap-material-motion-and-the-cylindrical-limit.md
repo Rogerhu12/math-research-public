@@ -97,3 +97,19 @@ For the eight marks and two poles, a necessary diameter lower bound is the maxim
 For the a=4 input this is about2.045546559. Material and cap-curvature requirements alone allow D at most min(5L,10/Ccap), about3.560519237. This is solely a necessary design window: no whole-body diameter upper bound, normal tube, shoulder or common whole g follows from it. In particular J is an order-four rotoreflection, so 2max|X| must not be used as a diameter lower bound.
 
 The full pure formula/entry source is Git blob `8a3529f03b847cde3a477aa7caaf7a87b3deb020` (2253 bytes). Its declared 7x5 finite parameter grid and 70000-point algebra diagnostic returned completely; neither is a replacement for the proofs above. The spatial branch is using the stated finite a=4 cap with actual spatial waist and both physical two-jets. Every failed original shoulder budget remains separate.
+
+## Reciprocal caps with different actual pole heights
+
+The same cap formula also covers a genuine axial stroke. Compare a>1 with1/a at the same material q, allowing actual pole heights H,H'. Their common axial rim mean zbar is unchanged under a↦1/a. Put u=H+zbar,u'=H'+zbar,d=(z0-z1)/2<0, and assume u,u'>|d|. The lower cap remains the prescribed J-copy. For these complete two-cap material domains the exact full-Euclidean minimax is
+
+Lstroke=sqrt((x-y)^2+(|H-H'|+z1-z0)^2),
+
+provided R² <= (A+B)/(A²+AB+B²), A=1+a²,B=1+a^-2.
+
+For the lower bound, group the two top axis marks with their two lower J-copies. Each four-point group has zero centroid, cross-covariance diag((u±d)(u'∓d),xy/2,xy/2), and squared RMS residual (x-y)^2+(u-u'±2d)^2. The two axial factors are positive by hypothesis, so all O(3) registrations, including reflections, obey this bound. Choose the group giving |u-u'|+2|d|. Translation is eliminated by its zero centroid.
+
+For the matching upper bound use one identity registration after the fixed transverse axes have been aligned. At each rho the horizontal discrepancy is at most D(rho)=(4sigma/3)(a²-a^-2)rho³, with equality at either axis. The axial discrepancy is at most |H-H'|+M(rho), where M(rho)=4sigma[(1-B rho²)^(3/2)-(1-A rho²)^(3/2)]/(3(a+1/a)). Both axis choices occur, so signs can match the constant height stroke. D increases. M' is nonnegative whenever A sqrt(1-A rho²)>=B sqrt(1-B rho²), which is exactly rho²<=(A+B)/(A²+AB+B²). Thus the whole-disk maximum is the stated rim value. The four-point RMS bound proves exact minimax, not just a marked lower bound.
+
+This proposition concerns the two cap domains only. It allows their true heights to vary instead of assuming a common pole height. It supplies no intervening shoulder, common whole metric, whole diameter, tube or image-change proof. In particular only the actual initial diameter D0 enters the task's normalized displacement and all-time reach requirement; a later body's larger diameter is not by itself a failure.
+
+The exact R3/16,sigma2048/741,stroke2/5 input with a=2 gives Lstroke in[.681076143048167619188729418100,.681076143048167619188729418115] and Ccap in[.856215391337526999058003033580,.856215391337526999058003033584]. All9 combinations a=2,5/2,3 and stroke3/10,2/5,1/2 satisfy the monotonicity condition; their complete directed-integer source is Git blob4cef0fabc600cacdbb39ed1e0f0101034117bf35. These scalar cap bounds do not certify any complete connecting body.

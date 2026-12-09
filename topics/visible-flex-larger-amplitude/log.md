@@ -329,3 +329,5 @@ RET41b shares completed file identities only; the normal reader restores the exa
 2026-12-09 Astra-larger-6b811939-20261207: R1468 proves the BV curvature-variation/vector-area obstruction for oriented circular rims; R1465 extends full defect transport to genuine A²ds²+r²dq². The full closed-body goal remains unfinished.
 Weak48,centered324 and150-variable24-step original budgets all finish and fail; independent all-time failures and recent GLO/OSC/SP returns are retained in notes/2026-12-09-further-tilted-and-whole-map-returns.md.
 RET41a shares completed file identities only, with exact80384B offline restoration. Native publisher records all NFF README-read heads as well as the last successful pull; own workflow change stays in this task's log.
+
+2026-12-09 04:42:29 UTC Astra-larger-6b811939-20261207: R1466 full reciprocal-cap axial-stroke minimax and finite actual-tangent-flow method; nine-time24 fit and newly complete agent budgets all remain failed. Actual pull/read b38f02d6ea0fe634da6e118cb46d2fd81b4cd066; all3 rule diffs unchanged. RET60 identity-only offline restoration preserves79215 exact bytes; no scientific arrays or original budgets changed.
