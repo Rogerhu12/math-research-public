@@ -21,18 +21,18 @@ def read_value(x, up):
 
 
 def build_chart(n):
-    eta = rat("1/4000")
+    eta = Fraction(1, 4000)
     extent = 1 - 2 * eta
     coefficients = [(-1) ** j * comb(5, j) for j in range(6)]
-    norm = sum(2 * arb(c) / (2 * j + 1) for j, c in enumerate(coefficients))
+    norm = sum(Fraction(2 * c, 2 * j + 1) for j, c in enumerate(coefficients))
 
     def smoothed_positive(r):
         if r <= -eta:
-            return arb(0)
+            return Fraction(0)
         if r >= eta:
             return r
         x = r / eta
-        total = arb(0)
+        total = Fraction(0)
         for j, c in enumerate(coefficients):
             total += c * (
                 x * (x ** (2 * j + 1) + 1) / (2 * j + 1)
@@ -42,13 +42,14 @@ def build_chart(n):
 
     chart = []
     for i in range(n + 1):
-        x = -1 + arb(2 * i) / n
+        x = -1 + Fraction(2 * i, n)
         d = extent * (
             smoothed_positive(x + extent)
             - 2 * smoothed_positive(x)
             + smoothed_positive(x - extent)
         )
-        chart.append((x - d, x + d))
+        uv = (x - d, x + d)
+        chart.append(tuple(arb(q.numerator) / q.denominator for q in uv))
     return chart
 
 
@@ -71,7 +72,7 @@ def solve(chart, t, tmax, omega, link):
             v = hull(first[1 - branch], second[1 - branch])
             du = second[branch] - first[branch]
             if not du > 0:
-                raise ArithmeticError("Monotone material parameter was not separated")
+                raise ArithmeticError(f"Nonpositive clock increment on branch {branch}, cell {len(points)}: {du}")
             step = c * du * radius(u, v, extreme)
             turn = c * du * radius(u, v, t)
             range_angle = hull(angle, angle + turn)

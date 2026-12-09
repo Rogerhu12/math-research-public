@@ -7,5 +7,6 @@
   "exact_shoulder_arclength": "1/25",
   "transition_end_arclength": "2/25",
   "precision_bits": 160,
-  "cells_each_bend": 40000
+  "cells_each_bend": 40000,
+  "material_clock_arithmetic": "exact rational knot coordinates and polynomial integrals"
 }
