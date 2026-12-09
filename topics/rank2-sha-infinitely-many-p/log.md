@@ -103,3 +103,5 @@
 2026-12-09 16:30:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：任意深度单个反分圆 torsion resolvent 的统一界。按 primitive projective line 的最短格向量计数并作 tame block 的平方和，得到所有深度 primitive wild 角色的真实线性临界值标记上界 log(C log(2p))/log p，趋于零且与深度无关。所控制的是原线性 CM 扭曲，未把它换成仿射 Kummer 分子。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:30:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：原仿射 Kummer 角色的整径向同余。在真实 V_j 上保留 p 导子，用 forward Poincare isogeny 和 norm 张量将标记成本准确压为 D_j/2+a。完整加法群环的两个实际 smoothing 给 radial values 相邻差被 p^{2(j-h)} 整除；e=0 的双 smoothing 消去 augmentation 项并给 min(j-1,2(j-h+1)) 的下界。未使用非整 character projector。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:30:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1544补证：原表的低加性频率与固定域代数测试。给出每个真实 Fourier 频率的对数界和精确绝对正则化系数。以固定旧 torsion 的 Kronecker 投影构造真正固定数域测试，并以有限 Möbius 筛将逼近成本压到 o(log N)；原标记及对侧分母逐项付清。正则化非零尚未替代未平均边界值。完整源稿已逐字收录正式证明。

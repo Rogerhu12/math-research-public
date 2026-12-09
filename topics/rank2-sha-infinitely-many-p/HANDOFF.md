@@ -41,3 +41,9 @@
 在真实 V_j 上保留 p 导子，用 forward Poincare isogeny 和 norm 张量将标记成本准确压为 D_j/2+a。完整加法群环的两个实际 smoothing 给 radial values 相邻差被 p^{2(j-h)} 整除；e=0 的双 smoothing 消去 augmentation 项并给 min(j-1,2(j-h+1)) 的下界。未使用非整 character projector。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 16:30:23 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3beec072b20d7984e75abeda1344c4ec799fdbc0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1544补证：原表的低加性频率与固定域代数测试
+
+给出每个真实 Fourier 频率的对数界和精确绝对正则化系数。以固定旧 torsion 的 Kronecker 投影构造真正固定数域测试，并以有限 Möbius 筛将逼近成本压到 o(log N)；原标记及对侧分母逐项付清。正则化非零尚未替代未平均边界值。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
+实际同步：2026-12-09 16:30:26 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5d0bfc2a9927cded4b7d08a5f446191c2e4e75dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
