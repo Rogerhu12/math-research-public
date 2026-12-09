@@ -15,3 +15,13 @@
 对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\to A\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。[完整证明](results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md)。
 
 实际同步：2026-12-09 14:34:41 UTC，Actions run 48325483459 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b10d446cdfdc946368a9c79bc637491392f6f79c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前继续位置与同步补记
+
+已将 open 与 GAPS 更新到 R1538–R1541 的原分母、完整迹和相对类群；全部早期缺口逐字归档在 [gaps-through-r1537-20261209.md](gaps-through-r1537-20261209.md)。R1540 的最新有限 sigma 公式与 R1542 的单个代数系数已经正式登记，新的完整留数、固定多变量对角、对侧分母及绝对高度比较源稿已写完并继续登记。
+
+2026-12-09 14:36:59 UTC 再尝试原生工作树 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717` 的 git pull --rebase origin main；执行环境在进程启动前仍报 unavailable。此失败不计作实际拉取。14:37 的可用 API 读取确认根 README blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2，课题 README blob 仍为 b886e004cde6a04de19351954aca986d939db3bb；两份均无变。每次实际部分克隆拉取及其空规则差异均由上述 Actions 回执逐次记载，最近一次为 14:34:41 / b10d446cdfdc946368a9c79bc637491392f6f79c。
+
+同次读取私有 QUEUE.md 的 blob 为 a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2，本课题仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”。未改动其他课题状态。
+
+当前主要横向工作：固定对角的两个具体模 p 系数非消；原五乘积代数点的独立高度下界；原相对类群中真实零位移方向的独立上界。Bost 的 solvable 连接定理需要完整固定连接的 p-curvature，现有两个原点标量尚未提供此桥；原 Mordell–Weil 高度非退化也未控制额外 Sha 方向。须继续使用能区分当前恰二秩数据与更高偶秩的原输入，不从通用 CM 极点或高权 Euler product 非零宣称终局。
