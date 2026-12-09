@@ -27,3 +27,9 @@
 原degree-p trace的全部h位由真实U_p/Cartier给出，低多项式像恰为J⁻¹F_p[v]≤m+1。完整Qp端点等cusp值减m个实际root导数和；全trace零另需J|Qp′及Qp(1)=0，未把corner零当全零。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 20:23:02 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ee1b643f1bda4458df5f990f7717344a6350da9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1556补证：One real quadratic geodesic and a fixed rank-zero normalization
+
+两真实F=Q√5 torus旧型在不定B15上，三rank0参考严付并消共同JL/arch因子；原中央读数化为同一形式在1,5,24,120四固定路径族的正有理比24^(2n+1)S1S5/(S24S120)，在普通p上带完整usual Sha Smith下界。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
+
+实际同步：2026-12-09 20:23:06 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e4414071708e44c9d2cf3dd980d7e89049cd8a8c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
