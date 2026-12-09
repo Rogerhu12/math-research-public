@@ -1,0 +1,47 @@
+# The complete real material jets on 118 open elements
+
+At the R607 lock the R618 Gauss response with zero phase datum meets the R600 real .001 threshold on every point of elements 1988–2031 and 3094–3167 (zero-based). These groups contain 44 and 74 elements. Element 3159 contains the northern turn. The response includes both caps, both gauges, the metric and frozen-profile coordinates and the original phase control.
+
+| Physical real quantity | 1988–2031 | 3094–3167 |
+|---|---:|---:|
+| \(|h|\) | \(1.929847\,10^{-10}\) | \(2.631276\,10^{-10}\) |
+| \(|h_\tau|/w\) | \(4.809138\,10^{-7}\) | \(5.164208\,10^{-7}\) |
+| \(|h_\theta|/w\) | \(4.473226\,10^{-8}\) | \(8.236623\,10^{-8}\) |
+| \(|H_{ss}|\) | .000391930 | .000332378 |
+| \(|H_{s\theta}|\) | .000447658 | .000262905 |
+| \(|H_{\theta\theta}|\) | .000025189 | .000035357 |
+| \(|h_\tau|/w^2\) | \(4.386071\,10^{-7}\) | \(3.282806\,10^{-7}\) |
+| \(|h_\theta|/w^2\) | \(4.079710\,10^{-8}\) | \(5.235893\,10^{-8}\) |
+
+On elements 0–1 and 4116–4118, the radial Hessian bounds reach .105417 and .088300. Both cut traces separately meet the .0002 polar and .001 radial/angle thresholds. The acoustic strip and integrated phase conditions remain open. [Both original cuts](2026-12-09-e68bc6c3-R618-two-physical-cut-energy-budgets.md).
+
+## A local continuous radial complement
+
+Write \(y=\Pi y+z\), where the original per-element projector preserves the two heights and projects the material derivative onto \(P_5\). Then \(z(\partial I)=0,\ z'\perp P_5,\ z\perp P_4\). The last property follows by integrating a polynomial primitive against \(z'\). Angular derivatives have the same properties. On an interval of length \(h\), \(\|z\|_2\le h\|z'\|_2/11\). With \(N=1062,\ q=Nh/11\), it follows that \(\|z_\theta\|_2\le q\|z'\|_2\). Arbitrary zero-end extensions of \(z\) and \(-\partial_\theta^2 z\) are legal field tests on the full annulus. Both natural cap evaluations are exactly zero on these tests.
+
+At each of seven samples condition both Schur graphs on all six ports. For derivative order \(d\) and strip \(b\), the angular mean of the covariance uses diagonal weights \(m_j(3j)^{2d}\cosh(6jb)\). Contract the six rows of \(Y^*P^{-1}Y\), allowing \(2.1\,10^{-13}|Y|^t|P^{-1}|\,|Y|\mathbf1\) and both stored grid/FFT radii. Sum the two oriented means before taking the square root. The common-weight residual and scalar-port prices give twelve simultaneous \(L^2_\theta\) bounds per sample. Invert the seven-point Legendre evaluation matrix over the rationals and use \(P_\ell'=\sum_{k<\ell,\ \ell-k\ {\rm odd}}(2k+1)P_k\) for the reference derivative.
+
+Freeze the original comparison multipliers at the signed Fourier/time center on the element and write their true norm changes as \(e_A,e_E,e_D\). For a retained polynomial \(v\), put \(p=\|v'\|,\ a=\|v_\theta\|\). In the radial slot of \(B(v,z)\), the frozen \(Av'\) cancels completely. The remaining bound multiplying \(\|z'\|\) is
+\[
+ R=e_Ap+e_Ea+\|E_c\|\|P_6^{\rm only}v_\theta\|.
+\]
+In the angular slot, only time degree five of \(v'\) and degrees five and six of \(v_\theta\) survive from the frozen terms, at cost
+\[
+ Q=e_Ep+\|E_c\|\|P_5^{\rm only} v'\|+e_Da+\|D_c\|\|P_{5:6}v_\theta\|.
+\]
+Here all norms include the physical cosine or sine mass. The signed value term on \(z\) reduces the principal coercivity by at most \(V_+(h/11)^2\). When the full principal matrix has a positive lower bound \(\lambda\), use \(R+\min(1,q)Q\) in the \(\|\nabla z\|\) estimate. Independently the radial lower bound \(a_{\min}-2E_+q-D_+q^2-V_+(h/11)^2\), when positive, uses \(R+qQ\) in the \(\|z'\|\) estimate. This alternative applies also on eligible negative-curvature cells.
+
+For \(z_\theta\), commute the projected operator with \(\partial_\theta\). Apply the two preceding cancellation formulas to \(\Pi y\) and the derivative of each frozen multiplier. The derivative of the remaining compressed difference has norm at most \(2N\) times its original norm. The action on \(z\) costs the measured full principal commutator times the newly enclosed \(\|\nabla z\|\). In both degrees the original source contributes its derivative-complement cost \(Z(e_f-\delta\xi e_g)N^d\), and the true metric and frozen-profile sources contribute their local \(L^2\) bounds. The seven-point interpolation then uses the true complementary point norm \(\sqrt{hR(s)}\) and the smaller of the applicable derivative estimates. The calibrated trial and supported physical polar lift are counted independently. Each upper bound retains its own reference source and operator.
+
+For the residual in the original-control system use the separate continuous source components. The five-source residual \(e_f\) costs \(8.84\,10^{-16}\) in the derivative dual. In the signed original phase gate the complementary field errors on the uncalibrated pulse and the two mean corrections, read from job 147615478791, are respectively \(<3.350931\,10^{-12},6.272164\,10^{-6},2.031431\,10^{-5}\). The mean multipliers are \(<3.358096\,10^{-11},1.002192\,10^{-11}\). Add the original pulse source uncertainty \(1.533(1.531\,10^{-9}+3.64\,10^{-10}+3.3\,10^{-11}+1.47\,10^{-14})\). These are the positive terms in the derivative-dual variable \(s_z\) of the original gate. Their sum is \(<2.959001\,10^{-9}\). Hence \(Z(e_f-\delta\xi e_g)<9.23939\,10^{-16}\), using \(|\delta\xi|<1.349704\,10^{-8}\). On an unrestricted material test the additional retained cost is \(2.533(1.644\,10^{-17})\), so the ordinary field-test dual is \(<9.65584\,10^{-16}\). [Continuous five-source residual](2026-12-08-e68bc6c3-R618-complete-continuous-source-complement.md) · [Physical control, both mean corrections and continuous gate](r508_physical_material_integral/material_terminal_original_phase_gate.py).
+
+For each open cell the executable uses 256 time intervals and simultaneous convex combinations of the twelve angular observations. It transports the flux and its angular derivative and applies the projected radial equation. Element 2032 was priced separately. [Angle means](r508_physical_material_integral/material_terminal_complete_angular_sweep.py) · [Element residuals and physical jets](r508_physical_material_integral/material_terminal_paired_cell_complement.py).
+
+| Interval | Artifact | ZIP SHA256 |
+|---|---:|---|
+| 0–1 | 16239747355 | 096f94e2885ef82d72e80f6655bd47f19d6556eed5e646eb4af67efbe2d5f2a8 |
+| 1988–2031 | 16240375142 | c354a8506df916f40c6bb520a6aec62f3f72b1ea2d3c6e6b3b69e8d9df9633d8 |
+| 3094–3167 | 16239747408 | 4b4930be21b8b6a7a5e931557391a075f7e2b7ade7795eb6c1a0aba2224284c1 |
+| 4116–4118 | 16239573274 | 70cd79c761c9b8189bcad8d9f38a8cab774a358ed72300d426f0e4edb1a339a0 |
+
+[Four independently verified intersections](https://github.com/Rogerhu12/math-research-public/actions/runs/48209071011).
