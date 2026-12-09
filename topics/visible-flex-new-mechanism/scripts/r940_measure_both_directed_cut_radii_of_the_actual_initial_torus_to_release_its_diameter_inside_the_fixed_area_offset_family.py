@@ -88,6 +88,11 @@ def main():
     if(length_sq(d).l>sq(2*allowed).h)return 1;'''
     if old not in tree:raise ArithmeticError('asymmetric two-foot kernel')
     tree=tree.replace(old,new).replace('depth>=14','depth>=23')
+    tree=tree.replace('long long address,int &count','std::string address,int &count')
+    tree=tree.replace('address*16+8',"address+'8'").replace('address*16+9',"address+'9'")
+    tree=tree.replace('address*16+2*dim+1',"address+char('1'+2*dim)").replace('address*16+2*dim',"address+char('0'+2*dim)")
+    tree=tree.replace('t,ai,bi,0,0,count','t,ai,bi,0,std::string(),count')
+    if 'address*16' in tree:raise ArithmeticError('complete pair-tree addresses')
     Path('init-signed.cpp').write_text(code+'I rm,rp;\n'+cov+tree+DRIVER)
     subprocess.run(['g++','-O3','-std=c++17','-ffp-contract=off','-fno-fast-math','init-signed.cpp','-o','init-signed'],check=True)
     z=subprocess.run(['./init-signed'],check=True,capture_output=True,text=True).stdout.strip()
