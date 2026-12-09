@@ -53,8 +53,8 @@ Sel_f(F,D_w)^Gal(F/K)=(Z/p^h)^2；
 - public_pull_observed_utc: 2026-12-09 21:11:17 UTC
 - private_read_commit: 1086ddf80c9c23d53c8b9407361b7b728c63014b
 - private_pull_observed_utc: 2026-12-09 21:13:48 UTC
-- native_public_read_commit: 9ab295de8ee8b3d952bd8b68f300cc17f17b65bb
-- native_public_pull_observed_utc: 2026-12-09 21:14:07 UTC
+- native_public_read_commit: ef75a6b2ad3a8bdaa617c0a4a22007408db19d63
+- native_public_pull_observed_utc: 2026-12-09 21:29:14 UTC
 
 21:11前后host重置，已推R257及此前均安全；本地partial clone已恢复。private restored checkout无完成pull回执，不冒称成功；Actions独立actual成功。每pull核两规则，最迟22:13:48再拉private；NFF立即pull --rebase再推至成功，无force。
 
