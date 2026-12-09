@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md](notes/2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md)；未付量词均保留。
+
+**R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters**（已证明）：[完整证明](results/R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters.md)。真局地χK≠χk（包括两种方向、全部惯性）强原匹配γ=u+vτ的2u=s。所有地点/同一CM endomorphism order多靶共享完整norm fibre的半清单，非逐处另选orbit；单真层L的总∑v_q(J−j)logq/w_j≤((1+1/p)√(2m)/9+η)H。含任大q、任估值、2/3和own q；后者总损≤2logL。不同K_p的全N仍只有一次取逆商、精确NV_N/2图，先除V_NH得相同常数。已付新首层字符排除、−43/−67靶、even和old odd quartic共预算；K=k全空且未绝对排一般原p。
+
 **R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields**（已证明）：[完整证明](results/R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields.md)。允许原 c4 二次域 F、判别式、分母支撑全部变化：若实际 u=g^n∈F、n|真N，则三个非branch位移 432/864/1296 各有 exact order hn 的本原素质量 ≥H(φ(n)/n−C e^{-bΦn})，且 q>n exp(bΦn)、q≡±1(mod hn)，三组互异；n=N 时全避原系数素数。固定目标二次域提供所有低高度辅助因子，常数绝对。无根条件时任非branch固定位移也保准整窗，仅损 (h_F max(1,R_F))³。虚F的μ与最高根N/μ及旧branch本原族原已R2100；这里新增非branch三移位、全质量、无判别式阈和显式变域预算。仍容许三处同时有任意大素支撑，未绝对排原p。
 
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md](notes/2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level**（已证明）：[完整证明](results/R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level.md)。原全层 $N$ 的positive-contact determinant新增真实小位权重：$L_2=v_2J-9$（$v_2J>12,3\nmid v_2J$），$L_3=v_3J-9/2$（$v_3J\ge5,[2J]_{\mathbf Q_3^3}\ne1$，含三倍赋值的noncube unit）。两真good模型与同一惯性平方在整个truncation给order3图，故与全部旧 $q\nmid6N$ 正接触同时满足 $G_N(X+L_2\log2+L_3\log3)\le3\cdot2^{\omega(N)-1}C(H,d_N)$；任何固定正质量比例迫全 $N$ 有效有界。新消费者为全部真实 $F_t$、$t=6^{3k+1}$ 内任意整原 $J$，其全 $N$ 绝对有效有界，含 $p\nmid t$：非canonical由既证整值唯一性，canonical的2/3真接触共同支付几乎全部height。旧single-prime已覆盖单处主导的canonical $2^n,3^n,5\cdot3^n$，明确不重计；未判一般少质量输入消失。
 
 此前完整页面保存在[2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md](notes/2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md)；未付量词均保留。
-
-**R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field**（已证明）：[完整证明](results/R2119-a-uniform-bound-from-the-position-of-the-original-two-torsion-roots-in-a-moving-cubic-field.md)。任整数 $t\ge3$ 的真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$，同一原E二挠根唯一写作有理affine归一的 $\rho_i=c\theta_i^2+(ct+a)\theta_i$。设 $Q=(4t^2-27)_{3'},B=|(4a^2-3c^2)(a^2-3c^2)|,M=\gcd(Q,B^2)$。全部原层积 $N$ 在 $M<Q$ 时有效 $N\ll(1+\log M)\log(2+\log M)$，无 $d_T$ 成本，且该支自动真非整；$M=Q$ 时非整 $N\log(2N)\ll1+h([a:c])$，整 $N/d_T\ll1+h([a:c])$。固定 $M$ 的任何原异常 $p>37$ 更迫 $t$ 在有效有限表，允许参数高度无界；固定root-position高度故对充分大 $t$ 全满像。关键是每个原判别式素的真实线性标值，余数成本由同一 $M$ 支付，再移入固定PID $\mathbf Q(\sqrt3)$ 的三log BW及ST。容许所有原分母、各素独立深度、$r_q$任奇偶、$p\nmid t$，不需cubic class、rank或固定素支撑；任大重叠 $M$ 及参数高度仍保留。
-
-**R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family**（已证明）：[完整证明](results/R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family.md)。对任奇 $t=9u$、$D_0=12u^2-1$ 的全部素赋值 $r_q$ 奇、真实二分三次域 $F_t$，若原 $\mathrm{den}J=D_0^e$，不加任何异常表示假设即证明充分大 $t$ 只有 $e=1,3$；$e=3$ 唯一 $J=256t^2(t^2+54)^3/(4t^2-27)^3$，两分母指数都有真实原曲线实现。把原 $w$ 真实除以 $V^e$ 后，三单位全局指数由arch BW控制；分歧处三个对数的固定degree4 Padé矩阵恒det $S^{12}$，所有原分母素给同一整数的 $D_0^6$ 整除，含固定坏素；Yu原刊定理的真 $e_{\mathfrak q}=2,f_{\mathfrak q}=1$ 上界迫 $e\le11$，小指数再用全q有理范数迫 $e=1,3$。Schinzel–Tijdeman Cor1 使 $\gcd r_q=1$ 对充分大 $t$，故实际全层 $N\mid e\gcd r_q$ 排全部 $p>37$，无 $p\mid t$、class或固定素支撑前提；余有限 $t$ 由真pole的 $N\mid q^2-1$ 给全 $N$ 有效绝对界。额外分母块和各q独立指数仍保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md](notes/2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 

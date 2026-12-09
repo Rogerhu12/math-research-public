@@ -25,3 +25,13 @@ root 全文复核全部代数/局部/高度和Möbius求和；q|n在二次ramifi
 本次实际同步：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：coherent_cm_contacts
+
+**R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters**（已证明）：[完整证明](results/R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters.md)。真局地χK≠χk（包括两种方向、全部惯性）强原匹配γ=u+vτ的2u=s。所有地点/同一CM endomorphism order多靶共享完整norm fibre的半清单，非逐处另选orbit；单真层L的总∑v_q(J−j)logq/w_j≤((1+1/p)√(2m)/9+η)H。含任大q、任估值、2/3和own q；后者总损≤2logL。不同K_p的全N仍只有一次取逆商、精确NV_N/2图，先除V_NH得相同常数。已付新首层字符排除、−43/−67靶、even和old odd quartic共预算；K=k全空且未绝对排一般原p。
+
+Root read complete proof in four chunks and independently checked the full prime-power/CRT extension against mother §§1,2,4,6; bilateral local-character condition fixes 2u−s; common good-coordinate changes preserve actual torsion matching even q=2,3, and own q|N contraction costs total 2logN; one orientation quotient gives N V_N/2, not 2^{-ω}; normalize by V_NH before choosing jet limits. 源文ca44029e全19383字及母文原公式均读完；固定q bad-coordinate成本、逐q只计最深靶的有限重叠、single p≤42/41、mixed CRT无同一σ假设均核清。single-prime旧文不曾允许任意q的orbit混加；这里由实际双向local character给同一清单。无新原p数值扫描；一般同CM域K=k仍为空测试，未缩该G2核心。
+
+本次实际同步：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
