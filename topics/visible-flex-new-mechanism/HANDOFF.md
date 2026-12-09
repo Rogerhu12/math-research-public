@@ -21,6 +21,8 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 [五个完整主率选择步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263/J148730962821接收5步。当前原生末态 **81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99**，K16/N256、q=.070、β=.0838538890451812；六控完整值在note。art16344846059/ZIPfc8030e5，末文件actual-final-radial-minimax.npz。主率样值3.13235→2.90785，新1063×504字面C²闭三Gram8.40645e−8、真竖见证.0370951。第6轮各半径在1.03..2.66e−9 corrector停滞，全拒；不能说无下降。
 
+81789f38定义的新有限C²闭世界 **6294025b** 已按其自身六控及β全域复核：512整胞/全角/真极/圆柱，三Gram相对算子≤1.204165e−7，D<2.078080、双侧reach≥.24828448，超D/10>.04047656。原生48425949758/art16343934179；单像尚欠同g连续双宏。[完整证书](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md)。
+
 此前[积分.070恢复](notes/2026-12-09-integral-compact-continuation-and-the-first-curvature-minimax-trial.md)48417365891/d0d4是不同g；.075K16/K20失败、K24旧零行错误无末态，均保。局部样条[物理拟合失败](notes/2026-12-09-the-physical-height-only-spline-transfer-loses-its-degenerate-endpoint-control.md)与[完整V转移](notes/2026-12-09-the-complete-radial-greville-transfer-preserves-the-actual-cap-but-not-the-square-newton-step.md)已分清：后者48424936643 N256/384真实投影>.886、闭三Gram约1.3e−7，但平方LU两次零接收。
 
 下一改 **0093a27c正局部积分基**：P为七次局部B样条，V=a+∫(y−t)t²Pdt，六点Gauss逐结点正累积，严格腰前三导零；只恢复81789f38，不重旧Newton。继承完整实际Cartesian/J门，平方校正附线性真残，失败可作完整物理LSMR下降，1e−9/.003/1ppm门不改。[联合幅/六径控第一轮](notes/2026-12-09-the-first-joint-amplitude-and-six-material-control-correctors-have-no-accepted-increase.md)48428715226六个目标q=.070625至.09均未过corrector，接收0，祖态81789f38不变；大两步残仍明显，小步约1e−9停滞，后续几何门未执行。0093正局部P积分48427982760仍研究新表示，原门不变。C已提供任六控/β/position的整域三Gram/真管接口，须每个新物各自重算质量和系数，不能迁旧证。
