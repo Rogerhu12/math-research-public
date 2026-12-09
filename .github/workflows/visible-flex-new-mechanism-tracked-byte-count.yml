@@ -1,4 +1,5 @@
 name: Read the exact tracked visible flex topic byte total
+run-name: Read actual tracked bytes after the terminal-ring certificates
 on:
   push:
     paths:
