@@ -1,5 +1,5 @@
 {
-  "entry": "full_coverage_of_selected_free_initial_torus.py",
+  "entry": "rebuild_world_with_finite_focal_exchange.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1005,20 +1005,28 @@
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_area_scale_and_revisit_the_actual_large_step_contact_locations_on_the_selected_free_initial_torus.py",
       "8be90df5ee0282b8ccc4b756ef882120b0040eaf"
     ],
-    "full_coverage_of_selected_free_initial_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_closed_equal_area_torus_of_the_selected_free_initial_world_and_its_two_positive_material_shears.py",
-      "d11cc1318a6800770a055f322ef946373cbb3a76"
+    "finite_covariant_torus_design.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_exchange_finite_covariant_focal_and_tangent_increments_on_the_actual_released_area_normalized_torus.py",
+      "64ac99e40a12bc1315d25af1696a8b9204a403e3"
+    ],
+    "rebuild_world_with_finite_focal_exchange.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_world_between_site_contacts_and_both_gram_ends_by_finite_covariant_torus_steps.py",
+      "1c64cf3ae8256a7828315f87d449717103c37b35"
     ]
   },
   "previous": [
     16305997831,
     "7bee51c8f36502c1ad8435562a0ae94884c6b251da1048e017420504aa6f3537"
   ],
-  "subject": "Every material pair and both focal signs on every new closed time slab of the actual 16/256 equal-area torus with its own new initial diameter",
+  "subject": "Joint metric and actual finite curvature steps after the true cross-phase hot-shape probes, with all failed trial locations, positive shears, both signed motions and a freshly priced physical starting surface",
   "additional_previous": [
     [
       16306165127,
       "7e25585954128b40e454a0555e8ea5869470e1d6af60460296e9313b69db493b"
+    ],
+    [
+      16305171570,
+      "e520e23f6ef45a4f4af1e7d536a32f812a8fa5e3a4be2af2fb13d2c10d84f611"
     ],
     [
       16303476900,
@@ -1035,6 +1043,10 @@
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
+    ],
+    [
+      16288781876,
+      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": []
