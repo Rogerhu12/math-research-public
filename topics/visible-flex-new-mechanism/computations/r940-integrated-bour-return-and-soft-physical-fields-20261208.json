@@ -1,5 +1,5 @@
 {
-  "entry": "positive_registered_final_world.py",
+  "entry": "verify_selected_anisotropic_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1186,7 +1186,7 @@
     16336715014,
     "4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87"
   ],
-  "subject": "Preserve both signed material witnesses exactly while improving the full fixed tensor on the selected one-eighth spatially quadratic world",
+  "subject": "Verify the actual selected quadratic physical endpoint against directed Hodge response, its own initial diameter and all continuous tube slabs",
   "additional_previous": [
     [
       16333964315,
