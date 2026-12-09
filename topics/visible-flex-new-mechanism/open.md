@@ -50,3 +50,7 @@ C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-p
 ### 真实512层已得数值双核，下一缺口是有限内响应
 
 [R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)给出实际十三控根与全部源/参数/工件。不可重复寻同根；j2/j3 cut/帽幅约1/.784，先改变帽形与局域化目标，并实付切弦有限位移门。B精化实际尾入线；帽连续几何、真区间根、全j右逆及有限幅共同g仍须在同一真实输入上完成。
+
+### 新物理长平台替换原短平台
+
+[R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md](results/R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md)记旧25控实际0接受及全候选。新cut1.285/u.8824的紧凑512物理尾已完整参考几何认证；造真实新帽并核完整内场/cut比。此时可以用H2.78/νfloor.45新闭合类，禁止借旧短平台或旧尾的匹配/全二喷证书。

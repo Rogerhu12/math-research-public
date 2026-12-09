@@ -350,3 +350,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - Run 48376261095 bounded the two complete world bending fields for arbitrary positive controls on the original short platform. With no imposed slope floor the combined gain is below 169.347519, compared with the weakest two-mode material threshold 180.4499. The translated falling ramp has genuinely different endpoints. The same run enclosed all closed diameter budgets for the new ramp classes.
 
 - 2026-12-09 18:40 UTC　D：原未拼接24/256全时管获证，48372797518归零全部408732焦余、真实初径与r匹配。再24/256真实试体48371921424同网误.403082→.400649，两端谐能和全管须按新实体核，已单发有向前后验、几何及有限谱物步。
+
+## 2026-12-09 18:41 UTC — 改真实平台区间及其紧凑物理尾
+
+48373183819旧25控独立真实0接受，全部444候选与75回退保；不重复该短段。7d72cb4f新实际尾48376110382/J148561156053/art16322470597全15Arb项通过，R<1.49/H<.003034/mer≤2.4、真实Morse7接头4.08079e−43未略。192格cut4.23225002417/10.5602496372，完整有限C2样本4380/4368，非区间传递。[R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md](results/R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md)保全部参数、源和价格；继续真实长平台帽。

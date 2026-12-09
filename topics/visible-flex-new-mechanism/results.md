@@ -380,3 +380,5 @@
 - [Uniform interior gain for every control on the former short polar platform](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md).
 
 - [Full tube of the unspliced 24/256 world at its sharp diameter](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#the-original-full-24256-update-also-has-a-complete-tube)
+
+- [R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md](results/R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md)：旧25控444候选/75真试0接受；真实新cut1.285/长平台u.8824，48376110382全尾15Arb项通过R<1.49/H<.003034，有限价格仍实付。
