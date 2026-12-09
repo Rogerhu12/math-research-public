@@ -38,20 +38,20 @@ root亲读TYZ2017 Th2.4/Lem2.5/附A.3–5；171及173用ramified character的一
 
 ## 同步、规则与写入
 
-- public_read_commit: 11630fbe95300d86bcd1cb49f97314d285daeb1f
-- public_pull_observed_utc: 2026-12-09 05:46:02 UTC
-- private_read_commit: 9936463e0563ee20c1b70e4a87a43b9d4004ab3a
-- private_pull_observed_utc: 2026-12-09 05:48:46 UTC
+- public_read_commit: 5e76c7aa15bb1dba1a3529f7c141582661b8c71f
+- public_pull_observed_utc: 2026-12-09 06:31:14 UTC
+- private_read_commit: 1db1aa77b1f289a6b73f6600d476cfe6ddfdd6a8
+- private_pull_observed_utc: 2026-12-09 06:33:48 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source60 run48238339145/job148078905996真实partial clone/pull两库成功，root05:52:16 UTC全文读、clean、三规则不变。下次actual pull截止06:46:02/06:48:46 UTC。source61请求5e76c7aa15bb1dba1a3529f7c141582661b8c71f已触发run48244196802/job148098512376，当前运行，未冒称完成。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source61 run48244196802/job148098512376真实partial clone/pull两库成功，root 2026-12-09 06:34:09 UTC全文读，clean，三规则不变。[完整收据与Taylor定理范围](notes/source-sync61-and-the-actual-cm-taylor-congruences-20261209.md)。下次actual pull截止07:31:14/07:33:48 UTC；source62拟07:12前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
 06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近06:27:35 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
-172提交04887892c8b67a7d208634b37a645a7fe8090031已报issue85 7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报7541987906。168–173均root全文核对；173脚本06:31:07 UTC验证全部26邻、8×6 dyadic、3-prime和四quartic旧行。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+173提交3c26fd7b8063c7ee6406f5f4214de29e54dc7175已报issue85 7542613858；172提交04887892c8b67a7d208634b37a645a7fe8090031已报7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报7541987906。168–173均root全文核对；173脚本06:31:07 UTC验证全部26邻、8×6 dyadic、3-prime和四quartic旧行。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 8160fb5ad7bc33ec6c20c661f7ba50bfb5341a7c
-- api_fallback_checked_utc: 2026-12-09 06:32:53 UTC
+- api_fallback_checked_commit: b1709b704d181e19c508d58b856c63acb2cfb4e6
+- api_fallback_checked_utc: 2026-12-09 06:35:58 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
