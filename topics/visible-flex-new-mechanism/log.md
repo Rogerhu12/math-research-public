@@ -266,3 +266,7 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 2026-12-09 16:31 UTC C physically advanced the true quintic cap eight times. Independent log .144292512, true finite focal 1.007252266. [Trial accounting and return](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md#a-whole-cartesian-position-change-and-a-missed-polar-focal-point).
 
 2026-12-09 16:35 UTC · Astra B：由邻题R1469的Airy表示封闭整盘剪切的精确边最大原理与保形领能隙→通量上界；已有两个固定g实物方向继续，面积密度及实际通量误差待付。
+
+## 2026-12-09 — Sharper entire-cell geometry for changed finite weights
+
+Three exact potential regions improve the old12λ whole-cell derivative bound to2.04λ for every n≥3. The positive-well integral gives<1.511 and the initial negative part<2.032. Finite λ=.3 cells therefore have κ<.612; each new join still needs its own price. For the new λ7=1e−7 continuation, n≥7 wide joins remain<.1 and deep joins retain their strict bound. [Proof and directed scalar source](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md) are pushed; the new scalar run is not presumed returned.

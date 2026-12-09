@@ -1,0 +1,5 @@
+{
+  "precision_bits": 256,
+  "lambda_7": "1e-7",
+  "scope": "Check only the new analytic uniform bounds, reusing the previously proved small-cell geometry hypotheses."
+}

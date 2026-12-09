@@ -320,3 +320,5 @@
 - [完整严格厚环面的全域精确面积元与八个完整切度量](results/R940-the_certified_equal_area_thick_torus_has_one_exact_material_area_form_and_the_full_initial_metric_at_eight_motion_witnesses.md)。新同物末两签$>.39778029/.47502200D_0$，整像移动与管均保；其余材料仍欠两个各向异性分量。
 - 2026-12-09 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)。从已证有限时间谱刚性直接扣出每个独立固定领物盘的精确适用范围。
 - [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
+
+- [Sharper complete Morse-cell curvature](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md): three-region analytic bound2.04λ, allowing larger finite weights while leaving all new joining and nonlinear obligations explicit.
