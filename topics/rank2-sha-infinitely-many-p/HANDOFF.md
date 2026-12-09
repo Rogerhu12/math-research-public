@@ -33,3 +33,9 @@
 所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 19:55:03 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0bfbd9464dcab0b775d2334dec37e20993e894b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1555补证：The full rational column beyond the first exterior return
+
+完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 19:55:07 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **be2161ab963be2041f2651acfdb930efbaa7fa96**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -235,3 +235,5 @@
 2026-12-09 19:44:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：One alternating rational-point formula for every original one-prime class。真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:55:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The complete wild trace reads the original inert coefficient。所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:55:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The full rational column beyond the first exterior return。完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。完整源稿已逐字收录正式证明。
