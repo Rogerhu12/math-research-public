@@ -1,5 +1,5 @@
 {
- "entry": "initial_hull_embedded_target_and_world.py",
+ "entry": "co_moving_rational_torus.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -784,21 +784,19 @@
   "initial_hull_embedded_target_and_world.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_embedding_inside_its_certified_convex_hull_and_fit_all_true_material_grams_on_the_rational_torus.py",
    "8023f3c23fda34e32b7d98f26c8e8a67d6be955c"
+  ],
+  "co_moving_rational_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_align_every_true_rational_torus_section_in_both_material_and_world_space_before_interpolating_and_restore_all_end_jets.py",
+   "2ee03828d63be2c3b859ca7af470a9f073133a4f"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Change the actual initial embedding within its certified diameter hull and fit all three real time-dependent grams plus thickness and signed physical motion on the new 52-segment rational world",
- "additional_previous": [
-  [
-   16259048135,
-   "b888fef0fb473465c6e35361be1770531c738d4b7b872a387114c2fd3ebeac60"
-  ]
- ],
+ "subject": "Independent new physical interpolation after co-moving integral material translations and properly aligned quaternion frames on five actual sections per segment",
+ "additional_previous": [],
  "restore_members": [
-  "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz",
-  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json"
+  "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz"
  ]
 }
