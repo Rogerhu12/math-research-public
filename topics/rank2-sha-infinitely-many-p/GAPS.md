@@ -2,9 +2,9 @@
 
 ## 完成标准与缺口是否缩小
 
-目标仍未完成。需要一条固定 $E/\mathbf Q$，$\operatorname{rank}E(\mathbf Q)\ge2$，且对无穷多个不同研究素数 $p$ 有 $V_p\Sha(E/\mathbf Q)=0$。当前固定 $E:y^2=x^3+225$，有理秩与解析秩均为二；也保留原固定三曲线族。有限个已证主部不是完成。
+目标仍未完成。需要一条固定 $E/\mathbf Q$，$\operatorname{rank}E(\mathbf Q)\ge2$，且对无穷多个不同研究素数 $p$ 有 $V_p\Sha(E/\mathbf Q)=0$。当前固定 $E:y^2=x^3+225$，有理秩与解析秩均为二；也保留原固定三曲线族，并新增固定非CM秩二曲线 $389a1$ 的真实Heegner点入口。有限个已证主部不是完成。
 
-此前完整缺口已逐字归档于 [截至R1551的完整页](gaps-through-r1551-20261209.md)，沿其链接保留旧归档。现有结果没有独立排除 Sha 方向；最新进展把三个已有入口进一步接到了原对象：惯性首位已是固定函数的真实两项差，普通四阶门已是实际有限域的整差分像，反圆分 first-augmentation 商的有理对偶已准确是原 $V_p\Sha$。这缩小了归一、下降和替换对象方面的缺口，**尚未缩小最后跨素数非零/独立秩上界这一核心缺口**。不再把同一对象分出更多等价情形当作无穷性进展。
+此前完整缺口已逐字归档于 [截至R1551的完整页](gaps-through-r1551-20261209.md)，沿其链接保留旧归档。现有结果没有独立排除 Sha 方向；最新进展把三个已有入口进一步接到了原对象：惯性首位已是固定函数的真实两项差，普通四阶门已是实际有限域的整差分像，反圆分 first-augmentation 商的有理对偶已准确是原 $V_p\Sha$。这缩小了归一、下降和替换对象方面的缺口，**尚未缩小最后跨素数非零/独立秩上界这一核心缺口**。后续固定核矩阵已补非零子式的线性行号和半径4上界，Heegner路线已换成实际整数点的有理trace residue；仍不把这些等价表述当作无穷性结论。
 
 ## 命题 A：一个原惯性期间无穷次非零
 
@@ -29,6 +29,20 @@ $V_\flat$ 是到 $K_0$ 的展开，在约化前删去唯一 $3i+2=p$ 的项。$f
 **最近缩小处。** 真 unary 热方程已固定准确阶乘；Jacobi 参数导数、真实补周期和所有移动极都已支付。完整 canonical trace 与节点 $xy=p$ 的极界确定了第一 Bockstein；Riccati–Cartier 计算消掉未知 Hodge 变分，坐标变分则给上式第二项。所有全纯部分及精确导数的除 $p$ 边界保留。
 
 **仍缺。** 一个针对完整差 $\mathcal B_p$ 的横向非消证明，或用更高精度证明 $N_p(0)\ne0$。第一 Cartier 在原中心有准确 $6p$ 阶零，因此整列许多系数无条件为零；它们不等价于坏主部。后续热指标有额外周期幂，不能直接取这些首位零当独立坏条件。[完整源稿](notes/2026-12-09-the-full-cartier-image-of-the-marked-unary-theta-form-and-its-canonical-isogeny-through-the-first-divided-coefficient.md)
+
+### 命题 A 的固定矩阵版本：已经支付的部分
+
+R1552 已把首位系数公式扩到全体充分大惯性 $p$，并证明固定
+$
+\mathcal H=f(1-v)^{-1}\sqrt A/B^2,\quad
+\mathcal K(w)=(1-w/4)(1+w/4)^{-7/3}
+  \mathcal H\!\left(\frac{w}{(1+w/4)^2}\right)
+$
+满足 $N_p(0)\bmod p$ 为 $[w^{(p-2)/3}]\mathcal K$ 的明确单位倍。$\mathcal K$ 在半径4圆盘内全纯；无穷 monodromy span 和真实 norm 的微分零点界给前 $r$ Hankel 列在前 $O(r)$ 行内满秩。已有**非零子式、线性行号与复绝对值上界**。
+
+剩余准确任务是对同一组有理子式，在假设所有充分大原研究素数都坏时，证明它们的实际分母及新增整除下界超过复上界。当前尚未给坏条件到整块矩阵的秩估计。对 $a_n=[w^n]\mathcal K$ 只知某个指定 $a_{(p-2)/3}$ 消失，不能直接声称整个Hankel降秩。
+
+实际字母 $\alpha,\beta$ 的首双输入 $\alpha\beta\beta$ 已化为完整非平角色 $\eta\otimes\eta^{-1}$ 的trace，原两个分别平凡投影不含它。不能把所有低权迭代残数均零当作已知。[保原槽解析坐标](notes/2026-12-09-the-slit-continuation-of-the-marked-theta-kernels-and-a-radius-four-transform-preserving-the-inert-test.md)；[线性行号](notes/2026-12-09-linear-row-bounds-for-the-nonzero-hankel-minors-of-the-fixed-inert-kernels.md)。
 
 ## 命题 B：原普通整差分在无穷塔上失败
 
@@ -56,6 +70,21 @@ $G$ 是原3888旧极的固定函数。$A_n$ 为真正 $S$ 整数，固定 $p$ �
 
 固定3889维 Riemann–Roch trace 空间的原点评价准确给有限矩；底 section 的旧留数是单位，但其原点值恒零。相反位系数的界无条件成立，logarithm wrap 的实际边界尚不允许仅由有界性得到连续半线性 log 原像。
 
+### 真双变量、同一整数序列与已经算清的成本
+
+原全双变量 Katz 测度已在实际CM特化的 square Selmer presentation 上证明
+$
+\mathcal B\in(X-1,Y-1)^{2+b_p},\qquad b_p=\dim V_p\Sha(E/\mathbf Q).
+$
+坏主部给总次数4以下的全部混合消失。对应物理点数组是 $pG-\pi[\pi]^*G-\rho[\rho]^*G+[p]^*G$，保留两原Euler操作。同一固定 $I_h\in\mathbf Z[1/30]$ 满足 $v_p(I_h)\ge(2+b_p)(1+v_p(h))$（$h>0,p-1\mid h$）。对 $h_j=(p-1)p^j$，
+$
+\lim_j I_{2h_j}^2/(I_{h_j}I_{3h_j})=(4/3)^{d_p},
+\quad d_p=2\Longleftrightarrow b_p=0.
+$
+**还需在无穷 $p$ 上独立证明这个二阶读数非零，或某一真实混合矩阵违背坏条件。**
+
+固定 $W(P,R)=G(P+R)-G(P)$ 的全除点整像已去tame分母，但完整格指数归一后对所有单塔和混合素数塔均可和；depth2的额外网格矩已证明冗余。该一般格成本不是缺失的横向矛盾。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
+
 ## 命题 C：真实经典反圆分类群商的独立上界
 
 固定十三个解析秩一扭曲 $E^{\epsilon_i}$、虚二次域 $F_i$ 和非挠负点 $S_i$。R1551 已证明对每个充分大好 $p$，至少一个经典反圆分坐标 $x_i$ 满足
@@ -75,6 +104,22 @@ $$
 $$
 
 **准确所需命题：** 对无穷 ordinary 研究素数，至少一个实际检测到 $y_0$ 的固定 $i$ 满足 $\mathcal H_i\otimes\mathbf Q_p=0$。若能对所有十三个商在无穷 $p$ 上给零秩上界，更强但足够。有限层可允许固定 $p$ 的有界整指数；不能只控制一个低层后忽略非单位 $c_i$。已有单一 Robert ideal 恰剥掉 MW 一条线，未控制剩余的整个 Sha 商。[完整商源稿](notes/2026-12-09-a-rank-one-robert-norm-ideal-and-the-full-graded-class-group-dual-to-the-original-rational-sha.md)
+
+## 命题 E：真实 Heegner 原像的有理 trace residue
+
+R1554 对当前CM曲线及另一个固定非CM曲线389a，各选13个固定秩一Heegner域 $F_i$。在共同正密度的ordinary射线上，未稳定的实际点trace $Y_{i,n}$ 已无条件属于整数MW格中的 $(\gamma_i-1)$ 像。选真实 $Q_{i,n}$ 解该差分，其
+$
+R_{i,n}=\operatorname{Tr}_{F_{i,n}/F_i}Q_{i,n}\bmod p^n
+                          \in E(\mathbf Q)/p^n
+$
+独立于选择，并且
+$
+b_p=0\quad\Longleftrightarrow\quad
+                  \exists i,n:\ R_{i,n}\ne0.
+$
+非零时从充分深层起阶准确为 $p^{n-d_i}$。已发表BCS的**有理**主猜想、Howard导出高度和整饱和支付了此双向等价；它没有假定高层Sha有限。坏主部还迫所有非零高度行对应的 $Y_{i,n}$ 落在 $(\gamma_i-1)^2$ 的整数像。
+
+**所需新命题：** 对至少一条固定曲线，无穷不同 $p$ 有上述实际非零trace residue。更灵活的充分形式可让辅助Heegner域随 $p$ 变：任一合格域一个first-derivative实际点在 $p^n$ 商非零已足够，即使新twist的Sha未知。Chebotarev条件只保证构造与比较的合法性；本身不提供非零证据。已证37域的MW混合高度非退化也未使 $R_{i,n}$ 自动非零。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
 
 ## 命题 D：同点域的射线类群或秩零扭曲的指定上界
 
