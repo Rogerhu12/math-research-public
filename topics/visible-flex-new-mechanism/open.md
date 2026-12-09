@@ -23,7 +23,7 @@
 
 ## C exact jet extension
 
-Γ20原产品腰、两条真正连续肩与两张完整平极帽在同一世界位置上已成闭嵌入$C^2$球。全域$\mathrm{reach}\ge1.01$、$D_0\le10.045003$，12,288个肩焦矩阵及98,368个新增跨足块均无余。负肩三Gram的一ppm核尚余6,316盒。平极点的真测地扇在当前帽内折叠，改用整盘固定边界的双调和坐标配真实世界修正。共同径规及有凹座运动的全时管仍待证明。[实际闭体与全证收据](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[极点测地与Jacobi实价](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md)。
+Γ20原产品腰、两条真正连续肩与两张完整平极帽在同一世界位置上已成闭嵌入$C^2$球。全域$\mathrm{reach}\ge1.01$、$D_0\le10.045003$，12,288个肩焦矩阵及98,368个新增跨足块均无余。负肩三Gram全域已严格小于一ppm，6316末盒全部闭合。平极点的真测地扇在当前帽内折叠，改用整盘固定边界的双调和坐标配真实世界修正。共同径规及有凹座运动的全时管仍待证明。[实际闭体与全证收据](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[极点测地与Jacobi实价](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 

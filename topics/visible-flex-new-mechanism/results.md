@@ -257,3 +257,5 @@
 - [在真实超限处增加控时并以每时28个可积世界协向量联合正张量](results/R940-cartesian_contact_covectors_release_the_failed_harmonic_torus_sections_and_reduce_material_error_at_small_steps.md)
 
 - [六真实截形、一个贯时平移及正密度的全有序谱条件选择](results/R940-one_compatible_material_translation_path_selects_a_real_harmonic_torus_from_six_physical_sections_at_each_time.md)
+
+- [真实闭Γ20初物的两整肩三Gram全域严格小于一ppm](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[全正帽固定圆双调和与五个实际世界步](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。

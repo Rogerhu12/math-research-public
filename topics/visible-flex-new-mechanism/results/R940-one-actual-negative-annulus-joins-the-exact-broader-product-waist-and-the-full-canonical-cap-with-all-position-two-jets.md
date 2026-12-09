@@ -51,3 +51,13 @@ Run 48321141043 uses the directed physical enclosures from 48320036704 and parti
 The four artifacts, in group order, are 16294557300, 16292948393, 16294342746 and 16292309092. Their SHA-256 digests are `6ad9d2be8b84c3e0c2208a9cc0981ce7ca86cb22a1aee8b68b333843e6d5bc88`, `9a26c4cbd06b76f984d3523fa7ac3954551d2281dff5c47950f37851a284ae97`, `a73830384da1840ba88caeb7b954ba7bccbfb12267cfabcf29aff4cc0e0da77d` and `caa43d223b88afd845debd4f77e65f0f59dcfb164f6742141fee3bf05dfe283c`. Source `1ae355d8c605980ac0c37a94c282e83930e11348`, trigger `bf595e8d4b3baacf03065adfebe6c5c646a6c642`.
 
 The independent one-ppm three-Gram test on the negative shoulder, run 48321144032, accepted 24,863 terminal rectangles and retained 6,316 after 50,070 calls. Artifact 16292453840 (315,643 bytes, SHA-256 `05c8610a087ff425971d5ab69a007f2171f38d5048b88a32725f640a7cf8b9ac`) retains every address and all three residual enclosures. The complete static rolling certificate has no dependence on this unfinished metric estimate. A moving dent on the waist, its all-time contacts and a common metric on the two complete caps require their own arguments.
+
+### Complete one-ppm negative shoulder
+
+All 6,316 retained boxes lay in the last radial interval containing the true angular Fourier seam. Dividing by the full positive interval for $C$ or $C^2$ preserves the sign of each residual. This sharpens the two Loewner inequalities. The 79,232 new tests accepted 42,774 terminal boxes, zero remaining. Together with the first 24,863 accepted boxes this proves throughout both true joined shoulders
+$$
+\|g^{-1/2}(DF^TDF-g)g^{-1/2}\|_{\mathrm{op}}<10^{-6},\qquad g=d\ell^2+C(\ell)^2du^2.
+$$
+Reflection gives the second shoulder. Rotation of the material angle preserves the radial target and carries this same uniform bound to every phase of that relabeling. This result concerns the shoulders of the defined world. The common metric of the full caps, the moving waist and the fixed-family refinement criterion remain open.
+
+Run 48323260681, job 148371301357, artifact 16296210292 (605 bytes, SHA-256 `ab2e6dbca5a10ea64cea51f93d473178124617807e1c714d222bf2583533b979`). Source `74d3585ba625e06124a10fb86601c239f1999ddd`, trigger `cac83690e190e595757eec044b4e6b260acf2768`.

@@ -34,7 +34,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## C exact jet extension
 
-The exact Γ20 product waist, two joined negative shoulders and two canonical pole caps now form one certified embedded $C^2$ sphere with reach $\ge1.01$ and $D_0\le10.045003$. All 12,288 shoulder focal rectangles and 98,368 new mixed pair groups passed, zero left. The shoulder's one-ppm three-Gram test retains 6,316 boxes. On the same cap the pole geodesics fold before the rim (sampled signed Jacobian $-0.45932$). The full common metric and all-time dent remain open. [Complete world and receipts](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md). [Intrinsic fan](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md).
+The exact Γ20 waist, two shoulders and two pole caps form a certified embedded $C^2$ sphere, reach $\ge1.01$, $D_0\le10.045003$. Both negative shoulders satisfy the fixed analytic radial three-Gram target at $<10^{-6}$ everywhere (48323260681). The positive cap and moving dent still need the common metric. Five later physical cap steps cut the held log peak .52965→.48983 but missed a focal ratio 1.02618. [Closed sphere](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md). [Cap and chart](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md).
 
 ## D cap　Bour 闭环的全局共同度量
 
