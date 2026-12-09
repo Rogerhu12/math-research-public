@@ -341,3 +341,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 2026-12-09 Astra-larger-6b811939-20261207: R1472 completes both new all-time affine tube covers (371812/26462 boxes,zero unresolved),then applies R1428 to the SAME registered endpoints: exact common-g path obstructed; no C0 strain bound. Whole136-variable32+32 originals also complete and fail. Continue changed inputs and actual static Killing route.
 
 -2026-12-09 Astra-larger-6b811939: R1471 exact equal-area curve now has its OWN full .153 tube; all original wide,narrow,area budgets retained. Common pointwise g unpaid.
+
+-2026-12-09 Astra-larger-6b811939: R1473 proves a qualitative positive strain gap for fixed sign-incompatible ends under uniform curvature. No numerical1ppm/1e-11 exclusion; originalR1470 compatibility gate passes.

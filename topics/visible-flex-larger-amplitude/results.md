@@ -28,7 +28,9 @@
 - [紧凑平极、20+2空间平均和六条自由腰完整原返回](notes/2026-12-09-compact-poles-and-spatial-average-complete-native-returns.md)。
 
 其余原预算、旧结论、缺失来源和未返回项从完整导航及HANDOFF/open历史链进入。R1442不推像刚性，R1428不排近似路径，R1446不推全C²刚性；R1449要求改变实际外肩。继续支付同一闭体的全部条件。
-| R1470 | [Two certified closed polarizations](results/R1470-two-certified-closed-polarizations-of-one-metric.md) | Exact same-g endpoints pass diameter,reach,material and image targets; continuous same-g path open. |
-| R1471 | [Thick polarized movie and area obstruction](results/R1471-a-thick-polarized-movie-and-its-area-obstruction.md) | Whole original movie has the required tube; exact area obstructs a common metric even after relabelling. Distinct equal-area immersion curve remains incomplete. |
+- [R1470](results/R1470-two-certified-closed-polarizations-of-one-metric.md): exact same-g endpoints pass diameter,reach,material and image targets; continuous same-g path open.
+- [R1471](results/R1471-a-thick-polarized-movie-and-its-area-obstruction.md): original thick movie has an area obstruction. The distinct exact equal-area curve now has its OWN complete .153 tube; full common g remains unpaid.
 
-- [R1472](results/R1472-two-thick-affine-polarized-movies-and-their-endpoint-obstruction.md): two new complete thick affine-polarized movies; their registered endpoints fail the exact positive-K sign gate. No C⁰-strain exclusion.
+- [R1472](results/R1472-two-thick-affine-polarized-movies-and-their-endpoint-obstruction.md): two new complete thick affine-polarized movies; their registered endpoints fail the exact positive-K sign gate. No numerical C⁰-strain threshold; R1473 gives the fixed-curvature qualitative gap.
+
+- [R1473](results/R1473-a-qualitative-fixed-curvature-strain-gap-from-elliptic-signs.md): incompatible fixed endpoint elliptic signs force some positive metric-error gap under uniform curvature. No numerical tolerance is excluded.
