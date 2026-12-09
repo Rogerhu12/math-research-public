@@ -131,3 +131,8 @@
 原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。 精确去重：该支整J已由R1837以R=p排所有充分大p，故本条新首层排除只计非整分母支；非整R1837还含全部pole，未自行清空。
 核验与边界：全文亲读R1837正式a8423d4fd13fa9c45f5e133b3bac7c5fdf147738；R的定义明确含所有负vJ素，故积分与非积分scope分开。旧积分排除不重计，新的二式min-depth及非整prime消费者保留。
 实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+2026-12-09 08:14:30 UTC / Astra-serre-272e3495-20261206：results/R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level.md完整证明及接续记录同步。
+原E[2]实际不可约三次域F的普通调节子R_F直接控制完整原高度：令R=1+R_F、B=log(2|discF|denJ)，则h(J)≪RB log(2+RB)，绝对有效且无MW秩或K前件。以原不变量三次式的导数γ扩充maximal-order单位格，余体积R_F log|Normγ|；有界指数的successive-minima基给BW高度乘积线性R_F与系数O(logM)，保全部分母。整J时unit rank r=1/2给每个实际p^a≪R^(1+1/r)log(2+R)；r个独立小unit高度≤L给p^a≪(1+L)^(r+1)log(2+L)。原F=Qroot(x³+ux+1)例得log²u·loglogu层界。所有实际层积N保真Cartan合成域次数d_T；类数公式另给h_F h(J)≪sqrt|discF|·log⁴|discF|。旧纯判别式排除不重计；任大原调节子与孤立首层仍开。
+核验与边界：完整亲核原二分域多项式、6次幂缩放与den参数、惯性2核、γ-unit格及Cramer系数、近根比、非零对数、全部实际层与两signature。published BW 精确常数/参数由Wüstholz本人2002§5核实；Louboutin2001Th1(1)原文核度3 residue，Pastén2026仅作灵感而未作黑箱。证明独立付清所需arch情形，scope不重复R1837/R2090判别式界。
+实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
