@@ -110,4 +110,15 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 R632实际连续ψ=aχ+eφ的一阶Gauss列须按同一moving-test矩阵处理；在对应4-port高Schur中的精确场列消去与含phase时留下的真实相位载荷正在登记。旧phase pivot对该载荷的一个大上界不能用作无解下界，也不能把原小ξ范围自动放大。完整非均值零、全邻域强控制、剩余Q/710-history以及同g双真开握与全部几何仍是本题验收。
 
 
-12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。新正式推导紧接发布，真实T1与细Z轻核继续。
+12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。正式63fc5bc8与进一步6fccdc39已发布；当前完整数见下节。
+
+
+## 2026-12-09 13:25:54 UTC：以此处的完整边界为当前接续
+
+完整原R618空间加两真实独立物理波的逆已经由[R633](results/R633-the-two-physical-waves-after-the-full-meridian-and-phase-elimination.md)7af1e410闭合：原F/R σmin>.00006857068950、逆<14584，原ξ相位主元<−.00547921447066。其所有scalar/active/encoded/phase/skew和正常/转置项均已入账，前述各时刻的“真S待结”现已完成。**剩余的是其它有限匹配方向及其全部反馈，而不是这两个方向的符号。** 新[完整3×3源传递](notes/2026-12-09-e68bc6c3-R623-physical-pulse-and-phase-after-the-two-high-eliminations.md)8db38de0给真实(f,b)输出，正在消费R607原有号残源；不能把任意两ray或14,584直接当全Q逆。
+
+[6fccdc39全原允许集](notes/2026-12-09-e68bc6c3-R628-axial-polar-columns-and-the-original-material-source.md)的最新完整heldH1<4.240191e−9、δξ<5.356319e−9、Gr<8.422551e−14；原stencil吸收、真T1帽、母P6细Z和同裸库已完成，不重32分片。两q的完整二次价仍约3.158915e−13/2.965142e−13，尚非Newton。下一是512有号源与原五泡、η、真实两q/phase的直接作用；先合signed中心后付完整共同误，原Γ是N_A−J₄a，不能当未除比较场a的N_A。实际两高源尚需直接N_A[H]和C_i a，并保真翼弱energy到物理测试的费用。
+
+[cb4d7d75全非零北增量](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)已保每个1≤|j|<J返回；J2^28/30/32的压后原增量逆<2.195/.930/.650。低返缺口现在只对该固定s局部算子的零模及真实物理端口留置；同一原全边值仍须包括材料叶换叶、其它光程和完整有限矩阵。Global接真正双foot第一插入的Poisson/beta-CDF界；现有94546筛用的已是1.079e13 exp(−.00042J+.00084k)，不得重做旧5.13e20门。
+
+R632一阶连续场列在4-port高Schur精确消，完整phase剩b=−aℓ_A(1)，详[21df1fb5](notes/2026-12-09-e68bc6c3-R632-radial-column-elimination-and-the-original-phase.md)。纯载充分|a|<2.0837e−10，真实选择器和相关phase作用仍要实核。完整强Gauss球、非mean原零、aux消除、同g双真开握及全部可见几何均未结束；继续原有输入或有效替代直到验收。
