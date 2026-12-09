@@ -6,7 +6,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-**R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。
+**R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。 精确去重：该支整J已由R1837以R=p排所有充分大p，故本条新首层排除只计非整分母支；非整R1837还含全部pole，未自行清空。
 
 此前完整页面保存在[2026-12-08-GAPS-before-pencil_scope.md](notes/2026-12-08-GAPS-before-pencil_scope.md)；未付量词均保留。
 
@@ -60,7 +60,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 
-[两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)首次把该p8、K=k₂=M、[J]=p^j支的同rank1群局部像转成独立原首层排除：任primitive二式解p∤z即可；j1的素值型给无穷被排p，并可兼任固定(m,42)=1的reduced同余。剩余p仍可能所有解的z都含p^k，j2无相同无限素值结论；此子族缩小不完成G1。
+[两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)首次把该p8、K=k₂=M、[J]=p^j支的同rank1群局部像转成独立原首层排除：任primitive二式解p∤z即可；j1的素值型给无穷被排p，并可兼任固定(m,42)=1的reduced同余。剩余p仍可能所有解的z都含p^k，j2无相同无限素值结论；该支整J已由R1837的R=p预先排清，新消费者只计非整分母支；此子族缩小不完成G1。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
