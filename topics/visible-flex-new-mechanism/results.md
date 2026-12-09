@@ -449,3 +449,5 @@
 - [新手性柱腰与93实体](results/R940-a-chiral-cylindrical-seat-admits-an-explicit-simultaneous-quarter-phase-panel-and-a-new-physical-cap-with-winding-meridians.md)的指定刚座给可复现同时四标>.85、去标惯量差>.56v（需同一全闭径规载体和管）。实体7+42+44步，独立11781足Gram .285413、短径水平路.978431，焦1.313314、通量+.027002未过；几何与共同g仍须同物收敛。
 
 - [各向异性半步的全时管及同物严格H/双宏](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，最后三段全封。
+
+- [有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。

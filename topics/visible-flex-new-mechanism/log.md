@@ -410,3 +410,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 20:40 UTC　[80/256完整法管与独立变形](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48399395085最后32804次焦访问零余；48399520162严排短截段；48397532350证新半步能量比降>.00339855766。
 
 - 2026-12-09 20:49 UTC　[各向异性半步的全时管](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48401233809三余段焦265524/7228/7705次，双足和焦均零待付。物理后继48400944131在算。
+
+- 2026-12-09 20:50 UTC：[有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。 后继从真e^P N32–192独验起，N96/128/160配K4/6/8，全Gauss误作seed门，最终固定β再精化；不重前两真二阶。

@@ -69,3 +69,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 - 完整旧有限尾二阶已实际计算，见[结果](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md)；其四模/mean巨大，不能仅将q上调。当前建设改为释放径向均值、薄常坡的真圆锥方向rf′/f=1，并继续新宽Φ实体的全部归一后二喷；不重复旧512强迫。
 
 [新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。
+
+[有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。

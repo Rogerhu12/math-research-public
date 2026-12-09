@@ -1,4 +1,4 @@
-name: Continue finite compact Darboux in stable polar and waist charts
+name: Resolve the exact radial kernel before the full nonlinear compact continuation
 on:
   push:
     paths:

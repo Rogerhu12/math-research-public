@@ -304,6 +304,14 @@ def independently_audit(problem,state,q):
         value["height_hessian_sample_principal_curvature_max"]=float(peak[idx])
         value["curvature_location_y_theta"]=[float(y[idx[0]]),float(jet["theta"][idx[1]])]
         value["positive_horizontal_metric"]=True
+        reference_K=(m*m*(y**6*(1+2*s*Ms)+1.5*s*y*y)/
+                      (y**6+m*m*s)**2)
+        gauss=S11*S22-S12*S12-reference_K[:,None]
+        gi=np.unravel_index(np.argmax(np.abs(gauss)),gauss.shape)
+        value["physical_Gauss_absolute_defect_max"]=float(np.abs(gauss[gi]))
+        value["physical_Gauss_defect_location"]=[float(y[gi[0]]),float(jet["theta"][gi[1]])]
+        value["physical_Gauss_relative_to_1_and_reference_max"]=float(
+             np.max(np.abs(gauss)/np.maximum(1,np.abs(reference_K))[:,None]))
     else:
         value["positive_horizontal_metric"]=False
     return value
@@ -409,6 +417,34 @@ def fixed_material_refinement(problem,start,beta,tolerance,maxiter):
     return state,False,history
 
 
+def exact_kernel_radial_resolution(profile,resolutions,out):
+    rows=[]
+    for N in resolutions:
+        work=FiniteProblem(profile,1,N)
+        state=work.initial()
+        workres=work.residual(state,0.)
+        y=(1-np.cos(np.pi*(np.arange(3*N+17)+.391)/(3*N+17)))/2
+        check=FiniteProblem(profile,1,N,y=y)
+        V,Vy,Vyy=check.values(state)
+        s=check.s
+        ps=scalar_functions(s)[2]
+        pss=np.imag(scalar_functions(s+1e-25j)[2])/1e-25
+        exact=np.exp(profile.pj.sol(s)[0])
+        exact_y=-4*y**3*ps*exact
+        exact_yy=(-12*y*y*ps+16*y**6*(pss+ps*ps))*exact
+        L0,L1,L2=check.linear_coefficients(check.base_Ms)
+        exact_equation=L0[1]*exact+L1[1]*exact_y+L2[1]*exact_yy
+        row={"N":N,"known_true_beta":0,"work_scaled_linear_defect":float(np.max(np.abs(workres))),
+          "independent_scaled_linear_defect":float(np.max(np.abs(check.residual(state,0.)))),
+          "known_exact_linear_identity_roundoff":float(np.max(np.abs(exact_equation))),
+          "V_error":float(np.max(np.abs(V[1]-exact))),
+          "Vy_error":float(np.max(np.abs(Vy[1]-exact_y))),
+          "Vyy_error":float(np.max(np.abs(Vyy[1]-exact_yy)))}
+        rows.append(row);emit("COMPACT_EXACT_KERNEL_RADIAL_RESOLUTION",row)
+    (out/"known-exact-kernel-radial-resolution.json").write_text(json.dumps(rows,indent=2)+"\n")
+    return rows
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("configuration");parser.add_argument("output")
@@ -416,6 +452,7 @@ def main():
     cfg=json.loads(Path(args.configuration).read_text())
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
     began=time.monotonic(); profile=Profile()
+    radial_resolution=exact_kernel_radial_resolution(profile,cfg["exact_kernel_radial_resolutions"],out)
     records=[]; saved=None; previous=None; failures=[]
     for level,setting in enumerate(cfg["construction_levels"]):
         K,N=setting["K"],setting["N"]
@@ -449,7 +486,11 @@ def main():
                 record["state_file"]={"name":filename,"bytes":(out/filename).stat().st_size,
                   "sha256":hashlib.sha256((out/filename).read_bytes()).hexdigest()}
                 if record["independent"]["positive_horizontal_metric"]:
-                    state=solved;level_best=(K,N,solved,q)
+                    state=solved
+                    if q==0 or record["independent"]["physical_Gauss_absolute_defect_max"]<=cfg["maximum_seed_physical_gauss_defect"]:
+                        level_best=(K,N,solved,q)
+                    else:
+                        record["geometric_stop"]="independent physical Gauss defect requires additional angular or radial resolution"
                 else:
                     record["geometric_stop"]="the scalar height no longer has a positive horizontal metric"
             else:
@@ -457,7 +498,7 @@ def main():
             records.append(record)
             (out/("finite-result-"+str(level)+"-"+str(q)+".json")).write_text(json.dumps(record,indent=2,allow_nan=False)+"\n")
             emit("FINITE_COMPACT_RESULT",record)
-            if not ok or not record.get("independent",{}).get("positive_horizontal_metric",False):
+            if not ok or not record.get("independent",{}).get("positive_horizontal_metric",False) or "geometric_stop" in record:
                 failures.append({"level":level,"K":K,"N":N,"q":q,"reason":record["geometric_stop"]})
                 break
         if level_best is not None:
@@ -493,6 +534,7 @@ def main():
             oldK,oldN,direct=K,N,actual
     result={"reference_source_blob":cfg["reference_source_blob"],
             "physical_profile_source_blob":cfg["physical_profile_source_blob"],
+            "known_exact_kernel_radial_resolution":radial_resolution,
             "construction_records":records,"frozen_material_refinements":frozen,
             "stops":failures,"elapsed_seconds":time.monotonic()-began,
             "scope":"finite nonlinear scalar equation with every retained angular product and independent omitted-mode audits; no Cartesian reconstruction, reach, macroscopic displacement, delta_E, or all-mode existence claim"}
