@@ -1,0 +1,8 @@
+{
+  "source_commit": "1d406593c5bf2630bb08de38981443ce5f481f8e",
+  "retained_current_manifest": "results/runs/48259074655/extension-1-preserve-H080-pressure36-original-15823038465-ZIP-bytes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2598,
+  "tracked_directory_before_bytes": 199806653,
+  "registry_sha256": "c1a0e577b2700e1254ba6707d27d8f4d7d353347c037708bb2830e72c11aef1e"
+}
