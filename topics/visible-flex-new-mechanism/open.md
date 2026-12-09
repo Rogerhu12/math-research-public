@@ -77,3 +77,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 真正三Gram/全时管/宏观及固定精化还须同一物完成。
 
 [物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
+
+[真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。

@@ -432,3 +432,5 @@ C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有�
 D　48410078465在空间二次八分之一真曲面上接受一层固定原端标的正材料双剪，原h16工作峰.38800231→.38233795，下一次双剪已真实失败。参考截面与两实际物步另分账。[全登记](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - 2026-12-09 21:57 UTC：Astra-new-mechanism-4fe8b2c7-20261202，48414487473/J148698698075在科学段之前因Cartesian helper源pin已更新而拒；已读差异：仅抽出radial_values并加可选position参数，默认实际重建公式不变。改核68df7411后从原已接受.070工件启动，未重复任何科学步。
+
+- 2026-12-09 22:08 UTC：Astra-new-mechanism-4fe8b2c7-20261202，[真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。

@@ -15,23 +15,15 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：自由柱腰的固定度量有限解
+## A root：自由柱腰的有限实际解
 
-此前全部母面、长Morse尾、完整二阶、低分辨失败及回执见[本节切换前全文](notes/2026-12-09-handoff-before-the-frozen-compact-darboux-refinement.md)，沿链保留，不重做。
+此前完整源、母面/二阶、固定β精化、全部真试态和回执见[本节切换前全文](notes/2026-12-09-handoff-before-the-integrated-compact-continuation.md)，沿链保留，不重做。
 
-B四sin母f18d0d00的初整球48394197638已证D<2.156281、|κ|<2.829408、reach≥.35。根完整0/4二阶48398233568的前两极截给Vmax .342232/Wmax .904094，第三严格行mesh上限失败亦保。纯二次大幅不合。
+原β=.09176558865438002的K20由C完成字面半转闭合与精确腰C²，随后真Cartesian纠正；同g机器精化继续，宏观仍远欠，纯材相位δE=0。根改径规的构造步不算等距时间；真六控.070的β=.08342402093668691，独网Gauss .000925870，.075因全模.00373488被拒。
 
-有限原Darboux以极点/柱腰双稳定图及全角乘积解，首Jac失配已修（C定位腰y^-5相消）；48400844026独验Jac3.63e−16/原PDE1.72e−15，但N24/36/48欠分辨，其冻结失败已登记。新真核N128独网1.31e−11。[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
+[真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。
 
-C已从原固定β真K12续得K16/20实际XYZ，独立全三Gram约1.01e−9/2.14e−10；原scaled raw门仍失败，不能改称通过。新字面半转闭合＋腰夹持K20的48411968688三Gram样本1.40e−7，连续全域与宏观仍欠。C继续直接约束腰前三导消失。
-
-[实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 主源r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py；固定方程e2ab8cfc、Profile1bdf5c06、母面f18d0d00。本支改g仅为选构造，非等距时间。
-
-[物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
-
-q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构造，不能算等距时间。当前q≈.06远欠宏，整像相移δE=0；真座、全闭嵌入/法管、宏观与冻结全精化仍欠。B正核正K出腰与真圆座Cauchy兼容，并实做破镜/负领；不把换投影图当全幅门已解。
-
-48414487473/J148698698075在科学段之前因Cartesian helper源pin已更新而拒；已读差异：仅抽出radial_values并加可选position参数，默认实际重建公式不变。改核68df7411后从原已接受.070工件启动，未重复任何科学步。
+同一最终物尚需全域完整g、冻结精化、全时闭嵌入和reach≥.1D0、同相δmat≥.3D0及δE>0；不能把小幅高精度或直径代理当完成。
 
 ## B global：完整变弯曲腰与全闭指标
 
