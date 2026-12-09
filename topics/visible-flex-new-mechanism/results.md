@@ -172,3 +172,6 @@
 - [新紧窗中央真半径、两模端线和必要整角几何](results/R940-new-compact-central-radius-fields-have-moderate-diameter-and-explicit-unmatched-two-mode-boundary-data.md)：48291602747的15新输入×9真实坡，r比1.78–2.03，保尚未匹配的真实两模边线；部分坡4核有限焦/两足<.975，尚非完整管或有限双平座。
 
 - [A circular port below the rolling radius confines one entire side of the sphere](results/R940-a-flat-port-with-radius-below-the-reach-traps-one-entire-side-of-a-closed-sphere-in-its-own-radius-ball.md).
+
+- [释放真实初形、增大面积后的闭环面](results/R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md)。每时同一面积，reach $>.2670418922>D_0/10+.0015199092$，同末两签 $>.3065979790/.4717844755D_0$，绝对像动 $>.0835356647$。
+- [十步真实物形、正定共同靶及十二真标有向尺度窗](results/R940-ten-world-and-positive-tensor-steps-and-twelve-directed-anchor-balls-on-the-twice-offset-moving-torus.md)。406时完整三Gram $.457679\to.446188$，但独立焦球超限。
