@@ -33,3 +33,9 @@ R1457 的正式提交为 `9223863c81aa4f35ce5cad255fd7dea085a0dbb9`；根已完�
 终端在 23:41:40 及本次约 23:57 再试 `git pull --rebase origin main` 均报 selected environment unavailable；源文件小文本按已读根授权走 API，真正部分克隆、拉取、README 差异和正式提交仍由上列 Actions 完成。23:41 的 API 409 已即时尝试原生 rebase，随后读未变文件并重试成功；23:37 起 API 已恢复此前 403 的退避时段。私有 QUEUE 已在约 23:50 复核本课题仍为本会话进行中，blob `5e9598743d52c7862b2bae172d78694aa16413b9`。
 
 实际同步：2026-12-09 00:00:14 UTC，Actions run 48191939431 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **961d361588ad081a3936a11c7fc53d1621df2bc5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1458：两组三进秩一旁分支的完整普通纯wild分布恒零
+
+在R1457实际B5∞提升及固定2、3、5旧标上，负高列(-72,-1620000)、(36,2025)的整个trivial-tame普通分布严格为零。原primitive球的n/n+1指数与全部父项精确保留；各纯wild扭曲在old位及split研究位保持四曲的负根号，真正完整toric周期故为零。有限层Fourier与有界性进一步杀掉平凡角色和所有低层。该结论缩小了完整普通谱，但正高列的原秩二因子及π10低半项仍在，尚未证明横向非零。[完整证明](results/R1458-vanishing-of-the-complete-ordinary-wild-distributions-in-the-two-rank-one-ternary-sectors.md)。
+
+实际同步：2026-12-09 00:05:58 UTC，Actions run 48192847114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **15e910fc34d720199705376c425a1e4e1d8ef1b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
