@@ -10,7 +10,8 @@ import numpy as np
 from scipy.interpolate import PchipInterpolator
 from scipy.linalg import expm
 from scipy.optimize import linprog
-from exact_periods import Periods,gradient
+from harm_world import Periods
+from exact_periods import gradient
 from shoot_actual_periods_and_project_contact import Base,Bank,E,sync
 from anchored_anisotropic_radius import old
 from compact_world_parallel_repair import reps
