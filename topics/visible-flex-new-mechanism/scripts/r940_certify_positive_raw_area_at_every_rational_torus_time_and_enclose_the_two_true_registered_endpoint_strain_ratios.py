@@ -166,9 +166,9 @@ def full_endpoint_immersion(w):
             H=surf.H;ex=(I(H[0][0])/n+I(H[0][1])/m)/(2*sub);ey=(I(H[0][1])/n+I(H[1][1])/m)/(2*sub)
             err=normlast(stack([ex,ey]));lowest=np.inf
             for a in range(sub):
-                z=F(2*a+1,2*sub);x=convolution(C,0,values(z,n,1));u=convolution(C,0,values(z,n,0))
+                z=ar(F(2*a+1,2*sub));x=convolution(C,0,values(z,n,1));u=convolution(C,0,values(z,n,0))
                 for b in range(sub):
-                    y=F(2*b+1,2*sub);T=convolution(x,1,values(y,m,0));S=convolution(u,1,values(y,m,1))
+                    y=ar(F(2*b+1,2*sub));T=convolution(x,1,values(y,m,0));S=convolution(u,1,values(y,m,1))
                     N=stack([T[...,(k+1)%3]*S[...,(k+2)%3]-T[...,(k+2)%3]*S[...,(k+1)%3] for k in range(3)])
                     v=normlast(N)/normlast(stack([normlast(T),normlast(S)]))-err
                     lowest=min(lowest,float(v.l.min()))
