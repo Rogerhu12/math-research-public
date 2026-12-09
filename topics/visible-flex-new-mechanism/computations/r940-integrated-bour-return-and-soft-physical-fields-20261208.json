@@ -1,5 +1,5 @@
 {
-  "entry": "rebuild_world_with_finite_focal_exchange.py",
+  "entry": "contract_and_integrate_changed_torus_coframes.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1012,13 +1012,17 @@
     "rebuild_world_with_finite_focal_exchange.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_world_between_site_contacts_and_both_gram_ends_by_finite_covariant_torus_steps.py",
       "1c64cf3ae8256a7828315f87d449717103c37b35"
+    ],
+    "contract_and_integrate_changed_torus_coframes.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_transport_and_contract_the_complete_material_coframes_before_integrating_all_periodic_world_positions_of_the_released_torus.py",
+      "b5d5cab2ec33caeb38e1bbe079e1f46036c98e15"
     ]
   },
   "previous": [
-    16305997831,
-    "7bee51c8f36502c1ad8435562a0ae94884c6b251da1048e017420504aa6f3537"
+    16308607358,
+    "40fbef411673ca59a41938b22e6756caf7879d769b0365fb459ab73982561f79"
   ],
-  "subject": "Joint metric and actual finite curvature steps after the true cross-phase hot-shape probes, with all failed trial locations, positive shears, both signed motions and a freshly priced physical starting surface",
+  "subject": "Integrate target coframes on the genuine curvature-controlled reduced metric-error torus and independently price the entire registered movie",
   "additional_previous": [
     [
       16306165127,
