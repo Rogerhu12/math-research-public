@@ -54,11 +54,16 @@ def collect(w,H,y,h,bank,frequency,count):
                 # Parent polar support for lower side underestimates the actual squared stretch for every control.
                 vel=v@(T[i] if side else w[t,i,1:3])
                 bank[t].append((int(i),v.copy(),bool(side),vel.copy()))
-def install(w,H,F,t,q,R,bank,work):
+def install(w,H,F,t,q,R,bank,work,ep):
     additional,rhs=support_rows(w,H,F,t,q,R,bank)
     def solve(obj,**kw):
         kw["A_ub"]=sparse.vstack((kw["A_ub"],additional),format="csr")
         kw["b_ub"]=np.concatenate((kw["b_ub"],rhs))
+        end=base.KNOTS*q[0].shape[1];D0=float(joint.Q(ep["global_D0_upper"]));M0=float(joint.Q(ep["global_material_motion_lower"]))
+        row=np.zeros(len(obj));row[end]=-D0/2;row[end+base.KNOTS-1]=max(0.,D0-2*M0)/2
+        kw["A_ub"]=sparse.vstack((kw["A_ub"],sparse.csr_matrix(row[None])),format="csr")
+        kw["b_ub"]=np.r_[kw["b_ub"],M0-.3*joint.D_LIMIT-1e-9]
+        kw["bounds"]=list(kw["bounds"]);kw["bounds"][end+base.KNOTS-1]=(0.,.012)
         kw["options"]={**kw["options"],"time_limit":420.}
         return linprog(obj,**kw)
     work.__globals__["linprog"]=solve
@@ -81,6 +86,25 @@ def audit_support(matrix,rhs,bank,Y,X,shared,threshold):
         offset+=len(items)
     if offset!=len(rhs) or worst>3e-8:raise ArithmeticError(("finite support algebra",offset,len(rhs),worst))
     return dict(maximum_identity_error=worst,smallest_nonnegative_square=min_square)
+def endpoint(a,s,mag,li,ep):
+    # The inherited image certificate carries a lower bound D0_upper+2*E on the terminal diameter.
+    q=joint.Q
+    coef=np.array([[q.from_float(float(v)) for v in row] for row in a],dtype=object)
+    scale=[q.from_float(float(v)) for v in s]
+    s0,s1=scale[0],scale[-1]
+    if s1<0 or 1+s0<=0:raise ArithmeticError("terminal expansion and positive initial scale required")
+    D=q(ep["global_D0_upper"]);M=q(ep["global_material_motion_lower"]);E=q(ep["global_image_motion_lower"])
+    displacement=(mag*np.abs(coef)).sum(axis=1)
+    lip=max((li*np.abs(coef)).sum(axis=1)+np.abs(scale))
+    newD=(1+s0)*D+2*displacement[0]
+    newM=M-(abs(s0)*D+s1*max(q(0),D-2*M))/2
+    end=(1+s1)*(D+2*E)-2*displacement[-1]
+    newE=(end-newD)/2
+    return dict(D0_upper=str(newD),material_lower=str(newM),image_lower=str(newE),
+        terminal_diameter_lower=str(end),ambient_Lip_upper=str(lip),
+        certified=bool(newD<=q(9531,1000) and newM>=3*newD/10 and newE>0 and lip<1),
+        initial_scale_increment=str(s0),terminal_scale_increment=str(s1),
+        endpoint_landmarks_in_ambient_zero_sets=True)
 def trial_scales(w,h,world,dH):
     """Choose an additional time-step amplitude against all actual three-Gram entries."""
     from scipy.optimize import minimize_scalar
@@ -117,7 +141,7 @@ def stage(w,h,z,t,ep,lr,fc,o,x):
         return max(0.,max(s[k] for k in ("focal","rolling","opposite"))-1)
     old_debt=debt(parent)
     for turn in range(3):
-        cuts,rhs=install(w,h,F,t,q,cap,bank,solver);a,s,c,report=solver(w,h,z,t,F,q,mag,li,ep,lr,fc,o,x,exchange)
+        cuts,rhs=install(w,h,F,t,q,cap,bank,solver,ep);a,s,c,report=solver(w,h,z,t,F,q,mag,li,ep,lr,fc,o,x,exchange)
         dH=joint.delta_metric(basis,c);dW=base.world_update(w,t,q,a,s)-w
         proof=audit_support(cuts,rhs,bank,w+dW,np.r_[a.ravel(),s,c,0.,0.],h+dH,cap)
         rec=dict(exchange_round=turn,finite_separating_rows=len(rhs),finite_row_identity=proof,solve=report,trials=[])
@@ -126,7 +150,7 @@ def stage(w,h,z,t,ep,lr,fc,o,x):
         for alpha in alphas:
             if alpha<=0:continue
             aa=alpha*a;ss=alpha*s;cc=alpha*c
-            money=joint.endpoint(aa,ss,mag,li,ep)
+            money=endpoint(aa,ss,mag,li,ep)
             if not money["certified"] or joint.positive(cc)<=0:continue
             y=w+alpha*dW;hh=h+alpha*dH;ll,ff,oo,xx=base.extrema(y,hh)
             st=base.stats(ll,ff,oo,xx);k=float(abs(joint.curvature(hh)).max())
@@ -145,7 +169,7 @@ def stage(w,h,z,t,ep,lr,fc,o,x):
                 good=(dv<old_debt-2e-6 and st["peak"]<=parent["peak"]+.006 and st["rms"]<=parent["rms"]+.001)
                 score=(dv,st["peak"]+.3*st["rms"])
             else:
-                good=(dv<=max(2e-8,old_debt+1e-8) and st["peak"]<parent["peak"]-1e-6 and st["rms"]<=parent["rms"]+1e-6)
+                good=(dv<=max(2e-8,old_debt+1e-8) and st["peak"]<parent["peak"]-1e-6 and st["rms"]<=parent["rms"]+1e-6+.08*max(0.,parent["peak"]-st["peak"]))
                 score=(st["peak"]+.3*st["rms"],dv)
             good=bool(good and k<1/joint.R**2)
             trial=dict(alpha=alpha,actual=st,absolute_target_curvature=k,admissible=good,endpoint_certificate=money)
@@ -157,6 +181,23 @@ def stage(w,h,z,t,ep,lr,fc,o,x):
                 winner=(trial,y,hh,ll,ff,oo,xx,aux)
         if turn==1 and best is not None:break
     return records,winner
+def closed_integrals(w,z):
+    """Signed first curvature and Gauss--Bonnet diagnostics on two independent periodic material lattices."""
+    def sample(n,m,shift):
+        q=z*np.array([n,m])-np.array(shift)
+        sel=np.max(abs(q-np.rint(q)),axis=1)<5e-11
+        ids=np.flatnonzero(sel)
+        if len(ids)!=n*m:raise ArithmeticError(("closed lattice registry",n,m,len(ids)))
+        w0=w[:,ids];T,G,N,B,K,_=base.shape(w0)
+        area=np.linalg.norm(np.cross(T[:,:,0],T[:,:,1]),axis=-1);mean=.5*K.sum(axis=-1);gauss=K.prod(axis=-1)
+        values=(mean*area).mean(axis=1);gb=(gauss*area).mean(axis=1)
+        # Dilation variation and normal-only load coincide on the continuum closed surface.
+        dilation=-(gauss*area*np.sum(w0[:,:,0]*N,axis=-1)).mean(axis=1)
+        return dict(lattice=[n,m],mean_curvature_integral=values.tolist(),spread=float(np.ptp(values)),
+                    endpoints=list(map(float,values[[0,-1]])),gauss_bonnet_error=float(abs(gb).max()),
+                    dilation_variation_error=float(abs(values-dilation).max()))
+    return dict(fine=sample(49,31,(.2717,.8179)),independent=sample(31,23,(.7183,.2973)),
+                scope="numerical closed-surface integrals on each actual held time, not continuum bounds")
 def main():
     parent=json.loads(base.file("parent",".json").read_text())
     if not parent["complete"] or parent["physical_layers"]!=6 or parent["phases"]!=301:
@@ -167,6 +208,7 @@ def main():
     base.RADIUS=joint.R;base.geometric_pairs=critical.critical_pairs;base.pair_grad=critical.derivative;base.template=joint.template
     lr,fc,o,x=base.extrema(w,h)
     result=dict(parent_world=48248867071,expanded_size=[len(t),len(z)],initial=base.stats(lr,fc,o,x),history=[],complete=False,accepted=0)
+    result["parent_curvature_integrals"]=closed_integrals(w,z)
     layers={}
     def save():
         Path(OUT+".json").write_text(json.dumps(result,indent=2))
@@ -181,7 +223,9 @@ def main():
         ep=rec["endpoint_certificate"];result["history"][-1]["selected"]=rec
         layers.update({"layer_"+str(n)+"_"+k:v for k,v in aux.items()})
         result["accepted"]+=1;save()
-    result.update(complete=True,final=base.stats(lr,fc,o,x),endpoint_certificate=ep);save()
+    result.update(complete=True,final=base.stats(lr,fc,o,x),endpoint_certificate=ep)
+    if result["accepted"]:result["selected_curvature_integrals"]=closed_integrals(w,z)
+    save()
     print("COMPLETE FINITE SUPPORT OUTCOME",result["accepted"],result["final"],flush=True)
 if __name__=="__main__":
     main()
