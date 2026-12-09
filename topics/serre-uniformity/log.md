@@ -235,3 +235,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
 核验与边界：完整核norm-shell上r↔r^p反转h，trace单射与六种(h,Θ)各k个，Dickson组合及Newton t次数；k=1边界同样成立。binomial展开先减p，再用vπ(p)>2k，两个leading coeff均非零；ratio系数1/(6k)≡1 modp。无新原p扫描。随后只授权单一结构参数p59,D2的整理想诊断，若无反例不得推广G12。
 实际pull回执：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。
+
+2026-12-09 21:49:46 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md完整证明及接续记录同步。
+只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
+核验与边界：核逐项u_ru_j乘法及整基、模HNF的合法指数倍数、59H^{-1}整性与五个Smith因子；root本次终端输出吻合登记的精确整数。只保存脚本/参数/run/SHA，不存矩阵。原生public pull报No space left on device；已用既有Actions真实pull两仓并核三README未变，按根8/17以小文本推送继续。
+实际pull回执：run48167530304/job148694124977 actual git pull --rebase：公2026-12-09T21:48:16Z已读89c7e1a33835383504f39c832bbda372d7c7fda2，私2026-12-09T21:48:26Z已读a8ca5654dcc3e37644989feef9160a570f423b35；根/题/私根README blob核对无变。

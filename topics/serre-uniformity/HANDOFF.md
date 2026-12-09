@@ -20,8 +20,18 @@
 
 最新三槽按根README16显式gpt-6.2-astra/ultra：global_astra_ultra专职全部原量词/新源；height_astra_ultra核split浅极线性level与整个W生成；auxiliary_astra_ultra攻G12固定两行外q。旧槽数学交接均已保留，不重做。最小极化度谱已推6b72e229954358dc71acabc8c08381cb534f2eb7且逐文件核对；它只给准确数值等价，尚无Q极化绝对上界。
 
-height新方向尚未登记为proved：Lmix=N_pg∏split-shallow q∏inert-shallow q²。BKM2024 Prop4.6/Th6.4及q1的St determinantal tangent支持split处全部W dualnumbers；Gee2011 Cor3.1.7正用于真实char0 seed。no-vexing/own-p类型及整格仍须完整支付。全混合K乘积只能把在所有actualK均split的浅极降q，其余q²，不能错把b_q=±1当被别的P整除。inert anemic缺陷q+1仍开。
+height完整新稿已写在 /tmp/serre_height_20261209/v2/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md，root在核具体global R。CM+Gee3.1.1维数及已有R0有限性给St商无p挠，兼容vexing与所有own-p；selected split浅极q²→q仍付真正首逃/全部W。联合乘积允许所有浅极改q，惰性处直接用原Tate M|q+1；不能错说M|b_q。AL核维数|D|−rank(Frob_H D)并给2N_all−1≤B。更强的全部cusp加权和单独推进。
 
-auxiliary仅对p59,D2,k10,a2这一固定结构参数作29次实cyclotomic环的整理想(B,E1−E2)诊断；不扩扫描、不把有限无零当一般证。预期59-primary norm59^5只作核算。一般G12仍是同β同s同q-place的共同单位，不能改成全G张成。
+auxiliary p59单一诊断现已完成：G本身仅59位非单位，见本次精确计算及脚本；不扩数值扫描。正继续一般G12同β同s同q-place的共同单位，利用Parseval及确切p赋值推全外q范数窗，未把其他频率单位代替固定两行。
 
-最新actual pull公21:19:32Z私21:19:40Z、已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8/c263f998018b765ddf19491dbc2ee2d3a90ceca3、三README未变；下次小时deadline22:19:32/40Z。私QUEUE本会话进行中。全体非CM绝对p界/真正无界异常反例均未完成，持续。
+最新actual pull公21:48:16Z私21:48:26Z、已读89c7e1a33835383504f39c832bbda372d7c7fda2/a8ca5654dcc3e37644989feef9160a570f423b35，job148694124977；三README未变，下次小时deadline22:48:16/26Z。原生再次pull报磁盘满，正清理自己的可重建临时fetch文件，其间继续小文本GitHub写入。私QUEUE本会话进行中。全体非CM绝对p界/真正无界异常反例均未完成，持续。
+
+## 本次完成：fixed_level_59_cartan_row_ideal
+
+**2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
+
+核逐项u_ru_j乘法及整基、模HNF的合法指数倍数、59H^{-1}整性与五个Smith因子；root本次终端输出吻合登记的精确整数。只保存脚本/参数/run/SHA，不存矩阵。原生public pull报No space left on device；已用既有Actions真实pull两仓并核三README未变，按根8/17以小文本推送继续。
+
+本次实际同步：run48167530304/job148694124977 actual git pull --rebase：公2026-12-09T21:48:16Z已读89c7e1a33835383504f39c832bbda372d7c7fda2，私2026-12-09T21:48:26Z已读a8ca5654dcc3e37644989feef9160a570f423b35；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

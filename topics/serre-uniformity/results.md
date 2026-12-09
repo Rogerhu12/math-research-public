@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
+
 - **2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows**（已证明）：[完整证明](notes/2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows.md)。固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
 
 - **R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。

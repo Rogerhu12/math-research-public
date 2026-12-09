@@ -56,6 +56,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-fixed_level_59_cartan_row_ideal-8fd5b3f959d4.md](notes/2026-12-08-GAPS-before-fixed_level_59_cartan_row_ideal-8fd5b3f959d4.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_dickson_fibers_and_first_digits-9ce7aa407dc5.md](notes/2026-12-08-GAPS-before-fixed_dickson_fibers_and_first_digits-9ce7aa407dc5.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-rational_polarization_degree_spectrum-e4fbb3f7823d.md](notes/2026-12-08-GAPS-before-rational_polarization_degree_spectrum-e4fbb3f7823d.md)；未付量词均保留。
@@ -70,9 +72,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 此前完整页面保存在[2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md](notes/2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md)；未付量词均保留。
 
-**R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
-
 ## 2. 仍须证明的原命题
+
+**2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
 
 **G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。 已另排所述固定三次norm分子、真实3处三循环的全p子族，允许U₃任大；任意分子是否通过这些norm测试仍是实际限制。 对|num J|奇平方的全族，原p≡1(12)已在两外实区间全部排，中间区间仅余五个固定非CM值的degree-one超奇异素；这种密度零尚不排孤立任大p，其他分子和p剩余类仍在。 新三CM接触另完整排0<J<1728、A=5x²的全部p≡1(12)，并把A=10x²限于p≡13(24)、3∤A的两条固定有理值同余；此子族缩小不覆盖一般分子。
 

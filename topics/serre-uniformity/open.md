@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-fixed_level_59_cartan_row_ideal-b80a6943fc90.md](notes/2026-12-08-open-before-fixed_level_59_cartan_row_ideal-b80a6943fc90.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-open-before-fixed_dickson_fibers_and_first_digits-339542585b11.md](notes/2026-12-08-open-before-fixed_dickson_fibers_and_first_digits-339542585b11.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md](notes/2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md)；未付量词均保留。
@@ -22,9 +24,9 @@
 
 **R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
 
-此前完整页面保存在[2026-12-08-open-before-tame_torsion_abelian_sylows-af990f472d24.md](notes/2026-12-08-open-before-tame_torsion_abelian_sylows-af990f472d24.md)；未付量词均保留。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
 
 **2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows**（已证明）：[完整证明](notes/2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows.md)。固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
 
