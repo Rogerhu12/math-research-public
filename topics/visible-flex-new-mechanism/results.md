@@ -234,3 +234,5 @@
 - [Every signed soft-cap rolling pair, including the entire boundary and reflected copy, passes at radius 1.01](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
 
 - [A single C² world joins the original exact product waist and the certified soft cap](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md).
+
+- [真实有限步法球锥与两焦矩阵在新谐配准的实测](results/R940-the_finite_signed_cut_cone_accepts_harmonic_material_support_steps_but_the_fixed_endpoints_retain_the_worst_full_metric.md)，445步后全g峰.509077未动、新焦1.001950超限，已另开两端整形。
