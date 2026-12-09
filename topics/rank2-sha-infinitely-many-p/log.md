@@ -193,3 +193,5 @@
 2026-12-09 18:39:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 18:55:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Infinite monodromy span and nonzero Hankel minors of the fixed inert kernels。原两个固定惯性核的解析延拓空间均无限维，故不满足任何有限阶代数系数线性微分方程；其有理系数Hankel矩阵有任意大的非零子式。给Cauchy上界，同时保留所选行号控制与坏素数统一秩下降为尚缺命题。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:55:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Both original Katz directions and one rational sequence at split and inert primes。以原G的connected Fourier与étale平移构造全双变量Katz测度，支付实际CM分支的square Selmer presentation，得全augmentation总次数至少通常Selmer余秩；真双Euler格和同一I_h∈Z[1/30]给普通素数整除增长及无period比值极限=(4/3)^d，其中16/9等价整个通常主部有限。未证明跨素数无穷。完整源稿已逐字收录正式证明。

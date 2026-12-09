@@ -39,3 +39,9 @@
 原两个固定惯性核的解析延拓空间均无限维，故不满足任何有限阶代数系数线性微分方程；其有理系数Hankel矩阵有任意大的非零子式。给Cauchy上界，同时保留所选行号控制与坏素数统一秩下降为尚缺命题。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 18:55:22 UTC，Actions run 48379625206 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **de48002a9d8b1e88a22c479a539826a28416134d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1553补证：Both original Katz directions and one rational sequence at split and inert primes
+
+以原G的connected Fourier与étale平移构造全双变量Katz测度，支付实际CM分支的square Selmer presentation，得全augmentation总次数至少通常Selmer余秩；真双Euler格和同一I_h∈Z[1/30]给普通素数整除增长及无period比值极限=(4/3)^d，其中16/9等价整个通常主部有限。未证明跨素数无穷。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
+
+实际同步：2026-12-09 18:55:25 UTC，Actions run 48379625206 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **90042b80450bce5444599795d4bc5c2547406e2e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
