@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于03:52:13真双bootstrap/README核验success，03:52:14才退旧48188362906（已cancelled）。新每20min真双partial pull，320min从03:52:14至约**09:12 UTC**，**12-09 08:40 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复；#67末在途06:19:44，根06:31:53唯一探恢复，根README均同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复；#67末在途06:19:44，根06:31:53唯一探恢复；#68末07:23:37，根07:35:42唯一探恢复，根README均同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -23,7 +23,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [新极腰路径](notes/2026-12-09-the-actual-comparison-pole-and-four-new-physical-waist-paths.md)48250025307/J148117835817/art16258448150，五逆点与四新路径实算；最长弦5.342742<最短试路5.657444，简单门无数值正下界，非严格距离证。旧空dense-output失败修复，非空值不变。长锥恢复48247543299仍真运行。07:10:13原生题树198749388B/17333文件，仍<200MB。
 
-[粗尺度新方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)只接长锥48247543299真正返回末态，16胞cardinal二倍细分回原细阵、原全部足/门保留；粗仿射完整六喷先核，预测焦余加强至.01。父若零步如实继承其新增足，不重做旧方向；新原生尚待。
+[粗尺度新方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)只接长锥48247543299真正返回末态，16胞cardinal二倍细分回原细阵、原全部足/门保留；粗仿射完整六喷先核，预测焦余加强至.01。父若零步如实继承其新增足，不重做旧方向；实际原生48251202412已启动等唯一父。
 
 [全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
 

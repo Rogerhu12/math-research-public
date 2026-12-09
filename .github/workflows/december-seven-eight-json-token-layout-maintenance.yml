@@ -1,8 +1,8 @@
-name: Preserve December seven and eight JSON tokens while reclaiming layout bytes
+name: Preserve unchanged November twenty seven and twenty eight JSON tokens
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/computations/20261209-preserve-december-seven-and-eight-json-tokens-without-layout-whitespace.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261209-preserve-unchanged-november-27-and-28-json-tokens-after-the-actual-byte-count.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,14 +25,14 @@ jobs:
           sparse-checkout: |
             /README.md
             /topics/visible-flex-new-mechanism/README.md
-            /topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_bytes_in_december_seven_and_eight_definitions.py
-            /topics/visible-flex-new-mechanism/computations/20261209-preserve-december-seven-and-eight-json-tokens-without-layout-whitespace.json
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_every_token_while_reclaiming_layout_in_unchanged_november_27_and_28_json.py
+            /topics/visible-flex-new-mechanism/computations/20261209-preserve-unchanged-november-27-and-28-json-tokens-after-the-actual-byte-count.json
       - name: Reclaim only the exact old layout bytes after actual partial pull and README checks
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
           from pathlib import Path
-          path=Path('topics/visible-flex-new-mechanism/computations/20261209-preserve-december-seven-and-eight-json-tokens-without-layout-whitespace.json')
+          path=Path('topics/visible-flex-new-mechanism/computations/20261209-preserve-unchanged-november-27-and-28-json-tokens-after-the-actual-byte-count.json')
           raw_cfg=path.read_bytes();cfg=json.loads(raw_cfg);source=Path(cfg['source_script']);raw=source.read_bytes()
           want=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(source)],capture_output=True,check=True).stdout.decode().strip()
           assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==want
