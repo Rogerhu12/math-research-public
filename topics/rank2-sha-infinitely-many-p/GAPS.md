@@ -180,3 +180,18 @@ $$
 **非CM普通范围扩张并没有给有限性密度。** $389a1$ 的所有充分大 ordinary 研究 $p$，无论在固定 BFH 辅助域如何分裂，各原 Heegner orbit 阶的偏移同为通常 Sha 阶的一半（无限时取无穷）。这个精确比较付了完整两符号、$\mathcal M_\infty=0$ 和原类的 ambient divisibility，仍需要控制 $H_p=\infty$ 的研究素数。改变固定辅助域不改变这个障碍。
 
 **实际变化辅助域 theta 已构成，但全局 lift 非零尚缺。** 原 supersingular 标签与定向 $q$-Cartan log 给一个三元 coset theta；任一系数非零会产生原 one-prime 类并迫 $389a1$ 的通常主部有限。原全类群 trace、坏于 $p$ 的类数、非optimal conductor 分解、整数 norm 递推及每组辅助数据的 Sturm 窗均已支付。无需新 twist 有秩一，但仍必须为无穷研究 $p$ 证明某个完整窗非零。局部 log 权张满 augmentation 是局部非退化，不能代替全局 theta 非零；若一个论证对秩四曲线同样给一次类，就尚未使用必要的秩二输入。纯 $p$ 阶 toric character 的复非零只给某个圆分阶数有限，不给首阶单位。
+
+
+## R1557–R1558：全parent、带符号geodesic与同源指数的当前缺口
+
+**原端点和非零参数须分开。** 坏惯性主部给 $N_p(X)\in pX\mathcal O\langle X\rangle$，不使 $N_p(1)$ 恒等为零。原 $[Z^{p+1}]Y/p$ 因而被 $p^2$ 整除；首位单位是较强充分条件。完整迹 $\operatorname{Tr}/p$ 的整 Smith 因子已为 $1^{h+1},b_1^{2h-2}$，原截断权为 $1^{h-1},b_1^{2h}$，坏corner不增加它们。全迹像为 $J^{-1}\mathbf F_p[v]_{\le m+1}$，全零需要 $J\mid Q_p'$ 和 cusp 零；一条加权和仍未给这些条件。下一算术矩阵论证须保留此区别。[R1557](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)
+
+**ordinary整Smith已控制有限部分。** 原每个临界行有 $2(m+1)+\log_p\#\Sha[p^{m+1}]$ 下界。固定四个 primitive 值在 $\mathbf Q(\sqrt5),\mathbf Q(\sqrt6),\mathbf Q(\sqrt{30})$ 给三个真实geodesic比，并在同一有理signed Hecke线上有 $r_D^2=\lambda_D\mathscr R_D$，$\lambda_D$ 固定正有理；旧local type、split Kirillov shell和参考秩零单位均已支付。原估值因此精确减半。真正需要的是一次带符号读数的首导或全精度一阶增长；norm在primitive column为单位不保证积分非零，变化eigenform亦不能忽略。[R1556](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)
+
+**Cartan入口已是有理有限同源。** $v:A_{q,a}\to B_q$ 的核准确 $E[p^a]$，原Heegner trace的连接类准确等原一次Kolyvagin类。任一非零真实余类在所有充分大好$p$、包括supersingular，均给整个通常主部有限。满射几何torsion图不能取代这个算术余类。ordinary reciprocity function的完整Picard/$q$-log和已给直接读数，但仍保留共同 $\lambda_p$。
+
+**几何深度已经精确，算术指数尚无所需上界。** 真解析秩一因子 $C$ 上的原整数Hecke-Heegner子群局部开；若 $\Psi(C[p^a])=E[p^{b_C}]$，限制同源的局部余群阶为 $p^{b_C}$。所有原类零迫 arithmetic index $i_C\ge b_C$。取 $v_p(q+1)=a$ 时，完整pure-$p^t$惯型块满足 $\Psi(B_S[p^a])=E[p^{|S|}]$；分块和会损失满射 $E[p^{a-\max|S_i|}]$ 的整gluing。需要比较实际共同子群和这些准确指数，不能从某个char0秩一形式直接读出全深度。
+
+**必须使用真正全局q-unramified商。** 在 $B_q[p^a]$ 中杀去全部global conjugates的 $(I_q-1)$ 像后，固定level389和Sturm界65给独立于q的residual E投影。纯惯性特征模$\lambda$为1仍允许residual transvection；真E-congruent的pure-$p^t$ lift局部系数degree至少 $\varphi(p^t)$。全惯型复平均不等于这个整商上的非零。全multiplicity的表示和其Heegner迹评价需要分别处理。[R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
+
+截至此处，归一、全trace、整数格、相同Sha因子及真实同源的连接均比前页更明确；跨无穷研究素数的非零/独立指数上界仍未完成。主问题页已逐字归档后更新为当前入口，旧未解命题均沿归档保留。
