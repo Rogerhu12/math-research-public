@@ -1,0 +1,7 @@
+# R265 publication review and safer outgoing commit
+
+The first native R265 publisher was rejected by automatic approval before executing its pull/push. The stated reason was that the outgoing batch included a detailed note derived from a separate private, read-only source repository, and authorization to disclose that content publicly was not clear.
+
+No success receipt was reported. The rejected local commit was 5f298c9cd0f3bb5f92002730bbc18cdfdd4b6352, with parent the already published6ee629c48726df479447ba022cbd5c3f87ed969a. It is preserved only in a local checkpoint branch and is not part of the replacement history. The detailed source note is kept only in the local workspace; no copy or encoded version is included in the outgoing public files. Newly added private-derived HANDOFF prose was also removed, returning that section to its previously public base text. The log records the rejection without quoting private-source contents.
+
+The replacement commit contains the R265 mathematical proof based on publicly registered R257 and the cited published primary paper, the public mother-topic audit, and the necessary public session metadata. It does not publish the removed audit in an earlier ancestor: the single unpublished research commit was amended, rather than adding a later deletion atop it. A normal pull/rebase and normal push will be used, with no force, identity change or API workaround. This preserves progress on the authorized public mathematical task while avoiding the disclosure that triggered review.

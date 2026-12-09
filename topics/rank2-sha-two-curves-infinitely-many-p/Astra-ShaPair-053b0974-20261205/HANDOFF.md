@@ -30,6 +30,12 @@ $$X_{0,B}=0,\qquad \operatorname{ord}_{H_A}X_{0,A}=2+\operatorname{length}X_s(A)
 
 继续：惯性(2,3)真实两精化与全辅助层、固定A的CM立方校准/原非经典character处regulator、真实Gaussian范数关系。global保持G1/G2清单，不把新判据数量当缺口缩短。
 
+## R265：惯性study p的真实两精化usual首类
+
+[完整证明](results/R57-two-hundred-sixty-fifth-supplement-finite-leading-classes-of-two-supersingular-refinements.md)。固定(2,3) CM tensor分解A⊕W或B⊕W；保持同一G根取两F根。原点各类属于原usual A，沿每条指定权线分别除真实消失阶后各给非零usual原类；最低齐次项各系数亦如此。真Gaussian Hodge线在两Frob坐标均非零，保证单个精化的除法后局部条件。B⊕W的地面双类已为relaxed群基；原A的两个primitive中心则未证独立。强LZ Hyp(τ)在CM邻域失败，不套whole上界。
+
+R264数学ac60db1a99bc03d373e42a7130ea21bb63a7630c，push6ee629c48726df479447ba022cbd5c3f87ed969a，#85/7568953831。公开母题R1560新补证由global全文读、root完整短审计读，见notes/source83-mother-r1560-delta-and-ground-trace.md；旧Jaswal版本沿Source63已有记录直接用，不重复导入。
+
 ## 规则与真实同步
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
@@ -46,3 +52,5 @@ Source83 run48423288350/job148730015072两actual成功、clean、三rules同，r
 Source83私题22项与533c68旧cut相比，仅484会树变dd1cb951→b7024962；其余21项同。新H e4e7edc7全文已读：B107三完整稿给E34/E17真cup全局部刻度、原Heisenberg链及整theta projector首lift有限式，均仍留原m_E非零/whole上界；新log与归档待补。指定Route REPORT仍57da5ce4；QUEUE变347971d5待读具体差异。母新H e30edbb5全文读，R1560补证已去q非平M角色，但底迹仍原底类的Hecke倍数、无统一层数；global继续读新补证，不能沿用旧cut的alpha-only描述。
 
 native22:55恢复；R263正常pull/rebase后普通push，无force。早前离线API和secondary退避原回执见归档。共享盘满曾确认private无进程，仅删本会151357573B可重建index及空stale lock；研究文件、checkpoint未删，不重建大private index。H<10KB/open<30KB/单件<100KB；每完成结论即push并issue附真实提交号。
+
+23:13 host短暂离线、23:16:50恢复，惯性稿原SHA恢复。R265首次push被automatic approval因附带私有来源详细审计而拒绝；该尚未公开内容已移到本地checkpoint，重建仅含公开研究的未发布提交后再正常push。详细回执见notes/r265-publication-review-block-and-safe-retry-20261209.md。

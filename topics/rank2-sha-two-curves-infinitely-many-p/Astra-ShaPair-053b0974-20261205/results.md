@@ -236,3 +236,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.264 — The critical residue in the original target Kato line
 
 [Complete proof](results/R57-two-hundred-sixty-fourth-supplement-the-critical-residue-in-the-target-kato-line.md). The actual local orientation kills the entire donor component of the bounded residue, while the target component is T times a unit times its original Kato class. Hence the highest weight-pole coefficient has global cyclotomic order exactly 2 plus the length of the full strict Selmer module. Its order is at least 3 plus the usual Sha corank. This retains the entire excess and separates global divisibility from regulator vanishing; neither an order-three assertion nor an infinite-prime conclusion is inferred.
+
+## R57.265 — Finite leading classes of two supersingular refinements
+
+[Complete proof](results/R57-two-hundred-sixty-fifth-supplement-finite-leading-classes-of-two-supersingular-refinements.md). The genuine cyclotomic evaluations in the weight-(2,3) tensors lie in the original usual group. Each individual refinement yields a nonzero usual leading class along the stated weight lines, using the actual local quotient and the two nonzero Gaussian Frobenius coordinates. Every coefficient of the lowest homogeneous part is usual. The donor pair spans its relaxed group, while independence or full generation on the original target is not inferred. The stronger big-image condition fails in this CM neighbourhood.

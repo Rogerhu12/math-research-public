@@ -30,6 +30,8 @@ R264给实际留数的精确全局式：X₀,B=0，ord_HA X₀,A=2+length X_stri
 
 R172固定tame ordinary packet与R259Gaussian balanced全层零已登记，避免重做。惯性p的非zero usual类保原Kummer条件，但其全群生成未证。
 
+R265的每个真实惯性精化可以沿权线给非零原usual首类，但两个中心未证独立，更未证生成整个原群。两维泛点张成与全群上界不同；整体饱和后可重新出现W的非finite线，强LZ τ条件实际失败。后续cyclotomic/signed构造必须核全辅助m、全部深度的统一分母及完整P_A P_W，不能只除m=1的消失阶。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
