@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1477（混合Hamilton壳的两个真端点与同一个环类）**。全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。[完整证明](results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md)。
+
 - **R1476（原本原系数格与其环类的精确阶）**。primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)，幂content精确为min(v((x/xbar)^e−1),r+v(e))，同阶因非恒首约化不能抵消。原左μ6全轨给真F=A/Abar且A=B^6。惯壳系数格I_n=M(A)+nO是proper可逆O_n理想，其环类是同V_n的各局部norm-one值模全局diagonal μ3；pure n=p^(2m)的平方类阶恰p^max(0,m−v(A_p))，非零原导数等价于这些阶无界。普通CM除点field读取是linear，尚须原affine MW方向的额外关系。[完整证明](results/R1476-the-primitive-coefficient-lattice-and-the-order-of-its-native-ring-class.md)。
 
 - **R1475（原Hamilton除点数首残余与两有理点的精确校准）**。fullold正射线保Hamilton/E400及quartic/E−1800两原参照。k≥3h时两表c1无条件被p^h整除，坏情形二阶index≥ceil(h/2)，正号充分门由6改4；k≥4h给c1²/nℓ≡C_iB_i·原E二阶Robert值mod p^h。全部24生成元及右λ例外零权给自身Vℓ的真指数D_H=24s c1/δ；再接R1452目标层，D_H²/nℓ≡C_H,p bℓ²到h−b(p)，usual无限则C=0、有限则v(C)=v#Sha。深CM/Kummer射线有bℓ单位，且nℓ/y²≡3模p^(2h)，故3C是有理p进平方；仍须跨研究素证明C非零。[完整证明](results/R1475-the-original-hamilton-residue-divided-by-the-point-count-and-its-mordell-weil-calibration.md)。

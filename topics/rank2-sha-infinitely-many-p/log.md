@@ -227,3 +227,7 @@
 2026-12-09 03:39:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1476。primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)，幂content精确为min(v((x/xbar)^e−1),r+v(e))，同阶因非恒首约化不能抵消。原左μ6全轨给真F=A/Abar且A=B^6。惯壳系数格I_n=M(A)+nO是proper可逆O_n理想，其环类是同V_n的各局部norm-one值模全局diagonal μ3；pure n=p^(2m)的平方类阶恰p^max(0,m−v(A_p))，非零原导数等价于这些阶无界。普通CM除点field读取是linear，尚须原affine MW方向的额外关系。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 03:39:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 03:42:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1477。全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 03:42:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
