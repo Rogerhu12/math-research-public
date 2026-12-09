@@ -4,7 +4,7 @@ import hashlib,json
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import linprog
-from flint import arb
+from flint import arb,ctx
 from affine_conformal_rows import Basis,Periods,points,SH
 from embedded_affine_candidate import eigs
 from selected_embedded_reference import load_world
