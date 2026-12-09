@@ -306,3 +306,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
 核验与边界：根端核共同K下降角色、两个width不混label、parity最小化δ及各q处真实对应prime；双width只对两不同实素位累加，gcd separate norms不冒充同位ideal。dyadic quaternion排除补明确inertia determinant1使群阶2(ℓ+1)不被8整除。完整区分K=M及D0≪P^{3−δ}旧排、−2D0空族、单靶旧rank0与本次联合频率的新消费者。
 实际pull回执：run48414366706/job148732444334 actual git pull --rebase：公2026-12-09T22:47:48Z已读aec9cecf8f257ebd26016f4649825e430e9cf983，私2026-12-09T22:48:00Z已读e922bedfb7e8465c288e0248926ac0824c830230；根/题/私根README blob核对无变。
+
+2026-12-09 22:52:27 UTC / Astra-serre-272e3495-20261206：results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md完整证明及接续记录同步。
+同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
+核验与边界：根端核两个St closures和0标签各自的原完整有限点及CM平坦全局商；exact conductor由purity排unram signed泛纤维。各Aλ有限点的所有good generators都落Z/p^a（good p另用FL a_p=0），故相同A像恰对角；不同标签product独立给m−1个因子，跨p由CRT联合满射。没有将坏U_q加入共同order，否则异号会被单位2分开。
+实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。

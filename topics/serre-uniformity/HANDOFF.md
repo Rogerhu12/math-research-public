@@ -29,3 +29,15 @@ two-width已推7b9294c39ec3e5d44114e9cda077fc2c859da259并回读。本次多S母
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 多S母稿2d96ad849aeb85d2bcb353e6ac001350d84f78bb已回读，本次parities继续同位G12必要条件。尚未证明Jp=1一般p，也未排孤立大p。队列：pole-type母阶a223bb58...、canonical节点939cca...均根端已读；mirror Cl/3稿27b47fee...、cubic resolvent Cl/2稿725ead6c...根端刚读完；无类数假设ray稿9fbf28f4...与唯一127稿ab28a715...已缓存待读。height转原局部τ交比首项，目前ν≥2及部分ν1型可能全零，未把可能性写已证；global继续全局查重。
+
+## 本次完成：exact_pole_type_elementary_divisors
+
+**R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module**（已证明）：[完整证明](results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md)。同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
+
+根端核两个St closures和0标签各自的原完整有限点及CM平坦全局商；exact conductor由purity排unram signed泛纤维。各Aλ有限点的所有good generators都落Z/p^a（good p另用FL a_p=0），故相同A像恰对角；不同标签product独立给m−1个因子，跨p由CRT联合满射。没有将坏U_q加入共同order，否则异号会被单位2分开。
+
+本次实际同步：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+parity同位稿已推c48522cd51d1aad13938e78caa09e94a82c5f2e6并回读。下一项canonical doubled节点两坐标独立稿939cca...已完整核；mirror Cl/3、cubic Cl/2与positive ray S4稿已根端读完，唯一127稿待核。GAPS的全部原未付命题保持，不以本整阶index依赖界代替绝对常数。当前API可用，native502按退避重试；actual-pull回执持续更新。

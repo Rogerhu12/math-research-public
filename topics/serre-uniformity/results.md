@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module**（已证明）：[完整证明](results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md)。同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
+
 - **R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field.md)。同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
 
 - **R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels**（已证明）：[完整证明](results/R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels.md)。原S全为ℓ5(12)、P=∏ℓ、s=4∏ℓ^{αℓ}≡±1(9)、[sJ^e]₃=1时，同一真实3P tensor marking与各det行下降到A1^(P)。完整两同源下降使其在Q及M均rank0；原极同位tensor Schur平方给Y=den(J)^{1/P}|∏M_B(ℓ)，从而非整N/P<Σ(ℓ−1)/36。此约束同曲线全部已达层，不需Galois独立性。实际Kℓ由R1927必相同；共同K=M已R2040旧绝对有界，singleton退回旧类，孤立任大首层与整J未排。
