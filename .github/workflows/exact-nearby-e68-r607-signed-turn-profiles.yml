@@ -1,0 +1,84 @@
+name: Read the signed R607 angular functions on both actual turning circles
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-signed-turn-profiles.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 33
+    env:
+      NOTES: topics/visible-flex-exact-nearby/notes
+      SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-signed-turning-density.mjs
+      - name: Pull the actual main revision and compare the rule inputs
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:$SCI/r617_signed_turn_profiles.py)" = 07c356e93fb12ed4838a62ecb90777d9c314bc3a
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          name: material-density-inputs-48202072911
+          path: ${{ runner.temp }}/profiles/0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          name: signed-material-density-0-48202072911
+          path: ${{ runner.temp }}/profiles/1
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          name: signed-material-density-15-48202072911
+          path: ${{ runner.temp }}/profiles/2
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          name: complete-material-density-reading-48202072911
+          path: ${{ runner.temp }}/profiles/3
+      - name: Export the directed moving-root input and measure the two signed profiles
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import {point} from './$NOTES/2026-12-09-e68bc6c3-R617-signed-turning-density.mjs'; fs.writeFileSync(process.argv[1],JSON.stringify(point));" "$RUNNER_TEMP/profiles/turn-metric.json"
+          python "$SCI/r617_signed_turn_profiles.py" "$RUNNER_TEMP/profiles" "$NOTES" "$RUNNER_TEMP/output"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-r607-true-turn-profiles-${{ github.run_id }}
+          path: ${{ runner.temp }}/output/
+          retention-days: 7
+          if-no-files-found: error
