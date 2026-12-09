@@ -48,8 +48,9 @@ class Model:
         with np.load(shared.one(physical.OUT+".npz")) as a:
             h=physical.surface.metric_correction(h,z,a["shared_metric_coefficients"].reshape(9,6,3),True)
         g=payload("first-density")
-        F=np.stack(shared.s.tensor.fit.spline_all(z,15,9)[:6],axis=1)
-        h=base.change_metric(h,F,g["log_density_coefficients"])
+        basis=shared.s.tensor.fit.spline_all(z,15,9)[:6]
+        log_six=np.column_stack([matrix@g["log_density_coefficients"] for matrix in basis])
+        h=base.change_metric(h,log_six[:,:,None],np.ones(1))
         for centers,c in self.dens:h=base.change_metric(h,f_basis(z,centers),c)
         for centers,c in self.full:h=h+latest.delta_metric(latest.make_full(h,f_basis(z,centers)),c)
         return h

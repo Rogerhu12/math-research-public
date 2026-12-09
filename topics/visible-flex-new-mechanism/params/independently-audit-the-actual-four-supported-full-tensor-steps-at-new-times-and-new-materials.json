@@ -12,5 +12,7 @@
   "working_radius": [
     9531,
     10000
-  ]
+  ],
+  "audit_revision": "evaluate the six sparse spline rows by their actual matrix-vector products",
+  "previous_failure_before_first_phase": 48251148208
 }
