@@ -1,0 +1,17 @@
+{
+  "source_commit": "3e841771444b08ecc79856dc28de26b389aad6fb",
+  "actual_parent_run": 48285914252,
+  "actual_parent_job": 148240407807,
+  "actual_parent_artifact": 16273522963,
+  "archive_sha256": "d383caea0d4da9eae24f84e4e9148987472b39e9d8c330c94a6ea97c7b17f2fa",
+  "fixed_new_boundary_member": "actual-new-arclength-smooth-negative-collar-2048.npz",
+  "member_sha256": "6af6ab61cd25d620019ce1f20cfea6c08b84d92ae8d7b1c26038b16ded26e28a",
+  "scope": "Evaluate new full cap shapes from the entire boundary two-jet. A physical circular turning strip with adjustable angular curvature joins a freely parameterized Hermite roof and an exact regular planar pole. Price all three actual Gram components, a free positive radial comparison, local curvature and both signed rolling systems on the entire mirrored sample. The original negative collar is restored from its artifact.",
+  "positive_turn_radii": [
+    1.03,
+    1.12,
+    1.23
+  ],
+  "r": 1.01,
+  "diameter_budget": 10.1
+}
