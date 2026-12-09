@@ -1,0 +1,8 @@
+{
+  "source_commit": "98124310cd9a155c33c4a96b58ef4cbc65ff9dc9",
+  "retained_current_manifest": "results/runs/48183125499/extension-1-H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199701485,
+  "registry_sha256": "db153252e0a0b0eb24a61b7280c9cc49a57c5ddbdbe62296dcc2ef076a9afd26"
+}
