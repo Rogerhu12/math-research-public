@@ -21,7 +21,7 @@
 
 ## C exact jet extension
 
-Γ20的全负肩末圈及平极已由一个真实C²帽的位置连接。48298172390从完整三维轴延展再收12个物理步，636×512全角细查的两号焦.972365/.989937、滚动球.974096/.974129、点径10.044773；这是有限检查。48300291857正全材钟的独立log .201439。48300858666为同一软帽选择新真径规，完整外环324有理Bernstein不等式、平极内K=0，故全帽|K|<.949999945；独立40320物点真实log .228475，尚不满足共同g。48303493178固定此g与材料图，继续全XYZ有限双谱锥和真实接触检查。另从真12物步构造双五次兼容位置与精确Fourier/平面边缘以认证连续焦和空间位置。旧T²保种。 [完整实体、曲率及真实谱](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。
+Γ20全肩接平极的第34实际物理帽已接受同步XYZ、径速及纬圈半径变化。独立455×512的两端log谱为.159201/.158253，取样点径10.033675，比较靶全域$|K|<.882061$。两实轴长6.24337/5.69673之差需继续改形。另一冻结双五次帽全软焦、嵌入、双内部首触和反射两帽分离均已严证，尚余12554个细边界地址。完整肩帽普通及异号管、同一固定径规及冻结精化仍待证明。[实际世界与共同靶](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。[连续近足及真实回执](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
