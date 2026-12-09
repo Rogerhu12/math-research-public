@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1479（真实一阶角矩非零与无界五进对数频率）**。固定π1296=π−48的完整12维旧三型e0/e′0，真tame ±1分支保ω、δ号和普通parent；手工E1尾界证E1296解析rank1，P0非挠，η(3z)^8高因子中心正。CST双原始Gauss与同Katz分支接BDP，得M1(e0)=−M−1(e′0)≠0，仅保origin非零单位不宣称代数比例。qs=1+sj的真实J′(0)=−M1，norm5固定q的深偶幂给非零除幂极限；若5环频率有限则smooth contragredient与a5=0迫even值零或定模，矛盾，故真实5导子无界。此M1在非平tame分支，仍须原225标记的真正桥接。[完整证明](results/R1479-a-nonzero-physical-first-moment-and-unbounded-quinary-logarithmic-frequencies.md)。
+
 - **R1478（无需取幂的原Hamilton分子与两种真Hecke递推）**。实际值格在Z上张量精确保留帽根单位，D_m=H_m/H_(m−2)无torsion损失。真球递推末系数p，杀完整残余用末系数1的Q，其unit-root响应(1−p)/α²仍非零。所有偶惯深V_n本身≡1模p，左μ6轨给每个原G_n精确primitive A/Ā，故直接c=gcd虚部系数、trace content3c²，不再取六次或随n增大的幂。rad(n)^8及原odd mask给全n与pure塔等价的两原导数零测试和同参absolute Frobenius式，原几何次数O(n^(1+ε))；还须横向content/非零输入。[完整证明](results/R1478-the-unpowered-hamilton-numerator-and-the-two-hecke-recurrences.md)。
 
 - **R1477（混合Hamilton壳的两个真端点与同一个环类）**。全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。[完整证明](results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md)。

@@ -235,3 +235,7 @@
 2026-12-09 03:45:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1478。实际值格在Z上张量精确保留帽根单位，D_m=H_m/H_(m−2)无torsion损失。真球递推末系数p，杀完整残余用末系数1的Q，其unit-root响应(1−p)/α²仍非零。所有偶惯深V_n本身≡1模p，左μ6轨给每个原G_n精确primitive A/Ā，故直接c=gcd虚部系数、trace content3c²，不再取六次或随n增大的幂。rad(n)^8及原odd mask给全n与pure塔等价的两原导数零测试和同参absolute Frobenius式，原几何次数O(n^(1+ε))；还须横向content/非零输入。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 03:45:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 03:53:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1479。固定π1296=π−48的完整12维旧三型e0/e′0，真tame ±1分支保ω、δ号和普通parent；手工E1尾界证E1296解析rank1，P0非挠，η(3z)^8高因子中心正。CST双原始Gauss与同Katz分支接BDP，得M1(e0)=−M−1(e′0)≠0，仅保origin非零单位不宣称代数比例。qs=1+sj的真实J′(0)=−M1，norm5固定q的深偶幂给非零除幂极限；若5环频率有限则smooth contragredient与a5=0迫even值零或定模，矛盾，故真实5导子无界。此M1在非平tame分支，仍须原225标记的真正桥接。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 03:53:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
