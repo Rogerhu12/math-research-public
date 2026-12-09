@@ -15,3 +15,9 @@
 同一无界研究p批次，对固定F及任意预定有限多个惯素t，各固定t塔有无穷偶层的真实未扭q首导非零；亦有无穷新基本CM判别式在Hilbert基活。q处非平M角已去，底迹仍是显式Hecke标量乘原底类，未有与p无关的层数上界或全理想类迹非零。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
 
 实际同步：2026-12-09 22:26:24 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7baf1628873d578a5a8331d32e5cfeddf97d5c65**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1562：The global old component and fixed flagged readings of the original theta kernel
+
+原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
+实际同步：2026-12-09 22:26:26 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9a6ea74bbf0e188f3209fac513d6a21b8dc3cf33**；相对前次已读提交，根 README 与本课题 README diff 均为空。

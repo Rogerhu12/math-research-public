@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1562（The global old component and fixed flagged readings of the original theta kernel）**。原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
 - **R1561（The analytic tail and integral frame of the original Euler kernels）**。原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 - **R1560（Bounded-degree native Heegner traces and saturated cyclic orbits at unbounded primes）**。固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
