@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_adjacent_ordinary_contacts
+
+**R2119-the-index-prime-in-the-reference-field-and-all-split-neighbouring-contacts**（已证明）：[完整证明](results/R2119-the-index-prime-in-the-reference-field-and-all-split-neighbouring-contacts.md)。对四固定原B_r=Z^p>1，不固定r/p：若r≡5 mod6且r在参考k=Q√−d分裂，则真r处六标接触迫r≫_d p√logr。它不同于旧r在Eisenstein域分裂的r≫p logp；故所有充分大的固定比例r≤Dp只剩r同时惰于这两个域。更强，全部相邻B_{r−ε}的k-split真q逐个受s_q logq≪1+(r/p)²约束，例外精确p|a_q(A)b_q；q≡5 mod6时由六个k实际标记去掉a_q例外，只余p|b_q。相应4q<p²或4q<dp²窗口全付。一般q的未分歧二扭已通过π_q²的真正局地比较处理，不拿未知pole作辅助素；双惰r与scalar-square相邻支仍开。
+
+根全文核Q到kerφ的唯一六挠lift及s_q形式深度、一般参考纤维仅差未分歧二扭、π_q²的centralizer和规范化local cost。q≡5 mod6时六个k原标记保证π_q本身，无错用相反扭；ordinary a_q≠0且4q=a_q²+d b_q²给两个精确数值窗口。q=r时M(F_r)大小r+1，所以r确为相邻分母真素，不假设任何额外辅助素或ord_pG。双惰分支明确保留。
+
+本次实际同步：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
