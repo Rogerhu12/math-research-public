@@ -89,10 +89,10 @@ def main():
         trials.append(dict(gain=gain,work=v,peak_H_times=hs[2:],quality=quality))
         fields[f'work_{len(trials)-1}']=pr;fields[f'H_{len(trials)-1}']=h
         order.append((quality,len(trials)-1))
-    selected=None;endpoint=proof
+    selected=None;qualified=None;qualified_proof=None;endpoint=proof
     for _,j in sorted(order):
         s=trials[j];weak=s['work']
-        if weak[0]>baseline[0]+.003 or weak[1]>1.003 or weak[2]>=hb[0] or weak[3]>=hb[1]:continue
+        if weak[0]>baseline[0]+.025 or weak[1]>1.003 or weak[2]>=hb[0] or weak[3]>=hb[1]:continue
         coeff=get_coeff(ts,tn,delta,s['gain']);Y=apply_movie(K,coeff)
         full,_=price(Y,ts,tests,g,())
         hp=period_record(fields[f'H_{j}'],ht,ts)
@@ -100,12 +100,15 @@ def main():
         D=float(arb(actual['initial_physical_diameter']).upper());v=val(full,hp,D/g['D'])
         signs=[float(arb(z['lower']).lower()) for z in actual['signed']]
         s.update(held=v,signs=signs,D=D,image=actual['image_motion'])
-        if v[0]<baseline[0]-1.e-6 and v[1]<1 and v[2]<baseline[2]-1.e-6 and v[3]<baseline[3]-1.e-6 and min(signs)>.3 and arb(actual['image_motion'])>0:
+        geometric=bool(v[1]<1 and v[2]<baseline[2]-1.e-6 and v[3]<baseline[3]-1.e-6 and min(signs)>.3 and arb(actual['image_motion'])>0)
+        if geometric and (qualified is None or v[0]+v[2]<trials[qualified]['held'][0]+trials[qualified]['held'][2]):
+            qualified=j;qualified_proof=actual;fields['qualified_coefficients']=coeff;fields['qualified_held_prices']=full
+        if geometric and v[0]<baseline[0]-1.e-6:
             selected=j;fields['selected_coefficients']=coeff;fields['selected_held_prices']=full;endpoint=actual;break
     print('twenty-three actual spatial world fields and full periods',number,baseline,trials,selected,flush=True)
     np.savez_compressed(o/'complete_quadratic_world_step_and_all_real_harmonic_matrices.npz',**fields)
     report(o,'actual_spatially_quadratic_world_with_true_markers_tube_and_complete_period_spectrum.json',
            dict(accepted=selected is not None,selected=selected,parent_steps=number,training=len(tn),held=len(tests),
                period_times=len(ht),world_columns=COUNT*len(tn),baseline=baseline,baseline_peak_times=hb[2:],
-               trials=trials,endpoint_proof=endpoint))
+               trials=trials,endpoint_proof=endpoint,physically_qualified=qualified,qualified_endpoints=qualified_proof))
 if __name__=='__main__':main()
