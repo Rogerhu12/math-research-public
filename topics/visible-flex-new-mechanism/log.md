@@ -115,3 +115,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - [闭T²双积分显式归正](results/R940-area_and_total_mean_curvature_can_be_eliminated_exactly_on_the_affine_parallel_torus_before_its_two_periods_are_returned.md)48304652759，280个实际物步，完整靶峰.988591，初末散度及真端签见证已另计；此物不转用六步厚度证。
 
 - 2026-12-09 B：[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)真32步及独立全材价已登记。程序与原工件索引见正文；仅在真实末物上联动端姿、当前处D/r。
+
+- [六剪全厚母48305656428](results/R940-seventy_physical_steps_and_a_positive_common_tensor_on_the_thick_six_shear_torus_have_a_larger_independent_spectral_peak.md)工作全谱.42990、独立.511184；[特殊共形近周期母48306808001](results/R940-a_special_conformal_world_change_exactly_preserves_the_periods_and_reduces_both_signed_contact_extrema_on_the_returned_torus.md)349时焦1.003335/全有序有限球.999645、g.632231。原物及新物独立回执按实保存。

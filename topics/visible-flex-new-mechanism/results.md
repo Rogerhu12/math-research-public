@@ -209,3 +209,5 @@
 - [五个实际仿射量上的A/M显式归正与两周期](results/R940-area_and_total_mean_curvature_can_be_eliminated_exactly_on_the_affine_parallel_torus_before_its_two_periods_are_returned.md)，329时实物的焦/球1.223074/1.207406，原正签见证.292204D，作为独立失败登记。
 
 - [All continuous soft-cap focal boxes close and eleven new physical steps repair the independent inter-grid peaks](./results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). The reconstructed soft disk has global focal and diameter certificates. The separate 26-step physical cap returns a sampled log peak 0.164343.
+
+- [有厚度余的70个世界步与六正材剪](results/R940-seventy_physical_steps_and_a_positive_common_tensor_on_the_thick_six_shear_torus_have_a_larger_independent_spectral_peak.md)、[精确保两周期的特殊共形接触变化](results/R940-a_special_conformal_world_change_exactly_preserves_the_periods_and_reduces_both_signed_contact_extrema_on_the_returned_torus.md)，前者独立上谱继续偏大，后者全有限球过线而中期焦仍超限。
