@@ -1,5 +1,5 @@
 {
-  "entry": "actual_normalized_curvature_compatible_intrinsic_fields.py",
+  "entry": "registered_joint_three_metric_rows_and_harmonic_character.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -733,16 +733,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
       "341f96291bcf7db25e0e9b8034f5bb93521ee19c"
     ],
-    "actual_normalized_curvature_compatible_intrinsic_fields.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_design_a_curvature_compatible_common_harmonic_density_from_saved_registered_torus_spectra_with_bernstein_gauss_constraints.py",
-      "50fbc92bb4101ce44389643959b1ac8a683bf128"
+    "registered_joint_three_metric_rows_and_harmonic_character.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_change_bounded_ambient_world_fields_and_the_complete_positive_common_tensor_after_both_registered_material_coordinates_with_harmonic_character_constraints.py",
+      "cb2c1c73ddf6faa272bf3039d506139595513ad3"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Certify whole curvature and positive Gauss curvature on actual normalized intrinsic density candidates",
+  "subject": "Use the registered complete metric, physical two-foot and Hodge character constraints together",
   "additional_previous": [
     [
       16179384245,
@@ -1052,6 +1052,7 @@
     "actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz",
     "broad_moving_world_fields_and_the_registered_common_positive_density_after_contact_recovery.npz",
     "explicit_whole_torus_similarity_and_common_scale_after_all_measured_raw_metric_and_tube_constraints.npz",
-    "saved_positive_flat_comparison_spectrum_at_every_new_material_site_for_curvature_constrained_density_design.npz"
+    "complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz",
+    "independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz"
   ]
 }
