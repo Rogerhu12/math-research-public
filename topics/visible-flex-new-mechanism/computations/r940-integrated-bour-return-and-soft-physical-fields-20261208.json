@@ -1,5 +1,5 @@
 {
-  "entry": "refine_true_focal_addresses_by_area.py",
+  "entry": "joint_clipped_rows_and_one_smooth_torus_metric.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1005,28 +1005,40 @@
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_area_scale_and_revisit_the_actual_large_step_contact_locations_on_the_selected_free_initial_torus.py",
       "8be90df5ee0282b8ccc4b756ef882120b0040eaf"
     ],
-    "full_coverage_of_selected_free_initial_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_closed_equal_area_torus_of_the_selected_free_initial_world_and_its_two_positive_material_shears.py",
-      "d11cc1318a6800770a055f322ef946373cbb3a76"
+    "finite_covariant_torus_design.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_exchange_finite_covariant_focal_and_tangent_increments_on_the_actual_released_area_normalized_torus.py",
+      "64ac99e40a12bc1315d25af1696a8b9204a403e3"
     ],
-    "refine_true_focal_addresses_by_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restrict_the_actual_area_scale_and_refine_only_the_two_remaining_focal_time_slabs_of_the_registered_equal_area_torus.py",
-      "7a79fa4038f6aeb9b17420999162546c2194adab"
+    "rebuild_world_with_finite_focal_exchange.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_world_between_site_contacts_and_both_gram_ends_by_finite_covariant_torus_steps.py",
+      "1c64cf3ae8256a7828315f87d449717103c37b35"
+    ],
+    "contract_and_integrate_changed_torus_coframes.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_transport_and_contract_the_complete_material_coframes_before_integrating_all_periodic_world_positions_of_the_released_torus.py",
+      "b5d5cab2ec33caeb38e1bbe079e1f46036c98e15"
+    ],
+    "joint_clipped_rows_and_one_smooth_torus_metric.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_one_full_positive_log_cholesky_target_on_each_released_movie_and_integrate_its_clipped_periodic_material_rows.py",
+      "54fb427882e31a25c0a05b6ae23c3dc6a87e454a"
     ]
   },
   "previous": [
-    16308522609,
-    "ad597f28495ab2358afddadbbc1249675ecd1dea71d7cf56f52fb47d4e73d120"
+    16309395137,
+    "f49d921a9308cbc0eb78b13e239be7486f8c45dd3c6b8b9d35aca96752c4e86e"
   ],
-  "subject": "Reopen only the 12739 retained material boxes and sharpen the actual area scale on every blend interval",
+  "subject": "Compute separate globally positive targets on the certified free world and its accepted transported descendant and integrate Loewner-clipped physical rows",
   "additional_previous": [
     [
-      16305997831,
-      "7bee51c8f36502c1ad8435562a0ae94884c6b251da1048e017420504aa6f3537"
+      16308607358,
+      "40fbef411673ca59a41938b22e6756caf7879d769b0365fb459ab73982561f79"
     ],
     [
       16306165127,
       "7e25585954128b40e454a0555e8ea5869470e1d6af60460296e9313b69db493b"
+    ],
+    [
+      16305171570,
+      "e520e23f6ef45a4f4af1e7d536a32f812a8fa5e3a4be2af2fb13d2c10d84f611"
     ],
     [
       16303476900,
@@ -1043,10 +1055,11 @@
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
+    ],
+    [
+      16288781876,
+      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
-  "restore_members": [
-    "remaining-full-step-focal.txt",
-    "continuous-new-full-step-slab-counts.txt"
-  ]
+  "restore_members": []
 }
