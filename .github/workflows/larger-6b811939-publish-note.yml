@@ -1,4 +1,4 @@
-name: Larger 6b811939 native recovery and publication
+name: Larger 6b811939 publish small text
 on:
   workflow_dispatch:
   push:
@@ -15,22 +15,214 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: afe0a227f5f5463a090b9ddf5aa4ac07cae88cb9
-      LARGER_DRIVER_BLOB: 6b9814e3c23915180dce90c711100b5a928f72b6
+      LARGER_EDIT_BLOB: 418212a3e5df1f16e5014e98cfcc558daee481f4
     steps:
-      - name: Recover literal sources, verify complete metadata, and publish
+      - name: Pull rules and publish the complete small text batch
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p /tmp/root-larger-6b811939
+          export LARGER_WORK="$RUNNER_TEMP/larger-note-publication"
+          mkdir -p "$LARGER_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_EDIT_BLOB" > "$LARGER_WORK/input.json"
+          git clone --quiet --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_WORK/repo"
+          cd "$LARGER_WORK/repo"
+          until git pull --rebase origin main; do sleep 10; done
+          export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
+          export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
+          if test -n "$(git log --all --fixed-strings --grep="Larger batch $LARGER_EDIT_BLOB" --format=%H -1)"; then
+            printf 'BATCH_ALREADY_PUBLISHED\n'
+            exit 0
+          fi
           python3 - <<'PY'
-          import os,json,base64,pathlib,hashlib,urllib.request
-          sha=os.environ['LARGER_DRIVER_BLOB']
-          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+sha,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
-          with urllib.request.urlopen(req,timeout=60) as response: obj=json.load(response)
-          data=base64.b64decode(obj['content'])
-          assert len(data)<100000 and hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
-          pathlib.Path('/tmp/root-larger-6b811939/driver.py').write_bytes(data)
+          import base64,hashlib,json,os,pathlib,subprocess,urllib.request
+          def git(*args):
+              return subprocess.check_output(["git",*args])
+          raw=pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes()
+          obj=json.loads(raw)
+          if obj.get("encoding")=="base64" and "content" in obj:
+              raw=base64.b64decode(obj["content"])
+              obj=json.loads(raw)
+          assert len(raw)<100000
+          assert obj["format"]=="larger-small-text-publication-v1"
+          print(git("diff",obj["baseline"],"origin/main","--",*obj["rules"]).decode(),end="")
+          for path,sha in obj["rules"].items():
+              assert int(git("cat-file","-s","origin/main:"+path))<=100000
+              assert git("rev-parse","origin/main:"+path).decode().strip()==sha,("RULE_CHANGED",path)
+          def total():
+              sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urllib.request.urlopen(req,timeout=60) as response: data=json.load(response)
+              assert not data.get("truncated")
+              blobs=[e for e in data["tree"] if e["type"]=="blob"]
+              assert all("size" in e for e in blobs)
+              return sum(e["size"] for e in blobs)
+          replacements={"@@READ_DATE@@":os.environ["LARGER_PULL_UTC"].split("T")[0],"@@READ_HEAD@@":os.environ["LARGER_PULL_HEAD"],"@@READ_UTC@@":os.environ["LARGER_PULL_UTC"].split("T")[1].removesuffix("Z"),"@@RUN_ID@@":os.environ["GITHUB_RUN_ID"]}
+          def expand(t):
+              for a,b in replacements.items(): t=t.replace(a,b)
+              return t
+          def file_content(e,preceding):
+              if "content_blob" not in e:return e["content"]
+              assert "content" not in e and 0<e["content_bytes"]<100000
+              if e.get("sha")==e["content_blob"]:
+                  body=preceding
+              else:
+                  req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+e["content_blob"],headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github.raw+json"})
+                  with urllib.request.urlopen(req,timeout=60) as response: body=response.read()
+                  try:
+                      wrapper=json.loads(body)
+                  except (ValueError,UnicodeDecodeError):wrapper={}
+                  if isinstance(wrapper,dict) and wrapper.get("encoding")=="base64" and "sha" in wrapper and "content" in wrapper:body=base64.b64decode(wrapper["content"])
+              assert len(body)==e["content_bytes"] and len(body)<100000
+              assert hashlib.sha1(("blob "+str(len(body))+"\0").encode()+body).hexdigest()==e["content_blob"]
+              return body.decode("utf-8")
+          paths=[e["path"] for e in obj["files"]]+[obj["append"]["path"]]
+          assert len(paths)==len(set(paths))
+          subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
+          changes=[]
+          before=total()
+          for e in obj["files"]:
+              p=e["path"]
+              assert p.startswith("topics/visible-flex-larger-amplitude/") and ".." not in p.split("/")
+              if e["sha"] is None:
+                  assert subprocess.run(["git","cat-file","-e","origin/main:"+p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0
+                  old=b""
+              else:
+                  assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("FILE_CHANGED",p)
+                  old=git("show","origin/main:"+p)
+                  assert len(old)<=100000
+              new=expand(file_content(e,old)).encode()
+              assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
+              changes.append((p,old,new))
+          a=obj["append"]
+          old=git("show","origin/main:"+a["path"])
+          addition=expand(a["content"])
+          assert len([x for x in addition.splitlines() if x])<=5
+          new=old+addition.encode()
+          assert len(old)<100000 and len(new)<100000
+          changes.append((a["path"],old,new))
+          after=before+sum(len(n)-len(o) for p,o,n in changes)
+          print("TOPIC_BEFORE",before,"TOPIC_AFTER",after)
+          assert after<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(after)+"\n")
+          for p,o,n in changes:
+              path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
+              print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+          reader_seen=set()
+          changed_paths={e["path"] for e in obj["files"]}
+          def materialize_reader(name):
+              import re,posixpath
+              assert name.startswith("topics/visible-flex-larger-amplitude/scripts/") and ".." not in name.split("/")
+              if name in reader_seen:return
+              reader_seen.add(name)
+              if name in changed_paths: body=pathlib.Path(name).read_bytes()
+              else:
+                  assert int(git("cat-file","-s","origin/main:"+name))<100000
+                  body=git("show","origin/main:"+name)
+                  pathlib.Path(name).parent.mkdir(parents=True,exist_ok=True)
+                  pathlib.Path(name).write_bytes(body)
+              assert len(body)<100000
+              for match in re.finditer(rb"from ['\"](\./[^'\"]+)['\"]",body):
+                  materialize_reader(posixpath.normpath(posixpath.join(posixpath.dirname(name),match[1].decode())))
+          if "restoration_base" in obj:
+              scope=obj["restoration_base"]
+              assert scope=="topics/visible-flex-larger-amplitude/"
+              def restored_path(p):
+                  assert not p.startswith("/") and ".." not in p.split("/")
+                  if p.startswith("topics/"):
+                      assert p.startswith(scope)
+                      return p
+                  return scope+p
+              obj["restore_inline"]=[restored_path(p) for p in obj.get("restore_inline",[])]
+              for e in obj.get("restore_ended",[]):
+                  e["path"]=restored_path(e["path"])
+                  for stage in e["stages"]:stage["reader"]=restored_path(stage["reader"])
+          for p in obj.get("restore_inline",[]):
+              preceding=next(o for name,o,n in changes if name==p)
+              reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
+              materialize_reader(reader)
+              expected=preceding
+              previous=json.loads(preceding)
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records") or previous.get("inline_whole_file_identity_projections"):
+                  prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
+                  prior.write_bytes(preceding)
+                  expected=subprocess.check_output(["node",reader,str(prior)])
+              restored=subprocess.check_output(["node",reader,p])
+              assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
+              print("RC",p.removeprefix("topics/visible-flex-larger-amplitude/"),len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
+          for index,e in enumerate(obj.get("restore_ended",[])):
+              current=e["path"]
+              for stage,s in enumerate(e["stages"]):
+                  materialize_reader(s["reader"])
+                  restored=subprocess.check_output(["node",s["reader"],current])
+                  assert len(restored)==s["bytes"] and hashlib.sha256(restored).hexdigest()==s["sha256"]
+                  assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==s["git_blob_sha"]
+                  print("RO",e["path"].removeprefix("topics/visible-flex-larger-amplitude/"),stage,len(restored),hashlib.sha256(restored).hexdigest())
+                  current=str(pathlib.Path(os.environ["LARGER_WORK"],"old-"+str(index)+"-"+str(stage)+".json"))
+                  pathlib.Path(current).write_bytes(restored)
+          for index,assembly in enumerate(obj.get("source_assemblies",[])):
+              script=assembly["script"]
+              assert script in changed_paths and script.startswith("topics/visible-flex-larger-amplitude/scripts/") and script.endswith("/restore_original_modules.py")
+              output=pathlib.Path(os.environ["LARGER_WORK"],"source-closure-"+str(index))
+              command=["python3",script,str(output)]
+              if assembly.get("include_calibration"):command.append("--include-calibration")
+              subprocess.run(command,check=True)
+          pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
+          subprocess.run(["git","add","--",*paths],check=True)
           PY
-          python3 /tmp/root-larger-6b811939/driver.py
+          git -c user.name='Astra larger research' -c user.email='research@users.noreply.github.com' commit --file="$LARGER_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,re,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(["git",*a])
+          d=json.loads(pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes())
+          if d.get("encoding")=="base64":d=json.loads(base64.b64decode(d["content"]))
+          print(git("diff",d["baseline"],"origin/main","--",*d["rules"]).decode(),end="")
+          head=git("rev-parse","origin/main").decode().strip()
+          now=datetime.datetime.now(datetime.timezone.utc)
+          print("REBASE_READ_HEAD",head,"REBASE_READ_UTC",now.isoformat())
+          for p,s in d["rules"].items():assert git("rev-parse","origin/main:"+p).decode().strip()==s
+          hp=pathlib.Path("topics/visible-flex-larger-amplitude/HANDOFF.md")
+          text=hp.read_text()
+          matches=[v for v in text.splitlines() if v.startswith("Actual sparse clone/pull--rebase ")]
+          assert len(matches)==1
+          text=text.replace(matches[0],"Actual sparse clone/pull--rebase "+now.strftime("%Y-%m-%d")+" read"+head+" at"+now.strftime("%H:%M:%S")+",native"+os.environ["GITHUB_RUN_ID"]+". Three README diffs checked against"+d["baseline"]+". Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.",1)
+          tag="Native run"+os.environ["GITHUB_RUN_ID"]+" README reads: "
+          prior=next((line for line in text.splitlines() if line.startswith(tag)),None)
+          trail=prior or tag+os.environ["LARGER_PULL_UTC"]+"@"+os.environ["LARGER_PULL_HEAD"]
+          if "@"+head not in trail:trail+="; "+now.strftime("%Y-%m-%dT%H:%M:%SZ")+"@"+head
+          if prior:text=text.replace(prior,trail)
+          else:text+="\n"+trail+"\n"
+          assert len(text.encode("utf-8"))<10000
+          hp.write_text(text)
+          subprocess.run(["git","add","--",str(hp)],check=True)
+          subprocess.run(["git","commit","--amend","--no-edit"],check=True)
+          sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+          with urllib.request.urlopen(req,timeout=60) as response: tree=json.load(response)
+          assert not tree.get("truncated")
+          blobs=[e for e in tree["tree"] if e["type"]=="blob"]
+          assert all("size" in e for e in blobs)
+          n=sum(e["size"] for e in blobs)
+          for name in git("diff","--name-only","origin/main","HEAD","--","topics/visible-flex-larger-amplitude").decode().splitlines():
+              for ref,sign in [("HEAD",1),("origin/main",-1)]:
+                  if subprocess.run(["git","cat-file","-e",ref+":"+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:n+=sign*int(git("cat-file","-s",ref+":"+name))
+          print("REBASE_TOPIC_BYTES",n);assert n<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(n)+"\n")
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          printf 'TOPIC_BYTES '
+          cat "$LARGER_WORK/topic-total.txt"
+          git diff-tree --no-commit-id --name-status -r HEAD
