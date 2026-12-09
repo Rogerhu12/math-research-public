@@ -36,7 +36,7 @@ def weights(block):
     s=np.clip(distance/3,0,1)
     return s*s*(3-2*s)
 
-def joint_direction(P,t,f,c,ix,chart,q,H,Astar,BA,r,grid,HB,goal,qg,fun,locked,mask):
+def joint_direction(P,t,f,c,ix,chart,q,H,Astar,BA,r,grid,HB,goal,qg,fun,locked,mask,cuts_type=Cuts):
     y,J=mapped(q,t,f,c,ix,chart);B=Basis(y,*SH,1)
     area,da=area_and_gradient(P,BA,True);scale=np.sqrt(Astar/area)
     T=scale*(J@B.jets(P)[:,1:3]);Y=np.linalg.solve(np.linalg.cholesky(H),T)
@@ -60,7 +60,7 @@ def joint_direction(P,t,f,c,ix,chart,q,H,Astar,BA,r,grid,HB,goal,qg,fun,locked,m
     raw+=mu@Z
     amp=np.max(np.linalg.norm(raw.reshape(-1,3),axis=1))
     raw*=min(1.,.13/max(amp,1.e-15))
-    cuts=Cuts(proj,raw)
+    cuts=cuts_type(proj,raw)
     V=Basis(qg,*SH,2);W=scale*V.jets(P)
     G=W[:,1:3]@W[:,1:3].swapaxes(1,2)
     st=Stage(W,None,qg,qg,G,np.zeros((*TARGET,3)),r,fun)
@@ -114,7 +114,7 @@ def receiver(read):
     cap_cache[key]=rec['actual_diameter_certificates'][key]
     print('actual physical seed for compactly supported harmonic and full Gram update',label,k,price['metric'],flush=True)
     return f,root,K,frame,k,label
-def main():
+def main(*, direction=joint_direction, steps=(0,8,24,56,112,192,256), prefix=""):
     ctx.prec=178;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);read=lambda name:np.load(p/name)
     f,K0,K,frame,trial,seed_label=receiver(read)
     h=read('free_initial_and_terminal_world_spline_update_on_the_actual_positive_material_map.npz')
@@ -152,7 +152,7 @@ def main():
     for j,t in enumerate(times):
         block=np.any(danger[max(0,j-1):min(len(times),j+2)],axis=0)
         mask=weights(block)
-        dx,diag=joint_direction(mix(ts,t,K)/DEN,t,f,c,ix,u,q,H,Astar,BA,r,grid,HB,goal,qg,fun,
+        dx,diag=direction(mix(ts,t,K)/DEN,t,f,c,ix,u,q,H,Astar,BA,r,grid,HB,goal,qg,fun,
                      anchors if t==0 or t==1 else [],mask)
         dirs.append(dx);diagnostics.append([float(np.mean(mask==0)),*diag])
         if j%12==0:print('actual inactive-control fraction and harmonic response',j,len(times),diagnostics[-1][:7],flush=True)
@@ -193,7 +193,7 @@ def main():
         item['class_pair_log_span']=float(abs(hf[j1,-1]-hf[j0,-1]))
         rec.append(item);curves.append(hf);gains.append(gain.copy())
         print('actual current world response to its full marked (11,12) energy and fixed metric',item,flush=True)
-    amplitudes=(0,8,24,56,112,192,256)
+    amplitudes=steps
     for hstep in amplitudes:evaluate(hstep,np.full(len(ts),hstep,dtype=np.int64))
     base=rec[0]
     # Local schedules retain both endpoint gains. A fresh all-time price checks each new interpolated physical world.
@@ -226,11 +226,11 @@ def main():
             sel=min(repair,key=lambda i:max(rec[i]['geometry']));kind='geometry-first'
     step=rec[sel]['step'];inc=(gains[sel][:,None,None,None]*increment+128)//256
     pos=positive_area_every_time(dict(controls=K+inc,denominator=DEN))
-    np.savez_compressed(o/'entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz',
+    np.savez_compressed(o/(prefix+'entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz'),
                         increment=inc,unit_control_update=increment,work=times,held=test,tested_steps=[z['step'] for z in rec],prices=allp,
                         diagnoses=diagnostics,selected=sel,gains=gains,harmonic_times=part,
                         class_histories=curves,objective_peak_coordinates=np.asarray(physical_witnesses)[sel],protected_focal_sites=np.asarray(all_peaks).reshape(-1,2),clock_layers=u['layers'],clock_nodes=u['nodes'],weights=wts,denominator=int(u['denominator']))
-    report(o,'actual_masked_full_coframe_and_two_period_response_with_spatially_fixed_tight_spline_patches.json',
+    report(o,prefix+'actual_masked_full_coframe_and_two_period_response_with_spatially_fixed_tight_spline_patches.json',
            dict(physical_seed=seed_label,world_variables=3*N,material_torus_shape=SH,time_controls=len(times),target_time=tau,
                 actual_diameter_certificates=cap_cache,class_vector=[11,12],clock="actual returned positive layers",two_endpoint_baseline=sg,parent_strict_obstruction=geo.get('strict_obstruction'),selection=kind,positive_area=str(pos),trials=rec,selected=sel))
 if __name__=='__main__':main()
