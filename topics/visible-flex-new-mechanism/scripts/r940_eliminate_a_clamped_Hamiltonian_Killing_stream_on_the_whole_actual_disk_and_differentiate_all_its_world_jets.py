@@ -52,7 +52,7 @@ def potential(jets,r,th,w,S,rim,knots,modes):
     load2=-2*mu[:,None,None]*pp[:,:,None]*g[:,None,:]
     E=float(mu@e);res=q+D@c
     out=dict(energy=E,normalized=E/(S*rim)**2,area=float(mu.sum()),max_pointwise=float(e.max()),
-             basis=len(c),rank=int(rank),smallest_scaled_singular=float(singular[-1]),unregularized_normal_residual=float(np.linalg.norm(A.T@res)),positive_minimum_area=float(J.min()))
+             basis=len(c),rank=int(rank),smallest_scaled_singular=float(singular[-1]),unregularized_normal_residual=float(np.linalg.norm(D.T@res)),positive_minimum_area=float(J.min()))
     return out,c,load1,load2
 def quadrature(nr,nt):
     from numpy.polynomial.legendre import leggauss

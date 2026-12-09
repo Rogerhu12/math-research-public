@@ -10,5 +10,10 @@
     "accepted": 2,
     "attempted": 9,
     "maximum_searched_focal_ratio": 1.0006384991651038
+  },
+  "recovery": {
+    "run": 48433250677,
+    "completed_physical_steps": 0,
+    "repair": "Take D transpose times the full residual."
   }
 }
