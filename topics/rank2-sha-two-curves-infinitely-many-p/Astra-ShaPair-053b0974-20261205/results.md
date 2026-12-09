@@ -454,3 +454,10 @@
 第141：经真实[1+i]提升给x([α]P)/x(P)^Nα的固定自反Bα平方公式，保提升后的额外dyadic标与两个相反参数。两固定norm5同源的比值H在中心恰1，其完整unit Mellin级数是原级数乘常数项±4i的整单位，故真实理想相同。原M₂又等于这四个固定线性因子的全部原旧点高阶jets的确切p进极限，保所有阶乘、Igusa因子与nonunit余项。没有证明完整极限对无穷p非零。
 
 [完整证明](results/R57-one-hundred-forty-first-supplement-the-fixed-degree-five-reciprocal-functions-for-the-complete-original-unit-mellin-series.md)。
+
+
+## 第142补篇：真实颜色逐点读取的Frobenius次数无界
+
+第142：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
+
+[完整证明](results/R57-one-hundred-forty-second-supplement-unbounded-frobenius-degree-for-the-pointwise-colour-in-the-two-elliptic-lang-groups.md)。
