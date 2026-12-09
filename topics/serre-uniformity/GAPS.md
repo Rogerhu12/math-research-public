@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_all_coefficient_primes_finite_sha-aaa5526c4330.md](notes/2026-12-08-GAPS-before-original_all_coefficient_primes_finite_sha-aaa5526c4330.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_shared_power_residue-0c619016e39b.md](notes/2026-12-08-GAPS-before-mordell_shared_power_residue-0c619016e39b.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime.md)：补全所有实际系数素数的第二条整层：任原Mestre伴随B，包括全部潜超奇异加性型，底F先容Rohrlich例外角色，再各选足够长相对区间，同一个中心值非零、rank0、全Sha有限的A满足(Z/N)²↪Sha(A)[1−τ]。归一化absolute norm格无界：否则产生非零Γ不变Kummer泛函，CG深歧与整数Tate对偶使其落入H¹_Iw的零不变部。coset-sum给真实relative witness并保全p^a；goodSS仍用显式2a−1，加性只给依原数据的有限长度。无统一窗口/Sha上界，原绝对量词未闭合。
+[本次完整消费者](results/R2119-signed-denominator-residues-at-the-coefficient-prime-of-an-original-mordell-power.md)：原四条B_r=Z^p在系数素p的signed denominator D_s受精确power-residue约束；s≡r mod t时(−1)^((r−s)/2)D_s为gcd((r−s)/t,(r²−s²)/12)次幂。p≡5 mod6时F_p恒−1与Silverman平移确定唯一A_p，所有r=cp−1、6|c共用D_{c+1}=θ_p^c，r/p任大。不同c消去θ迫p整除固定整数差，有primitive因子时差非零，固定一c使另一c≳√logp。四个B13/q²的v1证书及d43的6163新歧，验证12次幂测试独立于旧惯性、7/19与61-index条件。
 
 ## 2. 仍须证明的原命题
 

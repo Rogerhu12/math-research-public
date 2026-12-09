@@ -61,3 +61,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 补全所有实际系数素数的第二条整层：任原Mestre伴随B，包括全部潜超奇异加性型，底F先容Rohrlich例外角色，再各选足够长相对区间，同一个中心值非零、rank0、全Sha有限的A满足(Z/N)²↪Sha(A)[1−τ]。归一化absolute norm格无界：否则产生非零Γ不变Kummer泛函，CG深歧与整数Tate对偶使其落入H¹_Iw的零不变部。coset-sum给真实relative witness并保全p^a；goodSS仍用显式2a−1，加性只给依原数据的有限长度。无统一窗口/Sha上界，原绝对量词未闭合。
 核验与边界：根和aux全读72824856；CG1996原文canonical C p150–151、Prop4.3 p153与(4.6)无约化限制，潜SS使C=B[p∞]。核trace格增加、tensor非零、所有有限层无p torsion、整数inflation–restriction、u_j=p u_{j+1}和coset-sum实际witness。Kato全Sha有限沿用39d2591。GitHub403期间完成正文并保留，恢复后先同步规则再推。
 实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+2026-12-09 17:37:07 UTC / Astra-serre-272e3495-20261206：results/R2119-signed-denominator-residues-at-the-coefficient-prime-of-an-original-mordell-power.md完整证明及接续记录同步。
+原四条B_r=Z^p在系数素p的signed denominator D_s受精确power-residue约束；s≡r mod t时(−1)^((r−s)/2)D_s为gcd((r−s)/t,(r²−s²)/12)次幂。p≡5 mod6时F_p恒−1与Silverman平移确定唯一A_p，所有r=cp−1、6|c共用D_{c+1}=θ_p^c，r/p任大。不同c消去θ迫p整除固定整数差，有primitive因子时差非零，固定一c使另一c≳√logp。四个B13/q²的v1证书及d43的6163新歧，验证12次幂测试独立于旧惯性、7/19与61-index条件。
+核验与边界：根全读4f1e59e02f442a7e7aa2c00376f53351581ca440并逐式审符号、C_j指数、F_p常数、负指标、同θ消去；独立BigInt重算4个B13模q²、q素性、Legendre符号全一致。亲读Silverman Definition1/Th8(a)/Cor9/chain rule。d43 Cheb只断条件可共存，不断12p−1同时素数无限。GitHub403期间保留，恢复后推。
+实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
