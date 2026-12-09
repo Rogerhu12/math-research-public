@@ -1,0 +1,10 @@
+{
+  "canonical_run": 48304160070,
+  "source": "d4e3764a78e6760e6c36cad6aa481957694b23ff",
+  "kg": "-301283393/10000000000",
+  "K_definition": "round(1e12*median(K at 4096 dyadic angles))/1e12, output rational pinned before complete field replay",
+  "signed_meridian_width": 0.06,
+  "full_circle_initial_cells": 128,
+  "max_dyadic_angle_count": 8192,
+  "working_bits": 192
+}
