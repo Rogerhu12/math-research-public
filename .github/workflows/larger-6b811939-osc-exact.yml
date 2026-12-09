@@ -1,4 +1,4 @@
-name: Transport three longer signed physical collars and measure full rim frames
+name: Enclose the actual slanted core focal budget on its changed time domain
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,10 +8,6 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
-    strategy:
-      fail-fast: false
-      matrix:
-        length: ['0.04','0.07','0.10']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -55,7 +51,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('a62250c952ebc4316b803f7e66b2f28aa8dd2022',5078)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -64,9 +60,9 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Develop the two new curvature fields and measure the physical rims
+      - name: Enclose both focal inequalities at the actual slanted core
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -76,11 +72,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_long_signed.py '${{ matrix.length }}' | tee runtime/registered-scalars.log
+          python quarter_screw_eighth_focal.py | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-long-${{ matrix.length }}-${{ github.run_id }}
+          name: osc-s4-eighth-focal-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
