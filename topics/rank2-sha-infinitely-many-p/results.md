@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1490（第二CM域的两条分支具有相同原普通投影）**。对R1488物理Y槽的指定双CM行，在线性Petersson积分中用实际二重自扭、旧3完整simple角色及ramified uniformizer构造非零局部三线性泛函，算得旧3符号−与真实6-dilation在旧2的符号−相消。因此两条J普通分支整族投影相等，反向导数在完整原f300普通旧空间投影为零；逐个K1旧基和p普通空间已控制。其103处非零Fourier系数确在该投影核中；结论只及指定行，不宣整个原Hamilton导数非零。[完整证明](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)。
+
 - **R1489（指定混合CM高度不属于任何有限代数对数线性空间）**。在每个良好分裂p>5处，以E225²上的实际立方双扩张、两个代数点和完整idele高度恒等式，证明指定b_p(δP,Q)及2b_p(δP,Q)不在Qbar与任意有限个代数数p-adic对数的Qbar线性张成内。利用p-adic解析子群定理及扩张类e、barωe的整特征独立性，保留非零常数项与全部旧处修正；仅为线性跨度结论，不涉及对数乘积/比值，也不据此宣原Hamilton导数或无穷p非零。[完整证明](results/R1489-the-mixed-cm-height-outside-all-finite-algebraic-logarithm-spans.md)。
 
 - **R1488（原Hamilton旧表中可见的双CM权一因子与四条普通分支）**。保真右period方向Γ=Ω^-1τ，在旧2/3/5紧群内用完整矩阵元和δ全局相位构造实际非零DFT行；双CM因子在物理Y槽，选定(δ,δ²)层给N=n_X+6n_Y。两个旁中央值为28125/50000，连同400使固定CS三元组在密度1/4的regular素集适用；全裂KJ时四CM分支同点，两prime-to-p反向切线与额外Vp切向均精确。原Y的J反向系数首项103非零，逐个旧筛和genus保留，但尚须原ordinary/isotypic投影；不据此宣原J或几何κ非零。三处400导子δ²用两条独立局部证明付清。[完整证明](results/R1488-a-visible-doubly-cm-factor-and-its-four-ordinary-branches.md)。

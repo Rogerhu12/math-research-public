@@ -279,3 +279,7 @@
 2026-12-09 05:42:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1489。在每个良好分裂p>5处，以E225²上的实际立方双扩张、两个代数点和完整idele高度恒等式，证明指定b_p(δP,Q)及2b_p(δP,Q)不在Qbar与任意有限个代数数p-adic对数的Qbar线性张成内。利用p-adic解析子群定理及扩张类e、barωe的整特征独立性，保留非零常数项与全部旧处修正；仅为线性跨度结论，不涉及对数乘积/比值，也不据此宣原Hamilton导数或无穷p非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 05:42:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 05:53:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1490。对R1488物理Y槽的指定双CM行，在线性Petersson积分中用实际二重自扭、旧3完整simple角色及ramified uniformizer构造非零局部三线性泛函，算得旧3符号−与真实6-dilation在旧2的符号−相消。因此两条J普通分支整族投影相等，反向导数在完整原f300普通旧空间投影为零；逐个K1旧基和p普通空间已控制。其103处非零Fourier系数确在该投影核中；结论只及指定行，不宣整个原Hamilton导数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 05:53:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

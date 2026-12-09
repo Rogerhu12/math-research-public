@@ -35,3 +35,9 @@ R1489 源提交 **125f1a39b160ea5fd36b1de70adc07e7f1cc665b**、源 blob `8d0b317
 下一批完整稿正在整审，尚未当作已证登记：所选双 CM 行的两条 $J$-普通分支投影恰相等（保留旧 2 与旧 3 的相反局部符号）；真实有限辅助轴滤子及任意深度整个旧空间的整自对偶控制；惯 $K$ 处原 Hamilton 对数导数的真超收敛构造及原半斜率比较。第三项须逐一核对 Bol 同权下降、全部旧 Euler 因子、有限谱投影以及相对路径，不能把非零 Fourier 系数当作原投影非零。
 
 新文献已检查原文：[Calonge Fabregat, arXiv:2611.09192](https://arxiv.org/pdf/2611.09192)，Theorems A/B 假设相应 Sha 主部有限；Theorem C 的 Hypotheses 5.1(H5) 明确假设二阶系数 $c_2(p)\ne0$，Lemma 5.2 再由它推出有限性。因此该文不是本题所缺的无穷研究素数非零输入，不重复把其条件性恒等式当作完成。根继续检验超收敛导数在固定模曲线上的 proper cohomology 与原曲线 division-norm 相对积分间的具体对应；R1489 只提供高度的线性对数独立性，尚没有跨越该对应。
+
+### R1490：第二CM域的两条分支具有相同原普通投影
+
+对R1488物理Y槽的指定双CM行，在线性Petersson积分中用实际二重自扭、旧3完整simple角色及ramified uniformizer构造非零局部三线性泛函，算得旧3符号−与真实6-dilation在旧2的符号−相消。因此两条J普通分支整族投影相等，反向导数在完整原f300普通旧空间投影为零；逐个K1旧基和p普通空间已控制。其103处非零Fourier系数确在该投影核中；结论只及指定行，不宣整个原Hamilton导数非零。[完整证明](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)。
+
+实际同步：2026-12-09 05:53:54 UTC，Actions run 48239486428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **75b1a91138d8aa44275149179a36fb080e457aff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
