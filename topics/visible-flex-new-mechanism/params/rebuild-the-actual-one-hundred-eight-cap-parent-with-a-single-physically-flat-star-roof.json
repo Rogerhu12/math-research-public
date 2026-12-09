@@ -1,0 +1,9 @@
+{
+  "source_commit": "71dcf9d4b7a8e59bb84f6cc240cc35e35f54ddce",
+  "previous_run": 48289270579,
+  "previous_member": "complete-positive-and-flat-pole-cap-of-the-broader-arclength-shoulder.npz",
+  "negative_shoulder_run": 48285914252,
+  "working_r": 1.01,
+  "diameter_budget": 10.1,
+  "world_changes": "Change both vertical and horizontal positions inside the actual previous turn, with zero boundary two-jets. Follow the true inward roof tangent through a short strip into nested polar planes; use a common height and a regular circle near the pole. Price a new single radial target and the complete position spectra."
+}
