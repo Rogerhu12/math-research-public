@@ -1,157 +1,27 @@
 # q151 工程复现入口
 
-会话 Mech-q151-4f20805d-20261202。[截至538完整复现说明](https://github.com/Rogerhu12/math-research-public/blob/91a3cab40fd2d3cf227bf600288fec8d2c89a977/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)（5533 B，SHA256 `e605225182913f737e0bd142342fee233778cdcbdf9020b588e9f95003c801fa`）；含截至532及更早的原命令、来源、环境和哈希。[报告](REPORT.md) · [缺口](notes/global_4f20805d/GAPS.md) · [当前运行](HANDOFF.md)。
+会话 Mech-q151-4f20805d-20261202。[截至556完整复现说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)（26910 B，SHA256 `600d2e3ee1dcad06ef86656facb4eb7c40b30080c7050c00a0dd1b91f77ff3f0`，Git blob `85101693e1617f9d390e5af369321f902a8cceee`）；包含各历史运行的原命令、实际归档、来源与恢复办法。[报告](REPORT.md) · [当前运行](HANDOFF.md) · [原验收缺口](notes/global_4f20805d/GAPS.md)。
 
-## 原模型与接受条件
+## 模型、参数与执行
 
-沿用H150/D150、PA12 E=1300 MPa、ν=.38和几何非线性/材料线弹性Koiter；原驻定2e−5及相邻2%门槛保持。每个物理计划绑定真实脚本、参数、run/job/source与归档三签，未发生的执行/归档留空。大数组只在运行归档，Git为生成代码、参数、小JSON/CSV/PNG；不提交PDF。
+H150/D150、PA12 E=1300 MPa、ν=.38及几何非线性、材料线弹性Koiter保持；原归一化驻定2e−5、相邻两级相对差2%保持。已接受结果直接引用。每个当前job的脚本与完整CLI参数见[extension_jobs_4f20805d.json](parameters/extension_jobs_4f20805d.json)，job内的参数文件另以SHA256绑定实际输入。按本仓库既有q151 Actions工作流，将{task}替换为本工程目录绝对路径，{cache}/{grid}/{out}替换为不同的工作目录，以该job的script和args执行；令牌只在原生CLI环境或已有Actions secret中使用。未来运行/归档标识为空时不代表已执行。
 
-## 539保留的实际输入
+本轮三个job分别是H040软/自由270°保留七步与1082块续算、H080固定/同步返310°保留十一受理步与13块续算、H040固定/同步返105°保存方向标量读取。真正物理父档、读取器档和交付档的角色按各plan区分；续算不把纯读取器当作新的物理求解来源。大数组留在Actions，Git只存脚本、参数、小JSON/CSV/PNG和哈希；不提交PDF。
 
-539的 `parameters/extension_jobs_4f20805d.json` 只有H040软270°六步/1555块续算。入口仍 `scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py` /476b0b40…；job为 `parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d_job.json`。命令中的outer、transport、inner逐级SHA绑定，原4 rings、270 min、0 cache保持。未来pure模板保存，但actual execution/archive均为null。
+## 当前源的恢复顺序
 
-actual/restore直接来自538原字节交付目录 `results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/`。该目录的三个H040_original_radial_and_angular_archive附件与原consumer记录完全相符，继续同目录解引用。真正数值来源是516物理ZIP，原纯读是532；538只是交付，不是重算。不要改变这三者的来源角色。
+既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的18份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
 
-H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/`，actual45323 B/2fd09b9a…、restore2174 B/b5eb472f…。42步仍未驻，共同中面尚空。H060仅完成K12输入：同537诊断输出的index11370 B/4630c78b…，余八级未完成，不可绑定F51。
+三个当前恢复器与注册表分别为scripts/restore_registered_historical_reception_sources_4f20805d.py及parameters/registered_historical_reception_source_locations_4f20805d.json、scripts/restore_registered_historical_reception_sources_page2_4f20805d.py及parameters/registered_historical_reception_source_locations_page2_4f20805d.json、scripts/restore_registered_historical_batch_records_page3_4f20805d.py及parameters/registered_historical_batch_record_locations_page3_4f20805d.json。各固定源与此前全部签名以[截至556完整说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)及本次实际Step6源码为准。当前科学actual/restore与正在消费的物理源不改写为位置。数值输入进一步按各自原reader的完整签名核验。
 
-## 历史源码和过程文件
+两库规则任务实际部分克隆并pull main，每次比较根及课题README，有变才读差异。所有写入仍限本工程目录；不改课题README、QUEUE或研究会话。原生终端不可用时Actions继续，集成仅传整件小于100000 B的普通UTF8，不传大数组、分片或编码数据。遇限流统一退避，按真实main合并非重叠变更且不强推。
 
-执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复322历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表99409 B/07e6c4af…、恢复器5116 B/762dce35…，具体完整签名见固定复现说明。
+## 557：原场、保存方向标量和两项接触续算
 
-15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
+[本批参数与来源](notes/batch557_actual_H040_fields_and_preserved_contact_continuations_4f20805d.json)登记555实际run/job/源提交、六份整件JSON及42→50、6→7前缀核验。REPORT的[q151-11]改指[当前四场小回执](results/source_receipts/held_fields_after_555_H040_readbacks_4f20805d.json)，原完整四场回执仍保留。H040固定只运行read_H040_return105_completed_total_direction_scale_records：实际ZIP16280053183先核67886 B/cfb5eb46…，内NPZ20837 B/4b5a70d0…及完整UTF8 122422 B/aa769679…在Actions核验，Git只交付小于20000 B的原标量语义摘要；不把大JSON分片传回，不重算旧reader、积分或平衡。
 
-两库规则任务仍做实际部分克隆及main pull，每次核根README、有变才读差异；不更改课题README、QUEUE或研究会话。令牌只在原生CLI环境使用，不进入源码/提交。GitHub限流时统一退避，数据保留在原归档/固定Git，恢复后续算。
+H040软按5份新参数链续原i7的1082块；内原父档和接收来源更新，transport.previous_reader仍为原a27f2c84，物理476b入口和原功/余力门不改。H080同步helper把四个允许替换的全局名与三条历史源替换分开定义；仅54 B代码修复、签名链同步，原11步/13块与当前数组检查不动。
 
-## 本批540的准确入口
+容量第三页现18项。原前15项仍取dd403dbb…，新三项取15c7cd2e…；entry_sources限定登记名及40位提交，分组核原Git blob后只git restore --worktree，再核完整原bytes/SHA/blob。旧文完整保留，第一Step6调用顺序不变。下一批真实执行与R34实际pull回执须从官方输出填入，不能从已受理请求推定。
 
-当前master含四项job，完整参数/SHA、对应原作业和静态核验见 `notes/batch540_registered_continuations_and_original_input_recovery_4f20805d.json`：H040返105°唯一完整行锚修复、H060已真K12后原K16顺序、265°原522档纯读、275°原537失败pure JSON交付。每个job的args可按原workflow替换{task}/{cache}/{grid}/{out}执行；future pure模板的实际新run/archive留空。
-
-第一Step6新增 `scripts/restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d.py`（6708 B/41279506…），按 `parameters/H080_soft_sync90_657_historical_semantic_page_locations_4f20805d.json`（4576 B/32f4d598…）还原旧516九页。完整原文固定Git、原/定位bytes/SHA/blob和原actual签名均在表中；只操作对应九条工作树路径，前后索引须相等。可单独执行恢复器的 `--verify-only`，或正常运行后使用旧消费者。当前537页面不在表中。
-
-275纯交付准确CASE加入两个Step6的现有早退集合，其它CASE恢复顺序保持。交付仍核原run/job/source、步骤结论、ZIP三签和真实成员，不运行原pure或物理求解。R26实pull和规则记录见run48067951205的extension-26-rules-refresh；README无差异。
-
-## 541的精确续算与纯读
-
-541前三项：[参数与来源](notes/batch541_preserved_grip_work_and_total_gradient_continuations_4f20805d.json)保存各job完整路径/SHA。657真实原537 restore b5eb472f…绑定42步，旧i42继续；新近四个TOTAL梯度对仅产生未来提议，原能量验收及门槛保持。此独立producer的初始plan固定，后续恢复只在job的resume参数更新，不能换旧历史owner。native表只为新worker增加原始网格的同一保存入口。
-
-265沿原f67dec31…worker，plan只换真实prior_receipt与continued；无cursor的当前五候选仍保留，由原Epoch.group处理，不能臆造已有积分进度。275新pure读取原519 ZIP16253125197/647335 B/85795675…；540是失败pure JSON的交付来源，不能代替物理归档。新reader严格核指定旧state的退休链，其它来源与缺失检查均沿原e5ef177e…。
-
-旧487五页由scripts/restore_H080_soft_sync90_657_487_semantic_pages_4f20805d.py按parameters/H080_soft_sync90_657_487_semantic_page_locations_4f20805d.json在第一Step6恢复。表列固定Git完整原件及定位文件的bytes/SHA/blob；恢复只改工作树，前后索引须同。当前537页面不在表中。
-
-第四项仅从R27真实小ZIP取回rules.json；参数receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json逐项绑定真实run/job/attempt、步骤结论、ZIP三签，输出original_R27_reader/rules.json。两Step6只对此准确CASE早退，不影响275纯读或两物理续算。旧506三个actual已签侧页按parameters/H040_return105_506_semantic_record_locations_4f20805d.json在第一Step6恢复，helper及三签见本批记录。
-
-## 542准确入口
-
-当前master四项依次为pressure36原ZIP保全、275原成功pure JSON交付、H020原526档纯读、H060零嵌入原点检验。[逐文件签名](notes/batch542_same_point_gate_and_original_work_recovery_4f20805d.json)列全部参数/job。保全复用9303 B/3d259dea…及原transport/rate，只存Actions小NPZ、0积分/0平衡；确切CASE在两Step6早退。275输出original_541_reader内原actual/restore，519是物理来源、541是pure、542是交付。H020原pure不改，原manifest空时从真ZIP核origin/STOP/工作。
-
-H060原F51目标是4197→4221；2.0489539%属于历史4185→4197。同点入口34748 B/652cc50e…从原4192/4436续244块，独立保存原checkpoint和其余51件；仅在零嵌入原x/d核保留壳/接触/primary TOTAL身份后复用原4197投影，新24真实方向单独计算TOTAL作用。原三源2e−5、96×512面网、共同G5中面2%门保持；不驻或身份不符则保存工作，不关闭原门。原grid_spec NPZ8963635 B已仅改为三个小于5 MB原字节容器，顺序恢复完整SHA再核shape/dtype/raw；另77件不变，pure实核78/78可恢复。原21个其它函数逐字保持，完整回读和独立静审通过，尚无数值执行结论。
-
-未来pure模板实际执行字段保持null。原既有阈值、科学数据与REPORT保持；原worktree恢复不等于已实测索引前后。
-
-## 543：275实际回执、原输入及规则
-
-542提交6ecdd611fbb36966e5093adbae9280c346f83341（49件核验，B199778522 B），run48259074655。275原JSON已完整核回：actual42774 B/4689827e…、restore610 B/3ae54571…、delivery4829 B/438498a2…，固定7408acd8b3841f3d0d2fa35d022d2c733b9cfb32。原0→3两次受理已核，r=1.6036664459733398、每指9.466048343282141/9.46605237991903 N，膜/弯/总势.0040336942814406225/.08367582768076899/.17943833189434355 J。旧组4436块全，新五候选3616/4436，独立源/面网空，仍未驻。原actual/restore逐字补回真实541路径，原SHA和worker严格receipt_path检查保持；275新计划已备，但依赖缺失原M20输入，未放master。265同样继续精确原输入恢复，不伪替A/W。
-
-pressure36保全148148113902全部成功，原ZIP1033268 B/230a0383…逐字往返，新ZIP16262043092/1034344 B/f43c4519…，回执2209 B/7faecbae…。本批master仅R28原JSON交付和H6两原档保全；0新平衡。R28 job148147316609 Step7于08:14:26成功、10/11成功、12失败，原ZIP16262047796/1670 B/99f4b5be…待交付实际pull时间。
-
-46闭合旧reader完整固定530保留，表192→238、原192不变，helper仅两常量，净减370709 B。报告仅更新275两数；共享其它三工况和657不变，原前60820/尾4754 B及25图保持。H2 pure148148113835、H6同点148148113948已在542建立；五原物理继续。[完整来源](notes/batch543_original_275_readback_and_preserved_reference_inputs_4f20805d.json)。
-
-## 544：保全原M20输入
-
-复用已实际成功的原字节保全器，保存同步M20原ZIP15826895782：107978860 B，SHA256 4c66f99aada874ccf75bb6bd895ed00cc28ded7141e9d67469945a1d414eafaa，原run47303600032/job144941003656/sourceca4a6f3813828663e9d7f92f3e84183d75e25095；官方到期2026-12-09T09:19:26Z。只核完整原ZIP并分27个小于5 MB的Actions容器，Git仅小JSON，0材料积分/0新平衡。原同步和自由M20的整H0登记raw相同，A/W不同；原数组实际恢复与分块核验前不把候选档标成整个缺档的替代。两Step6只对此确切CASE加早退，科学程序不改。
-
-543的67件在08:25:55 UTC main提交前遇GitHub primary403；全部已签暂存于35946c7853b1eb32db8d23506f2b6d4401627927。退避期间本批参数由缓存完整文本离线重建，bytes/SHA/blob全匹配原审阅；恢复后按真实main重新合入，实际发布身份见[本批记录](notes/batch544_preserve_original_M20_before_expiry_4f20805d.json)。275准备job仍待原M20完整恢复，不重复旧失败；H2/H6及其余五个物理作业延续原运行。
-
-## 545：原进度记录与实际保全输入
-
-本批两个准确job在 parameters/extension_jobs_4f20805d.json。H060新入口 `scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py`（35091 B，e0be3618…）只修原输入读取：唯一含cursor的行先严格等于原三键签名加done=4192及原owner/payload，随后核实际文件；其余51行仍按原全行比较。原4192检查点另存，后续材料、零嵌入同场投影、原2e−5驻定和2%共同中面比较不变。原542尚未积分，不把其退出当作物理失败。未来pure模板的新run/job/archive/solver均为null，实际完成后再绑定。
-
-H020使用原9381 B/6d95206a…交付器，绑定542成功pure原ZIP16262406852及原run/job/source和7/10/11/12结论。输出 `original_542_reader` 中每个原JSON，逐字保留；不运行原reader或重算526。两Step6只为此确切交付CASE增加早退，物理恢复顺序不改。
-
-M20新保全档16262888201（108078409 B，dfefdabab23cd8a1c0ebf9ca0abb8e518e8f286a2c309ea8149698234cbb171a）含27个原字节容器。按固定c49bb2fc143d58549ac5507a3011659e987b3b0d的544保全回执11783 B/17b38113…核每个容器、uint8载荷、offset、count，再拼回原107978860 B/4c66f99a…ZIP。H060两原档保全回执4005 B/cadb2aaf…同样核源与往返；它们不是新的物理场。详细完整签名见[本批记录](notes/batch545_signed_material_cursor_and_original_H020_readback_4f20805d.json)。
-
-545容量补充40个已闭合读回脚本，原238行不变，所有完整原文均在同一固定de90998d…路径；helper仅更新登记bytes/SHA。净减311110 B。未来275 pure `read_H080_soft_free275_retained_snapshot_generations_and_original_material_work_4f20805d.py` 只区分原current/previous两代合法退休；pointer写入次数是下界，不能当作全部Armijo接受步数。实际执行、档与solver字段仍空，原物理尚待原M20输入。
-
-## 546：H020 原输出总预算
-
-原9381 B/6d95206a…JSON交付器不变；新参数 `receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json` 只把publication_budget_bytes从150000改为500000。原545日志在collect总量检查处失败，尚未发布任何原JSON；这不是原526物理或542纯读失败。每个原JSON仍须完整UTF8且<100000 B，原ZIP36480 B/fd05f2a0…身份保持。同一准确CASE已经在两个Step6早退，无须改恢复器。读回完成后再从实际原JSON决定后续物理输入。
-
-另44源码位置按既有恢复机制加入，原278行及同一source de90998d…均不变，322行表99409 B<100000。完整原文由代理整读核三签，root重建所有定位并核原current Git元数据。未新增科学运行或接受门。
-
-## 547准确入口
-
-当前master四项：H020原11步和376材料块续算；M20同H0与A前六行的纯抽取；530 free50原档纯读；12phase及几何原ZIP保全。逐文件完整签名见[notes/batch547_eleven_step_contact_continuation_and_original_matrix_inputs_4f20805d.json](notes/batch547_eleven_step_contact_continuation_and_original_matrix_inputs_4f20805d.json)。H020仍318949d2…入口，仅三个已读来源对替换；546复制目录内原paired侧页与谱系证明同级，供原reader逐字展开。未来pure模板真实执行、档、solver均留null。
-
-M20入口9e358ff1…通过原f691520e…materializer的四个原函数字节码载入544保全的107978860 B原ZIP，仅在独立命名空间绑定这个原件及其真实保全请求。24个H0原NPZ逐字保留，按原12个自由行块和whole raw核定；A取同步原矩阵前六行并核原自由A raw。此作业不构造自由W、不做材料积分或平衡，任何不符保留已核输出并明确停止。
-
-H8free纯读使用原ed2ba867…，actual run48226643053/job148039945346/source de90998d…和ZIP16265935159的真实三签；物理TimeoutError不丢原工作。保全两原档沿9303 B/3d259dea…入口，全部原字节仅进Actions，Git只有小JSON。
-
-## 548：47步的同场接续
-
-[参数](parameters/contact_H080_fixed_free50_continue_47_accepted_steps_and_913_uniform_tiles_4f20805d.json)仅更新received、archive、expected_parent_execution、previous_outer_request。使用原f0bf2436…worker，已签当前场、旧方向、全部历史游标逐字保留；i47α1从913/2218继续。未来pure模板执行号、ZIP及结果保留null，待真正运行才填。[本轮完整来源](notes/batch548_actual_free50_47_steps_and_preserved_historical_dependencies_4f20805d.json)。
-
-历史依赖第二页只改变存放方式：125原程序仍在固定de90998d5c5f67f8eaebc627ba095501d972a193，原bytes/SHA/blob与小位置记录逐项在表中。第一Step6于原精确早退后调用新helper恢复worktree，随后原读取顺序不变；不运行被恢复程序、不改索引或科学结果。H2过期原summary另按原JSON签名恢复，不把其当成旧ZIP。
-
-## 549：原输入的单成员恢复与未驻场的新方向
-
-[H020实际参数](parameters/contact_H020_soft_free295_measured_total_secants_from_eleven_steps_and_original_839_summary_4f20805d.json)继承原11步接收文本和原父读取器；实际新入口08a6fea4…仅在原数学执行上下文增加已签原summary视图，并保留已审TOTAL割线逻辑。单成员恢复不改变canonical archive模块或native别名。[恢复与方向说明](notes/H020_original_839_summary_access_and_measured_total_secants_4f20805d.md)。未来纯读模板只填实际参数和job，执行号、归档与solver状态留null。
-
-[同步回程原532纯读](parameters/read_H080_fixed_sync_return310_actual_532_native_cycle_continuation_4f20805d.json)使用run48231524558/job148056342223/source a4460e23d04dd6bca90cb9c297e4860c256e104f及原真实4254541 B归档。没有从失败状态推定任何新平衡。
-
-[H8新坐标与原尺度推导](notes/H080_same_physical_space_and_original_residual_scale_4f20805d.md)和16688 B/9faa37ee…模块已静审并整文回读，记录所有数值余量而不称证明；独立源保留G5/4096、G3/4096、G5/8192。[完整签名](notes/batch549_original_H020_summary_and_total_secants_with_sync310_readback_4f20805d.json)。
-
-## 550：两个邻点的明确新坐标世代
-
-实际参数为[265°](parameters/contact_H080_soft_free265_from_retained_field_in_explicit_physical_coordinates_4f20805d.json)与[275°](parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json)，除degree、current、field archive和对应固定来源外逐字相同，共用94635f17…物理入口。主源及两个独立源不变。原父梯度直接bind，开始点不新积材料；此后的每块配对工作、已接受场和新方向保存于独立coordinates/search/verification空间。
-
-[原有限输入清单](notes/H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json)保存原ZIP、每个必要小成员及raw身份；base A/H0取547实际复制，12phase与geometry取547真实备份，pressure36取543真实备份。每个原件恢复后再核整ZIP并按4 MB容器保留在Actions中，Git只有小记录。14,000 MiB是磁盘缓存上限并留2 GiB磁盘余量，非内存额度。
-
-[原尺度推导](notes/H080_same_physical_space_and_original_residual_scale_4f20805d.md)对应当前17102 B/218629f9…实现；unsupported仍允许优化但不放行。measurement完成、三源驻定、非零比较2%与全案结论分列，全案状态保持null，待实际联合读回才填。[本轮签名](notes/batch550_H080_two_neighbours_in_the_same_physical_space_4f20805d.json)。
-
-## 551：完成的同点工作和真实父场接续
-
-H060原纯读参数[完整4436块](parameters/read_H060_F51_embedded_4197_field_after_completing_4436_primary_tiles_4f20805d.json)绑定545实际run48264755481/job148167279814/source c3db2bd0…与147058375 B/e1832664…原档，原f46e68c9…入口不变。545返回2只表示新增方向未驻；旧4197场及其已接受三源不重算。[小数值](results/source_receipts/H060_F51_complete_same_point_primary_545_4f20805d.json)保存原场、TOTAL身份、24投影与0接受位移。
-
-同步[十一实际步续算](parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_with_exact_native_cycle_4f20805d.json)继承真实532档16268630751及549完整JSON37647 B/fd839165…。inner只换continued_archive，outer只换inner_request、received、expected_parent_execution；原00f55599…数值程序、三列方向和已存i11 α1均不变。13/2218是当前试步游标，不能当成新的平衡。future纯读实际执行与归档留null。[十一实步数值](results/source_receipts/return310_eleven_steps_and_13_trial_tiles_551_4f20805d.json)。
-
-H020[确切原context](parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d.json)仍用同一526的十一实步及376/2218；549无新材料工作可继承。新的helper显式区分80ce成员读取器与c506的context定义，运行时核实际已载模块与__wrapped__代码文件；仅跳该文件delayed_import，原assembly两个确切codefile/run/fromlist不变。旧helper原文保留。新worker只改两个输入引用与未来reader名，新pure仅改import；数学算法与原门全同。[故障及修复来源](notes/H020_549_phase_summary_exact_native_import_owner_correction_4f20805d.json)。
-
-本批master只含H6纯读、H8sync接续、H2修复后的接续。R31与完整文件签名见[551记录](notes/batch551_completed_H060_primary_and_eleven_step_sync310_with_exact_H020_owner_4f20805d.json)。
-
-## 552：原page2扩到152项
-
-`parameters/registered_historical_reception_source_locations_page2_4f20805d.json`现48318 B/8de249ce…，原125行逐字保留，新增27行。既有helper只换登记bytes/SHA，原`git restore --worktree`及三签检验保持，第一Step6调用位置不改；索引仍保留小位置记录，科学入口消费恢复后的原文。单件源码、位置、表和说明均完整UTF8<100000 B，无新job。
-
-选择避开当前entry、Step5所用71项直接来源以及精确早退的transport依赖。27件完整原文在固定de90998d5c5f67f8eaebc627ba095501d972a193的同工程路径，任何已存参数仍得到原SHA对应源码。[具体来源与限制](notes/historical_reception_source_page2_additional_readback_dependencies_4f20805d.json)。[552登记](notes/batch552_original_historical_readback_locations_for_current_output_capacity_4f20805d.json)。
-
-## 553：H060移动平衡的实际入口
-
-[实际参数](parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d.json)绑定551真实current及545完整147058375 B原档、543两个原方向档备份。新worker28219 B/a8e97a41…、frame13184 B/6fd558de…、原尺度模块15463 B/f748ad92…和pure28175 B/d29551ce…的完整身份均在参数与[本批记录](notes/batch553_actual_H060_F51_relaxation_from_the_complete_primary_field_4f20805d.json)。
-
-[实现及原门](notes/H060_mobile_F51_original_space_and_residual_scale_4f20805d.md)说明原4113+72+12+24允许方向、固定指力、M28数值界及同块能量差。source仅改可行试点旁证的最终两项记录，选择条件未变。未来pure只绑定physical_plan/job，实际执行和归档保持空。先由原保存场恢复，再逐块继续；原H060同点测量无需重复。
-
-## 554：两条原输入恢复后的续算
-
-H060实际参数为[原M28上下文](parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json)，worker仍a8e97a41…、pure仍d29551ce…。helper12462 B/8ed53ad2…与新frame12953 B/fdee0b2f…仅替换原M28 A/H0的来源，原原子构造取6b5654ed…签名源码，独立进程、原线程声明和空grid。实际A raw不符即保留诊断，不计算H0；H0不符或F51原行不符也不进入松弛。所有新执行号及读回归档在future模板仍为空。[输入差异与原门](notes/H060_original_M28_target_context_after_the_measured_553_mismatch_4f20805d.md)。
-
-H080同步实际参数为[保全M20框架](parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json)。132c9a63…helper核原49件双清单及整A/W/H0；原158311完整ZIP和旧终态五数组均不作恢复声明。consumer只改load_field调用和旧endpoint登记比较两处，实际当前场/导数/约束主体保持。内request c861b424…及received fd839165…完全不变；独立源和面网仍待真实驻点。future pure验证并逐字复制实际delivery/proof，两者不重复嵌入当前数值JSON。[来源和精确两处差异](notes/H080_return310_158311_actual_frame_members_and_historical_registration_recovery_4f20805d.json)。
-
-page2原表152行保持，追加11个固定de90998d…诊断源码位置；新表51457 B/9f6ebd80…，helper只改登记bytes/SHA，不改变已有恢复逻辑。原完整源码已整读并核当前Git身份，原工作流、Step5及第一Step6早退前均无这些直接调用；当前receive_a45运输依赖保持原文。[容量来源](notes/historical_diagnostic_sources_for_the_554_physical_continuation_4f20805d.json)。所有后继数值须按实际输出读回。[554签名](notes/batch554_original_M28_context_and_preserved_return310_frame_4f20805d.json)。
-
-## 555：H040两项实际归档纯读
-
-[软指270°](parameters/read_H040_soft_free270_actual_539_field_and_saved_material_after_K20_recovery_4f20805d.json)绑定run48244685110/job148100169029/source cf7a5fa28d32dfe9bf2212bc7fc707ec2362b477及2177573 B/3173274f…官方档；[固定同步返105°](parameters/read_H040_return105_after_the_540_total_gradient_continuation_4f20805d.json)绑定run48245721990/job148103640472/source567e2fa61cf425d612398d217c4d81fa08ce783b及6394756 B/e3a5ec13…官方档。两个原reader和全部原算法输入保持；physical_job完整文本继续核原签。纯读不作平衡或材料积分，实际字段和游标从原档得到后再更新报告。
-
-[第三页](parameters/registered_historical_batch_record_locations_page3_4f20805d.json)5508 B/5f271d13…只列14个batch539–553历史记录，原总327814 B；原文固定dd403dbb…，原bytes/SHA/blob和当前位置三签都明确。helper5120 B/bc85fcfc…与既有恢复相同地只改工作树、不改索引；第一Step6仅在page2后增加调用，逆删两行即7721 B/fb2a4926…。旧page2的163条、原322表及14早退均不改。[完整说明](notes/historical_batch539_553_page3_exact_worktree_restore_review_4f20805d.json)。
-
-554 H6的新构造记录只能排除这一环境/空grid切换作为恢复办法；不能据raw差异判断实际物理误差大小。554 H8sync漏项按官方日志定位，本批helper f3c59d0b…补第三处完整唯一行替换：raw(base_d)转原endpoint登记d_sha256；当前原d数组与零值检查仍在。三处逆替换恢复原5622 B consumer全文，适配后无base_x/base_d引用。8件就地签名链已更新，inner和已签父场完全不动；本批直接续原工作。[本批签名](notes/batch555_actual_H040_archives_and_exact_historical_batch_locations_4f20805d.json)。
-
-## 556：实际原M20、已观测M28及完整实场的姿态比较
-
-[参数](parameters/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.json)与同名_job绑定唯一[脚本](scripts/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.py)。547官方档16265353627与554官方档16278546392均先核总bytes/SHA；后者实际保留的545容器按原offset、每块及整档签名恢复。只消费真实545输入，原chart与六个已存几何因子的来源逐项核对。
-
-M20普通列[0,2952)对应M28同区间，原15几何列对应M28[4104,4119)；其余1152列没有历史数组对照。六个直接积分从原位移作用于物理基得到，并分别除当前完整F51行范数；原已登记pose单列，未以M20子场作用冒充完整约束。原M20→M24的_relative(Afine[:,kept],Aold)分母为旧A20范数，M24→M28登记为0。
-
-输出小JSON包括真实执行、所有输入、逐行误差及六积分；若恢复后的整M28行真的命中d0718770…，才另存小于5 MB的原矩阵NPZ，Git仍仅脚本/参数/哈希。原始大数组仅Actions保存。该观测不判断平衡或空间门，不新建数值阈值。[556记录](notes/batch556_H060_actual_pose_rows_and_signed_field_comparison_4f20805d.json)。
-
-第三页扩14→15，仅追加历史554记录；原source、前14条、恢复算法及第一Step6不变。helper逆改登记bytes/SHA和55[0-4]名单上界三处即逐字回到原5120 B/bc85fcfc…；该变更为实际容量拒绝后的必要处理。
+R34交付参数receive_R34_rules_JSON_from_the_original_completed_pull_4f20805d.json绑定实际run48067951205/job148292263998/attempt34与原ZIP16283546013。仍用原6d95206a完整JSON读取器，0新pull/积分/平衡；两Step6仅加入这一确切CASE，逆删该行即各原完整源码。官方日志先确认实际两库pull发生于12:22:40–12:22:48 UTC，精确completed_utc须取原rules.json；在此之前按较早12:22:40安排下一13:02:40请求、13:22:40期限。

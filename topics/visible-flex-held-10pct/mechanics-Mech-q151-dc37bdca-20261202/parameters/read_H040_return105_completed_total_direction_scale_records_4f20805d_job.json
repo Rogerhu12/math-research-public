@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-completed-total-direction-scale-records",
+  "script": "read_H040_return105_completed_total_direction_scale_records_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_completed_total_direction_scale_records_4f20805d.json",
+    "--plan-sha256",
+    "79380ffdd8d595ba0ffc0dbf260c98e4f48394133d559beb60a4173e910c737e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

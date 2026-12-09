@@ -15,7 +15,7 @@ import read_H080_fixed_sync_return310_measured_field_and_three_column_search_pro
 HERE = Path(__file__).resolve()
 BASE = HERE.parents[1]
 SCHEMA = 'q151-H080-return310-real-preserved-M20-frame-readback-v1'
-WORKER = ["scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py","a97afc3f3234a7a93e66ae9e3e8e89afd445a2d3fb3b281460723bf8aed9fd2e"]
+WORKER = ["scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py","a85edc26b2f702a8c6ae280c069c1de04963e2933b623e426d238c333287481d"]
 INNER_READER = ['scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py',
                 'c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363']
 PHYSICAL = ['scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py',

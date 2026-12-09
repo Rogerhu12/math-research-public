@@ -1,6 +1,6 @@
 {
   "schema": "q151-H080-return310-158311-frame-only-recovery-source-review-v1",
-  "status": "Minimal follow-up after actual 554 initialization NameError; the amended implementation has not been run.",
+  "status": "Minimal follow-up after actual 555 constant-definition NameError; corrected implementation has not been run.",
   "actual_failure": {
     "run_id": 48281265843,
     "job_id": 148224247495,
@@ -248,45 +248,45 @@
   "files": [
     {
       "path": "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
-      "bytes": 25091,
-      "sha256": "f3c59d0b64b5c777e740f756df1986a06393162b4702e2adfacb24655641c06d",
-      "git_blob": "1dc016f53d16ff28ed873e591077c6357fb2b644"
+      "bytes": 25145,
+      "sha256": "f7f0b7623c4b78a094145adae2010c78982d799e1d2628647bb7f2efe07c1a1e",
+      "git_blob": "03dfe1558fa2e65880eb07b01b6838c3c3ea0d36"
     },
     {
       "path": "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
       "bytes": 28824,
-      "sha256": "93d916134527370b9a61fded6076cceded293cf7ec2296bf7a456e722f19c550",
-      "git_blob": "11b69fe33c8ea13bd101ae63c46e027cfa6fb802"
+      "sha256": "8509d5da8bc96b73ad99aef21c26eda7a67ca74483e830af351294274cc8d8e4",
+      "git_blob": "0c394d183f42ea074c187bd9e666645d4d53a7b1"
     },
     {
       "path": "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
       "bytes": 8208,
-      "sha256": "a97afc3f3234a7a93e66ae9e3e8e89afd445a2d3fb3b281460723bf8aed9fd2e",
-      "git_blob": "cf6df5eafa0f988c559b2eb7b4fddf025aa1d78c"
+      "sha256": "a85edc26b2f702a8c6ae280c069c1de04963e2933b623e426d238c333287481d",
+      "git_blob": "4538c6a56d9a51ad600075a8bf157848052246ca"
     },
     {
       "path": "scripts/read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
       "bytes": 12684,
-      "sha256": "e6cd61680ea13b072c7a2e9dc89e9c86908e507c7286b779579c5dd33886b20b",
-      "git_blob": "57a5736acd4dc1b40fd28305f2e0c112d9dcc1a7"
+      "sha256": "ba9741b0e65fcc2df6e0489feca03769522081d41febacda8e7c7ed26b348823",
+      "git_blob": "2ace5450970753597e8ae41c866a46ddeb326821"
     },
     {
       "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
       "bytes": 1930,
-      "sha256": "be51a7d7aac9d65738d9fabf446a504a8c1eaf255cdc0cb944961674ce880b62",
-      "git_blob": "2d4ad7c2c6d722d15d17883ac05d91a84b0d9663"
+      "sha256": "1cca02ef1e81b4e4ea35b835ef3926dee91f1e5cd1b4229e11ae24af44c3ee55",
+      "git_blob": "5c5b1612f43ac4ee864492e9743cb39e7134500c"
     },
     {
       "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d_job.json",
       "bytes": 610,
-      "sha256": "f6c33a451782b6fafa8552e0eb43f1f9117efd1aa2e4a3ab68697fac2bda4210",
-      "git_blob": "478f97b91979b78e1286cf2fc015cb8244f33584"
+      "sha256": "bf66211796ed7a79cb65330652f4a9f29edca7b6f74f9c231b749df931392e6c",
+      "git_blob": "6df1b54417a51308d044474ec1bd9956ef81aeca"
     },
     {
       "path": "parameters/read_H080_return310_after_the_preserved_M20_frame_continuation_4f20805d_template.json",
       "bytes": 1880,
-      "sha256": "b935c8e5485a0d610c6c5b00239de2076d32ec7992208c3eab628416cd2a3f5a",
-      "git_blob": "50259b80435ba91d2764fbdd6fd185a3afb07e9b"
+      "sha256": "08c1be37a1537e7285feb84c72a4a85c77fbe2a33b4fd71f7b9e3d4deb8eaa36",
+      "git_blob": "b02b2de193e04ce11cd494c6cb6fefc9513eabdb"
     }
   ],
   "followup_after_554": {
@@ -335,9 +335,87 @@
       "three_original_consumer_anchors_unique": true,
       "inverse_restores_original_consumer": true,
       "remaining_base_x_or_base_d_references": false,
-      "helper_only_replacement_tuple_changed": true,
+      "helper_only_replacement_tuple_changed": false,
       "outer_only_helper_request_identity_changes": true,
       "pure_only_outer_identity_changed": true,
+      "runtime_or_compile_test_performed": false,
+      "prior_static_check_missed_global_assignment_collision": true
+    }
+  },
+  "followup_after_555": {
+    "execution": [
+      48295360203,
+      148273288498,
+      "31ab09eebdff64659d13752d6fe860d6280ece27"
+    ],
+    "stop": {
+      "commit": "71843c45f7e690d010c66a98e351f0fac36252d7",
+      "path": "results/runs/48295360203/extension-1-H080-return310-eleven-steps-13-tiles-preserved-M20-frame/output/H080_return310_preserved_M20_frame_outer_stop.json",
+      "bytes": 1503,
+      "sha256": "04caa12a826254e8b488a32064a8e3fd2d356dad8f4d816868c5ff3df7052ff2",
+      "git_blob": "e40dbb89e1da6452b78f10875fed819a437116f3"
+    },
+    "actual_error": "NameError: name 'REPLACEMENTS' is not defined, in frame.settings before any restoration",
+    "cause": "The previous text generator used a substring that matched inside GLOBAL_REPLACEMENTS, assigning the consumer tuple to the wrong name. The prior claim that only the standalone replacement declaration changed was incorrect.",
+    "exact_constant_prefix_fix": {
+      "before": "GLOBAL_REPLACEMENTS=(\n",
+      "after": "GLOBAL_REPLACEMENTS=('HERE','SCHEMA','ORIGINALS','REQUESTS')\nREPLACEMENTS=(\n"
+    },
+    "validation": {
+      "base_source": [
+        "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
+        24820,
+        "132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5"
+      ],
+      "helper_other_text_byte_identical_to_original_554": true,
+      "GLOBAL_REPLACEMENTS": [
+        "HERE",
+        "SCHEMA",
+        "ORIGINALS",
+        "REQUESTS"
+      ],
+      "separate_consumer_REPLACEMENTS_count": 3,
+      "top_level_constants": [
+        "HERE",
+        "BASE",
+        "SCHEMA",
+        "DELIVERY",
+        "PROOF",
+        "TARGET",
+        "CONSUMER",
+        "FIELD_READER",
+        "CALLER",
+        "NATIVE",
+        "MATERIALIZER",
+        "ORIGINAL",
+        "PRESERVATION_REQUEST",
+        "CLONED",
+        "GLOBAL_REPLACEMENTS",
+        "REPLACEMENTS"
+      ],
+      "top_level_functions": [
+        "check",
+        "digest",
+        "raw",
+        "encoded",
+        "save",
+        "fixed",
+        "module",
+        "entry",
+        "settings",
+        "clone_materializer",
+        "source_documents",
+        "historical_registration",
+        "frames_from_donor",
+        "initial_record",
+        "original_frame_access",
+        "validate_delivery"
+      ],
+      "three_consumer_anchors_unique": true,
+      "three_inverse_replacements_restore_original_5622_consumer": true,
+      "remaining_base_x_or_base_d_references": false,
+      "all_other_global_definitions_and_function_bodies_identical_to_original_554": true,
+      "physical_input_and_current_field_unchanged": true,
       "runtime_or_compile_test_performed": false
     }
   }

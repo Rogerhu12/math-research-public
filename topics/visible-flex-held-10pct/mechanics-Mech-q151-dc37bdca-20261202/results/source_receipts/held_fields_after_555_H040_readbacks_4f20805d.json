@@ -1,0 +1,367 @@
+{
+  "schema": "q151-held-fields-after-555-H040-readbacks-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 557,
+  "thresholds": {
+    "projected_inf": 0.00002,
+    "adjacent_relative_difference": 0.02
+  },
+  "previous_complete_receipt": {
+    "path": "results/source_receipts/four_held_fields_with_the_547_free50_readback_4f20805d.json",
+    "bytes": 66634,
+    "sha256": "5021261e6a5c24da4e90c17661e4fc5a47af37d10d57a4f461b18bb9df93244e",
+    "git_blob": "8eebd82fec9bcc4d8c9d6d08dd68f1199c8501f8",
+    "ref": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2"
+  },
+  "cases": {
+    "H040_fixed_sync_return105": {
+      "actual_document": {
+        "path": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+        "bytes": 36671,
+        "sha256": "85e73e9d598e8922236570d45785718f858bc58debf632150fc725dea69c2593",
+        "git_blob": "fe7c2638315825400b6221f2cc22027c4fc30f36",
+        "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+      },
+      "history_documents": [
+        {
+          "path": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_accepted_steps_000.json",
+          "bytes": 39135,
+          "sha256": "a61cf0ebf3af4cd18d4c66c5a25f209ed02bd037694e426729d8d247d791759d",
+          "git_blob": "e5b002614711be74e4612be71e5cbb8f3a3a7bc0",
+          "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+        },
+        {
+          "path": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_directions_000.json",
+          "bytes": 30056,
+          "sha256": "6f6125f76a0831a496ac1c8c8dda28a6746135214cb5a4fa510f30219196ebf7",
+          "git_blob": "cb2016a8bfb944b660644ba281bb3b311db768c2",
+          "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+        }
+      ],
+      "producer_document": {
+        "path": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/output/H040_return105_actual_total_gradient_producer_and_records.json",
+        "bytes": 45651,
+        "sha256": "8a395b781994c9b46f708fd65f4cfee3b26e7d869593acf783374d24432a6b00",
+        "git_blob": "9dae9696611d590b0a235eb0d358224246973abd",
+        "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+      },
+      "pure_execution": {
+        "run_id": 48295360203,
+        "job_id": 148273288517,
+        "source_commit": "31ab09eebdff64659d13752d6fe860d6280ece27"
+      },
+      "physical_archive": {
+        "archive_bytes": 6394756,
+        "archive_id": 16277235115,
+        "archive_name": "q151-extension-48245721990-1-H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
+        "archive_sha256": "e3a5ec13767cd9cd1e960f3a968da4d3b3e006a2409bd318f9865077d15137ca",
+        "job_id": 148103640472,
+        "run_id": 48245721990,
+        "source_commit": "567e2fa61cf425d612398d217c4d81fa08ce783b"
+      },
+      "physical_plan": [
+        "parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
+        "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288"
+      ],
+      "actual_producer": {
+        "worker": [
+          "scripts/contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+          "bc996027687b5737a867a1059a10b4f8f6dafce0dd4f6bd92dca2e5d53dd030d"
+        ],
+        "request": [
+          "parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
+          "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288"
+        ],
+        "job": [
+          "parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d_job.json",
+          "3da47b24d79835831cd8ecd626bd6c7046d36b0c0c88d41bd54c74bc04399cf8"
+        ],
+        "records_verified": true
+      },
+      "accepted_steps": 50,
+      "previous_accepted_steps": 42,
+      "accepted_prefix_matches": true,
+      "current": {
+        "source_rule": "g5t1024_rect8",
+        "x_sha256": "b25c397f55fdaafe63cf5f37286e0f307cb1c2b5b9177bace42dffb6735ae5e6",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "projected_inf": 0.006240115564489884,
+        "projected_l2": 0.007678856593122531,
+        "constraint_residual": 3.0808688933348094e-15,
+        "membrane_J": 0.00044354700091283185,
+        "bending_J": 0.04219832216645712,
+        "shell_J": 0.04264186916736996,
+        "contact_J": 0.00003153331523061122,
+        "finger_J": 0,
+        "total_potential_J": 0.04267340248260056,
+        "finger_N": [
+          2.8450930330287085,
+          2.845051104496833
+        ],
+        "finger_travel_mm": [
+          0,
+          0
+        ],
+        "upper_drive_torque_Nm": -0.026534159722486253,
+        "lower_drive_torque_Nm": -0.020686436998519422,
+        "drive_torque_Nm": -0.047220596721005675,
+        "amplitude_ratio": 1.1475379653650903,
+        "projected_C_mm": -3.5719077909667405,
+        "projected_S_mm": 9.662709583529754,
+        "proper_pose": true
+      },
+      "source_residuals": {
+        "rect4": 0.006242962992035306,
+        "rect8": 0.006240115564489884,
+        "uniform_only": 0.1113847361011792
+      },
+      "rect4_to_rect8_projected_inf_difference": 0.000008000296143637997,
+      "radius": 8.308739870558965e-7,
+      "pending": {
+        "iteration": 50,
+        "alpha": 1,
+        "uniform_tiles_done": 1036,
+        "uniform_tiles_total": 2218,
+        "source": {
+          "bytes": 7101,
+          "member": "return105_direction_history/50/trial_0x1.0000000000000p+0.npz",
+          "sha256": "54100b3fa67e46569441d6208e731eacc95186a3532fdba9611040477c30d1f9"
+        },
+        "parent": "b25c397f55fdaafe63cf5f37286e0f307cb1c2b5b9177bace42dffb6735ae5e6",
+        "trial": "a57027f17875efd30df8ca603e7e4901f99714c93a616e82804e09b700ed3e50"
+      },
+      "adjacent_material_outputs": null,
+      "faces": {},
+      "stationarity_passed": false,
+      "original_gates": "primary stationarity; independent material sources; face readback; original exterior/interior adjacent-space differences 44.0873/45.9637 percent",
+      "optimizer_observation": "The seven new TOTAL-model directions have not produced a sustained residual decrease. A pure extraction of already recorded model scales is prepared before choosing subsequent unsaved directions; the pending direction and its completed tiles remain unchanged."
+    },
+    "H040_soft_free270": {
+      "actual_document": {
+        "path": "results/runs/48295360203/extension-1-read-H040-soft-free270-actual-539-field-and-saved-material/output/actual_held_curvature_field_and_fine_gram_search_registration.json",
+        "bytes": 54487,
+        "sha256": "e9f00e255b2403cfb422ce610d42998751373e260b962950204c5927f0e146f4",
+        "git_blob": "ab61441f2262cadb3818b0eb62643f6f1f491ba0",
+        "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+      },
+      "restore": {
+        "path": "results/runs/48295360203/extension-1-read-H040-soft-free270-actual-539-field-and-saved-material/output/restore_2453_measured_field_and_material_sources.json",
+        "bytes": 21797,
+        "sha256": "6c97406d56ee28da67f2fd83eb16ef78a716b20bf6cec7bf520872f4c2a664da",
+        "git_blob": "9fb83f70ecd957e4b07cfb99defc5d9c370f19dc",
+        "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+      },
+      "pure_execution": {
+        "run_id": 48295360203,
+        "job_id": 148273288493,
+        "source_commit": "31ab09eebdff64659d13752d6fe860d6280ece27"
+      },
+      "physical_archive": {
+        "run_id": 48244685110,
+        "job_id": 148100169029,
+        "source_commit": "cf7a5fa28d32dfe9bf2212bc7fc707ec2362b477",
+        "archive_id": 16276975834,
+        "archive_name": "q151-extension-48244685110-1-H040-soft-free270-continue-6-steps-and-1555-tiles-with-K20-ancestry",
+        "archive_bytes": 2177573,
+        "archive_sha256": "3173274f4c95b6eb94044eb6442f00b83dea2462005292bf7c7f97f179f22826"
+      },
+      "physical_plan": [
+        "parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d.json",
+        "7dc4ee324b0e99097f2ca53ef0d36188c25a8c9b85a319c088e14d1098fb2539"
+      ],
+      "physical_entry": [
+        "scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+        "476b0b40dc0b4d6f48ce2440c96e9ea30162367c8467f472729447accff826b3"
+      ],
+      "accepted_steps": 7,
+      "previous_accepted_steps": 6,
+      "accepted_prefix_matches": true,
+      "current": {
+        "source_rule": "g5t4096",
+        "x_sha256": "bae99e8c7087eac5f8cb63c07c5dd0c9a860a19656281e91a90897359c0ea159",
+        "d_sha256": "e93b0638959b455554ffe88cb7998c59fa73805544beeed47d35eec7447211bb",
+        "projected_inf": 0.23648004337323303,
+        "projected_l2": 0.24007459245987386,
+        "constraint_residual": 2.3314683517128287e-15,
+        "membrane_J": 0.0008604474959562877,
+        "bending_J": 0.03666244632804343,
+        "shell_J": 0.03752289382399972,
+        "contact_J": 0.000026634209483837838,
+        "finger_J": 0.00484417661712288,
+        "total_potential_J": 0.04239370465060644,
+        "finger_N": [
+          2.200836954650403,
+          2.2010547512741665
+        ],
+        "finger_travel_mm": [
+          2.2008436008336743,
+          2.2010544470583246
+        ],
+        "upper_drive_torque_Nm": -0.0000016838969568108708,
+        "lower_drive_torque_Nm": 0,
+        "drive_torque_Nm": -0.0000016838969568108708,
+        "amplitude_ratio": 0.7401525032537286,
+        "projected_C_mm": -6.644557026355825,
+        "projected_S_mm": 0.000029057403519650067,
+        "proper_pose": true
+      },
+      "quadrature_strain_extrema": {
+        "values": {
+          "middle_min": -0.0011775091238913843,
+          "middle_max": 0.001640992682213932,
+          "exterior_min": -0.01263076911915579,
+          "exterior_max": 0.005616224798279734,
+          "interior_min": -0.005206666663549624,
+          "interior_max": 0.012520288604759655
+        },
+        "scope": "Original material quadrature at this nonstationary field; not a converged face-grid peak."
+      },
+      "radius": 0.0004631349613974985,
+      "last_accepted": {
+        "i": 6,
+        "x": "bae99e8c7087eac5f8cb63c07c5dd0c9a860a19656281e91a90897359c0ea159",
+        "d": "e93b0638959b455554ffe88cb7998c59fa73805544beeed47d35eec7447211bb",
+        "alpha": 0.0037067073782637012,
+        "residual": 0.23648004337323303,
+        "shift": 0.02857568174478876
+      },
+      "pending": {
+        "iteration": 7,
+        "alpha": 1,
+        "uniform_tiles_done": 1082,
+        "uniform_tiles_total": 2218,
+        "remaining": 1136,
+        "parent": [
+          "bae99e8c7087eac5f8cb63c07c5dd0c9a860a19656281e91a90897359c0ea159",
+          "e93b0638959b455554ffe88cb7998c59fa73805544beeed47d35eec7447211bb"
+        ],
+        "trial": [
+          "6e554576ff52ae9513fa716fcb9ec5767b28ff781ab2ef9c0a4f98607cf024c8",
+          "9bd4910292d7743b926dd9a88771c38a0f94ec43d502580ce784f216da955424"
+        ]
+      },
+      "quality_sources": [
+        {
+          "path": "results/runs/48295360203/extension-1-read-H040-soft-free270-actual-539-field-and-saved-material/output/H040_free270_measured_direction_quality_006.json",
+          "bytes": 7051,
+          "sha256": "837fe756c80a6bf1437430d34e9c90f7f28a796c3616ee4fc4d0bc81e2952506",
+          "git_blob": "7024654717ba7a6c61f74e72780fb24d6a46446c",
+          "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+        },
+        {
+          "path": "results/runs/48295360203/extension-1-read-H040-soft-free270-actual-539-field-and-saved-material/output/H040_free270_measured_direction_quality_007.json",
+          "bytes": 2307,
+          "sha256": "3e501e30e13424a49372ef84954b7c343a92d7b89cfa925eb01172e80813231a",
+          "git_blob": "a38e7e9888c47f61d45412757cb5cd4dfd29b433",
+          "ref": "71843c45f7e690d010c66a98e351f0fac36252d7"
+        }
+      ],
+      "independent_sources": {},
+      "faces": {},
+      "space_comparison": null,
+      "stationarity_passed": false,
+      "original_gates": "Original stationarity and independent source/face tests, then 2447 to 2453 adjacent exterior/interior comparison; old 2435 to 2447 differences 17.74906 and 17.48471 percent remain historical."
+    },
+    "H080_fixed_free50": {
+      "inherited_from": {
+        "document": {
+          "path": "results/source_receipts/four_held_fields_with_the_547_free50_readback_4f20805d.json",
+          "bytes": 66634,
+          "sha256": "5021261e6a5c24da4e90c17661e4fc5a47af37d10d57a4f461b18bb9df93244e",
+          "git_blob": "8eebd82fec9bcc4d8c9d6d08dd68f1199c8501f8",
+          "ref": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2"
+        },
+        "case": "H080_fixed_free50"
+      },
+      "actual_document": {
+        "path": "results/runs/48267852095/extension-1-read-H080-free50-530-total-gradient-field-and-material-cursors/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+        "bytes": 35563,
+        "sha256": "6cae5256c71fdabe87dc2a1796d9b6296ec53987c8c71e5eea33f430bb398fac",
+        "git_blob": "24b54c421ad78db50010ca08ee2726c3e643086a",
+        "ref": "6a4b6cd80672242a97ab340bd9a9273b03eb2474"
+      },
+      "accepted_steps": 47,
+      "current": {
+        "source_rule": "g5t1024_rect8",
+        "x_sha256": "357029f098b3a859cac4550cc0340317db94f0abf55913f74da2ae9f5ce72796",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "projected_inf": 0.0000762604351266939,
+        "constraint_residual": 6.661338147750939e-15,
+        "membrane_J": 0.00830668545748126,
+        "bending_J": 0.09298986338829346,
+        "shell_J": 0.10129654884577473,
+        "contact_J": 0.0003392890139233659,
+        "finger_J": 0,
+        "total_potential_J": 0.10163583785969808,
+        "finger_N": [
+          13.062908470983928,
+          13.06292182348868
+        ],
+        "finger_travel_mm": [
+          0,
+          0
+        ],
+        "upper_drive_torque_Nm": 0.406940759684883,
+        "lower_drive_torque_Nm": 0,
+        "drive_torque_Nm": 0.406940759684883,
+        "amplitude_ratio": 1.4048333860051385,
+        "proper_pose": true
+      },
+      "stationarity_passed": false,
+      "values_unchanged": true
+    },
+    "H080_soft_free275": {
+      "inherited_from": {
+        "document": {
+          "path": "results/source_receipts/four_held_fields_with_the_547_free50_readback_4f20805d.json",
+          "bytes": 66634,
+          "sha256": "5021261e6a5c24da4e90c17661e4fc5a47af37d10d57a4f461b18bb9df93244e",
+          "git_blob": "8eebd82fec9bcc4d8c9d6d08dd68f1199c8501f8",
+          "ref": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2"
+        },
+        "case": "H080_soft_free275"
+      },
+      "actual_document": {
+        "path": "results/runs/48259074655/extension-1-receive-H080-soft275-original-541-successful-reader-JSON/output/original_541_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+        "bytes": 42774,
+        "sha256": "4689827e7bb8fddaa932b8ff70e79d473b4b847b4596b740b2ce9381945eb34b",
+        "git_blob": "350eaf3a38cbbc76120bb20b242b964ec134a45b",
+        "ref": "7408acd8b3841f3d0d2fa35d022d2c733b9cfb32"
+      },
+      "additional_accepted_steps": 2,
+      "current": {
+        "source_rule": "g5t4096",
+        "x_sha256": "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+        "d_sha256": "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077",
+        "projected_inf": 1.6036664459733398,
+        "projected_l2": 2.213421561230654,
+        "constraint_residual": 2.7755575615628914e-16,
+        "membrane_J": 0.0040336942814406225,
+        "bending_J": 0.08367582768076899,
+        "shell_J": 0.0877095219622096,
+        "contact_J": 0.0002967162711797155,
+        "finger_J": 0.09143209366095423,
+        "total_potential_J": 0.17943833189434355,
+        "finger_N": [
+          9.466048343282141,
+          9.46605237991903
+        ],
+        "finger_travel_mm": [
+          9.562013171445708,
+          9.562012938236762
+        ],
+        "upper_drive_torque_Nm": -0.11036502924918004,
+        "lower_drive_torque_Nm": 0,
+        "drive_torque_Nm": -0.11036502924918004,
+        "amplitude_ratio": 0.31209207947114287,
+        "projected_C_mm": 1.348139707935907,
+        "projected_S_mm": 2.4560653197352633,
+        "proper_pose": true
+      },
+      "stationarity_passed": false,
+      "values_unchanged": true
+    }
+  },
+  "scientific_status": "All four current fields remain nonstationary. Accepted optimization steps and successful readers do not establish source, face, or spatial convergence.",
+  "scope": "Only the two H040 current fields are updated from their actual 539/540 physical archives and successful 555 readers. Other accepted results and the original convergence gates are reused."
+}

@@ -47,7 +47,8 @@ ORIGINAL=dict(run_id=47303600032,
 PRESERVATION_REQUEST=['parameters/preserve_H080_sync_M20_original_15826895782_with_identical_H0_bytes_4f20805d.json',
                       '00240e6c4baadd8f3d8846c5d8abc8ba4c1c934aa962467c3ae0c6267c1f2d62']
 CLONED=('original_identity','settings','check_backup','materialize')
-GLOBAL_REPLACEMENTS=(
+GLOBAL_REPLACEMENTS=('HERE','SCHEMA','ORIGINALS','REQUESTS')
+REPLACEMENTS=(
     ("    base,origin,root,prior,phys,base_x,base_d,frm,_,_=load_field(phase_plan,folder)\n",
      "    base,origin,root,prior,phys,frm,endpoint_registration=frame_access(phase_plan,folder)\n"),
     ("              and sf['original']==base['final'] and sf['augmented']==t['initial'] and raw(base_x)==origin['x_sha256']\n",

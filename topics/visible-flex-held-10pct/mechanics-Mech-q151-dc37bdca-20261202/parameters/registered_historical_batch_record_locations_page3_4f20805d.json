@@ -1,5 +1,5 @@
 {
-  "schema": "q151-immutable-historical-batch-record-locations-v1",
+  "schema": "q151-immutable-historical-batch-record-locations-v2",
   "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
   "source": "dd403dbb90088c9af8428efa49d846a727eeb37c",
   "entries": [
@@ -137,6 +137,38 @@
       660,
       "be32f954846a547f91946c14ce808b1809f5882a472701e6d93a2abfab8ab082",
       "56d0999f45be6fe3fe3ec376ec5c8c928c4ab62a"
+    ],
+    [
+      "notes/batch555_actual_H040_archives_and_exact_historical_batch_locations_4f20805d.json",
+      25054,
+      "51e26bc69e926954600765d2a45d2a80a46af6f6cab31cadc21e0e06bf63751a",
+      "bacbff734cc6e97306a5be98972e0cccf389d5e4",
+      674,
+      "7c2387751a6d6e7b0e089b601515d2c94e5c2ecafd61c424067cc86b2fcb98d2",
+      "596a5f8b90557d30f873656b54ca1b4d49f245ed"
+    ],
+    [
+      "notes/batch556_H060_actual_pose_rows_and_signed_field_comparison_4f20805d.json",
+      13350,
+      "f117d4478b91c40be900583b7cbd2dfb6e820294a73c08de6febf3a60350d5a0",
+      "aa0195620163999acad81471e31980cd6ab40f2a",
+      658,
+      "08348677fc812f23044ffc17a6baee98947a58a51a4d46c8a9961493826bc8f1",
+      "9a88387d293c10721b9c68fbe35d840c5da983d7"
+    ],
+    [
+      "notes/H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json",
+      27066,
+      "165ce7a14603cfd55455b23a64fd04f220bbd9869121e09155642b8d4aa2332f",
+      "d569009357aec49066634cb4adb0c1fecb86268e",
+      672,
+      "f6da4a39a9e11f4befc41577977457350395dce9083b3358809719c2019b03eb",
+      "5ddcde5d289973cb0412a794365a450b423daaed"
     ]
-  ]
+  ],
+  "entry_sources": {
+    "notes/batch555_actual_H040_archives_and_exact_historical_batch_locations_4f20805d.json": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2",
+    "notes/batch556_H060_actual_pose_rows_and_signed_field_comparison_4f20805d.json": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2",
+    "notes/H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json": "15c7cd2ee321c1383bce5f5c7c90407a43f678e2"
+  }
 }

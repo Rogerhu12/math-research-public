@@ -2,7 +2,7 @@
   "schema": "q151-H080-return310-signed-M20-frame-access-v1",
   "entry": [
     "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
-    "f3c59d0b64b5c777e740f756df1986a06393162b4702e2adfacb24655641c06d"
+    "f7f0b7623c4b78a094145adae2010c78982d799e1d2628647bb7f2efe07c1a1e"
   ],
   "consumer": [
     "scripts/contact_H080_measured_M20_phase_parent_4f20805d.py",
