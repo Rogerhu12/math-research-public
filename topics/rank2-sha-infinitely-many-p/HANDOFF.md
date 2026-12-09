@@ -37,3 +37,9 @@ run185（48424497764/job148734330981）六条完整补证均逐条推送成功�
 原T=ρ(g)的formal invariant line为Λ整自由秩一，有限图整商的谱恰0及所有奇导primitive字符；原首槽Δ的主字符值精确给N_p(−d)乘已付单位，并由全部非平图标整Cauchy插值以p^m逼近。没有增设第二Jacobi变量或将移位值认成原点。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 23:16:03 UTC，Actions run 48428738933 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2f1c7d06f8c41e6747ee03036b7ddd9f7287d143**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561补证：The full Rubin characteristic ideal and exact integral graph degree
+
+全部真奇导图标与原degree360 primitive-square、rank-zero reference及七cutoff相接，得完整整Λ理想(ℒ225)=(Y²Δ²)；BHKO Th1.5付μΔ=0，λℒ=2+2ord_s(F* modp)无小窗限制。实际有限负移采样给ℓ+vp(ℓ!)界，原Δ0非零仍须证。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 23:16:06 UTC，Actions run 48428738933 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fb60ec7c9d88971e4b7ea664d74a26148f7381cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。

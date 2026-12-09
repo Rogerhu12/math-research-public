@@ -345,3 +345,5 @@
 2026-12-09 22:51:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The genuinely unmarked norm-thirteen shell and its original and quadratic toric components。精确Actions模1009唯一原Q行证W(1,2δ)≠0及W(2,3)=−W(1,2δ)，未加flag的13壳=54w log_p3 log_p(16/3)恒非零。两行和为原Θ的−7−[τ]−[τ]⁻¹平移，差为13二次toric分量；新秩零曲E494325全Sha有限不代替原E225二阶非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 23:16:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The complete integral spectrum and every principal-character value of the original inert graph。原T=ρ(g)的formal invariant line为Λ整自由秩一，有限图整商的谱恰0及所有奇导primitive字符；原首槽Δ的主字符值精确给N_p(−d)乘已付单位，并由全部非平图标整Cauchy插值以p^m逼近。没有增设第二Jacobi变量或将移位值认成原点。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:16:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The full Rubin characteristic ideal and exact integral graph degree。全部真奇导图标与原degree360 primitive-square、rank-zero reference及七cutoff相接，得完整整Λ理想(ℒ225)=(Y²Δ²)；BHKO Th1.5付μΔ=0，λℒ=2+2ord_s(F* modp)无小窗限制。实际有限负移采样给ℓ+vp(ℓ!)界，原Δ0非零仍须证。完整源稿已逐字收录正式证明。
