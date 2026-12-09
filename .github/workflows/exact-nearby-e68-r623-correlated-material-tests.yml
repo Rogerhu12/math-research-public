@@ -1,0 +1,150 @@
+name: Read correlated physical source rows on directions of the R623 material trials
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-correlated-material-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: two-meridian-physical-interiors-${{ matrix.side }}-48222798908
+          path: ${{ runner.temp }}/fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: two-meridian-physical-traces-${{ matrix.side }}-48222798908
+          path: ${{ runner.temp }}/fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          artifact-ids: 16247041386
+          path: ${{ runner.temp }}/loads
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48199049729
+          name: two-negative-material-loads-48199049729
+          path: ${{ runner.temp }}/negative
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184588883
+          name: actual-r607-body-residual-48184588883
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48181474794
+          pattern: adaptive-reference-residual-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified
+      - name: Contract the two original physical sources on retained dyadic directions
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r623_correlated_material_tests.py" "$t/fields" "$t/loads" "$t/negative" "$t/results"
+          python "$PHYS/r623_native_material_flux_tests.py" "$t/fields" "$t/verified" "$t/actual" "$t/results"
+          cp "$t/bk-rules/"*.jsonl "$t/results/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: correlated-material-tests-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: sample
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      RULE_SIDE: both
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: correlated-material-tests-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48231037165
+          github-token: ${{ github.token }}
+          name: assembled-original-material-probe-actions-48231037165
+          path: ${{ runner.temp }}/earlier
+      - name: Include both original physical border rows on each direction
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r623_correlated_material_tests.py" join "$t/results" "$t/earlier" "$t/results/merged"
+          jq -sc 'sort_by(.utc)' "$t/results"/*/*.jsonl "$t/bk-rules/"*.jsonl | tee "$t/results/merged/actual-pulls.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assembled-correlated-material-tests-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/merged
+          if-no-files-found: error
+          retention-days: 7
