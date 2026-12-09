@@ -1,0 +1,70 @@
+name: Changed Frenet strip widths and common-cap clocks
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: ['.github/workflows/global-dec9-shortwidth-caps.yml']
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: width128, file: physical_width_mirror_gates.py, args: '128 280 256'}
+          - {id: width256, file: physical_width_mirror_gates.py, args: '256 560 512'}
+          - {id: clock96, file: short_cap_anisotropic_clock.py, args: '96 200 96 61'}
+          - {id: clock160, file: short_cap_anisotropic_clock.py, args: '160 320 160 101'}
+    steps:
+      - name: Pull main, compare and read the three current rules
+        shell: bash
+        run: |
+          git clone --quiet --filter=blob:none --sparse --depth=1 --branch main https://github.com/Rogerhu12/math-research-public.git rules
+          cd rules
+          git sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git fetch --quiet --filter=blob:none --depth=1 origin 399122ec09e684825d76d850988b2650ded6e9c2
+          git pull --ff-only origin main
+          date -u '+%Y-%m-%dT%H:%M:%S.%NZ' | tee ../read.utc
+          git rev-parse HEAD | tee ../read.head
+          paths=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          hashes=(b9484a599d60e395cafa7258690df32bca330fc2 ae89a2f979b9505f32f3c8fe44a30b97d63e249e 0fcd0958b4c11d310601a8add083087d6c038b90)
+          git diff --exit-code 399122ec09e684825d76d850988b2650ded6e9c2 HEAD -- "${paths[@]}"
+          for i in 0 1 2
+          do
+            test "$(git hash-object "${paths[$i]}")" = "${hashes[$i]}"
+            test "$(wc -c < "${paths[$i]}")" -le 100000
+            cat "${paths[$i]}"
+          done
+          echo "THREE RULES EXACT"
+      - name: Read checked small sources and complete the original cold budgets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          python -m pip -q install numpy scipy
+          mkdir source
+          cd source
+          python - <<'PY'
+          import base64,hashlib,json,pathlib,subprocess
+          for sha in ["f1ae7c01a1444e641de6342ad95a4e0019af645d","a723b1d3c116a18e00b41b76ec37d13a97c91d2c","b3c6d762c75a1dfe7d16c80b99951f2462dd2e94","56253e8bc8ce246ee9d6e657f45d8e107297853e","d5ed5976654adddd34ee8dfcb9c88badc4fa91d5"]:
+              data=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/blobs/'+sha]))
+              assert data['size']<100000
+              raw=base64.b64decode(data['content'])
+              assert data['size']==len(raw) and hashlib.sha1(('blob '+str(len(raw))+'\x00').encode()+raw).hexdigest()==sha
+              for name,v in json.loads(raw)['files'].items():
+                  pathlib.Path(name).write_text(v)
+          PY
+          python -u ${{ matrix.file }} ${{ matrix.args }} > ../result.jsonl
+          cd ..
+          wc -c result.jsonl
+          sha256sum result.jsonl
+          tail -c 1500 result.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-positive-cap-${{ matrix.id }}
+          path: |
+            result.jsonl
+            read.head
+            read.utc
