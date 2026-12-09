@@ -98,7 +98,7 @@ def wave_fields(B,frac0,frac1,step,x):
     return dt,v
 
 def packet(keys,tape,ckdir,weights,out):
-    nt,nodes=mesh_from(weights)
+    nt,nodes=mesh_from(only(weights.parent,'installed-weights.npz'))
     ck=json.loads((ckdir/'checkpoint.json').read_text());ep=ckdir/'endpoints.npz'
     direct=ck['identity']['direction'];sn=direct=='south-to-north'
     if ck['end']!=3930 or digest(ep)!=ENDPOINT[direct] or ck['endpointSHA256']!=ENDPOINT[direct]:raise ValueError('wrong wave')
