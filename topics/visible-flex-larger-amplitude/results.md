@@ -107,3 +107,5 @@
 - [R1500](results/R1500-thick-eccentric-sphere-movie-and-its-intrinsic-distance-exclusion.md): an entire strong-C² sphere movie has reach>=1,D0<9.8,material>.215D0 and genuine broad-region image change; the same input has a strict registered common-metric operator gap>.240, with an exact-path re-registration obstruction.
 
 - [R1501](results/R1501-exact-rational-sign-obstruction-for-the-original-boosted-endpoints.md): both original boosted words have exact opposed/aligned positive-K witnesses, robust under small registered C² endpoint corrections and full ambient O(3). No quantitative ppm or arbitrary-registration bound; the original R1475 m* remains a separate compatible input.
+
+- [R1502](results/R1502-initial-thickness-forces-congruent-rotational-ends.md): same radial-material rotational ends with compatible positive-K signs are congruent under strict INITIAL D0/reach room; final diameter may grow and the middle may be nonrotational. Separate whole thick axis movie is certified by34000 boxes but fails the exact sign gate.
