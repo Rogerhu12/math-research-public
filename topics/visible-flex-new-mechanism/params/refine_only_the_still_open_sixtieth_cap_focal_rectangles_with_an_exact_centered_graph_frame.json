@@ -1,0 +1,90 @@
+{
+  "reference_run": 48349407988,
+  "original_continuous_focal_run": 48353324222,
+  "independent_far_products_run": 48354504485,
+  "root_counts": [
+    {
+      "group": 0,
+      "root_patches": 10400,
+      "visited": 3207770,
+      "positive": 1602261,
+      "retained": 6824,
+      "strict_failed": 0,
+      "job": 148479576978,
+      "artifact": 16309747968
+    },
+    {
+      "group": 1,
+      "root_patches": 10400,
+      "visited": 3207734,
+      "positive": 1602158,
+      "retained": 6909,
+      "strict_failed": 0,
+      "job": 148479576734,
+      "artifact": 16311045009
+    },
+    {
+      "group": 2,
+      "root_patches": 10400,
+      "visited": 3207432,
+      "positive": 1602246,
+      "retained": 6670,
+      "strict_failed": 0,
+      "job": 148479576392,
+      "artifact": 16308529748
+    },
+    {
+      "group": 3,
+      "root_patches": 10400,
+      "visited": 3207840,
+      "positive": 1602132,
+      "retained": 6988,
+      "strict_failed": 0,
+      "job": 148479575894,
+      "artifact": 16310202867
+    },
+    {
+      "group": 4,
+      "root_patches": 10400,
+      "visited": 3207840,
+      "positive": 1602131,
+      "retained": 6989,
+      "strict_failed": 0,
+      "job": 148479576478,
+      "artifact": 16310856142
+    },
+    {
+      "group": 5,
+      "root_patches": 10400,
+      "visited": 3207444,
+      "positive": 1602241,
+      "retained": 6681,
+      "strict_failed": 0,
+      "job": 148479576534,
+      "artifact": 16311356201
+    },
+    {
+      "group": 6,
+      "root_patches": 10400,
+      "visited": 3207746,
+      "positive": 1602156,
+      "retained": 6917,
+      "strict_failed": 0,
+      "job": 148479576593,
+      "artifact": 16309964375
+    },
+    {
+      "group": 7,
+      "root_patches": 10400,
+      "visited": 3207774,
+      "positive": 1602260,
+      "retained": 6827,
+      "strict_failed": 0,
+      "job": 148479576625,
+      "artifact": 16310169953
+    }
+  ],
+  "retained_total": 54805,
+  "new_grouping": "split each set of returned addresses by parity of (ring+angle/8); exact centered-graph focal pencils",
+  "new_source_commit": "d04f34dde8b31c5c91b373fa92f4aa028e6d20d5"
+}
