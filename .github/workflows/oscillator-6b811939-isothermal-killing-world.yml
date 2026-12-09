@@ -1,0 +1,65 @@
+name: Compute inverse material conformal coordinates on the complete mirror world
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-isothermal-killing-world.yml']
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        action: [isothermal]
+    steps:
+      - name: Read current repository and subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Run the entire cold budget and report the small terminal receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLD_ACTION: ${{ matrix.action }}
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, sys, tempfile, urllib.request
+          REPO = "Rogerhu12/math-research-public"
+          
+          def oid(data):
+              header = b"blob " + str(len(data)).encode() + b"\0"
+              return hashlib.sha1(header + data).hexdigest()
+          
+          def fetch(key):
+              request = urllib.request.Request("https://api.github.com/repos/" + REPO + "/git/blobs/" + key,
+                  headers={"Authorization":"Bearer " + os.environ["GH_TOKEN"], "User-Agent":"oscillator-cubic-cold"})
+              with urllib.request.urlopen(request, timeout=90) as response:
+                  data = base64.b64decode(json.load(response)["content"])
+              assert oid(data) == key, key
+              return data
+          
+          with tempfile.TemporaryDirectory() as work:
+              folder = pathlib.Path(work) / "circle_front"
+              folder.mkdir()
+              mode = os.environ["COLD_ACTION"]
+              for key in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","e31b0090c6f334ea92b8e8ff302417dbb72a266a","ce4f0814465c82c915c6debc7e725c41f36f5e03"]:
+                  for name, code in json.loads(fetch(key))["files"].items():
+                      if name.endswith(".js"):
+                          assert pathlib.PurePath(name).name == name
+                          (folder / name).write_text(code, encoding="utf-8")
+              entry, action = "mixed_isothermal_cold.js", mode
+              print("Verified four immutable pure source packages", entry, action, flush=True)
+              command = ["node", "--max-old-space-size=7500", str(folder / entry)]
+              result = subprocess.run(command, cwd=folder, stdout=subprocess.PIPE)
+              if result.returncode:
+                  sys.exit(result.returncode)
+              print(result.stdout.decode(), end="")
+              print("stdout", len(result.stdout), hashlib.sha256(result.stdout).hexdigest())
+          PY
