@@ -1,0 +1,8 @@
+{
+  "source_commit": "7b9752c5ae781ac4465f23d71e4eaf67cba0f1e9",
+  "retained_current_manifest": "results/runs/48364560291/extension-1-read-H060-M28-complete-84-natural-batches-and-33-final-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2423,
+  "tracked_directory_before_bytes": 199991837,
+  "registry_sha256": "28648d878d282a14ac5feb95c460438bbe21448332172f26bf6dd2e206c61f94"
+}
