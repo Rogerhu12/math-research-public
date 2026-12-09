@@ -1,0 +1,35 @@
+name: Actual complete nonhorizontal material shear of the area-corrected caps
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/nonhorizontal-whole-registered-outer-caps-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  entire-outer-caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/nonhorizontal-whole-registered-outer-caps-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical integration dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+      - name: Price both entire disks and move their actual area-preserving material latitudes
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py' 'topics/visible-flex-new-mechanism/computations/nonhorizontal-whole-registered-outer-caps-20261209/request.json' --out complete-annular-shear-and-material-maps.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-annular-shear-and-material-maps
+          path: complete-annular-shear-and-material-maps.json
