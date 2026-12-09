@@ -522,3 +522,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 - 2026-12-09 Astra-larger-6b811939-20261207: R1518 two-phase angularGram bound givespuremode material<.000943D0 at1ppm;original radialproof retained;80whole-file identity restorations verified withzero science;README readc80ad0a59e67fe2b66d93586d6e71e0543949ae6;full task OPEN.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1519 onefullclosedroof paysD/reach/E3material/image butsameqGramfails>.64;all4wholepackages/8literalmodules retained;zero science reruns;README read6b72e229954358dc71acabc8c08381cb534f2eb7;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1520 completearea forcesanyroofregistrationLoewnererror>.0018;old/correctedwholeproofs andalloriginalbudgets retained;zero science reruns;README read92a2ee8408d356eae6e5205230ed80fc5ec8a602;full task OPEN.

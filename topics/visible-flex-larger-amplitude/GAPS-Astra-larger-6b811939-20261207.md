@@ -39,3 +39,5 @@ R1517 restricts the pure one-mode vertical witness at k2 and specified compensat
 R1518 excludes the entire specified compensated pure angular-mode phase orbit at1ppm through two true angular Gram values:material/D0<.000943 for everyk>=2. Nonlinear spatial responses anddifferent common-g paths are outside the formula;they are the active construction problem. This is not a general amplitude bound for approximate closed flexible surfaces.
 
 R1519 supplies one actual complete thick,macroscopicallymoving andimage-changingclosedC²movie,includingexplicitregularmaterialpoles. Itsownfullmetricfailsstrongly atthespecifiedq registration(error>.64). Thiswholegeometrydoesnottransfer tonewcommon-g capinputs. The remainingtask isonebody meetingbothgeometryandmetric simultaneously.
+
+R1520 closes the relabeling repair for the precise R1519roofimages:wholearea forcesLoewnererror>.0018 underanyindependentmaterialdiffeos. The newactualworldcapinputs aredifferentbodiesandmustpaythewholemetric/geometryafresh. Thisresultisnotaglobalimpossibilitytheorem.

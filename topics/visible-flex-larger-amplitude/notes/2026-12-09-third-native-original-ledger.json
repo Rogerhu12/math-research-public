@@ -99,6 +99,23 @@
         ]
       ],
       "restorations_rechecked": 80
+    },
+    "R1519": {
+      "commit": "ef75a6b2ad3a8bdaa617c0a4a22007408db19d63",
+      "run": 48409367542,
+      "job": 148680384173,
+      "topic_bytes": 199737582,
+      "reads": [
+        [
+          "2026-12-09T21:28:24Z",
+          "6b72e229954358dc71acabc8c08381cb534f2eb7"
+        ]
+      ],
+      "source_closure": {
+        "packages": 4,
+        "literal_files": 8,
+        "scientific_executions": 0
+      }
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -133,7 +150,19 @@
     "R1518_independent_review": "SP independently verified angular cancellation, two true phase ratios, pointwise amplitude comparison and actual antipodal D0 bound,2026-12-09T21:22UTC.",
     "three_moment_speed_source": "c9ab484d37c88c926cf83c044fb4859f6265574f",
     "three_moment_speed_all2304plus18": "a93b5318b478d0323645817da91fd4d8e16b8b4c",
-    "three_moment_speed_scope": "All2304physicalwords and18area-clockfullgrid audits completed in V8 withoutnewpull. Threeexactmoments/endpoints/truearclength/wholeclosedbodypaid;257samplemacro>.2,45samplethick/support,zerojointpasses;bestthickmark.04305D. MacroindependentCD40.31..225.48,area-clockGram.716..909. Differentmultiplemoment/Killingresponsepending."
+    "three_moment_speed_scope": "All2304physicalwords and18area-clockfullgrid audits completed in V8 withoutnewpull. Threeexactmoments/endpoints/truearclength/wholeclosedbodypaid;257samplemacro>.2,45samplethick/support,zerojointpasses;bestthickmark.04305D. MacroindependentCD40.31..225.48,area-clockGram.716..909. Differentmultiplemoment/Killingresponsepending.",
+    "proper_length_planar_Killing_proof": {
+      "blob": "d880e3d6e4f8d03f6efa10b4730a2f045512015d",
+      "bytes": 2809,
+      "root_review": "ExactC2proofandinverse-quadraticformtwoactualphasefloorchecked. Sameproper-lengths/verticalplanarmeridiansonly,notarbitraryorbits."
+    },
+    "new_22control_actual_DN": {
+      "source": "041e8107c2bae721b592c6c22d61a980fcb85b2a",
+      "bytes": 6380,
+      "trigger": "54896139f2781b51a1bd23cb0ba72819b0869959",
+      "budgets": "3x12 and3x17,independent123x74/191x110;pending",
+      "scope": "Actualnonlinearpositions/fulltworemainingareaclockrows;notclaimedcommongbeforeconvergence."
+    }
   },
   "osc": {
     "whole_roof_proof_and_volume_source": "5273aaf13c35752f3ab6517f7abc57eedb2239b8",
@@ -209,7 +238,39 @@
     "new_pole_corrected_run": {
       "trigger": "c67ff8040a98a311e7e6926701e2e4ee3d64174c",
       "run": 48409053935,
-      "scope": "Samewholeliteralinputsand18originalbudgets;onlyexpectedUTF8bytecountcorrected. Awaitoriginaltermination."
+      "scope": "Samewholeliteralinputsand18originalbudgets;onlyexpectedUTF8bytecountcorrected. Awaitoriginaltermination.",
+      "completion": "All18budgetsterminated:12coarseDirsolvedwithlargeDN;6fineellipticityrejectionsfromnumericKinterpolation retained. NewlogKrepresentation is separatelydeclared."
+    },
+    "roof_all_registration_area_proof": "72e0f25e28d29a84ed61bd6579f23ab9307d9ea3",
+    "roof_all_registration_scope": "R1520 area0-area1>.072,eacharea<20,epsilonLoewner>.0018 underanymaterialdiffeosforonlythesephysicalimages. Oldpreliminaryconvexitypremisefixedbypositive-supportregular-paralleldegreeproof;identicaloriginalsource/returnsretained.",
+    "new_pole_logK": {
+      "run": 48409446002,
+      "job": 148680673220,
+      "read": [
+        "2026-12-09T21:28:10.990698699Z",
+        "8f1738e9bbe7b9b06b151d62d1ef2bef8ca0b9a0"
+      ],
+      "rules_unchanged": true,
+      "complete_budgets": 12,
+      "north_DN": [
+        0.40834,
+        0.11283,
+        1.81868
+      ],
+      "south_DN": [
+        0.34852,
+        0.12701,
+        0.44824
+      ],
+      "world_Gram_range": [
+        0.02968,
+        0.04917
+      ],
+      "scope": "AllfullDircompleted;DNandworldseamfail. Correctednumericalrepresentationnotrelabelledasoriginalfinecompletion."
+    },
+    "new_shared_conformal_DN": {
+      "trigger": "813f4f36ab08f9bd6e819ec0bf0acfb01dd1d087",
+      "scope": "16compactsharedgcoefficients/side,3states,Knew=e^-2f(K-Laplacianf),exacthardcollar/polegermfrozen;actualDNsensitivities,4positiveWbranchseeds,8steps/sideplusindependentwholegrid.Pending."
     }
   },
   "glo": {
@@ -250,7 +311,13 @@
     "whole_adapter_bytes": 52743,
     "pole_geodesic_scope": "Two original27word grids and original brentq failure retained. New positiveK/PMP/projection necessary gates pass numerically for actual changedg;fullspacecaps pending.",
     "adapter_budget": "Bothsides96x512x192 and160x960x384 complete;mincollarJac>.9676,endcircleJac>.5946,Kmax2.569426,boundaryr errors .00335 to .00007048,kgerrors .00815 to .001203 are numerical.",
-    "whole_adapter_bytes_previous_report": 52740
+    "whole_adapter_bytes_previous_report": 52740,
+    "all_direction_Gauss_complete": {
+      "blob": "4b157c1c9d7b566cbe72ac998a3278ac69cb52f7",
+      "bytes": 18417,
+      "budgets": "1025/4097directions times6actualstates;complete",
+      "scope": "Allnecessarylinearprojectiontestspositive numerically. ExactD2symmetryofpositiveGaussmarginal/couplingconvexsetreducesverticalV0membershiptoverticalinterval;doesnotprovefilling."
+    }
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {

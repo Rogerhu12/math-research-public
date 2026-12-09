@@ -161,3 +161,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1519 — one full closed roof pays geometry but fails its true metric
 
 [Complete proof](results/R1519-complete-closed-roof-geometry-and-true-metric-failure.md),scripts/r1519. Explicit strong-C² closed movie has actualinitialD0<2.83,reach>=.285 alltime,fullE3material>.57 andwholevolumechange>.13 givingpositiveimagequotient. The samephysicalbody's angularGram atfilletend forcesanycommong relativeerror>.64 atitsstatedregistration. Newwholeheightcover.04 payssidechart z_s>.38;allpoles/joins/true6jets andglobalnormaloffsettube areincluded. Fourwholeoriginalpackages/eightliteralmodules retained;bandcoldreconstructionexplicitlydistinguishedfromlostsourceoriginalreturns. Source-onlyverification,zero science reruns. FullREADMEgoalOPEN.
+
+## R1520 — whole area excludes every re-registration of the roof endpoints
+
+[Complete proof](results/R1520-whole-area-excludes-all-roof-metric-registrations.md),scripts/r1520. ExactlyR1519imageshavearea0−area1>.072 andeacharea<20;anyindependentmaterialdiffeosandcommongthereforerequireLoewnererror>.0018. Threeentrywiseerrorsing-orthonormalframeforceeta>.0009;arbitraryskewchartsneedconditioning. Correctedregularparallel/support/degreeargumentremovesunprovedconvexity. Bothwholeold/correctedproofs,identicalkernels/fullreturns andindependent8192/16384volumechecksretained. Source-onlyclosure4packages/4modules,zero science reruns. Changedphysicalcapsremainopen.
