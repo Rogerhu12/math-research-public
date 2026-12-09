@@ -1,6 +1,6 @@
-# The actual northern relative increment with every nonzero intermediate order
+# The actual northern relative increment with every angular order
 
-For the complete northern physical potential at the original R607 field, every nonzero angular order can participate in the exact relative propagation. The high compression of its weighted relative increment has a strictly negative real part and a bounded inverse. The two temporal carriers, both angular signs, the full actual time and density changes, and every material seam remain in the operator.
+For the complete northern physical potential at the original R607 field, every angular order can participate in the exact relative propagation. Sections 1–5 prove the estimate with all nonzero orders; Section 6 restores both physical zero-frequency columns with the same final constants. The high compression of its weighted relative increment has a strictly negative real part and a bounded inverse. The two temporal carriers, both angular signs, the full actual time and density changes, and every material seam remain in the operator.
 
 Let \(P\) be any Fourier mask contained in the nonzero angular modes, and let \(\Pi_J\le P\) be any submask supported on \(|j|\ge J\). On the full \(P\) space define
 \[
@@ -205,4 +205,158 @@ An independent review checked the two-angular-sign sawtooth estimate, both weigh
 
 Before this continuation, root personally read the actual partial-checkout/pull receipt at 2026-12-09 13:13:39.289448 UTC, HEAD 149cadbfc8f92a38664183202b8f08c1cca15ca9, run48227060959/job148324013549. The root and topic instruction blobs were unchanged at b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12.
 
-The result removes all **nonzero** low-return exclusions from this local fixed-optical-time relative increment. The zero angular component has a different physical normalization and is not covered by \({\cal W}\ge6{\cal D}>0\). The true changes between fixed-optical-time leaves and material slices, the rest of the optical path, both original physical endpoint maps, and the full finite matching operator still require their own complete estimates. In particular this local inverse does not stand for the full Gauss inverse or the strong nonlinear existence ball.
+The result so far removes all **nonzero** low-return exclusions from this local fixed-optical-time relative increment. The next section supplies the two actual mean columns without using an artificial positive lower bound for their angular order.
+
+
+## 6. Both physical means: a symplectic change only at zero
+
+The same table in the theorem holds for the **complete angular space**, including both original zero-frequency temporal columns at every intermediate insertion. The exact outside operator remains (1), with the original Wronskians and original propagators. No norm of an artificial mean extension is substituted at either observed end.
+
+### 6.1 The actual zero-frequency columns near the northern root
+
+Use the genuine mean columns in [R629, equations (7) and (10)](../results/R629-the-complete-analytic-regular-parent-and-its-returning-history-buffer.md) and the Wronskian normalization in [R630, equation (2) and its pressure-impulse formula](../results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md). In the inward northern clock \(r\), \(0<r\le s_0\), the conjugate pair has amplitudes
+\[
+ a_{0,\rho}(r)=
+ {\mathbb E}\left(\frac{1-w_\rho}{1-Vw_\rho}\right)^\nu,
+ \quad w_\rho=e^{-2i\rho\Omega r},\quad
+ V\sim{\rm Beta}(\nu,1-\nu),\quad \nu=1/6,\quad\Omega<4.59 .
+                                                               \tag{14}
+\]
+The carrier \(e^{ij u_\sigma}\) equals one at \(j=0\). There is no additional \(e^{\pm i\Omega r}\) factor. Formula (14) uses the original continued branch, which on this real inward interval equals the difference of the two principal logarithms. Its two values are complex conjugates. The actual positive mean Wronskian satisfies \(W_0>.63\).
+
+The comparison \(V_1\) is the specified unit-amplitude height-form evolution on this original two-coordinate space. At zero its two height entries are both one; the original \(\Sigma\) and \(W_0\) still define its Hamiltonian generator. No Wronskian is reconstructed from derivatives of those identical comparison heights. The true evolution \(V_a\) keeps both independent physical beta columns in (14).
+
+The beta expectation in (14) obeys
+\[
+ {\mathbb E}(1-V)^{-\nu}
+ =\frac{{\rm B}(\nu,1-2\nu)}{{\rm B}(\nu,1-\nu)}
+ \le1+\frac{\nu}{1-2\nu}=1.25.                            \tag{15}
+\]
+For a direct proof subtract the two beta integrals. The numerator difference is
+\[
+ \int_0^1v^{\nu-1}(1-v)^{-2\nu}
+                 [1-(1-v)^\nu]\,dv
+ \le\int_0^1(1-v)^{-2\nu}\,dv=\frac1{1-2\nu};
+\]
+here \(1-(1-v)^\nu\le v\), and the denominator is at least \(1/\nu\). Since
+\(|1-w_\rho|\le2\Omega r\) and \(|1-Vw_\rho|\ge1-V\), this proves
+\[
+ |a_{0,\rho}(r)|
+ \le1.25(2\Omega r)^{1/6}<.23.                            \tag{16}
+\]
+
+There is also a strict sector bound for the same actual amplitude. For unit \(w\) and \(0\le v<1\),
+\[
+ \operatorname{Re}\frac{1-w}{1-vw}
+ =\frac{(1+v)(1-\operatorname{Re}w)}{|1-vw|^2}\ge0 .
+\]
+On this real interval the quotient lies in the right half-plane, and the indicated logarithm difference has argument between \(-\pi/2\) and \(\pi/2\). Its \(\nu\)-power lies in the convex sector of half-angle \(\pi/12\). A positive beta average remains in that sector. Consequently
+\[
+ |\operatorname{Im}a_{0,\rho}|
+ \le\sin(\pi/12)|a_{0,\rho}|<.259|a_{0,\rho}|.             \tag{17}
+\]
+The elementary identity \(\sin^2(\pi/12)=(2-\sqrt3)/4\) gives the exact rational check used below. Equations (16)–(17) hold over the whole stated collar, including the limit at zero.
+
+### 6.2 A constant change preserving the exact temporal form
+
+On the zero pair write \(q=(z_++z_-)/\sqrt2\), \(p=(z_+-z_-)/\sqrt2\). In these coordinates \(\Sigma\) exchanges \(q\) and \(p\). Define \(T_0\) by
+\[
+ (q,p)\longmapsto(tq,t^{-1}p),\qquad t=.32,
+\]
+and put \(T=I\) on every nonzero angular order. Then
+\[
+ T^*\Sigma T=\Sigma,\qquad T^{-1}\Sigma=\Sigma T^*.       \tag{18}
+\]
+This is a fixed invertible change of the same two mean coordinates. It discards neither their height nor their pressure.
+
+Set
+\[
+ \widetilde D=\max(1,|{-i\partial_u}|),\qquad
+ \widetilde{\cal W}_0=6I_2,\quad
+ \widetilde{\cal W}_j={\cal W}_j\ (j\ne0).
+\]
+Thus \(\widetilde{\cal W}\ge6\widetilde{\cal D}\), where \(\widetilde{\cal D}\) has two temporal copies of \(\widetilde D\). The original generator has the exact similarity
+\[
+ \widetilde G_\sigma=T^{-1}G_\sigma T
+ =i\Sigma\widetilde{\cal W}^{-1/2}
+       \widetilde{\cal H}_\sigma^*M_U\widetilde{\cal H}_\sigma
+       \widetilde{\cal W}^{-1/2},
+ \quad
+ \widetilde{\cal H}_\sigma
+ ={\cal H}_\sigma{\cal W}^{-1/2}T
+                         \widetilde{\cal W}^{1/2}.        \tag{19}
+\]
+All matrices in (19) are the displayed actual ones. The new value \(6\) at zero is only a factorization of the same operator.
+
+If the original zero pair is \((a,\overline a)\), its two transformed height coefficients are
+\[
+ \sqrt{6/W_0}\left(t\operatorname{Re}a
+                   \ \pm i\,t^{-1}\operatorname{Im}a\right).
+                                                               \tag{20}
+\]
+For the plane map \(a=1\), their squared moduli are less than
+\[
+ \frac6{.63}(.32)^2<1.
+\]
+For the true map, (16)–(17) give squared moduli less than
+\[
+ \frac6{.63}(.23)^2
+       \left[(.32)^2+\left(\frac{.259}{.32}\right)^2\right]
+ <(.62)^2.
+                                                               \tag{21}
+\]
+The full transformed plane height still has norm at most \(\sqrt2\); the full transformed true height still has norm at most \(\sqrt2(1.24)\). The zero coefficients in fact satisfy stronger bounds than required. All these Fourier diagonals commute with powers of \(\widetilde D\).
+
+### 6.3 The multiplier estimate with zero input and output
+
+For a smooth real \(f\), the full angular norm now satisfies
+\[
+ \|\widetilde D M_f\widetilde D^{-1}\|\le2A+L.
+\]
+Indeed \(\|\widetilde Dh\|_2\le\|\partial_u h\|_2+|\widehat h(0)|\). The derivative part costs \(A+L\), and its actual mean costs at most \(A\). Interpolation therefore replaces (2) by \(\sqrt{A(2A+L)}\).
+
+The sawtooth calculation also keeps both zero input and zero output. Use \(w_0=1\), \(w_n=|n|^{-1/2}\) otherwise. Each nonzero Schur row or column has one additional zero entry, with weighted size at most \(1/(2\pi)\). The new zero row has sum at most \(3/\pi\); the new zero column has sum at most
+\[
+ \frac{1+(1/2-\beta)^{-1}}{\pi}.
+\]
+The first follows by bounding \(\sum_{n\ge1}n^{-3/2}\le3\); the second follows from
+\(\sum_{n\ge1}n^{\beta-3/2}\le1+(1/2-\beta)^{-1}\).
+The complete commutator is thus bounded by
+\[
+ \frac{(1/2-\beta)^{-1}+5/2}{\pi}.
+\]
+After adding the ordinary sawtooth norm \(1/2\), the full directed multiplier norm is still less than \(320\) at \(\beta=.499\). The adjoint gives the other direction, including its zero column.
+
+The unchanged complete physical integrals (6)–(7) consequently give
+\[
+ \int \widetilde b_\beta
+ \le
+ \sqrt{(2.733+V_*/2)
+       [\,2(2.733+V_*/2)+5423+V_*\,]}
+       +320V_* .
+\]
+With the height bounds (20)–(21),
+\[
+ 2(1+1.24^2)\int\widetilde b_\beta<620,\qquad
+ \int\|\widetilde G(t)\|\,dt<2.312.                       \tag{22}
+\]
+The square-root interpolation changed; the actual verified constants did not. In particular no exponential of a fictitious large zero-mode norm is charged.
+
+### 6.4 The outside operator is exactly the original full one
+
+Let \(\widetilde K=T^{-1}KT\), and
+\(\widetilde E=\widetilde{\cal W}^{1/2}\widetilde{\cal D}^{1/6}\).
+On the observed high space \(T\), \(\widetilde{\cal W}/{\cal W}\), and \(\widetilde{\cal D}/{\cal D}\) are all the identity. Thus
+\[
+ \Pi_J\widetilde E[-i\Sigma(\widetilde K-I)]
+                  \widetilde E\Pi_J
+ =
+ \Pi_J E[-i\Sigma(K-I)]E\Pi_J .                           \tag{23}
+\]
+Equation (23) is an exact equality before any estimates. It does not pay \(\|T\|\) at an outside endpoint. Its first ordered term is still exactly (13), since there is no intermediate frequency in that term.
+
+Apply the full ordered endpoint argument (11)–(12) to (19), using \(\widetilde{\cal D}\ge I\) and (22). Every angular order, including both true mean columns, is now present between every pair of insertions. The same three fees and the same first-insertion margin prove the table for the actual full operator on the right side of (23). The bounded-range argument proves the same actual three inverse bounds.
+
+The [mean-inclusive rational verifier](2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs) at commit f94fa15396c5d03e85ce163ab162f6161eda453d checks 23 strict rational gates. Besides the complete physical and ordered-history gates, it verifies the actual zero amplitude, its sector, both transformed height bounds, and the full sawtooth estimate. The proof used the exact original beta law and original \(W_0>.63\); the mean columns were not replaced by artificial constant solutions.
+
+The remaining interface is to the actual material-leaf maps, the rest of the optical path, both original boundary graphs and the full finite matching operator. The all-angular relative increment established here is local to the stated genuine northern optical collar. A high inverse for this relative increment still does not assert that the complete Gauss boundary system or its strong nonlinear equation has been solved.
