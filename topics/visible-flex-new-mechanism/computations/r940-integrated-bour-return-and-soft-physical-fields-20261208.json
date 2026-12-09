@@ -1,5 +1,5 @@
 {
- "entry": "anchored_positive_physical_pairs.py",
+ "entry": "continuous_rational_high_points.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -804,13 +804,17 @@
   "anchored_positive_physical_pairs.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_fit_a_globally_positive_mark_preserving_material_registration_and_true_endpoint_mean_tensor_to_the_positive_aligned_torus.py",
    "cea5f1e5b434acaae376d54d72522708d4bf4a10"
+  ],
+  "continuous_rational_high_points.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_locate_continuous_focal_and_two_distinct_normal_ball_material_feet_on_the_positive_rational_aligned_torus.py",
+   "8ca0d8df1f6738867af6baa3252e2363bc3402f7"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Use the finite geometry-passing unbowed pairs and fit a marked all-time positive material registration against one smooth endpoint-mean tensor",
+ "subject": "Refine material, time and remote second-foot coordinates of the unbowed geometry gate using the already saved 1248-time physical bank",
  "additional_previous": [
   [
    16261019652,
