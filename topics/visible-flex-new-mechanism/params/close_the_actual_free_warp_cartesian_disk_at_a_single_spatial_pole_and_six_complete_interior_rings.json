@@ -1,0 +1,21 @@
+{
+  "source": "5beec03476a3c54881fdb3ecde59487f920d9ef8",
+  "prior": 48384405274,
+  "prior_artifact": 16324784846,
+  "prior_sha256": "bb1497b78b3e52dae536142b9acde42b44f1426914dcfe115d8b6b5d97ab3fa6",
+  "real_rim": 48365132421,
+  "physical_world": 48368042985,
+  "positive_weights": [
+    7,
+    21,
+    52
+  ],
+  "ring_fractions": [
+    0.13,
+    0.27,
+    0.43,
+    0.6,
+    0.76,
+    0.89
+  ]
+}
