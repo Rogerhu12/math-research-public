@@ -261,3 +261,5 @@
 2026-12-09 20:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557。真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 20:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 20:23:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：The complete parent trace and its true supersingular derivative weights。原degree-p trace的全部h位由真实U_p/Cartier给出，低多项式像恰为J⁻¹F_p[v]≤m+1。完整Qp端点等cusp值减m个实际root导数和；全trace零另需J|Qp′及Qp(1)=0，未把corner零当全零。完整源稿已逐字收录正式证明。

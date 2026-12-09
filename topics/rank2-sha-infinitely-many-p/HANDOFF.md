@@ -21,3 +21,9 @@
 真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 20:14:32 UTC，Actions run 48395294287 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **072182a42374801ada778d340e17c41c5ceb9936**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557补证：The complete parent trace and its true supersingular derivative weights
+
+原degree-p trace的全部h位由真实U_p/Cartier给出，低多项式像恰为J⁻¹F_p[v]≤m+1。完整Qp端点等cusp值减m个实际root导数和；全trace零另需J|Qp′及Qp(1)=0，未把corner零当全零。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 20:23:02 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ee1b643f1bda4458df5f990f7717344a6350da9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
