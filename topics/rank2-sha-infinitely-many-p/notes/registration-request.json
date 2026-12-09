@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "894a702f9c8002fa01087efb7018a8cc84d0f58c",
+  "reviewed_commit": "9726cca5fa98126f0312dc51e9e05ee3328b49a7",
   "entries": [
     {
-      "number": 1460,
-      "source": "notes/2026-12-09-the-complete-dyadic-and-ternary-decomposition-of-the-good-seven-neighbours-of-the-two-ordinary-periods.md",
-      "source_blob": "e446eb52df92715fefaddffa6f19e01ecbeb26f6",
-      "result": "results/R1460-the-complete-good-seven-relation-with-all-old-and-study-prime-angular-components.md",
-      "title": "范数七的完整Hecke关系及全部旧位与研究素角分量",
-      "summary": "对原B5∞两period实枚举两个轴与两组三邻，逐项算π−50的二进五行和π10的两低六高、三进共同相及五进乘子。完整Hecke式保留每个旧toric角色对应的研究素μ6投影，且投影在两实际Möbius核复合之后；原曲线名单只占平凡角块。两个轴扣除后系数2、−3，额外角核的十二微分严格独立，非平角需要至少9或16阶tame角色。因此已有原坏条件和普通wild零不能删掉这些真实项；仍须对完整原积分取得非零。"
+      "number": 1461,
+      "source": "notes/2026-12-09-two-residual-projective-ordinary-packets-on-the-same-compact-ternary-group.md",
+      "source_blob": "88111ce970fae0bd30a4a18e73440b0c9117657c",
+      "result": "results/R1461-two-residual-ordinary-packets-and-the-full-compact-ternary-first-jet.md",
+      "title": "两残余普通包与固定研究轴上的完整三进首阶项",
+      "summary": "用原正六倍权矩校准π−40、π100两低高行的非零转移比例，保留全部2/3/5标。CM范数自扭进一步使仅3处负行列式分量在原分裂研究素整树上恒零，所有角核同时消失；正行列式不获此结论。若E−648、E−200原通常主部无限，π−40整个GL2(Z3)紧轨在固定单位环上的质量与首对数为零。四变量真实余项因此遮蔽π100高行的非零质量，正六权会改变测试。E[2]三非平角色压回原二进线各为1/3，不能分离前条双项。主目标非零仍未完成。"
     }
   ]
 }
