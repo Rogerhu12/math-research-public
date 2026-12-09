@@ -1,0 +1,25 @@
+{
+  "source": "730af552883b10b03de652a148e9605713781637",
+  "actual_parent_run": 48352936532,
+  "job": 148478192323,
+  "artifact": 16310081218,
+  "artifact_sha256": "sha256:d875c39a98ec520a8a34d31ab768d5ec2ee8c4bb44898f4c5df2e1e98c658fa3",
+  "true_physical_steps": 68,
+  "required_initial_repair": {
+    "s": 2.2047232353330593,
+    "u": 1.5707963267948966,
+    "finite_focal_utilization": 1.0057386396814592,
+    "extra_axis_radii": 813,
+    "plus_all_native_radial_seams": true
+  },
+  "closed_fit": {
+    "knots": 26,
+    "degree": 5,
+    "branches": 5,
+    "alternations_per_branch": 5,
+    "frozen_rim_jets": 2,
+    "physical_derivative_at_center": "zero through order two",
+    "two_sided_radius": 1.01
+  },
+  "source_baseline": "e356838432a66e74ebdbc11807ea8eca32a07b6a"
+}
