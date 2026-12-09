@@ -33,3 +33,9 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 21:10:15 UTC，Actions run 48405967296 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b452e63a097c3ad3bd32f223a560d00c4b64038e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1559补证：A definite CM point and the original ordinary quadratic coefficient
+
+原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
+
+实际同步：2026-12-09 21:10:18 UTC，Actions run 48405967296 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **277dbe54ff8a98941382cfa4f8ffdf08b18a2130**；相对前次已读提交，根 README 与本课题 README diff 均为空。
