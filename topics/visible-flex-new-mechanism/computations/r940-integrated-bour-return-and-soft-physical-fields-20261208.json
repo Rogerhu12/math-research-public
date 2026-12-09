@@ -1,5 +1,5 @@
 {
- "entry": "affine_seven_step.py",
+ "entry": "registered_wide_world.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -633,16 +633,20 @@
    "topics/visible-flex-new-mechanism/scripts/r940_audit_the_two_released_physical_torus_endpoints_on_independent_full_time_and_surface_contact_grids.py",
    "d0c8edf20a14bb51922075b4166c5f47c5679a48"
   ],
-  "affine_seven_step.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_seven_step_torus_area_and_both_periods_by_a_whole_physical_affine_strain_and_price_the_resulting_geometry.py",
-   "9b3f9fc58bdb370997650c499e602a4e91e89b57"
+  "wide_physical_endpoints.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_wider_initial_and_terminal_torus_fields_under_directed_local_control_bounds_at_the_actual_motion_witnesses.py",
+   "b4290e04ec323a8ea16e32aa28e8707e7cd6cb2a"
+  ],
+  "registered_wide_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_improve_the_full_registered_metric_on_the_wider_two_ended_torus_with_globally_invertible_material_maps_protecting_its_actual_witnesses.py",
+   "e0debb81266de7723bd6174d6405a0351a3c3a6f"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Measure the true seven-step physical area and Hodge window and test an entire affine correction normalized at the initial state",
+ "subject": "Use the actual accepted wider endpoint torus and adjust its whole comparison clock while its actual two signed witness systems stay registered",
  "additional_previous": [
   [
    16179384245,
@@ -771,6 +775,14 @@
   [
    16241642789,
    "f995cf649514ff648b21a424e66984e052acdfb7ce5e0d6d50d0d4d6e06a6725"
+  ],
+  [
+   16241923056,
+   "08bc71b0d045d37886e1a83805cf6289fff849c16429d2e596987b6ebee48ab4"
+  ],
+  [
+   16244235241,
+   "a91e243d16d25800b44b9d8a3c370e5dfcf56d6e42e6779da7fd919524228231"
   ]
  ],
  "restore_members": [
@@ -872,6 +884,8 @@
   "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz",
   "physical-terminal-focal-patch-for-the-eight-step-torus.npz",
   "full-three-component-positive-comparison-tensor-on-the-corrected-eight-step-torus.npz",
-  "two-ended-saturated-convex-material-secant-torus-physical-controls.npz"
+  "two-ended-saturated-convex-material-secant-torus-physical-controls.npz",
+  "two-free-physical-endpoints-independent-full-metric-and-contact-feet.npz",
+  "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz"
  ]
 }
