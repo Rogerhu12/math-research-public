@@ -1,4 +1,4 @@
-name: E68 exact northern return complete caps and finite indices
+name: E68 exact northern return complete caps strong norms and physical seams
 on:
   workflow_dispatch:
   push:
@@ -10,6 +10,8 @@ on:
       - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R619-four-derivatives-after-both-full-cap-eliminations.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R633-optimal-conforming-hermite-seams.mjs'
 permissions:
   contents: read
 jobs:
@@ -37,6 +39,8 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R619-four-derivatives-after-both-full-cap-eliminations.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R633-optimal-conforming-hermite-seams.mjs
       - name: Actual pull and read changed instruction text
         env:
           GH_TOKEN: ${{ github.token }}
@@ -69,7 +73,7 @@ jobs:
           if changed:
               raise SystemExit('Changed rules must be read and applied before scientific execution')
           PY
-      - name: Run all seven exact verifiers and emit all finite indices
+      - name: Run all nine exact verifiers and emit all finite indices
         run: |
           python - <<'PY'
           import datetime, hashlib, json, pathlib, shutil, subprocess
@@ -78,7 +82,7 @@ jobs:
           out.mkdir(exist_ok=True)
           head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           reports=[]
-          names=["2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs","2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs","2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs","2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs","2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs"]
+          names=["2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs","2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs","2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs","2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs","2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs","2026-12-09-e68bc6c3-R619-four-derivatives-after-both-full-cap-eliminations.mjs","2026-12-09-e68bc6c3-R633-optimal-conforming-hermite-seams.mjs"]
           for name in names:
               path=root/name
               raw=path.read_bytes()
@@ -122,7 +126,7 @@ jobs:
           (out/'receipt.json').write_text(json.dumps({'head':head,'reports':reports},indent=2)+'\n')
           if any(row['returncode'] for row in reports):
               raise SystemExit('At least one exact verifier failed')
-          print('E68_ALL_SEVEN_EXACT_CERTIFICATES_AND_THREE_FINITE_LISTS_PASSED',flush=True)
+          print('E68_ALL_NINE_EXACT_CERTIFICATES_AND_THREE_FINITE_LISTS_PASSED',flush=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
