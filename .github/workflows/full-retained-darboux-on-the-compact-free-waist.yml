@@ -1,4 +1,4 @@
-name: Finite full angular Darboux continuation on the compact free waist
+name: Audit the full Jacobian before finite compact Darboux continuation
 on:
   push:
     paths:

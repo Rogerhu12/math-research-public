@@ -292,16 +292,32 @@ def independent_differential_identity(problem,state,q):
 
 
 def jacobian_direction_audit(problem,state,q):
-    j=problem.jacobian(state,q)
+    jac=problem.jacobian(state,q)
     indices=np.arange(len(state))
-    direction=np.sin(indices*.7123)+.3*np.cos(indices*.1927)
-    direction/=np.linalg.norm(direction)
-    analytic=j@direction
+    full=np.sin(indices*.7123)+.3*np.cos(indices*.1927)
+    full/=np.linalg.norm(full)
+    coef=full.copy();coef[-1]=0
+    beta=np.zeros_like(full);beta[-1]=1
     rows=[]
-    for eps in [1e-5,3e-6,1e-6]:
-        fd=(problem.residual(state+eps*direction,q)-problem.residual(state-eps*direction,q))/(2*eps)
-        error=np.linalg.norm(analytic-fd)/max(1.,np.linalg.norm(analytic))
-        rows.append({"centered_step":eps,"relative_vector_error":float(error)})
+    for label,direction in [("full",full),("coefficients",coef),("metric_beta",beta)]:
+        analytic=jac@direction
+        shifted=np.asarray(state,dtype=complex)+1e-25j*direction
+        cstep=np.imag(problem.residual(shifted,q))/1e-25
+        error=analytic-cstep
+        point=int(np.argmax(np.abs(error)))
+        rows.append({"direction":label,"method":"complex_step","relative_vector_error":
+            float(np.linalg.norm(error)/max(1.,np.linalg.norm(analytic))),
+            "analytic_norm":float(np.linalg.norm(analytic)),
+            "complex_norm":float(np.linalg.norm(cstep)),
+            "maximum_difference":float(np.max(np.abs(error))),
+            "worst_index":point,"analytic_at_worst":float(analytic[point]),
+            "complex_at_worst":float(cstep[point])})
+        for eps in [1e-2,1e-4,1e-5,3e-6,1e-6]:
+            fd=(problem.residual(state+eps*direction,q)-problem.residual(state-eps*direction,q))/(2*eps)
+            error=np.linalg.norm(analytic-fd)/max(1.,np.linalg.norm(analytic))
+            rows.append({"direction":label,"method":"centered_difference",
+                "centered_step":eps,"relative_vector_error":float(error),
+                "finite_difference_norm":float(np.linalg.norm(fd))})
     return rows
 
 
@@ -366,7 +382,7 @@ def main():
         identity=independent_differential_identity(problem,probe,.073)
         jtest=jacobian_direction_audit(problem,probe,.073)
         emit("FINITE_IMPLEMENTATION_AUDIT",{"K":K,"N":N,"identity":identity,"jacobian":jtest})
-        if identity["relative_to_1_and_raw"]>2e-9 or min(row["relative_vector_error"] for row in jtest)>2e-7:
+        if identity["relative_to_1_and_raw"]>2e-9 or max(row["relative_vector_error"] for row in jtest if row["method"]=="complex_step")>2e-7 or min(row["relative_vector_error"] for row in jtest if row["method"]=="centered_difference" and row["direction"]=="full")>2e-7:
             raise RuntimeError("independent physical differential or Jacobian audit failed")
         targets=sorted(set([startq]+[x for x in cfg["q_values"] if x>startq]))
         level_best=None
