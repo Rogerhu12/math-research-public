@@ -419,3 +419,8 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 ### 2026-12-09 06:06 UTC　同一实际51物/84层上的全域物理四生成器
 
 [整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。 原恢复48240224176，新物48240881871。
+
+
+## 2026-12-09 06:10 UTC — 只改配置触发不变的已注册硬区宿主
+
+直接Actions runs集合核bbd03b50仅旧无关invalid、928ed075为0条；工作流446503790已active，没有任何新半径科学发生。参照同仓已成功的先注册再只改配置顺序，本提交不改宿主或数学源，仅更新精确触发配置（及记录）。原宿主预检仍会查928，若目标意外存在则拒重。现有全芯和物形native继续，未重触任何旧实验。

@@ -84,8 +84,10 @@
     }
   ],
   "scope": "Measure only the whole true waist radius from its previously certified 16384 Taylor cells, read the actual unchanged world height, and apply the already proved positive-reciprocal GC continuation and the V_z-only position budget to the bare cylinder plus both true shoulders through z=9/20. No old PDE, DFT, curvature cover, solver direction, cap or independent point table is rerun. This is not the diameter of the free outer cap and is not a reach certificate.",
-  "registration_only_commit": "bbd03b50c6722785001ffb659b020945e593fd37",
+  "registration_only_commit": "928ed07554f36df1f8a8af8c5d19e912833c4060",
   "expected_workflow_path": ".github/workflows/whole-true-hard-region-diameter-from-waist-cache.yml",
   "expected_workflow_name": "Bound the entire true hard region from the retained continuous waist cache",
-  "activation_reason": "The atomic host registration commit produced no target workflow run; only an unrelated invalid legacy workflow appeared. Activate the now registered host through its sole exact configuration path. Before scientific work, query the original commit and refuse any duplicate if its target run unexpectedly exists."
+  "activation_reason": "Neither original registration nor the combined host-and-configuration activation produced a target run; direct run collections confirmed this. Change only this configuration now that the host definition is registered and unchanged. The existing preflight refuses duplicate science if the preceding activation target unexpectedly exists.",
+  "initial_registration_commit": "bbd03b50c6722785001ffb659b020945e593fd37",
+  "workflow_definition_unchanged_since_commit": "928ed07554f36df1f8a8af8c5d19e912833c4060"
 }
