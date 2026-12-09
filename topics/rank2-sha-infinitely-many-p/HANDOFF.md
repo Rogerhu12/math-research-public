@@ -43,3 +43,11 @@ run185（48424497764/job148734330981）六条完整补证均逐条推送成功�
 全部真奇导图标与原degree360 primitive-square、rank-zero reference及七cutoff相接，得完整整Λ理想(ℒ225)=(Y²Δ²)；BHKO Th1.5付μΔ=0，λℒ=2+2ord_s(F* modp)无小窗限制。实际有限负移采样给ℓ+vp(ℓ!)界，原Δ0非零仍须证。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 23:16:06 UTC，Actions run 48428738933 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fb60ec7c9d88971e4b7ea664d74a26148f7381cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 本次原生恢复、实际读取与精确计算回执
+
+2026-12-09 23:18:34 UTC 的原生 pull --rebase 已取到 b66c344a1c866de3d9d86e7512cd6862b2d994f8；此前本地 cb99cd920b969ea1c8f79b0ab70f49550930514d 的两项内容已由API逐项补交，故先保留 rank2-native-receipt-cb99 分支，再跳过该重复提交。23:19:04 UTC rebase 完成，工作树干净。根README及本课题README diff 均为空，两blob仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+精确分母脚本的 Actions run 48429218560 / job148750975784 成功；其部分克隆在23:18:52 UTC实际 pull 到 d31195cde003cff295bc271b45d0f0be00ff1cf2，两README diff为空。原第一与第六Euler核的56个有限Smith矩阵均由原有理系数重建，全部选定枢轴在有限精度内非零，故证书给精确指数；不由此声称固定素数的渐近或无穷素数结论。run186的两条完整补证亦已正式推送 fb60ec7c9d88971e4b7ea664d74a26148f7381cf、486e47e869a5e1b8aa1045447ca694c8ac3fe76f。
+
+23:27起本地再次实际 pull，fetch已取得 origin/main 771d83c347e6a53f88a9cbd74aeeb415c81ec114，23:28:40 UTC核读其两README blob与上述相同，diff为空；但写入本地index时共享磁盘耗尽，HEAD仍b66c344a，故这次不登记为成功完成的rebase。两新增未入index的文件均已有远端提交；继续以根规矩授权的小文本API登记完整证明，并只清理本任务可重建缓存来恢复原生同步。
