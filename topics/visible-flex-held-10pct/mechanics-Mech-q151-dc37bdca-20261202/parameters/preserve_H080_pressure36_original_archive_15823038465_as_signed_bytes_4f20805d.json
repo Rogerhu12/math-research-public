@@ -1,0 +1,26 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47294168700,
+      "source_commit": "1f5a574c23230a802c989980e12a6e7db205b2f1",
+      "archive_id": 15823038465,
+      "archive_name": "q151-extension-47294168700-1-contact-H080-soft-out270-K24-M20-add36-actual-pressure-fields",
+      "archive_bytes": 1033268,
+      "archive_sha256": "230a03833c52bfa1fb6b99095f98a8cc038b03f26853b591bd3409707f2a6b98",
+      "observed_expires_at": "2026-12-09T08:45:11Z"
+    }
+  ]
+}

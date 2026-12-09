@@ -1,0 +1,14 @@
+{
+  "name": "receive-H080-soft275-original-541-successful-reader-JSON",
+  "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H080_soft275_original_541_successful_reader_JSON_outputs_4f20805d.json",
+    "--plan-sha256",
+    "a8a0934966c420f4fe92308929f1f84eb8f099510689830464e6c3e4100f269d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

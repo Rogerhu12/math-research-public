@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-F51-embedded-4197-point-read-v1",
+  "entry": [
+    "scripts/read_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
+    "6c3a9e5788fa1cf030436c86a1008f4e54d3d350d8f01e2d1524c7e8553b31cd"
+  ],
+  "physical_entry": [
+    "scripts/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
+    "652cc50e7fda165e337bd7770be295befbe2c53fdff7efa42541b2ed9813698b"
+  ],
+  "physical_request": [
+    "parameters/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.json",
+    "68a718ca4628780df951c045fc5f2b0e1c52d3847e0667a14f76cb991fbeb6ce"
+  ],
+  "physical_job": [
+    "parameters/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d_job.json",
+    "76ba543f3ccec943bb8d2341159db51c46ade30ff707dc11ea0094cb3a59bd49"
+  ],
+  "reader_case": null,
+  "archive": null,
+  "expected_execution": null,
+  "solver_step": null
+}

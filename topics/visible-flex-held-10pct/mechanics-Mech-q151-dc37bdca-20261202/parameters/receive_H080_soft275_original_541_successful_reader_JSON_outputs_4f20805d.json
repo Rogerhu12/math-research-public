@@ -1,0 +1,60 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "case": "receive-H080-soft275-original-541-successful-reader-JSON",
+  "original_execution": {
+    "run_id": 48254214494,
+    "job_id": 148131885734,
+    "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+    "attempt": 1,
+    "case": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48254214494,
+    "job_id": 148131885734,
+    "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+    "archive_id": 16259868566,
+    "archive_name": "q151-extension-48254214494-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+    "archive_bytes": 14385,
+    "archive_sha256": "dd3ee71e366912521aba8635cf34492fc9529482cd7fcdba746aaa8c3f69e059"
+  },
+  "original_request": {
+    "entry": [
+      "scripts/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "e554152d5e8e6bce71eb7d79988911b3dc19eec8cb37858eb831a74918d07461"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+      "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d"
+    ],
+    "job": {
+      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+      "script": "read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+        "--plan-sha256",
+        "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "required_members": [
+    "actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "restore_H080_soft_free_275_current_field_and_trials.json"
+  ],
+  "output_prefix": "original_541_reader",
+  "publication_budget_bytes": 150000
+}

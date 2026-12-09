@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-pressure36-original-15823038465-ZIP-bytes",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_pressure36_original_archive_15823038465_as_signed_bytes_4f20805d.json",
+    "--plan-sha256",
+    "3822d8fba83be5be53442cd9a2f7b477b46315e206ecd6710540d9018f214d42",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

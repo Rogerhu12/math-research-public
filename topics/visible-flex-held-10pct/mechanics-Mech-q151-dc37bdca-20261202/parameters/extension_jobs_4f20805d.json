@@ -1,15 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 541,
+  "batch": 542,
   "jobs": [
     {
-      "name": "receive-rules-R27-JSON-from-original-successful-archive",
+      "name": "preserve-H080-pressure36-original-15823038465-ZIP-bytes",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/preserve_H080_pressure36_original_archive_15823038465_as_signed_bytes_4f20805d.json",
+        "--plan-sha256",
+        "3822d8fba83be5be53442cd9a2f7b477b46315e206ecd6710540d9018f214d42",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "receive-H080-soft275-original-541-successful-reader-JSON",
       "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json",
+        "{task}/parameters/receive_H080_soft275_original_541_successful_reader_JSON_outputs_4f20805d.json",
         "--plan-sha256",
-        "d7ea4070c115214208af9ac65992ad20becaaee4600fe22ee2ce2d875962ffce",
+        "a8a0934966c420f4fe92308929f1f84eb8f099510689830464e6c3e4100f269d",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,60 +31,36 @@
       ]
     },
     {
-      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
-      "script": "read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
+      "script": "read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+        "{task}/parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
         "--plan-sha256",
-        "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d",
-        "--grid-dir",
-        "{grid}",
+        "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "H080-soft-sync90-657-42-steps-and-original-i42-before-recent-total-directions",
-      "script": "contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "name": "H060-F51-embedded-4197-point-finish-4192-tiles-and-measure-24-forces",
+      "script": "measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+        "{task}/parameters/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.json",
         "--plan-sha256",
-        "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3",
+        "68a718ca4628780df951c045fc5f2b0e1c52d3847e0667a14f76cb991fbeb6ce",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0",
-        "--resume",
-        "{task}/results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
-        "--resume-sha256",
-        "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9"
+        "270"
       ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free265_continue_eight_accepted_decisions_and_the_registered_five_proposals_4f20805d.json",
-        "--plan-sha256",
-        "4bb16488cd73ff5507aaa912429ef1038dcf32d4e653a1c8f68e70bc42536035",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ],
-      "name": "H080-soft-free265-eight-accepted-decisions-and-five-saved-proposals",
-      "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
     }
   ]
 }

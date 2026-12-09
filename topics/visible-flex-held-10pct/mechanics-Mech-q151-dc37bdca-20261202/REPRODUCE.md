@@ -16,7 +16,7 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 ## 历史源码和过程文件
 
-执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复164历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表48856 B/7237df4b…、恢复器5116 B/beefb52e…，具体完整签名见固定复现说明。
+执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复192历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表57832 B/9f0509b4…、恢复器5116 B/c5bf29ef…，具体完整签名见固定复现说明。
 
 15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
 
@@ -32,10 +32,18 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 ## 541的精确续算与纯读
 
-当前master只含三项：[参数与来源](notes/batch541_preserved_grip_work_and_total_gradient_continuations_4f20805d.json)保存各job完整路径/SHA。657真实原537 restore b5eb472f…绑定42步，旧i42继续；新近四个TOTAL梯度对仅产生未来提议，原能量验收及门槛保持。此独立producer的初始plan固定，后续恢复只在job的resume参数更新，不能换旧历史owner。native表只为新worker增加原始网格的同一保存入口。
+541前三项：[参数与来源](notes/batch541_preserved_grip_work_and_total_gradient_continuations_4f20805d.json)保存各job完整路径/SHA。657真实原537 restore b5eb472f…绑定42步，旧i42继续；新近四个TOTAL梯度对仅产生未来提议，原能量验收及门槛保持。此独立producer的初始plan固定，后续恢复只在job的resume参数更新，不能换旧历史owner。native表只为新worker增加原始网格的同一保存入口。
 
 265沿原f67dec31…worker，plan只换真实prior_receipt与continued；无cursor的当前五候选仍保留，由原Epoch.group处理，不能臆造已有积分进度。275新pure读取原519 ZIP16253125197/647335 B/85795675…；540是失败pure JSON的交付来源，不能代替物理归档。新reader严格核指定旧state的退休链，其它来源与缺失检查均沿原e5ef177e…。
 
 旧487五页由scripts/restore_H080_soft_sync90_657_487_semantic_pages_4f20805d.py按parameters/H080_soft_sync90_657_487_semantic_page_locations_4f20805d.json在第一Step6恢复。表列固定Git完整原件及定位文件的bytes/SHA/blob；恢复只改工作树，前后索引须同。当前537页面不在表中。
 
 第四项仅从R27真实小ZIP取回rules.json；参数receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json逐项绑定真实run/job/attempt、步骤结论、ZIP三签，输出original_R27_reader/rules.json。两Step6只对此准确CASE早退，不影响275纯读或两物理续算。旧506三个actual已签侧页按parameters/H040_return105_506_semantic_record_locations_4f20805d.json在第一Step6恢复，helper及三签见本批记录。
+
+## 542准确入口
+
+当前master四项依次为pressure36原ZIP保全、275原成功pure JSON交付、H020原526档纯读、H060零嵌入原点检验。[逐文件签名](notes/batch542_same_point_gate_and_original_work_recovery_4f20805d.json)列全部参数/job。保全复用9303 B/3d259dea…及原transport/rate，只存Actions小NPZ、0积分/0平衡；确切CASE在两Step6早退。275输出original_541_reader内原actual/restore，519是物理来源、541是pure、542是交付。H020原pure不改，原manifest空时从真ZIP核origin/STOP/工作。
+
+H060原F51目标是4197→4221；2.0489539%属于历史4185→4197。同点入口34748 B/652cc50e…从原4192/4436续244块，独立保存原checkpoint和其余51件；仅在零嵌入原x/d核保留壳/接触/primary TOTAL身份后复用原4197投影，新24真实方向单独计算TOTAL作用。原三源2e−5、96×512面网、共同G5中面2%门保持；不驻或身份不符则保存工作，不关闭原门。原grid_spec NPZ8963635 B已仅改为三个小于5 MB原字节容器，顺序恢复完整SHA再核shape/dtype/raw；另77件不变，pure实核78/78可恢复。原21个其它函数逐字保持，完整回读和独立静审通过，尚无数值执行结论。
+
+未来pure模板实际执行字段保持null。原既有阈值、科学数据与REPORT保持；原worktree恢复不等于已实测索引前后。

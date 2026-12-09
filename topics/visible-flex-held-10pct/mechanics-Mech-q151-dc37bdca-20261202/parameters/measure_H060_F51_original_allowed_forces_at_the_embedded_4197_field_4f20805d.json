@@ -1,0 +1,112 @@
+{
+  "schema": "q151-H060-F51-embedded-4197-point-v1",
+  "entry": [
+    "scripts/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
+    "652cc50e7fda165e337bd7770be295befbe2c53fdff7efa42541b2ed9813698b"
+  ],
+  "stage": [
+    "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+    "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+  ],
+  "driver": [
+    "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+    "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+  ],
+  "core": [
+    "scripts/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.py",
+    "b1cdb0aa6f95121a0f68495584ec9bb3c408b9a92555bb7f7e0135850113e8e1"
+  ],
+  "freezer": [
+    "scripts/contact_resume_4f20805d.py",
+    "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  ],
+  "frozen_model": [
+    "parameters/contact_resume_parents_4f20805d.json",
+    "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+  ],
+  "stage_request": [
+    "parameters/contact_H060_fixed_free80_register_F51_after_the_verified_461_common_G5_field_4f20805d.json",
+    "9a276df5524abc1357a33ae76febd69860e2586234f842fc88e3dd425998c282"
+  ],
+  "saved_519": [
+    "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/actual_H060_F51_field_search_and_common_middle.json",
+    "af97b04fd30d11a1ca98e2688a5466ade9a3f1009fb01f0e0480bfca52d3d35d"
+  ],
+  "saved_519_catalog": [
+    "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/H060_F51_saved_work_000.json",
+    "78cc33a6dbc34d9a79e6abb0785ea1c64f2a00eeb65644477a5709082a7cc8ea"
+  ],
+  "replay": [
+    "results/runs/47987588547/extension-1-read-H060-original-contact-anchor-sequence-and-exact-8192-projection/output/H060_original_contact_anchor_sequence_and_exact_8192_projected_force.json",
+    "2d580bda839dfdd1a32328be33c5dbf3429deba6474ef5600de9fb05dc4714b8"
+  ],
+  "sources": [
+    [
+      "scripts/contact_H060_fixed80_4197_shared_trials_4f20805d.py",
+      "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344"
+    ],
+    [
+      "scripts/contact_H060_two_radii_12_phase_geometry_4f20805d.py",
+      "74718d71777736cc635a12686d83e651dc1d952fc0b8927dbe9307836c698464"
+    ],
+    [
+      "scripts/contact_common_phase_carrier_fields_4f20805d.py",
+      "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae"
+    ],
+    [
+      "scripts/contact_footprint_shell_embedding_4f20805d.py",
+      "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2"
+    ],
+    [
+      "scripts/contact_F15_held_face_peaks_4f20805d.py",
+      "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+    ],
+    [
+      "scripts/contact_parent_stream_rule_4f20805d.py",
+      "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+    ],
+    [
+      "scripts/contact_F15_30deg_fine_4f20805d.py",
+      "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+    ],
+    [
+      "scripts/read_H060_fixed_free80_original_contact_anchor_sequence_and_projected_force_4f20805d.py",
+      "3ac3c2f0de74b4bb945dde6a08b6bb97ff1c9313ec88668d0b5a7a2a488599b5"
+    ],
+    [
+      "scripts/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.py",
+      "b1cdb0aa6f95121a0f68495584ec9bb3c408b9a92555bb7f7e0135850113e8e1"
+    ],
+    [
+      "scripts/contact_resume_4f20805d.py",
+      "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+    ]
+  ],
+  "input_archives": {
+    "capture": {
+      "archive_id": 15857421710,
+      "archive_bytes": 86712983,
+      "archive_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "run_id": 47350839421,
+      "source_commit": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+      "archive_name": "q151-extension-47350839421-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum"
+    },
+    "z": {
+      "archive_id": 15905211335,
+      "archive_bytes": 4475255,
+      "archive_sha256": "3f2fe19d83f7365e585d449b9a717b5aacb6338d15566f881c82e58937760452",
+      "run_id": 47417867513,
+      "source_commit": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+      "archive_name": "q151-extension-47417867513-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases"
+    },
+    "x0": {
+      "archive_id": 15968781337,
+      "archive_bytes": 5606531,
+      "archive_sha256": "4062f42e70d6458f5fd5aa326864cc8f902f098f52bc46110104188de864e030",
+      "run_id": 47579033572,
+      "source_commit": "2263f74c1bd13ad645905155b733be204de394b2",
+      "archive_name": "q151-extension-47579033572-1-contact-H060-fixed-free80-4197-actual-4096-source-cursor-before-any-continuation"
+    }
+  },
+  "continued": null
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+    "2eabcb539fdf2ecced73210e0e234046c79e945548d7bafb9407d4b0117ab94c"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
+    "318949d2fcb02e8055c0c4a2b6461b4b67ff09452a59b5c03999921bf2354cad"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_keep_i10_candidates_and_bind_live_gradient_4f20805d.json",
+    "5df301aa413234443156de6300e2fb5c0d5045f51f969735c725982fd576526d"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_keep_i10_candidates_and_bind_live_gradient_4f20805d_job.json",
+    "2218588724fc1e5ca8db84fd4a9ee56de68e2fe425c18a291707909da4c2f498"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": [
+    48218520726,
+    148012457104,
+    "5f58320d009c79f600b0ed958c5ccf9c7478a661"
+  ],
+  "archive": {
+    "run_id": 48218520726,
+    "job_id": 148012457104,
+    "source_commit": "5f58320d009c79f600b0ed958c5ccf9c7478a661",
+    "archive_id": 16260013643,
+    "archive_name": "q151-extension-48218520726-1-H020-soft-free295-i10-1994-tiles-with-explicit-live-decision-gradient",
+    "archive_bytes": 2865076,
+    "archive_sha256": "9f6d2646b8e15fb0afec2de191d1262d99343287b8769b3d40221acf37b20545"
+  },
+  "solver_step": "failure",
+  "original_manifest": null
+}

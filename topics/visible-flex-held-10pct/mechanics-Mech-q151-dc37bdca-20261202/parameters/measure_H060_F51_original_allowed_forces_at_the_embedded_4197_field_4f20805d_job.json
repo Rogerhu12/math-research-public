@@ -1,0 +1,18 @@
+{
+  "name": "H060-F51-embedded-4197-point-finish-4192-tiles-and-measure-24-forces",
+  "script": "measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.json",
+    "--plan-sha256",
+    "68a718ca4628780df951c045fc5f2b0e1c52d3847e0667a14f76cb991fbeb6ce",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
+  "script": "read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+    "--plan-sha256",
+    "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
