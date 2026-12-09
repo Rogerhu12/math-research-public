@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels**（已证明）：[完整证明](results/R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels.md)。固定正奇三次幂类 $b>1$、有限 $S_0$ 及实际 $\sqrt[3]{J}/4\equiv5\bmod8$，先定 Frobenius 与射线类域后，允许任多正奇 $1728$ 接触素数在该域完全分裂。消去它们在纯三次域的二下降类而保所有指定局地类；同一个非零原迹整除全部实际异常整层积。进一步令 $A=\prod_{q\mid b,q\ge5}q$，把全部 $q\le C(S_0)A\log^5(3A)$ 加入射线模，按原商负根移去新接触后的 $d_0$ 分组得 $P_{d_0}^2\ll_{S_0}A\log^5(3A)$。特别 $b=p,p^2$ 的任意实际 Cartan 商下，原 $p$ 有只依赖 $S_0$ 的有效界。新增接触素数的数量、乘积及原分母不进入界。较弱的聚合射线平方条件目前只付 $M=\mathbf Q(\sqrt{-3})$；未证明任意原支持满足这些射线条件。
+
 此前完整页面保存在[2026-12-08-GAPS-before-pure_cubic_dyadic.md](notes/2026-12-08-GAPS-before-pure_cubic_dyadic.md)；未付量词均保留。
 
 **R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field**（已证明）：[完整证明](results/R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field.md)。原二除三次域恰Q∛p（同一异常系数p，K不预定）时，规范w=−1/T=(1+sθ)³/(1+ps³)，J=6912ps³/(1+ps³)²；真实own contact先付k≥a，故w在p处真p^a幂，浅层余类筛不计新。两dyadic位给唯一ν=0或1..4，(w)=c₂^ν b^(p^a)。用已刊h(Q∛p)<p，定义仅依p的norm1 ε、(κ)=c₂^h及U=logε,V=logκ，所有ν>0必须V∈ZpU+p^aΛ；精确两坐标式可一并排四相位。ν0时设δ=content(U)，原w及同一λ、1−λ皆全局p^max(a−δ,0)幂；δ≥1则已有指定F(μp)中ε-root普通未歧且p处全裂C_p扩张。原非整任大pole允许；不假定δ0、不把Fermat点当无解，旧R1287五固定F/p1mod3及已有积分排除不重复计。
