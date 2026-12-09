@@ -5,6 +5,28 @@
 
 
 
+## R1505–R1506：全权固定有理数列及其完整局部约化
+
+R1505把上述水平系数精确联系到同一原始中心 Hecke 值：经固定纯虚周期的代数归一，得到对每个 $n\ge0$ 都属于 $\mathbf Z[1/30]$ 的固定数列 $I_n$。这是两个实际除法函数、全旧标记和整 Gauss–Manin 向量场给出的全权整性。令 $r=p+1$，则
+$$
+I_r,I_{2r}\in p^2\mathbf Z_{(p)},\qquad
+s_p=0\ \Longleftrightarrow\ I_{2r}-8a_p^2I_r\not\equiv0\pmod{p^3}.
+$$
+惯性 Euler 因子 $p/(p+1)$ 保留在原值中；删掉它时必须同步改整性和检验式。[R1505](results/R1505-two-primitive-central-values-and-one-rational-sequence-integral-away-from-thirty.md)
+
+R1506给出原水平展开在全部倍数指标的精确式。设 $A=\overline{f_r/p},B=\overline{f_{2r}}$ 是整 Honda Hodge germ 的两项，则对所有 $m\ge1$，
+$$
+p^{m-2}h_{mr}\in\mathcal O,\qquad
+\overline{p^{m-2}h_{mr}}
+=a_p^{2m}(-1)^{m-1}m\binom{(p+1)m}{m}
+\left(A+\frac{1-m}{2}B\right).
+$$
+式中包括所有进位及 $p\mid m$ 的情形。特别地，同一固定特征零行列式
+$$
+K_n=3h_{2n}^2-4h_nh_{3n}
+$$
+在 $n=p+1$ 时整，且其模 $p$ 非零恰当 $s_p=0$。这些等式使剩余问题更具体，但尚未排除 $A=B=0$，也未证明无穷研究素数通过检验。[R1506](results/R1506-the-complete-horizontal-reduction-and-its-original-quadratic-residue.md)
+
 ## R1501–R1504：实际完整迹、固定水平序列和剩余非零问题
 
 普通路线的两张原 theta 图现在有精确共同商：除共同轴因子后的两五次首项构成正则列，原主理想中的商为 $(\mathcal O/p^n)^{25}$。完整最外 Fourier 带的两图逆可用统一 $p^6$ 付清，但任何正精度的实际轴逆都需要跨越几乎全部剩余类；两图的共同原轴和剩余真极点已分别核清。因此这个逆的存在尚不提供所需的原条件平移。[R1501](results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md)
