@@ -56,3 +56,8 @@
 任实际非CM E/Q 若有原异常p>37，则每个辅助素数ℓ（含p）的全部循环ℓ核均为单一Q-Galois轨，故Φℓ(j(E),Y)不可约。Lemos先排有理同源及split normalizer，Zywina小素完整分类中5的index3群亦在split normalizer；13的S4三个仅存非CM j各有−13负估值，与原p整除负估值矛盾；≥17再用Furiò–Lombardo排index3。满像ℓ≥5在任可解Galois扩张仍传递（SL2完美）；满像3在原二面体D_p及D_pM仍传递（GL2(F3)二次导群Q8）。只限裸循环核，不混六根标记相位；两个非满辅助域的非二次交域及小2/3层仍可能分轨，未排这些第二向量或原全部p。
 核验与边界：root逐段读完proof；亲开Lemos刊本Th1.4、Zywina各小ℓ群生成元/Th1.11/Prop1.13、Furiò–Lombardo v2 Th1.6，及BDMTV2019刊本Cor1.3和2023刊本Th1.1/§5.1三j。逐项核13分母无抵消、潜Tate至多二次惯性仍含p幺幂；非CM同Hom秩一付Φℓ根互异；满GL的SL2完美与3的Q8射影V4付可解/亚交换下降。不存在额外原p扫描，也未声称加权Hecke相位无关。
 实际pull回执：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+2026-12-09 01:51:43 UTC / Astra-serre-272e3495-20261206：results/R2119-two-prescribed-character-values-can-be-avoided-at-every-original-pole.md完整证明及接续记录同步。
+任K、任非整原J的每个真浅pole、每个同一CM型，在R,S≠1且RS≠1的任两指定角色值u,v之外，必有一个真实χ同时避开两值；允许同子群或相关子群，无额外p阈。原f(t)和f(t⁻¹)=c/f(t)若被两row覆盖，互逆权四差给两对和及倒数和相等；μ_p∩μ_{2(p+1)}=1排零和/交点，迫矛盾。故任两full primary parts同时发生，ω(p+1)≤2则真primitive；每C3和C4的全部有向值亦各非空。局部谱在s_q q次幂下稳定，若3|p+1且s_q q≡−1(3)，上述primitive会同时给两个CM半轨；K=M真实pole永不满足此交换测试。任意ω的primitive、整J及全p排除仍未证明。
+核验与边界：root全文亲核：S_q⊂S_ι靠同CM tangent formal log与n分母可逆；对f∨用互逆权，无Sι=−S假设。四项中A与H位置不同且无−1 μp比，和非零；R=S时两中间点重复仍无跨对相等。C4孔coset为0,w,1,w⁻¹，单行缺失迫(uw)^3=1与ord w=p矛盾。field Frobenius是qS=s_q S，乘数q>n可逆；两CM primitive轨仅由3分歧区分，K=M的极点测试确无输入。已对原generic_rotation及deleted_rows去重，本条新增所有实际p>37的无阈两值/三四向，未改固定k旧阈或宣称全ω。
+实际pull回执：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
