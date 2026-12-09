@@ -1,0 +1,35 @@
+name: Read complete short-cap numeric receipts
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: ['.github/workflows/global-dec9-read-shortwidth.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: [width128,width256,clock96,clock160]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48401599045
+          name: short-positive-cap-${{ matrix.id }}
+          github-token: ${{ github.token }}
+      - name: Report exact completed receipt and its original rules pull
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          p=Path('result.jsonl')
+          assert p.stat().st_size<100000
+          s=p.read_bytes()
+          print('TRUE_PULL',Path('read.utc').read_text().strip(),Path('read.head').read_text().strip())
+          print('RECEIPT',len(s),hashlib.sha256(s).hexdigest())
+          for l in s.decode().splitlines():
+              print('FULL_RECEIPT '+l)
+          PY
