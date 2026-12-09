@@ -1,5 +1,5 @@
 {
- "entry": "only_3688_full_cartesian_curvature_cells.py",
+ "entry": "sharp_world_diameter_and_persistent_focal_points.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1052,14 +1052,22 @@
   "restricted_area_focal_replay.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_restrict_the_actual_area_scale_and_refine_only_the_two_remaining_focal_time_slabs_of_the_registered_equal_area_torus.py",
    "7a79fa4038f6aeb9b17420999162546c2194adab"
+  ],
+  "sharp_world_diameter_and_persistent_focal_points.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_the_true_spline_diameter_and_the_actual_focal_points_inside_the_persistent_24_of_256_time_cells.py",
+   "ad772ef8de8d480f07733c649c8464f90ca1b53f"
   ]
  },
  "previous": [
-  16316012331,
-  "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
+  16318170294,
+  "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
  ],
- "subject": "Replay the same 3688 current focal addresses with only the current geometry address tables restored",
+ "subject": "Price the actual spline diameter and maximized curvature of the changed 24/256 torus in the only persistent focal region",
  "additional_previous": [
+  [
+   16316012331,
+   "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
+  ],
   [
    16314853294,
    "5bd783809a6ce6f587fb20ec8f7db4a7382f535e5b87c7976816aa1a9dc8d6c5"
@@ -1118,7 +1126,6 @@
   ]
  ],
  "restore_members": [
-  "remaining-full-step-focal.txt",
-  "continuous-new-full-step-slab-counts.txt"
+  "remaining-blend-refined-focal-addresses.txt"
  ]
 }
