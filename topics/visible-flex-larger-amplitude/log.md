@@ -533,3 +533,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1523 proves reach/D0<.099 for the four actual inward cuffs; corrects lower-witness selector scope; retains16 literal source packages and completed original cap receipts. README read7b9294c39ec3e5d44114e9cda077fc2c859da259; full goal OPEN.
 - Retargeted .github/workflows/larger-6b811939-publish-note.yml to publish this proof/source batch, preserving the actual pull/rebase/rule checks; original numerical returns remain only in Actions.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1524 gives one exact smooth common-metric annulus, true full-E3 marks>.56, alltime C<5.138 and initial band D<1.487400; closed caps/tube still OPEN. Actual README readd60a93515c40929e1c463a6c3d494ace7fe964f1; original sources retained without rerunning science.
+- Retargeted .github/workflows/larger-6b811939-publish-note.yml for this proof/source batch and Actions-only original records; retained actual pull/rebase/rule checks and capacity guard.

@@ -168,6 +168,22 @@
       "topic_bytes": 199615322,
       "restored_config_names": 80,
       "scientific_executions": 0
+    },
+    "R1523": {
+      "main": "53c37143aeccd7c8a83f8e30db4c72a2b3ab5ff2",
+      "run": 48422393192,
+      "job": 148726877616,
+      "read_head": "7b9294c39ec3e5d44114e9cda077fc2c859da259",
+      "read_utc": "2026-12-09T22:39:29Z",
+      "three_diffs_empty": true,
+      "topic_bytes": 199855020,
+      "source_packages": 16,
+      "source_modules": 44,
+      "scientific_executions": 0,
+      "artifact": 16343063466,
+      "archive_sha256": "d7b2c6af474a66fe6de03e99217640470dc7c35356a6dd1ff9711f431057fac7",
+      "adapter_original_sha256": "63815742f265d3c28af4a4cce768aa39c1f69a749c89c278002cd71813ebb987",
+      "inward_return_sha256": "749f112a787067f8a0be172ebe370c70d8b5b95ee4b745458fd190770dfdbfee"
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -371,6 +387,60 @@
         "return_bytes": 13057,
         "scope": "Finite hard geometry and lower material witnesses only; full shoulder/common-g/tube unpaid."
       }
+    },
+    "fixed_receiver_world_shoulders": {
+      "source": "24086c7592d8356a6143ed85797619df45cd97e5",
+      "bytes": 11983,
+      "run": 48422322044,
+      "job": 148726619184,
+      "read_utc": "2026-12-09T22:38:20.211223543Z",
+      "read_head": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+      "three_diffs_empty": true,
+      "return_blob": "e3503b7cd2ef0e4f9fc436aa18fd9693661d66ac",
+      "return_bytes": 9573,
+      "artifact": 16343156880,
+      "scope": "20 hard pieces tightened;18 passed finite necessary tests;3selected. All3x54seeds+6original53/113control19/25step world budgets complete. Fine G.31894..41901, Dcloud6.81..7.63, CD17.43..26.53; all failed."
+    },
+    "unit_meridian_three_moment": {
+      "source": "dde6d8bf442cd85e010c94344715328719422a3e",
+      "bytes": 8517,
+      "run": 48423967184,
+      "job": 148732453775,
+      "read_utc": "2026-12-09T22:47:48.627735117Z",
+      "read_head": "aec9cecf8f257ebd26016f4649825e430e9cf983",
+      "three_diffs_empty": true,
+      "return_blob": "1bfe1767532e61145ea1477979f6b0dd7e475a6a",
+      "return_bytes": 4034,
+      "artifact": 16344287675,
+      "scope": "All6 original13/17step budgets complete. Four endpoint closures<=1.7e-11/Enear machine precision, but full-world G.714..1.785 and CD failed."
+    },
+    "receiver_image_theorem": {
+      "original_proof": "2ecb0883e3e2bbd02bcbcb994cf0925503185309",
+      "bytes": 8877,
+      "scope": "True convex nonaxis fixed receiver; full positive-K component with finite ambient stabilizer. Any actual embedded completed rotation of nonaxis upper disk has only finitely many congruent phases. Does not construct radial-g shoulder or full tube."
+    },
+    "flat_bottom_receiver": {
+      "source": "74e5a01fd0dde93f5f042699385f68d4f32c21cc",
+      "bytes": 5282,
+      "trigger": "480fb185fe29c316d14d2edc7b5df61d6a90f6f5",
+      "budget": "Original32768 ordinary ex=+1 true hard bodies; pending",
+      "scope": "New width/depth independent fixed convex flat-bottom receiver; not a relabel of the reflected inward-cuff bodies. Upper ordinary disk totalK0, still needs negative K shoulder.",
+      "completion": {
+        "run": 48425171319,
+        "job": 148736717670,
+        "read_utc": "2026-12-09T22:54:53.672949197Z",
+        "read_head": "a81c3c19594acd28db9967ff7afd0753a3c8ee14",
+        "three_diffs_empty": true,
+        "return_blob": "2650ccbc19152ba5ee67dea28386e28d6b4e16c6",
+        "return_bytes": 10362,
+        "scope": "All32768 ordinary-cuff inputs complete;17 coarse survivors, all17 independent cap/receiver audits yielded7 finite necessary candidates. Full shoulder not yet paid."
+      },
+      "new_shoulders": {
+        "source": "a1261463162cf794e781e1c6862528af19db71f6",
+        "bytes": 7421,
+        "trigger": "6bd82348e33ec06e7ed82b8295f01483e4eebdfd",
+        "budget": "Three true hard bodies,36physical Hermite seeds each,63controls18steps/150controls21steps,independent72x84; pending"
+      }
     }
   },
   "osc": {
@@ -547,7 +617,78 @@
       "read_utc": "2026-12-09T22:19:34.412550369Z",
       "read_head": "0b9645544d82ae6f936b701650a59710c0c5f857",
       "three_diffs_empty": true,
-      "scope": "New common torsion, not an old waist relabel. 112bit directed closure branch and actual four-label E3 quotient>.56; full closed common metric and tube remain unpaid. Directed continuous D/C work pending. Additional north-lapse 48+4 budget failed; next changes real cuts."
+      "scope": "R1524 now proves the smooth full-time exact root, fixed metric, true four-label full E3 cost>.56, and continuous band D/C bounds on one rectangular band. The band still has two boundary circles; no full normal tube or cap existence.",
+      "directed_geometry": {
+        "source": "fc7b3d0f7876ae421e7a877f8fd93d9c47646a58",
+        "bytes": 5966,
+        "run": 48422317205,
+        "job": 148726600265,
+        "read_head": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+        "read_utc": "2026-12-09T22:38:19.318632163Z",
+        "three_diffs_empty": true,
+        "scope": "Same exact rectangular |s|<=.08 core. All h C<5.138, n>.07266, kappa>.45003; initial BAND diameter<1.487400. No closed-body diameter or normal tube inferred.",
+        "artifact": 16342018133,
+        "archive_sha256": "36d7b437361612f117e9bf0dedbbefdc51854f8e47b6a06a05f93f7cda6363c1"
+      },
+      "conditional_image": {
+        "original_package": "e9f7e33e0e6379c2e9aef78c98a9f93f50dae825",
+        "bytes": 5264,
+        "source_only": "792273e77f5fbc8c5453c319e443482d6b46d805",
+        "scope": "Direct R1453 application: two isolated K minima have injective affine mean-curvature difference. Any actual closed completion is noncongruent at all but countably many times. No cap inferred."
+      }
+    },
+    "S4_slanted_sleeves": {
+      "source": "2a57c6c369844303e4523aca43a27f111c8ce769",
+      "source_bytes": 16818,
+      "parent": "76baf0fe637e44aead53d5129f3b3be7725a1ebf",
+      "parent_bytes": 7922,
+      "run": 48422317205,
+      "job": 148726599766,
+      "read_head": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+      "read_utc": "2026-12-09T22:38:18.331022142Z",
+      "three_diffs_empty": true,
+      "scope": "All original two pulse words x3angular/radial grids x5times completed. Both had 10 pair spins+2. They are new physical inputs with changed cut and common metric.",
+      "pulse_half": {
+        "Gop": 1.0695146475e-10,
+        "Kgap": 4.6707838e-8,
+        "C": 5.13861813279,
+        "initial_hard_rim_Dlower": 1.483640328
+      },
+      "pulse_zero": {
+        "Gop": 1.06831718e-10,
+        "C": 6.10490670148
+      },
+      "artifact": 16341293854,
+      "archive_bytes": 1036346,
+      "archive_sha256": "6b14409bdaec407430eddbd34538ade36ab82034d7a704bb5eaabda6f6ecb79a",
+      "data_retention": "Only Actions; never read raw >100k fields into chat.",
+      "cap_source": "177d793fc05dc45e2aabbfe631a4fad250947fe3",
+      "cap_source_bytes": 7199,
+      "cap_parent": "94955ce207734824762516b8326e69c4d8ff602d",
+      "original20_run": 48423146990,
+      "original20_scope": "All original full schedules ended naturally; at origin1.65 at most homotopy .75, no full cap.",
+      "new32_run": 48423496684,
+      "new32_scope": "Centered new reference, all declared schedules ended naturally; at most homotopy .3125, no full cap.",
+      "next": "h0 negative Gauss coverage is under directed proof. Changed initial h=1/8 is a different time-domain input needing its own initial D and marked cost. Neumann/Robin and true world reconstruction ongoing.",
+      "changed_time_directed": {
+        "job": 148735544285,
+        "read_utc": "2026-12-09T22:52:57.463265414Z",
+        "read_head": "a7fe52225eb6d0c116b947080abb626f7a9dc736",
+        "three_diffs_empty": true,
+        "time_interval": "[1/8,1]",
+        "material_lower": 0.46,
+        "initial_rectangle_Dupper": 1.530627,
+        "actual_cut_shift_upper": 0.04493746097,
+        "slanted_core_Dupper": 1.620502,
+        "scope": "New initial-time input. This bound omits the .009 sleeves and caps; do not transfer old h0 D."
+      },
+      "neumann_dirichlet_original40": {
+        "run": 48424841727,
+        "job": 148735543820,
+        "scope": "All40 original length/Dir-Neumann/grid/time budgets naturally finished. Some fine pure-Neumann residuals<8e-15, but actual Dir.373785..458757, G~.002 and C10.4868..21.6898; other states stopped short of target or lost full support. No full cap/attachment.",
+        "artifact": 16342854166,
+        "next": "A genuinely changed cap/shoulder, not further refinement of the failed two-beta-shape word."
+      }
     }
   },
   "glo": {
@@ -623,13 +764,48 @@
       "manifest_expected_driver_sha256": "f7d0b0bff82c1bbf1314216a19947d5a5e24ef5929b980dc822c46f123551331",
       "scope": "DoNOTdelete;sourcegapalreadyregisteredRET93,notrelabelledcoldsourceasoriginal."
     },
-    "S4_scope": "J exchanges the two actual band boundaries including both spatial jets. Copying one north disk suffices for south boundary data, but full S4 requires north half-turn compatibility. Finite initial normal-ball span gives ~1.5126 for inward orientation, ~2.3738 for the opposite; no continuous whole-body tube inferred."
+    "S4_scope": "J exchanges the two actual band boundaries including both spatial jets. Copying one north disk suffices for south boundary data, but full S4 requires north half-turn compatibility. Finite initial normal-ball span gives ~1.5126 for inward orientation, ~2.3738 for the opposite; no continuous whole-body tube inferred.",
+    "S4_global_originals": {
+      "source": "5372862e946a274c4bcb2efede9ec1050ff0299f",
+      "source_bytes": 3982,
+      "return_blob": "bab563650dc2936793671ac8a2cf22121ca8fe01",
+      "return_bytes": 6919,
+      "run": 48423640078,
+      "job": 148731297983,
+      "read_utc": "2026-12-09T22:45:57.050528359Z",
+      "read_head": "dfca249b0c97a0996703f90b35c29b28aac2d734",
+      "three_diffs_empty": true,
+      "budgets": "All4 original same-input global evaluations complete; Q216/432, radial144/288,5/9times.",
+      "scope": "Necessary finite normal-ball/chord/curvature tests only. Pulse.5 inward initial Dlower~1.524714, D0upper~1.945923; opposite normal orientation excluded. Actual whole cap/tube remain open."
+    },
+    "quantitative_small_branch": {
+      "R940": "c1968c147fcf6ee846b56954e81bb997b2f95fdf",
+      "bytes": 14763,
+      "physical_reference": "77366b8278ac3dd2dcbf1b19b6ac6cd34c5d5d8f",
+      "reference_bytes": 7419,
+      "scope": "R940 is a true small existential theorem with Baire-selected profile, qualitative inverses and no effective finite continuation/refinement radius. Scaling the branch parameter cannot change its real guaranteed displacement."
+    },
+    "genus_bound_pending": {
+      "proof": "d07a036f4f17992638efd330e96406d574b50e97",
+      "bytes": 2356,
+      "scope": "Any one connected compact C2 embedded slice with reach>=D/10 has genus<=50. Necessary only; no exclusion of sphere/torus."
+    },
+    "reproducible_ready_audit": {
+      "manifest": "b41ca4e6fe29a87b47ac751e2f31527cd8b979c7",
+      "bytes": 6394,
+      "gross_candidate_bytes": 579773,
+      "snapshot": "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+      "read_utc": "2026-12-09T22:56:33.506265729Z",
+      "read_head": "f2e65a4afa15a315ba364375927c071edf2e800f",
+      "three_diffs_empty": true,
+      "scope": "Only dependency/identity metadata audit finished; no deletion performed. Four raw derived outputs have original independently identified primary.gz inputs and exact producer; native byte restoration to be prepared. Do not touch Nelder producer gap."
+    }
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
     "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun.",
     "local_runtime": "Offline/reconnectingmessagesaround21:54..22:00;nativeGitpublicationandscientificjobscontinued. No stop or reassignment of old tails. Another exec-server unavailable/reconnecting/offline episode around22:16..22:20; native Actions continued.",
-    "github_primary_limit": "2026-12-09T22:27:28UTC: two small create_blob calls received primary403. Prepared text retained; no original budget restarted; backed off while native jobs and mathematics continued."
+    "github_primary_limit": "2026-12-09T22:27:28UTC: two small create_blob calls received primary403. Prepared text retained; no original budget restarted; backed off while native jobs and mathematics continued. Small publication payload write succeeded2026-12-09T22:36:58UTC. Localexec recovered22:55."
   },
   "administrative_second_extension": {
     "prepared_blob": "cb99f6b7830fc960fc01d7154559b63972894c79",
