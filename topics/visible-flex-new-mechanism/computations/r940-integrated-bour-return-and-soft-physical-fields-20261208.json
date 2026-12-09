@@ -1,5 +1,5 @@
 {
-  "entry": "one_embedded_registered_section_as_reference.py",
+  "entry": "physical_period_character_and_frozen_target_step.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1024,14 +1024,22 @@
     "one_embedded_registered_section_as_reference.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_select_an_actual_certified_equal_area_torus_section_as_the_entire_comparison_metric_and_fit_a_single_positive_material_chart_of_that_section.py",
       "ed7686806b96871506d2ca19412bebfb6347dc41"
+    ],
+    "physical_period_character_and_frozen_target_step.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_whole_periodic_world_against_one_frozen_embedded_reference_with_two_periods_three_harmonic_magnitudes_and_covariant_focal_constraints.py",
+      "8352c837d5476fb2e0d73c8dd4c82de4ba50b85e"
     ]
   },
   "previous": [
-    16308004246,
-    "a35414561793a2c42f1d8938cb2f10503fe24def36c5367535e58c21f0c3a48a"
+    16309951168,
+    "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
   ],
-  "subject": "Select and register one complete genuinely embedded same-area reference metric on the exact physical output of the true clipped-coframe step",
+  "subject": "Use one frozen embedded torus section and global physical area across revisions while moving all actual world fields with full Gram and shape-intrinsic harmonic constraints",
   "additional_previous": [
+    [
+      16308004246,
+      "a35414561793a2c42f1d8938cb2f10503fe24def36c5367535e58c21f0c3a48a"
+    ],
     [
       16309395137,
       "f49d921a9308cbc0eb78b13e239be7486f8c45dd3c6b8b9d35aca96752c4e86e"
