@@ -1,4 +1,4 @@
-name: Pose tilted and translated elliptical disks against their own true geometry and distance witnesses
+name: Install one active disk over one fixed broad asymmetric receiver
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -59,8 +59,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile arbitrarily_oriented_cap_gate.py
-      - name: Check 32768 new real cap tilts, translations and compensated angular shifts
+          python -m py_compile fixed_large_asymmetric_receiver.py
+      - name: Check 32768 installations of a fixed asymmetric lower lobe and a single rotating upper cap
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -69,5 +69,5 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python arbitrarily_oriented_cap_gate.py
+          python fixed_large_asymmetric_receiver.py
 
