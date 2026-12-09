@@ -18,3 +18,8 @@ root亲读04:04:24.077894@71d1e28a823506587062958378c607e8b997ac01/148036532741�
 R624完整signed-K/Mellin与北355负参考门96c45b50；R625 adfa7712保两真足角函数、完整尾界和南16384负门>.0714，精确BigInt d3ca84b3。实际全势余和全部history仍独立。
 R618负1944域已闭；第五层新255使全实八槽3606/4119，北长Robin两元仍超门。真高Gram>.00013970611，参考Schur正隙>.00020786223，常数相位右逆<7.41480；连续Schur误仍须闭合。
 题外signed-turn-profiles、north-robin-transport及probe/remote-energy workflow只消费旧输入；99153583仅修失败嵌套路径。root最新actual pull05:05:41@5352d1fc，双规未变，详台账。V8 05:01失效/native05:02不可用，已成来源保留；继续完整零与真双握族。
+
+## 2026-12-09 05:42 UTC — Astra-exact-e68bc6c3-20261206
+R626 8363483d闭离锁typed均值单调、raw常数径向变动与全阶偶除子，F/C差保留。R627 2e57e1a7保完整QUQ使谱buffer升平方；原W上界及条件父质量门源2b2161a8精确算，实际父质量仍待。
+第6层72与新变系数北4117已过，全实3679/4119；余99超+341等双图。amp12方向原物理行真得正负，仍须实际低B⁻¹误/skew；各已成物理/PDE不重求。
+题外新增correlated-material-tests/variable-north-robin和真差集coverage；65e165fa仅删错误artifact数量校验并续failed。05:17–05:31共享限流退避，native05:30无效；root actualpull05:38:42@7e31f449，双规同、容量199235944B。继续原连续零与同族真双握。
