@@ -76,7 +76,7 @@ def compute(root,out):
     ctrl=[[sum(exact(v)*c for v,c in zip(row,w)) for row in COEFF] for w in r]
     corr=np.zeros((2,355,3)); rounding=np.zeros_like(corr); central=np.zeros_like(corr)
     trial=np.zeros((2,47,3)); peta=np.zeros(3)
-    raw=[]
+    raw=[]; resolved=[]
     for e in range(2):
         row=json.loads(one(root,f"calibrated-cap-{e}.json").read_text())
         if row["side"]!=e:
@@ -84,7 +84,7 @@ def compute(root,out):
         z=row["best"]; pairs=z["centers"]; fees=[int(z[k]) for k in ("meanFee","oscFee","primFee")]
         if len(pairs)!=355 or min(fees)<0:
             raise ValueError("full fixed-data conormal output")
-        raw.append([float(F(x,Q)) for x in fees])
+        raw.append([float(F(x,Q)) for x in fees]); resolved.append("convolution" in z)
         for b in range(3):
             aeta=sum(c*t for c,t in zip(ctrl[b],eta))
             peta[b]=float(abs(aeta))
@@ -111,6 +111,15 @@ def compute(root,out):
         cost=[]; rigid=[];base=[];linear=[]; total=np.zeros(3); modeltotal=np.zeros(3)
         for e,(op,m0) in enumerate(((.000088312,8.147e-8),(.000016163,1.235e-9))):
             t=cut[e]
+            if resolved[e]:
+                # The full output may have a mean. Only the prescribed input
+                # here is perpendicular to constants and decays at rate three.
+                a,H,w,saving=((".225",".998",".01831",".000027400"),
+                              (".143",".63449",".00973",".000003110"))[e]
+                gain=F(a)*2*F(H)*F(w)**2/F("2.12")*(F(".5")-F(".563")/F("4.99"))
+                if F(".563")**4*10<=1 or F("4.99")>=3+2*F(".9997") or gain<=F(saving):
+                    raise ArithmeticError("nonconstant Poisson potential improvement")
+                op=float(F((".000088312",".000016163")[e])-F(saving))
             # The interval radius on each calculated center is independent.
             # The R484 differential error has ONE shared oscillator Wiener budget.
             kk=t/np.sqrt(MASS*FREQ)
