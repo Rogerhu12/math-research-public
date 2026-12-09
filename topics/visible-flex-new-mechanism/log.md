@@ -557,8 +557,10 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 
 - 2026-12-09 09:44 UTC：新局部通量48272564827仅256新胞严格排固定短柱参考g/原Γ：r≥.61998余>.184335，弱弦迫所需r。圆参考全管不撤，真实62物保留；不提有限Gram误差或全类无解，立即改弱圆半径和完整g输入。
 
-- 2026-12-09 09:52 UTC：新输入Rweak20/Rstrong21/20用法角半径和两反射精确闭合；17次Bernstein单调过渡、精确β矩＋有向余项证明整腰/活动座/quarter双宏余量，原事件提交未预报数值成功，下一步接新g/完整帽。
+- 2026-12-09 09:49 UTC：新输入Rweak20/Rstrong21/20用法角半径和两反射精确闭合；17次Bernstein单调过渡、精确β矩＋有向余项证明整腰/活动座/quarter双宏余量，原事件提交未预报数值成功，下一步接新g/完整帽。
 
 2026-12-09 C: Confirmed both amplitude thresholds for the exact twelve-layer body by transporting the original four interval positions, run 48274574302. Its middle-time projection/Wells jets clear 123 focal, 14551 ordinary and 6941 opposite tests. The additional physical continuation uses the independent off-grid focal locations.
 
 - D, 2026-12-09 09:53 UTC. Original rational 208-piece torus has a complete remote tree and exact initial diameter in $(2.63241980616203,2.63241983]$. Interior area job 48272987126 completed 390 nodes. On the separate compact-deformed parallel torus the terminal signed material and absolute image bounds are $>.30213203D_{\rm cap}$, $>.46694130D_{\rm cap}$ and $>.06782280$ at the same time. Runs 48272255922/48274231816 produce finite all-time geometry samples and the new full positive prescribed-area target. [Report](results/R940-the-complete-two-foot-tree-and-covariant-focal-tree-on-the-208-positive-rational-torus-pieces-have-small-explicit-remainders.md)
+
+- 2026-12-09 09:54 UTC：48274682104新圆座腰严格通过；整柱D<8.540071/r.89，未来整D8.9预算的材幅余>.09702、同相惯量差>4.2003e−12。旧48270118173仅1设置平移/0优化步得到63物，已记录并退其g；继续新完整负肩/闭帽。

@@ -125,3 +125,5 @@
 - [中心反演的非平腰双帽](results/R940-a-spatial-closed-geodesic-with-a-central-half-period-can-sew-two-caps-and-preserve-the-quarter-material-motion.md)保真quarter半弦3.05；已选非零扭率入口，完整负返及极端未闭。
 
 - [十二个实际世界层后两真材料点仍超过材料宏阈值0.05615212，中时123处焦过](results/R940-both-monotone-inverse-shears-transfer-complete-directed-physical-torus-jets-through-all-later-world-layers.md)。48274574302严得δmat>2.91711250、δE>1.15284042；全时reach和共同度量另待证。
+
+- [新半径20圆座腰：严格整腰厚度与quarter同相双宏余量](results/R940-a-new-twenty-radius-circular-seat-waist-has-strict-thickness-and-quarter-phase-macro-reserves.md)。
