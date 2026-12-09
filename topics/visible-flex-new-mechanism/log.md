@@ -253,3 +253,7 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 - 2026-12-09 [双帽147、单帽156及双签光滑导](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)。两类真物分别保自己的材标；新单帽固定已证厚参照的完整g继续实降。
 
 - 2026-12-09 16:13 UTC D。[新可变初末世界](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)同网接受16/256，完整g价.67616266→.67266595，独立焦/球均低于1，终双签和像量另证；较长四步的几何异常均入原工件，后继将取其真足。
+
+## 2026-12-09 — Actual thin-tail two-sided match
+
+48337819899/J148423621672/art16303477851 found three full true corrections after retaining.995 of the last actually accepted profile. Independent interior matches at.49/.51/.53 have residuals<4.2e−13; actualh2.5495 and cut heights−1/.853309 keep the thin-tail cost. The separately measured forward p/f discrepancies are1.83e−7/2.65e−6, not hidden behind normalized determinants. Full receipt and final21controls in [the result](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md). Continue changed wide input, not another replay of this now matched numerical problem.
