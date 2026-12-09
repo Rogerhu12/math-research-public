@@ -212,3 +212,8 @@ The balanced auxiliary 5-power family preserves each original positive target fa
 ### After R57.209
 
 For every finite collection of ordinary Gaussian auxiliary primes with unit donor masses, the entire target quadratic tensor is the rank-one square of the genuine original one-prime first digits. A nonzero quadratic coefficient in a larger horizontal product already requires one of those digits. The compatible measure may be nonzero at finite-order characters while all its first augmentation coordinates vanish. The two-place fixed-level trace retains its two norm-line terms. Prove actual first-digit survival or an unbounded small order moment; adding auxiliary axes alone gives no such inference.
+
+
+### After R57.210
+
+The original inert-prime first derivative is now an exact norm-one test on the same full quaternionic shells, with the usual strict-local injection and signed main conjecture included. Prove that one of the two canonical products violates W(p^(2k))^(p+1)=1 mod p^(2k), at some depth for infinitely many study p, or obtain a different sufficient usual-group witness. The current height estimate does not force this. The full unprojected harmonic-shell congruences have no demonstrated equality with R206's projected Taylor coefficients and do not remove its inert denominator costs.

@@ -806,3 +806,8 @@
 ## R57.209：全horizontal二次平方与两个辅助处的完整迹
 
 [完整证明](results/R57-two-hundred-ninth-supplement-the-horizontal-square-root-of-the-two-gaussian-tame-hessians-and-the-complete-two-place-trace.md)；[四sector整数证书](scripts/r209-two-norm-kernels-and-euler-signs.mjs)。任有限Gaussian辅助集合保真partial augmentation与水平Euler signs，全original target二次tensor是原各单素数JB的一个rank-one平方，含全部对角及mixed项。两个独立局部迹的完整四项恒等有两个必要norm-line修正，双kernel仍恰12右单位；先降固定层后证明全q^i r^j系数。root全文读，唯一一次完整25-bin checker核两个壳；无新的无限研究p非消失。外部ordinary projection与rational horizontal定理的精确范围见[来源核对](notes/fixed-probe-diagonal-derivative-and-horizontal-nonvanishing-source-scope-20261209.md)。
+
+
+## R57.210：两惯性signed首矩与原Gaussian norm-one乘积
+
+[完整证明](results/R57-two-hundred-and-tenth-supplement-the-two-supersingular-first-moments-as-gaussian-norm-one-products.md)。对每个充分大inert研究p，同一v和两原old weights的偶壳给整bounded signed系列及全深p^(2k−1)首矩测试。primitive Rubin平方比较与usual strict corank≥3给任一次原Wλ(p^(2k))^(p+1)不等于1 modp^(2k)即可使相应Q上完整通常Sha主部有限。canonical sextic和12/24/48全计数精确；原高权未投壳与206已投Taylor系数保持区分，不由此删惯性成本。root/global全文读并核primary符号；尚无无穷不同p的violation。

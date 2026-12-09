@@ -28,23 +28,23 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 
 ## 正在推进及准确缺口
 
-208（cf588cca；issue7550625673）已root全文读并核Chan原TeX：非prime lift的kernel/source均无bar，原(7)的相位相消精确。任有限5幂packet保同一原target正变量、真实root α ξ(barp)，原D=0迫全部old向量一阶零。完整source fiber仍保target总和；实际两good Hecke给V_A内整角色投影。Finis在实际study p给cofinite moving donor单位及共同τ单位；不代替任意quaternionic vector的p-content。209已全文核：任有限aux集合的全二次tensor恰为原单素数digits的rank-one平方；完整partial augmentation及Euler signs均付。两处全迹含两个norm-line修正和四个kernel sectors，先降固定层再比较所有系数。增加辅助轴本身不给独立的新一阶非零。固定probe ℓ的全局原乘积对数、真正prime-index非经典性及惯性signed的同一global乘积仍在推进；未审连续全文不作已证调用。原九块矩阵有9(L+1)列，不能以新section数目删旧列。
+208（cf588cca；issue7550625673）已root全文读并核Chan原TeX：非prime lift的kernel/source均无bar，原(7)的相位相消精确。任有限5幂packet保同一原target正变量、真实root α ξ(barp)，原D=0迫全部old向量一阶零。完整source fiber仍保target总和；实际两good Hecke给V_A内整角色投影。Finis在实际study p给cofinite moving donor单位及共同τ单位；不代替任意quaternionic vector的p-content。209已全文核：任有限aux集合的全二次tensor恰为原单素数digits的rank-one平方；完整partial augmentation及Euler signs均付。两处全迹含两个norm-line修正和四个kernel sectors，先降固定层再比较所有系数。增加辅助轴本身不给独立的新一阶非零。210已root/global全文读：同一v和两旧权在每个大inert研究p给真实bounded signed首导数，完整正Rubin比较及strict corank≥3回到两原whole usual群。全primitive norm-p^(2k)壳上的canonical sextic W满足W^(p+1)不等于1 mod p^(2k)即足够；12/24/48因子、全深及三种sign分别核清。仍无无穷p的violation。固定probe ℓ的prime-index非经典性与无限Kummer秩211正在全文读；未审连续全文不作已证调用。原九块矩阵有9(L+1)列，不能以新section数目删旧列。
 
 205已root/global全文读：原完整P是one-column relative-ideal theta的真q系数，含一般ray的实F边项；正Asai限制与真正fixed-level trace (1+Uq)A=P f′^[S]含全q幂及norm-line。q≡1mod12时两donor的两独立Euler轴消去异常first-digit条件。有限union成功迫lcm阶的所有0<θ<1矩有界；有限intersection迫gcd矩有界。仍无这些实际阶矩的下界。目标仍是无穷不同p至少一个原一阶非零，或另一严格usual群见证；µ0、有限character非零、全Hasse超越、整体height增长均不替代该陈述。
 
 ## 同步、规则与写入
 
-- public_read_commit: a55114aca2847659a7cb4250267ea28d6a8307f4
-- public_pull_observed_utc: 2026-12-09 11:37:59 UTC
-- private_read_commit: 06bfe6cbf8f56e7149fca56b8a82166cf3419072
-- private_pull_observed_utc: 2026-12-09 11:40:53 UTC
+- public_read_commit: 54b78832d8d9118071785cfa572b0afd8d55bdd9
+- public_pull_observed_utc: 2026-12-09 12:11:54 UTC
+- private_read_commit: 84b4f889ed865e5cc1083dc2e5f0bf2c436f62c1
+- private_pull_observed_utc: 2026-12-09 12:14:10 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source69 run48293113891/job148265440460两仓partial clone/literal pull成功，root已全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会三新增。私22条仅484变化H全文读，原E219不变；母H新增1523–25完整读，1525已global全文核其不同原曲线范围。详见[source69](notes/source-sync69-and-the-complete-one-column-trace-20261209.md)。下次actual截止12:37:59/12:40:53 UTC，source70已于12:10:35请求（run48298902148/job148285590322运行中）；每pull后立即核README差异，请求/API读取不计pull。
+source70 run48298902148/job148285590322两仓partial clone/literal pull成功，root已全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会205–209五新增。私22条仅484/d05变化H全文读，原E219不变；母H1527–28及归档全文读，R1526共同椭圆截面全文读并保其不同225曲线/648源范围。详见[source70](notes/source-sync70-and-the-original-supersingular-product-20261209.md). 下次actual截止13:11:54/13:14:10 UTC，请求计划12:55前；每pull后立即核README差异，请求/API读取不计pull。
 
-native12:07:10重试执行前仍报环境不可用。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。凭据仅CLI瞬时。201已推后issue secondary403，11:15:53同请求重试仍403；全部Git写退避后，11:36:03原请求成功，comment7549691755。未以换身份/端点绕限。source69实际成功收据已核并入本次记录。
-- api_fallback_checked_commit: f54a761efba9cb1ad2105bfb9b1ad22850fb3812
-- api_fallback_checked_utc: 2026-12-09 12:15:44 UTC
+native12:30:46只读pwd重试执行前仍报环境不可用。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。凭据仅CLI瞬时。201已推后issue secondary403，11:15:53同请求重试仍403；全部Git写退避后，11:36:03原请求成功，comment7549691755。未以换身份/端点绕限。source70实际成功收据已核并入本次记录。12:27:46/12:28:07 shared API core403后全部Git退避；12:39:01同一只读请求恢复，210/source70完整原稿随本次补交。
+- api_fallback_checked_commit: 669fcd2b28b405da5cdca3fab22b450346700c74
+- api_fallback_checked_utc: 2026-12-09 12:39:21 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
