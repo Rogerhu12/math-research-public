@@ -144,7 +144,7 @@ def main():
         for j in range(nb):
             x=2*(j+.5)/nb-1;a=j*np.pi*(3-np.sqrt(5))
             axes.append([np.sqrt(1-x*x)*np.cos(a),np.sqrt(1-x*x)*np.sin(a),x,cut])
-    dirs=np.array(axes);dirs[:,:3]/=np.linalg.norm(dirs[:,:3],axis=1)
+    dirs=np.array(axes);dirs[:,:3]/=np.linalg.norm(dirs[:,:3],axis=1,keepdims=True)
     feet=np.unique(inp['feet'][::5].reshape(-1,2),axis=0)
     work=np.vstack((material((31,39),.511),feet));aq=material((39,45),.631)
     fine=np.vstack((material((47,57),.447),feet))
