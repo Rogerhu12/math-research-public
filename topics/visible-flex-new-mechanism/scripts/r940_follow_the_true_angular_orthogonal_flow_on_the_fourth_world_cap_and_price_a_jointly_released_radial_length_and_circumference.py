@@ -61,12 +61,14 @@ class Flow:
         speed=np.stack([self.rhs(a,b,lamb)[0] for a,b in zip(v,q)])
         return u+cut[:,None]*(theta-u),dc[:,None]*(theta-u)+cut[:,None]*speed,(1-cut[:,None])+cut[:,None]*angular
 
-def warp_price(table,v,g,existing,Aweight):
+def warp_price(table,v,g,existing,Aweight,frozen=None):
     A0,C0=table.factors(v);aa=g[:,:,0,0];ab=g[:,:,0,1];cc=g[:,:,1,1];observed=.25*np.log(aa.max(1)*aa.min(1))-np.log(A0)
-    fit=Chebyshev.fit(v,observed,18,domain=[0,1]);cut=lambda x:sm((x-.022)/.06)*sm((.994-x)/.033)
-    grid=np.unique(np.r_[0,np.linspace(0,1,5001),v]);A,C=table.factors(grid);A*=np.exp(Aweight*cut(grid)*fit(grid));ell=cumulative_simpson(A,x=grid,initial=0);loc=np.searchsorted(grid,v);L=ell[-1];l=ell[loc];aa=aa/A[loc,None]**2;ab=ab/A[loc,None]
+    fit=Chebyshev.fit(v,observed,18,domain=[0,1]) if frozen is None else Chebyshev(frozen[0],domain=[0,1]);cut=lambda x:sm((x-.022)/.06)*sm((.994-x)/.033)
+    grid=np.linspace(0,1,8193);A,C=table.factors(grid);A*=np.exp(Aweight*cut(grid)*fit(grid));ell=cumulative_simpson(A,x=grid,initial=0);L=ell[-1];l=PchipInterpolator(grid,ell)(v);Av=A0*np.exp(Aweight*cut(v)*fit(v));aa=aa/Av[:,None]**2;ab=ab/Av[:,None]
     # Reuse the fourth parent's actual knots in normalized total arclength, and preserve both true endpoint jets.
-    ref=existing;pin=ref.a;end=L-1/64;knots=pin+(ref.pts-ref.a)*(end-pin)/(ref.b-ref.a);kn=np.r_[[pin]*3,knots,[end]*3]
+    ref=existing;pin=ref.a;end=L-1/64;knots=pin+(ref.pts-ref.a)*(end-pin)/(ref.b-ref.a);knots[0]=pin;knots[-1]=end
+    if np.any(np.diff(knots)<=0):raise ArithmeticError(("radial span lengths",L,float(np.diff(knots).min()),float(A.min()),float(A.max())))
+    kn=np.r_[[pin]*3,knots,[end]*3]
     Bs=BSpline(kn,np.eye(len(kn)-4),3);t=np.linspace(0,1,4);ib=np.linalg.inv(np.stack(((1-t)**3,3*t*(1-t)**2,3*t*t*(1-t),t**3),axis=1));xs=knots[:-1,None]+np.diff(knots)[:,None]*t
     basis=lambda d:np.einsum("ij,kjl->kil",ib,Bs(xs,d)).reshape(-1,len(kn)-4)
     B,D=basis(0),basis(2);mat=np.r_[D-ref.limit*B,-D-ref.limit*B];eq=np.stack([Bs(z,k) for z in (pin,end) for k in range(3)])
@@ -80,12 +82,16 @@ def warp_price(table,v,g,existing,Aweight):
         if np.any(lower>upper+1.e-11) or np.any((lower[~inside]>fixed[~inside]+2.e-9)|(fixed[~inside]>upper[~inside]+2.e-9)):return None
         out=linprog(np.zeros(mx.shape[1]),A_ub=np.r_[mx,-mx,mat],b_ub=np.r_[upper[inside],-lower[inside],np.zeros(len(mat))],A_eq=eq,b_eq=ref.rhs,bounds=(1e-9,25.),method="highs")
         return out.x if out.success else None
-    lo,hi=.0002,1.;c=solve(hi)
-    if c is None:return dict(peak=99.,L=float(L)),None
-    for _ in range(17):
-        test=(lo+hi)/2;d=solve(test)
-        if d is None:lo=test
-        else:hi=test;c=d
+    if frozen is None:
+        lo,hi=.0002,1.;c=solve(hi)
+        if c is None:return dict(peak=99.,L=float(L)),None
+        for _ in range(17):
+            test=(lo+hi)/2;d=solve(test)
+            if d is None:lo=test
+            else:hi=test;c=d
+    else:
+        if np.max(abs(knots-frozen[2]))>1e-10:raise ArithmeticError("frozen metric knots changed")
+        c=frozen[1]
     C=fixed;C[inside]=mx@c;P=np.stack((np.stack((aa,ab/C[:,None]),axis=-1),np.stack((ab/C[:,None],cc/C[:,None]**2),axis=-1)),axis=-2)
     log=np.log(np.linalg.eigvalsh(P));data=dict(peak=float(abs(log).max()),low=float(log.min()),high=float(log.max()),RMS=float(np.sqrt(np.mean(log**2))),L=float(L),warp_equality_error=float(abs(eq@c-ref.rhs).max()),max_bernstein=float((mat@c).max()))
     return data,(fit.coef,c,knots)
@@ -105,18 +111,21 @@ def main():
     with np.load(file) as saved:v=saved["v"];u=saved["u"];G=saved["physical_gram"]
     inv=dict(source_run=48398384280,source_artifact=16332342049);flow=Flow(v,u,G)
     np.savez_compressed(OUT+"-original-work.npz",v=v,u=u,physical_gram=G)
-    interp=CubicSpline(np.r_[u,2*np.pi],np.concatenate((G,G[:,:1]),axis=1),axis=1,bc_type="periodic");rows=[]
+    interp=CubicSpline(np.r_[u,2*np.pi],np.concatenate((G,G[:,:1]),axis=1),axis=1,bc_type="periodic");rows=[];bank={}
     for lamb in (-.35,0.,.35,.7,1.,1.25):
         for pin in (.12,.32) if lamb else (.12,):
             ang,dr,dt=flow.map(v,u,lamb,pin);j=np.minimum(len(u)-1,np.floor((ang%(2*np.pi))*len(u)/(2*np.pi)).astype(int));du=(ang%(2*np.pi))-u[j]
             coef=interp.c[:,j,np.arange(len(v))[:,None]];Gnew=((coef[0]*du[:,:,None,None]+coef[1])*du[:,:,None,None]+coef[2])*du[:,:,None,None]+coef[3]
             phys=push(Gnew,dr,dt)
             for aw in (0.,.6,1.):
-                stats,_=warp_price(tab,v,phys,old,aw);rows.append(dict(lamb=lamb,pin=pin,Aweight=aw,min_J=float(dt.min()),**stats))
+                stats,coeff=warp_price(tab,v,phys,old,aw);bank[(lamb,pin,aw)]=coeff;rows.append(dict(lamb=lamb,pin=pin,Aweight=aw,min_J=float(dt.min()),**stats))
     best=min(rows,key=lambda r:r["peak"]);v,u=grid(225,304);theta=np.broadcast_to(u,(len(v),len(u)));ang,dr,dt=flow.map(v,u,best["lamb"],best["pin"])
-    Gnew,final_inverse=tab.material(v,ang);gg=push(Gnew,dr,dt);final,coeff=warp_price(tab,v,gg,old,best["Aweight"])
+    Gnew,final_inverse=tab.material(v,ang);gg=push(Gnew,dr,dt);key=(best["lamb"],best["pin"],best["Aweight"]);frozen=bank[key]
+    if frozen is None:raise ArithmeticError(("no feasible coarse metric",best))
+    held,_=warp_price(tab,v,gg,old,best["Aweight"],frozen)
+    final,coeff=warp_price(tab,v,gg,old,best["Aweight"])
     if coeff is None:raise ArithmeticError(("no fine target",best,final))
-    out=dict(parent=48390010861,coarse_inverse=inv,selected=best,independent=final,independent_inverse=final_inverse,positive_angle=float(dt.min()),seconds=time.perf_counter()-ts,candidates=rows)
-    np.savez_compressed(OUT+".npz",world_weights=yw,radial_A_chebyshev=coeff[0],clamped_C=coeff[1],knots=coeff[2],source_velocity=flow.poly.c,physical_gram=G,v_source=flow.v,u_source=flow.u,setting=[best["lamb"],best["pin"],best["Aweight"]])
+    out=dict(parent=48390010861,coarse_inverse=inv,selected=best,independent_frozen_metric=held,fine_refit=final,independent_inverse=final_inverse,positive_angle=float(dt.min()),seconds=time.perf_counter()-ts,candidates=rows)
+    np.savez_compressed(OUT+".npz",world_weights=yw,radial_A_chebyshev=coeff[0],clamped_C=coeff[1],knots=coeff[2],coarse_frozen_A=frozen[0],coarse_frozen_C=frozen[1],coarse_frozen_knots=frozen[2],source_velocity=flow.poly.c,physical_gram=G,v_source=flow.v,u_source=flow.u,setting=[best["lamb"],best["pin"],best["Aweight"]])
     Path(OUT+".json").write_text(json.dumps(out,separators=(",",":"),allow_nan=False));print("TRUE ANGULAR FLOW AND POSITIVE JOINT RADIAL METRIC",json.dumps(out,separators=(",",":")),flush=True)
 if __name__=="__main__":main()
