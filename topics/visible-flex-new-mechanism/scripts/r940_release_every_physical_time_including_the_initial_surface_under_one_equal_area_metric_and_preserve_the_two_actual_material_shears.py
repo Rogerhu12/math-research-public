@@ -82,7 +82,7 @@ def propose(P,t,f,q,H,kt,mc,BA,Aref,r,fun,fd):
         error=abs((df[0]-df[1])/(2*h)-Q[i]@dz.ravel())
         if error>3.e-5:raise ArithmeticError('area-released three-Gram derivative '+str(error))
     else:error=0.
-    return V,st.price,sol.x[-2:],error
+    return V,st.price,sol.x[-2:],error,count
 def main():
     ctx.prec=170;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     f=np.load(p/'all_pair_compatible_physical_torus_and_one_material_translation_path_with_positive_density.npz')
@@ -104,12 +104,13 @@ def main():
     q=points((32,39),.569);H=representation(q,ref,f,C)
     BA=Basis(points((69,81),.271),*SH,1);Aref=area_and_gradient(ref/DEN,BA)
     work=np.unique(np.r_[kt,np.linspace(.01,.99,27)])
-    updates=[];stats=[];fds=[]
+    updates=[];stats=[];fds=[];counts=[]
     for j,t in enumerate(work):
         P=mix(ts,t,K)/DEN
-        u,s,ep,er=propose(P,t,f,q,H,kt,mc,BA,Aref,D/10,func,j in (0,len(work)//2,len(work)-1))
-        updates.append(u);stats.append(np.r_[s,ep]);fds.append(er)
-    dx=np.stack([np.rint(DEN*mix(work,t,np.asarray(updates))).astype(np.int64) for t in ts])
+        u,s,ep,er,nmode=propose(P,t,f,q,H,kt,mc,BA,Aref,D/10,func,j in (0,len(work)//2,len(work)-1))
+        updates.append(u);stats.append(np.r_[s,ep]);fds.append(er);counts.append(nmode)
+    updates=np.stack(updates)
+    dx=np.stack([np.rint(DEN*mix(work,t,updates)).astype(np.int64) for t in ts])
     hh=np.unique(np.r_[work,ts[::3],1.,(np.arange(99)+.371)/99]);qh=points((45,53),.173)
     HG=representation(qh,ref,f,C);BH=Basis(points((79,89),.69),*SH,1);a0=area_and_gradient(ref/DEN,BH)
     gs=gauss10();records=[];val=[];locs=[];seq=(0,16,64,128,192,256)
@@ -144,6 +145,6 @@ def main():
          increments=dx,world_parent=stage,shear_parent=ix,steps=seq,selected=selected,checks=hh,prices=val,feet=locs,
          time=ts,work=work,work_prices=stats)
     report(o,'released_initial_and_terminal_physical_equal_area_fields_and_exact_scale_free_common_tensor_prices.json',
-        dict(parent_world=stage,parent_chart=ix,field_degrees=len(work)*46,number_of_independent_world_times=len(work),
+        dict(parent_world=stage,parent_chart=ix,field_degrees=sum(counts),number_of_independent_world_times=len(work),
              derivative_error=max(fds),all_time_positive_area=str(certify),selected=seq[selected],trials=records))
 if __name__=='__main__':main()
