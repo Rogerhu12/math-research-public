@@ -107,3 +107,5 @@
 - [301时联动两相材料射线与真三维末物](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)，48265145849/J148168535570新增两物理步，log峰.14035517，独立两相表给任同H的相对误差下界.12950848。继续真实离网焦/谱与整管核查。
 
 - [新完整根参考：短柱后全reach≥.95且D<8.640535](results/R940-the-new-root-reference-metric-has-a-whole-closed-realization-with-reach-above-one-tenth-of-its-diameter.md)。固定参数只选一次，新的面积坐标求值器保真积分依赖且共同g变量数严格为零；原非圆物另须实现。
+
+- [Complete waist-to-waist distance over all cap depths](results/R940-the-whole-radial-distance-between-the-two-long-waist-points-exceeds-their-extrinsic-chord-and-two-tangent-budget.md).
