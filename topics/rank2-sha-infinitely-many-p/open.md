@@ -103,6 +103,11 @@ p^{pL}\mathfrak P_{n+phL}\equiv(-c)^{pL}\tau_pN_p(0)^2\pmod p,
 $
 同时其另一行 $p^j\mathfrak P_{jh}\equiv(-c)^j/30$ 无条件非零，不能说坏条件杀掉整个极向量。完整 $M$ 根的加权 field trace 已准确读原系数，保留 double-pole 权的导数、全部648旧标记和外环的一位 Cartier cancellation。**继续将该 wild trace/p 的真实降阶与原固定矩阵结合；直接用 $M\asymp p^2$ 个节点仍不足。** [R1555](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)
 
+
+R1555–R1557 已把第一 $B$ 圈几何识别为真实 cyclic $p^2$ quotient，其每个 degree-$p$ parent 的完整物理 residue trace 等于负的原中心热系数。真实父子坐标首修正是 $(3p/c)v^{2h-1}U$。归一 $\operatorname{Tr}/p$ 的整格 Smith 因子精确为 $1^{h+1},b_1^{2h-2}$，原截断权 $Q_p=v^2[T/U]_{\le h-2}$ 则为 $1^{h-1},b_1^{2h}$；corner 零不增加这些指数。
+
+完整 $h$ 个 parent 位已降到 $m=\lfloor p/12\rfloor$ 个实际 Jacobi 根：低多项式的全迹像恰为 $J^{-1}\mathbf F_p[v]_{\le m+1}$。原端点是 $Q_p(1)/J(1)^2$ 减去保留确切权的 $Q_p'(\alpha)$ 之和。全迹零另需 $Q_p(1)=0$ 且 $J\mid Q_p'$；原坏首位只给一条和为零。两次完整 Cartier 在整个 $d<h-2$ 窗返回同一 $R_d$，边界 $p^3+1$ 的 $B_< $ 末块 $A_{<h}$ 尾项也已保留。[R1557](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)
+
 ## 二、原普通门的两个系数与真正整差分塔
 
 取完全裂于固定旧射线的 ordinary $p=\pi\rho$。固定原函数 $G$ 保留全部 3888 个旧极及字符，$G(O)=0$。原平 tame Mellin 的特征零阶记为 $h_p$；无条件 $h_p\ge2$，原通常主部无限迫 $h_p\ge4$。所以证明无穷 $h_p<4$ 足够，不声称它是通常有限性的必要条件。
@@ -207,6 +212,13 @@ $
 $
 这是 cyclotomic 量；不能用它冒充后一个 anti 量。更深 $m$ 时，有限侧至少 $p-2$ 个原临界项有 $2m+O_p(1)$ 赋值，坏侧全部至少 $4(m+1)$。**仍须对无穷不同研究 $p$ 排除两个原低量的共同消失，或在全精度深行取得二阶增长。** [R1556](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)
 
+
+同一普通原中央读数又有固定实二次入口：$F=\mathbf Q(\sqrt5)$ 的两个真正旧型位于不定判别式15的 quaternion algebra。三条秩零参考校准后，所有普通射线 $n=(p-1)p^m$ 上的正有理比
+$
+\mathscr R_n=24^{2n+1}S_1(n)S_5(n)/(S_{24}(n)S_{120}(n))
+$
+使用同一形式的四组固定 cusp 路径，且 $v_p\mathscr R_n\ge2(m+1)+\log_p\#\Sha[p^{m+1}]$。普通整行现已付完整有限指数 Sha 的 Smith 界；仍须证明上述原比在无穷 $p$ 有二阶增长，不能仅由固定 geodesic 或范数多项式为单位推导。
+
 ## 三、固定十三个秩一扭曲与完整 Sha 类群商
 
 固定十三个虚二次域 $F_i$，使 $E_i=E^{\epsilon_i}$ 解析秩一，并选非挠反不变点 $S_i$。其存在由带局部条件的 Bump–Friedberg–Hoffstein 非消给出；有限族在研究 $p$ 之前固定。两原点 $P=(-6,3),Q=(6,21)$ 的 Poincaré 扩张给三维半阿贝尔群 $G$，十三个提升 $\gamma_i$ 在所有有限位紧，Waldschmidt 定理迫其局部对数张成三维。
@@ -283,6 +295,9 @@ $
 另允许 $F$ 随 $p$ 变化。固定真辅助 $q,\ell$ 和 $p^a\mid(q+1,a_q,\ell+1,a_\ell)$，原模参数化在 $\ell$ 的 supersingular 点上的约化标签、$q$ 的定向 nonsplit Cartan 离散对数权，已构成实际 weight $3/2$ 三元格 coset theta。每个系数正是原 first Heegner derivative 的约化；起始线选择、全部旧类群 trace、非optimal conductor 的整数升降均已付清，无需除以 $q+1$。Sturm 给每组 $(p^a,q,\ell)$ 的有限判定窗。任一系数非零即迫通常主部有限，无须新 $F$ 的 twist 预先秩一。反向也已有原有限 Sha 的实际非零类证据。
 
 **现在要证明无穷研究 $p$ 至少一个这样的完整 theta 窗非零。** 局部所有 Cartan 权张满 augmentation，仍不等于全局 theta lift 非零；纯 $p$ 阶非平 toric character 的复非零也不控制其圆分参数的一阶。必须把 rank2 输入用进全局系数论证。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
+
+
+R1558 已把原一次类实现为真正有理有限同源的连接类：在 $q$ 的非分裂 Cartan Jacobian 的两个负号部分 $B_q$ 上，存在 $v_{q,a}:A_{q,a}\to B_q$，$\ker v=E[p^a]$，$\deg v=p^{2a}$。原有理 Heegner trace $P_F$ 的余类与 $\kappa_{q,a}$ 阶准确相同。其几何 torsion 映射已证满射；**必须证明实际 $P_F$ 不全落在 $vA(\mathbf Q)$ 中。** 任一这样的非零余类对所有充分大好研究 $p$（含 supersingular）都迫整个通常主部有限，充分方向不再需 ordinary 假设。[R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
 
 ## 四、其余仍保留的独立入口
 
