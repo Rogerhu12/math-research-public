@@ -175,3 +175,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：恢复真实第六联合状态，禁重放方向
 
 原 D/r native48197626254 在第六 snapshot 的 Fraction 十进制转换失败，物先写而66层比较/五历史尚旧；原失败工件16239785694保留。覆盖48203104036在父成功门失败且科学步skipped。现提交[唯一实际状态恢复](notes/2026-12-09-recover-the-saved-sixth-joint-state-after-inverse-bound-serialization.md)：以dir005逐位唯一α和旧/新双state哈希重建缺失Q/g，原物字节不动，exact向下dyadic逆界，补尚未执行的独立677×1451+.683；不重新求方向/拒试，原失败状态不掩盖。待native结果。
+
+## 2026-12-09：新短芯真实结果与统一位置表示
+
+[原生48207665863](notes/2026-12-09-new-short-core-position-defects-improve-but-the-GC-residual-requires-consistent-angular-jets.md)在新8192材×80深度完成：位置一喷缺陷约1e−14、zz缺陷8.1474e−6（改善52.6倍），但GC残差225073.843比旧5124更大。入口独立uu喷投影3.3356e−6，已有独立材料变分不一致；如实记负结果。shared18dba171/art16237679104保留原直接六喷，接续只用δX/δXz/δXzz作全周期Fourier×共享zquintic，所有角导同源，不重复短芯或原.45 PDE。

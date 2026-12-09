@@ -1,0 +1,73 @@
+{
+  "native": {
+    "run": "48207665863",
+    "trigger": "b4e51ef02b8d431faeedcbfdad0f0c9cc761849c",
+    "attempt": "1",
+    "source_blob": "15f7838b2195fb4a94e715532b574c9927893ca9",
+    "config_sha256": "aa4c1169248be3e17d4e44e9bdd09cab33a13690e96ab0aa6c39e24f30cedb34",
+    "status": "completed",
+    "outer_wall_ns_including_import": 59524041514
+  },
+  "artifact": {
+    "id": 16237679104,
+    "bytes": 197558545,
+    "sha256": "217b1f986fbb9bd7875027da4c5b56569840c31de207a38d821b7fe6b2798fb9"
+  },
+  "status": "completed",
+  "evolution": {
+    "actual_new_shared_member": "actual-new-direct-deviation-shared-C2-core.npz",
+    "actual_new_shared_sha256": "18dba1714ff35958774d4cb679d97e924c0a59b61f201a66397b98145be22855",
+    "Gauss_angles": 131072,
+    "material_angles": 8192,
+    "depth_intervals": 80,
+    "actual_steps": 320,
+    "original_incoming_interpolation_twojet_projected_to_exact_zero": [
+      0,
+      0,
+      0,
+      0.0000033355518364705464,
+      0,
+      0
+    ],
+    "maximum_original_material_variation": 1.7373161809514045e-10,
+    "maximum_original_second_variation": [
+      3.6940136702437353e-7,
+      5.04739937378995e-8
+    ],
+    "maximum_period_defect": 4.618527782440651e-14,
+    "evolution_seconds": 38.311802361
+  },
+  "new_actual_defects": {
+    "actual_material_evaluations": 3932160,
+    "all_new_angular_cells": 8192,
+    "all_new_depth_cells": 80,
+    "minimum_measured_reciprocal": 0.9582125441140977,
+    "maximum_measured_reciprocal": 302.3215151797372,
+    "finite_maxima": {
+      "r": 302.3215151797372,
+      "s": 302.3215151382846,
+      "r_x": 47576.995040143796,
+      "s_x": 47576.9963545215,
+      "residual_r": 225073.84341859256,
+      "residual_s": 225073.84341859253,
+      "frame_residual": 0.000011522125739386469,
+      "position_z_residual": 1.0952582133143769e-14,
+      "first_x_residual": 2.4204168974396047e-14,
+      "second_xx_residual": 2.1811592570267638e-11,
+      "second_xz_residual": 1.9226392462513893e-11,
+      "second_zz_residual": 0.000008147373245849577
+    },
+    "maximum_normalized_singular_cancellation_audit": 9.093123834643264e-10,
+    "worst_defect_addresses_sha256": "fda903e6b70841f1d95abf3cd3b688a8487879383d936c3759cdd2d60edbcb7a",
+    "full_finite_profiles_sha256": "e4407730ff443e218275801a8c69a272bc2955e569ac39b84f0d542f02ab6bf4",
+    "no_continuous_residual_or_true_GC_error_enclosure_claimed": true,
+    "diagnostic_seconds": 20.511376688
+  },
+  "new_material_depth_and_position_representation": true,
+  "old_1024_angle_point_defects_not_repeated": true,
+  "original_point45_evolution_not_replayed": true,
+  "any_running_outer_world_and_original_core_unchanged": true,
+  "new_shared_polynomial_is_not_the_exact_GC_solution": true,
+  "no_completion_claimed": true,
+  "wall_seconds": 58.833996424
+}
