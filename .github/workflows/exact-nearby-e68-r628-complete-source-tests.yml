@@ -1,0 +1,100 @@
+name: Measure the revised Gauss source on the original full P6 test fields
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-complete-source-tests.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_complete_original_source_tests.py
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the current rules and compile the complete signed functional
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read and preserve the original signed fields at their measured digests
+        run: |
+          base="$RUNNER_TEMP/fields"
+          hold="$RUNNER_TEMP/retained"
+          mkdir -p "$base" "$hold" "$base/waves" "$base/rank"
+          while read -r tag id sha; do
+            src="$hold/$id.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$src"
+            echo "$sha  $src" | sha256sum -c -
+            if [[ "$tag" == waves-host ]]; then
+              tarball="$RUNNER_TEMP/lower.tar"
+              unzip -p "$src" lower.zip > "$hold/lower.zip"
+              unzip -p "$hold/lower.zip" lower.tar > "$tarball"
+              tar -xf "$tarball" -C "$base/waves" trace interior
+              rm "$tarball" "$src"
+            elif [[ "$tag" == trial ]]; then
+              mkdir -p "$base/$tag"
+              unzip -j -o "$src" '*selected-cells.tar.gz' -d "$base/$tag"
+              unzip -j -o "$src" '*retained-cell-squares.npz' -d "$base/rank"
+            else
+              mkdir -p "$base/$tag"
+              unzip -q "$src" -d "$base/$tag"
+            fi
+          done <<'ARTIFACTS'
+          waves-host 16222497343 3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          source 16281137145 809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e
+          trial 16273054614 572207faeb598f885c81605b2b561a9a33688a263e7cd4829d91eec2adbd4a90
+          phase 16173374564 e123db1845ca066786e715e77dfb5bbf1de905f20cf5c8da1a5a87f4f3afbfdc
+          bk 16187221540 b33c43b89637a0963cfde61b27835ef46a2d8862a1ab237cac57f2f54d3b4b6b
+          bi/south 16186096069 7f50d176825f7aa170d2a88fa4a2ddd57c2fd078f70ca9729774a4a59ed1dc35
+          bi/north 16186034150 dddce36e744d75fc1d27c0f0260c9f29ecf3f5c9a83c229a5bf7095de263e678
+          pi/6 16176851151 2365392964bc25fee04e2f1a8b47fd32601fe01176e2f5ac8a0ee8e78c60ae1c
+          pi/1 16176845770 ef04856c887afb0fdc0d0d48d7fa67a608335ea3096d9892f56414804a538319
+          pi/4 16176750426 dfbd0f0481ebf020a25e5db1836f2ecc3e589cdb915f5189db5e8bdfea4a59a4
+          pi/3 16176371238 22a26c2c9a0b5f5c12ec4202c52d2d684c6ef7b575b4285c6ea641dc0577b6de
+          pi/5 16176265953 df129eade64184058ccd820710eabbb5b65156cc95158b61a32d43e262b28a8c
+          pi/7 16175811699 537c926734f3119346bd1a057498c3c860e0d55b40c314a3d33ce77cb9ac79a4
+          pi/2 16174973807 0c9b2f325fcc4c220f6932071dc2125c95624cfc330c087c47f772d1978d86ad
+          pi/0 16174489963 199e34aca609173ce2c9a79db3ded9805e9b4d6ea2cead190e5584d3938539c9
+          ARTIFACTS
+          cd "$hold"
+          sha256sum *.zip > members.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-source-test-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/retained
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+      - name: Integrate every original transposed field and both measured meridians
+        run: |
+          python "$SCI" "$RUNNER_TEMP/fields" "$RUNNER_TEMP/answer"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revised-source-on-physical-tests-${{ github.run_id }}
+          path: ${{ runner.temp }}/answer
+          if-no-files-found: error
+          retention-days: 7
