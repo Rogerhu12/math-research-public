@@ -23,7 +23,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[双帽165与单帽169](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)均有限双宏过、焦和共同g仍缺。真512层[完整两模二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)与[全短平台任控制增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)已证；H≤2.588即不设ν下限两模合增益<169.348，所需>180.4499，须实质非线性余或换坡。[长平台真实闭几何类](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)允许R≤1.49/H≤2.78、D<3.97544。新尾、有限幅全盘共同g及同物全时管待付。
+[整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
 
 ## C exact jet extension
 

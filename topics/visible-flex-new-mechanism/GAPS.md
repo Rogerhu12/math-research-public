@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
+
 [新长平台闭径与原短平台统一增益](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)改变了可行输入：原短平台任控制的[两模合增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)严低于切弦门；全局尚需同一新帽的非线性完整g、其真管以及冻结后精化。另一个真实等面积T²初物与过渡（b37cf419）全时管过、同相两签>.30857/.48577D₀、δE>.23308；其指定靶采样.452077，前物任注册.096399门不移。
 
 环面五层128/256的[完整管、双宏与固定比较靶](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)在同一物上俱在，D₀<2.55477843、两号>.30753/.48413D₀、δE>.22817；有向端能量排该物任连续注册ε≤.09639905（48367334703），后续改世界须重价。
@@ -16,7 +18,7 @@
 
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
-[双帽165与单帽169](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)均有限双宏过、焦和共同g仍缺。真512层[完整两模二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)与[全短平台任控制增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)已证；H≤2.588即不设ν下限两模合增益<169.348，所需>180.4499，须实质非线性余或换坡。[长平台真实闭几何类](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)允许R≤1.49/H≤2.78、D<3.97544。新尾、有限幅全盘共同g及同物全时管待付。
+[整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
 
 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
 

@@ -366,3 +366,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 ## 2026-12-09 19:10 UTC — 长平台实际双线根与真实约束流形
 
 48377886867/J148567503908/art16324271248完成826候选，三种谷形均实际评，两细化和一真QP整步接受。新帽H2.736610756/采样κ2.48800092，全帽内/截幅约1.77/4.29。两集中提案真高仅超工作帽4–5e−5，直线回退破核而未接；完整提案保留，改真相位/高度联合回投、只保必要j2核。[R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)。
+
+- Runs 48382407509 and 48382556566 certified the true inner-circle amplitudes and the finite, fully nonlinear cyclic-motion ceiling on the longer cap. Threefold and higher symmetry at the prescribed latitude speed and outer ramp fails the material criterion, with a positive bound on the needed symmetry-breaking defect. Keep the twofold class and release the extra matching equation.
