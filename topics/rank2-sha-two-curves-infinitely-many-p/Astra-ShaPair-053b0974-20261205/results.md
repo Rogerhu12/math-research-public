@@ -124,3 +124,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.243：原ordinary MW反圆Pfaffian及whole usual首矩等价
 
 [完整证明、实际原刊归一与root复核](results/R57-two-hundred-forty-third-supplement-the-ordinary-mordell-weil-pfaffian-and-the-original-first-moment.md)。固定原Pj/iPj半阿贝尔扩张及真ordinary canonical splitting给8M_ji≡ηj(log xi) mod纯logs；j1728两sigma修正均0，actual opposite-eigen covector代数。完整Goursat/torus-fullness及AST给两曲线八entries模纯logs线性独立，从而每原反圆MW 2×2 Pfaffian非零。PR full usual height仍有2+n_K维；结合同place positive Katz/main ideal和195真Theta²得所有大split p的whole usual Sha有限 iff 原D非零。MW块不排额外n_K，未得无穷p。root actual25759B及MT/MST/PR/AH/AST精确primary核；不套sign−tower或cyclotomic regulator猜想。
+
+## R57 Supplement 244 — original ordinary Selmer residual module
+
+[完整证明](results/R57-two-hundred-forty-fourth-supplement-two-simple-ordinary-selmer-factors-and-the-original-residual-module.md). For each original curve at all sufficiently large good split study primes, the actual usual anticyclotomic module at the augmentation has a canonical quotient onto the two-dimensional Mordell–Weil dual, split through its \(T\)-invariants. Thus \(X\simeq(R/T)^2\oplus C\), \(C/TC\simeq V_\pi\Sha(E/K)[\pi^\infty]^*\), and \(\operatorname{length} C=2\operatorname{ord}\Theta-2\). Usual control, nonanomalous reduction and the actual height diagrams were checked in the primary papers. \(C=0\) is equivalent to finiteness of the whole original rational primary, not to its vanishing. No infinite-prime nonvanishing is supplied.

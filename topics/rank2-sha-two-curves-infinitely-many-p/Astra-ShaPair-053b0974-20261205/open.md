@@ -149,3 +149,7 @@ R236给了原六数列逐处radius、全height、共同denom与惯p真整乘法p
 ## 原ordinary反圆MW非退化后的full Selmer余项
 
 R243已将原canonical splitting准确变成固定代数semiabelian opposite-eigen log，并证明每原curve的MW反圆Pfaffian非零；同prime的通常full Selmer仍可能有额外n_K维。PR的augmentation order按整个2+n_K算，故ordinary D非零现在与whole usual primary有限等价，但没有排n_K>0。下一步须给原usual余核的独立消失/上界，或真正global diagonal class的原origin非零；不得把MW非退化、某辅助周期或generic tower非零当作穷尽full Selmer。新的244 actual module分裂稿仍须完整control核，不借不满足bad-place前件的Howard简化。
+
+### After Supplement 244
+
+The ordinary obstruction can now be kept as the actual canonical residual module \(C=\ker(X\to W_\pi^*)\), after two simple Mordell–Weil factors have been proved to split. Its reduction is the dual of the whole original divisible Sha component; its length is \(2\operatorname{ord}\Theta-2\). Neither the number of residual factors nor their lengths has been bounded so as to force \(C=0\) for infinitely many study primes. A global diagonal class or a CM-point indivisibility argument must address this same module; the known Mordell–Weil Pfaffian alone does not.

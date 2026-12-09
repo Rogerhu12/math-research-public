@@ -34,7 +34,13 @@ v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
 
 PR全usual height的真实维数仍2+n_K；CM Leopoldt假设、AH sign+同place positive Katz avatar、全部old Euler/period相容已核。n_K0时MW块就是whole空间，故原Katz augmentation order2；n_K>0时degree2为0。结合195真正Theta²ideal得：所有充分大split study p，原whole usual Sha[p∞]有限 iff 原ordinary Dλ,p≠0。新方向仍有Sha有限前件，不供给任何p。未把MW非退化当whole Selmer穷尽。
 
-rootactual25759B全文读；MT83、MST、PR、AH及已刊Fuchs–Pham精确primary范围全部核。另目标文献搜索只继承Bertrand self-height/sign−scope；Burungale–Disegni已刊abstract为sign−generic tower结果，未挪作本题ground定理。进一步将whole module的MW两块与规范余核分开的244草稿待审；必须证明余核在无穷p消失才完成目标。
+rootactual25759B全文读；MT83、MST、PR、AH及已刊Fuchs–Pham精确primary范围全部核。另目标文献搜索只继承Bertrand self-height/sign−scope；Burungale–Disegni已刊abstract为sign−generic tower结果，未挪作本题ground定理。244现已全文/primary核完并登记如下；必须证明余核在无穷p消失才完成目标。
+
+## R244：usual augmentation 的两简单因子与规范余核
+
+[完整证明](results/R57-two-hundred-forty-fourth-supplement-two-simple-ordinary-selmer-factors-and-the-original-residual-module.md)。R=Qp[[T]]、X=R⊗actual usual anticyclotomic dual，canonical q:X→X/TX≅usual ground Selmer*→MWπ*。PR II§1.5 **Proposition 8** 后remark的nonanomalous条件由原full rational2torsion+Hasse无条件保证；II17、AH2.4.12 proof保全usual局部条件及正确dual箭头。PR V§2真diagrams5–7的height经过X[T]→X/TX；243的反圆MW块给q(X[T])=MW*，故X≅(R/T)^2⊕C，其中C=kerq规范、split不规范。
+
+C/TC≅VπSha(K)[π∞]*，其维数即原Q whole primary corank；C的cyclic块数是此维数，长度未定。len_R C=2ordΘ−2，C0 iff原whole primary有限，允许非零有限Sha。没有用Howard bad-prime finitely-decomposed附加条件，没有用MW非退化删除Sha。下一真缺口为无穷p至少一原C0；R247实际donor global diagonal derivative正尝试约束它。
 
 ## Source75实际同步、全差异及当前执行
 
@@ -53,6 +59,6 @@ rootactual25759B全文读；MT83、MST、PR、AH及已刊Fuchs–Pham精确prima
 run48347509568/job148458590111 actual sparse partial clone/literal pull成功clean，每pull后立即三规则同；root16:25:28 full log、16:37:04全delta读完。下次actual截止17:20:43/17:23:51 UTC，约17:06请求76。native16:34:43 pwd在进程前不可用，下探≤17:34:43。API不计pull，PAT未用。
 根8/17 whole small UTF8 fallback，fresh parent/own-H lease/force:false，NFF立刻fresh重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。237–242其余稿按实际完整核验逐篇发，不按编号冒已发；两原目标继续。
 
-- api_fallback_checked_commit: 2034e2c112228738eb320a13c138c11a83537d30
-- api_fallback_checked_utc: 2026-12-09 16:48:43 UTC
+- api_fallback_checked_commit: cf4ed3b306312fcbe45ebccba4d9e5ef5d7d64a6
+- api_fallback_checked_utc: 2026-12-09 16:58:23 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
