@@ -1,5 +1,5 @@
 {
- "entry": "whole_control_frozen_torus_sobolev_step.py",
+ "entry": "strengthen_and_preserve_actual_five_clock_endpoint_measures.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1033,9 +1033,9 @@
    "topics/visible-flex-new-mechanism/scripts/r940_move_the_material_clocks_of_every_physical_time_against_the_same_embedded_torus_metric_and_certify_the_actual_new_landmark_images.py",
    "0f162d77f6f93e91423e6a5e2d3f6e52f08da426"
   ],
-  "whole_control_frozen_torus_sobolev_step.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_update_every_periodic_world_control_using_the_actual_coframe_residual_and_dual_responses_of_the_focal_and_chord_constraints.py",
-   "3ef1c0c7bed54572f50eea19317f34bf7ae1f7a9"
+  "strengthen_and_preserve_actual_five_clock_endpoint_measures.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_new_signed_procrustes_measures_on_the_actual_five_clock_torus_and_transport_their_shape_derivatives_into_both_endpoint_material_updates.py",
+   "469652694ca162929f235a92b330c9feeadb97de"
   ],
   "complete_geometric_coverage_of_the_frozen_metric_world.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_check_the_actual_interval_radius_of_the_frozen_reference_period_corrected_world_before_covering_all_of_its_dynamic_two_foot_boxes.py",
@@ -1043,15 +1043,11 @@
   ]
  },
  "previous": [
-  16309124758,
-  "3bdf1f0b2e62a684b5290ab5b0d9cc734ec90251b5b3a58b4cd774e636236608"
+  16311551885,
+  "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
  ],
- "subject": "Fit the whole physical torus control net, the actual five material clocks, a fixed metric, two endpoint signs and between-grid contacts",
+ "subject": "Strengthen actual endpoint measures and guard them in material corrections on the now fully certified physical torus",
  "additional_previous": [
-  [
-   16311551885,
-   "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
-  ],
   [
    16309921807,
    "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
