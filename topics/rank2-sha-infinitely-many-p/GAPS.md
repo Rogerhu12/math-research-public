@@ -1,9 +1,19 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1465及R1450、R1456、R1462补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1469及R1450、R1456、R1462、R1467补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1466–R1469的新增输入与当前横向问题
+
+R1468的固定全实奇次第二端积同时读取原惯素导数 $A_p$ 和原普通 $J_w$，保留两轴有限相位的二阶递推及全部 mixed 壳。R1469进一步在所有充分大 split $p$ 证明 $J_w\ne0$ 足固定秩二 $E_{225}$ 的整个通常 $\Sha[p^\infty]$ 有限：纯 toric theta 平方与两原 Katz 分支的比较、rank-zero 因子非零及正号通常 Selmer 余秩上界均已付清，不再需要只在全旧射线上使用普通桥。未证的是该固定原导数在无穷不同素数上的非零。[同一双归约序列](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md) · [通常普通桥](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)
+
+在这条序列上，除固定有限集外，所有可能分母都位于完全分裂于 $KL$ 的素数。取 $[L:\mathbf Q]$ 大只能使该集合的密度小，尚不能控制全局半径损失。直接用泛端点的 Gauss 赋值时，须同时计入水平除子；将固定端点的幂映射误称为参数的算术 Frobenius 亦不能补上全局整性。
+
+R1467及六邻补证已把原辅助十三的质量、完整三进根泛函及十四格表全部实算；两个新 sextic 对的四个中心值严格非零，第三对仅知乘积为零。原有非零两项和内的 primitive 导数相消，不能据其质量推出秩二首导。继续在真实120维旧格和辅助好球内求闭合关系时，必须保全部研究素移动核与未投影旧态。[全部十三数据](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)
+
+R1466已给所有固定旧空间的衰减与整新 Steinberg 私素见证；平方特征多项式滤器同时杀掉原 CM 通道，不能直接把其新空间非零用作通常主部证书。[完整旧空间结果](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md)
 
 ## R1463–R1465的已证全算子与未证原读数
 
