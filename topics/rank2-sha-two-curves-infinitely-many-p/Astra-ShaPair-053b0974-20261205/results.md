@@ -657,3 +657,8 @@
 ## R57.178 — 两个原正交residue的固定Hermitian theta展开
 
 [完整证明](results/R57-one-hundred-seventy-eighth-supplement-the-two-original-residues-as-fixed-hermitian-theta-series.md)。实际disc3六维格点、两个ball、全含量finite Mellin section均显式；positive Siegel参数sY=s−1/2且仅χ−4 sector留residue。KRW rational orbit直接证明；Yamana matching前件保留；Li已刊ICM的完整实际theta multiplicity给同一向量的有限theta span。真old支持将正Hermitian line类限于1、3。有限Weil投影、Kiefer全部非恒Fourier公式与固定非零minor给whole tube residue/(-12πi/N)的固定数域系数及固定分母，保留κ1额外常数。root全文独审并亲读原文相应定理。尚未确定各系数或证明原Taylor子式非零。
+
+
+## R57.179 — 原共同Hamilton分母在全部充分大split weight ray为单位
+
+[完整证明](results/R57-one-hundred-seventy-ninth-supplement-the-common-hamilton-denominator-is-a-unit-on-split-weight-rays.md)。原S-depleted G的未除导数=4(2t+1)!L_f(φ_t^-1,0)，与BK Th3.11的critical normalization比较后仅余固定代数常数之幂。全f-ray整Katz测度、两真实Euler及t0固定非零base给每个充分大split p、全部p−1|t、两Gaussian位全部延拓上的v(Y_t)=0。辅助CM曲线与原E1的代数微分比较明确，无变动factorial、无Ωp幂同余假设。root/global各自核原PDF。176的子式条件/无条件下界可简为3h/2h，非零与净全局预算仍待证。

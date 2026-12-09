@@ -24,6 +24,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期和真实�
 
 176：两个原Hamilton旧向量逐地给出，各自二阶矩非零即对应usual完整主部有限。两行全部旧projection共用同一depleted norm，实际old标签有Σ_{a(c)=b(c)=−1}B_{B,t,c}=0。PEL Hodge frame、CM线性坐标与有限真实jet校准给同一固定数域整数Y_t≠0、X_{d,t,s}=Y_tZ_{d,t,s}，高度≤2t logt+O(t)。真双行子式Δ高度≤4t logt+O(t)；双usual无限迫vΔ≥2vY+3(1+v_p t)，无条件为2vY+2(1+v_p t)。全部period、undivided factorial及坏处分母已付；Δ非零仍未知。
 
+179：用原S-depleted Gaussian G的未除2t阶导与BK §3.3 Katz测度逐因子比较，得所有足够大split p及p−1|t上共同Y_t在两Gaussian位及全部延拓位均为unit。t0两个Euler因子实际非零modp，base b0固定非零；全f-ray积分与固定aux CM曲线/微分的代数period比已付，不要求Ωp幂同余。故176条件/无条件vΔ分别≥3h/2h；Δ非零和其他地全局成本仍未解决。
+
 178：disc3原六维格点经显式Q-similarity给U(2,2)两个实际ball；全含量scalar Mellin section参数sY=s−1/2，只有χ−4 sector留正residue。Yamana coherent matching保条件，Li全实际theta span用已刊ICM multiplicity，不冒用Q点满射。真old支持给正Hermitian line类1、3，全部有限cosets保留。Kiefer全Fourier系数经有限Weil invariant投影及一个固定非恒Fourier minor，给whole tube residue/(-12πi/N)在固定数域取固定分母theta系数；κ1额外常数由同一minor保留。个别系数与非零子式仍待求。
 
 163/164/169/171/173：真原angular U进入Hilbert两CM标A,B；A−B参考非零。一个真实3-edge向量已给I_F(g)/I_K′(g)=ξ(−2/3)(A+B)/(12P_M)，P_M/(A−B)为研究单位。v原比≥1，恰1当且仅当U modp非零。两个dyadic必须耦合，χ5χq双伴侣先保全；5处真trace和平移平均另给非零quartic参考−2i，但未控制原总和。
@@ -48,8 +50,8 @@ source62 run48249745698/job148116896793真实partial clone/pull两库成功，ro
 
 06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
-176提交8272d359ea4eeb775e66e9390bd74d9d586d40c5已报issue85 7543423214；177提交e569f5edc5bd3ccae661118b1864ee8f97d53da4已报issue85 7543245947；175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。07:14九issue及全题与06:14比较仅本会变化，外会H/log未变；母题新增1493–1496属Q√−3的E225，跨p缺口未闭，不能代本题。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+178提交b34a5e9177312eac0a7612c14a6392deeaa6c8a3已报issue85 7543546018；176提交8272d359ea4eeb775e66e9390bd74d9d586d40c5已报issue85 7543423214；177提交e569f5edc5bd3ccae661118b1864ee8f97d53da4已报issue85 7543245947；175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。07:14九issue及全题与06:14比较仅本会变化，外会H/log未变；母题新增1493–1496属Q√−3的E225，跨p缺口未闭，不能代本题。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 87bc4fecbca93ca6d892202822083cee3902220c
-- api_fallback_checked_utc: 2026-12-09 07:19:24 UTC
+- api_fallback_checked_commit: bf0817a37726d7153213553ad2e7ae54ef2e6ab9
+- api_fallback_checked_utc: 2026-12-09 07:21:29 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
