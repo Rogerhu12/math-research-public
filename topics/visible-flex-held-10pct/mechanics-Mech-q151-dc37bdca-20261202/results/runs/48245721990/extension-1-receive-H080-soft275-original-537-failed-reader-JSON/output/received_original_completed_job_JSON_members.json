@@ -1,0 +1,121 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48238457698,
+    "job_id": 148079356042,
+    "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+    "attempt": 1,
+    "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 7,
+        "started_at": "2026-12-09T06:04:13Z",
+        "completed_at": "2026-12-09T06:04:16Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T06:04:16Z",
+        "completed_at": "2026-12-09T06:04:17Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T06:04:17Z",
+        "completed_at": "2026-12-09T06:04:17Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T06:04:17Z",
+        "completed_at": "2026-12-09T06:04:23Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48238457698,
+    "job_id": 148079356042,
+    "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+    "archive_id": 16254422755,
+    "archive_name": "q151-extension-48238457698-1-read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+    "archive_bytes": 10562,
+    "archive_sha256": "6072fb201e2f761c59a547bf9d0af4cd84152fd203e149091060f20f9ca2fe99"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+      "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04"
+    ],
+    "job": {
+      "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+      "script": "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+        "--plan-sha256",
+        "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H080_soft275_original_537_failed_reader_JSON_outputs_4f20805d.json",
+    "ff76b57fa8c59e9ccf194df3eb4bfc33b124f6608b8f043db8c162bded04a64f"
+  ],
+  "delivery_execution": {
+    "run_id": "48245721990",
+    "attempt": "1",
+    "source_commit": "567e2fa61cf425d612398d217c4d81fa08ce783b",
+    "case": "receive-H080-soft275-original-537-failed-reader-JSON"
+  },
+  "members": [
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1812,
+      "sha256": "8f0488739fe9574e6c59c96bc6e8641f3be127be89a8a01fe53b9950b2a1573d",
+      "published": "original_537_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 20825,
+      "sha256": "b0650a0fb5f2d4c9e07c0dbcc4bb6e3ced0bccec8afe476b510ef2b02381feb8",
+      "published": "original_537_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json"
+    },
+    {
+      "member": "registered_blob_prefetch.json",
+      "bytes": 25309,
+      "sha256": "5755837f9d5ddb1d4f1d3bbb22335c5bb6fb05606390d33274203d43c390a8ac",
+      "published": "original_537_reader/registered_blob_prefetch.json"
+    },
+    {
+      "member": "registered_blob_prefetch_summary.json",
+      "bytes": 799,
+      "sha256": "c37423a68f238bacf481796534c18e2000b30eb6484bceea3053adb1311f6f35",
+      "published": "original_537_reader/registered_blob_prefetch_summary.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
