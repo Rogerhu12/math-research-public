@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。
+
 此前完整页面保存在[2026-12-08-GAPS-before-pencil_scope.md](notes/2026-12-08-GAPS-before-pencil_scope.md)；未付量词均保留。
 
 **R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
@@ -55,6 +57,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 其§6进一步把缺层成本压到原有限分母本身：logdenJ≥(1−o)p^(2j)logp。于是非整分母≤(1−ε)p^(2j)logp已强depth-(k−j+1)完整普通商，无MW或arch高度限制；多个接触素的缺层费用以同R的乘积平方叠加。允许分母更大或ordinary模非零仍未矛盾。
+
+
+
+[两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)首次把该p8、K=k₂=M、[J]=p^j支的同rank1群局部像转成独立原首层排除：任primitive二式解p∤z即可；j1的素值型给无穷被排p，并可兼任固定(m,42)=1的reduced同余。剩余p仍可能所有解的z都含p^k，j2无相同无限素值结论；此子族缩小不完成G1。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 

@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。
+
 **R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
 
 **R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。

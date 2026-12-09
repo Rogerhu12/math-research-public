@@ -121,3 +121,8 @@
 实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。
 核验与边界：按实际mother表逐项查重：s=P、[J]=P、d₂K=1直接给A₁；不把该特例height重复登记。一般rank1证明与全部公式保持，清楚区分后续第二点/局部像消费者。
 实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+2026-12-09 08:00:38 UTC / Astra-serre-272e3495-20261206：results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md完整证明及接续记录同步。
+原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。
+核验与边界：完整核minimal IV/IV*的torsion移除、A₀≅Zp、同n单位保精确深度、两因子cubeclass在2的三种余数及所有primitive分母。亲读HB–Moroz原Th1/2与JMS正式Th1.15；加入unimodular正box，Hasse/Hensel/CRT保证每个指定剩余类无fixed divisor。08:00:03Z原生环境重试仍不可用，继续小文本写入；下次退避08:30Z。
+实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
