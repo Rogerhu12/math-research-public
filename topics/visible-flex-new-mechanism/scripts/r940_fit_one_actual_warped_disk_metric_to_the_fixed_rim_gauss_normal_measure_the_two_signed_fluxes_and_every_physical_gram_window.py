@@ -15,7 +15,7 @@ class Capture:
     def field(self,s,u):
         V=self.F.field(s,u);P=V[:,1:3];G=P@P.swapaxes(-1,-2);N=np.cross(P[:,0],P[:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
         B=np.einsum("nki,ni->nk",V[:,3:],N);B=np.stack((B[:,:2],B[:,1:]),axis=1)
-        self.nu=N[:,1];self.mean=np.trace(np.linalg.solve(G,B),axis1=1,axis2=2)/2
+        self.nu=N[:,1];self.mean=np.trace(np.linalg.solve(G,B),axis1=1,axis2=2)/2;self.K=np.linalg.det(B)/np.linalg.det(G)
         return V
 
 class Table:
@@ -28,15 +28,19 @@ class Table:
         sz=warp.L-ell;self.fixed=np.where(ell<=warp.a,ell,np.where(ell>=warp.b,warp.C0*(1-warp.kg*sz-warp.K*sz**2/2),0.));d2fixed=np.where(ell>=warp.b,-warp.C0*warp.K,0.)
         fv=[nu,nu*mean];leg=legvander(nu,12);fv += [leg[:,:,j] for j in range(1,13)]
         levels=(0.,.25,.5,.75);fv += [(np.maximum(nu-a,0)/(1-a))**4 for a in levels]
-        self.M=[];self.f=[]
+        self.M=[];self.f=[];self.physM=[];self.physF=[];self.absM=[];self.absF=[];actualK=tab.F.K.reshape(len(v),m)
         for j,B in enumerate(fv):
             arg=ang*B.mean(1)
             self.M.append(arg@self.mat if j<2 else -arg@dd);self.f.append(arg@self.fixed if j<2 else -arg@d2fixed)
+            fn=B if j<2 else B*actualK;g1=ang*fn.mean(1);g2=ang*abs(fn).mean(1)
+            self.physM.append(g1@self.mat);self.physF.append(g1@self.fixed);self.absM.append(g2@self.mat);self.absF.append(g2@self.fixed)
+        self.physM=np.array(self.physM);self.physF=np.array(self.physF);self.absM=np.array(self.absM);self.absF=np.array(self.absF)
         self.M=np.array(self.M);self.f=np.array(self.f);self.load=np.r_[load,[2*np.pi*(1-a)/5 for a in levels]]
         self.scales=np.r_[max(1,abs(load[0])),max(1,abs(load[1])),np.full(12,2*np.pi),self.load[-4:]]
     def price(self,x):
         C=self.fixed+self.mat@x;v=np.stack((np.stack((self.a,self.b/C[:,None]),axis=-1),np.stack((self.b/C[:,None],self.c/C[:,None]**2),axis=-1)),axis=-2);E=np.log(np.linalg.eigvalsh(v));actual=self.f+self.M@x;delta=(actual-self.load)/self.scales
-        return dict(log=float(abs(E).max()),RMS=float(np.sqrt(np.mean(E**2))),maximum_flux_error=float(abs(delta).max()),computed_fluxes=actual.tolist(),errors=delta.tolist())
+        physical_defect=np.abs(self.physF+self.physM@x-self.load)/np.maximum(1e-12,self.absF+self.absM@x)
+        return dict(physical_area_weighted_C0_ratio=float(physical_defect.max()),physical_signed_ratios=physical_defect.tolist(),log=float(abs(E).max()),RMS=float(np.sqrt(np.mean(E**2))),maximum_flux_error=float(abs(delta).max()),computed_fluxes=actual.tolist(),errors=delta.tolist())
     def window(self,tau):
         lo,hi=np.exp(-tau),np.exp(tau)
         if np.any(self.a<=lo) or np.any(self.a>=hi):return None
