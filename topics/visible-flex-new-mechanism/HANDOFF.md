@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## C exact jet extension
 
-[三次真实更新](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：97相/1612材点，峰log .180874→.155625，RMS .05508；末 $r=.955$ 数值焦率1.000705、滚率.999783。三新物均严格 $D_0<9.549620,\delta_{\rm mat}>2.8935049,\delta_E>1.0131079$。父物中时已严格排；现对每个新物转移有向位置/球法，另算24个新时间点。完整共同g及严格全管待解。
+[三步全形与有向端界](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：E3 的 $D_0\in[9.52454151,9.54346766]$、$\delta_{\rm mat}>2.9141271,\delta_E>1.1975404$。97相/1612站峰log .155625、RMS .055081；另24时峰 .150711。中时有两组真弦排工作半径 .955，实际 $D_0/10$ 尚待判。已接121真时全物/共g锥48226087669，并建[隐式注册完整二喷](results/R940-inverting-the-actual-normal-coordinate-map-gives-both-derivatives-of-the-centered-signed-distance-registration.md)。真全管、共同g一ppm及固定精化仍欠。
 
 ## D cap　Bour 闭环的全局共同度量
 
