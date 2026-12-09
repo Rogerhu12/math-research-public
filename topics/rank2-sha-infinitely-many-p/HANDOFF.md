@@ -15,3 +15,5 @@
 对E225与非CM389a分别固定13个秩一Heegner域；BCS已发表有理主猜想含CM、Howard导出高度及整t饱和给通常Sha有限当且仅当某实际有限层D_n Z_n不被p^n整除，给原点商中准确阶p^{max(0,n-d)}。未证明无穷研究p通过检验。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:02:03 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5143c15d6b2045a797f35a8fd69398f859d86cca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 19:02:07 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ce7c186ead8ae55ec12aba1d667ea57c9b87bd2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
