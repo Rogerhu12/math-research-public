@@ -41,3 +41,9 @@ R1470、R1471 已逐字核正式正文及来源重写后的链接；run 48213806
 以E225[q^h]全部primitive点的分离整坐标构造全Galois端点积；惯性处排ττ′=−2保原A_p精度，split处primitive CM标量固定点等价于q^(2h)|#E225(F_r)，不全裂时原cap/parent递推保J_w。真正Galois域的primitive多项式给共同有理dilog的Frobenius判据。Miller函数对完整Hamilton拉回的Weil互反恰为m次幂、Tate符号零，故尚须把这个支撑接到两原MW点的实际二阶读数。[完整证明](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)。
 
 实际同步：2026-12-09 03:02:58 UTC，Actions run 48217834109 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e4ecd5a89eb3f20227cda906259c7ae9e5ff1024**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1474：原Hamilton二阶符号在整新边格上的完整比较行
+
+Ω²非1时旧Gram缺陷为3、参照Euler为unit；Ω=±1时两曲Frobenius相同且Gram小因子恰nℓ，真incidence格饱和给canonical harmonic类mod p^(2h)。每条原star边逐项读−εF(u)，故完整trace二阶符号保到min(k,2h)，未借任意new成分。原有限群环Waldspurger完整支付两计数Gauss与两个reference Euler，usual坏⇒Θ²∈(p^h,T^5)，推出二阶index深度至少ceil(h/3)、保持原6倍充分门。[完整证明](results/R1474-the-original-hamilton-quadratic-symbol-on-the-integral-new-edge-lattice.md)。
+
+实际同步：2026-12-09 03:03:01 UTC，Actions run 48217834109 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **681817da264797b3d605076f0582c0cef8af3433**；相对前次已读提交，根 README 与本课题 README diff 均为空。

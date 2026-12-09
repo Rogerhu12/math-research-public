@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1474（原Hamilton二阶符号在整新边格上的完整比较行）**。Ω²非1时旧Gram缺陷为3、参照Euler为unit；Ω=±1时两曲Frobenius相同且Gram小因子恰nℓ，真incidence格饱和给canonical harmonic类mod p^(2h)。每条原star边逐项读−εF(u)，故完整trace二阶符号保到min(k,2h)，未借任意new成分。原有限群环Waldspurger完整支付两计数Gauss与两个reference Euler，usual坏⇒Θ²∈(p^h,T^5)，推出二阶index深度至少ceil(h/3)、保持原6倍充分门。[完整证明](results/R1474-the-original-hamilton-quadratic-symbol-on-the-integral-new-edge-lattice.md)。
+
 - **R1473（E225除点端点与原Hamilton对数的实际Frobenius支撑）**。以E225[q^h]全部primitive点的分离整坐标构造全Galois端点积；惯性处排ττ′=−2保原A_p精度，split处primitive CM标量固定点等价于q^(2h)|#E225(F_r)，不全裂时原cap/parent递推保J_w。真正Galois域的primitive多项式给共同有理dilog的Frobenius判据。Miller函数对完整Hamilton拉回的Weil互反恰为m次幂、Tate符号零，故尚须把这个支撑接到两原MW点的实际二阶读数。[完整证明](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)。
 
 - **R1472（真实零中心非零质量截面与七、十三的完整读数）**。两处分离λ投影构成真实D12不变G，M=−M_A/12非零、原J=0；(wc)^2=−21给三态原J=(1,−1,0)log(z7)M。完整7相位的X7精确消一个自由参考J，留3J_+−δlog(z7)M_A/12；左边未被原坏条件迫零。原13奇角的四个primitive12逐个中心乘积非零，Hecke域恰Q√3，不能删除或当有理椭圆twist。全部7/13好球有明确代表，旧格真降60维；7全8邻无λ只消完整study投影，n-even仍逐inverse角色抵消J_+。[完整证明](results/R1472-a-zero-centered-original-distribution-and-the-complete-seven-thirteen-readings.md)。
