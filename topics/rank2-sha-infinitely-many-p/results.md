@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1495（原始列塔ordinary测度、真实谱分量及全部条件消失坐标）**。保留原列测度与Sym^k系数证明实际Igusa U_p=α^{k+1}[α]及tame Hecke，双步完整邻接含回溯给真实中央Weil因子的projective谱；原完整旧图各落单一norm-twist轨道，固定旧纤维上每个实际等型分量等于原表的固定比例，故完整条件首阶可转移到该代表而不擅自旋转。两单位首阶为积分I²条件，近对角转动有无有限Fourier分母的定量界。进一步由真unit-mask的代数germ、复Hermitian界及Haar一致下界把全部p依赖补方向限制为实际椭圆零线；真六阶式证明H_X仅(0,1),(2,1)，H_S仅(0,1)。径向非单位环与一个实际混合矩证明任何完整条件log消失坐标都无非零shear，包括允许任意中心标量的情形。不把条件传播到未控制的old状态，也未证明无穷研究p上的首导非零。[完整证明](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)。
+
 - **R1494（真实Robert首导、两点Kummer除法域及其精确次数）**。在实际AH-II扭椭圆单位上证明全局可整除t，原首导始终落在通常strict Mordell–Weil直线，并以R1493非零混合高度给其系数等于原Rubin二阶项；额外Sha方向存在时整个首导为零。以真实Robert范数兼容单位、χ扭及有限群导数写出两项显式乘积U0,n、U1,n，证明其联合根式域恰为同一首导两点组合的p^n除法域，次数p^{2max(n−v_p(d),0)}；Sah注入、联合Kummer满射、全部局部无分歧及实际Frobenius残余式均保留。不把primitive Mordell–Weil组合的非零域冒充原Robert单位域，也未证明d在无穷研究素数非零。[完整证明](results/R1494-the-global-robert-derivative-and-its-actual-two-point-division-fields.md)。
 
 - **R1493（惯性混合高度、signed Bockstein与原首导的通常有限性双向判据）**。对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。[完整证明](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)。

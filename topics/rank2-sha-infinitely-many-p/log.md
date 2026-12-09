@@ -299,3 +299,7 @@
 2026-12-09 06:45:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1494。在实际AH-II扭椭圆单位上证明全局可整除t，原首导始终落在通常strict Mordell–Weil直线，并以R1493非零混合高度给其系数等于原Rubin二阶项；额外Sha方向存在时整个首导为零。以真实Robert范数兼容单位、χ扭及有限群导数写出两项显式乘积U0,n、U1,n，证明其联合根式域恰为同一首导两点组合的p^n除法域，次数p^{2max(n−v_p(d),0)}；Sah注入、联合Kummer满射、全部局部无分歧及实际Frobenius残余式均保留。不把primitive Mordell–Weil组合的非零域冒充原Robert单位域，也未证明d在无穷研究素数非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 06:45:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 06:47:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1495。保留原列测度与Sym^k系数证明实际Igusa U_p=α^{k+1}[α]及tame Hecke，双步完整邻接含回溯给真实中央Weil因子的projective谱；原完整旧图各落单一norm-twist轨道，固定旧纤维上每个实际等型分量等于原表的固定比例，故完整条件首阶可转移到该代表而不擅自旋转。两单位首阶为积分I²条件，近对角转动有无有限Fourier分母的定量界。进一步由真unit-mask的代数germ、复Hermitian界及Haar一致下界把全部p依赖补方向限制为实际椭圆零线；真六阶式证明H_X仅(0,1),(2,1)，H_S仅(0,1)。径向非单位环与一个实际混合矩证明任何完整条件log消失坐标都无非零shear，包括允许任意中心标量的情形。不把条件传播到未控制的old状态，也未证明无穷研究p上的首导非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 06:47:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
