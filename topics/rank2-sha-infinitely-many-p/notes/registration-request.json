@@ -1,47 +1,48 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "54397cc3a6c61531f5b9e072cf4d43be96bcde5c",
+  "reviewed_commit": "43a75d788b4638e770b096f6bfd182583d8a167d",
   "supplements": [
     {
       "number": 1555,
-      "source": "notes/2026-12-09-a-bezout-kernel-and-an-explicit-denominator-budget-for-the-fixed-integer-weight-quotient.md",
-      "source_blob": "407bd86128ba9644044c7b3981aa83d9ac0698c3",
+      "source": "notes/2026-12-09-the-complete-trace-at-the-first-wild-period-zeros-reads-the-physical-inert-coefficient.md",
+      "source_blob": "1ff9ce45fd88b90a29051b6cf368967d9d1ca04a",
       "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "An exact Bezout kernel for the original quotient determinants",
-      "summary": "真正unit Toeplitz变基保持原J=N/D的Hankel行列式；逐prime-power区分A惯性层和B分裂层，外固定S给保守15m²分母预算，固定row excess额外仅O(m logm)。此预算没有替代完整Euler积分，也尚不足闭合。"
+      "title": "The complete wild trace reads the original inert coefficient",
+      "summary": "所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。"
     },
     {
       "number": 1555,
-      "source": "notes/2026-12-09-the-arithmetic-of-the-first-period-zeros-and-a-periodic-family-of-coefficients-of-the-marked-euler-primitive.md",
-      "source_blob": "6fa784666914824102dc92851ddca4616e7ec085",
+      "source": "notes/2026-12-09-a-full-rational-column-beyond-the-first-nonzero-exterior-trace-and-its-first-return-to-a-native-heat-index.md",
+      "source_blob": "b62ae65907f9519e2d70221468f2c14a369f8cf3",
       "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "Actual period zeros and the periodic copies of the native coefficient",
-      "summary": "支付A、B第一Newton边与完整原primitive非零留数；惯性p的全横带给原Np(0)^2在n+phL无限指标的准确额外一层读数。原T与P的prefix分母分别为1.5NlogN、3NlogN，区别于det预算；中心−I证明完整primitive非代数。"
-    },
-    {
-      "number": 1555,
-      "source": "notes/2026-12-09-nonzero-near-principal-minors-of-the-complete-original-euler-primitive.md",
-      "source_blob": "19dfc76255b225b148db802179b9e3b288a3f4b7",
-      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "Near-principal nonzero minors of the complete native primitive",
-      "summary": "用两实primitive的Rolle消元严付完整Euler积分的jump有限变号；每m均在m+d行内有真正非零有理子式，同det复上界−log4 m²。保原n=(p−5)/3的修正核权−13/3在双割平面给同样−log8 m²且不新增第二次dyadic成本。"
-    },
-    {
-      "number": 1553,
-      "source": "notes/2026-12-09-integral-hankel-matrices-and-the-tame-support-of-the-two-critical-values-of-one-cm-form.md",
-      "source_blob": "2cdfcc7f5ec26e8eb9b48416a8a7370db33e78b0",
-      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
-      "title": "Integral original Hankel matrices and their actual tame support",
-      "summary": "未剥factorial的原C(6k)有线性窗正定Hankel块；物理双推测度原tame支撑得到全p增长与密度1近线性下界、完整Frobenius轨。原principal stride极限rank3恰usualSha有限，坏为rank0；不把多非零tame格之和视为非零，并注明Banwait先例。"
+      "title": "The full rational column beyond the first exterior return",
+      "summary": "完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。"
     },
     {
       "number": 1554,
-      "source": "notes/2026-12-09-one-alternating-mordell-weil-formula-for-all-prime-conductor-heegner-classes.md",
-      "source_blob": "69e9b937647bea5057186d245b376d444bf3b4ea",
+      "source": "notes/2026-12-09-joint-prime-divisor-densities-for-the-three-fixed-points-in-the-heegner-orbit-formula.md",
+      "source_blob": "6bd4d9789a66d8bd2f1ce169156318daad2b6f34",
       "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "One alternating rational-point formula for every original one-prime class",
-      "summary": "真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。"
+      "title": "Joint auxiliary-prime densities for the three fixed points",
+      "summary": "真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。"
+    },
+    {
+      "number": 1554,
+      "source": "notes/2026-12-09-the-common-shafarevich-tate-factor-in-the-heegner-orbit-orders-of-the-conductor-389-curve.md",
+      "source_blob": "174d21be3c95e61cda334f83ebddda20a4278b7d",
+      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
+      "title": "The common usual Sha factor for all ordinary study primes of 389a1",
+      "summary": "Zhang原定理覆盖研究p在辅助场任意分裂型；全部ordinary p除有限例外，所有固定BFH场的orbit阶偏移同为H_p=半个usual Sha阶或无穷。完整两sign积分结构与M∞=0付清，密度一适用范围未被当作密度一有限性。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1556,
+      "source": "notes/2026-12-09-a-modular-symbol-polynomial-for-all-the-norm-twists-on-one-ordinary-weight-row.md",
+      "source_blob": "18e5d45091ef121331e432f8e69d53423ad45230",
+      "result": "results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md",
+      "title": "The modular-symbol row and its native ordinary conditions",
+      "summary": "全部充分大ordinary p上的同一weight行以真正norm twists与原双Katz测度比较，Gauss、两endpoint Euler和scaled Fricke完整保留；坏usual Sha强迫W0∈p⁴、W2∈p²，深层至少p−2项二阶增长当且仅当有限侧。无穷p非零仍未完成。"
+    }
+  ]
 }
