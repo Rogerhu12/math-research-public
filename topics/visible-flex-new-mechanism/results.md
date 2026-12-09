@@ -297,3 +297,5 @@
 - [Finite area remainder, convex shape conditions and two material support budgets](results/R940-the-dirichlet-energy-of-a-world-displacement-bounds-the-finite-area-remainder-and-gives-two-convex-constraints-after-exact-area-normalization.md).
 
 - [第17物整材料盘正Jac与两自由径规全高斯曲率](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。第17物整体共同g仍待求。
+
+- [第10物全域焦矩阵与第20物三次新几何步](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。两物分别定价。
