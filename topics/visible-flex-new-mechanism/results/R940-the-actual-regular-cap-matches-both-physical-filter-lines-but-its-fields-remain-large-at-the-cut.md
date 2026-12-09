@@ -49,7 +49,7 @@ The independent price includes the entire actual regular-polar field from the po
 | Radius of sampled field maximum |.985 |.5119212125651 |
 | Cut vertical field / cap normalizer |−.9999962923157 |.7835074538704 |
 | Cut horizontal field / cap normalizer |.0027231149247 |−.0055059458647 |
-| Maximum sampled full radial first derivative / normalizer |4.337232582718 |8.648891830638 |
+| Maximum sampled full meridian-arclength first derivative / normalizer |4.337232582718 |8.648891830638 |
 | Maximum sampled full angular first derivative / normalizer |2.030453559167 |5.214801787553 |
 
 Thus neither of these actual modes is concentrated in the interior with a small cut value. In particular, the very large pole-start normalizer is not a large interior-to-cut amplification: the j=2 maximum is at the cut itself, and the j=3 cut height is still about .784 of its cap maximum.
