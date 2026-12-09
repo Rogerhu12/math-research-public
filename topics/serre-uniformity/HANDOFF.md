@@ -15,3 +15,13 @@ root全文复核并亲读Jetchev Prop4.1、Lem4.2–4.3、Prop4.4、Remark2及Ho
 本次实际同步：run48167530304/job148468056513 actual git pull --rebase：公2026-12-09T16:31:39Z已读0fce3a8d751aebfc1f33e280fc9b66242cea5f9e，私2026-12-09T16:31:44Z已读742be407c58e1a86d5f7f2ba9064017fef28f115；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_exact_neighbour_descent
+
+**R2119-exact-descent-through-the-bounded-eisenstein-neighbour-and-the-combined-order-divisor**（已证明）：[完整证明](results/R2119-exact-descent-through-the-bounded-eisenstein-neighbour-and-the-combined-order-divisor.md)。四固定原B_r=Z^p，在原窗口logp>C_dW⁴、W=e^{C_d(1+(r/p)²)}，完整小ideal γ|β必精确等于(α_s)，无此前effective primitive-divisor的任何固定小norm例外。原两fibres在同一p处提升，height门把w相等/反号升特征0；两选位field相同，ordinary每个ν-connected place上反ideal fibre étale，排未歧ν-torsion遂使两点下降到L。四次trace与G的真实Q自由生成元排任何ν-content，d二挠排负号，正号只余unit。归一后原u=β/α_s及bar u同时fix Gmodp；两kill算子在重合ℓ-primary槽给全6n₀tV_s|r−s，而非仅分别整除。固定r≤Dp必有[M(Fp):<G>]≥(1−o)6n₀V_s/D≥(1−o)444/D；仍没有该reduction index的统一上界。 n₀额外因子由原rough整数点式直接付；固定r=p+c₀且p/r5(6)时|c₀|V_{c₀−1}整除该reduction index。
+
+root与height_recover逐式独审两fibres、所有共轭的field equality、各ν处étale/connected惯性、e(L)≤2排unram torsion、G的四次trace本原以及g−j≥vℓt。额外n₀因子直接来自[v]G=eG和r−s=±6n₀(v−e)，gcd(V_s,6n₀)=1保全乘积。并发更新拒绝后已完成run48167530304/job148473245094的实际pull --rebase并逐项核README无变；私QUEUE仅别题日期变化，本题行不变，继续无force重推。
+
+本次实际同步：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
