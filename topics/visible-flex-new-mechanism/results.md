@@ -352,3 +352,5 @@
 - [实际Γ20边圈的精确共轨道兼容二喷和两侧周期Gauss–Codazzi带](./results/R940-an-exact-periodic-Gamma20-circle-jet-has-a-two-sided-noncharacteristic-Gauss-Codazzi-continuation.md)，整圈真实法曲率同号且绝对值严格高于.0763244692。
 
 - [第60个Γ20实际静态整球的全域双侧管和直径](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)，全54805个余焦盒与75388个远足留盒0未决，reach≥1.01，D<10.099882590。
+
+- [All 332 time intervals of the equal-area five-clock torus meet the full tube and both motion gates](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md). The remaining 235 curvature addresses close. A second comparison section at 5/32 also passes its own initial diameter test.
