@@ -123,3 +123,57 @@ for (let j=1n; j<50n; ++j) {
 The independent [integer verifier](../notes/2026-12-09-e68bc6c3-R626-phase-divisors.mjs) also checks the rational inequalities below. This gives \(jd>.1055\), while \(d\le .15\) and \(\sin(\pi d)\ge \pi d[1-\pi^2(.15)^2/6]>3.02d\) would give \(jd<.1\). For \(j\ge50\), the putative bound first gives \(d\le .003\); the same sine estimate with .003 in place of .15 gives \(jd<.0955\), hence \(d<.0955/50\). With \(n\) the nearest integer to \(ja\), the nonzero integer \(1693n^2-2228nj+733j^2\) has modulus at most \(1693d^2+6\sqrt3\,jd\), strictly below \(1693(.0955/50)^2+6(1.733)(.0955)<1\). This proves (7).
 
 For a mean-zero even error \(\sum_{j\ge1} b_j\cos(ju)\) in the Wiener strip norm, the exact odd correction has coefficients \(b_j/\sin(jT)\). Across strip loss \(\delta>0\), its value norm costs at most \(10/(3e\delta)\) times the input norm, and its angular derivative at most \(40/(3e^2\delta^2)\) times that norm. Signed measurements in (6) may instead be divided by the actual \(\sin(jT)\) before summation. The real scalar bracket (4), these nonconstant moments, the corrected phase shift and the full boundary inverse serve distinct roles. An exact raw zero, a uniform nonlinear solve in the geometric tube and the two simultaneous open grips remain to be established.
+
+## Selecting the true type-fixed rotation throughout a field family
+
+For this selection keep \(h=h_S\) fixed while varying the physical constant; it need not conjugate the initial return. Put \(F_a=(f_-^a)^{-1}f_+^a\), and \(\widehat F_a=hF_a h^{-1}\) in consistent real lifts. Define \(q_a=\partial_a c_-^X=-\partial_a c_+^X\) as in (2), and \(J_{\sigma,\tau}=(\phi^a_{S\tau,\sigma})'\). On each forward trajectory set
+\[
+ A_\sigma(x)=\int_S^N
+    {q_a(\tau,\phi^a_{S\tau,\sigma}(x))\over J_{\sigma,\tau}(x)}\,d\tau>0.
+\]
+Then \(\partial_a f_-^a=(f_-^a)'A_-\) and \(\partial_a f_+^a=-(f_+^a)'A_+\). Differentiating \(f_-^a(F_a(x))=f_+^a(x)\) yields
+\[
+               -\partial_a F_a(x)=F_a'(x)A_+(x)+A_-(F_a(x)).
+\]
+After conjugation the second term is \(h'(F_a(x))A_-(F_a(x))\). Thus the launch-collar bound (4a) gives the **pointwise** inequality \(-\partial_a\widehat F_a(u)\ge d_I>0\) on the whole circle. The angularly averaged bound (4b) alone cannot replace this pointwise input.
+
+The existing data give a strictly positive **pointwise** price at the R607 anchor. Put \(F_\tau=\phi_{S\tau,-}^{-1}\phi_{S\tau,+}\), \(z=\sqrt{-k}\) and \(Q=-wC/\sqrt W\). At fixed material time, \(Q(c_-^X-c_+^X)=6z\) and \(Qq_a=3z/W_a\). In the true southern label the two transported angle derivatives divided by \(Q\) obey \(m=.7369748<r_\pm<M=1.216867\). In particular \(|\partial_\tau h(F_\tau(x))|=6z\,r_-(\tau,\phi_{S\tau,+}(x))\). The lift at \(N\) has displacement of magnitude at least \(2\pi\operatorname{dist}(\alpha,\mathbb Z)>2.16805\). Hence
+\[
+ \int_S^N z\,d\tau\ \ge {2\pi\operatorname{dist}(\alpha,\mathbb Z)\over6M}
+ >.29694 .
+\]
+The R607 field has \(W<7.278\); at the lock \(\widehat F'_0=1\). Each of the two terms in its constant derivative after conjugation is at least \(3m\int z/7.278\). Uniformly over the entire normalized real angle this gives
+\[
+  -\partial_a\widehat F_0(u)\ \ge\
+   {m\,2\pi\operatorname{dist}(\alpha,\mathbb Z)\over M(7.278)}
+       > .1804\quad\hbox{radians per unit of the physical constant}.     \tag{8a}
+\]
+This is distinct from the cycles-per-unit phase mean. The scalar integral is unchanged at a fixed metric. For a variable metric, if a common interval of length at most two contains both negative sets and \(\|k-k_0\|_\infty\le10^{-5}\) on it, its change is at most \(2\sqrt{10^{-5}}\) by the positive-part square-root inequality. It remains \(>.2906\). Under the additional neighborhood bounds \(W_a<7.4\) and \(\partial_X(h\phi_{S\tau,-}^{-1})/Q>.70\), just the second term gives a pointwise bracket rate \(>.082\). These last neighborhood hypotheses are stated as tests. The price (8a) is at the actual anchor. [Real transported densities, material-slice proof](../notes/2026-12-09-e68bc6c3-R617-material-slice-jost-shear.md) · [R607 physical parameter boxes](../notes/2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)
+
+Suppose \(\|\widehat F_0-I-2T\|_{\infty,\mathbb R}\le b\) and (4a) holds uniformly for \(|a|\le a_0\), with \(b<a_0d_I\). At \(a=\pm b/d_I\) the two lifts bound the rigid rotation from below and above, respectively. Order and continuity of the rotation number of degree-one increasing lifts yield an \(a_*\) with \(|a_*|\le b/d_I\) and **the prescribed rotation number**. This bracket tests the full return. In contrast, solving (3) for one chosen \(h\) sets only the even mean to zero. The stronger conclusion uses the separate pointwise comparison just proved. It is a conclusion about the type-fixed characteristic equation. Equation (5) gives the exact raw load of the selected constant.
+
+Here is a directly testable analytic input at the selected parameter. Use \(\|v\|_r=\sum_{j\in\mathbb Z}|\widehat v_j|e^{r|j|}\) in one fixed label, and write \(\Pi_\perp\) for removal of the constant. An increasing lift of rotation number \(2T/(2\pi)\) has a real point where it agrees with \(I+2T\): otherwise one of the two rigid translations with a strictly positive extra displacement or a strictly negative one bounds the lift everywhere. Thus for \(E_a=\widehat F_a-I-2T\),
+\[
+ \|E_{a_*}\|_r\le 2\|\Pi_\perp E_{a_*}\|_r
+ \le 2\bigl(\|\Pi_\perp E_0\|_r+
+             |a_*|\sup_{|a|\le a_0}\|\Pi_\perp\partial_a E_a\|_r\bigr). \tag{8}
+\]
+This estimate requires a genuine common strip for those Fourier inputs. It can be tested using a verified analytic return theorem such as R609 §4 on that theorem's own width and normalization. The present R607 label width by itself does not imply the .00155-wide return estimate used there.
+
+There is also a reflected-circle test entirely in the even residual coordinates. This gives one explicit gate when the available common strip is narrower. At \(a_*\) form \(o,\epsilon\) as above. The full return displacement in the corresponding labels is \(2\epsilon((I-\epsilon)^{-1}(u+T))\), so \(\epsilon\) has a real zero. This continues to hold after every odd reparametrization. Set \(v=-M_T^{-1}\Pi_\perp\epsilon\), and replace \(h_S\) by \((I+v)h_S\). In the old northern label \(u=o(y)\) define
+\[
+ W=\operatorname{Odd}_u v(T+u+\epsilon(u)),\qquad
+ B=\operatorname{Even}_u\{v(T+u+\epsilon(u))-v(T+u)\}.
+\]
+The new northern odd chart is \((I+W)o\), and exactly
+\[
+       \epsilon_{\rm new}\circ(I+W)=\langle\epsilon\rangle+B.           \tag{9}
+\]
+Since the new residual has a real zero, \(|\langle\epsilon\rangle|\le\|B\|_\infty\). In particular the first reparametrization removes the nonconstant first-order error, and its mean also costs only the quadratic remainder. The physical field, metric and constant \(a_*\) are held fixed in these reparametrizations.
+
+For a numerical criterion, take \(0<\delta_0\le1\), \(r_0>7\delta_0\), and require \(\|\epsilon\|_{r_0}\le\delta_0^2/(8\cdot3.61)\) at the selected parameter. It suffices to certify twice the nonconstant Wiener mass there. At a step with width \(r\), loss \(\delta\) and \(E=\|\epsilon\|_r\), (7) gives \(\|v\|_{r-\delta}\le1.227E/\delta\), \(\|v'\|_{r-\delta}\le1.805E/\delta^2\). On \(s=r-2\delta\), Wiener composition and integration along the straight segment between \(u\) and \(u+\epsilon(u)\) give
+\(\|B\|_s\le1.805E^2/\delta^2,\ \|W\|_s\le1.227E/\delta\) whenever \(E\le\delta\). If \(\|W\|_s\le\delta/4\), the inverse of \(I+W\) on \(s-\delta\) is \(I+\tilde W\), with \(\|\tilde W\|_{s-\delta}\le\|W\|_s\). Indeed the fixed point equation \(\tilde W=-W\circ(I+\tilde W)\) maps that ball to itself and has Lipschitz bound \(2\|W\|_s/(e\delta)<1\) there. Equation (9) then gives \(E_{\rm new}\le3.61E^2/\delta^2\).
+
+Set \(\delta_n=2^{-n}\delta_0,\ r_{n+1}=r_n-3\delta_n,\ z_n=4\cdot3.61 E_n/\delta_n^2\). Then \(z_0\le1/2,\ z_{n+1}\le z_n^2\), which guarantees the preceding smallness and inverse gates. The sum of the individual upper shift bounds on either chart is at most \(1.227\,\delta_0/(4\cdot3.61)<.086\,\delta_0\), using \(z_n\le1/2\) and \(\sum\delta_n=2\delta_0\). Hence the forward chart compositions converge analytically on the original label strip \(r_0-7\delta_0\). Their real derivatives remain positive: the sum of the southern derivative errors is at most \(1.805/(4\cdot3.61)\) since \(\sum 2^{-2^n}<1\); the northern sum is at most twice this by \(|\epsilon'|<1\) on the real axis. Real inversion and passage to the limit in the two maps give the exact conjugated half-returns \(R_{\pm T}\). Once such a conjugacy exists, the selected \(a_*\) is unique in the pointwise bracket: in this chart every different \(a\) gives a lift uniformly strictly above or below the irrational rigid rotation.
+
+For a field family satisfying these gates on common domains with uniform margins, continuity of rotation and the uniqueness just proved give continuous selection of the real constant by compactness of its bracket. The chart iterations converge uniformly on smaller strips, so the normalized charts vary continuously when the measured input maps do. These are sufficient gates with explicit strip loss. Each new field must supply the real bracket and the full complex Fourier or even residual input; in particular the 1944-element R618 bound on one projected displacement does not supply that Fourier measurement. Propagation of the complete boundary inverse, the compensated phase shift, polar equations, genuine grips and nonlinear geometry remains necessary for an exact physical family.
