@@ -53,3 +53,9 @@ Buium–Poonen 的原 ordinary-locus 函数逐项等真实算术微分 character
 实际同步：2026-12-09 20:36:33 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ba33370d22796a746ff2742e3654dea5760cb9c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 20:36:38 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2a88fc1d93a2e64fadfd5a7cae54c4171aa7e25d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1558补证：The exact image of each full tame inertial block
+
+取 v_p(q+1)=a，真实 pure-p^t 全惯型块 B_t 满足 Ψ(B_S[p^a])=E[p^{|S|}]；分块 lattice 的 gluing 余商满射 E[p^{a−max|S_i|}]，精确支付深度并区分 char0 simple projection 与整 joint lattice。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
+实际同步：2026-12-09 20:36:47 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **abb7008b94802bdefa0ed6559d3a9a99afeedf3a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
