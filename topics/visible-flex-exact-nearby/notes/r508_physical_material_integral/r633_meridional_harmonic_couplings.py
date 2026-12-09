@@ -58,7 +58,7 @@ def bank_data(root,nodes):
 def changes(row,l,r):
     b,g=row['B'],row['G']
     gd=dict(g);gd['iw']=max(g['iw'],b['iw'])*UP;gd['u']=max(g['u'],b['u'])*UP
-    z,p,a,x,m,c=np.asarray(row['jets'])*UP+held_jets(0,gd,REF_XI)*UP
+    z,p,a,x,m,c=np.asarray(row['jets'])*UP+held_jets(0,gd,REF_XI)[:6]*UP
     ds,du,iw=g['ds'],g['du'],gd['iw'];scale=1+ds
     dx=ds*(b['X']+1)+scale*(x+du*iw*(1.54+p))
     dm=ds*b['M']+scale*(m+du*iw*(.72+a))
