@@ -81,7 +81,11 @@ def audit(G,bank,A,ck,saved,k,L0,L1,out,parent,cfg):
         gram=w[:,1:3]@w[:,1:3].swapaxes(1,2)
         own=price(c,gram,profile,L1)[0]
         if np.max(abs(own-v[:,:2]))>5e-11:raise ArithmeticError('full component implementation mismatch')
+        if cfg.get('joint_current_outer'):return c,gram,v,t.flat,w,t
         return c,gram,v,t.flat
+    if cfg.get('joint_current_outer'):
+        from r940_change_the_whole_soft_annulus_and_its_complete_triangular_registration_after_rechecking_all_focal_feet import solve
+        return solve(restore,G,bank,A,k,ck['comparison'],profile,L1,out,cfg)
     grids=[restore(G),restore(bank(245,253,.535)),restore(bank(263,271,.459))]
     c,gram,v,flat=[np.concatenate(x) for x in zip(*grids)]
     if np.max(abs(grids[-1][2].max(0)-cfg['independent_parent']))>3e-10:raise ValueError('true last parent changed')
