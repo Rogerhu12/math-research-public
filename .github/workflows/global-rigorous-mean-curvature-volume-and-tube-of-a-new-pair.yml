@@ -1,0 +1,42 @@
+name: Independent whole physical curvature integrals and tube for a registered pair
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-rigorous-mean-curvature-volume-and-tube-of-a-new-pair.yml]
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [0,1,2,3]
+        method: [integral,geometry]
+    env:
+      METHOD: ${{ matrix.method }}
+      BLOCK: ${{ matrix.block }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Run the complete global frame and material-grid budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","0b6302bdd5d6ba1d9ca71d2e4ce0c2d4ef51fc5d"]:
+              b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
+              for n,s in json.loads(b)['files'].items():
+                  if n.endswith('.js'):
+                      assert pathlib.Path(n).name==n
+                      pathlib.Path(n).write_text(s)
+          PY
+          starts=(0 85 169 253)
+          ends=(85 169 253 337)
+          if [[ "$METHOD" == geometry ]]; then
+            node --max-old-space-size=5400 r1470_total_mean_curvature_bracket_tube.js "${starts[$BLOCK]}" "${ends[$BLOCK]}"
+          else
+            node --max-old-space-size=5400 r1470_total_mean_curvature_integral_cover.js "{\"from\":${starts[$BLOCK]},\"to\":${ends[$BLOCK]},\"Q\":8,\"depth\":14,\"tol\":1e-7}"
+          fi
