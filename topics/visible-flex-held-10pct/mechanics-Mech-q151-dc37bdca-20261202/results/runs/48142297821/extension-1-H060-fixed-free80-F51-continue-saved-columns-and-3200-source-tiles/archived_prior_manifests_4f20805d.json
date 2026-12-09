@@ -1,0 +1,8 @@
+{
+  "source_commit": "f73c98bc27b78a1b9c5f4f3ae5f0d1b147084c81",
+  "retained_current_manifest": "results/runs/48142297821/extension-1-H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 60713,
+  "tracked_directory_before_bytes": 198745663,
+  "registry_sha256": "0c76ec23fe81be244c3be30baae3c9c0eecd8fb901f52ad702763afca2add748"
+}
