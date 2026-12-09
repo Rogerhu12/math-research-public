@@ -15,3 +15,9 @@
 对同一原五因子保留完整primitive角色，证明每个兼容首槽满足N/log¹⁰N≪|S_f|≪NlogN，并构造真正正的十因子相关W_N(1)，上下界为N⁶/log²⁰N和N^{7−4Δ+ε}。原第四极条件给的2m斜率同时也是无条件primitive polar cancellation所给，故不把这个共同斜率当成Sha证书。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
 
 实际同步：2026-12-09 17:38:04 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **722201ec23b02cefa2322048a6cbbed49df60b1f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：全部tame transfer与一个有限射线类群的长因子门槛
+
+顶层weighted transfer在全部pⁿ精度上满射，所有decomposable norm tests精确读取r∪y、共轭r∪y两行。严格乘法Kummer像强迫唯一具体模p^{n+1}O_Y的射线类群至少1+[Y:K]+max(b_p−1,0)个长度≥n的因子；实际超额正是Leopoldt缺陷加p-ramified torsion的长因子数，未预设Leopoldt。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 17:38:08 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4d5d7d741cf4e38d764f46d8ffdae165be20e2ff**；相对前次已读提交，根 README 与本课题 README diff 均为空。

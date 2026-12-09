@@ -137,3 +137,5 @@
 2026-12-09 16:48:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 17:38:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547补证：原十因子正相关与每个兼容首槽的统一下界。对同一原五因子保留完整primitive角色，证明每个兼容首槽满足N/log¹⁰N≪|S_f|≪NlogN，并构造真正正的十因子相关W_N(1)，上下界为N⁶/log²⁰N和N^{7−4Δ+ε}。原第四极条件给的2m斜率同时也是无条件primitive polar cancellation所给，故不把这个共同斜率当成Sha证书。完整源稿已逐字收录正式证明。
+
+2026-12-09 17:38:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1548补证：全部tame transfer与一个有限射线类群的长因子门槛。顶层weighted transfer在全部pⁿ精度上满射，所有decomposable norm tests精确读取r∪y、共轭r∪y两行。严格乘法Kummer像强迫唯一具体模p^{n+1}O_Y的射线类群至少1+[Y:K]+max(b_p−1,0)个长度≥n的因子；实际超额正是Leopoldt缺陷加p-ramified torsion的长因子数，未预设Leopoldt。完整源稿已逐字收录正式证明。
