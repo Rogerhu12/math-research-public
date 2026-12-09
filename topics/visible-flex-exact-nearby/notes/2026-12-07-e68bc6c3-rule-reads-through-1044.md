@@ -108,3 +108,15 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:04:33.288873+00:00，origin/main aae4f2ad666914606ca1b5dba42e15e302229ffb；local rebased HEAD aae4f2ad666914606ca1b5dba42e15e302229ffb。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:05:04.277562+00:00，origin/main 50cd15a216bc1df0535c320afa8f12fd06c65000；local rebased HEAD 5af47d85fc964f31183655b30dcb5befbf446dec。两README逐blob核原同，无新差异。
+
+四份旧execution.json当前树改为明确provenance索引；原完整记录的每个输入收据/AST字段逐字保存在a32accec4e9996e236a48aa02579e7bcda0169f9同路径Git对象，索引给原blob/bytes/SHA256/git show/URL及实际run和原科学状态。未改科学源、证明、数据输入或实际数值输出。原4文件合计190810B，索引合计4776B，实际净减186034B；此前minify实测省0B，未执行无效改写。
+
+原生actualpull 2026-12-09T20:07:16.438897+00:00，origin/main f151fd027537a5b09ca834449c907b9cffabb868；local rebased HEAD f151fd027537a5b09ca834449c907b9cffabb868。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:07:46.711820+00:00，origin/main bf6498d65c440bb68f520988abe42b9b286e71df；local rebased HEAD 69dabed23eb925b171ff8604d4791165c6d350f1。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:08:11.734301+00:00，origin/main 76f42fc68af95c5472076f78d166066189fa6f8d；local rebased HEAD dcb5bf5f7d94b75769e3bd96b3b1260676a5c097。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:08:33.173643+00:00，origin/main 8323a3833eb1259b0dc0993f9c7f5bd56c58737c；local rebased HEAD 9dea5b9eecf6da4f976d172695becb345b50b563。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:08:49.440596+00:00，origin/main 24ee0a1bd5a21d322f33d565cba658273bd981d2；local rebased HEAD 7d43ae82135fb9d9e20ed60292054e701694e70d。两README逐blob核原同，无新差异。
