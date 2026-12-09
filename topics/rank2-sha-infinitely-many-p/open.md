@@ -1,8 +1,48 @@
 # 原曲线通常主部的无穷素数问题
 
-设 $D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225$。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族中每次至少一条通过检验也足够。目前已证 $D$ 在 $5,7,11,13$ 处、$D'$ 在 $7,11,13$ 处满足通常有限性；这仍只是有限个研究素数。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
+设 $D:y^2=x^3-648,\ D':y^2=x^3-200,\ C:y^2=x^3+225$。三条曲线的有理秩均为二。目标是证明一条固定曲线对无穷多个不同素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族中每次至少一条通过检验也足够。目前已证 $D$ 在 $5,7,11,13$ 处、$D'$ 在 $7,11,13$ 处满足通常有限性；另有 $C$ 在 $89$ 处的整个通常主部为零；这些仍只是有限个研究素数。[小素数证明](results/R1387-a-four-zero-bound-for-the-full-cubic-packet-and-the-usual-primary-groups-at-five-and-seven.md)
 
 [本页在本次更新前的完整归档](notes/2026-12-09-open-before-R1512-fc5e326f7851.md)逐字保留截至R1507的全部入口、此前公式与更早归档链，只有相对链接基准作了调整。归档中的未决命题仍有效；下列是目前正在推进的实际输入。
+
+## 先保持“有限”的较弱目标
+
+设 $d_p=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty]$。目标是同一条曲线在无穷多个研究素数满足 $d_p=0$，允许有限而非零的主部。原普通与惯性导数的特征零非零判据不要求它是单位，见 R1484、R1493。
+
+R1507 的完整深度下界还给：对 $C=E_{225}$ 的充分大惯素数，只要存在 $a\ge1$ 和 $p^{a-1}\mid j$ 使
+$$
+                         v_p(V_{p,j})<4a,
+$$
+就有整个通常主部有限。理由是额外可除余秩若非零，按已付的正号 $p$-parity 至少为二，于是 $\log_p\#\Sha[p^a]\ge2a$，与 R1507 的下界矛盾。见证深度允许随研究素数变化；其赋值也允许大于三。特别地，若原 restricted 函数 $F_p(X)$ 在零点的阶不超过三，取 $j=p^{a-1}$ 并令 $a$ 增大即可得到这一见证。
+
+以下首层与固定指数检验是可用的充分条件，往往追求更强的主部为零。首层失败不等于通常主部无限；不能把它当作排除深层有限性的结论。固定有限族只需在无穷研究素数上各有一条满足有限性。
+
+## R1515：同一个有理临界值覆盖两种约化
+
+设 $\Omega^+$ 为原曲线最小正实周期，固定数列
+$$
+T_n=\delta^{-1}\sum_{A\in\mathcal A}D^{n-2}x(A)\in\mathbf Z[1/30],
+\qquad D=2y\partial_x+3x^2\partial_y,\quad n\ge3\text{ 为奇数}.
+$$
+对充分大素数 $p$，原值
+$$
+c_p^+=(\Omega^+)^{-p}L(\bar\psi^p,p)\in\mathbf Q^\times,\qquad
+v_p(c_p^+)=v_p(T_p)
+$$
+在普通与惯性情形是同一对象。普通情形由出版的 CLS 定理给 $v_p(T_p)\le3$ 时整个通常主部有限，赋值二时为零；惯性情形的新真实 Coleman 行给
+$$
+v_p(T_p)\ge2+\dim_{\mathbf F_p}\Sha(C/\mathbf Q)[p],
+$$
+故赋值不超过三即主部为零。原张量上只共轭单位的 Coleman 系数，保持 Hom 槽的线性，已付其真实 character 和有限 Kummer 底行。**仍需无穷研究素数上的常数上界，或改用上面的较弱深层条件。** Katz 在其他惯素数的整除只给线性于 $p$ 的规模上界。[R1515完整证明](results/R1515-one-rational-critical-value-for-both-reduction-types-and-the-full-inert-selmer-bound.md)
+
+## R1514、R1517：惯性移动分支的完整抵消已算清
+
+原完整奇准典范层给整个 $n\equiv-1\bmod(p+1)$ 角槽恒零；特别 $f_p=0$。$E_{225}$ 与秩零 $E_{5625}$ 共享另一完整角槽，保旧标的混合返回因此可以读出非零首角，但这没有改变原二次项。
+
+全部 optimal 核的原 Robert 范数已化为完整环类算子。导子17的六个固定环类投影在原 native 偶盘全部消失；更一般地，每个惯辅助素数的每组三个 $\mu_3$ 相关核满足 native 整级数之和恒零。原带相位90标 section 的恒零与否，恰由旧矩阵行列式在模三的两类决定。**这些抵消已经证明，不再把单条惯性移动非零当作固定曲线回传。** 当前改查分裂辅助导子的真实有限投影及其实际接收曲线。[R1514](results/R1514-the-vanishing-odd-component-and-complete-native-ring-class-projections.md)、[R1517](results/R1517-three-kernel-cancellation-and-the-two-determinant-classes-of-the-original-old-section.md)
+
+## R1516：已取得的单素数校准
+
+在 $C:y^2=x^3+225$ 上，原648旧标的正式 Actions 精确计算给 $v_{89}(V_{89,1})=2$，故 $\Sha(C/\mathbf Q)[89^\infty]=0$。同一运行的另一原全纯行也赋值二。脚本、两种读数的数学归一、参数、run 与输出哈希见 [R1516](results/R1516-the-usual-89-primary-group-of-the-curve-with-coefficient-225-is-zero.md)。这核定了一个实际研究素数和原公式的计算实现，没有提供无穷研究素数。
 
 ## R1513：单一固定旧指数关系的密度
 
