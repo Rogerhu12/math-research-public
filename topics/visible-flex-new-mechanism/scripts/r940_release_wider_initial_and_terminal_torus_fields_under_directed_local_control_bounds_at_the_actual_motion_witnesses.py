@@ -259,10 +259,30 @@ class World:
                 b.extend(budget-mat@c[knot].ravel())
 
             bounds=[(-min(v,trust),trust) for v in c.ravel()]+[(0,1)]
-            lp=linprog(np.r_[np.repeat(.000001,sz),1.],A_ub=vstack(blocks),b_ub=b,bounds=bounds,method='highs',options={'time_limit':200})
+            full=vstack(blocks,format='csr');bb=np.asarray(b)
+            phys=len(b)-nt*self.nb-2*len(self.M)
+            Aphys=full[:phys,:-1];metric=full[:phys,-1].toarray().ravel()<-.5
+            mv=-bb[:phys][metric];gv=.99975-bb[:phys][~metric]
+            mw=np.exp((mv-np.max(mv))/.011);gw=np.exp((gv-np.max(gv))/.004)
+            mw/=mw.sum();gw/=gw.sum()
+            gm=np.asarray(Aphys[metric].T@mw).reshape(nt,self.n)
+            gg=np.asarray(Aphys[~metric].T@gw).reshape(nt,self.n)
+            keep=[]
+            for kk in range(nt):
+                active=c[kk].ravel()>5e-12
+                sm=np.where(active,abs(gm[kk]),-gm[kk])
+                sg=np.where(active,abs(gg[kk]),-gg[kk])
+                ii=np.unique(np.r_[np.argsort(sm)[-76:],np.argsort(sg)[-50:],
+                                   np.argsort(abs(gm[kk])+abs(gg[kk]))[-36:]])
+                keep.extend((ii+kk*self.n).tolist())
+            keep=np.asarray(keep,dtype=int);ids=np.r_[keep,sz]
+            bb[np.flatnonzero(~metric)]+=max(0.,old[1]-.99975)+.000005
+            lp=linprog(np.r_[np.repeat(.000001,len(keep)),1.],A_ub=full[:,ids],b_ub=bb,
+                bounds=[bounds[j] for j in ids],method='highs-ipm',options={'time_limit':110})
+            print('material-local full rows with measured endpoint and contact column exchange',it,full.shape,len(keep),lp.message,flush=True)
             if not lp.success:
                 hist.append(dict(it=it,solver=lp.message,base=old.tolist()));break
-            d=lp.x[:-1].reshape(c.shape)
+            d=np.zeros(sz);d[keep]=lp.x[:-1];d=d.reshape(c.shape)
             accepted=None;trials=[]
             for h in (1.,.5,.25,.125,.0625):
                 new=np.maximum(c+h*d,0.)
