@@ -103,3 +103,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 2026-12-09 12:40 UTC C：48298172390的12个新全帽真实步在独立双焦/双球表过，48300291857保同像正材料全图，48300858666将旧采样K=−353.09..313.25替为全域严格|K|<.949999945的新径规（实际谱.228475）。48303493178保持这一g继续3D世界＋真有限谱锥，双五次新位置另核全软帽焦和D。 [正文](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。
 
 - 2026-12-09 12:42:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull且双README未变；共享186份历史来源哈希映射，原回执逐字恢复全通过，回收4069348B；run 48304284608。输入、证明、脚本、run及输出SHA全保留，继续同物全g与宏下界。
+
+- 2026-12-09 12:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48303880953真实新高q短核/完整外突参考已返，384bit整域陷阱与积分比较证明reach≥.4,D<3.729102,E>1.70233005；真h2.22270345,E1.72862993，完整f2/f3到w=1e−6切面未匹配，源与工件SHA入新结果。B接同物全幅，root续真尾线路/幅值，未完成。

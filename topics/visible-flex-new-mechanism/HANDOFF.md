@@ -17,7 +17,9 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## A root：完整新宽负肩与双模刚座
 
-新高q短核与外突大余量参考已唯一触1ae70b5d：q(0)=3.5,r(0)=.51,X±.02,ν峰.995、曲率坡2.4、ρ.4；源r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py。原生直接价整个参考几何与真未匹配2/3线，不把预计h/E或全线τ冒作该物完成。历史source_files重复映射无损共享维护0d513315已触，全部原回执必须逐字恢复才推，不删科学输入。
+[新外突大余量参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953：全域Arb证h<2.250624、E>1.70233005、闭D<3.729102、reach≥.4；真h2.22270345/E1.72862993。核改为q0=3.5、X±.02，非旧小q坡4。两端实f2/f3仍未匹配且左幅达4.77e10，不能借中央小q冒全局宏。B接实际世界的全幅弯曲/整3Gram，root付真小坡尾的同时线路与幅值。
+
+历史source_files元数据共享第二原生39a76be8修正request键原顺序，只有原回执逐字恢复与整树<200MB才推。
 
 [本次之前完整H](notes/2026-12-09-handoff-before-the-completed-broad-negative-collar-and-the-two-mode-port.md)保所有旧g排除、真实物/失败/维护/源及前一严格腰，沿链不重算。59g整腰通量与short-round g局部通量已退原配对；63设置物/62物95层保种。法角Γ20五格和窄弧长过渡八尾都未给有效完整肩，其全部真状态保工件。
 [新宽过渡腰与完整指定负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252/J148240407807/art16273522963：强半径1.3、弱20、过渡弧长1.2、弱半长3.1，A4.7383/B1.6257/q5.501535/R3.502386。严证全柱腰D<9.479/r1.01管；未来完整D<10.1同相材幅>3.10238388、惯量>3.9245e−12；必要可用D<10.3/r1.03，材余仍>.01238、腰焦103/130、惯量>3.7e−12。
