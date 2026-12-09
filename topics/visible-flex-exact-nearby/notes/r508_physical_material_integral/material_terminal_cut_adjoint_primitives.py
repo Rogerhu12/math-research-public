@@ -63,7 +63,6 @@ def process(root,data,group,groups,out):
         path=data/f'physical-collar-{i}.npy'
         if digest(path)!=summary['fieldSha'][path.name]:raise ValueError('changed P6 field')
         x=np.ascontiguousarray(np.load(path,mmap_mode='r')[:,:,orders-FIRST])
-        coeff=Ball(x)
         l,r=map(float,nodes[i:i+2]);left=l
         idx=np.searchsorted(bank.starts,l,side='right')-1
         parent=Ball(np.zeros(sz));mm=Ball(np.zeros((6,*sz)))
@@ -72,7 +71,7 @@ def process(root,data,group,groups,out):
             a,b=bank.rows[idx][0][:2]
             right=min(r,b)
             if not a<=left<right<=b:raise ArithmeticError('invalid original time clock')
-            f,parent,t,change,ds=piece(bank,idx,coeff,l,r,left,right,parent,rule,q,at)
+            f,parent,t,change,ds=piece(bank,idx,x,l,r,left,right,parent,rule,q,at)
             mm+=change
             pieces.append((f,t,ds))
             left=right
