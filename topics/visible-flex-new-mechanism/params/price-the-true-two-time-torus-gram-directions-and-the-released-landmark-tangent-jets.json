@@ -1,0 +1,11 @@
+{
+  "successful_parent_workflow_run_only": 48263243285,
+  "base_materials": 3094,
+  "base_times": 301,
+  "directional_angles": 64,
+  "selected_actual_materials_for_cross_time_rows": 100,
+  "stages": 2,
+  "physical_endpoint_locations_fixed_except_certified_similarities": true,
+  "shared_tensor": "complete; absent from additional physical ray inequalities by cancellation",
+  "source": "0794bab5a77d2c57a696b976c8040d9ea130c0f1"
+}
