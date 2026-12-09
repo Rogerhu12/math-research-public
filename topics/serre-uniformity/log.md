@@ -311,3 +311,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
 核验与边界：根端核两个St closures和0标签各自的原完整有限点及CM平坦全局商；exact conductor由purity排unram signed泛纤维。各Aλ有限点的所有good generators都落Z/p^a（good p另用FL a_p=0），故相同A像恰对角；不同标签product独立给m−1个因子，跨p由CRT联合满射。没有将坏U_q加入共同order，否则异号会被单位2分开。
 实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+
+2026-12-09 22:58:16 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-two-independent-coordinates-in-each-cartan-marked-kummer-point.md完整证明及接续记录同步。
+统一大原p的每个Cartan标记节点取canonical双倍Z=(x,y)，其Kummer域恰H=K(E[p])/{±I}。真实外元σ经K内调整满足RσZ=±Z，故σ²Z=−Z，两个坐标同正高度且正交，在同一非平凡δ扭E^δ(H)上线性独立。原label另给ρ(σ)²=−I、det1；H(Z)/H^h为cyclic quartic且base含μp，不误认H(Z)为division field。变化域上的秩上界仍缺，未给绝对p界。
+核验与边界：根端核canonical doubling消Weierstrass选择，三点torsion packet排不同节点的torsion差；由实际外元作用导出高度Gram矩阵与δ非平凡。已核Le Fourn–Lemos已刊Th1.2(a)阈值/全像，quartic两域只并列不等同。
+实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:02:37.422942+00:00 actual git pull --rebase；public 已读12b05d9fcc92d92a95b24caa1c98117150dff6a4；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
