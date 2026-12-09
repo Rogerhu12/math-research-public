@@ -193,3 +193,5 @@
 - [Shallow rigid shell for a tall outward annulus and a finite-phase material witness](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md). The three chord bounds give the new outward closure. A stationary diameter and a true latitude centroid yield an all-isometry displacement test.
 
 - [The complete joined cap, finite world Gram cones and the rationally curvature-bounded meridian target](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md).
+
+- [真实六控周期与面积中性Gauss支撑](results/R940-a_six_variable_world_return_corrects_both_actual_periods_to_two_billionths_on_92_material_time_knots.md)、[39个初形宽度控制](results/R940-changing_the_initial_gauss_width_reduces_the_directional_diameter_proxy_but_leaves_a_measured_early_focal_excess.md)：保同末物标与全部中间几何失败；两共形周期、总面积与完整同一度量的误差分列。

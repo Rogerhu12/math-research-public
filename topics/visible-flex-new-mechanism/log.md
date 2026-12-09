@@ -97,3 +97,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 12:15 UTC　紧窗整谱厚闭族与439物
 
 [紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上严格付固定g、全相reach>0.1D₀、同一相δE>0及δmat>0。达到0.30D₀的有限幅、固定参数的有效精化与网格仍欠。两平尾、所有整数谱和小幅非线性均已接；长截参考的内板系数不迁紧窗。[椭圆腰第439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由405再改34个真实世界和配准步，329×311独立上下Gram误.162508/.160999、焦.985195/.984107、正流>.129218。全极平片仍同g；439物外环与连续管未付。 真件48296519068/art16282006133，各项原运行均未回放。
+
+- 真实六控返回48295671654在92定义结点过两周期；48297093714严证同一末相两签/像差；46个面积中性支撑48297656015将426时焦/球降至1.010776/1.002199，完整度量误.500991；[新改初宽度48299502811](results/R940-changing_the_initial_gauss_width_reduces_the_directional_diameter_proxy_but_leaves_a_measured_early_focal_excess.md)的初焦仍1.0182511。各物证明与失败分别保存。
