@@ -21,3 +21,5 @@
 构造完整raw F：ΠF=cN(E−8⊗E−32−E−32⊗E−8)，ΠB*F=cO E−20000⊗E−200，两常数非零，保留2处真vacuum、3处全部九标及5处完整图。六交叉dyadic cells由原奇偶消去；三对角的Weyl相ω与角平均反相精确相加。共同旋转不变使单槽平均已等Π，因此E−200坏时两输出中心条件对全余变量成立。两对同属π−2，五处非平立方各投影范数1/5；未将此局部非零替换成变换后原p对数的非零。[完整证明](results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md)。
 
 实际同步：2026-12-09 00:47:34 UTC，Actions run 48199136219 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ff5bc6a6785a8b5c49c6f80a154fd233dbd3e35b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 00:47:38 UTC，Actions run 48199136219 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3abc6363c364281c7db682c247dde407a9eb1e39**；相对前次已读提交，根 README 与本课题 README diff 均为空。
