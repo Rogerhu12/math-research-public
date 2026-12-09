@@ -1,4 +1,4 @@
-name: Screen strongly tilted flat disks above a shallow receiver
+name: Fit two remaining metric rows in the true tilted-disk arclength chart
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,19 +48,22 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc","1efd052cd9afc9a302fb5da30a113399acb5b667"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc","1efd052cd9afc9a302fb5da30a113399acb5b667","7d9433a1992250614b317c760ad0a958cf3193c7","926a45bb1beb7eb8cf04aa878025c43684cdfd93"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
               assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              if oid=='926a45bb1beb7eb8cf04aa878025c43684cdfd93':
+                  pathlib.Path('tilt_scalar.json').write_bytes(b)
+                  continue
               for name,text in json.loads(b)['files'].items():
                   if name.endswith(('.py','.js')):
                       assert pathlib.Path(name).name==name
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile tilted_planar_disk_hardware.py
-      - name: Evaluate the complete new flat disk and convex receiver hardware budget
+          python -m py_compile tilted_disk_true_arc_clock.py
+      - name: Fit complete upper position and clock with a tilted true inner plane
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -69,13 +72,13 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python tilted_planar_disk_hardware.py
+          python tilted_disk_true_arc_clock.py
 
 
-      - name: Preserve independent dense tests of all hard poses
+      - name: Preserve complete fitted position controls
         uses: actions/upload-artifact@v4
         with:
-          name: sp-strong-tilted-planar-hardware
+          name: sp-strong-tilted-disk-true-arc
           path: |
-            ${{ runner.temp }}/sp-snapshot/tilted_plane_hard.json
+            ${{ runner.temp }}/sp-snapshot/true_arc_clock_*.npy
           if-no-files-found: error
