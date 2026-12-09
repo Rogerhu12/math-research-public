@@ -1,0 +1,16 @@
+name: Verify the ordinary thirteen-neighbour midpoint table
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify_ordinary_thirteen_midpoint_table.py'
+      - '.github/workflows/verify-ordinary-thirteen-midpoint-table.yml'
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the exact table and print all fourteen marked values
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/verify_ordinary_thirteen_midpoint_table.py
