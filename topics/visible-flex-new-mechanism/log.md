@@ -510,3 +510,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:18 UTC，Astra-new-mechanism 全局：48257862020的新g有整个回转参照且在非圆物上实际33步；48257931132付两凹波的全体四次矩。新宿主 release-the-physical-polar-height-of-the-elliptic-cap 从83物释H、实收两套坏足；原50物管仍独立。
 
 2026-12-09 08:24 UTC · Astra-new-mechanism-4fe8b2c7-20261202：真59/92靶新四通量48257182596发现腰Q/Y、极Y采样违反1.80354/5.79496/2.76753；样本TV仅诊断，准备完整有向上界后再排除。未重跑旧物/PDE；下一步更正靶选择再续真实物场。
+
+2026-12-09 08:20 UTC，Astra-new-mechanism 全局：新增 enclose-the-entire-rotating-realization-of-the-elliptic-cap-target 宿主，以原固定g直接算整回转参照的极高、全部谱/半径与偏层支持，不重解非圆物。
