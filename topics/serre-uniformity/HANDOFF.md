@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：exact_tower
+
+**R2119-every-exact-local-conductor-in-the-original-mordell-division-tower**（已证明）：[完整证明](results/R2119-every-exact-local-conductor-in-the-original-mordell-division-tower.md)。同一原K=M比较、全部c及每层t，在每个p位上，真原Mordell塔中精确p^j阶字符的导子恰为a_j=p^{2j−2}(p²−p+2)，所有upper break为a_j−1；该层局部单位digit逐个同构至p^{j−1}O/p^j。由两个实际preimage/torsion域的uniformizer不同式、affine permutation induction及低break基变不变逐项算出，不套未付higher-layer猜想。最大a_t小于e(L_t/Qp)，故固定有理模数pO_{L_t}已容全部层；原全部分母类须杀去，单处非零digit被关系杀掉即排该真比较。并付实质边界：q≥5且6不整除v_qc时，变bad support的Frobenius因η惯性非平而自动为零，删除它们不额外约束；真common2p的split好pole只有完全分裂L₁=M(A₁[p],⁶√c)、q≥(p−1)²才可能贡献非自动条件，inert好pole仍保留。未断言必有关系杀digit，也未把自动分裂充作全覆盖。
+
+根完整读17193字符不可变e096f3d5，独算两个different与所有j<t的诱导/扭曲导子抵消；global全文独审通过。ramification subgroup为Op理想由原非Fp的η自身惯性证明，各处residue恰Fp²才将unit商surjection升级iso。Serre Local Fields VI§3原书公式已检索对照，未依赖新的未发表结论。bad support自动分裂段直接用分解群对未歧Frobenius的中央化，真实split/inert pole分开；当前射线类群测试仍可能全部通过，原G1–G5未关闭。
+
+本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
