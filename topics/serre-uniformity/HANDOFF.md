@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cube_selmer
+
+**R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets**（已证明）：[完整证明](results/R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets.md)。在同一真实p≡2(3)原输入上消费指定Q靶：p≡2,5(9)、δ=d2dK∈{1,−3}、[J]3∈{2,4,12}时，Cai–Shu–Tian与Pépin–Lucas–Sylvester的准确反向指数给rank0。另对width6/3真实参数表，b立方类2或4、D分别取原δ或dK；若D每个素因在F=Q∛2只有一处，b=2要求D偶或1mod4，b=4要求D奇，则手证Sel2(A_b^(D))=0。F的h=1、norm迫所有理想赋值偶、正unit仅一类，8个mod4余数及4个unit余数排该类，含2/3、任符号D和分母；D可有无界多个合格素因，未固定K或class number。母定理给log denJ≤L(p)=p(p−1)/2·log[p(p+1)/(p−1)]，故非整原二层全排；同一曲线任不同K的全部已达层N还满足N/p<(p−1)/2，固定三cube类支强化为(p−1)/12。符合判据的p是唯一最大异常素，但p本身、整J和首层小分母仍未统一排除。
+
+根全文核13478字源255e69f2ac8e90220a14d4d137acbc42daeebc65及母正文59f6871c7bf527a3450b2741807e5a22a8edc8ab；亲读CST Th1.2(1)、Jha–Kundu–Majumdar v2 Th1.1(a)与R2102实际dyadic表。独立V8环乘证书重得四unit余数；自证正负D所有Q2估值分支、hF=1、norm/平方类Selmer注入，p处无good假设。新增全N界由所有真实pole阶的整除直接推出，不将common power提升Galois层。固定cube参数、所需D与原角色均先给定，合格D无限只指算术测试集，不造原异常E。
+
+本次实际同步：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
