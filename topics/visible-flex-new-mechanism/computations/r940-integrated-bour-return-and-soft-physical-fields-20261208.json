@@ -1,5 +1,5 @@
 {
-  "entry": "shared_unfiltered_shape_chart_path.py",
+  "entry": "true_world_scale_and_entire_positive_tensor.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -929,16 +929,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_move_eight_independent_world_columns_and_one_complete_positive_tensor_in_the_direct_harmonic_torus_with_both_signed_motion_and_curvature_constraints.py",
       "70761b6bac332a1ba06dc81c61e44858188270a1"
     ],
-    "shared_unfiltered_shape_chart_path.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_choose_one_entire_material_translation_path_and_genuine_world_sections_by_unfiltered_all_pair_spectral_constraints_on_the_harmonic_torus.py",
-      "b75d41b4a342b5fb04d2a152312bc0ec247afbf1"
+    "true_world_scale_and_entire_positive_tensor.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_scale_each_actual_world_section_and_solve_its_complete_positive_common_tensor_with_unlinearized_spectral_and_contact_constraints.py",
+      "c649dfd1cce1bc7cf95c99ee96065faf597e964d"
     ]
   },
   "previous": [
-    16293248189,
-    "c5db3e2e80102f77178939dc0be34f24a72d20aad5185dc8626008f743d6fb21"
+    16294218799,
+    "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
   ],
-  "subject": "One global material translation path, six genuine physical sections and a single positive density constrained by the entire sampled spectrum",
+  "subject": "Fix the actual initial shape, release exact world scale on all times and the full positive common material metric without linearizing either spectrum",
   "additional_previous": [
     [
       16292932600,
@@ -947,10 +947,6 @@
     [
       16288781876,
       "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
-    ],
-    [
-      16291741209,
-      "3a5168abfe2189602bae60a61414495c03a3881fa9ba7586d0208f03b75c0d41"
     ]
   ],
   "restore_members": []
