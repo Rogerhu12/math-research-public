@@ -24,11 +24,11 @@ def array(file,n):
     a=np.fromfile(file,dtype="<f8").reshape(n,N,4,3,2)
     if not np.all(a[...,0]<=a[...,1]):raise ArithmeticError("invalid stored interval")
     return np.stack((norms(a[:,:,2]),norms(a[:,:,3])),axis=0)
-def main(part):
+def main(part, geometry_run=48345040787, physical_run=48342171454, polar_leaves=46936, world_step=34, label="thirty-fourth"):
     soft=one("actual","true-local-affine-changed-world-soft-boxes.bin")
     diam=one("actual","actual-local-world-polar-diameter-and-pair-data.txt").read_text().split()
-    if len(diam)!=6 or int(diam[1])!=334 or int(diam[2])!=46936 or int(diam[3]) or int(diam[4]):
-        raise ArithmeticError("incomplete thirty-fourth polar and diameter input")
+    if len(diam)!=6 or int(diam[1])!=334 or int(diam[2])!=polar_leaves or int(diam[3]) or int(diam[4]):
+        raise ArithmeticError(f"incomplete {label} polar and diameter input")
     half=Path("half");half.mkdir(exist_ok=True)
     (half/"true-half-physical-eight-step-soft-boxes.bin").symlink_to(soft.resolve())
     (half/"half-world-diameter-and-actual-planar-pole.txt").write_text(" ".join(diam[:4])+"\n")
@@ -70,9 +70,12 @@ def main(part):
             if Fraction(bound,2*Q)<PI_DOWN*RADIUS:done+=1;worst=max(worst,bound)
             else:left.append((i,I,j,J,k,K,l,L));by[(i,k)]=by.get((i,k),0)+1
     if n!=int(rec[10]):raise ArithmeticError(("incorrect residual cardinality",n,rec[10]))
-    np.savetxt(f"remaining-34-cap-after-true-material-lengths-{part}.txt",np.array(left,dtype=int).reshape(-1,8),fmt="%d")
-    report=dict(input=48345040787,actual_world=48342171454,partition=part,complete_distant_source_pairs=int(rec[4]),distant_own=int(rec[5]),actual_diameter=diam[0],original_source_rows=n,closed_by_short_paths=done,remaining=len(left),
+    np.savetxt(f"remaining-{world_step}-cap-after-true-material-lengths-{part}.txt",np.array(left,dtype=int).reshape(-1,8),fmt="%d")
+    report=dict(input=geometry_run,actual_world=physical_run,partition=part,complete_distant_source_pairs=int(rec[4]),distant_own=int(rec[5]),actual_diameter=diam[0],original_source_rows=n,closed_by_short_paths=done,remaining=len(left),
        threshold_strict=str(PI_DOWN*RADIUS),worst_passing_path=str(Fraction(worst,2*Q)),largest_unresolved_row_groups=sorted([(int(v),int(a),int(b)) for (a,b),v in by.items()],reverse=True)[:12])
-    Path(f"short-paths-thirty-fourth-gamma20-{part}.json").write_text(json.dumps(report,separators=(",",":")))
+    Path(f"short-paths-{label}-gamma20-{part}.json").write_text(json.dumps(report,separators=(",",":")))
     print("DIRECTED NEW WORLD AND ALL ITS ACTUAL RETAINED SHORT PATHS",json.dumps(report),flush=True)
-if __name__=="__main__":main(int(sys.argv[1]))
+if __name__=="__main__":
+    if len(sys.argv)==2:main(int(sys.argv[1]))
+    elif len(sys.argv)==7:main(*(int(v) for v in sys.argv[1:6]),sys.argv[6])
+    else:raise ValueError("expected partition or partition, geometry run, world run, polar leaves, physical step and label")
