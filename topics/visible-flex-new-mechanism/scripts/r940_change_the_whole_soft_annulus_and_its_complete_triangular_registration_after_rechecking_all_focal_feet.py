@@ -58,7 +58,16 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
     if moving:
         from r940_release_the_entire_flat_component_height_and_its_cylindrical_bending_angles_on_the_actual_405th_sphere import PolarMotion
         banks.append(bank(307,293,.627))
-    grid=[restore_joint(restore,g,past,L,profile,parent) for g in banks]
+    sliding=bool(cfg.get('move_ear_starts',False))
+    if sliding:
+        from r940_move_the_two_starting_distances_of_the_four_true_developable_ears_on_the_actual_439th_elliptic_sphere import SlidingEarMotion,restore_last_world
+        last=np.load(Path(out).parent/cfg['sliding_parent_member'])
+        old=np.load(Path(out).parent/cfg['transport_member'])
+        banks.append(bank(329,311,.763))
+    def baseline(g):
+        result=restore_joint(restore,g,past,L,profile,parent)
+        return restore_last_world(result,last,k,p,old,L,cfg) if sliding else result
+    grid=[baseline(g) for g in banks]
     del banks
     c,w,s,u=[np.concatenate([q[i] for q in grid]) for i in range(4)]
     y=J.raw(tuple(np.concatenate([q[4].q[i] for q in grid]) for i in range(6)))
@@ -67,15 +76,17 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
     if np.max(abs(v[-len(grid[-1][0]):].max(0)-cfg['new_parent']))>3e-9:raise ArithmeticError('the last independent parent did not reproduce')
     knots=past['knots'];nmode=4;nbase=len(knots)-10;keep=[set() for _ in range(6)]
     centers=[];cols=meridian_fields(s,u,y,L);nwide=len(cols);z=np.zeros(nwide);layers=[];hist=[]
-    npose=5 if moving else 0
+    npose=(7 if sliding else 5) if moving else 0
     pose=np.zeros(npose)
     if moving:
         old=np.load(Path(out).parent/cfg['transport_member'])
-        motion=PolarMotion(s,u,k,p,old,L,cfg)
+        def make_motion(ss,uu):
+            return SlidingEarMotion(ss,uu,k,p,old,L,cfg,last['polar_pose']) if sliding else PolarMotion(ss,uu,k,p,old,L,cfg)
+        motion=make_motion(s,u)
         polar=motion.eval(pose)
         if np.max(abs(polar))>1e-14:
             raise ArithmeticError('zero change of the polar body was not the parent')
-        saved_name='released-flat-component-and-joint-exterior-after-world-405.npz'
+        saved_name='sliding-ear-starts-and-joint-exterior-after-world-439.npz' if sliding else 'released-flat-component-and-joint-exterior-after-world-405.npz'
     else:
         saved_name='joint-exterior-physical-and-registration-increments-after-28-layers.npz'
     def save():
@@ -96,11 +107,13 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
             dpole=np.einsum('njai,niad->njd',ker,dc)
             if it==0:
                 direction=np.array([.12,.7,-.31,-.54,.29])
+                if sliding:direction=np.r_[direction,.037,.0]
                 h=1e-5
                 vp=values(w[sel]+motion.eval(h*direction,sel),c[sel],profile,L,A)
                 vm=values(w[sel]+motion.eval(-h*direction,sel),c[sel],profile,L,A)
                 # Match simple actual eigenvalues only; the polar component has an exact double eigenvalue.
                 smooth=(abs(lam[:,1]-lam[:,0])>1e-5)&(abs(v[sel,2]+v[sel,3])>1e-5)
+                if sliding:smooth &= motion.away_from_seams(sel,pose)
                 discrepancy=np.max(abs((vp-vm)[smooth]/(2*h)-(dpole@direction)[smooth]))
                 print('POLAR_ACTUAL_COMPLETE_JET_DERIVATIVE',float(discrepancy),flush=True)
                 if discrepancy>3e-5:raise ArithmeticError('new physical differential disagrees with actual repricing')
@@ -116,6 +129,8 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
             if j in (2,3):m[:,-1]=-1
             allrows.append(m)
         pose_bounds=[(-.11,.11),(-.9,.9),(-.6,.6),(-.9,.9),(-.6,.6)] if moving else []
+        if sliding:
+            pose_bounds += [(max(-.045,-.155-pose[5]),min(.045,.155-pose[5])),(max(-.024,-pose[6]),min(.024,.095-pose[6]))]
         pre=v.max(0);g0=max(pre[:2]);f0=max(pre[2:4])
         repairing=f0>.986
         rhs=np.concatenate([-v[a,j]+(0. if j<2 else (.974 if j<4 else (.999 if j==4 else -.040))) for j,a in enumerate(ids)])
@@ -147,12 +162,12 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
             missing=sum(len(keep[j]-set(map(int,ids[j]))) for j in range(6))
             if not missing:break
     save()
-    test=bank(329,311,.763) if moving else bank(307,293,.627)
-    q0,ww,ss,uu,yy,ff=restore_joint(restore,test,past,L,profile,parent)
+    test=bank(347,337,.693) if sliding else (bank(329,311,.763) if moving else bank(307,293,.627))
+    q0,ww,ss,uu,yy,ff=baseline(test)
     cc=meridian_fields(ss,uu,yy,L)+field_columns(ss,uu,yy,.95*L,centers)
     if len(cc)!=len(z):raise ArithmeticError('a final support had no independent samples')
     ww+=delta_field(ww.shape,cc,z)
-    if moving:ww+=PolarMotion(ss,uu,k,p,old,L,cfg).eval(pose)
+    if moving:ww+=make_motion(ss,uu).eval(pose)
     for layer in layers:q0=shear(q0,knots,layer)
     vv=values(ww,q0,profile,L,A)
     print('INDEPENDENT_JOINT_EXTERIOR',len(layers),vv.max(0).tolist(),'full_flat',float(abs(vv[ff,:2]).max()),'polar_pose',pose.tolist(),flush=True)
