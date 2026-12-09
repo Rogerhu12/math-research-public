@@ -3,9 +3,9 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import solve_sylvester
 from scipy.sparse.linalg import LinearOperator,cg
+from period_return_before_conformal_area import ReturnedWorld
 from exact_periods import Periods
 from affine_seven_step import sqrtp,ACTIONS
-from period_return_before_conformal_area import ReturnedWorld
 from registered_period_return import chart_coefficients,coefficient,patches,spline,chart,lift_inverse,grid,mix
 from conformal_equal_area_physical_family import qval
 from geometry import Basis

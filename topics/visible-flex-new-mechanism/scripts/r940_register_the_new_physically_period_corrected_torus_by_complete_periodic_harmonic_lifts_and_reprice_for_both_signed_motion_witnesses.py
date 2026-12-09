@@ -4,9 +4,9 @@ import json
 import numpy as np
 from scipy.ndimage import map_coordinates
 from geometry import Basis
+from period_return_before_conformal_area import ReturnedWorld
 from exact_periods import Periods
 from affine_seven_step import sqrtp
-from period_return_before_conformal_area import ReturnedWorld
 from conformal_equal_area_physical_family import move,qval
 from coordinate_accepted_torus import fullchart
 from physical_ridge_work import signed
