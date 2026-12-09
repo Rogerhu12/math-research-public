@@ -142,3 +142,53 @@ Together with both terms on the second line of (2), the resulting two smooth coe
 No jump is charged before the material foot reaches the actual joining time. The two jumps come from the same third-radial trace. Their signed values in §2 may replace the independent absolute values in (6). The [standalone integer certificate](2026-12-09-e68bc6c3-R624-northern-signed-second-moment.mjs) checks 18 outward gates, including (5), the full pure derivative and the complete outermost envelope. All denominators use directional rounding on a \(2^{-192}\) grid.
 
 Formula (6) bounds the material numerator in (3). Converting it to a full fractional operator on a common optical interval requires the actual two densities, the shift to the midpoint angular label and the chosen physical cutoff. The finite matching and complete nonlinear problem retain the other terms of their original operators.
+
+## 5. Actual angular and time derivatives of the numerator
+
+The complex input for fixed real material time is the **whole .0003 core table** in the [direct complex physical observation](2026-12-09-e68bc6c3-R627-direct-complex-material-coefficients.md). The .00030001 selection includes the root uncertainty. Its northern row on physical width .00114 gives
+\[
+ |\widehat B|<3.852408,\qquad |H|<.036445105,\qquad
+ |D_\pm H|<1.823234824 .
+\]
+At fixed material time take the input-label strip \(|\Im u_i|\le.00028\). Section 1 of R629 includes both the continuation down the incoming foot and the backward continuation along the opposite foot in that single physical strip. The complete pure term costs less than \(2.82\,e^{1062(.00114)}.000002106781\): the angular polynomial \(h_3\) has physical degree at most 1062 and its real modulus bound is the measured one on this entire core. The maximum principle for \(z^{1062}h_3(z)\) on the unit disk and its exterior counterpart give the stated exponential strip bound. In R629 (16) use \(t^{-2}R_c\le(4/35)(l_1+1.823234824)\), by its exact kernel. The remaining terms use \(|H|\le.037796969,\ |H_\theta|\le.157697888,\ |Q|>.0805\) and the above \(\widehat B,B_3\). Their sum gives the uniform complex fixed-time bound \(|N|<185.671\), also valid for its root limit \(N_0\). Each choice of one-sided trace at the material join has this bound. Thus for \(d(t)\) equal to the right side of (6),
+\[
+ |\partial_{u_i}(N-N_0)|_{t}
+ \le \frac{e\,d(t)}{.00028}\log\frac{372}{d(t)} .                     \tag{7}
+\]
+Indeed the real supremum is at most \(d(t)\), while the full strip bound for the difference is 372. Apply three lines in both half strips, then Cauchy's formula on radius \(.00028/\log(372/d(t))\). This radius lies in the strip throughout the stated material interval.
+
+For the actual derivative along the incident foot put \(D=u/t\) in the scalar moment notation of §§1–4. From \(D=-2c/5+tD_2\) and (5) it follows that \(|D'|<132.73,\ |u'|\le S_1+t|D'|<4.297\). The cubic term in (2) is \((5/16)tD^3 f(u)\) with \(f(u)=(4+3u)/(1+u)^2,\ f'(u)=-(5+3u)/(1+u)^3\). If \(k_i,k_o\) are the two actual densities then \((\log(k_i/k_o))'=-\Delta\): here \(k_i'/k_i=-H\) and \(k_o'/k_o=-H+\Delta\) along this same foot. The final ratio term of (2) consequently contributes at most
+\[
+ \frac9{16}\,\frac{e^{m} R i_1^2}{\sqrt t}
+       +\frac14 e^m R i_1^3 |u'|\sqrt t,\qquad m=(2/5)Rh^{5/2}.
+\]
+Differentiate the first four smooth terms of (2) directly with the derivative bounds in §4, and include (5) and the displayed cubic and ratio costs. On every smooth piece the full result is
+\[
+ |\partial_t N|_{u_i}\le 11.644/\sqrt t+14294+
+       \tfrac14 J_H (t_k/t)^{7/2}{\bf1}_{t\ge t_k}/t.                \tag{8}
+\]
+The jump of \(N\) itself is \([B_{\rm all}]_k\), with modulus bounded by \(J_B\).
+
+For the inverse time change restrict to real points of this same core with optical distance to the north \(0<s\le s_0=.0000038249\). Use \(u_i\) for the incoming endpoint label, \(u_o\) for the other endpoint label, removing its fixed translation. Then \(|u_o-u_i|=6s\) and \(r_j=k_j/(\bar Q_N\psi_N'(u_j))\). R629 and the actual northern real endpoint jets give
+\[
+ r_i>.95443,\qquad |\partial_{u_i}u_o|_t=r_o/r_i
+    \le e^{m+\kappa s_0}<1.000086,\qquad
+ \kappa=6(3.364)/.9015611125 .
+\]
+The first inequality uses \(\bar Q_N<.919528,\ \psi_N'<1.139416560\) and \(k_i\ge e^{-H_m h}\). In physical coordinates \(X=3\theta\), the input inverse has \(\partial_{u_i}\theta_t=1/(3r_i Q(t))\). Composing with R629's exact backward Jacobian cancels \(Q(t)\) before taking the modulus, so
+\[
+ |\partial_{u_i}\log k_o(t)|\le h H_x e^{H_mh}/(3\cdot.95443\cdot.0805)<.000175 .
+\]
+The other-label factor and the real \(\psi_N''/\psi_N'\) bound give
+\(|\partial_{u_i}\log d_o(t)|<3.73181\); this applies to all preceding material times on the same real ray because the inward optical distance increases. The root-normalized ratio from (3) yields
+\(\bar d_o/d_o\le \exp(2(l_m+H_m)h+2\kappa s_0)<1.00560\).
+At fixed \(t\), integrate the logarithmic angular derivative under \(s=(2/3)t^{3/2}\bar d_o\) to obtain \(|\partial_{u_i}s|_t\le 3.73181\,s\). Dividing by \(\partial_t s=\sqrt t\,d_o>0\) proves
+\[
+                    |\partial_{u_i}t|_s<2.502\,t .                    \tag{9}
+\]
+The fixed midpoint label at fixed \(s\) differs from \(u_i\) by the fixed translation \(\pm3s\). On each smooth patch (7) plus \(2.502t\) times (8) therefore bounds its angular derivative of \(N-N_0\). Across the seam the additional jump is \(J_B\); the original \(N_0\) is continuous. With normalized angular measure, its contribution to the integrated angular total variation against any nonnegative weight \(v(s)\) is at most
+\[
+ J_B\int v(s_k(u))\, |s'_k(u)|\,du/(2\pi),\qquad
+             |s'_k(u)|\le3.73181\,s_k(u).
+\]
+This is the one-dimensional area formula on the analytic material-time seam graph. Only seam values inside the observed optical interval enter the integral. Translation by \(\pm3s\) on each angular slice preserves its total variation. The new 11 directed checks in the same integer source cover (7)–(9) and their numerical constants. The remaining density factors in (3) have their own variation, and the complete two-carrier first insertion must use them.
