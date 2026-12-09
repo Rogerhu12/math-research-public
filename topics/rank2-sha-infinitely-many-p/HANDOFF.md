@@ -39,3 +39,9 @@
 真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
 
 实际同步：2026-12-09 18:11:32 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **992cdc54f0fa35f17d8817c7fb3700f49346238e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1550补证：The original integral Galois difference on simultaneous opposite division towers
+
+用同一固定 G 和共同相容 CRT 除点，将全体单塔四阶门准确提升为真正混合塔的对角整差分；支付全部 parent Euler 因子、其他 wild 分量的整可逆性及真实 ρ_i 迹，相容三级原像均为实际 S 整数。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
+
+实际同步：2026-12-09 18:18:31 UTC，Actions run 48372182266 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a238b2d6166edb55b4ad9309eb86e3dab76849cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
