@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field**（已证明）：[完整证明](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)。固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。
+
 **R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level**（已证明）：[完整证明](results/R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level.md)。原E[2]实际不可约三次域F的普通调节子R_F直接控制完整原高度：令R=1+R_F、B=log(2|discF|denJ)，则h(J)≪RB log(2+RB)，绝对有效且无MW秩或K前件。以原不变量三次式的导数γ扩充maximal-order单位格，余体积R_F log|Normγ|；有界指数的successive-minima基给BW高度乘积线性R_F与系数O(logM)，保全部分母。整J时unit rank r=1/2给每个实际p^a≪R^(1+1/r)log(2+R)；r个独立小unit高度≤L给p^a≪(1+L)^(r+1)log(2+L)。原F=Qroot(x³+ux+1)例得log²u·loglogu层界。所有实际层积N保真Cartan合成域次数d_T；类数公式另给h_F h(J)≪sqrt|discF|·log⁴|discF|。旧纯判别式排除不重计；任大原调节子与孤立首层仍开。
 
 **R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。 精确去重：该支整J已由R1837以R=p排所有充分大p，故本条新首层排除只计非整分母支；非整R1837还含全部pole，未自行清空。
@@ -37,6 +39,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 ## 2. 仍须证明的原命题
 
 **G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。 已另排所述固定三次norm分子、真实3处三循环的全p子族，允许U₃任大；任意分子是否通过这些norm测试仍是实际限制。 对|num J|奇平方的全族，原p≡1(12)已在两外实区间全部排，中间区间仅余五个固定非CM值的degree-one超奇异素；这种密度零尚不排孤立任大p，其他分子和p剩余类仍在。 新三CM接触另完整排0<J<1728、A=5x²的全部p≡1(12)，并把A=10x²限于p≡13(24)、3∤A的两条固定有理值同余；此子族缩小不覆盖一般分子。
+
+固定二分域的实尖点部分现已由[全实际层积的实处界](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)支付，含任变非整分母：若仍有任大N，则log⁺|J|/h(J)≪_FlogN/N，分母必须占几乎全部height。剩余需处理该有限实区域以及变化的原F，不能把固定正实份额当作所有原曲线。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 

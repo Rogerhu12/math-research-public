@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：real_cusp
+
+**R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field**（已证明）：[完整证明](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)。固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。
+
+根全文核真pole双根差、q|Δ_F亦N整除、2/3非pole费用13/8、真maximal-order基与class主化、β高度与≤5个BW logarithms、共同全N不误成新层。补强非整H≥(N/2)log(N+1)，从而无d_T损失；固定F无限例由θ²+sθ族的degree6 j与实根convergents给出，非整及非CM逐项支付。未宣称这些普通曲线有任一异常p。
+
+本次实际同步：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

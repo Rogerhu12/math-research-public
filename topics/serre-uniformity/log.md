@@ -136,3 +136,8 @@
 原E[2]实际不可约三次域F的普通调节子R_F直接控制完整原高度：令R=1+R_F、B=log(2|discF|denJ)，则h(J)≪RB log(2+RB)，绝对有效且无MW秩或K前件。以原不变量三次式的导数γ扩充maximal-order单位格，余体积R_F log|Normγ|；有界指数的successive-minima基给BW高度乘积线性R_F与系数O(logM)，保全部分母。整J时unit rank r=1/2给每个实际p^a≪R^(1+1/r)log(2+R)；r个独立小unit高度≤L给p^a≪(1+L)^(r+1)log(2+L)。原F=Qroot(x³+ux+1)例得log²u·loglogu层界。所有实际层积N保真Cartan合成域次数d_T；类数公式另给h_F h(J)≪sqrt|discF|·log⁴|discF|。旧纯判别式排除不重计；任大原调节子与孤立首层仍开。
 核验与边界：完整亲核原二分域多项式、6次幂缩放与den参数、惯性2核、γ-unit格及Cramer系数、近根比、非零对数、全部实际层与两signature。published BW 精确常数/参数由Wüstholz本人2002§5核实；Louboutin2001Th1(1)原文核度3 residue，Pastén2026仅作灵感而未作黑箱。证明独立付清所需arch情形，scope不重复R1837/R2090判别式界。
 实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
+
+2026-12-09 08:20:54 UTC / Astra-serre-272e3495-20261206：results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md完整证明及接续记录同步。
+固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。
+核验与边界：根全文核真pole双根差、q|Δ_F亦N整除、2/3非pole费用13/8、真maximal-order基与class主化、β高度与≤5个BW logarithms、共同全N不误成新层。补强非整H≥(N/2)log(N+1)，从而无d_T损失；固定F无限例由θ²+sθ族的degree6 j与实根convergents给出，非整及非CM逐项支付。未宣称这些普通曲线有任一异常p。
+实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
