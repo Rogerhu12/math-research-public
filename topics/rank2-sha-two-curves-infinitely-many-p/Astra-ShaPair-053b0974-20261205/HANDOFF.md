@@ -24,7 +24,7 @@ R135–138完整证明、提交及评论在截至141归档和结果索引。135�
 
 第141（2cec1a1cd1809889b66b439b83ce05d81ae76596，issue85评论7535530171）：经真实[1+i]提升给x([α]P)/x(P)^Nα的固定自反Bα平方公式，保提升后的额外dyadic标与两个相反参数。两固定norm5同源的比值H在中心恰1，其完整unit Mellin级数是原级数乘常数项±4i的整单位，故真实理想相同。原M₂又等于这四个固定线性因子的全部原旧点高阶jets的确切p进极限，保所有阶乘、Igusa因子与nonunit余项。没有证明完整极限对无穷p非零。
 
-第142：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
+第142（15c897e2fde2b1e3bc0e8de709d01dc3522cb1d9；issue评论待补）：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
 
 ## 正在继续的准确接口
 
@@ -46,11 +46,11 @@ R128同一弦c(Q,D)给A+=h(−D)、h(D)h(−D)=363^N、(A+A−/K*)^N=1；仅p∤
 
 source52 run48190178298/job147915634200两库真实partial clone/pull成功；root已完整读日志，两树clean、三规则不变。[回执](notes/source-sync52-and-the-lemniscatic-comparison-20261208.md)。下次公/私actual pull须在2026-12-09 00:49:44/00:52:29 UTC前。每次pull后比较规则blob，有变只读差异立即执行。
 
-native最近23:37:06仍不可用；恢复即重建两库partial checkout并优先git。至少每小时两库真实pull；API fresh-parent读取不算pull。非快进立刻pull --rebase再推，禁force。native不可用按根17用小文本API回退、fresh parent和own-H lease。23:18:01 REST403后全组退避保稿继续，23:34:19根单probe恢复。
+native最近2026-12-09 00:23:31仍不可用；恢复即重建两库partial checkout并优先git。至少每小时两库真实pull；API fresh-parent读取不算pull。非快进立刻pull --rebase再推，禁force。native不可用按根17用小文本API回退、fresh parent和own-H lease。23:18:01 REST403后全组退避保稿继续，23:34:19根单probe恢复。00:16:35 R142已提交但issue评论遇secondary写限流；约00:25子代理单次读取又遇core403，全组暂停Git保稿继续。00:35:06根单probe读已恢复。source53请求为下一次双库实际pull，须等日志才记成功。
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。00:15全题前缀仍九issue；issue84复读205条，末条为本会7535244192，无外会新增。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: b0cbb4dd16dbcb05adb22dbef272b038cf99a4ae
-- api_fallback_checked_utc: 2026-12-09 00:16:28 UTC
+- api_fallback_checked_commit: d906e7a11b822ddaca78fbf6b6832b846edd526b
+- api_fallback_checked_utc: 2026-12-09 00:35:12 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
