@@ -31,7 +31,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## C exact jet extension
 
-The broad-shoulder whole cap now has 12 true joined-parent updates. Independent 636×512 focal ratios .972365/.989937, two-foot ratios .974096/.974129, sampled D 10.044773 and log-Gram .197062 (r=1.01). Global tube and 1ppm open. Two positive complete material changes have determinant >.9373 and held peak .201439 on 94,464 sites; clamped curvature-feasible radial comparison follows. [Actual cap, coefficients and runs 48298172390/48300291857](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md).
+Broad-shoulder cap: joined 12 updates, independent signed focus .972365/.989937 and both ball tables <.975, point D10.044773. New marked radial target 48300858666 has full |K|<.949999945 at working r1.01. Frozen-target 15 true XYZ updates 48303493178 reach independent log .176002/RMS .119291/D10.036474 but newly localized focal ratios 1.058309/1.026668. Continuing these actual coefficients with pure second jets; new compatible quintic/true Fourier-edge soft geometry 48304160070 independent. [Results and retained artifacts](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md).
 
 ## D cap　Bour 闭环的全局共同度量
 
