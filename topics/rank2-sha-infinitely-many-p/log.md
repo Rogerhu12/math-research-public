@@ -87,3 +87,7 @@
 2026-12-09 15:42:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1544补证：原坏条件在全部混合 Fourier 层上的联合整性测度。将原五因子定义在同一全混合 residue 系统，若某 ordinary 标记的原 $h_p\ge4$，则每个混合层和每个索引在该位都整。完整 gcd 分层及自由变量计数支付非单位、零格和 $p\mid\varphi(Q)$，未除去未付的辅助群阶。任固定辅助单位格的有界性反过来已等价原坏条件，其真实两类 Euler 在极点均非零。这给共同的多素数算术测度；复有限阶极限仍继续构造。完整源稿已逐字收录正式证明。
 
 2026-12-09 15:42:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：固定除点上的两张原椭圆解式矩阵与真 Hecke 分子。把原虚 Artin 周期定为整数基下 $p^{-c_m}$。固定648旧点函数的乘性 group determinant 恰等原线性塔临界值，并给其完整 local different 加 normal-basis index。仿射矩阵的所有本原 additive resolvent 满足 $v_p(q^{-n}S)\le-p/(p+1)$，一级取等且 determinant 赋值为 $p^2+p$；由同一原角色得到 $D=(q^{-j}S)^{-p^j}$，逐 prime 的真实幂剩余 Euler 恰为原 Hecke 分子。尚须估计此 L 值并与指定严格像的整 Fitting 比较。完整源稿已逐字收录正式证明。
+
+2026-12-09 15:42:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545。在全部原 balanced 七族上保留每个真实 ordinary Euler、共同旧测试和周期，给单个 unit 筒的原 global Godement 公式。中心 logarithm 代表使全内层逐行精确抵消，仅剩两条 outer annuli；下层七相位给实际 $\pi^2$ column，同一整对称线上的完整 section 满足 $\min(2m,\mathrm{cont}\,\mathcal H_m)=\min(2m,\inf_\nu v_pJ_\nu)$。无界层全部 $p^{2m}$ 整除与原通常主部无限等价；同时明确共同源投影的 carry，未把两个单槽先当独立有界周期。跨 study primes 的真实 section 非零继续。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 15:42:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

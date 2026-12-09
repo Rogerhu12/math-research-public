@@ -33,3 +33,9 @@
 把原虚 Artin 周期定为整数基下 $p^{-c_m}$。固定648旧点函数的乘性 group determinant 恰等原线性塔临界值，并给其完整 local different 加 normal-basis index。仿射矩阵的所有本原 additive resolvent 满足 $v_p(q^{-n}S)\le-p/(p+1)$，一级取等且 determinant 赋值为 $p^2+p$；由同一原角色得到 $D=(q^{-j}S)^{-p^j}$，逐 prime 的真实幂剩余 Euler 恰为原 Hecke 分子。尚须估计此 L 值并与指定严格像的整 Fitting 比较。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 15:42:08 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5672fdb461e7e81ab9bb800bf148401e0b144cf4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1545：普通素数的完整七族 theta 与精确剩余两环
+
+在全部原 balanced 七族上保留每个真实 ordinary Euler、共同旧测试和周期，给单个 unit 筒的原 global Godement 公式。中心 logarithm 代表使全内层逐行精确抵消，仅剩两条 outer annuli；下层七相位给实际 $\pi^2$ column，同一整对称线上的完整 section 满足 $\min(2m,\mathrm{cont}\,\mathcal H_m)=\min(2m,\inf_\nu v_pJ_\nu)$。无界层全部 $p^{2m}$ 整除与原通常主部无限等价；同时明确共同源投影的 carry，未把两个单槽先当独立有界周期。跨 study primes 的真实 section 非零继续。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
+
+实际同步：2026-12-09 15:42:12 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae8dea3d6628235d70580427aed3b1eefab39125**；相对前次已读提交，根 README 与本课题 README diff 均为空。
