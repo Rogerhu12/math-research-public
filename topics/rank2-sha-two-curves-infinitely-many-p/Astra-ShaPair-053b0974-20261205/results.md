@@ -59,3 +59,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.224：完整level-raising两sign及保原diagonal的单指标
 
 [完整证明](results/R57-two-hundred-twenty-fourth-supplement-two-physical-horizontal-signs-and-square-index-translations-retaining-the-original-digit.md)。真实matched水平分支给两sign全trace，fixed整old annihilator、全Kummer/ray兼容及精确两Gaussian腿估值给两个l-new符号的实际toric非零。匹配raising sign恰2h价，未指定全away congruence class；原d在该relation中消失。另在已定quartic probe上用无分母Pauli字替换，得到a_n为unit的真单squarefree-square指标和同old-Hecke cell；逐个正multiplicity对应保留原d，并给可控相对读数。绝对origin未定。actual23754B包root全文读，完整有限transport脚本只用已登记一次结果。
+
+
+## R57.225：同两原signed完整首导的proper de Rham实现
+
+[完整证明](results/R57-two-hundred-twenty-fifth-supplement-the-two-signed-first-moments-as-proper-de-rham-classes-of-overconvergent-logarithmic-theta-products.md)。原未反向aθ,cθ两行的all-inert normalized even U_p极限精确为c_p Dλ,p f；另四quadratic条件下，完整bi-toric Poincaré seed先等于6w，再经有限fixed Schwartz slots与两实际ordinary weight1 refinements的平均构造overconvergent log-theta。全部old Euler/log项、12 units、bad U与refinement常数保留。小slope及residue计算给proper H1原E′投影恰c_pD乘固定非零微分；D0等价于该投影有dagger primitive。不是仅modp判据，也未固定p依赖的类。root全文actual35280B及BD/DLR/Coleman指定primary假设读。仍须无穷study p原类非零。

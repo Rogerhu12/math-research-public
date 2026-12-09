@@ -84,3 +84,8 @@ R223已消5处两local quotient的conductor依赖分母，并用真实相反unif
 ## 保留原截距的真实level-raising传递
 
 R224两sign的exact old annihilator已有真l-new toric NV，但也消原d；且未把这些new constituents放入全away congruence类。其单指标(3)另保原d的unit系数，同old cell全部差可由Gaussian Kummer独立指定。需独立固定至少一个physical pairing的绝对值，或构造在原d上不消失的全局关系/同曲线period比较。可控所有差、遍历全部剩余类，均容许共同origin为0。
+
+
+## 原signed首导的实际proper类跨p非零
+
+R225已在四quadratic条件的正密度p集合上把完整原D变成同fixed modular curve的proper de Rham投影；两refinements平均和全bad Euler使常数精确，D0等价于dagger primitive。需对无穷不同study p证明这两个原proper类至少一个非零。它们仍含p-adic log、study depletion和p处refinement，尚未给一个固定代数类或有限固定代数log线性组合。单个q系数非零、其它slope非零或已有无限Kummer秩不能直接排指定E′投影为0。
