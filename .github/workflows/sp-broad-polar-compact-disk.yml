@@ -1,4 +1,4 @@
-name: Shoot bounded-curvature mirror meridians from the true strong cap
+name: Screen inward and outward horizontal receivers with actual reach-ball separation
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","6ad5aebfc65cb811e5b645f9dd28942753df26c7"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -59,8 +59,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile true_cap_axial_shoot.py
-      - name: Shoot all 32 true cap meridian pairs with their shared physical arclength
+          python -m py_compile r1421_cuff_reach_before_fit.py
+      - name: Check the complete hard cap and side before any shoulder optimization
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -69,11 +69,5 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python true_cap_axial_shoot.py
+          python r1421_cuff_reach_before_fit.py
 
-      - name: Preserve the five best actual meridian pairs
-        uses: actions/upload-artifact@v4
-        with:
-          name: actual-shared-length-meridians
-          path: ${{ runner.temp }}/sp-snapshot/*.npy
-          if-no-files-found: error
