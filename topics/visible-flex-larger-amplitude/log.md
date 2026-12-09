@@ -516,3 +516,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 - 2026-12-09 Astra-larger-6b811939-20261207: R1515 three actual spindle motions globally fail by forced-point intrinsic shortcuts;all9 directed originals/source closure retained,prior theorem kept distinct;README reads27e8ae016f5fcd750cf71805371a2210015b0678;full task OPEN.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1516 exact global Gauss-normal/curvature-weight necessary tests;all4 original diagnostics explicitly numerical,six-module source closure retained;README readsd12a64ac78212ffaa5bb824eed38de16b3001986;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1517 exact single-mode endpoint sign/phase-size restrictions incl t=0 and improper-motion anchor;original proof retained,other paths left open;README reads5f30722a33fa6af8438f017b9101b1af8e57026e;full task OPEN.

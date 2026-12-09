@@ -33,3 +33,5 @@ R1514 rules out closing a nonrigid exact common-g movie while freezing all mater
 R1515 eliminates the three stated later spindle placements for their prescribed phases independently of unknown initial shoulder metric or graph topology. A forced real point gives an intrinsic shortcut shorter than the same hard labels' later chord. Different hardware,registration or schedules remain new problems;this is not a global impossibility theorem for the task.
 
 R1516 adds exact boundary-normal/curvature-distribution necessary conditions for cap fillings. The four archived numeric applications do not supply continuous directed error control and are not strict global exclusions. Any passed moment bound still leaves full spatial Gauss-Codazzi/pole/metric/tube obligations.
+
+R1517 restricts the pure one-mode vertical witness at k2 and specified compensated k>=3phase under exact endpoint sign compatibility. It does not exclude different nonlinear positions or arbitrary common-g intermediate paths,and gives no approximate-metric sign theorem.

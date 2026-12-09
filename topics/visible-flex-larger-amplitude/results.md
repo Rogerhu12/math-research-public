@@ -149,3 +149,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1516 — full normal-height law and curvature-weight necessary tests
 
 [Complete proof](results/R1516-boundary-gauss-normal-law-and-curvature-weight-cap-tests.md),scripts/r1516. A global Stokes primitive determines the full law of N·e under KdA from the true normal boundary and intrinsic totalK,without Gauss injectivity/hemisphere or monotone-longitude assumptions. For K>0 the metric law of1/K yields quantile projected-area bounds;the vector inequality |V0-tV2|<=integral|1-tK|dA permits signedK. All4 original OSC returns remain numerical diagnostics with explicit unproved directed errors. Complete three-package/six-module literal source closure retained;zero scientific reruns. No sufficient filling/whole-task claim.
+
+## R1517 — signed-curvature compatibility bounds a compact angular mode
+
+[Complete proof](results/R1517-single-mode-signed-curvature-and-phase-displacement-bounds.md),exact original9803b627. Polarized Jacobi endpoints have explicit II signs,including t=0;an exterior positive-K anchor handles improper ambient registration. Last-maxima inequalities bound the vertical k2 witness by.125D0 and the entire SPECIFIED compensated k>=3phase by<.137D0. Other k2 marks,approximate-g families and arbitrary other intermediate paths are not excluded. Nonlinear finite compact branches are outside the pure-mode physical ansatz. Full task open.

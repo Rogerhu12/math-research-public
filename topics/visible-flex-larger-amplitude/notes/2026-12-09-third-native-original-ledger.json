@@ -62,6 +62,18 @@
           "27e8ae016f5fcd750cf71805371a2210015b0678"
         ]
       ]
+    },
+    "R1516": {
+      "commit": "49258dae403bbc28fb3ac3aac70b2861c4366d55",
+      "run": 48403619318,
+      "job": 148659772381,
+      "topic_bytes": 199869961,
+      "reads": [
+        [
+          "2026-12-09T20:58:23Z",
+          "d12a64ac78212ffaa5bb824eed38de16b3001986"
+        ]
+      ]
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -86,7 +98,11 @@
     "whole_closed_newton_all_returns": "ce8b96b77b9bc1e902399ad65b17ea9be88d4faf",
     "whole_closed_newton_artifact": 16333637980,
     "whole_closed_newton_artifact_bytes": 6693,
-    "whole_closed_newton_status": "All6 closed physical words/84Newton steps completed. Independent213x220 Gram .3235255..456855,CDcloud34.29..59.53,support-.101..194. Failed;sampled marks and image quadrupole diagnostics do not certify alltime material/reach/image."
+    "whole_closed_newton_status": "All6 closed physical words/84Newton steps completed. Independent213x220 Gram .3235255..456855,CDcloud34.29..59.53,support-.101..194. Failed;sampled marks and image quadrupole diagnostics do not certify alltime material/reach/image.",
+    "translated_meridian_pulse_source": "07e4492e6c936c4c14e0b94d4282e0ec6f9214b2",
+    "translated_meridian_pulse_full4800plus18": "bb16cccb22b6713ba90a72af8ff81a837992612b",
+    "translated_pulse_scope": "E=1 only;2204samplemarks>.2,zero combined sampledcurvature/support/macro passes;macro minCD16.6587.",
+    "next_speed_redistribution": "Fixed support and three exact moments integral f=integral f cosalpha=integral f sinalpha=0;full F/G and whole geometry remain unpaid."
   },
   "osc": {
     "whole_roof_proof_and_volume_source": "5273aaf13c35752f3ab6517f7abc57eedb2239b8",
@@ -111,7 +127,30 @@
     "full_area_correction": "Convexity of the section is unnecessary and not presumed;regular inner parallels,positive support,radial degree one justify signed turning number and area formula.",
     "new_actual_exterior_source": "1322d53ff998d1522b770caadb206e00493f650a",
     "new_actual_exterior_trigger": "4b50bbda05ad37841e2b86f9feea807dfcfc1bf8",
-    "new_actual_exterior_status": "Independent changed-body72controls/side-phase x18steps with4heldout phases;pending actual returns."
+    "new_actual_exterior_status": "Complete72x18 andheldout budgets;G7.668/7.074 and hugeC,failed.",
+    "new_actual_exterior_run": 48402769622,
+    "new_actual_exterior_job": 148656704423,
+    "new_actual_exterior_read": [
+      "2026-12-09T20:53:19.608067057Z",
+      "388a91c3940132c0b2e65d4b5fd0da0db0c27bf1"
+    ],
+    "complete_recent_cap_and_exterior_receipts": "9df78789151d20a4a8c5474eb27e8a17bf5b6ae2",
+    "different_flat_cap_source": "da80e4cc453d03807c056087a2f894343171552b",
+    "different_flat_cap_trigger": "74beec0582e58f6856451df594024b387a9e35e5",
+    "different_flat_cap_run": 48403921389,
+    "different_flat_cap_job": 148660874925,
+    "different_flat_cap_read": [
+      "2026-12-09T20:59:29.941028297Z",
+      "eff1370689409508dcf41af1eb2d9fcc24a1dd52"
+    ],
+    "different_flat_cap_scope": "Five states230physicalcontrols/side22steps complete. Independent53x46/sector and9times:worstG.191294/.085774,C4.4825,initial2Rmax2.83964,minsupport.25477;failed.",
+    "finite_Herglotz_run": 48404577061,
+    "finite_Herglotz_job": 148663192091,
+    "finite_Herglotz_read": [
+      "2026-12-09T21:02:56.104648310Z",
+      "635829b6a3af216890c89f8a8264c41e8d5cc46c"
+    ],
+    "finite_Herglotz_scope": "R1427 actual pair identity has support-sum weight. All128x150/256x320 budgets complete,positive sleeveprice at .12 and.4;volume/flux comparisons remain numerical."
   },
   "glo": {
     "new_lapse7_and_PMP_jointLP": "56253e8bc8ce246ee9d6e657f45d8e107297853e",
@@ -144,7 +183,16 @@
         "2026-12-09T20:47:10.847499160Z",
         "422cf8e3e4cb51baa5a5206430cc82b5e709f52b"
       ]
-    ]
+    ],
+    "pole_geodesic_27word_two_clock_originals": "a98c5d3e1258140635060523efbef6ea8b2c0ff0",
+    "pole_geodesic_original_bytes": 68238,
+    "whole_open_collar_and_pole_adapter": "ca5f552af4f00dc499c20073329837232752403e",
+    "whole_adapter_bytes": 52740,
+    "pole_geodesic_scope": "Two original27word grids and original brentq failure retained. New positiveK/PMP/projection necessary gates pass numerically for actual changedg;fullspacecaps pending.",
+    "adapter_budget": "Bothsides96x512x192 and160x960x384 complete;mincollarJac>.9676,endcircleJac>.5946,Kmax2.569426,boundaryr errors .00335 to .00007048,kgerrors .00815 to .001203 are numerical."
   },
-  "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged."
+  "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
+  "operations": {
+    "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun."
+  }
 }
