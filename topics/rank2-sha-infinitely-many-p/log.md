@@ -239,3 +239,7 @@
 2026-12-09 03:53:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1479。固定π1296=π−48的完整12维旧三型e0/e′0，真tame ±1分支保ω、δ号和普通parent；手工E1尾界证E1296解析rank1，P0非挠，η(3z)^8高因子中心正。CST双原始Gauss与同Katz分支接BDP，得M1(e0)=−M−1(e′0)≠0，仅保origin非零单位不宣称代数比例。qs=1+sj的真实J′(0)=−M1，norm5固定q的深偶幂给非零除幂极限；若5环频率有限则smooth contragredient与a5=0迫even值零或定模，矛盾，故真实5导子无界。此M1在非平tame分支，仍须原225标记的真正桥接。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 03:53:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 03:56:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1480。真有理四元数I逐坐标交换λ/λbar赋值，保Hurwitz格、primitive及完整旧权，故全旧split射线的V_N在所有N上均为unit。J=b I b^-1保每个坐标赋值、翻w并固定−Nx/(2Ny)，全部异常右列因而逐项相消，去掉R1477安全坐标假设。两left帽保真初值和零总权，任意n⊥ℓ、d≥1给V_nℓ^d/V_n²=Vℓ^[c(n)B_d]于完整Fℓ×；B_d模ℓ−1就是#E(Fℓ^d)/#E(Fℓ)。全混合塔仍同一个native残余，非零私素必在别的旧射线。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 03:56:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
