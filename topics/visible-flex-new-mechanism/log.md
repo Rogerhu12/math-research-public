@@ -218,3 +218,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 复用已严λ3/初桥，Volterra范围扩至A≤1/8000，逐区界ρr/V；前199宽接缝全导<.3，初桥<1.8，所有n≥200 log接缝以单调指数尾界。R∞<.9981、全经长<.0003、追加高<9e−10；原已严盖接此真尾仍可用r.35/D<3.462闭壳。新256bit显式常数核唯一触发，待实际回执；没有把原管移给改形后继。
 
 2026-12-09 15:35 UTC：Γ20第17物整盘1717正Jac叶、自由径规85全区间0余。48337766892/J148423433615/art16301047269。[证明](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。
+
+### 独立审计后的量词细化
+
+B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须加sqrt(ε)sqrt(1−R∞²)，已补切弦/椭球证；全平领固定及精确等距时才保原Ltail项。C独立核Cauchy/Duhamel与真adj，整锥排pole明确只指terminal斜率参数在每个传递界面，不冒径向f处处无零。核心cut区间、线性平尾价及厚参考不变。

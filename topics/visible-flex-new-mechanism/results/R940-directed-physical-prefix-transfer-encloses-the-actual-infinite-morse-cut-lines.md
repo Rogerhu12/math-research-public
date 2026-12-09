@@ -61,7 +61,7 @@ The initial number of uniform central panels was 512 per join. Analytic-disk sub
 
 ## Why this encloses the whole infinite line
 
-The infinite-cone theorem supplies p_7/f_7=m+xΛA_7 with x in [4/5,9/10]. This calculation propagates both endpoints together. At every cell and join, the two affine denominator intervals have the same strict sign. This excludes a projective pole on the entire intervening interval.
+The infinite-cone theorem supplies p_7/f_7=m+xΛA_7 with x in [4/5,9/10]. This calculation propagates both endpoints together. At every cell and join, the two affine denominator intervals have the same strict sign. This excludes a projective pole over the entire interval of terminal-slope parameters, at each specified transfer interface. It does not assert that f has no zeros at intermediate physical radii inside a cell; that stronger statement is neither needed nor claimed.
 
 Each exact transfer has positive determinant, so its projective map is increasing on that pole-free interval. The hull of the two returned endpoint intervals therefore encloses every admissible terminal line, including the unique flat infinite line. A finite Dirichlet or Neumann termination is not used in this argument.
 

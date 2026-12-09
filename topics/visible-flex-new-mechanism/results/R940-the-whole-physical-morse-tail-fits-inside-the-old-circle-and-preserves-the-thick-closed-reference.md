@@ -163,7 +163,14 @@ For any true flat linear field on this tail,
 \tag{11}
 \]
 
-For any actual embedding with relative Gram error at most ε and the outer flat circle fixed, the height of the same cut material point relative to that circle is at most sqrt(1+ε)L_tail. These are genuine constraints from the fixed material meridian length.
+If the entire outer flat annulus stays in its fixed plane, any actual embedding with relative Gram error at most ε has cut height at most sqrt(1+ε)L_tail. If only the installation circle r=1 is fixed pointwise, the valid general bound instead is
+
+\[
+ |F_z(r_c,\theta)|\le\sqrt{1+\varepsilon}L_{\rm tail}
+       +\sqrt\varepsilon\sqrt{1-R_\infty^2}.
+\]
+
+To prove the additional term, take the straight material chord tangent to the inner circle r=R_infinity. It stays inside the flat annulus, has midpoint at the chosen inner-circle point and endpoints fixed on r=1. Its original length is 2sqrt(1−R_infinity²); the image curve has length at most sqrt(1+ε) times that. The ellipse inequality for a curve with these fixed endpoints bounds its height above the plane by sqrt(ε)sqrt(1−R_infinity²). Then add the length bound on the actual tail meridian. At ε=0 this argument forces the entire flat annulus to remain planar. The stronger L_tail-only statement is not asserted for a merely approximately isometric, otherwise free outer annulus.
 
 Equation (11) does not prove that every nonlinear continuation is small. It does explain why the latest numerically returned modes, whose cut heights are −1 and about .853 after whole-field normalization, do not by themselves provide a usable macroscopic displacement scale.
 

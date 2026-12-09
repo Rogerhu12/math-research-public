@@ -62,7 +62,7 @@ Let K bound the matrix infinity norm on that disk. The fundamental matrix P with
 
 The interval Taylor matrices are multiplied in physical order. A separate Duhamel bound, ε_A exp(integral ||A||+ε_A), adds the true germ and endpoint-sliver discrepancies. Thus every accepted matrix encloses the actual smooth join, including all evaluation and truncation errors.
 
-The true join is traceless, so its determinant is exactly one and its adjugate is its inverse. The two terminal endpoints of the proved infinite cone are propagated together. At every cell and join, both affine denominator enclosures must have the same strict sign. This excludes a projective pole anywhere between them. Since the true transfer determinant is positive, the two propagated endpoint intervals then enclose the whole cone image.
+The true join is traceless, so its determinant is exactly one and its adjugate is its inverse. The two terminal endpoints of the proved infinite cone are propagated together. At every cell and join, both affine denominator enclosures must have the same strict sign. This excludes a projective pole between those terminal-slope parameters at the specified transfer interface. It does not exclude radial zeros of the field inside a cell. Since the true transfer determinant is positive, the two propagated endpoint intervals then enclose the whole cone image.
 
 No conclusion about the numerical width or success is made before the native return. This finite certificate still does not supply an all-angular inverse, a nonlinear family, or the required common-metric macroscopic closure.
 
