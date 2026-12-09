@@ -79,7 +79,11 @@ def main():
     if not mr["complete"] or not ir["complete"]:raise ValueError("the joint parent did not finish")
     path=(mbase if mr["accepted"] else ibase).with_suffix(".npz")
     with np.load(path) as f:w,h,z,t,knots=[f[k] for k in ("final_six","final_common_two","material","phases","real_knot_times")]
-    ep=ir["directed_endpoint"]
+    ep=ir["directed_endpoint"].copy()
+    [proof]=Path("true-gaussian").glob("*.json");strong=json.loads(proof.read_text())
+    if strong["physical_update_runs"]!=[48274102493,48279781125,48281844062] or not strong["complete"]:raise ValueError("incorrect directed parent")
+    ep["D0_upper"]=str(min(Q(ep["D0_upper"]),Q(strong["D0_upper"])))
+    for key in ("image_lower","material_lower"):ep[key]=str(max(Q(ep[key]),Q(strong[key])))
     def parent():
         return dict(accepted=1),w,h,z,t,knots,dict(diameter_upper=ep["D0_upper"],material_lower=ep["material_lower"],image_lower=ep["image_lower"])
     fresh=dict(first.__dict__,source=parent,pressure=SimpleNamespace(IntegralPressure=JointPressure))

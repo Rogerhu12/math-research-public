@@ -28,7 +28,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## C exact jet extension
 
-[真16层全向量环面与逐材全部时对](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。303时×3108材，全部时对和每对全部材料方向共同价；第16实体收半步，真实log谱.14409341→.14371797、整时对半对数.13116902→.12844744。全局最后增量Lip<.270312，真D0<9.552291、δmat>2.904839、δE>1.138350；有限焦/普通/异号.998830/.998450/.998462。连续全管及固定g精化仍欠。原15层的双积分平行实物在最佳焦处撞远足；现以实际新16层重建格间峰及两时间同材位置。
+[真16层全向量环面与逐材全部时对](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。303时×3108材，全部时对和每对全部材料方向共同价；第16实体收半步，真实log谱.14409341→.14371797、整时对半对数.13116902→.12844744。全局最后增量Lip<.270312，真9.45711093<D0<9.55229019、δmat>2.92052530、δE>1.13835084；半时123焦严<.994608，普通及异号尚余524/637未决。连续全管及固定g精化仍欠。原15层的双积分平行实物在最佳焦处撞远足；现以实际新16层重建格间峰及两时间同材位置。
 
 ## D cap　Bour 闭环的全局共同度量
 

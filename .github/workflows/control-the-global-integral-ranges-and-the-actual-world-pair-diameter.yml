@@ -50,6 +50,12 @@ jobs:
           run-id: ${{ steps.parents.outputs.contact_run }}
           name: actual-independent-grid-of-the-returned-world-at-focal-spectral-and-temporal-pair-contacts
           path: topics/visible-flex-new-mechanism/fresh-contact
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48285352777'
+          name: directed-midpoint-and-true-endpoint-positions-of-the-sixteenth-physical-torus
+          path: topics/visible-flex-new-mechanism/true-gaussian
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
       - run: python scripts/r940_control_the_complete_area_and_mean_curvature_ranges_in_the_constrained_time_pair_and_three_gram_world_update.py
       - uses: actions/upload-artifact@v4
