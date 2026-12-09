@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。任原负平方Eisenstein半点、a非平方，F=Q(√((a/3)a))在全部ℓ≡17(24),ℓ<p²及ℓ≡19(24),ℓ<(p−1)²分裂，包含所有真Y素位。两原有标整Frey曲线共同4点的横坐标比恰χ_F；唯一2-Sylow的8整除差迫trace差4 mod8，结合真mod p及Hasse付整窗，坏X通过同一参考4点另付p²/(p−1)²。Pollack固定八角色form的两conductors产品均≪A0²，付sf(a)=A0≫δ p^(4−δ)，任N、任ω(a)，可无效常数。再逐项核Dahmen–Yazdani Th2：N0=384、唯一有理新形、strong irreducible、保留∆估值8/1+2e不被p除、移除处4m整除，得F3[p^g]≅E_e[p^g]。对同一真半、共同指数m=∏p^g及各已达Cartan signed poles，CRT用同一Tate符号把窗口提升m²/(m−1)²、A0≫δ m^(4−δ)，常数不依素因子数。大A0仍未排除。
+
 此前完整页面保存在[2026-12-08-GAPS-before-packet.md](notes/2026-12-08-GAPS-before-packet.md)；未付量词均保留。
 
 **R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index**（已证明）：[完整证明](results/R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index.md)。在原K≠M、p≡1(6)、h_K=1且u_K=d=gcd(12,p+1)/2、真实B在K上同源good-p靶A的明确条件下，完整环类packet等于原C_((p+1)/d)。norm(U)=Zhat×排除全部非常数一维项，JL/Deligne使非恒T_p谱≤2√p；p>4b_X²即每矩阵项正，故原packet某非平凡L值非零、整有理order缺失，付完整h(J)上界及全部非整第二层排除，不要求P0非零。固定p+1=sℓ，在一个固定split v的Eichler长度s段构造s+1真独立靶向量，原全部ℓ整除order各用≤2s真实标签强出现，剩余Fourier维≤s/d矛盾，得到原首层p≤max(v,P0(2s),4b_X²[v^(s−1)(v+1)]²)，含整数J。显式27a正平方自由twist m有b_X≤3∏q|m q(q+χ_K(q))；s=2非整输入的全有效首层界max(36I_m²,64)，整数输入再加固定短和阈。构造无限positive-rank靶说明未偷用原R rank零空分支；界仍依赖固定K/靶/level/s。

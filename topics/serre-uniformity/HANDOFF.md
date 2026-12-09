@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：endpoint_split
+
+**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。任原负平方Eisenstein半点、a非平方，F=Q(√((a/3)a))在全部ℓ≡17(24),ℓ<p²及ℓ≡19(24),ℓ<(p−1)²分裂，包含所有真Y素位。两原有标整Frey曲线共同4点的横坐标比恰χ_F；唯一2-Sylow的8整除差迫trace差4 mod8，结合真mod p及Hasse付整窗，坏X通过同一参考4点另付p²/(p−1)²。Pollack固定八角色form的两conductors产品均≪A0²，付sf(a)=A0≫δ p^(4−δ)，任N、任ω(a)，可无效常数。再逐项核Dahmen–Yazdani Th2：N0=384、唯一有理新形、strong irreducible、保留∆估值8/1+2e不被p除、移除处4m整除，得F3[p^g]≅E_e[p^g]。对同一真半、共同指数m=∏p^g及各已达Cartan signed poles，CRT用同一Tate符号把窗口提升m²/(m−1)²、A0≫δ m^(4−δ)，常数不依素因子数。大A0仍未排除。
+
+根完整读3fd21621/9223及41d29931/5208，逐式核primitive c,d整正规化、唯一4点标签identity、双isogeny在有限域的index2与mod8判据；全部真Y、a、X和系数素位单独覆盖。Pollack作者迁址新站Def1.3/Th1.4完整权与n2/length8已亲读，ξ(0)=主项1、W±≪A0²、Siegel无效性保留。Dahmen–Yazdani主源Th2/Remark3原五条件已读，刊本元数据为CJM64(2012)；残余唯一性依全部八个384有理newform且真3/5/7/13表，不仅两参考相互不同。全m旧半对应bases奇数幂保持e/ε/同F，badX的±2来自同一真Tate sign而非各p自由选号。两个agent全文/主源独核；不从endpointpower反推更高真Galois层。
+
+本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
