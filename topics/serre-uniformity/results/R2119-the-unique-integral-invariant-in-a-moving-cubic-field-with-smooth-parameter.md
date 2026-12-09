@@ -176,3 +176,81 @@ $$
 
 $$
 with an effective constant and no condition on the prime divisors of $s$. Indeed $s=1,2$ give negative polynomial discriminant $s^2(4s^2-27)$, and $s=3$ gives square discriminant. None can yield our totally real non-Galois cubic. The polynomials for positive integral $s$ are irreducible: an integral root $r$ would give $s(1-r^2)=r^3$, with $\gcd(r,1-r^2)=1$; neither $r=0,\pm1$ nor $|r|\ge2$ can satisfy it. For $s\ge4$ an isomorphism identifies the integral conjugate of $w_s=(1-\theta_s^2)^{-1}$ with a norm-one unit of $F_t$ having trace three, signs $+,-,-$, and the equation (3) with $J_s=256s^2$. Its content is 1 or 3 by the real trace lemma used above. These algebraic properties of the mark suffice for (1) and (10), independently of any exceptional representation or of a CM hypothesis for the auxiliary canonical curve. If $s\ne t$, (10) bounds $t$ and (1) bounds $2\log(16s)$, since $J_s\ne256t^2$. If one allows a negative parameter, $\theta_{-s}=-\theta_s$ identifies the fields, so the uniqueness statement then concerns the absolute value of the parameter.
+
+
+## Moving prime support with bounded cardinality
+
+The constants in the preceding argument can also be tracked when the primes dividing $t$ vary. Fix an integer $r\ge1$, assume $\omega(t)\le r$, and put
+
+$$
+ T=\log t,\qquad
+ Q_t=\prod_{q\mid 2t}\max(1,\log q),\qquad L_t=\log(2+Q_t).
+
+$$
+Retain the actual-field, integrality and dyadic hypotheses of the first paragraph, but impose no fixed set of primes on $t$. There are effective constants depending only on $r$ such that, if $J\ne256t^2$,
+
+$$
+ T\ll_r Q_t^2L_t^2,\qquad
+ H\ll_r Q_t^2L_t^3,\qquad
+ \frac N{d_T}\ll_r Q_t^2L_t^3.                                    \tag{12}
+
+$$
+In particular $T>C_rQ_t^2L_t^2$ forces the canonical invariant. This allows the prime support to move.
+
+Here and below constants may be increased to cover an absolute bounded interval of $t$, using the effective fixed-field bound already used above. The preliminary estimate $H\ll T^2\log(2+T)$, and hence the polynomial bounds for $I,P$, were absolute and did not use the prime support. If $H$ is bounded absolutely, the strictly nonzero form (11), whose one moving argument now has bounded height, gives $T\ll_r Q_t\log(2+T)$ directly by Baker–Wüstholz. Elementary inversion proves the first bound in (12), and its height bound is immediate. This includes bounded $M$.
+
+Otherwise choose the closest pair as before. The zero leading forms in (7) are already handled: $AB$ gives the canonical invariant, and $AC,BC$ allow only the pure-two case, which was bounded by an absolute effective constant. In the remaining case $L\ne0$. On expanding $\log t$ into rational-prime logarithms, there are at most $r+1$ arguments. Their logarithmic-height product in Baker–Wüstholz is bounded by a constant depending only on $r$ times $Q_t$. The degree is one and the integer coefficients have absolute polynomial size in $2+T$. Thus, uniformly in the primes,
+
+$$
+ |L|\ge \exp\{-C_rQ_t\log(2+T)\}.                                  \tag{13}
+
+$$
+
+First consider $T\le A_rQ_t\log(2+T)$, with an effective constant $A_r$ chosen sufficiently large. Elementary inversion gives $T\ll_r Q_tL_t$. The preliminary estimate then gives $H\ll_r Q_t^2L_t^3$, which is the second bound in (12). In this case the first bound in (12) is also immediate.
+
+In the complementary case the choice of $A_r$, and the absolute polynomial bound on $P$, ensure
+
+$$
+ P/t\le \tfrac12\exp\{-C_rQ_t\log(2+T)\}.
+
+$$
+Comparison of (13) with $|L|\ll I/M+P/t$ gives
+
+$$
+                         H\ll_r Q_t\log(2+T).                       \tag{14}
+
+$$
+Use the strictly nonzero form $\Lambda$ in (11). It has the same rational-prime arguments, together with $|w_A|$, of degree at most three and height $O(1+H)$. All its coefficients still have absolute polynomial size in $2+T$. Baker–Wüstholz gives
+
+$$
+ \log|\Lambda|\ge-C_rQ_t(1+H)\log(2+T)
+                  \ge-C'_rQ_t^2\bigl(\log(2+T)\bigr)^2.
+
+$$
+Its upper bound from (11) is $-T+O(\log(2+T))$. Therefore
+
+$$
+ T\ll_r Q_t^2\bigl(\log(2+T)\bigr)^2
+          \quad\Longrightarrow\quad T\ll_r Q_t^2L_t^2.
+
+$$
+The implication is the elementary inversion of $x\le A\log^2(2+x)$, namely $x\ll A\log^2(2+A)$ for $A\ge1$. Equation (14) now gives the stronger $H\ll_r Q_tL_t$ in this complementary case. Together with the first case it proves the two height and parameter claims in (12). The bound for $N/d_T$ again follows from R1838, absorbing $\log d_T$ exactly as before.
+
+For a single moving prime $q$, take $t=q^n$. On the noncanonical branch, (12) gives
+
+$$
+ n\ll \log(2q)\bigl(\log\log(3q)\bigr)^2,\qquad
+ p^{a_p}\ll \bigl(\log(2q)\bigr)^2
+                       \bigl(\log\log(3q)\bigr)^3                 \tag{15}
+
+$$
+for every actual attained prime-power level of the original curve. Both constants are absolute and effective. Thus, if the original coefficient prime itself is $p=q$, it is absolutely bounded on this noncanonical branch, for every exponent $n$. This assertion does not require $3\nmid n$, nor a positive coefficient contact; for odd $q$ the dyadic premise is automatic.
+
+More generally, for any fixed $r$ and real $B>0$, a noncanonical original exceptional prime $p$ is effectively bounded in terms of $r,B$ if
+
+$$
+             \omega(t)\le r,\qquad \max_{q\mid t}q\le p^B.
+
+$$
+Indeed $Q_t\ll_{r,B}(\log p)^r$, so (12) with a single level gives
+$p\ll_{r,B}(\log p)^{2r}(\log\log(3p))^3$, which bounds $p$. The prime need not divide $t$. These statements leave the canonical invariant $256t^2$, unbounded numbers of prime factors, and nonintegral original invariants untreated.
