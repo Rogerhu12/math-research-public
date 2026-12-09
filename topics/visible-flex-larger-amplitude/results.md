@@ -105,3 +105,5 @@
 - [R1499](results/R1499-shorter-exact-fourth-order-mother-and-its-own-tube.md): new exact2/5 mother H(2.111737,2.112060), fixed-g fourth jet and OWN initial reach>=.440,D0<4.390; all original short-mother and six-cap-moment budgets retained. Finite common-g macroscopic movie remains open.
 
 - [R1500](results/R1500-thick-eccentric-sphere-movie-and-its-intrinsic-distance-exclusion.md): an entire strong-C² sphere movie has reach>=1,D0<9.8,material>.215D0 and genuine broad-region image change; the same input has a strict registered common-metric operator gap>.240, with an exact-path re-registration obstruction.
+
+- [R1501](results/R1501-exact-rational-sign-obstruction-for-the-original-boosted-endpoints.md): both original boosted words have exact opposed/aligned positive-K witnesses, robust under small registered C² endpoint corrections and full ambient O(3). No quantitative ppm or arbitrary-registration bound; the original R1475 m* remains a separate compatible input.
