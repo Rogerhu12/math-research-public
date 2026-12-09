@@ -1,5 +1,5 @@
 {
-  "entry": "successive_anisotropic_world.py",
+  "entry": "three_true_anisotropic_slabs.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1123,7 +1123,7 @@
     ],
     "affine_conformal_rows.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_period_energy_and_both_normalized_spectral_ends_under_anisotropic_world_changes_before_the_released_torus_conformal_maps.py",
-      "cbb0d49f14035009be2b66f4e7cba0635e9b0afe"
+      "b20a7658ca8691f96cf9f2ba59a2a6b96d4b561b"
     ],
     "next_anisotropic_torus.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
@@ -1141,6 +1141,26 @@
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_material_point_curvatures_in_only_the_five_unresolved_time_slabs_of_the_independently_conformal_torus.py",
       "cb9a2ada0738c1d209973a05842b6c6dc2395b38"
     ],
+    "restricted_conformal_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_area_normalizer_on_sixteen_true_blend_subintervals_of_each_remaining_conformal_torus_slab.py",
+      "c61e84b712f2234fa2d6cf5f1de642446844b647"
+    ],
+    "restricted_conformal_remainder.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_29425_saved_focal_cells_of_the_released_conformal_torus_using_their_actual_restricted_area_and_map_clocks.py",
+      "83099f3d295cee211a05fb1080b223d3f0d283e9"
+    ],
+    "correlated_first_slab.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_complete_the_last_conformal_focal_slab_with_a_sharper_true_initial_diameter_and_area_difference_from_the_identical_first_surface.py",
+      "8f9e010ea436846f764de9d6859d465b5415fd8b"
+    ],
+    "correlated_start_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_area_change_from_the_identical_initial_surface_in_the_last_conformal_torus_focal_slab.py",
+      "b2c5ba4b58c59231cc2a50e971c6d388502afb2f"
+    ],
+    "true_diameter_cage.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_diameter_of_a_special_conformal_image_of_a_whole_spline_torus_by_separate_convexity_on_refined_control_cages.py",
+      "03b386829f44b1d9aec1e6282490218328e8db04"
+    ],
     "directed_energy_pairs.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py",
       "ec617d5c1fc48245ed74bb0cadef283a131c5c86"
@@ -1157,20 +1177,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_marked_period_and_cover_the_actual_released_conformal_tube_after_the_half_gain_ellipsoidal_world_update.py",
       "ccd0dfa3be93475c82fdde87df2fe88609fe329c"
     ],
-    "actual_focal_samples.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_test_true_material_point_curvatures_in_only_the_five_unresolved_time_slabs_of_the_independently_conformal_torus.py",
-      "cb9a2ada0738c1d209973a05842b6c6dc2395b38"
-    ],
-    "successive_anisotropic_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_anisotropic_torus_with_the_three_remaining_focal_slabs_and_both_material_motion_signs_in_the_same_world_direction.py",
-      "4ab13255db39398944ec412ce5fb5aee51b45396"
+    "three_true_anisotropic_slabs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_the_three_remaining_anisotropic_torus_slabs_with_their_own_correlated_area_and_separate_intrinsic_path_radius.py",
+      "25296a3b72ca37c6c2c17799e7d0b50012add094"
     ]
   },
   "previous": [
     16331567823,
     "bd8a372b406820ced6999bf857d71d6d5c1ebc1322ec7e0db902495948b81289"
   ],
-  "subject": "Continue the actual anisotropic half-step world with true geometry sites, signed endpoints and marked periods",
+  "subject": "Test the three remaining anisotropic slabs against their own diameter and the independently bounded short-path radius",
   "additional_previous": [
     [
       16330524883,
