@@ -1,5 +1,5 @@
 {
-  "entry": "true_shared_affine_torus.py",
+  "entry": "three_released_return_variables.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -608,13 +608,17 @@
     "true_shared_affine_torus.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_shared_hodge_and_area_increment_in_each_physical_torus_retraction_and_match_the_same_metrics_area_measure.py",
       "da4d2f3410737eb367ac052f73de9df0f69e0ec1"
+    ],
+    "three_released_return_variables.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_check_each_independent_released_torus_period_and_area_target_against_true_symmetric_world_two_jet_differences.py",
+      "8d42c55fe2b70ab9d8211c7cca8b2f14c75229e5"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Release both actual physical harmonic periods and area with the common target and check all new torus phases",
+  "subject": "Check the three independent physical torus Hodge and area return arguments on held world two-jets",
   "additional_previous": [
     [
       16179384245,
