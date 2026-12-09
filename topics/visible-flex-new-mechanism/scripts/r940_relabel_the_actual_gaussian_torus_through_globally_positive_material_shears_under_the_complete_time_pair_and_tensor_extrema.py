@@ -100,7 +100,7 @@ def main():
         fd.append(float(abs((v[1]-v[0])/4e-4-exact_slope)))
     if max(fd)>2e-5:raise ArithmeticError(("independent pullback slope",fd))
     info["physical_nonlinear_pullback_FD"]=fd
-    rec=dict(complete=False,accepted=0,shape_parent=r["accepted_parent"],inherited_directed_endpoint=r["directed_endpoint"],
+    rec=dict(complete=False,accepted=0,shape_parent=r["accepted_parent"],inherited_directed_endpoint=r["directed_endpoint"],endpoint_certificate=r["directed_endpoint"],
         baseline=[baseline,bound],solver=info,proposals=[],actual=[],marks=z[:2].tolist())
     def save():Path(OUT+".json").write_text(json.dumps(rec,separators=(",",":")))
     def chart(a,i):
