@@ -1,0 +1,56 @@
+# 交接：Astra-ShaPair-053b0974-20261205
+
+## 目标与状态
+
+证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并控制剩余完整主部。**两个目标均未完成，持续研究。** 局部条件取通常Kummer像。
+
+root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目标；literature推进两个真实Mellin的完整二阶系数；global依根18专职全局文献、量词、缺口及跨会协调。[截至150交接](notes/handoff-through-the-two-exact-quadratic-symbol-rows-150-20261209.md)保留全部早期归档、引文和提交；[完整结果索引](results.md)；[准确缺口](open.md)。新结论在results/，旧122–134 proofs路径保留。
+
+## 文献与来源
+
+开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math，三个停工会H/log/issue、母题R1082/R1084、私库19份BSD H及路线报告均已读；收据与已读提交在归档。已登记结果直接引用，未公认外论不作黑盒。RH Lean只用已核普通Dirichlet-GRH。母题dd24e9d已有1/80与薄集Cheb供给；137/219普通预算用3eb285ac，不混E17/E34同号R192。
+
+145–150原文范围在source54/55笔记及150归档：JRS保完整rigidification，Scholl/Kato只许完整同源纤维；Zarhin/Larsen–Pink/Serre支持146固定纯层与mixed中心分离。Hsieh–Yamana JTNB33(2021)ThA/Rem1.1需原曲线乘法约化素数，两原曲处处潜在好；√73有负范单位，odd narrow版本也不适用。Hida JAMS24(2011)§1与EPW Annals163(2006)Th2.1.1/Prop3.1.1/3.3.1/(3.4)/(3.5)已核真实权2、Teich分支、普通整控制及signed free1；其自由性不证明原二阶非零。BD generic height、Bertrand单点以及已核Calonge文献不填此缺口。
+
+新增亲读Pollack–Rubin Annals159(2004)Th7.3/Lem8.3/Th8.2及Castella arXiv2502.19618v2 ThA、Def2.3.3、Th2.4.1。前者使原曲某signed特征级数的实际阶恰2成为通常完整Sha有限的充分输入，但未给无穷p；后者的leading formula已假设Sha主部有限及strict regulator非零，不能反用其条件来证明Sha有限。strict秩1是局部核中的p进线，不能当单个非挠有理点。[范围记录](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。
+
+Tunnell原刊主定理(a)/p325计数已读，正接152的全squareclass old权零。DHRV原刊§2.1–2.2复合判别式版本需−q平方modD，只覆盖χ3−/χ73+另一原射线，且是Shimura泛函相同。151 Hamilton/disc2全输入尚未送至其disc-q trace。Zhang2301.00570v3 PartI作者列表仍preprint，不作未经证明黑盒；Lecouturier已刊入口与旧R71限制继续按global核查。详source56。
+
+## 最近结论与精确接口
+
+143：两个原完整Mellin在同一étale S_n上有整群环自对偶；原M₂是同一binom(log,2)权的真实f_d全和极限。所有dyadic相位保留，primitive交叉相位允许零。
+144–145：同原G0的完整差Dq=(B/C¹²)^(64N)；真CM图全norm给它的固定倍数，全部碰撞与短轨付清。水平零极恢复rigidification，不可删去。
+146（3829fe3d9249c796d8d96e3438b26540304dd986）：若Dq固定次幂在一个与研究p无关的正上密度原q集上，落于固定代数units及固定A Frobenius指数的有限候选，则坏split p倒数和有限。所需表达尚未证；逐p另选正密度q集不够。
+147（3b0919e838fa1a1687696a80893d9052f2b7b85d）：Y在两完整P±上为原S/S′普通值比的相反四次；无权六因子全积固定。完整差保真color/Lang联合有号余积，只有无权部分已消。
+
+148（382b307b205769d80b34e5b1f016e1137a90057b）：真d=1完整Mellin常数为整单位；R_d=F_d/(√dF1)∈T²Zp[[T]]，保原M₂估值。两比为同一普通CM Hida线的固定闭plus cycles C137/C0、C876/(2C0)，C0经实际常数与ordinary degeneracy确为整基。quarter-weight原值在K非零但变分母未控，仍允许T⁴；rank-one Hecke不等于固定有限trace多项式。
+149（a143f4515dd4d9fa134dd8249219b4e5919878fd）：完整source/target同一固定CM标对与同一个整数三元Hecke轨；原色mod8和Lang号−χ(n_i n_j)全保。去根式lift为H_q∈Q×、V_q∈K范数1，(B/C¹²)^N=f0^(−12b)red(H_q^N V_q^(6b))。非q估值是同标对交换深度，未证明净相消；全球S-unit化是更强条件，并非单𝔮判据146所需。
+150（657c143a8df2009317c9e8ae4e9875dd85305af7）：两原M₂ modp由同一48(p+1) scalar Manin矩阵三个inhomogeneous层给出；6个moment精度T³/T²/T，真barπ、carry、Fermat商、Γ逆/Up正作用和219的1/2全保。给degree≤26的α广义投影。四例仅检查，未排无穷p双零；允许modp零而Qp非零。
+
+151：[完整证明](results/R57-one-hundred-fifty-first-supplement-the-complete-primitive-shell-and-the-original-binary-theta-convolution.md)。96(q+1)全部primitive有号整数三元点与(norm-q Hamilton代表,96旧向量)一一对应。整个原色权成为固定w=Σ(2/n_i)(2/n_j)，c0为各n_i≡±1 mod8；转置先整体重标β↔β†。同一完整shell的S_q=H_q²、T_q=red(V_q)^96给(B/C¹²)^(96N)=f0^(−1152b)red(S_q)^(48N)T_q^(6b)，平方为Dq³。各r=m0·n切片为K′=Q(√−219)的真实normθ=AB、A+2B=219q；共享素数3/73的分歧理想唯一分配。真固定加法余类theta状态保非单位及两生成元，完整J(B)是一条腿加原离散log的精确卷积系数；未用损失p的Fourier投影。继续把实际target与这个完整source比较，未声称联合余积已消。
+
+153：[完整证明](results/R57-one-hundred-fifty-third-supplement-the-full-second-ordinary-primitive-on-the-two-original-closed-cycles.md)。153：同一原ordinary symbol的完整measure给全部Qp二阶primitive，cochain恒等dΦ₂=−A∪Φ₁−(A²/2)∪Φ₀保全部低项；两原闭路质量正是M₂/(√dF₁(0))，219保2。每p仍同48(p+1) scalar矩阵在所有p^h精度唯一重建，无额外p分母。匹配CLS Prop2.4(28)的唯一Euler因子与真实period后，整个原Mellin等于显式unit乘H_{p,d}((1+p)(1+T)−1)，闭路二阶为e_D√d(1+p)²H″_{p,d}(p)/(2H_{p,1}(p))。cochain障碍已exact，待证的是这个规范primitive的原值对无穷p非零；没有反用高度公式的Sha有限假设。
+
+原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
+
+两原Mellin无条件T²，双通常无限迫双T⁴。首目标只需无穷不同p至少一个完整M₂∈Qp非零，允许有限正估值。135逐行native gcd=o(max)不控制完整p依赖权、逆差分高Smith或非对角换元。1d6e/9c7e/f8已付同一九块Padé贪心非零阶、全有限分母及真实移位压缩，直接引用；仍缺同一非零子式净全局预算，L=J不符九块约束。见source51。
+
+## 同步、规则与写入
+
+- public_read_commit: fba3015a50ec44fee458db8a680df56be6981817
+- public_pull_observed_utc: 2026-12-09 02:36:48 UTC
+- private_read_commit: e084a86b2b7bdc5ee5071378085b10ecc76c9645
+- private_pull_observed_utc: 2026-12-09 02:38:46 UTC
+- 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
+- 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+- 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
+
+source56 run48214355116/job147998259159两库真实partial clone/pull，root 02:40:23 UTC全文读：clean、三规则不变；[回执与新来源范围](notes/source-sync56-and-the-exact-old-theta-interfaces-20261209.md)。下次actual pull截止03:36:48/03:38:46 UTC；source57提前触发。每次pull后只读规则差异并立即遵守。
+
+native最近2026-12-09 02:33 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
+
+151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+
+- api_fallback_checked_commit: 77dd8e17cbf660a9f3b3f8b88167c27fe2746c1a
+- api_fallback_checked_utc: 2026-12-09 02:43:07 UTC
+API fresh parent and rule-blob check; this is not counted as a git pull.

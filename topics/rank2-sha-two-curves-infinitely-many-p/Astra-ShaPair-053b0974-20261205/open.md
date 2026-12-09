@@ -37,6 +37,8 @@ R149把完整source/target置于同一固定old二次标对的真四元数像、
 
 R151把149的轨扩大为全部96(q+1) primitive整数三元点，真色成为固定dyadic插入，整个Lang目标保在同一shell。source的每个线性切片有精确Q(√−219)二元范数分拆，完整J(B)进入固定有限加法余类theta的一个卷积系数，非单位和两生成元全保；无p损的整群环读取不等于该系数非零。继续把完整target在同一norm分拆与同一权重尺度上比较；尚无146所需固定phase或原全阶增长。
 
+R152使完整source与全部Lang目标成为同一binary theta cone上的真系数，付全Tunnell零和及零生成元边界。source全Fricke不变，target全series为Cφ(VqE−Vq²E)，其中Cφ仍含原Miller值。old ray谱精确成对且全部非单位尾已有限化，故不再缺‘是否能保坏位给真正weight1对偶二腿’。仍缺原系数比较；成对二腿不等于pointwise product有固定Hecke值，也不等于DHRV的trace及Shimura泛函。根读的−q平方前件仅另一原ray成立；原disc2与DHRV discq也须真对接，不以换对象代替。
+
 ## 两条原Mellin级数不能同时落入四阶零
 
 令 $\mathscr F_{d,p}(T)$ 为同一Igusa参数、通常局部条件下的原unit Mellin级数。它们无条件在 $T^2$ 内；若两个通常主部均无限，则两个级数在 $T^4$ 内。需要在无穷多个不同ordinary $p$ 上排除这两个实际四阶条件同时成立，或另给等价原非零输入。第一目标已可由至少一个完整二阶系数在 $\mathbf Q_p$ 中非零得到，允许任意有限正估值；取得模 $p$ 单位是较强的充分入口。
