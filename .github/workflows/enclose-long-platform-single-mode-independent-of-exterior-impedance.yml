@@ -1,27 +1,28 @@
-name: Enclose a closed reference with a free cylindrical waist and an exact polar mode
+name: Price the whole terminal oval and the two axial polar geodesics
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json
+      - topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json
 permissions:
   contents: read
 jobs:
-  whole:
+  price:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_whole_oval_waist_flux_and_both_axial_polar_paths_of_the_free_cylinder_reference.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json
+            /topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: python-flint==0.8.0
-          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json report
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_whole_oval_waist_flux_and_both_axial_polar_paths_of_the_free_cylinder_reference.py topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json report
       - uses: actions/upload-artifact@v4
         with:
-          name: closed-free-waist-and-exact-polar-mode
+          name: terminal-oval-and-axial-polar-tests
           path: report/
