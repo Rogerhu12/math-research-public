@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-大幅变腰支已有.82整管与同相双宏，g覆盖两正极及腰、两跨抛物肩，余两环。[单一厚闭球的全偶角反射核](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)：24片真经线四参有向根使镜腰f′=0、首弯U′=0、三次I₃=0、作用量S=2π/15。D₀<6.547648、reach≥.67。48225376068严格排全n≥334及133个有限模式，48225620018从原件压根盒后将余32全清；所有偶n≥4非共振，唯一非刚偶核为n=2。已得同固定g的C²整球四阶路径；第五阶及以后奇阶各有一个真正标量，未付同一g全幅或宏。
+大幅变腰支已有.82整管与同相双宏，余两共g环。独立[厚Airy球](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)已全偶角除n2核及同g四阶闭路径。[整球五阶实价](results/R940-the-complete-fifth-reflection-load-of-the-thick-Airy-sphere-and-the-coupled-third-sixth-harmonic-control.md)给同一Airy母第五二模8.19407/8.19534（两网）；低阶同零的继任形第五仍7.3759。六模响应过零时应合查两个仿射荷的行列式。[另一个非平面闭口](results/R940-a-quarter-turn-roto-reflection-glues-two-darboux-disks-along-a-nonplanar-terminal-curve.md)以四分之一角旋反粘两整盘，2 mod 4模改查端曲率k，其余查m。新母首Dirichlet核和整帽三/五阶正在实价，尚无一张同g大幅闭族。
 
 ## C exact jet extension
 

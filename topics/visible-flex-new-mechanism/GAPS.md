@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整球五阶实价](results/R940-the-complete-fifth-reflection-load-of-the-thick-Airy-sphere-and-the-coupled-third-sixth-harmonic-control.md)给同一Airy母第五二模8.19407/8.19534（两网）；低阶同零的继任形第五仍7.3759。六模响应过零时应合查两个仿射荷的行列式。[另一个非平面闭口](results/R940-a-quarter-turn-roto-reflection-glues-two-darboux-disks-along-a-nonplanar-terminal-curve.md)以四分之一角旋反粘两整盘，2 mod 4模改查端曲率k，其余查m。新母首Dirichlet核和整帽三/五阶正在实价，尚无一张同g大幅闭族。
+
 [单一厚闭球的全偶角反射核](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)：24片真经线四参有向根使镜腰f′=0、首弯U′=0、三次I₃=0、作用量S=2π/15。D₀<6.547648、reach≥.67。48225376068严格排全n≥334及133个有限模式，48225620018从原件压根盒后将余32全清；所有偶n≥4非共振，唯一非刚偶核为n=2。已得同固定g的C²整球四阶路径；第五阶及以后奇阶各有一个真正标量，未付同一g全幅或宏。
 
 [整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
