@@ -19,3 +19,14 @@ $$0.9920747484621313 < 0.263486453\,\kappa_{\max} < 0.9920747484621316,$$
 using a strict upper bound for $D_0/10$. The complete common tensor tested with the positive material clocks attained a finite late-time spectral error $0.41100500$. The chart and target are identical to those tested on the eight-step branch. The one-point enclosure and finite late-time contact tests leave the all-time tube and the common-metric completion open.
 
 [Physical compact correction](../scripts/r940_repair_the_true_terminal_focal_fault_by_a_compact_physical_normal_patch_on_the_eight_step_torus.py), run `48210375532`, job `147984755617`, artifact `16241360018`, SHA-256 `f59bb98923c0f3bef28010a3024b0a3c432545d450a089ccefbcdc2feb03479b`. [Directed raw two-jets on both actual objects](../scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py), run `48210894958`, job `147986528343`, artifact `16239124660`, SHA-256 `25c96ccc30b503a498a413baa4f33fcbc077229bb22ddfa9b22085de0b67a198`.
+
+
+### A positive three-component comparison tensor on the corrected geometry
+
+The same real correction, its eight restored fields and its globally invertible material chart are used together here. Let $f$ denote the positive trigonometric density, $S$ the symmetric square root of the inverse Hodge matrix and $B_i$ the nonnegative periodic quintic tensor-product basis on a $9\times11$ lattice. Release 297 real variables $C_i=C_i^T$ by setting
+$$
+g=f S\left[I+\sum_i B_i C_i\right]S .
+$$
+The basis has partition of unity. Gershgorin's lower bound at every control gives a lower bound of $0.9967775$ for the bracket everywhere. The finite prices use all three entries of this same tensor at all 121 physical times and 2,963 material points. Eight accepted corrections lower the largest ordinary relative generalized-eigenvalue discrepancy from $.4047091344$ to $.4045987013$. The final sampled $r^2|K|$ maximum is $.91863908$. The two marked Dirichlet responses and log area each change by less than $1.22\times10^{-7}$ on their own quadrature. The full curvature and three-invariant differential checks have maximum absolute errors $2.44\times10^{-11}$ and $4.43\times10^{-12}$. The remaining discrepancy is far above one ppm. These finite estimates supplement the preceding one-point physical focal enclosure.
+
+[Three-component target and physical working bank](../scripts/r940_release_all_three_spatial_components_of_the_smooth_common_torus_metric_on_the_focally_corrected_physical_world.py). Run [48211851250](https://github.com/Rogerhu12/math-research-public/actions/runs/48211851250), job 147989794055, artifact 16240292821, SHA-256 52349f5fe4d3f4191b74758d7a2fb456c8d932df7de15aff11deed4d910ccec8. The earlier first attempt stopped at its derivative check before taking an optimization step.
