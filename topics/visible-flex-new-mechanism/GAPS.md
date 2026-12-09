@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-第三回转g虽有厚参考球，却被[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排与实际非圆椭圆腰的精确厚配对（r≥.938违约>1.04154）；已成249物整平域、有限软环.220232/焦.994022保为换靶种子。新全角上下端线性约束直接用于选另一个g。
+第三回转g虽有厚参考球，却被[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排与实际非圆椭圆腰的精确厚配对（r≥.938违约>1.04154）；已成249物整平域、有限软环.220232/焦.994022保为换靶种子。[第四完整g](results/R940-a-fourth-complete-rotating-reference-absorbs-the-full-elliptic-angular-flux-at-both-ends-of-its-nonflat-annulus.md)已真过两端所有角区间Q/Y通量，闭回转参考D<8.412366、reach≥.95；保原整平极域，非圆外环仍需真解。
 
 2026-12-09 09:03 UTC重新核[邻题R1475](../visible-flex-larger-amplitude/results/R1475-thick-polarized-endpoints-with-matched-total-mean-curvature.md)：两真实闭球精确同g、同总定向平均曲率、不同体积，reach≥.153、D₀<1.53、材幅绝对>.30876即>.2D₀；中间有界Gauss/总H桥仍缺Codazzi及实际同g物位，不能移作本题.3D全族。[精确邻题R628](../visible-flex-exact-nearby/HANDOFF.md)实付整闭标量响应和八槽界，完整非线性匹配与C²物族仍欠。邻题亦已在[原整椭圆Frenet流](../visible-flexible-closed-surface/notes/2026-11-12-fd2d-geometry-nonlinear-ellipse-control.md)实价法/副法径速，有限起始段未闭末环；当前185固定g物不重复该初值扫描。
 

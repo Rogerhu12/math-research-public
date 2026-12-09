@@ -24,7 +24,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## B global：完整变弯曲腰与全闭指标
 
-[椭圆腰50物及极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同一材幅≥3.05/δE>0。第三回转g虽有厚参考球，却被[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排与实际非圆椭圆腰的精确厚配对（r≥.938违约>1.04154）；已成249物整平域、有限软环.220232/焦.994022保为换靶种子。新全角上下端线性约束直接用于选另一个g。
+[椭圆腰50物及极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同一材幅≥3.05/δE>0。第三回转g虽有厚参考球，却被[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排与实际非圆椭圆腰的精确厚配对（r≥.938违约>1.04154）；已成249物整平域、有限软环.220232/焦.994022保为换靶种子。[第四完整g](results/R940-a-fourth-complete-rotating-reference-absorbs-the-full-elliptic-angular-flux-at-both-ends-of-its-nonflat-annulus.md)已真过两端所有角区间Q/Y通量，闭回转参考D<8.412366、reach≥.95；保原整平极域，非圆外环仍需真解。
 
 ## C exact jet extension
 
