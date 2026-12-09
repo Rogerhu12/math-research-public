@@ -1,0 +1,8 @@
+{
+  "source_commit": "5fb40ca17eb2516bac01103c12bd8b18e35c1342",
+  "retained_current_manifest": "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199965140,
+  "registry_sha256": "95e2795892385ece0f54438655ac3123b2faf68e5130697e23b0ed91b888c674"
+}
