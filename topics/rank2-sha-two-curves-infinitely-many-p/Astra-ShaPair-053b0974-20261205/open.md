@@ -166,3 +166,8 @@ The same fixed \(S=Z^2\) now has an ordinary as well as inert comparison, with a
 ### After Supplement 247
 
 The ordinary first derivative is now the first specialization of a specified geometric global class divided by T in the actual rank-zero donor cohomology. Its whole germ is nonzero, but its first specialization can still vanish. The cyclic donor quotient determines the Fitting ideal of the original residual module only by squaring; it gives no map or generator bound for that module. The next input must prove nonvanishing of this actual first specialization, or force the actual original residual module to vanish, on infinitely many study primes. The construction currently uses p≡1 mod12 and a fixed t with (t/p)=−1; ordinary weight-one irregular points have not been imported.
+
+
+### After Supplement 248
+
+The original ordinary residual module now has paired elementary divisors, and the actual donor ideal annihilates it on the ray where that donor class was constructed. A nonzero residual module therefore needs at least two generators. An independent cyclic upper bound would be decisive, but the known Fitting relation gives no such map; a map from the whole residual module into the shorter donor quotient is impossible whenever the residual module is nonzero. The half-module need not be cyclic. Work continues on actual mixed global classes and local lifting obstructions, with all usual local conditions retained.

@@ -33,7 +33,13 @@ root唯一tree/ref/issues写者；agents仅逐篇授权冻结small wholeUTF8 blo
 rankzero usual/dual0、所有bad localH1=0及PT+finite jets使Hglobal≅H1(J−)≅R；PR0=(1−u0^-1)/(1−u0/p) exp*，u0为donor unitroot。故m=ordΘ≥1有限，Z真全局ord=m，ζ=Z/T唯一；ζ(0)≠0 iffm1。normalized rational Kato z_B比较保真实Euler factor，ζ(0)=q εloc s_d Θ′(0) z_B/((1−u0^-1)² L(B,1)/Ω+)；不声称z_B整。
 lenC=2len(H/Rζ)、FittC=Fitt(H/Rζ)²仅DVR长度式；不造C→cyclic donor map。原无穷p第一derivedNV仍缺，negative selectedrankzero summand全零不杀其余triple分量。
 
-248逐块symplectic稿已内部全文读，Nek10.7.2/10.7.6(iii)/10.7.7–9与errata root核，actual 13218B blob现已root全文核，待独立提交。245/246/249 SS/Witt、250actualjointlift及238/240–242均按逐篇核，不借草稿作原已证结果。
+## R248：原余核逐块成对与donor理想湮灭
+
+[完整证明](results/R57-two-hundred-forty-eighth-supplement-paired-elementary-divisors-of-the-original-ordinary-residual-module.md)。从真正compact Ind_Q^K(Tπ*E⊗ΛΨ)开始，finite group-ring dual/Shapiro回原usual π∞ Selmer；外积给Λ双线性、identity involution的alternating self-duality，而非错借ι-Hermitian。p正线真Lagrangian、nonanomalous在所有p-power residue层保持；坏处potentially-good有限惯性prime-to-p及averaging给H0/H1 inertia0与Tam0，无finite-decomposition附加假设。
+
+Nek10.7.6(iii)使每个X elementary divisor的multiplicity偶，剥244两个R/T后C≅⊕(R/T^i)^{2m_i}。Σi m_i=h=ordΘ−1、2Σm_i=原whole corank，故T^h C=0；在247 actualray Fitt(H/Rζ) C=0。C非零不能cyclic，若有真cyclic upper将排C；但Fitt平方不提供map，lenC=2h亦直接排C→donor长h的单射。half M非规范且可非cyclic；R195反射两distinct oldchars不迫ordΘ奇数。所有大split的结构与247仅特定ray的几何范围已分清。root actual13218B及Nek精确primary/errata全文核。
+
+245/246/249 SS/Witt、250actualjointlift及238/240–242仍逐篇核，不借草稿作原已证结果。
 
 ## Source76、同步与执行
 
@@ -49,6 +55,6 @@ lenC=2len(H/Rζ)、FittC=Fitt(H/Rζ)²仅DVR长度式；不造C→cyclic donor m
 
 run48357095123/job148493203023 literal sparse partial clone/pull成功clean，各pull后即读规则均同；root full log17:07:58、全部delta17:15:02 UTC。下次actual截止18:05:41/18:07:43，本提交已请求77（待actual run）。native17:23:27进程前仍不可用，下探≤18:23:27。17:20:25/17:26:09 GitHub shared quota403，agent250一次blob亦403，所有稿保留且统一退避；17:36:40 actual248 blob读取恢复，本稿用fresh parent/own-H lease发布。NFF fresh-parent重建，force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: 04bf0e59dc57c75331340f1fba00c49ae6ddadb6
-- api_fallback_checked_utc: 2026-12-09 17:37:36 UTC
+- api_fallback_checked_commit: b4248e10b2ded28309c3cc0d558a92b4fa496620
+- api_fallback_checked_utc: 2026-12-09 17:38:56 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
