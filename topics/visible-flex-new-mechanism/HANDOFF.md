@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## C exact jet extension
 
-[121时真实仿射环面 G2](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md)：48229319216/art16250065809。相对 F3 的单个实际增量把最大 log 降至 .150634918、分布 RMS 至 .048278915。严格初径 ≤9.54587657，同相材料/像位移 ≥2.90913381/1.17582815。工作半径 .955 的有限焦/球比 .99958142/.99933997；15 个真实材料点的独立焦上界 .999320886。[两标不动的全正双剪](results/R940-two-positive-periodic-coordinate-shears-relabel-the-returned-affine-world-while-fixing-both-material-witnesses-exactly.md) 48230976636；[从 G2 再放真实物理与共靶](results/R940-recentering-the-affine-torus-with-directed-normal-and-point-positions-controls-each-true-rolling-chord-at-its-material-source.md) 48231552966，联立15真法对123真位置。全时 reach 与同一度量的 1ppm/固定精化待证。
+[两物理步与正双剪合成的真实121时环面](results/R940-the-two-genuine-affine-world-successors-and-the-exact-marked-shear-have-one-composed-world-field-and-a-cross-time-metric-floor.md)：48233595510/art16252260038，1612材点峰log .141752941、RMS .046000512；严初径≤9.546513673、同相材料/像幅≥2.904166154/1.162878547。有限.955焦/滚球.99968813/.99979086；全相对的有理方向在固定表已迫任共H误差>.1313769844。[前父123个真法足](results/R940-the-true-normal-of-a-parallel-torus-level-propagates-through-the-large-ambient-map-and-only-the-small-material-derivative.md)的.955焦全过，15006弦仅余380，未迁新体。新物完整物形+共靶48234142864含123个有向逆材钟法足与跨时力，另在新体直接价整段有符号距离Hessian。整时管与共同g精化未完成。
 
 ## D cap　Bour 闭环的全局共同度量
 
