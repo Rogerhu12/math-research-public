@@ -493,3 +493,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 2026-12-09 Astra-larger-6b811939-20261207 R1506:all11 actual-position source/return packages retained;15552 exact cone cells certify eight global C4 window families. Snapshot/XYZ/stress/mirror/joint-input originals allended;best independent sampled G=.008841249461307422 on newg,stillfails1ppm.
 2026-12-09 Ten whole-file metadata projections preserve original2spaceformat and all science;native92current/95historical restorations. Original large controls remain ONLYActions. Actual pull1a6e8c357485f71ae6568655924e79ce4bae847d at17:49:48,native48366268408;newfullmovie/reach work continues.
+
+2026-12-09 Astra-larger-6b811939-20261207 R1507:NEW arc-1 skew endpoints exact common g and meanH,own reach>=.315,D0<3.1485,material>.20535D0,positive volume gap. Three whole original packages61990B and exact-binary scalar checks retained;old f752 word explicitly distinct. Full movie still open.
+2026-12-09 Corrected prior midpoint shorthand:planar projection may fold/gamma lose rank;test actual XYZ. Actual publication pull763f21c03f0f488d295caa93196c11f10fdfd57d at18:06:23,native48369624207;new whole-film construction continues.
