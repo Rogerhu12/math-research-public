@@ -1,0 +1,169 @@
+{
+  "run": 48231762159,
+  "job": 148057074082,
+  "actual_tree_metadata_result": {
+    "commit": "2853683370c54d853c72940b7ffd434f8aeb9931",
+    "topic_tree": "7ef31a1b3deeffa91e58afb477ede1d406a9a093",
+    "actual_utc": "2026-12-09T04:52:53.254247+00:00",
+    "tracked_file_bytes": 198078723,
+    "tracked_files": 17172,
+    "limit_bytes": 200000000,
+    "below_limit": true,
+    "scientific_evaluations": 0,
+    "all_scientific_file_bodies_left_unread": true,
+    "largest_files": [
+      {
+        "path": "computations/request-r566-native-d191-partial238-20261127.json",
+        "bytes": 867514,
+        "blob": "dd26fa9e418b4d8cfc2d474c7d0367417c796153"
+      },
+      {
+        "path": "computations/request-r566-partial391-resume-20261127.json",
+        "bytes": 777945,
+        "blob": "da145e410e9c9f43f1686febb7bf7c8cf5a13652"
+      },
+      {
+        "path": "computations/request-r566-physical-epigraph-20261127.json",
+        "bytes": 686721,
+        "blob": "2a46b336b5a3b7acc1a008b56aed92610d5ec500"
+      },
+      {
+        "path": "computations/request-r618-actual397-fourier-centered-20261128.json",
+        "bytes": 647989,
+        "blob": "ea614f0347836dbed81b382721224e435e373267"
+      },
+      {
+        "path": "computations/request-r582-complete-terminal369-20261128.json",
+        "bytes": 592144,
+        "blob": "4bb3989103e97954961c334e61b84f938c2d4658"
+      },
+      {
+        "path": "computations/request-r582-physical-paid-resume-20261127.json",
+        "bytes": 559529,
+        "blob": "b61786733593e46f02adcce0a034515cb0b81325"
+      },
+      {
+        "path": "computations/request-r582-physical-pending357-resume-20261127.json",
+        "bytes": 554150,
+        "blob": "ffc5d5e339a08e94191d13dfe0d06b04f14d4b3e"
+      },
+      {
+        "path": "computations/request-r582-physical-pending339-resume-20261127.json",
+        "bytes": 547722,
+        "blob": "c54dc6d126ea7fd8c13fe0ee102e7c50edc1fa15"
+      },
+      {
+        "path": "computations/request-r582-physical-pending330-resume-20261127.json",
+        "bytes": 528886,
+        "blob": "7755e3c1987b4e24761667257ca6bfcf08a33b83"
+      },
+      {
+        "path": "computations/request-r582-physical-normal311-resume-20261127.json",
+        "bytes": 497908,
+        "blob": "cdc503f4fe228273079836e97b8cf9b2ed1ee122"
+      },
+      {
+        "path": "computations/request-r566-native56594-partial2561-20261127.json.gz",
+        "bytes": 441560,
+        "blob": "ad80c0ba0a96960d040324839f7d1737539c60c5"
+      },
+      {
+        "path": "computations/request-r566-native-d59fa-known-violation-20261128.json.gz",
+        "bytes": 405111,
+        "blob": "ad2bc02d21f82019bb4856ff226bbff70c389447"
+      },
+      {
+        "path": "computations/request-r582-physical-pending298-resume-20261127.json",
+        "bytes": 398557,
+        "blob": "194ac3ce04d92336c433323561db7c8c3ed40d85"
+      },
+      {
+        "path": "computations/request-r582-physical-pending279-resume-20261127.json",
+        "bytes": 380196,
+        "blob": "cecaa93776a109ae734ade653d13b3e9d70fdc4d"
+      },
+      {
+        "path": "computations/request-r618-actual397-split-reference-20261127.json",
+        "bytes": 377317,
+        "blob": "eb8f1f7a60aa42d10feb9ff5f0be638843e1a240"
+      },
+      {
+        "path": "computations/request-r582-4354-original401-20261128.json",
+        "bytes": 354550,
+        "blob": "a2f2cddfe7b871166a0f09fa544165ce18c89d24"
+      },
+      {
+        "path": "computations/request-r707-actuald76-material419-20261128.json",
+        "bytes": 354269,
+        "blob": "f487eb1f6bcc468f62c5d63dc5b311dcb1d0d92f"
+      },
+      {
+        "path": "computations/request-r582-6236-material416-20261128.json",
+        "bytes": 351077,
+        "blob": "06f0687bc36885ac78366afd64b161ae79761301"
+      },
+      {
+        "path": "computations/request-r582-4883-material412-20261128.json",
+        "bytes": 347741,
+        "blob": "666999d420ce9ef63baf6abbdf73103c553b3557"
+      },
+      {
+        "path": "computations/request-r582-6e91-original390-20261128.json",
+        "bytes": 343200,
+        "blob": "051d6278431a33bfb745767cff43d09bdffd998e"
+      },
+      {
+        "path": "computations/request-r582-e781-original383-20261128.json",
+        "bytes": 333438,
+        "blob": "415a8d4b3d1e3e5a6fc77c6cb7c7ef6589b7d25b"
+      },
+      {
+        "path": "computations/request-r566-normal56e8-resume-20261127.json",
+        "bytes": 318610,
+        "blob": "8a5d6ff7075c48effd9fba9051bfe020cdebdc22"
+      },
+      {
+        "path": "computations/request-r582-physical-epigraph-20261127.json",
+        "bytes": 308783,
+        "blob": "6448c1f26343c427975759fd9165a7027b82c23d"
+      },
+      {
+        "path": "computations/request-r618-actual397-bracket-progress-20261127.json",
+        "bytes": 271937,
+        "blob": "5c14b317a5f94506a686f1eeca57199beb983945"
+      },
+      {
+        "path": "computations/request-r582-current-rows-first-20261126.json",
+        "bytes": 270987,
+        "blob": "fa133492ff74ff56a23e45fc1e695978a6b1e28c"
+      },
+      {
+        "path": "computations/request-r643-actual397-coupled-mean-20261128.json.gz",
+        "bytes": 268952,
+        "blob": "ab92ccdd5be1f4a30470019dfaa99dbe526691c3"
+      },
+      {
+        "path": "computations/request-r613-fine-peak-exchange457-20261127.json",
+        "bytes": 260937,
+        "blob": "ad9b9b267b1cf90dcb68bbb06fb2382434c258a4"
+      },
+      {
+        "path": "computations/request-r714-actual516-pending4261-20261128.json.gz",
+        "bytes": 247067,
+        "blob": "82370c104c91931a13820117f5da3798dcffee40"
+      },
+      {
+        "path": "computations/request-r582-paid-local-tail-angular-20261126.json",
+        "bytes": 244468,
+        "blob": "04b7538692f9386a56b9fa4bce8fd53ae903a0e9"
+      },
+      {
+        "path": "computations/request-r566-backend-preserving-20261127.json",
+        "bytes": 236584,
+        "blob": "2810c5d558ee3efbdbac2eb34d53d83db6ecc220"
+      }
+    ]
+  },
+  "remaining_bytes_at_that_exact_commit": 1921277,
+  "interpretation": "This exact main tree was below the 200 MB decimal limit. Later commits must be added to this count; the report is not a claim about arbitrary future trees. No scientific computation was repeated."
+}
