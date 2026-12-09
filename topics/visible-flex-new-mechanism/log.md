@@ -170,3 +170,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 2026-12-09 14:28 UTC — [48323286887实算](results/R940-continuous_world_scales_reduce_the_geometric_excess_of_the_six_section_harmonic_torus_under_exact_full_tensor_constraints.md)全尺度降几何、终双宏严格保留，独立焦仍1.004365。基于相同真实母体准备整初相Bernstein＋全双足证。
 
 - 2026-12-09 14:27 UTC B。48310752664在墙钟前真保存第26步，77→103。48323556676用其原物两套系数及三层真逆图，对152×144全方向重价；自由轨道中心有限峰.4151511。48323556912已接同一末物做双盖实际联解。
+
+2026-12-09 14:31 UTC — [48324466062](results/R940-the_complete_initial_world_of_the_jointly_scaled_harmonic_torus_is_embedded_and_meets_the_required_reach.md)按精确初径11224846/4194304、全6699初片及全双法对证明三尺度物的完整初相reach≥.1D0；后续各时刻须独立付。

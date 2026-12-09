@@ -265,3 +265,5 @@
 - [精确世界尺度与两侧张量锥降低六截形闭环独立焦与有序球超限](results/R940-continuous_world_scales_reduce_the_geometric_excess_of_the_six_section_harmonic_torus_under_exact_full_tensor_constraints.md)
 
 - [实际103物的全圈共同张量最小误](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md). 152圈的全三分量独立中心只将.417367降至.415151，准许任径靶后仍须改变物形或配准。
+
+- [新有限尺度族共享的完整初始真环面满足题目厚度且嵌入](results/R940-the_complete_initial_world_of_the_jointly_scaled_harmonic_torus_is_embedded_and_meets_the_required_reach.md)
