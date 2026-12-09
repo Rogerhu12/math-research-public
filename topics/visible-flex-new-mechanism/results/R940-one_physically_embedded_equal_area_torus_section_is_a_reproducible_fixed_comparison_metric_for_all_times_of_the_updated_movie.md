@@ -235,3 +235,19 @@ At all 333 physical knots the preceding bounded geometry belongs to the uniform 
 The signed ordered normal curvature transforms as $k_b=w_b(x)k+2N(x)\cdot(|b|^2x-b)$ before the world area rescaling. Directly transformed position and two derivatives and directly transformed ordered physical chords agreed with this prediction within $1.57\times10^{-13}$ at the independent stations. Seven accepted changes reduced the mean over the sampled temporal maxima from $0.18153919$ to $0.16278343$. The largest relative metric error on this grid remained $0.40252490$, and the largest sampled focal and two-foot ratios remained $0.99998975$ and $0.99790323$. The endpoint positions, diameter, and both motion witnesses coincide exactly with the original eight-step world. These numerical geometry values do not certify the whole new intermediate trajectory. Its exact marked harmonic obstruction persists under every one of these conformal changes.
 
 [Seven intermediate ambient corrections](https://github.com/Rogerhu12/math-research-public/actions/runs/48387986704), job 148603610506, source blob `947a4b5969b49ed46db3dcc0efc96a45be50a6ce`, trigger `9f003634b81b61b84b12234c56671a8508a5950e`, artifact 16328290699, 10820 bytes, SHA-256 `67525cf2f118116a9a8fabb09bc0345a5130dac33abced3988e6e03128be77fe`.
+
+## Bounded physical response on the supported spline controls
+
+The old direction attained a sampled focal ratio above 3463 at gain $8/256$. The replacement gives a genuine nonzero step with bounded position, first and second coefficient differences. Index zero is feasible in its resolved contact cone, including when a restricted control support cannot improve an active contact. The following rows re-evaluate the nonlinear metric, full physical area normalization, signed focal curvature and both ordered chord signs on the same checking bank.
+
+| Gain | Metric error | Focal ratio | Ordered-chord ratio | Absolute log energy difference of class $(11,12)$, knots 0 and 140 |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 0.39864037 | 0.99998975 | 0.99790323 | 0.17977943 |
+| $8/256$ | 0.39870775 | 0.99999977 | 0.99791323 | 0.17951556 |
+| $32/256$ | 0.39891682 | 1.00003004 | 0.99794343 | 0.17872430 |
+| $80/256$ | 0.39936620 | 1.00009170 | 0.99800497 | 0.17714337 |
+| $144/256$ | 0.40003018 | 1.00110061 | 0.99814201 | 0.17503874 |
+
+No gain passed all the simultaneous acceptance criteria. In particular the smallest nonzero gain improved the measured physical energy but slightly worsened the fixed-reference spectrum. The $80/256$ net, retained as an explicit new physical input, has an independently enclosed physical initial diameter below $2.546423352$ and signed endpoint motions above $0.32122062D_0$ and $0.58888425D_0$. Its displayed focal excess is finite numerical evidence. Its newly proposed physical conformal endpoint changes have their own diameter, endpoint area factors, marked motions and full-time geometry.
+
+[Bounded physical direction and all true line-search results](https://github.com/Rogerhu12/math-research-public/actions/runs/48388430850), job 148605219653, source blob `8b3e5dc5658c55777d27573d892babf6bb81c3e0`, trigger `d8833090d1cfb9dc5980a951820a1ab41973310c`, artifact 16329231463, 27423444 bytes, SHA-256 `07322ac3795b5650817a67975081345bef75677ec7c41884112f162e2dab5bbf`.
