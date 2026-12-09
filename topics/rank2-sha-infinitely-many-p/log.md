@@ -335,3 +335,5 @@
 2026-12-09 22:51:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The complete inert angular square and its actual negative-integer interpolation values。完整B_p(X,λ)双restricted插值及真实μ_(p+1)平均逐项给N_p(X−d)^2；X=0留下全部负整数值。原坏只杀常项并加各d精度，平均完整germ仍非零；尚需同一物理theta图的回传，不把负移当原端点。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:51:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The actual analytic angular loss and the integral finite Fourier extraction of both orientations。真高度二torsion双盘上裸解析角乘子需rn量级精度，原p^(2n)不足。有限Weil相位的Teich筛与主单位Vandermonde可精确分离u^(d(p+1))，成本d+v_p(d!)并付有限Fourier最多一位；原H_m可用调制接口明确待核。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:51:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：Two fixed split primes at every flag depth and the full global old projection。同两固定aux任意深K0真Gram正交并显式投Π，所有分母固定。深度在p主同余类可任意大，既隔离任意长mixed norm块又使原投影有限jets回深1；marked后再次投影与原unmarked measure区别保留。完整源稿已逐字收录正式证明。

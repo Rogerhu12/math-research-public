@@ -41,3 +41,9 @@ Actions run 184（48420156114；job 148718895255）已实际完成五条补证�
 真高度二torsion双盘上裸解析角乘子需rn量级精度，原p^(2n)不足。有限Weil相位的Teich筛与主单位Vandermonde可精确分离u^(d(p+1))，成本d+v_p(d!)并付有限Fourier最多一位；原H_m可用调制接口明确待核。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 22:51:05 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7774aff4330c39d9982d79f802c6424372ea4876**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1562补证：Two fixed split primes at every flag depth and the full global old projection
+
+同两固定aux任意深K0真Gram正交并显式投Π，所有分母固定。深度在p主同余类可任意大，既隔离任意长mixed norm块又使原投影有限jets回深1；marked后再次投影与原unmarked measure区别保留。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
+实际同步：2026-12-09 22:51:08 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fcdd846f64fac05f031429b7f4938f03c25debf1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
