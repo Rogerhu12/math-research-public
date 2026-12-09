@@ -2,6 +2,16 @@
 
 Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见[HANDOFF](HANDOFF.md)，全局接口见[GAPS](GAPS.md)。[19:34完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/98cd9f80aa05e522befaa38e8e0b4e18aa7ede1f/topics/visible-flex-exact-nearby/open.md)逐字保全部原范围、失败和路线；Git blob dab8d3c3f683668fa0b5a399d14b15884800501d，8544B，SHA256 13efc6b4677772a2e50f24d0b92c9344f0063c2e756b084de3b429d28cf9f86b。下列只列真实剩余，不重做已成科学。
 
+## 2026-12-09 18:00 的实际剩余工作
+
+[完整八组](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)已将原物理finite等价化为 **61970=61967慢迹+原三控制**；完整外部raw逆<50、图范<51.091535，另余62181方案raw<14.286。32主元、49ordered矩形、四清单和两JSON均由root独立复算与CI逐byte核同。已成的七组14942/旧11377/1575均包含，不重做。**61970自身的有效逆或同域存在替代仍待证。** [完整中纬history](notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)已经给130种子、全部高尾、真弱残差和prefix/adjoint接口；下一是实际有号材料传播与完整有限作用，不停在再改筛阈。
+
+[原355连续经向新谱隙](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)已实际通过24lower/原upper/完整端部，两种惯性均8773827=半维，原B4逆≤1e8及两原源reserve已成。含原pulse/phase的产品逆<6.430679e8，held<6.435029e8；同原允许集指定Gauss held<7.158933e−10。此项不再open，但不等于61970完整逆或uniform强球。原R623特殊R/35和β源权、真正局部响应能量、非线性补场/高/参数混合继续按同原算子核。
+
+新闭C²双高列五强带、内部I/P6所有两端费、同源ZH及四新BK响应已经完成。四低真native动作也已齐，六实体行继续；当前需以同真实X/Y合成K=G−CX−YF+YJX、两侧共同余、π/p/β/γ和phase，取得真新S/source/y。真G#减设计反应仅诊断，不能搬原弱S；低ZX小不消高ZH。若连续余不够，即构造同源实体Z补场，保持全部物理列和强门。
+
+[局部Darboux补偿](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)已成代数；需以原完整355系数、真F=Fb+(F−Fb)、两最贵元及所有高返回接数值uniform价。两软V纯6二/8三不代hard/高/ηκξ混合。最后仍须原raw零/aux消除、同固定g全时精确族及两个真开握和全部可见/全Euclid/reach验收；下方旧日期只保历史。
+
 ## 2026-12-09 17:04 的实际剩余工作
 
 [完整七组外部](notes/2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.md)已经把原91316物理系统严格等价为 **76374=76371慢迹+原三控制**，另有余76396且外部更强的方案。较小方案的完整raw外部逆<50、图范<51.091535，28主元/36矩形和四真实有号清单均经root及CI逐字节复核；旧11377和1575块均包含，不再open。**余76374矩阵自身的有效逆或同域存在替代仍须闭**，全ηκξ、两规范、phase、mean、原无限返回及双向恢复一并保留。继续改较低频的完整传播和真实低角history；不要把局部帽改价、再次微调筛阈或只消两条方向当完成。
