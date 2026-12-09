@@ -282,3 +282,8 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-09 R1457: complete continuous Fejer belt proof,C<=2.672(equal at waist; earlier < corrected); both original768x120x72 budgets retained, full sourcef11d6e. Whole radial-g polar connection still open.
 - 2026-12-09 Shortened only repeated completed identity/recovery prose; full68497B pinned at5f484e26. Updated GAPS/HANDOFF. Publisher workflow batch changed; actual pulld4e47a13f30a2991576c45f358bd7b5dd80fd1a5,2026-12-09 00:30:58 UTC,run48196584901,three rule diffs empty.
+
+- 2026-12-09 00:50:19 UTC Astra-larger-6b811939-20261207: actual sparse pull--rebase read35759767ade36467de997d6156672b950fabefbd; three rule diffs checked, run48199468384; NFF pulls immediately rebase/retry.
+- R1458 proved the specified short negative sleeve forces common positive-cap length>1.55 and<1.544; full88bit kernel retained, original256/64 budget complete and not rerun. Strong-member ownD/mirrors/differentiability explicit; second negative islands remain open.
+- Only31 RET64 administrative return identities normalized; normal reader restores preceding68758B exactly. Completed administrative prose shortened; every scientific paragraph/budget/unknown retained, no scientific data retired. Changed own publication workflow outside topic to call that existing normal reader once before publication.
+- Host00:42 unavailable; GitHub quota recovered00:30. New full spatial91/96 and analytic9/12 budgets failed their whole-g gates; ongoing physical length/full17-time corrections. Root fixed-input SG138240-box extension complete, long-band embedding and closed shoulder still unpaid; continue.
