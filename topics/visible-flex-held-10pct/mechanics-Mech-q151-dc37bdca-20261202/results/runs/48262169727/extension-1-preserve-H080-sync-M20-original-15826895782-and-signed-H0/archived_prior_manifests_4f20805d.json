@@ -1,0 +1,8 @@
+{
+  "source_commit": "542c483bf476d4db369f327b1e9853502e8b6ced",
+  "retained_current_manifest": "results/runs/48262169727/extension-1-preserve-H080-sync-M20-original-15826895782-and-signed-H0/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2870,
+  "tracked_directory_before_bytes": 199754512,
+  "registry_sha256": "1454940ff3b0b7ef35981feed163d151b79f3ef95ed4e06a7360bb941bb7a89d"
+}
