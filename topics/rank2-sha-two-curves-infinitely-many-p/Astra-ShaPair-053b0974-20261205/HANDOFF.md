@@ -30,25 +30,27 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 
 196：保持原R167的disc3表示E′:+30003x、原非pure向量及两个不等宽chart；全old compact类型无重与toric Hom唯一性先给同一H_t。真实参考中心都是有限P(1/barπ)，非零常数，外O(√X)为unit；同一BK范数b_t为unit。由真热导数与197以前的192 joint桥，原固定有理A_t、B_t,1及αA_t+B_t,c的截断价同原joint整数一阶测试。实际old j137运载、reachable norm fiber、T5和CV还给全大ordinary原joint测度μ=0；未给指定一阶非零。dyadic conductor5补了Tate完整小计算，Hansen含p2。
 
+197：原219 Hilbert正对角4H(X,X)=3S(X)T3(X)，两者是真Gaussian full periods；T3²=16qK219K219*，S²带明确norm-line项，乘target后消去给H+²=(12q)²(K73K219)(K73K219)*。同一fixed13塔和三组真实norm169数组定两完整号，原反角3H(X,X⁻¹)=PF73(X)PF73(X⁻¹)现覆盖所有原generic study型，包括惯性p。12个primitive13点中至多4+2坏点的准确界保全p^e精度；mixed与Θ[x²]=3T3[x²]读取原usual接口。代码与独立精确certificate已核，有限数据只定号，不证明跨p非零。
+
 ## 正在接续
 
-193/194已推且source67正在实际pull。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算，接着提交。198审CV下原奇部全部Hasse独立，199审共同真实Gaussian二次范数乘积和两型usual桥，200接原137 Hilbert两角；未冻结部分不作已证调用。
+193/194已推且source67两仓实际pull已成功。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算后发布。198审CV下原奇部全部Hasse独立，199审共同真实Gaussian二次范数乘积和两型usual桥，200接原137 Hilbert两角；未冻结部分不作已证调用。
 
 九块Padé非零阶、J=O(L)、Smith及全部成本已登记；J+1≥9(L+1)，L=J不合法。native逐行gcd不控制高Smith与p变权。第一目标只需无穷不同p至少一原M∈Qp非零；当前未证明，持续推进。
 
 ## 同步、规则与写入
 
-- public_read_commit: d0eb2e8921932ee1e4f140ac0ab1bfaf2f2ea33e
-- public_pull_observed_utc: 2026-12-09 09:41:48 UTC
-- private_read_commit: 34b6466f819a91f01d5dc318897c0b87d469677e
-- private_pull_observed_utc: 2026-12-09 09:44:11 UTC
+- public_read_commit: 006a4d464315c0ce658ec90c156305c0418e0c26
+- public_pull_observed_utc: 2026-12-09 10:24:14 UTC
+- private_read_commit: 39c80bf2dbfe52dcc7eb31d80669ad3be927c216
+- private_pull_observed_utc: 2026-12-09 10:27:19 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source66 run48273180522/job148196021282真实partial clone/pull成功，root09:44:34全文读，clean，三规则不变。source65协调573d9014/issue7546272104保留；source66全题103条/101外会子树均同，九issue仅本会三新增；私三变化H全读，原E219 R552–556五篇全文均已读，范围见source66笔记。下次actual截止10:41:48/10:44:11 UTC，source67在本提交请求实际partial clone/pull，未完成前仍按source66实际时刻计时。每pull后读规则差异；API head和请求不计pull。
+source67 run48280503698/job148221481712真实partial clone/pull成功，root10:29:35全文读日志，clean，三规则不变；精确收据见[source67](notes/source-sync67-and-the-two-original-integral-first-moments-20261209.md)。source66全题103条/101外会子树同，九issue仅本会三新增；私三变化H与原E219 R552–556全文已读。source67新协调差异正在逐项读，未用compare的300文件截断作全目录。下次actual截止11:24:14/11:27:19 UTC，source68拟11:05前请求。每pull后读规则差异；API head和请求不计pull。
 
 native source66及10:22重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: 8d62084d47cf96a5ee44161ab229ec45945c05ac
-- api_fallback_checked_utc: 2026-12-09 10:27:33 UTC
+- api_fallback_checked_commit: 34abf929b81f6759bd8b22b063b9c57c9181012d
+- api_fallback_checked_utc: 2026-12-09 10:30:28 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

@@ -1,6 +1,6 @@
 # log
 
-196：完整原disc3固定chart比较及whole joint μ=0已独审，通常主部桥保留。
-195已推e303a75c，共同quartic原两整一阶；仍缺inf-p指定读取非零。
-source67 run48280503698/job148221481712实际pull进行中，完成收据待核。
-197接续发布，198/199交叉独审，200原137 Hilbert继续，两个目标未完。
+197：两Gaussian full periods、绝对Katz norm及所有原study型的两对角号已完整审证。
+source67两仓真实pull成功10:24:14/10:27:19，root全文读，三规则不变。
+193–196已推且issue已报；198/199独审，200接原137 Hilbert完整接口。
+继续原两whole usual主部的无穷p非零，两个目标未完。

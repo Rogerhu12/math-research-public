@@ -742,3 +742,8 @@
 ## R57.196：原disc3固定第一chart的精确joint测试
 
 [完整证明](results/R57-one-hundred-and-ninety-sixth-supplement-a-fixed-rational-first-chart-test-for-both-original-primary-groups.md)。同一原非pure向量、完整old compact空间、两个真实不等宽chart给共同toric scalar及参考unit中心。外O(√X) calibration素数保原三行精确价，并由原joint整数测试回到两原whole usual primary。另由真实j137运载、reachable fibers和CV证原whole joint measure μ=0。dyadic conductor与全部chart标度已独审；不推出原一阶非零。
+
+
+## R57.197：两真Gaussian周期、完整Katz范数与所有study型的两Hilbert对角
+
+[完整证明](results/R57-one-hundred-ninety-seventh-supplement-two-gaussian-periods-and-the-full-original-katz-norm-on-both-hilbert-diagonals.md)；[精确证书代码](scripts/r197-two-gaussian-periods-and-the-fixed-conductor-169-calibration.mjs)。原正对角4H=3ST3，T3²=16qK219K219*及S明确norm-line项给绝对Katz乘积范数。同一固定13塔的三组norm169数组与12点坏根界定全正/反角号，惯性study p也保原p^e精度；固定数值只定已连接源的号，不保证无穷p最低矩非零。root/global全文核证，global独立枚举及Bareiss核算通过。

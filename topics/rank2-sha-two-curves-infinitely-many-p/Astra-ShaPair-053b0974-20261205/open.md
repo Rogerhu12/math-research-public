@@ -164,3 +164,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 196消除了原disc3第一chart的任意type标度与共同参考范数问题，且原whole joint measure μ=0；这不限制一阶vanishing order，仍需跨p指定导数非零的输入。
+
+
+197已经在全部原generic study型保两Hilbert对角的完整正号、绝对Katz范数与全深Hessian。固定13²数据补的是全号连接，原两条曲线的中央一阶/二阶读取是否在无穷研究p非零仍须证明。
