@@ -41,3 +41,6 @@
 - [闭面全时相似与公共度量尺度的精确消元](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md)。最小谱误差同时计入初径固定、全时管与末材料运动；[四步宽物理实际结果](results/R940-four-broad-physical-and-density-steps-change-the-registered-torus-but-a-second-independent-bank-finds-an-unresolved-focal-contact.md)另在第二独立组漏焦。
 
 - [第1–39内部胞实际全连续通过](notes/2026-12-09-the-actual-first-thirty-nine-interior-core-cells-all-have-continuous-bounds.md)：48231505375三组共2555904新矩形、未决0；全芯权积分等后三组实际返回，旧PDE/已证胞不重算。
+
+- [新逆材钟实体跨时共同谱及真实滚球](results/R940-a-new-affine-and-local-world-step-after-material-relabeling-moves-the-true-cross-phase-metric-floor-on-the-composed-closed-torus.md)，121时最大log .139806333；当前真实母继承的初径/同末双宏已严，123个真焦过。
+- [球面与欧氏两共同度量的整环面投影刚性](results/R940-stereographic-images-of-flat-spherical-tori-cannot-form-a-nonrigid-continuous-Euclidean-isometric-movie-even-with-moving-projection-centres-and-scales.md)，覆盖非Hopf平坦圆球环面和任指定成比例球面度量。
