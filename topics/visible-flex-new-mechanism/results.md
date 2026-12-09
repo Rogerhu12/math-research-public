@@ -499,3 +499,5 @@
 - [Two whole frozen-material sphere images have resolved unregistered displacement](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md). The exact revolution reference and finite centered sphere differ in enclosed volume by more than .00599971528, giving a Hausdorff lower bound .00048 modulo O(3) and translations. A large continuous material motion remains open.
 
 - [The whole affine reference period matrix and the five remaining focal slabs of the 429-control world](results/R940-the-true-marked-harmonic-matrix-of-the-frozen-affine-section-is-separated-from-the-initial-integrable-world.md).
+
+- [Verified first controlled material on a whole embedded sphere](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md). The true d0d4 material and finite world yield all-point relative Gram error ≤1.850332e−7 and reach ≥.2308328; the earlier fixed-beta mass is independently replaced.

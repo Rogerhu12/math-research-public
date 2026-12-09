@@ -52,8 +52,8 @@ jobs:
           test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
           python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16341697960/zip > parent.zip
-          echo "f3f27bfc955d025623e6bbf77f5c8d583efa14b8993a10b4b841aec45cded3e3  parent.zip" | sha256sum --check
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16344846059/zip > parent.zip
+          echo "fc8030e5b27b2e717f1ff788b2eeb207336e170b818290e5b92dcf28312f1692  parent.zip" | sha256sum --check
           python - <<'PY'
           import zipfile
           from pathlib import Path
@@ -62,8 +62,8 @@ jobs:
           PY
       - name: Prove the whole controlled metric, support and principal curvatures on the recovered actual coordinates
         run: |
-          file=$(find parent -name integral-amplitude-0-K-16-N-256.npz -print -quit)
-          python topics/visible-flex-new-mechanism/scripts/r940_certify_one_saved_six_control_compact_carrier_in_its_own_frozen_metric_and_full_normal_tube.py "$file" d0d4c4dee80e8fe06efe796495addde5a89759dd0d2cfa74f3ceeb845c4e3fc0 direct-world
+          file=$(find parent -name actual-final-radial-minimax.npz -print -quit)
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_one_saved_six_control_compact_carrier_in_its_own_frozen_metric_and_full_normal_tube.py "$file" 81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99 direct-world
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
