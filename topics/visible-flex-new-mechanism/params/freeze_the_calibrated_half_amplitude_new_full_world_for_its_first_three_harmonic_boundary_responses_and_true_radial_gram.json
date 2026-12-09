@@ -1,0 +1,28 @@
+{
+  "code": "c9a5208ad03bcd9102ac79982e2d18cf296b68b0",
+  "parent_world": 48324299863,
+  "supported_amplitude": "1/2",
+  "certified_static_reference": 48329327864,
+  "working_radius": "101/100",
+  "boundary_harmonics": [
+    1,
+    2,
+    3
+  ],
+  "free_world_polynomials": 48,
+  "full_gram": true,
+  "fit": [
+    44,
+    80
+  ],
+  "held": [
+    71,
+    132
+  ],
+  "independent": [
+    96,
+    180,
+    239
+  ],
+  "new_field_only": true
+}
