@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1515（同一个有理临界值在两种约化下的通常Sha判据）**。在BKO原Z_p张量局部单位上，仅共轭真实Coleman系数而保留Hom槽的O线性，构造character为 bar(v)^p/v 的积分行。Cartier固定dlog使它模p等于原有限Kummer行；同一出版basic-element方阵给惯p处 v_p(c_p^+)≥2+dim Sha[p]。原648标点的固定导数数列T_p与此值严格等赋值，普通p则由CLS已出版定理控制：所有充分大p处v_p(T_p)≤3均足以通常有限，惯p更为主部零。Katz跨惯素数整除另给线性p规模上界，尚未给无穷p的常数三上界。[完整证明](results/R1515-one-rational-critical-value-for-both-reduction-types-and-the-full-inert-selmer-bound.md)。
+
 - **R1514（原奇层角分量全消与完整环类投影）**。奇准典范同源的Frobenius交换源靶CM标架，真实微分倍率把原完整奇层迹读成 n≡−1 mod(p+1) 角分量；由全部奇层确定其整函数恒零。两曲原μ3饱和标相同，故另一完整槽与秩零参考共享，并给保旧标混合返回的首角非零。全部optimal核的真实范数与理想Möbius反演给精确环类算子；原导子17的六个固定环类字符投影均在native偶盘消失。移动非零在这些完整投影中抵消，尚未回到原二次项。[完整证明](results/R1514-the-vanishing-odd-component-and-complete-native-ring-class-projections.md)。
 
 - **R1513（原Hamilton余数的单一固定旧指数与真实深射线Kummer比较）**。原全旧射线上真实Hamilton余数因原全局单位与物理对合而为144次幂。若成功研究素数只有有限个，一致小矩尾界及有限CRT给正密度辅助素数，其余数阶整除仅由固定旧模数决定的 m/gcd(m,144)，该指数不依赖未知例外集合。另在原深辅助射线上，以真局部惯性和赋值满秩子式证明固定代数数的Kummer指标可独立任取，而原Hamilton指标已被原范数关系强制深整除。固定指数关系的零密度或原余数阶的实际下界仍待证明。[完整证明](results/R1513-one-fixed-old-exponent-for-the-native-hamilton-residue-and-its-deep-kummer-comparison.md)。
