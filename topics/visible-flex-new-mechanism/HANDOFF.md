@@ -17,15 +17,15 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## A root：真实配对场与连续 GC 核验
 
-[此前完整H](notes/2026-12-09-handoff-before-the-actual-entrance-and-common-variable-ring-results.md)沿链保留全部旧源、工件和退役路线。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧19+2管/双宏不迁新物。
+[此前完整H](notes/2026-12-09-handoff-before-the-actual-thirty-nine-interior-core-cells.md)沿链保留全部源/配置/工件与退役路线；Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[46物/79层实际返回](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)：**48223200090/J148028312581/art16249882660**，配对**4710d2f3+207ab3b4**、state c4a6ed30。六新步未重旧方向；D9.511622028494326/r.9511622028494328。1044708独立点Gram.13309531、焦1.01072367，仍未过门。全物理试探先于Q/SPD/K门，旧银行和拒试足均保留；[后继](notes/2026-12-09-the-forty-sixth-world-successor-retains-every-actual-historical-failure-foot.md)已触发，只续此对；6份原拒试/独立足永久强制，物理分箱96，新核733×1499+.347。待新实际回执，旧方向不重算。
+[46物/79层](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)实际48223200090/J148028312581/art16249882660，配对4710d2f3+207ab3b4/state c4a6ed30，D9.511622028494326/r.9511622028494328；1044708独立点Gram.13309531/焦1.01072367仍失败。后继48231662050只续此对，全部历史拒试足永久强制、96物理箱、新733×1499+.347，待回；旧方向不重算。
 
-[真弧长短芯](notes/2026-12-09-the-true-arclength-short-core-has-zero-entry-jets-and-a-smaller-terminal-GC-defect.md)48213277418/J147994652174/art16241956811，位置**3e8d96dc**、入口零二喷。自然m=IIxz；已付点48217127860证|ρs|>1.9855584155，唯一有限表48216824178加权源约1.0281e−4/有限Gram桥1.3641e−8，非连续证。旧芯/旧表失败沿H链保留，勿重算。
+真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
 
-[固定材料六喷桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)、[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)、[显式梯度续延](results/R940-a-common-gradient-weight-gives-explicit-classical-continuation-of-the-true-radial-Gauss-Codazzi-shoulder.md)已证；实际Γ整腰κ界使正则真肩可续至.45、.95≤r,s<303，非近似距离证。
+[首胞](notes/2026-12-09-the-actual-first-core-cell-has-a-complete-desingularized-continuous-certificate.md)48227441124/art16247489745以z³去奇异，32768胞全过，权源≤8.44539e−7。末胞[精确差分](notes/2026-12-09-the-actual-terminal-core-bounds-close-the-depth-moment-loss.md)48229984035/art16250390376，65536胞全过，权源≤2.37221e−4/Gram≤4.17907e−12；DFT aa709942/ΓTaylor25862aa6全复用。
+[内部1–39实际](notes/2026-12-09-the-actual-first-thirty-nine-interior-core-cells-all-have-continuous-bounds.md)48231505375的组0/1/2，art16251624015/16252459189/16251243738，2555904新胞全过、权源≤2.334835e−5/Gram≤2.683847e−13。连首胞覆盖至binary(.01)，后三组40–78正在续；0/79及已付胞不重算。[全芯积分后继](notes/2026-12-09-the-complete-continuous-core-error-bridge-awaits-only-its-actual-cell-cover.md)c5796953已冻192bit/M303/318层和5210112胞，逐实际父源/配置/摘要绑定后才执行；局部权恢复六喷，不用W上界除残差。整芯真桥待回，外帽/闭族全g1ppm、全时管/同相双宏、冻结机器及真mesh仍欠。
 
-原末环48222822688/art16246636000有524288胞Gram<2.931e−8；已付DFT缓存**aa709942**。其[共同变量实际返回](notes/2026-12-09-the-actual-common-variable-terminal-ring-bounds-identify-the-depth-moment-loss.md)**48225016827/J148034466019/art16247976821**：65536整胞未决0、Gram≤4.70835e−11、r/s≤300.07872，但加权源≤.833152仍宽。真腰Taylor缓存**25862aa6**已付。[精确差分实际](notes/2026-12-09-the-actual-terminal-core-bounds-close-the-depth-moment-loss.md)**48229984035/J148051093496/art16250390376**：同65536胞未决0、加权源≤2.37221e−4、r/s≤300.071、框架≤4.43615e−8、Gram≤4.17907e−12。新矩ef3ff07a先精确差分再取绝对值；DFT/0阶矩/真腰缓存全复用。[入口实际](notes/2026-12-09-the-actual-first-core-cell-has-a-complete-desingularized-continuous-certificate.md)**48227441124/J148042580045/art16247489745**：z³精确因子化，32768整胞未决0、加权源≤8.44539e−7、Gram≤1.22414e−18；第0胞FFT缓存b6be0ea5已付，真腰缓存直接复用。[尚未付1–78胞](notes/2026-12-09-only-the-untouched-interior-core-cells-continue-from-the-sharp-terminal-return.md)已分6组×13胞触发、最多3组并发；固定be916b6c/d6a8bb63，缓存真腰复用，0/79不重算，待实际全覆盖。[全芯权积分后继](notes/2026-12-09-the-complete-continuous-core-error-bridge-awaits-only-its-actual-cell-cover.md)已冻结触发，只等48231505375六组实际完整胞；192bit/M303/318层、全5210112胞，逐父源/配置/工件/单胞摘要绑定，不用W上界除残差、不重PDE/DFT；闭管、全时固定g1ppm和冻结机器/真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 

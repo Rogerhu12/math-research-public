@@ -39,3 +39,5 @@
 - [两层真实物形、严格固定标的双剪与逐材全相对度量下界](results/R940-the-two-genuine-affine-world-successors-and-the-exact-marked-shear-have-one-composed-world-field-and-a-cross-time-metric-floor.md)；[同一候选空间弦的全段 signed-distance Hessian 控制](results/R940-the-true-normal-of-a-parallel-torus-level-propagates-through-the-large-ambient-map-and-only-the-small-material-derivative.md)。
 
 - [闭面全时相似与公共度量尺度的精确消元](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md)。最小谱误差同时计入初径固定、全时管与末材料运动；[四步宽物理实际结果](results/R940-four-broad-physical-and-density-steps-change-the-registered-torus-but-a-second-independent-bank-finds-an-unresolved-focal-contact.md)另在第二独立组漏焦。
+
+- [第1–39内部胞实际全连续通过](notes/2026-12-09-the-actual-first-thirty-nine-interior-core-cells-all-have-continuous-bounds.md)：48231505375三组共2555904新矩形、未决0；全芯权积分等后三组实际返回，旧PDE/已证胞不重算。
