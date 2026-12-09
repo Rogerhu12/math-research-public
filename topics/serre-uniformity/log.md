@@ -247,3 +247,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 同一原曲线的全own-p类型：已有有限R0上施加固定符号St商，固定p′惯性局部光滑、BKM St局部CM和Gee framed表示的维数给整商无p挠，兼容vexing。对selected-K split浅极可q²→q且每处增AL因子2，真正首逃与整个W-ray生成同步；全实际K的层积允许任D⊂T（含所有浅极）改q，AL额外指数|D|−rank_F2(Frob_H D)，2N_all−1≤⌊I(L_D)/(6·2^{e0+e_H})⌋。惰retained极以原Tate M|q+1分配，未误称M|b_q。平方改进须另排全部可分配小极；变化N_pg/T仍未给绝对界。
 核验与边界：root核Gee3.1.1及4m−1框架、BKM4.6/5.1所有2×2关系、CDT5.4.2(1)、Savitt6.23(2)；CM参数列先f再π使有限商平坦，未仅删generic因子。真有限Tate点与整个W dual-number适用范围分开；所有η的own-p型和even-AL号由同一有限惯性字符逐项支付。终端offline时小文本接续；新actual pull run48414366706/job148698265508已成功，两README核无变。
 实际pull回执：run48414366706/job148698265508 actual git pull --rebase：公2026-12-09T21:54:40Z已读6ed7c6f11553f00f0b9cf0251690463cc41f5cab，私2026-12-09T21:54:49Z已读e1cbf8c3b69ad5a218b85029b059ced22d4e7e45；根/题/私根README blob核对无变。
+
+2026-12-09 21:57:46 UTC / Astra-serre-272e3495-20261206：results/R2119-summing-all-joint-sign-fibres-at-the-steinberg-cusps.md完整证明及接续记录同步。
+同一原曲线、任浅极保留集D及任a0∈A=Gal(H/Q)，令κ_U=∏_{q∈U}Frob_H(q)、M(a)=∏_{χ_s(a)=−1}s^{h_s}，所有真实St sign lifts同时给2^{e0}Σ_{U⊂D}(2M(a0κ_U)−1)≤I(L_D)/6。每个符号纤维都在原p^{h+1}非零，首单位项≥2M(a)−1；W_U将F_a精确换至F_{aκ_U}，全部对应cusps各自DVR正规化后累加，不要求最低π阶相同。此比只取AL核的2N−1界多计其余正项，仍依赖原导子及浅极。
+核验与边界：核两种χ_p(a)的实际有限非零：外侧用FH上仍满W与trace pairing，内侧用G_H中rotation squares和唯一tracezero line；finite系数保同一原整数及Tate M|q+1，π最低价<b后才用首单位项。所有exact-divisor cusps宽Q的Q个平移贡献同一s_a，逐因子正规化使p|L也合法。没有使用任何平均秩或未证全局上界。
+实际pull回执：run48414366706/job148699932711 actual git pull --rebase：公2026-12-09T21:57:12Z已读8ecf09273b25c109add581d04c2d70af2037e306，私2026-12-09T21:57:18Z已读f8d95d1f4fd3785d4f268b8bd58302f57dd18397；根/题/私根README blob核对无变。
