@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist**（已证明）：[完整证明](results/R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist.md)。原K=M、width6四行b=4p,4p²,p,p²、[J]=[b]=[s²]，保任实际d=sf(−3(J−1728))。若指定C:y²=x³+d³b² rank≤1，原小指数p∤n迫全部有理点在p局部去3挠后闭包恰A_k，k=floor(vpJ/3)≥h_p；对dV²=U³+b²的非零U，精确最小深度由w<0时−w/2、w=0或j时0、w>j时w−j给出。故一个独立p-unit U或ds²=1+br³且p∤r的有理解即排原首层，含移动d且局部3挠无需有理。p8两行负偶squarefree d、3∤d、d在p裂、3∤h(Q√d)时，逐位下降及Scholz/parity给Sel3恰1，免rank前件；仍需同一原数据上的实际p-unit点。旧d1二式判据不重计，高秩和全群深局部像仍开。
+
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-08-before-real_cusp.md](results-archive-2026-12-08-before-real_cusp.md)；旧结论不重计，按需要读取对应证明。
 
 - **R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field**（已证明）：[完整证明](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)。固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。 精确去重：固定F的非共同CM各层及整J已由R2118的DU界排清，新增固定F实份额消费者只按旧未闭same-CM余支计；M的固定Cardano类不固定J cubeclass或单一Mordell纤维，仍保无rank前提。 进一步去重R1300：五固定同CM二分域、p1(3)、全原标量已有L∞/H≪logp/p，非仅四个cube/rank1支；新增在M及其他原量词、全部共同N、变化域费用，不重计该旧单p实界。
