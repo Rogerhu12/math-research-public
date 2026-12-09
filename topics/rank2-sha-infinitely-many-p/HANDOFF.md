@@ -39,3 +39,9 @@
 在全部原 balanced 七族上保留每个真实 ordinary Euler、共同旧测试和周期，给单个 unit 筒的原 global Godement 公式。中心 logarithm 代表使全内层逐行精确抵消，仅剩两条 outer annuli；下层七相位给实际 $\pi^2$ column，同一整对称线上的完整 section 满足 $\min(2m,\mathrm{cont}\,\mathcal H_m)=\min(2m,\inf_\nu v_pJ_\nu)$。无界层全部 $p^{2m}$ 整除与原通常主部无限等价；同时明确共同源投影的 carry，未把两个单槽先当独立有界周期。跨 study primes 的真实 section 非零继续。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
 
 实际同步：2026-12-09 15:42:12 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae8dea3d6628235d70580427aed3b1eefab39125**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1546：普通单边分歧除点塔上的临界值整性
+
+重新支付 Eisenstein–Kronecker integral cocycle 中的分歧因子：$\det M/\sqrt{|\mathrm{disc}F|}$ 在标记位的赋值恰为负半个共轭侧 discriminant 指数；$l=1$ 时 codifferent 的多项式幂消失。固定点的 $\pi$ 除点及 torsion 塔在共轭侧不分歧，全部大辅助 conductor Euler 和 smoothing 因子可显式选择，遂有 $v_\pi Z_{Y_{\pi,n}}\ge0$、$v_\pi Z_{V_{\pi,n}}\ge-n$，原 CM 周期不改精度。它们是实际下赋值界，尚未当作比值上界或通常 Sha 有限性。[完整证明](results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md)。
+
+实际同步：2026-12-09 15:42:16 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **861556e9f44cb29c7a668a8a70c01c2388b43033**；相对前次已读提交，根 README 与本课题 README diff 均为空。
