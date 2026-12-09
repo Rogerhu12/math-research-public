@@ -1,0 +1,43 @@
+name: Fit full two-dimensional material clocks to both true curvature-priced surfaces
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-true-paired-disk-symplectic-clocks.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [1, 2]
+        level: [0, 1]
+    env:
+      LEVEL: ${{ matrix.level }}
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','bfd524050aa00dda95b0c26be3284aac2cdb8618','573add0085dd2f021891bec75d12e5cd3e07b11d','dd97004a1db41be9394118ebe117b60051305259','4ffc7294ebe36764dd6a59bb59b754fc8bf4f906','f7cc88188026d3ebaa97d721b61c75fda4fd63a2','5bc9a8c25327260f71eef1c3963caddc66eb2aea','b0edbaf7a48dbd025eaa5de1bdef3179b4d52480','74ce96800d7557778ea291d1d1282f0b694c024f','256a60a03ff672459b58ebe5877794bbe787bdaf','b99eaab65e1e9571ebe57e99e55e28609cb58153','adeae64316f3e46440fa0d5d4c608a427a57fa84','74f686b476ad7a08f1e12202b332e9ab951b2caa','fe93ce93d6d394d63fdda8e8e2fd69440022bb7b','1120ce358e6e1e7e6a5dca7bb171fb4b1a596bd4','77621f3dccfaa043ba29ab5c35eed46b18219b16','a29d23066c3f0baaf3bf00a28414c8ab91dc8e29','f1b0157138c2da6f191abfef7e89f25fe4fd9bcd','dfd2dea16d59ce85f855376717f33b8d3e9274d9','f9a1745f26d99f4f5e3016f9d10ecae167dc9e09','22a831f46dce9c63a25ed495746f1f5e23580cf9','46d57b65b22a40f64f72812d7ffbe1ef36380c1e','26ea5d005369da5e9ee3a7025758b2ae0b2bf7e1','4cecf6af463fb950d2c6ccb6f61be2b127324c95','ddd390197fc94360ccdbd5811c9e699b2cdb7804']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node --max-old-space-size=5900 - <<'JS'
+          const D=require('./free_positive_disk_all'),word=Number(process.env.CASE_ID),fine=Number(process.env.LEVEL),words=[{"cut":0.4696280605222449,"hardShape":false,"edgeWeight":2.5,"poseWeight":2,"Cgoal":2.78,"cWeight":1,"Rgoal":1.76,"Rweight":1.5,"Sgoal":0.36,"Sweight":0.6,"hardQ":512,"hardSteps":720,"band":90,"liftK":82,"K":2,"L":3,"deg":4,"nr":7,"nq":12,"pq":4,"pn":24,"it":2,"world":true,"worldQ":128,"worldNr":74,"waistReference":0.7084720675632397,"amplitudes":[0,0.5,1],"weld":true,"cartesian":{"K":3,"L":4,"it":14,"nr":22,"nq":16,"Cgoal":2.77,"Cweight":1,"Rgoal":1.7428412862055696,"Rweight":1.4,"Sgoal":0.36,"Sweight":0.6,"Kweight":0.0015,"clock":true,"killingFit":{"K":3,"L":5,"it":14,"hardNr":10,"capNr":32,"angles":16},"finiteFit":{"K":3,"L":5,"it":16,"nr":14,"nq":14,"steps":24,"phases":4,"peakWeight":0.6,"metricPeak":0.05}},"restoreGrip":true,"green":{"angles":16,"orders":[[3,6]],"extra":1,"levels":64},"material":{"low":0.4,"high":2.672,"d":0.31,"kernelOrder":3,"A":1.84,"gap":0.7084720675632397,"a":1.3162471796911448,"b":0.6077751121279051,"halfWindow":0.8459733531694837},"weldHardNr":48,"release":{"fixedShoulder":0.065,"shape":{"K":3,"L":4,"rimPowers":[12],"Cgoal":2.745,"Rgoal":1.727,"Sgoal":0.36,"Cweight":1.35,"Rweight":1.8,"Sweight":0.65,"killingFit":{"K":3,"L":6,"it":14,"capNr":25,"angles":12},"finiteFit":{"K":3,"L":6,"it":18,"nr":16,"nq":15,"steps":24,"phases":4,"peakWeight":0.85,"metricPeak":0.07}},"auditRadial":52,"auditAngles":24,"auditHard":18,"flow":{"nr":27,"nq":34,"steps":48,"phases":12},"keepInitialShape":true,"energy":null,"motion":{"joint":true,"K":2,"L":2,"bells":[[0.676,0.078],[0.565,0.1]],"interfaceRadial":true,"H":2,"it":18,"nr":14,"nq":16,"phases":6,"steps":30,"auditNr":22,"auditNq":29,"auditPhases":12,"auditSteps":60,"shapePhases":12,"shapeAngles":30,"shapeRadial":44,"Cgoal":2.81,"Cweight":1.3,"Sgoal":0.365,"Sweight":0.7,"peakWeight":0.5,"metricPeak":0.025,"Rgoal":1.7286718448464,"Rweight":1.3}}},{"cut":0.4696280605222449,"hardShape":false,"edgeWeight":2.5,"poseWeight":2,"Cgoal":2.78,"cWeight":1,"Rgoal":1.76,"Rweight":1.5,"Sgoal":0.36,"Sweight":0.6,"hardQ":512,"hardSteps":720,"band":90,"liftK":82,"K":2,"L":3,"deg":4,"nr":7,"nq":12,"pq":4,"pn":24,"it":2,"world":true,"worldQ":128,"worldNr":74,"waistReference":0.7048717577712313,"amplitudes":[0,0.5,1],"weld":true,"cartesian":{"K":3,"L":4,"it":14,"nr":22,"nq":16,"Cgoal":2.77,"Cweight":1,"Rgoal":1.7339845241172291,"Rweight":1.4,"Sgoal":0.36,"Sweight":0.6,"Kweight":0.0015,"clock":true,"killingFit":{"K":3,"L":5,"it":14,"hardNr":10,"capNr":32,"angles":16},"finiteFit":{"K":3,"L":5,"it":16,"nr":14,"nq":14,"steps":24,"phases":4,"peakWeight":0.6,"metricPeak":0.05}},"restoreGrip":true,"green":{"angles":16,"orders":[[3,6]],"extra":1,"levels":64},"material":{"low":0.39,"high":2.58,"d":0.32,"kernelOrder":3,"A":1.84,"gap":0.7048717577712313,"a":1.3123201427848117,"b":0.6074483850135803,"halfWindow":0.8132685828017974},"weldHardNr":48,"release":{"fixedShoulder":0.065,"shape":{"K":3,"L":4,"rimPowers":[12],"Cgoal":2.745,"Rgoal":1.719,"Sgoal":0.36,"Cweight":1.35,"Rweight":1.8,"Sweight":0.65,"killingFit":{"K":3,"L":6,"it":14,"capNr":25,"angles":12},"finiteFit":{"K":3,"L":6,"it":18,"nr":16,"nq":15,"steps":24,"phases":4,"peakWeight":0.85,"metricPeak":0.07}},"auditRadial":52,"auditAngles":24,"auditHard":18,"flow":{"nr":27,"nq":34,"steps":48,"phases":12},"keepInitialShape":true,"energy":null,"motion":{"joint":true,"K":2,"L":2,"bells":[[0.676,0.078],[0.565,0.1]],"interfaceRadial":true,"H":2,"it":18,"nr":14,"nq":16,"phases":6,"steps":30,"auditNr":22,"auditNq":29,"auditPhases":12,"auditSteps":60,"shapePhases":12,"shapeAngles":30,"shapeRadial":44,"Cgoal":2.82,"Cweight":1.3,"Sgoal":0.365,"Sweight":0.7,"peakWeight":0.5,"metricPeak":0.025,"Rgoal":1.7198870889588,"Rweight":1.3}}}],o=words[word-1];
+          if(fine){o.hardQ=1024;o.hardSteps=1600;o.worldQ=256;o.worldNr=132;o.weldHardNr=82;o.release.auditRadial=88;o.release.auditAngles=45;
+            Object.assign(o.release.motion,{K:3,L:2,H:3,it:26,nr:20,nq:23,phases:8,steps:48,auditNr:38,auditNq:47,auditPhases:16,auditSteps:80,shapePhases:20,shapeRadial:67,shapeAngles:56});}
+          const a=[{"M":7,"nr":36,"Q":32,"K":2,"L":3,"timeModes":2,"it":12,"phases":5,"tableR":35,"tableQ":40,"nrFit":13,"qFit":16,"peakScale":1.8,"fd":0.000003,"auditPh":8,"auditNr":24,"auditQ":31,"flowSteps":26,"collar":[0.915,0.975]},{"M":9,"nr":54,"Q":44,"K":3,"L":4,"timeModes":3,"it":14,"phases":7,"tableR":47,"tableQ":54,"nrFit":18,"qFit":22,"peakScale":2.2,"fd":0.000003,"auditPh":12,"auditNr":33,"auditQ":43,"flowSteps":38,"collar":[0.92,0.98]}][fine];o.release.motion.exchange=[{"it":12,"target":0.011,"cd":9.86,"wC":0.034,"mark":0.202,"wR":0.28,"wQ":0.7,"train":{"nr":10,"nq":11,"steps":24,"phases":4,"ro":0.11,"qo":0.29},"active":{"nr":16,"nq":18,"steps":36,"phases":6,"ro":0.63,"qo":0.73},"independent":{"nr":31,"nq":35,"steps":70,"phases":10,"ro":0.46,"qo":0.42}},{"it":16,"target":0.012,"cd":9.88,"wC":0.046,"mark":0.203,"wR":0.34,"wQ":0.7,"train":{"nr":13,"nq":14,"steps":36,"phases":6,"ro":0.11,"qo":0.29},"active":{"nr":21,"nq":22,"steps":48,"phases":8,"ro":0.63,"qo":0.73},"independent":{"nr":39,"nq":46,"steps":84,"phases":12,"ro":0.46,"qo":0.42}}][fine];o.release.motion.generating=[{...a,preflow:true},{...a,preflow:false}];const z=D.solve(o).validation.weld.final.released.moving;console.log(JSON.stringify({word,fine,clocks:o.release.motion.generating,exchange:z.exchange,generating:z.generating}));
+          JS
