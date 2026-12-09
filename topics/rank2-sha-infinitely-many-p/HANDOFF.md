@@ -45,3 +45,9 @@ open已更新为d501bc5eda977a54ffe9f1376b3493a416b6b826（23778B），GAPS补�
 取z_j=KA^(Lj−1)及正period微分，原点Dt z=1，消除ambient K/t极点；两原值精确经D_j^p(D_jg)/(p+1)!及整数插值读回。显式普通t-PF式支付regular邻域，保原第一次除p，不把单槽条件升成全p-curvature零。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 22:26:19 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ac55eee3d42a08db482f3da6ca1ba7ea2c76986f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561补证：Five fixed derivations for every first-circle multiple and the determinant-preserving shear
+
+同五个真regular场至p⁵同时读所有1≤l<p原multiple，且全λ系数级保Pascal双边同det。惯第一竖场为b∂λ，原首剪切多项式保固定y₆非native单位；坏只给λ0本原角，未虚计全部multiple或λ为独立坏条件。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:26:22 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **349571c64b403fa9f0b938d747f9729da29524a2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
