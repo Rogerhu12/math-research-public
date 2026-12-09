@@ -74,3 +74,24 @@ $$
  |\sin(\phi/2)|\left[\frac{|c_0|}D+2\sin(\alpha/2)\right].
 $$
 This upper bound uses one actual ambient rigid comparison. It applies with an arbitrarily large rigid cap. In the limit of negligible relative eccentricity and active-annulus displacement, a relative tilt of at least $2\arcsin(0.15)$ is necessary for the required material ratio.
+
+## A central model with a spectral gap at every other integer frequency
+
+There is also a central profile with the two desired kernels, an irrational travel angle and a uniform spectral gap on their complement in **all** positive integer sectors. This concerns the whole-line central operator. The finite-radius flat tails and the nonlinear inversion remain separate.
+
+Set $B=a^2=18/5$ and take $N=25k^2$ for a sufficiently large positive integer $k$. Let $A_N=\sqrt{49/25+1/N}=\sqrt{49k^2+1}/(5k)$. The square lies strictly between successive integer squares after multiplication by $25k^2$, so $A_N$ is irrational. The unperturbed operator is
+$$
+H_{j,N}=-\partial_X^2+B+j^2(X^2-A_N).
+$$
+Place the three independent bumps used above in one compact interval in $X>2$, strictly outside the two turning points. The three-by-three derivative at $A=7/5$ is invertible there by the same analytic independence. With $A_N-7/5=O(1/N)$, the smooth implicit function theorem gives a potential perturbation $v_N$ with every fixed smooth norm $O(1/N)$, supported on these bumps, such that the three specified eigenvalues of $H_{j,N}-j^2v_N$ are $0,0,1/N$. The turning interval is unchanged and its travel angle is $\pi A_N/2$. A quadratic irrational has the required Diophantine lower bound. The radius solves $r''=2ar'-(A_N-X^2+v_N)r$. Before the supported perturbation it is the positive increasing radius of Lemma 4.5, since $B-A_N>0$. On $X>2$ the coefficient $X^2-A_N-v_N$ is positive. Its solution preserves $r,r'>0$ thereafter.
+
+Here is the all-frequency check. For $j\le N^{1/4}$, the min-max change from the rational central model, including both $A_N-7/5$ and $v_N$, is at most $Cj^2/N$. For sufficiently large $N$ every previously nonzero energy remains separated from zero. The three previously zero energies were set individually.
+
+For $j>N^{1/4}$, the unperturbed energy $e=j(2m+1)+B-j^2A_N$ cannot vanish. For $|e|\le1$, the nonzero rational number $(j(2m+1)+B)^2-j^4A_N^2$ has denominator dividing $25N$. Dividing by the positive sum of its two square roots gives $|e|\ge c/(Nj^2)$, with an absolute $c>0$ here. To control the entire path $H_{j,N}-t j^2v_N$, take a smooth bounded nonnegative function $d$ which is zero up to a point strictly to the right of the right turning point, positive on the bump interval, and constant after it. Choose its increasing part in the fixed forbidden region and $|d'|$ small enough that $X^2-A_N-tv_N-(d')^2$ has a fixed positive lower bound there. For a normalized eigenfunction with $|e(t)|\le1$, the exact integration-by-parts identity is
+$$
+0=\int |(e^{jd}\psi)'|^2+
+\int [B+j^2(X^2-A_N-tv_N)-e(t)-j^2(d')^2]e^{2jd}|\psi|^2 .
+$$
+The negative contribution is bounded by $Cj^2$ where $d=0$. On the bump interval this proves $\int |\psi|^2\le C e^{-c_1j}$. The eigenvalue derivative along the path has absolute value at most $Cj^2e^{-c_1j}/N$. This is smaller than half $c/(Nj^2)$ for all $j>N^{1/4}$ once $N$ is large. A branch starting outside $[-1,1]$ also cannot reach zero because it must travel from an endpoint of that interval with the same derivative bound.
+
+Finally, for each fixed chosen $N$ the unperturbed large-$j$ gap is uniform. The number $A_N^2 j^2-(2m+1)^2$ belongs to $(25N)^{-1}\mathbb Z$. If a sequence of energies tended to zero with $j\to\infty$, it would converge instead to $2A_N B$, by writing $2m+1=jA_N+(e-B)/j$. The limiting number is irrational, at positive distance from this fixed lattice. The exponentially small large-$j$ perturbation preserves the uniform gap. The finitely many remaining sectors have discrete simple spectra, including the selected $1/N$ at frequency eighteen. Removing the two specified zero eigenfunctions therefore leaves a bounded inverse in the direct sum of the positive integer angular sectors of the central line model.
