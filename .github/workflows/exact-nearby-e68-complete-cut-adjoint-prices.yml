@@ -1,0 +1,136 @@
+name: Evaluate the actual sources of both positive collar adjoint families
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-complete-cut-adjoint-prices.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '4'
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48191925756
+          github-token: ${{ github.token }}
+          name: physical-cut-adjoints-${{ matrix.side }}-48191925756
+          path: ${{ runner.temp }}/physicaltrial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48192787817
+          github-token: ${{ github.token }}
+          pattern: continuous-cut-adjoint-${{ matrix.side }}-*
+          path: ${{ runner.temp }}/directed
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48149587581
+          github-token: ${{ github.token }}
+          pattern: eight-physical-force-piece-*-48149587581
+          path: ${{ runner.temp }}/measure
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48149587581
+          github-token: ${{ github.token }}
+          name: eight-physical-test-cache-48149587581
+          path: ${{ runner.temp }}/measure/cache
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/tube
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: signed-angular-sweep-partition
+          path: ${{ runner.temp }}/partition
+      - name: Read current rules and freeze signed model
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          cd "$RUNNER_TEMP"
+          echo 'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7  retained/common.zip' | sha256sum -c -
+          unzip -qo retained/common.zip
+          tar xf common.tar
+          for i in {0..23}; do
+            (cd "banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            d="high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then d=spline/spline-high-border-0-47937527657; fi
+            (cd "$d" && sha256sum -c hashes.txt)
+            (cd "spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+          done
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Reuse the measured exterior graphs covering the 12 collar elements
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,zipfile
+          t=pathlib.Path(os.environ['RUNNER_TEMP']);p=t/'partition';out=t/'graph';out.mkdir()
+          sources={(s,k):run for s,k,run in json.loads((p/'resume-manifest.json').read_text())['sources']}
+          slices=json.loads((p/'partition.json').read_text())
+          cells=range(12) if os.environ['SIDE']=='south' else range(4107,4119)
+          requested={}
+          for i in cells:
+              row=next(r for r in slices if r['first']<=i<r['end'])
+              for s,key in ((-1,'lowerLeaf'),(1,'upperLeaf')):
+                  part=row[key];requested.setdefault((s,part),[]).append(i)
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          for (s,part),ii in requested.items():
+              key=f'angular-prices-{s}-{part}';run=sources[s,part]
+              found=json.loads(subprocess.check_output(['gh','api',prefix+f'runs/{run}/artifacts?name={key}']))['artifacts']
+              if len(found)!=1 or found[0]['expired']:raise ValueError(('missing graphs',key,run))
+              record=found[0];z=t/(key+'.zip')
+              with z.open('wb') as f:subprocess.run(['gh','api',prefix+f'artifacts/{record["id"]}/zip'],stdout=f,check=True)
+              with z.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+              if 'sha256:'+actual!=record['digest']:raise ValueError(('changed original archive',key))
+              with zipfile.ZipFile(z) as stream:
+                  for i in ii:
+                      dest=f'graph-{s}-{i}.npz'
+                      names=[k for k in stream.namelist() if pathlib.PurePosixPath(k).name==dest]
+                      if len(names)!=1:raise ValueError(('missing material graph',key,dest))
+                      (out/dest).write_bytes(stream.read(names[0]))
+              z.unlink()
+              print('ACTUAL_COLLAR_GRAPHS',s,part,ii,record['id'],actual)
+          PY
+      - name: Price all retained physical errors and both original polar maps
+        run: |
+          python "$RUNNER_TEMP/science/material_terminal_cut_adjoint_prices.py" "$RUNNER_TEMP" "$RUNNER_TEMP/physicaltrial" "$RUNNER_TEMP/graph" ${{ matrix.side }} "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-physical-cut-price-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+          if-no-files-found: error
