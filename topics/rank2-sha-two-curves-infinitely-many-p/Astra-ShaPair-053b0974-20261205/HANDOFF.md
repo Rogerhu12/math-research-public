@@ -36,9 +36,11 @@ min(v_p(A_t)−2h,h)=min(v_p(B_t)−2h,h)=min(v_p(M_d),h)。
 
 190：以u_d=ξ_d/||ξ_d||²仅校准left，原每个right R_{d,s,t}字面相同。全sign coset两probe严格对角，固定c*可取λ_B,barc*≠λ_A,barc*。参考中心P(1/barπ)为有限族degree≤3（det≤6）代数多项式，非零常数精确g0·24|H|λ；保所有coherent norms。系数norm给固定Q(2Reπ)，calibration非unit素数至X仅O(√X)，全部例外valuation也有固定K0上界。故外部study p全t倍p−1，原A及固定D_c*和有理DΣ真非零，vπ(D_c*)=vp(DΣ)=vp(A_A)+vp(A_B)，vp(A_d)=vp(B_d)无截断；例外h>K0仍非零且成本有界。单Z_s、D_c*在K，不冒称Q；A、ηmeans、共轭稳定DΣ才有理。固定AP的非零亦已证明；没有给原left估值上界或k=2。
 
+191：全部finite-component匹配加raw热恒等给8个partial-M的全(t,2t,t)jet，非只中心。每η平均有精确[κ_d]^tΩ_p^{-4t}Nhat_d(t)=g_t B_d,t P_d,π((π/barπ)^t)，P常数1、degree≤4、有限相位整，故Euler≡1 modπ^t、vp(Nhat_d(t))=vp(B_d,t)无截断。每个大study p，2≤k_d=ordNhat≤vp(B_d,p−1)≤2(p−1)+O(p/logp)；固定p深j最终vp(B_d,(p−1)p^j)=k_d(j+1)+v(a_k)。整Amice先消共同〈κ〉^z；k=2 iff 原M_d非零，但没有证inf p的k=2。
+
 ## 正在接续
 
-191的全partial-M高jet、两right germs每p非恒零及线性阶界已冻结，root/literature独审通过，待推；不能由高阶非零代二阶。接续完整Katz比值与原left局部因子。190的全split扩张正在逐usual Selmer及twist因子核；旧native预算已按全ordinary密度1/2，不重复加收益。original推进188完整反角的全sign与原real-period桥；固定q样本不可直接定别的q。
+191全权插值与阶界已完整审证；接续193完整Katz比值与原left局部因子，不能由高阶非零代二阶。190的全split扩张正在逐usual Selmer及twist因子核；旧native预算已按全ordinary密度1/2，不重复加收益。original推进188完整反角的全sign与原real-period桥；固定q样本不可直接定别的q。
 
 九块Padé非零阶、J=O(L)、Smith及全部成本已登记；J+1≥9(L+1)，L=J不合法。native逐行gcd不控制高Smith与p变权。两原Mellin无条件T²，双usual∞迫额外消失；第一目标只需无穷不同p有一原M∈Qp非零。
 
@@ -55,6 +57,6 @@ min(v_p(A_t)−2h,h)=min(v_p(B_t)−2h,h)=min(v_p(M_d),h)。
 source65 run48266874605/job148174439211真实partial clone/pull成功，root09:06:33全文读，clean，三规则不变。全103题条目另比，101外会H/log不变，九issue只本会新评；母1505/1506异曲线。协调573d9014/issue7546272104。下次actual截止10:04:37/10:06:24 UTC，source66拟09:45前请求。每pull后读规则差异；API head和请求不计pull。
 
 native source65重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: 4b33f08481a621833f8e8b7c9e29fe12daa62cc0
-- api_fallback_checked_utc: 2026-12-09 09:26:38 UTC
+- api_fallback_checked_commit: 64ef51a6210b2bd1f789f00bc4f8b896d78b191b
+- api_fallback_checked_utc: 2026-12-09 09:28:03 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

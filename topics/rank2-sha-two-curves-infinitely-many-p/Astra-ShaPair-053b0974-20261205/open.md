@@ -140,3 +140,8 @@ Both specified right Fourier numerators are nonzero at every sufficiently large 
 ## After R57.190: original fixed columns and the rational averaged determinant
 
 The true s=1 rows, one fixed old shifted determinant and its conjugation-stable rational average are now nonzero at the proved weights. Calibration exceptions are at most O(sqrt(X)); outside them the determinant valuation is exactly the sum of the two original first-column valuations, which equal the two designated right-mean valuations without truncation. At all remaining large study primes a fixed additional depth suffices with bounded calibration cost. This closes the former nonzero-column and right-column-cost gates. It leaves the actual original left second-moment valuations unresolved. The fixed Gaussian determinant must not be represented as a rational integer; only its stated rational average has that numerator.
+
+
+## After R57.191: full functions and their actual finite slopes
+
+Both true right Fourier Mellin functions are nonzero on every sufficiently large study branch, with an exact Euler correction and an eventual valuation slope k_d(p). Their orders are at least two and at most 2(p-1)+O(p/log(p)). This removes the possibility of an identically zero full right function and supplies a proved uniform bound, but the original problem requires k_d(p)=2 for at least one row on infinitely many distinct p. A higher nonzero coefficient or a linear bound in p does not meet that requirement. The full Katz ratio is being computed with its own branch, periods and old local factors.
