@@ -1,0 +1,37 @@
+{
+  "schema": "q151-free275-original-material-owner-live-gradient-v1",
+  "entry": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "reader": "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+  "legacy_plan": [
+    "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd"
+  ],
+  "reference_readback": [
+    "results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "d418c706c412fc405e26ca127bb4d7ae4d01a842a014d432a2e5c22f5f6639ed"
+  ],
+  "numeric_options": {
+    "minutes": 270,
+    "tile_rings": 2,
+    "kernel_cache_mib": 14000
+  },
+  "received": [
+    "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "4689827e7bb8fddaa932b8ff70e79d473b4b847b4596b740b2ce9381945eb34b"
+  ],
+  "continued": [
+    "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+    "3ae5457125f6f356f064c639f9412a17fe320ed9f962c3f3ce5e0d7bfb867237"
+  ],
+  "previous_producer_plan": [
+    "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+    "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8"
+  ],
+  "previous_producer_job": [
+    "parameters/contact_H080_soft_free275_preserve_768_tiles_with_the_live_decision_gradient_4f20805d_job.json",
+    "d5d06c9b4dbdf321b270e977fc3360c1552517300d1ae694d023b1e3a0a7ed16"
+  ]
+}

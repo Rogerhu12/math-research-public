@@ -247,7 +247,9 @@ def main():
                                   "receive-rules-R27-JSON-from-original-successful-archive",
                                   "receive-H080-soft275-original-537-failed-reader-JSON",
                                   "receive-H080-soft275-original-541-successful-reader-JSON",
-                                  "preserve-H080-pressure36-original-15823038465-ZIP-bytes"):
+                                  "preserve-H080-pressure36-original-15823038465-ZIP-bytes",
+                                  "receive-rules-R28-JSON-from-original-successful-archive",
+                                  "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
     from restore_registered_historical_reception_sources_4f20805d import run as restore_registered_historical_sources

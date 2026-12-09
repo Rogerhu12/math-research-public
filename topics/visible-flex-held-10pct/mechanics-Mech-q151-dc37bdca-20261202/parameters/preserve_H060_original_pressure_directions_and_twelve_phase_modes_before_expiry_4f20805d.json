@@ -1,0 +1,45 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47360470464,
+      "job_id": 145136389456,
+      "source_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+      "archive_id": 15880821934,
+      "archive_name": "q151-extension-47360470464-1-contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient",
+      "archive_bytes": 2619853,
+      "archive_sha256": "3635a1707c347836b6ed053a5697cc196bd644d6ce5d0a7c01f3ec4758db06a0",
+      "observed_expires_at": "2026-12-09T19:34:34Z",
+      "producer_receipt": [
+        "results/runs/47360470464/extension-1-contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient/run.json",
+        "f7acef5e1ef53301c32d75191f155516884c94e5cb8f521f1de4e2eb86caaaf4"
+      ]
+    },
+    {
+      "run_id": 47417867513,
+      "job_id": 145338361144,
+      "source_commit": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+      "archive_id": 15905211335,
+      "archive_name": "q151-extension-47417867513-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases",
+      "archive_bytes": 4475255,
+      "archive_sha256": "3f2fe19d83f7365e585d449b9a717b5aacb6338d15566f881c82e58937760452",
+      "observed_expires_at": "2026-12-10T00:53:04Z",
+      "producer_receipt": [
+        "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/run.json",
+        "8797bce0d15433a2a53c23dd4df8fe4cb10082694a5f745450a110856e41948c"
+      ]
+    }
+  ]
+}

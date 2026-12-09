@@ -1,8 +1,8 @@
 {
-  "schema": "q151-two-actual-held-readbacks-with-537-sync657-v1",
+  "schema": "q151-two-actual-held-readbacks-with-541-soft275-v1",
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 539,
-  "recorded_utc": "2026-12-09 06:20:24 UTC",
+  "batch": 543,
+  "recorded_utc": "2026-12-09 08:22 UTC",
   "actual_reader": {
     "run_id": 48189787898,
     "source_commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
@@ -841,188 +841,483 @@
     "meaning": "42 accepted updates remain nonstationary. Keep the original 654-to-657 common-middle convergence gate and the previously accepted source/exterior/interior checks; no replacement of the 604-control grip-load bounds."
   },
   "H080_275": {
-    "physical": {
-      "archive": {
-        "run_id": 48180510588,
-        "job_id": 147881974526,
-        "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
-        "archive_id": 16228536633,
-        "archive_name": "q151-extension-48180510588-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles",
-        "archive_bytes": 263037,
-        "archive_sha256": "89df6977ea02473c076a7f6c25f36074b455bda8b28986ea117af9cb7b793147"
-      },
-      "solver_step": "failure",
-      "physical_steps": [
-        {
-          "name": "Recover the four SHA-verified source fields",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 5,
-          "started_at": "2026-12-08T22:50:33Z",
-          "completed_at": "2026-12-08T22:50:50Z"
-        },
-        {
-          "name": "Restore completed optimizer diagnostics for existing readers",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 6,
-          "started_at": "2026-12-08T22:50:50Z",
-          "completed_at": "2026-12-08T23:05:10Z"
-        },
+    "actual_document": {
+      "path": "results/runs/48259074655/extension-1-receive-H080-soft275-original-541-successful-reader-JSON/output/original_541_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 42774,
+      "sha256": "4689827e7bb8fddaa932b8ff70e79d473b4b847b4596b740b2ce9381945eb34b",
+      "git_blob": "350eaf3a38cbbc76120bb20b242b964ec134a45b",
+      "ref": "7408acd8b3841f3d0d2fa35d022d2c733b9cfb32"
+    },
+    "restore": {
+      "path": "results/runs/48259074655/extension-1-receive-H080-soft275-original-541-successful-reader-JSON/output/original_541_reader/restore_H080_soft_free_275_current_field_and_trials.json",
+      "bytes": 610,
+      "sha256": "3ae5457125f6f356f064c639f9412a17fe320ed9f962c3f3ce5e0d7bfb867237",
+      "git_blob": "ff729d99c579dc50b57a2eb4f16bcaf2287d87f8",
+      "ref": "7408acd8b3841f3d0d2fa35d022d2c733b9cfb32"
+    },
+    "delivery_receipt": {
+      "path": "results/runs/48259074655/extension-1-receive-H080-soft275-original-541-successful-reader-JSON/output/received_original_completed_job_JSON_members.json",
+      "bytes": 4829,
+      "sha256": "438498a203b456d45323ce2e43ce02950a4c012802e59d2677aeee68fb573d35",
+      "git_blob": "b888c49e9f47f8245438e0ae5af77a0c7e3d8374",
+      "ref": "7408acd8b3841f3d0d2fa35d022d2c733b9cfb32"
+    },
+    "original_pure_execution": {
+      "run_id": 48254214494,
+      "job_id": 148131885734,
+      "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+      "attempt": 1,
+      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+      "conclusion": "failure",
+      "steps": [
         {
           "name": "Run the requested shell calculation",
           "status": "completed",
-          "conclusion": "failure",
+          "conclusion": "success",
           "number": 7,
-          "started_at": "2026-12-08T23:05:10Z",
-          "completed_at": "2026-12-08T23:11:42Z"
+          "started_at": "2026-12-09T07:51:48Z",
+          "completed_at": "2026-12-09T07:51:49Z"
         },
         {
           "name": "Preserve finite-element and Ritz coefficient arrays",
           "status": "completed",
           "conclusion": "success",
           "number": 10,
-          "started_at": "2026-12-08T23:11:42Z",
-          "completed_at": "2026-12-08T23:11:44Z"
+          "started_at": "2026-12-09T07:51:49Z",
+          "completed_at": "2026-12-09T07:51:50Z"
         },
         {
           "name": "Record source, output, and array hashes",
           "status": "completed",
           "conclusion": "success",
           "number": 11,
-          "started_at": "2026-12-08T23:11:44Z",
-          "completed_at": "2026-12-08T23:11:44Z"
+          "started_at": "2026-12-09T07:51:50Z",
+          "completed_at": "2026-12-09T07:51:50Z"
         },
         {
           "name": "Commit the small numerical receipts",
           "status": "completed",
-          "conclusion": "success",
+          "conclusion": "failure",
           "number": 12,
-          "started_at": "2026-12-08T23:11:44Z",
-          "completed_at": "2026-12-08T23:11:53Z"
+          "started_at": "2026-12-09T07:51:50Z",
+          "completed_at": "2026-12-09T07:51:57Z"
         }
       ],
-      "job_completed_at": "2026-12-08T23:11:57Z"
+      "official_rate_wait_seconds": 0
     },
-    "actual": {
-      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
-      "bytes": 16450,
-      "sha256": "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7",
-      "git_blob": "9223fb3cf873388daee5809b3721d4803ca987b1",
-      "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    "delivery_execution": {
+      "run_id": "48259074655",
+      "attempt": "1",
+      "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+      "case": "receive-H080-soft275-original-541-successful-reader-JSON",
+      "job_id": 148148113854
     },
-    "restore": {
-      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/restore_H080_soft_free_275_current_field_and_trials.json",
-      "bytes": 588,
-      "sha256": "5fb8d00d2cede18e02f435dff6094073cd587c414abfec3c26c7f14d2012ae92",
-      "git_blob": "292a25db16895a9c9af14d826ccaacecf2af23b9",
-      "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    "physical_archive": {
+      "run_id": 48198843510,
+      "job_id": 147945675989,
+      "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+      "archive_id": 16253125197,
+      "archive_name": "q151-extension-48198843510-1-H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+      "archive_bytes": 647335,
+      "archive_sha256": "8579567510097bd18fe45f17c7e0523670511757774fdea93996166fd10e1ed7"
     },
-    "comparison_to_verified_508": {
-      "source": {
-        "path": "results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
-        "bytes": 16470,
-        "sha256": "d418c706c412fc405e26ca127bb4d7ae4d01a842a014d432a2e5c22f5f6639ed",
-        "git_blob": "6b46ee6b875b56a0ed72f311eebb898566f4d0b9",
-        "ref": "11cc50f4a258956613ffaa145f7b6e599859a14e"
+    "physical_entry": [
+      "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+      "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+    ],
+    "physical_plan": [
+      "parameters/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.json",
+      "f85ca657f83f51f33bf3a790aea52d2512c3886dec065e61feab93198561cef8"
+    ],
+    "current": {
+      "point": [
+        "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+        "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077"
+      ],
+      "state": [
+        "peak_field/states/8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de.npz",
+        28591,
+        "8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de"
+      ],
+      "pointer": [
+        "peak_field/progress.json",
+        11324,
+        "eb0e0744e6178f628f9cf8e3ae7d14bb04b4490c151a8000c339ed99ab932cd2"
+      ],
+      "previous": "d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148",
+      "actual": {
+        "membrane_J": 0.0040336942814406225,
+        "bending_J": 0.08367582768076899,
+        "shell_J": 0.0877095219622096,
+        "min_area_ratio": 0.9986972031506476,
+        "quadrature_strain_extrema": {
+          "middle_min": -0.001762129887819634,
+          "middle_max": 0.0014021470712104046,
+          "exterior_min": -0.00894609675226446,
+          "exterior_max": 0.0058570171398346586,
+          "interior_min": -0.0054833697993505424,
+          "interior_max": 0.008442290176289098
+        },
+        "source_rule": "g5t4096",
+        "x_sha256": "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+        "d_sha256": "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077",
+        "total_potential_J": 0.17943833189434355,
+        "contact_J": 0.0002967162711797155,
+        "finger_J": 0.09143209366095423,
+        "drive_torque_Nm": -0.11036502924918004,
+        "upper_drive_torque_Nm": -0.11036502924918004,
+        "lower_drive_torque_Nm": 0,
+        "finger_N": [
+          9.466048343282141,
+          9.46605237991903
+        ],
+        "finger_travel_mm": [
+          9.562013171445708,
+          9.562012938236762
+        ],
+        "finger_area_mm2": [
+          3.203018460613994,
+          3.203018460613994
+        ],
+        "C_over_C0": 0.15017238554760742,
+        "projected_C_mm": 1.348139707935907,
+        "projected_S_mm": 2.4560653197352633,
+        "amplitude_ratio": 0.31209207947114287,
+        "projected_inf": 1.6036664459733398,
+        "projected_l2": 2.213421561230654,
+        "constraint_residual": 2.7755575615628914e-16,
+        "operator_identity": "f3cc10d7bb98af3c6b6a9cba33433f9ff45ad960f6669e14e7bda3010d7061c2",
+        "upper_pose_min_correlation": 0.9998674415709441,
+        "lower_yaw_correlation": 1.0000411180114581,
+        "proper_pose": true
       },
-      "entire_fields_equal": {
-        "current": true,
-        "current_joint_trial_group": true,
-        "origin": true,
-        "frame": true,
-        "initial": true,
-        "terminal": true,
-        "independent_sources": true,
-        "face_grids": true,
-        "outputs": true
+      "source_stationary": false,
+      "saved_shell_gradient": {
+        "source": [
+          "peak_field/saved_g5_fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096.npz",
+          24630,
+          "8fe2e8cda2bb20e827f8ec0dcd45bfd063ce5a8e20527ac13fc867dbcea37c03"
+        ],
+        "raw": "b1354aef28c01bfbc13d4b7d5cfe57697ead394c5cfd66561b8241d36ccf8705",
+        "energy_Nmm": 87.7095219622096
       }
     },
-    "current_point": [
-      "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
-      "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6"
-    ],
-    "current_primary": {
-      "membrane_J": 0.004074022792607557,
-      "bending_J": 0.08453715966939525,
-      "shell_J": 0.08861118246200281,
-      "min_area_ratio": 0.9986789625929793,
-      "quadrature_strain_extrema": {
-        "middle_min": -0.001800836711842847,
-        "middle_max": 0.001397548181068205,
-        "exterior_min": -0.009002125597224027,
-        "exterior_max": 0.005853687771665738,
-        "interior_min": -0.005513529753470493,
-        "interior_max": 0.008440511597766792
+    "current_joint_trial_group": {
+      "candidates": [
+        "peak_field/joint_trials_fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096/candidates.npz",
+        78231,
+        "ce65b91b4ecfffc6acda4ce05d9a35818610dd947ae491145250e91ce65cb1ad"
+      ],
+      "parent": [
+        "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+        "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077"
+      ],
+      "projected_gradient_sha256": "4b50a4f28caae1c8cf7698664577db019343f83a1638b152df0a7401f259b169",
+      "energy_Nmm": 179.43833189434355,
+      "payload": {
+        "parents": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1",
+        "vectors": "c856c768dfc8596bf3ac60ad7d1456af78407fc6191e082cc5bcba6f5add430f"
       },
-      "source_rule": "g5t4096",
-      "x_sha256": "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
-      "d_sha256": "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6",
-      "total_potential_J": 0.1796040098747395,
-      "contact_J": 0.0002932411453740067,
-      "finger_J": 0.09069958626736269,
-      "drive_torque_Nm": -0.09639645291388634,
-      "upper_drive_torque_Nm": -0.09639645291388634,
-      "lower_drive_torque_Nm": 0,
-      "finger_N": [
-        9.402032049403488,
-        9.402032332672222
+      "trial_parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
       ],
-      "finger_travel_mm": [
-        9.523633533566915,
-        9.523632545045253
+      "trial_count": 5,
+      "trial_travel_sha256": [
+        "dc56357a8b24467d41296c8cfef0c86ddf76a82c40438f082bdeca5f5fd429cd",
+        "44eb6b706db0a5c2d2acbb35ef133c151dbc25eb624184c29920dc01b2d5b6b0",
+        "d73c3b6a68c9a402fc85941c20ec02e66b03992af249f2f28efdf98d6638ea28",
+        "09ea965f01b34a9d47a53ae3b9ced29bbec2451e0568da1a157640d4b31297ac",
+        "131273ac416da8dae686d824aa6b59c0a1d8bdfeb895a330a2692f536738b4f4"
       ],
-      "finger_area_mm2": [
-        3.1462770275002914,
-        3.1462770275002914
+      "primary_rule": "g5t4096",
+      "search_rule": "g5t512",
+      "done": 3616,
+      "total": 4436,
+      "remaining": 820,
+      "cursor": [
+        "peak_field/joint_trials_fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096/actual_tiles.npz",
+        121748,
+        "3d8af1968b18db2e31ff824e79234c98be86614a5ea74cab2cdc7937c1ddedeb"
       ],
-      "C_over_C0": 0.13419459793565144,
-      "projected_C_mm": 1.204702618313224,
-      "projected_S_mm": 2.1437020797482846,
-      "amplitude_ratio": 0.27391561873883025,
-      "projected_inf": 0.8193460185560925,
-      "projected_l2": 1.152824260538001,
-      "constraint_residual": 2.671474153004283e-16,
-      "operator_identity": "f3cc10d7bb98af3c6b6a9cba33433f9ff45ad960f6669e14e7bda3010d7061c2",
-      "upper_pose_min_correlation": 0.9998663419529282,
-      "lower_yaw_correlation": 1.0000418913407345,
-      "proper_pose": true
+      "rule": {
+        "angular_weights_sha256": "b4896caf62b700e6ecbbe47171704ee2e15a80c65763ef67d09e804aa07d2145",
+        "axes": {
+          "cap": {
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "nodes": 160,
+            "panels": 32,
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354,
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+          },
+          "shoulder": {
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "nodes": 4275,
+            "panels": 855,
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588,
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+          }
+        },
+        "cap_panels": 32,
+        "kind": "source",
+        "nt": 4096,
+        "order": 5,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "radial_node_and_weight_hashes": {
+          "cap": [
+            "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+          ],
+          "shoulder": [
+            "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+          ]
+        },
+        "source_aligned": true,
+        "u_sha256": "1182dcef6c4e4b51537ae52f05b33ba7a7723dd6610660e52ad117f5adfcad9e"
+      },
+      "material_rows_per_tile": 2,
+      "trial_x_sha256": [
+        "6b99351fd15b898efe188240c39978bd9fe3892c154781603e655750be36cf6a",
+        "3fba26821422de44594d52e44ae0d6435478f97bff809861b47b0c59e6e66765",
+        "4103ae8358167ce22d94b99f12acdabdb52123f2a42f9308800fdfe0c5428e54",
+        "0827e8a9f80d151fbbe43fd4bff373f930636034b3079d0966b34a01db9e7900",
+        "4f0bed63e28a218bd6cf712d99b79cda6a8b1ce93c0ccdf719a402dc70b5dc4d"
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "accumulator_sha256": {
+        "G": "c1d1bcf1c4bcacaa8c76b68b1b9e7b1cefd81d86702ec51cc0fd3a07838538a7",
+        "U": "6f4756c36d44bfb8d55e3de407a9aabf55c2ebb41d4a6faf1b9cbf203ba6d6ab",
+        "area": "05deb9a5f507eb13c97fb4f8fae764fa28b1e6ff03a261342602885eaa9ed51f",
+        "hi": "3ef47f0e703c4d32de932251c892dd67a5a3140540b7e7b1e2e721b996038ffd",
+        "lo": "1feae3a44622a7c67064ba00d40c259a5d48903b50f08601e0a5f2fcad34848e",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      }
     },
-    "candidates": [
-      "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/candidates.npz",
-      78141,
-      "94a892a35e0932262a65f7cbe9e08afb7275983a9058865d2a0d5e1a545ecc47"
-    ],
-    "cursor": [
-      "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/actual_tiles.npz",
-      121610,
-      "890706b19129d3531d5b8dc220d4f348a4b5171fcdea0337f9aa9f6554fbeb0d"
-    ],
-    "retained_material_tiles": [
-      768,
-      4436
-    ],
-    "retained_candidate_parents": [
-      -1,
-      -1,
-      -1,
-      0,
-      0
-    ],
-    "original_stop": {
-      "source": {
-        "path": "results/runs/48180510588/extension-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles/output/failure_neighbor.json",
-        "bytes": 5173,
-        "sha256": "51e4db0e0c5c0a0f99d5111a7f93511ed60b446e4d90adf991ea62fa7ce10079",
-        "git_blob": "fa527cecc4e0fb8eb7d2552e2a41602a9f94b975",
-        "ref": "d18078134e2820aa01031ff6f95eca48ee9dc032"
+    "terminal": null,
+    "independent_sources": {},
+    "faces": {},
+    "additional_accepted_steps": 2,
+    "accepted_decisions": [
+      {
+        "source": [
+          "peak_field/material_identity_restart/ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7/decision_0.json",
+          5197,
+          "0bcf06db06f7874a9fc2427854ca21b58b4202d763f2ef16d680c9d312f8909b"
+        ],
+        "candidate": 0,
+        "parent": -1,
+        "accepted": true,
+        "point": [
+          "6a670474ff1609d31429511e5d899459c17a1d584d78f2149e4d266585487495",
+          "969be310ddc96a5f6a8bdca7525a39f40f976bfe21d66c915dfd82b938d4cd23"
+        ],
+        "base_gradient": "304bb587048f8901247b59b5afae1c2c0ca576d7379757b51eb146db538c1a31",
+        "trial_gradient": "6abdf6e67ee53e4ad20c5e1858828be0548a3001d398d8a701b6dd2dc89773e4",
+        "slope_Nmm": -0.13806543507571709,
+        "parent_Nmm": 179.60400987473952,
+        "trial_Nmm": 179.4964719581053
       },
-      "type": "ValueError",
-      "message": "Different material-candidate checkpoint identity"
+      {
+        "source": [
+          "peak_field/material_identity_restart/ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7/decision_3.json",
+          5196,
+          "15cb268ffa52f41191cc0f226d9187d33f24da47623b5822e129749246d7da19"
+        ],
+        "candidate": 3,
+        "parent": 0,
+        "accepted": true,
+        "point": [
+          "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+          "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077"
+        ],
+        "base_gradient": "6abdf6e67ee53e4ad20c5e1858828be0548a3001d398d8a701b6dd2dc89773e4",
+        "trial_gradient": "4b50a4f28caae1c8cf7698664577db019343f83a1638b152df0a7401f259b169",
+        "slope_Nmm": -0.08870594234344045,
+        "parent_Nmm": 179.4964719581053,
+        "trial_Nmm": 179.43833189434355
+      }
+    ],
+    "source_provenance_verified": true,
+    "prior_work_preserved": true,
+    "original_snapshot_retirement": {
+      "reader": [
+        "scripts/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+        "e554152d5e8e6bce71eb7d79988911b3dc19eec8cb37858eb831a74918d07461"
+      ],
+      "original_replay_reader": [
+        "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+        "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+      ],
+      "checked_source_files": [
+        [
+          "scripts/contact_F15_30deg_fine_4f20805d.py",
+          "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+        ],
+        [
+          "scripts/contact_pressure_phase_stationary_4f20805d.py",
+          "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69"
+        ],
+        [
+          "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+          "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+        ],
+        [
+          "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+          "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef"
+        ],
+        [
+          "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+          "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+        ],
+        [
+          "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+          "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+        ],
+        [
+          "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+          "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+        ]
+      ],
+      "archive": {
+        "run_id": 48198843510,
+        "job_id": 147945675989,
+        "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+        "archive_id": 16253125197,
+        "archive_name": "q151-extension-48198843510-1-H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+        "archive_bytes": 647335,
+        "archive_sha256": "8579567510097bd18fe45f17c7e0523670511757774fdea93996166fd10e1ed7"
+      },
+      "historical_prior": [
+        "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+        "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7"
+      ],
+      "retired_state": [
+        "peak_field/states/ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371.npz",
+        28588,
+        "ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371"
+      ],
+      "previous_pointer": [
+        "peak_field/progress.json",
+        11323,
+        "14f639e2a2fb32b0bda01eee7c52d6eb07be39869392c29b89b058093e0f724a"
+      ],
+      "previous_pointer_predecessor": "f721505d31a6d8ed229dd6a5adee3bbac23bd1528947af28f632720a78a2631e",
+      "current_pointer": [
+        "peak_field/progress.json",
+        11324,
+        "eb0e0744e6178f628f9cf8e3ae7d14bb04b4490c151a8000c339ed99ab932cd2"
+      ],
+      "actual_accepted_snapshots": [
+        {
+          "parent_state": [
+            "peak_field/states/ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371.npz",
+            28588,
+            "ada6e40c2c6f8261415fc779ed2073ae5e0714a2fde3c40a24f0ddc741910371"
+          ],
+          "accepted_state": [
+            "peak_field/states/d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148.npz",
+            28576,
+            "d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148"
+          ],
+          "decision": [
+            "peak_field/material_identity_restart/ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7/decision_0.json",
+            5197,
+            "0bcf06db06f7874a9fc2427854ca21b58b4202d763f2ef16d680c9d312f8909b"
+          ],
+          "base_point": [
+            "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
+            "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6"
+          ],
+          "accepted_point": [
+            "6a670474ff1609d31429511e5d899459c17a1d584d78f2149e4d266585487495",
+            "969be310ddc96a5f6a8bdca7525a39f40f976bfe21d66c915dfd82b938d4cd23"
+          ],
+          "candidate": 0,
+          "parent_candidate": -1,
+          "trial_gradient": "6abdf6e67ee53e4ad20c5e1858828be0548a3001d398d8a701b6dd2dc89773e4"
+        },
+        {
+          "parent_state": [
+            "peak_field/states/d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148.npz",
+            28576,
+            "d979dc3c2e50f87dfdff0ab35e1249530dd5e79cea348911039ac72d87036148"
+          ],
+          "accepted_state": [
+            "peak_field/states/8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de.npz",
+            28591,
+            "8a70c75f081a51d0666c4becbfe5ff6886dc1d7d5f34ab0765ab50d966ae21de"
+          ],
+          "decision": [
+            "peak_field/material_identity_restart/ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7/decision_3.json",
+            5196,
+            "15cb268ffa52f41191cc0f226d9187d33f24da47623b5822e129749246d7da19"
+          ],
+          "base_point": [
+            "6a670474ff1609d31429511e5d899459c17a1d584d78f2149e4d266585487495",
+            "969be310ddc96a5f6a8bdca7525a39f40f976bfe21d66c915dfd82b938d4cd23"
+          ],
+          "accepted_point": [
+            "fa736ab2a4306297b917a5caa5d90a16185845d77b9b87b24eb413d82fb7d096",
+            "3cd9c20418775776332e9f98a4755b24daccf296de8f65efe734e6448cd2f077"
+          ],
+          "candidate": 3,
+          "parent_candidate": 0,
+          "trial_gradient": "4b50a4f28caae1c8cf7698664577db019343f83a1638b152df0a7401f259b169"
+        }
+      ],
+      "old_state_present_in_current_archive": false,
+      "old_state_added_to_restore_inventory": false,
+      "state_retention": "snapshot keeps the current state and its direct predecessor; the next accepted write retires the grandparent.",
+      "source_of_prior_state_bytes": "The signed prior receipt records the original archive and member digest."
+    },
+    "current_original_material_cursor": {
+      "source": [
+        "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/actual_tiles.npz",
+        121665,
+        "1bb0be17a771e0bf817391878f6b06584330723eb8175b67ab0248fa69a4c1f9"
+      ],
+      "done": 4436,
+      "total": 4436,
+      "payload": {
+        "G": "2db095fe82e64aedc04920026a326f470a639cd023fc400d7207c2d8b2c2892d",
+        "U": "419bcfe05d1c5e145fac5be02e04336fd80bd30b49208631076825ef41422492",
+        "area": "e6f2b44c6baa4356c0f06fe156abe6f7fa14e600b127899447ee02a9133465b7",
+        "hi": "79b29de06a4a2faf5726d48288a4c8a3eb055b462d66cbbc82e5e4296f943a49",
+        "lo": "e6ed4be9688d47c447b77d54e2e1bc05be12f1b6115c69bb39339a545ad0ef55",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      }
+    },
+    "original_stop": {
+      "type": "TimeoutError",
+      "error": "The most recent source tiles and actual accepted field are retained",
+      "member": [
+        "failure_neighbor.json",
+        6195,
+        "2960bdf5a4e1ae226a88626c002b462cb1fce43a38a67e4a1bb7053d728d11dd"
+      ]
     },
     "new_stationary_result": false,
-    "actual_changed_live_identity_fields": null,
-    "meaning": "The original reader of the real510 ZIP independently returned the same current state, five candidate coordinates, all registered payloads and768 accumulated tiles as508. The STOP occurs in bank identity loading before the material accumulator is reopened. The actual difference to the live owner is not yet measured; a later adapter must compare all fields, preserving the old numerical payload and live decision gradient."
+    "restored_original_pure_locations": {
+      "actual": "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "restore": "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "byte_identical_to_delivery": true
+    },
+    "meaning": "Two actual accepted candidates, 0 then 3, are verified with the original live-gradient Armijo chain. The new current five-candidate material bank has 3616/4436 tiles. It remains nonstationary; no independent-source or face-grid result is claimed, and no 604-control grip-load peak is replaced."
   },
   "next657": {
     "dispatched": false,
@@ -1056,9 +1351,60 @@
   },
   "previous_complete_record": {
     "path": "results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json",
-    "bytes": 38004,
-    "sha256": "02bd790be1ab5654e73f8e4b69275d8e1dce3a07bbe2d32f2222d34df90f9c91",
-    "git_blob": "c56e0b152651529edf0bf680049b72ad0a81670b",
-    "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977"
+    "bytes": 41533,
+    "sha256": "90850baa4f571cfdac5022e0d590dff5fac89e7c3422f9cd5a52573917862415",
+    "git_blob": "d54cda6a1eea61fd460f875437cc37a45687f582",
+    "ref": "7408acd8b3841f3d0d2fa35d022d2c733b9cfb32"
+  },
+  "H080_275_reader": {
+    "original": {
+      "run_id": 48254214494,
+      "job_id": 148131885734,
+      "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+      "attempt": 1,
+      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T07:51:48Z",
+          "completed_at": "2026-12-09T07:51:49Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-09T07:51:49Z",
+          "completed_at": "2026-12-09T07:51:50Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-09T07:51:50Z",
+          "completed_at": "2026-12-09T07:51:50Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 12,
+          "started_at": "2026-12-09T07:51:50Z",
+          "completed_at": "2026-12-09T07:51:57Z"
+        }
+      ],
+      "official_rate_wait_seconds": 0
+    },
+    "delivery": {
+      "run_id": "48259074655",
+      "attempt": "1",
+      "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+      "case": "receive-H080-soft275-original-541-successful-reader-JSON"
+    }
   }
 }

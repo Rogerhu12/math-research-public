@@ -1,0 +1,16 @@
+{
+  "name": "H080-soft-free275-two-accepted-snapshots-and-3616-retained-tiles",
+  "script": "contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free275_continue_two_accepted_snapshots_and_3616_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "e43947e93ccc59e9a5b8379a631be8c595120a13d189c2991b1181908645b2ac",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+    "--plan-sha256",
+    "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

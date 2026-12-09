@@ -1,29 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 542,
+  "batch": 543,
   "jobs": [
     {
-      "name": "preserve-H080-pressure36-original-15823038465-ZIP-bytes",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/preserve_H080_pressure36_original_archive_15823038465_as_signed_bytes_4f20805d.json",
-        "--plan-sha256",
-        "3822d8fba83be5be53442cd9a2f7b477b46315e206ecd6710540d9018f214d42",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "receive-H080-soft275-original-541-successful-reader-JSON",
+      "name": "receive-rules-R28-JSON-from-original-successful-archive",
       "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H080_soft275_original_541_successful_reader_JSON_outputs_4f20805d.json",
+        "{task}/parameters/receive_R28_rules_JSON_from_the_original_completed_pull_4f20805d.json",
         "--plan-sha256",
-        "a8a0934966c420f4fe92308929f1f84eb8f099510689830464e6c3e4100f269d",
+        "70fcaf8ea6aa91f463b17dff8c59eacc211287bb9ad5e0bdfdd458b99c55f985",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -31,35 +17,17 @@
       ]
     },
     {
-      "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
-      "script": "read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "name": "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+        "{task}/parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
         "--plan-sha256",
-        "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612",
+        "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}"
-      ]
-    },
-    {
-      "name": "H060-F51-embedded-4197-point-finish-4192-tiles-and-measure-24-forces",
-      "script": "measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/measure_H060_F51_original_allowed_forces_at_the_embedded_4197_field_4f20805d.json",
-        "--plan-sha256",
-        "68a718ca4628780df951c045fc5f2b0e1c52d3847e0667a14f76cb991fbeb6ce",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
       ]
     }
   ]

@@ -16,7 +16,7 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 ## 历史源码和过程文件
 
-执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复192历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表57832 B/9f0509b4…、恢复器5116 B/c5bf29ef…，具体完整签名见固定复现说明。
+执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复238历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表72644 B/f4d30a99…、恢复器5116 B/48e920b4…，具体完整签名见固定复现说明。
 
 15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
 
@@ -47,3 +47,11 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 H060原F51目标是4197→4221；2.0489539%属于历史4185→4197。同点入口34748 B/652cc50e…从原4192/4436续244块，独立保存原checkpoint和其余51件；仅在零嵌入原x/d核保留壳/接触/primary TOTAL身份后复用原4197投影，新24真实方向单独计算TOTAL作用。原三源2e−5、96×512面网、共同G5中面2%门保持；不驻或身份不符则保存工作，不关闭原门。原grid_spec NPZ8963635 B已仅改为三个小于5 MB原字节容器，顺序恢复完整SHA再核shape/dtype/raw；另77件不变，pure实核78/78可恢复。原21个其它函数逐字保持，完整回读和独立静审通过，尚无数值执行结论。
 
 未来pure模板实际执行字段保持null。原既有阈值、科学数据与REPORT保持；原worktree恢复不等于已实测索引前后。
+
+## 543：275实际回执、原输入及规则
+
+542提交6ecdd611fbb36966e5093adbae9280c346f83341（49件核验，B199778522 B），run48259074655。275原JSON已完整核回：actual42774 B/4689827e…、restore610 B/3ae54571…、delivery4829 B/438498a2…，固定7408acd8b3841f3d0d2fa35d022d2c733b9cfb32。原0→3两次受理已核，r=1.6036664459733398、每指9.466048343282141/9.46605237991903 N，膜/弯/总势.0040336942814406225/.08367582768076899/.17943833189434355 J。旧组4436块全，新五候选3616/4436，独立源/面网空，仍未驻。原actual/restore逐字补回真实541路径，原SHA和worker严格receipt_path检查保持；275新计划已备，但依赖缺失原M20输入，未放master。265同样继续精确原输入恢复，不伪替A/W。
+
+pressure36保全148148113902全部成功，原ZIP1033268 B/230a0383…逐字往返，新ZIP16262043092/1034344 B/f43c4519…，回执2209 B/7faecbae…。本批master仅R28原JSON交付和H6两原档保全；0新平衡。R28 job148147316609 Step7于08:14:26成功、10/11成功、12失败，原ZIP16262047796/1670 B/99f4b5be…待交付实际pull时间。
+
+46闭合旧reader完整固定530保留，表192→238、原192不变，helper仅两常量，净减370709 B。报告仅更新275两数；共享其它三工况和657不变，原前60820/尾4754 B及25图保持。H2 pure148148113835、H6同点148148113948已在542建立；五原物理继续。[完整来源](notes/batch543_original_275_readback_and_preserved_reference_inputs_4f20805d.json)。

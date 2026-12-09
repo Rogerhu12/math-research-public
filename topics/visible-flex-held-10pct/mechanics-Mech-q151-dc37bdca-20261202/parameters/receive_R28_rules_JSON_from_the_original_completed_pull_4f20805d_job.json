@@ -1,0 +1,14 @@
+{
+  "name": "receive-rules-R28-JSON-from-original-successful-archive",
+  "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_R28_rules_JSON_from_the_original_completed_pull_4f20805d.json",
+    "--plan-sha256",
+    "70fcaf8ea6aa91f463b17dff8c59eacc211287bb9ad5e0bdfdd458b99c55f985",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
