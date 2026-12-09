@@ -221,3 +221,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 48214547854、48214318027、48214792627分别付七步两端物的独立价、同一共同靶的整域曲率与真实联络通量。222时加7细层峰.406865，完整靶正曲率面积>14.8613。下一步交换末态漏峰、按17实际标的有向权扩大物理可动范围，整体共同g未解。
 
 - 2026-12-09 02:44 UTC C：[49相原作业实回执与实际几何接续](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。48180737026/J147882680499在230min20s后标cancelled，无RESULT、无工件。6ae400e9启动48215384218/48215384430，分别重建真实第三物中心材坐标六喷和全初径/焦，不重旧LP。
+
+## 2026-12-09：同一冻结位置的一点定向核验与加权新量
+
+[新核验](notes/2026-12-09-an-exact-core-point-and-new-natural-weighted-defects-use-the-same-frozen-position.md)只读3e8d96dc：192bit Arb保全部Fourier模和Γ三喷余项，包住末格7/8、角27165/65536圈的自然IIxz及旧proxy各自GC缺陷。另对自然量计算全有限ρ/W0、局部分母及六喷/Gram传递预测；离散权和有限峰明确不是整胞证，失败分母不作除法。无PDE或原位置更改。待native。
