@@ -4,9 +4,11 @@
 
 只有全部非CM $E/\mathbf Q$ 的绝对异常素界，或真正完整的无界异常反例族，才达到完成标准；目前均未达到。压缩前完整开放问题逐字保存在[至全部局部型的开放问题档](open-archive-2026-12-08-through-R2118-all-local-types.md)，内链全部更早档。归档不删除其中任何未付输入，不撤销正式结论。[results.md](results.md)、[GAPS.md](GAPS.md)及[HANDOFF.md](HANDOFF.md)分别给正式证明、完整覆盖账和当前接续。
 
-此前本页逐字保存在[open-archive-2026-12-08-through-original-level-census.md](open-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下只显示最近十二条已付消费者，完整证明索引见[results.md](results.md)。
+此前本页逐字保存在[open-archive-2026-12-08-through-original-level-census.md](open-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下列出最近完成的消费者，完整证明索引见[results.md](results.md)。
 
 ## 已付的新消费者
+
+**R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes**（已证明）：[完整证明](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)。把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
 
 此前完整页面保存在[2026-12-08-open-before-mordell_second_coefficient_digit-949482061830.md](notes/2026-12-08-open-before-mordell_second_coefficient_digit-949482061830.md)；未付量词均保留。
 

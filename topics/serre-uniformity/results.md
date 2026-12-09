@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes**（已证明）：[完整证明](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)。把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
+
 - **R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index**（已证明）：[完整证明](results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md)。四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
 
 - **R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons**（已证明）：[完整证明](results/R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons.md)。先固定一正密度素集内任充分大p≡23 mod24，再任意finite S和局地精度，构造无穷原非CM J，真den J=q^{2p}r^pℓ^{2p}，S∪{p,q,r,ℓ}的projective p-module逐位匹配同一j8000 CM曲线、own p goodSS。三个固定二次式的Shute筛令额外T分母避1modp，再以r≈C^{-1}与ℓ的CRT全部消分母；原two-division号域Q√−2r随任大r变化，但r是负极点，Zywina分歧限制只留Qi/−2，q排Qi，实际R/Q单非零局地配对排−2，depth p同时排所有p′≠p。故全体p′>37满像，并可Faltings删有限参数避所有Q素度同源。只是原量词的无限排除族，未给全局绝对界。

@@ -35,3 +35,13 @@ root亲读并逐式复核Ward符号、全部坏素归一化、p∤L、signed根�
 本次实际同步：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_second_digit_flat_rows
+
+**R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes**（已证明）：[完整证明](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)。把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
+
+root亲读SSV作者原稿Prop18(44)及其证明，核Γ在Z/p²而非Fp、相关函数在Γ上常数及三集合乘积范围。逐项复核三半径x坐标不同、端点可容许使分母为单位、每个Möbius值至多二原约化点、丢失中点与Hölder计数。仅引用刊本元数据，不声称读取未取得的刊本全文。无数学程序和原p扫描。
+
+本次实际同步：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

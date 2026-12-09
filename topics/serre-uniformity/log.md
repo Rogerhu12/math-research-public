@@ -131,3 +131,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
 核验与边界：root亲读并逐式复核Ward符号、全部坏素归一化、p∤L、signed根深度及三平移sigma恒等式；primitive权向量保证dlog非零，良约化模型上Taylor深度与循环三元计数均完整。h≥2首层恒零行未由本篇排除，交下一消费者；无原p扫描。
 实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
+
+2026-12-09 18:48:21 UTC / Astra-serre-272e3495-20261206：results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md完整证明及接续记录同步。
+把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
+核验与边界：root亲读SSV作者原稿Prop18(44)及其证明，核Γ在Z/p²而非Fp、相关函数在Γ上常数及三集合乘积范围。逐项复核三半径x坐标不同、端点可容许使分母为单位、每个Möbius值至多二原约化点、丢失中点与Hölder计数。仅引用刊本元数据，不声称读取未取得的刊本全文。无数学程序和原p扫描。
+实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
