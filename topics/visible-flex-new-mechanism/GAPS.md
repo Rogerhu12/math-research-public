@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[新手性柱腰与93实体](results/R940-a-chiral-cylindrical-seat-admits-an-explicit-simultaneous-quarter-phase-panel-and-a-new-physical-cap-with-winding-meridians.md)的指定刚座给可复现同时四标>.85、去标惯量差>.56v（需同一全闭径规载体和管）。实体7+42+44步，独立11781足Gram .285413、短径水平路.978431，焦1.313314、通量+.027002未过；几何与共同g仍须同物收敛。
+
 [全宏腰的径路门](results/R940-the-short-axis-geodesic-of-a-large-oval-forces-horizontal-detours-and-excludes-every-mirror-axis-fold-on-the-first-inverse-polar-metric.md)：静相半轴差≥.3D时，双镜单平图对任径规有>.03416D真缺口。原自由腰g接2.8/.25凸腰时65536径胞过全部角弧通量，但即使轴径回折，整K符号强迫短轴长<1.481768对实际>1.56260；须真三维绕行、换g或改材标。
 
 [新自由柱腰整球](results/R940-an-inverse-designed-polar-height-mode-and-both-horizontal-components-close-on-a-free-cylindrical-waist-with-a-directed-whole-tube.md)有显式正则极二次高度场与两水平分量。48394197638全16384帽胞给D<2.156281、|κ|<2.829408、N·F>.80239284，整球reach≥.35。闭腰一阶非刚且A_R>.07；非线性整帽、同相双宏及冻结精化仍欠。

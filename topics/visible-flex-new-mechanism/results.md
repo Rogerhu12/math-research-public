@@ -445,3 +445,5 @@
 - [新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。
 
 - [80/256全时法管封闭、短截段的真焦反例与各向异性半步的有向能量改善](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- [新手性柱腰与93实体](results/R940-a-chiral-cylindrical-seat-admits-an-explicit-simultaneous-quarter-phase-panel-and-a-new-physical-cap-with-winding-meridians.md)的指定刚座给可复现同时四标>.85、去标惯量差>.56v（需同一全闭径规载体和管）。实体7+42+44步，独立11781足Gram .285413、短径水平路.978431，焦1.313314、通量+.027002未过；几何与共同g仍须同物收敛。
