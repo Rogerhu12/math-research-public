@@ -37,7 +37,8 @@ class TrueTable:
             dx=np.linalg.solve(D[sel].swapaxes(1,2),res[sel,:,None])[:,:,0];xy[sel]-=dx*np.minimum(1.,.045/(length(dx)+1.e-18))[:,None];xy[sel]/=np.maximum(1.,length(xy[sel]))[:,None]
         Q,D,g=self.chart(xy);err=float(length(Q-target).max());r=length(xy);u=np.arctan2(xy[:,1],xy[:,0])
         if err>3e-7 or np.linalg.det(D).min()<=0:raise ArithmeticError(("registered table inverse",err,np.linalg.det(D).min(),vr[np.argmax(length(Q-target))]))
-        Z=self.F.field(self.w.S*(1-r),u);P=np.stack((-self.w.S*Z[:,1],Z[:,2]/r[:,None]),axis=1);U=np.linalg.solve(g,P);G=U@U.swapaxes(1,2)
+        if r.max()>1+2e-13:raise ArithmeticError(("native disk escape",float(r.max())))
+        r=np.where(vr==1,1.,np.minimum(r,1.));Z=self.F.field(self.w.S*(1-r),u);P=np.stack((-self.w.S*Z[:,1],Z[:,2]/r[:,None]),axis=1);U=np.linalg.solve(g,P);G=U@U.swapaxes(1,2)
         return G.reshape(*shape,2,2),dict(inverse_error=err,minimum_original_det=float(np.linalg.det(D).min()))
 
 class Flow:
@@ -114,6 +115,6 @@ def main():
     Gnew,final_inverse=tab.material(v,ang);gg=push(Gnew,dr,dt);final,coeff=warp_price(tab,v,gg,old,best["Aweight"])
     if coeff is None:raise ArithmeticError(("no fine target",best,final))
     out=dict(parent=48390010861,coarse_inverse=inv,selected=best,independent=final,independent_inverse=final_inverse,positive_angle=float(dt.min()),seconds=time.perf_counter()-ts,candidates=rows)
-    np.savez_compressed(OUT+".npz",world_weights=yw,radial_A_chebyshev=coeff[0],clamped_C=coeff[1],knots=coeff[2],source_velocity=flow.poly.c,v_source=flow.v,u_source=flow.u,setting=[best["lamb"],best["pin"],best["Aweight"]])
+    np.savez_compressed(OUT+".npz",world_weights=yw,radial_A_chebyshev=coeff[0],clamped_C=coeff[1],knots=coeff[2],source_velocity=flow.poly.c,physical_gram=G,v_source=flow.v,u_source=flow.u,setting=[best["lamb"],best["pin"],best["Aweight"]])
     Path(OUT+".json").write_text(json.dumps(out,separators=(",",":"),allow_nan=False));print("TRUE ANGULAR FLOW AND POSITIVE JOINT RADIAL METRIC",json.dumps(out,separators=(",",":")),flush=True)
 if __name__=="__main__":main()
