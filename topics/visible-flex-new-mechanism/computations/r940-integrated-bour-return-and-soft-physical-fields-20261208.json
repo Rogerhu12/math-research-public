@@ -1,5 +1,5 @@
 {
-  "entry": "joint_true_area_material_torus.py",
+  "entry": "sharpen_actual_initial_quintic_diameter.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -949,28 +949,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_subcell_focal_and_two_foot_contacts_on_the_rebuilt_registered_harmonic_torus_using_a_directed_lower_initial_diameter.py",
       "d56849cb4085031545fee41fa204c01fd62ae805"
     ],
-    "joint_true_area_material_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_true_area_normalization_of_every_physical_harmonic_torus_section_and_jointly_move_the_shape_contacts_and_full_common_tensor.py",
-      "005427444a328187edcd35bf9d092479ca7d3e1a"
+    "sharpen_actual_initial_quintic_diameter.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_sharpen_the_true_common_initial_diameter_of_the_equal_area_harmonic_torus_by_adaptive_integer_bernstein_control_hulls.py",
+      "0364d8318f229610fde4c09ff342648a0fab153c"
     ]
   },
   "previous": [
-    16297495332,
-    "2098aa87949c794d883dd8aff0223b634a80ad6c255c6b1ce60439a2f6175221"
+    16299190110,
+    "08ca55ab2648fc44b4e3728101f24ac5adc2b83f4b1121d6aae2adb5a84c7362"
   ],
-  "subject": "Real physical shape and full common metric at fixed exact surface area on every time fibre",
+  "subject": "Refine the unchanged initial physical diameter by exact global Bernstein hull pruning",
   "additional_previous": [
-    [
-      16294064334,
-      "788c2429c06c457c883d092c52f027d2122158468fc2b00a661116e896178f40"
-    ],
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
-    ],
-    [
-      16288781876,
-      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": []
