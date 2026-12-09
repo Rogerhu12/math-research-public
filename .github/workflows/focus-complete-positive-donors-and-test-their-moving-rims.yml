@@ -1,0 +1,31 @@
+name: Focus the second mode and measure the complete nonlinear reflection rim
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/focus-the-complete-positive-donor-and-test-the-entire-reflection-trace-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  focus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_focus_the_actual_second_angular_mode_of_isometric_positive_disks_and_develop_their_full_nonlinear_rims.py
+            /topics/visible-flex-new-mechanism/computations/focus-the-complete-positive-donor-and-test-the-entire-reflection-trace-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python 'topics/visible-flex-new-mechanism/scripts/r940_focus_the_actual_second_angular_mode_of_isometric_positive_disks_and_develop_their_full_nonlinear_rims.py' 'topics/visible-flex-new-mechanism/computations/focus-the-complete-positive-donor-and-test-the-entire-reflection-trace-20261209/request.json' focused-donor-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: focused-positive-donors-and-the-complete-nonlinear-rims
+          path: focused-donor-output/
