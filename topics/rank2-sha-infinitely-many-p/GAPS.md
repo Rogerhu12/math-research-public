@@ -261,7 +261,7 @@ R1548 的 projective Kummer 子模已保持全阶注入。原严格类也已经�
 \[
  t_n(\mathrm{Cl}_{\mathfrak m})\ge1+[Y:K]+\max(b_p-1,0).
 \]
-若取得某层 \(t_n\le[Y:K]+2\)，则正偶数 \(b_p\) 被排除。实除点域的 Q 版本对 rank two 给门槛 \(t_n\ge1+r_2(J_n)+b_p\)，所以 \(t_n\le r_2(J_n)+2\) 同样足够。尚无这样的独立上界。不能将非正规 \(p^n\) 单点域当成基域的 Galois pro-p 子塔而直接套 p-rational 上升。
+若取得某层 \(t_n\le[Y:K]+1\)，则正偶数 \(b_p\) 被排除。实除点域的 Q 版本对 rank two 给门槛 \(t_n\ge1+r_2(J_n)+b_p\)，所以 \(t_n\le r_2(J_n)+2\) 同样足够。尚无这样的独立上界。不能将非正规 \(p^n\) 单点域当成基域的 Galois pro-p 子塔而直接套 p-rational 上升。
 
 ### 原两个 Hermite 角与固定 Cauchy 矩的联系
 
