@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_modulus_short
+
+**R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants**（已证明）：[完整证明](results/R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants.md)。任整/非整原J、全部实际N=∏p_i^{h_i}，固定r<min p_i的不同真N邻点非零整系数和Z满足[Q(Z):Q]≫N^{1−δ}，常数不依赖层数、素数个数或原高度；全部合成二面体域上的靶挠指数统一|720。保同一真中心的有理矩阵恒等式处理深层相邻核，无需虚设两两同源度N²；CRT共cusp及各素幂少于p项的线性独立排弱特殊块。故每个实际p^j>P0、j≥2，即使整J，也有规定H_pj/H_pj−1（M时L_j/L_j−1）新秩≥φ(p^{j−1})。P0未称有效，旧非整所有层结论保留；尚无变化域秩上界以排全体N或原p。
+
+逐步保留真实N-star：在实际非CM参数处的PGL₂(Q)稳定子只含标量，遂同一重参数给全块原矩阵；少于每个p的CRT单项在互不相交的素幂分圆基中独立。核实际pure inertia直积、DM abelianization指数≤4及720挠界；新wild消费使用同一own惯性在上一环类域上平凡，未以两两距离替代星。已读所列三篇正式文献的相关证明与母稿。2026-12-09 00:18:01 UTC原生终端仍不可用，继续根规则8小文本；00:17:48起共享GitHub core限流，00:24单探仍403，00:34:07恢复后取回完整稿逐条提交，期间数学继续。
+
+本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

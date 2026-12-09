@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants**（已证明）：[完整证明](results/R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants.md)。任整/非整原J、全部实际N=∏p_i^{h_i}，固定r<min p_i的不同真N邻点非零整系数和Z满足[Q(Z):Q]≫N^{1−δ}，常数不依赖层数、素数个数或原高度；全部合成二面体域上的靶挠指数统一|720。保同一真中心的有理矩阵恒等式处理深层相邻核，无需虚设两两同源度N²；CRT共cusp及各素幂少于p项的线性独立排弱特殊块。故每个实际p^j>P0、j≥2，即使整J，也有规定H_pj/H_pj−1（M时L_j/L_j−1）新秩≥φ(p^{j−1})。P0未称有效，旧非整所有层结论保留；尚无变化域秩上界以排全体N或原p。
+
 - **R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime**（已证明）：[完整证明](results/R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime.md)。任实际K_p=Q√−3、任整/非整J，若靶B_−根数−1且ω((p+1)/6)≤k，则p≪_k√N_B(1+loglog(3N_B))²，包含bad p。解析部分逐个CM系数轨给primitive环类中央值非零：index-p格最短线用χ−3有符号抵消，其余行给√(√N_B/p)；Möbius和、3整除时两个轨分别估，阈值解析上有效。与真实6·2^k项短和强制primitive组合矛盾，整体常数未称有效。[Δ]=[−3]且全部pole阶被3整除时变U得p≪_kU(1+loglog(3U))²。删掉旧t素/3互素限制，但k、U和相反根数仍未全部控制。
 
 - **R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair**（已证明）：[完整证明](results/R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair.md)。合并真实旋转忠实性与单角色下降后，对每个实际p>37、p≡1(3)、每ℓ^a∥p+1，任整或非整J的T=C_{(p+1)/ℓ^a}在Selℓ(B/F)非平部分都忠实，无额外大p阈值；维数≥Σ_{r^b∥m,r^b>2}φ(r^b)，m2至少一维。p1(4)只删平凡角色，p3(4)的满二幂≥4不被唯一二号缺陷删除。故所有p=2ℓ^a−1都强制第二指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer和非零，首次把该pair条件付到整J浅层，不擅加第一pair或普遍vanishing。
