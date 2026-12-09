@@ -1,32 +1,56 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "c0729f5092622e75746d8574a7f59694aebed9dd",
+  "reviewed_commit": "85fd66844ccd5af06d2fb2676bd2da27c84b5dd5",
   "supplements": [
     {
       "number": 1559,
-      "source": "notes/2026-12-09-three-fixed-horizontal-shells-and-a-two-coefficient-holomorphic-reading-of-the-original-definite-sphere.md",
-      "source_blob": "f247e5c9ae697e83532bea94898c139de606782b",
+      "source": "notes/2026-12-09-the-full-weight-two-projection-of-the-definite-theta-row-and-two-split-axis-markings.md",
+      "source_blob": "484f4245ef5ef0acb554521567823477aee92312",
       "result": "results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md",
-      "title": "Three fixed horizontal shells and the actual holomorphic sphere reading",
-      "summary": "原B3旧表给12S_p,2=F_p[p²]+F_p[p]，保缺首列的p补项。三个固定good norm shells经固定radial插值或一固定aux双flag读取，二差精确2h²log_p(2)²非零；完整µ6²、72相位及去标投影均支付，尚需全局原π投影/移动p端传递。"
+      "title": "The complete weight-two Hecke output and two split-axis markings",
+      "summary": "同一原W的全q展T_p(T_p+1)F=12S_p,2 Ha⁴ f225^(30)模p，所有n与p层及缺首列补项均付。两固定split axis在三shell给36相位log²2二差，完整非紧toric factor=(ℓ+1)/(ℓ+1+aℓ)，未将raw shell非零视作原Hecke像非零。"
+    },
+    {
+      "number": 1561,
+      "source": "notes/2026-12-09-positive-period-differentials-for-both-original-coefficients-at-the-same-derivative-order.md",
+      "source_blob": "08c21d8b2549c53a240a10b688ef3fc3df27c657",
+      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
+      "title": "Positive-period differential identities for both original coefficient tests",
+      "summary": "固定整数插值在同p导数阶保两原系数任意p^k精度，并同读有界degree多项式测试；D₊=T−US₀完全去A且原weighted角精确有(p+1)因子。Gauss对照首带完整正负Smith可算，未赋原marked低块虚设满秩。"
+    },
+    {
+      "number": 1561,
+      "source": "notes/2026-12-09-a-regular-algebraic-frame-for-both-original-divided-p-th-derivatives.md",
+      "source_blob": "bfdff06fd1a7c82036ac8017a4416b00957d6a69",
+      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
+      "title": "Both divided p-th derivatives at a genuine regular algebraic frame point",
+      "summary": "取z_j=KA^(Lj−1)及正period微分，原点Dt z=1，消除ambient K/t极点；两原值精确经D_j^p(D_jg)/(p+1)!及整数插值读回。显式普通t-PF式支付regular邻域，保原第一次除p，不把单槽条件升成全p-curvature零。"
+    },
+    {
+      "number": 1561,
+      "source": "notes/2026-12-09-five-regular-period-derivations-at-every-first-circle-multiple-and-the-full-translation-polynomial-of-the-marked-coefficient.md",
+      "source_blob": "70eacf9fd693619422208d073f1d01fa83724986",
+      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
+      "title": "Five fixed derivations for every first-circle multiple and the determinant-preserving shear",
+      "summary": "同五个真regular场至p⁵同时读所有1≤l<p原multiple，且全λ系数级保Pascal双边同det。惯第一竖场为b∂λ，原首剪切多项式保固定y₆非native单位；坏只给λ0本原角，未虚计全部multiple或λ为独立坏条件。"
     },
     {
       "number": 1560,
-      "source": "notes/2026-12-09-the-usual-selmer-group-on-a-bounded-heegner-character-and-its-ramified-prime-degree-lift.md",
-      "source_blob": "233f29d235ce6cbc93ab08c7311b852ef765969e",
+      "source": "notes/2026-12-09-first-heegner-derivatives-in-one-fixed-ring-class-tower-and-at-maximal-cm-orders.md",
+      "source_blob": "fa8baf769d24374d0a1e15393833ae90b5cc00d3",
       "result": "results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md",
-      "title": "Usual Selmer equality on the bounded nontrivial Heegner character and its p-layer",
-      "summary": "对同一无界研究p，真α槽usual Sel_p(L)=kU，ramified p层Sel_p(L′)=k[C_p]X，两域该α的整个usual Sha[p∞]皆零。全joint evaluation、原finite–singular值、prime-to-p q惯性局部误差均支付；α非平且变域，仍未给固定E/Q平凡槽上界。"
+      "title": "Actual first Heegner derivatives in a fixed ring-class tower and at maximal CM orders",
+      "summary": "同一无界研究p批次，对固定F及任意预定有限多个惯素t，各固定t塔有无穷偶层的真实未扭q首导非零；亦有无穷新基本CM判别式在Hilbert基活。q处非平M角已去，底迹仍是显式Hecke标量乘原底类，未有与p无关的层数上界或全理想类迹非零。"
     }
   ],
   "entries": [
     {
-      "number": 1561,
-      "source": "notes/2026-12-09-the-full-second-disk-tail-and-the-surviving-first-pole-smith-factors-of-the-native-kernels.md",
-      "source_blob": "8d3e38dbbb71fba17b69fcdd44803c42ea22a3d9",
-      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
-      "title": "The analytic tail and integral frame of the original Euler kernels",
-      "summary": "原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。"
+      "number": 1562,
+      "source": "notes/2026-12-09-the-original-global-old-component-of-the-two-split-flag-vectors.md",
+      "source_blob": "7df826ed62de66615985ec7c0e50445cd8bfb8a6",
+      "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
+      "title": "The global old component and fixed flagged readings of the original theta kernel",
+      "summary": "原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。"
     }
   ]
 }
