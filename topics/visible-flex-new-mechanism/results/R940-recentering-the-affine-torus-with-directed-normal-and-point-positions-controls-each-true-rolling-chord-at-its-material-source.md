@@ -1,0 +1,15 @@
+# Actual registered normal directions and enclosed rolling chords on the affine torus
+
+This continuation begins at the single local-plus-affine increment selected by run 48229319216. It uses fifteen genuine material two-jets at the middle phase and 123 previously enclosed true material positions. The later physical deformations are evaluated at these materials using the same registered spline coordinates. Every source position is checked against the independent two-jet position for that same label.
+
+For a known oriented unit normal $n$ at $P$ and another surface point $Q$, write $d=Q-P$. At requested radius $r$, the two signed rolling inequalities require $2r |n\cdot d|/|d|^2\le 1$. The interval test prices every one of the 1,830 distinct ordered choices of source and target; a denominator that cannot be separated from zero is recorded. A strict lower bound greater than one excludes that radius. An upper bound below one verifies the individual chord. Both uses concern those material points and that one time.
+
+Let $T$ contain the two actual parameter tangents as rows and let $G=TT^\top$. The signed ratio $f=2\sigma r(n\cdot d)/|d|^2$ has first variation
+$$
+\delta f=\frac{2\sigma r}{|d|^2}\left[
+\left(n-2\frac{n\cdot d}{|d|^2}d\right)\cdot(\delta Q-\delta P)
+-(G^{-1}Td)\cdot(\delta T\,n)\right].
+$$
+The candidate solver includes these derivatives alongside the focal inequalities. The independent interval ratios decide which named configurations are ruled out or covered on each real finite trial.
+
+Successive affine-plus-local steps are composed in their actual order. If the earlier field is $X(I+M)+C$, the next step with coefficients $N,D$ gives $X(I+M)(I+N)+C(I+N)+D$. Exact rational composition at both endpoints allows the saved full directional diameter certificate and both endpoint witnesses to be applied to the new world without rebuilding the old directional cover. Between time knots the full product of the continuous affine and local fields defines the movie. Comparison-metric corrections are retained separately at every accepted stage. The all-time tube and the single common-metric tolerance still require independent control.
