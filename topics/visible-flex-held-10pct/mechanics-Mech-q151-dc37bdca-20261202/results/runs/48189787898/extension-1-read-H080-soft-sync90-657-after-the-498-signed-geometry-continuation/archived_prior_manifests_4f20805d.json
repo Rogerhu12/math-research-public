@@ -1,0 +1,8 @@
+{
+  "source_commit": "d29ffa9224619176ebfd7c71d5ddc7ef2c7bf883",
+  "retained_current_manifest": "results/runs/48189787898/extension-1-read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2274,
+  "tracked_directory_before_bytes": 198439689,
+  "registry_sha256": "6f404d02522ad6db731107eb0250f4396f2352ab5e18c172478a834763673a15"
+}
