@@ -48,3 +48,5 @@
 - [R1478](results/R1478-all-shift-signed-order-on-a-finite-analytic-ring.md): every nonzero half-period shift has degree+2 and every maximizing equal-m pair has a uniform positive signed n-order. The exact finite ring is certified;its disk/closed extension is not.
 
 - [R1479](results/R1479-one-meridian-obstruction-and-a-physical-endpoint-change.md): a complete actual meridian yields strict operator metric floors for one fixed endpoint arrangement;an explicit neighboring position family clears that one obstruction and increases its four-point witness. Whole metric and geometry remain open.
+
+- [R1480](results/R1480-a-thick-two-integral-movie-and-its-intrinsic-obstruction.md): one full-time thick displaced movie exactly conserves area and total mean curvature;negative-K mass strictly excludes every exact re-registration to a common metric. Registered operator error>.011;no arbitrary-registration ppm threshold.
