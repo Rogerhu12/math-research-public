@@ -21,3 +21,9 @@
 以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
 
 实际同步：2026-12-09 18:11:23 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bfd92d171922c4fc819bf48bda347e71d65cbb45**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1551补证：A classical anticyclotomic boundary with kernel equal to the original rational Tate–Shafarevich module
+
+用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
+实际同步：2026-12-09 18:11:26 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92886f6a2b9c03930f5dc4d4c16a9ed22db4b387**；相对前次已读提交，根 README 与本课题 README diff 均为空。
