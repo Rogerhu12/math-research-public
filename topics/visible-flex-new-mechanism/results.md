@@ -29,3 +29,5 @@
 - [正曲率整极盘的连续残差与所有正则边喷](results/R940-a-uniform-radial-barrier-controls-the-full-positive-disk-darboux-recursion-and-its-rim-jets.md)。
 
 - [900个真正局部世界控在相同闭环上恢复独立焦与双号法球门](results/R940-moving-quadratic-world-patches-recover-the-independent-both-sided-torus-contacts-before-the-harmonic-material-registration.md)。同物重新计价面积、共同度量和双签，另存起始世界共形释放的实际直径比。
+
+- [有五个共同真根与整管、全偶谱的三转号闭球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)。独立两岛相位，尾与68个余模均有向闭合。

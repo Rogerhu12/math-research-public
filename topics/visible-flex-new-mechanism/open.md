@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-大幅变腰已有.82整管与同相双宏，余两共g环。[三转号经线](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)同解五条件后，从Dκ/10=.97171压至.85000543，独立网m₁/₃/₅为1.5e−9/−5.1e−8/−1.5e−6。前一母七阶113.5515、细网τ=.085实物半弦.4033而焦超限；新母正联七阶与全经线曲率一阶响应。非平旋反口有曲率余、五阶仍84577。任一母尚待同一g真全幅和整管双宏。
+大幅变腰支有整管/双宏，余两共g环。[三转号真厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)的独立两作用、f′/U₂′/I₃同一有向根已证，D<6.785378、管≥.73，全偶n≥4无共振（尾n≥140，余68模全过），已有固定g四阶路。另一同经线八模/七阶数值联根，细网m7=−.002474，尚待极盘全g及同相全幅宏。
 
 ## C exact jet extension
 
