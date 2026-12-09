@@ -1,0 +1,74 @@
+name: Verify a material distortion barrier on three fixed finite position spaces
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-verified-r1475-low-spatial-immersion-barrier.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=99cefdfc1df2534130bb12af4e8810a701e3b922
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-chord-boost-48322536883
+          path: ${{ runner.temp }}/sp-exact-sign/words
+          run-id: 48322536883
+          github-token: ${{ github.token }}
+      - name: Follow three global low-rank spatial representations with independent whole-film audits
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sp-exact-sign"
+          python - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          packs={'180e544ec6db9d07c32d5655039377fe48eabc96':'r1475_rational_position_space_barrier.py','47b32f26391a22e65e8a21e6f8e7d12b24829df7':'exact_original_boost_relative_curvature_sign.py'}
+          for oid,name in packs.items():
+              raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<raw['size']<100000
+              b=base64.b64decode(raw['content'])
+              assert len(b)==raw['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              pathlib.Path(name).write_text(json.loads(b)['files'][name])
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python r1475_rational_position_space_barrier.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-finite-position-barrier-${{ github.run_id }}
+          path: ${{ runner.temp }}/sp-exact-sign/runtime/
+          if-no-files-found: warn
+          retention-days: 21
