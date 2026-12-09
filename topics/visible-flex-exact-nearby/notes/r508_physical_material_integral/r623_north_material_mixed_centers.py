@@ -145,11 +145,11 @@ def opnorm(data):
 
 
 def price_columns(base, fields, receipt_path, out):
-    meta=json.loads(receipt_path.read_text())
+    meta=json.loads(only(receipt_path.parent,receipt_path.name).read_text())
     nodes=mesh();K=material_kernels(base)
     centers=np.zeros((355,2));received=[]
     block_errors=[];floating=[]
-    files=sorted(fields.glob("north-material-turn-trials-*.npz"))
+    files=sorted(fields.rglob("north-material-turn-trials-*.npz"))
     for path in files:
         n=int(path.stem.rsplit("-",1)[-1]);spec=meta["bands"][n]
         if spec["sha256"]!=digest(path):raise ValueError("changed low test block")
