@@ -1,0 +1,189 @@
+name: Larger 6b811939 actual three waist moments
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-bf5e-three-moments.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  S: ${{ github.workspace }}/frozen/topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  THREE_MOMENT_SOURCE: db47701b5535e31120865e80c755690b40ae3fe8
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  tangent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+    - name: Actual partial clone and main pull with README guards
+      env:
+        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        TASK_READ_REPO="$RUNNER_TEMP/three-moment-main"
+        git clone --quiet --depth=1 --filter=blob:none --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$TASK_READ_REPO"
+        cd "$TASK_READ_REPO"
+        git sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+        git pull --rebase origin main
+        printf 'MAIN_READ_HEAD '
+        git rev-parse HEAD
+        printf 'MAIN_READ_UTC '
+        date -u +%Y-%m-%dT%H:%M:%SZ
+        python - <<'PY'
+        import subprocess
+        expected={"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-larger-amplitude/README.md":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+        different=[]
+        for p,sha in expected.items():
+            now=subprocess.check_output(["git","rev-parse","HEAD:"+p],text=True).strip()
+            print("README_GUARD",p,sha,now)
+            if now!=sha:different.append(p)
+        if different:
+            subprocess.run(["git","fetch","--depth=1","origin","399122ec09e684825d76d850988b2650ded6e9c2"],check=True)
+            for p in different:subprocess.run(["git","diff","399122ec09e684825d76d850988b2650ded6e9c2:"+p,"HEAD:"+p],check=False)
+            raise RuntimeError("Changed rules: root must read this actual difference before resuming")
+        PY
+    - uses: actions/checkout@v4
+      with:
+        ref: ada3ae3181ad6d49a66c7fdd1e6c43969816d715
+        path: frozen
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - name: Materialize complete pure source package
+      env:
+        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/three-moment"
+        curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" > "$RUNNER_TEMP/three-moment/source.json"
+        python - <<'PY'
+        import hashlib,json,os,pathlib,py_compile
+        path=pathlib.Path(os.environ["RUNNER_TEMP"])/"three-moment/source.json"
+        b=path.read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==os.environ["THREE_MOMENT_SOURCE"]
+        obj=json.loads(b)
+        assert obj["original_source_commit"]=="ada3ae3181ad6d49a66c7fdd1e6c43969816d715"
+        root=pathlib.Path(os.environ["S"])
+        for name,content in obj["files"].items():
+            assert name in ["three_waist_moments.cjs","three_moment_bf5e.py","three_moment_cap_lift.cjs"]
+            p=root/name
+            p.write_text(content)
+        py_compile.compile(str(root/"three_moment_bf5e.py"),doraise=True)
+        print("ORIGINAL_DECLARED_BUDGET",json.dumps(obj["original_budget"]))
+        PY
+        node --check "$S/three_waist_moments.cjs"
+        node --check "$S/three_moment_cap_lift.cjs"
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/three-moment/original
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        run-id: '47041922198'
+        artifact-ids: '15689302298'
+        path: ${{ runner.temp }}/three-moment/matrix
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        run-id: '47052295677'
+        artifact-ids: '15693806453'
+        path: ${{ runner.temp }}/three-moment/rhs
+        merge-multiple: true
+    - name: Original fresh three-moment bordered solve
+      run: python -u "$S/three_moment_bf5e.py" tangent "$S" "$RUNNER_TEMP/three-moment"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: three-moment-direction-${{ github.run_id }}
+        path: ${{ runner.temp }}/three-moment/out
+        retention-days: 90
+  actual:
+    needs: tangent
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [shoulder, cap]
+        fraction: ['0.10', '0.35', '0.75']
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: ada3ae3181ad6d49a66c7fdd1e6c43969816d715
+        path: frozen
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - name: Materialize complete pure source package
+      env:
+        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/three-moment"
+        curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" > "$RUNNER_TEMP/three-moment/source.json"
+        python - <<'PY'
+        import hashlib,json,os,pathlib,py_compile
+        path=pathlib.Path(os.environ["RUNNER_TEMP"])/"three-moment/source.json"
+        b=path.read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==os.environ["THREE_MOMENT_SOURCE"]
+        obj=json.loads(b)
+        assert obj["original_source_commit"]=="ada3ae3181ad6d49a66c7fdd1e6c43969816d715"
+        root=pathlib.Path(os.environ["S"])
+        for name,content in obj["files"].items():
+            assert name in ["three_waist_moments.cjs","three_moment_bf5e.py","three_moment_cap_lift.cjs"]
+            p=root/name
+            p.write_text(content)
+        py_compile.compile(str(root/"three_moment_bf5e.py"),doraise=True)
+        print("ORIGINAL_DECLARED_BUDGET",json.dumps(obj["original_budget"]))
+        PY
+        node --check "$S/three_waist_moments.cjs"
+        node --check "$S/three_moment_cap_lift.cjs"
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/three-moment/original
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        name: three-moment-direction-${{ github.run_id }}
+        path: ${{ runner.temp }}/three-moment/direction
+    - run: npm install --prefix "$RUNNER_TEMP/three-moment-deno" deno@2.9.6
+      if: matrix.side == 'cap'
+    - name: Complete actual original nonlinear side
+      env:
+        DENO_BIN: ${{ runner.temp }}/three-moment-deno/node_modules/deno/deno
+        SIDE: ${{ matrix.side }}
+        FRACTION: ${{ matrix.fraction }}
+      run: python -u "$S/three_moment_bf5e.py" "$SIDE" "$S" "$RUNNER_TEMP/three-moment" "$FRACTION"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: three-moment-${{ matrix.side }}-${{ matrix.fraction }}-${{ github.run_id }}
+        path: ${{ runner.temp }}/three-moment/out
+        retention-days: 90
