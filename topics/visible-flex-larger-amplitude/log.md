@@ -279,3 +279,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 - 2026-12-09 R1456: full equal-axis closed movie D<3.06,reach>=.308,material/D>.204248,image motion; whole shoulders still fail. Complete original nine/75-control budgets retained, pure49c955/0589029.
 - 2026-12-09 RET50: only3 completed identity tables normalized; source_records/science literal, whole81677B exact inverse. Reader accepts literal arrays; no original scientific budget rerun.
 - 2026-12-09 Publication workflow now accepts a whole logical small-file blob with byte/Git guards and records actual UTC date; atomic topic-size check. Actual pull251e7f007a3cb716a510a68d7fec104bdf30de3b at2026-12-09 00:07:02 UTC, run48192924705; three rule diffs empty.
+
+- 2026-12-09 R1457: complete continuous Fejer belt proof,C<=2.672(equal at waist; earlier < corrected); both original768x120x72 budgets retained, full sourcef11d6e. Whole radial-g polar connection still open.
+- 2026-12-09 Shortened only repeated completed identity/recovery prose; full68497B pinned at5f484e26. Updated GAPS/HANDOFF. Publisher workflow batch changed; actual pulld4e47a13f30a2991576c45f358bd7b5dd80fd1a5,2026-12-09 00:30:58 UTC,run48196584901,three rule diffs empty.

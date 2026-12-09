@@ -16,6 +16,7 @@
 | [R1454](results/R1454-a-positive-northern-collar-violates-codazzi-capacity.md) | 真北帽与同体reach强制的曲率界排除指定首正K领精确g；不扩大为单网C0-ppm障碍。 |
 | [R1455](results/R1455-a-thick-closed-movie-with-two-polar-disks-and-a-cylinder.md) | 同一闭族D<2.666857、reach≥.281、材料比>.234357、正像差；两极与整腰柱精确同g，两宽肩失败。 |
 | [R1456](results/R1456-thick-equal-axis-material-spheres.md) | 同一等轴闭族D<3.06、reach≥.308、材料比>.204248、正像差；端态两轴真长度相等，整肩共同g仍失败。 |
+| [R1457](results/R1457-a-complete-fejer-waist-belt-with-continuous-support.md) | 固定强非圆腰的完整宽.20带：C≤2.672、支撑>.37568、半径<1.51869、材料轴差>.75198；闭帽未接。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 

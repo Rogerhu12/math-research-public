@@ -1,5 +1,9 @@
 # Retirement of generated historical Actions snapshots
 
+2026-12-09: identity/recovery prose shortened. Whole preceding68497B, Git2d150607e423e15c553df646fa497f35726c7167: [full ledger][retirement-current]. Scientific paragraphs/tables, solver budgets, unknowns and replay commands remain. No source, parameter, reader or observation removed.
+
+[retirement-current]: https://github.com/Rogerhu12/math-research-public/blob/5f484e26fa31b4661c1a5376c01651b5d1a0ec85/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md
+
 2026-12-08 navigation update: completed identity audits, retired-output byte recovery and duplicate read-history prose are consolidated in the [full administrative record][retirement-full]. Its entire preceding81710B is fixed at commit1ff7f278044aa03e5fa17d266aea5db631280b82, Git21987d4dea0771ff998a07b69543bea49fcd19be. All scientific conclusions, numerical tables, failures, unfinished obligations, original computational budgets and scientific replay commands below remain. Actual scientific files, independent inputs, parameter files and normal recovery readers are unchanged. Historical uses of “current” refer to their own recorded dates.
 
 [identity-history]: https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md
@@ -12,15 +16,15 @@ Restore the complete preceding administrative text, including all older pins, ha
 git show 1ff7f278044aa03e5fa17d266aea5db631280b82:topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md > /tmp/larger-retirement-complete.md
 ```
 
-The original19 derived-snapshot retirements and census remain in the [full administrative record][retirement-full]. Their independent configurations, sources, runtime definitions and mathematical reports remain; all three continued-profile inputs are retained. No earlier retired bytes are counted again.
+The19 completed retirements and three retained continued-profile inputs keep their original scope; [full ledger][retirement-current].
 
-All exact retired-output recipes and identities below can also be recovered from the [full administrative record][retirement-full]; restore generated outputs into runtime directories.
+All original identities and exact-output recovery commands: [full ledger][retirement-current]. Restore outputs only to runtime directories.
 
 [完整19行身份表][identity-history]
 
 ## Retained recipe locations
 
-The complete19-entry original recipe map remains in [the fixed recipe section][identity-history]; its input/runtime configurations, manifests and source bindings remain at their original paths.
+The19 original recipe entries, source bindings and configurations remain in [the fixed recipe section][identity-history].
 
 ## Two further completed numerical reports, 2026-12-07
 
@@ -30,15 +34,11 @@ Both actual report bodies have `terminal: true` and child exit code zero. Their 
 
 These identities refer to the current compact canonical JSONs, not the larger original terminal serializations whose separate identities are recorded in the retained reports. The complete original mathematics stays in [Run75's report](2026-11-29-run75-three-shells-continuous-support-and-finite-terminals.md), Git blob `fcc6fd4ec251866e99c09722e4879678ff02aa1c`, and [Run76's report](2026-11-29-run76-full-conformal-shell-terminal-conclusions.md), Git blob `96dee9c07efba839d66d84e4bcda9a3230788d3e`. Their bytes are unchanged by this deletion. Run75 completed run 46210425774/job 141182668374 at 2026-11-29 01:42:08 UTC; Run76 completed run 46212626407/job 141189507537 at 02:08:47 UTC. Each completed all 18 recorded phases. Neither attained ppm or the required reach; the old held-region results retain their historical meaning, without restoring that removed completion condition.
 
-The complete [Run75 request](../computations/run75-parity-gauss-kernel-shell-request.json) (30,327 bytes, SHA-256 `135b43a822033e936c00b536037569450aa5155d5170b9da72286d200cb6577f`) and [Run76 request](../computations/run76-conformal-inverse-shell-request.json) (32,075 bytes, SHA-256 `fb17c560b129b3fc4bc5c8e241b1d3dccbbbcdd3281e6628bc97c2522afa4f32`) bind every source, independent parameter and original command. The independent parameters are `computations/codazzi-parity-kernel-shell-design-v1.json` (Git blob `284456ecf465b5b539a3c486778fa49e0b644cec`) and `computations/conformal-inverse-shell-design-v1.json` (Git blob `28ff7808a01e78507e646d75f6b89d98bbd313fb`). All their bound sources remain in `scripts/resume_20261129/` and `scripts/resume_20261128/`, with the original NumPy 2.2.6/SciPy 1.15.3 environment and complete source identities in the requests. Run75's source commit is `45c94cb162943e50cbcf6acefd7c8ef76b5b37de`; Run76's is `610c7e7a716f2f05ff7506e1b1d046fcecd6f2aa`.
+Full Run75/76 requests remain at computations/run75-parity-gauss-kernel-shell-request.json and computations/run76-conformal-inverse-shell-request.json. Their independent parameter files are computations/codazzi-parity-kernel-shell-design-v1.json and computations/conformal-inverse-shell-design-v1.json. Original NumPy2.2.6/SciPy1.15.3 and sources under scripts/resume_20261129/ and scripts/resume_20261128/ remain; every source commit and whole byte/hash identity is in [the full ledger][retirement-current].
 
 Both original commands are the respective `codazzi_parity_finite_shell_phase.py` or `conformal_inverse_shell_phase.py` with `--params` set to the corresponding independent parameter file and `--out` to a runtime directory. The requests' source/input restoration protocol must run first. In particular, their unchanged R780 donor is run 46199294994/job 141147650982, artifact 15284672601: 106,371,761 bytes, ZIP SHA-256 `2d55cb1780e49c40b1d51605518f69d3ccd919505d0cc7d50bba3633c22de155`. Its independent binding remains `computations/run71-r780-paid-kernel-original-input.json` (Git blob `896d5c72213b9299f09babc56c2cd16886b57fd5`). Both consumers verified its unchanged full bytes before and after execution. No donor, independent input or scientific source is removed here. The two complete delivery Markdown files also remain.
 
-Exact retired Run75/76 output recovery: [full administrative record][retirement-full].
-
-
-
-
+Output identities: [full ledger][retirement-current].
 
 ## Two further naturally completed finite shells
 
@@ -52,17 +52,15 @@ The complete independent requests remain `computations/run71-darboux-finite-shel
 
 Original source commits are `6ac52b2dbf8090320a8f6d86548c44e16a53a578` and `5a36b446a953325fab21a13f0e17879a66c8e21e`. Entrypoints are `scripts/resume_20261129/darboux_finite_shell_phase.py` and `scripts/resume_20261129/codazzi_finite_shell_phase.py`, with `--params` the corresponding independent design and `--out` a runtime directory, after the request's restoration and source checks. Use Python 3.12.14, NumPy 2.2.6 and SciPy 1.15.3. The full R780 donor and independently retained binding are described above; neither is removed.
 
-
-
 ## Two naturally completed balanced-crown / longitude records
 
-The completed11-source Run65/10-source Run67 identity audits and derived-output retirement are preserved in the [full administrative record][retirement-full]; complete science and independent inputs remain.
+Run65/67 complete11/10-source identity audits: [full ledger][retirement-current].
 
 [完整2行身份表][identity-history]
 
 Run65 run 46201968538/job 141155998190 completed on 2026-11-29 at 00:34:36 UTC: wrapper exit 0 and all four scientific processes completed 15 reports each with exit 0, giving 60 reports and 60 actual meshes. Run67 run 46202078993/job 141156338875 completed at 01:08:28 UTC: child exit 0, all 18 stages complete, 69 measured phases per family and 21 actual meshes. Their full failures are preserved in [Run65's mathematical report](2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md) and [Run67's mathematical report](2026-11-29-run67-three-longitude-transport-tori-terminal.md). No convergence, metric or reach claim is strengthened by retiring their generated receipts.
 
-The unchanged complete requests are [Run65](../computations/run65-balanced-crowns-negative-waist-request.json) and [Run67](../computations/run67-longitude-transport-request.json). All original argument, environment and source bindings remain there; complete administrative identities are in the [full administrative record][retirement-full].
+Requests: [Run65](../computations/run65-balanced-crowns-negative-waist-request.json), [Run67](../computations/run67-longitude-transport-request.json); all arguments, environments and source bindings remain.
 
 Run65 is reproduced by scripts/resume_20261128/run65_four_balanced_crowns.py with --params computations/run65-four-balanced-crowns-design-v1.json and --solver-source scripts/resume_20261126/solve_r808_balanced_caps_on_negative_waist.py. Run67 is reproduced by scripts/resume_20261128/longitude_transport_phase.py with --params computations/longitude-transport-design-v1.json, --geometry-source scripts/resume_20261126/r807_longitude_locked_normal_graph.py and --export-source scripts/resume_20261128/closed_torus_mesh_terminal.py. First apply each request's complete source/environment restoration; set --out to a runtime directory.
 
@@ -70,11 +68,11 @@ Run73's unknown cancelled suffix and all independent donor/input records remain.
 
 ## Naturally completed Run149 whole-domain tube record
 
-The complete Run149 terminal record and [R1185 proof](../results/R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md), five scientific inputs, request and delivery remain. Retired-output identity and original read checks: [full administrative record][retirement-full].
+Run149's full terminal, five inputs and [R1185 proof](../results/R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md) remain.
 
 The actual original run 46433859874/job 141900473622 used source commit b80e2c29443822473e94215554e77ec3b0b3c6b2, Python 3.12.14 and NumPy 2.2.6. Its PID 2551 returned naturally with exit 0 at 2026-11-30T14:01:04Z. All original split budgets 90,000 / 410,000 / 1,500,000 were used, for 2,000,000 splits and 2,814,464 evaluations in 128.579231008 seconds. R1185 retains all six final classifications, the full positive tube argument at .917, the actual negative .930 focal witness and the outstanding mixed-Gram defect. No unknown process suffix is being removed.
 
-The unchanged [complete request](../computations/run149-r1180-full-signed-tube-interval-request.json) is 12,344 bytes, Git 15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e, SHA-256 e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347; the complete-delivery JSON also remains at Git 399621c336361342f5d3683947efc39fa92d4701. The five independent scientific files are:
+Run149 [complete request](../computations/run149-r1180-full-signed-tube-interval-request.json) and delivery retain all original identities; [full ledger][retirement-current].
 
 [完整5行身份表][identity-history]
 
@@ -84,13 +82,13 @@ After restoring the request's environment, reproduce with python -u scripts/resu
 
 The full scientific records and the complete mathematical reports for [Run54](2026-11-29-run54-three-complete-prebent-waist-terminals.md) and [Run56](2026-11-29-run56-three-original-half-transfer-flare-terminals.md) have been read. Both scientific children returned naturally with exit 0 after all 18 stages, all three 71-phase exports and 21 actual meshes. Run54's outer Actions job was cancelled only during post-checkout, after the scientific/export step succeeded; that administrative cancellation is not relabeled as whole-job success. Its completed child has no unknown scientific suffix.
 
-The full Run54/56 reports, identity companions, all independent sources/parameters and requests remain. Their25 distinct original input blobs and old observation retirement are documented in the [full administrative record][retirement-full].
+Run54/56 full reports, inputs and requests remain; the25-blob identity audit is in [the full ledger][retirement-current].
 
 [完整2行身份表][identity-history]
 
 Run56 is run 46188700000/job 141114328452, source e3267ada9a3fec4df947da7ff7dccb01fe270884, child 2890, returned 2026-11-29T01:16:45Z. Run54 is run 46184263875/job 141100511438, source 98df101c0538fa9d6e6a8efc035564c88a6cc8f8, child 3186, returned 2026-11-29T02:07:04Z; its completed scientific step ended at 02:07:08 UTC, before the outer cancellation at 02:07:25 UTC. All existing failure conclusions, including the large actual Gram defects, remain unchanged.
 
-The unchanged full requests are:
+Run54/56 request identities:
 
 [完整2行身份表][identity-history]
 
@@ -104,9 +102,9 @@ Run70/150/152 nonterminal records remain; none is called complete or retired her
 
 On 2026-12-07, root read the complete Run39b mathematical/failed-flow report, its full terminal observation, the original request and delivery, and the original-byte identity table. Run 46148134174/1, job 140988582395, source a38135aea53800ecf8dd1a31119cc08c02b683f1, scientific PID 2768 returned naturally with code 0 at 2026-11-28T13:18:38Z. All 148 prescribed material-path/tangent-map integrations returned, with no failed path and 52 actual chart crossings. This completed numerical experiment fails the metric requirement; its sampled maxima 2150.246171967102, 336.21278829858846 and 1245.8329312709147 and all interpretation limits remain in the unchanged full report.
 
-The two distinct original/compact Run39b observation identities and exact-byte recovery remain in the [full administrative record][retirement-full]. The original scientific report and every independent source/input remain.
+Original and compact Run39b output identities: [full ledger][retirement-current].
 
-The full notes/2026-11-28-run39b-actual-material-flow-complete-launch.md, computations/run39b-bent-body-flow-request.json, complete delivery and notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json remain. Their complete byte/hash identities are in the [full administrative record][retirement-full].
+Run39b's complete launch note, computations/run39b-bent-body-flow-request.json, delivery and notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json remain.
 
 All thirteen science inputs were fetched from current main and individually matched in byte count, Git blob and SHA-256 against that whole request: the three actual-flow sources, full original Killing solver, both independent parameter files, actual atlas and ambient source, all four R740/R742/R744/R745 geometric sources, AND the entire original Run39 terminal observation. Run39's 75633-byte observation is specifically retained as a genuine scientific input to Run39b. No request, source, parameter, full mathematical conclusion or unknown original-run responsibility is deleted.
 
@@ -127,11 +125,11 @@ Inspected Run77 and Run81 records still have terminal=false and no returned chil
 
 Run46519269848/1's actual child108982 naturally returned0 at2026-12-01T02:21:18.901873+00:00, with all12 stages,256 physical iterations and21 material meshes completed. This was unsuccessful scientific refinement: all nine frozen/refit stages had zero accepted steps and the final doubled Gram was .08233166046527529. The complete mathematical failure report is retained at notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md. Root read it in full and checked every declared source/parameter against current main; current default-branch filename search found only this report's link, with no downstream scientific input use returned. No running or unknown record is retired.
 
-All ten distinct source/parameter bindings remain complete, with these actual current identities:
+All ten input bindings remain:
 
 [完整10行身份表][identity-history]
 
-The unchanged complete Run156 request and dependency closure remain at computations/run156-static-ellipse-request.json and computations/run156-static-ellipse-complete-delivery.json. All parameters and the retained r1220 base are present; no generated state supplies the initial geometry. Their exact byte/hash identities are in the [full administrative record][retirement-full].
+Run156 retains computations/run156-static-ellipse-request.json and computations/run156-static-ellipse-complete-delivery.json, all parameters and r1220 base. No generated state supplies its start; exact identities: [full ledger][retirement-current].
 
 Set LARGER_RESTORE to a runtime directory; exact original observation-byte recovery is in the [full administrative record][retirement-full]. A full mathematical recomputation uses the original Python3.12.14/NumPy2.2.6/SciPy1.15.3 and unchanged source/parameters, from the repository root:
 ~~~sh
@@ -145,7 +143,7 @@ If the original driver returns75 at its complete-iteration handoff, rerun this s
 
 ## Run134 normal-reserve：完整科学预算已返回的可重算观察（2026-12-07）
 
-Run134's retired normal-reserve observation has its complete historical identity/recovery in the [full administrative record][retirement-full]. All scientific limitations and original budget records below remain.
+Run134 normal-reserve exact historical identity/recovery: [full ledger][retirement-current].
 
 ### 完成范围与失败结论
 
@@ -159,7 +157,7 @@ Run134's retired normal-reserve observation has its complete historical identity
 
 ### 全部独立输入仍在当前树
 
-以下14个已声明科学源/参数的当前完整路径均与原字节、Git blob、SHA256吻合；原Python入口的本地import闭包均在此表，未读任何被退观察作为输入。前11个源在 `scripts/resume_20261129/`，两个closed_body源在 `scripts/resume_20261128/`，参数在 `computations/`。全源继续保留，表不是源的替代。
+14原源/参数及完整import闭包保持；前11源在scripts/resume_20261129/，两个closed_body源在scripts/resume_20261128/，参数在computations/。完整原身份表如下。
 
 [完整14行身份表][identity-history]
 
@@ -167,7 +165,7 @@ Run134's retired normal-reserve observation has its complete historical identity
 
 ### 恢复与完整重算
 
-Exact original observation-byte recovery is in the [full administrative record][retirement-full]; a new mathematical rerun is not assumed bitwise identical.
+Exact historical bytes: [full ledger][retirement-current]. A new rerun need not be bitwise identical.
 
 在仓库根，Python3.12.14、numpy2.2.6、scipy1.15.3、jax/jaxlib0.4.38，CPU双精度；运行完整原预算（由原参数控制，不删阶段）：
 ~~~sh
@@ -188,7 +186,7 @@ The retired Run158 administrative snapshot and all14 task/artifact identities ar
 
 从零重建依 [完整request](../computations/run158-spindle-core-request.json)（18140B，Git `492051b8d8fcb5a4c5f8d540abd8946cae70e0a9`，SHA256 `bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db`）的原producer/execution逐次运行12个seed的D1/D2/D3、原排序freeze、原F1/F2/F3和完整audit；不得把一次worker返回当所有阶段完成。Python3.12.14、numpy1.26.4/scipy1.13.1/torch2.5.1+cpu/matplotlib3.9.2及完整预算均在request。原freeze record为21866B、SHA256 `a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022`，Git `773caa84d507501517af03b340d157ce8abfc2c3`；refine/audit完整工件与精确字节身份在保留全文中。
 
-删除前按当前main树逐项核存在、字节与Git blob，再完整读取以下五项并独立核SHA256，均与原request完全相同，未修改任何一项：
+五项源与原request的字节、Git及SHA256均相同；完整原身份表如下。
 
 [完整5行身份表][identity-history]
 
@@ -206,7 +204,7 @@ The retired Run158 administrative snapshot and all14 task/artifact identities ar
 
 原科学提交 `7255a38d9031b52be2c1971e4ce256a00c78c9ec`；design run `46570754223/1`；完整 refine run `46583103916/1`、artifact `15460240170`（36296838 B，ZIP SHA256 `a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2`）；完整 audit run `46591744290/1`、artifact `15460400173`（43974183 B，1700 members，ZIP SHA256 `b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2`）。原科学失败保持：共同 A1 上 F1/F2/F3 Gram 最大分量约 1.12750/1.12652/1.12595；有限法向弦商也失败。数值预算完成不等于本课题完成。
 
-Exact Run157 administrative snapshot recovery: [full administrative record][retirement-full].
+Run157 snapshot recovery: [full ledger][retirement-current].
 
 ## Run143 cap-and-rim：已经真实结束的生成观察，完整科学失败保留
 
@@ -220,7 +218,7 @@ Run143's retired cap-and-rim observation has its complete identity and exact-byt
 
 三次冻结native/doubled最大Gram依次 .6947827158396862/.6947827158396862、.6947827158396862/.696706420302057、.6956207931766504/.696121352630022。三个失败refit的对应数值相同。终69相位doubled最大Gram为.6965633151240641（t=1），原初始采样D=8.610517091852683；样本最大曲率1.0505463902414296、最大反法弦1.050516000551682，held/D峰.23079259928368942、有限像商下界峰.3643252910042185。有限接触/法球样本无异常，不等于连续reach、全时共同度量或完整非全等证明。该原输入未达ppm、精化容差，不能借给本轮双帽。
 
-`family-return.json` 23102 B、SHA256 `2edbb178d881c04227417802df705ebb9d5ad41fa55d6016b2b5da6763fdbc13`；完整终端receipt SHA256 `0ec122bca4d13df6ad865142f97db13ebbe805ef15ed0b6337af7a5ea470b58b`。所有69条原报告、7网格身份和完整错误行可由下述固定旧观察逐字恢复；新文字只解释科学范围，不冒充全部原数据。
+Run143 family-return、终receipt、69报告/7网格及完整错误行的原字节与双SHA均见[完整记录][retirement-current]；不是以正文替换原数据。
 
 ### 独立完整输入与复算
 
@@ -242,7 +240,7 @@ git show 471034e0eb44bbf6423bb354ed37c05324e2bec5:topics/visible-flex-larger-amp
 
 ## Run143 joint-cartesian and signed-sheets: complete returned failure, generated observations
 
-Both further Run143 observations use the complete unchanged11-source request above. Neither observation is a scientific input to the entrypoint. The original historical summary-reader recovery, source checks and identities are in the [full administrative record][retirement-full]; no exhaustive global consumer search was claimed.
+Both further Run143 observations use the same11-source request and are not entrypoint inputs. Exact historical-reader recovery: [full ledger][retirement-current]; no global consumer census claimed.
 
 [完整2行身份表][identity-history]
 
@@ -250,7 +248,7 @@ The original run is 46397440638, attempt 1. Both child processes returned zero, 
 
 Each family nevertheless completed all three unchanged-word evaluations on the requested 17, 33 and 65 phases, then all **69/69** terminal native/doubled reports and **7/7** requested full meshes. Every mesh's actual byte/vertex hash agreed with its index; the terminal errors and phase-errors lists are empty. These are the actual completed evaluation scopes, not a replacement for the failed training scope. The finite metrics in both are: initial sampled diameter 8.610517091852683, doubled Gram maximum .6965633151240641, sampled principal-curvature maximum 1.0505463902414296, held ratio .23079259928368942 and finite quotient lower .3643252910042185. The large Gram error fails the topic by many orders of magnitude. These facts are unchanged failures, not new candidates or a continuous certificate.
 
-The two original command hashes, whole-return byte/hash identities and220 scalar-log lines per family are preserved in the [full administrative record][retirement-full].
+Both command hashes and whole-return identities, including220 scalar-log lines/family: [full ledger][retirement-current].
 
 Regeneration uses the same complete eleven-source manifest and exact parameter JSON as the preceding cap-and-rim section. The runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, Linux x86_64, four logical CPUs. The source failure is deliberately preserved. For each family run from the repository root, with `RUN143_WORK` an external scratch directory:
 ```sh
@@ -265,7 +263,7 @@ Source/input and failure records are kept in the current tree; only the two gene
 
 The original scientific result is a failed metric/thickness candidate, not a successful surface. Completed deletion history: [full administrative record][retirement-full].
 
-The original source pin, preserved inputs and [complete Run145/146 scientific conclusions and fixed-input reconstitution](2026-12-01-run145-run146-derived-summaries-complete-recovery.md) remain. Exact administrative recovery and historical keep/retire sequence: [full administrative record][retirement-full].
+Original source/inputs and [Run145/146 scientific conclusions and recovery](2026-12-01-run145-run146-derived-summaries-complete-recovery.md) remain.
 
 [完整2行身份表][identity-history]
 
@@ -278,7 +276,7 @@ Public run 46402887409, attempt 1, used joint-cartesian job 141793635164 and sig
 
 The initial sampled diameter was 8.610517091852683. Both inputs failed the metric target and sampled curvature/thickness requirements.
 
-The unchanged Run145 [request](../computations/run145-r1152-moving-parallel-callback-repair-request.json) binds all10 Python files and the independent parameter JSON,113207B total. Those scientific files and all10 control identities were verified separately. The entry reads its parameters/imports and generates later states during that invocation; neither observation is an input. Full identities: [administrative record][retirement-full].
+Run145 [request](../computations/run145-r1152-moving-parallel-callback-repair-request.json) retains10 Python files and independent parameters,113207B. The entry generates its later states; neither output is an input. Complete identities: [full ledger][retirement-current].
 
 The original runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, with single-threaded numerical libraries. From the repository root, each original family can be regenerated independently:
 
@@ -289,13 +287,13 @@ The original runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, with single-
       python -u "$p/scripts/resume_20261130/r1152_run145_moving_parallel.py" --parameters "$p/computations/run145-r1152-moving-parallel-callback-repair-parameters.json" --family "$fam" --out "/tmp/run145-replay-$fam"
     done
 
-The retained recover_completed_family_terminal_summaries.mjs --run 145 explicitly selects a fixed historical commit/path and checks each hash, independently of whether these two files remain at current HEAD. Restore the old paths first for any historical caller using a working-tree path. This does not assert a global consumer census. Complete exact-byte pins: [full administrative record][retirement-full].
+recover_completed_family_terminal_summaries.mjs --run145 uses fixed historical paths/hashes. Working-tree consumers must first restore the original files; this is no global consumer census.
 
 ## Run145 cap-and-rim: the remaining completed derived observation
 
-The completed cap-and-rim addendum supersedes the preceding historical direction to keep that observation. All eleven original scientific source/parameter roles remain unchanged; the complete read/identity audit is in the [full administrative record][retirement-full].
+This completed cap-and-rim addendum supersedes the earlier keep direction; all11 scientific input roles remain.
 
-The completed Run145 cap-and-rim observation and the historical terminal-summary reader retain their distinct fixed recovery pins in the [full administrative record][retirement-full].
+Cap-and-rim output and historical summary-reader recovery pins: [full ledger][retirement-current].
 
 Public run 46402887409/1, job 141793635548, source 4a6b902be0435d828ebd3b4034ddeda1a48f6693, scientific PID 4862 naturally exited zero at 2026-11-30T11:20:16Z. The full six-stage table has accepted/attempted steps 5/5,5/5,5/5,6/6,8/8,10/10. All frozen checks at 17/33/65 phases and all three original fixed-metric refits (6/8/10 accepted steps) returned complete, with empty errors. The terminal has 69/69 phases, 69 detail-file identities, seven whole meshes agreeing with their index, and no phase errors. These are actual completed budgets, not inferred from official job completion.
 
@@ -307,11 +305,11 @@ Regenerate the numerical experiment using the unchanged command/environment abov
 
 Run146's complete twelve-role121450B source/parameter closure is retained, with its full original identity audit in the [full administrative record][retirement-full]. The entry reads its one full parameter JSON and listed imports, starts all three seeds from its literal carrier, and creates its later solver states within the same invocation. No unknown or running continuation is used as a parent.
 
-The retained full request is `computations/run146-r1155-neutral-rail-request.json`, 18298 bytes, Git `be6a88fc9e9707a0aa5be804104a1eb06e298969`, SHA-256 `ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060`. Its entire settings, imported scientific files, control sources and original command remain public. The numerical source commit is `10ecbad76a9e29bce0039d08d772eb194cc70ed8`. All current source identities are:
+Run146 retains computations/run146-r1155-neutral-rail-request.json(18298B) and source10ecbad76a9e29bce0039d08d772eb194cc70ed8. Complete settings, command, source identities and whole hashes: [full ledger][retirement-current].
 
 [完整12行身份表][identity-history]
 
-The exact retired observations are recoverable from the [full administrative record][retirement-full]. The later signed-sheets review below records its separate status; all numerical inputs remain.
+The signed-sheets addendum below remains distinct; all retired observations have exact recovery in [the full ledger][retirement-current].
 
 [完整2行身份表][identity-history]
 
@@ -337,7 +335,7 @@ Use the entire original six-stage, three frozen-level, three refit and 69-phase 
 
 ## Run146 signed-sheets: remaining completed derived observation
 
-The complete signed-sheets observation identity and exact recovery pin are in the [full administrative record][retirement-full]. This records the completed original Run146, without a new scientific rerun.
+Signed-sheets original observation/recovery identity: [full ledger][retirement-current]; no new rerun.
 
 The same retained Run146 request and complete twelve-role121450B source/parameter closure apply. All twelve sources and literal parameters remain independent files. No additional frozen field, private artifact, fitted array or unknown tail is an input. Complete source/observation identity checks: [full administrative record][retirement-full].
 
@@ -358,7 +356,7 @@ The last three zero-acceptance stages still executed their full 6/8/10 budgets. 
 
 The final selection is `fixed-metric-refit-02`. All 69 requested phases, 69 geometry reports, 69 detail files and seven requested meshes returned. Each mesh's independently retained raw PLY byte count, SHA256 and little-endian vertex SHA256 agrees with its index. Both terminal error lists are empty. The doubled terminal maxima are Gram .3906338380949842, absolute principal curvature 2.3893935370393087, ordered inverse 1.5165293220546978, material held ratio .17748444145009795 and ball shortfall at radius .865 equal to .000018669042996855012. The maximum sampled diameter is 8.610517091852683. These are finite measurements with an explicit large metric failure; they supply no continuum completion.
 
-The 23827-byte `family-return.json` has SHA256 `33180f6a303acec36c7a10f4ca983a0cc786de0e30d429cb9362949ee7d829b1`. Its final 13713-coefficient word is `d0a28231e1e197216aa39fdafe44ffd6976f8cbf6b26ddaf20cdc7cfec34c70d`, final NPZ SHA256 `3fa97c6238449491a2d05ee5f18db0333e711361b4a8319ecb9bdd05f944fb5b`. The original complete 229899-byte stdout/stderr identity is `653487a89beb9646573792567b6ab1eb47f272fcf981eb4a8084d78312e31dc1`; its 274 scalar lines and complete terminal receipt were reported. The 58586-byte terminal receipt has SHA256 `9726ef42c9aaa36ed7dcd5a57ec7e441ab2e45a204270fc6b42911b887ded7db`.
+The23827B family-return,13713-coefficient final word,NPZ,229899B full stdout/stderr(274 scalar lines) and58586B terminal receipt retain all original SHA256 identities in [the full ledger][retirement-current].
 
 The independent current source/parameter closure remains available for scientific reproduction. Unknown and unfinished observations, including the previously listed Run13/14 cases, remain untouched. Exact retired-output byte recovery: [full administrative record][retirement-full].
 
@@ -386,7 +384,7 @@ Run55 4×3×3=36，13相位；32源、6523B workflow、41162B/209实读和共享
 
 Run58 46193302572/job141128779705，四进程自然0、48件/13相位/3层；原56994B索引、13844B伴件和8776B正文已全读。[完整终态及恢复](2026-11-28-run58-bour-cap-terminal-conclusions-and-identities.md)保留48件全部结论、18组重复cap/guide/shoot字段、独立closed stages与完整相位极值。37源、7134B workflow、1418B读账保留。
 
-上述两行政件的整份恢复commit 65d4063526d90e25cfd125459b57b532c11eb1a0，原路径、字节、双SHA见该终态表。移除70838B、增科学正文21429B，导航前净省49409B；既退输出不再计，Run52/53/59及其他未知父不变。
+Run58's original restore commit65d4063526d90e25cfd125459b57b532c11eb1a0 and full byte account remain in its linked terminal table. Previous savings are not counted again; Run52/53/59 and unknown parents unchanged.
 
 ## 2026-12-08 — complete R769/R777 scientific retention
 
@@ -441,11 +439,11 @@ Gross current inventory savings41717B are separate from all prior notes manifest
 
 Run55/R792,Run58/R795,Run60/R797 launch descriptions retain every physical parameter, domain, time/grid/iteration budget, runtime and return contract, including Run60's collector. Only repeated source identities were replaced by ordered filenames and complete-history links.
 
-The complete identity-only reader audit and original tables remain in the [full administrative record][retirement-full].
+Original identity-reader audit/tables: [full administrative record][retirement-full].
 
 ## Completed formatting and identity restoration audits, 2026-12-08
 
-The [full administrative record][retirement-full] preserves every completed formatting/identity audit, command, mode, refusal, return and byte account. Scientific files and original readers remain; no further retirement or scientific completion is asserted.
+Every completed formatting/identity audit, command, refusal, return and byte account remains in [the full administrative record][retirement-full]. No further data retirement.
 
 Completed audit budgets: two-ledger five immutable layers/both modes; twelve-catalog24 bodies/local+HTTP/six consumers/four refusal types; ten-publication40 modes/20 fallbacks/9698-name selection/44 legacy restorations. Prior repairs and savings are not counted again.
 
@@ -455,5 +453,5 @@ Only administrative `files` identities changed in10 publication manifests; all o
 
 The corrected complete census at1a153953b044a654169dd8ac56db1dfd0fa7423f was200001888B, superseding the understated199999644B by2244B. That correction and the actual ordinary retirement commits, not any repeated declarations, are the accounting base.
 
-Native six-inventory run48085575778/job147545016982 completed six originals453177B, three archives239263B, ret65 directory20962B and Python archive22914B, old/new/mixed modes and eight corrupt-object refusals. All641 identities, source pins and its14:48:03Z unchanged-rule pull remain in the [full administrative record][retirement-full]. Later batches: [continuation ledger](2026-12-08-ended-inventory-restoration.md).
+Native six-inventory48085575778/job147545016982 completed453177B originals,239263B archives,20962B ret65 directory,22914B Python archive; old/new/mixed modes and eight corrupt-object refusals. All641 identities, source pins and14:48:03Z rule pull: [full ledger][retirement-current]. Later: [continuation](2026-12-08-ended-inventory-restoration.md).
 
