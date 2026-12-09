@@ -504,3 +504,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 2026-12-09 Eight whole-file metadata projections preserve scientific literals;115current/118historical native restoration gates. Actual pull5c9e5eaa835c82a8c03a39a35848149da1214de6 at18:43:04,native48377044109;continue genuine changed whole geometry and pole matching.
 
 2026-12-09 / Astra-larger-6b811939-20261207: R1510 complete harmonic-II rigidity and exact original ordinary-support sources; no scientific rerun. Native recovery after two local losses verifies complete metadata restoration. Both old spindle placements globally excluded; continue genuinely changed whole fixed-g constructions.
+
+2026-12-09 / Astra-larger-6b811939-20261207 R1511: exact compact opposite-phase SMALL branch has full-E(3) material witness and genuine image change without a side dent; finite20% remains open. Four complete packages retained; source assembler executes no science. d1200 producer explicitly cold-reconstructed, not original bytes. Actual pullb7fda8586682ddd6087e638280b19da6ae06d048 at20:26:36,native48397579307;continue true closed common-g goal.

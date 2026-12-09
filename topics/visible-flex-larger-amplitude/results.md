@@ -127,3 +127,5 @@ R1508: [thick traveling-torsion movie and global intrinsic obstruction](results/
 R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R1509-complete-skew-physical-kernel-and-closed-circle-movie-trials.md). All drivers,whole returns and17-module dependency closure retained;ordinary recovery verifies full literal sources. Every original fails full metric;later first-radial derivative calibration is separate. R1507 input clarified as degree8 seed0,not degree12 seed5. Full common-g movie remains open.
 
 - [R1510: single temporal harmonic second-form rigidity](results/R1510-single-temporal-harmonic-second-form-rigidity.md) — complete proof under one ordinary positive-support frame; all original support sources/returns retained; unrestricted fixed-g movies remain open.
+
+- [R1511: genuine image change from counterrotating compact disks](results/R1511-counterrotating-compact-disks-genuine-image-change.md) — one exact frozen-g small branch with whole-body image noncongruence and thick geometry; no side decoration; finite twenty-percent amplitude still open. Original and cold-reconstructed producer identities are explicitly separated.
