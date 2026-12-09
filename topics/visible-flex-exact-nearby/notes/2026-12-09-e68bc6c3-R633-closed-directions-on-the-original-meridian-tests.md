@@ -317,3 +317,71 @@ For each ray, the original normal and transpose low corrections use the same sou
 All four scalar margins are negative. The sign of the full new Schur complement remains open. For the first positive ray the radial correction lowers the previous .000841778 scalar price to .000365820. Increasing both correction scales further raises the ordinary cost of the induced seven-moment source. The actual sums, ordinate intervals and all 25 choices per ray remain available for a subsequent coupled P6 correction.
 
 Run 48417077410, job 148708004400, artifact 16341122731 contains the full JSON `f3fb9949c30fe00bfd786b88cd0762253170152ff9373a8d1750112ca5906334`, southern matrix `f3ac2ea58cf0bdffdffa794281a79949c85cbad7012ecf2a6bb917a08b7ce69b`, and northern matrix `59b9fb7e10d10444b8be2ebe3ff75bc4734e9282c15d7af8d4e4e0a1fb000990`. The ZIP SHA256 is `350f23fc8805bf059082a994b1ce8a48df1ed71017004b46933a608b2f291aaa`. The original source jobs pulled `bb1c6915d5034b7ca4e049b653e1f185b1c1a859` at 21:38:21.740708934Z and 21:38:22.439529995Z. The calculator pulled `36682406bb2798073e8d8336260cf1c80da65c4e` at 22:09:40.168424121Z and `8e87f794a691ae50bd66b7db7ebb5bdf980022c1` at 22:10:43.511485670Z. It executed a fixed source snapshot and verified the original two README blobs after each pull.
+
+### Bare reference determinant on the physical clock
+
+On a strong determinant cell the angular coefficient contains
+\[
+ \widehat X_A-X_b
+ =\frac{(2M_b+\delta M)\delta M+K_A\delta W+
+       (K_A-K_b)W_b-X_b\delta C-F_b}{C_A}.
+\]
+Here \(F_b=X_b C_b-M_b^2-K_b W_b\) is the bare residual of the original
+R497 field. The complete weak action of \(w_A^2 W_A^{-3/2}F_A\), the
+change of \(2kJ\), the compressed material coefficients, their other three
+slot errors and the six physical observations retain their earlier prices.
+
+The 7232 original time nodes and 97 acceleration jets per node determine
+the two physical end integrations. The middle integration uses the original
+two moment corrections between 5.05 and 6. Sorting the three traversals by
+physical time gives all 11906 directed metric leaves. On each leaf the
+Q136 Laurent products include every time power and all angular harmonics
+through 194. The four retained time powers and 65 signed coefficients use
+the real Möbius angle. The output includes the full omitted polynomial,
+interval and binary conversion radii. Each material element takes the
+largest bound of its intersecting leaves, capped by the prior uniform
+\(1.886\,10^{-9}\). The full peak is below \(1.884805\,10^{-9}\).
+At original elements 1216, 3035, 3080 and 3159 the bounds are respectively
+\(1.594188\,10^{-11},1.524654\,10^{-12},4.492935\,10^{-13},2.133662\,10^{-13}\).
+
+The compact ordinary Riesz bound uses free endpoint values on all
+twenty elements \(3141,\ldots,3160\). A global P6 test restricts to
+this space. For the three ordinary slot vectors \(v_{\rm in},v_{\rm out}\)
+and the supported compact fee \(c\), the northern volume costs at most
+\(\sqrt{\|v_{\rm out}\|^2+(\|v_{\rm in}\|+c)^2}\). The northern
+correction at 3159 belongs to the inner term and the southern correction
+at 1216 belongs to the southern field. Both physical cut traces remain
+charged. The two high fields are the same closed \(C^2\) fields throughout.
+The zero-node corrections of the low forward and transpose responses
+are admissible in the meridian \(H^1\) form domain. Extending such a
+corrected response to a nonlinear strong ball requires its own strong
+recovery estimate.
+
+| Weight, ray | South, north scales | Signed \(K'\) endpoint | Ordinary upper bound | Pure derivative upper bound | Scalar margin lower bound |
+|---|---|---:|---:|---:|---:|
+| \(4.79154\,10^{-10},+\) | 3/4, 1/4 | lower .00019002715857 | .015369934 | .000274751636 | −.000172823089 |
+| \(4.79154\,10^{-10},-\) | 0, 0 | upper −.00128513451836 | .042070723 | .000652171495 | −.000891508660 |
+| \(2.43\,10^{-10},+\) | 3/4, 0 | lower .00019009657492 | .012417007 | .000329680048 | −.000185440217 |
+| \(2.43\,10^{-10},-\) | 0, 0 | upper −.00128513451836 | .043027449 | .000652171495 | −.000950055618 |
+
+The best scalar comparison on each of these four tested grids still
+leaves a negative certified margin. On the first weight and negative
+ray the northern angular slot outside the compact block is .03299671.
+Its largest entries are on elements 3167 through 3169 and the local
+bare-force bound there is already below \(1.874166\,10^{-11}\).
+
+Commit `9d63d5658261ad2c9f6ecdaf02625a718c66b489`, run 48428068943,
+retains the original southern prefix as artifact 16345329554 and carries
+its four signed leaves into the first of the eight completed packets.
+Job 148750611355, artifact 16346576313 records all 25 correction pairs
+for each weight and ray. ZIP SHA256
+`534dcd1971e452cccb20669c9fc20103866c2cb2d41714fbcc2e80716c04be64`;
+material-sector JSON
+`b30930b349ae640aa4021c0fd5aa5d0e5ed7b5985b0f027fcd030375c897c937`;
+corrected JSON
+`fedb3d2a3621c82b5098733583a42d765b159b766e722b48d2b76ffcf5cb0db0`.
+The prefix and all eight packets pulled `9d63d565` at 23:12 UTC. The
+join pulled `b66c344a1c866de3d9d86e7512cd6862b2d994f8` at
+23:18:16.357741541 UTC. The merged receipts preserve each exact time
+and both original README blobs. [Original determinant and corrected
+meridian measurements](https://github.com/Rogerhu12/math-research-public/actions/runs/48428068943)

@@ -148,7 +148,7 @@ def local_matrix(basis,vals,second,ar,da,g,rec,prior,F,qc):
     return dict(prices=price,weightError=er_a,schurPerturbation=ds,
                 coefficientErrors=err,rHighError=drh,rLowError=drl,rCenterNorm=r)
 
-def measure(root,cells,n):
+def measure(root,cells,n,joint=None):
     checked(root/'meta.json',META);checked(root/'jets.bin',JETS)
     clock=[json.loads(r) for r in checked(root/'all-clock.ndjson',CLOCK).splitlines()]
     eclock=np.array([r['r'] for r in clock])
@@ -194,9 +194,12 @@ def measure(root,cells,n):
                 base=on_cell(af,clock[j],l,r,physical=True)
                 ar=(-base[6]*base[9]).rng()
                 qc=legendre_cells(fields[i-first],nodes[i],nodes[i+1],l,r)[0]
-                box=local_matrix(bs,vals,curvature,ar,g['dA']*UP,g,rec,prior,orig['force'],qc)
+                box=(joint or local_matrix)(bs,vals,curvature,ar,g['dA']*UP,g,rec,prior,orig['force'],qc)
                 rows.append(dict(l=float(l),r=float(r),region=region,**box))
         if stored:raise ValueError('unpriced physical pieces')
+        if joint is not None:
+            print(json.dumps(dict(cell=i,combined=[max(row['joint'][j]['complete'] for row in rows) for j in range(2)],rows=rows),separators=(',',':'),allow_nan=False),flush=True)
+            continue
         price=np.max([x['prices'] for x in rows],axis=0)
         old=np.asarray(prior_read['form'][2])
         bound=np.minimum(old,price[:,[4,6,5]])

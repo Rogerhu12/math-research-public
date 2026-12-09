@@ -190,8 +190,10 @@ def all_rates(root,nodes):
     return (h,r,nodes),ans
 
 
-def run(root,mat,out):
+def run(root,mat,out,kernel_prior=None):
     with loc(root/'weights','installed-weights.npz',WEIGHTS) as f:nodes=f['nodes']
+    saved=None if kernel_prior is None else read_json(kernel_prior,'two-turn-complete-material-responses.json',
+        'f3fb9949c30fe00bfd786b88cd0762253170152ff9373a8d1750112ca5906334')
     complete=json.loads(only(root/'compact','compact-repriced-closed-meridian.json').read_text())
     tight=read_json(root/'compact','compact-signed-closed-stresses.json',CHECKPOINT)
     prev=read_json(root/'prev','physical-closed-scalar-posterior.json',PREVIOUS)
@@ -205,7 +207,19 @@ def run(root,mat,out):
         w=np.nextafter(ww.astype(float),0).astype(D)
         cr=complete['rows'][key];old=prior['rows'][key];t0=tight['rows'][key]
         size=v@v;params=cc[:,:2]@v
-        c,er=covariance(nodes,w,(H,parts),cc,rb,v,Z);data=[]
+        if saved is None:
+            c,er=covariance(nodes,w,(H,parts),cc,rb,v,Z)
+        else:
+            if any(t['nativeKernelCheck'].shape!=(2,2) or np.any(t['rows']!=0) or np.any(t['rowSlotError']!=0) for t in Z):
+                raise ValueError('the new modes must annihilate the complete nominal retained space')
+            # Only the fixed original normal and transpose P6 sources remain.
+            # Their directed joint enclosure is carried from the original same
+            # two rays. Both new nominal rows vanish identically by construction.
+            oldc=np.asarray(saved['rows'][key]['ordinaryCenter'],dtype=D)[:2,:2]
+            oldr=np.asarray(saved['rows'][key]['ordinaryRadius'],dtype=D)[:2,:2]
+            c=np.zeros((4,4),dtype=D);er=np.zeros_like(c);c[:2,:2]=oldc
+            er[:2,:2]=oldr+D('2e-15')*(abs(oldc)+abs(oldr))+TINY
+        data=[]
         for i,(l,r) in enumerate(((0,2032),(2032,4119))):
             target=cr['halves'][i]['prices']
             en=dict(X=np.array(target[0]['turnEnergy'],dtype=D),Y=np.array(target[1]['turnEnergy'],dtype=D),j=j)
@@ -266,4 +280,5 @@ def run(root,mat,out):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for n in ('root','mat','out'):p.add_argument(n,type=Path)
+    p.add_argument('--kernel-prior',type=Path)
     run(**vars(p.parse_args()))

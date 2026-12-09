@@ -86,9 +86,18 @@ def hermitian(a,b,w):
     return np.einsum('qmb,qmc,q->bc',a,b,w)
 
 
-def integrate(root,mesh,e,fft,native,gx):
+def integrate(root,mesh,e,fft,native,gx,native_test_kernel=False,fit=None):
     waves=[Series(root/'radial',j,mesh,e) for j in ('sn','ns')]
     x,w,anti=gx;a,b=map(Q,mesh[e:e+2]);h=ld(b-a)
+    if fit is not None and native_test_kernel:raise ValueError('choose one trial')
+    projected=None
+    if native_test_kernel:
+        from r633_orthogonal_native_radial_tests import BankProjection
+        projected=[BankProjection(v,x,w) for v in waves]
+        if projected[0].ranges!=projected[1].ranges:raise ValueError('mismatched common native cubics')
+        for v,p in zip(waves,projected):v.fee=max(v.fee,p.fee)
+    if fit is not None:
+        for n,v in enumerate(waves):v.fee=max(v.fee,fit.fee[n])
     parts=sorted({s for wave in waves for edge in wave.edges for s in edge})
     if parts[0]!=a or parts[-1]!=b or len(parts)>16385:raise ValueError('turn intervals')
     low=read(root,'south' if e==1216 else 'north',e,mesh)
@@ -108,14 +117,30 @@ def integrate(root,mesh,e,fft,native,gx):
     der_mode=np.zeros((355,2,2),dtype=D)
     hc_err=np.zeros((2,2),dtype=D);zz_err=hc_err.copy()
     sum_rows=np.zeros((7,355,2),dtype=D)
-    for l,r in zip(parts,parts[1:]):
+    last_bank=None
+    for sec,(l,r) in enumerate(zip(parts,parts[1:])):
         dx=ld(r-l);t=dx*w
         p,dp,T=packed_phi(a,b,l,r,x)
         vals=[v.sample(l,r,x) for v in waves]
         g,q,trial=[np.stack([k[i] for k in vals],axis=-1) for i in range(3)]
         j=vals[0][3]
         if vals[1][3]!=j:raise ValueError('nonidentical native row')
-        der=trial-np.stack([T@v.common for v in waves],axis=-1)
+        if projected is None:
+            subtraction=np.stack([T@v.common for v in waves],axis=-1)
+        else:
+            # Every exact native-bank endpoint is a zero of the primitive.
+            # Verify the preceding numerical endpoint before resetting it.
+            if last_bank is not None and j!=last_bank:
+                za,zb=projected[0].ranges[last_bank]
+                if zb!=l or np.any(np.sqrt(np.sum(MASS[:,None]*prefix**2,axis=0))>ld(zb-za)*5*wave_err+TINY):
+                    raise ValueError('native interval did not return to zero')
+                prefix.fill(0)
+            subtraction=np.stack([v.value(j,l,r,x) for v in projected],axis=-1)
+            last_bank=j
+        if fit is None:der=trial-subtraction
+        else:
+            if fit.edges[sec]!=(l,r):raise ValueError('partial fitted interval')
+            der=fit.derivatives(sec,T)
         val=prefix+dx*np.einsum('ab,bmc->amc',anti,der)
         prefix+=np.einsum('q,qmc->mc',t,der)
         coeff,amp=native.at(j,l,r)
@@ -191,10 +216,24 @@ def integrate(root,mesh,e,fft,native,gx):
         lim=(2/np.sqrt(h)*cost[0]+np.sqrt(h)*(1062*cost[1]+cost[2]))*UP+TINY
         if err>lim:raise ValueError(('retained signed high source',e,tag,err,lim))
         compare.append([float(err),float(lim)])
+    kernelCheck=None
+    if projected is not None:
+        # On every cubic interval in physical time and for any retained P6
+        # field w, B_b(w,zeta)=int zeta' (g_w-integral q_w). Here g_w,q_w
+        # have time degree <=9, thus the bracket has degree <=10 for each
+        # physical Fourier mode, including mode zero. Subinterval endpoint
+        # terms vanish since the exact primitive is zero at both ends.
+        # This vanishes for both orderings of the symmetric scalar form.
+        # Parameters and true-minus-cubic contributions are handled downstream.
+        rowCheck=np.max(np.sqrt(np.sum(newrows**2/MASS[None,:,None],axis=1)),axis=0)
+        tol=2*np.sqrt(budget[0]/h)+np.sqrt(h)*(1062*np.sqrt(budget[1])+np.sqrt(budget[2]))
+        if np.any(rowCheck>tol*UP+TINY):raise ValueError(('seven original kernel rows',rowCheck,tol))
+        kernelCheck=np.stack((rowCheck,tol))
+        newrows.fill(0);sum_rows.fill(0);budget.fill(0)
     lowB=np.einsum('smc,smj->cj',newrows,low)
     lowAr=D('3e-11')*np.einsum('smc,smj->cj',sum_rows,abs(low))+TINY
-    return dict(lowAgainstCorrection=lowB.astype(float),lowContractionRound=np.asarray(lowAr*UP,dtype=float),
-                verifiedOriginalRows=np.asarray(compare),cell=e,panels=len(parts)-1,rows=newrows.astype(float),rowSlotError=np.asarray(np.sqrt(budget)*UP+TINY,dtype=float),
+    return dict(nativeKernelCheck=np.asarray([] if kernelCheck is None else kernelCheck,dtype=float),lowAgainstCorrection=lowB.astype(float),lowContractionRound=np.asarray(lowAr*UP,dtype=float),
+                verifiedOriginalRows=np.asarray(compare),cell=e,panels=len(parts)-1,rows=newrows.astype(float),rowSlotError=(np.zeros_like(budget,dtype=float) if projected is not None else np.asarray(np.sqrt(budget)*UP+TINY,dtype=float)),
                 zeroCenter=np.asarray(center,dtype=float),zeroRadius=np.asarray(radius*UP+TINY,dtype=float),
                 byModeDerivative=der_mode.astype(float), derivativeRepresentationError=np.asarray(np.sqrt(h)*wave_err,dtype=float),
                 absoluteRows=np.asarray(sum_rows*UP+TINY,dtype=float),
@@ -204,7 +243,7 @@ def integrate(root,mesh,e,fft,native,gx):
                 endpointEnclosure=np.asarray((zero+h*wave_err)*UP+TINY,dtype=float),modelH1=np.asarray(ve+we,dtype=float))
 
 
-def run(root,lib,out):
+def run(root,lib,out,native_test_kernel=False,fit_retained=False):
     with np.load(only(root/'mesh','installed-weights.npz',WEIGHTS)) as f:mesh=f['nodes']
     model=CollarBank(root/'model',float(mesh[0]),float(mesh[-1]))
     if set(model.files.values())!=set(BANK_SHA) or len(model.files)!=24:raise ValueError('material reference')
@@ -212,7 +251,18 @@ def run(root,lib,out):
     gx=gauss24();native=Coefficients(model,fft,gx[0])
     out.mkdir(parents=True,exist_ok=True)
     for e in CELLS:
-        values=integrate(root,mesh,e,fft,native,gx)
+        fit=None
+        if fit_retained:
+            from r633_radial_seven_moment_trials import Local
+            fit=Local(root,mesh,e,fft,native,gx).build()
+            np.savez_compressed(out/f'cell-{e}-fitted-radial-test.npz',coefficients=fit.pol,common=fit.common.astype(float),
+                                edges=np.array([[str(a),str(b)] for a,b in fit.edges]))
+            print('FITTED_RADIAL_MERIDIAN',e,json.dumps(fit.records),flush=True)
+            bubbles,trace=fit.bubble_check()
+            np.savez_compressed(out/f'cell-{e}-five-bubble-candidate.npz',values=np.asarray(bubbles,dtype=float),
+                                traces=np.array(json.dumps(trace)))
+            print('LOCAL_FIVE_BUBBLE_CHECK',e,json.dumps(trace),flush=True)
+        values=integrate(root,mesh,e,fft,native,gx,native_test_kernel=native_test_kernel,fit=fit)
         filename=out/f'cell-{e}-radial-matrix.npz'
         np.savez_compressed(filename,**values)
         print('TURN_CORRECTION',e,values['panels'],digest(filename),
@@ -222,4 +272,6 @@ def run(root,lib,out):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for n in ('root','lib','out'):p.add_argument(n,type=Path)
+    p.add_argument('--native-test-kernel',action='store_true')
+    p.add_argument('--fit-retained',action='store_true')
     run(**vars(p.parse_args()))

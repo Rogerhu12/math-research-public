@@ -1,0 +1,192 @@
+name: Joint signed exterior angular form in the two material tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-joint-exterior-material-returns.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bands:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {part: 0, cells: '3031 3032 3033'}
+          - {part: 1, cells: '3034 3035 3036'}
+          - {part: 2, cells: '3037 3038 3039'}
+          - {part: 3, cells: '3076 3077 3078'}
+          - {part: 4, cells: '3079 3080 3081'}
+          - {part: 5, cells: '3082 3083 3084'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      STEM: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          sparse-checkout-cone-mode: false
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('MATERIAL_BANDS_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - name: Check the measured-source consumers and install NumPy
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/joint-snapshot"
+          cp -a "$STEM/." "$RUNNER_TEMP/joint-snapshot/"
+          python -m py_compile "$STEM/r633_joint_exterior_material_returns.py" "$STEM/r633_band_returns_of_the_material_response.py" "$STEM/r633_symmetric_material_band_return.py"
+          python -m pip install --only-binary=:all: numpy==2.2.6
+      - name: Restore only the original measured ingredients
+        run: |
+          set -euo pipefail
+          export DATA="$RUNNER_TEMP/r633-bands"
+          mkdir -p "$DATA"
+          python - <<'PY'
+          import hashlib,io,os,shutil,subprocess,zipfile
+          from pathlib import Path
+          root=Path(os.environ['DATA']);repo=os.environ['GITHUB_REPOSITORY']
+          def get(i,n):
+              dest=root/n
+              with dest.open('wb') as f:subprocess.run(['gh','api',f'repos/{repo}/actions/artifacts/{i}/zip'],stdout=f,check=True)
+              return dest
+          def extract(src,wanted):
+              with zipfile.ZipFile(src) as z:
+                  for key in z.namelist():
+                      n=Path(key).name
+                      if n in wanted:
+                          data=z.read(key)
+                          if hashlib.sha256(data).hexdigest()!=wanted[n]:raise ValueError(n)
+                          (root/n).write_bytes(data)
+                      elif n.endswith('.zip'):
+                          extract(io.BytesIO(z.read(key)),wanted)
+          package=get(16274223312,'retained-r624.zip')
+          if hashlib.sha256(package.read_bytes()).hexdigest()!='fcbc5e8f216686ef5726bab573c31e71e134ef3aed68591a1a2de18e9b5b0650':raise ValueError('R624 archive')
+          physical={'meta.json':'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b','jets.bin':'55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5'}
+          extract(package,dict(physical,**{'actual-r607-bivariate-jets.npz':'d15767269365d312b06b2f8c374a9e2910b4649476f700a91b12fa644a9b8a59','r607-wave-clock.json':'c6eb28248e8b582c2bbd546b21d5eede6c5f9ac228fc6a8135ea1b2e409ca599'}))
+          if not all((root/n).is_file() for n in physical):extract(get(16202371315,'original-physics.zip'),physical)
+          for i,n in [(16225684784,'geo.zip'),(16334807046,'bands.zip'),(16301137593,'two-tests17.zip'),(16340108456,'old-band.zip')]:get(i,n)
+          with zipfile.ZipFile(get(16242140711,'true-clock.zip')) as z:
+              data=z.read('all-clock.ndjson')
+              if hashlib.sha256(data).hexdigest()!='279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a':raise ValueError('original physical clock')
+              (root/'all-clock.ndjson').write_bytes(data)
+          PY
+      - name: Enclose the signed combined form on three original material elements
+        env:
+          PART: ${{ matrix.part }}
+          CELLS: ${{ matrix.cells }}
+        run: |
+          set -euo pipefail
+          mkdir result
+          cp rules.json "result/part-$PART-rules.json"
+          read -ra elements <<< "$CELLS"
+          python -u "$RUNNER_TEMP/joint-snapshot/r633_joint_exterior_material_returns.py" "$RUNNER_TEMP/r633-bands" "${elements[@]}" > "result/part-$PART.jsonl"
+          python - <<'PY'
+          import json,pathlib
+          p,=pathlib.Path('result').glob('*.jsonl')
+          for line in p.open():
+              x=json.loads(line)
+              print('JOINT_EXTERIOR_MATERIAL',x['cell'],x['combined'])
+          PY
+          sha256sum result/*.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-exterior-material-${{ matrix.part }}-${{ github.run_id }}
+          path: result
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: bands
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          sparse-checkout-cone-mode: false
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('JOINT_MATERIAL_JOIN_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: joint-exterior-material-*-*
+          path: input
+      - name: Join the eighteen genuine combined tests and keep every source receipt
+        run: |
+          set -euo pipefail
+          mkdir result
+          cp rules.json result/join-rules.json
+          cp input/*/*-rules.json result/
+          cat result/*-rules.json
+          python - <<'PY'
+          import hashlib,json,pathlib
+          rows={};upper=[0.,0.]
+          for part in range(6):
+              p,=pathlib.Path('input').rglob('part-%d.jsonl'%part)
+              b=p.read_bytes();print('JOINT_MATERIAL_MEMBER',part,hashlib.sha256(b).hexdigest())
+              for line in b.splitlines(keepends=True):
+                  entry=json.loads(line);i=entry['cell']
+                  if i in rows or not line.endswith(b'\n') or not entry['rows']:raise ValueError('duplicated or incomplete material interval')
+                  rows[i]=line
+                  print('JOINT_EXTERIOR_MATERIAL',i,entry['combined'])
+                  for j,c in enumerate(entry['combined']):upper[j]=max(upper[j],c)
+          expected=list(range(3031,3040))+list(range(3076,3085))
+          if sorted(rows)!=expected:raise ValueError('incomplete two patches')
+          path=pathlib.Path('result/joint-exterior-material-returns.jsonl')
+          path.write_bytes(b''.join(rows[i] for i in expected))
+          print('JOINT_FULL_MATERIAL_RETURN_UPPER',upper,hashlib.sha256(path.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-joint-exterior-material-returns-${{ github.run_id }}
+          path: result
+          retention-days: 7
