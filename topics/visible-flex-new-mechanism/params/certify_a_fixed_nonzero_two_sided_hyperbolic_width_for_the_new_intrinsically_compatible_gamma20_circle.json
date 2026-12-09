@@ -1,0 +1,15 @@
+{
+  "corrected_circle_run": 48365132421,
+  "full_circle_boxes": 8192,
+  "bits": 160,
+  "raw_angular_world_derivatives": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "curvature_squared_first": 0.02329195871,
+  "true_first_focal_radius": 1.01,
+  "source": "e402f40cc95c88705c142397d6c934483e923d17"
+}

@@ -1,0 +1,15 @@
+{
+  "actual_world_parent": 48355993188,
+  "actual_world_artifact": 16309578696,
+  "exact_arclength_circle": 48365132421,
+  "exact_rim_artifact": 16315275554,
+  "K0": "-2329195871/100000000000",
+  "kg": "-301283393/10000000000",
+  "signed_meridian_gate_radius": 0.06,
+  "radial_target_and_material_transition": [
+    0.02,
+    0.06
+  ],
+  "reference_world_terms": "all original cap and negative shoulder terms, actual 75th physical coefficients, same two-sided correction and closed material angle",
+  "source": "e402f40cc95c88705c142397d6c934483e923d17"
+}

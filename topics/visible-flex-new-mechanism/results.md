@@ -348,3 +348,5 @@
 - [R940：首胞实体坡度实际改善仍未配线，新完整闭合类给有限安装更多径宽](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md) — 48358216064两整步后残差−.092652/.000494；R1.52/H2.553/rho.4严类D<3.971，续512真平滑物理层。
 
 - [首曲层的解析系数](results/R940-the-prescribed-monotone-flat-target-determines-the-whole-analytic-multiplier-of-its-first-physical-graph.md)与[有限解析物理环的延拓](results/R940-a-regular-rotational-cauchy-circle-propagates-through-finitely-many-sectorially-analytic-physical-cap-annuli.md)缩小精确候选。对指定单调平尾和有限多项式×高度的87列，精确配对迫整个新列块只留平凡竖符号；过非特征缝的全帽结论另需一侧统一切向解析。允许无穷胞积聚和非零跨胞迹的真实新尾仍开放。
+
+- [实际Γ20边圈的精确共轨道兼容二喷和两侧周期Gauss–Codazzi带](./results/R940-an-exact-periodic-Gamma20-circle-jet-has-a-two-sided-noncharacteristic-Gauss-Codazzi-continuation.md)，整圈真实法曲率同号且绝对值严格高于.0763244692。
