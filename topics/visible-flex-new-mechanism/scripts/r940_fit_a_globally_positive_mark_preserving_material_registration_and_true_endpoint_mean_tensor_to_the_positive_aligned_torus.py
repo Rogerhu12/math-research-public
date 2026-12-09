@@ -22,7 +22,7 @@ SH=(13,17);DEN=2**35
 class Physical(World):
     def __init__(self,path):
         super().__init__(path);a=np.load(path/'positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz')
-        self.c=a['control'];self.oldstats=a['sampled_changed'];self.sections={};self.scales={0.:1.};self.area_grid=material((67,73),.368)
+        self.c=np.zeros_like(a['control']);self.oldstats=a['sampled_parent'];self.sections={};self.scales={0.:1.};self.area_grid=material((67,73),.368)
     def raw(self,t,z):
         j=min(max(0,int(np.searchsorted(self.time,t,side='right')-1)),len(self.time)-2)
         v=(t-self.time[j])/(self.time[j+1]-self.time[j]);k=min(3,int(v*4));u=4*v-k
