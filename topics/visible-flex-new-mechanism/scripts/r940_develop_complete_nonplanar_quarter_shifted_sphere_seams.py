@@ -83,7 +83,7 @@ def physical(a,R,table):
         nr,ny=2*r*g/(1-q),(1-3*q)/(1-q)
         f,y=2*r*(1-q)/B,x[1]+2*(g**3-z**3)/(3*B)
         supp=min(supp,nr*f+.08*ny*y-rwork*(nr**2+.08*ny**2))
-    return np.r_[x,np.array([D,kmax,rwork*kmax,supp])]
+    return np.concatenate((x,np.array([D,kmax,rwork*kmax,supp])))
 
 
 def terminal(cap,qu,order):

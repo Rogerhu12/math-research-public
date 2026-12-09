@@ -95,8 +95,8 @@ def main():
                          z['determinant']/den,4*np.maximum(0.,D*parts/10-.995)]
         x0=q0[ids]
         # Retain the one sign switch for large-frequency comparison.
-        lo=np.maximum(x0-bound,np.where(ids<14,-2.,.0005))
-        hi=np.minimum(x0+bound,np.where(ids<14,-.0005,2.))
+        lo=np.maximum(x0-bound,np.where(x0<0,-2.,.0001))
+        hi=np.minimum(x0+bound,np.where(x0<0,-.0001,2.))
         x0=np.clip(x0,lo+1e-12,hi-1e-12)
         opt=least_squares(residual,x0,bounds=(lo,hi),tr_solver='lsmr',x_scale='jac',
                           max_nfev=cfg['iterations'],ftol=1e-12,gtol=1e-10,xtol=1e-12)
