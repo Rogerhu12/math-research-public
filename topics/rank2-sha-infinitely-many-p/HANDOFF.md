@@ -15,3 +15,5 @@
 在 p 全裂于固定 K(E[2]) 的正密度集合上，付清两普通位的残余不变量、DFG 两个整离散伴随群以及相反位局部 π-completion 为零。同一固定 R 的 degree p^n 域 Y_π,n 于是有真实严格像长度至少 b_p n-min(e_π(R),n)，与本条正整临界值恰在同一域。[完整证明](results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md)。
 
 实际同步：2026-12-09 16:47:55 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **569df6689dd4b55d92ce8bfe3ac94829fe255119**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 16:48:00 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d94722b02c7f41f15c36f4595c84de45c002d89c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
