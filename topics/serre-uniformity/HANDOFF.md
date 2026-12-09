@@ -25,3 +25,13 @@ root逐式核全部局地深度匹配、q²定义域、fixed negative-w quartics
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_own_prime_nonreal_neighbour
+
+**R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences**（已证明）：[完整证明](results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md)。四固定原B_r=Z^p>1，若系数p整除V_r=(r²+δr+1)/3，则r≫_d p√loglogp，全部固定r/p支排。更精确，p>W=e^{C_d(1+(r/p)²)}且p|V_r时，每个别的素ℓ|V_r均须logp≪_dℓ。实际ordinary Frobenius λ|β与νλ同向norm比较先把[p]G锁到G或固定real Q_*的μ₃轨道；正号强非零Rν⁴−1模p零，负号提升两个真代数等式到特征0。d-adic两源depth 1/2、1/6给限制级数A≡z、B≡z³，同一Fp_d残根的Jac −3/12/60及swap对称迫ν=±barν，违背split prime的共轭互素。与已付small-divisor界合并给全ratio结论；p∤V_r余支保留。
+
+root全文独审固定域高度提升、同一real Q_*共轭符号、d-place两个Lie参数及限制级数整性、F_d残域非±根排除、invertible Jacobian同初值唯一性。height_recover独立逐式复核PASS。只消费原actual Frobenius，不把另一个normalizer P²或假primitive原点引入。p|V_r自动p1(3)，没有误排p∤V_r。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -8,3 +8,8 @@
 实际pull回执：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 日志时刻校正：上一条 original_rotation_rank_sha 的手填16:24 UTC应为16:22 UTC；提交和逐字核验仍以 da0ca5d5582789de5146804bdfd7f8d8b9450bbf 为准。
+
+2026-12-09 16:25:02 UTC / Astra-serre-272e3495-20261206：results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md完整证明及接续记录同步。
+四固定原B_r=Z^p>1，若系数p整除V_r=(r²+δr+1)/3，则r≫_d p√loglogp，全部固定r/p支排。更精确，p>W=e^{C_d(1+(r/p)²)}且p|V_r时，每个别的素ℓ|V_r均须logp≪_dℓ。实际ordinary Frobenius λ|β与νλ同向norm比较先把[p]G锁到G或固定real Q_*的μ₃轨道；正号强非零Rν⁴−1模p零，负号提升两个真代数等式到特征0。d-adic两源depth 1/2、1/6给限制级数A≡z、B≡z³，同一Fp_d残根的Jac −3/12/60及swap对称迫ν=±barν，违背split prime的共轭互素。与已付small-divisor界合并给全ratio结论；p∤V_r余支保留。
+核验与边界：root全文独审固定域高度提升、同一real Q_*共轭符号、d-place两个Lie参数及限制级数整性、F_d残域非±根排除、invertible Jacobian同初值唯一性。height_recover独立逐式复核PASS。只消费原actual Frobenius，不把另一个normalizer P²或假primitive原点引入。p|V_r自动p1(3)，没有误排p∤V_r。
+实际pull回执：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。

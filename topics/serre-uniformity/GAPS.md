@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_eisenstein_ray_neighbour-3bbeaf068782.md](notes/2026-12-08-GAPS-before-mordell_eisenstein_ray_neighbour-3bbeaf068782.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_own_prime_nonreal_neighbour-5c04bac8d328.md](notes/2026-12-08-GAPS-before-mordell_own_prime_nonreal_neighbour-5c04bac8d328.md)；未付量词均保留。
 
-[线性邻元ray限制](results/R2119-eisenstein-ray-classes-of-the-large-primes-in-the-linear-mordell-neighbour.md)：每个rough split ℓ的两个生成元分别锁到唯一μ，给(t)或(t/√−3)模；p1(3)且p|n迫r≫p√logp。未排双惰一般余支。
+[三次邻元的系数素](results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md)：p|V_r迫r≫p√loglogp，排全部固定ratio此支；p∤V_r仍开。
 
 ## 2. 仍须证明的原命题
 
@@ -26,7 +26,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 四固定序列的同指标现已由[系数与指标不相同定理](results/R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md)全部闭合：充分大p时B_p不是非平凡p次幂，且任意指标m的P⁺(m)=p亦排。任固定r≤Dp还有gcd((r±1)/6,ord_pG)≤C_d,D及准确三阶号剩余式；原先同指标的素ℓ/2ℓ、惰ℓ和c∉{0,1}不再是开放任务。仍须处理r≠p符合这些限制的完幂，特别r/p任大；此闭合不替代变化(k,[J]₃)的全量词。 [参考域的指标素与相邻接触](results/R2119-the-index-prime-in-the-reference-field-and-all-split-neighbouring-contacts.md)现另给r≡5(6)且r在k分裂时r≫p√logr，结合旧Eisenstein-split界，全部充分大固定比例指标只剩同时惰于k与Q√−3。相邻B_{r−ε}的全部k-split真q亦须服从逐位厚度预算，只有精确scalar-square/标量例外可逃；双惰及这些例外没有被排尽。 [非实邻元范数](results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md)现排全部固定比例下V_r=(r²−r+1)/3为素数幂的指标；一般V_r仍须同时有有界非平凡小因子与≥c logp的另一素因子，包含两种因子的双惰余支继续开放。 其§4定向rad无小范数例外，§5有效升级整小理想γ=α_s（仅固定有效小表例外）、V_s|r−s。新增[双邻元小因子](results/R2119-two-excluded-cubic-neighbour-primes-and-a-required-prime-factor-of-the-linear-neighbour.md)以八个固定辅助q排所有7,19|V_r，故线性n的完整小因子部分也必非平凡；n为任意素数幂的整个固定ratio支已排，含原先7/19两条残类。一般增长ratio给min(loglogp,logP⁻n)≪1+(r/p)²。真正余支须n、V_r互素且各有有界小素和增长大素，不能再把n素数或素数幂列作固定比例开放任务。
 
-[线性邻元的ray限制](results/R2119-eisenstein-ray-classes-of-the-large-primes-in-the-linear-mordell-neighbour.md)另排固定ratio中p1(3)、p|n；所有rough split因子须ℓ≥(t/√−3−1)²。t>√3(√n+1)时rough部分只余单个inert素，但一般t大小及其余双惰支仍须消费。
+[线性邻元的ray限制](results/R2119-eisenstein-ray-classes-of-the-large-primes-in-the-linear-mordell-neighbour.md)另排固定ratio中p1(3)、p|n；[三次邻元的系数素](results/R2119-a-coefficient-prime-dividing-the-nonreal-neighbour-in-the-four-marked-mordell-sequences.md)还排固定ratio的p|V_r，量化为r≫p√loglogp。所有rough split因子须ℓ≥(t/√−3−1)²。t>√3(√n+1)时rough部分只余单个inert素，但一般t大小及其余双惰支仍须消费。
 
 **G3：原half与全部真实大支撑。** 共M双平方任一有理half的原J=−432(u/v−v/u)²，现可把同一曲线全部不同Cartan域的实际p^g层合为m，真u=a^(2m)、v=(XY)^(2m)且q²=1(modm)。[完整混合层证明](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)给sf(a)≥C m^(8+c)、sf(X),sf(Y)≥C m^(4+c)、sf(ab)≫m^(16+c′)；a的常数有效，两ordered factor的nonsquare分支亦有效，square分支保留旧DG有限性的无效常数。原单p、3|N时还得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)。a=1、a平方与shared-unit的退化支已排。仍须控制任大N与这三个同时增长的sf支撑、3∤N以及根本未被迫有half的原输入。必要下界不能推出不存在，也不能把端点幂误作未达到的Galois层；G3仍未闭合。
 
