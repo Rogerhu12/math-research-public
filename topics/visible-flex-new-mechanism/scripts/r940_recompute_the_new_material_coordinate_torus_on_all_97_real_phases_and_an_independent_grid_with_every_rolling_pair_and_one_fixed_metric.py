@@ -43,14 +43,16 @@ def norms(H,der):
     return np.log(e)
 
 
-def payload(artifact,summary):
+def payload(artifact,summary,centered):
     keys=artifact.files
     use="accepted_world_six" in keys
     if use!=bool(summary["accepted"]):
         raise ValueError("the scientific decision and exact saved parent disagree")
+    if not np.array_equal(artifact["material"],centered["material"]) or len(centered["phase"])!=49:
+        raise ValueError("inconsistent authentic centered physical field")
     if not use:
-        raise ValueError("an independent physical successor requires an accepted tensor state")
-    return artifact["physical_material_coefficients"],artifact["shared_metric_coefficients"]
+        return np.zeros((13,135,3)),np.zeros((54,3)),centered["registered_six"],False
+    return artifact["physical_material_coefficients"],artifact["shared_metric_coefficients"],artifact["accepted_world_six"],True
 
 
 def main():
@@ -60,13 +62,13 @@ def main():
     ix=np.arange(part,97,parts)
     f=np.load(next(Path(".").rglob("true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz")))
     receipt=json.loads(next(Path(".").rglob("full-matrix-normal-equation-material-coordinate-torus-step.json")).read_text())
-    co,shared=payload(f,receipt)
+    centered=np.load(next(Path(".").rglob("genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz")))
+    co,shared,prior,accepted_update=payload(f,receipt,centered)
     if co.shape!=(13,135,3) or shared.shape!=(54,3):raise ValueError("saved geometry or common metric was reparametrized")
     model=surface.Model()
     domains=surface.global_controls(model)
     targets=surface.complete_target_jet(model,f["material"])
     targets=surface.metric_correction(targets,f["material"],shared.reshape(9,6,3),True)
-    prior=f["accepted_world_six"]
     final_log=np.max(abs(norms(targets[None,:,0],prior[:,:,1:3])),axis=-1)
     # Include the worst old tensor and focal stations as well as every published
     # nonzero witness. Independent rectangular material stations occupy the tail.
@@ -121,7 +123,7 @@ def main():
              indices=actual_t,registered_six=world,point_summaries=json.dumps(report),parent_metric_K=K)
         Path(target_prefix+".tmp.npz").replace(target_prefix+".npz")
         print("HELD FULL-TIME TORUS",j,computed["log"],computed["focal_radius"],computed["rolling_positive_radius"],flush=True)
-    out=dict(part=part,parts=parts,certified_source_controls=domains,indices=actual_t,independent_materials=len(grid),
+    out=dict(part=part,parts=parts,accepted_reduced_update=accepted_update,certified_source_controls=domains,indices=actual_t,independent_materials=len(grid),
         retained_old_labels=len(ids),fitted_tensor_global_control_gershgorin=float(positive.min()),
         actual_target_curvature=[float(K.min()),float(K.max())],true_target_area_finite=float(area[len(ids):].mean()),
         max_log=max(a["log"] for a in report),max_relative=max(a["relative_gram"] for a in report),
