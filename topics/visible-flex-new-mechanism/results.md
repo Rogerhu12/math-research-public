@@ -267,3 +267,5 @@
 - [实际103物的全圈共同张量最小误](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md). 152圈的全三分量独立中心只将.417367降至.415151，准许任径靶后仍须改变物形或配准。
 
 - [新有限尺度族共享的完整初始真环面满足题目厚度且嵌入](results/R940-the_complete_initial_world_of_the_jointly_scaled_harmonic_torus_is_embedded_and_meets_the_required_reach.md)
+
+- [103物的无内图调和方向与任时内重标边界能量门](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。两网实际形导得到同向真形变，双盖宏与全管仍须在新物兼得。
