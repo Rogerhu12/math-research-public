@@ -512,3 +512,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:24 UTC · Astra-new-mechanism-4fe8b2c7-20261202：真59/92靶新四通量48257182596发现腰Q/Y、极Y采样违反1.80354/5.79496/2.76753；样本TV仅诊断，准备完整有向上界后再排除。未重跑旧物/PDE；下一步更正靶选择再续真实物场。
 
 2026-12-09 08:20 UTC，Astra-new-mechanism 全局：新增 enclose-the-entire-rotating-realization-of-the-elliptic-cap-target 宿主，以原固定g直接算整回转参照的极高、全部谱/半径与偏层支持，不重解非圆物。
+
+2026-12-09 08:20 UTC / cap_metric_completion：[有理正对 48258064099 与全时/双端核 48259398514](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。209个真实截面间，未加弯度物在1248时全网过有限几何，另一物有133个真物形改动后越界。按同材双端任g误差 $>.41252271$，有理固定标剪切48259408141及连续空间/时间足点9cadbf79继续。
