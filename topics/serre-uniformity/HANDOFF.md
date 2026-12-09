@@ -15,3 +15,13 @@ root逐式核局部Tate规范线、q=±1全P自由秩/交零、Raynaud e=12<p−
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_eisenstein_ray_neighbour
+
+**R2119-eisenstein-ray-classes-of-the-large-primes-in-the-linear-mordell-neighbour**（已证明）：[完整证明](results/R2119-eisenstein-ray-classes-of-the-large-primes-in-the-linear-mordell-neighbour.md)。四固定原B_r=Z^p，X=1+(r/p)²、W=e^{C_dX}：每个ℓ>W|n=|δr−1|/6均有ℓG=(ℓ/3)G modp，不需logp>W⁴。若ℓ在Q√−3分裂，两素生成元λ各满足λG=μG，其中μ唯一由λ mod2√−3确定；λ/μ−1落(t)，唯一3因素例外落(t/√−3)，t=ord_pG，故该ℓ真在相应ray class field全分裂且ℓ≥(t/√3−1)²。用w相对norm与三非kernel三挠纤维V的norm乘积、两倍点和G+T₂锁定unit，负w分支由固定四次域在d未歧排。特别p≡1(3)且p|n迫r≫p√logp，排固定ratio r=6ap±1中的合格原支。若t>√3(√n+1)，剩余rough部分只能是单个inert prime≡−1 modt；其存在尚未排。
+
+root逐式核全部局地深度匹配、q²定义域、fixed negative-w quartics在d未歧、D(i)和±i排除、G与G+T₂唯一μ、(t/π)的3因子及own p-Frobenius动作。固定ratio最后n0>1使用刚推双邻元定理，引用已改到实际证明。没有把单个remaining inert factor或整个双惰支误排。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
