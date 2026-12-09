@@ -154,3 +154,35 @@ hashes, field schema and zero-based index mapping. Restore the old schema
 from that fixed original or its exact sibling projection before using an
 older consumer. No mathematical producer or completed calculation was
 repeated.
+
+## Two more exact duplicate arrays before the 00:18 API backoff
+
+Both complete originals are fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425, and were unchanged on main
+immediately before their replacements. Each complete reverse
+reconstruction was checked byte-for-byte before pushing. No unique
+input, failed value, scientific result or other source byte was removed.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Net bytes released |
+|---|---|---|---:|
+| low193_endpoint_diagnostic_ci/run-44719196304-1/execution.json | 26d62aa43e974fa3667b4c2af3f14b5610e6bfcb / 53398 / 198c475ccae6f39cbf6d5cc46450bf872f61c0efc0881015ec6d50c52f7916dc | 410700075506ebe7fd4600c789ec990940968a5d / 44791aa0d4c7923e594f18468a0ae971c907623c / 30451 | 22947 |
+| finite_trial_height_ci/run-46123190757-1/execution.json | eedde8f5655544bc62a5fc5c514858e8fae4214e / 43464 / c079f8091a3811d42a5be7971c0390390ed0af57b3afc3767e9b009d7fabcac3 | a311f0ca64e26d14586c0c8d5575618f3841b289 / 344f3fd69750f8eb4e44896039b78e6ee58b87a6 / 12080 | 31384 |
+
+The first uses its own unchanged scientific sibling, blob
+0083fd9844cc0846de418ba76260de830c24acde, with all 64 original receipt
+entries and the exact ordered 25-entry AST projection. There are no
+distinct literal receipt entries to drop. The second has no AST array.
+Its entire 114-entry current_input_receipts array is byte-exactly equal
+to files in its originally declared manifest,
+notes/2026-11-28-finite-trial-height-complete-inputs.json, blob
+2e42ce3998c2eda9ef550ad990e84a1d0f67a22b, SHA256
+60f1e7ca8d83f986d7020e786a0f1ed7dd1958634039c5bdb7c5952a28ea1483.
+Global independently read that manifest at the fixed commit and on
+current main and checked equality with the execution's manifest_sha256.
+Only the single duplicate receipt value was replaced in the second
+file. The replacements retain the full original pin/path/byte count,
+SHA256, exact referenced schema and restoration details.
+
+The total release is 54331 bytes. Restore the original array schema from
+the recorded ordinary commit or exact reference before running an older
+consumer. No mathematical calculation was rerun.
