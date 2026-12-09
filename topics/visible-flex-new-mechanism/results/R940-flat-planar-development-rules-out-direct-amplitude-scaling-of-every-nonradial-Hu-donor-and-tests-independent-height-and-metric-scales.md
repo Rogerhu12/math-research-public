@@ -50,3 +50,22 @@ $$
 off the center and by its smooth Cartesian limit at the center. A flat positive metric on the simply connected disk has a single-valued oriented development, normalized on the outer flat collar. Its local diffeomorphism with the identity boundary is a global disk diffeomorphism by degree. The lifted graph is therefore embedded as a disk. For half-turn symmetric data, uniqueness of the normalized development implies the same half-turn equivariance and a centered inner port.
 
 This exceptional family has $b<1/(1-k)$ and supplies a direct nonlinear construction test on an actual donor. No pointwise Hessian proportionality has been established for the published Hu profile. Even if it holds, a usable closed installation still requires the material amplitude, unmarked motion and tube of the same complete movie. Changing the shape of $u$ or $z$ lies outside the scaling test.
+
+## The complete flat inner port excludes the exceptional proportionality
+
+For the centered Hu donor assume also that $Du=Dz=0$ on the inner flat disk and that $w^2$ becomes positive arbitrarily close to its outer radius $r_->0$. These are the port and active-interval conditions here. Only $(a,b)=(1,1)$ gives a flat positive horizontal development for the same nonradial $z$.
+
+Indeed the mean value theorem gives radii $r_j\downarrow r_-$ with $w(r_j)w'(r_j)>0$. This permits infinitely many type changes near the port. On such a circle $U=D^2u$ is definite with the sign of $w$: its two eigenvalues are $w'$ and $w/r$. Under the exceptional proportionality, $Z=D^2z$ would also be definite all around that circle with one sign. But
+$$
+\int_0^{2\pi} Z(e_\theta,e_\theta)\,d\theta
+=\int_0^{2\pi}\left(\frac{z_r}{r}+\frac{z_{\theta\theta}}{r^2}\right)d\theta
+=\frac1r\int_0^{2\pi} z_r\,d\theta .
+$$
+Consequently some point has $z_r$ of the sign of $Z$. At that point $w z_r\operatorname{tr}(U^{-1}Z)\ge0$, including when $U$ is negative definite. Dividing the original flatness equation by $\det U$ and inserting $\det Z=k\det U$ gives
+$$
+0<1-k=|Dz|^2+k w^2-w z_r\operatorname{tr}(U^{-1}Z)
+\le |Dz|^2+k w^2.
+$$
+The right side tends uniformly to zero at the inner flat boundary. The contradiction uses only a sequence of complete definite circles. It therefore covers the accumulating type changes in the published profile. [Hu, abstract and Proposition 2.3](https://hexagonmath.org/pdf/2611.00534v1).
+
+Re-solving the nonlinear equation with a new angular height or a changed radial profile shape remains available.
