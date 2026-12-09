@@ -1,5 +1,6 @@
 """Select an authenticated torus checkpoint after the original 49-phase job concludes."""
 import json
+from datetime import datetime
 import os
 import time
 from urllib.error import HTTPError, URLError
@@ -30,7 +31,9 @@ def select_checkpoint():
             if len(files)!=1:
                 raise ValueError("the returned root coefficient archive is missing")
         else:
-            if files or note["root_conclusion"] not in ("failure","timed_out") or note["selected_third_artifact_id"]!=THIRD_ARTIFACT:
+            if note["root_conclusion"]=="cancelled" and not note.get("verified_230_minute_receipt"):
+                raise ValueError("an unexplained cancellation cannot select a scientific state")
+            if files or note["root_conclusion"] not in ("failure","timed_out","cancelled") or note["selected_third_artifact_id"]!=THIRD_ARTIFACT:
                 raise ValueError("unexpected retained input")
             if note["named_root_artifact_ids"]:
                 raise ValueError("a root artifact was available and must be inspected")
@@ -79,7 +82,17 @@ def main():
     if int(run["id"])!=ROOT_RUN or run["head_sha"]!=ORIGINAL_HEAD or int(run["run_attempt"])!=1:
         raise ValueError("unexpected root job identity")
     conclusion=run["conclusion"]
-    if conclusion not in ("success","failure","timed_out"):
+    verified_budget=False
+    if conclusion=="cancelled":
+        record=json.loads(Path("params/use-the-last-returned-torus-after-the-expired-49-phase-compute-budget.json").read_text())
+        stamp=lambda key:datetime.fromisoformat(run[key].replace("Z","+00:00"))
+        seconds=(stamp("updated_at")-stamp("run_started_at")).total_seconds()
+        if (record["run"]!=ROOT_RUN or record["job"]!=147882680499 or record["third_artifact"]!=THIRD_ARTIFACT
+                or record["head"]!=ORIGINAL_HEAD or record["reported_conclusion"]!="cancelled"
+                or record["artifacts"]!=[] or seconds<230*60):
+            raise ValueError("the prescribed completed cancellation and retained root must match")
+        verified_budget=True
+    if conclusion not in ("success","failure","timed_out","cancelled"):
         raise ValueError("only a completed numerical attempt can transfer a field")
     ids=[]
     if conclusion!="success":
@@ -94,7 +107,7 @@ def main():
             raise ValueError("ambiguous named physical return")
     use=conclusion=="success" or bool(ids)
     note=dict(attempted_root_run=ROOT_RUN,attempted_head=ORIGINAL_HEAD,root_conclusion=conclusion,
-              use_returned_result=use,named_root_artifact_ids=ids,
+              use_returned_result=use,named_root_artifact_ids=ids,verified_230_minute_receipt=verified_budget,
               selected_third_artifact_id=None if use else THIRD_ARTIFACT,
               retained_physical_run=None if use else THIRD_RUN)
     Path(SELECTION).write_text(json.dumps(note,indent=2))

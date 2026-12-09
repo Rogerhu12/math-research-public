@@ -12,7 +12,7 @@ permissions:
   actions: read
 jobs:
   verify_and_evaluate:
-    if: github.event_name == 'push' || (github.event.workflow_run.workflow_id == 446207225 && github.event.workflow_run.event == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_number == 1 && github.event.workflow_run.run_attempt == 1)
+    if: github.event_name == 'push' || (github.event.workflow_run.workflow_id == 446207225 && github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_number == 2 && github.event.workflow_run.run_attempt == 1)
     runs-on: ubuntu-24.04
     timeout-minutes: 190
     env:
