@@ -224,3 +224,24 @@ Seven completed actual public pull/rebase attempts preceded non-fast-forward pus
 The eighth pull exceeded its 150-second process limit; it is not counted as a completed pull. Shared storage was full. After checking no process used this session's public repository, root removed only its stale zero-byte index.lock and the reproducible 153335069-byte index of this session's private sparse checkout. No research file or another session's file was removed. Private index reconstruction remains required.
 
 The recovery script saved HEAD, main and ORIG_HEAD to unique refs/heads/checkpoints/053b0974-r259-* refs, aborted the interrupted own rebase, and changed the public checkout to cone sparse-index. Its collected completion was exit 0, sparse_index=true, empty porcelain status, HEAD a1a1e3fcbde6cf166f1a42d38720d5221c25ea1f. Execution subsequently became offline. Those local commits are not described as published main commits. The complete reviewed R259 text is published through the API under root rules 8/17; native recovery must align that same content with main before further normal pushing. No force update is permitted.
+
+### Native public alignment after R259 API publication
+
+~~~json
+{
+  "repo": "math-research-public",
+  "actual_pull": true,
+  "read_main": "def2bfe978fde887f6a68f090fcb3f4af71e0159",
+  "observed_utc": "2026-12-09 22:01:48 UTC",
+  "rules": {
+    "README.md": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"
+  },
+  "rules_unchanged": true,
+  "status": "",
+  "sparse_index": "true",
+  "r259_math_commit": "889ab637219fa07c2c50df06455260c61fd37f2b"
+}
+~~~
+
+The private sparse-index reapply exceeded its 150-second bound before any pull; no successful native private pull is claimed. The independent Source82 Actions pull succeeded at 22:03:21 UTC.

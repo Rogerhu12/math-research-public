@@ -18,7 +18,7 @@ R259 的双 big donor graph 为 ±J_B；graph、strict intersection、relaxed qu
 
 R255 的一个 bounded-height Robert 单位给共同范数理想 I_p，两个原 first-MW 读取可同零；单位高度不控制范数方程解或理想代表高度。R256 的真实 capitulation/Jordan 约束和两 whole-bad 所迫 class-group rank≥10 是下界，没有独立冲突。R253 whole-bad 所迫 S-split pro-p 塔无限也没有已证有限上界。
 
-R260 正在整理的 angular/scalar 全深同一范数理想把实际 obstruction 落到同一真对象，但两个或四个 functional 生成 strict 对偶尚未证明。不得把这个新的共同对象或同源的 Chebotarev 测试视作 G1 已缩短。
+R260 已完整证明的 angular/scalar 全深同一范数理想把实际 obstruction 落到同一真对象，但两个或四个 functional 生成 strict 对偶尚未证明。不得把这个新的共同对象或同源的 Chebotarev 测试视作 G1 已缩短。
 
 ## G4：可继续的临界斜率源
 
@@ -33,3 +33,5 @@ BB 的真正 rank2 primed quotient 支持 LZ raw Beilinson–Flach 类；critica
 ## 同步与操作状态
 
 R258 已 main 数学 e16c095a0682e3c444fe4b935dfc40d4a5f4086a / push 18fddfd3b63884b4580d963be68e8ba6e2d7791f，#85/7566445638。R259 的完整证明、源审计与精确范围随本次发布登记。执行环境 offline 时按根规则8/17继续小文本 API 与数学工作；source82 actual pull 已请求，成功日志及增量仍需读取。
+
+R260 的实际 J∞和四个整读取已登记；仍缺G3的独立生成或上界。R261临界raw类、两refinement饱和平面及独立极点稿继续逐原始映射核对，没有新增成功study p。
