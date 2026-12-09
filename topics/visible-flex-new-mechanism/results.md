@@ -483,3 +483,5 @@
 - [固定实际嵌入截面144的新比较度量](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。718时、5704材点上原h16为.40768991，独立新靶为.39602197，未改原物族。
 
 - [圆弧在有限阶正曲率出腰的刚性](results/R940-a-smooth-finite-type-positive-curvature-exit-at-a-true-circular-seat-forces-the-entire-waist-to-be-round.md)。从帽侧平滑或有单侧比较高度时，整个嵌入腰必须为同一圆。
+
+- [Directed integrable world, complete marked harmonic response and remaining geometric cells](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md) — 48417438000: ratio $[1.17594076674985,1.17594354257903]$, common error $>0.08160962632$ under isotopic registration; complete separated pairs and 14 pending curvature slabs.
