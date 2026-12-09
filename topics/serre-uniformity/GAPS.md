@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-original_fermat_phase_mass.md](notes/2026-12-08-GAPS-before-original_fermat_phase_mass.md)；未付量词均保留。
+
+**R2119-the-denominator-mass-and-common-signs-of-the-original-fermat-phases**（已证明）：[完整证明](results/R2119-the-denominator-mass-and-common-signs-of-the-original-fermat-phases.md)。任变化真实不可约二分域F、任已达p^a，若原w在F真有p^s根，给同一有理trace在每个原pole的精确赋值d_q/p或−d_q/(2p)。后者组成S_p，全部2p^s|d_q、L在q未歧且q≡χ₂(q)=χ_K(q) mod整个p^a。J>0任签名时S_p分母对数质量严格>2/3，且log D1>2(H−log2048)/3；关键额外整数U≡±3 modp、|U|≥3，与全实trace在(−1,0)或complex支trace在(−1,3)合成。任三root-primes共享真pole同一正/负号，全部N_+有一pole q≥2N_+^(2/3)−1；≤3素时升到2N_+−1。J<0精确保D1³>w_real D²、w_real^−1≤max(2,|J|/32)。实际匹配质量不足就排global root，ordinary小F测试若反迫根则排首层；没有假设所有原曲线都满足根前件。
+
 **R2119-real-trace-rigidity-for-integral-original-two-division-marks**（已证明）：[完整证明](results/R2119-real-trace-rigidity-for-integral-original-two-division-marks.md)。原J整、真实二分分裂域全实时，规范w=−1/T的三共轭一正二负、范数1迹3。若v₂J≥8，其在rank2普通norm-one单位群的指数content恰为1或3：任何奇m>3根β的实迹严格在(−1,0)与整性矛盾；低dyadic行用≤24的非零赋值。故每p>37都有w∉F^p，原全部own正非三倍接触层的ordinary Kummer商直接为(Z/N)²无root-loss。ordinary-unit行原w在cubic单位局地映射核中有精确p^a阶，模p单射即排首层，不需h(F)、二次类数或Wieferich前提；实际trace-zero局地log矩阵det被p^a整除，允许det=0不假设Leopoldt。一般变化regulator仍可能有缺陷，未给全体绝对p界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-real_resolvent_fermat_class.md](notes/2026-12-08-GAPS-before-real_resolvent_fermat_class.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-elliptic_source_boundary.md](notes/2026-12-08-GAPS-before-elliptic_source_boundary.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-relative_fermat_at_true_poles.md](notes/2026-12-08-GAPS-before-relative_fermat_at_true_poles.md)；未付量词均保留。
-
-**R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field**（已证明）：[完整证明](results/R2119-full-relative-fermat-ranks-from-an-actual-pole-in-a-varying-two-division-field.md)。在任意实际S3二分域 $L$（判别式与导子可无界），若原非整 $J$ 的同一Legendre参数满足 $\lambda,1-\lambda\in L^{\times p}$，一个真实极点即使六个共轭点在每个Fermat循环商约化成三个尖点对。非超椭圆商的三尖和只有常数截面，三条实际形式对数独立，增广像为 $\mathrm{sgn}\oplus\mathrm{Std}^2$；三个超椭圆商为 $\mathrm{sgn}\oplus\mathrm{Std}$。故裸Fermat Jacobian从Q到L的相对秩至少 $5p-16$，各三次子域逐商至少增2或1；与圆分域线性无交时相对秩再乘 $p-1$。同一实际六次点不在 $X+Y=1$。旧R1302五固定域不重计；纯p二分域已旧有界；未给一般全局幂前件或统一零秩消费者。
-
-此前完整页面保存在[2026-12-08-GAPS-before-prescribed_fermat_jacobians.md](notes/2026-12-08-GAPS-before-prescribed_fermat_jacobians.md)；未付量词均保留。
-
-**R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels**（已证明）：[完整证明](results/R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels.md)。固定正奇三次幂类 $b>1$、有限 $S_0$ 及实际 $\sqrt[3]{J}/4\equiv5\bmod8$，先定 Frobenius 与射线类域后，允许任多正奇 $1728$ 接触素数在该域完全分裂。消去它们在纯三次域的二下降类而保所有指定局地类；同一个非零原迹整除全部实际异常整层积。进一步令 $A=\prod_{q\mid b,q\ge5}q$，把全部 $q\le C(S_0)A\log^5(3A)$ 加入射线模，按原商负根移去新接触后的 $d_0$ 分组得 $P_{d_0}^2\ll_{S_0}A\log^5(3A)$。特别 $b=p,p^2$ 的任意实际 Cartan 商下，原 $p$ 有只依赖 $S_0$ 的有效界。新增接触素数的数量、乘积及原分母不进入界。较弱的聚合射线平方条件目前只付 $M=\mathbf Q(\sqrt{-3})$；未证明任意原支持满足这些射线条件。
 
 ## 2. 仍须证明的原命题
 

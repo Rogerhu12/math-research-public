@@ -256,3 +256,8 @@
 原J整、真实二分分裂域全实时，规范w=−1/T的三共轭一正二负、范数1迹3。若v₂J≥8，其在rank2普通norm-one单位群的指数content恰为1或3：任何奇m>3根β的实迹严格在(−1,0)与整性矛盾；低dyadic行用≤24的非零赋值。故每p>37都有w∉F^p，原全部own正非三倍接触层的ordinary Kummer商直接为(Z/N)²无root-loss。ordinary-unit行原w在cubic单位局地映射核中有精确p^a阶，模p单射即排首层，不需h(F)、二次类数或Wieferich前提；实际trace-zero局地log矩阵det被p^a整除，允许det=0不假设Leopoldt。一般变化regulator仍可能有缺陷，未给全体绝对p界。
 核验与边界：根全文独核 fd2c227：实迹引理的严格不等式、ordinary整性、content仅1/3、dyadic赋值上界、实际own-p局地开根、θ³=p的tame局地归一化、trace-zero单位格及Smith指数。R2060/R2090/R2095原量词已逐项比对，并补准确链接；moving quotient旧链接已修。内在unit核命题不借Leopoldt，det零亦保留。
 实际pull回执：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+2026-12-09 10:31:01 UTC / Astra-serre-272e3495-20261206：results/R2119-the-denominator-mass-and-common-signs-of-the-original-fermat-phases.md完整证明及接续记录同步。
+任变化真实不可约二分域F、任已达p^a，若原w在F真有p^s根，给同一有理trace在每个原pole的精确赋值d_q/p或−d_q/(2p)。后者组成S_p，全部2p^s|d_q、L在q未歧且q≡χ₂(q)=χ_K(q) mod整个p^a。J>0任签名时S_p分母对数质量严格>2/3，且log D1>2(H−log2048)/3；关键额外整数U≡±3 modp、|U|≥3，与全实trace在(−1,0)或complex支trace在(−1,3)合成。任三root-primes共享真pole同一正/负号，全部N_+有一pole q≥2N_+^(2/3)−1；≤3素时升到2N_+−1。J<0精确保D1³>w_real D²、w_real^−1≤max(2,|J|/32)。实际匹配质量不足就排global root，ordinary小F测试若反迫根则排首层；没有假设所有原曲线都满足根前件。
+核验与边界：根全文独核 d486128 与0df16d8：每pole两大共轭的残相位、exact trace valuation及满p^s阶；inertia inversion排歧，实际Tate同号升到整p^a；dyadic非单位值排根；τ≡3 modp推出U≡±3且|U|≥3。复共轭支sin(pφ/2)严格不等式、负J实根精确项、strict 2/3三集合交及全N加权平均均已逐项核。补明确F不可约和global-root前件，未把增长或条件消费者当全体完成。
+实际pull回执：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
