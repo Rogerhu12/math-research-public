@@ -530,3 +530,8 @@
 ## 第155补篇
 
 [155：两原曲真正reverse Katz整支精确为同R6 Robert函数g_d的étale p-power点log测度之逆坐标Mellin；U_d(a+pⁿ)=δⁿ log g_d(aS_n)全层bounded，B′_d(1)=−(1−δ/π)/(4dλ)∫log(y)/y dU_d。全有限角色插值、Igusa unit投影、两Euler因子、BK printed sign与绝对period均付。Agboola2007控制给ord B≥1+corank通常Sha，完整积分非零即有限。Hindry半阿贝尔torsion定理另使所有充分大split p的每个真odd residue mass非零，但这不排完整一次log加权相消。](results/R57-one-hundred-fifty-fifth-supplement-the-reverse-katz-derivative-on-the-original-robert-function.md)
+
+
+## 第156补篇
+
+[156：在原q≡5(mod8)射线，完整source和真四次Miller target是F=Q√219同一split-Gaussian ray整群环Hilbert系数的两种测试，保p-Sylow与实际U,V标记。逐点/逐理想对齐及3/73 ramified、dyadic conductor和两类exceptional lines全部付；两target边界恰消原f0规范。完整式4N J(B/C¹²)=12N J(Tj)+Σ[12Nη(m)J(UV)+bΦ(IU/V)]，同一t类96ideals各48正负；q157真原值6经3744ideal复核。c9既有同F、cusp及single-axis结果直接引用，新增限原射线joint标记；尚缺跨p的联合scalar控制。](results/R57-one-hundred-fifty-sixth-supplement-the-joint-hilbert-trace-on-the-original-split-gaussian-ray.md)

@@ -28,28 +28,30 @@ root已读BK Th3.11、Castella §2.1与Agboola2007 (2.6)/Prop3.2/Cor3.3/Rem3.4�
 
 155：[完整证明](results/R57-one-hundred-fifty-fifth-supplement-the-reverse-katz-derivative-on-the-original-robert-function.md)。155：两原曲真正reverse Katz整支精确为同R6 Robert函数g_d的étale p-power点log测度之逆坐标Mellin；U_d(a+pⁿ)=δⁿ log g_d(aS_n)全层bounded，B′_d(1)=−(1−δ/π)/(4dλ)∫log(y)/y dU_d。全有限角色插值、Igusa unit投影、两Euler因子、BK printed sign与绝对period均付。Agboola2007控制给ord B≥1+corank通常Sha，完整积分非零即有限。Hindry半阿贝尔torsion定理另使所有充分大split p的每个真odd residue mass非零，但这不排完整一次log加权相消。
 
+156：[完整证明](results/R57-one-hundred-fifty-sixth-supplement-the-joint-hilbert-trace-on-the-original-split-gaussian-ray.md)。156：在原q≡5(mod8)射线，完整source和真四次Miller target是F=Q√219同一split-Gaussian ray整群环Hilbert系数的两种测试，保p-Sylow与实际U,V标记。逐点/逐理想对齐及3/73 ramified、dyadic conductor和两类exceptional lines全部付；两target边界恰消原f0规范。完整式4N J(B/C¹²)=12N J(Tj)+Σ[12Nη(m)J(UV)+bΦ(IU/V)]，同一t类96ideals各48正负；q157真原值6经3744ideal复核。c9既有同F、cusp及single-axis结果直接引用，新增限原射线joint标记；尚缺跨p的联合scalar控制。
+
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
 两原Mellin无条件T²，双通常无限迫双T⁴。首目标只需无穷不同p至少一个完整M₂∈Qp非零，允许有限正估值。135逐行native gcd=o(max)不控制完整p依赖权、逆差分高Smith或非对角换元。1d6e/9c7e/f8已付同一九块Padé贪心非零阶、全有限分母及真实移位压缩，直接引用；仍缺同一非零子式净全局预算，L=J不符九块约束。见source51。
 
 ## 同步、规则与写入
 
-- public_read_commit: fba3015a50ec44fee458db8a680df56be6981817
-- public_pull_observed_utc: 2026-12-09 02:36:48 UTC
-- private_read_commit: e084a86b2b7bdc5ee5071378085b10ecc76c9645
-- private_pull_observed_utc: 2026-12-09 02:38:46 UTC
+- public_read_commit: e95494f2592ee7ede7a18ef6ce2466f2621389b9
+- public_pull_observed_utc: 2026-12-09 03:35:39 UTC
+- private_read_commit: 2c5e79a1d47bb4cfff924f19d19d14f16d43b0fd
+- private_pull_observed_utc: 2026-12-09 03:38:42 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source56 run48214355116/job147998259159两库真实partial clone/pull，root 02:40:23 UTC全文读：clean、三规则不变；[回执与新来源范围](notes/source-sync56-and-the-exact-old-theta-interfaces-20261209.md)。下次actual pull截止03:36:48/03:38:46 UTC；source57提前触发。每次pull后只读规则差异并立即遵守。
+source57 run48221872363/job148023814209两库真实partial clone/pull，root 2026-12-09 03:39:14 UTC全文读：clean、三规则不变；[回执与新增文献范围](notes/source-sync57-and-the-reverse-two-variable-inputs-20261209.md)。下次actual pull截止04:35:39/04:38:42 UTC，source58约04:25先触发。每次pull后只读规则差异并立即遵守。
 
-03:15:47 UTC共享GitHub API配额耗尽，03:19:58/03:23:20重试仍403；03:33:35恢复。source57已优先触发于b735c591e95e56cad724824fda4398beb7eed285，run48221872363正在执行，未把请求当成功pull。初次ref遇GitHub GraphQL错误且main推进，已fresh parent重建成功。
+03:15:47 UTC共享GitHub API配额耗尽，03:19:58/03:23:20重试仍403；03:33:35恢复。source57已优先触发于b735c591e95e56cad724824fda4398beb7eed285，run48221872363已成功并在上段记真实pull；未把请求或API head当pull。初次ref遇GitHub GraphQL错误且main推进，已fresh parent重建成功。
 
-native最近2026-12-09 03:13:57 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
+native最近2026-12-09 03:39:56 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397；152已提交67251e2b381c6858c90a8c0b8a1047b7a5f8e2a9并报7538570955；154已提交50b01e56e273c4d537300e9278e5322b7e608c4d并报7538804202。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。03:01:34 UTC全题九issue，84仍205条且自02:12增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397；152已提交67251e2b381c6858c90a8c0b8a1047b7a5f8e2a9并报7538570955；154已提交50b01e56e273c4d537300e9278e5322b7e608c4d并报7538804202；155已提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a，issue85于03:34 secondary403后03:40退避补发成功7539498442。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。03:01:34 UTC全题九issue，84仍205条且自02:12增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: b735c591e95e56cad724824fda4398beb7eed285
-- api_fallback_checked_utc: 2026-12-09 03:34:22 UTC
+- api_fallback_checked_commit: 060e8230d7d12986df8ee9f49549891c96c1876e
+- api_fallback_checked_utc: 2026-12-09 03:40:10 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

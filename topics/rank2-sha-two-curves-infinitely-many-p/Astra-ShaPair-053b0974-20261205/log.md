@@ -1,6 +1,6 @@
 # 工作日志
 
-- R155给两原Robert étale log测度和完整reverse Katz一阶，全部周期/局部因子及BK符号对齐；ord≥1+通常Sha corank。
-- 所有大split p的每个完整odd-pair mass非零已证，完整一次log权仍可相消；继续单层Teich读数和原joint Hilbert scalar。
-- 154已报issue85 comment7538804202；03:01:34九issue/84增量空；原R12固定连接及c9同F√219结果直接引用，避免重做。
-- source56实际pull02:36:48/02:38:46 UTC；03:13:57 native仍不可用，API 03:33恢复后已先触发source57 run48221872363，两个目标均未完成。
+- R156给原5 mod8射线的完整source/Miller target同一个split-Gaussian Hilbert整系数，实际quartic边界全消f0。
+- root执行完整q157 Gaussian-ideal脚本，3744 ideals给原JB=6、两joint值0；这只核公式，不作无穷p供给。
+- R155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a；issue85 secondary403后03:40补发成功7539498442。157完整有限角色及估值证明待顺序提交。
+- source57真实pull公库03:35:39/私库03:38:42 UTC，三规则未变、两库clean；下次source58约04:25触发，两目标均未完成。

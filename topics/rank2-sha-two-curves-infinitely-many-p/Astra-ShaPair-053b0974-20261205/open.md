@@ -41,6 +41,8 @@ R152使完整source与全部Lang目标成为同一binary theta cone上的真系�
 
 R154现在正面同定整条未投影raw radial theta为J(Bq)·f₃₂(X^(219q))，含全部odd Hecke和q自身Euler层。故已不缺该theta的完整Hecke归属；其全部未知原值仍只有scalar J(Bq)。原Lang theta为Eisenstein形状乘真正Miller scalar Cφ。完整raw形式也不能经Hecke-equivariant Eisenstein泛函读出J(Bq)，不能再仅以‘尚未投影’声称绕过R71。下一输入必须真正读此scalar或比较两原scalar；同线/同theta的另一坐标不产生非零供给。
 
+R156进一步把原q≡5(mod8)完整差读成F=Q√219同一split ray整群环Hilbert系数的两真测试，固定Tj之外的f0已经全消；norm与ratio标记仍互不替代。每个ratio类有96实际ideals、dyadic正负各48，尚无其带实际norm logarithm的联合scalar恒等或无穷p非零。c9同F及原single-axis Eisenstein/Petersson输入已引用，不重做为新路线。
+
 ## 两条原Mellin级数不能同时落入四阶零
 
 令 $\mathscr F_{d,p}(T)$ 为同一Igusa参数、通常局部条件下的原unit Mellin级数。它们无条件在 $T^2$ 内；若两个通常主部均无限，则两个级数在 $T^4$ 内。需要在无穷多个不同ordinary $p$ 上排除这两个实际四阶条件同时成立，或另给等价原非零输入。第一目标已可由至少一个完整二阶系数在 $\mathbf Q_p$ 中非零得到，允许任意有限正估值；取得模 $p$ 单位是较强的充分入口。
@@ -66,16 +68,16 @@ R153把两个原T²读数提升为全Qp的规范普通二阶primitive，并在�
 ## 同一原Robert函数的反向一次log读数
 
 R155的完整reverse Katz branch满足
-$
+$$
  B'_d(1)=-\frac{1-\delta/\pi}{4d\lambda}
  \int_{\mathbf Z_p^\times}\frac{\log_p y}{y}\,d\mathcal U_d(y),
  \qquad
  \mathcal U_d(a+p^n\mathbf Z_p)=\delta^n\log_p g_d(aS_n).
-$
+$$
 这是同R6原函数的bounded unramified measure，保完整old marks、Igusa投影、两Euler因子及明确的Katz符号约定。Agboola2007控制直接给
-$
+$$
  \operatorname{ord}_{s=1}B_d(s)\ge1+\operatorname{corank}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty].
-$
+$$
 所以无穷不同研究p上至少一个完整一次log积分非零也足够，允许有限正估值。已另证明所有充分大split p、所有深度及每个unit label的真odd-pair mass非零：它是$\delta^n/(2p)\log(u^p/\sigma u)$，其零等价g_d的该torsion值为根unity，Hindry定理排除除固定有限torsion集以外的情形。这个逐pair非零仍不控制指定一次log权的整体极限；不得将个别代数数log的单射性或一般derived-unit存在性当成所需完整非零。
 
 
