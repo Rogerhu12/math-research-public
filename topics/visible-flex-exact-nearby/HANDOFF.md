@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T22:49:22.418123+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T23:10:06.093227+00:00。未完成，继续闭题。**
 [完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/0a9031eb69cd45bb0030a7ad53fed0a797ac3195/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root亲读run48415417412/j148733395366的actual blob:none pull **2026-12-09T22:49:22.418123+00:00@7582d554da649b94eddb734deb08e4c81a0ddc7d**，两规原同；下次≤23:49 UTC。
-host22:17再次离线，22:42仍502；22:27共享API403退避后恢复。根8小文本备用，原生恢复即回terminal git。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:10:06.093227+00:00@527fa7f7d317766a94ecc2481d3ee18fa11ba508**，两规diff空；下次实际pull不迟于一小时。
+host22:17离线/共享API短限后，22:55原生恢复；现回终端partial clone/pull/commit/push，旧中断收据保前交接。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
 
 ## 固定对象与真正缺口
 
@@ -22,7 +22,7 @@ host22:17再次离线，22:42仍502；22:27共享API403退避后恢复。根8小
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a与[全Q32尾/单臂](notes/2026-12-09-e68bc6c3-R634-the-whole-angular-midpoint-remainder-and-the-two-single-arms.md)0f30d00b保130真种子/双半3930格/原χF/C/根pad/全∞尾。SS/SN/NN误<.127987065/.083951754/.013509240，B<.009268311。原实际匹配外臂继续。
 [双mean与Γ](notes/2026-12-09-e68bc6c3-R634-both-original-mean-frobenius-rows.md)保6个joint18×18；同端detS(.51405806,1.60544218)、N(−1.35927270,−.63067954)。[完整帽高度](notes/2026-12-09-e68bc6c3-R634-both-complete-physical-cap-height-forms.md)两0..4真块均4+/1−、σmin S>.649291/N>.768770。
 [全真自由行](notes/2026-12-09-e68bc6c3-R634-true-cap-defects-on-the-physical-midpoint-waves.md)同130种子上S2/4与N0..4七行右逆<9.83149，真H⅓∞尾和freeL²都保。
-新run48417218118真10个cap incidence各3933段/62块已经成功；全部体误/压力临界/有号Green合价接续。global在原material τ上推双轮廓Hardy与共同三速度的全外臂，不重失败fixed-s脚相似；原三控制及真实Schur两臂始终保留。
+run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对与临界压力](notes/2026-12-09-e68bc6c3-R634-ten-true-cap-incidences-and-all-critical-pressure-errors.md)现补全双轮廓∞压力尾<1.394e−18、实际端臂和七二次项合价，程序已提交启动；实际有号正隔离仍待输出，不提前申报。global在原material τ上推双轮廓Hardy与共同三速度的全外臂，不重失败fixed-s脚相似；原三控制及真实Schur两臂始终保留。
 
 ## 原355全连续逆与完整失败记录
 
