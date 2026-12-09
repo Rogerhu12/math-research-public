@@ -8,9 +8,11 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：三次混合领退役，真全圈负曲率肩接续
+## A root：真负肩后更换已被严格排除的完整靶
 
-母19+2整管/同相双宏已付。实际8世界d51c1aa0、16完整材料d16a0674的有限Gram.1486036903及Q全域σmin>.0014仍真；[实际H³领圈严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)禁止再把旧e2c8debb续算作为负四次g的精确路线，未宣称量化1ppm谱障碍。现在以全非恒Γ的真正宽GC负肩保Cauchy芯，接自己的实际八步外世界与十六图；完整W+b椭圆门仍可用，全部新物需重价管。与global不同母物不混参。解除额外中心冻结后的原48174585887已实际走到17物258abab5，独立666113点焦1.347093/完整g误.255685，仍不达标；[全方向覆盖与原试探热点续接](notes/2026-12-08-the-seventeenth-genuine-cauchy-world-releases-the-formerly-blocked-physical-feet.md)已登记，比较Q/g原48180328626只改这同一17物的比较对象。其后48183354547将完整比较层续至56层、独立误.164431；48184037820恢复原35拒试的5265漏足后6真物步，实际23物b794ebef的903170独立焦降至1.086772，尚超限。原48192062250已从这同一23物及56层束作5次共同真步，得到[28物12c81266＋61层c1fe72ea](notes/2026-12-09-five-true-joint-steps-return-the-twenty-eighth-world-and-sixty-one-comparison-layers.md)，931832独立误.215157、焦1.080832。完整历史银行保留，两文件必须成对；原48197626254已接同一对做真实D/r方向。小工作集与全银行差距须修，不能只重复1/64小步。共享喷C²芯713ad11e已在4096全矩形有向证Gram<3.158060e−7与局部几何，但不替代外帽/全时/机器门。其同一冻结Hermite定义已有[严格正残差](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)>2.4440721172228e−10，故低于该数的最终精度须在冻结前改实际表示或数据；精确GC不在该有限多项式排除类。
+[原有A段](https://github.com/Rogerhu12/math-research-public/blob/222a9d2a63500ec88edf4a6a4bf88d19ce34ede6/topics/visible-flex-new-mechanism/open.md)保全部已登记母19+2、三次混合领退役、28物以前和有限Hermite正误差底；不得重做。现在已到真59物/92层，独验完整Gram.110491502、焦1.009382441。原细世界和完整材料/靶须成对恢复。
+[59/92完整靶严格退役](results/R940-the-fifty-ninth-complete-radial-target-violates-a-directed-whole-waist-codazzi-flux-bound.md)：只复用既有真Af并新增896短径胞，得CK>3.131、完整腰TV<.086888167，所有r≥.4违反整个纬圈Codazzi；不声称有限1ppm下界或全类否证。保留真实物场，改用带完整可嵌参考帽的新g，足够长的真负肩和小平极座保留，外围内在平环的真实法位移不能锁死。
+[全80胞真芯六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)与[整真硬区径界](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)均已付，不再计算旧网。新外帽仍须同一完整固定g、整域曲率/非局部reach、最终全时双宏及固定g精化。精确嵌套方向48251202412只从真59物接续，其若返回不同g不能继承旧g的证否。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
