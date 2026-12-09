@@ -1,24 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "854b57b5639451a48db525a2ead5c8af2d545209",
-  "supplements": [
-    {
-      "number": 1529,
-      "source": "notes/2026-12-09-higher-norms-and-exact-logarithms-of-the-original-robert-functions-on-translated-division-fibres.md",
-      "source_blob": "3925f6bbd20672e196f1638b7e44fef251de361a",
-      "result": "results/R1529-full-robert-arrays-on-two-fixed-mordell-weil-fibres-and-their-kummer-quotients.md",
-      "title": "真实higher norm保留的一次二次标与固定纤维的准确对数",
-      "summary": "对原θ的每个MW纤维和P∈I^d，d=1,2，Sano higher norm精确为θ(A′+Q_i)⊗P mod I^(d+1)。完整旧标的分裂检测位使每个非零graded标仍非零，普通norm杀I的损失因而可由真实higher norm保留。固定有限S与原赋值阵另给每个纤维所有p-adic logs的代数线性独立。Huber–Kings的Kummer extension及torsion splitting明确说明首因子仍为非挠端点，未成为原primitive torsion θ值；准确log非零也没有提供随层数的赋值上界。"
-    }
-  ],
+  "reviewed_commit": "c0da3e1d79c6830ecdcc9b8651b9f255e5842cd2",
   "entries": [
     {
-      "number": 1531,
-      "source": "notes/2026-12-09-integral-fourier-matrices-for-the-original-elliptic-traces-and-the-complete-angular-weight-of-the-quadratic-robert-test.md",
-      "source_blob": "2a2cb09f186438c1ea187d5f1563f76eb9c2097e",
-      "result": "results/R1531-the-complete-original-angular-weight-under-integral-elliptic-fourier-transform.md",
-      "title": "原完整角权的整椭圆Fourier对偶与真加法矩阵",
-      "summary": "在E[p^h]上Tr/p^h给完美整配对，辛Weil Fourier为整对合；原G_s(P+Q)的固定Néron参数矩阵有O(m²)行列式高度，其m=p^(2h)惯性约化亏恰4或6，由固定Kronecker函数的primitive Gauss与绝收Hecke首系数支付。有限平坦商环的整Smith因子另精确为一个0、j−1个p^h和其余单位；固定Taylor截断仅在mod p与其同格，不免费继承高Smith。原二层binom(j,2)角权的Fourier均值修正由原零质量全消，给完整p⁻¹原Robert读数与同旧标Kronecker读数的特征零恒等式；任深primitive角权同样自对偶，全部低层端点修正已计。尚需这些原角读数的无穷研究素数非零，常数秩亏或别处首系数非零不替代它。"
+      "number": 1532,
+      "source": "notes/2026-12-09-one-quartic-cm-lift-for-the-three-scalar-five-rows-and-their-complete-supersingular-mixed-coefficient.md",
+      "source_blob": "38fbba392fab1352bbf0e6d36ecdde06d66eb630",
+      "result": "results/R1532-one-fixed-quartic-cm-representation-and-the-complete-supersingular-mixed-coefficient.md",
+      "title": "三组原scalar-five行的共同四次CM表示与全部超奇异混合项",
+      "summary": "用导子16的明确四次反圈角色，把(-648,324)、(-20000,225)、(-200,22500)放进同一固定π♯及B=(-3,-1)。旧3位用实际右Ω⁻¹相位，范数5操作的δ偶部为唯一未加j的原输出线；旧2、5及固定7轴操作均保留。两个实际非零质量平移满足完整第二变量上的超奇异中心化条件。p+1阶换标的全部r+1个混合项和低Taylor卷积由(8)–(11)精确给出，p≡11mod12内角质量系数为单位，但原未平移总质量零，平移态的其它未知混合项仍在；未据此声称原系数跨p非零。"
+    },
+    {
+      "number": 1533,
+      "source": "notes/2026-12-09-the-ordinary-teichmuller-average-of-the-original-marked-elliptic-function-and-its-rank-in-fixed-cm-jet-matrices.md",
+      "source_blob": "e512d30e4f35b275c843753d380eb92b38e66d8e",
+      "result": "results/R1533-the-original-ordinary-average-in-fixed-cm-jet-matrices-and-one-fixed-integral-equation.md",
+      "title": "普通原平均的固定CM矩阵与同一特征零整解",
+      "summary": "完整原G的ordinary Euler为G−(π/p)G∘[π]；真Mellin量是90/Ωp乘[〈90〉]H_p((1+p)(1+X)−1)。usual Sha∞使原Teich平均mod p阶≥5(p−1)，并有λ<p时精确阶公式。固定Néron格的Sylvester块秩式(5)和最大minor式(6)扣清全det恒零与强制CM因子；安全筛仅给普通X/log²X、惯性X/log³X。另在joint generation、系数残差独立且至少一个principal log为p单位的明确条件下，四阶固定CM差分方程的唯一零常数解整，当且仅当原Mellin量被X⁴整除；坏ordinary因此强制同一固定germ在该p全整。尚未证明额外non-Wieferich素数数量或固定解在无穷这些p非整，未将高度与稀疏筛算成矛盾。"
     }
   ]
 }
