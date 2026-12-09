@@ -27,8 +27,7 @@
 
 ## C exact jet extension
 
-
-Γ20第60球已证 reach≥1.01、D<10.099882590；改边界后的真负K带两侧各1/64已证全部有序法球。宽带87母独立四个正材步使log峰.1419803→.1338604，全域导数>.9788129/.9927560。[实际材图](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。另四个实体步后，真北法支撑取保存方向1/2又使独网log峰.14656942→.14656726、RMS下降；24,552站焦.9995133、球.99575673、D10.096265。全步在新增真足1.002143。新第五物仍缺全域管与同一g。[全边曲率与第五实体](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。32个局域世界方向另从第四物续。
+Γ20第60球已证 reach≥1.01、D<10.099882590。宽带87母四个正材步的独网log峰.1338604；另四实体步后北法支撑真收半步，第五物独网log峰.14656726、24,552站焦.9995133、D10.096265，整管与共同g仍欠；32局域世界方向原run48396273519另续。[第五物及原证](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。独立冻结β=.09176558865438002的同一完整C²闭球：512整胞/全角/极/圆柱的三Gram算子误≤2.110546e−10，reach≥.2313824，D≤2.16064179。该证给一个真像，连续同g双宏未付。[固定材料整域证](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md) · [整双侧管](results/R940-the-regular-polar-covariant-second-jet-and-radial-support-control-the-complete-frozen-spheres-normal-tube.md)。
 
 ## D cap　Bour闭环的全局共同度量
 

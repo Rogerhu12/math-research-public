@@ -491,3 +491,5 @@
 - [完整手性腰的真负Cauchy肩及其同二喷接帽](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)。
 
 - [Complete continuous tube of the quadratic eighth-step torus](results/R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md). All 332 time slabs, equal area and both large signed motions; separate harmonic lower bound.
+
+- [Frozen compact material and the literal entire sphere](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md). All three relative Gram entries give operator error ≤2.110546e−10 and the same sphere has reach ≥.2313824 and D ≤2.16064179. [Whole tube](results/R940-the-regular-polar-covariant-second-jet-and-radial-support-control-the-complete-frozen-spheres-normal-tube.md).
