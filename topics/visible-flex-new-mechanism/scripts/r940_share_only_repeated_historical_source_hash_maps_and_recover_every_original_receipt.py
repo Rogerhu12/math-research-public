@@ -14,7 +14,7 @@ MARK="$shared_source_map_v1"
 
 def sha(b):return hashlib.sha256(b).hexdigest()
 def dumps(x):return json.dumps(x,ensure_ascii=False,separators=(",",":"),allow_nan=False)
-def maptext(m):return "{"+",".join(dumps(k)+":"+dumps(m[k]) for k in sorted(m))+"}"
+def maptext(m):return dumps(m)
 def span(text):
     # Each selected receipt is first parsed and its one top-level map confirmed.
     hits=list(re.finditer(r'"source_files"\s*:\s*',text))
@@ -41,6 +41,9 @@ def decode_map(path,reader=None,cache=None,stack=None):
             if key not in value:raise ValueError("Missing removal")
             del value[key]
         value.update(d["set"])
+        tail=d["order_tail"]
+        if len(tail)!=len(set(tail)) or any(k not in value for k in tail):raise ValueError("Invalid exact source-map key order")
+        value={k:value[k] for k in sorted(value) if k not in tail}|{k:value[k] for k in tail}
         if sha(maptext(value).encode())!=d["expanded_sha256"]:raise ValueError("Expanded source-map hash")
     stack.remove(path);cache[path]=value;return value
 
@@ -86,7 +89,7 @@ def main():
         H.ensure_blob_sizes(selected.values());size_before=H.tree_bytes("HEAD")
         H.git(["sparse-checkout","set","--no-cone","--stdin"],
           data=("\n".join("/"+p for p in fixed+sorted(selected))+"\n").encode())
-        original={};maps={};spans={};skipped=[]
+        original={};maps={};spans={};tails={};skipped=[]
         for path,want in sorted(selected.items()):
             data=Path(path).read_bytes()
             if H.byte_hash(data)!=want:raise ValueError("Selected receipt changed")
@@ -98,6 +101,10 @@ def main():
                    or not re.fullmatch("[0-9a-f]{64}",v.get("sha256",""))
                    for k,v in m.items()):continue
                 if maptext(m)!=text[a:b]:continue
+                keys=list(m);prefix=len(keys)
+                while prefix and keys[:prefix]!=sorted(keys[:prefix]):prefix-=1
+                if len(keys)-prefix>8:continue
+                tails[path]=keys[prefix:]
             except (ValueError,TypeError,KeyError) as exc:
                 skipped.append(dict(path=path,reason=str(exc)));continue
             original[path]=data;maps[path]=m;spans[path]=(a,b)
@@ -110,7 +117,7 @@ def main():
                 changes={k:m[k] for k in m if k not in bm or bm[k]!=m[k]}
                 removed=[k for k in bm if k not in m]
                 delta={MARK:dict(base=base,base_sha256=sha(maptext(bm).encode()),
-                    expanded_sha256=sha(maptext(m).encode()),set=changes,remove=removed)}
+                    expanded_sha256=sha(maptext(m).encode()),set=changes,remove=removed,order_tail=tails[path])}
                 encoded=dumps(delta)
                 if best is None or len(encoded)<len(best):best=encoded
             oldtext=old.decode()

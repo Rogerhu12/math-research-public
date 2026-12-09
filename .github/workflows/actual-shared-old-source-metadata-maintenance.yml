@@ -27,7 +27,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_share_only_repeated_historical_source_hash_maps_and_recover_every_original_receipt.py
             /topics/visible-flex-new-mechanism/computations/20261209-share-repeated-historical-source-metadata-with-exact-reconstruction.json
             /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
-      - name: Verify exact receipt recovery and record the complete Git tree byte change
+      - name: Preserve the original appended request-key order and verify every restored receipt
         run: |
           python topics/visible-flex-new-mechanism/scripts/r940_share_only_repeated_historical_source_hash_maps_and_recover_every_original_receipt.py topics/visible-flex-new-mechanism/computations/20261209-share-repeated-historical-source-metadata-with-exact-reconstruction.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
