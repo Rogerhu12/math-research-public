@@ -1,0 +1,64 @@
+name: Check the complete physical Morse tail and the preserved thick closed reference
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-whole-physical-morse-tail-geometry-and-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  directed_whole_tail_geometry:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_check_whole_physical_morse_tail_geometry_and_preserve_the_closed_reference.py
+            /topics/visible-flex-new-mechanism/computations/20261209-whole-physical-morse-tail-geometry-and-closed-reference.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned directed runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
+      - name: Verify the continuous tail geometry majorants
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_check_whole_physical_morse_tail_geometry_and_preserve_the_closed_reference.py')
+          config=Path('topics/visible-flex-new-mechanism/computations/20261209-whole-physical-morse-tail-geometry-and-closed-reference.json')
+          pins={}
+          for path in (source,config):
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              pins[str(path)]=actual
+          compile(source.read_bytes(),str(source),'exec')
+          out=Path('actual-whole-morse-tail-geometry');out.mkdir()
+          began=time.perf_counter_ns()
+          result=subprocess.run([sys.executable,str(source),str(config),str(out)])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins,
+              status='completed' if result.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_WHOLE_MORSE_TAIL_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(result.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-whole-morse-tail-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-whole-morse-tail-geometry/
+          retention-days: 30

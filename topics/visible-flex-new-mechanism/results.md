@@ -291,3 +291,5 @@
 - [无穷Morse真cut线的完整有向前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)：48333244819把n7整锥经精确胞/实际germ/全接缝传回，j2/3宽<1.524e−17/4.399e−16；严格排每段projective pole，非有限末端稳定代理。
 
 - [真双模/高度共同校正仍未通过](results/R940-coupled-true-modal-and-height-corrections-retain-a-residual-and-an-expensive-outer-field.md)：48327591992十个真步后独立残差−5.10e−7/3.11e−6、h2.5499664，完整cut高度−1/.8526；下一唯一续该物，真双向内点匹配并核物理导数。
+
+- [完整真实Morse尾保住旧厚闭参考](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)：全n/全接缝κ<1.8，R∞<.9981、Ltail<.0003、增加高度<9e−10；原严极点盖可接真平尾并用r.35壳保D<3.462/全管，非89后继物证书。

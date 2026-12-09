@@ -1,0 +1,10 @@
+{
+  "precision_bits": 256,
+  "prefix_certificate_run": 48333244819,
+  "prefix_certificate_commit": "e1f6478336f105ab5273511aef85fe0ddd1c0d15",
+  "positive_cut_radius": "0.9978126519505377",
+  "lambda_3_strict_upper": "0.021656",
+  "uniform_A_upper": "1/8000",
+  "deep_join_first_index": 200,
+  "scope": "Use the already enclosed exact prefix constants, and prove continuous geometry of every Morse cell and every finite/deep join without a spatial sample surrogate."
+}
