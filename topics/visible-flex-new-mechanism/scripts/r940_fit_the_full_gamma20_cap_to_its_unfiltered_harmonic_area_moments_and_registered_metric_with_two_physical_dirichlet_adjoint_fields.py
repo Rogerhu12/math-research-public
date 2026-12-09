@@ -53,6 +53,18 @@ class CompleteDisk:
         stat=dict(sum_squared_moments=squared,norm=float(np.sqrt(squared)),max_moment=float(max(map(abs,zz.values()))),
                   moments={str(k):[float(v.real),float(v.imag)] for k,v in zz.items()},area=whole,
                   minimum_discrete_harmonic_jacobian=float(np.min(np.linalg.det(DU)/J)),cells=S)
+        # Reaction of the two complete harmonic coordinates against every boundary hat.
+        # sin(2pi/m) is the exact response to each unit normal on the matching flat polygon.
+        width=np.sin(2*np.pi/len(self.trace))
+        flux=(L[d.free:]@U)/width
+        p=np.einsum("ni,ni->n",flux,self.trace)
+        tangent=np.column_stack((-self.trace[:,1],self.trace[:,0]))
+        qt=np.einsum("ni,ni->n",flux,tangent)
+        error=flux-self.trace;length2=np.einsum("ni,ni->n",error,error)
+        fn=float(np.mean(length2**3)**(1/6))
+        stat.update(flux_six_norm=fn,maximum_flat_calibrated_reaction_error=float(np.sqrt(length2.max())),
+                    minimum_outward_reaction=float(p.min()),maximum_tangential_reaction=float(max(abs(qt))),
+                    maximum_boundary_log_anisotropy_estimate=float(max(np.arccosh(np.maximum(1.,(p+(1+qt*qt)/p)/2)))) if min(p)>0 else None)
         if not jac:return stat
         rhs=np.zeros(len(d.t),complex)
         for k in range(3):np.add.at(rhs,d.T[:,k],du.reshape(S,-1)@self.N[:,k])
@@ -65,7 +77,17 @@ class CompleteDisk:
         load=(area[:,None,None]*((tr+direct)[:,None,None]*I-2*I@stress@I))@P
         grad=np.einsum("nia,niak->k",load,d.dP,optimize=True)
         if squared<=1.e-20:raise ArithmeticError("moment norm too small for unsigned normalization")
-        return stat,grad/(2*np.sqrt(squared))
+        if fn<=1.e-10:raise ArithmeticError("two boundary reactions below unsigned norm resolution")
+        # Harmonic continuation of the two boundary loads annihilates the interior derivative of U.
+        V=np.empty_like(U)
+        V[d.free:]=error*length2[:,None]**2/(width*len(p)*fn**5)
+        V[:d.free]=F.solve(-L[:d.free,d.free:]@V[d.free:])
+        DV=np.einsum("nbi,nbk->nik",d.basis,V[d.T])
+        response=DU@DV.swapaxes(-1,-2);response=(response+response.swapaxes(-1,-2))/2
+        tf=np.einsum("nij,nji->n",I,response)
+        lf=area[:,None,None]*(tf[:,None,None]*I-2*I@response@I)@P
+        gf=np.einsum("nia,niak->k",lf,d.dP,optimize=True)
+        return stat,grad/(2*np.sqrt(squared)),gf
 
 def restore():
     w,sh,H,_,q0,q1,_,_,reg,_=prior.restore()
@@ -81,32 +103,33 @@ def direction(d,v,b,m,g,x,q,h):
     dm=d.evaluate(x,q,h,True);v.evaluate(x,q,h)
     ex=v.subset(current.active_held(v));ex.evaluate(x,q,h,True)
     err,X,Q,H=[np.concatenate((l,r)) for l,r in zip(d.rows(),ex.rows())]
-    bs,be,bj=b.eval(x,True);ms,mj=m.evaluate(x,True);mn=ms["norm"]
+    bs,be,bj=b.eval(x,True);ms,mj,fj=m.evaluate(x,True);mn=ms["norm"];flux=ms["flux_six_norm"]
     k=len(x);nc=len(q);nh=len(h);width=k+nc+nh
     groups=[(np.c_[X,Q,H],err),(np.c_[bj,np.zeros((len(bj),nc+nh))],be),
-            (np.r_[mj,np.zeros(nc+nh)][None,:],np.array([mn]))]
+            (np.r_[mj,np.zeros(nc+nh)][None,:],np.array([mn])),
+            (np.r_[fj,np.zeros(nc+nh)][None,:],np.array([flux]))]
     A=[];R=[]
     for j,(rows,rhs) in enumerate(groups):
-        e=np.zeros((len(rows),3));e[:,j]=-1
+        e=np.zeros((len(rows),4));e[:,j]=-1
         A.extend((np.c_[rows,e],np.c_[-rows,e]));R.extend((-rhs,rhs))
     _,K,Kb=d.target.curvature(h)
-    A.append(np.c_[np.zeros((len(K),k+nc)),K,np.zeros((len(K),3))]);R.append(Kb)
-    g.values(x);Ag,Bg=g.linear();A.append(np.c_[Ag,np.zeros((len(Ag),nc+nh+3))]);R.append(Bg)
+    A.append(np.c_[np.zeros((len(K),k+nc)),K,np.zeros((len(K),4))]);R.append(Kb)
+    g.values(x);Ag,Bg=g.linear();A.append(np.c_[Ag,np.zeros((len(Ag),nc+nh+4))]);R.append(Bg)
     lim=np.r_[np.full(g.W.base.n,.015),np.full(g.W.prior.n-g.W.base.n,.033),
               np.full(g.W.n-g.W.prior.n,.10),np.full(nc,.012),np.full(nh,.067)]
-    ref=np.array([dm["log_peak"],bs["log_peak"],mn])
-    weights=np.array([.59,.19,.22])/np.maximum(ref,1.e-7)
+    ref=np.array([dm["log_peak"],bs["log_peak"],mn,flux])
+    weights=np.array([.54,.13,.18,.15])/np.maximum(ref,1.e-7)
     L=np.vstack(A);B=np.concatenate(R);bounds=list(zip(-lim,lim))+[(0,float(1.003*t)) for t in ref]
     sol=linprog(np.r_[np.zeros(width),weights],A_ub=L,b_ub=B,bounds=bounds,method="highs")
     if not sol.success:return None,sol.message
     z=sol.x
     # Tie-break by minimum scaled coefficient, keeping the attained three predicted epigraphs.
-    cap=z[-3:]+np.minimum(.0002,np.maximum(1.e-7,.018*np.maximum(0.,ref-z[-3:])))
+    cap=z[-4:]+np.minimum(.0002,np.maximum(1.e-7,.018*np.maximum(0.,ref-z[-4:])))
     AA=np.vstack((np.c_[L[:,:width],np.zeros(len(L))],np.c_[np.eye(width),-lim],np.c_[-np.eye(width),-lim]))
     BB=np.r_[B-L[:,width:]@cap,np.zeros(2*width)]
     sec=linprog(np.r_[np.zeros(width),1],A_ub=AA,b_ub=BB,bounds=list(zip(-lim,lim))+[(0,1.00001)],method="highs")
     y=sec.x if sec.success else z
-    return (y[:k],y[k:k+nc],y[k+nc:width],z[-3:].tolist()),sol.message
+    return (y[:k],y[k:k+nc],y[k+nc:width],z[-4:].tolist()),sol.message
 
 def radial_bank(bank,w,x):
     rs=np.unique(np.r_[np.linspace(.004,.068,27),np.linspace(.07,.32,135)])
@@ -119,10 +142,11 @@ def main():
     d=current.Evaluator(w,H,reg,q0,q1,shear,54,102,True);v=current.Evaluator(w,H,reg,q0,q1,shear,89,152,False)
     b=prior.BoundaryEnergy(w,H.rad,40,76,6);bh=prior.BoundaryEnergy(w,H.rad,56,110,6)
     m=CompleteDisk(w,H.rad,40,76);mh=CompleteDisk(w,H.rad,56,110)
-    ms,mg=m.evaluate(x,True)
+    ms,mg,fg=m.evaluate(x,True)
     rng=np.random.default_rng(14587);dir0=rng.normal(size=w.n);dir0/=np.linalg.norm(dir0)
-    ep=2.e-6;fd=(m.evaluate(x+ep*dir0)["norm"]-m.evaluate(x-ep*dir0)["norm"])/(2*ep)
-    audit=abs(fd-mg@dir0)
+    ep=2.e-6;pp=m.evaluate(x+ep*dir0);mm=m.evaluate(x-ep*dir0)
+    fd=(pp["norm"]-mm["norm"])/(2*ep);fx=(pp["flux_six_norm"]-mm["flux_six_norm"])/(2*ep)
+    audit=max(abs(fd-mg@dir0),abs(fx-fg@dir0))
     if audit>2.e-6:raise ArithmeticError(("two true harmonic area adjoints",audit,fd,mg@dir0))
     bank=latest.Bank(w,x);radial_bank(bank,w,x)
     g=current.short.Geometry(w,sh,309);s,u,k=bank.top(85);s,u,k=latest.refine(w,x,s,u,11)
@@ -147,7 +171,7 @@ def main():
                 trials.append(dict(alpha=alpha,focal=pk,diameter=di,metric=t1["log_peak"]));continue
             tt=b.eval(X);ht=bh.eval(X);at=m.evaluate(X);ah=mh.evaluate(X)
             def merit(qb,eb,ab,q0,e0,a0):
-                return .59*qb["log_peak"]/q0["log_peak"]+.19*eb["log_peak"]/e0["log_peak"]+.22*ab["norm"]/max(1.e-7,a0["norm"])
+                return (.54*qb["log_peak"]/q0["log_peak"]+.13*eb["log_peak"]/e0["log_peak"]+.18*ab["norm"]/max(1.e-7,a0["norm"])+.15*ab["flux_six_norm"]/max(1.e-7,a0["flux_six_norm"]))
             gain=merit(t1,ht,ah,oldm,oldb,olda);train=merit(t0,tt,at,trainm,trainb,traina)
             if max(train,gain)>=.999996 or ah["norm"]>olda["norm"]+1.e-7:
                 trials.append(dict(alpha=alpha,train=train,held=gain,area=ah["norm"]));continue
