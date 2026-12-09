@@ -1,5 +1,5 @@
 {
-  "entry": "held_geometry.py",
+  "entry": "complete_density_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -571,18 +571,22 @@
     ],
     "common_invariant_step.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
-      "a0500b9599d80bb61f9b5c153abc9c84634ac523"
+      "afadd9bf1946b4f3a4755476969cd5cbe0413a33"
     ],
-    "held_geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_missing_physical_focal_and_signed_chord_derivatives_in_the_true_two_jet_of_every_held_torus_time.py",
-      "7aca168a5edb6d1d05b44cab268ab7091f61f661"
+    "positive_wave_first.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pay_the_physical_harmonic_distribution_defect_directly_inside_the_true_two_sided_metric_cones_and_the_open_common_period_window.py",
+      "e6c88e21194b7d33ed64229b982d0b8f5bae2b34"
+    ],
+    "complete_density_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_co_design_the_whole_common_conformal_density_with_true_time_local_world_directions_at_every_recovered_curvature_and_metric_contact.py",
+      "51563a28ed81f2d447ce7ee485601e67c1370ea8"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Resume the missing actual geometric-row reconstruction after its zero-row NumPy input failure",
+  "subject": "Solve jointly for 119 measured physical directions, the 120-mode intrinsic density, and the new true focal and contact rows",
   "additional_previous": [
     [
       16179384245,
@@ -673,8 +677,24 @@
       "59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1"
     ],
     [
-      16230643836,
-      "680ef77a09bf33ff4f3f196561601bf2d1fa99d76f003e6761a38968e37d21f5"
+      16231717886,
+      "eba41b5e3009956143a59f4ed87eb2f3f345aa9fb0e0a7a726e05d4858afbcfc"
+    ],
+    [
+      16230642246,
+      "0d2e4998a442469e1f65e7daf0cebac689fa803621635753c8f637a12fe5868c"
+    ],
+    [
+      16232066811,
+      "55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca"
+    ],
+    [
+      16233540073,
+      "175f4df435b5ea80d96ba9a9ee5db7eb413771803a13d8c7eee14722625f48b6"
+    ],
+    [
+      16233716463,
+      "046b190e17b15a32b046f9e7536edc54814d48f2c036989a8f70e41e8a510ae6"
     ]
   ],
   "restore_members": [
@@ -770,6 +790,10 @@
     "actual-complete-local-torus-world-step-2.npz",
     "actual-complete-local-torus-world-step-3.npz",
     "actual-complete-local-torus-world-step-4.npz",
-    "dense-interpolated-torus-contact-witnesses.json"
+    "extra-real-held-time-and-material-whitened-torus-metric-rows.npz",
+    "uniform-open-three-common-invariant-window-and-free-initial-diameter.json",
+    "new-three-shared-harmonic-period-and-area-responses.npz",
+    "missing-true-held-torus-focal-and-oriented-contact-rows.npz",
+    "common-period-and-area-released-time-local-shape-direction.npz"
   ]
 }
