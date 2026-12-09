@@ -16,7 +16,7 @@ Let $a_E=a_p(E)$. Both $H_0^{p-1}/a$ and $H^{p-1}/a_E$ are one modulo $p$ by the
 
 In the rest of the proof put $b=(p-1)/6$, and let $D$ denote differentiation against $dX/(2Y)$. Work on the primitive étale kernel of $[\bar\pi_0]$. There $[\pi_0]P=[a]P$ in characteristic zero. Write $J_m=d\log\psi_m/(dX/(2Y))$ for the integral multiplication division logarithm, with $J_{-m}=J_m$. Substituting $Z_0([a]P)=a Z_0(P)+J_a(P)/a$ into the CM division logarithm proves exactly
 $$
-         H_0(P)=-\bar\pi_0^{,2}\Phi(P)
+         H_0(P)=-\bar\pi_0^{2}\Phi(P)
                           +\frac{\bar\pi_0}{a}J_a(P),\qquad
                        \Phi=J_{\pi_0}/p .                            \tag{1}
 $$
