@@ -21,3 +21,5 @@ Ihara–Prasad真实超奇差生成与q²图同色强近似，把同固定塔构
 精确Actions模1009唯一原Q行证W(1,2δ)≠0及W(2,3)=−W(1,2δ)，未加flag的13壳=54w log_p3 log_p(16/3)恒非零。两行和为原Θ的−7−[τ]−[τ]⁻¹平移，差为13二次toric分量；新秩零曲E494325全Sha有限不代替原E225二阶非零。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 实际同步：2026-12-09 22:51:18 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **85d8f5c804ff5d5a5f24d46ec594bec907befcee**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+undefined
+原生推送会话80591随后在exec-server传输中断中失联；恢复核读远端时，登记请求和HANDOFF仍未含该本地提交cb99cd92，故继续以根README授权的小文本API补交。原生提交只改本课题HANDOFF和登记请求；再次恢复时先对照远端，避免重复登记，再正常pull/rebase。
