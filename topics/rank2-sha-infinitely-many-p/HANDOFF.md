@@ -21,3 +21,9 @@
 Actions由完整degree90原多项式与Gauss变元重建56个有理Hankel矩阵，给p=17,19,23,31、m≤48的精确Smith证书；第六核有第一极圆之外的真实负因子。有限数据不代替同一非零行列式的全p渐近估计。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 23:31:43 UTC，Actions run 48431276651 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d1c5596f042288a84db017edc8ab90827494a9b1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1562补证：The true norm-one kernel on the original sphere and its fixed nonzero norm-nineteen shell
+
+原p²壳精确分解为p²、p范数一对数平方及显式径向余项；真实N19两旧轨道证同一anti核固定log²非零。固定weight6 K₂及divided U_p K_{p−3}精确读取余项，未将模p身份擅自提升或固定19壳代作移动p壳。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
+实际同步：2026-12-09 23:31:45 UTC，Actions run 48431276651 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **edbbf71a449b6e5d6a29764309b57d7c11c13120**；相对前次已读提交，根 README 与本课题 README diff 均为空。
