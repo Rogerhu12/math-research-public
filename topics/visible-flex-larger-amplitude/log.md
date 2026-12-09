@@ -358,3 +358,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 2026-12-09 Astra-larger-6b811939-20261207: both original Cartesian32/40 attempts and all98980-point audits returned;Lie1.158153/1.071724 fails,second denseCD9.970047 exceeds chosen9.97. Complete receiptc88ca5a66499bfff65495763f9166fecc6d1b5f6;09:07 V8 lost tails remain explicitly UNRETURNED. README readeb17758486f427aacd47ca4b799b9fed831d4b6e.
 
 2026-12-09 Astra-larger-6b811939-20261207: new actual transverse-waist freedom with coupled Hamiltonian retains exact registered waist flow;full36/44 originals native48268992022 pending. Ret34/36 share file identities only,whole old layers guarded and independently restored. README read64fbbc274019923f4200ac92e32d1d875751a76e.
+
+2026-12-09 Astra-larger-6b811939-20261207: proved rank-two actual area/mean-H variations on every nonround C2 sphere and uniform local finite correction;no task-size radius claimed. Both234/336-column and both whole-latitude originals completely returned,failed. New17/31 physical fields continue. README read1ffc4d2c136ffdbf04f307e8664a444db910c267.
