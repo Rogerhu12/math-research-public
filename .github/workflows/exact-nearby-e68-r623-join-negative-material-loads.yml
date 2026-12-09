@@ -1,0 +1,79 @@
+name: Join all verified signed low meridian loads with the original actual coefficient receipts
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-join-negative-material-loads.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-24.04
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-sn-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ck/sn
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-ns-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ck/ns
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184588883
+          name: actual-r607-body-residual-48184588883
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48181474794
+          pattern: adaptive-reference-residual-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weights
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48193010469
+          github-token: ${{ github.token }}
+          pattern: signed-negative-material-*
+          path: ${{ runner.temp }}/bundles
+      - name: Join signed columns and the actual R607 coefficient transfer on the full material mesh
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          weights=$(find "$RUNNER_TEMP/weights" -name installed-weights.npz -type f -print -quit)
+          test -n "$weights"
+          python "$notes/r508_physical_material_integral/r623_negative_material_loads.py" join "$weights" "$RUNNER_TEMP/bundles" "$RUNNER_TEMP/verified" "$RUNNER_TEMP/actual" "$RUNNER_TEMP/ck" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-negative-material-loads-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
+          if-no-files-found: error
