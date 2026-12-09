@@ -1,0 +1,100 @@
+name: Test the temporal-sign normal form on the R607 material leaves
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-material-temporal-normal-form.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
+      - name: Pull and compare the repository and topic rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          artifact-ids: '16237058238,16237576204,16237556121,16237526151,16237446000,16237436726,16237376120,16237167017,16237152865,16237061725,16236487582,16236402591,16236173726,16236167626,16236152605,16235419217,16235298998'
+          path: data
+      - name: Check the complete current topic tree
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const {execFileSync}=require('node:child_process');
+            const tree=execFileSync('git',['rev-parse','HEAD:topics/visible-flex-exact-nearby'],{encoding:'utf8'}).trim();
+            const r=await github.rest.git.getTree({...context.repo,tree_sha:tree,recursive:'1'});
+            if(r.data.truncated)throw Error('incomplete tree');
+            const blobs=r.data.tree.filter(x=>x.type==='blob');
+            const bytes=blobs.reduce((n,x)=>n+x.size,0);
+            core.info(JSON.stringify({utc:new Date().toISOString(),tree,files:blobs.length,bytes}));
+            if(bytes>200000000)throw Error('topic capacity');
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48212975793
+          artifact-ids: '16241741828'
+          path: aligned
+      - name: Price temporal coupling against its exact skew-adjoint diagonal
+        run: |
+          python -m pip install -q numpy
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
+          python -c 'import hashlib,pathlib; assert hashlib.sha256(pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py").read_bytes()).hexdigest()=="30c78f8e232c5f93d7c04d82e0bb7985ea15ac4b51cd9b6db21352ed77346696"'
+          python - <<'PY'
+          from pathlib import Path
+          import sys,json
+          import numpy as np
+          sys.path.insert(0,"topics/visible-flex-exact-nearby/notes/r508_physical_material_integral")
+          import r617_material_temporal_normal_form as m
+          read=m.inputs
+          def with_same_foot(*args):
+              d=read(*args)
+              dest=Path("result")
+              dest.mkdir(exist_ok=True)
+              results={}
+              for L in m.CUTOFFS:
+                  def factor(rate):
+                      delta=np.minimum(1.487,.157*rate/(4.57*(1+3*L/4.59)))
+                      return m.up(delta*(2+delta)/.754)
+                  body=m.up(np.sum(d["dt"]*d["density"]*factor(d["amp"])))
+                  parts=[]
+                  for mu,p,q in [(20.35,7.129497,21.209019),(2.1964,23.448799,.728640)]:
+                      y=np.arange(1025)/1024
+                      t=.0008*y[:-1]**2
+                      gap=(2/3)*m.M*np.sqrt(mu)*t**1.5*(1-1e-10)
+                      rate=np.full(len(gap),np.inf)
+                      rate[1:]=np.pi/(2*gap[1:])*(1+1e-10)
+                      parts.append(float(m.up(np.sum(factor(rate)*(p*np.diff(y)+q*np.diff(y**3))))))
+                  restored=float(m.up(.000012005*factor(np.inf)))
+                  results[L]=dict(body=float(body),south=parts[0],north=parts[1],restored=restored,
+                                  whole=float(m.up(body+sum(parts)+restored)))
+              (dest/"same-foot-plane-error.json").write_text(json.dumps(results,indent=2)+"\n")
+              print("SAME_FOOT_CDF",json.dumps(results),flush=True)
+              return d
+          m.inputs=with_same_foot
+          m.main(Path("data"),Path("aligned"),Path("result"))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-temporal-normal-form-${{ github.run_id }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: error
