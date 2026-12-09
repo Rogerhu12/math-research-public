@@ -1,0 +1,190 @@
+name: Certify retained physical surplus in the true two-direction material source budgets
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-actual-principal-reserves.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check new Python entry point
+        run: python -m py_compile "$PHYS/r623_actual_principal_reserves.py"
+      - name: Install the numerical and archived range readers
+        run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 requests==2.32.5
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48246180102
+          artifact-ids: '16255714635'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/scores/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48246180102
+          artifact-ids: '16256791101'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/scores/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48246180102
+          artifact-ids: '16257031706'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/scores/join
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184080967
+          name: 'true-complete-body-transfer-48184080967'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/clock
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          name: 'negative-gauss-time-budgets-48066353946'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/gauss
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weights
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199049729
+          artifact-ids: '16234818390'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/scores/volume
+      - name: Range-read the original 1 MB signed feature member in its archived outer ZIP
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WAVE: "16222497343"
+        run: |
+          python - "$GITHUB_REPOSITORY" "$WAVE" "$RUNNER_TEMP/old" <<'PY'
+          from pathlib import Path
+          def fetch_endpoint_members(repo,artifact,folder):
+              # Fetch the central directory and single compressed member from the preserved original ZIP.
+              import io
+              import os
+              import zipfile
+              import requests
+              ses=requests.Session()
+              response=ses.get(f'https://api.github.com/repos/{repo}/actions/artifacts/{artifact}/zip',
+                  headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN']},
+                  allow_redirects=False,timeout=60)
+              if response.status_code not in (302,307):
+                  raise ValueError(('artifact redirect', response.status_code))
+              url=response.headers['Location']
+          
+              def part(a,b):
+                  with ses.get(url,headers={'Range':f'bytes={a}-{b}','Accept-Encoding':'identity'},
+                               stream=True,timeout=90) as r:
+                      if r.status_code!=206:
+                          raise ValueError(('missing range',r.status_code))
+                      prefix,size=r.headers['Content-Range'].split('/')
+                      if prefix!=f'bytes {a}-{b}':
+                          raise ValueError(('wrong byte range',prefix,a,b))
+                      buf=r.content
+                      if len(buf)!=b-a+1:
+                          raise ValueError('short ZIP range')
+                      return buf,int(size)
+          
+              _,length=part(0,0)
+          
+              class RangeFile(io.RawIOBase):
+                  def __init__(self):
+                      self.pos=0
+          
+                  def seekable(self):
+                      return True
+          
+                  def seek(self,offset,whence=0):
+                      self.pos=(0,self.pos,length)[whence]+offset
+                      if self.pos<0:
+                          raise ValueError('negative archive offset')
+                      return self.pos
+          
+                  def tell(self):
+                      return self.pos
+          
+                  def read(self,size=-1):
+                      stop=length if size<0 else min(length,self.pos+size)
+                      if self.pos>=stop:
+                          return b''
+                      if stop-self.pos>16000000:
+                          raise ValueError('unexpected archive metadata length')
+                      data,n=part(self.pos,stop-1)
+                      if n!=length:
+                          raise ValueError('archive changed')
+                      self.pos=stop
+                      return data
+          
+              folder.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(RangeFile()) as z:
+                  for target in ('features.zip',):
+                      names=[i for i in z.infolist() if Path(i.filename).name==target]
+                      if len(names)!=1 or names[0].file_size>16_000_000:
+                          raise ValueError(('ambiguous archive member',target))
+                      (folder/target).write_bytes(z.read(names[0]))
+          
+          
+          import sys
+          fetch_endpoint_members(sys.argv[1],int(sys.argv[2]),Path(sys.argv[3]))
+          PY
+      - name: Bound the paid source weight and the two signed physical pivots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16173625023/zip" > "$t/root-jets.zip"
+          echo "ff760b38803c9344db188828fb941cbf5ec76afd29445488d410c7bb0dc7bde5  $t/root-jets.zip" | sha256sum -c -
+          unzip -q "$t/root-jets.zip" -d "$t/end-data"
+          clock="$(find "$t/clock" -type f -name clock.json -print -quit)"
+          roots="$(find "$t/end-data" -type f -name root-jets.json -print -quit)"
+          gauss="$(find "$t/gauss" -type f -name negative-gauss-time-budgets.npz -print -quit)"
+          weights="$(find "$t/weights" -type f -name installed-weights.npz -print -quit)"
+          python "$PHYS/r623_actual_principal_reserves.py" "$weights" "$t/scores" "$t/old/features.zip" "$clock" "$gauss" "$roots" "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json" "$t/results"
+          cp "$t"/bk-rules/*.jsonl "$t/results/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-actual-principal-weights-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 7
