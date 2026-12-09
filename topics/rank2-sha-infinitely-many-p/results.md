@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1530（完整首Hamilton壳与同一原除阶乘Hermite系数）**。完整首壳在连通theta群的整格中满足 H1/p mod p=48δ[p]^*(g1/ξ1)，ξ1为实际Weil配对给的单位，g1属于固定次数的第二槽空间。无角权整壳在特征零恒零；有限平坦trace的像为(p)，对称theta提升与CM不变量环精确付清分母。原全匹配旧投影的一维性使S=U225⊗V400^(6)，故g1仅为原第一槽p+1阶除阶乘Hermite系数乘同一个非零参考section；七处cutoff与原signed导数的倍率已逐项校准。它没有给第二个独立非零条件，也不把此前全六角平方公式已含的单I_(p+1)判据再报为新结论；无穷研究素数的非消仍待证明。[完整证明](results/R1530-the-complete-first-hamilton-shell-and-its-one-original-divided-hermite-coefficient.md)。
+
 - **R1529（两个固定MW纤维上的完整Robert数组与真实Kummer增广商）**。固定两个O_K独立点及一处好辅助位，对全部充分大p≡−1 mod360、m=p^{2n}，实际Kato θλ在每个完整648旧标×m²除点纤维上的值分别在L×/L×m自由。Sah与CM inertia给联合平移群E[m]²；局部唯一极、所有旧标共轭与全裂平移位给单位乘置换的估值阵。所有值还是同一固定有限S的units。平移数组的F/I²给原两点κ_m(Q_i)，I²/I³为Sym²E[m]。非零标记一次、二次权因而真非幂，但普通平移norm杀I，尚未把MW纤维的原θ值专化为原纯torsion Robert导数。[完整证明](results/R1529-full-robert-arrays-on-two-fixed-mordell-weil-fibres-and-their-kummer-quotients.md)。
 
 - **R1528（六种固定有理函数读取原值的模p四次幂检验）**。原648标的截断B(ea²v²)^−p经真加法Laurent常数与cumulant展开，统一成E³×P1上六种固定有理函数的p次幂，系数1、1、−1、1/6、−1/2、1/3；统一v留数保全部交叉总次数边界。惯支在v^p、普通支在v^{p−1}商环中先付CT整性，故模p⁴误差有效。原移动Cartier零纤维另由特征0三对角ODE截断提升，固定二挠点的两端残项精确消去，原位Frobenius和唯一顶边均保留。每个函数及系数规则固定；CT_s仍用ds/s的加法坐标，未偷换为代数de Rham周期。尚需无穷研究p的实际非消。[完整证明](results/R1528-six-fixed-rational-functions-read-the-original-value-modulo-the-fourth-power.md)。
