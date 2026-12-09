@@ -1,0 +1,99 @@
+name: Price the original material adjoint on two compact negative-time intervals
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-compact-adjoint-sources.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_compact_material_adjoint_sources.py
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R602-c2-meridian-frames-receipt.json
+      - name: Pull the current rules and compile the complete signed functional
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md; exit 1; }
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md; exit 1; }
+          python -m py_compile "$SCI"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the original full field, 709-mode bank and two signed material waves
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/material"
+          mkdir -p "$root"/{geometry,waves,bank}
+          cd "$root"
+          while read -r id sha destination; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            echo "$sha  $id.zip" | sha256sum -c -
+            if test "$destination" = waves; then
+              python - "$id.zip" <<'PY'
+          from pathlib import Path
+          import shutil,sys,tarfile,zipfile
+          with zipfile.ZipFile(sys.argv[1]) as parent:
+              chosen=[p for p in parent.infolist() if Path(p.filename).name=="lower.zip"]
+              assert len(chosen)==1
+              with parent.open(chosen[0]) as src,open("lower.zip","wb") as dest:shutil.copyfileobj(src,dest)
+          with zipfile.ZipFile("lower.zip") as parent:
+              chosen=[p for p in parent.infolist() if Path(p.filename).name=="lower.tar"]
+              assert len(chosen)==1
+              with parent.open(chosen[0]) as src,open("lower.tar","wb") as dest:shutil.copyfileobj(src,dest)
+          with tarfile.open("lower.tar") as source:
+              def keep(p):
+                  names=Path(p.name).parts
+                  return bool(names) and names[0] in ("trace","interior") and p.isfile()
+              selected=[p for p in source if keep(p)]
+              if not selected:raise ValueError("original wave files not found")
+              source.extractall("waves",members=selected,filter="data")
+          Path("lower.zip").unlink()
+          Path("lower.tar").unlink()
+          PY
+            else
+              folder="$root/$destination"
+              if test "$destination" = geometry; then folder="$folder/$id"; fi
+              mkdir -p "$folder"
+              unzip -q "$id.zip" -d "$folder"
+            fi
+            rm "$id.zip"
+          done <<'SOURCES'
+          16222497343 3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183 waves
+          16212781065 83d4cc596b97e52d71a8a7bd3af39e1a5fd9e1bd2b25ace5933488f2ebd5a987 bank
+          16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a geometry
+          16256655921 f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469 geometry
+          SOURCES
+      - name: Form all signed physical moments and their orthogonal radial complement
+        run: |
+          set -euo pipefail
+          src="$(dirname "$SCI")"
+          g++ -std=c++17 -O2 -ffp-contract=off -fPIC -shared "$src/r623_verified_cap_synthesis.cpp" -o "$RUNNER_TEMP/synthesis.so"
+          python -u "$SCI" "$RUNNER_TEMP/material" "$RUNNER_TEMP/synthesis.so" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-patch-adjoint-sources-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
