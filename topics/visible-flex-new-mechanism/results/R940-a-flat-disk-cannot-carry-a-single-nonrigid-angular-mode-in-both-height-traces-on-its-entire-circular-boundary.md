@@ -1,34 +1,34 @@
 # A flat disk cannot carry a single nonrigid angular mode in both height traces on its entire circular boundary
 
-Let $F$ be a $C^2$ isometric immersion of a Euclidean disk $D_R$ into three-space. For a fixed unit vector $e$, put $w=e\cdot F$. In the disk's actual Cartesian material coordinates the Levi-Civita symbols vanish, so $D^2w=(e\cdot N)\mathrm{II}$ and $\det D^2w=0$ by Gauss. The same conclusion applies to any $C^2$ scalar function satisfying that determinant equation. The area formula for the $C^1$ map $\nabla w$ gives $|\nabla w(D_R)|=0$. Its boundary loop has winding number zero about every point outside this compact image. The loop also has vanishing algebraic area, by Stokes or smooth approximation in $C^2$. These statements allow self-overlap and a freely bending outer ring.
+Let $F$ be a $C^2$ isometric immersion of a Euclidean disk $D_R$ into three-space. For a fixed unit vector $e$, put $w=e\cdot F$. In the disk's actual Cartesian material coordinates the Levi-Civita symbols vanish, so $D^2w=(e\cdot N)\mathrm{II}$ and $\det D^2w=0$ by Gauss. The same conclusion applies to any $C^2$ scalar function satisfying that determinant equation. The area formula for the $C^1$ map $\nabla w$ gives $|\nabla w(D_R)|=0$. Its boundary loop has winding number zero about every point outside this compact image. The loop also has vanishing algebraic area, by Stokes or smooth approximation in $C^2$. For a $C^2$ function given up to the disk boundary, one may first take interior circles, mollify there, and then pass to the outer circle. These statements allow self-overlap and a freely bending outer ring.
 
-Suppose some affine function has been subtracted from $w$, and there is an angular origin with
+Subtract an affine function. Suppose both height traces on the outer circle contain only the same angular frequency $n\ge2$. The two phases are independent. Write
 $$
-w(R,\theta)=A\cos n\theta,\qquad
-\partial_\rho w(R,\theta)=B\cos n\theta,\qquad n\ge2.
+w=Ae^{in\theta}+\overline A e^{-in\theta},\qquad
+w_\rho=Be^{in\theta}+\overline B e^{-in\theta}
 $$
-Then $A=B=0$. Indeed, putting $H=nA/R$, the complex boundary gradient is
+at radius $R$. Then $A=B=0$. Indeed the complex gradient trace is
 $$
-v=e^{i\theta}(B\cos n\theta-iH\sin n\theta)
-=\tfrac12(B-H)e^{i(n+1)\theta}+\tfrac12(B+H)e^{i(1-n)\theta}.
+v=e^{i\theta}(w_\rho+i w_\theta/R)=c_+e^{i(n+1)\theta}+c_-e^{i(1-n)\theta},
+\qquad c_+=B-nA/R,\quad c_-=\overline B+n\overline A/R .
 $$
-If $BH\ne0$, the larger of the two coefficients in absolute value gives the winding about zero by a straight homotopy. This winding is $n+1$ or $1-n$, and persists throughout an open disk about zero disjoint from the boundary loop. By degree this disk lies in the gradient image, a contradiction. If $BH=0$, the algebraic area of $v$ equals $\pi(B^2+H^2-2nBH)/2$. Its vanishing yields the result. Tilting or translating an affine plane amounts to adding back one affine function.
+When $|c_+|\ne|c_-|$ the larger coefficient gives the winding about zero by a straight homotopy. This winding is $n+1$ or $1-n$ and persists throughout an open disk about zero disjoint from the boundary loop. By degree this disk lies in the gradient image, a contradiction. For equal coefficient magnitudes the algebraic area is $\pi[(n+1)|c_+|^2+(1-n)|c_-|^2]=2\pi|c_+|^2$. Its vanishing forces both coefficients zero and hence $A=B=0$. Tilting or translating an affine plane amounts to adding back one affine function.
 
 ## Consequence for a frozen rotating reference
 
-Use the [certified rotating reference](R940-the-frozen-elliptic-target-has-one-exact-thick-closed-revolution-sphere-and-a-separate-nonround-physical-realization-problem.md) with meridian coordinate $l$ increasing from the cylindrical rim toward the flat disk. Write $F_0=C(l)e_\rho+Y(l)e_y$, $p=C'$, $t=Y'>0$ up to the first flat polar latitude, and $p^2+t^2=1$. Consider a family of exact isometric immersions of this *same material metric*, differentiable at zero in $C^2$. Suppose, after subtracting a single ambient infinitesimal rigid motion, its full rim position and meridian Cauchy data have only one reflection-symmetric angular mode $n\ge2$. This hypothesis is on both physical data along the entire waist. In particular the rim stays in its plane for the usual circle-to-ellipse first variation, with its cylinder direction fixed.
+Use the [certified rotating reference](R940-the-frozen-elliptic-target-has-one-exact-thick-closed-revolution-sphere-and-a-separate-nonround-physical-realization-problem.md) with meridian coordinate $l$ increasing from the cylindrical rim toward the flat disk. Write $F_0=C(l)e_\rho+Y(l)e_y$, $p=C'$, $t=Y'>0$ up to the first flat polar latitude, and $p^2+t^2=1$. Consider a family of exact isometric immersions of this *same material metric*, differentiable at zero in $C^2$. Suppose, after subtracting a single ambient infinitesimal rigid motion, its full rim position and meridian Cauchy data have only one angular mode $n\ge2$. This hypothesis is on both physical data along the entire waist. In particular the rim stays in its plane for the usual circle-to-ellipse first variation, with its cylinder direction fixed.
 
-On the whole nonflat reference annulus write the corresponding variation as
+On the whole nonflat reference annulus write one of the two real Fourier components of the variation as
 $$
 V=-nU(l)\cos(n\theta)e_\rho+U(l)\sin(n\theta)e_\theta+Z(l)\cos(n\theta)e_y .
 $$
-The first coefficient follows from $\delta G_{\theta\theta}=0$. The two remaining strain equations give
+The other component has sine and cosine exchanged, equivalently the same formula after an angular translation. The first coefficient follows from $\delta G_{\theta\theta}=0$. The two remaining strain equations give
 $$
 CU'+(n^2-1)pU=ntZ,\qquad t Z'=npU'.
 $$
 On $t>0$ the first-order system is regular and separates by Fourier modes, including across any sign changes of $K$. Thus zero initial data in any other nonrigid mode stay zero. The angular mean obeys an axial translation and an axial rotation, which are rigid. A rigid equatorial tilt or translation is included in the initial normalization.
 
-Inside the flat disk, the first variation of the horizontal position is an infinitesimal Euclidean rigid motion, by the flat Killing equation. The vertical variation $w=\partial_a(e_y\cdot F_a)|_{a=0}$ has $\det D^2 w=0$ on this *whole disk*. Indeed the exact height of each $F_a$ has that equation, the reference height is constant, and dividing the Hessian by $a$ and taking its uniform limit preserves the determinant equation. The two traces of $w$ at the flat frontier are precisely one cosine mode, with the harmless choice of sign between $l$ and the planar radius. Hence the disk result forces $Z=Z'=0$ there, and the tangential flat Killing equation gives $U=0$ there.
+Inside the flat disk, the first variation of the horizontal position is an infinitesimal Euclidean rigid motion, by the flat Killing equation. The vertical variation $w=\partial_a(e_y\cdot F_a)|_{a=0}$ has $\det D^2 w=0$ on this *whole disk*. Indeed the exact height of each $F_a$ has that equation, the reference height is constant, and dividing the Hessian by $a$ and taking its uniform limit preserves the determinant equation. The two traces of $w$ at the flat frontier lie in the same two-dimensional angular frequency, with the harmless choice of sign between $l$ and the planar radius. Hence the disk result forces $Z=Z'=0$ there, and the tangential flat Killing equation gives $U=0$ there.
 
 At the nonflat side of this frontier the frozen reference obeys $p=-1+qh^4$ with $q>0$, where $h$ is the remaining meridian distance up to a fixed positive scale. Consequently $t\asymp h^2$ and $K=O(h^3)$. Put $W=U'/t$. The preceding first-order equations imply
 $$
