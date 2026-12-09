@@ -15,3 +15,9 @@
 fullold正射线保Hamilton/E400及quartic/E−1800两原参照。k≥3h时两表c1无条件被p^h整除，坏情形二阶index≥ceil(h/2)，正号充分门由6改4；k≥4h给c1²/nℓ≡C_iB_i·原E二阶Robert值mod p^h。全部24生成元及右λ例外零权给自身Vℓ的真指数D_H=24s c1/δ；再接R1452目标层，D_H²/nℓ≡C_H,p bℓ²到h−b(p)，usual无限则C=0、有限则v(C)=v#Sha。深CM/Kummer射线有bℓ单位，且nℓ/y²≡3模p^(2h)，故3C是有理p进平方；仍须跨研究素证明C非零。[完整证明](results/R1475-the-original-hamilton-residue-divided-by-the-point-count-and-its-mordell-weil-calibration.md)。
 
 实际同步：2026-12-09 03:08:30 UTC，Actions run 48218560517 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c2ca3741f304d428a45249aae89adb1c4b78758e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1476：原本原系数格与其环类的精确阶
+
+primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)，幂content精确为min(v((x/xbar)^e−1),r+v(e))，同阶因非恒首约化不能抵消。原左μ6全轨给真F=A/Abar且A=B^6。惯壳系数格I_n=M(A)+nO是proper可逆O_n理想，其环类是同V_n的各局部norm-one值模全局diagonal μ3；pure n=p^(2m)的平方类阶恰p^max(0,m−v(A_p))，非零原导数等价于这些阶无界。普通CM除点field读取是linear，尚须原affine MW方向的额外关系。[完整证明](results/R1476-the-primitive-coefficient-lattice-and-the-order-of-its-native-ring-class.md)。
+
+实际同步：2026-12-09 03:39:19 UTC，Actions run 48222483279 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **491b55673077f783b5a0583bfbf6852a83d6a497**；相对前次已读提交，根 README 与本课题 README diff 均为空。
