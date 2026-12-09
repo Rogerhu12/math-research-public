@@ -27,6 +27,8 @@
 
 [原208片](results/R940-every-marking-of-the-continuously-thick-208-piece-torus-has-a-directed-endpoint-energy-obstruction.md)全厚、双宏，任注册误差严 $>.0015192766$。[新等面积六步闭族](results/R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md)全时 reach $>.2655971124>D_0/10$、$D_0\le2.65521983$、同末两签 $>.30452463/.46971112D_0$、绝对 $\delta_E>.07803047$。[四正材剪](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)独立完整误.456732；[70物步/六材剪/一正定靶](results/R940-seventy_physical_steps_and_a_positive_common_tensor_on_the_thick_six_shear_torus_have_a_larger_independent_spectral_peak.md)保整管双宏，但315时峰.511184。[整个小仿射/任配准窗](results/R940-the_initial_parallel_interval_excludes_every_marking_and_every_reach_safe_small_affine_correction_by_over_18811_ppm.md)已由初静段两个平行面的有向H强制 $\varepsilon>.01881158780$，退役其共同g，保正几何。[另一物六控回两周期](results/R940-a_six_variable_world_return_corrects_both_actual_periods_to_two_billionths_on_92_material_time_knots.md)同末两签 $>.30206651/.46911184D_0$、$\delta_E>.06738584$，46支撑后426时焦/球1.010776/1.002199；[逐相特殊共形](results/R940-a_special_conformal_world_change_exactly_preserves_the_periods_and_reduces_both_signed_contact_extrema_on_the_returned_torus.md)精确保H，349时全有序有限弦与焦.999645/1.003335，g误.632231。正取两侧带符号实际切半径修焦，另归双积分的五仿射已退。全域1ppm/固定靶精化仍待付。
 
+新[复合平行面](results/R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md)首末保持原精确对象与双宏。487时×2894站焦.999635、两侧球.995576，完整连续管待付。当前材料下g误.598850，实际两周期漂移.020081/.006252，正在改变注册与共同张量。
+
 ## 共同完成门
 
 任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。

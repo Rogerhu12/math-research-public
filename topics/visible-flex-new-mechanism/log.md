@@ -121,3 +121,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - [初形平行段H严格障碍](results/R940-the_initial_parallel_interval_excludes_every_marking_and_every_reach_safe_small_affine_correction_by_over_18811_ppm.md)48308112518；10714/7606叶与全部GL₂Z，整个.00155仿射窗、任材图和面积相似的共同g误 $>.01881158780$。初段不作偏移的不同周期返物保留。
 
 - 2026-12-09 B：外突77真物松端姿45步后按自己D重价半转四标.302021、焦1.081944，固定g误.436552；双反射同尺度双时相.337444、焦1.2766。新反射势充分门及实际两矩网见完整正文。
+
+- [复合平行面在487个独立时刻通过两侧有限管检验](results/R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md)，全有序弦.995576、真焦.999635，原固定张量误差.598850，两分量周期漂移.020081/.006252。

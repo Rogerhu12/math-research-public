@@ -215,3 +215,5 @@
 - [两个初形真平行面及全部小仿射/同调配准的有向门](results/R940-the_initial_parallel_interval_excludes_every_marking_and_every_reach_safe_small_affine_correction_by_over_18811_ppm.md)，整类共同g误差严格超过18811ppm；六步、70步的几何双宏结果仍成立。
 
 - [Open-chart ordinary and opposite rolling balls from the actual two-jet and the interior first-contact reduction](./results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md). Equal triangle integrals give a continuous near-pair certificate up to an open cap boundary.
+
+- [复合平行面在487个独立时刻通过两侧有限管检验](results/R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md)，全有序弦.995576、真焦.999635，原固定张量误差.598850，两分量周期漂移.020081/.006252。
