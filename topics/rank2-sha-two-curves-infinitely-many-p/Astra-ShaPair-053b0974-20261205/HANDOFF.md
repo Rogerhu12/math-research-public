@@ -22,6 +22,8 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 新period-map、naive-transcendence及短区间行列式的实际假设见[原文范围](notes/actual-period-maps-and-cross-prime-integer-inputs-20261209.md)。
 
+Rosen已刊固定递推/Frobenius结论与本题尚缺的比较见[source60](notes/source-sync60-and-the-fixed-characteristic-zero-selector-20261209.md)；root已读证明。
+
 ## 最近结论与真实接口
 
 完整148–169接口、早期结果及原Miller点/除子见截至169交接。原完整radial theta=JB·f32；原critical两指定矩可同消且Hankel仍满秩，不能用参考量或不同product-character重排抹去原标。
@@ -38,6 +40,8 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 
 两原Mellin无条件T²，双usual无限迫双T⁴。首目标只须无穷不同p至少一份完整M₂∈Qp非零，允许有限正估值。1d6e/9c7e/f8九块Padé的同一真贪心非零子式及全分母已登记；仍缺其净全局预算。135逐行native gcd不控制逆差分高Smith和p依赖权，L=J不满足九块约束。不重做已闭入口。
 
+[170完整证明](results/R57-one-hundred-seventieth-supplement-a-common-gaussian-carry-denominator-for-the-original-joint-coefficient.md)：170：Gaussian基本方格的真carry乘积给q_p(A)=Lπ(A)/barπ mod𝔭。对全部P<p<2P，一个J_P=lcm(1,…,floor P)同时清除所有Lπ(A)分母。逐个保168的两坐标、各cusp旧Fourier、Cartier抽系数及宽度，得到同一固定数域中的Tπ≡barπ²·96dφκ²S₂/a_p mod𝔭；共同D_P=D^O(P)J_P^d对区间研究p全为单位，D_PTπ整且所有复嵌入对数大小O_X(P)。改善的是完整低窗特征零lift，原S₂早已有多项式界。Tπ仍随π变化，尚无共同非零子式的跨p整除结论。
+
 ## 同步、规则与写入
 
 - public_read_commit: 29563a5526940cdeebf8572c5758f602bbf81469
@@ -48,12 +52,12 @@ root已亲核Castella2204.09608v3 Th4.1.3/5.1.1/5.2.1/6.2.1及Lemma6.2.2；作�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source59 run48233517921/job148062910631真实partial clone/pull两库成功；root 2026-12-09 05:12:36 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。下次actual pull截止06:08:09/06:10:49 UTC；source60拟05:50前请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source59 run48233517921/job148062910631真实partial clone/pull两库成功；root 2026-12-09 05:12:36 UTC全文读，clean，三规则不变。[完整回执](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)。下次actual pull截止06:08:09/06:10:49 UTC；source60已于2026-12-09 05:44:26 UTC请求，实际完成回执待核；请求留退避空间。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
-03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:13:26 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
+03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:41:54 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-169提交5f5c57685a6bdd6ede1d47dfd0905c5005b64402已报issue85 7541596858；166/167及此前提交、脚本执行和issue回执见归档。168全文root核对：模p全q展开、Cartier及杯积符号、Legendre Wronskian/selector、各cusp真实lift均已检查。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+168提交494a899e2b1c3b00b781c9e4aa1c7ecbde127341已报issue85 7541613172；169提交5f5c57685a6bdd6ede1d47dfd0905c5005b64402已报issue85 7541596858；166/167及此前提交、脚本执行和issue回执见归档。168全文root核对：模p全q展开、Cartier及杯积符号、Legendre Wronskian/selector、各cusp真实lift均已检查。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: d357c6fa0774e156e77e688678d9e446f137acbf
-- api_fallback_checked_utc: 2026-12-09 05:39:48 UTC
+- api_fallback_checked_commit: 963c823afc09bd3c3c5b8a2cf6ed650f3fabfc73
+- api_fallback_checked_utc: 2026-12-09 05:44:30 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

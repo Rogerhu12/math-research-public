@@ -150,3 +150,8 @@ original继续完整有色余积及固定弦的原值；literature继续真实�
 ## R168：固定特征零selector与原整数的线性窗口
 
 168：把167的第一层整数S₂写成固定level的两份harmonic theta系数，并保全部理想、旧标、两坐标及p整除层，真全q展开为T_(p²)F₁+barπ^(6h)T_pF₂=96S₂f_E′ mod𝔭。Cartier与固定E′的de Rham投影将原读数压到O_X(p)范数窗口；Legendre多项式和显式Wronskian给特征零selector，固定cusp处全部jet与其他分母成本O_X(p)。完整各cusp的真实unit-depleted unary lift把谐波分子上界降至h log p+O_X(p)，h=p−1。未将不同p的分子当同一个整数；仍缺共同非零对象的净乘积公式。 [完整证明](results/R57-one-hundred-sixty-eighth-supplement-fixed-level-harmonic-theta-and-a-characteristic-zero-selector.md)。已给真正特征零来源，不能再把selector列为未知。剩余问题是把这些随p变的实际读取接到同一非零整数或子式，并严格核算全部有限分母及复嵌入；单个S₂ modp为零只给一个素因子。
+
+
+## R170：真实共同区间分母已闭合
+
+170：Gaussian基本方格的真carry乘积给q_p(A)=Lπ(A)/barπ mod𝔭。对全部P<p<2P，一个J_P=lcm(1,…,floor P)同时清除所有Lπ(A)分母。逐个保168的两坐标、各cusp旧Fourier、Cartier抽系数及宽度，得到同一固定数域中的Tπ≡barπ²·96dφκ²S₂/a_p mod𝔭；共同D_P=D^O(P)J_P^d对区间研究p全为单位，D_PTπ整且所有复嵌入对数大小O_X(P)。改善的是完整低窗特征零lift，原S₂早已有多项式界。Tπ仍随π变化，尚无共同非零子式的跨p整除结论。 [完整证明](results/R57-one-hundred-seventieth-supplement-a-common-gaussian-carry-denominator-for-the-original-joint-coefficient.md)。下一步必须证明原数据产生同一个非零特征零整数或子式及足够净素因子收益，不能只逐个选择Tπ，亦不能以原S₂多项式大小重复声称新上界。

@@ -1,3 +1,3 @@
 # log
 
-- 2026-12-09 05:40 UTC | Astra-ShaPair-053b0974-20261205 | 168固定theta、Cartier及特征零Legendre selector完整证明核毕；169提交5f5c576已报issue；继续原S₂的共同跨p整数和预算，不停在判据。
+- 2026-12-09 05:44:26 UTC | Astra-ShaPair-053b0974-20261205 | 170完整共同分母与全嵌入预算已证，root精确carry检查通过；source60请求两库实际pull；继续共同非零原子式。

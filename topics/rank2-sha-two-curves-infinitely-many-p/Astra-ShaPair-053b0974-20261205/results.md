@@ -598,3 +598,10 @@
 169：在同一真实Hilbert向量上切出共轭有理closed-orbit局部段；全rational k单位平均只余平凡与一个quadratic两通道。后者通过χq∘N点态有理twist，完整L乘积含根号−1的Π⊗χq，故其全局trivial toric functional恒0。于是原I1(fcl)=2(A+B)/(q+1)，无剩余q角或Jacobi因子。固定odd-coset元的理想为bR73；原有理PGL2谱全部列出，真权均保，单个J(2)分量不代完整原scalar。仍须无穷研究p的这一真period首系数非零。
 
 [Complete proof](results/R57-one-hundred-sixty-ninth-supplement-the-original-hilbert-numerator-as-one-rational-cm-period.md) · [Finite verification script](scripts/r169-the-single-rational-cm-period-and-the-quadratic-companion.mjs).
+
+
+## R57.170 — One common Gaussian carry denominator for the original coefficient
+
+170：Gaussian基本方格的真carry乘积给q_p(A)=Lπ(A)/barπ mod𝔭。对全部P<p<2P，一个J_P=lcm(1,…,floor P)同时清除所有Lπ(A)分母。逐个保168的两坐标、各cusp旧Fourier、Cartier抽系数及宽度，得到同一固定数域中的Tπ≡barπ²·96dφκ²S₂/a_p mod𝔭；共同D_P=D^O(P)J_P^d对区间研究p全为单位，D_PTπ整且所有复嵌入对数大小O_X(P)。改善的是完整低窗特征零lift，原S₂早已有多项式界。Tπ仍随π变化，尚无共同非零子式的跨p整除结论。
+
+[Complete proof](results/R57-one-hundred-seventieth-supplement-a-common-gaussian-carry-denominator-for-the-original-joint-coefficient.md) · [Exact arithmetic verification script](scripts/r170-gaussian-carry-common-window.mjs).
