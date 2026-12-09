@@ -73,3 +73,43 @@ taking \((a,H,w)=(.225,.998,.01831)\) south and \((.143,.63449,.00973)\) north. 
 The complete column and the previously measured body give retained sums \(N_\mu<1.112208\,10^{-13}\), \(N_\rho<1.435461\,10^{-13}\). With the identical continuous \(Z\), full diagonal roots are below \(1.153124\,10^{-13},1.467391\,10^{-13}\). The second-reserve field inverse is below \(1.320833\,10^{-8}\), and the four-arc phase numerator below \(4.244996\,10^{-11}\). Keeping both gauge errors, both scalar ports, the auxiliary removal and the positive sleeve fee in the preceding reduction gives \(G_r<1.466416\,10^{-13}\). The held field term costs \(.0036|\delta\xi|\), using the original \(d_1,A_3\) bounds and the compact support of length less than .2. This yields the three response bounds above. The unaugmented nonlinear residual and the remaining matching spectrum have their own estimates.
 
 Run 48290726169, successful job 148261594931, pulled **dac2442cd42d179b3481feecee5ae984636a6af5** at 11:30:15.782824146 UTC on 9 December 2026 and verified the two rule blobs. Artifact 16277541760 has ZIP SHA-256 **70e23565604705e26579e15a920eb0e1c8c7dfc8aea219cecbbd034fe20c6872**. Its signed update has SHA-256 **548171722c4f0ff40c43dd7da4da31d0024d9d539a557ed52a1c9e4aef89152f**. [Interval convolution](2026-12-09-e68bc6c3-R628-physical-conormal-product.mjs) · [Verified price reader](r508_physical_material_integral/r628_recalibrated_cut_prices.py) · [Scientific output](https://github.com/Rogerhu12/math-research-public/actions/runs/48290726169)
+
+## The natural problem along the full physical height segment
+
+The complete polar costs at the two reserves are now below \(1.431944\,10^{-14}\) and \(1.856196\,10^{-14}\). The signed cut coefficients and trace weights are those above.
+
+Let \(z_s=(1-s)V_*+sV_b\), \(f=V_b-V_*\), where \(V_*\) now denotes the **exact** trace of the verified comparison chart. For each \(s\in[0,1]\) use the genuine R484 cap with data \(z_s\) and the original metric. Write \(A_s>0,E_s\) for the two natural boundary-gradient coefficients in the outward clock and \(\Lambda_s\) for its natural conormal. Green’s identity gives the conormal \(A_sD\mathcal P_s f+E_s f_\theta\). Put \(A_b=-D_b\), \(R_s=A_b/A_s\) and \(a_s=H_0/d_s^2\). Then
+\[
+ A_b(D\mathcal P_s-|D_\theta|)f
+ =R_s(\Lambda_s-a_s|D_\theta|)f-R_s E_s f_\theta
+    +R_s(a_s-A_s)|D_\theta|f .
+\]
+The integral over \(s\) bounds exactly the difference left by the signed angular principal part at these boundary heights. 
+
+The verifier of the comparison trace checked the admissible mean and angular input along this whole segment. In the notation of R484, its two data errors satisfy \(|f_0|\le q_\mu\), \(\sum_{j>0}1.01^j n(n-u)|f_j|\le q_v\), \(n=3j\). With nonzero cosine mass \(1/2\) these give
+\[
+ \|f\|_{H^{1/2}}\le q_\mu+.210q_v,\qquad
+ \|f_\theta\|_2=\||D_\theta|f\|_2\le .354 q_v .
+\]
+Indeed the ratios of \((1+n^2)^{1/4}\) and \(n\) to \(n(n-u)\) decrease for \(n\ge3\). The two positive rounded factors are checked at \(n=3,u=1\).
+
+For the entire cap use the R478 curvature ball of radius .007 and at the cut use \(\|A\|<.003,\ \|B\|<.003(1.0315),\ \|D_{\rm cut}\|<.0000012\). The signed support parameter has magnitude between 2.09 and 2.12 on the negative branch. With \(c_0=.9997,\ T=H_0(1+e)/(1-.007),\ x=Tw_{\rm cut}/c_0\), the outward meridian equations give
+\[
+ d_{\rm hist}\le .0000012\cosh x+(.040044+.02\cdot.00152)\sinh x+
+ [1+1/(2.09H_0)](\cosh x-1).
+\]
+Both rational power-series upper bounds in the checker use \(x<.019\). R487's whole-history \(E_A,P_0\) now give \(e_{YY}=E_A+P_0/(4c_0^2)\), \(e_{JJ}=E_A+P_0/(2c_0)\), \(e_{JY}\le E_A+P_0/(2 c_0\cdot1.413)\). The complete zero-trace elimination gives \(\|\Lambda_s-a_s|D_\theta|\|\le a_s[e_{JJ}+e_{JY}^2/(1-e_{YY})]\). [Polar history comparison and complete Schur formula](2026-12-06-e68bc6c3-R487-low-schur-final-analytic-cap.md)
+
+At the cut \(A_s/a_s=t(1+a)/(1+D)^2,\ |E_s|/a_s=|t b/(1+D)^2|\), where \(|t-1|<.00005\). Thus the Wiener radius of \(A_s/a_s-1\) is below .00310. To multiply in \(H^{-1/2}\), split \(R_s\) into the constant \(|A_0|/a_s\) and its remainder. The constant has its exact scalar price; the remainder costs at most eight times its \(1.01\) Wiener norm. The other two summands of the exact identity are bounded first in physical \(L^2\), using \(\|R_s\|_\infty\) and the measured derivative bound.
+
+| Full-segment upper bound | South | North |
+|---|---:|---:|
+| Physical \(H^{1/2}\) input | \(1.986868\,10^{-17}\) | \(1.672208\,10^{-18}\) |
+| Natural operator distance | .002151249 | .001137906 |
+| Multiplication by \(R_s\) on \(L^2\) / \(H^{-1/2}\) | 1.021623 / 1.060533 | 1.019408 / 1.043453 |
+| Integrated discrepancy in \(H^{-1/2}\) | \(9.369049\,10^{-20}\) | \(4.524213\,10^{-21}\) |
+| Including the finite chart, normal tail and convolution arithmetic | \(9.382997\,10^{-20}\) | \(4.524215\,10^{-21}\) |
+
+The last line adds \(\|A_b\|_\infty[|wd|(e_h+\rho e_{\phi'})+t_N]\) for the original verified finite reconstruction, and the measured product arithmetic. It is charged with the maximum **actual** endpoint trace factor. The independent primitive, dyadic row radii, original three model centers, both field columns and northern homothety are added separately as positive terms. The new complete left, middle and right costs in \(10^{-14}\) are respectively \(1.310246,1.371095,1.431944\) at the first reserve and \(1.698322,1.777259,1.856196\) at the second. With the same body, \(Z\), gauges, direct phase and control-column terms this gives \(G_r<1.345965\,10^{-13}\), \(|\delta\xi|<8.30068\,10^{-9}\), \(\|u\|_{H^1}<6.52210\,10^{-9}\) and \(\|u+\delta\xi d_1A_3\|_{H^1}<6.55199\,10^{-9}\).
+
+Run 48295941269, job 148275230878, pulled **7bada762f34fd553e3cd71cbfd94cb7080af336c** at 11:53:30.797371314 UTC on 9 December 2026 and verified the two rule blobs. Artifact 16280875303 has ZIP SHA-256 **cf8b036aec45bd2cd217238f1bc785a58b00fb92823242d46aebcfc75097ea14**. [Rational and trace calculation](r508_physical_material_integral/r628_cap_height_segment.py) · [Run and output](https://github.com/Rogerhu12/math-research-public/actions/runs/48295941269)
