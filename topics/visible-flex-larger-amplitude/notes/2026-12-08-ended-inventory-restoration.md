@@ -196,3 +196,24 @@ The ordinary reader calls scripts/restore_reviewed_whole_file_projections.mjs an
 | fixed-fejer-bhalf-complete-moment-mesh-parameter-delivery.json | 46554 | f5eb06f7af9a62972e2d5873cd8d407bd2fd69951df892e311642b2eb86f7faf | 54682ed1918a4806d36963b4688927ec6048889e | 38838 |
 
 Gross document saving184237B minus total helper/reader/two-table growth55792B gives128445B net before this note. Every individual source module and metadata document remains below100000B. Restore with node scripts/restore_inline_review_identity_columns.mjs PATH; it emits the complete preceding document and verifies all recorded original identities. This is whole-file metadata sharing only. No original failed budget, unknown region or result has been removed.
+
+## Ten further whole-file identity projections with original formatting — R1506
+
+The originals below use two-space JSON formatting. Keep that same formatting in the compact documents and reproduce their exact original whitespace on restoration; do not minify or reformat their scientific content. Only370 complete-file identity objects and274 explicit whole-source hashes are shared. All surrounding fields, role names, scientific numbers, budgets, commands and results remain literal. Forty-seven reviewed whole-file records extend the unchanged391-record prefix to438; the468 source identity pairs do not change.
+
+The helper retains all previous identity locks. The ordinary reader chooses the original two-space format only for these ten locked paths and emits byte-identical complete originals. All83 old/new affected families pass V8 restoration (full lengths, SHA256 and Git hashes; full string comparison wherever retained). Native publication checks92 current documents and95 historical stages. The three-reference compatible-frame candidate is unchanged because its projection would increase the file size.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-ready.json | 91284 | 04456c30ae931cb8d10e2652c8ef51fcd5e6ad5bfe4141e129b7fb98a04bf9c9 | aafad01042d2a1412d070c2e302d762b3d0244c8 | 73712 |
+| fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-ready.json | 91233 | eeb88aede82e6d447472c22d884a91a1dec044d4078b15503e25c956e11ba2f4 | bb953c7250373eea6e263e19533282136622d5e3 | 73650 |
+| fixed-fejer-meridian-batched-bhalf-first-R723-directional-closed-phase-grip-ready.json | 86836 | 5a072e9c1030f146f46084d3b395300f7c79b52bb0c88830a55d0b3188464d9f | 80e5cf779dbe6d8bb811561aaf55da036669eca0 | 69734 |
+| fixed-fejer-meridian-batched-bhalf-first-R722-complete-R716-closed-flux-centred-moments-ready.json | 80089 | 3b49bd1b12b6b5680fd63a6cd8a5e8c34633626c875044a50ba98b6b1174441a | 7d748fcb2ca892ce50c23d0153c198f99fc307db | 74340 |
+| fixed-fejer-halfwave-demanded-bhalf-science-complete-ready.json | 73514 | 2103f0942aa047757a0e7c04a8af10ae8ba205907f91a3621151f3b5885f984e | 157b23f71517ebfa5794e9ff9a7ec98f46069e35 | 71913 |
+| fixed-fejer-r725-bhalf-science-complete-ready.json | 72545 | fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63 | ebde4051043cfbf7524244dee27f2e85589a562c | 70941 |
+| fixed-fejer-r726-bhalf-complete-parameter-binding.json | 60792 | 3790d0411f81f755048be6e4ccf047001ca140bcc7700bf24ecd010d49432a9a | faebae8df7750c83d572fdbf9328ea9f2c28de1d | 45320 |
+| fixed-fejer-halfwave-demanded-bhalf-pure-complete-ready.json | 59324 | 8b16a2e79a358af068a68395dbef62130133e7b481ec1c2baf1fc34e21491eb6 | cc6bacf16d723ab0df42efe4b93719f4ce03c0c5 | 57729 |
+| fixed-fejer-r725-bhalf-pure-complete-ready.json | 58721 | 29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf | b3d57832327fccecf3afb4f211006125f331e271 | 57123 |
+| fixed-fejer-r725-bhalf-complete-parameter-binding.json | 47684 | 5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb | b81215714615e663d537f7d0d8c7341aadb453c9 | 35902 |
+
+Gross document saving91658B minus helper/reader/record-table growth9096B gives82562B net before this note. No original byte is discarded: restore the complete document with the ordinary reader, verify its original full identity, then pass it to any earlier whole-document consumer. The new format choice is an explicit path-bound serialization rule, not scientific data encoding. All modules remain below100000B.

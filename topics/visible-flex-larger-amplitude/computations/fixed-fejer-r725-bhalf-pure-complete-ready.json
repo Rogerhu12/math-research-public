@@ -6,50 +6,40 @@
   "intended_independent_runner_label": "26",
   "namespace": "fixed-fejer-r725-bhalf-first",
   "complete_parameter_binding": {
-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
+    "$wf": 407,
+    "$fo": 0,
     "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-    "bytes": 47684,
-    "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-    "sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
-    "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
+    "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
   },
   "complete_parent_parameter_file": {
-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-pure-complete-ready.json",
-    "bytes": 58591,
-    "sha256": "8a52cf078f41e5d9b6081fbd41ca601b207646cabb6e34b53b4865a59d6e1e62",
+    "$wf": 409,
+    "$fo": 1,
     "sha": "f4a8af980ed367180148407da7e878ec337a38bd",
-    "git_blob_sha": "f4a8af980ed367180148407da7e878ec337a38bd",
     "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
   },
   "whole_parent_step": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-pure-complete-ready.json",
-      "bytes": 58591,
-      "sha256": "8a52cf078f41e5d9b6081fbd41ca601b207646cabb6e34b53b4865a59d6e1e62",
+      "$wf": 409,
+      "$fo": 1,
       "sha": "f4a8af980ed367180148407da7e878ec337a38bd",
-      "git_blob_sha": "f4a8af980ed367180148407da7e878ec337a38bd",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "json_pointer": "/steps/0"
   },
   "all_parent_metadata_preserved_as_historical_full_document": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-pure-complete-ready.json",
-      "bytes": 58591,
-      "sha256": "8a52cf078f41e5d9b6081fbd41ca601b207646cabb6e34b53b4865a59d6e1e62",
+      "$wf": 409,
+      "$fo": 1,
       "sha": "f4a8af980ed367180148407da7e878ec337a38bd",
-      "git_blob_sha": "f4a8af980ed367180148407da7e878ec337a38bd",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "json_pointer": ""
   },
   "complete_current_source_registry": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-current-complete-runtime-binding.json",
-      "bytes": 57985,
-      "sha256": "f7ef58856c06e66b5450b0e745c98fc92ecc2f1bf69b0b3a2f06827a7be9e82b",
-      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984",
-      "git_blob_sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
+      "$wf": 408,
+      "$fo": 2,
+      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
     },
     "json_pointer": "/complete_source_role_registry",
     "complete_pairs": 137,
@@ -58,11 +48,9 @@
   },
   "complete_current_runtime_records": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-current-complete-runtime-binding.json",
-      "bytes": 57985,
-      "sha256": "f7ef58856c06e66b5450b0e745c98fc92ecc2f1bf69b0b3a2f06827a7be9e82b",
-      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984",
-      "git_blob_sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
+      "$wf": 408,
+      "$fo": 2,
+      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
     },
     "json_pointer": "/current_complete_runtime_sources",
     "complete_files": 22,
@@ -70,12 +58,10 @@
   },
   "complete_peer_responsibilities": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
+      "$wf": 407,
+      "$fo": 0,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "bytes": 47684,
-      "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
-      "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
+      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
     },
     "json_pointer": "/complete_peer_responsibilities",
     "external_count": 13,
@@ -83,23 +69,19 @@
   },
   "complete_all64_live_correspondence": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
+      "$wf": 407,
+      "$fo": 0,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "bytes": 47684,
-      "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
-      "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
+      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
     },
     "json_pointer": "/complete_display_correspondence"
   },
   "explicit_parameter_recipe": {
     "complete_file": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
+      "$wf": 407,
+      "$fo": 0,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "bytes": 47684,
-      "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
-      "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
+      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"
     },
     "json_pointer": "/explicit_parameter_recipe"
   },
@@ -600,5 +582,40 @@
         }
       }
     }
-  ]
+  ],
+  "inline_whole_file_identity_projections": {
+    "schema": "whole-file-identity-projections-v1",
+    "path": "computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
+    "table": {
+      "inline_shared_identity_columns": "whole-file-reference-records-v1"
+    },
+    "hash_table": {
+      "inline_shared_identity_columns": "run10-whole-source-file-identities-v1"
+    },
+    "orders": [
+      [
+        "path",
+        "name",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha",
+        "fixed_publication_commit"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha"
+      ]
+    ]
+  }
 }

@@ -490,3 +490,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 2026-12-09 Astra-larger-6b811939-20261207 R1505 addendum: exact mirror-g four intrinsic disks,790 visits/527 leaves/0unknown,prove finite Isom(g); any exact connecting movie must have a noncongruent inner image. Actual common-g movie remains open.
 2026-12-09 Whole-file metadata only:24 complete identity projections,all scientific literals retained; native82 current/85 historical ordinary restorations. Pending complete real-position and PoU originals fully reviewed; no original budget rerun. Pull4f02c7cced9270550c20fc3d1f0b9ac6282bf292 at17:44:34,native48365200509.
+
+2026-12-09 Astra-larger-6b811939-20261207 R1506:all11 actual-position source/return packages retained;15552 exact cone cells certify eight global C4 window families. Snapshot/XYZ/stress/mirror/joint-input originals allended;best independent sampled G=.008841249461307422 on newg,stillfails1ppm.
+2026-12-09 Ten whole-file metadata projections preserve original2spaceformat and all science;native92current/95historical restorations. Original large controls remain ONLYActions. Actual pull1a6e8c357485f71ae6568655924e79ce4bae847d at17:49:48,native48366268408;newfullmovie/reach work continues.

@@ -9,105 +9,79 @@
   "intended_independent_runner_label": "29",
   "complete_parent_documents": {
     "science": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-science-complete-ready.json",
-      "bytes": 72494,
-      "sha256": "3b26dda806f4a70a28c31721c2b27e9a228e53579864b32754701d68fb7eedcd",
+      "$wf": 406,
+      "$fo": 0,
       "sha": "d125adb6de02b975d29d428886a9230e01731d59",
-      "git_blob_sha": "d125adb6de02b975d29d428886a9230e01731d59",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "pure": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-pure-complete-ready.json",
-      "bytes": 58591,
-      "sha256": "8a52cf078f41e5d9b6081fbd41ca601b207646cabb6e34b53b4865a59d6e1e62",
+      "$wf": 409,
+      "$fo": 0,
       "sha": "f4a8af980ed367180148407da7e878ec337a38bd",
-      "git_blob_sha": "f4a8af980ed367180148407da7e878ec337a38bd",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "parameter_binding": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-complete-parameter-binding.json",
-      "bytes": 36381,
-      "sha256": "25a945db36d4073b3706da8d0fea90b9fbc3661126834fdaf2bdd694007a2a49",
+      "$wf": 410,
+      "$fo": 0,
       "sha": "608dd30ced3c17417d61de2af37c644689a3ac24",
-      "git_blob_sha": "608dd30ced3c17417d61de2af37c644689a3ac24",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "parameter_delivery": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-complete-parameter-delivery.json",
-      "bytes": 13918,
-      "sha256": "9aa9b2c5b0f28aa5d7ece59374dd1eadd5c551a21b96104cd697ef37a8f2ee27",
+      "$wf": 411,
+      "$fo": 0,
       "sha": "cf18d6e464448e2a555cd0f7063fba66c08d68a5",
-      "git_blob_sha": "cf18d6e464448e2a555cd0f7063fba66c08d68a5",
       "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
     },
     "parent_source_binding": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-curvature-cache-current-runtime-binding.json",
-      "bytes": 51709,
-      "sha256": "d449d0a54b69b23c598234a28fede12917473ce7058e9d8815ba8b524c6f869f",
+      "$wf": 299,
+      "$fo": 0,
       "sha": "38f781117d79710e72947cb8f8f0ecb258f0dabb",
-      "git_blob_sha": "38f781117d79710e72947cb8f8f0ecb258f0dabb",
       "fixed_publication_commit": "06c3cefad4f173dd53018d67175e70a228dfcf91"
     },
     "current_source_binding": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-current-complete-runtime-binding.json",
-      "bytes": 57985,
-      "sha256": "f7ef58856c06e66b5450b0e745c98fc92ecc2f1bf69b0b3a2f06827a7be9e82b",
-      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984",
-      "git_blob_sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
+      "$wf": 408,
+      "$fo": 1,
+      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
     },
     "current_source_delivery": {
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-complete-scientific-source-delivery.json",
-      "bytes": 25162,
-      "sha256": "9929f153017ad195bf4d9aed8bbbad3d05dd32e81491cc2b11e7910a9811bb94",
-      "sha": "1c0c17981f4fcbca81eed5e09646bc007299fdea",
-      "git_blob_sha": "1c0c17981f4fcbca81eed5e09646bc007299fdea"
+      "$wf": 412,
+      "$fo": 1,
+      "sha": "1c0c17981f4fcbca81eed5e09646bc007299fdea"
     },
     "immediate_R725_science": {
+      "$wf": 413,
+      "$fo": 2,
       "name": "fixed-fejer-r725-bhalf-science-complete-ready.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
-      "bytes": 72545,
-      "sha256": "fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63",
-      "git_blob_sha": "ebde4051043cfbf7524244dee27f2e85589a562c",
       "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
     },
     "immediate_R725_pure": {
+      "$wf": 414,
+      "$fo": 2,
       "name": "fixed-fejer-r725-bhalf-pure-complete-ready.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
-      "bytes": 58721,
-      "sha256": "29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf",
-      "git_blob_sha": "b3d57832327fccecf3afb4f211006125f331e271",
       "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
     },
     "immediate_R725_parameter_binding": {
+      "$wf": 407,
+      "$fo": 2,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "bytes": 47684,
-      "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-      "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
       "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
     },
     "immediate_R725_parameter_delivery": {
+      "$wf": 415,
+      "$fo": 2,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-delivery.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-delivery.json",
-      "bytes": 19108,
-      "sha256": "a02d1140c3cc83b9e70cde8a264e68707db5ef9da49710826a14a099b6eeb8f5",
-      "git_blob_sha": "c5edf0dd581dcba4af3d6c8b8c97483d1d089de6",
       "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
     },
     "current_R726_source_binding": {
+      "$wf": 416,
+      "$fo": 2,
       "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-      "bytes": 55517,
-      "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-      "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
       "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
     },
     "current_R726_source_delivery": {
+      "$wf": 417,
+      "$fo": 2,
       "name": "fixed-fejer-r726-complete-scientific-source-delivery.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-complete-scientific-source-delivery.json",
-      "bytes": 24238,
-      "sha256": "f3e2e6b31fa9b59af013c4a8fc048e55858eb32279638a4f11368cf2dd2917f9",
-      "git_blob_sha": "5200b7728c55e192821f0f4f29578bc5d22f4524",
       "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
     }
   },
@@ -118,11 +92,9 @@
     "complete_immediate_science_and_pure_metadata": {
       "science": {
         "complete_file": {
+          "$wf": 413,
+          "$fo": 2,
           "name": "fixed-fejer-r725-bhalf-science-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
-          "bytes": 72545,
-          "sha256": "fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63",
-          "git_blob_sha": "ebde4051043cfbf7524244dee27f2e85589a562c",
           "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
         },
         "json_pointer": "",
@@ -130,11 +102,9 @@
       },
       "pure": {
         "complete_file": {
+          "$wf": 414,
+          "$fo": 2,
           "name": "fixed-fejer-r725-bhalf-pure-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
-          "bytes": 58721,
-          "sha256": "29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf",
-          "git_blob_sha": "b3d57832327fccecf3afb4f211006125f331e271",
           "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
         },
         "json_pointer": "",
@@ -143,11 +113,9 @@
     },
     "complete_original_parameter_binding": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "",
@@ -155,11 +123,9 @@
     },
     "complete_original_parameter_delivery": {
       "complete_file": {
+        "$wf": 415,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-delivery.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-delivery.json",
-        "bytes": 19108,
-        "sha256": "a02d1140c3cc83b9e70cde8a264e68707db5ef9da49710826a14a099b6eeb8f5",
-        "git_blob_sha": "c5edf0dd581dcba4af3d6c8b8c97483d1d089de6",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "",
@@ -167,11 +133,9 @@
     },
     "complete_whole_ancestor_documents": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/complete_parent_documents",
@@ -205,11 +169,9 @@
     ],
     "exact_parent_source_change_metadata": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/current_scientific_source_change",
@@ -217,11 +179,9 @@
     },
     "exact_parent_all_peer_history": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/complete_peer_responsibilities",
@@ -231,11 +191,9 @@
   },
   "current_source_role_registry": {
     "complete_file": {
+      "$wf": 416,
+      "$fo": 2,
       "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-      "bytes": 55517,
-      "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-      "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
       "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
     },
     "json_pointer": "/complete_source_role_registry",
@@ -247,11 +205,9 @@
   },
   "current_runtime_records": {
     "complete_file": {
+      "$wf": 416,
+      "$fo": 2,
       "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-      "bytes": 55517,
-      "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-      "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
       "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
     },
     "json_pointer": "/current_complete_runtime_sources",
@@ -262,29 +218,23 @@
     "all_current_files_required": true
   },
   "complete_current_source_delivery": {
+    "$wf": 417,
+    "$fo": 2,
     "name": "fixed-fejer-r726-complete-scientific-source-delivery.json",
-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-complete-scientific-source-delivery.json",
-    "bytes": 24238,
-    "sha256": "f3e2e6b31fa9b59af013c4a8fc048e55858eb32279638a4f11368cf2dd2917f9",
-    "git_blob_sha": "5200b7728c55e192821f0f4f29578bc5d22f4524",
     "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
   },
   "complete_location_transport_delivery": {
-    "path": "topics/visible-flex-larger-amplitude/computations/complete-geometry-location-observation-and-transport-delivery.json",
-    "bytes": 6029,
-    "sha256": "099219af952a3beef3e14ce50692bbd05a2e397d773c1a582a959d69de302156",
+    "$wf": 418,
+    "$fo": 3,
     "sha": "e8a317b06cb1d6d6109cc1ffed67eef1028cc4b1",
-    "git_blob_sha": "e8a317b06cb1d6d6109cc1ffed67eef1028cc4b1",
     "publication_commit": "67b6d2129a0d29de281a1296221bca6fc4b96eef"
   },
   "current_scientific_source_change": {
     "complete_current_source_records": {
       "complete_file": {
+        "$wf": 416,
+        "$fo": 2,
         "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-        "bytes": 55517,
-        "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-        "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
         "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
       },
       "json_pointer": "/current_complete_runtime_sources",
@@ -313,11 +263,9 @@
     ],
     "complete_prior_source_change_metadata": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/current_scientific_source_change",
@@ -336,20 +284,16 @@
     "new_seed_mean_roots_and_reference_calibration_actually_required": true,
     "old_mean_roots_cached_words_model_point_or_final_not_inherited": true,
     "complete_R725_proof": {
-      "path": "topics/visible-flex-larger-amplitude/results/R725-fixed-width-boundary-cutoff-and-curvature-decomposition.md",
-      "bytes": 30079,
-      "sha256": "f40eb810c7c5c15583155335756a2ef3aa2c60155f319b6943725906e6171bc3",
+      "$wf": 419,
+      "$fo": 0,
       "sha": "872fda9c48d04db1e3b45bd855b041f5226ab002",
-      "git_blob_sha": "872fda9c48d04db1e3b45bd855b041f5226ab002",
       "fixed_publication_commit": "91ecb6cb858ffafe71f09b21492061c3da8d1c62"
     },
     "complete_R726_definition_and_mean_source": {
       "complete_file": {
+        "$wf": 416,
+        "$fo": 2,
         "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-        "bytes": 55517,
-        "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-        "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
         "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
       },
       "json_pointer": "/actual_field_and_mean",
@@ -357,30 +301,24 @@
     },
     "complete_R726_minimal_source_delivery": {
       "file": {
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-R726-spherical-seed-complete-source-delivery.json",
-        "name": "fixed-fejer-R726-spherical-seed-complete-source-delivery.json",
-        "bytes": 13688,
-        "sha256": "278938b6072a44fdf2b0743a8986f0ed4b34da19d585d72199a27ca52bcaf2ec",
-        "git_blob_sha": "ef950fc907929731802f6040d2420212d3c0d63d"
+        "$wf": 420,
+        "$fo": 4,
+        "name": "fixed-fejer-R726-spherical-seed-complete-source-delivery.json"
       },
       "whole_file_required": true,
       "json_pointer": "/complete_artifacts",
       "artifact_count": 5,
       "corrected_formula_note": {
-        "name": "2026-11-28-R726-complete-spherical-seed-mean-angular-source.md",
-        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R726-complete-spherical-seed-mean-angular-source.md",
-        "bytes": 23146,
-        "sha256": "192fc4a7dad2e61459bbf1a2b938d860049a6b17f9f2cd1c48e37c278010c802",
-        "git_blob_sha": "4a645e48aede8380f914d7f3545dd686f08c3acd"
+        "$wf": 421,
+        "$fo": 5,
+        "name": "2026-11-28-R726-complete-spherical-seed-mean-angular-source.md"
       }
     },
     "complete_actual_pure_plan_contract": {
       "complete_file": {
+        "$wf": 416,
+        "$fo": 2,
         "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-        "bytes": 55517,
-        "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-        "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
         "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
       },
       "json_pointer": "/pure_interfaces",
@@ -395,11 +333,9 @@
   "explicit_parameter_recipe": {
     "complete_parent_science_step": {
       "complete_file": {
+        "$wf": 413,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
-        "bytes": 72545,
-        "sha256": "fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63",
-        "git_blob_sha": "ebde4051043cfbf7524244dee27f2e85589a562c",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/steps/0",
@@ -407,11 +343,9 @@
     },
     "complete_parent_pure_step": {
       "complete_file": {
+        "$wf": 414,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-pure-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
-        "bytes": 58721,
-        "sha256": "29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf",
-        "git_blob_sha": "b3d57832327fccecf3afb4f211006125f331e271",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/steps/0",
@@ -432,11 +366,9 @@
     "actual_physical_change_is_declared_in_complete_source_and_model_not_hidden_in_argv": true,
     "complete_original_seed_parameter_recipe": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/explicit_parameter_recipe/current_seed_parameter_recipe",
@@ -469,28 +401,22 @@
       "scalar_mean_equation_and_auxiliary_twelve_piece_kernel_preserved_as_mathematical_objects": true,
       "current_field_mean_roots_or_working_words_inherited": false,
       "complete_new_seed_source": {
+        "$wf": 422,
+        "$fo": 6,
         "role": "seed_reference",
-        "name": "fixed_fejer_R726_spherical_halfwave_meridian_reference.py",
-        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_R726_spherical_halfwave_meridian_reference.py",
-        "bytes": 52457,
-        "sha256": "176484582f7bdd83d0efe300d4ce7efe868df9d50a29310d7fb3aedce9d0f20a",
-        "git_blob_sha": "231bad2fba5f80ade672703114fe5bd776512baf"
+        "name": "fixed_fejer_R726_spherical_halfwave_meridian_reference.py"
       },
       "full_R724_definition_and_scope": {
-        "path": "topics/visible-flex-larger-amplitude/results/R724-paired-halfwave-central-seed-and-complete-source-identity.md",
-        "bytes": 25314,
-        "sha256": "fea22bde71c3780bead8b7448c5fc057e64f8e6429f97c1b3155e1d13e32f878",
-        "git_blob_sha": "e2dbf61239c0092025ef8a5c0f6cac80b4e87d83",
+        "$wf": 423,
+        "$fo": 7,
         "fixed_publication_commit": "21bb485ad77530cf7623f9ef5c01b77294bc4ca3"
       },
       "exact_boundary_cutoff_epsilon": "1/8",
       "complete_physical_boundary_cutoff_source": {
         "complete_file": {
+          "$wf": 416,
+          "$fo": 2,
           "name": "fixed-fejer-r726-current-complete-runtime-binding.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-current-complete-runtime-binding.json",
-          "bytes": 55517,
-          "sha256": "6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059",
-          "git_blob_sha": "159d8c56b1b966cf5de5d19bceec68db3630144b",
           "fixed_publication_commit": "7acb89983fe616fbba85cef74811625b357942e4"
         },
         "json_pointer": "/current_complete_runtime_sources/seed_reference",
@@ -499,12 +425,10 @@
       "boundary_formula": "R726 S_chi(N(T0),N(v)) using the original R725 C_epsilon cutoff epsilon1/8 on all four complete boundary layers",
       "true_mean_root_and_angular_jets_still_require_actual_work": true,
       "complete_new_mean_source": {
+        "$wf": 424,
+        "$fo": 6,
         "role": "seed_mean",
-        "name": "fixed_fejer_R726_spherical_seed_mean_jets.py",
-        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_R726_spherical_seed_mean_jets.py",
-        "bytes": 48226,
-        "sha256": "2513e4b0b8e6f895e4b9a53da2d938bb109937a3ab577e09c67558e37d128d23",
-        "git_blob_sha": "9f7ea1805326a317a281e8c3f6c7cb6ef9709890"
+        "name": "fixed_fejer_R726_spherical_seed_mean_jets.py"
       },
       "boundary_cutoff_formula_retained": "R725 C_epsilon; normalized peak8/7; epsilon1/8; unchanged four physical layer widths; all eight exact inner cuts",
       "total_mean_equation": "central_length*v + integral_boundary S_chi(N(T0),N(v)) - K = 0",
@@ -544,11 +468,9 @@
     "new_seed_model_depends_on_declared_new_boundary_law": true,
     "complete_original_target_scope": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/fixed_target_scope",
@@ -564,34 +486,28 @@
     "supported_original_five_CLI_pairs_exactly_preserved": true,
     "whole_source_of_all_prior_pending_external_history": {
       "complete_file": {
+        "$wf": 331,
+        "$fo": 6,
         "role": "science",
-        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "bytes": 94317,
-        "sha256": "f60ce7bc9c0a6392a84fe73f5a9fcdf347ad294add8066c57233003389a0818d",
-        "git_blob_sha": "a8348cd238af32a441ebd5c63bc913cb6157891b"
+        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json"
       },
       "json_pointer": ""
     },
     "exact_original_CLI_history_in_complete_parent_step": {
       "complete_file": {
+        "$wf": 331,
+        "$fo": 6,
         "role": "science",
-        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "bytes": 94317,
-        "sha256": "f60ce7bc9c0a6392a84fe73f5a9fcdf347ad294add8066c57233003389a0818d",
-        "git_blob_sha": "a8348cd238af32a441ebd5c63bc913cb6157891b"
+        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json"
       },
       "json_pointer": "/steps/0/args"
     },
     "all_unregistered_peer_objects_preserved": {
       "complete_file": {
+        "$wf": 331,
+        "$fo": 6,
         "role": "science",
-        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "bytes": 94317,
-        "sha256": "f60ce7bc9c0a6392a84fe73f5a9fcdf347ad294add8066c57233003389a0818d",
-        "git_blob_sha": "a8348cd238af32a441ebd5c63bc913cb6157891b"
+        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json"
       },
       "json_pointer": "/external_unregistered_peer_obligations"
     },
@@ -672,33 +588,25 @@
         "official_status_at_indicated_record": "in_progress",
         "recorded_at_utc": "2026-11-28 01:25:19 UTC",
         "complete_actual_index": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-public-actions-46090913581-1.md",
-          "fixed_commit": "a236a56e25799e1aace2bb3300c250f71d7cd351",
-          "bytes": 50179,
-          "sha256": "c235e12015495f77221618b798a439eb9bfbed36b4a9faa59d546a6b72fff2da",
-          "git_blob_sha": "42af20c0a8945837b7dcb72610f572240e914489"
+          "$wf": 425,
+          "$fo": 8,
+          "fixed_commit": "a236a56e25799e1aace2bb3300c250f71d7cd351"
         },
         "complete_scientific_parameter_record": {
+          "$wf": 331,
+          "$fo": 6,
           "role": "science",
-          "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-          "bytes": 94317,
-          "sha256": "f60ce7bc9c0a6392a84fe73f5a9fcdf347ad294add8066c57233003389a0818d",
-          "git_blob_sha": "a8348cd238af32a441ebd5c63bc913cb6157891b"
+          "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json"
         },
         "complete_pure_parameter_record": {
+          "$wf": 332,
+          "$fo": 6,
           "role": "pure",
-          "name": "fixed-fejer-paired-halfwave-bhalf-pure-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-pure-complete-ready.json",
-          "bytes": 84075,
-          "sha256": "1a7649f702c005eadd7b0c9d8b4a064f0ed70be37dabc449bbc1e9afcf3b8cc9",
-          "git_blob_sha": "76e73edb425a30cda39c94275ee193914a319fb4"
+          "name": "fixed-fejer-paired-halfwave-bhalf-pure-complete-ready.json"
         },
         "complete_parameter_delivery_record": {
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-complete-parameter-delivery.json",
-          "bytes": 23548,
-          "sha256": "ed050212100d597aa6e43af283aad16ad46a7819f73b2db32e4c21e2ce76c05d",
-          "git_blob_sha": "6e42ab000ab2f74a4628bf340669c23bace8a410"
+          "$wf": 330,
+          "$fo": 9
         },
         "actual_complete_scientific_final_report_sha256": null,
         "actual_final_checkpoint_sha256": null,
@@ -719,10 +627,8 @@
         "official_status_at_indicated_record": "in_progress",
         "official_conclusion_at_indicated_record": null,
         "complete_actual_start_and_source_record": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run23-complete-restoration-continuation-bhalf-launch-and-continuation.md",
-          "bytes": 27687,
-          "sha256": "a573492ba1c1ab046ae02dd6b31e55db9d4285968e8002bbbb76ef84f3b6ee0f",
-          "git_blob_sha": "be1f8bc8f9bd4125b78f32476393fc1bcbc9dbc3",
+          "$wf": 426,
+          "$fo": 7,
           "fixed_publication_commit": "e1bf250dbd6b7665aaec9bec1cac44cbea5d63e5"
         },
         "source_mechanism": "original fullwave plus restoration continuation policy; 138 roles and 19 runtime files",
@@ -751,24 +657,21 @@
         "actual_observed_accepted_directions": 0,
         "last_original_index_observed_utc": "2026-11-28T02:31:05Z",
         "complete_original_index": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-public-actions-46096380016-1.md",
-          "bytes": 61652,
+          "$wf": 427,
+          "$fo": 10,
           "sha": "9fa91d6ed1710f4ba425c92cfb41866b356386dc",
-          "sha256": "4c449672d1c4680dc9092fbf5709b2c451f82c582156439fb8141630a87e769a",
           "fixed_commit": "17ed6ccae50001659c1bb8cf549075a538778f65",
           "ref": "17ed6ccae50001659c1bb8cf549075a538778f65"
         },
         "complete_original_input_returns": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-public-actions-46096380016-1-part-001.md",
-          "bytes": 16607,
+          "$wf": 428,
+          "$fo": 11,
           "sha": "c1e68f6d4819b1fdf4f4668d11e14570c93016ed",
-          "sha256": "abfac2cecef0c019439b3ce6c5cbff5bb273009907fea2992b182ffde185adbd",
           "ref": "17ed6ccae50001659c1bb8cf549075a538778f65"
         },
         "complete_own_launch_and_observation_note": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run24-complete-halfwave-five-eighths-launch-and-continuation.md",
-          "bytes": 28755,
-          "sha256": "82fa3975277dd992c59020b79688583ff3ed483cf6e46b48bfea030f66f4ca63",
+          "$wf": 429,
+          "$fo": 12,
           "sha": "720e4210887ced9290c9a3bbda81ba088e0c489a",
           "fixed_publication_commit": "c6e8f2382ee96344fc4215875efbc558e6fd8f41"
         },
@@ -796,42 +699,35 @@
         "actual_observed_accepted_directions": 0,
         "last_original_index_observed_utc": "2026-11-28T03:05:29Z",
         "complete_original_index": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-public-actions-46099929359-1.md",
-          "bytes": 43021,
+          "$wf": 430,
+          "$fo": 13,
           "sha": "fcd0e4c6ff808f6060e97a68dadad7279af10ab9",
-          "sha256": "27f717a48869e0f2c26737d645ad3a2b6a0d9008b3f1b1003168a7e73c0ae064",
           "ref": "4e37ab47ceeb4d753297742a00b077d28baeb71e",
           "fixed_commit": "4e37ab47ceeb4d753297742a00b077d28baeb71e"
         },
         "complete_original_input_returns": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-public-actions-46099929359-1-part-001.md",
-          "bytes": 16607,
+          "$wf": 431,
+          "$fo": 13,
           "sha": "b77a136e0c5aee403152e46b6ecc32d1de224d37",
-          "sha256": "52d95b858d41f856836e745354b4466eaf44abec9a0f1dd3d5db2b4fb9c1ad5f",
           "ref": "4e37ab47ceeb4d753297742a00b077d28baeb71e",
           "fixed_commit": "4e37ab47ceeb4d753297742a00b077d28baeb71e"
         },
         "complete_own_launch_and_observation_note": {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run25-complete-halfwave-curvature-cache-launch-and-continuation.md",
-          "bytes": 31327,
-          "sha256": "69637ac27b9e1de935812694eaf068c23137eb3bb858b91e17b19dff58ee1984",
+          "$wf": 432,
+          "$fo": 12,
           "sha": "bdd2782c1edf497c94351a9e6d688e156b1505dd",
           "fixed_publication_commit": "640a7190035b86bbdbc12bce3d39b8bf183989d0"
         },
         "complete_scientific_parameter_record": {
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-science-complete-ready.json",
-          "bytes": 72494,
-          "sha256": "3b26dda806f4a70a28c31721c2b27e9a228e53579864b32754701d68fb7eedcd",
+          "$wf": 406,
+          "$fo": 0,
           "sha": "d125adb6de02b975d29d428886a9230e01731d59",
-          "git_blob_sha": "d125adb6de02b975d29d428886a9230e01731d59",
           "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
         },
         "complete_pure_parameter_record": {
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-pure-complete-ready.json",
-          "bytes": 58591,
-          "sha256": "8a52cf078f41e5d9b6081fbd41ca601b207646cabb6e34b53b4865a59d6e1e62",
+          "$wf": 409,
+          "$fo": 0,
           "sha": "f4a8af980ed367180148407da7e878ec337a38bd",
-          "git_blob_sha": "f4a8af980ed367180148407da7e878ec337a38bd",
           "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"
         },
         "scientific_complete_report_sha256": null,
@@ -845,32 +741,26 @@
     ],
     "added_halfwave_parent_external_peer_objects_preserved": {
       "complete_file": {
+        "$wf": 331,
+        "$fo": 6,
         "role": "science",
-        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json",
-        "bytes": 94317,
-        "sha256": "f60ce7bc9c0a6392a84fe73f5a9fcdf347ad294add8066c57233003389a0818d",
-        "git_blob_sha": "a8348cd238af32a441ebd5c63bc913cb6157891b"
+        "name": "fixed-fejer-paired-halfwave-bhalf-science-complete-ready.json"
       },
       "json_pointer": "/halfwave_added_external_peer_records"
     },
     "all_original_eleven_pairs_from_complete_run24_binding_retained": true,
     "complete_previous_peer_binding": {
+      "$wf": 407,
+      "$fo": 2,
       "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-      "bytes": 47684,
-      "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-      "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
       "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
     },
     "all_original_twelve_pairs_from_complete_run25_binding_retained": true,
     "whole_current_prior_peer_objects": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/complete_peer_responsibilities",
@@ -885,30 +775,24 @@
         "run_attempt": 1,
         "declared_driver_source_sha256": "e1d3b06875496ba2555d20e2e1e96bfa92c420c15dc7276788160b44fca337cd",
         "complete_original_evidence": {
-          "name": "2026-11-28-run26-complete-r725-cutoff-launch-and-continuation.md",
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run26-complete-r725-cutoff-launch-and-continuation.md",
-          "bytes": 59709,
-          "sha256": "9308c531a5208aada7876c8549fb2e2c6f15b28b12ff8be0b3ecabf778c5cc6d",
-          "git_blob_sha": "db2e8bfe7b8071577f0193dd3862e1e53ebd6f72"
+          "$wf": 433,
+          "$fo": 5,
+          "name": "2026-11-28-run26-complete-r725-cutoff-launch-and-continuation.md"
         },
         "complete_original_evidence_scope": "Whole original note including official run/job, both real inputs, all appended own-point observations, missing values and errors; none is a run29 input or conclusion.",
         "official_evidence_json_fence_index": 0,
         "all_note_blocks_and_prose_retained": true,
         "evidence_body_rewritten": false,
         "complete_actual_original_science_parameters": {
+          "$wf": 413,
+          "$fo": 2,
           "name": "fixed-fejer-r725-bhalf-science-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
-          "bytes": 72545,
-          "sha256": "fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63",
-          "git_blob_sha": "ebde4051043cfbf7524244dee27f2e85589a562c",
           "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
         },
         "complete_actual_original_pure_parameters": {
+          "$wf": 414,
+          "$fo": 2,
           "name": "fixed-fejer-r725-bhalf-pure-complete-ready.json",
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
-          "bytes": 58721,
-          "sha256": "29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf",
-          "git_blob_sha": "b3d57832327fccecf3afb4f211006125f331e271",
           "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
         },
         "current_role": "external historical evidence and unknown final/typed responsibility only",
@@ -923,18 +807,14 @@
         "run_attempt": 1,
         "declared_driver_source_sha256": "e1d3b06875496ba2555d20e2e1e96bfa92c420c15dc7276788160b44fca337cd",
         "complete_declared_parent_source_binding": {
-          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-current-complete-runtime-binding.json",
-          "bytes": 57985,
-          "sha256": "f7ef58856c06e66b5450b0e745c98fc92ecc2f1bf69b0b3a2f06827a7be9e82b",
-          "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984",
-          "git_blob_sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
+          "$wf": 408,
+          "$fo": 1,
+          "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"
         },
         "complete_original_evidence": {
-          "name": "2026-11-28-run27-complete-r725-five-eighths-launch-and-continuation.md",
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run27-complete-r725-five-eighths-launch-and-continuation.md",
-          "bytes": 31932,
-          "sha256": "0aba4962e2c3712d407678da4e64a8f7d38053664e7278bd55a4d68750336bb7",
-          "git_blob_sha": "ed1a598ba18f06cd4f663265f52fef60510388ea"
+          "$wf": 434,
+          "$fo": 5,
+          "name": "2026-11-28-run27-complete-r725-five-eighths-launch-and-continuation.md"
         },
         "complete_original_evidence_scope": "Whole original R725 five-eighths launch and official run/job record; its different width and actual source remain original.",
         "official_evidence_json_fence_index": 1,
@@ -958,12 +838,10 @@
   "complete_display_correspondence": {
     "complete_original_display": {
       "complete_file": {
+        "$wf": 333,
+        "$fo": 6,
         "role": "display",
-        "name": "fixed-fejer-paired-halfwave-bhalf-complete-display-correspondence.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-complete-display-correspondence.json",
-        "bytes": 30196,
-        "sha256": "472e385c78f39a2b3bb582a162b642e2e349696708aa8b3d130e0a1fa2c8403c",
-        "git_blob_sha": "4d15d836b40ba5547542e7468dfe0aff52d07934"
+        "name": "fixed-fejer-paired-halfwave-bhalf-complete-display-correspondence.json"
       },
       "json_pointer": ""
     },
@@ -1073,11 +951,9 @@
     "queue_and_index_limit": 95000,
     "complete_immediate_display": {
       "complete_file": {
+        "$wf": 407,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-parameter-binding.json",
-        "bytes": 47684,
-        "sha256": "5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb",
-        "git_blob_sha": "b81215714615e663d537f7d0d8c7341aadb453c9",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "json_pointer": "/complete_display_correspondence",
@@ -1085,12 +961,10 @@
     },
     "all_original64_pairs_unchanged_except_output_namespace": true,
     "actual_current_scalar_observer": {
+      "$wf": 319,
+      "$fo": 14,
       "role": "scalar_progress",
       "name": "fixed_fejer_complete_geometry_location_progress.py",
-      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_complete_geometry_location_progress.py",
-      "bytes": 42637,
-      "sha256": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-      "git_blob_sha": "bad0be021443e7fa7a8fbfe4ee473f3e05ccadad",
       "shared_previously_published": true
     }
   },
@@ -1127,11 +1001,9 @@
   "complete_steps_preservation": {
     "science": {
       "parent": {
+        "$wf": 413,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-science-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
-        "bytes": 72545,
-        "sha256": "fb33c7620b05193b54e38a39e97f7efc0fa7149bcbc720d04db1c041aeda0d63",
-        "git_blob_sha": "ebde4051043cfbf7524244dee27f2e85589a562c",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "parent_json_pointer": "/steps/0",
@@ -1143,11 +1015,9 @@
     },
     "pure": {
       "parent": {
+        "$wf": 414,
+        "$fo": 2,
         "name": "fixed-fejer-r725-bhalf-pure-complete-ready.json",
-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-pure-complete-ready.json",
-        "bytes": 58721,
-        "sha256": "29254c1a4a08cbb508266d9ac4c88178a6a7e2b5413428d31461056fe8939ccf",
-        "git_blob_sha": "b3d57832327fccecf3afb4f211006125f331e271",
         "fixed_publication_commit": "f44e6c09210e7b616775a966ce89b03ccda25b9d"
       },
       "parent_json_pointer": "/steps/0",
@@ -1156,5 +1026,129 @@
       "live_fields": 0,
       "numeric_changes": []
     }
+  },
+  "inline_whole_file_identity_projections": {
+    "schema": "whole-file-identity-projections-v1",
+    "path": "computations/fixed-fejer-r726-bhalf-complete-parameter-binding.json",
+    "table": {
+      "inline_shared_identity_columns": "whole-file-reference-records-v1"
+    },
+    "hash_table": {
+      "inline_shared_identity_columns": "run10-whole-source-file-identities-v1"
+    },
+    "orders": [
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha",
+        "fixed_publication_commit"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha"
+      ],
+      [
+        "name",
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha",
+        "fixed_publication_commit"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "git_blob_sha",
+        "publication_commit"
+      ],
+      [
+        "path",
+        "name",
+        "bytes",
+        "sha256",
+        "git_blob_sha"
+      ],
+      [
+        "name",
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha"
+      ],
+      [
+        "role",
+        "name",
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha",
+        "fixed_publication_commit"
+      ],
+      [
+        "path",
+        "fixed_commit",
+        "bytes",
+        "sha256",
+        "git_blob_sha"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha",
+        "sha256",
+        "fixed_commit",
+        "ref"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha",
+        "sha256",
+        "ref"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha256",
+        "sha",
+        "fixed_publication_commit"
+      ],
+      [
+        "path",
+        "bytes",
+        "sha",
+        "sha256",
+        "ref",
+        "fixed_commit"
+      ],
+      [
+        "role",
+        "name",
+        "path",
+        "bytes",
+        "sha256",
+        "git_blob_sha",
+        "shared_previously_published"
+      ]
+    ]
   }
 }
