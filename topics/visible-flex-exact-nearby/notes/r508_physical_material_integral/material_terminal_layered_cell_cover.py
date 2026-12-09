@@ -43,15 +43,15 @@ def plan(root,out):
     for job in rows(f'runs/{RESUME}/jobs','jobs'):
         m=re.match(r'segments \((-?1), (\d+),',job['name'])
         if m and job['conclusion']=='success':complete.add(tuple(map(int,m.groups())))
-    # Pin every already certified range to the latest 3181-element cover.
+    # Pin every already certified range to the latest 3352-element cover.
     # The old four costs and the separately recorded cell 2032 stay distinct.
     cache=root.parent/'original-cover-cache';cache.mkdir(exist_ok=True,parents=True)
-    cover=blob([16248202563,'sha256:442568d1f4cd15e43be6bf9af71900bac3dcb0ad20823a07a3b17a7a7d004d77'],cache)
+    cover=blob([16248538476,'sha256:3fd750460b9d410af7d5a46e69ca98db5cf11d933487debfa0e377029045dd72'],cache)
     with zipfile.ZipFile(cover) as z:
         old=json.loads(z.read('coverage.json'))
     fixed={part:(aid,'sha256:'+digest) for part,aid,digest in old['source']}
     known=set(old['indices'])
-    if len(fixed)!=79 or len(known)!=3181 or 2032 in known:
+    if len(fixed)!=83 or len(known)!=3352 or 2032 in known:
         raise ValueError('unexpected collected first layer')
     own=int(os.environ['GITHUB_RUN_ID']);existing={}
     # Every earlier canonical archive contains a complete verified intersection.
