@@ -111,14 +111,20 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
             _,ids,weight=marks.lower(X,Y,sign,seeds)
         else:
             ids,weight=frozen[k]
-        val,R,b=marks.align(X,Y,ids,weight,sign);d=np.sqrt(val)
+        tau=cfg.get('signed_quaternion_smoothing',0.)
+        if tau:
+            from r940_smooth_both_signed_rigid_motion_lower_bounds_by_quaternion_log_trace_exp import signed_lower
+            d,gx,gy,_=signed_lower(X,Y,ids,weight,sign,tau,need_grad)
+        else:
+            val,R,b=marks.align(X,Y,ids,weight,sign);d=np.sqrt(val)
+            if need_grad:
+                err=X[ids]@R+b-Y[ids]
+                f=weight[:,None]*err/d
+                gx=np.zeros_like(X);gy=np.zeros_like(Y)
+                gx[ids]=f@R.T;gy[ids]=-f
         choices.append((ids,weight))
         if not need_grad:
             responses.append((float(d),None,None));continue
-        err=X[ids]@R+b-Y[ids]
-        f=weight[:,None]*err/d
-        gx=np.zeros_like(X);gy=np.zeros_like(Y)
-        gx[ids]=f@R.T;gy[ids]=-f
         n=len(x);load=gx[:n].copy()
         np.add.at(load,i1,marks.compensate(gy[:n],-phase1))
         direct=scatter_world(w,p,load[:,None,:],slice(0,1))
@@ -222,6 +228,8 @@ def geometry(w,j,cfg,sh):
     rep=dict(diameter=D,radius=rho,focal=fc,cap_focal=float(rho*abs(met['curv']).max()),
         fixed_shell_focal=rho/cfg['stationary_rounding'],ball=ordinary,vertical_ring_contact=hit,
         rank=float(met['area'].min()),minimum_y=float(P[:,1].min()))
+    ip,jp=np.unravel_index(abs(met['curv']).argmax(),met['curv'].shape)
+    rep['focal_material']=[float(w.r[ip]),float(w.t[ip]),int(jp)]
     rep['defect']=max(0.,fc-cfg['safe_focal'])+max(0.,4*max(ordinary,hit)/rho-1.e-6)
     return met,rep,chords,contacts
 
@@ -261,14 +269,23 @@ def propose(w,j,p,co,met,g,chords,contacts,sh,cfg,keep,trust,h,grad,signed):
 def main():
     cp,rp,wp,uf,out=map(Path,sys.argv[1:]);out.mkdir(exist_ok=True)
     cfg=json.loads(cp.read_text());sha=hashlib.sha256(wp.read_bytes()).hexdigest()
-    if sha!=cfg['world_sha']:raise ValueError('wrong world')
     raw=np.load(wp);p=raw['pose'].copy();co=raw['coefficients'].copy();base=raw['base_coefficients']
     ref=disk.FastProfile(rp,cfg['reference_parameters']);fixed=HighExcessDensity(ref.true)
-    fields=np.load(uf)
-    if str(fields['predecessor'])!=sha:raise ValueError('cached harmonic source mismatched')
-    cache=cfg['completed_cached_gram_price']
-    if abs(fixed.center-cache['whole_thick_reference_center_density'])>1e-7:raise ValueError('reference recovery')
-    print('RESTORED_PREVIOUSLY_RETURNED_COMPLETE_GRAM',sha,cfg['cached_price_run'],flush=True)
+    if 'new_single_parent' in cfg:
+        expected=cfg['new_single_parent']
+        if (str(raw['predecessor'])!=expected['previous_world'] or not bool(raw['independent'])
+               or len(json.loads(str(raw['history'])))!=expected['physical_steps']
+               or float(raw['stationary_shell_radius'])!=cfg['stationary_rounding']):
+            raise ValueError('returned actual single-lid parent')
+        cache=json.loads(str(raw['harmonic']))
+        print('EXACT_NEW_SINGLE_CAP_INPUT',sha,expected['artifact'],cache['rms'],flush=True)
+    else:
+        if sha!=cfg['world_sha']:raise ValueError('wrong world')
+        fields=np.load(uf)
+        if str(fields['predecessor'])!=sha:raise ValueError('cached harmonic source mismatched')
+        cache=cfg['completed_cached_gram_price']
+        if abs(fixed.center-cache['whole_thick_reference_center_density'])>1e-7:raise ValueError('reference recovery')
+        print('RESTORED_PREVIOUSLY_RETURNED_COMPLETE_GRAM',sha,cfg['cached_price_run'],flush=True)
     def geomgrid(specs):
         pts=[ref.bank(*spec) for spec in specs]
         r,t=(np.concatenate(x) for x in zip(*pts));return branch.state(ref,cfg,base,r,t)
@@ -278,19 +295,22 @@ def main():
     def tensor(spec):
         n,m=spec;mesh,N=disk.polar_mesh(ref,n,m)
         return mesh,N,m,disk.inner_disk(m),branch.state(ref,cfg,base,*mesh[:2]),central_gradients(m)
-    def ev(grid,pp,cc,gradient=False,choices=None):
-        return full.evaluate(*grid,pp,cc,cfg,gradient,choices,marker_price=full_marks,fixed_density=fixed)
+    def ev(grid,pp,cc,gradient=False,choices=None,capture=None):
+        return full.evaluate(*grid,pp,cc,cfg,gradient,choices,marker_price=full_marks,fixed_density=fixed,solution_capture=capture)
     def ratio(h,g):return min(h['true_signed_mark_witness'])/g['diameter']
     def value(h,g):
         return cfg['geometry_weight']*g['defect']+np.sqrt(h['merit'])+cfg['harmonic_macro_weight']*max(0.,cfg['harmonic_macro_target']-ratio(h,g))
     sh=shell(96);bank=geomgrid(cfg['geometry_banks']);hf=tensor(cfg['training_mesh'])
     j=bank.evaluate(p,co);met,g,chords,contacts=geometry(bank,j,cfg,sh)
     keep=[set() for _ in range(4)];trust=cfg['physical_trust'];start=time.monotonic();history=[]
-    def save(h,chosen,independent=False):
+    def save(h,chosen,independent=False,capture=None):
         np.savez_compressed(out/'actual-single-moving-lid-at-the-fixed-thick-high-excess-metric.npz',
             predecessor=sha,pose=p,coefficients=co,base_coefficients=base,history=json.dumps(history),
             fixed_reference_sha=cfg['reference_parameters_sha'],stationary_shell_radius=cfg['stationary_rounding'],
             harmonic=json.dumps(h),geometry=json.dumps(g),cached_predecessor_price=json.dumps(cache),
+            harmonic_correction=np.empty(0) if capture is None else capture['v'],
+            grid_n=0 if capture is None else cfg['independent_mesh'][0],grid_m=0 if capture is None else cfg['independent_mesh'][1],
+            physical_coefficients_sha256=hashlib.sha256(p.tobytes()+co.tobytes()+base.tobytes()).hexdigest(),
             independent=independent,plus_ids=chosen[0][0],plus_weights=chosen[0][1],minus_ids=chosen[1][0],minus_weights=chosen[1][1])
     for step in range(cfg['max_steps']):
         if time.monotonic()-start>cfg['direction_seconds']:break
@@ -329,9 +349,10 @@ def main():
     del hf,bank,j,met
     f=geomgrid(cfg['independent_banks']);sj=shell(160);_,g,_,_=geometry(f,f.evaluate(p,co),cfg,sj)
     del f
-    h,choice,_=ev(tensor(cfg['independent_mesh']),p,co)
+    capture={}
+    h,choice,_=ev(tensor(cfg['independent_mesh']),p,co,capture=capture)
     print('INDEPENDENT_TRUTH_SINGLE_LID_FIXED_THICK_REFERENCE',len(history),json.dumps(g),json.dumps(h),ratio(h,g),flush=True)
-    save(h,choice,True)
+    save(h,choice,True,capture)
 
 
 if __name__=='__main__':main()

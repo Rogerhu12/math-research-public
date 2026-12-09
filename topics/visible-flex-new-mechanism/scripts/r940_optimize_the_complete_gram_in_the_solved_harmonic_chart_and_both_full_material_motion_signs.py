@@ -169,10 +169,11 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
     return responses,choices,float(error)
 
 
-def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_price=None,fixed_density=None):
+def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_price=None,fixed_density=None,solution_capture=None):
     r,theta,quad,vid,B,DB=mesh
     F=w.evaluate(p,co)[:,1:3]
     def reduced(area,inv,factor,v,U,grad):
+        if solution_capture is not None:solution_capture['v']=v.copy()
         aw=area*quad
         C0,Cr,Ct=central
         _,_,uc0,wi=inner
