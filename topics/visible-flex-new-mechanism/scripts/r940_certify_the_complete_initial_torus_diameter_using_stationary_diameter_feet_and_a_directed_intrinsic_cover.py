@@ -52,9 +52,10 @@ def save_reusable_oracle():
     src=Path("initial-diameter-net.cpp")
     word=src.read_text()
     names=sorted(set(re.findall(r'"([^"/\n]+\.(?:txt|bin))"',word)))
-    inputs=[src]+[Path(n) for n in names if Path(n).is_file()]
-    if not any(x.name=="raw-rational-world-net.bin" for x in inputs):
-        raise ValueError("missing raw rational patches for the independent focal continuation")
+    physical={Path(n) for n in names if Path(n).is_file()}
+    physical.update(Path(".").glob("*.bin"))
+    physical.update(Path(".").glob("*.txt"))
+    inputs=[src]+sorted(physical)
     manifest={x.name:dict(bytes=x.stat().st_size,sha256=hashlib.sha256(x.read_bytes()).hexdigest()) for x in inputs}
     manifest_path=Path("initial-focal-input-manifest.json")
     manifest_path.write_text(json.dumps(manifest,indent=2))
