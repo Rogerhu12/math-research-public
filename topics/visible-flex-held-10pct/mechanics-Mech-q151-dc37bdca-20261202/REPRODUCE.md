@@ -10,7 +10,7 @@ H150/D150、PA12 E=1300 MPa、ν=.38及几何非线性、材料线弹性Koiter�
 
 ## 当前源的恢复顺序
 
-既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的114份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
+既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的151份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
 
 三个当前恢复器与注册表分别为scripts/restore_registered_historical_reception_sources_4f20805d.py及parameters/registered_historical_reception_source_locations_4f20805d.json、scripts/restore_registered_historical_reception_sources_page2_4f20805d.py及parameters/registered_historical_reception_source_locations_page2_4f20805d.json、scripts/restore_registered_historical_batch_records_page3_4f20805d.py及parameters/registered_historical_batch_record_locations_page3_4f20805d.json。各固定源与此前全部签名以[截至556完整说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)及本次实际Step6源码为准。当前科学actual/restore与正在消费的物理源不改写为位置。数值输入进一步按各自原reader的完整签名核验。
 
@@ -68,4 +68,10 @@ master本批唯一job measure-H080-sync657-same48-field-positive16-32-and-saved-
 
 两附属统计仅读已有数组，分别保存available、实际error或observations；任何缺失不填猜值。核心当前点、740成员、规则、frame、uniform/rectangle payload仍强验，不能因附属统计失败放宽。既有652坐标norm不是实际657系数或采样位移；映射重放只报告真实差，未做新接受步。原2e−5和2%不增加矩阵条件数或旧低阶驻定门。
 
-preload表23423→24874 B，SHA a34c929d…，只有第11项新worker；原10项与native路径完整不变。helper保持8360 B，仅REQUEST表SHA变为9689d54a…版本。原Step5/Step6流程无新增旁路。两561物理工作继续；REPORT仍以已实际回收的48步为准。逐件bytes/SHA/blob及逆改核对见[563来源](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json)。
+preload表23423→24874 B，SHA a34c929d…，只有第11项新worker；原10项与native路径完整不变。helper仍8360 B，文件SHA为9689d54a…；仅将REQUEST中的表SHA换为a34c929d…。原Step5/Step6流程无新增旁路。两561物理工作继续；REPORT仍以已实际回收的48步为准。逐件bytes/SHA/blob及逆改核对见[563来源](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json)。
+
+## 564：历史源记录114→151
+
+本批37件旧Q1–5根级JSON均与固定dd403dbb…原文逐长度/SHA256/Git blob核同；位置表46337 B/80497dce…，恢复器14794 B/b241884a…。旧114行和三项entry_sources逐字保持，新增37个确切basename，反向去掉新名并恢复表两常量即原helper。仍只git restore --worktree，不执行旧读取器或重算已接受结果；索引保留位置。当前科学actual/restore及563正矩形脚本/参数保持，完整三签见[564来源](notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json)。
+
+563实际run48319388235/job148357542866，输入Step5成功、恢复Step6于14:04:57 UTC开始。actual16/32尚空；作业启动不能当作精度通过。

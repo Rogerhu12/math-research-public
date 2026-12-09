@@ -73,3 +73,9 @@ H060新afa8bfb6…从545完整4436块和78原输入继续；c1f3d7ae…先保存
 原native selector仅从6f7d9c85…行克隆第11项、替新worker身份；原original_frames/compliant_native/15734418475.zip、registration与path_sources全同，旧10行序列化逐字保持。helper仅更新表SHA。root与447分别整读源码，核原循环、捕获时序与optional差分；本地Python不可用，不声称已编译/运行。原生13:59:46 UTC仍在pwd执行前失败，下一14:31:46。
 
 561两原物理job已进Step7：H4自13:49:29、H6自13:52:43；13:59:17实查仍运行。563单独派同点观察，不重启这两项。原2e−5、相邻2%、已受源/面比较保持。[563源码与审阅](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json)。
+
+## 564 — 原结果位置与实际观测执行
+
+563已推20793caab2dbd3eb1382bc8a6518662d4169a330；实际run48319388235/job148357542866，Step5于14:04:57 UTC成功，Step6同秒开始，16/32结果尚未产生。原561两job与其余接触运行继续，未重启。下一本作业由同一监看者14:25核初启，557两案14:10原窗保持。
+
+为真实输出留出空间，另37份闭合Q1–5根级JSON正文380444 B仍固定dd403dbb90088c9af8428efa49d846a727eeb37c；562当前树逐bytes/blob相同，37件整文均核SHA256，26份当前文档/源码的确切basename检查零直接引用。原114条与三项entry_sources不动，第三页151条；helper增加37确切名及表两常量，逆改恢复原12394 B/180474eb…。实际净减345415 B，当前contact actual/restore不动，没有新积分或平衡。主清单保持563。[564来源](notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json)。

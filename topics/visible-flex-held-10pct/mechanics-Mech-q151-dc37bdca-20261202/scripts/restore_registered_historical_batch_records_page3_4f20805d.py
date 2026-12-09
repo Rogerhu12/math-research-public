@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 35274
-REGISTRY_SHA256 = "acabf7d8b46fd0481b99beacd632a88e0c27ea6733997ee48a9f44cce30fc395"
+REGISTRY_BYTES = 46337
+REGISTRY_SHA256 = "80497dce18f8cd3ab8ee3221813f8bf66b1611e8dd98650944d9f654d49c8ab3"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -110,6 +110,43 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
     "F90_source_span_returned_4f20805d.json",
     "free_shell_actual_L2_other_thickness_zero_ray_signs_4f20805d.json",
     "free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+    "D150_H080_archive_returned_4f20805d.json",
+    "D150_h060_actual_zero_connections_received_4f20805d.json",
+    "H060_L2_fixed_125_summary_4f20805d.json",
+    "H060_canonical_two_actual_prefixes_received_4f20805d.json",
+    "H060_five_actual_half_amplitudes_L2_L3_4f20805d.json",
+    "H060_five_half_fields_joint_material_virtual_work_received_4f20805d.json",
+    "H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+    "H150_h010_actual_terminal_budget_4f20805d.json",
+    "H150_h020_L2_125_actual_zero_connections_4f20805d.json",
+    "H150_h040_L2_125_actual_zero_connections_4f20805d.json",
+    "H150_h040_actual_terminal_budget_received_4f20805d.json",
+    "H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+    "H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json",
+    "amplitude_H060_L2_actual_active_phase45_received_4f20805d.json",
+    "amplitude_H060_true_L2_zero_arc_45_to_135_received_4f20805d.json",
+    "fold_source_a90_K33_G3_received_4f20805d.json",
+    "free_paths_H150_h060_K17_readback_audit_4f20805d.json",
+    "free_shell_D150_K25_and_two_native_folds_received_4f20805d.json",
+    "free_shell_D150_fixed15_source_angular_received_4f20805d.json",
+    "free_shell_H010_K41_F3p75_theta256_received_4f20805d.json",
+    "free_shell_H010_actual_F1p875_extended_phase_density_received_4f20805d.json",
+    "free_shell_H010_phase5_F1p875_actual_K49_received_4f20805d.json",
+    "free_shell_H010_registered_F1p875_actual_Gauss_sampler_received_4f20805d.json",
+    "free_shell_H060_K17_axes_summary_4f20805d.json",
+    "free_shell_H060_full90_K21_K25_source_4f20805d.json",
+    "free_shell_H060_full90_K33_source_receipt_4f20805d.json",
+    "free_shell_H060_full90_K41_source_receipt_4f20805d.json",
+    "free_shell_H060_full90_real_L2_to_broad_L3_received_4f20805d.json",
+    "free_shell_H150_actual_four_all_i1_to2_corrected_received_4f20805d.json",
+    "free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.json",
+    "free_shell_fold_K25_local_delta_4f20805d.json",
+    "free_shell_fold_a30_original48_actual_K65_received_4f20805d.json",
+    "free_shell_fold_a45_original48_actual_K65_received_4f20805d.json",
+    "free_shell_fold_a60_original48_actual_K65_received_4f20805d.json",
+    "free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json",
+    "free_shell_frozen_thickness_4f20805d.json",
+    "free_shell_nested_smoke_4f20805d.json",
 ))
 
 def require(ok, reason):

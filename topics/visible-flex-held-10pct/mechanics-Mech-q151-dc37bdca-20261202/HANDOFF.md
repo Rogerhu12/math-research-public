@@ -1,12 +1,12 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [563来源](notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json) · [复现](REPRODUCE.md)。
+完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [564来源](notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json) · [复现](REPRODUCE.md)。
 
 ## 当前实场：657局部源精度
 
 560实际交付全部24原JSON790151 B，固定ba0b99d6278c967de177742026d2da4fc3e5dc5f；original actual73038 B/9e024573…、restore2114 B/811e5fb6…。原42步前缀同，现48步x5852964f…/d53eb2f…，当前uniform2218/2218、矩形95/95全，r8=.6487354209719322/r4=2.5523487921133885；总势.19070503914359657 J，幅比.11075793250110479，每指9.983076108405823/9.98329067284567 N。仍未驻，source/face/common-middle未关，不替代原654接受量。
 
-4→8投影差1.903613，i42即有相近差，不能归因于之后TOTAL。i43普通势能相减仅一个ULP；原接受记录不改，不冒称独立配对功。i48七完整候选拒绝，末α4.056390147169236e−10的另点2218+21/95保留。563新2e9bf0f4…脚本在同一当前48点复用uniform和原节点基线，仅补95正矩形16/32并保存新rule/owner；主清单已提供唯一观察job，实际run/结果待回读，不机械先跑完机器零i48。原H/W/δ的已存代数特征可用于定位，不新增全谱验收。
+4→8投影差1.903613，i42即有相近差，不能归因于之后TOTAL。i43普通势能相减仅一个ULP；原接受记录不改，不冒称独立配对功。i48七完整候选拒绝，末α4.056390147169236e−10的另点2218+21/95保留。563新2e9bf0f4…脚本在同一当前48点复用uniform和原节点基线，仅补95正矩形16/32并保存新rule/owner；实际run48319388235/job148357542866已建立，Step5成功、Step6自14:04:57，数值结果待回读，不机械先跑完机器零i48。原H/W/δ的已存代数特征可用于定位，不新增全谱验收。
 
 ## 561完整物理续算与其它运行
 
@@ -20,7 +20,7 @@ H6已有558观察固定a3d2f5d…，24026 B/e304dfc6…；六姿态最大1.33193
 
 R36完整JSON固定41a356c93edf0d41f3745b79480ba6abe12a1f45，results/runs/48067951205/extension-36-rules-refresh/output/rules.json，1548 B/27809c9e…。公开/私有实际pull13:43:59.382842/13:44:03.419592 UTC，三README未变。下一14:23:59.382请求job148343539342，期限14:43:59.382。原生13:59:46仍不可用，pwd未执行；下一14:31:46。
 
-第三页74→114，另40历史结果正文893151 B固定dd403dbb…，净减860090 B；原74项、三项entry_sources与第一Step6不变。新helper仅40确切basename与表两常量变化，逆改等于原9916 B/2bfff7fb…。当前科学actual/restore保持完整；563主清单仅同点正矩形观察；561两原物理job继续，不重新派同一场。旧日志与复现说明入口保持；15核心helper固定29260934c5d67347a6234977bf6498b9c2f03714的notes/transport_helpers_after_tool_context_reset_4f20805d.json。
+第三页当前151条；564再将37历史根级正文380444 B保留固定dd403dbb…，净减345415 B；原114项、三项entry_sources与第一Step6不变。新helper14794 B/b241884a…、表46337 B/80497dce…；仅37确切basename与表两常量变化，逆改等于原12394 B/180474eb…。当前科学actual/restore保持完整；563主清单仅同点正矩形观察；561两原物理job继续，不重新派同一场。旧日志与复现说明入口保持；15核心helper固定29260934c5d67347a6234977bf6498b9c2f03714的notes/transport_helpers_after_tool_context_reset_4f20805d.json。
 
 所有新数以实际run/job/提交与文件三签为准。小整件UTF8经集成，数组只留Actions/生成脚本/哈希，非快进按真实main重合，不强推。
 
@@ -29,3 +29,5 @@ R36完整JSON固定41a356c93edf0d41f3745b79480ba6abe12a1f45，results/runs/48067
 新worker27127 B/2e9bf0f4…、plan2837 B/290f570a…、job596 B/a377a85f…已整读，原740永久副本和scratch分开。旧uniform、4/8和优化器入口禁止；真实geometry上下文安装后才捕获new_space，原fresh构造后、initial measure前返回观察。可选H650/方向数组统计分别available/error；主48/740/frame/95域来源仍强验。原H650不是当前耦合切线，采样物理位移留null。
 
 native selector第11行只替worker，旧10行、15734418475原ZIP路径和来源均同；表24874 B/a34c929d…，helper8360 B/9689d54a…仅REQUEST SHA变。root与447源码审阅，无本地编译/数值结果。剩余容量准备只考虑已闭Q1–5历史根级JSON，不改当前actual/restore。
+
+563由child下一14:25核初启；root不重复该job轮询。563三件源码仍2e9bf0f4…/290f570a…/a377a85f…，追加历史位置没有改变该运行的固定源。
