@@ -15,3 +15,9 @@
 令固定整导数A_n=D^{n+1}n!a_n/δ，d_n为所有p−1|n的原大split素数的p^{1+vp(n)}乘积，b_n=A_n/d_n⁴。每个研究p处全列b_n整恰等价于原C_p阶至少4，所有其他素数处均整；无条件d_n²|A_n。若h_p<4，公分母在该p的最终指数精确为(4−h_p)(1+floor log_p(N/(p−1)))−vp首系数。因此有限检测集恰给某整指数的多项式增长，无限检测集恰给log D(N)/log N趋于∞；每个检测p的整个通常主部有限。已去除移动水平分母和inert污染，尚须证明这个原公分母确实超多项式。[完整证明](results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md)。
 
 实际同步：2026-12-09 13:42:11 UTC，Actions run 48315195459 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10e341158756f2af6c27506b54ffc682d9fcd299**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1539：仅检测原ordinary证书的固定椭圆Hurwitz级数
+
+以原Néron函数J=−y/x定义H_n，实际椭圆伪测度等于Ω_p^{-1}乘经典Bernoulli伪测度加整测度，故仅平tame分支有准确一阶单位极。固定Hecke级数l₅的Dwork方程消掉全部五个Igusa因子；所得H(T)=D_zΣa_n(H_n/n)⁴zⁿ于z=l₅(T)，在每个大ordinary p整恰等价于原C_p∈X⁴。惯性位由真Lubin–Tate尺度和四个(n−1)!证明整条原有理级数无条件整。故每个新增大分母素数都是原曲线整个通常主部有限的证书；复Gevrey阶仍为4，尚须证明这条固定有理级数使用无穷不同分母素数。[完整证明](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)。
+
+实际同步：2026-12-09 13:42:14 UTC，Actions run 48315195459 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4f35498fd8cac47095ecb9da0cb5e642d7318101**；相对前次已读提交，根 README 与本课题 README diff 均为空。
