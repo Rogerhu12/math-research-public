@@ -55,6 +55,8 @@ jobs:
           blobs=[row for row in response['tree'] if row['type']=='blob']
           size=sum(row['size'] for row in blobs)
           print('E68_TOPIC_CAPACITY',json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':head,'tree':tree,'files':len(blobs),'bytes':size,'remaining':200000000-size},sort_keys=True),flush=True)
+          executions=[row for row in blobs if row['path'].endswith('/execution.json')]
+          print('E68_LARGE_EXECUTION_METADATA',json.dumps(sorted(executions,key=lambda row:row['size'],reverse=True)[:80],sort_keys=True),flush=True)
           candidates=[row for row in blobs if row['path'].endswith(('.log','.txt'))]
           print('E68_EXISTING_TEXT_LOG_CANDIDATES',json.dumps(sorted(candidates,key=lambda row:row['size'],reverse=True)[:16],sort_keys=True),flush=True)
           phase=[row for row in blobs if row['path'].startswith('data/phase_ring_continuation/') and row['size']>100000]
