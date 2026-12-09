@@ -1,5 +1,5 @@
 {
-  "entry": "entire_ambient_joint_world_and_fixed_tensor_certificate.py",
+  "entry": "embedded_torus_realizable_metric.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -744,13 +744,21 @@
     "entire_ambient_joint_world_and_fixed_tensor_certificate.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_motions_and_the_global_ambient_map_after_the_four_joint_world_and_tensor_steps.py",
       "e1c3697f9cef3ada327bd4bd9792db49a9c748d5"
+    ],
+    "actual_coupled_area_physics.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_true_area_normalization_on_both_the_new_registered_torus_world_and_the_shared_curvature_compatible_metric_while_repairing_actual_tube_contacts.py",
+      "b8467dca703e15e9144448ce971998fc3604faec"
+    ],
+    "embedded_torus_realizable_metric.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compare_the_actual_area_normalized_four_step_torus_against_metrics_of_embedded_ring_tori_in_multiple_integral_markings.py",
+      "1058042b93ed29fe428098ab8fc2d457e03c56dc"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Verify the four changed world steps at all times and check their own prescribed tensor",
+  "subject": "Use explicitly embedded ring tori as comparison metrics in actual integral markings",
   "additional_previous": [
     [
       16179384245,
