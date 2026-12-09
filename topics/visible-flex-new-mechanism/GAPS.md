@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上付固定g、全相reach>0.1D₀及同相δE>0、δmat>0；有限幅0.30D₀、有效冻结精化和网格仍欠。[外突环及真材宏判据](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md)用于高经长余量的新参考；64095246只对实物48303880953首次作有限幅全三Gram及真实球足，不移其回转管。[椭圆腰464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由439物释放两对起弯距离再改25步，347×337上下Gram误.153505/.153095、两焦.981520/.981988、支持>.100893。整平分量同g；464物外环和连续管另欠。
+[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)的完整Gram独验.350089，原提案r=.29013焦1.23691。另实价全部材标，半转四正权真足下界.8970227455、同网刚姿上界.8970227466，除当前D诊断3.383985得.265079。续程c809858e释放真端姿、逐物计D/r。[紧窗全角等距支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)付同物全g、管及两正宏，.3D和有效冻结仍缺；[独立椭圆464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)保全平盘，独验上下Gram误.153505/.153095。
 
 [Hu盘独立尺度的完整判据](results/R940-flat-planar-development-rules-out-direct-amplitude-scaling-of-every-nonradial-Hu-donor-and-tests-independent-height-and-metric-scales.md)：同一非径高度与w不能同比例增幅后仍平发展。若分开缩放，非平庸第二解仅在逐点det Hess z=k det Hess u时可能，k由Dirichlet能唯一给出；此时显式单参式及正定条件也充分形成新的嵌入盘。原文未给其实际高度满足此额外条件。
 

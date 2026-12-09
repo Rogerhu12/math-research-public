@@ -113,3 +113,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 [紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上付固定g、全相reach>0.1D₀及同相δE>0、δmat>0；有限幅0.30D₀、有效冻结精化和网格仍欠。[外突环及真材宏判据](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md)用于高经长余量的新参考；64095246只对实物48303880953首次作有限幅全三Gram及真实球足，不移其回转管。[椭圆腰464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由439物释放两对起弯距离再改25步，347×337上下Gram误.153505/.153095、两焦.981520/.981988、支持>.100893。整平分量同g；464物外环和连续管另欠。 464物真实原件48300896130/art16284413605。
 
 - [闭T²双积分显式归正](results/R940-area_and_total_mean_curvature_can_be_eliminated_exactly_on_the_affine_parallel_torus_before_its_two_periods_are_returned.md)48304652759，280个实际物步，完整靶峰.988591，初末散度及真端签见证已另计；此物不转用六步厚度证。
+
+- 2026-12-09 B：[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)真32步及独立全材价已登记。程序与原工件索引见正文；仅在真实末物上联动端姿、当前处D/r。

@@ -17,7 +17,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上付固定g、全相reach>0.1D₀及同相δE>0、δmat>0；有限幅0.30D₀、有效冻结精化和网格仍欠。[外突环及真材宏判据](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md)用于高经长余量的新参考；64095246只对实物48303880953首次作有限幅全三Gram及真实球足，不移其回转管。[椭圆腰464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由439物释放两对起弯距离再改25步，347×337上下Gram误.153505/.153095、两焦.981520/.981988、支持>.100893。整平分量同g；464物外环和连续管另欠。
+[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)的完整Gram独验.350089，原提案r=.29013焦1.23691。另实价全部材标，半转四正权真足下界.8970227455、同网刚姿上界.8970227466，除当前D诊断3.383985得.265079。续程c809858e释放真端姿、逐物计D/r。[紧窗全角等距支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)付同物全g、管及两正宏，.3D和有效冻结仍缺；[独立椭圆464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)保全平盘，独验上下Gram误.153505/.153095。
 
 ## C exact jet extension
 
