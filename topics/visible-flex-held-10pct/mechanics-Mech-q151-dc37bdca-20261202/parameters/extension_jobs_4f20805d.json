@@ -1,59 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 557,
+  "batch": 558,
   "jobs": [
     {
-      "name": "H040-soft-free270-seven-steps-1082-tiles-with-K20-ancestry",
-      "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+      "name": "measure-H060-signed-M20-and-554-M28-rows-before-observing-F51-geometry",
+      "script": "measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft_free270_continue_7_steps_and_1082_tiles_with_K20_ancestry_4f20805d.json",
+        "{task}/parameters/measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.json",
         "--plan-sha256",
-        "3527196f5f009b91938db9732c9ae0252a2c292127c6e62701752a71d0157e82",
+        "0cebe1ea4801df842855a75bb92933dac489ac829538e244ccbf81366a8ffebb",
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H080-return310-eleven-steps-13-tiles-preserved-M20-frame",
-      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
-        "--request-sha256",
-        "1cca02ef1e81b4e4ea35b835ef3926dee91f1e5cd1b4229e11ae24af44c3ee55",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H040-return105-completed-total-direction-scale-records",
-      "script": "read_H040_return105_completed_total_direction_scale_records_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_return105_completed_total_direction_scale_records_4f20805d.json",
-        "--plan-sha256",
-        "79380ffdd8d595ba0ffc0dbf260c98e4f48394133d559beb60a4173e910c737e",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -61,13 +19,13 @@
       ]
     },
     {
-      "name": "receive-rules-R34-JSON-from-original-successful-archive",
-      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+      "name": "read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation",
+      "script": "read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_R34_rules_JSON_from_the_original_completed_pull_4f20805d.json",
+        "{task}/parameters/read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d.json",
         "--plan-sha256",
-        "d30ecf54410e17c66f5a04c24342dbe393178cea542f2eb8a8ae437b0b0af597",
+        "36094488bbcf0a67c3870f61f13c0f503571c842d97528c3b1b4d765a42a1977",
         "--grid-dir",
         "{grid}",
         "--out",

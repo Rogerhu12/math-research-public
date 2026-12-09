@@ -1,0 +1,95 @@
+{
+  "schema": "q151-H060-observe-archived-pose-rows-before-reconstructing-the-signed-field-v2",
+  "entry": [
+    "scripts/measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.py",
+    "df9d80a183d691659b790f75742b4e78730e83a8875f6b90dce074e5473c312f"
+  ],
+  "source_554_plan": [
+    "parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
+    "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407"
+  ],
+  "input_547": [
+    "results/runs/48267852095/extension-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes/output/H080_free_M20_copied_A_H0_inputs.json",
+    "4c2ade488fa9e90b02327eed2c5c431b537ac84d45c03899349bd17dfb9dc168"
+  ],
+  "copy_bytes": 17589,
+  "input_554": [
+    "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/output/coordinates/original_M28_target/construction.json",
+    "e17b0723928d4b4895518d835440489adc835f6e3b29e1a24cb6cf0204cec5e3"
+  ],
+  "construction_bytes": 9270,
+  "original_M24_summary": [
+    "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+    "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+  ],
+  "archives": {
+    "original_547": {
+      "run_id": 48267852095,
+      "source_commit": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+      "archive_id": 16265353627,
+      "archive_name": "q151-extension-48267852095-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+      "archive_bytes": 67748920,
+      "archive_sha256": "a348b0b6b918c2d3de667af883b8974b2568053212cdcfdef3f8528123c9293a"
+    },
+    "observed_554": {
+      "run_id": 48290685984,
+      "source_commit": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+      "archive_id": 16278546392,
+      "archive_name": "q151-extension-48290685984-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid",
+      "archive_bytes": 154314083,
+      "archive_sha256": "8eda36744815af4b8852d3b75fa8dd48108aa07e7f1807607f307be422dcf1f9"
+    }
+  },
+  "fixed_sources": [
+    {
+      "path": "results/runs/48267852095/extension-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes/output/H080_free_M20_copied_A_H0_inputs.json",
+      "sha256": "4c2ade488fa9e90b02327eed2c5c431b537ac84d45c03899349bd17dfb9dc168",
+      "bytes": 17589,
+      "git_blob": "28d52e501c3ff79aa756fe2b8f57b09cab4b9454",
+      "commit": "3a373118fe27c202330dd1f411da24aef4608199"
+    },
+    {
+      "path": "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/output/coordinates/original_M28_target/construction.json",
+      "sha256": "e17b0723928d4b4895518d835440489adc835f6e3b29e1a24cb6cf0204cec5e3",
+      "bytes": 9270,
+      "git_blob": "ad7bee60bd6ca7669ec418a51620fd74754d164d",
+      "commit": "d4efe02004bc1720ea928a01b6ceee8e30291948"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      "sha256": "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1",
+      "bytes": 69239,
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
+      "sha256": "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407",
+      "bytes": 21513,
+      "git_blob": "59ea2d954fc679389c2ca36d42e1ae210fc499fc",
+      "commit": "dd403dbb90088c9af8428efa49d846a727eeb37c"
+    },
+    {
+      "path": "results/runs/48298187190/extension-1-compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field/output/H060_pose_row_comparison_stop.json",
+      "sha256": "5399fcfe28907455dec5abdfed8e91136416fc2e78bab05e99bc6e96b595003f",
+      "bytes": 1864,
+      "git_blob": "3a0ae26323ab7d24f053494801a11ec86609c03a",
+      "commit": "2baae992f900eae27eaf1cf940f50894b0a8dcef"
+    },
+    {
+      "path": "results/runs/48298187190/extension-1-compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field/output/H060_original_M20_and_observed_M28_pose_row_comparison.json",
+      "sha256": "ff30f7c3044510fdb3f4a0e1f04e32000c0ef1a5f77789f3ac9ca29ebfa638a3",
+      "bytes": 2825,
+      "git_blob": "7ddbbe16d2b7c32160d8e98650dde627bf4637ad",
+      "commit": "2baae992f900eae27eaf1cf940f50894b0a8dcef"
+    }
+  ],
+  "actual_556_stop": [
+    "results/runs/48298187190/extension-1-compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field/output/H060_pose_row_comparison_stop.json",
+    "5399fcfe28907455dec5abdfed8e91136416fc2e78bab05e99bc6e96b595003f"
+  ],
+  "actual_556_report": [
+    "results/runs/48298187190/extension-1-compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field/output/H060_original_M20_and_observed_M28_pose_row_comparison.json",
+    "ff30f7c3044510fdb3f4a0e1f04e32000c0ef1a5f77789f3ac9ca29ebfa638a3"
+  ]
+}

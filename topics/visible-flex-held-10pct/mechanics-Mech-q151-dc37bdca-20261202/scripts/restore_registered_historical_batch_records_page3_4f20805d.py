@@ -10,8 +10,27 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 7442
-REGISTRY_SHA256 = "8464b46b539a227667982b1843f812f2b29d00e7cd4dc8240997d42b63510b5f"
+REGISTRY_BYTES = 13204
+REGISTRY_SHA256 = "3f32f28fe2955e50b1ba10b657d87f1132503fab2c68697c22a7aab4462cdb6e"
+
+HISTORICAL_RESULT_RECEIPTS = frozenset((
+    "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
+    "free_shell_H150_four_thicknesses_actual_L2_zero_and_30well_received_4f20805d.json",
+    "free_shell_H150_K25_two_cases_received_4f20805d.json",
+    "free_shell_H150_h040_K17_archive_audit_4f20805d.json",
+    "free_shell_H150_h080_K17_archive_audit_4f20805d.json",
+    "amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.json",
+    "free_shell_D150_h060_K17_archive_audit_4f20805d.json",
+    "four_outer_anchor_distributions_received_4f20805d.json",
+    "four_measured_outer_wide_received_4f20805d.json",
+    "fold_a90_common_h005_K49_K65_actual_pair_received_4f20805d.json",
+    "free_shell_H150_h080_K17_text_gates_4f20805d.json",
+    "free_shell_D150_h060_K17_text_gates_4f20805d.json",
+    "fold_actual_K33_meridian_received_4f20805d.json",
+    "fold_a90_K81_h010_actual_pair_received_4f20805d.json",
+    "amplitude_M7_six_complete_spectra_coordinate_failure_received_4f20805d.json",
+    "fold_a90_K65_actual_common_h005_received_4f20805d.json",
+))
 
 def require(ok, reason):
     if not ok:
@@ -46,14 +65,17 @@ def run(args=None):
     require(BASE.relative_to(root).as_posix() == TASK, "Different engineering task directory")
     require((BASE / "notes").is_dir() and not (BASE / "notes").is_symlink(),
             "Different batch-record parent")
+    require((BASE / "results").is_dir() and not (BASE / "results").is_symlink(),
+            "Different historical result receipt parent")
     entries = {}
     for row in table["entries"]:
         require(len(row) == 7, "Different location record")
         name, size, digest, blob, psize, pdigest, pblob = row
         parts = PurePosixPath(name).parts
-        require(len(parts) == 2 and parts[0] == "notes"
-                and (re.fullmatch(r"batch(?:539|54[0-9]|55[0-6])_[A-Za-z0-9_.-]+_4f20805d\.json", parts[1])
-                     or parts[1] == "H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json")
+        batch_record = len(parts) == 2 and parts[0] == "notes" and (
+            re.fullmatch(r"batch(?:539|54[0-9]|55[0-6])_[A-Za-z0-9_.-]+_4f20805d\.json", parts[1])
+            or parts[1] == "H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json")
+        require((batch_record or (len(parts) == 2 and parts[0] == "results" and parts[1] in HISTORICAL_RESULT_RECEIPTS))
                 and name not in entries and all(type(v) is int and 0 < v < 100000 for v in (size, psize))
                 and all(re.fullmatch("[0-9a-f]{64}", v) for v in (digest, pdigest))
                 and all(re.fullmatch("[0-9a-f]{40}", v) for v in (blob, pblob)),

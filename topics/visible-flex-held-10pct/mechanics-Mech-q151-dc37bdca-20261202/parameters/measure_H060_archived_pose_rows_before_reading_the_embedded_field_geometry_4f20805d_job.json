@@ -1,0 +1,16 @@
+{
+  "name": "measure-H060-signed-M20-and-554-M28-rows-before-observing-F51-geometry",
+  "script": "measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d.json",
+    "--plan-sha256",
+    "0cebe1ea4801df842855a75bb92933dac489ac829538e244ccbf81366a8ffebb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

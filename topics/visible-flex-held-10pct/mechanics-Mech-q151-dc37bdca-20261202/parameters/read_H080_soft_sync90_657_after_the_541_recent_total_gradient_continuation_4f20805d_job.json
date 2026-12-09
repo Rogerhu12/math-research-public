@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-657-after-the-541-recent-total-gradient-continuation",
+  "script": "read_H080_soft_sync90_657_recent_total_gradient_proposals_and_material_sources_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d.json",
+    "--plan-sha256",
+    "36094488bbcf0a67c3870f61f13c0f503571c842d97528c3b1b4d765a42a1977",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

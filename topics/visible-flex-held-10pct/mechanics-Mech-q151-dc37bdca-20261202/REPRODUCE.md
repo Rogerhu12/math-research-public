@@ -6,11 +6,11 @@
 
 H150/D150、PA12 E=1300 MPa、ν=.38及几何非线性、材料线弹性Koiter保持；原归一化驻定2e−5、相邻两级相对差2%保持。已接受结果直接引用。每个当前job的脚本与完整CLI参数见[extension_jobs_4f20805d.json](parameters/extension_jobs_4f20805d.json)，job内的参数文件另以SHA256绑定实际输入。按本仓库既有q151 Actions工作流，将{task}替换为本工程目录绝对路径，{cache}/{grid}/{out}替换为不同的工作目录，以该job的script和args执行；令牌只在原生CLI环境或已有Actions secret中使用。未来运行/归档标识为空时不代表已执行。
 
-本轮三个job分别是H040软/自由270°保留七步与1082块续算、H080固定/同步返310°保留十一受理步与13块续算、H040固定/同步返105°保存方向标量读取。真正物理父档、读取器档和交付档的角色按各plan区分；续算不把纯读取器当作新的物理求解来源。大数组留在Actions，Git只存脚本、参数、小JSON/CSV/PNG和哈希；不提交PDF。
+557已派三个计算job：H040软/自由270°七步与1082块续算、H080固定/同步返310°十一受理步与13块续算、H040固定/同步返105°保存方向标量读取。558当前两个读取job见文末。真正物理父档、读取器档和交付档的角色按各plan区分；续算不把纯读取器当作新的物理求解来源。大数组留在Actions，Git只存脚本、参数、小JSON/CSV/PNG和哈希；不提交PDF。
 
 ## 当前源的恢复顺序
 
-既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的18份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
+既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的34份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
 
 三个当前恢复器与注册表分别为scripts/restore_registered_historical_reception_sources_4f20805d.py及parameters/registered_historical_reception_source_locations_4f20805d.json、scripts/restore_registered_historical_reception_sources_page2_4f20805d.py及parameters/registered_historical_reception_source_locations_page2_4f20805d.json、scripts/restore_registered_historical_batch_records_page3_4f20805d.py及parameters/registered_historical_batch_record_locations_page3_4f20805d.json。各固定源与此前全部签名以[截至556完整说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)及本次实际Step6源码为准。当前科学actual/restore与正在消费的物理源不改写为位置。数值输入进一步按各自原reader的完整签名核验。
 
@@ -25,3 +25,11 @@ H040软按5份新参数链续原i7的1082块；内原父档和接收来源更新
 容量第三页现18项。原前15项仍取dd403dbb…，新三项取15c7cd2e…；entry_sources限定登记名及40位提交，分组核原Git blob后只git restore --worktree，再核完整原bytes/SHA/blob。旧文完整保留，第一Step6调用顺序不变。下一批真实执行与R34实际pull回执须从官方输出填入，不能从已受理请求推定。
 
 R34交付参数receive_R34_rules_JSON_from_the_original_completed_pull_4f20805d.json绑定实际run48067951205/job148292263998/attempt34与原ZIP16283546013。仍用原6d95206a完整JSON读取器，0新pull/积分/平衡；两Step6仅加入这一确切CASE，逆删该行即各原完整源码。官方日志先确认实际两库pull发生于12:22:40–12:22:48 UTC，精确completed_utc须取原rules.json；在此之前按较早12:22:40安排下一13:02:40请求、13:22:40期限。
+
+## 558：两项已有数据的真实读取
+
+当前master只运行measure_H060_archived_pose_rows_before_reading_the_embedded_field_geometry_4f20805d及read_H080_soft_sync90_657_after_the_541_recent_total_gradient_continuation_4f20805d两job；完整script/args均在parameters/extension_jobs_4f20805d.json。前者plan0cebe1ea…绑定556实际STOP、547/554两个真实原档与现545嵌套源；后者plan36094488…只绑定实际541执行和归档，不改变原pure主体。两者均0新平衡/材料积分，实际新数须从输出回读。
+
+H6逐阶段保存：两归档矩阵→真实4197子场作用→freshM20→已存F51辅助行差→完整物理六积分；任何后续读取停止仍留下前面的真实量。M20→24原非零相对差和原行范数分母保留；只有完整M28 raw真正命中原登记才保存为“原矩阵”。原B/H六数组缺失时不计算其差值，原84项中实有78项逐raw核验。其余原source、几何、嵌入及已存TOTAL检查不动。
+
+第三页18→34，新增16个results旧核对记录的确切basename，原18项与三项entry_sources不变，新增默认源dd403dbb…；helper只增这16名及results父目录检查，逆改登记两常量与作用域即恢复原5714 B/ef47a498…。原文与当前Git身份均核验；恢复仍只改工作树，不执行旧reader，不重算已接受结果。位置文件和表保留每件原bytes/SHA/blob。
