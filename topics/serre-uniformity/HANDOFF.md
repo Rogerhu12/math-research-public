@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：kisin_mocz_global_boundary
+
+**2026-12-04-global-gap-audit**（已证明）：[完整证明](notes/2026-12-04-global-gap-audit.md)。§8 已逐条核对 Kisin–Mocz 原文：其 Northcott 定理固定原阿贝尔簇及高度；大素数斜率估计先需固定对象的 adelic 大像，原非分裂 Cartan 异常不满足该前件；实际有理图核又落在定理允许的基域定义分支。该文未提供变化原曲线的共同阈值，属于全局输入边界核定，不计 G1/G2 新覆盖。
+
+原文 Theorem 2、Lemma 3.6.2、Proposition 3.6.3、Theorem 3.6.7 已由主代理打开并核对；中心覆盖导出群及阶数检查给出循环使用前件的确切位置。保留旧§1–7全文，只追加§8；该项置于结构结果及GAPS§3。
+
+本次实际同步：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

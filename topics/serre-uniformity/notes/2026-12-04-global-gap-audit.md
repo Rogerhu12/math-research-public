@@ -87,3 +87,58 @@ $$
 * Furio–Lombardo 的 *On 7-adic Galois representations for elliptic curves over $\mathbf Q$*（2026）确定层 $49$ 的非 CM 点为空，导言仍陈述一般素数问题开放。该固定素数的结论不提供无界素数的空层。[期刊正文](https://doi.org/10.1112/plms.70193)
 * Love–Studnia–Vonk 的 *Arithmetic intersections on non-split Cartan modular curves*（2026 预印本）处理不同且互素的两个负基本判别式、水平素数在两域均惰性的 CM 除子，在所有有限素上的算术交数。它提供可与仓库局部高度比较的输入；一般未知非 CM 有理点不满足这两个 CM 输入条件。[作者预印本](https://arxiv.org/abs/2604.06963)
 * *Equationless quadratic Chabauty for non-split Cartan modular curves*（2026 预印本）给素水平的计算方法；其参数随模曲线变化。Jaswal 关于层 $121$ 的 2026 年预印本报告固定层的 CM 判定及特定 Hecke 分量的对数／高度赋值比较。要沿这些方法获得一致性，需要对无界水平证明相应全局约束及非 CM 剩余盘的排除。这里未将这两篇预印本用作主问题的已证步骤。[素水平方法](https://arxiv.org/abs/2608.10919)；[层 121 作者稿](https://manvirjaswal.github.io/papers/xns-121/)
+
+
+## 8. Kisin–Mocz 的同源类 Northcott 定理不提供变化原曲线的阈值
+
+本节只核定外部定理的量词，不新增对原异常素数的排除。主源为 M. Kisin 与 L. Mocz，*The Northcott property in the* $\overline{\mathbf Q}$*-isogeny class of an abelian variety*，Compositio Mathematica **162** (2026)，703–742，[期刊 DOI](https://doi.org/10.1017/S0010437X26103091)，以及[作者完整稿](https://people.math.harvard.edu/~kisin/dvifiles/northcott.pdf)。以下页数按该 38 页作者稿；期刊页码不直接替代稿内页码。
+
+### 8.1 固定对象及固定高度
+
+作者稿 Theorem 2（第 2 页）及 Theorem 3.6.7（第 36 页）的对象是**预先固定的**数域 $K$ 上的阿贝尔簇 $A$。假设 $A$ 满足 Mumford–Tate 猜想，则对每个预先固定的实数 $c$，
+
+$$
+ \{A'\in\mathcal I_{\overline K}(A):h_F(A')<c\}
+
+$$
+只含有限个几何同构类。这里允许定义 $A'$ 的数域变化，是该定理的重要增量；没有把原来的 $A$ 也列入一个统一量词。Corollary 3（第 2 页）的 Hecke 轨版本同样固定起点 $x_0$ 和高度阈值。
+
+对单个非 CM 椭圆曲线及其平方，Mumford–Tate 猜想已知，因而这个固定对象结论是无条件的。但是，若假想存在 $p_i\to\infty$ 及不同原曲线 $E_i/\mathbf Q$，把 $A_i=E_i^2$ 分别代入所得的是一族不同的有限集合。并没有得到一个共同有限集合，也没有证明某个固定几何同源类承载无界多个 $p_i$。此外，现有原高度、判别式、普通类群商及点本原性结论均没有提供固定的 Faltings 高度上界。
+
+### 8.2 “大素数处有效估计”的确切前件
+
+作者稿 Proposition 6（第 4 页）即 Proposition 3.6.3（第 34 页）断言：对依赖 $A$ 的充分大素数 $p$，任有限子群 $H\subset A[p]$ 或者已在 $K$ 上定义，或者满足
+
+$$
+       \frac12-\nu(H)\ \ge\
+       \frac{1}{4g[K:\mathbf Q]}-\frac{c_A}{p},
+       \qquad g=\dim A.
+\tag{19}
+
+$$
+其中 $\nu(H)$ 是有限平闭包的局部微分长度经所有 $p$-位及真实 Galois 轨平均所得的斜率；该斜率通过 Faltings 同源高度公式控制 $h_F(A/H)-h_F(A)$。
+
+这里不能只保留右端的维数与数域次数而删去“大素数”的适用前件。证明首先调用 Lemma 3.6.2（第 33–34 页）：存在 Mumford–Tate 群 $G$ 的一个中心覆盖 $\widetilde G\to G$，使得对依赖 $A$ 的充分大 $p$，
+
+$$
+ \operatorname{im}(\bar\rho_{A,p})
+       \ \supset\
+       \operatorname{im}\bigl(\widetilde G(\mathbf F_p)
+                         \longrightarrow G(\mathbf F_p)\bigr).
+\tag{20}
+
+$$
+其证明用 Cadoret–Moonen 的积分与 adelic Mumford–Tate 定理，取得固定点的 adelic Galois 像为开子群；再从这个依赖固定点的开子群去掉有限个素数。Proposition 3.6.3 的证明随后明确使用 (20)，把真实 Galois 平均拆成完整 $\widetilde G(\mathbf F_p)$ 的陪集平均。因而该平均不是在任意小 Galois 像上可直接复用的公式。
+
+特别取非 CM $E$，并在使两个因子同构的固定二次扩张上考虑 $A=E\times E^{(\chi)}\simeq E^2$。其 Mumford–Tate 群的作用是同一 $\mathrm{GL}_2$ 在两个标准表示上的对角作用。中心覆盖在导出群上覆盖 $\mathrm{SL}_2$；由于 $\mathrm{SL}_2$ 单连通，在上述好整模型素数处，(20) 要求原模 $p$ 像包含这个 $\mathrm{SL}_2(\mathbf F_p)$。
+
+而本题的原异常表示在该二次扩张上的像仍包含于一个非分裂 Cartan 正规化子，甚至在其实际正规化子商域上包含于 Cartan。对 $p>3$，这种群的阶整除 $2(p^2-1)$，不能包含阶被 $p$ 整除的 $\mathrm{SL}_2(\mathbf F_p)$。所以在这里想排除的异常素数上，(20) 正是尚未取得、且若成立已经排除该异常的条件。即使能把 (19) 中表示论误差常数另行取成绝对常数，也不能据此使 (20) 的阈值对变化的原 $E$ 一致。
+
+### 8.3 原有理图核还处于定理允许的另一支
+
+由原二次自扭同模构造的图子群，定义在构造中已经指定的基域上。对这种 $H$，Proposition 3.6.3 允许的“$H$ 已在 $K$ 上定义”这一支本身成立；该命题并未在这支给出 (19) 的严格正高度增量。
+
+作者稿 Theorem 3.6.7 的证明先借助固定 $A$ 的 Faltings 有限性，处理或去除非平凡 $K$-稳定子群，再对余下子群使用 (19)。把这一步用于一族随原 $E$ 变化的有理图商，仍需要控制变化的有理同源类，不能从原图核恰在基域上定义得到一致矛盾。
+
+因此，该文既不能把本题已经取得的原 CM 点本原性转成一个全局异常素数上界，也不能把不同原曲线上的有理图商并入一个 Northcott 有限集合。若后续能额外证明所有假想反例来自有限多个几何同源类，或给出一个已满足所需 Galois 像前件的固定对象及统一高度上界，该定理才有新的可消费接口；这些额外命题目前均未证明。本节与第 2、4 节逐纤维有限性的边界一致，不计作 G1 或 G2 的缩小。
+

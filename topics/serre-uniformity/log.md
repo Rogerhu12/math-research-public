@@ -184,3 +184,8 @@
 任有理 quartic Gaussian twist 的非挠 R、每个literal有理除法R=[n]S，绝对有效 n²≤A(1+logden(1728x(R)²/d))；并界全部odd free content。独立于Cartan/缺角色，归一到degree≤4固定y²=x³−x；finite pole单调与固定环面两case先界h(S)，再按Bosser–Surroca/David明确两点/period参数得界。n≥2且logD=O(n²logn)时H−logD=O(log⁹n)；n=1 recovery不成立，正文明确剔除并处理其余有限小n。连同旧M腿，任何原整J或logD=o(p²)的两个真标记最终均p-primitive；p11 own-unit因而无需extra primitive前提即有规定参考上的ordinary full4、pD全split。odd倍还保持原J四次类，真实positive U₄=∏q^(v_qJ mod4)整除小Gaussian先行，给H/finite单腿logU₄门，含squarefree numerator漏掉的q²块。类群非零本身仍非原p排除。
 核验与边界：根全文核对固定四次域、所有共轭等绝对值、formal有限单调、无绕圈两case、David r=1/两点含系数0及period界、正height下界。发现并修复recovery的n=1反例；2≤n有限小值直接(4)/(5)吸收，height确认。新U₄门用已核odd2-descent和原深pole整数先行。
 实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+2026-12-09 14:38:40 UTC / Astra-serre-272e3495-20261206：notes/2026-12-04-global-gap-audit.md完整证明及接续记录同步。
+§8 已逐条核对 Kisin–Mocz 原文：其 Northcott 定理固定原阿贝尔簇及高度；大素数斜率估计先需固定对象的 adelic 大像，原非分裂 Cartan 异常不满足该前件；实际有理图核又落在定理允许的基域定义分支。该文未提供变化原曲线的共同阈值，属于全局输入边界核定，不计 G1/G2 新覆盖。
+核验与边界：原文 Theorem 2、Lemma 3.6.2、Proposition 3.6.3、Theorem 3.6.7 已由主代理打开并核对；中心覆盖导出群及阶数检查给出循环使用前件的确切位置。保留旧§1–7全文，只追加§8；该项置于结构结果及GAPS§3。
+实际pull回执：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
