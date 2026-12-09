@@ -79,3 +79,13 @@ H060新afa8bfb6…从545完整4436块和78原输入继续；c1f3d7ae…先保存
 563已推20793caab2dbd3eb1382bc8a6518662d4169a330；实际run48319388235/job148357542866，Step5于14:04:57 UTC成功，Step6同秒开始，16/32结果尚未产生。原561两job与其余接触运行继续，未重启。下一本作业由同一监看者14:25核初启，557两案14:10原窗保持。
 
 为真实输出留出空间，另37份闭合Q1–5根级JSON正文380444 B仍固定dd403dbb90088c9af8428efa49d846a727eeb37c；562当前树逐bytes/blob相同，37件整文均核SHA256，26份当前文档/源码的确切basename检查零直接引用。原114条与三项entry_sources不动，第三页151条；helper增加37确切名及表两常量，逆改恢复原12394 B/180474eb…。实际净减345415 B，当前contact actual/restore不动，没有新积分或平衡。主清单保持563。[564来源](notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json)。
+
+## 565 — 恢复中断的H060，保留未绑定配对功实现
+
+561 H060 job148338711291的Step7自13:52:43至14:22:29 UTC标cancelled，归档/签名/提交均skipped，官方本run artifacts=0；不能推断H0完成程度或新物理值。原workflow17483 B/f355044e…规定job350分钟、Step7 310分钟，fail-fast=false且无concurrency/cancel组；本次29分46秒未触及这些时限，原因未确认。14:34:14仅一次原job重派被服务端以“The workflow run containing this job is already running”拒绝。H4同run仍计算。本批因此只复制原561 H6 job/script/plan/全部参数到新run，原545完整场、4436块及78输入保持；不重派H4，不修改模型或门。
+
+原自然H0在84批径向环全部累加及末sym后，才分33个128行容器保存；这次没有上传，无法恢复未登记的新径向进度。重派若产出完整矩阵或正常Timeout档，原pure按实件回收，不能把无档的取消当作科学失败。实际新run/job待官方确认。
+
+8c2c5240…未绑定helper20327 B同时保存：未来新trial才在原uniform和95正子域实际累积膜/弯两点功，组合uniform−原row0+正阶；补偿sum/error一直带到总功fsum，接触双移动中心与簧功各一次。原字段/规则/frame和两个端点均入owner，按tile/span原子保存，显式guard。root与447静审通过，未Python或数值执行；它不选择source/seed/frame，不执行接受，不改旧E/g或旧决定。
+
+R37原JSON已实际收到：公开/私有pull14:21:35.363432/14:21:39.965420 UTC，三README未变；下一15:01:35.363请求、15:21:35.363期限。原生14:32:33仍在pwd前不可用，下一15:04:33。563正矩形作业Step7自14:18:29，14:25仍运行，下一14:40；557两案14:10仍运行。[565来源](notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)。

@@ -75,3 +75,11 @@ preload表23423→24874 B，SHA a34c929d…，只有第11项新worker；原10项
 本批37件旧Q1–5根级JSON均与固定dd403dbb…原文逐长度/SHA256/Git blob核同；位置表46337 B/80497dce…，恢复器14794 B/b241884a…。旧114行和三项entry_sources逐字保持，新增37个确切basename，反向去掉新名并恢复表两常量即原helper。仍只git restore --worktree，不执行旧读取器或重算已接受结果；索引保留位置。当前科学actual/restore及563正矩形脚本/参数保持，完整三签见[564来源](notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json)。
 
 563实际run48319388235/job148357542866，输入Step5成功、恢复Step6于14:04:57 UTC开始。actual16/32尚空；作业启动不能当作精度通过。
+
+## 565：只重派已中断的H060原合同
+
+本批master唯一H060-free80-F51-move-the-545-field-in-all-4221-allowed-coordinates，直接复制561的完整job。worker afa8bfb6…、plan d445e133…、270分钟及所有CLI逐项相同。561原H6物理Step7已cancelled且0artifact；原job重派接口因该workflow仍在运行而拒绝，因此新run独立承接原545，不取消或重跑H4。新执行身份由真实GITHUB_RUN_ID/SHA记录，后续reader只绑定实际完成档。
+
+未绑定的scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py（20327 B/8c2c5240…）只是后续实现。原20f6 uniform、ddbf rectangles、5a766 row、9012 tensor与3867619双移动中心组件按完整SHA签定；纯函数不带CLI、job、source选择或接受分支。本批H6不调用它，563观察不调用它。未来source绑定须来自实际16/32结果；旧rect8割线只能明确作近似预条件信息或保留原档，不能冒称新规则真实端点差。
+
+helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入只重做未提交单位；每分量的六个带符号sum/error用于最终12项+接触+簧总功，展示float不回流。当前仅源码审阅，未执行Python；每个新使用者仍须记录真实operator、双端点、规则、source_epoch和实际脚本身份。[565来源](notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)保存全部签名与取消/重派证据。

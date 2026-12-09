@@ -1,27 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 563,
+  "batch": 565,
   "jobs": [
     {
-      "name": "measure-H080-sync657-same48-field-positive16-32-and-saved-arrays",
-      "script": "measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+      "name": "H060-free80-F51-move-the-545-field-in-all-4221-allowed-coordinates",
+      "script": "contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json",
+        "{task}/parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
         "--plan-sha256",
-        "290f570abdb1e8bf3fbf68dd76552e87d31767c2c5c949e1dfa0f5ec47334934",
+        "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "270"
       ]
     }
   ]

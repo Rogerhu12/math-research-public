@@ -1,0 +1,585 @@
+{
+  "schema": "q151-engineering-continuation-batch-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 565,
+  "purpose": "Restart only the cancelled H060 physical calculation on its unchanged contract, and retain a reviewed unbound future paired-work module.",
+  "H060_cancelled": {
+    "source_commit": "eeee12a7f73d5f8d900fc9d4b61771d45fd63967",
+    "run_id": 48314064338,
+    "job_id": 148338711291,
+    "observed_by": "contact_restore_428",
+    "observed_utc": "2026-12-09T14:34:14Z",
+    "step7": {
+      "started_at": "2026-12-09T13:52:43Z",
+      "completed_at": "2026-12-09T14:22:29Z",
+      "conclusion": "cancelled"
+    },
+    "later_upload_and_commit_steps": "skipped",
+    "run_artifact_count_observed": 0,
+    "no_new_numerical_result_claimed": true,
+    "cause": "unconfirmed",
+    "workflow": {
+      "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+      "source_commit": "eeee12a7f73d5f8d900fc9d4b61771d45fd63967",
+      "bytes": 17483,
+      "sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
+      "job_timeout_minutes": 350,
+      "step7_timeout_minutes": 310,
+      "fail_fast": false,
+      "concurrency_cancellation_group": false
+    },
+    "original_job_rerun": {
+      "requested_utc": "2026-12-09T14:34:14Z",
+      "response": "403 FORBIDDEN: The workflow run containing this job is already running",
+      "new_job_created": false,
+      "H040_cancelled": false
+    },
+    "new_run_request": {
+      "job": {
+        "name": "H060-free80-F51-move-the-545-field-in-all-4221-allowed-coordinates",
+        "script": "contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
+          "--plan-sha256",
+          "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270"
+        ]
+      },
+      "identical_to_original_561_job": true,
+      "new_execution_id": null
+    },
+    "natural_H0_checkpoint_scope": "Original 84 radial batch accumulations and final symmetrization precede the 33 saved 128-row containers. No new uploaded checkpoint is available from this cancelled execution."
+  },
+  "unbound_pair": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py",
+    "bytes": 20327,
+    "sha256": "8c2c524030d5016d1dc9699c2f7e234595e16f46408db692ead548047acdb8de",
+    "git_blob": "6757f677b9b3ac96820fecc32bd87c413b7aa45a",
+    "draft_commit": "1e07ac2bfef1f4c7ee9b8604ba3f4949c7eda1e9",
+    "source_review": "Root whole initial/final source and exact diff, with independent capacity_review_447 mathematical/continuation review.",
+    "uniform_guard_explicit": true,
+    "compensated_terms_retained_through_total_fsum": true,
+    "shell_work_sign": "trial minus parent",
+    "units": "N mm",
+    "shell_combination": "uniform - original rectangle row0 + chosen positive rectangle",
+    "uniform_commit_unit": "one complete original tile",
+    "rectangle_commit_unit": "one complete original span",
+    "pending_units_may_be_recomputed": true,
+    "completed_units_not_recounted": true,
+    "source_order": null,
+    "seed": null,
+    "new_frame": null,
+    "used_by_this_H060_job": false,
+    "used_by_running_563": false,
+    "python_executed": false,
+    "numerical_acceptance_performed": false,
+    "code_diff": [
+      {
+        "kind": " ",
+        "a": 141,
+        "b": 141,
+        "text": "    return dict(path=path.relative_to(root).as_posix(),bytes=len(data),sha256=digest(data))"
+      },
+      {
+        "kind": " ",
+        "a": 142,
+        "b": 142,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 143,
+        "b": 143,
+        "text": ""
+      },
+      {
+        "kind": "+",
+        "b": 144,
+        "text": "def uniform_pair(directory,ctrl,rule,parent_x,parent_d,trial_x,trial_d,source_epoch,guard):"
+      },
+      {
+        "kind": "-",
+        "a": 144,
+        "text": "def uniform_pair(directory,ctrl,rule,parent_x,parent_d,trial_x,trial_d,source_epoch):"
+      },
+      {
+        "kind": " ",
+        "a": 145,
+        "b": 145,
+        "text": "    \"\"\"Evaluate a new trial on the original uniform nodes and save real paired work."
+      },
+      {
+        "kind": " ",
+        "a": 146,
+        "b": 146,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 147,
+        "b": 147,
+        "text": "    The scalar evaluator's original energy, gradient, extrema and addition"
+      },
+      {
+        "kind": " ",
+        "a": 148,
+        "b": 148,
+        "text": "    order are retained.  Each completed tile and its paired work are committed"
+      },
+      {
+        "kind": " ",
+        "a": 149,
+        "b": 149,
+        "text": "    in one NPZ.  There is no fallback to an old endpoint-only checkpoint."
+      },
+      {
+        "kind": " ",
+        "a": 150,
+        "b": 150,
+        "text": "    \"\"\""
+      },
+      {
+        "kind": "+",
+        "b": 151,
+        "text": "    check(callable(guard),'Missing explicit paired-uniform budget guard')"
+      },
+      {
+        "kind": " ",
+        "a": 151,
+        "b": 152,
+        "text": "    kernel=module(STREAM)"
+      },
+      {
+        "kind": " ",
+        "a": 152,
+        "b": 153,
+        "text": "    check(getattr(rule.stream.evaluate,'__func__',None) is kernel.StreamedShell.evaluate,"
+      },
+      {
+        "kind": " ",
+        "a": 153,
+        "b": 154,
+        "text": "          'Uniform paired source must start at the original scalar evaluator')"
+      },
+      {
+        "kind": " ",
+        "a": 213,
+        "b": 214,
+        "text": "                   begin=begin,write=write,paired_add=paired_add)"
+      },
+      {
+        "kind": " ",
+        "a": 214,
+        "b": 215,
+        "text": "    exec(compile(source,str(HERE)+'::new_uniform_pair','exec'),namespace)"
+      },
+      {
+        "kind": " ",
+        "a": 215,
+        "b": 216,
+        "text": "    stream=copy(rule.stream)"
+      },
+      {
+        "kind": "+",
+        "b": 217,
+        "text": "    previous_guard=stream.guard"
+      },
+      {
+        "kind": "+",
+        "b": 218,
+        "text": "    def paired_guard():"
+      },
+      {
+        "kind": "+",
+        "b": 219,
+        "text": "        previous_guard()"
+      },
+      {
+        "kind": "+",
+        "b": 220,
+        "text": "        if guard is not previous_guard:"
+      },
+      {
+        "kind": "+",
+        "b": 221,
+        "text": "            guard()"
+      },
+      {
+        "kind": "+",
+        "b": 222,
+        "text": "    stream.guard=paired_guard"
+      },
+      {
+        "kind": " ",
+        "a": 216,
+        "b": 223,
+        "text": "    stream.evaluate=MethodType(namespace['evaluate'],stream)"
+      },
+      {
+        "kind": " ",
+        "a": 217,
+        "b": 224,
+        "text": "    energy,gradient,fields=stream.evaluate(trial_x)"
+      },
+      {
+        "kind": " ",
+        "a": 218,
+        "b": 225,
+        "text": "    check(completed==owner['uniform_tiles'],'Incomplete uniform paired traversal')"
+      },
+      {
+        "kind": " ",
+        "a": 219,
+        "b": 226,
+        "text": "    rule.bind_signed(trial_x,energy,gradient,fields)"
+      },
+      {
+        "kind": " ",
+        "a": 220,
+        "b": 227,
+        "text": "    return dict(owner=owner,checkpoint=reference(path,directory),done=completed,restored=restored,"
+      },
+      {
+        "kind": " ",
+        "a": 221,
+        "b": 228,
+        "text": "                fields=fields,gradient=gradient,work_Nmm=value(work),"
+      },
+      {
+        "kind": "+",
+        "b": 229,
+        "text": "                work_accumulator=work.copy(),work_payload_sha256=raw(work))"
+      },
+      {
+        "kind": "-",
+        "a": 222,
+        "text": "                work_payload_sha256=raw(work))"
+      },
+      {
+        "kind": " ",
+        "a": 223,
+        "b": 230,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 224,
+        "b": 231,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 225,
+        "b": 232,
+        "text": "def paired_row_function(parent_x,tensor):"
+      },
+      {
+        "kind": " ",
+        "a": 257,
+        "b": 264,
+        "text": "          raw(base_gradient)==raw(uniform['gradient']) and"
+      },
+      {
+        "kind": " ",
+        "a": 258,
+        "b": 265,
+        "text": "          all(base[k]==uniform['fields'][k] for k in ('membrane_J','bending_J','shell_J')),"
+      },
+      {
+        "kind": " ",
+        "a": 259,
+        "b": 266,
+        "text": "          'Different complete paired uniform source')"
+      },
+      {
+        "kind": "+",
+        "b": 267,
+        "text": "    uniform_work=np.asarray(uniform['work_accumulator'])"
+      },
+      {
+        "kind": "+",
+        "b": 268,
+        "text": "    check(uniform_work.shape==(2,2) and uniform_work.dtype==np.dtype('float64') and"
+      },
+      {
+        "kind": "+",
+        "b": 269,
+        "text": "          np.isfinite(uniform_work).all() and raw(uniform_work)==uniform['work_payload_sha256'],"
+      },
+      {
+        "kind": "+",
+        "b": 270,
+        "text": "          'Different compensated paired uniform work')"
+      },
+      {
+        "kind": " ",
+        "a": 260,
+        "b": 271,
+        "text": "    tensor,unused=components()"
+      },
+      {
+        "kind": " ",
+        "a": 261,
+        "b": 272,
+        "text": "    row=paired_row_function(parent_x,tensor)"
+      },
+      {
+        "kind": " ",
+        "a": 262,
+        "b": 273,
+        "text": "    panels=module(PANELS)"
+      },
+      {
+        "kind": " ",
+        "a": 315,
+        "b": 326,
+        "text": "    check(data['meridional_spans']==95 and 'work' in captured,"
+      },
+      {
+        "kind": " ",
+        "a": 316,
+        "b": 327,
+        "text": "          'Incomplete paired positive rectangle traversal')"
+      },
+      {
+        "kind": " ",
+        "a": 317,
+        "b": 328,
+        "text": "    work=captured['work']"
+      },
+      {
+        "kind": "+",
+        "b": 329,
+        "text": "    terms={str(n):[[float(uniform_work[0,k]),float(uniform_work[1,k]),"
+      },
+      {
+        "kind": "+",
+        "b": 330,
+        "text": "                    -float(work[0,0,k]),-float(work[0,1,k]),"
+      },
+      {
+        "kind": "+",
+        "b": 331,
+        "text": "                    float(work[ix,0,k]),float(work[ix,1,k])]"
+      },
+      {
+        "kind": "-",
+        "a": 318,
+        "text": "    pieces={str(n):[fsum([uniform['work_Nmm'][k],-value(work[0])[k],value(work[ix])[k]])"
+      },
+      {
+        "kind": " ",
+        "a": 319,
+        "b": 332,
+        "text": "                   for k in range(2)] for ix,n in enumerate(orders,1)}"
+      },
+      {
+        "kind": "+",
+        "b": 333,
+        "text": "    pieces={key:[fsum(component) for component in pair] for key,pair in terms.items()}"
+      },
+      {
+        "kind": " ",
+        "a": 320,
+        "b": 334,
+        "text": "    return dict(owner=owner,orders=list(orders),endpoint_sources=data,"
+      },
+      {
+        "kind": " ",
+        "a": 321,
+        "b": 335,
+        "text": "                checkpoint=captured['cursor'],work_payload_sha256=raw(work),"
+      },
+      {
+        "kind": " ",
+        "a": 322,
+        "b": 336,
+        "text": "                original_rectangle_work_Nmm=value(work[0]),"
+      },
+      {
+        "kind": " ",
+        "a": 323,
+        "b": 337,
+        "text": "                positive_rectangle_work_Nmm={str(n):value(work[ix]) for ix,n in enumerate(orders,1)},"
+      },
+      {
+        "kind": "+",
+        "b": 338,
+        "text": "                uniform_work_Nmm=uniform['work_Nmm'],shell_work_Nmm=pieces,"
+      },
+      {
+        "kind": "+",
+        "b": 339,
+        "text": "                shell_work_terms_Nmm=terms)"
+      },
+      {
+        "kind": "-",
+        "a": 324,
+        "text": "                uniform_work_Nmm=uniform['work_Nmm'],shell_work_Nmm=pieces)"
+      },
+      {
+        "kind": " ",
+        "a": 325,
+        "b": 340,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 326,
+        "b": 341,
+        "text": ""
+      },
+      {
+        "kind": " ",
+        "a": 327,
+        "b": 342,
+        "text": "def contact_owner(ctrl,parent_x,parent_d,trial_x,trial_d):"
+      },
+      {
+        "kind": " ",
+        "a": 355,
+        "b": 370,
+        "text": "    return dict(source_owner=rectangles['owner'],order=selected_order,"
+      },
+      {
+        "kind": " ",
+        "a": 356,
+        "b": 371,
+        "text": "                membrane_work_Nmm=membrane,bending_work_Nmm=bending,"
+      },
+      {
+        "kind": " ",
+        "a": 357,
+        "b": 372,
+        "text": "                contact_work_Nmm=contact_work,spring_work_Nmm=spring,"
+      },
+      {
+        "kind": "+",
+        "b": 373,
+        "text": "                paired_work_Nmm=fsum([term for component in rectangles['shell_work_terms_Nmm'][key]"
+      },
+      {
+        "kind": "+",
+        "b": 374,
+        "text": "                                      for term in component]+[contact_work,spring]),"
+      },
+      {
+        "kind": "-",
+        "a": 358,
+        "text": "                paired_work_Nmm=fsum([membrane,bending,contact_work,spring]),"
+      },
+      {
+        "kind": " ",
+        "a": 359,
+        "b": 375,
+        "text": "                ordinary_energy_difference_Nmm=None,"
+      },
+      {
+        "kind": " ",
+        "a": 360,
+        "b": 376,
+        "text": "                acceptance_decided=False)"
+      },
+      {
+        "kind": " ",
+        "a": 361,
+        "b": 377,
+        "text": ""
+      }
+    ]
+  },
+  "observed_563": {
+    "run_id": 48319388235,
+    "job_id": 148357542866,
+    "step6_completed_at": "2026-12-09T14:18:29Z",
+    "step7_started_at": "2026-12-09T14:18:29Z",
+    "observed_utc": "2026-12-09T14:25:00Z",
+    "status": "in_progress",
+    "next_watch_utc": "2026-12-09T14:40:00Z",
+    "source_results_received": false
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148369420051,
+    "attempt_output": "extension-37-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T14:21:35.363432+00:00",
+    "private_completed_utc": "2026-12-09T14:21:39.965420+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T15:21:35.363Z",
+    "next_request_target_job_id": 148369420051,
+    "next_request_utc": "2026-12-09T15:01:35.363Z",
+    "source": {
+      "ref": "18fa55f11f8b7a32e74be9e6a54accb62f43cc6e",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-37-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "9c0636ce1a43165c12798df2e8b59727bb5c49ff09fcdff0fa13537ec39b8bc7",
+      "git_blob": "53da45c429b0e5c74c2ebe2d10dbe90e5d276b52"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "native": {
+    "recorded_utc": "2026-12-09T14:32:33Z",
+    "status": "unavailable_before_command",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable.",
+    "next_utc": "2026-12-09T15:04:33.000Z"
+  },
+  "report_changed": false,
+  "new_acceptance_gates": [],
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py",
+      "bytes": 20327,
+      "sha256": "8c2c524030d5016d1dc9699c2f7e234595e16f46408db692ead548047acdb8de",
+      "git_blob": "6757f677b9b3ac96820fecc32bd87c413b7aa45a"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+      "bytes": 668,
+      "sha256": "1cb939e2d1d6aa38ee2dccc4c0c7f1762d68455ea8246746c7d32cb9957871ef",
+      "git_blob": "a3d9cac90042ddaba38588a474234575c857c0d9"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md",
+      "bytes": 16740,
+      "sha256": "9f553db2f70b0271117523bbf269c184e5990633727e3719b42b903431d4ec1a",
+      "git_blob": "084ddcfb52191bff6232e42ea4beb3c65750ce8a"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md",
+      "bytes": 15801,
+      "sha256": "257f45700f0f0c8553e207e2754b80633d1e958a8bdceda816b8dfd74cfdceeb",
+      "git_blob": "8ef8e57b29c30a84f871ac52bf258c85f3cafaa6"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+      "bytes": 5287,
+      "sha256": "e56fca4538398b71d98add8908114b1b86acec388d476396ff20c04e3230ffd2",
+      "git_blob": "74ae4deba756dd8c303bdb05ddba5193f802a20f"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+      "bytes": 5823,
+      "sha256": "e079fd4ba168a414f2d725f4cf958d60549852ffb3eef1da667770f1546c0ed2",
+      "git_blob": "f63bccb3e569e4655818d31b7dc9b9eedd6aaab8"
+    }
+  ]
+}
