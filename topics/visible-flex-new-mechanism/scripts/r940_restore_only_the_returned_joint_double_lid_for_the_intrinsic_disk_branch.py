@@ -39,12 +39,14 @@ def main():
             if i==5:raise
             time.sleep(5*2**i)
     with zipfile.ZipFile(io.BytesIO(blob)) as archive:
-        prior=json.loads(archive.read('resolved-actual-input.json'))
-        if prior.get('world_sha')!=cfg['initial_103_digest']:raise ValueError('parent bound to another body')
+        prior=json.loads(archive.read(cfg.get('parent_configuration','resolved-actual-input.json')))
+        if prior.get('world_sha')!=cfg.get('required_parent_input',cfg['initial_103_digest']):raise ValueError('parent bound to another body')
         payload=archive.read(member.name)
     member.parent.mkdir(exist_ok=True);member.write_bytes(payload)
     raw=np.load(io.BytesIO(payload));history=json.loads(str(raw['history']))
     if raw['pose'].shape!=(5,) or 'base_coefficients' not in raw:raise ValueError('returned world representation')
+    if 'required_parent_input' in cfg and str(raw['predecessor'])!=cfg['required_parent_input']:
+        raise ValueError('mismatched accepted world ancestry')
     cfg['world_sha']=hashlib.sha256(payload).hexdigest()
     cfg['parent_metadata']={'id':item['id'],'archive_sha256':digest,'bytes':item['size_in_bytes'],
                             'genuine_steps':len(history),'original_conclusion':state['conclusion']}

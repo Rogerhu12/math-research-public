@@ -71,7 +71,7 @@ def lifted_score(geo,hr,cfg):
             +cfg['harmonic_macro_weight']*max(0.,cfg['harmonic_macro_target']-hr['registered_four_mark_ratio']))
 
 
-def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
+def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB,mark_supports=None):
     cols=list(w.columns(p));k=len(cols)+len(co)
     rows=[];rhs=[]
     rho=rep['radius'];D=rep['diameter']
@@ -90,9 +90,13 @@ def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
     _,close=pair.cross_lids(J[:,0],met,rho,True)
     for ii,jj,X,Y,dr,cut in close:
         add(free.scatter(w,cols,ii,X)+free.scatter(w,cols,jj,Y),dr*cfg['ratio'],2,1.e-5-cut)
-    B=hp['harmonic_pole_horizontal_radius'];fac=(1. if B<np.sqrt(2)*A else 0.)-np.sin(1/128)
-    mc=clock_mark(hp,rep,side)
-    add(-fac*hB/D,mc/D,3,mc-cfg['harmonic_macro_target'])
+    if mark_supports is None:
+        B=hp['harmonic_pole_horizontal_radius'];fac=(1. if B<np.sqrt(2)*A else 0.)-np.sin(1/128)
+        mc=clock_mark(hp,rep,side)
+        add(-fac*hB/D,mc/D,3,mc-cfg['harmonic_macro_target'])
+    else:
+        for witness,dw in mark_supports:
+            add(-dw/D,witness/D**2,3,witness/D-cfg['harmonic_macro_target'])
     width,i,j,u,v=pair.widths(J[:,0],dirs,cfg['cube'])
     pick=np.argsort(width)[-80:];F=np.zeros((len(pick),k))
     for idx,X in [(i[pick],u[pick]),(j[pick],v[pick])]:

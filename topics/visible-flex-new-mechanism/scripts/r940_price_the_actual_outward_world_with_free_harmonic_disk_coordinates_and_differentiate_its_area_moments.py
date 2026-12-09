@@ -161,7 +161,7 @@ def point_data(correction,weights,count,m,point):
     return load,slope
 
 
-def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=False,return_solution=False):
+def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=False,return_solution=False,solved_callback=None):
     r,t,w,vid,B,DB = mesh
     fk,C,ui0,wi = inner
     face = F @ F.transpose(0,2,1)
@@ -185,6 +185,8 @@ def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=F
     v = np.r_[solve_complex(factor,-b[:-m]),np.zeros(m)]
     U = U0 + np.sum(B*v[vid],axis=1)
     grad = base_grad + np.einsum('nka,nk->na',DB,v[vid])
+    if solved_callback is not None:
+        return solved_callback(area,inv,factor,v,U,grad)
     E = .5*np.sum(w*np.einsum('na,nab,nb->n',grad.conj(),A,grad).real)
     E += np.pi*.02**2 + np.vdot(v[:m],.02*load).real + .5*np.vdot(v[:m],fk@v[:m]).real
     rhs = np.zeros(N,complex); rhs[-m:] = -1j*load
