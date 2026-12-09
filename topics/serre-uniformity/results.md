@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-own-prime-type-tangent-recovers-the-actual-first-exit**（已证明）：[完整证明](results/R2119-the-own-prime-type-tangent-recovers-the-actual-first-exit.md)。非quadratic own-p的原Φ不需ν_p>h：在全p-ray有限模数上只容Savitt实际τ的一维非framed切线，定义最大type-W商。它到strict p-split商的核≤一个W；用ρ与χ_K JρJ^{-1}这两个真实同型点的差除p^h再modπ，精确得2Φ，故原Φ无条件在新商。ν_p=h时其局部非零线补strict空间；所有raw/AL/split-St/marked-inert小惰素生成证明照用，因为非quad U_p恒0。未把原strict商改名或误称所有p-ray类都可模。
+
 - **R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation**（已证明）：[完整证明](results/R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation.md)。整个原p-split W-ray允许惰浅极q的无分歧/St±三支局部商O[[t,x,y]]/(xy,(t−q−1)x,(t+q+1)y)，经z=t+x+y成秩3自由CM代数，保全部W切线。原理想类Frob加至多每q一个W的标记u_w=Frob_q²，统一生成阈值B=⌊I(L)/(6·2^{e0+|D|}∏Z(q+1))⌋；只需标记q≤B。给三支共用的cusp积分trace多项式及同一O线性λ，标记零恰杀非∞cusps的额外正指数项。无单ray multiplicity假设；原Φ在该strict商的读回仍守原own-p条件，后续type扩大商另证。
 
 - **R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp**（已证明）：[完整证明](results/R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp.md)。每个浅St极的∞/中间/0三种局部Fourier乘子统一为显式η无关表。选定K的非共振惰浅极J精确贡献Σ_{B⊂J}(∏B q)min({s}∪B)，共振极贡献∏(q+1)；因此小窗可能检测真浅极而不是界住good首逃。全实际sign fibres允许任D,Z互斥，把此前加权sum再乘∏_{Z}(q+1)，无需共振深度。保全部split浅极、消其余后有效因子为split(q+1)/2、其余q。逐cusp最低π阶与原Tate M|q+1保证适用于原p^{h+1}，仍为原导子依赖界。

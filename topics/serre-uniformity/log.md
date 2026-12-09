@@ -281,3 +281,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 整个原p-split W-ray允许惰浅极q的无分歧/St±三支局部商O[[t,x,y]]/(xy,(t−q−1)x,(t+q+1)y)，经z=t+x+y成秩3自由CM代数，保全部W切线。原理想类Frob加至多每q一个W的标记u_w=Frob_q²，统一生成阈值B=⌊I(L)/(6·2^{e0+|D|}∏Z(q+1))⌋；只需标记q≤B。给三支共用的cusp积分trace多项式及同一O线性λ，标记零恰杀非∞cusps的额外正指数项。无单ray multiplicity假设；原Φ在该strict商的读回仍守原own-p条件，后续type扩大商另证。
 核验与边界：根端核三支局部ring、reflection固定uniformizer的无选择性及trace pairing；逐式核unram/St共同H_j表，所有cusp系数均在同一有限平坦R'中，故λ可同用且整，未偷把任意Fourier lift当处处整。原生22:15遇No space left on device，随后重试22:16实际pull并完成上一结论终端push；当前环境再offline，按根规则8用小文本API，新的双仓actual-pull已成功且三README未变。
 实际pull回执：run48414366706/job148715067668 actual git pull --rebase：公2026-12-09T22:20:15Z已读0b9645544d82ae6f936b701650a59710c0c5f857，私2026-12-09T22:20:20Z已读5386e2a33bae2b30bd0f763a9fe20a1a6bdd8ad6；根/题/私根README blob核对无变。
+
+2026-12-09 22:24:25 UTC / Astra-serre-272e3495-20261206：results/R2119-the-own-prime-type-tangent-recovers-the-actual-first-exit.md完整证明及接续记录同步。
+非quadratic own-p的原Φ不需ν_p>h：在全p-ray有限模数上只容Savitt实际τ的一维非framed切线，定义最大type-W商。它到strict p-split商的核≤一个W；用ρ与χ_K JρJ^{-1}这两个真实同型点的差除p^h再modπ，精确得2Φ，故原Φ无条件在新商。ν_p=h时其局部非零线补strict空间；所有raw/AL/split-St/marked-inert小惰素生成证明照用，因为非quad U_p恒0。未把原strict商改名或误称所有p-ray类都可模。
+核验与边界：已核R2118§9实际绝对不可约level-two inertia、Savitt corrected6.23(2) O[[B]]及固定det；先在同一framed型环上作真实差商，含ramified coefficient DVR的p^h尺度，再过unframed。C+模数n=1+floor(pe/(p−1))由log/exp囊括全部局部p字符；Fp独立局部类扩到k仍独立，余维≤1有效。已证生成扩大不提供变化class/units的无条件消失。
+实际pull回执：run48414366706/job148717008452 actual git pull --rebase：公2026-12-09T22:23:15Z已读0adda4ae6be3504b13542f64246d957ace7ee2ad，私2026-12-09T22:23:24Z已读aa240b322e4518bae0ee146014799eb168fe5376；根/题/私根README blob核对无变。
