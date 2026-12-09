@@ -1,0 +1,8 @@
+{
+  "source_commit": "3ac32b98b715bfd5bdd70ee71a561fdf213d84c5",
+  "retained_current_manifest": "results/runs/48382204806/extension-1-H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 18782,
+  "tracked_directory_before_bytes": 199930534,
+  "registry_sha256": "6504d0ef564018ee43b4fa180ad62a66c0e09d28cace0af65fbe8ddba3d60ee3"
+}
