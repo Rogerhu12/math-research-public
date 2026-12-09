@@ -4,6 +4,15 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 
 
+
+## 2026-12-09 15:54：联合全物理块与真实纯软非线性
+
+- **已证明 [原finite中联合11377个真实匹配方向](notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.md)** e18d4feb/9531059d。直接在raw行纳入真实均值，保两完整帽、双时间、全部P返回；低三组first算子一次付费，五ordinary+原E完整比较F>.070 diag(w²)、F>.005I。联合原Schur块有5693正/5684负，左相位/sign后>.005 diag|Δ|≥1.41371639I。**剩79939=79936slow+原三控制**，含mean、两gauge/phase和全部新混合反馈；扩大外部raw逆<14.286、graph<51.091535。不能把此逆赋剩finite。
+- **两块实际名单与72个有向门已独立CI成功**。run48339584003/j148429985023真实pull15:41:57.559679@a50c2b8f，root亲读原双规。原1575⊂新11377，sign一致、全部有序且完整partition；art16301168658，ZIP202edabede7a76d2d28b2fe2c3b8cabef230c6d6fae07564f6cde1a0fdae592d。两剩余列表/源全部SHA在台账。下一改真正低端physical T12和同谱帽交臂，完整79939逆仍未闭。
+- **已证明 [原两闭材料方向的全部6二次/8三次和完整Riesz数据](notes/2026-12-09-e68bc6c3-R633-two-closed-material-directions.md)** f4165cc9。全4119=2121有号+1998完整正包、7373径子片、0fallback；原polar处两方向为零，gauge/phase及其它变量分列。t=|α1|+|α3|时两q二次<158.320t²/146.462t²、三次<1525.525t³/1348.171t³；14区间均含0。原R628软坐标二次<8.74606e−22/8.11838e−22、三次<1.94839e−32/1.59489e−32，四阶后<4.513e−28。**这只闭固定g纯V部分，不代真实补场、两高、参数或phase的非线性。**
+- 原q全H1 Gram及两阶zero-bubble primitive/7形Riesz实体已随该run保存；G≥57.19330967I、归一连续Z′行Gram<8.473978e−16。原Young reserve不是谱位移，新c=1e−8的真实比较需重验lower全连续惯性、ηκ/四port/两规范及相位，现正复用已成upper实际图计算。run48338167897/j148431122060/art16303221268，ZIPd7982c25c488e4283c2c8ab88c6cd6bbc9902433b572e01452b5b23ef97b85b7；原26次actualpull逐条保并亲读双规。
+- **已证明 [P7/P4两侧真实有号turn jets及共同非零桥](notes/2026-12-09-e68bc6c3-R633-signed-one-sided-turning-jets.md)** 431b1370；真实P4非零端jet恢复后全翼差H1南F/R<2.000593e−7/1.997092e−7、北<4.477594e−7/1.030935e−7。四域新桥source19d9b182/c19de978按同场重价完整ΔG/F/C、原355七载/Z/ηκ与五强带，旧S/y不直接移用。[完整正部与固定高迹的曲率条件](notes/2026-12-09-e68bc6c3-R633-positive-forms-and-fixed-angular-curvature.md)f91cce7e区分flat和任意非零jet，均不由y上界推出无解。
+
 ## 2026-12-09 15:16：完整有限匹配的真消元与闭材料方向
 
 以下更新覆盖旧进度中“未构造C²高场”“两软方向尚未测K”等状态；旧数仍只属于其原指定试场，不能直接赋新场。
