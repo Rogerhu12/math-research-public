@@ -1,0 +1,122 @@
+name: Evaluate the two complete northern mixed form error radii
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-north-tight-mixed-evaluation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/new/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48204135912
+          artifact-ids: '16237358938'
+          path: ${{ runner.temp }}/new/base
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48213716439
+          artifact-ids: '16241538003'
+          path: ${{ runner.temp }}/new/remote
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48163368834
+          artifact-ids: '16219366357'
+          path: ${{ runner.temp }}/new/incident
+      - name: Recover the original R614 positive coefficient certificate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          mkdir -p "$t/geometry"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/geometry"
+      - name: Check the source and install its pinned numerical dependencies
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PHYS/r623_north_tight_mixed_evaluation.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275196914
+          artifact-ids: '16269620905'
+          path: ${{ runner.temp }}/new/basis
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48278514561
+          artifact-ids: '16269259797'
+          path: ${{ runner.temp }}/new/joined
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48056648906
+          artifact-ids: '16164784020'
+          path: ${{ runner.temp }}/new/candidate
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275196914
+          pattern: north-material-turn-fields-*-48275196914
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/fields
+      - name: Reprice both complete physical mixed rows on the original 23 trial blocks
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_north_tight_mixed_evaluation.py" "$t" "$t/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: north-tight-mixed-physical-form-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
