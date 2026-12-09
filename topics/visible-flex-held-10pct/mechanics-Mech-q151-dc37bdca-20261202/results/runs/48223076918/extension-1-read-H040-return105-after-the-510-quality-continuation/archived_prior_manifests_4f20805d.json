@@ -1,0 +1,8 @@
+{
+  "source_commit": "2b3452d602ee990e94048720b21b03e1fe7a2b5a",
+  "retained_current_manifest": "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2128,
+  "tracked_directory_before_bytes": 199918569,
+  "registry_sha256": "e8982eeab23814fc5e7a62437f7261e92b31858f7fa6ca3d0dce1f623c4d1445"
+}
