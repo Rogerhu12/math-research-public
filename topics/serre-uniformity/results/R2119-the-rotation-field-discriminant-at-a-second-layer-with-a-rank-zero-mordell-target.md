@@ -7,12 +7,12 @@ $$
  k=\mathbf Q &\text{is impossible},\\
  D_K\gg_\epsilon p^{\,24/5-14/(15\sqrt2)-\epsilon},
                                       & k\ne \mathbf Q,\ k\ne K,\\
- D_K\gg_\epsilon p^{\,4-1/(2\sqrt2)-\epsilon},
+ D_K\gg \frac{p^{\,4-1/(2\sqrt2)}}{(\log p)^5},
                                       & k=K.
  \end{cases}                                                       \tag{1}
 
 $$
-The first exponent is greater than $4.14$ and the second greater than $3.64$. Consequently for **each fixed** $K$, a rank-zero target forces attained depth exactly one for sufficiently large $p$, for all original invariants, including integral ones and good or quadratically good reduction at $p$. The lower bounds use a Brauer–Siegel lower bound and are not claimed effective. The quadratic field in (1) may also vary with $p$; the original assertion in that case is the stated growth of its actual discriminant.
+The first exponent is greater than $4.14$ and the second greater than $3.64$. Consequently for **each fixed** $K$, a rank-zero target forces attained depth exactly one for sufficiently large $p$, for all original invariants, including integral ones and good or quadratically good reduction at $p$. The different-field bounds use ineffective residue estimates. The displayed common-field bound is effective; §4 invokes the already proved effective first-escape theorem to retain this distinction. The quadratic field in (1) may also vary with $p$; the original assertion in that case is the stated growth of its actual discriminant.
 
 ## 1. Two supports at an attained second layer
 
@@ -97,4 +97,36 @@ $$
 $$
 outside $6DU$. This is R1325's monomial argument with the two true conductors in (4).
 
-As $J$ is integral the curve is potentially good at this $q$. Choose a Frobenius preserving the residue field in a good-reduction extension, as in the different-field case. Its image in $S_4$ is still a four-cycle because the quotient is unramified at $q$. Hence the trace $a$ of the resulting elliptic curve over $\mathbf F_q$ is $2^{m-1}\bmod 2^m$. In particular it is even and nonzero. Again the coefficient prime $q=p$ is excluded by supersingularity. Its sign on $K$ is negative, so $p^2\mid a$. The even sharp Hasse comparison gives $p^4\le q$. Combining this with the four-cycle upper bound and $U\ll p^u$ gives $D=D_K\gg_\epsilon p^{4-u-\epsilon}$, completing (1). This argument needs neither bounded class number nor any sign condition on an $L$-value for the original curve.
+As $J$ is integral the curve is potentially good at this $q$. Choose a Frobenius preserving the residue field in a good-reduction extension, as in the different-field case. Its image in $S_4$ is still a four-cycle because the quotient is unramified at $q$. Hence the trace $a$ of the resulting elliptic curve over $\mathbf F_q$ is $2^{m-1}\bmod 2^m$. In particular it is even and nonzero. Again the coefficient prime $q=p$ is excluded by supersingularity. Its sign on $K$ is negative, so $p^2\mid a$. The even sharp Hasse comparison gives $p^4\le q$. Combining this with the four-cycle upper bound and $U\ll p^u$ gives $D=D_K\gg_\epsilon p^{4-u-\epsilon}$. Section 4 strengthens this to the effective logarithmic version in (1). This argument needs neither bounded class number nor any sign condition on an $L$-value for the original curve.
+
+
+## 4. Stronger registered inputs, with their exact field conditions
+
+Two earlier results sharpen the conclusion without a new sieve or an additional local-image assumption.
+
+First suppose $k\ne\mathbf Q,\mathbf Q(i)$ and $K\not\subset k(i)$. The actual same-field product $\Pi_K$ of [R2090, equation (2090.1)](R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md) includes the attained $p^2$ and satisfies
+$$
+                 D\gg_\epsilon \Pi_K^{4-\epsilon}.
+$$
+This theorem keeps arbitrary rational denominators and arbitrary positive cubic support. Applying it here, and using (2)–(3), gives the stronger necessary bound
+$$
+       D_K\gg_\epsilon p^{\,8-1/(3\sqrt2)-\epsilon}
+       \qquad\bigl(k\ne\mathbf Q,\mathbf Q(i),\quad
+                        K\not\subset k(i)\bigr).                  \tag{5}
+$$
+Its exponent is greater than $7.76$. The fields $K$ inside the indicated biquadratic extension remain governed by the earlier applicable bounds; one must not drop this eligibility condition. The constant in (5) is ineffective, as in R2090. This is an application of the registered theorem at the new second-layer height scale, not a new fourth-power discriminant theorem.
+
+For $k=K$, [R2095, equation (1)](R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md) already proves, with an effective absolute constant,
+$$
+             P_k^2\ll D U V_e\log^5(3D U V_e).
+$$
+Here $P_k$ is the product of the actual highest depths with quotient $k$, $e=m-1$ for its actual first escaping dyadic level, and $V_e$ consists of original poles with denominator valuation of exact two-adic valuation $e$. Its hypotheses do not require small $DU$. In the present integral situation $V_e=1$, while $P_k\ge p^2$. Thus
+$$
+                     p^4\ll D_K p^u\log^5(3D_Kp^u).
+$$
+If $D_K\ge p^4$ the common-field assertion of (1) is immediate. Otherwise the logarithm is $O(\log p)$, proving effectively
+$$
+                    D_K\gg
+                    \frac{p^{\,4-1/(2\sqrt2)}}{(\log p)^5}.         \tag{6}
+$$
+This supplies the claimed effective form, rather than importing the ineffective Brauer–Siegel constant from §3. The original first escaping quotient may be at $4$, $8$, or $16$ throughout. The genuine first layers, varying $D_K$, and inputs with both specified targets of positive rank remain open.
