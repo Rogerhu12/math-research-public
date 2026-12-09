@@ -25,6 +25,8 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全证、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义；[冻结芯正下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；原1ppm上证仍真，精化低于该数须先改表示，不外推精确GC。[真联合28物/61层](notes/2026-12-09-five-true-joint-steps-return-the-twenty-eighth-world-and-sixty-one-comparison-layers.md)：**48192062250/J147922182082**原完成，5真共同步均1/64，**物12c81266＋比较c1fe72ea/art16235467964**须成对恢复。931832独立误.215157、焦1.080832，未过；六全步g曲率先拒、半步物焦也拒，工作覆盖继续修。**48197626254/J147941443626**真实D/r后继已接同一对进科学步；D只降≥8.9、球门同步，不重旧步。仍欠完整闭管、全时固定g1ppm、冻结机器与mesh。
 
+[后继物理覆盖/全域增量控](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)源码已备：每试先价全物再判Q/g，物理分区焦峰必入、拒试各区坏足保留；cardinal二差SOC给原XYZ方向二阶≤2T，非混合曲率证。只接48197626254真实末对，不重其步。
+
 ## B global：完整变弯曲腰与全闭指标
 
 [两最大内禀平盘的严格面积障碍](results/R940-the-maximal-intrinsically-flat-disks-in-the-two-thick-moving-spheres-have-different-areas-under-every-registration.md)：48199209111将原同面积厚球两端各平盘面积差封为>.65166428，任意重注册不能精确等距；未给1ppm下界。保留全管.82、同相双宏、两个真共同负肩和既有六步。下一输入须实改完整极盘/连接环。
