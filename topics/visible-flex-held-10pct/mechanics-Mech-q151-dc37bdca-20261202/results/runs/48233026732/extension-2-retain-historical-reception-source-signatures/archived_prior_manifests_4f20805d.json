@@ -1,0 +1,8 @@
+{
+  "source_commit": "241a6c58bc0b89a287ff85c5a130082a41b10fce",
+  "retained_current_manifest": "results/runs/48233026732/extension-2-retain-historical-reception-source-signatures/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1708,
+  "tracked_directory_before_bytes": 199995524,
+  "registry_sha256": "ba437a1a7477bc6b773ee5b5d73408b691a9a51160f8f2d010c911ef72e72836"
+}
