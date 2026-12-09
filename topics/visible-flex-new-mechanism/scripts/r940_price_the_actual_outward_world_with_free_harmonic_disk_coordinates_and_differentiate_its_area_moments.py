@@ -104,7 +104,64 @@ def moments(u,weight,total):
     return terms, area_load, u_load
 
 
-def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.):
+
+def harmonic_pole_radius(correction,weights,count,m):
+    """Locate a zero on the two reflection axes of the actual disk solution."""
+    edges=np.r_[.02,.02+np.cumsum(4*weights[:count-m:m]/(2*np.pi/m))]
+    trace=correction.reshape(-1,m)
+    center=trace[0].mean()
+    candidates=[]
+    for j,sign in [(0,1.),(m//2,-1.)]:
+        vals=(sign*edges+trace[:,j]).real
+        for k in np.flatnonzero(vals[:-1]*vals[1:]<=0):
+            a=vals[k]/(vals[k]-vals[k+1])
+            candidates.append((edges[k]+a*(edges[k+1]-edges[k]),j))
+        if center.real*vals[0]<0:
+            # The exact harmonic extension of piecewise-linear angular data has Fourier
+            # coefficients sinc(k/m)^2 times the nodal DFT. At u near 1 use the trace.
+            ft=np.fft.fft(trace[0])/m
+            modes=np.arange(-24*m,24*m+1)
+            coeff=ft[modes%m]*np.sinc(modes/m)**2*np.exp(2j*np.pi*j*modes/m)
+            lo,hi=0.,1.
+            for _ in range(54):
+                x=(lo+hi)/2
+                val=sign*.02*x+np.sum(coeff*x**np.abs(modes)).real
+                if val*center.real>0:lo=x
+                else:hi=x
+            candidates.append((.01*(lo+hi),j))
+    if abs(center)<1.e-12:candidates.append((0.,0))
+    if not candidates:return None
+    rr,j=min(candidates)
+    return dict(r=float(rr),theta=float(2*np.pi*j/m),roots=len(candidates),
+                reflection_error=float(max(abs(trace[:,0].imag).max(),abs(trace[:,m//2].imag).max())))
+
+
+
+def point_data(correction,weights,count,m,point):
+    """Interpolation weights and radial derivative of the real harmonic coordinate on its zero axis."""
+    edges=np.r_[.02,.02+np.cumsum(4*weights[:count-m:m]/(2*np.pi/m))]
+    r,theta=point['r'],point['theta']
+    sign=1. if abs(theta)<1.e-12 else -1.
+    j=0 if sign>0 else m//2
+    load=np.zeros(count)
+    if r>=.02:
+        k=int(np.clip(np.searchsorted(edges,r)-1,0,len(edges)-2))
+        width=edges[k+1]-edges[k];t=(r-edges[k])/width
+        load[k*m+j]=1-t;load[(k+1)*m+j]=t
+        slope=sign+(correction[(k+1)*m+j].real-correction[k*m+j].real)/width
+    else:
+        x=r/.02;modes=np.arange(-24*m,24*m+1);orders=abs(modes)
+        base=np.sinc(modes/m)**2*np.exp(1j*theta*modes)
+        spec=np.zeros(m,complex);np.add.at(spec,modes%m,base*x**orders)
+        load[:m]=np.fft.fft(spec).real/m
+        nonzero=orders>0;ft=np.fft.fft(correction[:m]/m)
+        slope=sign+np.sum((ft[modes[nonzero]%m]*base[nonzero]*orders[nonzero]*
+                           x**(orders[nonzero]-1)/.02).real)
+    if abs(slope)<1.e-8:raise ArithmeticError('unresolved harmonic fixed point')
+    return load,slope
+
+
+def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=False):
     r,t,w,vid,B,DB = mesh
     fk,C,ui0,wi = inner
     face = F @ F.transpose(0,2,1)
@@ -145,7 +202,7 @@ def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.):
     report = dict(upper=float(E/np.pi-1),dual=float(lower/np.pi-1),moments=float(mom),
                   merit=float(value),max_moment=float(max(abs(a) for a in Z.values())),
                   worst_moment=max(Z,key=lambda k:abs(Z[k])),signed_jac_min=float(jac.min()),
-                  area=float(aw.sum()),pole_offset=float(abs(pole_value)))
+                  area=float(aw.sum()),pole_offset=float(abs(pole_value)),harmonic_pole=harmonic_pole_radius(v,w,N,m))
     if not need_gradient:return report
     src = scatter(vid,du[:len(r),None]*B,N)
     src[:m] += C.T@du[len(r):] + (2*pole_weight/m)*pole_value
@@ -156,7 +213,18 @@ def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.):
     stress0 = (prod-(mix+mix.transpose(0,2,1))/2).real
     tr = np.einsum('nij,nji->n',inv,stress0)
     S = (area*w)[:,None,None]*((.5*(tr+da[:len(r)]))[:,None,None]*inv-inv@stress0@inv)
-    return report,2*S@F
+    answer=(report,2*S@F)
+    if not particle_gradient:return answer
+    point=report['harmonic_pole']
+    if point is None or point['roots']!=1:raise ArithmeticError('ambiguous harmonic fixed point')
+    pt,radial_grad=point_data(v,w,N,m,point)
+    dual=np.r_[factor.solve(pt[:-m]),np.zeros(m)]
+    dual_grad=np.einsum('nka,nk->na',DB,dual[vid])
+    T=grad.real[:,:,None]*dual_grad[:,None,:]
+    T=(T+T.transpose(0,2,1))/(2*radial_grad)
+    contraction=np.einsum('nij,nji->n',inv,T)
+    Sr=(area*w)[:,None,None]*(.5*contraction[:,None,None]*inv-inv@T@inv)
+    return (*answer,2*Sr@F)
 
 
 def parameter_grad(ref,cfg,r,t,Fload):

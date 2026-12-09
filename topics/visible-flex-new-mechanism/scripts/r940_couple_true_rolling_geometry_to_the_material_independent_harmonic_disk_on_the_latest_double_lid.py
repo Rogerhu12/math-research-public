@@ -14,7 +14,9 @@ import r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_a
 
 
 def state(ref,cfg,base,r,t):
-    return pair.Caps(ref,r,t,cfg,base,(None,[]))
+    obj=pair.Caps(ref,r,t,cfg,base,(None,[]))
+    obj.stored_base=base
+    return obj
 
 
 def geom(w,j,p,dirs,side,cfg):
@@ -35,19 +37,40 @@ def geom(w,j,p,dirs,side,cfg):
 
 def intrinsic(mesh,count,m,inner,w,p,co,cfg,grad):
     F=w.evaluate(p,co)[:,1:3]
-    ans=disk.functional(mesh,count,m,inner,F,grad,cfg['center_weight'])
-    if not grad:return ans
-    hp,L=ans
-    dp=[np.einsum('nki,nki->',col[:,1:3],L) for col in w.columns(p)]
-    dx=[np.sum(vals[:,1:3]*L[ids,:,axis]) for ids,axis,vals in w.soft]
-    return hp,np.r_[dp,dx]
+    ans=disk.functional(mesh,count,m,inner,F,grad,cfg['center_weight'],particle_gradient=grad)
+    hp=ans[0] if grad else ans
+    pole=hp['harmonic_pole']
+    if pole is None or pole['roots']!=1:raise ArithmeticError('ambiguous material pole')
+    r=float(pole['r']);theta=float(pole['theta'])
+    test=state(w.ref,cfg,w.stored_base,np.array([max(r,1.e-12)]),np.array([theta]))
+    at=test.evaluate(p,co)[0]
+    B=float(np.hypot(at[0,0],at[0,2]))
+    hp['harmonic_pole_horizontal_radius']=B
+    if not grad:return hp
+    _,L,radial_load=ans
+    # The motion of the material pole in the source disk is its radial implicit
+    # derivative. Mirror symmetry fixes its angular axis throughout these trials.
+    def physical_load(L):
+        dp=[np.einsum('nki,nki->',col[:,1:3],L) for col in w.columns(p)]
+        dx=[np.sum(vals[:,1:3]*L[ids,:,axis]) for ids,axis,vals in w.soft]
+        return np.r_[dp,dx]
+    cart=np.array([at[0,0],0.,at[0,2]])/max(B,1.e-14)
+    term=np.zeros((1,6,3));term[0,0]=cart
+    direct=free.scatter(test,list(test.columns(p)),np.array([0]),term)[0]
+    dB=direct+np.dot(at[1],cart)*physical_load(radial_load)
+    return hp,physical_load(L),dB
+
+
+def clock_mark(hp,g,side):
+    B=hp['harmonic_pole_horizontal_radius']
+    return (min(B,np.sqrt(2)*side[2])-np.sin(1/128)*B)/g['diameter']
 
 
 def lifted_score(geo,hr,cfg):
     return cfg['geometry_weight']*geo['defect']+np.sqrt(max(1.e-12,hr['merit']))
 
 
-def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust):
+def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust,hB):
     cols=list(w.columns(p));k=len(cols)+len(co)
     rows=[];rhs=[]
     rho=rep['radius'];D=rep['diameter']
@@ -69,6 +92,8 @@ def proposal(w,J,p,co,met,rep,hp,gradient,side,dirs,cfg,keep,trust):
     W,der=pair.pole(w.ref,p,A)
     macro=np.zeros((1,k));macro[0,:5]=-der/D
     add(macro,W/D**2,0,W/D-min(.303,rep['macro_four_mark_at_prescribed_pole']-.00001))
+    B=hp['harmonic_pole_horizontal_radius'];fac=(1. if B<np.sqrt(2)*A else 0.)-np.sin(1/128)
+    add(-fac*hB/D,clock_mark(hp,rep,side)/D,0,clock_mark(hp,rep,side)-min(.303,clock_mark(hp,rep,side)-.00001))
     width,i,j,u,v=pair.widths(J[:,0],dirs,cfg['cube'])
     pick=np.argsort(width)[-80:];F=np.zeros((len(pick),k))
     for idx,X in [(i[pick],u[pick]),(j[pick],v[pick])]:
@@ -115,10 +140,11 @@ def main():
                             predecessor=sha,history=json.dumps(history),independent=json.dumps(report))
     for step in range(cfg['max_steps']):
         if time.monotonic()-start>cfg['direction_seconds']:break
-        hp,dh=intrinsic(*hbank,p,co,cfg,True)
+        hp,dh,hB=intrinsic(*hbank,p,co,cfg,True)
+        hp['registered_four_mark_ratio']=clock_mark(hp,g,side)
         score=lifted_score(g,hp,cfg)
         if step==0:print('RESTORED_PHYSICAL_INTRINSIC_DISK',sha,json.dumps(g),json.dumps(hp),flush=True)
-        dx,msg=proposal(bank,truth,p,co,met,g,hp,dh,side,dirs,cfg,keep,trust)
+        dx,msg=proposal(bank,truth,p,co,met,g,hp,dh,side,dirs,cfg,keep,trust,hB)
         if dx is None:
             print('INTRINSIC_LP_STATUS',msg,flush=True);break
         ok=False
@@ -131,6 +157,8 @@ def main():
             if gg['height_floor']<=-.40 or gg['rank']<.04 or gg['macro_four_mark_at_prescribed_pole']<min(.30012,g['macro_four_mark_at_prescribed_pole']-1.e-9):continue
             if cfg['geometry_weight']*gg['defect']>score:continue
             hh=intrinsic(*hbank,p2,co2,cfg,False)
+            hh['registered_four_mark_ratio']=clock_mark(hh,gg,side)
+            if hh['registered_four_mark_ratio']<min(.30012,hp['registered_four_mark_ratio']-1.e-9):continue
             gain=score-lifted_score(gg,hh,cfg)
             if gain<=5.e-8 or hh['merit']>hp['merit']*1.012:continue
             estimated_pde=float(a*(dh@dx))
@@ -146,6 +174,7 @@ def main():
     _,gg=geom(fine,jets,p,dirs,pair.fixedside(320),cfg)
     del fine,jets
     hb=dtn(*cfg['independent_mesh']);hh=intrinsic(*hb,p,co,cfg,False)
+    hh['registered_four_mark_ratio']=clock_mark(hh,gg,side)
     report=dict(geometry=gg,harmonic=hh)
     print('INDEPENDENT_INTRINSIC_AND_TWO_LID_GEOMETRY',len(history),json.dumps(report),flush=True)
     save(report)
