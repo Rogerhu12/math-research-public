@@ -1,0 +1,17 @@
+{
+  "decimal_precision": 220,
+  "first_cell": 3,
+  "last_evaluated_cell": 7,
+  "first_terminal_depth": 4,
+  "cell_right_derivative_factor": "0.01",
+  "long_ramp_factor": "0.01",
+  "positive_cut_radius": "0.9978126519505377",
+  "initial_bridge_length": "0.000001",
+  "join_quadrature_panels": [
+    48,
+    96
+  ],
+  "planned_wide_join_last_index": 199,
+  "planned_deep_joins": "Original Hu logarithmic germ-matching joins of radial length proportional to A_next^12 from n=200 onward; not evaluated or certified by this finite-prefix run.",
+  "scope": "Actual finite-prefix Dirichlet, Neumann and two explicit asymptotic-cone inputs for j=2,3; replace the old positive-cut proxy only after the infinite continuation has been justified."
+}
