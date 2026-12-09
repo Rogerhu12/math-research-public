@@ -45,3 +45,5 @@
 真正unit Toeplitz变基保持原J=N/D的Hankel行列式；逐prime-power区分A惯性层和B分裂层，外固定S给保守15m²分母预算，固定row excess额外仅O(m logm)。此预算没有替代完整Euler积分，也尚不足闭合。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 19:44:34 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae574bca8c342002b1074e433dd0c4e52abffc08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 19:44:36 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ade6f634c9cb316311c160491397cf461f00ed41**；相对前次已读提交，根 README 与本课题 README diff 均为空。
