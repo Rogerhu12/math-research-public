@@ -157,3 +157,5 @@
 2026-12-09 17:38:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 17:38:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551。以F=Q(√−2)反圆周首类和固定rankzero E−1800作中心，对每层实反射子域J_n得到(Z/pⁿ)^b注入严格Selmer；在全塔准确识别原compact cup核为(γ−1)²-torsion负部，正部恰原strict群。首层剩块明确为具体tame残余盖类群的E[p]同型商；标量p-rational性不自动控制它。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 17:45:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1549补证：原两位期间的Jacobi多项式与固定Cauchy矩。同一二阶周期方程在λ₀=−4d(d+2)有真实degree d<p/4 Jacobi解，两条归一期及其一阶λ变分完整写成固定三cusp的log与一条迭代积分。m=floor(p/12)的移动多项式全由固定双边Cauchy矩b_j(β)及一阶对数矩子式读取；所需窗中参数变分余项真落p²。完整F₂加权留数及高极原样保留。完整源稿已逐字收录正式证明。
