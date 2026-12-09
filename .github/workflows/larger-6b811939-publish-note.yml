@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 99a2e1953bf122701865919e132c738e274896e5
+      LARGER_EDIT_BLOB: 726f4649168ea2cf02c4b76ca0f5b87cce190e11
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -66,15 +66,18 @@ jobs:
           def expand(t):
               for a,b in replacements.items(): t=t.replace(a,b)
               return t
-          def file_content(e):
+          def file_content(e,preceding):
               if "content_blob" not in e:return e["content"]
               assert "content" not in e and 0<e["content_bytes"]<100000
-              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+e["content_blob"],headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github.raw+json"})
-              with urllib.request.urlopen(req,timeout=60) as response: body=response.read()
-              try:
-                  wrapper=json.loads(body)
-              except (ValueError,UnicodeDecodeError):wrapper={}
-              if isinstance(wrapper,dict) and wrapper.get("encoding")=="base64" and "sha" in wrapper and "content" in wrapper:body=base64.b64decode(wrapper["content"])
+              if e.get("sha")==e["content_blob"]:
+                  body=preceding
+              else:
+                  req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+e["content_blob"],headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github.raw+json"})
+                  with urllib.request.urlopen(req,timeout=60) as response: body=response.read()
+                  try:
+                      wrapper=json.loads(body)
+                  except (ValueError,UnicodeDecodeError):wrapper={}
+                  if isinstance(wrapper,dict) and wrapper.get("encoding")=="base64" and "sha" in wrapper and "content" in wrapper:body=base64.b64decode(wrapper["content"])
               assert len(body)==e["content_bytes"] and len(body)<100000
               assert hashlib.sha1(("blob "+str(len(body))+"\0").encode()+body).hexdigest()==e["content_blob"]
               return body.decode("utf-8")
@@ -93,7 +96,7 @@ jobs:
                   assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("FILE_CHANGED",p)
                   old=git("show","origin/main:"+p)
                   assert len(old)<=100000
-              new=expand(file_content(e)).encode()
+              new=expand(file_content(e,old)).encode()
               assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
               changes.append((p,old,new))
           a=obj["append"]
@@ -126,6 +129,19 @@ jobs:
               assert len(body)<100000
               for match in re.finditer(rb"from ['\"](\./[^'\"]+)['\"]",body):
                   materialize_reader(posixpath.normpath(posixpath.join(posixpath.dirname(name),match[1].decode())))
+          if "restoration_base" in obj:
+              scope=obj["restoration_base"]
+              assert scope=="topics/visible-flex-larger-amplitude/"
+              def restored_path(p):
+                  assert not p.startswith("/") and ".." not in p.split("/")
+                  if p.startswith("topics/"):
+                      assert p.startswith(scope)
+                      return p
+                  return scope+p
+              obj["restore_inline"]=[restored_path(p) for p in obj.get("restore_inline",[])]
+              for e in obj.get("restore_ended",[]):
+                  e["path"]=restored_path(e["path"])
+                  for stage in e["stages"]:stage["reader"]=restored_path(stage["reader"])
           for p in obj.get("restore_inline",[]):
               preceding=next(o for name,o,n in changes if name==p)
               reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
@@ -149,6 +165,13 @@ jobs:
                   print("RO",e["path"].removeprefix("topics/visible-flex-larger-amplitude/"),stage,len(restored),hashlib.sha256(restored).hexdigest())
                   current=str(pathlib.Path(os.environ["LARGER_WORK"],"old-"+str(index)+"-"+str(stage)+".json"))
                   pathlib.Path(current).write_bytes(restored)
+          for index,assembly in enumerate(obj.get("source_assemblies",[])):
+              script=assembly["script"]
+              assert script in changed_paths and script.startswith("topics/visible-flex-larger-amplitude/scripts/") and script.endswith("/restore_original_modules.py")
+              output=pathlib.Path(os.environ["LARGER_WORK"],"source-closure-"+str(index))
+              command=["python3",script,str(output)]
+              if assembly.get("include_calibration"):command.append("--include-calibration")
+              subprocess.run(command,check=True)
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
