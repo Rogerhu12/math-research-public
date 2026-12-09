@@ -505,3 +505,5 @@
 - [The actual negative shoulder past the protected circular characteristic interval](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)
 
 - [Whole fifth minimax sphere on its own frozen material](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md). The continuous relative Gram operator error is ≤1.204165e−7 and the whole two-sided reach exceeds its own D/10 by .04047656, from native state 81789f38.
+
+- [Complete tube of the 429-control movie, its joint physical and material half step, and a fixed product-section comparison metric](results/R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md).

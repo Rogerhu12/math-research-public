@@ -1,5 +1,5 @@
 {
-  "entry": "compare_a_fixed_metric_from_registered_product_sections.py",
+  "entry": "actual_integrable_successor_validator.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1268,14 +1268,22 @@
     "compare_a_fixed_metric_from_registered_product_sections.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_curvature_priced_comparison_metric_from_the_registered_real_torus_sections_and_one_common_conformal_density.py",
       "cc076a47fb70cc411ce0f3e9dbf515889a1c7c94"
+    ],
+    "actual_integrable_successor_validator.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_an_actual_successor_of_the_integrable_torus_world_with_its_returned_periodic_controls_and_frozen_material_metric.py",
+      "54d8bcd31e3dfd1cc35871e13dc1fdd3194f0873"
     ]
   },
   "previous": [
-    16340882369,
-    "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
+    16346826366,
+    "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"
   ],
-  "subject": "One complete area-normalized comparison tensor from multiple registered sections of the actual 429-control torus, its intrinsic curvature and both marked periods",
+  "subject": "Enclose the true cohomology and the moving tube of the accepted joint 429-world and 286-material half step at its own initial diameter",
   "additional_previous": [
+    [
+      16340882369,
+      "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
+    ],
     [
       16338869364,
       "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
@@ -1411,6 +1419,10 @@
     [
       16340112531,
       "c663338d132c344c5974a09f76602bdb48f9b02c0746d9ee93122660e2463e32"
+    ],
+    [
+      16343148252,
+      "cc51ac0382fe79db4895e7409d0c99bc33fd68a044f89f89bcd659ee65d4abfd"
     ]
   ],
   "restore_members": []

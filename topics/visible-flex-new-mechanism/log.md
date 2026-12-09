@@ -462,3 +462,5 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 - 2026-12-09 23:16 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增.github联合幅/六径控原生工作流；直接恢复第五真末物81789f38并在完整J加入幅约束响应列，保持原物理/全Gauss/实际闭XYZ接受门，继续幅度而不重复旧固定幅选择。
 
 2026-12-09 23:26 UTC. Native 48425949758 completed all 512 cells on the fifth 81789f38 state: actual static relative error ≤1.204165e−7, reach ≥.24828448, D<2.078080. [Certificate](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md).
+
+- B. 48425926578 closed all five remaining focal slabs of the 429-control torus. 48423520830 accepted one changed world and material half step; 48419116186 retained its parent. 48426409237 selected a fixed product-section tensor with held error .34836646129. [Receipts](results/R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md).
