@@ -1,0 +1,48 @@
+name: Bound the two-state wave shears on common optical time slices
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-common-time-wave-shear.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_common_time_wave_shear.py
+      - name: Pull and compare the repository and topic rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          artifact-ids: '16236731880,16237058238,16237576204,16237556121,16237526151,16237446000,16237436726,16237376120,16237167017,16237152865,16237061725,16236487582,16236402591,16236173726,16236167626,16236152605,16235419217,16235298998'
+          path: data
+      - name: Enclose all angular sectors on common optical time intervals
+        run: |
+          python -m pip install -q numpy
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_common_time_wave_shear.py data topics/visible-flex-exact-nearby/notes result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: common-optical-time-wave-shears-${{ github.run_id }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: error
