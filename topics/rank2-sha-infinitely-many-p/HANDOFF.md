@@ -27,3 +27,9 @@ Actions由完整degree90原多项式与Gauss变元重建56个有理Hankel矩阵�
 原p²壳精确分解为p²、p范数一对数平方及显式径向余项；真实N19两旧轨道证同一anti核固定log²非零。固定weight6 K₂及divided U_p K_{p−3}精确读取余项，未将模p身份擅自提升或固定19壳代作移动p壳。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 实际同步：2026-12-09 23:31:45 UTC，Actions run 48431276651 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **edbbf71a449b6e5d6a29764309b57d7c11c13120**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 登记187与本地恢复状态
+
+Actions run48431276651/job148758228382三条完整登记均成功：R7返回 d1c5596f042288a84db017edc8ab90827494a9b1，原Euler有限Smith edbbf71a449b6e5d6a29764309b57d7c11c13120，原N19 anti核3b4b3dbe55d62c0eb70a474158a26cd3f809d4ce。实际pull/read回执分别23:31:40的e77600d044ea059adbdd97e1da9918401ad42a31、23:31:43的d1c5596f042288a84db017edc8ab90827494a9b1、23:31:45的edbbf71a449b6e5d6a29764309b57d7c11c13120；两README均无差异。
+
+本地仅暂存内存并恢复了371个已提交的旧HANDOFF副本，成功重建sparse index；恢复后磁盘显示1.6GB可用，未删除其他课题文件。随后原生同步会话6119在环境再次离线时失联，尚未取回完成回执，不能算作成功pull；恢复后先核对HEAD与两README并补真实回执。研究与小文本登记继续通过可用接口进行。
