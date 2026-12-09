@@ -8,8 +8,8 @@ from flint import arb,ctx
 from complete_rational_geometry import bound
 from real_rational_slabs import prepare,source
 DRIVER=r'''
-struct Address{int child[6]{},number=0;bool leaf=false;};vector<Address> addr(1);map<int,int> roots[208];ofstream pending,stats2;
-I heights[208][65],semi[208];int parts=0,now=-1;double sraw;long long covered=0,evaluate=0,extra=0,positive=0,unresolved=0;
+struct Address{int child[6]{},number=0;bool leaf=false;};vector<Address> addr(1);map<int,int> roots[208];ofstream midAreaAddressOutput,stats2;
+I heights[208][65],semi[208];int parts=0,now=-1;double sraw;long long covered=0,evaluate=0,extra=0,midAreaPassCount=0,unresolved=0;
 int node(){addr.emplace_back();return int(addr.size())-1;}
 I ratio(const Coord&c){
  I old=raw_radius(c);double amax=0;
@@ -30,15 +30,15 @@ void descend(const Mixed&q,const Coord&c,int axis,Mixed&l,Mixed&h,Coord&cl,Coord
 }
 void extend(const Mixed&q,const Coord&c,int key,string path,int depth,int& budget){
  extra++;budget--;r=ratio(c);auto d=decide(q,c);
- if(d.pass){positive++;return;}
- if(depth>=19||budget<=0){unresolved++;pending<<now<<" "<<key<<" "<<path<<'\n';return;}
+ if(d.pass){midAreaPassCount++;return;}
+ if(depth>=19||budget<=0){unresolved++;midAreaAddressOutput<<now<<" "<<key<<" "<<path<<'\n';return;}
  int axis=d.split;
  if(c.hi-c.lo>1./256 && depth%3==0)axis=2;
  if(max(c.a,c.b)>=24&&axis<2)axis=2;
  Mixed l,h;Coord cl,ch;descend(q,c,axis,l,h,cl,ch);extend(axis==2?q:l,cl,key,path+char('0'+2*axis),depth+1,budget);extend(axis==2?q:h,ch,key,path+char('1'+2*axis),depth+1,budget);
 }
 void descend_tree(int ix,const Mixed&q,const Coord&c,int key,string path){
- evaluate++;r=ratio(c);if(decide(q,c).pass){covered+=addr[ix].number;positive++;return;}
+ evaluate++;r=ratio(c);if(decide(q,c).pass){covered+=addr[ix].number;midAreaPassCount++;return;}
  if(addr[ix].leaf){covered++;int budget=1000;extend(q,c,key,path,0,budget);return;}
  for(int a=0;a<3;a++){
     int low=addr[ix].child[2*a],hi=addr[ix].child[2*a+1];if(!low&&!hi)continue;
@@ -59,12 +59,12 @@ int main(){
  for(int k=0;k<npieces;k++){double v;nf>>ph>>v;semi[ph]=v;for(int j=0;j<=parts;j++){nf>>v;heights[ph][j]=v;}}
  if(!nf)return 9;ifstream f("rational-geometry-metadata.txt");double rr,al;f>>rr>>al>>nx>>ny;rq=rr;amin0=al;ifstream sc("prior-schur-radius.txt");if(!(sc>>sraw))return 18;
  for(int i=0;i<nx;i++)for(int j=0;j<ny;j++)f>>coeff[i][j];for(int i=0;i<4;i++)for(int j=0;j<4;j++){double v;f>>v;derivlim[i][j]=v;}
- pending.open("world/remaining-addresses-after-the-certified-interior-areas.txt");stats2.open("world/rational-focal-cover-after-the-interior-time-area-integrals.txt");
+ midAreaAddressOutput.open("world/remaining-addresses-after-the-certified-interior-areas.txt");stats2.open("world/rational-focal-cover-after-the-interior-time-area-integrals.txt");
  for(int i=0;i<208;i++){double a,b,s;if(!(f>>a>>b>>s))return 14;areaL=a;areaR=b;areaC=s;if(roots[i].empty())continue;now=i;
  auto A=readnet(2*i),B=readnet(2*i+1);long long before=covered,prev=unresolved;
  for(auto cell:roots[i]){Mixed q;int id=cell.first;net6(A[id],q.a.data());net6(B[id],q.b.data());for(int x=0;x<6;x++)for(int y=0;y<6;y++)q.d[x][y]=subv(B[id][x][y],A[id][x][y]);Coord c;c.ia=id/m;c.ib=id%m;descend_tree(cell.second,q,c,id,"");}
  stats2<<i<<" "<<covered-before<<" "<<unresolved-prev<<" "<<evaluate<<" "<<extra<<endl;}
- cout<<"new-area-focal-coverage "<<nold<<" "<<covered<<" "<<evaluate<<" "<<extra<<" "<<positive<<" "<<unresolved<<endl;if(covered!=nold)return 15;return 0;
+ cout<<"new-area-focal-coverage "<<nold<<" "<<covered<<" "<<evaluate<<" "<<extra<<" "<<midAreaPassCount<<" "<<unresolved<<endl;if(covered!=nold)return 15;return 0;
 }
 '''
 def main():
