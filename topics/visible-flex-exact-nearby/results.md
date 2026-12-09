@@ -5,11 +5,14 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 ## 本轮新增完整结论
 
+- **已证明 [R625：真实两端有号密度及南端有限 Jost 修正](results/R625-the-signed-turning-profiles-and-both-finite-core-corrections.md)** adfa7712。南参考 $1.0766934<C<8.452729$、$\|C'\|<158.603689$；完整Mellin尾界给 $J=16384,s_0=.0000115$ 的真实参考修正加权 $<-.0714I$，全部signed cross保留。BigInt d3ca84b3；和R624北355相配，实际势余及完整后续匹配独立。
+- **已证明 [R623 八原场物理行与两完整真实P2能量](notes/2026-12-09-e68bc6c3-R623-original-probe-actions-and-two-measured-positive-energies.md)** 9944232d。真高Gram $>.00013970611I$；减原低矩阵后的参考正隙 $>.00020786223$。实际常数scalar相位给双gauge内H1右逆 $<7.41480$；完整连续物理行含真帽及负通量，尚未晋为真实Schur。
+
 - **已证明 [R624：有号角 resolvent、精确根部 Mellin 符号及真实北端 Jost 门](results/R624-signed-root-resolvents-and-the-true-jost-core.md)**。同一足上全部正负频与交叉项保留；$K_C=-C_B(3D)^{-1/6}T_C(3D)^{-1/6}+E$，$C_B=3\Gamma(2/3)^2/(2^{2/3}\pi)$，$\|D^{1/6}ED^{1/6}\|<.86\|C'\|_\infty/J$。真实有限振幅与 Bessel 差小于 $.386/\kappa$；原北端参考 $p_0'$ 在 $J=355,s_0=.0000038249$ 的完整真实修正有严格负余量 $>.1598$。独立 BigInt 源 f6cb8882；完整定理 96c45b50。实际全势余、反足/高次 history 和低反馈仍分别保留。
 - **已证明 [完整同 temporal-sign 的幺正传播与频率缓冲](notes/2026-12-09-e68bc6c3-R617-complete-unitary-history-and-spectral-buffers.md)** bf553182。真实全频正则生成质量 $<11561$，完整 $[D^{1/2},U]$ 与权传播分别 $<29131,36703$；严格缓冲的 Duhamel 式保留离开高带后所有低 history，所需父算子解析权仍是明确输入。
 - **已证明 [同一 R618 响应的扩大根域](notes/2026-12-09-e68bc6c3-R618-enlarged-physical-root-prices.md)和[两脚真实移动角域](notes/2026-12-09-e68bc6c3-R618-moving-angular-foot-budget.md)**。根域 $.00035$ 通过原 W/C 门并重新支付全部一二阶脚费用；单腿/任意子段位移 $<.0000755190$，原宽差 $.00005$ 的嵌套流/Cauchy调用保留，终端导数 $<1.918$。原 [118 元文件的后续全负带证](notes/2026-12-09-e68bc6c3-R618-real-material-jets-on-118-elements.md) 1e5c68ab 覆盖 1944/1944 根间元的七复槽和实 Hss；这是指定实际线性方向的定义域，不是统一非线性球。
 - **已证明 [R623 两完整正翼的原低观察](notes/2026-12-09-e68bc6c3-R623-original-observations-on-each-complete-positive-wing.md)** 6a3e2f2f。原 G1 界收至 $.000336809/.000531610$，两真实参数与北 homothety、全部紧支 ξ 均齐；旧高场、全部正帽及四条真场误未删。
-- **已证明 [原两子午回代与连续 turn 修正](notes/2026-12-09-e68bc6c3-R623-two-unshifted-meridian-responses-and-continuous-turn-corrections.md)** a6e4e6eb：原正/转八条场、357 会合、所有径泡/两 gauge 都保留。参考 Schur 候选是一正一负，真实连续误须小于 $6.8385\,10^{-6}$ 才可晋级；已成两真 turn 泡把主要 δ 余缩至 $2.410642\,10^{-5}/4.478248\,10^{-6}$，P6 改载仍必须接回。
+- **已证明 [原两子午回代与连续 turn 修正](notes/2026-12-09-e68bc6c3-R623-two-unshifted-meridian-responses-and-continuous-turn-corrections.md)** a6e4e6eb：原正/转八条场、357 会合、所有径泡/两 gauge 都保留。参考 Schur 候选是一正一负，该原始参考隙 $6.8385\,10^{-6}$ 已由上方真实正翼能量改进；实际连续误仍须验证；已成两真 turn 泡把主要 δ 余缩至 $2.410642\,10^{-5}/4.478248\,10^{-6}$，P6 改载仍必须接回。
 - **已证明 [常数 scalar 的真相位右逆及两条物理切向](notes/2026-12-09-e68bc6c3-R623-constant-scalar-phase-and-two-physical-tangent-directions.md)** be6a6edb：原 cycles 归一 $-\ell_h(1)>.00035311938$，材料 H1 右逆界 $<9798$，两原 gauge 严格保持；完整 phase/gauge 切空间有正二维平面。这不是消去全低块后的 Schur 正性。
 
 ## 完整真实源和原控制系统
