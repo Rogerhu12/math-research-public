@@ -162,3 +162,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.246 — actual finite-flat Serre–Tate reading
 
 [Full proof](results/R57-two-hundred-forty-sixth-supplement-the-finite-serre-tate-reading-at-the-actual-study-place.md). The full study-prime star of the original CM point reads the actual scalar times the Mordell–Weil logarithm by the inverse unit moment, retaining all p/Euler factors. The same primitive differential gives mu=0 and lambda at most \(2g_\ell-1\). Deep CM values are nonzero with exact zero sibling trace; the origin value remains unproved.
+
+## R57.249 — the original moment as wild Frobenius and a supersingular residue sum
+
+[Full proof](results/R57-two-hundred-forty-ninth-supplement-the-original-moment-as-wild-frobenius-and-a-supersingular-residue-sum.md). The actual finite-flat differential produces a rational function with its complete wild polar parts. A good Hecke correspondence makes the whole original CM difference principal and expresses its scalar reading as a signed supersingular residue sum. Outside a thin set of study primes, the resulting Artin--Schreier cover has precisely computed conductor and genus; its Witt refinements and the joint two-row cover have full geometric monodromy. The prescribed original Frobenius vector remains unproved nonzero. A normalized unscaled donor gives an independent absolute Brauer functional, with the original scalar still retained.

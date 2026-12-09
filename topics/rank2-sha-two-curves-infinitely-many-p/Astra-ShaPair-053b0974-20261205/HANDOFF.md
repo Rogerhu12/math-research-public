@@ -35,7 +35,11 @@ primitive r0非零strict。d1是X[T]→X/TX且MW∩ker d1=0；k≥2时r0真给Sh
 
 [完整证明](results/R57-two-hundred-forty-sixth-supplement-the-finite-serre-tate-reading-at-the-actual-study-place.md)。原uF给primitive η且Cartier aη≠0；p全split固定markedH的完整study star给原scalar×MWlog=−inverse-unit moment Θη(1)，全部p/Euler/graph differential尺度已付。有限首jet精确，k=p及高项trace全核；same-point μ0、λ≤2gℓ−1，deep CM values非零但完整siblings trace0，原originNV仍缺。241已先登记；root全文17799B与Katz作者版Th2.1(1)–(4)已读。
 
-249及238/240/242仍核，不借冻结稿当已证引用。
+## R249：原读数的wild Frobenius与全超奇异留数和
+
+[完整证明](results/R57-two-hundred-forty-ninth-supplement-the-original-moment-as-wild-frobenius-and-a-supersingular-residue-sum.md)。原finite-flat η给Xi=−V^(p−2)(η/β)，SS完整主部保z^−p及z^−1；good L使整个CM差divisor经(T_L−L−1)主化，原scalar×MWlog等全SS signed residues。固定f0之外只除O(√X)个p，实际AS cover在至少(p−3)(g−1)点break1；深度h由Igusa invariant descent及Borger–Gurney family canonical lift给真Witt cover，joint monodromy满。原CM fiber却由单一Frob向量决定，不能据monodromy断其非零。rankzero donor绝对Brauer functional确定strict MW line，原scalar仍乘在外。root全文32526B和Mori2.4/2.6、Kassaei6.3全proof、Borger–Gurney5.2/5.3直接核读。
+
+238/240/242仍核，不借冻结稿当已证引用。
 
 ## Source77、同步与执行
 
@@ -49,8 +53,8 @@ primitive r0非零strict。d1是X[T]→X/TX且MW∩ker d1=0；k≥2时r0真给Sh
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native18:23:21进程前仍不可用，下探≤19:23:21。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。18:24:02及18:29:17 API主限额阻住78首次读，未写；本次仅请求actual同步，不计pull，随后核log。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native18:23:21进程前仍不可用，下探≤19:23:21。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。18:24:02/18:29:17 API主限额后退避，18:35:18恢复；78 request已commit18f565f8，等待实际run/log，不计完成pull。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: e03c01027fec48cd14cce25cb970696c99c3a8c7
-- api_fallback_checked_utc: 2026-12-09 18:35:18 UTC
+- api_fallback_checked_commit: 18f565f8f469e3642093e89ab346b8aa0e3c7b45
+- api_fallback_checked_utc: 2026-12-09 18:35:41 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

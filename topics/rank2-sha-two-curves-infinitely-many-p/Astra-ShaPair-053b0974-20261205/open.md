@@ -181,3 +181,5 @@ R250's fixed-field two-place vector lifts globally exactly when both original wh
 R241 identifies the exact original CM fiber degree, but connectedness, gonality and the separate congruence factor do not force nondivision for varying study primes. The base H stays fixed.
 
 R246's primitive same-point differential has mu=0 and bounded lambda, but its deep CM values have zero sibling trace. The original inverse unit moment at the origin remains the unpaid input.
+
+R249 constructs actual wild covers and gives the full supersingular residue formula for the original moment. Nonzero polar terms and full geometric monodromy do not imply that the prescribed original CM Frobenius vector is nonzero. The actual Weil-function derivative vector and its signed pairing remain arithmetic inputs. Higher Witt precision retains the same missing scalar; the independent donor's absolute Brauer obstruction does not remove it.
