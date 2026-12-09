@@ -299,3 +299,5 @@
 2026-12-09 21:10:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：A definite CM point and the original ordinary quadratic coefficient。原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。完整源稿已逐字收录正式证明。
 
 2026-12-09 21:18:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Sharp complex size of the same rational primitive minors。固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。完整源稿已逐字收录正式证明。
+
+2026-12-09 21:53:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Exact integral weighted corners and the true small Schur block。原weighted中心通过整monic根基在同一principal determinant全部反对角精确保精度；h=n+2仍有真p⁻¹极点。消去完整负格后small Schur modp恰原低Hankel，native高角本身未给其rank；ordinary原R与f₂W的真J-shift同时保留Euler零因子。完整源稿已逐字收录正式证明。

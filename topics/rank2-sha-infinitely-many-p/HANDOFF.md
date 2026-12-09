@@ -17,3 +17,9 @@ literature_and_alternative继续full-parent列与原低Hankel真defect；root核
 ## 本次继续登记
 
 原生登记重试实际pull --rebase后的已读origin/main：**3f97bb5c29e50bdf59519da4c5a8da0dd1f47b4e**；两README差异均空。
+
+### R1557补证：Exact integral weighted corners and the true small Schur block
+
+原weighted中心通过整monic根基在同一principal determinant全部反对角精确保精度；h=n+2仍有真p⁻¹极点。消去完整负格后small Schur modp恰原低Hankel，native高角本身未给其rank；ordinary原R与f₂W的真J-shift同时保留Euler零因子。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 21:53:09 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6dc184fbbd0cb5152370d70fdf8cedc1188838ff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
