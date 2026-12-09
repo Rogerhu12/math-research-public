@@ -1,0 +1,13 @@
+{
+  "source_commit": "1e3cadb1398d3ff9e79d22098a3a4bbc9535bad1",
+  "cap_parent_run": 48293064464,
+  "cap_parent_artifact": 16278714001,
+  "cap_parent_sha256": "e3669209ba9d000b99dec6447dfcad5a6966e90c8b363d1cffd268f24bc8b119",
+  "initial_physical_steps": 25,
+  "operating_radius": 1.01,
+  "diameter_guard": 10.0999,
+  "dense_angle_count": 256,
+  "independent_angle_count": 512,
+  "search_levels": 7,
+  "additional_trials": 12
+}
