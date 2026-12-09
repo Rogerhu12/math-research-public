@@ -32,7 +32,7 @@
 
 ## D cap　Bour闭环的全局共同度量
 
-[原等面积物与八锚](results/R940-the_certified_equal_area_thick_torus_has_one_exact_material_area_form_and_the_full_initial_metric_at_eight_motion_witnesses.md)已过全时管和双宏。当前[真物形与固定嵌入度量](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)取旧h16母τ=.721354的实际截面为单靶。原128、首24及再24三个真物均有完整法管，任注册共同g误分别>.09639905/.09468573/.09066168。之后选中8/256（索引1）保持准确总面积，48385472928全332段2,413,342焦与62,176,773远双足零余。其D₀≤s₀·341701791/2²⁷<2.545709350，reach至少该径上界/10；双宏>.32125396/.58894504D₀，去标>.23347935。相同(11,12)类140/0真能量比在[1.19695222396,1.19695504540]，比上一物严降>.00244639618，但任注册全g误仍>.089647；指定材图靶采样误.398641。大56级加密焦/球1.006556/1.000547，局部改后焦更坏，已退。当前真正改变紧足外侧物形以降全谱与周期。1ppm及同一固定g加密未闭。
+[原等面积物与八锚](results/R940-the_certified_equal_area_thick_torus_has_one_exact_material_area_form_and_the_full_initial_metric_at_eight_motion_witnesses.md)已过全时管和双宏。当前[真物形与固定嵌入度量](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)取旧h16母τ=.721354的实际截面为单靶。原128、首24及再24三个真物均有完整法管，任注册共同g误分别>.09639905/.09468573/.09066168。之后选中8/256（索引1）保持准确总面积，48385472928全332段2,413,342焦与62,176,773远双足零余。其D₀≤s₀·341701791/2²⁷<2.545709350，reach至少该径上界/10；双宏>.32125396/.58894504D₀，去标>.23347935。相同(11,12)类140/0真能量比在[1.19695222396,1.19695504540]，比上一物严降>.00244639618，但任注册全g误仍>.089647；指定材图靶采样误.398641。大56级加密焦/球1.006556/1.000547，局部改后焦更坏，已退。首次支持外增量失控，已改零步可行谱锥和真全域2jet信赖界。7步端点恒等共形更新的独立峰仍.402525。固定[靶截面一阶/二阶弯曲](results/R940-the-actual-fixed-embedded-comparison-torus-has-small-resolved-bending-strains-and-measurable-second-order-residuals.md)的23×25单模独立RMS .07710/1.04585，还未实现非刚族；正全价新物与四模连同二阶余应力。1ppm及同一固定g加密未闭。
 
 ## 共同完成门
 
