@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于03:52:13真双bootstrap/README核验success，03:52:14才退旧48188362906（已cancelled）。新每20min真双partial pull，320min从03:52:14至约**09:12 UTC**，**12-09 08:40 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复且根README同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。已触新7–8日JSON紧排：复用91348539词法算法，仅去字符串外空白，保护在跑双pull配置、[skip ci]禁旧科学重触；待实际维护回执。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复且根README同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 

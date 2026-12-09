@@ -1,0 +1,60 @@
+{
+  "classification": "actual lossless JSON layout-only maintenance; no scientific computation",
+  "job": 148076008171,
+  "result": {
+    "status": "completed",
+    "run": "48237467055",
+    "trigger": "547eeaa3658fa3284b1f821847593dc1311b9cf6",
+    "source_blob": "90eb9033b9d41447f62d9cdf77de0e27efe171fd",
+    "config_sha256": "583a2226c69e95be56d24368a221eed0ed38fc418c098262688addf8d68fa30d",
+    "no_old_scientific_task_repeated": true,
+    "exact_size_baseline_commit": "c8da8a3fc6f05504348a19f6d988e9b7004e110b",
+    "exact_size_baseline_bytes": 198529423,
+    "no_github_rest_metadata_request": true,
+    "no_credential_identity_change": true,
+    "actual_pull_parent": "2e57e1a72a620074654aebbf9cbf168127d54bba",
+    "actual_pull_utc": "2026-12-09 05:38:18 UTC",
+    "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+    "parent": "2e57e1a72a620074654aebbf9cbf168127d54bba",
+    "topic_bytes_before": 198563733,
+    "topic_bytes_after": 197878420,
+    "compacted_files": 329,
+    "saved_bytes": 685313,
+    "candidates": 337,
+    "skipped": [],
+    "attempts": 2,
+    "all_numeric_and_string_tokens_preserved": true,
+    "pushed_commit": "7e31f44935f151bb73a6854a1bd856ec56ccf806"
+  },
+  "outer_receipt": {
+    "run": "48237467055",
+    "trigger": "547eeaa3658fa3284b1f821847593dc1311b9cf6",
+    "attempt": "1",
+    "source_blob": "90eb9033b9d41447f62d9cdf77de0e27efe171fd",
+    "config_sha256": "583a2226c69e95be56d24368a221eed0ed38fc418c098262688addf8d68fa30d",
+    "exit_code": 0,
+    "outer_wall_ns": 26012721916,
+    "only_layout_whitespace_changed": true,
+    "no_scientific_program_executed": true
+  },
+  "artifact": {
+    "id": 16253345720,
+    "name": "actual-recent-json-layout-maintenance-48237467055-1",
+    "size_in_bytes": 56670,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16253345720",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16253345720/zip",
+    "expired": false,
+    "created_at": "2026-12-09T05:38:25Z",
+    "expires_at": "2027-01-08T05:38:24Z",
+    "updated_at": "2026-12-09T05:38:25Z",
+    "digest": "sha256:dd7236f727e7c6c60a67716b0a29a32783d8f90d73a5921fc1203f6c65def895",
+    "workflow_run": {
+      "id": 48237467055,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "547eeaa3658fa3284b1f821847593dc1311b9cf6"
+    }
+  }
+}
