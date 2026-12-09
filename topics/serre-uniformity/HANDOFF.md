@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：squared_trace
+
+**R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole**（已证明）：[完整证明](results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md)。同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
+
+主代理全文独核7381字源：所有g只改变输入向量，最后C投影及原3/2角色固定；小处字符保次项指标1+dj。Schur系数dim/|G|在q>p+1整，反射斜率−1，双线性转置固定ζp且反送e_−a至e_a，不偷换q-adic共轭处。trace(O[ρ(G)])整，所有原pole共享同一实循环域范数；全N与6N阈值按单pole重算。仍非p的绝对界。
+
+本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

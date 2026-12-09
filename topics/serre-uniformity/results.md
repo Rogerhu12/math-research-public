@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole**（已证明）：[完整证明](results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md)。同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
+
 - **R2119-the-full-height-at-either-specified-rational-mordell-target**（已证明）：[完整证明](results/R2119-the-full-height-at-either-specified-rational-mordell-target.md)。任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
 
 - **R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets.md)。对真实p≡2,4,5,7(9)的两指定width靶，参数b=2p^jJ^e与b^−1确互逆（s3s6=(2p)^3），故两2-Selmer共嵌移动F=Q∛b。若3∤v2b、b非Q3立方、原D3/D6的奇素支持并集每素在F仅一处，则所有Selmer理想赋值偶。hF奇时只剩同一正unit线，若其2处平凡便造普通class二商，故非平凡。实证dyadic model i=1/2/4/5的Kummer像各是阶2线，depth1与depth5不同；两行指标c3≠c6时一指定靶必Sel2=0。因此hF偶或log denJ≤L(p)，odd hF还给非整原深度1及全实际N/p<(p−1)/2。原v2J=0、J3mod4自动给两线不同，覆盖p1/2mod3：p1支只测试d2，完全不界K；原v2J=9、p2/5mod9亦自动不同，保留p3mod4。移动J立方类和D支持可无界；hF偶、多处分裂、3处立方、整J及首层小分母仍未排。

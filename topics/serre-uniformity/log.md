@@ -32,7 +32,12 @@
 核验与边界：根全文核10967字源b5e1155e97db607a7e715c566521d0114d0583ca，母表/双width物理指数与s3s6立方逐式付。独核所有F素位的square norm、h奇principal平方理想和普通Hilbert二商（real split），不混narrow class。Q2唯一cubic识别及所有i/u行构造有理局部点，i2/u1精确展开w²=13+8θ+7θ²，depth1/5之比非平方；E(Q2)/2阶2由无2tors与formal rank1付。R2102两个原dyadic分支已读；未抹p处立方抵消、D3D6共同素或3局地不可约条件。仅指定实际双靶至少一零秩，未用generic/平均rank或声称全部G4闭合。
 实际pull回执：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
 
-2026-12-09 06:42 UTC / Astra-serre-272e3495-20261206：results/R2119-the-full-height-at-either-specified-rational-mordell-target.md完整证明及接续记录同步。
+2026-12-09 06:36 UTC / Astra-serre-272e3495-20261206：results/R2119-the-full-height-at-either-specified-rational-mordell-target.md完整证明及接续记录同步。
 任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
 核验与边界：主代理已全文核验16729字原源；亲读R1928 §§3/5/6及R1838 §1全部证明，固定三点覆整周期及实际整层同源周期判据范围相符。核对有限型有理性/精确导子/坏系数消失、Hecke乘积Galois整性、自伴两维像、CM阶有界分母、Galois满标记域度O(p²)及挠阶多项式；仅在全部实际积分零后做外部ζp Fourier，不把ζp当椭圆自同态。完整高度随p增长，三层排除不是绝对Serre一致性。
+实际pull回执：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
+
+2026-12-09 06:37:24 UTC / Astra-serre-272e3495-20261206：results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md完整证明及接续记录同步。
+同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
+核验与边界：主代理全文独核7381字源：所有g只改变输入向量，最后C投影及原3/2角色固定；小处字符保次项指标1+dj。Schur系数dim/|G|在q>p+1整，反射斜率−1，双线性转置固定ζp且反送e_−a至e_a，不偷换q-adic共轭处。trace(O[ρ(G)])整，所有原pole共享同一实循环域范数；全N与6N阈值按单pole重算。仍非p的绝对界。
 实际pull回执：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
