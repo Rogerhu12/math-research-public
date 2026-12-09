@@ -157,3 +157,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1518 — two actual angular Gram values bound the complete pure-mode phase
 
 [Complete proof](results/R1518-two-phase-angular-Gram-bound-for-pure-mode-motion.md),unaltered radial original notes/R1518-phase-radial-Gram-original.txt. At the same label q=0 the phases0 andpi/(2k) give Glo=r²,Ghi=r²+beta²[(k²−1)²B²+k²u²]. One frozen angular row withrelativeepsilon implies entire materialquotient/D0<=k sqrt(2epsilon/(1−epsilon))/(k²−1),hence<.000943 at1ppm for everyk>=2. This needs noJacobiODE,monotonef,endpointvanishing orcurvaturesign. Different nonlinear immersions,time-dependent clocks andotherpaths remain outside scope. No scientific budget run/rerun;full task open.
+
+## R1519 — one full closed roof pays geometry but fails its true metric
+
+[Complete proof](results/R1519-complete-closed-roof-geometry-and-true-metric-failure.md),scripts/r1519. Explicit strong-C² closed movie has actualinitialD0<2.83,reach>=.285 alltime,fullE3material>.57 andwholevolumechange>.13 givingpositiveimagequotient. The samephysicalbody's angularGram atfilletend forcesanycommong relativeerror>.64 atitsstatedregistration. Newwholeheightcover.04 payssidechart z_s>.38;allpoles/joins/true6jets andglobalnormaloffsettube areincluded. Fourwholeoriginalpackages/eightliteralmodules retained;bandcoldreconstructionexplicitlydistinguishedfromlostsourceoriginalreturns. Source-onlyverification,zero science reruns. FullREADMEgoalOPEN.
