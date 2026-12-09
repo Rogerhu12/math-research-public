@@ -1,29 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 543,
+  "batch": 544,
   "jobs": [
     {
-      "name": "receive-rules-R28-JSON-from-original-successful-archive",
-      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/receive_R28_rules_JSON_from_the_original_completed_pull_4f20805d.json",
-        "--plan-sha256",
-        "70fcaf8ea6aa91f463b17dff8c59eacc211287bb9ad5e0bdfdd458b99c55f985",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
+      "name": "preserve-H080-sync-M20-original-15826895782-and-signed-H0",
       "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+        "{task}/parameters/preserve_H080_sync_M20_original_15826895782_with_identical_H0_bytes_4f20805d.json",
         "--plan-sha256",
-        "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726",
+        "00240e6c4baadd8f3d8846c5d8abc8ba4c1c934aa962467c3ae0c6267c1f2d62",
         "--out",
         "{out}",
         "--grid-dir",

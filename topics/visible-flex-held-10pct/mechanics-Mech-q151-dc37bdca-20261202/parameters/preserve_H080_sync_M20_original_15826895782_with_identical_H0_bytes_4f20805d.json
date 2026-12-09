@@ -1,0 +1,27 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47303600032,
+      "job_id": 144941003656,
+      "source_commit": "ca4a6f3813828663e9d7f92f3e84183d75e25095",
+      "archive_id": 15826895782,
+      "archive_name": "q151-extension-47303600032-1-contact-H080-fixed-sync-return310-kp256-M16-to-M20",
+      "archive_bytes": 107978860,
+      "archive_sha256": "4c66f99aada874ccf75bb6bd895ed00cc28ded7141e9d67469945a1d414eafaa",
+      "observed_expires_at": "2026-12-09T09:19:26Z"
+    }
+  ]
+}
