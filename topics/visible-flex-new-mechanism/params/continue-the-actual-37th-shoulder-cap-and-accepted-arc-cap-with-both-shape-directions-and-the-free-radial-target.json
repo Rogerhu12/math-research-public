@@ -1,0 +1,19 @@
+{
+  "source": "dc56fea15f150f81a151f32636bbdabb41561376",
+  "parents": [
+    48295763007,
+    48296948425
+  ],
+  "parent_artifacts": [
+    16279864732,
+    16281245873
+  ],
+  "common_source": 48293064464,
+  "operating_radius": 1.01,
+  "diameter_limit": 10.0999,
+  "work_angles": 256,
+  "independent_angles": 512,
+  "metric_radial_nodes": 67,
+  "steps": 12,
+  "retain_previous_independent_rolling_sites": true
+}
