@@ -1,0 +1,8 @@
+{
+  "source_commit": "a1efb550a0863c258a42fb71ee4f2fcf57efd565",
+  "retained_current_manifest": "results/runs/48372125091/extension-1-receive-H080-free275-original-577-saved-force-JSON/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3047,
+  "tracked_directory_before_bytes": 199313877,
+  "registry_sha256": "8428709623a4dade4861cff84707385779f1b99100d9da4a39021612319ec572"
+}
