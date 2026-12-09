@@ -1,0 +1,8 @@
+{
+  "source_commit": "f3df4ed0f8495a18f8c164df8f6f4c21d0822a17",
+  "retained_current_manifest": "results/runs/48342876840/extension-1-receive-H080-free50-original-570-saved-model-JSON/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199560056,
+  "registry_sha256": "dacc8c6dc9216520419d8492a97af4cb2dd8d8d669f030c08be6ce1b171050cc"
+}
