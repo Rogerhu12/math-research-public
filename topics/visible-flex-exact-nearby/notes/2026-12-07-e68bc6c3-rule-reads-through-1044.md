@@ -288,3 +288,56 @@ root本轮H首笔遭外部main并发CAS（非文件正文变更），已停止�
 
 [固定Dirichlet帽9020eafd→6fe72e91](2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md)先核原数据/辅助d,A/全部R484回转，再对真实D_b与已知normal中心取24谱/完整4阶余/560谱产品，全部355输出含mean/未知传播。art16277541760 ZIP70e23565604705e26579e15a920eb0e1c8c7dfc8aea219cecbbd034fe20c6872，signed[2,355,3] SHA548171722c4f0ff40c43dd7da4da31d0024d9d539a557ed52a1c9e4aef89152f。两true primitive/两DtN/北η/原normal误全保，cut价2.430166e−14/3.141865e−14；完整G_r1.466416e−13、u H1 7.07237e−9、held H1 7.10479e−9、δξ9.00485e−9，未计七区新测收益。
 Db展开同名变量与artifact多一级目录，70d1a444/c4cb9daf按全模块/真路径修复，原失败均未入科学，只续失败job。南mean主价仍是R484 qV→mean行；新的同一height段reader80f2759f/wfb832fb8b保原Dirichlet/零迹Schur。该workflow零jobs的inline pip冒号错误由7bada762仅改block修复，不计pull、不重任何图。七区32包独立运行，11:50已23片、无失败；原四格SHA复用。
+
+
+## 11:53–12:28：真帽整段、512完整源、全时序北核与原辛型
+
+这批核仍是原R607/R618及其明确同一场上的后处理，原355/P4/32片成功科学均不重算。12:10执行器替换只清空临时编排状态，全部既成源码、证明、工件保持；未重定义输入。12:13:41再次原生pwd探针仍报环境不可用，继续既有授权Actions。12:23共享GitHub user额度403后各agent停止重复请求，由root统一退避探测，继续保存推导与待推全文。
+
+本段真实pull的根/题README仍为 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；root另亲读12:00pure及12:16audit。32个七区job各自真实UTC/完整HEAD/规则哈希在单独逐片收据中，均由执行agent逐件读回。
+
+|UTC|完整HEAD|run / job|实际动作|
+|---|---|---|---|
+|11:53:30.797371314|7bada762f34fd553e3cd71cbfd94cb7080af336c|48295941269 / 148275230878|同一height全段Dirichlet自然DtN|
+|12:00:20.165354|449fe5a649d9c6eca916e415f8ab2fab73b1252c|48227060959 / 148279229418|global CAS后真实pull/rebase，root亲读|
+|12:00:39.997815623|449fe5a649d9c6eca916e415f8ab2fab73b1252c|48285954951 / 148279459203|七区首次join，只败工件递归路径|
+|12:08:02.415281485|e92d0e13e47e9785fd508ba611f11959f8115b5c|48285954951 / 148283800001|仅续join，全部原32包保留|
+|12:13:32.823437501|cf588cca1e7e857676f5b8bc4f9e63593bac4edb|48299338984 / 148287134238|全scalar及两根真实薄域|
+|12:16:06.329225|78d4d5932694f8b70768b26a1953d089bbb8977b|48299774798 / 148288641923|root Cayley独审及14组无损canonical|
+|12:20:44.611148140|6107cc148581e0cc2bdc42819fd49c1bcca382cd|48300569983 / 148291442261|真ξ/phase共源辛型，8×8有理门|
+|12:21:08.123665048|b7ed4f9ee7f5ad2d8fae5ed399f910f89667f180|48300654656 / 148291737497|stencil场读预检，待tar目录单修|
+
+[同Dirichlet完整帽a4dd7b29](2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md)在原9020eafd/6fe72e91上增加真实height整段Jacobi/自然DtN，不将固定点局部斜率用于整段。两cut<1.431944e−14/1.856196e−14，独立未计七区时Gr<1.345965e−13、δξ<8.30068e−9、场H1<6.52210e−9、held<6.55199e−9。source80f2759f/wf7bada762，art16280875303 ZIPcf8b036aec45bd2cd217238f1bc785a58b00fb92823242d46aebcfc75097ea14。
+
+[七区完整共同源4b08e6cd](2026-12-09-e68bc6c3-R628-common-weak-source-on-seven-meridian-intervals.md)为512原格、508新格及4个原pilot，15086实交片，32包均成功。初join只因四pilot多一级工件名目录，源41b7785385d505e88987358e75a325d70a76c990净−15B改unique递归后，仅重续join成功；未重做任何积分。art16281137145 ZIP809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e，signed[512,7,355,5] SHA2ac0dc96db67d4fb310dcdc108553e433c344f20d1d9a6458bbe921e6637d99b。[32件原收据2c481427](2026-12-09-e68bc6c3-R628-seven-interval-source-receipt.json)逐件保UTC/fullHEAD/job/ZIP与复用标记。
+
+对全部原R596允许集，五control signed增量两权最大2.092177e−15/2.718204e−15；与原3607格补集直接同账，两项总价3.684996e−14/4.613234e−14。结合真帽完整Gr<1.128753e−13、δξ<7.03082e−9、u H1<5.52976e−9、held<5.55508e−9。GEPP全tie/首最大仅各自较窄原集合，held<4.68332e−9/4.67270e−9，不代用全原允许集。剩inside model约2.94e−14，当前源00267002d3ce7800b878830b4d622787711c9996精确把同一原导数选择误e作为比较场；只吸收共同弱一阶B_b e，原T_actual全部Q/cubic/mixed原价不变，(B_b−B_A)e、phase、完整Z另付。λ=0全部五控/三层/两权回归已写入；首次只读未入科学，prepared32个实体在selected-cells.tar.gz，待单笔只读tar成员修复。
+
+[全时序北相对Cayley6e8550f0](2026-12-09-e68bc6c3-R624-all-ordered-northern-relative-cayley.md)从7032d706完整physical首项继续。Ma/M1同一高mask、全双ρ/双角及唯一真缝；完整双有向乘子质量<12.2，firstnorm<100。E=W^1/2D^1/6，K=V1^-1Va为Σ-unitary，−2iΣ(K−I)(K+I)^−1严格自伴；逆路径真反序与权顺序全保，全部n≥2收费η=B²e^(B/(6J))/(12J^(2/3))，Cayley余≤(100+η)²/[12J^(4/3)−(100+η)]。J2^22/24/26全余<.000479/.000191/.000076，保负隙>.1051/1.2545/1.6958。被排除低阶返回、其余光程和真finite matching仍不由该局部结论代替。
+
+源8fd20b803d472179d58df3d57c3134b33e9ff42b/blob9912cb72dbc86ce629e15f942c8bc688d0f332f9、SHA256696aa5eeb4bdc66fb462c3c4e75bc99ae9a1f6e22062b468623d005faeb6ed2f，root/global独立执行19严格有理门；48299774798再次读同blob并全部通过。全19门包含物理绝对/AC导/真缝质量、两种Cayley域和三余量，没有有限阶截断代全传播。
+
+12:00:22题tree82ebd33e1505e63a7085902dd78225a0801eca03、18486blobs、199870173B、余129827B。随后root的v3工作流f54a761efba9cb1ad2105bfb9b1ad22850fb3812按14个既有精确blob分组，116路径逐字及SHA256核；保14个原canonical与102个Git mode120000相对链接，所有路径读回原完整JSON。普通push **639a130e668cf32016d53b73767915ebb4180497**，无损减少1186636B，含完整索引增量后题198736961B，余1263039B，后续新source/元数据另加。全部原路径、每组SHA与来源HEAD在[既有归档索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)；没有删除唯一科学/数组。
+
+全scalar源e68c0da8c18beba5a92ece311588b6a2efe70457/wf1fe2368c40df486a2ac49aa07b23eebba41259f5复用11件现存真输入、未重solve，run48299338984/art16282431780，JSON84c59ceca6d0755d588f352234e42787479eb91d1191d6a1f73df62ce65f43c1，ZIP61f97e23298636e4bfb8059bf0d2fe6e4623c776794fe45ccd299ef43a5a120b。真root到固定负face两极薄pad用完整native角场与真实上下域足价；全普通+连续Z单位两ray四费用A±<.000060415662/.000652650210，B±<.000061851554/.000665575695，原K′参考两号仍保余。R581的35仅属于辅助witness，共同普通Young已进W，无重复35。active/encoded/phase/skew尚待同票，并非真S已非奇异。
+
+真四观测源1940b0353ee698e35784d5e9fbb12ccdfe6a3483/wfb6e78dbef1a00b85892e8c4ed8248cc86d88a5b5，run48297225414/art16281650406，八个B4^-1P=(0,I)归一门全过。真phase源45f095cada45d5ff8243269c5d0dc0bd2b9b63ff/wf6107cc148581e0cc2bdc42819fd49c1bcca382cd，run48300569983/art16283880096，JSON65c3e93578bd12cdbd861684167fdedf8a9f2e3abff0ba188ff6220bd078320c，ZIP1e4c299eb73ad04c697bdcd9a202d901b06c0f19de9796449e39743c2d2821c0。四普通观测在同源8×8有理Schur上给辛型系数<.111938963；两ray普通/Z skew A/B<2.22277901e−5/2.27119964e−5。phase误×误另有.000050709/.000076615量级，真正原六场作用及其与active/encoded交仍待同口径结清。
+
+12:22 amp六观测reader首笔遭外部main CAS（396412dad5ca24011f216e2746e7423f5ca8ebf6），该组三笔0成；root12:22:35触发pure48227060959。随后共享user额度暂拒读取，严守未亲读不续写；恢复后读取实际pull/双规再重推，不force。该等待没有重算或篡改任何科学输入。
+
+
+12:29:12 root退避后的单probe仍403；12:41:52单probe恢复，12:42亲读上述pure成功job148292772902：**12:22:51.556330Z@fdc8f10bef4bee017a019cac7d7873b826757c60**，两README blob原同，确在amp首笔CAS之后。实际12:22:53.336317题tree09385610102ee7cb66f2b62258f92225ef326e8a、18493blobs、198755128B、余1244872B。恢复后按原窗续推，不force。12:29公开raw数学页替代只读也不可用；12:34:58原生probe仍无executor，继续实际Actions。root下次真实pull最迟13:22 UTC。
+
+
+限额恢复后三笔amp已普通推成功：六真行source2292b396ac65658a4c11fb19d2a174364f8ef7a5（14913B）/wf90e5e3699b3f6e16cae3d1503e40eb4d7e7cb67b（7132B题外），[全scalar正式fca6afce](2026-12-09-e68bc6c3-R623-the-complete-uncertain-scalar-material-source.md)7649B；amp本人也亲读post-CAS pure才续。matching单修50274e3f06b3c2eb138d1048f9a235cca80aa542/blob80ab883ac6dcaba6610ed023be1868580bb34044净+322B，既读tar实体又把Z三槽先各自在完整母P6格取L²后再用Poincare，首失败尚未读科学实体，故无数字作废；仅续原148291737497。
+
+[北core更宽中转de639272](2026-12-09-e68bc6c3-R624-all-ordered-northern-relative-cayley.md)附节7，源6b1a0df0bf4d68064ca57603110d39ac63a235bf，23有理门root独跑、global独审代数。先形成整个P_L中的Σ-Cayley再压观察Π_J，第一项等原J首项；全误只用L。L4096的B<15.8,N<600,all-history+Cayley<.54，观察J2^24/26负余>.7146/1.1558；L16384的B<14.4,N<250,all-history+Cayley<.0394，观察J2^22/24/26负余>.0661/1.2152/1.6564。真实幅值1.24，幅差min(2.24,.024/(ns))，完整root Mellin而非绝对发散积分、实际F/foot/label/AC和所有真缝均保。明确未混用固定optical-s局部Galerkin与R630 material-slice全带Galerkin，<L低返及真端口仍须接。
+
+
+12:48 root亲读stencil成功job148306224331的全部三层实输出。保持完整原R596集、λ=1的同一比较场e H1<4.059814e−18，新连续Z<1.092256e−16单独加入；全体源两权2.208091e−14/2.690015e−14，Gr<9.902945e−14、δξ<6.221780e−9、场H1<4.897220e−9、held<4.919618e−9。actualpull12:45:03.927668232Z@111689f11bc913d08bddebf75f75ea423fb9a07f、两规原同（执行agent亲读），art16283469403 ZIPd38796e38b0a427c600e8b0df26f20119741789ef01a763fb38d512d26d66c3c。两个较窄允许集最佳λ=.75/0，held4.678435e−9/4.672692e−9，均不代用全原集；λ=0对照全部原五控×三层×两权过。下一真实T1与细Z按同一输出重价。
+
+六真行南北首job148305219620/148305219203只败已SHA锁输入在工件名子目录，未入科学；两次实际pull分别12:43:23.937756301/12:43:21.525908742，均@0d6cc746550370f1c49eaaa9a7f4aab73de8683d，agent逐次读两规原同。2371de996030d0d5c3e8b860a770ae91c8ead316净+40B只定位原模型，仍run48304504595，随后只续两失败job，不重任何已成355/P4。
+
+global独立读取buffer源blob71f323b61519ba8423c0ce3119217d6810e1ea09并实际执行23有理门全过，复核附证(31)–(35)完整P_L/两个Cayley域及固定s/材料叶区别。此前新8×8辛型的两端四组合与六输出两复制联合Gram也经amp独审，普通/零迹空间与R/35资源都保；最终纯scalar误×误的四port+phase联合费A/B<.000050699197/.000076603500，其余有号中心/物理校准/κ与gauge微余仍另付。完整真S还待原六场作用票。
+
+root于12:50也亲读stencil成功log的12:45:03.927668232实际pull及两个原README blob；下一root actualpull≤13:45 UTC。
