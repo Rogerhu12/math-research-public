@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor**（已证明）：[完整证明](results/R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor.md)。实际K=M的三项迹与完整H_pj的差是唯一实际二扭d=V*（e₂≠4）或−2V*（e₂=4），V为原J−1728正奇接触q≥5,q≠p之积；A=B^d满足√N_A≍√N_B/V，逐个消去正quartic导子。odd tame的真实根数为(−1)^{j−f}W(A)(−1)^{1+v₃N_A}。ω((p+1)/3)≤k时，残余odd正号给p≪_k√N_A(1+loglog3N_A)²，含整J；不把p11mod12的实际域冒认为H。Δ平方类−3时V1且W(A)=W(B)，所以v₃N_B偶则两残余号总有一正，解除这部分W−限制，六倍pole支得变U界p≪_kUloglog²U。无ω限制的odd新wild十二项迹亦给相应p^h深度界；v₃N奇且W+残余、变U及ω无界仍未闭合。
+
 **R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages**（已证明）：[完整证明](results/R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages.md)。实际Eisenstein p的每个固定tame角色都可一次平均全部primitive wild角色，无ω(p+1)限制。对任CM靶B、f≤1、N′=N_B/p^{2f}、C=√N′、D=1+loglog3N′，有效绝对A给X=max(A C p²D²,(A pD²)^{φ(p+1)})；若p^j>X且(−1)^{j−f}W(B)=+，整个exact conductor p^j秩为零。关键old模数仍用同一Mellin权，p+1条Teichmüller线上的非中央最短向量由p^i|Φ_d(a,abar)给长度≥½p^{i/φ(p+1)}。真6迹强制新wild，故任可用奇偶支有p^h≤pX；整J另有p^h≤p max(X,P0)，只P0未称有效。坏p、全部tame和两个CM型均保留；深度界不替代残余素绝对界。
 
 **R2119-the-full-two-primary-selmer-support-at-every-original-prime**（已证明）：[完整证明](results/R2119-the-full-two-primary-selmer-support-at-every-original-prime.md)。任实际p>37、任整/非整J、每ℓ≥5且ℓ^a∥p+1，令F=D^{Cℓa}、T=C_m和z为其二阶元，则Selℓ(B/F)^−≅(Selℓ(B/D)^{Cℓa})^−，局部缺陷全为z正号。故无阈值dim≥2^{v₂(m)−1}；ω(m)≤k时大p强制全primitive T，固定偶m则强制全部minus、dim≥m/2。每固定奇d的p=2dℓ^a−1因此给指定第二Q-pair非零，包含p2mod3、B_−及整J。对同一X=M(B[λ],√p,√dK)，两真实twist均有sℓ≤1+rχ，含坏ℓ、惰5及split7；7由原惯性排coef valuation1mod6。两root+迫指定ordinary类分量非零及ℓ|hX。未证明这些变化类群必消失，未控制增长d。
@@ -61,6 +63,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 3. 路线判断与登记边界
+
+**固定短和长度的严格限制。** 在Q[C_n]中，任非零算子若杀掉全部imprimitive角色，其非零系数至少2^{ω(n)}个：对每ℓ|n，C[ℓ]-coset的系数和必须为零；按H=∏C[ℓ]的coset分块，每个非零块是所有坐标线和零的数组。任一坐标至少有两个非零slice，每个slice继承其余坐标的零和条件，归纳得2^ω。primitive C[d]-迹的原标号数相应至少d·2^{ω(n/d)}。现有差积达到该下限，改变固定权重不能消掉无界ω量词；需要额外实际支撑信息或改变消费者。
 
 上述清单缩小了同CM比较的参考和域，但任大D/U、原浅pole以及原点的特殊增秩仍是原问题的独立输入。非显式绝对常数也可满足完成标准；当前没有得到它。所有固定辅助层谱证书、短素证书与固定S的Faltings有限性仅按实际量词使用。
 

@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor**（已证明）：[完整证明](results/R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor.md)。实际K=M的三项迹与完整H_pj的差是唯一实际二扭d=V*（e₂≠4）或−2V*（e₂=4），V为原J−1728正奇接触q≥5,q≠p之积；A=B^d满足√N_A≍√N_B/V，逐个消去正quartic导子。odd tame的真实根数为(−1)^{j−f}W(A)(−1)^{1+v₃N_A}。ω((p+1)/3)≤k时，残余odd正号给p≪_k√N_A(1+loglog3N_A)²，含整J；不把p11mod12的实际域冒认为H。Δ平方类−3时V1且W(A)=W(B)，所以v₃N_B偶则两残余号总有一正，解除这部分W−限制，六倍pole支得变U界p≪_kUloglog²U。无ω限制的odd新wild十二项迹亦给相应p^h深度界；v₃N奇且W+残余、变U及ω无界仍未闭合。
+
 **R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages**（已证明）：[完整证明](results/R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages.md)。实际Eisenstein p的每个固定tame角色都可一次平均全部primitive wild角色，无ω(p+1)限制。对任CM靶B、f≤1、N′=N_B/p^{2f}、C=√N′、D=1+loglog3N′，有效绝对A给X=max(A C p²D²,(A pD²)^{φ(p+1)})；若p^j>X且(−1)^{j−f}W(B)=+，整个exact conductor p^j秩为零。关键old模数仍用同一Mellin权，p+1条Teichmüller线上的非中央最短向量由p^i|Φ_d(a,abar)给长度≥½p^{i/φ(p+1)}。真6迹强制新wild，故任可用奇偶支有p^h≤pX；整J另有p^h≤p max(X,P0)，只P0未称有效。坏p、全部tame和两个CM型均保留；深度界不替代残余素绝对界。
 
 **R2119-the-full-two-primary-selmer-support-at-every-original-prime**（已证明）：[完整证明](results/R2119-the-full-two-primary-selmer-support-at-every-original-prime.md)。任实际p>37、任整/非整J、每ℓ≥5且ℓ^a∥p+1，令F=D^{Cℓa}、T=C_m和z为其二阶元，则Selℓ(B/F)^−≅(Selℓ(B/D)^{Cℓa})^−，局部缺陷全为z正号。故无阈值dim≥2^{v₂(m)−1}；ω(m)≤k时大p强制全primitive T，固定偶m则强制全部minus、dim≥m/2。每固定奇d的p=2dℓ^a−1因此给指定第二Q-pair非零，包含p2mod3、B_−及整J。对同一X=M(B[λ],√p,√dK)，两真实twist均有sℓ≤1+rχ，含坏ℓ、惰5及split7；7由原惯性排coef valuation1mod6。两root+迫指定ordinary类分量非零及ℓ|hX。未证明这些变化类群必消失，未控制增长d。

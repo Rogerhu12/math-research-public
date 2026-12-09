@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：full_ring_twist
+
+**R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor**（已证明）：[完整证明](results/R2119-the-other-half-of-the-eisenstein-ring-class-field-and-cancellation-of-the-positive-quartic-conductor.md)。实际K=M的三项迹与完整H_pj的差是唯一实际二扭d=V*（e₂≠4）或−2V*（e₂=4），V为原J−1728正奇接触q≥5,q≠p之积；A=B^d满足√N_A≍√N_B/V，逐个消去正quartic导子。odd tame的真实根数为(−1)^{j−f}W(A)(−1)^{1+v₃N_A}。ω((p+1)/3)≤k时，残余odd正号给p≪_k√N_A(1+loglog3N_A)²，含整J；不把p11mod12的实际域冒认为H。Δ平方类−3时V1且W(A)=W(B)，所以v₃N_B偶则两残余号总有一正，解除这部分W−限制，六倍pole支得变U界p≪_kUloglog²U。无ω限制的odd新wild十二项迹亦给相应p^h深度界；v₃N奇且W+残余、变U及ω无界仍未闭合。
+
+亲读全稿及DFV Prop6.4.1(d)完整证明末χ^s/χ=ε−8；核原E在2惯性循环且Frob交换两特征，不混同CM靶。借共同平方的两个生成角色和p未歧唯一选择付ν，3未歧延拓给显式d；VA局部符号付W比式，不仅取有限扭曲的最大值。LiXu原文一般惯性公式保η(√−3)，另以3处Hecke conductor+different补全全局号。残余primitive mean只把central subgroup6改3，imag线仍删；新wild差的三种频率互异且x0频率唯一，给非整有效结论，整J引用已推12项短和并保P0非有效。GAPS补最短primitive投影至少2^ω项的归纳理由，禁止由固定长度换权重偷渡ω无界。
+
+本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
