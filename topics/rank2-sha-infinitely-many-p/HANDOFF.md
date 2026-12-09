@@ -39,3 +39,11 @@
 对全部充分大split p，primitive球两Gauss和给p^nα300^(−2n)，两个Katz CM型经ε函数方程得到纯Θ_f²=c[u]A225·ιA400；先付零质量再由normalizer得J_w=J_f/δ。AH正号通常Selmer主猜想及基域限制注入给2ordΘ_f≥usual有理Selmer余秩，A400(1)非零，故J_w非零推出固定秩二E225整个通常Sha[p∞]有限，不预设Sha有限。保满旧射线与π750反序的无除零cross-square独立核对，尚缺无穷不同p的原对数非零。[完整证明](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)。
 
 实际同步：2026-12-09 02:07:43 UTC，Actions run 48210492282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8c8847c38b5b42a58c95bed2d5794a693cec1e88**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 最新复核与继续方向（2026-12-09 02:18 UTC）
+
+R1467补证 run 48208879295 / job 147979688769、R1468–1469 run 48210492282 / job 147985157462 已逐行读取完整成功日志；上列实际拉取与两README空差回执均已核。R1467正式补证 048f57cdf16e5df181779f1ebf63c5ad3257f01f、R1468 8c8847c38b5b42a58c95bed2d5794a693cec1e88、R1469 fe67bf8d4b29e3172aac0246b7bca4090817ca4a 的正文与immutable源稿逐字一致（仅相对链接作登记修正）。三份源分别为 fffe71b3b20b5702320a5b52f18dbccec30ab6e0、2ef9f84d93049045f8fc9b36f909961e0e5fecee、401a0a4661f61d2f0f132b75118199d990e8a365，root及三代理均全文独审。原AH正号2.4.17(1)及BD(2.8)–(2.13)已亲读，不调用后者的负号Gross–Zagier结论。
+
+open/GAPS已更新已付输入；QUEUE再次实读仍为本会话进行中。原生工作树 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717 的拉取仍报environment unavailable。API分支并发409时即时尝试原生pull、退避、重新读取未变blob再重试；open已正常提交592ed0ea14a4f5738c36c39c195d45e799859e5e，GAPS正常提交d14cd0026d80cdc3cf671ebe751d0f57c48027d5。无force或覆盖他人变更。
+
+继续：lit在原泛端点构造完整Gauss检测、相容的算术Frobenius代入 $d_n(3+Z^n+Z^{-n})$ 及分子系数的整数content；global计算真实奇次cyclotomic端点的归一分母高度，不能用小密度代替小总量；audit在同一120维旧格内计算完整7与13好球、原非零中心及h的真实局部线。此处均须保全部研究素核，未把另一个非零周期当原秩二首导。
