@@ -130,3 +130,8 @@ original继续完整有色余积及固定弦的原值；literature继续真实�
 ## R165：同一对角类的四种普通配置
 
 165：同一primitive三元组的四ordinary配置给四原字符的完整表；付2处(2,4,5)导子、γ³旧向量及非零局部因子。平行配置的真正第一导数b137/b219任一非零即两原usual Sha主部都有限，D_n z_n=pⁿb_n−res b0读实际étale类。交叉配置落在同一固定E1/E30003秩零全局线，f1²=unit·L137^ιL219且ord f1≥2+(s137+s219)/2；无1/pⁿ的binom(j,2)有限群读数给真实第二系数。对应toric几何为固定disc3。仍未证明指定导数无穷p非零。 [完整证明](results/R57-one-hundred-sixty-fifth-supplement-four-ordinary-refinements-of-one-diagonal-class-for-the-two-original-twists.md)。已知rankzero zeta向量非零只固定归一，不约束f1的二阶项；有限群式必须用完整实际对角类，不能替换为任意Mordell–Weil点。
+
+
+## R167：固定有理四元数函数的真正整数二阶矩
+
+167：在R165同一三元组上固定E′:y²=x³+30003x、disc3四元数代数及一份整数值有理测试向量v。两实际toric标m0、m分别给非零E1/E30003参考与原E137/E219乘积，完整局部Gauss规范使ordΘm=ordf1。全部旧标保留的球面整数S_r满足min(v_p S_r,r−1)=min(v_p𝓜,r−1)，𝓜为真正普通二阶矩；任一深度p^(r−1)不整除S_r即两原通常完整Sha主部都有限。尚未证明这种失败对无穷不同p发生。 [完整证明](results/R57-one-hundred-sixty-seventh-supplement-one-rational-quaternionic-test-vector-and-integer-second-moments.md)。此处统一向量v与旧level均不依p；S_r的有限集合、中心坐标及研究p仍变化。不同character的非零参考不能替代S_r的严格估值。当前入口是证明无穷研究p至少存在一个深度r使v_p(S_r)<r−1。
