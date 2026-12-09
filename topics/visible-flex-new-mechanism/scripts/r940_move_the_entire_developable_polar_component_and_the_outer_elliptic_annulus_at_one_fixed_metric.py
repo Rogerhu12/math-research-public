@@ -134,7 +134,10 @@ def main():
             from r940_complete_the_larger_flat_polar_component_of_the_fixed_long_meridian_with_four_disjoint_cylindrical_ears import audit
             oldcenters=np.load(Path(sys.argv[9]).parent/cfg['stored_supports'])['centers']
             G.columns.extend(orbit_columns(G.s,G.u,oldcenters))
-            if cfg.get('correct_exterior'):
+            if cfg.get('fixed_outer_shears'):
+                from r940_reduce_the_complete_fixed_metric_by_certified_triangular_shears_outside_its_actual_full_flat_component import audit as registered_audit
+                registered_audit(G,bank,A,checkpoint,oldcenters,kc,physical.t.L,nt.L,out,(physical,old,prev,front,frozen_comparison),cfg)
+            elif cfg.get('correct_exterior'):
                 from r940_restore_the_soft_exterior_of_the_whole_enlarged_euclidean_polar_component_and_reduce_its_frozen_tensor import audit as repair
                 repair(G,bank,A,checkpoint,oldcenters,kc,physical.t.L,nt.L,out,(physical,old,prev,front,frozen_comparison),cfg)
             elif cfg.get('transport_exterior'):
