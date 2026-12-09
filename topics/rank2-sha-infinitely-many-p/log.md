@@ -239,3 +239,5 @@
 2026-12-09 19:55:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The full rational column beyond the first exterior return。完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:55:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Joint auxiliary-prime densities for the three fixed points。真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:55:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：The common usual Sha factor for all ordinary study primes of 389a1。Zhang原定理覆盖研究p在辅助场任意分裂型；全部ordinary p除有限例外，所有固定BFH场的orbit阶偏移同为H_p=半个usual Sha阶或无穷。完整两sign积分结构与M∞=0付清，密度一适用范围未被当作密度一有限性。完整源稿已逐字收录正式证明。

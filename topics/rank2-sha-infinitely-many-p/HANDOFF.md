@@ -45,3 +45,9 @@
 真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:55:10 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1d3f125f7830190a24127dda8a9fe4f277c98fb2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：The common usual Sha factor for all ordinary study primes of 389a1
+
+Zhang原定理覆盖研究p在辅助场任意分裂型；全部ordinary p除有限例外，所有固定BFH场的orbit阶偏移同为H_p=半个usual Sha阶或无穷。完整两sign积分结构与M∞=0付清，密度一适用范围未被当作密度一有限性。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:55:15 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **04db1b9c948843415fdffe9d81c6d9a6cb1f1a67**；相对前次已读提交，根 README 与本课题 README diff 均为空。
