@@ -1,0 +1,116 @@
+name: Project true tangential and normal shape fields on two material movies
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-registered-physical-shape-frames.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=5547ff83d83289f97505e0fc7a49263b83d947dc
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-transfer-runtime-48315032010
+          path: ${{ runner.temp }}/registered-continuation/previous
+          run-id: 48315032010
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-local-continuation-48318960659
+          path: ${{ runner.temp }}/registered-continuation/continued
+          run-id: 48318960659
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-joint-mother-48321581994
+          path: ${{ runner.temp }}/registered-continuation/joint
+          run-id: 48321581994
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-chord-boost-48322536883
+          path: ${{ runner.temp }}/registered-continuation/words
+          run-id: 48322536883
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fit complete world positions in moving physical frames
+        env:
+          PHYSICAL_FRAME: 93db07c998d23bb92fb02552f6e866a3d5178cec
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+          GH_TOKEN: ${{ github.token }}
+          BASE_SOURCE: 74f8a72eaa11c052b46aa17b4fb5c60007a2091d
+          REF_SOURCE: 5b3b2bb88b84445281d2c9087f41bdbbf0168126
+          JOINT_SOURCE: 504ff228bfbad34e31c49d18af84608c5ef7fef3
+          NEXT_SOURCE: 7533a9394ad266a38b1983fe53cdcafbaa4bd4c2
+        shell: bash
+        run: |
+          set -euo pipefail
+          export SP_WORK="$RUNNER_TEMP/registered-continuation"
+          cd "$SP_WORK"
+          python3 - <<'PY'
+          import os,json,base64,hashlib,pathlib,subprocess
+          def pure(oid):
+              o=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<o['size']<100000
+              b=base64.b64decode(o['content'])
+              assert len(b)==o['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              return json.loads(b)['files']
+          pathlib.Path('prepare.py').write_text(pure(os.environ['BASE_SOURCE'])['r1492_transport_prepare.py'])
+          subprocess.run(['python3','prepare.py',os.environ['BASE_SOURCE'],os.environ['SP_WORK']],check=True)
+          for name,source in {**pure(os.environ['REF_SOURCE']),**pure(os.environ['JOINT_SOURCE']),**pure(os.environ['NEXT_SOURCE']),**pure('60a022d49598173f0370c4a0ede0278909b3dea7'),**pure(os.environ['PHYSICAL_FRAME'])}.items():
+              assert pathlib.Path(name).name==name
+              pathlib.Path('sp',name).write_text(source)
+          j=pathlib.Path('sp/r1492_joint_mother_and_space_time_shapes.js')
+          j.write_text(j.read_text()+'\nObject.assign(module.exports,{prepare,evalWorld});\n')
+          cert=pathlib.Path('sp/r1481_full_marked_transformed_certificate.cjs').read_text()
+          assert cert.count('function run(parent,activeM)')==1 and cert.count('diameter:15440')==1
+          pathlib.Path('sp/diameter_with_current_radius.cjs').write_text(cert.replace('function run(parent,activeM)','function run(parent,activeM,diameter)').replace('diameter:15440','diameter'))
+          PY
+          python - <<'PY'
+          from pathlib import Path
+          src=Path('sp/r1492_boost_parent_resume.cjs').read_text()
+          anchor="const result=sm('r1492_chord_boost_and_free_stabilizer').run("
+          assert src.count(anchor)==1
+          Path('sp/registered_physical_frame_resume.cjs').write_text(src[:src.index(anchor)]+"sm('r1492_physical_frame_seed.cjs').run({point,Y,releaseGrid,out});\\n".replace('\\n','\n'))
+          PY
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          node --version
+          node --max-old-space-size=6250 sp/registered_physical_frame_resume.cjs sp lower previous runtime
+          python sp/registered_global_frame_refinement.py derived runtime
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registered-physical-shape-frames-${{ github.run_id }}
+          path: ${{ runner.temp }}/registered-continuation/runtime/
+          if-no-files-found: warn
+          retention-days: 21
