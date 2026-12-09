@@ -39,7 +39,7 @@ The \(2126\) is one complete first-insertion norm on its joint low space. The ch
 | Remaining dimension | Compared form | Eight pivots exceed |
 |---:|---|---|
 |62181|\(F-.070D_w^2\)|.52667, .80103, .80021, .20153, .08560, .14795, .63291, .001567|
-|62181|\(F-.005I\)|.52167, .79571, .79573, .19448, .07683, .06347, .42589, .00000289|
+|62181|\(F-.005I\)|.52167, .79571, .79473, .19448, .07683, .06347, .42589, .00000289|
 |61970|\(F-.020D_w^2\)|.51408, .80658, .80381, .19721, .08047, .11257, .52214, .00000569|
 |61970|\(F-.001I\)|.51308, .80551, .80271, .19579, .07868, .09484, .47843, .001780|
 
@@ -55,3 +55,18 @@ Its weight is \(g=\sqrt{1+2^{-880}(1+2^{-120}D)^8}\). The single shifted fourth-
 The [directed consumer](2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.mjs) pins the preceding physical consumer, restores the two original complete material objects by their SHA-256, and changes its repeated-wave price alone. Both signed complements and retained sets are re-enumerated with the original quadratic norm test and the whole R612 phase interval. Each is compared with the actual 76371-trace list from the preceding study. Mode zero occurs once in each retained list. The respective largest indices are 278828105029535 and 272671462819012; the changed top is part of the second mask. The [reproduction workflow](../../../.github/workflows/exact-nearby-e68-r634-eight-group-midpoint-exterior.yml) records the four full lists, the finite endpoints and all 49 directed rectangle prices, as well as all four pivot sequences and the incoming material hashes.
 
 The directed assembly is commit `022e97bd222ad359fb196184976f7307f86adbe5`, and its full causal input is `503b119305b43e4a82aaecc7911946cdc7682377`. [The pre-publication rule read](https://github.com/Rogerhu12/math-research-public/actions/runs/48227060959/job/148513511415) reached `35237f4f125b0c89c456229ef7f1436458e206d0` at 17:32:02.580411 UTC, with root and topic blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
+
+## Execution and the interior stopping time
+
+The [independent Actions run](https://github.com/Rogerhu12/math-research-public/actions/runs/48363699877/job/148516834612) completed all 27 midpoint gates, 49 directed physical rectangles, 32 positive pivots and both signed 91313-trace partitions. Its actual pull at 17:36:38.337653 UTC reached `8f7fc6885a6f4ceb14c942938cccdf6054e4a9a0`. The two rule blobs were unchanged. Artifact **16314263268** has ZIP SHA-256 `3f1e3677dac5e2cf8d9443e5ad619ef9f415ef976b58676b0d3c82b99900a275` and retention through 2026-12-16. The artifact records the 267 distinct input extent pairs used in the physical comparison. The four actual signed counts, extreme indices and pivot sequences agree with the tables above.
+
+| Output | SHA-256 |
+|---|---|
+| complete-eight-group-exterior.json | `1ed10ed3ab5396d6ab4ed0d1881358955868a8f43d04667844c0f2d01ce77774` |
+| direct-flat-reaction-prices.json | `352df9a858244e6eb11d2cc704ffc3a6e13bf96332641e48a70d4cc2ef98b816` |
+| smaller-removed-signed.txt | `956b794f6204268a807ae7bf5bf47f3da2ce5447857550d1a211ffd68e481f03` |
+| smaller-retained.txt | `5b9b81cdd577dd11607b4cf85e2d7077fbff2ccbf31f20f887b78839991a972d` |
+| strong-removed-signed.txt | `8e92c81dece2f254277913ff039ea23af07c75633f45a63e99fa4a45ec8799d5` |
+| strong-retained.txt | `c372bf597fb6868ee7b6ca7ef9b3d7f6809b9c87461cfc0b030775479180378b` |
+
+The stopping-time assertion in (6a) of the [midpoint proof](2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md) also holds when the observing test has reached only an interior point on its way to the section. In the [underlying strong Perron evaluator](r508_physical_material_integral/matched_critical_impulses.py) the logarithmic increment on each cell is half the sum of the positive metric log-variation, the cell length times the positive part of the largest energy rate, and a nonnegative potential term times an upper bound for the integral of \(1/\sqrt\kappa\). In the [metric row builder](r508_physical_material_integral/projected_critical_momentum.py) the first term is zero in the aligned root collar, a positive-part rate on an ordinary cell, or its integrated antiderivative on a cell of fixed sign. Every partial-cell integral is bounded by its full-cell allowance. The additional whole positive log-variation is charged once. The R607 strong correction \(R_1\) is itself the exponential of integrated absolute error allowances, including the true singular potential, so any inward subinterval uses at most that factor. This proves the same full-half gain on \(t\to\tau\) for every \(\tau\) between \(t\) and the common section. No outward evolution estimate is involved.
