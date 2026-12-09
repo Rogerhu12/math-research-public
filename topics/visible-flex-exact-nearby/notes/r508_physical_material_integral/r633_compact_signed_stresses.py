@@ -156,7 +156,7 @@ def scalar_rows(profile,nodes,heads):
     return rows*np.sqrt(MASS)[None,None,:,None],np.sqrt(value)*UP+TINY,rad,mag
 
 
-def reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,pulse_edges):
+def reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,pulse_edges,bare_force=None):
     # Keep the original weak selector. On the actual compact support the
     # measure of the reduced determinant is entirely in the strong branch.
     with gzip.open(only(root/'geo','full-material-coefficient-budgets.json.gz',GEOMETRY),'rt') as f:
@@ -201,7 +201,8 @@ def reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,pulse_edges):
         dk=ds*kb+(1+ds)*min(D(2502),direct*iw*iw*UP)*eta
         dkfull=dk+(1+ds)*iw*iw*XI*int(G['shell'])
         M=D(B['M']);X=D(B['X'])
-        a0=X*dj+J*inv*((2*M+dm)*dm+(kb+dkfull)*dw+dk*D('7.278')+X*dc+D('1.886e-9'))
+        fb=D('1.886e-9') if bare_force is None else min(D('1.886e-9'),bare_force[e])
+        a0=X*dj+J*inv*((2*M+dm)*dm+(kb+dkfull)*dw+dk*D('7.278')+X*dc+fb)
         v0=2*J*min(D(2502)*max(wb,wm[e])**2,direct)*eta+reg[e,1]+reg[e,2]
         if pulse:
             # The model kernels are J_b W_b/(w_b^2 C_b), 2J_b. Their

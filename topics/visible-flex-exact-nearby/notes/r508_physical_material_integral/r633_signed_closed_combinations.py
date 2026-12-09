@@ -114,7 +114,7 @@ def run(root,out,compact=None):
     R=np.sum(reg,axis=1)
     if compact is not None:
         from r633_compact_signed_stresses import reduced_coefficients
-        gp,R=reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,compact["edges"])
+        gp,R=reduced_coefficients(root,nodes,h,reg,wm,W,c,gp,sh,compact["edges"],compact.get("bareForce"))
     hf=[];rm=[]
     for di,pin in zip(('sn','ns'),HFILES):
         with loc(root/'high',di+'-closed-material-flux.npz',pin) as d:
@@ -138,6 +138,11 @@ def run(root,out,compact=None):
         H=high_bounds(prof@av,c,wm)
         HM=weak_forms(H,c,W,sh,ds,1,0)
         ordinary=np.zeros(2,dtype=D);zsq=np.zeros(2,dtype=D)
+        # The exact dual of the compact load was computed with two FREE
+        # endpoint values on all original cells [3141,3161), not just on
+        # the smaller nonzero support. A full P6 test restricts there.
+        localize=compact is not None and compact.get('bareForce') is not None
+        sector_ordinary=np.zeros(2,dtype=D)
         charge=np.zeros(2,dtype=D);halves=[]
         extra=None if compact is None else compact["rows"][key]
         if extra is not None:
@@ -168,9 +173,27 @@ def run(root,out,compact=None):
                 slots=np.sqrt(np.sum((bulk+rr)**2/w[s],axis=0))*UP+TINY
                 priorhalf=part['prices'][key][k]
                 ordinary[k]+=(np.linalg.norm(slots)+D(priorhalf['physicalCut']))**2
+                sector={}
+                if localize:
+                    cell=np.arange(l,r)
+                    inside=(3141<=cell)&(cell<3161)
+                    if side=='north' and (sum(inside)!=20 or nodes[3141]>compact["edges"][0] or nodes[3161]<compact["edges"][-1]):
+                        raise ValueError('free-end Riesz block does not contain the true compact load')
+                    squared=(bulk+rr)**2/w[s]
+                    near=np.sqrt(np.sum(squared[inside],axis=0))*UP+TINY
+                    far=np.sqrt(np.sum(squared[~inside],axis=0))*UP+TINY
+                    pulse=D(extra['ordinary'][k]) if side=='north' else D(0)
+                    mixed=np.hypot(np.linalg.norm(far),np.linalg.norm(near)+pulse)*UP+TINY
+                    sector_ordinary[k]+=(mixed+D(priorhalf['physicalCut']))**2
+                    important=np.argsort(-squared.sum(axis=1))[:8]
+                    sector=dict(first=3141,end=3161,nearSlots=near.astype(float).tolist(),
+                        farSlots=far.astype(float).tolist(),compactOrdinary=float(pulse),
+                        largestOrdinaryCells=[[int(cell[i]),squared[i].astype(float).tolist(),
+                            float(c[cell[i],0]),float(c[cell[i],1]),float(gp[cell[i]]),float(R[cell[i]]),
+                            en[i,:,k].astype(float).tolist(),float(compact['bareForce'][cell[i]])] for i in important])
                 zn=bulk[:,0]+D('.061151')*h[s]*(BAND*bulk[:,1]+bulk[:,2])
                 zsq[k]+=(D(priorhalf['referenceDerivative'])+np.linalg.norm(zn)*UP+TINY)**2
-                info.append(dict(coefficientDerivative=float(np.linalg.norm(zn)*UP+TINY),turnEnergy=en[(1216,3159)[si]-l,:,k].astype(float).tolist(),slots=slots.astype(float).tolist(),jointPhysical=np.sqrt(np.sum(d**2/w[s],axis=0)).astype(float).tolist(),
+                info.append(dict(compactSector=sector,coefficientDerivative=float(np.linalg.norm(zn)*UP+TINY),turnEnergy=en[(1216,3159)[si]-l,:,k].astype(float).tolist(),slots=slots.astype(float).tolist(),jointPhysical=np.sqrt(np.sum(d**2/w[s],axis=0)).astype(float).tolist(),
                                  energy=np.sqrt(np.sum(en[:,:,k]**2,axis=0)).astype(float).tolist()))
             # The three physical coefficient changes in K have two equivalent
             # forms, -dB(H-X,Y)-dB(H,X) or -dB(H-Y,X)-dB(H,Y).
@@ -194,6 +217,9 @@ def run(root,out,compact=None):
         for k in range(2):
             r=min(D(prior['charges'][k]['ordinary']),(np.sqrt(ordinary[k])+D(prior['weakTotal'][k])+
                   D(rb['rows'][key]['rieszCenterUpper'][k])+D(rb['rows'][key]['inputMomentArithmetic'][k])+(0 if extra is None else D(extra['ordinary'][k])))*UP+TINY)
+            if localize:
+                r=min(r,(np.sqrt(sector_ordinary[k])+D(prior['weakTotal'][k])+
+                    D(rb['rows'][key]['rieszCenterUpper'][k])+D(rb['rows'][key]['inputMomentArithmetic'][k]))*UP+TINY)
             zz=min(D(prior['charges'][k]['derivative']),(np.sqrt(zsq[k])+D(prior['weakDerivative'][k])+(0 if extra is None else D(extra['radialDerivative'][k])))*UP+TINY)
             prices.append(dict(ordinary=float(r),derivative=float(zz),charge=float((r*r+18*(1+1/D('.065'))/D('.0998')*zz*zz)*UP/size)))
         result[key]=dict(normalizedTrial=z,charges=prices,halves=halves,originalBorders=br)
@@ -202,7 +228,11 @@ def run(root,out,compact=None):
     if len(rules)<3:raise ValueError('missing pull log')
     out.mkdir(exist_ok=True,parents=True)
     p=out/('signed-physical-combination-prices.json' if compact is None else 'compact-repriced-closed-meridian.json')
-    p.write_text(json.dumps(dict(rows=result,fields=identity,rules=rules),allow_nan=False,sort_keys=True)+'\n')
+    body=dict(rows=result,fields=identity,rules=rules)
+    if compact is not None and compact.get("bareForce") is not None:
+        body['bareForce']=compact['bareReceipt']
+        p=out/'bare-reference-force-and-signed-stress-sectors.json'
+    p.write_text(json.dumps(body,allow_nan=False,sort_keys=True)+'\n')
     print('SIGNED_COMBINED_RESPONSES',json.dumps(result,sort_keys=True),'PULLS',json.dumps(rules),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
 
 

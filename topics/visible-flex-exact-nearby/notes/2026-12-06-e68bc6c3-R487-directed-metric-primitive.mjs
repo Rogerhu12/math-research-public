@@ -4,7 +4,7 @@
 import {ONE,I,Z,U,fromFloat,add,sub,neg,mul,div,scale,abs,hull,exp,jets,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {MetricSplit} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
 const norm=a=>[0n,abs(a)],sym=a=>[-abs(a),abs(a)];
-export function prepareDirectedMetricClock(metric,times,{tolerance='1e-18',maxLeaves=200000,onProgress=()=>{}}={}){
+export function prepareDirectedMetricClock(metric,times,{tolerance='1e-18',maxLeaves=200000,onProgress=()=>{},keepModel=()=>true}={}){
  const N=metric.order,J=jets(N),tol=I(tolerance),S=metric.southJoin,
   shifts=metric.cuts.map(x=>{const q=add(x,S);return Number((q[0]+q[1])>>1n)/2**160;}),
   clock=Array.from(new Set([...times,...shifts.filter(x=>x>times[0]&&x<times.at(-1))])).sort((a,b)=>a-b),
@@ -25,7 +25,9 @@ export function prepareDirectedMetricClock(metric,times,{tolerance='1e-18',maxLe
   const inv=J.exp(J.scale(L,I(-2))),ran=J.exp(J.scale(R,I(-2))),
    flatFee=mul(scale(flatLog,2),exp(add(neg(scale(R[0],2)),scale(flatLog,2)))),
    reciprocalRemainder=add(norm(ran[N]),flatFee);
-  pieces.push({a,b,model:m,reciprocal:inv.slice(0,N),reciprocalRemainder,logLeft:LW,logCenter:centerLog});
+  // All primitive increments and the physical partition are identical for every reader.
+  // A range consumer may release unneeded Taylor arrays after updating the clock.
+  pieces.push(keepModel(pieces.length)?{a,b,model:m,reciprocal:inv.slice(0,N),reciprocalRemainder,logLeft:LW,logCenter:centerLog}:{a,b});
   maxPrimitiveLocalWidth=Math.max(maxPrimitiveLocalWidth,Number(width)/2**160);
   LW=add(LW,q.whole);if(pieces.length%500===0)onProgress({metricLeaves:pieces.length,last:b,rejected,logWidth:Number(LW[1]-LW[0])/2**160});
  }
