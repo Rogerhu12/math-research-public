@@ -15,9 +15,9 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
-      LARGER_ADMIN_WORK: /tmp/larger-6b811939-admin2
-      LARGER_ADMIN_RECIPE: 049e59dbbd253e778be00f8857b3f79e0968172f
-      LARGER_ADMIN_DRIVER: a51f9a103b5ce1db76fdaf187b71916aa8ded0ea
+      LARGER_ADMIN_WORK: /tmp/larger-6b811939-admin3
+      LARGER_ADMIN_RECIPE: baeb71b745b13bc7b0657774e089acd547fd2e13
+      LARGER_ADMIN_DRIVER: a84066d7944b0616f37552b2fe1046ec0506b5ca
     steps:
       - name: Verify exact administrative restoration without scientific execution
         shell: bash
@@ -32,8 +32,8 @@ jobs:
         with:
           name: larger-6b811939-exact-identity-preparation
           path: |
-            /tmp/larger-6b811939-admin2/prepared-files.json
-            /tmp/larger-6b811939-admin2/whole-identity-manifest.json
-            /tmp/larger-6b811939-admin2/restoration-result.json
+            /tmp/larger-6b811939-admin3/prepared-files.json
+            /tmp/larger-6b811939-admin3/whole-identity-manifest.json
+            /tmp/larger-6b811939-admin3/restoration-result.json
           if-no-files-found: warn
           retention-days: 90
