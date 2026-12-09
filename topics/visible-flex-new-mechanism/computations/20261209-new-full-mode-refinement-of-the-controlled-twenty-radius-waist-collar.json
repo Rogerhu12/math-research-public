@@ -1,0 +1,16 @@
+{
+  "maximum_weak_meridian_curvature": "3/5",
+  "curvature_ramp_length": "1/5",
+  "negative_collar_length": "6/5",
+  "new_angular_resolutions": [
+    8192,
+    16384
+  ],
+  "relative_tolerance": 1e-9,
+  "absolute_tolerance": 2e-12,
+  "maximum_meridian_step": 0.00015,
+  "maximum_numerical_focal_before_stop": 1.025,
+  "saved_meridian_intervals": 48,
+  "seconds_per_new_resolution": 2400,
+  "scope": "Only new angular resolutions 8192 and 16384 of the same fixed new Cauchy problem. The preceding 1024/2048/4096 calculation used a truncated derivative only in k,m while integrating unprojected frame products; its actual physical position compatibility failed badly, so none of those fronts is an accepted isometric or thick world. This new discretization uses the same full angular differentiation operator for the PDE and physical jet audit, and a smaller actual meridian step. No previous resolution or failed direction is replayed."
+}
