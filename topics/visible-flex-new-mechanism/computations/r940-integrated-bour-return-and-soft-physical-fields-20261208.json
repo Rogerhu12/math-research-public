@@ -1,5 +1,5 @@
 {
- "entry": "continuous_rational_high_points.py",
+ "entry": "true_high_accuracy_rational_area_feet.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -808,13 +808,17 @@
   "continuous_rational_high_points.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_locate_continuous_focal_and_two_distinct_normal_ball_material_feet_on_the_positive_rational_aligned_torus.py",
    "8ca0d8df1f6738867af6baa3252e2363bc3402f7"
+  ],
+  "true_high_accuracy_rational_area_feet.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_normalization_at_the_nearly_active_rational_torus_feet_by_local_complex_gauss_bounds.py",
+   "26a9eb2b9d55d9055f7c6a91590273c766afb8b4"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Refine material, time and remote second-foot coordinates of the unbowed geometry gate using the already saved 1248-time physical bank",
+ "subject": "Direct high-accuracy total areas and actual curvature ratios at the two genuine active material feet",
  "additional_previous": [
   [
    16261019652,
@@ -827,12 +831,17 @@
   [
    16259048135,
    "b888fef0fb473465c6e35361be1770531c738d4b7b872a387114c2fd3ebeac60"
+  ],
+  [
+   16262492200,
+   "99c8a1a06e9ca425acfbee4f340c2c4c9c4f7fd3268f33c81c2751a996e8532d"
   ]
  ],
  "restore_members": [
   "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz",
   "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz",
   "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
-  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json"
+  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
+  "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json"
  ]
 }
