@@ -1,0 +1,8 @@
+{
+  "source_commit": "3dfb0f6ef1cdcd8878530326cb074afc0e725b97",
+  "retained_current_manifest": "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2490,
+  "tracked_directory_before_bytes": 198809745,
+  "registry_sha256": "e4eeb9b7b2c24f58e2319ad88522e5b18c57aaaceaa587b40b5f69af03291ab9"
+}
