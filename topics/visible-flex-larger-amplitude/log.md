@@ -382,3 +382,8 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 - Ret56-client shares only whole-file identities;ordinary restoration checks ALL prior bytes/hashes. Actual sparse pull/readf8a8836df7204266077fe6584df0da9d4ab47a85,README guards and topic census verified before push.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1481 section7 proves a true7D meridian-input family through the regular pole/waist root;all original337/2696/21568-cell derivative covers completed. No finite-radius or movie claim. Root reviewed the full new kernel;native sparse pull/read5f2e7add32932d12acd7f5e52882845252f14f1b checks current rules.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: all original12-profile columns,three weights/four fractions and2048/sub9 independent returns completed;cap joins fail despite small shoulder Gram. Complete input/source/artifact identities and all other newly completed branch budgets are in notes/2026-12-09-changing-the-true-metric-complete-returns.md.
+- New authorized workflow larger-6b811939-bf5e-cut.yml/sourcef01d44e78ef07afdda12c4758d1cff032e9183f7 changes the ACTUAL conic cut;native48290997520 passed old12 full-response/baseline identity guards,finished the new column/three solves,and continues all original nonlinear budgets.
+- Ret56A/window administrative-only whole-file identity sharing restores both complete originals and A's intermediate layer;ordinary decoder unchanged,all science literal. Native sparse pull/read8c9afc0cba848655e82314fc32fa759b2b410117 checks current rules and whole-topic size.
+- V8 reset around2026-12-09T11:30UTC: unreturned20-degree/110-step,two longitude andtwo spatial velocity tails remain UNKNOWN;native original artifacts persist,reconstructions are distinct.

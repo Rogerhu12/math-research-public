@@ -54,3 +54,5 @@
 - [R1481](results/R1481-a-projective-pair-of-thick-mean-matched-isometric-endpoints.md): a new projective pair has exact common g,matched total mean curvature,compatible elliptic signs,and all endpoint amplitude/tube/image bounds. A true7D local family also changes the actual initial meridian metric while preserving all endpoint gates;no quantitative neighborhood or movie. The complete physical-position budgets still fail the intermediate metric.
 
 - [R1482](results/R1482-complete-diameter-and-material-motion-for-a-finite-closed-map.md): exact finite closed maps and constrained changed receivers have strict diameter/material bounds;independent native word and complete92bit artifact retained. Full perturbation boxes only bound hemisphere unions unless gluing is separately imposed;metric,tube and image remain open.
+
+- [Changed true metrics: complete returns](notes/2026-12-09-changing-the-true-metric-complete-returns.md): original profile/cap/meridian/whole-polar budgets completed and failed;new actual conic-cut nonlinear budgets continue.
