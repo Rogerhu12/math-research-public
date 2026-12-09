@@ -27,3 +27,9 @@
 原13单个λ六邻向量对pure A给确切非零中心化对数，对bad D同时给零质量/零对数；接raw二维平面后须保其余旧角。只取13偶号，非轴Fourier恰留primitive sextic并给三固定真有理对；完整14表与split13开轨局部pairing严格认证(73125,100·13^5)、(−585000,−800·13^5)四曲中心非零及秩零，第三(−11250·13^5,−650)只证中心乘积零。a=yω²=w(2+3h/4)把原K与共边Gaussian两13平移放在同一真实至多120维旧空间，所有研究p核仍须保留；未将双参考非零冒作原ranktwo首导。[完整证明](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)。
 
 实际同步：2026-12-09 01:55:53 UTC，Actions run 48208879295 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c2346d26c9a94d3079928fb69a2a3814da9d5956**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1468：同一固定有理级数对两类归约的原Hamilton对数检测
+
+奇数次全实循环域的第二端积同时保原inert signed导数与split ordinary原对数。两轴保真实旧相得到S_m−s_pS_(m−1)+S_(m−2)=C_m−C_(m−2)，α-stabilization保parent的p因子；任意mixed壳精度与纯塔反向齐全。所有非完全分裂于KL的大素数均无积的分母，并给同一个Q系数Li₂级数的Frobenius整性等价于原A_p或J_w为零。完全分裂集合密度可小，但其总半径损失尚未受控。[完整证明](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md)。
+
+实际同步：2026-12-09 02:07:41 UTC，Actions run 48210492282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cbad266283d0b6cb5d002da8bc545c64099f3162**；相对前次已读提交，根 README 与本课题 README diff 均为空。
