@@ -355,3 +355,7 @@
 2026-12-09 23:31:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The true norm-one kernel on the original sphere and its fixed nonzero norm-nineteen shell。原p²壳精确分解为p²、p范数一对数平方及显式径向余项；真实N19两旧轨道证同一anti核固定log²非零。固定weight6 K₂及divided U_p K_{p−3}精确读取余项，未将模p身份擅自提升或固定19壳代作移动p壳。完整源稿已逐字收录正式证明。
 
 2026-12-09 23:35:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The complete native ordinary measure from three true norm-one shells。保留全部π与共轭右公因子和old normal ray，给每个有限Γ_s的精确三壳群环身份；原二阶在每深度径向余项全部消去，n=2首digit只由p²、p³两壳读取，α−1的单位性由真实3挠点校准。仍须移动壳差非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:35:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563。同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 23:35:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

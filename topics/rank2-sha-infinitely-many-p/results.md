@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1563（Fixed rational binomial returns and exact Smith lattices of the original signed derivative）**。同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
 - **R1562（The global old component and fixed flagged readings of the original theta kernel）**。原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 - **R1561（The analytic tail and integral frame of the original Euler kernels）**。原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。

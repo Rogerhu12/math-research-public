@@ -1,0 +1,103 @@
+# R1563 — Fixed rational binomial returns and exact Smith lattices of the original signed derivative
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-09-a-fixed-rational-matrix-of-binomial-returns-to-the-original-signed-derivative.md)。以下保留全部证明正文。
+
+# A fixed rational matrix of binomial returns to the original signed derivative
+
+Let $E/\mathbf Q$ be $y^2=x^3+225$. There is a single matrix $(H_{k,a})_{k,a\ge1}$ over $\mathbf Q$ whose columns of index $(p+1)b$ converge along the rows to $b$ times the original angular derivative with a common nonzero local normalization. We determine the precision of this return, give a multiplication matrix with exactly $\min(k,\lambda(\mathscr L_{225})/2-1)$ positive or infinite Smith exponents, and exhibit nonzero rational determinants with prescribed row indices and column ratios. The simultaneous prime-divisibility statement below includes the rank-one contribution present for every prime.
+
+## Rational entries from the fixed spherical line
+
+On $E_1:y^2=x^3+1$ with $dz=dx/(2y)$ use $w=x^{-1/2}=z+O(z^7)$ and $L=\sigma(z)/w$. Use exactly the polynomial $P$ in (2) of [the original degree-fourteen spherical section](../notes/2026-12-09-the-fixed-degree-fourteen-polynomial-of-the-coefficient-225-theta-section-and-its-full-inert-order.md). Put
+$$
+ C(z)=-27P(w^6)L^{90}/64,\qquad B(z)=L^{90}=(x\sigma^2)^{45},
+ \qquad R_n=C^{(n)}(0)/B^{(n)}(0).
+$$
+Set $R_n=0$ at indices where $B^{(n)}(0)=0$. We prove below that every index used for a native column has nonzero denominator. Define for all positive integers $k,a$
+$$
+ H_{k,a}=\sum_{i=1}^k(-1)^{i-1}\binom{k}{i}\frac{R_{ai}}i.          \tag{1}
+$$
+All values are in $\mathbf Q$. In fact there is an explicit polynomial differentiation rule for both entries of the ratio. Set $D=d/dz$, $y_1=\sqrt{1+w^6}$, $v=(1+y_1)^{-1}$ and $q=\zeta(z)-1/w$. The integral polynomial vector field and its initial point are
+$$
+ D(w,y_1,v,q,L)=(y_1,3w^5,-3w^5v^2,w^4v,(q-w^5v)L),
+ \qquad (w,y_1,v,q,L)(0)=(0,1,1/2,0,1).
+$$
+These follow from $Dw=y_1$, $D\zeta=-w^{-2}$ and $D\log\sigma=\zeta$. This gives $h(R_n)=O((n+1)\log(n+2))$ for the logarithmic rational height, with an absolute constant for this fixed pair. Indeed each application of the field raises total degree by a bounded amount and multiplies the coefficient sum in absolute value by at most a fixed constant times the previous degree plus one. Evaluation at the initial point introduces only a power of two of exponent $O(n+1)$, besides the fixed normalization. The estimate applies to both derivatives before taking the quotient.
+
+Fix any sufficiently large good inert $p$, let $r=p+1$, and take the marked generator $g$ of the principal norm-one units. Write $u=r\log_p g$, so $v_p(u)=1$. On the common degree-360 line use $C(2z)$, the physical reference $s_R=a_{5625}(2z)$ with value one at zero, and $B(2z)$ with the same value there. The coherent comparison in [the complete original Rubin ideal](../notes/2026-12-09-the-complete-rubin-characteristic-ideal-as-the-square-of-the-integral-graph-coordinate-for-the-original-curve.md) includes the prime-to-$p$ dilation, both marked seven tests and the full old $2,3,5$ vectors. If $D_C,D_R,D_B$ are the coordinates in $\mathcal O[[Y]]$ of the *sums* over the $r$ tame units, the constant terms are $0,r,r$, respectively. In particular
+$$
+ F(Y)=D_C(Y)/D_B(Y),\qquad
+ (F)=(Y\Delta),\qquad F'(0)=(D_C/D_R)'(0).
+$$
+The last equality uses $D_R(0)/D_B(0)=1$. Thus $F'(0)\ne0$ is equivalent to finiteness of the usual primary group of $E/\mathbf Q$. This use of the algebraic reference retains the physical rank-zero row in the comparison. The integral elliptic-unit and old normalization factors between $F'(0)$ and $\Delta(0)$ are units.
+
+By the angular eigenfunctional of [the signed finite-flat spectrum, (1)–(3)](../notes/2026-12-09-the-complete-signed-finite-flat-spectrum-and-all-principal-character-values-of-the-original-inert-theta-graph.md), and the equal-degree factorial formula of [the exact Newton weights, (2)–(5)](../notes/2026-12-08-the-exact-newton-weights-of-the-supersingular-derivative-and-its-original-coefficient-subsequences.md),
+$$
+ R_{ri}=F(g^{ri}-1)\qquad(i\ge1).                                  \tag{2}
+$$
+Indeed the order-$ri$ Hermite functional evaluates the action of $g$ by $g^{ri}$ and the tame sum by $r$. The corrected moment of the unit frame is a unit, so the denominator moment, whose series coordinate is a unit, is nonzero. Its scaling, including $(ri)!$, $i!$, the common supersingular period and $2^{ri}$, cancels from the ratio. In particular (2) applies to every positive $i$, including those divisible by arbitrarily large powers of $p$.
+
+## An exact positive Smith count and actual finite returns
+
+Put $G(Y)=F(Y)/Y$ and $\ell=\lambda(\mathscr L_{225})/2-1$. The signed comparison and its integral $\mu=0$ theorem give $\operatorname{ord}_Y(G\bmod p)=\ell<\infty$. Take $x_i=g^{ri}-1$ and the integral algebra
+$$
+ A_k=\mathcal O[Y]/\prod_{i=1}^k(Y-x_i).
+$$
+Reduction of a power series at these nodes is integral by monic distinguished division. The matrix for multiplication by $G$ in the monic Newton basis has diagonal entries $R_{ri}/x_i$ and entry $G[x_j,\ldots,x_i]$ in row $i$, column $j$ for $i\ge j$, with entry zero above the diagonal. Indeed, multiplying the $j$-th basis polynomial by the Newton expansion of $G$ on nodes $x_j,\ldots,x_k$ gives the asserted column. Modulo $p$ the algebra is $k_p[Y]/Y^k$, where $k_p$ is the residue field. The kernel of the multiplication has dimension $\min(k,\ell)$. This counts exactly that many positive or infinite Smith exponents. The product of the diagonal entries gives the determinant, including a possible zero. One can take $g=(1+p\sqrt{-3})/(1-p\sqrt{-3})$, for which all finite nodes are algebraic and the principal norm-one generator condition follows by its logarithm.
+
+For the fixed rational matrix (1) write $F(Y)=\sum_{d\ge1}f_dY^d$. Define
+$$
+ \eta_j=\sum_{d=1}^j d!\left\{{j\atop d}\right\} f_d\in\mathcal O,
+ \qquad
+ E_p(k,b)=v_p(k!)+
+ \min_{j\ge k+1}\big(j(1+v_p b)-v_p(j!)\big),
+$$
+where the braces are Stirling numbers of the second kind. The fixed column returns satisfy the convergent identity
+$$
+ H_{k,rb}-bu F'(0)=(-1)^{k-1}k!
+  \sum_{j>k}\left\{{j-1\atop k}\right\}\eta_j\,\frac{(bu)^j}{j!}.
+                                                                         \tag{3}
+$$
+To verify it, expand $F(e^Z-1)=\sum_{j\ge1}\eta_j Z^j/j!$ at $Z=bui$ in (2). This converges uniformly over the integer $i$. On the constant power $i^0$ the binomial functional (1), after the explicit division by $i$, gives one. On $i^d$ with $1\le d<k$ its sum is zero, and on $d\ge k$ it gives $(-1)^{k-1}k!\left\{{d\atop k}\right\}$. This proves (3). Its error has valuation at least $E_p(k,b)$, tending to infinity with $k$. For example $E_p(k,1)\ge k+1$ for $k\le p-2$, by Legendre's formula; for $j\ge p$ one uses $j-v_p(j!)\ge p-1$. For all $k$ one has the uniform bound $E_p(k,b)\ge v_p(k!)+(k+1)(1+v_pb-1/(p-1))$.
+
+Consequently, at every retained prime, the usual primary group is finite if and only if some $k\ge1$ satisfies $v_p H_{k,r}<E_p(k,1)$. One may equivalently use any fixed positive $b$, with $r$ replaced by $rb$ and the corresponding threshold from (3). All marked columns divided by $b$ have the same limit. In the infinite-primary case (3) instead gives divisibility by $p^{E_p(k,b)}$ for every row and every marked column simultaneously.
+
+## Prescribed finite row windows give nonzero rational determinants
+
+Fix once and for all a retained auxiliary inert prime $p_*$ and write $r_*=p_*+1$. Use the corresponding nonzero bounded $F_*$ and $u_*=r_*\log g_*$. The restricted series $\phi(X)=F_*(e^{u_*X}-1)$ is nonpolynomial. Otherwise formal inversion gives $F_*(Y)=P(\log(1+Y)/u_*)$ for a polynomial $P$. The Gauss norm of $\log(1+Y)$ tends to infinity on radii tending to one, by its coefficients at indices $p_*^a$. For a nonconstant $P$, multiplicativity of each Gauss norm makes its highest power strictly dominate all the others at sufficiently large radii. This contradicts boundedness of $F_*$. A constant is excluded by $F_*(0)=0$ and nonvanishing of its signed ideal.
+
+Choose *any* distinct positive row indices $k_1<\cdots<k_m$ and distinct positive integers $b_1<\cdots<b_m$. Then
+$$
+              \det(H_{k_i,r_*A b_j})_{i,j=1}^m\ne0                  \tag{4}
+$$
+for all but finitely many positive integers $A$, with $m$, these rows and these ratios held fixed. In particular consecutive rows $K,\ldots,K+m-1$ work. To prove this, regard $A$ as a variable of the closed $p_*$-adic unit disk. The matrix entries are restricted by (1), (2). For the coefficient $\phi_n=[X^n]\phi$, the scalar factors in its $n$-th Taylor term as a function of $A$ are the row vector entries
+$$
+ B_{k,n}=\sum_{i=1}^k(-1)^{i-1}\binom{k}{i}i^{n-1}
+$$
+and the column entries $b_j^n$. The vectors $(B_{k_i,n})_i$ for the infinitely many positive $n$ with $\phi_n\ne0$ span the entire row space. For a relation would give $\sum_{j=1}^{k_m}c_j j^{n-1}=0$ on this infinite set. Generalized Vandermonde matrices at distinct positive integers with distinct increasing nonnegative powers are nonsingular in characteristic zero: the determinant is the ordinary Vandermonde times a Schur polynomial with nonnegative integer coefficients and positive value there. Then every $c_j=0$, and downward triangular elimination from $j=k_m$ proves that the original relation vanishes.
+
+Choose successive least indices with $\phi_n\ne0$ giving independent row vectors. Among the full independent index sets the resulting one has uniquely smallest total index. Indeed the $j$-th chosen index is no larger than the $j$-th index of any other basis. The Cauchy–Binet expansion of (4) in $A$ thus has a unique lowest nonzero term, as the determinant of $(b_j^n)$ at these indices is again nonzero. The restricted determinant has finitely many zeros by Strassmann's theorem. This proves (4) and permits additional prescribed divisibilities on $A$.
+
+## Prime-by-prime rank-one deduction on the same integer determinant
+
+For arbitrary row and column sets of equal size write $I$ for the row set, $J$ for the positive column indices and $K=\max I$. For each column clear the fixed positive rational denominator
+$$
+ d_a=\operatorname{lcm}_{1\le i\le K}\operatorname{den}(R_{ai}/i).
+$$
+This integer satisfies $\log d_a=O(aK^2\log(2+aK))$ by the polynomial vector field above. On a native column $a=rb$ it is a $p$-unit, since (2) and $F(0)=0$ give $v_p(R_{ai})\ge1+v_p(bi)$. The integer matrix with entries $d_a H_{k,a}$ consequently keeps the local precision of each native column. For this paragraph let $J_p=\{a\in J:r\mid a\}$, let $e_a=\min_{k\in I}E_p(k,a/r)$ on $J_p$, and put
+$$
+ M_p=\sum_{a\in J_p}e_a,\qquad
+ L_p=\max\big(\{0\}\cup\{e_a-1-v_p(a/r):a\in J_p\}\big).
+$$
+The determinant has valuation at least $M_p-L_p$ unconditionally, and at least $M_p$ when the usual primary group is infinite. In fact each native column is the constant vector with entry $d_a(a/r)uF'(0)$ plus a vector divisible by $p^{e_a}$. At most one constant vector can occur in a nonzero multilinear determinant term, and the other columns are integral. If $F'(0)=0$, every constant vector vanishes. These arguments concern guaranteed divisibility; additional cancellations can raise the actual valuation.
+
+For a nonzero determinant, for instance one of (4), there is thus a simultaneous bound on precisely the same rational number:
+$$
+ \sum_{p:J_p\ne\varnothing}
+  \big(M_p-L_p+\mathbf1_{\{F_p'(0)=0\}}L_p\big)\log p
+ \ \le\
+ \log|\det(H_{k,a})_{I,J}|+\sum_{a\in J}\log d_a .                 \tag{5}
+$$
+Here $F_p$ denotes the local $F$ at that prime, and the sum uses the retained inert primes. It is finite since $p+1$ divides at least one prescribed positive column index. The possible new guaranteed cost at a prime is the single $L_p$, even when many columns are native. Formula (5) retains both this rank-one subtraction and the actual global reference denominators. The nonvanishing theorem (4) supplies common matrices on which to apply it. A strict comparison forcing infinitely many nonzero original derivatives would still require stronger arithmetic bounds on these same determinants or their cleared denominators.

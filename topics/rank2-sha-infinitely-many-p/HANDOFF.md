@@ -39,3 +39,9 @@ Actions run48431276651/job148758228382三条完整登记均成功：R7返回 d1c
 保留全部π与共轭右公因子和old normal ray，给每个有限Γ_s的精确三壳群环身份；原二阶在每深度径向余项全部消去，n=2首digit只由p²、p³两壳读取，α−1的单位性由真实3挠点校准。仍须移动壳差非零。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 实际同步：2026-12-09 23:35:02 UTC，Actions run 48431808173 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **28a0230077869fa7ce8f374ce54e601cd0186db8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563：Fixed rational binomial returns and exact Smith lattices of the original signed derivative
+
+同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-09 23:35:06 UTC，Actions run 48431808173 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **06e2b10f5db7a7e6a6f748d2b945553e73699057**；相对前次已读提交，根 README 与本课题 README diff 均为空。
