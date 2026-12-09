@@ -167,3 +167,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 197已经在全部原generic study型保两Hilbert对角的完整正号、绝对Katz范数与全深Hessian。固定13²数据补的是全号连接，原两条曲线的中央一阶/二阶读取是否在无穷研究p非零仍须证明。
+
+
+198在同一原odd测度给每角开集独立与全Hasse超越，仍允许首非零奇次数≥3。须继续读取中心的一阶系数；不能把开集满秩换成中心矩满秩。

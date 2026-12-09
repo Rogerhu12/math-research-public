@@ -747,3 +747,8 @@
 ## R57.197：两真Gaussian周期、完整Katz范数与所有study型的两Hilbert对角
 
 [完整证明](results/R57-one-hundred-ninety-seventh-supplement-two-gaussian-periods-and-the-full-original-katz-norm-on-both-hilbert-diagonals.md)；[精确证书代码](scripts/r197-two-gaussian-periods-and-the-fixed-conductor-169-calibration.mjs)。原正对角4H=3ST3，T3²=16qK219K219*及S明确norm-line项给绝对Katz乘积范数。同一固定13塔的三组norm169数组与12点坏根界定全正/反角号，惯性study p也保原p^e精度；固定数值只定已连接源的号，不保证无穷p最低矩非零。root/global全文核证，global独立枚举及Bareiss核算通过。
+
+
+## R57.198：原两中心奇部在每个开集与全部Hasse导数
+
+[完整证明](results/R57-one-hundred-ninety-eighth-supplement-the-two-original-centered-first-moment-measures-on-every-open-set.md)。保持195同α、同center和真实一阶读取，两个原odd测度在每角开球模p独立。两good Hecke算子分四旧norm扭，CV全纤维同时作用与非p-rational整数平移给全部Hasse导数在Fp(T)上线性独立；各非零常数线性组合超越。该结论排一些有限秩模型，仍不保证原中心首项非零。195审阅尾注中的‘periods’明确为local toric functionals，原正文与结论不变。

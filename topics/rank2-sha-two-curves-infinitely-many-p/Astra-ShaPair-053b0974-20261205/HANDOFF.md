@@ -32,9 +32,11 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 
 197：原219 Hilbert正对角4H(X,X)=3S(X)T3(X)，两者是真Gaussian full periods；T3²=16qK219K219*，S²带明确norm-line项，乘target后消去给H+²=(12q)²(K73K219)(K73K219)*。同一fixed13塔和三组真实norm169数组定两完整号，原反角3H(X,X⁻¹)=PF73(X)PF73(X⁻¹)现覆盖所有原generic study型，包括惯性p。12个primitive13点中至多4+2坏点的准确界保全p^e精度；mixed与Θ[x²]=3T3[x²]读取原usual接口。代码与独立精确certificate已核，有限数据只定号，不证明跨p非零。
 
+198：R195同一α下四真字符行及共同中心−h，给两原odd测度在每个角开球均非零且互相独立。旧norm扭σ/ρ由T5、T97四联合特征值分离；CV真compact-open与非p-rational有限整数平移给全部Hasse导数在Fp(T)上线性独立，故任非零常数线性组合超越。原Θ′(0)完全未换，但超越、μ0和每开球满秩都未给它在中心非零。195审阅尾注已明确‘三旧local functionals非零’，原两个global target unshifted sums仍全零。
+
 ## 正在接续
 
-193/194已推且source67两仓实际pull已成功。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算后发布。198审CV下原奇部全部Hasse独立，199审共同真实Gaussian二次范数乘积和两型usual桥，200接原137 Hilbert两角；未冻结部分不作已证调用。
+193/194已推且source67两仓实际pull已成功。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算后发布。198已root/global独审发布；199共同真实Gaussian二次范数乘积和两型usual桥已root/original审毕待刊，200原137 Hilbert两角全文独审，201继续同源较低权端点；未冻结部分不作已证调用。
 
 九块Padé非零阶、J=O(L)、Smith及全部成本已登记；J+1≥9(L+1)，L=J不合法。native逐行gcd不控制高Smith与p变权。第一目标只需无穷不同p至少一原M∈Qp非零；当前未证明，持续推进。
 
@@ -48,9 +50,9 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source67 run48280503698/job148221481712真实partial clone/pull成功，root10:29:35全文读日志，clean，三规则不变；精确收据见[source67](notes/source-sync67-and-the-two-original-integral-first-moments-20261209.md)。source66全题103条/101外会子树同，九issue仅本会三新增；私三变化H与原E219 R552–556全文已读。source67新协调差异正在逐项读，未用compare的300文件截断作全目录。下次actual截止11:24:14/11:27:19 UTC，source68拟11:05前请求。每pull后读规则差异；API head和请求不计pull。
+source67 run48280503698/job148221481712真实partial clone/pull成功，root10:29:35全文读日志，clean，三规则不变；精确收据见[source67](notes/source-sync67-and-the-two-original-integral-first-moments-20261209.md)。source66全题103条/101外会子树同，九issue仅本会三新增；私三变化H与原E219 R552–556全文已读。source67全题目录/九issue/私两变化H全读，外101会与原E219子树不变；母R1515全文只作异曲线输入，未用300文件截断作全目录。下次actual截止11:24:14/11:27:19 UTC，source68拟11:05前请求。每pull后读规则差异；API head和请求不计pull。
 
 native source66及10:22重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: 34abf929b81f6759bd8b22b063b9c57c9181012d
-- api_fallback_checked_utc: 2026-12-09 10:30:28 UTC
+- api_fallback_checked_commit: af19024b6795d6419be45fc5eee1b214547ce679
+- api_fallback_checked_utc: 2026-12-09 10:35:12 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
