@@ -4,6 +4,76 @@
 
 完整历史已保存于 [截至R1533的原问题页](open-through-r1533-20261209.md)。下列只列当前原构造与其尚缺的横向输入；历史中的未决命题均保留。
 
+## R1538–R1541：原分母序列、完整普通迹与相对类群
+
+### 原普通系数的准确分母问题
+
+对原 $G(z)=\sum a_nz^n$、$6\mid n$，固定清分母后令
+$$
+ A_n=D^{n+1}n!a_n/\delta,\qquad
+ d_n=\prod_{\substack{p\ {\rm large\ ordinary}\\p-1\mid n}}
+                 p^{1+v_p(n)},\qquad b_n=A_n/d_n^4.
+$$
+R1538 证明所有其他素数处全列整；在每个研究 ordinary $p$，全列 $b_n$ 整当且仅当原 $C_p$ 的特征零阶 $h_p$ 至少四。无条件 $h_p\ge2$，故 $d_n^2\mid A_n$。若 $h_p<4$，写 $s_p$ 为其首系数赋值，则前 $N$ 项公分母在该 $p$ 的最终指数恰为
+$$
+ (4-h_p)\left(1+\left\lfloor\log_p\frac{N}{p-1}\right\rfloor\right)-s_p.
+$$
+因此原公分母 $D(N)$ 满足 $\log D(N)/\log N\to\infty$，恰等价于检测出无穷不同的研究素数；每个检测素数都给整个通常主部有限。**尚须证明这条固定序列的公分母确实超多项式增长。通常主部有限的素数也可能不被这个四阶门检测，未声称反向等价。**
+
+真实 Hankel 路线已经给出两项不同信息。$(n!a_n)$ 的移位 Hankel 在足够大的线性 shift 下非零；$(a_n)$ 的完整理想格行列式具有 $-3m(s+m)\log m$ 的复主项，恰抵 ordinary 半密度阶乘分母。所有 factorial carries 算入后，逐项四阶内容相较二阶只改进 $O(m^{3/2})$；在 $m=kp,s=Cp$ 的真矩阵中，还得到以两个固定小 Hankel 为对角块的模 $p$ 公式及准确阶乘界。**不能把同一原平支四阶零用来删掉其他角分量；继续寻找实际剩余块的相消或独立分母下界。**[R1538及补证](results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md)
+
+### 五维形式群中的同一原除法
+
+R1539 使用 $J=-y/x$ 的椭圆 Hurwitz 数 $H_n$ 和固定 Hecke 形式群对数 $l_5$，构成
+$$
+ \mathcal H(T)=
+ \left.D_z\sum_n a_n(H_n/n)^4z^n\right|_{z=l_5(T)} .
+$$
+这是一条固定有理级数，在所有充分大 inert 素数处无条件整，在每个充分大 ordinary $p$ 处整当且仅当原 $C_p\in X^4I[[X]]$。因此它每个新增的大分母素数均是原曲线整个通常主部有限的证书，已去掉移动参数与非目标素数造成的分母。
+
+显式双覆盖 $Y\to(\mathbf P^1)^5$ 的顶乘法形式上同调实际给出
+$$
+ L_Y(T)=\sum_{m\ge1}d_m^5T^m/m,\qquad
+ d_{6j+1}=\binom{3j}{j}225^j,
+$$
+其余 $d_m=0$；在两种约化型，它都与 $l_5$ 严格整同参。五个原椭圆因子的算子 $D_1\cdots D_5$ 给出的线性形式群作用在好位整，精确生成四重平滑后的原级数。它不是环导子，参数对数的秩五超几何方程也不是 $\mathcal H$ 的方程。有限部对应的固定函数是 $-675/(xy)$，平支 augmentation 已证非零，但其逆在全部分支的整性尚未付清。
+
+四次 Borel 后，每个大 ordinary $p$ 的 $T^{p+4}$ 系数仍有准确赋值 $-5$；其普通半径为 $p^{-5/(p-1)}$，不能用只剩可求和的 inert 损失套代数性准则。复侧的格上极点可由 sigma 函数清除，但该参数还含未代数化的五次周期。**当前须证明 $\mathcal H$ 使用无穷不同分母素数，或为原四次除法给出新的全局约束。**[R1539及补证](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)
+
+### 原普通门已经归到两个完整有限迹
+
+R1540 从完整旧导子和真实 connected–étale Fourier 得到所有层的原质量
+$$
+ \mu(a+p^h\mathbf Z_p)=\bar\pi^{-h}
+               F([90]^{-1}[a]Q_h),
+$$
+这里 $F$ 是同一固定有理函数。除每个 dyadic 区间 $O(\sqrt X)$ 个 ordinary 素数外，全部层的每个非零质量都是单位，有限平坦加法张量只有一个零 Smith 因子；第一层有 $\gg p^{1/3}$ 个非零 tame 分支。**这些陈述未排除目标完整 Teich 轨的抵消。**
+
+在原秩 $p-1$ 的 étale 代数 $A=\mathcal O(E[\bar\pi]\setminus\{O\})$ 中，令
+$$
+ K_p=J_{p+1},\qquad W_p=(K_p^{p-1}/a_p-1)/p.
+$$
+前者是单位，后者真整。同一旧除子上存在四个固定函数 $F_s$，其留数为 $r_BZ(B)^s$。原二、三系数由
+$$
+ T_j=\operatorname{Tr}_{(A/p)/(I/p)}
+       \sum_{s=0}^j\binom js(-\bar W_p)^{j-s}
+                   \bar F_s/\bar K_p^s,\qquad j=2,3,
+$$
+准确读取：$T_2=T_3=0$ 当且仅当 $C_p\in(p,X^4)$。这是模 $p$ 判据，未将其零值误认为特征零四阶消失。所有 Teich 代表和原 Fermat 商均已吸收到这一个完整迹中的 $W_p$。
+
+进一步取 $k=90$ 或 $180$、$\alpha=1+k\bar\pi$ 为单位，$N\alpha=O(p)$。函数 $H=\bar\pi J_\alpha/(k\alpha)$ 在整个目标核及全部旧点上等于 $-pZ$；四个固定函数满足准确的特征零低阶迹递推。原两迹可写成同一 $E[\alpha]$ 上的完整留数，旧极点贡献真模 $p$ 消失。$\Phi_\pi=J_\pi/p$ 在原仿射模型上整，其约化是 $x\nu$ 的唯一奇 primitive，已有有限式。**还须对真实下一 Witt 位和完整高幂留数建立跨素数的非零；低阶递推、质量单位和单点非零均未完成这一步。**[R1540及补证](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)
+
+### 原 Heisenberg 层与尚缺的独立上界
+
+R1541 在每个大 inert $p$ 用固定伴随模的 Diamond–Flach–Guo 消失，杀掉基底 $V_n=K(E[p^n])$ 的 $\alpha^2$ 类群商。原严格 Mordell–Weil 线 $x$ 切出的 $X_n/V_n$ 保持不变。若整个通常 Sha 的余秩 $b>0$，则 $b\ge2$，且真实 strict lifts 给出兼容的、处处未分歧并在 $p$ 及旧位全裂的 Heisenberg 扩张，其中心强制
+$$
+ S_n\otimes_{\mathbf Z[G_n],\alpha_n^2}
+            I_x\operatorname{Cl}(X_n)\twoheadrightarrow S_n^{b-1}.
+$$
+基域随层数增长，中心满足的是非齐次方程；基底伴随 Selmer 消失不排除这些扩张。
+
+已写成的后续补证进一步用固定权四形式 $\eta(3z)^8$ 的正中央值和 Kato 的整离散 Selmer 消失，排除 $\bar\alpha$ 配对到 $\alpha^2/\bar\alpha$ 的分量。余下同型交替行是 $x\wedge y$；其 wild 变形由一个真正的字符 $c:G_n\to S_n$ 读取。纯反圆周 $c$ 的阶由原 Mordell–Weil 高度给出层数无关的界，但真实 Heisenberg 方向位于 $c=0$，不受这条界排除。**继续求原相对类群在无穷研究素数处的独立上界；高阶 lift 的阻碍或较小 Mordell–Weil 空间上的非退化不能代替此上界。**[R1541](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)；[权四与字符变形补证](notes/2026-12-09-the-weight-four-summand-and-the-character-deformation-in-the-first-relative-class-group-of-the-strict-mordell-weil-field.md)
+
 ## R1534–R1537：原类群、固定整性与真实有理操作
 
 ### 同一原导数的类群读取
