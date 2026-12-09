@@ -288,3 +288,79 @@ This deduction uses the same original field, both actual foot lifts and
 all intervening seams. The original reported outputs, earlier collar
 bounds and per-row records remain fixed above. It introduces no new
 PDE computation and asserts no common-time supremum integral.
+
+
+## Correlated regular potential on common optical time
+
+The same R607 regular potential, with only the additional pure third radial
+derivative removed, has the complete common-time bound
+\[
+ \int_0^S\sup_x|U_{\rm reg}(s,x)|\,ds <101485.586095.
+\]
+For the certified piecewise constant radial center \(c(s)\) below,
+\[
+ \int\sup_x|U_{\rm reg}-c|<91504.899186,\qquad
+ \int|c|<9980.686918 .
+\]
+These improve the previous common-time absolute price 172008.349014.
+They do not give the needed propagator estimate.
+
+Write \(A=\int z\,d\tau,\ L=\log k,\ Z=\int zk\,d\tau\), with the inward
+orientation on each leg, and \(T=\int A q''\,d\tau\). The directed saved-tape
+consumer retains both identities
+\[
+ x=\frac{3T}{2q^{3/2}}=\frac{3Aq'}{2q^{3/2}}-1,\qquad
+ \frac{Z}{Ak}=
+ \frac{\int z(v)\exp(L(v)-L(\tau))\,dv}{\int z(v)\,dv}.
+\]
+Thus \(p_0=P-5/(36A^2)\) is enclosed by the intersection of the original
+signed \(P\) interval and
+\[
+ \frac5{36A^2}(2x+x^2)-\frac{q''}{4q^2}
+ -\frac{Hq'}{4q^2}+\frac Bq .
+\]
+Here the inward signs are included in \(H,q'\), as in the preceding
+two-leg action proof. The same positive weighted mean and the previously
+proved curvature secant factor enclose \(p_r\). On each old closed
+material cell the actual density is contained in
+\[
+ \ell U_{\rm reg}\in
+ z\left[p_0+\frac5{36A^2}(1-p_r)\right]
+ [.8139352,1.370091]-z[0,1.230\,r_{\rm ref}].
+\]
+The reference scalar remainder \(r_{\rm ref}\) uses the opposite-leg
+action floor when required; its complete rule is in the source.
+
+For each of the 18545 true material rows and all 256 angular sectors,
+hull every intersecting old closed cell (including both seam sides,
+with the \(2\,10^{-14}\) endpoint pad), divide by the positive actual
+lapse \(\ell=2\sqrt q/(1/r_++1/r_-)\), and intersect with the independent
+signed sector density divided by that lapse. Positivity and monotonicity
+in \(q,r_+,r_-\) enclose the two lapse endpoints directly. This avoids
+the spurious zero divisor in the first, unfinished centered-ball attempt.
+The true-label, accumulated fixed-material-angle, and two-sided action
+clock enclosures are intersected before each rectangle is assigned to
+**every** common-\(s/S\) bin it meets. Taking maxima in a bin therefore
+bounds a single common optical slice; no exchange of a material supremum
+and an optical integral is used.
+
+The 18532 retained rows and the 13 remaining root rows cover the whole
+input. The two .0008 power estimates pay the latter independently, at
+87.625510599; the already established raw core acceleration restoration
+costs 9.703750286. The additional pure third derivative remains separate.
+In a bin wholly outside those cores, put \(c=(U_{\max}+U_{\min})/2\);
+put \(c=0\) elsewhere. The same interval gives the stated centered bound.
+The largest remaining contributions occur at \(s/S\) about .991--.993.
+The interior material integral changes from 5472.008579 to 3740.289033;
+this is a different price from the preceding smaller correlated ray
+integrals and does not supersede them.
+
+[Source](r508_physical_material_integral/r617_correlated_common_regular.py)
+8e164afa04d591f48acc4066406800a3684f3c78, SHA256
+b3e43ef4d9d939f06de612046377ec2a05658aafd21700612ad5bc436c0837e0;
+[complete new consumer](https://github.com/Rogerhu12/math-research-public/actions/runs/48212975793),
+job147993614879, artifact16241741828, ZIP SHA256
+d4e309ec3bc77d9e889365fe0ff2adfbb277255c53c8200be1e2c14b3f5146c0,
+NPZ 86a8c9ac77b53188241f4352894b5ff45b8eb77baab462220e4c2877e7374fff.
+The previous 16 physical tapes, all true sector inputs, original cores,
+both endpoint variables and every failed larger estimate remain retained.
