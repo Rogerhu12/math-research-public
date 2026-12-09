@@ -1,8 +1,8 @@
-name: Cover the complete corrected chiral world with directed radial and angular blocks
+name: Continue the actual unresolved chiral-cap radial normal pencils
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-cover-the-complete-nonharmonic-chiral-cap-and-its-true-seat-by-directed-jets.json
+      - topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json
 permissions:
   contents: read
   actions: read
@@ -12,29 +12,37 @@ jobs:
       fail-fast: false
       matrix:
         chart: [pole, waist]
+        slice: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-cover-the-complete-nonharmonic-chiral-cap-and-its-true-seat-by-directed-jets.json
+            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48413854940
           name: chiral-cap-with-a-common-intrinsic-fourth-waist-trace
           path: parent
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48415582979
+          name: true-nonharmonic-chiral-cap-continuous-${{ matrix.chart }}
+          path: old
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py topics/visible-flex-new-mechanism/computations/20261209-cover-the-complete-nonharmonic-chiral-cap-and-its-true-seat-by-directed-jets.json parent report ${{ matrix.chart }}
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-directed-chiral-cap-normal-pencils-from-the-first-cover.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: true-nonharmonic-chiral-cap-continuous-${{ matrix.chart }}
+          name: nonharmonic-chiral-pencil-continuation-${{ matrix.chart }}-${{ matrix.slice }}
           path: report/
