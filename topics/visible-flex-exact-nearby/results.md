@@ -41,7 +41,7 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 ## 连续真场与闭面C²重构
 
-- [真实投影径向通量](notes/2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)9c439c0a给A_P>.0123I和完整投影ODE；平均核保全真实源与scalar列，恢复环带hτ、hττ及物理C²，无需基点纯三径导。全八jet实际费用与所有角/真帽仍须闭合。
+- [真实投影径向通量](notes/2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)9c439c0a给A_P>.0123I和完整投影ODE；平均核保全真实源与scalar列，恢复环带hτ、hττ及物理C²，无需基点纯三径导。R628现已闭指定实际响应的全4119八槽及整个两真极盘；uniform邻域仍独立。
 - [R620完整五响应](results/R620-a-closed-c2-reconstruction-of-the-complete-five-reference-responses.md)47eb3753/[receipt](notes/2026-12-08-e68bc6c3-R620-complete-five-polar-retraction-receipt.json)7cb8f121把全部seam、真帽、两pole闭至C²。原cut数组消费run48132500124/art16199876999；零高度L的H1<1.304335e−28、full弱费6.130373e−29，全闭面八jet改动1.073e−6；L保gauges/negative phase，五响应自身非phase重锁或原Gauss零。
 - [完整first-jet二次](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843及074accc2涵全部355/4119元/五Bernstein/三槽和真实两cut；[全域cubic](notes/2026-12-08-e68bc6c3-R607-complete-first-jet-cubic.md)73315f4b/1a55ce75涵全36386共同片/εξ角，joint1.344e−26；[完整mixed](notes/2026-12-08-e68bc6c3-R618-mixed-cartan-and-refined-force-response.md)409667fc保N(t−s)−N(t)+DN_bs和½s²。
 - 原八列48090913784/art16187221540、新五增量48111509277/art16195950802、完整五Γ48123630484/art16195343675均已成。新的八个公共节点/纯κ真正转置48141718037两半及合并全成；完整径Z和Γ/帽/ηκ两规范验证仍在继续。新逐元物理L²只消费旧两半系数，不能冒称已启动16Z产物含后加入量。
@@ -60,3 +60,11 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - [实角原语紧性](notes/2026-12-08-e68bc6c3-R621-compactness-of-the-physical-meridional-primitive.md)75548332可从一致真Cauchy/real角管的任意高N解列取完整raw解；该真实解列及统一管尚未生产。
 - [同带双真开握](notes/2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md)e69a5534与[finite degree×双握](notes/2026-12-08-e68bc6c3-R473-simultaneous-grips-from-a-finite-matching-degree.md)7b241447分别需完整regular-cap小源求解器或实际非零finite度及全零集donor。R576标记后固定同一个最终g。
 - 最终同M/固定g的全时精确C²嵌入族、逐点固定两真极开片、可见Hausdorff/全Euclid正分离/reach必须同一族全部成立。当前完整有限匹配或实际替代、uniform强非线性和原raw零尚未闭合。
+
+## 07:46 接续：实际闭面与全双时间返回
+
+- [R628实际全频两帽C²回落](notes/2026-12-09-e68bc6c3-R628-closed-cauchy-response.md)526f3290：两完整真Dirichlet帽/极点与实际环场闭C²；仅元0/4118用2^-13/2^-12 Hermite校正全角斜率/加速度。全环八槽仍<.000999135335，L H1<2.319465e−14、raw弱费<3.276450e−14；cut height、原gauges/参数和当前负带脚保持。run48253150768/art16259403301保所有尝试宽度。
+- [R628两整个极盘八槽](notes/2026-12-09-e68bc6c3-R628-complete-polar-disk-response.md)6cf35cb4/有理df7b7326：由真实half-line曲率历史、support和两极三折梯度零给南/北实峰<.000058751275/.000316295448，故同一实际闭C²面八槽处处<.001。这个点门没有给uniform非线性球。
+- [R628两原危险方向的完整Gauss二次作用](notes/2026-12-09-e68bc6c3-R628-directional-polar-response.md)d2a5751a末节：全4119body、两free-cut、两完整polar和真实metric，原未归一q作用<1.859465e−11/1.802771e−11，范数归一<2.313290e−12/2.304520e−12；run48250759159/art16257669457。相对于原2.6e−18线性投影，这仍未证明收缩。
+- [R623原有序主型余量](notes/2026-12-09-e68bc6c3-R623-physical-principal-weights-for-the-two-material-reactions.md)51b2869c：1942真元，Q*RQ/35 debit<5.999995e−8、旧lower pivot>3.21135e−9；正/负原ray未消负源平方<9.258640e−7/.0002869961。完整两维有向反应另由新4段有序RHS继续，未把源范数充作Schur。
+- [R630完整物理双时间返回buffer](results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md)c8e33f92/有理aff462ec：同R607的未shear波含双ρ/双角/两mean及每次U3；P≥1024，含两W半权/两Γ，J600000/700000的全部返回误<6e−6/1.31e−17。实际原物理负带传播、两短根层及宽.000093曲率源→.000135真label配反置双Duhamel；不假设反ρ指数相似有界。前N30/36/42个材料有序项的额外截断误<1.694e−7/2.812e−12/1.8e−17，各项仍在全P上，finite矩和polar匹配未省。
