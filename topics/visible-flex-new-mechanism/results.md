@@ -142,3 +142,6 @@
 - [Hu盘独立尺度的完整判据](results/R940-flat-planar-development-rules-out-direct-amplitude-scaling-of-every-nonradial-Hu-donor-and-tests-independent-height-and-metric-scales.md)：同一非径高度与w不能同比例增幅后仍平发展。若分开缩放，非平庸第二解仅在逐点det Hess z=k det Hess u时可能，k由Dirichlet能唯一给出；此时显式单参式及正定条件也充分形成新的嵌入盘。原文未给其实际高度满足此额外条件。
 
 - [新弧长平滑圆座腰的完整腰管与更大同相宏观储备](results/R940-a-new-arclength-smooth-circular-seat-waist-has-a-whole-waist-tube-and-larger-same-phase-reserves.md)：48280868169，D腰<8.234、r.89，条件材幅>2.805559；真4096负肩末Gram<1ppm但焦超限，完整盖/全g仍欠。
+
+- [末相真焦点越过实际初径量规](results/R940-a-single-exact-terminal-focal-point-excludes-the-undilated-compact-parallel-body-at-its-true-diameter.md)。两独立求值在固定有理点给 $r_{\rm req}|\kappa|>1.000016444023$，排未再移动末形的平行物。
+- [真正改变末形的七个世界步](results/R940-moving-the-compact-terminal-world-reduces-the-true-dirichlet-and-metric-errors-but-reveals-new-focal-contacts.md)。593时双周期和全三Gram改善，独立焦/球仍超限；同末双宏另有全扰动严下界。
