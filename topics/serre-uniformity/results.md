@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place**（已证明）：[完整证明](notes/2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place.md)。原固定B(s)=Kχ(Ds²/4)。Gauss反射经Mellin只给Σ_u Kχ(u)Kχ⁻¹(u/t)=p²δt1的全norm卷积逆；Fp²唯一quadratic ηp∘N在同壳为常数，不能产生真正h加权C。h的central-trivial扩张恰p3(4)存在并为quartic，此时C参数order12；p1(4)根本无此扩张。另逐trace-norm计数重证b(a)=−Kχ(−1/a)/p的Fourier=−ψ(3s^(1/3))，包括square shell及重根。Gu新稿的整circulant可逆使用inverse-norm参数，不给原固定place两项的单位，G12保持原问题。
+
 - **R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row.md)。七类数一域定理仅余k=−163、p127、f=6/326/489时，原numerator A必signed cube；B在172个共同小素位为非零cube。B本身不能是cube：否则原mod3落Nns，四个真实good probes只余f489的ε₃=det₃，该实际群又在Nsplit，Lemos已刊Th1.4排127。另精确F2对偶证书迫一个odd-order真pole的素数>500000（不指所有pole，亦不与prime-to3之pole混同）。只登记这一个固定诊断，不推绝对p界；脚本/参数/内联run/输出SHA齐备。
 
 - **R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。

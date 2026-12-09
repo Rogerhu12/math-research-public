@@ -346,3 +346,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：核有限惯性与Δ cube class、原3-division pairings和实际ε₃八个radicands；查Lemos Math.Z292(2019)Th1.4原文，f489 subgroup保c两特征线。二分Frob sign只用同处必要Hasse列表，split pole列的p|y或p|t保原f方向；代码的整数幅度<2^53、BigInt消元及每列dual witness复核给完整有限证明。记录agent原22:42 V8运行，不额外扫p或提高阈值。
 实际pull回执：run48414366706/job148745685767 actual git pull --rebase：公2026-12-09T23:09:54Z已读527fa7f7d317766a94ecc2481d3ee18fa11ba508，私2026-12-09T23:16:35Z已读e91b93c2520f9c2f2d9f7ee4bb782cdbb91c043c；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:21:41.146298+00:00 actual git pull --rebase；public 已读7dcb1179a6a845d9b412ebd365b9fba48953409a；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-09 23:26:35 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place.md完整证明及接续记录同步。
+原固定B(s)=Kχ(Ds²/4)。Gauss反射经Mellin只给Σ_u Kχ(u)Kχ⁻¹(u/t)=p²δt1的全norm卷积逆；Fp²唯一quadratic ηp∘N在同壳为常数，不能产生真正h加权C。h的central-trivial扩张恰p3(4)存在并为quartic，此时C参数order12；p1(4)根本无此扩张。另逐trace-norm计数重证b(a)=−Kχ(−1/a)/p的Fourier=−ψ(3s^(1/3))，包括square shell及重根。Gu新稿的整circulant可逆使用inverse-norm参数，不给原固定place两项的单位，G12保持原问题。
+核验与边界：完整finite-field Cardano分三种discriminant并付重根，所有Gauss字符非平凡且α(−1)=1；Mellin inverse的求和变量不偷换。原β/s到新a精确为−4/(Ds²)，q±1(modp)只给±s，矩阵全秩不误作指定项非零。只采用本稿证明的cubic恒等式，不调用Gu未核全分类；不是G12反例或新增原p覆盖。
+实际pull回执：run48414366706/job148745685767 actual git pull --rebase：公2026-12-09T23:09:54Z已读527fa7f7d317766a94ecc2481d3ee18fa11ba508，私2026-12-09T23:16:35Z已读e91b93c2520f9c2f2d9f7ee4bb782cdbb91c043c；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:26:46.853519+00:00 actual git pull --rebase；public 已读33ae4518a3613b5ea51b4c6b2bed070462a3f919；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
