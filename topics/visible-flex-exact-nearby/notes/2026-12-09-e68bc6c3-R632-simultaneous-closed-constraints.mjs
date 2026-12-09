@@ -59,6 +59,10 @@ check('quadratic whole form',measured.quad.every((z,i)=>BigInt(z)<I(['1.587','.5
 check('two radial Hessians',measured.hs.slice(0,2).every(v=>BigInt(v)<I('19.32')[0])&&measured.hs.slice(2).every(v=>BigInt(v)<I('59.64')[0]));
 check('two true radii',BigInt(measured.both)<I('8.783')[0]);
 const E=I('.00000001080157'), mass=I('6.061'), k=I('10.001'), oldGrad=I('1.691'), slope=I('.000000000092'), log=I('.000000000002447');
+const ra=I('.002'),rb=I('.00187'),r0=I('.0018');
+const rr=div(r0,add(r0,mul(I('1.01'),ra)));
+const grad=add(mul(E,sqrt(div(qr(22n,7n),mul(I(3),mul(ra,mul(rb,rr)))))),mul(I('.001'),add(ra,rb)));
+check('full lift included in the meridian rectangle',grad[1]<I('.000012198144')[0]);
 const ann=add(mul(E,add(mul(two,sqrt(mul(I('14.65'),mass))),mul(mul(I(3),oldGrad),sqrt(mul(k,mass))))),mul(I('1.5'),mul(k,sq(E))));
 const cap=add(mul(two,I('.00000000001496')),add(mul(mul(I(3),oldGrad),I('.000000001766')),I('.00000000000003')));
 const change=sub(ex(mul(two,log)),one), scale=ex(mul(two,log));
@@ -71,7 +75,9 @@ for(const [d,cp,sp,mu] of [[0,'.00000138','.00000099','.000001'],[1,'.00000153',
  const a=I(cp),e=I(sp),s=mixed=>mul(I(mixed),mul(a,e));
  const row=add(mul(I('1.587'),sq(a)),add(s('.557'),mul(I('25.7'),sq(e))));
  const lower=d?'7.532':'7.533',upper=d?'4.633':'4.632';
- check('strict mean bracket',sub(mul(I(lower),e),add(I(mu),add(row,mul(I(upper),a))))[0]>0n);
+ const slack=sub(mul(I(lower),e),add(I(mu),add(row,mul(I(upper),a))));
+ check('strict mean bracket',slack[0]>0n);
+ if(d)check('all receiver means through 5e-8',slack[0]>I('.0000000579519')[1]);
  check('strict mean slope',sub(I(lower),add(mul(I('.557'),a),mul(I('51.4'),e)))[0]>I('7.531')[1]);
 }
-console.log(JSON.stringify({denominator:String(ONE),measure:measured,annulus:ann.map(String),disks:cap.map(String),metric:met.map(String),energyReadout:e24.map(String)},null,2));
+console.log(JSON.stringify({denominator:String(ONE),measure:measured,annulus:ann.map(String),disks:cap.map(String),metric:met.map(String),energyReadout:e24.map(String),fullLiftGradient:grad.map(String)},null,2));
