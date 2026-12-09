@@ -1,9 +1,23 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1487及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1492及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1488–R1492之后优先支付的原分量非零
+
+R1488的真实V4傅里叶行给出了第二虚二次CM场与四条普通分支，但R1490的局部旧向量计算证明两条第二CM场分支的整条原Petersson投影相同。该角差的第103系数虽然非零，其原普通投影仍为零。这条已计算的差不能充当首导非零证据；也未据此断言整个DFT表或共同投影为零。[R1490](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)
+
+R1489把指定普通混合高度排除在每个有限的代数常数及代数数对数线性张成空间之外。下一步需要真实公式把原 $J_{w,p}=0$ 或惯性 $A_p=0$ 与这条高度限制相连；不能把高度非零直接替代所需的Katz、Rubin或Hamilton非零。[R1489](results/R1489-the-mixed-cm-height-outside-all-finite-algebraic-logarithm-spans.md)
+
+R1491付清原普通表的有限双向轴滤子、精确分母代价 $2(u+v_p(u!))$、所有Artinian提升的辅助不分歧、完整树球旧格自对偶及单位球回投。双根滤子保留原raw两变量条件零。未付的是非对角研究旋转下同一个原首导；原向量的零、轴平移的零和紧平均后的零不能相互偷换。[R1491](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)
+
+R1492已把惯性原Hamilton导数构造成真正超收敛权二尖点源，并在一组密度至少 $1/16$ 的惯性研究素数证明
+$
+\mathcal P_{<1}\mathscr D=-24A_p f_{300}^{(30)}/\delta.
+$
+其proper modular cohomology的完整原旧分量就是右边。原 $E_{225}$ 的除点范数给固定 $E[p]$ 端点的相对积分表示；绝对 $d\log$ 的Tate斜率不能代替标记端点。现在不再欠超收敛性、旧Euler恢复、contents或小斜率筛选，欠的是原分量在无穷研究素数的非零或一个真实标记扩张比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
 
 ## R1480–R1487之后的三个实际待证命题
 
