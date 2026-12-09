@@ -1,0 +1,41 @@
+name: Verify the two original E225 traces at p=89
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/rank2-sha-infinitely-many-p/scripts/verify_original_225_p89_traces.py
+      - .github/workflows/rank2-sha-verify-original-225-p89.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-original-p89:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Pull the topic and run the pinned two-precision check
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_TERMINAL_PROMPT=0
+          export PYTHONDONTWRITEBYTECODE=1
+          RANK2_WORK="$RUNNER_TEMP/rank2-sha-p89"
+          RANK2_TOPIC=topics/rank2-sha-infinitely-many-p
+          RANK2_SCRIPT="$RANK2_TOPIC/scripts/verify_original_225_p89_traces.py"
+          RANK2_BASE=da5e4363f81adcbf40534f71d8abcbf140abf153
+          git clone --filter=blob:none --sparse --depth=1 --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RANK2_WORK"
+          cd "$RANK2_WORK"
+          git sparse-checkout set "$RANK2_TOPIC"
+          git pull --rebase origin main
+          RANK2_PULL_SHA="$(git rev-parse HEAD)"
+          echo "ACTUAL_PULL_UTC=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          echo "ACTUAL_PULL_SHA=$RANK2_PULL_SHA"
+          git fetch --filter=blob:none --depth=1 origin "$RANK2_BASE"
+          git diff "$RANK2_BASE" "$RANK2_PULL_SHA" -- README.md "$RANK2_TOPIC/README.md"
+          echo "README_DIFF_BASE=$RANK2_BASE"
+          echo "RUN_ID=$GITHUB_RUN_ID ATTEMPT=$GITHUB_RUN_ATTEMPT INPUT_COMMIT=$GITHUB_SHA"
+          git fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:$RANK2_SCRIPT" > "$RUNNER_TEMP/original-p89.py"
+          sha256sum "$RUNNER_TEMP/original-p89.py"
+          python3 -B "$RUNNER_TEMP/original-p89.py" | tee "$RUNNER_TEMP/original-p89-results.json"
+          sha256sum "$RUNNER_TEMP/original-p89-results.json"
