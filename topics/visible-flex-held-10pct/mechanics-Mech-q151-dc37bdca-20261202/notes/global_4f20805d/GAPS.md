@@ -96,3 +96,8 @@ H150固定自然高度150 mm，D150固定自然直径150 mm，PA12弹性模型�
 ### 519 后继及未变验收状态
 
 275新入口继续516实存768/4436，先核九键/五实际点；现场差字段尚未实测。501双物理已结束且真实数组上传成功，H020/H060只派原pure读回，当前科学值等待实际读取。七项原门及265/275仍开放，不能把归档成功或新的代码审阅算作收敛。[来源](../../results/source_receipts/registered_275_trials_with_live_decisions_and_actual_501_read_bindings_519_4f20805d.json)。
+
+
+### 520 实际503结束，数值等待原pure
+
+265的503实作业已在材料求值guard以TimeoutError结束，数组和小结果成功保存；原pure只读真实ZIP16235850611。当前旧502场及原门保持，新的受理步数/余力/源块不由归档文件名推断。H6/501也已核真实材料入口超时，仍等519读回。[520来源](../../results/source_receipts/actual_503_free265_saved_material_stop_and_original_reader_520_4f20805d.json)。

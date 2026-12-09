@@ -1,108 +1,11 @@
 {
-  "schema": "q151-root-runtime-incremental-v1",
-  "session": "Mech-q151-4f20805d-20261202",
-  "batch": 492,
-  "previous_increment": {
-    "ref": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
-    "path": "notes/batch491_root_runtime_incremental_checkpoint_4f20805d.json",
-    "bytes": 6509,
-    "sha256": "4b3c1cc72642da0c2c7bb97f0347da55ea45528891d81ad98b7c54b3fa5e8b76",
-    "git_blob": "75a2d97cac7918dbda5a49371160e32da0513ba1"
+  "schema": "q151-immutable-full-checkpoint-location-v1",
+  "original": {
+    "ref": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch492_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 4602,
+    "sha256": "65dc09bf73182f250d2b442235cdc89bbf6abe82771bac936413148bedd4438a",
+    "git_blob": "6e19f135f6435668fc828ab37b74b4124d951bba"
   },
-  "receipt": {
-    "path": "results/source_receipts/original_return310_readback_from_the_completed_476_material_archive_492_4f20805d.json",
-    "bytes": 6901,
-    "sha256": "feb4e8c4dcd366da600474b6588478b916708d9be8c6c730677a773abedd06d6",
-    "git_blob": "b8437969a15c2663167a0dbd530451ad0404555d"
-  },
-  "science_files": [
-    {
-      "path": "parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d.json",
-      "bytes": 1990,
-      "sha256": "e3fb33b5a37a4d6e78fec48b5a29917ba22add3691f24acb505141a5b5438ac6",
-      "git_blob": "eb25d006a5441d86c512dec62a4738de3fdad090",
-      "ref": "8133aa393d19bb93cc08b7c3cded0af68faad3b4"
-    },
-    {
-      "path": "parameters/read_H080_fixed_sync_return310_after_the_476_seven_step_fine_gram_continuation_4f20805d_job.json",
-      "bytes": 501,
-      "sha256": "acbd0c8a369150b3be678f09145ff50711eccd5f05e50e3d634daae42ebb367b",
-      "git_blob": "099a2c25fcdfe3572c4bac97656b154cea0e272b",
-      "ref": "8133aa393d19bb93cc08b7c3cded0af68faad3b4"
-    }
-  ],
-  "docs": {
-    "report": {
-      "path": "REPORT.md",
-      "bytes": 99936,
-      "sha256": "86fe7a8d726de0cd0936c2d132cee3a557a4a7d4f1f016c163a1a2754a42762c",
-      "git_blob": "9b68b1718ca6fcc14f53782fce5ab7366f337874"
-    },
-    "gaps": {
-      "path": "notes/global_4f20805d/GAPS.md",
-      "bytes": 23553,
-      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
-      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
-      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
-    },
-    "log": {
-      "path": "RUN_LOG.md",
-      "bytes": 26745,
-      "sha256": "c6b04054f125acafaf24af9ed765e47ec64be46c13e43ebbd18984c7d52e7d43",
-      "git_blob": "1d9e310ef3d9cbb26baacf6eb405d6816db91b28"
-    },
-    "reproduce": {
-      "path": "REPRODUCE.md",
-      "bytes": 33890,
-      "sha256": "5bff2349bf60e786da16b401df3bc9a59ea89e4b6004c2d60699868e6a8a5e8d",
-      "git_blob": "aa75450094ba701ddde25ee51de1681152b82173"
-    },
-    "handoff": {
-      "path": "HANDOFF.md",
-      "bytes": 3493,
-      "sha256": "759fa7112c6ae9677283ef22f8fa298083c519ce6718fc0bebd63342b7db892c",
-      "git_blob": "76c03727c35450567ad6493c2f13de375dafcb2b"
-    }
-  },
-  "master": {
-    "path": "parameters/extension_jobs_4f20805d.json",
-    "bytes": 637,
-    "sha256": "a453740d96971f99b1d1dd6d473964a024ae1f8862a813416f26f0c65a924a24",
-    "git_blob": "393aad15601cfe06bfe2bc7f9b2946363b6fc1d9"
-  },
-  "rules": {
-    "run_id": 48067951205,
-    "job_id": 147654305343,
-    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
-    "actual_pull_completed": true,
-    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
-    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
-    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
-    "source": {
-      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
-      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
-      "bytes": 1548,
-      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
-    },
-    "next_request_target_job_id": 147654305343,
-    "next_request_utc": "2026-12-08T17:57:00Z"
-  },
-  "baseline": {
-    "commit": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
-    "engineering_tree": "38ab68fca5bd8ba84765d5008ea32efd20bab23c",
-    "engineering_bytes": 199807127,
-    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
-    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
-  },
-  "new_execution": null,
-  "next_native_retry_utc": "2026-12-08T18:02:00Z",
-  "remaining": "Receive the original actual310 result; bind the already prepared native continuation if needed. Original seven gates plus265/275 remain.",
-  "api_backoff": {
-    "api_primary_403_first_utc": "2026-12-08T17:20:04Z",
-    "api_single_probe_restored_utc": "2026-12-08T17:32:13Z",
-    "actual_recovery_head": "8a7721692f511a40a1abb6666d656f35dfe3d021",
-    "native_retry_utc": "2026-12-08T17:32:13Z",
-    "native_result": "Selected environment unavailable",
-    "ongoing_actions_not_interrupted": true
-  }
+  "reason": "Complete batch492 remains in its immutable published commit; current handoff continues at batch519."
 }

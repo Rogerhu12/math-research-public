@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free265-saved-material-and-live-decisions-after-503",
+  "script": "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d.json",
+    "--plan-sha256",
+    "a3af1272ab25d8592db65aaac78db22fae2f1eae694c4c4fd6290f3510f18d72",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

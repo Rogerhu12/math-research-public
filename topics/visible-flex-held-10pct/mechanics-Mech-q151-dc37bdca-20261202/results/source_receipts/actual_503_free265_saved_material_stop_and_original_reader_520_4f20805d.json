@@ -1,0 +1,102 @@
+{
+  "schema": "q151-actual-free265-shared-material-stop-and-pure-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 520,
+  "archive": {
+    "archive_id": 16235850611,
+    "archive_name": "q151-extension-48149666592-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient",
+    "archive_bytes": 983939,
+    "archive_sha256": "2bdfc9e64b49d832b6670841fe0f779a92ca2d0eed1d5bc616dcaa2fc7f63cd0",
+    "run_id": 48149666592,
+    "job_id": 147773148252,
+    "source_commit": "6cc08ebd8b814b0627356a4454484e72e86a5928"
+  },
+  "physical_step7": {
+    "started_at": "2026-12-08T20:18:11Z",
+    "completed_at": "2026-12-09T00:48:23Z",
+    "conclusion": "failure"
+  },
+  "steps10_11_12": "success",
+  "job_completed_at": "2026-12-09T00:48:39Z",
+  "original_manifest": {
+    "path": "results/runs/48149666592/extension-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient/run.json",
+    "bytes": 13591,
+    "sha256": "7cc4433b71084caf9f28acabb340cdcd8c6327138f8268ac423ee588a3ff0468",
+    "git_blob": "13d1b2e0f3f6497c977df1505e007118426e7e30",
+    "fixed_commit": "35759767ade36467de997d6156672b950fabefbd"
+  },
+  "actual_stop": {
+    "source": {
+      "path": "results/runs/48149666592/extension-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient/output/H080_free265_donor_proposal_epoch_stop.json",
+      "bytes": 6195,
+      "sha256": "5f7bcb3631cb78cd7986498ab14a19bb460a937dcf62a049e14b9d13cd251b50",
+      "git_blob": "81afdd9691a97eb73dd387fe8576044c9c80def6",
+      "fixed_commit": "35759767ade36467de997d6156672b950fabefbd"
+    },
+    "type": "TimeoutError",
+    "error": "The most recent source tiles and actual accepted field are retained",
+    "last_real_function": "contact_parent_stream_rule_4f20805d.py StreamedShell.evaluate guard, called by shared-material shells",
+    "dynamic_frame_line_text_is_not_a_current_cursor": true
+  },
+  "new_field_and_trial_progress_not_yet_read": true,
+  "previous_readback_remains_current_until_pure_validation": true,
+  "pure_plan": {
+    "path": "parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d.json",
+    "bytes": 1893,
+    "sha256": "a3af1272ab25d8592db65aaac78db22fae2f1eae694c4c4fd6290f3510f18d72",
+    "git_blob": "0dd445384ce45a733c28daf5503354a1eff1772d",
+    "fixed_commit": "58e20cde24528fdf4f08d7222891bc1587346ac7"
+  },
+  "pure_job": {
+    "path": "parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d_job.json",
+    "bytes": 473,
+    "sha256": "7f3288e7e2dd33de3c622a5a170b4e1def373386e3cd4d79ef2921d0885af9c7",
+    "git_blob": "a5ee6e6ebb576ed235ecf7c2e5f0be16170783d0",
+    "fixed_commit": "58e20cde24528fdf4f08d7222891bc1587346ac7"
+  },
+  "pure_reader": [
+    "scripts/read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+    "483987933feb89029ec5827ac8c22a889f9e0e9edd75b0d9c2a35c6d5754aeab"
+  ],
+  "pure_source_unchanged": true,
+  "new_integrations": 0,
+  "new_equilibria": 0,
+  "new_execution": null,
+  "notes": "No new accepted-step count, stationary residual, force or material cursor is inferred from filenames, archive size, solver failure or elapsed time.",
+  "H060_501_stop": {
+    "source": {
+      "path": "results/runs/48142297821/extension-1-H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles/output/H060_F51_search_stop.json",
+      "bytes": 4162,
+      "sha256": "d0576b0149bc4626955c7f4c51d87986d9dd0c2672ed010272ceec888473bc0d",
+      "git_blob": "024aa16443b456aef54c1c05d802c841e18403d5",
+      "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+    },
+    "type": "TimeoutError",
+    "actual_function": "F51 registration register_material_work guard",
+    "new_material_cursor_not_yet_read": true
+  },
+  "current_rules": {
+    "source": {
+      "path": "results/runs/48067951205/extension-17-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "3489e674d8c26c3dd933af2e146036c61726f1b0106b50df26c428bdb41ab72f",
+      "git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+      "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+    },
+    "public_pull": "2026-12-09T00:17:10.106766Z",
+    "private_pull": "2026-12-09T00:17:14.959930Z",
+    "readmes_unchanged": true
+  },
+  "retained_runtime_notes": {
+    "path": "results/source_receipts/older_engineering_runtime_checkpoints_retained_in_fixed_git_520_4f20805d.json",
+    "bytes": 21285,
+    "sha256": "fc3e6f0fb7e1c9f1aef638815e3d09dd2ddaadf0f4b2a023a3fa701733ac949e",
+    "git_blob": "46a15a55f3a1b210ce36682a84cc421d31895ecf"
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 609,
+    "sha256": "a97491665be192ec1b01f6a270943cae139f3b5586c790964f33121cf86380e1",
+    "git_blob": "fd9869033d786be3e3000d8336b968c48ad4281a"
+  }
+}

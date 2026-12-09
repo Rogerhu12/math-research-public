@@ -389,3 +389,10 @@ R16实际public/private pull完成于2026-12-08 23:37:32.475660/23:39:38.437915 
 501两项已实际完成：H020于2026-12-09 00:10:41 UTC、H060于00:11:40结束Step7，均failure，Step10–12均success。实际ZIP分别16233780354/2496979 B、16231399446/69864888 B；尚未读STOP，不按时长猜Timeout。两个原pure只绑定真实归档，H060 previous保持500的56f207…，不退回482。新数值须等纯读；当前8步/1386块与24列/3200块不提前改写。
 
 00:17:55 UTC读取接口返回primary403，已暂停新增API并退避，现有Actions继续。本批完整文本离线保留；R17实际public/private pull为00:17:10.106766/00:17:14.959930 UTC，三README未变。00:43:21接口恢复后，原H060 pure的471 B job已整读并沿原out/grid顺序绑定；当前五物理均仍Step7。详见[519源、归档和输入]( results/source_receipts/registered_275_trials_with_live_decisions_and_actual_501_read_bindings_519_4f20805d.json )。
+
+
+## 520：265实际材料超时读回与旧工程检查点位置
+
+503/265实际Step7于2026-12-09 00:48:23 UTC以TimeoutError结束，10–12均成功，真实ZIP16235850611/983939 B/2bdfc9e6…；原manifest13591/7cc4433b…及STOP6195/5f7bcb36…已整读。末段是shared shells调用StreamedShell.evaluate的guard，不从动态编译行文本或文件名推出当前块数/受理步数。本批只派原48398793…pure，原物理入口、请求和读回实现不改。H060/501的4162/d0576b…STOP也实际确认Timeout，位于F51 register_material_work guard；其新源进度等519原pure。[实际来源与绑定](results/source_receipts/actual_503_free265_saved_material_stop_and_original_reader_520_4f20805d.json)。
+
+42份472–514间的本会话旧runtime检查点共300282 B已逐件核完整UTF-8原文、长度、SHA256及Gitblob，全文留在固定66fc37de9074d06872f1fcbb14426a014b9eadb2。原位置沿既有schema换23567 B小位置表；515–519及原已有位置表保持。只有过程记录位置更新，科学结果、数值脚本和25图引用不变。来源表计入后净释放255430 B，再扣本批其它小件；实际目录以发布回读计。[完整原位置](results/source_receipts/older_engineering_runtime_checkpoints_retained_in_fixed_git_520_4f20805d.json)。

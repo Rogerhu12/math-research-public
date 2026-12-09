@@ -1,0 +1,167 @@
+{
+  "schema": "q151-root-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 520,
+  "previous_publication": {
+    "commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+    "parent": "fd67309140c05fbba9386d5ac10dea9e8ce560b2",
+    "root_tree": "4908b8566bdd3d7b2a8b7c8000ece945816869ba",
+    "current_head": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+    "engineering_tree": "5e88c4c28799cd6115323e64ab89750ed61437fd",
+    "engineering_bytes": 198773208,
+    "files": 20,
+    "attempts": 3
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 609,
+    "sha256": "a97491665be192ec1b01f6a270943cae139f3b5586c790964f33121cf86380e1",
+    "git_blob": "fd9869033d786be3e3000d8336b968c48ad4281a"
+  },
+  "source_receipts": [
+    {
+      "path": "results/source_receipts/actual_503_free265_saved_material_stop_and_original_reader_520_4f20805d.json",
+      "bytes": 4862,
+      "sha256": "0d53e3ff6188f3ca8cd1c67fbaa212f68e97249a5907c0a495e5bc8f4cbab37c",
+      "git_blob": "5ca545a9652f7812899144c2f80f5c5cb2eeec16"
+    },
+    {
+      "path": "results/source_receipts/older_engineering_runtime_checkpoints_retained_in_fixed_git_520_4f20805d.json",
+      "bytes": 21285,
+      "sha256": "fc3e6f0fb7e1c9f1aef638815e3d09dd2ddaadf0f4b2a023a3fa701733ac949e",
+      "git_blob": "46a15a55f3a1b210ce36682a84cc421d31895ecf"
+    }
+  ],
+  "documents": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99975,
+      "sha256": "a030d50913f2244aaa9678bc5b94a118c8418295182b0052b0c7e35d751435d0",
+      "git_blob": "9c2d91d0d4d40555d27ab8bc4cb13b6d34a484e4"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 24765,
+      "sha256": "f3ea3f1c531e55ce9b31d3a98ed0869338c656020bfec8f09a3d13475b1b367c",
+      "git_blob": "84f7d0794bbb1c70e28a745bd6325ed171fe4bc7"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 69567,
+      "sha256": "ba35ca25ae427d493c41c8319cadea9b31bb03392b85fd474451ae3374df3aeb",
+      "git_blob": "eb86937853d83678b9dc0102b5bfe117f5ecafb8"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 60879,
+      "sha256": "ff9366b347ea421230a3dc2fe83e9c484f8e677d39d3b98f430b60c6457ac4b2",
+      "git_blob": "79795c3671800a7afd42f27c3846e14b009ce068"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 9672,
+      "sha256": "d72663b3e5823fc8cf1a915e68fccdf1267e5578b416270e49e86137bc12ad7b",
+      "git_blob": "8e5d3f0d1f341b152aeb7bfbf82ba48e90e08f59"
+    }
+  },
+  "retained_originals_fixed_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+  "retained_note_count": 42,
+  "current_scientific_values_unchanged": true,
+  "original_seven_and_265_275_still_open": true,
+  "rules": {
+    "file": {
+      "path": "results/runs/48067951205/extension-17-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "3489e674d8c26c3dd933af2e146036c61726f1b0106b50df26c428bdb41ab72f",
+      "git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+      "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+    },
+    "ref": "518db8eb244375c275b31a67d39538b216b32fe7",
+    "document": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "ee49fd2c63d82c08de972280143dda573708e33c",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "6d22daef44002346e892b79c3b280365eaa93a59",
+          "after": "6d22daef44002346e892b79c3b280365eaa93a59",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-09T00:17:10.106766+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+          "after": "255cbb1b8bc3d3507547cde24dcfdcf332608179",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-09T00:17:14.959930+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    },
+    "job_id": 147930712346,
+    "run_id": 48067951205,
+    "public_completed_utc": "2026-12-09T00:17:10.106766+00:00",
+    "private_completed_utc": "2026-12-09T00:17:14.959930+00:00",
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_readme": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "attempt_output": "extension-17-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "next_public_pull_deadline_utc": "2026-12-09T01:17:10.106766Z",
+    "source": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-17-rules-refresh/output/rules.json",
+      "content": "{\n  \"session\": \"Mech-q151-4f20805d-20261202\",\n  \"source_sha\": \"ee49fd2c63d82c08de972280143dda573708e33c\",\n  \"scope\": \"Read-only sparse clones and real main pulls; no private file contents exported.\",\n  \"repositories\": [\n    {\n      \"repository\": \"Rogerhu12/math-research-public\",\n      \"read_only\": true,\n      \"expected_root_blob\": \"b9484a599d60e395cafa7258690df32bca330fc2\",\n      \"attempts\": [\n        {\n          \"attempt\": 1,\n          \"status\": \"success\"\n        }\n      ],\n      \"status\": \"actual_pull_completed\",\n      \"before\": \"6d22daef44002346e892b79c3b280365eaa93a59\",\n      \"after\": \"6d22daef44002346e892b79c3b280365eaa93a59\",\n      \"root_readme_blob\": \"b9484a599d60e395cafa7258690df32bca330fc2\",\n      \"root_matches_last_read\": true,\n      \"completed_utc\": \"2026-12-09T00:17:10.106766+00:00\",\n      \"topic_readme_blob\": \"97184886944bc839ebc52d95162523125f9608c8\",\n      \"public_rule_diff_since_clone\": \"\"\n    },\n    {\n      \"repository\": \"Rogerhu12/math-research\",\n      \"read_only\": true,\n      \"expected_root_blob\": \"f91824ac60d4bc6180e9920d249caacfde83f714\",\n      \"attempts\": [\n        {\n          \"attempt\": 1,\n          \"status\": \"success\"\n        }\n      ],\n      \"status\": \"actual_pull_completed\",\n      \"before\": \"255cbb1b8bc3d3507547cde24dcfdcf332608179\",\n      \"after\": \"255cbb1b8bc3d3507547cde24dcfdcf332608179\",\n      \"root_readme_blob\": \"f91824ac60d4bc6180e9920d249caacfde83f714\",\n      \"root_matches_last_read\": true,\n      \"completed_utc\": \"2026-12-09T00:17:14.959930+00:00\"\n    }\n  ],\n  \"all_pulls_completed\": true\n}\n",
+      "bytes": 1548,
+      "sha256": "3489e674d8c26c3dd933af2e146036c61726f1b0106b50df26c428bdb41ab72f",
+      "git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+      "ref": "518db8eb244375c275b31a67d39538b216b32fe7",
+      "body_git_blob": "d87e6321f8224001a154507e1095a64f96a25e74",
+      "git_mode": "100644"
+    },
+    "next_request_target_job_id": 147930712346,
+    "next_request_utc": "2026-12-09T00:57:00Z"
+  },
+  "next_windows": {
+    "rules_request": "2026-12-09T00:57:00Z",
+    "rules_public_deadline": "2026-12-09T01:17:10.106766Z",
+    "native": "2026-12-09T01:01:46Z",
+    "root_510_513_516_518": "2026-12-09T01:15:00Z",
+    "agent428_503": "2026-12-09T00:50:00Z",
+    "new519": "first real dispatch query after publication"
+  },
+  "actual519": {
+    "run_id": 48198843510,
+    "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2"
+  },
+  "actual519_jobs": {
+    "H080free275": 147945675989,
+    "H020reader": 147945676187,
+    "H060reader": 147945676110
+  },
+  "actual520": null,
+  "capacity_code_release_before_current_docs": 255430
+}
