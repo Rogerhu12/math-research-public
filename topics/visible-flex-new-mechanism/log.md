@@ -314,3 +314,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:47 UTC，五层材钟固定真实截面靶的128/256世界全332段精确面积及双侧管已证，远足62,796,766、末焦235→0；D₀<2.55477843，两签>.30753442/.48413158D₀、绝对去标>.22817027。同一g的独立采样误.45823042。另5/32截面通过自身初径门，作另一靶误.53072353。旧33+297对照原生在150min被取消无工件。[完整证明及运行](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - 2026-12-09 17:51 UTC：[整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md) 的新常数有向运行48365733766/J148524061493/A16315291089全79项过；有限胞/宽接头最坏对数上界672.033/915.821，整无穷尾世界二喷按真实入口振幅有界。未重复原传输求解。
+
+### 2026-12-09 UTC — 新有限物理安装已真回，完整新尾几何封闭
+
+48366506608/J148526795389/art16313609518返回8行：512层全部正germ含4.14958e−43终接头，常w台精确流。13项256bit有向封新尾R<1.511/H<.002477/κ≤2.4；双cut4.272189933917116/10.873104539386542，有限场C2样本904.302/1244.281、610/1031位衰减。完整无穷余尾e^1100|f7|已由B另严证；有限传递和场范数仍须有向，B接此窄任务。root续同一实际十三末帽配新端口，并已严格核R1.52/H2.59/rho.4类D<3.994。[结论及SHA](results/R940-a-genuine-smooth-finite-installation-suppresses-the-old-tail-amplitude-and-has-directed-complete-reference-geometry.md)。

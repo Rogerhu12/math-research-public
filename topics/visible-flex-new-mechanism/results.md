@@ -356,3 +356,5 @@
 - [All 332 time intervals of the equal-area five-clock torus meet the full tube and both motion gates](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md). The remaining 235 curvature addresses close. A second comparison section at 5/32 also passes its own initial diameter test.
 
 - [整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md)：按第七胞真实入口振幅归一，全部物理位置与笛卡尔一、二导严格小于 $e^{1100}$；256位核79项全过。
+
+- [R940：真512物理层与Morse7接头已实际跑通，完整新尾几何严格封闭](results/R940-a-genuine-smooth-finite-installation-suppresses-the-old-tail-amplitude-and-has-directed-complete-reference-geometry.md) — 48366506608：尾R<1.511/H<.002477/κ≤2.4；cut4.27219/10.87310，数值衰减610/1031位，有限C2样本904/1244。原无穷二喷≤e^1100|f7|另严证；有限传递有向证在做。
