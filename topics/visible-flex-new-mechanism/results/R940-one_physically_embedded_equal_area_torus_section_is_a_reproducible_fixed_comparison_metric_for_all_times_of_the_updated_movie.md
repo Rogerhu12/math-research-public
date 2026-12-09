@@ -161,3 +161,21 @@ For the all-class rows, $\det H_a=\det H_b=1$, so the larger generalized eigenva
 The old lower bound minus the new upper bound for the same named class exceeds $0.00977333131$. This proves physical progress across one actual world step independently of the chosen material charts. It also rules out any material registration attaining $\epsilon\le0.09468573$ on the first physical update or $\epsilon\le0.09066168$ on the second one, for any common metric. The one-factor test for the particular fixed reference and prescribed marking still gives an error greater than $0.17649930$ on the second update.
 
 [Directed comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48376870259), job 148563875202, [source](../scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py), blob `ec617d5c1fc48245ed74bb0cadef283a131c5c86`, trigger `a791f4b8214571b23a7efa17932eaada741c1b2f`, artifact 16320832223, 2050 bytes, SHA-256 `595f7fd6deb892976a4e42f53451b2bbb8251c2bae609fa2a7f01f29322c9a38`.
+
+## The next finite spectral-cone direction and the outstanding geometric cells
+
+The second period-driven $24/256$ trial passed all 62,210,571 far-pair visits. Its first curvature pass made 2,414,164 visits. Every unresolved curvature box was in the first time slab, leaving 132 original addresses. Replaying only those addresses with the correlated initial-area bound closed 39 at an ancestor and produced 19,067 additional positive leaves. At the chosen depth 920 smaller boxes remained. These counts describe a geometric certificate in progress for precisely this second world.
+
+A separate physical direction used 85 time controls and all $77\times87\times3$ Cartesian coefficients at each. For the frozen reference $H$ put $Y=H^{-1/2}dF$. The upper spectral bound uses the real singular vectors of $Y+D$ in the affine supporting inequalities $u^T(Y+D)v\le\sqrt{1+e}$. The lower bound uses $YY^T+YD^T+DY^T\preceq(Y+D)(Y+D)^T$. Both actual eigenvalues and the newly normalized physical area were evaluated on each line-search candidate. At time zero, genuine surface chord supports joined the exchange for the initial diameter, and each tested initial control net received its own full diameter bound.
+
+| Further uniform gain | Fixed-reference sampled error | Maximum focal ratio | Maximum two-foot ratio | Absolute log energy span of $(11,12)$ between 0 and 140 |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 0.400649 | 0.999941 | 0.984263 | 0.181824 |
+| $8/256$ | 0.398641 | 0.999951 | 0.984249 | 0.179780 |
+| $24/256$ | 0.394629 | 1.000095 | 0.986660 | 0.175700 |
+| $56/256$ | 0.386626 | 1.006556 | 0.992497 | 0.167573 |
+| $112/256$ | 0.379766 | 1.033462 | 1.018449 | 0.153456 |
+
+For the actual uniform $8/256$ update, the independent initial diameter is below $2.546165103$, the two directed marked motions exceed $0.32125396D_0$ and $0.58894504D_0$, and the absolute image motion exceeds $0.23347935$. The spectral and curvature entries above are finite evaluations. The stronger $56/256$ direction retains both marked motions and has an independently bounded initial diameter below $2.546610234$, but its sampled focal ratio exceeds one. It is the starting input for correction of local physical curvature and actual two-foot contacts.
+
+[Second physical world geometry](https://github.com/Rogerhu12/math-research-public/actions/runs/48376875733), job 148563896634, blob `14225ffc85a4c40de87168196dffcca9df77045d`, artifact 16322848139, 48479 bytes, SHA-256 `25208abf019a5f0edc883729e26d1c0d00a148d1103730d7b40a67a7db28a923`. [Address refinement](https://github.com/Rogerhu12/math-research-public/actions/runs/48381332857), job 148579832615, blob `0a38e0f37de2b7e9ca23918d4f6dcbf845a04d15`, artifact 16323837382, 4159 bytes, SHA-256 `62387c3d5ad711ca95da04f7f09193aa744cd34e94d9c83800c18df45c527d1b`. [Finite spectral exchange](https://github.com/Rogerhu12/math-research-public/actions/runs/48376887836), job 148563939298, source blob `534d32600906b1a97bbfdaf260ca2799593253e3`, artifact 16322032848, 49320512 bytes, SHA-256 `a0402fdfabd7ae9e6c92071f6668f8d51a04abbaaff04d31691b70bb901fec41`.
