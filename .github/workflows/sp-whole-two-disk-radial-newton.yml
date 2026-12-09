@@ -1,0 +1,77 @@
+name: Fit the entire pair of phase disks with a protected circular collar
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-whole-two-disk-radial-newton.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=f5a6774cd815418ba84dc9d05fe2751458f6dcd2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load the checked cold source closure
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sp-snapshot"
+          cd "$RUNNER_TEMP/sp-snapshot"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid in ["b606d5b8c5ce59d76ca86d15758e1417b80c3d1d"]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<meta['size']<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  if name.endswith(('.py','.js')):
+                      assert pathlib.Path(name).name==name
+                      pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile sp_whole_certified_phase.py
+      - name: Solve six full disk words and audit both fixed-domain refinements
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sp-snapshot"
+          python sp_whole_certified_phase.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-phase-disks-controls
+          path: ${{ runner.temp }}/sp-snapshot/word_*.npy
+          retention-days: 30
