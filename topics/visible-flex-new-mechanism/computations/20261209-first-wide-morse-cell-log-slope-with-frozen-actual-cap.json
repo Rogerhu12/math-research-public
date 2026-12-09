@@ -1,0 +1,72 @@
+{
+  "decimal_precision": 100,
+  "cell_right_derivative_factor": "0.01",
+  "long_ramp_factor": "0.01",
+  "frozen_cap_config": "20261209-thirteen-control-wide-head-matching-with-larger-height.json",
+  "frozen_actual_cap_coefficients": [
+    -3.183626556091223,
+    -2.535800651556935,
+    1.2476560814932542,
+    2.7416233020220138,
+    0.18268163312414254,
+    0.5283741752299169,
+    -0.569769450796237,
+    -0.6044419093064319,
+    -0.20331760891709927,
+    0.0013312221045644439,
+    0.0027029461331622776,
+    -0.00135697792348786,
+    -0.0028256121321936544
+  ],
+  "actual_cap_parent_run": 48353947613,
+  "tail_source_run": 48342426791,
+  "old_actual_tail_cut_lines": [
+    "-651.1239544871253470574067839347783307881696041569337",
+    "-6.70395613626044691826471266734846780468619285762348"
+  ],
+  "entry_panels": [
+    192,
+    384
+  ],
+  "frequency_count": 4,
+  "initial_log_controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "support_inner_fraction": 0.015,
+  "envelope_transition_fraction": 0.085,
+  "interior_matching_X": 0.75,
+  "constraint_points": 2049,
+  "height_gauss_order": 12,
+  "height_subintervals": 64,
+  "independent_points": 32769,
+  "minimum_log_multiplier": -15,
+  "slope_cap": 0.3,
+  "raw_derivative_cap": 2.45,
+  "outside_controlled_core_height_upper": 0.018369518,
+  "height_cap": 2.698,
+  "coefficient_bound": 12,
+  "stages": [
+    {
+      "tolerance": 2e-9,
+      "max_step": 0.08,
+      "iterations": 180
+    },
+    {
+      "tolerance": 2e-11,
+      "max_step": 0.04,
+      "iterations": 160
+    }
+  ],
+  "maximum_backtracking_halvings": 24,
+  "maximum_true_corrections": 14,
+  "true_residual_target": 2e-11,
+  "scope": "Freeze the actual thirteen-control last cap. Change only the actual first-cell log slope with compact support in its core; every endpoint germ and cell n>=2 are unchanged. All proposals and accepted fractions retained. Continuous geometry, directed root, all-angular inverse and nonlinear mechanism remain separate obligations."
+}
