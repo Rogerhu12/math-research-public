@@ -295,3 +295,5 @@
 - [完整真实Morse尾保住旧厚闭参考](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)：全n/全接缝κ<1.8，R∞<.9981、Ltail<.0003、增加高度<9e−10；原严极点盖可接真平尾并用r.35壳保D<3.462/全管，非89后继物证书。
 
 - [Finite area remainder, convex shape conditions and two material support budgets](results/R940-the-dirichlet-energy-of-a-world-displacement-bounds-the-finite-area-remainder-and-gives-two-convex-constraints-after-exact-area-normalization.md).
+
+- [第17物整材料盘正Jac与两自由径规全高斯曲率](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。第17物整体共同g仍待求。

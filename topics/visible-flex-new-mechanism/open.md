@@ -23,7 +23,7 @@
 
 ## C exact jet extension
 
-Γ20原产品腰、两条真正连续肩与两张完整平极帽在同一世界位置上已成闭嵌入$C^2$球。全域$\mathrm{reach}\ge1.01$、$D_0\le10.045003$，12,288个肩焦矩阵及98,368个新增跨足块均无余。负肩三Gram全域已严格小于一ppm，6316末盒全部闭合。平极点的真测地扇在当前帽内折叠，改用整盘固定边界的双调和坐标配真实世界修正。共同径规及有凹座运动的全时管仍待证明。[实际闭体与全证收据](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[极点测地与Jacobi实价](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md)。
+Γ20同一原腰与两负肩接整$C^2$双帽。半幅父已全域证reach≥1.01、$D_0<10.069432$；十次改形父全极802336叶过、$D_0<10.098881$。第17物已有整盘正材料Jac>.05004747和两自由径规全$|K|<.950782$；独立121×212三Gram相对log峰.22250402。当前从17物用局部仿射实体和真实焦足继续，须重价其全管、最终单一共同g和完整运动。[闭体与肩](./results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[物理各步](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。[全盘及全径证](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
