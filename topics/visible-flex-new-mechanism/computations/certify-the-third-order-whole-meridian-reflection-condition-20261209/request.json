@@ -1,5 +1,5 @@
 {
-  "source_commit": "67d030e05c0034d5d547eeb9ed6ba506d5084257",
+  "source_commit": "dc8f9dbb38fcb6568763cb83b93d6ca7f1108c02",
   "steps": 128,
   "order": 7,
   "variational_steps": 48,
@@ -26,5 +26,15 @@
     ]
   ],
   "geometry_cells": 4096,
-  "output": "reflection-cubic-certificate.json"
+  "output": "reflection-cubic-certificate.json",
+  "resume_certificate": {
+    "run": 48222694013,
+    "job": 148026600856,
+    "artifact": 16246971280,
+    "digest": "8eace7d8d5aa0477b5a3f53c4985f3c484e941caf29b95130c9ad374e0ed382b"
+  },
+  "directed_corner_log": [
+    "[-0.035986798 +/- 5.41e-10]",
+    "[0.027282753 +/- 6.40e-10]"
+  ]
 }
