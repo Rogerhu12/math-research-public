@@ -1,0 +1,62 @@
+{
+  "source_commit": "01ed3a751f5f816668057e7d60eecda6b6671f1e",
+  "phases": [
+    -0.9950124688279302,
+    -0.35,
+    0.4,
+    0.98
+  ],
+  "grids": [
+    [
+      70,
+      2400,
+      64,
+      96
+    ],
+    [
+      140,
+      4800,
+      112,
+      162
+    ]
+  ],
+  "support_offset": 0.88,
+  "entire_flat_polar_disk": 0.125,
+  "retained_exact_central_disk": 0.1,
+  "predecessor_confirmed_prices": {
+    "run": 48203574700,
+    "job": 147961742777,
+    "artifact": 16236188953,
+    "sha256": "ed101bfa3f51c7bd044dfbdb05b62dce2c0bf6fd4398cea28e8d46a16a225d8b",
+    "fine_end": {
+      "mean_trace": 12.8450418899348,
+      "maxlog": 7.74074799005036
+    }
+  },
+  "contractions": [
+    2.25,
+    2.7,
+    3,
+    3.75,
+    5,
+    7
+  ],
+  "shears": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      1,
+      1.5707963267948966
+    ],
+    [
+      -1,
+      1.5707963267948966
+    ]
+  ]
+}
