@@ -1,0 +1,44 @@
+name: Strong material waist and complete movable polar disk with a two-sided physical seam
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-compact-rim-full-free-cap.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [0, 1, 2]
+        level: [0, 1]
+    env:
+      LEVEL: ${{ matrix.level }}
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','bfd524050aa00dda95b0c26be3284aac2cdb8618','573add0085dd2f021891bec75d12e5cd3e07b11d','dd97004a1db41be9394118ebe117b60051305259','4ffc7294ebe36764dd6a59bb59b754fc8bf4f906','f7cc88188026d3ebaa97d721b61c75fda4fd63a2','5bc9a8c25327260f71eef1c3963caddc66eb2aea','b0edbaf7a48dbd025eaa5de1bdef3179b4d52480','74ce96800d7557778ea291d1d1282f0b694c024f','256a60a03ff672459b58ebe5877794bbe787bdaf','b99eaab65e1e9571ebe57e99e55e28609cb58153','adeae64316f3e46440fa0d5d4c608a427a57fa84','74f686b476ad7a08f1e12202b332e9ab951b2caa']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node - <<'JS'
+          const F=require('./hard_calibrated_return');
+          const a=[[.92,1.06,.46,.35,.12],[.84,.88,.38,.20,.24],[.72,.80,.35,.19,.32]];
+          const n=Number(process.env.CASE_ID),f=Number(process.env.LEVEL),[A,T,y,t0,front]=a[n],word={A,T,y,t0,front,d:.10};
+          const o={J:f?7:4,N:f?68:36,Q:f?64:40,K:f?4:2,L:f?4:3,nr:f?14:9,it:f?20:14,tol:3e-8,worldQ:f?256:128,world:true,worldNr:f?120:72,Cgoal:2.80,cWeight:.8,geometryPenalty:.002,tailPrice:1,tailQ:f?128:80,poseQ:f?8:5,poseN:f?60:40,poseWeight:1.7,amplitudes:[0,.08,.18,.32,.46,.60,.74,.88,1],hardQ:f?1024:512,hardSteps:f?1100:620,band:f?142:84,freeRadial:true,prefixStations:9,waistReference:.71664663};
+          const result=F.solve(word,o);console.log(JSON.stringify({word,o,result}));
+          JS
