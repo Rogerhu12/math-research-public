@@ -23,3 +23,9 @@
 在全648原标上使用181平滑，确定六个真实有理扭曲及随水平次数模6变化的根号表。原native正号面为{0,3,5}，其中只有原225分量给非零一次项；两个保持全部旧标和七标的真实共轭isogeny使其移动后一次native读数之差非零。所有七权行的u^p系数仍被p整除，故公式无隐藏反向供项。附完整2-descent证二次标签E_{−77175}的2-Selmer为零。所得是移动后读数；仍未将其回传为原225二次判据或证明无穷研究素数。[完整证明](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)。
 
 实际同步：2026-12-09 10:51:18 UTC，Actions run 48285361577 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ec4c87b5ccd493272f2ec5e70aef2ac6d87257f6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1521：原辅助余数直接界整个通常主部的阶
+
+固定全旧Hamilton余数的p^k指标D_q满足D_q²≡0 mod p^{min(k,v_p(n_q)+s_p)}，其中s_p是整个通常主部的长度，无限时取∞。整basic性质在异常辅助点数处由JLK regular高度一、BHKO该曲线two-variable strict μ=0、singular处Nakayama及S2整化补齐；完整有限Selmer同时进入各p^a底行，Smith因子给真群阶界。若2v_p(D_q)<k，则通常主部有限且长度≤2v_p(D_q)−v_p(n_q)。只有限研究p成功将迫原阶在其余素数处不超过(q−1)指数的一半；仍需真实余数违反此界的无穷研究p。[完整证明](results/R1521-an-integral-residue-bound-for-the-order-of-the-entire-usual-primary-group.md)。
+
+实际同步：2026-12-09 10:57:58 UTC，Actions run 48286479239 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a878d9a6e0c2dcae882c3abe9d19887533398750**；相对前次已读提交，根 README 与本课题 README diff 均为空。

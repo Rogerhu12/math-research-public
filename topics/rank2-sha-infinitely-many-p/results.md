@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1521（原辅助余数直接界整个通常主部的阶）**。固定全旧Hamilton余数的p^k指标D_q满足D_q²≡0 mod p^{min(k,v_p(n_q)+s_p)}，其中s_p是整个通常主部的长度，无限时取∞。整basic性质在异常辅助点数处由JLK regular高度一、BHKO该曲线two-variable strict μ=0、singular处Nakayama及S2整化补齐；完整有限Selmer同时进入各p^a底行，Smith因子给真群阶界。若2v_p(D_q)<k，则通常主部有限且长度≤2v_p(D_q)−v_p(n_q)。只有限研究p成功将迫原阶在其余素数处不超过(q−1)指数的一半；仍需真实余数违反此界的无穷研究p。[完整证明](results/R1521-an-integral-residue-bound-for-the-order-of-the-entire-usual-primary-group.md)。
+
 - **R1520（导子七的六个实际投影、正号面与原曲线的一阶供项）**。在全648原标上使用181平滑，确定六个真实有理扭曲及随水平次数模6变化的根号表。原native正号面为{0,3,5}，其中只有原225分量给非零一次项；两个保持全部旧标和七标的真实共轭isogeny使其移动后一次native读数之差非零。所有七权行的u^p系数仍被p整除，故公式无隐藏反向供项。附完整2-descent证二次标签E_{−77175}的2-Selmer为零。所得是移动后读数；仍未将其回传为原225二次判据或证明无穷研究素数。[完整证明](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)。
 
 - **R1519（两辅助Euler因子与原Hamilton阶的全部小于一阶矩）**。保留原两变量Robert范数，在参考曲线上分别读取两条轴；即使 p|#E(F_q)，两删除Euler常数均模p为零，故参考的常数和一次项全消，原Hamilton一次指标无条件被p整除。普通研究素数使用两独立Artin元素及兼容推前的整study-Euler逆元，未假定anti层在p全分裂。与原非异常Selmer行合并后去掉旧的点数例外，原阶由(q−1)的有限例外素部分及squareful余数控制。Brun–Titchmarsh和完整尾界遂使‘仅有限成功p’强制所有0<θ<1的原阶θ矩一致有界；所需真实下界仍未证明。[完整证明](results/R1519-both-auxiliary-euler-factors-and-uniform-native-order-moments-below-one.md)。
