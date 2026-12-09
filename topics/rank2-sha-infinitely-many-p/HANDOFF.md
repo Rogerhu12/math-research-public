@@ -44,3 +44,9 @@ GH轴首零真为level1/2 quasi-canonical quotient；原648标记norm给逐paren
 原整Selmer方阵在(p,I)准确控制usual Sha[p^{m+1}]，全部critical row赋值下界2(m+1)+log_p#Sha[p^{m+1}]。同π300互补旧标记校准原Hamilton常数为unit，cosh消元把首层anti量接到原固定Hamilton表的一阶Fermat和平方；另一固定Manin表二阶和仍独立。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
 
 实际同步：2026-12-09 20:05:58 UTC，Actions run 48393599442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4b68791574d4b871b30417384528467c448360c5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1555补证：The actual Frobenius correction and the fixed complete primitive moments
+
+原Φ_p严格给parent首修正(3p/c)v^{2h−1}U；全relative Newton列及固定H卷积得到原P反Hankel矩阵，corner真读τNp²。旧权完整保留，坏prime只消corner，反对角仍为单位。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 20:14:26 UTC，Actions run 48395294287 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bca37a948592e1ae04654b4bcfa2a45da7adaf7a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
