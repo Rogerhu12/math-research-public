@@ -292,3 +292,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:08 UTC：[真实圆盘配准的调和坐标位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)已给完整证明。实际148物节点钟与真Dirichlet钟留待分辨，未借有限极点偏心作严格排除。
 
 - 2026-12-09 17:12 UTC：B已录真实148物及四项分导数，旧固定首曲带紧参数类的零误差下确界已排；87个新入口世界列独立接续，保固定平面圆领。
+
+- 2026-12-09 17:13 UTC，[Γ20冻结边的精确轨道障碍和有向误差](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)：实际两材点的内禀测地曲率差$>5.57337\,10^{-10}$；同材方向直接三Gram误差$>9.28085\,10^{-12}$。

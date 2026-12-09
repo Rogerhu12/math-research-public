@@ -336,3 +336,5 @@
 - [真实圆盘配准的调和坐标位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)，截断等周直接给面积控制的线性上界及刚极区的有限误差检验。
 
 - [旧首曲带的统一正误差](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)，正弯曲参数紧窗内，以局部双向紧化覆盖任意内帽。
+
+- [Γ20冻结边的精确轨道障碍和有向误差](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)：实际两材点的内禀测地曲率差$>5.57337\,10^{-10}$；同材方向直接三Gram误差$>9.28085\,10^{-12}$。

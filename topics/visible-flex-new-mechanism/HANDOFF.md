@@ -33,7 +33,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## C exact jet extension
 
-Γ20第34整球已严格$\operatorname{reach}\ge1.01,D_0<10.099849082$，全图$\det DQ>.0250993$及全径$-.957972<K<.944258$。固定该物、图和靶，两块完整软帽三Gram真误严格$>1/7$且至多$1/5$；58,391余盒已全封。第48物在新增焦足超到1.027768。4次几何修正和8次边能量/完整Gram物理联步产生第60物；独立log峰.14399233、16边迹能量峰.06848734、焦.99813732、点径10.093008，属有限价。新源接其完整谐面积矩与两边通量；共同g及实际动座全时管仍欠。[完整证明与运行](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
+Γ20第34整球已严格$\operatorname{reach}\ge1.01,D_0<10.099849082$，全图行列式>.0250993、全径$-.957972<K<.944258$，两软帽全三Gram普通误差$\in(1/7,1/5]$。第60物极域及全部远足已付；54,805余焦盒原生48358011976。第68物独立log .147029、焦1.005739，完整轴修复与五组可积位置方向48355993188。冻结边的两点测地曲率差严格$>5.57337\,10^{-10}$，排其精确转动轨道；现实名义1ppm及真边界改造各自推进。[34–68物完整证明](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)、[冻结边证](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
