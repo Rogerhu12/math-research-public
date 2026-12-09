@@ -1,0 +1,29 @@
+{
+  "physical_parent": 48265145849,
+  "expanded_parent": 48267197065,
+  "original_directed_jets": 48232101046,
+  "phase": "1/2",
+  "raw_materials": 123,
+  "working_arb_bits": 200,
+  "previous_projection_queries": 0,
+  "exact_shear_coordinate_grids": [
+    9,
+    7
+  ],
+  "support_world_positions": [
+    "initial",
+    "middle",
+    "terminal"
+  ],
+  "required_separate_curvatures_and_foot_pairs": true,
+  "long_chord_rational_graph_branch_budget": 2500,
+  "middle_physical_shape_count": 12,
+  "true_registered_endpoint_sources": [
+    48216376570,
+    48218972674,
+    48222779415,
+    48226087669,
+    48229319216
+  ],
+  "frozen_world_centers_must_remain_distinct_from_true_material_box": true
+}

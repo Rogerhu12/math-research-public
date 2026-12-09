@@ -1,6 +1,8 @@
 """Propagate the stored directed physical jets through the inverse material shears and the subsequent world deformations."""
 from fractions import Fraction as Q
 from pathlib import Path
+import sys
+import r940_transport_the_two_true_torus_endpoint_position_boxes_through_every_physical_centered_world_field as endpoints
 import json
 import numpy as np
 from flint import arb,ctx
@@ -68,6 +70,8 @@ def affine(w,coord,co):
 def pt5(x):return core.positive_fifth(x)
 def gate(w,anchor):
     q=sum((x-B(c))**2 for x,c in zip(w,anchor))/B(.72)**2
+    if q.a[0]<arb(1)/8:
+        return q**2*(15+q*(-40+q*(45+q*(-24+5*q))))
     return 1-(1+5*q)*pt5(1-q)
 def physical_layer(w,q,co,scale,marked):
     center,lin,bb,normal,radii,trans,anchors=q
@@ -97,6 +101,10 @@ def physical_layer(w,q,co,scale,marked):
 def stored_stage(f,prefix,k,marked=False):
     get=lambda k:f[prefix+k]
     q=tuple(get(name)[k] for name in ("centers","linear","quadratic","normal"))+(get("radius"),get("translation")[k],get("anchor_xy")[k])
+    if marked:
+        centers=q[0].copy()
+        centers[-4:]=np.repeat(q[6],2,axis=0)
+        q=(centers,*q[1:])
     return q,get("world_co")[k],get("sim")[k],marked
 def collect_layers(k):
     layers=[]
@@ -166,6 +174,9 @@ def main():
     if rmin>rmax:raise ArithmeticError("conflicting exact diameter bounds")
     print("RETURNED TRUE DIAMETER AND IMAGE FROM EXCLUSIVE WORLD SUPPORTS",graph["display"],flush=True)
     Path(OUT+"-independent-endpoints.json").write_text(json.dumps(graph,separators=(",",":")))
+    motion=endpoints.enclose(sys.modules[__name__],graph)
+    Path(OUT+"-true-four-endpoint-positions.json").write_text(json.dumps(motion,separators=(",",":")))
+    print("DIRECTED TRUE MARKED POSITIONS THROUGH ALL FROZEN WORLD CENTERS",motion["display"],motion["both_proved"],flush=True)
     layers,marks=collect_layers(6)
     if len(layers)!=12:raise ValueError(("wrong number of true supported physical layers",len(layers)))
     entries=sorted(raw["sources"],key=lambda v:v["label"])
@@ -197,7 +208,7 @@ def main():
     summary=prices(array,rmin,rmax)
     result=dict(complete=True,phase="1/2",original_sites=123,source=48232101046,
         parent_physical=48265145849,parent_expanded=48267197065,
-        registered_orientation=orientations[0],true_registered_monotonicity=minimum,endpoint_graph=graph,prior_affine_layers=len(before),post_chart_affine_layers=len(after),
+        true_endpoint_positions=motion,registered_orientation=orientations[0],true_registered_monotonicity=minimum,endpoint_graph=graph,prior_affine_layers=len(before),post_chart_affine_layers=len(after),
         supported_world_layers=len(layers),working_radius=str(rmax),required_radius_lower=str(rmin),
         fields=[dict(label=e["label"],raw=e["raw"],world_jet_in_raw_coordinates=bank.boxes(list(zip(*(a.a for a in w)))),
             inverse_material_jet_in_raw_coordinates=bank.boxes([v.a for v in reg])) for e,w,reg in zip(entries,array,z,strict=True)],

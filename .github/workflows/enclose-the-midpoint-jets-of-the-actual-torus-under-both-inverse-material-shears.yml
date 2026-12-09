@@ -89,6 +89,36 @@ jobs:
           name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
           run-id: '48267197065'
           path: topics/visible-flex-new-mechanism/fresh-contact-bank
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-distributed-metric-and-physical-121-phase-torus
+          path: topics/visible-flex-new-mechanism/authentic-distributed-parent
+          github-token: ${{ github.token }}
+          run-id: 48226087669
+      - uses: actions/download-artifact@v4
+        with:
+          name: endpoint-bounded-whole-torus-continuation-at-actual-diameter-and-focal-materials
+          path: topics/visible-flex-new-mechanism/earlier-three-controls
+          github-token: ${{ github.token }}
+          run-id: 48222779415
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-directed-endpoint-motion-of-the-complete-sparse-physical-torus
+          path: topics/visible-flex-new-mechanism/directed-mark-boxes
+          github-token: ${{ github.token }}
+          run-id: 48216376570
+      - uses: actions/download-artifact@v4
+        with:
+          name: only-the-new-directed-curvature-materials-and-both-torus-endpoint-motions
+          path: topics/visible-flex-new-mechanism/earlier-registration
+          github-token: ${{ github.token }}
+          run-id: 48218972674
+      - uses: actions/download-artifact@v4
+        with:
+          name: released-initial-affine-and-material-torus-field-with-directional-geometry
+          path: topics/visible-flex-new-mechanism/certified-affine-parent
+          github-token: ${{ github.token }}
+          run-id: 48229319216
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - name: Carry every directed jet through the genuine deformed middle surface
         working-directory: topics/visible-flex-new-mechanism
