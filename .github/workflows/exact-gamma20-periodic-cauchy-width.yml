@@ -1,0 +1,46 @@
+name: Bound a nonzero two-sided width for the actual corrected periodic GC Cauchy data
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/certify_a_fixed_nonzero_two_sided_hyperbolic_width_for_the_new_intrinsically_compatible_gamma20_circle.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_periodic_characteristic_data_and_a_nonzero_two_sided_gauss_codazzi_width_of_the_replaced_gamma20_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py
+            /topics/visible-flex-new-mechanism/params/certify_a_fixed_nonzero_two_sided_hyperbolic_width_for_the_new_intrinsically_compatible_gamma20_circle.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 python-flint==0.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48304160070'
+          name: exact-boundary-biquintic-cap-and-directed-soft-focal-matrices
+          path: topics/visible-flex-new-mechanism/canonical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48365132421'
+          name: corrected-gamma20-circle-noncharacteristic-data
+          path: topics/visible-flex-new-mechanism/directed-circle
+      - run: python scripts/r940_enclose_all_periodic_characteristic_data_and_a_nonzero_two_sided_gauss_codazzi_width_of_the_replaced_gamma20_circle.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genuine-two-sided-corrected-periodic-gc-width
+          path: topics/visible-flex-new-mechanism/corrected-gamma20-directed-periodic-cauchy-width.json
