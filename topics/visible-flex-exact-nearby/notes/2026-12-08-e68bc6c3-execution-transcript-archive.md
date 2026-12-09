@@ -338,3 +338,46 @@ consumer reads it; do not interpret the descriptor as a fresh experiment.
 | low_family_budget_ci/run-44723722475-1/execution.json | 1eaf00412f48d8186d44273151c32f0acb4a8e44 / 32610 / 94d2c257a26804f446931907cf891c497525baaba1fec4170e86304b9d680b8b | d3b0916b1ac9fac5381d998b5a6a151773464f91 / f3fc8dc8283a3197f562e4595abac08d2a19d400 / 18469 | 14141 |
 
 The seven replacements release 98957 bytes in total. They remove no unique scientific record. The full originals remain fixed at 24e59efa2394f4be22d51e2fc2e776dac4ad4304.
+
+
+## 2026-12-09 03:12 UTC — eight further exact restoration copies
+
+The immutable primary and its 15032-byte value are the same as in the
+previous section. Root read each following whole original at main and at
+18f6b28345c7815dcfeb2bab7f75c43c9f8ad509; both copies were identical.
+Only the historical_restoration value token was replaced. Its inverse
+substitution reconstructs every original byte and SHA256 below; parsed
+equality after substitution was also checked. The descriptor records the
+complete fixed-original locator. Every scientific value, failure, reader
+check and other receipt reference is literally unchanged.
+
+The first two writes succeeded. An unrelated main-ref race rejected the
+third; root immediately requested actual sparse-checkout pull/rebase and
+read48215766996/job148012513997 at03:08:22.269188 UTC,
+HEAD e7fa3becc3e2a1c2808294d6be894a3027ba9b38, with both original rule
+blobs unchanged. A subsequent attempt to publish the six pending edits
+and their index atomically created commit51293358661d845798e5c6cee96a23f3d9169fab,
+but the ordinary expected-head ref update returned a GraphQL server error.
+Root read current main and a target file and confirmed that this commit
+had not advanced main. It did not force or silently overwrite the ref.
+
+Root immediately requested another real pull and personally read
+job148013468419 at03:10:29.921566 UTC,
+HEAD d0b3245be6556bb40068a2b3c9b79079b7135b77, both rule blobs unchanged.
+The complete topic tree97b9460814a3c3154f1990a11e5bb3cacb54e066 still
+held199963966 bytes /18312 files. Root then reread each pending current
+file, checked its original blob and SHA256, and applied the exact
+replacement through the ordinary per-file main CAS. All six succeeded.
+
+| Execution under notes | Original blob / bytes / SHA256 | Published commit / blob / new bytes | Released |
+|---|---|---|---:|
+| signed_grassmann_defect_ci/run-46144819361-1/execution.json | f4b1364231bfe5941257a15b28150f960267b9d1 / 32172 / 8821af3b0e57598464667ca02c0a64a9f090a62c63e05e84902add024e66110c | 7589d5136dd2b8754f89224bed34df47b21f8ae6 / 1c75da90fac3f5b96b7825ab86acb6bbb06a57a7 / 18037 | 14135 |
+| low_family_budget_ci/run-44719196440-1/execution.json | f95bfade3e74bc4c216e320ec82dde885d4863b4 / 32092 / 16a018debb571baf90de778055becd52a27524ecdcf88a13a127ab9b0ca7d48b | 3e4b0b77073f0cae01a882a24691b60d80523c61 / 1836bbfc644e6a61ef00522aae3eb778e755f70e / 17951 | 14141 |
+| true_low193_grassmann_ci/run-46135063788-1/execution.json | 5bbdf228122c2fc3bd6cce68e04c4904af06737c / 31998 / 0ebbe69e174aa691c38d75eadbf00c00737b4907c74a17d309326ce39f1c6c2c | 77de11c273e0f68fd913ad5a36159bd2ef4871c4 / 2bb555e5572f829ef4d6e3052229aa58fc1a82b2 / 17861 | 14137 |
+| low_family_budget_ci/run-44716804300-1/execution.json | a278c334403c62e766fb233cdcf6bdf666d1dbdf / 31765 / 20477056b7695485b3168554d92c62aa2214be6d46b14bb2d1bf349baabd1324 | e22d45cbffe57d2a48ca55b656cf110f9bfb6662 / 573e075ffa173f153049f3d9ed300aa749691413 / 17624 | 14141 |
+| true_low193_direct_flow_ci/run-46120139018-1/execution.json | 389e282636a37cb5d4249551ed55fd9dc7876df3 / 31640 / 3564bafde72a8fc5584001e806ad6c17c02668270771d57ed7e44dcb4629e38f | f474a729f977773ae0c49b6a45c9186f13f53898 / f3a6aba4d3f60d7a72851c930d94fba11b367a00 / 17505 | 14135 |
+| low193_endpoint_diagnostic_ci/run-44719196304-1/execution.json | 44791aa0d4c7923e594f18468a0ae971c907623c / 30451 / 6bdff22fc4ac72c2fb61810777e6a8e90250a006e15789e2c41efe5c3a1d7454 | ee78c9d31aea376201a908db45d67a362b619947 / 624bbd4596f8ba99b60ec437bdee8d633df8207d / 16319 | 14132 |
+| reference_boundary_lifts_ci/run-44742799448-1/execution.json | d6b90ef8cbf158ee6b5a9c0ef628e29a7bb736d8 / 30343 / b0a48ede7bc0b2dcd702227d5b373c40b2f3d74b0d0cd0358f6479de4f0013f8 | 1f2805d89af8f513cc7b870dc6fd97bfb48da7de / d185b7fb717638ba1d6c16e93c82a17fdccb20a4 / 16209 | 14134 |
+| low_family_atom_floor_ci/run-44721682192-1/execution.json | 6d76edb74fc4508e5ff6c445a242aebb6e8da254 / 29635 / eeee2f5d88c443d4342d667adc919cc1caf748b902404a332769e0e4a7c6da60 | 0cc593dc55734b8b1ac2b6c273522354d5d9ac1f / 4f7260065e6b2f05e7270617519c931ef4bb0ba0 / 15498 | 14137 |
+
+Total released:113092 bytes. All eight complete original files remain reachable at18f6b28345c7815dcfeb2bab7f75c43c9f8ad509, including all original failures. Restore the exact historical_restoration value before an older schema consumer is used. No old scientific producer was rerun.
