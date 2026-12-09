@@ -166,3 +166,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.249 — the original moment as wild Frobenius and a supersingular residue sum
 
 [Full proof](results/R57-two-hundred-forty-ninth-supplement-the-original-moment-as-wild-frobenius-and-a-supersingular-residue-sum.md). The actual finite-flat differential produces a rational function with its complete wild polar parts. A good Hecke correspondence makes the whole original CM difference principal and expresses its scalar reading as a signed supersingular residue sum. Outside a thin set of study primes, the resulting Artin--Schreier cover has precisely computed conductor and genus; its Witt refinements and the joint two-row cover have full geometric monodromy. The prescribed original Frobenius vector remains unproved nonzero. A normalized unscaled donor gives an independent absolute Brauer functional, with the original scalar still retained.
+
+## R57.238 — fixed Artin abelian surfaces and the actual point logarithms
+
+[Full proof](results/R57-two-hundred-thirty-eighth-supplement-the-two-fixed-artin-factors-as-abelian-surfaces-and-the-rank-of-their-point-logarithms.md). The integral Artin lattices give fixed abelian surfaces and explicit degree-four isogenies from each original curve times its rank-zero donor. All odd-primary usual groups are preserved. Each surface has logarithm matrix rank one, the product rank two; the four original scalar logarithms are algebraically linearly independent. The original signed scalar is not identified with a point logarithm or a minor.

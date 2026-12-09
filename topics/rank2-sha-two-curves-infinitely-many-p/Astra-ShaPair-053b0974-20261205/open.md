@@ -183,3 +183,5 @@ R241 identifies the exact original CM fiber degree, but connectedness, gonality 
 R246's primitive same-point differential has mu=0 and bounded lambda, but its deep CM values have zero sibling trace. The original inverse unit moment at the origin remains the unpaid input.
 
 R249 constructs actual wild covers and gives the full supersingular residue formula for the original moment. Nonzero polar terms and full geometric monodromy do not imply that the prescribed original CM Frobenius vector is nonzero. The actual Weil-function derivative vector and its signed pairing remain arithmetic inputs. Higher Witt precision retains the same missing scalar; the independent donor's absolute Brauer obstruction does not remove it.
+
+R238 fixes the Artin factor as an abelian surface and computes its complete rational-point logarithm matrix. Algebraic linear independence of the scalar logs gives no identification with the signed original scalar or a fixed semiabelian height; any such comparison remains to be proved on the actual class.
