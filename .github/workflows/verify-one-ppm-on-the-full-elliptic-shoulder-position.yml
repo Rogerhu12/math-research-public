@@ -1,0 +1,49 @@
+name: Verify the full relative metric of the explicit elliptic shoulder
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/certify-three-relative-metric-entries-on-the-complete-elliptic-shoulder-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_tabulate_directed_elliptic_arclength_and_tangents_for_the_common_shoulder_gram.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_all_three_metric_components_of_the_full_changed_elliptic_shoulder.py
+            /topics/visible-flex-new-mechanism/computations/certify-three-relative-metric-entries-on-the-complete-elliptic-shoulder-20261209/request.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_prepare_exact_binary_meridian_coefficients_and_interval_angular_tables_for_the_changed_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48245546560
+          name: actual-new-analytic-elliptic-waist-and-complete-rotational-polar-seed
+          path: shoulder
+      - name: Form rigorous arclength and tangent intervals in every quadrant
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off 'topics/visible-flex-new-mechanism/scripts/r940_tabulate_directed_elliptic_arclength_and_tangents_for_the_common_shoulder_gram.cpp' -o arctable
+          cells=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["cells_per_quadrant"])' 'topics/visible-flex-new-mechanism/computations/certify-three-relative-metric-entries-on-the-complete-elliptic-shoulder-20261209/request.json')
+          ./arctable "$cells" 513 phases.bin
+      - name: Project all Fourier controls before taking absolute values
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=2
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_certify_all_three_metric_components_of_the_full_changed_elliptic_shoulder.py' shoulder/elliptic-common-shoulder-one-position.npz phases.bin certificate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-elliptic-shoulder-gram-on-the-complete-cylinder-boundary-and-first-global-strip
+          path: certificate/

@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。
+[真变形椭圆整物](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)已用同一径向三Gram靶得独立误.26819171/焦.96457233，真实两镜路差.00068331。r=.95的连续证明已覆盖宽.08真有限肩，200022外帽正叶、196原域待补。用[高斯小凹片](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)与原真椭圆腰保双宏，最终全域1ppm/冻结精化仍欠。56/89独立球线.1145483/焦1.0039008。
 
 [整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。51/84父的相对框架试态先过三格；原27,096足随即把完整Gram .12198827→.12200848、焦1.00240594→1.00250936，未接为全局进展。保留实父，后继直接纳原足。
 

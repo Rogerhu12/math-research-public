@@ -82,3 +82,5 @@
 - [稳定异号临界半径和真实第二世界步](results/R940-the-normalized-opposite-radius-passes-the-measured-smaller-diameter-torus-and-guides-an-actual-second-world-step.md)使新体三项有限几何量同时低于1；[中点图近足条件](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)已达内距≤2r。
 
 - [变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。
+
+- [真实椭圆肩及全弯曲帽的全域定向核验](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)：宽.08肩整体几何已过，首400000次过200022叶，尚196完整参数域。
