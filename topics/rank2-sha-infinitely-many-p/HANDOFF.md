@@ -27,3 +27,13 @@ primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)�
 全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。[完整证明](results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md)。
 
 实际同步：2026-12-09 03:42:21 UTC，Actions run 48222865551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ca8e96b3a3a2807353ab8a903815a21fee80c5b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## Root 复核与恢复回执（2026-12-09 03:44 UTC）
+
+R1473、R1474、R1475、R1476、R1477 的全文、四方复核与 Actions 完整日志均已逐项核实；正式正文除相对链接正规化外与不可变源一致。R1475 正式提交 a42463f158042c924c5b009706157426bedf4e50，R1476 为 34bf8e78ba7fcacac3c062372f95b3976c63e647，R1477 为 1f06c6420dc4a0bf7f9802281f0a1a87f5fbc751。最新实际 pull 与两 README 差异回执在上方。
+
+03:14:37 UTC 起 GitHub 报用户速率限额，统一暂停各 agent 的 API；03:16、03:23 探测仍拒绝，03:38:19 单次探测恢复。其间继续手推与缓存全文复核。03:38 及 R1477 请求非快进时再次尝试原生 git pull --rebase，终端仍报 Selected environment unavailable；随后读取新请求 blob，退避重试推送成功。注册工作流继续执行真实部分克隆与 pull，没有将读取 API 冒充 pull。
+
+已完整核准并排队：指数一的积分值格及真 Hecke 递推源 f16aa7380c4d558dff3745b595d7a671b2e55d9c（15121B）；固定 E1296 一阶角矩非零和五进无界频率源稿（22143B）。全旧 split 射线的坐标对换又严格去掉 R1477 端点的安全坐标限制，并给完整辅助素幂塔，另稿正审。未提交的“全旧射线上非零私素塔”推测已撤回：精确对换证明该射线的所有原 V_N 赋值皆零，R1442 私素须在别的旧射线。所有这些结论均未证明跨研究素的原 C_H,p 非零。
+
+[两额外候选的非挠点](notes/2026-12-09-nontorsion-points-on-two-additional-hamilton-reference-candidates.md) 已推 5c519cb4d30d585a6f8bf766440bad1897b14de6 并全文核对：E80、E2000 各有显式非挠有理点，故不能把 (1125,80)、(45,2000) 用作两中心值非零的参照。继续实际两点 Kummer 与联合 2/3/5 标记变换；不以非原分支的非零角矩代替题目结论。
