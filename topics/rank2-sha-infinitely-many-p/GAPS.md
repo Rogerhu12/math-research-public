@@ -1,21 +1,51 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1517及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1522 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
 
-## 先保持“有限”的较弱目标
+## R1518：先保持整个通常主部“有限”的目标
 
-设 $d_p=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty]$。目标是同一条曲线在无穷多个研究素数满足 $d_p=0$，允许有限而非零的主部。原普通与惯性导数的特征零非零判据不要求它是单位，见 R1484、R1493。
+设 $d_p=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty]$。目标是同一条固定曲线在无穷多个研究素数上满足 $d_p=0$，允许有限而非零的主部。原普通与惯性导数的特征零非零判据不要求它是单位，见 R1484、R1493。
 
-R1507 的完整深度下界还给：对 $C=E_{225}$ 的充分大惯素数，只要存在 $a\ge1$ 和 $p^{a-1}\mid j$ 使
+对 $C=E_{225}$ 的充分大惯素数，只要存在 $a\ge1$ 和 $p^{a-1}\mid j$，使原值的赋值 $v=v_p(V_{p,j})<4a$，就有
 $$
-                         v_p(V_{p,j})<4a,
+\Sha(C/\mathbf Q)[p^\infty]\text{ 有限},\qquad
+\exp\Sha[p^\infty]\mid p^{a-1},\qquad
+\#\Sha[p^\infty]\le p^{\,2\lfloor(v-2a)/2\rfloor}.
 $$
-就有整个通常主部有限。理由是额外可除余秩若非零，按已付的正号 $p$-parity 至少为二，于是 $\log_p\#\Sha[p^a]\ge2a$，与 R1507 的下界矛盾。见证深度允许随研究素数变化；其赋值也允许大于三。特别地，若原 restricted 函数 $F_p(X)$ 在零点的阶不超过三，取 $j=p^{a-1}$ 并令 $a$ 增大即可得到这一见证。
+证明同时使用完整深度 Selmer 下界、额外可除余秩的偶性及 Cassels–Tate 初等因子的成对性。见证深度允许随研究素数变化，赋值允许大于三。原 restricted 函数 $F_p(X)$ 的二阶或三阶导数只要有一个非零，无论有限赋值多大，取充分深的 $j=p^{a-1}$ 就给上述见证。**仍需无穷研究素数上的这种见证；首层失败不排除深层有限性。**[R1518完整证明](results/R1518-one-deeper-value-bounds-the-order-and-exponent-of-the-entire-usual-primary-group.md)
 
-以下首层与固定指数检验是可用的充分条件，往往追求更强的主部为零。首层失败不等于通常主部无限；不能把它当作排除深层有限性的结论。固定有限族只需在无穷研究素数上各有一条满足有限性。
+## R1521：原辅助余数直接控制整个通常主部的阶
+
+在完整旧射线上令 $q=\lambda\bar\lambda$、$n_q=\#C(\mathbf F_q)$，$k=v_p(q-1)>0$，$D_q$ 为原 Hamilton 余数在阶 $p^k$ 循环商中的指标。令 $s_p=\log_p\#\Sha(C/\mathbf Q)[p^\infty]$，无限时取 $+\infty$。对全部充分大的研究素数，普通和惯性情形、$p\mid n_q$ 的情形均包括，
+$$
+D_q^2\equiv0\pmod {p^{\min(k,v_p(n_q)+s_p)}}.
+$$
+因此只要一个实际辅助余数满足 $2v_p(D_q)<k$，整个通常主部就有限，并且
+$$
+s_p\le 2v_p(D_q)-v_p(n_q).
+$$
+异常辅助点数处的整 basic 性质已经补齐：JLK 的 regular 高度一结论、BHKO 对该曲线两变量 strict 模的 $\mu=0$、singular 处的 Nakayama 与完整交环整化给同一个有限层行列式；所有 $p^a$ 通常 Selmer 群同时进入底行，Smith 因子于是控制真主部阶。
+
+若成功研究素数只有有限个，合并固定例外为 $S$，则
+$$
+o_q=\operatorname{ord}(v_q)\ \mid\
+(q-1)_S\prod_{p^a\parallel(q-1)_{S^c}}p^{\lfloor a/2\rfloor}.
+$$
+**需要在原完整余数中，找到无穷多个不同研究素数违反这一半指数上界；单个已成功研究素数产生的任意深辅助射线不够。**[R1521完整证明](results/R1521-an-integral-residue-bound-for-the-order-of-the-entire-usual-primary-group.md)
+
+## R1520、R1522：七上三个真实线对同测原二次项
+
+导子七的六个实际投影对应六条有理扭曲，其正号标签随水平次数模六变化。每个完整对径线对 $H_s=F_s+F_{-s}$ 都满足
+$$
+[u^{2(p+1)}]H_s\equiv6[u^{2(p+1)}]F_C\pmod p,\qquad
+\mathscr L(H_s)=\frac{14-A-B}{3}\mathscr L(F_C),
+$$
+右侧真 Euler 乘子的 augmentation 为 $6$。深度 $e$ 中把同首方向的全部核相加，得到二次倍率 $7^{e-1}(2+4e)$。至少两个实际线对还有非零的移动后首读，但它尚未等于原二次读数。
+
+未平均的深七层中，真实 wild 字符的常数项在每个固定充分大研究素数处确有非零；平均成原曲线时这些项会抵消。单个足够远的混合作用不能把固定七层的完整非零 section 送回该层，局部树作用已证明这点。**下一处缺口是真正的有限 jet 回传、可行的多算子关系或接入固定有限个合格曲线，不能把深层非零直接宣称为原判据非零。**[R1520](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)、[R1522](results/R1522-three-antipodal-pairs-and-all-their-shadows-test-the-original-quadratic-coefficient.md)
 
 ## R1515：同一个有理临界值覆盖两种约化
 
@@ -80,21 +110,22 @@ $$
 $$
 实际有限和保留 Frobenius、补全 zeta 项、唯一 $p$ 分母和未定坐标常数的三角抵消，不是另一曲线或任意重赋权。**当前任务：对无穷多个惯研究素数排除 $b_2=b_3=0$。** 全幂级数非零以及更高下标的非零均不够。[R1512完整证明](results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md)
 
-## R1509：原Hamilton余数阶的小矩
+## R1509、R1519：原 Hamilton 余数阶的全部小于一阶矩
 
-在原完整旧射线上，对全部充分大的研究素数（分裂与惯性均含），
+原两变量 Robert 范数的两条轴已经同时保留。即使 $p\mid n_q$，参考曲线的两个删除 Euler 常数模 $p$ 均为零，常数及一次项于是全消；原完整平方关系给 $v_q\in(\mathbf F_q^\times)^p$。与原非异常 Selmer 行合并后，对全部充分大的研究素数，
 $$
-p\mid q-1,\quad p\nmid\#C(\mathbf F_q),\quad
-\Sha(C/\mathbf Q)[p]\ne0
+p\mid q-1,\quad \Sha(C/\mathbf Q)[p]\ne0
 \quad\Longrightarrow\quad
-v_q\in(\mathbf F_q^\times)^p .
+v_q\in(\mathbf F_q^\times)^p,
 $$
-这来自原 Betti 与旧局部因子的有限 basic-element 矩阵、原两曲有限 Waldspurger 乘积，控制通常 Selmer。假设成功研究素数仅有限，则 $o_q=\operatorname{ord}(v_q)$ 对任意固定 $0<\theta<1/2$ 满足
+无需再排除 $p\mid n_q$。普通情形使用两个真实独立 Artin 元素及兼容推前的 study-Euler 整逆元，没有假定反圆分层在 $p$ 全分裂。
+
+若满足 $\Sha(C/\mathbf Q)[p]=0$ 的研究素数仅有限，则对每个固定 $0<\theta<1$，
 $$
 \sup_X\frac{\sum_{q\in\mathcal R_m,\ q\le X}o_q^\theta}
                   {\#\{q\in\mathcal R_m:q\le X\}}<\infty .
 $$
-证明中的平方因子与 $\lambda-1$ 整数公因子均有真实尾界。**只要证明某个上述小矩无界，就能推出无穷研究素数上完整通常主部为零。** 单个余数的阶大、阶无界、未给密度的特殊辅助子列，或另一旧射线上的固定乘法因子，都不能自动推出这个小矩下界。[R1509完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)
+新的指数范围取代 R1509 的 $\theta<1/2$；证明用完整正乘性展开、Brun–Titchmarsh 和一致尾界。**只要证明某个 $\theta<1$ 的原阶矩无界，就得到无穷研究素数上整个通常主部为零。** 单个余数阶很大、阶无界或一条无密度下界的辅助子列仍不够；固定 $89$ 的成功也只提供一个研究素数。[R1519完整证明](results/R1519-both-auxiliary-euler-factors-and-uniform-native-order-moments-below-one.md)
 
 ## R1508：全部首层非中心检验只剩两个原值
 
