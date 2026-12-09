@@ -15,3 +15,15 @@
 逐个单双步组合证明完整GH坐标在x=u^(p+1)/p上整，约化精确为L0=1−x、L1=1。原全角投影的正式反演给每个m≥1的p^(m−2)h_(m(p+1))整性及完整闭式，保留m+pm的全部Lucas/Kummer进位。m<p时归一系数为同一A、B的仿射列，B正是原Robert单位判据；因此固定特征零K_n=3h_(2n)²−4h_nh_(3n)在n=p+1处为单位恰当原二次首导为单位，更一般有精确3m⁴a_p^(8m)B²剩余。原全scaled函数的三阶极与B非零相同，尚未证明这些研究素数无穷。[完整证明](results/R1506-the-complete-horizontal-reduction-and-its-original-quadratic-residue.md)。
 
 实际同步：2026-12-09 08:41:00 UTC，Actions run 48263130801 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **069dd761a051abdc3936de3917908edd5400b872**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根会话全文核验与当前继续（2026-12-09 08:45 UTC）
+
+R1505与R1506均经根、作者及两位其他协作分别全读并独立核算。根对不可变源反读，并将正式证明正文与源逐字比较，除相对链接搬移完全一致。R1505源56b35599660238a34089139a1d22c4964f02f85d / ccec765774262870d9139f397022abc8e5288854（14314B，SHA256 74b4006519e417966c4fee14aba88cf2c77b404ae898f366b58b5fa06d988827）；R1506源02e11c7718d46bc5962d0ba6de9e4c103bb54f48 / 60b22aa500dcfc9fe198e19171be07bff1d81636（8000B，SHA256 64cbcddce3562659f4c34a71e221838950218a47b8cc2dc3023de0d102fb0cb5）。
+
+两项共用Actions run 48263130801 / job 148161738486；根已完整读日志。部分克隆后08:40:57 UTC实际pull到f1a190cacb1cd32ccab965f19c16b53216fe84c7，两README差异空；R1505于08:40:59正常push，正式提交069dd761a051abdc3936de3917908edd5400b872，blob948cfca42c58bc84a605386fb602cc160dfcead2。08:41:00再次实际pull到069dd761a051abdc3936de3917908edd5400b872，两README差异仍空；R1506于08:41:02正常push，正式提交17ca3e092064cedfe94e971ee3120f5fb9755d05，blob2e2e4eae568f655a2fd0981f9a33c41ed28a0fda。注册已自动逐字归档此前HANDOFF，链首见上。
+
+根另全读原absolute-central与all-six两篇，不另换canonical quadratic的范围；实读Yang原文(2.12)–(2.19)、Cor2.14及Th2.15，确认真正原旧型平方输入的适用范围，并读BDP2012 Th3.1、Lemma3.29原证明。后者可用于固定辅助普通支上的非零，不能直接当作研究惯素位的单位。
+
+当前继续：原全权平方与R1506的仿射系数强制比例正在核定固定实系数域与精确原标；一般的更深平方约束仍容许真实同源四阶消失，故必须用原导子90及primitive旧型。另在计算高层二次Robert迹的首个不被幂坐标抵消的位，并核读新发表的tame theta文章是否给出真正额外输入。未读完的外文与未冻结推导均未登记为已证。
+
+08:25原生工作树恢复尝试在命令开始前environment unavailable，仍不计实际同步。08:25的GitHub单文件写入403已恢复，未提交源冻结后成功写回。open与GAPS已更新到R1504，分别为24379B与59628B。QUEUE最近核验仍为本会话进行中；下一次核验与原生恢复按既有节奏继续。
