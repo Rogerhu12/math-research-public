@@ -1,0 +1,22 @@
+# A physical update in the new material coordinates reduces the worst two-phase mismatch
+
+The starting family is the [two physical updates composed with the marked shear](R940-the-two-genuine-affine-world-successors-and-the-exact-marked-shear-have-one-composed-world-field-and-a-cross-time-metric-floor.md). A new 13-knot field acts on it by $X\mapsto XA_t+C_t(z)$, where $z$ is the material coordinate after re-registration. Its two nonlinear, globally monotone periodic shears are inverted at each of the 123 directed middle materials. Scalar interval-Newton residuals divided by the certified longitudinal slope enclose both inverses. Two material differentiations of their equations give the full physical two-jet at those same material points.
+
+The old local coefficients act at $\phi_t(z)$ and the new ones at $z$. Their diameter contributions are bounded by two separate control hulls. Both arguments agree at the two marked materials by their exact interpolation equations. The shared comparison has 162 additional real coefficients. The physical update has 5,382. Its objective includes a fixed, exposed two-time Rayleigh load at each of 1,612 materials. The centered derivative of the resulting distributed load agreed to $2.60\times10^{-12}$. The shape constraints included all 246 sign-specific focal pencils and 2,558 active rolling rows.
+
+The accepted candidate used $1/8$ of the fourth proposed direction. On 121 times the maximum absolute log spectrum decreased from $0.141752941$ to **0.1398063331**, with distributed RMS **0.04549234081**. The largest sampled working-radius focal and rolling ratios were $0.999634754$ and $0.999813646$ at $r=191/200$. The nonlinear directed physical test proves
+$$D_0\le9.5480930935,\qquad \delta_{\rm mat}\ge2.9004506189,\qquad \delta_E\ge1.1529649404.$$
+The two motion bounds use the same terminal time. In the continuous material jet enclosures for 123 middle points, the worst focal ratio is at most $4984885803/5000000000$. Of the 15,006 ordered rolling tests between these real points, 13,464 pass. The other 1,542 are undecided.
+
+At saved material 23, the initial and terminal fields and the explicit direction $(-24886984,-67108864)/2^{26}$ imply the lower bound
+$$\epsilon\ \ge\ \frac{6818495625450369589181807743500564099428721605}{52580021611543892547570080986338126108215547437}\ >0.1296784485$$
+for **every** common SPD comparison on that saved finite tangent table. This improves the previous table's 0.1313769844 lower bound, with a new pair and direction selected over all material/time pairs. The rational calculation certifies the saved tangent values; full interval enclosures at this witness would be needed to transfer the lower bound to the underlying formula.
+
+The defining field, all six material jets, its comparison, active rows and directed checks are in run 48234142864, job 148064948529, artifact 16251958474 (28,464,530 bytes, SHA-256 `f8a33997f1af38a0baaadd061725cbfd01665e0a26b4abc85386d43316eb6c39`). [Source](../scripts/r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load.py).
+
+An independent calculation on the **earlier composed image** evaluated its normal after all its original affine layers in a single cofactor formula. This covers 14,760 of its 15,006 middle chords; 246 remain unresolved. For endpoints $Y_i,Y_j$ on the same true signed-distance level, set $e=Y_j-Y_i$, $w=D\Phi(Y_i)A n_i$, $c=w\cdot\nabla d(Y_i)$. Twice integrating on the straight spatial segment gives
+$$ n_i\cdot(X_j-X_i)=(w-c\nabla d(Y_i))\cdot e+n_i\cdot(C_j-C_i)
+ +\int_0^1(1-s)\left[n_i\cdot(D^2\Phi(Y_i+se)[e,e]A)-c\,D^2d(Y_i+se)[e,e]\right]ds. $$
+Of the 32 selected unresolved short chords, eight subdivisions enclosed the full integrand on 20; the resulting bounds resolved zero further tests. Two subdivisions had covered none. This segment representation is retired at that resolution. The 14,760 earlier tests do not certify the new candidate. Run 48234454187, job 148065982640, artifact 16251930950 (1,467 bytes, SHA-256 `f8fc5caf69798bf8422d6bca9abaf4d7e106ea3d37b4ee685e6ad2cc77e202fb`). [Source](../scripts/r940_integrate_the_true_signed_distance_hessian_and_ambient_second_derivative_on_short_chords_of_the_joined_world.py).
+
+Neither computation certifies all-time reach or the requested common-metric accuracy. The next independent check reconstructs the new candidate from its defining fields at all 120 intervening time midpoints and a separate 27 by 19 material grid.
