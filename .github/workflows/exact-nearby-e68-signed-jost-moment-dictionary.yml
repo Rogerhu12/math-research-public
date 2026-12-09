@@ -1,0 +1,130 @@
+name: Compile the equal-foot Jost form on the original finite optical mask
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-signed-jost-moment-dictionary.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '2'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 39
+    steps:
+      - &checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_dictionary.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
+      - &rules
+        name: Pull the actual branch and compare both rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_dictionary.py)" = 96dc359241f823579fa5721c2a2837ad918134f3
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py)" = ee872df51359c68375a46287cbf4ed4f50a70d10
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py)" = 322b0ca4b4756f047186e44ed46eb88c2927bbdc
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py)" = 8f880eba0da33e125f861e80bce17a86f991cde1
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_dictionary.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
+      - name: Measure the complete current topic
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const {execFileSync}=require('node:child_process');
+            const tree=execFileSync('git',['rev-parse','HEAD:topics/visible-flex-exact-nearby'],{encoding:'utf8'}).trim();
+            const r=await github.rest.git.getTree({...context.repo,tree_sha:tree,recursive:'1'});
+            if(r.data.truncated)throw Error('incomplete topic tree');
+            const blobs=r.data.tree.filter(x=>x.type==='blob');
+            const bytes=blobs.reduce((s,x)=>s+x.size,0);
+            core.info(JSON.stringify({utc:new Date().toISOString(),tree,files:blobs.length,bytes}));
+            if(bytes>200000000)throw Error('topic capacity');
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          artifact-ids: '16237058238,16237576204,16237556121,16237526151,16237446000,16237436726,16237376120,16237167017,16237152865,16237061725,16236487582,16236402591,16236173726,16236167626,16236152605,16235419217,16235298998'
+          path: data
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48212975793
+          artifact-ids: '16241741828'
+          path: aligned
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48192736273
+          artifact-ids: '16231924979'
+          path: basis
+      - name: Enclose actual physical moments and compute the beta-law tables
+        run: |
+          python -m pip install -q numpy numba
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py data aligned basis result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equal-foot-dictionary-${{ github.run_id }}
+          path: result
+          retention-days: 7
+          if-no-files-found: error
+  diagonals:
+    needs: measure
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    steps:
+      - *checkout
+      - *rules
+      - uses: actions/download-artifact@v4
+        with:
+          name: equal-foot-dictionary-${{ github.run_id }}
+          path: dictionary
+      - name: Form the signed finite segments and both standard-port images
+        run: |
+          python -m pip install -q numpy
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py build dictionary result --part ${{ matrix.part }} --parts 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equal-foot-segments-${{ matrix.part }}-${{ github.run_id }}
+          path: result
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: diagonals
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - *checkout
+      - *rules
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: equal-foot-segments-*-${{ github.run_id }}
+          path: segments
+      - name: Join every finite difference and both directed images
+        run: |
+          python -m pip install -q numpy
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py join segments result --parts 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-equal-foot-action-${{ github.run_id }}
+          path: result
+          retention-days: 7
+          if-no-files-found: error
