@@ -25,7 +25,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [固定材料六喷桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)、[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)、[显式梯度续延](results/R940-a-common-gradient-weight-gives-explicit-classical-continuation-of-the-true-radial-Gauss-Codazzi-shoulder.md)已证；实际Γ整腰κ界使正则真肩可续至.45、.95≤r,s<303，非近似距离证。
 
-原末环48222822688/art16246636000有524288胞Gram<2.931e−8；已付DFT缓存**aa709942**。其[共同变量实际返回](notes/2026-12-09-the-actual-common-variable-terminal-ring-bounds-identify-the-depth-moment-loss.md)**48225016827/J148034466019/art16247976821**：65536整胞未决0、Gram≤4.70835e−11、r/s≤300.07872，但加权源≤.833152仍宽。真腰Taylor缓存**25862aa6**已付。实际深度余量先取绝对矩再差分损失大；后继先对精确Fourier控差分再取矩，复用原DFT。入口**48227441124/J148042580045**已success，z³精确因子化、复用真腰缓存，实际结果正登记。1–78胞、整芯真误差、闭管、全时固定g1ppm和冻结机器/真mesh仍欠。
+原末环48222822688/art16246636000有524288胞Gram<2.931e−8；已付DFT缓存**aa709942**。其[共同变量实际返回](notes/2026-12-09-the-actual-common-variable-terminal-ring-bounds-identify-the-depth-moment-loss.md)**48225016827/J148034466019/art16247976821**：65536整胞未决0、Gram≤4.70835e−11、r/s≤300.07872，但加权源≤.833152仍宽。真腰Taylor缓存**25862aa6**已付。实际深度余量先取绝对矩再差分损失大；后继先对精确Fourier控差分再取矩，复用原DFT。[入口实际](notes/2026-12-09-the-actual-first-core-cell-has-a-complete-desingularized-continuous-certificate.md)**48227441124/J148042580045/art16247489745**：z³精确因子化，32768整胞未决0、加权源≤8.44539e−7、Gram≤1.22414e−18；第0胞FFT缓存b6be0ea5已付，真腰缓存直接复用。1–78胞、整芯真误差、闭管、全时固定g1ppm和冻结机器/真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 
