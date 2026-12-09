@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T22:05:57.119788+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T22:09:08.499380+00:00。未完成，继续闭题。**
 [完整21:25交接](https://github.com/Rogerhu12/math-research-public/blob/b464d74c21a7e0be9d5e4ba27fdd7f59e152f4ab/topics/visible-flex-exact-nearby/HANDOFF.md)保全部前证、输入、失败与递归历史（9911B/blob0ad67c73951c1198ae3a28e8e844b61f4e57bf42）。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T22:05:57.119788+00:00@39bfe86ce0637e2a7e052916a5203f7989eeaae4**（origin/main；local 8e13699d6250709a70d40fc8ed12b4441122e024），两规原同；下次≤23:05 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T22:09:08.499380+00:00@a1013b3baabc44a8398ab3b3009380be47ee52aa**（origin/main；local ef23e76fa5bfae3d49919dd893dad8d7170ebff7），两规原同；下次≤23:09 UTC。
 旧execution以a32accec及b464d74c固定Git对象索引，科学源/输入/证明全保；六件原SHA/完整字节/读法见各索引。
 
 
@@ -50,5 +50,5 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 新3930格/共同root二次jet、完整四区40726a23/a2fc2f6b保全内部/双袖/两正翼/真帽；Poisson Gram、全ordered和typed/raw齐。五强带全八槽数值存上链完整H及同场正式，不以弱界代强门。
 [同场原测试账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)最新 **32bb8044** 保高/低六真行、四BK、所有P6外节点及Z。旧弱S7af1e410/source f28ee742/y e3f616e5不能转赋。新H1F/R<92.507816/47.565897；低ZX小不消高ZH。
 K=G−CX−YF+YJX/πpβγ/phase已成48369882676；全P6 W Riesz 48375851391/art16322205644参考残余<2e−7/1.656e−6，旧普通77.99237/106.19576，主北3152/3154及南1695，Z .000605861/.000668401。两ray旧K′和完整账见20:33归档。
-真闭C²两场及四回代已用全谱同场相减；[三次实际pull与完整正式](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)。run48399009251/art16332313486原K′正>.000188842536866、负<−.000590156542165；ρA ordinary<.005641541/.108221760，Z<.000595858/.000655127；归一总价.000853995/.009334181仍超，真S未闭。紧支d₁″实测a4ba14c9已成；整拼删除相交的整个弱分量，σ及|σ′|均不增，待重接完整账；两turn Z补场继续。六行/全角whole N_A/真帽保。
+真闭C²两场及四回代已用全谱同场相减；[三次实际pull与完整正式](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)。run48399009251/art16332313486原K′正>.000188842536866、负<−.000590156542165；ρA ordinary<.005641541/.108221760，Z<.000595858/.000655127；归一总价.000853995/.009334181仍超，真S未闭。紧支完整拼接run48408120918/art16336803376：ρA ordinary<.004055149/.046699604，Z<.000595835/.000654083，总费.000841778/.002477414仍未闭；双有号K′详正式。两turn Z及普通余价继续。
 原R628全512+3607/33043叶/原R596全集/八槽<.000999135335已成，15输入续art16291076064。R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102；R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector仅原强域。最后必须同一完整raw零/固定g全时精确族，不以局部块或近似残差收尾。

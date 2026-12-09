@@ -240,3 +240,19 @@ Root完整读18元正式与原18 JSON（e67293f1），并独立Fraction复核κ<
 原生actualpull 2026-12-09T22:05:18.981943+00:00，origin/main 23915928034c7680caa902942738f0d87e5ba78b；local rebased HEAD 23915928034c7680caa902942738f0d87e5ba78b。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:05:57.119788+00:00，origin/main 39bfe86ce0637e2a7e052916a5203f7989eeaae4；local rebased HEAD 8e13699d6250709a70d40fc8ed12b4441122e024。两README逐blob核原同，无新差异。
+
+终端22:01恢复，实际partial clone/pull 22:01:27.275448@2e9d334d84881562e62db7e64f81aaece3bec9fd两规原同；纯读run48415417412/j148702050279实际22:00:27.239049@796b3df1692844618d07370731c1bdcc947484b6 filter blob:none两规原同，root亲读日志。紧支完整JSON db7f0b35302f4c0bb8f62d26136e220825b55fd27c7f6138f7950475e6168edd，正式新2680B已root审；两turn提取SN/NS实际22片24片和SHA均已成。ζ两个源经root及matching全文审，原共同zref向量的分量扣除非独立上界相减，四P6源全4120节点/六极化/7shape绝对算术与6真物理行全付。wf增加固定science副本，35min实际pull不改变正在运行源，尚无全S通过声明。
+
+原生actualpull 2026-12-09T22:06:18.371322+00:00，origin/main 5a604c8af84219400928a672184ad84c49922ecf；local rebased HEAD 5a604c8af84219400928a672184ad84c49922ecf。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:06:51.930987+00:00，origin/main d30c11972d424cf07c5e599dce36a9136589dc9f；local rebased HEAD 1d1b085e136ac9eb707a3dbf7bc35f712d5ac0ac。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:07:19.614988+00:00，origin/main fa7c53c21b047c4ecc22a5041ff7e312409e1dc7；local rebased HEAD 789210c4a5d6204e8a68e36071b984e4b310a617。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:07:44.058295+00:00，origin/main e6f7e0b061f1438c69ca5aafe427e0bf86f5d0e6；local rebased HEAD 417667eb0b72b14d261c9d8c92e4c37c3e5b2a33。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:08:09.492726+00:00，origin/main 96325e543928ebca992705ebf4931406fce28218；local rebased HEAD d840e1480e67502ee0b3d38084002e0516c1237b。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:08:43.294727+00:00，origin/main 20bfbeba0cf8808d0b8d1c3e28c0b1bc3f5f5baf；local rebased HEAD 6c82495c7da3bb20dbf9ff56ab30bfafbeb8b930。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:09:08.499380+00:00，origin/main a1013b3baabc44a8398ab3b3009380be47ee52aa；local rebased HEAD ef23e76fa5bfae3d49919dd893dad8d7170ebff7。两README逐blob核原同，无新差异。
