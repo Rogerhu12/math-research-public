@@ -1,0 +1,8 @@
+{
+  "frozen_net_run": 48215384430,
+  "layers_run": 48222779415,
+  "station_radius_artifact": 16242013850,
+  "direction_tolerance_integer": 250,
+  "absolute_unit": "1/100000000",
+  "maximum_dyadic_level": 16
+}
