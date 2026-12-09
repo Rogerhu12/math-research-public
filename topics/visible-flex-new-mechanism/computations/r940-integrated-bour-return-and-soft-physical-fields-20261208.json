@@ -1,5 +1,5 @@
 {
- "entry": "initial_diameter_conformal_release.py",
+ "entry": "terminal_scale_from_true_curvature.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -697,20 +697,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_return_the_two_marked_harmonic_periods_of_the_actual_five_step_torus_before_spending_independent_world_conformal_freedom_on_its_exact_area_and_tube.py",
    "71b9ca195a5457980681344c32c6951b3323e5ec"
   ],
-  "period_focal_repair.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_repair_the_independent_focal_violation_of_the_period_corrected_area_normalized_torus_with_real_both_signs_and_new_time_space_contacts.py",
-   "acb54f36ba453f9cf81e8aed09853e846b1e6804"
-  ],
-  "initial_diameter_conformal_release.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_conformal_world_parameter_of_the_two_period_torus_and_measure_its_diameter_per_square_root_of_area_together_with_all_contacts.py",
-   "b9edd0eb64457bf498d03445f6ba436737aca293"
+  "terminal_scale_from_true_curvature.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_use_a_true_terminal_normal_curvature_to_force_the_same_torus_scale_in_both_certified_motion_windows_at_the_required_reach.py",
+   "c214bf40f4701b38f3f9624ea74914254db00585"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Release the true initial area and diameter together under changing ambient conformal maps, and reprice all tube and metric tests",
+ "subject": "Force the terminal marked-motion scale from a true material normal curvature at the exact required reach",
  "additional_previous": [
   [
    16179384245,
@@ -875,14 +871,6 @@
   [
    16247543327,
    "348e9403383fc1a389f5111ea92086d119650a6b86a3d487e42d08235e7a6028"
-  ],
-  [
-   16246759944,
-   "2ebf4090add734acca76180188e37ca3066a0d8706f88219bca9232a651a92d5"
-  ],
-  [
-   16249444087,
-   "e6514d90fe04c6605ca029b8ba6c23c0fa624d17259e7d8c5ccf7068b104e3cf"
   ]
  ],
  "restore_members": [
@@ -993,8 +981,6 @@
   "two-new-initial-diameter-bounds-from-true-physical-anchor-matching-and-real-world-chords.json",
   "coupled-nonuniform-world-strains-on-both-registered-torus-endpoints.npz",
   "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz",
-  "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz",
-  "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz",
-  "initial_diameter_preserving_period_return_with_focal_recovery_and_new_feet.npz"
+  "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz"
  ]
 }
