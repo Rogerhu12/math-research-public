@@ -132,3 +132,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 — Root: new regular polar double shooting
 
 48312120665/J148331736869 actually completed 13 starts, two panel refinements and two full-ODE updates. The independent residuals are 7.85e-13/-9.55e-12 on the new h2.50899045 profile; the 2×9 Jacobian singular values are 32.79796/.08771397. Artifact16291675659/SHA c296b2c948d1d9e3c92a5041b6305698776c59e4f4f9d2dc994a75babfdbe15c. [Full result](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md). The outer p/f=4/9 target is at w1e-6 and is not a claimed true flat-tail line. First run48311528666 failed only at NumPy bool serialization and remains recorded. Continue same-input continuous geometry and full-field amplitude, then actual outer tail.
+
+## 2026-12-09 13:39 UTC　77双镜帽同相双宏的整域证明
+
+[完整证明及三次原生回执](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)。全部连续相位闭嵌入；最终两钟 $\pi,\pi+1/64$ 同时有 $\delta_{\rm mat}>.3167D_0,\delta_E>0$。证明重用首轮已经核对的参数对，仅续其余地址。全管与共同g待付。

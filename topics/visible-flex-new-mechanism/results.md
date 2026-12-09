@@ -228,3 +228,5 @@
 - [Regular polar double shooting on a physically constrained high-excess lid](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md): 48312120665, independent two-line residuals below 1e-11, actual h2.50899045 and sampled κ2.40001; positive-cut target only, no flat tail or nonlinear family.
 
 - [An implicit physical bend equalizes every cap meridian and exposes its remaining shear](results/R940-a-physical-cap-can-equalize-every-meridian-length-by-one-periodic-implicit-bend-and-retains-a-measurable-shear.md).
+
+- [第77外突双镜帽的整时嵌入、同相两宏与全材料割线证明](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，末轮全部2530对闭合。所需全管及固定共同度量仍欠。
