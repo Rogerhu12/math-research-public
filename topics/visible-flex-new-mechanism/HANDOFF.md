@@ -15,13 +15,17 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：自由柱腰的整帽非线性续接
+## A root：自由柱腰的固定度量有限解
 
-此前长平台、完整有限/无穷Morse尾、二阶实际强迫及失败输入的全部登记见[切换前H全文](notes/2026-12-09-handoff-before-the-compact-free-waist-second-response.md)，沿链保留，不重做。真实长帽48387238230/J148600935462/art16326934134的二阶完整场2.47543e9，q1e−6 Gram约.00322，已退出固定旧坡线模宏观路线。新Φ(ν)宽度账和B完整逆坡二喷证也均留档；常薄坡f=ar+b的第四荷∝b²/w。
+此前全部母面、长Morse尾、完整二阶、低分辨失败及回执见[本节切换前全文](notes/2026-12-09-handoff-before-the-frozen-compact-darboux-refinement.md)，沿链保留，不重做。
 
-**当前实际输入**为B的四正弦G、μ=5/2、半柱宽1/40自由腰母面，源f18d0d005e375490bf1d16809b191d80a9dacf5e，48394197638全16384胞已证D<2.156281/|κ|<2.829408/N·F>.80239284，整球reach≥.35。极二次高度f=s y⁷e^P与完整水平场A=5r³e^(P+J)/(3a⁷)真接柱腰，s=r²=1−y⁴、a=1+3s/4。旧R938整帽Green/二阶/五阶结论已读，不重做旧输入。
+B四sin母f18d0d00的初整球48394197638已证D<2.156281、|κ|<2.829408、reach≥.35。根完整0/4二阶48398233568的前两极截给Vmax .342232/Wmax .904094，第三严格行mesh上限失败亦保。纯二次大幅不合。
 
-本批实际r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py在这张新母面解完整mean/第四谐波强迫BVP，保留真实极截r0=.004/.002/.001精化及全水平场，审查q=.001至1的真实多项式Gram/曲率；这些浮点结果不等同有限精确闭族。[新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。本批r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py已提交实际全保留角模有限Darboux：以复Cartesian Hessian的精确有符号卷积消除极点大项相消，K=3/5/7与N=24/36/48逐次构造，独立原始PDE/JVP/遗漏模态审计；随后固定选中β，以q=1直接空间高度未知量在K=9/12精化。β仅是最终物的构造参数，不能作为等距时间。首run48400140651/J148647274481原始PDE恒等相对2.59e−15通过，但全JVP差分不一致，未入科学求解；C独立定位腰端Zss²大项先相消导致y^-5舍入污染；已改y<.6用原五项有序极化、y≥.6用极点Wirtinger，真PDE/JVP所有门保持。分纯系数/β/complex-step/不同差分步诊断回执保留。[有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。 后继真核N32–192独验、N96/128/160配K4/6/8，全物理Gauss误约束新seed，尚未返回。允更多模态、极点正则和柱腰全部喷；单图坐标失效即换多图/完整框架。B发现指定大幅两镜轴单图长度/曲率门，不能只改高度绕开。纯整球相位恒像，δE仍须真实刚性弧座或另一非恒像机制。全有限非线性、同物宏观及冻结精化仍欠。
+有限原Darboux以极点/柱腰双稳定图及全角乘积解，首Jac失配已修（C定位腰y^-5相消）；48400844026独验Jac3.63e−16/原PDE1.72e−15，但N24/36/48欠分辨，其冻结失败已登记。新真核N128独网1.31e−11。[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
+
+当前源r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py；已保存实际K12N224全场23753B/SHA bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490。下一只恢复该真工件、保持β与全部g参数，继续K16/20并重建真实XYZ/三Gram/两种回返；原生未提交此后继前不能称已执行。批量Jac改为逐角64列，避免不必要全维张量内存，方程不变，先独验。
+
+q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构造，不能算等距时间。当前q≈.06远欠宏，整像相移δE=0；真座、全闭嵌入/法管、宏观与冻结全精化仍欠。B正核正K出腰与真圆座Cauchy兼容，并实做破镜/负领；不把换投影图当全幅门已解。
 
 ## B global：完整变弯曲腰与全闭指标
 

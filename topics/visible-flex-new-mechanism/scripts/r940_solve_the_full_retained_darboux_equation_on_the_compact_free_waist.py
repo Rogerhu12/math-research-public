@@ -38,6 +38,10 @@ def nonlinear_bilinear_polar(y,m,Ms,left,right):
     """
     Z,Zs,Zss=left; W,Ws,Wss=right
     K=len(Z)-1
+    activeA=np.flatnonzero(np.any(Z!=0,axis=(1,2))|np.any(Zs!=0,axis=(1,2))|np.any(Zss!=0,axis=(1,2)))
+    activeB=np.flatnonzero(np.any(W!=0,axis=(1,2))|np.any(Ws!=0,axis=(1,2))|np.any(Wss!=0,axis=(1,2)))
+    signedA=[int(v) for a in activeA for v in ([0] if a==0 else [-a,a])]
+    signedB=[int(v) for b in activeB for v in ([0] if b==0 else [-b,b])]
     s=((1-y)*(1+y)*(1+y*y))[:,None]
     yy=y[:,None]; mm=m[:,None]; ms=Ms[:,None]
     batches=max(Z.shape[-1],W.shape[-1])
@@ -60,12 +64,12 @@ def nonlinear_bilinear_polar(y,m,Ms,left,right):
         if k<=-1:
             return a-1,n*(n-1)*A+2*n*s*As+s*s*Ass
         return a+1,Ass
-    for i in range(-K,K+1):
+    for i in signedA:
         a=abs(i); wi=1. if i==0 else .5
         Zi,Zsi,Zssi=Z[a],Zs[a],Zss[a]
         expi,zzi=zz(i,Zi,Zsi,Zssi)
         zi_bar=(2*a+1)*Zsi+s*Zssi
-        for j in range(-K,K+1):
+        for j in signedB:
             k=i+j
             if k<0:
                 continue
@@ -79,10 +83,10 @@ def nonlinear_bilinear_polar(y,m,Ms,left,right):
     Hm=mm*mm/(yy**6+mm*mm*s)
     Hd=2*Hm*(ms+.75/yy**4)
     Ccurv=Hm+s*Hd
-    for a in range(K+1):
+    for a in activeA:
         Za,Zsa=Z[a],Zs[a]
         Ba=a*Za+s*Zsa
-        for b in range(K+1):
+        for b in activeB:
             Wb,Wsb,Wssb=W[b],Ws[b],Wss[b]
             high=(Hm*(2*b*Zsa*Wb-2*(4*b+1)*Ba*Wsb-4*s*Ba*Wssb)
                   +Hd*(4*b*b*Ba*Wb-2*a*b*Za*Wb))
@@ -102,6 +106,10 @@ def nonlinear_bilinear_waist(y,m,Ms,left,right):
     """
     Z,Zs,Zss=left;W,Ws,Wss=right
     K=len(Z)-1
+    activeA=np.flatnonzero(np.any(Z!=0,axis=(1,2))|np.any(Zs!=0,axis=(1,2))|np.any(Zss!=0,axis=(1,2)))
+    activeB=np.flatnonzero(np.any(W!=0,axis=(1,2))|np.any(Ws!=0,axis=(1,2))|np.any(Wss!=0,axis=(1,2)))
+    signedA=[int(v) for a in activeA for v in ([0] if a==0 else [-a,a])]
+    signedB=[int(v) for b in activeB for v in ([0] if b==0 else [-b,b])]
     s=((1-y)*(1+y)*(1+y*y))[:,None]
     yy=y[:,None];mm=m[:,None];ms=Ms[:,None]
     batches=max(Z.shape[-1],W.shape[-1])
@@ -110,12 +118,12 @@ def nonlinear_bilinear_waist(y,m,Ms,left,right):
     inverse_E=yy**6/den
     Hm=mm*mm/den
     cr=s*Hm*(1+2*s*(ms+.75/yy**4))
-    for a in range(K+1):
+    for a in activeA:
         Za,Zsa,Zssa=Z[a],Zs[a],Zss[a]
         Ba=a*Za+s*Zsa
         Ta=a*(2*a-1)*Za+(4*a+1)*s*Zsa+2*s*s*Zssa
         Ca=(2*a-1)*Za+2*s*Zsa
-        for b in range(K+1):
+        for b in activeB:
             Wb,Wsb,Wssb=W[b],Ws[b],Wss[b]
             Bb=b*Wb+s*Wsb
             Tb=b*(2*b-1)*Wb+(4*b+1)*s*Wsb+2*s*s*Wssb
@@ -153,11 +161,6 @@ class FiniteProblem:
         base=profile.at(self.y)
         self.base_m=base["m"]; self.base_Ms=base["Ms"]
         self.nunknown=(K+1)*N
-        self.eye=np.eye(self.nunknown).reshape(K+1,N,self.nunknown)
-        self.basisV=np.einsum("pn,knb->kpb",self.B,self.eye)
-        self.basisVy=np.einsum("pn,knb->kpb",self.D,self.eye)
-        self.basisVyy=np.einsum("pn,knb->kpb",self.D2,self.eye)
-        self.basis_fields=coefficient_fields(self.y,self.basisV,self.basisVy,self.basisVyy)
         self.calls=0
 
     def material(self,beta):
@@ -192,11 +195,29 @@ class FiniteProblem:
         V,Vy,Vyy=self.values(state); m,Ms=self.material(state[-1])
         L0,L1,L2=self.linear_coefficients(Ms)
         fields=coefficient_fields(self.y,V[:,:,None],Vy[:,:,None],Vyy[:,:,None])
-        Jnon=nonlinear_bilinear(self.y,m,Ms,fields,self.basis_fields)
-        Jnon+=nonlinear_bilinear(self.y,m,Ms,self.basis_fields,fields)
-        JL=(L0[:,:,None]*self.basisV+L1[:,:,None]*self.basisVy+
-            L2[:,:,None]*self.basisVyy)
-        Jcoeff=(JL-q*Jnon[:self.K+1]).reshape(self.nunknown,self.nunknown)
+        if len(self.y)!=self.N:
+            raise ValueError("Jacobian requested outside the square collocation grid")
+        Jcoeff=np.zeros((self.nunknown,self.nunknown))
+        for mode in range(self.K+1):
+            for begin in range(0,self.N,64):
+                end=min(begin+64,self.N); width=end-begin
+                basisV=np.zeros((self.K+1,self.N,width))
+                basisVy=np.zeros_like(basisV);basisVyy=np.zeros_like(basisV)
+                basisV[mode]=self.B[:,begin:end]
+                basisVy[mode]=self.D[:,begin:end]
+                basisVyy[mode]=self.D2[:,begin:end]
+                if q:
+                    bf=coefficient_fields(self.y,basisV,basisVy,basisVyy)
+                    jn=nonlinear_bilinear(self.y,m,Ms,fields,bf)
+                    jn+=nonlinear_bilinear(self.y,m,Ms,bf,fields)
+                    block=(-q*jn[:self.K+1]).reshape(self.nunknown,width)
+                else:
+                    block=np.zeros((self.nunknown,width))
+                block[mode*self.N:(mode+1)*self.N]+=(
+                     L0[mode,:,None]*self.B[:,begin:end]
+                    +L1[mode,:,None]*self.D[:,begin:end]
+                    +L2[mode,:,None]*self.D2[:,begin:end])
+                Jcoeff[:,mode*self.N+begin:mode*self.N+end]=block
         # beta enters only smooth explicit material coefficients.
         shifted=np.asarray(state,dtype=complex); shifted[-1]+=1e-25j
         Jbeta=np.imag(self.residual(shifted,q))/1e-25

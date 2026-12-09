@@ -412,3 +412,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 20:49 UTC　[各向异性半步的全时管](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48401233809三余段焦265524/7228/7705次，双足和焦均零待付。物理后继48400944131在算。
 
 - 2026-12-09 20:50 UTC：[有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。 后继从真e^P N32–192独验起，N96/128/160配K4/6/8，全Gauss误作seed门，最终固定β再精化；不重前两真二阶。
+
+- 2026-12-09 20:56 UTC：[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。 后继只恢复末件，不重已算前续；块Jac先独验。

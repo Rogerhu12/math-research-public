@@ -451,3 +451,5 @@
 - [各向异性半步的全时管及同物严格H/双宏](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，最后三段全封。
 
 - [有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。
+
+- [真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。

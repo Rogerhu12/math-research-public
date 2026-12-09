@@ -71,3 +71,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。
 
 [有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。
+
+[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
