@@ -1,0 +1,8 @@
+{
+  "source_commit": "443aa8d8439abe68743b2c11b337b9bc4a4a1fbd",
+  "retained_current_manifest": "results/runs/48306190196/extension-1-measure-H060-signed-M20-and-554-M28-rows-before-observing-F51-geometry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199647051,
+  "registry_sha256": "d6d2e8ad2756bd8fc3a01984715b2aa9ad85453a933818cce4d95487f99b2096"
+}
