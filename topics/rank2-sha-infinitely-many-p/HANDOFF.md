@@ -23,3 +23,9 @@
 证明全部原old theta标记的两个核在复割平面单值全纯；固定q(w)=w/(1+w/4)^2与准确algebraicweight给半径4新核，同时保留原[(p−2)/3]系数模p。非零子式仍可在O(r)行内选择，复上界带log4；坏专属rank估计仍待补。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 19:06:16 UTC，Actions run 48381816275 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1634bb4f21846d57705c6af896137aa9ed595269**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：Integer differences of actual unstabilized points and rational Mordell-Weil traces
+
+去除ordinary根与p-adic形式点：原Y_n在整数MW格中确有第一差分原像Q_n，真trace residue在E(Q)/p^n内且阶准确为p^{max(0,n-d_F)}；原主部无限时非零高度行还迫整二阶像。任意合格辅助域的一次有限层first-derivative witness均足以排除原Sha余秩。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:06:18 UTC，Actions run 48381816275 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b52ff7eae96927b9d8573704408849ab163c914e**；相对前次已读提交，根 README 与本课题 README diff 均为空。

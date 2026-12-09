@@ -205,3 +205,5 @@
 2026-12-09 19:02:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 19:06:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：A radius-four chart preserving the actual inert coefficient。证明全部原old theta标记的两个核在复割平面单值全纯；固定q(w)=w/(1+w/4)^2与准确algebraicweight给半径4新核，同时保留原[(p−2)/3]系数模p。非零子式仍可在O(r)行内选择，复上界带log4；坏专属rank估计仍待补。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:06:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Integer differences of actual unstabilized points and rational Mordell-Weil traces。去除ordinary根与p-adic形式点：原Y_n在整数MW格中确有第一差分原像Q_n，真trace residue在E(Q)/p^n内且阶准确为p^{max(0,n-d_F)}；原主部无限时非零高度行还迫整二阶像。任意合格辅助域的一次有限层first-derivative witness均足以排除原Sha余秩。完整源稿已逐字收录正式证明。
