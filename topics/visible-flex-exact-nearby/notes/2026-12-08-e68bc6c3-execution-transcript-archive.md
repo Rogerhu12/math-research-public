@@ -186,3 +186,44 @@ SHA256, exact referenced schema and restoration details.
 The total release is 54331 bytes. Restore the original array schema from
 the recorded ordinary commit or exact reference before running an older
 consumer. No mathematical calculation was rerun.
+
+## Five further exact receipt projections after the 00:57 and 01:12 pulls
+
+All full originals remain fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Global read the original and
+current declared manifests, checked their SHA256 values against the
+execution receipts, and verified a byte-for-byte inverse reconstruction
+of each complete execution file before its sequential push. Only the
+duplicate current_input_receipts values were replaced. Every original
+failure, observation and byte outside the replaced array is retained.
+
+| Execution path under notes | Old blob / bytes / SHA256 | New commit / blob / bytes | Net bytes released |
+|---|---|---|---:|
+| finite_trial_height_after_728_ci/run-46135898111-1/execution.json | d7646855c7ceba43f5f868683c43f1f81880a462 / 43566 / 73d78ed9c25dd9fda3ade00d2e4694c2d0e7fadd2bc149a32f0b2cd980cb8699 | f7adecd79c44a995992809d0504f3db9a123bd36 / f1a5d7e531593d6301e161c90120286c7d941660 / 9653 | 33913 |
+| complete_reference_world_height_ci/run-45942597362-1/execution.json | 8c2a812ef44e1ce30afc1fcb0931fbd1637f3d85 / 36823 / 02698f28e0ca858a1ff5fbdc993cf8109a9482f7889a18737b949036d34a2f36 | f28742046e6d412cdcb755b03b4cbc791e215874 / 81bf3603cabe7e48637d672b78101ce4db8c1f5a / 9099 | 27724 |
+| strict_nu_phase_ci/run-45913335399-1/execution.json | 394ec015adf29e42afac40276b6e7301d86a19ce / 29505 / 808570ee6c7e365894552cdf70e1053d613d68c0406fb570084092fd1c80cd7c | 10d01659be93f85414f8dbfa1b0e40e3ef8fc525 / 9a7f4640194d3206d6efd9c6607ada18a71dd8c7 / 6487 | 23018 |
+| strict_nu_phase_ci/run-45914123725-1/execution.json | 7bf3200b0f0790f8e2e40617b222ee1a402ea348 / 32942 / 5975debd2466c29236dd54a3d4eb5bd598e70d186809d7712a8de5f5318a77c4 | 4d415c0171e1384f8efa7c6edfa27d0063c84e50 / b026fcb06c1a6227f7f5ad3b7f061844933a13aa / 8849 | 24093 |
+| strict_nu_phase_ci/run-45915169627-1/execution.json | 84829a0af88c5d70cacd9826b740d34decb68f8c / 32594 / 368d0048a8d6b5b89c940b5e026f3126f9f732fb09b6b8f2be94afdcf64c1694 | dc79a9fbfe970a78c48db43bcd1fcca4108806f3 / 9828efb1ea4735173f8eade9987194087ca2364f / 6816 | 25778 |
+
+The exact source manifests, also under notes, are:
+
+| Manifest path | Unchanged blob / SHA256 | Exact referenced rows / unique literal rows |
+|---|---|---:|
+| 2026-11-28-finite-trial-height-after-728-inputs.json | 4b2ee61634a9f063122ce1634ca9177d5d219200 / e730fd1e12b72356c88aa7718f8baa4e5e5c083e66a60a6612d71028d281ef69 | 123 / 0 |
+| 2026-11-27-complete-reference-world-height-inputs.json | 15876c0d244f3104494fecdf3fe9aaf756a953ce / 3cc5872a6fca337572a41c96974d80c2875b4b475375c97376da41ea03a41290 | 102 / 7 |
+| 2026-11-27-strict-nu-phase-complete-inputs.json | c6e225bef669eb1d46f0e32dee4f54543a385de0 / bb9b080191f018f9b615d89a78bcd7e00e5e728c5df02a90c505dc7376542100 | 85 / 0 |
+| 2026-11-27-strict-nu-phase-after-45913335399-inputs.json | f74a2f09e63cac9d1f8851c004b4ecca33fa2fb0 / ba28dbb6d08e7a358e77ebf3e81ea044f0159ce08377e1db26b698371ef63ceb | 89 / 0 |
+| 2026-11-27-strict-nu-phase-after-45914123725-inputs.json | af01db9201212dcc36c5a78141a30c07b0fa34b1 / 6ca3b71339e0ece21f10f7474011b9632e47034f5848f0fbb8fc92053c3c0a5e | 95 / 0 |
+
+Each referenced value is from the unchanged manifest's files array, using
+the recorded original order and indices. In the complete-reference-world
+case, the seven distinct original rows remain literal in the replacement.
+The other four complete arrays match their own manifests exactly and
+contain no unique omitted rows. The full fixed originals and replacement
+metadata supply the exact former schema for older consumers.
+
+The first two changes release 61637 bytes; the three strict-nu changes
+release 72889 bytes, for a total of 134526 bytes. The first strict-nu
+contents CAS conflict was followed by an actual pull and independent
+rule reading, recorded in the rule ledger. No mathematical producer
+was repeated and no independent scientific value was removed.
