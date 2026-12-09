@@ -85,3 +85,23 @@ amp正翼首次4syntax失败attempt确有pull（原科学未执行），修后4+
 matching第8层run48240711618四次亦亲读双规原同：148086790191于06:03:35.195685260@0ce09e792a55ea64c4d7141571b73e391999df93；148086955029/148086955129于06:04:02.286907094/06:04:02.774528081@33bf1994d8edd89f60227ceadbb5780cdf75b6a7；148087552551于06:05:22.094618604@91a3cab40fd2d3cf227bf600288fec8d2c89a977。其完整100对图只新增94–98缺图，已成原图没有重跑。
 
 06:06:17.954781实际容量tree6925d46c567d460f067665291d3c559315fdcc9b、18372 blobs、199345926B、余654074B。根复系数证明及之后小笔另计。native05:46与amp06:04:21继续不可用；Git实际拉取在已授权runner完成。旧job返回“Only jobs from the current attempt”的403是尝试选择错误，改用最新job后成功，非共享限流；未记作新的科学失败。
+
+## 06:10以后接续
+
+下列root均亲读真实新checkout/pull后的日志，两README逐次仍为原blob；没有将旧日志回读算新pull。
+
+| UTC | 完整HEAD | Run / job | 读者 |
+|---|---|---|---|
+|06:33:39.581992|ec6a46cec55bd669e1ef061da96b3fdb56615a2b|48227060959 / 148100114922|root/matching/global，配额恢复|
+|06:38:57.207504|26a13d2039acd63e3e79025d007abb8ea5bc6650|48227060959 / 148102469128|root，CAS后|
+|06:40:48.392796|98b60c21937874021ae15bc6322c96d48f999e01|48227060959 / 148103303081|root/matching，CAS后|
+|06:49:06.466185521|a11d8216925d26807d438cd30f0cb943861cdb8b|48246742007 / 148106999486|root，新加权材料marginals|
+|06:49:28.595257576|de7900f984e8a2f6691d7df70cebcb5e72cc786f|48246788681 / 148107155205|matching，实际全Gauss方向余|
+
+完整4119域的新12次实际pull、全部HEAD/UTC/job及原两blob在[95d40b90完整收据](https://github.com/Rogerhu12/math-research-public/blob/95d40b90384aa1c0300633fda22c5313a719686c/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R628-complete-material-domain-receipt.json)，matching逐次亲读；科学证[0e5ff825](https://github.com/Rogerhu12/math-research-public/blob/0e5ff825c26cf811e2830567ce48101f0a83af83/topics/visible-flex-exact-nearby/results/R628-the-complete-material-domain-of-the-actual-phase-bordered-response.md)。12次包括零剩余图校验，未把既成材料元重算。
+
+amp亲读两翼typed run48242162332：06:14:32.027871039@5030c67b02af33288dc56a81ee636aee1d5956fe (148091621868)，06:14:38.764569434@857fdb11384dd783bcc10d481b0c85509ce58566 (148091622609)，06:15:19.232137106@16a37f1a9352de4583d43f9582ba0c90e36ed2a6 (148091925994)。三次双规同，完整二维矩阵科学见[bf421f1d](https://github.com/Rogerhu12/math-research-public/blob/bf421f1d20e17e655b5f21c3b6a21d2c6d80dece/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R623-the-signed-two-dimensional-material-trial-matrix.md)。
+
+新负带真源权run48246180102：S06:44:54.683092160/N06:44:55.538840641均@7be50764a176e84891c945f13a0327ca6e2a78b3；join148105499900于06:45:48.991926848@dd0b85d936433c5c464fa677e6baee756b734135。amp逐次亲读双规同，原weighted 709阶负残差与全部4119单元未重解旧PDE；详细数值保该run/art16257031706。
+
+06:19:15–06:33:21共享API core403：全部写/大读暂停，root 06:28单探针仍拒，06:33恢复，期间继续解析推导；native06:28仍unavailable，不计pull。实际容量06:33 treec770cfcf实199376306B、06:38 treec0c0b831实199416236B；06:40:50完整tree224ab5f3a08dd25487d4aea325d4ba9dd432d111、18381blobs、199432274B、余567726B，后笔按净UTF-8字节另计。
