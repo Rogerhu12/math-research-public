@@ -5,6 +5,7 @@ import json
 import numpy as np
 from flint import arb,ctx
 import r940_certify_the_remaining_middle_material_two_jets_of_the_affine_torus_and_test_all_ordered_normal_chords as bank
+import r940_bound_the_two_endpoint_supports_of_every_long_torus_chord_by_an_exact_incompatibility_graph as packing
 import r940_relabel_the_actual_affine_torus_by_two_globally_positive_periodic_shears_fixing_both_certified_landmarks as shears
 core=bank.core
 A=core.A
@@ -93,18 +94,18 @@ def physical_layer(w,q,co,scale,marked):
             if shared is not None and not raw:change=change*shared
             result[i]=result[i]+change*B(val)
     return result
-def stored_stage(f,prefix,marked=False):
+def stored_stage(f,prefix,k,marked=False):
     get=lambda k:f[prefix+k]
-    q=tuple(get(k)[6] for k in ("centers","linear","quadratic","normal"))+(get("radius"),get("translation")[6],get("anchor_xy")[6])
-    return q,get("world_co")[6],get("sim")[6],marked
-def collect_layers():
+    q=tuple(get(name)[k] for name in ("centers","linear","quadratic","normal"))+(get("radius"),get("translation")[k],get("anchor_xy")[k])
+    return q,get("world_co")[k],get("sim")[k],marked
+def collect_layers(k):
     layers=[]
     with np.load(one("supported-first",".npz")) as f:
-        q=tuple(f[k][6] for k in ("centers","world_linear","world_quadratic","world_normal"))+(f["radii"],None,None)
-        layers.append((q,f["positive_physical_coefficients"][6],f["similarity_increment"][6],False))
+        q=tuple(f[name][k] for name in ("centers","world_linear","world_quadratic","world_normal"))+(f["radii"],None,None)
+        layers.append((q,f["positive_physical_coefficients"][k],f["similarity_increment"][k],False))
     with np.load(one("normalized-second",".npz")) as f:
-        q=tuple(f[k][6] for k in ("centers","linear","quadratic","normal"))+(f["support"],f["translation"][6],None)
-        layers.append((q,f["physical_coefficients"][6],f["scale_increment"][6],False))
+        q=tuple(f[name][k] for name in ("centers","linear","quadratic","normal"))+(f["support"],f["translation"][k],None)
+        layers.append((q,f["physical_coefficients"][k],f["scale_increment"][k],False))
     for folder,prefix,marked in (("full-four","stage_",False),("physical-pair-support","layer_",False),
                                 ("physical-radius","stage_",False),("physical-latest","stage_",True)):
         if folder=="full-four":
@@ -113,7 +114,7 @@ def collect_layers():
         else:n=int(metadata(folder)["accepted"])
         if not n:continue
         with np.load(one(folder,".npz")) as f:
-            for j in range(n):layers.append(stored_stage(f,prefix+str(j)+"_",marked))
+            for j in range(n):layers.append(stored_stage(f,prefix+str(j)+"_",k,marked))
     return layers,marks
 def nonnegative_root(x):
     if x>0:return x.sqrt()
@@ -157,7 +158,15 @@ def main():
     rmin=Q(new["true_initial_diameter_lower"]["required_radius_lower"])
     rmax=Q(new["inherited_endpoint"]["D0_upper"])/10
     if not 0<rmin<=rmax:raise ValueError("inconsistent two diameter certificates")
-    layers,marks=collect_layers()
+    original=metadata("actually-returned-full-world")["best"]["directed_endpoints"]
+    D=Q(original["global_D0_upper"]);end=D+2*Q(original["global_image_motion_lower"])
+    lower_after_affine=Q(new["true_initial_diameter_lower"]["after_affine_layers"])
+    graph=packing.propagate(collect_layers(0)[0],collect_layers(-1)[0],D,lower_after_affine,end)
+    rmin=max(rmin,Q(graph["required_radius_lower"]));rmax=min(rmax,Q(graph["working_radius_upper"]))
+    if rmin>rmax:raise ArithmeticError("conflicting exact diameter bounds")
+    print("RETURNED TRUE DIAMETER AND IMAGE FROM EXCLUSIVE WORLD SUPPORTS",graph["display"],flush=True)
+    Path(OUT+"-independent-endpoints.json").write_text(json.dumps(graph,separators=(",",":")))
+    layers,marks=collect_layers(6)
     if len(layers)!=12:raise ValueError(("wrong number of true supported physical layers",len(layers)))
     entries=sorted(raw["sources"],key=lambda v:v["label"])
     q=[[Jet(row) for row in bank.arr(e["registered_material_twojet"])] for e in entries]
@@ -188,13 +197,13 @@ def main():
     summary=prices(array,rmin,rmax)
     result=dict(complete=True,phase="1/2",original_sites=123,source=48232101046,
         parent_physical=48265145849,parent_expanded=48267197065,
-        registered_orientation=orientations[0],true_registered_monotonicity=minimum,prior_affine_layers=len(before),post_chart_affine_layers=len(after),
+        registered_orientation=orientations[0],true_registered_monotonicity=minimum,endpoint_graph=graph,prior_affine_layers=len(before),post_chart_affine_layers=len(after),
         supported_world_layers=len(layers),working_radius=str(rmax),required_radius_lower=str(rmin),
         fields=[dict(label=e["label"],raw=e["raw"],world_jet_in_raw_coordinates=bank.boxes(list(zip(*(a.a for a in w)))),
             inverse_material_jet_in_raw_coordinates=bank.boxes([v.a for v in reg])) for e,w,reg in zip(entries,array,z,strict=True)],
         directed_results=summary)
     Path(OUT+".json").write_text(json.dumps(result,separators=(",",":")))
-    partial.unlink()
+    partial.unlink();Path(OUT+"-independent-endpoints.json").unlink()
     print("DIRECTED PHYSICAL MIDDLE FOCAL AND ROLLING RETURNS",json.dumps(summary),flush=True)
 if __name__=="__main__":
     main()
