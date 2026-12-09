@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：lucas
+
+**R2119-fixed-lucas-divisors-on-an-entire-endpoint-of-every-original-eisenstein-half**（已证明）：[完整证明](results/R2119-fixed-lucas-divisors-on-an-entire-endpoint-of-every-original-eisenstein-half.md)。任原M负平方half，真ordered XY=b与3^jX^{4p}−Y^{4p}=2z²及旧global unit K=2k+1，Cq=(q−(−3/q))/p：每个q|Y必整除固定Lucas U_Cq（π=1+√−2），Y非空；K非零modp则全部q|X满足ε=5+2√6的V_Cq，K零则全部q|a按q mod24满足U、τ=17+12√2的W或2^Cq−1。故至少整一原端点全过固定D_C测试；两端各一真实q失败即同时排两half，a=1空端点明确保留Y强制行。每q|Y强Cq≥(2logq+log2)/log3；所有split真实pole由固定独立S-units的monomial norm box给Cq≫log²q，a端q1mod24更为log³。旧自身p²同K锁±1/±3只在固定ε非Wieferich时把整端替代加强到全部ab的log下界。新为真正整端整数divisor与cofactor增长；旧norm power和K不重计，任大cofactor未排。
+
+根完整核13979字与两旧split/inert源bda0bc69/d4b7eac，height/aux独审通过。旧R2117两因式mod8正号、实unit、(−1)^k=e复核；新q13mod24用2替错torus、q|X非零split槽及monomial box的prime valuations/非零norm亲付，未用素分布。原p²(1,1)/(−11,9)与22+9√6=(2+√6)ε的K符号保留为旧上游。根补a=1空端点句和两旧证明互链。另查重：notes/2026-12-08-the-size-of-two-original-endpoints-with-a-rational-half.md已付a/b均衡、fixed gap及a=1推论，不重登记；新ordered X/Y精确均衡及差量须另审。
+
+本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
