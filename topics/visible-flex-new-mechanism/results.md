@@ -409,3 +409,5 @@
 - [正规极二阶响应、三阶调参与四/六谐真外边界](results/R940-the-regular-polar-twofold-mode-has-an-exact-mean-response-and-two-additional-natural-morse-tail-lines.md)。含完整尾强迫和两新自然线。
 
 - [Local curvature correction on the larger spectral trial](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#local-physical-curvature-correction-on-the-larger-spectral-trial)
+
+- [The complete radial return improves the actual pole spread and supplies clamped physical cap directions](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md).
