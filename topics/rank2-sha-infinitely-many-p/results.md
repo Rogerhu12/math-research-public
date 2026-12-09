@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1493（惯性混合高度、signed Bockstein与原首导的通常有限性双向判据）**。对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。[完整证明](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)。
+
 - **R1492（惯素数原Hamilton导数的真超收敛源与完整小斜率投影）**。在惯K且分裂全部实际real self-twist fields的研究素集（密度至少1/16），以DLR真实ordinary/vertical切向和GPJ反权Bol同权下降，构造原全Hamilton表的weight2超收敛尖点源D；旧3分歧Euler、全部contents和两signed根均保留。严格证明P_{<1}D=−24 A_p f300^(30)/δ，包含原未细分球向量，并由等变residue序列付清proper modular cohomology；原f300完整旧分量没有额外unit-root类。用E225上的实际division norms把每个Fourier系数写成固定E[p]端点的相对积分，明确其单个绝对dlog为Tate斜率1不能代替目标；未宣A_p在无穷p非零。[完整证明](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)。
 
 - **R1491（原普通表的有限轴滤子与整个辅助旧空间的整性）**。在原1296普通表以真实单辅助分裂素数平移构造有限有理滤子Q_H，保持原M、J并杀掉指定有限双向矩，精确最优分母2(u+v_p(u!))与小剪切精度均已证明。H=p−1可零分母；双根版本保留原raw两变量条件恒等式。选择两Frobenius残余坐标排新分歧，证明任意Artinian提升在该辅助素数不分歧，并逐层正交分解整个树球旧格使其自对偶；同一CRT选择给p单位球投影，能无精度损失回原向量。仍须支付非对角旋转下的实际原首导，未由单一邻域推所有旋转。[完整证明](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)。

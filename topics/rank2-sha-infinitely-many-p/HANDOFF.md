@@ -31,3 +31,9 @@ R1490正式提交 af4671d58a7c3377bd4e87699d733d556ca3425c、R1491正式提交 5
 待登记源 9bc79f39fb4a98d5c9c22a72f1f281d13ecb8482 / 75375eed271ecbe08fbe74b24b44a533df195d86 为惯性混合高度与signed Bockstein合稿，26607B；两peer已全文通过，root正在核原始BKO、AH-II与Nekovář。其结论是每个适用惯p的原首导与通常有限性双向判据，仍须无穷p非零。普通方向正在支付真实Igusa塔作用、固定有限CM分支闭包与原两变量条件零的保持；惯性方向继续实际global椭圆单位派生类及标记相对扩张比较。尚未支付的作用、相位、非零均不作为已证结论。
 
 原主目标仍未完成；更新后的open/GAPS区分已付清的投影和剩余跨素数非零。继续实质证明，不等待用户回复。
+
+### R1493：惯性混合高度、signed Bockstein与原首导的通常有限性双向判据
+
+对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。[完整证明](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)。
+
+实际同步：2026-12-09 06:15:32 UTC，Actions run 48242284543 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **78b46b0eeaec52c6b557bc9c7137386cdd23d82d**；相对前次已读提交，根 README 与本课题 README diff 均为空。

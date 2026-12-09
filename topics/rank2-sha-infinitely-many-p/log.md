@@ -291,3 +291,7 @@
 2026-12-09 05:59:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1492。在惯K且分裂全部实际real self-twist fields的研究素集（密度至少1/16），以DLR真实ordinary/vertical切向和GPJ反权Bol同权下降，构造原全Hamilton表的weight2超收敛尖点源D；旧3分歧Euler、全部contents和两signed根均保留。严格证明P_{<1}D=−24 A_p f300^(30)/δ，包含原未细分球向量，并由等变residue序列付清proper modular cohomology；原f300完整旧分量没有额外unit-root类。用E225上的实际division norms把每个Fourier系数写成固定E[p]端点的相对积分，明确其单个绝对dlog为Tate斜率1不能代替目标；未宣A_p在无穷p非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 05:59:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 06:15:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1493。对每个良好惯p，以BKO真实good-reduction Lie截面和AST图扩张证明E225指定混合高度不在任何有限代数对数线性张成中，并给全部四维Mordell–Weil反循环高度行列式非零且不依赖所列Hodge补。实际AH-II minus局部线在augmentation为通常有限线；compact-support cup与Nekovář混合扩张逐项比较，使signed Bockstein在已知Mordell–Weil子空间非退化，无须预设Sha有限。因此实际signed模至少有两个长度1项，但允许额外Sha方向。结合原有全标记signed/Hamilton比较，充分大适用惯p处A_p非零、ord Rubin L225=2、整个通常Sha(E225/Q)[p∞]有限三者等价。未证明这些条件在无穷研究素数成立。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 06:15:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
