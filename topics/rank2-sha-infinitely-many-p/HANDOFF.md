@@ -21,3 +21,9 @@
 以原Néron函数J=−y/x定义H_n，实际椭圆伪测度等于Ω_p^{-1}乘经典Bernoulli伪测度加整测度，故仅平tame分支有准确一阶单位极。固定Hecke级数l₅的Dwork方程消掉全部五个Igusa因子；所得H(T)=D_zΣa_n(H_n/n)⁴zⁿ于z=l₅(T)，在每个大ordinary p整恰等价于原C_p∈X⁴。惯性位由真Lubin–Tate尺度和四个(n−1)!证明整条原有理级数无条件整。故每个新增大分母素数都是原曲线整个通常主部有限的证书；复Gevrey阶仍为4，尚须证明这条固定有理级数使用无穷不同分母素数。[完整证明](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)。
 
 实际同步：2026-12-09 13:42:14 UTC，Actions run 48315195459 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4f35498fd8cac47095ecb9da0cb5e642d7318101**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1538补证：原Hankel矩阵的实际非零、临界高度和普通完整块
+
+对原648点函数区分a_n与n!a_n两套真Hankel。后者在线性大shift由Laguerre Gram及真实Euler余项证明非零；前者由完整理想格Vandermonde给−3m(s+m)log m，恰抵普通半密度的阶乘分母首项。计入全部factorial carries后，逐项四阶content相较二阶带来的总改进仅O(m^{3/2})。更强，m=kp,s=Cp时真大矩阵模p分块公式以两个固定小Hankel给准确阶乘界，k可任意大固定；非trivial角分量不能被原四阶零删除。仍须剩余块的真实相消或另一全局输入。[完整证明](results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md)。
+
+实际同步：2026-12-09 14:07:53 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e80a439b2bde47c47455f548e915780b66bca87c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
