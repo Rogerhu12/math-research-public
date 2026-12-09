@@ -27,3 +27,9 @@
 一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:20:25 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5aeadd58ca0100464ee2373571379a1feaaeb71**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：Saturation of one cyclic Heegner orbit and simultaneous prime exchange
+
+原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:27:40 UTC，Actions run 48386106834 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7e70b4561d6b1a9a04b8a55868876eeabedbad35**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -217,3 +217,5 @@
 2026-12-09 19:20:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Two critical coefficients of one original CM period polynomial。原level24300形式的Fricke对称与真实两槽测度给中心2k阶差分。固定C(h)=4M^h J_4h,2h−J_5h,h准确等于3M^2h I_3h模p^{4e}；其二阶极限非零等价通常Sha有限。剥(5h)!后的生成函数具有原理想索引的无穷真单极，保阶乘p损。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:20:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Common supersingular reductions and the full span of fixed Heegner windows。一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:27:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Saturation of one cyclic Heegner orbit and simultaneous prime exchange。原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。完整源稿已逐字收录正式证明。
