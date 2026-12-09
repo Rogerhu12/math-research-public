@@ -27,3 +27,9 @@
 在Q上用真正Weil首列把cup核单射进一个实除点域J_n=Q(R_n)的严格µ_{pⁿ}群。全Galois交换子与Sah引理支付投影单射；J_n的signature为(pⁿ,(p^{2n}−pⁿ)/2)，原rank-r曲线强迫至少1+r₂(J_n)+r−2+b_p个长射线类群因子。rank2时≤r₂+2的独立上界将给通常有限性。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 17:38:11 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c7f4b000b40f03cba594fc546e0d19cae93cd39b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：所有层同一真正Robert单位与一个norm理想
+
+由实际Robert函数及规范相容norm构成u_n，原tame投影在每层真生成伴随H¹且没有p^{n−1}损。单分歧循环X_n/V_n中选Nγ=u_n并取(γ)=B^{1−σ}，具体d_{R,n}=NB的Artin评价准确等于原cup行；第一augmentation商与同一理想的ω投影相合。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 17:38:14 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9c5b697f756cb878589ac711dbd5b4efcceac898**；相对前次已读提交，根 README 与本课题 README diff 均为空。
