@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1537（同一原辅助素数的符号与division类群最大因子）**。在V_n=K(E225[p^n])的真实物理类群商中，每个完整原条件且Weil配对为单位的q，其一条标记素理想轨恰剥去最长自由因子，Fitt₀等于原Fitt₁；充分深层该理想准确等于(p^{m_p}d_q²)，由R1452实际Robert系统的Fitting等号取得反向尺度。同一有理q两轨的最小剩余长度是Σ_{i≥3}a_i，并在保留所有old及Weil区分的正密度q上实现；联合Hilbert/Kummer不假设独立。仍需无穷study p使该最小长度小于n。[完整证明](results/R1537-the-original-horizontal-symbol-and-the-largest-division-field-class-group-factors.md)。
+
 - **R1536（三条原环面线的有理对合及完整中心化系统）**。在固定π1296上保留原(-648,-2592)、(2500,225)、(-200,-180000)三对，范数60元素q²=-60的完整投影权为1/240与1/720。算尽2、3、5位及19位真轴，六维压缩满足W*W=1−T²；加正规化子成十二维。非平凡old射线上确有非零移动质量及原标下一阶对数，但中心化后该右端为零，任意三条补空间读数均可延拓。故已算的真实算子关系不强制三条native导数之一非零，保留所有参考项后仍需新算术输入。[完整证明](results/R1536-a-rational-involution-and-its-full-centered-system-on-three-native-toric-lines.md)。
 
 - **R1535（两个固定构造读取原ordinary Mellin四阶零）**。对同一完整648点原G构造K(Z,W)上的固定Gauss方程及Q上的固定Bernoulli标量级数。任一充分大ordinary p处，两者各自整性均与原C_p在X=0有四阶零等价，不需Artin生成或非Wieferich假设。Gauss方程在inert p的半径损失O(p^{-2})可求和，复加法坐标为1/8阶整函数，但有移动水平分母；标量Bernoulli级数确实消去周期和Euler因子，却是Gevrey四阶、复收敛半径零。任一原ordinary非整性足证整个通常主部有限；尚需这种研究p无穷。[完整证明](results/R1535-two-fixed-tests-for-the-fourth-order-zero-of-the-original-ordinary-mellin-transform.md)。
