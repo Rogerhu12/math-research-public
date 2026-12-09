@@ -1,0 +1,52 @@
+name: Larger 6b811939 actual static feasible Hamiltonian designs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-static-feasible.yml]
+permissions:
+  contents: read
+concurrency:
+  group: larger-6b811939-static-feasible
+  cancel-in-progress: false
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Restore complete pure source and run both original physical designs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          oid="bd00e9a63f8820bce73e4c3cefdb734387fdd31a"
+          raw=base64.b64decode(subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,"--jq",".content"]))
+          assert len(raw)<100000
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"larger-static-feasible"
+          folder=root/"circle_front"
+          folder.mkdir(parents=True,exist_ok=True)
+          for name,source in json.loads(raw)["files"].items():
+              if not name.endswith(".js"):continue
+              if name=="../r389_receiver_core.js":target=root/"r389_receiver_core.js"
+              else:
+                  assert pathlib.Path(name).name==name
+                  target=folder/name
+              assert len(source.encode())<100000
+              target.write_text(source)
+          PY
+          cd "$RUNNER_TEMP/larger-static-feasible/circle_front"
+          node static_window_feasible_fit.js | tee "$RUNNER_TEMP/larger-static-feasible/complete.log"
+      - name: Preserve actual runtime controls and complete scalar receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: actual-static-feasible-original-budgets
+          path: |
+            ${{ runner.temp }}/larger-static-feasible/complete.log
+            ${{ runner.temp }}/larger-static-feasible/circle_front/feasible-runtime-*.json
+            ${{ runner.temp }}/larger-static-feasible/circle_front/feasible-complete-receipt.json
+          retention-days: 90
