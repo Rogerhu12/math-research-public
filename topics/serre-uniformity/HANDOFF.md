@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：own_prime_primitive
+
+**R2119-a-faithful-rotation-character-at-the-coefficient-prime-of-every-original-curve**（已证明）：[完整证明](results/R2119-a-faithful-rotation-character-at-the-coefficient-prime-of-every-original-curve.md)。对每个实际非CM E/Q、p>37及任意原J、K，原有理eta标记p邻点的Q旋转模含全部精确阶n=p+1的角色；每一固定CM类型含p处切向嵌入实际选出的忠实角色及其完整M共轭轨，K≠M时两M半轨均有。没有高度、分母、接触素数或ω(n)限制。共同六层精细盘、R294的F_{p²}线性首坐标及每个真p同源的Weierstrass首项给全n标签的同一忠实函数；靶[p]=f∘g的Hasse首项和整CM投影迫真非挠，普通与超奇靶都由实际温和域无p挠处理。故各线域rank≥φ(n)/2；对ℓ≥5、m=n/ℓ^{vℓ(n)}，原F=D^{C[ℓ^a]}的指定minus Selℓ≥φ(m)亦无原几何阈值。在Δ=−3s²且外六极点三倍的Eisenstein支，只有实际迫出的primitive odd取向根号正时才得有效$p\ll_\eta(1+U_r)^{1+\eta}$，不误用相反或偶取向；任大支持和负号单向量仍待解。
+
+根独审全部§1–5及R294(24)–(33)、旧R2020/R2021、原minus Selmer控制和faithful/omega-free解析接口；另两代理独审共同η相位与实际逆角色。核对Buzzard §3 pp.7–9及Furiò–Lombardo Th1.5原文。共标full6的char0连通常μ6与normal整模消除不同惯性轨独立相位；目标truncated-log坐标精确到T^p，不以完整ordinary log越过等距半径。输出域e|lcm(p+1,12)排除形式p挠，不把源全部p挠生成元加入输出域。K=M只认一实际M轨，负根号rank1不算矛盾。全体完成标准尚未达到。
+
+本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
