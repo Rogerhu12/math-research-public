@@ -1,0 +1,38 @@
+name: Share repeated historical source metadata with exact receipt recovery
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-shared-old-source-metadata-maintenance.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  share_old_source_metadata:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_share_only_repeated_historical_source_hash_maps_and_recover_every_original_receipt.py
+            /topics/visible-flex-new-mechanism/computations/20261209-share-repeated-historical-source-metadata-with-exact-reconstruction.json
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
+      - name: Verify exact receipt recovery and record the complete Git tree byte change
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_share_only_repeated_historical_source_hash_maps_and_recover_every_original_receipt.py topics/visible-flex-new-mechanism/computations/20261209-share-repeated-historical-source-metadata-with-exact-reconstruction.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: shared-old-source-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-shared-old-source-metadata/
+          retention-days: 30
