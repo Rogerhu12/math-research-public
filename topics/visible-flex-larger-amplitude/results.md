@@ -30,3 +30,5 @@
 其余原预算、旧结论、缺失来源和未返回项从完整导航及HANDOFF/open历史链进入。R1442不推像刚性，R1428不排近似路径，R1446不推全C²刚性；R1449要求改变实际外肩。继续支付同一闭体的全部条件。
 | R1470 | [Two certified closed polarizations](results/R1470-two-certified-closed-polarizations-of-one-metric.md) | Exact same-g endpoints pass diameter,reach,material and image targets; continuous same-g path open. |
 | R1471 | [Thick polarized movie and area obstruction](results/R1471-a-thick-polarized-movie-and-its-area-obstruction.md) | Whole original movie has the required tube; exact area obstructs a common metric even after relabelling. Distinct equal-area immersion curve remains incomplete. |
+
+- [R1472](results/R1472-two-thick-affine-polarized-movies-and-their-endpoint-obstruction.md): two new complete thick affine-polarized movies; their registered endpoints fail the exact positive-K sign gate. No C⁰-strain exclusion.
