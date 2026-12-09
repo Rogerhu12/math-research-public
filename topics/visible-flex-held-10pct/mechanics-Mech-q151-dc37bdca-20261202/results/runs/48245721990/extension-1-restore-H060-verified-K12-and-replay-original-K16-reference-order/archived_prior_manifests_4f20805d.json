@@ -1,0 +1,8 @@
+{
+  "source_commit": "fc8b24621cb396dcbec93710ce335170813470bb",
+  "retained_current_manifest": "results/runs/48245721990/extension-1-restore-H060-verified-K12-and-replay-original-K16-reference-order/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3231,
+  "tracked_directory_before_bytes": 200001479,
+  "registry_sha256": "e2930d07ee4a7d806e1aa9dde9aa36c58b1d652959e1e35682ac00ca4083634d"
+}
