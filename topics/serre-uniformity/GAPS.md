@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-testing-the-prescribed-pure-cubic-phases-by-the-original-frobenius**（已证明）：[完整证明](results/R2119-testing-the-prescribed-pure-cubic-phases-by-the-original-frobenius.md)。原实际二分域 $\mathbf Q(\sqrt[3]p)$ 迫 $[J-1728]=[-3]$，所有实际 Cartan 商只在 $\mathbf Q(\sqrt{-1}),\mathbf Q(\sqrt{-2}),M,\mathbf Q(\sqrt{-6})$ 四域中。每个 $q\equiv-1\bmod24,\ q\equiv1\bmod n,\ 4q<n^2$ 同时在四域惰：原 Tate 迹排极点，原好化迹迫 $\bar J$ 超奇异。对预先确定的同一相位 $D$，真 Legendre 积必须落在至多 $(q-1)/n$ 元的陪集 $D_q^{-3}(\mathbf F_q^\times)^n$，同时满足 $1-4u$ 非平方或零及 $256(1-u)^3/u^2$ 超奇异；不同 $q$ 必须保留同一个相位。$\nu=0,a>\delta$ 时去掉单位坐标；若 $p\equiv11\bmod12,\ q=2p+1$ 为素，则强制 $q\mid\operatorname{num}(s)\operatorname{den}(s)$，或 $(5/q)=-1$ 且固定 $j=2048$ 在 $q$ 超奇异。$p\equiv59\bmod60$ 时只剩前者。不假定此类素数对无穷，不把有限可检验条件当作已排空。
+
 此前完整页面保存在[2026-12-08-GAPS-before-prescribed_fermat_jacobians.md](notes/2026-12-08-GAPS-before-prescribed_fermat_jacobians.md)；未付量词均保留。
 
 **R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level**（已证明）：[完整证明](results/R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level.md)。原实际二分域 $F=\mathbf Q(\sqrt[3]p)$、已达 $p^a$、非整 $J$，由已付二进制单位方程先定至多 $5p^{\min(a,\delta)}$ 个 $D=(\kappa^\nu\epsilon^m)^{(3h)^{-1}\bmod p^a}$。同一原点给 $\operatorname{Tr}_{F/\mathbf Q}(\theta D Z^{p^a})=0$ 上有理点，及 $R=p^a[P]-\mathcal H$：在每个真实分母素数的形式群中非挠。对每个 $p^j$ 的全部可用斜率用真实对角群核及新部投影，并按 $S_3$ 轨道下降，得有理秩至少 $\sum_{j=1}^{a}((p-2)p^{j-1}+3)/6$，各投影独立且同时在全部原极点形式核中。$\delta=0$ 时至多五条预定扭曲，含未必全局 $p$ 次幂的非零二进制相位。没有以正根数推出不消失，也没有假定变化 Jacobian 的秩上界。
