@@ -1,6 +1,6 @@
 # log
 
-207：真实Bernoulli/Mahler核及同一minor全处账完成，尚无跨p净赢。
-208/209连续全文已读；核208 Chan共轭并补study-p单位，210/211继续。
-source70本次请求；source69 actual11:37:59/11:40:53，截止12:37:59/12:40:53。
-native12:07执行前不可用；206已64692472/issue7550276146，采用根17后备。
+208：原target平衡5幂packet、source fiber及V_A整Hecke投影核毕。
+Chan非prime原TeX无bar已据实纠正；Finis study-p donor单位补全。
+source70已12:10:35请求，待actual收据；209待推，210/211继续。
+207已eea21ef3/issue7550550875；native12:07执行前环境不可用。

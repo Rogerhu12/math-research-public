@@ -798,3 +798,7 @@
 ## R57.207：同一Bernoulli乘子与半阶乘算术修正
 
 [完整证明](results/R57-two-hundred-seventh-supplement-a-common-bernoulli-multiplier-and-half-factorial-arithmetic-correction.md)。同两原native测度以固定(B_n/n)^j核去掉移动b的cyclotomic lcm；全nonunit及Euler复原每列split总债O(J)。两个j的独立整数Mahler修正同用split factorial模格，均为½ Gevrey并保持四fixed pivots、同一J=O(L)非零原子式。惯性、Arch、u、整F_I及其ordinary份额在同一个子式上完整计账，现有粗预算仍未净赢。root全文读并直接核推导，无新增数值作为跨p证据。
+
+## R57.208：平衡Gaussian角色、真实共同源纤维及整Hecke投影
+
+[完整证明](results/R57-two-hundred-eighth-supplement-balanced-gaussian-ring-class-characters-and-the-two-original-first-moments-on-a-common-source-fiber.md)。在同disc3原target上变5幂辅助角色，primitive两因子、真实ordinary root及同一finite-list Katz校准均明列。原一阶零迫所有辅助分支、任意代数old vector的一阶零；同一theta源的Fourier反演只冻结inner source class，保完整target sum。两个真good Hecke算子在V_A内给整角色投影与全深整数测试。Finis在实际study p给cofinite donor单位和共同τ单位。root核Chan原TeX无bar的非prime定义后修正草稿kernel；尚无同一原一阶在无穷study p非零。

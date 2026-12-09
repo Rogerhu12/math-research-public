@@ -204,3 +204,7 @@ The actual two-slot supersingular recurrence and first pole are proved. All orig
 ### After R57.207
 
 The fixed Bernoulli multiplier and two integer Mahler corrections remove the moving cyclotomic denominator on the actual two original measures. Both corrected scalar sequences have half-factorial Archimedean cost and retain a common nonzero native minor. Its inert denominator share is still half-factorial; the whole row normalizer, its split share, the shifts and Gaussian u are included once on that same minor. Their present bounds leave positive S_I log J, even before the largest u cost. A further genuine arithmetic saving or an independent original first-moment input is needed; removal of the old lcm alone gives no contradiction.
+
+### After R57.208
+
+The balanced auxiliary 5-power family preserves each original positive target factor. The original vanishing implies all first derivatives in every genuine finite dihedral packet vanish, with the actual varying ordinary root included. The full source Fourier fiber and the integral two-Hecke construction now fix the meaning of the joint congruences. What remains is a surviving target first-log sum in such a genuine packet, with its actual vector content; Finis controls the moving Katz donor units but does not supply that survival. Arbitrary delta functions of the full quaternion class space cannot be substituted for vectors in V_A.

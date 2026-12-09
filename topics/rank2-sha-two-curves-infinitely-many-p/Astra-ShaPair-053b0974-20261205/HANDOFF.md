@@ -24,11 +24,11 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 
 206（64692472；issue7550276146）：同两slot惯p递推h_(p+k)=k²C h_(k−1)、首pole、全深1/(p+1)界及实际X-shift残矩。p>J单共振四列同线、负Smith长度精确；4-mode共同Q* leading为3J²logb/(4π²)。大b完整矩阵的费用不作每个所选minor的下界。
 
-207：同两原测度以(B_n/n)^j乘子替代移动b；b只在每个split p的证明中选。完整nonunit与Euler复原的loss合计每列O(J)。对两个j各用同一split阶乘模格做整数Mahler修正，二者均降至½ Gevrey，保固定four-pivot及同一个J=O(L)非零minor。没有旧cyclotomic lcm；同一个minor的惯性½阶乘费用、Arch的½阶乘、Gaussian u和全F_I仍明列，粗净账仍为正S_I logJ，不构成矛盾。root已全文读及直接核核心恒等式。
+207（eea21ef3；issue7550550875）：同两原测度以(B_n/n)^j乘子替代移动b；b只在每个split p的证明中选。完整nonunit与Euler复原的loss合计每列O(J)。对两个j各用同一split阶乘模格做整数Mahler修正，二者均降至½ Gevrey，保固定four-pivot及同一个J=O(L)非零minor。没有旧cyclotomic lcm；同一个minor的惯性½阶乘费用、Arch的½阶乘、Gaussian u和全F_I仍明列，粗净账仍为正S_I logJ，不构成矛盾。root已全文读及直接核核心恒等式。
 
 ## 正在推进及准确缺口
 
-208平衡5幂辅助角色及共同theta源纤维、209多aux角的完整稿已root全文读，正在补208原文conjugation约定。固定probe ℓ的全局原乘积对数、真正prime-index非经典性及惯性signed的同一global乘积仍在推进；未审连续全文不作已证调用。原九块矩阵有9(L+1)列，不能以新section数目删旧列。
+208已root全文读并核Chan原TeX：非prime lift的kernel/source均无bar，原(7)的相位相消精确。任有限5幂packet保同一原target正变量、真实root α ξ(barp)，原D=0迫全部old向量一阶零。完整source fiber仍保target总和；实际两good Hecke给V_A内整角色投影。Finis在实际study p给cofinite moving donor单位及共同τ单位；不代替任意quaternionic vector的p-content。209多aux角连续全文已读待登记。固定probe ℓ的全局原乘积对数、真正prime-index非经典性及惯性signed的同一global乘积仍在推进；未审连续全文不作已证调用。原九块矩阵有9(L+1)列，不能以新section数目删旧列。
 
 205已root/global全文读：原完整P是one-column relative-ideal theta的真q系数，含一般ray的实F边项；正Asai限制与真正fixed-level trace (1+Uq)A=P f′^[S]含全q幂及norm-line。q≡1mod12时两donor的两独立Euler轴消去异常first-digit条件。有限union成功迫lcm阶的所有0<θ<1矩有界；有限intersection迫gcd矩有界。仍无这些实际阶矩的下界。目标仍是无穷不同p至少一个原一阶非零，或另一严格usual群见证；µ0、有限character非零、全Hasse超越、整体height增长均不替代该陈述。
 
@@ -42,9 +42,9 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source69 run48293113891/job148265440460两仓partial clone/literal pull成功，root已全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会三新增。私22条仅484变化H全文读，原E219不变；母H新增1523–25完整读，1525已global全文核其不同原曲线范围。详见[source69](notes/source-sync69-and-the-complete-one-column-trace-20261209.md)。下次actual截止12:37:59/12:40:53 UTC，本次同时请求source70；每pull后立即核README差异，请求/API读取不计pull。
+source69 run48293113891/job148265440460两仓partial clone/literal pull成功，root已全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会三新增。私22条仅484变化H全文读，原E219不变；母H新增1523–25完整读，1525已global全文核其不同原曲线范围。详见[source69](notes/source-sync69-and-the-complete-one-column-trace-20261209.md)。下次actual截止12:37:59/12:40:53 UTC，source70已于12:10:35请求；每pull后立即核README差异，请求/API读取不计pull。
 
 native12:07:10重试执行前仍报环境不可用。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。凭据仅CLI瞬时。201已推后issue secondary403，11:15:53同请求重试仍403；全部Git写退避后，11:36:03原请求成功，comment7549691755。未以换身份/端点绕限。source69实际成功收据已核并入本次记录。
-- api_fallback_checked_commit: 858cc155531aa22fcffeb83125c2555eb8d6d820
-- api_fallback_checked_utc: 2026-12-09 12:10:35 UTC
+- api_fallback_checked_commit: 1fe2368c40df486a2ac49aa07b23eebba41259f5
+- api_fallback_checked_utc: 2026-12-09 12:13:18 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
