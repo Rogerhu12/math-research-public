@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1502（固定旧挠点的Cartier微分与实际全权Robert形式函数的非消失）**。在原648标及真平滑下构造有理C_p和规范第二类Z_p，证明其加法、真实旧torsion值及三个完整Cartier下降式；用Lin–Wang已刊五临界点定理保证每个实际旧极的Z(B)非零，六元轨三留数列逐p保持满秩。Honda参数及Z_p在k(E)上超越，三个全形式微分因而独立。进一步对真正全部tame×wild加权函数取形式子群的阿贝尔闭包，区分42个全局标签与其余满投影，找到不被任何行抵消的实际极，证明全函数在每个充分大惯p非零。原指定第p²(p²−1)项及无穷p上的非幂仍须证明。[完整证明](results/R1502-fixed-old-torsion-differentials-and-the-nonzero-complete-weighted-robert-germ.md)。
+
 - **R1501（原两theta图的整有限商、统一频带逆与不可省略的真实平移）**。原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。[完整证明](results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md)。
 
 - **R1500（原Robert系统的局部二次导数、完整分歧及四个Honda系数判据）**。由BKO整局部正负直和及严格全局首导证明实际Robert类局部t²整除；二次群环权给同一完整旧标的两根式，Hamilton系统仅差固定单位幂。Sah注入、残余CM标量和两条Kummer滤层给精确次数、纯分歧及首次非零层的全部跳跃，区分完整层与最后有理单位范数层。首次层单位判据进一步化为原乘积的唯一可检单位数字，保留全部old、tame、wild权后，经Honda整坐标与有限域逐项求和，等价于原固定有理对数导数的四个明确Taylor系数组合非零。仅给单位首导的精确测试；尚未证明该组合在无穷研究p上非零。[完整证明](results/R1500-the-local-quadratic-robert-derivative-and-its-four-coefficient-test.md)。

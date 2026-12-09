@@ -327,3 +327,7 @@
 2026-12-09 08:13:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1501。原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 08:13:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 08:18:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1502。在原648标及真平滑下构造有理C_p和规范第二类Z_p，证明其加法、真实旧torsion值及三个完整Cartier下降式；用Lin–Wang已刊五临界点定理保证每个实际旧极的Z(B)非零，六元轨三留数列逐p保持满秩。Honda参数及Z_p在k(E)上超越，三个全形式微分因而独立。进一步对真正全部tame×wild加权函数取形式子群的阿贝尔闭包，区分42个全局标签与其余满投影，找到不被任何行抵消的实际极，证明全函数在每个充分大惯p非零。原指定第p²(p²−1)项及无穷p上的非幂仍须证明。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 08:18:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

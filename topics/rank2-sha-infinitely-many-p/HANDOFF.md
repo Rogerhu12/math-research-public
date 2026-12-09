@@ -31,3 +31,9 @@ R1500 formal commit cd861a666d1d46d05c408e3f6cfce6b45fd4509b，blob a77b8a3cf8b0
 原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。[完整证明](results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md)。
 
 实际同步：2026-12-09 08:13:23 UTC，Actions run 48258801523 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **559f0cadf154210903d04581d28caf7cdfafbe2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1502：固定旧挠点的Cartier微分与实际全权Robert形式函数的非消失
+
+在原648标及真平滑下构造有理C_p和规范第二类Z_p，证明其加法、真实旧torsion值及三个完整Cartier下降式；用Lin–Wang已刊五临界点定理保证每个实际旧极的Z(B)非零，六元轨三留数列逐p保持满秩。Honda参数及Z_p在k(E)上超越，三个全形式微分因而独立。进一步对真正全部tame×wild加权函数取形式子群的阿贝尔闭包，区分42个全局标签与其余满投影，找到不被任何行抵消的实际极，证明全函数在每个充分大惯p非零。原指定第p²(p²−1)项及无穷p上的非幂仍须证明。[完整证明](results/R1502-fixed-old-torsion-differentials-and-the-nonzero-complete-weighted-robert-germ.md)。
+
+实际同步：2026-12-09 08:18:12 UTC，Actions run 48259546495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0208862cf9f6f746add9a79b5f67b19e3c31717f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
