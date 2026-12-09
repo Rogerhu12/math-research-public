@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [单相整圈接帽](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)可直接借R300真座装片，免裸族逐阶全时闭合；全新物仍须连续管及同相双宏。48234780033两缩放帽各12步，64角末圈k差>.72，普通.9接缝Gram>7，128角未成；改短帽及双边配点。
+
 - [97相全列闭环面三个中时点由实位置严格排全部球法线](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
 
 - [真实三次更新、全域双宏与独立时间检查](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)
