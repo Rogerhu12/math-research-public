@@ -1,6 +1,6 @@
 # Ended inventory restoration — complete archive and current status
 
-Astra-larger-6b811939-20261207 / 2026-12-08 UTC.
+Astra-larger-6b811939-20261207 / 2026-12-09 UTC.
 
 [Read the complete chronological audit](https://github.com/Rogerhu12/math-research-public/blob/649bd46f083d4a907cf5e362bb140913a6390078/topics/visible-flex-larger-amplitude/notes/2026-12-08-ended-inventory-restoration.md): exactly27300 UTF-8 bytes, Git blobae1e7c36b39876d0dbb7c147a7454e5eeca1aa6a.
 
@@ -17,7 +17,7 @@ This page is navigation for the completed administrative journal. The fixed full
 
 The earlier native14 enumeration attempts reached their unchanged limits; native17's first source-injection attempt failed before its original subprocess. Native19's oversized-log read incident and the later exact small-log recovery remain explicitly recorded in the full journal. These histories are not reclassified as successful executions.
 
-**RET50 remains unchanged.** Its generic consumers still require investigation; successful validation of an exact inverse is not permission to substitute an unreviewed consumer contract.
+**RET50 partial identity normalization, 2026-12-09:** only exact_delete_candidates(19 rows), retained_complete_notes_and_proof(5) and retained_complete_prior_input_records(4) use the existing metadata codec. The11 source_records remain literal, so their generic consumer contract is unchanged; every scientific field,12 complete inputs and19 recipes is unchanged. Native19's specific-term audit is retained; no global absence of generic consumers is claimed. The whole71772B representation restores the original81677B byte for byte, SHA256 d73656d96c9890d4a41a7f9746eccd8c95aa5e57f22226e629cccb175c2d91ca, Git036ffb9d1c945d585fdb745113ae75d69f34f0cd. The reader now leaves already-literal arrays unchanged before its existing full-original guards. Net9870B saved before documentation; no scientific budget rerun or new data retirement.
 
 Native21 pure validator: bb7f64381fe56743d46ea86bd9f4b3f328537288,12941B. Readers were published first57e6e8386619cdee40463f5293ff584a89706e46 and1976da83e4c877869229419f41308eed90eff86e, then RET53d16a8707cdc467786a37dd52950bd8ae0bdf8767. Its complete normal restoration layers are69611/71579/94825B with every Git/SHA256 identity in the archived full entry. All five frozen source-audit budgets retained their actual hit lists and hashes; the new10866-source, three-specific-term audit returned zero. Generic candidates was never claimed globally unused.
 

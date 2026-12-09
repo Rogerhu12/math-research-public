@@ -275,3 +275,7 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 2026-12-08 23:34:37 UTC / Astra-larger-6b811939-20261207：R1455已证明同一闭族D<2.666857、reach≥.281、材料比>.234357与像变，帽/腰柱同g而全肩失败；完整原预算一并登记，继续求整g。
 整理已结束行政重复文字，完整前本1ff7保留；改课题外current-rules/publish-note workflows以实际pull、报总字节并用普通终端git提交。23:17限流后继续新肩与完整旧帽接口，未停止研究。
+
+- 2026-12-09 R1456: full equal-axis closed movie D<3.06,reach>=.308,material/D>.204248,image motion; whole shoulders still fail. Complete original nine/75-control budgets retained, pure49c955/0589029.
+- 2026-12-09 RET50: only3 completed identity tables normalized; source_records/science literal, whole81677B exact inverse. Reader accepts literal arrays; no original scientific budget rerun.
+- 2026-12-09 Publication workflow now accepts a whole logical small-file blob with byte/Git guards and records actual UTC date; atomic topic-size check. Actual pull251e7f007a3cb716a510a68d7fec104bdf30de3b at2026-12-09 00:07:02 UTC, run48192924705; three rule diffs empty.
