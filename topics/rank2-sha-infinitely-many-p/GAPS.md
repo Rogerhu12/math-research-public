@@ -1,11 +1,11 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1530 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1531 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
 
-## R1524–R1530：当前继续推进的固定输入
+## R1524–R1531：当前继续推进的固定输入
 
 R1524 将原全纯迹准确下降到三个固定四次有理映射
 $$
@@ -50,6 +50,19 @@ $$
 $$
 两支在取常数前分别用 $v^p$、$v^{p-1}$ 商环，因而普通的唯一顶分母不损失所保留的整精度。惯性移动 Cartier 零纤维已通过特征零截断 ODE 和固定二挠点留数完全消去。**尚须对这个固定表达式证明无穷研究素数的非消。** 这里 $\langle F\rangle_s=\operatorname{Res}_{s=0}F\,ds/s$；$ds/s$ 是加法均匀化的核，不能未经证明换成代数坐标的常数项或代数 de Rham 周期。[R1528完整证明](results/R1528-six-fixed-rational-functions-read-the-original-value-modulo-the-fourth-power.md)
 
+R1531 给出原完整角权的第二种精确读取。$E[p^h]$ 上 $\operatorname{Tr}/p^h$ 是完美整配对，归一辛 Weil Fourier 是整对合。对固定 Néron 参数中的加法矩阵
+$$
+K_m(i,j)=[t^iu^j]G_s(P(t)+P(u))
+$$
+其行列式高度为 $O(m^2)$；当 $m=p^{2h}$，惯性约化亏恰为 $4$（$s=5$）或 $6$（$s=1$）。这些首阶由原 primitive Gauss 和绝对收敛 Hecke 值证明非零。有限平坦商环的完整 Smith 因子另为一个零、$j-1$ 个 $p^h$、其余单位，但它与固定 Taylor 截断只在模 $p$ 同格。
+
+对原平滑 Robert 对数导数 $J$、二层真权 $W=\binom{j}{2}$（非单位标置零），有
+$$
+\widehat W=W-\bar w+p^2\bar w\,1_O,\qquad
+\frac1p\sum WJ=\frac1p\sum W\widehat J .
+$$
+两项修正由 $J(0)=\widehat J(0)=0$ 精确消去，右侧是同一完整旧标的固定 Kronecker 有理函数读数。任深 primitive 角权亦自对偶，低层修正已有公式。**当前继续把真实 Teich 平均和深层整除放入固定算子的矩阵，并支付高度、生成条件与非零；不能把上述常数亏或别的首系数直接当成原角读数非零。**[R1531完整证明](results/R1531-the-complete-original-angular-weight-under-integral-elliptic-fourier-transform.md)
+
 R1527 另提供同一个固定非挠端点 $Q$：两原完整微分 $G_1\nu,G_5\nu$ 的对数原函数在 $Q,[\omega]Q$ 的 $2\times2$ 矩阵，对每个充分大的研究素数都非退化。证明用四个固定有理函数、一处额外固定极的非零赋值和 $p$-adic analytic subgroup theorem。全微分还满足 $\mathcal C(G_s\nu)=G_1\nu$，而 $G_1\nu$ 在原点的准确阶为六；在原 Néron 参数中，积分首个 $p$ 分母严格位于次数 $7p$。**此非挠端点的额外 ramification 和 $7p$ 位的不同权仍须与原 Robert 导数比较。** 它们给真实非零输入，没有直接给原 $T_p$ 的第三、四位。[R1527完整证明](results/R1527-two-original-logarithmic-primitives-at-one-fixed-mordell-weil-endpoint.md)
 
 R1529 已在两个固定 $\mathcal O_K$ 独立的点 $Q_1,Q_2$ 上保留**原 Kato Robert 函数**的完整数组。对充分大 $p\equiv-1\bmod360$、$m=p^{2n}$，在 $L_0=M(E[m])$ 上两除点纤维的联合平移群为 $E[m]^2$；每个纤维的 $648m^2$ 个值分别有单位乘置换的赋值矩阵，故在 $L^\times/L^{\times m}$ 中自由。它们的非单位素位还落在同一个固定有限集合内。对平移置换模 $F_i$ 及增广理想 $I$，
@@ -58,6 +71,13 @@ $$
  \longrightarrow\mathbf Z/m\longrightarrow0
 $$
 恰为 $\kappa_m(Q_i)$，而 $I^2/I^3=\operatorname{Sym}^2E[m]$。因此带原旧标的一次、二次非零权确有非幂证书。**仍须把这个非挠纤维的证书接到原纯 torsion 导数。** 普通平移 norm 杀掉增广部分；仅有全阵非幂或非零对数，没有给原 $p$ 处读数的赋值上界。[R1529完整证明](results/R1529-full-robert-arrays-on-two-fixed-mordell-weil-fibres-and-their-kummer-quotients.md)
+
+R1529的补证还保留了普通norm丢失的分级：对 $P\in I^d$、$d=1,2$，
+$$
+\mathcal N_H^{(d)}(P\theta(A'+X))
+   =\theta(A'+Q_i)\otimes\bar P \pmod {I^{d+1}}.
+$$
+原检测位使每个非零分级标仍非零；每个完整纤维的准确 $p$-adic logs 亦代数线性独立。但首因子仍是 $\theta(A'+Q_i)$，Huber–Kings 的非挠 Kummer extension 没有给原 torsion specialization；准确 log 非零也没有给随深度的赋值上界。
 
 R1525 引入真正保持原曲线的另一表示族：令 $\nu$ 为七环类塔中的纯七幂角色，
 $$
