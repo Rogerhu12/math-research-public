@@ -27,7 +27,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-原332段物严过全管和双宏，初末面积却迫任注册共同误差$>.02136097547$；只改逐时尺度的[等面积基线](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md)在15/318段分别严失焦与有序弦门。[释放初实体第五步](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)给真正新的等面积整族，$D_0\le10713999/4194304$，末两签$>.36253632/.43603272D_0$，去标$>.22348450$绝对。连续324个未改原片的最严新管利用$<.930533$，其完整证明已转入新物。前8个改变的原片也全严过（48340709936，73892焦胞/1280543双足盒、零余），全时精确等面积、嵌入、管与双宏同物齐备。完整正张量独立采样误差为.687907。真实全部位置模的96/256步与重拟共享靶得.685564；该新物的整管另付。1 ppm与固定精化仍欠。
+原332段物严过全管和双宏，初末面积却迫任注册共同误差$>.02136097547$；只改逐时尺度的[等面积基线](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md)在15/318段分别严失焦与有序弦门。[释放初实体第五步](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)给真正新的等面积整族，$D_0\le10713999/4194304$，末两签$>.36253632/.43603272D_0$，去标$>.22348450$绝对。连续324个未改原片的最严新管利用$<.930533$，其完整证明已转入新物。前8个改变的原片也全严过（48340709936，73892焦胞/1280543双足盒、零余），全时精确等面积、嵌入、管与双宏同物齐备。完整正张量独立采样误差为.687907。真实位置模96/256、正材钟32/256后释放初末世界，16/256获同网.672666；新D、双宏另证，整管另付。1 ppm与固定精化仍欠。
 
 ## 共同完成门
 
