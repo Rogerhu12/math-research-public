@@ -74,3 +74,5 @@
 - [R1489](results/R1489-closed-inverse-angle-spheres-with-exact-rank-one-remainder-and-tubes.md): global analytic actual positions with exact rank-one Gram excess;SAME R1484mother hasfull-time reach>=.772 forpuree<=.04/mixede<=1/32. Fullpole/normalmapproof,4correctedcovers andalloriginal36cases retained;common-g macromovieopen.
 
 - [R1490](results/R1490-actual-bf5e-ruling-response-with-independent-rim-poses.md): SAME actualBF5E nonradialrulings detecteverycompactradialmetricvariation,evenwithindependentrimposes/clocks;strictwordwitnesses and128-bitall-angleweak-responsebound. Newcapshapes/fullBVP remainopen.
+
+- **R1492** [Three exact finite endpoint pairs](results/R1492-three-finite-endpoint-pairs-with-continuous-diameter-and-material-bounds.md): continuous initial diameters<1.54/1.544 and full-E(3) material>.2D0; all-time common metric and tube remain open.
