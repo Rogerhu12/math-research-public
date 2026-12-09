@@ -18,6 +18,15 @@ $
 $
 两个signed根、全部prime-to-$p$ contents、旧三处Euler因子和原未细分球向量均保留。其微分无超奇异环带留数；在proper modular cohomology的完整原 $f_{300}$ 旧分量中，右边就是整个类，不留额外unit-root方向。每个Fourier系数还等于原 $E_{225}[p]$ 固定端点上的实际除点范数相对积分之和。单个绝对 $d\log$ 在穿孔椭圆曲线上只有Tate斜率一，不能丢掉端点后替代这个比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
 
+**惯性高度与通常有限性的反向也已补齐。** R1493在全部良好惯p证明指定混合高度不在任何有限代数对数线性张成中；其Mordell–Weil反循环配对非退化。真实signed Bockstein与几何高度只在至少一边strict的地方比较，已足以证明已知两维 $F=K_p$ 子空间非退化；额外Sha方向仍被保留。对充分大适用惯p，
+$
+A_p\ne0\quad\Longleftrightarrow\quad
+\operatorname{ord}_{t=0}\mathscr L_{225}=2
+\quad\Longleftrightarrow\quad
+\#\Sha(E_{225}/\mathbf Q)[p^\infty]<\infty .
+$
+这使惯性投影也成为双向判据，尚须证明无穷多个研究素数通过它。[R1493](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)
+
 现在惯性路线要付的是这一**原分量**对无穷多个研究素数非零，或把它与已知非零混合高度的真实标记扩张连接。超收敛源本身非零、相对路径的存在、适用素数正密度均不单独完成任务。普通路线同时继续检查原测度在实际Igusa塔及有限CM分支投影下的条件零是否保持；任何尚未付清的真作用或共同相位都不得作为已证输入。
 
 ## 一、普通原导数已成为精确的通常有限性判据
