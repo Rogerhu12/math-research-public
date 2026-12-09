@@ -29,7 +29,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## B global：完整变弯曲腰与全闭指标
 
-[真实宽倒坡](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)在r=1截原落坡，至原第九层止。83247个有向胞给整新头笛卡尔二喷<2380.111、子午加速度<1815.229；按原末存截面重新归一，第九层后504段及无穷末端二喷<7.475。原尖头加速度>500000。全闭固定g与真宏仍缺；常w台的四次响应由f=ar+b的截距b决定。
+[新自由柱腰整球](results/R940-an-inverse-designed-polar-height-mode-and-both-horizontal-components-close-on-a-free-cylindrical-waist-with-a-directed-whole-tube.md)有显式正则极二次高度场与两水平分量。48394197638全16384帽胞给D<2.156281、|κ|<2.829408、N·F>.80239284，整球reach≥.35。闭腰一阶非刚且A_R>.07；非线性整帽、同相双宏及冻结精化仍欠。 [前一真实倒坡](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)保留其整尾二喷证明。
 
 ## C exact jet extension
 

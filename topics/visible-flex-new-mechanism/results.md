@@ -429,3 +429,5 @@
 - [新80/256闭环的真实端点、直径与调和能量界](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - [Γ20有符号整盘连接、极点三架及双积分Gram界](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。实边竖法全负，极点为正；独立世界与焦尚超预算。
+
+- [新自由柱腰整球](results/R940-an-inverse-designed-polar-height-mode-and-both-horizontal-components-close-on-a-free-cylindrical-waist-with-a-directed-whole-tube.md)有显式正则极二次高度场与两水平分量。48394197638全16384帽胞给D<2.156281、|κ|<2.829408、N·F>.80239284，整球reach≥.35。闭腰一阶非刚且A_R>.07；非线性整帽、同相双宏及冻结精化仍欠。
