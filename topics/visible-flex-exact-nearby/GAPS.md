@@ -1,12 +1,21 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 16:12 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 17:04 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
 | 1. 闭面、精确等距、全时嵌入与空间 $C^2$ 连续 | 求得一张完整、正则、三重对称的静态原 Gauss 零面，具有同一径向度量、同时植入的两个水平开圆盘及两边的完整 Cauchy 拼接。在这张面上一次选定共同的空间和材料相位，才能构造所有 $t$ 的等距嵌入。 |
 | 2. 真握、可见位移与全刚体分离 | 在这张面上执行 R473 的握持相位构造，在共同静止的开片内安装 R576 的三个不等标记。须同时兑现 $\operatorname{diam}F_0(H)\ge .2D$、固定握持状态下的整像 Hausdorff 位移 $\delta_{\rm hold}\ge .05D$，以及允许反射的全欧氏配准量 $\delta_E>0$。 |
 | 3. 全时 reach | 将静态解放入 R494 的加权一阶两项各 $\le2.5\,10^{-5}$ 及 Hessian 误差 $\le.23$ 的管内，并满足两端捐献领、曲率和支撑条件。已有证明据此给全时法向层和 reach。 |
+
+
+## 2026-12-09 17:04：已成联合外部，完整零与同族门继续
+
+[联合材料/光学七组](notes/2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.md)已在同一原物理Schur里消14942真实迹（7477正/7465负，原11377真包含），余 **76374=76371慢迹+原三控制**。两原帽/双时间/所有内部角频/角mean/原无限P、完整控制规范和phase反馈仍在；raw外部逆<50、R619图范<51.091535。另一个余76396方案raw<14.286。两套的完整7×7门和四实际列表由独立复算与实际CI48354891718全部通过，源及五输出逐字节SHA256相同。**这些估计不能代剩余有限矩的逆。**
+
+新闭C²高双列全五强带已经直接定价；真实中间两带<2.6141254e7/3.5726948e7（单位Euclid系数）。原X/Y的新ray K′+>.00007808559、K′−<−.00039483141，以及六原物理高行均已完成，但未形成新完整Schur。新BK四载和连续Z必须用同新场、同原控/双gauge/phase重组；内部I两端面和typed→raw独立角项不能略。原弱代表的y只属旧trial。
+
+新c比较仍在实际运行，全纯V六二/八三已成而联合补场/高/参数反馈未成。整个uniform强Gauss球、原raw零/aux消除与同g全时族保持待证。宏观几何输入必须落在这同一零上，所有门不能用不同对象拼接。下一主量化工作为更低角频的完整传播与全有限矩、实际新低回代和统一非线性。
 
 
 ## 2026-12-09 16:12：新场接口已经具体化
