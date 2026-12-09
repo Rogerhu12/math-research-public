@@ -1,0 +1,23 @@
+{
+  "decimal_precision": 220,
+  "first_cell": 1,
+  "last_evaluated_cell": 7,
+  "cell_right_derivative_factor": "0.01",
+  "long_ramp_factor": "0.01",
+  "positive_cut_radius": "0.985",
+  "initial_bridge_length": "0.0001",
+  "join_quadrature_panels": [
+    96,
+    192
+  ],
+  "head_geometry_panels": 1024,
+  "height_gauss_order": 32,
+  "priced_head_cells": 3,
+  "field_core_panels": 512,
+  "field_ramp_panels": 128,
+  "proposed_outer_flat_circle": "1.45",
+  "proposed_normal_radius": "0.4",
+  "fixed_original_polar_profile_run": 48315338222,
+  "infinite_low_mode_cone_result": "R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md",
+  "scope": "Genuinely new wide physical head at d1=3; every finite prefix and geometric value must be recalculated. The straight falling germ is exact. No old finite-tail or modified-lid geometry certificate is transferred."
+}

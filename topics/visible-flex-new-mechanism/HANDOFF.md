@@ -23,6 +23,8 @@ Whole reference 48315338222 has directed κ<2.428959, h<2.523365, old shell r=.4
 
 [The actual 89-step world](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md) and its [ten true height corrections](results/R940-coupled-true-modal-and-height-corrections-retain-a-residual-and-an-expensive-outer-field.md) are retained. Latest48327591992/J148386855140/art16298412811 still has true normalized residual−5.10e−7/3.11e−6, h2.5499664; full forward cut p/f3.955009/8.929073, normalized cut heights−1/.8526. New r940_match_the_actual_flat_tail_by_two_sided_interior_polar_shooting.py starts at those exact21 controls, checks actual derivatives and matches from both ends at an interior radius, then rechecks. No full geometry or exact kernel has been inherited.
 
+A genuinely changed input now starts with d1=3 at r=.985, where the old straight fall has exact ν=.03. Its physical first cell is broad; the new entry and all finite joins are recomputed by r940_compute_the_wide_first_morse_cell_and_its_actual_physical_tail.py. Proposed outer circle1.45/pipe.4 uses the actual radius–height correlation; no continuous geometry or modal matching is claimed before its own checks. The n≥7 cone proof remains applicable because the λ ratios and deep construction are unchanged.
+
 C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual source/run/output hashes, failed inputs and exact metadata recovery are retained in [the complete preceding H](notes/2026-12-09-handoff-before-the-coupled-true-polar-height-correction.md) and its archive chain. Full common g, all-time pipe/macro and frozen meshes remain missing.
 
 ## B global：完整变弯曲腰与全闭指标
