@@ -21,6 +21,8 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [56物/89层实际](notes/2026-12-09-the-actual-fifty-sixth-world-and-eighty-nine-comparison-layers.md)48238514602/J148079496947/art16255579714，配对f51620e5+1342f1b8/state9e72ee82；D9.41372873355/r.94137287335，五真步。1174224独立Gram.1145482633/焦1.003900799仍失败，35910永久足；末锥MaxTime33迭代、8α全拒。[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)48244768426仅找父工件名失败、0科学，现按实际名/回执修复，只接56/89；1200s/锥、四步/3900s入口，新797×1583+.583，旧全部足/门保留。
 
+新极腰诊断仅复原同一56/89配对，逆五点、积四条真物路径，64/128/256段16点Gauss；不重跑旧PDE/锥/全银行。只判当前比较极点及同径轨道的数值极距门，未以数值求积冒充严格下界。长锥恢复已实际运行48247543299。
+
 [全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
 
 [整理想硬区直径](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/J148101667558/art16256319297，源7b4d8fd4，整柱和两真肩至z9/20严格D<8.862209<8.9。半径用16384胞旧ΓTaylor新计，M303位移预算5963949/400000000；未借当前舍入外帽或闭体。旧宿主三trigger空、恢复器缺父effective文件的0科学失败均已记，改取真父原配置blob后首次实算成功。

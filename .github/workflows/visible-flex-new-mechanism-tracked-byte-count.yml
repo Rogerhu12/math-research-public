@@ -1,5 +1,5 @@
 name: Read the exact tracked visible flex topic byte total
-run-name: Read actual tracked bytes after the first thirty-nine interior core cells
+run-name: Read actual tracked bytes after the true hard-region proof and new whole-surface candidates
 on:
   push:
     paths:
