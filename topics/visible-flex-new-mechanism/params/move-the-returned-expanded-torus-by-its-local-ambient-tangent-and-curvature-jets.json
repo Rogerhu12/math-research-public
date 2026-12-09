@@ -1,0 +1,12 @@
+{
+  "physical": 48241234598,
+  "world_artifact": 16255950421,
+  "selected_comparison": 48244742795,
+  "selected_artifact": 16256850267,
+  "phases": 241,
+  "materials": 2125,
+  "knots": 13,
+  "metric_templates": 12,
+  "focal_templates": 8,
+  "work_radius": 0.955
+}
