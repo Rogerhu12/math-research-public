@@ -360,3 +360,19 @@ Apply the full ordered endpoint argument (11)–(12) to (19), using \(\widetilde
 The [mean-inclusive rational verifier](2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs) at commit f94fa15396c5d03e85ce163ab162f6161eda453d checks 23 strict rational gates. Besides the complete physical and ordered-history gates, it verifies the actual zero amplitude, its sector, both transformed height bounds, and the full sawtooth estimate. The proof used the exact original beta law and original \(W_0>.63\); the mean columns were not replaced by artificial constant solutions.
 
 The remaining interface is to the actual material-leaf maps, the rest of the optical path, both original boundary graphs and the full finite matching operator. The all-angular relative increment established here is local to the stated genuine northern optical collar. A high inverse for this relative increment still does not assert that the complete Gauss boundary system or its strong nonlinear equation has been solved.
+
+
+## 7. Independent execution of all complete certificates
+
+After the all-angular extension, run 48314155030/job148338933150 executed the original buffered verifier, the nonzero verifier, the full mean-inclusive verifier and the wide physical rectangle verifier in one fresh partial checkout. All four passed. The runner performed an actual pull at 2026-12-09 13:36:36.675610 UTC, HEAD bd5fd60bbe92c1261ab4e16f7d3f3487f9dc77ba. Root personally read that receipt and both unchanged instruction blobs.
+
+| Complete source | Git blob | SHA-256 | Result |
+|---|---|---|---|
+| Buffered relative Cayley | 71f323b61519ba8423c0ce3119217d6810e1ea09 | df76a956574e867dd58ff21f754a341fed7c3d63c23fe7e36ba8e845369850f7 | 23 exact gates |
+| All nonzero relative increment | c38d34916b984b705cd1ed9733e4539285f28012 | 7cc8b2e154e07fb6180ca03f15dcfe03af69c5a4e53faf905dcf899e4600d1e3 | 19 exact gates |
+| All angular relative increment | 75cbe8c227e2fb0b9c842ab7e3e6e0407d473106 | 225d25581b985c8256eb50dd5d59a89e351e50342b986a1bee15f68137b9c38a | 23 exact gates |
+| Wide physical Jost rectangles | c69afff9b03e95e8cb9ffb40584d99045f3ecf23 | 1535b871744f80ee0d732a2c58741d7208875afa285395ccd2153093c7d4622d | All scalar gates and four original Q160 exterior masks |
+
+The four source files, full outputs and receipt are artifact 16290368794, ZIP SHA-256 cfc2f3d868f76dfb546b4227aa57af4435c144743accf0dc5e422bf4e027cc9e, retained through 2026-12-16. The workflow is pinned at 22ec5939184b8ef6445bcb175f3d78cb476aa98d. The actual three all-angular inverse bounds were again 2.195, .930 and .650. The [separate wide-contour result](2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.md) reproduced its full 83642, 84958, 84548 and 84257 complementary-magnitude counts without changing their physical ports. This execution verifies the displayed complete scalar and sieve calculations; it does not expand the respective operator scopes.
+
+The mean-inclusive proof and its 23-gate source were also independently read and executed before this runner result was consumed. That review specifically checked the actual zero-frequency beta branch, the unit-height comparison convention, the exact \(\Sigma\)-preserving similarity, all zero Schur rows and columns, and equality (23) for the original outside operator.
