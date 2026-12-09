@@ -1,0 +1,216 @@
+name: R634 signed physical midpoint modes and retarded material action
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-physical-midpoint-seeds.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_physical_midpoint_seeds.py'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+jobs:
+  seeds:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+        packet: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load numerical and original source prerequisites
+        run: |
+          python -m pip install -q numpy scipy mpmath
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          base=Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          sources={
+            'r634_physical_midpoint_seeds.py':'5695b78bbdd51da94e9bbb398ba66ed75e7445af',
+            'r607_negative_wave_trials.py':'3b22c8d7f69298aa211b40323406d3c2ce9ccee8',
+            'r623_adaptive_cap_wave.py':'21d04b4978f13f7029371480389a232cdb7eb295',
+            'r623_adaptive_reference_residual.py':'1f19ddcbdb53c688994478cacf94a0a4b9cd89b7',
+            'r607_negative_wave_reference_residual.py':'b3971a1bd7b118c5a537c09a6c3de15431c1e859',
+            'r607_south_physical_dtn.py':'86e187b0b8e8927456aad890191a6957d1dea7cd',
+            'r623_actual_body_transfer.py':'8ebc77e9a6578db59ffc5010572b2696aafa5a40',
+            'r633_new_meridian_native_actions.py':'385f13d74e534d927ba79b6495bcd8a36b2c9434',
+            'material_terminal_all_radial_recovery.py':'2836334b638b8b1f127d444191107614d661ce81',
+            'r623_verified_cap_synthesis.cpp':'514b141c809b6931f62a69d9d1ab48156e1fa523'}
+          for n,want in sources.items():
+              got=subprocess.check_output(['git','hash-object',str(base/n)],text=True).strip()
+              if got!=want:raise ValueError((n,got,want))
+          PY
+      - name: Download the original signed cubic coefficients
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48218474371'
+          artifact-ids: '16244027785'
+          path: work/original
+      - name: Download the full geometry and both positive-ground continuations
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48179768720'
+          artifact-ids: '16225684784'
+          path: work/actual
+      - name: Shoot and verify both canonical slots of this real Fourier packet
+        env:
+          SIDE: ${{ matrix.side }}
+          PACKET: ${{ matrix.packet }}
+        run: |
+          python - <<'PY'
+          import os,pathlib,subprocess
+          base=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          w=pathlib.Path('work').resolve()
+          bank,=list((w/'original').rglob('material-eight-shard-0-47927124421/rows.bin'))
+          geom,=list((w/'actual').rglob('full-material-coefficient-budgets.json.gz'))
+          subprocess.run(['g++','-std=c++17','-O3','-fPIC','-fno-fast-math','-ffp-contract=off','-shared',
+                          str(base/'r623_verified_cap_synthesis.cpp'),'-o',str(w/'synthesis.so')],check=True)
+          subprocess.run(['python',str(base/'r634_physical_midpoint_seeds.py'),str(bank.parent.parent),str(geom),
+                         str(w/'synthesis.so'),str(w/'packet'),os.environ['SIDE'],os.environ['PACKET']],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-midpoint-${{matrix.side}}-${{matrix.packet}}-${{github.run_id}}
+          path: work/packet
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+  action:
+    needs: seeds
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load numerical and original source prerequisites
+        run: |
+          python -m pip install -q numpy scipy mpmath
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          base=Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          sources={
+            'r634_physical_midpoint_seeds.py':'5695b78bbdd51da94e9bbb398ba66ed75e7445af',
+            'r607_negative_wave_trials.py':'3b22c8d7f69298aa211b40323406d3c2ce9ccee8',
+            'r623_adaptive_cap_wave.py':'21d04b4978f13f7029371480389a232cdb7eb295',
+            'r623_adaptive_reference_residual.py':'1f19ddcbdb53c688994478cacf94a0a4b9cd89b7',
+            'r607_negative_wave_reference_residual.py':'b3971a1bd7b118c5a537c09a6c3de15431c1e859',
+            'r607_south_physical_dtn.py':'86e187b0b8e8927456aad890191a6957d1dea7cd',
+            'r623_actual_body_transfer.py':'8ebc77e9a6578db59ffc5010572b2696aafa5a40',
+            'r633_new_meridian_native_actions.py':'385f13d74e534d927ba79b6495bcd8a36b2c9434',
+            'material_terminal_all_radial_recovery.py':'2836334b638b8b1f127d444191107614d661ce81',
+            'r623_verified_cap_synthesis.cpp':'514b141c809b6931f62a69d9d1ab48156e1fa523'}
+          for n,want in sources.items():
+              got=subprocess.check_output(['git','hash-object',str(base/n)],text=True).strip()
+              if got!=want:raise ValueError((n,got,want))
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r634-midpoint-*-${{github.run_id}}
+          path: work/pieces
+      - name: Evaluate both ordered matrix sweeps and validate their transpose
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_physical_midpoint_seeds.py join work/pieces work/action
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-signed-material-actions-${{github.run_id}}
+          path: work/action
+          if-no-files-found: error
+          retention-days: 7
