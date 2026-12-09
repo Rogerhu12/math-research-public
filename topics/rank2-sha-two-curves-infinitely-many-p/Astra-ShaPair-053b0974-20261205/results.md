@@ -779,3 +779,8 @@
 [完整证明](results/R57-two-hundred-third-supplement-canonical-unsquared-gaussian-lifts-and-fixed-relative-ideal-coefficients.md)；[精确整数checker](scripts/r203-relative-ideal-lift-and-oriented-valuation-cubes.mjs)。同一Qζ12整壳的正half-shell逐ideal给Eλ(q) modq=Bλ，E²=D且E自身为norm-one平方，无±选择。有限old weights经全单位校正给固定真ray cusps，73所有高valuation tails保留；固定F-period只作必要NV。每oriented Gaussian exponent及实际首系数有含零Euler的全一次乘积式。root/global全文独审，一次checker四q及73³完整立方通过。仍未得无穷study p供给。
 
 201另补同一G在全大split ray的unit证明，真实ε²两个Euler均核；没有删除新minor的其他处或Arch成本。
+
+
+## R57.204：两原纯盘序列及同一native形式群的五块子式
+
+[完整证明](results/R57-two-hundred-and-fourth-supplement-the-original-two-single-disk-series-and-a-common-native-formal-group.md)。同201真实v的全部old-label两方程分离出unshifted单轴Θ′读数，两个实际纯盘非零及自然边界完整付清；同一weight3 CM logarithm和两slot测度给普通处整native形式群。五块原shift经真实固定pivots、resultant和Nesterenko线性零估计得到J=O(L)非零子式，所选b及Gaussian u的成本均保留。每个非unit shell、完整cyclotomic lcm及所有嵌入的预算明列，未取得足以矛盾的净收益。root/global全文独审。

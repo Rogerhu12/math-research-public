@@ -185,3 +185,8 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 203消除两原有限乘积的平方根/符号歧义，并把完整每个oriented exponent写成固定ray-character Euler一次式。仍须在所有变化z、理想因子及old权求和后证明实际乘积的order下界；固定非零F周期或某个Euler一阶项非零不能代替。201共同分母unit已排所有大split的额外根，未控制实际numerator上界。
+
+
+## After R57.204: the five-block native minor is now proved
+
+The exact unshifted original first-moment reader, two nonzero pure-disk series and common native logarithm are proved. Five actual shifted blocks have a nonzero minor within J=O(L) for the given dilation, using a separately paid Gaussian scale. The full nonunit shell and all finite and archimedean costs are included. The cyclotomic common denominator may cost order LJ² log b, while the demonstrated good-prime gain is only order LJ log J. Prove a sharper bound for the same actual determinant or obtain a different original first-moment nonvanishing input. Neither the common-denominator upper bound nor a change from X shifts to logarithmic shifts may be used to claim a net contradiction.

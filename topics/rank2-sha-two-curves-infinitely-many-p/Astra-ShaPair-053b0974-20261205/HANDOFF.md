@@ -32,7 +32,7 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 
 ## 正在推进及准确缺口
 
-204：同201实际全部old labels、纯端共同Jacobi/Gauss测度与weight3 CM log的新native整格，五块非零minor线性首行界的完整稿已冻结，待root全文读及独审后发布；其现有总成本仍未净赢。206另算同一惯p负格，207试真正Bernoulli变换，未审部分不作已证调用。原九块矩阵有9(L+1)列，J+1≥9(L+1)，不能以新section数目直接删旧列。
+204已root/global全文独审：同201的unshifted原序列完整读取Θ′，同v高权NV及两实际disk自然边界已证；两slot原测度和weight3 CM log给全大ordinary的真实共同native整格。1+四primitive blocks在所选b、随后Gaussian u上有J=O(L)的非零原子式，Nesterenko仅用于实际weight3 form。非单位shell、全处分母和原shift成本均明列；cyclotomic共同Q可有L³logb成本，现有总账仍未净赢。206算同一惯p负格，207试真正Bernoulli/Mahler修正，未审部分不作已证调用。原九块矩阵有9(L+1)列，J+1≥9(L+1)，不能以新section数目直接删旧列。
 
 205：203真实one-column ideal/Asai比较及199完整order的θ<1矩，完整稿已冻结待root读；q-level真迹是否降固定old level与所有norm-line必须在正文中逐项支付，不能仅用away-q系数推全向量。目标仍是无穷不同p至少一个原一阶非零，或另一严格usual群见证；µ0、有限character非零、全Hasse超越、整体height增长均不替代该陈述。
 
@@ -49,6 +49,6 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 source68 run48287417296/job148245712762的两仓partial clone/literal pull成功，root11:08全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会四新增，私BSD三变化H全文及同原E219 R557–559全文已读。private compare截断不作全目录。下次actual截止12:04:09/12:05:56 UTC，source69拟11:45前请求；每pull后立即核README差异，请求/API读取不计pull。
 
 native11:05及11:35重试执行前仍失败。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。凭据仅CLI瞬时。201已推后issue secondary403，11:15:53同请求重试仍403；全部Git写退避后，11:36:03原请求成功，comment7549691755。未以换身份/端点绕限。本提交合并source69只读同步请求，实际pull仍待job收据。
-- api_fallback_checked_commit: aaed9f361ae07540849a864b1b673eba8fb6aa47
-- api_fallback_checked_utc: 2026-12-09 11:36:23 UTC
+- api_fallback_checked_commit: a860f7dca8e6b2900191045359a2bf52d46d5d26
+- api_fallback_checked_utc: 2026-12-09 11:42:10 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
