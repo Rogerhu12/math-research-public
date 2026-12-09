@@ -110,6 +110,11 @@ class Charts:
         old=lambda x:[u+b for u,b in zip(x,spline(x,self.ac))]
         mid=np.array([[float(v.x.mid()) for v in y]])
         init,_=pull(self.ac,mid);raw=invjet(old,y,init[0],'periodic comparison clock')
+        return self.eval_raw(raw)
+
+    def eval_raw(self,raw):
+        """Evaluate the true physical two-jet in forward coordinates after the nineteen material layers."""
+        e=self.end.e;t=self.t
         seed=self.end.f.charts(np.array([[float(v.x.mid()) for v in raw]]))[0][0]
         y=invjet(self.end.layers,raw,seed,'nineteen periodic layers')
         q=list(y)
