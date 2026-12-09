@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## C exact jet extension
 
-[三步全形与有向端界](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：E3 的 $D_0\in[9.52454151,9.54346766]$、$\delta_{\rm mat}>2.9141271,\delta_E>1.1975404$。97相/1612站峰log .155625、RMS .055081；另24时峰 .150711。中时有两组真弦排工作半径 .955，实际 $D_0/10$ 尚待判。已接121真时全物/共g锥48226087669，并建[隐式注册完整二喷](results/R940-inverting-the-actual-normal-coordinate-map-gives-both-derivatives-of-the-centered-signed-distance-registration.md)。真全管、共同g一ppm及固定精化仍欠。
+[三步121时全物](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：F1/F2/F3峰log .151884/.149795/.153783，分布RMS终 .0494134，工作半径.955的焦率1.0004131。三物严格 $D_0\le9.54924265,\delta_{\rm mat}>2.89373969,\delta_E>.98614643$。从F3接[全初仿射与真实宽度](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md)，5382物理/162共g列，含15原生中时二喷，已触48229319216。全时真管、共同g一ppm及固定精化仍欠。
 
 ## D cap　Bour 闭环的全局共同度量
 

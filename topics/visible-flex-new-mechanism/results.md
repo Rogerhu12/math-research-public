@@ -503,3 +503,5 @@
 - [Centered signed-distance registration with its genuine two material derivatives](results/R940-inverting-the-actual-normal-coordinate-map-gives-both-derivatives-of-the-centered-signed-distance-registration.md) — normal-coordinate inversion for the updated torus fields, including the six independently located signed-distance feet.
 
 - [五步环面的世界共形变换、整面积归一和两标记模数的物理修正](results/R940-special-conformal-world-changes-on-the-five-step-torus-preserve-marked-periods-and-can-be-renormalized-to-one-physical-area-throughout.md)。同一新物的独立焦误差触发了全局几何修复。
+
+- [Releasing the initial affine world under a directional difference-body certificate](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md) — the complete torus update includes every first-time linear coefficient and checks both actual marked endpoints.

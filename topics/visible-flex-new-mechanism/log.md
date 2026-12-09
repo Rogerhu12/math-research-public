@@ -313,3 +313,5 @@ C：48225271587/J148035291033/art16248305414 闭完整方向树，E3 的 $D_0\in
 - 2026-12-09 04:36 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实返48225016827全65536末胞、未决0，Gram≤4.70835e−11但加权源≤.833152；保存实际回执并识别深度绝对矩先于差分的放大，续精确先差分，复用DFT。入口实际另登记。H全文归档且只压A。#65末40304:18:54，04:30:55后根唯一探恢复，根/题README原blob同，native双pull持续。
 
 2026-12-09 04:34 UTC　安装在新环面的两项真实模数导数把独立网格的整期差从 $.00022856$ 缩至 $2.055\cdot10^{-7}/6.621\cdot10^{-7}$。十个物理步后双签实测 $.30341/.46666D_{\rm cap}$，焦比 $1.00189448$ 要求交换活动足。已保[源、参数、回执及同物量词](results/R940-special-conformal-world-changes-on-the-five-step-torus-preserve-marked-periods-and-can-be-renormalized-to-one-physical-area-throughout.md)。新的连续材料图与真实谐坐标链式导数另存，不把它们当成已通过的共同度量。
+
+C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终态](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)；末峰.153783292、分布RMS .049413443、工作焦率1.000413096。48226838390/J148040544798/art16247669918 的15个真实normal-chart材站和120个区间根已付。真实F3接全初仿射变形/原局部/共g联解48229319216，新增完整宽度门和30个两号接触锥。
