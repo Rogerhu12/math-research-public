@@ -170,5 +170,5 @@
   "control_trust": 0.004,
   "stages": 5,
   "inner_steps": 10,
-  "history": "Run 48242489683 stopped before evaluating any original feet, derivative, objective or step at a bit-comparison of repeated floating-point development of the rejected earlier shape. Restore the stored exact position and radial traces for active-point discovery. New solutions start at the actual 51st parent."
+  "history": "Run 48244691429 recovered the stored contact traces, with repeated development differing by 4.44e-16. Its full gradient audit saw 2.0296e-6 at a 5e-7 difference step before any solver step. Retain physical displacement before world addition, differentiate the same single function without subtracting nearly identical absolute coordinates, and audit multiple step sizes under the original gate."
 }

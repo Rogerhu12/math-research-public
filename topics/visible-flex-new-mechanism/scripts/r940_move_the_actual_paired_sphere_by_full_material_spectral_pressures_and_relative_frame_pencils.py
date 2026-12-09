@@ -123,6 +123,21 @@ def ranked(W,f,m,n):
     iv=np.linalg.inv(np.linalg.cholesky(g));ev=np.linalg.eigvalsh(iv@sf@iv.transpose(0,2,1))
     return np.unique(np.concatenate([np.argsort(row)[-n:] for row in [eg[:,1]-1,1-eg[:,0],m.r*abs(ev).max(axis=1),2*np.linalg.norm(W[:,0],axis=1)-m.D]]))
 
+
+def relative_traces(m,state):
+    # Preserve the new displacement itself before adding the large absolute
+    # world coordinates. Converting back by subtraction loses tiny Hessian
+    # loads in the closest pair of saved radial Hermite knots.
+    z,za,pos,neg,abase,da=state;c,cp,cpp=m.c,m.cp,m.cpp
+    P,C,V=pos[0],pos[1],pos[4];S,D,U=neg[0][::-1],neg[1][::-1],neg[4][::-1]
+    mul=lambda A,x:np.einsum('...ij,...j->...i',A,x)
+    a=mul(C-np.eye(3),abase)+mul(C,da);b=mul(D-np.eye(3),abase)+mul(D,da)
+    out=np.zeros_like(m.W)
+    out[:,:,0]=(1-c)*P+c*S
+    out[:,:,2]=(1-c)*V+c*U+cp*(S-P)
+    out[:,:,5]=(1-c)*a+c*b+2*cp*(U-V)+cpp*(S-P)
+    return out
+
 def pull_controls(m,cache,gx,gv,gh):
     from relative_frame_world import adjoint
     z,za,pos,neg,abase,da=cache
@@ -196,7 +211,7 @@ def main():
     # Keep it only to identify active rows; start the actual solve at the original parent.
     p=np.zeros_like(p)
     def objective(p):
-        W,state=m.actual(p);pp=p[m.nframe:].reshape(2,3);delta=W-m.W-m.polar@pp
+        W,state=m.actual(p);pp=p[m.nframe:].reshape(2,3);delta=relative_traces(m,state)
         subsets=[v[1] for v in groups]
         Ws=[W.reshape(-1,6,3)]+[j.at(m,delta,p) for j in subsets]
         fs=[np.broadcast_to(m.f[:,None],W.shape[:2]).ravel()]+[j.f for j in subsets]
@@ -212,7 +227,7 @@ def main():
         pd=m.pole[1:3]+pp;D=pd@pd.T-np.eye(2);val+=.01*np.sum(D*D);gp+=.04*D@pd
         return val,np.r_[gf,gp.ravel()]
     def price(p):
-        W=m.actual(p)[0];delta=W-m.W-m.polar@p[m.nframe:].reshape(2,3)
+        W,st=m.actual(p);delta=relative_traces(m,st)
         rows=[m.energy(p,True,supplied=W)[0]]
         for full,_ in groups:
             _,_,a=global_pressure(full.at(m,delta,p),full.f,m.r,m.D,m.orient,m.P)
@@ -221,7 +236,7 @@ def main():
     def emit(k,x):print(k,json.dumps(x,allow_nan=False),flush=True)
     val,J=objective(p);rng=np.random.default_rng(931);v=rng.standard_normal(len(p));v/=np.linalg.norm(v)
     fd=[]
-    for eps in (5e-7,1e-7):
+    for eps in (2e-5,5e-6,1e-6,5e-7,1e-7):
         h=(objective(p+eps*v)[0]-objective(p-eps*v)[0])/(2*eps);fd.append([eps,h,float(J@v),float(abs(h-J@v))])
     emit('ALL_ACTIVE_GLOBAL_PRESSURE_ADJOINT',fd)
     if min(a[3] for a in fd)>2e-6*max(1,abs(float(J@v))):raise ArithmeticError('global pressure adjoint did not pass')
@@ -241,8 +256,8 @@ def main():
             record=dict(stage=stage+1,factor=step,accepted=bool(ok),peak=nn,original_group_reports=rows)
             history.append(record);emit('FULL_SAMPLE_FRAME_PRESSURE_TRIAL',record)
             if ok:
-                p=trial.copy();last=rows;did=True;ww=m.actual(p)[0];pc=p[m.nframe:].reshape(2,3)
-                dd=ww-m.W-m.polar@pc
+                p=trial.copy();last=rows;did=True;ww,st=m.actual(p);pc=p[m.nframe:].reshape(2,3)
+                dd=relative_traces(m,st)
                 np.savez_compressed(out/'actual-relative-physical-correction.npz',coefficients=p,primary_angular=m.d['material_angle'],
                     primary_radial=m.l,polar_coefficient=pc,polar_cutoff=cut,delta_position_and_two_radial_traces=dd[:,:,[0,2,5]],
                     pair=c['actual_joint_state_sha256'],source_world=m.d['source_world'],source_comparison=m.d['source_comparison'])
