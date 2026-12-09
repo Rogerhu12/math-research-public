@@ -14,7 +14,7 @@ At all remaining sufficiently large primes the single rational dilogarithm const
 
 ## An explicit separating coordinate on the elliptic curve
 
-Put $m=q^h$ and $\mathcal T=E[m]\setminus E[m/q]$, the points of exact order $m$. Its size is $d=q^{2h}-q^{2h-2}$. Choose a nonzero rational integer $a$ such that the $x(T)+a y(T)$ for $T\in\mathcal T$ are pairwise distinct. Two distinct points either have different $y$ and exclude at most one $a$, or have equal $y$ and unequal $x$ and exclude none. Clear the denominators of all these finitely many algebraic numbers by a positive integer $B$. Take a positive integer $C$ large enough that in every complex embedding the numbers
+Put $m=q^h$ and $\mathcal T=E[m]\setminus E[m/q]$, the points of exact order $m$. Its size is $d=q^{2h}-q^{2h-2}$. Choose a nonzero rational integer $a$ such that the $x(T)+a y(T)$ for all nonzero $T\in E[m]$ are pairwise distinct. Two distinct points either have different $y$ and exclude at most one $a$, or have equal $y$ and unequal $x$ and exclude none. Clear the denominators of all these finitely many algebraic numbers by a positive integer $B$. Take a positive integer $C$ large enough that in every complex embedding the numbers
 $$
               \tau_T=C+B(x(T)+a y(T))
 $$
