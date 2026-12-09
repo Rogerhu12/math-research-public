@@ -27,3 +27,9 @@
 实际同步：2026-12-09 03:56:25 UTC，Actions run 48224621128 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **216aa22085c532678ac5c1087036ec8ad938b021**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 03:56:33 UTC，Actions run 48224621128 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1131c7034a0631531f247e1171b8ef91d77c60c4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1481：同一个原Hamilton标量在超奇异与普通素数的真实读取
+
+全旧split p上J坐标配对把失效first column的真有理ratio在K×精确消掉，原V_(np^d)非轴log因而模p^d等于原depth-d单位线和，不须外端点或field norm。真实parent给C_d−βC_(d−1)=24c(n)α^dJ_w到p^d；两轴有限差及末系数1的Q保原unit-root响应。所有惯p及全旧split p上V_N在每个N均unit，可用固定2幂归一的真trace2−G−G^-1组成一条Q标量dilog；全coeff Frobenius整性恰等价对应原A_p/J_w为零。非全旧split私素分母仍保留，未证明无穷研究素非零。[完整证明](results/R1481-the-original-scalar-hamilton-product-at-both-reduction-types.md)。
+
+实际同步：2026-12-09 04:01:37 UTC，Actions run 48225277742 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a48c79df9e9d2016445a66eac061b96ec0d256a5**；相对前次已读提交，根 README 与本课题 README diff 均为空。

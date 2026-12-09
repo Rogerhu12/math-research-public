@@ -243,3 +243,7 @@
 2026-12-09 03:56:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1480。真有理四元数I逐坐标交换λ/λbar赋值，保Hurwitz格、primitive及完整旧权，故全旧split射线的V_N在所有N上均为unit。J=b I b^-1保每个坐标赋值、翻w并固定−Nx/(2Ny)，全部异常右列因而逐项相消，去掉R1477安全坐标假设。两left帽保真初值和零总权，任意n⊥ℓ、d≥1给V_nℓ^d/V_n²=Vℓ^[c(n)B_d]于完整Fℓ×；B_d模ℓ−1就是#E(Fℓ^d)/#E(Fℓ)。全混合塔仍同一个native残余，非零私素必在别的旧射线。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 03:56:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 04:01:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1481。全旧split p上J坐标配对把失效first column的真有理ratio在K×精确消掉，原V_(np^d)非轴log因而模p^d等于原depth-d单位线和，不须外端点或field norm。真实parent给C_d−βC_(d−1)=24c(n)α^dJ_w到p^d；两轴有限差及末系数1的Q保原unit-root响应。所有惯p及全旧split p上V_N在每个N均unit，可用固定2幂归一的真trace2−G−G^-1组成一条Q标量dilog；全coeff Frobenius整性恰等价对应原A_p/J_w为零。非全旧split私素分母仍保留，未证明无穷研究素非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 04:01:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
