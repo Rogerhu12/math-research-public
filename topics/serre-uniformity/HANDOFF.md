@@ -33,3 +33,13 @@ run48167530304/job148049242230 actual git pull --rebase：公2026-12-09T04:34:07
 已完成two_regulators（875532e）、third_frey（b57da97）与integral_owncontact（f134877），各不可变提交的全部文件复读一致。04:20 core限流后继续数学，04:30退避重试恢复，预备结论已逐条提交。
 
 正在全文核global的实际平方对端11进双高度证书（e40a276，未正式登记）；根已独算11处同t过滤仅留四boundary盘，三rank1、bad2/3 cancellation、校准与coefficientwise整性继续审。height的未扭toric正P0应用因原(c4,c6)基点已覆盖而暂不登记，改核真正p*扭支的原order2消失及同实际pole/height消费者。完整主问题的任意squareclass、D/U与孤立大p仍未排，继续。
+
+## 本次完成：square_a
+
+**R2119-the-square-opposite-endpoint-of-an-original-half-is-impossible**（已证明）：[完整证明](results/R2119-the-square-opposite-endpoint-of-an-original-half-is-impossible.md)。完整排原Eisenstein负平方half的对端平方：每真p>37、每P=p^h、全部N，a均非平方。若a=A²，真有序数据给两固定quartic、三固定rank1曲线点Q₁,Q₂,Q₃，其精确分母为Y^P,Y^P,A^P。新384/旧768同t比较在11仅留(T,x)=(±1,±3^e)四盘。三点在坏2、3各与±boundary同成分，故全部division cancellation相等；Bernardi二次高度按任一非挠boundary校准，不需饱和生成元或ordinary假设。两个11进解析高度差的约化分别(8u²+10u,3u²+10u)及(4u²+7u,8u²+2u)，每组共同根仅0且首函数导数为unit；完整restricted-series系数界保证不是仅有限取值匹配。于是各真盘唯一boundary，强X=Y矛盾。正式证明含exact BigInt复算证书，根以有理群加法独核六校准。旧fixed-sf(a)仅Faltings有限的A₀=1支已全部排除；任意变化A₀>1仍继续，未声称两无标quartic全部Q点已分类。
+
+根全文18087字符e40a276亲读，height与aux全文独审通过。根直接读取Stein–Wuthrich §4 p14的Bernardi σ/den定义、任good ordinary/SS下quadraticity，以及Naskręcki–Verzobio Th1.1、Def2.3、Rem2.4的全部bad component correction；补整数x平移仅加log²项的模型归一说明。独核三个2-isog descent rank1、E₁在2的minimality与其余∆、所有q分母精确、2/3斜率及e1 E2额外v3(T²−1)≥4。原JS在V8实际执行得到六(τ,H)=(5,1),(5,10),(2,4)/(4,9),(1,10),(1,1)，四二次系数全一致；另自写BigInt有理弦切群加法（不用division recurrence）重新计算六个mQ₀，曲线方程/分母平方/精确11赋值/τ,H全部相同。根固定11处全枚举两actual Frey过滤，aux独立低阶ψ导数手算四系数；σ积分分母loss≤2floor(log₁₁j)、C val≥−1、系数wise degree≤2与Hensel共根唯一全核，不借有限p扫描或数值根近似。
+
+本次实际同步：run48167530304/job148049242230 actual git pull --rebase：公2026-12-09T04:34:07Z已读8045a993977f630edab894bb8aecab6f65e7ead3，私2026-12-09T04:34:14Z已读82eda8850a7113f1db60e2edea881209a3d0edba；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
