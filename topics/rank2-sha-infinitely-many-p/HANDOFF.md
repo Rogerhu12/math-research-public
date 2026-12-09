@@ -36,7 +36,7 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 
 ### R1559补证：A definite CM point and the original ordinary quadratic coefficient
 
-原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
+原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler准确给其普通函数D_p的二阶检验槽，常数和一阶恒零。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
 
 实际同步：2026-12-09 21:10:18 UTC，Actions run 48405967296 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **277dbe54ff8a98941382cfa4f8ffdf08b18a2130**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
@@ -45,3 +45,14 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 21:18:33 UTC，Actions run 48407572982 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1c276ea6f22096bf8980acef25c76a4888c7d8ab**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+### 连续工作与最新完整页
+
+原open现为提交6bf9a719027caa89195560e592ff627cc8427d9a（20001字节），补齐两Euler阶梯、同一个双符号核的$(3+o(1))m^2$负格节省、原有理minor的sharp复界、R1559的真实weight-two配对及R1558全乘数的共同半长度。GAPS同步补入这两条实际横向任务。旧open逐字归档仍沿原链接保存，不重做已登记的归一或equivalence。
+
+21:14核私有QUEUE，本课题仍为本会话/2026-12-07进行中，文件blob为0a078716641ff02abfb37e3f11627a4b18d8f816；其他任务变化保留。21:19核两README，root blob仍b9484a599d60e395cafa7258690df32bca330fc2，topic blob仍b886e004cde6a04de19351954aca986d939db3bb；只核差异，未重复重读。20:56原生重试仍在创建进程前失败（exec-server No such file），此前20:47为502；继续使用已授权小文本源和实际Actions partial clone/pull/push。最近已读提交和拉取时间在上列21:18:33回执。
+
+明确术语：D_p的“二阶”指本次精确检验的槽；只已证常数和一阶恒零，二阶非零当且仅当通常主部有限。坏主部时其阶至少四，不得把检验公式当作已证明二阶非零。
+
+当前literature_and_alternative计算全prime Smith账/首阶weighted Toeplitz及真正full-parent列接口；audit_frontier比较原definite与real-torus配对并寻找独立非消输入；global_gap_review已完成全Cartan共同因子后转查新derived-Kato/leading-term全局输入。R1560为global_gap_review保留（R1558已约80KB）；R1557及R1559继续各自当前主题并守100000字节cap。根端刚推并登记matching复下界，继续同矩阵与有限权二配对，目标未完成。
