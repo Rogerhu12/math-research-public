@@ -1,0 +1,16 @@
+{
+  "maximum_weak_meridian_curvature": "3/5",
+  "curvature_ramp_length": "1/5",
+  "negative_collar_length": "6/5",
+  "new_angular_resolutions": [
+    2048,
+    4096
+  ],
+  "relative_tolerance": 1e-9,
+  "absolute_tolerance": 2e-12,
+  "maximum_meridian_step": 0.0003,
+  "maximum_numerical_focal_before_stop": 1.025,
+  "saved_meridian_intervals": 48,
+  "seconds_per_new_resolution": 1800,
+  "scope": "New exact arclength-smooth curvature input. Independently certify its whole waist geometry first; only then start two new all-angle Cauchy developments using one full angular operator. Both initial and returned actual position jets are repriced. No previous curve resolution is replayed and no continuous whole cap is claimed."
+}

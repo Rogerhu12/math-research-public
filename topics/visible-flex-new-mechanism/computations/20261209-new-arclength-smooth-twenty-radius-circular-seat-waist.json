@@ -1,0 +1,16 @@
+{
+  "weak_circle_radius": "20",
+  "strong_circle_radius": "21/20",
+  "arclength_transition_width": "3/10",
+  "weak_half_arclength": "31/10",
+  "weak_half_normal_angle": "31/200",
+  "central_half_height": "2/25",
+  "requested_normal_radius": "89/100",
+  "future_complete_diameter_budget": "89/10",
+  "dent_radius": "1/32",
+  "dent_depth": "1/1048576",
+  "second_phase_gap": "1/100",
+  "directed_transition_cells": 2048,
+  "exact_definition": "kappa(s)=20/21 on [0,Ls], then 20/21-(20/21-1/20)*I_((s-Ls)/(3/10))(9,9), then 1/20 on a half weak arc of length31/10; Ls is defined by the exact quarter turn pi/2. Close by two exact reflections.",
+  "original_input_changed_explicitly": "This is a new curve with an arclength-smooth curvature transition, not a new discretization or a claim about the preceding normal-angle-transition curve."
+}

@@ -1,0 +1,72 @@
+name: Certify and develop a new arclength-smooth exact waist
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-new-arclength-smooth-waist-and-collar.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  new_arclength_smooth_waist_and_collar:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 150
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_new_exact_waist_with_an_arclength_smooth_curvature_transition.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_new_arclength_smooth_waist_through_a_complete_periodic_negative_collar.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-complete-periodic-collar-from-the-arclength-smooth-waist.json
+            /topics/visible-flex-new-mechanism/computations/20261209-new-arclength-smooth-twenty-radius-circular-seat-waist.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact directed arithmetic runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Develop all angles from the true new curve and reprice the actual position jets
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT'])
+          source=project/'scripts/r940_develop_the_new_arclength_smooth_waist_through_a_complete_periodic_negative_collar.py';parameter=project/'computations/20261209-new-arclength-smooth-twenty-radius-circular-seat-waist.json'
+          config=project/'computations/20261209-new-complete-periodic-collar-from-the-arclength-smooth-waist.json'
+          curve_source=project/'scripts/r940_build_a_new_exact_waist_with_an_arclength_smooth_curvature_transition.py'
+          pins={}
+          for path in (source,parameter,config,curve_source):
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              pins[str(path)]=actual
+          compile(source.read_bytes(),str(source),'exec')
+          compile(curve_source.read_bytes(),str(curve_source),'exec')
+          (project/'scripts/new_circular_seat_waist.py').write_bytes(curve_source.read_bytes())
+          out=Path('actual-new-arclength-smooth-negative-collar');out.mkdir()
+          began=time.perf_counter_ns()
+          subprocess.run([sys.executable,str(curve_source),str(parameter),str(out)],check=True)
+          result=subprocess.run([sys.executable,str(source),str(parameter),str(config),str(out)])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              pins=pins,status='completed' if result.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_NEW_ARCLENGTH_SMOOTH_NEGATIVE_COLLAR_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(result.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-new-arclength-smooth-negative-collar-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-new-arclength-smooth-negative-collar/
+          retention-days: 30
