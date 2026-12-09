@@ -1,5 +1,5 @@
 {
- "entry": "actual_physical_radius_and_residual_cell_replay.py",
+ "entry": "actual_world_pressure_from_obstructing_period.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1057,17 +1057,21 @@
    "topics/visible-flex-new-mechanism/scripts/r940_price_the_true_spline_diameter_and_the_actual_focal_points_inside_the_persistent_24_of_256_time_cells.py",
    "ad772ef8de8d480f07733c649c8464f90ca1b53f"
   ],
-  "actual_physical_radius_and_residual_cell_replay.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_cover_only_the_actual_remaining_curvature_boxes_at_the_sharp_physical_initial_diameter_with_correlated_area_at_time_zero.py",
-   "f08ba4a3fb093f0239895df89b3fd0657b942880"
+  "actual_world_pressure_from_obstructing_period.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_actual_torus_control_net_against_its_obstructing_harmonic_class_with_geometry_checked_time_dependent_gains.py",
+   "f1b2b21d648fa1776c6f10f55f2799d71bb1e458"
   ]
  },
  "previous": [
-  16317711198,
-  "210d08df198cb6c42c1eb492701ad0ee66042d7edacdcc66cc85b40d3dbccf95"
+  16315577802,
+  "2809ac45ca80e8096e2549ef58308038634e74e9d5c167d82a862bef7437cd4e"
  ],
- "subject": "Cover only the persistent original two-tree cells at the true 24/256 initial diameter with correlated scale",
+ "subject": "Move the actual 24/256 torus in all world controls using the measured obstructing marked energy, sharper diameters, current focal witnesses, and time-local steps",
  "additional_previous": [
+  [
+   16317711198,
+   "210d08df198cb6c42c1eb492701ad0ee66042d7edacdcc66cc85b40d3dbccf95"
+  ],
   [
    16318170294,
    "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
@@ -1133,7 +1137,5 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": [
-  "remaining-blend-refined-focal-addresses.txt"
- ]
+ "restore_members": []
 }
