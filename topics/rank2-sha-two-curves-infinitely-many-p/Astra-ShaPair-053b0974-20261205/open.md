@@ -43,3 +43,7 @@ R216现已证明两原U的任非零mod-p线性组合在squarefree m²上有无�
 要把该独立性用于主目标，必须从原坏条件证明一个真正矛盾的同源结构。R217已发表同原V、两fλ及全norm的fixed proper曲线Hecke realization，保不断新增的primitive水平极点；不能只凭213固定Frobenius表示推断其Kummer类或边界落在固定有限维空间。R217证明完整Frobenius卷积的study-place valuation已无条件0，坏原真正添加的是principal-unit精度。须在同一个原cycle处给principal-unit交数或真实reciprocity的有效约束，保所有移动极点及旧相位。
 
 R214给真正cross-probe正反读数差/和的任意高秩，并保全同余及generic性。故简单有限rank的交换式不能由现接口成立；这不决定任何原diagonal读数。215须从完整同probe trace读取原diagonal，保level-ℓ² kernel、两个horizontal轴与ReL同源矩。
+
+## 原Gauss差的已证非零与剩余精度
+
+R218证明真实Δλ,k(M;P)在Q非零，可同时两行、固定两cofactors、正密度P的任意有限初深；另有相对密度任意近1的P集及共同无限深度进程。逐固定P也存在这样的cofactors/depths。还须证明无穷study P至少一差满足v_PΔ<2k；非零数完全可能有≥2k价。所有initial-cofactor读数仍在R212同一Hecke线，增加M不增加原首log维数；aux p0的finite companion可逆性不可移到P。

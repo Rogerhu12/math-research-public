@@ -1,6 +1,6 @@
 # log
 
-217：同原V的fixed proper curve/全Hecke norm精确；new poles不消，目标在principal unit。
-214已33f02d09，issue7552444283；cross-prime rank不替diagonal NV。
-source71实际两仓13:06:51/13:09:54，三规则不变；下次14:06/14:09前。
-215真group-ring Fricke及218原Gauss差正密度稿继续，两最终目标仍开。
+218：原两Gauss差在Q的固定cofactor/正密度及全深度进程NV已证；P-adic精度仍缺。
+217已4b8ce415，issue7552520012；原fixed proper curve与真实交数完整。
+source71两仓actual13:06:51/13:09:54，三规则不变；13:50前请求下轮。
+215同probe Fricke、219原Weil互反/Hecke cocycle继续，两个目标仍开。

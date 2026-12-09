@@ -17,3 +17,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.217：同一proper曲线的真Hecke乘法、原标点交数与principal-unit问题
 
 [完整证明](results/R57-two-hundred-seventeenth-supplement-the-original-products-as-hecke-norm-evaluations-on-one-proper-curve.md)。保202三标fixed-function先权，明确构造固定proper Z、单一原V及两个fλ，在全部good整数norm给Uλ(n)=(N_n fλ)(V)，每ideal一次且常数完整。给全Hecke乘法、所有finite places的primitive-coordinate交数及degree-prime graph的两ruling。原213卷积在每个Gaussian-inert p深层仍有精确数量新水平极点与固定非零residue，因此源函数/deRham/Kummer类不落固定finiteboundary。其study位valuation本来无条件0，坏原条件仅给同V处额外principal-unit精度。root完整原稿/actual blob已核；未由新分母或源独立性推原无穷p非消失。
+
+
+## R57.218：两原有理Gauss差在惯性study素数与全深度进程非零
+
+[完整证明](results/R57-two-hundred-eighteenth-supplement-nonzero-rational-gauss-differences-at-inert-study-primes.md)。任有限初深H有固定两squarefree cofactors及同一正密度11mod12 study P使两原Δ在每k≤H于Q非零。任大aux p0另给固定cofactors与N，对所有good P≠±1modp0及全部N|k同时非零；其在11mod12内相对密度1−2/(p0−1)。逐指定P也可选参数。全packet tame polynomial的Vandermonde整性及finite companion共同exponent不假逐谱整；两sign排除保实际norm-one虚部。root完整源/actual blob已读，无新增数值。尚无study P处低于2k的valuation界；不可把aux p0处unit determinant换成study P处nonunit determinant。
