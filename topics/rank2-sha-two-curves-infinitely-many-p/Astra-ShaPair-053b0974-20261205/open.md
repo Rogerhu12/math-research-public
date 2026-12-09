@@ -20,11 +20,13 @@ R255 的一个 bounded-height Robert 单位给共同范数理想 I_p，两个原
 
 R260 已完整证明的 angular/scalar 全深同一范数理想把实际 obstruction 落到同一真对象，但两个或四个 functional 生成 strict 对偶尚未证明。不得把这个新的共同对象或同源的 Chebotarev 测试视作 G1 已缩短。
 
-## G4：可继续的临界斜率源
+## G4：实际critical源与保留的whole缺口
 
-BB 的真正 rank2 primed quotient 支持 LZ raw Beilinson–Flach 类；critical point 的 base-weight ramification参数 u 与 ordinary cyclotomic T 是不同变量。ordinary ground fibre 的全类消失、可除 u、两个 Artin refinement 的泛点独立或饱和 plane，均需保持其具体系数与局部条件。真实 first donor 系数非零及其如何压住整个 C_d 还需证明。极点上界、除 log 后 bounded residue、primed étale BGG 比较按完整原始映射逐项核验；未经证明的对照不进入 results。
+R261完整证明actual BB rank2 primed quotient支持raw BF；ordinary和critical地面全类零，u除法合法，两个Artin精化泛点独立且其饱和plane接触原usual。实际cyclotomic格上ord(z_C)=ord(L_C′)+len X_strict(C)，未消去strict excess。更强LZ Hyp(τ)在临界邻域失败。
 
-这一方向有实际新来源，但尚没有从它导出无穷 p 的 whole usual 上界。R57.172 固定 tame ordinary packet 与 R259 Gaussian balanced 全层消失已登记，避免重复。
+需要一个独立的原whole严格维数上界，或对无穷study p证明实际angular/原Θ′非零。任一真类、plane、weight pole、全分支Katz函数非零、primitive首项或辅助q无限都不足。R262/263完整稿已读审、保存待逐条发布；原ordinary地面NV不是其假设。
+
+R172固定tame ordinary packet与R259Gaussian balanced全层零已登记，避免重做。惯性p的非zero usual类保原Kummer条件，但其全群生成未证。
 
 ## 后续整个 Sha 目标
 
@@ -32,6 +34,4 @@ BB 的真正 rank2 primed quotient 支持 LZ raw Beilinson–Flach 类；critica
 
 ## 同步与操作状态
 
-R258 已 main 数学 e16c095a0682e3c444fe4b935dfc40d4a5f4086a / push 18fddfd3b63884b4580d963be68e8ba6e2d7791f，#85/7566445638。R259 的完整证明、源审计与精确范围随本次发布登记。执行环境 offline 时按根规则8/17继续小文本 API 与数学工作；source82 actual pull 已请求，成功日志及增量仍需读取。
-
-R260 的实际 J∞和四个整读取已登记；仍缺G3的独立生成或上界。R261临界raw类、两refinement饱和平面及独立极点稿继续逐原始映射核对，没有新增成功study p。
+R259 main 889ab637219fa07c2c50df06455260c61fd37f2b / #85-7567189926；R260数学d8d5c2d9809f4ebb5605791dd0559bce6ddc2d5a、push09e8ea73656fa64a78d03f173c2b7107628be11b / #85-7568256457。Source82双actual pull成功且全日志读，private actual读点22:03:21；精确未读增量见H。22:17起host又offline，secondary backoff后22:40:33评论恢复，依根8/17发表完整R261。Source83 actual-pull请求不是成功回执。继续完整原群的独立输入，两终点OPEN。

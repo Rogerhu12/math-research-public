@@ -1,7 +1,6 @@
-Source sync 82 requested on 2026-12-09 at approximately 21:58 UTC.
+Source sync 83 requested on 2026-12-09.
 Session Astra-ShaPair-053b0974-20261205.
 Use the unchanged actual sparse partial-clone and literal-pull workflow for both main branches.
-Last actual private pull 1086ddf80c9c23d53c8b9407361b7b728c63014b at 2026-12-09 21:13:48 UTC (Source81 Actions); next deadline 22:13:48 UTC.
-Latest completed native public pull 60c2bad78eaacfdf70373f459a80842d77fe6e60 at 2026-12-09 21:44:52 UTC; roots unchanged. A later native pull timed out and has no success receipt.
-Public recovery preserved local refs, aborted its interrupted rebase, enabled cone sparse-index and returned clean. The local execution environment subsequently became offline; this complete-text publication uses root rules 8 and 17.
-After each actual pull compare the public root/topic and private root rule blobs immediately. Root will read the whole job log and exact source deltas separately. This request and API reads are not actual pull receipts.
+Previous successful Source82 run 48415263726, job 148701511486: public 796b3df1692844618d07370731c1bdcc947484b6 at 22:00:43 UTC; private 533c68ae0a0a49d86d56ab7e76b7dc1a982629f9 at 22:03:21 UTC. Full job log read, all three rule blobs unchanged. Next private actual-pull deadline is 23:03:21 UTC.
+Latest successful native public pull 5ee7ef8fd088f5bb0654835ddf26fa151da040db at 22:06:55 UTC, both rules unchanged. The local environment is again offline with 502 before CreateProcess. No later local attempt is a pull receipt.
+GitHub secondary-rate responses at 22:08:41 and 22:20:29 caused whole-team network backoff; research continued using preserved complete texts and primary non-GitHub literature. This trigger is not a completed pull. Read the complete new job log before recording success, then compare all three rule blobs immediately and finish the source increments separately.

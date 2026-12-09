@@ -217,3 +217,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.260 — The angular obstruction and one integral two-variable norm class
 
 [Complete proof](results/R57-two-hundred-sixtieth-supplement-the-angular-obstruction-and-one-integral-two-variable-norm-class.md). The actual Hsu angular extension gives a whole-strict functional distinct from the scalar anticyclotomic obstruction. A nonrational smoothing ideal yields the primitive Robert inputs, and a genuine integral K2 rectangle computes their cup. For p≡5 mod8, elliptic and circular units on two disjoint towers give one norm-compatible class-group system J∞ with four actual twisted readings for the original two curves. Separate rectangular transfers, local Brauer cancellation and the explicit circular-unit first coefficient are proved at every depth. Generation of the entire strict dual is still unproved; neither completion target follows.
+
+
+## R57.261 — Critical Beilinson–Flach classes and the full cyclotomic special fibre
+
+[Complete proof](results/R57-two-hundred-sixty-first-supplement-critical-beilinson-flach-classes-and-the-full-cyclotomic-special-fibre.md). At p≡5 mod12, the genuine primed critical quotient supports the raw geometric classes. The exact ordinary CM cyclotomic Selmer triangle proves their entire ground specialization vanishes and permits division by the critical uniformizer. Two Artin refinements are generically independent, using the actual weight-one endpoint reciprocity law, and their saturated central plane meets the original usual Selmer group. The global divisibility explicitly retains the full strict Selmer length; a donor coefficient and the stronger big-image hypothesis are not silently assumed. Neither original completion goal is established.
