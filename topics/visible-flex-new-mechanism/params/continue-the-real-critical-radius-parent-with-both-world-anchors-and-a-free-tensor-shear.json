@@ -1,0 +1,11 @@
+{
+  "selected_parent": 48247405760,
+  "complete_artifact": 16257551005,
+  "sha256": "eb3efb2661de895e7f6befac612403c3792bc5051923a629399d943d5ec9df7e",
+  "maximum_new_accepted_layers": 4,
+  "comparison": "three smooth symmetric Cholesky-coordinate entries",
+  "work_radius": [
+    9531,
+    10000
+  ]
+}
