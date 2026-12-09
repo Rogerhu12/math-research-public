@@ -13,7 +13,7 @@ from true_changed_terminal_and_parallel_motion import qa
 CPP=r'''
 struct Jet {V x,t[2],h[3];};
 struct Field {int kind;V c,u,v;I width,coef;};
-vector<Field> group[4];I sc,fac,d1,d2;
+vector<Field> group[4];I first_physical_scale,fac,d1,d2;
 V zeroV(){return V{};}
 struct Geo {V normal,dn[2];I J,mean;};
 Geo data(const Jet&W){
@@ -64,7 +64,7 @@ I delta(const Jet&a,const Jet&dw){
 I transform(const P&p){
  Jet w;w.x=p[0][0];for(auto&row:p)for(auto x:row)cover(w.x,x);
  auto j=jets(p);for(int i=0;i<2;i++)w.t[i]=j[i];for(int i=0;i<3;i++)w.h[i]=j[i+2];
- w=plusJ(w,displacement(w,group[0]));w=parallel(w,data(w),d1,sc,fac);
+ w=plusJ(w,displacement(w,group[0]));w=parallel(w,data(w),d1,first_physical_scale,fac);
  I change=0;for(int k:{1,2}){Jet dw=displacement(w,group[k]);change=change+delta(w,dw);w=plusJ(w,dw);}
  Geo g=data(w);change=change-2*d2*g.mean;w=parallel(w,g,d2,I(1),I(1));
  return change+delta(w,displacement(w,group[3]));
@@ -79,7 +79,7 @@ I aggregate(const P&p,int depth,int budget){
 }
 I readI(ifstream&f){double l,h;f>>l>>h;return I(l,h);}
 int main(){
- setup();ifstream f("all-field-rows.txt");sc=readI(f);fac=readI(f);d1=readI(f);d2=readI(f);
+ setup();ifstream f("all-field-rows.txt");first_physical_scale=readI(f);fac=readI(f);d1=readI(f);d2=readI(f);
  for(auto&fs:group){int n;f>>n;for(int j=0;j<n;j++){Field r;f>>r.kind;
    for(V*v:{&r.c,&r.u,&r.v})for(I&i:*v){double x;f>>x;i=x;}
    double w;f>>w;r.width=w;r.coef=readI(f);fs.push_back(r);}}
