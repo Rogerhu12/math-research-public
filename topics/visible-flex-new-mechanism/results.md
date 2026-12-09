@@ -513,3 +513,5 @@
 - [G2 上严格固定两标的顺序材剪](results/R940-two-positive-periodic-coordinate-shears-relabel-the-returned-affine-world-while-fixing-both-material-witnesses-exactly.md) 与 [真实法向–弦物理再居中](results/R940-recentering-the-affine-torus-with-directed-normal-and-point-positions-controls-each-true-rolling-chord-at-its-material-source.md)。
 
 - [正曲率整极盘的连续残差与所有正则边喷](results/R940-a-uniform-radial-barrier-controls-the-full-positive-disk-darboux-recursion-and-its-rim-jets.md)。
+
+- [900个真正局部世界控在相同闭环上恢复独立焦与双号法球门](results/R940-moving-quadratic-world-patches-recover-the-independent-both-sided-torus-contacts-before-the-harmonic-material-registration.md)。同物重新计价面积、共同度量和双签，另存起始世界共形释放的实际直径比。
