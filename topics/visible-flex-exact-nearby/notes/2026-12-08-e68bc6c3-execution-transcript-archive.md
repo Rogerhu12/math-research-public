@@ -227,3 +227,33 @@ release 72889 bytes, for a total of 134526 bytes. The first strict-nu
 contents CAS conflict was followed by an actual pull and independent
 rule reading, recorded in the rule ledger. No mathematical producer
 was repeated and no independent scientific value was removed.
+
+## Three exact historical receipt arrays after the 01:23 tree check
+
+These full original execution files remain fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Only the duplicate
+historical_restoration.complete_receipts array was replaced. Global
+verified each entire inverse reconstruction byte for byte, including the
+original ASCII key order, then checked the original Git blob and SHA256.
+Every failure, unique observation and byte outside that array remains.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Bytes released |
+|---|---|---|---:|
+| full_target_nu_forward_ci/run-46118996598-1/execution.json | cb073b88d0d567e1850c553e4c7dd3299024954b / 31637 / 0bcb393bb071503c23ee4ebb6d38a28ef40a64b61afaafde19dbad5b2fed6c38 | c512ece7a6b7ccf441446edca76a0c758e8ff730 / 8ad91f171decb3c08467e761697a1ab6bfd43111 / 7062 | 24575 |
+| particular_density_Theta_ci/run-46124617641-1/execution.json | 3e6846d940f2bcad707954479f2fd62c1f367dcf / 30740 / 5ceba0c5540deb7d010377ed4fc8d591a8f53bb53080cab549d5538a8d107335 | 0e1a820faf904e09494d6af8f20be3f2058d3746 / 87e84ac0c0f65e957915d8c794f866398665cf0c / 7074 | 23666 |
+| target_B_Gram_ci/run-46117818798-1/execution.json | 6cf382da162e155e88cff7ccf875cc4964389b3a / 30664 / 2a8018cd8e11ffdcd397efd0fd1b43910f197f280bb0825ce687b86909c084c2 | 7445ad85ec50048abe4f12eb6edcf5fa75a7b67b / 32c7652c17e909b5e2a00e35d9f41610b1a0430f / 7006 | 23658 |
+
+Each source below is unchanged and also lies under notes. Read its
+historical_inputs rows in the recorded original order, and restore each
+receipt with the fixed original booleans new_numerical_computation=false
+and whole_original_bytes_restored=true, using the recorded original key
+order. The replacement metadata and fixed original supply the complete
+former schema to older consumers.
+
+| Source manifest | Unchanged blob / SHA256 | Complete historical rows |
+|---|---|---:|
+| 2026-11-28-full-target-nu-forward-inputs.json | 3c299f745706f07054a64b22562207e8c7ff7bef / 363c2116c8459e202209503bc40e379f40d502c89c92c3982971112f602e23ce | 53 |
+| 2026-11-28-particular-density-Theta-inputs.json | 1ab275dcc4f4b552e0f15feaf256f1eed74534f4 / d85c0d55f82e50d9f061756a4d132db6780992654f3c01fbf5ae9a03657c44df | 53 |
+| 2026-11-28-target-B-Gram-inputs.json | 268303214744efd2c8ff359f7436b90c6fb9f11a / 0205e488d6932e2348725306f7be7e13d9829461b84cdedfe170e3cadeab24d3 | 51 |
+
+The net release is 71899 bytes. No mathematical producer was repeated.
