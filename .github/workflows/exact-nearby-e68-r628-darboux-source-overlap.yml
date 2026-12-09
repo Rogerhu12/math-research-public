@@ -1,0 +1,108 @@
+name: Price the original Gauss source in the shifted meridian and local Darboux flux
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-darboux-source-overlap.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_projected_gauss_source_overlap.py
+      - name: Pull main and verify both sets of rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+          python -m py_compile "$PHYS/r628_projected_gauss_source_overlap.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the five immutable archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/overlap-input"; mkdir -p "$root"
+          while read -r id sha; do
+            zip="$RUNNER_TEMP/$id.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$zip"
+            echo "$sha  $zip" | sha256sum -c -
+            mkdir -p "$root/$id"
+            unzip -qo "$zip" -d "$root/$id"
+            rm "$zip"
+          done <<'MATERIAL'
+          16170227061 9587c9b376f6049762a45bd1ac1ed1bb856aff95e087cd46d81968aeead81f7c
+          16137798203 f157208b912ea62c34b3cc256d1a99293fd54c2a7eb99ae214bcd3d477541620
+          16242140711 68dccab2c300ef569f6e98bbd4dedda2903bc8cb697e787380d657026f6ba59f
+          16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          16256655921 f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          MATERIAL
+      - name: Intersect the actual negative time rows with the two complete physical test gradients
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          python -u "$PHYS/r628_projected_gauss_source_overlap.py" "$RUNNER_TEMP/overlap-input" "$RUNNER_TEMP/result"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: projected-gauss-force-overlap-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
+  terminal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_shifted_material_source_reserve.py
+      - name: Pull main and verify both sets of rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+          python -m py_compile "$PHYS/r633_shifted_material_source_reserve.py"
+      - name: Check the same unprojected terminal with the larger physical source weights
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          zip="$RUNNER_TEMP/directed-terminal.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16313616561/zip" > "$zip"
+          python -u "$PHYS/r633_shifted_material_source_reserve.py" "$zip" "$RUNNER_TEMP/result"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-shift-physical-source-reserve-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
