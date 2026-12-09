@@ -20,7 +20,7 @@
 
 ## C exact jet extension
 
-[真16层全向量环面与逐材全部时对](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。303时×3108材，全部时对和每对全部材料方向共同价；第16实体收半步，真实log谱.14409341→.14371797、整时对半对数.13116902→.12844744。全局最后增量Lip<.270312，真9.45711093<D0<9.55229019、δmat>2.92052530、δE>1.13835084；半时123焦严<.994608，普通及异号尚余524/637未决。连续全管及固定g精化仍欠。原15层的双积分平行实物在最佳焦处撞远足；现以实际新16层重建格间峰及两时间同材位置。
+[保留的第16环面](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已由48283957149独立回放至304时×3120材，真全时对半log .13640980、任共同张量有限下界.13556996；严格δmat>2.92052530、δE>1.13835084。[新宽负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)的2048末圈及完整二喷现作为整帽边界，正在一个周期位置场上联立真正可闭到平极的帽和自由径向度量。全闭三Gram、两号球与固定g精化仍待完成。
 
 ## D cap　Bour 闭环的全局共同度量
 

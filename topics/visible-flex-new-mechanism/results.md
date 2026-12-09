@@ -155,3 +155,5 @@
 - [七步实际末形的有限接触放大及独立焦/球超限](results/R940-a-fixed-material-contact-gauge-misses-true-normal-curvature-on-the-attenuated-endpoint-moving-torus.md)
 
 - [宽过渡新腰及两格完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)：48285914252；2048真末Gram9.389e−12/焦.762948，严格条件材幅>3.10238；C已接完整正帽，仍非全闭g。
+
+- [第16环面独立304时×3120材及全时对下界](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)。
