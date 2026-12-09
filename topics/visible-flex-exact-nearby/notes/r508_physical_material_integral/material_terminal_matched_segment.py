@@ -28,7 +28,7 @@ def comparison_columns(raw, field, width):
     return columns, product
 
 
-def run(o):
+def run(o, *, source=None, lower_material_shift=None):
     if digest(o.clock) != "f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d":
         raise ValueError("different material clock")
     table_hash = digest(o.local)
@@ -53,6 +53,10 @@ def run(o):
         raise ValueError("nonpositive field weight")
     lower = o.which < 0
     mu = 1e-9 if lower else 1e-7
+    if lower_material_shift is not None:
+        if not lower or not np.isfinite(lower_material_shift) or lower_material_shift <= mu:
+            raise ValueError("the enlarged material shift needs the lower comparison")
+        mu = lower_material_shift
     aux = (1.05*field + floors + mu + 3e-10)*(1+1e-9)
     H = read_weight(o.midpoint, b"MIDN0001", 23, rd).reshape(-1,7,3)*1.125*(1+1e-10)
     if lower:
@@ -60,7 +64,10 @@ def run(o):
             raise ValueError("different two physical radial tests")
         qc = JointColumns(rd,o.trace,o.inside,field,o.scale)
         ss = read_weight(o.zero, b"ZTEST001",4,rd)*1.125*(1+1e-10)
-    src = PhysicalSource(o.source_arrays, o.source_hashes, o.source_scale) if o.source_arrays else None
+    src = source
+    if o.source_arrays:
+        if src is not None:raise ValueError("conflicting source representations")
+        src = PhysicalSource(o.source_arrays, o.source_hashes, o.source_scale)
     extra = src.cols if src else 0
     signed = 8 if lower else 0
     p = 4 + signed + extra
@@ -144,6 +151,8 @@ def run(o):
     graph = stack[0][2]
     meta = dict(first=o.first,end=o.end,which=o.which,scale=o.scale,table=table_hash,
                 sourceScale=src.scale if src else None,sourceHashes=src.sha if src else [])
+    if lower_material_shift is not None:
+        meta["lowerMaterialShift"] = float(lower_material_shift).hex()
     np.savez_compressed(o.out, high=graph[0],low=graph[1],left=charges[0],right=charges[-1],
         inner=max(bubble,np.max(charges[1:-1],initial=0.)),port=ports,gram=gram.astype(float),
         negative=neg,first=o.first,end=o.end,metadata=json.dumps(meta,sort_keys=True))
