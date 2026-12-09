@@ -105,3 +105,5 @@
 - [249物的整个同g平帽与64个真实外环纠曲步](results/R940-the-full-flat-component-of-the-realized-target-is-sewn-exactly-into-an-elliptic-sphere-and-its-adjoining-focal-excess-is-corrected.md)，独立焦.994022、完整误.220232。
 
 - [301时联动两相材料射线与真三维末物](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)，48265145849/J148168535570新增两物理步，log峰.14035517，独立两相表给任同H的相对误差下界.12950848。继续真实离网焦/谱与整管核查。
+
+- [新完整根参考：短柱后全reach≥.95且D<8.640535](results/R940-the-new-root-reference-metric-has-a-whole-closed-realization-with-reach-above-one-tenth-of-its-diameter.md)。固定参数只选一次，新的面积坐标求值器保真积分依赖且共同g变量数严格为零；原非圆物另须实现。

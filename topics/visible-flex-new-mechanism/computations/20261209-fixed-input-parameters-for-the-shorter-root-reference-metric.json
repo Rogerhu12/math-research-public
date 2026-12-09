@@ -77,5 +77,5 @@
   "selection_trigger": "3df09a5e867e02e3e13987df09b0e5339025c431",
   "parameter_member_sha256": "c836cd0f7d79695eb526297bdc32e95224ba0ed1f8d64e6e7dc67bb383e0f410",
   "cap_vertical_translation_exact": "1",
-  "central_half_length_definition": "Original authenticated world h minus 1; all cap metric parameters above remain fixed."
+  "central_half_length_definition": "The exact dyadic authenticated Cauchy height minus the exact dyadic original extension minus 1; all cap metric parameters remain fixed."
 }
