@@ -390,3 +390,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 ## Root: exact width costs for positive head joins
 
 [The new smooth-clock/Φ join](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md) controls both normal curvature and reciprocal-slope speed on the entire interval. Its clock costs exactly 1/(1−ε), avoiding the factor two of a single logistic S interpolation. New physical transfers and their nonlinear responses retain separate obligations.
+
+2026-12-09 B：宽Φ新头首次实际传递已结束，但输出前查旧n9地址发现原272段只存每腿左端，故统一报告未保存。现先存新头，并从原末存地址r9−h8/16的真实幅+该1/8腿解析范给足n9下界，不重原512传递。

@@ -123,16 +123,32 @@ def main():
                   cut_line=B(4+gc/(w(v0)*fc)), complete_radial_bounds=[B(x) for x in vals],
                   cartesian_jet_bound=B(grow(grow(j0,j1),j2)),physical_meridian_acceleration_bound=B(ss2),
                   positive_plateau=B(width),slabs=len(slabs))
+    print("DIRECT_NEW_HEAD_PRIOR_TO_RENORMALIZATION",json.dumps(report),flush=True)
+    out.joinpath("direct-new-head.json").write_text(json.dumps(report)+"\n")
     old=json.loads(Path("saved-weighted/weighted-true-motion-and-height-on-the-actual-first-eight-layers.json").read_text())
-    matches=[r for r in old["all_sections"] if abs(r["radius"]-float(r9.mid()))<1e-12]
-    assert len(matches)==1
-    old9=arb(matches[0]["height_over_cut"]["2"][0]).union(arb(matches[0]["height_over_cut"]["2"][1]))
-    assert not old9.contains(0)
-    ratio=1/(abs(fc).lower()*abs(old9).lower())
-    # On the entire unmodified suffix, the new and old solutions differ by
-    # this single constant, as both are the unique natural line with the same slope.
+    last=max(old["all_sections"],key=lambda row:row["radius"])
+    delta=a(".000020")
+    assert float(r9.mid())-.00001954<last["radius"]<=float(r9.mid())
+    # Saved addresses omit the right endpoint of the eighth fall. The last
+    # address is one eighth of this h_8/2 leg from it. Only a scalar bound
+    # on this last subinterval is needed. No installed layer is reintegrated.
+    h8=a(".02")/64
+    exactlast=r9-h8/16
+    assert abs(float(exactlast.mid())-last["radius"])<1e-12
+    oldlast=arb(last["height_over_cut"]["2"][0]).union(arb(last["height_over_cut"]["2"][1]))
+    assert not oldlast.contains(0)
+    wratio=absolute(a("-2.938336171810089e-10"))
+    high8=a(".00002")*(1-arb(8).sqrt()).exp()
+    U=delta/loww
+    V=delta*12*high8/(r9-delta)**2
+    dm=4*delta/(r9-delta)
+    assert U*V<(1-dm)**2
+    local=(1+U*wratio)/((1-dm)**2-U*V)
+    old9low=abs(oldlast).lower()/local.upper()
+    ratio=1/(abs(fc).lower()*old9low)
     suffix=ratio*a("5585.053")
-    report.update(old_normalized_ninth=B(old9),certified_global_old_to_new_amplitude_ratio=B(ratio),
+    report.update(old_last_saved_radius=B(exactlast),old_last_saved_height=B(oldlast),
+                  old_ninth_height_absolute_lower=B(old9low),
                   complete_unchanged_suffix_jet_bound=B(suffix))
     print("PHYSICAL_RECIPROCAL_HEAD",json.dumps(report),flush=True)
     out.joinpath("physical-reciprocal-head-jets.json").write_text(json.dumps(report)+"\n")
