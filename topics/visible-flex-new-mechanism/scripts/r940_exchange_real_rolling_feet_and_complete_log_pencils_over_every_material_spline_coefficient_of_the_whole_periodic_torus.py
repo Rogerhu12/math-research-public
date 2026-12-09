@@ -10,6 +10,7 @@ from scipy.spatial import ConvexHull,cKDTree
 from scipy.spatial.distance import pdist,squareform
 
 import r940_assemble_all_material_coordinate_world_and_free_metric_columns_for_each_actual_log_focal_and_rolling_contact as local
+import r940_differentiate_the_intrinsic_gaussian_curvature_of_the_free_torus_metric_in_every_actual_cholesky_frame_control as common_geometry
 import r940_move_the_complete_torus_in_material_coordinates_by_the_true_log_gram_normal_equations_and_both_finite_curvature_cones as physics
 import r940_use_six_signed_distance_values_to_register_every_material_of_a_reached_parallel_torus_by_one_global_C2_chart as surface
 
@@ -117,6 +118,10 @@ def tensor_input(system,keys):
             v,J=system.focal(*item[1:],R);cone(v,J,1.,0.)
         elif item[0]=="ball":
             v,j=system.ball(*item[1:],R);inequality.append(put(j,-1.));upper.append(-v)
+        elif item[0]=="target_curvature":
+            p,s=item[1:]
+            row=sparse.hstack((sparse.csr_matrix((1,system.nd)),s*R**2*system.Kjac[p]),format="csr")
+            inequality.append(put(row));upper.append(system.target_rate_limit-s*R**2*system.K[p])
         elif item[0]=="diam":
             v,j=system.distance(0,*item[1:]);inequality.append(put(j/D,-1.));upper.append(1-v/D)
         else:raise ValueError(item)
@@ -167,11 +172,19 @@ def main():
     m=physics.material.JetTensor(X,h[:,0],z,t);m.Htwo=h
     rows=local.LocalRows(m);fd=local.verify(rows,R)
     witness=physics.macro_witness(m);origin,active=assess(m,X,m.R)
+    rows.K,_=common_geometry.intrinsic(h)
+    rows.target_rate_limit=max(1.,float(R**2*abs(rows.K).max()))
+    rows.Kjac,_,target_fd=common_geometry.verify(h,z,9,6,surface)
+    def target_keys(K):
+        return {("target_curvature",int(i),s) for s in (-1,1) for i in np.argsort(-s*K)[:10]}
+    active.update(target_keys(rows.K))
+    origin["target_K_range"]=[float(rows.K.min()),float(rows.K.max())]
+    origin["target_rate_design_cap"]=rows.target_rate_limit
     best=None;best_score=None;history=[];accepted={}
     name="full-sparse-material-tensor-actual-97-phase-result"
     def snapshot():
         out=dict(origin=origin,best=best,attempts=history,finite_derivative_error=fd,
-                 selected_motion_weights=witness,held=97,material_count=len(z),world_vars=int(m.nd),
+                 target_curvature_differential=target_fd,selected_motion_weights=witness,held=97,material_count=len(z),world_vars=int(m.nd),
                  common_metric_vars=int(m.nvars-m.nd),complete=False)
         Path(name+".json").write_text(json.dumps(out,indent=2))
         np.savez_compressed(name+".tmp.npz",phase=t,material=z,raw_common_two=h,
@@ -191,6 +204,11 @@ def main():
             w,lg=m.finite(d,alpha)
             if lg is None:continue
             price,problems=assess(m,w,lg)
+            co,hs=m.parts(alpha*d)
+            jet=surface.metric_correction(h,z,hs.reshape(9,6,3),True)
+            K,area=surface.intrinsic_curvature(jet)
+            KR=float(R**2*abs(K).max());price["target_K_scaled"]=KR
+            problems.update(target_keys(K))
             if alpha in (1.,.5):new.update(problems)
             trials.append(dict(alpha=alpha,**price))
             if origin["geometry_deficit"]>1.e-6:
@@ -199,10 +217,8 @@ def main():
             else:
                 good=price["geometry_deficit"]<=3.e-8 and price["log"]<origin["log"]-1.e-7
                 score=(price["log"],price["geometry_deficit"])
-            if good and (best_score is None or score<best_score):
-                co,hs=m.parts(alpha*d);best_score=score
-                jet=surface.metric_correction(h,z,hs.reshape(9,6,3),True)
-                K,area=surface.intrinsic_curvature(jet)
+            if good and KR<=rows.target_rate_limit+2.e-7 and (best_score is None or score<best_score):
+                best_score=score
                 q=lambda v:Fraction(*float(v).as_integer_ratio())
                 # sqrt(2)>1, so this remains an outward Gershgorin lower bound.
                 lower=min(1+min(q(x),q(z0))-abs(q(xy)) for x,xy,z0 in hs)
