@@ -101,7 +101,7 @@ def integrate(lo,hi,up,um,rp,rm,dt,e0,e1,z0,z1,north,crt,period,ng):
         if np.min(hits)<=0:raise ValueError("uncovered label bin")
         minhits=min(minhits,np.min(hits))
         outlo+=dt[i]*low;outhi+=dt[i]*high
-        absolute+=dt[i]*max(np.max(abs(low)),np.max(abs(high)))
+        absolute+=dt[i]*max(np.max(np.abs(low)),np.max(np.abs(high)))
     fee=5e-10*(absolute+1e-60)
     return outlo-fee,outhi+fee,absolute,minhits
 
