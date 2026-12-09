@@ -1,0 +1,54 @@
+name: Convert the saved midpoint to the true R607 labels and gauge
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r617-true-label-gauge.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gauge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-true-label-gauge.mjs
+      - name: Pull main and check both read rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:$NOTES/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs)" = 7f6bc48900087f2fd2fe174210849a15fe3d9ab9
+          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"2026-12-09-e68bc6c3-R617-true-label-gauge.mjs"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="390f1e764c062b9b562b57530468f134429038cb0d540f3d76aaea5714ef6579"'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48131636226
+          artifact-ids: '16198344205'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/saved-midpoint
+      - name: Price the full 64-mode gauge and the actual mean with directed dyadics
+        run: |
+          mapfile -t paths < <(rg --files "$RUNNER_TEMP/saved-midpoint" | rg '/midpoint-signed-phase-center\.json$')
+          test "${#paths[@]}" = 1
+          node "$NOTES/2026-12-09-e68bc6c3-R617-true-label-gauge.mjs" "${paths[0]}" "$RUNNER_TEMP/true-label-gauge.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-label-gauge-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: error
+          path: ${{ runner.temp }}/true-label-gauge.json
