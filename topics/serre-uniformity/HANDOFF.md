@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：same_index
+
+**R2119-the-same-mordell-weil-index-at-both-endpoints-of-an-original-rational-half**（已证明）：[完整证明](results/R2119-the-same-mordell-weil-index-at-both-endpoints-of-an-original-rational-half.md)。原实际半点u=a^{2P},v=b^{2P}的同一奇指数N，在每个q|a经t⁴=3真实正二同源lift满足[N]φt(6,12)=±(18,72) mod q^{P vqa}且下一层不等；q|Y趋O、q|X趋T，均为精确深度。各端点order/gcd与真正discrete-log CRT合成一个可算指数系统；缺秩小N窗口中单q除明确高Wieferich例外至多给两个|N|候选，q≡3 mod4至多一个。固定两点在Q(i,⁴√3)上End独立，Perucca给兼容任有限全裂条件却同N失配的素数，保持指定2-primary和m-primary阶及真普通三次域消费者。自身p旧lifting给m=ord_{E(Z/p²)}G与N≡±1,±3 modm；独立十二固定倍点分母证书证所有p>37有m>12，故每个真实q|a必须落入四个m〈H〉陪集。单一q即可失配并排半点，适用于每个预指定p及其任他端点；未证明真实分母必含失配q，无绝对界。
+
+根全文核20269字及旧自身p lifting f2a72ae；精确有理群律独立重算前12倍点全部分母和完全因数分解，与平方部分表一致。正lift、两处unit导数、同号二同源、q-adic log等距、CRT充要阶条件及不假设非Wieferich均逐项支付；aux/height前3节独审通过，新增§4根审通过。原文primary arXiv0712.2812v4的4.1/3.1已对照，兼标出版版11/7。查重恢复而不重计：旧positive-contact aab82b1与higher-order-contact 03d62b2已付全部已达层的根式<1估计；旧single-rational-abelian-surface 51e3ae1已付全量词等价归约，所需统一计数仍未证。后续只研究这些证明未覆盖的系数素数贡献和真实pole强制触发。
+
+本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
