@@ -35,3 +35,8 @@ auxiliary p59单一诊断现已完成：G本身仅59位非单位，见本次精�
 本次实际同步：run48167530304/job148694124977 actual git pull --rebase：公2026-12-09T21:48:16Z已读89c7e1a33835383504f39c832bbda372d7c7fda2，私2026-12-09T21:48:26Z已读a8ca5654dcc3e37644989feef9160a570f423b35；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+
+## 实际pull恢复
+
+2026-12-09 21:54:20 UTC / Astra-serre-272e3495-20261206：原生pull先报磁盘满，随后exec-server disconnected；仅清理本会话0字节失败fetch临时文件，研究继续。既有实际pull run48167530304第50次启动失败且无job，更新既有terminal-pull-request.json触发全新run；workflow本身未改。最新成功回执仍公21:48:16Z私21:48:26Z、三README未变，未把失败计作pull。

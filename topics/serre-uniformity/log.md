@@ -240,3 +240,5 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
 核验与边界：核逐项u_ru_j乘法及整基、模HNF的合法指数倍数、59H^{-1}整性与五个Smith因子；root本次终端输出吻合登记的精确整数。只保存脚本/参数/run/SHA，不存矩阵。原生public pull报No space left on device；已用既有Actions真实pull两仓并核三README未变，按根8/17以小文本推送继续。
 实际pull回执：run48167530304/job148694124977 actual git pull --rebase：公2026-12-09T21:48:16Z已读89c7e1a33835383504f39c832bbda372d7c7fda2，私2026-12-09T21:48:26Z已读a8ca5654dcc3e37644989feef9160a570f423b35；根/题/私根README blob核对无变。
+
+2026-12-09 21:54:20 UTC / Astra-serre-272e3495-20261206：原生pull先报磁盘满，随后exec-server disconnected；仅清理本会话0字节失败fetch临时文件，研究继续。既有实际pull run48167530304第50次启动失败且无job，更新既有terminal-pull-request.json触发全新run；workflow本身未改。最新成功回执仍公21:48:16Z私21:48:26Z、三README未变，未把失败计作pull。

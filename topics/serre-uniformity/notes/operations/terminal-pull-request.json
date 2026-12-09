@@ -1,5 +1,7 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-08 21:38:28 UTC",
-  "reason": "Native terminal remains unavailable. Existing read-only actual-pull run 47995037155 attempt 50 completed with startup_failure before creating a job. Request a fresh execution through the existing push trigger, with the same sparse partial clones, actual git pull --rebase origin main and three README-blob comparisons for both repositories. Last completed job 147815481322 actually pulled public at 2026-12-08T21:07:58Z and private at 2026-12-08T21:08:07Z. The failed attempt is not counted as a completed pull. No mathematical scan, credential change or assertion of successful new pulls."
+  "requested_utc": "2026-12-09 21:54:20 UTC",
+  "reason": "Prior actual-pull workflow attempt 50 ended in startup_failure with no jobs; native terminal disconnected after a disk-full fetch. Start a fresh run of the existing sparse-clone and actual-rebase-pull workflow.",
+  "last_completed_public": "89c7e1a33835383504f39c832bbda372d7c7fda2",
+  "last_completed_private": "a8ca5654dcc3e37644989feef9160a570f423b35"
 }
