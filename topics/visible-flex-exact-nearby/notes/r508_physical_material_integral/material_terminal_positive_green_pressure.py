@@ -119,14 +119,14 @@ def inputs(root,extra=None):
     return nodes,rows,ids,formed,energy,pressure,mean,edges,fallback,hull,packets,lower
 
 
-def local_rows(nodes,rows,ids,energy,mean,hull,lower):
+def local_rows(nodes,rows,ids,energy,mean,hull,lower,outer_radius=2.4):
     selected=set()
     for i in ids:selected.update(range(max(0,i-65),min(4119,i+66)))
     out={}
     for i in sorted(selected):
         t=rows[i];g=t['G'];b=t['B'];n0,n1=nodes[i:i+2];h=n1-n0
         if g['shell'] or g['active'] or g['chi']:continue
-        side=0 if n1<=2.4 else 1 if nodes[-1]-n0<=2.4 else None
+        side=0 if n1<=outer_radius else 1 if nodes[-1]-n0<=outer_radius else None
         if side is None:continue
         cs=np.asarray(t['C']);ca,ra=bounds(t,0);cd,rd=bounds(t,2)
         delta=np.asarray([g['dA'],g['dE'],g['dD']])
