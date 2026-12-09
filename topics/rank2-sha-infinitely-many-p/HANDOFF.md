@@ -47,3 +47,9 @@
 实际同步：2026-12-09 19:44:34 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae574bca8c342002b1074e433dd0c4e52abffc08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 19:44:36 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ade6f634c9cb316311c160491397cf461f00ed41**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1555补证：Actual period zeros and the periodic copies of the native coefficient
+
+支付A、B第一Newton边与完整原primitive非零留数；惯性p的全横带给原Np(0)^2在n+phL无限指标的准确额外一层读数。原T与P的prefix分母分别为1.5NlogN、3NlogN，区别于det预算；中心−I证明完整primitive非代数。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 19:44:39 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1f23b3f69a56ec7488196016ccff0438e8611e57**；相对前次已读提交，根 README 与本课题 README diff 均为空。

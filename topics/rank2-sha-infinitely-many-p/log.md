@@ -225,3 +225,5 @@
 2026-12-09 19:27:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 19:44:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：An exact Bezout kernel for the original quotient determinants。真正unit Toeplitz变基保持原J=N/D的Hankel行列式；逐prime-power区分A惯性层和B分裂层，外固定S给保守15m²分母预算，固定row excess额外仅O(m logm)。此预算没有替代完整Euler积分，也尚不足闭合。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:44:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：Actual period zeros and the periodic copies of the native coefficient。支付A、B第一Newton边与完整原primitive非零留数；惯性p的全横带给原Np(0)^2在n+phL无限指标的准确额外一层读数。原T与P的prefix分母分别为1.5NlogN、3NlogN，区别于det预算；中心−I证明完整primitive非代数。完整源稿已逐字收录正式证明。
