@@ -1,5 +1,5 @@
 {
-  "entry": "verify_selected_anisotropic_world.py",
+  "entry": "actual_remaining_successive_cells.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1141,6 +1141,26 @@
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_material_point_curvatures_in_only_the_five_unresolved_time_slabs_of_the_independently_conformal_torus.py",
       "cb9a2ada0738c1d209973a05842b6c6dc2395b38"
     ],
+    "restricted_conformal_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_area_normalizer_on_sixteen_true_blend_subintervals_of_each_remaining_conformal_torus_slab.py",
+      "c61e84b712f2234fa2d6cf5f1de642446844b647"
+    ],
+    "restricted_conformal_remainder.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_29425_saved_focal_cells_of_the_released_conformal_torus_using_their_actual_restricted_area_and_map_clocks.py",
+      "83099f3d295cee211a05fb1080b223d3f0d283e9"
+    ],
+    "correlated_first_slab.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_complete_the_last_conformal_focal_slab_with_a_sharper_true_initial_diameter_and_area_difference_from_the_identical_first_surface.py",
+      "8f9e010ea436846f764de9d6859d465b5415fd8b"
+    ],
+    "correlated_start_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_area_change_from_the_identical_initial_surface_in_the_last_conformal_torus_focal_slab.py",
+      "b2c5ba4b58c59231cc2a50e971c6d388502afb2f"
+    ],
+    "true_diameter_cage.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_diameter_of_a_special_conformal_image_of_a_whole_spline_torus_by_separate_convexity_on_refined_control_cages.py",
+      "03b386829f44b1d9aec1e6282490218328e8db04"
+    ],
     "directed_energy_pairs.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py",
       "ec617d5c1fc48245ed74bb0cadef283a131c5c86"
@@ -1156,6 +1176,10 @@
     "geometry_of_half_anisotropic_step.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_marked_period_and_cover_the_actual_released_conformal_tube_after_the_half_gain_ellipsoidal_world_update.py",
       "ccd0dfa3be93475c82fdde87df2fe88609fe329c"
+    ],
+    "three_true_anisotropic_slabs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_the_three_remaining_anisotropic_torus_slabs_with_their_own_correlated_area_and_separate_intrinsic_path_radius.py",
+      "25296a3b72ca37c6c2c17799e7d0b50012add094"
     ],
     "actual_focal_samples.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_material_point_curvatures_in_only_the_five_unresolved_time_slabs_of_the_independently_conformal_torus.py",
@@ -1177,16 +1201,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_whole_marked_harmonic_matrix_and_all_tube_inputs_on_the_end_result_of_actual_successive_physical_torus_updates.py",
       "fe8bdccab9043238d01227e89575771396d66d0f"
     ],
-    "positive_registered_final_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
-      "993077f18fc784ead6a5835e5323f0a50e5bde35"
+    "actual_remaining_successive_cells.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_test_true_directed_curvature_on_each_remaining_selected_world_slab_before_replaying_only_its_unresolved_focal_and_tangent_pairs.py",
+      "9b43cc7c30aeba4f9145f1d41a5a5675c9fdf983"
     ]
   },
   "previous": [
-    16336715014,
-    "4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87"
+    16336006485,
+    "669301310f79d1a0b77cdb89d8c30e0315d5f2184aa215e9a904e133b24e929e"
   ],
-  "subject": "Verify the actual selected quadratic physical endpoint against directed Hodge response, its own initial diameter and all continuous tube slabs",
+  "subject": "Check actual curvature and cover only the eight pending slabs of the accepted three-step torus",
   "additional_previous": [
     [
       16333964315,
