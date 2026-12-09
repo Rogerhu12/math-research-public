@@ -1,0 +1,8 @@
+{
+  "source_commit": "7f2ca19322a80737a3a4f834bb40644d035d7bbd",
+  "retained_current_manifest": "results/runs/48409837361/extension-1-preserve-H040-return105-fine-pad-weights-and-penalty-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199454987,
+  "registry_sha256": "69047680a2e3157218edafc67935c947007b812c993dfa50f13354181215d3f8"
+}
