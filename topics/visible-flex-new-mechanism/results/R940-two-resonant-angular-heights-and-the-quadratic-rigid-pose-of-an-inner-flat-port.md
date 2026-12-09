@@ -95,3 +95,32 @@ $$
 The negative contribution is bounded by $Cj^2$ where $d=0$. On the bump interval this proves $\int |\psi|^2\le C e^{-c_1j}$. The eigenvalue derivative along the path has absolute value at most $Cj^2e^{-c_1j}/N$. This is smaller than half $c/(Nj^2)$ for all $j>N^{1/4}$ once $N$ is large. A branch starting outside $[-1,1]$ also cannot reach zero because it must travel from an endpoint of that interval with the same derivative bound.
 
 Finally, for each fixed chosen $N$ the unperturbed large-$j$ gap is uniform. The number $A_N^2 j^2-(2m+1)^2$ belongs to $(25N)^{-1}\mathbb Z$. If a sequence of energies tended to zero with $j\to\infty$, it would converge instead to $2A_N B$, by writing $2m+1=jA_N+(e-B)/j$. The limiting number is irrational, at positive distance from this fixed lattice. The exponentially small large-$j$ perturbation preserves the uniform gap. The finitely many remaining sectors have discrete simple spectra, including the selected $1/N$ at frequency eighteen. Removing the two specified zero eigenfunctions therefore leaves a bounded inverse in the direct sum of the positive integer angular sectors of the central line model.
+
+## Matching two actual smooth flat tails at once
+
+There exists a smooth radial profile on a finite annulus which carries both nonzero linear height modes, each extending flatly across both ends. The conclusion here concerns the linearized height equation. This construction can require a large ratio of outer to inner radius.
+
+Use the central line just constructed and its two zero eigenfunctions. Outside the compact perturbations the scalar oscillator equation has the decaying Gaussian solution times a power with an asymptotic expansion. In particular $\psi'_j/\psi_j=-jX+O(1/X)$ at either end. This follows, for example, from the decaying parabolic-cylinder solution. The positive increasing radius has $r_X/r=|X|+O(1)$ by the oscillator radius asymptotics. Thus the radial logarithmic slopes of $f_j=P^{-1/2}\psi_j$ tend to $+j$ at the left and $-j$ at the right. Also $\kappa=(\log w)_{\log r}= -\rho(r/r_X)^2\to1$. The radius beyond a right-supported perturbation retains its growing solution at positive infinity, since $r,r'>0$ there.
+
+Write $y=\log r$, $k_j=f_{j,y}/f_j$ on a nonvanishing segment. Its exact equation is
+$$
+k'_j=j^2\kappa-k_j^2-(\kappa-1)k_j.
+$$
+For $\kappa=1$ the constant solution is $k_j=\sigma j$, $\sigma\in\{-1,1\}$. In a unit interval the derivative of its outgoing slope with respect to a control increment $v(y)$ is
+$$
+(j^2-\sigma j)\int e^{-2\sigma j(y_{\rm out}-y)}v(y)\,dy .
+$$
+Reverse integration has the same nondegeneracy. For $j=2,3$ two narrow smooth bumps at different points give an invertible two-by-two matrix. Therefore, from any sufficiently close pair of incoming slopes, an arbitrarily small smooth control supported away from both ends sends the outgoing slopes **exactly** to $(2\sigma,3\sigma)$, with $\kappa>0$ and $\kappa=1$ on end collars. At either sufficiently distant cut of the central model first interpolate the actual $\kappa$ to $1$ with a smooth cutoff in a unit $y$ interval. Its uniform closeness to $1$ and ordinary differential equation dependence keep both slopes close enough to apply this two-control correction. This step preserves both modes of the retained central interval.
+
+At each other end take one of Hu's smooth accumulating tails, sufficiently deep for **both fixed frequencies**. Lemmas 5.3 and 5.6 give the endpoint-flat natural solution at each frequency: their deep estimates use the fixed positive $\Lambda=j^2(j^2-1)$ and the mass and resistance inequalities. All that is needed here is existence and flatness for these two frequencies. Across any remaining finite smooth segments extend both solutions by the ordinary differential equation. Continue into a common auxiliary cone. There the two solutions are $A_jr^j+B_jr^{-j}$. On the right tail the coefficient $B_j$ must be nonzero to approach $-j$ towards smaller radius. On the left tail one needs $A_j\ne0$ to approach $+j$ towards larger radius. If a desired coefficient vanishes, that solution on the cone is exactly the opposite power. A small smooth bump of one sign in $\kappa$ changes its outgoing slope to first order by the displayed nonzero derivative. Use one sufficiently small bump to remove every vanishing coefficient and preserve the others by continuity. A zero at a finite interface causes no problem since the pair of position and flux is regular there; slope coordinates are used only on later nonvanishing cone segments. Extend the cone sufficiently far to make both slopes as close to the desired powers as required, and apply the two-control correction on this side too.
+
+The central and tail connectors now end with $w$ proportional to $r$ and both solutions equal to nonzero multiples of the respective matching powers on open intervals. A change of radius scale, a positive amplitude scale for $w$, and independent normalizations of the two homogeneous solutions glue all three functions across both open interfaces. This is the assembly in Hu §6.2 with simultaneous controls. Only positive-buffer intervals were used, so no new negative-component travel angles were introduced.
+
+The two radial profile borders can also be chosen on one of these common pure-power segments. Integrating by parts at a compactly supported variation $\omega$ of $w$ gives
+$$
+\int f_j L'_j[\omega]f_j\,dr=
+\int\omega\left[-(f'_j)^2+j^2(f_j^2/r)'\right]dr.
+$$
+For $f_j=c_jr^{\sigma j}$ the two weights are $2j^2(\sigma j-1)c_j^2r^{2\sigma j-2}$. Their powers are distinct and both constants are nonzero. Two supported bumps give two independent scalar border entries. This does not assert a tame inverse in all odd sectors of the assembled annulus, a nonzero mixed pose on these actual tails, a nonlinear branch, or a favorable closed-body thickness ratio.
+
+For a different geometric option restricted to $|X|\le T<\sqrt A$, the radius need not use the whole-line branch. Its logarithmic derivative $q=r_X/r$ solves $q'=2aq+X^2-A-q^2$. Backward integration preserves $[a-\sqrt{a^2-A+T^2},a-\sqrt{a^2-A}]$: at the lower and upper endpoints the forward derivatives are respectively $X^2-T^2$ and $X^2$. Both bounds are positive. For $A=7/5$, $a^2=18/5$ and $T=1$, one obtains $r(1)/r(-1)<2.30$. The preceding large-cut matching result does not establish two matched tails on this smaller radius window.
