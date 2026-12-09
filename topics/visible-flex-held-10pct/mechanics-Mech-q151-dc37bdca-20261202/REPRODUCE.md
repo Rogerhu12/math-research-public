@@ -47,3 +47,9 @@ H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job4
 ## 571：八份行政原文的精确恢复
 
 第三页新增八项均只指向e18d4feb4f91d48ec0f610c04135b811dcf71658的完整原件，按大小、SHA256和Git blob恢复到原相对位置；不执行旧计算。原156行和既有来源逐对象同。当前actual/restore/新模型观察器原输入保持完整，570主清单未改。逐件旧新签名及逆补丁校验见[571记录](notes/batch571_exact_historical_administrative_records_and_rules_R39_4f20805d.json)。
+
+## 572：复制原模型JSON，不重算观察
+
+唯一job receive-H080-free50-original-570-saved-model-JSON（49字符）直接调用scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py（9381 B/6d95206a…）。plan2252 B/a65f3fca…、job422 B/415d9d1e…只绑定原570实际job、archive和source，原模型worker21769 B/70002cee…及plan3368 B/fbbe2870…登记不变。原JSON复制到original_570_model_reader，附每件完整大小/哈希；required主件是H080_free50_actual_saved_recent_models_and_ordinary_decisions.json。两个既有恢复守卫仅再添这个精确只读CASE，反向去除逐字等8175/e9b73398…和96129/92725bad…，其它CASE不变。
+
+第三页表56674 B/0a46b5bd…、helper17054 B/8826a998…，新增15个历史根级收据的完整dd403来源；原164行及单件来源不变。历史数值、unfinished/prefix标签与已接受结论均按原件保留。完整三签、当前运行和原门限见[572记录](notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json)。

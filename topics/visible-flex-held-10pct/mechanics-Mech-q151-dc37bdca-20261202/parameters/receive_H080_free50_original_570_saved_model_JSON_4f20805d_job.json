@@ -1,0 +1,14 @@
+{
+  "name": "receive-H080-free50-original-570-saved-model-JSON",
+  "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H080_free50_original_570_saved_model_JSON_4f20805d.json",
+    "--plan-sha256",
+    "a65f3fcaa8edb6f2fbdc2eacf0ada8992ec0a998043482a39803651347c5b3bb",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

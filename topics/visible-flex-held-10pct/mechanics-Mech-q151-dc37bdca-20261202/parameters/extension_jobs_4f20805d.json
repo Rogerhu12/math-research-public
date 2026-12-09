@@ -1,91 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 570,
+  "batch": 572,
   "jobs": [
     {
-      "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
-      "script": "read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.py",
+      "name": "receive-H080-free50-original-570-saved-model-JSON",
+      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.json",
+        "{task}/parameters/receive_H080_free50_original_570_saved_model_JSON_4f20805d.json",
         "--plan-sha256",
-        "fbbe287089202ec1fec7aa5676bb80aa5457d5c2e39456abb409b3de5b19def6",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays",
-      "script": "read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.json",
-        "--plan-sha256",
-        "ab63fb5b1ecc57e1beba9d6780bab0f2f21c21cad8bdbf4b4941564f2d9eef41",
-        "--cache",
-        "{cache}",
+        "a65f3fcaa8edb6f2fbdc2eacf0ada8992ec0a998043482a39803651347c5b3bb",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H020-free295-verified-native-restore-and-total-secants-after-551",
-      "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H020_free295_after_the_551_verified_native_restore_and_total_secant_continuation_4f20805d.json",
-        "--plan-sha256",
-        "2154c87ba22ce32f7e20e5b81af2e6d1ee5bf1a135d9ffeffd726fc04c723289",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "H080-soft-free265-continue-one-step-and-1962-material-tiles",
-      "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free265_continue_one_accepted_coordinate_step_and_1962_material_tiles_4f20805d.json",
-        "--plan-sha256",
-        "a0c8e477d1aed847093d3bf3ac2b70c0bcdf450e8e65be90415524690063b17a",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-soft-free275-continue-one-step-and-1567-material-tiles",
-      "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free275_continue_one_accepted_coordinate_step_and_1567_material_tiles_4f20805d.json",
-        "--plan-sha256",
-        "4b9763eca042feb4cbadba3aab37132007c5724e62e494711675aec2b6442ec9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]

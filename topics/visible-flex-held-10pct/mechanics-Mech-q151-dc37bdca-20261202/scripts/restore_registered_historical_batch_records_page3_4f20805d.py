@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 52063
-REGISTRY_SHA256 = "30ee3f77fd0017578de1d80d26bdd6db69715baf809e7d0f04109491732ae4ba"
+REGISTRY_BYTES = 56674
+REGISTRY_SHA256 = "0a46b5bdcda5c7b93275cf1c4e04a7d80812926c053e0021872e6dd5ce391cab"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -147,6 +147,21 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
     "free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json",
     "free_shell_frozen_thickness_4f20805d.json",
     "free_shell_nested_smoke_4f20805d.json",
+    "contact_H020_fixed_90_K20_actual_neighbor_4f20805d.json",
+    "contact_H020_fixed_90_K24_actual_neighbor_4f20805d.json",
+    "contact_H020_fixed_free_90_source_received_4f20805d.json",
+    "contact_H020_fixed_free_measured_90_K16_received_4f20805d.json",
+    "contact_H020_fixed_out90_K24_finer_pad_received_4f20805d.json",
+    "contact_h020_out90_k24_kp256_received_4f20805d.json",
+    "contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d.json",
+    "contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.json",
+    "contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json",
+    "contact_H060_soft_sync_202_accepted_first_return_prefix_4f20805d.json",
+    "contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json",
+    "contact_H060_soft_sync_return90_actual634_received_4f20805d.json",
+    "contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805d.json",
+    "contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json",
 ))
 
 HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((

@@ -252,6 +252,7 @@ def main():
                                   "receive-rules-R34-JSON-from-original-successful-archive",
                                   "receive-H080-sync657-original-558-successful-reader-JSON",
                                   "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+                                  "receive-H080-free50-original-570-saved-model-JSON",
                                   "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
                                   "preserve-H080-sync-M20-original-15826895782-and-signed-H0",
                                   "receive-H020-free295-original-542-successful-reader-JSON",
