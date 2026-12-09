@@ -1,0 +1,8 @@
+# 历史来源哈希元数据共享与原回执逐字恢复
+
+实际pull父提交39cb8986281b97eb19eb613bf2995ff85b7122b9，维护2026-12-09 12:42:28 UTC，run 48304284608。
+根README§15限制课题总大小并要求只留来源/参数/run/输出SHA；本次在189份旧Actions回执间共享重复的source_files映射，186份使用显式$shared_source_map_v1表示，减少4069348B。每个来源文件名、SHA256、字节数都保留；所有run、输出SHA、request、结论和source_files外的字节保持原样。没有删除旧输入、脚本、结论或改写历史。
+
+读取这种映射须用本次脚本的decode_map；expand_receipt返回原始UTF-8全文。标记只含先前回执的完整路径、其展开映射SHA256、替换项、删除项和本映射展开SHA256；引用构成有限有向无环图，每次展开同时检查两端SHA。未编码回执仍是直接映射。原生任务对每份回执逐字恢复并与修改前bytes比较，全部相同，才普通提交。原始版本也仍在上述git父提交中。此处不存计算输出，不把证书分块。
+
+来源topics/visible-flex-new-mechanism/scripts/r940_share_only_repeated_historical_source_hash_maps_and_recover_every_original_receipt.py，blob 02113af46c4279255f1fb326cbd9bdc886e43647；配置topics/visible-flex-new-mechanism/computations/20261209-share-repeated-historical-source-metadata-with-exact-reconstruction.json，SHA256 574a064d2db902531dbfe33350dc28463c2066aab956d904d500faf91cb8e12b；触发39a76be81528c0f7d578f6fabfe3e60d56214587。逐文件前后blob/SHA256/字节数及全题实际Git树大小保留于原生工件。元数据共享不改变任何科学结论或准入状态。

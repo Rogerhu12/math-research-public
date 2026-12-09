@@ -101,3 +101,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 真实六控返回48295671654在92定义结点过两周期；48297093714严证同一末相两签/像差；46个面积中性支撑48297656015将426时焦/球降至1.010776/1.002199，完整度量误.500991；[新改初宽度48299502811](results/R940-changing_the_initial_gauss_width_reduces_the_directional_diameter_proxy_but_leaves_a_measured_early_focal_excess.md)的初焦仍1.0182511。各物证明与失败分别保存。
 
 - 2026-12-09 12:40 UTC C：48298172390的12个新全帽真实步在独立双焦/双球表过，48300291857保同像正材料全图，48300858666将旧采样K=−353.09..313.25替为全域严格|K|<.949999945的新径规（实际谱.228475）。48303493178保持这一g继续3D世界＋真有限谱锥，双五次新位置另核全软帽焦和D。 [正文](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。
+
+- 2026-12-09 12:42:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull且双README未变；共享186份历史来源哈希映射，原回执逐字恢复全通过，回收4069348B；run 48304284608。输入、证明、脚本、run及输出SHA全保留，继续同物全g与宏下界。
