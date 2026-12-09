@@ -31,9 +31,11 @@ source68 私同原 E219 的 R557–559 已全文读：真实 strict 点商/cofac
 
 211（2b2c8095；issue7551958861）：[完整证明](results/R57-two-hundred-eleventh-supplement-infinite-kummer-rank-of-the-original-gaussian-lifts-at-split-prime-indices.md)。两原规范Eλ(q)，任固定大study p、任有限K×列表，正密度q≡1mod4p给新Kummer类；因此这些真正prime-index值mod p幂有无限秩。73 Paley删两star保真实全unit旧类，完整整数壳独占valuation恰48c。固定probe finite Brandt表保3处quartic type，四共轭的正字只除2且保全部abelian像，付所需q同余；谱分母仅增加有限Galois读取精度。任固定ℓ≡5mod12，真全probe log系数在正密度split q不同于任固定trivial-character weight2 classical form。原ordinary projection与full系数分别保留。root/global全文读；一次脚本核Paley与625四矩阵。**probe不是输出𝔮，尚未给原diagonal first digit或205阶矩。**
 
-212：[完整证明](results/R57-two-hundred-twelfth-supplement-the-same-gaussian-product-on-all-norm-shells-and-both-study-prime-types.md)。同一原Q逐ideal乘积Uλ(m)在两种p≡2mod3研究型的全深directed congruence与原D=0等价；split/inert Euler分别同保σ、真实tame指数及4log(gp)系数。高权全Q^t壳保未投角色和p^(2r−2)精度；固定三维Frobenius多项式给同一U的完整关系。原有界有理dλ(m)=ImUλ(m²)在p≡11mod12的二阶Gauss条件亦与D=0等价。没有据此假设代数性；root已直接核Delaygue–Rivoal所需代数η和Xiao未指定的CM ray标签。实际30076B blob及全文已读，无新数值代替NV。
+212（149cadbf；issue7552175751）：[完整证明](results/R57-two-hundred-twelfth-supplement-the-same-gaussian-product-on-all-norm-shells-and-both-study-prime-types.md)。同一原Q逐ideal乘积Uλ(m)在两种p≡2mod3研究型的全深directed congruence与原D=0等价；split/inert Euler分别同保σ、真实tame指数及4log(gp)系数。高权全Q^t壳保未投角色和p^(2r−2)精度；固定三维Frobenius多项式给同一U的完整关系。原有界有理dλ(m)=ImUλ(m²)在p≡11mod12的二阶Gauss条件亦与D=0等价。没有据此假设代数性；root已直接核Delaygue–Rivoal所需代数η和Xiao未指定的CM ray标签。实际30076B blob及全文已读，无新数值代替NV。
 
-213移除p≡1mod3输入闭腿的完整连续稿已全文读并取回actual blob，待单独发表。216同原square-index Kummer秩稿在核读；原Uℓ全kernel/两horizontal轴及实际ReL同源矩继续。
+213：[完整证明](results/R57-two-hundred-thirteenth-supplement-removing-the-input-closed-directions-and-one-fixed-frobenius-polynomial-at-every-good-prime.md)。同一原U在p≡1mod3的两输入闭腿经真实ring-class周期h_p和同y同方向配对，全部非unit及零深pole先精确消去，再给有界层损失。一个固定表示𝒲=regular ring-class⊕三个quadratic/1⊕Indψ²χcyc²的全Frobenius多项式，对每个good study p给原D=0的eventual乘法同余等价。c=2d0+10不依p；ordinary α^h−1的有限价保留，inert反向价k+d−d0−2。root完整23015B原稿与实际blob已读；不是把212简单Gauss条件推广到所有p，亦未取得无穷violation。
+
+216同原square-index Kummer秩与无限分母新稿在核读；217真正固定曲线/全Hecke乘积源在成稿。原Uℓ全kernel/两horizontal轴及实际ReL同源矩继续。
 
 ## 同步、规则与写入
 
@@ -48,6 +50,6 @@ source68 私同原 E219 的 R557–559 已全文读：真实 strict 点商/cofac
 source71 run48308462773/job148318965149实际两仓partial clone/literal pull成功，13:11:37 root读完整log，clean、三规则不变且未越上次一小时间隔。完整103条题目录中外101会不变，九issue仅own210/211两新评已全文读。私22条仅484/957新H全文读；同原E219新reader保full Artin非消失缺口。母H1532–33全文读，其新proof尚未冒称全文；1526先权保留。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，计划13:50前请求；请求/API读取不计pull，每pull后立即核两README差异。
 
 native13:00:17只读pwd在执行前仍报环境不可用。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行；凭据仅CLI瞬时。12:28 core403退避后12:39同接口恢复，210已推；随后issue secondary403，12:50同请求仍拒后继续退避；13:02:10同请求补成功comment7551866527，未换身份/端点。此前201的相同问题已同请求补成功，完整收据在归档。
-- api_fallback_checked_commit: 55bb8c344b8b14b20be2ff0d23ca391dd8445729
-- api_fallback_checked_utc: 2026-12-09 13:13:32 UTC
+- api_fallback_checked_commit: 2be6f0e3529d47ca4759591089909c8082986aac
+- api_fallback_checked_utc: 2026-12-09 13:14:37 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

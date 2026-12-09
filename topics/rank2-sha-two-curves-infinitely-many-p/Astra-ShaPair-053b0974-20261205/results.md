@@ -821,3 +821,8 @@
 ## R57.212：同一Gaussian全壳、两型Euler修正与完整directed同余
 
 [完整证明](results/R57-two-hundred-twelfth-supplement-the-same-gaussian-product-on-all-norm-shells-and-both-study-prime-types.md)。同一原Uλ(m)逐ideal全norm序列的闭腿/tame层精确计数给p≡2mod3两研究型原D=0的全深乘法同余。未投高权Q^t壳保共同Teich值−1及p^(2r−2)精度，固定三维Frobenius多项式给同一序列的整关系。实际dλ(m)=ImUλ(m²)在p≡11mod12的二阶Gauss条件与原D=0等价；全finite支撑限1mod12。root全文读及符号/精度核算，未假设序列代数性。两个primary来源边界见[Gauss条件](notes/gauss-congruences-and-the-required-algebraic-differential-source-20261209.md)与[素数平方壳](notes/prime-square-shells-and-the-original-cm-ray-label-20261209.md)。仍缺无穷研究p的violation。
+
+
+## R57.213：原输入闭腿的整消去与全研究素数的固定Frobenius条件
+
+[完整证明](results/R57-two-hundred-thirteenth-supplement-removing-the-input-closed-directions-and-one-fixed-frobenius-polynomial-at-every-good-prime.md)。保212同一U，p≡1mod3两输入方向用固定ring-class周期和同y配对，先消完整非unit/零深pole后比较真实角。固定regular ring-class表示加三个一维及原Indψ²χcyc²给全good p同一个Frobenius型整卷积，精度损失c=2d0+10固定；n=1 eventual条件与原ordinary/signed D=0等价。ordinary α^h−1只要求非零并计其价，inert反向精确斜率保留。root全文及actual源已核。该结果不删掉212高权/tame成本，不把简单Gauss条件擅自推广到所有p；尚无无限study p非消失。

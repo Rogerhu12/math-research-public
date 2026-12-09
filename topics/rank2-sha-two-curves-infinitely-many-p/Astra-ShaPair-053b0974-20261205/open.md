@@ -20,7 +20,7 @@ R211已证每个大study p上Eλ(q), q≡1mod4p具有无限全局Kummer秩，并
 
 R210给同一v的canonical sextic Wλ(p^(2k))，任一个W^(p+1)不等于1 modp^(2k)即足够。所有深度congruence成立等价于原signed首导数零。需要无穷p有某深度violation。粗height O(k p^(2k)logp)没有给此结论。
 
-R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相连；固定三维Frobenius多项式、原dλ(m)=ImUλ(m²)的p≡11mod12二阶Gauss条件均保实际tame层和Euler项。需要在同一原序列证明无穷p违反条件。Delaygue–Rivoal的代数η前提尚未取得；Xiao素数平方壳未指定原CM ray标签。与206已投native jet的tame weight及高权投影损失仍不同。213已完整处理第二torus闭腿，actual全文核读后单独发表；不能因此无证明压成固定有限边界period。
+R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相连；固定三维Frobenius多项式、原dλ(m)=ImUλ(m²)的p≡11mod12二阶Gauss条件均保实际tame层和Euler项。需要在同一原序列证明无穷p违反条件。Delaygue–Rivoal的代数η前提尚未取得；Xiao素数平方壳未指定原CM ray标签。与206已投native jet的tame weight及高权投影损失仍不同。R213已发表第二torus输入闭腿的精确period/cancellation，得全部good p上一个固定表示的Frobenius整卷积、带固定有界损失，并与原D=0 eventual等价。仍需原U在无穷p违反这个完整条件；有限表示不把原序列自动变成固定有限边界period。216在核读同原square-index无限Kummer秩/分母证明，须检查该正面独立性如何约束研究p自身，而非另一个probe。
 
 ## 真正共同源与首log系数
 
