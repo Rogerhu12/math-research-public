@@ -1,0 +1,8 @@
+{
+  "source_commit": "16570530b97fc5f57c41d7d7828cfe96590f8082",
+  "retained_current_manifest": "results/runs/48189787898/extension-1-H040-soft-free270-continue-5-steps-and-797-tiles-with-K20-ancestry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2145,
+  "tracked_directory_before_bytes": 199983632,
+  "registry_sha256": "06c6f419b3b4a02f42d0ec21df788b7f26e6ded980636ad9d0301eb5abf808bb"
+}
