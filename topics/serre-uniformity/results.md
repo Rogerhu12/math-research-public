@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index**（已证明）：[完整证明](results/R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index.md)。引用R1605已证明的完整整倍点表，不重计该结论。原素指标r、实际约化阶t≥3与s≡±r (mod t)、(s,6)=1、s≠±1满足 p|D_s^{12E}−1 且右侧非零，其中 E=(p−1)/gcd(p−1,(r²−s²)/t)，故 E≳log p/s²。消费同一原Eisenstein下降给出的s=−1±6n₀：全有效窗口E≳log p/W₀²，r/p=o(√log log p)时E≥(log p)^{1−o(1)}；SS时去除t至多损失因子2。这约束r−s与r+s共同吸收p−1素因子的程度，不预定固定小指标；小交叠情形仍保留。
+
 - **R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime**（已证明）：[完整证明](results/R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime.md)。把前条量词强化为：一个固定正密度素集中的任p>P₀先定，再任意选finite S（可含全部v≤F(p)、v1modp）及有限torsion精度；仍有无穷原J、den=(qℓ)^p、无Q素度同源，全部所选位精确匹配同一CM参考，K=−2却由真实配对排。固定辅助curve V(t)=W(h)与p无关，V的degree24几何Galois惯性(3,4,2)，Wdegree10且1/4上有simple原像使拉回满monodromy；Weil给全部大v局地解。令ℓ≈4/q直接给Z=(L/q)²，无需v处p-power满射；两prime CRT交域仍有效，即使其度含p。
 
 - **R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve**（已证明）：[完整证明](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)。对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。

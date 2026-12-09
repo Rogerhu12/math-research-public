@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148530768756 actual git pull --rebase：公2026-12-09T17:55:56Z已读a3765e40bb1acf98a7f67910a40cb6af278ba027，私2026-12-09T18:04:31Z已读364162de886424688bc89fd890661d942387bd48；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_quadratic_reduction_order_cofactor
+
+**R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index**（已证明）：[完整证明](results/R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index.md)。引用R1605已证明的完整整倍点表，不重计该结论。原素指标r、实际约化阶t≥3与s≡±r (mod t)、(s,6)=1、s≠±1满足 p|D_s^{12E}−1 且右侧非零，其中 E=(p−1)/gcd(p−1,(r²−s²)/t)，故 E≳log p/s²。消费同一原Eisenstein下降给出的s=−1±6n₀：全有效窗口E≳log p/W₀²，r/p=o(√log log p)时E≥(log p)^{1−o(1)}；SS时去除t至多损失因子2。这约束r−s与r+s共同吸收p−1素因子的程度，不预定固定小指标；小交叠情形仍保留。
+
+根逐式核对Silverman平移、b²=a^t、12次方消除全部坏位归一化和符号、零二次指数的gcd惯例、R1605原整点表适用范围、原下降6n₀V_s t|(r−s)及SS的最多2倍损耗。R1605 cf3b2f82f9f06cf4925c8cbe487d65c03cce5dd8已完整读取；整点表及固定除数有限性均为旧结论，仅引用。先前候选稿中的另证与计算证书全部删除，不计新覆盖。新结论是二次指数补因子下界，未给所有r,p的统一排除。
+
+本次实际同步：run48167530304/job148530768756 actual git pull --rebase：公2026-12-09T17:55:56Z已读a3765e40bb1acf98a7f67910a40cb6af278ba027，私2026-12-09T18:04:31Z已读364162de886424688bc89fd890661d942387bd48；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
