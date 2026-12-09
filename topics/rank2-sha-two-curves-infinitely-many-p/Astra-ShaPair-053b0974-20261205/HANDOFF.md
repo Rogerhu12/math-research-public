@@ -16,7 +16,7 @@ root亲读TYZ2017 Th2.4/Lem2.5/附A.3–5；171及173用ramified character的一
 
 最新外部输入及其缺失比较见[source58](notes/source-sync58-and-new-transcendence-inputs-20261209.md)、[source59](notes/source-sync59-and-the-fixed-quaternionic-second-moment-20261209.md)、[原文范围](notes/actual-period-maps-and-cross-prime-integer-inputs-20261209.md)、[source60](notes/source-sync60-and-the-fixed-characteristic-zero-selector-20261209.md)。Bachmann为实际base2/伯努利短区间身份；Wappler二次pencil仍容许通常Selmer维数>2；cubic-Chabauty另有Conj4.8且对象V_pE(1)；Rosen固定递推要求同一Frobenius函数与非零可达类。均未直接解决原Sha量词。未以尚未独立build的新Lean声明作黑盒。
 
-当前新核Kiefer Math.Z.301(2022) Th8.10及2109.06603 Th5.1原文：完整null-point求和的留数可用于固定共同源；rational Witt rank2、球frame、例外常数和全部旧cosets必须逐项匹配。此构造仍在审核，未登记为已证结论，也未由holomorphy推出非零。
+174亲核Kiefer Math.Z.301(2022) Th8.10及2109.06603 Th5.1完整null-point公式，rational Witt rank2、球frame、所有旧cosets及κ=1常数均已匹配。GMR与EFMV普通Taylor周期定理的实际下界、factorial及period条件见source61；没有以周期性冒称跨p非零。
 
 ## 最近结论与真实接口
 
@@ -34,6 +34,8 @@ root亲读TYZ2017 Th2.4/Lem2.5/附A.3–5；171及173用ramified character的一
 
 [173完整证明](results/R57-one-hundred-seventy-third-supplement-one-unshifted-edge-for-the-original-and-eight-mark-periods.md)：173：同一个真实3-edge向量f⁺给I_F(f⁺)/I_K′(f⁺)=ξ(−2/3)(A+B)/(12P_M)，不再需5处平移的两个F周期。实际3-prime在Cl(M)=C8生成，四端全卷积付齐。Gaussian全局非零参考标定selftwist符号，两个2处必须耦合，原F与primitive K′读数具有不同的真实dyadic类型。5处两个六邻圈的全部26条系数保留；χ5χq双伴侣不以根号消掉，只在完整K′边求和消失。原F的真两处旧平移平均给𝒜I_F(𝒯f⁺)−a5²I_F(f⁺)/6=ξ(−73)c_d Z_L,5(ε)/9，固定quartic旧值−2i使右端为原参考的研究单位。仍需控制这一具体trace或原period的严格一阶估值。
 
+[174完整证明](results/R57-one-hundred-seventy-fourth-supplement-two-fixed-orthogonal-residues-and-the-common-gaussian-norm.md)：174：对所有正4|t，给固定tame的真投影A_t∈Q、B_t,c∈Q(i)，只有限old标签c；任一研究p且p−1|t，原𝓜=0迫v_π(αA_t+B_t,c)≥3(1+v_p t)，并保全Qp极限。旧Euler全为1使全部tame V_d f_t的支撑两两不交，故投影无需变动Gram行列式。全null-point Kiefer留数给两个固定权1正交模芽F₁、F₂,c；真实norm分母为固定权2Gaussian芽G，A_t=F₁[t,t]/(C_S·binom(2t,t)·G[2t])，B同分母，C_S=816/(851π_circ)。全部旧cosets、imprimitive点、球frame、κ=1例外常数及二项式因子保留；G[2t]>0。没有将裸复系数直接modp，也未证原组合无穷p非零。
+
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须无穷不同p至少一份完整M₂∈Qp非零，允许正估值。九块Padé真非零贪心子式及全分母已登记，仍缺同一子式净全局预算。逐行native gcd不控制逆差分高Smith及p依赖权；L=J不合九块约束。新增共同读数与primitive参考均不可替代原读数的无穷p非消失。
 
 ## 同步、规则与写入
@@ -50,8 +52,8 @@ source61 run48244196802/job148098512376真实partial clone/pull两库成功，ro
 
 06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近06:27:35 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
-173提交3c26fd7b8063c7ee6406f5f4214de29e54dc7175已报issue85 7542613858；172提交04887892c8b67a7d208634b37a645a7fe8090031已报7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报7541987906。168–173均root全文核对；173脚本06:31:07 UTC验证全部26邻、8×6 dyadic、3-prime和四quartic旧行。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+173提交3c26fd7b8063c7ee6406f5f4214de29e54dc7175已报issue85 7542613858；172提交04887892c8b67a7d208634b37a645a7fe8090031已报7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报7541987906。168–174均root全文核对；173脚本06:31:07 UTC验证全部26邻、8×6 dyadic、3-prime和四quartic旧行。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: b1709b704d181e19c508d58b856c63acb2cfb4e6
-- api_fallback_checked_utc: 2026-12-09 06:35:58 UTC
+- api_fallback_checked_commit: 5a68f2e240084555c8dcaeac55d2d20c7a937818
+- api_fallback_checked_utc: 2026-12-09 06:40:29 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

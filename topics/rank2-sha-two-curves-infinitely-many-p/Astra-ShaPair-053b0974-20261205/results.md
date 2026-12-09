@@ -626,3 +626,10 @@
 173：同一个真实3-edge向量f⁺给I_F(f⁺)/I_K′(f⁺)=ξ(−2/3)(A+B)/(12P_M)，不再需5处平移的两个F周期。实际3-prime在Cl(M)=C8生成，四端全卷积付齐。Gaussian全局非零参考标定selftwist符号，两个2处必须耦合，原F与primitive K′读数具有不同的真实dyadic类型。5处两个六邻圈的全部26条系数保留；χ5χq双伴侣不以根号消掉，只在完整K′边求和消失。原F的真两处旧平移平均给𝒜I_F(𝒯f⁺)−a5²I_F(f⁺)/6=ξ(−73)c_d Z_L,5(ε)/9，固定quartic旧值−2i使右端为原参考的研究单位。仍需控制这一具体trace或原period的严格一阶估值。
 
 [Complete proof](results/R57-one-hundred-seventy-third-supplement-one-unshifted-edge-for-the-original-and-eight-mark-periods.md) · [Exact finite verification script](scripts/r173-the-common-three-edge-two-dyadic-sectors-and-the-six-neighbor-trace.mjs).
+
+
+## R57.174 — Two fixed orthogonal residues and the common Gaussian norm
+
+174：对所有正4|t，给固定tame的真投影A_t∈Q、B_t,c∈Q(i)，只有限old标签c；任一研究p且p−1|t，原𝓜=0迫v_π(αA_t+B_t,c)≥3(1+v_p t)，并保全Qp极限。旧Euler全为1使全部tame V_d f_t的支撑两两不交，故投影无需变动Gram行列式。全null-point Kiefer留数给两个固定权1正交模芽F₁、F₂,c；真实norm分母为固定权2Gaussian芽G，A_t=F₁[t,t]/(C_S·binom(2t,t)·G[2t])，B同分母，C_S=816/(851π_circ)。全部旧cosets、imprimitive点、球frame、κ=1例外常数及二项式因子保留；G[2t]>0。没有将裸复系数直接modp，也未证原组合无穷p非零。
+
+[Complete proof and fixed-source formulas](results/R57-one-hundred-seventy-fourth-supplement-two-fixed-orthogonal-residues-and-the-common-gaussian-norm.md).
