@@ -31,3 +31,9 @@ run185（48424497764/job148734330981）六条完整补证均逐条推送成功�
 原生推送会话80591随后在exec-server传输中断中失联；恢复核读远端时，登记请求和HANDOFF仍未含该本地提交cb99cd92，故继续以根README授权的小文本API补交。本地提交只改本课题HANDOFF和登记请求；再次恢复时先对照远端，避免重复登记，再正常pull/rebase。环境切换丢失了较早的临时变量，上一条回执补交中的缺失变量已在此更正为实际拉取信息。
 
 继续原完整Γ图谱与Rubin整特征理想的连接、范数7真实Möbius读数到native二阶的独立非零，以及同一原矩阵的全p分母与固定真rank2首槽族。仍未证明原Δ(0)在无穷p非零；不把高字符、移位或秩零辅助曲线作为完成。
+
+### R1561补证：The complete integral spectrum and every principal-character value of the original inert graph
+
+原T=ρ(g)的formal invariant line为Λ整自由秩一，有限图整商的谱恰0及所有奇导primitive字符；原首槽Δ的主字符值精确给N_p(−d)乘已付单位，并由全部非平图标整Cauchy插值以p^m逼近。没有增设第二Jacobi变量或将移位值认成原点。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 23:16:03 UTC，Actions run 48428738933 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2f1c7d06f8c41e6747ee03036b7ddd9f7287d143**；相对前次已读提交，根 README 与本课题 README diff 均为空。

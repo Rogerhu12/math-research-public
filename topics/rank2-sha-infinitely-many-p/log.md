@@ -343,3 +343,5 @@
 2026-12-09 22:51:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：Supersingular divisor generation and full-depth derivatives at every sufficiently large study prime。Ihara–Prasad真实超奇差生成与q²图同色强近似，把同固定塔构造扩至E17和389a1每个充分大p、每个p^j和指定可容q；充分高χ的原q导有精确p^j阶。未将高角非零回传成原曲χ1通常主部有限。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:51:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The genuinely unmarked norm-thirteen shell and its original and quadratic toric components。精确Actions模1009唯一原Q行证W(1,2δ)≠0及W(2,3)=−W(1,2δ)，未加flag的13壳=54w log_p3 log_p(16/3)恒非零。两行和为原Θ的−7−[τ]−[τ]⁻¹平移，差为13二次toric分量；新秩零曲E494325全Sha有限不代替原E225二阶非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:16:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The complete integral spectrum and every principal-character value of the original inert graph。原T=ρ(g)的formal invariant line为Λ整自由秩一，有限图整商的谱恰0及所有奇导primitive字符；原首槽Δ的主字符值精确给N_p(−d)乘已付单位，并由全部非平图标整Cauchy插值以p^m逼近。没有增设第二Jacobi变量或将移位值认成原点。完整源稿已逐字收录正式证明。
