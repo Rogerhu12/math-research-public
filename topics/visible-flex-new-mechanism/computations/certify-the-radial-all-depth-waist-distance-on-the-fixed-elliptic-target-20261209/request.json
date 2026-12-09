@@ -1,0 +1,8 @@
+{
+  "input_run": 48257862020,
+  "input_artifact": 16261991383,
+  "input_archive_sha256": "adada29c36b747b205fb84280c1b37e5e0ad2e42994a3c0fa1eb95324c05fd87",
+  "angle": "pi",
+  "unit_cells_per_normalized_span": 80,
+  "scale_exponent": 30
+}
