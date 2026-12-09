@@ -39,7 +39,11 @@ lenC=2len(H/Rζ)、FittC=Fitt(H/Rζ)²仅DVR长度式；不造C→cyclic donor m
 
 Nek10.7.6(iii)使每个X elementary divisor的multiplicity偶，剥244两个R/T后C≅⊕(R/T^i)^{2m_i}。Σi m_i=h=ordΘ−1、2Σm_i=原whole corank，故T^h C=0；在247 actualray Fitt(H/Rζ) C=0。C非零不能cyclic，若有真cyclic upper将排C；但Fitt平方不提供map，lenC=2h亦直接排C→donor长h的单射。half M非规范且可非cyclic；R195反射两distinct oldchars不迫ordΘ奇数。所有大split的结构与247仅特定ray的几何范围已分清。root actual13218B及Nek精确primary/errata全文核。
 
-245/246/249 SS/Witt、250actualjointlift及238/240–242仍逐篇核，不借草稿作原已证结果。
+## R245：全部oriented两惯混合系数的同一有符号标量
+
+[完整证明](results/R57-two-hundred-forty-fifth-supplement-one-signed-scalar-for-all-oriented-two-inert-mixed-coefficients.md)。同一c、Gaussian t±、Weil ζ及angular tame frame给rankzero donor矩阵L反对称、MW determinant D反对称、完整S对称。239真finite/singular公式保Frob在E′先于twist；第三Cheb prime连接primitive rows，additive tests与i/Sah延到所有nonprimitive rows。得compatible C_(p,d)∈Zp、各depth/pair均S=C D L、(C)=p^(t_d/2)或无限时0，无逐pair任意rescaling。四prime Plücker式保nonunits；跨study p非零仍缺。
+
+246/249 SS/Witt、250actualjointlift及238/240–242仍逐篇核，不借草稿作原已证结果。
 
 ## Source77、同步与执行
 
@@ -55,6 +59,6 @@ Nek10.7.6(iii)使每个X elementary divisor的multiplicity偶，剥244两个R/T�
 
 run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native17:23:27进程前仍不可用，下探≤18:23:27。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。现无hold；root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: 4936b6526a4e013dc858b3ca5b92a402d37e9940
-- api_fallback_checked_utc: 2026-12-09 17:51:16 UTC
+- api_fallback_checked_commit: fd42553d8002f68ad95d79ec74a968ec749c4920
+- api_fallback_checked_utc: 2026-12-09 17:53:10 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

@@ -146,3 +146,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57 Supplement 248 — paired elementary divisors of the usual residual module
 
 [完整证明](results/R57-two-hundred-forty-eighth-supplement-paired-elementary-divisors-of-the-original-ordinary-residual-module.md). The actual compact induced CM family has a bilinear alternating self-duality with identity coefficient involution. After finite-level duality and Shapiro, its ordinary local conditions are exactly those defining the original usual group. Nekovář's symplectic theorem, with all local errors checked including the bad places, makes every residual elementary divisor occur an even number of times. Thus \(C\simeq\bigoplus(R/T^i)^{2m_i}\) and \(T^{\operatorname{ord}\Theta-1}C=0\). On the geometric ray of R247, the actual donor quotient's Fitting ideal annihilates C. Neither a cyclic bound for C nor nonvanishing of an original first derivative has been proved.
+
+## R57.245 — one signed scalar on the full oriented packet
+
+[Full proof](results/R57-two-hundred-forty-fifth-supplement-one-signed-scalar-for-all-oriented-two-inert-mixed-coefficients.md). A single compatible Weil/tame frame gives \(S_\lambda(\ell,r)=C_{p,d}D_d(\ell,r)L_b(\ell,r)\) at every depth and on every oriented pair. Both \(D,L\) are alternating. A third-prime connection and additive Chebotarev/Sah detection extend the auxiliary-independent scalar to nonprimitive rows. Its ideal is \(p^{t_d/2}\), or zero for infinite whole primary. The four-prime Plücker identity requires no division by nonunits. No varying-study-prime nonvanishing is proved.

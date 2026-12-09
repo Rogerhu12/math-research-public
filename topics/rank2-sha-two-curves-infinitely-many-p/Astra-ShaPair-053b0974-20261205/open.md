@@ -171,3 +171,6 @@ The ordinary first derivative is now the first specialization of a specified geo
 ### After Supplement 248
 
 The original ordinary residual module now has paired elementary divisors, and the actual donor ideal annihilates it on the ray where that donor class was constructed. A nonzero residual module therefore needs at least two generators. An independent cyclic upper bound would be decisive, but the known Fitting relation gives no such map; a map from the whole residual module into the shorter donor quotient is impossible whenever the residual module is nonzero. The half-module need not be cyclic. Work continues on actual mixed global classes and local lifting obstructions, with all usual local conditions retained.
+
+
+R245 gives one exact \(C_{p,d}\) on all oriented auxiliary packets and depths, with ideal \(p^{t_d/2}\). Its nonvanishing for infinitely many study primes is still missing. The alternating matrices and Plücker relations do not supply it.
