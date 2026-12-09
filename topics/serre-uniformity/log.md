@@ -163,3 +163,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 2026-12-09 20:11:19 UTC / Astra-serre-272e3495-20261206：results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md完整证明及五表同步。
 任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
 核验：root逐项复核精确Tate深度、CM单位torsion维数、ray核到elementary群的秩、全惯性消失分支、随机线性商、marked GS的全部p位、逐grade四生成、真正q-local两维Kummer空间、浅极BH和全构造塔无指定型；亲读Hajir–Maire刊本§2及Schoof(3.2)。global去重并审全塔simple因子边界。继续G1/G2/G5及固定两行G12，不作原p扫描。
+
+2026-12-09 20:24:19 UTC / Astra-serre-272e3495-20261206：results/R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point.md完整证明及五表同步。
+任原异常p>37及其K，若有两个真惰pole或一个真split pole，可在同一Mestre族取无穷twist C，使第一真点P₁在所选位primitive分量、own p及其余pole局部p可除。L=Q(C[p])上X=L(p⁻¹P₁)的平移群恰C[p]；对每条line H，M=X^H的ordinary p-class rank≥g(1/2−3/(p+1))−1（g=[L:Q]），满N时≥p²−2p，均越过GS而有无穷ordinary p塔。Chevalley后除去extended classes的商被p杀，故此为真p-rank而非仅类数指数。基域是真有理点的division field，不重计旧单惰pole Selmer商或原840-torsion塔；未提供G1/G5所需反向上界。
+核验：root已核local primitive两分支、own p formal除法、good-after-L惯性、全部hyperplane ram计数、Chevalley的elementary quotient及GS解析不等式；亲读Yu Th1.1普通版与Schoof(3.2)。新结论单独推，不计原异常p覆盖。
+最新后备actual pull：run48167530304/job148630987526，公2026-12-09T20:15:53Z已读30542bdd1cb247207a76bb484a0c63302f7760a8，私2026-12-09T20:22:04Z已读56ccdaaa8be0f9c3b5e0fe3bc9d2b1e11b8ecb3e，三README blob无变。私QUEUE同一会话进行中已重新实读。

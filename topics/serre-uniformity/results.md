@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point**（已证明；指定点field结构，非G1排除）：[完整证明](results/R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point.md)。任原异常p>37及其K，若有两个真惰pole或一个真split pole，可在同一Mestre族取无穷twist C，使第一真点P₁在所选位primitive分量、own p及其余pole局部p可除。L=Q(C[p])上X=L(p⁻¹P₁)的平移群恰C[p]；对每条line H，M=X^H的ordinary p-class rank≥g(1/2−3/(p+1))−1（g=[L:Q]），满N时≥p²−2p，均越过GS而有无穷ordinary p塔。Chevalley后除去extended classes的商被p杀，故此为真p-rank而非仅类数指数。基域是真有理点的division field，不重计旧单惰pole Selmer商或原840-torsion塔；未提供G1/G5所需反向上界。
+
 - **R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field**（已证明；原field结构，非G1排除）：[完整证明](results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md)。任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
 
 - **2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair**（完整源核对；不计新增覆盖）：[证明与核对](notes/2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair.md)。2612.00111v2 Lem7.13证明末段声称不存在的S3域由X³−12X−14直接反驳：二进Eisenstein、disc=1620、二次域Q√5、仅2/3/5歧、7处恰未歧二次。此只否定该class-field的额外2处步骤，未否定模曲线命题本身或Th7.14的两个奇level应用；后者的mod9反号ray类由ε⁸=21ε+13完整手算为零。旧完整六幂交域引用及新直接S4排除不依赖错误步骤。
