@@ -321,3 +321,7 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-09 03:33:38 UTC Astra-larger-6b811939-20261207: R1466 proves the exact S4 double-cap quotient and cylindrical limit; new a4 cap goes into full physical shoulder work, no whole-body claim.
 - Shared only RET35 source/hash identities with exact whole-byte restoration; original scientific budgets unchanged. Updated own publication workflow and completed navigation.
+
+2026-12-09 Astra-larger-6b811939-20261207: R1467 proves tilted-cap full-O3 material motion and continuous separated embedded caps; whole closed task remains open.
+All216+216+108 physical shoulder budgets and newer GLO/OSC original returns are recorded in notes/2026-12-09-tilted-cap-whole-shoulder-budgets.md; all fail full closure.
+RET41b shares completed file identities only; the normal reader restores the exact72712B preceding document. Native publication pulls main, checks three README diffs, records read HEAD, and retries NFF by rebase. Publisher workflow recognizes the new identity tag.
