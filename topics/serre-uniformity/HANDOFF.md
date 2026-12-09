@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：joint_support
+
+**R2119-a-strict-joint-cubic-support-bound-and-three-class-number-tests-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-strict-joint-cubic-support-bound-and-three-class-number-tests-at-the-same-eisenstein-companion.md)。对 [Δ]=[−3] 且同一实际 j0伴随 A 满足 E[N]≅A[N] 的整个原 M-Cartan N，无条件 U T≥c₀N^{2+c}：U为原J正非三倍支撑，T为负非三倍支撑。3分划置换 r 与四线标准 σ 的逐幂迹满足 |σ|≤r，正Euler下界来自固定χ−3；同时检测4cycle及split双换位，后者用A的有理3同源在mod3与原E迹异，得到严格超过平方的幂而无留数比假设。若还同A[2N]，以 α=κJ、β=κ4dA 的四条真实立方线给三个单向检测：l_j≤(2−η)l_0时分别强 H_b=20+UT²、H_+=20+UTU_−、H_−=20+UTU_+ ≥CηN^{4+cη}，其中U_+U_−=U。条件均是原pure cubic域删去6UT后的真类数-regulator比；β平/β=α±的退化立方类逐项列出，未强用反向三循环差。全符号、无ω/height门；U/T任大、三留数条件均失败及原全部p仍未排除。
+
+根全文亲核及R2040完整导子、度3/4移线与D8真J立方分支，auxiliary独立全文核验。单极仅用于非平α；J立方另由原R2040有效常数界处理。split一侧α=1,β非平时，A的maximal CM Frobenius判别式v3=1，E若同迹则projective scalar并迫9整除，故是真不等迹；反向未使用。逐素幂 t0/tj∈[−1/2,1] 经乘积仍保持，D(n)≤0对全部非检测整数成立；三个Hj与共删Euler、同N及同A均未放宽。
+
+本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
