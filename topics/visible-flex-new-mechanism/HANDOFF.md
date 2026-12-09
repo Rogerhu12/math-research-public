@@ -25,7 +25,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272，art16230161606/shared713ad11e**，4096矩形未决0，Gram<3.158060e−7、局部几何有余。其[真正残差下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；精化低于此数须先改表示，旧1ppm上证仍真。
 
-[真GC全六喷误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)已证固定x的r/s残差界、入口非扩张交换及skew框架传递，尚需全胞缺陷输入。[新三喷/GC缺陷量](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md)原生**48205816035，trigger b70fca73**只读同shared/Γ，61440点浮点诊断，不重PDE/旧Gram；结果待取。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
+[真GC全六喷误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)已证固定x的r/s残差界、入口非扩张交换及skew框架传递，尚需全胞缺陷输入。[新三喷/GC缺陷量](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md)原生**48205816035，trigger b70fca73**只读同shared/Γ，61440点已返：r/s317.227、GC残5124、frame6.06e−4、zz4.28e−4，非小误差桥；旧Gram证仍真。见[实际结果](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md)。下一仅z≤.02更密材料/深度＋直接偏差演化，不重原.45全肩。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 

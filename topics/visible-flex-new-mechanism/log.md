@@ -161,3 +161,8 @@ The [coverage/Hessian successor](computations/20261209-continue-the-actual-D-pai
 ## 2026-12-09 — Lossless root HANDOFF compacting
 
 The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [the linked snapshot](notes/2026-12-09-handoff-before-complete-physical-coverage-and-the-true-GC-residual-bridge.md). Only relative Markdown targets gain ../; the inverse transform was checked byte-for-byte as text. The live root section now keeps the true paired-world continuation, original D/r job, unique covered successor and actual GC defect diagnostic. B/C/D and any concurrent synchronization text remain from the current head. No scientific record or accepted result is deleted.
+
+
+## 2026-12-09 — Actual high-order core defects require a different input
+
+[Native result](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md), 48205816035/J147969325452/art16238460803. The same literal core has finite r/s peak317.22695, fixed-x GC residual5124.04, frame6.06e−4 and zz algebraic defect4.28e−4; first derivative defects stay≤3.09e−10. These are new finite measurements, not interval distance bounds. The old complete Gram proof remains valid. Change the short-core material/depth data and evolve its correction directly; do not rerun the old .45 full shoulder or try to fix actual point defects by interval subdivision alone.

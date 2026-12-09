@@ -1,0 +1,452 @@
+{
+  "native_run": 48205816035,
+  "job": 147969325452,
+  "trigger": "b70fca73c99fc2270c1e5638d12558dde134fdf7",
+  "receipt": {
+    "run": "48205816035",
+    "trigger": "b70fca73c99fc2270c1e5638d12558dde134fdf7",
+    "attempt": "1",
+    "source_blob": "72216e9c2cdb31836c5c560f5bbb3d2e064724ef",
+    "config_sha256": "5d72424a3c2a7ff316dbd2a2fc6f0bc1ee3cfe97fa58c2b7060f01eab89204fc",
+    "status": "completed",
+    "outer_wall_ns_including_import": 812211324
+  },
+  "artifact": {
+    "id": 16238460803,
+    "name": "actual-shared-core-gc-defects-48205816035-1",
+    "size_in_bytes": 5972321,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16238460803",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16238460803/zip",
+    "expired": false,
+    "created_at": "2026-12-09T01:33:48Z",
+    "expires_at": "2027-01-08T01:33:46Z",
+    "updated_at": "2026-12-09T01:33:48Z",
+    "digest": "sha256:abef8b26b7411a3717773f48c9693445a9250e6808f48757c728a286fd0befa4",
+    "workflow_run": {
+      "id": 48205816035,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "b70fca73c99fc2270c1e5638d12558dde134fdf7"
+    }
+  },
+  "result": {
+    "status": "measured",
+    "actual_same_shared_input_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+    "actual_same_waist_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+    "material_points": 61440,
+    "complete_original_angular_cells": 1024,
+    "original_depth_cells": 4,
+    "depth_end": 0.02,
+    "minimum_measured_reciprocal": 0.958213904169212,
+    "maximum_measured_reciprocal": 317.22695409166613,
+    "value_envelope_used_only_for_finite_indicator": 317.22695409166613,
+    "maximum_measured_material_angular_derivative": 35225.12700489099,
+    "maximum_measured_GC_residual": 5124.04191943797,
+    "maximum_measured_frame_residual": 0.0006058080678936734,
+    "measured_first_derivative_defects": [
+      1.6603323336698193e-10,
+      3.0831512443480654e-10
+    ],
+    "measured_second_derivative_defects": [
+      3.918536998253571e-8,
+      5.636400069151477e-8,
+      0.0004283709951736205
+    ],
+    "finite_grid_constant_majorant_indicator": 268.13244295692226,
+    "finite_grid_constant_exponent": 1.6908060983382711,
+    "that_indicator_is_not_a_certified_error_bound": true,
+    "maximum_normalized_exact_singular_cancellation_audit": 4.536728270552312e-11,
+    "primitive_saved_third_jet_remainder_max": 9.197883025587155e-14,
+    "primitive_and_shared_functions_evaluated_in_floating_point": true,
+    "no_new_Cauchy_PDE_integration": true,
+    "no_old_full_Gram_certificate_repeated": true,
+    "no_full_cell_residual_or_true_GC_distance_bound_claimed": true,
+    "no_change_to_any_running_physical_world": true,
+    "no_completion_claimed": true,
+    "pointwise_defect_member_sha256": "4567010fd186928e766a9c79ba44cc58fa507cc32e35939ee6b4bdff618d3037",
+    "profiles": [
+      {
+        "depth": 0.000625,
+        "depth_cell": 0,
+        "points": 3072,
+        "reciprocal_min": 0.9582139178150916,
+        "reciprocal_max": 301.349727195675,
+        "maximum_material_angular_derivative": 23118.361619013827,
+        "maximum_GC_PDE_residual": 3851.9666217389045,
+        "maximum_frame_residual": 0.000006462589893718668,
+        "first_derivative_defects": [
+          7.528388948122129e-14,
+          2.124134980182821e-12
+        ],
+        "second_derivative_defects": [
+          1.9617256772427652e-10,
+          3.2964453389798015e-10,
+          0.000004569741137925794
+        ]
+      },
+      {
+        "depth": 0.001875,
+        "depth_cell": 0,
+        "points": 3072,
+        "reciprocal_min": 0.9582139124402809,
+        "reciprocal_max": 301.3400996401358,
+        "maximum_material_angular_derivative": 22998.94119572756,
+        "maximum_GC_PDE_residual": 652.8598715506893,
+        "maximum_frame_residual": 0.000004294010385568995,
+        "first_derivative_defects": [
+          1.1083833843703968e-12,
+          7.19487565184766e-12
+        ],
+        "second_derivative_defects": [
+          7.303205346993357e-10,
+          1.1448243251813378e-9,
+          0.0000030363238627038666
+        ]
+      },
+      {
+        "depth": 0.0025,
+        "depth_cell": 0,
+        "points": 3072,
+        "reciprocal_min": 0.9582139149783595,
+        "reciprocal_max": 300.53872954522046,
+        "maximum_material_angular_derivative": 22946.138696534625,
+        "maximum_GC_PDE_residual": 1768.8384883488084,
+        "maximum_frame_residual": 0.000012708276582791791,
+        "first_derivative_defects": [
+          1.777055470130385e-12,
+          5.47112244727933e-12
+        ],
+        "second_derivative_defects": [
+          7.118364841611059e-10,
+          9.021972404617819e-10,
+          0.000008986108552304071
+        ]
+      },
+      {
+        "depth": 0.003125,
+        "depth_cell": 0,
+        "points": 3072,
+        "reciprocal_min": 0.9582139192830847,
+        "reciprocal_max": 300.57096935754896,
+        "maximum_material_angular_derivative": 23255.921627518048,
+        "maximum_GC_PDE_residual": 2126.4322110126072,
+        "maximum_frame_residual": 0.000018421252060287856,
+        "first_derivative_defects": [
+          2.1272699496583963e-12,
+          7.897260177723507e-13
+        ],
+        "second_derivative_defects": [
+          6.161761798419149e-10,
+          2.994911908624726e-10,
+          0.000013025792256220207
+        ]
+      },
+      {
+        "depth": 0.004375,
+        "depth_cell": 0,
+        "points": 3072,
+        "reciprocal_min": 0.9582139280414961,
+        "reciprocal_max": 301.4723525247551,
+        "maximum_material_angular_derivative": 23761.3489162534,
+        "maximum_GC_PDE_residual": 569.1358936327493,
+        "maximum_frame_residual": 0.0000068980200431496434,
+        "first_derivative_defects": [
+          1.0716297550733283e-12,
+          1.0341220737092443e-11
+        ],
+        "second_derivative_defects": [
+          1.0030906960474214e-9,
+          1.6873956958529307e-9,
+          0.0000048776367647426315
+        ]
+      },
+      {
+        "depth": 0.005625,
+        "depth_cell": 1,
+        "points": 3072,
+        "reciprocal_min": 0.9582139266361578,
+        "reciprocal_max": 300.87427763998835,
+        "maximum_material_angular_derivative": 23843.766161970365,
+        "maximum_GC_PDE_residual": 1660.237628166978,
+        "maximum_frame_residual": 0.000025319911838413894,
+        "first_derivative_defects": [
+          8.183937770105918e-13,
+          1.0598677172423753e-11
+        ],
+        "second_derivative_defects": [
+          9.80409846176643e-10,
+          1.7826049127251097e-9,
+          0.000017903881376488508
+        ]
+      },
+      {
+        "depth": 0.006875,
+        "depth_cell": 1,
+        "points": 3072,
+        "reciprocal_min": 0.9582139266303343,
+        "reciprocal_max": 302.6159464575719,
+        "maximum_material_angular_derivative": 24404.752455983133,
+        "maximum_GC_PDE_residual": 2313.944320530115,
+        "maximum_frame_residual": 0.000057155061421229916,
+        "first_derivative_defects": [
+          6.291202672291836e-12,
+          4.513753651969175e-11
+        ],
+        "second_derivative_defects": [
+          4.4542419245409895e-9,
+          7.809223339084869e-9,
+          0.000040414731510366356
+        ]
+      },
+      {
+        "depth": 0.0075,
+        "depth_cell": 1,
+        "points": 3072,
+        "reciprocal_min": 0.9582139261112735,
+        "reciprocal_max": 303.3742394687438,
+        "maximum_material_angular_derivative": 24938.067340030175,
+        "maximum_GC_PDE_residual": 3461.78845121794,
+        "maximum_frame_residual": 0.00007607296057906547,
+        "first_derivative_defects": [
+          1.0994225900782791e-11,
+          3.601212629679134e-11
+        ],
+        "second_derivative_defects": [
+          4.512173860853936e-9,
+          6.609102205239197e-9,
+          0.00005379170631722514
+        ]
+      },
+      {
+        "depth": 0.008125,
+        "depth_cell": 1,
+        "points": 3072,
+        "reciprocal_min": 0.9582139252163797,
+        "reciprocal_max": 303.86377359603625,
+        "maximum_material_angular_derivative": 25551.824054015473,
+        "maximum_GC_PDE_residual": 3767.4479814861884,
+        "maximum_frame_residual": 0.0000800218450220449,
+        "first_derivative_defects": [
+          1.380116068196757e-11,
+          1.1151448582590848e-11
+        ],
+        "second_derivative_defects": [
+          4.613899611720495e-9,
+          4.22393026222394e-9,
+          0.000056583989339655796
+        ]
+      },
+      {
+        "depth": 0.009375000000000001,
+        "depth_cell": 1,
+        "points": 3072,
+        "reciprocal_min": 0.9582139228815596,
+        "reciprocal_max": 303.9864459620434,
+        "maximum_material_angular_derivative": 26590.845257345783,
+        "maximum_GC_PDE_residual": 1264.1924358116817,
+        "maximum_frame_residual": 0.00003950145401750452,
+        "first_derivative_defects": [
+          1.1434196819027226e-11,
+          6.386155510636553e-11
+        ],
+        "second_derivative_defects": [
+          6.258831336001014e-9,
+          1.1147427163360607e-8,
+          0.000027931746050496297
+        ]
+      },
+      {
+        "depth": 0.010625,
+        "depth_cell": 2,
+        "points": 3072,
+        "reciprocal_min": 0.9582139205372386,
+        "reciprocal_max": 304.4423063820738,
+        "maximum_material_angular_derivative": 26947.575581079782,
+        "maximum_GC_PDE_residual": 3220.4839678750814,
+        "maximum_frame_residual": 0.00010738366215656207,
+        "first_derivative_defects": [
+          1.3276276750551356e-11,
+          1.557807619828446e-11
+        ],
+        "second_derivative_defects": [
+          4.837024605439345e-9,
+          3.822234521138084e-9,
+          0.00007593171597077391
+        ]
+      },
+      {
+        "depth": 0.011875,
+        "depth_cell": 2,
+        "points": 3072,
+        "reciprocal_min": 0.9582139170836985,
+        "reciprocal_max": 308.5622975972493,
+        "maximum_material_angular_derivative": 28169.676828033498,
+        "maximum_GC_PDE_residual": 2914.26164151225,
+        "maximum_frame_residual": 0.00018851917880410838,
+        "first_derivative_defects": [
+          2.262945951163802e-11,
+          1.2984588910440185e-10
+        ],
+        "second_derivative_defects": [
+          1.1993744833030192e-8,
+          2.3370376389739103e-8,
+          0.00013330319081769358
+        ]
+      },
+      {
+        "depth": 0.0125,
+        "depth_cell": 2,
+        "points": 3072,
+        "reciprocal_min": 0.9582139159324227,
+        "reciprocal_max": 310.0414581371135,
+        "maximum_material_angular_derivative": 28947.88748816512,
+        "maximum_GC_PDE_residual": 4172.626523111445,
+        "maximum_frame_residual": 0.00015944133120126508,
+        "first_derivative_defects": [
+          3.228286433028522e-11,
+          1.155997276751156e-10
+        ],
+        "second_derivative_defects": [
+          1.2562893041039696e-8,
+          2.2186552231036338e-8,
+          0.0001127420465570195
+        ]
+      },
+      {
+        "depth": 0.013125,
+        "depth_cell": 2,
+        "points": 3072,
+        "reciprocal_min": 0.9582139152948982,
+        "reciprocal_max": 310.71121177651816,
+        "maximum_material_angular_derivative": 29709.311025991658,
+        "maximum_GC_PDE_residual": 4552.220012409409,
+        "maximum_frame_residual": 0.00014486901758886577,
+        "first_derivative_defects": [
+          4.315780872103301e-11,
+          4.437539950964428e-11
+        ],
+        "second_derivative_defects": [
+          1.377275696074326e-8,
+          1.7112097519737874e-8,
+          0.00010243786508569348
+        ]
+      },
+      {
+        "depth": 0.014374999999999999,
+        "depth_cell": 2,
+        "points": 3072,
+        "reciprocal_min": 0.9582139146943291,
+        "reciprocal_max": 310.1834030575649,
+        "maximum_material_angular_derivative": 30863.318555052967,
+        "maximum_GC_PDE_residual": 2649.6602696670902,
+        "maximum_frame_residual": 0.00021347503798942825,
+        "first_derivative_defects": [
+          5.939444811501127e-11,
+          1.7292943370457825e-10
+        ],
+        "second_derivative_defects": [
+          1.698691059493658e-8,
+          3.10474919123959e-8,
+          0.00015094964762932793
+        ]
+      },
+      {
+        "depth": 0.015625,
+        "depth_cell": 3,
+        "points": 3072,
+        "reciprocal_min": 0.9582139123908496,
+        "reciprocal_max": 310.8593861593622,
+        "maximum_material_angular_derivative": 31535.616211210567,
+        "maximum_GC_PDE_residual": 5124.04191943797,
+        "maximum_frame_residual": 0.000361933417029149,
+        "first_derivative_defects": [
+          6.259907431937961e-11,
+          5.014581028272199e-11
+        ],
+        "second_derivative_defects": [
+          2.039843477072548e-8,
+          1.498036311103087e-8,
+          0.0002559255748061467
+        ]
+      },
+      {
+        "depth": 0.016875,
+        "depth_cell": 3,
+        "points": 3072,
+        "reciprocal_min": 0.9582139087588553,
+        "reciprocal_max": 315.90912252167374,
+        "maximum_material_angular_derivative": 33301.66376239178,
+        "maximum_GC_PDE_residual": 3218.3089795382325,
+        "maximum_frame_residual": 0.0003917073013532608,
+        "first_derivative_defects": [
+          8.724348569629757e-11,
+          2.4780220992743453e-10
+        ],
+        "second_derivative_defects": [
+          2.9242834876134355e-8,
+          4.564959484933702e-8,
+          0.0002769788910289777
+        ]
+      },
+      {
+        "depth": 0.0175,
+        "depth_cell": 3,
+        "points": 3072,
+        "reciprocal_min": 0.9582139072647782,
+        "reciprocal_max": 317.22695409166613,
+        "maximum_material_angular_derivative": 34070.68943180359,
+        "maximum_GC_PDE_residual": 3015.0565260036765,
+        "maximum_frame_residual": 0.00017166039281371015,
+        "first_derivative_defects": [
+          1.1127168681803851e-10,
+          2.4440725873906493e-10
+        ],
+        "second_derivative_defects": [
+          3.4525599488429216e-8,
+          4.778280646600321e-8,
+          0.00012138222790243444
+        ]
+      },
+      {
+        "depth": 0.018125,
+        "depth_cell": 3,
+        "points": 3072,
+        "reciprocal_min": 0.9582139060886938,
+        "reciprocal_max": 317.2175369221131,
+        "maximum_material_angular_derivative": 34625.28291833037,
+        "maximum_GC_PDE_residual": 4948.262718494363,
+        "maximum_frame_residual": 0.0002758001998485793,
+        "first_derivative_defects": [
+          1.3640828911915993e-10,
+          1.130437280694502e-10
+        ],
+        "second_derivative_defects": [
+          3.695586912836324e-8,
+          3.7555006972395646e-8,
+          0.00019502019214116887
+        ]
+      },
+      {
+        "depth": 0.019375,
+        "depth_cell": 3,
+        "points": 3072,
+        "reciprocal_min": 0.958213904169212,
+        "reciprocal_max": 314.41490749734794,
+        "maximum_material_angular_derivative": 35225.12700489099,
+        "maximum_GC_PDE_residual": 4611.117165432175,
+        "maximum_frame_residual": 0.0006058080678936734,
+        "first_derivative_defects": [
+          1.6603323336698193e-10,
+          3.0831512443480654e-10
+        ],
+        "second_derivative_defects": [
+          3.918536998253571e-8,
+          5.636400069151477e-8,
+          0.0004283709951736205
+        ]
+      }
+    ],
+    "wall_seconds": 0.593286232999958
+  }
+}
