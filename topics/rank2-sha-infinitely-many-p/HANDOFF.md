@@ -15,3 +15,9 @@
 用原正六倍权矩校准π−40、π100两低高行的非零转移比例，保留全部2/3/5标。CM范数自扭进一步使仅3处负行列式分量在原分裂研究素整树上恒零，所有角核同时消失；正行列式不获此结论。若E−648、E−200原通常主部无限，π−40整个GL2(Z3)紧轨在固定单位环上的质量与首对数为零。四变量真实余项因此遮蔽π100高行的非零质量，正六权会改变测试。E[2]三非平角色压回原二进线各为1/3，不能分离前条双项。主目标非零仍未完成。[完整证明](results/R1461-two-residual-ordinary-packets-and-the-full-compact-ternary-first-jet.md)。
 
 实际同步：2026-12-09 00:45:59 UTC，Actions run 48198913807 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cba672f9e6b22cf4b4d521e94e4eb9ff96c8d0a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1462：同一原始截面的秩零反对称输入与单一原秩二输出
+
+构造完整raw F：ΠF=cN(E−8⊗E−32−E−32⊗E−8)，ΠB*F=cO E−20000⊗E−200，两常数非零，保留2处真vacuum、3处全部九标及5处完整图。六交叉dyadic cells由原奇偶消去；三对角的Weyl相ω与角平均反相精确相加。共同旋转不变使单槽平均已等Π，因此E−200坏时两输出中心条件对全余变量成立。两对同属π−2，五处非平立方各投影范数1/5；未将此局部非零替换成变换后原p对数的非零。[完整证明](results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md)。
+
+实际同步：2026-12-09 00:47:34 UTC，Actions run 48199136219 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ff5bc6a6785a8b5c49c6f80a154fd233dbd3e35b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
