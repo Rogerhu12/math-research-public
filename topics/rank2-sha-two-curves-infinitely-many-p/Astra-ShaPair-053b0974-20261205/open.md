@@ -20,7 +20,7 @@ R211已证每个大study p上Eλ(q), q≡1mod4p具有无限全局Kummer秩，并
 
 R210给同一v的canonical sextic Wλ(p^(2k))，任一个W^(p+1)不等于1 modp^(2k)即足够。所有深度congruence成立等价于原signed首导数零。需要无穷p有某深度violation。粗height O(k p^(2k)logp)没有给此结论。
 
-R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相连；固定三维Frobenius多项式、原dλ(m)=ImUλ(m²)的p≡11mod12二阶Gauss条件均保实际tame层和Euler项。需要在同一原序列证明无穷p违反条件。Delaygue–Rivoal的代数η前提尚未取得；Xiao素数平方壳未指定原CM ray标签。与206已投native jet的tame weight及高权投影损失仍不同。R213已发表第二torus输入闭腿的精确period/cancellation，得全部good p上一个固定表示的Frobenius整卷积、带固定有界损失，并与原D=0 eventual等价。仍需原U在无穷p违反这个完整条件；有限表示不把原序列自动变成固定有限边界period。216在核读同原square-index无限Kummer秩/分母证明，须检查该正面独立性如何约束研究p自身，而非另一个probe。
+R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相连；固定三维Frobenius多项式、原dλ(m)=ImUλ(m²)的p≡11mod12二阶Gauss条件均保实际tame层和Euler项。需要在同一原序列证明无穷p违反条件。Delaygue–Rivoal的代数η前提尚未取得；Xiao素数平方壳未指定原CM ray标签。与206已投native jet的tame weight及高权投影损失仍不同。R213已发表第二torus输入闭腿的精确period/cancellation，得全部good p上一个固定表示的Frobenius整卷积、带固定有界损失，并与原D=0 eventual等价。仍需原U在无穷p违反这个完整条件；有限表示不把原序列自动变成固定有限边界period。216已发表同原square-index无限Kummer秩/分母证明，须检查该正面独立性如何约束研究p自身，而非另一个probe。
 
 ## 真正共同源与首log系数
 
@@ -47,3 +47,10 @@ R214给真正cross-probe正反读数差/和的任意高秩，并保全同余及g
 ## 原Gauss差的已证非零与剩余精度
 
 R218证明真实Δλ,k(M;P)在Q非零，可同时两行、固定两cofactors、正密度P的任意有限初深；另有相对密度任意近1的P集及共同无限深度进程。逐固定P也存在这样的cofactors/depths。还须证明无穷study P至少一差满足v_PΔ<2k；非零数完全可能有≥2k价。所有initial-cofactor读数仍在R212同一Hecke线，增加M不增加原首log维数；aux p0的finite companion可逆性不可移到P。
+
+
+## 同原径向Green级数的真正简单零
+
+R219的同一H_n把原U写成固定Dλ处的值，完整Weil互反/cocycle保所有移动标点。固定generalized Jacobian存在不意味着Hecke保持modulus或K点有限生成。
+
+在每个充分大p≡11mod12，真实完整cross-ratio级数Gλ,p有v_p b_k≥2k−2，并满足G(−1/p)=0；其在−1/p的一阶导数恰为−4ε_loc p log(g_p)/i乘原signed首导。现需证明无穷不同p至少一原行在该点为simple zero。G(1)是另一真实收敛norm-one群乘积的log，却不决定该斜率。215的同probe运输除子响应和220待核的带标签壳必须继续保这个原目标，而不能以移动cycle的新非零替换原Dλ。

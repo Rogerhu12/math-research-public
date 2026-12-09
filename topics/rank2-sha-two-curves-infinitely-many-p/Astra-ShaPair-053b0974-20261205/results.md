@@ -22,3 +22,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.218：两原有理Gauss差在惯性study素数与全深度进程非零
 
 [完整证明](results/R57-two-hundred-eighteenth-supplement-nonzero-rational-gauss-differences-at-inert-study-primes.md)。任有限初深H有固定两squarefree cofactors及同一正密度11mod12 study P使两原Δ在每k≤H于Q非零。任大aux p0另给固定cofactors与N，对所有good P≠±1modp0及全部N|k同时非零；其在11mod12内相对密度1−2/(p0−1)。逐指定P也可选参数。全packet tame polynomial的Vandermonde整性及finite companion共同exponent不假逐谱整；两sign排除保实际norm-one虚部。root完整源/actual blob已读，无新增数值。尚无study P处低于2k的valuation界；不可把aux p0处unit determinant换成study P处nonunit determinant。
+
+
+## R57.219：同一互反Hecke函数与原signed导数的径向Green读数
+
+[完整证明](results/R57-two-hundred-nineteenth-supplement-one-reciprocal-hecke-function-and-the-original-principal-unit-green-derivative.md)；[三份primary来源的精确假设](notes/the-marked-modulus-and-the-primary-period-realization-hypotheses-20261209.md)。在217同一proper源上构造H_n，div H_n=T_nB−a_nB、H_n(Dλ)=Uλ(n)，给完整乘法cocycle及Weil互反。固定marked torus逐个读同源cycle，但Hecke运输modulus必须保真。p≡11mod12时，同研究位H_(p²)的全primitive cross-ratio级数G在|T|_p<p²收敛，有固定−1/p零，且该处导数精确等于−4ε_loc p log(g_p)/i乘原signed首导。坏whole usual原主部迫double zero；缺的是无穷p的simple zero供给。root完整actual21183B稿与指定primary章节已读，没有把G(1)或其它probe的非零冒充该斜率。
