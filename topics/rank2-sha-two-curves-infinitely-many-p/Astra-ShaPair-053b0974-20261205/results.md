@@ -475,3 +475,8 @@
 第144：用1−Φ²及Φ(1−Φ²)两原图统一读两真Lang选集；全部九lift的k₆与isotropic 3-kernel检验使完整响应只留S、−barS的真dyadic碰撞，另一反格含短轨逐点为1（仅此新图，不删原G(w)因子）。同G0清两碰撞得−Y，完整差类坐标恰(B/C¹²)^{64N}。固定两点扩张End=Z、有限域canonical F/V只给整数作用；差类消失或原整积非零仍待证。
 
 [完整证明](results/R57-one-hundred-forty-fourth-supplement-the-lang-isogeny-in-the-original-surface-graphs-on-both-complete-selected-grids.md)。
+
+
+## 第145补篇
+
+[第145：在原固定16-sheet曲线上以h≡i mod2的真CM两图构造特征零函数，完整Norm落回原E的±D；一般纤维两值均1，所选q处为L^∓64，给144实际图类的16倍。固定除3域及全8支证书付P+T−处随q变化的全部行；逐坏位提高h的真实不可分阶，保所有Θ高接触，其他良位两值均1。全水平零极WPT范数精确留下L^−128；它恢复完整刚性化，尚未等同Miller或落入固定有限候选。](results/R57-one-hundred-forty-fifth-supplement-the-characteristic-zero-norm-at-the-original-two-elliptic-marks.md)
