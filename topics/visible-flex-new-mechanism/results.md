@@ -447,3 +447,5 @@
 - [80/256全时法管封闭、短截段的真焦反例与各向异性半步的有向能量改善](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - [新手性柱腰与93实体](results/R940-a-chiral-cylindrical-seat-admits-an-explicit-simultaneous-quarter-phase-panel-and-a-new-physical-cap-with-winding-meridians.md)的指定刚座给可复现同时四标>.85、去标惯量差>.56v（需同一全闭径规载体和管）。实体7+42+44步，独立11781足Gram .285413、短径水平路.978431，焦1.313314、通量+.027002未过；几何与共同g仍须同物收敛。
+
+- [各向异性半步的全时管及同物严格H/双宏](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，最后三段全封。

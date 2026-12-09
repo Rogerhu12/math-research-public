@@ -32,7 +32,7 @@
 
 ## D cap　Bour闭环的全局共同度量
 
-[真体、固定靶与有向积分](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。128、24、24、8和释放共形参数的80/256五个等面积真体已各自严格验证全时管。80物D₀<2.547777393，双宏>.32110320/.58650136D₀，去标>.22878706；48399395085最后32804次访问零余，48398678306分别复核近路下界与远足上界。(11,12)真能量比[1.19380203926,1.19380488298]，任连续身份登记全g误>.0883407143。1/96截段被晚时真足>1.00596874849严排。新各向异性半步自有D₀<2.561251682，双宏>.31585561/.58105310D₀，去标>.20898226；同靶采样误.39463307→.38689448，真H比[1.19040067887,1.19040348161]，任连续身份登记误>.08755607638。该物自有329段焦封完，0/1/2余37861地址，继续改世界形及完整谱；1ppm及精化未闭。[靶截面的二阶检验](./results/R940-the-actual-fixed-embedded-comparison-torus-has-small-resolved-bending-strains-and-measurable-second-order-residuals.md)另记。
+[真体、固定靶与有向积分](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。128、24、24、8和释放共形参数的80/256五个等面积真体已各自严格验证全时管。80物D₀<2.547777393，双宏>.32110320/.58650136D₀，去标>.22878706；48399395085最后32804次访问零余，48398678306分别复核近路下界与远足上界。(11,12)真能量比[1.19380203926,1.19380488298]，任连续身份登记全g误>.0883407143。1/96截段被晚时真足>1.00596874849严排。新各向异性半步自有D₀<2.561251682，双宏>.31585561/.58105310D₀，去标>.20898226；同靶采样误.39463307→.38689448，真H比[1.19040067887,1.19040348161]，任连续身份登记误>.08755607638。该半步全332段管已严封：48401233809最后37861地址零余，三个近路/远足重盖同过，继续从这张合格真体改全谱与形状；1ppm及精化未闭。[靶截面的二阶检验](./results/R940-the-actual-fixed-embedded-comparison-torus-has-small-resolved-bending-strains-and-measurable-second-order-residuals.md)另记。
 
 
 ## 共同完成门
