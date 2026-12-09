@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-full-height-at-either-specified-rational-mordell-target**（已证明）：[完整证明](results/R2119-the-full-height-at-either-specified-rational-mordell-target.md)。任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
+
 **R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets.md)。对真实p≡2,4,5,7(9)的两指定width靶，参数b=2p^jJ^e与b^−1确互逆（s3s6=(2p)^3），故两2-Selmer共嵌移动F=Q∛b。若3∤v2b、b非Q3立方、原D3/D6的奇素支持并集每素在F仅一处，则所有Selmer理想赋值偶。hF奇时只剩同一正unit线，若其2处平凡便造普通class二商，故非平凡。实证dyadic model i=1/2/4/5的Kummer像各是阶2线，depth1与depth5不同；两行指标c3≠c6时一指定靶必Sel2=0。因此hF偶或log denJ≤L(p)，odd hF还给非整原深度1及全实际N/p<(p−1)/2。原v2J=0、J3mod4自动给两线不同，覆盖p1/2mod3：p1支只测试d2，完全不界K；原v2J=9、p2/5mod9亦自动不同，保留p3mod4。移动J立方类和D支持可无界；hF偶、多处分裂、3处立方、整J及首层小分母仍未排。
 
 **R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets**（已证明）：[完整证明](results/R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets.md)。在同一真实p≡2(3)原输入上消费指定Q靶：p≡2,5(9)、δ=d2dK∈{1,−3}、[J]3∈{2,4,12}时，Cai–Shu–Tian与Pépin–Lucas–Sylvester的准确反向指数给rank0。另对width6/3真实参数表，b立方类2或4、D分别取原δ或dK；若D每个素因在F=Q∛2只有一处，b=2要求D偶或1mod4，b=4要求D奇，则手证Sel2(A_b^(D))=0。F的h=1、norm迫所有理想赋值偶、正unit仅一类，8个mod4余数及4个unit余数排该类，含2/3、任符号D和分母；D可有无界多个合格素因，未固定K或class number。母定理给log denJ≤L(p)=p(p−1)/2·log[p(p+1)/(p−1)]，故非整原二层全排；同一曲线任不同K的全部已达层N还满足N/p<(p−1)/2，固定三cube类支强化为(p−1)/12。符合判据的p是唯一最大异常素，但p本身、整J和首层小分母仍未统一排除。
