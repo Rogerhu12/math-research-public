@@ -29,7 +29,7 @@ def inertia(a):
             for k in range(j+1,len(t)):t[i][k]-=t[i][j]*t[j][k]/p
     return s
 
-def close(side,files,rd,slices,*,matched=None):
+def close(side,files,rd,slices,*,matched=None,observer=None):
     t=np.r_[rd[:,0],rd[-1,1]];h=np.diff(t)
     if matched is None:
         p=6 if side<0 else 4
@@ -65,6 +65,7 @@ def close(side,files,rd,slices,*,matched=None):
         for j in range(0,len(states)-1,2):
             l,b,A,al,ar,ai,ap,_,an=states[j];_,r,B,bl,br,bi,bp,_,bn=states[j+1]
             C,e,k,c=join(A,B,W(l),W(b),W(r),wp,slices)
+            if observer is not None:observer.interface(l,b,r,A,B,k,c)
             joins.append([l,b,r,k,c,float(np.max(e[:n]))])
             nxt.append((l,r,C,al+e[n:2*n],br+e[2*n:3*n],
                 max(ai,bi,float(np.max(ar+bl+e[:n]))),ap+bp+e[3*n:],None,an+bn+k))
@@ -85,7 +86,9 @@ def close(side,files,rd,slices,*,matched=None):
     T[0,-2]=T[-2,0]=1;T[n,-2]=T[-2,n]=-1
     T=pair(T);prices=np.r_[rl,rr,rp]+charge(30*U**2*(mag(A)+mag(T))+1e-260,W0);A=plus(A,T)
     for offset in (0,n):
+        if observer is not None:before=A
         A,e,nc,c=pivot(A,W0[offset:],False,slices);neg+=nc;prices[offset:]+=e
+        if observer is not None:observer.cap(l,r,offset,before,nc,c)
         joins.append([l,r,offset,nc,c,float(max(e[:n]))])
     er=max(ri,max(prices[:2*n]))*(1+1e-8);ep=prices[2*n:]*(1+1e-8)
     if not np.isfinite(er) or not np.all(np.isfinite(ep)):raise ArithmeticError("invalid total")

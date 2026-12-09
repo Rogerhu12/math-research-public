@@ -292,3 +292,11 @@ root完整审两异常段新reader/wf：原segment只增可选observer None及2�
 原生actualpull 2026-12-09T22:13:58.430829+00:00，origin/main 1d33a60e6c5d8dda531370852879590e779f4fae；local rebased HEAD 1d33a60e6c5d8dda531370852879590e779f4fae。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:14:26.849786+00:00，origin/main 4f1cd5750ddf8cdacc31e1bf96d0e635e76efa8f；local rebased HEAD 329aae691637c8743aec9dd323794a8919357f0d。两README逐blob核原同，无新差异。
+
+22:17再次host离线；原生末成功ae918ef28d78a97073537a1d979f675c6387b161，全部第一投影源/HH两中元/97段计数/四局部reader均在main。root依根8切回小文本，未传二进制。22:20:52.572047Z，run48415417412 attempt2/j148715450896真blob:none partial checkout后pull --rebase main @ff4db55993bab7baf002ea59bdb53041be8706e0；root亲读完整log，两个原README逐blob相同，无差异。
+
+root亲读两turn ζ正式3908B附章（原47566B严格前缀保留）和全20213B四观测消费者/8982B可选merge observer/6783B workflow。四观测只使用L*G_up^-1 L正收缩，真实Gram不被上界冒充；Q_Z误仅两旧轴，由同upper Schur的inverse控制。四元B样条保真C²/原7shape/原Q交叉与误/全Z=0，未声称是特征函数。workflow源冻结和2200秒实际pull仍在。
+
+首CAS时其他课题已推进main到1d04ce26；未改写别人提交。立即触发并亲读run48415417412 attempt3/j148717083690：actual partial pull 2026-12-09T22:23:24.307669+00:00@0adda4ae6be3504b13542f64246d957ace7ee2ad，blob:none、两规原同。原四局部两比较已全部成功run48418059837；只加新wf push路径及固定已成run回退，不重跑原计算。
+
+二次CAS后main已6a8f845c；立即run48415417412 attempt4/j148718068676真partial pull 2026-12-09T22:24:53.961095+00:00@6a8f845cadacc24ee07425bf2ceda25405209cf4，root亲读原双README同。最终4trace源20842B固定实际两节点1709/2822和四提案成员SHA；原两局部与双比较不重算。

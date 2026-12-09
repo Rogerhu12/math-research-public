@@ -1,0 +1,162 @@
+name: Test four physical observations on both full directed material faces
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-four-physical-trace-observations.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_four_material_trace_observations.py'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+
+  MONITOR: |
+    parent=$$
+    (while sleep 2200; do
+       bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }
+     done) &
+    monitor=$!
+    trap 'kill "$monitor" 2>/dev/null || true' EXIT
+
+jobs:
+  face:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 105
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [-1, 1]
+    env:
+      RULE_SIDE: trace-face-${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull main and read both applicable rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve and preflight the source snapshot
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_four_material_trace_observations.py" "$RUNNER_TEMP/science/material_terminal_merge_backward.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: millionth-two-directed-material-faces-48370656076
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/prior-terminal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: millionth-material-${{ matrix.side }}-*-48370656076
+          run-id: 48370656076
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/panels
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: local-pivots-${{ matrix.side }}-*-*
+          run-id: 48418059837
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/subdivisions
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-node-proposals-*-*
+          run-id: 48418059837
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/proposals
+      - uses: actions/download-artifact@v4
+        if: matrix.side == -1
+        with:
+          name: closed-taylor-input-09-48338167897
+          run-id: 48338167897
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/riesz09
+      - uses: actions/download-artifact@v4
+        if: matrix.side == -1
+        with:
+          name: closed-taylor-input-16-48338167897
+          run-id: 48338167897
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/riesz16
+      - name: Close the two varied intervals and the other original 95 directed panels
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          python -u "$RUNNER_TEMP/science/r633_four_material_trace_observations.py" face "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result" --side ${{ matrix.side }}
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-physical-traces-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/result/*.json
+            ${{ runner.temp }}/result/*.jsonl
+            ${{ runner.temp }}/result/interface-centers/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+  join:
+    needs: face
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      RULE_SIDE: four-trace-terminal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull main and read both applicable rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: four-physical-traces-*
+          path: inputs
+      - name: Compare the complete ordered terminals and every continuous charge
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u "$PHYS/r633_four_material_trace_observations.py" terminal inputs result
+          find inputs -name '*.rules.jsonl' -exec cp '{}' result/ \;
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl result/
+          cat result/*.rules.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-meridian-four-observations-${{ github.run_id }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 7
