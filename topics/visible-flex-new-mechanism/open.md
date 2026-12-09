@@ -20,7 +20,9 @@
 
 ## C exact jet extension
 
-[301时、3094材的真实六层场与后续两次三维/整张量更新](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。原四步物在新增材点出现焦比1.004219566、log峰.176701407。48261160693/art16264341165的两个实际更新降到峰.146743887/RMS .045077457，焦/普通/异号.999832832/.996387436/.996558473；仍欠连续整管、共同g 1ppm及冻结精化。独立混合喷多项式真内胞给D₀|κ|/10≥1.756966、所有可行r严排。两步真物D₀≤9.530931、双宏≥2.878015931/1.101933268。后继[将初D与全部真实半径导联立](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，实际两步父不重算。
+[301时×3094材真实世界与共张量](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)从.176701407经六个接受步到log峰.140355170、RMS .044758804。最新48265145849/art16264764380两步同时放开两宏标一阶喷并保两端位置、初D/宏预算；采样焦/普通/异号.999842820/.996916183/.996999036。材2060首末固定方向已给同表共H普通相对误差下界.129508476。全时真管、共同g 1ppm及冻结精化仍欠。原事件48267197065正重建离网时材的物理六喷；另一个混合喷多项式物已由真焦严格排除。
+
+下一步直接定价全连续定义在独立焦点与离网时刻的值，并把真实越界站带回世界/共张量联解。旧物或别一注册的管证不转移。
 
 ## D cap　Bour 闭环的全局共同度量
 

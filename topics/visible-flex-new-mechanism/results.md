@@ -103,3 +103,5 @@
 
 - 2026-12-09　[208 positive-rational torus pieces, nine anchored charts, all-time area and both complete critical sections](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。两切片0余，面积全时真包；六个改变实际末形的步在独立审计失败。
 - [249物的整个同g平帽与64个真实外环纠曲步](results/R940-the-full-flat-component-of-the-realized-target-is-sewn-exactly-into-an-elliptic-sphere-and-its-adjoining-focal-excess-is-corrected.md)，独立焦.994022、完整误.220232。
+
+- [301时联动两相材料射线与真三维末物](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)，48265145849/J148168535570新增两物理步，log峰.14035517，独立两相表给任同H的相对误差下界.12950848。继续真实离网焦/谱与整管核查。
