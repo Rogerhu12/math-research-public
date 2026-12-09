@@ -69,7 +69,7 @@ def endpoint(v,l2,side):
             np.max(v[1:]/(1.01**np.arange(1,355)*n*(n-1.003))))
     return val*PAY
 
-def inputs(root,extra=None):
+def inputs(root,extra=None,outer_radius=2.4):
     cover=np.load(first(root,'physical-material-jet-cover.npz'),allow_pickle=False)
     geom=json.loads(gzip.decompress(first(root,'full-material-coefficient-budgets.json.gz').read_bytes()))
     nodes=np.array(geom['nodes']);rows=geom['rows']
@@ -83,7 +83,7 @@ def inputs(root,extra=None):
     formed=np.full((4119,8),np.inf);formed[cover['indices']]=cover['physical'][:,0,:]
     if extra is not None:extra(formed,nodes)
     ids=np.flatnonzero((formed.max(axis=1)>=.001)&np.isfinite(formed[:,0]))
-    ids=np.array([i for i in ids if nodes[i+1]<=2.4 or nodes[-1]-nodes[i]<=2.4],dtype=int)
+    ids=np.array([i for i in ids if nodes[i+1]<=outer_radius or nodes[-1]-nodes[i]<=outer_radius],dtype=int)
     h=np.diff(nodes);fallback,mean,edges=unconditioned_traces(nodes)
     energy=(energy+TRIAL*np.array([1,N]))*PAY
     useful=np.zeros(4119,bool)
