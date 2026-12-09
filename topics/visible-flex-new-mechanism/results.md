@@ -439,3 +439,5 @@
 - [真实材料纬圈的完整两项约束](results/R940-an-arclength-clock-reduces-the-complete-fixed-latitude-disk-metric-to-a-normal-speed-and-one-periodic-shear.md)。逐圈弧长规范后只余共用径速、单相位导数；完整Loewner条件化为两凸二次不等式，给定圆周可直接检验。
 
 - [全宏腰的径路门](results/R940-the-short-axis-geodesic-of-a-large-oval-forces-horizontal-detours-and-excludes-every-mirror-axis-fold-on-the-first-inverse-polar-metric.md)：静相半轴差≥.3D时，双镜单平图对任径规有>.03416D真缺口。原自由腰g接2.8/.25凸腰时65536径胞过全部角弧通量，但即使轴径回折，整K符号强迫短轴长<1.481768对实际>1.56260；须真三维绕行、换g或改材标。
+
+- [整帽带符号Gauss测度与两个空间通量](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。只用真空间边、边法向和圆周末导数即确定法向高度的全部有符号曲率矩，给正负曲率预算及整盘约束。
