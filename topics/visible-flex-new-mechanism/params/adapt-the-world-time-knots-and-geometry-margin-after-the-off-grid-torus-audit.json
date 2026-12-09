@@ -1,0 +1,19 @@
+{
+  "genuine_parent_run": 48267197065,
+  "genuine_previous_physical_run": 48265145849,
+  "required_completed_parent": true,
+  "accepted_updates_maximum": 2,
+  "old_physical_knots": 13,
+  "additional_knots_maximum": 4,
+  "minimum_physical_knot_separation": 0.014,
+  "minimum_separation_score": 0.0001,
+  "working_rolling_reserve_floor": 0.00065,
+  "working_rolling_reserve_cap": 0.006,
+  "preserve_existing_actual_shape_definition": true,
+  "saved_nonuniform_knot_arrays_required": true,
+  "endpoint_motion_evaluations": [
+    "nominal two-point budget pending independent transport of true material endpoint balls",
+    "independently reweighted full registered point cloud for each rotation parity"
+  ],
+  "acceptance": "Real new world and shared-metric fields on all material sites, both endpoint motions, changed r=D0_upper/10 and measured focal, ordinary and opposite constraints."
+}

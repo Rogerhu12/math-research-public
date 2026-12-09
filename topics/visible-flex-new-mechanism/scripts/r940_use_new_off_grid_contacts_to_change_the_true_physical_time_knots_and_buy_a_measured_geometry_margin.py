@@ -129,6 +129,8 @@ def main():
     result["independent_post_pair_price"]=dict(material=k,phase=[float(t[lo[k]]),float(t[hi[k]])],log_floor=float(gap[k]),
         ordinary_relative_floor=float(np.tanh(gap[k])),two_mark_log_floor=gap[:2].tolist())
     Path(out+".json").write_text(json.dumps(result,indent=2))
+    print("ENDPOINT DIAMETER AND IMAGE BUDGETS WITH PROVISIONAL MARKED MOTION",json.dumps({k:ep[k] for k in ("D0_upper","material_lower","image_lower","terminal_diameter_lower","ambient_Lip_upper") if k in ep}),flush=True)
+    print("RETURNED TWO-PARITY TABLE MOTION",result["returned_many_mark_table"]["display"],"ORDINARY PAIR FLOOR",result["returned_rational_pair"]["display"],flush=True)
     print("ACTUAL NONUNIFORM CLOCK AND GEOMETRY-RESERVE WORLD",result["accepted"],result["final"],result["independent_post_pair_price"],flush=True)
 if __name__=="__main__":
     main()

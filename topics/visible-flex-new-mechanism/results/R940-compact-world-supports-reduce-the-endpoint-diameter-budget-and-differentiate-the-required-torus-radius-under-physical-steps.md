@@ -1,5 +1,7 @@
 # Compact world supports give a sharper initial diameter and rolling-radius budget
 
+> **Correction for stored world centers.** The exact zero-value argument below applies at a bump's specified center. The saved construction uses binary world centers for two numerical material positions. The true positions of these two materials on the continuous initial and terminal surfaces have interval enclosures. Their offsets from the saved centers must be propagated through every physical layer before assigning a directed material-motion lower bound to the frozen world. The previously reported material-motion budget for the affected layers is provisional. The independent diameter and image-difference arguments use the entire support and do not require that a marked point equal a center.
+
 This statement applies to physical updates of the existing torus. The incoming diameter, the two marked chords and the signed terminal image-diameter witness are rigorous endpoint bounds. The field update and comparison metric are subsequently priced on actual registered points.
 
 ## Radius tied to the initial diameter along a physical update
