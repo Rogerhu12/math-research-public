@@ -53,6 +53,12 @@ function createSerreContinuation(tools,store,load,text){
   const sync="run"+(load("current_actual_pull_run_id")||47995037155)+"/job"+r.jobId+" actual git pull --rebase：公"+r.publicUtc+"已读"+r.public+"，私"+r.privateUtc+"已读"+r.private+"；根/题/私根README blob核对无变。";
   const now=load("current_work_utc")||"2026-12-08 UTC";
   files["log.md"]=base["log.md"].content.trimEnd()+"\n\n"+now+" / Astra-serre-272e3495-20261206："+formal+"完整证明及接续记录同步。\n"+summary+"\n核验与边界："+validation+"\n实际pull回执："+sync+"\n";
+  if(bytes(files["log.md"])>=96000){
+   const archive="log/log-archive-2026-12-09-before-"+kind+".md";
+   files[archive]="# 完整日志接续档\n\n正文保留；相对链接按目录调整。\n\n"+base["log.md"].content.replace(/\]\((?!https?:|#|mailto:|sandbox:)([^)]+)\)/g,(_,p)=>"](../"+p+")");
+   const fresh=files["log.md"].slice(base["log.md"].content.trimEnd().length).trimStart();
+   files["log.md"]="# Serre uniformity 工作日志\n\n此前完整日志及更早归档链保存在["+archive+"]("+archive+")。本页续记，所有原结论和接续历史均保留。\n\n"+fresh;
+  }
   let h=base["HANDOFF.md"].content;
   if(bytes(h)>6700){const archive="HANDOFF-archive-2026-12-08-before-"+kind+".md";files[archive]=h;
    h="# Serre uniformity 接续\n\n会话Astra-serre-272e3495-20261206。全体非CM E/Q绝对异常素界或完整无界反例族尚未完成，持续原任务。此前完整接续在["+archive+"]("+archive+")。\n\n## 规则与同步\n\n公根/题/私根README已读blob依次 "+ruleRoot+"、"+ruleTopic+"、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生环境仍不可用，按根规则8用GitHub小文本及既有实际pull工作流继续。接续脚本见notes/2026-12-08-github-text-continuation.js。\n";
