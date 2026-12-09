@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[标记极距](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)严格排除原凸椭圆母及其宽.08理想负肩在既定钟下的共同g：长向弦>5.14689，短向整路<3.31367，故ε>.4139。其小凹片全管/同相双宏仍真。新输入须真实多出>1.8332短向路长，正改整软环与非平面纬线。[高斯去标](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)允许任意小圆极座。51/84旧实足下完整应力方向零接受；独立56/89已实返ε.1145483/焦1.0039008，仍无全域同g。
+[变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。
 
 ## C exact jet extension
 

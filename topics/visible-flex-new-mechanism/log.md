@@ -456,3 +456,7 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 07:06 UTC / cap_metric_completion：两步真实面积归一物、15步正材料图与共同密度、末17标全尺度判别、23552站有向初始面积已收。全初 $A_0>14.56498960208$，实际共同靶 $|K|<13.349052522$；59独立时度量峰 $.49622785$。接该射影的新物形与全三Gram/两周期/面积模/焦/球联合计算唯一触98e7e32d。
 
 2026-12-09 07:06 UTC / exact_jet_extension：第二真实世界步与全对稳定异号倒半径48247405760/J148109188456/art16257551005，后继48248867071使用全3项共同SPD及真正全域RMS导。中点切投影二差由r(1−cos a)收紧至r(a−sin a)，连续近足达2r。
+
+## 2026-12-09 07:07 UTC 真肩与非凸整帽
+
+[变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。 已记两个原生末件及各自的完整输入。
