@@ -1,0 +1,135 @@
+name: E68 original root fourth jets and physical drift
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/exact-nearby-e68-r624-original-root-fourth-jets.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-new-core-derivatives:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs
+      - name: Actual pull and immediate rule differences
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import subprocess,datetime,urllib.request,os,json,base64,difflib
+          def g(*a):return subprocess.check_output(['git',*a],text=True).strip()
+          def api(path):
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=45) as r:return json.load(r)
+          head=g('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=g('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  old=base64.b64decode(api('/git/blobs/'+want)['content']).decode()
+                  new=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True))),flush=True)
+                  raise SystemExit('Read changed rule differences before continuing')
+          source='topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r624_original_root_fourth_jets.py'
+          if g('rev-parse','HEAD:'+source)!='fcb410a8789e1572302d8791a4bcf73718ad2638':raise SystemExit('Reviewed core source changed')
+          print('E68_REVIEWED_SOURCE',g('rev-parse','HEAD:'+source),flush=True)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare original arithmetic
+        run: |
+          python -m pip install numpy==2.2.6 scipy==1.15.3
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r624_original_root_fourth_jets.py
+      - name: Download and verify the two original inputs
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,time,urllib.request,zipfile
+          from pathlib import Path
+          root=Path('root-core-inputs');root.mkdir()
+          saved=Path('root-core-original-zips');saved.mkdir()
+          records=[]
+          inputs=[
+            (16189166166,'c30eacd31a8603945b69d73cc048a2788c9237d9fad068b75ad942a0e09e3cf3'),
+            (16202371315,'9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b')]
+          for aid,want in inputs:
+              for attempt in range(8):
+                  try:
+                      request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(aid)+'/zip',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                      with urllib.request.urlopen(request,timeout=120) as response:body=response.read()
+                      break
+                  except Exception:
+                      if attempt==7:raise
+                      time.sleep(min(30,2**attempt))
+              got=hashlib.sha256(body).hexdigest()
+              if got!=want:raise SystemExit('Original ZIP identity changed '+str(aid))
+              target=saved/(str(aid)+'.zip');target.write_bytes(body)
+              dest=root/str(aid);dest.mkdir()
+              with zipfile.ZipFile(target) as archive:
+                  for member in archive.infolist():
+                      name=Path(member.filename)
+                      if name.is_absolute() or '..' in name.parts:raise SystemExit('Unsafe original archive path')
+                  archive.extractall(dest)
+              members={str(p.relative_to(dest)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(dest.rglob('*')) if p.is_file()}
+              records.append(dict(artifact=aid,zipSHA256=got,bytes=len(body),members=members))
+              print('E68_ORIGINAL_INPUT',json.dumps(records[-1]),flush=True)
+          (saved/'manifest.json').write_text(json.dumps(records,separators=(',',':'))+'\n')
+          PY
+      - name: Read the new fourth jets and all original core seams
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r624_original_root_fourth_jets.py root-core-inputs root-core-output
+      - name: Extract the fourth metric derivative from the original directed model
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {generateAlignedCaps} from './topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs';
+          import {fromFloat,add,scale,toFloat} from './topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+          const base='topics/visible-flex-exact-nearby/notes/';
+          const data=JSON.parse(fs.readFileSync(base+'2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json','utf8'));
+          const old=JSON.parse(fs.readFileSync(base+'2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json','utf8'));
+          const options={eta:'8.449e-13',southShift:'3e-13',northShift:'1.9e-12'};
+          const caps=generateAlignedCaps(data,old,options);
+          const rows=caps.map((side,j)=>side.filter(r=>r.t[0]<.00030000001).map(r=>{
+            const k=[fromFloat(r.kap[3][0])[0],fromFloat(r.kap[3][1])[1]];
+            const d=[fromFloat(r.deltaKap[3][0])[0],fromFloat(r.deltaKap[3][1])[1]];
+            return {side:j,t:r.t,qFourth:toFloat(scale(add(k,d),24)),root:r.root,rootShift:r.rootShift};
+          }));
+          fs.writeFileSync('root-core-output/r624-original-metric-fourth.json',JSON.stringify({options,rows})+'\n');
+          console.log('E68_ORIGINAL_METRIC_FOURTH',JSON.stringify(rows.map((rr,side)=>({side,pieces:rr.length,upper:Math.max(...rr.flatMap(r=>r.qFourth.map(Math.abs)))}))));
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r624-new-root-fourth-jets-${{ github.run_id }}
+          path: root-core-output
+          retention-days: 7
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r624-preserved-original-core-inputs-${{ github.run_id }}
+          path: root-core-original-zips
+          retention-days: 7
+          if-no-files-found: warn
