@@ -1,4 +1,4 @@
-name: Enclose the new short waist flux of the actual returned complete radial target
+name: Select a new complete radial target with a true thick reference sphere
 on:
   push:
     paths:
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 jobs:
-  actual_directed_returned_target_waist_flux:
+  actual_whole_root_reference_selection:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 90
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261209-enclose-the-new-short-waist-flux-of-the-real-fifty-ninth-target.json
+      CFG: computations/20261209-select-a-new-thick-root-reference-target-after-the-strict-waist-obstruction.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -28,12 +28,12 @@ jobs:
           sparse-checkout: |
             /README.md
             /topics/visible-flex-new-mechanism/README.md
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_new_short_radial_waist_flux_of_the_actual_returned_complete_target.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_a_new_complete_radial_target_with_a_thick_reference_and_the_whole_negative_shoulder.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_comparison_coordinate_layers_that_fix_the_genuine_cauchy_core.py
             /topics/visible-flex-new-mechanism/scripts/r940_recover_actual_rejected_trial_feet_without_repeating_a_physical_proposal.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_seventeenth_physical_cap_with_the_complete_comparison_chart_and_all_rejected_trial_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r940_form_actual_joint_world_comparison_metric_and_diameter_reward_cones.py
-            /topics/visible-flex-new-mechanism/computations/20261209-enclose-the-new-short-waist-flux-of-the-real-fifty-ninth-target.json
+            /topics/visible-flex-new-mechanism/computations/20261209-select-a-new-thick-root-reference-target-after-the-strict-waist-obstruction.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -185,7 +185,7 @@ jobs:
           (out/'input-provenance.json').write_text(json.dumps(receipts,indent=2)+'\n')
           print('ACTUAL_TRUE_JOINT_COVERED_WORLD_INPUT_RESTORED',json.dumps(dict(inputs=receipts)),flush=True)
           PY
-      - name: Enclose the new complete short waist variation with the old area certificate reused
+      - name: Select and enclose one new complete reference while retaining the whole original negative shoulder
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
@@ -201,14 +201,14 @@ jobs:
               current_dependency_blobs={alias:subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(project/path)],capture_output=True,check=True).stdout.decode().strip() for alias,path in cfg.get('dependency_source_paths',{}).items()},
               status='completed' if p.returncode==0 else 'failed',outer_wall_ns_including_import=time.perf_counter_ns()-began)
           Path('actual-true-joint-covered-world/receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
-          print('ACTUAL_DIRECTED_RETURNED_TARGET_WAIST_FLUX_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          print('NEW_COMPLETE_ROOT_RADIAL_REFERENCE_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
           raise SystemExit(p.returncode)
           PY
       - name: Preserve the actual coupled world comparison bundle and every independent witness
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: actual-directed-returned-target-waist-flux-${{ github.run_id }}-${{ github.run_attempt }}
+          name: new-complete-root-reference-target-${{ github.run_id }}-${{ github.run_attempt }}
           path: actual-true-joint-covered-world/
           if-no-files-found: warn
           retention-days: 30
