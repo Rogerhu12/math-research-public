@@ -121,7 +121,7 @@ def pair_grad(w,cols,j,met,S,nn,rho):
     vv=X[j0]-X[i]-rho*sig[:,None]*N[i]
     def at(ids,K):
         move=ids<len(P)
-        A=np.zeros((len(ids),4+len(w.soft)))
+        A=np.zeros((len(ids),len(cols)+len(w.soft)))
         if np.any(move):A[move]=scatter(w,cols,ids[move],K[move])
         return A
     K=np.zeros((len(i),6,3));K[:,0]=vv/rho
