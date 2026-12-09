@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：packet_scope_complete
+
+**R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target**（已证明）：[完整证明](results/R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target.md)。完整补齐packet的原输入scope审计，而非新增Serre排除：复用R15§5的dyadic三整除，原A16m³全部应用为空；任noncube真实good-p靶的任何level有b_X≥(p−1)/6，故全部p>37不入p>4b_X²谱门。cube b下任有OK-units conductor-one顶点的definite transfer因全quadtwist导子指数偶、Tunnell–Saito和R15排3ram，只能D_B=2且K ram2；genus要求A在ramK全good因而无cube输入。hK1仅Qi/√−2，实际非同k2及旧R1325/R1327给D2≫p^(12/5+η)；所有非乘积level的投影指数相乘，D2≤288p^ν b_X，ν=0/1对应原/p*，所以cube小mass仅有界p（常数可无效）。任固定K同样有界；变化K异符支须b_X rad(DK)≫p^(12/5+η−ν)，未界变化D。一般integer period、独立rank0缺角色与Gaussian条件二层定理保留；四CM E[6p]和全G1仍开。
+
+根已全文核源9b9d5ea5477e05290c131f4433cb35e1e0804638及固定K完整补段。R15§5、R1325首条/§6、R1327§2与cube-gap原页逐量词核，明确旧输入不重计；Saito 1993原文含residue 2及Voight质量归一化已读。逐处付二次isogeny下降、2/3潜在好模型、unram torus的epsilon二择、非乘积level的projection指数乘积与原D2支持。仅关闭本方法真实小mass范围，不声称排原曲线。同步packet正式页及当前五表，不触动一般rank-zero与Gaussian二层条件结论。
+
+本次实际同步：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

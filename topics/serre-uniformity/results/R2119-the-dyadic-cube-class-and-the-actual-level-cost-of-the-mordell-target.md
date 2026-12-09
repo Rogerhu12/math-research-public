@@ -1,6 +1,6 @@
 # Scope correction: the dyadic cube class and the actual level cost of the Mordell target
 
-This note corrects the original-input scope of the recent toric-period, ring-class-packet and Gaussian examples. Their general identities and conditional estimates are not replaced. Two further checks are necessary before counting any of their specializations as a new exclusion of original exceptional curves.
+This note corrects the original-input scope of the recent toric-period, ring-class-packet and Gaussian examples. Their general identities and conditional estimates are not replaced. The checks below must be made before counting any of their specializations as a new exclusion of original exceptional curves.
 
 Let $p>37$, $p\equiv1\pmod6$, be an actual nonsplit-Cartan-normalizer prime of a non-CM elliptic curve $E/\mathbf Q$. For a rational Weierstrass discriminant $\Delta_E$ put
 $$
@@ -19,7 +19,10 @@ $$
 $$
 Consequently $p>4b_X^2$ cannot hold for any of these original inputs. Refining the level, including the ramified-class aggregation, only increases this obstruction. The same observation prevents the stronger pairwise-Gram size hypothesis from applying on this noncube branch.
 
-The last conclusion does not exclude the original curve: it shows that the proposed spectral criterion is outside its range. If $b$ is a rational cube, then $j(E)$ is a rational cube. That remaining branch must be treated with its actual quotient field and the existing cube comparisons; it is not declared uniformly solved here.
+4. If $b$ is a cube, $K\ne M$, and the integral conductor-one vertex of the packet theorem exists, its definite quaternion algebra must ramify at $2$ and infinity only, with $2$ ramified in $K$. The genus-aggregation requirement that the target be good at every ramified prime of $K$ is therefore incompatible with a cube target. For the class-number-one construction only $K=\mathbf Q(i),\mathbf Q(\sqrt{-2})$ remain. For $s=1$ or $p^*$, respectively put $\nu=0,1$. The previously proved original discriminant lower bound then gives $b_X\gg p^{12/5+\eta-\nu}$, with an absolute $\eta>0$ and a possibly ineffective constant. Consequently the size condition $p>4b_X^2$ has bounded $p$ in this entire cube range as well.
+5. Without a class-group hypothesis, every fixed $K$ still has bounded $p$ in that small-mass range. On the branch $k_2=\mathbf Q(\sqrt{\Delta_E})\ne K$, the more precise necessary inequality is $b_X\operatorname{rad}(D_K)\gg p^{12/5+\eta-\nu}$. This allows $D_K$ to grow and supplies no absolute exclusion of varying fields.
+
+These conclusions delimit this spectral method. They do not exclude an original curve which fails its size hypothesis, nor do they close the general rational-cube branch or Serre uniformity. The general integer-period and rank-zero consequences remain available under their own actual hypotheses.
 
 ## 1. The original dyadic inertia
 
@@ -35,7 +38,7 @@ Over the maximal unramified local base, the extension cutting out this inertia i
 $$
                                12\mid e\,v_q(\Delta_E).
 $$
-Therefore $3\mid v_q(\Delta_E)$. This also holds for any rational model, whose discriminant valuation differs by a multiple of twelve. As $-1728=(-12)^3$, it follows that $3\mid v_q(b')$ at every such place. Applying this at 2 proves the first assertion before the isogeny descent. These are the original local pole and finite-inertia restrictions, not newly assumed conditions on auxiliary primes; compare [R294](R294-cartan-scalars-hasse-vanishing-and-exact-inertia.md) and [R2118](R2118-full-depth-inertia-and-principal-ideals.md).
+Therefore $3\mid v_q(\Delta_E)$. This also holds for any rational model, whose discriminant valuation differs by a multiple of twelve. As $-1728=(-12)^3$, it follows that $3\mid v_q(b')$ at every such place. Applying this at 2 proves the first assertion before the isogeny descent. These are the original local pole and finite-inertia restrictions, not newly assumed conditions on auxiliary primes; the dyadic divisibility was already proved in [R15, §5](R15-ramification-splitting-and-cube-numerator.md). Compare also [R294](R294-cartan-scalars-hasse-vanishing-and-exact-inertia.md) and [R2118](R2118-full-depth-inertia-and-principal-ideals.md). This local input is reused here, not counted as a new lemma.
 
 ## 2. A quadratic isogeny field preserves the cube class
 
@@ -119,4 +122,88 @@ The independent level-27 calculation for $A_{16}$, its quadratic-twist transfer 
 
 For a noncube original $b$, (1) also makes the one-step positivity condition empty even for genuinely moving targets. Thus neither its fixed-target upper bound nor its moving-level version adds an original exclusion in that range. The conditional packet and linear-algebra results retain their mathematical content, but their applicability must not be counted without this check.
 
-For cube $b$, equivalently rational-cube $J=c_4^3/\Delta_E$, this mass argument supplies no contradiction. The existing [rational-cube gap and four fixed CM comparisons](R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md) must be used with its stated hypotheses; in particular its discriminant parameter can grow. No result restricted to $K=M$ is extended here to another rotation field. Any remaining cube-target packet application must separately satisfy the actual local toric conditions, its level cost, and the previous cube exclusions. These checks and the original general Serre uniformity problem remain open in the precise ranges recorded in open.md and GAPS.md.
+For cube $b$, equivalently rational-cube $J=c_4^3/\Delta_E$, this mass argument supplies no contradiction. The existing [rational-cube gap and four fixed CM comparisons](R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md) must be used with its stated hypotheses; in particular its discriminant parameter can grow. No result restricted to $K=M$ is extended here to another rotation field. Any remaining cube-target packet application must separately satisfy the actual local toric conditions, its level cost, and the previous cube exclusions. Sections 5–6 finish these checks for the stated conductor-one constructions and twists. The original general Serre uniformity problem remains open in the precise ranges recorded in open.md and GAPS.md.
+
+## 5. Cube targets: the toric places and the small-mass test
+
+Retain the original hypotheses of this note. Set $k_2=\mathbf Q(\sqrt{\Delta_E})=\mathbf Q(\sqrt{J-1728})$, with $D_2=|\operatorname{disc}k_2|$. Suppose now that $b=r^3$ is a rational cube and $K\ne M=\mathbf Q(\sqrt{-3})$. Here $J$ is a rational cube as well, since $J=c_4^3/\Delta_E$ and $-1728=(-12)^3$. We consider precisely the conductor-one base vertex and the full-packet or ramified-class aggregation hypotheses of the [one-step theorem](R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index.md). For clarity the class-number-one alternative below only uses that $h_K=1$ and that an integral conductor-one base vertex exists. In the aggregation alternative we use the stated condition that $A$ has good reduction at every ramified prime of $K$. A vertex at a chosen order of higher conductor need not give these local unit stabilizers.
+
+* For any such integral base vertex supporting the transfer, a finite ramification place of its definite quaternion algebra must ramify in $K$ and must divide $6$. In the present original congruence class 3 is unramified in $K$. Thus the algebra must ramify at 2 and at infinity only, and $2$ must ramify in $K$. The aggregation alternative with $A$ good at the ramified primes is impossible for cube targets.
+* In the class-number-one alternative there remain only $K=\mathbf Q(i),\mathbf Q(\sqrt{-2})$. For $s=1$ or $s=p^*=(-1)^{(p-1)/2}p$, let $\nu=0$ or $1$, respectively. Every admissible integral level in these two fields satisfies, for absolute constants and the $\eta>0$ of R1325,
+
+$$
+                    D_2\ll p^\nu b_X,\qquad
+                    b_X\gg p^{12/5+\eta-\nu}.                       \tag{6}
+
+$$
+The constant in the second bound can be ineffective. These bounds apply to all denominators and every level satisfying the stated conditions, including nonproduct levels. Thus the hypothesis $p>4b_X^2$ of the one-step size estimate, as well as the stronger pairwise-translate size hypothesis, leaves at most a bounded set of coefficient primes in this cube alternative. This does not give a numerical cutoff for that last set.
+
+**The rational isogeny class.** Write $A_1:y^2=x^3+1$. Then $B=A_1^{(r)}$. Since $K\ne M$, $\operatorname{End}_K(B^{(s)})=\mathbf Z$. Composition with the dual of a chosen $K$-isogeny embeds $\operatorname{Hom}_K(B^{(s)},A)$ as a nonzero subgroup of this ring. Its integral generator transforms under $G_{\mathbf Q}$ through a sign trivial on $G_K$. Twisting the source by that sign gives a rational isogeny. Thus $A$ is $\mathbf Q$-isogenous to $A_1^{(w)}$, where
+
+$$
+       [w]=[rs]\quad\hbox{or}\quad [rs\,\operatorname{disc}K]
+                        \quad\text{in }\mathbf Q^\times/\mathbf Q^{\times2}.     \tag{7}
+
+$$
+One may take any squarefree integer representative for $w$. This is valid also when the rational model of $A$ has a nonmaximal CM order.
+
+**The conductor parity.** Every quadratic twist of $A_1$ has even conductor exponent at every rational prime. Away from 2 and 3 the original curve has good reduction. An unramified twist stays good, and a ramified quadratic twist at such a prime has conductor exponent two. At 3 take $t^4=3$, $x=-1+t^2X,\ y=t^3Y$. The integral good model is
+
+$$
+                  Y^2=X^3-t^2X^2+X.
+
+$$
+Over the maximal unramified base the generator $t\mapsto it$ acts with order four on the special fiber, and its square acts by $[-1]$. Thus the inertia eigenvalues on a prime-to-3 Tate module are the two primitive fourth roots. Every quadratic twist at 3 is tame on inertia and retains these two eigenvalues as a multiset. The conductor exponent is two. At 2 take $t^3=2,\ x=t^2X,\ y=1+2Y$. The integral good model $Y^2+Y=X^3$ has tame inertia of order three, acting without invariants. On the wild group a quadratic twist now acts as two copies of its scalar character $\xi$. The conductor exponent is $2+2\operatorname{Sw}(\xi)$, also even: the odd-order part of tame inertia still acts without invariants. Good reduction and the conductor exponents are preserved by rational isogenies.
+
+**Which quaternion algebra can supply the vector?** Conjugate the local embeddings to the chosen base vertex. Its level contains the individually embedded unit group $\mathcal O_{K,q}^\times$ at every $q$, with identity in all other slots. Consequently a nonzero globally fixed transfer vector gives a nonzero local unit-invariant vector. If $q$ splits in $K$, the product algebra $K_q$ cannot embed in a division quaternion algebra. If $q$ is inert, a rational uniformizer generates $K_q^\times/\mathcal O_{K,q}^\times$. Since the central character is trivial, unit invariance now gives invariance under all of $K_q^\times$.
+
+For this last case the local toric dichotomy for the trivial torus character selects the split algebra. Indeed let $\eta_q$ be the unramified quadratic character of $\mathbf Q_q^\times$, and use an additive character of conductor zero. The normalized local root number of the induced pair for base change is
+
+$$
+       W(\pi_q)W(\pi_q\otimes\eta_q)=(-1)^{a(\pi_q)}=1 .
+
+$$
+Here the unramified quadratic twist multiplies the epsilon factor by $\eta_q(q)^{a(\pi_q)}$, and $W(\pi_q)^2=1$. In the toric dichotomy the remaining factor is $\eta_q(-1)=1$. Thus, if a division transfer exists, its restriction to $K_q^\times$ does not contain the trivial representation. The fixed-vector statement follows by duality or by averaging over the torus modulo center. This includes $q=2$ with unramified $K_q$. [H. Saito, *On Tunnell's formula for characters of* $\mathrm{GL}(2)$, Compositio Math. 85 (1993), 99–108](https://www.numdam.org/item/CM_1993__85_1_99_0/).
+
+At $q\ge5$ the representation of $A$ is a character twist of the spherical representation of the good curve $A_1$. Such a twist has zero monodromy and reducible Weil parameter; it is a principal series and has no Jacquet–Langlands transfer to division. The same observation applies at any prime where $A$ itself is good. These facts leave only primes dividing $6$ and ramified in $K$ as possible finite division places. The [original ramification theorem, (1.1)](R15-ramification-splitting-and-cube-numerator.md) excludes ramification at 3 when $p\equiv1\bmod3$. Since the quaternion algebra ramifies at infinity, it has at least one finite ramification place. The first assertion follows, including the obstruction if $A$ is good at all primes ramified in $K$. Among the nine imaginary quadratic fields of class number one, only $\mathbf Q(i)$ and $\mathbf Q(\sqrt{-2})$ ramify at 2.
+
+**The simultaneous level indices.** Thus take either of these two fields. Put $R=\prod_{q\ge5,\ q\mid w}q$ for the squarefree representative in (7). For every $q\mid R$ the quaternion algebra is split, $K_q$ is split or unramified quadratic, and $A$ has genuinely bad reduction there. With an actual compact level $U$ contained in maximal units $U_{\max}$, let $G_q=\mathrm{GL}_2(\mathbf Z_q)$ denote the factor at $q$. Let $P_q$ be the projection of $U$ to $G_q$ and $H_q=U\cap G_q$, where the latter group is embedded in the adelic product with all other coordinates equal to one. The conductor-one unit condition gives $\mathcal O_{K,q}^\times\subset H_q$; its determinant is all of $\mathbf Z_q^\times$. We prove that already $[G_q:P_q]\ge q$.
+
+If $[G_q:P_q]<q$, the permutation action on its cosets kills each unipotent upper and lower root group, since those are pro-$q$. They generate $\mathrm{SL}_2(\mathbf Z_q)$ by elementary elimination. Full determinant then gives $P_q=G_q$, so $H_q$ is normal in $G_q$. In the split case a basis of the maximal lattice adapted to the unit torus exhibits $\operatorname{diag}(a,a^{-1})$ in $H_q$ for all $a\in\mathbf Z_q^\times$. In the field case choose a nonsquare unit $d$ with $K_q=\mathbf Q_q(\sqrt d)$. A lattice stable under $\mathcal O_{K,q}^\times$ is stable under $\mathcal O_{K,q}$ (a nonunit is a difference of two units), hence is a fractional ideal in this unramified field. In the natural basis for this fractional ideal multiplication by $\sqrt d$ has matrix $\left(\begin{smallmatrix}0&d\\1&0\end{smallmatrix}\right)$. Its commutator with $\operatorname{diag}(a,1)$, in the appropriate order, yields $\operatorname{diag}(a,a^{-1})$ in the normal subgroup $H_q$. For the split case the stable lattice splits into its two lines because the torus contains a matrix whose two eigenvalues differ by a unit.
+
+Choose $a$ with $a^2-1$ a unit, possible for $q\ge5$. Commuting the diagonal with all upper and lower elementary unipotents puts the two full root groups in $H_q$. Therefore $H_q=G_q$, by its full determinant. This would make the local representation of $A$ spherical at $q$, contradicting its conductor exponent two. Thus $[G_q:P_q]\ge q$, as asserted. The projection of $U$ lies in the product of these $P_q$. From the maximal-order mass formula and level index of the preceding sections it now follows that
+
+$$
+                   12b_X\ \ge [U_{\max}:U]\ \ge
+                         \prod_{q\mid R}[G_q:P_q]\ \ge R .           \tag{8}
+
+$$
+The indices that multiply in (8) are the indices of **projections**. Bounds for a collection of single-slot intersection indices alone would not give (8).
+
+**The original two-division sign.** From $b=r^3=-1728\Delta_E$ one has $[\Delta_E]=[-3r]$ modulo squares. In the two fields now at issue $\operatorname{disc}K$ has no odd prime factors. By (7), for $s=1$ or $p^*$, every odd prime other than 3 in $\operatorname{disc} k_2$ must divide $R$, with the sole possible extra prime $p$ when $s=p^*$. A fundamental quadratic discriminant has $2$-part at most eight. Consequently $D_2\le24p^\nu R$. Equivalently we may use $k_2=\mathbf Q(\sqrt{J-1728})$, since $J-1728=c_6^2/\Delta_E$ and $J\ne1728$.
+
+For non-CM rational-cube $J$, [R1325, §6](R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md) excludes $k_2=\mathbf Q$ and $\mathbf Q(i)$. [R1327, §2](R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md) excludes $k_2=\mathbf Q(\sqrt{-2})$, treating both integral and nonintegral $J$. Thus $k_2\ne K$ for both possible $K$. The first assertion of R1325 applies to all $J$ at $p\equiv1\bmod3$, and gives $D_2\gg p^{12/5+\eta}$ for an absolute $\eta>0$. Its implicit constant can be ineffective. Combining this old discriminant bound with (8) proves (6). The exponents $12/5+\eta$ and $7/5+\eta$ both exceed $1/2$, so neither permits an unbounded sequence satisfying the packet mass threshold.
+
+Together with the noncube calculation, this accounts for the indicated original small-mass ranges of the class-number-one and genus-aggregation packet constructions, for the two twists specified in (6). The finite Hecke and toric inequalities can still be used as statements about independently provided automorphic data. The [general rational-cube result](R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md) retains its discriminant parameter and its four exceptional comparisons. This scope check imposes no small-mass assumption on the full original uniformity problem.
+
+## 6. Fixed rotation fields without class-group hypotheses
+
+The same local argument gives a scope check before attempting to identify an orbit of an arbitrary class group with an original rotation quotient. Suppose only that $p>37,\ p\equiv1\bmod3$, $J$ is a rational cube and the $K$-isogenous target of $B^{(s)}$ has such a definite conductor-one vector. Here $K\ne M$ and $s=1$ or $p^*$, with $\nu=0,1$ as above. Write $D_K=|\operatorname{disc}K|$ and
+
+$$
+ R'=\prod_{\substack{q\ge5,\ q\mid w\\q\nmid D_K}}q.
+
+$$
+Every prime in this product satisfies exactly the unramified-torus and bad-quadratic-twist hypotheses used in the proof of (8). Hence $R'\le12b_X$ even for nonproduct levels. Equations (7) and $[\Delta_E]=[-3r]$ give
+
+$$
+ D_2\le24p^\nu R'\operatorname{rad}(D_K).
+
+$$
+Indeed an odd prime other than $3,p$ dividing $D_2$ either divides $D_K$ or divides $w$; if $s=1$ there is no separate factor at $p$. Consequently when $k_2\ne K$, the first bound of R1325 gives
+
+$$
+ b_X\operatorname{rad}(D_K)\gg p^{12/5+\eta-\nu}.
+
+$$
+In particular $p>4b_X^2$ on this unequal-field branch would require $\operatorname{rad}(D_K)\gg p^{19/10+\eta-\nu}$. If $k_2=K$, the [rational-cube gap](R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md) bounds the full product of attained levels by a polynomial in $2+D_2$, except for its four alternatives with two-division sign $\mathbf Q(\sqrt{-d})$, $d=19,43,67,163$. Those four fields are unramified at 2, whereas the definite conductor-one vector forces $2$ to ramify in $K$. Thus $k_2=K$ gives a bound depending only on $K$. For each fixed rotation field the original small-mass range therefore has bounded $p$, irrespective of the class number. This argument neither constructs a toric vector nor proves a bound independent of the varying field on either branch.
