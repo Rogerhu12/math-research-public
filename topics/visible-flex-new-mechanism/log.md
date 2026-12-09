@@ -253,3 +253,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 - 2026-12-09 03:40 UTC C：97相5265+162全控真物已返，双宏独证；48218972674/J148013948331/art16244982797 补37实际材站发现中时数值半径.951438。只从当前物接几何/张量完整更新。[完整回执](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)
 
 - 2026-12-09 03:40 UTC B。[整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：48218591652对另一完整旋转基球有向证reach≥.85、D₀<7.031216及非刚首弯。48219169950真改整正盘的4/6/8高模，固定g下τ=.018细网末圈m峰7.57415e−6、m₂=−3.56082e−6；τ=.035高模峰.00035243。三阶共振化成全经线一个积分，显式极盘贡献可在真边精确求。新的a=.55、宽1.30固定径规由同一触发d69f28b3分别做整三阶有向价48222694013与五个真极模全trace 48222694080。尚欠连续幅段全阶闭合、该族的全管及同相双宏。
+
+## 2026-12-09：同一冻结位置的完整末深环连续核验
+
+发布scripts/r940_enclose_the_actual_frozen_core_complete_terminal_ring_with_directed_Fourier_jets.py及唯一配置，冻结3e8d96dc所有8193槽/原节点，192位Acb独立相位和有向DFT，角四阶Taylor全频余项，16384×32完整末深矩形。保真Γ三喷余项；R1混三阶先精确消去，再与真Codazzi小连接差式取交；同样稳定计算框架/位置二喷。第一次完整末环任务，既有PDE/有限表/点证不重跑；无回执时不报通过。已保存源码、方法、入口z³消奇恒等式；真实入口和其余深环仍待核。
