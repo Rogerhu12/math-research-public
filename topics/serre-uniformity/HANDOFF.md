@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：selmer3_scope
+
+**R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets.md)。两实际Mordell靶的3同源下降已完整付清：J为cube且d₂=dK、K负奇基本D并与6p互素时，twisted行d₃≤2r₃(ClK)+1；untwisted行d₃=2含真3挠点。3∤hK则两靶3∞-Selmer corank均恰1，log den(J)>L(p)/2由原点迫两rank恰1且Sha[3∞]=0；四CM d=19/43/67/163皆在此范围，不能误由奇偶推出小高度的正MW秩。另给真实扩大：p2/5 mod9、width3 A_(4m)^(D_K)，m=[p^jJ]正cube-free，p∤6Dm、每q|m为1mod3且惰K、3∤hK，原d₂任意；两下降的valuation总维≤1，明确mod9/(D/3)的W+行迫full Sel₃=0。真log den≤L/2、全N/p<(p−1)/4，且每q|m必为原pole，m^p|den，m≤[p(p+1)/(p−1)]^((p−1)/4)。D及m素支撑可任大但孤立p仍未界。 新§6补实际source范围：变量m的三W+行在3处分别迫m1时tame C4、p3mod4、v3J≥6，m4时ordinary good二扭且v3J=0与−11/−8非剩余，m7允许两号；wild3的原K/E2共轭号逐项排除。以D=−7/−47、同一J=(m/p^j)u³弱近似构造2/3/p/D/m全部指定处相容的局部模型，证明这些有限局地检查不自行清空新输入；未构造全局非满表示，不计G1/G2完成。
+
+主代理全文核9038字源9bc14ac68feecf567490ae0391f6d38b6bd33814：wild C3在原p与2两模上动作的同一二号；u=2/4/5/7 mod9的J−1728平方类；good SS模型J/27≡1mod9；tame4的有理2点根差、A=3a/B=3b及Δ立方类精算。所有局部相容性保留同一J立方类和原K的指定有限处角色，p处用有限étale/Krasner只保modp，D处两不同Frob轴，q处Tate unit为p次方。弱近似仅得到这些有限处检查，绝不声称global exceptional或覆盖全部p。原零Selmer和高度消费者不改。
+
+本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
