@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction**（已证明）：[完整证明](results/R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction.md)。真attained nonsplit层r^a、minimal δ=3/9时，m=v_r(J−1728)/2先由全有限平归一化排m=1/2，得m∈1/2+Z≥1、r≡3(4)、a≤⌊m⌋；每primitive r^b点的同一群同构精度恰m−b+r/(r²−1)。Gaussian Dieudonné的F/V两条unit腿严格付完整截断层中央化，并把±i搬到原实际Cartan；一张固定char0 minor在全r素位付G_(r^a)(m−a+r/(r²−1))logr≤h(J)/12+C0+log(d+h(J)+20)，无半数素位损失，故h(J)≥(3/(2√2)−η)r^a logr。新原输入消费者：p≡1(6)、真实B^(p*)在K上同源于good p且rank A(K)=0的A/Q，则原β缺失，完整h(J)≤(1/4+o(1))p²logp；该扭曲good强δ3/9，因此对绝对有效p0以上排原第二层，首次含整数J。A16、3 inert K且3∤hK的已付toric分支满足秩零假设。仍未排全部首层或任twist。
+
 此前完整页面保存在[2026-12-08-open-before-variable_a.md](notes/2026-12-08-open-before-variable_a.md)；未付量词均保留。
 
 **R2119-four-ordinary-class-group-directions-for-arbitrary-nonsquare-opposite-endpoints-of-an-original-half**（已证明）：[完整证明](results/R2119-four-ordinary-class-group-directions-for-arbitrary-nonsquare-opposite-endpoints-of-an-original-half.md)。任原负平方Eisenstein半点，真Cartan层p^h、endpoint P=p^g(1≤g≤h)、任非平方a，F=Q(√((a/3)a))上的两个反不变量Q2、Q3位于固定B2=[−8(−1)^e3^e,18·3^(2e)]及B3=[0,−6·3^(2e)]。闭箱整数证书与显式倍点高度得 |N|≤p^k√logp⇒两Q_i的p可整除度r_i<k，完全无A0界；k=1给逐p>37不可整除。固定torsion/anchor背景L_j(e,p)中，F在真q|A0独自分歧，Sah和反号交域排除同时保留四方向；当k≤j≤h+g−1有ordinary Cl(F L_j)/〈pab上全体素位〉↠(Z/p^(j−k+1))⁴。再用9个预先固定formal深1锚之一避真实q0，付p处所有层除法，任N、任j>max r_i给精确双二阶p^(j−r_i)商，norm相容极限有Z_p⁴商。所有原a/X/Y素位逐个完全分裂，2/3为普通未歧。必要类群条件尚无普适上界冲突，不称全局排除。
