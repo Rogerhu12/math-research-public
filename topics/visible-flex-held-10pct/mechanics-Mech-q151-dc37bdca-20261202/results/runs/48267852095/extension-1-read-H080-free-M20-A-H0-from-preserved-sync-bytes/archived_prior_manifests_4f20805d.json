@@ -1,0 +1,8 @@
+{
+  "source_commit": "65d843254873986a7f3e6e44d71dad37a878856b",
+  "retained_current_manifest": "results/runs/48267852095/extension-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9801,
+  "tracked_directory_before_bytes": 199828181,
+  "registry_sha256": "f3119cce06867ea3714f28b2d3907f2d8c4aa6af1ce32496927d5de378d7c5c7"
+}
