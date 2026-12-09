@@ -245,3 +245,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：同一冻结芯的有向点与自然加权表
 
 实际48217127860/J148007706615以独立Arb模相位消去旧区间旋转包裹，原位置3e8d96dc及真Γ三喷余项不变；精确材料点真|ρs|>1.9855584155176509，非零残差已封。48216824178/J148006669384唯一新自然加权表7864320点，源峰1.0280614e−4、有限原型Gram传递1.3640814e−8；这不是连续真GC距离证。保留原失败/未决回执、不重PDE/有限表，现续全胞与连续可达权。完整数值见notes/2026-12-09-the-same-frozen-core-has-a-directed-nonzero-point-residual-and-a-new-finite-weighted-profile.md。
+
+## 2026-12-09：真径向GC加权梯度的显式续延
+
+新正文results/R940-a-common-gradient-weight-gives-explicit-classical-continuation-of-the-true-radial-Gauss-Codazzi-shoulder.md逐项消掉w=r+s加权后两个梯度二次项。η=1−M0²λ⁴z⁶/9>0时M≤M0J/√η、max|w r_x,w s_x|≤Y0J²/η²；已有正则出生解的正性、幅度、梯度均可续。条件κ0≥833/250000、λ3/25、Z9/20的纯整数检验给M<303、梯度乘数<1.036，不以示例反推入口，不重旧PDE。H完整无损转存notes/2026-12-09-handoff-before-the-directed-whole-core-enclosures-and-gradient-continuation.md，仅压A并保并行段。App#64首03:14:46、末在途03:15:33，四员停App；根03:27:41单探仍403，03:39:43单探成功且根README不变。真实双pull03:37:56继续，两README仍同pin；私QUEUE仍本会话进行中。
