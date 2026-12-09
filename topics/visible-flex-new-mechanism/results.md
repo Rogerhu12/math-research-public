@@ -68,3 +68,5 @@
 - [两个整曲率与正Gauss质量严格通过的新闭环目标](results/R940-two-registered-torus-densities-have-directed-global-curvature-and-positive-gauss-mass-after-exact-area-normalization.md)，329084站、73时；[两张实际嵌入曲面的全三Gram参照](results/R940-two-embedded-reference-metrics-tested-against-the-full-registered-four-step-torus.md)，153223独立站。
 
 - [完整241相的新物理更新](results/R940-the-expanded-241-time-torus-accepts-a-world-and-metric-update-and-retains-a-two-phase-fourteen-percent-obstruction.md)：误差峰 .15779025，初径/同末双宏有向过，细焦比1.002146。另有[保两个真标的解析谐坐标修正与严格扁平代价](results/R940-a-single-positive-rank-one-map-matches-both-marked-points-of-two-harmonic-torus-charts-and-admits-a-sharp-flat-distortion-bound.md)，实际正材剪作业48244742795。
+
+- [R940 整个真实Cauchy硬区直径<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)：同一Γ、固定高、两侧真肩至z9/20；16384真实连续角胞与解析框架预算，严格低于8.9，不含自由外帽。

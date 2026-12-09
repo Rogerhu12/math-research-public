@@ -17,15 +17,15 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## A root：真实配对场与连续 GC 核验
 
-[此前完整H](notes/2026-12-09-handoff-before-the-actual-thirty-nine-interior-core-cells.md)沿链保留全部源/配置/工件与退役路线；Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
+[此前完整H](notes/2026-12-09-handoff-before-the-actual-whole-hard-region-diameter.md)沿链保留全部源/配置/工件与失败，不重付。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[51物/84层实际](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e；D9.508514630495597/r.9508514630495598。五新步后409560旧bank焦.999471过，但1098768独立Gram.12198827/焦1.00240594仍失败；永久25304足。第六方向全部α因Gram不降被拒，6锥均MaxTime、60→32迭代，非最优。后继48238514602已只接此实际配对加+.1ΔD，全旧门不减，新761×1543+.731，待回；旧方向不重算。[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)只候48238514602真正新父，1200s/锥、四步/3900s入口，旧全部门保留。
+[51物/84层](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e，D9.5085146305/r.95085146305；1098768独立Gram.12198827/焦1.00240594仍失败，永久25304足。第六锥MaxTime32迭代非最优、8α全拒。真实直径激励后继48238514602仍在算；[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)48244768426/J148100394039仅候它真正新父，1200s/锥、四步/3900s入口、新797×1583+.583，全部旧足与实际门保留。
 
-真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。[整真硬区直径](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)用V_z和已证M303接Γ缓存全角半径，bbd/928/54bd均无目标job；现将未付半径任务接入已完成的core桥宿主，三旧trigger已核无目标；48244543210在恢复器缺effective文件失败、0科学，现从bf65父原直接cfg blob恢复并用新配置路径继续；旧积分不重跑；不重PDE、不迁当前舍入物或外帽。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
+[全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
 
-[首胞](notes/2026-12-09-the-actual-first-core-cell-has-a-complete-desingularized-continuous-certificate.md)48227441124/art16247489745以z³去奇异，32768胞全过，权源≤8.44539e−7。末胞[精确差分](notes/2026-12-09-the-actual-terminal-core-bounds-close-the-depth-moment-loss.md)48229984035/art16250390376，65536胞全过，权源≤2.37221e−4/Gram≤4.17907e−12；DFT aa709942/ΓTaylor25862aa6全复用。
-[内部1–39实际](notes/2026-12-09-the-actual-first-thirty-nine-interior-core-cells-all-have-continuous-bounds.md)48231505375的组0/1/2，art16251624015/16252459189/16251243738，2555904新胞全过、权源≤2.334835e−5/Gram≤2.683847e−13。[后三组40–78已全返](notes/2026-12-09-the-remaining-thirty-nine-cells-complete-the-continuous-core-cover.md)，art16254825197/16252614797/16254368702；全80胞318层/5210112矩形零未决，0/79及已付胞不重算。[全芯六喷桥实际已证](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；318层/5210112胞无失败，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。只属3e8与真GC，未迁当前外帽；外帽/闭族全g1ppm、全时管/同相双宏、冻结机器及真mesh仍欠。
+[整理想硬区直径](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/J148101667558/art16256319297，源7b4d8fd4，整柱和两真肩至z9/20严格D<8.862209<8.9。半径用16384胞旧ΓTaylor新计，M303位移预算5963949/400000000；未借当前舍入外帽或闭体。旧宿主三trigger空、恢复器缺父effective文件的0科学失败均已记，改取真父原配置blob后首次实算成功。
 
+外帽/闭族全g1ppm、全时管、同相双宏、冻结机器精化和真mesh仍欠；新椭圆母由B统一实现，避免把上述Γ和工件的证书迁给它。
 
 ## B global：完整变弯曲腰与全闭指标
 

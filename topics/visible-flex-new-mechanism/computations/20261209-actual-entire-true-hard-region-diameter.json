@@ -1,0 +1,78 @@
+{
+  "classification": "actual continuous full true waist radius and analytic entire true Cauchy hard-region diameter",
+  "run": 48245150152,
+  "job": 148101667558,
+  "receipt": {
+    "run": "48245150152",
+    "trigger": "48b9d91eae675b9afa2eb1df861acd477061cd81",
+    "attempt": "1",
+    "source_blob": "7b4d8fd4e2822cd528b4797a55ba3e063aa64af8",
+    "config_sha256": "51d6ba301fbdc80ffac6aa1a6b8becf365ec0ac8005da725ef0f5b4e5bece7ed",
+    "status": "completed",
+    "outer_wall_ns_including_import": 853869954
+  },
+  "artifact": {
+    "id": 16256319297,
+    "name": "actual-whole-hard-region-diameter-48245150152-1",
+    "size_in_bytes": 94132,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16256319297",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16256319297/zip",
+    "expired": false,
+    "created_at": "2026-12-09T06:37:34Z",
+    "expires_at": "2027-01-08T06:37:33Z",
+    "updated_at": "2026-12-09T06:37:34Z",
+    "digest": "sha256:d871e160a1b60a8a0b3162c39736eea998f5bb6ace160e47ca62d56c8e019909",
+    "workflow_run": {
+      "id": 48245150152,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "48b9d91eae675b9afa2eb1df861acd477061cd81"
+    }
+  },
+  "actual_result": {
+    "status": "complete_continuous_hard_column_and_true_shoulder_bound",
+    "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+    "waist_Taylor_sha256": "25862aa60df444385a47c1c00db4ef9a77e02d19dbed6f6c8bc55b86d45513a9",
+    "inherited_entrance_bounds_sha256": "f2298dcb8d08d479e0556049a005d86d4bec30d102403dcfad3da7b52860acca",
+    "actual_height_source_world_sha256": "4710d2f319b89551fd003755f3d033f0a70fef0dd9572a42f0fefda07716d289",
+    "angular_cells": 16384,
+    "all_true_waist_cells_enclosed": true,
+    "actual_height_binary_numerator": 2458965396544291,
+    "actual_height_binary_denominator": 2251799813685248,
+    "whole_true_waist_radius_squared_upper": 17.125010262957616,
+    "whole_true_waist_radius_upper": 4.138237579327415,
+    "reused_whole_waist_curvature_lower": 0.0033322644735303978,
+    "existing_true_GC_continuation_M_upper": 302.7303080955944,
+    "exact_M": 303,
+    "lambda_numerator": 3,
+    "lambda_denominator": 25,
+    "depth_numerator": 9,
+    "depth_denominator": 20,
+    "true_normal_turn_position_error_upper": 0.014909872500000003,
+    "exact_position_budget_numerator": 5963949,
+    "exact_position_budget_denominator": 400000000,
+    "bare_column_diameter_upper": 8.559783703565792,
+    "full_true_shoulder_reference_diameter_upper": 8.832389090831002,
+    "entire_bare_column_and_both_true_shoulders_diameter_upper": 8.862208835831002,
+    "strict_diameter_below_89_over_10": true,
+    "radius_array_sha256": "60eaae73abde69d457cc447e0ed52c980b0e03507e10778a498faf39f830bd84",
+    "only_actual_retained_certificate_arrays_read": true,
+    "no_old_PDE_DFT_curvature_cover_or_world_optimization_repeated": true,
+    "position_bound_uses_only_V_z_equals_nN_over_J": true,
+    "no_outer_cap_whole_closed_diameter_reach_or_completion_claimed": true,
+    "wall_seconds": 0.10294541999999751
+  },
+  "real_failed_restore": {
+    "run": 48244543210,
+    "job": 148099640192,
+    "science_started": false,
+    "cause": "The earlier direct-config producer had no resolved-effective-input.json in its artifact.",
+    "recovery": "Restore its exact original config blob 9c24d90f4dee6da641b40c877c8f2e36026d4796 and check against the real producer receipt SHA-256."
+  },
+  "scope": "Bare true waist column and both true Gauss-Codazzi shoulders through exact z=9/20 only. Does not certify the independently optimized rounded outer world, an outer cap, whole reach, or completion.",
+  "exact_binary_radius_squared_upper": {
+    "numerator": "1205065466233935",
+    "denominator": "70368744177664"
+  }
+}
