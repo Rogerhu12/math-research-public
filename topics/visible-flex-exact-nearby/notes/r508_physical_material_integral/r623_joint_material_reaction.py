@@ -218,10 +218,90 @@ def joint_six(forms,labdata,omega,normden):
     return fee*normden,dict(directCenterRaw=pretty(cent),copyScale=str(lam),
                       normalizedCenterTimesResidual=upper(lin*normden),normalizedResidualTimesResidual=upper(square*normden))
 
-def main(base,out,six_hash):
+LAW_PIECES=[[1216,1702,"436076e486dfcfb9dac36d5bbfbecaf46f0cebdae8ccf8cde2eb9c0f809f5eba"],
+         [1702,2188,"3b3102b086271179e7ef9b145fdc6652d928f2b80a3b3abc9396a900a2a3452f"],
+         [2188,2674,"190b7d0cfc024362df284ec480879af75bc80d0c120d17fb5c4d21a94f9b7566"],
+         [2674,3160,"24b158aa7dac77feae8f62e493099037af60ada7767d394339ba9c4817dd9f74"]]
+PRINCIPAL_SHA="3b722cd74c8817af821c1a154a2fd195e2625374f7814d920f07c919e7a15231"
+EXTRA_SHA="1565cfd18968f640b66f16a3e8f6bfced380b670fb4d16260928bb5f0fa37bd3"
+
+def meridian_pair_prices(base,old_phase):
+    import hashlib
+    import numpy as np
+    def unique(name,expected):
+        paths=[p for p in base.rglob(name) if hashlib.sha256(p.read_bytes()).hexdigest()==expected]
+        if len(paths)!=1:raise ValueError(("missing locked measurement",name,expected))
+        return paths[0]
+    with np.load(unique("installed-weights.npz",PRINCIPAL_SHA),allow_pickle=False) as data:
+        nodes,principal=data["nodes"],data["principal"]
+    with np.load(unique("extra-physical-principal-weights.npz",EXTRA_SHA),allow_pickle=False) as data:
+        keys,extra=data["key"].tolist(),data["extra"]
+        if not np.array_equal(nodes,data["nodes"]):raise ValueError("different physical weak weights")
+    if nodes.shape!=(4120,) or principal.shape!=(4119,3):raise ValueError("incorrect material grid")
+    eps=np.zeros((4119,3),dtype=np.float64)
+    right=1216
+    for lo,hi,sha in LAW_PIECES:
+        with np.load(unique("recentered-phase-squares.npz",sha),allow_pickle=False) as data:
+            if (lo!=right or int(data["first"])!=lo or int(data["end"])!=hi
+                    or not np.array_equal(nodes[lo:hi+1],data["nodes"])):
+                raise ValueError("gapped original four-arc phase ledger")
+            eps[lo:hi]=data["coefficientL2Squared"]
+            right=hi
+    if right!=3160 or not np.isfinite(eps).all() or eps.min()<0:raise ValueError("bad phase squares")
+    old_control=Q(".0047141229")
+    detail={}
+    for rho in RESERVES:
+        for j in (4,9):
+            label="%g:%g:%d:%g:%g"%(float(rho),2.1e-6,j,.90,.065)
+            ex=extra[keys.index(label)]
+            saved=old_phase["weights"][label]
+            tr=sqrt_upper(Q(saved["oldToNewSquaredWeightRatio"]))
+            # Accumulate dyadic upper quotients so that their denominator does
+            # not grow with the 1944 elements. Every individual round is upward.
+            scale=2**148
+            units=0
+            support=[None,None,None]
+            for e in range(1216,3160):
+                for k in range(3):
+                    ww=Q(float(principal[e,k]))/(2*(1+1/Q(".90")))+rho
+                    if k<2:ww+=Q(float(ex[e,k]))/4
+                    ww*=Q(".999999")
+                    if ww<=0:raise ArithmeticError("nonpositive physical weight")
+                    val=scale*Q(float(eps[e,k]))/ww
+                    units+=(val.numerator+val.denominator-1)//val.denominator
+                    if 3142<=e<3159:
+                        if support[k] is None or ww<support[k]:support[k]=ww
+            density=sqrt_upper(Q(units,scale))*Q("1.0000001")
+            physical=(sqrt_upper(sum(a*a/w for a,w in zip(map(Q,("1.54279e-11","1.16370e-11","2.47259e-11")),support,strict=True)))
+                      +Q("1.47e-14")*sqrt_upper(1/rho))*Q("1.00000002")
+            # The first parenthesis comprises the reference signed discrepancy,
+            # regression and ordinary cut cost. The second is its complete
+            # continuous zero-node slot. The last term is the actual eta trial.
+            root_q=(sqrt_upper((density+tr*Q("9.80496"))**2+(tr*Q("1.126397"))**2)
+                    +tr*Q("3.604770"))*Q("1.0000002")
+            # Three independent geometry L2 fees and original weak remainder
+            # now use the same physical weights on the actual 17-element pulse.
+            root_g=(sqrt_upper((physical+tr*Q("2.704070e-6"))**2+(tr*Q("1.63848e-7"))**2)
+                    +tr*Q("2.87257e-9"))*Q("1.0000002")
+            root_q=min(root_q,Q(saved["phaseResidualDiagonalRoot"]))
+            root_g=min(root_g,Q(saved["pulseResidualDiagonalRoot"]))
+            saved["phaseResidualDiagonalRoot"]=upper(root_q)
+            saved["pulseResidualDiagonalRoot"]=upper(root_g)
+            fixed=(Q("1.652996e-6")+Q("1.602664e-6")+Q("8.901e-9"))
+            lower=Q(".00592100105")-(root_q*root_g+fixed)*Q("1.0000002")
+            old_control=max(old_control,lower)
+            detail[label]=dict(densityWeighted=upper(density),pulseGeometryWeighted=upper(physical),
+                        adjointResidual=upper(root_q),pulseResidual=upper(root_g),pivotMagnitudeLower=interval(lower,lower)[0])
+    return old_control,detail
+
+def main(base,out,six_hash,measure_new_density=False):
+    global OMEGA_LO
     high=get_json(base,"six-original-observations-on-the-shared-rays.json",six_hash)
     stage=get_json(base,"actual-parameter-and-field-skew-readers.json",OBSERVERS)
     phase=get_json(base,"original-phase-trials-on-the-two-material-rays.json",CALIBRATED)
+    revised=None
+    if measure_new_density:
+        OMEGA_LO,revised=meridian_pair_prices(base,phase)
     scal=get_json(base,"both-retained-and-zero-source-radii.json",SCALAR)
     native=get_json(base,"native-two-root-source-and-witness-corners.json",NATIVE)
     cs=list(map(exact_matrix,native["corners"][str(Q("2.1e-6"))]["terminalCorners"]))
@@ -299,7 +379,10 @@ def main(base,out,six_hash):
     out.mkdir(parents=True,exist_ok=True)
     result=dict(observationDigest=six_hash,rows=answers,
                 scope="Two enriched physical material directions after the original complete 355-mode continuous bordered inverse. Other finite optical ranges are separate.")
+    if revised is not None:
+        result["physicalDualWeights"]=revised
+        result["physicalPhaseMagnitudeLower"]=interval(OMEGA_LO,OMEGA_LO)[0]
     (out/"complete-two-ray-material-skew.json").write_text(json.dumps(result,sort_keys=True,allow_nan=False)+"\n")
     print("R623_COMPLETE_SKEW",json.dumps(result,sort_keys=True))
 
-if __name__=="__main__":main(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3])
+if __name__=="__main__":main(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3],sys.argv[4:]==["--actual-weak-weights"])
