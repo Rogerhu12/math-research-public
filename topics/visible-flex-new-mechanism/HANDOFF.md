@@ -27,7 +27,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## B global：完整变弯曲腰与全闭指标
 
-[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md) 整时闭$C^2$嵌入、同相两宏已严证：$D_0<3.815767$、$\delta_{\rm mat}>.3167D_0$、$\delta_E>0$。48314463669末2530对全清，真实一阶体矩$.35750<b_x<.39996$；实物单足严证reach/$D_0<.07956$，同一原材钟任取固定张量仍严需误>.426657959；另共轭三层材钟有限误.432763。[原靶加两刚座](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)与所需厚度任意内改形仍严需误>.003。[另26真步至103物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)原训练全谱.417469、焦1.062479；独立152圈×144角任取固定SPD后有限最优误仍.4151511，[无内图调和价](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)现以6971536真胞严证：保持103电影实际圆边界，任时任内重标/任固定g仍需误>.04284536985；改实物才可续。[精确紧窗闭支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)缺.3D及有效冻结；独立椭圆464物误.153505/.153095。
+[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)已证同相材幅>.3167D₀、δE>0、全时嵌入，但reach/D₀<.07956，固定原钟误>.42665。独立椭圆50物已证完整管和两宏，464物两网g误.153505/.153095。[103双帽及其后六步](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)：6971536有向胞迫原物任内部重标的四分之一转误>.04284536985。新迭代引理又迫达到1 ppm时任一帽连续圆边钟扫角<.000036641弧度；换真实帽是实质缺口。1584装相的完整谐图正反标最佳下界.238179/.313429D。109新实物六步后74148独立足焦1.301687、误.430926；其自身双管/新钟宏及共同g未过。48331117232只接该末物做真实谐面积、极点与双帽几何。
 
 ## C exact jet extension
 
