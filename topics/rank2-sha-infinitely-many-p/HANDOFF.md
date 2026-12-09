@@ -15,3 +15,9 @@
 以原648点和指定Vélu三同源构造F₂的六项实际代数公式，先取90δ原像再同源以保留旧3标记。两个独立原Hermite角的平方与原中央Hecke值有准确共同尺度；由u₆、u₁₂及中央值正号付清相位，并得B₁₂/B₆=148720/1701及F₂=t⁶−29t⁹/162+…，不提前丢弃六项的低阶相消。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
 
 实际同步：2026-12-09 17:38:24 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5a1a75b83d995c493e3b0d6b995140a9a2d40c48**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1550：原首槽的本原逆与外部分母素数的有效逃逸
+
+原有理函数的真实tame投影有µ=0，连通位本原值准确为d_η,p/φ(p^{m−1})。外部非单位素数满足m≪_p1+v_p(ℓ^{D_p}−1)，故固定外部素数最终全是单位；证明给CM稳定子与实际极除子的统一Bézout界。四个原J参考在临界tame槽的赋值准确为−1/φ，因此d_{ω⁻¹,p}<4足够给整个通常主部有限。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
+
+实际同步：2026-12-09 17:38:27 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **503c11df0d67c2120b2f47917d27f75bd07ae7c6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
