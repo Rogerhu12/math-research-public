@@ -509,3 +509,5 @@
 - [五个闭合条件的同一物理经线与独立非平面端口](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)。
 
 - [整环面正材料提升、两项可动标记周期与两端面积的实际三Gram微分](results/R940-the-material-harmonic-lifts-of-the-returned-physical-torus-have-an-integer-determinant-test-and-an-independent-two-period-and-area-linearization.md)。三时物理差分与独立谐解核验，连续图的整数行列式判据另列。
+
+- [G2 上严格固定两标的顺序材剪](results/R940-two-positive-periodic-coordinate-shears-relabel-the-returned-affine-world-while-fixing-both-material-witnesses-exactly.md) 与 [真实法向–弦物理再居中](results/R940-recentering-the-affine-torus-with-directed-normal-and-point-positions-controls-each-true-rolling-chord-at-its-material-source.md)。

@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## C exact jet extension
 
-[三步121时全物](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：F1/F2/F3峰log .151884/.149795/.153783，分布RMS终 .0494134，工作半径.955的焦率1.0004131。三物严格 $D_0\le9.54924265,\delta_{\rm mat}>2.89373969,\delta_E>.98614643$。从F3接[全初仿射与真实宽度](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md)，5382物理/162共g列，含15原生中时二喷，已触48229319216。全时真管、共同g一ppm及固定精化仍欠。
+[121时真实仿射环面 G2](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md)：48229319216/art16250065809。相对 F3 的单个实际增量把最大 log 降至 .150634918、分布 RMS 至 .048278915。严格初径 ≤9.54587657，同相材料/像位移 ≥2.90913381/1.17582815。工作半径 .955 的有限焦/球比 .99958142/.99933997；15 个真实材料点的独立焦上界 .999320886。[两标不动的全正双剪](results/R940-two-positive-periodic-coordinate-shears-relabel-the-returned-affine-world-while-fixing-both-material-witnesses-exactly.md) 48230976636；[从 G2 再放真实物理与共靶](results/R940-recentering-the-affine-torus-with-directed-normal-and-point-positions-controls-each-true-rolling-chord-at-its-material-source.md) 48231552966，联立15真法对123真位置。全时 reach 与同一度量的 1ppm/固定精化待证。
 
 ## D cap　Bour 闭环的全局共同度量
 
