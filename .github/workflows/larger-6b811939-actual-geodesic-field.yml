@@ -1,4 +1,4 @@
-name: Larger R1470 full endpoint interval verification
+name: Larger closed nonround cap geodesic inputs
 on:
   workflow_dispatch:
   push:
@@ -10,51 +10,41 @@ concurrency:
   group: larger-6b811939-actual-geodesic-field
   cancel-in-progress: false
 jobs:
-  verify:
+  solve:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
-      LARGER_PURE_BLOB: 7fb85fbdb614824d973ab740d67a83d84e114d96
+      LARGER_PURE_BLOB: 65308c179c0fca5ab953d0bb842f77e41e7a0877
     steps:
-      - name: Run the complete pole brackets and fresh whole endpoint cover
+      - name: Run all 144 closed physical inputs and eight independent grids
         shell: bash
         run: |
           set -euo pipefail
-          export LARGER_ENDPOINT_WORK="$RUNNER_TEMP/larger-endpoint-r1470"
-          mkdir -p "$LARGER_ENDPOINT_WORK"
-          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_ENDPOINT_WORK/pure.json"
+          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-16"
+          mkdir -p "$LARGER_GEODESIC_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_GEODESIC_WORK/pure.json"
           python3 - <<'PY'
           import base64,json,os,pathlib
-          root=pathlib.Path(os.environ["LARGER_ENDPOINT_WORK"])
+          root=pathlib.Path(os.environ["LARGER_GEODESIC_WORK"])
           raw=(root/"pure.json").read_bytes()
           p=json.loads(raw)
           if p.get("encoding")=="base64":raw=base64.b64decode(p["content"]);p=json.loads(raw)
           assert len(raw)<100000
           for name,content in p["files"].items():
-              assert "/" not in name and name.endswith((".js",".md")) and len(content.encode())<100000
+              assert "/" not in name and name.endswith(".js") and len(content.encode())<100000
               (root/name).write_text(content)
           print("PURE_SOURCE",os.environ["LARGER_PURE_BLOB"],"bytes",len(raw))
+          print("ORIGINAL_BUDGET",json.dumps(p["originalBudget"]))
           PY
-          cd "$LARGER_ENDPOINT_WORK"
-          node mixed_regular_mode_interval.js > pole.json
-          cat pole.json
-          node mixed_polarized_tube_cover.js > cover.json
-          cat cover.json
-          python3 - <<'PY'
-          import json
-          p=json.load(open("pole.json"));c=json.load(open("cover.json"))
-          assert p[0]["sign"]==-1 and p[1]["sign"]==1 and p[2]["hasGroundState"]
-          assert all(v["cells"]==337 for v in p)
-          assert c["start"]==0 and c["stop"]==337 and c["Q"]==24 and c["depth"]==14
-          assert c["fail"]==0 and all(x>0 for x in c["mins"])
-          print("R1470_COMPLETE_ORIGINAL_BUDGET_PASS")
-          PY
-      - name: Preserve the complete pure input and scalar certificates
+          cd "$LARGER_GEODESIC_WORK"
+          node runner.js > stdout.txt 2>&1
+          cat stdout.txt
+      - name: Preserve the complete input and all terminal scalar receipts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: larger-r1470-complete-interval-verification
-          path: ${{ runner.temp }}/larger-endpoint-r1470/*.json
+          name: larger-closed-nonround-144-complete-runtime
+          path: ${{ runner.temp }}/larger-geodesic-16/*.json
           if-no-files-found: error
           retention-days: 30
