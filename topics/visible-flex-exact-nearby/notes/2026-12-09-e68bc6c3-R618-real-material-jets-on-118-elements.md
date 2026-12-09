@@ -51,3 +51,24 @@ For each open cell the executable uses 256 time intervals and simultaneous conve
 The two signed exterior graphs were both available on 53 additional intersections of the original 100-part common partition. The material calculation above gives continuous prices on 2,196 further elements. Together with the four original intersections, 2,319 distinct whole elements have measured values. The real eight-slot maximum is below .001 precisely on 400–2031, 2033–2242 and 3094–3167 among them, a total of 1,916 elements. This includes both true turns. Element 2032 has its separate earlier real certificate. On elements 0–399 and 4116–4118 at least one of these upper bounds exceeds .001. Both endpoint cuts retain their separate stronger trace results. The 1,799 other elements await their two graphs.
 
 The partial cover includes all eight physical components at four imaginary angular offsets, with measured indices and the complete original time mesh. The .0009 seven-component and integrated-phase tests use their own criteria. The 14 new pricing jobs reuse all four earlier files and omit 2032 from new computations. The collector verified range, hashes, distinct coverage and finite entries. Its result is artifact 16241525975, SHA256 b1e21fe4ccbe3791c223d99d3e43600002c03305651c4d5356e1d1ad42578980. [Actual layer and collector](https://github.com/Rogerhu12/math-research-public/actions/runs/48211065667) · [Manifest and element reader](r508_physical_material_integral/material_terminal_layered_cell_cover.py).
+
+
+## Second measured layer
+
+The nineteen newly available pairs of signed graphs cover elements 2243 through 3008, inclusive. All 766 satisfy the .001 real eight-component bound on the entire closed element. The plan first verified the digests of the previous 57 intersections and retained their 2,319 elements. The collector checked each new interval, its member hashes, the entire 4,120-node mesh, finiteness and disjoint coverage. Element 2032 has its independent certificate.
+
+Of the 3,085 measured elements, the original pressure bounds certify 2,682. The separate positive-wing comparisons certify a further 324, 69 and 5 of the same original 403. Thus 3,080 in the measured set pass and the independent element 2032 brings the total to **3,081 of 4,119**. Five measured elements still have a real bound over .001 (88, 398, 399, 4116, 4117). There are 1,033 elements with no joint graph measurement in this release. All counts refer to the same complete R618 material correction at the selected R607 field. [Positive-wing bounds](2026-12-09-e68bc6c3-R618-positive-dirichlet-pressure-on-324-elements.md).
+
+On the physical angular strip \(|\Im\theta|\le .0009\) the collector also reads the seven R605 velocity inputs, omitting only the radial Hessian. Of the 1,944 mesh intervals intersecting the closed negative band, 1,858 have data; all 1,858 have seven-component maximum below .000660819. This count excludes the separately treated element 2032. The root-and-shoulder test selects elements 1215, 1216 and 3159 by intersection with the two \(\pm.000151\) pads around the true R612 roots. Their maxima are below .000292488, .000291532 and .000098921, respectively; their current bounds exceed the original physical threshold .000001982. The joined file contains the four separate real and complex angular widths and all eight components.
+
+The collector artifact is 16247082714, ZIP SHA256 03031600ded7514eae4951a65140a9db8a6644b717aafdf9ab14062875f38590. Each of its 76 interval entries fixes its own source archive by SHA256. [Second layer, five pricing jobs and collector](https://github.com/Rogerhu12/math-research-public/actions/runs/48223184691).
+
+| Job | Actual pull UTC (2026-12-09) | HEAD |
+|---:|---|---|
+| 148028260291 | 03:44:52.903205034Z | ac4bdf948c4a350d8867f16888cbd7254184244d |
+| 148028449357 | 03:45:16.404732366Z | e65991393b1d7677815dd29e1d9f5093dbc8e7a6 |
+| 148028449366 | 03:46:08.131904689Z | 46a320eca5607055bb8be7822d2fc86f7d054051 |
+| 148028449401 | 03:45:15.984207595Z | e65991393b1d7677815dd29e1d9f5093dbc8e7a6 |
+| 148028449481 | 03:45:18.160903238Z | f8432ab562bd6e951afe45fd4b5a4d21a11b890f |
+| 148028449507 | 03:46:13.659454818Z | 46a320eca5607055bb8be7822d2fc86f7d054051 |
+| 148029334072 | 03:47:28.644233495Z | e8937069ce5ad12074033e825f9185f35dede3a0 |
