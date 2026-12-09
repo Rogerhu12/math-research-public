@@ -1,0 +1,67 @@
+{
+  "options": [
+    [
+      1.04,
+      0.23,
+      0.12,
+      0
+    ],
+    [
+      1.075,
+      0.32,
+      0.11,
+      0
+    ],
+    [
+      1.105,
+      0.35,
+      0.13,
+      0
+    ],
+    [
+      1.13,
+      0.43,
+      0.13,
+      0
+    ],
+    [
+      1.16,
+      0.5,
+      0.15,
+      0
+    ],
+    [
+      1.19,
+      0.52,
+      0.16,
+      0
+    ],
+    [
+      1.16,
+      0.5,
+      0.15,
+      0.14
+    ],
+    [
+      1.19,
+      0.52,
+      0.16,
+      0.19
+    ],
+    [
+      1.22,
+      0.6,
+      0.15,
+      0.25
+    ],
+    [
+      1.25,
+      0.68,
+      0.16,
+      0.28
+    ]
+  ],
+  "parent": "48275479176 / full elliptic fifth reference",
+  "physical_radius_budget": 4.747,
+  "outer_meridian": "same nonround initial position; new admissible full meridian length, entire pole and all angular flux limits"
+}
