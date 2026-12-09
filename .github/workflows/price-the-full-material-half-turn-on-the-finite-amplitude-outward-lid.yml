@@ -1,0 +1,51 @@
+name: Price all material marks of the finite-amplitude outward lid
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-all-material-macroscopic-witness-on-first-finite-amplitude-high-excess-world.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261209-all-material-macroscopic-witness-on-first-finite-amplitude-high-excess-world.json
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_three_metric_entries_on_its_world.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the one paid high-excess reference
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48303880953
+          name: actual-high-excess-outward-lid-48303880953-1
+          path: parent-reference
+      - name: Restore the accepted 32-step world
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48305279206
+          name: actual-finite-amplitude-outward-lid-and-its-whole-world-parameters
+          path: world32
+      - name: Price actual finite bending, all three Gram entries and signed normal-ball contacts
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py')" = c6d048d634038f0ee6d3f8881309b76d9f445862
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py' 'topics/visible-flex-new-mechanism/computations/20261209-all-material-macroscopic-witness-on-first-finite-amplitude-high-excess-world.json' parent-reference/actual-high-excess-outward-lid-and-unmatched-linear-fields.npz world32/first-finite-amplitude-high-excess-world-with-fixed-port-witness.npz fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-weighted-macro-of-the-first-finite-amplitude-outward-lid
+          path: fitted/
