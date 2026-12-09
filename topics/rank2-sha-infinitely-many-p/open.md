@@ -83,6 +83,26 @@ $\mathcal K$ 在 $|w|<4$ 全纯，且 $[w^n]\mathcal K\equiv[v^n]\mathcal H\bmod
 
 实际迭代字母 $\alpha=dZ/Z^2,\ \beta=Y\,dZ/Z$ 的长度至6首位残数归为五个计数。首新 $\alpha\beta\beta$ 准确为固定 $D(X)=\sum([z^i]S)^2X^i$ 的 $[X^{p+1}]D^2$ 单位倍，等于原两theta积在 $\mu_{p+1}$ 上的完整配对trace。其各项均来自非平 $\eta\otimes\eta^{-1}$；先分别取两个平凡投影会全部丢掉。当前继续直接计算单输入的整段 Frobenius 系数与固定 Gram 边界，不把这个额外残数假设为已被原坏条件消去。[真实两输入](notes/2026-12-09-the-first-two-input-iterated-period-and-the-tame-trace-of-the-original-unary-theta-section.md)
 
+### 当前完整原核：一个整数权 Euler 积分
+
+R1555 已把平方角的共振删除与全部短对数合成同一固定核
+$
+\mathfrak P=\frac{W}{AB}(3\theta+5)^{-1}\!\left(\frac{f_2WA}{B^2}\right),
+\quad \theta=v\,d/dv,\quad n=(p-5)/3.
+$
+其 $[v^n]$ 在每个充分大惯性 $p$ 都整，且模 $p$ 是原 $N_p(0)^2$ 的明确单位倍。唯一 Euler 分母 $3n+5=p$ 在约化前由原 Cartier 校准支付。**证明此系数在无穷 $p$ 为单位是足够但更强的目标；模 $p$ 为零不等于全精度端点为零。**
+
+完整 $\mathfrak P$ 已证非代数。它的实跳跃含两个实际 primitive；两次 Rolle 消元证明有限变号，因而对每个 $m$，原有理 Hankel 矩阵在前 $m+d$ 行内有非零子式，$d$ 固定。双变量 unit 变基给原行列式 $-\log4\,m^2+o(m^2)$ 上界。保原系数的第一chart修正权为 $(1-w/4)(1+w/4)^{-13/3}$；其矩阵同法有 $-\log8\,m^2+o(m^2)$ 上界，第二次变基不添 dyadic 分母。
+
+算术方面须分清实际对象。$J=f_2WA^2/B^3$ 的同det Bézout 核已给外固定坏素集的保守 $15m^2+o(m^2)$ 分母预算，尚不足，且不能直接用于 $\mathfrak P$。原 $T=(3\theta+5)^{-1}(f_2WA/B^2)$ 与 $\mathfrak P$ 的前缀共同分母实为 $\frac32N\log N+O(N)$、$3N\log N+O(N)$；行列式可有额外抵消，不能由前缀成本直接判断。
+
+惯性侧设 $h=(p+1)/3,M=ph$，第一 $A$ 层给 $h$ 个真简单极；第一 $B$ 层才有非零 logarithmic 留数。全横带给
+$
+p^{pL}\mathfrak P_{n+phL}\equiv(-c)^{pL}\tau_pN_p(0)^2\pmod p,
+\quad c=-[v^h](W/B^2),\quad L\ge0.
+$
+同时其另一行 $p^j\mathfrak P_{jh}\equiv(-c)^j/30$ 无条件非零，不能说坏条件杀掉整个极向量。完整 $M$ 根的加权 field trace 已准确读原系数，保留 double-pole 权的导数、全部648旧标记和外环的一位 Cartier cancellation。**继续将该 wild trace/p 的真实降阶与原固定矩阵结合；直接用 $M\asymp p^2$ 个节点仍不足。** [R1555](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)
+
 ## 二、原普通门的两个系数与真正整差分塔
 
 取完全裂于固定旧射线的 ordinary $p=\pi\rho$。固定原函数 $G$ 保留全部 3888 个旧极及字符，$G(O)=0$。原平 tame Mellin 的特征零阶记为 $h_p$；无条件 $h_p\ge2$，原通常主部无限迫 $h_p\ge4$。所以证明无穷 $h_p<4$ 足够，不声称它是通常有限性的必要条件。
@@ -155,6 +175,15 @@ d_p=2\ \Longleftrightarrow\ \#\Sha(E)[p^\infty]<\infty .
 $
 固定 ordinary 期间和所有缩放在比值中消去；特化不恒零已有证明。**须证明无穷 $p$ 的 $d_p=2$，或用真实两指标矩阵找出总次数4坏条件的独立障碍。** 不把复非零或某非平角色的非零当作此结论。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
 
+### 两个非中央临界值的原整矩阵
+
+固定表 $J_{a,b}\in\mathbf Z[1/30]$ 已有原 $O(m)$ 索引矩阵真满秩；Fricke 对称将同一level24300形式的临界值接回中央：
+$
+C(h)=4M^hJ_{4h,2h}-J_{5h,h}
+ \equiv3M^{2h}I_{3h}\pmod {p^{4(1+v_ph)}}\quad(p-1\mid h).
+$
+未剥阶乘的 $C(6k)$ 有线性窗正定Hankel块。对应物理双推测度的实际tame支撑，在每个大 $p$ 增长，并在相对密度1的旧射线上有近线性下界；Frobenius轨也已保留。原principal stride的二阶极限矩阵rank3恰等价通常有限，坏时rank0。**许多非零tame格仍不保证原低log矩之和非零。** 当前继续比较完整同一形式的反射period polynomial与原两变量总次数，保留整数Manin格和退化基变的成本。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
+
 ## 三、固定十三个秩一扭曲与完整 Sha 类群商
 
 固定十三个虚二次域 $F_i$，使 $E_i=E^{\epsilon_i}$ 解析秩一，并选非挠反不变点 $S_i$。其存在由带局部条件的 Bump–Friedberg–Hoffstein 非消给出；有限族在研究 $p$ 之前固定。两原点 $P=(-6,3),Q=(6,21)$ 的 Poincaré 扩张给三维半阿贝尔群 $G$，十三个提升 $\gamma_i$ 在所有有限位紧，Waldschmidt 定理迫其局部对数张成三维。
@@ -206,6 +235,17 @@ $
 良定，而且原通常主部有限当且仅当至少一项非零。非零时从充分深层起其准确阶为 $p^{n-d_i}$，$d_i$ 是固定 $p,i$ 的常数。坏主部时，凡高度行非零的 $i$，所有 $Y_{i,n}$ 还在 $(\gamma_i-1)^2$ 的整数像中。
 
 更灵活的充分入口允许辅助 $F$ 随 $p$ 改变：任一满足原局部条件的 Heegner 域若有一个 first-derivative 点在其真 $p^n$ 商中非零，已迫原 $V_p\Sha=0$；不必先使新 twist 的 Sha 有限。**当前需要对无穷 $p$ 构造这样的真点证据，或独立排除这些整数二阶像。** Chebotarev 只确保检验合法，不确保检验通过。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
+
+### 单辅助素整数阶与同一交替 MW 系数
+
+固定一个原 $F$，用真单素 Heegner 点定义 $L_q$。若 $y_q$ 的整数循环轨道格为 $B_q$、其在实际MW群中的饱和为 $\overline B_q$，有准确指数 $f_q(1)/\#(\overline B_q/B_q)[\sigma-1]$，并按 $\gcd(q+1,a_q)$ 作真实gcd修正。BCGS 的 vanishing-order 定理给：研究 $p$ 的原通常主部有限当且仅当某 $L_q$ 被 $p$ 整除。已见的有限多个研究素数可同步放大到同一个新辅助素数，但这不产生新的研究素数。
+
+进一步，所有原单素类均有同一个 $\lambda_p\in\mathbf Z_p$ 的交替MW公式。令 $U_q$ 为固定反点 $S$ 的约化像阶，$V_q$ 为两固定有理基点 $P,Q$ 的像指数，模数为 $d_q=\gcd(q+1,a_q)$；设 $J_q=U_qV_q/\gcd(d_q,U_qV_q)$。则
+$
+v_p L_q=\max(0,v_pJ_q-h_p),\quad h_p=v_p\lambda_p,
+\qquad h_p<\infty\Longleftrightarrow\text{原通常主部有限}.
+$
+$h_p$ 由原系统的最小缺陷定义，不是已独立控制的常数。对CM曲线在双惯性辅助 $q$ 上，$\Pr(p^j\mid J_q)=p^{-j}/(1-p^{-3})$，任意有限组研究素数的事件独立，故 $J_q$ 的不同合格素因子数无条件在密度上趋于无穷；对原 $L_q$ 必须把 $j$ 改成 $j+h_p$。**尚需控制 $\lambda_p=0$ 的研究素数，而不能把 $J_q$ 的密度转给 $L_q$。** [R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
 
 ## 四、其余仍保留的独立入口
 
