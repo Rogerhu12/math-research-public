@@ -421,3 +421,5 @@
 - [Smooth positive joins with separate curvature and inverse-slope width budgets](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md): explicit flat endpoint germs, necessary width and constructive width, and the complete physical height-acceleration bound.
 
 - [Actual complete finite-tail forced second response](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md): two new meshes of the returned long cap and all 512 physical layers; second field 2.47543e9, explicit finite-polynomial Gram prices, and the separate mean/fourth-mode costs of a thin plateau.
+
+- [真实宽倒坡和全部有限/无穷尾的归一二喷](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)。48389699428，未重算504层。

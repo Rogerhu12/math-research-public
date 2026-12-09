@@ -29,7 +29,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## B global：完整变弯曲腰与全闭指标
 
-[新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。
+[真实宽倒坡](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)在r=1截原落坡，至原第九层止。83247个有向胞给整新头笛卡尔二喷<2380.111、子午加速度<1815.229；按原末存截面重新归一，第九层后504段及无穷末端二喷<7.475。原尖头加速度>500000。全闭固定g与真宏仍缺；常w台的四次响应由f=ar+b的截距b决定。
 
 ## C exact jet extension
 

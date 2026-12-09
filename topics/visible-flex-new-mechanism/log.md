@@ -396,3 +396,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 ## Root: actual mean and fourth response through the whole finite installation
 
 Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.971758576s. The finer 571050 intervals give second field2.475429616e9, mean2.327754827e9, fourth height2.557863837e8; q1e−6 already gives sampled Gram error.003220. [Full result and native hashes](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md). The infinite forced continuation is still open. Next input releases the radial mean and changes thin-layer matching toward rf′/f=1, rather than enlarging the old polynomial.
+
+2026-12-09 B：宽倒坡48389699428完整83247胞与真正归一504+∞已回，整头二喷2380.111、整后7.475。真实小坡常台的四次负担另列。

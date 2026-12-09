@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[真实宽倒坡](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)在r=1截原落坡，至原第九层止。83247个有向胞给整新头笛卡尔二喷<2380.111、子午加速度<1815.229；按原末存截面重新归一，第九层后504段及无穷末端二喷<7.475。原尖头加速度>500000。全闭固定g与真宏仍缺；常w台的四次响应由f=ar+b的截距b决定。
+
 [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。
 
 [原长平台的任阻抗真单模材幅](results/R940-the-long-platform-and-small-exterior-slopes-limit-any-pure-twofold-mode-even-with-a-free-cut-impedance.md)≤.812370，所需≥1.1175。现转真实非线性或换大经长外坡；[正规极二阶边值](results/R940-the-regular-polar-twofold-mode-has-an-exact-mean-response-and-two-additional-natural-morse-tail-lines.md)给一核二/三级方程与完整外尾边界。第二24新等面积T²也独立全管，双签>.32123920/.58891799D₀，δE>.23331732，任共同g仍>.09066168（2199d9ab）。
