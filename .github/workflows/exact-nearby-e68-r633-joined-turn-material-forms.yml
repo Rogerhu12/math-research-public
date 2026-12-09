@@ -1,0 +1,215 @@
+name: Integrate all four material collars on the common physical turning jet
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-joined-turn-material-forms.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  ENDPOINTS: |
+    {"sn":[["cap-wave-data-sn-0312-48177949606-1",16226162516,"f18145c14dedd5894bdb488bbcfa07bc3bdb6bef1d9dcac869b9e5bd1d16063d"],["cap-wave-data-sn-3438-48177949606-1",16226512743,"21025e78b4cd4da03b4cf4c6e76e637cbaac0b9d3c5aee4f5c9478df85fc327c"],["cap-wave-data-sn-3930-48177949606-1",16226412911,"aac4521da83797f18a1e7dae3db0619b62b3a63682f3ea3f153cd38de12a2303"]],"ns":[["cap-wave-data-ns-0491-48177949606-1",16224668168,"db896d00d1e3dd4fe8f7e2f3902f398bda3dea4e4a1fb110c8c5c95cec97874f"],["cap-wave-data-ns-3905-48177949606-1",16224973072,"156414e39fe4f7714f1d5456a0eeaaf73193f58b36de05fe41d4d9ef2205c137"],["cap-wave-data-ns-3930-48177949606-1",16224957924,"b39e07c7f22940efaaf937c43015c2bbb732b722e552c83b57b880fe97a50c7b"]]}
+jobs:
+  surface:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+        surface: [positive, negative]
+    env:
+      RULE_SIDE: ${{ matrix.side }}-${{ matrix.surface }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/material/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/material/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48338339831
+          artifact-ids: ${{ matrix.side == 'south' && '16302114188' || '16301868864' }}
+          path: ${{ runner.temp }}/material/trial
+      - uses: actions/download-artifact@v4
+        if: matrix.surface == 'positive'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48324456364
+          artifact-ids: '16296387161'
+          path: ${{ runner.temp }}/material/positive
+      - uses: actions/download-artifact@v4
+        if: matrix.surface == 'positive'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48075957226
+          artifact-ids: '16175171032'
+          path: ${{ runner.temp }}/material/geometry
+      - uses: actions/download-artifact@v4
+        if: matrix.surface == 'negative'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48327183170
+          artifact-ids: '16295683580,16296108758'
+          path: ${{ runner.temp }}/material/closed
+      - uses: actions/download-artifact@v4
+        if: matrix.surface == 'negative'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48056648906
+          artifact-ids: '16164784020'
+          path: ${{ runner.temp }}/material/candidate
+      - name: Integrate the complete signed source on its original native coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+          REGION: ${{ matrix.surface }}
+        run: |
+          p="$RUNNER_TEMP/material"
+          z="$RUNNER_TEMP/out"
+          python -m py_compile "$PHYS/r633_joined_positive_turn_forms.py" "$PHYS/r633_turn_collar_negative_forms.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$PHYS/r623_verified_cap_synthesis.cpp" -o "$p/fft.so"
+          if [[ "$REGION" == negative ]]; then
+            echo "$ENDPOINTS" > "$p/ends.json"
+            python "$PHYS/r633_turn_collar_negative_forms.py" "$SIDE" "$p" "$p/fft.so" "$p/ends.json" "$z"
+          else
+            python "$PHYS/r633_joined_positive_turn_forms.py" "$SIDE" "$p" "$p/fft.so" "$z"
+          fi
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$z/"
+          find "$p/trial" -name '*.rules.jsonl' -exec cp '{}' "$z/" \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joined-turn-material-forms-${{ matrix.side }}-${{ matrix.surface }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: surface
+    runs-on: ubuntu-24.04
+    env:
+      RULE_SIDE: joint
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: joined-turn-material-forms-*
+          path: ${{ runner.temp }}/regions
+      - name: Collect all original field data, interval captions and seven real rule checks
+        run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          mkdir -p "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+          python - <<'PY'
+          import json, hashlib, os, pathlib
+          import numpy as np
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])
+          rules={}
+          for f in sorted(p.rglob('*.rules.jsonl')):
+              for l in f.read_text().splitlines():
+                  r=json.loads(l)
+                  k=(r['utc'],r['head'])
+                  if k in rules and rules[k]!=r:raise ValueError('inconsistent physical rule checks')
+                  rules[k]=r
+          if len(rules)!=7:raise ValueError(('missing actual checks',len(rules)))
+          data={}
+          for f in sorted((p/'regions').rglob('*.json')):
+              a=json.loads(f.read_text())
+              for array in f.parent.glob('*.npz'):
+                  if hashlib.sha256(array.read_bytes()).hexdigest()!=a['memberSHA']:raise ValueError('four region identity')
+              data[f.stem]=a
+          if len(data)!=4:raise ValueError('incomplete physical forms')
+          profiles=[];negcenter=np.zeros((2,2));negerr=negcenter.copy()
+          pcenter=negcenter.copy();perr=negcenter.copy()
+          shoulder=np.zeros((3,2))
+          for f in sorted((p/'regions').rglob('*.npz')):
+              with np.load(f) as z:
+                  z_nodes=z['nodes']
+                  if 'wholeNegativeWithThisEnd' in z:
+                      profiles.append(z['wholeNegativeWithThisEnd'])
+                      info=data[f.stem]
+                      val=info['widths']['3e-5']
+                      negcenter+=val['singleAndMixedForm']
+                      negerr+=np.array(val['fee'])+info['negativePadRadius']
+                      shoulder+=np.array(val['shoulderSlotSquared'])
+                  else:
+                      profiles.append(z['wholePositive'])
+                      info=data[f.stem]
+                      pcenter+=info['gramChange'];perr+=info['radius']
+          if len(profiles)!=4 or any(u.shape!=(4119,5,8,2) for u in profiles):raise ValueError('closed-surface jets')
+          alljets=np.maximum.reduce(profiles)
+          core=np.array([[3.387552e-8,1.084239e-8],[3.629207e-13,9.588506e-14],[1.890324e-16,8.273984e-17]])
+          old=np.array([[.665798351,.375932637],[2.157598508,1.010212189],[.001610995,.000865868]])
+          cm=np.array([[25.61,3.09,0.],[3.09,21.3,0.],[0.,0.,65.3]])
+          rest=old+np.sqrt(shoulder*(1+1e-12))
+          corefee=(core.T@cm@rest+rest.T@cm@core+core.T@cm@core)*(1+1e-9)
+          # The negative end intervals have disjoint support. The original
+          # core adjustment is compared once over the whole negative region.
+          negerr+=corefee
+          za=p/'out'/'joined-closed-wave-physical-jets.npz'
+          np.savez_compressed(za,nodes=z_nodes,physical=alljets,sigma=[0.,.0009,.00114,.0012,.005],columns=['F','R'])
+          combined=dict(negativeChange=negcenter.tolist(),negativeRadius=(negerr*1.0000003+1e-16*np.abs(negcenter)).tolist(),
+                        internalCoalescenceRadius=corefee.tolist(),positiveChangeFromFlat=pcenter.tolist(),
+                        positiveChangeRadius=(perr*1.0000003+1e-16*np.abs(pcenter)).tolist(),
+                        jointPhysical=np.max(np.sqrt(np.sum(alljets**2,axis=-1))*1.0000003,axis=(0,2)).tolist(),
+                        profileMember=hashlib.sha256(za.read_bytes()).hexdigest())
+          out=p/'out'/'four-true-turn-collars.json'
+          out.write_text(json.dumps(dict(rules=list(rules.values()),regions=data,combined=combined),sort_keys=True,allow_nan=False)+'\n')
+          print('NEW_FULL_MATERIAL_COLLARS',out.read_text(),hashlib.sha256(out.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-signed-true-turn-regions-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
