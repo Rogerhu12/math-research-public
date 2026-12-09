@@ -134,7 +134,7 @@ def whole(w,t,x,C,b,s):
     T=np.linalg.solve(J.transpose(0,2,1),W[:,1:3])*(s/den)[:,None,None]
     return move(W[:,0],b,s),T@T.transpose(0,2,1),float(np.linalg.det(J).min())
 
-def improve_witness(X,Y,sign,niter):
+def improve_witness(X,Y,sign,niter,cap):
     n=len(X);w=np.full(n,1/n);best=(-1.,None)
     for it in range(niter+1):
         xc=X-w@X;yc=Y-w@Y;u,_,vh=np.linalg.svd(xc.T@(w[:,None]*yc))
@@ -146,21 +146,24 @@ def improve_witness(X,Y,sign,niter):
         rate=2/(it+4);w*=1-rate;w[j]+=rate
     weights=np.rint(best[1]*2**35)/2**35
     record=dict(labels=list(range(n)),weights=weights.tolist(),sign=int(sign))
-    return signed(X,Y,record)[0]/CAP,weights
+    return signed(X,Y,record)[0]/cap,weights
 
-def main():
+def main(factory=None):
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
-    Z=np.load(p/'physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz')
-    w=ReturnedWorld(p)
-    w.saved.update({float(t):c.copy() for t,c in zip(Z['tref'],Z['affine'])})
-    bs,bt=Z['mob'],Z['knots'];tc=np.linspace(0,1,17);sh=(35,43);x=grid(sh)
+    if factory is None:
+        Z=np.load(p/'physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz')
+        w=ReturnedWorld(p);w.saved.update({float(t):c.copy() for t,c in zip(Z['tref'],Z['affine'])})
+        bs,bt=Z['mob'],Z['knots'];parameter=lambda t:mix(t,bt,bs);cap=CAP;label='originally returned world with independent focal failure'
+    else:
+        w,parameter,cap,label=factory(p)
+    tc=np.linspace(0,1,17);sh=(35,43);x=grid(sh)
     cache=w.chart(x),[v.toarray() for v in Basis(x,*w.shape,2).b]
     C=[];scales={};check=[];target=None
     hard=fullchart(np.array(w.base.f.raw_marks),w.base.f.layers)[0]
     prev=json.loads((p/'two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json').read_text())['measures']
     def scale(t):
         if t not in scales:
-            W=w.physical(t,x,cache);b=mix(t,bt,bs)
+            W=w.physical(t,x,cache);b=parameter(t)
             area=(np.linalg.norm(np.cross(W[:,1],W[:,2]),axis=1)/qval(W[:,0],b)[0]**2).mean()
             scales[t]=(area,np.sqrt(scales[0.][0]/area) if t else 1.)
         return scales[t][1]
@@ -178,27 +181,27 @@ def main():
         if C is not None:break
     if C is None:raise ArithmeticError('identity atlas failed its integer proof')
     lam,U=np.linalg.eigh(target);vh=(U*lam**(-.5))@U.T
-    marks=chart(hard,C[0])[0];X0=move(w.physical(0.,hard)[:,0],bs[0],1.)
+    marks=chart(hard,C[0])[0];X0=move(w.physical(0.,hard)[:,0],parameter(0.),1.)
     shape=(29,37);g=grid(shape);A=[];positions=[]
     for t,c in zip(tc,C):
-        X,G,j=whole(w,t,g,c,mix(t,bt,bs),scale(t))
+        X,G,j=whole(w,t,g,c,parameter(t),scale(t))
         A.append(np.linalg.eigvalsh(vh@G@vh).reshape(*shape,2));positions.append(X.reshape(*shape,3))
     A=np.asarray(A);span=lambda l,r:float(np.max((r-l)/(r+l)))
     def signed_witness(Y):
-        return np.asarray([signed(X0,Y,record)[0]/CAP for record in prev])
-    extra=(grid((11,13))+[.337/11,.421/13])%1.;codes=np.vstack((marks,extra));Xextra=whole(w,0.,extra,C[0],bs[0],scale(0.))[0];XT=np.vstack((X0,Xextra))
+        return np.asarray([signed(X0,Y,record)[0]/cap for record in prev])
+    extra=(grid((11,13))+[.337/11,.421/13])%1.;codes=np.vstack((marks,extra));Xextra=whole(w,0.,extra,C[0],parameter(0.),scale(0.))[0];XT=np.vstack((X0,Xextra))
     l0=A[0,:,:,0].ravel();r0=A[0,:,:,1].ravel()
     shifts=(grid((27,31))+.5)%1-.5;pool=[]
     for beta in shifts:
         cand=sample(A[-1],g+beta)
         l=np.minimum(l0,cand[:,0]);r=np.maximum(r0,cand[:,1])
-        Y=sample(positions[-1],codes+beta);motion=np.maximum(signed_witness(Y[:len(marks)]),[improve_witness(XT,Y,int(row['sign']),12)[0] for row in prev])
+        Y=sample(positions[-1],codes+beta);motion=np.maximum(signed_witness(Y[:len(marks)]),[improve_witness(XT,Y,int(row['sign']),12,cap)[0] for row in prev])
         pool.append([span(l,r),*motion,*beta])
     pool=np.asarray(pool);idx=np.argsort(pool[:,0]+50*np.maximum(0,.301-pool[:,1:3].min(axis=1)))
     best=None
     for j in idx[:18]:
-        beta=pool[j,-2:];Y=whole(w,1.,codes+beta,C[-1],bs[-1],scale(1.))[0];orig=signed_witness(Y[:len(marks)])
-        extra_w=[improve_witness(XT,Y,int(row['sign']),140) for row in prev];m=np.maximum(orig,[v[0] for v in extra_w])
+        beta=pool[j,-2:];Y=whole(w,1.,codes+beta,C[-1],parameter(1.),scale(1.))[0];orig=signed_witness(Y[:len(marks)])
+        extra_w=[improve_witness(XT,Y,int(row['sign']),140,cap) for row in prev];m=np.maximum(orig,[v[0] for v in extra_w])
         key=pool[j,0]+50*max(0,.3008-min(m))
         if best is None or key<best[0]:best=(key,beta.copy(),m.copy(),orig.copy(),np.stack([v[1] for v in extra_w]))
     end=best[1];signed_end=best[2];oldmarks=best[3];weights=best[4];offset=np.outer(tc,end)
@@ -220,7 +223,7 @@ def main():
     if min(mid)<=0:raise ArithmeticError('target not positive')
     cf=coefficient(np.log(mid.reshape(*shape,1)));sf=patches(cf)/14400
     def price(t,points):
-        c=mix(t,tc,C);beta=mix(t,tc,offset);X,G,j=whole(w,t,points+beta,c,mix(t,bt,bs),scale(t))
+        c=mix(t,tc,C);beta=mix(t,tc,offset);X,G,j=whole(w,t,points+beta,c,parameter(t),scale(t))
         f=np.exp(spline(points,sf,False)[:,0])
         all_e=np.linalg.eigvalsh(vh@G@vh)/f[:,None]
         return [t,all_e.min(),all_e.max(),j,float(np.mean(np.sqrt(np.linalg.det(G)))),float(f.mean())]
@@ -229,7 +232,7 @@ def main():
     np.savez_compressed(out/'actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz',integer_periodic_quintic_controls=ca,control_denominator=2**32,exact_determinant_certificate=certificate,times=tc,
         translations=offset,target_log_control=cf,base_tensor=target,checks=check,signed_endpoint=signed_end,unchanged_17_signed=oldmarks,extra_material_coordinates=codes,extra_weights=weights,anchors=marks,
         held=rows,screen=pool)
-    ans=dict(certified_atlas=certificate,exactly_verified_inverse_orientation=True,target_type='exp(periodic quintic field) times initial determinant-one flat tensor',harmonic_complement=float(np.max(np.array(check)[:,1])),working_lift_minimum_determinant=float(np.min(np.array(check)[:,2])),
+    ans=dict(physical_input=label,diameter_budget=cap,certified_atlas=certificate,exactly_verified_inverse_orientation=True,target_type='exp(periodic quintic field) times initial determinant-one flat tensor',harmonic_complement=float(np.max(np.array(check)[:,1])),working_lift_minimum_determinant=float(np.min(np.array(check)[:,2])),
         original_unchanged_witness=oldmarks.tolist(),working_jet_discretization=float(np.max(np.array(check)[:,3])),workspace_shape=shape,signed_endpoint=signed_end.tolist(),final_shift=end.tolist(),
         terminal_registered_feasible_count=int(np.sum(pool[:,1:3].min(axis=1)>=.3)),search_peak_history=history,held_sites=len(held),held_times=len(rows),
         true_spectrum=[float(rows[:,1].min()),float(rows[:,2].max())],held_minimum_jacobian=float(rows[:,3].min()),physical_area_range=[float(rows[:,4].min()),float(rows[:,4].max())])
