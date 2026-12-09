@@ -1,0 +1,317 @@
+{
+  "schema": "q151-root-runtime-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 537,
+  "observed_utc": "2026-12-09T05:41:54Z",
+  "previous_handoff": {
+    "commit": "2f8a043398dacd3b49cd36ac55ccf20c8616cbe1",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md",
+    "bytes": 3462,
+    "sha256": "7401b35b05022048860d81529c9986354334b4911f47932446d1285b1fbcedbb",
+    "git_blob": "548060803f18e28ae9f03a1c9ffb4eda336b7b79"
+  },
+  "source_storage": {
+    "review": {
+      "actual_source_signatures": "62b15f84fcb61555d4377ac5c32d737bc8395e0493ac2cb5347dbda0b0a96c6b",
+      "actual_run_manifest": "90145d073ac0d8ed5973a106dc4a7defd1463107966c22feca9a8c1f00b148e3",
+      "actual_execution": {
+        "run_id": "48233026732",
+        "attempt": "2",
+        "source_commit": "3fa1f409dbae0a0a8323037aa9d0b53b68a44dc4",
+        "case": "retain-historical-reception-source-signatures",
+        "git_head": "3fa1f409dbae0a0a8323037aa9d0b53b68a44dc4"
+      },
+      "read_exactly_164_original_bodies_in_native_job": true,
+      "root_reconstructed_164_pointers": true,
+      "root_reconstructed_registry": true,
+      "helper_reverse_to_signed_5026": true,
+      "original_bytes": 1094835,
+      "pointer_bytes": 109161,
+      "registry_bytes": 48856,
+      "helper_bytes": 5116,
+      "expected_net_including_162_hook": 931540,
+      "staged_target_metadata_verified": 167,
+      "current_original_target_metadata_verified": 164,
+      "hook_reverses_original_94554": true,
+      "actual_signature_job_id": 148067074363,
+      "actual_signature_job_success": true
+    },
+    "stage_commit": "00050724c43f78f0a92c48f707a53fc6f14463de",
+    "table": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/registered_historical_reception_source_locations_4f20805d.json",
+      "bytes": 48856,
+      "sha256": "7237df4ba633d0c9e9c660d7b4052094135cddf72b448820c5dbd0adf0ba86b4"
+    },
+    "hook": {
+      "bytes": 94716,
+      "sha256": "047a2b9174ec8d735bb4f6c293dbb2da6dcb620c68b447ccda8b84c1441b2177"
+    },
+    "preserved_originals_commit": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "no_scientific_recalculation": true
+  },
+  "new_sources": [
+    {
+      "path": "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+      "bytes": 1360,
+      "sha256": "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5",
+      "git_blob": "f87af34038463904b4c6d951048324b566364957",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "scripts/propose_H040_return105_from_recent_total_gradients_with_scalar_inverse_seed_4f20805d.py",
+      "bytes": 21026,
+      "sha256": "1625cd44dcf78a6ad4268c97bb3b907d6a549b89e949cf3f61e04993880397d7",
+      "git_blob": "803d172ff7b167bf093a1cb55555e4806f6f7fe8",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "scripts/contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "bytes": 14408,
+      "sha256": "8adc5d324be90acc591274502be37e91a7bcbb21ebda459205fd4506017b22c6",
+      "git_blob": "562d24205bdee01e4df8a092fe7215d2c669ef55",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "scripts/read_H040_return105_recent_total_proposals_and_original_material_sources_4f20805d.py",
+      "bytes": 26151,
+      "sha256": "f67cf58b6e699aece95a51437785373defff2dbaef552ea81e5f2d948ed2f0f5",
+      "git_blob": "6847f03b83a09d5e2a476cbf72146aa701b90ab0",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
+      "bytes": 2774,
+      "sha256": "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f",
+      "git_blob": "922b7eaca732c69cd3d53721195aee5e18fc70ee",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d_job.json",
+      "bytes": 603,
+      "sha256": "de258784fd74f1a17c524c1c19cb27a9efd85db8f01391c860f658d730fdb36e",
+      "git_blob": "ca93ab3a1cb2e0b5ada8bc4b44fa0a01cda30067",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "parameters/read_H040_return105_recent_total_proposals_after_42_steps_and_1771_tiles_4f20805d_template.json",
+      "bytes": 2203,
+      "sha256": "3b6cdcba3dc1825acedcdb18e4bd8bdd27fc2dfc01d2b341ff4ef5deb3c5a3b7",
+      "git_blob": "7e85a4f647fcf22ca214ece05036d83ddb2dec46",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "notes/H040_return105_recent_total_gradient_proposal_source_review_4f20805d.json",
+      "bytes": 8417,
+      "sha256": "2f1e040bf57634dccb71f9110afbe815756d8b64325a6c4955f24977caf3e808",
+      "git_blob": "30d64019714f49be4d731a57595b24d66f3bf145",
+      "review_commit": "1c548eb8b369163ed2b5dbeb5f75c456c2d657c9"
+    },
+    {
+      "path": "scripts/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+      "bytes": 17638,
+      "sha256": "a07cd54b37999501f9a27f798a51648b4705081448a8e4576660a5e2a7391560",
+      "git_blob": "bd24ed57ef8fcd4943e23cc38a6d98a4fea5b3d2",
+      "review_commit": "0430de5776c11d345a55fd02fca767ed3d40ddce"
+    },
+    {
+      "path": "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+      "bytes": 3149,
+      "sha256": "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7",
+      "git_blob": "360abfd824536ad42e61bdcfa6226af8883c9df6",
+      "review_commit": "0430de5776c11d345a55fd02fca767ed3d40ddce"
+    },
+    {
+      "path": "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d_job.json",
+      "bytes": 561,
+      "sha256": "5a8cc8cc187e25ce3a341ffbd02f4819a2db6f04a0311113d0e691dd5c51a2a2",
+      "git_blob": "71f3e91aa26ff7e6b11fa971f6eec6e342e68247",
+      "review_commit": "0430de5776c11d345a55fd02fca767ed3d40ddce"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "H040-return105-42-steps-1771-tiles-recent-total-gradient-directions",
+      "script": "contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
+        "--plan-sha256",
+        "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "script": "record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+        "--plan-sha256",
+        "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation",
+      "script": "read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync90_657_after_the_518_signed_geometry_continuation_4f20805d.json",
+        "--plan-sha256",
+        "f5a8b65ad69ccd09b0559d7d9397e271b9732462ab24d2f0eca61b2ff9e1032d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+      "script": "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+        "--plan-sha256",
+        "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "actual_future_execution": null,
+  "archive_read_bindings": {
+    "H080_soft_sync657": {
+      "run_id": 48193268146,
+      "job_id": 147926431572,
+      "source_commit": "6c13e85ed002db1fb65bb591e1667436b4112935",
+      "archive_id": 16250606934,
+      "archive_name": "q151-extension-48193268146-1-H080-soft-sync90-657-continue-24-steps-and-the-1915-tile-trial",
+      "archive_bytes": 7120788,
+      "archive_sha256": "b21e1739ea079ee9ace18bba5ad066c99c9ddb99921fb37864212e5182ac471b"
+    },
+    "H080_soft_free275": {
+      "run_id": 48198843510,
+      "job_id": 147945675989,
+      "source_commit": "66fc37de9074d06872f1fcbb14426a014b9eadb2",
+      "archive_id": 16253125197,
+      "archive_name": "q151-extension-48198843510-1-H080-soft-free275-preserve-768-tiles-and-use-the-live-decision-gradient",
+      "archive_bytes": 647335,
+      "archive_sha256": "8579567510097bd18fe45f17c7e0523670511757774fdea93996166fd10e1ed7"
+    }
+  },
+  "current_status": {
+    "H2": {
+      "run": 48218520726,
+      "job": 148012457104,
+      "source": "5f58320d009c79f600b0ed958c5ccf9c7478a661",
+      "observed": "05:40:16 Step7 since03:24:54",
+      "next_check": "06:15 owner h2_reader_binding"
+    },
+    "H265": {
+      "run": 48204461789,
+      "job": 147964769816,
+      "source": "0d55a5a33591d074ad843cb491db80a9ceadecaf",
+      "observed": "05:40:03 Step7 since01:46:31",
+      "next_check": "06:18 owner contact_restore_428"
+    },
+    "H8free": {
+      "run": 48226643053,
+      "job": 148039945346,
+      "source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+      "observed": "05:30:04 Step7 since04:29:24",
+      "next_check": "06:05 root"
+    },
+    "H8sync": {
+      "run": 48231524558,
+      "job": 148056342223,
+      "source": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+      "observed": "05:30:53 Step7 since05:11:04",
+      "next_check": "06:05 root"
+    },
+    "H4soft_pure": {
+      "run": 48231524558,
+      "job": 148056342160,
+      "source": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+      "step7": "success 05:07:05-06",
+      "step10_11": "success",
+      "step12": "failure",
+      "recovery": "capacity_review_447 preparing full preserved JSON extraction; no repeated physical or pure calculation"
+    },
+    "H6": "Original 528 constructor A mismatch; zero verified matrix stages. Only input diagnostics in this batch. F51 current remains null with24columns and4192/4436; future adapter unbound."
+  },
+  "rules": {
+    "last_exact": {
+      "run_id": 48067951205,
+      "job_id": 148058918546,
+      "attempt_output": "extension-24-rules-refresh",
+      "actual_pull_completed": true,
+      "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+      "public_completed_utc": "2026-12-09T04:57:54.836978+00:00",
+      "private_completed_utc": "2026-12-09T04:58:02.242316+00:00",
+      "next_public_pull_deadline_utc": "2026-12-09T05:57:54.836Z",
+      "next_request_target_job_id": 148058918546,
+      "next_request_utc": "2026-12-09T05:37:00Z",
+      "source": {
+        "ref": "4df05ca5bba38f06d587737cde40241aa8819245",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-24-rules-refresh/output/rules.json",
+        "bytes": 1548,
+        "sha256": "1528c7d3b900839219299d7a507c1116a93fd57af1396ee1037b69f4bdcf39e8",
+        "git_blob": "379afa1bd8446d920d341417c4bd60b07abcd021"
+      }
+    },
+    "R25": {
+      "run": 48067951205,
+      "job": 148075897922,
+      "source": "ee49fd2c63d82c08de972280143dda573708e33c",
+      "step7": "success 05:38:13-23",
+      "step10_11": "success",
+      "step12": "failure",
+      "exact_rules_json": "await whole original receipt recovery; no precise new pull timestamps asserted"
+    }
+  },
+  "native_status": {
+    "utc": "2026-12-09 05:21:48 UTC",
+    "status": "unavailable",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable.",
+    "next_retry_utc": "2026-12-09T05:50:00Z"
+  },
+  "api": {
+    "first_primary403": "05:16:56",
+    "restored_by_one_actual_GET": "05:30:04"
+  },
+  "report": {
+    "bytes": 99692,
+    "sha256": "728b80900e8ec28af600f7bda4a34bbcc6e38c22d7f66d9984b706ee3c87234d",
+    "protected_original_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "original_png_references": 25,
+    "changed_in_this_batch": false
+  },
+  "verification": "Root and independent static source review plus exact whole-source identities; no local Python execution claimed. Original2e-5/2% gates, seven held cases and265/275 remain unchanged.",
+  "recovery_helper": {
+    "commit": "29260934c5d67347a6234977bf6498b9c2f03714",
+    "path": "notes/transport_helpers_after_tool_context_reset_4f20805d.json",
+    "bytes": 14285,
+    "sha256": "3a6a29b08048140b59b16730426a2ef488c21e34104ccfb83e568537b3b03dbf"
+  }
+}

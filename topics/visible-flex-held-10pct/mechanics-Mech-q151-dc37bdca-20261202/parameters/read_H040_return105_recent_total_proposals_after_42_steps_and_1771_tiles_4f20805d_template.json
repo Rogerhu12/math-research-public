@@ -1,0 +1,45 @@
+{
+  "schema": "q151-return105-recent-total-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_recent_total_proposals_and_original_material_sources_4f20805d.py",
+    "f67cf58b6e699aece95a51437785373defff2dbaef552ea81e5f2d948ed2f0f5"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "8adc5d324be90acc591274502be37e91a7bcbb21ebda459205fd4506017b22c6"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
+    "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d_job.json",
+    "de258784fd74f1a17c524c1c19cb27a9efd85db8f01391c860f658d730fdb36e"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 89519,
+    "sha256": "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  },
+  "source_commit": null,
+  "run_id": null,
+  "job_id": null,
+  "archive": null
+}

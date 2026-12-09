@@ -1,0 +1,18 @@
+{
+  "name": "observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+  "script": "record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+    "--plan-sha256",
+    "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

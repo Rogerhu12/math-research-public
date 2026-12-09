@@ -1,15 +1,71 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 534,
+  "batch": 537,
   "jobs": [
     {
-      "name": "retain-historical-reception-source-signatures",
-      "script": "measure_registered_historical_reception_source_signatures_4f20805d.py",
+      "name": "H040-return105-42-steps-1771-tiles-recent-total-gradient-directions",
+      "script": "contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_registered_historical_reception_source_signatures_4f20805d.json",
+        "{task}/parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
         "--plan-sha256",
-        "f3c6d4ddc33bcd5226af6f354e9178ebdd87780ac1f1bb609a7683137a0483a8",
+        "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "script": "record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+        "--plan-sha256",
+        "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation",
+      "script": "read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync90_657_after_the_518_signed_geometry_continuation_4f20805d.json",
+        "--plan-sha256",
+        "f5a8b65ad69ccd09b0559d7d9397e271b9732462ab24d2f0eca61b2ff9e1032d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+      "script": "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+        "--plan-sha256",
+        "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

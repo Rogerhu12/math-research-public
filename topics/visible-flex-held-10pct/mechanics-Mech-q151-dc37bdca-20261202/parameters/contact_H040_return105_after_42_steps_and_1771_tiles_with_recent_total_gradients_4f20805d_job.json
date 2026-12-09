@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-42-steps-1771-tiles-recent-total-gradient-directions",
+  "script": "contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
+    "--plan-sha256",
+    "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "q151-H060-original-seed-matrices-and-runtime-v1",
+  "entry": [
+    "scripts/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+    "a07cd54b37999501f9a27f798a51648b4705081448a8e4576660a5e2a7391560"
+  ],
+  "inner_worker": [
+    "scripts/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.py",
+    "12aca39a777be4c3cabbeebf0fc6c4ae949f7ddcb3efd8e3e11f642859b5ed7d"
+  ],
+  "inner_request": [
+    "parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.json",
+    "a9a41080c7a97f79516bd2ed33d8a28aae355a2aef46fbcefb5b5cdd71110d5e"
+  ],
+  "observed_528": {
+    "entry": [
+      "scripts/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.py",
+      "12aca39a777be4c3cabbeebf0fc6c4ae949f7ddcb3efd8e3e11f642859b5ed7d"
+    ],
+    "request": [
+      "parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.json",
+      "a9a41080c7a97f79516bd2ed33d8a28aae355a2aef46fbcefb5b5cdd71110d5e"
+    ],
+    "case": "restore-H060-reference-matrices-with-original-seed-construction",
+    "run_commit": "bce5d422f329f8899ed1e417965c84c7087927c4",
+    "reports_commit": "49be8edfed3193043f46ae97f2e452ab4a1a7a77",
+    "archive": {
+      "run_id": 48224529078,
+      "job_id": 148032832346,
+      "source_commit": "98124310cd9a155c33c4a96b58ef4cbc65ff9dc9",
+      "archive_id": 16248525377,
+      "archive_name": "q151-extension-48224529078-1-restore-H060-reference-matrices-with-original-seed-construction",
+      "archive_bytes": 18351,
+      "archive_sha256": "cf4947b77585607622d38c58967116313bd7c8de5680e23d9c6afc18da96c35f"
+    },
+    "run_receipt": [
+      "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/run.json",
+      2918,
+      "de10d2f9c7e509091c814be0a90c51417d673c38b1bc611d868487530447a5dd"
+    ],
+    "catalog": [
+      "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/output/H060_reference_matrix_recovery.json",
+      1740,
+      "c99b23e561f53adacb3b4a1351238bf88dd034655a7e86f964b256cce5fc0255"
+    ],
+    "stop": [
+      "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/output/H060_reference_matrix_recovery_stop.json",
+      770,
+      "7e8755b677f134c66c41fa68d318d26eab969b477b856db5ccdea59ce55c1a98"
+    ],
+    "seed_observation": [
+      "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/output/H060_original_seed_constructor_observation.json",
+      8408,
+      "aacd4a89ce58f7388a1624cc7361107ac2a637d93934208ecb08f1b42d43a90e"
+    ],
+    "runtime": [
+      "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/output/H060_reference_matrix_runtime.json",
+      918,
+      "4c85231cf865c0625ece3d2b499e0b71f0169112d4615f4e0ced1894c00b446b"
+    ],
+    "archive_A_npz_sha256": "9577ee203c1d876e13864d083522c5d78ff7d30a542ad3b9356ca7a3d953a8d6"
+  },
+  "continued": null
+}

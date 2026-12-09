@@ -1,0 +1,30 @@
+{
+  "schema": "q151-H040-return105-recent-total-scalar-inverse-policy-v1",
+  "history_window": 4,
+  "physical_size": 657,
+  "allowed_size": 650,
+  "positive_curvature_relative": 1e-9,
+  "maximum_unit_step": 1,
+  "inverse_seed": "gamma I, gamma=(s dot total_y)/(total_y dot total_y) from the latest selected pair",
+  "direction_mode": "recent positive total-gradient L-BFGS with scalar inverse seed",
+  "curvature_model": "Bq=-c*(delta dot g), delta=c*(-H_LBFGS*g)",
+  "protected_radius_mode": true,
+  "original_quality_helper": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "original_quality_policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "scientific_acceptance": {
+    "stationarity": 0.00002,
+    "adjacent_relative_change": 0.02,
+    "changed": false
+  },
+  "source_integrations_for_proposal": 0,
+  "stored_shell_secant_y_used": false,
+  "missing_endpoint": "Skip the pair; do not evaluate material sources.",
+  "fallback": "Complete original MaterialSearch.choose and original quality model.",
+  "existing_directions": "Restore the saved direction, points, material work, decisions and quality unchanged."
+}

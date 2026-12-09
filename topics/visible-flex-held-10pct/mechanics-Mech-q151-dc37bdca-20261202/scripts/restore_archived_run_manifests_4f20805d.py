@@ -244,6 +244,8 @@ def main():
     if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
+    from restore_registered_historical_reception_sources_4f20805d import run as restore_registered_historical_sources
+    restore_registered_historical_sources()
     from argparse import Namespace
     from restore_additional_completed_reception_programs_4f20805d import run as restore_additional_receivers
     restore_additional_receivers(Namespace(only=None, verify_only=False))

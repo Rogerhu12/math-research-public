@@ -1,0 +1,58 @@
+{
+  "schema": "q151-H040-return105-recent-total-proposal-epoch-v1",
+  "entry": [
+    "scripts/contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "8adc5d324be90acc591274502be37e91a7bcbb21ebda459205fd4506017b22c6"
+  ],
+  "quality_worker": [
+    "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+    "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+  ],
+  "quality_reader": [
+    "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+    "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac"
+  ],
+  "quality_request": [
+    "parameters/contact_H040_return105_quality_after_35_accepted_steps_and_385_short_trial_tiles_4f20805d.json",
+    "853d4cc8ceb46e7415d0c2a2c83bd53cc85b72b8249cf97ca73a2a469cd0a36e"
+  ],
+  "quality_readback": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/H040_return105_actual_quality_producer_and_records.json",
+    "a8fd1f86d2751032161ff815f1c76f41f8e9a1188647ee956f9b3dde94e3d891"
+  ],
+  "helper": [
+    "scripts/propose_H040_return105_from_recent_total_gradients_with_scalar_inverse_seed_4f20805d.py",
+    "1625cd44dcf78a6ad4268c97bb3b907d6a549b89e949cf3f61e04993880397d7"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+    "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5"
+  ],
+  "native_access": [
+    "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+    "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+  ],
+  "received": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  ],
+  "root_received": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  ],
+  "archive": {
+    "run_id": 48180510588,
+    "job_id": 147881974477,
+    "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+    "archive_id": 16246146017,
+    "archive_name": "q151-extension-48180510588-1-H040-fixed-sync-return105-35-steps-385-short-trial-tiles-quality",
+    "archive_bytes": 5069402,
+    "archive_sha256": "313d5aa0077d53134bc990e646680fa4790d77ab84601b5df08de377f2488322"
+  },
+  "expected_parent_execution": [
+    48180510588,
+    147881974477,
+    "dda9c533c66134377701a5b26f9508019682d2a1"
+  ],
+  "previous_readback": null
+}

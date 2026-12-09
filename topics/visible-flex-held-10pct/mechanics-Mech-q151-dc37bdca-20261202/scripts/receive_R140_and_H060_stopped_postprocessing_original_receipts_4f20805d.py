@@ -1,61 +1,12 @@
-"""Copy four original small JSON receipts from two completely signed archives."""
-import argparse
-import hashlib
-import json
-from pathlib import Path
-from zipfile import ZipFile
-
-def sha(data):
-    return hashlib.sha256(data).hexdigest()
-
-def safe_name(name):
-    p=Path(name)
-    if p.is_absolute() or '..' in p.parts or p.as_posix()!=name:
-        raise ValueError('Invalid relative receipt name')
-    return p
-
-def main(a):
-    raw=a.plan.read_bytes()
-    if len(raw)>=100000 or sha(raw)!=a.plan_sha256:
-        raise ValueError('Different signed import plan')
-    p=json.loads(raw)
-    a.out.mkdir(parents=True,exist_ok=True)
-    result=dict(schema='q151-exact-small-json-artifact-import-v1',
-                worker_sha256=sha(Path(__file__).read_bytes()),
-                request_sha256=a.plan_sha256,new_integrations=0,new_equilibria=0,
-                inputs=[],members=[])
-    for spec in p['archives']:
-        file=a.archives/safe_name(spec['local_archive'])
-        data=file.read_bytes()
-        if len(data)!=spec['archive_bytes'] or sha(data)!=spec['archive_sha256']:
-            raise ValueError('Different complete original archive')
-        identity={k:v for k,v in spec.items() if k not in ('members','local_archive')}
-        result['inputs'].append(identity)
-        with ZipFile(file) as z:
-            if len(z.namelist())!=len(set(z.namelist())):
-                raise ValueError('Duplicate archive member')
-            for row in spec['members']:
-                safe_name(row['member'])
-                info=z.getinfo(row['member'])
-                if info.file_size>=100000 or not row['member'].endswith('.json'):
-                    raise ValueError('Not a small original JSON receipt')
-                body=z.read(row['member'])
-                if len(body)!=row['bytes'] or sha(body)!=row['sha256']:
-                    raise ValueError('Different original JSON member')
-                json.loads(body)
-                destination=a.out/safe_name(row['output'])
-                if destination.exists() and destination.read_bytes()!=body:
-                    raise ValueError('Different existing imported member')
-                destination.parent.mkdir(parents=True,exist_ok=True)
-                destination.write_bytes(body)
-                result['members'].append(dict(archive_id=spec['archive_id'],**row,
-                    git_blob=hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest()))
-    (a.out/'import.json').write_text(json.dumps(result,indent=2)+'\n')
-    print(json.dumps(dict(members=len(result['members']),new_integrations=0,new_equilibria=0)))
-
-if __name__=='__main__':
-    cli=argparse.ArgumentParser(description=__doc__)
-    for key in ('plan','archives','out'):
-        cli.add_argument('--'+key,type=Path,required=True)
-    cli.add_argument('--plan-sha256',required=True)
-    main(cli.parse_args())
+{
+  "schema": "q151-immutable-historical-reception-source-location-v1",
+  "original": {
+    "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "scripts/receive_R140_and_H060_stopped_postprocessing_original_receipts_4f20805d.py",
+    "bytes": 2868,
+    "sha256": "6ef5dfac7f25896f976d4783f1bdc76a48e2158b457bbebe2667e7f13d90dfad",
+    "git_blob": "df4ec580ee6bee7ca06e06984bd6cfa074f38a8e"
+  },
+  "restore": "scripts/restore_registered_historical_reception_sources_4f20805d.py",
+  "scope": "Exact historical source retained in immutable Git; restored before existing numerical Step 6 consumers. This pointer does not assert historical execution or absence of references."
+}

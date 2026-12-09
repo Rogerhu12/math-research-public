@@ -25,3 +25,11 @@ H080自由50°530、H020软295°526、H080软同步657的518，以及265°522、
 532的GAPS、RUN_LOG、REPRODUCE、HANDOFF及runtime原件均保留在同一工程目录的固定Git提交，当前为短入口；没有删除数值来源或改变已接受结果。读固定原件时先核其bytes/SHA256，跟随其中完整历史链接即可恢复更早过程。
 
 原生终端仍不可用时由Actions原生Git完成真实部分克隆/main pull及计算。规则任务单独每小时内拉取两库，根README有变才读差异；不修改课题README、QUEUE或研究会话文件。
+
+## 537补充
+
+先按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复164件历史源码。现有Actions第二Step6在旧消费者之前自动调用 `scripts/restore_registered_historical_reception_sources_4f20805d.py`。独立检出可在本工程目录执行该脚本；它核当前位置/原文三签，从固定530恢复工作树原字节，索引保持定位文件。表48856 B/SHA256 `7237df4ba633d0c9e9c660d7b4052094135cddf72b448820c5dbd0adf0ba86b4`，恢复器5116 B/SHA256 `beefb52eeee9a3ca009d8fbe0a08429d8814a4a684ad0f8dfee7ef883b772204`。
+
+本批master四项均有独立job JSON。H040新policy/helper/worker/reader及未绑定未来模板共八件来自已审1c548eb8…；实际物理起点仍527的42步和i42/1771。既有科学记录不重算，新提议的真实数组/模型证据另存完整归档，纯读按真实端点校验。H060三件来自0430de57…，先精确获取528固定Git证据，再调用原完整构造并保存A/W/H0观察；任何原矩阵hash不符仍按原检查停止。
+
+H080软同步657的纯读计划绑定518实际档b21e1739…；软275°纯读绑定519实际档85795675…并保留original_manifest=null。均为原读取器，CLI仍为--plan/--plan-sha256/--grid-dir/--out，不新增积分或平衡。两项实际执行号将在本批工作流产生后登记。

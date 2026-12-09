@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+  "script": "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+    "--plan-sha256",
+    "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

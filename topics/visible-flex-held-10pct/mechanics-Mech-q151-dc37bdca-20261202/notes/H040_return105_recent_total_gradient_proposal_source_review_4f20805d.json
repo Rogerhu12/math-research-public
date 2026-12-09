@@ -1,0 +1,159 @@
+{
+  "schema": "q151-H040-return105-recent-total-proposal-source-review-v1",
+  "actual_predecessor": {
+    "commit": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 89519,
+    "sha256": "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9",
+    "git_blob": "d3cf9bbbc7ceeb41e3f33ee21feeaba3d4445c4b",
+    "accepted": 42,
+    "earlier_accepted": 35,
+    "source_read_complete": true,
+    "accepted_prefix_matches": true,
+    "current_x": "ba6e7afe3a281b9458e7bfcec4eb8104f44e557eae77f37c5fdd7214707cd2c9",
+    "current_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "primary_residual": 0.001379675897400828,
+    "primary_stationary": false,
+    "current_direction": {
+      "member": "return105_direction_history/42/direction.npz",
+      "bytes": 18019,
+      "sha256": "091880a838b432668fee45e959dbcd77b87f90fb81c10a24463c8e9396ac2d63"
+    },
+    "current_delta": "00d45bb525cc11d5ae082e2a426671ee028abfd4355a3c870c53c23823f22666",
+    "current_trial": {
+      "member": "return105_direction_history/42/trial_0x1.0000000000000p+0.npz",
+      "bytes": 7095,
+      "sha256": "44d38424cb2097baa35c13eba01d9cc31e3e5d18483053c385b121fca16a7ae9"
+    },
+    "current_alpha": 1,
+    "uniform_done": 1771,
+    "uniform_total": 2218,
+    "decision": null,
+    "faces_present": false,
+    "original_stop": {
+      "member": "H040_return105_model_quality_epoch_stop.json",
+      "bytes": 6169,
+      "sha256": "62a0483071dd53486feac82210a02820e59e61ff0d7c45238224bef819685933"
+    },
+    "stop_type": "TimeoutError",
+    "stop_error": "Accepted penalty field and gradient saved"
+  },
+  "changes": {
+    "scope": "Only future unsaved directions; the actual i42 direction, alpha1 point, 1771 tiles and original quality remain unchanged.",
+    "history": "Original last four accepted 650-coordinate steps and actual TOTAL projected endpoint gradients from their signed direction banks.",
+    "shell_y": "The original accepted secant_y arrays remain shell-gradient differences, are retained, and are not used as TOTAL differences.",
+    "seed": "Positive gamma I, gamma=(s dot TOTAL_y)/(TOTAL_y dot TOTAL_y) from the last selected pair; no legacy h diagonal and no repeated shell updates.",
+    "filter": "Original H4 1e-9 times norm(s) times norm(TOTAL_y), positive finite curvature; missing endpoints are skipped without source evaluation.",
+    "direction": "Chronological inverse-BFGS two-loop, scale c=min(1,radius/norm(unscaled)); actual finite nonzero descent required.",
+    "fallback": "Complete original MaterialSearch.choose plus original unshifted-h quality record and original mode/radius policy.",
+    "curvature": "Bq=-c*(delta dot actual_parent_total_gradient), the directional curvature of this inverse model; not legacy h or a measured nonlinear shell tangent.",
+    "radius": "The explicit new mode joins the existing protected radius branch; other original quality arithmetic and original acceptance are unchanged.",
+    "model_transaction": "Each actual model NPZ has its own SHA in its filename. A direction references that exact model. Orphan models are immutable and explicitly reported, never passed off as directions or accepted fields.",
+    "provenance": "A true new outer worker/plan/job/ORIGIN is checked independently. The original 510 quality origin remains an explicitly retained ancestor; the inner 43df marker and original native-cycle delivery contract remain intact.",
+    "readback": "Original field/material/face/accepted-prefix/Armijo and old quality checks remain. New model checks bind true total endpoint arrays and accepted coordinate steps; proposal bitwise replay is not claimed.",
+    "size": "Complete accepted-step and direction records use signed semantic JSON sidecars, each below 100000 bytes, and are strictly expanded before future physical or pure consumers compare the original prefix.",
+    "new_integrations_for_model": 0,
+    "scientific_tolerances_changed": false
+  },
+  "source_anchors": {
+    "legacy_worker": [
+      "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+    ],
+    "original_quality_worker": [
+      "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+      "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+    ],
+    "original_quality_helper": [
+      "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+      "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+    ],
+    "original_reader": [
+      "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+      "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac"
+    ],
+    "native_access": [
+      "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+      "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+    ]
+  },
+  "validation": {
+    "original_source_whole_read": true,
+    "actual_527_whole_read_and_signed": true,
+    "pure_literal_anchors": [
+      {
+        "old": "prior = json.loads(prior_path.read_bytes())",
+        "count": 1
+      },
+      {
+        "old": "[(\"registered = physical_reader.signed(p['producer_plan'])\", \"registered = quality_inner\")],\n        dict(quality_inner=producer.inner,baseline_from_receipt=core.baseline_from_receipt))",
+        "count": 1
+      },
+      {
+        "old": "('quality_directions','quality_trials'))",
+        "count": 1
+      },
+      {
+        "old": "            summary['document_generators']=",
+        "count": 1
+      },
+      {
+        "old": "[core.STRICT,CORE,own]",
+        "count": 1
+      },
+      {
+        "old": "            strict.write(output,summary)",
+        "count": 1
+      }
+    ],
+    "reverse_source_reconstruction": true,
+    "python_compilation": false,
+    "numerical_execution": false,
+    "python_unavailable": "No execution environment is selected for this turn.",
+    "status": "Unpublished review source; no new job dispatched and no new numerical result asserted."
+  },
+  "files": [
+    {
+      "path": "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+      "bytes": 1360,
+      "sha256": "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5",
+      "git_blob": "f87af34038463904b4c6d951048324b566364957"
+    },
+    {
+      "path": "scripts/propose_H040_return105_from_recent_total_gradients_with_scalar_inverse_seed_4f20805d.py",
+      "bytes": 21026,
+      "sha256": "1625cd44dcf78a6ad4268c97bb3b907d6a549b89e949cf3f61e04993880397d7",
+      "git_blob": "803d172ff7b167bf093a1cb55555e4806f6f7fe8"
+    },
+    {
+      "path": "scripts/contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "bytes": 14408,
+      "sha256": "8adc5d324be90acc591274502be37e91a7bcbb21ebda459205fd4506017b22c6",
+      "git_blob": "562d24205bdee01e4df8a092fe7215d2c669ef55"
+    },
+    {
+      "path": "scripts/read_H040_return105_recent_total_proposals_and_original_material_sources_4f20805d.py",
+      "bytes": 26151,
+      "sha256": "f67cf58b6e699aece95a51437785373defff2dbaef552ea81e5f2d948ed2f0f5",
+      "git_blob": "6847f03b83a09d5e2a476cbf72146aa701b90ab0"
+    },
+    {
+      "path": "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d.json",
+      "bytes": 2774,
+      "sha256": "dbad590e3c4f331956afef67c14b770db85cff2e01461834cc62636fd632521f",
+      "git_blob": "922b7eaca732c69cd3d53721195aee5e18fc70ee"
+    },
+    {
+      "path": "parameters/contact_H040_return105_after_42_steps_and_1771_tiles_with_recent_total_gradients_4f20805d_job.json",
+      "bytes": 603,
+      "sha256": "de258784fd74f1a17c524c1c19cb27a9efd85db8f01391c860f658d730fdb36e",
+      "git_blob": "ca93ab3a1cb2e0b5ada8bc4b44fa0a01cda30067"
+    },
+    {
+      "path": "parameters/read_H040_return105_recent_total_proposals_after_42_steps_and_1771_tiles_4f20805d_template.json",
+      "bytes": 2203,
+      "sha256": "3b6cdcba3dc1825acedcdb18e4bd8bdd27fc2dfc01d2b341ff4ef5deb3c5a3b7",
+      "git_blob": "7e85a4f647fcf22ca214ece05036d83ddb2dec46"
+    }
+  ]
+}
