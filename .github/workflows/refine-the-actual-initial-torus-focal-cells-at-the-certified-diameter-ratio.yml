@@ -1,0 +1,46 @@
+name: Refine unresolved focal cells of the actual third torus at its own diameter ratio
+on:
+  workflow_run:
+    workflows: ['Bound the entire latest initial torus through an intrinsic cover and exact width']
+    branches: [main]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refine:
+    if: github.event.workflow_run.id == 48215384430 && github.event.workflow_run.workflow_id == 446207223 && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 270
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_unresolved_initial_torus_focal_cells_at_the_diameter_required_radius_using_the_saved_directed_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_unresolved_initial_torus_focal_cells_at_the_diameter_required_radius_using_the_saved_directed_geometry.cpp
+      - name: Check the fixed geometric refinement sources
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_unresolved_initial_torus_focal_cells_at_the_diameter_required_radius_using_the_saved_directed_geometry.py)" = 37e21a6889f57a77189c677a5f7d4730a20b83ec
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_unresolved_initial_torus_focal_cells_at_the_diameter_required_radius_using_the_saved_directed_geometry.cpp)" = 2277b7d4fdc2c340ddf823f08825bf79035d76a7
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48215384430
+          github-token: ${{ github.token }}
+          name: latest-entire-initial-torus-intrinsic-grid-and-width
+          path: topics/visible-flex-new-mechanism/verified-input
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5
+      - name: Refine only cells below the authenticated target radius
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_refine_only_the_unresolved_initial_torus_focal_cells_at_the_diameter_required_radius_using_the_saved_directed_geometry.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-initial-torus-active-focal-cells-and-radius-certificate
+          if-no-files-found: warn
+          path: |
+            topics/visible-flex-new-mechanism/initial-reach-focal-subdivision-result.json
+            topics/visible-flex-new-mechanism/remaining-new-initial-focal-labels.txt
+            topics/visible-flex-new-mechanism/initial-directed-focal-refinement-counts.txt
