@@ -1,0 +1,453 @@
+name: Recover both original meridian orientations and the four independent material borders
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-two-material-responses.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the actual branch and record both rule identities
+        run: bash -euo pipefail -c "$RULECHECK"
+      - name: Install the reference numerical runtime
+        run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48199049729
+          name: two-negative-material-loads-48199049729
+          path: ${{ runner.temp }}/old/negative
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48201334034
+          name: full-scalar-material-columns-48201334034
+          path: ${{ runner.temp }}/old/previous
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48216680836
+          name: complete-south-coefficient-correction-48216680836
+          path: ${{ runner.temp }}/new/south
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48213716439
+          name: corrected-physical-remote-port-north-48213716439
+          path: ${{ runner.temp }}/new/north
+      - name: Install both actual turning ports on the original P6 mesh
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_two_material_responses.py assemble "$RUNNER_TEMP/old" "$RUNNER_TEMP/new" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-original-scalar-sources-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
+      - name: Preserve the actual pull record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-rule-sources-${{ github.run_attempt }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bk-rules/*.jsonl
+          if-no-files-found: warn
+          retention-days: 7
+  forward:
+    needs: sources
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+      RULE_SIDE: ${{ matrix.side }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {side: south, id: '16180540963'}
+          - {side: north, id: '16178909808'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the actual branch and record both rule identities
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          run-id: 48171659202
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-original-scalar-sources-${{ github.run_id }}
+          path: ${{ runner.temp }}/loads
+      - name: Reuse a verified original pivot copy from an earlier attempt
+        id: pin
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          saved=false
+          if [[ "$GITHUB_RUN_ATTEMPT" != 1 ]]; then
+            name="original-node-pivots-$SIDE-$GITHUB_RUN_ID"
+            saved="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$name" --jq '[.artifacts[]|select(.expired==false)]|length>0')"
+          fi
+          echo "saved=$saved" >> "$GITHUB_OUTPUT"
+      - if: steps.pin.outputs.saved == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: original-node-pivots-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/retained
+      - name: Read the two original pivot archives without rebuilding any factors
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIN_ID: ${{ matrix.id }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/archived-bk"
+          if [[ "$PIN_ID" = 16180540963 ]]; then sha=3da334d71aa1ebb3cdc935049d240fcaf9c261c7be5fcd962d463158d40b2f39; else sha=921a78b83e8cfa961350c0de8192f2db624849d4d440a545ff93d2f01c6bfec4; fi
+          if [[ -f "$RUNNER_TEMP/retained/original-pivots.zip" ]]; then
+            mv "$RUNNER_TEMP/retained/original-pivots.zip" "$RUNNER_TEMP/original-pivots.zip"
+          else
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$PIN_ID/zip" > "$RUNNER_TEMP/original-pivots.zip"
+          fi
+          echo "$sha  $RUNNER_TEMP/original-pivots.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/original-pivots.zip" -d "$RUNNER_TEMP/archived-bk"
+      - if: steps.pin.outputs.saved != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: original-node-pivots-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/original-pivots.zip
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+      - name: Condense only the new physical loads against the original node pivots
+        run: |
+          set -euo pipefail
+          rm -f "$RUNNER_TEMP/original-pivots.zip"
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_bk_physical_responses.py)" = 11f2b5f9356d50bd874f78c239acfeeea4cd0774
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          test "$(sha256sum common/common.zip | cut -d' ' -f1)" = e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7
+          unzip -p common/common.zip common.tar | tar xf - -C inputs
+          rm -rf common
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          bk="$(dirname "$(find archived-bk -name manifest.json -print -quit)")"
+          loads="$(dirname "$(find loads -name two-meridians.json -print -quit)")"
+          python science/r623_two_material_responses.py forward --input inputs --side ${{ matrix.side }} --bk "$bk" --loads "$loads" --out forward
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-face-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/forward/face.npz
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-back-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/forward/low-rank-back.npy
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve the actual pull record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-rule-forward-${{ matrix.side }}-${{ github.run_attempt }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bk-rules/*.jsonl
+          if-no-files-found: warn
+          retention-days: 7
+  join:
+    needs: forward
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the actual branch and record both rule identities
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16180405714'
+          run-id: 48083754035
+          path: ${{ runner.temp }}/meet
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-south-${{ github.run_id }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-north-${{ github.run_id }}
+          path: ${{ runner.temp }}/north
+      - name: Solve both orientations of the common 357 dimensional interface
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_bk_physical_responses.py)" = 11f2b5f9356d50bd874f78c239acfeeea4cd0774
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python science/r623_two_material_responses.py join --south south/face.npz --north north/face.npz --meeting "$(find meet -name meet.npz -print -quit)" --out joined
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bk-meeting-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/joined/solution.npz
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve the actual pull record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-rule-join-${{ github.run_attempt }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bk-rules/*.jsonl
+          if-no-files-found: warn
+          retention-days: 7
+  recover:
+    needs: join
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+      RULE_SIDE: ${{ matrix.side }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {side: south, id: '16180540963'}
+          - {side: north, id: '16178909808'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the actual branch and record both rule identities
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          run-id: 48171659202
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-original-scalar-sources-${{ github.run_id }}
+          path: ${{ runner.temp }}/loads
+      - uses: actions/download-artifact@v4
+        with:
+          name: original-node-pivots-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/original-bk
+      - name: Open the same original pivot file for the reverse substitution
+        env:
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          if [[ "$SIDE" = south ]]; then sha=3da334d71aa1ebb3cdc935049d240fcaf9c261c7be5fcd962d463158d40b2f39; else sha=921a78b83e8cfa961350c0de8192f2db624849d4d440a545ff93d2f01c6bfec4; fi
+          echo "$sha  $RUNNER_TEMP/original-bk/original-pivots.zip" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/archived-bk"
+          unzip -q "$RUNNER_TEMP/original-bk/original-pivots.zip" -d "$RUNNER_TEMP/archived-bk"
+          rm -rf "$RUNNER_TEMP/original-bk"
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-face-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/forward
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-back-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/forward
+      - uses: actions/download-artifact@v4
+        with:
+          name: bk-meeting-${{ github.run_id }}
+          path: ${{ runner.temp }}/meeting
+      - name: Recover every physical interior coefficient and test the uncondensed equations
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_bk_physical_responses.py)" = 11f2b5f9356d50bd874f78c239acfeeea4cd0774
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          test "$(sha256sum common/common.zip | cut -d' ' -f1)" = e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7
+          unzip -p common/common.zip common.tar | tar xf - -C inputs
+          rm -rf common
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          bk="$(dirname "$(find archived-bk -name manifest.json -print -quit)")"
+          loads="$(dirname "$(find loads -name two-meridians.json -print -quit)")"
+          python science/r623_two_material_responses.py backward --input inputs --side ${{ matrix.side }} --bk "$bk" --loads "$loads" --solution meeting/solution.npz --forward forward --out recovered
+          python science/r623_two_material_responses.py contract recovered "$loads"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-meridian-physical-interiors-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/recovered/interiors.npy
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-meridian-physical-traces-${{ matrix.side }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/recovered/values.npy
+            ${{ runner.temp }}/recovered/nodes.npy
+            ${{ runner.temp }}/recovered/parameters.npy
+            ${{ runner.temp }}/recovered/weak-actions.npz
+            ${{ runner.temp }}/recovered/two-scalar-actions.npz
+            ${{ runner.temp }}/recovered/part.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve the actual pull record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-rule-recover-${{ matrix.side }}-${{ github.run_attempt }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bk-rules/*.jsonl
+          if-no-files-found: warn
+          retention-days: 7
+  results:
+    needs: recover
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the actual branch and record both rule identities
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-meridian-physical-traces-south-${{ github.run_id }}
+          path: ${{ runner.temp }}/south
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-meridian-physical-traces-north-${{ github.run_id }}
+          path: ${{ runner.temp }}/north
+      - name: Collect previous actual rule records
+        uses: actions/download-artifact@v4
+        with:
+          pattern: bk-rule-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/previous-rules
+      - name: Join all actual reference nodal values and the two distinct border residuals
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_bk_physical_responses.py)" = 11f2b5f9356d50bd874f78c239acfeeea4cd0774
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python science/r623_two_material_responses.py merge --south south --north north --out results
+          python science/r623_two_material_responses.py both south north results
+          jq -sc 'sort_by(.utc)' previous-rules/*.jsonl bk-rules/*.jsonl | tee results/actual-pulls.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-meridian-physical-responses-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve the actual pull record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-rule-results-${{ github.run_attempt }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bk-rules/*.jsonl
+          if-no-files-found: warn
+          retention-days: 7
