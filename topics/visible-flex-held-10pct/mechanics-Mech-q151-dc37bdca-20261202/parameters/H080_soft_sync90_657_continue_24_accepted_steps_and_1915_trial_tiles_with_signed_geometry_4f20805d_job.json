@@ -1,0 +1,26 @@
+{
+  "name": "H080-soft-sync90-657-continue-24-steps-and-the-1915-tile-trial",
+  "script": "contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+    "--plan-sha256",
+    "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0",
+    "--resume",
+    "{task}/results/runs/48189787898/extension-1-read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "--resume-sha256",
+    "55b336b0a1e88b9bc85248e35555810e46355985c037d6ee4a0f7bfa24b479e2"
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 516,
+  "batch": 518,
   "jobs": [
     {
-      "name": "H040-soft-free270-continue-5-steps-and-797-tiles-with-K20-ancestry",
-      "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+      "name": "H080-soft-sync90-657-continue-24-steps-and-the-1915-tile-trial",
+      "script": "contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft_free270_continue_5_steps_and_797_tiles_with_fixed_K20_ancestry_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
         "--plan-sha256",
-        "edf570c68e56e24a999bd90e40a9c0ab64c17af8d96a9894c983fbee519fc0ed",
+        "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -21,35 +21,11 @@
         "--minutes",
         "270",
         "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation",
-      "script": "read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_sync90_657_after_the_498_signed_geometry_continuation_4f20805d.json",
-        "--plan-sha256",
-        "a72d97024067e1d0aef3b7e084da00fb38d9616f00c4844c018f057cfe133bfc",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H080-soft-free275-after-the-510-candidate-identity-stop",
-      "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_free275_after_the_510_candidate_identity_stop_4f20805d.json",
-        "--plan-sha256",
-        "1714ac37f2dd7ef9402be9b60cad72b4826b1a3e57b73fc1ea7655e73cc01e6b",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
+        "0",
+        "--resume",
+        "{task}/results/runs/48189787898/extension-1-read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+        "--resume-sha256",
+        "55b336b0a1e88b9bc85248e35555810e46355985c037d6ee4a0f7bfa24b479e2"
       ]
     }
   ]

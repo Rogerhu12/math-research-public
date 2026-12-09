@@ -365,3 +365,8 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 517：H020两原native周期位置
 
 原`contact-h020-compliant-free-L2`与`contact-h020-fixed-free-L2`的cycle正文在固定07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407。新增`restore_original_H020_soft_free_native_cycle_location_4f20805d.py`和`restore_original_H020_fixed_free_native_cycle_location_4f20805d.py`，参数为对应`original_*_native_cycle_location_4f20805d.json`；除原登记常量和事件名外，与511恢复算法相同。先运行原`restore_completed_optimizer_diagnostics_4f20805d.py`，随后原读器直接读到按length/SHA256/Gitblob核实的原正文，index保持原位置表；手动复现也沿此入口。原failure状态保留，位置表不作为周期数值。三签、固定位置和小run来源见[517收执](results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json)。
+
+
+## 518：从657的24步和1915块继续
+
+执行`parameters/H080_soft_sync90_657_continue_24_accepted_steps_and_1915_trial_tiles_with_signed_geometry_4f20805d_job.json`。原290470a4…入口、1904 B/2e486726…物理计划及原geometry_readback保持，仅job名与`--resume/--resume-sha256`换为516真正2194 B/55b336b0…恢复对象。完整CLI仍4环、270分钟、kernel-cache-mib=0；355保存成员、i24已存在方向与试点直接复用。未来pure保原2960043a…入口，physical_job和previous_restore按新实际对象联动，expected_execution/archive仍待后继实作业。275原pure的16450 B/ada86b29…和588 B/5fb8d00d…对象可接其5项真实保存工作，具体现场owner差异仍须在原读取处比较。完整三签与来源见[518收执](results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json)。

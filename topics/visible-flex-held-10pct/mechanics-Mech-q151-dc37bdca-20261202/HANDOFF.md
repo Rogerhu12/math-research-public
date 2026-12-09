@@ -82,3 +82,8 @@ R13实际pull21:39:09.726720/13.440032，三README不变；fixed eef21e73…exte
 ### 517 容量保持
 
 两份旧H020自由下极native cycle按同体方案保存到固定516提交，现Step6有15个原周期恢复调用，原四TAR与消费者不变；H040软/自由早已是737 B位置，未再处理。代码释放681496 B，目录实际值以本次发布回读为准。当前数值master仍516（三作业），不新增物理或诊断作业。详见[517来源](results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json)。
+
+
+### 518 最新657实场与275来源
+
+657已有24步/355成员，r8=.0446067637未驻；当前i24整步1915/2218，无新共同中面对照。master518只继续此原待决试点，worker/物理plan不变；实际新run待观察。275的510真ZIP经516原pure确认与508五项工作、768块完全同一，适配仍须实测现场owner差字段。H4的516物理尚沿原状态观察，原七项+265/275均按原门分验。详见[518收执](results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json)。

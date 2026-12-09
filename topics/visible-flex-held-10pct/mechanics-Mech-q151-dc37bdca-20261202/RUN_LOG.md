@@ -373,3 +373,10 @@ R16实际public/private pull完成于2026-12-08 23:37:32.475660/23:39:38.437915 
 ## 517：两份H020原周期继续保存在固定Git
 
 516后目录为198722274 B，多案小结果仍在回库。原H020软/自由361297 B与固定/自由333535 B的cycle在固定07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407与原小run的c23ee3a79b34353470cb7570c8b8494120f6877d提交是相同普通Git blob；SHA由完整原run记录读取。本批以946/939 B位置表代其当前长正文，并沿511同体helper在原Step6恢复原字节、原路径及不变index。原两run皆solver_step=failure，仍保留该身份；不新增周期计算。原13调用和四TAR流程不变，新四行加入两恢复调用。代码净释放681496 B，实际目录由发布后的tree计；详见[517原数与签名](results/source_receipts/two_original_H020_cycle_locations_retained_in_fixed_git_517_4f20805d.json)。
+
+
+## 518：657真实24步与275原候选保全
+
+516纯读两案均成功，小actual/restore已固定356c32f8c4281c4a862b1610a76006eebbdf8cac。657原498续算从11步到24步：r8=.04460676369385448、r4=1.949593452381906，均未过2e-5；Π=.19070503936813027 J。实际几何24/24项通过，355工作成员；197旧项逐字不变、1报告更新、1游标推进及1受理前缀扩展。i24整步原uniform1915/2218，余303，未决；STOP为保存未完试点的TimeoutError。新共同中面对照与面网仍为空，原654已接受结果保留。
+
+275纯读对510真实ZIP验证的current、joint group、origin、frame、initial、terminal、source、face及5项outputs与508逐值相同，原5候选、768/4436材料块保全。错误仍在读取bank身份；现场差异字段未测，不预先称只有梯度不同。518先按原657入口/计划，仅换真实restore继续24步后的试点；275适配另按实际来源准备。详见[518来源](results/source_receipts/H080_sync657_24_steps_and_275_preserved_trials_518_4f20805d.json)。

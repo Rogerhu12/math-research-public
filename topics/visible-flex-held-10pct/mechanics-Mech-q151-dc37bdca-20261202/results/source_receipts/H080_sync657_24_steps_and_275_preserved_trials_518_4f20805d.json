@@ -1,0 +1,996 @@
+{
+  "schema": "q151-two-actual-held-readbacks-and-original-657-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 518,
+  "recorded_utc": "2026-12-09 00:07:37 UTC",
+  "actual_reader": {
+    "run_id": 48189787898,
+    "source_commit": "07d4d2a4ddaffbe6d975bb86e743b5daaa3f4407",
+    "H080_657_job_id": 147914385731,
+    "H080_275_job_id": 147914385952,
+    "H080_657_step7": {
+      "started": "2026-12-09T00:02:33Z",
+      "completed": "2026-12-09T00:02:39Z",
+      "conclusion": "success"
+    },
+    "H080_275_step7": {
+      "started": "2026-12-09T00:00:14Z",
+      "completed": "2026-12-09T00:00:15Z",
+      "conclusion": "success"
+    },
+    "actual_sources": [
+      {
+        "path": "results/runs/48189787898/extension-1-read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation/output/actual_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay.json",
+        "bytes": 40290,
+        "sha256": "5a246abf0e7adf12dbdd3fb77746634b6fd68d9f6e3f1d3b1e293d9278242257",
+        "git_blob": "f5382e6e2d76b6c2a6a53d1689b9fee58ce4c75d",
+        "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+      },
+      {
+        "path": "results/runs/48189787898/extension-1-read-H080-soft-sync90-657-after-the-498-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+        "bytes": 2194,
+        "sha256": "55b336b0a1e88b9bc85248e35555810e46355985c037d6ee4a0f7bfa24b479e2",
+        "git_blob": "e58116d120448db6f3e030a3025963cc69ad8143",
+        "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+      },
+      {
+        "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+        "bytes": 16450,
+        "sha256": "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7",
+        "git_blob": "9223fb3cf873388daee5809b3721d4803ca987b1",
+        "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+      },
+      {
+        "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/restore_H080_soft_free_275_current_field_and_trials.json",
+        "bytes": 588,
+        "sha256": "5fb8d00d2cede18e02f435dff6094073cd587c414abfec3c26c7f14d2012ae92",
+        "git_blob": "292a25db16895a9c9af14d826ccaacecf2af23b9",
+        "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+      }
+    ]
+  },
+  "H080_657": {
+    "physical": {
+      "archive": {
+        "run_id": 48133094082,
+        "job_id": 147714369058,
+        "source_commit": "4f6e723e36e3523dcd23b28dd67a0d6001191788",
+        "archive_id": 16229177586,
+        "archive_name": "q151-extension-48133094082-1-H080-soft-sync90-657-continue-the-1501-tiles-with-signed-membrane-geometry",
+        "archive_bytes": 5502079,
+        "archive_sha256": "bc39a4779b395f7539dc8273351c982378e8e84d932b4f46d574538cafe76d6c"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T18:41:30Z",
+          "completed_at": "2026-12-08T18:41:44Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T18:41:44Z",
+          "completed_at": "2026-12-08T18:52:04Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T18:52:04Z",
+          "completed_at": "2026-12-08T23:22:18Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T23:22:18Z",
+          "completed_at": "2026-12-08T23:22:21Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T23:22:21Z",
+          "completed_at": "2026-12-08T23:22:21Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-08T23:22:21Z",
+          "completed_at": "2026-12-08T23:22:32Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T23:22:36Z"
+    },
+    "read_complete": true,
+    "new_source_integrations": 0,
+    "new_equilibria": 0,
+    "retained_work": {
+      "previous_archive": {
+        "run_id": 48111764454,
+        "job_id": 147638575763,
+        "source_commit": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+        "archive_id": 16191174884,
+        "archive_name": "q151-extension-48111764454-1-H080-soft-sync90-657-from-11-steps-and-the-1501-tile-trial",
+        "archive_bytes": 4343468,
+        "archive_sha256": "9d41f81eae8d4f70d1644975020c372cbc409f6b1fe3333384c40f8352415342"
+      },
+      "previous_members": 200,
+      "previous_inventory_sha256": "fdf741a410603f83cfad423bce7d56414b3cc4dbd06a9ffa59b1cd16d7c88d9f",
+      "current_members": 355,
+      "current_inventory_sha256": "d928e599ddf373705f1f6671cd1778c9f8f46a4d74a0e79586abc7437982e017",
+      "previous_names_all_present": true,
+      "unchanged_bytes": 197,
+      "changed_reports": 1,
+      "advanced_cursors": 1,
+      "equivalent_cursors": 0,
+      "accepted_prefixes": 1,
+      "uncommitted_arrays_rewritten": 0,
+      "equivalent_terminal_members": 0,
+      "changed_cursor_pages": [
+        [
+          "H080_membrane_inherited_cursor_changes_001.json",
+          805,
+          "4301b6ee067149e337d4e0fb2e066312ee8dc36a2d5fa5747565c6d5ac553428"
+        ]
+      ]
+    },
+    "accepted_updates": [
+      {
+        "i": 0,
+        "x": "79f9c6e2197197d4c8ed41ae59f9e16c68166972378dc4b500b4292b730d99fe",
+        "d": "9ef9732cd40b89830622b28e553e9687e92d0d1b59331f4eb9ceb35c92a5a33e",
+        "alpha": 0.001658871165954725,
+        "residual": 706528.3260100255,
+        "shift": 0
+      },
+      {
+        "i": 1,
+        "x": "abfa434a8872abc21913ce645c7b342dcf24efe7b957e3002ba078b9ac4adf9a",
+        "d": "9ef9732cd40b89830622b28e553e9687e92d0d1b59331f4eb9ceb35c92a5a33e",
+        "alpha": 0.3290569729976434,
+        "residual": 3.101303062436192,
+        "shift": 113081253.37022403
+      },
+      {
+        "i": 2,
+        "x": "4ee9fe825dda0d5d86d0a42f9640627df4e1fcb10574fa762b9b10a6453d00c5",
+        "d": "a537e2dce1b666087fa6e62ea99ea71031c93c02146592795f761e503ceeec3b",
+        "alpha": 0.0021438855340168723,
+        "residual": 0.036630500960344245,
+        "shift": 0
+      },
+      {
+        "i": 3,
+        "x": "3dcd3233e350dfb454ed0b30e9cad88666b620f273cea4e0b634ead201ec8022",
+        "d": "fc00c568640bdfa1c9afbce8aad73d40b2cd0270091ff2ecb888fc5a51d54608",
+        "alpha": 0.061129879706056316,
+        "residual": 2.130331727854551,
+        "shift": 0
+      },
+      {
+        "i": 4,
+        "x": "8949fc7e7e9606b8c8e66c03fe87510403335212b161b798c5d9099b08ba82b8",
+        "d": "65cd2cbeac07ee65d97bc0ac2104bd2fbbb54f6f2e31675e0388e6a7ce4a6715",
+        "alpha": 1,
+        "residual": 8519.792240815506,
+        "shift": 0
+      },
+      {
+        "i": 5,
+        "x": "a7d398965495d55d746eaf2c125811f63a57d12fe13f93228e5ea7c5ce1ac722",
+        "d": "3b015d67a56b009ce27943a09873c89b91fcc02e2688920eab827d0b2492fc5b",
+        "alpha": 0.07617631194566611,
+        "residual": 9540.923918723469,
+        "shift": 0
+      },
+      {
+        "i": 6,
+        "x": "feda01ce9f353358fe60a062520eaf383973b6df41345feffd81629b2836d075",
+        "d": "ec2f6ebd7dd1e701784bb37936111704360ce51c6af18ec800937db9cf0b1daf",
+        "alpha": 1,
+        "residual": 0.48265087738581836,
+        "shift": 83899.96284045286
+      },
+      {
+        "i": 7,
+        "x": "23ad4a104911954847d52ccc34476f4ef4b130ef149b6b2aed8d09a043a80b3b",
+        "d": "7162822d5a59e096a631164c8c7220d21a0af7d6b2d759aeecfdad5757cebf9d",
+        "alpha": 1,
+        "residual": 17.328846082002574,
+        "shift": 83746.49956079504
+      },
+      {
+        "i": 8,
+        "x": "6f066ea24166bcdfc9a2862cccb8ae111e5cf4cc45b7e0e9d34e09e3de93ae51",
+        "d": "8c7b4aba1118f7c833602c5a54c928778fcc64b862c3958d76573aaea0119b3a",
+        "alpha": 1,
+        "residual": 0.07579687337743292,
+        "shift": 83776.53774524979
+      },
+      {
+        "i": 9,
+        "x": "7e64494af40d016598fa2efdb8399495b52c0e5cc73bb29d5c3419c1d6dee485",
+        "d": "a504d39ce88a050254e6a9893e46987a89f29533f2c930df0077e26c1654a31f",
+        "alpha": 0.05136060960823764,
+        "residual": 60459.73103418688,
+        "shift": 0
+      },
+      {
+        "i": 10,
+        "x": "d70681b0fc979974c61f139f98485a36bc23a2120bc7fe456902d5ed7651dfa9",
+        "d": "288e0de0e87b1f58ea57ac427bca3332518b5b134d69916e78e356337aa3a941",
+        "alpha": 1,
+        "residual": 48.597569247757285,
+        "shift": 83867.58212546825
+      },
+      {
+        "i": 11,
+        "x": "795ec79ee1bfcc5bccf4bb5b930ffb7d47c7a4b39c13633d36373344e45179b7",
+        "d": "941b6b02b8908151e6bf98cf8071598ce82f72ede80f887a1ece00740919b975",
+        "alpha": 1,
+        "residual": 31.929857736278574,
+        "shift": 83854.49375829058
+      },
+      {
+        "i": 12,
+        "x": "5af9a6be225331a53a4a5f238f7ffffcc0c1eb7d6707fc8a9012dd8a6d6b0ade",
+        "d": "ae205c12351cf15b9e11014becbee0049fd235a1ff2e16ab9c74de72f35bd7d4",
+        "alpha": 1,
+        "residual": 0.02664755148777941,
+        "shift": 83866.75657291454
+      },
+      {
+        "i": 13,
+        "x": "8b76adc7ebc10ad440b8298d877e8ca30a020273ee88f91902f88c66d3edb469",
+        "d": "77a6a1999459d34ab0c875d9e09d710ee8e9ba4bac4cbffae04038bfb2fd29f1",
+        "alpha": 1,
+        "residual": 0.05786799832020754,
+        "shift": 83866.76104320088
+      },
+      {
+        "i": 14,
+        "x": "f49276122411fce327f9d68f8c660eb11fcba6fa3903871f86f7124a8cf731bb",
+        "d": "353a22f239f0a3a8b29edac28bab48d4f9c955a85038c4d0828757acdc47dab2",
+        "alpha": 1,
+        "residual": 0.04538761582133032,
+        "shift": 83866.76109285206
+      },
+      {
+        "i": 15,
+        "x": "355fb3c56c0cd2703ada9c826081edb6862b993a53db113e6ba855422bd4d1b7",
+        "d": "45674058516d06dd0c2e2dfe31373fb599c1036a65978ffc4f0521ed06aeda38",
+        "alpha": 1,
+        "residual": 0.044802881034894236,
+        "shift": 83866.76111194381
+      },
+      {
+        "i": 16,
+        "x": "449e457710e371c7b4a041f7d5df8258285ed9a76893e2496ef3ab5a176892d3",
+        "d": "55c1c2964b155a6cdd47c84aee7c9b27bad6d9b4570eb47f9af9e84d24e43288",
+        "alpha": 1,
+        "residual": 0.04516290237187937,
+        "shift": 83866.76113430594
+      },
+      {
+        "i": 17,
+        "x": "4bac92f0b07ee2176b8b2de67ccac1b5fc66a2e93fda67d03db2c4b02763c52c",
+        "d": "8b76ea92b9c1e059a0d5fda8eeb6998127c3e2661ca077fbfaf31efaecd92ead",
+        "alpha": 1,
+        "residual": 0.04437565847338231,
+        "shift": 83866.7611576991
+      },
+      {
+        "i": 18,
+        "x": "a194eef8e42ee1dba67ff1728c89efdd62281a89432f7187ad921a82998591ef",
+        "d": "8555093cfe40a4a073f7c534a6adfc71c8e09273bedf1e4a08c937646258d33b",
+        "alpha": 1,
+        "residual": 0.04440998440984072,
+        "shift": 83866.76118057907
+      },
+      {
+        "i": 19,
+        "x": "663cca14fcd89f9e158340c8bdcf450700e8f83697e7f7e860a4d492754017bd",
+        "d": "d942e7cb4af5c8654c84d3d0e9522cd56f2dcf43448ed1c55e6db8809f845836",
+        "alpha": 1,
+        "residual": 0.02597391140240017,
+        "shift": 343518374.32394636
+      },
+      {
+        "i": 20,
+        "x": "2cd0e92762a2b6aa8e6c61b2afb96c3b565d45e755c53a09d53212881ca462d0",
+        "d": "c92eae98e5fe2c1020bd655381db367ab4c26aa46025d219b0039f78f27fd300",
+        "alpha": 1,
+        "residual": 0.1091355540700183,
+        "shift": 83866.94620230829
+      },
+      {
+        "i": 21,
+        "x": "6a5ead1f6d18abfad258253abe5f8940302108a8cade9778614be7a01c166936",
+        "d": "69ee1cbd9bc2564c9e652099e54f02edddd21e9a160efc2442e3a2a43bb86289",
+        "alpha": 1,
+        "residual": 0.044684730033646855,
+        "shift": 83866.94633962499
+      },
+      {
+        "i": 22,
+        "x": "cd8d510871a7cc08b56ba01f460233144011c30d8b8e99923a3e872eec960707",
+        "d": "5c9031ec146ca55f66994942465519974ef372f805ee47c33783c49d33534698",
+        "alpha": 1,
+        "residual": 0.04394948900905808,
+        "shift": 83866.94634402439
+      },
+      {
+        "i": 23,
+        "x": "e8f3f613b7e79afe6a830acb0366443bdeffd0bec3f6d991e4ee8caa8f3adf08",
+        "d": "76eebb61e30cf4349ff6fb5f251ce9d3423e2cd18da80bffc1a50af0fac3176c",
+        "alpha": 1,
+        "residual": 0.04460676369385448,
+        "shift": 83866.946368095
+      }
+    ],
+    "current_point": [
+      "e8f3f613b7e79afe6a830acb0366443bdeffd0bec3f6d991e4ee8caa8f3adf08",
+      "76eebb61e30cf4349ff6fb5f251ce9d3423e2cd18da80bffc1a50af0fac3176c"
+    ],
+    "accepted_state": {
+      "source": [
+        "middle_membrane_657/accepted_material_field.npz",
+        280226,
+        "7a40e87372fd8de4917ced8a6edc9fd7960261f3f648ab881bb13f2cb53baa19"
+      ],
+      "payload": [
+        "e8f3f613b7e79afe6a830acb0366443bdeffd0bec3f6d991e4ee8caa8f3adf08",
+        "76eebb61e30cf4349ff6fb5f251ce9d3423e2cd18da80bffc1a50af0fac3176c",
+        "e681d72308be0e266c529c3af501098d3ad8485b0fb484bf9d9096359760661f",
+        "d1e997f76e800ada4c5070b6cc1b7165ba49b4f845c33e56ae41f0244f485a8d"
+      ],
+      "radius": 0.03125,
+      "secant_count": 24
+    },
+    "current_primary": {
+      "membrane_J": 0.0010434770506124096,
+      "bending_J": 0.08972804805422979,
+      "shell_J": 0.0907715251048422,
+      "source_rule": "g5t512_rect8",
+      "x_sha256": "e8f3f613b7e79afe6a830acb0366443bdeffd0bec3f6d991e4ee8caa8f3adf08",
+      "d_sha256": "76eebb61e30cf4349ff6fb5f251ce9d3423e2cd18da80bffc1a50af0fac3176c",
+      "total_potential_J": 0.19070503936813027,
+      "contact_J": 0.00031438149266409845,
+      "finger_J": 0.09961913277062397,
+      "drive_torque_Nm": 0.000011681633430795313,
+      "upper_drive_torque_Nm": -9.429017875313579e-7,
+      "lower_drive_torque_Nm": 0.00001262453521832667,
+      "finger_N": [
+        9.981992619013651,
+        9.982160577820318
+      ],
+      "finger_travel_mm": [
+        9.980885625891574,
+        9.980991316703912
+      ],
+      "finger_area_mm2": [
+        3.318105874748176,
+        3.318105874748176
+      ],
+      "C_over_C0": 0.1107576307363753,
+      "projected_C_mm": 0.9943023772854289,
+      "projected_S_mm": -0.00004950828671192002,
+      "amplitude_ratio": 0.11075763087367275,
+      "projected_inf": 0.04460676369385448,
+      "projected_l2": 0.056708896902754255,
+      "constraint_residual": 8.104628079763643e-15,
+      "operator_identity": "48e2465542dcd6a21c7db68ea0c49c11fdf6053ce5f43446f1e9c979b40528b9",
+      "upper_pose_min_correlation": 0.9997867424261839,
+      "lower_yaw_correlation": 1.000078682962676,
+      "proper_pose": true
+    },
+    "primary_stationary": false,
+    "rect4_residual": 1.949593452381906,
+    "rect8_residual": 0.04460676369385448,
+    "actual_active_direction": {
+      "i": 24,
+      "parent": [
+        "e8f3f613b7e79afe6a830acb0366443bdeffd0bec3f6d991e4ee8caa8f3adf08",
+        "76eebb61e30cf4349ff6fb5f251ce9d3423e2cd18da80bffc1a50af0fac3176c"
+      ],
+      "g": "83b347c963b95889b45ce7db7ab9a05a02d30eb7eca6d707c72319567b7d990f",
+      "delta": "96c63b4c2f39ced377b5b2c3f0a20d8282312afb5ebeebc66bec99d6d933123f",
+      "radius": 0.03125,
+      "shift": 83866.94639353192,
+      "source": [
+        "middle_membrane_657/surface_search/24/direction.npz",
+        17632,
+        "5ff9c1bba92b287a93b4f369e0b6cb24b20fb2e978b26a4786cf0aeff8434497"
+      ],
+      "slope": {
+        "value": -1.6092510442186344e-8,
+        "source": [
+          "middle_membrane_657/surface_search/24/slope.json",
+          527,
+          "5fdaee5f5f133d606527533802c7bb70fb0c30bef8dd6d74ce870582fce1a563"
+        ]
+      },
+      "trials": [
+        {
+          "point": [
+            "a9b5ea2cc0e9d2dff57453828d5811786f79e3afdd5d16c61f90d7b46e168a1b",
+            "b8689e58d10c0588fb7236b72afe2dc136bb12610dd89a9fdb9895ee91739069"
+          ],
+          "alpha": 1,
+          "source": [
+            "middle_membrane_657/surface_search/24/trial_0x1.0000000000000p+0.npz",
+            6282,
+            "8c884aed69124d87e77ed9fd27fd935dee0929dd59b21b93c894900ef507bda2"
+          ],
+          "progress": {
+            "uniform": {
+              "done": 1915,
+              "total": 2218,
+              "remaining": 303,
+              "owner_sha256": "6f6e014772bab8a5649a47fcf95161ccb7f73a27da71b8efa1257161300ce3dc",
+              "payload": [
+                "18b44063918db39189c364d578c9cac941188f211be854ce8ad60cb18d8ad1bc",
+                "721192d4b307f87d6771df3b87ba1d758a4c6a10c3273d1581bd9f9a1e999f1a",
+                "e3115af6ff5b6ae2567788b6538d7be1f3c4bc38ae253432164192ae4e6c98db"
+              ],
+              "source": [
+                "middle_membrane_657/material_fields/a9b5ea2cc0e9d2dff57453828d5811786f79e3afdd5d16c61f90d7b46e168a1b_b8689e58d10c0588fb7236b72afe2dc136bb12610dd89a9fdb9895ee91739069/g5t512/original_uniform_tiles/current_source_partial.npz",
+                18772,
+                "5dc43f38059b2c8c45d5cdb7d5b292d0ccaf8fc1bef43c5859b15b87c266d381"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "geometry_replay": {
+      "source": [
+        "H080_657_signed_geometry_and_live_parent_comparison.json",
+        5910,
+        "3be80e20104fc4a38909117687ccf58480ba0c6208416ce6d449d75e5d4ffa26"
+      ],
+      "complete": true,
+      "checks": {
+        "parent_x": true,
+        "parent_H0": true,
+        "live_parent_face": true,
+        "frozen_member": true,
+        "retained_members": true,
+        "original_peak_eigenstrain": true,
+        "peak": true,
+        "site_fields": true,
+        "site_owner": true,
+        "source_radius": true,
+        "tensor": true,
+        "frozen_principal_equation": true,
+        "principal_direction": true,
+        "linear_direction": true,
+        "g_sigma_sigma": true,
+        "g_sigma_u": true,
+        "g_u_u": true,
+        "sigma_bound": true,
+        "three_columns": true,
+        "zero_at_peak": true,
+        "jets_match_registered": true,
+        "derivative_matches_registered": true,
+        "original_unit_derivative": true,
+        "returned_registered_geometry": true
+      },
+      "checks_count": 24
+    },
+    "radius_feedback": {
+      "measured_directions": 13,
+      "inherited_directions": 12,
+      "measured_decisions": 12,
+      "records": [
+        [
+          "H080_657_direction_quality_001.json",
+          28503,
+          "6e51382f93ac60556daf0c8d7696fd87e5482606d66cd1c2f47535a7cc99453a"
+        ]
+      ],
+      "curvature_source": "Unshifted quadratic form recorded by the physical producer at proposal creation",
+      "independent_full_matrix_reconstruction": false
+    },
+    "original_stop": {
+      "source": [
+        "H080_657_measured_radius_physical_stop.json",
+        5179,
+        "0188a066e07e4d5bd1d3854a03741a65049ad85d79d5d40c9324a4d0900036ab"
+      ],
+      "type": "TimeoutError",
+      "message": "Saved chronological field or unfinished same-control candidate"
+    },
+    "source_comparisons": {
+      "g5t512_rect4": {
+        "membrane_J": {
+          "parent": 0.0010434770505459926,
+          "current": 0.0010434770506124096,
+          "absolute_difference": 6.641692404385502e-14,
+          "relative_to_current": 6.364962603142578e-11,
+          "within_two_percent": true
+        },
+        "bending_J": {
+          "parent": 0.08972804759714648,
+          "current": 0.08972804805422979,
+          "absolute_difference": 4.570833156414267e-10,
+          "relative_to_current": 5.094096278180206e-9,
+          "within_two_percent": true
+        },
+        "shell_J": {
+          "parent": 0.09077152464769246,
+          "current": 0.0907715251048422,
+          "absolute_difference": 4.571497347338749e-10,
+          "relative_to_current": 5.036268083034426e-9,
+          "within_two_percent": true
+        },
+        "contact_J": {
+          "parent": 0.00031438149266409845,
+          "current": 0.00031438149266409845,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "finger_J": {
+          "parent": 0.09961913277062397,
+          "current": 0.09961913277062397,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "total_potential_J": {
+          "parent": 0.19070503891098053,
+          "current": 0.19070503936813027,
+          "absolute_difference": 4.571497347338749e-10,
+          "relative_to_current": 2.3971560282232983e-9,
+          "within_two_percent": true
+        },
+        "amplitude_ratio": {
+          "parent": 0.11075763087367275,
+          "current": 0.11075763087367275,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "upper_drive_torque_Nm": {
+          "parent": -9.428417941011631e-7,
+          "current": -9.429017875313579e-7,
+          "absolute_difference": 5.999343019473578e-11,
+          "relative_to_current": 0.00006362638292563486,
+          "within_two_percent": true
+        },
+        "lower_drive_torque_Nm": {
+          "parent": 0.000012624475224896476,
+          "current": 0.00001262453521832667,
+          "absolute_difference": 5.999343019473578e-11,
+          "relative_to_current": 0.0000047521298136698974,
+          "within_two_percent": true
+        },
+        "drive_torque_Nm": {
+          "parent": 0.000011681633430795313,
+          "current": 0.000011681633430795313,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "finger_N": [
+          {
+            "parent": 9.981992619013651,
+            "current": 9.981992619013651,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          },
+          {
+            "parent": 9.982160577820318,
+            "current": 9.982160577820318,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          }
+        ],
+        "finger_travel_mm": [
+          {
+            "parent": 9.980885625891574,
+            "current": 9.980885625891574,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          },
+          {
+            "parent": 9.980991316703912,
+            "current": 9.980991316703912,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          }
+        ]
+      },
+      "g5t512_rect8": {
+        "membrane_J": {
+          "parent": 0.0010434770506124096,
+          "current": 0.0010434770506124096,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "bending_J": {
+          "parent": 0.08972804805422979,
+          "current": 0.08972804805422979,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "shell_J": {
+          "parent": 0.0907715251048422,
+          "current": 0.0907715251048422,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "contact_J": {
+          "parent": 0.00031438149266409845,
+          "current": 0.00031438149266409845,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "finger_J": {
+          "parent": 0.09961913277062397,
+          "current": 0.09961913277062397,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "total_potential_J": {
+          "parent": 0.19070503936813027,
+          "current": 0.19070503936813027,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "amplitude_ratio": {
+          "parent": 0.11075763087367275,
+          "current": 0.11075763087367275,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "upper_drive_torque_Nm": {
+          "parent": -9.429017875313579e-7,
+          "current": -9.429017875313579e-7,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "lower_drive_torque_Nm": {
+          "parent": 0.00001262453521832667,
+          "current": 0.00001262453521832667,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "drive_torque_Nm": {
+          "parent": 0.000011681633430795313,
+          "current": 0.000011681633430795313,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        },
+        "finger_N": [
+          {
+            "parent": 9.981992619013651,
+            "current": 9.981992619013651,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          },
+          {
+            "parent": 9.982160577820318,
+            "current": 9.982160577820318,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          }
+        ],
+        "finger_travel_mm": [
+          {
+            "parent": 9.980885625891574,
+            "current": 9.980885625891574,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          },
+          {
+            "parent": 9.980991316703912,
+            "current": 9.980991316703912,
+            "absolute_difference": 0,
+            "relative_to_current": 0,
+            "within_two_percent": true
+          }
+        ]
+      }
+    },
+    "face_grids": {},
+    "common_middle_654_to_657": null,
+    "postprocessing_complete": false,
+    "meaning": "The 657 field now contains24 accepted updates, retaining the prior11-step prefix and saved work. Residual0.04460676369385448 exceeds2e-5. Original i24 full-step trial has1915/2218 uniform tiles; it has no completed measurement or acceptance decision. The accepted654 field and its original unresolved3.551274% middle-space comparison are not replaced by an unstationary657 response."
+  },
+  "H080_275": {
+    "physical": {
+      "archive": {
+        "run_id": 48180510588,
+        "job_id": 147881974526,
+        "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+        "archive_id": 16228536633,
+        "archive_name": "q151-extension-48180510588-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles",
+        "archive_bytes": 263037,
+        "archive_sha256": "89df6977ea02473c076a7f6c25f36074b455bda8b28986ea117af9cb7b793147"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T22:50:33Z",
+          "completed_at": "2026-12-08T22:50:50Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T22:50:50Z",
+          "completed_at": "2026-12-08T23:05:10Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T23:05:10Z",
+          "completed_at": "2026-12-08T23:11:42Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T23:11:42Z",
+          "completed_at": "2026-12-08T23:11:44Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T23:11:44Z",
+          "completed_at": "2026-12-08T23:11:44Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-08T23:11:44Z",
+          "completed_at": "2026-12-08T23:11:53Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T23:11:57Z"
+    },
+    "actual": {
+      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 16450,
+      "sha256": "ada86b298c3dbaa9729ffa1c973844d78e9087768a272993c8c9c239f47188b7",
+      "git_blob": "9223fb3cf873388daee5809b3721d4803ca987b1",
+      "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    },
+    "restore": {
+      "path": "results/runs/48189787898/extension-1-read-H080-soft-free275-after-the-510-candidate-identity-stop/output/restore_H080_soft_free_275_current_field_and_trials.json",
+      "bytes": 588,
+      "sha256": "5fb8d00d2cede18e02f435dff6094073cd587c414abfec3c26c7f14d2012ae92",
+      "git_blob": "292a25db16895a9c9af14d826ccaacecf2af23b9",
+      "ref": "356c32f8c4281c4a862b1610a76006eebbdf8cac"
+    },
+    "comparison_to_verified_508": {
+      "source": {
+        "path": "results/runs/48172032814/extension-1-read-H080-soft-free275-after-the-491-shared-trial-continuation/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+        "bytes": 16470,
+        "sha256": "d418c706c412fc405e26ca127bb4d7ae4d01a842a014d432a2e5c22f5f6639ed",
+        "git_blob": "6b46ee6b875b56a0ed72f311eebb898566f4d0b9",
+        "ref": "11cc50f4a258956613ffaa145f7b6e599859a14e"
+      },
+      "entire_fields_equal": {
+        "current": true,
+        "current_joint_trial_group": true,
+        "origin": true,
+        "frame": true,
+        "initial": true,
+        "terminal": true,
+        "independent_sources": true,
+        "face_grids": true,
+        "outputs": true
+      }
+    },
+    "current_point": [
+      "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
+      "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6"
+    ],
+    "current_primary": {
+      "membrane_J": 0.004074022792607557,
+      "bending_J": 0.08453715966939525,
+      "shell_J": 0.08861118246200281,
+      "min_area_ratio": 0.9986789625929793,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.001800836711842847,
+        "middle_max": 0.001397548181068205,
+        "exterior_min": -0.009002125597224027,
+        "exterior_max": 0.005853687771665738,
+        "interior_min": -0.005513529753470493,
+        "interior_max": 0.008440511597766792
+      },
+      "source_rule": "g5t4096",
+      "x_sha256": "08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e",
+      "d_sha256": "8fac5ed61c94f5b92d1179d0dd86d0abe5180d2ece240c88701072f458fc9ad6",
+      "total_potential_J": 0.1796040098747395,
+      "contact_J": 0.0002932411453740067,
+      "finger_J": 0.09069958626736269,
+      "drive_torque_Nm": -0.09639645291388634,
+      "upper_drive_torque_Nm": -0.09639645291388634,
+      "lower_drive_torque_Nm": 0,
+      "finger_N": [
+        9.402032049403488,
+        9.402032332672222
+      ],
+      "finger_travel_mm": [
+        9.523633533566915,
+        9.523632545045253
+      ],
+      "finger_area_mm2": [
+        3.1462770275002914,
+        3.1462770275002914
+      ],
+      "C_over_C0": 0.13419459793565144,
+      "projected_C_mm": 1.204702618313224,
+      "projected_S_mm": 2.1437020797482846,
+      "amplitude_ratio": 0.27391561873883025,
+      "projected_inf": 0.8193460185560925,
+      "projected_l2": 1.152824260538001,
+      "constraint_residual": 2.671474153004283e-16,
+      "operator_identity": "f3cc10d7bb98af3c6b6a9cba33433f9ff45ad960f6669e14e7bda3010d7061c2",
+      "upper_pose_min_correlation": 0.9998663419529282,
+      "lower_yaw_correlation": 1.0000418913407345,
+      "proper_pose": true
+    },
+    "candidates": [
+      "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/candidates.npz",
+      78141,
+      "94a892a35e0932262a65f7cbe9e08afb7275983a9058865d2a0d5e1a545ecc47"
+    ],
+    "cursor": [
+      "peak_field/joint_trials_08dbad8cc544acef628cb040a0ca59100257539b2b089fb35e9992cdda9c3f1e/actual_tiles.npz",
+      121610,
+      "890706b19129d3531d5b8dc220d4f348a4b5171fcdea0337f9aa9f6554fbeb0d"
+    ],
+    "retained_material_tiles": [
+      768,
+      4436
+    ],
+    "retained_candidate_parents": [
+      -1,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "original_stop": {
+      "source": {
+        "path": "results/runs/48180510588/extension-1-H080-soft-free275-current-field-and-768-retained-joint-trial-tiles/output/failure_neighbor.json",
+        "bytes": 5173,
+        "sha256": "51e4db0e0c5c0a0f99d5111a7f93511ed60b446e4d90adf991ea62fa7ce10079",
+        "git_blob": "fa527cecc4e0fb8eb7d2552e2a41602a9f94b975",
+        "ref": "d18078134e2820aa01031ff6f95eca48ee9dc032"
+      },
+      "type": "ValueError",
+      "message": "Different material-candidate checkpoint identity"
+    },
+    "new_stationary_result": false,
+    "actual_changed_live_identity_fields": null,
+    "meaning": "The original reader of the real510 ZIP independently returned the same current state, five candidate coordinates, all registered payloads and768 accumulated tiles as508. The STOP occurs in bank identity loading before the material accumulator is reopened. The actual difference to the live owner is not yet measured; a later adapter must compare all fields, preserving the old numerical payload and live decision gradient."
+  },
+  "next657": {
+    "job": {
+      "path": "parameters/H080_soft_sync90_657_continue_24_accepted_steps_and_1915_trial_tiles_with_signed_geometry_4f20805d_job.json",
+      "bytes": 937,
+      "sha256": "e4152730b0d3da14be2cfaa8d3b89beaa795b6d32296ff33496b0dcc130c7362",
+      "git_blob": "4d162fe7427153ede6888f67427bbd8efcbc57ab",
+      "ref": "a60f49a95e3cbbac68b4020b65241b0c5e789d48"
+    },
+    "future_reader_template": {
+      "path": "parameters/read_H080_soft_sync90_657_continue_24_accepted_steps_and_1915_trial_tiles_with_signed_geometry_4f20805d_template.json",
+      "bytes": 1625,
+      "sha256": "05a74745f9ae77982f495448b022631af8abbaedce6b36a37d1fe578acd0c9b5",
+      "git_blob": "059a4e17cdfb090c04da207dace4e28629aa63da",
+      "ref": "a60f49a95e3cbbac68b4020b65241b0c5e789d48"
+    },
+    "master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1121,
+      "sha256": "8f823ac0eb3870368250925b74c9f9b901e58936ba4f6c6b02753875ad7432cc",
+      "git_blob": "d89e9a05de822a71ce8cd1211462053a1a32f974"
+    },
+    "producer_unchanged": {
+      "entry": [
+        "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+        "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+      ],
+      "plan": [
+        "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+        "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a"
+      ],
+      "job": [
+        "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d_job.json",
+        "be6b563b3fd3e7d44f6469b2e25b51c7a3a1ee99efc482f4c5ef465c9ae3db76"
+      ],
+      "origin": [
+        "H080_657_measured_radius_physical_origin.json",
+        2188,
+        "280c319a1d4dc6e0cc976a0791889dd5107e6a7d124948bea2804427b4096af0"
+      ],
+      "execution": [
+        48133094082,
+        147714369058,
+        "4f6e723e36e3523dcd23b28dd67a0d6001191788"
+      ]
+    },
+    "changes": [
+      "Job name",
+      "Exact actual --resume path",
+      "Exact actual --resume-sha256",
+      "Future reader physical_job/previous_restore references"
+    ],
+    "original_numerical_options": {
+      "tile_rings": 4,
+      "minutes": 270,
+      "kernel_cache_mib": 0
+    },
+    "actual_new_run_id": null,
+    "acceptance_unchanged": {
+      "projected_residual": 0.00002,
+      "adjacent_relative_difference": 0.02
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147909388616,
+    "attempt_output": "extension-16-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T23:37:32.475660+00:00",
+    "private_completed_utc": "2026-12-08T23:39:38.437915+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T00:37:32.475Z",
+    "source": {
+      "ref": "40f05c57beefc33dee6683faa0a795e316963c8e",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-16-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "21705ba109dd4b04b72a65ec091334c4aad19030845be976e835ea7ad8f5e45a",
+      "git_blob": "5c2a77d6a26974a7bf9befbcd492e83f59ee0797"
+    },
+    "next_request_target_job_id": 147909388616,
+    "next_request_utc": "2026-12-09T00:17:00Z"
+  }
+}
