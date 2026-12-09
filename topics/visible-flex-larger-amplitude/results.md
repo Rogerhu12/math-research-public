@@ -56,3 +56,5 @@
 - [R1482](results/R1482-complete-diameter-and-material-motion-for-a-finite-closed-map.md): exact finite closed maps and constrained changed receivers have strict diameter/material bounds;independent native word and complete92bit artifact retained. Full perturbation boxes only bound hemisphere unions unless gluing is separately imposed;metric,tube and image remain open.
 
 - [Changed true metrics: complete returns](notes/2026-12-09-changing-the-true-metric-complete-returns.md): original profile/cap/meridian/whole-polar budgets completed and failed;new actual conic-cut nonlinear budgets continue.
+
+- [R1483](results/R1483-a-strict-waist-metric-floor-and-a-true-arclength-replacement.md): same archived waist has a strict>21.1448ppm literal-clock obstruction;new actual arc registration retains a conditional>.2015D marker,without a closed common-g extension.
