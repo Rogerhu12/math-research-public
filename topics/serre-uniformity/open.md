@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-large-fields-for-short-sums-of-original-neighbors-and-simultaneous-primary-support**（已证明）：[完整证明](results/R2119-large-fields-for-short-sums-of-original-neighbors-and-simultaneous-primary-support.md)。任原非CM E/Q、任整/非整J，固定r及非零整数系数的不同真p邻点短和W满足[Q(W):Q]≫p^{1−δ}，故绝对大p时非挠。固定原有理j作为HP2016参数，让全部真共轭共用中心；uniform计数给经过真tuple的弱特殊块，同源树迫该块仍是真p邻点星，cusp六根日志首项产生少于p项的Φp矛盾。故任固定k个(p+1)素因子的完整幂同时出现在一个真角色，所有原输入R≫_A(log p)^A；ω(p+1)≤k强制primitive(p+1)，固定d的C[d]迹亦强制primitive((p+1)/d)当该商ω有界。没有令k随p增长，没有闭合全体原p。
+
 **R2119-a-horizontal-central-value-average-for-the-eisenstein-rotation-field**（已证明）：[完整证明](results/R2119-a-horizontal-central-value-average-for-the-eisenstein-rotation-field.md)。对任实际Eisenstein靶B且W(B)=−1、p∤N_B，固定半环类域T_p的中央值均值由Eisenstein格两条理想线直接计算，p>c√N_B(1+log(2N_B))²时必有非零非平角色。t=(p+1)/6素时这排同一非整原曲线的孤立p；任3∤t则排一个原角色，得到总高/分母高界及三层排除。真正余支[Δ]=[−3]中√N_B≍U D_pole，若所有pole阶被3整除则给变U的p≪U(1+log(2U))²（仍需t素、W−、pgood）。显式固定Δ族证明负根数、同CM二标、六倍极点条件可同时实现，但不声称实现异常p。
 
 **R2119-faithful-rotation-on-the-actual-marked-neighbors-including-integral-invariants**（已证明）：[完整证明](results/R2119-faithful-rotation-on-the-actual-marked-neighbors-including-integral-invariants.md)。所有原非CM E/Q、包括整J且无高度门槛，实际C_{p+1}在原eta邻点MW空间的核只可能是3群；j=0靶在实际二面体域的tors指数|72，自身p好化专化排除二号核。若核有至少三元，三个真p邻点经固定72-tors平移落有限条Hodge-generic曲线，各真j的度p+1给LGO≫(p²)^{1/2}，直接填入已发表Habegger–Pila计数证明，故绝对大p时作用忠实。实际支持阶lcm=p+1，每个ℓ^a∥p+1给相应固定域之上增秩≥φ(ℓ^a)，R≥Σ_{ℓ^a>2}φ(ℓ^a)及R≫(log p)²/loglog p。忠实不等于全部或单一primitive角色；仍缺指定角色消失或秩上界以排原p。
