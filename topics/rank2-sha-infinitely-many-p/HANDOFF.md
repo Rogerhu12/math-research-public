@@ -35,3 +35,9 @@ literature_and_alternative继续full-parent列与原低Hankel真defect；root核
 两Gauss比较det有固定乘积公式，全部正负赋值可逐项支付。真P₁首圈残数比精确为±3T(α)，前两digit说明固定常数相减仅省总length一；m≥h的整个pure-pole trace lattice给精确Smith两相邻指数，仍需支付analytic tail。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 21:53:15 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **57ca033dfa62d2db8e6ad99fe9b51d0c12d8a5b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1560：Bounded-degree native Heegner traces and saturated cyclic orbits at unbounded primes
+
+固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
+
+实际同步：2026-12-09 21:53:18 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d509d8636cd4afeb70a4cc8acb810e8af0d4575f**；相对前次已读提交，根 README 与本课题 README diff 均为空。

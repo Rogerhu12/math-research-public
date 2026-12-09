@@ -305,3 +305,7 @@
 2026-12-09 21:53:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：Rotary symmetry and the original horizontal quadratic sphere。同一Katz measure/CM微分及真旧sign给水平T_p²=D_p(Y)D_p(ιY)，二阶平方精确相等且无未知c_p。modp原二阶是单个深度二球面Fermat商平方和；父项保留后才在p孩子平方和消失。四原twist的普通Stark 2×2 determinant因同一Artin商恒零，未提供独立非消失。完整源稿已逐字收录正式证明。
 
 2026-12-09 21:53:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Explicit Gauss determinants and exact native first-pole lattices。两Gauss比较det有固定乘积公式，全部正负赋值可逐项支付。真P₁首圈残数比精确为±3T(α)，前两digit说明固定常数相减仅省总length一；m≥h的整个pure-pole trace lattice给精确Smith两相邻指数，仍需支付analytic tail。完整源稿已逐字收录正式证明。
+
+2026-12-09 21:53:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560。固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 21:53:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
