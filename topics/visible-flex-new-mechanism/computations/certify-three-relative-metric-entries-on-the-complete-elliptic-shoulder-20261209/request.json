@@ -1,0 +1,7 @@
+{
+  "actual_shoulder_run": 48245546560,
+  "artifact": 16255119055,
+  "whole_azimuthal_quadrants": 4,
+  "cells_per_quadrant": 4096,
+  "scope": "Direct all three metric entries of the frozen width .08 shoulder by projecting the actual longitudinal Bernstein/Fourier coefficients against the elliptic waist tangent before bounding. No new Cauchy solve."
+}

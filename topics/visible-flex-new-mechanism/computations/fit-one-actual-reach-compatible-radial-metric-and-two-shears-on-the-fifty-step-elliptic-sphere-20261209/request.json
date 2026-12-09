@@ -1,0 +1,10 @@
+{
+  "physical_run": 48249465131,
+  "physical_artifact": 16258660413,
+  "physical_sha256": "bf98321db75a8625188ca06047479bd910a0f45d724554a0ede53146cd177ac2",
+  "curvature_spans": 20,
+  "material_spans": 12,
+  "angular_modes": 4,
+  "iterations": 32,
+  "scope": "Keep the fifty-step complete world fixed. Fit one positive meridian arclength profile and its circle radius with matched full endpoint curvature and global two-sided Gaussian curvature constraints. Alternate only globally invertible material shears and the same explicitly represented target."
+}
