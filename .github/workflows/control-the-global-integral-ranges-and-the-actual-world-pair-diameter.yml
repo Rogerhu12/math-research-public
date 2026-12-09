@@ -1,0 +1,59 @@
+name: Control global torus integral ranges and both actual three-Gram errors
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/continue-the-actual-current-chart-and-world-with-free-global-area-and-mean-integral-centers.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 235
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/
+            /topics/visible-flex-new-mechanism/params/continue-the-actual-current-chart-and-world-with-free-global-area-and-mean-integral-centers.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - id: parents
+        run: |
+          python -m py_compile scripts/r940_control_the_complete_area_and_mean_curvature_ranges_in_the_constrained_time_pair_and_three_gram_world_update.py
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          q=json.loads(Path('params/continue-the-actual-current-chart-and-world-with-free-global-area-and-mean-integral-centers.json').read_text())
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              for k in ('material_run','contact_run'): print(k+'='+str(int(q[k])),file=f)
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.parents.outputs.material_run }}
+          name: exact-image-preserving-material-return-of-the-two-anchored-gaussian-torus
+          path: topics/visible-flex-new-mechanism/fresh-material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.parents.outputs.contact_run }}
+          name: actual-independent-grid-of-the-returned-world-at-focal-spectral-and-temporal-pair-contacts
+          path: topics/visible-flex-new-mechanism/fresh-contact
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - run: python scripts/r940_control_the_complete_area_and_mean_curvature_ranges_in_the_constrained_time_pair_and_three_gram_world_update.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: joint-global-integral-range-and-all-time-pair-physical-torus-response
+          path: topics/visible-flex-new-mechanism/joint-real-world-wide-integral-range-and-complete-time-pair-step-on-the-returned-material-torus*
