@@ -26,3 +26,15 @@ Run 48322954829, job 148370211595, artifact 16294659475 (261,325 bytes, SHA-256 
 The independently missed focal ratios were $1.026176$ at 144 angles and $1.029238$ at 256. Twenty-two physical normal second-jet controls and the original full Cartesian controls reduced them in one accepted full step to $0.989231$ and $0.989564$. Three subsequent world/target steps were accepted at fractions $1/16$, $1/32$ and $1/256$. The next direction was rejected. The independent $88\times160$ disk solve gave log peak $0.501885$, minimum chart determinant $0.0339925$ and Dirichlet energy $3.1516362$. On a separate 213-angle physical grid the focal ratio was $1.012874$, centred diameter $10.080681$ and largest sampled ball ratio $0.974113$. This saved world still violates the focusing requirement and has to be assessed at the actual worst physical points.
 
 Run 48324299863, job 148375068673, artifact 16296047942 (177,994 bytes, SHA-256 `2ab3fa5339fed0673259932ec8a0ee47f01bb5fee265e375d5454329c6476452`). Source `76801e6caec1a38630284991dadac49288982112`, trigger `da61aec576dbd666aeddd97df2a0c58faa83daaf`.
+
+### Directed focal tests on the actual displacement
+
+The exact displacement has 67 real coefficients, including the 22 compact covariant-jet repairs. Its amplitude multiplies the same world position and both of its derivatives on the frozen canonical cap. At radius $101/100$, full amplitude has a strictly negative signed focal-matrix witness in material cells $(198,48)$ and $(198,79)$. A single such witness suffices to retire this amplitude at this working radius. At half amplitude all 83,200 nonplanar material cells pass both focal matrices in 707,498 interval visits and 395,349 terminal positive leaves. At quarter amplitude 385,304 visits give 234,252 positive leaves. Each smaller amplitude has zero undecided annular cells. The planar continuation, global pairs, diameter, harmonic chart and radial target are separate evaluations on each changed world.
+
+Run `48327135523`. Source `ab980f88a73f6c6b96d5e7d98af9c9075f538fd7`, frozen input `cf8c2f453bb133f77ac49ceba12fc7e1567044c7`. Jobs grouped by angular partition and amplitude numerator over eight, with visits, positive leaves, undecided and strict-witness counters in the original receipts.
+
+| Amplitude | Group 0 job | Group 1 job | Group 2 job | Group 3 job |
+|---|---|---|---|---|
+| 1 | 148385218866 | 148385219035 | 148385219158 | 148385218829 |
+| 1/2 | 148385218911 | 148385219093 | 148385218837 | 148385219015 |
+| 1/4 | 148385218375 | 148385218998 | 148385219029 | 148385219059 |
