@@ -1,0 +1,8 @@
+{
+  "source_commit": "bf557f6426c6f179c1cd42e5a9774ee5b00ecf50",
+  "retained_current_manifest": "results/runs/48379651504/extension-1-H060-plain-M28-original-shell-ordered-natural-reference/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 309521,
+  "tracked_directory_before_bytes": 200037023,
+  "registry_sha256": "da9596e43d42a7c109a5f918b05efd6f43a112c714583bd699f26136de511a09"
+}
