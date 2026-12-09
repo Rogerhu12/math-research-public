@@ -31,3 +31,16 @@
 
 canonical节点两坐标稿已由终端推a49a57c5026310968d2d54f73114cdfa37b78244，四次并发拒绝均立即pull --rebase后成功。此项后继续cubic resolvent ordinary Cl/2及合并ray稿a24e0a6；密度不能作点态界。局部τ交比/neighbor消失稿a4e05316已完整读取，Flórez已刊Th5.5.1和单位导数公式已核，接着记录路线限制并换单位源。
 终端补充回执：2026-12-09T23:04:35.917378+00:00 actual git pull --rebase；public 已读79fb38db5db9a80acb98cd07ce684934dcebe989；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+## 本次完成：actual_rotation_ramification_cubic_ordinary_class
+
+**R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent**（已证明）：[完整证明](results/R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent.md)。原指定cube class的三次预解域L=Q∛(2p^j)，ω=nθ−12m的principal ideal精确给Σ_{r>3|dK}[𝔯]=δ₃[𝔳₃]于ordinary Cl(L)/2；δ₃是原J的明确3-adic分支，每𝔯为实际选定degree-one prime。任真分母均计入；K=−3D0且r5(12)时由(p,r)唯一决定。若有合格非零class字符，S4诱导域与Gaussian ring-class域分离，单r旧比较素恰一半不合格。未假定类数偶或原靶rank，ordinary Cl/2=0时测试自动。
+
+核ω在2、3、p及每真实r的准确价和ordinary而非narrow类群；S4 sign product由principal(t)与Chebotarev消去，实处分裂排S3退化，Gaussian扩张degree prime-to3且无3ram给disjointness。区别旧three-not-local-cube的two-descent前件，本支J恰为3-adic cube。
+
+本次实际同步：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+mirror普通3类已推，当前cubic普通2类仍只是原输入测试。下一条合并small-inert ray稿不再假定ordinary类数偶，允许所有有理J；其有限筛仍有无穷comparison primes，需新的逐点消费者。private native pull在45秒超时，已有22:51:31双仓workflow真实回执仍在小时内，退避重试而不停止研究。
+终端补充回执：2026-12-09T23:05:34.644689+00:00 actual git pull --rebase；public 已读41b878e339e13adac0f7a6518946b2074c5fc74c；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。

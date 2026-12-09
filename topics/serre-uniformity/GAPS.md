@@ -62,6 +62,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent**（已证明）：[完整证明](results/R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent.md)。原指定cube class的三次预解域L=Q∛(2p^j)，ω=nθ−12m的principal ideal精确给Σ_{r>3|dK}[𝔯]=δ₃[𝔳₃]于ordinary Cl(L)/2；δ₃是原J的明确3-adic分支，每𝔯为实际选定degree-one prime。任真分母均计入；K=−3D0且r5(12)时由(p,r)唯一决定。若有合格非零class字符，S4诱导域与Gaussian ring-class域分离，单r旧比较素恰一半不合格。未假定类数偶或原靶rank，ordinary Cl/2=0时测试自动。
+
 **R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md)。指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
 
 **R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module**（已证明）：[完整证明](results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md)。同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
