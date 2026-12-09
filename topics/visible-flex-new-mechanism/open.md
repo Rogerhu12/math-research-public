@@ -17,7 +17,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[椭圆腰50物及极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同相材幅≥3.05/δE>0。第三g与真腰精确厚配对受[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排；249物保真平极域。[第五完整g与空间腰](results/R940-the-actual-periodic-elliptic-entrance-improves-with-a-delayed-curvature-return-and-the-spatial-waist-has-an-opposite-angle-slope-test.md)：两端全部角通量通过，回转参考D<8.437194/reach≥.95；非圆256/512角延至ξ=.07168/.06544后焦超限。不同的非平腰256角推进1.755后曲率区间空。[新经长与整帽高度](results/R940-the-entire-height-of-a-longer-rotating-reference-can-be-bounded-during-the-nonround-entrance-fit-and-its-two-arclength-ends-can-be-aligned.md)给L=5.79714的回转参照，整域D<8.892963、reach≥.95、流支持>2.4959；同g非圆512角的真实位置自由深.711处Gram4.675e−7、焦1.025074。真非圆整帽未闭。
+[完整平极分量与软环真实恢复](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：同一已证厚回转g冻结，329物后将整个半径.589856887平分量接到非圆外帽，实际38物步。独立263×271整域谱误.206400/.211498、焦.990664/.997926、正流>.174944，整平极分量Gram≤7.67e−15。50物才有原连续全管、同相双宏；恢复外帽的整管与外区共同g仍欠。[Hu双模](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md)已拼两端平尾的2、3线性核；[三个曲率矩与刚板倾斜](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md)消有限输出边与径向一阶奇模，余整奇模非线性逆及同物宏管。
 
 ## C exact jet extension
 

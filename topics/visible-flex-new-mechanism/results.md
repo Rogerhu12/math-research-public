@@ -162,3 +162,5 @@
 - [四次实际法向物形更新与十二个归一面积谐幅、等面积焦球和真实三Gram](results/R940-four-physical-normal-updates-on-the-rolling-torus-reduce-the-harmonic-period-spread-and-test-twelve-normalized-area-amplitudes.md)。
 
 - [Three curvature moments for a plane projection and a right inverse for the inner tilt](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md).
+
+- [Whole corrected elliptic exterior, the four-ear flat component and frozen comparison](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md#frozen-reference-four-corrected-ears-and-the-complete-euclidean-component).
