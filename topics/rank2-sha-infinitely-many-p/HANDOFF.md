@@ -37,3 +37,9 @@
 完整旧 Weil Fourier 再转一次消掉随 p 变化的旧函数，固定 $f=G^\circ\circ[90]^{-1}$。Lagrange 公式把 $(D^p-aD)/p$ 写成一个固定 Abel 因子的系数算子加共同 $D$ 项；删去真 addition germ 的整个线性行后，其目标系数整，分部积分消掉 log，只剩 $d/V$。原低两矩零支付共同标量位移，故 $C_p\in(p,X^4)$ 恰等价两个固定三、四变量 germ 在 $(p-1-j,p,\ldots,p)$ 的对角系数同时模 p 零。未将 reciprocal Abel integral 冒称有理或 D-finite，也未将两个原点值当完整 p-curvature。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:47:53 UTC，Actions run 48328208145 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6bafe9c644c2b25cb50b2c203c8ee38c668b5ea0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1542补证：同一原系数的反侧准确分母与全复大小
+
+旧交替 Fourier 的精确相位在 $\mu_6$，转置保留 completed zeta 项；原五乘积在反侧为两个整 Igusa germ 的完整五变量 Kloosterman 和。支付所有非unit 频率和原 tame 权后，同一个 $r_m(0)$ 在反侧的最终赋值为 $-3m+\mu_p+\ell_p/\varphi(p^m)$，适用于每个大 split p。真正原 $J$ 的 Hecke 中央值四阶平均及 $DG$ 极点界给每个 raw 复共轭 $O_\varepsilon(N^{1/2+\varepsilon})$。其他素数仍可供应分子；反侧负赋值给正的非arch高度，不能由此制造乘积公式矛盾。[完整证明](results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md)。
+
+实际同步：2026-12-09 14:47:56 UTC，Actions run 48328208145 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6afdfae5ab5abf7f0fcbe23db9239bee1650f743**；相对前次已读提交，根 README 与本课题 README diff 均为空。
