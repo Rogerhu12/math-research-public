@@ -1,5 +1,5 @@
 {
-  "entry": "both_positive_material_shears_and_shared_tensor.py",
+  "entry": "all_released_actual_normalized_physical_worlds.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -996,13 +996,17 @@
     "both_positive_material_shears_and_shared_tensor.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_register_the_complete_released_start_equal_area_movie_by_two_positive_material_shears_and_refit_one_global_metric.py",
       "c56f8a63abb46b77afc32480cbaba90d95c5dc7d"
+    ],
+    "all_released_actual_normalized_physical_worlds.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_every_physical_time_including_the_initial_surface_under_one_equal_area_metric_and_preserve_the_two_actual_material_shears.py",
+      "c909a697fc5a065183ce882f36863832ebc8ae9c"
     ]
   },
   "previous": [
-    16302968537,
-    "8eaa1174da18654fac11c2a7c07611df72aa9ba8c832818d62a13a78d815b80a"
+    16305171570,
+    "e520e23f6ef45a4f4af1e7d536a32f812a8fa5e3a4be2af2fb13d2c10d84f611"
   ],
-  "subject": "Two true orientation-preserving material shears, preserved endpoint witnesses and a common complete target on the released-start body and its nonzero world step",
+  "subject": "Joint entire torus physical step under exact area normalization preserving the actual registered shears, with free initial and terminal world, fixed signed-scale comparison tensor and true new diameter",
   "additional_previous": [
     [
       16303476900,
@@ -1019,6 +1023,10 @@
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
+    ],
+    [
+      16288781876,
+      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": []
