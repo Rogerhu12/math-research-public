@@ -1,0 +1,27 @@
+name: Install a physical positive ridge before the unchanged ninth tail section
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_wide_physical_early_ridge_before_the_unchanged_ninth_morse_filter_section.py
+            /topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_wide_physical_early_ridge_before_the_unchanged_ninth_morse_filter_section.py topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine.json report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: changed-early-positive-ridge
+          path: report/
