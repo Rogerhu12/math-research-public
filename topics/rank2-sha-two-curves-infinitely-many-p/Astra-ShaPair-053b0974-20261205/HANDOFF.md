@@ -38,6 +38,8 @@ root亲读TYZ2017 Th2.4/Lem2.5/附A.3–5；171及173用ramified character的一
 
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须无穷不同p至少一份完整M₂∈Qp非零，允许正估值。九块Padé真非零贪心子式及全分母已登记，仍缺同一子式净全局预算。逐行native gcd不控制逆差分高Smith及p依赖权；L=J不合九块约束。新增共同读数与primitive参考均不可替代原读数的无穷p非消失。
 
+[175：对每个非平凡p幂角角色，真有理三周期的闭点值−3(λ−1)³(λ²+λ+1)/λ²为单位；全部局部cubic核与旧2/3/73向量给原g的完整τ=AI(ψᵘη²)投影满足I_F(Pτg)≠0、I_K′(Pτg)=0。q处核的Jacobi差由Q(i)与Q(μpᵉ)交为Q严格非零。整个原I_F(g)仍可抵消。真local open family的完整正号有限cuspidal块在q157,p13的未平均F求和已为−1 mod13，不能凭整idempotent判余谱高阶消失；ramified quadratic Steinberg保留。](results/R57-one-hundred-seventy-fifth-supplement-a-nonzero-rational-cuspidal-constituent-in-the-original-numerator.md)
+
 ## 同步、规则与写入
 
 - public_read_commit: 5e76c7aa15bb1dba1a3529f7c141582661b8c71f
@@ -54,6 +56,6 @@ source61 run48244196802/job148098512376真实partial clone/pull两库成功，ro
 
 173提交3c26fd7b8063c7ee6406f5f4214de29e54dc7175已报issue85 7542613858；172提交04887892c8b67a7d208634b37a645a7fe8090031已报7542245211；171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报7541987906。168–174均root全文核对；173脚本06:31:07 UTC验证全部26邻、8×6 dyadic、3-prime和四quartic旧行。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 5a68f2e240084555c8dcaeac55d2d20c7a937818
-- api_fallback_checked_utc: 2026-12-09 06:40:29 UTC
+- api_fallback_checked_commit: 2c2364147a58b2df93feabe91710752d130aa689
+- api_fallback_checked_utc: 2026-12-09 06:55:27 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

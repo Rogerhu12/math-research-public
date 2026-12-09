@@ -40,6 +40,12 @@ I_F(f⁺)/I_K′(f⁺)=ξ(−2/3)(A+B)/(12P_M)。
 𝒜I_F(𝒯f⁺)−a5² I_F(f⁺)/6=ξ(−73)c_d Z_L,5(ε)/9，
 其中Z_L,5(ε)/(A−B)为研究单位，旧quartic参考值−2i。这里𝒯是实际六邻trace，𝒜是实际两旧处平移平均；它们尚无强到推出原I_F(f⁺)严格一阶估值的约束。χ5χq双伴侣的根号为正，必须先完整保留，只按已证全类卷积或真实平移消去。不能把Hilbert norm25边当作有理距离二Hecke作用。
 
+## 一个原分量与必须保留的完整余谱：175
+
+175：对每个非平凡p幂角角色，真有理三周期的闭点值−3(λ−1)³(λ²+λ+1)/λ²为单位；全部局部cubic核与旧2/3/73向量给原g的完整τ=AI(ψᵘη²)投影满足I_F(Pτg)≠0、I_K′(Pτg)=0。q处核的Jacobi差由Q(i)与Q(μpᵉ)交为Q严格非零。整个原I_F(g)仍可抵消。真local open family的完整正号有限cuspidal块在q157,p13的未平均F求和已为−1 mod13，不能凭整idempotent判余谱高阶消失；ramified quadratic Steinberg保留。
+
+[完整证明](results/R57-one-hundred-seventy-fifth-supplement-a-nonzero-rational-cuspidal-constituent-in-the-original-numerator.md)。需继续控制真实全谱的总和及其首个未定系数；单个非零分量、局部整分离或正号条件均不能代此。后续比较须保全部Petersson/Haar、完整Euler及旧局部向量。
+
 ## 完整原积的水平入口
 
 R107–108给原完整四色积B_q与原Miller C_q的精确平方比较，保通常ordinary条件和完整主部。R109的充分计数命题为：无界X上有≫X/(log X)^(3/2)个合格原q≤X，其ord(B_q)>(log X)^6。正上密度上的原完整阶逃逸也足够。固定p的多个辅助q、有限标点或独立参考Kummer角不能代此统一供给。

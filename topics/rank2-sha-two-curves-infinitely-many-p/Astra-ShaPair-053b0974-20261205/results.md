@@ -633,3 +633,10 @@
 174：对所有正4|t，给固定tame的真投影A_t∈Q、B_t,c∈Q(i)，只有限old标签c；任一研究p且p−1|t，原𝓜=0迫v_π(αA_t+B_t,c)≥3(1+v_p t)，并保全Qp极限。旧Euler全为1使全部tame V_d f_t的支撑两两不交，故投影无需变动Gram行列式。全null-point Kiefer留数给两个固定权1正交模芽F₁、F₂,c；真实norm分母为固定权2Gaussian芽G，A_t=F₁[t,t]/(C_S·binom(2t,t)·G[2t])，B同分母，C_S=816/(851π_circ)。全部旧cosets、imprimitive点、球frame、κ=1例外常数及二项式因子保留；G[2t]>0。没有将裸复系数直接modp，也未证原组合无穷p非零。
 
 [Complete proof and fixed-source formulas](results/R57-one-hundred-seventy-fourth-supplement-two-fixed-orthogonal-residues-and-the-common-gaussian-norm.md).
+
+
+## R57.175 — A nonzero rational cuspidal constituent in the original numerator
+
+175：对每个非平凡p幂角角色，真有理三周期的闭点值−3(λ−1)³(λ²+λ+1)/λ²为单位；全部局部cubic核与旧2/3/73向量给原g的完整τ=AI(ψᵘη²)投影满足I_F(Pτg)≠0、I_K′(Pτg)=0。q处核的Jacobi差由Q(i)与Q(μpᵉ)交为Q严格非零。整个原I_F(g)仍可抵消。真local open family的完整正号有限cuspidal块在q157,p13的未平均F求和已为−1 mod13，不能凭整idempotent判余谱高阶消失；ramified quadratic Steinberg保留。
+
+[Complete proof and source scope](results/R57-one-hundred-seventy-fifth-supplement-a-nonzero-rational-cuspidal-constituent-in-the-original-numerator.md) · [Exact finite verification script](scripts/r175-original-two-circle-jacobi-and-cuspidal-traces.mjs).
