@@ -101,4 +101,14 @@ def main():
         info=dict(parent=48413763097,beta=scalar(z['beta']),initial=initial,stages=records,final=[g.price() for g in grids],elapsed=time.perf_counter()-begin)
         (out/'actual-fixed-metric-Cartesian-corrections.json').write_text(json.dumps(info,separators=(',',':'),allow_nan=False))
         print("TRUE CARTESIAN FROZEN METRIC STEP",json.dumps(dict(stage=stage,accepted=rec['accepted'],before=before,final=info['final'],trials=[(x['damping'],x.get('max_coeff'),max([z['peak'] for z in x.get('prices',[])] or [0])) for x in tests]),separators=(',',':')),flush=True)
+    # The map and all damping choices are frozen before the last interlaced material grid is generated.
+    y=np.r_[0.,.5*(1-np.cos(np.pi*(np.arange(903)+.821)/903)),1.]
+    _,v=closed.evaluate(y,532,8);g=Grid(v,world);held_before=g.price()
+    for stage in range(len(records)):
+        if records[stage]["accepted"]:
+            bank=Bank(saved["edges"+str(stage)],int(saved["modes"+str(stage)]));g=g.changed(bank,saved["coeff"+str(stage)])
+    info["unseen_905_by_532"]={"before":held_before,"after":g.price()};info["elapsed"]=time.perf_counter()-begin
+    (out/'actual-fixed-metric-Cartesian-corrections.json').write_text(json.dumps(info,separators=(',',':'),allow_nan=False))
+    np.savez_compressed(out/'independent-closed-world-and-its-actual-two-tangents.npz',y=y,theta=g.theta,xyz=g.x,derivative_y=g.dy,derivative_theta=g.dt)
+    print("UNSEEN RECONSTRUCTED CARTESIAN FROZEN METRIC",json.dumps(info["unseen_905_by_532"],separators=(',',':')),flush=True)
 if __name__=="__main__":main()
