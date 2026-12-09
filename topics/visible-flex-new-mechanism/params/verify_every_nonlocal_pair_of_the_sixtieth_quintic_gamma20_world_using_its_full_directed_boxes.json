@@ -1,0 +1,16 @@
+{
+  "source": "38757625d91df0ade57488960a56e822f6df7aa6",
+  "geometry_run": 48353324222,
+  "physical_run": 48349407988,
+  "polar_job": 148479576485,
+  "polar_artifact": 16309367316,
+  "polar_artifact_sha256": "sha256:fa3f2e6f31f7eb8eaf50a04cfcc72c60a2dfa5463c6317afff0135d09f6659aa",
+  "certified_positive_pole_cells": 438860,
+  "unresolved_polar_cells": 0,
+  "first_single_cartesian_patch": 334,
+  "directed_centered_diameter_upper": "10.099882590",
+  "radius": "101/100",
+  "material_angular_cells": 256,
+  "complete_partitions": 4,
+  "minimum_length_comparison": "333/106*101/100"
+}
