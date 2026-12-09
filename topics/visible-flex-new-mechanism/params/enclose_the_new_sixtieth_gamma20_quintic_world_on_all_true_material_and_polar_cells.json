@@ -1,0 +1,22 @@
+{
+  "physical_parent_run": 48349407988,
+  "physical_parent_job": 148465461831,
+  "physical_parent_artifact": 16308930589,
+  "artifact_sha256": "e4c0a5b4c04643a2e7ae81e589e78e8a5a63ac4d071021c6095b295b312aade6",
+  "physical_accepted_steps": 60,
+  "source_base": "ab5cde54d03736857b94bae60ada94607163f214",
+  "quintic_parameters": {
+    "knots": 12,
+    "degree": 5,
+    "physical_coefficients": 108,
+    "cartesian_symmetric_axes": 2,
+    "radial_gate_squared": [
+      0.015625,
+      0.0625
+    ]
+  },
+  "work_radius": "101/100",
+  "complete_material_partitions": 8,
+  "regular_cartesian_pole": true,
+  "paired_boxes_output": true
+}

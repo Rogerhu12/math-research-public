@@ -42,6 +42,15 @@ def export_spline(c):
     if len(c)!=108:raise ArithmeticError("physical quintic control count")
     controls=np.asarray([F.from_float(float(v)) for v in c],dtype=object).reshape(3,6,6)
     bases=[basis_polys(i) for i in range(7)]
+    from scipy.interpolate import BSpline
+    spline=BSpline(np.array(KNOT,dtype=float),np.eye(12),5)
+    for i,B in enumerate(bases):
+        lo,hi=EDGES[i:i+2];h=hi-lo
+        for t in (F(-3,8),F(0),F(3,8)):
+            xx=float((hi+lo)/2+h*t)
+            for k in range(3):
+                exact=[sum(B[a][b]*factorial(b)*t**(b-k)/(factorial(b-k)*h**k) for b in range(k,6)) for a in range(12)]
+                if max(abs(np.array(exact,dtype=float)-spline(xx,k)))>2.e-10:raise ArithmeticError("physical spline derivative convention")
     with Path("true-quintic-coefficients-by-span.txt").open("w") as f:
         f.write(" ".join(format(float(k),".17g") for k in EDGES)+"\n")
         for i,X in enumerate(bases):
@@ -148,6 +157,6 @@ def main():
             for a in (u,-u,np.pi+u,np.pi-u):
                 j=int((a%(2*np.pi))*256/(2*np.pi))
                 hot.update((si,t%256) for t in range(j-2,j+3))
-    Path("actual-focal-priority.txt").write_text("".join(f"{i} {j}\\n" for i,j in sorted(hot)))
+    Path("actual-focal-priority.txt").write_text("".join(f"{i} {j}\n" for i,j in sorted(hot)))
     whole.ten.cert.CPP=source();whole.ten.cert.main(int(sys.argv[1]),8)
 if __name__=="__main__":main()
