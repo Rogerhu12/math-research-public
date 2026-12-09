@@ -21,3 +21,9 @@
 固定四 primitive L 值给 F5,F6,F30 / B15,B6,B10 三原 geodesic 比；实际旧型、split Kirillov shell 与有理 signed Hecke line 给 r_D²=λ_D R_D，λ_D 固定有理。原 usual-Sha Smith 下界精确减半，不假设随权符号或 eigenform 固定。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
 
 实际同步：2026-12-09 20:36:54 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **14b063dbd08a5f6c3fa4ad155209eea02e9f0c18**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557补证：Two fixed Euler ladders and the exact native coefficient valuation
+
+逐次分部在 p=3n+5/7 精确给 [v^n]P_s U^p=x₀⁻ⁿy_r/p^s；两符号坏主部各多两枚固定中心零。ordinary 原 parent 全迹也降为同类实际 Jacobi 根导数；两符号所有有限阶核在C(v)上线性独立并有O(N)行的非零block Hankel，未把单角零当整块秩亏。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 20:47:21 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b6da06127491c6e47d8ceb6c87c5cde079b433fd**；相对前次已读提交，根 README 与本课题 README diff 均为空。

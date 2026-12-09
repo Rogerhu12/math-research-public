@@ -215,3 +215,127 @@ $$
        Q_\infty=x_0^2\, Z\int_0^Z Y\,dZ/Z^2,\qquad Y=A F_2,\quad Z=tB/A .
 $$
 This follows by the change of variable in the defining Euler integral for $T$. At a child $Z=0$, in any local primitive of $Y_C(Z)dZ/Z^2$, the coefficient of $Z^{-1}$ is $-Y_C(0)$. Multiplication by $Z$ therefore has constant term $-Y_C(0)$, independent of the integration constant and of a possible $Z\log Z$ term. The degree-$p$ sum of these constants with the common $x_0^2$ is $x_0^2Y(0)=0$, by the exact identity $\sum_CY_C=-Y$ on each parent and the order-six zero of the original $F_2$. This is a local Laurent and logarithm calculation on the separate child disks. Formula (5) retains the full Taylor cutoff from the center; replacing it by the regularized constant on each child would lose the original endpoint.
+
+
+## 补证：Two fixed Euler ladders and the exact native coefficient valuation
+
+完整补证原稿见 [来源笔记](../notes/2026-12-09-the-two-fixed-euler-ladders-their-ordinary-parent-trace-and-nonzero-block-hankel-minors-of-linear-size.md)。以下保留全部证明正文。
+
+# The two fixed Euler ladders, their ordinary parent trace, and nonzero block Hankel minors of linear size
+
+Let $E:y^2=x^3+225$. Retain the complete degree-90 theta section $S$ on the oscillator curve $y^2=x^3+1$, and put $u_k=S^{(k)}(0)$. On $E_t:y^2=x^3+tx+1$ set $v=x_0t^3$ with $x_0=-4/27$, let $A,tB$ be the two normalized periods, and put
+$$
+ U=A/B,\quad W=(1-v)^{-1},\quad H=W/B^2=(1-3\theta)U,\quad
+ C=H/U=1-3\theta\log U,\quad \theta=v\frac d{dv}.
+$$
+The argument uses the original six marked terms $F_2=t^6 f_2(v)$ from the full conductor-90 orbit, with the original cyclic three-isogeny. Write $Z=t/U$, $Y=A F_2$, and $y_k=[Z^k]Y$. The [oriented Mehler identity](../notes/2026-12-09-the-six-marked-eisenstein-terms-of-the-joint-hermite-section-for-the-curve-with-coefficient-225.md) gives, for $6\mid k$,
+$$
+        y_k=\frac{(-540)^{-k}}{C_*}\frac{u_k^2}{k!},\qquad
+             C_*=35^2\,6!(-540)^{-6}.
+ \tag{1}
+$$
+Only multiples of six occur, $y_0=0$ and $y_6=1$. We work outside the fixed excluded primes for the marked model and its normalizations. The following are all fixed characteristic-zero germs.
+
+For $\epsilon\in\{1,-1\}$ let
+$$
+\begin{aligned}
+ H_+&=W/B^2,\qquad H_-=W/A^2,\qquad G=f_2W/B,\\
+ D_\epsilon&=3\theta+6-\epsilon,\qquad
+ P_{0,\epsilon}=G U^\epsilon,\qquad
+ P_{s,\epsilon}=C\, D_\epsilon^{-1}P_{s-1,\epsilon}\quad(s\ge1),\\
+ Q_{s,\epsilon}&=v^2P_{s,\epsilon}/H_\epsilon.
+\end{aligned}                                                       \tag{2}
+$$
+Here $D_\epsilon^{-1}$ divides the coefficient of $v^j$ by the positive integer $3j+6-\epsilon$. In particular $P_{1,+}$ is the previously identified marked primitive $\mathfrak P$.
+
+## The exact number of integral central steps
+
+Use $\epsilon=1$ at an inert prime and $\epsilon=-1$ at a split prime of $\mathbf Q(\sqrt{-3})$. Then $r=p+\epsilon$ is divisible by six; put $h=r/3$ and $n=h-2$. Lagrange inversion in $Z=t/U$ and $dZ/dt=W/A^2$ gives
+$$
+               x_0^{-n} y_r=[v^n]G U^r=[v^n]P_{0,\epsilon}U^p.
+$$
+For any series $f$, take $g=D_\epsilon^{-1}f$. Moving $\theta$ across the fixed coefficient gives the exact identity
+$$
+ [v^n]fU^p
+ =[v^n]gU^p(3n+6-\epsilon-3p\theta\log U)
+ =p[v^n]\,C g\,U^p.
+$$
+In the inert case the integer $p$ here is $3n+5$; in the ordinary case it is $3n+7$. Iteration therefore gives
+$$
+  \boxed{\displaystyle
+       [v^n]P_{s,\epsilon}U^p=\frac{x_0^{-n}y_r}{p^s}
+       \qquad(s\ge0).}                                               \tag{3}
+$$
+This coefficient identity is in characteristic zero.
+
+The coefficients of $A,B$ up to $n$ are integral at these primes. Indeed the first denominator for the inert $A$ occurs at $h$ and for the ordinary $B$ at $h$; the other period in either case has no earlier denominator, by [the two Newton-edge calculations](../notes/2026-12-09-the-arithmetic-of-the-first-period-zeros-and-a-periodic-family-of-coefficients-of-the-marked-euler-primitive.md). The same integrality holds for $U,H_\epsilon,C$ through $n$. The old $f_2$ is integral there. For every $j<n$ one has $0<3j+6-\epsilon<p$. Thus every $P_{s,\epsilon,j}$ with $j<n$ is integral, for every $s$, by induction. Also $U^p\equiv1\bmod(p,v^{n+1})$ since $n<p$. In (3) the difference between its left side and $P_{s,\epsilon,n}$ is always an integral multiple of $p$, even when the top coefficient is nonintegral. Consequently
+$$
+\begin{aligned}
+ P_{s,\epsilon,n}\in\mathbf Z_p&\quad\Longleftrightarrow\quad v_p(y_r)\ge s,\\
+ P_{s,\epsilon,n}\in p\mathbf Z_p&\quad\Longleftrightarrow\quad v_p(y_r)\ge s+1 .
+\end{aligned}                                                       \tag{4}
+$$
+If $s>v_p(y_r)$ its valuation is $v_p(y_r)-s$ exactly. The statements allow $v_p(0)=+\infty$.
+
+Consider the original usual $p$-primary group. At inert primes, $u_r/r!=N_p(1)$ is integral and congruent modulo $p$ to the signed endpoint $N_p(0)$. If the usual group is infinite that endpoint is zero. Since $v_p(r!)=1$, (1) gives $v_p(y_r)\ge1$ unconditionally and at least three in the infinite case. At ordinary primes the integral first-slot measure has zero mass on units. Thus $p\mid u_{p-1}$ unconditionally; if the usual group is infinite its logarithmic moment vanishes too, giving $p^2\mid u_{p-1}$. Here the omitted nonunit part is divisible by $p^{p-1}$. These are the [ordinary mass and logarithm calculations, (9)–(11)](../notes/2026-12-09-two-integral-unary-theta-measures-and-the-first-logarithmic-moment-of-the-original-coefficient-225-section.md). Passage from the actual first-slot cutoff to $S$ is integral at $k=p-1$: the common rescaling uses fixed units, and the factor in the seven numerator is $\bar\lambda^k-\beta_7\lambda^k\equiv1-\beta_7\bmod p$ at split $p$. This is a unit outside finitely many $p$ by $|\beta_7|_{\mathbf C}=7^{-1/2}$, with the analogous factor for the opposite marking. See [the degree-90 calibration and the two seven pullbacks, (6)–(9)](../notes/2026-12-09-the-fixed-degree-fourteen-polynomial-of-the-coefficient-225-theta-section-and-its-full-inert-order.md). Since $r!=(p-1)!$ is a unit, $v_p(y_r)\ge2$ unconditionally and at least four in the infinite ordinary case.
+
+Thus on the inert ray $P_{0,+,n}=0\bmod p$ always; the infinite case gives additionally $P_{1,+,n}=P_{2,+,n}=0\bmod p$ and integrality of $P_{3,+,n}$. On the ordinary ray $P_{0,-,n}=P_{1,-,n}=0\bmod p$ always; the infinite case adds $P_{2,-,n}=P_{3,-,n}=0\bmod p$ and integrality of $P_{4,-,n}$. The conditions concern the displayed actual coefficient; the two square factors in (1) are essential to the second new zero at each type of prime.
+
+## The ordinary parents and their complete trace
+
+For a split $p$ the maximal-CM lift $E_0$ over the unramified base is canonical. Its connected and étale $p$-divisible lines split; this follows also by applying the two idempotents of $\mathcal O_K\otimes\mathbf Z_p$. In $E_0[p^a]$ consider the cyclic subgroups with a generator primitive in both coordinates. For $a=1,2$ there are $\varphi(p^a)$ such subgroups. The rotations by $\mu_6/\{\pm1\}$ act freely: the ratio of the two eigencharacters on the two lines has order three. Their coarse $j$-coordinates have orbits of size three. Indeed the target complex lattices between $\mathcal O_K$ and $p^{-a}\mathcal O_K$ all have $\mathcal O_K$-span $p^{-a}\mathcal O_K$ since both coordinates are primitive. A homothety between two targets must preserve this span and hence be in $\mu_6$. The local endomorphism order at $p$ is $\{(x,y):x\equiv y\bmod p^a\}$ in $\mathbf Z_p^2$; the two coordinates of a generator are units, which proves this formula directly. In particular targets at different positive levels and the maximal-order center are distinct.
+
+On the framed good deformation, the Serre–Tate parameter $q_{\rm ST}$ is a formal multiplicative parameter. For an isogeny from the canonical center with such a subgroup as kernel, the special isogeny has étale degree $p^a$: projection of the kernel to the étale line is an isomorphism. Functoriality of the bilinear Serre–Tate parameter gives $q_{\rm ST}^{p^a}=1$ on its target, up to invertible changes of the étale bases. These facts follow from [Katz, Serre–Tate local moduli, Theorem 2.1 (1), (4)](https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf#page=11). Its order is exactly $p^a$: the endomorphism lifting criterion in the same theorem says that $(x,y)$ lifts precisely if $q_{\rm ST}^{x-y}=1$, which gives exactly the just computed order at $p$ (equivalently compare the primitive counts at levels one and two). Thus $v_p(t)=1/\varphi(p^a)$, since both $t$ and $q_{\rm ST}-1$ are integral versal parameters with zero at the canonical center and with unit tangent. The coarse parameter has valuation $3/\varphi(p^a)$.
+
+Write $b,b_1$ for these coordinates at levels two and one with $b_1$ the unique ascending neighbor of $b$. This is the canonical connected quotient of the child: the reverse isogeny from the parent had kernel with primitive étale projection, and hence its dual is the connected quotient in the ordinary disk. Equivariance and the degree and valuation counts give $\mathbf Q_p(b_1)\subset\mathbf Q_p(b)$, with degrees $h,ph$ over $\mathbf Q_p$, both totally ramified. Every parent has exactly $p$ children. The other neighbor, along the canonical quotient of the parent, has coordinate zero. The Serre–Tate computation can also be read directly from the CM of the target: for a fixed integral CM endomorphism with distinct eigenvalues modulo $p$, its multiple by $p^a$ lifts, and lifting its multiple by $p^{a-1}$ would contradict the target's computed characteristic-zero endomorphism order. This justifies the order argument using genuine endomorphisms.
+
+Now let $\mathcal L_p(Q)=p^{-1}\operatorname{Tr}_{2/1}Q(b)\bmod p$, represented by a polynomial in $v=b_1$ modulo $v^h$, for $Q\in\mathbf Z_p[v]$ with $\deg Q<p$. For inert primes [the full normalized trace](../notes/2026-12-09-the-full-normalized-parent-trace-on-low-polynomials-and-its-first-derivative-formula-on-the-supersingular-roots.md) applies. In the ordinary case the integral relative sum is the full modular sum less the canonical summand evaluated at $b_1$. Division by $p$ of the remaining sum on this ordinary disk is integral. For details, use the coarse polynomial $\Psi(X,Y)$ from that trace calculation: its leading coefficient is a unit on this disk. The reduction of the complete sum $\mathcal H_pQ(Y)$ is $Q(Y^p)$ by Kronecker's congruence. The quotient $(\mathcal H_pQ(Y)-Q(Y^p))/p$ is regular there, by clearing that unit denominator. On the disk of the ordinary central point the canonical Frobenius lift is integral and specializes to the map $Y\mapsto Y^p$. Its value at $b_1$ is zero. Consequently the divided difference of its $Q$-value and $Q(Y^p)$ is integral too. Subtracting that same divided difference gives the normalized trace from the remaining $p$ branches as an integral function. At the Tate cusp the latter mod-$p$ operator on a function is the coefficient Cartier operator with differential $dq_T/q_T$, by the $p$ substitutions $\zeta_p^j q_T^{1/p}$. The identity on the ordinary locus follows from the cusp expansion and the ordinary canonical subgroup; the operator on the parent is precisely its regular restriction there. Alternatively its residual rational formula follows by solving for the canonical lift modulo $p^2$ over the ordinary function field as in the inert calculation, then extending across the ordinary central disk.
+
+Set $J=H_p(t)/H_p(0)$ at split $p$, where $H_p(t)=[X^{p-1}](X^3+tX+1)^{(p-1)/2}$. This is a degree-$m$ polynomial in $v$, $m=\lfloor p/12\rfloor$, by the multinomial formula. Its finite roots are simple and outside $0,1$. Indeed the Hasse divisor on the smooth elliptic moduli stack is reduced, the threefold quotient has ramification only at $0$ in the finite smooth chart, and the degeneration at $v=1$ is multiplicative. Equivalently its Jacobi equation and the nonzero constant and cusp values give these properties. One also has $A\equiv J\bmod(p,v^{h+1})$: applying the multinomial formula gives the $A$ Gauss recurrence and constant one, with no lower-factor zero up to $h$ (the first $2/3$ threshold at a split prime is $(2p+1)/3$). The first upper zero terminates $J$. At inert primes use instead $H_p(t)=d_p tJ(v)$ as in the first trace source.
+
+Put $D=q_T\,dv/dq_T$. In the ordinary as in the inert calculation $D=v(v-1)E_6/E_4$ and $E_6/E_4$ is a nonzero constant times $g^2/t$ in the moving Néron frame $\omega=g\,du/u$, with $g^{p-1}\propto H_p(t)^{-1}$. For a split prime $t^{1-p}=x_0^h v^{-h}$. For an inert prime the extra $t^{-2}$ from $H_p(t)^{-2}$ gives $t^{-p-1}=x_0^h v^{-h}$. It follows at both types that
+$$
+            D^{p-1}\ \propto\ v^{p-1-h}(1-v)^{p-1}/J(v)^2.
+$$
+Applying Cartier to $QD^{p-1}\,dv$ gives the rational normalized trace
+$$
+ \mathcal L_p(Q)=\frac{1-v}{(H_\epsilon)_h}
+           \sum_{l\ge0}[x^{h+pl}]
+                    \frac{Q(x)}{(1-x)J(x)^2}v^l\pmod {v^h}.
+ \tag{5}
+$$
+Its unit scalar follows from $\mathcal L_p(1)=1$ and $[v^h]W/J^2=(H_\epsilon)_h$. At split $p$ the latter equality uses $A\equiv J$ just proved; at inert $p$ it uses $B\equiv J$. As in the cited inert formula the normalization at the cusp yields $(H_\epsilon)_h=1/J(1)^2$. The entire image over $\mathbf F_p$ of the degree-$<p$ polynomials has dimension $m+2$, by the same partial fractions and Hermite interpolation.
+
+Whenever $v_p(y_r)\ge s$, the truncation $Q=Q_{s,\epsilon,\le h}$ is integral and has degree $\le h$. Its polynomial part after division by $(1-x)J^2$ has degree $<h$. Applying the simple and double pole calculation of the cited trace formula gives the actual cusp and root identity
+$$
+ \frac{x_0^{-n}y_r}{p^s}\equiv
+   \frac{Q(1)}{J(1)^2}
+   -\sum_{J(\alpha)=0}
+       \frac{\alpha^{-h-1}Q'(\alpha)}
+            {(1-\alpha)J'(\alpha)^2}\pmod p .                     \tag{6}
+$$
+In fact (5) at $v=0$ is $(H_\epsilon)_h^{-1}P_{s,\epsilon,n}$, which is (3) modulo $p$ after this unit is restored. This applies to both additional reduced zero rows at each type of prime with their specified first-slot and old normalizations.
+
+## Independence for shifted coefficient matrices
+
+For all $s\ge1$ there is the exact identity of characteristic-zero germs
+$$
+      (Z\partial_Z-\epsilon)Q_{s,\epsilon}=Q_{s-1,\epsilon},
+         \qquad Q_{0,\epsilon}=x_0^2Y .
+ \tag{7}
+$$
+Indeed $Z\partial_Z=3(U/H)\theta$ and $H_\epsilon=H U^{\epsilon-1}$. Substitution in (2) proves (7), including both distinct signs. Thus $Q_{s,\epsilon}=x_0^2\sum_{6\mid k}y_k Z^k/(k-\epsilon)^s$. There is no resonance in this sum at the canonical origin.
+
+We prove a stronger independence than separation of these denominators at individual indices. For any finite list of distinct pairs $(s,\epsilon)$ with $s>0$, its functions $P_{s,\epsilon}$ are independent over $\mathbf C(v)$ together with $1$. In particular every number of initially shifted columns of the coefficient sequences, taken simultaneously for *all* pairs in the list, is linearly independent in the infinite coefficient matrix. The coefficients are rational, so independence over $\mathbf Q(v)$ suffices; any complex linear relation between a finite set of rational columns gives a rational one by finite-dimensional linear algebra.
+
+To prove this, use a single sufficiently large inert auxiliary prime and the meromorphic field on a disk containing both first sets of period zeros of $A$ and $B$. All the original marked functions and periods lie in this field after the cubic base change to $t$. At a first $B$ root, $Z$ is a simple parameter and the linear coefficient of $Y$ in $Z$ is nonzero. Explicitly the residue of $YdZ/Z^2$ divided by $3t^5 A^3$ reduces to $2+h$ there. At a first $A$ root, $w=1/Z$ is a simple parameter and $Y=w\,tB F_2$ has nonzero linear coefficient there, since $tB$ and $f_2$ are nonzero. The Newton polygons, simplicity and first residue are [the local period results, formula (1)](../notes/2026-12-09-the-arithmetic-of-the-first-period-zeros-and-a-periodic-family-of-coefficients-of-the-marked-euler-primitive.md).
+
+At the $B$ root, every chain (7) with sign $+$ has a nonzero term proportional to $Z(\log Z)^s$ in its $s$th solution. All other logarithms have lower degree. This follows by successive integration in (7) from the nonzero linear term of $Y$. The chain with sign $-$ has logarithmic degree at most $s-1$ there: its initial analytic forcing has no term in $Z^{-1}$, and only a homogeneous integration constant can subsequently introduce that term. At the $A$ root the roles reverse since $Z\partial_Z=-w\partial_w$ and $Y$ has a nonzero $w$ term. Multiplication by the meromorphic nonzero $H_\epsilon/v^2$ preserves the largest logarithmic degree. In a putative relation take a maximal $s$ and use the root corresponding to its sign. Its coefficient is uniquely forced to zero. Repetition and then the constant term give the claimed independence.
+
+One can justify this local use of logarithms without transporting a Taylor branch across a $p$-adic pole. Work over the above differential field of meromorphic functions with constant field $\mathbf C_p$. The finite systems (7), augmented by the invariant constant and their homogeneous solutions, form a linear system over that field. At the canonical center their solution field is obtained in local Laurent series with an indeterminate logarithm (the particular solutions are the actual Taylor branches). At an indicated zero their fundamental solutions are obtained by formal integration in the corresponding Laurent series with an indeterminate logarithm. Each of these local fields has constant field $\mathbf C_p$; adjoining a logarithm with derivative $1/Z$ introduces no new constants, by residue or by comparison of its highest polynomial degree. The subfields generated by fundamental matrices are therefore isomorphic as Picard–Vessiot fields over the meromorphic field, by uniqueness over algebraically closed constants. The image of a chosen particular solution can differ from another local one by homogeneous integration constants only, which the logarithmic degree argument already allows. This proves the assertion for rational coefficients via the fixed embedding into $\mathbf C_p$.
+
+Finally the rows needed to witness this independence grow linearly with the number of shifts per chain. Here are the details for a fixed finite collection of chains, with all intermediate positive $s$ included during elimination. If a nonzero linear combination of their first $N$ shifted coefficient columns vanishes in its first $L$ rows, multiplying its generating series by $v^{N-1}$ gives a nonzero combination $F$ of the $P_{s,\epsilon}$ with polynomial coefficients of degree $\le N-1$ and one polynomial of this degree, with $\operatorname{ord}_0 F\ge L+N-1$. Convert to the $Q_{s,\epsilon}$ by (2). Throughout the following fixed number of steps the coefficient field is generated by $A,tB$, their ordinary derivatives and the fixed algebraic old functions. A coefficient is a quotient of polynomials of bounded degree in these period generators and degree $O(N)$ in $t$. Products, division by a nonzero such coefficient, and one invariant differentiation preserve this type, with constants allowed to depend on the fixed collection. The Gauss–Manin equations and algebraic differentiation justify this assertion.
+
+Divide by a nonzero coefficient of a highest $Q_{s,\epsilon}$ and apply $Z\partial_Z-\epsilon$. This removes that term and introduces only earlier members of its chain, by (7). The resulting series stays nonzero: the divided series is Laurent in $v$ at zero, while a nonzero homogeneous solution is proportional to $Z^\epsilon$, of $v$-order $\epsilon/3$. Moreover $Z\partial_Z-\epsilon$ does not change the order of a nonzero Laurent series in $v$, since $Z\partial_Z=3(1+O(v))\theta$. All coefficients in this elimination may be kept in the subfield of Laurent germs in $v$. After finitely many steps only a nonzero base-field quotient remains.
+
+For clarity, each nonzero base-field quotient arising here has absolute order $O(N)$. Clear its denominator and take the fixed products of period entries up to the bounded degrees needed above. They belong to a fixed tensor system in the $t$-coordinate; the period system is ordinary at $t=0$ since the Weierstrass discriminant there is a unit. Adjoin the fixed algebraic old coefficients by a finite differential system ordinary at this point. One construction uses the full level-$270$ modular marking, finite étale over the smooth marked family near $t=0$, together with the finitely many algebraic unit rescalings in the three-isogeny formula. The finite local algebra has an integral basis near zero stable under differentiation, since derivations extend over an étale algebra. In the explicit quotient presentation the auxiliary sixth root has nonzero constant on every branch above zero ($\alpha=0$ or $\alpha^3=-4$ in the three-division equation). Hence one may take a rational matrix with no pole at $t=0$ for this algebraic system and tensor it with the period system. Reducing a bounded number of algebraic products or fixed derivatives in the basis has bounded rational denominator independently of $N$; equivalently clear denominators before this tensor construction. Replacing $B$ by $(tB)/t$ costs only bounded powers of $t$. Apply [the fixed ordinary-system multiplicity bound](../notes/2026-12-09-linear-row-bounds-for-the-nonzero-hankel-minors-of-the-fixed-inert-kernels.md) to each numerator and denominator. It gives the asserted $O(N)$ order because the polynomial coefficients have degree $O(N)$ and the system dimension is fixed. Adding the costs of the finitely many divisions proves $L=O(N)$. Thus the block matrix has its full column rank within $aN+b$ initial rows for constants depending on the chosen chains. This is a characteristic-zero nonzero-minor statement; the two additional bad-prime coefficient conditions at the native index do not by themselves prescribe a rank drop of such size modulo $p$.
