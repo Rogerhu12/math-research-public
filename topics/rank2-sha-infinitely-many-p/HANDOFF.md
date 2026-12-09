@@ -15,3 +15,9 @@
 在原 $E[\bar\pi]\setminus\{O\}$ 的秩 $p-1$ 整 étale 代数上，$K_p=J_{p+1}$ 为单位且 $W_p=(K_p^{p-1}/a_p-1)/p$ 真整。用同一旧除子的四个固定有理函数 $F_s$，原二、三系数模 $p$ 恰由完整迹 $T_j=\operatorname{Tr}\sum_{s\le j}\binom js(-W_p)^{j-s}F_s/K_p^s$ 读取。证明从真正 $p^2$ 层和完整 Teich 轨出发，原 Fermat 商被准确吸收到同一个 $W_p$，全部旧标与低矩都保留。$T_2=T_3=0$ 仅等价 $C_p\in(p,X^4)$，不等价特征零四阶消失；尚待无穷研究素数处至少一迹非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:18:40 UTC，Actions run 48322229594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9228019278cb2979c9e09815f2545d68ade911f5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540补证：线性次数 CM 返回核与真实 Frobenius 差
+
+取 $k=90$ 或 $180$ 使 $\alpha=1+k\bar\pi$ 为单位，原 $K_p/(p+1)$ 在整个目标核和全部旧点上等于 $H=\bar\pi J_\alpha/(k\alpha)=-pZ$，而 $N\alpha=O(p)$。四个原函数满足特征零完整迹递推；乘入 $H^{p-1}/a_p$ 后消掉零除子，原两个迹只剩同一 $E[\alpha]$ 的完整留数，旧极点项准确模 $p$ 消失。$\Phi_\pi=J_\pi/p$ 真整且其约化是 $x\nu$ 的唯一奇 primitive，已给有限递推式。真实 $W_H$ 的 Frobenius 差式保留下一 Witt 位；低阶递推本身未求出含高幂及 $p^{-j}$ 的完整留数，也未证明跨素数非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:18:43 UTC，Actions run 48322229594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ab3a060d6ee364cf9e50b0f160b88055ce48c8a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
