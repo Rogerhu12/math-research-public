@@ -12,6 +12,45 @@ from coupled_physical_world import CoupledPhysicalWorld
 from canonical_joint_normal import report
 
 
+
+class MissingMetric:
+    def __init__(self,path,world_columns):
+        d=np.load(path/'extra-real-held-time-and-material-whitened-torus-metric-rows.npz')
+        ix=d['time_index'];t=d['times'][ix];k=d['knot_time'];p=d['site_index']
+        self.ix=ix;self.A=d['A'];self.jac=d['jacobian'];self.nm=self.jac.shape[-1]-3
+        self.left=np.clip(np.searchsorted(k,t,side='right')-1,0,len(k)-2)
+        w=(t-k[self.left])/(k[self.left+1]-k[self.left]);self.w=w*w*(3-2*w)
+        self.dchart=d['target_chart'][p];self.dH=d['target_shared'][:,p]
+        self.world_columns=world_columns
+        self.epsilon=float(abs(np.linalg.eigvalsh(self.A)-1).max())
+
+    def constraints(self,x,starts,sc,sh,e0):
+        loc=np.array([P[:self.nm]@x[starts[i]:starts[i+1]] for i,P in enumerate(self.world_columns)])
+        ax=(1-self.w[:,None])*loc[self.left]+self.w[:,None]*loc[self.left+1]
+        packed=np.einsum('nli,ni->nl',self.jac[:,:,:self.nm],ax)+self.jac[:,:,self.nm:]@x[sc:sc+3]
+        dA=packed[:,[0,1,1,2]].reshape(-1,2,2)
+        dtarget=x[sh]*self.dchart+np.tensordot(x[sc:sc+3],self.dH,axes=1)
+        out=[];rhs=[];mx=0.
+        for sign in (-1.,1.):
+            er=sign*(self.A+dA-np.eye(2))-(sign+e0)*dtarget-(e0+x[-2])*np.eye(2)
+            ev,V=np.linalg.eigh(er);val=ev[:,1];mx=max(mx,float(val.max()))
+            ids=np.argsort(-val)[:150]
+            im=np.array([np.flatnonzero(self.ix==i)[np.argmax(val[self.ix==i])] for i in np.unique(self.ix)])
+            ids=np.unique(np.r_[ids,im]);v=V[ids,:,1];row=np.zeros((len(v),len(x)))
+            v3=np.column_stack((v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2))
+            raw=sign*np.einsum('nl,nli->ni',v3,self.jac[ids])
+            for k,P in enumerate(self.world_columns):
+                for side,bary in ((0,1-self.w[ids]),(1,self.w[ids])):
+                    pos=np.flatnonzero(self.left[ids]+side==k)
+                    if len(pos):row[pos,starts[k]:starts[k+1]]+=(raw[pos,:self.nm]@P[:self.nm])*bary[pos,None]
+            row[:,sc:sc+3]=raw[:,self.nm:]
+            ray=lambda mat:np.einsum('ni,nij,nj->n',v,mat[ids],v)
+            for k in range(3):row[:,sc+k]-=(sign+e0)*ray(self.dH[k])
+            row[:,sh]=-(sign+e0)*ray(self.dchart);row[:,-2]=-1.
+            out.append(row);rhs.extend(e0-sign*(ray(self.A)-1.))
+        return mx,out,rhs
+
+
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     raw=dict(np.load(p/'actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz'))
@@ -43,6 +82,8 @@ def main():
         af.append(np.moveaxis(np.array([true_velocity(st,a,k,Q) for k in v.T]),0,1))
         ar.append(np.array([true_velocity(st,a,k,Q) for k in R.T]))
     ar=np.moveaxis(np.array(ar),1,0)
+    held=MissingMetric(p,projs)
+    e0=max(e0,held.epsilon)
     sizes=[v.shape[1] for v in projs];starts=np.r_[0,np.cumsum(sizes)]
     sc=int(starts[-1]);sh=sc+3;dx=sh+1;ny=dx+5
     # Coordinates: independent physical node blocks, 3 shared invariants, 1 genuine chart direction,
@@ -102,6 +143,8 @@ def main():
                 rows[:,sh]=-(sign+e0)*np.einsum('ni,nij,nj->n',v,dChart[ids],v)
                 rows[:,-2]=-1.;extra_rows.append(rows)
                 extra_rhs.extend(e0-sign*(np.einsum('ni,nij,nj->n',v,A[t,ids],v)-1.))
+        he,hr,hb=held.constraints(x,starts,sc,sh,e0)
+        excess=max(excess,he);extra_rows.extend(hr);extra_rhs.extend(hb)
         metric=e0+x[-2]+excess;wval=float(abs(wf).max())
         event=dict(it=it,work_epoch=float(x[-2]),metric_upper=metric,computed_wave_relative=wval,unpriced_baseline_relative=float(np.max(np.where(seen,0,abs(res)))/scale))
         history.append(event)
