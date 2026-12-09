@@ -45,3 +45,9 @@
 原两实核的jump有限变号，给每个m在m+d行内的真正非零子式；双变量unitdiag变基保持原有理行列式，准确得−log4 m²复上界且无新增dyadic成本。Euler两次积分同样成立，原坏条件杀掉完整反对角最高分母层。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 19:20:15 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b4c9a4752865f910704f7874e813b4babb4aad66**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：Finite algebraic Landen charts and the exact dyadic comparison
+
+任意固定R<16有真实代数chart保原惯性系数；显式8-chart逐系数2-adic陡度已付。第一修正核在双割平面全纯，原矩阵经单叶双变量变基有−log8 m²上界，不增加第二次dyadic分母，保留第一chart实际成本。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 19:20:18 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **47c2ef6b7ea7bebc5cee9adba1a4f4f3e3ac3fe6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
