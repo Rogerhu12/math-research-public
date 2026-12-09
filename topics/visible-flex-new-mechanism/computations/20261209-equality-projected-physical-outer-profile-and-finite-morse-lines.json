@@ -1,0 +1,67 @@
+{
+  "parent_config_name": "20261209-new-high-excess-outward-lid-with-short-high-q-core.json",
+  "reference_coefficients": [
+    -2.3137854260271675,
+    0.02986773148852023,
+    2.752970052177565,
+    1.066953357682003,
+    -1.531711007401234,
+    0.9894076302294592,
+    -0.05719386927463076,
+    0.8469844317934072,
+    -0.5426711787759994
+  ],
+  "center_paraboloid_slope": 0.00001,
+  "polar_start_radius": 0.01,
+  "positive_cut_slope": 0.000001,
+  "frequency_count": 4,
+  "control_scale": 0.005,
+  "envelope_fraction": 0.1,
+  "coefficient_bound": 20,
+  "outer_bumps": 12,
+  "outer_first_center": 0.61,
+  "outer_last_center": 0.964,
+  "outer_half_width": 0.035,
+  "outer_window_width": 0.012,
+  "outer_control_scale": 0.01,
+  "control_right": 0.993,
+  "working_panels": 1024,
+  "constraint_points": 8193,
+  "height_cap": 2.55,
+  "meridian_curvature_cap": 2.82,
+  "platform_nu_min": 0.95,
+  "outer_nu_min": 0.00001,
+  "nu_max": 0.99995,
+  "control_regularizer": 1e-7,
+  "iterations": 320,
+  "refinement_iterations": 100,
+  "seed": 2026120914,
+  "refinement_panels": [
+    2048,
+    4096
+  ],
+  "independent_profile_points": 16385,
+  "independent_control_points": 8193,
+  "scope": "The actual outer profile uses a C-infinity partition of unity with bounded nearly linear transitions. Project both numerical finite-Morse-prefix boundary lines before accepting each physical descent. Neither finite-tail convergence nor numerical constraint sites are full certificates.",
+  "outer_smoothing_fraction": 0.1,
+  "target_p_over_f": [
+    4.001261700143436,
+    9.007573582022149
+  ],
+  "projective_tolerance": 2e-10,
+  "seed_corner": 0.955,
+  "seed_fall_slope_change": 0.25,
+  "physical_seed_steps": 12,
+  "working_panel_stages": [
+    1024,
+    2048,
+    4096
+  ],
+  "stage_iterations": [
+    30,
+    30,
+    20
+  ],
+  "initial_step_bound": 0.15,
+  "direction_norm": 0.25
+}

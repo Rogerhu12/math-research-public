@@ -15,18 +15,19 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：完整高余量盖与新正则极点射击
+## A root：真实厚盖、Morse尾与有约束模态局域化
 
-[高E参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953/J148303072838：全域Arb证h<2.250624、E>1.70233005、闭D<3.729102、reach≥.4；真h2.22270345/E1.72862993。q0=3.5、X±.02；指定f2/f3左端实放大4.77e10，尚无平尾匹配，不能借中央小q冒全局宏。
+[原高E参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953已严E>1.70233/r.4/D<3.729102；指定中央解向左实放大4.77e10，未借作宏。
+[正则极点双线](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665独立残差7.85e−13/−9.55e−12，原正坡p/f=4/9并非真平尾。
+[完整新参考及锐径预算](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md)48315338222严κ<2.428959/h<2.523365，原壳r.4/D<3.950864；同上盖改壳r.35、利用升坡扣高得到整类D<3.462，允许κ≤2.82。实际外cut高度占整场−1/.948，极薄尾不能自动付宏幅。
 
-[新正则极点双射击](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665/J148331736869/art16291675659：13真实起点后双线独立残差7.85e−13/−9.55e−12，实际h2.50899045、κ采样2.40001、闭径公式3.938998，2×9Jac奇值32.79796/.08771397。中心w=1e−5 r、平台9个C∞ν控；外坡1e−6处目标p/f=4/9**尚非Hu真平尾**。[同物整参考](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md)48315338222/J148343104472/art16290813574严证κ<2.428959/h<2.523365/r.4管/D<3.950864；改外壳r.35并利用原升坡扣高，整类D<3.462可容κ≤2.82。实际cut高度占整场−1/.948，故先改真外降坡压幅，21ν控局域化48319291647已真运行；另启220位Morse3..7实细胞/光滑物理接缝，两阶积分和四种末线，先价真尾首线，有限前缀不冒无限尾或全频逆。不把薄尾接合或正坡双线当宏解。
+[真实Morse前缀](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md)48320810644/J148362491874/art16294018148：220位解析3..7胞＋实C∞接缝、48/96两阶、D/N及两cone末线，cut p/f≈4.0012617001434357、9.007573582022148；不是4/9，**有限稳定不是无限尾证**。27/32首系数已复核；n≥7的锥/真实归一导/全导平坦衰减待严格闭合，前199宽A²、深尾恢复Hu A12不能偷换。
 
-[新宽Γ腰与完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252/J148240407807/art16273522963：强半径1.3/弱20、过渡1.2、弱半长3.1，严格整腰r1.01/D<9.479；完整D<10.1则材>3.10238388和惯量>3.9245e−12。真2048负肩Gram9.389e−12/焦.762948，NPZ SHA6af6ab61cd25d620019ce1f20cfea6c08b84d92ae8d7b1c26038b16ded26e28a，C继续真帽。
+原21钟形ν控48319291647/J148357093276实际320+100+100步无保留的物理/双线合格改进，末报d变量碰撞，保art16293411853和实日志。新输入改C∞近线性分割基，先投影上述实前缀两线，再接受全物理约束下真下降；源r940_project_true_two_mode_equalities_while_changing_a_smooth_partition_of_the_outer_profile.py本次触发。共同g、全时管/宏及冻结mesh仍欠。
 
-[严格中央2/3端口](results/R940-the-new-central-two-mode-rigid-port-has-strictly-positive-whole-line-tilt-and-shift-coefficients.md)48289742128：τ∈[.10654745669360881,.10654745669361185]/λ，c∈[.23368534106579242,.23368534106579247]；双无限尾真付，不迁入紧窗。[紧窗整核](results/R940-the-changed-compact-cores-have-continuous-normal-pipes-and-the-old-steep-cores-fail-the-closed-port-budget.md)48296659910已严证新坡1/4整核管.27；[闭平圆预算](results/R940-a-flat-circular-port-forces-the-closed-diameter-to-exceed-its-diameter-by-two-reach-radii.md)D≥2(R+reach)排原坡4两物。B已付有限模控制、全频逆与非零小幅闭支，有限宏/同物全g仍欠。
+新宽Γ腰/2048负肩48285914252：沿[原完整负肩入口](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)由C续明确闭帽；旧全线2/3端口、紧窗核、闭平圆必要门与各退役输入沿[本次前完整H](notes/2026-12-09-handoff-before-the-physical-morse-tail-and-projected-localization.md)及其链，禁重算已登结论。
 
-189历史回执精确共享48304284608/J148304454015已实推84d71997：186真改净省4067357B，全题195663099B；全部原字节可还原，见[维护记录](notes/2026-12-09-share-repeated-historical-source-metadata-with-exact-reconstruction.md)。
-[本次前完整H](notes/2026-12-09-handoff-before-the-regular-polar-physical-shooting.md)保全部旧源、工件、维护、失败与已退路线，沿链不重。
+元数据共享48304284608实推84d71997：189历史回执逐字可还原，186真改净省4067357B，当时全题195663099B；源/输入/证明均保。
 
 ## B global：完整变弯曲腰与全闭指标
 

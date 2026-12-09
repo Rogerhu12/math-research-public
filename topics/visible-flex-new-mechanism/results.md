@@ -259,3 +259,5 @@
 - [六真实截形、一个贯时平移及正密度的全有序谱条件选择](results/R940-one_compatible_material_translation_path_selects_a_real_harmonic_torus_from_six_physical_sections_at_each_time.md)
 
 - [真实闭Γ20初物的两整肩三Gram全域严格小于一ppm](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[全正帽固定圆双调和与五个实际世界步](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。
+
+- [Actual physical Morse-prefix cut lines and the failed first localization](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md): 48320810644 returns 4.0012617001434357/9.007573582022148, finite-prefix numerical stability only; 48319291647 retains no physically matched improvement. New actual smooth-partition/equality-projected descent starts from those actual prefix targets.
