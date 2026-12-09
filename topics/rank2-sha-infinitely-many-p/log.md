@@ -427,3 +427,7 @@
 2026-12-09 12:33:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 12:37:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1529补证：真实higher norm保留的一次二次标与固定纤维的准确对数。对原θ的每个MW纤维和P∈I^d，d=1,2，Sano higher norm精确为θ(A′+Q_i)⊗P mod I^(d+1)。完整旧标的分裂检测位使每个非零graded标仍非零，普通norm杀I的损失因而可由真实higher norm保留。固定有限S与原赋值阵另给每个纤维所有p-adic logs的代数线性独立。Huber–Kings的Kummer extension及torsion splitting明确说明首因子仍为非挠端点，未成为原primitive torsion θ值；准确log非零也没有提供随层数的赋值上界。完整源稿已逐字收录正式证明。
+
+2026-12-09 12:37:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1531。在E[p^h]上Tr/p^h给完美整配对，辛Weil Fourier为整对合；原G_s(P+Q)的固定Néron参数矩阵有O(m²)行列式高度，其m=p^(2h)惯性约化亏恰4或6，由固定Kronecker函数的primitive Gauss与绝收Hecke首系数支付。有限平坦商环的整Smith因子另精确为一个0、j−1个p^h和其余单位；固定Taylor截断仅在mod p与其同格，不免费继承高Smith。原二层binom(j,2)角权的Fourier均值修正由原零质量全消，给完整p⁻¹原Robert读数与同旧标Kronecker读数的特征零恒等式；任深primitive角权同样自对偶，全部低层端点修正已计。尚需这些原角读数的无穷研究素数非零，常数秩亏或别处首系数非零不替代它。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 12:37:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
