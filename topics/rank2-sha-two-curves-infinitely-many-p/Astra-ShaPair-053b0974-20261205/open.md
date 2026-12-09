@@ -130,3 +130,8 @@ The moving old-column combination can be replaced, with explicit study units and
 ## After R57.188: two actual auxiliary directions
 
 The complete mixed response of the two conjugate auxiliary places is now exactly twice the pure quadratic response. The rational inverse-diagonal comparison proves this without fixing a sign across arbitrary conductors, and the full modular trace retains its two norm-line corrections. It has not produced an independent nonzero primary cup. On the q-1 ray the actual invariant adjoint character is totally odd; the two real relative units belong to a different character and to groups of order q+1. Any new q+1 construction must pay its global unit obstruction and connect to the original usual class, rather than transplant the older criterion to a changed auxiliary ray.
+
+
+## After R57.189: the actual nonzero rational sequences are now available
+
+Both specified right Fourier numerators are nonzero at every sufficiently large t divisible by four, with their exact Brandt and local toric proof. The former high-weight nonvanishing gap is closed for these two rows. The unresolved step is a net bound on their original second p-adic coefficients at unbounded study primes. The same nonzero reduced gcd now carries all p^{3(1+v_p(t))} factors on p-1 dividing t; their proved sum is still far below the 2t log t height allowance. Bounds from entire Mellin functions, chosen higher coefficients or changed auxiliary characters must not be substituted for this second coefficient. The six-variable-log expansion does not alter the already registered nine inverse-difference blocks.
