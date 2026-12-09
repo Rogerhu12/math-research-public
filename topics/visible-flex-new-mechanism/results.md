@@ -197,3 +197,5 @@
 - [真实六控周期与面积中性Gauss支撑](results/R940-a_six_variable_world_return_corrects_both_actual_periods_to_two_billionths_on_92_material_time_knots.md)、[39个初形宽度控制](results/R940-changing_the_initial_gauss_width_reduces_the_directional_diameter_proxy_but_leaves_a_measured_early_focal_excess.md)：保同末物标与全部中间几何失败；两共形周期、总面积与完整同一度量的误差分列。
 
 - [R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)：新短高q核的完整外突参考全域reach≥.4、D<3.729102、E>1.70233005；实际未匹配两模场全保，仍欠非线性同物宏与g精化。run 48303880953。
+
+- [十标精确材剪与完整相对谱](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)、[奇支撑与主率定向修正](results/R940-odd_initial_width_control_and_anisotropic_terminal_radius_repair_give_two_different_contact_outcomes.md)：同一六步厚母仍达双宏，独立谱 $[.560879,1.456733]$；另改物形的611时接触未过。

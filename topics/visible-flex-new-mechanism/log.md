@@ -105,3 +105,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 2026-12-09 12:42:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull且双README未变；共享186份历史来源哈希映射，原回执逐字恢复全通过，回收4069348B；run 48304284608。输入、证明、脚本、run及输出SHA全保留，继续同物全g与宏下界。
 
 - 2026-12-09 12:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48303880953真实新高q短核/完整外突参考已返，384bit整域陷阱与积分比较证明reach≥.4,D<3.729102,E>1.70233005；真h2.22270345,E1.72862993，完整f2/f3到w=1e−6切面未匹配，源与工件SHA入新结果。B接同物全幅，root续真尾线路/幅值，未完成。
+
+- [48303595258的四层真材剪](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)在六步全厚闭母把独立整谱峰降至.456733，保原双宏。另一[48303740083的两项](results/R940-odd_initial_width_control_and_anisotropic_terminal_radius_repair_give_two_different_contact_outcomes.md)分别0步、516步后独立焦1.030711，不能转用材步的物理证明。
