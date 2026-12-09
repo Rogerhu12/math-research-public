@@ -189,3 +189,5 @@
 - [Compact thick two-frequency annulus with an all-angular inverse and a closed isometric bending](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md). A uniform high-mode gap and the weighted two-tail inverse give an exact thick isometric family with distinct images. The same-phase $0.30D_0$ displacement remains unproved.
 
 - [椭圆腰439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：405母的整平片真实移动与34步，独立上下Gram误.162508/.160999，焦<.98520；芯外精确解与此物整管另欠。
+
+- [Shallow rigid shell for a tall outward annulus and a finite-phase material witness](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md). The three chord bounds give the new outward closure. A stationary diameter and a true latitude centroid yield an all-isometry displacement test.
