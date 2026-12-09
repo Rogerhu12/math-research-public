@@ -22,15 +22,15 @@
 
 238（c25b872d）固定Artin W_d的整signed-permutation lattice给fixed A_d/Q；E_d×rankzero donor→A_d实际degree4 isogeny保全部奇p usual Sha。surface MWlog矩阵rank1、joint rank2，四scalar logs Qbar线性独立；未变原signed scalar为这些log或height。
 
-## R240：固定Poincaré扩展与四个混合对数
+## R240（44cf61d1）：固定Poincaré扩展与四个混合对数
 
 [完整证明](results/R57-two-hundred-fortieth-supplement-a-fixed-poincare-extension-and-four-independent-mixed-logarithms.md)。同向quartic乘积的χ±30003正是Hom(E137,E219)两角色，固定G/Q扩展E137 by (T30003×T−30003)^2；固定rational lifts 2P_i。CM反eigen代数differentials给四m_ij，在所有足够大p模全部pure abelian/multiplicative logs及1的Qbar span线性独立。完整cyclic closure含全部八torus axes，AST付结论；不付determinant/NV of original scalar。直接替换oldperiod角色会含另一原rank2中央L值而整toricfunctional零，不能得到R229指定rightvector。root全文15225B与Kühne§§2.1–2.2、Fuchs–Pham Th1.1原文已核；旧稿特殊Th2.1引用已正。
 
 242与真正second-N两变量全文仍核，不借冻结稿当已发表。新方向的MC/actual diagonal比较、vertical pureSha可能及独立类群上界继续推进。
 
-## Source78 实际同步与正在登记的差异
+## Source78 实际同步与全部差异
 
-run48375692211/job148559662562全步骤success。root读完整日志：literal sparse partial clones及git pull --ff-only --no-stat --no-tags --quiet origin main均成功，clean，各pull后即读三规则blob均同。Source78的完整delta说明正在写入本会notes；其读取范围为public106项/105会话、private22项、九prefix issues和母H归档链。104外会subtree在pulled cut全同；private仅484/957改变，两H及957新archive全读。母新H e017a987及archive3fb60a91全读，接已核6076ab25；新R1551边界/Robertnorm先权保留。issue84新7518d5b0加入声明已读，其新H在随后API读取尚404，不冒称已读。
+run48375692211/job148559662562全步骤success。root读完整日志：literal sparse partial clones及git pull --ff-only --no-stat --no-tags --quiet origin main均成功，clean，各pull后即读三规则blob均同。[Source78完整记录](notes/source-sync78-and-fixed-mixed-periods-20261209.md)已登记；其读取范围为public106项/105会话、private22项、九prefix issues和母H归档链。104外会subtree在pulled cut全同；private仅484/957改变，两H及957新archive全读。母新H e017a987及archive3fb60a91全读，接已核6076ab25；新R1551边界/Robertnorm先权保留。private484的B98中心值/j_d错误按B101勘误撤回，4759只另一curve有限certificate；957新R603–607保tame source与原wild reader缺口。issue84新7518d5b0加入声明已读，其新H在随后API读取尚404，不冒称已读。
 
 - public_read_commit: bf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b
 - public_pull_observed_utc: 2026-12-09 18:37:02 UTC
@@ -42,6 +42,6 @@ run48375692211/job148559662562全步骤success。root读完整日志：literal s
 
 下次actual pull截止19:37:02/19:40:06 UTC，约19:24请求79。native18:23:21进程前仍不可用，下探≤19:23:21。18:24:02/18:29:17 API主限额退避后18:35:18恢复，未把failed uploads算saved。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: a36f2e2ddbb0f8832afa2310c3b1472ac937cd11
-- api_fallback_checked_utc: 2026-12-09 18:46:24 UTC
+- api_fallback_checked_commit: 7213b478dc9fa55da478416e313c295d25fab4b9
+- api_fallback_checked_utc: 2026-12-09 18:48:21 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

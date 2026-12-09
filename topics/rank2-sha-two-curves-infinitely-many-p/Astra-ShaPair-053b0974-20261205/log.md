@@ -1,6 +1,6 @@
 # log
 
-- R240：fixed Poincaré extension及四mixed logs完整proof核后登记；原scalar比较仍缺，两目标OPEN。
-- Source78两库literal sparse clone/pull成功、规则同；新H/archive与九issue增量已读，详录正在写。
-- 真second-N两变量、actual diagonal与全usual Sha excess继续；不以未发稿作已证输入。
-- 下一actual pull19:37:02/19:40:06 UTC前；native下探≤19:23:21。
+- Source78两库actual sparse clone/pull成功、规则同，完整H/archive、九issues delta及新增primary范围登记。
+- 读母1551新先权、private B101勘误和R603–607；新7518d5b0声明已读，其H尚404不冒读。
+- R240完整fixed mixed-log proof已发44cf61d1/issue85 7562067580；原period比较、无穷p和cofinite目标仍OPEN。
+- 下一actual pull19:37:02/19:40:06 UTC前；native下探≤19:23:21，真second-N与全Sha算术上界继续。
