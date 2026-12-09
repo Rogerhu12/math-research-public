@@ -35,3 +35,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **R634 已证明：原物理355×355完整远外臂**，真实两帽/压力解析范/全材料钟保留，切去两外腿≥2^19费<2.021e−12；内部仍原全P逆，明确原左行因子和双半权，不降61970。[完整定理](results/R634-distant-physical-cap-feedback.md)。
 
 - **R634 已证明：[完整标准光学头远反馈](results/R634-complete-optical-head-feedback.md)**。原列表前74999含51808真迹，J=2^20双外腿误<4.277e−59；同一全P逆内部不截断，20有理门及原列表SHA已复核。余10159迹/三控制/近块与真正finite逆仍开。
+
+- **R633 已证明：[同闭C²高场的完整正向有号作用](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)**。G†/20元同源/两方向/全六行/真phase后，S5正>.0000493757858及.0000424863602；完整负向和2×2 determinant未过，低H1纠正只作原低解后验。所有输入SHA、矩与严格有理程序已保。

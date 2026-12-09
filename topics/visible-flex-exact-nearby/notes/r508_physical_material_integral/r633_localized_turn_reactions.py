@@ -15,13 +15,14 @@ ZSHA='f3fb9949c30fe00bfd786b88cd0762253170152ff9373a8d1750112ca5906334'
 MSHA=('f3ac2ea58cf0bdffdffa794281a79949c85cbad7012ecf2a6bb917a08b7ce69b','59b9fb7e10d10444b8be2ebe3ff75bc4734e9282c15d7af8d4e4e0a1fb000990')
 
 
-def run(root,out):
+def run(root,out,turn_directory=None,turn_sha=ZSHA,matrix_sha=MSHA):
     from r633_weak_gauss_on_closed_responses import PREVIOUS,RIESZ
     from r633_signed_closed_combinations import PAID
     prev=read_json(root/'prev','physical-closed-scalar-posterior.json',PREVIOUS)
     old=read_json(root/'paid','all-principal-closed-responses.json',PAID)
     rb=read_json(root/'riesz','complete-weighted-material-riesz.json',RIESZ)
-    original=read_json(root/'originalturn','two-turn-complete-material-responses.json',ZSHA)
+    turn_directory=root/'originalturn' if turn_directory is None else turn_directory
+    original=read_json(turn_directory,'two-turn-complete-material-responses.json',turn_sha)
     take=out/'bare-reference-force-and-signed-stress-sectors.json'
     data=json.loads(take.read_text());parts=[];answer={}
     blob=Path(__file__).with_name('r633-compact-stress-receipt.json').read_bytes()
@@ -29,7 +30,7 @@ def run(root,out):
         raise ValueError('different compact stresses')
     compact=json.loads(blob)
     for i,(cell,side,offset) in enumerate(((1216,'south',0),(3159,'north',2032))):
-        with loc(root/'originalturn',f'cell-{cell}-radial-matrix.npz',MSHA[i]) as z:
+        with loc(turn_directory,f'cell-{cell}-radial-matrix.npz',matrix_sha[i]) as z:
             center=z['zeroCenter'].astype(D);error=z['zeroRadius'].astype(D)
         with loc(root/'active',side+'-two-active-native-rows.npz',AFILES[i]) as a:
             az=a['activeZeroCenter'][cell-offset].astype(D);ar=a['activeZeroRadius'][cell-offset].astype(D)

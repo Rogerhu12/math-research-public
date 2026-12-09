@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T23:45:46.851206+00:00。未完成，继续闭题。**
-[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/0a9031eb69cd45bb0030a7ad53fed0a797ac3195/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-09T23:50:26.901896+00:00。未完成，继续闭题。**
+[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/7db12c24511f69fcb94f3e250469c8e0b92e9341/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:45:46.851206+00:00@0487eaf51e2b77bb7b7ca132910061cccd6c83c0**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:50:26.901896+00:00@7aa4c9576c6a4ae9b65267d7c2ccf8343043265f**，两规diff空；下次实际pull不迟于一小时。
 host22:17、23:13、23:35中断均经重试恢复；23:37再重建blob:none sparse并回terminal git，源以原Git对象恢复。pure实际pull23:37:38.038394@dcd9d7fb双规同，完整收据入台账。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
 
 ## 固定对象与真正缺口
@@ -43,6 +43,5 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 ## 新闭C²高场后验及同族几何
 
 [同闭场全账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保两高/四低/六真行/四BK/全节点/phase/ηκξ。旧弱S/source/y不能转给新C²场。
-run48408120918紧支完整拼接，ρA普通.004055149/.046699604、Z .000595835/.000654083、费用.000841778/.002477414，未过。
-run48417077410两turn真实Z补场全成：正(3/4,1/4) K′>.00018996769132，普通<.015492337/Z<.000274747515/费<.000365819249仍超；负最佳(0,0)费.002472089643仍超|K′|>.00125797270507。run48428068943完整11906叶/20格/ζ合价已成：ρA正普通.015369934/Z.000274751636/费.000362850148；负普通.042070723/Z.000652171495/费.002176643079，均未过。H#仍同C²，低ζ仅H¹ form-domain逼近，强恢复另付。新native P10与7矩G†/5泡两实验已投，不重母波。
+先前run48408120918/48417077410/48428068943全部普通/Z费用仍未过；完整原表与失败保同闭场全账及固定前交接。H#仍同C²，低ζ仅H¹ form-domain逼近，强恢复另付。[G†同20元/全六行/真phase](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)已实成，完整S5正>.0000493757858/.0000424863602；负与skew未过。P10未过；原H1低纠正不冒充C²。两母片真全角误已收紧，负支继续。
 R628原全512+3607/33043叶/八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后仍必须同一完整raw零和固定g全时精确族。
