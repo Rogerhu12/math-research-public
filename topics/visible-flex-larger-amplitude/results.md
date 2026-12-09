@@ -13,6 +13,8 @@
 
 | [R1467](results/R1467-tilted-cap-pairs-material-motion-and-separation.md) | Tilted paired caps: full-Euclidean material lower bound and continuous cap separation; whole g and closure remain open. |
 
+| [R1468](results/R1468-curvature-variation-and-oriented-circular-parallels.md) | Actual vector areas bound the curvature variation needed to join differently oriented circular parallels. |
+
 ## 当前构造入口
 
 - [R1383：静态接收体归约](results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md)。

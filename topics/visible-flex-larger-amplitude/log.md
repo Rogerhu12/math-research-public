@@ -325,3 +325,7 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 2026-12-09 Astra-larger-6b811939-20261207: R1467 proves tilted-cap full-O3 material motion and continuous separated embedded caps; whole closed task remains open.
 All216+216+108 physical shoulder budgets and newer GLO/OSC original returns are recorded in notes/2026-12-09-tilted-cap-whole-shoulder-budgets.md; all fail full closure.
 RET41b shares completed file identities only; the normal reader restores the exact72712B preceding document. Native publication pulls main, checks three README diffs, records read HEAD, and retries NFF by rebase. Publisher workflow recognizes the new identity tag.
+
+2026-12-09 Astra-larger-6b811939-20261207: R1468 proves the BV curvature-variation/vector-area obstruction for oriented circular rims; R1465 extends full defect transport to genuine A²ds²+r²dq². The full closed-body goal remains unfinished.
+Weak48,centered324 and150-variable24-step original budgets all finish and fail; independent all-time failures and recent GLO/OSC/SP returns are retained in notes/2026-12-09-further-tilted-and-whole-map-returns.md.
+RET41a shares completed file identities only, with exact80384B offline restoration. Native publisher records all NFF README-read heads as well as the last successful pull; own workflow change stays in this task's log.

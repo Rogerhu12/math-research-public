@@ -122,3 +122,50 @@ Indeed \(U\cdot\nu=0\), \(T\cdot\nu=-A\cdot\nu/r\), and differentiating \(X_q=rT
 Since \(|\alpha|\le1\) and the actual normalized Gram matrix is at least \((1-\eta)^2I\), conjugating by its inverse square root proves (1).
 
 This proof is algebraic and uses absolute integrals. A small projected collocation residual, a midpoint-only return, or a finite set of q samples does not bound \(\rho,\rho_1\) on the whole domain. Any application must pay those continuous residual bounds, the four actual initial defects, and every required physical seam separately. The result adds no completed closed family to the current task.
+
+## Extension to a genuinely nongeodesic orthogonal material metric
+
+The same transport argument applies to one fixed metric
+`g=A(s,q)^2 ds^2+r(s,q)^2 dq^2`, with A,r>0.
+Put kappa=A_q/r and p=r_s/A. Use the actual orthonormal evolution
+
+U_s=-kappa T+A ell N, T_s=kappa U+A m N,
+N_s=-A ell U-A m T, X_s=A U.
+
+The prescribed angular connection remains
+U_q=pT+rmN, T_q=-pU+rnN, N_q=-rmU-rnT.
+Define B,C,D as its three actual discrepancies, and J=X_q-rT.
+The complete unprojected residuals are
+
+M=A ell_q-2r_s m+A_q(ell-n)-r m_s,
+P=A m_q+r_s(ell-n)+2A_q m-r n_s,
+Z=Ar(ell n-m²)+p_s+kappa_q.
+
+The actual curvature of the reference metric is -(p_s+kappa_q)/(Ar).
+Direct differentiation, with no division by a principal curvature, gives
+
+J_s=A B,
+B_s=-kappa C+A ell D-ZT+MN,
+C_s=kappa B+A m D+ZU+PN,
+D_s=-A ell B-A m C-MU-PT.
+
+Thus Omega=Rᵀ[B C D] is still skew, and its equation is a rotating homogeneous transport plus axial forcing (P,-M,-Z). Let rho=norm(M,P,Z), rho1=norm(M_q,P_q,Z_q), mu=norm((Am)_q,(Aell)_q,kappa_q), and h=norm(p,rm,rn). With the same actual initial defects as in the theorem, use
+
+w=w0+integral rho,
+z=z0+integral (w mu+rho1),
+a=|J0|+integral A w,
+b=|Jq0|+integral [|A_q|w+A((h+w)w+z)].
+
+All integrals are from0 to the current nonnegative s, with suprema in q/time when uniform conclusions are wanted. They bound |Omega|,|Omega_q|,|J|,|J_q| in the same axial/operator conventions. In particular eta=a/r<1 gives immersion and all normalized Gram errors <=2eta+eta².
+
+There is one new curvature term. Set
+
+e=|kappa|eta/A,
+c=(w+|p|eta)/r,
+d=w/r+b/r²+|r_q|eta/r².
+
+If C0 is the norm of the formal shape matrix [[ell,m],[m,n]], then the actual principal-curvature norm is at most
+
+[C0+(e+d+sqrt((e-d)²+4c²))/2]/(1-eta)².
+
+Indeed the actual normal annihilates U and has |N_actual dot T|<=eta. In X_ss/A², the additional tangential component is -kappa T/A; it contributes at most e. The other two errors are c,d as above. The symmetric nonnegative error matrix [[e,c],[c,d]] has the displayed maximal eigenvalue. This extends the preceding whole-residual result to a physical A(s,q), rather than treating A as a cosmetic reparametrization. It remains a conditional estimate; no zero-radius pole, unproved residual bound or closed-body certificate is supplied.
