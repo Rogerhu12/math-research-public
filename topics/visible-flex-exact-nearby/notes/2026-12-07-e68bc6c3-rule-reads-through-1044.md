@@ -178,3 +178,7 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 20:49:53.196053Z实际pure148654330640到edf195c0c138b5e4dfba78b7315aee33f5687702；双规原同，root亲读。之后amp单次CAS无写入，立即触发后续pure，并在native恢复后于20:57:14.608845Z重建blob:none浅partial clone、actual pull --rebase到539223029fdef812abc8680e51bddb69009f1886，两规原同。全谱48399009251三真实pull已由root逐日志亲读：sn20:33:32.250465915Z、ns20:33:39.105670404Z同6d7dc27075e2b2d2ff16eee2c14debef810ecb05；join20:44:37.210037620Z@78f84f30d178f2b434943fa1387fbd6033eddf30，双规则blob不变。新K′两号已证但ordinary/Z完整S价格未闭；完整正文与源保原逻辑，紧支158阶两核只是新测量输入。
 
 原生actualpull 2026-12-09T20:58:43.586450+00:00，origin/main 49258dae403bbc28fb3ac3aac70b2861c4366d55；local rebased HEAD 49258dae403bbc28fb3ac3aac70b2861c4366d55。两README逐blob核原同，无新差异。
+
+root亲读全19396B band源及27B最后det下界差异，最终19423B/ed7a21026ff36fd36a3ff45a5ba6eb95e8c671385a724a2a56af46bbde448bf5。读取R608 analytic physical parameter columns与R618 continuous radial flux原正式，h8是原连续355真解；不重证已登记Codazzi。新reader保持原18元/210片、三M的h高低独立、原q两轴和真实F体L²，不将弱e残差升级L²。amp CAS后pure attempt50状态startup_failure/无job；原生20:57 partial pull和20:58再pull已实际接续。
+
+原生actualpull 2026-12-09T21:02:42.627784+00:00，origin/main 5ad28a24f4857dcab2c148e74fdfb8171d901f55；local rebased HEAD 5ad28a24f4857dcab2c148e74fdfb8171d901f55。两README逐blob核原同，无新差异。

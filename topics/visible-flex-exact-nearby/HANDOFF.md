@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T20:58:43.586450+00:00。未完成，继续闭题。**
-[完整20:33交接](https://github.com/Rogerhu12/math-research-public/blob/e158bc80664c4e3b3fc4243d3346a07ebafc506e/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保已证结论、原输入/失败及递归历史，9822B、blob82e6cd0c774648c2922badc415da3efa29ecba17。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[实际台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据；科学源/证明和旧状态全文均保Git历史。
+**Astra-exact-e68bc6c3-20261206；2026-12-09T21:02:42.627784+00:00。未完成，继续闭题。**
+[完整20:58交接](https://github.com/Rogerhu12/math-research-public/blob/eff1370689409508dcf41af1eb2d9fcc24a1dd52/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证结论、原输入/失败与递归历史，9921B/blobd0824c9a65b0a80c4ad54056b71c2c6bf363a721。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:58:43.586450+00:00@49258dae403bbc28fb3ac3aac70b2861c4366d55**（origin/main；local 49258dae403bbc28fb3ac3aac70b2861c4366d55），两规原同；下次≤21:58 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T21:02:42.627784+00:00@5ad28a24f4857dcab2c148e74fdfb8171d901f55**（origin/main；local 5ad28a24f4857dcab2c148e74fdfb8171d901f55），两规原同；下次≤22:02 UTC。
 20:02已重建真正partial clone；四份旧execution全记录以a32accec固定Git对象索引，未动科学源/输入/证明，当前树净省186034B（不含新增台账）；读法及各SHA在索引。
 
 
@@ -32,8 +32,8 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 [c=1e−8全原B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)c127bb40、receipt aa6bc5a4；run48342800994/j148513237001/art16313616561全24lower/原upper/完整terminal过，原unprojected/rank2负计数8773827=半维，lower50588/upper50585。原355全连续径Z/真两帽mean/16ηκ双gauge，**B4逆≤1e8**、两原source reserve保。
 [同原两测试/全状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)5de0c73f、最新1089fcda：¼R623强源实过，a<2940016.551、旧p<.034803794、|Sξ|>.00547921447066；产品逆<5.495434e8/held<5.499637e8。指定原Gauss whole unheld<7.104796e−10、held<7.158933e−10；不要换源定义。
 两个完整q的H1投影<5.078041e−10，非38..46整带；q主能量257..354、Gram≥57.19330967I。原W联合||DΠ6u||²_W+β^-1||(Zu)′||²≤(Γr+Aγcr)²，β2955.1410513、Γr6.035906e−14、Aγ.068610431、cr2.241002e−20；未知Z′<3.281192e−12，校准后unheld<3.299828e−12/held<8.713446e−12。3035/3080不在held3142..3158。
-全局4×4实run48375981939/j148560696652/art16320791449，源f3bc872e，含4118jumps/metric/polar的两q二次价5.981878e−14/5.653053e−14，规范后7.441841e−15/7.226433e−15；仍未达原2.6e−18门，不重复旧W/Z对角结论。
-**c=1e−6新两面48片run48370656076仍真算**，位移2.13e−6、maxparallel6；源c55c4ec0/reader e249301b/wf50ff4e56，原默认不动。20:53实43/48工件（24lower+19upper），30条分页非全48。未获新gap；只s=c时rank2结论能作全补逆，s>c须另补有限块。
+原全局4×4 run48375981939/art16320791449及全jumps/metric/polar已存同状态正式；两规范价7.441841e−15/7.226433e−15，未达2.6e−18门。
+**c=1e−6新两面48片run48370656076仍真算**，位移2.13e−6、maxparallel6；源c55c4ec0/reader e249301b/wf50ff4e56，原默认不动。20:58实45/48工件（24lower+21upper），30条分页非全48。未获新gap；只s=c时rank2结论能作全补逆，s>c须另补有限块。
 
 ## 完整局部弱测试与非线性
 
@@ -42,7 +42,7 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 原18元typed/raw弱源run48379272680及真F复价fcabbd54/177d3e14保原；[全18元weighted角返](notes/2026-12-09-e68bc6c3-R633-the-weighted-angular-returns-of-the-two-material-tests.md)新成，全部214真径片、8192角/原355及完整Ca残差。3035两q<100.688617/113.933607，3080<126.828637/96.563474；两九元窗max100.688617/113.933607和144.645940/104.155247。保原真实raw、F差加1.885e−9；这仅q的角返，不能赋给h。Ca(de)/potential/第一测试仍另付。
 [第一跳修复与原Π方程](results/R633-the-jumps-in-the-first-compensated-test.md) **a32accec/fa87a69c**：原16节点J全保，真修复ψ及C_aψ均H¹；另付source修复volume、h自身角返，不把q返或whole N_A误赋完整ΠLh。
 [同g平滑测试](notes/2026-12-09-e68bc6c3-R633-a-smooth-first-test-for-the-fixed-raw-material-operator.md)原18格/210片、36极薄袖全付。真A/真C_a不改，只试场以αŨ代αU；全R628线段∂τ(αŨ)<579.713/63.341，真实差L²<3.829e−7/6.088e−7。whole |∫L_Ah δw|两q<1.445868e−18/1.426243e−18；Hχ内部系数2、Wχ系数1和外Taylor因子仍按原式。主ψ范数/投影完整source/其余项继续，未证uniform球。
-原F×真C²V共13836片/1940元；F−Fb必须加Fb1.885e−9，两贵元体价<5.373470e−15/5.504109e−15，全域约6.8e−12。
+原F×真C²V全13836片/1940元完整价格在全状态正式；Fb1.885e−9必加。新h-return源保18格全真实角返回、两轴主测试/导数、q高低带Gram和独立N的L²钟，结果待实跑，未假h高带小。
 原V1/V3 f4165cc9的完整纯二/三/四尾仍有效；hard/高/ηκξ/phase混合另付，全部数值见上链完整H。
 
 ## 同新闭C²高场的全后验与最后同族
