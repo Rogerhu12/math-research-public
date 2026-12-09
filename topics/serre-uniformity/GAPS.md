@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-coefficient-prime-contacts-on-one-full-original-two-prime-cartan-level**（已证明）：[完整证明](results/R2119-the-coefficient-prime-contacts-on-one-full-original-two-prime-cartan-level.md)。同一原E的两大p,ℓ余mixed cubic plane，N=pℓ及真实自身vj/3=m_r≥4/3，τ_r=1/(r²−1)：所有r挠根对距恰τ_r，WPT误差m_r+τ_r迫唯一近邻深ε_r=m_r−1+τ_r>τ_r，并以group-law唯一性证完整群同构。i^12非Fp首残中心化子保证所运ζ₃在真实C_r，对端prime-to-r因3/6惯性亦在真实C_s；两部分合成整个N挠图，允许r部全部约化为0。只需两个char0预选非零minor，所有places按两真实同时逆向pair总计给G[(εp logp+εℓ logℓ)+X_N/3]≤2C(H,d)，d≈N/√2,G=(d−2)/4。故任η>0有效H≥(1/(2√2)−η)NlogN，新增覆盖整J，非整J旧pole界更强已明标。补入旧q|N被删贡献但不限制H上界、不制造第二同χ向量或绝对一致性。
+
 **R2119-a-three-term-descent-and-the-exact-first-ray-conductor-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-three-term-descent-and-the-exact-first-ray-conductor-of-the-original-eisenstein-comparison.md)。任原K=M、E[p]≅A_d[p]，c=−1728d²/ΔE真实满足12|vp c，故A_c自身p良好超奇，common2p两Cardano候选同一符号须在每个系数p有3|vp(z±1)。三个真实eta标记按CM三单位整投影后真降到固定D=Q(PA₁[p])，χ首formal grade非零且每个真pole局部p^t可除，无root/导子/ω/秩门槛。L_t=M(A₁[p],A_c[p^t])上原e-point division群恰O/p^t，所有p位全歧、其他位未歧、全部原pole皆全裂，conjugation λcχ⁻¹且与M^ab不交。残余首跳恰b=p²−p+1，射线模∏w|p w^{b+1}可替旧粗模。其η等型最深unit像维≤1；真比较迫固定线D(c,p)维1且不含于全部真实pole prime类span，即使普通classgroup/MW秩任大仍为有限明确检验。只在旧有效negative-sign multiplicity-one范围，整个tower进一步仅由c,p决定。未证明任原pole必覆盖此线，未得绝对界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-same_index.md](notes/2026-12-08-GAPS-before-same_index.md)；未付量词均保留。

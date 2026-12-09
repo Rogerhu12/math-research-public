@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：ownprime_fullN
+
+**R2119-the-coefficient-prime-contacts-on-one-full-original-two-prime-cartan-level**（已证明）：[完整证明](results/R2119-the-coefficient-prime-contacts-on-one-full-original-two-prime-cartan-level.md)。同一原E的两大p,ℓ余mixed cubic plane，N=pℓ及真实自身vj/3=m_r≥4/3，τ_r=1/(r²−1)：所有r挠根对距恰τ_r，WPT误差m_r+τ_r迫唯一近邻深ε_r=m_r−1+τ_r>τ_r，并以group-law唯一性证完整群同构。i^12非Fp首残中心化子保证所运ζ₃在真实C_r，对端prime-to-r因3/6惯性亦在真实C_s；两部分合成整个N挠图，允许r部全部约化为0。只需两个char0预选非零minor，所有places按两真实同时逆向pair总计给G[(εp logp+εℓ logℓ)+X_N/3]≤2C(H,d)，d≈N/√2,G=(d−2)/4。故任η>0有效H≥(1/(2√2)−η)NlogN，新增覆盖整J，非整J旧pole界更强已明标。补入旧q|N被删贡献但不限制H上界、不制造第二同χ向量或绝对一致性。
+
+根完整读22250字符三段并回读immutable blob72403992等预期Git SHA与22284bytes；旧aab82b1 §2 Moret–Bailly good-model finite-flat lattices与§3全部colon-I^b/Smith亲重核，无N为localunit或各点specialization不同前提。最邻根以Στ=1亲付损失仅1；group matching非Lie推断；other factor inertia、full N section、两fixedminor allplaces归一及G系数逐项核。旧2e19478 §4仅u>2a，不重记；H≥NlogN新增为integral支，非整旧H≥3Nlog(2N−1)更强。一般c前稿8afa83c已推成并逐字核；原最高层necessity仍研究中。
+
+本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
