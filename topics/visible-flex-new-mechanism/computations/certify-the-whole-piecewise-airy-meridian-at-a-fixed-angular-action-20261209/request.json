@@ -1,5 +1,5 @@
 {
-  "source_commit": "7406a2985ec70f5b5b0e560f85ff8ee1deaf163f",
+  "source_commit": "216d9f804f10c0a7982ddc9cd0f78ae3ea1e8a64",
   "knots": [
     "0.0000000000000000",
     "0.063621641322339245",
@@ -86,12 +86,13 @@
       "-11.786412868695393"
     ]
   ],
-  "steps": 8,
-  "order": 7,
+  "steps": 28,
+  "order": 9,
   "radii": [
-    ".000002",
-    ".0000003",
-    ".00000005",
-    ".000000008"
-  ]
+    ".000000003",
+    ".0000000005",
+    ".0000000001"
+  ],
+  "only_finite_misses": true,
+  "parent_sha256": "5fc6a4ab951a56e4da1a611d1c5fe8282eca817adf2974ffedaefa7d2108a572"
 }
