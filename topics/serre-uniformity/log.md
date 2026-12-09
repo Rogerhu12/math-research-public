@@ -258,3 +258,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：root核real/anti-real下降的整性、两个own-p精确指数、所有允许q在实域全裂与频率±配对；AM–GM范数指数逐项算清。已读Katz1987 Th17/19/Cor20/Rem21，平方pullback保持connected SL2，Sym^j的最高break≤3不随j增大，GOS给H_c1≤3(j+1)，log上界一侧正则化无需小共轭下界。先前p59结果只作实例，不扩扫描。
 实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T22:03:20.255568+00:00 actual git pull --rebase；public 已读a38bd02452922f83508136ac8d26be8c54216201；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 22:05:02 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-ordinary-double-points-marked-by-the-original-cartan-torsion.md完整证明及接续记录同步。
+同一原反等距Cartan图的genus2 Jacobian，经补同源u到E²：统一大p后像恰有p²−1个普通节点，全部非挠，{±节点}与原ker(u)\{0}/±真Galois等变，故其Kummer标记有同一实际Cartan域mod±的剩余域。Baker–Poonen+已刊GGK对C³差像deg≤768给三点torsion packet差阶的一致界，再由Merel和原K上椭圆子簇/商排三重与相切。任有限秩Γ内节点满足2#nodes≤c(2,2)^{1+rankΓ}，原标记张成秩≫logp；同域上各实际δ扭的秩和同受下界。变化域/节点秩没有上界，未排G1。另校正Gao–Gu的Q(i)-simple分支并保留其高度条件，三新预印本不作证明输入。
+核验与边界：root已读Baker–Poonen Theorem2/Cor3、GGK Theorem1.1作者版及已刊条目、Merel开头corollary。核theorem-of-square度768、所有torsion tuple的Ueno排除、原K(T)绝对度≤2B与同源椭圆kernel/image；核theta交数2、无切线/三点及真实Cartan stabilizer。额外rank估计在自身principal theta deg2上应用，未对增长度像直接使用固定常数。单独修正显示公式$$；完整源边界保留。
+实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T22:05:09.645813+00:00 actual git pull --rebase；public 已读23915928034c7680caa902942738f0d87e5ba78b；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
