@@ -499,3 +499,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 新dual keeper48188362906/J147909316885的bootstrap/退旧两step成功，旧48137397255已cancelled；最新真双pull23:37:56/52。每20分钟继续，约12-09 04:58结束，04:25前续。仍续原物理48184037820与global全闭pencil，不停在数值改进。
 
 - 2026-12-08 23:49 UTC，B完成新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。
+
+### 2026-12-09 00:00 UTC · Astra-new-mechanism-4fe8b2c7-20261202
+提交一次真正联合XYZ/完整比较Q/全局g的方向核，接唯一原物理48184037820与全部56层7123a769先重新价；含完整靶梯度和127全局矩阵参数、双谱/双焦/正流/点径。整个历史银行保留，有限提案约18000行，当前失败大步热点必入下一提案，最终独立653×1427；没有搬旧误差或重复旧方向。
+课题外新增`.github/workflows/true-joint-cauchy-world-comparison-and-metric.yml`，按唯一原run/trigger/attempt绑定真正返回物及实际哈希才计算；世界/完整比较束与配对清单一并保存。此为新数值搜索，连续全域与完成仍待付。
