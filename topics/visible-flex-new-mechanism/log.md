@@ -236,3 +236,5 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 
 2026-12-09 15:54 UTC，第10物全域reach≥1.01、D0<10.098881，5848余足0未决。48341480182/J148436824316/art16302204395。另27物独立log .168062、焦1.009638。[全文](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。
 - 2026-12-09 [真实高余经长固定g与同一下壳](results/R940-one-high-excess-fixed-harmonic-metric-has-a-thick-realization-with-the-same-shallow-stationary-shell-as-the-moving-cap.md)。完整参照D<3.35、reach≥.34；同132物/同68992足完整谱由低高靶峰911改为[.370712,2.429635]，实际物形余门分开。
+
+- 2026-12-09 16:02 UTC D。48341458566全位置模改形及48342509115单一共享正张量价格均入[同物结果](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。已证等面积厚母及改变的96/256物独立误差分别.687907/.685564，正在以实际正材图续。
