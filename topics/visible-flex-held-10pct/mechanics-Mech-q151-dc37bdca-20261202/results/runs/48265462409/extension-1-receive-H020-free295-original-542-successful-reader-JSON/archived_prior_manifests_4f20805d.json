@@ -1,0 +1,8 @@
+{
+  "source_commit": "fa77d4fbbf851e1c99e6ebd2095d4b46afa540bd",
+  "retained_current_manifest": "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199628198,
+  "registry_sha256": "c43b0b468f066db37208fdedd742eafcd9adf7f0c9ef99ed73b0ac2696d4b14a"
+}
