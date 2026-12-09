@@ -147,3 +147,17 @@ Only whole source path/SHA256 pairs are shared; all558 role names and scientific
 | fixed-fejer-R723-compatible-complete-same-field-phase-mesh-delivery.json | 46088 | 93843cc1a0250cb066e10852cb072fbc4099f65bd0f334f04a6adb101517798d | 69bab843fed03a678a65a107e81255332ebe9644 | 29104 |
 
 Document saving64845B minus reader growth1013B and table growth1748B gives62084B net before this note. No scientific values or code bodies are encoded. A consumer naming a whole original document must receive that document after ordinary restoration and verification of the full identity above; all preceding restoration layers and archive-role dependencies remain intact.
+
+## Five further reviewed source identity maps — R1504
+
+Only whole source path/SHA256 pairs are shared. All484 role labels, all scientific numbers, all scripts and all budgets stay literal. Thirteen reviewed whole-file identities extend the unchanged455-row prefix to468. The49 old/new affected families pass the actual ordinary-reader V8 checks for full original text, byte length, SHA256 and Git identity. Native checks cover58 current documents and61 historical stages.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| N4096-original-reference-envelope-ready.json | 23640 | b78cbd858c5fdb12982c7bbb177eb20e208909bb028b477d7e232b17068c5aa9 | f0c491fb9ae3298384cb67950884d45348326472 | 20047 |
+| fixed-fejer-upper-source-locks.json | 22992 | 3e2a02873c1e11d7cdbd3b4d017113a1f760159fda87139fe08aba4fd713fafd | 60d94e9a2df4c81872e960cedb2f1b2f03705900 | 10259 |
+| fixed-fejer-meridian-method-binding-repair-complete-delivery.json | 25374 | 544224161b202b8cebbd475a0c3f31655661d5763645ea46652a8e4056a56ec7 | 1edc1fdb6155b6b1c7ed1582179ce0972b0e2195 | 24819 |
+| run09-public-reference-analytic-frame-v2-complete-ready.json | 93108 | 2ea114b413037b9c54508d4fbf21423abefee7dc73c69a54efc57259aecb1a9f | ea2d22f86cbc9be5152de5cc31c10b637e09ed38 | 86482 |
+| run28-R729-explicit-final-complete-binding.json | 75204 | 3849cd8710b4709ec8b5b2d80a81c6ee9d8e9213c460300c5859b7779d60be4c | a5daf1566e96b25298205e5e40728d9c2ddc2da5 | 42726 |
+
+Gross document saving55985B minus reader growth1262B and table growth839B gives53884B net before this note. Both modules remain below100000B. The separately examined pretty-printed r725-fixed-cutoff-complete-seed-source-delivery.json is unchanged; its four identities do not justify altering any formatting or scientific literal. Earlier whole-document restoration stages remain intact.
