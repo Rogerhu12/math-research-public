@@ -1,0 +1,22 @@
+{
+  "input_proof_commit": "ea2f520fb214233fc3bf3b5ec2932442940305aa",
+  "waist_parameters_from_commit": "6b47a81610d404fd5422a07df6512d7b41808823",
+  "material_change": "compact supported exact generating function on the entire normalized cap area cylinder",
+  "construction_area_target": "21.40",
+  "grids": [
+    {
+      "n": 88,
+      "ns": 950,
+      "nu": 120,
+      "nv": 141
+    },
+    {
+      "n": 144,
+      "ns": 1850,
+      "nu": 208,
+      "nv": 213
+    }
+  ],
+  "fixed_polar_radius": "0.10",
+  "physical_adjustments_this_run": 0
+}
