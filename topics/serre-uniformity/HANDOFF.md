@@ -31,3 +31,15 @@ root逐式审共同号的三类有限惯性、Schmidt §1.1/Th3.2.2、exact-divi
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际pull --rebase：2026-12-09T20:59:19.728613Z 已读 eff1370689409508dcf41af1eb2d9fcc24a1dd52，公根/题README blob逐项核对无变。全层Sturm已推c3b0345c4b91440b2e1e4910ef10adca7b544f50且全部文件审计一致。接着发布Hasse新增虚单位行并审Frobenius及全W类群生成稿；G12共同单位与全局原p排除持续。
+
+## 本次完成：hasse_actual_virtual_rows
+
+**R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field**（已证明）：[完整证明](results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md)。原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
+
+root全文核Hasse后的真实Frobenius平方、valuation/class exact sequence、Kummer条件纤维独立性、strict p局部normal-basis模及其他浅极行数。示例q族不是全旧门兼容族，已在证明开头写明R15限制，不计G1新增覆盖；有限同零列仍可能存留，必须继续原输入。
+
+本次实际同步：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+本次Hasse定理只登记实际F及指定真极上的新约束；p≡13 mod24示例没有支付R15的cube numerator，不计已通过旧全部门的G1消费者。AL已推18428b894c8ea8c2bc192af41d645c41c75d3c58且逐文件审计一致。height新稿真极Frobenius28dc656ef08b92b4f5720d55c59a664cdee42210及整个W ray生成52e777b59a66fb4587968633b93c5c00b6b57ff7待独审及合并own-p类型，继续争取全W界与Hasse零值窗口接合。

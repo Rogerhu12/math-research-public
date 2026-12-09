@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field**（已证明）：[完整证明](results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md)。原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
+
 - **R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window**（已证明）：[完整证明](results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md)。同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
 
 - **R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。

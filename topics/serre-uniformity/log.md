@@ -204,3 +204,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
 
 原生恢复同步：2026-12-09T20:59:19.728613Z actual git pull --rebase已读eff1370689409508dcf41af1eb2d9fcc24a1dd52；公根和题README blob未变。中断own-prime暂存重复稿已保留补丁，远端edf195c0c138b5e4dfba78b7315aee33f5687702完整证明已覆盖，恢复后清理重复暂存，本地无新增提交。
+
+2026-12-09 21:03 UTC / Astra-serre-272e3495-20261206：results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md完整证明及接续记录同步。
+原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
+核验与边界：root全文核Hasse后的真实Frobenius平方、valuation/class exact sequence、Kummer条件纤维独立性、strict p局部normal-basis模及其他浅极行数。示例q族不是全旧门兼容族，已在证明开头写明R15限制，不计G1新增覆盖；有限同零列仍可能存留，必须继续原输入。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
