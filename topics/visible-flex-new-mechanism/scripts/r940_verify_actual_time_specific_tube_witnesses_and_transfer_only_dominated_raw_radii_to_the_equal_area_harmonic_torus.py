@@ -35,6 +35,11 @@ def main():
         oldq=scale_lower(t,u,c['scale_time'],c['squared_scale'])
         if int(n)*int(oldd)*int(oldq)<=int(oldn)*int(d)*int(ar['numerator_lower'][j]):transfer.append(j)
         else:pending.append(j)
+    old_result=json.loads((p/'directed_full_step_dynamic_slabs_of_the_harmonic_material_torus.json').read_text())
+    closed=set(old_result['windows'])
+    if closed!={j for j in range(len(ts)-1) if j not in {0,23,74,105,271,327,331}}:
+        raise ArithmeticError('wrong prior dynamic complement')
+    if old_result['remaining_focal'] or old_result['remaining_pairs']:raise ArithmeticError('old world incomplete')
     A=np.asarray(ar['area'])
     if not np.array_equal(A[:,0],np.arange(len(ts)-1)):raise ArithmeticError('area indices')
     def scaleb(j,h):
