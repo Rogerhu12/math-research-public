@@ -222,3 +222,5 @@
 - [三种新初形独立回真周期](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)，各自面积/直径/全初度量重付，三者独立曲率均超限。
 
 - [Physical cap 34 and its full pair of radial profiles](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). [12554 canonical boundary pairs remain after the directed Fourier pass](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
+
+- [变注册后两号真材料宏动均严格超过.32417D0](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md)，31个有向真足、两组各18个正权。另[9物控修谐模](results/R940-nine_joint_world_controls_at_the_balanced_parallel_improve_the_marked_periods_but_violate_the_independent_signed_cut_constraints.md)，1271步后独立焦/球仍超限。

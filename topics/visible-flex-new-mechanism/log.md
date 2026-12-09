@@ -126,3 +126,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 
 - [复合平行面全域正材图](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md) 全时行列式守住.7358，413时完整谱.50372至1.50862。
 - [三种新初形独立回真周期](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)，各自面积/直径/全初度量重付，三者独立曲率均超限。
+
+- [变注册后两号真材料宏动均严格超过.32417D0](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md)，31个有向真足、两组各18个正权。另[9物控修谐模](results/R940-nine_joint_world_controls_at_the_balanced_parallel_improve_the_marked_periods_but_violate_the_independent_signed_cut_constraints.md)，1271步后独立焦/球仍超限。
