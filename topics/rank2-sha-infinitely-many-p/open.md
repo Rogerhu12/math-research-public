@@ -4,11 +4,19 @@
 
 [截至R1447的完整原页](notes/2026-12-08-open-through-r1447-4eb6371501b5.md)逐字保存本次整理前的全部公式、已证输入和更早归档；原相对链接以课题根为基准。
 
+## 原标量、同一环类与已证非零输入
+
+R1475在全旧深射线把原Hamilton指数直接校准为 $D_{H,\ell}^2/n_\ell\equiv C_{H,p}b_\ell^2$；通常主部无限则 $C_{H,p}=0$，有限则其估值等于通常Sha阶的估值。$b_\ell$可取单位，且 $3C_{H,p}$为平方。须证明跨研究素的原 $C_{H,p}$非零。$k\ge3h$时正号二阶充分门已由6改为4。[原除点数指数](results/R1475-the-original-hamilton-residue-divided-by-the-point-count-and-its-mordell-weil-calibration.md)
+
+R1476–1477把原primitive系数做成可逆分式环类：惯壳类阶读取原 $A_p$，混合壳同一类同时读取它与原辅助残余。两个局部主部分量是直积，不能仅凭同类强迫非零；多个raw混合指数的Kummer独立性也不能替代减项后的原指数。[系数环类](results/R1476-the-primitive-coefficient-lattice-and-the-order-of-its-native-ring-class.md) · [混合两端](results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md)
+
+R1479已证明固定 $\pi_{1296}$ 的真实一阶角矩 $M_1\ne0$，并沿范数5的同一有理变换得到无界五进对数频率。它在非平tame分支；当前用联合2/3/5标记变换接回原 $E_{225}$，保留其他分量，不能直接将该非零角矩当作原首导。[一阶角矩与完整频率](results/R1479-a-nonzero-physical-first-moment-and-unbounded-quinary-logarithmic-frequencies.md)
+
 ## 同一Hamilton序列的两类归约、导子与除点支撑
 
 R1468保留两条轴的真实旧相位，给共同范数一端点积的 split 递推 $Z_m=S_m-s_pS_{m-1}+S_{m-2}=C_m-C_{m-2}$，其稳定极限为原 $24d\,c(M)(1-\alpha^{-2})J_w$；惯素上同一积仍读原 $A_p$。固定有理 dilog 的 Frobenius 差整性因此等价于相应原 moment 为零，适用于不完全分裂于所选 $KL$ 的全部充分大素数。R1469进一步以纯 toric 测度的平方公式及正号通常 Selmer 主猜想证明：对全部充分大 split $p$，$J_w\ne0$ 足以给 $E_{225}$ 的整个通常主部有限；全 primitive Gauss、相反 CM 型与参考 $E_{400}$ 均已支付。[双归约](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md) · [普通算术比较](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)
 
-R1470在泛端点给精确整数内容 $3c_n^2$，其中 $c_n$ 是 primitive 分子幂的全部 $\omega$ 系数之 gcd；$c_n>0$ 时对应二次序 $\mathbf Z+c_n\mathcal O_K$。逐 $p$ 深整除与原 $A_p/J_w$ 零等价。代入 $d_n(3+Z^n+Z^{-n})$ 后，真正算术 Frobenius 同时为 $(Z,X)\mapsto(Z^p,X^p)$，不是固定参数的相对变换。其复单位圆统一收敛；相对 Euler 积的水平半径损失已证发散。R1471对同一实圆分域的低指标全窗还给真实分母高度的线性下界，并保两相邻 Frobenius 系数的共轭对齐。不能再以允许分母集合的小密度推损失小。[导子与绝对 Frobenius](results/R1470-quadratic-order-conductors-and-an-absolute-frobenius-test-for-the-original-logarithms.md) · [端点高度](results/R1471-real-cyclotomic-endpoint-heights-and-the-denominators-of-two-actual-frobenius-coefficients.md)
+R1470在泛端点给整数内容 $3c_n^2$；R1478以积分值格精确保留帽根单位，区分球递推末系数 $p$ 与杀残余递推末系数1，已把 $c_n$ 改成原primitive分子本身的虚部系数gcd，无需取幂，几何次数为 $O(n^{1+\epsilon})$。[无需取幂的证明](results/R1478-the-unpowered-hamilton-numerator-and-the-two-hecke-recurrences.md)逐 $p$ 深整除与原 $A_p/J_w$ 零等价。代入 $d_n(3+Z^n+Z^{-n})$ 后，真正算术 Frobenius 同时为 $(Z,X)\mapsto(Z^p,X^p)$，不是固定参数的相对变换。其复单位圆统一收敛；相对 Euler 积的水平半径损失已证发散。R1471对同一实圆分域的低指标全窗还给真实分母高度的线性下界，并保两相邻 Frobenius 系数的共轭对齐。不能再以允许分母集合的小密度推损失小。[导子与绝对 Frobenius](results/R1470-quadratic-order-conductors-and-an-absolute-frobenius-test-for-the-original-logarithms.md) · [端点高度](results/R1471-real-cyclotomic-endpoint-heights-and-the-denominators-of-two-actual-frobenius-coefficients.md)
 
 R1473将端点改为固定 $E_{225}[q^h]$ 的全 Galois primitive 除点。除一个固定有限例外集，可能分母仅在 split $r$ 且 $q^{2h}\mid\#E_{225}(\mathbf F_r)$；原惯/普通 moment 仍保留。此支撑用了本曲线的实际 CM Frobenius。完整 Hamilton 拉回是 principal divisor，其普通 Miller–Weil 互反恰为 $q^h$ 次幂，不能替换成两已知有理点的非平凡二阶配对。当前继续原导子/分母与这两个实际 Kummer 方向的比较；无穷研究素非零仍未证明。[除点端点](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)
 
