@@ -134,7 +134,11 @@ def main():
             from r940_complete_the_larger_flat_polar_component_of_the_fixed_long_meridian_with_four_disjoint_cylindrical_ears import audit
             oldcenters=np.load(Path(sys.argv[9]).parent/cfg['stored_supports'])['centers']
             G.columns.extend(orbit_columns(G.s,G.u,oldcenters))
-            audit(G,bank,A,checkpoint,oldcenters,kc,physical.t.L,nt.L,out)
+            if cfg.get('transport_exterior'):
+                from r940_transport_the_actual_outer_world_to_the_enlarged_euclidean_component_before_applying_the_true_developable_pose import audit as transport_audit
+                transport_audit(G,bank,A,checkpoint,oldcenters,kc,physical.t.L,nt.L,out,(physical,old,prev,front,frozen_comparison))
+            else:
+                audit(G,bank,A,checkpoint,oldcenters,kc,physical.t.L,nt.L,out)
             return
         base_price=physical_price(G.world(checkpoint['profile'],checkpoint['wide_world']),G.s,G.u,A,kc,p,controls)
         if abs(base_price[:,:2].max()-cfg['restored_gram_max'])>3e-10:

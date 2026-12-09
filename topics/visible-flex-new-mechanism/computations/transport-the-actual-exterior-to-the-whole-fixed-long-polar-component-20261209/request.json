@@ -1,0 +1,12 @@
+{
+  "complete_larger_component": true,
+  "physical_parent_run": 48285150485,
+  "physical_parent_artifact": 16271974885,
+  "physical_parent_zip_sha256": "9f679a7f89979203f76238adf793b451b6cd31cb862b3a32e239e8a04192ec39",
+  "fixed_comparison_metric_artifact": 16274350178,
+  "actual_resume_member": "saved329/actual-developable-cap-and-wide-annulus-increments.npz",
+  "stored_supports": "saved329/actual-remaining-metric-supports.npz",
+  "scope": "Restore the unchanged 329th sphere. Transport its existing outer field to the larger fixed Euclidean component, continue only the small displacement of its developed face, and reprice the complete world on a new independent bank.",
+  "transport_exterior": true,
+  "first_weld_run": 48286358073
+}
