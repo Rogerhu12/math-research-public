@@ -1,5 +1,5 @@
 {
-  "entry": "both_minkowski_and_real_periods.py",
+  "entry": "genuine_joint_inside_reach_reserve.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -885,16 +885,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_diameter_by_area_neutral_gauss_supports_while_preserving_the_actual_period_return_and_its_two_endpoint_witnesses.py",
       "f00f4abbbc0d2da5c69f2dea42f5451c98ab4a52"
     ],
-    "both_minkowski_and_real_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fix_both_area_and_total_mean_curvature_before_returning_the_two_actual_periods_of_the_released_torus.py",
-      "f4dd2aadd4eacd4a44bc8d438d23f31d21359a62"
+    "register_both_after_gauss_support.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_reduce_the_full_common_metric_error_on_the_thick_released_torus_and_its_period_return_by_four_exactly_anchored_material_shears.py",
+      "d83ec287e143b0e9039bf9c1d2fbf484cb97f8e1"
+    ],
+    "genuine_joint_inside_reach_reserve.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_whole_positive_tensor_and_released_world_affines_together_with_six_exactly_marked_charts_inside_the_proved_rolling_reserve.py",
+      "f97064121ac5a9c3239c4e93d1b44c0ee0613079"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "One new complete ambient torus with both total area and mean curvature fixed before its marked period returns",
+  "subject": "True shape controls and positive common metric with six globally anchored material shears inside the continuous reach margin",
   "additional_previous": [
     [
       16261019652,
@@ -979,6 +983,10 @@
     [
       16281286525,
       "a7540bce49ef8b6aa56ed9b62d6469b1c913f38db3b7eea6de724b3ff87e4a30"
+    ],
+    [
+      16283049433,
+      "a0b379b5ec33f12cc9f4dd95b65eb81cfc1ce20532176c0894c8fd325504c36e"
     ]
   ],
   "restore_members": [
@@ -989,6 +997,7 @@
     "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
     "first_world_and_common_tensor_on_the_released_equal_area_torus.npz",
     "period_shooting_and_geometry_on_the_released_torus.npz",
-    "exactly_area_neutral_gauss_supports_after_the_two_period_return.npz"
+    "exactly_area_neutral_gauss_supports_after_the_two_period_return.npz",
+    "four_spatially_and_temporally_global_anchored_layers_on_two_saved_physical_tori.npz"
   ]
 }
