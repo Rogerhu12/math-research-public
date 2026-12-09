@@ -1,0 +1,117 @@
+name: Measure both signed closed fields and their zero-node Riesz representatives
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-complete-closed-flux.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PINS: |
+    {"sn":[["cap-wave-data-sn-0312-48177949606-1",16226162516,"f18145c14dedd5894bdb488bbcfa07bc3bdb6bef1d9dcac869b9e5bd1d16063d"],["cap-wave-data-sn-0491-48177949606-1",16225101963,"4cfba9ae52fc832534bda2828b75ba4cad7359ae7c2b14374bd74bafea58c636"],["cap-wave-data-sn-0935-48177949606-1",16225182121,"e67d41222030eb8b648285a79607751504e03952f68014d9ab8ce3e20e491d80"],["cap-wave-data-sn-0982-48177949606-1",16225271923,"a04da7d4653db011bfeb657f47e6a2b5549c62de92f906dd5fc9b3449a7df44f"],["cap-wave-data-sn-1473-48177949606-1",16226492318,"8cdfb404a300e6cd9acb056addd1dbf5ea3cb7985aa27c85dcfd8e26035a82f8"],["cap-wave-data-sn-1965-48177949606-1",16225027338,"63643ef44ebcf621a84530bebb1eaa32a7006327e2f90ac4aa58154576b32a1e"],["cap-wave-data-sn-2456-48177949606-1",16224403981,"0a029c2c2cd03701f56da9b0884ea46416b07ad8c1b559267e58ae7ffba9a131"],["cap-wave-data-sn-2947-48177949606-1",16225247381,"69e8f53d4eccaffbadca678ebeb08c9b87bca3c7cf5dc33865bf7251ab90b516"],["cap-wave-data-sn-3438-48177949606-1",16226512743,"21025e78b4cd4da03b4cf4c6e76e637cbaac0b9d3c5aee4f5c9478df85fc327c"],["cap-wave-data-sn-3930-48177949606-1",16226412911,"aac4521da83797f18a1e7dae3db0619b62b3a63682f3ea3f153cd38de12a2303"]],"ns":[["cap-wave-data-ns-0491-48177949606-1",16224668168,"db896d00d1e3dd4fe8f7e2f3902f398bda3dea4e4a1fb110c8c5c95cec97874f"],["cap-wave-data-ns-0982-48177949606-1",16224728063,"bcb1b1f57e875ae9ee4822921966f49573b5dd27d5254bfc0a1beaf067d8fa3d"],["cap-wave-data-ns-1473-48177949606-1",16226191346,"2385e79aa746aa97fb231781b4f54528e1e27102e3cb19ec9262bdb87d763c25"],["cap-wave-data-ns-1965-48177949606-1",16226392188,"e423406642473820c41fd7da50b800474c32ddb9441c8cb842f749f327ddf8c2"],["cap-wave-data-ns-2456-48177949606-1",16224273813,"3443c8f85f9d9de3e5dd52e99fe88ff440431025766d84436b4f9b195fd48ae1"],["cap-wave-data-ns-2895-48177949606-1",16226032860,"e7e05a2216b8a163abfe5fa5b566e76e7ffe277b7bca468600b442dd4e29382a"],["cap-wave-data-ns-2947-48177949606-1",16225147058,"5a3c88369faa286d15a4cb632e7da409f914d541d3b9af6fabb0738ee6b5ec2d"],["cap-wave-data-ns-3090-48177949606-1",16224733621,"43b09abdbfb8604b388f21f34c407ae731f5f62f48100f4b847c131b3c8564c0"],["cap-wave-data-ns-3234-48177949606-1",16224483952,"757ac0502a9fb097e580592fab61eddd1673109078d750cf8c41519f08b5ee92"],["cap-wave-data-ns-3410-48177949606-1",16226417663,"f9dcf99bb529acbcea485b94e5391094d570959b3915f2053217a8df3bc30d04"],["cap-wave-data-ns-3438-48177949606-1",16224563802,"754a84874707c0a6fd21b7091057c90216f416ef0ac767dc39b4465adcf82270"],["cap-wave-data-ns-3574-48177949606-1",16224683795,"bcce0aa8ed2ea335f3f865246a558dc3995a249a4be1bd0099c638c3807705fe"],["cap-wave-data-ns-3588-48177949606-1",16226233313,"b8fa8fb5b3682ef0dc6cfde4c79c6c0ff7f6d81ab30275518776ab9fe8d11de1"],["cap-wave-data-ns-3799-48177949606-1",16225898640,"fb7124caceae613a558a3221fecaac88a59bc3a4545ce8ba23924102cf98a3c3"],["cap-wave-data-ns-3828-48177949606-1",16224114792,"a7671c08e748f7ef8bfdab8dff29c3adee4e8151c576153a858b12723f12f002"],["cap-wave-data-ns-3856-48177949606-1",16224604000,"e16e6cd70439948e06123942260f4a6a537d4e11351bca9c908e2a3f312789f0"],["cap-wave-data-ns-3905-48177949606-1",16224973072,"156414e39fe4f7714f1d5456a0eeaaf73193f58b36de05fe41d4d9ef2205c137"],["cap-wave-data-ns-3930-48177949606-1",16224957924,"b39e07c7f22940efaaf937c43015c2bbb732b722e552c83b57b880fe97a50c7b"]]}
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        direction: [sn,ns]
+    env:
+      RULE_SIDE: ${{ matrix.direction }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull actual main and verify both rule files
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/material/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/material/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48324456364
+          artifact-ids: '16296387161'
+          path: ${{ runner.temp }}/material/positive
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48338339831
+          artifact-ids: '16302114188,16301868864'
+          path: ${{ runner.temp }}/material/trial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48327183170
+          artifact-ids: ${{ matrix.direction == 'sn' && '16295683580' || '16296108758' }}
+          path: ${{ runner.temp }}/material/cert
+      - name: Read the full physical current and its signed pairing with all seven low shapes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/material"
+          science="$RUNNER_TEMP/flux-science"
+          mkdir -p "$science" "$p/rules"
+          cp -a "$PHYS/." "$science/"
+          python -m py_compile "$science/r633_closed_material_flux_frames.py" "$science/r633_signed_material_zero_nodes.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$science/r623_verified_cap_synthesis.cpp" -o "$p/fft.so"
+          echo "$PINS" > "$p/pins.json"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$p/rules/"
+          python -u "$science/r633_signed_material_zero_nodes.py" "$RULE_SIDE" "$p" "$p/fft.so" "$RUNNER_TEMP/out" &
+          pid=$!
+          elapsed=0
+          while kill -0 "$pid" 2>/dev/null; do
+            sleep 15
+            elapsed=$((elapsed+15))
+            if [ "$elapsed" -ge 2100 ] && kill -0 "$pid" 2>/dev/null; then
+              bash -euo pipefail -c "$RULECHECK"
+              cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$p/rules/"
+              elapsed=0
+            fi
+          done
+          wait "$pid"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-closed-flux-${{ matrix.direction }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
