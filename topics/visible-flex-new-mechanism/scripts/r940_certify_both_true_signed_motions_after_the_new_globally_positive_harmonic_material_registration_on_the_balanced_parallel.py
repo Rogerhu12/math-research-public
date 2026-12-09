@@ -109,7 +109,7 @@ def main():
             X,N=[np.array(v,object) for v in ev(K,den,q,[])]
             x=X-ar(dd)*N if not j else L@(S*X-ar(d1)*N)
             mid=np.array([ar(float(v.mid())) for v in x],object)
-            err=sum(abs(a-b) for a,b in zip(x,mid))+poslip*ar(qr)
+            err=sum((a-b).abs_upper() for a,b in zip(x,mid))+(poslip*ar(qr)).upper()
             vx.append(mid);ee.append(err)
         pos.append(np.array(vx,object));errors.append(np.array(ee,object))
     out=[];we=[];signs=[1,-1]
@@ -121,7 +121,10 @@ def main():
         elif shi*B<C:val=A+shi*shi*B-2*shi*C
         else:val=A-C*C/B
         wa=np.array([ar(float(v)) for v in qq],object);wa=wa/sum(wa)
-        eps=sum(wa*(errors[0][ii]+shi*errors[1][ii])**2).sqrt()
+        sq=sum(wa*(errors[0][ii]+shi*errors[1][ii])**2)
+        eps=sq.upper().sqrt()
+        if not (val>0 and eps<ar(F(1,10))):
+            raise ArithmeticError(('signed interval inputs',sign,[str(v) for v in (A,B,C,slo,shi,val,eps,S,wa.sum())]))
         out.append(str(((val.sqrt()-eps)/D).lower()));we.append(len(ii))
     z=dict(union_sites=len(ids),sites_per_component=we,exact_determinant_lower='50563819036/68719476736',
            signed_over_initial_diameter=out,largest_material_position_radius=float(maxqr),
