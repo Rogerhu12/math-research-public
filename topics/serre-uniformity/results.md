@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family**（已证明）：[完整证明](results/R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family.md)。精确p37改进，不计主绝对界新增覆盖：原norm-one根u=γ^n可造一个真正coprime Lehmer pair，BHV n>30对每e|n给3e/4e/6e三种互异本原指标，落实J−1296、J−864、J−432真实分子。F=−19 class1且2/3 inert使任何异常p成为全局根；U+V√57=(8+√57)^m(151+20√57)^j、J=1728U²/(U²+19V²)的位移U²−57V²=7^m不容order3p，故全部p>37满。全族非整、无限不同J、任有限pole集可避；11上无primitive integral short/cubic c6的子族也覆盖。先前固定F位移定理已给本族某C，这里严明只消去剩余有限未知素数范围；一般G1不缩。
+
 - **R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
 
 - **R2119-all-original-levels-from-required-large-signed-numerator-contacts**（已证明）：[完整证明](results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md)。真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。

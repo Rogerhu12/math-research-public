@@ -104,3 +104,8 @@
 真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
 核验与边界：root 全文独立复算(-2,U)2=−χ(CD)、3处两个分支、真poleη_Dχ(D)、7处b0/2/>2偶及odd候选、own p inert同号、精确阈28/123<.23；实际ref模型j8000/degree2−2 twist另补代数验证。四块Q residue24、negative J高度、47 odd contact与三旧norm区分核通。只对原支持质量条件得绝对界，不称任意CRT参数为真例外表示。
 实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
+
+2026-12-09 12:54:27 UTC / Astra-serre-272e3495-20261206：results/R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family.md完整证明及接续记录同步。
+精确p37改进，不计主绝对界新增覆盖：原norm-one根u=γ^n可造一个真正coprime Lehmer pair，BHV n>30对每e|n给3e/4e/6e三种互异本原指标，落实J−1296、J−864、J−432真实分子。F=−19 class1且2/3 inert使任何异常p成为全局根；U+V√57=(8+√57)^m(151+20√57)^j、J=1728U²/(U²+19V²)的位移U²−57V²=7^m不容order3p，故全部p>37满。全族非整、无限不同J、任有限pole集可避；11上无primitive integral short/cubic c6的子族也覆盖。先前固定F位移定理已给本族某C，这里严明只消去剩余有限未知素数范围；一般G1不缩。
+核验与边界：root 10701字全文与BHV作者原PDF印页2定义/primitive exclusion、印页4 Th1.4亲读核验；αβ整数性单monic X4、gcd、primitive在每个place均unit及exact index、ramified排除、he跨位移互异逐项独核。Pell模7映射顺序已修；class1 Minkowski、0<J<1728整数矛盾、v11U2强全部短模型非primitive/c6非cube、任有限pole集规避和无限distinct J均检查。auxiliary同全文及R2100/旧Gaussian全文PASS。GAPS登记路线边界，承认某C已覆盖，不重复计主绝对界新范围；无原p扫描。
+实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
