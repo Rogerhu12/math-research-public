@@ -112,10 +112,29 @@ def main():
     final=Q(*cfg["depth"])
     rate=Q(*cfg["plateau"])
     eta=Q(*cfg["birth"])
+    ea=Q(*cfg.get("angle_radius",[0,1]))
+    ek=Q(*cfg.get("curvature_radius",[0,1]))
+    dr=Q(*cfg.get("relative_birth_profile_envelope",[0,1]))
+    greatest_rate=rate*(1+dr)
+    least_curvature=Q(249,1000)-ek
+    greatest_curvature=Q(3135,1000)+ek
     h=final/M
     hh=upper(h)
     ring0,marked=waist(N)
     kl,kh,sl,su,bl,diam=ring0
+    assert np.sqrt(diam.max())<1.42
+    # A centered primitive is minus half the integral of its tangent over a half-period.
+    displacement=P*ea/2
+    scalar_change=upper(displacement+Q(142,100)*ea)
+    if ea!=0 or ek!=0:
+        kl=np.nextafter(kl-upper(ek),-np.inf)
+        kh=np.nextafter(kh+upper(ek),np.inf)
+        sl=np.nextafter(sl-scalar_change,-np.inf)
+        su=np.nextafter(su+scalar_change,np.inf)
+        bl=np.nextafter(bl+scalar_change,np.inf)
+        radius=np.nextafter(np.nextafter(np.sqrt(diam),np.inf)+upper(displacement),np.inf)
+        diam=np.nextafter(radius*radius,np.inf)
+        marked=math.nextafter(marked-upper(2*displacement),-math.inf)
     assert np.sqrt(diam.max())+upper(final)<1.99
     lo,hi=kl.copy(),kh.copy()
     b=bl.copy(); af=np.full(N,upper(Q(1,40)))
@@ -134,14 +153,14 @@ def main():
     def add(t,rhs):
         return plus(t,times(hh,rhs))
     for i in range(M):
-        ka=rate*(1-(-i*h/eta).exp())
-        kb=rate*(1-(-(i+1)*h/eta).exp())
+        ka=rate*(1-dr)*(1-(-i*h/eta).exp())
+        kb=greatest_rate*(1-(-(i+1)*h/eta).exp())
         oldP=lowP; oldJ=lowJ
         lowJ,lowP=evolve(lowJ,lowP,ka,h)
         upJ,upP=evolve(upJ,upP,kb,h)
-        assert upP<Q(249,1000)
+        assert upP<least_curvature
         pp=upP*upP
-        travel+=h*kb/((Q(249,1000)**2-pp).sqrt())
+        travel+=h*kb/((least_curvature**2-pp).sqrt())
         weak+=h*ka/((Q(1,4)**2-oldP*oldP).sqrt())
         new_ring=int(math.ceil(upper(travel*N/P)))+1
         while ring<new_ring:
@@ -174,13 +193,14 @@ def main():
                            float(hs.min()),nmax])
     # Fixed single positive diagonal matrix, vertical weight one hundredth.
     support=down(down(hs.min()-upper((Q(1,40)+final)/100))-upper(Q(71,250)))
-    kout=Q(3135,1000)
+    kout=greatest_curvature
     # N_vertical' <= m |T_vertical| - n_min V_vertical throughout.
-    pmax=upJ/(Q(249,1000)**2-upP*upP).sqrt()
-    turn=rate*rate*pmax*final
-    sign=turn.cos()/kout-pmax*rate*rate*final*final/2
+    pmax=upJ/(least_curvature**2-upP*upP).sqrt()
+    turn=greatest_rate*greatest_rate*pmax*final
+    sign=turn.cos()/kout-pmax*greatest_rate*greatest_rate*final*final/2
     assert sign>0 and turn<1
-    assert max(np.max(kl),nmax)<4 and marked>.85
+    assert max(np.max(kh),nmax)<4 and marked>.85
+    assert hs.min()>upper(Q(1,40)+final)
     report=dict(angles=N,steps=M,weak_travel_lower=lower(weak),weak_half=upper((cut1-cut0)/2),
        max_initial_cone_travel=upper(travel),max_meridian_negative_abs=nmax,whole_positive_max=upper(kout),
        J_bounds=[lower(lowJ),upper(upJ)],Jprime=[lower(lowP),upper(upP)],
