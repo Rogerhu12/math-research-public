@@ -1,5 +1,5 @@
 {
- "entry": "rational_area_and_registered_endpoint_proof.py",
+ "entry": "anchored_positive_physical_pairs.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -800,13 +800,17 @@
   "certify_complete_areas_and_material_motion.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_bound_both_true_endpoint_areas_and_the_two_similarity_normalized_motions_of_the_direct_cartesian_torus.py",
    "c8e16032763d4ade52b673649a37387ce5fe9231"
+  ],
+  "anchored_positive_physical_pairs.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_a_globally_positive_mark_preserving_material_registration_and_true_endpoint_mean_tensor_to_the_positive_aligned_torus.py",
+   "cea5f1e5b434acaae376d54d72522708d4bf4a10"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Exact four-family time coverage of the area normalization, full endpoint tangent planes and material-relative endpoint obstructions",
+ "subject": "Use the finite geometry-passing unbowed pairs and fit a marked all-time positive material registration against one smooth endpoint-mean tensor",
  "additional_previous": [
   [
    16261019652,
