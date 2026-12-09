@@ -1,0 +1,1 @@
+2026-12-10：公私 partial clone DNS 失败；API 三规则 blob 同已记版本，私 QUEUE 原题行正确，活动 H 及最近局部证明增量读取；primary 403 后恢复。R1 八重 CM trace 与全精度 Newton 三角传输提交 0084a713cf420eaa843c999b716154ef1d52d320 并回读 blob；7 数值 trace/298 精确差分检验通过。下一步原指定低系数跨 p 非零及先权补核。两个目标未完成。
