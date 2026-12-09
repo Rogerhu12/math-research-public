@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496**（已证明）：[完整证明](results/R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496.md)。任实际M商，令 $J_*=287496$、$X=(J-J_*)/(J-1728)$、$\mathcal C=\{q\ge5:(3/q)=-1,\ v_q(J-J_*)>0\ {\rm odd}\}$。真极点在X中消去，原正奇1728接触的(3/q)=+1，故精确 $(-1)^{|\mathcal C|}=(3,X)_2(3,X)_3$。d=sf(−3(J−1728))偶且v3(J−1728)<6或d在Q3平方时，C非空。每个q5(12)的固定Gaussian曲线迹满足2P_M|a_q*、q≥P_M²；q7(12)的非零Eisenstein整数t_q=(π⁶−barπ⁶)/√−3被P_M整除，且每层p^h|π−ζbarπ，4q≥max(L_M,P_M^{1/D})²，D≤3由真实角数付。偶d行所有这些q同时在每个Q√−p分裂。无ray/秩/固定三次幂类；旧p8共同三次域范围不重计。只迫真实新正接触和共同gcd测试，任大移分子尚未受控。
+
 **R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles**（已证明）：[完整证明](results/R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles.md)。在任意变化的实际二分域 $F\subset L$，选全部满足自己的 $v_pJ>0,3\nmid v_pJ$ 的已达层积 $N=\prod p^{a_p}$。对原三标 $w_i=-1/T_i$ 令 $t_p=\max\{t\le a_p:w_1\in F^{\times p^t}\}$、$M=\prod p^{a_p-t_p}$。同一个 $B=L(\mu_N,2^{1/N})$ 上真扩张 $B(w_i^{1/N})/B$ 为普通 everywhere-unramified 商 $(\mathbf Z/M)^2$，且2、3、所有选定p和所有真实极点全split。原极点的局地类恰由同一个16生成；加根2一次消掉全部，标准二生成类不被该有理根或圆分底吞没。$v_2J<8$ 无额外前提即 $M=N$；极点处2的实际全阶也整除M。小F内另付 $a_p-t_p\le c_p+e_p$ 的普通理想类与p局地单位核损失；类数p互素且单位映射模p单射时，真pole的2非p幂或实际split-L/inert-K的有限Frobenius条件排除该层。一般大类群/单位缺陷仍无上界，未冒充绝对p界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-elliptic_source_boundary.md](notes/2026-12-08-GAPS-before-elliptic_source_boundary.md)；未付量词均保留。
