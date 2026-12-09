@@ -1,0 +1,77 @@
+{
+  "schema": "q151-H020-original-839-phase-summary-access-v1",
+  "exact_git_reader": [
+    "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355"
+  ],
+  "geometry_plan": [
+    "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+    "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4"
+  ],
+  "assembly_plan": [
+    "parameters/contact_H020_out295_K36_membrane_peak_windows_4f20805d.json",
+    "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b"
+  ],
+  "assembly_worker": [
+    "scripts/contact_H020_K36_membrane_extrema_72_4f20805d.py",
+    "dec3be968fb652f4466e4a0fbe8f11f09c488b8619545acad011d6cccb708b13"
+  ],
+  "signed_windows_worker": [
+    "scripts/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py",
+    "623d8a7171fb24d369b98fa16d693ccbe43c8e8aba779db26a973e9f8e0b3dcf"
+  ],
+  "archive_reader": [
+    "scripts/contact_source_path_inputs_4f20805d.py",
+    "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  ],
+  "archive": {
+    "run": "47253833916",
+    "case": "contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton",
+    "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+    "producer_sha256": "433719ca88c5eafab4f0bed85e44dab27206a91b0d700a8749b4da3366a31b6d",
+    "receipt_path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/run.json",
+    "receipt_sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+    "artifact_id": 15814346332,
+    "zip_sha256": "bd9414840f9fa9b09901386d0d75792a6204aa1b69139b3d7ac99e31379e1b1d",
+    "zip_bytes": 10068723,
+    "producer_plan": "parameters/contact_H020_out295_signed_phase_G5_newton_4f20805d.json",
+    "producer_plan_sha256": "8990a7b3af5fde76b56e4f0b4fd8bd3d4abac85f79607f7410be9f329af3a808",
+    "summary_sha256": "3995c1e170d8adc80d95bd3d5a0c796326311b3175167909b1f0959e15356748",
+    "detail_name": "phase_result.json",
+    "detailed_sha256": "48ab38cf80090535923646c40d8236928310f3950737b5e82ed965fe39448f57",
+    "spectrum_name": "spectrum.json",
+    "spectrum_sha256": "5dd1be1d7c2abb11ddc1ed48ad96ae51ff429371edf193a9be788355962339cf",
+    "spectrum_head": {
+      "dimension": 839,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.00047560500509386867,
+      "projected_inf": 3.141429174569055e-7,
+      "tolerance": 0.0002
+    },
+    "endpoint": "completed/883518b07b8cfb80ef0e7fb071cc5a549b2651589b3d5f5a941775124823ccb4.npz",
+    "endpoint_sha256": "883518b07b8cfb80ef0e7fb071cc5a549b2651589b3d5f5a941775124823ccb4",
+    "x_sha256": "f696e0bb1903d899ef0cc7083981f0652575c2fc96402bad3eba624a696eaf33",
+    "d_sha256": "62c388656f9a39414e842e6ace3bdf2ce914b517279d175c98dd6dbdf56d13c1",
+    "progress_sha256": "ba1c246d0509e591f9b9d9eeb2c5bf891a286c027055d746ceef371d367ace3d",
+    "h_mm": 0.2,
+    "index": 59,
+    "theta_deg": 295,
+    "direction": "increasing"
+  },
+  "original_manifest": {
+    "ref": "047f29800add3614d7678fd9a26c4ee896931198",
+    "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/run.json",
+    "bytes": 19360,
+    "sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+    "git_blob": "25a55985a6c650fe08e9cfcdbc510baadd8a3ec6"
+  },
+  "original_summary": {
+    "ref": "047f29800add3614d7678fd9a26c4ee896931198",
+    "path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/output/ritz_summary.json",
+    "bytes": 72340,
+    "sha256": "3995c1e170d8adc80d95bd3d5a0c796326311b3175167909b1f0959e15356748",
+    "git_blob": "e0e54faf416523a4b2290960373b149de92fd747"
+  },
+  "member": "ritz_summary.json",
+  "target_allowed": 839
+}

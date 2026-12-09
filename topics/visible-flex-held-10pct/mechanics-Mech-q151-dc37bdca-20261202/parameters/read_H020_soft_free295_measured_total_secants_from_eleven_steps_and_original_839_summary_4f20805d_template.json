@@ -1,0 +1,27 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_verified_total_secant_directions_and_paired_material_work_4f20805d.py",
+    "0be40d350bf5211a9ee6e8ae7bdcd57a3daf9b22813dfb347ffb068ee0aa52bb"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_new_directions_from_verified_accepted_and_rejected_total_secants_4f20805d.py",
+    "08a6fea430085d6606c607a63a83651475cb929eb8635ccc3779ad7693e0b231"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_measured_total_secants_from_eleven_steps_and_original_839_summary_4f20805d.json",
+    "abe8260f7371fdde8f84ad273cbfd09e24644abe11c95e120db7cb0a50e3ad6b"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_measured_total_secants_from_eleven_steps_and_original_839_summary_4f20805d_job.json",
+    "3e5348af092d2eff96b01e1bd318aab3b940fb1cda8defccbe81665497518e31"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "original_manifest": null
+}

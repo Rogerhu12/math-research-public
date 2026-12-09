@@ -1,0 +1,11 @@
+# H020 原839坐标摘要的定点恢复
+
+547物理续算在初始化时读取过期工件15814346332而停止，未产生新的材料积分或平衡；原11个接受步及i11的376/2218材料块保持。缺失消费是K36装配函数内部对原ritz_summary.json的一次读取，不是当前材料系数场。
+
+两份原文本在固定提交047f29800add3614d7678fd9a26c4ee896931198，路径均位于results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/：run.json为19360 B，SHA ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a；output/ritz_summary.json为72340 B，SHA3995c1e170d8adc80d95bd3d5a0c796326311b3175167909b1f0959e15356748。两件均完整读回，Git blob、长度与SHA一致，原manifest的输出签名也与摘要一致。原摘要target_allowed=839，原producer、参数、endpoint和原成功状态全部保留。
+
+[参数](../parameters/access_H020_original_839_phase_summary_from_fixed_git_4f20805d.json)与[定点读取器](../scripts/access_H020_original_839_phase_summary_from_fixed_git_4f20805d.py)只给已签K36装配函数的那一次from-import提供私有单成员视图。canonical archive模块、sys.modules和既有finepad/native-cycle别名都不改；其它输入仍走原归档读取。原member函数继续校验原bytes/SHA。交付记录明确old_zip_recovered=false、old_zip_hash_verified=false，不能称已恢复整旧ZIP。
+
+新方向入口保持既有候选、方向和材料块。当i11完成后，需要生成新方向时，才使用最多8条不同原射线上的真实TOTAL割线：每条取有完整原证据的最短正曲率拒绝步，否则取其接受步。接触与独立手指弹簧是当前真实模型，所有可选割线都核同一物理父点、方向、试点及TOTAL；资料不全的可选割线跳过。原真实配对材料功、Armijo、姿态与2e-5驻点门不改，不新增HVP或材料扫掠。原接受步和原未完成组不重新生成。
+
+这是对未驻优化过程的续算与输入修复。未取得实际新平衡和独立源/面网回执以前，报告的H020数值仍是原11步的未驻场。

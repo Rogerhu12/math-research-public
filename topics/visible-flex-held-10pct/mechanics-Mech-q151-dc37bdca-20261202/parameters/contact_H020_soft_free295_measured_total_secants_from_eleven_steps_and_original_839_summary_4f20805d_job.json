@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-eleven-steps-original-summary-and-measured-total-secants",
+  "script": "contact_H020_soft_free295_new_directions_from_verified_accepted_and_rejected_total_secants_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_measured_total_secants_from_eleven_steps_and_original_839_summary_4f20805d.json",
+    "--plan-sha256",
+    "abe8260f7371fdde8f84ad273cbfd09e24644abe11c95e120db7cb0a50e3ad6b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

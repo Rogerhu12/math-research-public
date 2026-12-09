@@ -1,25 +1,41 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 548,
+  "batch": 549,
   "jobs": [
     {
-      "name": "H080-fixed-free50-continue-47-accepted-steps-and-913-uniform-tiles",
-      "script": "contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+      "name": "H020-soft-free295-eleven-steps-original-summary-and-measured-total-secants",
+      "script": "contact_H020_soft_free295_new_directions_from_verified_accepted_and_rejected_total_secants_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_continue_47_accepted_steps_and_913_uniform_tiles_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_measured_total_secants_from_eleven_steps_and_original_839_summary_4f20805d.json",
         "--plan-sha256",
-        "f21e65add8169771b3b27db8eb4ab74e5557f1b0298bfcdba1f310dfe9132844",
+        "abe8260f7371fdde8f84ad273cbfd09e24644abe11c95e120db7cb0a50e3ad6b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--minutes",
+        "270",
         "--tile-rings",
         "4",
-        "--minutes",
-        "270"
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H080-fixed-sync-return310-after-the-532-native-cycle-continuation",
+      "script": "read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_sync_return310_actual_532_native_cycle_continuation_4f20805d.json",
+        "--plan-sha256",
+        "40c9e6d86c4054c13d3dec1dc9721cf274eb5e0240ac854fcc9129ae93db0e8d",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]
