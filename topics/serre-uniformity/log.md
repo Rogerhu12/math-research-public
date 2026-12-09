@@ -126,3 +126,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 先固定一正密度素集内任充分大p≡23 mod24，再任意finite S和局地精度，构造无穷原非CM J，真den J=q^{2p}r^pℓ^{2p}，S∪{p,q,r,ℓ}的projective p-module逐位匹配同一j8000 CM曲线、own p goodSS。三个固定二次式的Shute筛令额外T分母避1modp，再以r≈C^{-1}与ℓ的CRT全部消分母；原two-division号域Q√−2r随任大r变化，但r是负极点，Zywina分歧限制只留Qi/−2，q排Qi，实际R/Q单非零局地配对排−2，depth p同时排所有p′≠p。故全体p′>37满像，并可Faltings删有限参数避所有Q素度同源。只是原量词的无限排除族，未给全局绝对界。
 核验与边界：root与auxiliary_orbits均全文独立复核：恒等式、p先于S、odd/2处平方与p幂单位、q的实二次Kummer-Cheb、Shute已刊Th2.1全部计数假设、r/ℓ选择顺序及全分母、CM/Kummer与任CRT域交、q处两分量深度、所有其他位pairing0、所有旋转域穷尽及2p参数覆盖genus。root亲读Shute与Zywina主源。已修正额外T极点r≈C^{-1}，非r≈1；无原p扫描，无未证明满像或泛型秩替代。
 实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
+
+2026-12-09 18:48:02 UTC / Astra-serre-272e3495-20261206：results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md完整证明及接续记录同步。
+四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
+核验与边界：root亲读并逐式复核Ward符号、全部坏素归一化、p∤L、signed根深度及三平移sigma恒等式；primitive权向量保证dlog非零，良约化模型上Taylor深度与循环三元计数均完整。h≥2首层恒零行未由本篇排除，交下一消费者；无原p扫描。
+实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。

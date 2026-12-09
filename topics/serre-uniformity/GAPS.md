@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-sieved_three_poles_all_rotation_fields-d45f90280742.md](notes/2026-12-08-GAPS-before-sieved_three_poles_all_rotation_fields-d45f90280742.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_second_coefficient_digit-7ee71a63f2b1.md](notes/2026-12-08-GAPS-before-mordell_second_coefficient_digit-7ee71a63f2b1.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons.md)：先固定一正密度素集内任充分大p≡23 mod24，再任意finite S和局地精度，构造无穷原非CM J，真den J=q^{2p}r^pℓ^{2p}，S∪{p,q,r,ℓ}的projective p-module逐位匹配同一j8000 CM曲线、own p goodSS。三个固定二次式的Shute筛令额外T分母避1modp，再以r≈C^{-1}与ℓ的CRT全部消分母；原two-division号域Q√−2r随任大r变化，但r是负极点，Zywina分歧限制只留Qi/−2，q排Qi，实际R/Q单非零局地配对排−2，depth p同时排所有p′≠p。故全体p′>37满像，并可Faltings删有限参数避所有Q素度同源。只是原量词的无限排除族，未给全局绝对界。
+[本次完整消费者](results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md)：四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
 
 ## 2. 仍须证明的原命题
 

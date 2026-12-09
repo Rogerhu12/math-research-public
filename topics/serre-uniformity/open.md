@@ -8,23 +8,15 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-mordell_second_coefficient_digit-949482061830.md](notes/2026-12-08-open-before-mordell_second_coefficient_digit-949482061830.md)；未付量词均保留。
+
+**R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index**（已证明）：[完整证明](results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md)。四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
+
 **R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons**（已证明）：[完整证明](results/R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons.md)。先固定一正密度素集内任充分大p≡23 mod24，再任意finite S和局地精度，构造无穷原非CM J，真den J=q^{2p}r^pℓ^{2p}，S∪{p,q,r,ℓ}的projective p-module逐位匹配同一j8000 CM曲线、own p goodSS。三个固定二次式的Shute筛令额外T分母避1modp，再以r≈C^{-1}与ℓ的CRT全部消分母；原two-division号域Q√−2r随任大r变化，但r是负极点，Zywina分歧限制只留Qi/−2，q排Qi，实际R/Q单非零局地配对排−2，depth p同时排所有p′≠p。故全体p′>37满像，并可Faltings删有限参数避所有Q素度同源。只是原量词的无限排除族，未给全局绝对界。
 
 **R2119-the-whole-composite-mordell-index-and-the-spacing-of-all-its-divisors**（已证明）：[完整证明](results/R2119-the-whole-composite-mordell-index-and-the-spacing-of-all-its-divisors.md)。对四条裸原列B_m=Z^p>1，统一大p下m=a或唯一d19,m=2a，(a,6)=1；在整个a上重建同一非CM F_a[6p]≈A_d[6p]。固定辅助位若为Tate，p必除非零范数Norm(a_l(f)²−(l+1)²)，先统一排除，故不循环预设分母素因子同余。所有u|a同时D_u≡1，即使B_u非p次幂；短区间稀疏和四约数等差步长h给log p≪_d h²。因此每个固定h、起点及素因子支撑均可变化的指标族只有有限真完幂；如(z+1)(z+7)(z+13)(z+19)、z≡0 mod6。旧R1343的SF.1随同一真标记转移至裸列，P⁻(a)≫p^η (η<.1738)。R1605整点表、固定整除指标有限性均只引用；不断增长的单素指标仍留。
 
 **R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index**（已证明）：[完整证明](results/R2119-the-quadratic-period-in-the-actual-reduction-order-class-of-each-mordell-index.md)。引用R1605已证明的完整整倍点表，不重计该结论。原素指标r、实际约化阶t≥3与s≡±r (mod t)、(s,6)=1、s≠±1满足 p|D_s^{12E}−1 且右侧非零，其中 E=(p−1)/gcd(p−1,(r²−s²)/t)，故 E≳log p/s²。消费同一原Eisenstein下降给出的s=−1±6n₀：全有效窗口E≳log p/W₀²，r/p=o(√log log p)时E≥(log p)^{1−o(1)}；SS时去除t至多损失因子2。这约束r−s与r+s共同吸收p−1素因子的程度，不预定固定小指标；小交叠情形仍保留。
-
-**R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime**（已证明）：[完整证明](results/R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime.md)。把前条量词强化为：一个固定正密度素集中的任p>P₀先定，再任意选finite S（可含全部v≤F(p)、v1modp）及有限torsion精度；仍有无穷原J、den=(qℓ)^p、无Q素度同源，全部所选位精确匹配同一CM参考，K=−2却由真实配对排。固定辅助curve V(t)=W(h)与p无关，V的degree24几何Galois惯性(3,4,2)，Wdegree10且1/4上有simple原像使拉回满monodromy；Weil给全部大v局地解。令ℓ≈4/q直接给Z=(L/q)²，无需v处p-power满射；两prime CRT交域仍有效，即使其度含p。
-
-此前完整页面保存在[2026-12-08-open-before-original_minus_two_prescribed_local_obstruction-26cb0332d2fa.md](notes/2026-12-08-open-before-original_minus_two_prescribed_local_obstruction-26cb0332d2fa.md)；未付量词均保留。
-
-**R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve**（已证明）：[完整证明](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)。对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。
-
-**R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime**（已证明）：[完整证明](results/R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime.md)。把固定j5,v1的finite例外全部清掉：四原Mordell曲线对每个实际p>37均不可能同时[5r]G=±G及D_5r=D_r=1。故ordinary的完整period类与SS的5r≡±e_u modp²−1全部为空，不只充分大p。四个固定division resultant完全分解后，d19/43因子皆小或在原CM域分裂；d67/163仅余四factor，gcd各强制唯一原J，其good模型有显式点P满足[p+1]P≠O，违原own潜超奇异。完整58素数递归Lucas/试除、4gcd和4点乘证书均根独立精确核。
-
-**R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres**（已证明）：[完整证明](results/R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres.md)。原四条真正单指标的新排除：任(j,6dv)=1、(v,6)=1，若[jr]G=±[v]G且D_jr=D_v modp，则logp≤C_d j²(j²+v²)，无B_v>1前件。覆盖jr在全部period/reflection的±v轨，含v=1原整点盲区及任大r/p。各好ℓ的pure central−I使Sah消H¹，原Q生成元的Kummer在全j-torsion场仍满，j²除点为一个轨；degree j²−1的f_j不能全等D_v，真实非零norm及有效height给界。j5,v1四固定resultant已精确复核；d19剩余四素因子全在Q√−19分裂，因此这些原同余类对每个p>37都排除。
-
-**R2119-short-intervals-and-four-equally-spaced-original-mordell-indices**（已证明）：[完整证明](results/R2119-short-intervals-and-four-equally-spaced-original-mordell-indices.md)。四条原序列在任actual p（含ordinary）上，必要条件D_m=1的指标于任长H区间至多O(H min(H,t)^{-1/4})，常数绝对、t为G真约化阶；三shift的Miller函数度≤span及积分模型给triple-fiber界，再以k≈H^{1/4}计数。若四个同p原指标构成步长6|h的等差列，则logp≪_d h²，固定h只余可算有限p表，与中心及r/p无关。三D=1迫中心x=(A_h−1)/B_h²；四项使此等于hG的半点x，char0不等由二次共轭和原dup gcd仅含3⁶d⁴严格证出。仍不排单一孤立大r,p。
 
 ## 已核对但不计新增覆盖的结构结果
 
