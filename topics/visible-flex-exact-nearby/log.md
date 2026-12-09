@@ -37,3 +37,9 @@ e576bb3f/0d2d907c及659bdd99/63f3f510/cceba04e五exact receipt归档净省137071
 R623三份新证ea84ec75/e9535718/2005d845：真两柱2×2 det>7.01445774659e−9、惯量(2+,0−)、逆<22347.376，仅该子空间；四ordered真W过零保留。原两cut/强门未过，258真原P6伴随已解，ordinary U贡献5.09e−7/4.45e−6，完整Z/真Jac仍待合计。
 全有号光学设计run48192736273已保94546magnitudes/189091signed的真Jost四支/Gamma及原转置；对偶误9.833e−15，真比较E<16124.640126未过，不宣称全有限逆。四exact receipt归档净省95407B，全部逐字逆与旧科学/失败均保于索引ab04fac8；新actual pull/故障台账7f776598。
 题外新/修workflow登记：exact-nearby-e68-r623-adaptive-terminal-matrix.yml(28121782)；exact-nearby-e68-positive-cut-adjoints.yml(0343f08b)；exact-nearby-e68-signed-jost-first-matrix.yml(ac6ca15e→98bb78c6，仅YAML修)；exact-nearby-e68-r617-true-label-gauge.yml(353628aa→15e910fc，仅无rg的定位修)；exact-nearby-e68-cut-adjoint-primitives.yml(b2c9f0f0，源2889fb43仅修首步重复Ball)；exact-nearby-e68-r623-negative-material-loads.yml(43e988d4)。均位于.github/workflows/，只新消费既有全量输入。
+
+## 2026-12-09 00:59 UTC — Astra-exact-e68bc6c3-20261206
+原P6完整两cut预算S .000417040/N .007371772仍未过.0002（N保更强旧.005516120）；新前四元16/8/4/2细伴随258列两侧已成，保原cut/第4端，原8外段复用，非P6余源另付；全八槽消费者及局部径能继续。
+两真高波对完整4119×7×355负带载荷16片全成，join9fdf8fce保过期metric原已证正summands并核有理减法，无异时钟冒充；远帽全低355 residual .025529501/.009086879和原τ*幅度F2.0743667e−18/R−1.6153026e−18已取，尚待全有号low反馈/phase。光学正式4b93a341及新诊断mean仅6.44750%，真误仍过大，改取同点角关联不重9块。
+题外workflow新增/更新均在.github/workflows/：exact-nearby-e68-complete-cut-adjoint-prices.yml(18dda858→05520dc1仅北缺非cutleaf合法fallback)；exact-nearby-e68-r623-broadband-low-turn-loads.yml(ab0e240d)；exact-nearby-e68-signed-measure-angular-split.yml(9726cca5)；exact-nearby-e68-r623-join-negative-material-loads.yml(fc30f7d0)；exact-nearby-e68-refined-real-cut-adjoints.yml(93f7091e)；exact-nearby-e68-actual-rule-pull.yml(aeff733b刷新只读入口)。全部新必要消费或失败启动修复，原成功PDE未重跑。
+00:18–00:39共享403期间继续证明与源稿；旧pure attempt50零job startup_failure不当pull，CAS后00:49真实pull再推成功。新pure00:57:58@7b8f6a9d双规同，台账9606a3ac；两exact重复receipt净省54331B完整逐字逆索引997690be。H递归固定f78cfee4保原9796B全部细节；所有完成条件仍开，持续闭题。
