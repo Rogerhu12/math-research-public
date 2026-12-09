@@ -35,12 +35,13 @@ class Table:
             fn=B if j<2 else B*actualK;g1=ang*fn.mean(1);g2=ang*abs(fn).mean(1)
             self.physM.append(g1@self.mat);self.physF.append(g1@self.fixed);self.absM.append(g2@self.mat);self.absF.append(g2@self.fixed)
         self.physM=np.array(self.physM);self.physF=np.array(self.physF);self.absM=np.array(self.absM);self.absF=np.array(self.absF)
+        self.schur=self.a-self.b**2/self.c;self.angular_schur_lower_log=.5*float(np.log(np.max(self.schur,axis=1)/np.min(self.schur,axis=1)).max())
         self.M=np.array(self.M);self.f=np.array(self.f);self.load=np.r_[load,[2*np.pi*(1-a)/5 for a in levels]]
         self.scales=np.r_[max(1,abs(load[0])),max(1,abs(load[1])),np.full(12,2*np.pi),self.load[-4:]]
     def price(self,x):
         C=self.fixed+self.mat@x;v=np.stack((np.stack((self.a,self.b/C[:,None]),axis=-1),np.stack((self.b/C[:,None],self.c/C[:,None]**2),axis=-1)),axis=-2);E=np.log(np.linalg.eigvalsh(v));actual=self.f+self.M@x;delta=(actual-self.load)/self.scales
         physical_defect=np.abs(self.physF+self.physM@x-self.load)/np.maximum(1e-12,self.absF+self.absM@x)
-        return dict(physical_area_weighted_C0_ratio=float(physical_defect.max()),physical_signed_ratios=physical_defect.tolist(),log=float(abs(E).max()),RMS=float(np.sqrt(np.mean(E**2))),maximum_flux_error=float(abs(delta).max()),computed_fluxes=actual.tolist(),errors=delta.tolist())
+        return dict(free_leaf_radial_log_lower=self.angular_schur_lower_log,physical_area_weighted_C0_ratio=float(physical_defect.max()),physical_signed_ratios=physical_defect.tolist(),log=float(abs(E).max()),RMS=float(np.sqrt(np.mean(E**2))),maximum_flux_error=float(abs(delta).max()),computed_fluxes=actual.tolist(),errors=delta.tolist())
     def window(self,tau):
         lo,hi=np.exp(-tau),np.exp(tau)
         if np.any(self.a<=lo) or np.any(self.a>=hi):return None
