@@ -59,3 +59,61 @@ run48342800994全24lower片，使用原4119/709及原完整允许集，upper复�
 
 R634全物理联合11377消元和剩79939、47/25实际审计、全名单SHA均在前卷；不重已有块。global接同光学初标的两single+double真材料能量，root接同Sturm谱两列。R616最新real-curvature+subcollar完整帽源7d4ad7c4已有更紧同场界，需在新计算中复用原输入和全中间模式；不能把旧粗帽的几何均值当新两谱柱证明。
 最终uniform强Gauss球、原raw零及aux消除、同一固定g全时族和双真开握/宏观几何仍待闭合；保持进行中。
+
+## 2026-12-09 16:43：三物理帽项、同谱有限带与新闭场试验
+
+### 每次实际同步
+
+下表公库根/题blob逐项仍为b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无新正文差异。root亲读actual CI/pure及闭场join中三个成功pull；两次原失败consumer由amp亲读且正式保原表，不冒作无实际运行。
+
+| UTC (2026-12-09) | 完整HEAD | run/job | 读者与状态 |
+|---|---|---|---|
+|16:06:21.071451266|a69cabbcef7d9dc9d9db42453b0ad6d573ee7e11|48344700133/148448444554|amp亲读；root读正式原记录；两中带直接实测|
+|15:57:22.539011658|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441620584|matching亲读；新lower03全成|
+|16:16:14.046249|86dcc981521937897d0fa793ca83021e754cb214|48346825216/148456103758|global/root亲读；三材料帽反应|
+|16:23:43.779795175|c221b256bb491c4e73437ae2e4ea50f794219747|48348432220/148461916914|amp亲读；最后tuple reducer失败，无科学输出|
+|16:23:48.126363088|c221b256bb491c4e73437ae2e4ea50f794219747|48348432220/148461916143|amp亲读；同收尾失败|
+|16:29:53.084952902|4f1961682d6061998ffea471768e4d332b88a500|48348432220/148466591022|amp/root亲读，north成功|
+|16:29:50.309815163|4f1961682d6061998ffea471768e4d332b88a500|48348432220/148466591791|amp/root亲读，south成功|
+|16:31:17.264713566|cbc2e36e690fd427d577dedd734344908769e913|48348432220/148467637972|amp/root亲读，joint成功|
+|16:32:41.666929|d559ed598ccf60eab1712a4ac500e70d4a168ef8|48350336405/148468799167|root/global亲读；全部同谱和原完整输入|
+|16:40:16.841145|b1ff3e1764a9aa27f10ec2a288abfbcf7ccccb0c|48227060959/148474549749|root/amp亲读；CAS后actual pull --rebase|
+
+16:39 amp的BK source3e3e45caf53159b4660d480be91759bb2fd8f9e2已成，第二笔workflow CAS409：main从3e3e45ca前移至51893051639ef469b09db71af12a2cd1fa93fc38。全员立即停Git变更，root触发上述实际pull，逐blob核双规则未变；随后唯一wf重推6f9acd0fe075663b79495361025d76554a4df0af成功。未强推、未把CAS前旧pull代替本次恢复。native16:37:54再试仍环境不可用，已成Git提交未受其后失败影响。
+
+实际容量16:40:19.497968Z：HEAD b1ff3e1764a9aa27f10ec2a288abfbcf7ccccb0c，topic tree d0fb6908d20d9aa0b97543ab9509b5060d3a68ef，18568文件，199546214B/余453786B；后笔另计。本次之前H/台账固定归档保原内容且净释放85427B。H现3ca7a94c3d794a8abaa987b575b79e1480d68072、9920B/blob180f4fef036e2a19c5ab3a3dd507df00b3a0063e。
+
+### 三完整材料帽反应
+
+[母证9d1a0b4cd52c1f3752960763c53d888f36114672](2026-12-09-e68bc6c3-R634-the-three-material-wave-cap-reactions.md)，blob a24216f8ebb505eb8a1e16ce231f318c62f6d85d，源90d8562ef5a0da2c254959108d411f47931e97d7，wf86dcc981521937897d0fa793ca83021e754cb214。全64有序矩形同时保两个实际端光学初标、physical drift/Jacobian、两时间、mean和无穷cap输出；两single与double各有完整price，外Frobenius1/√3只一次。
+run48346825216/j148456103758/art16305342573，ZIP d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270。
+原实际两输入48079016666/art16176081441（full form SHA6ee092fe55e31a1cb4f3f19e5f72c106c25d4c01009ccf4b80f3434a27c5cfc1）及48073824027/art16174101216（true symbols SHAaf5e9c34dcc9f9540270818193a6da57b113c0b7ce918d84921903610cb4f09c）均保原物理身份。旧64 scalar箱恢复后仍严格核aa21e896c6870e899d484327f452a15f1d7878f0d8aaccda780c3dacbf5cd2c8。
+完整23阈×两端×5项的two-complete-cap-price-tables.json SHA e1bd42aa577d9db22ac6a91e43db2d8a497f8c9e609dc254ba3dacf1102b3829；
+64三项actual-three-cap-reactions.json SHA b1111559f7508677507875e3f8cbe66f09accfa8c1424fca07e2e161db981f77。
+在65536的完整南/北帽<1.177552/4.796253；[64000,65999]两single/double<19525.297/2035.386/1.574964，[68500,74999]<2377.342/326.218/1.504877。只看对角不能代整finite inverse；完整全部ordered rows由后述consumer亲读复制。
+
+### 新同Sturm谱两臂，实际独立审计已过
+
+[新正式1c216750373fd568dd46e35172452dfd492bdd5c、CI追加0a2447b50eba0c5e75efd4ae6f65e7d2d7fedbf0](2026-12-09-e68bc6c3-R634-common-sturm-finite-band.md)，源2dfe84806cf2130826a0f447d2f34d351600d4e5/blob60a33876144be30a3856d60cca05513b8d8937b4，源SHA9b0840e5d4a840673e6c690ed74654fbcbd8004f4995998dda2a3bc565a9bd90；wf d559ed598ccf60eab1712a4ac500e70d4a168ef8。
+同T=ψ′^(5/6)f∘ψ的真adjoint为T*=χ′^(1/6)g∘χ。逆Bell至33阶、外列32阶、𝒜=1+(H+v)/9的16次幂，60完整Sturm频率段及k≥65536全尾。真实Sturm双槽/零Sturm保，label输入1≤|j|≤L不含mean。两列共享一个谱段、Q只一次，另4帽项仍全保。
+北(J,L)四矩形(60000,36000)/(64000,36000)/(64000,40000)/(65536,45000)两向价<.161765/.026907/.221695/1.218333。root独立Q160及matching逐数学/源审核一致；原A.div先逆后乘造成高阶纯舍入放大，局部改正区间直接floor/ceil(a*2^160/b)，不改原库、无降低误差假设。
+实际run48350336405/j148468799167全部4个upper整数与独立计算逐字相同、60段连续及无限tail均过。art16307431886（113323B）至12/16 16:32，ZIP61b2d654b712dffd124cbb69190f9b8b6fcead2dfcbf1f18a22546187dac3c87。
+full common-sturm-columns.json SHA e9e9e494868e01d31755da9ba9b981785c3bc38e907e279a6649f4ef7d65716c；原46帽行summary SHA0fb32616ccb1ff373febdc083df3556f185f25c5ff5ca98329a756392a894718；64有序材料summary SHAaeecf2327c981082e8590297fdb498445d491c6b8796d3c1514ecc0f3fc6d6a2。三母物理JSON均逐SHA核并复制，无重原producer。root/global亲读全46行五parts与64三个有向Q160作用。
+此界只scalar径向；不是总帽、总finite、raw零或非线性uniform球。
+
+### 两中带直接实测与同新C²场的原试验
+
+四域正式追加a2fc2f6b17ac773c7c29d4005b3a1f80a4d2b35b，blobca65bf938fe96bda54f48e023ea0128b4b9825b5。同场.00114/.0012的八槽价改为26141254/35726948；只直接测插值绑定446物理元/6504 groups，三旧带0/.0009/.005逐数差0。run48344700133/j148448444554/art16305902435，ZIP625a76929a89bd9725cdf517a77c3dc8a9e49bf2707d41263dfbb46548870ac4，NPZ09dcbd76ff31959eb75ba3ca31af451082e70d325d35d305ef343946e4880697，JSON365bf37582b4e66b8d99efff9a7ad0293977e270a0864fd18141974e38439055。充分新y上界3.8252e−11/2.7989e−11尚须同场响应，不借旧y。
+新未消低块的完整G：FF(.0006832383904,.0007181994926)、FR(.0000019079567,.0000077414793)、RR(.0001395312728,.0001484005611)，λmin>.00013942106；不代Schur。
+
+[原全P6+zero-node测试上的新作用029e94e51d6d67c6d8d88c703409a1836b8b271d](2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)，blob18585fe20bf63f44b50a7c86f47768391ffa6291。实际4 normal/transposed及两新ray全old native pressure转换/正体/负袖/内部/真root/真实自然帽齐。R614只zero-turn coercivity；原测试X的Poisson差用a(U,U)≥−L||X(turn)||²，L=1.718872/1.398099另付。原K′两号+>.00007808559、−<−.00039483141，但还不是新真实S。
+同原ρ=4.79154174e−10，新普通dual改变量23.339029/31.655505，Z_H1 .013677664/.015456144，含旧余的scalar平方546.36227/1005.33645。这是把已知有号低载粗当误差的上价，非下界；下一直接新BK回代，不能宣布无解或把旧S转给新场。
+源a1153808e00adbdf6365503c81a0b36594c71b2a，wf a76b55f8351147d780138432ef150125a1bb58b8；abs(tuple)最终写出失败，经ccf51dbc7303fd1da0a8636826d9b7b546eb0974仅+3B改np.abs，只续两个failed consumers。run48348432220/join148467637972/art16308416062，ZIPd8c8a3299de0b24c7336bb5ce1a555704e1a153c64f7a2551bf305a9fc4edc75，member214bf22d1476650be4f99571068586c5fad9e15dc70cb498e41ddcf375180f0b；N art16306863699/member3a435065b266afbc35617c99dc93f7da0627ec4e53cf7bc88bf722439d2e6540，S art16308661524/memberd1cfc54bde8992f48a488110808a3e24806b5a18d045e24a0948eac629c5d5d4。
+新BK source3e3e45caf53159b4660d480be91759bb2fd8f9e2（7962B）和wf6f9acd0fe075663b79495361025d76554a4df0af（题外19869B）保全4119原因子、原四unit、四个新normal/transposed signed载。未编码内部coalescence整三槽仍独立后验。
+原push48352362398仅startup BuildFailed/零job，未实际科学运行；对应workflow已登记active447200144。平台对该特定合成run复跑拒绝，非共享用户额度限流。正在缩同workflow并保全部校验重新触发，不更权限控制、不冒未跑结果。
+
+### 当前仍继续的完整问题
+
+当前正式主索引仍79939；global已将新物理表/全部ordered返回接7组有向比较，待最终源/实际名单/全门固定后同步新维数。不得把只过的一对角或片段价格当整块逆。
+新lower c任务48342800994首6片均成，下一6片在跑；最终24原pull/全源reserve/两q rank2/原upper与连续Z将以实际全输出验收。旧6/8纯V不会替代补场/两高/ηκξ/gauges/phase的联合余。
+根与matching对变量系数Darboux分部的新候选保持点态/统一域区别；未把旧方向上1.563137e−11的弱范当全LS矩形范，也未把P Lh当完整Lh。原raw精确零、aux消除、同固定g全时族、双真开握和全部可见/reach门仍未完成。
