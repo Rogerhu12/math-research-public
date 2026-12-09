@@ -1045,5 +1045,8 @@
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
     ]
   ],
-  "restore_members": []
+  "restore_members": [
+    "remaining-full-step-focal.txt",
+    "continuous-new-full-step-slab-counts.txt"
+  ]
 }
