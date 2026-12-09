@@ -31,3 +31,9 @@
 实际同步：2026-12-09 20:47:24 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c2cf76ed77e9724acecd5dde0065e935b041debf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 20:47:32 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cdd62b213eca5978d99799fcf8e8562bfb29d048**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1558补证：The entire integral unramified Cartan block is the original Tate representation with multiplicity
+
+固定最小R=T=Z_p经忠实像环与两列模型，完整支付 finite-flat、determinant、389最小条件及非交换nilpotent切空间；真 q-unram E块准确为 T_pE⊗有限trivial乘数群，允许全部非自由初等因子。仍需实际Heegner迹在乘数空间中的非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
+实际同步：2026-12-09 20:47:35 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc0e07e77404a4c48d306118ce94db914dc578b6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
