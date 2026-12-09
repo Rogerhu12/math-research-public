@@ -1,5 +1,6 @@
 """Continue a saved physical surface with exact developable polar sectors and smooth whole-annulus fields."""
 import json
+from r940_local_elliptic_reflection_orbits_for_the_remaining_metric_defect import choose_centers, orbit_columns
 from r940_use_the_saved_full_periodic_positions_as_actual_soft_world_directions_on_the_closed_cap import SavedPosition
 from r940_align_two_different_complete_meridian_lengths_at_both_real_arclength_ends import physical_price, world_rows, comparison_columns
 from r940_fit_the_actual_rotating_cap_height_and_free_length_together_with_the_nonround_weak_entrance import height_rows, angular_recheck
@@ -122,9 +123,24 @@ def main():
     G.q=tuple(J.raw(tuple(np.r_[v,w] for v,w in zip(q1.q,q2.q))) for q1,q2 in zip(small.q,large.q))
     G.columns=[(axis,np.r_[v,w]) for (axis,v),(_,w) in zip(small.columns,large.columns)]
     del small,large
+    initial_wide_count=len(G.columns)
+    checkpoint=None
+    centers=np.empty((0,3))
+    if cfg.get('actual_resume_member'):
+        checkpoint=np.load(Path(sys.argv[9]).parent/cfg['actual_resume_member'])
+        controls=checkpoint['radius_controls'].copy();A.c=controls
+        p=checkpoint['comparison'].copy()
+        base_price=physical_price(G.world(checkpoint['profile'],checkpoint['wide_world']),G.s,G.u,A,kc,p,controls)
+        if abs(base_price[:,:2].max()-cfg['restored_gram_max'])>3e-10:
+            raise ArithmeticError('restored physical and material pair changed')
+        centers=choose_centers(G.s,G.u,base_price,SEAM)
+        G.columns.extend(orbit_columns(G.s,G.u,centers))
+        np.savez_compressed(out/'actual-remaining-metric-supports.npz',centers=centers)
     n=len(kc)-10;m=len(p)//(2*n)
     free=np.flatnonzero(np.tile(np.repeat(kc[np.arange(3,len(kc)-7)+4]<=SEAM,m),2))
     shape=ZERO.copy();z=np.zeros(len(G.columns))
+    if checkpoint is not None:
+        shape=checkpoint['profile'].copy();z[:initial_wide_count]=checkpoint['wide_world'];variable=np.array([],dtype=int)
     keep=[set() for _ in range(6)];trust=1.;accepted=0
     def price(aa,bb,cc,profile):
         field=G.world(aa,bb)
@@ -135,7 +151,7 @@ def main():
         raise ValueError('actual parent outside the physical working tube guards '+str(start))
     def save(alpha):
         peaks=[v[i:j].max(0).tolist() for i,j in zip(G.cuts,G.cuts[1:])]
-        print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape), 'front_factors',z[-6:].tolist(),flush=True)
+        print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape), 'front_factors',z[initial_wide_count-6:initial_wide_count].tolist(),flush=True)
         np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc,radius_controls=controls,comparison_meridian_length=nt.L,construction_meridian_length=physical.t.L)
     save(0.)
     for it in range(cfg['iterations']):
@@ -189,11 +205,11 @@ def main():
                                    sparse.csr_matrix((len(admissible),1))))
         jac=sparse.vstack((sparse.csr_matrix(jac),radial_rows),format='csr')
         rhs=np.r_[rhs,certificate_rhs-admissible@controls+5e-12]
-        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-7,.019),np.full(6,.38),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
-        fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs-ipm',options={'time_limit':cfg['lp_limit_seconds']})
+        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(initial_wide_count-7,.019),np.full(6,.38),np.full(len(z)-initial_wide_count,.011),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
+        fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs-ipm',options={'time_limit':cfg.get('lp_limit_seconds',50)})
         if not fit.success:
             print('POLAR_AND_WIDE_PROPOSAL',fit.message,flush=True);break
-        d=fit.x[:-1];dp=np.zeros_like(p);dp[free]=d[4+len(z):4+len(z)+len(free)];dcontrols=np.zeros_like(controls);dcontrols[variable]=d[-len(variable):];oldpeak=v[:,:2].max()
+        d=fit.x[:-1];dp=np.zeros_like(p);dp[free]=d[4+len(z):4+len(z)+len(free)];dcontrols=np.zeros_like(controls);dcontrols[variable]=d[4+len(z)+len(free):];oldpeak=v[:,:2].max()
         ok=False
         for a in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
             sh=shape+a*d[:4];zz=z+a*d[4:4+len(z)];pp=p+a*dp
@@ -211,7 +227,9 @@ def main():
     output_target=dict(target);output_target['radius_controls']=controls.copy()
     newfile=out/'actual-radial-reference-after-joint-world-and-material-updates.npz'
     np.savez_compressed(newfile,**output_target)
-    if np.any(controls[variable]!=nc[variable]):
+    if checkpoint is not None:
+        print('FROZEN_SELECTED_REFERENCE',cfg['new_fixed_reference_artifact'],flush=True)
+    elif np.any(controls[variable]!=nc[variable]):
         report=prove(output_target,exact_perimeter(),angular_recheck)
         print('SELECTED_COMPLETE_REFERENCE',json.dumps(report),flush=True)
         sys.argv=[sys.argv[0],str(newfile),str(out/'whole-selected-reference-geometry.json')]
@@ -220,6 +238,7 @@ def main():
         print('UNCHANGED_REFERENCE', 'initial directed radius and closed geometry certificate applies',flush=True)
     del G,w,v
     independent=bank(239,231,.271)
+    independent.columns.extend(orbit_columns(independent.s,independent.u,centers))
     v=physical_price(independent.world(shape,z),independent.s,independent.u,A,kc,p,controls)
     print('INDEPENDENT_ENTIRE_POLAR_AND_ANNULUS',v.max(0).tolist(), 'exact_polar_gram',abs(v[independent.s>=SEAM,:2]).max(),flush=True)
 if __name__=='__main__':

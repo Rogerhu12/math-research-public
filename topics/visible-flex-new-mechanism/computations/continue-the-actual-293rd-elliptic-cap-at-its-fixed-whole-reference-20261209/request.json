@@ -1,0 +1,12 @@
+{
+  "iterations": 36,
+  "lp_limit_seconds": 45,
+  "actual_resume_member": "saved293/actual-developable-cap-and-wide-annulus-increments.npz",
+  "restored_gram_max": 0.2572308143776003,
+  "physical_parent_run": 48284280493,
+  "new_fixed_reference_artifact": 16274350178,
+  "parent_bytes": 7168,
+  "parent_zip_sha256": "32ceed3cef488be63c096b3e93422a86c7a8f6e865ed6006492492757b3a3bec",
+  "physical_seed_count": 293,
+  "construction_reference_run": 48278673966
+}
