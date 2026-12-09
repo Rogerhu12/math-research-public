@@ -1,5 +1,5 @@
 {
-  "entry": "real_quadratic_world_trial.py",
+  "entry": "verify_selected_anisotropic_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1172,13 +1172,17 @@
     "real_quadratic_world_trial.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_apply_spatially_varying_quadratic_world_controls_to_the_actual_returned_torus_while_lowering_its_full_period_spectrum_and_fixed_material_strain.py",
       "9c78222c475666aa0a82ae737afd848f5e5cd7a8"
+    ],
+    "verify_selected_anisotropic_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_whole_marked_harmonic_matrix_and_all_tube_inputs_on_the_end_result_of_actual_successive_physical_torus_updates.py",
+      "fe8bdccab9043238d01227e89575771396d66d0f"
     ]
   },
   "previous": [
     16333964315,
     "e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66"
   ],
-  "subject": "Change the actual three-step endpoint and its complete marked harmonic matrix with spatially varying physical controls",
+  "subject": "Reconstruct the accepted quarter-half-quarter sequence and verify its own true complete Hodge and tube conditions",
   "additional_previous": [
     [
       16331567823,
