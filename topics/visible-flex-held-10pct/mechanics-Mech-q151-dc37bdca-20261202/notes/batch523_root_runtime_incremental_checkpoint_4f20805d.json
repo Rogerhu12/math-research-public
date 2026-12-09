@@ -1,0 +1,76 @@
+{
+  "schema": "q151-root-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 523,
+  "previous_publication": {
+    "commit": "0d55a5a33591d074ad843cb491db80a9ceadecaf",
+    "parent": "614b1014f19afaf5b90b087a63fb340a8f6b9b18",
+    "root_tree": "5b961b82c2be3db48d8e26afef27a64d9b134cca",
+    "current_head": "0d55a5a33591d074ad843cb491db80a9ceadecaf",
+    "engineering_tree": "6d7a66f1fa7952ba42805b45d4048a5947ae1a14",
+    "engineering_bytes": 198972160,
+    "files": 11,
+    "attempts": 1
+  },
+  "previous_checkpoint": {
+    "path": "notes/batch522_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 6088,
+    "sha256": "0e568b3ceb2e82bbe9e7e484ab067871fbec1fa14b9938f87f55cb2179f9daea",
+    "git_blob": "f0bc63447e531fbc1a8c8aaa5d0c02c856d7a92a"
+  },
+  "changed_documents": [
+    {
+      "path": "REPORT.md",
+      "bytes": 99702,
+      "sha256": "59c0bdc54f09390a3997402ba3d11b974166cf6953d9398d8760391008634ecd",
+      "git_blob": "ede571311cec37afc0ea714f038c54153f266c6b"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 73170,
+      "sha256": "0a907affab82175134af9a6a15c43fb56cd80078d2ab1505475a05cb852c29b3",
+      "git_blob": "ca3757e255d1909c5dc4f9e42abe0a31418959ef"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 12457,
+      "sha256": "c9ff95ec3661e91423927b10e03bd87f0dc443844c61a62442f459e00a740830",
+      "git_blob": "97665fff3af6d0d50f4be42f6e98ed96199d4b0e"
+    }
+  ],
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 25,
+    "report_bytes": 99702,
+    "same_original_material": true
+  },
+  "numerical_values_unchanged": true,
+  "no_new_calculation": true,
+  "active_522": {
+    "run": 48204461789,
+    "job": 147964769816,
+    "source": "0d55a5a33591d074ad843cb491db80a9ceadecaf",
+    "owner": "contact_restore_428"
+  },
+  "active_521": {
+    "run": 48203066248,
+    "jobs": [
+      147960102426,
+      147960102510
+    ],
+    "source": "32502ccc2d18ba9d44e5ca2950feb001e53f49af",
+    "owner": "capacity_review_447/h2_reader_binding"
+  },
+  "rules": {
+    "run": 48067951205,
+    "job": 147951742875,
+    "next_request": "2026-12-09T01:38:00Z",
+    "public_deadline": "2026-12-09T01:58:07.938438+00:00"
+  },
+  "native_retry": {
+    "time": "2026-12-09 01:29:50 UTC",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+  },
+  "all_original_seven_plus_265_275_still_open": true
+}
