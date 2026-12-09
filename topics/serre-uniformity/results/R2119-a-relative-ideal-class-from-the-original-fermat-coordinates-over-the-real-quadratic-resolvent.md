@@ -81,3 +81,74 @@ In fact $u$ is a $p$-th power in the completion $k_p$. An unramified extension o
 Writing $(u)=\mathfrak a^p$, either $p\mid h(k)$ or $\mathfrak a$ is principal. In the latter case the resulting ordinary unit of $k$ is a nonzero class modulo $p$-th powers locally killed at $p$. The unit rank is one and the only torsion is $\{\pm1\}$. The fundamental unit itself is therefore locally a $p$-th power. Since $k_p/\mathbf Q_p$ is unramified quadratic, stripping the Teichmüller factor and applying the $p$-adic logarithm gives exactly (2).
 
 This construction uses the special residue of both original Legendre coordinates and the alternating product on their three labels. The earlier ordinary quotient controls the failure to take their roots over $L$; the present ordinary class is constructed after such roots exist. A general classification of the two quadratic alternatives in (2) for moving discriminant remains open.
+
+## 4. Many distinct minus characters at the same prime
+
+Retain (1), all the original hypotheses, and the field $K=k(\zeta_p)$. There are at least
+
+$$
+             1+\left\lfloor\frac{\sqrt p-1}{6}\right\rfloor             \tag{3}
+
+$$
+distinct odd $m$, $1\le m\le p-2$, such that
+$\mathrm{Cl}(K)[p^s]^{\chi_k\widetilde\omega^{m}}$ contains an element of exact order $p^s$. The contributions from these characters are independent. All are in the relative minus part for $K/\mathbf Q(\zeta_p)$. In particular its order is divisible by $p^{s(1+\lfloor(\sqrt p-1)/6\rfloor)}$. The stronger exact count below is computable in $\mathbf F_{p^2}$ from $p$ alone.
+
+Keep $S=Y/(X+Y)$ and let $y_0=\overline S$ be a primitive sixth root. Define the polynomials
+
+$$
+ C_1(y)=y,\qquad C_{m+1}(y)=y(1-y)\,\frac{d}{dy} C_m(y).
+
+$$
+They are integral and give the derivatives at $u=0$ of $\log(1-y+ye^u)$. Indeed the first derivative is $ye^u/(1-y+ye^u)$ and its derivative is itself times one minus itself. If $m>1$, $C_m(1-y)=(-1)^m C_m(y)$, by replacing $u$ by $-u$ and adding $u$ to the logarithm. For each odd $3\le m\le p-2$ with $C_m(y_0)\ne0\bmod p$ we obtain an exact order-$p^s$ ideal class as claimed. The exponent $m=1$ was proved in §2 and is included independently of the higher tests.
+
+For this construction put
+
+$$
+ D_m=\prod_{b\in\mathbf F_p^\times}g_b(D)^{u_{b,m}},\qquad
+ u_{b,m}\equiv\widetilde\omega(b)^{-m}\pmod {p^s},
+ \qquad (D_m)=\mathfrak d_m^{p^s}.
+
+$$
+The ideal exists by the common valuation calculation of §2. Reindexing on the root class gives $\chi_k\widetilde\omega^m$, and the element is still inverted by complex conjugation. We compute $D_m$ modulo $\pi^{m+1}$. To make the expansion precise, work first with a formal variable $T$ and $U=\log(1+T)$ truncated after degree $m$. Formal logarithm and exponential through that degree have coefficients integral at $p$. For a fixed label and a representative $1\le b\le p-1$ the quotient defining $g_b Z$ has formal expansion
+
+$$
+ \frac{1+S((1+T)^b-1)}{1+S((1+T)^{-b}-1)}.
+
+$$
+The coefficient of $U^j$ in its formal logarithm is
+$(1-(-1)^j)b^j C_j(S)/j!$. This assertion concerns truncated formal power series. It does not evaluate the analytic logarithm of $\zeta_p$. Combine the products for $D_m$ in the formal series ring, with the integral local $S$ replaced by its six conjugates and the corresponding signs. For $1\le j<m$ the integer $\sum_b u_{b,m} b^j$ is zero modulo $p$. For $j=m$ it is $p-1$ modulo $p$. These cancellations occur before reducing the coefficients of the six conjugate labels, so the additional tame ramification of $L$ causes no loss in order. Substituting $T=\pi$ in the polynomials through degree $m$ is valid modulo valuation $(m+1)v_p(\pi)$, since $m\le p-2$ and $p$ has valuation $(p-1)v_p(\pi)$. Terms omitted from the formal *product* of these integral rational functions have integral coefficients. The formal exponential recovers the leading term of that product from its truncated logarithm and $U^m\equiv T^m\bmod T^{m+1}$.
+
+Consequently the residue of $(D_m-1)/\pi^m$ is
+
+$$
+      \frac{2(p-1)}{m!}\sum_{\sigma\in S_3}
+                      \operatorname{sgn}(\sigma) C_m(\overline{\sigma S})
+       =\frac{12(p-1)}{m!}\,C_m(y_0).
+
+$$
+When nonzero, it gives exact $\pi$-depth $m$ in $K_p$. If the class order were at most $p^{s-1}$, §2 would again give $D_m^2=\zeta_p^b V^p$ with $V\equiv1\bmod\pi$. The principal $p$-th power is $1\bmod\pi^p$. For $m>1$ the first digit forces $\zeta_p^b=1$, impossible at the actual nonzero digit $m<p$. Thus the class has exact order $p^s$.
+
+It remains to count the nonzero residues. Let $z_0=-y_0/(1-y_0)$, another primitive sixth root. The operator $y(1-y)d/dy$ becomes $z\,d/dz$ after the substitution $z=-y/(1-y)$, and $y=-z/(1-z)$. In characteristic $p$,
+
+$$
+ C_m(y_0)=-\frac{1}{1-z_0^p}
+                    \sum_{j=1}^{p-1} j^{m-1}z_0^j\quad(m\ge2).       \tag{4}
+
+$$
+Indeed $z/(1-z)=(z+\cdots+z^p)/(1-z^p)$, the derivative kills the denominator and the $z^p$ term as soon as one derivative is taken. For odd $m$ the sum in (4) is half the $(m-1)$-st moment of the even function on $\mathbf F_p^\times$
+
+$$
+                f(j)=z_0^j+z_0^{p-j},\qquad 1\le j<p .
+
+$$
+With the representative in this interval and after dividing by $A=1+z_0^{-1}$, the values are periodic in $j$ modulo 6 with successive values
+
+$$
+            1,\ 0,\ -1,\ -1,\ 0,\ 1\qquad (j=0,1,\dots,5\bmod6).
+
+$$
+Here $p\equiv5\bmod6$. This is the origin of the estimate rather than an assumption on the distribution of primitive residues. Since $p\nmid p-1$, the multiplicative character functions $j\mapsto j^h$, $h\bmod p-1$, are an eigenbasis for dilations over $\mathbf F_{p^2}$. Character orthogonality shows that the number of nonzero moments of $f$ is the dimension of the span of its multiplicative translates. Odd moments vanish by parity. Every nonzero even moment with exponent $2,\dots,p-3$ gives an actual class by (4); exponent zero, if present, can be charged to the class for $m=1$.
+
+To bound the dimension, take the base function $f$ and the functions $f(a\,\cdot)-f$ for each integer $a\equiv1\bmod6,\ 7\le a\le\sqrt p$, with the argument always reduced modulo $p$ before evaluation. The difference vanishes at all positive representatives $j<p/a$. At $j=\lceil p/a\rceil$ and $j=\lceil p/a\rceil+1$ the argument wraps around exactly once; indeed $a\ge7$, $p\ge41$, $a\le\sqrt p$. Its residue modulo 6 is now $j+1$. From the six displayed values, $f(j+1)-f(j)$ cannot vanish at two successive integers. Thus the first nonzero position is one of those two. For two successive allowed indices $a,a+6\le\sqrt p$, the difference of the thresholds is $6p/(a(a+6))>6$. The corresponding first nonzero positions are distinct; the functions are linearly independent by ordering them by these positions. The base function adds one dimension since its value at $j=2$ is nonzero, while every difference vanishes there. If there is no such $a$, the same base gives one dimension. This proves (3). Distinct $m$'s have distinct characters modulo $p$, hence yield independent cyclic summands of order $p^s$ in the subgroup they generate, by the integral character idempotents over $\mathbf Z_p$.
+
+The resulting test on the relative minus group uses only the one real quadratic resolvent and $p$. For instance its relative $p$-rank below (3) excludes the original Fermat branch already with $s=1$, and a smaller relative $p$-valuation than the displayed lower bound excludes that value of $s$. It does not presume that a moving relative class group has bounded rank.
