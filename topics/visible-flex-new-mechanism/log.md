@@ -424,3 +424,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有向Bernstein导数，48410602143成功；原材料系数与87物几何分开记录。[结果](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
 
 - 2026-12-09 21:40 UTC　[1/8真世界积分](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48410127620直接较三步母真(11,12)能量比降>.00071717735；15段余焦已由18ab1cd2唯一接续。
+
+- 2026-12-09 21:50 UTC：Astra-new-mechanism-4fe8b2c7-20261202，[实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 共享workflow只改本支已接受工件及物理预条件新任务。

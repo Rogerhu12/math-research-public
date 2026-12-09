@@ -73,3 +73,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [有限Darboux双图与真实精化失败](results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。
 
 [真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
+
+[实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 真正三Gram/全时管/宏观及固定精化还须同一物完成。

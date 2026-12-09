@@ -59,6 +59,45 @@ class ControlledProblem(FiniteProblem):
         if not all_channels:
             value[-1]=np.sum(state[self.N:2*self.N])-self.amplitude
         return value
+    def physical_weights(self,state):
+        m,_=self.material(state[-1]);den=self.y**6+m*m*self.s
+        factor=m*self.y**3/(4*den)
+        weights=factor[None,:]*self.s[None,:]**np.arange(self.K+1)[:,None]
+        return np.r_[weights.ravel(),1.]
+    def newton(self,start,q,tol,maxiter):
+        if q!=1.:
+            raise ValueError("direct physical height requires q=1")
+        state=np.array(start,copy=True);history=[]
+        for iteration in range(maxiter):
+            raw=self.residual(state)
+            weighted=self.physical_weights(state)*raw
+            row={"iteration":iteration,"raw_scaled_peak":float(np.max(np.abs(raw))),
+                 "retained_physical_weighted_peak":float(np.max(np.abs(weighted))),
+                 "weighted_rms":float(np.linalg.norm(weighted)/np.sqrt(len(raw))),
+                 "pole_amplitude_error":float(raw[-1]),"beta":float(state[-1])}
+            history.append(row)
+            if row["retained_physical_weighted_peak"]<tol:
+                return state,True,history
+            try:
+                step=lu_solve(lu_factor(self.jacobian(state,1.)),-raw)
+            except Exception as error:
+                row["failure"]=str(error);return state,False,history
+            accepted=False
+            for exponent in range(22):
+                fraction=2.**(-exponent)
+                trial=state+fraction*step
+                if abs(trial[-1])>60:
+                    continue
+                trial_raw=self.residual(trial)
+                trial_weighted=self.physical_weights(trial)*trial_raw
+                if np.all(np.isfinite(trial_weighted)) and np.linalg.norm(trial_weighted)<np.linalg.norm(weighted)*(1-1e-4*fraction):
+                    row["accepted_fraction"]=fraction
+                    row["trial_retained_physical_peak"]=float(np.max(np.abs(trial_weighted)))
+                    state=trial;accepted=True;break
+            if not accepted:
+                row["failure"]="no actual physically weighted Newton backtrack"
+                return state,False,history
+        return state,False,history
     def parameter_derivatives(self,state):
         original=self.controlled.controls.copy()
         columns=[]
@@ -92,6 +131,16 @@ def physical_score(problem,state,nr=161,nt=128):
     curvature=np.abs((a+c)/2)+np.hypot((a-c)/2,b)
     referenceK=m*m*(y**6*(1+2*s*Ms)+1.5*s*y*y)/(y**6+m*m*s)**2
     gauss=a*c-b*b-referenceK[:,None]
+    retained,omitted=p.residual(state,1.,all_channels=True)
+    all_rows=np.vstack([retained,omitted])
+    modes=np.arange(len(all_rows))
+    factor=m*y**3/(4*(y**6+m*m*s))
+    physical_from_equation=-(factor[None,:]*s[None,:]**modes[:,None]*all_rows).T@np.cos(2*modes[:,None]*jet["theta"][None,:])
+    projection_ratio=det/(ry*ry*s)[:,None]
+    physical_from_equation/=projection_ratio
+    identity_error=float(np.max(np.abs(physical_from_equation-gauss)))
+    if identity_error/max(1.,float(np.max(np.abs(gauss))))>2e-8:
+        raise ArithmeticError("exact Gauss residual conversion failed its independent spatial check")
     gy=np.linspace(0,1,2049);gs=(1-gy)*(1+gy)*(1+gy*gy)
     gm=problem.profile.mass(gy)*np.exp(state[-1]*gs*(1-gs))
     gh=.025+np.r_[0,cumulative_simpson(2*gm,x=gy)]
@@ -107,6 +156,7 @@ def physical_score(problem,state,nr=161,nt=128):
       "diameter_steering_proxy":float(dproxy),"conditional_vertical_pair_witness":witness,
       "witness_over_diameter_proxy":float(witness/dproxy),
       "physical_gauss_sample_peak":float(np.max(np.abs(gauss))),
+      "gauss_residual_conversion_absolute_error":identity_error,
       "minimum_height":float(np.min(height)),
       "minimum_projection_ratio":float(np.min(det/(ry*ry*s)[:,None])),
       "diameter_reach_or_macro_certificate":False}
@@ -209,10 +259,11 @@ def main():
         raise RuntimeError("restored physical state SHA mismatch")
     with np.load(original,allow_pickle=False) as data:
         state=data["state"].copy();K=int(data["K"]);N=int(data["N"])
-    if K!=12 or N!=224 or state[-1]!=.09176558865438002:
+        restored_controls=data["controls"].copy() if "controls" in data.files else np.zeros(6)
+    if K!=12 or N!=224 or state[-1]!=cfg["expected_beta"]:
         raise RuntimeError("wrong original frozen field or metric")
     amplitude=float(np.sum(state[N:2*N]))
-    controls=np.zeros(6);base=Profile()
+    controls=restored_controls;base=Profile()
     problem=ControlledProblem(base,K,N,controls,amplitude)
     gate=actual_parameter_gate(problem,state)
     emit("COMPACT_RADIAL_CONTROL_GATE",{"initial_amplitude":amplitude,"K":K,"N":N,"parameter_differences":gate})
@@ -220,7 +271,10 @@ def main():
     targets=[amplitude]+[x for x in cfg["amplitudes"] if x>amplitude]
     for index,target in enumerate(targets):
         problem.amplitude=float(target);problem.set_controls(controls)
-        candidate,ok,history=problem.newton(state,1.,cfg["nonlinear_tolerance"],cfg["continuation_steps"])
+        predictor=state.copy()
+        current_amplitude=float(np.sum(state[N:2*N]))
+        predictor[:-1]*=float(target)/current_amplitude
+        candidate,ok,history=problem.newton(predictor,1.,cfg["nonlinear_tolerance"],cfg["continuation_steps"])
         before=physical_score(problem,candidate) if ok else {"positive_projection":False}
         before_full=independently_audit(problem,candidate,1.) if ok else {"positive_horizontal_metric":False}
         record={"index":index,"amplitude_target":target,"initial_corrector_closed":ok,

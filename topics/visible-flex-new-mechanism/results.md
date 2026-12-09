@@ -469,3 +469,5 @@
 - [正曲率帽内法向五喷跳与抛物腰质量坐标方程](results/R940-positive-curvature-interior-regularity-and-a-scalar-mass-coordinate-equation-at-a-parabolic-cylindrical-waist.md)，连续二形的精确退化标量系统。
 
 - [手性柱腰边界内禀曲率与任有限角模全模板排除](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)，覆盖任意连续内重注册所得到的同一物理图像。
+
+- [实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。

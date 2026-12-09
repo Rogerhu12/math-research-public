@@ -1,8 +1,8 @@
 {
-  "restored_state": "restored-frozen-compact/frozen-material-K-12-N-224.npz",
-  "restored_state_sha256": "bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490",
-  "artifact_id": 16334580345,
-  "artifact_zip_sha256": "a1bd2c7afc14079a5b0e4eb89b7dbc2bb882b58e5bcc61c540900d3338d3e1f3",
+  "restored_state": "restored-frozen-compact/accepted-amplitude-0.npz",
+  "restored_state_sha256": "eb09857b5415927da9e5901051c665f972e59087ab00ac6ecc79274800913619",
+  "artifact_id": 16337047304,
+  "artifact_zip_sha256": "043b6680ba3394992b3dfb1a52006a9507272a2b76b3226aeac78e445c208f69",
   "amplitudes": [
     0.065,
     0.07,
@@ -25,8 +25,10 @@
     0.025,
     0.0125
   ],
-  "nonlinear_tolerance": 3e-9,
+  "nonlinear_tolerance": 3e-12,
   "shape_corrector_steps": 16,
   "continuation_steps": 24,
-  "maximum_physical_gauss_defect": 0.003
+  "maximum_physical_gauss_defect": 0.003,
+  "expected_beta": 0.04986471903310596,
+  "nonlinear_residual_units": "retained physical Gauss weights and literal pole amplitude; raw scaled residuals remain reported"
 }

@@ -23,7 +23,9 @@ B四sin母f18d0d00的初整球48394197638已证D<2.156281、|κ|<2.829408、reac
 
 有限原Darboux以极点/柱腰双稳定图及全角乘积解，首Jac失配已修（C定位腰y^-5相消）；48400844026独验Jac3.63e−16/原PDE1.72e−15，但N24/36/48欠分辨，其冻结失败已登记。新真核N128独网1.31e−11。[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
 
-当前源r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py；已保存实际K12N224全场23753B/SHA bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490。下一只恢复该真工件、保持β与全部g参数，继续K16/20并重建真实XYZ/三Gram/两种回返；C已接有界K16/20真实XYZ原生任务，待其实际run回执。另根本批从同一K12末工件启动6个真径规控制：每候选完整隐式纠正、独网Gauss门、原物理三喷/条件位移核；直径仍只作择优代理，未作为证书。这些改变g的构造步不算等距时间。批量Jac改为逐角64列，避免不必要全维张量内存，方程不变，先独验。
+C已从原固定β真K12续得K16/20实际XYZ，独立全三Gram约1.01e−9/2.14e−10；原scaled raw门仍失败，不能改称通过。新字面半转闭合＋腰夹持K20的48411968688三Gram样本1.40e−7，连续全域与宏观仍欠。C继续直接约束腰前三导消失。
+
+[实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 主源r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py；固定方程e2ab8cfc、Profile1bdf5c06、母面f18d0d00。本支改g仅为选构造，非等距时间。
 
 q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构造，不能算等距时间。当前q≈.06远欠宏，整像相移δE=0；真座、全闭嵌入/法管、宏观与冻结全精化仍欠。B正核正K出腰与真圆座Cauchy兼容，并实做破镜/负领；不把换投影图当全幅门已解。
 

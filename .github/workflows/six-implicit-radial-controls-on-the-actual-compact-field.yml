@@ -1,4 +1,4 @@
-name: Change the actual compact input with six implicit radial controls
+name: Continue the accepted compact field with exact physical Gauss residual weights
 on:
   push:
     paths:
@@ -37,14 +37,14 @@ jobs:
       - name: Install the pinned numerical runtime
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Restore only the exact last frozen field
+      - name: Restore only the exact accepted six-control field
         env:
           GH_TOKEN: '${{ github.token }}'
         run: |
           python - <<'PY'
           import hashlib,io,os,time,urllib.request,zipfile
           from pathlib import Path
-          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16334580345/zip'
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16337047304/zip'
           for attempt in range(4):
               try:
                   req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'actual-compact-radial-controls'})
@@ -54,13 +54,13 @@ jobs:
               except Exception:
                   if attempt==3:raise
                   time.sleep(3**attempt)
-          assert hashlib.sha256(data).hexdigest()=='a1bd2c7afc14079a5b0e4eb89b7dbc2bb882b58e5bcc61c540900d3338d3e1f3'
-          target=Path('restored-frozen-compact/frozen-material-K-12-N-224.npz')
+          assert hashlib.sha256(data).hexdigest()=='043b6680ba3394992b3dfb1a52006a9507272a2b76b3226aeac78e445c208f69'
+          target=Path('restored-frozen-compact/accepted-amplitude-0.npz')
           with zipfile.ZipFile(io.BytesIO(data)) as archive:
               names=[n for n in archive.namelist() if Path(n).name==target.name]
               assert len(names)==1
               restored=archive.read(names[0])
-          assert hashlib.sha256(restored).hexdigest()=='bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490'
+          assert hashlib.sha256(restored).hexdigest()=='eb09857b5415927da9e5901051c665f972e59087ab00ac6ecc79274800913619'
           target.parent.mkdir(exist_ok=True);target.write_bytes(restored)
           print('RESTORED_ACTUAL_FROZEN_FIELD',len(restored),hashlib.sha256(restored).hexdigest())
           PY
