@@ -46,3 +46,9 @@
 私有QUEUE本课题进行中行在20:01已核，仍为本会话/2026-12-07；未改动其他课题。原open页逐字归档提交 da895e7a916d839a3527d2757d6ea928648be2c5，现页更新提交 1c99f0132e4f9e0cce0bef5cbc7c9dccb436f01c（15837字节），GAPS补记提交33ecafe76a889758e57bb1dc5a733138d6f62661。特别纠正坏惯性端点只给 N_p∈pX，不能令所有非零参数值恒零。
 
 继续分工：literature_and_alternative 正把两固定Euler阶梯与真实首圈残数/同v-Hankel整格接合；audit_frontier 的固定Hecke边界和权二projective首导已写完整源（17a431afe56e5c52b07362d23d50a05bb3dc9418），下一结果号 **R1559** 已保留给此线；global_gap_review 正处理全Cartan乘数坐标的真实q-transverse条件与共同Sha因子。根端比较同矩阵全prime分母账，并检验相对arithmetic-leaf新输入。裸第二primitive在首A/B圈的新增log尚有无条件非零残数，不得用中心坏条件宣称整个p-curvature为零。目标仍未完成，继续实际证明，不停于本交接。
+
+### R1557补证：A quadratic saving in the denominator lattice of the same ordinary primitive minors
+
+同一固定P₆,−的near-principal非零Hankel，在3m至6m的ordinary带有精确负Smith：e_p=1为p⁴的L份，e_p=2为p²的L份，e_p≥3至多L个p。原bad的同矩阵允许分母预算因此节省(3/2+o(1))m²；未把该带节省当全prime闭合。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 20:57:38 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **aedf1ea2ab353fcc4ab010feb04aee4eb062b882**；相对前次已读提交，根 README 与本课题 README diff 均为空。
