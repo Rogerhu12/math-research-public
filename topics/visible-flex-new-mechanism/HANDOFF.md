@@ -33,7 +33,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## C exact jet extension
 
-Γ20第10物整闭$C^2$球严格reach≥1.01、$D_0<10.098881$。第34物修掉第27物超焦，完整材盘2230叶证明$\det DQ>.0250993$，全径100区间证$-.957972<K<.944258$；独立谱峰.157035。固定此正图后两真单调剪、六次物形联步得第40物，独立131×220 log峰.150678/RMS.090880，焦采样.997935、径10.089490。第34物真全焦与全空间球须独验，完整共同g及含活动座全时管仍欠。[证明、参数及真实末场](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
+Γ20第34物已成整嵌入$C^2$球，严格reach≥1.01、$D_0<10.099849082$。全83200原环胞、46936极区叶，47216余足由真实短材路全排；完整正图$\det DQ>.0250993$，全径$-.957972<K<.944258$。该物独立log谱.157035；第40物双材剪加六XYZ联步后独立.150678，焦.997935为采样。40新完整五次XYZ/再两剪与34物全域三Gram另验。完整共同g及含动座全时管仍欠。[证明、参数和运行](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 

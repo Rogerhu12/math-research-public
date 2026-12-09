@@ -314,3 +314,5 @@
 - 2026-12-09 [双帽147、单帽156及双签光滑导](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)。两类真物分别保自己的材标；新单帽固定已证厚参照的完整g继续实降。
 
 - [Actual two-sided thin-tail numerical match](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md): independent interior determinants below4.2e−13; all final controls and forward-coordinate discrepancies retained. Short-tail height costs remain and no interval shooting root is claimed.
+
+- [第34张Γ20整球严格reach≥1.01、初径<10.099849082，47,216剩余接触全付](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md#continuous-geometry-of-the-actual-thirty-fourth-sphere)。

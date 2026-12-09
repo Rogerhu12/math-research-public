@@ -257,3 +257,5 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 ## 2026-12-09 — Actual thin-tail two-sided match
 
 48337819899/J148423621672/art16303477851 found three full true corrections after retaining.995 of the last actually accepted profile. Independent interior matches at.49/.51/.53 have residuals<4.2e−13; actualh2.5495 and cut heights−1/.853309 keep the thin-tail cost. The separately measured forward p/f discrepancies are1.83e−7/2.65e−6, not hidden behind normalized determinants. Full receipt and final21controls in [the result](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md). Continue changed wide input, not another replay of this now matched numerical problem.
+
+2026-12-09 16:18 UTC C closed every remaining contact and focal cell of the thirty-fourth position. [Complete proof and exact return data](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md#continuous-geometry-of-the-actual-thirty-fourth-sphere).

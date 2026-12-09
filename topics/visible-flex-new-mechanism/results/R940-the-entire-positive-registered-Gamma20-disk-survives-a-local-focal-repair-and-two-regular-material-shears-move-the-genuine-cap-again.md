@@ -26,3 +26,24 @@ After one material-only accepted step the program accepted six further simultane
 - All-disk chart and all-radii comparison curvature, run `48343929665`, job `148445678756`, artifact `16304966653`, 462 bytes, SHA-256 `fa18737a998b6fc744b5feefa870ee1ffe629722c590dde2dc3b348b638e9cbd`.
 - Composed disk shears and changed physical position, same run, job `148445678046`, artifact `16305610169`, 20,961 bytes, SHA-256 `1eb5471561b384a1281f3669f5d16b44814c14edd126232969c5aa98a9b0dcb4`. The source and original material proof share commit `f68d3af3eddb60be681835b7b55f60e61258df80`.
 - [Complete tenth closed sphere and its strict reach proof](./R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md).
+
+## Continuous geometry of the actual thirty-fourth sphere
+
+The thirty-fourth field is a closed embedded $C^2$ sphere with reach at least $101/100$ and $D_0<10.099849082$. Consequently its reach strictly exceeds $D_0/10$. This statement uses the same physical field as the full material determinant and comparison-curvature certificates above. The independently sampled relative log-spectral peak on that field was $0.157034518$ rounded upward.
+
+Each actual affine perturbation evaluates the frozen seventeenth position, its full differential and its full second derivative. An interval calculation reconstructs both the changed direct position and this frozen reference from the genuine coefficients before multiplying by the compact mask. It restricts the original derivative Bernstein control nets and applies the retained angular Fourier remainders. The annular part covers all $83{,}200$ original material rectangles. All eight partitions terminated with zero undecided cells, 7,824,937 positive terminal leaves and no negative focal witness. On the remaining regular pole sector there were 46,936 positive leaves and zero undecided. Both signed focal matrices are therefore positive throughout the changed cap. The reflected copy has the same bound. The full centered diameter estimate from the changed cap is $10.099849081847855$ rounded outward by the native checker. The inherited waist and sleeve lie strictly inside the same bound as in the attached unchanged-world certificate.
+
+The input for the global contact proof was the new binary table of actual position, normal and the two tangent vectors for every changed foot. The regular polar injectivity cone begins at ring 334 of each cap. The other pair classes cover 338,136 pairs of root blocks, with 84,534 in each partition. The tree retained 47,216 individual cell products. Every point in these products admits a genuine connecting intrinsic path of length at most $1003635/2097152<\pi(101/100)$. Bounds on each parameter segment use the simultaneously enclosed first derivatives rounded upward to integer units of $2^{-20}$. A minimizing geodesic of length $0<L<\pi r$ has its chord projected on its initial tangent by at least $r\sin(L/r)>0$ under the focal bound. This excludes coincident distinct points and double normal chords on those leaves. The positive polar chart and the unchanged rest of the closed sphere complete the comparison. The global two-sided reach conclusion follows from the embedded double-normal and curvature criteria as in the tenth proof. The comparison error required for the full problem remains open, as does the all-time tube when the moving weak seat is installed.
+
+The immersion, polar and radius return is run `48345040787` with source `2649ca711de90d60f31f7a83214e6be5b8c784c1`. The polar job is `148449676206`, artifact `16306241127`, 10,929,510 bytes, SHA-256 `da5b098a5cc469e42d751afb7edbf316220bf4dafa2fab6e5acd5065e71855ca`. The complete nonlocal calculation is run `48346295175`, source `7ae341f183875c7b20f5f10317360e22151d70fc`. The receipts are specific to this physical position.
+
+| Partition | Focal job | Focal artifact | Positive leaves | Contact job | Contact artifact | Retained products closed |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 148449676125 | 16304078316 | 924655 | 148454195376 | 16305763069 | 7944 |
+| 1 | 148449675907 | 16306765248 | 1089707 | 148454194631 | 16304409085 | 18818 |
+| 2 | 148449675836 | 16303374985 | 973766 | 148454195449 | 16304683572 | 8860 |
+| 3 | 148449676105 | 16306555693 | 924350 | 148454195424 | 16306057761 | 11594 |
+| 4 | 148449676136 | 16304034132 | 924335 |  |  |  |
+| 5 | 148449675310 | 16306895496 | 973758 |  |  |  |
+| 6 | 148449675931 | 16305803548 | 1089714 |  |  |  |
+| 7 | 148449676039 | 16304414411 | 924652 |  |  |  |
