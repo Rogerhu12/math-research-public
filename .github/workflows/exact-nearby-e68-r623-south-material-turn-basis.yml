@@ -1,0 +1,177 @@
+name: Build the 355 true south-turn material trial traces
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-south-material-turn-basis.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  moments:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/bank
+      - name: Build all P4 mother moments on the complete original southern wing
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m py_compile "$PHYS/r623_south_material_turn_basis.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r623_south_material_turn_basis.py" moments "$t/bank" "$t/moments"
+          cp "$t/bk-rules/"*.jsonl "$t/moments/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-material-turn-moments-${{ github.run_id }}
+          path: ${{ runner.temp }}/moments
+          retention-days: 7
+          if-no-files-found: error
+  fields:
+    needs: moments
+    strategy:
+      fail-fast: false
+      matrix:
+        first: [0, 3, 6, 9, 12, 15, 18, 21]
+    env:
+      RULE_SIDE: ${{ matrix.first }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: south-material-turn-moments-${{ github.run_id }}
+          path: ${{ runner.temp }}/moments
+      - name: Condense the three radial bubbles and retain every signed trial coefficient
+        env:
+          FIRST: ${{ matrix.first }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m py_compile "$PHYS/r623_south_material_turn_basis.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          for ((block=FIRST; block<FIRST+3 && block<23; ++block)); do
+            python "$PHYS/r623_south_material_turn_basis.py" trials "$t/moments" "$t/fields" "$block"
+          done
+          cp "$t/bk-rules/"*.jsonl "$t/fields/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-material-turn-fields-${{ matrix.first }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/fields
+          retention-days: 7
+          if-no-files-found: error
+  assemble:
+    needs: fields
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: south-material-turn-fields-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fields
+      - uses: actions/download-artifact@v4
+        with:
+          name: south-material-turn-moments-${{ github.run_id }}
+          path: ${{ runner.temp }}/moments
+      - name: Verify the 355 unique physical data, digests, and all actual rule reads
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          t = Path(os.environ["RUNNER_TEMP"])
+          out = t / "joint"
+          out.mkdir()
+          rows = sorted((json.loads(p.read_text()) for p in (t / "fields").glob("south-material-turn-trials-*.json")), key=lambda x: x["first"])
+          assert [j for r in rows for j in range(r["first"], r["last"] + 1)] == list(range(355))
+          mother = json.loads((t / "moments/south-physical-legendre-moments.json").read_text())
+          for i, row in enumerate(rows):
+              p = t / "fields" / f"south-material-turn-trials-{i:02d}.npz"
+              with p.open("rb") as f:
+                  assert hashlib.file_digest(f, "sha256").hexdigest() == row["sha256"]
+              assert row["literalC0jump"] == 0 and row["momentSHA256"] == mother["sha256"]
+          rules = []
+          for folder in ("moments", "fields", "bk-rules"):
+              for p in sorted((t / folder).glob("*.rules.jsonl")):
+                  rules.extend(json.loads(line) for line in p.read_text().splitlines())
+          assert len({(r["job"],r["side"]) for r in rules}) == 10
+          receipt = dict(mother=mother, bands=rows, actualPulls=rules)
+          (out / "south-material-turn-trials.json").write_text(json.dumps(receipt, sort_keys=True))
+          print("ALL_SOUTH_MATERIAL_TRIALS", json.dumps(receipt, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-material-turn-basis-receipt-${{ github.run_id }}
+          path: ${{ runner.temp }}/joint
+          retention-days: 7
+          if-no-files-found: error
