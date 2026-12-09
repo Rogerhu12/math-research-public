@@ -32,6 +32,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window**（已证明）：[完整证明](results/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md)。同一原曲线的全own-p类型：已有有限R0上施加固定符号St商，固定p′惯性局部光滑、BKM St局部CM和Gee framed表示的维数给整商无p挠，兼容vexing。对selected-K split浅极可q²→q且每处增AL因子2，真正首逃与整个W-ray生成同步；全实际K的层积允许任D⊂T（含所有浅极）改q，AL额外指数|D|−rank_F2(Frob_H D)，2N_all−1≤⌊I(L_D)/(6·2^{e0+e_H})⌋。惰retained极以原Tate M|q+1分配，未误称M|b_q。平方改进须另排全部可分配小极；变化N_pg/T仍未给绝对界。
+
 **R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window**（已证明）：[完整证明](results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md)。同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
 
 ## 本次已核对的结构约束（不计新增G1覆盖）
@@ -52,9 +54,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## G12固定行的已证特征p结构（外素共同单位未付）
 
+**2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
+
 **2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows**（已证明）：[完整证明](notes/2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows.md)。固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
 
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-steinberg_squarefree_shallow_pole_window-bdb565848e5c.md](notes/2026-12-09-GAPS-before-steinberg_squarefree_shallow_pole_window-bdb565848e5c.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_level_59_cartan_row_ideal-8fd5b3f959d4.md](notes/2026-12-08-GAPS-before-fixed_level_59_cartan_row_ideal-8fd5b3f959d4.md)；未付量词均保留。
 
@@ -70,11 +76,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 此前完整页面保存在[2026-12-08-GAPS-before-first_exit_even_conductor_al-ea7d4c23c345.md](notes/2026-12-08-GAPS-before-first_exit_even_conductor_al-ea7d4c23c345.md)；未付量词均保留。
 
-此前完整页面保存在[2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md](notes/2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md)；未付量词均保留。
-
 ## 2. 仍须证明的原命题
-
-**2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
 
 **G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。 已另排所述固定三次norm分子、真实3处三循环的全p子族，允许U₃任大；任意分子是否通过这些norm测试仍是实际限制。 对|num J|奇平方的全族，原p≡1(12)已在两外实区间全部排，中间区间仅余五个固定非CM值的degree-one超奇异素；这种密度零尚不排孤立任大p，其他分子和p剩余类仍在。 新三CM接触另完整排0<J<1728、A=5x²的全部p≡1(12)，并把A=10x²限于p≡13(24)、3∤A的两条固定有理值同余；此子族缩小不覆盖一般分子。
 
@@ -173,4 +175,4 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 global继续对照全部原量词、其他会话和新文献作整体审视。root将完整证明按实际量词逐条登记；尚有证明缺口的内容明确留在open.md。做完一个消费者继续下一个，绝不以子族或阶段报告收尾。
 
 
-本次首逃Sturm剩余：N_pg及T_p的真pole可任大；所有大p若有真实浅极，L_p仍付q²。对固定潜好导子的deep支给显式全积界，但尚未排任大的原浅极族，G1/G2仍开。
+本次Sturm剩余：N_pg和原浅极仍可任大。已将全部层积的浅极贡献降为rad(T)，真正首逃/整个W可在split浅极降为q并用共同AL号；selected-inert浅极的真正首逃仍须q²或另付cusps论证。所有界的输入都随原E变化，G1/G2仍开。

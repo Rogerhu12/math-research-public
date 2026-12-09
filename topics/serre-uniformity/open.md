@@ -8,23 +8,15 @@
 
 ## 已付的新消费者
 
-此前完整页面保存在[2026-12-08-open-before-fixed_level_59_cartan_row_ideal-b80a6943fc90.md](notes/2026-12-08-open-before-fixed_level_59_cartan_row_ideal-b80a6943fc90.md)；未付量词均保留。
+此前完整页面见[notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md](notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md)。
 
-此前完整页面保存在[2026-12-08-open-before-fixed_dickson_fibers_and_first_digits-339542585b11.md](notes/2026-12-08-open-before-fixed_dickson_fibers_and_first_digits-339542585b11.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md](notes/2026-12-08-open-before-rational_polarization_degree_spectrum-862502b6990e.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md](notes/2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md](notes/2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md)；未付量词均保留。
+**R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window**（已证明）：[完整证明](results/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md)。同一原曲线的全own-p类型：已有有限R0上施加固定符号St商，固定p′惯性局部光滑、BKM St局部CM和Gee framed表示的维数给整商无p挠，兼容vexing。对selected-K split浅极可q²→q且每处增AL因子2，真正首逃与整个W-ray生成同步；全实际K的层积允许任D⊂T（含所有浅极）改q，AL额外指数|D|−rank_F2(Frob_H D)，2N_all−1≤⌊I(L_D)/(6·2^{e0+e_H})⌋。惰retained极以原Tate M|q+1分配，未误称M|b_q。平方改进须另排全部可分配小极；变化N_pg/T仍未给绝对界。
 
 **R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window**（已证明）：[完整证明](results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md)。同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
 
-此前完整页面保存在[2026-12-08-open-before-first_exit_all_levels_sturm-fcbba7745a31.md](notes/2026-12-08-open-before-first_exit_all_levels_sturm-fcbba7745a31.md)；未付量词均保留。
-
-**R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
-
 ## 已核对但不计新增覆盖的结构结果
+
+此前完整结构记录与所有旧链见[notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md](notes/2026-12-09-open-before-steinberg_squarefree_shallow_pole_window-4d5dce9d58cb.md)；本节仅列最近七条，不删除未付量词。
 
 **2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59**（已证明）：[完整证明](notes/2026-12-09-the-fixed-two-row-ideal-at-the-single-level-59.md)。只取p59,D2,k10,a2,c1：三Dickson纤维给实cyclotomic整环中N(B)=−603628885648057494581、N(G)=59^5；29×58乘法格HNF指数59^5且商(F59)^5，故(B,G)=(G)=唯一59素理想的五次方。固定第一C行因而在所有允许外q均为单位，全部β/s由Galois共轭及标签交换覆盖。脚本、run与SHA可复现；只付此单一level，不推一般G12或原曲线绝对p界。
 
@@ -39,30 +31,6 @@
 **R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field**（已证明）：[完整证明](results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md)。原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
 
 **2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows**（已证明的精确坐标；G12仍开放）：[完整证明](notes/2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows.md)。同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。
-
-**2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair**（完整源核对；不计新增覆盖）：[证明与核对](notes/2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair.md)。2612.00111v2 Lem7.13证明末段声称不存在的S3域由X³−12X−14直接反驳：二进Eisenstein、disc=1620、二次域Q√5、仅2/3/5歧、7处恰未歧二次。此只否定该class-field的额外2处步骤，未否定模曲线命题本身或Th7.14的两个奇level应用；后者的mod9反号ray类由ε⁸=21ε+13完整手算为零。旧完整六幂交域引用及新直接S4排除不依赖错误步骤。
-
-**2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。
-
-**R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity**（已证明；路线边界）：[完整证明](results/R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity.md)。路线边界，非G1新增覆盖：C own-good、p>3，独立Heegner域H上残像p′且绝对不可约时，任split multiplicative q有p|c_q即迫basic y_H全球p可除，SS亦适用。亲验Jetchev connected条件与Howard比较，Matar–Nekovář primitive定理给一维Selmer，level-p component quotient直接为Fp，不误用高层m>v_p(c_q)。Poitou–Tate产生反号dual类，prime-to-p残像下显式双class Chebotarev及单非零局地pairing矛盾。两原rotation curves若各有primitive basic迹，其multiplicative poles必须K-split且两支nonsplit；同为additive的pole不受此推论限制。只给首层全球可除，不声称全P或全Tamagawa乘积整除。
-
-**2026-12-04-global-gap-audit**（已证明）：[完整证明](notes/2026-12-04-global-gap-audit.md)。§8 已逐条核对 Kisin–Mocz 原文：其 Northcott 定理固定原阿贝尔簇及高度；大素数斜率估计先需固定对象的 adelic 大像，原非分裂 Cartan 异常不满足该前件；实际有理图核又落在定理允许的基域定义分支。该文未提供变化原曲线的共同阈值，属于全局输入边界核定，不计 G1/G2 新覆盖。
-
-**2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构结果，未新增原 p 排除：两条三次 cuspidal Cartan 行仍由显式 E_z、C_z 的 Frobenius 迹 Fourier 和表示；新附 X:x³=y^p−y 的实际 PGL₂ 作用、C² 商 H:Y²=T⁶+4 及 F_p 下降，准确两椭圆商为 E16 的 D 二扭和 E4。固定点公式直接恢复同一 cubic cuspidal 角色；degree (p+1)/2 与 (2,2) 同源在允许 pole q 上整分裂。X/F_p² maximal 给 Fr²=−p，cup∘Fr 产生完美对称格，反射使 T_ε(a) 是原始投影坐标平方乘单位。由此两行同位共同单位精确等价 N 平移生成 e_C²Λ 全格（G12）；整个商的饱和、正定性和表示不可约均未证明该 N 生成，保留为明确缺口。
-
-**R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant**（已证明）：[完整证明](results/R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant.md)。结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
-
-**R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent**（已证明）：[完整证明](results/R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent.md)。结构性已证明，不计新原曲线覆盖：原非整J的四邻虚二次域，任连续三枚指定ordinary signed pole ideal类阶的lcm=真N；更强，等于仅由分母共同指数及q≡±1(mod p)定义的最大T。三根迹同分母，经Darmon–Merel x^p+y^p=2z^p与二阶差分压到B=q；三不同虚域degree8、μ_p短关系和product formula排尽p>37。原R2100分别处理四类，这里给同时整阶；但该恒等式已由数值Tate推出，不能再排任何已过那两项测试的具体J,p，也不缩G1。
-
-**2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields**（已证明）：[完整证明](notes/2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields.md)。已证路线边界，不新增异常p覆盖：任N=∏p^a、p>37且p2(3)，令C=m rad(N)、(m,N)=1，J=256N³C，θ³−NCθ−C=0、w=1+Nθ。F=Qθ确为该原J所有曲线的真实全实S₃二分三次域；w普通norm1 unit content1或3，却在每个selected p完成域真为整个N次幂，深a+1/3。B=L(μN)上同三标N根生成普通未歧(Z/N)²商，6N全split，complex conjugation为−1；不依任何原异常表示假设。全实唯一实N根证明圆分增底全注入，避免[B:L]含p陷阱；CRT让F真变化且保无限非CM J。因此真实小域unit核及大ordinary标准商可以任深存在，其消灭元也必须容许相应整除。没有构造异常E或无界反例族；下一排除须有额外原E[p]全局输入。
-
-**2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch**（已证明）：[完整证明](notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。覆盖纠正，不计新结论：实际 $F=\mathbf Q(\sqrt[3]p)$ 的全体原 $K$ 已由 R1318（固定二挠号判别式3、非共域）、R1947+R2065（Gaussian 商、正导12），及 R2087（同M、二分三角在p歧、去p导子含2/3且绝对有界）合成绝对 $p$ 界。纯三次单位、预定 Fermat 扭曲秩及原 Frobenius 检验保留为结构性必要条件，移出新增大p消费者和未关支。整体存在阈值承继R2087无效性；固定r的∛(rp^j)亦只是旧固定导子支。继续真正无界的去p导子、变化F/D/U。
-
-**R2119-testing-the-prescribed-pure-cubic-phases-by-the-original-frobenius**（已证明）：[完整证明](results/R2119-testing-the-prescribed-pure-cubic-phases-by-the-original-frobenius.md)。原实际二分域 $\mathbf Q(\sqrt[3]p)$ 迫 $[J-1728]=[-3]$，所有实际 Cartan 商只在 $\mathbf Q(\sqrt{-1}),\mathbf Q(\sqrt{-2}),M,\mathbf Q(\sqrt{-6})$ 四域中。每个 $q\equiv-1\bmod24,\ q\equiv1\bmod n,\ 4q<n^2$ 同时在四域惰：原 Tate 迹排极点，原好化迹迫 $\bar J$ 超奇异。对预先确定的同一相位 $D$，真 Legendre 积必须落在至多 $(q-1)/n$ 元的陪集 $D_q^{-3}(\mathbf F_q^\times)^n$，同时满足 $1-4u$ 非平方或零及 $256(1-u)^3/u^2$ 超奇异；不同 $q$ 必须保留同一个相位。$\nu=0,a>\delta$ 时去掉单位坐标；若 $p\equiv11\bmod12,\ q=2p+1$ 为素，则强制 $q\mid\operatorname{num}(s)\operatorname{den}(s)$，或 $(5/q)=-1$ 且固定 $j=2048$ 在 $q$ 超奇异。$p\equiv59\bmod60$ 时只剩前者。不假定此类素数对无穷，不把有限可检验条件当作已排空。 **覆盖校准：本条纯p二分域整支已由旧定理绝对有界，属于结构性必要条件，不计新增大p覆盖；见[旧覆盖核对](notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。**
-
-**R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level**（已证明）：[完整证明](results/R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level.md)。原实际二分域 $F=\mathbf Q(\sqrt[3]p)$、已达 $p^a$、非整 $J$，由已付二进制单位方程先定至多 $5p^{\min(a,\delta)}$ 个 $D=(\kappa^\nu\epsilon^m)^{(3h)^{-1}\bmod p^a}$。同一原点给 $\operatorname{Tr}_{F/\mathbf Q}(\theta D Z^{p^a})=0$ 上有理点，及 $R=p^a[P]-\mathcal H$：在每个真实分母素数的形式群中非挠。对每个 $p^j$ 的全部可用斜率用真实对角群核及新部投影，并按 $S_3$ 轨道下降，得有理秩至少 $\sum_{j=1}^{a}((p-2)p^{j-1}+3)/6$，各投影独立且同时在全部原极点形式核中。$\delta=0$ 时至多五条预定扭曲，含未必全局 $p$ 次幂的非零二进制相位。没有以正根数推出不消失，也没有假定变化 Jacobian 的秩上界。 **覆盖校准：本条纯p二分域整支已由旧定理绝对有界，属于结构性必要条件，不计新增大p覆盖；见[旧覆盖核对](notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。**
-
-**R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field**（已证明）：[完整证明](results/R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field.md)。原二除三次域恰Q∛p（同一异常系数p，K不预定）时，规范w=−1/T=(1+sθ)³/(1+ps³)，J=6912ps³/(1+ps³)²；真实own contact先付k≥a，故w在p处真p^a幂，浅层余类筛不计新。两dyadic位给唯一ν=0或1..4，(w)=c₂^ν b^(p^a)。用已刊h(Q∛p)<p，定义仅依p的norm1 ε、(κ)=c₂^h及U=logε,V=logκ，所有ν>0必须V∈ZpU+p^aΛ；精确两坐标式可一并排四相位。ν0时设δ=content(U)，原w及同一λ、1−λ皆全局p^max(a−δ,0)幂；δ≥1则已有指定F(μp)中ε-root普通未歧且p处全裂C_p扩张。原非整任大pole允许；不假定δ0、不把Fermat点当无解，旧R1287五固定F/p1mod3及已有积分排除不重复计。 **覆盖校准：本条纯p二分域整支已由旧定理绝对有界，属于结构性必要条件，不计新增大p覆盖；见[旧覆盖核对](notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。**
 
 ## 正在处理的原余支
 

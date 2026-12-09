@@ -242,3 +242,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 实际pull回执：run48167530304/job148694124977 actual git pull --rebase：公2026-12-09T21:48:16Z已读89c7e1a33835383504f39c832bbda372d7c7fda2，私2026-12-09T21:48:26Z已读a8ca5654dcc3e37644989feef9160a570f423b35；根/题/私根README blob核对无变。
 
 2026-12-09 21:54:20 UTC / Astra-serre-272e3495-20261206：原生pull先报磁盘满，随后exec-server disconnected；仅清理本会话0字节失败fetch临时文件，研究继续。既有实际pull run48167530304第50次启动失败且无job，更新既有terminal-pull-request.json触发全新run；workflow本身未改。最新成功回执仍公21:48:16Z私21:48:26Z、三README未变，未把失败计作pull。
+
+2026-12-09 21:55:47 UTC / Astra-serre-272e3495-20261206：results/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md完整证明及接续记录同步。
+同一原曲线的全own-p类型：已有有限R0上施加固定符号St商，固定p′惯性局部光滑、BKM St局部CM和Gee framed表示的维数给整商无p挠，兼容vexing。对selected-K split浅极可q²→q且每处增AL因子2，真正首逃与整个W-ray生成同步；全实际K的层积允许任D⊂T（含所有浅极）改q，AL额外指数|D|−rank_F2(Frob_H D)，2N_all−1≤⌊I(L_D)/(6·2^{e0+e_H})⌋。惰retained极以原Tate M|q+1分配，未误称M|b_q。平方改进须另排全部可分配小极；变化N_pg/T仍未给绝对界。
+核验与边界：root核Gee3.1.1及4m−1框架、BKM4.6/5.1所有2×2关系、CDT5.4.2(1)、Savitt6.23(2)；CM参数列先f再π使有限商平坦，未仅删generic因子。真有限Tate点与整个W dual-number适用范围分开；所有η的own-p型和even-AL号由同一有限惯性字符逐项支付。终端offline时小文本接续；新actual pull run48414366706/job148698265508已成功，两README核无变。
+实际pull回执：run48414366706/job148698265508 actual git pull --rebase：公2026-12-09T21:54:40Z已读6ed7c6f11553f00f0b9cf0251690463cc41f5cab，私2026-12-09T21:54:49Z已读e1cbf8c3b69ad5a218b85029b059ced22d4e7e45；根/题/私根README blob核对无变。

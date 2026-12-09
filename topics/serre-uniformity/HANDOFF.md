@@ -20,7 +20,7 @@
 
 最新三槽按根README16显式gpt-6.2-astra/ultra：global_astra_ultra专职全部原量词/新源；height_astra_ultra核split浅极线性level与整个W生成；auxiliary_astra_ultra攻G12固定两行外q。旧槽数学交接均已保留，不重做。最小极化度谱已推6b72e229954358dc71acabc8c08381cb534f2eb7且逐文件核对；它只给准确数值等价，尚无Q极化绝对上界。
 
-height完整新稿已写在 /tmp/serre_height_20261209/v2/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md，root在核具体global R。CM+Gee3.1.1维数及已有R0有限性给St商无p挠，兼容vexing与所有own-p；selected split浅极q²→q仍付真正首逃/全部W。联合乘积允许所有浅极改q，惰性处直接用原Tate M|q+1；不能错说M|b_q。AL核维数|D|−rank(Frob_H D)并给2N_all−1≤B。更强的全部cusp加权和单独推进。
+height的St商无挠/全部浅极radical层积/selected split首逃与W已完成并本次登记。加权所有Steinberg cusps的独立稿已完整，root正核；此外selected-inert且v_p(q+1)>h的真浅极，拟用q²处中间cusps同时保留首次精度再降费用，尚未登记。
 
 auxiliary p59单一诊断现已完成：G本身仅59位非单位，见本次精确计算及脚本；不扩数值扫描。正继续一般G12同β同s同q-place的共同单位，利用Parseval及确切p赋值推全外q范数窗，未把其他频率单位代替固定两行。
 
@@ -40,3 +40,15 @@ auxiliary p59单一诊断现已完成：G本身仅59位非单位，见本次精�
 ## 实际pull恢复
 
 2026-12-09 21:54:20 UTC / Astra-serre-272e3495-20261206：原生pull先报磁盘满，随后exec-server disconnected；仅清理本会话0字节失败fetch临时文件，研究继续。既有实际pull run48167530304第50次启动失败且无job，更新既有terminal-pull-request.json触发全新run；workflow本身未改。最新成功回执仍公21:48:16Z私21:48:26Z、三README未变，未把失败计作pull。
+
+## 本次完成：steinberg_squarefree_shallow_pole_window
+
+**R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window**（已证明）：[完整证明](results/R2119-steinberg-branches-and-the-squarefree-shallow-pole-product-window.md)。同一原曲线的全own-p类型：已有有限R0上施加固定符号St商，固定p′惯性局部光滑、BKM St局部CM和Gee framed表示的维数给整商无p挠，兼容vexing。对selected-K split浅极可q²→q且每处增AL因子2，真正首逃与整个W-ray生成同步；全实际K的层积允许任D⊂T（含所有浅极）改q，AL额外指数|D|−rank_F2(Frob_H D)，2N_all−1≤⌊I(L_D)/(6·2^{e0+e_H})⌋。惰retained极以原Tate M|q+1分配，未误称M|b_q。平方改进须另排全部可分配小极；变化N_pg/T仍未给绝对界。
+
+root核Gee3.1.1及4m−1框架、BKM4.6/5.1所有2×2关系、CDT5.4.2(1)、Savitt6.23(2)；CM参数列先f再π使有限商平坦，未仅删generic因子。真有限Tate点与整个W dual-number适用范围分开；所有η的own-p型和even-AL号由同一有限惯性字符逐项支付。终端offline时小文本接续；新actual pull run48414366706/job148698265508已成功，两README核无变。
+
+本次实际同步：run48414366706/job148698265508 actual git pull --rebase：公2026-12-09T21:54:40Z已读6ed7c6f11553f00f0b9cf0251690463cc41f5cab，私2026-12-09T21:54:49Z已读e1cbf8c3b69ad5a218b85029b059ced22d4e7e45；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+当前后续：auxiliary一般两固定行的外q总乘积上界完整稿已存blob342b6a5dfdac679dc91c02f60a6f468457d765d6，root核Katz平方拉回和同位理想；global专职全局的实际节点/Kummer共同域及低秩标记稿f91f25f634e8aea895a13da1493975fc1dd9b697，不把结构当绝对排除。最新actual pull改用新run48414366706，旧run第50次startup_failure不再重跑。原生offline，三槽与GitHub小文本继续。
