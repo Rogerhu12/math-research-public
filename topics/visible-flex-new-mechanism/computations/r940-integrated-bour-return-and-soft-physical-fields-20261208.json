@@ -1,5 +1,5 @@
 {
- "entry": "whole_24_physical_world_geometry.py",
+ "entry": "only_3688_full_cartesian_curvature_cells.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1044,14 +1044,26 @@
   "whole_24_physical_world_geometry.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_price_all_time_tangent_and_double_normal_geometry_on_the_actual_24_of_256_full_cartesian_torus_update.py",
    "3eff40cc2fc8d03627c8e80ad3fefc971d2fafde"
+  ],
+  "only_3688_full_cartesian_curvature_cells.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_3688_retained_curvature_cells_of_the_full_cartesian_24_of_256_world_update_against_its_true_area_scale.py",
+   "3d7ef5d794ad24409eb0be79266358b3cfdaaafe"
+  ],
+  "restricted_area_focal_replay.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restrict_the_actual_area_scale_and_refine_only_the_two_remaining_focal_time_slabs_of_the_registered_equal_area_torus.py",
+   "7a79fa4038f6aeb9b17420999162546c2194adab"
   ]
  },
  "previous": [
-  16314853294,
-  "5bd783809a6ce6f587fb20ec8f7db4a7382f535e5b87c7976816aa1a9dc8d6c5"
+  16316012331,
+  "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
  ],
- "subject": "Price all 332 time intervals of the actual 24/256 physical update from the whole Cartesian spline space at its own initial diameter",
+ "subject": "Replay just the 3688 retained curvature boxes in time blends 0 and 2 of the 24/256 physical world",
  "additional_previous": [
+  [
+   16314853294,
+   "5bd783809a6ce6f587fb20ec8f7db4a7382f535e5b87c7976816aa1a9dc8d6c5"
+  ],
   [
    16309124758,
    "3bdf1f0b2e62a684b5290ab5b0d9cc734ec90251b5b3a58b4cd774e636236608"
@@ -1109,5 +1121,8 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": []
+ "restore_members": [
+  "remaining-full-step-focal.txt",
+  "continuous-new-full-step-slab-counts.txt"
+ ]
 }
