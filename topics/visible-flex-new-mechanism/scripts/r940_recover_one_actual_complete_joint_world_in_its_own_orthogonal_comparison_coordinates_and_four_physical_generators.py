@@ -23,6 +23,7 @@ def restore(root,cfg):
     data=load(root/cfg['world_member']);base=load(root/cfg['bridge_member']);parent=load(root/cfg['continued_world_member'])
     layers=load(root/cfg['layers_member']);bundle=load(root/cfg['comparison_bundle_member'])
     pair=json.loads((root/cfg['continued_pair_member']).read_text())
+    if pair['actual_joint_state_sha256']!=cfg['actual_joint_state_sha256']:raise ValueError('unexpected parent identity')
     if pair['world_sha256']!=cfg['continued_world_sha256'] or pair['comparison_sha256']!=cfg['comparison_bundle_sha256']:
         raise ValueError('split parent pair')
     if str(parent['actual_joint_state_sha256'])!=str(bundle['actual_joint_state_sha256']) or str(parent['actual_joint_state_sha256'])!=pair['actual_joint_state_sha256']:
@@ -94,14 +95,25 @@ class Inverse:
         z=pred[:,0]+1j*pred[:,1];t=target[:,0]+1j*target[:,1]
         z/=np.maximum(abs(z),1);hist=[]
         for it in range(28):
-            raw=self.qmap(z);err=raw[:,0]-target;bad=np.linalg.norm(err,axis=1)>2e-11;hist.append(float(np.linalg.norm(err,axis=1).max()))
+            raw=self.qmap(z);err=raw[:,0]-target;res=np.linalg.norm(err,axis=1);bad=res>2e-13;hist.append(float(np.linalg.norm(err,axis=1).max()))
             if not bad.any():return z,raw,hist
             Jac=raw[bad,1:3];dz=np.linalg.solve(Jac.transpose(0,2,1),err[bad,:,None])[:,:,0]
-            step=dz[:,0]+1j*dz[:,1];factor=np.ones(len(step));out=z[bad]-step
-            ids=abs(out)>1+2e-13
-            while np.any(ids) and np.max(factor[ids])>1e-6:
-                factor[ids]*=.5;out=z[bad]-factor*step;ids=abs(out)>1+2e-13
-            out/=np.maximum(1.,abs(out));z[bad]=out
+            step=dz[:,0]+1j*dz[:,1]; zb=z[bad].copy();target_b=target[bad]
+            factor=np.ones(len(step));ind=np.arange(len(step));prev=res[bad]
+            # Per-point monotone backtracking for the fully composed 84-layer map.
+            for sub in range(22):
+                trial=zb[ind]-factor[ind]*step[ind];inside=abs(trial)<=1+4e-15
+                accept=np.zeros(len(ind),bool)
+                if inside.any():
+                    tri=trial[inside]/np.maximum(1.,abs(trial[inside]))
+                    fwd=self.qmap(tri)[:,0]
+                    accept[inside]=np.linalg.norm(fwd-target_b[ind[inside]],axis=1)<prev[ind[inside]]
+                zb[ind[accept]]=trial[accept]/np.maximum(1.,abs(trial[accept]))
+                ind=ind[~accept]
+                if not len(ind):break
+                factor[ind]*=.5
+            if len(ind):raise ArithmeticError('inverse line search failed '+str(prev[ind].max()))
+            z[bad]=zb
         raise ArithmeticError('inverse material comparison chart failed '+str(hist))
 
 
@@ -158,7 +170,6 @@ def rows(carrier,mapper,mt,inv,radii,angles,arcs,psi):
                 meridian_arclength=arcs,angle_origin=psi,material_angle=angles,
                 comparison_circumference_radius=metric_jets(mt,radii)[2]),reports
 
-
 def audit_frames(field):
     X=field['orthogonal_world_six'];R=field['orthogonal_frames'];a,b,m,n=field['actual_four_controls'].transpose(2,0,1)
     T,V,N=R[:,:,:,0],R[:,:,:,1],R[:,:,:,2]
@@ -206,7 +217,8 @@ def main():
         np.savez_compressed(out/f'parent-physical-orthogonal-four-generator-field-{key}.npz',
                 pair=pair['actual_joint_state_sha256'],source_world=cfg['continued_world_sha256'],
                 source_comparison=cfg['comparison_bundle_sha256'],normal_radius=float(parent['normal_radius']),
-                diameter=float(parent['diameter_bound']),**field)
+                diameter=float(parent['diameter_bound']),
+                outward_sign=-float(parent['outward_sign']),positive_ray_numerators=parent['positive_ray_numerators'],**field)
         (out/'summary.json').write_text(json.dumps(dict(pole=pole,canonical_azimuth_shift=shift,reports=reports),indent=2))
 
 
