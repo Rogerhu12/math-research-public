@@ -1,0 +1,86 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48067951205,
+    "job_id": 148127663849,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "attempt": 27,
+    "name": "rules-refresh",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T07:33:51Z",
+        "completed_at": "2026-12-09T07:34:00Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T07:34:00Z",
+        "completed_at": "2026-12-09T07:34:01Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T07:34:01Z",
+        "completed_at": "2026-12-09T07:34:01Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T07:34:01Z",
+        "completed_at": "2026-12-09T07:34:07Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48067951205,
+    "job_id": 148127663849,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "archive_id": 16259202378,
+    "archive_name": "q151-extension-48067951205-27-rules-refresh",
+    "archive_bytes": 1746,
+    "archive_sha256": "e688e6119a58c26705d6a82b19cb50664fd714f6bcbabd7c442923b19b574920"
+  },
+  "registered_original_request": null,
+  "delivery_request": [
+    "parameters/receive_R27_rules_JSON_from_the_original_completed_pull_4f20805d.json",
+    "d7ea4070c115214208af9ac65992ad20becaaee4600fe22ee2ce2d875962ffce"
+  ],
+  "delivery_execution": {
+    "run_id": "48254214494",
+    "attempt": "1",
+    "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+    "case": "receive-rules-R27-JSON-from-original-successful-archive"
+  },
+  "members": [
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1720,
+      "sha256": "872d56903c024b9a14ba5faaef1bea124b3a6a55018f41219eeda17a7b7cf1e2",
+      "published": "original_R27_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "rules.json",
+      "bytes": 1548,
+      "sha256": "de789909102d0a12f7ce68829e2cb0ef504b06850a50c49145235e3c7fdbfc10",
+      "published": "original_R27_reader/rules.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
