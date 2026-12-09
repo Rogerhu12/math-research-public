@@ -1,0 +1,12 @@
+{
+  "name": "read-actual-581-publication-and-579-cancellation-context",
+  "script": "read_actual_completed_job_failure_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_actual_581_publication_and_579_cancellation_context_4f20805d.json",
+    "--plan-sha256",
+    "6175d905e65198ca4761083732c0886553bc9185892eabac4db5f0eaf6349e6e",
+    "--out",
+    "{out}"
+  ]
+}

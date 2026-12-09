@@ -1,0 +1,22 @@
+{
+  "name": "H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+  "script": "contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d.json",
+    "--plan-sha256",
+    "4bddb0d327baaf7ebcb2966ecf11698431ddb2329b209c526a22627ec928e15c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entry": [
+    "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+    "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+  ],
+  "producer": [
+    "scripts/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+    "770647ac97c5eef7782bac9998d6d6fe32aeeca657c2d108d541c9a141d18c1e"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.json",
+    "46137a6d50a0d7fe02c13c0e81e7b1501f197b9aa467929578995c8f838d910f"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d_job.json",
+    "3e514062d77beededf5be73dd04eb87beaa54131a3a11159a148a0f34806aa07"
+  ],
+  "original_reader": [
+    "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+    "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d"
+  ],
+  "baseline_reader": [
+    "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+    "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+  ],
+  "baseline_reader_plan": [
+    "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+  ],
+  "expected_execution": [
+    48374987218,
+    148557290929,
+    "0f488bc16330adcae66c092fdec1fd397b0c1e7a"
+  ],
+  "archive": {
+    "run_id": 48374987218,
+    "job_id": 148557290929,
+    "source_commit": "0f488bc16330adcae66c092fdec1fd397b0c1e7a",
+    "archive_id": 16346018100,
+    "archive_name": "q151-extension-48374987218-1-H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
+    "archive_bytes": 19175835,
+    "archive_sha256": "7c128195e054c239a47b79c70bcea650a98765ef14fb0a368b7af3ebc3acff34"
+  },
+  "original_recent_reader": [
+    "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+    "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+  ]
+}

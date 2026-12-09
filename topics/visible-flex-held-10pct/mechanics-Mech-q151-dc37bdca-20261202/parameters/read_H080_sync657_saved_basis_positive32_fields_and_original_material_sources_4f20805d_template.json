@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H080-sync657-saved-basis-positive32-readback-v1",
+  "entry": [
+    "scripts/read_H080_sync657_saved_basis_positive32_fields_and_original_material_sources_4f20805d.py",
+    "a3613b81b1f84184c12ba2db0390cf68c9227499078bf7ee91dbfedee4963d5c"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
+    "a0c9fee653b732f727cd75ea0ae732f8d0b72cf1141a210a8431cfb234ca3484"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d.json",
+    "4bddb0d327baaf7ebcb2966ecf11698431ddb2329b209c526a22627ec928e15c"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d_job.json",
+    "08c0fe5d175ad103fe8182545f091aa76e72c3cce235437be4674d73ac0c44c6"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": {
+    "run_id": null,
+    "job_id": null,
+    "source_commit": null,
+    "archive_id": null,
+    "archive_name": null,
+    "archive_bytes": null,
+    "archive_sha256": null
+  },
+  "original_step_conclusions": {
+    "7": null,
+    "10": null,
+    "11": null,
+    "12": null
+  },
+  "reader_case": null
+}

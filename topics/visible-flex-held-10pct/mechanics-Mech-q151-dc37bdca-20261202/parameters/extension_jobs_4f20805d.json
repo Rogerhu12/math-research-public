@@ -1,27 +1,53 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 590,
+  "batch": 592,
   "jobs": [
     {
-      "name": "H020-soft-free295-thirteen-steps-and-432-paired-material-tiles",
-      "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+      "name": "H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+      "script": "contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d.json",
         "--plan-sha256",
-        "0d05a577c6c42aaa684b87953219158608a1d839538576a5c3bb72aff2df022d",
+        "4bddb0d327baaf7ebcb2966ecf11698431ddb2329b209c526a22627ec928e15c",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
         "--tile-rings",
         "4",
+        "--minutes",
+        "270",
         "--kernel-cache-mib",
         "0"
+      ]
+    },
+    {
+      "name": "read-H080-free50-after-581-saved-radius-and-measured-K32",
+      "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free50_after_581_saved_radius_and_measured_K32_4f20805d.json",
+        "--plan-sha256",
+        "40cb22281c11a53a6f97634f99f745e758458ac7825e1ab13a784bb0bc81385f",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-actual-581-publication-and-579-cancellation-context",
+      "script": "read_actual_completed_job_failure_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_actual_581_publication_and_579_cancellation_context_4f20805d.json",
+        "--plan-sha256",
+        "6175d905e65198ca4761083732c0886553bc9185892eabac4db5f0eaf6349e6e",
+        "--out",
+        "{out}"
       ]
     }
   ]

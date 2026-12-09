@@ -1,0 +1,481 @@
+{
+  "schema": "q151-engineering-batch592-saved-basis-physical-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "scope": "Continue Q0 held-shell numerical cases under the original PA12 nonlinear elastic Koiter model and existing scientific gates; Q1-Q5 accepted results unchanged.",
+  "prepared_from": "0e91c1a645ade3b6e0b7e9c448d3580420daefbe",
+  "H080": {
+    "case": "H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+    "physical_coordinates": 657,
+    "allowed_coordinates": 650,
+    "total_allowed_with_fingers": 652,
+    "inherited_accepted_steps": 48,
+    "inherited_immutable_members": 740,
+    "point": [
+      "5852964fccdb4a206627a842bc3dc6b43447a96b5dc1a052001160076ba09f9c",
+      "53eb2fbdc4fabc65be53dbee3538e079584563b59c53444f2530d1bdc7234b03"
+    ],
+    "original_W_raw": "85168b888cab991423400be722139e78a6e51f16ac7807145a5bd030ae2abffd",
+    "original_W_archive": {
+      "run_id": 48399218635,
+      "job_id": 148644062283,
+      "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+      "archive_id": 16333399326,
+      "archive_bytes": 9326480,
+      "archive_sha256": "24437002e154ae025bb5d949b4b4ac46820c261abf1dcaac1331090e725585cd"
+    },
+    "completed_positive_sources_archive": {
+      "run_id": 48319388235,
+      "job_id": 148357542866,
+      "source_commit": "20793caab2dbd3eb1382bc8a6518662d4169a330",
+      "archive_id": 16296193798,
+      "archive_bytes": 8604326,
+      "archive_sha256": "b4f77d5138f7e1bd072b2a9bcea148aaec71f29b105a2506bc2967235875aae6"
+    },
+    "natural_H0": null,
+    "historical_A_recreated": false,
+    "physical_input_checks": "All 84 original captured native factors, raw containers, shapes and dtypes; true complete W657; original physical window columns, order and seven averaged pose controls. Actual current A is independently recorded and AW/current constraints retain 1e-7.",
+    "initial_source_use": "Reuse completed shell sums and full shell gradients at orders 16/32. Read new actual contact twice at the literal old point; separately retain original observations, actual new TOTAL assembly, and both control reads. No initial material traversal.",
+    "current_original_residuals": {
+      "order16": 0.641802466958659,
+      "order32": 0.6434512092233717,
+      "stationarity_threshold": 0.00002,
+      "stationary": false
+    },
+    "history": "Original 48 rows and 740 members retained. Old pending i48 source8 explicitly retired without relabelling; fresh TOTAL history empty. Original proposal650 plus 48 chronological SHELL secants is an approximate direction model, never natural H0.",
+    "scientific_gates": {
+      "stationarity": 0.00002,
+      "adjacent_relative_change": 0.02,
+      "pose_constraint": 1e-7,
+      "paired_Armijo": "Original 1e-4 alpha slope with actual two-point work; all original pose/finite checks retained"
+    },
+    "numerical_roundoff": "Compensated paired work is not a rigorous error bound.",
+    "actual_execution": null,
+    "future_pure_template": "Only bind future run/job/source/archive identities after real publication.",
+    "review_checkpoint": "b09f060aff4f263710e536cdcac61386dbf44f61",
+    "initial_search_policy": {
+      "schema": "q151-H080-sync657-initial-model-radius-v1",
+      "base_radius": 1e-8,
+      "original_radius_cap": 100,
+      "selection": "max(base,min(original_cap_solve_norm,positive_Cauchy_norm,cap))",
+      "nonpositive_or_unavailable_Cauchy": "base_radius",
+      "only_new_iteration": 48,
+      "first_segment_limit": 13,
+      "fallback_segment_limit": 13,
+      "fallback": "same direction, absolute alpha bounded by base_radius/direction_norm; original feedback and true rejection required"
+    },
+    "initial_search_scope": "At the first new i48 only, use the actual652 coupled model and true positive32 TOTAL gradient. Register max(1e-8,min(norm(original shifted direction at radius100),norm(positive-curvature Cauchy step),100)); invalid or nonpositive Cauchy data leave the baseline unchanged. This is a search setting, not a measured decrease or natural Hessian.",
+    "transaction_and_fallback": {
+      "initial_model": "Commit actual H/g/capped/Cauchy vectors and chosen R before changing only the new epoch's radius. If interrupted before the first direction, restore that same signed H. Old x/d/history/source arrays remain unchanged.",
+      "first_segment": "Original adaptive 13 lengths and original curvature feedback.",
+      "second_segment": "Only thirteen actual rejected trials qualify; pending material is not rejection. Keep same stored direction and slope, absolute alpha=min(original next alpha,1e-8/direction norm), up to13 additional lengths.",
+      "acceptance": "Original finite/proper-pose/constraint/paired-Armijo and 2e-5/2% scientific gates unchanged. Later accepted radius updates keep the original measured-quality policy.",
+      "pure": "Independent checks of model scalars, Cauchy vector, selected R, exact source/frame ownership, atomic initial-state interval, actual alpha sequence, all rejection references and represented/duplicate/pending stops."
+    }
+  },
+  "H060": {
+    "original_job": {
+      "run_id": 48371563198,
+      "job_id": 148545011490,
+      "started_at": "2026-12-09T18:15:31Z",
+      "step7_started_at": "2026-12-09T18:34:13Z",
+      "step7_ended_at": "2026-12-09T19:03:19Z",
+      "step7_conclusion": "cancelled",
+      "step10_12": "skipped",
+      "job_completed_at": "2026-12-09T19:47:34Z",
+      "job_conclusion": "failure",
+      "cancellation_reason": null,
+      "usable_new_checkpoint": null,
+      "source_commit": "06ae17511563291823b6f3b96eb8e6da20c01773"
+    },
+    "matrix": {
+      "run_id": 48350524652,
+      "job_id": 148469610462,
+      "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+      "archive_id": 16307489998,
+      "archive_bytes": 261627793,
+      "archive_sha256": "256af206cf1e2311ad237ae0741e24d4c0e1cea248d137b8b7475e73c83deb63",
+      "expired_at_observation": false,
+      "expires_at": "2026-12-14T16:54:04Z",
+      "natural_batches": 84,
+      "final_blocks": 33,
+      "raw": "0067751b701ef1ccba58cf73867938b38f00f0f3e51ef7308880384e726cb16a"
+    },
+    "actual_request": {
+      "job_id": 148545011490,
+      "run_id": 48371563198,
+      "time": "2026-12-09 23:07:56 UTC",
+      "response": {
+        "success": true
+      },
+      "archive_id": 16307489998
+    },
+    "retried_job_id": 148744670264,
+    "last_actual_step": "Step6 success; Step7 in progress at 2026-12-09T23:25:11Z",
+    "worker": [
+      "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+      28575,
+      "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+    ],
+    "plan": [
+      "parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+      21632,
+      "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2"
+    ],
+    "source_chain": [
+      "03f5f5cc0006d4aa6730419d63ee68e5af5f8af366b937dc8c2135938025e21f",
+      "c1f3d7ae3d4c5040c301a9bf14b694fd42cff373b286dcb7d58bf9c3a3c20fc8"
+    ],
+    "verified_behavior": "The existing worker continues finite descending physical searches when the original-scale oracle is unsupported. It uses the already complete actual H0 as search input. Original-scale stationary stays false until independently supported; no original scientific gate is relaxed.",
+    "old_scale_gap": "Historical H0 raw 2f452338... is not matched. A valid traceable bound on all old 4113 bulk projection columns remains unavailable; actual 108 added projections do not replace it. A seed-whitener norm bound cannot be assigned to the full nested frame.",
+    "new_accepted_physical_field": null,
+    "retried_run_attempt": 2
+  },
+  "H020": {
+    "source_commit": "4e4bc89487f0744dcbc615eb73650b98db691308",
+    "run_id": 48419879908,
+    "job_id": 148718044349,
+    "step7_started_at": "2026-12-09T22:42:11Z",
+    "observation_at": "2026-12-09T22:59:52Z",
+    "status": "in_progress",
+    "accepted_parent_steps": 13,
+    "residual": 0.0002085956022992736,
+    "new_readback": null
+  },
+  "rules": {
+    "refresh": 50,
+    "commit": "486e47e869a5e1b8aa1045447ca694c8ac3fe76f",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-50-rules-refresh/output/rules.json",
+    "bytes": 1548,
+    "sha256": "4bd412139e105f07f1de304b1180884d0631077e9554141825eaece2ad63c688",
+    "git_blob": "2485233aec27e20620a016c7eabdc1556ee37a51",
+    "public_pull": "2026-12-09T23:14:42.365799+00:00",
+    "private_pull": "2026-12-09T23:14:47.613843+00:00",
+    "readme_diffs_empty": true,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_readme": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "request": {
+      "job_id": 148724297429,
+      "time": "2026-12-09 23:13:54 UTC",
+      "result": {
+        "success": true
+      }
+    },
+    "current_job_id": 148748200205,
+    "next_request_utc": "2026-12-09T23:54:42Z",
+    "actual_pull_deadline_utc": "2026-12-10T00:14:42Z"
+  },
+  "manifest_layout": {
+    "writer_commit": "149c54e5d6992932cfe248f358e94b4d2a39754b",
+    "actual_R49_manifest_blob": "d58ee91fedd7d7133324e0e0e52b06dcb43e7fa9",
+    "previous_bytes": 991717,
+    "current_bytes": 749815,
+    "lexical_layout_saved_bytes": 241902,
+    "scope": "Only whitespace outside JSON strings; exact root legacy marker retained. R49 registry reference also legitimately changed; no claim of whole old/current object identity."
+  },
+  "validation": {
+    "whole_file_signatures": true,
+    "independent_static_reviews": 3,
+    "native_compilation": false,
+    "numerical_execution": false,
+    "reason": "Selected execution environment unavailable; actual Actions execution and pure readback still required.",
+    "original_pre_radius_comparison": {
+      "core": {
+        "same": [
+          "check",
+          "raw",
+          "encoded",
+          "plain",
+          "save",
+          "ref",
+          "checked_bytes",
+          "once",
+          "named",
+          "content_arrays",
+          "original_update",
+          "selected_value",
+          "initialize_state",
+          "source",
+          "measure",
+          "activate",
+          "measure_file",
+          "has_measure",
+          "evaluate",
+          "verify_point",
+          "paired",
+          "model",
+          "before_direction",
+          "decision",
+          "length_record",
+          "accepted",
+          "solver",
+          "run",
+          "changes"
+        ],
+        "diff": [
+          "seeded_initial",
+          "__init__",
+          "final_sources"
+        ],
+        "added": [
+          "anchored_positive_sources"
+        ]
+      },
+      "paired": {
+        "same": [
+          "check",
+          "raw",
+          "encoded",
+          "digest",
+          "signed",
+          "actual",
+          "module",
+          "function",
+          "replace",
+          "components",
+          "add",
+          "value",
+          "root_folder",
+          "reference",
+          "uniform_pair",
+          "begin",
+          "write",
+          "paired_add",
+          "paired_guard",
+          "paired_row_function",
+          "capture",
+          "contact_owner",
+          "contact_and_springs",
+          "total_work"
+        ],
+        "diff": [
+          "identity",
+          "rectangle_pair"
+        ],
+        "added": []
+      },
+      "pure": {
+        "same": [
+          "actual",
+          "list_arrays",
+          "named_arrays",
+          "values",
+          "__init__",
+          "get",
+          "ref",
+          "document",
+          "relative",
+          "endpoint",
+          "pages",
+          "flush",
+          "audit_field"
+        ],
+        "diff": [
+          "run"
+        ],
+        "added": [
+          "audit_saved_physical_inputs",
+          "audit_initial_sources"
+        ]
+      }
+    },
+    "original_pre_radius_checkpoint": "98ddd8f0871bca2afe2590035281e8a711f0aebb",
+    "final_static_review": {
+      "whole_seven_file_remote_signatures": true,
+      "physical_builder_and_original_material_sources": "Reviewed independent physical-source entry and actual84/W/pose assembly; no further physical-formula change in the initial-radius revision.",
+      "paired_helper_unchanged_sha256": "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2",
+      "radius_and_resume": "Root reviewed original/full first draft and corrected stored-H boundary. 428 checked the Cauchy/capped formula and supplied its independent readback; child checked original journal format, true trial sequence and fallback readback; 447 integrated signed files.",
+      "native_compilation": false,
+      "numerical_execution": false,
+      "actual_input_replay_and_convergence": "Still require real Actions execution and actual pure readback; no completed-source recomputation."
+    }
+  },
+  "publication": {
+    "scope": "Only existing q151 engineering directory",
+    "transport": "Root README rule17 complete UTF8 small text fallback after native environment unavailable",
+    "force_push": false,
+    "files": [
+      {
+        "path": "scripts/contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
+        "bytes": 36183,
+        "sha256": "a0c9fee653b732f727cd75ea0ae732f8d0b72cf1141a210a8431cfb234ca3484",
+        "git_blob": "6a94d189b4e914123cc6c53120225b5e647df2fe",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+        "bytes": 53162,
+        "sha256": "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc",
+        "git_blob": "d3ac30752d020fa64ca3feff19b0b56b3201f67e",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "scripts/pair_H080_sync657_in_the_saved_allowed_basis_without_a_natural_reference_4f20805d.py",
+        "bytes": 20558,
+        "sha256": "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2",
+        "git_blob": "78529032d6786a8da1bbf9cc1c1731cfc0eb1bde",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "scripts/read_H080_sync657_saved_basis_positive32_fields_and_original_material_sources_4f20805d.py",
+        "bytes": 70584,
+        "sha256": "a3613b81b1f84184c12ba2db0390cf68c9227499078bf7ee91dbfedee4963d5c",
+        "git_blob": "caaeede40a9750830122b3e7d170d3826a57ad6b",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d.json",
+        "bytes": 16692,
+        "sha256": "4bddb0d327baaf7ebcb2966ecf11698431ddb2329b209c526a22627ec928e15c",
+        "git_blob": "d5cf8f635e7ac90a1945eb7fc8048fa2bc6bd0ef",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d_job.json",
+        "bytes": 585,
+        "sha256": "08c0fe5d175ad103fe8182545f091aa76e72c3cce235437be4674d73ac0c44c6",
+        "git_blob": "cab991651733178e61e476a584a8ed197b412f8c",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "parameters/read_H080_sync657_saved_basis_positive32_fields_and_original_material_sources_4f20805d_template.json",
+        "bytes": 1402,
+        "sha256": "eb77f52f0f3b37a8bccdd5bdad7d4f4bff2ccc688ce66e613ed5da74818c726c",
+        "git_blob": "8a8f4d83b0b87b1bf87adb5e4bd20faf0863f8be",
+        "verified_source_commit": "b09f060aff4f263710e536cdcac61386dbf44f61"
+      },
+      {
+        "path": "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+        "bytes": 6967,
+        "sha256": "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80",
+        "git_blob": "e71cd3a65bdbd506b3db3c6f0a786948bfef9e99",
+        "verified_source_commit": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9"
+      },
+      {
+        "path": "parameters/read_actual_581_publication_and_579_cancellation_context_4f20805d.json",
+        "bytes": 1121,
+        "sha256": "6175d905e65198ca4761083732c0886553bc9185892eabac4db5f0eaf6349e6e",
+        "git_blob": "ea0898e5c316a481d614e5c1b18e97e2267cbc54",
+        "verified_source_commit": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9"
+      },
+      {
+        "path": "parameters/read_actual_581_publication_and_579_cancellation_context_4f20805d_job.json",
+        "bytes": 387,
+        "sha256": "5b69d98b8402f9a72bffe88e051e1febef34851e8de555262103c7e6b78bc0db",
+        "git_blob": "099fcec719024a07aae735546bb0b489e0d74532",
+        "verified_source_commit": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9"
+      },
+      {
+        "path": "parameters/read_H080_free50_after_581_saved_radius_and_measured_K32_4f20805d.json",
+        "bytes": 2179,
+        "sha256": "40cb22281c11a53a6f97634f99f745e758458ac7825e1ab13a784bb0bc81385f",
+        "git_blob": "ecf86d9898df5207ab3b88afee0e8f40c73ca7e9",
+        "verified_source_commit": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9"
+      },
+      {
+        "path": "parameters/read_H080_free50_after_581_saved_radius_and_measured_K32_4f20805d_job.json",
+        "bytes": 441,
+        "sha256": "71f47945a870b13b0936f9692b1bfb6a357893ad27683b87f44e8c27b1604650",
+        "git_blob": "89312cc4c399597ab5d38f04bedc9595f1e28a03",
+        "verified_source_commit": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9"
+      },
+      {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 1687,
+        "sha256": "386c3aca67521be98317093a3bd7074d9833978e1a560ef30e5c7ac7a2660d85",
+        "git_blob": "d6195f8fcfee84190c0e1fd329d8963ad145aa7c"
+      },
+      {
+        "path": "HANDOFF.md",
+        "bytes": 8459,
+        "sha256": "243a191b27a43cacc23beb292548713e6ccbf285fd86abb9380623b3f13fa70f",
+        "git_blob": "ff7e2c3e080f97852507fd58560c464ab6b7e8b5"
+      },
+      {
+        "path": "RUN_LOG.md",
+        "bytes": 38824,
+        "sha256": "85b262894ce006a8779b3cda859255c06668101b36e36e07b23cf3cd829400f4",
+        "git_blob": "a12b3cc4c2fbf850823c451c7ec43815e3181571"
+      },
+      {
+        "path": "REPRODUCE.md",
+        "bytes": 28141,
+        "sha256": "f5acdd7085cbc5ffb4633f4e262cf3016df031d01be68914d48f15e2e858e84e",
+        "git_blob": "81afee0fde4a07bc3076bd9d5a0cfb5ccfdb0ebe"
+      }
+    ],
+    "publication_commit": "Recorded by the actual Git commit and workflow receipts",
+    "note_excluded_from_own_hash_inventory": true,
+    "expected_jobs": [
+      "H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+      "read-H080-free50-after-581-saved-radius-and-measured-K32",
+      "read-actual-581-publication-and-579-cancellation-context"
+    ],
+    "preparation_checkpoint_documents": "33d7d6a7e2752fb38bad5f2c21e30355826561c9",
+    "extra_readers_checkpoint": "4ed5fe9c787cf79d61cab603e8953fa9cce1f5f9",
+    "current_engineering_bytes_before_write": 199310637
+  },
+  "rules_previous": {
+    "refresh": 49,
+    "commit": "a6a05d53d3ee33773a0e0811eb579a9560d05ffd",
+    "path": "results/runs/48067951205/extension-49-rules-refresh/output/rules.json",
+    "bytes": 1548,
+    "sha256": "50940f3dc4f016d668e8c6412dde37fd513bf8fb2497858edaaff56d2d9b6d8d",
+    "public_pull": "2026-12-09T22:35:06.169592+00:00",
+    "private_pull": "2026-12-09T22:35:10.218253+00:00",
+    "readme_diffs_empty": true,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_readme": "f91824ac60d4bc6180e9920d249caacfde83f714"
+  },
+  "H080_free50": {
+    "execution": {
+      "run_id": 48374987218,
+      "job_id": 148557290929,
+      "source_commit": "0f488bc16330adcae66c092fdec1fd397b0c1e7a",
+      "attempt": 1
+    },
+    "step7": {
+      "conclusion": "failure",
+      "start": "2026-12-09T18:51:07Z",
+      "end": "2026-12-09T23:21:21Z",
+      "actual_failure_type": null
+    },
+    "step10": "success",
+    "step11": "success",
+    "step12": {
+      "conclusion": "failure",
+      "start": "2026-12-09T23:21:24Z",
+      "end": "2026-12-09T23:21:31Z",
+      "reason": null
+    },
+    "job_completed": "2026-12-09T23:21:35Z",
+    "archive": {
+      "run_id": 48374987218,
+      "job_id": 148557290929,
+      "source_commit": "0f488bc16330adcae66c092fdec1fd397b0c1e7a",
+      "archive_id": 16346018100,
+      "archive_name": "q151-extension-48374987218-1-H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
+      "archive_bytes": 19175835,
+      "archive_sha256": "7c128195e054c239a47b79c70bcea650a98765ef14fb0a368b7af3ebc3acff34"
+    },
+    "pure_reader": [
+      "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+      "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+    ],
+    "new_numeric_readback": null,
+    "scope": "Real archive preserved. Only bind existing pure reader; do not rerun the physical source or infer progress."
+  },
+  "failure_context_diagnostic": {
+    "script": [
+      "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+      "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+    ],
+    "plan": [
+      "parameters/read_actual_581_publication_and_579_cancellation_context_4f20805d.json",
+      "6175d905e65198ca4761083732c0886553bc9185892eabac4db5f0eaf6349e6e"
+    ],
+    "scope": "Native read-only metadata and bounded semantic failure context from completed jobs; never transfer a full log through the connector or expose auth headers/tokens/signed URLs.",
+    "actual_output": null
+  }
+}

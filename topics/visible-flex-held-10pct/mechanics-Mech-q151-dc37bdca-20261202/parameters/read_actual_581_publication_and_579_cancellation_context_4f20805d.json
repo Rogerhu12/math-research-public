@@ -1,0 +1,25 @@
+{
+  "schema": "q151-actual-completed-job-failure-context-v1",
+  "entry": [
+    "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+    "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "run_id": 48374987218,
+      "job_id": 148557290929,
+      "source_commit": "0f488bc16330adcae66c092fdec1fd397b0c1e7a",
+      "case": "H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
+      "scope": "Identify the actual Step12 publication failure after successful array preservation; read actual Step7 failure context."
+    },
+    {
+      "run_id": 48371563198,
+      "job_id": 148545011490,
+      "source_commit": "06ae17511563291823b6f3b96eb8e6da20c01773",
+      "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "scope": "Read the actual prior cancellation context; current retry is a separate job and is not modified."
+    }
+  ],
+  "scope": "Read-only bounded native job-log diagnostics; no full log, token, signed download URL, old shell integration or repository mutation."
+}

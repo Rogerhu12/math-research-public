@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free50-after-581-saved-radius-and-measured-K32",
+  "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free50_after_581_saved_radius_and_measured_K32_4f20805d.json",
+    "--plan-sha256",
+    "40cb22281c11a53a6f97634f99f745e758458ac7825e1ab13a784bb0bc81385f",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

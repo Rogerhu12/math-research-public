@@ -1,0 +1,312 @@
+{
+  "schema": "q151-H080-sync657-saved-basis-positive32-v1",
+  "entry": [
+    "scripts/contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
+    "a0c9fee653b732f727cd75ea0ae732f8d0b72cf1141a210a8431cfb234ca3484"
+  ],
+  "core": [
+    "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+    "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+  ],
+  "case": "H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+  "prior_worker": [
+    "scripts/contact_H080_soft_sync90_657_continue_with_recent_total_gradient_proposals_4f20805d.py",
+    "6f7d9c85fb6321f0ba78240e6ec0e22560c9379e2a8828c09417dbf66e62d0b2"
+  ],
+  "prior_plan": [
+    "parameters/contact_H080_soft_sync90_657_from_42_steps_with_recent_total_gradients_4f20805d.json",
+    "0a31c21a57ccd3bc5c0cb41cbebd7ede3608367020601ca0fc53caa233c281b3"
+  ],
+  "panel_kernel": [
+    "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+    "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b"
+  ],
+  "received": [
+    "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/actual_H080_soft_sync90_657_recent_total_gradient_field_and_models.json",
+    "9e024573a2cde82570ad30de6667139fd6e764ca9d0afa8b230abd03926f612f"
+  ],
+  "restore": [
+    "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "811e5fb6cc3b0160179c14a457a1b3ab40ed871bf388eac4a98fbaeb722bbfcd"
+  ],
+  "orders": [
+    16,
+    32
+  ],
+  "current_point": [
+    "5852964fccdb4a206627a842bc3dc6b43447a96b5dc1a052001160076ba09f9c",
+    "53eb2fbdc4fabc65be53dbee3538e079584563b59c53444f2530d1bdc7234b03"
+  ],
+  "accepted_count": 48,
+  "retained_inventory_sha256": "bb10535bd4de1ba4c37885a7521e2d8f9c2dc3c46a0b929a9142addad341e27d",
+  "algebra_search_pages": [
+    [
+      "H080_membrane_search_records_005.json",
+      23549,
+      "fd00f27def29b8f4dfe7e529c9316d490e56fc360835f60b2a111da7874a8043"
+    ],
+    [
+      "H080_membrane_search_records_006.json",
+      22264,
+      "9b96b841e0f53a76a2164c39e24661ebb9686ed0b86fae69a22295b4f6cca3b8"
+    ]
+  ],
+  "original_observer": [
+    "scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+    "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2"
+  ],
+  "original_observer_request": [
+    "parameters/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.json",
+    "290f570abdb1e8bf3fbf68dd76552e87d31767c2c5c949e1dfa0f5ec47334934"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "named_payload_writer": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "saved_search_implementation": [
+    "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+    "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+  ],
+  "original_observe_body_sha256": "bcf15cb50db5d1c28d5bd57b2693d25b87452640370905cfa31cab7155d7b9f9",
+  "completed_actual": [
+    "results/runs/48319388235/extension-1-measure-H080-sync657-same48-field-positive16-32-and-saved-arrays/output/H080_657_same_48_step_field_positive_16_32_sources.json",
+    "2a7511ad61cb66afc56cfa618bdb268c6b9326742f573fc85fb7dc5a679a8dbf"
+  ],
+  "completed_actual_member": [
+    "H080_657_same_48_step_field_positive_16_32_sources.json",
+    11344,
+    "2a7511ad61cb66afc56cfa618bdb268c6b9326742f573fc85fb7dc5a679a8dbf"
+  ],
+  "completed_observation": {
+    "original_execution": {
+      "run_id": 48319388235,
+      "job_id": 148357542866,
+      "source_commit": "20793caab2dbd3eb1382bc8a6518662d4169a330",
+      "attempt": 1,
+      "case": "measure-H080-sync657-same48-field-positive16-32-and-saved-arrays"
+    },
+    "original_step_conclusions": {
+      "7": "success",
+      "10": "success",
+      "11": "success",
+      "12": "success"
+    },
+    "archive": {
+      "run_id": 48319388235,
+      "job_id": 148357542866,
+      "source_commit": "20793caab2dbd3eb1382bc8a6518662d4169a330",
+      "archive_id": 16296193798,
+      "archive_name": "q151-extension-48319388235-1-measure-H080-sync657-same48-field-positive16-32-and-saved-arrays",
+      "archive_bytes": 8604326,
+      "archive_sha256": "b4f77d5138f7e1bd072b2a9bcea148aaec71f29b105a2506bc2967235875aae6"
+    }
+  },
+  "saved_shell_scale": [
+    "H080_657_saved_shell_proposal_scale_at_the_same_field.json",
+    2107,
+    "0c3547da65a906261f5794fef300cca45f82d3b3d2f787d11abf49a80c0ce23a"
+  ],
+  "failed_array_observation": [
+    "H080_657_original_i43_i48_saved_array_algebra.json",
+    2060,
+    "eab7342a3ae202262e316b5809efb533f46c58d9c58022c8377254d6ae30c908"
+  ],
+  "original_observer_scope": {
+    "uniform": "The signed 2218/2218 current accepted field, not any i48 trial.",
+    "baseline": "The complete row 0 of the same point's 95-rectangle checkpoint and its exact original witnesses.",
+    "new_work": "Original positive kernel at orders 16 and 32 on the same 95 domains; no new state, optimizer, contact operator, field history or acceptance threshold.",
+    "pending": "Retain all 740 original members, including the i48 trial's 2218 uniform and 21/95 rectangle cursor, byte for byte.",
+    "matrix": "Read the existing 650 shell proposal only; do not call it the current coupled Hessian.",
+    "algebra": "Original i43 and i48 stored parent/trial arrays and existing frame W; no new material integration or invented sampled displacement."
+  },
+  "geometry_materializer": [
+    "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+    "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337"
+  ],
+  "geometry_materialization": [
+    "parameters/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.json",
+    "d1c3da873d711a2838d56f8f791932fa296268aa4cf0ec459a3bc76df84a6e51"
+  ],
+  "geometry_consumer": [
+    "scripts/contact_H080_soft_sync45_measured_phase_continue_4f20805d.py",
+    "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a"
+  ],
+  "geometry_archive_loader": [
+    "scripts/contact_source_path_inputs_4f20805d.py",
+    "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  ],
+  "geometry_target_relative": "original_frames/synchronous_frame/material/15857421710.zip",
+  "geometry_original": {
+    "run_id": 47350839421,
+    "source_commit": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "archive_id": 15857421710,
+    "archive_name": "q151-extension-47350839421-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "archive_bytes": 86712983,
+    "archive_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6"
+  },
+  "readonly_source": [
+    "scripts/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.py",
+    "79a3df064db9c3e33fad4189c43bc6c2f01e4e6fe3f0f0ce739961397916fe5d"
+  ],
+  "paired_helper": [
+    "scripts/pair_H080_sync657_in_the_saved_allowed_basis_without_a_natural_reference_4f20805d.py",
+    "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2"
+  ],
+  "direction": [
+    "scripts/contact_phase_fine_trust_4f20805d.py",
+    "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+  ],
+  "original_after": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "loaded_tangent": [
+    "scripts/contact_loaded_tangent_4f20805d.py",
+    "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+  ],
+  "radius_helper": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "radius_policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "primary_order": 32,
+  "initial_radius": 1e-8,
+  "scope": {
+    "epoch": "New explicitly registered physical-source entry at the literal48 accepted field; actual original W657 is retained, natural H0 is unavailable and never fabricated.",
+    "primary": "Original g5 uniform minus original-node row0 plus positive32 on the same95 domains.",
+    "neighbor": "Positive16 and original G3/G5 and common face comparisons retain their real measured sources.",
+    "initial": "Reuse the signed completed16/32 shell sums and full gradients. Bind each and read current contact twice without a material traversal; preserve the old projection/observations separately and report the actual new control.",
+    "retired": "All740 old members including pendingi48 stay immutable; pending source8 work is explicitly retired, never relabelled.",
+    "proposal": "Original full current contact+two-spring matrix plus the actual650 proposal and48 chronological oldSHELL secants as an approximate model only; never use it as a natural reference.",
+    "paired": "Trial minus parent Nmm from signed8c2c with all Neumaier terms through final fsum; no rigorous rounding-error bound.",
+    "acceptance": "Original pose/constraint and paired Armijo acceptance and original2e-5/2% thresholds. The first new direction has up to13 original adaptive trial lengths, followed only after actual rejection by up to13 shorter absolute alphas on that same direction.",
+    "quality": "Original be5a measured-quality policy in original coupled mode; actual decrease=-paired work, model prediction unchanged.",
+    "histories": "The48 old accepted rows stay literal and old-source-labelled. New32SHELL and652TOTAL endpoints separate; TOTAL starts empty.",
+    "continuation": "Later actual pure receipt must retain all740 original members, all physical inputs and every committed new source/model/trial. The original48 pending source8 work is retired without relabelling.",
+    "physical_columns": "All84 actual captured native factors and original direct phase/off-grid formula; original12 pressure,3 curvature and3 membrane window columns; actual seven averaged pose rows and original1e-7 control tolerance.",
+    "initial_search_scale": "At the first new i48 only, use the actual652 coupled model and true positive32 TOTAL gradient. Register max(1e-8,min(norm(original shifted direction at radius100),norm(positive-curvature Cauchy step),100)); invalid or nonpositive Cauchy data leave the baseline unchanged. This is a search setting, not a measured decrease or natural Hessian.",
+    "initial_scale_resume": "Atomically retain the actual model, gradient, candidate vectors and selected scale before changing the new initial checkpoint radius. Restore that same model if the first direction has not yet been stored; never rescale a stored direction or reset later accepted radii. Preserve all old48 rows and740 source members.",
+    "small_step_fallback": "Only13 genuinely rejected original lengths permit the smaller second segment. Keep the same stored direction and initial slope; absolute starting alpha=min(the original curvature-feedback next_alpha,1e-8/norm(delta)). Pending/partial work is not rejection. Preserve the original representability and duplicate-point stops."
+  },
+  "captured_native": [
+    "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/output/captured_native/capture.json",
+    "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  ],
+  "native_parameter_evidence": [
+    "results/runs/48409837361/extension-1-rebuild-H080-original-sync627-and-639-natural-inputs/output/H080_original_sync627_and_639_natural_input_recovery.json",
+    "4f4be49407d2e1a5a437dadefa16306068b9dceb71bc48347b1887bc9ced5902"
+  ],
+  "W_input_library": [
+    "scripts/materialize_verified_H080_original_sync_bases_from_the_588_array_archive_4f20805d.py",
+    "97132e20661b628cc980a9c6a384a1e0bb9cbb9b3e35e8553a62ebee52013daf"
+  ],
+  "W_input_request": [
+    "parameters/materialize_verified_H080_original_sync_bases_from_the_588_array_archive_4f20805d.json",
+    "60f0afd76559653e505f26eed48445996039e90f7b38d132eca8cc13c0ba3f66"
+  ],
+  "source_recipe": [
+    "parameters/H080_soft_sync_out90_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "ee3e43d05e596284395d42a6461b7a1d8f04d229e8d05c968db87dd7ee109171"
+  ],
+  "original_inner": [
+    "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+    "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+  ],
+  "original_inner_plan": [
+    "parameters/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.json",
+    "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6"
+  ],
+  "same_point_tolerance_source": [
+    "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+    "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+  ],
+  "physical_implementations": [
+    [
+      "scripts/contact_resume_4f20805d.py",
+      "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+    ],
+    [
+      "parameters/contact_resume_parents_4f20805d.json",
+      "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+    ],
+    [
+      "scripts/contact_F15_native_frame_replay_4f20805d.py",
+      "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210"
+    ],
+    [
+      "scripts/contact_H080_fixed_free50_phase_parent_4f20805d.py",
+      "c32f47523c183f0a6ff387269d144b92b6b270e9bd4490bec4a4b2903161e87a"
+    ],
+    [
+      "scripts/contact_common_phase_carrier_fields_4f20805d.py",
+      "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae"
+    ],
+    [
+      "scripts/contact_F15_append_direct_midphases_4f20805d.py",
+      "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4"
+    ],
+    [
+      "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+      "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b"
+    ],
+    [
+      "scripts/contact_material_footprint_ritz_4f20805d.py",
+      "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6"
+    ],
+    [
+      "scripts/contact_H040_fixed_sync_return105_two_actual_pressure_windows_4f20805d.py",
+      "34dbf7a906ecfe7405fe18a51c6919e0472b9af312ddcbf9c2c8b027680e70f8"
+    ],
+    [
+      "scripts/contact_footprint_shell_embedding_4f20805d.py",
+      "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2"
+    ],
+    [
+      "scripts/contact_parent_stream_rule_4f20805d.py",
+      "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+    ],
+    [
+      "scripts/contact_material_phase_on_pressure_footprints_4f20805d.py",
+      "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622"
+    ],
+    [
+      "scripts/contact_footprint_source_tangent_4f20805d.py",
+      "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a"
+    ],
+    [
+      "scripts/contact_source_predict_correct_4f20805d.py",
+      "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+    ],
+    [
+      "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+      "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+    ],
+    [
+      "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+      "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+    ],
+    [
+      "scripts/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.py",
+      "128bf5bfc34313674d98a274d569430e822dcf00883eedc4d81b5d46b0a49014"
+    ]
+  ],
+  "natural_reference": null,
+  "initial_radius_policy": {
+    "schema": "q151-H080-sync657-initial-model-radius-v1",
+    "base_radius": 1e-8,
+    "original_radius_cap": 100,
+    "selection": "max(base,min(original_cap_solve_norm,positive_Cauchy_norm,cap))",
+    "nonpositive_or_unavailable_Cauchy": "base_radius",
+    "only_new_iteration": 48,
+    "first_segment_limit": 13,
+    "fallback_segment_limit": 13,
+    "fallback": "same direction, absolute alpha bounded by base_radius/direction_norm; original feedback and true rejection required"
+  }
+}
