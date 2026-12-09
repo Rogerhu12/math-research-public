@@ -50,14 +50,14 @@ Source78当时的下次pull截止19:37:02/19:40:06已由下节原生恢复pull�
 ## 原生恢复与最新实际拉取
 
 [完整恢复回执](notes/native-recovery79-and-current-read-points-20261209.md)。新环境原cwd不存在；在自己的1353d4881126目录重建部分稀疏clone，shell bash/login:false可用。两库均已实际pull --rebase origin main，随即核根/题规则同。下面native读点仅声明实际pull与规则读取；全部其他会话H/issue的最新完整cut仍为上节Source78，不将新HEAD自动冒称全部source读完。
-- native_public_read_commit: 32bb804423e35045299e883ee77bdc72881d1cf6
-- native_public_pull_observed_utc: 2026-12-09 18:54:57 UTC
+- native_public_read_commit: 3a219577f48108e3d8ea1748792bf8a12bd745c7
+- native_public_pull_observed_utc: 2026-12-09 19:09:50 UTC
 - native_private_read_commit: f8556f72bc1515ebeb6468800373ef7c9c24665a
 - native_private_pull_observed_utc: 2026-12-09 18:57:28 UTC
 - native_public_worktree: /workspace/scratch/1353d4881126/math-research-public
 - native_private_worktree: /workspace/scratch/1353d4881126/math-research
 
-私QUEUE实际题行仍“进行中（多会话，在 math-research-public）”。恢复后转正常git commit/push；NFF即pull --rebase并核规则再推，绝不force。下次actual最迟19:54:57/19:57:28 UTC；每次后续push重试的真实pull另即时更新本节。
+私QUEUE实际题行仍“进行中（多会话，在 math-research-public）”。恢复后转正常git commit/push；NFF即pull --rebase并核规则再推，绝不force。下次public actual pull不迟于上述最新时刻后一小时；private不迟于19:57:28 UTC；每次后续push重试的真实pull另即时更新本节。
 
 - api_fallback_checked_commit: 7213b478dc9fa55da478416e313c295d25fab4b9
 - api_fallback_checked_utc: 2026-12-09 18:48:21 UTC
