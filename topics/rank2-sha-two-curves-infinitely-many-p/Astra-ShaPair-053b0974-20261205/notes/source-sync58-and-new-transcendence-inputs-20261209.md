@@ -6,7 +6,16 @@
 
 source57已成功：公开库 e95494f2592ee7ede7a18ef6ce2466f2621389b9，2026-12-09 03:35:39 UTC；私库 2c5e79a1d47bb4cfff924f19d19d14f16d43b0fd，03:38:42 UTC。两库都为真实partial clone及literal pull，clean，三个README规则blob不变。
 
-source58请求草稿准备于04:19:26 UTC；fresh-main读取即遇共享GitHub API配额耗尽，没有分派写入。04:24:25、04:28:22重试仍拒。native于04:28:35重试仍不可用，pwd未执行。请求提交、API fresh-head均不计实际pull。04:30:57 API恢复；本提交优先触发source58，后续实际回执在成功后补入本节。
+source58请求草稿准备于04:19:26 UTC；fresh-main读取即遇共享GitHub API配额耗尽，没有分派写入。04:24:25、04:28:22重试仍拒。native于04:28:35重试仍不可用，pwd未执行。请求提交、API fresh-head均不计实际pull。04:30:57 API恢复；请求提交49be8edfed3193043f46ae97f2e452ab4a1a7a77已触发并成功。run48229105808，job148048109079；root于2026-12-09 04:37:04 UTC全文读取成功日志。
+
+source58实际回执：
+
+| 仓库 | 实际pull后提交 | UTC时间 | 工作树/规则 |
+|---|---|---|---|
+| math-research-public | f174903507723c20b70d6e3f3f9ddef14c7757ec | 2026-12-09 04:32:41 UTC | clean；公根与题面blob均不变 |
+| math-research | 0413f1df815776f25878972b0c13a34f3bc21afe | 2026-12-09 04:35:27 UTC | clean；私根blob不变 |
+
+下次actual pull截止05:32:41/05:35:27 UTC；拟在05:10之前发source59请求，以避开共享配额临界。已读三规则blob仍为b9484a599d60e395cafa7258690df32bca330fc2、4efd0d91f756df1546b584bfcb5a0b57dd2a821b、f91824ac60d4bc6180e9920d249caacfde83f714。本次没有规则差异，故不重读旧全文。
 
 ## 新的超越性原文
 

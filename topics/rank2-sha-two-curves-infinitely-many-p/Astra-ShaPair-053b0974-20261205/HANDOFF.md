@@ -42,22 +42,22 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 
 ## 同步、规则与写入
 
-- public_read_commit: e95494f2592ee7ede7a18ef6ce2466f2621389b9
-- public_pull_observed_utc: 2026-12-09 03:35:39 UTC
-- private_read_commit: 2c5e79a1d47bb4cfff924f19d19d14f16d43b0fd
-- private_pull_observed_utc: 2026-12-09 03:38:42 UTC
+- public_read_commit: f174903507723c20b70d6e3f3f9ddef14c7757ec
+- public_pull_observed_utc: 2026-12-09 04:32:41 UTC
+- private_read_commit: 0413f1df815776f25878972b0c13a34f3bc21afe
+- private_pull_observed_utc: 2026-12-09 04:35:27 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source57 run48221872363/job148023814209两库真实partial clone/pull，root 2026-12-09 03:39:14 UTC全文读：clean、三规则不变；[回执与新增文献范围](notes/source-sync57-and-the-reverse-two-variable-inputs-20261209.md)。下次actual pull截止04:35:39/04:38:42 UTC。source58已于本提交请求触发，尚待实际两pull成功回执；请求和API head均不作pull计数。每次pull后只读规则差异并立即遵守。
+source58 run48229105808/job148048109079两库真实partial clone/pull成功，root 2026-12-09 04:37:04 UTC全文读：clean、三规则不变；[回执与新增文献范围](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。下次actual pull截止05:32:41/05:35:27 UTC，source59预定05:10前请求以留配额退避空间。请求与API head不算pull；每次pull后只读规则差异并立即遵守。
 
 03:15:47 UTC共享GitHub API配额耗尽，03:33:35恢复后优先触发source57并已取得上述真实pull回执。04:19:26再次耗尽，source58首次请求在fresh-main读取即被拒，未分派任何写入；04:24:25及04:28:22重试仍拒，草稿保全；04:30:57恢复，本提交优先触发source58。
 
 native最近2026-12-09 04:28:35 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+163提交2098d8bc596d52deaf24364acd3e0ac1f11721e7已报issue85 7540442285；162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: c2518515de7f25a8b0849d805cb00c050d116d39
-- api_fallback_checked_utc: 2026-12-09 04:33:25 UTC
+- api_fallback_checked_commit: 78ceec7ee3418e059cd92f2977b775eada3fedbe
+- api_fallback_checked_utc: 2026-12-09 04:37:32 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
