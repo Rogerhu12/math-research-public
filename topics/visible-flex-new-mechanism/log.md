@@ -334,3 +334,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 18:10 UTC：以512层整域已证高度界为边界输入，仅在第1–8和第9–24层做新18阶有向Dirichlet矩阵，精化实际cut及可单独复用的第9层边值；第25层至无穷不再计算。
 
 - 2026-12-09 18:13 UTC：48370541852两模有向价完成。第九层真物通量已定（j2在−6.576875e−9与−6.576772e−9之间，j3在−6.255330e−9与−6.255271e−9之间）；cut宽1.876e−8、8.881e−8未过新1e−10门。保两份第九层结果，只精化前八层；不重后二十四层或整五百一十二层。
+
+## 2026-12-09 18:17 UTC — 实际帽对512尾数值匹配与完整帽场价格
+
+48368603408/J148534281487/art16317560161实际返回；三工作整步及两真QP整步保留全部174候选。独验两线残差<4.23e−13，H2.496754285，采样κ2.487087411；全帽场j2最大在cut，j3cut/全帽最大.78350745。匹配未付有限幅cut门，不把大pole归一因子误作内放大。完整结论[R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)，继续改变帽形/局域化目标，保留该真实末态。

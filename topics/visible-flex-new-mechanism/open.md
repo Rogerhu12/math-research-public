@@ -46,3 +46,7 @@
 
 
 C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)，完整共g仍欠。
+
+### 真实512层已得数值双核，下一缺口是有限内响应
+
+[R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)给出实际十三控根与全部源/参数/工件。不可重复寻同根；j2/j3 cut/帽幅约1/.784，先改变帽形与局域化目标，并实付切弦有限位移门。B精化实际尾入线；帽连续几何、真区间根、全j右逆及有限幅共同g仍须在同一真实输入上完成。
