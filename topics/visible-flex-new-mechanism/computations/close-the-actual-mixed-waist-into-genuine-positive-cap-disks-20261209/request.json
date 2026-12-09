@@ -1,0 +1,30 @@
+{
+  "source_commit": "d602a2ff4c5fbe396fe4292000025b4df97051b3",
+  "parent_run": 48212993486,
+  "parent_artifact": 16242417064,
+  "archive_sha256": "baa24e9d6edc4d4f7e6ccc6030802031fed8930e516dca1149227822bbb6b4cb",
+  "N": 1024,
+  "strength": 10,
+  "phases": [
+    -0.9950124688279302,
+    -0.35,
+    0.4,
+    0.98
+  ],
+  "exponents": [
+    2.25,
+    3,
+    4,
+    6
+  ],
+  "refinements": [
+    [
+      38,
+      45
+    ],
+    [
+      75,
+      80
+    ]
+  ]
+}
