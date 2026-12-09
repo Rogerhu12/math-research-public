@@ -1,5 +1,5 @@
 {
-  "entry": "after_positive_chart_physics.py",
+  "entry": "full_periodic_world_driver.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1224,13 +1224,25 @@
     "positive_registered_final_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
       "993077f18fc784ead6a5835e5323f0a50e5bde35"
+    ],
+    "large_periodic_world_loads.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pull_back_the_actual_conformal_torus_metric_harmonic_focal_and_two_foot_loads_to_all_periodic_world_spline_controls.py",
+      "6b7bbd644c6d5cce479cbdb4d1a63a052cfea469"
+    ],
+    "full_spline_active_program.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_two_signed_torus_witnesses_and_a_temporally_coupled_active_spectral_program_in_actual_periodic_world_controls.py",
+      "6454ca2b7138433354ad855480b513aca00bbf87"
+    ],
+    "full_periodic_world_driver.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_optimize_a_true_periodic_world_displacement_against_registered_spectral_contacts_both_harmonic_periods_and_physical_two_foot_witnesses.py",
+      "47785c44cbbd6caad3c6698bd7ab4d500c521dcf"
     ]
   },
   "previous": [
     16338725776,
     "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
   ],
-  "subject": "Move the actual anchored registered quadratic torus with off-knot physical and complete harmonic constraints at its present exact material chart",
+  "subject": "Release 429 actual spatial world controls per time from the returned anchored registration; check all four independent derivatives before evaluating real rounded closed worlds",
   "additional_previous": [
     [
       16339723006,
