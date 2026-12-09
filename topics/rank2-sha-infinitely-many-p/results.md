@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1512（纯全纯值的通常Selmer下界及原648旧标上的两个显式余数）**。在真实Honda参数与原椭圆单位上构造积分全纯系数行；完整范数关系使这些行在指定深度与原有限Kummer行同余，故出版basic-element方阵给通常Selmer下界。两次Cartier下降及原90等分多项式的zeta值，把首四个Honda读数化为同一648旧标上的有限和；其中前两项无条件为零，后二项任一非零即推出整个通常 Sha 主部为零。高阶非零不能代替这两项；它们在无穷研究素数上不同时为零仍待证明。[完整证明](results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md)。
+
 - **R1511（保原全部旧标的真实超奇异同源及其非零移动二次读数）**。核定原超奇异最大整环及首个素于30的混合自返次数 $(p+4)/3$，保留三条循环核在2、3、5处的完整旧字符与较低导子分量。Lader的实际变形作用给零常数、零首两角项输入的移动二次项为次数小于 $p$ 的显式多项式，其 $f_6$ 系数为单位。用原旧标上逐点恒等、次数 $O(p)$ 的真实循环同源及严格反平均，证明至少一个原未平均输入的移动二次读数非零。该读数属于完整提升核的Robert范数；商的特征零CM导子确随同源次数改变。仍须证明它能回到原native signed二次项，当前未把两者等同。[完整证明](results/R1511-native-old-mark-preserving-supersingular-isogenies-with-a-nonzero-moved-quadratic-read.md)。
 
 - **R1510（全有符号比较算子及前p个原角系数的三角读取）**。原两曲线的完整有权挠点迹在所有奇层全消，全部偶层配真实准典范同源、Néron微分尺度及原旧标，给整变形盘恒等式 $F_E^+=P(U_a-1)F_R^+$；其中 $P$ 是原signed Rubin级数除以固定rank-zero单位及真平滑单位。此式经所有有限字符和完整准典范点确定，未除个别字符值。在 $v=u^{p+1}$ 上 $(U_a-1)v^j=-(j+1)d\,v^{j+1}+\cdots$，故 $k[t]/t^p$ 与 $k[v]/v^p$ 的实际作用为滤过同构，前 $p$ 个原角系数逐一恢复原signed级数。第二项仍是原二次首导；其无穷研究素数非零尚缺。[完整证明](results/R1510-the-full-signed-comparison-operator-and-its-first-p-triangular-reads.md)。
