@@ -77,8 +77,9 @@ def solve(model,W,H,z,t,knots,C,B,exact,basepeak,nx,ny):
     return co[:n].reshape(nk,len(C.free),2),dict(status=str(sol.status),basis=V.shape[1],rows=A.shape[0],violation=violation,prediction=co[-2:].tolist())
 
 def main():
-    model=independent.Model();r=independent.report("fresh-pair-contacts")
-    with np.load(independent.one("fresh-pair-contacts",".npz")) as f:
+    model=independent.Model();raw=Path("fresh-pair-contacts")/independent.OUT
+    r=json.loads(raw.with_suffix(".json").read_text())
+    with np.load(raw.with_suffix(".npz")) as f:
         W,H,z,t,knots=[f[k] for k in ("final_six","final_common_two","material","phases","real_knot_times")]
     ticks=np.rint(t*independent.CLOCK).astype(int);nx,ny=12,9;nk=len(knots)
     scope=dict(shear.__dict__,NX=nx,NY=ny,NT=nk);exec(dedent(getsource(shear.TwoAnchors)),scope)
