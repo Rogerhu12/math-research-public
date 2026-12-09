@@ -1,14 +1,15 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "cba672f9e6b22cf4b4d521e94e4eb9ff96c8d0a6",
-  "entries": [
+  "reviewed_commit": "a65432fee815037db11f7e7cc51e168bad98e55b",
+  "entries": [],
+  "supplements": [
     {
       "number": 1462,
-      "source": "notes/2026-12-09-an-alternating-rank-zero-tensor-and-one-original-rank-two-output-on-the-same-binary-row.md",
-      "source_blob": "23f77be86104cf5d0b3bcfcf688d06889f2db57f",
+      "source": "notes/2026-12-09-the-three-cubic-characters-of-the-common-lift-and-the-empty-split-tree-component.md",
+      "source_blob": "a977b953ed2b3f2f47def4b9aaa0b17b7ea2ba6e",
       "result": "results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md",
-      "title": "同一原始截面的秩零反对称输入与单一原秩二输出",
-      "summary": "构造完整raw F：ΠF=cN(E−8⊗E−32−E−32⊗E−8)，ΠB*F=cO E−20000⊗E−200，两常数非零，保留2处真vacuum、3处全部九标及5处完整图。六交叉dyadic cells由原奇偶消去；三对角的Weyl相ω与角平均反相精确相加。共同旋转不变使单槽平均已等Π，因此E−200坏时两输出中心条件对全余变量成立。两对同属π−2，五处非平立方各投影范数1/5；未将此局部非零替换成变换后原p对数的非零。"
+      "title": "同一立方三列中的完整空分裂树分量",
+      "summary": "在真正π−2、Ωj=η2η5^j中，三原对为(−8,−32)、(−200,−20000)、(−5000,−800)。首行非零质量及中行正六倍权矩分别校准其原split树正genus；2处三真高导线相同，3处norm-one正规化子将首行完整角色反转，5处两非平立方在全六邻上各有非零1/5范数且改变genus。故第三行在原研究素整树点态恒零，所有角、父项及搬动测试同时消失。未将此全零移给另两行，完整好5式仍须保其它五处角色和实际p核。"
     }
   ]
 }
