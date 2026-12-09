@@ -86,3 +86,19 @@ root wholeweak正式新增§8 **49f7b3721bd5dbc7d7021d0e536d23dde7b2dcb4**，总
 amp实际新三笔为 **32bb804423e35045299e883ee77bdc72881d1cf6**（原测试正式净6583B）、weakN源 **f62c76083bff2142af8565cf1beff3e0062ae72c**（10406B）、题外wf **9c1209ed92c39be2b87e265cd00e0cc35dc83178**（9872B）；之前三笔0/3的真实状态已更正。全P6-Riesz旧run48375851391确实先成，真P6普通77.99237/106.19576与双源参考中心2e−7/1.656e−6在正式32bb完整保留。
 新完整未投影弱N_A消费 **run48380093260/job148575427681/art16323438440** 实成，actualpull **18:57:40.777009754Z@9c1209ed**，root/amp亲读双规原同；ZIP e0ff9a40810b3178748a08c2eb2ac3c66ae62010301c1520adc474fabbbbef08，JSON d822b69c41de3df2c3c28a93b96671ceb2d0c0a4e4c57760c0bdf857552316d8。
 原整角N_A H1′<1.220e−15以3H#/W测试，含乘子导数/真H1范，无P354或Γ_f冒充；2KJ真实差/709压缩、其余三槽、四真物理边/phase及Z全保。ρ_A两ray ordinary降至 **.366737/.606436**；phase前scalar fee仍 **.107106/.265411**，真实K′+∈(.00014088132,.00026075985)、负∈(−.004165368,.001229351)。当前绑定是真D/S/G误、FFT/低X差，完整S仍未闭，不能将大上界称无解。global和amp均准备完整新正式，继续同原有限匹配与uniform非线性；c=1e−6的48面后台仍继续。
+
+## Native publication and the first broken test
+
+19:07:25.226247Z实际部分clone/pull@0a0015cd1e5eff1b2bf80d41ae3592a28f3d7da0，两规原同。随后原生git用CLI环境认证，未在文件或git配置保存秘密。amp源36dd153c88e1f3744fcfea39b51b78695947708e（15126B）、题外wf0c3c50aa9a73b00a24ba942959463e4814b82a52（9176B）分别真实push成功；两次非快进/CAS立即pull/rebase再推，未force。
+- actual 2026-12-09T19:19:13.822059+00:00，local HEAD 981d6f420af9c28df83d9311844a55516d78273d；两规则原blob同。
+- actual 2026-12-09T19:19:28.082535+00:00，local HEAD 9e1590fb9b14faa02736172ec7a39160478e75c5；两规则原blob同。
+- actual 2026-12-09T19:19:43.772838+00:00，local HEAD 36dd153c88e1f3744fcfea39b51b78695947708e；两规则原blob同。
+- actual 2026-12-09T19:19:57.310873+00:00，local HEAD b1fae5d44f496dd3848511968d0306848d83bbb3；两规则原blob同。
+- actual 2026-12-09T19:20:12.402819+00:00，local HEAD 055230ee861fbe2111f4d64d5b19c3f8b47958e1；两规则原blob同。
+- actual 2026-12-09T19:20:36.658746+00:00，local HEAD 0c3c50aa9a73b00a24ba942959463e4814b82a52；两规则原blob同。
+
+root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-compensated-test.md。实际读取原NPZ 0787374bb9efac8e00570274697392b113b745217a05ccc02e6be518cd44c2b1，16节点sum/max/平方根全部核原报价；选半最小相邻实宽后4行×4项全部精确有理严格比较通过。原源run48257708052/art16261951320不重跑。新lemma仍需真实全弱source与volume、brokenH¹等因子，未宣告uniform球。
+
+原生actualpull 2026-12-09T19:29:45.940790+00:00，origin/main 0772b444bbe7a89d15e34e90cc417ddf4d94cd2e；local rebased HEAD 0772b444bbe7a89d15e34e90cc417ddf4d94cd2e。两README核上述原blob无变；再次nonff时仍立即pull/rebase并核规。
+
+原生actualpull 2026-12-09T19:33:42.433049+00:00，origin/main 48ef10a2f253f746d6f720a54e767fbf44189988；local rebased HEAD 14d5c043d2a9a00ccc34841641e7458046b13620。两README核上述原blob无变；再次nonff时仍立即pull/rebase并核规。
