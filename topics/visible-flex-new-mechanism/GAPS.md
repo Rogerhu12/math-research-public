@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[真负肩覆盖保护圆座](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)：新肩从不变半径4真扫盘起，核过完整.282深度，已越过初始常弧能强制的特征域边界；全部整肩直径<2.819550、流支撑>.0543968、ρ=.284两焦过，腰材标>.85911468。新外帽整边条件应从同一真实空间位置和完整二迹计算，同时释放非保护区的真实腰曲率函数与外部径规，扫盘原圆弧字面锁定。整条正帽椭圆Cauchy数据的存在性仍欠。根817非圆正腰即使增至宏幅，单独内在钟仍恒像，所需真实刚动凹片或非恒像等距族另付；旧179的全帽.153和旧管叶均不迁。
+[真负肩覆盖保护圆座](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)：新肩从不变半径4真扫盘起，核过完整.282深度，已越过初始常弧能强制的特征域边界；全部整肩直径<2.819550、流支撑>.0543968、ρ=.284两焦过，腰材标>.85911468。新外帽整边条件应从同一真实空间位置和完整二迹计算，同时释放非保护区的真实腰曲率函数与外部径规，扫盘原圆弧字面锁定。真腰角±.001、曲率±.008、负肩径律±.4%的联合类全过，48431533190整肩D<2.826917、内偏支撑>.03680389、腰材标>.85597308。48431743326在该名义腰的1056个高模延伸中已把同一新补帽独立焦14.296降到2.6274，仍败。整条正帽椭圆Cauchy数据的存在性仍欠。根817非圆正腰即使增至宏幅，单独内在钟仍恒像，所需真实刚动凹片或非恒像等距族另付；旧179的全帽.153和旧管叶均不迁。
 
 [有限阶正K真圆座的全腰刚性](results/R940-a-smooth-finite-type-positive-curvature-exit-at-a-true-circular-seat-forces-the-entire-waist-to-be-round.md)：Guan (1997) p.44 Remark 21(iii)补完原C²缺口。取轴向图坐标x，圆座处x≈l，真图z_yy>0且K≈|x|^{2m}；局部正则性后Watanabe与正内环唯一延拓迫全腰为圆。根正K解析非圆裸腰不能无代价加座；[新的全圈负肩](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)给同一手性整腰正宽精确径规、焦/径/正流局部门，外帽同g仍欠。48423399787将真负肩接179末物，两网整带实Gram 1.249e-5→2.604e-7；整帽独验仍.153026，最坏t=.37494在外。原171另新增2314932严叶。
 
