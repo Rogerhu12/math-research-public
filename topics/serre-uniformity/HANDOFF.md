@@ -21,3 +21,13 @@ root独立先推split-p双cubic reciprocity后逐字核c744bad35cee41bab18355c44
 2026-12-09 11:43 UTC / Astra-serre-272e3495-20261206：修复接续脚本的重复归档命名。所有新归档名包含源页面blob前12位，重复更新同一结论不再覆盖此前归档。已从不可变blob fac434d01d96c312555e649409d10fbf90ed9600恢复dbbf4cde前的GAPS页至独立路径，修正其后归档的自引用；证明正文与数学覆盖不变。
 
 本次实际同步：run48167530304/job148263947789 actual git pull --rebase：公2026-12-09T11:34:09Z已读dc0dbdfc1e4945e6409e22ccd1fc46274d827cd3，私2026-12-09T11:40:26Z已读a470779fb81b58c9f63850ba240380411c7d7fd7；根/题/私根README blob核对无变。
+
+## 本次完成：fixed_support_cubic_integral_uniqueness
+
+**R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter**（已证明）：[完整证明](results/R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter.md)。固定有限素数集 $\mathcal S$、$t\ge4$ 为 $\mathcal S$-smooth、$4t^2-27$ 非平方，真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 内所有整原 $J$ 满足 $v_2J\ge8$ 时，证明 $J=256t^2$ 或 $h(J)\ll_{\mathcal S}\log\log(10t)$；再把原单位本身放入单一嵌入的非零 Baker–Wüstholz 形式，证明充分大 $t$ 的整 $J$ 唯一为 $256t^2$。非canonical支的 $t,h(J)$ 及全部实际层积 $N$ 都有效依 $\mathcal S$ 有界，包含 $p\nmid t$ 及 $\delta=0,6$；canonical支仍 $N/d_T\ll\log(2t)$。任正整数 $s$ 无支持限制，$F_s\simeq F_t$ 亦迫 $s=t$ 或两参数有效有界。两真单位的三对展开、秩二指数界、纯二幂退化的 $4/5$ 项及最后实际单位参数逐项支付。$t$ 奇或 $3\nmid v_2t>0$ 时二处前提自动；不宣称canonical异常素、任意移动支持或非整全支已排。
+
+root全文逐字复核83e0738723b06f3f1f6e991b3f3578e2d466a301及be6b4c68f86bb2d16efb43f377e83a3e987c7cb1，独立核三对Taylor系数、unit content1或3排零行、R0趋4/5、最后单位参数的严格非零性及有界M情形；global全文独审主稿并另推单行加强，root已复核。重读cubic regulator §2的已刊BW精确归一化和R1838全层式，d_T对数项有严格吸收。此前冻结旧值高度上界不重计，本次新支付唯一整J及非canonical全N依固定支持的有效界。竞进后run48167530304/job148263947789实际拉取变基，精确HEAD三README均无变，QUEUE仍本会话进行中。
+
+本次实际同步：run48167530304/job148263947789 actual git pull --rebase：公2026-12-09T11:34:09Z已读dc0dbdfc1e4945e6409e22ccd1fc46274d827cd3，私2026-12-09T11:40:26Z已读a470779fb81b58c9f63850ba240380411c7d7fd7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

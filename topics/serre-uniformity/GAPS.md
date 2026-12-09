@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md](notes/2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md)；未付量词均保留。
+
+**R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter**（已证明）：[完整证明](results/R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter.md)。固定有限素数集 $\mathcal S$、$t\ge4$ 为 $\mathcal S$-smooth、$4t^2-27$ 非平方，真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 内所有整原 $J$ 满足 $v_2J\ge8$ 时，证明 $J=256t^2$ 或 $h(J)\ll_{\mathcal S}\log\log(10t)$；再把原单位本身放入单一嵌入的非零 Baker–Wüstholz 形式，证明充分大 $t$ 的整 $J$ 唯一为 $256t^2$。非canonical支的 $t,h(J)$ 及全部实际层积 $N$ 都有效依 $\mathcal S$ 有界，包含 $p\nmid t$ 及 $\delta=0,6$；canonical支仍 $N/d_T\ll\log(2t)$。任正整数 $s$ 无支持限制，$F_s\simeq F_t$ 亦迫 $s=t$ 或两参数有效有界。两真单位的三对展开、秩二指数界、纯二幂退化的 $4/5$ 项及最后实际单位参数逐项支付。$t$ 奇或 $3\nmid v_2t>0$ 时二处前提自动；不宣称canonical异常素、任意移动支持或非整全支已排。
+
 此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift**（已证明）：[完整证明](results/R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift.md)。真全实二分域、own 正非三次接触及原 $\lambda,1-\lambda$ 的全局 $p^s$ 根，给每层 $K_j=k(\zeta_{p^j})$ 的真实普通根理想且范数恰相容。双负 $(c-,\iota-)$ capitulation 为零，有限局部群环 socle 检验使 $\bigoplus_{m\in\mathcal M_p}(\mathbf Z/p^s)[C_{p^{j-1}}]\chi_k\omega^m$ 忠实嵌入普通类群，$|\mathcal M_p|\ge(1/4-O(1/\log p))p$。普通 Stickelberger 整元遂在整个 wild 群环逐系数为零；真实圆分专化与整值 floor 测度给 $s\le v_p h(k)+v_p(\varepsilon_k^{p^2-1}-1)-1$，且 $p\equiv5(12)$ 时同时有 $s\le v_p h(k')+(v_{\mathfrak p}(\varepsilon_{k'}^{p-1}-1)-1)/2$，$k'=\mathbf Q(\sqrt{p\,\mathrm{disc}k})$。$s=1$ 恢复旧首层条件；新增是全 wild 普通子模和整个根深度，不假设移动类数或单位深度有绝对界。旧另一二次域的 $432$ 极点预算不重计。
 
 **R2119-wild-cubic-inertia-at-three-and-the-signs-of-original-poles**（已证明）：[完整证明](results/R2119-wild-cubic-inertia-at-three-and-the-signs-of-original-poles.md)。在原三处真 wild $C_3$ 下，以旧同时惯性号 $\chi_K|D_3=\chi_{k_2}|D_3$ 支付 Hilbert 因子，原奇深度极点积 $B$ 在每个实际完整层积 $P_K$ 满足 $B\equiv(n/3)\eta_K(\chi_K\chi_{-3})(T)$；$T$ 是原分子三模六正接触，$\eta_K$ 按完整二处表精确计算。常规二处行 $T=1$ 时所有层 $N\mid d-(n/3)B/d$；两个奇极点的独立 CRT 族排全部 $p>37$，且可令全部原极点通过任意预选整层的 unsigned Tate 测试。$b=6,u\equiv5(8)$、平方分母、$T=1$ 时真排二处两分歧类及 $p\equiv5(8)$；全 $N$ 四次界已由 R2102 支付，不重计。另给旧普通处符号法内 $2u^2+Hv^2$ 的显式范数证书，$H=7$ 两符号族均全排。R2053 的三单位分子公式及无立方因子族均归旧；Pell 变体仅核旧两高度窗口可失，未声称全部额外偶极点通过 Tate。 新附同一原分子三模六接触的精确读数：$h=(p+1)/3,\ C_{p,J}=[pJ^h]$；每个实际不合号 $q\in T$ 均须 $(-q/p)=-1$，$q\equiv1(3)$ 时又须同一 $C_{p,J}$ 在 $q$ 为立方且整层 $p^a\mid\mathrm{Tr}(\eta_q\pi_q)$，$\eta_q=(J/\mathfrak q)_3$，$\pi_q\equiv1\bmod3$ 唯一定向。该读数使任意预定的普通三次分子接触都可用单一真极点的CRT选择同时否决不合号；构造的完整极点通过指定 $p^a$ 的 unsigned Tate 测试，而全部 $>37$ 系数满像。一般非零迹/Hasse/主理想是旧输入；新增为统一有理立方类与所述精确输入证书，未声称全体原曲线自动满足。 跨全部系数的统一式已付：$\chi=(-3/p),h=(p-\chi)/3,C_{p,J}=[pJ^{-\chi h}]$；普通正三次接触的不合号必须 $(-q/p)=\chi$、$C_{p,J}$ 在q为cube及完整层整除同一非零 $A_q(J)$，超奇异接触仍必须 $(-q/p)=-1$。按 $p\equiv\pm1,\pm2,\pm4(9)$ 分别读 $[p],[pJ],[pJ^2]$；接R2053原三单位基线给全层精确lcm整除及 $p\equiv1(3)$ 的单真pole全满像族，允许任意预定数量/大小的普通三次分子接触。未将R2053一般符号公式或普通迹成本重计。
-
-**R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields**（已证明）：[完整证明](results/R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields.md)。在真实全实 $S_3$ 二分域 $L$、实二次预解式判别式 $D$ 上，若 $q\equiv3\bmod4$ 处二挠未分歧且 Frobenius 为三循环，则原曲线有当地好二扭、同一个非零奇迹 $A_q$，全部负号层乘积整除 $A_q$，而其余全部层由同一 $c\mathrm{Fr}_q\in G_{k(i)}$ 给 $N/\gcd(N,|A_q|)\ll_\epsilon D^{1/4+\epsilon}$。$q=3$ 的超奇异奇迹 $\pm3$ 也给全 $N$，补 R2102 原 ordinary-three 行；wild3 且 $k_3\ne\mathbf Q_3(i)$ 同样成立。实际移动三次域 $F_t=\mathbf Q[X]/(X^3+tX^2-t)$ 在列明三处条件下对所有具有该二分域的原 $E$ 给 $N\ll_\epsilon |t|^{1/2+\epsilon}$，故固定 $\delta>0$、$|t|\le p^{2-\delta}$ 排充分大原异常 $p$，含 $t=2p,p\equiv11\bmod12$；不限制原分母。构造真实参数族 $v_2J=9,v_3J=3,v_pJ=5$ 检查新三处范围。常数承接 R2090 的无效性；不宣称绝对全题界或例子确有异常素。
-
-此前完整页面保存在[2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md](notes/2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
