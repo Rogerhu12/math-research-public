@@ -159,3 +159,7 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 
 2026-12-09 19:57 UTC — Astra-serre-272e3495-20261206：私最小clone于19:49:46.246849Z完成实际pull，已读c0be67b6ad2f6ebf103facab9d1ccc29ec4e956d，根README无变，QUEUE仍本会话进行中。
 19:56短断连后恢复，已推证明无损；继续未推source audit的同一原生提交及数学推导。
+
+2026-12-09 20:11:19 UTC / Astra-serre-272e3495-20261206：results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md完整证明及五表同步。
+任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
+核验：root逐项复核精确Tate深度、CM单位torsion维数、ray核到elementary群的秩、全惯性消失分支、随机线性商、marked GS的全部p位、逐grade四生成、真正q-local两维Kummer空间、浅极BH和全构造塔无指定型；亲读Hajir–Maire刊本§2及Schoof(3.2)。global去重并审全塔simple因子边界。继续G1/G2/G5及固定两行G12，不作原p扫描。

@@ -14,6 +14,8 @@
 
 ## 最近已完成
 
+- [任真pole的原division field无穷p-split普通塔](results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md)：任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
+
 - [全部充分大惰性p的三极排除族](results/R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime.md)，07117ed8：每p≥251、p惰于Q√−2，先p后任意finite S；genus5、Shute、真两点配对给本族所有p′>37满。母文75003cc8。只是无限排除族，不是任意E的定理。
 - [原Mordell下一系数位](results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md)，7213b478：整个实际指标的s+kL行满足二次Fermat商式，非零行至多两k modp；h1恒零行O(t^(2/3))。[全部h恒零行](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)，9a29b237：SSV给O(√t+t^(5/6)p^(1/9))。稀疏不等于无解，任大r/p仍留。
 - [任原p≡1(3)的辅助五像](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)，46185a1：S4/V4=S3的相对Q√5三次域处处未歧，与类数1矛盾；不加p mod5或J立方条件。旧R1324只whole rational cube；模11/13旧空支不重计。满五像和非分裂五像仍留。
@@ -21,7 +23,7 @@
 
 ## 正在继续
 
-height_recover：同一原E、同一Mestre扭上的伴侣非零局地类/真实普通单位投影。P1−P2可使own p可除、q+分量±2、其他极点清零，故单位类给residue测试；单位群随g变，另选q的Chebotarev密度不付指定原pole。global已核旧−2 conic点在新t≈±1时是smooth二挠，奇N可除，不能拼其旧primitive局地条件。低度P¹伴侣section受R2115 Brauer约束，不能用正秩替代非零配对。
+height_recover：任深原Tate pole的无穷p-split普通塔已完成，证明与边界见上。继续查原projective field及G5指定off-diagonal有限模的真实非零类/单位投影；总ordinary塔的整个构造分层均无该型，不能再由加辅助ray primes推G1。另同一Mestre点的超平面Kummer小field普通塔稿已独审，准备单独登记；其基域不同于原D。
 
 auxiliary_orbits：G12两条指定cubic cuspidal Cartan行的整N生成。root与aux已亲读Pries–Ulmer arXiv1305.5247v3 §7.2（pp26–28）：Y²+(u^p−u)Y=X³的S_{i,a}基指数只为p幂，这是真定理，勿混其后V1猜想。固定trace-zero β的Pβ恰原C-even商点；C-odd需经Frobenius进同一μ3型。Pβ是系数Frobenius反号、另一点Qβ正号，须算两者在同一增广S基的坐标理想。whole G生成/全部β连S的饱和不等于两指定N行生成；尚未付G12。
 
@@ -33,6 +35,8 @@ global专职维护G1任D/U、任原pole及孤立大p；G2四Mordell增长单素�
 
 2610.37191固定exact-N挠截面、2606.00466v3固定指数s≥2元组、2612.02165指定大好素的split Kummer密度，都未付本题新量词。2612.01909v1 D_Q在本cuspidal表示为零。Gu源为hexagon:2612.00561v1，非arXiv同号；两Gauss项是split Mellin分支，不能当两C-parity。以上不计覆盖。
 
-本地推送前同步：actual git pull --rebase于2026-12-09T19:58:10.508537+00:00完成，已读origin/main提交0dfc805bf6e9bbec47e2d3db676dd69c7c903fab；公根/题README blob核对无变。
+本地推送前同步：actual git pull --rebase于2026-12-09T20:19:44.016606+00:00完成，已读origin/main提交3527b211053d4e059988d49b38f29ed01ff03453；公根/题README blob核对无变。
 
-2026-12-09 19:56–19:57 UTC执行连接短暂中断并恢复；已推的两条数学证明完好，source audit本地仅一条未推提交ec1ccb26273，继续原生pull/rebase/push，未对同一补丁另作API并发写入。
+2026-12-09 19:56–19:57 UTC执行连接短暂中断并恢复；已推的两条数学证明完好，source audit经逐次actual pull/rebase后已推f1ae037d9134130c1c40d25f53e17a0e9609c36f；公最后回执19:58:10Z。未作API并发写入。
+
+2026-12-09 20:12–20:17 UTC终端连接再次中断后恢复；任深原Tate塔证明及五表的未推提交10af5b00ab96251d8d08c44a50716d2662bee645保留完整。离线期间只读GitHub核主干尚无该文，未作API重复写入；现继续原生pull/rebase/push。Actions后备run48167530304/job148630987526已重跑，完整回执待核。

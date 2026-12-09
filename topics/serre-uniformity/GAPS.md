@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field**（已证明；原field结构，非G1排除）：[完整证明](results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md)。任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
+
+本条增加原除法域的必要结构，未缩小G1原曲线集合；不能把类群总秩或无穷塔代替G5的指定型。
+
 Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆盖账逐字保存在[至Gaussian深度的缺口档](GAPS-archive-2026-12-08-through-R2118-Gaussian-depths.md)，其全部旧档、被排路线和未付量词仍有效。这里只合并同一原对象的等价读数，不删去任何原情形。
 
 此前本页逐字保存在[GAPS-archive-2026-12-08-through-original-level-census.md](GAPS-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下只显示最近十二条已付消费者，完整证明索引见[results.md](results.md)。
