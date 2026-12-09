@@ -1,5 +1,5 @@
 {
- "entry": "own_initial_section_with_real_terminal_curve_and_its_new_tube.py",
+ "entry": "complete_directed_marked_energy_of_certified_physical_world.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1029,41 +1029,21 @@
    "topics/visible-flex-new-mechanism/scripts/r940_move_the_whole_periodic_world_against_one_frozen_embedded_reference_with_two_periods_three_harmonic_magnitudes_and_covariant_focal_constraints.py",
    "8352c837d5476fb2e0d73c8dd4c82de4ba50b85e"
   ],
-  "time_dependent_material_clocks_of_frozen_section.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_move_the_material_clocks_of_every_physical_time_against_the_same_embedded_torus_metric_and_certify_the_actual_new_landmark_images.py",
-   "0f162d77f6f93e91423e6a5e2d3f6e52f08da426"
-  ],
-  "select_sections_at_their_own_physical_initial_diameter.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_screen_reference_sections_by_their_own_initial_diameters_and_fit_only_actual_admissible_torus_metrics_to_the_registered_world.py",
-   "67bc7873c649b2ef8e99de8d5f11507a5986fc34"
-  ],
   "complete_geometric_coverage_of_the_frozen_metric_world.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_check_the_actual_interval_radius_of_the_frozen_reference_period_corrected_world_before_covering_all_of_its_dynamic_two_foot_boxes.py",
    "00c8531be2a9e76a17bcd191a40751bb8f77d25e"
   ],
-  "section_chord_integrable_bending_branch.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_continue_from_an_exact_embedded_section_metric_by_a_physical_chord_constraint_and_a_second_order_integrable_world_correction.py",
-   "911e5a3b80f728ad4438171ce523bd6db7dbd88c"
-  ],
-  "own_initial_section_with_real_terminal_curve_and_its_new_tube.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_start_exactly_at_the_fixed_embedded_reference_and_preserve_its_own_global_tube_and_both_terminal_motion_witnesses.py",
-   "c9f1ed6f072bc9b6044e32a498d6556acb816b5c"
+  "complete_directed_marked_energy_of_certified_physical_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_marked_dirichlet_energy_on_the_certified_period_corrected_world_and_its_actual_frozen_reference_metric.py",
+   "3c53bb029c98bf0389f9807819927325b388a50f"
   ]
  },
  "previous": [
-  16311677607,
-  "cc2a9da96406eb11b8398053a810a06b95e0b820e0027814a6015c5738cb5760"
+  16309921807,
+  "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
  ],
- "subject": "Use the independently admissible 5/32 section as the actual zero-strain initial image and reprice intervening geometry and terminal motions",
+ "subject": "Bound the actual periods of the fully thick 128/256 world and its fixed embedded metric using directed energies on all material cells",
  "additional_previous": [
-  [
-   16311551885,
-   "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
-  ],
-  [
-   16309921807,
-   "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
-  ],
   [
    16309951168,
    "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
@@ -1107,14 +1087,6 @@
   [
    16288781876,
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
-  ],
-  [
-   16308522609,
-   "ad597f28495ab2358afddadbbc1249675ecd1dea71d7cf56f52fb47d4e73d120"
-  ],
-  [
-   16305997831,
-   "7bee51c8f36502c1ad8435562a0ae94884c6b251da1048e017420504aa6f3537"
   ]
  ],
  "restore_members": []
