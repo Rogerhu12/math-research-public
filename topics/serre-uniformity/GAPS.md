@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_denominator_five_all_primes-34a0a1b942a6.md](notes/2026-12-08-GAPS-before-mordell_denominator_five_all_primes-34a0a1b942a6.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_prescribed_local_obstruction-1fb134718954.md](notes/2026-12-08-GAPS-before-original_minus_two_prescribed_local_obstruction-1fb134718954.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime.md)：把固定j5,v1的finite例外全部清掉：四原Mordell曲线对每个实际p>37均不可能同时[5r]G=±G及D_5r=D_r=1。故ordinary的完整period类与SS的5r≡±e_u modp²−1全部为空，不只充分大p。四个固定division resultant完全分解后，d19/43因子皆小或在原CM域分裂；d67/163仅余四factor，gcd各强制唯一原J，其good模型有显式点P满足[p+1]P≠O，违原own潜超奇异。完整58素数递归Lucas/试除、4gcd和4点乘证书均根独立精确核。
+[本次完整消费者](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)：对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。
 
 ## 2. 仍须证明的原命题
 

@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148523064303 actual git pull --rebase：公2026-12-09T17:45:15Z已读2c6144ae9fc2327bf9a1d05be2053a25b54414b5，私2026-12-09T17:45:22Z已读43da7a236616d001e07fe25c394952883c8cffb5；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_minus_two_prescribed_local_obstruction
+
+**R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve**（已证明）：[完整证明](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)。对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。
+
+根全文核b13abf1fde128084488785c7542a97da8bf9e8ba（相对d1a8修正61/67/73三格）及9164919；aux独核全残数表、2处squareclass3、CM交域、两pole与component1,p−1。根逐式核F/H/J、所有U/V分母取消、p次power在不同local unit群的确切条件、CM A的2-isog与全Nns inertia、finite étale Hensel局部常值及global cup配对。§5独核2(r+1)简单branch/genus2g+r并亲读Mazur1978 Th1、Faltings本人1984 §§2/5；仅可选无同源删有限用Faltings，主排除由同一实际点配对直接完成。S先定、p>maxS量词明确，绝对G1未完。 接续脚本hydrate保留较新的actual pull/job；本轮rebase后重建。旧范围主定理e3337be9亦亲读，§6明确新族不在全局CM两层删去支。
+
+本次实际同步：run48167530304/job148530768756 actual git pull --rebase：公2026-12-09T17:55:56Z已读a3765e40bb1acf98a7f67910a40cb6af278ba027，私2026-12-09T18:04:31Z已读364162de886424688bc89fd890661d942387bd48；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

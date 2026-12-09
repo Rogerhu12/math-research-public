@@ -17,7 +17,7 @@ function createSerreContinuation(tools,store,load,text){
   }
   store("current_five_baseline",base);store("current_public_head",head);
   const matches=[...base["HANDOFF.md"].content.matchAll(/run(\d+)\/job(\d+) actual git pull --rebase：公(\S+?)已读([a-f0-9]{40})，私(\S+?)已读([a-f0-9]{40})/g)];
-  if(matches.length){const m=matches.at(-1);store("current_actual_pull_run_id",Number(m[1]));store("last_complete_actual_pull_job",Number(m[2]));store("last_read_rules_commit",{public:m[4],private:m[6],jobId:Number(m[2]),publicUtc:m[3],privateUtc:m[5],root:ruleRoot,topic:ruleTopic,privateRoot:"f91824ac60d4bc6180e9920d249caacfde83f714"});}
+  if(matches.length){const m=matches.at(-1);const fromH={public:m[4],private:m[6],jobId:Number(m[2]),publicUtc:m[3],privateUtc:m[5],root:ruleRoot,topic:ruleTopic,privateRoot:"f91824ac60d4bc6180e9920d249caacfde83f714"},fresh=load("verified_fresh_pull_receipt"),useFresh=fresh&&Date.parse(fresh.publicUtc)>=Date.parse(fromH.publicUtc);store("current_actual_pull_run_id",useFresh?(load("current_actual_pull_run_id")||Number(m[1])):Number(m[1]));store("last_complete_actual_pull_job",useFresh?fresh.jobId:fromH.jobId);store("last_read_rules_commit",useFresh?fresh:fromH);}
   return {head,files:Object.fromEntries(names.map(n=>[n,base[n].sha]))};
  }
  async function readBlob(sha,key){const o=unwrap(await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:repo,blob_sha:sha}));if(key){store(key,o.content);store(key+"_sha",sha);}return o.content;}
@@ -85,7 +85,7 @@ function createSerreContinuation(tools,store,load,text){
    const again=await getHead();if(again!==head){text({preflightAdvance:attempt+1,old:head,now:again});continue;}
    store("pending_publication",{...prepared,head,commit:commit.sha,tree:tree.sha});
    try{unwrap(await tools.mcp__codex_apps__github_update_ref({repository_full_name:repo,branch_name:"main",sha:commit.sha,expected_sha:head,force:false}));}
-   catch(e){store("update_awaiting_rebase",true);store("last_update_error",String(e));const rr=await tools.mcp__codex_apps__github_rerun_workflow_job({repo_full_name:repo,job_id:load("last_complete_actual_pull_job")});store("rebase_after_reject_trigger",rr);text({updateRejected:true,commit:commit.sha,error:String(e),actualRebaseRequested:true});return null;}
+   catch(e){store("update_awaiting_rebase",true);store("last_update_error",String(e));const rr=await tools.mcp__codex_apps__github_rerun_workflow_job({repo_full_name:repo,job_id:load("last_complete_actual_pull_job")});store("rebase_after_reject_trigger",rr);unwrap(rr);text({updateRejected:true,commit:commit.sha,error:String(e),actualRebaseRequested:true});return null;}
    const pub={kind:prepared.kind,sha:commit.sha,parent:head,tree:tree.sha,paths:Object.keys(prepared.files)};store(prepared.kind+"_publication",pub);store("current_public_head",commit.sha);store("last_published_files",prepared.files);store("update_awaiting_rebase",false);text(pub);return pub;
   }
   throw Error("Repeated concurrent advancement; keep prepared files");
@@ -99,4 +99,5 @@ function createSerreContinuation(tools,store,load,text){
  }
  return {unwrap,bytes,normalize,getHead,hydrate,readBlob,prepare,publish,audit};
 }
+
 
