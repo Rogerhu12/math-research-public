@@ -206,3 +206,7 @@ root全文独审真正free cap及7联合行证明和6043B Fraction核，并在�
 原生actualpull 2026-12-09T21:36:25.027731+00:00，origin/main e72c5b3abe96f64f6e96ab3874c88fd12d1f3794；local rebased HEAD 5c6011d378ae22134a822b68a57ecd64c357e680。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T21:36:59.430247+00:00，origin/main ef51681949afebcfaf982ba753abe0678203f412；local rebased HEAD 0c57fe8f9ea657ad3bc3520c5cbe86e9c27905a2。两README逐blob核原同，无新差异。
+
+两turn提取只取原1216/3159全角真g/q和同两闭场，355正Toeplitz逆仅选择P11候选；真正场由字面多项式定义，后验保全P5投影/全时积分/真高尾。workflow每35分钟实际pull核两规；尚无新Z修正价格或S通过结论。
+
+原生actualpull 2026-12-09T21:37:46.920348+00:00，origin/main 30e2615986256bdb56daaf213ccdda03bc51761b；local rebased HEAD 30e2615986256bdb56daaf213ccdda03bc51761b。两README逐blob核原同，无新差异。
