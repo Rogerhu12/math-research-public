@@ -1,0 +1,291 @@
+{
+  "format": "larger-fourth-native-original-ledger-v1",
+  "scope": "Full literal sources and original complete budget identities; output arrays only Actions. No partial conclusion is a completed task.",
+  "previous": "2026-12-09-third-native-original-ledger.json",
+  "publications": {
+    "R1526": {
+      "main": "3c1cd0ab386a92f22004e9083a604353823211b3",
+      "run": 48430048305,
+      "job": 148753905587,
+      "read": [
+        "2026-12-09T23:24:38Z",
+        "0fef32cc29d450aeac4bb5feaa655cbd59cb0c95"
+      ],
+      "three_diffs_empty": true,
+      "topic_bytes": 199377915,
+      "scientific_executions": 0
+    }
+  },
+  "osc": {
+    "negative_gauss_R1527": {
+      "source_and_proof": "edd328c7c21bbb1f014b1e3ab964fbcc2ef2e532",
+      "bytes": 9928,
+      "run": 48425826381,
+      "job": 148739058570,
+      "read_head": "e28d4aa44a47d46d510d9a4b43f7200c16ae76d7",
+      "read_utc": "2026-12-09T22:58:57.234327243Z",
+      "three_diffs_empty": true,
+      "artifact": 16345266829,
+      "stdout_bytes": 461,
+      "stdout_sha256": "06245f4fa1ebfa69c7876da1bc563ea42ed79734bfe1ed623f513e9d9600b1de",
+      "parameters": "112bit,N131072,2048angularcellsperquarter,v=(941,182,-284),spherecapradius.03",
+      "degree": -1,
+      "negative_area_required_lower": 0.002827221337088319,
+      "negative_area_available_upper": 0.000439372556959021,
+      "scope": "Both specified h0 signed .009 metric collars followed by K>=0 are impossible under required focal budget. Changing time, collar length or negative pockets changes hypotheses.",
+      "prior_failed_enclosure": {
+        "run": 48425576438,
+        "job": 148738161196,
+        "scope": "Directed relative-phase enclosure failed; no winding/area conclusion taken from this budget."
+      }
+    },
+    "new_eighth_start": {
+      "source": "5540163c4bd3af79d42ad8c06460b4aba4cce0c0",
+      "bytes": 7614,
+      "run": 48424841727,
+      "job": 148735544285,
+      "read_head": "a7fe52225eb6d0c116b947080abb626f7a9dc736",
+      "read_utc": "2026-12-09T22:52:57.463265414Z",
+      "three_diffs_empty": true,
+      "artifact": 16342724183,
+      "archive_bytes": 497,
+      "archive_sha256": "654758c555d9af27565baad07e12d001ad747622cf53703266dc30344da4d03c",
+      "stdout_bytes": 597,
+      "stdout_sha256": "e7f9dba37c71e89950789e27da6fe4cb6cefa94b19b75ba5f0864d270c4c07e6",
+      "scope": "Newactualhinterval[1/8,1],fourmarks>.46,initialrectD<1.530627,actualcutshift<=.04493746096747922,coreD<1.620502beforecollarsandcaps."
+    },
+    "longer_signed_collars": {
+      "source": [
+        "778e3511dc95b96772720cccea38680bd8288528",
+        5004
+      ],
+      "trigger": "fddf54c14c7d40ec5794173acbc01e1cbb2e314a",
+      "run": 48429504831,
+      "read_head": "bda74ed14900c3073e7ae115e49425f7ea337c22",
+      "jobs_reads": [
+        [
+          148751992870,
+          "2026-12-09T23:20:38.374476291Z",
+          0.04
+        ],
+        [
+          148751992681,
+          "2026-12-09T23:20:36.989412709Z",
+          0.07
+        ],
+        [
+          148751992359,
+          "2026-12-09T23:20:37.301461272Z",
+          0.1
+        ]
+      ],
+      "summary": [
+        "f8f491a98789ed69386493f403c8fe1cc43e45d6",
+        9843
+      ],
+      "budget": "All3lengths,2pulses,3originalgrids96/192/384,5times completed.",
+      "result": "h1 hits original n-safety boundary atx.02422-.02646; not by itself a surface singularity. Other4times completed. Fine.04stationaryC4.6965,4.5019,5.0220,5.7360;Gmax2.33e-8. Longer worse; unresolved even-winding Gauss tracer values give no cap.",
+      "artifacts": [
+        [
+          16347561083,
+          278535,
+          "124dafc0636f5f33d36e2d7c7636405a369f266992fb39248b4fa82d5bf66f2d"
+        ],
+        [
+          16347306653,
+          279183,
+          "ed524d8d7c5fa8ef0bbb0c53093a67108c50ef2572148ab9184abf8d19e64e57"
+        ],
+        [
+          16345617737,
+          279880,
+          "c83277f87e689b6331cb15fc601f661e85b4a8bbe4d88da66438cce71cea54af"
+        ]
+      ]
+    },
+    "true_eighth_focal": {
+      "source": [
+        "a62250c952ebc4316b803f7e66b2f28aa8dd2022",
+        5078
+      ],
+      "trigger": "c65b9ece7243c819049061c3a80669bcd1418aa0",
+      "run": 48429857798,
+      "job": 148753228932,
+      "read": [
+        "2026-12-09T23:22:47.361551054Z",
+        "bb105c3172d8c2afb6776a19ab2c7456f2707ce3"
+      ],
+      "artifact": [
+        16347277064,
+        561,
+        "105d9db2511a3568f717945560a02d9efa80461809c5f50c44e8f1f8a23f571b"
+      ],
+      "result": "Actual unchanged slanted core h>=1/8:Cupper4.562879,nLower.12840713. Actual initial seam curvatureLower forces targetreach closedD0<2.206493, so prior fourmarkcost>.46 gives ratio>.20847565. UpperC only pays core focal condition; cap,tube open. New physicalcuts do not inherit these bounds."
+    },
+    "actual_skew_GC": {
+      "source": [
+        "b81e2cae8389b377b6fe96fdaaefaad21ab1c6d8",
+        7625
+      ],
+      "trigger": "ce40715cd22af039cb01e623508e0b7e10d210ae",
+      "run": 48430612549,
+      "read_head": "9e615e67a2b2b796a6c237d6e2b6253cdf4af759",
+      "jobs_reads": [
+        [
+          148755897711,
+          "2026-12-09T23:27:29.037131564Z",
+          0.04
+        ],
+        [
+          148755898284,
+          "2026-12-09T23:27:28.466648551Z",
+          0.07
+        ]
+      ],
+      "summary": [
+        "798a9e6e05979f9ba6069be431908f7e8d2feef4",
+        8330
+      ],
+      "budget": "All2newcuts x5states x2refinements x2lengths completed.",
+      "result": "Full(n,m,ell)skew-GC crosses old n=0 cutoff. Newcut w+.035cos2(q-q*) or+.05cos2(q-q*) reaches rims. Smallcut.04 Cmax9.69185/G1.87e-7; .07 Cmax10.088/G2.76e-6;largercutworse. Different physicalinputs;no cap/reach certificate.",
+      "artifacts": [
+        [
+          16345363790,
+          373103,
+          "626a30db57cab9f2f3eece2ec57b3ee197d0d8bc2e4e56d79829d1385d9d1510"
+        ],
+        [
+          16347016945,
+          374523,
+          "9ec0290420ad59899d81a75df28d1479ab5635449c9b202e1e4be456bb9e6f8e"
+        ]
+      ]
+    },
+    "common_K_control_pending": {
+      "source": [
+        "de51e8bd8f5d94274f703ac8cb33c632f8184188",
+        7364
+      ],
+      "trigger": "4d49d0dae182caab5271bbe1535a32fe8be31347",
+      "run": 48431388724,
+      "read_head": "39511db1d178f75283592b78f7122eea707df019",
+      "jobs_reads": [
+        [
+          148758624118,
+          "2026-12-09T23:32:19.172135477Z",
+          0.025
+        ],
+        [
+          148758624515,
+          "2026-12-09T23:32:18.221305770Z",
+          0.04
+        ],
+        [
+          148758624555,
+          "2026-12-09T23:32:19.905450503Z",
+          0.07
+        ]
+      ],
+      "return": [
+        "8810b56bc4447f21771289e44d583253262b2d7b",
+        12685
+      ],
+      "budget": "All3x2050actualcuts,3x204five-statepilots,and6selectedwords x5states x2independentgrids192/384 complete.",
+      "result": "Allfullengthfinished;.025word0C4.40540/3.88039/3.83546/4.00131/4.11521,Gmax5.565e-10,finiteDinitial1.49466;.04C<4.821/G9.34e-9;.07C6.641. LowCwords pairspins-4/-2/0,notoriginal+2capcandidate. Full caps remainopen; finiteD is not continuouswholeD.",
+      "artifacts": [
+        [
+          16346802832,
+          347780,
+          "e48b0367b8ab8bb767c31c797912cce65037beee6355bbec84af9aafd89ed5c1"
+        ],
+        [
+          16346967661,
+          347587,
+          "e63ff3bb1e8a7a302d4164ac415e0067b1ebb1d4be87e6c80aaf15a376705e8b"
+        ],
+        [
+          16347388993,
+          350032,
+          "8e9bb918ec8249bfff62f89a7b86214cbdf82d5bcf001acf7b1521dcc02a3513"
+        ]
+      ]
+    }
+  },
+  "sp": {
+    "tilted_flat_hardware": {
+      "source": [
+        "1efd052cd9afc9a302fb5da30a113399acb5b667",
+        2739
+      ],
+      "trigger": "e57a1be13ccc96b1ea615e3c2ce7ede97d895e16",
+      "run": 48428714867,
+      "job": 148749186264,
+      "read": [
+        "2026-12-09T23:15:48.368437362Z",
+        "2f1c7d06f8c41e6747ee03036b7ddd9f7287d143"
+      ],
+      "return": [
+        "926a45bb1beb7eb8cf04aa878025c43684cdfd93",
+        7369
+      ],
+      "artifact": 16347026473,
+      "budget": "All32768hardplacements,53coarse,47distinctindependentfinechecks,39necessarypasses complete.",
+      "scope": "Full-width actuallytiltedplane innerdisk, nottinylabel. Exampled.21336,tilt.98517,radius.67672,Dhardlower3.8483,chosenmarklower.83689. No whole radialg shoulder."
+    },
+    "true_arc_shoulders": {
+      "source": [
+        "7d9433a1992250614b317c760ad0a958cf3193c7",
+        7670
+      ],
+      "trigger": "d5b95d06a827fff90def2473dbcff6f535a9246b",
+      "run": 48430273467,
+      "job": 148754706225,
+      "read": [
+        "2026-12-09T23:25:21.868961494Z",
+        "3c1cd0ab386a92f22004e9083a604353823211b3"
+      ],
+      "return": [
+        "2bda9712d25633b40d6774fecfbdd89ad49bbc63",
+        5900
+      ],
+      "budget": "All3newobjects x24movingcircleframes x48controls18steps/120controls23steps,independent80x104 complete.",
+      "result": "Gqqexact by truearclength;remainingG.8323-.9278,CDcloud23.44-27.67,clockderivative2.2e-7..3.1e-6. All3failed; no fullradialg."
+    },
+    "duplicate_planar_latitude": {
+      "registered_result": "R1057",
+      "proof": [
+        "16cefc3f2936a55b2e968c62568fb62af8d336c5",
+        10865
+      ],
+      "related_R1115": [
+        "8a776cdfae67da9ef85c0f436f47bf0b5f768e0e",
+        18952
+      ],
+      "receipt": [
+        "06578286cbb8b741462515de89cbff0778c65bc8",
+        12972
+      ],
+      "run": 48431093204,
+      "job": 148757599390,
+      "scope": "All62metadata entries and4full small sources read. Proposed5076B proof duplicates the full C2 arbitrarymeanF planar-latitude theorem, so no newR1530 or duplicate main proof."
+    }
+  },
+  "glo": {
+    "Favard_target_pending": {
+      "proof": [
+        "dea21e4c7231cb804e55adcfce1eda8aa7dbf6be",
+        10762
+      ],
+      "prior": [
+        "6b6e6213c29721f1462209e3afaca67f8e1551a0",
+        7099
+      ],
+      "scope": "Smallerwholeppm sufficientN3350/r.317orN3750/r.2801, plus exactfourmarkE3sup phasegatearccos4/17 ontheactualR1285clock. Conditionalfinitecontinuationtarget,notachievedmovie/refinement. Originalbudgetsunchanged."
+    }
+  },
+  "operations": {
+    "rules": "All three README differences empty at every actual native read below.",
+    "publication": "R1527 copies complete literal source files only; no scientific solver rerun.",
+    "environment": "Local state reset/reconnecting/offline did not stop native work. Global/OSC replacement agents explicitlygpt-6.2-astra/ultra; all original budgets preserved."
+  }
+}
