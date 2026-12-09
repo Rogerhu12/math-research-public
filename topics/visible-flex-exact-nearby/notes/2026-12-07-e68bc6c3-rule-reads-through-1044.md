@@ -37,3 +37,20 @@ Astra-exact-e68bc6c3-20261206。只登记真实完成的 git pull --rebase；每
 03:15–03:35 GitHub 共享 API core 配额拒绝；只在退避后做少量状态探测，03:35恢复。已成后台任务未重跑，限流期间继续推导。03:45前后 V8 被替换导致未落地缓存丢失，各已推源码/证明/工件仍在，未完成文字据工具调用与对话重建。03:47 root 再试本机 pwd，仍明确返回所选执行环境 unavailable；不计 pull。真实部分 checkout/pull 继续由原授权 CI 执行。
 
 03:36:26.882137 实际 topic tree 5653df4583578bd935ef375b5e4583d9bb3593ac、HEAD338e61ca、18317 blobs、199933382 bytes，余额66618。03:42:15再次实际核到相同字节数（随后新结论另计）。每笔写入按 UTF-8 净字节跟踪，当前导航台账卷存节约旧60220B与本页之差。最新15份完全重复 historical_restoration 的逐字重建、原SHA与主副本都在 [档案索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)；不存在删除唯一科学数据。原子更新 ref 曾服务端失败而未进入 main，已通过普通逐文件写入完成，未强推。
+
+## 03:47 以后接续
+
+以下root亲读实际日志，两README均为原blob；此前04:15@665bc162、04:38@d980b7b4与amp CAS04:43:48@9184d59c已固定在前HANDOFF（46e342f7）。
+
+| UTC | 完整HEAD | Run / job | 读者 |
+|---|---|---|---|
+| 04:41:15.312366 | d609fe043e6da15762bf384bf6ef2305be556541 | 48230328027 / 148052251185 | root，重复收据规范化 |
+| 04:42:31.321457815 | b38f02d6ea0fe634da6e118cb46d2fd81b4cd066 | 48230488909 / 148052781840 | root，两turn角函数 |
+| 04:51:03.283740 | 50dc438a5818e909b92e813762ec76558d77f848 | 48227060959 / 148056342556 | root |
+| 05:05:41.516702 | 5352d1fca01ceecda133b0f66eab7ba47ded61b1 | 48227060959 / 148062383589 | root |
+
+八回代7次pull及root泡见[a6e4e6eb固定证明](https://github.com/Rogerhu12/math-research-public/blob/a6e4e6eb1c455a4ee0154bbaf0e63f19ff72526e/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R623-two-unshifted-meridian-responses-and-continuous-turn-corrections.md)。八场phase/remote能量实际pull、path修复与完整HEAD见[9944232d固定证明](https://github.com/Rogerhu12/math-research-public/blob/9944232de9c452e863e42658bf9c258c8f299927/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R623-original-probe-actions-and-two-measured-positive-energies.md)；amplitude逐次亲读，root完整正文复读，双blob均未变。
+
+matching171与4正元实际pull见[2ffa76c8固定附证](https://github.com/Rogerhu12/math-research-public/blob/2ffa76c834314fbe26643d6cc591326bffc17c61/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R618-real-material-jets-on-118-elements.md)。第五层255的4次由matching亲读：04:57:57.454484682 @77ac3168a7c2b2f96f829ffae509fd5b006aa9a7 (148059147735)，04:58:19.524299485/04:58:21.930955553 @c891c74dcf3d693a435a88cdacb542fea722b359 (148059294803/148059295185)，04:59:09.929592426 @c067e57c841051e989057081faabdc77a17d756f (148059633231)，run48232380813。北长Robin两次同@652fdf073bdc0fcc46bb0356ea384f86b26b9337：05:03:59.928243229 (148061667954)、05:04:00.060648103 (148061667691)，run48233142989。均核双规同；科学附证接续登记。
+
+05:05 treee8315723217620ee973f6a61671bd1968d5d5eba、18352blobs、199155175B、余844825B，后笔另计。05:01 V8再次失效；05:02:26 native仍 unavailable；科学及已推精确脚本保留，未重跑原图。
