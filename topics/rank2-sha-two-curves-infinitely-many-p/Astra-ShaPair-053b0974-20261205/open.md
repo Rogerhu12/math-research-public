@@ -81,6 +81,8 @@ $$
 所以无穷不同研究p上至少一个完整一次log积分非零也足够，允许有限正估值。已另证明所有充分大split p、所有深度及每个unit label的真odd-pair mass非零：它是$\delta^n/(2p)\log(u^p/\sigma u)$，其零等价g_d的该torsion值为根unity，Hindry定理排除除固定有限torsion集以外的情形。这个逐pair非零仍不控制指定一次log权的整体极限；不得将个别代数数log的单射性或一般derived-unit存在性当成所需完整非零。
 
 
+R157已证明每一étale层的全部primitive odd有限角色和非零，而且两原d的同层±代表p-log在Qbar上线性独立。原第一层R_pd精确满足2+corank通常Sha≤v_p(R_pd)<∞，故v≤3足够。仍待证明无穷不同split p上至少一个v≤3，或直接更弱的完整reverse导数非零；非零的有限角色值、它们彼此代数线性独立以及每p估值有限都不提供统一上界。复Green/Gauss投影的每个L_K(1,Ξ⁻¹)非零只付有限角色，不把未知p-adic weighted limit当成相同对象。
+
 ## 超奇异素数的另一准确入口
 
 Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。

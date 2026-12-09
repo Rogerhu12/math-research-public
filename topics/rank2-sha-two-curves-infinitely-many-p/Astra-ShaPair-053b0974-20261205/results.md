@@ -535,3 +535,8 @@
 ## 第156补篇
 
 [156：在原q≡5(mod8)射线，完整source和真四次Miller target是F=Q√219同一split-Gaussian ray整群环Hilbert系数的两种测试，保p-Sylow与实际U,V标记。逐点/逐理想对齐及3/73 ramified、dyadic conductor和两类exceptional lines全部付；两target边界恰消原f0规范。完整式4N J(B/C¹²)=12N J(Tj)+Σ[12Nη(m)J(UV)+bΦ(IU/V)]，同一t类96ideals各48正负；q157真原值6经3744ideal复核。c9既有同F、cusp及single-axis结果直接引用，新增限原射线joint标记；尚缺跨p的联合scalar控制。](results/R57-one-hundred-fifty-sixth-supplement-the-joint-hilbert-trace-on-the-original-split-gaussian-ray.md)
+
+
+## 第157补篇
+
+[157：两原Robert函数在任意étale层的每个primitive odd角色log和都非零；同层两d全部±代表值的p-log还在Qbar上线性独立。复Green/Gauss公式保所有2、d、p导子，以L_K(1,Ξ⁻¹)非零先证代数乘法独立，再用Brumer。第一层完整R_pd=Σω(a)⁻¹logg_d(aS1)满足2+corank通常Sha≤v_p(R_pd)<∞；由原rank2及p-parity，v≤3即完整主部有限。没有跨p估值上界，代数独立不排两估值同时≥4。](results/R57-one-hundred-fifty-seventh-supplement-primitive-finite-characters-and-the-first-layer-valuation.md)
