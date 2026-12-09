@@ -2,7 +2,7 @@
 import {closeSync,openSync,readFileSync,writeFileSync,writeSync} from 'node:fs';
 import {join} from 'node:path';
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
-import {I,U,add,sub,mul,div,scale,fromFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+import {I,Z,U,add,sub,mul,div,scale,abs,fromFloat,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {bernsteinTimePowers} from './2026-12-06-e68bc6c3-R487-angular-time-model.mjs';
 import {prepareDirectedMetricClock} from './2026-12-06-e68bc6c3-R487-directed-metric-primitive.mjs';
 import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
@@ -10,12 +10,37 @@ import {visitBalancedElements} from './2026-12-06-e68bc6c3-R487-low-schur-bidire
 import {certifiedPhysicalBasis} from './2026-12-06-e68bc6c3-R487-certified-physical-angular-dft.mjs';
 import {cosine,integer,deriv,linear,product,physicalFields,coeff} from './2026-12-07-e68bc6c3-R570-packed-signed-forcing.mjs';
 import {readBalancedMeridianInput} from './2026-12-07-e68bc6c3-R580-balanced-meridian-input.mjs';
-const [cache,dir]=process.argv.slice(2);
-const trials=['south','north'].map(side=>JSON.parse(readFileSync(join(dir,side,'physical-trial.json'))));
+const [cache,dir,list]=process.argv.slice(2);
+const clockOnly=list==='--amplitude-clock';
+const names=clockOnly?[]:list?JSON.parse(readFileSync(list)):['south','north'];
+const trials=names.map(side=>JSON.parse(readFileSync(join(dir,side,'physical-trial.json'))));
 const packet=readBalancedMeridianInput(cache),packetJets=packet.jets,times=packetJets.times,state=packet.cutState;
 const met=directedR487Metric(packet.metricData,{eta:state.gamma,lambda:state.lambda_metric,order:12});
 const extra=[...trials.flatMap(t=>t.edges),5.05,6,...times];
-const mt=prepareDirectedMetricClock(met,[...new Set(extra)].sort((a,b)=>a-b),{tolerance:'1e-24'});
+const partition=[...new Set(extra)].sort((a,b)=>a-b);
+let column=null;
+if(clockOnly){
+ // u is affine in eta. Computing the difference of two directed models on
+ // precisely the same clock retains the four flat-switch value/tail prices.
+ const c0=directedR487Metric(packet.metricData,{eta:0,lambda:0,order:12});
+ const c1=directedR487Metric(packet.metricData,{eta:1,lambda:0,order:12});
+ const columnMetric={...c0,model(l,r){
+  const a=c0.model(l,r),b=c1.model(l,r),plus=(x,y)=>add([0n,abs(x)],[0n,abs(y)]);
+  return {...a,u:a.u.map((x,i)=>sub(b.u[i],x)),uRemainder:plus(a.uRemainder,b.uRemainder),
+    flatUError:plus(a.flatUError,b.flatUError),range:{...a.range,u:a.range.u.map((x,i)=>sub(b.range.u[i],x))}};
+ }};
+ column=prepareDirectedMetricClock(columnMetric,partition,{tolerance:'1e-23'});
+ const selected=column.pieces;
+ // g is the original eta log-w derivative with its southern zero. The
+ // logarithmic primitive driver starts at -4, including for a synthetic u.
+ const co=selected.map(z=>({l:z.a,r:z.b,gt:z.model.u.map(toFloat),gtR:toFloat(z.model.uRemainder)[1],
+   g:[toFloat(add(z.logCenter,I(4))),...z.model.u.map((x,j)=>toFloat(scale(mul(z.model.h,x),1,j+1)))],
+   gR:toFloat(mul(z.model.h,[0n,abs(z.model.uRemainder)]))[1]}));
+ writeFileSync(join(dir,'true-amplitude-clock.json'),JSON.stringify(co));
+ console.log('DIRECT_AMPLITUDE_PRIMITIVE',co.length,column.summary);process.exit(0);
+}
+const cstarts=list?JSON.parse(readFileSync(join(dir,'true-amplitude-clock.json'))).filter(z=>trials.some(t=>z.l<t.span[1]&&t.span[0]<z.r)).flatMap(z=>[z.l,z.r]):[];
+const mt=prepareDirectedMetricClock(met,[...new Set([...partition,...cstarts])].sort((a,b)=>a-b),{tolerance:'1e-24'});
 const A=pairedFieldPrimitives(), ratio=(x,n)=>A.div(x,A.I(n));
 packetJets.originalControls=i=>{
  const h=A.sub(A.as(times[i+1]),A.as(times[i])),d1=ratio(h,5),d2=ratio(A.sq(h),20),e=packetJets.e;
@@ -70,7 +95,7 @@ try{
  for(const [i,t] of trials.entries()){
   const [L,R]=t.span,active=pieces.filter(p=>p[0]>=L&&p[1]<=R);
   if(!active.length||active[0][0]!==L||active.at(-1)[1]!==R||active.some((v,i)=>i&&active[i-1][1]!==v[0]))throw Error('partial pilot interval');
-  writeFileSync(join(dir,['south','north'][i],'reference.json'),JSON.stringify({pieces:active,N,O,basis,rad,physical,pr,bytes:offset,state:packet.stateSha256}));
+  writeFileSync(join(dir,names[i],'reference.json'),JSON.stringify({pieces:active,N,O,basis,rad,physical,pr,bytes:offset,state:packet.stateSha256}));
   console.log('JOINT_BALANCED_JETS',JSON.stringify({L,R,leaves:active.length,O,N,maxOrder,bytes:offset,clock:mt.summary}));
  }
 }finally{closeSync(fd);}
