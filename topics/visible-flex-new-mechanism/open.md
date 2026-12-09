@@ -18,7 +18,7 @@
 
 ## C exact jet extension
 
-[第三物全初径、远足与新材图实价](results/R940-the-whole-initial-diameter-and-all-remote-bottlenecks-of-the-third-torus-are-enclosed-and-its-new-global-material-chart-exposes-a-middle-phase-focal-deficit.md)：$9.53342345\le D_0\le9.53457566$；648028初胞、0未决，半径.954的远双足全部排尽，初直接焦下界.5000228，仍欠.953457566。新中心注册的两标/像动同末已证；49相1127材固定H log峰.221037、任H两相下界.158030，半时有限焦.9505955低于真需求。.953457566的初焦定向细分717a7a0a及真物理更新48216183280已接。[未返回第四物的原作业](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。仍欠全时厚度及共同g精化。
+[中时真焦与非零后继](results/R940-a-directed-middle-phase-focal-contact-excludes-the-third-torus-and-a-returned-material-spline-step-changes-the-registered-surface.md)：第三物 $D_0\in[9.53342345,9.53457566]$、同末双宏已证，但 $t=1/2$ 真焦半径≤.94802475<.953342345，任注册均退。新物理步 $3/8$ (48216183280) 的49×1127固定H log峰.221037→.213298，有限最小半径.951872、初采径9.523547。97时全物控48216376570及真漏足专项29e45a9f继续；新物全时管和1ppm共g未付。[原49相超时工件为空](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 

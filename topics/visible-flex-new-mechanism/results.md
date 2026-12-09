@@ -478,3 +478,5 @@
 - [49相环面原作业未返回第四物，真实第三物续全域材图与初径](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。原230分钟作业没有系数或结果工件；48215384218、48215384430从已验真实第三物分别接续。
 
 - [完整初径、远足及49相真实中心材图](results/R940-the-whole-initial-diameter-and-all-remote-bottlenecks-of-the-third-torus-are-enclosed-and-its-new-global-material-chart-exposes-a-middle-phase-focal-deficit.md)。初径≤9.53457566，.954下远足0余。真实半时有限焦.9505955及共同g峰仍欠。
+
+- [第三物中时焦严格退役及真实非零新物](results/R940-a-directed-middle-phase-focal-contact-excludes-the-third-torus-and-a-returned-material-spline-step-changes-the-registered-surface.md)。真实半时焦≤.94802475低于真需求.953342345，新物3/8步固定H峰.213298，继续新物实价。
