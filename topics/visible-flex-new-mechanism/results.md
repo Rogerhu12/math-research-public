@@ -316,3 +316,5 @@
 - [Actual two-sided thin-tail numerical match](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md): independent interior determinants below4.2e−13; all final controls and forward-coordinate discrepancies retained. Short-tail height costs remain and no interval shooting root is claimed.
 
 - [第34张Γ20整球严格reach≥1.01、初径<10.099849082，47,216剩余接触全付](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md#continuous-geometry-of-the-actual-thirty-fourth-sphere)。
+
+- [完整严格厚环面的全域精确面积元与八个完整切度量](results/R940-the_certified_equal_area_thick_torus_has_one_exact_material_area_form_and_the_full_initial_metric_at_eight_motion_witnesses.md)。新同物末两签$>.39778029/.47502200D_0$，整像移动与管均保；其余材料仍欠两个各向异性分量。
