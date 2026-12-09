@@ -27,3 +27,9 @@
 对原648点函数区分a_n与n!a_n两套真Hankel。后者在线性大shift由Laguerre Gram及真实Euler余项证明非零；前者由完整理想格Vandermonde给−3m(s+m)log m，恰抵普通半密度的阶乘分母首项。计入全部factorial carries后，逐项四阶content相较二阶带来的总改进仅O(m^{3/2})。更强，m=kp,s=Cp时真大矩阵模p分块公式以两个固定小Hankel给准确阶乘界，k可任意大固定；非trivial角分量不能被原四阶零删除。仍须剩余块的真实相消或另一全局输入。[完整证明](results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md)。
 
 实际同步：2026-12-09 14:07:53 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e80a439b2bde47c47455f548e915780b66bca87c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1539补证：真实五维顶形式群、原微分作用与Borel首分母
+
+显式双覆盖Y→(P¹)^5的顶乘法形式上同调给L_Y(T)=Σd_m⁵T^m/m，d_{6j+1}=binom(3j,j)225^j，与原Néron log逐项校准，并与Hecke l₅在两种约化型均严格整同参。D₁⋯D₅的真实线性heat作用在全部好位整，准确产生四重平滑原H；它不是derivation，参数的秩5超几何方程也不冒充H的方程。有限部给固定K=−675/(xy)与准确非零平支augmentation。四次Borel虽改善复增长，在每个大ordinary p的p+4次已有准确−5赋值，普通半径恰p^{-5/(p−1)}；复格σ²清极另含未代数化的weight5周期。故仍须对原四次除法证明新增分母素数无穷。[完整证明](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)。
+
+实际同步：2026-12-09 14:07:56 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d29969437809369ddbf002fb0cf601b8ba8dcb2a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
