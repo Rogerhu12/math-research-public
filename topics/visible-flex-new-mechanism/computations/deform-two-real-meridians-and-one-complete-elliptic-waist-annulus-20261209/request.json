@@ -1,0 +1,38 @@
+{
+  "parent_run": 48245546560,
+  "parent_artifact": 16255119055,
+  "parent_artifact_sha256": "3bb912c2b1380233ded55f55e95df168fe98c72387fb8c6cdb2e6ae779672685",
+  "scientific_scope": "Restore its saved short shoulder; retain the elliptic cylinder, complete round cap and quarter clock. Replace the entire previous convex free annulus by separately controlled horizontal profiles and heights plus three Fourier fields and reprice the same complete physical parameters. Diameter budget 10.04 and tube target 1.004, relative Gram, directional support, genuine meridian length and immersion are measured independently.",
+  "stages": [
+    {
+      "weights": [
+        5,
+        10,
+        9,
+        4,
+        0.2
+      ],
+      "budget": 95
+    },
+    {
+      "weights": [
+        5,
+        8,
+        10,
+        5,
+        0.6
+      ],
+      "budget": 90
+    },
+    {
+      "weights": [
+        3,
+        7,
+        10,
+        5,
+        1.4
+      ],
+      "budget": 90
+    }
+  ]
+}
