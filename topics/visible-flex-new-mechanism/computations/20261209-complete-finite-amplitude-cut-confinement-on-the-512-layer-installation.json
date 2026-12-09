@@ -1,0 +1,9 @@
+{
+  "bits": 192,
+  "entry_panels": 8192,
+  "per_blend_panels": 64,
+  "physical_input": "Genuine 512-layer filter run 48366506608, not a constant slope bound.",
+  "radius": "1.52",
+  "previous_lemma": "R940-tangent-material-chords-bound-every-finite-tilt-of-a-nearly-flat-annular-collar.md",
+  "separate_cap_reference_run": 48368603408
+}

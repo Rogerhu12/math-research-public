@@ -1,0 +1,30 @@
+name: Compute the actual weighted tangent chord gate on all 512 layers
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-complete-finite-amplitude-cut-confinement-on-the-512-layer-installation.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_tangent_chord_cost_on_the_512_layer_morse_installation.py
+            /topics/visible-flex-new-mechanism/computations/20261209-complete-finite-amplitude-cut-confinement-on-the-512-layer-installation.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose the physical weighted square slope
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_tangent_chord_cost_on_the_512_layer_morse_installation.py topics/visible-flex-new-mechanism/computations/20261209-complete-finite-amplitude-cut-confinement-on-the-512-layer-installation.json fitted
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-finite-amplitude-confinement-of-the-physical-filter
+          path: fitted/
