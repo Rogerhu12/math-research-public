@@ -1,0 +1,15 @@
+# Carrying one genuine initial chord through the complete registered torus movie
+
+The initial diameter upper bound used for a sufficient rolling radius and a lower bound needed to exclude all legal radii have opposite roles. The off-grid audit retains both on its actual new physical input.
+
+Work at time zero. A pair on the verified G2 surface has separation at least the certified number $d$. Material re-registration is a diffeomorphism, so the same two physical points survive the change of material labels. The two original affine-spline layers before re-registration and the subsequent layers after re-registration have the combined form $X'=XM+C_1(q)+C_2(z)$. Here $q$ and $z$ are the actual old and new coordinates of the same material. Each $C_i$ is a convex combination of its own periodic spline control points. Matrix products use the true layer order. The two new points therefore have separation at least
+$$
+\sigma_{\min}(M)d-\operatorname{diam}(\operatorname{conv} C_1)-\operatorname{diam}(\operatorname{conv} C_2).
+$$
+The implementation evaluates all differences of the 135 controls in each of the two combined hulls in rational arithmetic and rounds each square root upward. A rational lower candidate for the singular value is accepted only after positive leading principal minors of $M^TM-\sigma^2 I$ are checked exactly.
+
+For each subsequent compactly supported ambient layer with initial scale $1+s$, let $m_j$ bound the displacement of its $j$th bump and let $L$ be the largest individual support diameter. If the incoming chord lower bound exceeds $L$, then for each bump at least one of the two points is outside its support. A valid lower bound for the next chord is $(1+s)d-\sum_j |a_j|m_j$. If the support test is inconclusive, replace that sum by twice its value. The two physical points are still carried through every update. The field with released marked tangent directions changes its angular derivatives at the selected marks but keeps its own compact support, so the same bound applies.
+
+The original source datum is the exact rational field `actual_initial_diameter_lower` for object 48229319216, in the already returned proof `all-123-genuine-middle-material-jets-and-15006-normal-chords-of-the-affine-torus.json`, native 48232101046. No earlier interval-normal calculation is repeated. The new audit reads the actual affine and supported coefficients of runs 48248867071, 48261160693, 48263243285 and the subsequently completed marked-jet run. It separately searches previously untested continuous material and time coordinates. A sampled curvature against the transferred radius lower still needs a directed curvature enclosure before it can exclude the actual continuous field.
+
+[Compact-support endpoint estimates](R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md). [Original physical and spatial return](R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md).

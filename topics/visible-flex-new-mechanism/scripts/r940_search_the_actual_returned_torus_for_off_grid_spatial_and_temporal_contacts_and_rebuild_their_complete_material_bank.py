@@ -36,6 +36,50 @@ class World:
         for q,c,s,fn in self.tail:w=first.apply(w,stamp,q,c,s,fn)
         return w
     def target(self,z):return self.initial.target(z)
+def initial_diameter_lower(model):
+    """Carry the same genuine initial chord through every actual affine, registered and supported shape change."""
+    from math import isqrt
+    raw=json.loads(first.shared.one("all-123-genuine-middle-material-jets-and-15006-normal-chords-of-the-affine-torus.json").read_text())
+    if raw["physical_parent"]!=48229319216:raise ValueError("incorrect certified G2 initial object")
+    original=Q(raw["actual_initial_diameter_lower"]);D=original
+    def exact(a):return np.vectorize(lambda x:Q.from_float(float(x)),otypes=[object])(a)
+    def radius(val):
+        n=10**12;k=isqrt((val.numerator*n*n)//val.denominator)
+        return Q(k+int(k*k*val.denominator<val.numerator*n*n),n)
+    def hull(C):
+        best=Q(0)
+        for j,row in enumerate(C):
+            if j:best=max(best,max(np.sum((C[:j]-row)**2,axis=1)))
+        return radius(best)
+    def determinant(M):
+        return sum(M[0,j]*(M[1,(j+1)%3]*M[2,(j+2)%3]-M[1,(j+2)%3]*M[2,(j+1)%3]) for j in range(3))
+    eye=np.eye(3,dtype=int).astype(object)
+    pre=np.full((135,3),Q(0),dtype=object);post=pre.copy();A=eye.copy()
+    chosen=model.initial.parent
+    layers=[(False,layer[0]) for layer in chosen.base.before]
+    if chosen.base.after is not None:layers.append((True,chosen.base.after[0]))
+    if chosen.co is not None:layers.append((True,chosen.co[0]))
+    for registered,coeff in layers:
+        y=exact(coeff);M=eye+y[135:]
+        A=A@M;pre=pre@M;post=post@M
+        if registered:post+=y[:135]
+        else:pre+=y[:135]
+    lo=Q(max(0,int(np.linalg.svd(np.asarray(A,float),compute_uv=False).min()*10**10)-1),10**10)
+    C=A.T@A-lo*lo*eye
+    if lo<=0 or min(C[0,0],C[0,0]*C[1,1]-C[1,0]**2,determinant(C))<=0:raise ArithmeticError("affine singular-value lower bound")
+    diameters=[hull(Ci) for Ci in (pre,post)]
+    D=lo*D-sum(diameters);first_d=D;steps=[]
+    for q,amp,scale,_ in [*model.initial.layers,*model.tail]:
+        mag,_=base.exact_sizes(q) if len(q)==5 else critical.sizes(q[:6])
+        loss=sum(m*abs(Q.from_float(float(a))) for m,a in zip(mag[0],amp[0]))
+        width=2*max(Q.from_float(float(v)) for v in q[4]);single=D>width
+        factor=1+Q.from_float(float(scale[0]))
+        if factor<=0:raise ArithmeticError("positive initial scale required")
+        D=D*factor-loss*(1 if single else 2)
+        steps.append(dict(single_support=single,displacement_upper=str(loss),result_lower=str(D)))
+    return dict(G2_diameter_lower=str(original),combined_affine_minimum_singular_value_lower=str(lo),
+                two_registered_control_hull_diameters=list(map(str,diameters)),after_affine_layers=str(first_d),
+                actual_initial_diameter_lower=str(D),required_radius_lower=str(D/10),display=float(D/10),layers=steps)
 def rank(w,h,r):
     T,G,n,II,k,d=base.shape(w);x=np.linalg.inv(np.linalg.cholesky(h[...,0,:,:]))
     log=np.log(np.linalg.eigvalsh(x@G@base.transpose(x)))
@@ -83,6 +127,8 @@ def main():
     with np.load(base.file(model.folder,".npz")) as f:
         oldz=f["material"];oldt=np.rint(f["phases"]*CLOCK).astype(int);oldw=f["final_six"];oldh=f["final_common_two"]
     ep=model.records[-1]["endpoint_certificate"];r=float(Q(ep["D0_upper"])/10)
+    lower=initial_diameter_lower(model)
+    print("RIGOROUS LOWER DIAMETER AT THE TRUE RETURNED TORUS",lower["display"]*10,flush=True)
     selected=[0,1,2714,2328,2981,350]
     hx=model.target(oldz[selected]);defh=float(np.max(abs(hx-oldh[selected])/(1+abs(oldh[selected]))))
     defects=[]
@@ -114,7 +160,7 @@ def main():
     result=dict(complete=True,field_layer_counts=model.sizes,parent_folder=model.folder,original_phases=len(oldt),original_materials=len(oldz),
        phases=len(stamps),materials=len(z),new_time_count=len(stamps)-len(oldt),new_material_count=len(newz),
        inherited_endpoint=ep,working_radius=r,source_six_check=defects,source_metric_check=defh,
-       parent_focal_log=parent_peaks,adaptive_history=history,complete_measured_focal_log_ordinary_opposite=maximum,
+       true_initial_diameter_lower=lower,parent_focal_log=parent_peaks,adaptive_history=history,complete_measured_focal_log_ordinary_opposite=maximum,
        contacts=[dict(phase_tick=v[0],material=v[1].tolist(),value=v[2],kind=("focal","log")[v[3]]) for v in sites])
     Path(OUT+".json").write_text(json.dumps(result,indent=2))
     trace_files=sorted(Path(".").glob(OUT+"-search-pass-*.npz"));trace={}
@@ -125,6 +171,6 @@ def main():
     for suffix in ("-search-progress.json","-recovery-progress.json"):Path(OUT+suffix).unlink()
     del W
     tempfile.unlink();Path(OUT+"-registry.npz").unlink()
-    print("COMPLETE REAL ADAPTIVE TORUS FIELD",json.dumps({k:v for k,v in result.items() if k not in ("inherited_endpoint","contacts")}),flush=True)
+    print("COMPLETE REAL ADAPTIVE TORUS FIELD",json.dumps({k:v for k,v in result.items() if k not in ("inherited_endpoint","contacts","true_initial_diameter_lower")}),flush=True)
 if __name__=="__main__":
     main()

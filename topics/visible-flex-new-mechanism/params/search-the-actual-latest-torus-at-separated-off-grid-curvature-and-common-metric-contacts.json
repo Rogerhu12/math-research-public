@@ -1,5 +1,4 @@
 {
-  "source_commit": "3a002e3347cbd370be911dcfcbcf573a29c1d11a",
   "physical_parents": [
     48248867071,
     48261160693,
@@ -11,5 +10,7 @@
   "spatial_time_pattern": "one center and eight spatial offsets at up to three rational times in each of four shrinking passes",
   "time_denominator": 12288,
   "retention": "previous 301*3094 bank plus complete cross product of the newly selected real contacts and time slices",
-  "geometry": "both signed rolling rates and focal recomputed on the complete enlarged table"
+  "geometry": "both signed rolling rates and focal recomputed on the complete enlarged table",
+  "sharedhost_first_commit": "3a002e3347cbd370be911dcfcbcf573a29c1d11a",
+  "new_genuine_initial_chord": "load the previously certified G2 chord, transfer combined affine singular value and the two real material hulls, then use each long supported chord separately"
 }
