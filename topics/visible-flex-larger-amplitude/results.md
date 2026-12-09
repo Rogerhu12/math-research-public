@@ -169,3 +169,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1521 — proper-length planar meridians and circle-action rigidity
 
 [Complete proof](results/R1521-proper-length-planar-meridian-circle-rigidity.md). WithtrueE1,oneF0point/orbitandtworegularV0ends,anys-preservingtransitivecircleisometryofverticalplanarmeridiansforcesPq=Zq=0,byinverseg(ds,ds)andC²affinecontinuation. Infiniteangularspectraallowed. TwoACTUALsame-labelphasesforceoperatorerror>=F²/(2G−F²);arbitrarypaths/changedorbitlatitudes/spatialmeridiansoutside. Originalproofandliteral2304-wordproducerretained;all18originalprintedrowsinActionsrun48413964481,SHA25667ed8d16e980c16b7639dd7c6d7383e1007f696e0a9ad586bb524c339ac83879,no rawreproducibledataingit. No science rerun;fulltaskOPEN.
+
+## R1522 — exact full-E3 pole witnesses and their same-label path prices
+
+[Complete proof](results/R1522-full-E3-pole-witnesses-and-intrinsic-short-path-costs.md). Fixed equator withantipodalpoleshasexactmarkedcost2Rd/sqrt((R+H)²+d²);same-offsetupper/lowerpolesinsteadcostd. Alltranslations/reflectionsareincluded. Actualinitialmonotoneplanepathtothesamefixedcuffforcesh>=2rd/(r−d) forexactg. Thesechosenwitnessesarethen<=.1692D0orD0/6;ifwitnessalonepays20%,operatorerror>=.0673or5/69. Differentcorrespondences/nonmonotonepaths/otherfullbodymarksareoutside scope. No scientificbudgetrun;fulltaskOPEN.

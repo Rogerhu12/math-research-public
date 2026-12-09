@@ -527,3 +527,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1521 exactproper-lengthplanar-actionrigidity andtwoactualphasefloor;wholeoriginalproof/producerretained,fullreproducibleoutputActions-only;README read6dc184fbbd0cb5152370d70fdf8cedc1188838ff;full task OPEN.
 - Updated .github/workflows/larger-6b811939-publish-note.yml forartifact-onlyoriginaloutputs andnativepublication; ownidentity-prepare workflowextendedthefull-byteadministrativetable,60newrestorations/zero science; allcompleted newlocalworkflows recordedinthethirdledger.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1522 exactfullE3polecosts/actualsame-labelshortpaths;globalGAPSrewritten;README read2422ee013b044263840c2ee98c883de1060f111b;full task OPEN.
+- Updated .github/workflows/larger-6b811939-publish-note.yml toverifyandremove73exactarchivedconfigduplicates;7canonicalfiles/fullmanifest/restorerretained,all80namesrestoredinscratch,zero science;Nelderproducer-gapdataunchanged.

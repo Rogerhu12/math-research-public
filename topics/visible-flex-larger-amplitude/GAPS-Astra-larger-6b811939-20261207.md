@@ -1,45 +1,31 @@
 # 当前剩余数学命题
 
-Astra-larger-6b811939-20261207 /2026-12-09。**未完成。** [完整前版](https://github.com/Rogerhu12/math-research-public/blob/3679f301823807fda8ef012350984029fee4d82a/topics/visible-flex-larger-amplitude/GAPS-Astra-larger-6b811939-20261207.md)及HANDOFF历史链保留全部旧输入、原预算、未知尾与排除条件。
+Astra-larger-6b811939-20261207，2026-12-09。任务未完成。[截至 R1521 的完整旧账](https://github.com/Rogerhu12/math-research-public/blob/b9678d00fedfd0d1b492bc995b216aa875c5dd84/topics/visible-flex-larger-amplitude/GAPS-Astra-larger-6b811939-20261207.md)保留逐项范围、失效输入、失败预算与未返回尾。以下命题须由同一件物体支付。
 
-## 1. 一个完整共同度量的真实闭族
+## 1. 完整固定度量及有限位移
 
-构造同一连通闭材料面上的强空间$C^2$连续嵌入族，整空间、整时间相对一个固定$g$的三行Gram误差都$\le10^{-6}$。静态路线须真正闭接非圆腰与完整两帽，并给全域材料流；动态路线须给实际位置和全部材料拼接。
+给出连通闭材料曲面、一个固定正定度量 $g$ 与对时间在空间 $C^2$ 范数下连续的嵌入族 $F_t$。全材料、全时实际三项 Gram 相对 $g$ 须满足$10^{-6}$ 精度。初态真实直径为 $D_0$，全时法管至少 $D_0/10$，某时材料位移在所有平移、旋转和反射配准后仍至少 $.2D_0$，且有某个时刻的未标记像与初像不全等。两种位移见证可在不同时间。若采用数值路线，还须冻结物理参数、$g$ 与时间域，对该输入做空间、角频率及时间加密，误差持续下降至机器精度。
 
-R1475的新精确端点已同$g$、同总平均曲率且有自己的厚度、幅度和像变证；全时有界Gauss+总平均曲率张量桥也已付。**完整Codazzi和中间实际位置仍欠。** R1476只付非圆球两条全局积分的局部位置右逆，不解点态Gram。多组整位置/时钟/静态Lie预算完整失败，不能将同一个闭合缺口拆分成完成。
+小弯曲与有限幅之间仍有定量缺口。R940/R1511 的紧致双活动盘给出真正的小参数闭弯曲。相反相位安排已在整件物体上支付厚度与像变，物质商的一阶斜率严格大于 $1.99525D_0$。还缺在一个明确可达的有限参数处证明材料商达到 $.2D_0$，同时控制同一分支全域曲率、嵌入和法管。该斜率不能给出所需参数的下界可达区间。姊妹题 R9036 的另一实物已给固定参数高精度整度量及约 $.10089D_0$ 的法管；其原固定字整件身份配准位移受 R9032 的 $.171259D_0$ 上界限制。两项须各自改变并复核实体，不能相互借用幅度或管径。
 
-## 2. 同一实际新族的几何与幅度
+## 2. 移动腰到两张真正空间极盘
 
-以初始真实直径$D_0$为准，在同一族证明全时reach$\ge.1D_0$、某时$\delta_{\rm mat}\ge.2D_0$、某时$\delta_E>0$。不同峰可在不同时间。R1471/R1475原厚族的法管不传给后来的投影、优化、径深或角图；有限采样与$2R$采样不作连续上界。静态母腰的完整弦证也不单独证明全身度量或法管。
+直纹腰 $F_h(q,u)=\Gamma_h(q)+uB_h(q)$ 的固定扭率给出整圈精确共同度量 $du^2+(1+u^2\tau(q)^2)dq^2$。原半宽 $.4$ 的有限开带已付较大的材料标距及管径。R1519 以同一个宏观腰做成真正闭 $C^2$ 厚体，同一物体已有 $D_0<2.83$、全时 reach $\ge .285$、材料商 $>.57$ 与真实体积差。R1520 用全表面积差 $>.072$ 证明即使用各时独立再标记，该套屋面仍有相对算子误差 $>.0018$；单改材料钟不能修复。其全身空间界仅属于原屋面。
 
-新短相位非镜腰旧标位移曾误用$11\pi/32$而声明$9\pi/32$；旧强标资格已撤回，改用实际相位和新整身见证。正确的原$11\pi/32$静态输入不受此错误影响。
+当前新输入取半宽 $.12$ 并实质改变正盘度量。在极测地坐标中选取 $dy^2+J(y,\phi)^2d\phi^2$，极端为真正球面开邻域，硬端保留原正度量的开放领，用两个径向积分矩锁住各角边值与边导数。北、南镜经长分别取 $1.69,1.86$ 与交换次序。实际六口通过了有限网格上的边界法向分布与镜经极高约束；4097 个方向诊断的最小重排余量为 $.3728$。这些是必要条件。首个完整 Neumann 正解的细格改形后，中态两侧位置缝已分别约 $.028,.022$，强态最坏仍约 $.333$。不同正解分支与真实硬腰曲率的联合调整已经产生新物形；都没有给出开领上同一时间族的完整空间二阶匹配。须在两侧、所有时间同时给出单值空间极盘，保证极点正规、接缝两侧位置与一二导数一致，然后重新支付整球的初始直径及全时法管。
 
-## 3. 同输入的真实精化与交付
+原扭率 $\tau=t_0\sin^3(2q)$、$t_0=.24$ 的腰还有一个与外肩无关的像变见证。在 $u=0,q=\pi/4$，$K$ 有孤立极小，其 Hessian 两特征值为 $4t_0^4,24t_0^2$。原 $\kappa_h=1+2b(h)\cos(2q)+c_h$ 给出 $|\nabla H|=2|b(h)|$。若所有完整嵌入像都全等于初像，则这些值须来自同一曲面上至多可数个孤立极小点，与实际连续非恒定值域不容。这是 R1453 在原核心上的直接应用；它只迫使某时像变，新加角谐波后须据新 $\kappa_h$ 重算，外肩的共同度量与全管仍要另付。
 
-先同时满足上述所有量，再固定物理定义、完整$g$与时间范围，给可复算的真实空间精化至约$10^{-11}$或机器误差，并生成若干同材料索引网格，每个小于5MB。不得缩激励、缩局部固有缺陷或更换输入来声称精化。姊妹R9036已给固定问题高精度与厚度，但其原输入的全相位材料幅上界小于20%；要用它必须改实际宏/肩/腰并重付新全体条件。
+## 3. 强解析盘的静态外肩
 
-已完整返回的原预算保留全部终值；在跑预算继续，重建返回不替代已丢失原尾。当前运行和全部历史责任见HANDOFF与open。以上缺口仍是整身共同度量、同体几何、同输入精化，尚未由辅助可解性或排除引理消失。
+另一新表述是从 R1421 的实际强解析盘出发，只求一张静态材料环肩：内边与真盘的位置、一导、二导匹配，外边为真实圆形平领，整张活动盘的第一形式在某个材料半径下为径向度量。若构成这样的完整盘，材料角移与相反空间旋转可直接形成同一度量的整条电影，外平领保持不动。仍须在该盘和真实闭续体上支付所有厚度与有限幅，不得把开盘或已失败肩的样本数搬过来。
 
-R1510 excludes a single temporal harmonic of II under one ordinary positive-support frame. Both old spindle-to-flat placements H=.615 and H=.815/dx=.04 are globally excluded by actual normal-tube necessities. New cap/side positions must be re-certified. The exact finite-width ruled band still lacks both actual complete common-g caps; no present construction completes the README.
+R1513 排除有限真实角谱的某类径向度量接合；解析盘本身有无限真实角尾，故此门不直接排它。R1521 排除保持共同真弧长纬线的平面子午线动作，新的肩必须实质释放该假设。R1522 又对固定极与固定领点之间实际存在的单调短路给出两相误差下界，不能靠另选一条长路躲开。已有静态肩与轴线预算都失败；它们并未完成这个存在命题。
 
-R1511 proves full Euclidean image noncongruence on the actual opposite-phase compact two-disk small branch, with no decoration. Its asymptotic material slope does not certify a finite twenty-percent input. The exact original producer of the separate twelve finite meridian runs remains unrecovered; their original printed returns and an explicitly identified cold reconstruction are preserved separately.
+## 4. 端点、形式形算子与整条空间路径
 
-R1512 closes two former spatial-extension gaps negatively: the H=.615 mirrored donor cannot meet reach>.2808341, and H=.815,dx=.04 cannot coexist with the prescribed flat collar at reach .382. Arbitrary shoulder g cannot repair these exact inputs. Other placements remain distinct;the full fixed-g closed movie is still missing.
+另一条路线有真正同度量、厚、材料大位移的闭端体。R1475 进一步配平总平均曲率，在固定 $g$ 上构造整域有界的 Gauss 张量路径。R1507 的另一组端体也有独立的真实空间门。当前缺的是全域 Codazzi 与单值空间发展，或直接给出所有中态的实际 $F_t$。有限阶相容、相同总均曲率、可实现的一对端点都没有消除这个缺口。R1454、R1472–1473、R1480 与 R1512–1515 各排除了指定度量、端点签名、注册或空间放置；各结论只在其原输入及正则性范围内使用。
 
-R1513 excludes an exact finite true material-angle XYZ representation that tries to leave a circular rotational collar while keeping a radial metric. This does not exclude infinite true-q spectra,nonradial metrics,or provide any residual floor. Full closed common-g construction remains open.
+综合看，腰路线已从同时寻找宏标、厚闭实体和像差，缩小到找同一实体可延续的完整共度量外帽并重证受改变影响的全身价格；小分支路线须延拓至真实有限幅；端对路线须产生连续中间空间发展。一次加密若同时改目标 $g$、腰形、端姿、物理过渡宽或时间轨道，所得是新候选。只有选定同一个通过粗筛的完整实体后，固定初径与所有物理数据连续验证并做同输入精化，才支付最终命题。
 
-R1514 rules out closing a nonrigid exact common-g movie while freezing all material squared radii about possibly moving centers,even across arbitrary zero-support sets. A successful construction must leave that subclass;there is no claimed minimum radius-profile change or approximate-metric lower bound.
-
-R1515 eliminates the three stated later spindle placements for their prescribed phases independently of unknown initial shoulder metric or graph topology. A forced real point gives an intrinsic shortcut shorter than the same hard labels' later chord. Different hardware,registration or schedules remain new problems;this is not a global impossibility theorem for the task.
-
-R1516 adds exact boundary-normal/curvature-distribution necessary conditions for cap fillings. The four archived numeric applications do not supply continuous directed error control and are not strict global exclusions. Any passed moment bound still leaves full spatial Gauss-Codazzi/pole/metric/tube obligations.
-
-R1517 restricts the pure one-mode vertical witness at k2 and specified compensated k>=3phase under exact endpoint sign compatibility. It does not exclude different nonlinear positions or arbitrary common-g intermediate paths,and gives no approximate-metric sign theorem.
-
-R1518 excludes the entire specified compensated pure angular-mode phase orbit at1ppm through two true angular Gram values:material/D0<.000943 for everyk>=2. Nonlinear spatial responses anddifferent common-g paths are outside the formula;they are the active construction problem. This is not a general amplitude bound for approximate closed flexible surfaces.
-
-R1519 supplies one actual complete thick,macroscopicallymoving andimage-changingclosedC²movie,includingexplicitregularmaterialpoles. Itsownfullmetricfailsstrongly atthespecifiedq registration(error>.64). Thiswholegeometrydoesnottransfer tonewcommon-g capinputs. The remainingtask isonebody meetingbothgeometryandmetric simultaneously.
-
-R1520 closes the relabeling repair for the precise R1519roofimages:wholearea forcesLoewnererror>.0018 underanyindependentmaterialdiffeos. The newactualworldcapinputs aredifferentbodiesandmustpaythewholemetric/geometryafresh. Thisresultisnotaglobalimpossibilitytheorem.
-
-R1521 excludes the proper-length vertical-planar-meridian subclass withs-preservingtransitivecircleaction. It doesnotexcludechangedorbitlatitudes orspatialmeridians. Thosechangeshaveactuallybeenimplementedinthe34-controlinput,butitscompleteindependentGram/curvature/materialdiagnosticsstillfail. Fullgoalremainsoneclosedcommon-gbodywiththethreegeometrybounds.
+这些改写分离了可单独检验的命题，但对同一最终物体的缺口并未单调减少。新增障碍往往只排除了不同的固定输入；改变外帽或摆位后，全身直径、法管和材料商仍要重新证明。达到数值精度后，还需按根规矩交付若干时刻的可复现网格（单文件小于5MB，生成输出放Actions），并明确严格存在性尚欠的步骤。

@@ -133,6 +133,30 @@
         "literal_files": 4,
         "scientific_executions": 0
       }
+    },
+    "R1521": {
+      "commit": "b9678d00fedfd0d1b492bc995b216aa875c5dd84",
+      "run": 48413964481,
+      "job": 148696834281,
+      "topic_bytes": 199780724,
+      "reads": [
+        [
+          "2026-12-09T21:53:01Z",
+          "6dc184fbbd0cb5152370d70fdf8cedc1188838ff"
+        ],
+        [
+          "2026-12-09T21:53:33.378630+00:00",
+          "26b54eb3baaed28fc2b6a62c875bf820a277c180"
+        ]
+      ],
+      "restorations": 60,
+      "artifact": {
+        "id": 16339181781,
+        "zip_bytes": 4545,
+        "name": "larger-6b811939-original-outputs-48413964481",
+        "original_file": "original-three-moment-speed.json",
+        "original_sha256": "67ed8d16e980c16b7639dd7c6d7383e1007f696e0a9ad586bb524c339ac83879"
+      }
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -241,6 +265,54 @@
     "shifted_circle_word": {
       "all_returns": "9aefad4dc0c0c1c44b82e941227f569ce30c6520",
       "scope": "2700x57x12plus8x900x128complete;479samplegeometryfilters. G~.889 andsame-pole/fixed-cuffmonotone-shortcutforceswitness<.1691D0. Notunrestrictedreregistrationtheorem. No furthercontinuousgeometrycertificateforfailedinput."
+    },
+    "static_strong_disk_shoulders": {
+      "source": "6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9",
+      "trigger": "06ade2ca849f489ec09d8147ba0abd25fe535784",
+      "run": 48415043774,
+      "job": 148700706084,
+      "read": [
+        "2026-12-09T21:58:23.116163014Z",
+        "7e0ca631df14f42a9b0a9e8f5aae211d6495ea68"
+      ],
+      "rules_unchanged": true,
+      "budgets": "432screen+6fullshoulderbudgetscomplete",
+      "all_returns": "26c9a21dff39e7a8cefad2b494a22386e2cf2b53",
+      "artifact": 16339753493,
+      "scope": "IndependentG.431891..640183/CD24.14..38.33/marks.18879..19885. All3parentsalreadyhardsideC*Dlower>=13.52381,notqualifiednewparents."
+    },
+    "true_equal_length_axes": {
+      "source": "6ad5aebfc65cb811e5b645f9dd28942753df26c7",
+      "trigger": "1820fa94fc1a975cd1235033407916d072c35059",
+      "run": 48415594086,
+      "job": 148702656867,
+      "read": [
+        "2026-12-09T22:01:21.030153877Z",
+        "2568749e424bb3faf24ffab19f11b6944209173e"
+      ],
+      "rules_unchanged": true,
+      "all_returns": "43436ade90ccd714eb211e1b541471d1808ee814",
+      "return_bytes": 22502,
+      "artifact": 16340081733,
+      "scope": "All32x75budgetsfinished;noqualifyingparent,position>=.0462/CDaxis~11.6..12.2/marks.146..170."
+    },
+    "hardware24192": {
+      "source": "24c0df6f7da2c440fab3eac29edf9df6da423e6b",
+      "trigger": "ab41302283b29c910c60ccfbbd1f394e3e85402f",
+      "run": 48416359230,
+      "job": 148705408105,
+      "read": [
+        "2026-12-09T22:05:28.357754703Z",
+        "60fcd9baf4c5e4a812f77d3175a6419bf2c227f0"
+      ],
+      "rules_unchanged": true,
+      "all_returns": "4b7a9b0f9ae9abfd3b04ca5c0daf11a55e78b00d",
+      "scope": "All24192terminated:19581hardfails,4182actualsame-labelshortcuts,429samplephaseballconflicts,zeroadvance. Finitegridonly,nocontinuousclassimpossibility."
+    },
+    "column1800": {
+      "original_source_and_receipts": "81030efd1be269ab1f32b37f6414b29c2b428689",
+      "bytes": 11153,
+      "scope": "All1800+12complete;changednear-pathgeometrybutCD>=77.60/G>=.99999/mark~.12. Shortest-pathnumericnonexclusionnotsuccess."
     }
   },
   "osc": {
@@ -361,7 +433,43 @@
       "bytes": 14595,
       "scope": "Alljoint21controlbudgets,nonverticalmirror20hardbands/24caps,24²/40²geodesics,6angular-softeningwordsandselected12caps complete. Eachinputkeptseparate;fulltaskfailed."
     },
-    "new_global_route": "KnownactualR1421positive-diskembeddingfamily,thenfullbandGauss/CodazziandXYZfrombothends;globalagentcheckingR1421scopebeforeclaimingfamily."
+    "new_global_route": "KnownactualR1421positive-diskembeddingfamily,thenfullbandGauss/CodazziandXYZfrombothends;globalagentcheckingR1421scopebeforeclaimingfamily.",
+    "tau_changed_actual_input": {
+      "source": "704b4506cc62ef80314e227f939c8a4e0ca81a36",
+      "bytes": 7878,
+      "run": 48414934987,
+      "job": 148700316346,
+      "read": [
+        "2026-12-09T21:57:50.031566681Z",
+        "538d69c775c1b95068f2911047968fe853302e78"
+      ],
+      "rules_unchanged": true,
+      "budgets": "9common-tauwordsx5statesx2sides,selected18caps,final6independentcapsallcomplete",
+      "scope": "tau=.24sin³2q−.045cos2q;actualhardC2.22336913/G<=1.21e-8/n>=.09374726/mark.57563656 finite-gridonly. TruecapDNstilllarge;alltimeclosure/tubeunpaid."
+    },
+    "analytic_cap_two_ended_GC": {
+      "source": "1718e1250019355bef0078689954caff49987114",
+      "bytes": 9171,
+      "parent": "91fd0d857405485d471a1c9a82183d7d7f57f84a",
+      "run": 48413930519,
+      "job": 148696717162,
+      "read": [
+        "2026-12-09T21:52:15.995253715Z",
+        "3f97bb5c29e50bdf59519da4c5a8da0dd1f47b4e"
+      ],
+      "rules_unchanged": true,
+      "scope": "All4original20-stepbudgetscomplete;analyticR1421fullcaps,GCalonefitgivesworldshoulderG>.71,L>2.24. Failed."
+    },
+    "direct_world_two_ended": {
+      "source": "31c2c5efd7bcb1285fdf8551a76a4837e756c162",
+      "bytes": 5485,
+      "run": 48415383391,
+      "jobs": [
+        148701943031,
+        148701943445
+      ],
+      "scope": "All16/20stepsand160x101independentgridscomplete;worldG .110..300,U.018..047,L~1.074,initialradius~1.44,someCD>10. Notclosedcommon-gcompletion."
+    }
   },
   "glo": {
     "new_lapse7_and_PMP_jointLP": "56253e8bc8ce246ee9d6e657f45d8e107297853e",
@@ -409,11 +517,38 @@
       "scope": "Allnecessarylinearprojectiontestspositive numerically. ExactD2symmetryofpositiveGaussmarginal/couplingconvexsetreducesverticalV0membershiptoverticalinterval;doesnotprovefilling."
     },
     "global_role": "No newlocalderivationbudgets;finishdeclaredones,maintainstandardmathGAPS/literature/otherthreads/reproducibledataaudit.",
-    "core_image_application": "DirectR1453application,notnewID: originalcos2analyticcoreKminHessdiag(4t0^4,24t0²),|gradH|=2|b(h)|uncountable. Anyembeddedclosedcompletionhasgenuineimagechangeatsometime;notnecessarilyfinal,higherharmonicsneednewgradient."
+    "core_image_application": "DirectR1453application,notnewID: originalcos2analyticcoreKminHessdiag(4t0^4,24t0²),|gradH|=2|b(h)|uncountable. Anyembeddedclosedcompletionhasgenuineimagechangeatsometime;notnecessarilyfinal,higherharmonicsneednewgradient.",
+    "additional_actual_rule_reads": [
+      {
+        "head": "772ecec49928e7176577e2dc7bba0f89119aa7dc",
+        "utc": "2026-12-09T21:50:47.867237093Z",
+        "three_blobs_unchanged": true,
+        "diff": "exactbaselinegitdiffsubsequentlyrecoveredandempty"
+      },
+      {
+        "head": "2568749e424bb3faf24ffab19f11b6944209173e",
+        "utc": "2026-12-09T22:01:14.140877141Z",
+        "three_blobs_unchanged": true,
+        "diff": "baselinegitdiffexit0empty"
+      }
+    ],
+    "gaps_rewrite": {
+      "original_blob": "834920405281774e6e9612f281f55401eec1f298",
+      "scope": "Standardmathremainingpropositions,withrootR1521/R1522staticshoulderupdate."
+    },
+    "Nelder_retention_decision": {
+      "path": "notes/numerical-m2-tail-gate-nelder.json",
+      "bytes": 342155,
+      "git_blob": "fad97cb082fd4db90955c551097cf4d7df5e9cf4",
+      "driver_current_sha256": "7b7a8618b44ce21de07c671164abe0ec22725c57ffd995b947a48d6da2e054cb",
+      "manifest_expected_driver_sha256": "f7d0b0bff82c1bbf1314216a19947d5a5e24ef5929b980dc822c46f123551331",
+      "scope": "DoNOTdelete;sourcegapalreadyregisteredRET93,notrelabelledcoldsourceasoriginal."
+    }
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
-    "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun."
+    "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun.",
+    "local_runtime": "Offline/reconnectingmessagesaround21:54..22:00;nativeGitpublicationandscientificjobscontinued. No stop or reassignment of old tails."
   },
   "administrative_second_extension": {
     "prepared_blob": "cb99f6b7830fc960fc01d7154559b63972894c79",
@@ -464,5 +599,13 @@
     "new_rows": 2835,
     "metadata_recovery_bytes": 36493,
     "source_reproduction": "notes/2026-12-09-third-identity-extension-source-reproduction.json"
+  },
+  "administrative_duplicate_configs": {
+    "manifest_blob": "a236d2ab9c5030200fa5308b127e71a297190347",
+    "restorer_blob": "01fd65625ba11259fae32a82ea7456d6d826dbdb",
+    "canonical": 7,
+    "duplicates": 73,
+    "gross_bytes": 192650,
+    "scope": "Ordinarydeletionofexactbytecopiesonly;all7canonicalfilesretained. Nativeexpectedmode/SHA/bytes/SHA256foreachpath,restore80namesinscratchbeforepush. Nelder342155Bnotdeleted: originaldriverhashgap."
   }
 }
