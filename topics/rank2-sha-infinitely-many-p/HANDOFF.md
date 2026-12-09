@@ -39,3 +39,9 @@
 把原普通单位格的ω²分量提升为Z_p[Γ]自由秩一，完整I/I²商由同一Robert norm理想的全Γ轨给出，保留pⁿ精度和真实α角色移位。惯性位拆成两个实际循环子扩张，各自构造norm理想，再组合读取原二维cup；不以循环Hasse定理冒充非循环定理。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 17:38:16 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **658ca26b513c688e943c1708d868ff4570c77a0d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1549补证：两个独立原角的Mehler公式与固定三同源曲线
+
+Mehler公式在两个独立Hermite槽上准确给u_n²=35²·6!·(−540)^{n−6}n![Z^n](AF₂)，其中F₂∈t⁶Q[[t³]]是固定代数函数，A、B满足同一rank2 Picard–Fuchs方程而Z=tB/A。Lagrange将每个原层的平方矩变成真代数t中的留数；保留逆周期坐标，不把它假定为代数。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
+
+实际同步：2026-12-09 17:38:19 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **111bc51c15b2bdd89402bd5569ff74a2ab52ced7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
