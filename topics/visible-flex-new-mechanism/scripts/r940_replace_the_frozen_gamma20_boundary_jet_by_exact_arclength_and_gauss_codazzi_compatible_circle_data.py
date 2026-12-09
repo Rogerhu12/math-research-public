@@ -78,46 +78,67 @@ class Edge:
         for i,(a,b) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):W[m,i]=p[a]*U[b]+q[a]*V[b]
         return W
 
-def certify(C,limit=8192):
-    # Triangle inequalities for the Fourier tails of each differentiated real coordinate.
-    coeff=[];caps=[]
-    for i,n in ((0,1),(0,2),(1,0)):
-        row=[[] for _ in range(3)];ds=[arb(0) for _ in range(3)]
-        for k in range(len(C)):
-            for q in range(3):
-                z=acb(rat(float(C[k,i,q].real)),rat(float(C[k,i,q].imag)))*(acb(0,k)**n if n else 1)
-                row[q].append(z);ds[q]+=k*abs(z)
-        coeff.append(row);caps.append(ds)
-    # Exact interval endpoints over a full turn, no quarter-symmetry assumption.
-    from functools import lru_cache
-    dot=lambda a,b:sum((x*y for x,y in zip(a,b)),arb(0))
-    cro=lambda a,b:[a[(k+1)%3]*b[(k+2)%3]-a[(k+2)%3]*b[(k+1)%3] for k in range(3)]
-    lower=[math.inf]*3;upper=[0.,0.];signed=None;visited=0;count=0
-    todo=[(j,128) for j in range(128)]
-    while todo:
-        j,n=todo.pop();visited+=1;mid=arb.pi()*(2*j+1)/n;h=arb.pi()/n
-        a=acb(0,mid).exp();xx=[acb(1)]
-        for _ in range(1,len(C)):xx.append(xx[-1]*a)
-        out=[]
-        for L,B in zip(coeff,caps):
-            out.append([sum((c*x for c,x in zip(row,xx)),acb(0)).real+arb(0,dm(h*b)) for row,b in zip(L,B)])
-        xu,xuu,old=out;v=dot(xu,xu);b=cro(xu,xuu);b2=dot(b,b);orient=dot(old,b)
-        ok=v>0 and b2-rat(KG)**2*v**3>0 and (orient>0 or orient<0)
-        if not ok:
-            if n>=limit:raise ArithmeticError(("open corrected orbit input rectangle",j,n))
-            todo.extend(((2*j,2*n),(2*j+1,2*n)));continue
-        sign=1 if orient>0 else -1
-        if signed is None:signed=sign
-        if sign!=signed:raise ArithmeticError("inconsistent continuous inward normal branch")
-        k=(b2/v**3).sqrt();kn=(b2/v**3-rat(KG)**2)
-        if not kn>0:
-            if n>=limit:raise ArithmeticError(("open normal curvature",j,n))
-            todo.extend(((2*j,2*n),(2*j+1,2*n)));continue
-        lower=[min(lower[i],rm(vv)) for i,vv in enumerate((v.sqrt(),k,kn.sqrt()))]
-        upper=[max(upper[i],dm(vv)) for i,vv in enumerate((v.sqrt(),k))]
-        count+=1
-    return dict(full_circle_boxes_visited=visited,positive_leaves=count,speed_lower=lower[0],speed_upper=upper[0],
-        curvature_lower=lower[1],curvature_upper=upper[1],new_absolute_normal_curvature_lower=lower[2],inward_root=signed)
+def certify(C,limit=32768):
+    from flint import fmpz_poly
+    n=len(C)-1;packed=[]
+    for ds,du in ((0,1),(0,2),(1,0)):
+        vec=[]
+        for j in range(3):
+            row=[(Fraction(0),Fraction(0)) for _ in range(2*n+1)]
+            for k,z in enumerate(C[:,ds,j]):
+                x,y=Fraction(float(z.real)),Fraction(float(z.imag))
+                for _ in range(du):x,y=-k*y,k*x
+                if k:row[n+k]=(x/2,y/2);row[n-k]=(x/2,-y/2)
+                else:row[n]=(x,Fraction(0))
+            vec.append(row)
+        packed.append(vec)
+    den=max(v.denominator for vvv in packed for row in vvv for pair in row for v in pair)
+    P=[[(fmpz_poly([int(x*den) for x,y in row]),fmpz_poly([int(y*den) for x,y in row])) for row in vvv] for vvv in packed]
+    def mul(p,q):return p[0]*q[0]-p[1]*q[1],p[0]*q[1]+p[1]*q[0]
+    def sub(p,q):return p[0]-q[0],p[1]-q[1]
+    def dot(p,q):
+        r=[mul(a,b) for a,b in zip(p,q)];return sum(z[0] for z in r),sum(z[1] for z in r)
+    def cross(p,q):return [sub(mul(p[(k+1)%3],q[(k+2)%3]),mul(p[(k+2)%3],q[(k+1)%3])) for k in range(3)]
+    v,a,e=P;cr=cross(v,a);G=dot(v,v);Q=dot(cr,cr);O=dot(cr,e)
+    g3=mul(G,mul(G,G));shift=fmpz_poly([0]*(2*n)+[den**2]);sq=KG**2
+    T=sub(tuple(v*shift*sq.denominator for v in Q),tuple(v*sq.numerator for v in g3))
+    for m in (8192,32768):
+        bits=m.bit_length()-1;revs=[int(f"{i:0{bits}b}"[::-1],2) for i in range(m)]
+        roots=[acb(0,2*arb.pi()*j/m).exp() for j in range(m//2)];h=arb.pi()/m
+        def series(poly,d,scale):
+            off=d*n;coeff=[acb(rat(Fraction(int(poly[0][off]),scale)))]
+            for k in range(1,off+1):
+                x=int(poly[0][off+k]);y=int(poly[1][off+k]);assert x==int(poly[0][off-k]) and y==-int(poly[1][off-k])
+                coeff.append(acb(rat(Fraction(2*x,scale)),rat(Fraction(2*y,scale))))
+            third=sum((k**3*abs(z) for k,z in enumerate(coeff)),arb(0))
+            vals=[]
+            for j in range(3):
+                out=[acb(0)]*m
+                for k,c in enumerate(coeff):out[revs[k]]=c*(acb(0,k)**j if j else 1)
+                l=2
+                while l<=m:
+                    half=l//2;step=m//l
+                    for i in range(0,m,l):
+                        for k in range(half):
+                            x=out[i+k];y=roots[k*step]*out[i+k+half];out[i+k]=x+y;out[i+k+half]=x-y
+                    l*=2
+                vals.append([z.real for z in out])
+            return [x+arb(0,dm(h*abs(y)+h**2*abs(z)/2+h**3*third/6)) for x,y,z in zip(*vals)]
+        ge=series(G,2,den**2);test=series(T,6,den**6*sq.denominator);ori=series(O,3,den**3)
+        lower=[math.inf]*3;upper=[0.,0.];sign=None;unresolved=0
+        for g,t,o in zip(ge,test,ori):
+            if not g>0 or not t>0 or not(o>0 or o<0):unresolved+=1;continue
+            s=1 if o>0 else -1
+            if sign is None:sign=s
+            if s!=sign:raise ArithmeticError("true old conormal branch changes")
+            kn=(t/g**3).sqrt();kk=(rat(KG)**2+t/g**3).sqrt();sp=g.sqrt()
+            lower=[min(i,rm(v)) for i,v in zip(lower,(sp,kk,kn))]
+            upper=[max(i,dm(v)) for i,v in zip(upper,(sp,kk))]
+        if not unresolved:return dict(full_circle_boxes_visited=m,positive_leaves=m,speed_lower=lower[0],speed_upper=upper[0],
+          curvature_lower=lower[1],curvature_upper=upper[1],new_absolute_normal_curvature_lower=lower[2],inward_root=sign,
+          method="exact integer Laurent products of the speed squared, signed triple and curvature gap; directed radix 2 FFT and cubic Taylor tails")
+        print("ACTUAL EXACT SCALAR RIM RECTANGLES",m,unresolved,flush=True)
+    raise ArithmeticError(("new correlated scalar rim test has remaining cells",unresolved))
 
 def main():
     [f]=list(Path("canonical").rglob("*.npz"))
