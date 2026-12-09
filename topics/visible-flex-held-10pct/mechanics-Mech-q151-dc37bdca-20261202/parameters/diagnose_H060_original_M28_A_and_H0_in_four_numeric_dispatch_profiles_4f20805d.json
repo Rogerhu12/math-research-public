@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H060-M28-four-numeric-input-profiles-v1",
+  "entry": [
+    "scripts/diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.py",
+    "167af44ecf3331dda956efb89269770598c53acb6ce5d8ac37cc1e3ab55d3a75"
+  ],
+  "context": [
+    "parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
+    "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407"
+  ],
+  "helper": [
+    "scripts/restore_H060_M28_reference_in_the_original_process_and_grid_4f20805d.py",
+    "8ed53ad285a7f2301f352cb394ee706e91da845e654c53c61f5cef7a9e241f04"
+  ],
+  "expected": {
+    "A_sha256": "d071877045664d7197ae115be3936cb402fb1a18504281f9609f854223568376",
+    "H0_sha256": "2f45233884373a56529cc5150bdaffd98efe507b2cadf0c52b003c8c00d1a808",
+    "W_sha256": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b"
+  },
+  "profiles": [
+    {
+      "name": "haswell",
+      "core": "Haswell",
+      "disable": null
+    },
+    {
+      "name": "sandybridge",
+      "core": "Sandybridge",
+      "disable": null
+    },
+    {
+      "name": "nehalem",
+      "core": "Nehalem",
+      "disable": null
+    },
+    {
+      "name": "haswell_numpy_avx2_fma3_disabled",
+      "core": "Haswell",
+      "disable": "AVX2,FMA3"
+    }
+  ],
+  "per_profile_seconds": 300,
+  "scope": "Bounded input diagnosis. The original helper, source model, physical parameters and raw registrations remain unchanged. No accepted field, current material work, equilibrium, original residual threshold or relative 2% test is recomputed or replaced."
+}

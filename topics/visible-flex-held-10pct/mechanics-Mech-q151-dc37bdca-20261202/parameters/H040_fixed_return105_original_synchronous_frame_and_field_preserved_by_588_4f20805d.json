@@ -1,0 +1,43 @@
+{
+  "schema": "q151-H040-preserved-original-input-binding-v1",
+  "preserved_input": {
+    "archive": {
+      "run_id": 48399218635,
+      "job_id": 148644062239,
+      "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+      "archive_id": 16331937437,
+      "archive_name": "q151-extension-48399218635-1-preserve-H040-sync-frame-and-accepted-fixed-return105-field",
+      "archive_bytes": 86807663,
+      "archive_sha256": "7050df9303f467b41294f5d0c0eac748667c999787ffaf284cb3408dd3f062dc"
+    },
+    "receipt": {
+      "member": "preserved_registered_original_archive_byte_chunks.json",
+      "bytes": 11348,
+      "sha256": "520b5ef406c1887d3b01aa0426bb8f3a2679c7d220a0b9d9bdbd3bfb085a6c91"
+    }
+  },
+  "registered_originals": [
+    "parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d.json",
+    "2a9e5591953f55770d75f4da993984449c6b3c7686495d739551ce15f1f51d5e"
+  ],
+  "receipt_fixed_commit": "5e6106be33751f101acc2f3986327e201e2ee162",
+  "receipt_path": "results/runs/48399218635/extension-1-preserve-H040-sync-frame-and-accepted-fixed-return105-field/output/preserved_registered_original_archive_byte_chunks.json",
+  "receipt_git_blob": "a8f72f32d0617ad21e73860a4035a4ce0d6d752c",
+  "observed_expires_at": "2026-12-14T20:35:24Z",
+  "archives": [
+    {
+      "archive_id": 15897957702,
+      "bytes": 86674147,
+      "sha256": "11139b11478ee225280c5ef5c1097392c9bde6ce03bd1733b99338314f2f4374",
+      "chunk_count": 22,
+      "all_bytes_verified": true
+    },
+    {
+      "archive_id": 15907997506,
+      "bytes": 58662,
+      "sha256": "7153e4ca932274dfbadb13edd071d307369e381dc46abbc352410c1132015e50",
+      "chunk_count": 1,
+      "all_bytes_verified": true
+    }
+  ]
+}

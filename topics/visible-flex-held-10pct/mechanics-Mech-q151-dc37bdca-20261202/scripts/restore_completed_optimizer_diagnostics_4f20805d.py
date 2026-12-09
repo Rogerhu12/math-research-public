@@ -62,6 +62,7 @@ def main():
                                   "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives",
                                   "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
                                   "preserve-H040-sync-frame-and-accepted-fixed-return105-field",
+                                  "preserve-H040-return105-fine-pad-weights-and-penalty-field",
                                   "plot-six-complete-Q3-C-alpha-histories",
                                   "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
                                   "preserve-H080-sync-M20-original-15826895782-and-signed-H0",

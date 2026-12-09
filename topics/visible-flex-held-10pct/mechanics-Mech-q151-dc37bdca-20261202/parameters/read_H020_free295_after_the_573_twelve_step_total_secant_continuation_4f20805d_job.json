@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-after-the-573-twelve-step-total-secant-continuation",
+  "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_free295_after_the_573_twelve_step_total_secant_continuation_4f20805d.json",
+    "--plan-sha256",
+    "74def6a21e37570c61cf4c2a47e911b6eeba7879e00a7f8278ca69228be0af89",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

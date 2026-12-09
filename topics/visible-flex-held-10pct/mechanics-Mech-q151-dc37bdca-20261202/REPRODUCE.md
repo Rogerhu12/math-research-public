@@ -137,3 +137,11 @@ H6普通输入入口仅20分钟阶段，按原M24先、M28后的构造创建空g
 ### 588 原输入与续算入口
 
 `parameters/extension_jobs_4f20805d.json` 的588批包含七个完整作业参数。两项保全只复制各自登记的原ZIP，原3d259逐字验签；三项续算保留原已受场、试探方向和材料游标。H4的两个新pure模板只待实际执行身份填入，不能预填成功；H8返310沿用585原pure模板。H6回读不改原尺度，W提取器不求新平衡。文件签名、输入来源及已执行/静态验证边界见[588记录](notes/batch588_restore_original_H040_H080_inputs_and_continue_retained_work_4f20805d.json)。
+
+### 589：原输入保全、H2纯读和有时限的自然矩阵检查
+
+本轮清单是 `parameters/extension_jobs_4f20805d.json`，batch=589，四个任务。各自的脚本、参数、固定原来源、真实H2/588输入、字节数和SHA256均见[589来源记录](notes/batch589_original_input_availability_and_bounded_reference_recovery_4f20805d.json)。H2纯读使用原 `dc424cd9…` 入口及573实际run/job/ZIP；其run.json在固定2c157584提交可得，当前已由既有恢复器归档，不能把404写成没有生产回执。
+
+H8检查先按原顺序建立627自然输入并核A/H0，再执行原12列扩展与2个自然作用检查。空allowed_frames只省W扩展，已提取的原W另行绑定。新NPZ记本轮身份，raw不符即不作物理续算输入；20分钟预算不算收敛条件。H6的四个请求profile各300秒，计入constructor及可能的H0计算；A命中而H0超时会保存实际诊断继续下一profile。仅两矩阵均命中才提前停；实际运行配置以child记录为准，不能从profile名字推断历史CPU。
+
+H4备份登记只连接原消费者；H020 donor只贡献原38积分权重。三个压力ZIP物化器已原生往返核对，可供后续续算使用。本轮不更改正在运行的588握持作业，不导出大数组到仓库，继续按原2e−5和相邻2%验收。

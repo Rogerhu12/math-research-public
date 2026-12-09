@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 588,
+  "batch": 589,
   "jobs": [
     {
-      "name": "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
+      "name": "preserve-H040-return105-fine-pad-weights-and-penalty-field",
       "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H040_soft_free270_original_512_1024_and_2048_pressure_sources_4f20805d.json",
+        "{task}/parameters/preserve_H040_return105_fine_pad_parent_exact_quadrature_weights_and_penalty256_field_4f20805d.json",
         "--plan-sha256",
-        "d2eba996f7495e0281422d9efcb74e3f051a0e441204c3f6f6ba11877e21ed65",
+        "b03b14e3b9339b1306cb1ba956765fd09b5db9f09a0cd3551bd7f32980fde5e6",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "name": "preserve-H040-sync-frame-and-accepted-fixed-return105-field",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "name": "read-H020-free295-after-the-573-twelve-step-total-secant-continuation",
+      "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d.json",
+        "{task}/parameters/read_H020_free295_after_the_573_twelve_step_total_secant_continuation_4f20805d.json",
         "--plan-sha256",
-        "2a9e5591953f55770d75f4da993984449c6b3c7686495d739551ce15f1f51d5e",
+        "74def6a21e37570c61cf4c2a47e911b6eeba7879e00a7f8278ca69228be0af89",
         "--out",
         "{out}",
         "--grid-dir",
@@ -31,13 +31,11 @@
       ]
     },
     {
-      "name": "H040-return105-57-steps-1114-tiles-with-identical-frame",
-      "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d.json",
+        "{task}/parameters/rebuild_H080_original_sync627_and_639_natural_reference_inputs_4f20805d.json",
         "--plan-sha256",
-        "ad18a57bc6187e662d584bdbca1b05ca2976a1d5f91f5a0e765c6930fbbca137",
+        "d801a59ea1a201d99cff132db94ca259c9093be675b598459c30884cacf3926b",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -45,79 +43,21 @@
         "--out",
         "{out}",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame",
-      "script": "contact_H040_soft_free270_resume_the_fine_gram_field_with_the_original_M16_phase_frame_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H040_soft_free270_seven_steps_and_1824_tiles_with_recovered_M16_phase_4f20805d.json",
-        "--plan-sha256",
-        "4847911aaa4fe9a665f5e34d150c30f7f0f306f7e237faf800d67d3eec4d48ed",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "args": [
-        "--request",
-        "{task}/parameters/H080_fixed_sync_return310_continue_twelve_steps_and_781_short_trial_tiles_with_preserved_M20_frame_and_phase_4f20805d.json",
-        "--request-sha256",
-        "f0d29ac49d4a5c570d5f33c29dfd424a955eb7231b93ca1691d8da291de42355",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "20"
       ],
-      "name": "H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
-      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py"
+      "name": "rebuild-H080-original-sync627-and-639-natural-inputs",
+      "script": "rebuild_H080_original_sync627_and_639_natural_reference_inputs_4f20805d.py"
     },
     {
-      "name": "read-H060-plain-M28-ordered-reference-after-584",
-      "script": "read_H060_plain_M28_natural_reference_and_original_input_comparisons_4f20805d.py",
+      "name": "H060-original-M28-four-bounded-numeric-input-profiles",
+      "script": "diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_plain_M28_natural_reference_after_584_4f20805d.json",
+        "{task}/parameters/diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.json",
         "--plan-sha256",
-        "68a142f02fef6483805eb8e0697bb18b61d02272b27380dc040713cbd56f4b98",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "extract-H080-original-sync639-W-from-saved657",
-      "script": "extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.json",
-        "--plan-sha256",
-        "3bd038ecd47b69b701ef61422e8d9bf8aea3b05a0cbb382c247d6d53e44e013c",
+        "5af1f5bd697064ecaa4ae2c51e8a479798030e5821dc9f22ef10a324222c67e4",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",

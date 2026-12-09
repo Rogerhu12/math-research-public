@@ -1,0 +1,16 @@
+{
+  "name": "H060-original-M28-four-bounded-numeric-input-profiles",
+  "script": "diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.json",
+    "--plan-sha256",
+    "5af1f5bd697064ecaa4ae2c51e8a479798030e5821dc9f22ef10a324222c67e4",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H040-return105-fine-pad-weights-and-penalty-field",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H040_return105_fine_pad_parent_exact_quadrature_weights_and_penalty256_field_4f20805d.json",
+    "--plan-sha256",
+    "b03b14e3b9339b1306cb1ba956765fd09b5db9f09a0cd3551bd7f32980fde5e6",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
