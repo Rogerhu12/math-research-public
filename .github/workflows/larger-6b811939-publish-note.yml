@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 5d37bf869c46e3f02e2501c62d3b9f5d96f3940b
+      LARGER_EDIT_BLOB: 2cfe5535ca2dc10332e3ca2fdef1222da05337ab
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -112,9 +112,16 @@ jobs:
               print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
           for p in obj.get("restore_inline",[]):
               preceding=next(o for name,o,n in changes if name==p)
-              restored=subprocess.check_output(["node","topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs",p])
-              assert restored==preceding,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
-              print("RESTORED_CURRENT_ADMIN",p,len(restored),hashlib.sha256(restored).hexdigest())
+              reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
+              expected=preceding
+              previous=json.loads(preceding)
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool"):
+                  prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
+                  prior.write_bytes(preceding)
+                  expected=subprocess.check_output(["node",reader,str(prior)])
+              restored=subprocess.check_output(["node",reader,p])
+              assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
+              print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
