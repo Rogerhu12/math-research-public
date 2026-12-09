@@ -1,10 +1,27 @@
 {
   "bits": 256,
-  "order": 18,
-  "last_layer": 24,
+  "order": 24,
+  "last_layer": 8,
   "root_profile_blob": "8dc69a84",
   "original_filter_input_blob": "15520e20",
   "input_certificate_commit": "9f8c877935e9748b01c8c9128647606f2cde0288",
   "input_run": 48369066958,
-  "reused_bound": "|f|<=1.243 or 1.697 at all retained material radii for j2/j3 and |fcut|=1. No original transfer on layers 25..512 is rerun."
+  "reused_bound": "Both proved physical ninth-line enclosures printed before the cut-width assertion in the first run. Only the first eight layers and entry are integrated here.",
+  "base_panels": 512,
+  "proved_ninth_flux_intervals": {
+    "2": [
+      "-0.000000006576875",
+      "-0.000000006576772"
+    ],
+    "3": [
+      "-0.000000006255330",
+      "-0.000000006255271"
+    ]
+  },
+  "source_ninth_run": 48370541852,
+  "source_ninth_jobs": [
+    148541267011,
+    148541266679
+  ],
+  "expected_radius_of_ninth": "1.478403954081632653061224489795918367346938775510204081632653061224489795918"
 }

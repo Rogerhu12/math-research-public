@@ -29,9 +29,9 @@ def check(x,label):
     if not x:
         raise ArithmeticError(label)
 
-def grid():
+def grid(base):
     # Shared exact dyadic endpoints. No cell meets both halves of the logistic.
-    knots=set(Fraction(i,128) for i in range(129))
+    knots=set(Fraction(i,base) for i in range(base+1))
     for k in range(2,8):
         for i in range(1,16):
             z=Fraction(16+i,16*(2**k));knots.update((z,1-z))
@@ -188,7 +188,7 @@ def change_ratio(data,physical):
 def main():
     cfg,out=map(Path,sys.argv[1:3]);cfg=json.loads(cfg.read_text());out.mkdir(exist_ok=True)
     ctx.prec=cfg['bits'];N=cfg['order'];ctx.cap=N+2
-    knots=grid();flat=flatten_nodes(knots,N)
+    knots=grid(cfg.get("base_panels",128));flat=flatten_nodes(knots,N)
     report={}
     for j in ([int(sys.argv[3])] if len(sys.argv)>3 else [2,3]):
         m=j*j;lm=m*(m-1)
@@ -203,6 +203,28 @@ def main():
             legs=[(r,h,L,L,'constant'),(r+h,h/2,L,H,'blend'),
                   (r+3*h/2,h,H,H,'constant'),(r+5*h/2,h/2,H,LL,'blend')]
             stages.append((legs,arb(lm).sqrt()*H*h/r**2))
+        if 'proved_ninth_flux_intervals' in cfg:
+            z=cfg['proved_ninth_flux_intervals'][str(j)]
+            p=A(z[0]).union(A(z[1]))
+            for i in reversed(range(len(stages))):
+                legs,Q=stages[i]
+                M=ident()
+                for leg in reversed(legs):
+                    M=product(one_leg(leg,j,Q,knots,flat,N),M)
+                x=p/Q
+                mid=x.mid()
+                distance=arabs(x-mid)
+                den=M[0]+M[1]*x
+                check(abs(den).lower()>0,'nonzero height on projective head')
+                ratio=(M[2]+M[3]*mid)/(M[0]+M[1]*mid)
+                p=Q*(ratio+symmetric(distance/abs(den).lower()**2))
+            cut=m+c/wc*p
+            result=dict(cut=interval_str(cut),cut_width=interval_str(arb(cut.upper())-arb(cut.lower())),
+                reused_real_ninth_physical_flux_over_height=z,finite_layers_reintegrated=8)
+            print("REFINED_EIGHT_TRUE_PHYSICAL_LAYERS",j,json.dumps(result),flush=True)
+            check(arb(cut.upper())-arb(cut.lower())<A('1e-10'),'target cut width')
+            report[str(j)]=result
+            continue
         B12,B22,head=price(stages,0,9,j,knots,flat,N)
         hcheck=A("1.243" if j==2 else "1.697")
         early=m+c/wc*(B22/B12+symmetric(hcheck/abs(B12)))
