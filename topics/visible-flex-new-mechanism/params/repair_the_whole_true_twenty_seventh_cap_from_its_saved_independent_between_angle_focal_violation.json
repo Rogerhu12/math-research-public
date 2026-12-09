@@ -1,0 +1,15 @@
+{
+  "source": "c01f881f7cddcb7a2b5183f03280f3a6e70fc9d7",
+  "actual_world_run": 48339464113,
+  "actual_world_artifact": 16304375772,
+  "digest": "94328f1faa9a9010a7013d8b4933310becb9e70c5c0defab6dd82e6e720534e2",
+  "violating_foot": [
+    0.4357329478865447,
+    1.549246835324465
+  ],
+  "working_radius": "101/100",
+  "all_original_canonical_cells": true,
+  "physical_repair_budget": 5,
+  "joint_budget": 6,
+  "endpoint_only_continuous_certification": false
+}
