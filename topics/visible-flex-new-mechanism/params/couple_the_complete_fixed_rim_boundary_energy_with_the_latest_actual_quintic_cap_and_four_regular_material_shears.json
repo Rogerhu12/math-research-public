@@ -1,0 +1,19 @@
+{
+  "parent_run": 48346064075,
+  "parent_job": 148453365616,
+  "parent_artifact": 16307405601,
+  "sha256": "aa83e7ea8d14862362c1cc911b170caa3e5978a1152c7cbe9d0bd640e667753b",
+  "source": "r940_update_the_complete_quintic_gamma20_cap_using_its_extremal_intrinsic_boundary_energies_and_the_full_registered_gram_together.py",
+  "source_commit": "bdad9ebe091ca4efe9f4fdffc8676fab0398904d",
+  "previous_held_focal": 1.0072522655876348,
+  "previous_held_material_foot": [
+    2.74129512601226,
+    4.717607572832513
+  ],
+  "new_quintic_shape_controls": 108,
+  "full_rim_energies": [
+    6,
+    8
+  ],
+  "fixed_circle_angle": true
+}
