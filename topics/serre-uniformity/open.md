@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient**（已证明）：[完整证明](results/R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient.md)。Δ类−3、K=M且pole阶三倍的任实际p，直接用原faithful γ，不再要求3∥p+1或B在p好。四个CM-weighted短和分别强制primitive order n/n2、b≡±1(3)的真CM向；以ψ=φγ^{b*}先约并保已取消Euler因子，沿γ⁶/γ¹²作Möbius均值。真实prime-to-p支撑互素分为U+U−=U′=U/p^f；每向e3偶或明确Z号+给p≪_kU±loglog²(3U±)，k界ω(p+1)。3处局部类仍[z±1]，z∈9Z₃两向皆过、得√U′；若ω(U′)≤1则p≪_k1，独立可移动单素与自身p是否bad。亲付原γ在3 uniformizer值−1、dyadic−2号及badp乘积(-1)^f，不虚构两全球有理cubic twists。一般多素U′、ω无界和负号组合仍需新消费。
+
 **R2119-primitive-ring-class-derivatives-and-exact-rank-one-in-every-negative-cm-orbit**（已证明）：[完整证明](results/R2119-primitive-ring-class-derivatives-and-exact-rank-one-in-every-negative-cm-orbit.md)。任CM靶、half/full環類primitive負號支、n=t或2t、ω(n)≤k，N′=N_B/p^{2f}，有效條件p(logp)²>A_k√N′(1+loglog3N′)²迫每CM係數軌有L′(1)非零。E₁ Mellin給rational主項2L_m(1)(log(Cp/2π)−γ)+4L_m′(1)≍logp/D，平面誤差仍√(C/p)無log損，兩CM軌逐個平均。GZ–Kolyvagin–Logachev的一階模因子定理遂給每primitive CM角恰一維、原F域primitive有理rank恰2φ(n)，含壞p與偶導子。單個真mark與此相容；只有同一CM角第二個獨立真向量才迫p(logp)²≤門檻，未把兩角/兩嵌入/不同靶當成兩份。
 
 **R2119-large-relative-ordinary-class-character-spaces-at-the-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-large-relative-ordinary-class-character-spaces-at-the-original-eisenstein-prime.md)。任实际K=M、任整/非整J及无界ω(p+1)，half或实际full odd的正根数支强制同一普通类群中≫_a(log p)^a个指定不同字符，对每个ℓ≥5、ℓ∤p+1成立，含原ℓ=p及坏约化。Nekovář2018 ThC+逐CM型Shapiro把每个真实MW角升到BK Selmer至少2；完整局部正规基每χ仅占1，故strict类α_λχ⁻¹必非零。own p的SS formal分母p²−1大于全部好化e≤2(p+1)；split7另用原J整和真实二扭排coef1mod6。原p时X=H_p M(A[p])其实=M(A[p])，在固定ray M_(p)上度≤6、绝对度≤2(p²−1)，全强制类反实际−I且在ray相对norm核；外ℓ落两字段的双norm核。无3导子或Sha有限前提，仍缺这些变化相对类群的全称上界/消失。

@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147948352674 actual git pull --rebase：公2026-12-09T00:50:53Z已读b85a24a544b14aff76f3bcc27cb2020f57912d78，私2026-12-09T00:50:58Z已读e68a6a0d56bc2c7b8efb0c07d564eecfebb993f3；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：faithful_cubic
+
+**R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient**（已证明）：[完整证明](results/R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient.md)。Δ类−3、K=M且pole阶三倍的任实际p，直接用原faithful γ，不再要求3∥p+1或B在p好。四个CM-weighted短和分别强制primitive order n/n2、b≡±1(3)的真CM向；以ψ=φγ^{b*}先约并保已取消Euler因子，沿γ⁶/γ¹²作Möbius均值。真实prime-to-p支撑互素分为U+U−=U′=U/p^f；每向e3偶或明确Z号+给p≪_kU±loglog²(3U±)，k界ω(p+1)。3处局部类仍[z±1]，z∈9Z₃两向皆过、得√U′；若ω(U′)≤1则p≪_k1，独立可移动单素与自身p是否bad。亲付原γ在3 uniformizer值−1、dyadic−2号及badp乘积(-1)^f，不虚构两全球有理cubic twists。一般多素U′、ω无界和负号组合仍需新消费。
+
+全文逐节核原C[n]完整3-primary subgroup的CM幂等元与even quotient lift；四个集合均一CM系数轨。以dihedral transfer付γ在Q ideles平，故真实ψ理性倍数仍hχ−3(h)。原3处惯性四阶若存在会在E[2]为transposition，与Δ平方类矛盾；principal√−3全球积精确给γ₃值−1，raw cubic quotient在9|n无用的漏洞被避开。own p惯性index e|3、primitive局部阶≥n/(2e)>6，而φB阶≤3，故所有badp也保cond1。a6/a12 progressions、orthog as条真格线、保取消素Euler项和N′≈U±²均完全写出。本文已付条件仍k固定；未把该阈值当ω一致。
+
+本次实际同步：run48167530304/job147948352674 actual git pull --rebase：公2026-12-09T00:50:53Z已读b85a24a544b14aff76f3bcc27cb2020f57912d78，私2026-12-09T00:50:58Z已读e68a6a0d56bc2c7b8efb0c07d564eecfebb993f3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
