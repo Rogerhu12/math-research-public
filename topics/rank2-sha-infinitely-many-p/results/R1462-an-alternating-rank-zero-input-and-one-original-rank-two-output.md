@@ -93,3 +93,67 @@ $$
  \left\|\frac16\sum_t\overline{\xi(t)}v_t\right\|^2=\frac15.           \tag{6}
 $$
 In particular both requisite cubic components are actual nonzero local lines. The unweighted trace does not annihilate either one. If rational representatives replace these local neighbors in a global split-prime reading, the study-prime test and both unit masks are transported with each representative. A nonzero local norm in (6) gives no value for that global logarithm. Equations (1), (4) and (5) identify the single original output and both reference inputs while retaining this arithmetic requirement.
+
+
+## 补证：同一立方三列中的完整空分裂树分量
+
+完整补证原稿见 [来源笔记](../notes/2026-12-09-the-three-cubic-characters-of-the-common-lift-and-the-empty-split-tree-component.md)。以下保留全部证明正文。
+
+# The three cubic characters of the common lift and the empty split-tree component
+
+Let $K=\mathbf Q(\sqrt{-3})$, $\delta=\sqrt{-3}$ and $E_d:y^2=x^3+d$. In the physical frames of [the alternating rank-zero tensor](../notes/2026-12-09-an-alternating-rank-zero-tensor-and-one-original-rank-two-output-on-the-same-binary-row.md) the degree-72 native pair consists of $s_0=G_{-8}(3\,\cdot)$ and $r$ of coefficient $-32$. The degree-360 output has the first-column sections $b_0=h_{-20000}(\delta\,\cdot)$, $b=h_{-200}(\delta\,\cdot)$. Its ordered tensor was $b_0\boxtimes b$. We use the reversed order $b\boxtimes b_0$ to compare its first character with that of $s_0\boxtimes r$. The projected tensor changes order, and the sign of the projective logarithm changes with it.
+
+Write $\phi_d$ in the fixed CM type, and write $\eta_t$ for its relative cubic Kummer character when the coefficient is multiplied by $t^2$. Thus $\phi_{d t^2}=\phi_d\eta_t$ with the original common convention; the following local comparisons and the conclusion are also invariant under simultaneous inversion of all the $\eta$. Put $\pi=\operatorname{AI}_{K/\mathbf Q}\phi_{-2}$ in unitary normalization and use its weight-two definite transfer to $\mathcal B=(-3,-1)$, ramified at $3,\infty$. In this paragraph $\pi$ denotes the representation, and $\varpi$ below will denote a generator above the split study prime. For $j=0,1,2$ consider
+$$
+              \Omega_j=\eta_2\eta_5^j,\qquad
+     (\phi_{-2}\Omega_j,\ \phi_{-2}\Omega_j^{-1}).                \tag{1}
+$$
+Removing sixth powers of rational scalars gives the following complete table for this cubic subgroup:
+$$
+\begin{array}{c|c|c|c|c}
+j&\text{first cubic parameter}&\text{second cubic parameter}
+ &\text{two elliptic coefficients}&\text{ranks}\\ \hline
+0&2&4&-8,\ -32&0,\ 0\\
+1&10&100&-200,\ -20000&2,\ 0\\
+2&50&20&-5000,\ -800&1,\ 1 .
+\end{array}                                                        \tag{2}
+$$
+Indeed the parameter products are $8,1000,1000$, respectively, and the elliptic coefficients are $-2t^2$ in every entry. Both members of the last pair have sign $-1$ and certified rank one: their labels are $43200{\rm ha}1$ and $14400{\rm df}1$ in the [fixed 54-curve computation](../notes/2026-12-08-actions-certificate-for-the-fifty-four-fixed-cubic-twists.md). The middle and first pairs in (2) are the actual ordered products in the two separate projections of the cited alternating computation, not a new normalization based only on central values.
+
+Fix a sufficiently large ordinary split study prime $p$ on the common ray $\varpi,\bar\varpi\equiv1\bmod720$. For each $j$ take the full finite toric test line for $\Omega_j$, spherical at every other good place, including $p$ before the ordinary boundary subtraction. Our assertion about the last row is pointwise. With the evaluations on that fixed split study tree, the entire vector of the last row has value zero at every vertex. Consequently its ordinary distribution vanishes at all primitive, imprimitive, tame and wild characters and against every transported test on this tree. Other old places are fixed throughout this assertion. We prove at the same time that all three marked lines actually exist.
+
+## The positive genus of the native and the target lines
+
+On the whole automorphic representation of $\mathcal B^\times$ define
+$$
+         (\mathscr S f)(g)=\epsilon_K(\operatorname{nrd}g)f(g),      \tag{3}
+$$
+where $\epsilon_K$ is the quadratic character attached to $K$. The dihedral lift $\pi$ is fixed by this self-twist, and multiplicity one preserves its definite realization. For a local or adelic right translate $R(h)$,
+$$
+                \mathscr S R(h)=
+        \epsilon_K(\operatorname{nrd}h)\,R(h)\mathscr S.              \tag{4}
+$$
+Both $K_v^\times$ and the center have sign $+1$ under this norm character at every place. At unramified good places it is trivial on a spherical stabilizer, and at infinity the reduced norm is positive. Thus $\mathscr S$ preserves each full marked line with the prescribed spherical vectors. Local toric multiplicity one here is for the quotient of $K_v^\times$ by the center with the **full** character, including the value at a ramified uniformizer. It gives a unique line where a nonzero such vector exists. One does not get the same uniqueness merely by fixing a deep principal congruence subgroup.
+
+For $j=0$ the positive norm comparison and the physical tensor give a nonzero transfer. The two unaries have nonzero central masses. With $e(s)$ the full mass and $c=1-\bar\varpi^{-1}$, the constant of the ordinary projective product is $c^2 e(s_0)e(r)\ne0$. Hence at least one of the finitely or countably many original $p$-tree observations is nonzero: ordinary stabilization and its compatible distribution are linear in those vertex values. Every queried adèle is the identity outside its original old marks and $p$, and the norm character is trivial on the entire $\mathcal B_p^\times$ because $p$ splits in $K$. In the test-vector convention the old marks are part of $f$ and one evaluates at $(1,\ldots,g_p,\ldots,1)$. Thus (3) has eigenvalue $+1$ on the native $\Omega_0$ line.
+
+For $j=1$ the known degree-360 identity already identifies the vectors $b,b_0$ with nonzero scale. We also verify nonzero observation on the original split tree without assuming a nonzero derivative. For a physical unary $s$ put
+$$
+ U_s(n)=\int_{\mathbf Z_p^\times}\langle x\rangle^n\,d\mu_s(x),
+ \qquad n\in\mathbf Z_p,\qquad \langle x\rangle=x/\omega_p(x).
+$$
+At $n_i=6(p-1)p^i>0$, $U_b(n_i)$ is the original positive Hermite coefficient multiplied by the common nonzero period power and by $1-\bar\varpi^{-1}(\varpi/\bar\varpi)^{n_i}$. The latter is nonzero at the selected place, where $\varpi$ is a nonunit. The positive coefficients of the original $-200$ row in all such weights are nonzero by [the fixed positive diagonals](../notes/2026-12-08-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md) and the [ordinary Brandt comparison](../notes/2026-12-08-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-the-three-original-logarithmic-periods.md). At the same time $U_{b_0}(-n_i)\longrightarrow c e(b_0)\ne0$, by continuity of the bounded measure on units. The product $U_b(n_i)U_{b_0}(-n_i)$ is therefore nonzero for all sufficiently large $i$. This is a value of the original norm-matched, stabilized projective distribution. It forces a nonzero observation and thus forces genus $+1$ for $\Omega_1$ as well. The positive-weight Euler formula was used only at positive integral $n_i$. The central mass of this row itself is zero.
+
+## The four marked factors comparing the first and third lines
+
+At two, $5$ is a cube in $\mathbf Q_2^\times$ by Hensel lifting at the unit residue, since the cube map is an automorphism on the principal pro-two units. Therefore all the local characters $\Omega_{j,2}$, with their full toric lines in the same representation, agree. This uses the ordered $b\boxtimes b_0$ for $j=1$. One can also see the underlying projective type directly: $16(-2)^3=-128=2^6(-2)$, so $E_{-2}$ is the quadratic twist of the conductor-27 curve $E_{16}$ by $-2$. This observation does not replace the full cubic character at two by a spherical test.
+
+At three, the rational unit $100=1+99$ is a cube in $\mathbf Q_3^\times$. The exponential and logarithm give $(1+3\mathbf Z_3)^3=1+9\mathbf Z_3$. Since $50\cdot2=100$, we have the exact equality $\Omega_{2,3}=\Omega_{0,3}^{-1}$ as characters of $K_3^\times$. A cubic character trivial on $\mathbf Q_3^\times$ has value one on $\delta$: the image of $\delta$ has order two modulo that center. Let $\mathbf j\in\mathcal B_3^\times$ with $\mathbf j^2=-1$, $\mathbf j z\mathbf j^{-1}=\bar z$. Its reduced norm is $1$. A right translate by $\mathbf j$ carries the full $\Omega_{0,3}$ line to the full inverse toric line, since $\bar z z$ is central. This carries the uniformizer as well as the units. It incurs sign $+1$ in (4). For comparison the actual middle character $\Omega_{1,3}=\eta_{10,3}$ is trivial because $10\in1+9\mathbf Z_3$. Its test is precisely the old first-column low line after changing the overall extension to $\phi_{-2}$; we did not move the last line to that middle one.
+
+At five, $K_5/\mathbf Q_5$ is unramified quadratic and $\pi_5$ is unramified with $a_5=0$. The native $\Omega_{0,5}$ is trivial on the units, since the cubic extension defined by the unit $2$ is unramified or trivial at residual characteristic five. Its value on the central uniformizer $5$ is one, so this toric line contains the spherical vector $v$. The characters of $j=1,2$ are the two inverse nontrivial cubics of the order-six quotient of $K_5^\times$ by $\mathbf Q_5^\times$ and the first principal units. The Kummer parameter has valuations one and two at five, and its cubic ramification there is tame. Take the ordinary translates $v_t$ of $v$ through the six neighbors of its spherical vertex. For a unit normalization, $\sum_t v_t=0$ and $\langle v_t,v_{t'}\rangle=-1/5$ for different neighbors, by the spherical distance-two coefficient as in (6) of the alternating comparison. Each desired cubic projection has squared norm $1/5$. Thus it supplies a nonzero vector on its full toric line. All elements taking the spherical vertex to a neighbor have odd determinant valuation, and the local quadratic character of the unramified quadratic extension takes value $-1$ on their determinants. Projecting the translates by the compact torus preserves this one sign. In particular either of these local neighbor projections changes the sign in (4) compared to the spherical factor.
+
+Away from $2,3,5,p$ all the characters in (1) are unramified. The distinguished test remains spherical there in a fixed realization. At a split prime the spherical vector need not be a torus eigenvector for every uniformizer; the unramified toric integration uses this same normalized spherical test. This distinction leaves (3) and (4) unchanged. At $p$ itself the input is the same spherical vector, and at infinity the type is the same. Combining the identical dyadic vector, the norm-one ternary normalizer and the quinary cubic projection constructs an actual nonzero pure tensor in the $\pi$ realization for the third row. Indeed the local operators act on independent tensor factors of the restricted product; both changed factors are nonzero. All translates in this construction have norm character $-1$ globally, since only five contributes a minus sign. By (4) its new genus is $-1$. The two inverse local characters at three were essential to this sign computation.
+
+Every original $p$-tree adèle has sign $+1$ for split $p$. Evaluating (3) on the negative-genus vector proves that all of its values on this tree are zero. This includes old-marked terms of the entire ordinary parent subtraction, individual tangent directions and all depths. If a projective test on this tree is precomposed with a Möbius matrix at $p$ one still evaluates identically zero observations. A further change at an old or an inert auxiliary place can change the genus and must be checked separately.
+
+Thus, among the three fixed cubic columns in (1), one positive-genus column supplies two genuine rank-zero inputs, another positive-genus column contains the original rank-two output, and the remaining column has been removed at the level of all split-tree observations. The local order-six orbit also has characters outside this cubic family. A full good-five formula has to retain their actual old compatibility and the transport at the study prime; neither (4) nor $a_5=0$ identifies the two surviving projective logarithms.
