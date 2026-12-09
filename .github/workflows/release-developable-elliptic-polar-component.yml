@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/continue-the-actual-293rd-elliptic-cap-at-its-fixed-whole-reference-20261209/request.json
+      - topics/visible-flex-new-mechanism/computations/complete-the-true-flat-component-of-the-329th-elliptic-sphere-20261209/request.json
 permissions:
   contents: read
   actions: read
@@ -23,7 +23,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
             /topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_two_ended_gauss_codazzi_flux_and_freeze_a_matched_area_bounded_curvature_target_on_the_elliptic_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_read_the_directed_perimeter_of_the_actual_elliptic_clock.cpp
-            /topics/visible-flex-new-mechanism/computations/continue-the-actual-293rd-elliptic-cap-at-its-fixed-whole-reference-20261209/request.json
+            /topics/visible-flex-new-mechanism/computations/complete-the-true-flat-component-of-the-329th-elliptic-sphere-20261209/request.json
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_full_elliptic_annulus_and_its_two_material_shears_at_one_fixed_curvature_and_flux_screened_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_a_whole_rotating_reference_for_the_frozen_g_before_bending_the_actual_elliptic_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_elliptic_polar_height_and_jointly_correct_both_grids_of_the_frozen_complete_metric.py
@@ -39,6 +39,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_rotating_cap_height_and_free_length_together_with_the_nonround_weak_entrance.py
             /topics/visible-flex-new-mechanism/scripts/r940_align_two_different_complete_meridian_lengths_at_both_real_arclength_ends.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_the_saved_full_periodic_positions_as_actual_soft_world_directions_on_the_closed_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_larger_flat_polar_component_of_the_fixed_long_meridian_with_four_disjoint_cylindrical_ears.py
             /topics/visible-flex-new-mechanism/scripts/r940_local_elliptic_reflection_orbits_for_the_remaining_metric_defect.py
       - uses: actions/setup-python@v5
         with:
@@ -88,14 +89,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48284280493
+          run-id: 48285150485
           name: actual-moving-developable-polar-sector-and-full-annulus
-          path: saved293
+          path: saved329
       - name: Release the real polar boundary height and each exact developable ear
         run: |
           python -m pip install --only-binary=:all: numpy scipy
           export OPENBLAS_NUM_THREADS=1
-          python -u 'topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_developable_polar_component_and_the_outer_elliptic_annulus_at_one_fixed_metric.py' 'topics/visible-flex-new-mechanism/computations/continue-the-actual-293rd-elliptic-cap-at-its-fixed-whole-reference-20261209/request.json' shoulder/elliptic-common-shoulder-one-position.npz parent131/actual-moving-polar-height-world-at-the-fixed-realized-radial-metric.npz actual83/frozen-radial-target-with-a-whole-rotating-reference-cap.npz parent185/actual-canonical-world-perturbation-and-second-material-chart.npz parent249/remaining-annulus-physical-controls-and-third-material-chart.npz sparse-parent/local-world-on-the-complete-sewn-cap-and-real-comparison.npz angular-reference/whole-height-compatible-reference-and-nonround-entrance.npz moving-polar
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_developable_polar_component_and_the_outer_elliptic_annulus_at_one_fixed_metric.py' 'topics/visible-flex-new-mechanism/computations/complete-the-true-flat-component-of-the-329th-elliptic-sphere-20261209/request.json' shoulder/elliptic-common-shoulder-one-position.npz parent131/actual-moving-polar-height-world-at-the-fixed-realized-radial-metric.npz actual83/frozen-radial-target-with-a-whole-rotating-reference-cap.npz parent185/actual-canonical-world-perturbation-and-second-material-chart.npz parent249/remaining-annulus-physical-controls-and-third-material-chart.npz sparse-parent/local-world-on-the-complete-sewn-cap-and-real-comparison.npz angular-reference/whole-height-compatible-reference-and-nonround-entrance.npz moving-polar
       - uses: actions/upload-artifact@v4
         if: always()
         with:
