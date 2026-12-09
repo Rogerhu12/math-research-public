@@ -15,3 +15,9 @@
 用真正 W(P,R)=G(P+R)−G(P) 去掉全部tame分母；原 h_p≥k 等价full division field中(τ−1)^{k+1}整像，扩到原E²完整torsion网格和uniform bounded height，支付每个p外wild平凡投影。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
 
 实际同步：2026-12-09 18:39:01 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9ab381f2360097a89d175b3608c3395bf0949e95**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：Fixed coefficients for the original angle and its oriented square at every inert prime
+
+在所有充分大惯性p，原N_p(0)模p准确为固定germ fW√A/B²的[v^{(p−2)/3}]单位倍；真a=1,2采样另给完整六项Eisenstein平方的整权判据且相减常数不消。保留所有旧theta标相并将原Cartier全式扩到全惯性集合。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 18:39:04 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **51cddcc764c86d2ee4733fb4216e86f43439d10a**；相对前次已读提交，根 README 与本课题 README diff 均为空。

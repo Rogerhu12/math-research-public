@@ -183,3 +183,5 @@
 2026-12-09 18:18:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 18:39:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：A fixed two-point function and the full integral augmentation condition。用真正 W(P,R)=G(P+R)−G(P) 去掉全部tame分母；原 h_p≥k 等价full division field中(τ−1)^{k+1}整像，扩到原E²完整torsion网格和uniform bounded height，支付每个p外wild平凡投影。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:39:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Fixed coefficients for the original angle and its oriented square at every inert prime。在所有充分大惯性p，原N_p(0)模p准确为固定germ fW√A/B²的[v^{(p−2)/3}]单位倍；真a=1,2采样另给完整六项Eisenstein平方的整权判据且相减常数不消。保留所有旧theta标相并将原Cartier全式扩到全惯性集合。完整源稿已逐字收录正式证明。
