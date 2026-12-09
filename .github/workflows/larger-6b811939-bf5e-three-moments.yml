@@ -19,7 +19,7 @@ jobs:
     steps:
     - name: Actual partial clone and main pull with README guards
       env:
-        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+        GH_TOKEN: ${{ github.token }}
       shell: bash
       run: |
         set -euo pipefail
@@ -61,12 +61,21 @@ jobs:
     - run: python -m pip install numpy scipy
     - name: Materialize complete pure source package
       env:
-        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+        GH_TOKEN: ${{ github.token }}
       shell: bash
       run: |
         set -euo pipefail
         mkdir -p "$RUNNER_TEMP/three-moment"
-        curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" > "$RUNNER_TEMP/three-moment/source.json"
+        TASK_SOURCE_OK=0
+        for TASK_ATTEMPT in 1 2 3 4 5 6 7 8; do
+          if gh api "repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" --jq .content > "$RUNNER_TEMP/three-moment/source-base64.txt"; then
+            base64 --decode "$RUNNER_TEMP/three-moment/source-base64.txt" > "$RUNNER_TEMP/three-moment/source.json"
+            TASK_SOURCE_OK=1
+            break
+          fi
+          sleep 15
+        done
+        test "$TASK_SOURCE_OK" = 1
         python - <<'PY'
         import hashlib,json,os,pathlib,py_compile
         path=pathlib.Path(os.environ["RUNNER_TEMP"])/"three-moment/source.json"
@@ -86,21 +95,21 @@ jobs:
         node --check "$S/three_moment_cap_lift.cjs"
     - uses: actions/download-artifact@v4
       with:
-        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        github-token: ${{ github.token }}
         run-id: '47043968524'
         artifact-ids: '15690460574'
         path: ${{ runner.temp }}/three-moment/original
         merge-multiple: true
     - uses: actions/download-artifact@v4
       with:
-        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        github-token: ${{ github.token }}
         run-id: '47041922198'
         artifact-ids: '15689302298'
         path: ${{ runner.temp }}/three-moment/matrix
         merge-multiple: true
     - uses: actions/download-artifact@v4
       with:
-        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        github-token: ${{ github.token }}
         run-id: '47052295677'
         artifact-ids: '15693806453'
         path: ${{ runner.temp }}/three-moment/rhs
@@ -139,12 +148,21 @@ jobs:
     - run: python -m pip install numpy scipy
     - name: Materialize complete pure source package
       env:
-        GH_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+        GH_TOKEN: ${{ github.token }}
       shell: bash
       run: |
         set -euo pipefail
         mkdir -p "$RUNNER_TEMP/three-moment"
-        curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" > "$RUNNER_TEMP/three-moment/source.json"
+        TASK_SOURCE_OK=0
+        for TASK_ATTEMPT in 1 2 3 4 5 6 7 8; do
+          if gh api "repos/$GITHUB_REPOSITORY/git/blobs/$THREE_MOMENT_SOURCE" --jq .content > "$RUNNER_TEMP/three-moment/source-base64.txt"; then
+            base64 --decode "$RUNNER_TEMP/three-moment/source-base64.txt" > "$RUNNER_TEMP/three-moment/source.json"
+            TASK_SOURCE_OK=1
+            break
+          fi
+          sleep 15
+        done
+        test "$TASK_SOURCE_OK" = 1
         python - <<'PY'
         import hashlib,json,os,pathlib,py_compile
         path=pathlib.Path(os.environ["RUNNER_TEMP"])/"three-moment/source.json"
@@ -164,7 +182,7 @@ jobs:
         node --check "$S/three_moment_cap_lift.cjs"
     - uses: actions/download-artifact@v4
       with:
-        github-token: ${{ secrets.MR_TOKEN || github.token }}
+        github-token: ${{ github.token }}
         run-id: '47043968524'
         artifact-ids: '15690460574'
         path: ${{ runner.temp }}/three-moment/original
