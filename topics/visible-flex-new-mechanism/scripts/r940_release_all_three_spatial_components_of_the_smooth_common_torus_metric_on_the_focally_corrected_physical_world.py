@@ -57,7 +57,7 @@ class Jet:
         R=xy[:,1]-.5*(yy[:,0]+xx[:,2])+np.sum(q*bb-p*cc,axis=1)
         K=R/den;sign=self.fit.r**2
         if idx is None:return sign*K
-        L=np.zeros_like(z);L[:,0]=prod(aa,cc)-prod(bb,bb)-K[:,None]*np.c_[I[:,0,0],2*I[:,0,1],I[:,1,1]]
+        L=np.zeros_like(z);L[:,0]=prod(aa,cc)-prod(bb,bb)-R[:,None]*np.c_[I[:,0,0],2*I[:,0,1],I[:,1,1]]
         L[:,1]=np.c_[-.5*cc[:,0],-cc[:,1],bb[:,1]+.5*aa[:,0]]
         L[:,2]=np.c_[bb[:,0]+.5*cc[:,1],-aa[:,0],-.5*aa[:,1]]
         L[:,3,2]=-.5;L[:,4,1]=1;L[:,5,0]=-.5
