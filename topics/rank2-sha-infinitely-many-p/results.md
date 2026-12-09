@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1492（惯素数原Hamilton导数的真超收敛源与完整小斜率投影）**。在惯K且分裂全部实际real self-twist fields的研究素集（密度至少1/16），以DLR真实ordinary/vertical切向和GPJ反权Bol同权下降，构造原全Hamilton表的weight2超收敛尖点源D；旧3分歧Euler、全部contents和两signed根均保留。严格证明P_{<1}D=−24 A_p f300^(30)/δ，包含原未细分球向量，并由等变residue序列付清proper modular cohomology；原f300完整旧分量没有额外unit-root类。用E225上的实际division norms把每个Fourier系数写成固定E[p]端点的相对积分，明确其单个绝对dlog为Tate斜率1不能代替目标；未宣A_p在无穷p非零。[完整证明](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)。
+
 - **R1491（原普通表的有限轴滤子与整个辅助旧空间的整性）**。在原1296普通表以真实单辅助分裂素数平移构造有限有理滤子Q_H，保持原M、J并杀掉指定有限双向矩，精确最优分母2(u+v_p(u!))与小剪切精度均已证明。H=p−1可零分母；双根版本保留原raw两变量条件恒等式。选择两Frobenius残余坐标排新分歧，证明任意Artinian提升在该辅助素数不分歧，并逐层正交分解整个树球旧格使其自对偶；同一CRT选择给p单位球投影，能无精度损失回原向量。仍须支付非对角旋转下的实际原首导，未由单一邻域推所有旋转。[完整证明](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)。
 
 - **R1490（第二CM域的两条分支具有相同原普通投影）**。对R1488物理Y槽的指定双CM行，在线性Petersson积分中用实际二重自扭、旧3完整simple角色及ramified uniformizer构造非零局部三线性泛函，算得旧3符号−与真实6-dilation在旧2的符号−相消。因此两条J普通分支整族投影相等，反向导数在完整原f300普通旧空间投影为零；逐个K1旧基和p普通空间已控制。其103处非零Fourier系数确在该投影核中；结论只及指定行，不宣整个原Hamilton导数非零。[完整证明](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)。
