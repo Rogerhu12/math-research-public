@@ -146,7 +146,7 @@ For a band beginning at \(m\), define
  c_{e,m},&m\ge1 .
  \end{cases}
 \]
-Its lift norm is bounded by this value for every superposition in that band. The mean and nonmean lifts are combined by orthogonality before multiplication by the same canonical multiplier. We also use \(r_m\), which bounds all reference factors in the band, including at \(m=0\).
+Its lift norm is bounded by this value for every superposition in that band. For completeness, at zero the two individual summands in (5) each dominate the corresponding summand at \(j=1\). Indeed \(l_{e,0}=l_{e,1}=.005999\), \(r_1<.729<1.69=r_0\), \(1/l_*>166\), and the extra angular term at \(j=1\) is less than \(.002\) for either \(k_{t,e}\le60\). Thus \(.729^2(A+.002)<1.69^2A\) for \(A=1/l_*+l_*/3\); the second summand is compared directly. Together with their separate monotonicity for \(j\ge1\), this places the maximum of both component norms at the same lower order. Orthogonality before multiplication and then the triangle inequality therefore give (5) for arbitrary superpositions, including a mixture of mean and nonmean input. No interchange of a supremum with a sum of two unrelated maxima is used. We also use \(r_m\), which bounds all reference factors in the band, including at \(m=0\).
 
 ## 4. The exact off-diagonal cap form on the translated contour
 
@@ -202,3 +202,5 @@ The [directed Q160 verifier](2026-12-09-e68bc6c3-R617-separated-physical-cap-ban
 Before this continuation, root personally read the actual post-conflict partial-checkout/pull at 2026-12-09 13:45:06.523424 UTC, HEAD 2ea244e196ddf43102d3dbb209f812399ed7b5c6, run48227060959/job148344603102. The root and topic instruction blobs remained b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12.
 
 For complete matching, partition a lower interval into actual disjoint bands, apply (1) on each band and retain the original whole-tail cap bound on the rest. Each product still includes its true propagation on that band and the inverse weight \(D^{-1}\). A separated-band cap bound alone does not license deletion of a returning wave. The whole cap products, both directions, the original phase and gauge conditions, and the full complementary finite matrix must be combined by their actual block identities.
+
+An independent review checked the all-order gamma-ratio bound, the two separately decreasing lift components, their common mean maximum, both directed translated forms, the two-sign factor and the actual angular halfweights. The mean-inclusive graph estimate is for the original full cap and does not assume a high-mode normalization at zero.
