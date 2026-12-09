@@ -170,3 +170,7 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 题外新增.github/workflows/exact-nearby-e68-r633-signed-projection-prices.yml，两个原全谱job及一个join consumer；原工件全哈希、两README实际pull核规，长读35分钟再次pull核规，科学副本保初次checkout。新工件只在Actions留7日，Git只入源码与参数/收据。
 
 原生actualpull 2026-12-09T20:33:03.578974+00:00，origin/main 5c23310baa066dda4762029edb50b5fb8cd383c3；local rebased HEAD 5c23310baa066dda4762029edb50b5fb8cd383c3。两README逐blob核原同，无新差异。
+
+新同g原v_b测试系数读核12575B SHA7251eaada0d15dd203cb54eab06ce03904ce83c18c7ebdb019012ba36db595d1；正式12087B SHAdb83fa18157b9029fb3f4a8c96f49bf910685a60f6a678b9ab8993a6694b204e。210片实际表4abf34c088b02738c5cc81f940294878221b609c7844274a212bf8430faf33c1，whole-fee小收据2c35ee977433d90f985394426cac314876e9fad87e95c1fb88d8da167c172e6d。root亲读源码/全部证明，原q6与原h8 ZIP逐SHA实核；36袖及regular不能省。修复比较whole fee1.445868e−18/1.426243e−18仅未乘内部2的该积分，H/W内部系数和Taylor各保。新全谱四源5c23310b、题外wf e158bc80实push，run48399009251真实启动，尚待输出。
+
+原生actualpull 2026-12-09T20:37:13.214505+00:00，origin/main b8de0c37de015be75a7b67964ab3193b89cb7adb；local rebased HEAD b8de0c37de015be75a7b67964ab3193b89cb7adb。两README逐blob核原同，无新差异。
