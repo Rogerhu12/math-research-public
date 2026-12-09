@@ -33,3 +33,9 @@
 由实际Robert函数及规范相容norm构成u_n，原tame投影在每层真生成伴随H¹且没有p^{n−1}损。单分歧循环X_n/V_n中选Nγ=u_n并取(γ)=B^{1−σ}，具体d_{R,n}=NB的Artin评价准确等于原cup行；第一augmentation商与同一理想的ω投影相合。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 17:38:14 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9c5b697f756cb878589ac711dbd5b4efcceac898**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：普通塔完整augmentation商与惯性位两个循环norm理想
+
+把原普通单位格的ω²分量提升为Z_p[Γ]自由秩一，完整I/I²商由同一Robert norm理想的全Γ轨给出，保留pⁿ精度和真实α角色移位。惯性位拆成两个实际循环子扩张，各自构造norm理想，再组合读取原二维cup；不以循环Hasse定理冒充非循环定理。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 17:38:16 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **658ca26b513c688e943c1708d868ff4570c77a0d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
