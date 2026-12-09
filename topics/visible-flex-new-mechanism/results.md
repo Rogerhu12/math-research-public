@@ -273,3 +273,5 @@
 - [已证整闭厚Γ20初球的原正帽在固定硬角下任内材图/任径规误差严格至少.077102302；全部真Neumann能量有向下界](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md)。
 
 - [真实89步分割基局域化](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md)：外幅22.284/31.499→22.844/26.674；工作网两线虽匹配，独立真ODE仍2.97e−7/−1.776e−5，续本物同时投影真双线与高度。
+
+- [全空间共用截形凸权、真完整步双谱上下锥与双宏之联合实算](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)
