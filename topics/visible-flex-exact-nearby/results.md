@@ -5,6 +5,13 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 
 
+## 2026-12-09 16:12：同一新C²场的完整四区域作用
+
+- **已证明 [真turn共非零jet的四区域全价](notes/2026-12-09-e68bc6c3-R633-four-material-regions-with-shared-physical-turning-jets.md)** 40726a23，两个真root共享同一二次桥、两负袖/全内部、两完整正翼/真极盘同时保。全4119×5×8×2，单位系数八槽上界在物理带0/.0009/.00114/.0012/.005为2.078398e6/7.622865e6/3.1855552e7/4.6297687e7/2.769748e19。中间负R内部当前取同场three-lines，已提交只细测绑定原元的89f00c0d/wf3248044d、run48344700133；不重波。
+- 新负ΔG完整计入两个ordered内部×袖交项。两正域以真实自然Poisson U和同turn全height得到G₊(V)−G₊(U)=Gram₊(V−U)≽0；四能量差范南F/R<.000289994/.000202285，北<.000368323/.000059295。新normal/transposed 355七载/Z、两个mean/真moving-root窗全存。原typed角系数转raw时另付χFJ/C；3w²FJ/W只付一次且不覆盖该角项。
+- 固定原X/Y重组ΔK=ΔG−YΔF−ΔC X、r/s同变；新true-turn无原子不删旧Z_t修补或袖bodyforce。旧R633 S/source/y仍不能赋新场；ηκξ/双gauge/phase另接。新higher-shift全24lower任务48342800994执行中，保原upper和全源reserve，未报告条件c为已证。
+- root亲读四域join七次原pull及16:07:15.195609@2649ca711de90d60f31f7a83214e6be5b8c784c1实际同步；双规未变。四区域NPZ/ZIP/完整规则JSON SHA均见台账。当前仍是79939真实有限问题及全部同场非线性/几何验收。
+
 ## 2026-12-09 15:54：联合全物理块与真实纯软非线性
 
 - **已证明 [原finite中联合11377个真实匹配方向](notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.md)** e18d4feb/9531059d。直接在raw行纳入真实均值，保两完整帽、双时间、全部P返回；低三组first算子一次付费，五ordinary+原E完整比较F>.070 diag(w²)、F>.005I。联合原Schur块有5693正/5684负，左相位/sign后>.005 diag|Δ|≥1.41371639I。**剩79939=79936slow+原三控制**，含mean、两gauge/phase和全部新混合反馈；扩大外部raw逆<14.286、graph<51.091535。不能把此逆赋剩finite。
