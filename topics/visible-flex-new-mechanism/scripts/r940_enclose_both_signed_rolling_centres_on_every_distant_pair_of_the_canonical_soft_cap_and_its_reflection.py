@@ -17,7 +17,7 @@ vector<I> route;
 vector<int> roots;
 int base_rows=8,base_angles=16,RR;
 long long visited=0,via_path=0,via_boxes=0,unpaid=0,pair_count=0;
-ofstream left;
+ofstream pair_file;
 double normup(V x){I q=length_sq(x);return q.h>0?root(I(q.h)).h:0;}
 V reflect(V x){x[1]=-x[1];return x;}
 FootBox combine(FootBox a,const FootBox&b){
@@ -77,7 +77,7 @@ void walk(int i,int j,bool reflected){
     if(!reflected&&near_path(a,b)){via_path++;return;}
     if(far_balls(a.f,b.f,reflected)){via_boxes++;return;}
     if((a.L<0&&b.L<0)||visited>8500000){
-        ++unpaid;left<<a.a<<" "<<a.b<<" "<<a.j<<" "<<a.k<<" "<<b.a<<" "<<b.b<<" "<<b.j<<" "<<b.k<<" "<<int(reflected)<<"\n";return;
+        ++unpaid;pair_file<<a.a<<" "<<a.b<<" "<<a.j<<" "<<a.k<<" "<<b.a<<" "<<b.b<<" "<<b.j<<" "<<b.k<<" "<<int(reflected)<<"\n";return;
     }
     if(i==j){walk(a.L,a.L,reflected);walk(a.L,a.R,reflected);walk(a.R,a.R,reflected);return;}
     if(a.L>=0&&(b.L<0||(a.b-a.a)*(a.k-a.j)>=(b.b-b.a)*(b.k-b.j))){walk(a.L,j,reflected);walk(a.R,j,reflected);}
@@ -104,7 +104,7 @@ int main(int argc,char**argv){
     }
     for(int i=0;i<base_rows;i++)for(int j=0;j<base_angles;j++)
         roots.push_back(build_param(i*RR/base_rows,(i+1)*RR/base_rows,j*nu/base_angles,(j+1)*nu/base_angles));
-    string id=to_string(group);left.open("continuous-soft-cap-unresolved-pair-rectangles-"+id+".txt");
+    string id=to_string(group);pair_file.open("continuous-soft-cap-unresolved-pair-rectangles-"+id+".txt");
     int ct=0;
     for(int i=0;i<(int)roots.size();i++)for(int j=i;j<(int)roots.size();j++)for(int sign=0;sign<=1;sign++){
         if(ct++%ng!=group)continue;pair_count++;walk(roots[i],roots[j],sign==1);
