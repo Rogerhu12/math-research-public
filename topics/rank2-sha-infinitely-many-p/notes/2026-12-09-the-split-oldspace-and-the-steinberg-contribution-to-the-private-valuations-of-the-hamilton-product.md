@@ -64,4 +64,34 @@ For any base cuspidal representation with CM by $K$, induction from $K$ gives $a
 
 Finally recall $t_N=2-\operatorname{Tr}_{K/\mathbf Q}U_N$, $a_N=u_N/N^2$ and $F(z)=\prod(1-z^N)^{a_N}$ from [the inert and split radii](2026-12-08-exact-inert-radii-of-two-rational-euler-products-and-the-loss-at-split-primes.md). Here $\ell>N$ for all large samples, and $v_{(\lambda)}U_N=36D_*$ gives $v_\ell(t_N)=-36|D_*|$. The numerator factors from $N$ in $u_N$ are $\ell$-units, so $v_\ell(a_N)\le-36|D_*|$. The zero-free split-disk and Möbius coefficient argument there gives $\log^+(1/R_\ell(F))\ge36|D_*|\log\ell/N$. Its sum diverges even on the restricted ray above. For the compressed product $G$, the separate prime-diagonal samples have $N=p^2$ and $\ell>3p^2/2$. Equation (1) there is $O_w(p/(\ell+1))$ by the prime-square sphere bound, hence $O_w(1/p)$. On the marked samples from that theorem the full $36d_0$ reading again differs from the Steinberg reading by this error. The imposed condition $r\parallel N$ was used only for $F$.
 
+For the original constituent alone a stronger prior vanishing applies for every admissible shell, at both marked flags and every depth. Section 2 of [the integral congruence-index calculation](2026-12-08-the-integral-congruence-index-at-finitely-many-marked-split-places.md) extends the compact old-unit pairing to the complete global torus period. For the original packet the Waldspurger product contains $L(E_{225},1)=0$, for both inverse old characters. Thus the original isotypic summand is always orthogonal to the marked test. The ray above eliminates all the other fixed $K$-CM packets as well. Estimate (1) covers the full fixed-level cuspidal space, including non-CM packets. The same prior toric pairing shows that any new packet actually contributing has a nonzero global toric functional for at least one of those two full old characters.
+
+## An integral reading supported entirely at new level
+
+There is a second positive-density ray giving an exact unit after a fixed Hecke operation. Here take the same fixed good inert prime $r$ outside $30k$, but impose $r\nmid N$. For any fixed integer $D\ge1$ one can arrange simultaneously that
+$$
+ v_{\mathfrak l}U_N=36D_*,
+ \qquad v_{\mathfrak l}U_{r^a N}=0\quad(1\le a\le D).              \tag{4}
+$$
+Choose a unit norm residue $\ell\bmod r$ different from $-2k$ to ensure the coprimality. For each $R=r^a$, the integral coordinates of an element of the norm-$RN$ shell obey
+$$
+        NX+2NY=R\ell+2Rk,\qquad X=\sqrt{-3}\,x,\quad Y=\sqrt{-3}\,y.
+$$
+We keep only nonaxial coordinates as the axes have weight zero. Suppose a prime over $\ell$ divides $X$. Then $NX=n\ell$ with $1\le n\le R$ once $\ell>2r^Dk$. For every $n<R$ choose a separate odd prime $s$ inert in $K$ and coprime to $30rk(R-n)$. Require $(R-n)\ell+2Rk$ to have exact valuation one at $s$. This is a congruence on a unit $\ell$ modulo $s^2$, since $s$ divides neither the constant nor the slope. It contradicts $2NY=(R-n)\ell+2Rk$, as norms in the unramified quadratic extension at $s$ have even valuation. For $n=R$ one has $NY=Rk$. At $r$, both $NX$ and $NY$ then have valuation $a$ because $r\nmid k\ell$. Odd $a$ is impossible. For even $a>0$ both $X,Y$ are divisible by $r^{a/2}$ in $\mathcal O_{K,r}$, contradicting primitivity of the Hurwitz element at $r$; the two-coordinate lattice is unchanged at $r$ since its index is supported at three.
+
+If a prime over $\ell$ divides $Y$, write $NY=n\ell$, so that $1\le n\le (R-1)/2$ once $\ell>2r^Dk$, since $R$ is odd. The equation for $NX$ becomes $(R-2n)\ell+2Rk$. Choose fresh inert primes coprime to $30rk(R-2n)$ and impose exact valuation one in the same way. This exhausts both orientations over $\ell$ in both coordinates. All the conditions involve finitely many different new inert primes, whose unit norms lift to local generators of $\lambda$. Combine their ray classes with the fixed original old classes and the condition at $r$. The same ray class prime argument gives positive density, preserves $36D_*$ at the original shell, and proves (4). At every shell in (4) the full valuation is given by (2) for all sufficiently large $\ell$, as $\ell^2>3r^D N$. The depth-one operator and its test $A$ are therefore common to them.
+
+On the fixed finite base $X$ put $Q(Z)=\det(Z-T_r\mid\mathbf C[X])$ and $P=Q^2$. The base neighbor matrix counts all $r+1$ edges at each vertex, so it has integer entries and $P\in\mathbf Z[Z]$. It annihilates the two endpoint copies, including the norm characters. Set $D=\deg P$ in (4). The local cyclic sphere relations expand
+$$
+           P(T_r)=\sum_{a=0}^{D}c_a T_{r^a},\quad c_a\in\mathbf Z,
+               \qquad c_0>0 .
+$$
+For the last assertion apply the same polynomial in the adjacency operator on the full $(r+1)$-regular tree at the root vector $\mathbf1_o$. The nonzero-radius spheres have zero diagonal there, whereas the diagonal coefficient of $Q(T_r)^2$ is $\|Q(T_r)\mathbf1_o\|^2$. This is positive, since the leading term of the monic polynomial $Q$ has a nonzero coefficient at every vertex at distance $\deg Q$ and all lower terms vanish there. These are the same local cyclic Hecke relations used after (3).
+
+The coprimality $r\nmid N$ gives $T_{r^a}T_N=T_{r^aN}$. Thus (2) and (4) give the exact equality
+$$
+                  \mathcal E\big(T_N P(T_r)A\big)=36D_*c_0.         \tag{5}
+$$
+The vector $P(T_r)A$ lies in the $\ell$-newspace since $P(T_r)$ is self-adjoint and kills both old endpoint copies. Its values are integral at $\ell>3$ because the only denominator in the finite test $A$ divides $24$ and the cyclic Hecke actions count neighbors integrally on the class set. The reading in (5) is an $\ell$-adic unit for every sufficiently large member of this ray. This unit is obtained before any projection onto an individual new eigenform; that further projection could introduce congruence denominators. The original packet has $a_r(E_{300})=0$, hence $Q(0)=P(0)=0$. Applying this same operation to the unmarked CM channel annihilates its derivative comparison as well. An identification with the original ordinary logarithmic derivative would require a relation beyond this fixed Hecke operation.
+
 The split valuations are read at finite flags of the Hamilton class table. The ordinary derivative at a split study prime uses the original toric distribution and its logarithmic test. Identifying an arithmetically normalized value in the varying Steinberg sum with that derivative would require an additional comparison. The estimates above isolate the constituents to which such a comparison would have to apply, and the exact vanishing on the specified ray rules out obtaining its divergent radius loss from the old $K$-CM summand alone.
