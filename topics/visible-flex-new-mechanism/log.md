@@ -201,3 +201,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：同源位置芯实际GC降至254.76
 
 [48210940950实际结果](notes/2026-12-09-the-position-consistent-core-removes-the-entry-defect-but-retains-a-terminal-transition-error.md)6秒后处理无PDE：f386df30/art16241630162，3932160点GC254.757（前值的.00113188）、zz1.6515e−6；一喷和xx/xz实际变大也如实列出。坏点从入口移末深过渡。接续改成入口真弧长Gauss坐标jmap=RκΓ、恒入口P=R，p0真评价而只插值演化偏差，仍短.02与同源位置；不是重演旧输入。
+
+## 2026-12-09 02:23 UTC　Bour 真物与完整比较张量
+
+48210894958有向排原八步场并封新场同一修复足；48211851250，八个完整SPD靶步。不同的48210127123独立证物理H/A释放体双签与初径。正接初物自由且守真直径的新世界方向。
