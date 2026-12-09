@@ -46,6 +46,12 @@ I_F(f⁺)/I_K′(f⁺)=ξ(−2/3)(A+B)/(12P_M)。
 
 [完整证明](results/R57-one-hundred-seventy-fifth-supplement-a-nonzero-rational-cuspidal-constituent-in-the-original-numerator.md)。需继续控制真实全谱的总和及其首个未定系数；单个非零分量、局部整分离或正号条件均不能代此。后续比较须保全部Petersson/Haar、完整Euler及旧局部向量。
 
+## 完整余谱的精确抵消：177
+
+177：两Ichino与五Wald（四个torus域、K−两标）完整L/Ad、Haar及旧norm比较，得到原单分量v(Zτ)=v(Dξ)−ν，ν=v(q−1)，Dξ=(q−λ0)/(λ0−1)−J(χ2,ξ^−2)。若Jq(2)非零，则完整全球余谱也满足v(Zrem)=v(Zτ)=1−ν<0，且v(1+Zrem/Zτ)≥ν，恰等ν仍当且仅当原U非零。Gaussian abelian ray与2^(1/p) Kummer扩张的交已付；对每个足够大研究p、每个深度都有正密度原q满足此前件。未将这个逐p辅助供给代原U的跨p非消失。
+
+[完整证明](results/R57-one-hundred-seventy-seventh-supplement-the-valuation-of-a-whole-rational-spectral-remainder.md)。这个结果已将“整个余谱是否可能为零”在所述辅助族上解决：它必非零。新未知是精确抵消之后的原digit；不能再次把余谱非零列为待证或当成原digit非零。
+
 ## 完整原积的水平入口
 
 R107–108给原完整四色积B_q与原Miller C_q的精确平方比较，保通常ordinary条件和完整主部。R109的充分计数命题为：无界X上有≫X/(log X)^(3/2)个合格原q≤X，其ord(B_q)>(log X)^6。正上密度上的原完整阶逃逸也足够。固定p的多个辅助q、有限标点或独立参考Kummer角不能代此统一供给。

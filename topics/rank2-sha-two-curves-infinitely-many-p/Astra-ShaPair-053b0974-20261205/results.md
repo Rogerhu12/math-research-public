@@ -640,3 +640,10 @@
 175：对每个非平凡p幂角角色，真有理三周期的闭点值−3(λ−1)³(λ²+λ+1)/λ²为单位；全部局部cubic核与旧2/3/73向量给原g的完整τ=AI(ψᵘη²)投影满足I_F(Pτg)≠0、I_K′(Pτg)=0。q处核的Jacobi差由Q(i)与Q(μpᵉ)交为Q严格非零。整个原I_F(g)仍可抵消。真local open family的完整正号有限cuspidal块在q157,p13的未平均F求和已为−1 mod13，不能凭整idempotent判余谱高阶消失；ramified quadratic Steinberg保留。
 
 [Complete proof and source scope](results/R57-one-hundred-seventy-fifth-supplement-a-nonzero-rational-cuspidal-constituent-in-the-original-numerator.md) · [Exact finite verification script](scripts/r175-original-two-circle-jacobi-and-cuspidal-traces.mjs).
+
+
+## R57.177 — The valuation of a whole rational spectral remainder
+
+177：两Ichino与五Wald（四个torus域、K−两标）完整L/Ad、Haar及旧norm比较，得到原单分量v(Zτ)=v(Dξ)−ν，ν=v(q−1)，Dξ=(q−λ0)/(λ0−1)−J(χ2,ξ^−2)。若Jq(2)非零，则完整全球余谱也满足v(Zrem)=v(Zτ)=1−ν<0，且v(1+Zrem/Zτ)≥ν，恰等ν仍当且仅当原U非零。Gaussian abelian ray与2^(1/p) Kummer扩张的交已付；对每个足够大研究p、每个深度都有正密度原q满足此前件。未将这个逐p辅助供给代原U的跨p非消失。
+
+[Complete proof and normalizations](results/R57-one-hundred-seventy-seventh-supplement-the-valuation-of-a-whole-rational-spectral-remainder.md) · [Exact moving-place script](scripts/r177-actual-triple-and-toric-valuation.mjs).
