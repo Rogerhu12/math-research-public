@@ -1,0 +1,40 @@
+name: Deform the real meridians and nonplanar latitudes of a complete elliptic candidate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/deform-two-real-meridians-and-one-complete-elliptic-waist-annulus-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/deform-two-real-meridians-and-one-complete-elliptic-waist-annulus-20261209/request.json
+            /topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48245546560
+          name: actual-new-analytic-elliptic-waist-and-complete-rotational-polar-seed
+          path: original-elliptic-seed
+      - name: Restore the original shoulder and fit only actual world coefficients
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py' 'topics/visible-flex-new-mechanism/computations/deform-two-real-meridians-and-one-complete-elliptic-waist-annulus-20261209/request.json' original-elliptic-seed/elliptic-common-shoulder-one-position.npz changed-meridians
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-physical-elliptic-waist-with-two-changed-meridians
+          path: changed-meridians/
