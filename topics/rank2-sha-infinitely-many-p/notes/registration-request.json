@@ -1,56 +1,88 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "8637dea38bfcdf4e3b9ce9584a92cf3d4614bce1",
+  "reviewed_commit": "1bfdcce3bf0979b61b2cef0527175f7d3fcd3206",
   "supplements": [
     {
-      "number": 1546,
-      "source": "notes/2026-12-09-the-strict-adjoint-image-on-the-one-sided-ordinary-division-tower.md",
-      "source_blob": "6ffaa31290aa5f0a7c4d4b94e7568ec9b55fd534",
-      "result": "results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md",
-      "title": "正密度普通素数的单侧严格伴随像",
-      "summary": "在 p 全裂于固定 K(E[2]) 的正密度集合上，付清两普通位的残余不变量、DFG 两个整离散伴随群以及相反位局部 π-completion 为零。同一固定 R 的 degree p^n 域 Y_π,n 于是有真实严格像长度至少 b_p n-min(e_π(R),n)，与本条正整临界值恰在同一域。"
-    },
-    {
       "number": 1547,
-      "source": "notes/2026-12-09-four-algebraic-references-preserving-the-native-ordinary-pole-and-a-nonzero-unaveraged-complex-limit.md",
-      "source_blob": "0029f8c98943bae4016cb08243219c41c27f8b86",
+      "source": "notes/2026-12-09-a-positive-primitive-correlation-of-the-original-five-factors-and-a-lower-bound-for-every-compatible-first-slot-eigenvalue.md",
+      "source_blob": "5c7615e9f7a7d3b88bb266459b9ec7081b245e45",
       "result": "results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md",
-      "title": "四个保原极的真代数参考与未平均非零复极限",
-      "summary": "完整旧 Fourier 反演给固定域 rational references，原点 residue 准确为1/d，故每个有限参考保持原第四极条件。真实未平均表在辅助 d≫N^3 时有非零复极限；固定旧代数测试进一步使整份读数落在固定域，极限为非零代数数乘π实常数的负二次幂。实际辅助分母按三残数与CRT逐项付清，尚不能推出研究素数单位。"
-    },
-    {
-      "number": 1547,
-      "source": "notes/2026-12-09-an-integral-extrapolation-to-the-original-four-references-and-two-fay-modes-of-the-same-fivefold-table.md",
-      "source_blob": "6dfea12e0bab27427def31860a2e30cddcfbfdc1",
-      "result": "results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md",
-      "title": "原参考的整有限差分与同一表的两个准确 Fay 模式",
-      "summary": "实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。"
+      "title": "原十因子正相关与每个兼容首槽的统一下界",
+      "summary": "对同一原五因子保留完整primitive角色，证明每个兼容首槽满足N/log¹⁰N≪|S_f|≪NlogN，并构造真正正的十因子相关W_N(1)，上下界为N⁶/log²⁰N和N^{7−4Δ+ε}。原第四极条件给的2m斜率同时也是无条件primitive polar cancellation所给，故不把这个共同斜率当成Sha证书。"
     },
     {
       "number": 1548,
-      "source": "notes/2026-12-09-the-inflation-pairing-and-the-old-layers-of-the-integral-norm-obstruction-on-the-affine-division-tower.md",
-      "source_blob": "1f83205ca3f1de6dd11406f0506d296ae5004e49",
+      "source": "notes/2026-12-09-all-tame-transfer-tests-for-the-affine-obstruction-and-the-long-elementary-divisors-of-a-single-ray-class-group.md",
+      "source_blob": "134fa8ad034f4827e12c7613802980d0a474b616",
       "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
-      "title": "整 norm 的 inflated 障碍与下半线性塔",
-      "summary": "真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。"
+      "title": "全部tame transfer与一个有限射线类群的长因子门槛",
+      "summary": "顶层weighted transfer在全部pⁿ精度上满射，所有decomposable norm tests精确读取r∪y、共轭r∪y两行。严格乘法Kummer像强迫唯一具体模p^{n+1}O_Y的射线类群至少1+[Y:K]+max(b_p−1,0)个长度≥n的因子；实际超额正是Leopoldt缺陷加p-ramified torsion的长因子数，未预设Leopoldt。"
     },
     {
       "number": 1548,
-      "source": "notes/2026-12-09-the-conjugate-first-column-and-two-local-unit-pairings-on-the-field-of-a-single-division-point.md",
-      "source_blob": "af12af42fbef4a99c2a64bea43db4ed5563ff681",
+      "source": "notes/2026-12-09-the-rational-weil-column-and-the-ray-class-threshold-on-one-real-division-point-field.md",
+      "source_blob": "98384a8053ed05a22c92292bacce55f3f8d6bcfc",
       "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
-      "title": "共轭首列直接进入原单点域的乘法 Kummer 群",
-      "summary": "以原共轭Kummer首列和输入真CM角色构造cyclotomic中心，紧支cup目标为两个真实local-unit坐标。其核单射进Y本身的严格普通Kummer群，含free rank≥b_p-1且无e_p(R)损；ordinary两单侧degree p^n域各自成立。原同标核上全部decomposable norm tests又精确读取这两个单位方向，顶层integral transfer无p损。"
+      "title": "有理Weil首列与实除点域的射线门槛",
+      "summary": "在Q上用真正Weil首列把cup核单射进一个实除点域J_n=Q(R_n)的严格µ_{pⁿ}群。全Galois交换子与Sah引理支付投影单射；J_n的signature为(pⁿ,(p^{2n}−pⁿ)/2)，原rank-r曲线强迫至少1+r₂(J_n)+r−2+b_p个长射线类群因子。rank2时≤r₂+2的独立上界将给通常有限性。"
+    },
+    {
+      "number": 1548,
+      "source": "notes/2026-12-09-an-elliptic-unit-and-one-norm-ideal-for-the-ordinary-adjoint-obstruction-at-every-depth.md",
+      "source_blob": "805ab55e807127ea6583e9f8fb6dd2596c892942",
+      "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
+      "title": "所有层同一真正Robert单位与一个norm理想",
+      "summary": "由实际Robert函数及规范相容norm构成u_n，原tame投影在每层真生成伴随H¹且没有p^{n−1}损。单分歧循环X_n/V_n中选Nγ=u_n并取(γ)=B^{1−σ}，具体d_{R,n}=NB的Artin评价准确等于原cup行；第一augmentation商与同一理想的ω投影相合。"
+    },
+    {
+      "number": 1548,
+      "source": "notes/2026-12-09-the-full-augmentation-quotient-on-the-ordinary-tower-and-the-two-norm-ideals-at-inert-primes.md",
+      "source_blob": "bb43edcd6498601403e6761106d91bb28d374323",
+      "result": "results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md",
+      "title": "普通塔完整augmentation商与惯性位两个循环norm理想",
+      "summary": "把原普通单位格的ω²分量提升为Z_p[Γ]自由秩一，完整I/I²商由同一Robert norm理想的全Γ轨给出，保留pⁿ精度和真实α角色移位。惯性位拆成两个实际循环子扩张，各自构造norm理想，再组合读取原二维cup；不以循环Hasse定理冒充非循环定理。"
+    },
+    {
+      "number": 1549,
+      "source": "notes/2026-12-09-mehlers-formula-for-the-two-separate-coefficient-225-angles-on-a-fixed-three-isogeny-curve.md",
+      "source_blob": "46de21510781071bd048b4196e5daf7a18b17bd9",
+      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
+      "title": "两个独立原角的Mehler公式与固定三同源曲线",
+      "summary": "Mehler公式在两个独立Hermite槽上准确给u_n²=35²·6!·(−540)^{n−6}n![Z^n](AF₂)，其中F₂∈t⁶Q[[t³]]是固定代数函数，A、B满足同一rank2 Picard–Fuchs方程而Z=tB/A。Lagrange将每个原层的平方矩变成真代数t中的留数；保留逆周期坐标，不把它假定为代数。"
+    },
+    {
+      "number": 1549,
+      "source": "notes/2026-12-09-four-hasse-coefficients-and-one-frobenius-correction-for-the-first-joint-hermite-digit.md",
+      "source_blob": "6c92bf8ecc41981da10164a1e7def365e981a9dd",
+      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
+      "title": "四个实际Hasse系数与首联合Hermite位的完整Frobenius校正",
+      "summary": "用H_p、H_{5p}、H_{7p}、H_{11p}构成真整J≡A、K/t≡B模p²，先付除p之前所需模p³精度。原联合首位准确为Res F₂WJ^{p+1}/K^{p+2}dt模p²；Wdt/K₀²在全部超奇异双极处无留数，但完整原高极仍保留，尚未得跨p非零。"
+    },
+    {
+      "number": 1549,
+      "source": "notes/2026-12-09-the-six-marked-eisenstein-terms-of-the-joint-hermite-section-for-the-curve-with-coefficient-225.md",
+      "source_blob": "cc7b82049a166651ef4970463edbff1c4b4d226a",
+      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
+      "title": "联合Hermite截面的六个完整旧标记Eisenstein项",
+      "summary": "以原648点和指定Vélu三同源构造F₂的六项实际代数公式，先取90δ原像再同源以保留旧3标记。两个独立原Hermite角的平方与原中央Hecke值有准确共同尺度；由u₆、u₁₂及中央值正号付清相位，并得B₁₂/B₆=148720/1701及F₂=t⁶−29t⁹/162+…，不提前丢弃六项的低阶相消。"
     }
   ],
   "entries": [
     {
-      "number": 1549,
-      "source": "notes/2026-12-09-the-fixed-degree-fourteen-polynomial-of-the-coefficient-225-theta-section-and-its-full-inert-order.md",
-      "source_blob": "dfa8dccb9be3d0aded347a5568e8972d895f1d04",
-      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
-      "title": "完整惰性主部判据的显式十四次多项式",
-      "summary": "原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。"
+      "number": 1550,
+      "source": "notes/2026-12-09-the-primitive-inverse-of-the-first-elliptic-multiplier-and-the-residue-primes-in-its-denominator.md",
+      "source_blob": "2603e32517266f9a1192be58b05080a78ac34e58",
+      "result": "results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md",
+      "title": "原首槽的本原逆与外部分母素数的有效逃逸",
+      "summary": "原有理函数的真实tame投影有µ=0，连通位本原值准确为d_η,p/φ(p^{m−1})。外部非单位素数满足m≪_p1+v_p(ℓ^{D_p}−1)，故固定外部素数最终全是单位；证明给CM稳定子与实际极除子的统一Bézout界。四个原J参考在临界tame槽的赋值准确为−1/φ，因此d_{ω⁻¹,p}<4足够给整个通常主部有限。"
+    },
+    {
+      "number": 1551,
+      "source": "notes/2026-12-09-strict-classes-on-the-anticyclotomic-ring-class-tower-of-the-fixed-rank-zero-twist.md",
+      "source_blob": "fb10299b64be9fc777e8ba83399eafd95f90445e",
+      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
+      "title": "固定秩零扭曲在反圆周环类塔上的严格二层",
+      "summary": "以F=Q(√−2)反圆周首类和固定rankzero E−1800作中心，对每层实反射子域J_n得到(Z/pⁿ)^b注入严格Selmer；在全塔准确识别原compact cup核为(γ−1)²-torsion负部，正部恰原strict群。首层剩块明确为具体tame残余盖类群的E[p]同型商；标量p-rational性不自动控制它。"
     }
   ]
 }
