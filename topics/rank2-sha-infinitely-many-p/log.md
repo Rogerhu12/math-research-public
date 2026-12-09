@@ -325,3 +325,5 @@
 2026-12-09 22:26:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：Both divided p-th derivatives at a genuine regular algebraic frame point。取z_j=KA^(Lj−1)及正period微分，原点Dt z=1，消除ambient K/t极点；两原值精确经D_j^p(D_jg)/(p+1)!及整数插值读回。显式普通t-PF式支付regular邻域，保原第一次除p，不把单槽条件升成全p-curvature零。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:26:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：Five fixed derivations for every first-circle multiple and the determinant-preserving shear。同五个真regular场至p⁵同时读所有1≤l<p原multiple，且全λ系数级保Pascal双边同det。惯第一竖场为b∂λ，原首剪切多项式保固定y₆非native单位；坏只给λ0本原角，未虚计全部multiple或λ为独立坏条件。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:26:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：Actual first Heegner derivatives in a fixed ring-class tower and at maximal CM orders。同一无界研究p批次，对固定F及任意预定有限多个惯素t，各固定t塔有无穷偶层的真实未扭q首导非零；亦有无穷新基本CM判别式在Hilbert基活。q处非平M角已去，底迹仍是显式Hecke标量乘原底类，未有与p无关的层数上界或全理想类迹非零。完整源稿已逐字收录正式证明。
