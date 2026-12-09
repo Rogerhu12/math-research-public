@@ -45,22 +45,23 @@ jobs:
               p=x['path']
               if re.search(r'2026-11-13-strong-q(106|122|126).*?(accepted|fullflow).*?(manifest|archive)',p) or any(k in p for k in ['retention45-seven','q098-stage-provenance']):
                   print('MANIFEST',x['size'],x['sha'],p)
-          memo={}
+          # The import snapshot is a reachable independent original for all five source members.
+          snapshot='8ef38046e8b04adc6da1093c0730e1fc8747c2c9'
+          subprocess.check_call(['git','fetch','-q','--depth=1','--no-tags','--filter=blob:none','origin',snapshot])
+          tsh=subprocess.check_output(['git','rev-parse',snapshot+':'+topic+'notes']).decode().strip()
+          vals=api('/git/trees/'+tsh)
+          assert not vals.get('truncated')
+          old={v['path']:v for v in vals['tree']}
+          print('ALL_ORIGINAL_ARCHIVERS',[(v['path'],v['sha'],v['size']) for v in rows if re.search('archive.*(accepted|fullflow)|(accepted|fullflow).*archive',v['path'].split('/')[-1]) and v['path'].endswith('.py')])
           for target in targets:
               tp=target['path']; stem=tp[:-len('-accepted-ready-extracted.json')]
               if stem.endswith('q098'):stem=stem.replace('q098','q098-m28-newjac-actual-r1')
-              source=stem+'.json.gz'
-              logs=api('/commits?path='+topic+source+'&per_page=20')
-              print('HISTORY',source,[(item['sha'],item['commit']['message'].splitlines()[0][:95]) for item in logs])
-              for h in (logs[:3]+logs[-1:]):
-                  for sha in [h['sha']]+[p['sha'] for p in h['parents'][:1]]:
-                      if sha not in memo:
-                          subprocess.check_call(['git','fetch','-q','--depth=1','--no-tags','--filter=blob:none','origin',sha],stderr=subprocess.DEVNULL)
-                          tsh=subprocess.check_output(['git','rev-parse',sha+':'+topic+'notes']).decode().strip()
-                          vals=api('/git/trees/'+tsh)
-                          assert not vals.get('truncated')
-                          memo[sha]={v['path']:v for v in vals['tree']}
-                      tree=memo[sha];aa=tree.get(source.split('/')[-1],{});bb=tree.get(tp.split('/')[-1],{})
-                      if aa and bb:
-                          print('COEXIST',sha,source,aa['size'],aa['sha'],tp,bb['size'],bb['sha'],bb['sha']==target['sha'])
+              pp=stem+'.json.gz';a=old[pp.split('/')[-1]];b=old[tp.split('/')[-1]]
+              print('SNAPSHOT_PAIR',snapshot,pp,a['size'],a['sha'],tp,b['size'],b['sha'],b['sha']==target['sha'])
+          for path in ['computations/strong_archive_accepted_fullflow_actual_v2.py']:
+              a=paths[path]
+              assert a['size']<100000
+              import base64,hashlib
+              obj=api('/git/blobs/'+a['sha']);b=base64.b64decode(obj['content'])
+              print('PRODUCER',path,len(b),a['sha'],hashlib.sha256(b).hexdigest())
           PY
