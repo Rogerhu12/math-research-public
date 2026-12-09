@@ -1,0 +1,8 @@
+{
+  "source_commit": "1022ca5c874290507668043ddb4cfa1077479fd8",
+  "retained_current_manifest": "results/runs/48295360203/extension-1-H080-return310-eleven-steps-13-tiles-preserved-M20-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3037,
+  "tracked_directory_before_bytes": 199973228,
+  "registry_sha256": "43a3ef3f2c9f830696ca7e9ac2f018d469dc1ba131379eb86ccced0acf7deaad"
+}
