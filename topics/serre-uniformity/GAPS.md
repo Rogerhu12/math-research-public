@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants**（已证明）：[完整证明](results/R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants.md)。整原J、真实二除三次域F为signature(1,1)，且规范T真ordinary unit（含2唯一place或v₂J>8）时，T=±ε^n的指数|n|有有效绝对界，故H≪R_F。以λ⁶=(ε₂/ε₃)^(2n)和两个复对数直接控制log n，再用3h(T)=|n|R_F=H+O1消R，去掉此前logR_F。原period全实际层N/d_T≪R_F+logd_T中，d_T≤N^(log2/log41)使后项可吸，得N/d_T≪R_F、h_FN/d_T≪√Δlog²Δ、Δ≫(N/d_T)²/log⁴N；单素幂或有界真实商域次数遂将log⁶改为log⁴。一般dyadic S-unit、totally real及非整分支未擅自套用，regulator任大仍保留。
+
 **R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound**（已证明）：[完整证明](results/R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound.md)。对原全部实际层积N与任变不可约二除三次域F，规范T满足Norm T=−1、J=256(T+1)³/T²、3h(T)=H+O1；在2外(T)=a^N且a只由实际pole给定，m=ord[a]|gcd(N,h_S)。加入a^m生成元的真实对数格以covol R_S logD/(N/m)重选基，得arch及任固定target接近≤C H(mR_S/N)logN，无额外logΔ或logH损失。任何正比例接近强N≪h_FR_F logN，故非整原Δ_F≫N²/log⁶N，涵盖全部混合已达层；整J给Δ_F≫εN^(2−ε)，单素幂保log⁶。S₃情形a的三共轭在真实S-class群内生成标准(Z/m)²且范数至二次子域为零，m²|h_L。有限处Σ只依target不含变动Δ；选T cubic最小残数度把1728及所有非零有理2-isogeny target的q代价一律降为q，mR_S≤N^(τ+o1)时其shifted numerator几乎全部高度在q>N^((1−τ)/2−ε)；一般target保最小f=1/3窗口，c0可选原F的degree-one位。允许class或regulator大、全部高度落大素窗的余支继续保留，不把判别式增长当绝对排除。
 
 此前完整页面保存在[2026-12-08-GAPS-before-odd_pole_group.md](notes/2026-12-08-GAPS-before-odd_pole_group.md)；未付量词均保留。
