@@ -443,3 +443,5 @@
 - [整帽带符号Gauss测度与两个空间通量](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。只用真空间边、边法向和圆周末导数即确定法向高度的全部有符号曲率矩，给正负曲率预算及整盘约束。
 
 - [新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。
+
+- [80/256全时法管封闭、短截段的真焦反例与各向异性半步的有向能量改善](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。

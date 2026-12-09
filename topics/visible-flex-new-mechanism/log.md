@@ -406,3 +406,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 20:34 UTC：[新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。 为后继import修正纯m的极点求值，已完成行此后即时落独立JSON；原run/source回执不改。
 
 - 2026-12-09 20:39 UTC Γ20整圈8192有向角胞全部过，真Gauss度−1；正法向半球有符号曲率精确2π。实际四步帽冻结角流测试独立log.14547706。见[有向法球度](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)与[真角图四步](results/R940-an-arclength-clock-reduces-the-complete-fixed-latitude-disk-metric-to-a-normal-speed-and-one-periodic-shear.md)；工件16333114143/16330763667。
+
+- 2026-12-09 20:40 UTC　[80/256完整法管与独立变形](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48399395085最后32804次焦访问零余；48399520162严排短截段；48397532350证新半步能量比降>.00339855766。
