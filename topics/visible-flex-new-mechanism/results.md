@@ -31,3 +31,5 @@
 - [900个真正局部世界控在相同闭环上恢复独立焦与双号法球门](results/R940-moving-quadratic-world-patches-recover-the-independent-both-sided-torus-contacts-before-the-harmonic-material-registration.md)。同物重新计价面积、共同度量和双签，另存起始世界共形释放的实际直径比。
 
 - [有五个共同真根与整管、全偶谱的三转号闭球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)。独立两岛相位，尾与68个余模均有向闭合。
+
+- [同一900控实体的精确正材料图与真运动](results/R940-the-material-harmonic-lifts-of-the-returned-physical-torus-have-an-integer-determinant-test-and-an-independent-two-period-and-area-linearization.md)。24080时空胞全正；17个同标端点同时隔离反解，若末管达标，则两号材料幅严格大于 .30217150/.46448620 倍初径上界，像改变绝对大于 .08458872749。完整度量尚差约 .411。
