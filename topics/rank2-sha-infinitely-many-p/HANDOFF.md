@@ -21,3 +21,9 @@
 以完成 Kronecker 核构造保留原全部旧角色的固定有限阶分布，反全纯三导恢复原 $D^2G$。若单个复分布同时满足所有原 isogeny 迹及完整旧频率支持，其 Fourier 系数唯一；实际比较除点值仍有 $3m\log p/2+O(1)$ 高度，含 étale 侧 $Z$ 分母的真实支付。其谱支撑在五次理想、径向为 $L(E,5w-2)$，与真正五乘积的双极不同；逐塔迹与低高度本身尚不能产生所需单一全局分布。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
 
 实际同步：2026-12-09 15:42:02 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **18207a2f37f64ec3e6dcfc4f5c30fd95352989e4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1544补证：原坏条件在全部混合 Fourier 层上的联合整性测度
+
+将原五因子定义在同一全混合 residue 系统，若某 ordinary 标记的原 $h_p\ge4$，则每个混合层和每个索引在该位都整。完整 gcd 分层及自由变量计数支付非单位、零格和 $p\mid\varphi(Q)$，未除去未付的辅助群阶。任固定辅助单位格的有界性反过来已等价原坏条件，其真实两类 Euler 在极点均非零。这给共同的多素数算术测度；复有限阶极限仍继续构造。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
+实际同步：2026-12-09 15:42:05 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **22657b20c1316b447bff70e19fe3f70e86780e59**；相对前次已读提交，根 README 与本课题 README diff 均为空。
