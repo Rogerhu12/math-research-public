@@ -1,4 +1,4 @@
-name: Larger 6b811939 short-window actual static feasible designs
+name: Larger 6b811939 two-sided short-window actual static feasible designs
 on:
   workflow_dispatch:
   push:
@@ -16,13 +16,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Restore complete pure source and run both original physical designs
+      - name: Restore complete pure source and run all three original physical designs
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          oid="e0a062dba2281a31a5ddee01910d4a1f25587434"
+          oid="fc97bdad38188bbfdb63e2c24cf266959b0ac25c"
           raw=base64.b64decode(subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,"--jq",".content"]))
           assert len(raw)<100000
           assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
@@ -44,7 +44,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-short-static-feasible-original-budgets
+          name: actual-bidirectional-static-feasible-original-budgets
           path: |
             ${{ runner.temp }}/larger-short-static-feasible/complete.log
             ${{ runner.temp }}/larger-short-static-feasible/circle_front/feasible-runtime-*.json
