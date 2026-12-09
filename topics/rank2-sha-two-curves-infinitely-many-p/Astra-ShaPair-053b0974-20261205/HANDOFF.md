@@ -18,13 +18,19 @@ R240（44cf61d1）的固定 Poincaré 扩展四个 mixed logs 模全部 pure log
 
 K 轴 actual Z 中心非零 iff 原 Θ′ 非零；坏时在整个 Selmer 中为零。Nek 的环类非零在 3-good E137/E73 付竖 ordinary H¹=0。X_N 每块为 (R/v^(2a))²，原实际全局类竖阶 j=½len(X_N)−k_N≥dim VpSha，k_N≥2；非零 primitive 首项仍可能纯 Sha。数学提交 61ff719603c5a67c468368bd2deff2d872ee554f；正常 rebase 后推送 head b153f701948bd93d88acf75146c592513cda644d，issue85 回执 7562817682。本次仅整理 §11 标题/粗体排版，不改证明。
 
-## R57.252：实际 Pfaffian section 与真正局部行
+## R57.252（616d80b3）：实际 Pfaffian section 与真正局部行
 
 [完整证明](results/R57-two-hundred-fifty-second-supplement-the-actual-pfaffian-section-and-its-ordinary-localization-row.md)。同一 A=L[[T,v]] 复形的 shifted alternating duality 给奇阶 D；两个真实局部条件各扣一次 singular index，故 char X_o=(g B_e)²。引用已发 R251 的完整 plane equality，而不重做主猜想；实际 Z 为 maximal Pfaffian vector 乘单位。完整 axis Tor 项保留，不能以原始全局生成元的中心取值代替轴上的原始生成元。
 
 用 ordinary 偶阶矩阵 D_o 和 actual finite row λ，真全局类为 u(Pfadj(D_o)λᵗ,Pf(D_o))；竖块 d_i=2a_i 时 k_N=max(d_i−val λ_i)。minus coefficient lattice 降到 z=v²；退化 coefficient pairing 通过 acyclic donor 在 ordinary complexes 上仍 perfect。λ=λ_E+vλ_B；对原 strict x，λ_B(x)=k_b^−1 r_w(Art b_w^0(x))，补了完整归一 cochain/Brauer reciprocity 证明。
 
-四阶模型 D12=D34=T、D14=D23=v²，λ=(κv,1,0,0)，给 Pfadjλ=(-T,κvT,v²,κv³)。即使 λ_B 在 strict MW 方向非零，竖首项仍纯 excess；这只是满足已列形式条件的模型，不是原曲线反例。原 infinite-p NV 或 independent whole-Selmer bound 继续缺，不能停在局部首 jet 非零上。root 全文与矩阵/局部三角/下降已核。R242 固定 1-motive 草稿未登记；第一层 equivariant GS 新稿待完整审，不冒充已证输入。
+四阶模型 D12=D34=T、D14=D23=v²，λ=(κv,1,0,0)，给 Pfadjλ=(-T,κvT,v²,κv³)。即使 λ_B 在 strict MW 方向非零，竖首项仍纯 excess；这只是满足已列形式条件的模型，不是原曲线反例。原 infinite-p NV 或 independent whole-Selmer bound 继续缺，不能停在局部首 jet 非零上。root 全文与矩阵/局部三角/下降已核；issue85回执7563073914。R242 固定 1-motive 草稿未登记；第一层 equivariant GS 已完成下节R253；固定self-Poincaré严格塔稿待最终登记。
+
+## R57.253：两原 strict 特征与第一层非分歧 pro-p 塔
+
+[完整证明](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md)。对固定 A=E137×E219、F_p=Qi(A[p])，所有充分大 p（split/inert 同时），任一原 whole primary 无限都迫 F_p 上全不分歧、且 2,3,73,137,p 上方全裂的最大 pro-p 群 H_p 无限。真正 residual strict 下界 dχ+dχδ≥2+b+b′；relative H² 注入 compact H² 控制各角色 relation；finite group algebra 的带权累积 Hilbert 不等式自含证明，不丢非 strict filtration 项。
+
+split 的单位 Frob 模±1阶 m≥4：有理全2-torsion使实部奇，若m3则(a±1)²=3B²矛盾，故去掉全部密度例外。惯性用 Fp²、cyclo=χ^(p+1)，额外对偶不变项只在高权。Annals172 DD Th1.4 的全 p-parity 原文已核（并接R157先权），没有偷换ordinary配对。无限 p 的 H_p 有限仍无独立证明；类群有限不等于非交换塔有限。
 
 ## Source78 实际同步与全部差异
 

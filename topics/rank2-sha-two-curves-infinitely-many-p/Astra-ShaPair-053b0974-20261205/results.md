@@ -184,3 +184,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.252 — the actual Pfaffian section and its ordinary localization row
 
 [Full proof](results/R57-two-hundred-fifty-second-supplement-the-actual-pfaffian-section-and-its-ordinary-localization-row.md). The exact two localization triangles give both copies of the singular index. With the registered full-plane equality of R57.251, the actual geometric class is the signed maximal-Pfaffian vector up to a unit. An even ordinary presentation gives the same class as \(u(\operatorname{Pfadj}(D_o)\lambda^t,\operatorname{Pf}(D_o))\) with the genuine finite localization row. The complex descends in \(v^2\), and its first odd local row is computed by normalized donor cochains and Brauer reciprocity. A fully displayed matrix example retains a nonzero first higher Mordell–Weil reading while its vertical leading term is pure excess; no original-prime nonvanishing is inferred.
+
+## R57.253 — the first division field and two original strict characters
+
+[Full proof](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md). For every sufficiently large study prime of either type, an infinite whole primary for either original curve forces an infinite S-split everywhere-unramified pro-p group over the common first division field. The proof includes the genuine relative relation bound, a weighted finite-group-algebra inequality, the exact ordinary Frobenius order exclusion, and the inert-character calculation. No independent finiteness statement for that tower is proved.

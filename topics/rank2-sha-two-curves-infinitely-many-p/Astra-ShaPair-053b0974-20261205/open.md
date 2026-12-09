@@ -199,3 +199,7 @@ The fully calibrated N=Q√−3 class is nonzero on the transverse axis and yiel
 ### R57.252: the remaining arithmetic content of the actual row
 
 The whole-plane geometric section and its exact ordinary row are now identified. This still does not control the projection of the row on the highest vertical elementary blocks. Even nonzero \(\lambda_B(P^{\rm Br})\) is insufficient in the displayed compatible matrix model: its first contribution can occur after the pure-Sha leading term. A genuinely independent ordinary Selmer bound, or a theorem on the actual leading coefficient and its Mordell–Weil projection, remains necessary for infinitely many original study primes. The normalized cup formula is a local cohomological logarithm; it has not been shown to come from a fixed algebraic point.
+
+### R57.253: an independent bound for the first nonabelian tower is still missing
+
+For all sufficiently large split or inert p, even one infinite original whole primary forces the S-split unramified pro-p tower of Q(i)(E137[p],E219[p]) to be infinite. This supplies no contradiction without an independent arithmetic finiteness theorem. Class-field finiteness controls the abelianization only. The weighted relation calculation must not be treated as a supply of successful study primes.

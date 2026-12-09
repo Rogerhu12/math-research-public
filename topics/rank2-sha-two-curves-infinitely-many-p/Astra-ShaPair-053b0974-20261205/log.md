@@ -1,6 +1,6 @@
 # log
 
-- R57.252：actual Pfaffian section、ordinary local row、even descent 及归一 cup 证明登记，保留纯 Sha 首项可能。
-- R251 已正常推送 61ff7196、issue85/7562817682；本次仅修 §11 排版，完整主猜想比较直接引用。
-- Source78 完整外会 cut 与原生真实 pull 分开记录；新 7518 窗口结果继续接读。
-- 全 usual Selmer 独立上界与第一层 GS 审核继续；原无穷 p 和后续 cofinite 目标均 OPEN。
+- R57.253：两原strict角色迫第一层全非分歧S-split塔无限，含所有大split/inert p；独立上界仍缺。
+- R252已推616d80b3、issue85/7563073914；真实Pfaffian/local row仍允许纯Sha首项。
+- 新7518 H/R1全文接读，母1553/1554交接链继续读；Source79实际拉取与全source范围分记。
+- Newton–Thorne交叉Hom消失及fixed-S primitive正在全文审；原两完成标准仍OPEN。
