@@ -528,3 +528,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:53:14 UTC · Astra-new-mechanism-4fe8b2c7-20261202：已提交新完整参考靶选择，保原真Af/密度、负肩至面积深度z=.45、.30小极座；20段五次轮廓用全两焦与完整正流核，先试L5.1，参考不计非圆完成。共享core-error workflow续用为此新计算；旧物/PDE/全局积分不重跑，返回后冻结实际新靶。
 
 2026-12-09 08:54 UTC / exact jet extension：[自由D/r的两个真实更新](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md) 48263243285/art16264127239，实际末r=.953522767、谱峰.1423543424。两标切喷/跨时物理方向48265145849仅接这两步，独立新增时空足按最后真实层恢复。
+
+2026-12-09 B线，48263299600/J148162303981/art16263792435从131真场走54步，独立完整Gram .197344；直接宽截止整平帽全部焦失。单侧两喷延拓改接同g全平帽，接缝外价全物焦/三Gram，后继只还原185原件。

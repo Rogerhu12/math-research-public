@@ -99,3 +99,4 @@
 - [R940：59/92完整径向靶违反严格腰通量，所有r≥.4被排除](results/R940-the-fifty-ninth-complete-radial-target-violates-a-directed-whole-waist-codazzi-flux-bound.md)：复用真Af，仅新增896短径胞；指定腰任务r>.61998，改靶后保留实际物初值。
 
 - [初径自由后两个真三维/共同张量步](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，新r=.953522767、有限谱峰.142354343；[纯物理双时间射线与固定位置标的切喷释放](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)。
+- [185物同一冻结g及两喷单侧整帽接法](results/R940-a-bounded-one-sided-quadratic-extension-sews-a-prescribed-metric-disk-to-an-existing-C2-world-without-differentiating-edge-curvature.md)，新物/配准独立恢复，保精确平帽继续全场三Gram。
