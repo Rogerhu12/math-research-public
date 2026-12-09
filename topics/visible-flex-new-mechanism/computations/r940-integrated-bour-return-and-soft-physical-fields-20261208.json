@@ -1,5 +1,5 @@
 {
- "entry": "positive_aligned_rational_pairs.py",
+ "entry": "rational_area_and_registered_endpoint_proof.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -792,21 +792,39 @@
   "positive_aligned_rational_pairs.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_interpolate_positive_aligned_torus_pairs_and_correct_each_actual_world_bow_while_repricing_the_entire_initial_metric_and_tube.py",
    "8618bd5a608a0221d5617bdd7f67607cdbe9fbc3"
+  ],
+  "rational_area_and_registered_endpoint_proof.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_positive_raw_area_at_every_rational_torus_time_and_enclose_the_two_true_registered_endpoint_strain_ratios.py",
+   "05428b85c75655e8e1ef512b5de729e94f808b0e"
+  ],
+  "certify_complete_areas_and_material_motion.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_both_true_endpoint_areas_and_the_two_similarity_normalized_motions_of_the_direct_cartesian_torus.py",
+   "c8e16032763d4ade52b673649a37387ce5fe9231"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Real physical corrections on 208 positive rational neighboring pairs in the moving material and world frame, independent knot and interior prices",
+ "subject": "Exact four-family time coverage of the area normalization, full endpoint tangent planes and material-relative endpoint obstructions",
  "additional_previous": [
   [
    16261019652,
    "d4008be2e00ce7f41914ce6ffc75046d50627cb9ee84e249b4c24d3e6ff51122"
+  ],
+  [
+   16262256259,
+   "b69d0c64116714e2caa566725e4d60105abe4c83807966358065f4c3499ed14b"
+  ],
+  [
+   16259048135,
+   "b888fef0fb473465c6e35361be1770531c738d4b7b872a387114c2fd3ebeac60"
   ]
  ],
  "restore_members": [
   "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz",
-  "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz"
+  "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz",
+  "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
+  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json"
  ]
 }
