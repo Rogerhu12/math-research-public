@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并控制剩余完整主部。**两个目标均未完成，持续研究。** 局部条件取通常Kummer像。
 
-root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目标；literature推进两个真实Mellin的完整二阶系数；global依根18专职全局文献、量词、缺口及跨会协调。[截至161交接](notes/handoff-through-the-two-original-class-endpoints-161-20261209.md)保留全部早期归档、引文和提交；[完整结果索引](results.md)；[准确缺口](open.md)。新结论在results/，旧122–134 proofs路径保留。
+root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目标；literature推进两个真实Mellin的完整二阶系数；global依根18专职全局文献、量词、缺口及跨会协调。[截至162交接](notes/handoff-through-the-critical-hankel-test-162-20261209.md)保留全部早期归档、引文和提交；[完整结果索引](results.md)；[准确缺口](open.md)。新结论在results/，旧122–134 proofs路径保留。
 
 ## 文献与来源
 
@@ -22,21 +22,19 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 
 ## 最近结论与精确接口
 
-143–150：完整étale Mellin、Lang两网格、G0差Dq及原old标rigidification均已付。146要求一套与研究p无关的正密度q集，使差的固定次幂落固定unit与固定A Frobenius的有限候选；仍缺真实余项。148–150以真d=1整单位比将两原T²写为同ordinary同调线的固定闭cycles坐标，同48(p+1) scalar矩阵完整读数、219保1/2。
+143–154完整étale Mellin、原差、同调cycles、整数壳及所有坏估值尾均已登记，细节、证据和旧规范见截至162归档，不重做。原source raw radial=JB·f32；原target留平凡old块，外形相同不等于scalar相等。
 
-151–154：完整96(q+1)原整数壳保四色及全部Lang符号，按原r拆成K′=Q√−219真Normθ=AB二元theta卷积；全部2/3/73非单位及估值尾、原q-local Fourier和坏系数皆付。source整个raw radial=JB·f32(X^(219q))，target=Cφ(VqE−Vq²E)，不能以同theta外形或尚未投影推出scalar相等。153完整Qp二阶primitive匹配CLS原H″(p)；cochain障碍已exact，待其指定原值无穷p非零。公式、规范及所有提交在157归档和结果索引，直接引用不重做。
+155完整原Robert reverse一次log积分、156同F=Q√219完整Hilbert joint系数及158真5/11全部shift已付，未推出指定原scalar非零。157每个primitive有限角色非零、两d同层Qbar独立；第一层2+s≤vR<∞，v≤3充分，不以有限层代完整导数。
 
-155–159的全部完整证明、旧period及局部条件在上述归档和[结果索引](results.md)，直接引用。155原Robert函数的真reverse一次log积分满足ord B≥1+通常Sha corank；157每个primitive有限角色和及两d同层Qbar线性独立已付，第一层R有2+s≤vR<∞，v≤3即有限。有限角色非零不排完整指定导数相消。
+159真反中心二维F∈m^(1+s)、F=ZG、G∈m^s；真usual strict核和所有local消因子已付。critical E21/E32非零、v≥1+s，任一v≤2充分；R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴。仍缺跨p上界。
 
-156同F=Q√219整群环Hilbert joint系数给完整source/target两测试，保p-Sylow、96ideals/ratio及全部旧2/3/73标；完整差尚未消。158真5/11理想shift保全部非单位尾，source各非平凡class×dyadic块为JB·f32/6；target留平凡old块。共同1⊕χ−219仍在，rankzero参考不等于原scalar非零。
+160两原reverse B′同零于同level32 critical plus符号的χ137/χ876二阶矩；LLZ系数4Ωp u B′、全symbol非零及旧2平移均付。E1 rankzero令未扭矩=1，Theta转置给同伴权一次log/z路径，指定两读数可仍同时零。
 
-159真反中心二维F∈m^(1+s)、F=ZG、G∈m^s；Kataoka真X_S方阵det与原usual strict核注入、完整shifted-local消因子已付。两critical值E21/E32非零且v≥1+s，任一v≤2足够；第一层R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴。没有跨p上界，尚可研究G常数或任一一次jet。
-
-160两原reverse B′同零于同level32临界plus符号的χ137/χ876全二阶矩；AH切向2、LLZ二阶4Ωp u B′、真实全symbol非零及旧2 quarter-translation/最小level均付。E1 rankzero把未扭矩固定为1；Theta转置给同伴权的一次log/z路径，指定两读数可仍同时零。
-
-161原整理想类为P^(t_u+t_v)、P^(t_u−t_v)，完整十六projector是U,V,W矩阵，U=JB/3；两个dyadic块各半。TYZ真实CM四类f=(3,−1,−1,−1)，三个非平凡toric周期均4，quartic完整L等genus参考非零。其原角一阶未被中央值决定；χ/f joint mark恢复U但仍含trivial类。原q157真U=2,V=0,W=11，不误换scalar。
+161原双理想类P^(t_u+t_v)、P^(t_u−t_v)给十六projector的U,V,W矩阵，U=JB/3。TYZ原f=(3,−1,−1,−1)，三个非平凡toric周期均4，其quartic完整中央L等genus参考非零。原角首项尚未决定；q157的U2,V0,W11。
 
 162：[完整证明](results/R57-one-hundred-sixty-second-supplement-a-nonsingular-pair-of-original-critical-cusp-period-tests.md)。162：同一个真实critical cusp二阶泛函L，四真平移1,A=R137,B=R876,AB的Hankel矩阵全项算明；两个原行的指定(A,B)块为[[160,t],[t,1280]]。原t=L(R120012Φ)由E30003的Tunnell精确480/272计数及Agboola–LLZ保证非零。p≡5mod8时det=2·320²−t²在Qp非零；若原x=y=0，全H仍rank4。四真Hecke线由T5/T13分别投影；按product character逐列重排的数组却可rank2，故不把两个不同rank混同。不主张符号的Qp规范为p整单位，也未得原x或y非零。
+
+[163完整证明](results/R57-one-hundred-sixty-third-supplement-the-two-genuine-ordinary-projections-of-the-original-angular-brandt-transfer.md)：163：真非回溯Brandt Uq两简单CM支特征值λ[2a]²；原两端矩阵各秩一，zero-to-reference首项λU/(λ−λ′)，zero-to-zero二阶λU²/[16(λ−λ′)²]。对立diamond的真toric读数在A=(O/pᵉ)[T]/T³逐项匹配；原P0/P1首项U/[16(λ−λ′)]，参考P2/P1首项(W−V)/[32(λ−λ′)]，不混两者。raw q157二阶minor=2，保两支和余sector；未得原U无穷p非零。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
@@ -60,6 +58,6 @@ native最近2026-12-09 04:28:35 UTC重试仍不可用、pwd未执行；恢复优
 
 162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: f1348777066821b83b2032e9e3210bbe3e052c1d
-- api_fallback_checked_utc: 2026-12-09 04:31:05 UTC
+- api_fallback_checked_commit: c2518515de7f25a8b0849d805cb00c050d116d39
+- api_fallback_checked_utc: 2026-12-09 04:33:25 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
