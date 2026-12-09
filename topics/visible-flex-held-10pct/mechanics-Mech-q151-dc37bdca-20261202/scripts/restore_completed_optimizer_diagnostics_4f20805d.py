@@ -45,7 +45,9 @@ def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", me
 
 def main():
     import os
-    if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures"):
+    if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures",
+                                  "receive-H040-soft270-pure-JSON-from-original-532-archive",
+                                  "receive-rules-R25-JSON-from-original-successful-archive"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
     from restore_original_H080_fixed_free_native_cycle_location_4f20805d import run as restore_h080_fixed_free_native_cycle

@@ -33,3 +33,9 @@ H080自由50°530、H020软295°526、H080软同步657的518，以及265°522、
 本批master四项均有独立job JSON。H040新policy/helper/worker/reader及未绑定未来模板共八件来自已审1c548eb8…；实际物理起点仍527的42步和i42/1771。既有科学记录不重算，新提议的真实数组/模型证据另存完整归档，纯读按真实端点校验。H060三件来自0430de57…，先精确获取528固定Git证据，再调用原完整构造并保存A/W/H0观察；任何原矩阵hash不符仍按原检查停止。
 
 H080软同步657的纯读计划绑定518实际档b21e1739…；软275°纯读绑定519实际档85795675…并保留original_manifest=null。均为原读取器，CLI仍为--plan/--plan-sha256/--grid-dir/--out，不新增积分或平衡。两项实际执行号将在本批工作流产生后登记。
+
+## 538原字节交付
+
+当前master只有两项交付任务，入口 `scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py`（9381 B，SHA256 `6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4`）。两个独立plan/job明确原run/job/source/attempt、Step7/10/11/12结论与官方ZIP身份；脚本运行时重核这些条件，原ZIP解压后每件完整UTF8 JSON均须小于100000 B。输出保留原字节、路径和新交付来源单，不运行原数值读取器、不拼接文本片段。H040输出位于original_532_reader，R25位于original_R25_reader。原成员SHA在实际取回后测量，不预填。
+
+两个准确非数值CASE可早退Step6；其他CASE及已有源码恢复次序保持。原作业失败只发生在小文件提交步骤，不据此重跑已完成的读取或物理计算。537四项实际身份见RUN_LOG；其master固定于0a525079b7afa9ec5786033477fac1d4853b0159。

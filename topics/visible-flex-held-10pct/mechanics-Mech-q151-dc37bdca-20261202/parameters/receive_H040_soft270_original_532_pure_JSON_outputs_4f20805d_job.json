@@ -1,0 +1,14 @@
+{
+  "name": "receive-H040-soft270-pure-JSON-from-original-532-archive",
+  "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H040_soft270_original_532_pure_JSON_outputs_4f20805d.json",
+    "--plan-sha256",
+    "71ad3c48a15b053a4e73c8f481d1e325d009631378aaf06034c98a019969b1be",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

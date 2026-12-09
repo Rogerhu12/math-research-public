@@ -241,7 +241,9 @@ def restore_catalog_locations(task):
     return len(pending)
 
 def main():
-    if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures"):
+    if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures",
+                                  "receive-H040-soft270-pure-JSON-from-original-532-archive",
+                                  "receive-rules-R25-JSON-from-original-successful-archive"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
     from restore_registered_historical_reception_sources_4f20805d import run as restore_registered_historical_sources
