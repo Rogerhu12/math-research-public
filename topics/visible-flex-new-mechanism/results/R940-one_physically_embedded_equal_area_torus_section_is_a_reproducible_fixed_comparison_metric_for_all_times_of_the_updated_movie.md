@@ -340,3 +340,22 @@ We added spatial coordinates from the three previously unresolved slabs to the g
 At the third step the half gain had a sampled geometric ratio above $1.00054697$ with its own directed initial diameter and was rejected. The accepted quarter gain gives $D_0<2.570305626779$, signed material motions above $0.31416831D_0$ and $0.58008816D_0$, and absolute image motion above $0.21036386269$. Full tube and directed harmonic integrals on this changed object require its own verification.
 
 [Directions, all tested gains and three integer control tables](https://github.com/Rogerhu12/math-research-public/actions/runs/48400944131), job 148650162432, trigger 9442df0ecdf95a8863b2fb0494728cbdeba7ae3e, source 4ab13255db39398944ec412ce5fb5aee51b45396, anisotropic and signed-motion kernel cbb0d49f14035009be2b66f4e7cba0635e9b0afe, artifact 16333964315, 76855 bytes, SHA-256 e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66.
+
+### The complete marked period matrix and a spatially quadratic world step
+
+On the accepted sequence of three world updates, directed integration gives the true $(11,12)$ energy ratio in $[1.18725602008,1.18725884582]$. The further decrease from the proved thick half-step torus is greater than $0.00314183306$. The marked matrices of sections 120 and 0 force common relative error above $0.08698238837$ under every continuous identity registration. The frozen embedded target at section 0 requires more than $0.17145265596$. The physical cover on this object made 73,767,031 separated-pair visits with zero remaining and 2,664,694 focal visits, with 66,781 unresolved addresses on slabs 0, 1, 2, 207, 227, 230, 231 and 331. Its global reach remains open at this stage.
+
+[Directed energies and independent continuous geometric cover of the three-step torus](https://github.com/Rogerhu12/math-research-public/actions/runs/48404164339), job 148661717513, trigger 7040d8c9a6e9af6b8c3744d8162e1c6f698062bb, artifact 16336006485, 294524 bytes, SHA-256 669301310f79d1a0b77cdb89d8c30e0315d5f2184aa215e9a904e133b24e929e.
+
+The next physical step used five affine and eighteen spatially quadratic displacements of the original integer spline controls at each training time. All controls at a given time share one coefficient vector over the whole surface. The search includes the two marked harmonic periods and their off-diagonal term through energies of fixed directions and extremal generalized eigendirections. Repricing uses the full harmonic matrices, both true endpoint motion signs, the changed physical diameter and held-out tube contacts.
+
+| Gain | Held fixed-target peak | Held tube ratio with own diameter | Maximum measured two-time Hodge log ratio |
+|---:|---:|---:|---:|
+| Parent | 0.391588484 | 0.999274787 | 0.176004277 |
+| $1/2$ | 0.378490181 | 1.005099585 | 0.173114012 |
+| $1/4$ | 0.384428632 | 1.000844533 | 0.173694427 |
+| $1/8$ | 0.388002310 | 0.999037305 | 0.174848808 |
+
+Only the last of these three proposed gains passed all held tests. It reduced the $(11,12)$ log difference from $0.17159409064$ to $0.17098747607$ on this finer harmonic integration grid. Its own directed endpoint proof gives $D_0<2.570402341213$, both motion bounds above $0.31416101838D_0$ and $0.58005876765D_0$, and absolute image motion above $0.210984225635$. The continuous tube and directed energies of this new object are priced independently.
+
+[All six actual trial worlds, complete sampled Hodge matrices and signed endpoints](https://github.com/Rogerhu12/math-research-public/actions/runs/48404066162), job 148661384864, trigger bb43d8078676804d7e3d162fca436489916d490c, artifact 16336715014, 78847 bytes, SHA-256 4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87.

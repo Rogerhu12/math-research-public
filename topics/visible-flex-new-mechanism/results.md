@@ -455,3 +455,5 @@
 - [真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
 
 - [全管半步之后的三个真实世界更新](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，同一加密表三Gram、调和能量差及自有初径双宏。
+
+- [三步末物的严格Hodge与二十三个空间物控后的同物有向运动幅度](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。

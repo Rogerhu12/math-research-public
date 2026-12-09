@@ -416,3 +416,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 20:56 UTC：[真正固定β的两次非线性精化](results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。 后继只恢复末件，不重已算前续；块Jac先独验。
 
 - 2026-12-09 21:00 UTC　[三个各向异性实物步](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48400944131接受1/4、1/2、1/4，独有初径和signed双证。续真实全2H空间二次物bb43d807；7040d8c9付当前末物整管。
+
+- 2026-12-09 21:32 UTC　[整Hodge与空间物控](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48404164339确认真能量比降>.003141833；48404066162的1/8增量验收，两个大步实超焦。786443b1、22f6f8df接其正材图、真实管与积分。
