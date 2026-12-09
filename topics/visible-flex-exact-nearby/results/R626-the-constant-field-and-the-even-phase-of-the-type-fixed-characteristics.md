@@ -177,3 +177,47 @@ For a numerical criterion, take \(0<\delta_0\le1\), \(r_0>7\delta_0\), and requi
 Set \(\delta_n=2^{-n}\delta_0,\ r_{n+1}=r_n-3\delta_n,\ z_n=4\cdot3.61 E_n/\delta_n^2\). Then \(z_0\le1/2,\ z_{n+1}\le z_n^2\), which guarantees the preceding smallness and inverse gates. The sum of the individual upper shift bounds on either chart is at most \(1.227\,\delta_0/(4\cdot3.61)<.086\,\delta_0\), using \(z_n\le1/2\) and \(\sum\delta_n=2\delta_0\). Hence the forward chart compositions converge analytically on the original label strip \(r_0-7\delta_0\). Their real derivatives remain positive: the sum of the southern derivative errors is at most \(1.805/(4\cdot3.61)\) since \(\sum 2^{-2^n}<1\); the northern sum is at most twice this by \(|\epsilon'|<1\) on the real axis. Real inversion and passage to the limit in the two maps give the exact conjugated half-returns \(R_{\pm T}\). Once such a conjugacy exists, the selected \(a_*\) is unique in the pointwise bracket: in this chart every different \(a\) gives a lift uniformly strictly above or below the irrational rigid rotation.
 
 For a field family satisfying these gates on common domains with uniform margins, continuity of rotation and the uniqueness just proved give continuous selection of the real constant by compactness of its bracket. The chart iterations converge uniformly on smaller strips, so the normalized charts vary continuously when the measured input maps do. These are sufficient gates with explicit strip loss. Each new field must supply the real bracket and the full complex Fourier or even residual input; in particular the 1944-element R618 bound on one projected displacement does not supply that Fourier measurement. Propagation of the complete boundary inverse, the compensated phase shift, polar equations, genuine grips and nonlinear geometry remains necessary for an exact physical family.
+
+
+## A finite rotation bracket measured on one unshifted field
+
+Keep a fixed radial metric, its two turns and an increasing southern label \(h\). Only the scalar constant in \(v+a\) varies. Use \(W=W(v)>0,\ Q_0=-wC/\sqrt W,\ z=\sqrt{-w^2K}\) on the negative band and take \(W+2a>0\). Let \(H_\sigma^0(\tau)=h\circ(\phi^0_{S\tau,\sigma})^{-1}\) and \(r_\sigma^0=\partial_XH_\sigma^0/Q_0\). The superscript denotes the *unshifted* field. On the real circle both factors in this ratio are positive. The normalized speeds in \(X=3\theta\) give
+\[
+ (c_\sigma^{X,a}-c_\sigma^{X,0})Q_0
+   =-\sigma\,{6az\over\sqrt W(\sqrt{W+2a}+\sqrt W)} .
+\]
+In particular \(Q_a\partial_a c_-^{X,a}=3z/(W+2a)\) for \(Q_a=-wC/\sqrt{W+2a}\), and \(Q_0\partial_a c_-^{X,a}\) has a different denominator away from \(a=0\). The preceding finite difference follows directly by rationalizing the two square roots. Transport \(H_\sigma^0\) along the **shifted** real trajectory \(X_\sigma^a(\tau)\). Its change between the actual turns is exactly
+\[
+ H_\sigma^0(N,X_\sigma^a(N))-H_\sigma^0(S,X_\sigma^a(S))
+ =-\sigma\,6a\!\int_S^N
+ {z\,r_\sigma^0(\tau,X_\sigma^a(\tau))\over
+  \sqrt W(\sqrt{W+2a}+\sqrt W)}\,d\tau.                    \tag{10}
+\]
+Here and below use the same periodic lifts as in (1). The integrand after the factor \(-\sigma a\) has a fixed sign. No derivative of a shifted characteristic enters this identity.
+
+Write \(L_{\sigma,a}=H_\sigma^0(N) f_\sigma^a h^{-1}\). Its input and output are in the unshifted southern label of *that branch*. Then \(L_{\sigma,0}=I\), and direct composition gives
+\[
+    \widehat F_a=L_{-,a}^{-1}\,\widehat F_0\,L_{+,a}.
+\]
+Suppose \(r_\sigma^0\ge m>0,\ W\le W_*\) on a common real subinterval \(I\) of the negative band and \(\int_I z\,d\tau\ge Z_*>0\). Outside \(I\) only positivity is needed. Set
+\[
+ c_*={12m Z_*\over\sqrt{W_*}(\sqrt{W_*+2a_0}+\sqrt{W_*})}.
+\]
+For \(0<a\le a_0\), (10) bounds both \(L_{+,a}\) and \(L_{-,a}^{-1}\) above by \(I-c_*a/2\). For \(-a_0\le a<0\) each is bounded below by \(I+c_*|a|/2\). If \(\|\widehat F_0-I-2T\|_{\infty,\mathbb R}\le e\), it follows that \(\widehat F_a\le I+2T+e-c_*a\) for \(a>0\) and \(\widehat F_a\ge I+2T-e+c_*|a|\) for \(a<0\). Thus \(e\le c_*a_0\) brackets the prescribed rotation at real endpoints \(\pm e/c_*\). Continuity in the physical constant gives an actual parameter with that rotation. This proof prices the two measured feet of just one unshifted scalar at the given metric. It makes no uniform assumption about the Jacobians of the shifted feet.
+
+At R607 the full negative interval has \(m=.7369748,\ W_*<4.426,\ Z_*>.29694\). The first two numbers are the true material-label and real-field bounds; the last follows from (8a) before division by \(W\). For \(|a|\le.01\), the fixed unshifted state is therefore a finite bracket with rate \(c_*>.2963271\) radians per unit of constant. In particular every nonzero constant in that range moves the real rotation off the R607 value in the prescribed direction, by at least \(.2963271|a|/(2\pi)\) cycles. At another field the sufficient test above uses that field's unshifted data. [True negative interval and \(W\)](../notes/2026-12-08-e68bc6c3-R607-all-interior-material-propagation.md) · [Real labels and optical length](../notes/2026-12-09-e68bc6c3-R617-material-slice-jost-shear.md)
+
+There is also a common complex estimate on the measured R607 state. At each \(\tau\) use the unshifted holomorphic coordinate \(u=H_\sigma^0(\tau,X)\). At the northern turn this is the true northern label up to a real translation. Its inverse curvature map has derivative modulus below 1.292846 on normalized width .00084. Transporting curvature angles backwards from the north costs \(e^{.267336}\) in ordinate. Consequently for \(|\Im u|\le.00028\) the corresponding unshifted curvature ordinate at *any* \(\tau\) is less than \(.00028(1.292846)e^{.267336}<.000473\). This fits the full .000475 curvature strip on which \(|r_\sigma^0|<1.739095\). The material angle is in the physical negative-field strip and \(\Re W>.647\) there. This continuation applies to each branch, with the same normalized period and only real endpoint translations. [Curvature transport and the two complex densities](../notes/2026-12-08-e68bc6c3-R617-effective-matching.md) · [Complex material field](../notes/2026-12-08-e68bc6c3-R607-forced-negative-material-to-exterior.md)
+
+In the \(u\) coordinate (10) is an ordinary differential equation with its right side evaluated at \(X=(H_\sigma^0(\tau))^{-1}(u)\). For \(|a|\le.01\) the analytic square roots have positive real part. The denominator has modulus at least \(\sqrt{.647}(\sqrt{.627}+\sqrt{.647})\). The optical leaf satisfies \(f_\tau=2zr_+r_-/(r_++r_-)\ge .7369748z\) on the real axis, and \(1/S_{\rm opt}>.63\). Integrating from \(f=0\) to \(f=S_{\rm opt}\) gives \(\int z<1/(.63\cdot.7369748)\). Hence each forward or reverse unshifted-label flow moves by at most \(d=17.505|a|\), on every initial strip of width less than \(.00028-d\). The bound follows by the first-exit argument for this nonautonomous holomorphic equation. At the anchor \(\widehat F_0=R_{2T}\), so
+\[
+ \|\widehat F_a-I-2T\|_{\infty,\ |\Im u|\le r}\le 35.010|a|,
+ \qquad r+35.010|a|<.00028.                                 \tag{11}
+\]
+Thus the real bracket holds on a finite physical interval while the complex strip is priced according to the size of the selected shift. More generally, with single-leg bound \(d\), unshifted label tube \(R\), and unshifted complex residual of supremum \(E\) there, the same composition costs at most \(E+2d\) on \(r+E+2d<R\).
+
+To use the even Wiener criterion (9) with a *single* full return, put \(E_T(u)=\widehat F_a(u-T)-(u-T)-2T\). The exact reflected return formula preceding (2) gives
+\[
+ \epsilon=(E_T/2)\circ(I+E_T/2)^{-1}.                        \tag{12}
+\]
+Indeed \(u=y-\epsilon(y)\) gives \(E_T(u)=2\epsilon(y)\). If the full return has Wiener error at most \(\delta\) on width \(r>\delta>0\), periodic inverse iteration on width \(r-\delta\) gives the even error at most \(\delta/2\) there. For \(w=- (E_T/2)\circ(I+w)\) the closed ball of radius \(\delta/2\) is invariant and its Lipschitz bound is \(1/e_{\rm nat}<1\) by the remaining width \(\delta/2\), where \(e_{\rm nat}=\exp(1)\). This conversion still requires the stated Wiener measurement or a contour-to-Wiener estimate on a narrower strip. The physical half-map is needed to reconstruct the northern material chart. The finite bracket and (11) concern the type-fixed return; the radial raw load (5), the actual polar equations and the nonlinear closure remain separate.
