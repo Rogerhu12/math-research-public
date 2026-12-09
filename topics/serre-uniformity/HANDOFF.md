@@ -28,4 +28,12 @@ height_recover转任意原E的实际Selmer类与两点桥；不能用Mestre泛�
 
 本地全文检索发现Moon-Black 2612.00111已在2026-12-07完整六幂交域note与实际cubic phase消费者引用；auxiliary_orbits先比对原覆盖，避免重计。height_recover核查2612.02165分裂Kummer密度的指定素集与混合二扭边界。root已核2612.01909v1 §20.3的D_Q为所有root-group平均之和，在本题cubic cuspidal表示上为零，不能给G12；不登记为新增排除。
 
-本地推送前同步：actual git pull --rebase于2026-12-09T19:07:36Z完成，已读origin/main提交d735f8dfec8e40f0242b1ad5345e9272303e43c6；公根/题README blob核对无变。
+本地推送前同步：actual git pull --rebase于2026-12-09T19:20:58.784486+00:00完成，已读origin/main提交0c3c50aa9a73b00a24ba942959463e4814b82a52；公根/题README blob核对无变。
+
+## 新完成：任p≡1(3)的辅助五像
+
+**R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
+
+root亲读Zywina 1508.07660 §1.3/Th1.4的G9生成元和全分类，核所有q（含2/3/5/own p）的相对惯性。auxiliary_orbits另核模11/13同论仅重述旧空支，不登记新覆盖。Moon–Black 2612.00111v2 Lem7.13的2处附加证明有独立反例，未用于此命题，也未声称推翻其奇数level应用。
+
+下一条完整稿为本地two_inert_mestre_selmer.md：任K、至多二选惰性原极点的ordinary伴侣Selmer定位零及strict-U裂正合列；root已全文核，待单独登记推送。global指出旧−2 conic点在新选t≈±1处必为可除，不能拼旧primitive局地条件。私仓已浅部分克隆，原生pull第一次180秒超时后自动退避重试；最近已完成私pull仍18:46:47Z，队列本会话进行中已本地核。
