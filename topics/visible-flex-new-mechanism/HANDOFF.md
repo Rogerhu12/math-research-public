@@ -28,7 +28,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## C exact jet extension
 
-[闭环面真实六喷及两端材料标勘误](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)。原六步301时×3094材log峰.14035517；离网1260次真评（48267197065/art16267319862）扩到303时×3108材，工作半径.95382196下焦1.00077322、普通/异号.99691618/.99700076，log峰.14431077。真初D下9.46841101。冻结世界中心与两个真材料标的误差须递推，旧材料宏暂不作严证，直径/像幅的全支撑论证独立。正修实际离网焦并核全层四个端点；共同g及全时管未成。
+[真实环面十二物理层及严格标位回放](results/R940-both-monotone-inverse-shears-transfer-complete-directed-physical-torus-jets-through-all-later-world-layers.md)：9.46901725<D0<9.53653459，δmat>2.91711250、超过.3D0至少.05615212，δE>1.15284042。48274574302中时123点焦均严过，普通/异号还余455/562未决。独立303时×3108材仍有工作焦1.00077322、log峰.14431077（48267197065）；材料2060原表相对误差>.12950。下一非均匀时间物理/共张量48274102493沿这些真越界点续算。全时真管与1ppm未成。
 
 ## D cap　Bour 闭环的全局共同度量
 

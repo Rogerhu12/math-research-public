@@ -2,6 +2,9 @@
 
 > **Correction for stored world centers.** The exact zero-value argument below applies at a bump's specified center. The saved construction uses binary world centers for two numerical material positions. The true positions of these two materials on the continuous initial and terminal surfaces have interval enclosures. Their offsets from the saved centers must be propagated through every physical layer before assigning a directed material-motion lower bound to the frozen world. The previously reported material-motion budget for the affected layers is provisional. The independent diameter and image-difference arguments use the entire support and do not require that a marked point equal a center.
 
+> **Directed replacement for the frozen twelve-layer world.** Applying every physical field to the original two true material-position boxes gives $\delta_{\rm mat}>2.91711250$ and $\delta_{\rm mat}-0.3D_0>0.05615212$. The computation is specific to the field with the last two accepted layers in 48265145849. [Proof and independent midpoint bounds](R940-both-monotone-inverse-shears-transfer-complete-directed-physical-torus-jets-through-all-later-world-layers.md).
+
+
 This statement applies to physical updates of the existing torus. The incoming diameter, the two marked chords and the signed terminal image-diameter witness are rigorous endpoint bounds. The field update and comparison metric are subsequently priced on actual registered points.
 
 ## Radius tied to the initial diameter along a physical update
