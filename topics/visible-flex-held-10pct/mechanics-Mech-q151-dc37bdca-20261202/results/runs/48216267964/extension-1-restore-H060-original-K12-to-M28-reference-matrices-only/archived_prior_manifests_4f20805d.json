@@ -1,0 +1,8 @@
+{
+  "source_commit": "7aee9fcd4fa968a9be9daf8b7abd997bb2ea681d",
+  "retained_current_manifest": "results/runs/48216267964/extension-1-restore-H060-original-K12-to-M28-reference-matrices-only/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199510911,
+  "registry_sha256": "d22a50cdaa9dcd84eb8cceccecbaf28141f949923e9c5fa751d838c11708e3c5"
+}
