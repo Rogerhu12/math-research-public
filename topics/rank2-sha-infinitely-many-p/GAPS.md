@@ -171,3 +171,12 @@ $$
 | 具体 Matsusaka 矩阵 | Bachmann 自身 interval 的 $13$ 与 $13.5$ 二次指数矛盾 | 对原加权 Cauchy/短对数建立坏专属矩阵恒等式 |
 
 先前 fixed-p 的辅助素数正密度、不同角色的非零、原较小 MW 高度非退化、换生成元、首位普遍 Cartier 零和全局 norm 存在，均不能替代上表缺口。最新主线和准确文件在 [open](open.md)，其余旧命题沿归档链继续；不重做已有结论。
+
+
+## R1556 与变化辅助域的最新原始检验
+
+**普通行已整，两个量仍需横向非零。** 对所有充分大 good ordinary $p$，真实 CM 归一的 modular-symbol 测度已和原双 Katz 测度在全部有限角色上严格比较；整性不再是待补假设。第一行全部 mod $p^4$ 消失，准确等价 $W_0\in p^4$ 与 $W_2\in p^2$。同一单位框架下 $W_2\bmod p$ 读原 cyclotomic Hessian，$W_0/p^2-(p-1)W_2/2\bmod p$ 读原 anticyclotomic Hessian。前者已有固定 weight-two 曲线的 $p^2$-cusp 二次 Fermat 和，后者不可用此一变量和替代。一个 mod $p$ 非零是充分条件；有限非零 Sha 或非单位领先项仍可能使首层检验为零，深层原读数保留。须用同一固定原对象证明无穷 $p$ 的一次真正通过。
+
+**非CM普通范围扩张并没有给有限性密度。** $389a1$ 的所有充分大 ordinary 研究 $p$，无论在固定 BFH 辅助域如何分裂，各原 Heegner orbit 阶的偏移同为通常 Sha 阶的一半（无限时取无穷）。这个精确比较付了完整两符号、$\mathcal M_\infty=0$ 和原类的 ambient divisibility，仍需要控制 $H_p=\infty$ 的研究素数。改变固定辅助域不改变这个障碍。
+
+**实际变化辅助域 theta 已构成，但全局 lift 非零尚缺。** 原 supersingular 标签与定向 $q$-Cartan log 给一个三元 coset theta；任一系数非零会产生原 one-prime 类并迫 $389a1$ 的通常主部有限。原全类群 trace、坏于 $p$ 的类数、非optimal conductor 分解、整数 norm 递推及每组辅助数据的 Sturm 窗均已支付。无需新 twist 有秩一，但仍必须为无穷研究 $p$ 证明某个完整窗非零。局部 log 权张满 augmentation 是局部非退化，不能代替全局 theta 非零；若一个论证对秩四曲线同样给一次类，就尚未使用必要的秩二输入。纯 $p$ 阶 toric character 的复非零只给某个圆分阶数有限，不给首阶单位。
