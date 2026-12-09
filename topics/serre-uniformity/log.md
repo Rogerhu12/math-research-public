@@ -187,3 +187,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 任原异常p>37及首projective域P，指定真offdiagonal V的任指数pole-ray与完整T=Q(E_tors)之交只能P或R2118唯一首逃C/P=V。选s个split、i个inert真pole、a≤min v_p(q−χK(q))，原D=Q(E[p^{a+max s_q}])及每个D⊂L⊂T都有同一norm相容的p-split ordinary class quotient：未吸收C时含V_a^{2s+i−1}商；吸收C仍至少V_a^{2s+i−2}⊕V_{a−1}。特别一个split pole且p²|q−1也给真V类。全abelian ray交还只加有理cyclotomic因子；P的整个ordinary pro-p tower与T交恰未歧时的C或P，非Ab后续由Λ²V=χK及真实wild反toral惯性排。旧2s+i−1初阶ray秩仅引用；此为实际高层普通指定型及全交域，不闭合G1/G5。
 核验与边界：root全文独审真实p-slot full inverse image、[1+pO,K_j]在所有高grade打满V、任指数ray不饱和损失、实际Tate p^a吸收、p位无V不变量、规范Artin norm兼容。全ordinary tower的非Ab假设在有限Q-stable quotient取Λ²V=χK，再以unram C保留所有pure惯性推出矛盾。旧R2118 §6初阶rank明确只引用；不是G5首projective class上界或G1排除。
 实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+2026-12-09 20:51:20 UTC / Astra-serre-272e3495-20261206：results/R2119-tame-torsion-abelian-sylows.md完整证明及接续记录同步。
+任实际异常p>37，原完整T=Q(E_tors)去掉own p全部wild inertia正规闭包后的最大tame子域，其所有p-Sylow都是阿贝尔，不限制其它位置分歧。真实wild首grade的反toral分量，经complex conjugation、rotation平均和与原满K_h的comm，在闭包中给纯p槽SL₂^(h+1)；所有别系数的p-Sylow在交换torus内，故任adelic p-Sylow的comm正落被杀纯槽。因而任有限B⊂T在p tame时，其T内且p未歧的整个pro-p扩张已abelian，B可非正规且度可含p。前两ray交式遂对任S直接升到最大非Ab pro-p对象；不能把原T本身当tame，也未给绝对p界。
+核验与边界：root独审pure wild元素在每个别系数为1、p+1 rotation共轭积的grade消项、纯SL₂^(h+1)逐grade闭包、所有ℓ≠p Sylow在split/nonsplit交换torus、以及任非正规tame B的正规闭包和Sylow商。结论不假原adelic坐标独立，不使用Fontaine–Mazur，不把高层类域存在当矛盾。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。

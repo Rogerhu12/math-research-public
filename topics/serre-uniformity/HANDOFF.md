@@ -33,3 +33,15 @@ root全文独审真实p-slot full inverse image、[1+pO,K_j]在所有高grade打
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 own-p精确交已推edf195c0c138b5e4dfba78b7315aee33f5687702并逐字核不可变提交全部文件；native恢复时勿重复推此前未完成writer。此处projective两稿合为同一结果，原ordinary塔交与任指数指定型群同时完整支付。global下一步消费tame-Sylow到原量词；height全层积Sturm仍在独立审；aux G12共同单位未证。
+
+## 本次完成：tame_torsion_abelian_sylows
+
+**R2119-tame-torsion-abelian-sylows**（已证明）：[完整证明](results/R2119-tame-torsion-abelian-sylows.md)。任实际异常p>37，原完整T=Q(E_tors)去掉own p全部wild inertia正规闭包后的最大tame子域，其所有p-Sylow都是阿贝尔，不限制其它位置分歧。真实wild首grade的反toral分量，经complex conjugation、rotation平均和与原满K_h的comm，在闭包中给纯p槽SL₂^(h+1)；所有别系数的p-Sylow在交换torus内，故任adelic p-Sylow的comm正落被杀纯槽。因而任有限B⊂T在p tame时，其T内且p未歧的整个pro-p扩张已abelian，B可非正规且度可含p。前两ray交式遂对任S直接升到最大非Ab pro-p对象；不能把原T本身当tame，也未给绝对p界。
+
+root独审pure wild元素在每个别系数为1、p+1 rotation共轭积的grade消项、纯SL₂^(h+1)逐grade闭包、所有ℓ≠p Sylow在split/nonsplit交换torus、以及任非正规tame B的正规闭包和Sylow商。结论不假原adelic坐标独立，不使用Fontaine–Mazur，不把高层类域存在当矛盾。
+
+本次实际同步：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+指定型ordinary商与整个projective unram塔交已推be1c48be8a67298f034d8a4aa5fcdad2e072d184，并核提交所有文件精确。Hasse新增rows仍只计结构；全actual层乘积首逃Sturm正文22583字符已完整核，AL共同偶导子号的改进另在核，随后各自支付。G12两指定行共同单位仍缺。
