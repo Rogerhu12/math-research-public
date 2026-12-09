@@ -4,32 +4,19 @@
 
 [截至R1447的完整原页](notes/2026-12-08-open-through-r1447-4eb6371501b5.md)逐字保存本次整理前的全部公式、已证输入和更早归档；原相对链接以课题根为基准。
 
-## 同一Hamilton积的两类归约和普通通常主部
+## 同一Hamilton序列的两类归约、导子与除点支撑
 
-R1468在任意奇数次全实循环域 $L$ 选择固定正整数端点 $\tau$，把原 $F_N$ 的共轭积 $Y_N$ 留在 $K^1$。在 $p$ 分裂于 $K$ 而不完全分裂于 $L$ 时，两条轴的真实有限相位给
-$$
- Z_m=S_m-s_pS_{m-1}+S_{m-2}=C_m-C_{m-2},\qquad
- \alpha^{-m}(Z_m-\beta Z_{m-1})\longrightarrow
- 24[L:\mathbf Q]c(M)(1-\alpha^{-2})J_w .
-$$
-这里 $S_m=\log_pY_{p^mM}$，$s_p$ 是原旧角色和其逆的迹，$\beta=p/\alpha$；所有 mixed $M$、单位域、parent 和两阶精度损失都已支付。惯素上同一积仍读原 $A_p$。其固定有理系数级数满足
-$$
- D_L(X)-p^{-2}D_L(X^p)\in\mathbf Z_p[[X]]
- \ \Longleftrightarrow\
- \begin{cases}A_p=0,&p\text{ 惯于 }K,\\J_w=0,&p\text{ 分裂于 }K,\end{cases}
-$$
-适用于不完全分裂于 $KL$ 的全部充分大素数。[完整双归约证明](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md)
+R1468保留两条轴的真实旧相位，给共同范数一端点积的 split 递推 $Z_m=S_m-s_pS_{m-1}+S_{m-2}=C_m-C_{m-2}$，其稳定极限为原 $24d\,c(M)(1-\alpha^{-2})J_w$；惯素上同一积仍读原 $A_p$。固定有理 dilog 的 Frobenius 差整性因此等价于相应原 moment 为零，适用于不完全分裂于所选 $KL$ 的全部充分大素数。R1469进一步以纯 toric 测度的平方公式及正号通常 Selmer 主猜想证明：对全部充分大 split $p$，$J_w\ne0$ 足以给 $E_{225}$ 的整个通常主部有限；全 primitive Gauss、相反 CM 型与参考 $E_{400}$ 均已支付。[双归约](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md) · [普通算术比较](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)
 
-R1469已把这里的原 $J_w$ 直接接到固定曲线 $E_{225}$ 的整个通常主部：对全部充分大 ordinary split $p$，纯 toric 测度满足
-$\Theta_f^2=c_p[u_p]A_{225}\,\iota A_{400}$，先付零质量后才有 $J_w=J_f/\delta$。两个 primitive Gauss 因子、全旧相和相反 CM 型都保留；Agboola–Howard 的正号通常 Selmer 主猜想给 $2\operatorname{ord}_1\Theta_f\ge\operatorname{corank}\operatorname{Sel}_{p^\infty}(E_{225}/\mathbf Q)$。故 $J_w\ne0$ 已足原通常有限性，不需要原全射线限制，也没有有限 Sha 前提。[普通算术比较](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)
+R1470在泛端点给精确整数内容 $3c_n^2$，其中 $c_n$ 是 primitive 分子幂的全部 $\omega$ 系数之 gcd；$c_n>0$ 时对应二次序 $\mathbf Z+c_n\mathcal O_K$。逐 $p$ 深整除与原 $A_p/J_w$ 零等价。代入 $d_n(3+Z^n+Z^{-n})$ 后，真正算术 Frobenius 同时为 $(Z,X)\mapsto(Z^p,X^p)$，不是固定参数的相对变换。其复单位圆统一收敛；相对 Euler 积的水平半径损失已证发散。R1471对同一实圆分域的低指标全窗还给真实分母高度的线性下界，并保两相邻 Frobenius 系数的共轭对齐。不能再以允许分母集合的小密度推损失小。[导子与绝对 Frobenius](results/R1470-quadratic-order-conductors-and-an-absolute-frobenius-test-for-the-original-logarithms.md) · [端点高度](results/R1471-real-cyclotomic-endpoint-heights-and-the-denominators-of-two-actual-frobenius-coefficients.md)
 
-当前继续同一固定序列的跨素数非零问题。完全分裂于 $KL$ 的可能分母集合密度虽可任意小，不能由此推其半径损失总和小；泛参数的 Gauss 赋值亦须支付水平零极。尚未得到无穷不同研究素上的非零。
+R1473将端点改为固定 $E_{225}[q^h]$ 的全 Galois primitive 除点。除一个固定有限例外集，可能分母仅在 split $r$ 且 $q^{2h}\mid\#E_{225}(\mathbf F_r)$；原惯/普通 moment 仍保留。此支撑用了本曲线的实际 CM Frobenius。完整 Hamilton 拉回是 principal divisor，其普通 Miller–Weil 互反恰为 $q^h$ 次幂，不能替换成两已知有理点的非平凡二阶配对。当前继续原导子/分母与这两个实际 Kummer 方向的比较；无穷研究素非零仍未证明。[除点端点](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)
 
-## 辅助十三的原质量、残留曲线与完整新空间
+## 原七、十三读数与指定的新格元素
 
-R1467的真实三进根泛函和完整十四邻表，给原二维行 $b_2$ 的指定 $\lambda$ 十三边质量恰为 $-M_A/12\ne0$。对应两项对数和的 primitive 导数逐角色严格相消，非零来自质量。其六邻补证给 pure 原参考 $A$ 的中心化对数 $\log_p(a/\bar a)M_A/6\ne0$，并认证两对新有理曲线 $(73125,100\cdot13^5)$、$(-585000,-800\cdot13^5)$ 的四个中心值非零；第三对 $(-11250\cdot13^5,-650)$ 只知中心乘积为零。不能再把已付清的前四个中心值作为缺口；需保真实至多120维旧空间与全部移动研究素核，完成原坏条件的闭合。[十四邻与六邻补证](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)
+R1467已付原三进根泛函、完整十四邻表及六邻补证。两对新有理曲线 $(73125,100\cdot13^5)$、$(-585000,-800\cdot13^5)$ 的四个中心值非零；第三对 $(-11250\cdot13^5,-650)$ 只知中心乘积为零。R1472以两处分离投影构成真实零中心、非零质量的 $G$，并给三态原对数 $(1,-1,0)\log_p(z_7)M(G)$。完整七轴组合消掉一个自由参考导数，留下 $3J_+-\delta\log_p(z_7)M_A/12$，但左端尚未由原坏条件迫零。十三奇角的四个 primitive12 中心乘积逐个非零，Hecke 域恰为 $\mathbf Q(\sqrt3)$，不能删除；完整旧格已真降为60维。[十四邻及补证](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md) · [完整七、十三读数](results/R1472-a-zero-centered-original-distribution-and-the-complete-seven-thirteen-readings.md)
 
-R1466另把分裂私素的完整固定旧空间估成 $O(\sqrt N\,\tau(N)/\ell)$，并在正密度射线上得到整 $\ell$-new Steinberg 非零见证。固定旧 Hecke 特征多项式的平方可整地消去整个旧空间，但它的 $P(0)=0$ 也杀掉原 CM 首导通道。这里的新空间非零尚未完成通常主部的原非零比较。[完整旧空间与整新见证](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md)
+R1466的任意非零整 $\ell$-new Steinberg 见证不能自动读原 CM 导数。R1474已找出原 $\pi_{300}$ 指定的整新格类：在 $\Omega(\lambda)=\pm1$ 支，两曲线辅助 Frobenius 相同，Gram 小因子恰为 $n_\ell=\#E_{225}(\mathbf F_\ell)$；饱和 incidence 格给模 $p^{2h}$ 的 canonical harmonic 类，逐条原 star 边等于 $-\varepsilon F(u)$。完整二阶 trace 张量因此保到 $\min(k,2h)$，原 finite Waldspurger 保留两个 Euler 零，得到坏情形深度 $\lceil h/3\rceil$。当前继续这个指定类上的原读数，不能用别的 new 分量替代。[完整旧空间](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md) · [原比较新格](results/R1474-the-original-hamilton-quadratic-symbol-on-the-integral-new-edge-lattice.md)
 
 ## 同一辅助素数的两个有限域指数
 
