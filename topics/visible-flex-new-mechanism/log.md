@@ -238,3 +238,7 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 - 2026-12-09 [真实高余经长固定g与同一下壳](results/R940-one-high-excess-fixed-harmonic-metric-has-a-thick-realization-with-the-same-shallow-stationary-shell-as-the-moving-cap.md)。完整参照D<3.35、reach≥.34；同132物/同68992足完整谱由低高靶峰911改为[.370712,2.429635]，实际物形余门分开。
 
 - 2026-12-09 16:02 UTC D。48341458566全位置模改形及48342509115单一共享正张量价格均入[同物结果](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。已证等面积厚母及改变的96/256物独立误差分别.687907/.685564，正在以实际正材图续。
+
+## 2026-12-09 — Wide physical first Morse cell
+
+48342426791/J148440251075 actually returns d1=3, first outer1.418853 and seventh outer1.444030353, height.0111032553, new cut lines−651.123954487125/−6.703956136260447. Full head prices expose later growth and are labelled partial. Independently proved a larger complete closure class R1.45/pipe.4/D<3.862 with exact squared margins; no sample-to-continuum inference. Source, input and output hashes are in [the formal result](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md). Continue whole first-head geometry and changed actual pole matching; change finite bridge input if full-tail prices remain expensive.
