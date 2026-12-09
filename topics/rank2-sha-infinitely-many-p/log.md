@@ -211,3 +211,5 @@
 2026-12-09 19:20:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Fixed row excess and an unchanged Hankel determinant bound。原两实核的jump有限变号，给每个m在m+d行内的真正非零子式；双变量unitdiag变基保持原有理行列式，准确得−log4 m²复上界且无新增dyadic成本。Euler两次积分同样成立，原坏条件杀掉完整反对角最高分母层。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:20:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Finite algebraic Landen charts and the exact dyadic comparison。任意固定R<16有真实代数chart保原惯性系数；显式8-chart逐系数2-adic陡度已付。第一修正核在双割平面全纯，原矩阵经单叶双变量变基有−log8 m²上界，不增加第二次dyadic分母，保留第一chart实际成本。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:20:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Integral two-index critical values with actual linear-size full-rank minors。以原有限轨道双微分给J_ab∈Z[1/30]，全原CM权复插值证明O(d)索引矩阵真满秩；固定2×2子式在每个足够大权非零并给原7主项。任阶有理整数外推从非中央绝对收敛值返回原二阶读数，保全部period、Euler及tame条件。完整源稿已逐字收录正式证明。
