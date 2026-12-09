@@ -163,3 +163,89 @@ ZIP **0e37d977bbae7ce3a7aba4c52d4c09b146a7e2e644a7bba597ee630cbf749ce8**；
 新BK正常run48353309315已完成完整4119×7×355×2 signed装配SHA2b44a7ab737a74cf4cdbfb218c93ebd96276bf0dbfe693acf584b6b53d3d6f53，南forward成功、北尚在回代。原unit/控制/规范/phase保；内部coalescence I和连续Z必须有真实后验。此前原wf6f9acd0f的合成startup BuildFailed/zerojobs特定rerun403不是共同限流，压缩相同检查后wf804a3e05实际启动成功；未少科学门。
 
 新c24lower48342800994目前至少13片成功，后续尚在运行；未拿预测c或条件源界冒充已证。完整原raw零、uniform强域、同g全时族及真开握/可见/reach全验收仍未闭。
+
+
+## 2026-12-09 17:56：完整八组、全连续原经向新谱隙及新高场回代
+
+### 真实同步、容量及逐次原规则
+
+17:16:35共享GitHub额度403；root17:18:40及17:22:48实际退避探测仍失败，17:31:10恢复。期间保存新证明并继续Q160独立计算与Darboux局部推导；后台实际科学未中止。native17:08:48再试仍不可用。恢复后实际pure48227060959/job148513511415于2026-12-09T17:32:02.580411Z git pull --rebase到35237f4f125b0c89c456229ef7f1436458e206d0，root亲读两README为原 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异可读。
+17:32:04.802872Z实际全题tree30ad9b16e60bddbdbd2f56ca8f7b75354038444c，18574文件、199643527B、余356473B。后续新科学和元数据另计；未把工件数组入题，科学路径均保留。
+旧H17:34的9550B全文固定于e86e397a8fef7b9f0c48e0391382303ebe2f46d3/blob66c2d9b597d664bc9b6eda84c4545a2dd9ec7007。当前短H fd42553d8002f68ad95d79ec74a968ec749c4920为9886B、blob43a776ab7f2f3d0276a3cbf7b90b9b80255d00e2，递归保全原历史。
+
+以下actualpull均根/题原双blob，root逐读实际日志；时间为UTC。新c的全部25次亦存[原始有理和规则收据](2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator-receipt.json)，不是把最后一次代全部。
+
+| actual pull UTC | HEAD | run/job 或实际阶段 |
+|---|---|---|
+|2026-12-09T17:05:58.172443295Z|39705b0648ab17787ec0a16c040f4354faf7e513|48357312986/148493980843：原P6内部I，root/amp亲读|
+|2026-12-09T17:32:02.580411Z|35237f4f125b0c89c456229ef7f1436458e206d0|48227060959/148513511415：恢复后的实际pure|
+|2026-12-09T17:36:38.337653Z|8f7fc6885a6f4ceb14c942938cccdf6054e4a9a0|48363699877/148516834612：八组完整CI，root/global亲读|
+|2026-12-09T15:57:22.348029904Z|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441619482：原lower packet 0，matching及root亲读汇总实际pull|
+|2026-12-09T15:57:19.175369718Z|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441630419：原lower packet 1，matching及root亲读汇总实际pull|
+|2026-12-09T15:57:19.416669360Z|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441620523：原lower packet 2，matching及root亲读汇总实际pull|
+|2026-12-09T15:57:22.539011658Z|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441620584：原lower packet 3，matching及root亲读汇总实际pull|
+|2026-12-09T15:57:18.925861340Z|f67f6eb4bbdcc3470ede72d3cb4f1f35b034f171|48342800994/148441620259：原lower packet 4，matching及root亲读汇总实际pull|
+|2026-12-09T15:57:26.790524118Z|d8ae2820da2dc5da4f0da101997bdd9c85967a8b|48342800994/148441620335：原lower packet 5，matching及root亲读汇总实际pull|
+|2026-12-09T16:17:42.293908424Z|8f1de7d7a1f4e28effff8c701b0dff35b40a22aa|48342800994/148441620569：原lower packet 6，matching及root亲读汇总实际pull|
+|2026-12-09T16:17:53.581638945Z|d1f8d3ff43af13404a8a38986f786388e9a649d3|48342800994/148441620236：原lower packet 7，matching及root亲读汇总实际pull|
+|2026-12-09T16:21:58.393477690Z|ef3884a99d6aa03dab461cad3ee055530c426ee0|48342800994/148441620522：原lower packet 8，matching及root亲读汇总实际pull|
+|2026-12-09T16:22:22.279145711Z|f9a2d7bab20ea84293bc6de488a3675fd980ef29|48342800994/148441620394：原lower packet 9，matching及root亲读汇总实际pull|
+|2026-12-09T16:22:28.286778641Z|f05454595d17351e37b4b8d306c08d53933c863f|48342800994/148441620686：原lower packet 10，matching及root亲读汇总实际pull|
+|2026-12-09T16:22:46.947792207Z|4be91c340b4858bfe174551d724268db3a2a6df2|48342800994/148441691556：原lower packet 11，matching及root亲读汇总实际pull|
+|2026-12-09T16:32:05.245969048Z|4b35107bb1baa1ab79c71c7839f37d336cdf2931|48342800994/148441620495：原lower packet 12，matching及root亲读汇总实际pull|
+|2026-12-09T16:36:55.848499602Z|bf18c687fc257dd56802300b7aa48860287db6f7|48342800994/148441620065：原lower packet 13，matching及root亲读汇总实际pull|
+|2026-12-09T16:38:25.775158264Z|f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a|48342800994/148441620350：原lower packet 14，matching及root亲读汇总实际pull|
+|2026-12-09T16:43:08.116977922Z|4bb398da2dc3a78162289b3d08183f516d8171aa|48342800994/148441620647：原lower packet 15，matching及root亲读汇总实际pull|
+|2026-12-09T16:47:15.559287099Z|010a0e7447a2f1249ea960f90924dde1636d1a9b|48342800994/148441624825：原lower packet 16，matching及root亲读汇总实际pull|
+|2026-12-09T16:47:12.893461223Z|010a0e7447a2f1249ea960f90924dde1636d1a9b|48342800994/148441625085：原lower packet 17，matching及root亲读汇总实际pull|
+|2026-12-09T16:51:59.494679476Z|38757625d91df0ade57488960a56e822f6df7aa6|48342800994/148441625986：原lower packet 18，matching及root亲读汇总实际pull|
+|2026-12-09T16:57:29.289121266Z|65cbed8016c0b912571b9117b6ece94d0d61a7a6|48342800994/148441625494：原lower packet 19，matching及root亲读汇总实际pull|
+|2026-12-09T17:01:38.570832170Z|00aad498efdc5f6766cbe34837dccf370ac772ca|48342800994/148441625186：原lower packet 20，matching及root亲读汇总实际pull|
+|2026-12-09T17:04:14.214139272Z|a91b2ed737e67a320c98db5e900718f4683f770f|48342800994/148441625287：原lower packet 21，matching及root亲读汇总实际pull|
+|2026-12-09T17:07:02.335677388Z|f86c5b96c98436f0ab34f7220a617252ad41ee09|48342800994/148441625265：原lower packet 22，matching及root亲读汇总实际pull|
+|2026-12-09T17:07:10.526764907Z|f86c5b96c98436f0ab34f7220a617252ad41ee09|48342800994/148441625115：原lower packet 23，matching及root亲读汇总实际pull|
+|2026-12-09T17:31:41.283349821Z|35237f4f125b0c89c456229ef7f1436458e206d0|48342800994/148513237001：实际公共终端，root/matching亲读|
+|2026-12-09T16:46:44.339992013Z|e50629c3da6598f28b40d4dc2451dbc9e4983c48|48353309315：assemble/joint，root/amp亲读实际7条|
+|2026-12-09T16:47:20.413248209Z|010a0e7447a2f1249ea960f90924dde1636d1a9b|48353309315：forward/south，root/amp亲读实际7条|
+|2026-12-09T16:47:25.120418877Z|9a629658a8e1854aac4ba58dfb6076d0260d6a55|48353309315：forward/north，root/amp亲读实际7条|
+|2026-12-09T17:10:35.444588823Z|7cb00e921194801fc2a0cd5b752a20a1f1f69642|48353309315：meet/joint，root/amp亲读实际7条|
+|2026-12-09T17:11:00.597981744Z|62b9ddc2bde2b04e9f3cc8d749c600fa0d6ab140|48353309315：recover/north，root/amp亲读实际7条|
+|2026-12-09T17:11:01.980616343Z|62b9ddc2bde2b04e9f3cc8d749c600fa0d6ab140|48353309315：recover/south，root/amp亲读实际7条|
+|2026-12-09T17:40:00.593011367Z|e4cad6b70ff8667e1eb2cbe2cd052809c785b63f|48353309315：collect/joint，root/amp亲读实际7条|
+
+两真ZH job的17:12:33.581950527Z及17:12:32.705731759Z@107ff939b6f1682399f82769ae02239857206b30，由amp分别亲读两原blob。四低真native动作两job于17:38:02.404846000Z/17:38:01.375583413Z@05fc9f776028e6703da2170fc95fbef52e4a6eeb，同由amp亲读原双规。root后续另读时再明记，不冒称已阅该两原日志。
+
+### 全部物理history及完整八组，六输出独立逐字节相同
+
+[完整正则history](2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)3a4a444f956dbed47e1bd14b0ab439a50c907bb2、源503b119305b43e4a82aaecc7911946cdc7682377，blob1d09bd7b5ae3725a227983293bf9dc566f41fca1，源SHA890c78358b477578a31e9b7da3e7c235d09338d7e4cedeb3d715e02939afa95b。
+同物理中纬的G(t,s)=Z_t*JZ_s保持全mean、双时间及所有中间角频。√ztzs SS/SN/NN范<9.017828/2.851008/.901353；完整双正则槽中纬尾<163.263/51.616/16.319除(K+1)。全≥2次反应采用精确双Duhamel，原全G的强范及1/k平滑保留，两个实际flat脚而非只有主Jost足。仅共同点态majorant的最后×最后项享三角半价。root27Q160门独立全过；同源真实130种子及实际prefix/adjoint材料作用继续。
+
+[完整八组外部](2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)62c749b53ef16920c1605d76ddec3197709836ab，CI/显示修订ea7494357bb50c36a364b5ad4f9a0eeac62d9654、blobf0e99b5df6dab5c2a2f27781b6acfb1c879684f9；源022e97bd222ad359fb196184976f7307f86adbe5、blob6e5ef3e55b6b91609c077971dc7b8699b2ef9e54、SHA74a025c8f0433969a938ba7ac059ed0df28609862afdcb248ed948afa07b72ad。
+ordinary七阈起点45000/64000/68500/75000/2^19/2^28/2^34，原E≥2^48不改；两原完整帽、角mean、双时间、所有原无限P反馈、mixed两臂和全控制/双gauge/phase仍保。
+较小阈7190/6887/4464/850/425/100/38，消29346=14676正+14670负，含旧14942且再消14404；余61970=61967慢迹+原三控制，raw外部逆<50、graph<51.091535、single-shift<817.465。较强阈7400/6628/4354/850/425/99/44，消29135=14572正+14563负，余62181，raw外部逆<14.286、同graph。前者F>.020D_w²/F>.001I，后者F>.070D_w²/F>.005I，不混用。
+实际run48363699877/job148516834612/art16314263268，ZIP3f1e3677dac5e2cf8d9443e5ad619ef9f415ef976b58676b0d3c82b99900a275，至12/16。root重新从11原blob和原46帽/64材料矩形计算32正主元、49ordered矩形、全部原有限索引，四清单与两JSON逐byte一致。最初独立direct报告用了11cuts，CI用6cuts；读实际wf后按1024/32768/40000/45000/64000/75000生成同接口，摘要一致，未更任何数值门。root发现正式strong第三y写成.79573而实际.7947375995310588，global已在ea749435修显示；源Q160不变。
+
+| 实际文件 | root独立与CI相同的SHA256 |
+|---|---|
+|strong-retained.txt|c372bf597fb6868ee7b6ca7ef9b3d7f6809b9c87461cfc0b030775479180378b|
+|strong-removed-signed.txt|8e92c81dece2f254277913ff039ea23af07c75633f45a63e99fa4a45ec8799d5|
+|smaller-retained.txt|5b9b81cdd577dd11607b4cf85e2d7077fbff2ccbf31f20f887b78839991a972d|
+|smaller-removed-signed.txt|956b794f6204268a807ae7bf5bf47f3da2ce5447857550d1a211ffd68e481f03|
+|complete-eight-group-exterior.json|1ed10ed3ab5396d6ab4ed0d1881358955868a8f43d04667844c0f2d01ce77774|
+|direct-flat-reaction-prices.json|352df9a858244e6eb11d2cc704ffc3a6e13bf96332641e48a70d4cc2ef98b816|
+
+### 原完整355连续子系统的谱隙与指定源
+
+[新正式c127bb40b7ada0c5811a46fe6f7d1f35b178c880](2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)，blob23bd195102054a3c2e4a3c8d4632a36ce4e190e3；24+1实际规则/所有分片及完整有理终端aa6bc5a41fe30d016597a6ea55c36557c9859b41。
+实际24lower、旧upper、共端run48342800994均通过；unprojected与rank2负计数均8773827=halfDimension，physical lower50588/upper50585。全原355阶、连续径向Z、两真帽和mean、16ηκ/两gauge的B4逆≤1e8，两原source reserve都成立。径向余>.0998906287722，有限Riesz双列半径平方<5.276299e−23。工件16313616561 ZIPacc25c83aa1295d8abd28f4cbe45c66a3edbf0ffc457bf2eb686d3ea2dbb9532。
+原compact pulse/真phase p<.034803794、a<3459543.211和|Sξ|>.00547921447066，完整R618产品逆<6.430679e8，held<6.435029e8。root逐式重算并以整数有理平方复核上界矩阵的两个Frobenius门。
+原Gauss指定源e′=f−B a_f，a_f=x5+P354L−κ*eκ−d+eU，‖a_f‖<4.395e−17。用原全集σ6.559012e−14/8.237988e−14和真实|ξ|<1.503783e−9，unheld<7.104796e−10、held<7.158933e−10；两个q非零源未删。它并非完整61970逆或uniform非线性球，不能借后来不同Γ源sigma。
+root[局部补偿c6cd7bfea2f129835bd45462eed2c03c97dde946](2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)16264B已推：原Darboux的弱flux/二阶测试两分部式、全部[qτ]边、transition、正权投影/高返回与C²测试合法性、flat连接项同页闭合。未声称uniform数值门。matching继续真F×V全355及3035/3080；原NPZ为|F−Fb|，Fb=1.885e−9必须加回。
+
+### 新闭高场、四原低回代和同场余项
+
+[原测试完整账](2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)更新62b9ddc2bde2b04e9f3cc8d749c600fa0d6ab140、99902dd1362d061bf13029a056542f8c42c2c138。
+内部I全部1944元两端及原709 TV/P6二阶价已实际完成run48357312986/art16310394792；ZIPce53ebdc8017fdc382e7fbddf911536ea5a9ab673e87363040c33f7b768e896e、NPZae87378735ea75e86b996d27a5a35bbd473d69e6e86fc20e803916ec121688fc。ρA两归一ray<.000060510398/.000079961744，独立zero-node H1*<7.302672e−7/1.048655e−6，不当纯导Z范。
+真同源ZH、全部709/P6动作run48358705600双成，原m_j和P5投影保。12Gauss对原cubic×P7的q degree≤10、Φ degree≤11/square≤22有效；真系数差/内部I另付，不把任意12采样多项式错称degree10。
+新BK run48353309315全部7job完成，collect148519287958/art16312683151，ZIP120a40fbc79c9b918b6fd6f9e683e9ea759687af838aa1016617ac9b6fb441ec，JSON7e7eb36619907a43b982d57ed611bf65bcea2aa57510b1956a4fc3e5f4e67148。实际signed全4119×7×355 body SHA2b44a7ab737a74cf4cdbfb218c93ebd96276bf0dbfe693acf584b6b53d3d6f53；四normal/transposed原参考响应的八有号反应均成、算术费≤1.835e−10，H1<92.507816/47.565897。原四unit边框仍独立保。
+真G#减原设计反应两ray区间(.00019126958,.00021037159)/(-.00148444647,-.00145157040)，这是诊断中心，不冒称完整新S。真实X/Y、参数/双gauge/phase、内部I和同连续Z必须联合；低ZX实小不意味着高ZH消失。四低native动作run48363984588已双成，六实体低行源c938fc1ac2cb08cc7b98ccfb2bc040c6b4959e19/wf1a6e8c357485f71ae6568655924e79ce4bae847d已投。若Z价阻断，继续原源cont Z实体补场，不以旧S/y转赋新场。
