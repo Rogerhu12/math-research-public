@@ -31,3 +31,9 @@
 对原完整Hamilton表在其自身辅助素数 $q$ 的真余数 $v_q$，以出版basic-element矩阵及两种CM系数槽证明：充分大 $p\mid q-1$、$p\nmid\#E(\mathbf F_q)$ 且 $\Sha[p]\ne0$ 时 $v_q$ 为 $p$ 次幂。因而若仅有限研究素数有 $\Sha[p]=0$，同一固定全旧射线上 $o_q=\operatorname{ord}(v_q)$ 受 $C(q-1)/\operatorname{rad}(q-1)\cdot g(\lambda-1)$ 控制。两段Brun–Titchmarsh与格点尾界严格给所有 $0<\theta<1/2$ 的条件平均 $o_q^\theta$ 一致有界，并给全部有限局部Euler概率。证明某个原小矩无界即可推出无穷研究素数上完整通常主部为零；该下界仍待证明。[完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)。
 
 实际同步：2026-12-09 09:39:48 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4e8909e277c69b14c36485411240596f8d35b69b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1510：全有符号比较算子及前p个原角系数的三角读取
+
+原两曲线的完整有权挠点迹在所有奇层全消，全部偶层配真实准典范同源、Néron微分尺度及原旧标，给整变形盘恒等式 $F_E^+=P(U_a-1)F_R^+$；其中 $P$ 是原signed Rubin级数除以固定rank-zero单位及真平滑单位。此式经所有有限字符和完整准典范点确定，未除个别字符值。在 $v=u^{p+1}$ 上 $(U_a-1)v^j=-(j+1)d\,v^{j+1}+\cdots$，故 $k[t]/t^p$ 与 $k[v]/v^p$ 的实际作用为滤过同构，前 $p$ 个原角系数逐一恢复原signed级数。第二项仍是原二次首导；其无穷研究素数非零尚缺。[完整证明](results/R1510-the-full-signed-comparison-operator-and-its-first-p-triangular-reads.md)。
+
+实际同步：2026-12-09 09:39:50 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8c05cb6440130df8f679673d7f47b4af3fcdbb7c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
