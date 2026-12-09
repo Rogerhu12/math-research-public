@@ -37,3 +37,5 @@
 - [同一900控实体的精确正材料图与真运动](results/R940-the-material-harmonic-lifts-of-the-returned-physical-torus-have-an-integer-determinant-test-and-an-independent-two-period-and-area-linearization.md)。24080时空胞全正；17个同标端点同时隔离反解，若末管达标，则两号材料幅严格大于 .30217150/.46448620 倍初径上界，像改变绝对大于 .08458872749。完整度量尚差约 .411。
 
 - [两层真实物形、严格固定标的双剪与逐材全相对度量下界](results/R940-the-two-genuine-affine-world-successors-and-the-exact-marked-shear-have-one-composed-world-field-and-a-cross-time-metric-floor.md)；[同一候选空间弦的全段 signed-distance Hessian 控制](results/R940-the-true-normal-of-a-parallel-torus-level-propagates-through-the-large-ambient-map-and-only-the-small-material-derivative.md)。
+
+- [闭面全时相似与公共度量尺度的精确消元](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md)。最小谱误差同时计入初径固定、全时管与末材料运动；[四步宽物理实际结果](results/R940-four-broad-physical-and-density-steps-change-the-registered-torus-but-a-second-independent-bank-finds-an-unresolved-focal-contact.md)另在第二独立组漏焦。
