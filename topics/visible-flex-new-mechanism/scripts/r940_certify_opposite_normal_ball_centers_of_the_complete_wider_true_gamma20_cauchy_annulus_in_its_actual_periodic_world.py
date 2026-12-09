@@ -49,7 +49,19 @@ def all_shapes(p,m,reg,K,sg):
         c=b.divide(b.times(b.co(2),lam),b.sub(P,U))
         aa=b.times(c,b.times(P,U));bb=b.times(c,b.times(b.co(F(1,2)),b.add(P,U)))
         def ar(z):return arb(rat(F(z[0]+z[1],2*D)),dm(rat(F(z[1]-z[0],2*D))))
-        ret.append((ar(aa),ar(bb)))
+        # Extreme values of the signed trace use its own monotonicity in the two characteristic variables.
+        def tr(i,j):
+            return b.times(b.times(b.co(2),lam),b.divide(b.add(b.co(1),b.times((i,i),(j,j))),(i-j,i-j)))
+        tlo=tr(P[1],U[0])[0];thi=tr(P[0],U[1])[1]
+        rot=[]
+        for direction in (-1,1):
+            v=[]
+            for end in (tlo,thi):
+                h=rat(F(end,D));q=rat(R)*(h*h+4*rat(F(lam[1],D))**2).sqrt()/(2+direction*rat(R)*h)
+                if not q<1:raise ArithmeticError("singular offset angle")
+                v.append(dm(q.asin()))
+            rot.append(max(v))
+        ret.append((ar(aa),ar(bb),rot))
     return ret
 
 def main():
@@ -61,6 +73,15 @@ def main():
     cases=[v for v in receipt["case"] if F(v["width"])==W]
     assert len(cases)==2 and {v["sign"] for v in cases}=={-1,1} and all(v["strict_amplitude_and_separation_complete"] and F(v["maximum_focal_numerator"],b.D)<F(764,1000) for v in cases)
     p,m,_,_=b.true_initial(C,reg,circ["directed"],K);fields={sg:all_shapes(p,m,reg,K,sg) for sg in (-1,1)}
+    turn=np.maximum(np.array([x[2] for x in fields[1]]),np.array([x[2] for x in fields[-1]]))
+    safe=np.full(N,63,dtype=np.int32)
+    for ncut in (79,95,111,127,151,175,207,239,279,327,383,447,519,607,735):
+        angle=b.maximum_filter1d(turn,size=2*ncut+3,mode="wrap",axis=0)
+        arc=((2*rat(W))**2+(rat(F("3.564"))*rat(F("1.001"))*2*arb.pi()*(ncut+1)/N)**2).sqrt()
+        limit=rm(arb.pi()/2-rat(F("0.77"))*arc)
+        good=np.nextafter(angle[:,0]+angle[:,1],np.inf)<limit
+        safe[good]=ncut
+    safe.tofile("angular-cut.bin")
     raw=angular(C);de=rat(F(reg["whole_two_sided_position_transfer"]["complete_rim_tangent_change_upper"]))
     nr=16;D=1<<26;bank=np.zeros((2,N,nr,3,2),dtype=np.int64)
     k=rat(F(764,1010));err=(k+rat(R)*k*k*arb(2).sqrt())*rat(W)**2/2
@@ -68,7 +89,7 @@ def main():
         pos,v,old=[[a[j] for a in item] for item in raw];L=sum(x*x for x in v).sqrt()
         T=[x/L for x in v];e=[x+arb(0,dm(de)) for x in old];normal=[e[(a+1)%3]*T[(a+2)%3]-e[(a+2)%3]*T[(a+1)%3] for a in range(3)]
         for iz in range(nr):
-            I=arb(rat(W*F(2*iz+1-nr,nr)),dm(rat(W/nr)));aa,bb=fields[1 if iz>=nr//2 else -1][j]
+            I=arb(rat(W*F(2*iz+1-nr,nr)),dm(rat(W/nr)));aa,bb,_=fields[1 if iz>=nr//2 else -1][j]
             for izz,sgn in enumerate((1,-1)):
                 for a in range(3):
                     z=pos[a]+sgn*rat(R)*normal[a]+I*((1-sgn*rat(R)*aa)*e[a]-sgn*rat(R)*bb*T[a])+arb(0,dm(err))
@@ -76,7 +97,7 @@ def main():
     bank.tofile("ordered-offset-bounds.bin")
     from pathlib import Path as P
     P("offset-tree.cpp").write_text(CPP);subprocess.run(["g++","-std=c++17","-O3","offset-tree.cpp","-o","offset-tree"],check=True)
-    ans=json.loads(subprocess.check_output(["./offset-tree"],text=True));ans.update(width=str(W),radius=str(R),dyadic_coordinate_denominator=D,input_width_run=48376289128)
+    ans=json.loads(subprocess.check_output(["./offset-tree"],text=True));ans.update(angular_cut_limits=[int(safe.min()),int(safe.max())],width=str(W),radius=str(R),dyadic_coordinate_denominator=D,input_width_run=48376289128)
     print("CERTIFIED COMPLETE TRUE ANNULUS OPPOSITE FOOT COVER",json.dumps(ans,separators=(",",":")),flush=True)
     P("complete-true-gamma20-annulus-ordered-normal-ball-pairs.json").write_text(json.dumps(ans,separators=(",",":")))
 
@@ -93,25 +114,25 @@ using L=int64_t;
 const int N=8192, S=16;
 const L D=1LL<<26;
 struct Box{L t[3][2];};
-struct Node{Box box;int l,r,z,h,ca=-1,cb=-1;};
-Box raw[2][N][S];
+struct Node{Box box;int l,r,z,h,ca=-1,cb=-1,safe=63;};
+Box raw[2][N][S]; int cuts[N];
 vector<Node> tr[2];
 int build(int side,int l,int r,int z,int h){
  int at=tr[side].size(); tr[side].push_back({raw[side][l][z],l,r,z,h});
- if(r-l==1 && h-z==1)return at;
+ if(r-l==1 && h-z==1){tr[side][at].safe=cuts[l];return at;}
  int ca,cb;
  // Angular spans are split before each short radial span.
  if(r-l>1 && (r-l)*2>=h-z){int m=(l+r)/2;ca=build(side,l,m,z,h);cb=build(side,m,r,z,h);}
  else {int m=(z+h)/2;ca=build(side,l,r,z,m);cb=build(side,l,r,m,h);}
- Node &a=tr[side][at];a.ca=ca;a.cb=cb;
+ Node &a=tr[side][at];a.ca=ca;a.cb=cb;a.safe=min(tr[side][ca].safe,tr[side][cb].safe);
  for(int k=0;k<3;k++){a.box.t[k][0]=min(tr[side][ca].box.t[k][0],tr[side][cb].box.t[k][0]);a.box.t[k][1]=max(tr[side][ca].box.t[k][1],tr[side][cb].box.t[k][1]);}
  return at;
 }
-L nearc=0,distc=0,leftc=0,visited=0,last[4]={};
+L nearc=0,distc=0,leftc=0,visited=0,last[4]={},maxgap=0;
 bool close_angle(const Node&a,const Node&b){
  int dmin=max(0,max(a.l-(b.r-1),b.l-(a.r-1)));
  int dmax=max(abs(a.l-(b.r-1)),abs(b.l-(a.r-1)));
- return dmax<=63 || dmin>=N-63;
+ int cut=max(a.safe,b.safe);return dmax<=cut || dmin>=N-cut;
 }
 void visit(int i,int j){
  const Node&a=tr[0][i],&b=tr[1][j];visited++;
@@ -119,14 +140,14 @@ void visit(int i,int j){
  __int128 d2=0;
  for(int k=0;k<3;k++){L d=max((L)0,max(a.box.t[k][0]-b.box.t[k][1],b.box.t[k][0]-a.box.t[k][1]));d2+=(__int128)d*d;}
  if(d2*10000>=(__int128)40804*D*D){distc++;return;}
- if(a.ca<0 && b.ca<0){leftc++;last[0]=a.l;last[1]=a.z;last[2]=b.l;last[3]=b.z;return;}
+ if(a.ca<0 && b.ca<0){leftc++;maxgap=max(maxgap,(L)min(abs(a.l-b.l),N-abs(a.l-b.l)));last[0]=a.l;last[1]=a.z;last[2]=b.l;last[3]=b.z;return;}
  auto sz=[](const Node&a){return (a.r-a.l)*(a.h-a.z);};
  if(b.ca<0 || (a.ca>=0 && sz(a)>=sz(b))){visit(a.ca,j);visit(a.cb,j);}
  else {visit(i,b.ca);visit(i,b.cb);}
 }
-int main(){FILE*f=fopen("ordered-offset-bounds.bin","rb");assert(f && fread(raw,sizeof(raw),1,f)==1);fclose(f);
+int main(){FILE*g=fopen("angular-cut.bin","rb");assert(g && fread(cuts,sizeof(cuts),1,g)==1);fclose(g);FILE*f=fopen("ordered-offset-bounds.bin","rb");assert(f && fread(raw,sizeof(raw),1,f)==1);fclose(f);
  build(0,0,N,0,S);build(1,0,N,0,S);visit(0,0);
- cout<<"{\"visited\":"<<visited<<",\"angular_path_leaves\":"<<nearc<<",\"integer_separated_leaves\":"<<distc<<",\"remaining_atomic_boxes\":"<<leftc<<",\"last_unresolved\":["<<last[0]<<","<<last[1]<<","<<last[2]<<","<<last[3]<<"]}\n";
+ cout<<"{\"visited\":"<<visited<<",\"angular_path_leaves\":"<<nearc<<",\"integer_separated_leaves\":"<<distc<<",\"remaining_atomic_boxes\":"<<leftc<<",\"maximum_unresolved_angle_cells\":"<<maxgap<<",\"last_unresolved\":["<<last[0]<<","<<last[1]<<","<<last[2]<<","<<last[3]<<"]}\n";
 }
 """
 if __name__=="__main__":main()

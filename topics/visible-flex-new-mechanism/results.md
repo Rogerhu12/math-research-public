@@ -392,3 +392,5 @@
 - [True lines, complete physical two-jets and cut displacement on the longer cap collar](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md).
 
 - [R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)：48377886867实际长帽双线旧数值目标残差<1.30e−13，H2.73661、内/截幅1.77/4.29；两近高提案已保，下一单j2真回投。
+
+- [Whole signed annulus paired normal-ball cover and signed path-angle bounds](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)
