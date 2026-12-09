@@ -1,5 +1,5 @@
 {
- "entry": "whole_critical_sections.py",
+ "entry": "complete_rational_geometry.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -820,13 +820,17 @@
   "whole_critical_sections.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
    "04d761d81fad91aff537748e7e9da694e7a6c437"
+  ],
+  "complete_rational_geometry.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_verify_continuous_focal_cells_of_every_physical_positive_rational_torus_piece_with_the_same_material_weight_and_true_area.py",
+   "51539b815a7905c68e32cf15d0e150a57306110f"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Check the complete material cells of both actual nearly active sections at the true normalized radii",
+ "subject": "Verify both focal signs over all 208 unbowed physical intervals and retain each unresolved dyadic cell",
  "additional_previous": [
   [
    16261019652,
@@ -847,6 +851,10 @@
   [
    16264536422,
    "9cb205e405591320c3e2db5fb1fe4b174015d87bcf6ebd234511adbf2f6eda0f"
+  ],
+  [
+   16263787099,
+   "45c75e8b149e71ed0baba55bc3dda99f118d55415513bcb16ce39edcb133621d"
   ]
  ],
  "restore_members": [
@@ -855,6 +863,7 @@
   "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
   "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
   "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json",
-  "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json"
+  "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
+  "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json"
  ]
 }
