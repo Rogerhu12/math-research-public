@@ -1,0 +1,59 @@
+name: Read the exact tracked visible flex topic byte total
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-new-mechanism-tracked-byte-count.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact_topic_bytes:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - name: Count server tree metadata without reading scientific file bodies
+        run: |
+          python - <<'PY'
+          import datetime,json,os,subprocess,time
+          topic='topics/visible-flex-new-mechanism'
+          def git(*args):
+              return subprocess.run(['git',*args],capture_output=True,check=True,text=True).stdout.strip()
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                            (topic+'/README.md','54ea7190110fd3437ef032ea4d51363d401ac264')]:
+              actual=git('rev-parse',os.environ['GITHUB_SHA']+':'+path)
+              assert actual==want,'README changed: '+path+' '+actual
+          tree=git('rev-parse',os.environ['GITHUB_SHA']+':'+topic)
+          url='repos/'+os.environ['GITHUB_REPOSITORY']+'/git/trees/'+tree+'?recursive=1'
+          for attempt in range(4):
+              if attempt:
+                  pause=720 if '403' in p.stderr or 'rate limit' in p.stderr.lower() else 30
+                  for _ in range(pause//30):time.sleep(30)
+              p=subprocess.run(['gh','api',url],capture_output=True,text=True)
+              if p.returncode==0:break
+          assert p.returncode==0,p.stderr[-500:]
+          data=json.loads(p.stdout);assert not data.get('truncated',False)
+          blobs=[v for v in data['tree'] if v['type']=='blob']
+          assert all(isinstance(v.get('size'),int) for v in blobs)
+          total=sum(v['size'] for v in blobs)
+          report=dict(commit=os.environ['GITHUB_SHA'],topic_tree=tree,
+              actual_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              tracked_file_bytes=total,tracked_files=len(blobs),limit_bytes=200000000,
+              below_limit=total<=200000000,scientific_evaluations=0,
+              all_scientific_file_bodies_left_unread=True,
+              largest_files=[dict(path=v['path'],bytes=v['size'],blob=v['sha'])
+                             for v in sorted(blobs,key=lambda v:v['size'],reverse=True)[:30]])
+          print('ACTUAL_TRACKED_TOPIC_BYTE_COUNT',json.dumps(report),flush=True)
+          PY
