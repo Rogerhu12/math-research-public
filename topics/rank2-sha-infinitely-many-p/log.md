@@ -21,3 +21,5 @@
 2026-12-09 13:29:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1535。对同一完整648点原G构造K(Z,W)上的固定Gauss方程及Q上的固定Bernoulli标量级数。任一充分大ordinary p处，两者各自整性均与原C_p在X=0有四阶零等价，不需Artin生成或非Wieferich假设。Gauss方程在inert p的半径损失O(p^{-2})可求和，复加法坐标为1/8阶整函数，但有移动水平分母；标量Bernoulli级数确实消去周期和Euler因子，却是Gevrey四阶、复收敛半径零。任一原ordinary非整性足证整个通常主部有限；尚需这种研究p无穷。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 13:29:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 13:32:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1535补证：真实水平特化分母与其无穷素因子。原Gauss方程的水平本原分母有8n log n+O(n)的Mahler高度；固定有理特化后至少7n log n量级不能被原a_n分子吸收。用奇p几何测度的非零有理极限和p=2的准确估值，证明同一1/2特化在原Néron坐标确有无穷非整素数。它们仍可能来自inert或移动水平因子，不能算作原Mellin判据的无穷p。并给处处竖直Gauss整且复1/8阶整的明确超越反例，固定Bost入口尚缺的水平条件。完整源稿已逐字收录正式证明。
