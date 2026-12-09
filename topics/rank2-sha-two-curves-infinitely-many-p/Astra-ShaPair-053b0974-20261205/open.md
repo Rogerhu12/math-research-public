@@ -161,3 +161,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 195把全部大ordinary p的两原测试同时写成同一有理quartic表示、同一sphere阵上的两整一阶矩。要完成第一目标仍须证明无穷不同p至少一个Θ′(0)非零；整体测度μ=0、任意有限阶character处非零或正Katz消失阶为偶数均不足。
+
+
+196消除了原disc3第一chart的任意type标度与共同参考范数问题，且原whole joint measure μ=0；这不限制一阶vanishing order，仍需跨p指定导数非零的输入。

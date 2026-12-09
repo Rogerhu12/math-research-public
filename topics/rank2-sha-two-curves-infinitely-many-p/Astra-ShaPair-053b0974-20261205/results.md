@@ -737,3 +737,8 @@
 ## R57.195：一条有理quartic表示与两原曲线的整一阶测试
 
 [完整证明](results/R57-one-hundred-ninety-fifth-supplement-one-rational-quartic-twist-and-two-individual-usual-group-first-moments.md)。在E′:y²=x³+3x固定同一j_S-plus向量，由同一原sphere array的两旧符号构成整数S_a,r和S_c,r。完整primitive Katz比较给(Θ_a²)=(K137ι)、(Θ_c²)=(K219)，原M的估值为calibration加两倍Θ′；真实ordinary递推保p^{r−1}全深度，任一层非整除足以使对应原Q上whole usual primary有限。没有证明无穷p的一阶测试成功。
+
+
+## R57.196：原disc3固定第一chart的精确joint测试
+
+[完整证明](results/R57-one-hundred-and-ninety-sixth-supplement-a-fixed-rational-first-chart-test-for-both-original-primary-groups.md)。同一原非pure向量、完整old compact空间、两个真实不等宽chart给共同toric scalar及参考unit中心。外O(√X) calibration素数保原三行精确价，并由原joint整数测试回到两原whole usual primary。另由真实j137运载、reachable fibers和CV证原whole joint measure μ=0。dyadic conductor与全部chart标度已独审；不推出原一阶非零。
