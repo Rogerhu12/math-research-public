@@ -1,0 +1,12 @@
+{
+  "source": "f68d3af3eddb60be681835b7b55f60e61258df80",
+  "physical_parent": 48342171454,
+  "complete_artifact": 16304731438,
+  "sha256": "56f245fe24b7315bec3ef1b114b56d961b19fecf34e8698f1217211d97d47673",
+  "parent_world_updates": 34,
+  "parent_independent_log_peak": 0.15703451721468625,
+  "parent_full_cell_focal_search": 0.9944738573248734,
+  "hermite_boundary_jet_order": 2,
+  "degree": 1,
+  "strict_full_shear_derivative": true
+}
