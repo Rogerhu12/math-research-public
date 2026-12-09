@@ -51,7 +51,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('ca5f552af4f00dc499c20073329837232752403e',52743),('79acb2095a8e62483b3081dc2c9ac007c9b45640',3682)]:
+          for oid,size in [('ca5f552af4f00dc499c20073329837232752403e',52743),('79acb2095a8e62483b3081dc2c9ac007c9b45640',3688)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
