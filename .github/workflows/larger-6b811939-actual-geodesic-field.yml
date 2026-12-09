@@ -1,4 +1,4 @@
-name: Larger closed nonround cap geodesic inputs
+name: Larger closed geodesic common metric fit
 on:
   workflow_dispatch:
   push:
@@ -15,13 +15,13 @@ jobs:
     timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
-      LARGER_PURE_BLOB: 65308c179c0fca5ab953d0bb842f77e41e7a0877
+      LARGER_PURE_BLOB: 96a3ec925a591dd643758a7e4a4dfcee676d116e
     steps:
-      - name: Run all 144 closed physical inputs and eight independent grids
+      - name: Run both original 89-variable 32-step budgets and complete independent audits
         shell: bash
         run: |
           set -euo pipefail
-          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-16"
+          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-17"
           mkdir -p "$LARGER_GEODESIC_WORK"
           curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_GEODESIC_WORK/pure.json"
           python3 - <<'PY'
@@ -44,7 +44,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: larger-closed-nonround-144-complete-runtime
-          path: ${{ runner.temp }}/larger-geodesic-16/*.json
+          name: larger-closed-common-metric-89x32-runtime
+          path: ${{ runner.temp }}/larger-geodesic-17/*.json
           if-no-files-found: error
           retention-days: 30
