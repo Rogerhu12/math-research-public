@@ -287,3 +287,5 @@
 2026-12-09 20:57:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：A quadratic saving in the denominator lattice of the same ordinary primitive minors。同一固定P₆,−的near-principal非零Hankel，在3m至6m的ordinary带有精确负Smith：e_p=1为p⁴的L份，e_p=2为p²的L份，e_p≥3至多L个p。原bad的同矩阵允许分母预算因此节省(3/2+o(1))m²；未把该带节省当全prime闭合。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:57:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：Every Cartan multiplicity coordinate lies in each primitive strict rational Selmer line。任意Galois-equivariant μ 都有两真实辅助素的norm、整descent和finite–singular公式，无须μ升精度；原坐标落每个primitive q-strict Selmer循环线，任非零即迫通常有限，先给有限Sha exponent共同下界。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:57:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The exact transverse Cartan Kummer image and the common full Sha half-length。q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。完整源稿已逐字收录正式证明。

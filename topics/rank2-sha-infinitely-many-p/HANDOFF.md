@@ -15,3 +15,9 @@
 任意Galois-equivariant μ 都有两真实辅助素的norm、整descent和finite–singular公式，无须μ升精度；原坐标落每个primitive q-strict Selmer循环线，任非零即迫通常有限，先给有限Sha exponent共同下界。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:57:42 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8d20f34bac6a43001df3318165fa4ad6ce241d33**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1558补证：The exact transverse Cartan Kummer image and the common full Sha half-length
+
+q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
+实际同步：2026-12-09 20:57:45 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bcbad337d2e8fcbc7e233f733c7d332604100b88**；相对前次已读提交，根 README 与本课题 README diff 均为空。
