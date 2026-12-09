@@ -51,3 +51,5 @@ Buium–Poonen 的原 ordinary-locus 函数逐项等真实算术微分 character
 真实 rank-one 因子上的 Hecke-Heegner 子群在 C(Q_p) 开；若原类全零则实际 arithmetic index i_C≥b_C，其中 b_C 是 Ψ 在 C[p^a] 上的实际像深度，local cokernel 精确 p^{b_C}，保留投影分母与 integral gluing。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:36:33 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ba33370d22796a746ff2742e3654dea5760cb9c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 20:36:38 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2a88fc1d93a2e64fadfd5a7cae54c4171aa7e25d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
