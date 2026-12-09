@@ -35,18 +35,32 @@ jobs:
           rows=[p for p in raw['tree'] if p['type']=='blob']
           print('CENSUS',len(rows),sum(x['size'] for x in rows))
           paths={x['path']:x for x in rows}
-          patterns=('accepted-ready-extracted','-ready-extracted','accepted-ready-source','-accepted-ready.json')
-          cand=[x for x in rows if any(p in x['path'] for p in patterns) and x['path'].startswith('notes/')]
-          print('TARGETS',len(cand),sum(x['size'] for x in cand))
-          for x in cand:
-              print('TARGET',json.dumps(x))
-              stem=x['path'].split('-accepted-ready')[0].split('-ready-extracted')[0]
-              for y in rows:
-                  p=y['path']
-                  if p.startswith(stem) and ('manifest' in p or p==stem+'.json.gz' or p==stem+'.json' or p==stem+'-resource.json' or 'retention' in p or 'archive' in p):
-                      print('INPUT',y['size'],y['sha'],p)
+          import subprocess,os
+          topic='topics/visible-flex-larger-amplitude/'
+          root='repos/Rogerhu12/math-research-public'
+          def api(endpoint):
+              return json.loads(subprocess.check_output(['gh','api',root+endpoint],stderr=subprocess.DEVNULL))
+          targets=[x for x in rows if x['path'].endswith('-accepted-ready-extracted.json')]
           for x in rows:
-              v=x['path'].split('/')[-1]
-              if ('strong_archive_accepted_fullflow' in v or 'retention' in v and ('legal' in v or 'ready' in v) or 'ready' in v and 'retained' in v):
-                  print('RELATED',x['size'],x['sha'],x['path'])
+              p=x['path']
+              if re.search(r'2026-11-13-strong-q(106|122|126).*?(accepted|fullflow).*?(manifest|archive)',p) or any(k in p for k in ['retention45-seven','q098-stage-provenance']):
+                  print('MANIFEST',x['size'],x['sha'],p)
+          memo={}
+          for target in targets:
+              tp=target['path']; stem=tp[:-len('-accepted-ready-extracted.json')]
+              if stem.endswith('q098'):stem=stem.replace('q098','q098-m28-newjac-actual-r1')
+              source=stem+'.json.gz'
+              logs=api('/commits?path='+topic+source+'&per_page=20')
+              print('HISTORY',source,[(item['sha'],item['commit']['message'].splitlines()[0][:95]) for item in logs])
+              for h in (logs[:3]+logs[-1:]):
+                  for sha in [h['sha']]+[p['sha'] for p in h['parents'][:1]]:
+                      if sha not in memo:
+                          subprocess.check_call(['git','fetch','-q','--depth=1','--no-tags','--filter=blob:none','origin',sha],stderr=subprocess.DEVNULL)
+                          tsh=subprocess.check_output(['git','rev-parse',sha+':'+topic+'notes']).decode().strip()
+                          vals=api('/git/trees/'+tsh)
+                          assert not vals.get('truncated')
+                          memo[sha]={v['path']:v for v in vals['tree']}
+                      tree=memo[sha];aa=tree.get(source.split('/')[-1],{});bb=tree.get(tp.split('/')[-1],{})
+                      if aa and bb:
+                          print('COEXIST',sha,source,aa['size'],aa['sha'],tp,bb['size'],bb['sha'],bb['sha']==target['sha'])
           PY
