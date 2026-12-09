@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完成真实双partial-pull与双README bootstrap，退旧步骤亦成功；继续8ae463c0/2470ecfe每20min双pull、320min，约17:40 UTC到期，**17:00前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小文本connector＋native。App#71为内容secondary限流，末13:50:37；全组停App后根14:02:38唯一必要H探通过，本条结论实写恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71末13:50:37/14:02实写恢复；#72末15:19:29，全组停App至根15:31:52唯一H读探成功，再以本次小写确认恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
