@@ -19,11 +19,11 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [原输入与真肩](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)：Γ06a3eaff、构造g55053572/Q64+16，core/end=.02/.45。旧19+2整管/双宏不迁新物；H³领严退役、e2c8debb不启。理想GC肩全几何48170127923已付，非Hermite误差。
 
-[解除冻结后17物](notes/2026-12-08-the-seventeenth-genuine-cauchy-world-releases-the-formerly-blocked-physical-feet.md)：48174585887/J147861108423，**258abab5/art16227580557**；原9后8真步。原23096坏足无控已全部放开；666113独立焦1.347093。94649旧漏足已补存，不再提取。原**48184037820/J147894247230**恢复全部失败大步热点＋完整f6的12Q/新g，继续实际物；尚待唯一回执，不重复旧8方向。
+[解除冻结后17物](notes/2026-12-08-the-seventeenth-genuine-cauchy-world-releases-the-formerly-blocked-physical-feet.md)：48174585887/J147861108423，**258abab5/art16227580557**；原9后8真步。原23096坏足无控已全部放开；666113独立焦1.347093。94649旧漏足已补存，不再提取。[真实第23物](notes/2026-12-09-the-twenty-third-actual-cauchy-world-retains-every-rejected-trial-hotspot.md)：**48184037820/J147894247230，b794ebef/art16231468747**，35旧拒试逐项复现且最坏足全漏活动；只补5265足后6真步。903170独立焦**1.086772**、f6误.265198；35旧方向价不再做。
 
 [56完整比较层](notes/2026-12-08-fifty-six-complete-comparison-layers-lower-the-actual-seventeenth-world-error.md)：**48183354547/J147891867262**，从f6原12层续44真图＋6真g步，同17物未动。392551点误.163560，462920独立**.164431**；新束**7123a769/art16230196926**含全部Q/g、完整银行和逆证，须整体恢复。48正控>.4948754；K[-.971031,.831133]仅数值。新几何足焦**1.356107**已保存，下一真物必须入银行；不能只改比较图修物理焦。
 
-[共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全证、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义。[真XYZ/Q/g联合方向](notes/2026-12-09-release-the-actual-world-comparison-chart-and-global-tensor-in-one-joint-direction.md)已提交唯一原生：只接48184037820实际返回物与56层束，先全银行重价后做新步。仍欠完整闭管、全时固定g1ppm、冻结机器与mesh。
+[共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全证、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义。[真XYZ/Q/g联合方向](notes/2026-12-09-release-the-actual-world-comparison-chart-and-global-tensor-in-one-joint-direction.md)**48192062250/J147922182082**已接实际23物与56层束全银行重价后做新步；当前b5da28a0原生不重启，后续源已改正违规峰活动排名。仍欠完整闭管、全时固定g1ppm、冻结机器与mesh。
 
 ## B global：完整变弯曲腰与全闭指标
 

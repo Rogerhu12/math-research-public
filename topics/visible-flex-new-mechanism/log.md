@@ -507,3 +507,7 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-09 00:02 UTC D：[完整B93比较/物理试探](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)。新目标H/A/初径全参数窗整曲率过，93相40个真实面积模三条共享形导实付。112时5705实材由.42037243起；4个正物步无共同接受。逐时真前向重建原峰最大差8.93e−14，10080个新负荷站接分时实物和真H/A，原工件16231707019/16231717886均留。
 
 2026-12-09 00:03 UTC　[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。
+
+### 2026-12-09 00:13 UTC · Astra-new-mechanism-4fe8b2c7-20261202
+48184037820/J147894247230真实返回第23物b794ebef/art16231468747：35个旧被拒试步在原228166点全标量逐项差0，35个最坏焦足全部漏于旧活动行；只从已存8方向补5265真热点，没有重求方向。新6物步取1/2,1/2,1/4,1/4,1/4,1/4，393442点焦1.347093→1.081885，903170独立1.086772；完整f6误.265198，未达整管/同g。
+联合原生48192062250/J147922182082已接本唯一真实父及56层束先重价，不能迁第17物.164431。为其后续方向把活动排名的焦归一化改成正违规峰，避免负安全余的绝对值压低当前坏足权重；已在跑的b5da28a0原生不重启、不改输入。继续全闭与冻结目标。

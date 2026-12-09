@@ -32,7 +32,7 @@ def select_activity(state,z,Q,previous,required,cfg):
                            [worst_in_bins(Q[:,0],s,cfg["activity_bins"]) for s in scores[:2]]))
     old=np.asarray(previous,dtype=int)
     candidates=np.setdiff1d(np.unique(np.r_[representatives,old]),mandatory)
-    peakf=max(float(np.max(abs(state["focal"]))),1e-8)
+    peakf=max(float(np.max(state["focal"])),1e-8)
     peake=max(float(np.max(state["relative_error"])),1e-8)
     rank=np.maximum(state["focal"]/peakf,state["relative_error"]/peake)
     slots=max(0,cfg["maximum_selected_activity"]-len(mandatory))
