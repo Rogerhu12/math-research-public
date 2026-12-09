@@ -21,3 +21,13 @@
 在惯K且分裂全部实际real self-twist fields的研究素集（密度至少1/16），以DLR真实ordinary/vertical切向和GPJ反权Bol同权下降，构造原全Hamilton表的weight2超收敛尖点源D；旧3分歧Euler、全部contents和两signed根均保留。严格证明P_{<1}D=−24 A_p f300^(30)/δ，包含原未细分球向量，并由等变residue序列付清proper modular cohomology；原f300完整旧分量没有额外unit-root类。用E225上的实际division norms把每个Fourier系数写成固定E[p]端点的相对积分，明确其单个绝对dlog为Tate斜率1不能代替目标；未宣A_p在无穷p非零。[完整证明](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)。
 
 实际同步：2026-12-09 05:59:29 UTC，Actions run 48240166182 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2a2e0f24471c9e22365e788098d89c1f79d771e2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## Root复核与正在推进（2026-12-09 06:15 UTC）
+
+R1490正式提交 af4671d58a7c3377bd4e87699d733d556ca3425c、R1491正式提交 5164cb283efacdd4ea4462582f66e1f53a67e148、R1492正式提交 8093226f3dc38d9f13741bc45bb64ac6a79ff11a 的完整正文均已与四人全文审定源稿逐字核对（仅登记脚本调整相对链接）；三次Actions完整job均回读，PUBLISHED与正常push成功。R1490另一次实际pull为05:53:54 UTC / 75b1a91138d8aa44275149179a36fb080e457aff，两README diff为空；后两次逐条见上。最新已读根README blob b9484a599d60e395cafa7258690df32bca330fc2、课题README blob b886e004cde6a04de19351954aca986d939db3bb 未变。
+
+05:43:38 UTC原生终端实际重试在执行前报环境不可用，不记成成功pull；工作树仍为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717。仍通过已授权的小文本源稿及Actions实际部分克隆/pull/rebase/正常push继续，环境恢复后补原生同步。私有QUEUE于05:58:11 UTC回读 blob a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2，本课题保持“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”。
+
+待登记源 9bc79f39fb4a98d5c9c22a72f1f281d13ecb8482 / 75375eed271ecbe08fbe74b24b44a533df195d86 为惯性混合高度与signed Bockstein合稿，26607B；两peer已全文通过，root正在核原始BKO、AH-II与Nekovář。其结论是每个适用惯p的原首导与通常有限性双向判据，仍须无穷p非零。普通方向正在支付真实Igusa塔作用、固定有限CM分支闭包与原两变量条件零的保持；惯性方向继续实际global椭圆单位派生类及标记相对扩张比较。尚未支付的作用、相位、非零均不作为已证结论。
+
+原主目标仍未完成；更新后的open/GAPS区分已付清的投影和剩余跨素数非零。继续实质证明，不等待用户回复。
