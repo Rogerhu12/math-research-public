@@ -13,7 +13,7 @@ At the R607 lock the R618 Gauss response with zero phase datum meets the R600 re
 | \(|h_\tau|/w^2\) | \(4.386071\,10^{-7}\) | \(3.282806\,10^{-7}\) |
 | \(|h_\theta|/w^2\) | \(4.079710\,10^{-8}\) | \(5.235893\,10^{-8}\) |
 
-On elements 0–1 and 4116–4118, the radial Hessian bounds reach .105417 and .088300. Both cut traces separately meet the .0002 polar and .001 radial/angle thresholds. The acoustic strip and integrated phase conditions remain open. [Both original cuts](2026-12-09-e68bc6c3-R618-two-physical-cut-energy-budgets.md).
+On elements 0–1 and 4116–4118, the radial Hessian bounds reach .105417 and .088300. Both cut traces separately meet the .0002 polar and .001 radial/angle thresholds. The complex angular strip and integrated phase conditions remain open. [Both original cuts](2026-12-09-e68bc6c3-R618-two-physical-cut-energy-budgets.md).
 
 ## A local continuous radial complement
 
@@ -45,3 +45,9 @@ For each open cell the executable uses 256 time intervals and simultaneous conve
 | 4116–4118 | 16239573274 | 70cd79c761c9b8189bcad8d9f38a8cab774a358ed72300d426f0e4edb1a339a0 |
 
 [Four independently verified intersections](https://github.com/Rogerhu12/math-research-public/actions/runs/48209071011).
+
+## First measured layer of the full meridian
+
+The two signed exterior graphs were both available on 53 additional intersections of the original 100-part common partition. The material calculation above gives continuous prices on 2,196 further elements. Together with the four original intersections, 2,319 distinct whole elements have measured values. The real eight-slot maximum is below .001 precisely on 400–2031, 2033–2242 and 3094–3167 among them, a total of 1,916 elements. This includes both true turns. Element 2032 has its separate earlier real certificate. On elements 0–399 and 4116–4118 at least one of these upper bounds exceeds .001. Both endpoint cuts retain their separate stronger trace results. The 1,799 other elements await their two graphs.
+
+The partial cover includes all eight physical components at four imaginary angular offsets, with measured indices and the complete original time mesh. The .0009 seven-component and integrated-phase tests use their own criteria. The 14 new pricing jobs reuse all four earlier files and omit 2032 from new computations. The collector verified range, hashes, distinct coverage and finite entries. Its result is artifact 16241525975, SHA256 b1e21fe4ccbe3791c223d99d3e43600002c03305651c4d5356e1d1ad42578980. [Actual layer and collector](https://github.com/Rogerhu12/math-research-public/actions/runs/48211065667) · [Manifest and element reader](r508_physical_material_integral/material_terminal_layered_cell_cover.py).
