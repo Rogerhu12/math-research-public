@@ -1,0 +1,8 @@
+{
+  "source_commit": "de0926326b3a262c88cf93628de55ec89dc492be",
+  "retained_current_manifest": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1717,
+  "tracked_directory_before_bytes": 199340642,
+  "registry_sha256": "dc675b08caa6611a8c0567b8054f132076475488a05b79996fd69c83f97dcea0"
+}
