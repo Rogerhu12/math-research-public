@@ -1,0 +1,15 @@
+{
+  "ellipse": [
+    "73/20",
+    "3/5",
+    "26/25"
+  ],
+  "waist_height": "amplitude*sin(u)^3*cos(u)^p in original perimeter angle",
+  "half_period": "central inversion",
+  "north_initial_transverse": "negative Frenet binormal",
+  "retained_quarter_radius_change": "61/20",
+  "angular_grids": [
+    128,
+    256
+  ]
+}
