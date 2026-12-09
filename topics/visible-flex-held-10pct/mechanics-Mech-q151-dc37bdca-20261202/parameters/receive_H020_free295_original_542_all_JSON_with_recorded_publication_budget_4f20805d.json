@@ -1,0 +1,60 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "case": "receive-H020-free295-original-542-successful-reader-JSON",
+  "original_execution": {
+    "run_id": 48259074655,
+    "job_id": 148148113835,
+    "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+    "attempt": 1,
+    "case": "read-H020-free295-live-decision-gradient-after-the-526-continuation"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48259074655,
+    "job_id": 148148113835,
+    "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+    "archive_id": 16262406852,
+    "archive_name": "q151-extension-48259074655-1-read-H020-free295-live-decision-gradient-after-the-526-continuation",
+    "archive_bytes": 36480,
+    "archive_sha256": "fd05f2a0823637231ed89ca7969fa6152c3f95b23dd086420bfc1741f6f2ff66"
+  },
+  "original_request": {
+    "entry": [
+      "scripts/read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "2eabcb539fdf2ecced73210e0e234046c79e945548d7bafb9407d4b0117ab94c"
+    ],
+    "plan": [
+      "parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+      "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612"
+    ],
+    "job": {
+      "name": "read-H020-free295-live-decision-gradient-after-the-526-continuation",
+      "script": "read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_actual_526_candidates_and_live_decision_gradients_4f20805d.json",
+        "--plan-sha256",
+        "8f675429b4b77ffa238ce212d742395beeda4e22e7987e9e411e9f7e0d56e612",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  },
+  "required_members": [
+    "actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "H020_full_shifted_direction_readback.json"
+  ],
+  "output_prefix": "original_542_reader",
+  "publication_budget_bytes": 500000
+}

@@ -1,0 +1,14 @@
+{
+  "name": "receive-H020-free295-original-542-successful-reader-JSON",
+  "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json",
+    "--plan-sha256",
+    "2e756c241a1006c055bc97a8c4b5f26a0cea6e0ee2f4582327e4bbd156c69ea1",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -16,7 +16,7 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 ## 历史源码和过程文件
 
-执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复278历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表85345 B/af81a887…、恢复器5116 B/e992bbae…，具体完整签名见固定复现说明。
+执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复322历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表99409 B/07e6c4af…、恢复器5116 B/762dce35…，具体完整签名见固定复现说明。
 
 15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
 
@@ -71,3 +71,9 @@ H020使用原9381 B/6d95206a…交付器，绑定542成功pure原ZIP16262406852�
 M20新保全档16262888201（108078409 B，dfefdabab23cd8a1c0ebf9ca0abb8e518e8f286a2c309ea8149698234cbb171a）含27个原字节容器。按固定c49bb2fc143d58549ac5507a3011659e987b3b0d的544保全回执11783 B/17b38113…核每个容器、uint8载荷、offset、count，再拼回原107978860 B/4c66f99a…ZIP。H060两原档保全回执4005 B/cadb2aaf…同样核源与往返；它们不是新的物理场。详细完整签名见[本批记录](notes/batch545_signed_material_cursor_and_original_H020_readback_4f20805d.json)。
 
 545容量补充40个已闭合读回脚本，原238行不变，所有完整原文均在同一固定de90998d…路径；helper仅更新登记bytes/SHA。净减311110 B。未来275 pure `read_H080_soft_free275_retained_snapshot_generations_and_original_material_work_4f20805d.py` 只区分原current/previous两代合法退休；pointer写入次数是下界，不能当作全部Armijo接受步数。实际执行、档与solver字段仍空，原物理尚待原M20输入。
+
+## 546：H020 原输出总预算
+
+原9381 B/6d95206a…JSON交付器不变；新参数 `receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json` 只把publication_budget_bytes从150000改为500000。原545日志在collect总量检查处失败，尚未发布任何原JSON；这不是原526物理或542纯读失败。每个原JSON仍须完整UTF8且<100000 B，原ZIP36480 B/fd05f2a0…身份保持。同一准确CASE已经在两个Step6早退，无须改恢复器。读回完成后再从实际原JSON决定后续物理输入。
+
+另44源码位置按既有恢复机制加入，原278行及同一source de90998d…均不变，322行表99409 B<100000。完整原文由代理整读核三签，root重建所有定位并核原current Git元数据。未新增科学运行或接受门。

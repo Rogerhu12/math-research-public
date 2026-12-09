@@ -1,37 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 545,
+  "batch": 546,
   "jobs": [
     {
       "name": "receive-H020-free295-original-542-successful-reader-JSON",
       "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H020_free295_original_542_successful_reader_JSON_outputs_4f20805d.json",
+        "{task}/parameters/receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json",
         "--plan-sha256",
-        "1a920f6f7ae08c96acee0794524f998763c6bf5fee8f17bdd54c07d5ae3b71a4",
+        "2e756c241a1006c055bc97a8c4b5f26a0cea6e0ee2f4582327e4bbd156c69ea1",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
-      ]
-    },
-    {
-      "name": "H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint",
-      "script": "measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.json",
-        "--plan-sha256",
-        "84685282b667ba3b2351d96f78247bc03020713a01c08108b13cb737ef914295",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
       ]
     }
   ]
