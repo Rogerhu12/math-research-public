@@ -38,7 +38,7 @@ def extra_raw(pool,t):
 def phases_row(F,t,base,extras):
     c=F.coefficients(float(t))
     x,_=pull(c['chart'],base-c['shift'])
-    xx=np.row_stack([x,extras])
+    xx=np.vstack([x,extras])
     W,Q=F.forward(float(t),xx)
     Y,e=inverse_two_jet(W,Q)
     return Q[:,0]%1.,Y,e
