@@ -1,0 +1,8 @@
+{
+  "source_commit": "fdc8f10bef4bee017a019cac7d7873b826757c60",
+  "retained_current_manifest": "results/runs/48298187190/extension-1-compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2232,
+  "tracked_directory_before_bytes": 199986416,
+  "registry_sha256": "de71f1d6b7e5435d51aa027f55d5fb0daa664d946cb5b48b3a59a8a96437bbae"
+}
