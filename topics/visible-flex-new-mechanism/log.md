@@ -392,3 +392,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 [The new smooth-clock/Φ join](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md) controls both normal curvature and reciprocal-slope speed on the entire interval. Its clock costs exactly 1/(1−ε), avoiding the factor two of a single logistic S interpolation. New physical transfers and their nonlinear responses retain separate obligations.
 
 2026-12-09 B：宽Φ新头首次实际传递已结束，但输出前查旧n9地址发现原272段只存每腿左端，故统一报告未保存。现先存新头，并从原末存地址r9−h8/16的真实幅+该1/8腿解析范给足n9下界，不重原512传递。
+
+## Root: actual mean and fourth response through the whole finite installation
+
+Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.971758576s. The finer 571050 intervals give second field2.475429616e9, mean2.327754827e9, fourth height2.557863837e8; q1e−6 already gives sampled Gram error.003220. [Full result and native hashes](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md). The infinite forced continuation is still open. Next input releases the radial mean and changes thin-layer matching toward rf′/f=1, rather than enlarging the old polynomial.

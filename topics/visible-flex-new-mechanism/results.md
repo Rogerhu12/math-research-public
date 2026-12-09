@@ -419,3 +419,5 @@
 - [Γ20整帽逐角共长端点方程与剩余两Gram窗](results/R940-the-corrected-gamma20-rim-and-one-flat-pole-are-joined-by-a-smooth-unit-tangent-endpoint-equation-at-every-cap-angle.md)。真边领与平极共存，256角端点余量已实价，独立焦与全Gram仍超限。
 
 - [Smooth positive joins with separate curvature and inverse-slope width budgets](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md): explicit flat endpoint germs, necessary width and constructive width, and the complete physical height-acceleration bound.
+
+- [Actual complete finite-tail forced second response](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md): two new meshes of the returned long cap and all 512 physical layers; second field 2.47543e9, explicit finite-polynomial Gram prices, and the separate mean/fourth-mode costs of a thin plateau.
