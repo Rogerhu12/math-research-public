@@ -1,0 +1,22 @@
+{
+  "name": "read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry",
+  "script": "read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.json",
+    "--plan-sha256",
+    "770243204ff392040334d0b73190981773452bd121fb5d25995e600a336300b1",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 573,
+  "batch": 574,
   "jobs": [
     {
-      "name": "H080-free50-53steps-i53-288tiles-future-radius-growth",
-      "script": "contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py",
+      "name": "read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry",
+      "script": "read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.json",
+        "{task}/parameters/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.json",
         "--plan-sha256",
-        "8e79d55f83cf9a317fbf2d829fd3b3bdae536ed4c8a17ae01241f260947d51d6",
+        "770243204ff392040334d0b73190981773452bd121fb5d25995e600a336300b1",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,17 +19,19 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     },
     {
-      "name": "H020-soft-free295-twelve-steps-and-1896-measured-total-secant-tiles",
-      "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+      "name": "read-H080-free265-saved-force-and-same-point-contact-replay",
+      "script": "diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_continue_twelve_steps_and_1896_total_secant_tiles_4f20805d.json",
+        "{task}/parameters/diagnose_H080_soft_free265_same_point_physical_replay_4f20805d.json",
         "--plan-sha256",
-        "3cedb99be261571df810afbdc60dd5ea3a995dbc2d5e42eeb6eae6836cca37c3",
+        "4431b6ed4023144665f8893b87c6e31bda49c3a4b96a09a8400708cf8c019bd8",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -37,11 +39,43 @@
         "--out",
         "{out}",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "20"
+      ]
+    },
+    {
+      "name": "read-H080-free275-saved-force-and-same-point-contact-replay",
+      "script": "diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/diagnose_H080_soft_free275_same_point_physical_replay_4f20805d.json",
+        "--plan-sha256",
+        "5dce0abd451d079db7d9faa67b5bc67445f3f858578e9bb834d7e2d4c054fcb1",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "20"
+      ]
+    },
+    {
+      "name": "H060-M28-original-natural-tangent-first-ordered-20-minute-stage",
+      "script": "accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.json",
+        "--plan-sha256",
+        "42c87fe5d0a67ba65f94117e4cd965039142eeead49e561136253b2bd97de124",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "20"
       ]
     }
   ]

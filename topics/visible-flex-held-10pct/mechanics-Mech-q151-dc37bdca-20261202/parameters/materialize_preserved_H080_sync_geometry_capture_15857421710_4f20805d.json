@@ -1,0 +1,58 @@
+{
+  "schema": "q151-H080-sync-geometry-capture-original-zip-from-preserved-chunks-v1",
+  "entry": [
+    "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+    "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337"
+  ],
+  "preserver": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "bindings": [
+    {
+      "original": {
+        "run_id": 47350839421,
+        "source_commit": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+        "archive_id": 15857421710,
+        "archive_name": "q151-extension-47350839421-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+        "archive_bytes": 86712983,
+        "archive_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6"
+      },
+      "preservation_request": [
+        "parameters/preserve_H080_twelve_phase_border_and_exact_native_geometry_4f20805d.json",
+        "c269077f249a88f595ef2b2a83df5d218897fd45ad36204c43962c9c327f09f4"
+      ],
+      "backup": {
+        "run_id": 48267852095,
+        "job_id": 148177813633,
+        "source_commit": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "archive_id": 16265678089,
+        "archive_name": "q151-extension-48267852095-1-preserve-H080-native-phase-border-and-geometry-capture",
+        "archive_bytes": 87489326,
+        "archive_sha256": "0d45a261e9fc94a9e4a6c28682e54a781825eca473c5dd368dfb1a571b987c4c"
+      },
+      "receipt": {
+        "member": "preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 10888,
+        "sha256": "43f8c1e038eebf7b7a7d9eb0edde813f946922b05c970ad6ea0dd1fc662a5431"
+      }
+    }
+  ],
+  "evidence": {
+    "fixed_commit": "3a373118fe27c202330dd1f411da24aef4608199",
+    "receipt_path": "results/runs/48267852095/extension-1-preserve-H080-native-phase-border-and-geometry-capture/output/preserved_registered_original_archive_byte_chunks.json",
+    "receipt_bytes": 10888,
+    "receipt_sha256": "43f8c1e038eebf7b7a7d9eb0edde813f946922b05c970ad6ea0dd1fc662a5431",
+    "original_expiry_recorded": "2026-12-09T15:41:33Z"
+  },
+  "scope": "Restore only the exact original geometry ZIP. Preserve original source_path_inputs archive/member/raw checks; no numerical array, physical source, integration, or accepted work changes."
+}

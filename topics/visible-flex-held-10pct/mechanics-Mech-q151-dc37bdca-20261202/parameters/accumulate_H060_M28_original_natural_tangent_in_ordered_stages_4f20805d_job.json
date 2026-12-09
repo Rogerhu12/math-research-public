@@ -1,0 +1,18 @@
+{
+  "name": "H060-M28-original-natural-tangent-first-ordered-20-minute-stage",
+  "script": "accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.json",
+    "--plan-sha256",
+    "42c87fe5d0a67ba65f94117e4cd965039142eeead49e561136253b2bd97de124",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "20"
+  ]
+}

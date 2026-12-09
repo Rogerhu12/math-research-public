@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 56674
-REGISTRY_SHA256 = "0a46b5bdcda5c7b93275cf1c4e04a7d80812926c053e0021872e6dd5ce391cab"
+REGISTRY_BYTES = 69296
+REGISTRY_SHA256 = "dd72f427b91fa0ff52c82d89353f1d6ffa63cd9498b636b8eeb42af7824a4ee9"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -162,6 +162,47 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
     "contact_H060_soft_sync_return90_actual634_received_4f20805d.json",
     "contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805d.json",
     "contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json",
+    "contact_F15_30deg_K24_M20_received_4f20805d.json",
+    "contact_F15_30deg_K24_M24_measured_4f20805d.json",
+    "contact_F15_30deg_K24_two_directions_fields_received_4f20805d.json",
+    "contact_F15_30deg_K24_two_directions_readings_4f20805d.json",
+    "contact_F15_30deg_decreasing_K12_K16_received_4f20805d.json",
+    "contact_F15_30deg_decreasing_K16_K20_received_4f20805d.json",
+    "contact_F15_30deg_decreasing_K20_K24_received_4f20805d.json",
+    "contact_F15_30deg_increasing_K12_K16_received_4f20805d.json",
+    "contact_F15_30deg_increasing_K16_K20_received_4f20805d.json",
+    "contact_F15_30deg_increasing_K20_K24_received_4f20805d.json",
+    "contact_F15_30deg_increasing_K24_M12_M16_received_4f20805d.json",
+    "contact_F15_30deg_increasing_K24_M8_M12_received_4f20805d.json",
+    "contact_F15_source_30deg_received_4f20805d.json",
+    "contact_F5_201_290_30deg_returned_4f20805d.json",
+    "contact_H020_compliant_sync_second_turn_received_4f20805d.json",
+    "contact_H020_fixed_free_192_actual_chronological_prefix_4f20805d.json",
+    "contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H020_fixed_free_return_zero_and_torque_release_source_received_4f20805d.json",
+    "contact_H020_fixed_free_second_turn_received_4f20805d.json",
+    "contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H020_measured_phase_and_second_turn_received_4f20805d.json",
+    "contact_H020_measured_second_turn_first_59_4f20805d.json",
+    "contact_H020_soft_free_192_actual_chronological_prefix_4f20805d.json",
+    "contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json",
+    "contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H020_two_sync_first_and_second_phase_candidates_4f20805d.json",
+    "contact_H040_fixed_free_207_accepted_first_return_prefix_4f20805d.json",
+    "contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H060_first_phase_and_chronology_4f20805d.json",
+    "contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+    "contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json",
+    "contact_H080_fixed_free_202_accepted_first_return_prefix_4f20805d.json",
+    "contact_H080_fixed_sync_192_actual_chronological_prefix_4f20805d.json",
+    "contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+    "contact_H080_soft_sync_191_actual_chronological_prefix_4f20805d.json",
+    "contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
 ))
 
 HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((

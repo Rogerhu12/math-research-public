@@ -1,0 +1,18 @@
+{
+  "name": "read-H080-free265-saved-force-and-same-point-contact-replay",
+  "script": "diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/diagnose_H080_soft_free265_same_point_physical_replay_4f20805d.json",
+    "--plan-sha256",
+    "4431b6ed4023144665f8893b87c6e31bda49c3a4b96a09a8400708cf8c019bd8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "20"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "schema": "q151-H080-657-preserved-geometry-readonly-source-review-v1",
+  "failure": {
+    "fixed_commit": "32ac6ca8bfabfe49266f695ccde00e2e2c37a663",
+    "run_id": 48340078746,
+    "job_id": 148431907580,
+    "source_commit": "589647c7ca88274ba18e40da1802b8fc4daa5cd6",
+    "step_7": {
+      "started_at": "2026-12-09T16:00:53Z",
+      "completed_at": "2026-12-09T16:01:37Z",
+      "conclusion": "failure"
+    },
+    "steps_10_11_12": "success",
+    "archive": {
+      "archive_id": 16303383392,
+      "archive_bytes": 12655,
+      "archive_sha256": "e59210fc88c4b8d2d00f65ebead1f9841039774f9c4c61621c843ab5736be4f1"
+    },
+    "stop": [
+      "results/runs/48340078746/extension-1-read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays/output/H080_657_readonly_saved_arrays_stop.json",
+      8231,
+      "8eb9a639f5dd7159cb55fb7c0f251f4264c1a9346640d473a3033fc8f737ad0b"
+    ],
+    "restored": [
+      "results/runs/48340078746/extension-1-read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays/output/H080_657_readonly_original_workspace_verified.json",
+      2021,
+      "fbc968153469419ac2b4a838a21e5452aea35c5caf34efa861d8177cc7fdb649"
+    ],
+    "preserved": [
+      "results/runs/48340078746/extension-1-read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays/output/H080_657_original_740_members_preserved.json",
+      880,
+      "7641b03ca839debb82b325efa96b644eaf019e1223eacfb96bb105392e11486f"
+    ],
+    "reason": "The original geometry_capture archive download subprocess for ID15857421710 failed before observe_arrays_only. No full W or corrected algebra/projection result was generated. The exact original 740-member inventory was verified before reconstruction and unchanged on exit.",
+    "original_archive_expiry_recorded_in_signed_547_preservation": "2026-12-09T15:41:33Z",
+    "exact_current_artifact_endpoint_not_queried_successfully": true,
+    "new_material_integrations": 0,
+    "new_equilibria": 0
+  },
+  "original_text_sources": [
+    {
+      "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+      "path": "scripts/contact_H080_soft_sync45_measured_phase_continue_4f20805d.py",
+      "bytes": 17540,
+      "sha256": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a",
+      "git_blob": "5ef52c4daaf4747341335a87def7c2059b76c5a9"
+    },
+    {
+      "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+      "path": "scripts/contact_source_path_inputs_4f20805d.py",
+      "bytes": 7014,
+      "sha256": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+      "git_blob": "28d78558b707f1ba1eb3c6c27c683373b5505070"
+    },
+    {
+      "ref": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+      "path": "scripts/materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+      "bytes": 18936,
+      "sha256": "f691520e8493956b8e9fba2d3df3818e20430771b9fe49d96ad29982ae8969b0",
+      "git_blob": "bd97c3a8113e0b25e5329ff7838dcac1abad2727"
+    },
+    {
+      "ref": "3a373118fe27c202330dd1f411da24aef4608199",
+      "path": "results/runs/48267852095/extension-1-preserve-H080-native-phase-border-and-geometry-capture/output/preserved_registered_original_archive_byte_chunks.json",
+      "bytes": 10888,
+      "sha256": "43f8c1e038eebf7b7a7d9eb0edde813f946922b05c970ad6ea0dd1fc662a5431",
+      "git_blob": "71ca59a6b65fe56b553a730759e8772c4dcd6468"
+    }
+  ],
+  "exact_consumer_contract": {
+    "source": "cap=q['geometry_capture'];cr,cz=archive(cap,work/'material')",
+    "loader": "pack=folder/(str(rec['artifact_id'])+'.zip'); subprocess only if pack does not exist; original run identity, whole ZIP bytes/SHA, member signatures and raw arrays still checked.",
+    "target_relative": "original_frames/synchronous_frame/material/15857421710.zip",
+    "consumption": "captured_native/capture.json and its signed arrays; no replacement geometry or numerical array.",
+    "scientific_consumer_changes": 0
+  },
+  "clone_contract": {
+    "base_functions": [
+      "original_identity",
+      "settings",
+      "check_backup",
+      "materialize"
+    ],
+    "one_shared_independent_globals": true,
+    "replacements": [
+      "HERE",
+      "SCHEMA",
+      "ORIGINALS",
+      "REQUESTS"
+    ],
+    "function_rebindings": [
+      "original_identity",
+      "settings",
+      "check_backup",
+      "materialize"
+    ],
+    "defaults_kwdefaults_closure_retained": true,
+    "selected_record_unchanged_globals": [
+      "check",
+      "read_member",
+      "json",
+      "signed",
+      "PRESERVER",
+      "TRANSPORT",
+      "RATE",
+      "CHUNK_BYTES",
+      "KEYS"
+    ],
+    "unchanged_algorithms": "Original selected_record, backup download, rate wait, byte-container parsing, per-chunk payload checks, concatenation and whole-original-ZIP checks.",
+    "existing_target_branch": "Only verifies actual original ZIP bytes/SHA; does not claim the backup container was read in this invocation."
+  },
+  "readonly_wrapper": {
+    "implementation": [
+      "scripts/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.py",
+      "79a3df064db9c3e33fad4189c43bc6c2f01e4e6fe3f0f0ce739961397916fe5d"
+    ],
+    "original_request": [
+      "parameters/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.json",
+      "ab63fb5b1ecc57e1beba9d6780bab0f2f21c21cad8bdbf4b4941564f2d9eef41"
+    ],
+    "run_clone_global_changes": [
+      "HERE",
+      "actual"
+    ],
+    "before_run": "Materialize the exact geometry ZIP, then invoke the unchanged read-only implementation with the truthful new entry identity.",
+    "retained_contract": "Original four observation substitutions, named direction/trial payload checks, list accepted/material payload checks, immutable740 grid copy, no material integration and no new equilibria remain intact.",
+    "published_output": "Original scalar diagnostics/fullW plus small truthful geometry delivery/origin references; do not republish old740."
+  },
+  "files": [
+    [
+      "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+      2504,
+      "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337",
+      "0ffcde30dbf085be4b94b412b6c45539711b7738"
+    ],
+    [
+      "parameters/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.json",
+      2756,
+      "d1c3da873d711a2838d56f8f791932fa296268aa4cf0ec459a3bc76df84a6e51",
+      "1b091658ea5886758c97f42c84414d7f812d6a45"
+    ],
+    [
+      "scripts/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py",
+      6969,
+      "76a9dd26595d91ec62af378fa5f38971fe447afd871d0bac083d5a61422691f1",
+      "78132d9b1515cca19f34f53a033d7839312b970f"
+    ],
+    [
+      "parameters/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.json",
+      9420,
+      "770243204ff392040334d0b73190981773452bd121fb5d25995e600a336300b1",
+      "8cfa0fea82d0c616a33256671cd194c65bf990b9"
+    ],
+    [
+      "parameters/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d_job.json",
+      583,
+      "471be6f39ddf5aa1b626fbb9068a2276ce5e2738743cd7dc6a7e0f3cd7900f44",
+      "bd4b1cb8cc4ba847defd5dbe458ee1197b0c9106"
+    ]
+  ],
+  "native_selector": {
+    "status": "Independent new row for root to merge; public table/helper are not changed in this no-ref.",
+    "table": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+    "observed_base": {
+      "ref": "140da749267782b6feeacf19625ac1bcbf400e31",
+      "bytes": 26331,
+      "sha256": "d0d1f5bc07d6df2491672b1d37862b5a9b70a43afff91324d13b2fa28ba9c641",
+      "rows": 12
+    },
+    "copy_from_worker": [
+      "scripts/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.py",
+      "79a3df064db9c3e33fad4189c43bc6c2f01e4e6fe3f0f0ce739961397916fe5d"
+    ],
+    "only_changed_key": "worker",
+    "append": {
+      "worker": [
+        "scripts/read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py",
+        "76a9dd26595d91ec62af378fa5f38971fe447afd871d0bac083d5a61422691f1"
+      ],
+      "grid_relative": "original_frames/compliant_native/15734418475.zip",
+      "native_registration": [
+        "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "native_cycle"
+      ],
+      "original": {
+        "run": "46926975423",
+        "case": "contact-h080-compliant-sync-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+        "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+        "artifact_id": 15734418475,
+        "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+        "zip_bytes": 1349631
+      },
+      "path_sources": [
+        [
+          "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+          "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+        ],
+        [
+          "scripts/contact_H080_compliant_natural_A_first_return_4f20805d.py",
+          "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058"
+        ]
+      ]
+    }
+  },
+  "validation": {
+    "static_source_inspection": true,
+    "local_python_executed": false,
+    "numerical_job_dispatched": false,
+    "main_changed": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-M28-natural-tangent-checkpoint-readback-v1",
+  "entry": [
+    "scripts/read_H060_M28_original_ordered_natural_tangent_checkpoint_4f20805d.py",
+    "121f07767cffbe69f8dce09aef7ccbff76d4efe3e9b1de221e6bf1b4fe24a713"
+  ],
+  "physical_entry": [
+    "scripts/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py",
+    "7f6d2707d907b2c31b93a7066d0d0515a2cdb53038f4b0d39fd904cd4c4bf0d2"
+  ],
+  "physical_plan": [
+    "parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.json",
+    "42c87fe5d0a67ba65f94117e4cd965039142eeead49e561136253b2bd97de124"
+  ],
+  "physical_job": [
+    "parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d_job.json",
+    "7d5de0198efb71e8dcb3574b1944db28fb85793f971063f2ab3f7f791f71a4e4"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "reader_case": null
+}
