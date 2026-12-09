@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1554（Actual finite-layer Heegner points and the usual primary groups of two fixed curves）**。对E225与非CM389a分别固定13个秩一Heegner域；BCS已发表有理主猜想含CM、Howard导出高度及整t饱和给通常Sha有限当且仅当某实际有限层D_n Z_n不被p^n整除，给原点商中准确阶p^{max(0,n-d)}。未证明无穷研究p通过检验。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
 - **R1553（The full augmentation index and the native local smallness）**。准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
 
 - **R1552（The full Cartier image and the original inert first Bockstein）**。原完整 unary theta 的 canonical isogeny trace 给原中心准确6p阶 Cartier 零；节点极界、Riccati 方程及真实 trace 第一变分消去所有未知 Frobenius/Hodge 项。原 N_p(0) mod p 成为同一固定旧标记函数、单个 Jacobi–Padé 行、短补周期对数的两个明确有限域系数之差，所有除p边界保留。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。

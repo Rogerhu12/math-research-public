@@ -199,3 +199,7 @@
 2026-12-09 19:01:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：The actual first two-input iterated period and its tame trace。实际α=dZ/Z²、β=YdZ/Z的长度≤6全部p次残数归为五个字母计数；首新αββ准确为原theta Hadamard平方的完整有限tame trace，保留非平η与η逆配对，说明须补对角输入才能由原坏门推此消失。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:02:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Linear row bounds for the actual nonzero Hankel minors。直接Wronskian零点重数界与真正旧代数因子的field norm，证明两个固定惯性核的Pade接触阶O(N)；因此每阶r的非零Hankel子式可在O(r)行内找到，常数在研究p之前固定。仍须建立同一矩阵的坏素数秩下降与分母成本。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:02:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554。对E225与非CM389a分别固定13个秩一Heegner域；BCS已发表有理主猜想含CM、Howard导出高度及整t饱和给通常Sha有限当且仅当某实际有限层D_n Z_n不被p^n整除，给原点商中准确阶p^{max(0,n-d)}。未证明无穷研究p通过检验。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 19:02:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
