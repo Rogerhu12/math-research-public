@@ -337,3 +337,7 @@
 2026-12-09 08:19:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1504。以完整level90及真平滑循环子群在fine elliptic变形曲线上构造整权一函数。Gross准典范升起、逐对象的Fr_q旧标识别及实际同源微分的tame不变性，把ξ_p第三数字精确降为第2(p+1)项。经Howe/Mazur–Messing整带过滤晶体比较、原曲面的universal extension两图和GH quasilog基，计算规范第二类方向的残余比例为−a_p；GH水平Hodge两坐标保留1−u^(p+1)/p。最终用独立于p的原固定水平germ H=Σh_n w^n 得h_(p+1)∈pO、h_(2p+2)∈O，且原首导为单位当且仅当h_(2p+2)+2a_p²h_(p+1)/p模p非零。仍需该固定组合的横向非零证明。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 08:19:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 08:40:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1505。把原水平Hodge变形逐周期实现为M_w(v)=v−w·bar(v)/A，保留完整90旧轨及真平滑子群，以二阶相消的绝对收敛格和证明每一系数为同一原中心Hecke值乘精确平滑因子。两个真正除法函数91与181配整Ramanujan向量场，分别核算Gauss–Manin的exact primitives，去掉所有额外分母素数，得到全n的I_n∈Z[1/30]。原E[δ]实结构固定有理归一；Wilson阶乘块与原惯Euler因子给I_(p+1)、I_(2p+2)都被p²整除，且s_p=0恰当I_(2p+2)−8a_p²I_(p+1)模p³非零。仍需原组合的无穷研究素数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 08:40:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

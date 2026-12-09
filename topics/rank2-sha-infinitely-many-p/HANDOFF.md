@@ -40,3 +40,9 @@
 根README blob b9484a599d60e395cafa7258690df32bca330fc2；课题README blob b886e004cde6a04de19351954aca986d939db3bb。08:25 UTC 再试原生工作树pull，命令开始前environment unavailable；不计实际同步。实际拉取已由上述job完成。私库QUEUE最近07:49:51核为本会话进行中。
 
 当前继续：固定水平H系数与原中心Hecke L值、真实无平滑old函数的全n阶乘整性，以及同一GH完整权的长系数关系正在冻结交审。原两系数组合仍未证无穷研究p非零；整形式函数非消、单个特征零系数非消、辅助变量无穷性均不替代此步。
+
+### R1505：原中心Hecke值与仅含固定坏素分母的全权有理数列
+
+把原水平Hodge变形逐周期实现为M_w(v)=v−w·bar(v)/A，保留完整90旧轨及真平滑子群，以二阶相消的绝对收敛格和证明每一系数为同一原中心Hecke值乘精确平滑因子。两个真正除法函数91与181配整Ramanujan向量场，分别核算Gauss–Manin的exact primitives，去掉所有额外分母素数，得到全n的I_n∈Z[1/30]。原E[δ]实结构固定有理归一；Wilson阶乘块与原惯Euler因子给I_(p+1)、I_(2p+2)都被p²整除，且s_p=0恰当I_(2p+2)−8a_p²I_(p+1)模p³非零。仍需原组合的无穷研究素数非零。[完整证明](results/R1505-two-primitive-central-values-and-one-rational-sequence-integral-away-from-thirty.md)。
+
+实际同步：2026-12-09 08:40:57 UTC，Actions run 48263130801 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f1a190cacb1cd32ccab965f19c16b53216fe84c7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
