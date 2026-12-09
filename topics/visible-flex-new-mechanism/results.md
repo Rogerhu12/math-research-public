@@ -66,3 +66,5 @@
 - [新解析椭圆腰与完整圆极盘](results/R940-an-analytic-elliptic-waist-and-two-complete-round-polar-faces-give-a-thick-moving-input-with-one-free-annulus.md)给出同一闭体真管≥.98、D<9.70、同相材幅≥3.05、去标像差>0；全圆极盘/回转领、整腰和正宽真负肩已具同g，余一个含镜副本的软环要达全角无关。曲率半径1.13863–23.24417。[高斯双体积分](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)保证任一小刚动扫盘+严格裸宏/管即可同相真变像，免特定R300或质心条件。
 
 - [两个整曲率与正Gauss质量严格通过的新闭环目标](results/R940-two-registered-torus-densities-have-directed-global-curvature-and-positive-gauss-mass-after-exact-area-normalization.md)，329084站、73时；[两张实际嵌入曲面的全三Gram参照](results/R940-two-embedded-reference-metrics-tested-against-the-full-registered-four-step-torus.md)，153223独立站。
+
+- [完整241相的新物理更新](results/R940-the-expanded-241-time-torus-accepts-a-world-and-metric-update-and-retains-a-two-phase-fourteen-percent-obstruction.md)：误差峰 .15779025，初径/同末双宏有向过，细焦比1.002146。另有[保两个真标的解析谐坐标修正与严格扁平代价](results/R940-a-single-positive-rank-one-map-matches-both-marked-points-of-two-harmonic-torus-charts-and-admits-a-sharp-flat-distortion-bound.md)，实际正材剪作业48244742795。

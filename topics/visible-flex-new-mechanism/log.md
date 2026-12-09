@@ -440,3 +440,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 06:34 UTC. [两张面积归一的目标](results/R940-two-registered-torus-densities-have-directed-global-curvature-and-positive-gauss-mass-after-exact-area-normalization.md)全域过曲率与正质量门，最细目标有限谱 $[.62072841,1.53697738]$。对同一四步世界另取[圆环与已证初嵌入作为参照](results/R940-two-embedded-reference-metrics-tested-against-the-full-registered-four-step-torus.md)；后者全局材图及尺度优化后原物谱 $[.37742943,1.78756686]$。继续真实面积物理归一和逐相精确保17足配准。
 
 2026-12-09 06:37 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新独有配置路径恢复未启动硬区。48244543210/J148099640192于恢复器KeyError、科学skipped，父bf65从未写effective文件；改按原直接配置blob9c24d90f恢复并核原生SHA。前一多文件ref更新报Action failed且新源未上main，现仅更本组core复用宿主和独有新cfg，原unused宿主及其触发路径不改，避免任何双触；原PDE/连续胞零重跑。
+
+2026-12-09 06:37 UTC / exact_jet_extension：真实241×2125更新48241234598 / art16255950421与独立短弧48242138529已在514e6387入库。新任共同SPD二相表下界>.1400787466；真初径≤9.5493838111，终材/像≥2.8979486282/1.1443186431。双标谐图正剪与单光滑共形度量真实后继48244742795/J148100307638，继承原物不回演原优化。

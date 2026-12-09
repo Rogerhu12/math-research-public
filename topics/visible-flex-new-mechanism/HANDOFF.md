@@ -33,7 +33,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## C exact jet extension
 
-[同一实体的241时、2125材独验](results/R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md)，48236667424/art16254621806。严格初径≤9.5478533321，同末材料/像幅≥2.9004506189/1.1530848211。新材1829在1/6时的采样焦比1.003710越.955工作半径，32相越界。新材1724的首末二进切向证使保存表上任共同SPD的相对误差>.14184412269。两独立谐网同选3/8与1为两真标谐差最远相，五项物理导FD≤4.57e−11。全XYZ与共靶续算48241234598；整时管与1ppm仍欠。
+[全241时×2125材的新实体和共靶](results/R940-the-expanded-241-time-torus-accepts-a-world-and-metric-update-and-retains-a-two-phase-fourteen-percent-obstruction.md)，48241234598/art16255950421。全表log峰 .16073663→.15779025，RMS .04650371→.04599194；.955工作焦比1.002146仍越。真初径≤9.5493838111，同末材料/像幅≥2.8979486282/1.1443186431；材1724首末二进导表对任共同SPD仍迫误>.1400787466。前一实体两真足弧的根包含3136次、完整路径通过0。[双标谐坐标修正](results/R940-a-single-positive-rank-one-map-matches-both-marked-points-of-two-harmonic-torus-charts-and-admits-a-sharp-flat-distortion-bound.md)及真实正材剪后继48244742795只接这次选中实体；全时管与1ppm仍欠。
 
 ## D cap　Bour 闭环的全局共同度量
 
