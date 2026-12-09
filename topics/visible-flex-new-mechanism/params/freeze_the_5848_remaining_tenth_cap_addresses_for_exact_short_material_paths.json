@@ -1,0 +1,18 @@
+{
+  "source": "2a6aec1b3d58daf6fadc13120ce2bd52c187fc5b",
+  "true_tenth": 48331458362,
+  "paired_parent": 48339927328,
+  "pending_by_part": [
+    780,
+    2136,
+    884,
+    2048
+  ],
+  "fixed_radius": "101/100",
+  "integer_tangent_resolution": "2^-20",
+  "outward_pi_bracket": [
+    "333/106",
+    "355/113"
+  ],
+  "input_box_artifact": 16299522075
+}
