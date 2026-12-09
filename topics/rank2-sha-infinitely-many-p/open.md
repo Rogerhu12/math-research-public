@@ -235,3 +235,58 @@ R1547 把原始 \(w=0\) 系数写成准确的五个 Hecke 因子边界值。宽�
 R1548 已将原严格像整地放入 projective compositum 上的 \(\theta^{-1}\) Kummer 子模，保留全部 \(p^n\) 层。对原严格输入在完整仿射 translation 扩张上，标量反演使全非循环 Hasse norm 和 weak-approximation 障碍都成为偶部，故每个奇 Kummer 类有实际全局 norm 代表，原像还可在 \(\Sigma\) 全为 \(p^n\) 次方。尚缺的是其余素位原像除子为 \(p^n\) 整倍。
 
 已推的 inflation 补证把全部 Bockstein 障碍压为至多一位，并消去下半线性塔降下来的全部 decomposable mixed tests。继续处理真正新 mixed 项。另普通侧在固定正密度集合 \(p\) 全裂于 \(K(E[2])\) 上，已经证明同一 \(R\) 的单侧 \(Y_{\pi,n}\) 仅 degree \(p^n\)，而原严格伴随像仍至少 \(b_pn-\min(e_\pi(R),n)\)；它与 R1546 的 \(v_\pi Z_Y\ge0\) 使用完全同一域。**仍须独立上界，基底伴随消失与全局 norm 存在都未排除新域中的严格像。**[R1548](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)；[单侧普通源稿](notes/2026-12-09-the-strict-adjoint-image-on-the-one-sided-ordinary-division-tower.md)。
+
+
+## R1548–R1551：当前可直接接续的精确对象
+
+**原主目标仍未完成。** 下列入口都保持同一固定曲线及整个通常主部，尚需对无穷研究素数的独立非零或上界。
+
+### 一个真实 norm 理想和一个有限射线类群
+
+R1548 在普通单侧塔上选定同一真正 Robert 函数的规范相容单位 \(u_n\)。它在 \(\omega^2\) 分量生成整个 \(\mathbf Z_p[\Gamma_n]\) 单位格。解实际循环 norm 方程 \(N\gamma=u_n\)、\((\gamma)=B^{1-\sigma}\)，则 \(\mathfrak d_{R,n}=NB\) 的 Artin 评价准确读取原 cup 行，且完整 augmentation 商是
+\[
+ e_{\omega^2}(IA_{X_n}/I^2A_{X_n})
+ \simeq\big(e_\omega(NA_{X_n}/p^nA_{V_n})/
+       (\mathbf Z/p^n)[\Gamma_n]e_\omega[\mathfrak d_{R,n}]\big)\otimes\alpha_n .
+\]
+惯性位用两个实际循环子域分别构造两个 norm 理想，再按原 CM 基组合；没有使用非循环 Hasse norm 断言。真正余项已落在这些具体理想所生的商中。
+
+另令 \(t_n(B)\) 为有限 \(p\)-群 \(B\) 中阶至少 \(p^n\) 的循环因子数。在原单点域 \(Y\) 中，潜在 \(b_p>0\) 强迫
+\[
+ t_n(\mathrm{Cl}_{p^{n+1}\mathcal O_Y})\ge
+ 1+[Y:K]+\max(b_p-1,0).
+\]
+这是一个实际有限模，不需先取无限射线类群极限。其超额准确为 Leopoldt 缺陷加最大 \(p\)-分歧阿贝尔群的 torsion 长因子数。Q 上的有理 Weil 首列又给实除点域 \(J_n=\mathbf Q(R_n)\) 的门槛 \(1+r_2(J_n)+r-2+b_p\)。**仍缺这些同一域上的独立上界。**[完整证明与全部补证](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)
+
+### 原惯性平方期间的固定代数截面及两位周期
+
+R1549 的 Mehler 恒等式保留两个各为 \(n\) 的独立 Hermite 阶：
+\[
+ u_n^2=35^2\,6!\,(-540)^{n-6}n!\,[Z^n](A(t)F_2(t)),\qquad
+ Z=tB/A,\quad (4t^3+27)A''+12t^2A'+7tA/4=0.
+\]
+\(F_2\in t^6\mathbf Q[[t^3]]\) 是固定代数函数。它已由原648旧标记与指定Vélu三同源的六个 Eisenstein 读数显式构成；旧3分量由90δ原像运输。准确首项为 \(F_2=t^6-29t^9/162+\cdots\)。
+
+对惯性 \(p\)，四个真实 Hasse 系数给整 \(J\equiv A\)、\(K/t\equiv B\pmod{p^2}\)，原首联合位是
+\[
+ \operatorname{Res}_0 F_2 W\,J^{p+1}K^{-p-2}\,dt \pmod{p^2}.
+\]
+它除以 \(p\) 后若非零模 \(p\)，即给原通常有限性。最新补证把两位周期完整化为 degree \(d<p/4\) 的 Jacobi 多项式、固定三 cusp 的两条对数与一条迭代积分；全部多项式及参数变分由固定 Cauchy 矩 \(1/(3i+3j+4)\) 和其一阶对数矩的子式读取，\(m=\lfloor p/12\rfloor\)。**原 \(F_2\) 加权后的高极仍须处理；无移动对数不等于这些高极消失。**[R1549](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)；[Jacobi与固定矩源稿](notes/2026-12-09-a-jacobi-polynomial-and-fixed-cauchy-moments-for-both-periods-of-the-joint-hermite-test-through-two-digits.md)
+
+### 原普通首槽的两个可直接读取的系数
+
+R1550 证明原首槽每个兼容 tame 分支的 \(\mu=0\)，且每个固定外部好素数在足够深本原层均为单位；任何移动外部分母素数必须满足 \(m\ll_p1+v_p(\ell^{D_p}-1)\)。四个原参考的极赋值精确相加为 \(-4/\varphi(p^{m-1})\)，故原首槽约化阶 \(d_{\omega^{-1},p}<4\) 足够推出通常有限。
+
+最新补证在同一固定函数 \(G=g(w^6)\) 上去掉 Igusa 周期。令 \(k=(p-1)/6\)、\(H=[t^k](1+225t)^{-1/2}\)，删去 Abel 对数的唯一 \(p\)-分母项后取 \(V^\circ\)，递推 \(Z=V^\circ-Ht^k\log Z\)。则
+\[
+ A_j=(jk)^{-1}[t^{jk-1}]g'(t)Z^j,\quad 1\le j\le4.
+\]
+前两项为零；后两项任一非零给原有限性。原648标记完整保留。split-7 深层的五条移动系数有明确线性独立证明，但完整无权 sphere 在原坏条件下全零，**尚不能将单边非平角色 donor 换成固定225的原因子。**[R1550](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)；[两个普通系数源稿](notes/2026-12-09-two-ordinary-characteristic-p-coefficients-of-the-original-marked-rational-function-and-the-primitive-inverse.md)
+
+### 固定秩零扭曲的经典反圆周塔
+
+R1551 使用固定 \(F=\mathbf Q(\sqrt{-2})\) 及已证 rank zero 的 \(E'=E_{-1800}\)。其反圆周 \(p^n\) 层的实反射子域 \(J_n\) 有真正注入
+\[
+ (\mathbf Z/p^n)^{b_p}\hookrightarrow\mathrm{Sel}_{\rm str}(J_n,E'[p^n]).
+\]
+全塔的 \((\gamma-1)^2\)-torsion 负部恰等于原紧支 cup 核，正部恰原 strict 群；第一层已经定位到 \(F_1\mathbf Q(E[p])\) 的实际类群之 \(E[p]\) 同型商。F 及其 p 塔的标量 p-rational 性只管平凡残余角色，尚未控制这个指定非平分量。继续求这里的真正上界，或其与原 Robert norm 理想的关系。[R1551](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)
