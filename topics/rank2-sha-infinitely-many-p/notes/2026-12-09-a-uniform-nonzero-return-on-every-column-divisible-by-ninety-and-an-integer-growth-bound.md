@@ -4,7 +4,7 @@ Let $H_{K,a}$ be the fixed rational binomial matrix of [the original spherical s
 $$
                    H_{K,90b}\ne0\qquad(K\ge K_0,\ b\ge1).           \tag{1}
 $$
-The same $K_0$ works for both [integer normalizations](2026-12-09-simultaneous-integer-normalizations-of-the-original-angular-values-and-their-binomial-returns.md) and their variant divisible by the index below. In particular the same-depth Pascal determinants on any distinct columns divisible by $90$ are nonzero once $K\ge K_0$.
+The same $K_0$ works for both [integer normalizations](2026-12-09-simultaneous-integer-normalizations-of-the-original-angular-values-and-their-binomial-returns.md) and their variant divisible by the index below. For each integer normalization in this assertion the chosen set of primes must include $89$. Its CRT height budget therefore retains the $89$ term even when other small primes are omitted. In particular the same-depth Pascal determinants on any distinct columns divisible by $90$ are nonzero once $K\ge K_0$.
 
 ## The characteristic-zero calibration at 89
 
@@ -52,4 +52,15 @@ $$
      \limsup_{i\to\infty}|T_{ai}|^{1/i}
               \ \ge\ \prod_{p\in\mathcal Q}p^{1+v_p(a/(p+1))}-1 .    \tag{3}
 $$
-Indeed $B_{K,a}$ is nonzero for all $K\ge K_0$ by (1). At each $p\in\mathcal Q$ its valuation is bounded below by $E_p(K,a/(p+1))-v_p(a)$. The quotient of this last bound by $K$ has limit $1+v_p(a/(p+1))$, by the defining minimum and Legendre's formula, using $j=K+1$ for the upper estimate. Consequently $\liminf_K |B_{K,a}|^{1/K}$ is at least the product in (3). If $\rho$ is the limsup on the left of (3) and is finite, then for any positive $q>\rho$ one has $|T_{ai}|\le C_q q^i$. The binomial theorem bounds $\limsup_K |B_{K,a}|^{1/K}$ by $1+q$. Letting $q$ decrease to $\rho$ gives the result. In particular, a subexponential integer normalization retaining these angular returns, if it could be established globally for the original inputs, would exclude every retained bad inert prime. The mean logarithmic height bound from simultaneous integer normalization allows positive exponential growth on such columns, so it alone does not supply that conclusion.
+Indeed $B_{K,a}$ is nonzero for all $K\ge K_0$ by (1). At each $p\in\mathcal Q$ its valuation is bounded below by $E_p(K,a/(p+1))-v_p(a)$. The quotient of this last bound by $K$ has limit $1+v_p(a/(p+1))$, by the defining minimum and Legendre's formula, using $j=K+1$ for the upper estimate. Consequently $\liminf_K |B_{K,a}|^{1/K}$ is at least the product in (3). If $\rho$ is the limsup on the left of (3) and is finite, then for any positive $q>\rho$ one has $|T_{ai}|\le C_q q^i$. The binomial theorem bounds $\limsup_K |B_{K,a}|^{1/K}$ by $1+q$. Letting $q$ decrease to $\rho$ gives the result. There is a stronger unconditional lower bound for the same limsup. Put $W_i^*=J_{ai}$ for $i\ge0$ with $W_0^*=0$. For every native prime $p$ the binomial forward difference at zero satisfies
+$
+ \Delta^K W_0^*=\sum_{i=0}^K(-1)^{K-i}\binom Ki W_i^*
+       \in p^{K(1+v_p(a/(p+1)))}\mathbf Z_p .
+$
+Indeed expand the bounded coordinate of $J$ in powers of $Y$. Each individual monomial evaluated at $Y=g^{ai}-1$ is a finite integer linear combination of $g^{aij}$ for $j\ge0$. Its $K$-th difference has factors $(g^{aj}-1)^K$, giving the asserted bound. Truncation in $Y$ converges at every one of the finitely many sample points. The differences are nonzero at arbitrarily large orders. Otherwise binomial inversion makes $W_i^*$ a polynomial in $i$. In the weight coordinate this would make the nonconstant bounded Iwasawa series a polynomial in $\log(1+Y)$, contradicting the Gauss-norm argument in the fixed-matrix source. Applying the same Archimedean binomial bound on this infinite subsequence and noting $W_i^*=aiT_{ai}$ proves
+$
+ \limsup_i |T_{ai}|^{1/i}\ge
+       \prod_{\substack{p\ \mathrm{retained\ inert}\\p+1\mid a}}
+                             p^{1+v_p(a/(p+1))}-1.                    \tag{4}
+$
+The unweighted differences in (4) give the growth obstruction already without any assumption on the usual primary group. The arithmetic that distinguishes the original derivative is the valuation of the *divided*, signed binomial sums $B_{K,a}$ themselves for all sufficiently large $K$. The Archimedean growth rate by itself does not make that distinction.
