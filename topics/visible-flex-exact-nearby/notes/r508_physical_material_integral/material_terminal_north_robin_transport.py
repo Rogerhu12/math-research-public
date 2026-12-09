@@ -35,6 +35,16 @@ def previous(root):
                 values[j]=np.minimum(values[j],p)
                 seen.append(j)
         if sorted(seen)!=[398,399,4116,4117]:raise ValueError('incomplete four-element observation')
+        directory=root/'long-prior'
+        if directory.is_dir():
+            seen=[]
+            for file in directory.rglob('north-physical-jets.npz'):
+                with np.load(file,allow_pickle=False) as data:
+                    j=int(data['index']);p=data['physical']
+                    if not np.array_equal(nodes,data['nodes']) or p.shape!=(8,) or not np.isfinite(p).all():
+                        raise ValueError('different verified constant-collar output')
+                    values[j]=np.minimum(values[j],p);seen.append(j)
+            if sorted(seen)!=list(TARGETS):raise ValueError('incomplete preceding northern collar')
     return merge
 
 
@@ -73,9 +83,14 @@ def groups(left):
     return blocks
 
 
-def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left):
+def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None):
     blocks=groups(left)
     count=len(blocks);a=base[target]['a'];d=base[target]['d']
+    radial=np.full(count,a);angular=np.full(count,d)
+    if kernel is not None:
+        for z,ix in enumerate(blocks):
+            av=[base[i]['a'] for i in ix];dv=[base[i]['d'] for i in ix]
+            radial[z]=(min(av)+max(av))/2;angular[z]=(min(dv)+max(dv))/2
     k=J[1:]*np.sqrt(d/a);rho=.143429934/np.sqrt(a*d);b=(1-rho)/(1+rho)
     X=nodes[-1]-nodes[np.r_[LAST,[ii[0] for ii in blocks]]]
     L=X[-1];den=1+b*np.exp(-2*k*L)
@@ -87,8 +102,8 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left):
         cv=[];rs=[];hm=[];tm=[]
         for i in ii:
             o=base[i];g=rows[i]['G'];v=bank[i];c=old[i]
-            cv.append([product_table(rows[i],o,j,n) for j,n in enumerate((a,0.,d))])
-            rs.append([abs(o['a']-a)+o['da'],o['e'],abs(o['d']-d)+o['dd'],o['ap'],o['ep'],o['dp']])
+            cv.append([product_table(rows[i],o,j,n) for j,n in enumerate((radial[z],0.,angular[z]))])
+            rs.append([abs(o['a']-radial[z])+o['da'],o['e'],abs(o['d']-angular[z])+o['dd'],o['ap'],o['ep'],o['dp']])
             hm.append([v['H0'],v['H1'],v['H2']])
             slope=prior[i].copy()
             slope[0]=min(slope[0],c[1]*g['w'],c[6]*g['w']**2)
@@ -106,31 +121,36 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left):
     # At a positive order the complex coefficient is half the cosine amplitude.
     far=np.minimum(mode_bounds(edge[left,0]),FIELD_H1*np.sqrt(MATERIAL_MASS*geom)*PAY)
     if extra is not None:far+=mode_bounds(extra[left])
-    cap=cut_modes(1,q is not None,base[LAST-1],a)
-    tensor=np.empty((4,count,count,355));bf=np.empty((2,count,355));bc=bf.copy()
-    far_weight=bf.copy()
-    for z in range(count):
-        tl=max(0.,X[z]-2e-13);tr=min(L,X[z+1]+2e-13)
-        far_weight[:,z]=[np.r_[1.,np.exp(-k*(L-tr))*plus(k,b,tl,tr)/den],
-                          np.r_[0.,a*k*np.exp(-k*(L-tr))*plus(k,-b,tl,tr)/den]]
-        bf[:,z]=far_weight[:,z]*far*PAY
-        bc[0,z]=np.r_[(L-tl)/a,np.exp(-k*tl)*(-np.expm1(-2*k*(L-tl)))/(den*a*k*(1+rho))]*cap*PAY
-        bc[1,z]=np.r_[1.,np.exp(-k*tl)*(1+np.exp(-2*k*(L-tr)))/(den*(1+rho))]*cap*PAY
-        for j,ii in enumerate(blocks):
-            sl=max(0.,X[j]-2e-13);sr=min(L,X[j+1]+2e-13)
-            # The disjoint exponential integral is its endpoint maximum times
-            # (1-exp(-k*h))/k. The maximum for an overlapping interval is
-            # 2*(1-exp(-k*h/2))/k, attained at its midpoint without constraints.
-            # The other exact endpoint factors retain their whole-box enclosures.
-            ticks=np.linspace(sl,sr,9)
-            l0=ticks[:-1,None];r0=ticks[1:,None];hh=r0-l0
-            overlap=(r0>tl)&(l0<tr)
-            wgt=np.where(overlap,-2*np.expm1(-k*hh/2)/k,-np.expm1(-k*hh)/k)
-            gs=four_kernels(k[None,:],b,tl,tr,l0,r0,L)
-            h=nodes[ii[-1]+1]-nodes[ii[0]]
-            for m,g0 in enumerate(gs):
-                zero=(L,0.,1.,1.)[m]*h
-                tensor[m,z,j]=np.r_[zero,(g0*wgt).sum(axis=0)]*PAY+1e-220
+    cap=cut_modes(1,q is not None,base[LAST-1],radial[0])
+    if kernel is not None:
+        tensor,bf,bc,far_weight=kernel(X,radial,angular,far,cap)
+        divisor=1.
+    else:
+        divisor=a
+        tensor=np.empty((4,count,count,355));bf=np.empty((2,count,355));bc=bf.copy()
+        far_weight=bf.copy()
+        for z in range(count):
+            tl=max(0.,X[z]-2e-13);tr=min(L,X[z+1]+2e-13)
+            far_weight[:,z]=[np.r_[1.,np.exp(-k*(L-tr))*plus(k,b,tl,tr)/den],
+                              np.r_[0.,a*k*np.exp(-k*(L-tr))*plus(k,-b,tl,tr)/den]]
+            bf[:,z]=far_weight[:,z]*far*PAY
+            bc[0,z]=np.r_[(L-tl)/a,np.exp(-k*tl)*(-np.expm1(-2*k*(L-tl)))/(den*a*k*(1+rho))]*cap*PAY
+            bc[1,z]=np.r_[1.,np.exp(-k*tl)*(1+np.exp(-2*k*(L-tr)))/(den*(1+rho))]*cap*PAY
+            for j,ii in enumerate(blocks):
+                sl=max(0.,X[j]-2e-13);sr=min(L,X[j+1]+2e-13)
+                # The disjoint exponential integral is its endpoint maximum times
+                # (1-exp(-k*h))/k. The maximum for an overlapping interval is
+                # 2*(1-exp(-k*h/2))/k, attained at its midpoint without constraints.
+                # The other exact endpoint factors retain their whole-box enclosures.
+                ticks=np.linspace(sl,sr,9)
+                l0=ticks[:-1,None];r0=ticks[1:,None];hh=r0-l0
+                overlap=(r0>tl)&(l0<tr)
+                wgt=np.where(overlap,-2*np.expm1(-k*hh/2)/k,-np.expm1(-k*hh)/k)
+                gs=four_kernels(k[None,:],b,tl,tr,l0,r0,L)
+                h=nodes[ii[-1]+1]-nodes[ii[0]]
+                for m,g0 in enumerate(gs):
+                    zero=(L,0.,1.,1.)[m]*h
+                    tensor[m,z,j]=np.r_[zero,(g0*wgt).sum(axis=0)]*PAY+1e-220
     def multiply(m,x):
         return np.einsum('ijm,jm->im',tensor[m],x,optimize=False)*PAY+1e-210
     j=next(z for z,ix in enumerate(blocks) if target in ix)
@@ -140,7 +160,7 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left):
              for o,n in ((0,0),(0,1),(0,2),(1,0),(1,1))])
     if q is not None:sw+=slots(far_weight*mode_bounds(extra[left]))
     logs=[]
-    for step in range(10):
+    for step in range(10 if kernel is None else 32):
         P=np.empty_like(ht);A=P.copy()
         for z in range(count):
             t=dt[z];h=ht[z]*J
@@ -153,30 +173,62 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left):
                           mode_bounds([ea*up+em*ua,ea*up1+ap*up+em*ua1+ep*ua]))+add[z,0]
             A[z]=np.minimum(convolution(c[1],t)+convolution(c[2],h)+e[1]*up+e[2]*ua,
                           mode_bounds([em*up+ed*ua,em*up1+ep*up+ed*ua1+dp*ua]))+add[z,1]
-        rf=np.stack([multiply(2,P)/a,multiply(1,P)])
-        af=np.stack([multiply(0,J*A)/a,multiply(3,J*A)])
+        rf=np.stack([multiply(2,P)/divisor,multiply(1,P)])
+        af=np.stack([multiply(0,J*A)/divisor,multiply(3,J*A)])
         ff=np.broadcast_to(f[:,None],ht.shape)
-        vf=np.stack([multiply(0,ff)/a,multiply(3,ff)])
+        vf=np.stack([multiply(0,ff)/divisor,multiply(3,ff)])
         hp=(bf+bc+rf+af+vf)*PAY
         ht=np.minimum(ht,hp[0])
-        dt=np.minimum(dt,(hp[1]+P)/a*PAY)
+        dt=np.minimum(dt,(hp[1]+P)/radial[:,None]*PAY)
         components=np.array([np.minimum(slots(bf),sw),slots(bc),slots(rf),slots(af),slots(vf)])
         s=components.sum(axis=0)*PAY
         # Recover the true slopes after summing far trace, cap and bulk budget.
         # The joint H1 trace inequality is used after angular summation.
         p0=np.dot(MASS,P[j])*PAY;p1=np.dot(MASS*J,P[j])*PAY
-        s[3:]=(s[3:]+[p0,p1])/a*PAY
+        s[3:]=(s[3:]+[p0,p1])/radial[j]*PAY
         s=np.minimum(s,[*[np.dot(MASS,ht[j]*J**n)*PAY for n in range(3)],
                          *[np.dot(MASS,dt[j]*J**n)*PAY for n in range(2)]])
         logs.append(s)
-    return np.array(logs),components,np.array([p0,p1]),np.array([ii[0] for ii in blocks])
+    result=(np.array(logs),components,np.array([p0,p1]),np.array([ii[0] for ii in blocks]))
+    if kernel is None:return result
+    # These complete-block observations use the computed functions themselves.
+    # The target-independent transfer uses the same representatives on every
+    # block, including blocks whose covariance intersections are still pending.
+    def observe(v):
+        return np.array([v[o]@(MASS*J**n) for o,n in ((0,0),(0,1),(0,2),(1,0),(1,1))]).T*PAY
+    sw=np.array([FIELD_H1*np.sqrt(((far_weight[o]*J**n)**2)@(geom/MATERIAL_MASS)) for o,n in
+                 ((0,0),(0,1),(0,2),(1,0),(1,1))]).T*PAY
+    if q is not None:sw+=observe(far_weight*mode_bounds(extra[left]))
+    all_slots=(np.minimum(observe(bf),sw)+observe(bc)+observe(rf)+observe(af)+observe(vf))*PAY
+    all_slots[:,3:]=(all_slots[:,3:]+np.stack([P@MASS,P@(MASS*J)],axis=1)*PAY)/radial[:,None]*PAY
+    modes=np.stack([ht@MASS,ht@(MASS*J),ht@(MASS*J**2),dt@MASS,dt@(MASS*J)],axis=1)*PAY
+    return result+(np.minimum(all_slots,modes),)
 
 
-def run(root,out,part):
+
+
+
+def physical_slots(g,v,previous,h):
+    wi=g['iw'];u=g['u'];m=v['d']/v['a']
+    hh,ha,haa,ht,hta=h*PAY
+    c=np.minimum(previous,np.array([hh,wi*ht,wi*ha,np.inf,wi**2*(hta+u*ha),
+                                 wi**2*(haa+u*ht),wi**2*ht,wi**2*ha])*PAY)
+    eff=v['a']-v['supA']-1e-12
+    if eff>0:
+        drift=v['ja']*(2*g['K']+3*v['pk']/g['W'])*(1.54*c[1]+.72*c[2]+c[0])
+        body=v['ja']*(v['rem']+v['eta']*v['pk'])+(v['pure']+v['frozen'])*wi**2
+        ed=(v['supD']+m*v['supA'])*c[5]+2*v['supE']*c[4]
+        c[3]=min(c[3],(v['st']+m*c[5]+(ed+8.63*(drift+body)+SQ*v['rawA']*v['tail'])/eff)*PAY)
+    return c
+
+
+def run(root,out,part,kernel=None):
     nodes,rows,ix,old,en,prior,mean,edges,sup,hull,packets,lower=inputs(root,previous(root))
     target=TARGETS[part]
     if target not in ix:raise ValueError('different remaining target')
     original=old[target].copy()
+    eligible=(np.max(old,axis=1)>=.001)
+    combined=np.full((LAST,8),np.inf);marked=np.zeros(LAST,bool)
     with np.load(first(root,'true-positive-cell-energy.npz'),allow_pickle=False) as data:
         if not np.array_equal(data['nodes'],nodes):raise ValueError('incompatible positive energy')
         old=np.minimum(old,data['physical'][:,0])
@@ -195,28 +247,40 @@ def run(root,out,part):
     out.mkdir(exist_ok=True,parents=True)
     values=np.minimum(original,old[target]);record=[]
     g=rows[target]['G'];v=base[target];wi=g['iw'];u=g['u'];m=v['d']/v['a']
-    for left in sorted(set(max(admissible,LAST-w) for w in (64,96,160,256,384,512,640)),reverse=True):
+    windows=sorted(set(max(admissible,LAST-w) for w in (64,96,160,256,384,512,640)),reverse=True)
+    if kernel is not None:windows=windows[part::2]
+    for left in windows:
         if left>=target:continue
         for state,bank in enumerate((base,centered)):
-            logs,cons,local,blocks=closure(nodes,rows,base,bank,q if state else None,extra if state else None,
-                                         edges,prior,old,target,left)
+            result=closure(nodes,rows,base,bank,q if state else None,extra if state else None,
+                                         edges,prior,old,target,left,kernel)
+            logs,cons,local,blocks=result[:4]
             h=logs[-1].copy()
             if state:
                 h[:3]+=q[target]['trace'];h[3:]+=q[target]['point']
-            hh,ha,haa,ht,hta=h*PAY
-            c=np.minimum(values,np.array([hh,wi*ht,wi*ha,np.inf,wi**2*(hta+u*ha),
-                                         wi**2*(haa+u*ht),wi**2*ht,wi**2*ha])*PAY)
-            eff=v['a']-v['supA']-1e-12
-            if eff>0:
-                drift=v['ja']*(2*g['K']+3*v['pk']/g['W'])*(1.54*c[1]+.72*c[2]+c[0])
-                body=v['ja']*(v['rem']+v['eta']*v['pk'])+(v['pure']+v['frozen'])*wi**2
-                ed=(v['supD']+m*v['supA'])*c[5]+2*v['supE']*c[4]
-                c[3]=min(c[3],(v['st']+m*c[5]+(ed+8.63*(drift+body)+SQ*v['rawA']*v['tail'])/eff)*PAY)
+            c=physical_slots(g,v,values,h)
+            if kernel is not None:
+                all_slots=result[4]
+                for k,ii in enumerate(groups(left)):
+                    for i in ii:
+                        if not eligible[i]:continue
+                        y=all_slots[k].copy()
+                        if state:y[:3]+=q[i]['trace'];y[3:]+=q[i]['point']
+                        combined[i]=np.minimum(combined[i],physical_slots(rows[i]['G'],base[i],old[i],y))
+                        marked[i]=True
             values=np.minimum(values,c)
             np.savez_compressed(out/f'north-green-{left}-{state}.npz',nodes=nodes,index=target,blocks=blocks,
-                                observations=logs,components=cons,local=local,physical=c)
+                                observations=logs,components=cons,local=local,physical=c,
+                                groupFive=result[4] if kernel is not None else np.empty((0,5)))
             record.append([left,state,h.tolist(),cons[:,4].tolist(),local.tolist(),c.tolist()])
     if not record or not np.isfinite(values).all():raise ValueError('incomplete physical collar')
+    if kernel is not None:
+        ix=np.flatnonzero(marked)
+        if not np.isfinite(combined[ix]).all():raise ValueError('unpriced physical observation')
+        np.savez_compressed(out/'north-all-groups.npz',nodes=nodes,indices=ix,physical=combined[ix])
+        passed=ix[np.max(combined[ix],axis=1)<.001]
+        print('ALL_NORTH_VARIABLE_GROUPS',part,json.dumps(dict(indices=ix.tolist(),passed=passed.tolist(),
+              north={str(i):combined[i].tolist() for i in TARGETS if marked[i]})),flush=True)
     np.savez_compressed(out/'north-physical-jets.npz',nodes=nodes,index=target,physical=values)
     print('LONG_NORTH_PHYSICAL',target,json.dumps({'physical':values.tolist(),'windows':record}),flush=True)
 
