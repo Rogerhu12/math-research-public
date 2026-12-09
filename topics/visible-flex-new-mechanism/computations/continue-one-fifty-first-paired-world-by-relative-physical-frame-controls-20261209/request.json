@@ -1,0 +1,31 @@
+{
+  "actual_joint_state_sha256": "2350418e44d24431dedd0b1ea5a4f7142d0d69258c262f4ee65879724e13f7ce",
+  "grid_ids": [
+    0,
+    1,
+    2
+  ],
+  "source_grid_position": 1,
+  "radial_controls": 15,
+  "angular_controls": 24,
+  "maximum_control": 0.07,
+  "maximum_iterations": 22,
+  "polar_release_arclength": 1.55,
+  "scope": "Move the same complete paired Cartesian sphere using relative rotations and a smooth released true polar tangent field. Every independent test evaluates the same trigonometric/quintic position correction and the same analytic polar patch. Frozen construction, target, and comparison chart do not vary. This branch has a finite three-grid audit.",
+  "restore": [
+    {
+      "run": 48240224176,
+      "trigger": "8171d532fc4cc6386310983fc2a95f69b550c881",
+      "artifact_id": 16253693042,
+      "artifact_bytes": 22610255,
+      "artifact_sha256": "b17711192f8e37fa0f1e39a8dfcebb3906141ef625de0a1fb031f390ed541239",
+      "members": [
+        "parent-physical-orthogonal-four-generator-field-0.npz",
+        "parent-physical-orthogonal-four-generator-field-1.npz",
+        "parent-physical-orthogonal-four-generator-field-2.npz",
+        "actual-polar-point-world-and-comparison.npz",
+        "summary.json"
+      ]
+    }
+  ]
+}

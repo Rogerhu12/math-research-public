@@ -55,14 +55,38 @@ def adjoint(l,R,o,z,physical,gP,gC,gV):
     return g
 
 
+
+def true_polar_jets(raw,summary):
+    W=raw['world'][0];Q=raw['comparison'][0];T=np.linalg.inv(Q[1:3]);D=T@W[1:3]
+    alpha=np.trace(D@D.T)/sum(summary['pole']['relative_Gram'])
+    phase=summary['canonical_azimuth_shift'];c,s=np.cos(phase),np.sin(phase)
+    T=np.array([[c,-s],[s,c]])@T/np.sqrt(alpha)
+    def second(jet,a,b):
+        return a[0]*b[0]*jet[3]+(a[0]*b[1]+a[1]*b[0])*jet[4]+a[1]*b[1]*jet[5]
+    w=W.copy();w[1:3]=T@W[1:3]
+    for j,(a,b) in enumerate(((0,0),(0,1),(1,1))):
+        w[3+j]=second(W,T[a],T[b])-second(Q,T[a],T[b])@D
+    return w
+
+
+def polar_basis(g,cut):
+    a=g.l[:,None];theta=g.d['material_angle'];v=np.stack([np.cos(theta),np.sin(theta)],axis=1)[None,:,:]
+    v1=np.stack([-np.sin(theta),np.cos(theta)],axis=1)[None,:,:]
+    x=a/cut;t=np.maximum(0.,1.-x*x)
+    f=a*t**4;fp=t**4-8*x*x*t**3;fpp=(-24*x*t**3+48*x**3*t**2)/cut
+    f=f[:,:,None];fp=fp[:,:,None];fpp=fpp[:,:,None]
+    return np.stack([f*v,f*v1,fp*v,-f*v,fp*v1,fpp*v],axis=2)
+
+
 class Relative:
-    def __init__(self,source,nr,nm,radius_cut=.995):
+    def __init__(self,source,nr,nm,pole,cut):
         self.d=source;self.W=source['orthogonal_world_six'];self.R=source['orthogonal_frames']
         self.h=source['actual_four_controls'];self.l=source['meridian_arclength']
         self.f=source['comparison_circumference_radius'];self.r=float(source['normal_radius']);self.D=float(source['diameter'])
         self.P=np.asarray(source['positive_ray_numerators'],float)/2**20
         self.orient=float(source['outward_sign']);self.span=float(self.l[-1]-self.l[0])
-        self.nm=nm;self.nr=nr-4;self.sz=4*self.nr*nm
+        self.nm=nm;self.nr=nr-4;self.nframe=4*self.nr*nm;self.sz=self.nframe+6
+        self.pole=pole;self.polar=polar_basis(self,cut)
         s=(self.l-self.l[0])/self.span;u=source['material_angle'];N=len(u)
         knots=np.r_[np.zeros(4),np.linspace(0,1,nr-2)[1:-1],np.ones(4)]
         B=BSpline(knots,np.eye(nr),3,axis=0)
@@ -80,7 +104,7 @@ class Relative:
         self.w=(self.w/self.w.sum())[:,None]/N
 
     def fields(self,p):
-        c=p.reshape(4,self.nr,self.nm)
+        c=p[:self.nframe].reshape(4,self.nr,self.nm)
         z=np.einsum('ki,bij,uj->kub',self.S,c,self.A,optimize=True)
         za=np.einsum('ki,ij,uj->ku',self.S1,c[0],self.A,optimize=True)
         return z,za
@@ -102,6 +126,7 @@ class Relative:
         raw=self.W.copy()
         raw[:,:,0]+=X;raw[:,:,1]+=periodic(X);raw[:,:,2]+=E
         raw[:,:,3]+=periodic(X,2);raw[:,:,4]+=periodic(E);raw[:,:,5]+=H
+        raw+=self.polar@p[self.nframe:].reshape(2,3)
         return raw,(z,za,pos,neg,abase,da)
 
     def energy(self,p,detail=False,supplied=None):
@@ -118,10 +143,15 @@ class Relative:
         s=np.stack([dot(N,U),dot(N,M),dot(N,M),dot(N,H)],axis=-1).reshape(g.shape)
         out=self.orient*N;support=dot(out,X*self.P)-self.r*dot(N,N*self.P)
         norm=np.maximum(np.linalg.norm(X,axis=-1),1e-15);point=2*norm-self.D
+        poleD=self.pole[1:3]+p[self.nframe:].reshape(2,3);poleG=poleD@poleD.T
         if detail:
+            pN=np.cross(poleD[0],poleD[1]);pN/=np.linalg.norm(pN)
+            ip=np.linalg.inv(np.linalg.cholesky(poleG));sf=self.pole[3:]@pN
+            pole_curv=np.linalg.eigvalsh(ip@np.array([[sf[0],sf[1]],[sf[1],sf[2]]])@ip.T)
             iv=np.linalg.inv(np.linalg.cholesky(g));curv=np.linalg.eigvalsh(iv@s@iv.swapaxes(-1,-2))
-            return dict(peak_gram=float(abs(np.linalg.eigvalsh(g)-1).max()),gram_rms=float(np.sqrt(np.mean((g-np.eye(2))**2))),
-                        focal=float(self.r*abs(curv).max()),support=float(support.min()),point=float(point.max()),
+            return dict(peak_gram=float(max(abs(np.linalg.eigvalsh(g)-1).max(),abs(np.linalg.eigvalsh(poleG)-1).max())),
+                        pole_gram=np.linalg.eigvalsh(poleG).tolist(),gram_rms=float(np.sqrt(np.mean((g-np.eye(2))**2))),
+                        focal=float(self.r*max(abs(curv).max(),abs(pole_curv).max())),support=float(support.min()),point=float(point.max()),
                         center_diameter=float(2*norm.max()),minimum_frame_area=float(area.min()),angular=len(self.d['material_angle']),
                         radial=len(self.l),unchanged_waist=float(abs(W[-1]-self.W[-1]).max())),W
         w=self.w;wg=w[:,:,None,None];dg=g-np.eye(2)
@@ -159,7 +189,13 @@ class Relative:
         go[:,:,0]+=dot(ff,ac);go[:,:,1]+=(o[:,:,0]+z[:,:,0])*dot(ff,t);go[:,:,3]-=(o[:,:,0]+z[:,:,0])*dot(ff,n)
         grad=np.einsum('ki,kub,uj->bij',self.S,go,self.A,optimize=True)
         grad[0]+=self.S1.T@dot(ff,v)@self.A
-        return val,grad.ravel()
+        gradient_slots=(extra,Gt/f,Gv,gu/f**2,gm/f,gh)
+        polarg=sum(np.einsum('luk,luc->kc',self.polar[:,:,j],v0,optimize=True)
+                   for j,v0 in enumerate(gradient_slots))
+        pd=poleG-np.eye(2);pw=.025
+        val+=float(pw*np.sum(pd*pd)/2)
+        polarg+=2*pw*pd@poleD
+        return val,np.r_[grad.ravel(),polarg.ravel()]
 
 
 def continuous_correction(origin,correction,target):
@@ -196,11 +232,13 @@ def main():
     import sys,time
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     grids=[]
+    summary=json.loads((root/'summary.json').read_text())
+    with np.load(root/'actual-polar-point-world-and-comparison.npz',allow_pickle=False) as d:pole=true_polar_jets(d,summary)
     for j in cfg['grid_ids']:
         with np.load(root/f'parent-physical-orthogonal-four-generator-field-{j}.npz',allow_pickle=False) as d:
             data={k:np.asarray(d[k]) for k in d.files}
         if str(data['pair'])!=cfg['actual_joint_state_sha256']:raise ValueError('world/comparison mismatch')
-        grids.append(Relative(data,cfg['radial_controls'],cfg['angular_controls']))
+        grids.append(Relative(data,cfg['radial_controls'],cfg['angular_controls'],pole,cfg['polar_release_arclength']))
     main_id=cfg['source_grid_position'];model=grids[main_id];p0=np.zeros(model.sz)
     for g in grids:
         raw,_=g.actual(p0)
@@ -216,7 +254,7 @@ def main():
         err.append(dict(step=eps,adjoint=der,centered=dp,absolute=abs(dp-der)))
     emit('ACTUAL_RELATIVE_POSITION_GRADIENT',err)
     if min(k['absolute'] for k in err)>2e-7*max(1.,abs(der)):raise ArithmeticError('relative physical gradient audit')
-    probe=model.actual(tst)[0]-model.W;reproduced=continuous_correction(model,probe,model)
+    probe=model.actual(tst)[0]-model.W-model.polar@tst[model.nframe:].reshape(2,3);reproduced=continuous_correction(model,probe,model)
     slot_errors=np.max(np.abs(probe-reproduced),axis=(0,1,3))
     emit('ONE_POSITION_FUNCTION_INTERPOLATION',dict(six_slot_errors=slot_errors.tolist()))
     if np.max(slot_errors)>2e-8:raise ArithmeticError('position jet chart has inconsistent mixed derivatives')
@@ -225,10 +263,10 @@ def main():
         row=model.energy(x);return row[0]/base_e,row[1]/base_e
     def checkpoint(x):
         nonlocal best,bestscore
-        W,_=model.actual(x);delta=W-model.W
+        W,_=model.actual(x);pole_coeff=x[model.nframe:].reshape(2,3);delta=W-model.W-model.polar@pole_coeff
         records=[]
         for j,g in enumerate(grids):
-            ww=W if j==main_id else g.W+continuous_correction(model,delta,g)
+            ww=W if j==main_id else g.W+continuous_correction(model,delta,g)+g.polar@pole_coeff
             row=g.energy(x,True,supplied=ww)[0]
             records.append(row)
         val=model.energy(x)[0]
@@ -245,6 +283,7 @@ def main():
             best=x.copy();bestscore=val
             np.savez_compressed(out/'actual-relative-physical-correction.npz',coefficients=best,
                 primary_angular=model.d['material_angle'],primary_radial=model.l,
+                polar_coefficient=pole_coeff,polar_cutoff=cfg['polar_release_arclength'],
                 delta_position_and_two_radial_traces=delta[:,:,[0,2,5]],
                 pair=cfg['actual_joint_state_sha256'],source_world=model.d['source_world'],
                 source_comparison=model.d['source_comparison'])
