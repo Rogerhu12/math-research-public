@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mixed_own
+
+**R2119-exact-own-prime-conditions-on-the-remaining-mixed-auxiliary-cubic-plane**（已证明）：[完整证明](results/R2119-exact-own-prime-conditions-on-the-remaining-mixed-auxiliary-cubic-plane.md)。同一原E的两大异常p、ℓ皆K=M，余真mixed plane HΔ、Hp、Hℓ三线不同且κΔ=αp^aαℓ^b：两自身最小δ都仅2,4,8,10，vj分别≥4/5且非三倍；对端9|(s+1)时本端必full inertia，浅3端更有δr≡−(r+1)/3 mod3。真own ω₂与κ_{r,3}给Bp=1−δ(r²−1)/12及全局固定a,b的有号限制，不只比较阶。每个原pole阶被3pℓ整除，q≡(−3/q) modpℓ且q≥2pℓ−1；其余非立方正支撑按两v₃(r+1)浅/深给准确四行惯性角色表。双9时调用旧R2058已付单端lemma Hr=M∛r，新组合强[Δ]=p^uℓ^v、J=p^cℓ^d x³且vp x,vℓx≥1；三次域在2、3皆局部平，导子恰(p)(ℓ)。双9完全相容而非局部矛盾；未把变化pℓ当固定导子，也未得到aux行同χ独立性或原绝对界。
+
+根全文核12624字符源，逐式对照R294.4–9的真实δ/方向、旧R2058证明B深三段，明确旧单端Hr=M∛r不重计。有限惯性在另一系数素的三部是否被(s+1)/3杀掉与全局同a,b分开支付；tame cubic非零相加的四行及own Bδ符号一致。对q=2,3补显式排除：projective惯性平迫M未歧排3，Tate eigenratio2非±1排2。双9局部cube在Q₃因r≡−1 mod9、在Q₂因奇unit cubing双射，故准确导子含所有小位；限制仍相容，未列假矛盾。前universal_mordell已74d8076推成，两次main前移均保留最新树且无覆盖。
+
+本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
