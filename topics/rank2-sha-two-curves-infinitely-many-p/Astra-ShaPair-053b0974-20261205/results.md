@@ -717,3 +717,8 @@
 ## R57.191 — Exact interpolation and finite order of both full right moments
 
 [Complete proof](results/R57-one-hundred-ninety-first-supplement-exact-interpolation-of-two-right-hamilton-moments-and-finite-order-on-every-study-branch.md). The complete finite-component theta comparison and raw heat identity extend each partial Frobenius transform to every diagonal jet. The specified right Fourier average therefore has an exact four-degree Euler polynomial with constant term one, with all phases fixed at one nonzero classical weight. Its value at (pi/bar(pi))^t is a unit congruent to one modulo pi^t, even when the original moment has high valuation. Thus v_p(Nhat_d(t))=v_p(B_d,t) for every positive p-1 dividing t. R189 and integral Amice coefficients imply finite order k_d(p) for both full functions at every sufficiently large study prime, with 2 <= k_d(p) <= 2(p-1)+O(p/log(p)); along deeper weights the exact eventual slope is k_d(p). The original second test is nonzero exactly when k_d(p)=2, which still needs proof at unbounded study primes.
+
+
+## R57.192 — All sufficiently large ordinary study primes
+
+[R57-one-hundred-ninety-second-supplement-the-two-hamilton-tests-and-the-joint-integer-test-at-all-ordinary-primes.md](results/R57-one-hundred-ninety-second-supplement-the-two-hamilton-tests-and-the-joint-integer-test-at-all-ordinary-primes.md) proves the two individual Hamilton usual-primary tests and the joint discriminant-three integer test for every sufficiently large p split in Q(i). The conjugated CM Selmer module, mixed quartic roots, local factors and full precision are explicit. The R165 weight-one refinement hypotheses and R183 extra subray retain their own scope; no new ordinary density is added to the native exterior budget.

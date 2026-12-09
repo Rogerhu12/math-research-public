@@ -145,3 +145,8 @@ The true s=1 rows, one fixed old shifted determinant and its conjugation-stable 
 ## After R57.191: full functions and their actual finite slopes
 
 Both true right Fourier Mellin functions are nonzero on every sufficiently large study branch, with an exact Euler correction and an eventual valuation slope k_d(p). Their orders are at least two and at most 2(p-1)+O(p/log(p)). This removes the possibility of an identically zero full right function and supplies a proved uniform bound, but the original problem requires k_d(p)=2 for at least one row on infinitely many distinct p. A higher nonzero coefficient or a linear bound in p does not meet that requirement. The full Katz ratio is being computed with its own branch, periods and old local factors.
+
+
+### After R57.192
+
+The individual and discriminant-three joint tests now cover all sufficiently large ordinary split p. The main remaining assertion is unchanged: prove an original second moment nonzero for infinitely many distinct p, allowing any finite valuation. A nonzero joint second moment suffices for both curves. Mixed Frobenius signs use the genuine quartic root α′, not either individual quadratic root. The native full-ordinary density had already been included in its registered budget.
