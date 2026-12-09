@@ -153,3 +153,5 @@
 - [261与293实际整球、所选第六参考的独立材网与全回转证](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)
 
 - [七步实际末形的有限接触放大及独立焦/球超限](results/R940-a-fixed-material-contact-gauge-misses-true-normal-curvature-on-the-attenuated-endpoint-moving-torus.md)
+
+- [宽过渡新腰及两格完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)：48285914252；2048真末Gram9.389e−12/焦.762948，严格条件材幅>3.10238；C已接完整正帽，仍非全闭g。
