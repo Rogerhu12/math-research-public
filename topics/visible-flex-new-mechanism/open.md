@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-Γ20第34真闭球全软帽Gram误差在$(1/7,1/5]$。第60个同一静态整球全部极、焦、远双足严格过，$\operatorname{reach}\ge1.01,D_0<10.099882590$，末54,805余盒全清。第75实体独立log .142953、焦.990844，属有限价。冻结边精确转动被内禀测地曲率排除，已在原真实空间曲线上改为精确弧长/常测地曲率的两侧C²新边，$|k_n|>.0763244692$；整物、物理管及共g分别重价。[60整管](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)、[75实体](./results/R940-the-seventy-fifth-gamma20-cap-recovers-the-complete-focal-axes-and-tests-integrable-position-directions.md)、[新边与真GC](./results/R940-an-exact-periodic-Gamma20-circle-jet-has-a-two-sided-noncharacteristic-Gauss-Codazzi-continuation.md)。
+Γ20第60静球全域reach≥1.01、D<10.099882590。另在第75完整实体改造两侧边喷，真弧长钟和新剪切均全域可逆，整闭位置改量<2.481e−7。实际装入有共同径规的真GC开带，其两侧$|s|\le2^{-30}$全焦$1.01\|S\|<.914092$；4096角的实际接头log型Gram误<3.18e−12，软帽整网log .143186。原第60物管不迁此新体。507候选选54新世界列联动材图与自由径靶48368042985。[60整管](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)、[修订整物与真实开带](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
