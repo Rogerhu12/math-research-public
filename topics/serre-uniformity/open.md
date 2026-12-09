@@ -42,6 +42,8 @@
 
 ## 正在处理的原余支
 
+**2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line**（已证明）：[完整证明](notes/2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line.md)。直接原t=1728/J的normalized hypergeometric替代已完整定界：lower全1、不可约且M∞³/M1²皆scalar时，Levelt循环矩阵minpoly迫rank≤3；rank3唯一α={1/6,1/2,5/6}，整套ODE为原椭圆系统Sym²的quadratic twist。原nonsplit-normalizer E[p]的Sym²有实际det·ε_K一维线，任何arith character twist/稳定格约化皆不能给绝对不可约rank3。Jaswal(1/9,4/9,7/9)在1为order3反射，直接J替换不能消一般even1728接触。只登记有完整证明的路线范围，不用新预印本主定理，不新增原p排除；变参数/新增奇点/额外分歧路线仍可研究。
+
 **2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range**（已证明）：[完整证明](notes/2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range.md)。路线范围核定，不新增原p排除：在p1(9)的三条指定Mordell曲线上，局部三次剩余矩阵为A+jB，三个Selmer维数总和≤Σ(3n−2rankB)。原无理2线强真实Cardano类非零，R15又使S全为pole，故该类同时落入三Selmer；W+时上式右侧已恒≥6，只用负pole阶而不需p深度。所提single-split、imaginary h₃=0范围更被原E[2]/T的未分歧C₃与Scholz预先排空。此前all-inert W+也已被原非挠discriminant点排空。保留精确矩阵，撤回把空条件计为新首层消费者的解释。
 
 **2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm**（已证明）：[完整证明](notes/2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm.md)。已证路线反例，未缩小原p覆盖：三次cuspidal character由w³−3(det g)^(1/3)w=tr g的Fp根数精确表示。p53,D2的实迹范数为3²⁶·53⁹·14627²，额外素14627≡−1(53)在允许pole剩余类，故小有限型模型提示的纯3p范数公式为假。短mod107证书12≠±23独立否证；同q上gcd(Φ53,T)=X²+6602X+1，而det二号另一C线gcd为1。后者仅该例，不升为两线普遍互补。
