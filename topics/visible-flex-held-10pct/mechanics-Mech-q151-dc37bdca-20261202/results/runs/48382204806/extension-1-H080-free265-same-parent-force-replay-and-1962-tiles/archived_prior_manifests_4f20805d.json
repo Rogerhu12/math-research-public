@@ -1,0 +1,8 @@
+{
+  "source_commit": "cbd05f5254d90021122d69279e26098b64ad83d3",
+  "retained_current_manifest": "results/runs/48382204806/extension-1-H080-free265-same-parent-force-replay-and-1962-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199569574,
+  "registry_sha256": "cd247a9be292ca8c2730350e6d1c3f7c7873d8cd5f407f4a07b90118cb27c3f4"
+}
