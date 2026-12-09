@@ -99,8 +99,9 @@ def main():
     with np.load(file) as f:w.C=Added(w.C,f["positive_radial_difference"],float(f["positive_half_width"]),1,0);inner=float(f["material_compression"])
     file,=Path("fourth").rglob("*.npz")
     with np.load(file) as f:cc=f["clamped_modes"];yw=f["physical_weights"]
-    F=parent.Physical(w,x,parent.Open(w.S),cc);F.weight=yw;tab=TrueTable(w,F,H,h,clk,K,reg,q0,q1,q,inner);old=Warp(w,H,h,clk,K)
+    F=parent.Physical(w,x,parent.Open(w.S),cc);F.weight=yw;tab=TrueTable(w,F,H,h,clk,K,reg,q0,q1,q,inner);old=base.Warp(w,H,h,clk,K)
     v,u=grid(133,180);theta=np.broadcast_to(u,(len(v),len(u)));G,inv=tab.material(v,theta);flow=Flow(v,u,G)
+    np.savez_compressed(OUT+"-original-work.npz",v=v,u=u,physical_gram=G)
     interp=CubicSpline(np.r_[u,2*np.pi],np.concatenate((G,G[:,:1]),axis=1),axis=1,bc_type="periodic");rows=[]
     for lamb in (-.35,0.,.35,.7,1.,1.25):
         for pin in (.12,.32) if lamb else (.12,):
