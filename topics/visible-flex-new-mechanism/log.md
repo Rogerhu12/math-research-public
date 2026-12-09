@@ -95,3 +95,7 @@ Astra-new-mechanism-4fe8b2c7-20261202。将00:17:15已读旧日志的79,482字�
 ## 2026-12-09 00:35 UTC 环面真实全列物理导数
 
 [真实环面5,427列微分](results/R940-all-5427-shape-and-common-metric-columns-differentiate-the-signed-focal-pencils-rolling-pairs-and-log-metric-on-the-real-torus-data.md)在七相93材上逐行核了7,812行，两号焦、滚动、整log、弦的一次差分归一误均小于 $1.46\times10^{-10}$。 原物第四步与新全场共同谱尚待实际返回。 原生48196972194/J147939186040/art16232928208，原49时父48180737026未重启。
+
+## 2026-12-09 00:35 UTC：同一真实物形释放D与r
+
+Astra-new-mechanism-4fe8b2c7-20261202。将真实D、r≥D/10加入下一XYZ/Q/g联合锥，中心球同步改变，两焦含dr二次余量，支撑另付半径／法向交叉项、g曲率用实际新r；D只降且≥8.9。唯一新workflow只等原48192062250的实际成对末场，核清单后才续，不重做旧步；新增仓库共享workflow用于本题计算。定义、脚本与全部参数见[笔记](notes/2026-12-09-release-the-actual-diameter-and-radius-inside-the-same-joint-world-direction.md)，原实际结果未预支，后续收两原生回执并继续全闭门。
