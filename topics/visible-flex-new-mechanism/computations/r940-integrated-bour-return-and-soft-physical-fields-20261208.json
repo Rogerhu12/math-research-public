@@ -1,5 +1,5 @@
 {
-  "entry": "integrated_area_bernstein_movie.py",
+  "entry": "check_equal_area_dynamic_tube.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -933,25 +933,49 @@
       "topics/visible-flex-new-mechanism/scripts/r940_scale_each_actual_world_section_and_solve_its_complete_positive_common_tensor_with_unlinearized_spectral_and_contact_constraints.py",
       "c649dfd1cce1bc7cf95c99ee96065faf597e964d"
     ],
-    "full_physical_mixture_simplex.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_a_single_convex_combination_of_actual_world_tori_at_each_time_and_bound_the_entire_material_gram_on_both_sides_before_the_finite_step.py",
-      "0dafa70f0a254f34e1c247be21726850dcc7fa4e"
+    "complete_static_harmonic_torus_reach.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_surface_of_the_new_jointly_scaled_harmonic_torus_by_actual_bernstein_focal_and_global_double_normal_covers.py",
+      "f3cca74e60ffb3f229db5b21d5404bd297bda937"
     ],
-    "world_covector_harmonic_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_both_ends_and_the_full_registered_torus_with_preconditioned_world_covectors_for_strain_focal_and_nonlocal_contact_rows.py",
-      "158e0aadc490dbe2b744724e4fe3aa7680e8f59d"
+    "spatial_double_pairs.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
+      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
     ],
-    "integrated_area_bernstein_movie.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_whole_area_of_every_intermediate_torus_on_all_quintic_time_intervals_with_three_quadratic_area_vectors.py",
-      "95876f28c071f0c7aeeb166cf53044815f5c51e9"
+    "intrinsic_path_rectangles.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
+      "059ba948d3458ecdadd3af3692e600ad81b45f52"
+    ],
+    "certify_dynamic_full_step.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_actual_dynamic_slabs_of_the_full_step_harmonic_torus_using_correlated_covariant_bernstein_focal_matrices_and_global_double_normal_bounds.py",
+      "144b1257608ca59eadeaf87d3903ebafef226051"
+    ],
+    "check_equal_area_dynamic_tube.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_actual_time_specific_tube_witnesses_and_transfer_only_dominated_raw_radii_to_the_equal_area_harmonic_torus.py",
+      "179e993e6073e88848894523cbcffa72e179c0ee"
+    ],
+    "actual_between_site_two_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_subcell_focal_and_two_foot_contacts_on_the_rebuilt_registered_harmonic_torus_using_a_directed_lower_initial_diameter.py",
+      "d56849cb4085031545fee41fa204c01fd62ae805"
     ]
   },
   "previous": [
-    16299190110,
-    "08ca55ab2648fc44b4e3728101f24ac5adc2b83f4b1121d6aae2adb5a84c7362"
+    16298423239,
+    "eb9f8786ace0f19638bd7f9480d47d5f70faafa99639c9f56b4994e1742d5f15"
   ],
-  "subject": "Complete continuous area scale of the exact equal-area harmonic torus, using all polynomial area-vector coefficients",
+  "subject": "True equal-area time-specific curvature/chord witnesses and surviving raw-radius inclusions on the actual initial diameter",
   "additional_previous": [
+    [
+      16300480773,
+      "c825aa44dca5576c6a36e106f476f8f1c543a18e327c2fde019fee3b88328c98"
+    ],
+    [
+      16299190110,
+      "08ca55ab2648fc44b4e3728101f24ac5adc2b83f4b1121d6aae2adb5a84c7362"
+    ],
+    [
+      16297423610,
+      "7e6423e08b7f91d4bf8784da68cdde4eb897365ad439129dca59d8277b092114"
+    ],
     [
       16297495332,
       "2098aa87949c794d883dd8aff0223b634a80ad6c255c6b1ce60439a2f6175221"
@@ -959,6 +983,10 @@
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
+    ],
+    [
+      16294064334,
+      "788c2429c06c457c883d092c52f027d2122158468fc2b00a661116e896178f40"
     ]
   ],
   "restore_members": []
