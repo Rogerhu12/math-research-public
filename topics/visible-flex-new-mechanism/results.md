@@ -487,3 +487,5 @@
 - [97相实际闭环面全物理/共度量步及37个漏足](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)
 
 - [97相全列闭环面三个中时点由实位置严格排全部球法线](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
+
+- [真实三次更新、全域双宏与独立时间检查](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)

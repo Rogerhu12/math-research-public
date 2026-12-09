@@ -1,0 +1,15 @@
+{
+  "actual_source": 48222779415,
+  "actual_artifact": 16246344227,
+  "new_layers": 3,
+  "certified_position_source": 48223380611,
+  "position_artifact": 16245848480,
+  "held_materials": 1612,
+  "new_times": 24,
+  "previous_times": 97,
+  "working_radius": "191/200",
+  "source_blobs": [
+    "ba05cc52ece3bdbbf6c8bc792aa04f5117b4f9f2",
+    "038f71ec8d4e220f0d3cac709e6744e7834e667c"
+  ]
+}

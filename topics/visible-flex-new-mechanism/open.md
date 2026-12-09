@@ -18,7 +18,7 @@
 
 ## C exact jet extension
 
-[三点全法向整数证](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)：97相全列物的 $D_0/10\ge0.95241545973133$，中时3点各41个真实世界位置均排该阈值。该物同末 $\delta_{\rm mat}≥2.913892,\delta_E≥1.225995$、有限log .180874。真实后继48222779415在97相/1612材点、$r=.955$下更新全部5265世界控及162共g控；其厚度与1ppm须各自验证。
+[三次真实更新](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)：97相/1612材点，峰log .180874→.155625，RMS .05508；末 $r=.955$ 数值焦率1.000705、滚率.999783。三新物均严格 $D_0<9.549620,\delta_{\rm mat}>2.8935049,\delta_E>1.0131079$。父物中时已严格排；现对每个新物转移有向位置/球法，另算24个新时间点。完整共同g及严格全管待解。
 
 ## D cap　Bour 闭环的全局共同度量
 
