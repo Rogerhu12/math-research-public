@@ -56,3 +56,7 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 明确术语：D_p的“二阶”指本次精确检验的槽；只已证常数和一阶恒零，二阶非零当且仅当通常主部有限。坏主部时其阶至少四，不得把检验公式当作已证明二阶非零。
 
 当前literature_and_alternative计算全prime Smith账/首阶weighted Toeplitz及真正full-parent列接口；audit_frontier比较原definite与real-torus配对并寻找独立非消输入；global_gap_review已完成全Cartan共同因子后转查新derived-Kato/leading-term全局输入。R1560为global_gap_review保留（R1558已约80KB）；R1557及R1559继续各自当前主题并守100000字节cap。根端刚推并登记matching复下界，继续同矩阵与有限权二配对，目标未完成。
+
+### 2026-12-09 21:37 UTC 原生工作树恢复与拉取
+
+21:32以workdir=/、shell=bash、login=false成功恢复原生终端；旧工作树目录已不存在，先前/bin/sh重试另因环境仅支持bash被拒。已重新部分克隆到/workspace/scratch/rank2-sha-root-2132，使用blob:none、sparse、depth=1并只展开本课题；实际fetch上次已读1c276ea6f22096bf8980acef25c76a4888c7d8ab后执行git pull --rebase origin main。21:37复核完成后的HEAD为**f8871df62546f78464e86ca0aff7145a5eb91ad2**，根README与本课题README相对该上次提交的diff均为空，工作树干净。本次已读提交据此更新。run181已成功推送R1557 sharp复界补证，正式提交为a8665a5a73550f83cf911ea0d5ce6c2716378ef8。三个子任务恢复持续研究，不改已登记完成标准。
