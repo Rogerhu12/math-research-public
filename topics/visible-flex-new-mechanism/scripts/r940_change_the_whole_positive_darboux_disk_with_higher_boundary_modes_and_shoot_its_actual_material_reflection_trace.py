@@ -24,7 +24,7 @@ class Basis:
             ddh[:,0,1]=ddh[:,1,0]=-h2.imag
             for j in range(-1,orders):
                 if j<0:
-                    if mode not in (4,6,8):continue
+                    if mode not in (4,6,8,10,12):continue
                     A=np.ones(n);Ap=App=np.zeros(n)
                 else:
                     c=Chebyshev.basis(j,domain=[0,1]);cv=c(s);cp=c.deriv(1)(s);cpp=c.deriv(2)(s)
@@ -34,7 +34,7 @@ class Basis:
                 hh+=(h*App)[:,None,None]*ds[:,:,None]*ds[:,None,:]+(h*Ap)[:,None,None]*ss
                 F.append(np.column_stack([hv,dg,hh[:,0,0],hh[:,0,1],hh[:,1,1]]));Id.append((mode,j))
         self.F=np.stack(F,axis=2);self.ids=Id
-        self.free=np.array([i for i,k in enumerate(Id) if k[1]>=0]);self.bdry=np.array([Id.index((n,-1)) for n in (4,6,8)])
+        self.free=np.array([i for i,k in enumerate(Id) if k[1]>=0]);self.bdry=np.array([Id.index((n,-1)) for n in (4,6,8,10,12)])
         self.h=1-np.sum(X*X,axis=1)
         self.w=-2*X/self.h[:,None]
         self.bM=self.cov(self.F[:,:,self.free])
@@ -111,7 +111,7 @@ class Corrected(Focused):
     def response(self,t,eps):
         self.solve(t,eps);self.true_frame=None
         m=self.run(t,[],False)
-        return 2*np.mean(m[:,None]*np.sin(self.theta[:,None]*np.array([2,4,6,8,10,12])),axis=0)
+        return 2*np.mean(m[:,None]*np.sin(self.theta[:,None]*np.array([2,4,6,8,10,12,14,16])),axis=0)
     def develop_polar_rays(self,t,nr):
         # First and second forms are symmetrical on the two coordinate axes.  Use one
         # common apex frame. All ray positions are obtained by integrating one field.
@@ -153,23 +153,29 @@ def main():
     out=[]
     for lev,(N,steps,ns,nt,rord,mmax) in enumerate(cfg['grids']):
         run=Corrected(p,N,steps,(ns,nt),rord,mmax)
+        previous=None
+        powers=np.arange(2,7)
         for ip,t in enumerate(cfg['phases']):
-            eps=np.zeros(3)
+            eps=np.zeros(5) if previous is None else previous[1]*(t/previous[0])**powers
             try:
-                original=run.response(t,eps)
-                resp=original
-                for iteration in range(5):
-                    delta=2e-5
-                    D=np.column_stack([(run.response(t,eps+np.eye(3)[i]*delta)[1:4]-resp[1:4])/delta for i in range(3)])
-                    v=np.linalg.lstsq(D,-resp[1:4],rcond=1e-7)[0]
+                try:original=run.response(t,np.zeros(5))
+                except ArithmeticError:original=np.full(8,np.nan)
+                resp=run.response(t,eps)
+                for iteration in range(8):
+                    delta=2e-6*.4**np.arange(5)
+                    D=np.column_stack([(run.response(t,eps+np.eye(5)[i]*delta[i])[1:6]-resp[1:6])/delta[i] for i in range(5)])
+                    scale=np.maximum(np.linalg.norm(D,axis=0),1e-12)
+                    v=np.linalg.lstsq(D/scale,-resp[1:6],rcond=1e-8)[0]/scale
                     norm=abs(v).max();v*=min(1,.025/max(norm,1e-13))
                     for w in [1,.5,.25,.125,.0625]:
                         try:rr=run.response(t,eps+w*v)
                         except ArithmeticError:continue
-                        if np.linalg.norm(rr[1:4])<np.linalg.norm(resp[1:4])*(1-1e-5):
+                        if np.linalg.norm(rr[1:6])<np.linalg.norm(resp[1:6])*(1-1e-5):
                             eps+=w*v;resp=rr;break
                     else:break
-                    if abs(resp[1:4]).max()<1e-8:break
+                    if abs(resp[1:6]).max()<5e-10:break
+                if abs(resp[1:6]).max()<5e-5:
+                    previous=(t,eps.copy())
                 run.solve(t,eps)
                 capworld=run.develop_polar_rays(t,cfg['ray_steps'])
                 diag,fields=run.run(t,[],True)
