@@ -1,5 +1,6 @@
 """Use the actual off-grid contacts to choose physical time knots and an independently measured rolling reserve."""
 from inspect import getsource
+from fractions import Fraction
 from pathlib import Path
 import json
 import numpy as np
@@ -59,6 +60,19 @@ def stage_with_reserve(target):
     scope.update(install=install,check_radius_differential=check)
     return stage
 
+def certified_two_time_ray(w,h,z,t):
+    """Use integer material coefficients and exact binary world tangents on the observed grid."""
+    gap,lo,hi,ray,_=marked.pair_rays(w,h,z)
+    j=int(np.argmax(gap));v0=ray[j]
+    v=np.rint(v0*(2**24/max(abs(v0)))).astype(int)
+    def length_squared(i):
+        return sum(sum(int(d)*Fraction.from_float(float(x)) for d,x in zip(v,col))**2
+                   for col in w[i,j,1:3].T)
+    small=length_squared(lo[j]);large=length_squared(hi[j])
+    if not 0<small<=large:raise ArithmeticError("invalid selected common material ray")
+    floor=(large-small)/(large+small)
+    return dict(material=j,phases=[float(t[lo[j]]),float(t[hi[j]])],
+                ray=list(map(int,v)),floor=str(floor),display=float(floor))
 def main():
     out="true-time-knot-and-working-geometry-reserve-on-the-entire-expanded-torus"
     parent=json.loads(base.file("parent",".json").read_text())
@@ -88,6 +102,7 @@ def main():
     reserve=min(.006,max(.00065,2*miss+.0004))
     evolve=stage_with_reserve(1-reserve)
     result=dict(complete=False,accepted=0,initial=measured,history=[],
+        parent_rational_pair=certified_two_time_ray(w,h,z,t),
         new_real_knots=knots.tolist(),insertions=choice,working_reserve=reserve,
         true_phases=len(t),true_materials=len(z),
         physical_requirement="all actual rolling ratios <= 1 at r=D_upper/10",
@@ -107,6 +122,7 @@ def main():
         layers["stage_"+str(j)+"_real_knot_times"]=knots.copy()
         result["history"][-1]["selected"]=rec;result["accepted"]+=1;save()
     result.update(complete=True,final=base.stats(lr,fc,o,x),endpoint_certificate=ep);save()
+    result["returned_rational_pair"]=certified_two_time_ray(w,h,z,t)
     gap,lo,hi,_,_=marked.pair_rays(w,h,z);k=int(gap.argmax())
     result["independent_post_pair_price"]=dict(material=k,phase=[float(t[lo[k]]),float(t[hi[k]])],log_floor=float(gap[k]),
         ordinary_relative_floor=float(np.tanh(gap[k])),two_mark_log_floor=gap[:2].tolist())

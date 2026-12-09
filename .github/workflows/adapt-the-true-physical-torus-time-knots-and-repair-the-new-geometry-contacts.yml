@@ -1,0 +1,45 @@
+name: Adapt the actual physical torus clock and geometry reserve after off-grid returns
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/adapt-the-world-time-knots-and-geometry-margin-after-the-off-grid-torus-audit.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  coupled:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_use_new_off_grid_contacts_to_change_the_true_physical_time_knots_and_buy_a_measured_geometry_margin.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_time_physical_gram_rays_while_fixing_both_landmark_positions_and_releasing_their_tangent_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_to_every_focal_and_rolling_row_and_release_the_two_principal_tangent_stretches.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_both_finite_loewner_sides_on_the_actual_supported_torus_while_repairing_new_geometry_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_smaller_diameter_torus_with_a_complete_free_tensor_and_world_bumps_vanishing_at_the_two_macro_landmarks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_for_supported_physical_torus_deformations_using_the_true_normalized_critical_radius_of_every_opposite_normal_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_returned_full_torus_with_local_ambient_tangent_stretches_and_curvature_compensation_on_its_actual_worst_patches.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
+          run-id: '48267197065'
+          path: parent
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_use_new_off_grid_contacts_to_change_the_true_physical_time_knots_and_buy_a_measured_geometry_margin.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physically-adapted-time-knots-and-working-geometry-reserve-on-the-real-torus
+          path: true-time-knot-and-working-geometry-reserve-on-the-entire-expanded-torus*
