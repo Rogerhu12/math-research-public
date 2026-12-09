@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1467（真实三进根泛函与辅助十三的十四个标记质量）**。全球χ−10扭把π750变为仅3坏的π−48，完整12维三型的共同不变泛函唯一且精确给出。保原2/5共尺、真root/parent及固定720·13射线，Actions整算全部14邻，每格12右生成元一致并验证a13=−7。原二维b₂在λ投影的指定13边质量恰为−原a₂正质量/12，给真非零对数两项和；进一步逐toric角色证明这两项的primitive J恰相消，非零来自加权质量，仍需单项独立算术比较。[完整证明](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)。
+
 - **R1466（分裂私素赋值的完整旧空间与整Steinberg见证）**。原两旗概率和端点Gram给整个固定旧尖点空间对私素赋值的O(√Nτ(N)/ℓ)上界；固定惯素r∥N的正密度私素射线进一步精确消尽全部K-CM旧包。另一条(r,N)=1射线同时消去任给有限个r^aN壳，固定P(T_r)后读数恰36D*c0，为充分大ℓ的整ℓ-new单位。压缩G的纯p²样本旧和为O(1/p)，原π300全深old恒零引用R1448已有结论；新见证未识别为原ordinary首导，P(0)=0同时杀原CM通道。[完整证明](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md)。
 
 - **R1465（共同普通提升的五十个范数五项与三个原对数）**。在π−2原(−8,−32)线上用q=1+2j逐项给2处五系数、3处真四轴两线、5处五个非平角色，完整50项保实际逆Möbius、父项及后复合μ6角投影。八个原直项中正规化子j的绝对符号使两对称项与两逆向项精确相消，只留2倍原E−200项及两对已证秩零的固定参考对数；完整六邻零和同时搬动2、3，不能当固定原行的零和。五曲证书补齐所有参考中心，但非零质量仍未强迫原目标首导非零。[完整证明](results/R1465-the-fifty-norm-five-terms-and-three-original-projective-logarithms.md)。
