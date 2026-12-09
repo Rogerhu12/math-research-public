@@ -1,0 +1,66 @@
+name: New marginals of the complete complex material table
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r627-complex-marginals.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  marginals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r627_complex_material_marginals.py
+      - name: Actual pull and both rule checks
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:$SCI/r508_material_scalar.py)" = 47b791f39d0330fb21dec4616d222f3241dc5cdc
+          test "$(git rev-parse HEAD:$SCI/r627_complex_material_marginals.py)" = 224e0102f9b2b38a1b39654186b7c638d963b734
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Syntax gate before scientific input
+        run: python -m py_compile "$SCI/r627_complex_material_marginals.py"
+      - name: Install original arithmetic dependency
+        run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48240029836
+          name: r627-complete-complex-coefficients-48240029836
+          path: ${{ runner.temp }}/read-inputs/coefficients
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          name: material-density-inputs-48202072911
+          path: ${{ runner.temp }}/read-inputs/clock
+      - name: Read only the new weighted scalar marginals
+        run: |
+          python "$SCI/r627_complex_material_marginals.py" "$RUNNER_TEMP/read-inputs" "$RUNNER_TEMP/new-marginals"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r627-complex-marginals-${{ github.run_id }}
+          path: ${{ runner.temp }}/new-marginals/
+          if-no-files-found: error
+          retention-days: 7
