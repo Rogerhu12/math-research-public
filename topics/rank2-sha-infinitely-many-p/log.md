@@ -271,3 +271,7 @@
 2026-12-09 04:59:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1487。任意good split保全部旧左移周期和中心化log，两个真输入列消元为双p删除unary族的同总权差导，Vonk/Hida普通模保证真超收敛；精确投影为48α^(e+1)(1−α^-e)J_w fα。独立于J未知，Hurwitz单位及全局toric Fourier给固定两个cuspidal权一角色，三伴随中心值全非零；至少2/9有理素数满足Castella真实regular假设。在该集合上母类非扭、指定κ_p专化非零恰等价原J_w非零及整个通常Sha主部有限。密度只数适用素数，母类非扭并未证明κ_p在无穷研究素非零；仍须实际专化非零或非循环互反公式。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 04:59:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 05:35:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1488。保真右period方向Γ=Ω^-1τ，在旧2/3/5紧群内用完整矩阵元和δ全局相位构造实际非零DFT行；双CM因子在物理Y槽，选定(δ,δ²)层给N=n_X+6n_Y。两个旁中央值为28125/50000，连同400使固定CS三元组在密度1/4的regular素集适用；全裂KJ时四CM分支同点，两prime-to-p反向切线与额外Vp切向均精确。原Y的J反向系数首项103非零，逐个旧筛和genus保留，但尚须原ordinary/isotypic投影；不据此宣原J或几何κ非零。三处400导子δ²用两条独立局部证明付清。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 05:35:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
