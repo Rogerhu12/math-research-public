@@ -141,3 +141,29 @@ amp亲读新7次actual pull及双原README的完整UTC/head表见[01d6e5c3正式
 root/global均亲读pure48227060959/job148142312934实际pull **08:03:53.676537@f1a8c82d6c4b44889e4ffdc6878f987c774f20d0**，根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12原同。08:03:55.917058容量tree4419d8d7096653ba976e052b0daee7f9fab9f7f1，18405blobs/199666339B/余333661B，R631和随后小笔另计；下一actual pull≤09:03。
 
 约07:58 V8再次替换。尚未推的beta长稿从对话恢复，正有理交叉核通过后立即落d1e272bb，随后完整edge实际价格即推edc07774；原已推科学和真实artifact均保全。native本轮pwd仍不可用，不计pull。R630/R631有理源码由root另行执行，全门通过，没有重任何旧物理producer。
+
+
+## 08:21–09:01：真实相位、相关源与跨足全传播
+
+root于08:17:23再次探测native仍unavailable；不计pull。08:26:34/08:26:46 global/amp遇共享core403后全停API，由root08:32:03单读R629成功，恢复串行写窗，期间继续有向积分与算子证明。
+
+matching亲读48260083685/job148151462546实际pull **08:21:44.078873530@44cb556a3d46a76099c35bbdfa63d495bfd5eea0**，双README原同；定位art16263225961，ZIP c658fef95a4031b47a1463c7e01b81ee06ea50179ff9c90a6150524fb9347ee0。这里只读取局部能量/原Z分布，没有把最坏能量分配当实际解分布。
+
+amp亲读48261835738的12个native包与join实际pull及双规。12包08:32:46.910411014–08:32:52.431842021@841413c66ecb9c6db3a986a8a3619da5537de5e3，join148158339891于08:34:39.784058325@528de8e74efb4706e3265808eb66ebe1786816a8。全部13个收据及packet SHA在[21ab7c83完整证明](2026-12-09-e68bc6c3-R623-native-cubic-defects-and-the-continuous-turning-pressures.md)所引run/art16263931264，ZIP 76d65450926d33c380977f762be7242a96d62b1a50d3f7e45253131eaa38e880，JSON c9ccb179ce57cba118b7f2d6366263566b3d8eeb2db3abb4979daab6f42978bb。
+
+matching的8个相关模型分片、join及两元joint primitive实际10次pull及双规，全UTC/head/11art身份在[b2639fda逐项收据](2026-12-09-e68bc6c3-R628-correlated-source-receipt.json)；证明136c1a32、run48262051428，原五个bin已逐SHA续存art16263876127。原source模型与真实中心同一母元组合，没有重新解原五个场。
+
+amp同一K′轻reader48264123557/job148165082755实际pull **08:47:01.692747708@44e29244ce94d69f079b397214c1382a2073124e**，双规原同；正式2dbb1073/art16265300341 ZIP 28034a1b991480f786a82f77a8c5a8d4d48e434888c471766cbacd7950bc74bd。两根四交项与K/r/s同时更新，没有给校正后的Z贴旧K。
+
+root08:48源更新遭外部main并发409；phase正文勘误c01a0484已成后，立即启用pure48227060959/job148165955062，亲读actual pull **08:48:32.481597@c01a048477dc4eea90fd8f4389b1b15e6811e345**。根/题原blobs均同，08:49:56源重推6e9fb2df成功，保原clock因子1.00002；其最终9.835e−6门未变。该次容量tree26c8e2e210626b7fef80d5f1e0913fe82a38e10e、18423blobs、199841997B、余158003B。
+
+root新独审workflowa46c520b、run48265097770/job148168372376实际partial checkout后pull **08:52:57.087930@a46c520b8395cb4dd1c0ac7bc0847cc281fbb90e**。root/global/matching均亲读根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12原同。实际08:52:58.694154容量tree03a9bad5b54f274f2f78ffeee66e64b7e134c519、18425blobs、199857022B、余142978B，后小笔另计。下一actual pull≤09:52。
+
+该audit核对三个真source blob再分别运行：
+- finite phase 8b1fffeaa5a548029a204c7b377081e5de62d89e，1488×11770 Q128有向格，修clock后a上9.833641213677023e−6。
+- 24轨样本源6bf3ea4db282acea948205cfc4dca144d2c3effe，实际/fixed/variable上1.9681265038798563e−6/3.3349041075512755e−6/4.049803803342756e−6；真实Gram52.967040854961084。
+- 完整fixedρ beta源024372d4c9ec42979f20ed362dad4768f7c4df91，20个正有理门全过。global独审不同foot抽频/CDF次序及两weighted Duhamel，root另在V8独跑同有理门；源码54e138b2、正文088ecc6b。没有重任何原物理producer。
+
+matching新known sleeve consumer48265650833/job148170257501实际pull **08:56:27.265680238@a4a39bdef37b571ccb72730554d978cc859ace8c**，亲读双规原同；source89ec7f54/wfe68eea78。新工件16264707090及64MB六成员逐SHA续存16263524240。它只把同一解的已知d改列试场并计(B_A−B_b)d，不改实际问题或重旧5列。
+
+root还按21ab7c83的逆平方根上取整公式独跑6个加权Legendre偶行，均严格低于4(.061151)^2；奇行逐项更小，常权尾单调。此独审不作为新物理计算。
