@@ -173,6 +173,21 @@ def main():
         quadrature=len(s),sampled_reference_area=float(np.pi*(wt@np.exp(hx))),
         sampled_reference_outward_height=float(height),proved_reference_reach=.4,proved_reference_D_upper=3.994,
         grid=[n,m],certified_reference_radius_margin_lower=.0006)
+    all_r=np.r_[r,np.abs(u0)];all_t=np.r_[t,np.angle(u0)]
+    def foot(i):
+        return dict(source_radius=float(all_r[i]),source_angle=float(all_t[i]),
+             harmonic_radius=float(np.sqrt(s[i])),harmonic_angle=float(np.angle(U[i])),
+             log_reference_density=float(h[i]),radial_target_density=float(np.exp(h[i])),
+             physical_over_reference=[float(world_low[i]),float(world_high[i])],
+             physical_area_over_harmonic_area=float(np.exp(-(hi[i]+lo[i])/2)))
+    report['worst_lower_foot']=foot(int(np.argmin(world_low)))
+    report['worst_upper_foot']=foot(int(np.argmax(world_high)))
+    report['density_by_harmonic_annulus']=[]
+    for a,b in zip(np.r_[0.,np.geomspace(.001,1.,16)[:-1]],np.geomspace(.001,1.,16)):
+        j=(s>=a*a)&(s<=b*b)
+        if np.any(j):
+            d=np.exp(-(hi[j]+lo[j])/2)
+            report['density_by_harmonic_annulus'].append([float(a),float(b),float(d.min()),float(d.max()),int(j.sum())])
     np.savez_compressed(out/'complete-validated-five-degree-harmonic-comparison-and-physical-prices.npz',
                         knots=K,coefficients=fitted,degree=5,world=digest,
                         material_artifact=cfg['reused_harmonic_artifact'],report=json.dumps(report))
