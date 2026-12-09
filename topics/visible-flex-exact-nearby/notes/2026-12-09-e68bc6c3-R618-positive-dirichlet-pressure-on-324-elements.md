@@ -69,3 +69,25 @@ Apply the Dirichlet formula above to \(x=h-Pq\). Add the actual \(q\) trace, fir
 | 5 | 148007632970 | 16243721732 | 35190174bf6dccb61b31009539d7ceeaf4bb4b9e6631a3cdd885de6df6737b36 |
 | 6 | 148007633001 | 16243558154 | 3d2aa3f9c03155e02fc16eb5d51946c7ab669071c8e8d8b97b139a289086177d |
 | 7 | 148007632930 | 16244290874 | 4df2bb894173a776b895ad3a1dd93870b3bf5374615aa4ffbfdafc25ecf297ed |
+
+
+## Robin comparison at the two physical cuts
+
+Five further whole elements, 85, 86, 396, 397 and 4118, meet the real eight-component threshold .001. The exterior north element 4118 has radial, mixed and angular Hessian bounds .000401709, .000081675 and .000080520. Thus 2,314 of the 2,319 elements in this layer pass, and element 2032 brings the number independently verified to 2,315 of 4,119. For 88, 398 and 399 only the radial Hessian bound still exceeds the threshold (.001005892, .004036320 and .005511029). For 4116 and 4117 the mixed Hessian bounds are .034047581 and .003298050.
+
+Take inward distance \(t\) from either genuine cut to an interior section \(L\). Write \(n=3j,\ k=|n|\sqrt{d/a}\) for the positive diagonal comparison, and \(p=ax'-r\) for the radial pressure. The Fourier equation \(a(-x''+k^2x)=-r'+v-in s\) has the physical condition \(p(0)=a_e|n|x(0)+e\). Here \(a_e=.225620999\) south or .143429934 north. Put \(u(t)=\cosh kt+\rho\sinh kt,\ \rho=a_e/\sqrt{ad}\). The height kernel and the regular part of its mixed derivative are
+\[
+ G(t,s)=\frac{u(\min(t,s))\sinh(k(L-\max(t,s)))}{k u(L)},\qquad
+ G_{ts}=\delta_{t=s}-\frac{u'(\min(t,s))\cosh(k(L-\max(t,s)))}{u(L)} .
+\]
+Consequently the free height at \(L\) has multipliers \(u(t)/u(L)\) and \(au'(t)/u(L)\) for height and pressure. The cut error has multipliers \(-G(t,0)/a\) and \(\cosh(k(L-t))/u(L)\). Integrating by parts in \(s\) prices the \(r\) load by \(G_s/a\) for height. In the pressure expression the diagonal delta cancels the subtracted \(r\). The zero mode uses \(G=L-\max(t,s)\) and retains the physical cut mean.
+
+Use the full polar error \(.00015\|h_S\|_{H^{1/2}}\) or \(.00012\|h_N\|_{H^{1/2}}\), with the northern metric term \(3.4432437\,10^{-5}|16\,\delta\eta|\) paid in angular \(L^2\). For the comparison after subtraction of the known field, subtract its actual radial and mixed flux and restore \(a_e|D|Pq\) at the cut. The complete four-component kernels above act on all 355 angular coefficients. The restricted radial energy, continuous body loads, cut means and interior traces have the prices proved above. The implementation takes the minimum of proved comparisons on each of the ten remaining elements. The artifact contains all eight bounds for each element. [Calculation at the original physical cuts](r508_physical_material_integral/material_terminal_physical_robin_height.py), [run 48219152103](https://github.com/Rogerhu12/math-research-public/actions/runs/48219152103).
+
+| Elements | Job | Artifact | ZIP SHA256 |
+|---|---:|---:|---|
+| 85, 86 | 148014569714 | 16244746526 | 496b655918ad2ded76f24fc3aa164e60ca6e89893ce67d36d3bc45b8eebb7d44 |
+| 88, 396 | 148014569637 | 16243753929 | 2d7c2c6969e9849f67aaae1e89e40c83c526fda8c663b5ec9a88e7069026bf82 |
+| 397, 398 | 148014569650 | 16244502235 | 16fa5f8af988f17bb8ef7f18a42b0471e8daa820fc1b5fb88721571e03253ef0 |
+| 399, 4116 | 148014569399 | 16244827640 | 8117385a4ceeb6517fbc5ffc553498d9d3bd8e24529a382e6a3532fd7cdab8e6 |
+| 4117, 4118 | 148014569743 | 16244457561 | 88020d85f3f93245807326fb078e35d6fe8f7940e356d4aca3fbaaf678383074 |
