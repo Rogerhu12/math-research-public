@@ -29,23 +29,26 @@ def primitive(p,v,ds,base):
     return f,base+2*first
 
 
-def piece(bank,idx,coef,l,r,left,right,parent,rule,q,at):
+def piece(bank,idx,coef,l,r,sa,sb,left,right,parent,rule,q,at):
     h=Ball(r)-l
     ds=Ball(right)-left
     def local(a,b):
         return ((Ball(left)-a)+(Ball(right)-b)+ds*q)/(Ball(b)-a)
     p,v=response(bank,idx,coef,local,q,at,at,
                  at[:,None]+at,abs(at[None,:]-at[:,None]),
-                 np.sign(at[None,:]-at[:,None]),l,r)
+                 np.sign(at[None,:]-at[:,None]),sa,sb)
     f,term=primitive(transform(rule,p),transform(rule,v),ds,parent)
     link=connection(rule,local(l,r))
     moment=transform(Ball(link.c.T,link.r.T),f.at(slice(0,6))/(2*np.arange(6)[:,None,None]+1))
     return f,term,link,moment*(ds/h),ds
 
 
-def process(root,data,group,groups,out):
+def process(root,data,group,groups,out,fine=None,oldz=None):
     nodes,bank=inputs(root)
     summary=json.loads((data/'summary.json').read_text())
+    refined=json.loads((fine/'refined.json').read_text()) if fine is not None else None
+    if refined and digest(data/'summary.json')!=refined['baseSummarySha']:
+        raise ValueError('different original adjoint')
     cells=list(map(int,summary['cells']))
     south=summary['side']=='south'
     orders=np.array_split(np.arange(FIRST,N),groups)[group]
@@ -57,41 +60,55 @@ def process(root,data,group,groups,out):
     trace=np.zeros((len(cells)+1,N))
     bubbles=np.zeros((len(cells),5,N))
     comple=np.zeros((len(cells),N))
-    first=min(cells)
+    old=np.load(oldz,allow_pickle=False) if oldz is not None else None
+    if refined and (old is None or str(old['trialSummarySha'])!=digest(data/'summary.json') or
+                    not np.array_equal(old['order'],orders)):
+        raise ValueError('different frozen complementary action')
+    first=min(cells);active=set(cells[:len(refined['counts'])] if refined else cells)
+    changed_nodes={i+side for i in active for side in (0,1)}
     addnode=[Ball(np.zeros(sz)) for _ in range(len(cells)+1)]
     for i in sorted(cells):
-        path=data/f'physical-collar-{i}.npy'
-        if digest(path)!=summary['fieldSha'][path.name]:raise ValueError('changed P6 field')
-        x=np.ascontiguousarray(np.load(path,mmap_mode='r')[:,:,orders-FIRST])
+        if i not in changed_nodes and i+1 not in changed_nodes:
+            continue
         l,r=map(float,nodes[i:i+2]);left=l
         idx=np.searchsorted(bank.starts,l,side='right')-1
-        parent=Ball(np.zeros(sz));mm=Ball(np.zeros((6,*sz)))
-        pieces=[]
-        while left<r:
-            a,b=bank.rows[idx][0][:2]
-            right=min(r,b)
-            if not a<=left<right<=b:raise ArithmeticError('invalid original time clock')
-            f,parent,t,change,ds=piece(bank,idx,x,l,r,left,right,parent,rule,q,at)
-            mm+=change
-            pieces.append((f,t,ds))
-            left=right
-            if right==b:idx+=1
-        selected=Ball(mm.c*(2*np.arange(6)[:,None,None]+1))
+        parent=Ball(np.zeros(sz));mm=Ball(np.zeros((6,*sz)));pieces=[]
+        segments=refined['segments'][str(i)] if refined else [(l,r,f'physical-collar-{i}.npy')]
+        for sa,sb,name in segments:
+            changed=refined and name in refined['fieldSha']
+            path=(fine if changed else data)/name
+            expected=(refined if changed else summary)['fieldSha'][name]
+            if digest(path)!=expected or sa!=left:raise ValueError('different physical subcell')
+            x=np.ascontiguousarray(np.load(path,mmap_mode='r')[:,:,orders-FIRST])
+            while left<sb:
+                a,b=bank.rows[idx][0][:2]
+                right=min(sb,b)
+                if not a<=left<right<=b:raise ArithmeticError('invalid physical clock')
+                f,parent,t,change,ds=piece(bank,idx,x,l,r,sa,sb,left,right,parent,rule,q,at)
+                mm+=change;pieces.append((f,t,ds));left=right
+                if right==b:idx+=1
+        if left!=r:raise ArithmeticError('uncovered original cell')
         d=i-first
+        addnode[d]-=mm.at(0)
+        addnode[d+1]+=mm.at(0)+parent
+        if i not in active:
+            continue
+        selected=Ball(mm.c*(2*np.arange(6)[:,None,None]+1))
         for f,t,ds in pieces:
             trial=transform(t,selected)
             dif=np.concatenate(((f.at(slice(0,6))-trial).mag(),f.at(slice(6,None)).mag()),axis=0)
             env=np.sum(dif,axis=2)*(1+1e-12)
             comple[d]+=ds.mag()*np.sum(env**2/(2*np.arange(11)[:,None]+1),axis=0)/M
-        addnode[d]-=mm.at(0)
-        addnode[d+1]+=mm.at(0)+parent
         for k in range(2,7):
             bubbles[d,k-2]=2*np.sum(mm.at(k-1).mag(),axis=1)*(1+1e-12)
         print('DIRECTED_CONTINUOUS_CUT_ADJOINT',summary['side'],group,i,len(pieces),flush=True)
     # Directional test loads are the dyadic target itself, also on the outermost cut.
     k=0 if south else len(cells)
     endpoint=cells[0]
-    x=np.asarray(np.load(data/f'physical-collar-{endpoint}.npy',mmap_mode='r')[0 if south else 1,:,orders-FIRST]).T
+    ix=0 if south else -1
+    cutpath=(fine/refined['segments'][str(endpoint)][ix][2] if refined else
+             data/f'physical-collar-{endpoint}.npy')
+    x=np.asarray(np.load(cutpath,mmap_mode='r')[0 if south else 1,:,orders-FIRST]).T
     # np advanced indexing moves the observation axis forward at this indexing site.
     if x.shape!=sz:raise ValueError(('trace coordinates',x.shape,sz))
     a=.225620999 if south else .143429934
@@ -99,17 +116,23 @@ def process(root,data,group,groups,out):
     for k,row in enumerate(addnode):
         trace[k]=np.sum(row.mag(),axis=1)*(1+1e-12)
     scale=lambda v:np.ldexp(np.asarray(v)*UP,EXP)
+    newtrace=scale(trace);newbubble=scale(bubbles);newzero=np.ldexp(comple*UP,2*EXP)
+    for i in sorted(cells):
+        if i not in active:
+            newbubble[i-first]=old['bubbles'][i-first];newzero[i-first]=old['complementMass2'][i-first]
+    for k in range(len(newtrace)):
+        if first+k not in changed_nodes:newtrace[k]=old['trace'][k]
     np.savez_compressed(out,side=summary['side'],cells=np.sort(cells),order=orders,
-                        trace=scale(trace),bubbles=scale(bubbles),
-                        complementMass2=np.ldexp(comple*UP,2*EXP),
-                        trialSummarySha=digest(data/'summary.json'))
+                        trace=newtrace,bubbles=newbubble,complementMass2=newzero,
+                        trialSummarySha=digest(fine/'refined.json' if refined else data/'summary.json'))
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('root',type=Path)
     p.add_argument('trial',type=Path)
+    p.add_argument('--fine',type=Path);p.add_argument('--oldz',type=Path)
     p.add_argument('group',type=int)
     p.add_argument('groups',type=int)
     p.add_argument('output',type=Path)
-    o=p.parse_args();process(o.root,o.trial,o.group,o.groups,o.output)
+    o=p.parse_args();process(o.root,o.trial,o.group,o.groups,o.output,o.fine,o.oldz)
