@@ -1,0 +1,8 @@
+{
+  "source_commit": "b2ce92a87c9c17f2489e8af02c28dec3248bfc5b",
+  "retained_current_manifest": "results/runs/48379651504/extension-1-H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199979706,
+  "registry_sha256": "393a02fd95b22a524158b365ed95aa2766724d31089c31b5b4153e28cf92ed50"
+}
