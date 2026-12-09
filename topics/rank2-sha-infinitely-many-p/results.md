@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1534（原Robert导数的全局单位饱和与本原类数）**。把原完整torsion Robert单位真正norm到F_n=K(E[p^n])D_n；其物理η共轭格自由，两个真实权X=χ、Y=jχ的Kummer像分别为0及原d_p的准确尺度。令h=min(n,vp(d_p))，则e(U/C)[p^n]含O/p^n⊕O/p^h；所有old惯性和根单位均付清。保持同一wild群，仅对p′ tame子域作Möbius组合的class-number formula，给有理本原单位指数等于本原普通类群阶，故k_n≥2(n+h)。任一n的k_n<4n足证整个usual主部有限；它也读取d_p有限但非单位的估值。无wild度数清分母，未将总阶等式变成类群的elementary-divisor等式；仍需无穷研究p的实际上界。[完整证明](results/R1534-the-original-robert-derivative-in-the-global-unit-lattice-and-the-primitive-class-group.md)。
+
 - **R1533（普通原平均的固定CM矩阵与同一特征零整解）**。完整原G的ordinary Euler为G−(π/p)G∘[π]；真Mellin量是90/Ωp乘[〈90〉]H_p((1+p)(1+X)−1)。usual Sha∞使原Teich平均mod p阶≥5(p−1)，并有λ<p时精确阶公式。固定Néron格的Sylvester块秩式(5)和最大minor式(6)扣清全det恒零与强制CM因子；安全筛仅给普通X/log²X、惯性X/log³X。另在joint generation、系数残差独立且至少一个principal log为p单位的明确条件下，四阶固定CM差分方程的唯一零常数解整，当且仅当原Mellin量被X⁴整除；坏ordinary因此强制同一固定germ在该p全整。尚未证明额外non-Wieferich素数数量或固定解在无穷这些p非整，未将高度与稀疏筛算成矛盾。[完整证明](results/R1533-the-original-ordinary-average-in-fixed-cm-jet-matrices-and-one-fixed-integral-equation.md)。
 
 - **R1532（三组原scalar-five行的共同四次CM表示与全部超奇异混合项）**。用导子16的明确四次反圈角色，把(-648,324)、(-20000,225)、(-200,22500)放进同一固定π♯及B=(-3,-1)。旧3位用实际右Ω⁻¹相位，范数5操作的δ偶部为唯一未加j的原输出线；旧2、5及固定7轴操作均保留。两个实际非零质量平移满足完整第二变量上的超奇异中心化条件。p+1阶换标的全部r+1个混合项和低Taylor卷积由(8)–(11)精确给出，p≡11mod12内角质量系数为单位，但原未平移总质量零，平移态的其它未知混合项仍在；未据此声称原系数跨p非零。[完整证明](results/R1532-one-fixed-quartic-cm-representation-and-the-complete-supersingular-mixed-coefficient.md)。

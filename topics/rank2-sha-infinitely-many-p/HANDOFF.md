@@ -33,3 +33,9 @@ GLOBAL的新原torsion单位饱和和有理本原类数源95e084ccf76d65cccb3447
 LIT继续去除R1533的Artin/共同non-Wieferich前提，新Gauss系数族及Bernoulli标量germ的整性接口正在写完整稿；其水平分母、特征零参数与arch增长均须付清。根同时查Bost–Chambert-Loir的算术解析准则，不能把Gauss整性免费专化为数域整性。AUDIT继续同一固定表示下真实2/3/5操作和全部研究角核，局部非零投影不代替原导数非零。
 
 本地进程仍未恢复，恢复工作树保持/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717；最近根原生pull尝试为12:46:27 UTC，失败在启动前。原始任务继续，数学程序只在Actions运行。
+
+### R1534：原Robert导数的全局单位饱和与本原类数
+
+把原完整torsion Robert单位真正norm到F_n=K(E[p^n])D_n；其物理η共轭格自由，两个真实权X=χ、Y=jχ的Kummer像分别为0及原d_p的准确尺度。令h=min(n,vp(d_p))，则e(U/C)[p^n]含O/p^n⊕O/p^h；所有old惯性和根单位均付清。保持同一wild群，仅对p′ tame子域作Möbius组合的class-number formula，给有理本原单位指数等于本原普通类群阶，故k_n≥2(n+h)。任一n的k_n<4n足证整个usual主部有限；它也读取d_p有限但非单位的估值。无wild度数清分母，未将总阶等式变成类群的elementary-divisor等式；仍需无穷研究p的实际上界。[完整证明](results/R1534-the-original-robert-derivative-in-the-global-unit-lattice-and-the-primitive-class-group.md)。
+
+实际同步：2026-12-09 13:07:34 UTC，Actions run 48308812696 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **613db24878b055f7275a48c6218089a624e199a1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
