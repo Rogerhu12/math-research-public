@@ -1,4 +1,5 @@
 name: Verify new common intervals of the meridional jet cover
+# Lower graph 38 is newly available for the remaining negative-band sections.
 on:
   push:
     paths: ['.github/workflows/exact-nearby-e68-paired-material-cells.yml']
