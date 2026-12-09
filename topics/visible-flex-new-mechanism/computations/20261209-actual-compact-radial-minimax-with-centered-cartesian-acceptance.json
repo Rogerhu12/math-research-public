@@ -1,13 +1,13 @@
 {
-  "restored_state": "restored-frozen-compact/amplitude-0-K-16-N-256.npz",
-  "restored_state_sha256": "3aef6bf5074e489d5f0dac3a2635c742a37688d3187fcac57e91b6982112ef5c",
+  "restored_state": "restored-frozen-compact/integral-amplitude-0-K-16-N-256.npz",
+  "restored_state_sha256": "d0d4c4dee80e8fe06efe796495addde5a89759dd0d2cfa74f3ceeb845c4e3fc0",
   "expected_order": [
     16,
     256
   ],
-  "expected_beta": 0.08342353868516583,
-  "artifact_id": 16339237440,
-  "artifact_zip_sha256": "cc8ecb09589f83a7c2a5a63e0911d104fcfa2f95085e149bee191089612d7b93",
+  "expected_beta": 0.08342353875070287,
+  "artifact_id": 16341697960,
+  "artifact_zip_sha256": "f3f27bfc955d025623e6bbf77f5c8d583efa14b8993a10b4b841aec45cded3e3",
   "control_trust_boxes": [
     0.1,
     0.05,
@@ -22,5 +22,5 @@
   "corrector_steps": 18,
   "maximum_physical_gauss_defect": 0.003,
   "maximum_sample_cartesian_gram": 0.000001,
-  "scope": "a different six-control construction branch; old stringent failures preserved; centered Cartesian field has its own complete independent evaluation"
+  "scope": "restore the already corrected native K16 state without re-encoding; genuine six-control construction; old failures preserved"
 }

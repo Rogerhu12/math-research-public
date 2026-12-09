@@ -22,7 +22,11 @@ def tensor_samples(P,z,nt=160):
     c=(jet["utt"]+(r*ry/e)[:,None]*zy)/(s[:,None]*nu)
     gy=np.linspace(0,1,4097);gs=(1-gy)*(1+gy)*(1+gy*gy)
     gm=P.profile.mass(gy)*np.exp(z[-1]*gs*(1-gs))
-    height=np.interp(y,gy,.025+np.r_[0.,cumulative_simpson(2*gm,x=gy)])[:,None]+jet["u"]
+    if np.iscomplexobj(gm):
+        primitive=cumulative_simpson(2*gm.real,x=gy)+1j*cumulative_simpson(2*gm.imag,x=gy)
+    else:
+        primitive=cumulative_simpson(2*gm,x=gy)
+    height=np.interp(y,gy,.025+np.r_[0.,primitive])[:,None]+jet["u"]
     return dict(S=np.stack((a,b,c),axis=-1),height=height,
                 R2=s[:,None]+height*height,projection=det/(ry*ry*s)[:,None])
 

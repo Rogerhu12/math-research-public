@@ -39,14 +39,15 @@ def main():
     f=Path(cfg["restored_state"])
     if hashlib.sha256(f.read_bytes()).hexdigest()!=cfg["restored_state_sha256"]:raise ArithmeticError("incorrect actual K16 trial")
     with np.load(f,allow_pickle=False) as a:
-        old=a["state"].copy();K=int(a["K"]);N=int(a["N"]);controls=a["controls"].copy()
-    if [K,N]!=cfg["expected_order"] or old[-1]!=cfg["expected_beta"]:raise ArithmeticError("wrong represented ancestor")
-    amplitude=float(np.sum(old[N:2*N]));parameters=ib.encode(old[:-1].reshape(K+1,N),K,N)
-    z=np.r_[parameters.ravel(),old[-1]]
+        z=a["state"].copy();K=int(a["K"]);N=int(a["N"]);controls=a["controls"].copy()
+        parameters=a["integral_parameters"].copy();amplitude=float(a["amplitude"])
+        if parameters.shape!=(K+1,N) or not np.array_equal(parameters.ravel(),z[:-1]):
+            raise ArithmeticError("native integral coefficients do not match the saved actual state")
+    if [K,N]!=cfg["expected_order"] or z[-1]!=cfg["expected_beta"]:raise ArithmeticError("wrong represented ancestor")
     problem=ControlledIntegralProblem(Profile(),K,N,controls,amplitude);started=time.monotonic()
     initial=z.copy();z,ok,history=problem.newton(z,1.,cfg["construction_tolerance"],cfg["baseline_corrector_steps"])
     std,st=problem.standard_state(z);full=independently_audit(std,st,1.)
-    baseline={"old_3e_12_gate_passed":False,"initial_integral_parameters":state_file(out,"converted-original-K16",initial,problem),
+    baseline={"old_3e_12_gate_passed":False,"initial_integral_parameters":state_file(out,"restored-corrected-integral-K16",initial,problem),
         "baseline_new_corrector_closed":ok,"baseline_history":history,"independent_full":full,
         "baseline_state":state_file(out,"minimax-baseline",z,problem),"beta":float(z[-1]),"controls":controls.tolist()}
     if full["positive_horizontal_metric"]:baseline["Cartesian"]=position(problem,z)
