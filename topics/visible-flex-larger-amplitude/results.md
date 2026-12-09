@@ -97,3 +97,7 @@
 ## R1497 — cap-preserving endpoint inputs with genuine meridian freedom
 
 [Exact exponential transform and three-moment proof](results/R1497-cap-preserving-infinite-dimensional-polarized-endpoint-inputs.md): simultaneousr,B,f,Z changespreserveexactendpointisometrywithoutdivisionatP/Bzeros. Threebandmomentsrestorebothhardcollars;theirderivativeisrigorouslyontoR3 foranevenanalyticregular2-modemother. A localinfinite-dimensionalfamilyexists,withanewmetricforeachpair. Same-gfinite movie,quantitativeradiusandnewfinitegeometryareunpaid.
+
+## R1498 — another exact four-jet and its finite comparison family's area cost
+
+[Proof and complete sources](results/R1498-second-fixed-metric-fourjet-and-finite-area-obstruction.md): the actual54-order newmother hasanexact2/5root,fixed-gfourjet,H in(3.72486,3.72736),initialreach>=.79,D0<7.74. Its separatefiniteinverse-anglefamily hasfullsigned.01tube butstrictpositivearea;anycommonreferenceoperatorerror>.4654ppm(.01)/.1187ppm(.005),withcomponent/registrationqualificationexplicit. Allthreeoriginalwords,failedandpassedrootcovers,4syntaxfailures,4signedtubeand4area budgetsretained. No finitecommon-gor macroscopicflexfollows.
