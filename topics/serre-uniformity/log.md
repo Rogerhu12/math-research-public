@@ -257,3 +257,8 @@ d=19/43/67/163，取同一原CM参考的普通小素数ℓ=(d+1)/4=5/11/17/41。
 所有原非CM E/Q、包括整J且无高度门槛，实际C_{p+1}在原eta邻点MW空间的核只可能是3群；j=0靶在实际二面体域的tors指数|72，自身p好化专化排除二号核。若核有至少三元，三个真p邻点经固定72-tors平移落有限条Hodge-generic曲线，各真j的度p+1给LGO≫(p²)^{1/2}，直接填入已发表Habegger–Pila计数证明，故绝对大p时作用忠实。实际支持阶lcm=p+1，每个ℓ^a∥p+1给相应固定域之上增秩≥φ(ℓ^a)，R≥Σ_{ℓ^a>2}φ(ℓ^a)及R≫(log p)²/loglog p。忠实不等于全部或单一primitive角色；仍缺指定角色消失或秩上界以排原p。
 核验与边界：完整核原eta任J构造、不同kernel的非CM Hom秩一与循环p²同源、DM二号abelianization给72、H的仿射忠实作用。p≡1(4)用Hasse1728和c6²恒等式直接证Δ偶。直接读HP原刊§5.2全部计数证明；明确其asymmetry仅为Lem4.2的LGO，此处用原轨替换，并写出block/低维归纳。固定曲线定义域Q(B1[72])绝对不变，未引用未证一般ZP。
 实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+2026-12-09 00:06:57 UTC / Astra-serre-272e3495-20261206：results/R2119-a-horizontal-central-value-average-for-the-eisenstein-rotation-field.md完整证明及接续记录同步。
+对任实际Eisenstein靶B且W(B)=−1、p∤N_B，固定半环类域T_p的中央值均值由Eisenstein格两条理想线直接计算，p>c√N_B(1+log(2N_B))²时必有非零非平角色。t=(p+1)/6素时这排同一非整原曲线的孤立p；任3∤t则排一个原角色，得到总高/分母高界及三层排除。真正余支[Δ]=[−3]中√N_B≍U D_pole，若所有pole阶被3整除则给变U的p≪U(1+log(2U))²（仍需t素、W−、pgood）。显式固定Δ族证明负根数、同CM二标、六倍极点条件可同时实现，但不声称实现异常p。
+核验与边界：直接核全部误差：人工平凡角色删除、norm<p²/4的两线、3处导子删√−3线、rational理想χ−3(n)n、绝对有效阈值；角色阶3互素时才从单值推整个CM两型零秩。核初始Δ、无限阶点、有理二标Cardano、Várilly-Alvarado局地根数及变U导子指数；D_pole非空时其q≥2p−1已平凡，不把它算成新增排除。
+实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。

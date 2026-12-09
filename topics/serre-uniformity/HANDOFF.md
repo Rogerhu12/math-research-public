@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：horizontal_cm
+
+**R2119-a-horizontal-central-value-average-for-the-eisenstein-rotation-field**（已证明）：[完整证明](results/R2119-a-horizontal-central-value-average-for-the-eisenstein-rotation-field.md)。对任实际Eisenstein靶B且W(B)=−1、p∤N_B，固定半环类域T_p的中央值均值由Eisenstein格两条理想线直接计算，p>c√N_B(1+log(2N_B))²时必有非零非平角色。t=(p+1)/6素时这排同一非整原曲线的孤立p；任3∤t则排一个原角色，得到总高/分母高界及三层排除。真正余支[Δ]=[−3]中√N_B≍U D_pole，若所有pole阶被3整除则给变U的p≪U(1+log(2U))²（仍需t素、W−、pgood）。显式固定Δ族证明负根数、同CM二标、六倍极点条件可同时实现，但不声称实现异常p。
+
+直接核全部误差：人工平凡角色删除、norm<p²/4的两线、3处导子删√−3线、rational理想χ−3(n)n、绝对有效阈值；角色阶3互素时才从单值推整个CM两型零秩。核初始Δ、无限阶点、有理二标Cardano、Várilly-Alvarado局地根数及变U导子指数；D_pole非空时其q≥2p−1已平凡，不把它算成新增排除。
+
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
