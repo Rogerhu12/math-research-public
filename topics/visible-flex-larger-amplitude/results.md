@@ -66,3 +66,5 @@
 - [R1486](results/R1486-a-strict-metric-floor-for-the-frozen-hodge-midpoint.md): original finite Hodge midpoint/two fixed marks force common-g operator error>.04203017 (fixed-I0>.08774843), by complete112bit path/chord bounds; corrected paths remain separate.
 
 - [R1488](results/R1488-height-independent-two-mode-compatibility.md): for the SAME exact closed r and polar normalization, a(H),b(H) scale exactly H^-2 and c is height independent; global second-order correction exists at every H>0, with new geometry unpaid.
+
+| [R1487](results/R1487-global-third-order-static-deformation-with-a-free-radial-reference.md) | 同一严格母面允许二阶改变径向参考度量时，三阶全极相容与全局修正成立；原6个高模区间预算全返，固定g强幅仍未付。 |
