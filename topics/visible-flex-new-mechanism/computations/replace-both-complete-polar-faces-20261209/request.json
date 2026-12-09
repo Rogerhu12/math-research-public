@@ -24,5 +24,7 @@
   "entire_flat_polar_disk": 0.125,
   "retained_exact_central_disk": 0.1,
   "yaml_setup_fix": "18f730efabb0045651c15a42a876d933c57ea34d",
-  "previous_no_jobs": 48202709743
+  "previous_no_jobs": 48202709743,
+  "section_union_revision": "6e61fcb670b851d1ddd4d536363ca65781a553aa",
+  "last_completed_price_count": 0
 }
