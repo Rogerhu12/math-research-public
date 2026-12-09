@@ -38,3 +38,17 @@ Run `48327135523`. Source `ab980f88a73f6c6b96d5e7d98af9c9075f538fd7`, frozen inp
 | 1 | 148385218866 | 148385219035 | 148385219158 | 148385218829 |
 | 1/2 | 148385218911 | 148385219093 | 148385218837 | 148385219015 |
 | 1/4 | 148385218375 | 148385218998 | 148385219029 | 148385219059 |
+
+### Complete static sphere at half amplitude
+
+The run `48329327864` uses the half-amplitude displacement of the exact same 67-coefficient parent. On the planar continuation beyond the nonplanar root partition, 4,732 terminal subcells certify immersion and both focal signs, all the way into a translated Cartesian pole. There are zero undecided cells. The 338,136 remaining angular/radial pairs of large blocks include every changed cap foot, with only the unchanged hard region and individual exactly planar patches discharged separately. The four partitions use 522,292 interval pair calls and retain zero pairs. The closed-surface double-normal criterion and Jordan separation give embedding and both signs of the tube. The centered world enclosure is $D_0<10.069431157$, so the actual reach bound $1.01$ strictly exceeds $D_0/10$. All these geometry bounds hold on the changed static sphere.
+
+On the $89\times160$ independent material disk, the computed harmonic energy is 3.152515152, the clamped comparison Jacobian is at least .0344618335 on the triangles, and the global radial fit has relative log-spectral peak .51543155. The harmonic and target values use numerical quadrature and finite elements. The full physical boundary-value problem for a common rotational metric and the moving weak-seat family remain open.
+
+| Artifact | Name | Bytes | SHA-256 |
+|---|---|---:|---|
+| 16299095063 | complete-half-world-pairs-2 | 417 | `b35f2090adebc3e65e4a82ff81f1c2a7c6c696f675ea8e51c8288f0f03228fc3` |
+| 16298017634 | complete-half-world-pairs-1 | 416 | `ae62c5996f767afc64de8b1af6994a8b281121b54ca5071702abc0c7f4ef35bf` |
+| 16297882946 | complete-half-world-pairs-0 | 417 | `7dca4ae6c8deae401c3628c220359b3238367e6a576750e902590629b9a03751` |
+| 16297782627 | actual-half-amplitude-Gamma20-sphere-and-comparison | 10780940 | `75a8750ea30dff2e01cfd2007331d61c278ef6cd3fc7ab0ab4674f5e3423fcf8` |
+| 16297517305 | complete-half-world-pairs-3 | 417 | `1a7f1479be0738b2213207101eb121b6eea13a3bad42ac4021677e53092ec449` |

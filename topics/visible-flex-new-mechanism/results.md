@@ -281,3 +281,5 @@
 - [实际Morse无穷尾的唯一平坦2/3模态](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)：从n≥7的真实物理锥，Q>80000、归一导≤1e6 A²/Q<1e−38，27/32首系数及全阶平坦衰减；深接缝常数/截断已明确。有限前缀数字/all-j/非线性仍另欠。
 
 - [Full-step endpoint areas and signed motion of the equal-area torus](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md).
+
+- [Half-amplitude Γ20 sphere, true full static reach ≥1.01, diameter <10.069431157 and independent cap metric](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md). Run `48329327864`, 338,136 new block pairs, zero undecided.
