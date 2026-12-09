@@ -4,6 +4,52 @@
 
 [本页在本次更新前的完整归档](notes/2026-12-09-open-before-R1512-fc5e326f7851.md)逐字保留截至R1507的全部入口、此前公式与更早归档链，只有相对链接基准作了调整。归档中的未决命题仍有效；下列是目前正在推进的实际输入。
 
+## R1524–R1525：当前继续推进的两个固定输入
+
+R1524 将原全纯迹准确下降到三个固定四次有理映射
+$$
+t_i=-\frac{y}{(x-e_i)^2-(e_i-e_j)(e_i-e_k)},\qquad
+z_i(t)=t\,\mathcal B(e_i t^2),\quad
+\mathcal B(X)=\sum_{n\ge0}\frac{[X^n](1+12X+48X^2)^{-1/2}}{2n+1}X^n.
+$$
+原两约化型的完整旧分量成为 $\mathbf P^1$ 上的固定简单极点微分。令 $L=\log\mathcal B$、$X_a=e_i a^2$，在648个互异的固定除点坐标处，精确留数式为
+$$
+\frac{\delta T_p}{(p-1)!}
+ =6\sum_a d_a a^{-p}[\mathcal B(X)^{-p}]_{\le b_p}(X_a).
+$$
+这里惯性时 $b_p=(p-1)/2$，普通时 $b_p=(p-3)/2$；普通分支中删掉的最高项由实际旧标求和精确为零。设 $\sigma$ 为原固定除点域中的 Frobenius，
+$$
+q_a=\frac{a^p/\sigma(a)-1}{p},\quad
+u_a=\frac{d_a}{\sigma(a)},\quad H_j(a)=[L^j]_{\le b_p}(X_a).
+$$
+常数和 $\sum_a u_a=0$ 已付；若
+$$
+U_1=\sum_a u_a(q_a+H_1),\quad
+U_2=\sum_a u_a(q_a^2+q_aH_1+H_2/2),\quad
+U_3=\sum_a u_a(q_a^3+q_a^2H_1+q_aH_2/2+H_3/6),
+$$
+则原值满足
+$$
+\frac{\delta T_p}{6(p-1)!}\equiv-pU_1+p^2U_2-p^3U_3\pmod {p^4}.
+$$
+因此 $-U_1+pU_2-p^2U_3\not\equiv0\bmod p^3$ 给惯性主部为零或普通主部有限。**仍需无穷研究素数上的非消。** 这些是截断 Abel 积分的对数项；挠点处完整 Coleman 对数为零，不能代替截断项或它的边界。[R1524完整证明](results/R1524-three-fixed-rational-pencil-maps-and-four-integral-digits-of-the-native-trace.md)
+
+R1525 引入真正保持原曲线的另一表示族：令 $\nu$ 为七环类塔中的纯七幂角色，
+$$
+\Pi_\nu=\operatorname{AI}_K(\psi_{300}\nu),\qquad
+\Omega_\nu=\Omega/\nu.
+$$
+两 primitive 因子严格为 $\psi_{225}$ 与 $\psi_{400}\nu^2$。七处实际两单位 Schwartz 测试和 normalizer 的积分给同向恒等式
+$$
+B_\nu^2\mathscr L_{400}^{\iota}
+ =C_{\nu,p}[a_{\nu,p}]
+   (1-\psi_{225}(\lambda)[\lambda]/7)^2
+       B_H^2\mathscr L_{400,\nu^2}^{\iota}.
+$$
+所以原通常主部无限会迫使每个 $B_\nu'(0)=0$。更具体地，若 $f_\nu$ 是这一真实全局测试的整有限类向量，则对每个 $\nu,m$，完整范数 $p^{2m}$ 壳上的角对数加权和属于 $p^{2m}$；直接的有限 signed 同余给此精度，不需要对变动角色假设统一斜率误差。
+
+七处完整 wild Fourier 组合精确筛出第二 split 坐标，所除的仅为七的幂。**正在证明这些全局 theta 向量能在共同的 $p$ 整标架中相加，以及所得完整壳截面有可读的非零系数。** 局部 induced 向量在一个矩阵上的值不等于相应全局 theta 值；单独把每个角色缩放为整，也未建立联合整归一。[R1525完整证明](results/R1525-balanced-seven-characters-fix-the-original-curve-and-its-finite-signed-congruences.md)
+
 ## R1518：先保持整个通常主部“有限”的目标
 
 设 $d_p=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty]$。目标是同一条固定曲线在无穷多个研究素数上满足 $d_p=0$，允许有限而非零的主部。原普通与惯性导数的特征零非零判据不要求它是单位，见 R1484、R1493。
