@@ -70,7 +70,7 @@ jobs:
         with:
           github-token: ${{ github.token }}
           run-id: '48311646483'
-          name: complete-positive-cap-boundary-contact-${{ matrix.group }}
+          name: sharp-remainder-of-cap-boundary-${{ matrix.group }}
           path: topics/visible-flex-new-mechanism/old-boundary
       - run: python scripts/r940_check_the_exact_oriented_first_contact_vectors_and_material_chords_on_the_remaining_soft_cap_boundary_boxes.py ${{ matrix.group }}
       - uses: actions/upload-artifact@v4
