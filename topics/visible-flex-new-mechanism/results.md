@@ -86,3 +86,6 @@
 - [真实椭圆肩及全弯曲帽的全域定向核验](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)：3503170正叶、0余，完整新嵌入、reach≥.95、同相双宏；整个宽.08肩完整相对Gram≤3.568e−7，余软环独立有限.254936。
 
 - [四次完整共同张量与实体更新](results/R940-four-actual-supported-world-and-free-tensor-steps-reduce-both-metric-errors-and-retain-the-normalized-rolling-tests.md)把原表log峰降至.13805966；[独立双五次整物](results/R940-the-periodic-spatial-reconstruction-retains-both-macroscopic-endpoint-bounds-but-fails-its-interior-focal-test.md)有更大双宏，但整数焦见证 $D_0|k_v|/10\ge1.0059228238$，排尽该物的工作半径。
+
+- [八个真实物形步、28个新标及初始嵌入度量的独立配准](results/R940-eight-physical-strain-steps-and-scale-uniform-landmark-tests-on-the-area-normalized-registered-torus.md)。
+- [直接Cartesian闭环的两端严格面积、真实初径、归一后双签与去标变形](results/R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md)。
