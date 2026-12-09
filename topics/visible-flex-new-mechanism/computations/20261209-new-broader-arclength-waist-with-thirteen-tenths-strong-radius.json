@@ -1,0 +1,16 @@
+{
+  "weak_circle_radius": "20",
+  "strong_circle_radius": "13/10",
+  "arclength_transition_width": "6/5",
+  "weak_half_arclength": "31/10",
+  "weak_half_normal_angle": "31/200",
+  "central_half_height": "2/25",
+  "requested_normal_radius": "101/100",
+  "future_complete_diameter_budget": "101/10",
+  "dent_radius": "1/32",
+  "dent_depth": "1/1048576",
+  "second_phase_gap": "1/100",
+  "directed_transition_cells": 2048,
+  "exact_definition": "kappa(s)=10/13 on [0,Ls], then 10/13-(10/13-1/20)*I_((s-Ls)/(6/5))(9,9), then 1/20 on a half weak arc of length31/10; Ls is defined by the exact quarter turn pi/2. Close by two exact reflections.",
+  "original_input_changed_explicitly": "A new wider arclength curvature transition and larger strong circular radius. The previous narrow-transition geometry and eight failed tails are not inherited."
+}

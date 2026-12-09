@@ -1,0 +1,16 @@
+{
+  "maximum_weak_meridian_curvature": "3/5",
+  "curvature_ramp_length": "1/5",
+  "negative_collar_length": "6/5",
+  "new_angular_resolutions": [
+    1024,
+    2048
+  ],
+  "relative_tolerance": 1e-9,
+  "absolute_tolerance": 2e-12,
+  "maximum_meridian_step": 0.0005,
+  "maximum_numerical_focal_before_stop": 1.025,
+  "saved_meridian_intervals": 48,
+  "seconds_per_new_resolution": 1800,
+  "scope": "Only the new broad 6/5 arclength transition with strong radius13/10, weak radius20, new radius1.01 and diameter budget10.1. Independently certify the new exact whole waist before new periodic negative collars. No prior Cauchy grid or curvature tail is replayed."
+}
