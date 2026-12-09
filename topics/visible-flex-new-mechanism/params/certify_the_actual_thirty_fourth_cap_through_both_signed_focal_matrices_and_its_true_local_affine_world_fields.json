@@ -1,0 +1,22 @@
+{
+  "object": "canonical complete Gamma20 cap plus all 34 accepted world changes",
+  "source": "r940_validate_the_covariantly_localized_complete_gamma20_world_on_its_true_signed_focal_cells_and_at_the_cartesian_pole.py",
+  "source_commit": "2649ca711de90d60f31f7a83214e6be5b8c784c1",
+  "canonical_run": 48304160070,
+  "world_run": 48342171454,
+  "world_artifact": 16304731438,
+  "world_artifact_sha256": "56f245fe24b7315bec3ef1b114b56d961b19fecf34e8698f1217211d97d47673",
+  "groups": [
+    8,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "work_radius": "101/100",
+  "max_annular_steps_per_group": 3200000
+}
