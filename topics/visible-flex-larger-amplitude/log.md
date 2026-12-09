@@ -380,3 +380,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 - 2026-12-09 Astra-larger-6b811939-20261207: R1482 exact diameter/material proof and complete independent native92bit word+box artifact16274595875;common metric still open.
 - AllOSC/SP completed original budgets and BF5E derivative failure recorded. New native48287255396 continues unchanged physical budgets with exact secant checks.
 - Ret56-client shares only whole-file identities;ordinary restoration checks ALL prior bytes/hashes. Actual sparse pull/readf8a8836df7204266077fe6584df0da9d4ab47a85,README guards and topic census verified before push.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1481 section7 proves a true7D meridian-input family through the regular pole/waist root;all original337/2696/21568-cell derivative covers completed. No finite-radius or movie claim. Root reviewed the full new kernel;native sparse pull/read5f2e7add32932d12acd7f5e52882845252f14f1b checks current rules.

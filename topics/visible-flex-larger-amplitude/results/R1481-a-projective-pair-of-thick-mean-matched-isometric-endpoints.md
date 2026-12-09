@@ -50,3 +50,39 @@ The cubic volume argument also survives loss of the old x reflection. The projec
 All four complete new pure kernels and four original geometry returns are in9097dcc4603218a124b135d9c879f506676ca79b (27717 UTF-8 bytes). The complete proof packet, four original sign/mean returns and actual physical-search returns are in df708d47327659b800f2688ac166263cf08b738b (10755 bytes). Their explicit parent sources supply the unchanged regular-mode interval kernel. Native48282207005 jobs148227455279,148227455180,148227455343,148227454578 completed all sign/mean budgets. Root read every new kernel, checked the product/quotient jet rules and direct chord identity, and independently checked the outward summation and coverage. These source packets contain no fitted runtime arrays.
 
 A change of actual initial input has occurred. The old a=0 root, old tube, or a=.045 numerical diameter cannot substitute for these new certificates. The same new a=1/40 exact endpoint pair pays all endpoint statements in the theorem. Intermediates, a fixed-g movie, its all-time tube and same-input high-precision refinement are still required.
+
+## 7. Seven independently variable true meridian parameters
+
+This is a local extension to genuinely different material metrics. Write x for the meridian coordinate and set r=R sqrt(1−x²)U(x²),z=Hx,where the degree-eight Bernstein controls of U are1,1+a1,...,1+a8. At the preceding root,a2,...,a8=(2/3,1/3,4/5,4/5,5/6,6/5,2). Let B be the north regular solution of B''+3(r''/r)B=0,normalized by B(0)=−R²/6,with primes in x,and D=B'(0)/B(0).
+
+After factoring(1−x²)^(3/2),the Frobenius series at x=1 depends real-analytically on nearby parameters: its nonzero divisors and locally uniform majorants persist. Analytic ODE dependence extends this over the remaining compact interval. B(0) stays nonzero. The scalar condition D=0 then gives the even waist reflection;uniqueness for the even ordinary equation extends B smoothly through both poles.
+
+For any control variation,put W=B δB'−B'δB. The equation gives W'=−3B²δ(r''/r). Regular pole asymptotics B,δB=O((1−x)^(3/2)) and B',δB'=O((1−x)^(1/2)) give W(1)=0. Thus
+
+δD=3/B(0)² ∫_0^1 B² δ(r''/r) dx.
+
+For C=1−x²,B=C^(3/2)b,and Dj=∂U/∂aj,an everywhere regular integrand for the unscaled integral is
+
+C b² [C² Dj''−2xC Dj'−(Dj/U)(C²U''−2xCU')]/U.
+
+These inner primes are in x,NOT the Bernstein variable x². The identity also holds off the exact root. The prefactor is108/R⁴.
+
+The new pure kernel r1475_true_waist_root_bending_profile_derivatives.js in84b73fa678a354536ce3f5984d700186b1749295 uses the original162-bit337-cell regular-mode enclosure for ALL a1∈[1317272000,1317272450]/10^10. It encloses U,Dj and their first two derivatives by Bernstein/Taylor intervals and multiplies each integrand range by its exact dyadic width. All three original full budgets naturally returned:
+
+| subdivisions per original cell | full cells | enclosure of ∂D/∂a1 |
+|---:|---:|---|
+|1|337|[.3752105717758275,1.5222972400587116]|
+|8|2696|[.8821253074888130,1.0238792442489668]|
+|64|21568|[.9442182914188744,.9619182300169161]|
+
+On the last cover,the seven remaining derivatives lie respectively in[1.6599674018,1.6674906813],[1.0510130518,1.0541679994],[.5398817517,.5413964762],[.2639983613,.2647580789],[.1293214968,.1297085417],[.0612971150,.0614890197],[.0227497274,.0228371866],each widened outward from the complete returns. All preceding coarser intervals and all compensation ratios are retained literally in the same source/receipt packet. Root reviewed the full kernel and independently checked the Wronskian sign,the nonsingular integrand and normalization.
+
+Since ∂D/∂a1>0,the implicit-function theorem gives a unique nearby a1=a1(a2,...,a8). The seven other radius parameters vary independently while the exact smooth second-harmonic bending and endpoint common-metric identity persist. This proves a local family,with NO numerical lower bound on its parameter neighborhood.
+
+All strict tube,diameter,marker,volume and positive-K-branch inequalities of sections2–4 persist on a small common neighborhood,uniformly over the CLOSED m-bracket,by smooth dependence and compactness. The strict opposite mean-H signs at its two extreme m also persist. Continuity therefore supplies at least one NEW exact mean-H root for each sufficiently nearby meridian. Neither uniqueness nor smooth selection of this second root is asserted.
+
+These are actual changes of material g. At the north pole use material-sphere coordinates u=sqrt(1−x²)cos q,ṽ=sqrt(1−x²)sin q. The true mode has Y=O(u²+ṽ²),so dY=0 there. Along ∂u,dE=R(1+a8)e_x,the projective denominator has zero first derivative,and d(E·O)=0. Consequently the common endpoint metric has
+
+g_uu=[R(1+a8)/(1+H/40)]²(1+v_y²+v_z²),
+
+independent of m. Varying a8 changes this component even if a different mean-H root must be chosen. No particular finite optimizer word inherits these local certificates without its own check. A connecting common-g movie remains open.
