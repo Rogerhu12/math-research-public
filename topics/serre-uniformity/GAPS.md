@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields**（已证明）：[完整证明](results/R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields.md)。允许原 c4 二次域 F、判别式、分母支撑全部变化：若实际 u=g^n∈F、n|真N，则三个非branch位移 432/864/1296 各有 exact order hn 的本原素质量 ≥H(φ(n)/n−C e^{-bΦn})，且 q>n exp(bΦn)、q≡±1(mod hn)，三组互异；n=N 时全避原系数素数。固定目标二次域提供所有低高度辅助因子，常数绝对。无根条件时任非branch固定位移也保准整窗，仅损 (h_F max(1,R_F))³。虚F的μ与最高根N/μ及旧branch本原族原已R2100；这里新增非branch三移位、全质量、无判别式阈和显式变域预算。仍容许三处同时有任意大素支撑，未绝对排原p。
+
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md](notes/2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md)；未付量词均保留。
 
 **R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass**（已证明）：[完整证明](results/R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass.md)。固定原 c4 平方类 F（允许有理分裂）、任非整原 J=A/D 及真全层 N，任固定有理位移 Z_c 的几乎全部高度质量，在删全体 q|N 后仍落 q>√N·exp(b log N/loglog(3N))；甚至可再删至多 exp(bΦN) 个 ≤N exp(bΦN) 的素数。用全极点唯一变高度因子、所有饱和独立子集的余域群 O(q)、Yu2013 允许零指数的多辅助因子估计，保留真实位移指数。各固定位移大素支撑互异；不限原分母。旧固定二分域位移窗和普通极点类未有此结论；任大 F 与大/多位移素支撑仍未排。

@@ -79,3 +79,8 @@
 固定原 c4 平方类 F（允许有理分裂）、任非整原 J=A/D 及真全层 N，任固定有理位移 Z_c 的几乎全部高度质量，在删全体 q|N 后仍落 q>√N·exp(b log N/loglog(3N))；甚至可再删至多 exp(bΦN) 个 ≤N exp(bΦN) 的素数。用全极点唯一变高度因子、所有饱和独立子集的余域群 O(q)、Yu2013 允许零指数的多辅助因子估计，保留真实位移指数。各固定位移大素支撑互异；不限原分母。旧固定二分域位移窗和普通极点类未有此结论；任大 F 与大/多位移素支撑仍未排。
 核验与边界：root 全文审理 signed divisor、有限2/3块、分裂域、饱和 norm-one 余群、整个n依赖与求和；亲读 Yu Acta211 pp319–324 (1.5),(1.6),(1.9),(1.20)–(1.24),(1.28),(1.30)，(1.24) 没有 logΩ/H 额外因子，auxiliary 同全文 PASS，global 审定非极点结合常数与删自身系数。原文与旧固定二分域结果对照去重；无原p扫描。一般孤立大p仍开放。
 实际pull回执：run48167530304/job148272855794 actual git pull --rebase：公2026-12-09T11:49:21Z已读cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8，私2026-12-09T11:55:06Z已读cd331b6497f993277ed1483045fcc0c361bb06ef；根/题/私根README blob核对无变。
+
+2026-12-09 12:40:13 UTC / Astra-serre-272e3495-20261206：results/R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields.md完整证明及接续记录同步。
+允许原 c4 二次域 F、判别式、分母支撑全部变化：若实际 u=g^n∈F、n|真N，则三个非branch位移 432/864/1296 各有 exact order hn 的本原素质量 ≥H(φ(n)/n−C e^{-bΦn})，且 q>n exp(bΦn)、q≡±1(mod hn)，三组互异；n=N 时全避原系数素数。固定目标二次域提供所有低高度辅助因子，常数绝对。无根条件时任非branch固定位移也保准整窗，仅损 (h_F max(1,R_F))³。虚F的μ与最高根N/μ及旧branch本原族原已R2100；这里新增非branch三移位、全质量、无判别式阈和显式变域预算。仍容许三处同时有任意大素支撑，未绝对排原p。
+核验与边界：root 全文复核全部代数/局部/高度和Möbius求和；q|n在二次ramified局部的LTE给≤1，真primitive仅两进展，辅助基取固定F_c使主估计无disc(F)阈值；auxiliary全文独审通过，global复核新增量词。亲读 Stewart2013 Th1 及 Yu2013 (1.24)，对照R2100 §§1,4,5与R2114去重。12:23 API限流、12:28重试仍受限，12:38恢复；原生终端12:28仍不可用，完整待推内容已保留，实际公私pull及规则/QUEUE核验成功后补交。无新原p扫描。
+实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
