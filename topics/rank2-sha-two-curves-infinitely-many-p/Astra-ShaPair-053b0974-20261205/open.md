@@ -36,6 +36,8 @@ R266已证明固定权两个primitive中心恰同一 U_A；联合饱和包含W�
 
 R267在固定m=11的全tame χ₋₁₁分量已严证两个singular独立，故拒绝用m=1消失阶统一除全部tame层。它不处理maximal p-primary子系统（p>5时该分量被corestriction杀），不能据此排掉该独立方向，更无原whole上界。
 
+R268已付固定p、全m和全cyclotomic深度同一格的两bounded signed及一个可能零的derived系统；非零是m1函数，原中心仍未证。完整Euler polynomial保P_A P_W，不能用有界性或integrality删掉补空间因子、推原whole上界。后续应定位实际target分量并寻找独立G1输入。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
