@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: e9c1706b9332cc46773e3f18171255e5a101dc75
+      LARGER_EDIT_BLOB: 43940cc663cf4babbe927e71a1271ab084e0bcea
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -132,7 +132,7 @@ jobs:
               materialize_reader(reader)
               expected=preceding
               previous=json.loads(preceding)
-              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records"):
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records") or previous.get("inline_whole_file_identity_projections"):
                   prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
                   prior.write_bytes(preceding)
                   expected=subprocess.check_output(["node",reader,str(prior)])
