@@ -259,3 +259,7 @@
 2026-12-09 04:45:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1484。明确CM普通高度的理想项与theta局部项；在E²上用非退化交叉极化和刚性化cube构造真代数半阿贝尔扩张。若b_p(δP,Q)=0则theta值代数，σ倍点和ω对称给扩张平方中两代数点；p-adic解析子群定理及非扭扩张类矛盾，故每个良好split p>5该混合高度非零，原反循环MW高度非退化。补齐两one-sided Leopoldt与Perrin-Riou阶数公式，得原J_w非零当且仅当整个通常Sha(E225/Q)[p∞]有限。尚未证明无穷研究素上的J_w非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 04:45:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 04:49:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1485。原V_N是E225上g=−x/y的完整有限有理函数比值在原点的刚性化值；保δI而非δq的标记、全部24生成元与Robert常数，证真除点范数。六次对称的高权harmonic theta来自所有整壳，primitive去content保d^k。惯p的真实积分Lubin–Tate坐标与p除点trace给pb_(p²−1)≡1，进而(1/p)U_p²Θ_(p²−1)≡−12A_p/δ·f300^(30p) mod p，含p³和更深层的准确消失。高权迹与原native A是同一读数，尚不推出无穷p非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 04:49:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

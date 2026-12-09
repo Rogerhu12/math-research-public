@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1485（原225曲线上的除点范数与正权Hamilton系数）**。原V_N是E225上g=−x/y的完整有限有理函数比值在原点的刚性化值；保δI而非δq的标记、全部24生成元与Robert常数，证真除点范数。六次对称的高权harmonic theta来自所有整壳，primitive去content保d^k。惯p的真实积分Lubin–Tate坐标与p除点trace给pb_(p²−1)≡1，进而(1/p)U_p²Θ_(p²−1)≡−12A_p/δ·f300^(30p) mod p，含p³和更深层的准确消失。高权迹与原native A是同一读数，尚不推出无穷p非零。[完整证明](results/R1485-division-norms-on-e225-and-the-native-positive-weight-hamilton-coefficient.md)。
+
 - **R1484（两有理点的混合高度非零与原225普通有限性的精确判据）**。明确CM普通高度的理想项与theta局部项；在E²上用非退化交叉极化和刚性化cube构造真代数半阿贝尔扩张。若b_p(δP,Q)=0则theta值代数，σ倍点和ω对称给扩张平方中两代数点；p-adic解析子群定理及非扭扩张类矛盾，故每个良好split p>5该混合高度非零，原反循环MW高度非退化。补齐两one-sided Leopoldt与Perrin-Riou阶数公式，得原J_w非零当且仅当整个通常Sha(E225/Q)[p∞]有限。尚未证明无穷研究素上的J_w非零。[完整证明](results/R1484-the-nonzero-mixed-height-and-the-exact-ordinary-finiteness-criterion-for-e225.md)。
 
 - **R1483（每个良好分裂素数上原Hamilton标量对普通对数的真实检测）**。失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。[完整证明](results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md)。

@@ -15,3 +15,9 @@
 明确CM普通高度的理想项与theta局部项；在E²上用非退化交叉极化和刚性化cube构造真代数半阿贝尔扩张。若b_p(δP,Q)=0则theta值代数，σ倍点和ω对称给扩张平方中两代数点；p-adic解析子群定理及非扭扩张类矛盾，故每个良好split p>5该混合高度非零，原反循环MW高度非退化。补齐两one-sided Leopoldt与Perrin-Riou阶数公式，得原J_w非零当且仅当整个通常Sha(E225/Q)[p∞]有限。尚未证明无穷研究素上的J_w非零。[完整证明](results/R1484-the-nonzero-mixed-height-and-the-exact-ordinary-finiteness-criterion-for-e225.md)。
 
 实际同步：2026-12-09 04:45:59 UTC，Actions run 48230919484 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6945ba594378d0a344c9e695a8b5b37721893f14**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1485：原225曲线上的除点范数与正权Hamilton系数
+
+原V_N是E225上g=−x/y的完整有限有理函数比值在原点的刚性化值；保δI而非δq的标记、全部24生成元与Robert常数，证真除点范数。六次对称的高权harmonic theta来自所有整壳，primitive去content保d^k。惯p的真实积分Lubin–Tate坐标与p除点trace给pb_(p²−1)≡1，进而(1/p)U_p²Θ_(p²−1)≡−12A_p/δ·f300^(30p) mod p，含p³和更深层的准确消失。高权迹与原native A是同一读数，尚不推出无穷p非零。[完整证明](results/R1485-division-norms-on-e225-and-the-native-positive-weight-hamilton-coefficient.md)。
+
+实际同步：2026-12-09 04:49:04 UTC，Actions run 48231289301 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **be6a6edb9f9502b980e3a82edb519d0ace177f61**；相对前次已读提交，根 README 与本课题 README diff 均为空。
