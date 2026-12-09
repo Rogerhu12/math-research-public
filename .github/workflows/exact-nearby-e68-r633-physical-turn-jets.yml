@@ -1,0 +1,87 @@
+name: Compare signed one-sided physical jets at both original turning brackets
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-physical-turn-jets.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  ENDPOINTS: |
+    {"sn":[["cap-wave-data-sn-0312-48177949606-1",16226162516,"f18145c14dedd5894bdb488bbcfa07bc3bdb6bef1d9dcac869b9e5bd1d16063d"],["cap-wave-data-sn-3930-48177949606-1",16226412911,"aac4521da83797f18a1e7dae3db0619b62b3a63682f3ea3f153cd38de12a2303"]],"ns":[["cap-wave-data-ns-0491-48177949606-1",16224668168,"db896d00d1e3dd4fe8f7e2f3902f398bda3dea4e4a1fb110c8c5c95cec97874f"],["cap-wave-data-ns-3930-48177949606-1",16224957924,"b39e07c7f22940efaaf937c43015c2bbb732b722e552c83b57b880fe97a50c7b"]]}
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48327183170
+          artifact-ids: '16295683580,16296108758'
+          path: ${{ runner.temp }}/material/negative
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48324456364
+          artifact-ids: '16296387161'
+          path: ${{ runner.temp }}/material/closed
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.side == 'south' && 48288196178 || 48281684559 }}
+          artifact-ids: ${{ matrix.side == 'south' && '16275677224' || '16272372806' }}
+          path: ${{ runner.temp }}/material/design
+      - name: Compare P7 and P4 derivatives and integrate the Hermite corrections
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="$RUNNER_TEMP/material"
+          echo "$ENDPOINTS" > "$t/turn-inputs.json"
+          python -m py_compile "$PHYS/r633_physical_turn_jet_choices.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r633_physical_turn_jet_choices.py" "$RULE_SIDE" "$t" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-turn-jets-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
