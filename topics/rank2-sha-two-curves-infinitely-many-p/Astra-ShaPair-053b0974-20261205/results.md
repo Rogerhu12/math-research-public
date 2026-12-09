@@ -662,3 +662,7 @@
 ## R57.179 — 原共同Hamilton分母在全部充分大split weight ray为单位
 
 [完整证明](results/R57-one-hundred-seventy-ninth-supplement-the-common-hamilton-denominator-is-a-unit-on-split-weight-rays.md)。原S-depleted G的未除导数=4(2t+1)!L_f(φ_t^-1,0)，与BK Th3.11的critical normalization比较后仅余固定代数常数之幂。全f-ray整Katz测度、两真实Euler及t0固定非零base给每个充分大split p、全部p−1|t、两Gaussian位全部延拓上的v(Y_t)=0。辅助CM曲线与原E1的代数微分比较明确，无变动factorial、无Ωp幂同余假设。root/global各自核原PDF。176的子式条件/无条件下界可简为3h/2h，非零与净全局预算仍待证。
+
+## R57.180 — complete Gaussian spectral sum
+
+[Complete proof](results/R57-one-hundred-eightieth-supplement-a-single-integral-coefficient-for-the-complete-gaussian-spectral-sum.md) and [finite flag verification](scripts/r180-complete-gaussian-spectral-family.mjs). The actual integral Hilbert source, full nontrivial p-primary output family, and its spectral complement give one identity-group coefficient with unit multiplier. All lower-order characters are retained. The corrected terminal-base reference is [lambda_E(Q−1)−(a_Q−2)]P_M^0. Both spectral parts are integral even when each individual Gaussian period has negative valuation. Their first two coefficients are explicit finite Hecke/torus sums; the combined linear coefficient is nonzero exactly when the original U is nonzero. No cross-study-prime nonvanishing is asserted.

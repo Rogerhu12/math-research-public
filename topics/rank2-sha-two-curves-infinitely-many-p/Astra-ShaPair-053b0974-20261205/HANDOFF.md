@@ -28,7 +28,9 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 163/164/169/171/173：原angular U进入两Hilbert CM标A,B，A−B参考非零；同一真实3-edge g满足Z=I_F(g)/I_K′(g)=ξ(−2/3)(A+B)/(12P_M)，P_M/(A−B)为study unit。vZ≥1且恰1 iff U modp非零。耦合两dyadic、χ5χq双伴侣和全部八class参考；5处非零quartic参考不能代原总和。
 
-175/177：原g完整τ=AI(ψᵘη²)投影的F周期非零而K′周期零；其余有限cuspidal与quadratic-determinant Steinberg必须保留。所有L/Ad、Haar和old norm比较给vZτ=vDξ−ν，Dξ=(q−λ)/(λ−1)−J(χ2,ξ^−2)。Jq(2)≠0时vZτ=vZrem=1−ν<0，v(1+Zrem/Zτ)≥ν，恰等ν iff原U非零。每个充分大研究p、任意深度有正密度原q满足前件；这是逐p辅助供给，尚非跨p非消失。完整p-primary CM族与补谱的整性、首两系数在审。
+175/177：原g完整τ=AI(ψᵘη²)投影的F周期非零而K′周期零；其余有限cuspidal与quadratic-determinant Steinberg必须保留。所有L/Ad、Haar和old norm比较给vZτ=vDξ−ν，Dξ=(q−λ)/(λ−1)−J(χ2,ξ^−2)。Jq(2)≠0时vZτ=vZrem=1−ν<0，v(1+Zrem/Zτ)≥ν，恰等ν iff原U非零。每个充分大研究p、任意深度有正密度原q满足前件；这是逐p辅助供给，尚非跨p非消失。完整族现见180。
+
+180：真Hilbert generator-labelled边模块的残余旧空间维1，完整group-ring lift自由rank1；八class参考P_M在实际terminal edge E/C→E上为单位。固定归一保全所有非平凡p-primary Gaussian输出，包括较低阶，给Z_CM=(m/|PGL₂(Fq)|)[Y⁰](AB/HN)，H,N为unit；Z_CM和完整补谱均整。Jq(2)≠0时清分母的输出函数恰生成augmentation ideal，单项负估值在全CM族内相消。两个完整谱块的首两位均由固定Hilbert球形值和一次Hecke校正求得；原总一次值l₁/h₀≠0 iff U≠0，但尚无无穷研究p供给。[完整证明](results/R57-one-hundred-eightieth-supplement-a-single-integral-coefficient-for-the-complete-gaussian-spectral-sum.md)。
 
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
@@ -44,8 +46,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 source62 run48249745698/job148116896793真实partial clone/pull两库成功，root 07:15:05 UTC全文读，clean，三规则不变。[完整收据](notes/source-sync62-and-the-two-actual-arithmetic-frames-20261209.md)。下次actual pull截止08:11:34/08:13:59 UTC；source63拟07:52前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。07:14九issue及全题比较仅本会变化；母题1493–1496属Q√−3的E225，跨p缺口未闭，不代本题。
 
-native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: c8e33f9283287515cb809ab57f8312d923b1c735
-- api_fallback_checked_utc: 2026-12-09 07:44:12 UTC
+- api_fallback_checked_commit: f9c145dc63ac866acefa814853dbda75b72fdf96
+- api_fallback_checked_utc: 2026-12-09 07:45:26 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

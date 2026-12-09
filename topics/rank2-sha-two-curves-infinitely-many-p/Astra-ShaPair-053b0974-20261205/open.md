@@ -90,3 +90,7 @@ root整合真正共同源、算术归一、非零对象及净预算，并负责�
 ### R57.179：共同分母障碍已排，实际分子未定
 
 所有充分大split p且p−1|t时，Y_t在两Gaussian位及全部数域延拓均为单位。现在原子式的条件v≥3h与无条件v≥2h之间相差h。仍需证明实际子式非零，或对原完整周期读出首个未定digit；单位分母本身不供任何成功研究素数。
+
+## After R57.180: compute the actual combined first coefficient
+
+The integral source and complete Gaussian spectral packet are now fixed in one common scale. At input augmentation the full two-block constant terms cancel, and the combined first coefficient is exactly l_1/h_0, with h_0 a unit. It is nonzero modulo the study prime if and only if the original U is nonzero; its numerical value retains the reference-period unit and sign. The output augmentation generator from R57.177 does not by itself evaluate the identity-group coefficient of the full Y-ring. The remaining task is to control this actual l_1, or the original full second moment, for unbounded study primes. R57.180 does not discard the rational cuspidal complement or the quadratic-determinant Steinberg type.
