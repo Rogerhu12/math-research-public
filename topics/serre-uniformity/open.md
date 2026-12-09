@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels**（已证明）：[完整证明](results/R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels.md)。原S全为ℓ5(12)、P=∏ℓ、s=4∏ℓ^{αℓ}≡±1(9)、[sJ^e]₃=1时，同一真实3P tensor marking与各det行下降到A1^(P)。完整两同源下降使其在Q及M均rank0；原极同位tensor Schur平方给Y=den(J)^{1/P}|∏M_B(ℓ)，从而非整N/P<Σ(ℓ−1)/36。此约束同曲线全部已达层，不需Galois独立性。实际Kℓ由R1927必相同；共同K=M已R2040旧绝对有界，singleton退回旧类，孤立任大首层与整J未排。
+
 **R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target**（已证明）：[完整证明](results/R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target.md)。在原共同6p标架，真正3p/6p index-one频率为2a,a，同一parity分别rank0的h=1或2个宽度访问h个不同实cyclotomic素位。Y=den(J)^{1/p}满足Y^h|M_i；同时从同一范数去掉实际h个复共轭，得h(J)≤p²logp/(6h)+O(p²)或det行p²logp/(12h)+O(p²)。指定[ J ]₃=[2p^j]、p5(12)的单宽rank0已有2下降，非整N<p(p−1)/36；整支以实际v=vpJ及共同K的既有半倍常数作同输入新旧比较。没有把固定纯三次域、K=M旧绝对覆盖或已有非整r<p/12窗口重复计入。
 
 **R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp**（已证明）：[完整证明](results/R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp.md)。每个浅St极的∞/中间/0三种局部Fourier乘子统一为显式η无关表。选定K的非共振惰浅极J精确贡献Σ_{B⊂J}(∏B q)min({s}∪B)，共振极贡献∏(q+1)；因此小窗可能检测真浅极而不是界住good首逃。全实际sign fibres允许任D,Z互斥，把此前加权sum再乘∏_{Z}(q+1)，无需共振深度。保全部split浅极、消其余后有效因子为split(q+1)/2、其余q。逐cusp最低π阶与原Tate M|q+1保证适用于原p^{h+1}，仍为原导子依赖界。

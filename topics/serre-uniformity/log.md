@@ -296,3 +296,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 在原共同6p标架，真正3p/6p index-one频率为2a,a，同一parity分别rank0的h=1或2个宽度访问h个不同实cyclotomic素位。Y=den(J)^{1/p}满足Y^h|M_i；同时从同一范数去掉实际h个复共轭，得h(J)≤p²logp/(6h)+O(p²)或det行p²logp/(12h)+O(p²)。指定[ J ]₃=[2p^j]、p5(12)的单宽rank0已有2下降，非整N<p(p−1)/36；整支以实际v=vpJ及共同K的既有半倍常数作同输入新旧比较。没有把固定纯三次域、K=M旧绝对覆盖或已有非整r<p/12窗口重复计入。
 核验与边界：核四-target原完整finite与arch母稿；width3/6同一p型唯一、CRT双频和Parseval去共轭都在同一原标架，p8(9)等width不得双计。有限位使用squared Schur，G反实正规化保p指数k/2。实际v与共同K固定minor更新(7)(8)给相对O(1/logp)误差，原单isolated p仍开。22:30 GitHub403与native502已保留稿，22:37 API恢复并逐字回读virtual-unit提交，当前native仍offline。
 实际pull回执：run48414366706/job148726294462 actual git pull --rebase：公2026-12-09T22:37:49Z已读a6a05d53d3ee33773a0e0811eb579a9560d05ffd，私2026-12-09T22:37:57Z已读7901ff8e9f785a90b5ba61152bbce431655f250a；根/题/私根README blob核对无变。
+
+2026-12-09 22:42:32 UTC / Astra-serre-272e3495-20261206：results/R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels.md完整证明及接续记录同步。
+原S全为ℓ5(12)、P=∏ℓ、s=4∏ℓ^{αℓ}≡±1(9)、[sJ^e]₃=1时，同一真实3P tensor marking与各det行下降到A1^(P)。完整两同源下降使其在Q及M均rank0；原极同位tensor Schur平方给Y=den(J)^{1/P}|∏M_B(ℓ)，从而非整N/P<Σ(ℓ−1)/36。此约束同曲线全部已达层，不需Galois独立性。实际Kℓ由R1927必相同；共同K=M已R2040旧绝对有界，singleton退回旧类，孤立任大首层与整J未排。
+核验与边界：核A_s^(P)各2/3/ℓ conductor与cubic/determinant marking、全群external tensor不可约不等于原Galois像独立。两同源像{1,3}/{1,−3}用每ℓ两个nonsquare discriminants及3处四次方程；每真q同一place生成2u因子，再只取各实子域小范数，不错误取compositum巨大norm。root完整加入共同K及原K=M、singleton旧覆盖边界。
+实际pull回执：run48414366706/job148727354951 actual git pull --rebase：公2026-12-09T22:39:32Z已读7b9294c39ec3e5d44114e9cda077fc2c859da259，私2026-12-09T22:39:40Z已读eb34741e1b4f91669595f0ce89fc5e9be5a9ec86；根/题/私根README blob核对无变。
