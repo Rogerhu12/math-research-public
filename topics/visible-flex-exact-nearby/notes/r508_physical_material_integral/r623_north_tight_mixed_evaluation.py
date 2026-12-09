@@ -30,21 +30,27 @@ OLD = "14e01f6bbab38e4ff9b886a3879c682539d657e9f882d6bdceeb1ef32ed41273"
 LOW = "9a9b6113d836ee86a6c0a4b9572c9e8e8e5a6eaae53ba039b56497887fec317f"
 
 
-def physical_rows(base, kind):
-    side = "north"
-    nodes = mesh()
+def physical_rows(base, kind, side="north", high=None, nodes=None):
+    north = side == "north"
+    if nodes is None:
+        nodes = mesh()
+    face = nodes[0] if north else nodes[-1]
+    inward = 1 if north else -1
+    wmin = WMIN if north else .6443
     data = physical_data(base)
     native,ratios,smooth,area,rows,groups,coeff = data
     model = base / "model"
     geom = base / "geometry"
-    high = Primal(side, kind=="incident", model, geom,
-                  only(base/"base","remote-positive-trial.npz"), only(base/kind,FILES[kind]))
+    if high is None:
+        high = Primal(side, kind=="incident", model, geom,
+                      only(base/"base","remote-positive-trial.npz"), only(base/kind,FILES[kind]))
     bank = CollarBank(model,nodes[0],nodes[-1])
     if sorted(bank.files.values()) != sorted(BANK_SHA):
         raise ValueError("wrong native signed coefficient banks")
     transfer = real_geometry(geom,side)
     stops = np.unique(np.r_[nodes,native,high.nodes,groups,
-                            nodes[0]+np.array([T0,T1,.06249]),6.757,6.86,7.11])
+                            face+inward*np.array([T0,T1,.06249]),
+                            [6.757,6.86,7.11] if north else [4.29,4.54,4.647]])
     stops = stops[(stops>=nodes[0]) & (stops<=nodes[-1])]
     if stops[0]!=nodes[0] or stops[-1]!=nodes[-1]:
         raise ValueError("incomplete positive domain")
@@ -78,25 +84,28 @@ def physical_rows(base, kind):
                 T=float(np.linalg.norm(t))*UP+TINY
                 dx=right-left
                 delta,_,_,_,_,bank_err=bound_coeff(bank.coeff(j)[:,:,:709],hdr,left,right,
-                           max(abs(left-nodes[0]),abs(right-nodes[0]))+PADS[side]<.06249,side,transfer)
+                           max(abs(left-face),abs(right-face))+PADS[side]<.06249,side,transfer)
                 # Per-panel L1 average of the supported Hessian is at most
                 # min(peak,sqrt(peak * integral / dx)). The original rate's
                 # factor of seven is therefore not required on a supremum pair.
                 eq=np.longdouble(native[i+1]-native[i])*area[i]/(49*np.longdouble(dx))*UP+TINY
-                phys,_=positive_rates(native,np.longdouble(left),np.longdouble(right),i,1,
+                phys,_=positive_rates(native,np.longdouble(left),np.longdouble(right),i,int(north),
                                        jet,sm,eq,groups,coeff)
                 phys=np.asarray(phys,dtype=float)
                 phys[3:]+=2.e-9
                 dd,ds,dg=np.minimum(delta[:3],bank_err[:3]+phys[:3]*UP)
-                eta_min=max(0.,min(1.,(left-(nodes[0]+T0))/(T1-T0))-1.e-12)
+                closer=left if north else right
+                t0ref=face+inward*T0
+                t1ref=face+inward*T1
+                eta_min=max(0.,min(1.,inward*(closer-t0ref)/(T1-T0))-1.e-12)
                 regular=bank_err[3]+phys[4]*UP
                 dv=min(max(delta[3],regular)*UP,bank_err[3]+
                        (phys[4]+(1-eta_min)*max(0.,phys[3]-phys[4]))*UP)
                 ordinary[e]+=dx*np.array([dd*T+ds*A,ds*T+dg*A,dv*H])*UP+TINY
-                if right>nodes[0]+T0:
-                    if left<nodes[0]+T0:raise ValueError("unresolved Gauss cutoff")
-                    slope=1/(T1-T0)+1.e-9 if left<nodes[0]+T1 else 0.
-                    term=3/WMIN*np.array([T+A+(1+slope+120/WMIN)*H,H,H])
+                if inward*((right if north else left)-t0ref)>0:
+                    if inward*(closer-t0ref)<0:raise ValueError("unresolved Gauss cutoff")
+                    slope=1/(T1-T0)+1.e-9 if inward*(closer-t1ref)<0 else 0.
+                    term=3/wmin*np.array([T+A+(1+slope+120/wmin)*H,H,H])
                     weak[e]+=dx*term[:,None]*term[None,:]*UP+TINY
                 hits+=1
             left=right
