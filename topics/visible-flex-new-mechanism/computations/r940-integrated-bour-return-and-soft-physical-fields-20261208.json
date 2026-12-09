@@ -1,5 +1,5 @@
 {
-  "entry": "verify_the_true_affine_half_without_the_retired_historical_metric.py",
+  "entry": "fit_spatial_registered_section_weights.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1273,17 +1273,25 @@
       "topics/visible-flex-new-mechanism/scripts/r940_certify_an_actual_successor_of_the_integrable_torus_world_with_its_returned_periodic_controls_and_frozen_material_metric.py",
       "54d8bcd31e3dfd1cc35871e13dc1fdd3194f0873"
     ],
-    "verify_the_true_affine_half_without_the_retired_historical_metric.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_accepted_joint_shear_and_world_step_against_its_immediate_parent_and_the_fixed_affine_marked_metric.py",
-      "15dd5bbd0bc0f67d9bac227383ba19e413f93d0d"
+    "actual_joint_fixed_product_torus_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_jointly_registered_periodic_torus_against_one_frozen_curvature_priced_product_section_metric.py",
+      "d6bbaa0b409533cb16026ca4caa3f7e2616b63a2"
+    ],
+    "fit_spatial_registered_section_weights.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_two_dimensional_section_weights_and_evaluate_the_complete_intrinsic_curvature_from_only_the_physical_second_jets.py",
+      "94438b3cbae9853f4af6de98e071220eac1a771a"
     ]
   },
   "previous": [
-    16346826366,
-    "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"
+    16346630677,
+    "fc569dcaa1f9b11bfdff1e152d25cc15a78e49ab468ce94d95878b1ea550e94c"
   ],
-  "subject": "Actual first integrals and full tube of the joint half-step against its immediate 429 parent and real affine reference",
+  "subject": "Price truly two-dimensional nonnegative section weights on the accepted joint world, with its unmarked Gaussian curvature, all registered tensors and marked periods",
   "additional_previous": [
+    [
+      16346826366,
+      "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"
+    ],
     [
       16340882369,
       "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
