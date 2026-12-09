@@ -1,0 +1,8 @@
+{
+  "source_commit": "f708e115827bd8e02d0251d6c800a0173e2337c0",
+  "retained_current_manifest": "results/runs/48245721990/extension-1-receive-H080-soft275-original-537-failed-reader-JSON/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199835477,
+  "registry_sha256": "5751b0ba55b3c0e88bd6d57fefb851b17eeeafa1b17770bf685fdde4f65e73d4"
+}
