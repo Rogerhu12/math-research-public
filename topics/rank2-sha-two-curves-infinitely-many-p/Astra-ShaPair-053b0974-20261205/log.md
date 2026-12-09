@@ -1,6 +1,6 @@
 # log
 
-223真正balanced两行的整local quotient和双axis分离发表，保相反uniformizer角色。
-221 e57a8913 /222 d2b1de65已登记；两原首导非零仍须全局输入。
-source73 actual public14:34:52/private14:37:59，三规则不变，全部来源增量已读。
-224完整actual包已取得正读；225/226继续原char0类与同disc3 period校准。
+224两真horizontal signs和保原digit的单unit-Hecke指标发表；绝对origin仍缺。
+223已653388e1、issue7554885208；peer7d已在84评7554885589协调。
+source73 actual public14:34:52/private14:37:59，三规则不变，目标均开。
+225/226完整实际稿待核；227追保原d的harmonic cycle及真实CM几何比较。

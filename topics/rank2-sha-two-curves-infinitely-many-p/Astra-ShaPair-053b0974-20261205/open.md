@@ -79,3 +79,8 @@ R222已给同两原行同一lift的完整整数分布及唯一peak，位置正�
 ## 真实balanced源的整period与两首矩
 
 R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，尚须同一实际disc3 automorphic integral vector的global period标定，再付original first moment非零。惯P只有所述finite-moment reindexing，不预借208的split ordinary比较给移动ν signed结论。
+
+
+## 保留原截距的真实level-raising传递
+
+R224两sign的exact old annihilator已有真l-new toric NV，但也消原d；且未把这些new constituents放入全away congruence类。其单指标(3)另保原d的unit系数，同old cell全部差可由Gaussian Kummer独立指定。需独立固定至少一个physical pairing的绝对值，或构造在原d上不消失的全局关系/同曲线period比较。可控所有差、遍历全部剩余类，均容许共同origin为0。

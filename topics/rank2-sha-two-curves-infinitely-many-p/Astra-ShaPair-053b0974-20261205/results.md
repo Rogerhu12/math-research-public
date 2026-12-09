@@ -54,3 +54,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.223：两balanced原首矩的整split-torus quotient
 
 [完整证明](results/R57-two-hundred-twenty-third-supplement-integral-split-torus-coinvariants-for-the-two-balanced-first-moments.md)。实际e137=aθ^-1、e219=cθ两行在5处各有整rank1 torus coinvariants，uniform于ν及P^h；全部端点unit与几何尾积分写全。共同compact fstar两个局部值均1，t(5)字符相反，两个实际整translate分离两axis。complete first moment的全augmentation零使Artin因子在I/I²无额外项。每axis仍乘原未知导数，global period比例保留。Finis的实际inert未分歧donor bP=0，给每fixed好P的充分高ν单位，不含P-ramified donor或quaternionic period整标定。actual15690B修正版root全文读，两个原目标仍开。
+
+
+## R57.224：完整level-raising两sign及保原diagonal的单指标
+
+[完整证明](results/R57-two-hundred-twenty-fourth-supplement-two-physical-horizontal-signs-and-square-index-translations-retaining-the-original-digit.md)。真实matched水平分支给两sign全trace，fixed整old annihilator、全Kummer/ray兼容及精确两Gaussian腿估值给两个l-new符号的实际toric非零。匹配raising sign恰2h价，未指定全away congruence class；原d在该relation中消失。另在已定quartic probe上用无分母Pauli字替换，得到a_n为unit的真单squarefree-square指标和同old-Hecke cell；逐个正multiplicity对应保留原d，并给可控相对读数。绝对origin未定。actual23754B包root全文读，完整有限transport脚本只用已登记一次结果。
