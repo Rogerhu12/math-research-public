@@ -1,33 +1,39 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 580,
+  "batch": 581,
   "jobs": [
     {
-      "name": "receive-H080-free265-original-577-saved-force-JSON",
-      "script": "receive_H080_neighbour_saved_replay_JSON_from_registered_archives_4f20805d.py",
+      "name": "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H080_free265_original_577_saved_force_JSON_outputs_4f20805d.json",
+        "{task}/parameters/preserve_H080_fixed_free50_original_K32_and_K36_measured_archives_4f20805d.json",
         "--plan-sha256",
-        "41a55ceca04c135b63d1e600f125ab341cd4389aa4799632c808682a4c5a5fbc",
-        "--grid-dir",
-        "{grid}",
+        "5b42962a224ac77125cc7647153fe2f9bdc3940de7a808e24c80f3169c7a848f",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "receive-H080-free275-original-577-saved-force-JSON",
-      "script": "receive_H080_neighbour_saved_replay_JSON_from_registered_archives_4f20805d.py",
+      "name": "H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
+      "script": "contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H080_free275_original_577_saved_force_JSON_outputs_4f20805d.json",
+        "{task}/parameters/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.json",
         "--plan-sha256",
-        "60e8086d91d183854a5bf903ddaf0e5b634cd7c3caa19528a83a5a64e2eee1d7",
+        "46137a6d50a0d7fe02c13c0e81e7b1501f197b9aa467929578995c8f838d910f",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]

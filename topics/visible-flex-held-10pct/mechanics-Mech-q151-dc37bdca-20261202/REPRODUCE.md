@@ -97,3 +97,7 @@ H8同步返310°的新实场来自557物理归档16313551091，经577原reader�
 ## 579 续算入口
 
 [579登记](notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)列出三份完整job的script与CLI、全部参数三签和实际父归档。H8以577的43714 B原读回为父；H6以577的15709 B完整自然矩阵核验为父，只读33个final块。每个原材料游标在自身field/operator签下恢复，不能把另一个点的积分游标拼入。正式运行结果仍按原readers另行回收；本次没有本地Python执行或新的数值结果。
+
+## 581 free50原输入一致性
+
+[581完整登记](notes/batch581_free50_verified_K32_controls_and_original_input_preservation_4f20805d.json)明确区分历史原A/x/d的签名与实际读到的K32矩阵。原W633/H0从实际后继子阵逐位核验；六行误差按实际重装行与独立K32限制行、五级历史相对F范数预算组合。所有当前物理operator与53步检查仍由原数值入口执行。未来pure另核新输入来源小回执；原数组parser与半径记录核验保留。若实际一致性检查不通过，只保留错误和已有块，不能宣布新平衡。

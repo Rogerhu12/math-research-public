@@ -1,0 +1,108 @@
+{
+  "schema": "q151-H080-free50-measured-K32-parent-control-access-v1",
+  "fixture": [
+    "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+    "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f"
+  ],
+  "K32_request": [
+    "parameters/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.json",
+    "e91170947da9e0171c48317df9c44413acac4c31d36c2c2c92bcf332f2107850"
+  ],
+  "K36_consumer": [
+    "scripts/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.py",
+    "f4a0a2def12affe4dfb6267284024dc0a0bdf227b9cc6cd3e59c4146d3d53749"
+  ],
+  "K32_solver": [
+    "scripts/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.py",
+    "f12ea3d323c38cbf0495ad093fe7c898edd79d1b40871f1a6b317ffb25b9891d"
+  ],
+  "phase_parent": [
+    "scripts/contact_H080_fixed_free50_phase_parent_4f20805d.py",
+    "c32f47523c183f0a6ff387269d144b92b6b270e9bd4490bec4a4b2903161e87a"
+  ],
+  "raw_reader": [
+    "scripts/contact_source_path_inputs_4f20805d.py",
+    "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  ],
+  "coordinate_maps": [
+    [
+      "scripts/contact_H080_fixed_free50_phase_K16_chart_4f20805d.py",
+      "600d0d6ae81eba6929baf479f35bc0e1b92875815e7a45fe3aef973001728d2d"
+    ],
+    [
+      "scripts/contact_H080_fixed_free50_phase_K20_chart_4f20805d.py",
+      "f3d70d1e96a1f5dddaa4c03897e2002b5435ebb576adf7d976188ccc658a16e0"
+    ],
+    [
+      "scripts/contact_H080_fixed_free50_phase_K24_chart_4f20805d.py",
+      "d8823ddfa8f81112be900a8b3d1455251205cf06c46ac062326bbb169f811c0d"
+    ],
+    [
+      "scripts/contact_H080_fixed_free50_phase_K28_chart_4f20805d.py",
+      "989c0eeb0409ae68a8f636404c240c19857e061c6ef7435ccc0db8d8f5a8fa7a"
+    ],
+    [
+      "scripts/contact_H080_fixed_free50_phase_K32_chart_4f20805d.py",
+      "93d8f5c3d3a900e4a6e124b17129f59095df2fd40a0ca3ce071ab45e1345ef64"
+    ]
+  ],
+  "inclusion_map": [
+    "scripts/contact_F15_ritz_order_map_4f20805d.py",
+    "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+  ],
+  "relative_norm": [
+    "scripts/contact_F15_nested_ritz_4f20805d.py",
+    "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f"
+  ],
+  "frozen": "35237f4f125b0c89c456229ef7f1436458e206d0",
+  "native_frame": [
+    "results/runs/47299891983/extension-1-contact-H080-fixed-free-three-real-fields-material-phase-source-and-force/output/frames.json",
+    "265b67e5d250974676385f84bd961fc25c19777baede3e55a4e2c7f1be690c65"
+  ],
+  "terminal": [
+    "results/runs/47344338146/extension-1-contact-H080-fixed-free50-true-phase-G5-force-continuation/output/fields/h080-fixed-free-10/terminal.json",
+    "fd7962d1856b657c5b7367d8eea5719e63dfa7f4b1b4f3f1918f13d4dd39175a"
+  ],
+  "historical_replay": [
+    "results/runs/47398014025/extension-1-contact-H080-fixed-free-out50-true-material-633-finer-fingertips/output/captured_native_replay.json",
+    "99b18446c7b8d44159f9640a6858fd8ad669887bd502b0deb216c212aa24f1af"
+  ],
+  "radial_frames": [
+    [
+      "results/runs/47469652850/extension-1-contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256/output/natural_radial_frame.json",
+      "93133ea64cc2948e3a327cf1fea8ffbacedcbbbd668d1d7a637d2a87d5ed75af"
+    ],
+    [
+      "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/natural_radial_frame.json",
+      "9bd40c9dab986d8b1bbaca5f5bafcb3c2be538f0dbe32d5a950d7d2356191eb3"
+    ],
+    [
+      "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/natural_radial_frame.json",
+      "91b9b0651ca77e2b83ad2c850c482420f8c176e99639cff36d6542e4ecd65e3a"
+    ],
+    [
+      "results/runs/47515027741/extension-1-contact-H080-fixed-free-out50-actual1245-to1449-K24-K28-fine-kp256/output/natural_radial_frame.json",
+      "e0f7efeac094770e7a27a15a18097d813cc2d3acf80b353fc049e883ffa6fffe"
+    ],
+    [
+      "results/runs/47533966593/extension-1-contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256/output/natural_radial_frame.json",
+      "02320c9046564ecd3673d3fc6693268f1717fae4f895bdb289533df44912c48b"
+    ]
+  ],
+  "original_frame_generator": [
+    "scripts/contact_actual_family_virtual_work_4f20805d.py",
+    "ff30f6c9c7c009c7d993a8d052563c2884dd4e4ca8f790ec9375f7e482e78ad4"
+  ],
+  "original_phase_producer": [
+    "scripts/contact_selected_actual_phase_source_4f20805d.py",
+    "8fce3867001bf5d74593b4085f037a405bd3b15e0a110baef83df47ab2159476"
+  ],
+  "actual_576_stop": [
+    "results/runs/48357331095/extension-1-H080-free50-53steps-i53-288tiles-future-radius-growth/output/H080_free50_future_conditional_radius_outer_stop.json",
+    "79168dbb1f46208d9376a92a1c726f59ff8c96543364a6189502a78edd02530a"
+  ],
+  "retained_source": [
+    "results/runs/48327497445/extension-1-read-H080-free50-548-total-gradient-field-and-material-cursors/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "0cb0dfa82cb3f500a41c6fc9d5a763bd9a47588db06cf9aae0dc901a2ba4c782"
+  ]
+}

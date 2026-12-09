@@ -97,3 +97,7 @@ H2实读12步/r=.00020966231368585927，当前i12两候选1896/2218；原worker�
 ## 580 邻点原JSON交付
 
 两个47字符接收CASE只拷577已完成的小JSON；原归档265=16314024840、275=16315561303，实际Step7/10/11成功而12失败。原NPZ不回Git，未重做任何数组统计或contact。结果位于新run对应case/output/original_577_force_reader/H080_neighbour_saved_same_point_force_array_readback.json；447在实件到达后分析。579实际run48371563198继续原三项，下一官方整页取真实job身份；不得以新master替代旧运行的固定源。
+
+## 581 free50下一执行
+
+使用contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py（770647…）及46137a6d…plan，原53步/i53/288原样续。新增输入小回执H080_free50_measured_K32_reference_and_native_controls.json须实际存在、六行预算通过；旧A/x/d未重开，current A/W/operator仍须原签。future pure模板已绑真producer_job，真实archive/execution仍待本次run。K32/K36保全因579 Step6前置Git失败按相同job重派，两个exact guards只对该字节保全CASE早退。H6和H8同步579运行不重复派。

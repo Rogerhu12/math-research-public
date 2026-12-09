@@ -1,0 +1,20 @@
+{
+  "name": "H080-free50-53steps-i53-288tiles-with-measured-K32-native-controls",
+  "script": "contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.json",
+    "--plan-sha256",
+    "46137a6d50a0d7fe02c13c0e81e7b1501f197b9aa467929578995c8f838d910f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
