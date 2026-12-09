@@ -27,7 +27,7 @@ SOURCE = {
 # P_j(2x-1) in the degree-four Bernstein basis. The exact rational formula
 # elevates (-1)^(j-k)*binom(j,k), first given in its own degree j.
 BERN = np.array([[float(sum(Fraction((-1)**(j-k)*math.comb(j,k)**2*
-    math.comb(4-j,i-k),math.comb(4,i)) for k in range(max(0,i+j-4),min(i,j)+1))
+    math.comb(4-j,i-k),math.comb(4,i)) for k in range(max(0,i+j-4),min(i,j)+1)))
     for j in range(5)] for i in range(5)])
 
 
