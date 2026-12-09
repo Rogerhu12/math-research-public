@@ -462,3 +462,10 @@ R20实际public/private main pull02:16:57.292253/02:17:00.945719 UTC，三README
 527已推2d30222801cac2c797642efb889f9cebcf25db25、run48223076918；H080纯读job148027981528、H040纯读job148027981561，03:44:39 UTC起Step6，尚无新场结论。265在03:45:05仍Step7，下04:20单查；native03:50:54仍不可用，下04:20。R22实际pull及下一04:17计划保持。
 
 为后续小结果留出目录容量，515–523九份旧运行快照（共82898 B）完整保留于固定5f58320d009c79f600b0ed958c5ccf9c7478a661；原path/bytes/SHA256/blob已逐字验证，当前小索引与总目录共10212 B，释放72686 B。科学数据、代码和来源回执不变。[固定版本索引](notes/older_engineering_runtime_checkpoints_retained_in_fixed_git_after_526_4f20805d.json)。
+
+
+## 529：H080同步返310°真实超时归档回读
+
+04:00:21 UTC核得run48183125499/job147891141385/source4a7b93339b07c9cc6f26afeb4b2a9ddab3154d13：Step7从23:24:31至03:55:02 failure，10/11/12成功。官方archive16247415902/3842128 B/SHA256 38ea3a8064da31396317b3035796a3ea73f32ca3a19364c8ac6e45f14884ca14，精确attempt1/case/source未过期。固定c84d7a7305e81facac6a0b452f653a2b9ee1a6cd的STOP6192 B/e2b37ff1…与outer origin4666 B/47c11e81…均整读；真实TimeoutError在原guard保存场后退出，非据运行时长推断。当前树没有run.json，未从其它旧manifest借身份；已保存origin和官方档足以绑定既有bee77307…纯读取器。本批只读，不重算原九步和1999块。
+
+528已推98124310cd9a155c33c4a96b58ef4cbc65ff9dc9，原参考输入run48224529078/job148032832346于03:58:15仍Step6，四源成功、未到新seed核验。526 H2于03:55仍Step7，下04:30；527两纯读下04:05；R22与下一04:17规则刷新保持。科学报告数值尚无新增。

@@ -1,23 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 528,
+  "batch": 529,
   "jobs": [
     {
-      "name": "restore-H060-reference-matrices-with-original-seed-construction",
-      "script": "rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.py",
+      "name": "read-H080-fixed-sync-return310-after-the-513-exact-native-cycle-continuation",
+      "script": "read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_sync_return310_after_the_513_exact_native_cycle_continuation_4f20805d.json",
         "--plan-sha256",
-        "a9a41080c7a97f79516bd2ed33d8a28aae355a2aef46fbcefb5b5cdd71110d5e",
-        "--cache",
-        "{cache}",
+        "43c6ee671db5386edad18585c23debc3f62de8c14879813bb541de030ff0c48b",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]

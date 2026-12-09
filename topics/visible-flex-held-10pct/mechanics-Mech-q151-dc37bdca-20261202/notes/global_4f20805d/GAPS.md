@@ -142,3 +142,8 @@ H020原i10方向、两候选和1994/2218积分逐字保留，旧owner的projecte
 ### 528 首级采用原完整构造；未声明差异已消除
 
 H060新恢复入口逐行执行原seed的FreeShell→几何赋值→Contact→Experiment→A/W/H0，原全参数与radius=10均来自已签原登记。原whitener收到同一个未改写rows；在调用它前先写实际运行环境和首A观察件，原raw通过后才记入已恢复矩阵。后八级与原行哈希检查保持。构造调用顺序仅是已见实现差异，尚未证为525失败原因；实际执行待读。[改动与原失败](../H060_reference_recovery_after_the_actual_525_seed_A_mismatch_4f20805d.json)。527两项纯读正在run48223076918进行，原未收敛数不先更新。
+
+
+### 529 H080同步返310°实际保存退出后的纯读
+
+513 job147891141385于03:55:02 UTC结束；10–12成功，STOP6192 B/e2b37ff1…已整读，确为原guard的TimeoutError。真档16247415902/3842128 B/38ea3a80…已核；本批只读原九步、i9 1999/2218之后的真实进展，未回读前不更新余力、源与三面结果。[实际停止](../../results/runs/48183125499/extension-1-H080-fixed-sync-return310-nine-steps-and-1999-tiles-exact-native-cycle/output/H080_return310_native_cycle_outer_stop.json)。

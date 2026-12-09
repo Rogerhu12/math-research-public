@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-sync-return310-after-the-513-exact-native-cycle-continuation",
+  "script": "read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_sync_return310_after_the_513_exact_native_cycle_continuation_4f20805d.json",
+    "--plan-sha256",
+    "43c6ee671db5386edad18585c23debc3f62de8c14879813bb541de030ff0c48b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
