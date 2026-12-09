@@ -81,3 +81,50 @@ for (const [name,value,cut] of [
   ["complete numerator t",nt+bdot,"8162.74"],
   ["total envelope at largest material depth",mul(ns,hS)+mul(nt+bdot,h)+divUp(JH,14n)+JB,"2.107"]
 ]) below(name,value,cut);
+
+// Fixed material time is the angular-analytic slice; the two chart legs
+// move together when a real fixed-optical-time derivative is taken.
+const Hc=val(".037796969"), cc=l+Hc;
+const rc=times(two,speed,expUpper(mul(Hc,h)),HX);
+const bc=cc+times(rc,h,hS),ec=expUpper(mul(bc,h));
+const sc=times(ratio(2,5),ec,bc), ic=div(one,one-mul(sc,h));
+const dc=times(ratio(2,5),rc,h,h,hS);
+const trigX=val("1.21068");
+function expAtTwo(x) { return pow(expUpper(divUp(x,16n)),16); }
+const Bc=val("3.852408")+times(val("2.82"),expAtTwo(trigX),val(".000002106781"));
+const Cn=divUp(lp+val("1.823234824"),14n)+divUp(mul(ec,pow(bc,2)),14n)
+   +times(ratio(5,16),pow(sc,2),3n*one+2n*mul(sc,h),pow(ic,2))
+   +times(rc,hS,ratio(5,32)+times(ratio(1,8),expUpper(dc),pow(ic,2)))
+   +divUp(pow(l,2),4n)+divUp(lp,2n)+divUp(mul(Hc,l),2n)+Bc;
+const Dp=times(ratio(2,5),kc)+d2+mul(ds2,hS)+mul(ds1,h)+mul(ratio(2,5),JH);
+const up=S+mul(h,Dp);
+const ff=times(4n*one+3n*mul(S,h),pow(inv,2)), fp=times(5n*one+3n*mul(S,h),pow(inv,3));
+const er=expUpper(times(ratio(2,5),Rc,h,h,hS));
+const nsprime=times(ratio(5,8),ds2)+times(ratio(9,16),er,Rc,pow(inv,2));
+const ntprime=times(ratio(5,8),ds1)+times(ratio(15,8),S,Dp)
+   +divUp(mul(l,lp)+lpp+mul(H,lp)+mul(l,H1+times(speed,hS,HX)),2n)+bdot
+   +times(ratio(5,16),mul(pow(S,3),ff)+times(3n*one,h,pow(S,2),Dp,ff)
+                                    +times(h,pow(S,3),fp,up))
+   +divUp(times(er,Rc,pow(inv,3),up,hS),4n);
+const rhomin=lower(".95443"), s0=val(".0000038249");
+if(times(rhomin,val(".919528"),val("1.139416560"),expUpper(mul(Hc,h)))>=one)
+    throw Error("real incident density lower bound");
+const pLog=div(val("3.364"),lower(".9015611125")), kap=6n*pLog;
+const opp=expUpper(dc+mul(kap,s0));
+const kdu=div(times(h,HX,expUpper(mul(Hc,h))),3n*(rhomin*lower(".0805")/scale));
+const gl=kdu+mul(pLog,opp);
+const barRatio=expUpper(2n*(mul(cc,h)+mul(kap,s0)));
+const shape=times(ratio(2,3),gl,barRatio);
+for(const [name,value,cut] of [
+    ["complex northern numerator on fixed material time",Cn,"185.671"],
+    ["complete difference on the fixed-time strip",2n*Cn,"372"],
+    ["material derivative of u/t apart from explicit join term",Dp,"132.73"],
+    ["material derivative of u",up,"4.297"],
+    ["numerator derivative inverse-root coefficient",nsprime,"11.644"],
+    ["numerator derivative bounded coefficient",ntprime,"14294"],
+    ["other label derivative",opp,"1.000086"],
+    ["other foot density derivative kernel",kdu,".000175"],
+    ["logarithmic density slope",gl,"3.73181"],
+    ["averaged density ratio",barRatio,"1.00560"],
+    ["fixed optical derivative of t divided by t",shape,"2.502"]
+]) below(name,value,cut);
