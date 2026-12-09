@@ -1,0 +1,186 @@
+name: Move the genuinely composed torus with the directed inverse material chart and true cross-time Gram loads
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/move-the-actual-joined-torus-under-all-true-inverse-registered-normals-and-the-supported-time-pair-metric-forces.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  improve_the_actual_whole_field:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      HELD_CONDUCTIVITY_SOURCE: independent-grid
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compose_the_actual_two_anchor_material_shears_with_the_returned_recentered_worlds_and_measure_the_complete_pairwise_metric_floor.py
+            /topics/visible-flex-new-mechanism/scripts/r940_tighten_the_unresolved_affine_torus_chords_with_the_normal_of_the_true_parallel_level_and_the_small_registered_material_correction.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_middle_material_two_jets_of_the_affine_torus_and_test_all_ordered_normal_chords.py
+            /topics/visible-flex-new-mechanism/scripts/r940_relabel_the_actual_affine_torus_by_two_globally_positive_periodic_shears_fixing_both_certified_landmarks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_only_the_adaptive_intermediate_phases_of_the_returned_97_phase_torus_with_its_three_true_regularity_repairs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recenter_the_actual_affine_torus_at_its_certified_material_normals_and_price_each_rolling_chord_against_one_free_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_torus_affine_shape_in_every_world_coordinate_under_a_complete_directional_diameter_bound.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_genuine_signed_distance_material_two_jets_at_the_middle_contacts_of_the_three_repaired_torus_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_true_middle_phase_positions_of_the_moved_material_torus_and_test_all_rolling_normals_by_rational_chord_slabs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transfer_the_enclosed_middle_torus_positions_to_each_genuinely_accepted_endpoint_bounded_spline_step_without_repeating_the_raw_oracle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_sharpen_the_complete_initial_diameter_of_the_actual_moved_torus_by_adaptive_directions_of_its_saved_net_and_material_control_hull.py
+            /topics/visible-flex-new-mechanism/scripts/r940_sharpen_the_complete_initial_diameter_of_the_actual_moved_torus_by_adaptive_directions_of_its_saved_net_and_material_control_hull.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_diameter_of_the_updated_torus_from_the_joint_directional_widths_of_its_true_intrinsic_net_and_material_control_hull.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_every_possible_unit_normal_against_enclosed_world_chords_at_an_actual_material_point_of_a_closed_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_true_121_phase_torus_bank_with_all_shape_columns_and_the_distributed_relative_metric_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_endpoint_displacements_of_the_complete_material_spline_torus_by_exact_cardinal_weights_and_control_diameters.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_returned_97_phase_torus_at_its_interval_selected_feet_with_exact_endpoint_budgets_and_a_single_comparison_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_the_genuine_physical_torus_after_the_original_49_phase_job_without_substituting_any_unreturned_coefficients.py
+            /topics/visible-flex-new-mechanism/params/continue-one-actual-centered-material-torus-on-the-97-phase-grid.json
+            /topics/visible-flex-new-mechanism/params/full-97-phase-held-geometry-and-complete-sparse-tensor-identities.json
+            /topics/visible-flex-new-mechanism/scripts/r940_recompute_the_new_material_coordinate_torus_on_all_97_real_phases_and_an_independent_grid_with_every_rolling_pair_and_one_fixed_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_assemble_all_material_coordinate_world_and_free_metric_columns_for_each_actual_log_focal_and_rolling_contact.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_global_dyadic_dual_lower_bound_for_each_actual_bounded_sparse_torus_cone_direction_and_locate_its_material_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_real_rolling_feet_and_complete_log_pencils_over_every_material_spline_coefficient_of_the_whole_periodic_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_intrinsic_gaussian_curvature_of_the_free_torus_metric_in_every_actual_cholesky_frame_control.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_complete_torus_in_material_coordinates_by_the_true_log_gram_normal_equations_and_both_finite_curvature_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_six_signed_distance_values_to_register_every_material_of_a_reached_parallel_torus_by_one_global_C2_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_ambient_world_map_after_the_signed_parallel_on_the_three_step_released_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_all_49_true_torus_material_slices_with_both_rolling_feet_first_and_real_affine_local_world_and_registration_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_entire_released_torus_at_the_same_materials_in_all_phases_and_test_which_comparison_metrics_are_physical.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_selected_complete_torus_phase_origin_to_both_actual_rolling_ball_contacts_and_a_free_smooth_world_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_new_torus_endpoint_worlds_release_all_marker_assignments_and_price_the_phase_origin_of_one_complete_material_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_relabel_the_accepted_released_torus_by_a_globally_invertible_material_map_and_move_both_full_three_dimensional_marker_neighborhoods.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_continuous_two_shear_material_movie_through_the_released_torus_endpoint_positions_and_price_its_single_smooth_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_released_marker_torus_world_in_all_three_components_under_one_smooth_common_metric_and_the_true_physical_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_both_actual_torus_endpoint_shapes_at_their_parabolic_curves_and_price_the_entire_negative_curvature_mass.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_two_physical_torus_markers_and_find_connected_macroscopic_corridors_across_the_true_endpoint_distance.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_a_global_periodic_intrinsic_distance_calibration_at_the_two_actual_harmonic_markers_of_the_repaired_terminal_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_and_test_the_first_explicit_smooth_free_common_tensors_on_the_physically_repaired_three_step_C2_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_single_smooth_periodic_common_metric_to_the_registered_torus_with_positive_coefficients_and_full_matrix_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_coupled_torus_proposal_on_its_sharp_principal_contacts_with_joint_adjacent_time_curvature_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_a_complete_primal_free_tensor_upper_bound_at_every_held_material_alongside_the_four_ray_dual.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_and_differentiate_the_two_and_four_ray_free_common_tensor_duals_on_the_actual_registered_quartic_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_one_fixed_C2_parallel_torus_metric_at_all_movie_times_and_release_the_two_witness_tangent_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_localized_straight_material_atlas_of_the_actual_torus_with_a_complete_Bernstein_knot_cover.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_saved_three_step_torus_proposal_with_independent_physical_and_material_ray_parameters.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_fixed_two_mark_transverse_world_flow_and_its_full_second_variation_at_arbitrary_material_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_true_C2_transverse_material_flow_on_both_sides_of_an_actual_rational_torus_knot.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_new_true_material_shears_and_world_updates_to_one_entire_smooth_torus_metric_from_the_saved_four_step_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_parallel_torus_in_world_space_under_the_full_harmonic_material_tensor_and_its_two_principal_curvatures.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_three_true_material_derivatives_of_the_composed_parallel_torus_and_check_its_three_scalar_residuals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_prove_the_complete_compact_world_field_has_an_embedded_regular_constant_parallel_torus_on_every_time_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_full_harmonic_material_metric_and_all_terminal_two_mark_translations_of_the_area_normalized_parallel_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_curvature_flattening_equation_and_differentiate_entire_harmonic_area_fields_on_the_repaired_world_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_balance_both_signed_normal_radii_of_the_repaired_torus_by_true_parallel_surfaces_at_one_common_area.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_reach_of_the_new_area_normalized_world_torus_by_compact_physical_value_and_curvature_fields_at_its_actual_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_true_areas_the_displacement_witnesses_and_a_focal_contact_of_the_area_normalized_local_world_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_true_areas_the_displacement_witnesses_and_a_focal_contact_of_the_area_normalized_local_world_torus.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_two_complementary_period_energies_of_the_corrected_thick_torus_by_holomorphic_patch_quadrature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_continuously_thick_torus_by_local_world_maps_under_both_harmonic_periods_prescribed_area_density_and_real_focal_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_continuously_thick_torus_outside_its_endpoint_conformal_classes_by_the_two_marked_period_stresses_of_a_world_affinity.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_both_marked_harmonic_periods_on_the_two_actual_end_images_of_the_continuously_thick_corrected_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_similarity_invariant_material_gram_distortion_at_both_displacement_witnesses_of_the_continuously_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_two_true_material_witnesses_and_the_image_diameter_of_the_newly_repaired_physical_torus_at_its_terminal_phase.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_material_subpatches_of_the_repaired_torus_under_all_three_world_derivatives_using_interval_bernstein_nets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_material_subpatches_of_the_repaired_torus_under_all_three_world_derivatives_using_interval_bernstein_nets.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_repaired_torus_initial_diameter_and_both_physical_curvature_contacts_using_its_complete_ambient_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_a_true_focal_violation_of_the_four_step_mark_fixed_torus_with_its_original_rational_core_and_all_normalization_stations.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_a_common_torus_levi_civita_connection_in_two_world_jets_and_price_its_full_metric_holonomy.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_registered_material_net_in_world_space_by_its_full_metric_and_levi_civita_connection_under_all_physical_guards.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_whole_harmonic_density_defect_by_actual_nonaffine_world_motion_on_the_equal_area_rational_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_nonharmonic_mark_fixed_material_maps_and_trace_free_local_world_shears_on_the_actual_eight_step_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_curvature_of_spatially_weighted_actual_phase_metrics_with_only_the_world_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_eight_plus_two_torus_and_its_spatial_mixture_under_both_intrinsic_and_physical_curvature_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_a_full_periodic_material_control_net_while_preserving_both_witnesses_and_every_image_of_the_four_step_curvature_coupled_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_all_six_jets_of_genuine_local_world_area_corrections_on_the_thick_rational_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_complete_rational_torus_gram_in_both_moving_harmonic_charts_under_the_actual_world_area_correction.py
+            /topics/visible-flex-new-mechanism/scripts/r940_make_one_exact_periodic_biquintic_torus_movie_and_price_its_entire_initial_diameter_two_terminal_witnesses_and_focal_obstructions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-distributed-metric-and-physical-121-phase-torus
+          path: topics/visible-flex-new-mechanism/authentic-distributed-parent
+          github-token: ${{ github.token }}
+          run-id: 48226087669
+      - uses: actions/download-artifact@v4
+        with:
+          name: directed-actual-signed-distance-two-jets-at-the-retained-torus-materials
+          path: topics/visible-flex-new-mechanism/certified-middle-jets
+          github-token: ${{ github.token }}
+          run-id: 48226838390
+      - uses: actions/download-artifact@v4
+        with:
+          name: endpoint-bounded-whole-torus-continuation-at-actual-diameter-and-focal-materials
+          path: topics/visible-flex-new-mechanism/earlier-three-controls
+          github-token: ${{ github.token }}
+          run-id: 48222779415
+      - uses: actions/download-artifact@v4
+        with:
+          name: latest-entire-initial-torus-intrinsic-grid-and-width
+          path: topics/visible-flex-new-mechanism/original-directed-cover
+          github-token: ${{ github.token }}
+          run-id: 48215384430
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-directed-endpoint-motion-of-the-complete-sparse-physical-torus
+          path: topics/visible-flex-new-mechanism/directed-mark-boxes
+          github-token: ${{ github.token }}
+          run-id: 48216376570
+      - uses: actions/download-artifact@v4
+        with:
+          name: only-the-new-directed-curvature-materials-and-both-torus-endpoint-motions
+          path: topics/visible-flex-new-mechanism/earlier-registration
+          github-token: ${{ github.token }}
+          run-id: 48218972674
+      - uses: actions/download-artifact@v4
+        with:
+          name: released-initial-affine-and-material-torus-field-with-directional-geometry
+          path: topics/visible-flex-new-mechanism/certified-affine-parent
+          github-token: ${{ github.token }}
+          run-id: 48229319216
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-middle-phase-world-position-boxes-and-the-all-normal-test-on-the-97-phase-torus
+          path: topics/visible-flex-new-mechanism/authentic-123-contact-sites
+          github-token: ${{ github.token }}
+          run-id: 48223380611
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-composed-material-and-physical-torus-with-its-time-pair-metric-audit
+          path: topics/visible-flex-new-mechanism/joined-field-input
+          github-token: ${{ github.token }}
+          run-id: 48233595510
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-middle-affine-torus-jets-and-their-authentic-ordered-chord-ratios
+          path: topics/visible-flex-new-mechanism/actual-complete-site-bank
+          github-token: ${{ github.token }}
+          run-id: 48232101046
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-normals-from-the-level-and-the-small-registered-torus-correction
+          path: topics/visible-flex-new-mechanism/conditioned-contact-normals
+          github-token: ${{ github.token }}
+          run-id: 48232974821
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - name: Solve two actual recentered shape and common-metric problems with the registered normals
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-registered-physical-shape-and-metric-under-all-inverse-shear-chord-contacts
+          if-no-files-found: warn
+          path: |
+            topics/visible-flex-new-mechanism/whole-physical-successor-of-the-two-marked-periodic-shears-and-two-real-affine-shape-steps.json
+            topics/visible-flex-new-mechanism/whole-physical-successor-of-the-two-marked-periodic-shears-and-two-real-affine-shape-steps.npz
