@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148049242230 actual git pull --rebase：公2026-12-09T04:34:07Z已读8045a993977f630edab894bb8aecab6f65e7ead3，私2026-12-09T04:34:14Z已读82eda8850a7113f1db60e2edea881209a3d0edba；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：variable_a
+
+**R2119-four-ordinary-class-group-directions-for-arbitrary-nonsquare-opposite-endpoints-of-an-original-half**（已证明）：[完整证明](results/R2119-four-ordinary-class-group-directions-for-arbitrary-nonsquare-opposite-endpoints-of-an-original-half.md)。任原负平方Eisenstein半点，真Cartan层p^h、endpoint P=p^g(1≤g≤h)、任非平方a，F=Q(√((a/3)a))上的两个反不变量Q2、Q3位于固定B2=[−8(−1)^e3^e,18·3^(2e)]及B3=[0,−6·3^(2e)]。闭箱整数证书与显式倍点高度得 |N|≤p^k√logp⇒两Q_i的p可整除度r_i<k，完全无A0界；k=1给逐p>37不可整除。固定torsion/anchor背景L_j(e,p)中，F在真q|A0独自分歧，Sah和反号交域排除同时保留四方向；当k≤j≤h+g−1有ordinary Cl(F L_j)/〈pab上全体素位〉↠(Z/p^(j−k+1))⁴。再用9个预先固定formal深1锚之一避真实q0，付p处所有层除法，任N、任j>max r_i给精确双二阶p^(j−r_i)商，norm相容极限有Z_p⁴商。所有原a/X/Y素位逐个完全分裂，2/3为普通未歧。必要类群条件尚无普适上界冲突，不称全局排除。
+
+根完整审35b63ddf/18044字及d0a357a0/5516字，独立V8扫描所有coprime −500≤n≤500、1≤d≤500：四行候选2/20/2/0、signed Frobenius gcd最大素因子11/23/5，M<452.553与hhat(H)<.13015独算。核sf(|γnd|)=A0和整conic、duplication gcd≤4·3^8、height下上界；h/g真层与endpoint层分开。全残余joint images、(-I,-I)与Sah、F反号在固定anchor扩域真平在新增Kummer真负全部付清。9根号乘积degree8避9点确保F独立；local formal generator用#B_i(Fp)偶且<2p，涵盖ordinary/SS。全部S素位split及范数inverse limit FIP逐式审，无假设class norms满射。两agent全文独核；固定500 abscissa检查来自高度强界，不扫描原异常p。 GitHub ref服务端错误后已实际pull --rebase并读本次3README无变；重取main合并其他课题提交。前条log手填分钟更正为该commit的真实时间。
+
+本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
