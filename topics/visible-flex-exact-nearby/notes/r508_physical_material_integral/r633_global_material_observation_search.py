@@ -113,6 +113,32 @@ def flat_factor(time):
     return a,b
 
 
+def complete_trial_modes(op, converged, rng):
+    """Complete a finite Ritz space; certified face tests validate every selected row."""
+    locked=np.empty((op.shape[0],0)) if converged is None else np.asarray(converged)
+    missing=COUNT-locked.shape[1]
+    width=2*missing+2
+    def extended(x):
+        if locked.shape[1]:x=x-locked@(locked.T@x)
+        return np.linalg.qr(x,mode='reduced')[0]
+    def apply(x):
+        return np.column_stack([op@v for v in x.T])
+    x=extended(rng.standard_normal((op.shape[0],width)))
+    ax=apply(x)
+    for _ in range(8):
+        r=ax-x@(x.T@ax)
+        d=extended(r)
+        d=extended(d-x@(x.T@d))
+        space=np.column_stack((x,d))
+        action=np.column_stack((ax,apply(d)))
+        _,u=np.linalg.eigh(sym(space.T@action))
+        u=u[:,-width:]
+        x=space@u;ax=action@u
+    space=np.linalg.qr(np.column_stack((locked,x)),mode='reduced')[0]
+    eigen,u=np.linalg.eigh(sym(space.T@apply(space)))
+    return eigen[-COUNT:],space@u[:,-COUNT:]
+
+
 def select(root,out):
     data=signed_old(only(root,'two-directed-material-faces.json'))
     L=Chain(root,-1,data['lower']);U=Chain(root,1,data['upper'])
@@ -153,7 +179,9 @@ def select(root,out):
             eigen,vectors=eigsh(op,k=COUNT,which='LA',v0=start,ncv=26,maxiter=120,tol=5e-10)
         except ArpackNoConvergence as err:
             eigen,vectors=err.eigenvalues,err.eigenvectors
-            if eigen is None or len(eigen)<COUNT:raise
+            good=0 if eigen is None else len(eigen)
+            print('GLOBAL_MATERIAL_PARTIAL_RITZ',key,good,'requested',COUNT,flush=True)
+            if good<COUNT:eigen,vectors=complete_trial_modes(op,vectors,rng)
         ix=np.argsort(eigen)[::-1];eigen=eigen[ix];vectors=vectors[:,ix]
         residual=[];proposals=[]
         for j,ev in enumerate(eigen):

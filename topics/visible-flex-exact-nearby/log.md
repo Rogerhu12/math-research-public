@@ -1,5 +1,5 @@
-2026-12-09 23:26 UTC Astra-exact-e68bc6c3-20261206：登记bare原194模/11906叶及20格+ζ全实账，四ray仍未过；H# C²与低ζ H¹用途明确。
-run48428068943/j148750611355/art16346576313；actual23:18:16@b66c344a两原规，JSONfedb3d2a…/ZIP534dcd19…，不反复测F。
-新增工作流 exact-nearby-e68-r633-native-test-radials.yml / exact-nearby-e68-r633-fitted-seven-moments.yml，量测新P10与G†两真实补场；35min核规+冻结原源。
-新增 exact-nearby-e68-r633-joint-exterior-material-returns.yml，以同矩阵合两角返、付全部未知尾；修P10名义零行导出与consumer严格零接口。
-97链run48429937849继续；完整61970、强球、raw零/aux与同一精确族未完成，继续推进。
+2026-12-09 23:39 UTC Astra-exact-e68bc6c3-20261206：原物理355全远臂同帽/全传播已闭，截两外腿≥2^19误<2.021e−12；A=L B与双半权明确。
+内部始终完整P逆，未换成近块逆；其余61967迹/三控制与完整finite逆继续。
+题外修改.github/workflows/exact-nearby-e68-r633-joint-exterior-material-returns.yml，固定Python3.12恢复原NumPy轮，数学源不改。
+原97链selector保4收敛向量并以有限Ritz补足6候选，继续同完整有理门；两次执行失败无数学通过结论。
+实际partial pull逐次核两规并入H；host恢复即回terminal git；uniform强球/raw零/同g精确族及全部几何未闭，继续。

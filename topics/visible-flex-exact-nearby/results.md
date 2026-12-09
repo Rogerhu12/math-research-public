@@ -31,3 +31,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **R634 已证明：完整双轮廓材料钟传播**，原R607两向/两角号/mean全部保，输入带.0023749到末端压力/高度带.0018024，范<1.30e7；真实帽输入与61970仍另接。[定理与完整证明](results/R634-two-contour-material-clock-propagation.md)。
 
 - **R634 已证明：两个真帽完整物理小块非退化**，原25有向配对/七二次项全付，两2×2行列式<−11.805/−6.701；仍保61970及全部外反馈。[定理与完整证明](results/R634-two-true-physical-cap-minors.md)。
+
+- **R634 已证明：原物理355×355完整远外臂**，真实两帽/压力解析范/全材料钟保留，切去两外腿≥2^19费<2.021e−12；内部仍原全P逆，明确原左行因子和双半权，不降61970。[完整定理](results/R634-distant-physical-cap-feedback.md)。

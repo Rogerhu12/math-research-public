@@ -58,6 +58,9 @@ jobs:
           print('MATERIAL_BANDS_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
           open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
           PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Check the measured-source consumers and install NumPy
         run: |
           set -euo pipefail
