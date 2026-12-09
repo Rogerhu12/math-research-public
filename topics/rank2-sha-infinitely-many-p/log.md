@@ -187,3 +187,7 @@
 2026-12-09 18:39:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Fixed coefficients for the original angle and its oriented square at every inert prime。在所有充分大惯性p，原N_p(0)模p准确为固定germ fW√A/B²的[v^{(p−2)/3}]单位倍；真a=1,2采样另给完整六项Eisenstein平方的整权判据且相减常数不消。保留所有旧theta标相并将原Cartier全式扩到全惯性集合。完整源稿已逐字收录正式证明。
 
 2026-12-09 18:39:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：Joint logarithmic independence and a fixed family of nondegenerate rank-three mixed heights。同时Poincaré扩张和真idèle sigma公式给全部3+2n个原高度模代数对数的代数线性独立；固定37个秩一辅助域中至少一域的全rank3真实混合高度非退化，保留原Sha quotient作为仍缺的上界。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:39:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553。准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 18:39:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

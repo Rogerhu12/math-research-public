@@ -27,3 +27,9 @@
 同时Poincaré扩张和真idèle sigma公式给全部3+2n个原高度模代数对数的代数线性独立；固定37个秩一辅助域中至少一域的全rank3真实混合高度非退化，保留原Sha quotient作为仍缺的上界。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
 
 实际同步：2026-12-09 18:39:06 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8228d892e25cbf725dc9b97b345f56b20fea7981**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1553：The full augmentation index and the native local smallness
+
+准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
+
+实际同步：2026-12-09 18:39:09 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17bc01594a5c5971094a34efe7a9d6fca8edc896**；相对前次已读提交，根 README 与本课题 README diff 均为空。
