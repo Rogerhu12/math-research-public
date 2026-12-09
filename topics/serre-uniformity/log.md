@@ -124,3 +124,8 @@
 四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
 核验与边界：根全文复算s2严格Hensel误差、invariant differential给derivative深1、additivity与唯一性、I′index≤4中央化子、G_k固定graph全place权1。读directional母f7e919b8§§1–5，核逐点finite-flat jets含碰撞/Smith13、j=εp²及l≈√εp²的测试和logp吸附；读R1337原generator、R1366 TU.6、R1368 HU.1/HU.3、R1387首节及R1378 c0排除。既有普通q单处O(p)graph界不重计；不从非Wieferich条件或有限对数稀少性声称全局一致性，无原p扫描。
 实际pull回执：run48167530304/job148320368824 actual git pull --rebase：公2026-12-09T13:07:46Z已读774abe1444bd20ed1e0f35884a378a14e0e75563，私2026-12-09T13:07:52Z已读a28191787c79b47c1e2db3edc8897e359f0e9202；根/题/私根README blob核对无变。
+
+2026-12-09 13:19:38 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md完整证明及接续记录同步。
+结构恒等式，不计G1/G2新增排除：同一cubic cuspidal表示的两真实C角色1/δ，T₀(a)=p+Σ_z a_C(z)ζ_p^{az}，T₁(a)=p+Σ_z a_E(z)ζ_p^{az}。明确两椭圆族E_z:w²=D(X−1)²(X−4)+z²及C_z:v²=(z²−4D)Y³+9DY²−6DY+D，奇异z0均split nodal trace1。平面三次显式双有理、四个删除点、平方变量点数恒等式同时付N_z=p−1−a_C与W_z=−2−a_E。两j映射次数4/8，非泛型同源；原q≡±1modp处同频同prime ideal两值不同时零仍未证，不能从semisimple/正定性或单行norm冒推。无新增原p扫描。
+核验与边界：根逐式复算线性方程的det=(1−Y)²(1−4Y)、v²−Y(−zY)²=Ddet，核所有z0节点及N0=p−2、A²4四个遗漏点、C_z常数η(D)=−1产生+1、两Frob Fourier常数p；独立核两j的不约分次数及dual-isogeny等次数理由。原p53单行反例只引用已登记，不新增扫描；该稿仅精确重写未付共同unit问题，并保留原Mordell/rank消费者前件。
+实际pull回执：run48167530304/job148320368824 actual git pull --rebase：公2026-12-09T13:07:46Z已读774abe1444bd20ed1e0f35884a378a14e0e75563，私2026-12-09T13:07:52Z已读a28191787c79b47c1e2db3edc8897e359f0e9202；根/题/私根README blob核对无变。

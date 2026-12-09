@@ -30,6 +30,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构恒等式，不计G1/G2新增排除：同一cubic cuspidal表示的两真实C角色1/δ，T₀(a)=p+Σ_z a_C(z)ζ_p^{az}，T₁(a)=p+Σ_z a_E(z)ζ_p^{az}。明确两椭圆族E_z:w²=D(X−1)²(X−4)+z²及C_z:v²=(z²−4D)Y³+9DY²−6DY+D，奇异z0均split nodal trace1。平面三次显式双有理、四个删除点、平方变量点数恒等式同时付N_z=p−1−a_C与W_z=−2−a_E。两j映射次数4/8，非泛型同源；原q≡±1modp处同频同prime ideal两值不同时零仍未证，不能从semisimple/正定性或单行norm冒推。无新增原p扫描。
+
 **R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent**（已证明）：[完整证明](results/R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent.md)。结构性已证明，不计新原曲线覆盖：原非整J的四邻虚二次域，任连续三枚指定ordinary signed pole ideal类阶的lcm=真N；更强，等于仅由分母共同指数及q≡±1(mod p)定义的最大T。三根迹同分母，经Darmon–Merel x^p+y^p=2z^p与二阶差分压到B=q；三不同虚域degree8、μ_p短关系和product formula排尽p>37。原R2100分别处理四类，这里给同时整阶；但该恒等式已由数值Tate推出，不能再排任何已过那两项测试的具体J,p，也不缩G1。
 
 **2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields**（已证明）：[完整证明](notes/2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields.md)。已证路线边界，不新增异常p覆盖：任N=∏p^a、p>37且p2(3)，令C=m rad(N)、(m,N)=1，J=256N³C，θ³−NCθ−C=0、w=1+Nθ。F=Qθ确为该原J所有曲线的真实全实S₃二分三次域；w普通norm1 unit content1或3，却在每个selected p完成域真为整个N次幂，深a+1/3。B=L(μN)上同三标N根生成普通未歧(Z/N)²商，6N全split，complex conjugation为−1；不依任何原异常表示假设。全实唯一实N根证明圆分增底全注入，避免[B:L]含p陷阱；CRT让F真变化且保无限非CM J。因此真实小域unit核及大ordinary标准商可以任深存在，其消灭元也必须容许相应整除。没有构造异常E或无界反例族；下一排除须有额外原E[p]全局输入。

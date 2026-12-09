@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md](notes/2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md](notes/2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md)；未付量词均保留。
 
 **R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative**（已证明）：[完整证明](results/R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative.md)。四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
@@ -19,10 +21,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
 
 此前完整页面保存在[2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md](notes/2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md)；未付量词均保留。
-
-**R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
-
-**R2119-all-original-levels-from-required-large-signed-numerator-contacts**（已证明）：[完整证明](results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md)。真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
 
 ## 2. 仍须证明的原命题
 
@@ -63,6 +61,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 3. 路线判断与登记边界
+
+**2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构恒等式，不计G1/G2新增排除：同一cubic cuspidal表示的两真实C角色1/δ，T₀(a)=p+Σ_z a_C(z)ζ_p^{az}，T₁(a)=p+Σ_z a_E(z)ζ_p^{az}。明确两椭圆族E_z:w²=D(X−1)²(X−4)+z²及C_z:v²=(z²−4D)Y³+9DY²−6DY+D，奇异z0均split nodal trace1。平面三次显式双有理、四个删除点、平方变量点数恒等式同时付N_z=p−1−a_C与W_z=−2−a_E。两j映射次数4/8，非泛型同源；原q≡±1modp处同频同prime ideal两值不同时零仍未证，不能从semisimple/正定性或单行norm冒推。无新增原p扫描。
 
 **R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family**（已证明）：[完整证明](results/R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family.md)。精确p37改进，不计主绝对界新增覆盖：原norm-one根u=γ^n可造一个真正coprime Lehmer pair，BHV n>30对每e|n给3e/4e/6e三种互异本原指标，落实J−1296、J−864、J−432真实分子。F=−19 class1且2/3 inert使任何异常p成为全局根；U+V√57=(8+√57)^m(151+20√57)^j、J=1728U²/(U²+19V²)的位移U²−57V²=7^m不容order3p，故全部p>37满。全族非整、无限不同J、任有限pole集可避；11上无primitive integral short/cubic c6的子族也覆盖。先前固定F位移定理已给本族某C，这里严明只消去剩余有限未知素数范围；一般G1不缩。
 
