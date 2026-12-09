@@ -35,3 +35,9 @@ AUDIT在原$p$处算出同图theta Fourier的真$p^{-m}$系数、connected theta
 LIT继续六固定函数的跨素数输入，保留$ds/s$非全局代数核与两个分支的截断整性。任何行列式路线必须证明同一真实矩阵的模$p$秩亏，而不是仅从一个原常数项消失套用非Wieferich论证。GLOBAL继续全局定理及其他固定曲线检查，并将原Kato函数在两个固定MW平移纤维上的全标非幂与真实Kummer extension写成可比较输入；普通translation norm杀augmentation部分，尚未接到原纯torsion导数。
 
 所有新数学程序只可在Actions运行。作者直接推送独立源稿，根维护共享页；不使用候选冻结、多审稿、机械全文对齐或重新运行作为发表门槛。主目标仍未完成，继续原始无穷研究素数问题。
+
+### R1529：两个固定MW纤维上的完整Robert数组与真实Kummer增广商
+
+固定两个O_K独立点及一处好辅助位，对全部充分大p≡−1 mod360、m=p^{2n}，实际Kato θλ在每个完整648旧标×m²除点纤维上的值分别在L×/L×m自由。Sah与CM inertia给联合平移群E[m]²；局部唯一极、所有旧标共轭与全裂平移位给单位乘置换的估值阵。所有值还是同一固定有限S的units。平移数组的F/I²给原两点κ_m(Q_i)，I²/I³为Sym²E[m]。非零标记一次、二次权因而真非幂，但普通平移norm杀I，尚未把MW纤维的原θ值专化为原纯torsion Robert导数。[完整证明](results/R1529-full-robert-arrays-on-two-fixed-mordell-weil-fibres-and-their-kummer-quotients.md)。
+
+实际同步：2026-12-09 12:17:00 UTC，Actions run 48299935703 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fdd26621d9e5e9a4e8b2bc501cae98c5a1599308**；相对前次已读提交，根 README 与本课题 README diff 均为空。

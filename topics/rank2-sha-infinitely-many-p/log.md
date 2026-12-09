@@ -417,3 +417,7 @@
 2026-12-09 12:03:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1528。原648标的截断B(ea²v²)^−p经真加法Laurent常数与cumulant展开，统一成E³×P1上六种固定有理函数的p次幂，系数1、1、−1、1/6、−1/2、1/3；统一v留数保全部交叉总次数边界。惯支在v^p、普通支在v^{p−1}商环中先付CT整性，故模p⁴误差有效。原移动Cartier零纤维另由特征0三对角ODE截断提升，固定二挠点的两端残项精确消去，原位Frobenius和唯一顶边均保留。每个函数及系数规则固定；CT_s仍用ds/s的加法坐标，未偷换为代数de Rham周期。尚需无穷研究p的实际非消。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 12:03:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 12:17:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1529。固定两个O_K独立点及一处好辅助位，对全部充分大p≡−1 mod360、m=p^{2n}，实际Kato θλ在每个完整648旧标×m²除点纤维上的值分别在L×/L×m自由。Sah与CM inertia给联合平移群E[m]²；局部唯一极、所有旧标共轭与全裂平移位给单位乘置换的估值阵。所有值还是同一固定有限S的units。平移数组的F/I²给原两点κ_m(Q_i)，I²/I³为Sym²E[m]。非零标记一次、二次权因而真非幂，但普通平移norm杀I，尚未把MW纤维的原θ值专化为原纯torsion Robert导数。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 12:17:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
