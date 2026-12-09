@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "961d361588ad081a3936a11c7fc53d1621df2bc5",
+  "reviewed_commit": "7f776598af521ab5df6b9ba2b1e690928af124e0",
   "entries": [
     {
-      "number": 1458,
-      "source": "notes/2026-12-09-the-complete-split-ordinary-wild-distributions-of-the-two-rank-one-ternary-components.md",
-      "source_blob": "9080d947bb251285e8b53287bffa30ef288fa813",
-      "result": "results/R1458-vanishing-of-the-complete-ordinary-wild-distributions-in-the-two-rank-one-ternary-sectors.md",
-      "title": "两组三进秩一旁分支的完整普通纯wild分布恒零",
-      "summary": "在R1457实际B5∞提升及固定2、3、5旧标上，负高列(-72,-1620000)、(36,2025)的整个trivial-tame普通分布严格为零。原primitive球的n/n+1指数与全部父项精确保留；各纯wild扭曲在old位及split研究位保持四曲的负根号，真正完整toric周期故为零。有限层Fourier与有界性进一步杀掉平凡角色和所有低层。该结论缩小了完整普通谱，但正高列的原秩二因子及π10低半项仍在，尚未证明横向非零。"
+      "number": 1459,
+      "source": "notes/2026-12-09-the-first-coordinate-three-division-selector-and-its-two-complete-ordinary-tensor-rows.md",
+      "source_blob": "21d3aece7144dd69728621e96c287441b8967ed7",
+      "result": "results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md",
+      "title": "第一输出槽的三分选择与两坐标系中不可删的双项恒等式",
+      "summary": "取Q=Ω/9仅移第一输出槽，原E225第二槽条件保持，native仍是E−8的同一中心。真实E3两选择各留六支，完整Weyl相位精确给同一s0⊗E324+ω²E−648⊗E4，不能用两选择消掉第二项。输出两个第一低标变高标，真曲线为E−180000、E−1800，第二槽仍E225、E22500。非零共同质量给另一个三周期恒等式，其余项恰是两个原秩二导数，全部尺度与负号保留；尚未证明无穷研究素数上的非零。"
     }
   ]
 }
