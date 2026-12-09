@@ -1,0 +1,82 @@
+name: Develop six genuine positive polar disks and read true sewing errors
+on:
+  push:
+    branches: [osc-frenet-first-positive-caps-20261209]
+    paths: [.github/workflows/osc-two-ended-regular-cap-annulus.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            old=$(git rev-parse "$base:$p")
+            now=$(git rev-parse "HEAD:$p")
+            if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; exit 1; fi
+            cat "$p" >/dev/null
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and verify the eight scalar and field programs
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/osc-frenet"
+          cd "$RUNNER_TEMP/osc-frenet"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid,size in [('91fd0d857405485d471a1c9a82183d7d7f57f84a',6654),('1718e1250019355bef0078689954caff49987114',9171)]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert meta['size']==size<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==size and hashlib.sha1(b'blob '+str(size).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  assert pathlib.Path(name).name==name and name.endswith(('.py','.js'))
+                  pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile *.py
+      - name: Finish both signed-grid studies and measure eligible complete positive caps
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/osc-frenet"
+          mkdir -p runtime
+          python two_end_polar_annulus.py | tee runtime/registered-scalars.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pole-six-positive-disks-${{ github.run_id }}
+          path: ${{ runner.temp }}/osc-frenet/runtime/
+          if-no-files-found: warn
+          retention-days: 30
