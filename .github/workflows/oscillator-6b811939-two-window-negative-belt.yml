@@ -1,0 +1,50 @@
+name: Continue the true two-window waist on the new signed radius and check the entire positive rim
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-two-window-negative-belt.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        count: [1536, 4096, 8192]
+    steps:
+      - name: Read actual current project and both subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Verify pure code and evaluate both the whole training and independent check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COUNT: ${{ matrix.count }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          oid="3a6983844a4dd9d6b9369c21f001ae5a29d879af"
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+oid,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"User-Agent":"flat-cylinder-registered"})
+          with urllib.request.urlopen(req,timeout=90) as res:
+              body=base64.b64decode(json.load(res)["content"])
+          assert len(body)==24032 and hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()==oid
+          for name,data in json.loads(body)["files"].items():
+              assert pathlib.PurePath(name).name==name
+              if name.endswith(".js"):
+                  pathlib.Path(name).write_text(data)
+          q=int(os.environ["COUNT"])
+          ans=subprocess.check_output(["node","--max-old-space-size=3400","full_positive_boundary_tests.js",str(q),str(3*q//2),"2.7",".365",".002"])
+          result=json.loads(ans)
+          assert result["info"]["Q"]==q and result["info"]["N"]==3*q//2
+          print(ans.decode().strip())
+          print("full terminal stdout",len(ans),hashlib.sha256(ans).hexdigest())
+          PY
