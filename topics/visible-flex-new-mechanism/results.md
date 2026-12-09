@@ -177,3 +177,5 @@
 - [十步真实物形、正定共同靶及十二真标有向尺度窗](results/R940-ten-world-and-positive-tensor-steps-and-twelve-directed-anchor-balls-on-the-twice-offset-moving-torus.md)。406时完整三Gram $.457679\to.446188$，但独立焦球超限。
 
 - [A mixed annular branch with a tilted and displaced inner rigid plate](results/R940-a-two-frequency-annular-height-branch-has-a-truly-tilted-and-displaced-inner-rigid-plate.md).
+
+- [任意有限个角模在极短对数径窗的共同正坡度精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)，可真实同时接两平端；全频余量、整图曲率及混合端姿须在同一新输入另付。
