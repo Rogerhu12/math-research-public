@@ -1,10 +1,12 @@
 # 离完成还缺什么
 
+[全闭逐材同面积新族](results/R940-one-exact-material-area-form-on-the-whole-large-motion-sphere-preserves-the-two-negative-annuli-and-both-macroscopic-bounds.md)保两张各宽.04的共同负肩和两个真平极盘，D₀<8.088、全时reach≥.82、同相δmat>.30221D₀及δE>0。48193729920/J147927929535/A16233335266复用491相盒。两完整环的余剪切等价于det=1下tr−2≤10⁻¹²/(1+10⁻⁶)，尚无此界。 原8.2228分离包未过，联合横半径和高度后的有向价支付的是同一族。
+
 [新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。 现对两个外盘联立真实Gauss–Codazzi或直接全度量；旧只保平柱的闭物结果另列。
 
 新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。 实际闭腰曲率为κ√[(1+tV)/(1+tU)]，两转段权重恒等保证整个周期中的位置及切线严格闭合；它给能取代固定S¹载体的全局第二形式输入。现有负肩和水平帽安装在同一物上并通过两宏及管，但安装公式的帽张量随t变，须实际换帽，不能靠提高核验精度。
 
-[根的共享喷真C²芯](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)由48188239046在全部4096矩形证明完整Gram<3.158060×10⁻⁷，局部两焦和正流同过。根17新物56图有限误.164431；整软帽仍欠。
+[根的共享喷真C²芯](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)由48188239046在全部4096矩形证明完整Gram<3.158060×10⁻⁷，局部两焦和正流同过。根17物56图有限误.164431；换到23实物后903170独立焦从1.34709至1.08677196，原f6完整误.265198，未证全管，不能继17物数值。48184037820/A16231468747，新联合48192062250正从真实23物重价；整软帽固定g仍欠。
 
 根的第19个物形经两次局部修正后，原生48138898947以2330231个外环正叶、0未决，合并核心和闭腰证明整球reach≥.9529041832074551。装入旧移动面板后，全时管满足题设，并在3.99与4.00中的同一时刻同时满足δmat>2.87757、δE>8.9×10⁻⁹。全闭共同g仍欠，负起始面积靶在此物形的有限Gram误差为.286041。[全族管和同相双宏证明](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)。
 
