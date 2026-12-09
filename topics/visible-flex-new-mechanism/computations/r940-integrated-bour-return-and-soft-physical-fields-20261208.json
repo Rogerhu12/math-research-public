@@ -1,5 +1,5 @@
 {
-  "entry": "special_conformal_after_periods_and_area.py",
+  "entry": "early_parallel_interval_all_affines.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -885,28 +885,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_diameter_by_area_neutral_gauss_supports_while_preserving_the_actual_period_return_and_its_two_endpoint_witnesses.py",
       "f00f4abbbc0d2da5c69f2dea42f5451c98ab4a52"
     ],
-    "two_gauss_radius_experiments.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_measure_two_distinct_gauss_support_responses_on_the_saved_return_without_repeating_its_physical_construction.py",
-      "47f6459fa837bf56ce9493a412030584ce3df304"
+    "early_parallel_interval_all_affines.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_parallel_interval_hodge_obstruction_even_after_all_markings_and_every_small_affine_world_change.py",
+      "9c3fade69f1995261cbaf71b0f060aaac5c650a3"
     ],
-    "odd_initial_width.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_every_initial_width_by_the_same_amount_while_an_odd_gauss_normal_support_preserves_the_actual_area.py",
-      "e7841caf39863642da02e0af046e37172971b208"
-    ],
-    "anchored_anisotropic_radius.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_repair_both_true_principal_radii_by_anisotropic_gauss_supports_that_fix_every_certified_terminal_material_point.py",
-      "adafee836f11bef73570cb248907418b62e200b3"
-    ],
-    "special_conformal_after_periods_and_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_hold_the_actual_marked_periods_and_area_exactly_while_moving_the_gauss_supported_torus_by_global_special_conformal_maps.py",
-      "851d9d083c582f98f614444333809af0b5d90c50"
+    "intrinsic_marking_gate_of_actual_208_sections.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_bound_both_true_marked_endpoint_dirichlet_forms_and_all_integer_markings_of_the_fully_thick_208_piece_rational_torus.py",
+      "3a5ac5d1992716453aaade006b88dc29f0b3aacf"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "Change the actual supported torus conformally with fixed true periods, fixed area, and active mean curvature and physical contact constraints",
+  "subject": "Bound the actual initial offset cohomology change throughout the permitted affine ball",
   "additional_previous": [
     [
       16261019652,
