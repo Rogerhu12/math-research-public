@@ -21,7 +21,7 @@
 
 ## C exact jet extension
 
-Γ20全肩接平极的第34实际物理帽已接受同步XYZ、径速及纬圈半径变化。独立455×512的两端log谱为.159201/.158253，取样点径10.033675，比较靶全域$|K|<.882061$。两实轴长6.24337/5.69673之差需继续改形。另一冻结双五次帽全软焦、嵌入、双内部首触和反射两帽分离均已严证，尚余12554个细边界地址。完整肩帽普通及异号管、同一固定径规及冻结精化仍待证明。[实际世界与共同靶](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。[连续近足及真实回执](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md)。
+Γ20全肩接平极的第34实际物理帽已接受同步XYZ、径速及纬圈半径变化。独立455×512的两端log谱为.159201/.158253，取样点径10.033675，比较靶全域$|K|<.882061$。两实轴长6.24337/5.69673之差需继续改形。另一冻结双五次帽的全部普通、异号及镜像软足已由48314433887四组严证，12554个细边界地址无余；硬肩与跨缝对仍须独立证明。完整肩帽普通及异号管、同一固定径规及冻结精化仍待证明。[实际世界与共同靶](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md)。[连续近足及真实回执](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 

@@ -136,3 +136,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 13:39 UTC　77双镜帽同相双宏的整域证明
 
 [完整证明及三次原生回执](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)。全部连续相位闭嵌入；最终两钟 $\pi,\pi+1/64$ 同时有 $\delta_{\rm mat}>.3167D_0,\delta_E>0$。证明重用首轮已经核对的参数对，仅续其余地址。全管与共同g待付。
+
+2026-12-09 13:40 UTC C. 48314433887 four groups consumed all 12554 leftover real boundary addresses. Canonical soft-cap and reflected-copy pairs are completely certified at r=1.01. Physical cap 34 separately retains log peaks .159201/.158253. [Proof and receipts](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).

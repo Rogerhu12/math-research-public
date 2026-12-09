@@ -34,7 +34,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## C exact jet extension
 
-Γ20 physical cap 34 has held log peaks .159201/.158253, focal .991385/.995113, point diameter 10.033675 and complete radial target $|K|<.882061$. The two actual meridian lengths measure 6.24337/5.69673. The separate canonical cap has continuous focal, embedding and reflected-pair certificates, with 12554 boundary pairs left. [Physical returns](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). [Continuous cap proof](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
+Γ20 physical cap 34 has held log peaks .159201/.158253, focal .991385/.995113, point diameter 10.033675 and complete radial target $|K|<.882061$. The two actual meridian lengths measure 6.24337/5.69673. Every ordinary and opposite signed ball pair of the separate canonical soft cap and its reflected copy is certified at r=1.01. The hard shoulder and cross-seam pairs remain open. [Physical returns](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). [Continuous cap proof](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
 
 ## D cap　Bour 闭环的全局共同度量
 

@@ -51,3 +51,18 @@ Run [48311646483](https://github.com/Rogerhu12/math-research-public/actions/runs
 Let $d=F(q)-F(p)$, where $p$ is on the boundary and $q$ is interior. Write $n,m$ for their unit normals and $s=\pm1$. At a first ordinary contact with centre $F(p)+s t n$, the centre-to-foot vector is $\pm t m$, so $d=t(sn\pm m)$. If the ordinary centre is $F(q)+s t m$, stationarity of the centre gives $d=-2s t m$ by the already certified embedding. At an opposite-sphere contact, the two centre separation vectors are parallel to $m$ by interior stationarity and have length $2t$. Thus $d=t(sn+km)$ with $k=-s$ or $3s$. For every case containing $sn$, stationarity along the first boundary requires $m\cdot(E_{p,u}+s t N_{p,u})=0$. The ordinary contact centred at $q$ instead requires $m\cdot E_{p,u}=0$. Strict focal regularity makes the two interior parallel tangent maps invertible at every $0\le t\le r$. Each equation is necessary for its own contact type. All of them are tested on the same candidate radius, including $|d|^2=t^2|sn+km|^2$. For a boundary-to-boundary pair, the unrestricted interior normal directions are unavailable and the two original boundary tangent conditions continue to apply.
 
 The material segment identity can also use its actual direction, known from the two dyadic endpoint addresses. The segment mean and endpoint derivatives may each be enclosed first and then applied to that one direction. Division by any nonzero component rescales both entries by the same scalar and preserves the quadratic inequalities. Strictly negative squared-ball tests on an entire separate subbox provide an actual penetration witness if encountered.
+
+### Every soft-cap ordered pair has now been certified
+
+Run [48314433887](https://github.com/Rogerhu12/math-research-public/actions/runs/48314433887) consumed exactly the 12554 outstanding dyadic boundary addresses of canonical cap 48304160070. Its four native jobs returned:
+
+| Group | Input | Tested | Direct | Earlier stationarity | Segment | Oriented vector | Negative witnesses | Pending |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 6270 | 30714 | 12702 | 5414 | 52 | 324 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | 22 | 22 | 0 | 0 | 22 | 0 | 0 | 0 |
+| 3 | 6262 | 30706 | 12702 | 5414 | 44 | 324 | 0 | 0 |
+
+The retained-address and witness files are empty in all four outputs. The original residual inputs, exact source, directed tests, launch parameter and four native job identifiers (148339931598, 148339932214, 148339932234, 148339932179 in group order) identify the finite certification. Artifacts in the same order are 16291428759, 16289223228, 16291482676, 16289088581. The preceding run 48313876368 stopped before scientific execution because the retained-input artifact name was incorrect.
+
+For this particular defined disk, at every pair of its points and both choices of centre sign the ordinary open tangent ball of radius $101/100$ excludes the other point. The open inner and opposite outer tangent balls have disjoint interiors for every ordered pair. The interior first-contact and embedding proof covers all interior possibilities, and the boundary computation above covers all remaining stationary events. Pairs involving one foot on the reflected copy were certified earlier by direct bounds, and reflection preserves the two signed conditions within the second copy. The two soft caps have point-set diameter at most 10.045003. A full closed-surface reach claim additionally requires all pairs involving the hard shoulder and an actual $C^2$ join to the same frozen edge. The normal cone of an isolated disk at its boundary is larger than the two surface normal rays tested here.

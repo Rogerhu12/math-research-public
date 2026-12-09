@@ -230,3 +230,5 @@
 - [An implicit physical bend equalizes every cap meridian and exposes its remaining shear](results/R940-a-physical-cap-can-equalize-every-meridian-length-by-one-periodic-implicit-bend-and-retains-a-measurable-shear.md).
 
 - [第77外突双镜帽的整时嵌入、同相两宏与全材料割线证明](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，末轮全部2530对闭合。所需全管及固定共同度量仍欠。
+
+- [Every signed soft-cap rolling pair, including the entire boundary and reflected copy, passes at radius 1.01](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
