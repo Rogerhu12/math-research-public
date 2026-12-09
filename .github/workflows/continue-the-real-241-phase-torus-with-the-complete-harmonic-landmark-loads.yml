@@ -8,6 +8,9 @@ on:
       harmonically_relabel:
         type: boolean
         default: false
+      independent_vector_pair_run:
+        type: string
+        default: ''
       adaptive_contact_run:
         type: string
         default: ''
@@ -488,11 +491,46 @@ jobs:
           run-id: ${{ inputs.adaptive_contact_run }}
           path: topics/visible-flex-new-mechanism/physical-latest
       - name: Search for off-grid focal and tensor defects and recover the complete true control bank
-        if: ${{ inputs.adaptive_contact_run }}
+        if: ${{ inputs.adaptive_contact_run && !inputs.independent_vector_pair_run }}
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_search_the_actual_returned_torus_for_off_grid_spatial_and_temporal_contacts_and_rebuild_their_complete_material_bank.py
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && inputs.adaptive_contact_run }}
+        if: ${{ always() && inputs.adaptive_contact_run && !inputs.independent_vector_pair_run }}
         with:
           name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
           path: topics/visible-flex-new-mechanism/true-adaptive-time-and-material-contacts-on-the-returned-cross-time-physical-torus*
+      - name: Restore all evaluator imports at this exact checkout
+        if: ${{ inputs.independent_vector_pair_run }}
+        run: git sparse-checkout add --no-cone '/topics/visible-flex-new-mechanism/scripts/'
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.independent_vector_pair_run }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48274102493'
+          name: physically-adapted-time-knots-and-working-geometry-reserve-on-the-real-torus
+          path: topics/visible-flex-new-mechanism/real-nonuniform
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.independent_vector_pair_run }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48279781125'
+          name: integrated-and-extremal-physical-vector-step-and-saved-directions-on-the-actual-torus
+          path: topics/visible-flex-new-mechanism/real-first-vector
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.independent_vector_pair_run }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.independent_vector_pair_run }}
+          name: exact-all-time-pair-and-full-metric-physical-step-on-the-actual-torus
+          path: topics/visible-flex-new-mechanism/real-pair-vector
+      - name: Evaluate all subsequent physical layers at true off-grid and two-time contacts
+        if: ${{ inputs.independent_vector_pair_run }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_continue_the_interpolated_true_world_and_tensor_at_the_new_off_grid_geometry_and_time_pair_contacts_on_the_accepted_torus.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.independent_vector_pair_run }}
+        with:
+          name: actual-independent-grid-of-the-returned-world-at-focal-spectral-and-temporal-pair-contacts
+          path: |
+            topics/visible-flex-new-mechanism/true-off-grid-physical-and-temporal-pair-contacts-on-the-new-complete-gaussian-torus*.json
+            topics/visible-flex-new-mechanism/true-off-grid-physical-and-temporal-pair-contacts-on-the-new-complete-gaussian-torus*.npz
