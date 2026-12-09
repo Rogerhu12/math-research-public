@@ -66,3 +66,5 @@ C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-p
 B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。
 
 - 完整旧有限尾二阶已实际计算，见[结果](results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md)；其四模/mean巨大，不能仅将q上调。当前建设改为释放径向均值、薄常坡的真圆锥方向rf′/f=1，并继续新宽Φ实体的全部归一后二喷；不重复旧512强迫。
+
+[新自由腰完整二阶](results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。

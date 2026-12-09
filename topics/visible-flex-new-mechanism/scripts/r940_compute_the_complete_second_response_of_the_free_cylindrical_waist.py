@@ -52,11 +52,20 @@ class Profile:
                             dense_output=True)
         if not self.pj.success:
             raise RuntimeError(self.pj.message)
-        self.height = solve_ivp(lambda y,z: [2*float(self.at(np.array(y))["m"])],
+        self.height = solve_ivp(lambda y,z: [2*float(self.mass(np.array(y)))],
                    (0,1), [HC], method="DOP853", rtol=2e-13, atol=2e-14,
                    max_step=1/256, dense_output=True)
         if not self.height.success:
             raise RuntimeError(self.height.message)
+
+    def mass(self, y):
+        y=np.asarray(y)
+        s=(1-y)*(1+y)*(1+y*y)
+        g,gs,ps,js,a=scalar_functions(s)
+        p,j=self.pj.sol(np.real(s))
+        if np.iscomplexobj(s):
+            j=j+1j*np.imag(s)*scalar_functions(np.real(s))[3]
+        return MU*np.exp(g+j)/a**8
 
     def at(self, y):
         y = np.asarray(y)
@@ -298,6 +307,7 @@ def main():
         report["artifact_member"]={"filename":filename,"bytes":(out/filename).stat().st_size,
                  "sha256":hashlib.sha256((out/filename).read_bytes()).hexdigest()}
         records.append(report); previous=(sol,mean)
+        (out/("completed-row-"+str(setting["r0"])+".json")).write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
         emit("COMPACT_SECOND_RESULT",report)
     reference=profile.at(np.array(0.))
     result={"material_source_blob":cfg["reference_source_blob"],
