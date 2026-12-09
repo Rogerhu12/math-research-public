@@ -1,40 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "dc0e07e77404a4c48d306118ce94db914dc578b6",
+  "reviewed_commit": "d3911785999dbd491b81663ef377966960f43322",
   "supplements": [
     {
       "number": 1557,
-      "source": "notes/2026-12-09-a-quadratic-saving-in-the-denominator-lattice-of-fixed-near-principal-hankel-minors-of-the-ordinary-marked-primitive.md",
-      "source_blob": "5bd171655d224b92f7602f0816a3d941c48037f6",
+      "source": "notes/2026-12-09-one-fixed-even-euler-operator-detects-the-pole-lattice-change-at-both-reductions.md",
+      "source_blob": "dce6f44007592d1d1f5467dac5c03bf9b2490039",
       "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
-      "title": "A quadratic saving in the denominator lattice of the same ordinary primitive minors",
-      "summary": "同一固定P₆,−的near-principal非零Hankel，在3m至6m的ordinary带有精确负Smith：e_p=1为p⁴的L份，e_p=2为p²的L份，e_p≥3至多L个p。原bad的同矩阵允许分母预算因此节省(3/2+o(1))m²；未把该带节省当全prime闭合。"
+      "title": "One fixed even Euler kernel detects both ordinary and inert pole-lattice savings",
+      "summary": "单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。"
     },
-    {
-      "number": 1558,
-      "source": "notes/2026-12-09-every-cartan-multiplicity-coordinate-is-constrained-by-the-strict-rational-selmer-line.md",
-      "source_blob": "30e4d3a77fb01190315fce1d09a67116ef1dc4e8",
-      "result": "results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md",
-      "title": "Every Cartan multiplicity coordinate lies in each primitive strict rational Selmer line",
-      "summary": "任意Galois-equivariant μ 都有两真实辅助素的norm、整descent和finite–singular公式，无须μ升精度；原坐标落每个primitive q-strict Selmer循环线，任非零即迫通常有限，先给有限Sha exponent共同下界。"
-    },
-    {
-      "number": 1558,
-      "source": "notes/2026-12-09-the-transverse-cartan-kummer-image-and-the-full-common-half-length-for-all-multiplicity-coordinates.md",
-      "source_blob": "893ef11cc1ee2aee1694b99849c50d41fc38c1fc",
-      "result": "results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md",
-      "title": "The exact transverse Cartan Kummer image and the common full Sha half-length",
-      "summary": "q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。"
-    }
-  ],
-  "entries": [
     {
       "number": 1559,
-      "source": "notes/2026-12-09-a-fixed-hecke-boundary-and-the-first-ordinary-weight-derivative-on-the-original-real-quadratic-cycles.md",
-      "source_blob": "db464d69d1b515c9d5968067412b0c6a16547613",
+      "source": "notes/2026-12-09-a-definite-cm-point-and-the-quadratic-ordinary-coefficient-on-its-two-marked-sphere-sectors.md",
+      "source_blob": "13678063a93f5e70c1c0d3be61bc27a39ffafcdc",
       "result": "results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md",
-      "title": "Fixed boundaries and weight-two readings of the original ordinary geodesic derivatives",
-      "summary": "固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。"
+      "title": "A definite CM point and the original ordinary quadratic coefficient",
+      "summary": "原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。"
     }
-  ]
+  ],
+  "entries": []
 }
