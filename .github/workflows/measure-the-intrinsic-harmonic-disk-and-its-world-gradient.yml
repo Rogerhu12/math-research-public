@@ -1,0 +1,53 @@
+name: Measure the intrinsic harmonic disk and world derivative of the 103rd outward lid
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-measure-the-intrinsic-harmonic-disk-and-physical-moment-gradient-on-the-103rd-lid.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261209-measure-the-intrinsic-harmonic-disk-and-physical-moment-gradient-on-the-103rd-lid.json
+            /topics/visible-flex-new-mechanism/scripts/r940_bind_the_saved_twenty_sixth_enriched_outward_step_to_its_actual_artifact_digest.py
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_orbit_metric_on_the_actual_registered_high_excess_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_and_differentiate_its_area_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_77th_lid_on_both_banks_with_the_returned_material_chart_and_richer_world_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_both_material_coordinates_of_the_actual_77th_outward_world_at_its_frozen_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_finite_high_excess_annulus_with_a_free_pose_and_its_own_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_three_metric_entries_on_its_world.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the one paid high-excess reference
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48303880953
+          name: actual-high-excess-outward-lid-48303880953-1
+          path: parent-reference
+      - name: Bind the exact accepted coefficients and price the new registered world
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py')" = c6d048d634038f0ee6d3f8881309b76d9f445862
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_bind_the_saved_twenty_sixth_enriched_outward_step_to_its_actual_artifact_digest.py' 'topics/visible-flex-new-mechanism/computations/20261209-measure-the-intrinsic-harmonic-disk-and-physical-moment-gradient-on-the-103rd-lid.json' parent/enriched-outward-world-with-the-returned-map.npz fitted
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_and_differentiate_its_area_moments.py' fitted/resolved-actual-input.json parent-reference/actual-high-excess-outward-lid-and-unmatched-linear-fields.npz parent/enriched-outward-world-with-the-returned-map.npz fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-intrinsic-harmonic-disk-and-physical-direction
+          path: fitted/
