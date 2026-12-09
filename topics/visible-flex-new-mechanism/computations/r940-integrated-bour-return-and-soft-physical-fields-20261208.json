@@ -1,5 +1,5 @@
 {
- "entry": "rigid_reference_world_neighborhoods.py",
+ "entry": "curvature_controlled_registered_area_torus.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -749,9 +749,9 @@
    "topics/visible-flex-new-mechanism/scripts/r940_price_true_area_normalization_on_both_the_new_registered_torus_world_and_the_shared_curvature_compatible_metric_while_repairing_actual_tube_contacts.py",
    "b8467dca703e15e9144448ce971998fc3604faec"
   ],
-  "embedded_torus_realizable_metric.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_compare_the_actual_area_normalized_four_step_torus_against_metrics_of_embedded_ring_tori_in_multiple_integral_markings.py",
-   "1058042b93ed29fe428098ab8fc2d457e03c56dc"
+  "curvature_controlled_registered_area_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_relabel_the_exact_area_torus_while_changing_the_common_log_density_under_a_directed_curvature_and_positive_gauss_mass_budget.py",
+   "cb747a0f189a28a0740afb94feba0775a02dea89"
   ],
   "realizable_quartic_initial_comparison.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_fit_a_single_globally_realizable_reference_tensor_from_the_proved_initial_quartic_embedding_to_the_changed_torus_in_all_three_components.py",
@@ -760,17 +760,13 @@
   "all_time_embedded_reference.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_register_every_changed_torus_phase_to_one_area_constrained_embedded_quartic_reference_with_a_shared_affine_shape.py",
    "c519780108684e536daddc210ce2f306da3524b2"
-  ],
-  "rigid_reference_world_neighborhoods.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_closed_torus_by_local_rigid_fits_to_a_single_area_normalized_embedded_reference_while_fixing_seventeen_world_marks.py",
-   "3e22f535d3fa83964e0a49c313a9897924881fd5"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Change the registered torus by genuine locally rigid comparisons with an embedded reference and two-sided geometric constraints",
+ "subject": "Update both material coordinates and the normalized common density while certifying its full curvature budget on the two-step true-area physical torus",
  "additional_previous": [
   [
    16179384245,
@@ -969,16 +965,12 @@
    "d8c461af061ab39e580f4bf97c5fa78eac08357956975a3c404da78eef4f9354"
   ],
   [
-   16254696750,
-   "cdb56a16ad1879ee450e70ab8dc4656468baa3459b06eef6310200f893f81ec6"
+   16256146504,
+   "9d9cc4811e3a2f1a6724a9bb12f65048598db5edc5a46b1518af068cdd2b88d7"
   ],
   [
-   16254104971,
-   "93528295a6652f1d1f4d942f122fc38b9553883907b71b25e652ed92aaf0a82d"
-  ],
-  [
-   16256211784,
-   "3fbded7cbf17fa6bedf7c9b604d6b6f901e8e480192bfa6249675c248c8e6f6d"
+   16256284795,
+   "5ecf68bb82c99ac4659ecbdf402f502706d7b0168fd265dce4a6dd0f1272a61d"
   ]
  ],
  "restore_members": [
@@ -1099,9 +1091,9 @@
   "complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz",
   "independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz",
   "bounded_ambient_world_and_the_complete_common_tensor_after_registered_material_elimination.npz",
-  "full_three_grams_and_registered_coordinates_on_the_area_compared_four_step_torus_for_realizable_metric_design.npz",
-  "a_proved_embedded_single_torus_as_the_common_tensor_with_one_global_material_pullback.npz",
-  "registered_time_maps_of_one_area_constrained_embedded_torus_reference.npz",
-  "actual_independent_harmonic_character_periods_and_focal_normal_feet_after_the_registered_joint_world_step.npz"
+  "actual_independent_harmonic_character_periods_and_focal_normal_feet_after_the_registered_joint_world_step.npz",
+  "curvature_and_signed_gauss_compatible_registered_harmonic_targets.npz",
+  "full-positive-harmonic-targets-with-directed-gauss-and-positive-curvature-tests.json",
+  "real_area_normalized_bounded_torus_with_fixed_curvature_compatible_intrinsic_tensor.npz"
  ]
 }
