@@ -1,0 +1,8 @@
+{
+  "source_commit": "f78cfee4c0ad92fc81bfc910745b7319a7f5a67d",
+  "retained_current_manifest": "results/runs/48142297821/extension-1-H020-soft-free295-eight-steps-1386-tiles-and-new-group-minimum-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3699,
+  "tracked_directory_before_bytes": 198696964,
+  "registry_sha256": "d51631a2219950e4fd58369975c4f7dc68c9444187d31bc224a618eae4a41664"
+}
