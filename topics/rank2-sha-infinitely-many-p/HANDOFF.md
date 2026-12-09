@@ -21,3 +21,9 @@
 仅用正式GitHub Actions run 48277818655在原模型的真正648旧标上作精确有限环计算。两条无极加法链恢复完整zeta值，原非中心与全纯系数分别由截断级数和Weierstrass微分多项式相互核合，保留除89所需额外精度；输出精度3、4均给两值赋值2。由R1507在a=j=1的完整通常Selmer下界，得 Sha(E225/Q)[89^∞]=0。先前本地探索不作证据；脚本、参数、run及输出hash保留，未存可重算输出。此为一个研究素数，主目标仍未完成。[完整证明](results/R1516-the-usual-89-primary-group-of-the-curve-with-coefficient-225-is-zero.md)。
 
 实际同步：2026-12-09 10:17:13 UTC，Actions run 48279515437 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2d1a3633714b59c05d69e787cf05e3b95cf10bfc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1517：所有惯辅助素数的三核抵消与原旧标的两种行列式类
+
+完整环类投影的负号计算适用于每个惯辅助素数及任意阶非平环类字符；有限Fourier反演给每组三个μ3相关真实核的native整级数和恒零，除类数即使非p单位也未损原积分等式。原水平n≡2 mod3槽由完整epsilon因子计算全消；相反n≡0 mod3槽的第六项非零。结合完整90标的SL2作用和固定μ3的分圆Galois，原带相位旧section恒零恰当且仅当旧矩阵行列式为−1 mod3。这解释惯性移动回传中的符号抵消，尚未控制原正面二次项。[完整证明](results/R1517-three-kernel-cancellation-and-the-two-determinant-classes-of-the-original-old-section.md)。
+
+实际同步：2026-12-09 10:17:16 UTC，Actions run 48279515437 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3b106489c07f9a1cafa837a5bae7b914167d001d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
