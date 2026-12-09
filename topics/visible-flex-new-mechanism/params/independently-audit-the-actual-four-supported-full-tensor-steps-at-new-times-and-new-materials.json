@@ -1,0 +1,16 @@
+{
+  "actual_parent_world": 48248867071,
+  "actual_parent_artifact": 16258600637,
+  "parent_sha256": "b6c8a0ff78e6720c1dc77401d96685ea4f0fd4ca6c9e1c5d2c56436773ed82f7",
+  "original_times": 241,
+  "new_times": 60,
+  "independent_grid": [
+    31,
+    23
+  ],
+  "localized_materials": 256,
+  "working_radius": [
+    9531,
+    10000
+  ]
+}
