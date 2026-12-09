@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1484（两有理点的混合高度非零与原225普通有限性的精确判据）**。明确CM普通高度的理想项与theta局部项；在E²上用非退化交叉极化和刚性化cube构造真代数半阿贝尔扩张。若b_p(δP,Q)=0则theta值代数，σ倍点和ω对称给扩张平方中两代数点；p-adic解析子群定理及非扭扩张类矛盾，故每个良好split p>5该混合高度非零，原反循环MW高度非退化。补齐两one-sided Leopoldt与Perrin-Riou阶数公式，得原J_w非零当且仅当整个通常Sha(E225/Q)[p∞]有限。尚未证明无穷研究素上的J_w非零。[完整证明](results/R1484-the-nonzero-mixed-height-and-the-exact-ordinary-finiteness-criterion-for-e225.md)。
+
 - **R1483（每个良好分裂素数上原Hamilton标量对普通对数的真实检测）**。失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。[完整证明](results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md)。
 
 - **R1482（范数十的四个真实环分量与经过原225线的二进变形）**。完整18个norm10右理想及三同时旋转给四个且仅四个旧character：曲线对225/2500、28125/20、22500/25、180/3125，精确Haar质量与j、h正反相位均保留。两整J零在原225零条件下等价三个R0分量的J/M同值，不能逐个删除R0导数。任意固定全旧域上用阿贝尔高度下界与Kummer-Chebotarev构造正密度split研究射线，使norm10奇幂在旧3/5返回而2沿真深geodesic；原M1非零给除幂极限非零并迫真2环频率无界。深2尾未消去，尚未推出原225的无穷素非零。[完整证明](results/R1482-four-native-norm-ten-components-and-a-dyadic-deformation-through-e225.md)。
