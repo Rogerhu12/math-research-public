@@ -117,3 +117,26 @@ $$
 Every prime exponent in $B_p$ is consequently divisible by $p$; hence $B_p$ is itself a nontrivial $p$-th power, contrary to the diagonal conclusion. In particular this treats all indices $m=p^a$, $a\ge1$, simultaneously.
 
 This closes the full same-prime-index branch of the four fixed sequences, including the previously retained inert-$\ell$ reduction-order cases and every own-prime local digit in that branch. It does not bound all prime exponents in the four sequences: pairs with $r\ne p$ and unbounded $r/p$, and bounded-ratio pairs satisfying the new common-divisor and residue restrictions, remain. The reduction from arbitrary original curves to these four fixed sequences itself has fixed-data hypotheses; no absolute bound for all non-CM curves follows from this result alone.
+
+## 5. The actual coefficient prime is supersingular on one of finitely many fixed non-CM fibres
+
+For each fixed $d,D$ one can form a finite set $\mathcal E_{d,D}$ of non-CM elliptic curves over $\mathbf Q$. Every sufficiently large true pair $B_r=Z^p>1,\ r\le Dp$ has
+
+$$
+           a_p(E_*)=0\quad\text{for some }E_*\in\mathcal E_{d,D}.
+
+$$
+Thus the coefficient primes of all such pairs have upper natural density zero among the primes, even when the index is allowed to vary with $p$. At a given sufficiently large $p$ this is a finite test independent of the candidate index. This assertion supplies no finiteness theorem for the supersingular primes of a fixed non-CM curve.
+
+Indeed, in §3 write $n=n_0u$ with $n_0$ supported in the fixed set $\mathcal P$ and $u$ prime to it. We proved $n_0\le B$ for a fixed bound and $[u]\bar G=[e_u]\bar G$, $e_u=(u/3)\in\{\pm1\}$. On the actual marked curve $C=X_A(6)$ the point giving $F_r$ is $Q=\eta([(\epsilon r-1)/6]G)$, where $f(Q)=G+\phi(Q)$ and $\phi\eta=[6]$. Put $b=\operatorname{sgn}(\epsilon r-1)e_u n_0$. Then $1\le |b|\le B$ and
+
+$$
+            Q\bmod p=\eta([b]G)\bmod p,\qquad
+            f(\eta([b]G))=[1+6b]G.
+
+$$
+Take $\mathcal E_{d,D}$ to consist of the universal fibres at $\eta([b]G)$ for this fixed finite set of nonzero integers $b$, enlarging the set to every $1\le |b|\le B$ if desired. All these rational points are noncuspidal since $[1+6b]G\ne O$. Remove the finitely many primes of bad reduction of these curves or of the fixed charts and their maps at those centres. The fine six-mark and the common point on the reduced chart then give an actual common geometric fibre modulo $p$; equality of the reduced invariants would already imply equal reduction type. The genuine $F_r[p]\simeq A[p]$ at the inert $p$ forces supersingularity: it has niveau-two inertia, incompatible with good ordinary reduction. It follows that the indicated fixed fibre is supersingular at $p$.
+
+For completeness, all the fixed comparison curves used here are non-CM. Write $j_b=(-4x([1+6b]G)/d)^3$; the identity $j_b-1728=-d(8y([1+6b]G)/d^2)^2$ gives its nonzero square class $[-d]$. Neither 0 nor 1728 arises, since their inverse images on $M$ are torsion. In the complete list of thirteen rational CM invariants all the positive values other than 1728 exceed 1728. Among the negative values, $-3375,-32768,-12288000$ have $j-1728$ of square classes $[-7],[-11],[-3]$ respectively, and the remaining four are the $j(A_{d'})$, with the distinct classes $[-d']$ for $d'=19,43,67,163$. Consequently $j_b$ could only be $j(A_d)$. Equality of the rational cubes, then of the abscissae, would give $[1+6b]G=\pm G$. This is impossible because $b\ne0$, $|1+6b|\ge5$, and $G$ has infinite order. See the [rational CM list in the proof of Proposition 3.9, p. 177](https://www.numdam.org/item/10.5802/aif.3520.pdf#page=16).
+
+Finally choose an auxiliary prime $l$ large enough for every member of this fixed finite set to have full mod-$l$ image, by [Serre's open image theorem, Theorem 2 in §4.2](https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf#page=37). For one such curve, $a_p=0$ implies trace zero modulo $l$ at every good $p\ne l$. There are $l^3-l^2$ invertible trace-zero matrices: among the $l^3$ trace-zero matrices the singular ones are the zero matrix and the nonzero nilpotent orbit of size $l^2-1$. Chebotarev and the union bound give upper natural density at most $|\mathcal E_{d,D}|\,l/(l^2-1)$. Letting $l$ tend to infinity proves the assertion without an independence assumption on the fixed curves.
