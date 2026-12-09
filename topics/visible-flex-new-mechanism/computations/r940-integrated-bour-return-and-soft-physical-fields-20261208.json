@@ -1,5 +1,5 @@
 {
-  "entry": "coordinate_accepted_torus.py",
+  "entry": "repair_measured_moment_curvature.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -543,11 +543,11 @@
     ],
     "nonlinear_intrinsic.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py",
-      "fc069f04ac7ccb657c862c481f2b509c96bd6ceb"
+      "dec0df877fd8167556287a72a46a21fbd17a6352"
     ],
     "nonlinear_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_local_cartesian_torus_motion_against_its_whole_positive_spatial_tensor_and_all_time_harmonic_density.py",
-      "b0df9953813deee6584375b4d8b5b7d0dba53361"
+      "4cbd820b87b8441940c96b4ec2f8750065e16612"
     ],
     "global_character_center.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_align_all_physical_torus_phases_to_one_complex_harmonic_area_center_with_one_continuous_translation_path.py",
@@ -561,52 +561,48 @@
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
       "443b5d77c01732f455e0f939c7843042ab5618de"
     ],
-    "nonlinear_density_and_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
-      "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
+    "missing_held_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_every_held_torus_time_in_the_full_forward_atlas_and_add_the_missing_material_spectrum_rows_to_the_true_world_and_shared_period_equations.py",
+      "75b93bddb2dfd1b8b82ca5b1ef17ae0b4c6b73f1"
+    ],
+    "explicit_forward_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_entire_local_torus_family_from_retained_forward_world_coefficients_and_the_registered_periodic_material_map.py",
+      "0ea525fd7b6f08031d4b03cb1fb788e567d81186"
+    ],
+    "common_invariant_step.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
+      "a0500b9599d80bb61f9b5c153abc9c84634ac523"
+    ],
+    "certified_material_atlas.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_returned_torus_directly_by_its_sampled_harmonic_coordinates_and_certify_the_full_time_bicubic_material_inverse.py",
+      "02f58f7600acb8883939f2a97b446c067c3520c2"
+    ],
+    "canonical_physical_density_fit.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_shared_intrinsic_density_in_the_certified_physical_harmonic_material_atlas_with_the_terminal_motion_witness_kept.py",
+      "db9c3ac9cae67beec2e30b8c171c875cf5957287"
+    ],
+    "complete_fixed_moment_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_match_the_whole_physical_torus_metric_by_unmeasured_linear_area_harmonics_while_preserving_all_forty_prescribed_complex_moments.py",
+      "7a5557989d6a09262cbd8a6d72ddc31e354f63ce"
+    ],
+    "certify_linear_density.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_positive_polynomial_area_density_and_gaussian_curvature_with_all_forty_actual_torus_moments_fixed.py",
+      "f0ac46050d8348ac266e6c3cdff7ae24e0b08056"
     ],
     "entire_intrinsic_density.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
       "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
     ],
-    "joint_world_motion.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_registered_motion_and_diameter_of_all_four_joint_density_and_world_steps_and_reprice_the_strongest_retained_torus.py",
-      "73d61da140a9a0269b74315d59e641e30deccbbf"
-    ],
-    "original_marked_feet.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_both_signed_physical_material_motions_on_the_endpoint_corrected_torus_with_true_global_inverse_roots_and_a_quaternion_bound.py",
-      "a9d0cd8d747c196c18d248758cefd9f4a7b01f15"
-    ],
-    "explicit_forward_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_explicit_torus_family_from_the_specific_released_physical_control_set_and_its_actual_returned_frames.py",
-      "50d25b026dfd4b4d0eafa5bbd2a312a139f64d7d"
-    ],
-    "dense_genuine_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_find_actual_focal_and_tangent_ball_contact_witnesses_on_the_complete_explicit_time_interpolated_torus_after_the_intrinsic_target_world_step.py",
-      "de179c9770505f6d7d4bbbcd9f7d85c7b4ba56fc"
-    ],
-    "adaptive_actual_accepted_diameter.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_diameter_of_the_selected_density_and_period_released_torus_field_using_its_own_spline_direction.py",
-      "a1848176f5e9e6244ff9d129da3910a60fdd7235"
-    ],
-    "coordinate_accepted_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_accepted_three_eighths_world_and_its_true_six_jets_in_its_own_complete_positive_common_torus_target_coordinates.py",
-      "9c4f4a16f46e66174de307c267c75d153d218b40"
-    ],
-    "true_common_harmonic_jets.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_world_two_jets_at_common_positive_harmonic_material_labels_and_eliminate_the_complete_scalar_metric_with_the_correct_area.py",
-      "acd71472b5e9975d6a6609b1c9d0fe0f09a75e27"
-    ],
-    "certified_material_atlas.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_returned_torus_directly_by_its_sampled_harmonic_coordinates_and_certify_the_full_time_bicubic_material_inverse.py",
-      "02f58f7600acb8883939f2a97b446c067c3520c2"
+    "repair_measured_moment_curvature.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_curvature_counterpoints_of_the_analytic_torus_density_while_leaving_all_forty_physical_harmonic_moments_exact.py",
+      "388f9c78f7803ade928fdae83b48d5fa9f3ff66e"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Recover the true three-eighths accepted torus at its common metric materials, with all actual two-jet and measured contact constraints",
+  "subject": "Repair only the new missed continuous curvature contacts through free high area harmonics at the same forty prescribed moments",
   "additional_previous": [
     [
       16179384245,
@@ -693,20 +689,32 @@
       "cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444"
     ],
     [
-      16230663977,
-      "d980f711d258c8a4e06e217dffcc5ca094222915c79cbe0f049b72e651602380"
+      16231707019,
+      "59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1"
     ],
     [
-      16233881199,
-      "b3d3bf53a0e2b997612b5179f02f5f5259416d339c05106bd32890939a8908bf"
+      16234747693,
+      "680366066370ff2e24b702dd7c22baf78eff2caf590fca31e125b1186ae924c6"
     ],
     [
-      16233019335,
-      "f7daa695ea4e37c991d82e81ffdabdad3d1f324e687bcce13e8249f5d43b4162"
+      16234644084,
+      "75d5fcebf6527a27569ae346e2329070a90c255939d5db94596df36a8f4a06ab"
     ],
     [
-      16235967721,
-      "5d25d90423047539dff13fa897be498c96c67f57dc227ac73ea3b69f7692e7c7"
+      16234423242,
+      "24775f8929566db52384d8611addb5b518e3f9e32506fd54809f39003104db7e"
+    ],
+    [
+      16234388470,
+      "3c6f0fb87d103d4444c17a54c2fdbb885cd77478d724d54f697558399696196a"
+    ],
+    [
+      16234978507,
+      "64500a8c318337c95b4c4c4622f19980474e361a3aac89b0f94804d47a1b0eab"
+    ],
+    [
+      16235217301,
+      "8a3daf88194c74a74c3086a42115ed637690c15acf6d84e10594bcabfcdac205"
     ]
   ],
   "restore_members": [
@@ -795,11 +803,20 @@
     "rigorous-full-rigid-group-marked-amplitude-on-the-actual-corrected-torus-endpoints.json",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-1.npz",
-    "common-period-and-area-released-time-local-shape-direction.npz",
-    "new-common-density-and-returned-physical-torus-direction.npz",
-    "whole-joint-nonlinear-physical-and-intrinsic-torus-results.json",
     "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz",
-    "dense-interpolated-torus-contact-witnesses.json",
-    "true-directed-signed-motions-and-diameters-of-each-joint-density-and-world-return.json"
+    "all-nonlinear-local-cartesian-world-steps-with-one-spatial-tensor-and-a-shared-harmonic-measure.json",
+    "actual-complete-local-torus-world-step-0.npz",
+    "actual-complete-local-torus-world-step-1.npz",
+    "actual-complete-local-torus-world-step-2.npz",
+    "actual-complete-local-torus-world-step-3.npz",
+    "actual-complete-local-torus-world-step-4.npz",
+    "actual-selected-torus-density-and-all-measured-phase-moment-responses.npz",
+    "whole-positive-bicubic-harmonic-registration-of-the-physical-returned-torus.npz",
+    "common-density-in-the-positive-actual-torus-harmonic-atlas.npz",
+    "actual-common-exponential-moment-roots-with-entire-curvature-and-registered-world-witnesses.npz",
+    "positive-linear-density-with-all-forty-harmonic-moments-1.npz",
+    "positive-linear-density-with-all-forty-harmonic-moments-3.npz",
+    "positive-linear-density-with-all-forty-harmonic-moments-4.npz",
+    "directed-continuum-certificates-of-prescribed-harmonic-area-measures-and-physical-torus-tensors.json"
   ]
 }
