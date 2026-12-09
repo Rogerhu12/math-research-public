@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 20e0ce524e28d61add89645fc1b36c9b8f28550d
+      LARGER_EDIT_BLOB: 6972f51a5f5460faeef9e27d21f6cf6c8aed9848
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -115,7 +115,7 @@ jobs:
               reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
               expected=preceding
               previous=json.loads(preceding)
-              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool"):
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records"):
                   prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
                   prior.write_bytes(preceding)
                   expected=subprocess.check_output(["node",reader,str(prior)])
