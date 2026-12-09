@@ -14,8 +14,21 @@ INDEX={a:k for k,a in enumerate(IND)}
 DEG=[sum(a) for a in IND]
 PRODUCT=[[(INDEX[(i,j)],INDEX[(a-i,b-j)]) for i in range(a+1) for j in range(b+1)]
          for a,b in IND]
-def uadd(a,b):return up(a+b)
-def umul(a,b):return up(a*b)
+def scalar_zero(v):
+    return np.ndim(v)==0 and float(v)==0.
+def exact_zero(v):
+    return v.lo.ndim==0 and v.hi.ndim==0 and float(v.lo)==0. and float(v.hi)==0.
+def uadd(a,b):
+    if scalar_zero(a):return b
+    if scalar_zero(b):return a
+    return up(a+b)
+def umul(a,b):
+    if scalar_zero(a) or scalar_zero(b):return 0.
+    return up(a*b)
+def iadd(a,b):
+    if exact_zero(a):return b
+    if exact_zero(b):return a
+    return a+b
 def usum(values):
     result=0.
     for value in values:result=uadd(result,value)
@@ -26,15 +39,16 @@ class T:
     __array_priority__=2000
     def __init__(self,lo=0.,hi=None):
         value=lo if isinstance(lo,I) and hi is None else I(lo,hi)
-        self.c=[value]+[I(0) for _ in range(len(IND)-1)];self.rem=0.
+        self.c=[value]+[I(0) for _ in range(len(IND)-1)];self.rem=0.;self.constant=True
     @classmethod
     def poly(cls,coeff,rem=0.):
-        value=cls.__new__(cls);value.c=coeff;value.rem=np.asarray(rem,dtype=float)
+        value=cls.__new__(cls);value.c=coeff;value.rem=np.asarray(rem,dtype=float);value.constant=False
         if np.any(value.rem<0):raise ArithmeticError("Negative Taylor remainder")
         return value
     @staticmethod
     def of(value):return value if isinstance(value,T) else T(value)
     def range(self):
+        if self.constant:return self.c[0]
         radius=usum([self.c[k].mag() for k in range(1,len(IND))]+[self.rem])
         return self.c[0]+I(-radius,radius)
     @property
@@ -42,18 +56,34 @@ class T:
     @property
     def hi(self):return self.range().hi
     def mag(self):return self.range().mag()
-    def bound(self):return usum([c.mag() for c in self.c]+[self.rem])
+    def bound(self):
+        if self.constant:return self.c[0].mag()
+        return usum([c.mag() for c in self.c]+[self.rem])
     def __add__(self,v):
-        v=T.of(v);return T.poly([a+b for a,b in zip(self.c,v.c)],uadd(self.rem,v.rem))
+        v=T.of(v)
+        if self.constant and v.constant:return T(iadd(self.c[0],v.c[0]))
+        return T.poly([iadd(a,b) for a,b in zip(self.c,v.c)],uadd(self.rem,v.rem))
     __radd__=__add__
-    def __neg__(self):return T.poly([-a for a in self.c],self.rem)
+    def __neg__(self):
+        return T(-self.c[0]) if self.constant else T.poly([-a for a in self.c],self.rem)
     def __sub__(self,v):return self+-T.of(v)
     def __rsub__(self,v):return T.of(v)+-self
     def __mul__(self,v):
-        v=T.of(v);coeff=[]
+        v=T.of(v)
+        if self.constant and exact_zero(self.c[0]):return T(0)
+        if v.constant and exact_zero(v.c[0]):return T(0)
+        if self.constant and v.constant:return T(self.c[0]*v.c[0])
+        if self.constant:
+            if exact_zero(self.c[0]):return T(0)
+            return T.poly([self.c[0]*c if not exact_zero(c) else I(0) for c in v.c],umul(self.c[0].mag(),v.rem))
+        if v.constant:
+            if exact_zero(v.c[0]):return T(0)
+            return T.poly([c*v.c[0] if not exact_zero(c) else I(0) for c in self.c],umul(v.c[0].mag(),self.rem))
+        coeff=[]
         for pairs in PRODUCT:
             value=I(0)
-            for i,j in pairs:value=value+self.c[i]*v.c[j]
+            for i,j in pairs:
+                if not exact_zero(self.c[i]) and not exact_zero(v.c[j]):value=iadd(value,self.c[i]*v.c[j])
             coeff.append(value)
         sa=[usum(self.c[k].mag() for k,d in enumerate(DEG) if d==j) for j in range(Q+1)]
         sb=[usum(v.c[k].mag() for k,d in enumerate(DEG) if d==j) for j in range(Q+1)]
@@ -62,13 +92,14 @@ class T:
         return T.poly(coeff,rem)
     __rmul__=__mul__
     def reciprocal(self):
+        if self.constant:return T(self.c[0].reciprocal())
         rr=self.range()
         if np.any((rr.lo<=0)&(rr.hi>=0)):raise ArithmeticError("Taylor denominator is unresolved")
         coeff=[self.c[0].reciprocal()]
         for k,pairs in enumerate(PRODUCT[1:],1):
             value=I(0)
             for i,j in pairs:
-                if i!=0:value=value+self.c[i]*coeff[j]
+                if i!=0 and not exact_zero(self.c[i]) and not exact_zero(coeff[j]):value=iadd(value,self.c[i]*coeff[j])
             coeff.append(-value/self.c[0])
         polynomial=T.poly(coeff)
         defect=(T(1)-self*polynomial).bound()
@@ -86,13 +117,14 @@ class T:
         for _ in range(n):value=value*self
         return value
     def sqrt(self):
+        if self.constant:return T(self.c[0].sqrt())
         rr=self.range()
         if np.any(rr.lo<=0):raise ArithmeticError("Positive Taylor square root is unresolved")
         coeff=[self.c[0].sqrt()]
         for k,pairs in enumerate(PRODUCT[1:],1):
             value=I(0)
             for i,j in pairs:
-                if i!=0 and j!=0:value=value+coeff[i]*coeff[j]
+                if i!=0 and j!=0 and not exact_zero(coeff[i]) and not exact_zero(coeff[j]):value=iadd(value,coeff[i]*coeff[j])
             coeff.append((self.c[k]-value)/(2*coeff[0]))
         polynomial=T.poly(coeff)
         denominator=I(rr.lo).sqrt().lo+polynomial.range().lo
@@ -172,7 +204,7 @@ def evaluate_net(net,t):
 
 def prepare_depth_derivatives(low,high,h):
     nets=[I(low,high)]
-    for order in range(1,6):nets.append((nets[-1][1:]-nets[-1][:-1])*(6-order)/ai(h))
+    for order in range(1,len(low)):nets.append((nets[-1][1:]-nets[-1][:-1])*(len(low)-order)/ai(h))
     return nets
 
 def correction_models(nets,moments,h,R,N,nz,izpart,sl):
@@ -184,14 +216,14 @@ def correction_models(nets,moments,h,R,N,nz,izpart,sl):
         lu=min(Q,7-ou);coefficients=[[I(0) for _ in IND] for _ in range(3)]
         omitted=[np.zeros(sl.stop-sl.start) for _ in range(3)]
         for i in range(lu+1):
-            for j in range(6-oz):
+            for j in range(len(nets)-oz):
                 factor=hu**i*hz**j/(I(math.factorial(i))*math.factorial(j))/(ai(R)**ou)
                 value=evaluated[oz+j][ou+i]*factor
                 for k in range(3):
                     if i+j<=Q:coefficients[k][INDEX[(i,j)]]=value[k]
                     else:omitted[k]=uadd(omitted[k],value[k].mag())
         bounds=I(moments[:,ou+lu+1,:])
-        for order in range(oz):bounds=(bounds[1:]+bounds[:-1])*(5-order)/ai(h)
+        for order in range(oz):bounds=(bounds[1:]+bounds[:-1])*(len(moments)-1-order)/ai(h)
         rem=(I(np.max(bounds.hi,axis=0))*hu**(lu+1)/math.factorial(lu+1)/(ai(R)**ou)).hi
         result[(oz,ou)]=[T.poly(coefficients[k],uadd(omitted[k],rem[k])) for k in range(3)]
         tails[str((oz,ou))]=max(float(uadd(np.max(omitted[k]),rem[k])) for k in range(3))
@@ -204,12 +236,45 @@ def actual_waist_models(lo,hi,rem,sl):
         for k in range(3):
             coeff=[I(0) for _ in IND]
             for i in range(Q+1):coeff[INDEX[(i,0)]]=I(lo[order,k,i,sl],hi[order,k,i,sl])
-            row.append(T.poly(coeff,rem[order,k,sl]))
+            row.append(T(0) if k==1 else T.poly(coeff,rem[order,k,sl]))
         result.append(row)
     return result
 
-def prices(jets,base,z,R):
+
+def materialize_entry_jets(F,z):
+    """Exact X-Gamma-ell*ey=z^3 F; no division by z."""
+    f=vector(F[(0,0)]);fx=vector(F[(0,1)]);fxx=vector(F[(0,2)]);fxxx=vector(F[(0,3)])
+    fz=vector(F[(1,0)]);fxz=vector(F[(1,1)]);fxxz=vector(F[(1,2)])
+    fzz=vector(F[(2,0)]);fxzz=vector(F[(2,1)])
+    D=add(scale(fx,T(3)),scale(fxz,z))
+    Dx=add(scale(fxx,T(3)),scale(fxxz,z))
+    Dz=add(scale(fxz,T(4)),scale(fxzz,z))
+    jets={(0,0):scale(f,z**3),(0,1):scale(fx,z**3),(0,2):scale(fxx,z**3),(0,3):scale(fxxx,z**3),
+        (1,0):scale(add(scale(f,T(3)),scale(fz,z)),z.square()),
+        (1,1):scale(D,z.square()),(1,2):scale(Dx,z.square()),
+        (2,0):scale(add(add(scale(f,T(6)),scale(fz,6*z)),scale(fzz,z.square())),z),
+        (2,1):scale(add(add(scale(fx,T(6)),scale(fxz,6*z)),scale(fxzz,z.square())),z)}
+    return jets,(D,Dx,Dz)
+
+def entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta):
+    D,Dx,Dz=entry
+    m2=dot(D,N);m2x=dot(Dx,N)+dot(D,Nx);m2z=dot(Dz,N)+dot(D,Nz)
+    n2=(z.square()*m2.square()-lam.square())/k
+    n2x=2*z.square()*m2*m2x/k-(z.square()*m2.square()-lam.square())*kx/k.square()
+    R2d=(2*m2+z*m2z-z*n2x/J2+2*beta*z*m2)/lam
+    ratio=z*m2/lam;p=T(1)/k
+    r=(T(1)+ratio)*p;s=(T(1)-ratio)*p
+    px=-kx/k.square();qx=(z/lam)*(m2x-m2*kx/k)/k
+    weighted=(kappa/k).square()
+    wr=weighted*(-(T(1)+ratio)*R1+k*R2d)
+    ws=weighted*(-(T(1)-ratio)*R1-k*R2d)
+    return p,r,s,px+qx,px-qx,wr,ws
+
+
+def prices(jets,base,z,R,entry_mode=False):
     """Natural cross form and stable geometry; all operations enclose boxes."""
+    entry=None
+    if entry_mode:jets,entry=materialize_entry_jets(jets,z)
     G0,T0,TT0,TTT0=base;zero=T(0);one=T(1);ey=[zero,one,zero]
     lam=T(3)/25;c=lam.square()/6;J2=one+c*z**4;J=J2.sqrt()
     j=2*c*z**3;Jz=j/J;beta=j/J2;d=lam*z
@@ -248,15 +313,11 @@ def prices(jets,base,z,R):
     if np.any(k.lo<=0) or np.any(kappa.lo<=0):raise ArithmeticError("The true cell positive k or kappa is unresolved")
     n=(m.square()-d.square())/k
     Nx=scale(add(scale(Xx,GG*L-F*m),scale(Xz,E*m-F*L)),-one/det)
-    Nz=scale(add(scale(Xx,GG*m-F*Nc),scale(Xz,E*Nc-F*m)),-one/det)
+    if entry_mode:Nz=scale(add(scale(Xx,GG*m-F*Nc),scale(Xz,E*Nc-F*m)),-one/det)
     small_xx=sub(dxx,scale(deltaN,kappa))
     kx=(kp+dot(TTT0,deltaN)+dot(dxxx,N)+dot(Nx,small_xx))/J2
     mx=dot(dxxz,N)+dot(dxz,Nx)
-    mz=dot(dxzz,N)+dot(dxz,Nz)
     nx=2*m*mx/k-(m.square()-d.square())*kx/k.square()
-    # Exact mixed-third-derivative cancellation, independently checked.
-    R1=(dot(Nz,small_xx)-dot(Nx,dxz))/J2-beta*(k+n)
-    R2=mz-nx/J2+2*beta*m
     # Independently identical true-Codazzi form in small metric defects.
     # 2*g_F*DeltaGamma is the g-covariant Koszul derivative of e.
     def raised(a,b):return ((GG*a-F*b)/det,(E*b-F*a)/det)
@@ -269,12 +330,15 @@ def prices(jets,base,z,R):
     R2_connection=delta_nx/J2+dGzz[0]*L+dGzz[1]*m-dGxz[0]*m-dGxz[1]*Nc
     # Preserve the shared polynomial variables through the small-Codazzi form.
     R1=R1_connection;R2=R2_connection
-    p=one/k;qoverd=m/(d*k);r=p+qoverd;s=p-qoverd
-    px=-kx/k.square();qxoverd=(mx-m*kx/k)/(d*k)
-    rx=px+qxoverd;sx=px-qxoverd
-    weighted_factor=(kappa/k).square()
-    wr=weighted_factor*(-(one+m/d)*R1+(k/d)*R2)
-    ws=weighted_factor*(-(one-m/d)*R1-(k/d)*R2)
+    if entry_mode:
+        p,r,s,rx,sx,wr,ws=entry_reciprocals_and_weighted_sources(entry,N,Nx,Nz,k,kx,kappa,R1,z,lam,J2,beta)
+    else:
+        p=one/k;qoverd=m/(d*k);r=p+qoverd;s=p-qoverd
+        px=-kx/k.square();qxoverd=(mx-m*kx/k)/(d*k)
+        rx=px+qxoverd;sx=px-qxoverd
+        weighted_factor=(kappa/k).square()
+        wr=weighted_factor*(-(one+m/d)*R1+(k/d)*R2)
+        ws=weighted_factor*(-(one-m/d)*R1-(k/d)*R2)
     invspeed_diff=-e/(J*sE*(J+sE))
     speed_det_diff=J2*(F.square()-E*h)/(sdet*(sE+J*sdet))
     delta_n=J2*Nc-n
