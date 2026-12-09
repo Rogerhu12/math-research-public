@@ -52,7 +52,7 @@ The SAME-PROCESS native body/waist identities and directed waist proof agree wit
 
 ## New actual input: release the first transverse waist jet
 
-Pure000452ae59ee7d5a288f2f666197a8cad9e327b7 is a complete pure cold source,not saved coefficient arrays. It changes the physical family rather than repeating either completed Cartesian design. Native48268992022 declares L13/36 original attempts and L21/44,with all98980-point final/feedback audits. These originals are pending until their full terminal returns.
+Pure000452ae59ee7d5a288f2f666197a8cad9e327b7 is a complete pure cold source,not saved coefficient arrays. It changes the physical family rather than repeating either completed Cartesian design. Native48268992022 declares L13/36 original attempts and L21/44,with all98980-point final/feedback audits. Their complete natural returns are retained below.
 
 Previously every Z column had a t^2 factor,t=sin(pi*s/(2*tip)),so even Z_s on the entire waist was fixed. Now odd-l/even-m normalized spherical harmonics modify Z by tip*(1-circleMask)*P_l^m(t)*cos(mq). X/Y keep t^2. The waist curve stays identical because these Z harmonics vanish at t=0;all hard-patch jets remain fixed. Actual first and second derivatives come from the same product.
 
@@ -65,3 +65,26 @@ sum |x_j| L_j<=9/20 implies11/20<=Z_s<=29/20 everywhere on the waist.
 The numerical optimizer evaluates this as a fourth gate;that evaluation still requires outward rounding before being called a certificate. Its joint normal columns differentiate BOTH the position and the coupled potential. Geometry thresholds are CD9.94,D1.635,support.1005D.
 
 An independent analytic-sphere check gives six-jet error8.640e-11 at spatial step2e-6,waist coupling error3.34e-16,waist speed error6.67e-16,and coupled-control derivative disagreement1.12e-11 at control step1e-5. These diagnose the implementation,not full-space estimates or success. Mathematical pi defines the exact material circles;captured floating words only fix the finite coefficients.
+
+## Released-waist originals completed; a different mode-combined gate
+
+Both original36/44 attempts and all98980-point feedback/final audits returned in native48268992022/job148181620631. Accepted22/27. Complete scalar receipt71d37489deba41c39dbe72ea4cd21392e83f99c9 retains every setting,phase-I contraction and terminal identity.
+
+| Actual degree | Dense Lie | Dense C | Dense2R | Dense C*2R | waist derivative absolute-column sum |
+|---|---:|---:|---:|---:|---:|
+|13|1.7531314669776263|5.9708700048898375|1.606192847475983|9.590368695062946|.4499998063578626|
+|21|1.7525732477487532|5.970726640279823|1.6062018880153413|9.590192402440946|.44999986043930523|
+
+Both fail the Lie/metric task. Sampled support is.279777904721733 in both;minimum relative areas are.8421280157917852/.8421414914384704. The imposed triangle-bound gate is active. These samples do not certify new continuous geometry. Runtime control words4887B/SHA256944c1cb3833f5d9e5b7112246fdf53f16bfa92aabd17a4128dc991eb934b83af and8312B/SHA2560b82b2dd440c0d0d37f46bc1c40bcfc91d60cec276fb6b85983c67c8830a34df remain in artifact16267685748,19371B/SHA256e2208150ad6eea2da553f6ff92ecdae45ef0c336cf8f424f573c8ccaf8808b5d.
+
+NEW pure64484c6dacf85206065e8be9f25edb14beb603af combines all waist-derivative columns of each identical angular frequency BEFORE taking absolute values. Write
+$$
+ Z_s(0,q)=1+\operatorname{mask}(q)\left(a_0+\sum_{m>0}a_m\cos(mq)\right),\qquad B=\sum_{m>0}|a_m|.
+$$
+Because the actual mask lies in[0,1],the exact all-angle lower/upper bounds are
+$$
+ 1+\min(0,a_0-B)\le Z_s(0,q)\le1+\max(0,a_0+B).
+$$
+This preserves signed cancellation between same-frequency columns instead of imposing the old absolute-column sum. The new numerical lower gate is.20;CD9.94,D1.635 and support.1005D remain. Binary64 evaluation of this analytic inequality is not a directed certificate. An independent2048-angle check lies inside the bounds;the lower-bound coefficient derivative check is3.185e-10. A two-column same-mode cancellation has old sum.8 but exact combined lower=upper=1.
+
+Native48272307718/job148193001322 declares L21/40 and L29/48 ORIGINAL attempts,with198+78 and360+136 actual-position/potential controls and all98980-point audits. It verifies the complete preceding artifact ZIP and the8312B member hash,then requires identical cold body,waist and potential before accepting that warm start. These new originals are running. They change the physical design and are not same-input precision refinement.
