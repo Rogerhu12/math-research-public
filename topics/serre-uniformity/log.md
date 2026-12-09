@@ -139,3 +139,8 @@
 两原有理 CM 标记的新分裂极点在实际好约化处有 w_LN|d_q，故原 p^t 除法的高度首常数由 1/2 提升为 Mordell 3、Gaussian 2。进一步任 m、任充分大分裂 r|m，找到同一 G 约化精确阶 r 的真极点 q_r，精确 d_q/w_L=u+v_q(m)、(N−⟨v_q(m)⟩_N)log q_r≤2r ĥ(G)+C；不同 r 给不同 q_r，含 q=r 时 étale 腿证明。Gaussian 最大分裂 r 强 q_r>r 且 q_r∤m，故任惯性素因子、任指数都满足 N log max(r,Q_N)≤2r ĥ(G)+C。直接排除 h(J₀)<(w_L/2−η)log p 的真实 Lattès_m(J₀) 的 split p（p|m，P⁺m<2p−1 或 m 平方自由），无 missing-character/秩前提；并给任 N 次幂×squarefree 指数及高余数补偿消费者。一般大源高度与无合适分裂指数仍未排。
 核验与边界：根全文与 auxiliary 独立逐项复核：q=r 必为 étale 腿、真实好约化的整数深度、全实际 N、任 m 精确指数修正、Gaussian 最大分裂因子和非空直接消费者均通过；示例补 [2]G=(9/4,−21/8) 的非挠证明。
 实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+2026-12-09 13:55:17 UTC / Astra-serre-272e3495-20261206：results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md完整证明及接续记录同步。
+四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
+核验与边界：根逐节核对原方向喷射母稿、整模型与全局图权重、fine6 中央化下降、U∘η=V³、两 ordinate 反演及固定有理群生成元；height 另独审 §§2–4。完整消费者只在 r≤Dp（特别 r=p）范围，明确保留 ℓ/2ℓ 大素数阶。
+实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。

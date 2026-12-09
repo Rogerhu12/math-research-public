@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md](notes/2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md)；未付量词均保留。
+
+**R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md)。四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
+
 此前完整页面保存在[2026-12-08-GAPS-before-exact_split_index-a308aae6bf28.md](notes/2026-12-08-GAPS-before-exact_split_index-a308aae6bf28.md)；未付量词均保留。
 
 **R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks.md)。两原有理 CM 标记的新分裂极点在实际好约化处有 w_LN|d_q，故原 p^t 除法的高度首常数由 1/2 提升为 Mordell 3、Gaussian 2。进一步任 m、任充分大分裂 r|m，找到同一 G 约化精确阶 r 的真极点 q_r，精确 d_q/w_L=u+v_q(m)、(N−⟨v_q(m)⟩_N)log q_r≤2r ĥ(G)+C；不同 r 给不同 q_r，含 q=r 时 étale 腿证明。Gaussian 最大分裂 r 强 q_r>r 且 q_r∤m，故任惯性素因子、任指数都满足 N log max(r,Q_N)≤2r ĥ(G)+C。直接排除 h(J₀)<(w_L/2−η)log p 的真实 Lattès_m(J₀) 的 split p（p|m，P⁺m<2p−1 或 m 平方自由），无 missing-character/秩前提；并给任 N 次幂×squarefree 指数及高余数补偿消费者。一般大源高度与无合适分裂指数仍未排。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md](notes/2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md)；未付量词均保留。
 
 **R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative**（已证明）：[完整证明](results/R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative.md)。四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
-
-此前完整页面保存在[2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md](notes/2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md)；未付量词均保留。
-
-**R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles**（已证明）：[完整证明](results/R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles.md)。任原曲线/任K/任平方与立方类，实际p≡1(mod3)、原R=[p^t]G时有绝对有效阈值：每0≤j<i≤t各有不同真pole q_ij split M=Q(ζ3)，原G好约化的CM annihilator恰(π^iπ̄^j)；j>0还q≡1(mod p^a)、split真K。半place全深给12ĥG≥(N/p)log max(2p^a−1,√(N+1))−O(1/p)，故H及log denJ均≥(1/2−o(1))p^{2t}logp，完全不要求own p接触，包含p∤J(J−1728)。与3∤p+1时缺任何旋转角色的旧1/4上界冲突，故任缺角色/适用quarter分支原R必p-primitive；若R可p除则两个CM型全非平凡旋转角色皆出现。未迫一般R可除，不把full Kummer或普通p类商当矛盾。
 
 ## 2. 仍须证明的原命题
 
