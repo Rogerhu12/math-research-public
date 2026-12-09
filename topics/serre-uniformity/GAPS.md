@@ -106,6 +106,8 @@
 
 ## 3. 路线判断与登记边界
 
+**R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row.md)。七类数一域定理仅余k=−163、p127、f=6/326/489时，原numerator A必signed cube；B在172个共同小素位为非零cube。B本身不能是cube：否则原mod3落Nns，四个真实good probes只余f489的ε₃=det₃，该实际群又在Nsplit，Lemos已刊Th1.4排127。另精确F2对偶证书迫一个odd-order真pole的素数>500000（不指所有pole，亦不与prime-to3之pole混同）。只登记这一个固定诊断，不推绝对p界；脚本/参数/内联run/输出SHA齐备。
+
 **R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
 
 任大D/U、原浅极、变化原projective域的指定类群分量及原点特殊增秩仍未全面排除。最新全部层积已可用rad(T)，真正首逃/整个W只已在selected split处降低费用；selected-inert共振cusps的完整后续稿正核。外q窗内仍需同β同s同位排除，不得以别的频率或单独范数替代。

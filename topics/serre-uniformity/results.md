@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row.md)。七类数一域定理仅余k=−163、p127、f=6/326/489时，原numerator A必signed cube；B在172个共同小素位为非零cube。B本身不能是cube：否则原mod3落Nns，四个真实good probes只余f489的ε₃=det₃，该实际群又在Nsplit，Lemos已刊Th1.4排127。另精确F2对偶证书迫一个odd-order真pole的素数>500000（不指所有pole，亦不与prime-to3之pole混同）。只登记这一个固定诊断，不推绝对p界；脚本/参数/内联run/输出SHA齐备。
+
 - **R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
 
 - **R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field.md)。指定p5(12)、[J]₃=[2p^j]在原三次预解域的正S单位范数平方空间给无ordinary类数假设的ray字符。整J>1728且K=−3D0有全r|D0的选定Frob乘积1；任有理J、单r的原K，每个ℓ2(3)、5≤ℓ<p²/4且K-inert时ω=nθ−12m在Lℓ是rational scalar×square。全部m个辅助素产生独立字符和至多六个2/3局部sign值，旧Gaussian/dyadic比较素的相对上密度≤2^-mΣ binom(m,u)min(1,6/2^(2+u))≤(3/2)(3/4)^m。每有限筛仍留无穷比较素，不给r点态或绝对p界。

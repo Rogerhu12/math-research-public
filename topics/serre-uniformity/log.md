@@ -340,3 +340,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：根端逐项核CM→LT严格坐标、实际E[p²]两次深校正、upper break界、低权线及log/exponential误差。Flórez已刊JNT213(2020)Th5.5.1和§5.4(60)给所有单位的原导数，输入v_M≥2已满足；trace仅N倍角、误差trace∈pO_K。neighbor的12次central norm通过Siegel乘积及明确非零W系数生成，不除p。
 实际pull回执：run48414366706/job148744320129 actual git pull --rebase：公2026-12-09T23:07:37Z已读0e91c1a645ade3b6e0b7e9c448d3580420daefbe，私2026-12-09T23:07:43Z已读f2f6b9993a3c2b579d5035227d0103036934501c；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:11:20.267794+00:00 actual git pull --rebase；public 已读8fca1a050c3c2ced263894efb6124ee51aed51a3；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 23:20:41 UTC / Astra-serre-272e3495-20261206：results/R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row.md完整证明及接续记录同步。
+七类数一域定理仅余k=−163、p127、f=6/326/489时，原numerator A必signed cube；B在172个共同小素位为非零cube。B本身不能是cube：否则原mod3落Nns，四个真实good probes只余f489的ε₃=det₃，该实际群又在Nsplit，Lemos已刊Th1.4排127。另精确F2对偶证书迫一个odd-order真pole的素数>500000（不指所有pole，亦不与prime-to3之pole混同）。只登记这一个固定诊断，不推绝对p界；脚本/参数/内联run/输出SHA齐备。
+核验与边界：核有限惯性与Δ cube class、原3-division pairings和实际ε₃八个radicands；查Lemos Math.Z292(2019)Th1.4原文，f489 subgroup保c两特征线。二分Frob sign只用同处必要Hasse列表，split pole列的p|y或p|t保原f方向；代码的整数幅度<2^53、BigInt消元及每列dual witness复核给完整有限证明。记录agent原22:42 V8运行，不额外扫p或提高阈值。
+实际pull回执：run48414366706/job148745685767 actual git pull --rebase：公2026-12-09T23:09:54Z已读527fa7f7d317766a94ecc2481d3ee18fa11ba508，私2026-12-09T23:16:35Z已读e91b93c2520f9c2f2d9f7ee4bb782cdbb91c043c；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:21:41.146298+00:00 actual git pull --rebase；public 已读7dcb1179a6a845d9b412ebd365b9fba48953409a；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
