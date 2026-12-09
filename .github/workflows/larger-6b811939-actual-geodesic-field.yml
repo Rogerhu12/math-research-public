@@ -1,4 +1,4 @@
-name: Larger closed geodesic common metric fit
+name: Larger whole SPD cap and material clock
 on:
   workflow_dispatch:
   push:
@@ -11,21 +11,27 @@ concurrency:
   cancel-in-progress: false
 jobs:
   solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        orientation: [0, 1]
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     env:
       GH_TOKEN: ${{ github.token }}
-      LARGER_PURE_BLOB: 96a3ec925a591dd643758a7e4a4dfcee676d116e
+      LARGER_PURE_BLOB: 72ff8a9c741dff810c3aefd32a418ca04c30f92e
+      LARGER_ORIENTATION: ${{ matrix.orientation }}
     steps:
-      - name: Run both original 89-variable 32-step budgets and complete independent audits
+      - name: Restore exact runtime warm input and all pure source
         shell: bash
         run: |
           set -euo pipefail
-          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-17"
-          mkdir -p "$LARGER_GEODESIC_WORK"
+          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-18"
+          mkdir -p "$LARGER_GEODESIC_WORK/warm"
           curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_GEODESIC_WORK/pure.json"
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16254633629/zip" > "$LARGER_GEODESIC_WORK/warm.zip"
           python3 - <<'PY'
-          import base64,json,os,pathlib
+          import base64,hashlib,json,os,pathlib,zipfile
           root=pathlib.Path(os.environ["LARGER_GEODESIC_WORK"])
           raw=(root/"pure.json").read_bytes()
           p=json.loads(raw)
@@ -34,17 +40,28 @@ jobs:
           for name,content in p["files"].items():
               assert "/" not in name and name.endswith(".js") and len(content.encode())<100000
               (root/name).write_text(content)
+          assert hashlib.sha256((root/"warm.zip").read_bytes()).hexdigest()==p["originalBudget"]["warmArtifactSha256"]
+          with zipfile.ZipFile(root/"warm.zip") as z:
+              for name in ["runtime-controls-0.json","runtime-controls-1.json"]:
+                  matches=[n for n in z.namelist() if pathlib.PurePosixPath(n).name==name]
+                  assert len(matches)==1
+                  info=z.getinfo(matches[0])
+                  assert info.file_size<100000
+                  (root/"warm"/name).write_bytes(z.read(matches[0]))
           print("PURE_SOURCE",os.environ["LARGER_PURE_BLOB"],"bytes",len(raw))
           print("ORIGINAL_BUDGET",json.dumps(p["originalBudget"]))
           PY
-          cd "$LARGER_GEODESIC_WORK"
-          node runner.js > stdout.txt 2>&1
-          cat stdout.txt
-      - name: Preserve the complete input and all terminal scalar receipts
+      - name: Complete original 136-variable 32-step budget and same-map audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/larger-geodesic-18"
+          node runner.js "$LARGER_ORIENTATION" 2>&1 | tee stdout.txt
+      - name: Preserve complete input and terminal scalar receipts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: larger-closed-common-metric-89x32-runtime
-          path: ${{ runner.temp }}/larger-geodesic-17/*.json
+          name: larger-whole-clock-136x32-${{ matrix.orientation }}
+          path: ${{ runner.temp }}/larger-geodesic-18/*.json
           if-no-files-found: error
           retention-days: 30
