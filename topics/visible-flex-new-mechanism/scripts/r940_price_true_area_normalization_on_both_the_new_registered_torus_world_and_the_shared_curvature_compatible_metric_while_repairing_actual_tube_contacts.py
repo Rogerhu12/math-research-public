@@ -15,6 +15,7 @@ from moving_quadratic_world_recovery import Slice,frame,bowl
 from registered_period_return import chart,mix,lift_inverse
 from wide_physical_endpoints import time_pair
 from canonical_joint_normal import material,report
+from physical_ridge_work import signed
 
 RADIUS=2632816509409/10**13
 CAP=2.632816509409
@@ -94,13 +95,16 @@ class Whole:
         if not candidates:raise ArithmeticError('no globally curvature-admissible target')
         best=min(candidates,key=lambda a:a['ordinary_error']);self.tshape=tuple(best['shape'])
         bank=np.load(p/'curvature_and_signed_gauss_compatible_registered_harmonic_targets.npz')
-        self.log=bank['%dx%d'%self.tshape];self.B=self.w.B;self.cert=best['entire_intrinsic_certificate']
+        self.log=bank['%dx%d'%self.tshape];self.B=self.w.B;self.cert=best['entire_intrinsic_certificate'];self.reference_binary_area=float(bank['normalized_area'])
         self.areaR=[]
         for shape,offset in (((113,127),.364),((177,189),.717),((247,259),.281)):
             q=material(shape,offset);a0=np.linalg.norm(np.cross(*self.raw(0.,q)[:,1:3].transpose(1,0,2)),axis=1).mean()
             ah=np.sqrt(np.linalg.det(self.B))*np.exp(self.logval(q)).mean()
             self.areaR.append((shape,offset,float(a0),float(ah)))
         self.A0=self.areaR[-1][2];self.Ah=self.areaR[-1][3]
+    def signed17(self,ends):
+        x,y=ends
+        return np.array([signed(x,y,rec)[0]/CAP for rec in self.w.f.sign])
     def logval(self,p):
         return map_coordinates(self.log,p.T*np.asarray(self.tshape)[:,None],order=5,mode='grid-wrap',prefilter=False)
     def raw(self,t,q):
@@ -184,7 +188,7 @@ def main():
         dc=z.x[:C.size]-z.x[C.size:-1];hit=False;trials=[]
         for h in (1.,.5,.25,.125,.0625,.03125,.015625):
             cand=np.rint((C+h*dc.reshape(C.shape))*2**40)/2**40;a=work.price(cand);b=hold.price(cand);aw=maxima(a);bh=maxima(b)
-            signs=f.w.f.signed(a[2]);sg=f.w.f.signed(b[2]);trials.append([h,*aw,*bh,*signs,*sg])
+            signs=f.signed17(a[2]);sg=f.signed17(b[2]);trials.append([h,*aw,*bh,*signs,*sg])
             if min(*signs,*sg)<.30035:continue
             if geom:
                 if max(aw[0],bh[0])<=mc and max(aw[1:].max(),bh[1:].max())<max(old[1:].max(),eye[1:].max())-5e-7:hit=True
@@ -200,10 +204,11 @@ def main():
     spec={k:np.asarray(v) for k,v in zip(('kind','center','direction','quadratic_axis','width','axis'),zip(*f.pc))}
     np.savez_compressed(out/'real_area_normalized_bounded_torus_with_fixed_curvature_compatible_intrinsic_tensor.npz',time=f.kt,control=C,
         target=f.log,reference_B=f.B,independent=c[0],feet=c[1],period_and_character=A,full_zero=b[0],**spec)
-    result=dict(target_shape=f.tshape,target_whole_curvature_certificate=f.cert,reference_area_inspections=f.areaR,steps=history,
+    result=dict(target_shape=f.tshape,binary_reference_target_curvature_certificate=f.cert,binary_reference_area=f.reference_binary_area,
+        target_curvature_transfer='multiply reference Gaussian curvature by reference_binary_area/true_A0 for the exact-area target',reference_area_inspections=f.areaR,steps=history,
         working_parent=maxima(start).tolist(),held_parent=maxima(hs).tolist(),independent_parent=maxima(b).tolist(),independent_final=maxima(c).tolist(),
         independent_area_normalizing_factors=[float(c[0][:,1].min()),float(c[0][:,1].max()),float(c[0][-1,1])],
-        measured_signed_at_terminal=f.w.f.signed(c[2]).tolist(),registered_initial_diameter=CAP,measured_period_character_area_spread=np.ptp(A[:,1:],axis=0).tolist(),
+        measured_signed_at_terminal=f.signed17(c[2]).tolist(),registered_initial_diameter=CAP,measured_period_character_area_spread=np.ptp(A[:,1:],axis=0).tolist(),
         true_area_law='Y_t=sqrt(A_0/A_raw,t) X_raw,t, h=(A_0/area(h_raw)) h_raw; numerical fields use separately measured area factors',
         finite_independent_sites=len(final.nodes[0].q),finite_independent_times=len(c[0]))
     report(out,'simultaneous_normalized_area_target_tube_period_and_full_registered_metric_return.json',result)
