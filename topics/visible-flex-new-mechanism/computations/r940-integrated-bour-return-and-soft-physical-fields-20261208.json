@@ -1,5 +1,5 @@
 {
-  "entry": "all_released_actual_normalized_physical_worlds.py",
+  "entry": "fixed_anchor_sets_on_actual_equal_area_torus.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -977,45 +977,17 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_whole_initial_torus_shape_to_raise_its_area_per_squared_diameter_and_transfer_verified_raw_radii_to_the_equal_area_tail.py",
       "c5afacdef3d67a2dbe0a142af41c50378db057e1"
     ],
-    "integrated_area_bernstein_movie.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_whole_area_of_every_intermediate_torus_on_all_quintic_time_intervals_with_three_quadratic_area_vectors.py",
-      "95876f28c071f0c7aeeb166cf53044815f5c51e9"
-    ],
-    "verify_changed_exact_area_prefix.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_the_only_eight_changed_intervals_of_the_exactly_equal_area_torus_after_replacing_its_initial_world_surface.py",
-      "97067a0bb8cf58768fa803e828adae58a5ee36ef"
-    ],
-    "all_world_modes_at_released_start.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_integrate_all_periodic_world_modes_of_the_released_initial_equal_area_carrier_toward_its_actual_fixed_initial_metric.py",
-      "2603ee498b4127e1df3c63da0f98c5ef1a386e82"
-    ],
-    "fit_changed_start_positive_common_tensor.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_one_global_positive_tensor_to_every_complete_material_gram_on_the_new_exact_area_thick_torus_and_its_actual_world_step.py",
-      "d4f2fcf4144b656b3269d667ef8381ad5795b6e2"
-    ],
-    "both_positive_material_shears_and_shared_tensor.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_complete_released_start_equal_area_movie_by_two_positive_material_shears_and_refit_one_global_metric.py",
-      "c56f8a63abb46b77afc32480cbaba90d95c5dc7d"
-    ],
-    "all_released_actual_normalized_physical_worlds.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_every_physical_time_including_the_initial_surface_under_one_equal_area_metric_and_preserve_the_two_actual_material_shears.py",
-      "c909a697fc5a065183ce882f36863832ebc8ae9c"
+    "fixed_anchor_sets_on_actual_equal_area_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_actual_sparse_material_anchors_for_a_point_and_tangent_fixed_area_registration_of_the_whole_thick_equal_area_torus.py",
+      "51460738a697fe4b5d0c5d62f17457f91328c2d5"
     ]
   },
   "previous": [
-    16305171570,
-    "e520e23f6ef45a4f4af1e7d536a32f812a8fa5e3a4be2af2fb13d2c10d84f611"
+    16301719874,
+    "739c583858d4d0fca08d70b26d666cafd35fb48ff5346de80e76287db576b621"
   ],
-  "subject": "Joint entire torus physical step under exact area normalization preserving the actual registered shears, with free initial and terminal world, fixed signed-scale comparison tensor and true new diameter",
+  "subject": "Directed sparse marked motion and concrete disjoint correcting neighborhoods on the certified fifth-start exactly equal area torus",
   "additional_previous": [
-    [
-      16303476900,
-      "17b2f1addc19e6d4bc08fc8df97993a0490ae2d1bf0f4530becf6c1f43d43352"
-    ],
-    [
-      16301719874,
-      "739c583858d4d0fca08d70b26d666cafd35fb48ff5346de80e76287db576b621"
-    ],
     [
       16297495332,
       "2098aa87949c794d883dd8aff0223b634a80ad6c255c6b1ce60439a2f6175221"
