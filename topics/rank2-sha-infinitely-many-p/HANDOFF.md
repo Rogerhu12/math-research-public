@@ -33,3 +33,9 @@
 显式双覆盖Y→(P¹)^5的顶乘法形式上同调给L_Y(T)=Σd_m⁵T^m/m，d_{6j+1}=binom(3j,j)225^j，与原Néron log逐项校准，并与Hecke l₅在两种约化型均严格整同参。D₁⋯D₅的真实线性heat作用在全部好位整，准确产生四重平滑原H；它不是derivation，参数的秩5超几何方程也不冒充H的方程。有限部给固定K=−675/(xy)与准确非零平支augmentation。四次Borel虽改善复增长，在每个大ordinary p的p+4次已有准确−5赋值，普通半径恰p^{-5/(p−1)}；复格σ²清极另含未代数化的weight5周期。故仍须对原四次除法证明新增分母素数无穷。[完整证明](results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md)。
 
 实际同步：2026-12-09 14:07:56 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d29969437809369ddbf002fb0cf601b8ba8dcb2a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540：全部普通层原质量的同一固定椭圆函数
+
+对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:07:58 UTC，Actions run 48320095550 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9d15709d9c2909a9de6c1dad6260aa3461920e0**；相对前次已读提交，根 README 与本课题 README diff 均为空。

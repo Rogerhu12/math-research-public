@@ -39,3 +39,7 @@
 2026-12-09 14:07:53 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1538补证：原Hankel矩阵的实际非零、临界高度和普通完整块。对原648点函数区分a_n与n!a_n两套真Hankel。后者在线性大shift由Laguerre Gram及真实Euler余项证明非零；前者由完整理想格Vandermonde给−3m(s+m)log m，恰抵普通半密度的阶乘分母首项。计入全部factorial carries后，逐项四阶content相较二阶带来的总改进仅O(m^{3/2})。更强，m=kp,s=Cp时真大矩阵模p分块公式以两个固定小Hankel给准确阶乘界，k可任意大固定；非trivial角分量不能被原四阶零删除。仍须剩余块的真实相消或另一全局输入。完整源稿已逐字收录正式证明。
 
 2026-12-09 14:07:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1539补证：真实五维顶形式群、原微分作用与Borel首分母。显式双覆盖Y→(P¹)^5的顶乘法形式上同调给L_Y(T)=Σd_m⁵T^m/m，d_{6j+1}=binom(3j,j)225^j，与原Néron log逐项校准，并与Hecke l₅在两种约化型均严格整同参。D₁⋯D₅的真实线性heat作用在全部好位整，准确产生四重平滑原H；它不是derivation，参数的秩5超几何方程也不冒充H的方程。有限部给固定K=−675/(xy)与准确非零平支augmentation。四次Borel虽改善复增长，在每个大ordinary p的p+4次已有准确−5赋值，普通半径恰p^{-5/(p−1)}；复格σ²清极另含未代数化的weight5周期。故仍须对原四次除法证明新增分母素数无穷。完整源稿已逐字收录正式证明。
+
+2026-12-09 14:07:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1540。对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 14:07:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
