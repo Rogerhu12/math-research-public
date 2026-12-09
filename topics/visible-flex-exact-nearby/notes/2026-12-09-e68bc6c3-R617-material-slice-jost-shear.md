@@ -121,3 +121,21 @@ The complete Duhamel difference costs at most \(e^{\int\|G_{\rm reg}\|}(e^{.0000
 On 4,747,704 closed boxes at common optical time \(\int\sup(|\beta|,|\gamma|,|R|)<(.000373122,.000073574,.046495)\). The 355..170000 Galerkin generator costs .025199923. On the infinite 355 exterior the direct Lipschitz bound is 64.447302. The \(dx/(2\pi)\)-normalized variations \(<.15435585,.04935787\) include third-derivative tilt components .154355738 and .049357751, giving 1.177489 by the half-order variation estimate.
 
 [Common-time calculation and tables](https://github.com/Rogerhu12/math-research-public/actions/runs/48209609388) (artifact 16238914066, NPZ SHA-256 9dacf1a625fe3d4e8e773246fe533735cfa4b696d44350d300497be5b1e209d6) · [Variation calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48211417280) (16241925074, NPZ 6f154985ab84e1e509dcdd144428dc63b5f885e5f31aa79b03436a788d0e2efb) · [Half-order multiplier estimate](2026-12-09-e68bc6c3-R617-variation-priced-half-order-multipliers.md).
+
+
+## The entire same-foot first insertion with both exterior halfweights
+
+Take a characteristic direction \(\sigma=\rho\,\operatorname{sgn}(j)\), assigning \(j=0\) to positive angular sign. Its two component groups have the same phase coordinate \(u=x+3\sigma f\). For an input \(n\) and a test \(m\) in this family the sum of the two temporal plane derivatives in the form above is \(i3\sigma(n-m)\). Hence the actual potential and both phase derivatives can be paired without any largest frequency: integrate \(-3\sigma(\mu/u')\partial_x e^{i(n-m)u}\) over the full periodic circle, retaining the derivative of both amplitudes. Since \(1-3\sigma f_x/u'=1/u'\), the resulting form has scalar multiplier
+\[
+ \ell R_0+b^2/A+3\sigma(\mu/u')_x
+\]
+and amplitude-derivative multiplier \(-\mu/u'\) applied to
+\(\overline{\partial_s a_m}a_n+\bar a_m\partial_s a_n\). The cutoff atoms are already included in \(S_0\). For a first variation linear in the added third derivative omit \(b^2/A\); the same upper bound applies by its absolute construction. The free coefficient forms of the original and sheared first variations agree on the full interval because the change of conormal vanishes at both ends.
+
+Here \(\int\sup|(\mu/u')_x|\le B'_0/.754+278.841 B_0<2.071414\,10^{-7}\). For one foot the two angular groups cost a factor two on the bilinear form. The two distinct foot blocks are orthogonal in the four-sign coefficient space, including the stated zero-order convention. With both free-wave halfweights \(\mathcal D_j^{1/2}=\sqrt{1+|3j|}\) and both endpoint Gamma matrices, the direct-sum bound is therefore
+\[
+ 2\sqrt3\,\sup_{|j|\ge L}\frac{1+|3j|}{W_j}
+ \left[L_0^2(S_0+3\cdot2.071414\,10^{-7})
+        +2L_0L_1B_1/.754\right].
+\]
+Using the separately rounded inputs above gives **.000097830** for all orders, **.000030846** for \(L=355\) and **.000030817** for \(L=170000\). For the first bound use \(1/.63\); for \(L>0\) use \((1+3L)/(6L)\). These are bounds for the term with equal foot selectors on the two sides of this insertion, followed by the two genuine endpoint transforms. Opposite-foot entries, the R548 left operator and combinations with other insertions retain their own prices. The smaller final R518 weights \(1+|j|\), or \(|j|\) on a positive Hardy block, are consequently covered. Any subsequent matching-row multiplier, including the R518 factor \(2e^{-imS}\) where that normalization is used, must still be applied. The unitary temporal sign of the Hamiltonian is \(\rho\), which also depends on the angular sign inside either foot.
