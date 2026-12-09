@@ -36,11 +36,17 @@ root完整actual包5af54788（36446B）、proof及script已读；直接核Mieda 
 
 在同2维W=(G,Glog)，两指定target rows为(0,c_pD137/2)、(0,c_pD73/2)。同参考row为(C0,R)，其slot T_l row为(0,b_l C0)，C0=12(1+1/p)wθ非零，b_l=2ξ(π)log(π/barπ)每p非零。参考两row独立，targets却仍可都零；没有把非零参考cup当原D。proper投影用同一Banach空间的真U迭代、uniform qnorm及谱隙，而非有限Fourier窗口的连续性。root实际21408B全文已读；Tunnell原页由contributor核，root核归一及完整整数公式，未冒称工具未显示的扫描页已视觉读。原infinitude仍开。
 
+## R232：共同整Hecke操作、真dagger原函数与固定Gaussian数列
+
+[完整证明及复核](results/R57-two-hundred-thirty-second-supplement-simultaneous-integral-hecke-operations-on-the-angular-tangent-and-the-two-coleman-primitives.md)。归一W°=Z_pG+Z_pGlog/log(gp)为饱和q整格；两个真实good Gaussian素数和CRT可在任有限研究prime窗口、指定精度同时实现任意nilpotent系数，good Hecke闭包为各Z_p[J]的积。每p只取229选中的一个t，三分支不是独立坐标。该J被两原target严格杀掉，参考unit校准不迫原D非零。
+
+p L_d在(G,G#)的真整坐标为(0,−24εD)。pE V_d−pL_d f先由实际Coleman quotient证明有dagger primitive，再用每n的O(p^r)余项证明cusp系数整；未把形式整性当overconvergence。若原D非零，未修正原函数在p^(2k)的价最终恰v_p(D)−k。固定Qi Poincaré seed和全Hecke gcd项给单Y norm-one数列Z_d,t(n)；在p|n精确读log[Z(n)/Z(n/p²)]，全深congruence等价原D0。未外推一般p∤n，未得有限代数connection或跨pNV。root全文actual17562B读。
+
 ## 来源74、规则和当前同步
 
 [source74完整记录](notes/source-sync74-and-the-original-cm-divisor-and-signed-periods-20261209.md)。public完整目录105项/104会话；103旧会话中仅本会变，102旧外会同。新增7d已在73后全文读H/R1，当前H不变。private22项仅484/957变，两新H全文读。母当前H与新pre1542-supplement归档全文读；1542同原系数height gap仍缺独立下界，1543 fixed-point塔仍缺denominator/Fitting桥，1544实际复second period非零尚非原p-adic NV。未冒称所有linked proofs读完。
 
-九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
+九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032；229已2b8808c8/comment7557325895。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
 
 - public_read_commit: 5fe3cfdf38e90c30e13cfa153b07b93e10208ceb
 - public_pull_observed_utc: 2026-12-09 15:32:19 UTC
@@ -54,6 +60,6 @@ source74 run48337250386/job148421577359实际sparse partial clone和literal pull
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立即重建，H<10KB/open<30KB/每件<100KB/log≤四内容行。全部draft先保留再写入，不换身份或端点绕限流。
 
-- api_fallback_checked_commit: d6d75fa0d70c24f93b8cd7a2ac7bae319a1a8c48
-- api_fallback_checked_utc: 2026-12-09 16:02:49 UTC
+- api_fallback_checked_commit: 2649ca711de90d60f31f7a83214e6be5b8c784c1
+- api_fallback_checked_utc: 2026-12-09 16:07:17 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

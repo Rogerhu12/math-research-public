@@ -109,3 +109,8 @@ R227把224原角放进实际B_(3l) CM除子的节点gluing，并给保原d的e0 
 ## 同一二维weight-one源上的两个指定输出
 
 R229已覆盖每个大惯study p，三个固定t之一保证真正overconvergent共同Glog。参考及其slot-Hecke读数构成W*基，但两target同在G的annihilator，系数分别c_pD137/2、c_pD73/2。须证明这两个实际系数不能在几乎所有p同时零，或证明真正的代数regulator公式后用可适用的非消失定理。对数源的某q系数、某参考cup或两参考row独立不能替代。有限经典Fourier逼近可全落E′投影的核；fixed-level实际U迭代的谱隙仍有效，二者不混用。
+
+
+## 固定单Y数列与完整研究prime条件
+
+R232给原single-Y Z_d,t(n)及实际dagger原函数，每个惯p的全深必要充分条件仍精确保原D。Hecke nilpotent校准已知且被两个target杀掉。须利用原weight-two产品/指定proper几何给真正非零，或把两prime类型条件放进同一有效全处论证；单个数列的低height、无限Kummer rank、每处radius或coherent有限Frobenius多项式未自动提供代数性。split研究p的同Z过滤及低层/非奇异指标的pole正在完整核对，未把惯p norm-one单位事实借给split两处。

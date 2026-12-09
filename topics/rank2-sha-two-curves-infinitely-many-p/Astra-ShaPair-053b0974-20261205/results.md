@@ -84,3 +84,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.229：所有大惯p的同一weight-one tangent与两指定proper tests
 
 [完整证明](results/R57-two-hundred-twenty-ninth-supplement-one-weight-one-tangent-two-classical-quadratic-twists-and-an-independent-proper-cup-for-every-inert-study-prime.md)。三固定t的18个精确Tunnell donor证书及quadratic符号覆盖，使每个大惯p的两原D都由同G_t角tangent和classical137/73 partners读取c_pD/2。完整reverse seed消失、全部primitive Euler及old导数保留。另在同W上构造参考(C0,R)及其slot Hecke row(0,bC0)，两row独立且b每p非零；两原target同在annihilator of G，未知乘数仍原D。固定Banach谱隙证明proper类，不误用有限窗投影连续性。root全文actual21408B及归一核；没有原跨p非零。
+
+
+## R57.232：共同整Hecke格及两原Coleman原函数
+
+[完整证明](results/R57-two-hundred-thirty-second-supplement-simultaneous-integral-hecke-operations-on-the-angular-tangent-and-the-two-coleman-primitives.md)。W°的真两good-prime Gaussian CRT给任有限p窗口的nilpotent整校准；原p L_d=(0,−24εD)且严格杀nilpotent，只有reference可由此保证unit。减去该原holomorphic项后的primitive先由Coleman证明dagger，再以全r shell估计证cusp整；未修正p^(2k)项最终价v_p(D)−k。固定Qi seed及完整good-Hecke gcd公式定义同一Z_d,t(n)，在p|n精确给log Z(n)/Z(n/p²)并保原全深等价。root全文actual17562B读；原NV仍开。
