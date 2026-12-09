@@ -404,3 +404,5 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 ## 2026-12-09 05:59 UTC — 第51物/84层真实返回
 
 48231662050/J148056740634/art16254266334，源ff3cd632、有效cfg a042c2c6。实际五新联合步，配对d0e15aa1/85df7ac7、state2350418e；D9.508514630495597/r.9508514630495598。409560旧bank焦.999471过，1098768独立Gram.12198827、焦1.00240594仍失败；永久25304旧拒试足保留，实际选31872。第六锥MaxTime后全8α的Gram均不降，整方向拒掉；全部科学3642.646秒。完整[实际回执](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)，无全管/1ppm声明。后继48238514602已实际只从此配对进入新+.1ΔD科学，没有重旧方向。首次提交在main移动时CAS未生效，重新取main及README后按同一非force流程重接。
+
+- 2026-12-09 05:56 UTC. On physical successor 48234142864 the 71 newly selected material arcs passed all three curvature/length and normal-rotation node tests. Run 48239569813, artifact 16253607419. [Result](results/R940-one-short-material-arc-bounds-both-endpoint-rolling-balls-on-the-actual-selected-torus.md).

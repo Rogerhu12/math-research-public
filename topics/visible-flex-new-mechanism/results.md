@@ -52,3 +52,5 @@
 - [整个真Cauchy硬区的直径界](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)：只用V标架列得位置预算Mλ²z⁴/12，再接真实腰全角半径；新缓存核验待回，不当作自由外帽或当前舍入物的直径/管证。
 
 - [实际51物/84层](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)：五新步，原bank焦通过，1098768独立点Gram.12198827/焦1.00240594仍失败；末方向因完整Gram不降拒掉，后继只续同一新配对。
+
+- [True short material arcs for both endpoint balls on the selected torus](results/R940-one-short-material-arc-bounds-both-endpoint-rolling-balls-on-the-actual-selected-torus.md). The three path choices pass on 33 nodes for each of 71 selected pairs. Native 48239569813.
