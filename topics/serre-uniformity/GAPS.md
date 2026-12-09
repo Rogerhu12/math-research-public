@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_rough_divisor_packet-4f6aa6c5b0d6.md](notes/2026-12-08-GAPS-before-mordell_rough_divisor_packet-4f6aa6c5b0d6.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_mestre_tamagawa_unit-240f144ee467.md](notes/2026-12-08-GAPS-before-original_mestre_tamagawa_unit-240f144ee467.md)；未付量词均保留。
 
-[全部rough约数的有限类](results/R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour.md)：原四条同一r,p的h全部primary约数模I至多72ℓ类（inert于Q(ζ)时24ℓ），得带重support及最大因子界；t>2√3(Nh)^{1/4}时τ(Nh)≤2K。仍无原t的统一下界或index上界，孤立p和任大r/p保留。
+[Tamagawa单位伴随族](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)：固定K的两严格饱和点可令CχK所有pole非裂，从而全有限Tamagawa与N_K互素；若analytic rank≤1则有限Sha含(Z/N_K)²。J>1728可分别强制两root号。仍未在此受限族证明低analytic rank或小Sha，原完成量词未闭合。
 
 ## 2. 仍须证明的原命题
 

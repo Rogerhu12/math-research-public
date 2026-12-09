@@ -15,3 +15,15 @@
 本次实际同步：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_mestre_tamagawa_unit
+
+**R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank**（已证明）：[完整证明](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)。固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。
+
+根及global分别全读冻结稿72b0dfa77c9caa1219e402b5f6fc4dd9558f04df；根修正为固定K的实际层严格，补独立记号及旧两点论证接口。核 nodal split号=(2(t²+1)/q)、excluded roots计数、Gaussian带角度CRT、新ram素高度下界及Cassels–Tate配对。Rohrlich1996原PDF根亲读Prop8(i) p332（good base的quadratic twist root=detχ(−1)），与实符号/有限同squareclass比值公式相合。未证明所选族中analytic rank≤1存在。
+
+本次实际同步：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+写入拒绝后的最新规则回执：run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变；QUEUE无变，本课题仍为本会话进行中。 保留本条完整内容，按最新父提交重建后重推。

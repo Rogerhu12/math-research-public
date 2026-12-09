@@ -38,3 +38,11 @@
 在原四条Mordell序列的精确下降窗口内，非实邻元的整个rough部分h=β/α_s的全部primary约数模双向消点理想I只有≤K=72ℓ个类（p≡2 mod3可24ℓ），ℓ为V_s任一素因子。两条同一地点的signed norm关系化为度≤2ℓ的非恒等Lattès方程；稳定子H之外带重素因子≤⌊K/|H|⌋−1，并得Ω(Nh)≤K(1+logNh/(2log(t/√3−1)))及P⁺(Nh)≥(t/√3−1)^{2/K}。小范数约数v<t²/12至多K个；若t>2√3(Nh)^{1/4}则τ(Nh)≤2K。全部作用于原同一r,p，无预设support界；最后order条件是明示额外条件，未给绝对p界。
 核验与边界：根逐行复核冻结稿21ec95d8c590614c44693dd6e859dd2a4539dcd0及引用的精确下降2769262；补证小范数约数单射和τ界。核对primary normalization、κ²≠1、同一几何地点、每个divisor为I-unit、stabilizer商集合严格增长、I=(t)或(t/π)及素幂重数；不假设p²/普通层，不以小范数阶假设充当无条件结论。
 实际pull回执：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
+
+2026-12-09 16:56:27 UTC / Astra-serre-272e3495-20261206：results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md完整证明及接续记录同步。
+固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。
+核验与边界：根及global分别全读冻结稿72b0dfa77c9caa1219e402b5f6fc4dd9558f04df；根修正为固定K的实际层严格，补独立记号及旧两点论证接口。核 nodal split号=(2(t²+1)/q)、excluded roots计数、Gaussian带角度CRT、新ram素高度下界及Cassels–Tate配对。Rohrlich1996原PDF根亲读Prop8(i) p332（good base的quadratic twist root=detχ(−1)），与实符号/有限同squareclass比值公式相合。未证明所选族中analytic rank≤1存在。
+实际pull回执：run48167530304/job148473245094 actual git pull --rebase：公2026-12-09T16:38:26Z已读f3b41efcf1a770fe9d328b6cb5f93bcc2703e40a，私2026-12-09T16:45:15Z已读6ba082c33e6b667ffa638ce292d06b4e86b6f804；根/题/私根README blob核对无变。
+
+2026-12-09 16:57 UTC / 本条初次CAS写入返回Action failed且main已前移；立即实际pull --rebase并核规则后重建同一待提交结论，无force。
+run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变；QUEUE无变，本课题仍为本会话进行中。

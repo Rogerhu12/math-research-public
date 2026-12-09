@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank**（已证明）：[完整证明](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)。固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。
+
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-08-before-mordell_rough_divisor_packet-27c989ff4602.md](results-archive-2026-12-08-before-mordell_rough_divisor_packet-27c989ff4602.md)；旧结论不重计，按需要读取对应证明。
 
 - **R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour**（已证明）：[完整证明](results/R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour.md)。在原四条Mordell序列的精确下降窗口内，非实邻元的整个rough部分h=β/α_s的全部primary约数模双向消点理想I只有≤K=72ℓ个类（p≡2 mod3可24ℓ），ℓ为V_s任一素因子。两条同一地点的signed norm关系化为度≤2ℓ的非恒等Lattès方程；稳定子H之外带重素因子≤⌊K/|H|⌋−1，并得Ω(Nh)≤K(1+logNh/(2log(t/√3−1)))及P⁺(Nh)≥(t/√3−1)^{2/K}。小范数约数v<t²/12至多K个；若t>2√3(Nh)^{1/4}则τ(Nh)≤2K。全部作用于原同一r,p，无预设support界；最后order条件是明示额外条件，未给绝对p界。
