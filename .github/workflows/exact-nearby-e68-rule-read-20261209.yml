@@ -1,0 +1,42 @@
+name: Exact nearby independent actual rule pull
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-rule-read-20261209.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Actual partial pull and check both applicable rule files
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          out={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'partial':subprocess.check_output(['git','config','--get','remote.origin.partialclonefilter'],text=True).strip()}
+          for key,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              new=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              out[key]=new
+              if new!=old:
+                  subprocess.run(['git','diff',old,new],check=False)
+                  raise SystemExit('Read and apply the changed applicable README before resuming science')
+          print('E68_FRESH_ACTUAL_PULL',json.dumps(out,sort_keys=True),flush=True)
+          open('actual-rule-pull.json','w').write(json.dumps(out,sort_keys=True)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-rule-pull-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-rule-pull.json
+          retention-days: 7
