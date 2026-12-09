@@ -1,5 +1,5 @@
 {
-  "entry": "whole_ambient_transfer_geometry.py",
+  "entry": "finite_contact_gauged_movie.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -837,20 +837,16 @@
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_final_world_and_the_interior_parallel_tori_against_their_actual_harmonic_periods_spectral_strain_and_two_rolling_spheres.py",
       "a37cc089ddc6baa46a85004e468ecb9a0e4605e3"
     ],
-    "true_changed_terminal_and_parallel_motion.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_terminal_area_and_signed_mean_curvature_of_the_changed_world_and_both_marked_motions_after_its_normal_parallel_repair.py",
-      "275a392c27f6ab09809790e5c94af0e51d4b7f33"
-    ],
-    "whole_ambient_transfer_geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_prove_uniform_embeddedness_and_a_rigorous_lower_reach_for_the_current_parallel_and_terminal_world_controls_then_price_all_larger_terminal_scales.py",
-      "4fa7caa2cc29780a4f61ea29f664c364452a3d99"
+    "finite_contact_gauged_movie.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_the_full_spectral_gram_and_dirichlet_periods_after_an_actual_continuous_rolling_scale_and_local_attenuation_of_the_terminal_world.py",
+      "2013b4a5b16f50e68019fec5a25986c91395aa38"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "Uniform phase-signed derivative matrices on the true ambient supports, actual 208-piece area ceiling, all stored endpoint expansion witnesses",
+  "subject": "Price a new all-time local world attenuation plus an explicitly evaluable positive rolling scale on a fixed full material bank, with the same true product target and both period tests",
   "additional_previous": [
     [
       16261019652,
@@ -897,24 +893,8 @@
       "8829c8b7e8a08e95a6c6d1b46b2e3db74327cb92a3a71369360d3bf7f6b75c10"
     ],
     [
-      16272305851,
-      "0572e7899d2ba3f9a9d081d2342c3735b29515a8abd90ec1648283da7f7bf489"
-    ],
-    [
       16271251726,
       "4d632f17cdc8982eebc6f1aa990687a54cdd72fbf7669550a26f96c217c69b32"
-    ],
-    [
-      16264536422,
-      "9cb205e405591320c3e2db5fb1fe4b174015d87bcf6ebd234511adbf2f6eda0f"
-    ],
-    [
-      16263787099,
-      "45c75e8b149e71ed0baba55bc3dda99f118d55415513bcb16ce39edcb133621d"
-    ],
-    [
-      16265117650,
-      "9130ee5e849685b1cf9b728747d80b6da15c1612f6be5e41f5f451e36b6133ba"
     ]
   ],
   "restore_members": [
@@ -930,9 +910,6 @@
     "time_localized_ambient_second_jet_controls_on_the_actual_area_normalized_parallel_torus.npz",
     "globally_positive_area_normalized_product_metric_on_the_actual_compact_world_torus.npz",
     "actual_five_time_anchored_full_material_charts_on_the_compact_world_torus_and_its_fixed_product_metric.npz",
-    "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
-    "terminal-full-physical-gauss-energy-integrals.txt",
-    "full_changed_world_and_marked_periods_with_independent_compact_terminal_moves.npz",
-    "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json"
+    "full_changed_world_and_marked_periods_with_independent_compact_terminal_moves.npz"
   ]
 }
