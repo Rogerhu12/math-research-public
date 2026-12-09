@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：pencil_scope
+
+**2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range**（已证明）：[完整证明](notes/2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range.md)。路线范围核定，不新增原p排除：在p1(9)的三条指定Mordell曲线上，局部三次剩余矩阵为A+jB，三个Selmer维数总和≤Σ(3n−2rankB)。原无理2线强真实Cardano类非零，R15又使S全为pole，故该类同时落入三Selmer；W+时上式右侧已恒≥6，只用负pole阶而不需p深度。所提single-split、imaginary h₃=0范围更被原E[2]/T的未分歧C₃与Scholz预先排空。此前all-inert W+也已被原非挠discriminant点排空。保留精确矩阵，撤回把空条件计为新首层消费者的解释。
+
+完整核算三eigenspace线性代数、Cardano非零及true pole局地cube，只使用已登记R15/Lemos输入。Várilly-Alvarado Lem4.1/Prop4.3主源逐条核对，未借用其有条件density定理；ordinary C₃支在2/3/p逐项审定。
+
+本次实际同步：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

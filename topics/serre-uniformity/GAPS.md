@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-pencil_scope.md](notes/2026-12-08-GAPS-before-pencil_scope.md)；未付量词均保留。
+
 **R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。取原不变量点R=(c₄,c₆)于B:y²=x³−1728Δ，任实际K、任rank。own cubic或δ3/9接触深度k_p≥h_p时，同一R在Q_p可被p^k除、在全部原pole可任意p除。若其全球p除指数为t_p，实际CM域L=M(B[p^l])的普通类群杀去p及全部pole类后，等变满射B[p^max(0,l−t_p)]；同时H+C≥p^(2t_p)(logp−C)。已知¼-height的任一真分支迫t_p=0，故首层即需p²类数及指定完整模，所有l≤k_p无损。任多接触素共享R，缺类群商强乘积平方高度成本。p8秩一支的域仅依p,j,l；未证明这些类群商普遍消失。
 
 **R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。
@@ -27,22 +29,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole**（已证明）：[完整证明](results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md)。同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
 
 **R2119-the-full-height-at-either-specified-rational-mordell-target**（已证明）：[完整证明](results/R2119-the-full-height-at-either-specified-rational-mordell-target.md)。任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
-
-**R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-two-dyadic-selmer-lines-in-the-common-cubic-field-of-the-specified-mordell-targets.md)。对真实p≡2,4,5,7(9)的两指定width靶，参数b=2p^jJ^e与b^−1确互逆（s3s6=(2p)^3），故两2-Selmer共嵌移动F=Q∛b。若3∤v2b、b非Q3立方、原D3/D6的奇素支持并集每素在F仅一处，则所有Selmer理想赋值偶。hF奇时只剩同一正unit线，若其2处平凡便造普通class二商，故非平凡。实证dyadic model i=1/2/4/5的Kummer像各是阶2线，depth1与depth5不同；两行指标c3≠c6时一指定靶必Sel2=0。因此hF偶或log denJ≤L(p)，odd hF还给非整原深度1及全实际N/p<(p−1)/2。原v2J=0、J3mod4自动给两线不同，覆盖p1/2mod3：p1支只测试d2，完全不界K；原v2J=9、p2/5mod9亦自动不同，保留p3mod4。移动J立方类和D支持可无界；hF偶、多处分裂、3处立方、整J及首层小分母仍未排。
-
-**R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets**（已证明）：[完整证明](results/R2119-cube-sum-and-two-selmer-obstructions-on-the-specified-rational-mordell-targets.md)。在同一真实p≡2(3)原输入上消费指定Q靶：p≡2,5(9)、δ=d2dK∈{1,−3}、[J]3∈{2,4,12}时，Cai–Shu–Tian与Pépin–Lucas–Sylvester的准确反向指数给rank0。另对width6/3真实参数表，b立方类2或4、D分别取原δ或dK；若D每个素因在F=Q∛2只有一处，b=2要求D偶或1mod4，b=4要求D奇，则手证Sel2(A_b^(D))=0。F的h=1、norm迫所有理想赋值偶、正unit仅一类，8个mod4余数及4个unit余数排该类，含2/3、任符号D和分母；D可有无界多个合格素因，未固定K或class number。母定理给log denJ≤L(p)=p(p−1)/2·log[p(p+1)/(p−1)]，故非整原二层全排；同一曲线任不同K的全部已达层N还满足N/p<(p−1)/2，固定三cube类支强化为(p−1)/12。符合判据的p是唯一最大异常素，但p本身、整J和首层小分母仍未统一排除。
-
-**R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half**（已证明）：[完整证明](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)。对同一真实负平方原half，将m取任意不同Cartan域的全部实际p^g子层乘积：原J=−432(u/v−v/u)²给2m|vq(uv)，故同一a,X,Y,N仍存在，真pole只需q²≡1(modm)。旧768两格全GQ共同marked4模及全域二次差异给精确trdiff/8=b(l+xy)+cy+c′x；固定1033与241的8扭class又在两个quadratic都split处强sf字符裂。四Dirichlet因子Burgess双hyperbola与三窗口唯一ideal分解，显式删除所有2^ω(m)根类及m因子，得sf(X),sf(Y)≥C m^(4+c)，nonsquare分支常数有效；square支用已付DG有限故总常数可无效。同法把a的有效8+c扩至混合域全m，遂sf(ab)≫m^(16+c′)。原单p的3|N分块再得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)。每层均真实已达，未把共同幂当作新Galois层；任大N及sf支撑仍未排，G1/G3未完成。
-
-**R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target**（已证明）：[完整证明](results/R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target.md)。完整补齐packet的原输入scope审计，而非新增Serre排除：复用R15§5的dyadic三整除，原A16m³全部应用为空；任noncube真实good-p靶的任何level有b_X≥(p−1)/6，故全部p>37不入p>4b_X²谱门。cube b下任有OK-units conductor-one顶点的definite transfer因全quadtwist导子指数偶、Tunnell–Saito和R15排3ram，只能D_B=2且K ram2；genus要求A在ramK全good因而无cube输入。hK1仅Qi/√−2，实际非同k2及旧R1325/R1327给D2≫p^(12/5+η)；所有非乘积level的投影指数相乘，D2≤288p^ν b_X，ν=0/1对应原/p*，所以cube小mass仅有界p（常数可无效）。任固定K同样有界；变化K异符支须b_X rad(DK)≫p^(12/5+η−ν)，未界变化D。一般integer period、独立rank0缺角色与Gaussian条件二层定理保留；四CM E[6p]和全G1仍开。
-
-**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。在同一原half、同一signed F=Q(√εa)及真实已达共同指数m上，将sf(a)的8−δ无效下界加强为有效绝对C,c>0的sf(a)≥C m^(8+c)。共同marked四扭模中97的Frob=I+2E12给固定正密度β=+1类，非裂λ须q≥4m²；实际bad primes逐个用q≡±1(modm)删去。对非负A=1*(βλ)及有号B=β*λ，cube-free Burgess与固定β hyperbola给有效B(x)=o(x/logx)。三不交prime窗口和u≤x^θ使分解唯一，正计数增益log(1/θ)压过负项，固定域有效Chebotarev含例外实零界，无Siegel下界。全部常数可计算；仍仅为移动sf(a)下界，不把大端点或绝对p界说成完成。
-
-此前完整页面保存在[2026-12-08-GAPS-before-packet.md](notes/2026-12-08-GAPS-before-packet.md)；未付量词均保留。
-
-**R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index**（已证明）：[完整证明](results/R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index.md)。条件性完整packet、fixed split段线性独立与true genus-kernel聚合仍有效；但真实范围现已核完整：noncube任level质量b_X≥(p−1)/6，p>4b_X²对全p>37皆不成立；A16m³原/扭应用在2处为空。cube conductor-one transfer强D_B=2、K ram2，故genus的ramK全good条件无任何cube输入；hK1仅Qi/√−2，旧超二次D2下界与全部非乘积level费用令原及p*twist小mass只覆盖有界p。任固定K亦有界，而变化K允许rad(DK)增长。因此不再把这些谱门算作新的无界原输入排除；一般条件恒等式与独立rank0消费者保留，全Serre与四CM比较未解。完整scope证明见dyadic-cube-class-and-actual-level-cost正式页。
-
-**R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction**（已证明，覆盖范围已纠正）：[完整证明](results/R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction.md)。Gaussian sharp本体保留：真attained r^a、δ3/9先排m=v_r(J−1728)/2=1/2，得a≤⌊m⌋，原有限群同构的primitive精度恰m−b+r/(r²−1)，同一char0 minor在全r位给G_(r^a)(m−a+r/(r²−1))logr≤h(J)/12+C0+log(d+h(J)+20)，故完整h(J)≥(3/(2√2)−η)r^a logr。实际B^(p*)若K同源独立秩零good p靶，β缺失的上界系数1/4与此比较，对有效绝对p0以上排第二层并含整J。曾列A16例因2处cube class不能是实际靶，已从应用中撤回；一般秩零条件与局地精度证明不依赖该例。首层及任变靶仍未全排。
 
 ## 2. 仍须证明的原命题
 
@@ -71,6 +57,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 3. 路线判断与登记边界
+
+**2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range**（已证明）：[完整证明](notes/2026-12-09-the-cubic-residue-pencil-and-its-empty-original-exclusion-range.md)。路线范围核定，不新增原p排除：在p1(9)的三条指定Mordell曲线上，局部三次剩余矩阵为A+jB，三个Selmer维数总和≤Σ(3n−2rankB)。原无理2线强真实Cardano类非零，R15又使S全为pole，故该类同时落入三Selmer；W+时上式右侧已恒≥6，只用负pole阶而不需p深度。所提single-split、imaginary h₃=0范围更被原E[2]/T的未分歧C₃与Scholz预先排空。此前all-inert W+也已被原非挠discriminant点排空。保留精确矩阵，撤回把空条件计为新首层消费者的解释。
 
 **2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm**（已证明）：[完整证明](notes/2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm.md)。已证路线反例，未缩小原p覆盖：三次cuspidal character由w³−3(det g)^(1/3)w=tr g的Fp根数精确表示。p53,D2的实迹范数为3²⁶·53⁹·14627²，额外素14627≡−1(53)在允许pole剩余类，故小有限型模型提示的纯3p范数公式为假。短mod107证书12≠±23独立否证；同q上gcd(Φ53,T)=X²+6602X+1，而det二号另一C线gcd为1。后者仅该例，不升为两线普遍互补。
 
