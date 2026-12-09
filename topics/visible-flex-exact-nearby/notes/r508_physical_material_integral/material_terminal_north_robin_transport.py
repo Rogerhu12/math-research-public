@@ -91,6 +91,11 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
         for z,ix in enumerate(blocks):
             av=[base[i]['a'] for i in ix];dv=[base[i]['d'] for i in ix]
             radial[z]=(min(av)+max(av))/2;angular[z]=(min(dv)+max(dv))/2
+            if 'signedSpectrum' in base[ix[0]]:
+                L=np.min([base[i]['signedSpectrum'][1] for i in ix],axis=0)
+                R=np.max([base[i]['signedSpectrum'][2] for i in ix],axis=0)
+                radial[z]=(L[0]+R[0])/2;angular[z]=(L[2]+R[2])/2
+                if min(radial[z],angular[z])<=0:raise ValueError('invalid signed positive median')
     k=J[1:]*np.sqrt(d/a);rho=.143429934/np.sqrt(a*d);b=(1-rho)/(1+rho)
     X=nodes[-1]-nodes[np.r_[LAST,[ii[0] for ii in blocks]]]
     L=X[-1];den=1+b*np.exp(-2*k*L)
@@ -102,8 +107,24 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
         cv=[];rs=[];hm=[];tm=[]
         for i in ii:
             o=base[i];g=rows[i]['G'];v=bank[i];c=old[i]
-            cv.append([product_table(rows[i],o,j,n) for j,n in enumerate((radial[z],0.,angular[z]))])
-            rs.append([abs(o['a']-radial[z])+o['da'],o['e'],abs(o['d']-angular[z])+o['dd'],o['ap'],o['ep'],o['dp']])
+            aligned=(radial[z],0.,angular[z])
+            table=np.array([product_table(rows[i],o,j,n) for j,n in enumerate(aligned)])
+            sizes=np.array([abs(o['a']-radial[z])+o['da'],o['e'],abs(o['d']-angular[z])+o['dd'],
+                            o['ap'],o['ep'],o['dp']])
+            if 'signedSpectrum' in o:
+                amp,lo,hi,er=o['signedSpectrum']
+                w=amp.copy()
+                for sc in (0,2):
+                    w[sc,0]=max(abs(lo[sc]-aligned[sc]),abs(hi[sc]-aligned[sc]))*PAY+1e-180
+                # A different decomposition of the same true coefficient is
+                # used here. Its exact stored polynomial may move away from
+                # the former median. Use this full new bound, then intersect
+                # complete physical operator bounds rather than their pieces.
+                table=np.c_[w[:,:0:-1],w]*PAY
+                l2=(w[:,0]+2*w[:,1:].sum(axis=1)+er)*PAY
+                dx=(2*(w[:,1:]@(3*np.arange(1,709)))+2*N*er)*PAY
+                sizes=np.minimum(sizes,np.r_[l2,dx])
+            cv.append(table);rs.append(sizes)
             hm.append([v['H0'],v['H1'],v['H2']])
             slope=prior[i].copy()
             slope[0]=min(slope[0],c[1]*g['w'],c[6]*g['w']**2)
@@ -113,7 +134,7 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
         H=np.max(hm,axis=0);T=np.max(tm,axis=0)
         ht[z]=mode_bounds(H);dt[z]=mode_bounds(T)
         h12[z]=H[1:];t01[z]=T
-        error[z]=np.max([base[i]['trueResidual'] for i in ii],axis=0)
+        error[z]=np.max([base[i]['signedSpectrum'][3] if 'signedSpectrum' in base[i] else base[i]['trueResidual'] for i in ii],axis=0)
         radii[z]=np.max(rs,axis=0);cof[z]=np.max(cv,axis=0)
         add[z]=np.max([[bank[i].get('extraP',0),bank[i].get('extraA',0)] for i in ii],axis=0)
         f[z]=max(bank[i]['F'] for i in ii)
@@ -222,10 +243,11 @@ def physical_slots(g,v,previous,h):
     return c
 
 
-def run(root,out,part,kernel=None):
+def run(root,out,part,kernel=None,spectrum=False):
     nodes,rows,ix,old,en,prior,mean,edges,sup,hull,packets,lower=inputs(root,previous(root))
     target=TARGETS[part]
-    if target not in ix:raise ValueError('different remaining target')
+    if target not in ix and not (spectrum and np.isfinite(old[target]).all()):
+        raise ValueError('different remaining target')
     original=old[target].copy()
     eligible=(np.max(old,axis=1)>=.001)
     combined=np.full((LAST,8),np.inf);marked=np.zeros(LAST,bool)
@@ -241,6 +263,15 @@ def run(root,out,part,kernel=None):
         g=rows[i]['G'];dr=np.array([g['dA'],g['dE'],g['dD']])
         if nodes[-1]-nodes[i]<.51:dr=np.minimum(dr,tube(hull,nodes,i,False)[:3])
         v['trueResidual']=(np.asarray(rows[i]['C'])[:,0]+dr)*PAY
+    if spectrum:
+        with np.load(first(root,'north-709-coefficients.npz'),allow_pickle=False) as t:
+            if not np.array_equal(nodes,t['nodes']):raise ValueError('different signed physical clock')
+            begin=int(t['first']);amp=t['amplitude'];L=t['meanLow'];H=t['meanHigh'];model=t['modelError']
+        for i,v in base.items():
+            if i<begin:continue
+            g=rows[i]['G'];dr=np.array([g['dA'],g['dE'],g['dD']])
+            if nodes[-1]-nodes[i]<.51:dr=np.minimum(dr,tube(hull,nodes,i,False)[:3])
+            v['signedSpectrum']=(amp[i-begin],L[i-begin],H[i-begin],(model[i-begin]+dr)*PAY)
     centered,q,extra=shifted(nodes,rows,base,tails(root))
     admissible=LAST
     while admissible>0 and admissible-1 in base:admissible-=1
