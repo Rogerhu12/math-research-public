@@ -102,8 +102,7 @@ def read_fields(base,number):
     return nodes,ms,J,y,doc["bands"][number]["sha256"]
 
 
-def price(base,number,lib,out):
-    nodes,ms,J,y,field_sha = read_fields(base,number)
+def measure_fields(base,lib,nodes,ms,J,y):
     side = "south"
     face = prior.FACE[side]
     pad = prior.PADS[side]
@@ -213,6 +212,20 @@ def price(base,number,lib,out):
             er = (math.sqrt(max(Acoef))*(err+pe)+math.sqrt(max(Bcoef))*ped)*UP+TINY
             errors[i] += width*er[:,None]*er[None,:]
     tmp.cleanup()
+    # The selected pressure at FACE is extended unchanged over the tiny
+    # true-root pad, with the original constant primal Dirichlet data.
+    edge = pressure[-1,:,1,:]
+    endp = prev+prior.cosgrid(fft,edge.T).T
+    enderr=prev_err+1.415*3e-10*np.sum(abs(edge),axis=0)*UP
+    return centers,errors,endp,enderr,pressure,by_zone,sectors,len(rows),near_length,max_projection
+
+
+def price(base,number,lib,out):
+    nodes,ms,J,y,field_sha=read_fields(base,number)
+    centers,errors,endp,enderr,pressure,by_zone,sectors,quads,near_length,max_projection=measure_fields(
+        base,lib,nodes,ms,J,y)
+    side="south";top=int(ms[-1])+708;pad=prior.PADS[side]
+    endg=endp.T@endp/len(endp)
     K = prior.material_kernels(base,0)
     with np.load(prior.only(base/"weights","installed-weights.npz",prior.WEIGHTS),allow_pickle=False) as f:
         old_nodes=f["nodes"].astype(np.longdouble)
@@ -220,12 +233,6 @@ def price(base,number,lib,out):
     ti=np.searchsorted(old_nodes,root[0],side="right")-1
     zd,zh=prior.complement_trace(old_nodes,ti,*root)
     K=np.vstack((K,np.asarray(zd,dtype=float)*UP,np.asarray(zh,dtype=float)*UP))
-    # The selected pressure at FACE is extended unchanged over the tiny
-    # true-root pad, with the original constant primal Dirichlet data.
-    edge = pressure[-1,:,1,:]
-    endp = prev+prior.cosgrid(fft,edge.T).T
-    endg = endp.T@endp/n
-    enderr=prev_err+1.415*3e-10*np.sum(abs(edge),axis=0)*UP
     prices=[]
     ordinary=centers[0]+centers[1]
     near=centers[2]+centers[3]
@@ -244,7 +251,7 @@ def price(base,number,lib,out):
     dest=out/f"south-spectral-pressure-{number:02d}.npz"
     np.savez_compressed(dest,side=side,launches=J,kernels=K[:,J],centers=centers,errors=errors,
         pressure=pressure,zoneDiagonals=by_zone,zoneEdges=sectors,prices=prices,fieldSHA=field_sha)
-    record=dict(block=number,launches=J.tolist(),quads=len(rows),nearLength=near_length,
+    record=dict(block=number,launches=J.tolist(),quads=quads,nearLength=near_length,
         projectionAllowance=max_projection,fieldSHA=field_sha,memberSHA=prior.digest(dest),
         prices=prices,scope="signed reference model residual and true-root pad; actual coefficients and polar graph separate")
     (out/f"south-spectral-pressure-{number:02d}.json").write_text(json.dumps(record,allow_nan=False)+'\n')
