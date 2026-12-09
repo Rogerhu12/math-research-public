@@ -1,0 +1,34 @@
+{
+  "reference_source_blob": "f18d0d005e375490bf1d16809b191d80a9dacf5e",
+  "sample_angles": 128,
+  "q_values": [
+    0,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1
+  ],
+  "resolutions": [
+    {
+      "r0": 0.004,
+      "tolerance": 2e-9,
+      "initial_nodes": 513,
+      "sample_meridians": 2049
+    },
+    {
+      "r0": 0.002,
+      "tolerance": 2e-10,
+      "initial_nodes": 769,
+      "sample_meridians": 3073
+    },
+    {
+      "r0": 0.001,
+      "tolerance": 2e-11,
+      "initial_nodes": 1025,
+      "sample_meridians": 4097
+    }
+  ]
+}
