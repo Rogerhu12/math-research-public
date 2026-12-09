@@ -253,3 +253,38 @@ Any ordered-return application must keep a valid ray-kernel Schur
 argument or explicitly prove the required common-time conversion.
 The two polar forms, low intermediate visits, all three matching
 projections, phase and continuous radial domain remain separate.
+
+## Replace the collar's whole-third allowance by its true local mass
+
+The later [two-core and momentum calculation](2026-12-09-e68bc6c3-R617-the-turning-cores-and-the-two-state-wave-primitive.md),
+fixed at bbced15c9d76f6a712967510e36b81a481bec5d9, bounds the pure
+additional third derivative on each complete .0008 true root collar.
+Its southern and northern bounds .000461919777 and .400737554559
+already hold along either individual characteristic. They therefore
+replace the former whole-band allowance on the collar without an
+additional material-to-ray factor. Retain the older acceleration
+restoration with the conservative factor 1.342.
+
+Using exact decimal multiplication, the new collar bounds are
+\[
+\begin{aligned}
+ C_S&<1.34164624(7.129497+21.209019)
+       +.000461919777+1.342(.000012005)\\
+    &=38.02074146906684,\\
+ C_N&<1.34164624(23.448799+.728640)
+       +.400737554559+1.342(.000012005)\\
+    &=32.83832379244836.
+\end{aligned}
+\]
+The bulk bounds 97.98981468846 and 258.3458631182 were independently
+valid with the earlier larger absolute fallback. Keep them unchanged:
+replacing a collar allowance does not invalidate those old upper
+bounds or require a repeated row sweep. Consequently the complete
+southern inward prefix is now below **97.989815**, and the complete
+northern inward prefix remains below **258.345864**. The complete
+southern prefix over both halves is still below **297.264202**.
+
+This deduction uses the same original field, both actual foot lifts and
+all intervening seams. The original reported outputs, earlier collar
+bounds and per-row records remain fixed above. It introduces no new
+PDE computation and asserts no common-time supremum integral.
