@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1492及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1493及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
@@ -18,6 +18,8 @@ $
 \mathcal P_{<1}\mathscr D=-24A_p f_{300}^{(30)}/\delta.
 $
 其proper modular cohomology的完整原旧分量就是右边。原 $E_{225}$ 的除点范数给固定 $E[p]$ 端点的相对积分表示；绝对 $d\log$ 的Tate斜率不能代替标记端点。现在不再欠超收敛性、旧Euler恢复、contents或小斜率筛选，欠的是原分量在无穷研究素数的非零或一个真实标记扩张比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
+
+R1493再给每个良好惯p的非零混合高度及适用惯p的双向判据：$A_p\ne0$、$\operatorname{ord}_0\mathscr L_{225}=2$ 与整个通常 $\Sha(E_{225}/\mathbf Q)[p^\infty]$ 有限等价。signed模无条件至少有两个长度一项；额外Sha项没有被略去。必须证明指定原Robert/Hamilton导数非零，不能用任意strict Mordell–Weil向量或其存在的除点塔替代。[R1493](results/R1493-the-supersingular-mixed-height-and-the-exact-signed-finiteness-criterion.md)
 
 ## R1480–R1487之后的三个实际待证命题
 
