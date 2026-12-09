@@ -1,0 +1,16 @@
+{
+  "source": "4f0295140983789f4cfe3b508c91a8289474f3e9",
+  "actual_world_parent": 48331458362,
+  "world_artifact": 16300005519,
+  "gauge": "positive Cartesian material disk; a(0)=b(0); radial metric exp(a(r^2))dr^2+r^2 exp(b(r^2))du^2",
+  "hold_existing_seam_two_jet": true,
+  "stages": [
+    "material and target",
+    "material world and target"
+  ],
+  "independent": [
+    121,
+    212,
+    277
+  ]
+}
