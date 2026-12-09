@@ -1,5 +1,5 @@
 {
- "entry": "true_complete_rational_area_scales.py",
+ "entry": "whole_critical_sections.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -816,13 +816,17 @@
   "true_complete_rational_area_scales.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_rational_torus_area_scale_from_true_endpoint_areas_and_correlated_spatial_spline_mass_bounds.py",
    "81fc1ad7891d2682cd22976c3fd57d47032665b8"
+  ],
+  "whole_critical_sections.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
+   "04d761d81fad91aff537748e7e9da694e7a6c437"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Enclose the actual area and positive normalization continuously on all 208 co-moving physical intervals",
+ "subject": "Check the complete material cells of both actual nearly active sections at the true normalized radii",
  "additional_previous": [
   [
    16261019652,
