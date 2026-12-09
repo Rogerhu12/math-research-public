@@ -1,0 +1,8 @@
+{
+  "source_commit": "9ab295de8ee8b3d952bd8b68f300cc17f17b65bb",
+  "retained_current_manifest": "results/runs/48348392794/extension-1-H020-soft-free295-twelve-steps-and-1896-measured-total-secant-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3367,
+  "tracked_directory_before_bytes": 199397428,
+  "registry_sha256": "1a2fef1d7d52d9905be5bf2ce04b6bfce6f3e3b6a1da493234850edbc6778227"
+}
