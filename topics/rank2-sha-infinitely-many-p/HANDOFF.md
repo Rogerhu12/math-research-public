@@ -47,3 +47,9 @@
 给出每个真实 Fourier 频率的对数界和精确绝对正则化系数。以固定旧 torsion 的 Kronecker 投影构造真正固定数域测试，并以有限 Möbius 筛将逼近成本压到 o(log N)；原标记及对侧分母逐项付清。正则化非零尚未替代未平均边界值。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
 
 实际同步：2026-12-09 16:30:26 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5d0bfc2a9927cded4b7d08a5f446191c2e4e75dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1544补证：同一个完整理想层表中的两普通方向
+
+推广到同时含 π、barπ 以及任意辅助理想的真实表；h_π≥4 时对所有输出和辅助深度得到 n=0 整、n=1 下界 -5、n≥2 下界 -3n。零频率与非单位输出均按实际 Ramanujan 和推下处理，固定另一方向深度的有界性仍等价原第四极条件。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
+实际同步：2026-12-09 16:30:29 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fe5e5fd76daca270c764461c26bd34b0c3b37394**；相对前次已读提交，根 README 与本课题 README diff 均为空。
