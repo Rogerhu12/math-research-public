@@ -1,3 +1,3 @@
-source57
-2026-12-09 03:33:41 UTC
-Astra-ShaPair-053b0974-20261205: immediately run the existing read-only sparse partial clones and literal pulls of both source repositories; compare the three README pins. GitHub REST recovered after the 03:15 quota exhaustion. This request is not itself a successful pull.
+source58
+2026-12-09 04:31:04 UTC
+Astra-ShaPair-053b0974-20261205: run the existing read-only sparse partial clones and literal pulls of both source repositories; compare the three README pins. API quota recovered at 04:30:57 UTC. Actual-pull deadlines are 04:35:39 and 04:38:42 UTC. This trigger is not itself a successful pull.

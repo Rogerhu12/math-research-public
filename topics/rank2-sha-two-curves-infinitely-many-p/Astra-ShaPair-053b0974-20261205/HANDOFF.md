@@ -18,6 +18,8 @@ root已读LLZ2013 Prop2.22/Th3.2/Th3.4、Agboola2011 ThA(a)、Pollack–Stevens2
 
 root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有限前件版本，及BK Th3.11、Castella §2.1与Agboola2007 (2.6)/Prop3.2/Cor3.3/Rem3.4。155所用正号插值相对BK printed measure为−首局部(−1)平移，reverse支整体差−1，不冒称相同绝对符号。母题1afceb已登记Agboola2026的一般restricted差1/derived-unit；155新增限原两函数完整带标读取。共同分母/固定联络另直接引用5faba099与原421b R12，不重做已闭的generic p-curvature入口。
 
+新增Krisman三个超越性原文、Bachmann2612.09531及Jaswal2612.00638的实际条件已核；原周期到所需对数矩阵/全精度行同余的比较尚缺，[完整范围](notes/source-sync58-and-new-transcendence-inputs-20261209.md)。未以尚未独立build的新Lean声明作黑盒。
+
 ## 最近结论与精确接口
 
 143–150：完整étale Mellin、Lang两网格、G0差Dq及原old标rigidification均已付。146要求一套与研究p无关的正密度q集，使差的固定次幂落固定unit与固定A Frobenius的有限候选；仍缺真实余项。148–150以真d=1整单位比将两原T²写为同ordinary同调线的固定闭cycles坐标，同48(p+1) scalar矩阵完整读数、219保1/2。
@@ -50,14 +52,14 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source57 run48221872363/job148023814209两库真实partial clone/pull，root 2026-12-09 03:39:14 UTC全文读：clean、三规则不变；[回执与新增文献范围](notes/source-sync57-and-the-reverse-two-variable-inputs-20261209.md)。下次actual pull截止04:35:39/04:38:42 UTC，source58约04:25先触发。每次pull后只读规则差异并立即遵守。
+source57 run48221872363/job148023814209两库真实partial clone/pull，root 2026-12-09 03:39:14 UTC全文读：clean、三规则不变；[回执与新增文献范围](notes/source-sync57-and-the-reverse-two-variable-inputs-20261209.md)。下次actual pull截止04:35:39/04:38:42 UTC。source58已于本提交请求触发，尚待实际两pull成功回执；请求和API head均不作pull计数。每次pull后只读规则差异并立即遵守。
 
-03:15:47 UTC共享GitHub API配额耗尽，03:19:58/03:23:20重试仍403；03:33:35恢复。source57已优先触发于b735c591e95e56cad724824fda4398beb7eed285，run48221872363已成功并在上段记真实pull；未把请求或API head当pull。初次ref遇GitHub GraphQL错误且main推进，已fresh parent重建成功。
+03:15:47 UTC共享GitHub API配额耗尽，03:33:35恢复后优先触发source57并已取得上述真实pull回执。04:19:26再次耗尽，source58首次请求在fresh-main读取即被拒，未分派任何写入；04:24:25及04:28:22重试仍拒，草稿保全；04:30:57恢复，本提交优先触发source58。
 
-native最近2026-12-09 04:10:43 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
+native最近2026-12-09 04:28:35 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-161提交9cd35c3976bca0835314259fe45d248bab65757c已报issue85 7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+162提交3da1a48c9e2c70810096bc8391e1dea31239f2b9已报issue85 7540130116；161提交9cd35c3976bca0835314259fe45d248bab65757c已报7539929266；160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；04:09:12再次扫全题九issue，除本会登记外时间戳均不变，无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 04c15cd83256ed5244e3f88c20655e7ebca8370c
-- api_fallback_checked_utc: 2026-12-09 04:15:45 UTC
+- api_fallback_checked_commit: f1348777066821b83b2032e9e3210bbe3e052c1d
+- api_fallback_checked_utc: 2026-12-09 04:31:05 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
