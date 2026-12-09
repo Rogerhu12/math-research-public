@@ -1,4 +1,4 @@
-name: Larger 6b811939 new meridian metric
+name: Larger 6b811939 new meridian metric with true secants
 on:
   push:
     branches: [main]
@@ -9,7 +9,7 @@ permissions:
   actions: read
 env:
   S: ${{ github.workspace }}/frozen/topics/visible-flex-held-10pct/scripts/resume_980f70e5
-  PROFILE_SOURCE: 4b714ae7e26e92efcf7c90f2e16e037083624f36
+  PROFILE_SOURCE: 5d71430a33a18bc2b95e4fe50f0811df43a4a4ce
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 jobs:
