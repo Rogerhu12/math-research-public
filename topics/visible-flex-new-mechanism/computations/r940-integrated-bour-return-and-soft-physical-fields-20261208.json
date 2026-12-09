@@ -1,5 +1,5 @@
 {
- "entry": "only_third_frozen_world_235_addresses.py",
+ "entry": "whole_control_frozen_torus_sobolev_step.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1029,25 +1029,29 @@
    "topics/visible-flex-new-mechanism/scripts/r940_move_the_whole_periodic_world_against_one_frozen_embedded_reference_with_two_periods_three_harmonic_magnitudes_and_covariant_focal_constraints.py",
    "8352c837d5476fb2e0d73c8dd4c82de4ba50b85e"
   ],
+  "time_dependent_material_clocks_of_frozen_section.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_material_clocks_of_every_physical_time_against_the_same_embedded_torus_metric_and_certify_the_actual_new_landmark_images.py",
+   "0f162d77f6f93e91423e6a5e2d3f6e52f08da426"
+  ],
+  "whole_control_frozen_torus_sobolev_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_update_every_periodic_world_control_using_the_actual_coframe_residual_and_dual_responses_of_the_focal_and_chord_constraints.py",
+   "3ef1c0c7bed54572f50eea19317f34bf7ae1f7a9"
+  ],
   "complete_geometric_coverage_of_the_frozen_metric_world.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_check_the_actual_interval_radius_of_the_frozen_reference_period_corrected_world_before_covering_all_of_its_dynamic_two_foot_boxes.py",
    "00c8531be2a9e76a17bcd191a40751bb8f77d25e"
-  ],
-  "only_third_frozen_world_235_addresses.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_close_only_the_235_remaining_curvature_addresses_of_the_period_corrected_frozen_area_physical_torus.py",
-   "1caff32ea7bb810bec201ce66e5fd68c4fcd97b7"
-  ],
-  "restricted_area_focal_replay.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_restrict_the_actual_area_scale_and_refine_only_the_two_remaining_focal_time_slabs_of_the_registered_equal_area_torus.py",
-   "7a79fa4038f6aeb9b17420999162546c2194adab"
   ]
  },
  "previous": [
   16309124758,
   "3bdf1f0b2e62a684b5290ab5b0d9cc734ec90251b5b3a58b4cd774e636236608"
  ],
- "subject": "Replay the only 235 remaining focal boxes of the five-clock, exactly normalized physical world",
+ "subject": "Fit the whole physical torus control net, the actual five material clocks, a fixed metric, two endpoint signs and between-grid contacts",
  "additional_previous": [
+  [
+   16311551885,
+   "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
+  ],
   [
    16309921807,
    "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
@@ -1097,8 +1101,5 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": [
-  "remaining-full-step-focal.txt",
-  "continuous-new-full-step-slab-counts.txt"
- ]
+ "restore_members": []
 }
