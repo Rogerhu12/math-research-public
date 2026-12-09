@@ -170,3 +170,5 @@
 - [新宽负肩全圈两喷、完整平极帽与已定位的实际屋面曲率失败](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)。
 
 - [新紧窗中央真半径、两模端线和必要整角几何](results/R940-new-compact-central-radius-fields-have-moderate-diameter-and-explicit-unmatched-two-mode-boundary-data.md)：48291602747的15新输入×9真实坡，r比1.78–2.03，保尚未匹配的真实两模边线；部分坡4核有限焦/两足<.975，尚非完整管或有限双平座。
+
+- [A circular port below the rolling radius confines one entire side of the sphere](results/R940-a-flat-port-with-radius-below-the-reach-traps-one-entire-side-of-a-closed-sphere-in-its-own-radius-ball.md).
