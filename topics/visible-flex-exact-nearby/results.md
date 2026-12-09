@@ -91,3 +91,12 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - **已证明 [R632同点相位、面积及真帽联合选择](results/R632-simultaneous-rotation-and-area-on-the-closed-material-response.md)** eb177584/有理f6c6bfa：实际g*/闭C²v*，a<1.38e−6、e<.99e−6；两帽/领和两gauge原样，四R494代价<2.68e−6/.00002128/.01249/5.6e−12。明确邻域内连续唯一a/e<1.53e−6/1.14e−6，raw接收领|〈f〉|≤5e−8仍同门。精确面积斜投影对已修phase的w²(F−f)放大<192。root独审48268692716/job148180607470的四核全过；非均值零/全逆/余finite degree仍未证明。
 - **已证明 [R623实际转向修正与其有号逆作用](notes/2026-12-09-e68bc6c3-R623-measured-turning-corrections-and-their-signed-inverse-actions.md)** 55071b58：两根实际δBz的W²<2.953886e−15/9.595336e−15，原X/Y完整K′正ray>.00017313078168、负ray<−.00080414406796；另全scalar试场有自己的完整矩，不混用。run48266868416/art16265259848。
 - **已证明 [R623共享有号见证角点与原生转向源行](notes/2026-12-09-e68bc6c3-R623-signed-witness-corners-and-the-native-turning-rows.md)** 5f812646：原R=2.1e−6全部扣账后两端见证det>1.75478e−14/1.55187e−14，统一第一元>8.89921e−9；真−B_bz与encoded差W²<3.365786e−15/6.691362e−15。固定全被动d的逆二次型凸，完整polarization后取端点有效。run48268854733/art16266371545；全其余r/s和非对称skew尚须同账。
+
+## 10:08接续：完整双时间首项、原连续方程与新的真实输入
+
+- **已证明 [北根完整双时间有号参考](notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.md)** 36ec5cfa/有理ed1f3a92。真正ρ|j|、全部角符号与不等尺度，Mellin 2×2最小隙2CB−CP>.07983778、Wiener换位<1.68M1/J。R625全regular leading的c>37.32868、Cmax<55.822、L<762、M1<950000，J2^22/24/26负余>.4667/1.4874/1.8505；48276298576的31有向门全部过。额外pure三径导、实际time/foot差和完整传播仍另需。
+- **已证明 [R632在原连续材料式中的两有号列](notes/2026-12-09-e68bc6c3-R632-the-two-signed-columns-in-the-continuous-material-equation.md)** 6f4f0b40/有理8d754ec2。保aDM_Aχ+eDM_Aφ后，全raw余<7.161e−11、非mean<7.376e−12；原type须保N_Acψ、full归一余<4.12e−8、moving test<.0151；P355与权不交换。χ的实际phase列非零，约1e−6的两个signed列不是小余项。root双核独审全部过。
+- **已证明 [R623两完整正翼的物理材料源与外cut](notes/2026-12-09-e68bc6c3-R623-the-two-positive-material-defects-and-physical-outer-cuts.md)** e76a1def，四独立列/full native domain；剥raw另付版两ray W²<3.137321e−8/1.562161e−5，outercut<1.996e−24/8.150e−23。run48270700294/art16267072029。
+- **已证明 [R623两真实转向截面的完整迹范数](notes/2026-12-09-e68bc6c3-R623-the-two-physical-turning-trace-norms.md)** 8239bddb，4119实际piecewise W及两个真root bracket；原压力球W²13.988668/10.276865仍不足，北mean与高角皆须新输入。此为上界不足，不是实际误差下界。run48272946166/art16268227661。
+- **新的实际计算，尚非DtN证明**：北355个P4候选场7858eea5/run48275196914已全部成功，208元/23块、原4952母片与5159交叠，母矩art16269690664/全场16269620905；其两高×355 signed mixed与全355共同误差Gram正在独立认证。
+- **新的实际联合弱源测量**：8085ef8a/run48275983081保原五场身份、完整弱Gauss/原三load/既成Q与cubic尾，中心与强式独立一致。原slopes身份费仍主导，未改善总Γ；新物理缓存与两个原唯一ZIP已续存。继续同场对偶残差重价，不重原PDE。
