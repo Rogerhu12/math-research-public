@@ -28,17 +28,20 @@ FREQ = 3*np.arange(M)
 FILES = {"remote": "north-local-radial-bubbles.npz", "incident": "north-turn-trial-fields.npz"}
 
 
-def form_moments(base, kind, library, out):
-    nodes = mesh()
+def form_moments(base, kind, library, out, side="north", high=None, nodes=None):
+    north = side == "north"
+    if nodes is None:
+        nodes = mesh()
     geom = base / "geometry"
     models = base / "model"
-    high = Primal("north", kind == "incident", models, geom,
-                  only(base / "base", "remote-positive-trial.npz"),
-                  only(base / kind, FILES[kind]))
+    if high is None:
+        high = Primal(side, kind == "incident", models, geom,
+                      only(base / "base", "remote-positive-trial.npz"),
+                      only(base / kind, FILES[kind]))
     bank = CollarBank(models, nodes[0], nodes[-1])
     if sorted(bank.files.values()) != sorted(BANK_SHA):
         raise ValueError("wrong original 24-bank input")
-    transfer = real_geometry(geom, "north")
+    transfer = real_geometry(geom, side)
     # No model mode above 708 couples a trial mode >1110 to a test <=402.
     # The geometry and arithmetic use the complete archived high trace.
     fft = Synthesis(ctypes.CDLL(str(library.resolve())), 4096)
@@ -47,7 +50,8 @@ def form_moments(base, kind, library, out):
     absolute = np.zeros_like(actions)
     errors = np.zeros((len(nodes)-1, 3, 3))
     steps = 0
-    stops = np.unique(np.r_[high.nodes, FACE["north"]+.06249, 7.11])
+    stops = np.unique(np.r_[high.nodes, FACE[side]+(.06249 if north else -.06249),
+                            7.11 if north else 4.29])
     for e, (a, b) in enumerate(zip(nodes,nodes[1:])):
         for l, r, row in loop_rows(bank, a, b, stops):
             fields = high.evaluate(l,r,x)
@@ -81,8 +85,8 @@ def form_moments(base, kind, library, out):
             absolute[e] += 2*weighted*((w[:,None]*abs(slope)).T @ abs(pressure) +
                          (w[:,None]*abs(basis)).T @ (abs(angular)*FREQ+abs(zero)))
             hdr = bank.rows[row][0]
-            near = max(abs(l-FACE["north"]),abs(r-FACE["north"]))+PADS["north"] < .06249
-            dd,ds,dg,dv = bound_coeff(raw,hdr,l,r,near,"north",transfer)[0]
+            near = max(abs(l-FACE[side]),abs(r-FACE[side]))+PADS[side] < .06249
+            dd,ds,dg,dv = bound_coeff(raw,hdr,l,r,near,side,transfer)[0]
             h,t,v = full
             errors[e,0] += (r-l)*np.array([dd*t+ds*v,ds*t+dg*v,dv*h])*UP
             cm = 2*np.sum(abs(raw),axis=(1,2))*UP+TINY
@@ -97,20 +101,21 @@ def form_moments(base, kind, library, out):
     c = np.zeros(M)
     m = min(M,len(high.cut))
     c[:m] = high.cut[:m]
-    actions[-1,1] += CAP["north"]*FREQ*c
-    absolute[-1,1] += abs(CAP["north"]*FREQ*c)
+    cut_index = (-1,1) if north else (0,0)
+    actions[cut_index] += CAP[side]*FREQ*c
+    absolute[cut_index] += abs(CAP[side]*FREQ*c)
     cutnorm = math.sqrt(np.dot(high.cut**2,np.sqrt(1+(3*np.arange(len(high.cut)))**2)))*UP+TINY
     hz = 3*np.arange(len(high.root))
     h,va = np.linalg.norm(high.root)*UP,np.linalg.norm(hz*high.root)*UP
     # Both extensions are constant in physical tau on the true root pad.
     # The high local reference may have a short additional flat segment,
     # which evaluate() covers above. The weak pad itself is geometric.
-    root_bound = PADS["north"]*np.array([0.,3.*va,66.*h])*UP+TINY
+    root_bound = PADS[side]*np.array([0.,3.*va,66.*h])*UP+TINY
     out.mkdir(parents=True,exist_ok=True)
     dest=out/(kind+"-positive-mixed-moments.npz")
     np.savez_compressed(dest, nodes=nodes, actions=actions, absolute=absolute,
-                        errors=errors*UP+TINY, cutError=(CUT_ERROR["north"]+2e-13)*cutnorm,
-                        rootPad=root_bound, primalEnergy=high.energy)
+                        errors=errors*UP+TINY, cutError=(CUT_ERROR[side]+2e-13)*cutnorm,
+                        rootPad=root_bound, primalEnergy=high.energy, cutHeight=high.cut)
     detail=dict(steps=steps,kind=kind,sha256=digest(dest),fullMaterial=True,
                 role="mother mixed form on all physical orders 0..402, positive tau")
     (out/(kind+"-positive-mixed-moments.json")).write_text(json.dumps(detail))
