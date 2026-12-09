@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：common_predecessor_all_heights
+
+**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。一般原曲线两真 CM 标记同时被p^t除时，全同余类统一 logden(J)≥p^(2t)(logp−41)，阈与t无关：双惰先付H首常数1，split腿有2/3，再用同一Mordell固定模型David反收有限高度。任整J或logden(J)<p²(logp−41)必有至少一个真实p-primitive标记，无缺轨道/own-contact前提；既有missing半轨上界亦给全p至少一primitive。新附全height消费者：两个CM的乘n quotient对任大(n,6)=1不能在同一有理先行s（分母有固定界）取得同一非挠output。实际每true pole>n+1且prime-to-n时，源pole形式首系数迫q|n²−1，自动1728s整，故任已达p^a的n=p^t,t≤a适用。无界s时有限高度差须为0且随倍法保持0；∞处|s|≫n^6，Gaussian输出~s/n^4却M领先高度差比例须n²，与n^(4/3)矛盾。有限s用固定genus2。不同先行值、primitive后的普通类群及一般原p仍未排。
+
+根复核finite David误差o(n²)对t统一、所有p的split补齐、源pole首系数比、finite校正0的2/3刻画与传播、两套∞指数不相容。actual p^t消费者须t≤已达a或明列pole条件，不从q≥2p−1跨至任意t。
+
+本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

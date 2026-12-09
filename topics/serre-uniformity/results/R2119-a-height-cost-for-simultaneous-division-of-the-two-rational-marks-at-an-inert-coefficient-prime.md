@@ -115,3 +115,57 @@ $$
 In (4), $|s|\le e^{h(s)}<p$, so (7) is incompatible with (4) for large $p$, uniformly in $t\ge1$. If $|s|\le S_0$, (3) leaves a fixed finite list. With the two source invariants fixed to $s$, equations (3)–(4) of the Gaussian-content theorem put every output $z$ on a fixed smooth genus-two curve. Faltings' theorem thus leaves finitely many rational $z$. For each allowed nontorsion input $s$, $\widehat h_M(z)=p^{2t}\widehat h_M(s)$ grows without bound with $p$, so these remaining $s$ are impossible as well. This proves (1).
 
 The finite-place discreteness and the archimedean term in (5) are both needed: congruence only identifies the small rational inputs, and positivity of a single local correction alone would not bound the global height difference. The proof uses the two different actual CM marks; applying the same calculation twice to one quotient would remove the difference in the exponents in (6).
+
+## The finite denominator and the impossibility of one common rational predecessor at all heights
+
+First, in the doubly inert theorem one can replace the full height on the left of (1) by the finite height $\log D_J$, increasing 40 to 41 and the sufficient threshold for $p$. Indeed let $n=p^t$. It is enough to work with $\log D_J\le 2n^2\log p$. Apply the [finite-height calculation, (3), (4), (8), (9)](R2119-the-prime-to-six-divisibility-of-the-original-mark-and-the-denominator-of-j.md) on the rational Mordell leg, or its uniform version in the [exact-multiplicity proof](R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks.md). It gives $h_G=\widehat h_{\rm ell}(G)\ll n^2\log p\ll n^3$ for $R_M=[n]G$, and
+
+$$
+ \log D_J\ge6n^2h_G-C(\log(2n))^8\max(1,h_G)-C,\qquad
+ H=6n^2h_G+O(1).
+
+$$
+This height calculation uses the normalized Mordell curve over degree at most six and the displayed polynomial bound for $h_G$; it has no splitting requirement at $p$. The positive coefficient of $h_G$ in this inequality and the assumed upper bound now sharpen $h_G\ll\log p$, so $H-\log D_J\ll(\log(2n))^8\log p=o(n^2)$, uniformly for $n=p^t\ge p$. Estimate (1) proves the assertion. This also allows a proved upper bound for the finite norm alone to exclude simultaneous division.
+
+This conclusion also holds for every sufficiently large actual coefficient prime $p$, in all congruence classes modulo twelve:
+
+$$
+ R_M\in p^t B_M(\mathbf Q),\quad R_I\in p^t B_I(\mathbf Q)
+ \quad\Longrightarrow\quad
+ \log D_J\ge p^{2t}(\log p-41).
+\tag{7a}
+
+$$
+Outside $p\equiv11\bmod12$, at least one CM field splits at $p$. The exact split-place multiplicity theorem gives a full-height lower bound with leading coefficient at least two. The same finite-height recovery on the Mordell leg requires no splitting hypothesis and makes $H-\log D_J=o(p^{2t})$ under the tentative bound $\log D_J\le2p^{2t}\log p$. This proves (7a). Thus every original curve with $\log D_J<p^2(\log p-41)$, including every integral original $J$, has at least one globally $p$-primitive actual mark. No missing-character or positive-contact premise is needed. This does not exclude the exceptional prime when a mark is primitive.
+
+
+There is an independent conclusion with **no upper bound on $H$ or $D_J$**. For every sufficiently large integer $n$ prime to six, the two quotient multiplication-by-$n$ maps cannot have the same nonbranch output at the same rational input $s$ if $1728s\in\mathbf Z$. More generally any fixed bound on the denominator of $s$ suffices. In this assertion omit torsion outputs. For an actual original invariant $z=J/1728$ the integral-predecessor condition follows automatically whenever every true denominator prime exceeds $n+1$ and is prime to $n$. In particular this holds for $n=p^t,\ 1\le t\le a$ at any attained $p^a$, in **all** congruence classes of $p$, including when $D_J=1$. Thus for simultaneous rational $p$-division at any large actual prime, the two preceding rational invariants are always distinct. This statement does not assert that the two division points have to have a common preceding invariant.
+
+For the number-theoretic implication suppose $q\ge5$ divides the denominator of $s$. On both fixed normalized models the relevant point is formal. Its multiple remains formal and $q$ is a true pole. For $(q,n)=1$, write $T$ for a formal parameter at $O$. With $w=6$ or 4 the quotient has a Laurent expansion $aT^{-w}(1+T\mathcal O[[T]])$ with $a=\pm1$; $[n]T=nT+T^2\mathcal O[[T]]$. Therefore the common rational quotient $z/s$ reduces to $n^{-6}$ and $n^{-4}$ at this prime. This forces $q\mid n^2-1$, impossible when $q>n+1$. The same argument for negative valuations at two and three preserves the valuation of $s$, since $n$ is prime to six. Thus $1728s\in\mathbf Z$ if the pole condition holds. For $n=p^t,\ t\le a$, every true pole is distinct from $p$ and at least $2p^a-1>n+1$. For bounded $s$ and bounded denominator the genus-two argument at the end of §3 already gives the assertion.
+
+It remains to rule out a sequence with $|s|\to\infty,\ n\to\infty$, even with no denominator restriction in this range. Put $D_\infty(x)=g_M(x)-g_I(x)$, and let $\delta(s)$ be the sum of the finite-place differences in §2. The common-source relation gives
+
+$$
+ n^2\bigl(D_\infty(s)+\delta(s)\bigr)
+            =\widehat h_M(z)-\widehat h_I(z),\qquad
+           |\widehat h_M(z)-\widehat h_I(z)|<24.
+\tag{8}
+
+$$
+Since $D_\infty(s)\to0$, finiteness of the list forces $\delta(s)=0$ eventually. The explicit table gives a useful exact description: for the two dyadic terms to agree one must have $v_2s<0$; the three-adic difference vanishes exactly off the residue disk $s\equiv1\bmod3$, poles included. The coefficients of $\log 2$ and $\log3$ are rational, so their sum vanishes only when both vanish. These same zero corrections persist at the output. At two, both preimages are formal and an odd multiplication preserves their negative quotient valuation. At three the Gaussian resultant is a unit. The only singular affine point of the fixed Weierstrass fibre $y^2=x^3+1\bmod3$ is $(-1,0)$, of quotient value one. A smooth reduced point, including $O$, stays in the smooth group after multiplication. Thus $z$ remains off this disk and $\delta(z)=0$.
+
+By (6) and (8), $|s|\gg n^6$. Choose a complex Gaussian preimage with linear uniformization coordinate $u$ near zero. Its quotient has Laurent form $a u^{-4}(1+o(1))$ with $a\ne0$; all the preimages are near zero for large $|s|$. Hence $n|u|\ll n|s|^{-1/4}\ll n^{-1/2}$, and the elementary Laurent expansion at both $u$ and $nu$ gives
+
+$$
+                    |z|=(1+o(1))\,|s|/n^4\ \longrightarrow\infty .
+
+$$
+Both finite sums in (8) vanish. Applying the positive leading term of (6) at both ends now gives
+
+$$
+                 n^2=\frac{D_\infty(z)}{D_\infty(s)}
+                     =(1+o(1))(|s|/|z|)^{1/3}
+                     =(1+o(1))n^{4/3},
+
+$$
+a contradiction. The incompatibility uses the larger ramification index six for the first archimedean height correction, but the smaller index four for the actual size of the common output. It applies to arbitrarily large original height under the explicit common-input condition.

@@ -6,13 +6,11 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[完整接续档](notes/2026-12-08-GAPS-before-simultaneous_inert_division-52b2c8d8285f.md)；旧覆盖及全部未付量词保留。
+此前完整页面保存在[完整接续档](notes/2026-12-08-GAPS-before-common_predecessor_all_heights-9b83985d5f2c.md)；旧覆盖及全部未付量词保留。
 
-**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。一般原曲线的双惰 p≡11 mod12：若两实际有理 CM 标记同时被 p^t 全局除，则充分大 p 下统一 H≥p^(2t)(logp−40)，不限制 own contact、K、正负号、integral/非integral J。低H反设先用全部实际pole≥2p−1迫两源值1728s_L整，再由两个固定SS Lattès模p为p^(2t)次Frobenius及小整数同余迫同一 rational s。明确2/3局地迭代使finite height差仅有限值；自足从二幂挠平移不变推出Haar，CM单位对称消低阶harmonic，∞高度差首正c|s|^(−1/3)，与24/p^(2t)冲突。有限小s以固定三类genus2/Faltings处理。结合split两腿和已付half-orbit完整height上界，任实际p的任一适用缺轨道都迫至少一个真标记p-primitive；没有指定哪一腿，也未把primitive当原p消失。
+**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。一般原曲线两真 CM 标记同时被p^t除时，全同余类统一 logden(J)≥p^(2t)(logp−41)，阈与t无关：双惰先付H首常数1，split腿有2/3，再用同一Mordell固定模型David反收有限高度。任整J或logden(J)<p²(logp−41)必有至少一个真实p-primitive标记，无缺轨道/own-contact前提；既有missing半轨上界亦给全p至少一primitive。新附全height消费者：两个CM的乘n quotient对任大(n,6)=1不能在同一有理先行s（分母有固定界）取得同一非挠output。实际每true pole>n+1且prime-to-n时，源pole形式首系数迫q|n²−1，自动1728s整，故任已达p^a的n=p^t,t≤a适用。无界s时有限高度差须为0且随倍法保持0；∞处|s|≫n^6，Gaussian输出~s/n^4却M领先高度差比例须n²，与n^(4/3)矛盾。有限s用固定genus2。不同先行值、primitive后的普通类群及一般原p仍未排。
 
 **R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions**（已证明）：[完整证明](results/R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions.md)。任一固定有理 Mordell 源 G 的原 Gaussian 标记 rational content 满足 m_I(J_r)=o_G(r)：小除点固定第三平方类，与原 [z]₃、[z−1]₂ 合成有限个光滑 genus2，Northcott–Faltings给有限性；更一般变化 J 的两标同时除数 m_M,m_I 必须 H/min(m_M²,m_I²)→∞。四原 B_r=Z^p、r≤Dp 因而在全部 p 同余下 Gaussian 标记最终 p-primitive。双惰 r=p 行另付有效 p>2^128：两套精确 Lattès doubling 高度误差47/23、四固定两次迭代证件使两canonical heights差>1；SS模p匹配与小源高度强同一源值，矛盾。r≠p 两原点全primitive；r=p 换固定G并在torsion底多一层，付所有真实pole的全split，得到full4 Kummer；p11单位行普通full2，固定c=2深1参考给普通full4，均pD分裂。普通类群不预设消失，不能作为整体排p。
-
-**R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field.md)。四固定 CM 真同指标 B_p(G_d)=Z^p>1 的点阶 t=ℓ 或2ℓ 中，进一步完整排掉 ℓ≡1 mod3，故剩余大素 ℓ 必须在 Eisenstein 域惰。取 αᾱ=ℓ，P=αG、P′=ᾱG 的两个 norm-one V 值及 doubling/有理2扭平移积；任何非单位因子都令同一原 [6n]G 形式化、故 J_p 接触同一 j(A_d)。π_q² 非标量时优化 jet 迫因子总深度有界，余因子在模 p 只给±号，得到固定有限 k 值表。精确双矩恒等式恢复有限几何点表；用 p 处两相反非零 ℓ-CM 线与 rational2扭平移迫所有 G_Q 仅置换 [3]P、[3]P′，因此其和下降到固定有限 M_d(Q) 表。Tr α 与 Tr(ζα) 同时有界，矛盾 Nα=ℓ→∞。此处 ℓ 非另一个异常系数；不假 fine6 局部取向，不扫原 p。仍保留惰性 ℓ、一般 r/p 无界与全部 G1 变化输入。
 
 ## 2. 仍须证明的原命题
 
