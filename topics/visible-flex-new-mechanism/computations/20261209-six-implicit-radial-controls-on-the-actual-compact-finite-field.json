@@ -1,0 +1,32 @@
+{
+  "restored_state": "restored-frozen-compact/frozen-material-K-12-N-224.npz",
+  "restored_state_sha256": "bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490",
+  "artifact_id": 16334580345,
+  "artifact_zip_sha256": "a1bd2c7afc14079a5b0e4eb89b7dbc2bb882b58e5bcc61c540900d3338d3e1f3",
+  "amplitudes": [
+    0.065,
+    0.07,
+    0.075,
+    0.08,
+    0.09,
+    0.1,
+    0.12,
+    0.15,
+    0.2,
+    0.3,
+    0.45,
+    0.6
+  ],
+  "shape_steps_per_amplitude": 4,
+  "shape_step_lengths": [
+    0.2,
+    0.1,
+    0.05,
+    0.025,
+    0.0125
+  ],
+  "nonlinear_tolerance": 3e-9,
+  "shape_corrector_steps": 16,
+  "continuation_steps": 24,
+  "maximum_physical_gauss_defect": 0.003
+}
