@@ -302,4 +302,4 @@
 
 - [全谐图三张量与真两签同解](results/R940-the-entire-harmonic-disk-tensor-the-two-marked-motion-signs-and-the-rigid-collar-have-one-family-wide-sufficiency-test.md)以及[逐个实证整闭管径的径规凸类](results/R940-a-convex-family-of-radial-harmonic-metrics-each-has-an-explicit-whole-thick-reference-with-two-outward-lids.md)。径密可拟合，五次控制的半正定条件连同闭参照的两焦、全嵌入和初径一并支付。非圆实帽仍各自付管与两宏。
 
-- [释放真实初形后等面积324段严管](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。同一新末相两签与像幅已证，前八段另验。
+- [释放真实初形后等面积324段严管](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。同一新末相两签与像幅已证，前八新段也以全域零余封口，332段全过精确等面积与管。
