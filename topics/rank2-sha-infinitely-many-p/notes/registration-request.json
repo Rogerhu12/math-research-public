@@ -1,32 +1,32 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4b68791574d4b871b30417384528467c448360c5",
+  "reviewed_commit": "072182a42374801ada778d340e17c41c5ceb9936",
   "supplements": [
     {
-      "number": 1555,
-      "source": "notes/2026-12-09-the-first-correction-to-the-parent-isogeny-and-the-fixed-moments-of-the-complete-marked-primitive.md",
-      "source_blob": "ff196a481f3dbb90254bffc44f07b099a6540c27",
-      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "The actual Frobenius correction and the fixed complete primitive moments",
-      "summary": "原Φ_p严格给parent首修正(3p/c)v^{2h−1}U；全relative Newton列及固定H卷积得到原P反Hankel矩阵，corner真读τNp²。旧权完整保留，坏prime只消corner，反对角仍为单位。"
+      "number": 1557,
+      "source": "notes/2026-12-09-the-full-normalized-parent-trace-on-low-polynomials-and-its-first-derivative-formula-on-the-supersingular-roots.md",
+      "source_blob": "877d888f9a9d5ccd335568adcbabfac07901886d",
+      "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
+      "title": "The complete parent trace and its true supersingular derivative weights",
+      "summary": "原degree-p trace的全部h位由真实U_p/Cartier给出，低多项式像恰为J⁻¹F_p[v]≤m+1。完整Qp端点等cusp值减m个实际root导数和；全trace零另需J|Qp′及Qp(1)=0，未把corner零当全零。"
     },
     {
-      "number": 1555,
-      "source": "notes/2026-12-09-the-exact-smith-factors-of-the-normalized-wild-trace-and-the-complete-primitive-weight.md",
-      "source_blob": "338655c3cbb8c0a692e57b4293e42042ae6568d9",
-      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "Exact Smith factors of the full relative trace and the original primitive weight",
-      "summary": "归一Tr/p在全部p维子格上整且σ型严格为1^(h+1),b1^(2h−2)；同一原Qp权给1^(h−1),b1^(2h)，different与Norm(Qp)成本逐项支付。原corner消失不提高这些实际Smith指数，物理heat residue仍须独立比较。"
+      "number": 1556,
+      "source": "notes/2026-12-09-a-single-real-quadratic-geodesic-and-a-rank-zero-normalization-for-the-native-ordinary-central-row.md",
+      "source_blob": "8dae0695d5b5f64db40f8db9cceff3542b52fb07",
+      "result": "results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md",
+      "title": "One real quadratic geodesic and a fixed rank-zero normalization",
+      "summary": "两真实F=Q√5 torus旧型在不定B15上，三rank0参考严付并消共同JL/arch因子；原中央读数化为同一形式在1,5,24,120四固定路径族的正有理比24^(2n+1)S1S5/(S24S120)，在普通p上带完整usual Sha Smith下界。"
     }
   ],
   "entries": [
     {
-      "number": 1557,
-      "source": "notes/2026-12-09-two-successive-cartier-extractions-at-the-actual-marked-exterior-coefficients-and-the-first-divided-return.md",
-      "source_blob": "f8dae71e079fe8e034d0fb98c3814c6c5f82b5cf",
-      "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
-      "title": "The full parent trace and successive Cartier returns of the original kernel",
-      "summary": "真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。"
+      "number": 1558,
+      "source": "notes/2026-12-09-a-finite-isogeny-on-the-nonsplit-cartan-jacobian-reading-the-original-one-prime-heegner-classes.md",
+      "source_blob": "d3f3b12b43b7de0f494cac9681e2026d9595183d",
+      "result": "results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md",
+      "title": "The nonsplit Cartan visibility map and the original Heegner classes",
+      "summary": "真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。"
     }
   ]
 }
