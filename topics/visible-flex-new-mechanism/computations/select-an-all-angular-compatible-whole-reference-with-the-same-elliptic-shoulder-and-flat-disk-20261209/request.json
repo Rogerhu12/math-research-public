@@ -1,0 +1,17 @@
+{
+  "input_run": 48257862020,
+  "excluded_for_nonround_waist_by": 48271015938,
+  "required_reference_tube": "19/20",
+  "ellipse_waist": [
+    "73/20",
+    "3/5",
+    "26/25"
+  ],
+  "waist_all_angles": "-r^2*Cdd+C <= R*(1+r/rho_max)",
+  "polar_all_angles": "-r^2*Cdd-C <= -R_flat on nonflat annulus",
+  "preserve": [
+    "free L",
+    "all waist/negative shoulder data",
+    "entire flat disk radius"
+  ]
+}
