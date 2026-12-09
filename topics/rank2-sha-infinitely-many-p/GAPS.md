@@ -1,11 +1,11 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1526 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1528 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
 
-## R1524–R1526：当前继续推进的两个固定输入
+## R1524–R1528：当前继续推进的固定输入
 
 R1524 将原全纯迹准确下降到三个固定四次有理映射
 $$
@@ -34,6 +34,23 @@ $$
 \frac{\delta T_p}{6(p-1)!}\equiv-pU_1+p^2U_2-p^3U_3\pmod {p^4}.
 $$
 因此 $-U_1+pU_2-p^2U_3\not\equiv0\bmod p^3$ 给惯性主部为零或普通主部有限。**仍需无穷研究素数上的非消。** 这些是截断 Abel 积分的对数项；挠点处完整 Coleman 对数为零，不能代替截断项或它的边界。[R1524完整证明](results/R1524-three-fixed-rational-pencil-maps-and-four-integral-digits-of-the-native-trace.md)
+
+R1528 进一步把上述三层边界写成六种固定有理函数的第 $p$ 次幂。设 $\tau=t_i$，对 $\mathbf m=(m_1,\ldots,m_j)$ 令
+$$
+R_{a,\mathbf m}(v;P_1,\ldots,P_j)
+ =\frac1{av}\prod_{h=1}^j(1-av/\tau(P_h))^{m_h}.
+$$
+取 $\mathbf m=(1),(1,1),(2),(1,1,1),(1,2),(3)$，相应权为 $1,1,-1,1/6,-1/2,1/3$。若 $\langle\cdot\rangle$ 在每个椭圆变量取加法参数 $s$ 的 Laurent 常数，则
+$$
+\frac{\delta T_p}{6(p-1)!}\equiv
+ \sum_a d_a\sum_{\mathbf m}c_{\mathbf m}
+ [v^0]\frac{v^{j_p}}{1-v}\langle R_{a,\mathbf m}^p\rangle
+ \pmod {p^4},\qquad
+ j_p=\begin{cases}1&p\text{ 惯性},\\2&p\text{ 普通}.\end{cases}
+$$
+两支在取常数前分别用 $v^p$、$v^{p-1}$ 商环，因而普通的唯一顶分母不损失所保留的整精度。惯性移动 Cartier 零纤维已通过特征零截断 ODE 和固定二挠点留数完全消去。**尚须对这个固定表达式证明无穷研究素数的非消。** 这里 $\langle F\rangle_s=\operatorname{Res}_{s=0}F\,ds/s$；$ds/s$ 是加法均匀化的核，不能未经证明换成代数坐标的常数项或代数 de Rham 周期。[R1528完整证明](results/R1528-six-fixed-rational-functions-read-the-original-value-modulo-the-fourth-power.md)
+
+R1527 另提供同一个固定非挠端点 $Q$：两原完整微分 $G_1\nu,G_5\nu$ 的对数原函数在 $Q,[\omega]Q$ 的 $2\times2$ 矩阵，对每个充分大的研究素数都非退化。证明用四个固定有理函数、一处额外固定极的非零赋值和 $p$-adic analytic subgroup theorem。全微分还满足 $\mathcal C(G_s\nu)=G_1\nu$，而 $G_1\nu$ 在原点的准确阶为六；在原 Néron 参数中，积分首个 $p$ 分母严格位于次数 $7p$。**此非挠端点的额外 ramification 和 $7p$ 位的不同权仍须与原 Robert 导数比较。** 它们给真实非零输入，没有直接给原 $T_p$ 的第三、四位。[R1527完整证明](results/R1527-two-original-logarithmic-primitives-at-one-fixed-mordell-weil-endpoint.md)
 
 R1525 引入真正保持原曲线的另一表示族：令 $\nu$ 为七环类塔中的纯七幂角色，
 $$
