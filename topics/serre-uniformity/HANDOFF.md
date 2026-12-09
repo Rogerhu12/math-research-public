@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：h1_three_point_boundary
+
+**2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line**（已证明）：[完整证明](notes/2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line.md)。直接原t=1728/J的normalized hypergeometric替代已完整定界：lower全1、不可约且M∞³/M1²皆scalar时，Levelt循环矩阵minpoly迫rank≤3；rank3唯一α={1/6,1/2,5/6}，整套ODE为原椭圆系统Sym²的quadratic twist。原nonsplit-normalizer E[p]的Sym²有实际det·ε_K一维线，任何arith character twist/稳定格约化皆不能给绝对不可约rank3。Jaswal(1/9,4/9,7/9)在1为order3反射，直接J替换不能消一般even1728接触。只登记有完整证明的路线范围，不用新预印本主定理，不新增原p排除；变参数/新增奇点/额外分歧路线仍可研究。 新附段去掉hypergeometric假设：任三点几何不可约H¹对象若0/1728处三次/二次monodromy为scalar、cusp单scalar semisimple且N²0，则三个centralizer下界之和≥4n²/3，而自足Scott/End线代≤n²+2，迫n≤2；rank2的projective triple直接矩阵唯一，几何上只是原universal E乘finite scalar character。有限性仅几何且用quasi-unipotence，算术常数角色/重数不偷除；多cusp特征值、额外branch、改base和高weight仍保留。不新增原p排除。
+
+自足线代核im(P−1)三项映射f及coboundary d，fd=0、两rank皆n²−1给Scott；Jordan centralizer逐对block min公式及rank2 bc=1/4矩阵均付。SGA7 IX§3法文3.5、3.5.2/式3.5.3、3.6和GHK §4.3 Euler式已亲读。原J模型逐c4/Δ核j，rank2有限扭只对几何π₁；未把原残余dihedral提升Tate或把算术multiplicity说成几何rank。更新原路线边界同页及原位置索引，不增加原消费者数。
+
+本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

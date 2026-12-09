@@ -96,3 +96,131 @@ $$
 Their sum is $4/3$, so their monodromy at one has exceptional eigenvalue $e^{-2\pi i/3}$. Squaring that reflection is not scalar. Its order-three behavior is suited to a parameter $s=1+(w/u)^3$ and does not remove a general contact of even order at $J=1728$ under direct substitution. Altering the upper parameters to meet both projective conditions (2) gives exactly the symmetric square already treated above. [Preprint, §§1.3, 3, 5](https://manvirjaswal.github.io/papers/x3-y3-zn/jaswal-x3y3zn.pdf).
 
 We have not used that preprint's main theorem or claimed that its entire proof has been verified. The theorem above only classifies the normalized hypergeometric systems (1) subject to (2). It does not rule out another rational parameter, additional singular fibers, a nonhypergeometric construction, or an argument that retains and controls more ramification. Such a construction would require its own map from the actual original curve and its own proof of the needed residual irreducibility. The absolute Serre uniformity gap is unchanged by this route boundary.
+
+## Appendix: a rank-two bound for direct-$j$ abelian replacements
+
+This is a boundary for the replacement construction, not an exclusion of an original exceptional prime. Unlike the normalized hypergeometric argument above, the lemma below does not assume rigidity, a companion matrix, regular unipotence, or a differential equation of hypergeometric type.
+
+### 1. An elementary three-matrix inequality
+
+Let $V$ be an $n$-dimensional vector space over an algebraically closed field of characteristic zero. Suppose $A,B,C\in\mathrm{GL}(V)$, $ABC=1$, act irreducibly. Write $z(A)=\dim\operatorname{Cent}_{\operatorname{End}(V)}(A)$, and similarly for $B,C$. Then
+
+$$
+                         z(A)+z(B)+z(C)\le n^2+2.                 \tag{A.1}
+
+$$
+
+Here is a linear-algebra proof, to fix the exact irreducibility input. Put $W=\operatorname{End}(V)$, and let $P,Q,R$ denote conjugation by $A,B,C$. Thus $PQR=1$. Consider
+
+$$
+ \mathcal D=\operatorname{im}(P-1)\oplus\operatorname{im}(Q-1)
+                       \oplus\operatorname{im}(R-1)
+
+$$
+and the map
+
+$$
+ f:\mathcal D\longrightarrow W,\qquad
+                (u,v,w)\longmapsto u+Pv+PQw.
+
+$$
+The trace pairing on $W$ is nondegenerate and invariant under conjugation. Its orthogonal complement to $\operatorname{im}f$ consists exactly of the endomorphisms fixed by $P,Q,R$. Indeed orthogonality to the three summands says successively that $Z$ is fixed by $P$, that $P^{-1}Z$ is fixed by $Q$, and that $(PQ)^{-1}Z$ is fixed by $R$. The first two conditions reduce these to simultaneous invariance. By irreducibility and Schur's lemma this space consists of the scalars. Consequently $\operatorname{rank}f=n^2-1$.
+
+The map
+
+$$
+ d:W\longrightarrow\mathcal D,\qquad
+ X\longmapsto((P-1)X,(Q-1)X,(R-1)X)
+
+$$
+has kernel the same one-dimensional scalar space, hence rank $n^2-1$. The telescoping identity $PQR=1$ gives $fd=0$. Therefore
+
+$$
+ \dim\mathcal D-(n^2-1)=\dim\ker f\ge n^2-1.
+
+$$
+Since $\dim\mathcal D=3n^2-z(A)-z(B)-z(C)$, this proves (A.1). It is the three-point End Euler/Scott inequality in a form requiring no cohomological citation. The equivalent Euler formula is also recalled in Guralnick–Harris–Katz, *Automorphic realization of residual Galois representations*, §4 ([authors' manuscript](https://web.math.princeton.edu/~nmk/combinedGHK9.pdf)).
+
+### 2. The rank bound
+
+**Lemma.** In addition to the hypotheses of §1, suppose
+
+$$
+            A^3\text{ is scalar},\qquad B^2\text{ is scalar},
+       \qquad C=\gamma(1+N),\quad N^2=0,\quad \gamma\ne0.         \tag{A.2}
+
+$$
+Then $n\le2$.
+
+The polynomial $X^3-a$, for the nonzero scalar $a$ in $A^3=aI$, is separable. Thus $A$ is semisimple with at most three eigenvalues. If their multiplicities are $a_1,a_2,a_3$, allowing zero multiplicities, then
+
+$$
+                       z(A)=\sum a_i^2\ge n^2/3.
+
+$$
+The same argument at $B$ gives $z(B)\ge n^2/2$. Write the Jordan type of $1+N$ as $2^r1^{n-2r}$, $0\le r\le n/2$. The elementary Jordan-block centralizer formula, obtained by adding $\min(s,t)$ for each ordered pair of block sizes, gives
+
+$$
+                          z(C)=(n-r)^2+r^2\ge n^2/2.
+
+$$
+Inserting these inequalities into (A.1) gives $4n^2/3\le n^2+2$, or $n^2\le6$. This proves the lemma.
+
+For a geometric irreducible constituent of $H^1$ of an abelian family, the square-zero unipotent condition in (A.2) follows whenever the cusp monodromy has a **single scalar semisimple part**. The semistable monodromy theorem gives $(T^e-1)^2=0$ after a finite base change; in characteristic zero a power of a Jordan block retains its size, so all unipotent blocks already have size at most two. The published input is [SGA 7 I, Exposé IX, Proposition 3.5, Corollary 3.5.2 and the semistable reduction theorem 3.6](https://grothendiecksga.com/read/sga7/fr/9-3.html); (3.5.3) is exactly the square-zero assertion. The condition is inherited by subquotients.
+
+Apply the lemma to the local monodromies on
+
+$$
+             U=\mathbf P^1_{\overline{\mathbf Q}}
+                              \setminus\{0,1728,\infty\}.
+
+$$
+Thus any geometrically irreducible $H^1$-constituent satisfying the projective cubic and quadratic contact conditions at $0,1728$, and the single-scalar cusp condition, has rank at most two. In particular increasing the genus of a proposed auxiliary Jacobian does not produce a higher-rank geometrically irreducible replacement while keeping these three conditions.
+
+### 3. What rank two means, geometrically
+
+Suppose $n=2$. None of $A,B,C$ can be scalar: if one were scalar, the other two would commute, giving a common eigenline. Consequently $A$ has projective order three, $B$ projective order two, and $C$ is a nontrivial projective unipotent.
+
+There is exactly one simultaneous projective conjugacy class of such irreducible triples with $ABC=1$. To check this directly, multiply $A,B$ by scalars and choose a basis so that
+
+$$
+ \operatorname{tr}A=-1,\quad\det A=1,\qquad B=\operatorname{diag}(1,-1).
+
+$$
+The two eigenvalues of $A$ are the distinct primitive cube roots. If
+$A=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$, the condition that $AB$ have a repeated eigenvalue gives
+
+$$
+       (a-d)^2=4\det(AB)=-4,\quad a+d=-1,\quad bc=1/4.
+
+$$
+For either choice $a-d=\pm2i$, diagonal conjugation makes $b=1$, $c=1/4$. Interchanging the two eigenlines of $B$ exchanges the two choices, replacing $B$ by $-B$, which is the same projective element. This proves uniqueness.
+
+The projective monodromy of the universal elliptic curve is one such triple. One may use the actual elliptic family over $U$
+
+$$
+       \mathcal E_j:\quad y^2=x^3-\frac{3j}{j-1728}x
+                                      -\frac{2j}{j-1728}.
+
+$$
+Its $j$-invariant is $j$; the local projective monodromies have orders three and two at $0,1728$, and are nontrivial unipotent at infinity. Equivalently the standard modular generators
+$\left(\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}\right)$ and
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$
+give this projective triple.
+
+After conjugation, any other rank-two geometric representation in the lemma consequently has the form
+
+$$
+                       \mathcal V\simeq H^1(\mathcal E_j)\otimes\chi
+                                      \quad\text{geometrically}.            \tag{A.3}
+
+$$
+Indeed projective equality makes the matrix quotient at every group element scalar; these quotients form a character $\chi$. If the local system has quasi-unipotent local monodromy, as $H^1$ does, each of the three generating local loops has root-of-unity image under $\chi$. Since the geometric three-punctured fundamental group is generated by two such loops, $\chi$ has finite image. Without quasi-unipotence, the scalar character in (A.3) need not be finite.
+
+This statement concerns the **geometric** fundamental group. It does not assert that an arithmetic constituent over $\mathbf Q$ has dimension two, that its constant-field multiplicity space is trivial, or that its constant-field character is finite. After a finite cover killing the geometric character and an extension of constants needed to define the data, a rank-two arithmetic comparison can still differ by a character of the constant-field Galois group. Finiteness of that character requires an additional arithmetic argument; for example, equality of the two determinant characters would make its square trivial. No such determinant identification is being silently imposed here.
+
+### 4. The precise limitation
+
+The lemma does **not** cover cusp monodromy whose semisimple part has several distinct eigenvalues. In that case $z(C)\ge n^2/2$ need not hold: its Jordan blocks must be grouped by eigenvalue, and the preceding bound can decrease. Nor does it cover extra punctures, a ramified parameter cover with additional preimages of the distinguished values, or higher-weight cohomology with unipotent blocks of size greater than two.
+
+These exclusions matter arithmetically. For example, on a cube-$J$ branch a rational cube-root parameter changes the marked base curve and its punctures. Such a construction must be analyzed on that actual base; it is not excluded by the direct-$j$, three-point lemma. Likewise a non-scalar finite cusp part can disappear at particular original pole orders only after proving the required divisibility for those orders. The conclusion here is a precise boundary for a direct weight-one replacement, not the nonexistence of all auxiliary abelian families and not a new bound for an original Serre prime.
