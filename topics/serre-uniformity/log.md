@@ -317,3 +317,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：根端核canonical doubling消Weierstrass选择，三点torsion packet排不同节点的torsion差；由实际外元作用导出高度Gram矩阵与δ非平凡。已核Le Fourn–Lemos已刊Th1.2(a)阈值/全像，quartic两域只并列不等同。
 实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:02:37.422942+00:00 actual git pull --rebase；public 已读12b05d9fcc92d92a95b24caa1c98117150dff6a4；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 23:04:29 UTC / Astra-serre-272e3495-20261206：results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md完整证明及接续记录同步。
+指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
+核验与边界：核分裂/惰性/分歧素的实际principal fractional ideal及dyadic两价，区别旧p-primary division-field类群。正整支用原r≥4p²+1和整数环Z[√−D0]取得order下界。同步补回前一canonical节点结论的GAPS索引，正文与证明不变。
+实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:04:35.917378+00:00 actual git pull --rebase；public 已读79fb38db5db9a80acb98cd07ce684934dcebe989；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。

@@ -62,6 +62,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md)。指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
+
 **R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module**（已证明）：[完整证明](results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md)。同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
 
 **R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field.md)。同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
@@ -101,3 +103,7 @@
 任大D/U、原浅极、变化原projective域的指定类群分量及原点特殊增秩仍未全面排除。最新全部层积已可用rad(T)，真正首逃/整个W只已在selected split处降低费用；selected-inert共振cusps的完整后续稿正核。外q窗内仍需同β同s同位排除，不得以别的频率或单独范数替代。
 
 原p扫描DONE，不扩范围扫描；只已登记p59一个结构诊断。Chebotarev辅助素不是原pole；generic零秩不排特化，局部相容不证明全局谱非零，固定对象的Northcott/Faltings不变为移动对象的共同阈值。已排的纯p二分域整支和未付来源均在完整档，不另计新覆盖。global专职审视全部完成量词并核新输入。
+
+## 原标记节点的结构约束（变化域秩上界未付）
+
+**2026-12-09-two-independent-coordinates-in-each-cartan-marked-kummer-point**（已证明）：[完整证明](notes/2026-12-09-two-independent-coordinates-in-each-cartan-marked-kummer-point.md)。统一大原p的每个Cartan标记节点取canonical双倍Z=(x,y)，其Kummer域恰H=K(E[p])/{±I}。真实外元σ经K内调整满足RσZ=±Z，故σ²Z=−Z，两个坐标同正高度且正交，在同一非平凡δ扭E^δ(H)上线性独立。原label另给ρ(σ)²=−I、det1；H(Z)/H^h为cyclic quartic且base含μp，不误认H(Z)为division field。变化域上的秩上界仍缺，未给绝对p界。

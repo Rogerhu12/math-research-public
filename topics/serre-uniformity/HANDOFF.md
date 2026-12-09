@@ -18,3 +18,16 @@
 
 22:54原生恢复，接回终端。最新pole-type多因子稿a7fe52225eb6d0c116b947080abb626f7a9dc736已推。紧接mirror Cl/3、cubic Cl/2以及合并small-inert ray/S4稿a24e0a646b4445890eb4d6531613308a0c248a85（取代未发9fbf单稿）；最后一稿给密度约束，仍无原r点态界。height正在付crossratio全部τ消失的θ1/3最后LT精度，尚不计已证；global保持全量词方向。
 终端补充回执：2026-12-09T23:02:37.422942+00:00 actual git pull --rebase；public 已读12b05d9fcc92d92a95b24caa1c98117150dff6a4；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+## 本次完成：actual_coefficient_mirror_ordinary_class
+
+**R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md)。指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
+
+核分裂/惰性/分歧素的实际principal fractional ideal及dyadic两价，区别旧p-primary division-field类群。正整支用原r≥4p²+1和整数环Z[√−D0]取得order下界。同步补回前一canonical节点结论的GAPS索引，正文与证明不变。
+
+本次实际同步：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+canonical节点两坐标稿已由终端推a49a57c5026310968d2d54f73114cdfa37b78244，四次并发拒绝均立即pull --rebase后成功。此项后继续cubic resolvent ordinary Cl/2及合并ray稿a24e0a6；密度不能作点态界。局部τ交比/neighbor消失稿a4e05316已完整读取，Flórez已刊Th5.5.1和单位导数公式已核，接着记录路线限制并换单位源。
+终端补充回执：2026-12-09T23:04:35.917378+00:00 actual git pull --rebase；public 已读79fb38db5db9a80acb98cd07ce684934dcebe989；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
