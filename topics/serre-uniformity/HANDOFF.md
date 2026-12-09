@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_k_gaussian_translated_squares
+
+**R2119-a-gaussian-contact-parity-for-every-original-cartan-field**（已证明）：[完整证明](results/R2119-a-gaussian-contact-parity-for-every-original-cartan-field.md)。任实际K=Q√−D及全部已达层积P_K，Y=(287496−J)/(287496−1728)在每个q|D,q∤42自动平方；Hilbert给强正奇Gaussian接触的精确奇偶，分母号e_K=χ_K(denJ)≡denJ modP_K保留。接触q1(4)有P_K|a_q(A*)/2、q≥P_K²；q3(4)用同一原整层主理想式付α¹²−barα¹²含11。进一步J=287496+Ht²，H任正squarefree、素因皆1mod4且prime42，t在2,3,7 unit且H整，则每个K在奇数个ℓ|H惰，全部实际层总积整除M_H=lcm|aℓ(A*)/2|。H=1或5时所有p>37满射，无1728支持/分母界；每个任大H也可用只涉及M_H因子的普通同余筛给无穷非整全满射族。H5且t≡19 mod169有正奇13接触，明确越过旧−7 norm及R2051族；任一般J仍不声称绝对界。
+
+根全文独核 a9cf3325：所有导子位在Y变平方、pole符号与n同余、2/3/7小位号及H正1mod4族；R20全文及R2051§§1–4、旧−7 norm核心、R2118全层主式接口重核。q=11用保剩余域全歧好化，own p=probe的普通性排除、非零trace2mod4、norm中p^(2a)及lcm合并无丢层。Legendre Hasse计数付CRT ordinary值，13精确赋值付非旧子族。Zywina原作者稿Lemma2.3支持核对；不把H任大或general parity当所有J完成。
+
+本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

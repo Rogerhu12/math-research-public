@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-gaussian-contact-parity-for-every-original-cartan-field**（已证明）：[完整证明](results/R2119-a-gaussian-contact-parity-for-every-original-cartan-field.md)。任实际K=Q√−D及全部已达层积P_K，Y=(287496−J)/(287496−1728)在每个q|D,q∤42自动平方；Hilbert给强正奇Gaussian接触的精确奇偶，分母号e_K=χ_K(denJ)≡denJ modP_K保留。接触q1(4)有P_K|a_q(A*)/2、q≥P_K²；q3(4)用同一原整层主理想式付α¹²−barα¹²含11。进一步J=287496+Ht²，H任正squarefree、素因皆1mod4且prime42，t在2,3,7 unit且H整，则每个K在奇数个ℓ|H惰，全部实际层总积整除M_H=lcm|aℓ(A*)/2|。H=1或5时所有p>37满射，无1728支持/分母界；每个任大H也可用只涉及M_H因子的普通同余筛给无穷非整全满射族。H5且t≡19 mod169有正奇13接触，明确越过旧−7 norm及R2051族；任一般J仍不声称绝对界。
+
 此前完整页面保存在[2026-12-08-GAPS-before-original_fermat_phase_mass.md](notes/2026-12-08-GAPS-before-original_fermat_phase_mass.md)；未付量词均保留。
 
 **R2119-the-denominator-mass-and-common-signs-of-the-original-fermat-phases**（已证明）：[完整证明](results/R2119-the-denominator-mass-and-common-signs-of-the-original-fermat-phases.md)。任变化真实不可约二分域F、任已达p^a，若原w在F真有p^s根，给同一有理trace在每个原pole的精确赋值d_q/p或−d_q/(2p)。后者组成S_p，全部2p^s|d_q、L在q未歧且q≡χ₂(q)=χ_K(q) mod整个p^a。J>0任签名时S_p分母对数质量严格>2/3，且log D1>2(H−log2048)/3；关键额外整数U≡±3 modp、|U|≥3，与全实trace在(−1,0)或complex支trace在(−1,3)合成。任三root-primes共享真pole同一正/负号，全部N_+有一pole q≥2N_+^(2/3)−1；≤3素时升到2N_+−1。J<0精确保D1³>w_real D²、w_real^−1≤max(2,|J|/32)。实际匹配质量不足就排global root，ordinary小F测试若反迫根则排首层；没有假设所有原曲线都满足根前件。
