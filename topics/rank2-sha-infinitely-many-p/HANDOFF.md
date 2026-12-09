@@ -45,3 +45,9 @@
 真热方程保留u_{2j}/j!的准确阶乘，给原单槽的固定半权代数函数。首Cartier在原点普遍为零，下一位才是原N_p端点；含补周期log(A/B)的全部p²校正已写成一个整超椭圆微分。整Hermite减法清掉所有移动Jacobi极，保留fixed old、无穷远及除p后不可丢的精确导数边界。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
 
 实际同步：2026-12-09 17:58:13 UTC，Actions run 48368061748 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95f6d369b16deefdc608e715d911805751285f60**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1550补证：全部原普通矩的固定3889维整旧函数迹
+
+两极Kronecker核的完整p^n迹是单位，故每个原有限标签有真整椭圆插值。与原G相乘后trace落在固定3889维旧Riemann–Roch空间，O值准确为原普通矩。完整旧射线上底section严格等于(ρ^n−ρ^{n−1})G，全部旧留数为单位；相反connected处有无条件整系数界和精确logarithm wrap边界，未由section非零偷换O非零。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
+
+实际同步：2026-12-09 17:58:16 UTC，Actions run 48368061748 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bd0142bee4afb1e4243d48c629db2144c1ca94ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
