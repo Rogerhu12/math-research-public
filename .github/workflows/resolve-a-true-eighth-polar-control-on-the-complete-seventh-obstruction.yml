@@ -1,0 +1,40 @@
+name: Resolve the complete coupled eighth and seventh reflection channels
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/resolve-a-true-eighth-polar-control-on-the-complete-seventh-obstruction-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  actual_positive_caps:
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0, 1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_whole_positive_darboux_disk_with_higher_boundary_modes_and_shoot_its_actual_material_reflection_trace.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_an_eighth_polar_control_on_the_complete_seventh_meridian_obstruction.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_complete_reflected_disk_through_its_fifth_order_load_with_free_turning_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_shoot_the_complete_fifth_order_positive_disk_and_mixed_annulus_on_the_certified_airy_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_focus_the_actual_second_angular_mode_of_isometric_positive_disks_and_develop_their_full_nonlinear_rims.py
+            /topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
+            /topics/visible-flex-new-mechanism/computations/resolve-a-true-eighth-polar-control-on-the-complete-seventh-obstruction-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy numba
+          OPENBLAS_NUM_THREADS=1 python 'topics/visible-flex-new-mechanism/scripts/r940_resolve_an_eighth_polar_control_on_the_complete_seventh_meridian_obstruction.py' 'topics/visible-flex-new-mechanism/computations/resolve-a-true-eighth-polar-control-on-the-complete-seventh-obstruction-20261209/request.json' positive-cap-fields ${{ matrix.case }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-true-eighth-and-seventh-loads-${{ matrix.case }}
+          path: positive-cap-fields/
