@@ -1,0 +1,58 @@
+{
+  "parent_run": 48348217991,
+  "strict_physical_parent": 48342171454,
+  "source": "0fce3a8d751aebfc1f33e280fc9b66242cea5f9e",
+  "same_radius": 1.01,
+  "multiplicative_factor": "6/5",
+  "outstanding_per_angular_partition": [
+    7466,
+    7328,
+    7256,
+    7142,
+    7146,
+    7258,
+    7332,
+    7463
+  ],
+  "strict_polar_leaves_reused": 1035996,
+  "registered_target_correction": "none",
+  "maximum_new_calls_per_partition": 4200000,
+  "parent_artifacts": [
+    [
+      16308478300,
+      "sha256:659c0d83b7c02c590ebb94d6786311eef9629de43e005446b6b0dedbfd255795"
+    ],
+    [
+      16308358547,
+      "sha256:a739196188876d7bb4295048556f96c1f0c78563071e0aeb45704da0fe2d227d"
+    ],
+    [
+      16308291246,
+      "sha256:8db7874d1e15aa28ca6c40a6d7b4d3aa97c9bfc0b70e3cc3dbe720a120bcbc2b"
+    ],
+    [
+      16308286605,
+      "sha256:71f72ad70b1815701f1d1aeb459d13e468dec97e020d6db0b00c1d407a7366b8"
+    ],
+    [
+      16307936824,
+      "sha256:13fb86080987dcadf64f99c5f537e902d984e02e2370feb8d786e5a905abb651"
+    ],
+    [
+      16307932497,
+      "sha256:35be4211c6e4f3706688c8cb9b21c8a7114638dfe0df0cf95418e288bab26c9a"
+    ],
+    [
+      16307182767,
+      "sha256:37d50f343615d42018a12b7e92412b500d71221e88897e4c898cc6edd9d00b92"
+    ],
+    [
+      16306922421,
+      "sha256:2e6766ce1d80127d4d6404abdd7c4ab275dd81d84d85f45a9bc6f40a2dec19b0"
+    ],
+    [
+      16306637288,
+      "sha256:196f51fcc8417dcce2c630d15b7d69d7e56d9ae3f55b2dc06d017b83939ee864"
+    ]
+  ]
+}
