@@ -5,6 +5,9 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 ## 本轮新增完整结论
 
+- **已证明 [R626：离锁型别相位均值的常数单调与全阶偶模式除子](results/R626-the-constant-field-and-the-even-phase-of-the-type-fixed-characteristics.md)** 8363483d。lift恒等式与严格正Jac给一维mean夹逼；raw常数改变量为径向-2Ka，typed/raw差仍付。$j|\sin(jT)|>.3$有独立整数证。非零角锁、uniform强管和原零仍各自保留。
+- **已证明 [R627：保全部返回history的二次谱缓冲](results/R627-a-quadratic-spectral-buffer-with-every-returning-history.md)** 2e57e1a7。双Duhamel中间为完整QUQ，两外halfweights误随跨区腿界的平方；原W355以上小于6.012j。a=.00028/L10000/J80000若全解析父质量均≤250000，两Gamma后误<.000420；独立BigInt2b2161a8，父质量是待测输入。
+
 - **已证明 [R625：真实两端有号密度及南端有限 Jost 修正](results/R625-the-signed-turning-profiles-and-both-finite-core-corrections.md)** adfa7712。南参考 $1.0766934<C<8.452729$、$\|C'\|<158.603689$；完整Mellin尾界给 $J=16384,s_0=.0000115$ 的真实参考修正加权 $<-.0714I$，全部signed cross保留。BigInt d3ca84b3；和R624北355相配，实际势余及完整后续匹配独立。
 - **已证明 [R623 八原场物理行与两完整真实P2能量](notes/2026-12-09-e68bc6c3-R623-original-probe-actions-and-two-measured-positive-energies.md)** 9944232d。真高Gram $>.00013970611I$；减原低矩阵后的参考正隙 $>.00020786223$。实际常数scalar相位给双gauge内H1右逆 $<7.41480$；完整连续物理行含真帽及负通量，尚未晋为真实Schur。
 
