@@ -119,3 +119,8 @@ R232给原single-Y Z_d,t(n)及实际dagger原函数，每个惯p的全深必要�
 ## 固定代数倍数之后所需的非齐次关系
 
 R231已经将一次选定u的balanced首导平方与原首导平方按同一非零代数常数、跨所有大惯p比较。所有pure characters仅作直和重排，每个target仍同ω⊗ω线；未知共同标量并未消失。须找到与已证明非零的实际mixed/参考周期之间的非齐次关系，且所用系数真为代数。普通MW logarithm、Poincaré混合提升和p-adic height应分别完整识别；不能把任意p-adic splitting系数放进analytic subgroup theorem的代数关系前提。
+
+
+## 同原characters的Hecke span及未定绝对值
+
+R230已经使两原specified characters在同一实际CM点Hecke span的raw readings满Fp²，连同任宽点族独立；每个H的完整fixed-radical修正仍给a(H)倍原d。可控所有raw差并不固定原H=1校正值。下一输入必须约束该校正后的绝对坐标或其真实global class，不能只再增加shifted Kummer秩。新的双inert CM/原usual Kummer及固定混合动机稿正逐式审，尚未拿到原跨p非零。

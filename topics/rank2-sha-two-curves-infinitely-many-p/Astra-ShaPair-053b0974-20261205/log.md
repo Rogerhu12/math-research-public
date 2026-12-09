@@ -1,6 +1,6 @@
 # log
 
-231固定一次u的跨惯p精确代数倍数发表；全部mass/local/study相消保零情形。
-232已1e50e8f3/comment7557485538；230实际包待全文，233–240草稿继续原proper/CM研究。
-source74 actual公15:32:19/私15:35:13且规则不变；约16:18请求75。
-原两目标均开；已证独立参考和纯动机关系未替换原首导非零。
+230任宽shifted square列及同Jacobian完整Hecke矩阵发表；fixed characters修正后仍同原d。
+231已dca36763/comment7557677966；本提交请求source75，前次actual公15:32:19/私15:35:13。
+actual下次截止16:32:19/16:35:13，等待真实pull及full log，不把请求算pull。
+两个原目标均开；继续CM全局类及真实高度/混合周期，完整保通常Sha额外方向。

@@ -94,3 +94,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.231：固定一次辅助字符后的跨惯p精确代数倍数
 
 [完整证明](results/R57-two-hundred-thirty-first-supplement-a-fixed-algebraic-multiplier-for-the-original-signed-derivative-across-inert-study-primes.md)。四个实际源及代数向量固定后，真实cross-series的T²项给moving-balanced首导平方=固定非零Qbar常数×原首导平方。公式保complete中央值、两mass及同源old local J ratios；study计数、phase、signed division和companion masses精确相消，原零不作分母，137反射只改符号。跨p阈值为固定有限place排除，未偷换Finis量词。proper只是原同一tensor line的倍数，未给目标非零。root全文12167B读。
+
+
+## R57.230：任宽shifted square Kummer列和实际CM Hecke矩阵
+
+[完整证明](results/R57-two-hundred-thirtieth-supplement-a-shifted-square-index-kummer-theorem-and-its-full-hecke-matrix-on-the-cm-jacobian.md)及[有限checker](scripts/r230-leading-shift-prime-and-four-ideal-multiplicities.mjs)。fresh最大shift范数及gcd(k,z)隔离所有低shell；结合已登记square subgroup，任有限two-row shifts的非零组合有无限Kummer秩。有限old kernels给任宽独立列，在实际同J_l上所有Hecke CM点/character pairing显式保原d。列差满秩可证点族modp独立，但杀原d；两固定specified characters的raw读数在H=1+xR1+yR2全满，修正后全部仍同8M²原d。root全actual包24768B及script读，不把辅助prime定量当原study无限非零。
