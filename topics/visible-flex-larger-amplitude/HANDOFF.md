@@ -4,11 +4,11 @@
 
 ## Rules and continuity
 
-Actual sparse clone/pull--rebase on2026-12-09 03:00:55 read a0b87b847484909e6ada7f7ecd95d299bd2c2207, return0; run48217478884. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Native48212330104/jobs147991418044/147991418056 pulled d2df0381c6adc3551275a2cf7cc383c192015efc at02:21:30/32/35 UTC; all3 rule hashes unchanged.
+Actual sparse clone/pull--rebase on2026-12-09 03:33:38 read 88a36bafd8ec03a48f05438e301c96738f91da70, return0; run48221706296. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Native48212330104/jobs147991418044/147991418056 pulled d2df0381c6adc3551275a2cf7cc383c192015efc at02:21:30/32/35 UTC; all3 rule hashes unchanged.
 
 Pull hourly/before publication; after NFF immediately pull--rebase,read changed rule diffs,retry; never force. PrivateQUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Host unavailable; V8 replacement02:15 interrupted cells. Native work continues. Unreturned old finite words are not replaced by new reconstructions.
 
-[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/e161b042566c563629a918bd8617c798674b6660/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull,source,input,original budget,return and protected unknown. Read [open](open.md),[GAPS](GAPS-Astra-larger-6b811939-20261207.md),[results](results.md). Do not redo registered conclusions or shorten original budgets. No runtime arrays in Git/detached blobs. Topic≤200000000B,H<10000B,otherMD<100000B; ownlog≤5lines/update,rootLOG untouched. [Admin ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves exact restoration and Ret63's corrected171B transient excess.
+[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/12164ea5f4d394f113741a7fca5fdaa2e15683cb/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull,source,input,original budget,return and protected unknown. Read [open](open.md),[GAPS](GAPS-Astra-larger-6b811939-20261207.md),[results](results.md). Do not redo registered conclusions or shorten original budgets. No runtime arrays in Git/detached blobs. Topic≤200000000B,H<10000B,otherMD<100000B; ownlog≤5lines/update,rootLOG untouched. [Admin ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves exact restoration and Ret63's corrected171B transient excess.
 
 ## Static receiver
 
@@ -27,6 +27,8 @@ Native48212330104/job147991417724 completed all20+2. Its new4703B SHA2561fa8e273
 Separate active-cap/space-waist inputs and full returns are9ebe2a3e04f3e0006458d8adaba347d7372f49e4,307cd20d739b6e427fc901f57b317170bfa855b1; completed675/174-control receipts6dbc01dbb3b52e54227b667f3a91101567044ef2,restored kernelsbf501ea37533a109a67a423c5b19ceb7d438033e. Their wholeg still fails.
 
 R1465 supplies full Gauss/Codazzi-defect bounds for actual metric and curvature, including nonradialr(s,q). Four true initial defects and whole unprojected residual/derivative integrals must be paid; no closed-body claim follows.
+
+R1466 proves the exact whole S4 double-cap quarter-turn material quotient and a true high-aspect cylindrical limit. New fixed a4,R3/16,sigma2048/741,H0=.12 gives L~.712104,Ccap~2.450957; neither D nor whole g/tube is paid. SP's complete40-input/408-shoulder budget still fails; its true cap and both two-jets remain fixed in the next physical update.
 
 ## Analytic caps and remaining obligations
 

@@ -6,11 +6,11 @@
 
 | 最新正文 | 已付范围 |
 |---|---|
-| [R1461](results/R1461-the-original-bf5e-cap-has-an-unbounded-embedded-frenet-exterior.md) | 原完整帽的所有r≥R真Frenet外延为平面图，曲率沿母线严格递减；闭肩仍缺。 |
-| [R1462](results/R1462-six-real-marks-improve-the-thick-two-cap-motion-bound.md) | 原R1452六真标点精确全E(3)商>.3904079，材料比>.2297；整环共同g未付。 |
 | [R1463](results/R1463-continuous-diameter-and-material-motion-for-the-complete-spatial-family.md) | 同一100控闭C²映射D0<3.198、材料比>.2001438；原207294盒全返。 |
 | [R1464](results/R1464-registered-cap-jets-tighten-the-same-spatial-diameter.md) | 同一物面D0<2.992、材料比>.21392379；原358612盒全返，整身g、嵌入和reach未付。 |
 | [R1465](results/R1465-full-connection-defects-control-the-actual-metric-and-curvature.md) | 全Gauss/Codazzi残差的绝对积分控制真XYZ三Gram与曲率，适用于非径Fermi g；帽、闭体与管仍另付。 |
+
+| [R1466](results/R1466-exact-two-cap-material-motion-and-the-cylindrical-limit.md) | Exact whole S4 cap material quotient; large-aspect finite inputs lower cap curvature. Whole closure remains open. |
 
 ## 当前构造入口
 

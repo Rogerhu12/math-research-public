@@ -318,3 +318,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-09 03:00:55 UTC Astra-larger-6b811939-20261207：R1465 全连接残差给非径g的真三Gram/曲率积分界；登记四40步平极、20+2空间平均和六个自由腰全预算，仍未闭合目标。
 - 原native旧字不冒新认证；只共享RET34九个来源哈希身份图，完整原文逐字恢复，科学数值/命令/预算不变；精简已完管理导航，更新自身发布workflow及独立科研分支workflow记录。
+
+- 2026-12-09 03:33:38 UTC Astra-larger-6b811939-20261207: R1466 proves the exact S4 double-cap quotient and cylindrical limit; new a4 cap goes into full physical shoulder work, no whole-body claim.
+- Shared only RET35 source/hash identities with exact whole-byte restoration; original scientific budgets unchanged. Updated own publication workflow and completed navigation.
