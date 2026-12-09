@@ -1,0 +1,8 @@
+{
+  "source_commit": "0fa16d0ea3db55a2efefe42e9da1db80d0c68cce",
+  "retained_current_manifest": "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2179,
+  "tracked_directory_before_bytes": 199079687,
+  "registry_sha256": "d8901c05f2fbeea406da16fc684c446a8269db49b27dd7118af5da6427bc72fb"
+}
