@@ -232,3 +232,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.263 — The ordinary companion and the exact critical pole
 
 [Complete proof](results/R57-two-hundred-sixty-third-supplement-the-ordinary-companion-and-the-exact-critical-pole.md). The genuine primed étale BGG quotient and the two-isogeny Clebsch–Gordan map identify the shifted bounded residue with the ordinary weight-zero companion BF class. The proof retains the conductor powers and derives the cross-multiplied Rankin–Katz factorization with every Euler and period factor. For the selected Artin refinement, the rank-zero donor's reverse Katz simple zero and the positive target factor prove the residue is nonzero, so the weight pole is exactly e−1. The original j=0 finite-character specializations still vanish, and no full original usual-Selmer bound follows.
+
+## R57.264 — The critical residue in the original target Kato line
+
+[Complete proof](results/R57-two-hundred-sixty-fourth-supplement-the-critical-residue-in-the-target-kato-line.md). The actual local orientation kills the entire donor component of the bounded residue, while the target component is T times a unit times its original Kato class. Hence the highest weight-pole coefficient has global cyclotomic order exactly 2 plus the length of the full strict Selmer module. Its order is at least 3 plus the usual Sha corank. This retains the entire excess and separates global divisibility from regulator vanishing; neither an order-three assertion nor an infinite-prime conclusion is inferred.

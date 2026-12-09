@@ -26,6 +26,8 @@ R261完整证明actual BB rank2 primed quotient支持raw BF；ordinary和critica
 
 需要一个独立的原whole严格维数上界，或对无穷study p证明实际angular/原Θ′非零。任一真类、plane、weight pole、全分支Katz函数非零、primitive首项或辅助q无限都不足。R262已完整证明pole≤e−1和唯一bounded residue，原ordinary地面NV不是其假设。R263已完整证明真实权零ordinary companion比较，并在指定Artin精化给pole恰e−1。最高留数乘log后原地面仍为零，原完整strict长度仍需独立控制。另一Artin精化的整轴导数非零/µ=0也不足原ground单位。
 
+R264给实际留数的精确全局式：X₀,B=0，ord_HA X₀,A=2+length X_strict(A)，且length≥1+corank usual Sha。必须独立证明无穷study p的第三全局Taylor系数非零，或另给whole上界；exact weight pole和rankzero donor simple zero均未支付它。即使Sha有限，也未证明strict length恰1，不能倒用此判据。
+
 R172固定tame ordinary packet与R259Gaussian balanced全层零已登记，避免重做。惯性p的非zero usual类保原Kummer条件，但其全群生成未证。
 
 ## 后续整个 Sha 目标
