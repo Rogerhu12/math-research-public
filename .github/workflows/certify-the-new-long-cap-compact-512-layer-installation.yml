@@ -23,7 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install --only-binary=:all: python-flint==0.8.0
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
       - run: python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_512_layer_physical_filter_and_its_two_true_morse_inputs.py topics/visible-flex-new-mechanism/computations/20261209-directed-through-the-new-long-cap-entry-and-512-compact-physical-layers.json complete
       - uses: actions/upload-artifact@v4
         with:
@@ -45,7 +46,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install --only-binary=:all: python-flint==0.8.0
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
       - run: python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_tangent_chord_cost_on_the_512_layer_morse_installation.py topics/visible-flex-new-mechanism/computations/20261209-directed-through-the-new-long-cap-entry-and-512-compact-physical-layers.json finite_motion
       - uses: actions/upload-artifact@v4
         with:
@@ -72,7 +74,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install --only-binary=:all: python-flint==0.8.0
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
       - uses: actions/download-artifact@v4
         with:
           name: true-compact-filter-and-own-ninth-input
