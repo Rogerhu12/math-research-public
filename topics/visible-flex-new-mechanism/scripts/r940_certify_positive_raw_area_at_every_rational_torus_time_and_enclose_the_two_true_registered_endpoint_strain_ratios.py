@@ -156,11 +156,32 @@ def endpoint(world,proof):
         eps=(ratio-1)/(ratio+1)
         out.append(dict(direction=direc,point=q[i].tolist(),dyadic_tangent=[float(y) for y in V],relative_eigenvalue_ratio_lower=str(ratio.lower()),fixed_registration_any_SPD_epsilon_lower=str(eps.lower())))
     return out
+def full_endpoint_immersion(w):
+    from forward_bounds import I,Spline,stack,normlast
+    from certify_complete_areas_and_material_motion import ai,convolution,values
+    den=int(w['denominator']);out=[]
+    for j in (0,-1):
+        C=I(w['controls'][j].astype(float))/den;n,m=C.l.shape[:2];surf=Spline(C)
+        for sub in (1,2,4,8,16):
+            H=surf.H;ex=(I(H[0][0])/n+I(H[0][1])/m)/(2*sub);ey=(I(H[0][1])/n+I(H[1][1])/m)/(2*sub)
+            err=normlast(stack([ex,ey]));lowest=np.inf
+            for a in range(sub):
+                z=F(2*a+1,2*sub);x=convolution(C,0,values(z,n,1));u=convolution(C,0,values(z,n,0))
+                for b in range(sub):
+                    y=F(2*b+1,2*sub);T=convolution(x,1,values(y,m,0));S=convolution(u,1,values(y,m,1))
+                    N=stack([T[...,(k+1)%3]*S[...,(k+2)%3]-T[...,(k+2)%3]*S[...,(k+1)%3] for k in range(3)])
+                    v=normlast(N)/normlast(stack([normlast(T),normlast(S)]))-err
+                    lowest=min(lowest,float(v.l.min()))
+            if lowest>0:break
+        if not lowest>0:raise ArithmeticError('endpoint immersion unclosed')
+        out.append(dict(endpoint=j,material_subcells=n*m*sub**2,uniform_smallest_tangent_singular_value_lower=lowest))
+    return out
+
 def main():
     ctx.prec=192;p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     w=np.load(p/WORLD);f=np.load(p/FRAMES);c=np.load(p/CHANGED)
     a=full(w,f,c);e=endpoint(w,json.loads((p/'globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json').read_text()))
-    rr=dict(all_times_have_a_regular_material_point=a,exact_same_endpoint_registered_metric_gate=e,scope='Area normalization is well-defined for every t. One regular material point per time suffices for positive area, without any claim of a global immersion. The endpoint relative bound is for the specified material registration.')
+    rr=dict(whole_endpoint_immersions=full_endpoint_immersion(w),all_times_have_a_regular_material_point=a,exact_same_endpoint_registered_metric_gate=e,scope='Area normalization is well-defined for every t. One regular material point per time suffices for positive area, without any claim of a global immersion. The endpoint relative bound is for the specified material registration.')
     (out/'all_time_area_witnesses_and_fixed_material_endpoint_relative_strain_of_the_rational_physical_tori.json').write_text(json.dumps(rr,indent=2))
     print('rational-all-time-and-endpoint',rr,flush=True)
 if __name__=='__main__':main()
