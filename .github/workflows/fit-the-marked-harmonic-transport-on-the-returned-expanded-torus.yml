@@ -1,0 +1,14 @@
+name: Fit the marked harmonic material transport on the selected expanded torus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/fit-and-physically-price-a-positive-two-mark-harmonic-transport-on-the-returned-241-phase-torus.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  selected_world:
+    uses: ./.github/workflows/continue-the-real-241-phase-torus-with-the-complete-harmonic-landmark-loads.yml
+    with:
+      harmonically_relabel: true
+      returned_world_run: '48241234598'

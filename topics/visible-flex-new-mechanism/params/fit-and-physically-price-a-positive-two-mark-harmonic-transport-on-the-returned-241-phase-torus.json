@@ -1,0 +1,18 @@
+{
+  "world_run": 48241234598,
+  "job": 148088531022,
+  "artifact": 16255950421,
+  "artifact_sha256": "2a3de63ffe4e8ba67f20c61542b2fbea2a6d7dfc73683d7b88396be3b95371e7",
+  "phases": 241,
+  "materials": 2125,
+  "smooth_material_coefficients": [
+    13,
+    15,
+    9
+  ],
+  "comparison_log_density": [
+    15,
+    9
+  ],
+  "work_radius": 0.955
+}

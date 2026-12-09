@@ -1,0 +1,19 @@
+# A physical update on the expanded torus
+
+The saved geometric parent is run 48234142864. Run 48236667424 supplied an independent material and time grid. The world was evaluated at 241 phases and 2,125 points, and all entries of the original shared two-jet were reconstructed at the 513 additional points. On the overlapping rows that reconstruction differed by at most $5.525\,10^{-14}$ in the implemented relative norm. This gives a larger starting log-spectral error of 0.1607366290 when the complete grid is priced. On the same grid the saved update attained 0.1577902513. The RMS decreased from 0.0465037113 to 0.0459919378.
+
+The selected update is the second exchange proposal at step $1/16$. Its largest world and shared-metric coefficient changes are 0.0015437500 and 0.0019500000. The observed focal factor for working radius 0.955 fell from 1.0037100426 to 1.0021461484 and remains above one. The sampled ordered rolling factor is 0.9998251829. The separate 123 directed focal tests still pass, with upper bound 0.9971303835. The two harmonic-load pairs used phase indices (20,198) and (0,240), and their aggregate discrepancy fell from 0.0065807409 to 0.0035388061. The world-load directional derivative test had absolute error $1.76\,10^{-10}$.
+
+The endpoint certificate for this selected body gives $D_0\le9.5493838111$, $\delta_{\rm mat}\ge2.8979486282$ and $\delta_E\ge1.1443186431$. Thus its certified material-motion excess over $0.3D_0$ is at least 0.03313348487. The analytic positivity certificate for the added map gives a minimum correction factor of $1148425110878065401/1152921504606846976$.
+
+For the two endpoint phases at material 1724, use the rational tangent direction $(-67108864,-35694371)/67108864$. Direct contraction of the saved binary derivatives gives the ratio
+$$\frac{192884093981162792457088161442689651490821684832756}{145485680114027583155186895316521169679632008418961}.$$
+Every common SPD form for these two **saved** derivatives has relative error at least $(R-1)/(R+1)>0.1400787466$. The directed endpoint guarantees concern the actual continuous images. This binary two-derivative obstruction and the all-time all-point table are distinct finite checks. Covering the analytic derivative uncertainty and every geometric pair would require additional estimates.
+
+The completed physical job is 48241234598/J148088531022, head e521e8bc5141a0f70e642fab30cfcdbf2e5bc296, artifact 16255950421 (73,118,752 bytes, SHA-256 2a3de63ffe4e8ba67f20c61542b2fbea2a6d7dfc73683d7b88396be3b95371e7). Its immediate predecessor 48240830145 stopped at a duplicate input basename before any scientific step. The completed job selects the original artifact's actual scoped filename.
+
+## A separate short arc on the preceding body
+
+For material pair (86,89) on the preceding body, interval Newton certified 3,136 signed-coordinate inclusions after the raw path and direction were centered in one common parameter. The upper bounds for curvature squared at the two actual endpoints were 0.822952838 and 0.823081594. The whole-path test could certify zero parameter length. Of the attempted cells 31 retained a speed range containing zero and 224 failed the curvature upper bound. This computation supplies endpoint data and no proof of clearance on the entire arc. Its original run is 48242138529/J148091540141 at 538286ce99970a58b13a3d04a46e05bf68b29b4b, artifact 16253639866 (1,001 bytes, SHA-256 813aead90db395d255ff7e2ad346377604db7cb1deb92d24465d9648d4908e97).
+
+[Physical source](../scripts/r940_continue_the_selected_inverse_shear_torus_on_all_intervening_times_with_the_exact_old_metric_and_actual_harmonic_landmark_forces.py). [Previous grid and two-phase test](R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md). [Short-arc source](../scripts/r940_preserve_parameter_correlation_in_the_actual_signed_guide_along_a_whole_short_torus_material_arc.py).

@@ -1,5 +1,13 @@
 name: Move the selected torus under the two marked harmonic coordinates and the complete reconstructed metric at every intervening time
 on:
+  workflow_call:
+    inputs:
+      harmonically_relabel:
+        type: boolean
+        default: false
+      returned_world_run:
+        type: string
+        default: ''
   push:
     paths:
       - 'topics/visible-flex-new-mechanism/params/continue-the-composed-torus-on-the-complete-fresh-time-grid-under-the-exact-old-comparison-and-two-harmonic-landmarks.json'
@@ -21,6 +29,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_two_landmark_harmonic_coordinate_transport_by_positive_periodic_material_shears_of_the_selected_expanded_physical_torus.py
             /topics/visible-flex-new-mechanism/scripts/r940_keep_directional_torus_support_widths_joint_with_both_registered_control_hulls_under_every_actual_affine_update.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load.py
             /topics/visible-flex-new-mechanism/scripts/r940_compose_the_actual_two_anchor_material_shears_with_the_returned_recentered_worlds_and_measure_the_complete_pairwise_metric_floor.py
@@ -380,11 +389,29 @@ jobs:
           path: topics/visible-flex-new-mechanism/actual-first-full-tensor-step
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
       - name: Evaluate both true argument charts and solve for the actual three-dimensional field and one common metric
+        if: ${{ !inputs.harmonically_relabel }}
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_continue_the_selected_inverse_shear_torus_on_all_intervening_times_with_the_exact_old_metric_and_actual_harmonic_landmark_forces.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && !inputs.harmonically_relabel }}
         with:
           name: complete-real-241-phase-world-variation-with-marked-physical-loads-and-one-smooth-comparison
           if-no-files-found: warn
           path: topics/visible-flex-new-mechanism/expanded-time-world-and-common-metric-under-the-two-actual-harmonic-marked-position-forces*
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.harmonically_relabel }}
+        with:
+          name: complete-real-241-phase-world-variation-with-marked-physical-loads-and-one-smooth-comparison
+          run-id: ${{ inputs.returned_world_run }}
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/actually-returned-full-world
+      - name: Fit the two-mark canonical comparison transport and evaluate the actual field under positive shears
+        if: ${{ inputs.harmonically_relabel }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_fit_a_two_landmark_harmonic_coordinate_transport_by_positive_periodic_material_shears_of_the_selected_expanded_physical_torus.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.harmonically_relabel }}
+        with:
+          name: actual-physical-harmonic-material-transport-with-both-certified-macro-landmarks
+          if-no-files-found: warn
+          path: topics/visible-flex-new-mechanism/anchored-harmonic-transport-on-the-entire-registered-selected-expanded-torus*
