@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148158278311 actual git pull --rebase：公2026-12-09T08:34:25Z已读2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f，私2026-12-09T08:34:31Z已读4b7daf2d30339b3ec0af9e263e1852e5fbad3131；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：finite_shifted
+
+**R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters**（已证明）：[完整证明](results/R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters.md)。固定原不可约二除域F而任J/二次扭曲/真pole，取同一E全部实际层N和J=A/D；任固定有理c=u/v的Z_c=|vA−uD|有logZ_c=H+o(H)，其1−o(1)对数质量在q>N^(1/4−ε)；c1728窗口1/3，非分支有理split-Legendre比较值窗口1/2且这些大q完全分裂于F正规闭包，不同固定c的大q互异。来自原derivative理想的单个height O_F(1+H/N)因子及Yu精确q^f有限处估计，f=1/2/3按原F剩余次数。任固定原二除有理参数的primitive线性形式Λ，N≪(1+P⁺|Λ|)^(4+ε)，并有N≪B_Λ log(2B_Λ)，B_Λ=2+Σ_{q|Λ,q∉Σ}q^f(1+logq)^4，真pole及指数任变。固定S定性旧R2099不重计；有理参数J1728子类不存在，故不把比较窗口套成空子类的3+ε。各大量素均可已出现，尚非全体绝对界。
+
+根逐项核固定/变动生成元、actual N 主理想分解及唯一变动 logarithm；完整核 Yu1999 pp337–339 (1.2)/(1.8)/(1.9)，adjoin i保持选定completion，坏素固定扩域补齐；Hensel按squarefree fiber乘重数，split目标原Frob自由作用，resultant消去有界及实处Lipschitz方向核清。BBGMOS Th2.2的非S-unit前件、S-norm=1及S-unit余支分开，R2099定性不重计；删除无理E[2]族不可能的有理1728参数应用。全部算术限制作用原曲线/原参数，未宣称构造异常点或统一排除大F/大support。
+
+本次实际同步：run48167530304/job148158278311 actual git pull --rebase：公2026-12-09T08:34:25Z已读2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f，私2026-12-09T08:34:31Z已读4b7daf2d30339b3ec0af9e263e1852e5fbad3131；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

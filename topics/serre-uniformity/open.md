@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters**（已证明）：[完整证明](results/R2119-large-prime-divisors-of-the-original-shifted-numerators-and-two-division-parameters.md)。固定原不可约二除域F而任J/二次扭曲/真pole，取同一E全部实际层N和J=A/D；任固定有理c=u/v的Z_c=|vA−uD|有logZ_c=H+o(H)，其1−o(1)对数质量在q>N^(1/4−ε)；c1728窗口1/3，非分支有理split-Legendre比较值窗口1/2且这些大q完全分裂于F正规闭包，不同固定c的大q互异。来自原derivative理想的单个height O_F(1+H/N)因子及Yu精确q^f有限处估计，f=1/2/3按原F剩余次数。任固定原二除有理参数的primitive线性形式Λ，N≪(1+P⁺|Λ|)^(4+ε)，并有N≪B_Λ log(2B_Λ)，B_Λ=2+Σ_{q|Λ,q∉Σ}q^f(1+logq)^4，真pole及指数任变。固定S定性旧R2099不重计；有理参数J1728子类不存在，故不把比较窗口套成空子类的3+ε。各大量素均可已出现，尚非全体绝对界。
+
 **R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three**（已证明）：[完整证明](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)。任原K=M槽、任J/U/rank，令d=sf(−3(J−1728))、B={q≥5|d:(3/q)=−1}，每q必是真pole。新dyadic 3-line两二次因式证明even d迫p11(12)、v2J6、v2(J1728)7、d/2=1(4)；与Hilbert reciprocity合成|B|≡r₂+r₃(2)，r₂为原E[2] sign在2分歧，r₃为d的Q3平方类−1或3。r₂≠r₃即B奇非空，直接排任整J，无height/class前件。非整上同曲线全部实际层N整除gcd_B(q²−1)，M部分N_M整除gcd_B(q−χM(q))且q≥2N_M−1，logden≥NΣ_Blogq；四width6 cubeclass行再有3N倍pole。旧tame/Tate只复用；奇偶强非空及全N消费者新增。任大d/gcd和相等两局部号仍未全排。
 
 **R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist**（已证明）：[完整证明](results/R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist.md)。原K=M、width6四行b=4p,4p²,p,p²、[J]=[b]=[s²]，保任实际d=sf(−3(J−1728))。若指定C:y²=x³+d³b² rank≤1，原小指数p∤n迫全部有理点在p局部去3挠后闭包恰A_k，k=floor(vpJ/3)≥h_p；对dV²=U³+b²的非零U，精确最小深度由w<0时−w/2、w=0或j时0、w>j时w−j给出。故一个独立p-unit U或ds²=1+br³且p∤r的有理解即排原首层，含移动d且局部3挠无需有理。p8两行负偶squarefree d、3∤d、d在p裂、3∤h(Q√d)时，逐位下降及Scholz/parity给Sel3恰1，免rank前件；仍需同一原数据上的实际p-unit点。旧d1二式判据不重计，高秩和全群深局部像仍开。
