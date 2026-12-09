@@ -18,5 +18,7 @@
       64
     ]
   ],
-  "normalized_probe": "unfiltered measured complete rim in dimensionless arclength"
+  "normalized_probe": "unfiltered measured complete rim in dimensionless arclength",
+  "cost_kernel": "exact finite support cuts in at most 20 dual directions",
+  "superseded_zero_answer_run": 48385373542
 }

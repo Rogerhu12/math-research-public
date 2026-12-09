@@ -33,14 +33,23 @@ def check(raw,clock,K,H,h,S,z,ng=64,na=50,nmax=26):
         L=np.repeat(lo,na);U=np.repeat(hi,na);center=(L+U)/2;rad=(U-L)/2
         target=b-A@center
         # Maximizing the dual separation over a unit l1 ball is equivalent to projection of this zonotope.
-        mat=csr_matrix(np.r_[np.c_[A,-np.ones(len(b))],np.c_[-A,-np.ones(len(b))]])
-        ans=linprog(np.r_[np.zeros(N),1],A_ub=mat,b_ub=np.r_[b,-b],bounds=list(zip(L,U))+[(0,None)],method="highs")
-        if not ans.success:raise ArithmeticError(ans.message)
-        dual=ans.ineqlin.marginals[:len(b)]-ans.ineqlin.marginals[len(b):]
-        # Select the sign from the two valid dual orientations by direct support evaluation.
-        def sep(y):return float(target@y-np.dot(rad,abs(y@A)))
-        if sep(-dual)>sep(dual):dual=-dual
-        v=sep(dual);res.append(dict(signs=list(role),residual=ans.fun,dual=v,norm=float(sum(abs(dual))),mean_min=float(min(ans.x[:-1])),mean_max=float(max(ans.x[:-1]))))
+        def cost(y):
+            return float(target@y-np.dot(rad,abs(y@A)))
+        def row(y):
+            return target-A@(rad*np.sign(y@A))
+        rows=[target.copy()]+[row(y) for y in np.r_[np.eye(len(b)),-np.eye(len(b))]]
+        best=0.;dual=np.zeros(len(b));upper=np.inf
+        for iteration in range(650):
+            R0=np.array(rows);M=len(b)
+            mat=np.vstack((np.c_[-R0,R0,np.ones(len(R0))],np.r_[np.ones(2*M),0.]))
+            ans=linprog(np.r_[np.zeros(2*M),-1.],A_ub=mat,b_ub=np.r_[np.zeros(len(R0)),1.],
+              bounds=[(0,1)]*(2*M)+[(0,None)],method="highs-ds")
+            if not ans.success:break
+            y=ans.x[:M]-ans.x[M:2*M];val=cost(y);upper=ans.x[-1]
+            if val>best:best,dual=val,y.copy()
+            if upper-best<2e-8:break
+            rows.append(row(y))
+        res.append(dict(signs=list(role),residual=best,dual=best,upper=upper,norm=float(sum(abs(dual))),iterations=iteration+1,LP=ans.message))
         ws.append(dual)
     wr=np.argmin([v["residual"] for v in res])
     return dict(radial=ng,angular=na,highest=nmax,positive_ranges=[[float(x[sg==i].min()),float(x[sg==i].max())] for i in range(1,count+1)],data=b.tolist(),finite_required_margin=float(res[wr]["residual"]),rows=res,dual_directions=np.array(ws).tolist())
