@@ -202,12 +202,14 @@ def price(E,G,nr,nu,off,width,quad,lam):
         rj,_=jvars(np.array([r]),np.array([0.]));tj=rj.atan()+(np.pi/4)*step(rj,.65,1.)
         if r>.795:
             yy=E.h*tj.cos()/tj.sin()
-            if yy.v[0]<=.4+width+1e-12:
+            if yy.v[0]<.4+1.25*width:
                 ll=max(0.,yy.v[0]-.4);depth=ll
                 for _ in range(3):depth-=(depth*hyp2f1(.25,.5,1.25,-lam**2*depth**4/6)-ll)*np.sqrt(1+lam**2*depth**4/6)
                 target=np.diag([yy.q[1][0]**2,E.R**2*(1+lam**2*depth**4/6)])
-                ig=np.linalg.inv(np.linalg.cholesky(target));hard.append(float(abs(np.linalg.eigvalsh(ig@g@ig.T)-1).max()))
-                mean=target
+                ig=np.linalg.inv(np.linalg.cholesky(target))
+                if ll<=width:hard.append(float(abs(np.linalg.eigvalsh(ig@g@ig.T)-1).max()))
+                q=np.clip((ll-width)/(.25*width),0.,1.);weight=q**3*(10-15*q+6*q*q)
+                mean=(1-weight)*target+weight*mean
         gg=np.linalg.inv(np.linalg.cholesky(mean));v=np.linalg.eigvalsh(gg@g@gg.T)
         g_rows.append(mean);A_rows.append(aa.mean());Xt.append(X);src.append(W)
         row_report.append((r,float(abs(v-1).max()),float(abs(k).max()),float(2*np.linalg.norm(X,axis=1).max())))

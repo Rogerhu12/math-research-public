@@ -1,0 +1,29 @@
+{
+  "shape": [
+    3.65,
+    0.6,
+    1.04,
+    1.08,
+    0.8,
+    0.5,
+    0.3
+  ],
+  "lambda": 0.12,
+  "width": 0.08,
+  "shoulder_angle_count": 1024,
+  "shoulder_depth_steps": 240,
+  "fixed_comparison_angular_quadrature": 384,
+  "cases": [
+    [
+      141,
+      192,
+      0
+    ],
+    [
+      221,
+      320,
+      0.327
+    ]
+  ],
+  "scope": "One explicit new physical sphere with the analytic offset-ellipse waist and full circular flat polar face. Develop its own new negative shoulder once. Freeze its single periodic angular and shared-radial Hermite position for every price. The independent material grids compare to the same prescribed hard metric and the same 384-angle radial tensor on the complete free annulus. No earlier physical or chart directions are replayed."
+}
