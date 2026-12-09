@@ -1,5 +1,5 @@
 {
- "entry": "sharp_world_diameter_and_persistent_focal_points.py",
+ "entry": "single_actual_transition_between_globally_certified_torus_domains.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1056,14 +1056,22 @@
   "sharp_world_diameter_and_persistent_focal_points.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_price_the_true_spline_diameter_and_the_actual_focal_points_inside_the_persistent_24_of_256_time_cells.py",
    "ad772ef8de8d480f07733c649c8464f90ca1b53f"
+  ],
+  "single_actual_transition_between_globally_certified_torus_domains.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_join_the_certified_initial_period_corrected_torus_to_the_actual_full_cartesian_tail_by_a_single_new_full_width_time_interval.py",
+   "7d7dff4c945c317a7b27b03ac01b4bd09412eba8"
   ]
  },
  "previous": [
-  16318170294,
-  "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
+  16315116710,
+  "1ead39fea63deac2955bf9ec1c1a95dc5f39786afc5b4051ffc86da18d2b8db8"
  ],
- "subject": "Price the actual spline diameter and maximized curvature of the changed 24/256 torus in the only persistent focal region",
+ "subject": "Transfer the true complete prefix and suffix radii using the sharper physical initial diameter and cover only a new one-phase connector",
  "additional_previous": [
+  [
+   16318170294,
+   "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
+  ],
   [
    16316012331,
    "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
@@ -1125,7 +1133,5 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": [
-  "remaining-blend-refined-focal-addresses.txt"
- ]
+ "restore_members": []
 }
