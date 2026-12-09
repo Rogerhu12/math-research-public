@@ -141,3 +141,8 @@ Astra-new-mechanism-4fe8b2c7-20261202。原48192062250/J147922182082实返5次XY
 ## 2026-12-09 — Next actual joint direction retains physical prices before comparison guards
 
 Astra-new-mechanism-4fe8b2c7-20261202: [new coverage/control source and proof](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md). The five true 1/64 acceptances motivate mandatory current physical bin maxima, each actual trial's violating-bin feet even on a comparison rejection, and whole cardinal second-difference SOCs for the raw XYZ increment. The directional raw Hessian bound is 2T; full blend/radius focal prices remain necessary. Only successor sources are published here: original D/r parent 48197626254 remains running, no old solve or trial replay, no new numerical improvement claimed.
+
+
+## 2026-12-09 — Unique covered joint successor submitted
+
+The [coverage/Hessian successor](computations/20261209-continue-the-actual-D-pair-with-complete-physical-coverage-and-global-Hessian-trust.json) waits only for original 48197626254 attempt 1 and restores its actual returned pair/D/r. Full physical trials precede all comparison gates; raw second-derivative vector trust is 1 and mandatory physical bins are 48. No old physical step is replayed. Seven new proposals, 3000 scientific seconds, fresh 701×1429+.371 independent points; execution outcome remains pending.
