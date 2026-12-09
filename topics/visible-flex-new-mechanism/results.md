@@ -489,3 +489,5 @@
 - [Γ20北法向支撑的实际第五实体，48416711231](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。同一真方向半步通过独立log峰及有限四球、焦和径门。
 
 - [完整手性腰的真负Cauchy肩及其同二喷接帽](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)。
+
+- [Complete continuous tube of the quadratic eighth-step torus](results/R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md). All 332 time slabs, equal area and both large signed motions; separate harmonic lower bound.
