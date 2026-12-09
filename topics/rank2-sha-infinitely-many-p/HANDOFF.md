@@ -15,3 +15,5 @@
 原非中心值 $V_{p,j}$ 延成restricted整幂级数；真实Selmer下界使其常数与一次项为零，整Kronecker展开在 $p^4$ 下只剩二、三次项。因此全部首层检验严格归结于原 $V_{p,1},V_{p,2}$。固定648次实数域及原 $\psi_{90}$ 二阶根公式恢复每个真旧标点的完整zeta值，给两项读数在同一 $G,H,C$ 有理迹与固定超几何 $D,U,V$ 上的精确系数公式，保留第二项的唯一 $p$ 分母。尚需两项至少一项赋值不超过三在无穷研究素数成立。[完整证明](results/R1508-two-fixed-rational-traces-reading-all-first-layer-noncentral-tests.md)。
 
 实际同步：2026-12-09 09:38:59 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b576051910b5830686e7a7c5a9fa6023e0cb7de3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 09:39:02 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **435d823d2b53bf76fdebdf4693ee9a3f8db3097f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
