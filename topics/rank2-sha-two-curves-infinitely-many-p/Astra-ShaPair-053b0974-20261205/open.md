@@ -219,3 +219,7 @@ The target–donor tensor now has compatible fixed-S integral primitives and a u
 ### After R57.256: actual first-layer constraints still need an upper bound
 
 The two unit norm defects each lie in {0,1}; together they exactly count target capitulation, and the whole R255 target ideal counts the trivial Jordan blocks. If both original whole primaries are infinite, the actual first-N-layer p-class group has the stated two-block rank at least ten. Large class groups satisfy these constraints; no independent contradiction for infinitely many study primes is known. Testing one strict MW character of I_p gives less information than testing its entire target component. Continue the full usual-Selmer bound, not a replacement by a chosen finite row.
+
+### R57.258 — preserve the actual cubic layer contribution
+
+The [complete exact control](results/R57-two-hundred-fifty-eighth-supplement-exact-cubic-companion-control-at-a-target-detecting-tame-prime.md) gives two invariant cyclic cubic-companion slots of order p^h in the true target-detecting degree-p^h ring-class layer. At finite depth m their orders are p^min(h,m); the local finite condition is the propagated unramified condition, not zero. This is forced by c·a³=q². Thus the R257 cofinite *ground* elimination does not supply a target-only auxiliary Euler system. The missing original usual-Selmer bound or nonzero critical geometric input remains required. R257 actually pushed ea364a96 and was reported in #85/7565958524; R256's postponed comment succeeded as #85/7565897395.
