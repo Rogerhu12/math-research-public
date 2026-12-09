@@ -145,3 +145,8 @@ original继续完整有色余积及固定弦的原值；literature继续真实�
 ## R169：原Hilbert分子的单一有理CM周期
 
 169：在同一真实Hilbert向量上切出共轭有理closed-orbit局部段；全rational k单位平均只余平凡与一个quadratic两通道。后者通过χq∘N点态有理twist，完整L乘积含根号−1的Π⊗χq，故其全局trivial toric functional恒0。于是原I1(fcl)=2(A+B)/(q+1)，无剩余q角或Jacobi因子。固定odd-coset元的理想为bR73；原有理PGL2谱全部列出，真权均保，单个J(2)分量不代完整原scalar。仍须无穷研究p的这一真period首系数非零。 [完整证明](results/R57-one-hundred-sixty-ninth-supplement-the-original-hilbert-numerator-as-one-rational-cm-period.md)。这里严格估值v(I1/(A−B))=1使用v(ξ(g)−1)=1；有限角色值不是解析零点。全部PGL2分量和真权必须一起保留。
+
+
+## R168：固定特征零selector与原整数的线性窗口
+
+168：把167的第一层整数S₂写成固定level的两份harmonic theta系数，并保全部理想、旧标、两坐标及p整除层，真全q展开为T_(p²)F₁+barπ^(6h)T_pF₂=96S₂f_E′ mod𝔭。Cartier与固定E′的de Rham投影将原读数压到O_X(p)范数窗口；Legendre多项式和显式Wronskian给特征零selector，固定cusp处全部jet与其他分母成本O_X(p)。完整各cusp的真实unit-depleted unary lift把谐波分子上界降至h log p+O_X(p)，h=p−1。未将不同p的分子当同一个整数；仍缺共同非零对象的净乘积公式。 [完整证明](results/R57-one-hundred-sixty-eighth-supplement-fixed-level-harmonic-theta-and-a-characteristic-zero-selector.md)。已给真正特征零来源，不能再把selector列为未知。剩余问题是把这些随p变的实际读取接到同一非零整数或子式，并严格核算全部有限分母及复嵌入；单个S₂ modp为零只给一个素因子。
