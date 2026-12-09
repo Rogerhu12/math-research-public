@@ -25,3 +25,13 @@ root逐字审核23b13004e73c26300a649d30ecc41c340a3a3255全部11802字，独推2
 本次实际同步：run48167530304/job148272855794 actual git pull --rebase：公2026-12-09T11:49:21Z已读cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8，私2026-12-09T11:55:06Z已读cd331b6497f993277ed1483045fcc0c361bb06ef；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mixed_ramified_unramified_denominator
+
+**R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic**（已证明）：[完整证明](results/R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic.md)。在真实 $F_t,t=9u$ 奇、$D_0=12u^2-1$ 全奇赋值条件下，允许独立任深块 $D_1=3t+8$、$13\nmid D_1$，原分母 $D_0^eD_1^{2f}$。新块每q的原positive标须为 $\theta\equiv2$（$(13/q)=-1$ 自动，完全split保显式真实标条件）。norm-one $W=(2-\theta)^3/D_1$ 同步主化第二块，四log Yu在两块都有 $q^{f_q}\ll t^2$；五函数degree8 Padé矩阵恒det $S^{40}$，原全体q给同五整数 $D_0^{10}$ 整除，固定坏素全部支付，迫充分大t有e≤19。ST遂给全 $N\mid e$，排所有 $p>37$；余有限t亦全N有效有界。不要求两块同比例/质量或 $p\mid t$、class条件。根 $\theta_i^2+(t+2)\theta_i$ 的真实双块例已核exact denominator；其固定root-position本已覆，不重计，新增量词为全部真实位置及独立f任大。
+
+root逐字审核df9bc3ab3e7e8284d7786bf12ed2d23aeabfe7d2全部8365字，独推W两类local valuations、F4/F5 arctanh addition与S参数、两组Yu真residue degree、D0^10同整数与size；在V8独立重算40×40det156mod1009。aux全文独审、另独算det156并补核显式cubic/J与2、3精确分母。q13只排D1，不从D0偷删；所有11/13/17/19损失由固定常数支付，全split正标条件保留。旧b=2点与旧主分母定理不重计为新增族，真实新消费者为独立第二块f无界、原位置可变。
+
+本次实际同步：run48167530304/job148272855794 actual git pull --rebase：公2026-12-09T11:49:21Z已读cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8，私2026-12-09T11:55:06Z已读cd331b6497f993277ed1483045fcc0c361bb06ef；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

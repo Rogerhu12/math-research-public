@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md](notes/2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md)；未付量词均保留。
+
+**R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic**（已证明）：[完整证明](results/R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic.md)。在真实 $F_t,t=9u$ 奇、$D_0=12u^2-1$ 全奇赋值条件下，允许独立任深块 $D_1=3t+8$、$13\nmid D_1$，原分母 $D_0^eD_1^{2f}$。新块每q的原positive标须为 $\theta\equiv2$（$(13/q)=-1$ 自动，完全split保显式真实标条件）。norm-one $W=(2-\theta)^3/D_1$ 同步主化第二块，四log Yu在两块都有 $q^{f_q}\ll t^2$；五函数degree8 Padé矩阵恒det $S^{40}$，原全体q给同五整数 $D_0^{10}$ 整除，固定坏素全部支付，迫充分大t有e≤19。ST遂给全 $N\mid e$，排所有 $p>37$；余有限t亦全N有效有界。不要求两块同比例/质量或 $p\mid t$、class条件。根 $\theta_i^2+(t+2)\theta_i$ 的真实双块例已核exact denominator；其固定root-position本已覆，不重计，新增量词为全部真实位置及独立f任大。
+
 **R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level**（已证明）：[完整证明](results/R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level.md)。原全层 $N$ 的positive-contact determinant新增真实小位权重：$L_2=v_2J-9$（$v_2J>12,3\nmid v_2J$），$L_3=v_3J-9/2$（$v_3J\ge5,[2J]_{\mathbf Q_3^3}\ne1$，含三倍赋值的noncube unit）。两真good模型与同一惯性平方在整个truncation给order3图，故与全部旧 $q\nmid6N$ 正接触同时满足 $G_N(X+L_2\log2+L_3\log3)\le3\cdot2^{\omega(N)-1}C(H,d_N)$；任何固定正质量比例迫全 $N$ 有效有界。新消费者为全部真实 $F_t$、$t=6^{3k+1}$ 内任意整原 $J$，其全 $N$ 绝对有效有界，含 $p\nmid t$：非canonical由既证整值唯一性，canonical的2/3真接触共同支付几乎全部height。旧single-prime已覆盖单处主导的canonical $2^n,3^n,5\cdot3^n$，明确不重计；未判一般少质量输入消失。
 
 此前完整页面保存在[2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md](notes/2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-a-principal-ideal-at-the-ramified-poles-of-an-original-moving-cubic**（已证明）：[完整证明](results/R2119-a-principal-ideal-at-the-ramified-poles-of-an-original-moving-cubic.md)。真实 $F_t$、$t=9u$ 奇、$D_0=12u^2-1$ 各素赋值 $r_q$ 奇，显式 $V=(3\theta-t)/(3\theta+2t)$ 范数1且 $(V)=\prod_{q\mid D_0}(\mathfrak l_q/\mathfrak r_q)^{r_q}$。这与同一原 $w$ 在真奇极点的线性/分歧位顺序完全一致。$p>37,p\parallel u$ 时，若 $\mathrm{den}J=D_0^e,p\mid e$，ordinary-unit 局地单射直接使 $w$ 为全局 $p$ 幂，与旧严格偶极点质量 $>2/3$ 矛盾；任大 $t$、首层和最低接触，无类数或二次单位前提。特别 $D_0=q^r,p\nmid r$ 时该域内所有仅有极点 $q$ 的真实原曲线均满 mod $p$；$D_0$ 为素数时其 $-1\bmod p$ 已通过简单Tate余类，不冒充已有冲突。一般以 $p^c=\exp\mathrm{Cl}(F)[p^\infty]$ 匹配 $d_q\equiv ph r_q\bmod p^{c+1}$、其余深度被 $p^{c+1}$ 整除，亦迫余极点质量 $>2/3$。全有限位、同一原标记及真实全局根已核；一般不匹配极点和任意系数仍保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md](notes/2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md)；未付量词均保留。
-
-**R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter**（已证明）：[完整证明](results/R2119-the-unique-integral-invariant-in-a-moving-cubic-field-with-smooth-parameter.md)。固定有限素数集 $\mathcal S$、$t\ge4$ 为 $\mathcal S$-smooth、$4t^2-27$ 非平方，真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 内所有整原 $J$ 满足 $v_2J\ge8$ 时，证明 $J=256t^2$ 或 $h(J)\ll_{\mathcal S}\log\log(10t)$；再把原单位本身放入单一嵌入的非零 Baker–Wüstholz 形式，证明充分大 $t$ 的整 $J$ 唯一为 $256t^2$。非canonical支的 $t,h(J)$ 及全部实际层积 $N$ 都有效依 $\mathcal S$ 有界，包含 $p\nmid t$ 及 $\delta=0,6$；canonical支仍 $N/d_T\ll\log(2t)$。任正整数 $s$ 无支持限制，$F_s\simeq F_t$ 亦迫 $s=t$ 或两参数有效有界。两真单位的三对展开、秩二指数界、纯二幂退化的 $4/5$ 项及最后实际单位参数逐项支付。$t$ 奇或 $3\nmid v_2t>0$ 时二处前提自动；不宣称canonical异常素、任意移动支持或非整全支已排。 又解除固定素数支持：$\omega(t)\le r$，$Q_t=\prod_{q\mid2t}\max(1,\log q),L_t=\log(2+Q_t)$ 时，非canonical支有效 $\log t\ll_r Q_t^2L_t^2$、$h(J),N/d_T\ll_r Q_t^2L_t^3$。因而 $t=q^n$ 的实际系数 $p=q$ 对任 $n$ 绝对有界，不要求 $3\nmid n$；更一般原 $p$ 无需除 $t$，若 $P^+(t)\le p^B$ 且素因数数量至多固定 $r$，仍有效依 $r,B$ 有界。canonical原支保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
