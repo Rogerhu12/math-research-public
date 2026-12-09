@@ -262,3 +262,11 @@ Root完整读18元正式与原18 JSON（e67293f1），并独立Fraction复核κ<
 原生actualpull 2026-12-09T22:09:30.687423+00:00，origin/main 25170fcc06a124a617937523cc6fee835e9e8158；local rebased HEAD 25170fcc06a124a617937523cc6fee835e9e8158。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:09:58.043486+00:00，origin/main 36682406bb2798073e8d8336260cf1c80da65c4e；local rebased HEAD 938168649c2c4c108061866b1798cbaf1ac01b46。两README逐blob核原同，无新差异。
+
+第一ψ精确Fraction原9940B SHA32e44a76及1619B output257051b5已同原两实际SHA输入独立复现。root完整推导P Lrawh=N(-1+beta)-dtheta P(Nlambda)+Vh+M+κbκ；Φ=C_aψ∈H1∩P355使lambda Phi_theta仍H1，原whole flat N<1.220e−15只用在完整有效测试；修复体另由真实N²/强Π方程付，未H^-1升级L2。原210/251片输入与原clock覆盖均完整，不假h高带小、不称uniform球或61970已闭。
+
+原生actualpull 2026-12-09T22:11:06.732950+00:00，origin/main f2057cd77d9803f3dbb85f9a18b59cc7a83a50d2；local rebased HEAD f2057cd77d9803f3dbb85f9a18b59cc7a83a50d2。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:11:28.643394+00:00，origin/main 194187ce8f5cb6d31cbe98e8136c94b3c71eabca；local rebased HEAD d6cb178b2215cd7ddfa2d5836c867ff6fbb8d8bf。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:11:48.045637+00:00，origin/main 4901510b7353fa5a112625e7b4fb15609e8f5f09；local rebased HEAD 152ddf3d8d3b901fc708acb649924f3ab026d782。两README逐blob核原同，无新差异。
