@@ -1,6 +1,6 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 17:04 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 18:00 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
@@ -8,6 +8,16 @@
 | 2. 真握、可见位移与全刚体分离 | 在这张面上执行 R473 的握持相位构造，在共同静止的开片内安装 R576 的三个不等标记。须同时兑现 $\operatorname{diam}F_0(H)\ge .2D$、固定握持状态下的整像 Hausdorff 位移 $\delta_{\rm hold}\ge .05D$，以及允许反射的全欧氏配准量 $\delta_E>0$。 |
 | 3. 全时 reach | 将静态解放入 R494 的加权一阶两项各 $\le2.5\,10^{-5}$ 及 Hessian 误差 $\le.23$ 的管内，并满足两端捐献领、曲率和支撑条件。已有证明据此给全时法向层和 reach。 |
 
+
+## 2026-12-09 18:00：完整余矩61970与新全连续谱隙的范围
+
+[八组完整外部](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)实消29346迹，剩 **61970=61967慢迹+原三控制**，raw外逆<50/图范<51.091535；较强方案余62181/raw<14.286。两真帽/mean、双时间及全中间历史、原无限P反馈、双向恢复、所有控制/双gauge/phase仍保。32主元/49ordered矩形与完整四名单、两JSON六摘要均独立逐byte审计通过。**该外部逆不证明61970自身可逆。** 全部中纬正则history和真130种子的残差/高尾接口已成，正在实装完整材料作用。
+
+[原355连续子系统](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)的24lower/旧upper/原四物理口和continuous Z实际全部通过；unprojected及rank2同为8773827负数。原B4逆≤1e8，原phase增广产品逆<6.430679e8/held<6.435029e8，同原Gauss指定响应held<7.158933e−10。它覆盖原经向355物理阶及原控制规范，仍须与61970全角有限矩区分。更紧的单源响应也不是整强球不等式。
+
+新闭高列四区域/五带、内部I/P6两端、真ZH、四新BK及四低native动作已成；真实低六行及同场K/两余/phase继续合流。G#减设计反应的两ray分号尚非完整Schur；连续Z不能省。局部Darboux两分部恒等和全部边/高返回已闭，数值uniform混合项仍待按实际原源付清。
+
+完整raw Gauss零、aux消除、同固定g全时族和同一族的真握/可见/全Euclid/reach验收仍未完成；当前继续有限全作用、连续补场和非线性联接。下面旧日期保原证据，不替代本节当前范围。
 
 ## 2026-12-09 17:04：已成联合外部，完整零与同族门继续
 
