@@ -1,0 +1,106 @@
+name: R634 all physical wave histories and both eight-group exterior inverses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-eight-group-midpoint-exterior.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.mjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.json
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Restore both complete cap forms and all ordered material rectangles
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48346825216'
+          artifact-ids: '16305342573'
+          path: work/material
+      - name: Evaluate both inverses and preserve their exact angular lists
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes')
+          source=root/'2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.mjs'
+          material,=pathlib.Path('work/material').rglob('two-complete-cap-price-tables.json')
+          out=pathlib.Path('work/results')
+          out.mkdir(parents=True,exist_ok=True)
+          flat=root/'2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.mjs'
+          flat_run=subprocess.run(['node',str(flat),'1024','32768','40000','45000','64000','75000'],capture_output=True,check=True)
+          flat_report=json.loads(flat_run.stdout)
+          if len(flat_report['checks'])!=27: raise ValueError('incomplete directed midpoint certificate')
+          (out/'direct-flat-reaction-prices.json').write_bytes(flat_run.stdout)
+          subprocess.run(['node',str(source),str(material.parent),str(out)],check=True)
+          def sha(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+          first=None
+          for label,count,removed,top in [('strong',62178,29135,278828105029535),('smaller',61967,29346,272671462819012)]:
+              tr=list(map(int,(out/(label+'-retained.txt')).read_text().splitlines()))
+              rm=[tuple(map(int,s.split())) for s in (out/(label+'-removed-signed.txt')).read_text().splitlines()]
+              if len(tr)!=count or len(rm)!=removed or tr!=sorted(set(tr)) or tr[0]!=0 or tr[-1]!=top:
+                  raise ValueError('invalid original finite coordinates')
+              whole=set(tr)|{j for j,s in rm if abs(s)==1}
+              if len(whole)!=91313 or (first is not None and first!=whole):
+                  raise ValueError('inconsistent original trace space')
+              first=whole
+          receipt={'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
+                   'source':sha(source),'completeHistorySource':sha(flat),'input':[48346825216,16305342573],
+                   'output':{p.name:sha(p) for p in sorted(out.iterdir()) if p.is_file()}}
+          (out/'eight-group-exterior-receipt.json').write_text(json.dumps(receipt,sort_keys=True)+'\n')
+          print('R634_EIGHT_GROUP_EXTERIOR_RECEIPT',json.dumps(receipt,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-complete-eight-group-exteriors-${{ github.run_id }}
+          path: work/results
+          if-no-files-found: error
+          retention-days: 7
