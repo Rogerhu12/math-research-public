@@ -199,3 +199,39 @@ R1536 在 $\pi_{1296}$ 上保留 $(-648,-2592)$、$(2500,225)$、$(-200,-180000)
 - R1494 的真实全局 Robert 导数及原严格 Mordell–Weil 线，其系数仍待跨 $p$ 非零。R1484 已证每个充分大 ordinary $p$ 的原 Mordell–Weil 混合高度非退化；这没有排除整个 compact Selmer 中额外的 Sha 方向，勿重复证明该较小高度结论。
 
 所有结论以整个通常主部为准；固定有限个已证素数、固定 $p$ 的辅助素数无穷、别的端点或别的角色非零，均未满足主题完成标准。原结果及全部证明见 [结果索引](results.md)；更细的未证命题见 [GAPS](GAPS.md)。
+
+
+## R1543–R1548 的当前推进入口
+
+### 原 Artin 值的真实整估计
+
+R1543 现已在同一固定点的仿射除点塔上定义真正的有理正 Artin 商
+\(A_n(s)=L_{Y_n}(\bar\psi^2,s)/(L_K(\bar\psi^2,s)\prod_{j\le n}L_{V_j}(\bar\psi^2,s))\)，其临界值满足 \(A_n(1)=p^{2c_m}A_n(2)\)。完整虚拟判别式、原 old Euler、实际加法 Kummer 角色及原点 resolvent 都已支付。两份补证分别给原有理商的分母和分子界；R1546 的未拆分整 norm 张量给 \(v_p Z_{Y_n}\ge-d_{Y_n}/2\)、\(v_p Z_{V_n}\ge-d_{V_n}/2-2n\)，没有除 \(d!\) 或倒置全部判别式。其余增长项仍随域度变大，未给严格像所需上界。
+
+单个线性反分圆 torsion resolvent 已有与深度无关的标记上界 \(\log(C\log(2p))/\log p\)；这不是原仿射分子。对原仿射 Kummer 角色则另在完整整加法群环内得相邻径向值的 \(p^{2(j-h)}\) 同余，包含真实 p 导子和 e=0 双 smoothing。继续将这两种实际信息接到同一严格像，不能互换角色。[R1543](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)；[R1546](results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md)。
+
+### 同一个固定 unary 截面的两种原期间
+
+R1545 的普通侧已给两个真正整 unary 测度及完整七分支单位参考。原通常主部无限恰为首槽 logarithmic moment 为零；固定 reduced frame 的导数 \(u_k\) 给它所有原角矩。普通坏素数迫每个正 \(k\equiv0\pmod{p-1}\) 有 \(v_p(u_k)\ge2(1+v_p k)\)。邻近非原角的曲率递推非零不能代替这个条件。
+
+惰性侧已完成全层闭合。用同一 \(u_k\) 构造的整 restricted interpolation \(N_p(X)\) 满足
+\[
+ J_p^{\mathrm{in}}=-2N_p(0)/b,\qquad
+ \min(2m,\operatorname{cont}_p\mathcal H_m)
+       =\min(2m,m+v_p J_p^{\mathrm{in}}).
+\]
+这里 \(J_p^{\mathrm{in}}\) 是原 signed 期间，保留原七 cutoff；\(N_p(0)\ne0\) 当且仅当整个通常主部有限。证明无条件在不变 formal line 上反演 \(T-1\)，再用真实稳定子相位消去所有非零 torsion 的轨均值，只剩 origin 项。当前直接问题是证明此固定截面的端点期间对无穷 inert \(p\) 非零，或普通 logarithmic moment 对无穷 ordinary \(p\) 非零。[R1545](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
+
+### 原 Fourier 表的未平均值与真正平滑参考
+
+R1544 已将全部旧因子原样放入同一完整理想层表，允许两个普通方向同时存在及任意辅助理想。第四极条件成立时，任意 connected 深度下，对另一方向深度 \(n\ge2\) 的所有输出都有准确下界 \(-3n\)，首层为 \(-5\)。低加性频率的统一对数界和固定域 Kronecker 测试亦已构造，不能由平均界指定某个频率非零。
+
+R1547 把原始 \(w=0\) 系数写成准确的五个 Hecke 因子边界值。宽度 \(1/\log N\) 的谱平均在完整共尾层上收敛到非零且同原 \(\chi\) 的 CM 分布；原单位平均会迫五个频率具有相等的每个局部赋值，故这个谱不是此前径向不等赋值和。纯反分圆角色在 \(-1\) 为偶，而原四槽要求奇，不能据此套正四次矩。
+
+已经推送的后续真代数参考证明保持每个有限参考的原 simple pole，给真正未作谱平均的非零复极限，并将整份代数读数降到固定数域；其极限是非零代数数乘 \(\pi_{\mathbf R}^{-2}\)。新增辅助分母仍须逐项支付，现有成本尚不足以强迫 study-prime 单位。继续以完整 Fay/CM trace 压分母并保留原极，不可把平滑极限本身当作原判据的非零证书。[R1547](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)；[真代数参考源稿](notes/2026-12-09-four-algebraic-references-preserving-the-native-ordinary-pole-and-a-nonzero-unaveraged-complex-limit.md)。
+
+### 单除点域中的真正乘法 Kummer 与 norm 障碍
+
+R1548 已将原严格像整地放入 projective compositum 上的 \(\theta^{-1}\) Kummer 子模，保留全部 \(p^n\) 层。对原严格输入在完整仿射 translation 扩张上，标量反演使全非循环 Hasse norm 和 weak-approximation 障碍都成为偶部，故每个奇 Kummer 类有实际全局 norm 代表，原像还可在 \(\Sigma\) 全为 \(p^n\) 次方。尚缺的是其余素位原像除子为 \(p^n\) 整倍。
+
+已推的 inflation 补证把全部 Bockstein 障碍压为至多一位，并消去下半线性塔降下来的全部 decomposable mixed tests。继续处理真正新 mixed 项。另普通侧在固定正密度集合 \(p\) 全裂于 \(K(E[2])\) 上，已经证明同一 \(R\) 的单侧 \(Y_{\pi,n}\) 仅 degree \(p^n\)，而原严格伴随像仍至少 \(b_pn-\min(e_\pi(R),n)\)；它与 R1546 的 \(v_\pi Z_Y\ge0\) 使用完全同一域。**仍须独立上界，基底伴随消失与全局 norm 存在都未排除新域中的严格像。**[R1548](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)；[单侧普通源稿](notes/2026-12-09-the-strict-adjoint-image-on-the-one-sided-ordinary-division-tower.md)。
