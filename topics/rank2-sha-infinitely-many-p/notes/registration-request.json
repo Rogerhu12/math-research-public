@@ -1,24 +1,47 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b5aeadd58ca0100464ee2373571379a1feaaeb71",
+  "reviewed_commit": "54397cc3a6c61531f5b9e072cf4d43be96bcde5c",
   "supplements": [
     {
-      "number": 1554,
-      "source": "notes/2026-12-09-the-saturation-of-the-cyclic-heegner-orbit-and-simultaneous-exchange-at-auxiliary-primes.md",
-      "source_blob": "36194d0d0e983ea9c32a1d06ca7f0ce20d1afe2b",
-      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "Saturation of one cyclic Heegner orbit and simultaneous prime exchange",
-      "summary": "原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。"
-    }
-  ],
-  "entries": [
+      "number": 1555,
+      "source": "notes/2026-12-09-a-bezout-kernel-and-an-explicit-denominator-budget-for-the-fixed-integer-weight-quotient.md",
+      "source_blob": "407bd86128ba9644044c7b3981aa83d9ac0698c3",
+      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
+      "title": "An exact Bezout kernel for the original quotient determinants",
+      "summary": "真正unit Toeplitz变基保持原J=N/D的Hankel行列式；逐prime-power区分A惯性层和B分裂层，外固定S给保守15m²分母预算，固定row excess额外仅O(m logm)。此预算没有替代完整Euler积分，也尚不足闭合。"
+    },
     {
       "number": 1555,
-      "source": "notes/2026-12-09-a-single-integral-weight-coefficient-of-the-original-six-term-primitive-for-the-complete-inert-theta-angle.md",
-      "source_blob": "8bc1e4c463291f303687ec3cb11d6b26a3ff639b",
+      "source": "notes/2026-12-09-the-arithmetic-of-the-first-period-zeros-and-a-periodic-family-of-coefficients-of-the-marked-euler-primitive.md",
+      "source_blob": "6fa784666914824102dc92851ddca4616e7ec085",
       "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "One fixed integer-weight primitive for the complete inert endpoint",
-      "summary": "把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。"
+      "title": "Actual period zeros and the periodic copies of the native coefficient",
+      "summary": "支付A、B第一Newton边与完整原primitive非零留数；惯性p的全横带给原Np(0)^2在n+phL无限指标的准确额外一层读数。原T与P的prefix分母分别为1.5NlogN、3NlogN，区别于det预算；中心−I证明完整primitive非代数。"
+    },
+    {
+      "number": 1555,
+      "source": "notes/2026-12-09-nonzero-near-principal-minors-of-the-complete-original-euler-primitive.md",
+      "source_blob": "19dfc76255b225b148db802179b9e3b288a3f4b7",
+      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
+      "title": "Near-principal nonzero minors of the complete native primitive",
+      "summary": "用两实primitive的Rolle消元严付完整Euler积分的jump有限变号；每m均在m+d行内有真正非零有理子式，同det复上界−log4 m²。保原n=(p−5)/3的修正核权−13/3在双割平面给同样−log8 m²且不新增第二次dyadic成本。"
+    },
+    {
+      "number": 1553,
+      "source": "notes/2026-12-09-integral-hankel-matrices-and-the-tame-support-of-the-two-critical-values-of-one-cm-form.md",
+      "source_blob": "2cdfcc7f5ec26e8eb9b48416a8a7370db33e78b0",
+      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
+      "title": "Integral original Hankel matrices and their actual tame support",
+      "summary": "未剥factorial的原C(6k)有线性窗正定Hankel块；物理双推测度原tame支撑得到全p增长与密度1近线性下界、完整Frobenius轨。原principal stride极限rank3恰usualSha有限，坏为rank0；不把多非零tame格之和视为非零，并注明Banwait先例。"
+    },
+    {
+      "number": 1554,
+      "source": "notes/2026-12-09-one-alternating-mordell-weil-formula-for-all-prime-conductor-heegner-classes.md",
+      "source_blob": "69e9b937647bea5057186d245b376d444bf3b4ea",
+      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
+      "title": "One alternating rational-point formula for every original one-prime class",
+      "summary": "真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。"
     }
-  ]
+  ],
+  "entries": []
 }
