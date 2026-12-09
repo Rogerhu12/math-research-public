@@ -4,7 +4,7 @@
 
 [本页在本次更新前的完整归档](notes/2026-12-09-open-before-R1512-fc5e326f7851.md)逐字保留截至R1507的全部入口、此前公式与更早归档链，只有相对链接基准作了调整。归档中的未决命题仍有效；下列是目前正在推进的实际输入。
 
-## R1524–R1526：当前继续推进的两个固定输入
+## R1524–R1528：当前继续推进的固定输入
 
 R1524 将原全纯迹准确下降到三个固定四次有理映射
 $$
@@ -33,6 +33,23 @@ $$
 \frac{\delta T_p}{6(p-1)!}\equiv-pU_1+p^2U_2-p^3U_3\pmod {p^4}.
 $$
 因此 $-U_1+pU_2-p^2U_3\not\equiv0\bmod p^3$ 给惯性主部为零或普通主部有限。**仍需无穷研究素数上的非消。** 这些是截断 Abel 积分的对数项；挠点处完整 Coleman 对数为零，不能代替截断项或它的边界。[R1524完整证明](results/R1524-three-fixed-rational-pencil-maps-and-four-integral-digits-of-the-native-trace.md)
+
+R1528 进一步把上述三层边界写成六种固定有理函数的第 $p$ 次幂。设 $\tau=t_i$，对 $\mathbf m=(m_1,\ldots,m_j)$ 令
+$$
+R_{a,\mathbf m}(v;P_1,\ldots,P_j)
+ =\frac1{av}\prod_{h=1}^j(1-av/\tau(P_h))^{m_h}.
+$$
+取 $\mathbf m=(1),(1,1),(2),(1,1,1),(1,2),(3)$，相应权为 $1,1,-1,1/6,-1/2,1/3$。若 $\langle\cdot\rangle$ 在每个椭圆变量取加法参数 $s$ 的 Laurent 常数，则
+$$
+\frac{\delta T_p}{6(p-1)!}\equiv
+ \sum_a d_a\sum_{\mathbf m}c_{\mathbf m}
+ [v^0]\frac{v^{j_p}}{1-v}\langle R_{a,\mathbf m}^p\rangle
+ \pmod {p^4},\qquad
+ j_p=\begin{cases}1&p\text{ 惯性},\\2&p\text{ 普通}.\end{cases}
+$$
+两支在取常数前分别用 $v^p$、$v^{p-1}$ 商环，因而普通的唯一顶分母不损失所保留的整精度。惯性移动 Cartier 零纤维已通过特征零截断 ODE 和固定二挠点留数完全消去。**尚须对这个固定表达式证明无穷研究素数的非消。** 这里 $\langle F\rangle_s=\operatorname{Res}_{s=0}F\,ds/s$；$ds/s$ 是加法均匀化的核，不能未经证明换成代数坐标的常数项或代数 de Rham 周期。[R1528完整证明](results/R1528-six-fixed-rational-functions-read-the-original-value-modulo-the-fourth-power.md)
+
+R1527 另提供同一个固定非挠端点 $Q$：两原完整微分 $G_1\nu,G_5\nu$ 的对数原函数在 $Q,[\omega]Q$ 的 $2\times2$ 矩阵，对每个充分大的研究素数都非退化。证明用四个固定有理函数、一处额外固定极的非零赋值和 $p$-adic analytic subgroup theorem。全微分还满足 $\mathcal C(G_s\nu)=G_1\nu$，而 $G_1\nu$ 在原点的准确阶为六；在原 Néron 参数中，积分首个 $p$ 分母严格位于次数 $7p$。**此非挠端点的额外 ramification 和 $7p$ 位的不同权仍须与原 Robert 导数比较。** 它们给真实非零输入，没有直接给原 $T_p$ 的第三、四位。[R1527完整证明](results/R1527-two-original-logarithmic-primitives-at-one-fixed-mordell-weil-endpoint.md)
 
 R1525 引入真正保持原曲线的另一表示族：令 $\nu$ 为七环类塔中的纯七幂角色，
 $$
