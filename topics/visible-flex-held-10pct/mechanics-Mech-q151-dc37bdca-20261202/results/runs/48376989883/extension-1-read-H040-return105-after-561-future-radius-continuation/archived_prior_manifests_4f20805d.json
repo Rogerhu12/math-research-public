@@ -1,0 +1,8 @@
+{
+  "source_commit": "fa24ee3befbd3d3d47ed7f605dd447a1dac116b7",
+  "retained_current_manifest": "results/runs/48376989883/extension-1-read-H040-return105-after-561-future-radius-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 67958,
+  "tracked_directory_before_bytes": 198923910,
+  "registry_sha256": "1e3c1f38b27de177696ffa44fbd821945f06c78384d6b690e2755e47418360a5"
+}
