@@ -1,0 +1,17 @@
+name: Verify original definite E225 small shells
+on:
+  push:
+    paths:
+      - .github/workflows/verify-original-225-definite-small-shells.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/verify_original_225_definite_small_shells.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Certify the original good Hecke eigenline and its fixed local readings
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/verify_original_225_definite_small_shells.py
